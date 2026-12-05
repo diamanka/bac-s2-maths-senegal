@@ -29,9 +29,11 @@ button.b{font:inherit;padding:13px 18px;border-radius:10px;border:0;background:v
 .hint{color:var(--mut);font-size:.9rem}
 p.note{background:#fff7e0;border:1px solid #f0d58a;border-radius:8px;padding:8px 10px;font-size:.85rem}.tabs{display:flex;gap:8px;margin:10px 0}.tab{flex:1;padding:10px 4px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}.tab.t1{border-color:#1a7f4b}.tab.t2{border-color:#e08a00}.tab.t3{border-color:#7b3fb3}.tab.t1.on{background:#1a7f4b;color:#fff}.tab.t2.on{background:#e08a00;color:#fff}.tab.t3.on{background:#7b3fb3;color:#fff}.g1 .yr{border-top:5px solid #1a7f4b}.g2 .yr{border-top:5px solid #e08a00}.g3 .yr{border-top:5px solid #7b3fb3}.yr .okc{color:#1a7f4b;font-weight:600}.by{margin-top:10px;font-weight:600;color:var(--ink)}footer{max-width:860px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
 .sertabs{display:flex;gap:8px;margin:0 0 10px}.ser{flex:1;padding:11px 6px;border:2px solid var(--pri);border-radius:10px;background:var(--card);color:var(--pri);font:inherit;font-weight:700;cursor:pointer}.ser.on{background:var(--pri);color:#fff}
+.embed header,.embed footer,.embed .back{display:none!important}
 </style>
 </head>
 <body>
+<script>if(/embed=1/.test(location.search)){document.documentElement.classList.add("embed")}</script>
 <header><h1 id="htitle">Annales du Bac Sénégal – Mathématiques</h1><p id="hsub">Baccalauréat du Sénégal · lisez le sujet, cherchez, puis demandez la correction</p></header>
 <main id="app"></main>
 <footer id="foot">
