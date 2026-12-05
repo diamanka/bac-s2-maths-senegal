@@ -213,7 +213,7 @@ var tab=store.get("bacs2tab")||"ann";
 function home(){
  var h='<div class="tabs"><button class="tab t-ann'+(tab==="ann"?' on':'')+'" data-t="ann">📄 Annales du bac</button><button class="tab t-fic'+(tab==="fic"?' on':'')+'" data-t="fic">📚 Fiches de révision</button><button class="tab t-ent'+(tab==="ent"?' on':'')+'" data-t="ent">✏️ Entraînement par chapitre</button></div>';
  if(tab==="ann"){
-  h+='<a class="ch ann" href="sujets.html"><b>📄 Annales du bac</b><small>Les épreuves de mathématiques du baccalauréat du Sénégal, de 1997 à 2026 avec leurs corrections. Lisez le sujet, cherchez, puis demandez la correction.</small></a>';
+  h+='<a class="ch ann" href="sujets.html?ser=s2"><b>📄 Annales du bac</b><small>Les épreuves de mathématiques du baccalauréat du Sénégal, de 1997 à 2026 avec leurs corrections. Lisez le sujet, cherchez, puis demandez la correction.</small></a>';
  }else if(tab==="fic"){
   h+='<div class="card"><b>Fiches de révision</b><p class="hint">Une fiche par leçon : l\'essentiel du cours, les formules, une méthode, un exemple résolu et les pièges à éviter.</p><p><a class="back" href="fiches/s2/index.html">Ouvrir les fiches de révision →</a></p></div>';
  }else{
