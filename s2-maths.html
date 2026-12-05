@@ -52,6 +52,7 @@ footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 .grid .ch{border-top:4px solid #1b5fc4}
 .by{margin-top:12px;font-weight:600;color:var(--ink)}
 .fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:10px}.fcard{display:block;text-decoration:none;color:#fff;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 2px 6px rgba(20,30,60,.15)}.fcard .ico{display:block;font-size:2rem}.fcard b{display:block;font-size:1.02rem;margin-top:6px}.fcard small{opacity:.9}#annf{display:block;width:100%;border:0;min-height:700px;margin-top:6px}
+.fcard{display:block;width:100%;border:none;font:inherit;text-align:left;cursor:pointer;color:#fff;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 2px 6px rgba(20,30,60,.15)}.fcard .ico{display:block;font-size:2rem}.fcard b{display:block;font-size:1.02rem;margin-top:6px}.fcard small{display:block;color:#fff;opacity:.92}.fcard .bar{background:rgba(255,255,255,.35);margin-top:8px}.fcard .bar i{background:#fff}
 </style>
 </head>
 <body>
@@ -213,15 +214,15 @@ function save(){store.set("bacs2",prog)}
 var tab=store.get("bacs2tab")||"ann";
 function fitF(f){function s(){try{f.style.height=f.contentDocument.documentElement.scrollHeight+'px'}catch(e){}}s();setInterval(s,800)}
 function home(){
- var h='<div class="tabs"><button class="tab t-ann'+(tab==="ann"?' on':'')+'" data-t="ann">📄 Annales du bac</button><button class="tab t-fic'+(tab==="fic"?' on':'')+'" data-t="fic">📚 Fiches de révision</button><button class="tab t-ent'+(tab==="ent"?' on':'')+'" data-t="ent">✏️ Entraînement par chapitre</button></div>';
+ var h='<div class="tabs"><button class="tab t-ann'+(tab==="ann"?' on':'')+'" data-t="ann">📄 Annales du Bac</button><button class="tab t-fic'+(tab==="fic"?' on':'')+'" data-t="fic">📚 Fiches de révision</button><button class="tab t-ent'+(tab==="ent"?' on':'')+'" data-t="ent">✏️ Entraînement par chapitre</button></div>';
  if(tab==="ann"){
   h+='<iframe id="annf" src="sujets.html?ser=s2&amp;embed=1" onload="fitF(this)"></iframe>';
  }else if(tab==="fic"){
   h+='<p class="hint">Une fiche par leçon : l\'essentiel du cours, les formules, une méthode, un exemple résolu et les pièges à éviter.</p><div class="fgrid"><a class="fcard" href="fiches/s2/suites.html" style="--c1:#1b5fc4;--c2:#4aa3ff"><span class="ico">📈</span><b>Suites numériques</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/fonctions.html" style="--c1:#1e8449;--c2:#58d68d"><span class="ico">📊</span><b>Étude de fonctions</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/exp-log.html" style="--c1:#16a085;--c2:#48c9b0"><span class="ico">🌀</span><b>Exponentielle et logarithme népérien</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/complexes.html" style="--c1:#8e44ad;--c2:#c39bd3"><span class="ico">🔷</span><b>Nombres complexes</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/probas.html" style="--c1:#d35400;--c2:#f5b041"><span class="ico">🎲</span><b>Probabilités</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/integrales.html" style="--c1:#7d3c98;--c2:#d7bde2"><span class="ico">∫</span><b>Intégrales et aires</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/statistiques.html" style="--c1:#0e6655;--c2:#45b39d"><span class="ico">📉</span><b>Statistiques</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/limites-primitives.html" style="--c1:#7b241c;--c2:#f1948a"><span class="ico">∞</span><b>Limites et primitives</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/equations-diff.html" style="--c1:#b9770e;--c2:#f8c471"><span class="ico">⚖️</span><b>Équations différentielles</b><small>Fiche · Série S2</small></a></div>';
  }else{
-  h+='<p class="hint">Choisissez un chapitre : 10 questions, valeurs différentes à chaque fois. Répondez d\'abord, puis la correction détaillée s\'affiche.</p><div class="grid">';
-  ENGINE.CH.forEach(function(c){var p=prog[c.id]||{t:0,ok:0},pc=p.t?Math.round(100*p.ok/p.t):0;
-   h+='<button class="ch" data-ch="'+c.id+'"><b>'+c.ico+' '+c.nom+'</b><small>'+(p.t?p.ok+' bonnes réponses sur '+p.t+' ('+pc+' %)':'Pas encore commencé')+'</small><div class="bar"><i style="width:'+pc+'%"></i></div></button>'});
+  h+='<p class="hint">Choisissez un chapitre : 10 questions, valeurs différentes à chaque fois. Répondez d\'abord, puis la correction détaillée s\'affiche.</p><div class="fgrid">';
+  var CO={suites:['#1b5fc4','#4aa3ff'],fonc:['#1e8449','#58d68d'],comp:['#8e44ad','#c39bd3'],prob:['#d35400','#f5b041'],integ:['#7d3c98','#d7bde2'],diff:['#b9770e','#f8c471'],stat:['#0e6655','#45b39d'],lim:['#7b241c','#f1948a']};var OR=['suites','fonc','comp','prob','integ','diff','stat','lim'];ENGINE.CH.slice().sort(function(a,b){return OR.indexOf(a.id)-OR.indexOf(b.id)}).forEach(function(c){var p=prog[c.id]||{t:0,ok:0},pc=p.t?Math.round(100*p.ok/p.t):0,co=CO[c.id]||['#1b5fc4','#4aa3ff'];
+   h+='<button class="fcard" data-ch="'+c.id+'" style="--c1:'+co[0]+';--c2:'+co[1]+'"><span class="ico">'+c.ico+'</span><b>'+c.nom+'</b><small>'+(p.t?p.ok+' bonnes réponses sur '+p.t+' ('+pc+' %)':'Pas encore commencé')+'</small><div class="bar"><i style="width:'+pc+'%"></i></div></button>'});
   h+='</div>';
  }
  app.innerHTML=h;
