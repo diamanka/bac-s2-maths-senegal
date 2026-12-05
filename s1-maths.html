@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mathématiques S1 – Bac Sénégal</title>
+<title>Bac S1 Sénégal – Mathématiques</title>
 <meta name="theme-color" content="#1b3a6b">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -53,29 +53,114 @@ footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 .by{margin-top:12px;font-weight:600;color:var(--ink)}
 .fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:10px}.fcard{display:block;text-decoration:none;color:#fff;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 2px 6px rgba(20,30,60,.15)}.fcard .ico{display:block;font-size:2rem}.fcard b{display:block;font-size:1.02rem;margin-top:6px}.fcard small{opacity:.9}#annf{display:block;width:100%;border:0;min-height:700px;margin-top:6px}
 .fcard{display:block;width:100%;border:none;font:inherit;text-align:left;cursor:pointer;color:#fff;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 2px 6px rgba(20,30,60,.15)}.fcard .ico{display:block;font-size:2rem}.fcard b{display:block;font-size:1.02rem;margin-top:6px}.fcard small{display:block;color:#fff;opacity:.92}.fcard .bar{background:rgba(255,255,255,.35);margin-top:8px}.fcard .bar i{background:#fff}
-.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:10px}.fcard{display:block;text-decoration:none;color:#fff;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 2px 6px rgba(20,30,60,.15)}.fcard .ico{display:block;font-size:2rem}.fcard b{display:block;font-size:1.02rem;margin-top:6px}.fcard small{opacity:.9}#annf{display:block;width:100%;border:0;min-height:700px;margin-top:6px}
 </style>
 </head>
 <body>
-<header><h1>Bac S1 Sénégal – Mathématiques</h1><p>Baccalauréat du Sénégal · annales et fiches de révision</p></header><p style="max-width:760px;margin:10px auto 0;padding:0 16px"><a class="back" href="s1.html">← Matières de la série S1</a></p>
+<header><h1>Bac S1 Sénégal – Mathématiques</h1><p>Baccalauréat du Sénégal · annales, fiches et entraînement par chapitre</p></header><p style="max-width:760px;margin:10px auto 0;padding:0 16px"><a class="back" href="s1.html">← Matières de la série S1</a></p>
 <main id="app"></main>
-<footer>Fiches rédigées par Claude (IA) à partir des sujets du Bac S1 consultés ; à relire et à compléter avec votre professeur. Les annales sont les épreuves du Bac S1 avec leurs corrigés lorsqu'ils sont disponibles.</footer>
-<script>
-function fitF(f){function s(){try{f.style.height=f.contentDocument.documentElement.scrollHeight+'px'}catch(e){}}s();setInterval(s,800)}
+<footer>Les questions d'entraînement sont originales : elles s'inspirent des types d'exercices du baccalauréat du Sénégal et ne reprennent pas les énoncés officiels. Fiches et annales de la série S1.</footer>
+
+<script id="engine">
+/* ===== Moteur de questions ===== */
+var ENGINE=(function(){
+var CH=[
+ {id:"geo",nom:"Géométrie dans l'espace",ico:"🧊"},
+ {id:"arith",nom:"Arithmétique",ico:"🔢"},
+ {id:"sprob",nom:"Suites et probabilités",ico:"🎯"},
+ {id:"fonc",nom:"Étude de fonctions",ico:"📊"},
+ {id:"comp",nom:"Complexes et transformations",ico:"🔷"}
+];
+function mk(seed){var a=seed>>>0;return function(){a=(a+0x6D2B79F5)>>>0;var t=a;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return((t^(t>>>14))>>>0)/4294967296}}
+function ri(r,a,b){return a+Math.floor(r()*(b-a+1))}
+function pick(r,arr){return arr[Math.floor(r()*arr.length)]}
+function fr(x,d){if(Math.abs(x-Math.round(x))<1e-12)return String(Math.round(x));return x.toFixed(d==null?2:d).replace(".",",")}
+function rd(x,d){var m=Math.pow(10,d);return Math.round(x*m)/m}
+function C(n,k){var r=1;for(var i=1;i<=k;i++)r=r*(n-k+i)/i;return Math.round(r)}
+var G={}; /* id -> {ch, gen(r)} */
+function add(ch,id,gen){G[id]={ch:ch,gen:gen}}
+function cx(a){return a===1?"x":a+"x"}
+function cy(a){return a===1?"y":a+"y"}
+function fq(n,d){return d===1?String(n):n+"/"+d}
+function sg(v){return v<0?" − "+(-v):" + "+v}
+var I3="Donner la valeur arrondie à 10⁻³ près (ou une fraction).",I2="Donner la valeur arrondie au centième (ou une fraction).";
+
+/* --- Géométrie dans l'espace (S1) --- */
+add("geo","g_dist",function(r){var a=ri(r,1,3),b=ri(r,1,3),c=ri(r,1,3),d=ri(r,-4,4),x=ri(r,-2,3),y=ri(r,-2,3),z=ri(r,-2,3);var num=Math.abs(a*x+b*y+c*z+d),den2=a*a+b*b+c*c,v=num/Math.sqrt(den2);return{p:{},text:"Calculer la distance du point A("+x+" ; "+y+" ; "+z+") au plan P : "+a+"x + "+b+"y + "+c+"z "+(d<0?"− ":"+ ")+Math.abs(d)+" = 0. "+I3,ans:v,tol:0.0006,sol:["d(A ; P) = |ax_A + by_A + cz_A + d| / √(a² + b² + c²).","Numérateur : |"+(a*x+b*y+c*z+d)+"| = "+num+". Dénominateur : √"+den2+".","d ≈ "+fr(v,3)+"."]}});
+add("geo","g_vol",function(r){var p=ri(r,1,6),q=ri(r,1,6),s=ri(r,1,6),v=p*q*s/6;return{p:{},text:"Les arêtes OA = "+p+", OB = "+q+" et OC = "+s+" sont deux à deux orthogonales. Calculer le volume du tétraèdre OABC. "+I3,ans:v,tol:0.0006,sol:["V = (1/3) × aire(OAB) × OC = (1/3) × (1/2 × "+p+" × "+q+") × "+s+".","V = "+(p*q*s)+"/6 ≈ "+fr(v,3)+"."]}});
+/* --- Arithmétique (S1) --- */
+add("arith","a_pgcd",function(r){var g=ri(r,2,12),a=g*ri(r,2,9),b=g*ri(r,2,9);while(a===b)b=g*ri(r,2,9);var x=a,y=b;while(y){var t=y;y=x%y;x=t}return{p:{},text:"Calculer le PGCD de "+a+" et "+b+" par l'algorithme d'Euclide.",ans:x,tol:0,sol:["On effectue les divisions successives jusqu'à obtenir un reste nul.","Le dernier reste non nul est le PGCD : "+x+"."]}});
+add("arith","a_inv",function(r){var m=pick(r,[7,11,13]),k=ri(r,2,m-1);var inv=0;for(var t=1;t<m;t++){if((k*t)%m===1){inv=t;break}}return{p:{},text:"Résoudre "+k+"x ≡ 1 (mod "+m+"), avec x dans {0 ; 1 ; … ; "+(m-1)+"}.",ans:inv,tol:0,sol:[k+" × "+inv+" = "+(k*inv)+" ≡ 1 (mod "+m+").","La solution est x = "+inv+"."]}});
+add("arith","a_rest",function(r){var p=pick(r,[5,7,11]),a=ri(r,2,p-1),n=ri(r,2,30);var v=1;for(var i=0;i<n;i++){v=(v*a)%p}return{p:{},text:"Calculer le reste de "+a+"^"+n+" dans la division par "+p+".",ans:v,tol:0,sol:["Petit théorème de Fermat : "+a+"^"+(p-1)+" ≡ 1 (mod "+p+").","On réduit l'exposant modulo "+(p-1)+", puis on calcule. Le reste est "+v+"."]}});
+/* --- Suites et probabilités (S1) --- */
+add("sprob","sp_geo",function(r){var u0=ri(r,1,5),q=pick(r,[0.5,2,3]),n=ri(r,2,6),v=u0*Math.pow(q,n);return{p:{},text:"La suite (u<sub>n</sub>) est géométrique, de premier terme u<sub>0</sub> = "+u0+" et de raison q = "+fr(q,1)+". Calculer u<sub>"+n+"</sub>.",ans:v,tol:0.0001,sol:["uₙ = u₀ qⁿ, donc u<sub>"+n+"</sub> = "+u0+" × "+fr(q,1)+"^"+n+".","Résultat : "+fr(v,4)+"."]}});
+add("sprob","sp_bin",function(r){var n=ri(r,3,6),k=ri(r,0,n),p=pick(r,[0.2,0.25,0.5]),v=C(n,k)*Math.pow(p,k)*Math.pow(1-p,n-k);return{p:{},text:"X suit une loi binomiale B("+n+" ; "+fr(p,2)+"). Calculer P(X = "+k+"). "+I3,ans:v,tol:0.0006,sol:["P(X = k) = C(n ; k) pᵏ (1 − p)ⁿ⁻ᵏ.","Ici C("+n+" ; "+k+") × ("+fr(p,2)+")^"+k+" × ("+fr(1-p,2)+")^"+(n-k)+".","≈ "+fr(v,4)+"."]}});
+add("sprob","sp_one",function(r){var n=ri(r,2,8),p=pick(r,[0.1,0.2,0.3]),v=1-Math.pow(1-p,n);return{p:{},text:"Une épreuve réussit avec la probabilité "+fr(p,1)+". Les épreuves sont indépendantes et répétées "+n+" fois. Calculer la probabilité d'obtenir au moins un succès. "+I3,ans:v,tol:0.0006,sol:["P(au moins un succès) = 1 − P(aucun succès) = 1 − (1 − p)ⁿ.","= 1 − "+fr(1-p,1)+"^"+n+" ≈ "+fr(v,4)+"."]}});
+/* --- Étude de fonctions (S1) --- */
+add("fonc","f_der",function(r){var a=ri(r,1,4),b=ri(r,-5,5),c=ri(r,-3,3),x0=ri(r,-2,3),v=2*a*x0+b;return{p:{},text:"Soit f(x) = "+a+"x² "+(b<0?"− ":"+ ")+Math.abs(b)+"x "+(c<0?"− ":"+ ")+Math.abs(c)+". Calculer f′("+x0+").",ans:v,tol:0,sol:["f′(x) = "+(2*a)+"x "+(b<0?"− ":"+ ")+Math.abs(b)+".","f′("+x0+") = "+v+"."]}});
+add("fonc","f_lim",function(r){var a=ri(r,1,6),b=ri(r,-4,4),c=ri(r,2,5),d=ri(r,-4,4),v=a/c;return{p:{},text:"Calculer lim<sub>x→+∞</sub> ("+a+"x "+(b<0?"− ":"+ ")+Math.abs(b)+")/("+c+"x "+(d<0?"− ":"+ ")+Math.abs(d)+"). "+I2,ans:v,tol:0.006,sol:["On divise numérateur et dénominateur par x : ("+a+" + "+b+"/x)/("+c+" + "+d+"/x).","Les termes en 1/x tendent vers 0 : la limite est "+a+"/"+c+" ≈ "+fr(v,3)+"."]}});
+add("fonc","f_xexp",function(r){var a=ri(r,1,2),v=(1+a)*Math.exp(a);return{p:{},text:"Soit f(x) = x e^("+a+"x). Calculer f′(1). "+I3,ans:v,tol:0.0006,sol:["f′(x) = e^("+a+"x) + "+a+"x e^("+a+"x) = (1 + "+a+"x) e^("+a+"x).","f′(1) = (1 + "+a+") e^"+a+" ≈ "+fr(v,3)+"."]}});
+/* --- Complexes et transformations (S1) --- */
+add("comp","c_mod",function(r){var a=ri(r,-5,5),b=ri(r,-5,5);if(a===0&&b===0){a=3}var v=Math.sqrt(a*a+b*b);return{p:{},text:"Calculer le module de z = "+a+(b<0?" − ":" + ")+Math.abs(b)+"i. "+I2,ans:v,tol:0.006,sol:["|z| = √(a² + b²) = √"+(a*a+b*b)+".","|z| ≈ "+fr(v,3)+"."]}});
+add("comp","c_rot",function(r){var a=ri(r,-4,4),b=ri(r,-4,4),v=1-b;return{p:{},text:"Soit la rotation d'écriture z′ = i(z − 1) + 1. Donner la partie réelle de l'image de z = "+a+(b<0?" − ":" + ")+Math.abs(b)+"i.",ans:v,tol:0,sol:["z − 1 = ("+(a-1)+") + ("+b+")i, donc i(z − 1) = "+(-b)+" + ("+(a-1)+")i.","Partie réelle de z′ : 1 + ("+(-b)+") = "+v+"."]}});
+add("comp","c_homo",function(r){var k=pick(r,[2,3,-2,-1,0.5]),c=ri(r,-3,3),a=ri(r,-3,3),v=k*a+c;return{p:{},text:"Soit l'homothétie d'écriture z′ = "+fr(k,1)+"z "+(c<0?"− ":"+ ")+Math.abs(c)+". Donner l'image de z = "+a+" (réel). "+I2,ans:v,tol:0.006,sol:["Pour z = "+a+" : z′ = "+fr(k,1)+" × "+a+" "+(c<0?"− ":"+ ")+Math.abs(c)+".","z′ = "+fr(v,2)+"."]}});
+
+function make(id,r){var g=G[id],q=g.gen(r);q.id=id;q.ch=g.ch;return q}
+function parse(s){s=String(s).trim().replace(/\s+/g,"").replace(/,/g,".").replace(/−/g,"-");if(!s)return NaN;
+ var m=s.match(/^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/);if(m)return parseFloat(m[1])/parseFloat(m[2]);
+ if(!/^-?\d+(\.\d+)?$/.test(s))return NaN;return parseFloat(s)}
+function ids(ch){return Object.keys(G).filter(function(i){return G[i].ch===ch})}
+function session(ch,n,r){var l=ids(ch),out=[],last=null;for(var i=0;i<n;i++){var id;do{id=pick(r,l)}while(l.length>1&&id===last);last=id;out.push(make(id,r))}return out}
+return{CH:CH,G:G,make:make,parse:parse,ids:ids,session:session,mk:mk};
+})();
+if(typeof module!=="undefined")module.exports=ENGINE;
+</script>
+
+<script id="ui">
+(function(){
+var app=document.getElementById("app");
 var store={get:function(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-var app=document.getElementById('app');
+var prog=store.get("bacs1")||{};
+function save(){store.set("bacs1",prog)}
 var tab=store.get("bacs1tab")||"ann";
+function fitF(f){function s(){try{f.style.height=f.contentDocument.documentElement.scrollHeight+'px'}catch(e){}}s();setInterval(s,800)}
 function home(){
- var h='<div class="tabs"><button class="tab t-ann'+(tab==="ann"?' on':'')+'" data-t="ann">📄 Annales du Bac</button><button class="tab t-fic'+(tab==="fic"?' on':'')+'" data-t="fic">📚 Fiches de révision</button></div>';
+ var h='<div class="tabs"><button class="tab t-ann'+(tab==="ann"?' on':'')+'" data-t="ann">📄 Annales du Bac</button><button class="tab t-fic'+(tab==="fic"?' on':'')+'" data-t="fic">📚 Fiches de révision</button><button class="tab t-ent'+(tab==="ent"?' on':'')+'" data-t="ent">✏️ Entraînement par chapitre</button></div>';
  if(tab==="ann"){
   h+='<iframe id="annf" src="sujets.html?ser=s1&amp;embed=1" onload="fitF(this)"></iframe>';
+ }else if(tab==="fic"){
+  h+='<p class="hint">Une fiche par leçon : l\'essentiel du cours, les formules, une méthode, un exemple résolu et les pièges à éviter.</p><div class="fgrid"><a class="fcard" href="fiches/s1/geometrie-espace.html" style="--c1:#154360;--c2:#5dade2"><span class="ico">🧊</span><b>Géométrie dans l\'espace</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/arithmetique.html" style="--c1:#7d6608;--c2:#f4d03f"><span class="ico">🔢</span><b>Arithmétique</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/suites-probas.html" style="--c1:#a04000;--c2:#f0b27a"><span class="ico">🎯</span><b>Suites et probabilités</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/fonctions.html" style="--c1:#1e8449;--c2:#58d68d"><span class="ico">📊</span><b>Étude de fonctions</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/transformations.html" style="--c1:#6c3483;--c2:#bb8fce"><span class="ico">🔷</span><b>Complexes et transformations</b><small>Fiche · Série S1</small></a></div>';
  }else{
-  h+='<p class="hint">Une fiche par leçon : l\'essentiel du cours, les formules, les théorèmes à retenir, des exemples résolus et des schémas.</p><div class="fgrid">'+'<a class="fcard" href="fiches/s1/geometrie-espace.html" style="--c1:#154360;--c2:#5dade2"><span class="ico">🧊</span><b>Géométrie dans l\'espace</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/arithmetique.html" style="--c1:#7d6608;--c2:#f4d03f"><span class="ico">🔢</span><b>Arithmétique</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/suites-probas.html" style="--c1:#a04000;--c2:#f0b27a"><span class="ico">🎯</span><b>Suites et probabilités</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/fonctions.html" style="--c1:#1e8449;--c2:#58d68d"><span class="ico">📊</span><b>Étude de fonctions</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/transformations.html" style="--c1:#6c3483;--c2:#bb8fce"><span class="ico">🔷</span><b>Complexes et transformations</b><small>Fiche · Série S1</small></a>'+'</div>';
+  h+='<p class="hint">Choisissez un chapitre : 10 questions, valeurs différentes à chaque fois. Répondez d\'abord, puis la correction détaillée s\'affiche.</p><div class="fgrid">';
+  var CO={geo:['#154360','#5dade2'],arith:['#7d6608','#f4d03f'],sprob:['#a04000','#f0b27a'],fonc:['#1e8449','#58d68d'],comp:['#6c3483','#bb8fce']};var OR=['geo','arith','sprob','fonc','comp'];ENGINE.CH.slice().sort(function(a,b){return OR.indexOf(a.id)-OR.indexOf(b.id)}).forEach(function(c){var p=prog[c.id]||{t:0,ok:0},pc=p.t?Math.round(100*p.ok/p.t):0,co=CO[c.id]||['#1b5fc4','#4aa3ff'];
+   h+='<button class="fcard" data-ch="'+c.id+'" style="--c1:'+co[0]+';--c2:'+co[1]+'"><span class="ico">'+c.ico+'</span><b>'+c.nom+'</b><small>'+(p.t?p.ok+' bonnes réponses sur '+p.t+' ('+pc+' %)':'Pas encore commencé')+'</small><div class="bar"><i style="width:'+pc+'%"></i></div></button>'});
+  h+='</div>';
  }
  app.innerHTML=h;
  [].forEach.call(app.querySelectorAll(".tab"),function(b){b.onclick=function(){tab=b.getAttribute("data-t");store.set("bacs1tab",tab);home()}});
+ [].forEach.call(app.querySelectorAll("[data-ch]"),function(b){b.onclick=function(){start(b.getAttribute("data-ch"))}});
+}
+function start(ch){
+ var qs=ENGINE.session(ch,10,Math.random),i=0,score=0,name=ENGINE.CH.filter(function(c){return c.id===ch})[0].nom;
+ function show(){
+  if(i>=qs.length){app.innerHTML='<button class="back" id="bk">← Chapitres</button><div class="card"><div class="top">'+name+'</div><div class="big">'+score+' / '+qs.length+'</div><p>'+(score>=8?"Très bien ! Relancez une série pour varier les valeurs.":score>=5?"C'est un bon début. Relisez les corrections des questions ratées et recommencez.":"Reprenez le cours de ce chapitre, puis refaites une série.")+'</p><button class="b" id="again">Nouvelle série</button></div>';
+   document.getElementById("bk").onclick=home;document.getElementById("again").onclick=function(){start(ch)};return}
+  var q=qs[i];
+  app.innerHTML='<button class="back" id="bk">← Chapitres</button><div class="card"><div class="top"><span>'+name+'</span><span>Question '+(i+1)+' / '+qs.length+'</span></div><div class="q">'+q.text+'</div><form class="ans" id="f"><input id="in" inputmode="decimal" autocomplete="off" placeholder="Votre réponse" aria-label="Votre réponse"><button class="b" type="submit">Valider</button></form><div id="out"></div></div>';
+  document.getElementById("bk").onclick=home;
+  var f=document.getElementById("f"),inp=document.getElementById("in"),out=document.getElementById("out"),done=false;
+  inp.focus();
+  f.onsubmit=function(e){e.preventDefault();if(done)return;var v=ENGINE.parse(inp.value);
+   if(isNaN(v)){out.innerHTML='<div class="res ko">Écrivez un nombre (ex. 12, 0,75 ou 3/4).</div>';return}
+   done=true;inp.disabled=true;var ok=Math.abs(v-q.ans)<=q.tol;
+   var p=prog[ch]||{t:0,ok:0};p.t++;if(ok){p.ok++;score++}prog[ch]=p;save();
+   out.innerHTML='<div class="res '+(ok?'ok':'ko')+'">'+(ok?'Bonne réponse !':'Ce n\'est pas la bonne réponse.')+'</div><div class="sol"><b>Correction</b>'+q.sol.map(function(s){return'<p>'+s+'</p>'}).join('')+'</div><p><button class="b" id="nx">'+(i+1<qs.length?'Question suivante':'Voir mon score')+'</button></p>';
+   document.getElementById("nx").onclick=function(){i++;show()};document.getElementById("nx").focus()};
+ }
+ show();
 }
 home();
+if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
+})();
 </script>
 </body>
 </html>
