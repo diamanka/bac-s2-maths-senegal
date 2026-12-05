@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intégrales et aires – Fiche de révision S2</title>
+<style>:root{--c1:#7d3c98;--c2:#d7bde2;--soft:#f5eef8}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}
+.hero h1{margin:6px 0 4px;font-size:1.5rem}
+.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.back{display:inline-block;margin:10px 0;color:var(--c1);text-decoration:none;font-weight:600}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}
+.box ul{margin:.3em 0 .2em 1.1em;padding:0}
+.box li{margin:.25em 0}
+.formula{background:var(--soft);border-radius:10px;padding:8px 12px;margin:8px 0;font-family:Georgia,"Times New Roman",serif;font-size:1.02rem}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}
+.ex{border-left-color:#16a085}.ex h2{color:#16a085}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+</style></head><body>
+<header class="hero"><div class="ico">∫</div><h1>Intégrales et aires</h1><p>Fiche de révision · Série S2 · Mathématiques</p></header>
+<main>
+<a class="back" href="index.html">← Toutes les fiches S2</a>
+<section class="box"><h2>Dans les sujets du bac (2019, 2023, 2024, 2025)</h2><ul><li>Calcul d'une intégrale par parties, puis aire d'une partie du plan limitée par une courbe, des droites et une asymptote.</li><li>Limite de l'aire quand la borne tend vers −∞, interprétée graphiquement.</li></ul></section>
+<section class="box"><h2>À retenir</h2><div class="formula">∫<sub>a</sub><sup>b</sup> f(x) dx = F(b) − F(a), où F est une primitive de f</div><ul><li>Relation de Chasles : ∫<sub>a</sub><sup>c</sup> f = ∫<sub>a</sub><sup>b</sup> f + ∫<sub>b</sub><sup>c</sup> f.</li><li>Si f ≥ 0 sur [a ; b], l'intégrale est l'aire entre la courbe et l'axe des abscisses.</li></ul></section>
+<section class="box"><h2>Primitives usuelles</h2><div class="formula">∫ e<sup>ax</sup> dx = e<sup>ax</sup>/a ; ∫ u′e<sup>u</sup> = e<sup>u</sup> ; ∫ u′/u = ln|u| ; ∫ x<sup>n</sup> dx = x<sup>n+1</sup>/(n+1)</div></section>
+<section class="box"><h2>Intégration par parties</h2><div class="formula">∫<sub>a</sub><sup>b</sup> u′v = [uv]<sub>a</sub><sup>b</sup> − ∫<sub>a</sub><sup>b</sup> uv′</div><ul><li>On choisit u′ comme la partie qui se primitive facilement, et v comme la partie qui se dérive en se simplifiant.</li></ul></section>
+<section class="box"><h2>Aire entre deux courbes</h2><div class="formula">A = ∫<sub>a</sub><sup>b</sup> |f(x) − g(x)| dx</div><ul><li>Il faut connaître le signe de f − g sur [a ; b] pour enlever la valeur absolue.</li></ul></section>
+<section class="box"><h2>Méthode : aire et limite</h2><ul><li>1. Tracer la partie et repérer les bornes (intersections, droites données).</li><li>2. Étudier le signe de la fonction à intégrer.</li><li>3. Calculer la primitive, puis l'aire.</li><li>4. Quand λ tend vers −∞, étudier la limite de l'aire pour interpréter le résultat.</li></ul></section>
+<section class="box ex"><h2>Exemple résolu</h2><ul><li>I(x) = ∫<sub>0</sub><sup>x</sup> (2t − 4)e<sup>t/2</sup> dt. On pose u = 2t − 4 (u′ = 2) et v′ = e<sup>t/2</sup> (v = 2e<sup>t/2</sup>).</li><li>I(x) = [4(t − 2)e<sup>t/2</sup>]<sub>0</sub><sup>x</sup> − 8∫<sub>0</sub><sup>x</sup> e<sup>t/2</sup> dt = 4(x − 4)e<sup>x/2</sup> + 16.</li><li>Vérification : I(0) = 0 et la dérivée de 4(x − 4)e<sup>x/2</sup> + 16 vaut (2x − 4)e<sup>x/2</sup>, bien l'intégrande.</li></ul></section>
+<section class="box piege"><h2>Pièges</h2><ul><li>Oublier la valeur absolue quand la courbe passe sous l'axe.</li><li>Oublier les constantes d'intégration quand on écrit une primitive.</li><li>Confondre ∫ u′/u (qui donne ln|u|) et ∫ u/u′.</li></ul></section>
+
+<p class="foot">Fiche rédigée par Claude (IA) à partir des sujets du bac S2 consultés (2019, 2023, 2024, 2025) et du programme de terminale ; à relire et à compléter avec votre professeur.</p>
+</main></body></html>
