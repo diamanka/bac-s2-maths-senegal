@@ -71,7 +71,8 @@ var CH=[
  {id:"suites",nom:"Suites numériques",ico:"🔢"},
  {id:"diff",nom:"Équations différentielles",ico:"y′"},
  {id:"stat",nom:"Statistiques",ico:"📊"},
- {id:"lim",nom:"Limites et primitives",ico:"→∞"}
+ {id:"lim",nom:"Limites et primitives",ico:"→∞"},
+ {id:"explog",nom:"Exponentielle et logarithme",ico:"eˣ"}
 ];
 function mk(seed){var a=seed>>>0;return function(){a=(a+0x6D2B79F5)>>>0;var t=a;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return((t^(t>>>14))>>>0)/4294967296}}
 function ri(r,a,b){return a+Math.floor(r()*(b-a+1))}
@@ -194,6 +195,13 @@ add("lim","l_inf",function(r){var a=ri(r,2,9),b=ri(r,1,9),c=ri(r,2,5),d=ri(r,1,9
 add("lim","l_deriv",function(r){var a=ri(r,1,5),b=ri(r,1,4),v=2*b/(b*b+a);return{p:{a:a,b:b},text:"Soit f(x) = ln(x² + "+a+"). Calculer f′("+b+"). "+I3,ans:v,tol:0.0006,
  sol:["f′(x) = 2x/(x² + "+a+").","f′("+b+") = "+(2*b)+"/"+(b*b+a)+" ≈ "+fr(v,3)+"."]}});
 
+/* --- Exponentielle et logarithme (S2) --- */
+add("explog","el_exp",function(r){var k=pick(r,[-2,-1,1,2,3]),x=pick(r,[0,1,2,-1]),v=Math.exp(k*x);return{p:{},text:"Calculer e^("+k+"×"+x+") = e^("+(k*x)+"). "+I3,ans:v,tol:0.0006,sol:["e^("+(k*x)+") ≈ "+fr(v,3)+"."]}});
+add("explog","el_ln",function(r){var x=pick(r,[2,3,5,7,10]),v=Math.log(x);return{p:{},text:"Calculer ln("+x+"). "+I3,ans:v,tol:0.0006,sol:["ln("+x+") ≈ "+fr(v,3)+"."]}});
+add("explog","el_prod",function(r){var a=ri(r,2,9),b=ri(r,2,9),v=Math.log(a);return{p:{},text:"Sachant que ln("+b+") ≈ "+fr(Math.log(b),4)+", calculer ln("+(a*b)+") − ln("+b+"). "+I3,ans:v,tol:0.0006,sol:["ln(ab) − ln(b) = ln(a).","ln("+a+") ≈ "+fr(v,3)+"."]}});
+add("explog","el_eq",function(r){var c=pick(r,[2,3,5,10]),v=Math.log(c);return{p:{},text:"Résoudre e^x = "+c+". Donner x arrondi à 10⁻³ près. "+I3,ans:v,tol:0.0006,sol:["e^x = c équivaut à x = ln(c).","x = ln("+c+") ≈ "+fr(v,3)+"."]}});
+add("explog","el_dexp",function(r){var k=pick(r,[-3,-2,-1,1,2,3]),v=k;var kt=k===1?"":k===-1?"−":String(k);return{p:{},text:"Soit f(x) = e^("+k+"x). Calculer f′(0).",ans:v,tol:0,sol:["f′(x) = "+k+" e^("+k+"x).","f′(0) = "+k+" × e⁰ = "+k+"."]}});
+add("explog","el_dln",function(r){var x0=pick(r,[1,2,4,5]),v=1/x0;return{p:{},text:"Soit f(x) = ln(x). Calculer f′("+x0+"). "+I3,ans:v,tol:0.0006,sol:["f′(x) = 1/x.","f′("+x0+") = 1/"+x0+" ≈ "+fr(v,3)+"."]}});
 function make(id,r){var g=G[id],q=g.gen(r);q.id=id;q.ch=g.ch;return q}
 function parse(s){s=String(s).trim().replace(/\s+/g,"").replace(/,/g,".").replace(/−/g,"-");if(!s)return NaN;
  var m=s.match(/^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/);if(m)return parseFloat(m[1])/parseFloat(m[2]);
@@ -221,7 +229,7 @@ function home(){
   h+='<p class="hint">Une fiche par leçon : l\'essentiel du cours, les formules, une méthode, un exemple résolu et les pièges à éviter.</p><div class="fgrid"><a class="fcard" href="fiches/s2/suites.html" style="--c1:#1b5fc4;--c2:#4aa3ff"><span class="ico">📈</span><b>Suites numériques</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/fonctions.html" style="--c1:#1e8449;--c2:#58d68d"><span class="ico">📊</span><b>Étude de fonctions</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/exp-log.html" style="--c1:#16a085;--c2:#48c9b0"><span class="ico">🌀</span><b>Exponentielle et logarithme népérien</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/complexes.html" style="--c1:#8e44ad;--c2:#c39bd3"><span class="ico">🔷</span><b>Nombres complexes</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/probas.html" style="--c1:#d35400;--c2:#f5b041"><span class="ico">🎲</span><b>Probabilités</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/integrales.html" style="--c1:#7d3c98;--c2:#d7bde2"><span class="ico">∫</span><b>Intégrales et aires</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/statistiques.html" style="--c1:#0e6655;--c2:#45b39d"><span class="ico">📉</span><b>Statistiques</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/limites-primitives.html" style="--c1:#7b241c;--c2:#f1948a"><span class="ico">∞</span><b>Limites et primitives</b><small>Fiche · Série S2</small></a><a class="fcard" href="fiches/s2/equations-diff.html" style="--c1:#b9770e;--c2:#f8c471"><span class="ico">⚖️</span><b>Équations différentielles</b><small>Fiche · Série S2</small></a></div>';
  }else{
   h+='<p class="hint">Choisissez un chapitre : 10 questions, valeurs différentes à chaque fois. Répondez d\'abord, puis la correction détaillée s\'affiche.</p><div class="fgrid">';
-  var CO={suites:['#1b5fc4','#4aa3ff'],fonc:['#1e8449','#58d68d'],comp:['#8e44ad','#c39bd3'],prob:['#d35400','#f5b041'],integ:['#7d3c98','#d7bde2'],diff:['#b9770e','#f8c471'],stat:['#0e6655','#45b39d'],lim:['#7b241c','#f1948a']};var OR=['suites','fonc','comp','prob','integ','diff','stat','lim'];ENGINE.CH.slice().sort(function(a,b){return OR.indexOf(a.id)-OR.indexOf(b.id)}).forEach(function(c){var p=prog[c.id]||{t:0,ok:0},pc=p.t?Math.round(100*p.ok/p.t):0,co=CO[c.id]||['#1b5fc4','#4aa3ff'];
+  var CO={explog:['#117a65','#76d7c4'],suites:['#1b5fc4','#4aa3ff'],fonc:['#1e8449','#58d68d'],comp:['#8e44ad','#c39bd3'],prob:['#d35400','#f5b041'],integ:['#7d3c98','#d7bde2'],diff:['#b9770e','#f8c471'],stat:['#0e6655','#45b39d'],lim:['#7b241c','#f1948a']};var OR=['suites','fonc','explog','comp','prob','integ','diff','stat','lim'];ENGINE.CH.slice().sort(function(a,b){return OR.indexOf(a.id)-OR.indexOf(b.id)}).forEach(function(c){var p=prog[c.id]||{t:0,ok:0},pc=p.t?Math.round(100*p.ok/p.t):0,co=CO[c.id]||['#1b5fc4','#4aa3ff'];
    h+='<button class="fcard" data-ch="'+c.id+'" style="--c1:'+co[0]+';--c2:'+co[1]+'"><span class="ico">'+c.ico+'</span><b>'+c.nom+'</b><small>'+(p.t?p.ok+' bonnes réponses sur '+p.t+' ('+pc+' %)':'Pas encore commencé')+'</small><div class="bar"><i style="width:'+pc+'%"></i></div></button>'});
   h+='</div>';
  }
