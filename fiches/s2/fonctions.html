@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Étude de fonctions – Fiche de révision S2</title>
+<style>:root{--c1:#1e8449;--c2:#58d68d;--soft:#eafaf1}
+
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}
+.hero h1{margin:6px 0 4px;font-size:1.5rem}
+.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.back{display:inline-block;margin:10px 0;color:var(--c1);text-decoration:none;font-weight:600}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}
+.box ul{margin:.3em 0 .2em 1.1em;padding:0}
+.box li{margin:.25em 0}
+.formula{background:var(--soft);border-radius:10px;padding:8px 12px;margin:8px 0;font-family:Georgia,"Times New Roman",serif;font-size:1.02rem}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}
+.ex{border-left-color:#16a085}.ex h2{color:#16a085}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+</style></head><body>
+<header class="hero"><div class="ico">📊</div><h1>Étude de fonctions</h1><p>Fiche de révision · Série S2 · Mathématiques</p></header>
+<main>
+<a class="back" href="index.html">← Toutes les fiches S2</a>
+<section class="box"><h2>Dans les sujets du bac (2019–2026)</h2><ul><li>Partie B du problème (sur 10 points chaque année) : étude d'une fonction avec ln et exp.</li><li>Limites en +∞, −∞ et aux bornes du domaine, asymptotes (horizontale, oblique, verticale), position de la courbe par rapport à une asymptote.</li><li>Continuité et dérivabilité en un point, avec interprétation graphique des demi-tangentes.</li><li>Équation f(x) = 0 : une seule solution α, encadrée par la méthode de la valeur intermédiaire.</li><li>Partie C : bijection réciproque, courbe de f<sup>−1</sup>, puis aire d'une partie du plan.</li></ul></section>
+<section class="box"><h2>À retenir : limites usuelles</h2><div class="formula">lim (ln x)/x = 0 (x → +∞) ; lim e<sup>x</sup>/x = +∞ (x → +∞) ; lim x e<sup>x</sup> = 0 (x → −∞)</div><div class="formula">lim (e<sup>x</sup> − 1)/x = 1 (x → 0) ; lim ln(1 + x)/x = 1 (x → 0)</div></section>
+<section class="box"><h2>Asymptotes</h2><ul><li>Asymptote horizontale y = L si lim f(x) = L (en +∞ ou −∞).</li><li>Asymptote verticale x = a si f(x) tend vers ±∞ quand x tend vers a.</li><li>Asymptote oblique y = ax + b si lim [f(x) − (ax + b)] = 0 ; on calcule d'abord a = lim f(x)/x, puis b = lim [f(x) − ax].</li><li>Position : le signe de f(x) − (ax + b) indique si la courbe est au-dessus ou au-dessous de l'asymptote.</li></ul></section>
+<section class="box"><h2>Dérivabilité en un point</h2><div class="formula">f′<sub>d</sub>(a) = lim (f(x) − f(a)) / (x − a) quand x → a par valeurs supérieures ; idem à gauche</div><ul><li>Si les deux nombres dérivés sont égaux : la courbe admet une tangente en a.</li><li>Sinon : point anguleux, avec deux demi-tangentes de pentes différentes.</li></ul></section>
+<section class="box"><h2>Dérivées utiles</h2><div class="formula">(e<sup>u</sup>)′ = u′ e<sup>u</sup> ; (ln u)′ = u′ / u ; (uv)′ = u′v + uv′ ; (u/v)′ = (u′v − uv′) / v²</div></section>
+<section class="box"><h2>Théorème : une seule solution</h2><ul><li>Si f est continue et strictement monotone sur un intervalle [a ; b] avec f(a) · f(b) &lt; 0, l'équation f(x) = 0 admet une solution unique α dans [a ; b].</li><li>Pour encadrer α : on calcule le signe de f aux bornes d'un intervalle plus petit.</li></ul></section>
+<section class="box"><h2>Bijection réciproque</h2><ul><li>f continue et strictement monotone sur I : f réalise une bijection de I sur f(I).</li><li>La réciproque f<sup>−1</sup> a le même sens de variation que f.</li><li>Les courbes de f et f<sup>−1</sup> sont symétriques par rapport à la droite y = x.</li></ul></section>
+<section class="box"><h2>Méthode : étude complète en 6 étapes</h2><ul><li>1. Domaine de définition et bornes ; limites aux bornes.</li><li>2. Dérivée f′ et son signe.</li><li>3. Tableau de variations (avec les limites et les valeurs remarquables).</li><li>4. Asymptotes et position de la courbe par rapport à elles.</li><li>5. Points particuliers (intersections avec les axes, solutions encadrées).</li><li>6. Tracé de la courbe avec ses asymptotes.</li></ul></section>
+<section class="box ex"><h2>Exemple résolu</h2><ul><li>f(x) = x e<sup>−x</sup> sur ℝ. Limite en +∞ : x e<sup>−x</sup> → 0, donc y = 0 est une asymptote horizontale.</li><div class="formula">f′(x) = (1 − x) e<sup>−x</sup> ; f′(x) &gt; 0 si x &lt; 1, f′(x) &lt; 0 si x &gt; 1</div><li>Maximum : f(1) = 1/e ; limite en −∞ : f(x) → −∞.</li></ul></section>
+<section class="box piege"><h2>Pièges</h2><ul><li>Confondre une limite infinie (asymptote verticale ou pas d'asymptote) et une limite finie (asymptote horizontale).</li><li>Oublier de vérifier que f(x) − (ax + b) tend bien vers 0 avant de conclure à une asymptote oblique.</li><li>Dériver à gauche et à droite sans vérifier les deux égalités, ou oublier le domaine de définition.</li></ul></section>
+<p class="foot">Fiche rédigée par Claude (IA) d'après les sujets du bac S2 consultés (2019, 2021, 2023, 2024, 2025, 2026) et le programme de terminale ; à relire et à compléter avec votre professeur.</p>
+</main></body></html>
