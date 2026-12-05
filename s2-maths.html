@@ -227,7 +227,7 @@ function home(){
  }
  app.innerHTML=h;
  [].forEach.call(app.querySelectorAll(".tab"),function(b){b.onclick=function(){tab=b.getAttribute("data-t");store.set("bacs2tab",tab);home()}});
- [].forEach.call(app.querySelectorAll(".ch[data-ch]"),function(b){b.onclick=function(){start(b.getAttribute("data-ch"))}});
+ [].forEach.call(app.querySelectorAll("[data-ch]"),function(b){b.onclick=function(){start(b.getAttribute("data-ch"))}});
 }
 function start(ch){
  var qs=ENGINE.session(ch,10,Math.random),i=0,score=0,name=ENGINE.CH.filter(function(c){return c.id===ch})[0].nom;
