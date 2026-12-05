@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathématiques S1 – Bac Sénégal</title>
+<meta name="theme-color" content="#1b3a6b">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e08a00;--ok:#1a7f4b;--ko:#b3261e;--line:#dbe1ee}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--ok:#4cc38a;--ko:#ff8a80;--line:#2b3858}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--pri);color:#fff;padding:18px 16px}
+@media (prefers-color-scheme:dark){header{background:#1b2a4a;color:#e8edf8}}
+header h1{margin:0;font-size:1.25rem}
+header p{margin:4px 0 0;font-size:.9rem;opacity:.9}
+main{max-width:760px;margin:0 auto;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.ch{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.ch:hover,.ch:focus-visible{border-color:var(--acc);outline:none}
+.ch b{display:block;font-size:1.02rem}
+.ch small{color:var(--mut)}
+.bar{height:6px;background:var(--line);border-radius:4px;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ok)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:12px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--mut);font-size:.9rem}
+.q{font-size:1.1rem;margin:10px 0}
+.ans{display:flex;gap:8px;flex-wrap:wrap}
+input{flex:1;min-width:140px;font:inherit;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+button.b{font:inherit;padding:11px 16px;border-radius:10px;border:0;background:var(--pri);color:#fff;cursor:pointer}
+@media (prefers-color-scheme:dark){button.b{background:var(--acc);color:#111}}
+button.g{background:transparent;color:var(--pri);border:1px solid var(--line)}
+.res{margin-top:12px;padding:10px 12px;border-radius:10px;font-weight:600}
+.res.ok{background:rgba(26,127,75,.12);color:var(--ok)}
+.res.ko{background:rgba(179,38,30,.12);color:var(--ko)}
+.sol{margin-top:10px;padding:10px 12px;border-left:4px solid var(--acc);background:var(--bg);border-radius:6px}
+.sol p{margin:.3em 0}
+.hint{color:var(--mut);font-size:.88rem}
+.back{margin:0 0 4px;background:none;border:0;color:var(--pri);font:inherit;cursor:pointer;padding:6px 0}
+footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
+.big{font-size:2rem;font-weight:700;margin:6px 0}
+.tabs{display:flex;gap:8px;margin:0 0 14px}
+.tab{flex:1;padding:12px 8px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.tab.t-ann.on{background:#1a7f4b;border-color:#1a7f4b;color:#fff}
+.tab.t-ent.on{background:#1b5fc4;border-color:#1b5fc4;color:#fff}
+.tab.t-ann{border-color:#1a7f4b}.tab.t-ent{border-color:#1b5fc4}.tab.t-fic.on{background:#8a5a00;border-color:#8a5a00;color:#fff}.tab.t-fic{border-color:#8a5a00}
+.ann{display:block;text-decoration:none;border-left:6px solid #1a7f4b;padding:18px}
+.ann b{font-size:1.15rem}
+.grid .ch{border-top:4px solid #1b5fc4}
+.by{margin-top:12px;font-weight:600;color:var(--ink)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:10px}.fcard{display:block;text-decoration:none;color:#fff;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 2px 6px rgba(20,30,60,.15)}.fcard .ico{display:block;font-size:2rem}.fcard b{display:block;font-size:1.02rem;margin-top:6px}.fcard small{opacity:.9}#annf{display:block;width:100%;border:0;min-height:700px;margin-top:6px}
+.fcard{display:block;width:100%;border:none;font:inherit;text-align:left;cursor:pointer;color:#fff;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 2px 6px rgba(20,30,60,.15)}.fcard .ico{display:block;font-size:2rem}.fcard b{display:block;font-size:1.02rem;margin-top:6px}.fcard small{display:block;color:#fff;opacity:.92}.fcard .bar{background:rgba(255,255,255,.35);margin-top:8px}.fcard .bar i{background:#fff}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:10px}.fcard{display:block;text-decoration:none;color:#fff;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 2px 6px rgba(20,30,60,.15)}.fcard .ico{display:block;font-size:2rem}.fcard b{display:block;font-size:1.02rem;margin-top:6px}.fcard small{opacity:.9}#annf{display:block;width:100%;border:0;min-height:700px;margin-top:6px}
+</style>
+</head>
+<body>
+<header><h1>Bac S1 Sénégal – Mathématiques</h1><p>Baccalauréat du Sénégal · annales et fiches de révision</p></header><p style="max-width:760px;margin:10px auto 0;padding:0 16px"><a class="back" href="s1.html">← Matières de la série S1</a></p>
+<main id="app"></main>
+<footer>Fiches rédigées par Claude (IA) à partir des sujets du Bac S1 consultés ; à relire et à compléter avec votre professeur. Les annales sont les épreuves du Bac S1 avec leurs corrigés lorsqu'ils sont disponibles.</footer>
+<script>
+function fitF(f){function s(){try{f.style.height=f.contentDocument.documentElement.scrollHeight+'px'}catch(e){}}s();setInterval(s,800)}
+var store={get:function(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+var app=document.getElementById('app');
+var tab=store.get("bacs1tab")||"ann";
+function home(){
+ var h='<div class="tabs"><button class="tab t-ann'+(tab==="ann"?' on':'')+'" data-t="ann">📄 Annales du Bac</button><button class="tab t-fic'+(tab==="fic"?' on':'')+'" data-t="fic">📚 Fiches de révision</button></div>';
+ if(tab==="ann"){
+  h+='<iframe id="annf" src="sujets.html?ser=s1&amp;embed=1" onload="fitF(this)"></iframe>';
+ }else{
+  h+='<p class="hint">Une fiche par leçon : l\'essentiel du cours, les formules, les théorèmes à retenir, des exemples résolus et des schémas.</p><div class="fgrid">'+'<a class="fcard" href="fiches/s1/geometrie-espace.html" style="--c1:#154360;--c2:#5dade2"><span class="ico">🧊</span><b>Géométrie dans l\'espace</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/arithmetique.html" style="--c1:#7d6608;--c2:#f4d03f"><span class="ico">🔢</span><b>Arithmétique</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/suites-probas.html" style="--c1:#a04000;--c2:#f0b27a"><span class="ico">🎯</span><b>Suites et probabilités</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/fonctions.html" style="--c1:#1e8449;--c2:#58d68d"><span class="ico">📊</span><b>Étude de fonctions</b><small>Fiche · Série S1</small></a><a class="fcard" href="fiches/s1/transformations.html" style="--c1:#6c3483;--c2:#bb8fce"><span class="ico">🔷</span><b>Complexes et transformations</b><small>Fiche · Série S1</small></a>'+'</div>';
+ }
+ app.innerHTML=h;
+ [].forEach.call(app.querySelectorAll(".tab"),function(b){b.onclick=function(){tab=b.getAttribute("data-t");store.set("bacs1tab",tab);home()}});
+}
+home();
+</script>
+</body>
+</html>
