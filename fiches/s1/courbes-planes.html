@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Courbes planes – Fiche de révision S1</title>
+<style>:root{--c1:#922b21;--c2:#ec7063;--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:#fff;border-radius:14px;padding:14px 16px;margin:14px 0;box-shadow:0 1px 4px rgba(20,30,60,.08)}.box h2{margin:0 0 8px;font-size:1.1rem;color:var(--c1)}
+.formula{background:#fdf2f0;border-left:4px solid var(--c1);padding:10px 12px;border-radius:8px;margin:8px 0;font-family:Georgia,serif}
+.thm{background:#eef0ff;border:2px solid #3949ab;border-radius:12px;padding:12px 14px;margin:12px 0}.thm b{color:#283593}
+.ex{background:#eaf7ee;border-left:4px solid #1e8449;padding:10px 12px;border-radius:8px;margin:10px 0}
+.piege{background:#fdecea;border-left:4px solid #c0392b;padding:10px 12px;border-radius:8px;margin:10px 0}
+.fig{text-align:center;margin:10px 0}.fig svg{max-width:100%;height:auto}.cap{font-size:.9rem;color:var(--mut)}
+table{border-collapse:collapse;width:100%;margin:8px 0}td,th{border:1px solid #d6dbe8;padding:6px 8px;text-align:left}th{background:#fdf2f0}
+footer{color:var(--mut);font-size:.85rem;padding:0 16px 30px;max-width:820px;margin:0 auto}
+a.back{display:inline-block;margin:10px 16px 0;color:var(--c1)}
+</style></head><body>
+<div class="hero"><div class="ico">🔶</div><h1>Courbes planes</h1><p>Parabole, ellipse, hyperbole et courbes paramétrées.</p></div>
+<a class="back" href="../../s1-maths.html">← Retour aux maths S1</a>
+<main>
+<section class="box"><h2>1. La parabole</h2>
+<div class="formula">Parabole d'équation y = ax² (a ≠ 0) : sommet O, axe (Oy).<br>Foyer F(0 ; 1/(4a)), directrice y = −1/(4a).</div>
+<div class="ex"><b>Exemple.</b> y = 2x² : F(0 ; 1/8) et la directrice est y = −1/8.</div>
+</section>
+<section class="box"><h2>2. L'ellipse</h2>
+<div class="formula">Ellipse x²/a² + y²/b² = 1, avec a &gt; b &gt; 0.<br>Sommets (±a ; 0) et (0 ; ±b). Foyers F(±c ; 0) avec c² = a² − b².<br>Excentricité e = c/a, avec 0 &lt; e &lt; 1.</div>
+<div class="thm"><b>Propriété.</b> Un point M appartient à l'ellipse si et seulement si MF + MF′ = 2a, où F et F′ sont les deux foyers.</div>
+<div class="ex"><b>Exemple.</b> x²/25 + y²/9 = 1 : a = 5, b = 3, c = √(25 − 9) = 4. Les foyers sont (±4 ; 0) et e = 4/5 = 0,8.</div>
+</section>
+<section class="box"><h2>3. L'hyperbole</h2>
+<div class="formula">Hyperbole x²/a² − y²/b² = 1.<br>Foyers F(±c ; 0) avec c² = a² + b² (attention : ici c est plus grand que a).<br>Asymptotes : y = ±(b/a)x.</div>
+<div class="piege"><b>Piège.</b> Pour l'ellipse, c² = a² − b² ; pour l'hyperbole, c² = a² + b². Ne confondez pas les deux formules.</div>
+<div class="ex"><b>Exemple.</b> x²/9 − y²/16 = 1 : a = 3, b = 4, c = √25 = 5. Les asymptotes sont y = ±(4/3)x.</div>
+</section>
+<section class="box"><h2>4. Courbes paramétrées</h2>
+<div class="formula">Une courbe est donnée par x = f(t), y = g(t). Le vecteur dérivé est (f′(t) ; g′(t)), tangent à la courbe au point de paramètre t.</div>
+<div class="ex"><b>Exemple.</b> x = t, y = t² : on élimine t (y = x²), on obtient une parabole. Le vecteur dérivé est (1 ; 2t).</div>
+</section>
+<section class="box"><h2>5. Tableau de synthèse</h2>
+<table><tr><th>Courbe</th><th>Équation</th><th>Foyers</th><th>Relation clé</th></tr>
+<tr><td>Parabole</td><td>y = ax²</td><td>(0 ; 1/(4a))</td><td>directrice y = −1/(4a)</td></tr>
+<tr><td>Ellipse</td><td>x²/a² + y²/b² = 1</td><td>(±c ; 0)</td><td>c² = a² − b²</td></tr>
+<tr><td>Hyperbole</td><td>x²/a² − y²/b² = 1</td><td>(±c ; 0)</td><td>c² = a² + b²</td></tr></table>
+</section>
+</main>
+<footer>Fiche rédigée par Claude (IA) à partir du programme officiel de terminale S1 ; à relire et à compléter avec votre professeur.</footer>
+</body></html>
