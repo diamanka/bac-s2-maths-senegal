@@ -21,6 +21,7 @@ main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
 .ex{border-left-color:#16a085}.ex h2{color:#16a085}
 .foot{color:var(--mut);font-size:.85rem;margin-top:18px}
 @media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.thm{border-left-color:#d4a017;background:#fffbea}.thm h2{color:#9a7d0a}.thm b.t{color:#b03a2e}.thm b.d{color:#1b5fc4}.thm b.m{color:#1e8449}.hl{color:#1b5fc4;font-weight:700}
 </style></head><body>
 <header class="hero"><div class="ico">📊</div><h1>Étude de fonctions</h1><p>Fiche de révision · Série S2 · Mathématiques</p></header>
 <main>
@@ -34,6 +35,7 @@ main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
 <section class="box"><h2>Bijection réciproque</h2><ul><li>f continue et strictement monotone sur I : f réalise une bijection de I sur f(I).</li><li>La réciproque f<sup>−1</sup> a le même sens de variation que f.</li><li>Les courbes de f et f<sup>−1</sup> sont symétriques par rapport à la droite y = x.</li></ul></section>
 <section class="box"><h2>Méthode : étude complète en 6 étapes</h2><ul><li>1. Domaine de définition et bornes ; limites aux bornes.</li><li>2. Dérivée f′ et son signe.</li><li>3. Tableau de variations (avec les limites et les valeurs remarquables).</li><li>4. Asymptotes et position de la courbe par rapport à elles.</li><li>5. Points particuliers (intersections avec les axes, solutions encadrées).</li><li>6. Tracé de la courbe avec ses asymptotes.</li></ul></section>
 <section class="box ex"><h2>Exemple résolu</h2><ul><li>f(x) = x e<sup>−x</sup> sur ℝ. Limite en +∞ : x e<sup>−x</sup> → 0, donc y = 0 est une asymptote horizontale.</li><div class="formula">f′(x) = (1 − x) e<sup>−x</sup> ; f′(x) &gt; 0 si x &lt; 1, f′(x) &lt; 0 si x &gt; 1</div><li>Maximum : f(1) = 1/e ; limite en −∞ : f(x) → −∞.</li></ul></section>
+<section class="box thm"><h2>Théorèmes à retenir</h2><ul><li><b class="t">Théorème des valeurs intermédiaires</b> : une fonction continue sur [a ; b] prend au moins une fois toute valeur comprise entre f(a) et f(b).</li><li><b class="t">Théorème de la bijection</b> : si f est continue et strictement monotone sur [a ; b], l'équation f(x) = k a une solution unique dans [a ; b] pour tout k entre f(a) et f(b).</li><li><b class="d">Dérivée de la réciproque</b> : si f est dérivable et f′ ne s'annule pas, (f⁻¹)′(y) = 1 / f′(f⁻¹(y)).</li><li><b class="m">Croissances comparées</b> : xⁿ e⁻ˣ → 0 et ln(x)/x → 0 quand x → +∞.</li></ul></section>
 <section class="box piege"><h2>Pièges</h2><ul><li>Confondre une limite infinie (asymptote verticale ou pas d'asymptote) et une limite finie (asymptote horizontale).</li><li>Oublier de vérifier que f(x) − (ax + b) tend bien vers 0 avant de conclure à une asymptote oblique.</li><li>Dériver à gauche et à droite sans vérifier les deux égalités, ou oublier le domaine de définition.</li></ul></section>
 <p class="foot">Fiche rédigée par Claude (IA) d'après les sujets du bac S2 consultés (2019, 2021, 2023, 2024, 2025, 2026) et le programme de terminale ; à relire et à compléter avec votre professeur.</p>
 </main></body></html>
