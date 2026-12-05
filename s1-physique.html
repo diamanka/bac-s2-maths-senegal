@@ -3,38 +3,88 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sciences Physiques S1 – Annales Bac Sénégal</title>
+<title>Annales Sciences Physiques – Annales Bac Sénégal</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="theme-color" content="#1b3a6b">
 <style>
-:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e08a00;--ok:#1a7f4b;--line:#dbe1ee}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--ok:#4cc38a;--line:#2b3858}}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-header{background:var(--pri);color:#fff;padding:18px 16px}header h1{margin:0;font-size:1.3rem}header p{margin:4px 0 0;opacity:.9;font-size:.92rem}
-main{max-width:760px;margin:0 auto;padding:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
-.ch{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;color:inherit;text-decoration:none;border-top:4px solid #1b5fc4}
-a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
-.ch b{display:block;font-size:1.05rem}.ch small{color:var(--mut)}
-.ch.off{opacity:.55;border-top-color:var(--line)}
-.tag{display:inline-block;font-size:.78rem;color:var(--mut);margin-top:6px}
-.back{color:var(--pri);text-decoration:none;font-size:.95rem}
-.hint{color:var(--mut);font-size:.9rem}
-footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
+:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e08a00;--ok:#1a7f4b;--line:#dbe1ee;--warn:#fff4dc;--warnink:#7a4b00}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--line:#2b3858;--warn:#3a2e12;--warnink:#ffd58a}}
+*{box-sizing:border-box}body{margin:0;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--pri);color:#fff;padding:18px 16px}header h1{margin:0;font-size:1.25rem}header p{margin:4px 0 0;font-size:.9rem;opacity:.9}
+main{max-width:900px;margin:0 auto;padding:16px}
+.back{margin:0 0 8px;background:none;border:0;color:var(--pri);font:inherit;cursor:pointer;padding:6px 0;text-decoration:none;display:inline-block}
+.tabs{display:flex;gap:8px;margin:0 0 14px}
+.tab{flex:1;padding:12px 8px;border:2px solid var(--pri);border-radius:12px;background:var(--card);color:var(--pri);font:inherit;font-weight:700;cursor:pointer}
+.tab.on{background:var(--pri);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.yr{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--ok);border-radius:14px;padding:14px;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.yr b{display:block;font-size:1.1rem}.yr small{color:var(--mut)}
+.yr.off{border-left-color:var(--line);opacity:.6;cursor:default}
+.okc{color:var(--ok);font-weight:600}
+iframe{display:block;width:100%;height:78vh;border:1px solid var(--line);border-radius:10px;background:var(--card);margin:10px 0}
+button.b{background:var(--pri);color:#fff;border:0;border-radius:10px;padding:12px 18px;font:inherit;cursor:pointer;margin-top:8px}
+.note{background:var(--card);border-left:4px solid var(--acc);padding:10px 12px;border-radius:8px;color:var(--mut);font-size:.92rem}
+.warn{background:var(--warn);color:var(--warnink);border-radius:10px;padding:10px 14px;font-size:.92rem;margin:12px 0}
+h2{font-size:1.15rem;margin:18px 0 4px;color:var(--pri)}
+a{color:var(--pri)}
+footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
 </style>
 </head>
 <body>
-<header><h1>Sciences Physiques · Série S1</h1><p>Sujets et corrigés officiels, par session et par groupe.</p></header>
-<main>
-<p><a class="back" href="s1.html">← Matières de la série S1</a></p>
-<div class="grid">
-<a class="ch" href="sujet.html?t=Sujet%20·%202026%20·%201er%20groupe&amp;s=physique/s1/2026_g1_sujet.pdf&amp;c=physique/s1/2026_g1_corrige_bac_s1.pdf&amp;r=s1-physique.html"><b>Sujet · 2026 · 1er groupe</b><small>Sujet et corrigé, sur la même page.</small></a>
-<a class="ch" href="sujet.html?t=Sujet%20·%202025%20·%201er%20groupe&amp;s=physique/s1/2025_g1_sujet.pdf&amp;c=physique/s1/2025_g1_corrige.pdf&amp;r=s1-physique.html"><b>Sujet · 2025 · 1er groupe</b><small>Sujet et corrigé, sur la même page.</small></a>
-</div>
-</main>
-<footer>Les sujets et corrigés proviennent de l'Office du Baccalauréat (officedubac.sn).</footer>
-<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(function(){});}</script>
+<header><h1 id="htitle">Annales Sciences Physiques</h1><p id="hsub">Baccalauréat du Sénégal · lisez le sujet, puis demandez la correction</p></header>
+<main id="app"></main>
+<footer id="foot"></footer>
+<script>
+var DATA={"s2": [{"g": 1, "y": 2026, "s": "physique/s2/2026_g1_sujet.pdf", "c": "physique/s2/2026_g1_corrige.pdf", "n": "Sujet et corrigé officiels de l'Office du Baccalauréat, publiés sur officedubac.sn. Mon corrigé rédigé, vérifié par calcul : <a href=\"s2-physique-corriges.html#c2026\">ici</a> (NON OFFICIEL)."}, {"g": 1, "y": 2025, "s": "physique/s2/2025_g1_sujet.pdf", "c": "physique/s2/2025_g1_corrige.pdf", "n": "Sujet et corrigé officiels de l'Office du Baccalauréat (épreuve 2025GS27NA0133), publiés sur officedubac.sn. Mon corrigé rédigé, vérifié par calcul : <a href=\"s2-physique-corriges.html#c2025\">ici</a> (NON OFFICIEL)."}, {"g": 1, "y": 2016, "s": "physique/s2/archives/sujet-2016-g1.pdf", "n": "En-tête officiel ; non vérifié en ligne (source : cisse-doro / ndongochem, non officielle)."}, {"g": 1, "y": 2015, "s": "physique/s2/archives/sujet-2015-g1.pdf", "n": "En-tête officiel ; non vérifié en ligne (source : cisse-doro / ndongochem, non officielle)."}, {"g": 1, "y": 2014, "s": "physique/s2/archives/sujet-2014-g1.pdf", "n": "En-tête officiel ; non vérifié en ligne (source : cisse-doro / ndongochem, non officielle). Corrigé non vérifié.", "c": "physique/s2/archives/corrige-2014-g1.pdf", "cn": 1}, {"g": 1, "y": 2013, "s": "physique/s2/archives/sujet-2013-g1.pdf", "n": "En-tête officiel ; non vérifié en ligne (source : cisse-doro / ndongochem, non officielle). Corrigé non vérifié.", "c": "physique/s2/archives/corrige-2013-g1.pdf", "cn": 1}, {"g": 1, "y": 2012, "s": "physique/s2/archives/sujet-2012-g1.pdf", "n": "En-tête officiel ; non vérifié en ligne (source : cisse-doro / ndongochem, non officielle). Corrigé non vérifié.", "c": "physique/s2/archives/corrige-2012-g1.pdf", "cn": 1}, {"g": 1, "y": 2011, "s": "physique/s2/archives/sujet-2011-g1.pdf", "n": "En-tête officiel ; non vérifié en ligne (source : cisse-doro / ndongochem, non officielle). Corrigé : format différent de l'en-tête officiel, non vérifié.", "c": "physique/s2/archives/corrige-2011-g1.pdf", "cn": 1}, {"g": 1, "y": 2010, "s": "physique/s2/archives/sujet-2010-g1.pdf", "n": "En-tête officiel ; non vérifié en ligne (source : cisse-doro / ndongochem, non officielle). Corrigé : format différent de l'en-tête officiel, non vérifié.", "c": "physique/s2/archives/corrige-2010-g1.pdf", "cn": 1}, {"g": 1, "y": 2009, "s": "physique/s2/archives/sujet-2009-g1.pdf", "n": "En-tête officiel ; non vérifié en ligne (source : cisse-doro / ndongochem, non officielle). Corrigé : format différent de l'en-tête officiel, non vérifié.", "c": "physique/s2/archives/corrige-2009-g1.pdf", "cn": 1}, {"g": 1, "y": 2008, "s": "physique/s2/archives/sujet-2008-g1.pdf", "n": "En-tête officiel ; non vérifié en ligne (source : cisse-doro / ndongochem, non officielle). Corrigé non vérifié.", "c": "physique/s2/archives/corrige-2008-g1.pdf", "cn": 1}, {"g": 1, "y": 2007, "s": "physique/s2/archives/sujet-2007-g1.pdf", "n": "En-tête officiel ; non vérifié en ligne (source : cisse-doro / ndongochem, non officielle)."}, {"g": 1, "y": 2006, "s": "physique/s2/archives/sujet-2006-g1.pdf", "n": "En-tête officiel ; non vérifié en ligne (source : cisse-doro / ndongochem, non officielle)."}, {"g": 2, "y": 2024, "s": "physique/s2/2024_g2_sujet.pdf", "c": "physique/s2/2024_g2_corrige.pdf", "n": "2e groupe. Sujet et corrigé officiels, publiés sur officedubac.sn."}], "s1": [{"g": 1, "y": 2026, "s": "physique/s1/2026_g1_sujet.pdf", "c": "physique/s1/2026_g1_corrige_bac_s1.pdf", "n": "Sujet et corrigé officiels de l'Office du Baccalauréat, publiés sur officedubac.sn."}, {"g": 1, "y": 2025, "s": "physique/s1/2025_g1_sujet.pdf", "c": "physique/s1/2025_g1_corrige.pdf", "n": "Sujet et corrigé officiels de l'Office du Baccalauréat (épreuve 2025GS18NA0123), publiés sur officedubac.sn."}]};
+var SER=/s1/i.test(location.pathname)?"s1":"s2";
+var G=1;
+var app=document.getElementById("app");
+function L(){return DATA[SER].filter(function(e){return e.g===G})}
+function syncHeader(){
+  var t=SER==="s1"?"Annales du Bac S1 Sénégal – Sciences Physiques":"Annales du Bac S2 Sénégal – Sciences Physiques";
+  document.getElementById("htitle").textContent=t;
+  document.title=t;
+  document.getElementById("hsub").textContent=SER==="s1"?"Baccalauréat du Sénégal, série S1 · lisez le sujet, puis demandez la correction":"Baccalauréat du Sénégal, série S2 · sujets de 2006 à 2026, puis demandez la correction";
+  document.getElementById("foot").innerHTML=SER==="s1"?"Sujets et corrigés de l'Office du Baccalauréat (UCAD, Dakar), publiés sur officedubac.sn.":"Sujets et corrigés de l'Office du Baccalauréat (UCAD, Dakar) pour 2024 à 2026, publiés sur officedubac.sn. Les sujets de 2006 à 2016 et les corrigés de 2008 à 2014 viennent d'autres sites : ils ne sont pas vérifiés en ligne.";
+}
+function home(){
+  syncHeader();
+  var h='<a class="back" href="'+(SER==="s1"?"s1.html":"s2.html")+'">← Matières de la série '+(SER==="s1"?"S1":"S2")+'</a>';
+  var groups=SER==="s1"?[1]:[1,2];
+  h+='<div class="tabs">';
+  groups.forEach(function(g){h+='<button class="tab'+(G===g?' on':'')+'" data-g="'+g+'">'+(g===1?"1er groupe":"2ème groupe")+'</button>'});
+  h+='</div><div class="grid">';
+  L().forEach(function(e){
+    h+='<button class="yr" data-y="'+e.y+'"><b>'+e.y+'</b><small>'+(e.c?'<span class="okc">✓ Sujet + corrigé</span>':'Sujet seul')+'</small></button>';
+  });
+  h+='</div>';
+  app.innerHTML=h;
+  [].forEach.call(app.querySelectorAll("button.yr"),function(b){b.onclick=function(){show(+b.getAttribute("data-y"))}});
+  [].forEach.call(app.querySelectorAll("button.tab"),function(b){b.onclick=function(){G=+b.getAttribute("data-g");home()}});
+  window.scrollTo(0,0);
+}
+function show(y){
+  var e=L().filter(function(x){return x.y===y})[0];
+  var h='<button class="back" id="bk">← Toutes les années</button><h2>Sciences physiques – Bac '+y+(G===2?' (2ème groupe)':' (1er groupe)')+'</h2>';
+  if(e.n)h+='<p class="note">'+e.n+'</p>';
+  h+='<iframe src="'+e.s+'" title="Sujet '+y+'"></iframe>';
+  h+='<div id="corr">'+(e.c?'<button class="b" id="go">Je veux voir la correction</button>':'<div class="note"><b>Pas de correction disponible pour ce sujet.</b></div>')+'</div>';
+  app.innerHTML=h;
+  document.getElementById("bk").onclick=home;
+  window.scrollTo(0,0);
+  if(e.c){
+    document.getElementById("go").onclick=function(){
+      var z=document.getElementById("corr");
+      var w=e.cn?'<div class="warn"><b>NON OFFICIEL.</b> Ce corrigé n\'a pas été vérifié auprès de l\'Office du Baccalauréat. Il peut contenir des erreurs ; faites-le relire par votre professeur.</div>':'';
+      z.innerHTML='<h2>Correction – Bac '+y+'</h2>'+w+'<iframe src="'+e.c+'" title="Correction '+y+'"></iframe><button class="back" id="bk2">← Toutes les années</button>';
+      document.getElementById("bk2").onclick=home;
+      z.scrollIntoView();
+    };
+  }
+}
+home();
+</script>
 </body>
 </html>
