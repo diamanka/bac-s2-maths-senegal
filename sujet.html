@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sujet · Annales Bac Sénégal</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#1b3a6b">
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e08a00;--line:#dbe1ee;--warn:#fff4dc;--warnink:#7a4b00}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--line:#2b3858;--warn:#3a2e12;--warnink:#ffd58a}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header{background:var(--pri);color:#fff;padding:18px 16px}header h1{margin:0;font-size:1.3rem}
+main{max-width:900px;margin:0 auto;padding:16px}
+.back{color:var(--pri);text-decoration:none;font-size:.95rem}
+iframe{display:block;width:100%;height:78vh;border:1px solid var(--line);border-radius:10px;background:var(--card);margin:12px 0}
+button{background:var(--pri);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:1rem;cursor:pointer}
+.warn{background:var(--warn);color:var(--warnink);border-radius:10px;padding:10px 14px;font-size:.92rem;margin:12px 0}
+h2{font-size:1.15rem;margin:22px 0 4px;color:var(--pri)}
+</style>
+</head>
+<body>
+<header><h1 id="titre">Sujet</h1></header>
+<main>
+<p><a class="back" id="retour" href="#">← Retour</a></p>
+<iframe id="sujet" title="Sujet"></iframe>
+<div id="zone"></div>
+</main>
+<script>
+(function(){
+  var p = new URLSearchParams(location.search);
+  function ok(v){ return v && /^physique\/[A-Za-z0-9_\/.-]+\.pdf$/.test(v) && v.indexOf("..")<0; }
+  var s = p.get("s"), c = p.get("c"), t = p.get("t") || "Sujet";
+  var notOfficial = p.get("n") === "1";
+  document.getElementById("titre").textContent = t;
+  document.title = t + " · Annales Bac Sénégal";
+  document.getElementById("retour").href = p.get("r") || "s2-physique.html";
+  if (ok(s)) { document.getElementById("sujet").src = s; } else { document.getElementById("sujet").remove(); }
+  if (ok(c)) {
+    var btn = document.createElement("button");
+    btn.textContent = "Je veux voir la correction";
+    btn.onclick = function(){
+      var z = document.getElementById("zone");
+      z.innerHTML = "";
+      if (notOfficial) {
+        var w = document.createElement("div"); w.className = "warn";
+        w.innerHTML = "<b>NON OFFICIEL.</b> Ce corrigé ne vient pas de l'Office du Baccalauréat. Il peut contenir des erreurs ; faites-le relire par votre professeur.";
+        z.appendChild(w);
+      }
+      var h = document.createElement("h2"); h.textContent = "Correction"; z.appendChild(h);
+      var f = document.createElement("iframe"); f.src = c; f.title = "Correction"; z.appendChild(f);
+      f.scrollIntoView({behavior:"smooth"});
+      btn.remove();
+    };
+    document.querySelector("main").insertBefore(btn, document.getElementById("zone"));
+  }
+})();
+</script>
+</body>
+</html>
