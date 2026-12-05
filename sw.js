@@ -1,4 +1,4 @@
-var CACHE="bac-s2-v64";
+var CACHE="bac-s2-v65";
 var FILES=["./","index.html","manifest.json","icon-192.png","icon-512.png","sujets.html","s1.html","s2.html","s2-maths.html","s1-maths.html","s2-physique.html","s2-physique-corriges.html","s1-physique.html","sujet.html"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(FILES)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==CACHE}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
