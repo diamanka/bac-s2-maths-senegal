@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nombres complexes et transformations – Fiche de révision S1</title>
+<style>:root{--c1:#6c3483;--c2:#bb8fce;--soft:#f6eefa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}
+.hero h1{margin:6px 0 4px;font-size:1.5rem}
+.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.back{display:inline-block;margin:10px 0;color:var(--c1);text-decoration:none;font-weight:600}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}
+.box ul{margin:.3em 0 .2em 1.1em;padding:0}
+.box li{margin:.25em 0}
+.formula{background:var(--soft);border-radius:10px;padding:8px 12px;margin:8px 0;font-family:Georgia,"Times New Roman",serif;font-size:1.02rem}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}
+.ex{border-left-color:#16a085}.ex h2{color:#16a085}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+</style></head><body>
+<header class="hero"><div class="ico">🔷</div><h1>Nombres complexes et transformations</h1><p>Fiche de révision · Série S1 · Mathématiques</p></header>
+<main>
+<a class="back" href="index.html">← Toutes les fiches S1</a>
+<section class="box"><h2>Dans les sujets du bac (2025)</h2><ul><li>Complexes et transformations : réflexion par rapport à l'axe réel, homothétie, rotation, similitude directe.</li><li>Points invariants d'une transformation et ensemble de points définis par une distance.</li></ul></section>
+<section class="box"><h2>Écritures complexes</h2><ul><li>Translation de vecteur d : z′ = z + d.</li><li>Rotation de centre ω et d'angle θ : z′ − ω = e<sup>iθ</sup>(z − ω).</li><li>Homothétie de centre ω et de rapport k : z′ − ω = k(z − ω).</li><li>Réflexion d'axe réel : z′ = z̄.</li></ul></section>
+<section class="box"><h2>Similitudes directes</h2><div class="formula">z′ = az + b (a ≠ 0) : rapport |a|, angle arg(a), centre ω = b / (1 − a) si a ≠ 1</div><ul><li>Si |a| = 1 c'est une rotation ; si arg(a) = 0 c'est une homothétie.</li></ul></section>
+<section class="box"><h2>Points invariants</h2><ul><li>Un point invariant M vérifie z′ = z ; on résout l'équation az + b = z, ou bien on discute selon a et b.</li><li>Pour une transformation z′ = a z̄ + b : on sépare la partie réelle et la partie imaginaire pour obtenir un système.</li></ul></section>
+<section class="box"><h2>Méthode : ensemble de points</h2><ul><li>Traduire la condition par un module : |z − a| = r est un cercle de centre a et de rayon r.</li><li>Une condition sur un argument donne une demi-droite ou un segment.</li></ul></section>
+<section class="box ex"><h2>Exemple résolu</h2><ul><li>Dans le plan complexe, la rotation de centre ω = 1 et d'angle π/2 envoie z sur z′ = i(z − 1) + 1.</li><li>Le point A d'affixe 2 devient z′ = i(1) + 1 = 1 + i.</li></ul></section>
+<section class="box piege"><h2>Pièges</h2><ul><li>Oublier le conjugué dans une transformation qui n'est pas une similitude directe (réflexion, antidéplacement).</li><li>Confondre angle et argument : l'angle de la rotation est arg(e<sup>iθ</sup>) = θ.</li></ul></section>
+
+<p class="foot">Fiche rédigée par Claude (IA) à partir des sujets du bac S1 consultés (2023, 2024, 2025) et du programme de terminale ; à relire et à compléter avec votre professeur.</p>
+</main></body></html>

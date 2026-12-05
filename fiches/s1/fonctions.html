@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Étude de fonctions – Fiche de révision S1</title>
+<style>:root{--c1:#1e8449;--c2:#58d68d;--soft:#eafaf1}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}
+.hero h1{margin:6px 0 4px;font-size:1.5rem}
+.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.back{display:inline-block;margin:10px 0;color:var(--c1);text-decoration:none;font-weight:600}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}
+.box ul{margin:.3em 0 .2em 1.1em;padding:0}
+.box li{margin:.25em 0}
+.formula{background:var(--soft);border-radius:10px;padding:8px 12px;margin:8px 0;font-family:Georgia,"Times New Roman",serif;font-size:1.02rem}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}
+.ex{border-left-color:#16a085}.ex h2{color:#16a085}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+</style></head><body>
+<header class="hero"><div class="ico">📊</div><h1>Étude de fonctions</h1><p>Fiche de révision · Série S1 · Mathématiques</p></header>
+<main>
+<a class="back" href="index.html">← Toutes les fiches S1</a>
+<section class="box"><h2>Dans les sujets du bac (2023, 2025)</h2><ul><li>Problème : domaine de définition avec une racine carrée, limites aux bornes, maximum et tableau de variations.</li><li>Fonctions avec exponentielle et logarithme, suites u<sub>n</sub> = ln(…) et v<sub>n</sub> = f(u<sub>n</sub>) : limites.</li><li>Tracé des courbes C<sub>n</sub> pour plusieurs valeurs d'un paramètre entier n.</li></ul></section>
+<section class="box"><h2>Domaine et racine carrée</h2><ul><li>√(u) n'existe que si u ≥ 0 : résoudre cette inéquation pour trouver le domaine.</li><li>Pour f(x) = √(2 − e<sup>x</sup>), on a 2 − e<sup>x</sup> ≥ 0 si et seulement si x ≤ ln 2.</li></ul></section>
+<section class="box"><h2>Limites usuelles</h2><div class="formula">lim e<sup>x</sup> = +∞ (x → +∞) ; lim e<sup>x</sup> = 0 (x → −∞) ; lim ln x = −∞ (x → 0⁺)</div><div class="formula">lim (ln x)/x = 0 (x → +∞) ; lim x ln x = 0 (x → 0⁺)</div></section>
+<section class="box"><h2>Maximum et tableau de variations</h2><ul><li>Un maximum se trouve là où la dérivée s'annule et change de signe (de + à −).</li><li>On exprime la valeur du maximum en fonction du paramètre quand c'est demandé.</li></ul></section>
+<section class="box"><h2>Suite définie par une fonction</h2><ul><li>Si u<sub>n</sub> tend vers ℓ et f est continue en ℓ, alors f(u<sub>n</sub>) tend vers f(ℓ).</li><li>Exemple : u<sub>n</sub> = ln((2n + 1) / (n + 1)) tend vers ln 2, car (2n + 1)/(n + 1) tend vers 2.</li></ul></section>
+<section class="box"><h2>Méthode : étude complète</h2><ul><li>1. Domaine ; 2. limites aux bornes ; 3. dérivée et signe ; 4. tableau de variations ; 5. extremums ; 6. tracé.</li></ul></section>
+<section class="box ex"><h2>Exemple résolu</h2><ul><li>g(x) = x − ln x sur ]0 ; +∞[ : g′(x) = 1 − 1/x, négative sur ]0 ; 1[ et positive sur ]1 ; +∞[.</li><li>Minimum : g(1) = 1, donc g(x) ≥ 1 pour tout x &gt; 0.</li></ul></section>
+<section class="box piege"><h2>Pièges</h2><ul><li>Oublier le domaine de définition avant de dériver.</li><li>Confondre maximum et maximum local, et ne pas vérifier le signe de la dérivée sur tout l'intervalle.</li><li>Appliquer la limite d'une suite à une fonction sans vérifier la continuité.</li></ul></section>
+
+<p class="foot">Fiche rédigée par Claude (IA) à partir des sujets du bac S1 consultés (2023, 2024, 2025) et du programme de terminale ; à relire et à compléter avec votre professeur.</p>
+</main></body></html>

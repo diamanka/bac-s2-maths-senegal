@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arithmétique – Fiche de révision S1</title>
+<style>:root{--c1:#7d6608;--c2:#f4d03f;--soft:#fdf8e1}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}
+.hero h1{margin:6px 0 4px;font-size:1.5rem}
+.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.back{display:inline-block;margin:10px 0;color:var(--c1);text-decoration:none;font-weight:600}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}
+.box ul{margin:.3em 0 .2em 1.1em;padding:0}
+.box li{margin:.25em 0}
+.formula{background:var(--soft);border-radius:10px;padding:8px 12px;margin:8px 0;font-family:Georgia,"Times New Roman",serif;font-size:1.02rem}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}
+.ex{border-left-color:#16a085}.ex h2{color:#16a085}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+</style></head><body>
+<header class="hero"><div class="ico">🔢</div><h1>Arithmétique</h1><p>Fiche de révision · Série S1 · Mathématiques</p></header>
+<main>
+<a class="back" href="index.html">← Toutes les fiches S1</a>
+<section class="box"><h2>Dans les sujets du bac (2024, 2023)</h2><ul><li>PGCD de deux entiers, puis équation ax + by = c à résoudre dans ℤ × ℤ.</li><li>Vérifier qu'un couple est solution d'une équation de Bézout.</li><li>Bases de numération : écriture d'un nombre en base 7 ou 8, chiffres possibles, conversion en base dix.</li></ul></section>
+<section class="box"><h2>À retenir : PGCD et Bézout</h2><ul><li>Algorithme d'Euclide : on remplace (a ; b) par (b ; a mod b) jusqu'au reste nul ; le dernier reste non nul est le PGCD.</li><li>Théorème de Bézout : il existe u et v entiers tels que au + bv = pgcd(a ; b).</li></ul></section>
+<section class="box"><h2>Équation ax + by = c</h2><ul><li>Elle a des solutions dans ℤ × ℤ si et seulement si pgcd(a ; b) divise c.</li><li>Si (x₀ ; y₀) est une solution particulière et d = pgcd(a ; b), les solutions sont (x₀ + (b/d)k ; y₀ − (a/d)k), avec k dans ℤ.</li></ul></section>
+<section class="box"><h2>Théorème de Gauss</h2><div class="formula">Si a divise bc et pgcd(a ; b) = 1, alors a divise c.</div></section>
+<section class="box"><h2>Bases de numération</h2><div class="formula">N = a<sub>n</sub> b<sup>n</sup> + … + a<sub>1</sub> b + a<sub>0</sub>, avec 0 ≤ a<sub>k</sub> ≤ b − 1</div><ul><li>En base 8, les chiffres vont de 0 à 7 ; en base 7, de 0 à 6.</li></ul></section>
+<section class="box ex"><h2>Exemple résolu</h2><ul><li>Euclide : 104275 = 57370 + 46905 ; 57370 = 46905 + 10465 ; … ; le dernier reste non nul est 5, donc pgcd(57370 ; 104275) = 5.</li><li>Comme 5 divise 5, l'équation 57370x + 104275y = 5 admet des solutions.</li><li>Le couple (3059 ; −1683) vérifie 11474 × 3059 − 20855 × 1683 = 1 : c'est une solution particulière de l'équation 11474x + 20855y = 1.</li></ul></section>
+<section class="box piege"><h2>Pièges</h2><ul><li>Oublier de diviser par pgcd(a ; b) dans la formule générale des solutions.</li><li>Lire un chiffre hors de la base : en base 8, le chiffre 8 n'existe pas.</li><li>Confondre a mod b et le quotient de la division euclidienne.</li></ul></section>
+
+<p class="foot">Fiche rédigée par Claude (IA) à partir des sujets du bac S1 consultés (2023, 2024, 2025) et du programme de terminale ; à relire et à compléter avec votre professeur.</p>
+</main></body></html>
