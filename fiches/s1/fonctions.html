@@ -20,6 +20,7 @@ main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
 .ex{border-left-color:#16a085}.ex h2{color:#16a085}
 .foot{color:var(--mut);font-size:.85rem;margin-top:18px}
 @media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.thm{border-left-color:#d4a017;background:#fffbea}.thm h2{color:#9a7d0a}.thm b.t{color:#b03a2e}.thm b.d{color:#1b5fc4}.thm b.m{color:#1e8449}
 </style></head><body>
 <header class="hero"><div class="ico">📊</div><h1>Étude de fonctions</h1><p>Fiche de révision · Série S1 · Mathématiques</p></header>
 <main>
@@ -31,6 +32,8 @@ main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
 <section class="box"><h2>Suite définie par une fonction</h2><ul><li>Si u<sub>n</sub> tend vers ℓ et f est continue en ℓ, alors f(u<sub>n</sub>) tend vers f(ℓ).</li><li>Exemple : u<sub>n</sub> = ln((2n + 1) / (n + 1)) tend vers ln 2, car (2n + 1)/(n + 1) tend vers 2.</li></ul></section>
 <section class="box"><h2>Méthode : étude complète</h2><ul><li>1. Domaine ; 2. limites aux bornes ; 3. dérivée et signe ; 4. tableau de variations ; 5. extremums ; 6. tracé.</li></ul></section>
 <section class="box ex"><h2>Exemple résolu</h2><ul><li>g(x) = x − ln x sur ]0 ; +∞[ : g′(x) = 1 − 1/x, négative sur ]0 ; 1[ et positive sur ]1 ; +∞[.</li><li>Minimum : g(1) = 1, donc g(x) ≥ 1 pour tout x &gt; 0.</li></ul></section>
+<section class="box ex"><h2>Exemple supplémentaire : inégalité avec l'exponentielle</h2><ul><li>Montrer que eˣ ≥ x + 1 pour tout réel x.</li><li>On pose f(x) = eˣ − x − 1 : f′(x) = eˣ − 1, négative pour x &lt; 0 et positive pour x &gt; 0.</li><li>Donc f admet un minimum en 0, égal à f(0) = 0. Ainsi f(x) ≥ 0 pour tout x : eˣ ≥ x + 1.</li></ul></section>
+<section class="box thm"><h2>Théorèmes à retenir</h2><ul><li><b class="t">Théorème des valeurs intermédiaires</b> : une fonction continue sur [a ; b] prend toute valeur comprise entre f(a) et f(b).</li><li><b class="d">Dérivée et variations</b> : si f′ ≥ 0 sur un intervalle, f est croissante ; si f′ ≤ 0, f est décroissante.</li><li><b class="m">Croissances comparées</b> : lim<sub>x→+∞</sub> ln(x)/x = 0 et lim<sub>x→+∞</sub> eˣ/x = +∞.</li></ul></section>
 <section class="box piege"><h2>Pièges</h2><ul><li>Oublier le domaine de définition avant de dériver.</li><li>Confondre maximum et maximum local, et ne pas vérifier le signe de la dérivée sur tout l'intervalle.</li><li>Appliquer la limite d'une suite à une fonction sans vérifier la continuité.</li></ul></section>
 
 <p class="foot">Fiche rédigée par Claude (IA) à partir des sujets du bac S1 consultés (2023, 2024, 2025) et du programme de terminale ; à relire et à compléter avec votre professeur.</p>

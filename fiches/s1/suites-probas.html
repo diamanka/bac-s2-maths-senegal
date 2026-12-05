@@ -20,6 +20,7 @@ main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
 .ex{border-left-color:#16a085}.ex h2{color:#16a085}
 .foot{color:var(--mut);font-size:.85rem;margin-top:18px}
 @media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.thm{border-left-color:#d4a017;background:#fffbea}.thm h2{color:#9a7d0a}.thm b.t{color:#b03a2e}.thm b.d{color:#1b5fc4}.thm b.m{color:#1e8449}
 </style></head><body>
 <header class="hero"><div class="ico">🎯</div><h1>Suites et probabilités</h1><p>Fiche de révision · Série S1 · Mathématiques</p></header>
 <main>
@@ -28,6 +29,8 @@ main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
 <section class="box"><h2>À retenir : convergence</h2><ul><li>Une suite majorée et croissante, ou minorée et décroissante, converge.</li><li>Si u<sub>n+1</sub> = qu<sub>n</sub> + c avec |q| &lt; 1, la suite converge vers c / (1 − q).</li><li>Le quotient u<sub>n+1</sub> / u<sub>n</sub> (si u<sub>n</sub> &gt; 0) permet d'étudier les variations.</li></ul></section>
 <section class="box"><h2>Méthode : seuil sur une suite</h2><ul><li>Étudier le sens de variation de la suite.</li><li>Calculer quelques termes pour repérer le seuil.</li><li>Résoudre l'inéquation u<sub>n</sub> &gt; seuil en testant les valeurs entières de n.</li></ul></section>
 <section class="box ex"><h2>Exemple résolu</h2><ul><li>Le sujet 2025 étudie p<sub>n</sub> = n / 2<sup>n−1</sup> (n ≥ 3).</li><li>Quotient : p<sub>n+1</sub> / p<sub>n</sub> = (n + 1) / (2n) ≤ 1 pour n ≥ 1 : la suite est décroissante, et elle converge vers 0.</li><li>p<sub>12</sub> = 12 / 2048 ≈ 0,00586 &gt; 0,005 ; p<sub>13</sub> = 13 / 4096 ≈ 0,00317 &lt; 0,005 : la plus grande valeur est n = 12.</li></ul></section>
+<section class="box ex"><h2>Exemple supplémentaire : au moins un succès</h2><ul><li>Un événement a la probabilité 0,1 à chaque épreuve indépendante. Trouver le plus petit n tel que P(au moins un succès) ≥ 0,5.</li><li>On cherche 1 − 0,9ⁿ ≥ 0,5, soit 0,9ⁿ ≤ 0,5.</li><li>Pour n = 6 : 1 − 0,9⁶ ≈ 0,469 (insuffisant). Pour n = 7 : 1 − 0,9⁷ ≈ 0,522. Donc n = 7.</li></ul></section>
+<section class="box thm"><h2>Théorèmes à retenir</h2><ul><li><b class="t">Suite géométrique</b> : u<sub>n</sub> = u<sub>0</sub>qⁿ ; si |q| &lt; 1, la suite tend vers 0.</li><li><b class="d">Événement contraire</b> : P(au moins un succès) = 1 − P(aucun succès), ce qui donne 1 − qⁿ pour n épreuves indépendantes de probabilité d'échec q.</li><li><b class="m">Somme des termes d'une suite géométrique</b> : 1 + q + … + qⁿ = (1 − qⁿ⁺¹)/(1 − q) pour q ≠ 1.</li></ul></section>
 <section class="box piege"><h2>Pièges</h2><ul><li>Oublier de vérifier que la suite est bien définie pour tous les n du domaine (par exemple n ≥ 3).</li><li>Conclure à la convergence sans justifier (monotonie ou majoration).</li><li>Confondre la plus grande valeur de n et la plus petite valeur qui vérifie la condition.</li></ul></section>
 
 <p class="foot">Fiche rédigée par Claude (IA) à partir des sujets du bac S1 consultés (2023, 2024, 2025) et du programme de terminale ; à relire et à compléter avec votre professeur.</p>

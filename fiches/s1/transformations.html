@@ -20,6 +20,7 @@ main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
 .ex{border-left-color:#16a085}.ex h2{color:#16a085}
 .foot{color:var(--mut);font-size:.85rem;margin-top:18px}
 @media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.thm{border-left-color:#d4a017;background:#fffbea}.thm h2{color:#9a7d0a}.thm b.t{color:#b03a2e}.thm b.d{color:#1b5fc4}.thm b.m{color:#1e8449}
 </style></head><body>
 <header class="hero"><div class="ico">🔷</div><h1>Nombres complexes et transformations</h1><p>Fiche de révision · Série S1 · Mathématiques</p></header>
 <main>
@@ -30,6 +31,8 @@ main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
 <section class="box"><h2>Points invariants</h2><ul><li>Un point invariant M vérifie z′ = z ; on résout l'équation az + b = z, ou bien on discute selon a et b.</li><li>Pour une transformation z′ = a z̄ + b : on sépare la partie réelle et la partie imaginaire pour obtenir un système.</li></ul></section>
 <section class="box"><h2>Méthode : ensemble de points</h2><ul><li>Traduire la condition par un module : |z − a| = r est un cercle de centre a et de rayon r.</li><li>Une condition sur un argument donne une demi-droite ou un segment.</li></ul></section>
 <section class="box ex"><h2>Exemple résolu</h2><ul><li>Dans le plan complexe, la rotation de centre ω = 1 et d'angle π/2 envoie z sur z′ = i(z − 1) + 1.</li><li>Le point A d'affixe 2 devient z′ = i(1) + 1 = 1 + i.</li></ul></section>
+<section class="box ex"><h2>Exemple supplémentaire : homothétie</h2><ul><li>Déterminer l'image de 0 par l'homothétie z′ = 2z − 1.</li><li>Point fixe : z = 2z − 1 donne z = 1, donc le centre est ω = 1 (affixe 1).</li><li>Image de 0 : z′ = 2 × 0 − 1 = −1. Vérification : l'image de ω est ω ✓ ; le rapport est 2.</li></ul></section>
+<section class="box thm"><h2>Théorèmes à retenir</h2><ul><li><b class="t">Homothétie</b> : z′ = k z + b avec k réel non nul ; le centre ω vérifie ω = kω + b.</li><li><b class="d">Rotation</b> : z′ = a z + b avec |a| = 1 ; le centre est le point fixe de l'équation.</li><li><b class="m">Translation</b> : z′ = z + b, de vecteur d'affixe b.</li></ul></section>
 <section class="box piege"><h2>Pièges</h2><ul><li>Oublier le conjugué dans une transformation qui n'est pas une similitude directe (réflexion, antidéplacement).</li><li>Confondre angle et argument : l'angle de la rotation est arg(e<sup>iθ</sup>) = θ.</li></ul></section>
 
 <p class="foot">Fiche rédigée par Claude (IA) à partir des sujets du bac S1 consultés (2023, 2024, 2025) et du programme de terminale ; à relire et à compléter avec votre professeur.</p>
