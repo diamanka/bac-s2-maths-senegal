@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exponentielle et logarithme népérien – Fiche de révision S2</title>
+<style>:root{--c1:#16a085;--c2:#48c9b0;--soft:#e6f8f4}
+
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}
+.hero h1{margin:6px 0 4px;font-size:1.5rem}
+.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.back{display:inline-block;margin:10px 0;color:var(--c1);text-decoration:none;font-weight:600}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}
+.box ul{margin:.3em 0 .2em 1.1em;padding:0}
+.box li{margin:.25em 0}
+.formula{background:var(--soft);border-radius:10px;padding:8px 12px;margin:8px 0;font-family:Georgia,"Times New Roman",serif;font-size:1.02rem}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}
+.ex{border-left-color:#16a085}.ex h2{color:#16a085}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+</style></head><body>
+<header class="hero"><div class="ico">🌀</div><h1>Exponentielle et logarithme népérien</h1><p>Fiche de révision · Série S2 · Mathématiques</p></header>
+<main>
+<a class="back" href="index.html">← Toutes les fiches S2</a>
+<section class="box"><h2>Logarithme népérien ln</h2><ul><li>Défini sur ]0 ; +∞[ ; ln 1 = 0 ; ln e = 1 ; dérivée : (ln x)′ = 1/x.</li><div class="formula">ln(ab) = ln a + ln b &nbsp;·&nbsp; ln(a/b) = ln a − ln b &nbsp;·&nbsp; ln(a<sup>n</sup>) = n ln a</div><li>lim<sub>x→0⁺</sub> ln x = −∞ ; lim<sub>x→+∞</sub> ln x = +∞ ; lim<sub>x→+∞</sub> (ln x)/x = 0.</li></ul></section><section class="box"><h2>Exponentielle</h2><ul><li>Définie sur ℝ, toujours strictement positive ; (e<sup>x</sup>)′ = e<sup>x</sup>.</li><div class="formula">e<sup>a+b</sup> = e<sup>a</sup> e<sup>b</sup> &nbsp;·&nbsp; e<sup>−x</sup> = 1 / e<sup>x</sup> &nbsp;·&nbsp; e<sup>ln x</sup> = x &nbsp;·&nbsp; ln(e<sup>x</sup>) = x</div><li>lim<sub>x→−∞</sub> e<sup>x</sup> = 0 ; lim<sub>x→+∞</sub> e<sup>x</sup> = +∞.</li></ul></section><section class="box"><h2>Méthode : résoudre une équation</h2><ul><li>e<sup>x</sup> = a (avec a &gt; 0) ⇔ x = ln a.</li><li>Équation du type e<sup>2x</sup> + … : poser X = e<sup>x</sup>, résoudre en X, puis revenir à x (en gardant X &gt; 0).</li></ul></section><section class="box ex"><h2>Exemple résolu</h2><ul><li>Résoudre e<sup>2x</sup> − 3e<sup>x</sup> + 2 = 0. Avec X = e<sup>x</sup> : X² − 3X + 2 = 0, donc X = 1 ou X = 2.</li><div class="formula">Solutions : x = 0 ou x = ln 2</div></ul></section><section class="box piege"><h2>Pièges</h2><ul><li>ln(a + b) n'est pas ln a + ln b.</li><li>Oublier la condition x &gt; 0 pour ln x.</li><li>Oublier de vérifier X &gt; 0 après un changement de variable.</li></ul></section>
+<p class="foot">Fiche rédigée par Claude (IA) d'après le programme de mathématiques de la série S2 ; à relire et à compléter avec votre professeur.</p>
+</main></body></html>

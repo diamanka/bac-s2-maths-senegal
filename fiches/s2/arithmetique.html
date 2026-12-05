@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arithmétique – Fiche de révision S2</title>
+<style>:root{--c1:#c0392b;--c2:#ec7063;--soft:#fbeaea}
+
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}
+.hero h1{margin:6px 0 4px;font-size:1.5rem}
+.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.back{display:inline-block;margin:10px 0;color:var(--c1);text-decoration:none;font-weight:600}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}
+.box ul{margin:.3em 0 .2em 1.1em;padding:0}
+.box li{margin:.25em 0}
+.formula{background:var(--soft);border-radius:10px;padding:8px 12px;margin:8px 0;font-family:Georgia,"Times New Roman",serif;font-size:1.02rem}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}
+.ex{border-left-color:#16a085}.ex h2{color:#16a085}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+</style></head><body>
+<header class="hero"><div class="ico">🔢</div><h1>Arithmétique</h1><p>Fiche de révision · Série S2 · Mathématiques</p></header>
+<main>
+<a class="back" href="index.html">← Toutes les fiches S2</a>
+<section class="box"><h2>À retenir</h2><ul><li>a divise b (a | b) s'il existe k entier avec b = ak.</li><li>PGCD(a, b) : plus grand diviseur commun ; a et b sont premiers entre eux si PGCD(a, b) = 1.</li></ul></section><section class="box"><h2>Bézout et Gauss</h2><div class="formula">PGCD(a, b) = 1 ⇔ il existe u, v entiers avec au + bv = 1</div><div class="formula">Si a | bc et PGCD(a, b) = 1, alors a | c (théorème de Gauss)</div></section><section class="box"><h2>Congruences</h2><ul><div class="formula">a ≡ b [n] signifie que n | (a − b)</div><li>On peut additionner et multiplier les congruences membre à membre.</li><div class="formula">Petit théorème de Fermat : si p est premier et ne divise pas a, alors a<sup>p−1</sup> ≡ 1 [p]</div></ul></section><section class="box"><h2>Méthode : équation ax + by = c</h2><ul><li>On cherche une solution particulière, puis on retranche pour obtenir l'équation homogène ; les solutions forment une famille à un paramètre.</li></ul></section><section class="box ex"><h2>Exemple résolu</h2><ul><li>2x + 3y = 1 : le couple (x₀, y₀) = (−1, 1) convient, car −2 + 3 = 1.</li><li>Toutes les solutions s'écrivent (x, y) = (−1 + 3k, 1 − 2k), k ∈ ℤ.</li></ul></section><section class="box piege"><h2>Pièges</h2><ul><li>Appliquer Gauss sans vérifier PGCD(a, b) = 1.</li><li>Oublier de vérifier la solution particulière avant de généraliser.</li></ul></section>
+<p class="foot">Fiche rédigée par Claude (IA) d'après le programme de mathématiques de la série S2 ; à relire et à compléter avec votre professeur.</p>
+</main></body></html>

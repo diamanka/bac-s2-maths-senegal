@@ -215,7 +215,7 @@ function home(){
  if(tab==="ann"){
   h+='<a class="ch ann" href="sujets.html"><b>📄 Annales du bac</b><small>Les épreuves de mathématiques du baccalauréat du Sénégal, de 1997 à 2026 avec leurs corrections. Lisez le sujet, cherchez, puis demandez la correction.</small></a>';
  }else if(tab==="fic"){
-  h+='<div class="card"><b>Fiches de révision</b><p class="hint">Bientôt disponibles : des résumés de cours par chapitre seront ajoutés ici.</p></div>';
+  h+='<div class="card"><b>Fiches de révision</b><p class="hint">Une fiche par leçon : l'essentiel du cours, les formules, une méthode, un exemple résolu et les pièges à éviter.</p><p><a class="back" href="fiches/s2/index.html">Ouvrir les fiches de révision →</a></p></div>';
  }else{
   h+='<p class="hint">Choisissez un chapitre : 10 questions, valeurs différentes à chaque fois. Répondez d\'abord, puis la correction détaillée s\'affiche.</p><div class="grid">';
   ENGINE.CH.forEach(function(c){var p=prog[c.id]||{t:0,ok:0},pc=p.t?Math.round(100*p.ok/p.t):0;

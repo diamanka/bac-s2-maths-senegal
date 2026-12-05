@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Probabilités conditionnelles – Fiche de révision S2</title>
+<style>:root{--c1:#d35400;--c2:#f5b041;--soft:#fdf2e6}
+
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}
+.hero h1{margin:6px 0 4px;font-size:1.5rem}
+.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.back{display:inline-block;margin:10px 0;color:var(--c1);text-decoration:none;font-weight:600}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}
+.box ul{margin:.3em 0 .2em 1.1em;padding:0}
+.box li{margin:.25em 0}
+.formula{background:var(--soft);border-radius:10px;padding:8px 12px;margin:8px 0;font-family:Georgia,"Times New Roman",serif;font-size:1.02rem}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}
+.ex{border-left-color:#16a085}.ex h2{color:#16a085}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+</style></head><body>
+<header class="hero"><div class="ico">🎲</div><h1>Probabilités conditionnelles</h1><p>Fiche de révision · Série S2 · Mathématiques</p></header>
+<main>
+<a class="back" href="index.html">← Toutes les fiches S2</a>
+<section class="box"><h2>À retenir</h2><ul><div class="formula">P<sub>B</sub>(A) = P(A ∩ B) / P(B) &nbsp;(avec P(B) &gt; 0)</div><li>A et B sont indépendants si P(A ∩ B) = P(A) × P(B).</li></ul></section><section class="box"><h2>Probabilités totales</h2><div class="formula">P(A) = P(A ∩ B) + P(A ∩ B̄) = P<sub>B</sub>(A) P(B) + P<sub>B̄</sub>(A) P(B̄)</div></section><section class="box"><h2>Formule de Bayes</h2><div class="formula">P<sub>A</sub>(B) = P<sub>B</sub>(A) P(B) / P(A)</div></section><section class="box"><h2>Méthode : arbre pondéré</h2><ul><li>Chaque branche porte une probabilité conditionnelle ; la somme des branches issues d'un même nœud vaut 1.</li><li>La probabilité d'un chemin est le produit des probabilités de ses branches ; on additionne les chemins qui mènent à l'événement.</li></ul></section><section class="box ex"><h2>Exemple résolu</h2><ul><li>P(B) = 0,3 ; P<sub>B</sub>(A) = 0,5 ; P<sub>B̄</sub>(A) = 0,2.</li><div class="formula">P(A) = 0,5 × 0,3 + 0,2 × 0,7 = 0,29 ;  P<sub>A</sub>(B) = 0,15 / 0,29 ≈ 0,517</div></ul></section><section class="box piege"><h2>Pièges</h2><ul><li>Confondre P<sub>B</sub>(A) et P<sub>A</sub>(B).</li><li>Oublier les branches complémentaires dans les probabilités totales.</li></ul></section>
+<p class="foot">Fiche rédigée par Claude (IA) d'après le programme de mathématiques de la série S2 ; à relire et à compléter avec votre professeur.</p>
+</main></body></html>
