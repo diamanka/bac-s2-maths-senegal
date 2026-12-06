@@ -31,6 +31,12 @@ button.b{background:var(--pri);color:#fff;border:0;border-radius:10px;padding:12
 h2{font-size:1.15rem;margin:18px 0 4px;color:var(--pri)}
 a{color:var(--pri)}
 footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
+.hint{color:var(--mut);font-size:.88rem}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:10px}
+.fcard{display:block;text-decoration:none;color:#fff;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 2px 6px rgba(20,30,60,.15)}
+.fcard .ico{display:block;font-size:2rem}
+.fcard b{display:block;font-size:1.02rem;margin-top:6px}
+.fcard small{opacity:.9}
 </style>
 </head>
 <body>
@@ -56,7 +62,8 @@ function home(){
   syncHeader();
   var h='<a class="back" href="'+(SER==="s1"?"s1.html":"s2.html")+'">← Matières de la série '+(SER==="s1"?"S1":"S2")+'</a>';
   h+='<div class="secs">'+[["ann","📄 Annales du Bac"],["fic","📚 Fiches de révision"],["ent","✏️ Entraînement par chapitre"]].map(function(s){return '<button class="sec'+(SEC===s[0]?' on':'')+'" data-s="'+s[0]+'">'+s[1]+'</button>'}).join('')+'</div>';
-  if(SEC!=='ann'){app.innerHTML=h+'<div class="note">Cette partie n\'est pas encore disponible pour la physique.</div>';bindSec();return;}
+  if(SEC==='fic'){var FC=[["acides-carboxyliques", "▲", "Acides carboxyliques et leurs dérivés", "#922b21", "#ec7063"], ["acides-bases", "⚖", "Acides, bases et dosages", "#a04000", "#f0b27a"], ["alcools-amines", "⚗", "Alcools et amines : classes, oxydation et basicité", "#7d6608", "#f4d03f"], ["atome-photon", "✦", "Atome d'hydrogène et photons", "#16a085", "#48c9b0"], ["magnetisme-laplace", "⊗", "Champs magnétiques des courants et force de Laplace", "#8e44ad", "#c39bd3"], ["cinematique-dynamique", "➤", "Cinématique et dynamique du point", "#1b5fc4", "#4aa3ff"], ["cinetique", "⏱", "Cinétique chimique", "#1e8449", "#58d68d"], ["dipoles-rl-rc", "⚡", "Dipôles RC et RL en régime transitoire", "#b9770e", "#f8c471"], ["esterification", "⚗", "Estérification et hydrolyse", "#6c3483", "#bb8fce"], ["interferences", "≈", "Interférences lumineuses (fentes de Young)", "#117a65", "#76d7c4"], ["nucleaire", "☢", "Noyaux : énergie et réactions", "#154360", "#5dade2"], ["oscillations", "∿", "Oscillations : RLC, ressort et induction", "#1b5fc4", "#aed6f1"], ["projectiles-champs", "➶", "Projectiles et champs magnétiques", "#7b241c", "#f1948a"], ["satellites", "🛰", "Satellites et mouvement circulaire", "#1b3a6b", "#4aa3ff"]];h+='<p class="hint">Une fiche par leçon : l\'essentiel du cours, les théorèmes, les pièges à éviter, un exemple résolu et une méthode type Bac.</p><div class="fgrid">'+FC.map(function(c){return '<a class="fcard" href="fiches/physique-s2/'+c[0]+'.html" style="--c1:'+c[3]+';--c2:'+c[4]+'"><span class="ico">'+c[1]+'</span><b>'+c[2]+'</b><small>Fiche · Série S2</small></a>'}).join('')+'</div>';app.innerHTML=h;bindSec();return;}
+if(SEC!=='ann'){app.innerHTML=h+'<div class="note">Cette partie n\'est pas encore disponible pour la physique.</div>';bindSec();return;}
   var groups=[1,2,3];
   h+='<div class="tabs">';
   groups.forEach(function(g){h+='<button class="tab'+(G===g?' on':'')+'" data-g="'+g+'">'+(g===1?"1er groupe":g===2?"2ème groupe":"Remplacement")+'</button>'});
