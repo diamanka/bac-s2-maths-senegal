@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Corrigés non officiels · Sciences Physiques S2 – Annales Bac Sénégal</title>
+<title>Corrigés · Sciences Physiques S2 – Annales Bac Sénégal</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -28,10 +28,335 @@ footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 </style>
 </head>
 <body>
-<header><h1>Corrigés non officiels · Sciences Physiques S2</h1><p>Rédigés par Claude (IA) et vérifiés par calcul. Les sujets officiels sont sur la page Sciences Physiques S2.</p></header>
+<header><h1>Corrigés · Sciences Physiques S2</h1><p>Rédigés par Claude (IA) et vérifiés par calcul. Les sujets officiels sont sur la page Sciences Physiques S2.</p></header>
 <main>
 <p><a class="back" href="s2-physique.html">← Sciences Physiques · S2</a></p>
 <div class="warn"><b>NON OFFICIEL.</b> Ces corrigés ne viennent pas de l'Office du Baccalauréat. Ils peuvent contenir des erreurs ; faites-les relire par votre professeur. Certaines valeurs sont des lectures sur graphique, indiquées comme telles.</div>
+
+<h2 id="c2020">Session 2020 · Épreuve du 1er groupe (S2, S2A, S4, S5)</h2>
+<p class="mut">Sujet : physique/s2/archives/sujet-2020-g1.pdf</p>
+
+<h3>Exercice 1 · Saponification de l'éthanoate d'éthyle (4 pts)</h3>
+<ol class="q">
+<li><b>Saponification.</b> C'est la réaction d'un ester avec une solution d'hydroxyde de sodium (soude) : elle donne un carboxylate de sodium et un alcool. Elle est <b>lente</b>, <b>totale</b> (irréversible) et son ester est donné en excès ou en quantités équimolaires ici.</li>
+<li><b>Intérêt de la dilution.</b> La dilution arrête (ralentit fortement) la réaction dans le prélèvement, de sorte que la quantité de soude restante reste celle du moment du prélèvement pendant le dosage.</li>
+<li><b>Relation [ester] = 0,01·Va / 5.</b> Dans le prélèvement de 5 mL, la quantité de soude restante est n = Ca·Va = 10⁻² × Va·10⁻³ mol = 10⁻⁵·Va mol. Elle est contenue dans 5·10⁻³ L, donc [OH⁻] = 2·10⁻³·Va mol/L. Comme l'équimolarité impose [ester] = [OH⁻] restant, on obtient [ester] = 0,01·Va/5 mol/L, avec Va en mL.</li>
+<li><b>Tableau complété.</b>
+<table>
+<tr><th>t (min)</th><th>0</th><th>4</th><th>8</th><th>12</th><th>16</th><th>20</th><th>24</th><th>28</th><th>32</th><th>36</th><th>40</th><th>44</th></tr>
+<tr><th>Va (mL)</th><td>25,0</td><td>22,0</td><td>19,8</td><td>18,0</td><td>16,5</td><td>15,0</td><td>13,8</td><td>12,8</td><td>12,0</td><td>11,5</td><td>11,0</td><td>10,5</td></tr>
+<tr><th>[ester] (mol/L)</th><td>0,050</td><td>0,044</td><td>0,040</td><td>0,036</td><td>0,033</td><td>0,030</td><td>0,028</td><td>0,026</td><td>0,024</td><td>0,023</td><td>0,022</td><td>0,021</td></tr>
+</table>
+(Les valeurs de Va sont lues dans l'énoncé ; à 32 min la valeur 12,0 mL est lue dans la colonne correspondante.)</li>
+<li><b>Courbe [ester] = f(t).</b> La courbe part de 0,050 mol/L, décroît vite puis se stabilise vers 0,021 mol/L. Échelle : 1 cm pour 4 min en abscisse, 1 cm pour 0,5·10⁻² mol/L en ordonnée (tracée sur papier millimétré à partir du tableau ci-dessus).</li>
+<li><b>Vitesse moyenne entre 10 et 30 min.</b> Par lecture sur la courbe : [ester](10 min) ≈ 0,038 mol/L et [ester](30 min) ≈ 0,025 mol/L. v_moy = −Δ[ester]/Δt = (0,025 − 0,038)/20 = <span class="res">≈ 6,5·10⁻⁴ mol·L⁻¹·min⁻¹</span> (vitesse de disparition).</li>
+<li><b>Vitesse instantanée.</b> Définition : v = −d[ester]/dt. Par lecture de la tangente : à t₀ = 0, v ≈ <span class="res">1,4·10⁻³ mol·L⁻¹·min⁻¹</span> ; à t₃ = 20 min, v ≈ <span class="res">6,3·10⁻⁴ mol·L⁻¹·min⁻¹</span>. La vitesse diminue au cours du temps, car la concentration de l'ester (et donc des réactifs) diminue.</li>
+</ol>
+
+<h3>Exercice 2 · La valine (4 pts)</h3>
+<ol class="q">
+<li><b>Chiralité.</b> Le carbone α de la valine porte quatre groupes différents (H, NH₂, COOH et CH(CH₃)₂) : la molécule est <span class="res">chirale</span>.</li>
+<li><b>Fischer.</b> Les deux énantiomères sont la <b>L-valine</b> (groupe NH₂ à gauche, COOH en haut, chaîne isopropyle en bas) et la <b>D-valine</b> (NH₂ à droite). La L-valine est celle des protéines.</li>
+<li><b>Décarboxylation.</b> (CH₃)₂CH–CH(NH₂)–COOH → (CH₃)₂CH–CH₂–NH₂ + CO₂. Le composé A est <span class="res">une amine primaire</span> : la 2-méthylpropan-1-amine (isobutylamine).</li>
+<li><b>Réaction valine + A.</b> Le groupe COOH de la valine réagit avec le groupe amine de A par transfert de proton (réaction acide-base) : (CH₃)₂CH–CH(NH₂)–COOH + (CH₃)₂CH–CH₂–NH₂ → (CH₃)₂CH–CH(NH₂)–COO⁻ + (CH₃)₂CH–CH₂–NH₃⁺.</li>
+<li><b>Nom de B.</b> Sel d'ammonium : <span class="res">2-amino-3-méthylbutanoate de 2-méthylpropylammonium</span>.</li>
+<li><b>Dipeptide.</b> Le dipeptide est formé de l'alanine (acide 2-aminopropanoïque) et de la valine : l'autre acide α-aminé est l'<span class="res">alanine, CH₃–CH(NH₂)–COOH, acide 2-aminopropanoïque</span>.</li>
+<li><b>Synthèse.</b> CH₃–CH(NH₂)–COOH + (CH₃)₂CH–CH(NH₂)–COOH → CH₃–CH(NH₂)–CO–NH–CH(CH(CH₃)₂)–COOH + H₂O (liaison peptidique, blocage des fonctions non demandé).</li>
+</ol>
+
+<h3>Exercice 3 · Vol orbital d'une navette (4 pts)</h3>
+<ol class="q">
+<li><b>Champ de gravitation.</b> F = G·M_T·m/(R_T + h)² et P = m·G₀ au sol, donc <span class="res">G_h = G₀·(R_T/(R_T + h))²</span>.</li>
+<li><b>Altitude.</b> R_T + h = R_T·√(G₀/G_h), donc <span class="res">h = R_T(√(G₀/G_h) − 1)</span>. Numériquement √(9,80/6,95) = 1,1875, h = 6380 × 0,1875 ≈ <span class="res">1196 km</span>.</li>
+<li><b>Vitesse.</b> Dans le mouvement circulaire uniforme, G_h = V²/(R_T + h), donc <span class="res">V = √(G_h·(R_T + h))</span> = √(6,95 × 7,576·10⁶) ≈ <span class="res">7,26·10³ m/s</span> (≈ 26 100 km/h).</li>
+<li><b>Période.</b> T = 2π(R_T + h)/V, donc <span class="res">T ≈ 6,56·10³ s</span> (≈ 1 h 49 min).</li>
+<li><b>Intervalle entre deux passages.</b> La navette va d'Ouest en Est, dans le sens de la rotation terrestre. Vitesse angulaire relative : 1/Δt = 1/T − 1/T_T, donc Δt = T·T_T/(T_T − T) = 6,56·10³ × 86164 / (86164 − 6560) ≈ <span class="res">7,1·10³ s</span> (≈ 1 h 58 min).</li>
+<li><b>Énergie mécanique.</b> Avec K·M_T = G₀R_T² : <span class="res">E_m(h) = Ep + Ec = −G₀·R_T²·m / (2(R_T + h))</span>.</li>
+<li><b>Énergie à fournir pour h' = 2h.</b> ΔE = E_m(2h) − E_m(h) = (G₀R_T²m/2)·[1/(R_T + h) − 1/(R_T + 2h)] ≈ <span class="res">2,5·10¹¹ J</span> (≈ 250 GJ) ; numériquement E_m(h) ≈ −1,8·10¹² J.</li>
+</ol>
+
+<h3>Exercice 4 · Dipôle RLC en régime sinusoïdal (4 pts)</h3>
+<ol class="q">
+<li><b>Courbe (a).</b> Les deux tensions sont visualisées : u_R₀ est proportionnelle à i, et u est la tension aux bornes du dipôle (R, L, C). Sur l'oscillogramme, la courbe (a) a la plus grande amplitude (8 V) : c'est u(t), tension aux bornes du dipôle.</li>
+<li><b>Schéma de branchement.</b> Les deux voies de l'oscilloscope sont reliées en parallèle aux bornes des éléments étudiés : une voie aux bornes de R₀, l'autre aux bornes du dipôle (R, L, C), et la masse commune est reliée au point entre R₀ et le dipôle.</li>
+<li><b>Fréquence.</b> Sur la figure 2, une période occupe 6 divisions à 5/6 ms par division, soit T = 5 ms. Donc <span class="res">N = 200 Hz</span> (lecture sur graphique).</li>
+<li><b>Intensité maximale et impédance.</b> U_R₀m = 2 V (1 division) ; I_m = U_R₀m / R₀ = 2/10 = <span class="res">0,20 A</span>. Z = U_m / I_m = 8 / 0,20 = <span class="res">40 Ω</span>.</li>
+<li><b>Déphasage et nature du circuit.</b> Le décalage entre les deux courbes est d'une division sur six, soit Δφ = 2π/6 = π/3. L'intensité est en retard sur la tension : φ = φ_i − φ_u = −π/3, soit <span class="res">i(t) = 0,20·sin(2π·200·t − π/3)</span> (en ampères). La tension est en avance sur l'intensité : le circuit est <span class="res">inductif</span>.</li>
+<li><b>Résistance r de la bobine.</b> R_tot = Z·cos(π/3) = 40 × 0,5 = 20 Ω ; R_tot = R₀ + r, donc <span class="res">r = 10 Ω</span>.</li>
+<li><b>Capacité C.</b> X = Z·sin(π/3) = 34,6 Ω = Lω − 1/(Cω), avec Lω = 0,1 × 2π × 200 = 125,7 Ω. Donc 1/(Cω) = 91,0 Ω, soit <span class="res">C ≈ 8,7 µF</span>.</li>
+<li><b>Puissance moyenne.</b> P = U_eff·I_eff·cos φ = (8/√2)(0,20/√2)(0,5) = <span class="res">0,40 W</span> (ou P = R_tot·I_eff² = 20 × 0,02 = 0,40 W).</li>
+<li><b>Fréquence propre.</b> N₀ = 1/(2π√(LC)) = 1/(2π√(0,1 × 8,7·10⁻⁶)) ≈ <span class="res">170 Hz</span>.</li>
+<li><b>Intensité maximale à N₀.</b> À la résonance, I_m = U_m / R_tot = 8 / 20 = <span class="res">0,40 A</span>.</li>
+<li><b>Facteur de qualité.</b> Q = L·ω₀/R_tot = 0,1 × 2π × 170 / 20 ≈ <span class="res">5,3</span>. Comme Q > 1, il y a une surtension aux bornes de la bobine et du condensateur à la résonance.</li>
+</ol>
+
+<h3>Exercice 5 · Datation par le carbone 14 et le potassium 40 (4 pts)</h3>
+<ol class="q">
+<li><b>Particule X.</b> Conservation de A : 14 + 1 = A + 1, donc A = 14 ; de Z : 7 + 0 = Z + 1, donc Z = 6. X est le <span class="res">carbone 14 (¹⁴C)</span>.</li>
+<li><b>Signification.</b> N(t) : nombre de noyaux radioactifs à l'instant t ; N₀ : nombre de noyaux à t = 0 ; λ : constante radioactive (s⁻¹ ou an⁻¹ selon l'unité du temps).</li>
+<li><b>Période et λ.</b> La période T est le temps au bout duquel la moitié des noyaux initiaux est désintégrée : N(T) = N₀/2, donc <span class="res">λ = ln 2 / T</span>.</li>
+<li><b>Activité.</b> A = λN, donc A(t) = λN₀·e^{−λt} = <span class="res">A(t) = A₀·e^{−λt}</span>.</li>
+<li><b>Âge du bois.</b> A_ancien / A_frais = e^{−λt}, donc t_b = (T / ln 2)·ln(A_frais / A_ancien) = (5700 / 0,693) × ln(13,5/6,68) ≈ <span class="res">5,8·10³ ans</span>.</li>
+<li><b>Âge de la roche.</b> Les noyaux de potassium 40 restant sont N_K = N₀·e^{−λt} ; ceux d'argon 40 formés sont N_Ar = N₀ − N_K. N_Ar = N_K/2 donne N₀(1 − x) = N₀x/2 avec x = e^{−λt}, donc x = 2/3. Alors t_r = (T'/ln 2)·ln(3/2) = (1,3·10⁹ / 0,693) × 0,405 ≈ <span class="res">7,6·10⁸ ans</span> (environ 760 millions d'années).</li>
+</ol>
+
+<h2 id="c2021">Session 2021 · Épreuve du 1er groupe (S2, S2A, S4, S5)</h2>
+<p class="mut">Sujet : physique/s2/archives/sujet-2021-g1.pdf</p>
+
+<h3>Exercice 1 · Cinétique de la réaction iodure / péroxodisulfate (4 pts)</h3>
+<ol class="q">
+<li><b>Formation progressive du diiode (1-1).</b> Le texte indique que le mélange « devient de plus en plus jaune foncé puis marron » : le diiode se forme progressivement.</li>
+<li><b>Réaction d'oxydo-réduction (1-2).</b> Couples : I₂/I⁻ et S₂O₈²⁻/SO₄²⁻. Oxydation : 2 I⁻ → I₂ + 2 e⁻. Réduction : S₂O₈²⁻ + 2 e⁻ → 2 SO₄²⁻. Équation-bilan : <span class="res">2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻</span>.</li>
+<li><b>Rôle de l'empois d'amidon (1-3-1).</b> Il sert d'indicateur coloré : il colore le diiode en bleu, ce qui permet de repérer la fin du dosage (disparition de la coloration bleue).</li>
+<li><b>Quantité de I₂ dans le mélange (1-3-2).</b> D'après l'équation du dosage I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻, on a n(I₂) dans un prélèvement = C₀V₀/2. Pour les 10 prélèvements : n(I₂) = 10 × C₀V₀/2 = <span class="res">5 C₀V₀</span> (V₀ en litres).</li>
+<li><b>Vitesse de formation de I₂ (1-3-3).</b> v = dn(I₂)/dt = 5 C₀ · dV₀/dt. La vitesse est maximale à t = 0, où la tangente à l'origine passe par (0 ; 0) et (≈ 4,9 min ; 10 mL) : dV₀/dt ≈ 2 mL/min = 2·10⁻³ L/min. Donc v_max = 5 × 0,1 × 2·10⁻³ = <span class="res">1,0·10⁻³ mol/min</span>.</li>
+<li><b>Quantité finale de I₂ (1-3-4).</b> Le plateau de la courbe est à V₀ = 10 mL : n(I₂) = 5 × 0,1 × 10·10⁻³ = <span class="res">5,0·10⁻³ mol</span>.</li>
+<li><b>Concentrations C₁ et C₂ (1-3-5).</b> Mélange en proportions stœchiométriques : n(I⁻)₀ = 2 n(I₂) = 1,0·10⁻² mol et n(S₂O₈²⁻)₀ = n(I₂) = 5,0·10⁻³ mol. Le volume total est de 10 × 10 mL = 100 mL, donc V₁ + V₂ = 100 mL ; avec V₂ = 4V₁, on obtient V₁ = 20 mL et V₂ = 80 mL. Alors C₁ = 1,0·10⁻² / 0,020 = <span class="res">0,50 mol/L</span> et C₂ = 5,0·10⁻³ / 0,080 = <span class="res">0,062 mol/L</span>.</li>
+</ol>
+
+<h3>Exercice 2 · Dosage de l'acide éthanoïque dans un lave-vitre (4 pts)</h3>
+<ol class="q">
+<li><b>Dispositif.</b> Burette graduée contenant la solution d'hydroxyde de sodium (0,1 mol/L), pipette jaugée de 50 mL de lave-vitre dans un bécher, électrode du pH-mètre plongée dans la solution, agitation magnétique.</li>
+<li><b>Courbe pH = f(V_b).</b> Tracé à partir du tableau : la courbe monte doucement de 3,2 à 5,9 (jusqu'à 7,5 mL), présente un saut brusque entre 8,2 et 8,5 mL, puis atteint un palier vers 11,4.</li>
+<li><b>Point équivalent.</b> Le saut vertical est centré sur <span class="res">V_bE ≈ 8,3 mL, pH_E ≈ 8</span> (lecture graphique). Le pH à l'équivalence est supérieur à 7 : l'acide est <span class="res">faible</span> (acide éthanoïque).</li>
+<li><b>Concentration de l'acide.</b> À l'équivalence C_A·V = C_b·V_bE, donc C_A = 0,1 × 8,3 / 50 = <span class="res">1,7·10⁻² mol/L</span>.</li>
+<li><b>pKa.</b> À la demi-équivalence (V_b ≈ 4,15 mL) on lit pH ≈ 4,8 : <span class="res">pKa ≈ 4,8</span>.</li>
+<li><b>Espèce prédominante.</b> pH = 3,5 < pKa : <span class="res">CH₃COOH</span> prédomine. pH = 6 > pKa : <span class="res">CH₃COO⁻</span> prédomine.</li>
+<li><b>Estérification.</b> CH₃–COOH + (CH₃)₂CH–OH ⇌ CH₃–COO–CH(CH₃)₂ + H₂O.</li>
+<li><b>Nom du produit.</b> <span class="res">Éthanoate d'isopropyle</span> (éthanoate de 1-méthyléthyle).</li>
+<li><b>Masse d'ester.</b> m(alcool) = ρ·V = 0,786 g/mL × 40 mL = 31,4 g ; n(alcool) = 31,4 / 60 = 0,524 mol. Ester formé (60 %) : n = 0,60 × 0,524 = 0,314 mol. M(ester, C₅H₁₀O₂) = 102 g/mol, donc m = 0,314 × 102 = <span class="res">32 g</span>.</li>
+</ol>
+
+<h3>Exercice 3 · Solide glissant dans une gouttière (4 pts)</h3>
+<ol class="q">
+<li><b>Vitesses en B, C et D.</b> Pas de frottement, donc conservation de l'énergie mécanique. Hauteurs au-dessus de C : B est à r(1 − cos 30°) = 0,12 m ; A est à AB·sin 30° = 0,80 m au-dessus de B, soit 0,92 m au-dessus de C ; D est à r(1 − cos 60°) = 0,45 m au-dessus de C. Donc v_B = √(2g·0,80) ≈ <span class="res">4,0 m/s</span>, v_C = √(2g·0,92) ≈ <span class="res">4,3 m/s</span>, et v_D = √(2g·0,47) ≈ 3,0 m/s (valeur donnée par l'énoncé : <span class="res">v_D = 3 m/s</span>, cohérente).</li>
+<li><b>Réaction de la piste en M.</b> Dans le référentiel terrestre, sur la trajectoire circulaire de centre I, la seconde loi de Newton suivant la normale donne R − m·g·cos θ = m·v_M²/r, soit <span class="res">R = m (v_M²/r + g cos θ)</span>. En D (θ = 60°, v_D = 3 m/s) : R = 0,050 × (9/0,9 + 9,8 × 0,5) = <span class="res">≈ 0,75 N</span>.</li>
+<li><b>Équation de la trajectoire.</b> En D, v_D = 3 m/s fait un angle β = 60° avec l'horizontale ; D est à z_D = 2 m et sur l'axe Oz (x_D = 0). Avec v_Dx = 1,5 m/s et v_Dz = 2,6 m/s : z = −(g / (2 v_D² cos² β))·x² + tan β · x + z_D, soit <span class="res">z = −2,18 x² + 1,73 x + 2</span>.</li>
+<li><b>Passage au-dessus de la planche.</b> En x = 0,3 m : z = −2,18 × 0,09 + 1,73 × 0,3 + 2 ≈ 2,32 m. Comme 2,32 m > h = 2,2 m, <span class="res">le solide passe au-dessus de la planche</span>.</li>
+<li><b>Point d'impact.</b> z = 0 donne 2,18 x² − 1,73 x − 2 = 0, soit x ≈ 1,44 m : <span class="res">OP ≈ 1,44 m</span>.</li>
+<li><b>Vitesse réelle en D et frottements.</b> Avec OP' = 0,8 m : 0 = 2 + 1,73 × 0,8 − 9,8 × 0,64 / (2 v'² cos² 60°), donc v'² ≈ 3,7 m²/s² et <span class="res">v'_D ≈ 1,9 m/s</span>. L'énergie dissipée entre A et D vaut ΔE = m·g·(0,47) − ½m·v'_D² ≈ 0,231 − 0,093 = 0,138 J. La longueur de l'arc BCD vaut r·π/2 ≈ 1,41 m. Force de frottement constante : f = ΔE / L ≈ <span class="res">0,10 N</span>.</li>
+</ol>
+
+<h3>Exercice 4 · Dipôles RL, RC et circuit LC (4 pts)</h3>
+<ol class="q">
+<li><b>Dipôle RL (4-1-1).</b> La branche AB comporte la résistance R en série avec la bobine L : c'est un dipôle RL. Interrupteurs K et K₁ fermés, la branche AB est aux bornes du générateur : <span class="res">u_AB = E = 4,0 V</span>.</li>
+<li><b>Équation différentielle (4-1-2).</b> E = L·di₁/dt + R·i₁, soit <span class="res">di₁/dt + (R/L)·i₁ = E/L</span>.</li>
+<li><b>Solution (4-1-3).</b> i₁ = (E/R)(1 − e^{−t/τ}) avec <span class="res">τ = L/R = 1,0 H / 1,0 kΩ = 1,0 ms</span>. En dérivant, L·di₁/dt + R·i₁ = E e^{−t/τ} + E(1 − e^{−t/τ}) = E : la solution est vérifiée. τ est la constante de temps du circuit : elle mesure la durée d'établissement du courant (environ 5τ pour le régime permanent).</li>
+<li><b>Dipôle RC (4-2-1).</b> La branche DF comporte R en série avec C : c'est un dipôle RC ; u_DF = E (charge du condensateur, régime permanent).</li>
+<li><b>Équation différentielle (4-2-2).</b> E = R·i₂ + q/C avec i₂ = dq/dt : <span class="res">R·dq/dt + q/C = E</span>.</li>
+<li><b>Solution (4-2-3).</b> q = CE(1 − e^{−t/τ'}) avec <span class="res">τ' = RC = 1,0·10³ × 2,2·10⁻⁶ = 2,2 ms</span>. Vérification : R·dq/dt + q/C = E e^{−t/τ'} + E(1 − e^{−t/τ'}) = E. Intensité : <span class="res">i₂ = (E/R)·e^{−t/τ'} = 4,0·10⁻³ e^{−t/2,2·10⁻³}</span> (A, t en s).</li>
+<li><b>Énergie finale (4-2-4).</b> E_C = ½ C E² = ½ × 2,2·10⁻⁶ × 4,0² = <span class="res">1,8·10⁻⁵ J</span>.</li>
+<li><b>Sens du courant après ouverture de K (4-3-1).</b> La bobine conserve l'intensité : juste après l'ouverture, i = I₀ = E/R = 4,0 mA, dans le même sens qu'en régime permanent dans la branche AB.</li>
+<li><b>Équation différentielle (4-3-2).</b> Les deux résistances R sont en série avec L et C : L·d²q/dt² + 2R·dq/dt + q/C = 0.</li>
+<li><b>Cas des résistances négligeables (4-3-3).</b> L·d²q/dt² + q/C = 0. Une solution est <span class="res">q(t) = Q_m cos(2πt / T₀)</span>, avec <span class="res">T₀ = 2π√(LC) = 2π√(1,0 × 2,2·10⁻⁶) ≈ 9,3 ms</span>. Avec les conditions initiales de l'énoncé (q(0) = CE et i(0) = I₀ non nul), l'amplitude est Q_m = √((CE)² + (I₀/ω₀)²) ≈ 1,1·10⁻⁵ C ; la période propre reste T₀ ≈ 9,3 ms.</li>
+</ol>
+
+<h3>Exercice 5 · Spectre de l'atome d'hydrogène et interférences (4 pts)</h3>
+<ol class="q">
+<li><b>Niveaux quantifiés (5.1.1).</b> L'énergie de l'atome ne peut prendre que certaines valeurs discrètes Eₙ = −E₀/n², définies par le nombre quantique n.</li>
+<li><b>État fondamental (5.1.2).</b> <span class="res">n = 1</span>.</li>
+<li><b>Énergie d'ionisation (5.1.3.1).</b> E_ion = E₀ = <span class="res">13,6 eV</span>.</li>
+<li><b>Longueur d'onde maximale ionisante (5.1.3.2).</b> λ_max = hc / E_ion = (6,62·10⁻³⁴ × 3·10⁸) / (13,6 × 1,6·10⁻¹⁹) ≈ <span class="res">9,1·10⁻⁸ m (≈ 91 nm)</span>.</li>
+<li><b>Relation de Ritz (5-1.4).</b> hc/λ = E_p − E_n = E₀(1/n² − 1/p²) ; donc 1/λ = R_H(1/n² − 1/p²). Pour n = 2 et p = 5 : 1/λ = 1,094·10⁷ × (1/4 − 1/25) = 2,30·10⁶ m⁻¹, soit <span class="res">λ ≈ 435 nm</span>. Elle est dans le domaine 400–800 nm : <span class="res">la radiation est visible</span> (violet).</li>
+<li><b>Expression de δ (5-5-1).</b> Avec M sur l'écran à la distance x de O, la différence de marche est δ = S₂M − S₁M = a·x / D.</li>
+<li><b>Interfrange (5-5-2).</b> L'interfrange i est la distance entre deux franges brillantes consécutives : i = λD/a.</li>
+<li><b>Interfrange et longueur d'onde (5-5-3).</b> La 10ᵉ frange brillante est à d = 10 i (O étant la frange centrale) : i = 5,8 mm / 10 = <span class="res">0,58 mm</span>. Alors λ = i·a / D = 0,58·10⁻³ × 3·10⁻³ / 4 = <span class="res">4,35·10⁻⁷ m (435 nm)</span>, en accord avec la valeur calculée en 5-1.4.</li>
+</ol>
+
+<h2 id="c2022">Session 2022 · Épreuve du 1er groupe (S2, S2A, S4, S5)</h2>
+<p class="mut">Sujet : physique/s2/archives/sujet-2022-g1.pdf</p>
+
+<h3>Exercice 1 · Cinétique de la saponification d'un ester (4 pts)</h3>
+<ol class="q">
+<li><b>Identification (1.1).</b> L'alcool A a pour masse molaire 60 g/mol : formule C₃H₈O. Son oxydation ménagée donne B, qui précipite avec la DNPH (c'est une cétone ou un aldéhyde) mais ne réagit pas avec la liqueur de Fehling : B est une cétone, donc A est un alcool secondaire. <span class="res">A = propan-2-ol, CH₃–CHOH–CH₃</span>. L'ester E (C₅H₁₀O₂) est formé avec l'acide D (C₂H₄O₂) : <span class="res">D = acide éthanoïque, CH₃–COOH</span> et <span class="res">E = éthanoate d'isopropyle (éthanoate de 1-méthyléthyle), CH₃–COO–CH(CH₃)₂</span>.</li>
+<li><b>Caractéristiques de la saponification (1.2.1).</b> Réaction <b>lente</b>, <b>totale</b> (irréversible) avec la soude.</li>
+<li><b>Équation-bilan (1.2.2).</b> CH₃–COO–CH(CH₃)₂ + (Na⁺ + HO⁻) → CH₃–COO⁻ + Na⁺ + (CH₃)₂CH–OH.</li>
+<li><b>Relation [Alcool] (1.3.1).</b> Quantité d'alcool formé = quantité de soude consommée = C·V − Cₐ·Vₐ (dans le tube de volume V), donc [Alcool] = C − Cₐ·Vₐ / V.</li>
+<li><b>Tableau complété (1.3.2).</b> Avec C = Cₐ = 10⁻² mol/L et V = 10 cm³ : [Alcool] = 10⁻² − 10⁻³·Vₐ (Vₐ en cm³).
+<table>
+<tr><th>t (min)</th><th>2</th><th>4</th><th>6</th><th>8</th><th>10</th><th>12</th><th>14</th></tr>
+<tr><th>Vₐ (cm³)</th><td>8,55</td><td>7,40</td><td>6,80</td><td>6,45</td><td>6,20</td><td>6,00</td><td>6,00</td></tr>
+<tr><th>[Alcool] (10⁻³ mol/L)</th><td>1,45</td><td>2,60</td><td>3,20</td><td>3,55</td><td>3,80</td><td>4,00</td><td>4,00</td></tr>
+</table>
+La courbe [Alcool] = f(t) part de 0, croît vite puis se stabilise vers 4,0·10⁻³ mol/L à partir de 12 min. Échelle : 1 cm pour 1 min, 1 cm pour 0,5·10⁻³ mol/L.</li>
+<li><b>Définition.</b> La vitesse instantanée volumique de formation de l'alcool est v = d[Alcool]/dt (en mol·L⁻¹·min⁻¹).</li>
+<li><b>Vitesses à t₁ = 3 min et t₂ = 7 min.</b> Lecture de la tangente : v(3 min) ≈ <span class="res">5,8·10⁻⁴ mol·L⁻¹·min⁻¹</span> ; v(7 min) ≈ <span class="res">1,8·10⁻⁴ mol·L⁻¹·min⁻¹</span>. La vitesse <span class="res">diminue</span> au cours du temps : le facteur cinétique responsable est la <b>concentration des réactifs</b>, qui diminue au fil de la réaction.</li>
+</ol>
+
+<h3>Exercice 2 · La glutamine et un acide α-aminé A (4 pts)</h3>
+<ol class="q">
+<li><b>Formule brute de A.</b> Composition : C 40,4 % ; H 7,87 % ; N 15,7 % ; O = 100 − 63,97 = 36,03 %. Pour une masse molaire de 89 g/mol : C = 3 × 12 = 36 (40,45 %), H = 7 (7,87 %), N = 14 (15,73 %), O = 32 (35,96 %). Donc <span class="res">A = C₃H₇O₂N</span>.</li>
+<li><b>Formule semi-développée et nom.</b> CH₃–CH(NH₂)–COOH : <span class="res">acide 2-aminopropanoïque (alanine)</span>.</li>
+<li><b>Chiralité.</b> Le carbone α porte quatre groupes différents (H, NH₂, COOH, CH₃) : la molécule est <span class="res">chirale</span>.</li>
+<li><b>Représentation de Fischer.</b> COOH en haut, CH₃ en bas. La <b>L-alanine</b> a NH₂ à gauche (configuration S) ; la <b>D-alanine</b> a NH₂ à droite (configuration R).</li>
+<li><b>Groupes fonctionnels de la glutamine (2.5.1).</b> <span class="res">un groupe amine (NH₂), un groupe carboxyle (COOH) et un groupe amide (CO–NH₂)</span>.</li>
+<li><b>Équation-bilan (2.5.2).</b> Le dipeptide Glu-A est formé par la liaison entre le COOH de la glutamine et le NH₂ de l'alanine : H₂N–CH(CH₂CH₂CONH₂)–COOH + H₂N–CH(CH₃)–COOH → H₂N–CH(CH₂CH₂CONH₂)–CO–NH–CH(CH₃)–COOH + H₂O.</li>
+<li><b>Masse de glutamine (2.5.3).</b> M(glutamine) = 146 g/mol (C₅H₁₀N₂O₃) ; M(alanine) = 89 g/mol ; M(dipeptide) = 146 + 89 − 18 = 217 g/mol. n(dipeptide) = 110 / 217 = 0,507 mol. Rendement 75 % : n(glutamine) = 0,507 / 0,75 = 0,676 mol, soit m = 0,676 × 146 = <span class="res">≈ 99 g</span>.</li>
+</ol>
+
+<h3>Exercice 3 · Pendule élastique : méthodes dynamique et énergétique (4 pts)</h3>
+<ol class="q">
+<li><b>Forces (3.1.1).</b> Sur le solide (S) s'exercent le poids P⃗, la réaction R⃗ de la table (verticale, compensant le poids, la table à coussin d'air étant horizontale) et la force de rappel du ressort F⃗ = −k·x·i⃗.</li>
+<li><b>Équation différentielle (3.1.2).</b> Théorème du centre d'inertie suivant l'horizontale : m·ẍ = −k·x, soit <span class="res">ẍ + (k/m)·x = 0</span>.</li>
+<li><b>Lecture de la courbe (3.1.3.1).</b> Élongation maximale : <span class="res">X_m = 12·10⁻² m</span>. Période : les maxima sont en t = 0,44 s et t = 1,32 s, donc <span class="res">T₀ = 0,88 s</span>. À t = 0, x = −X_m : cos φ = −1, donc <span class="res">φ = π rad</span>.</li>
+<li><b>Équation horaire et raideur (3.1.3.2).</b> ω₀ = 2π/T₀ = 7,14 rad/s, donc <span class="res">x(t) = 0,12·cos(7,14·t + π)</span> (en m). Puis k = m·ω₀² = 0,100 × 7,14² ≈ <span class="res">5,1 N/m</span>.</li>
+<li><b>Énergie mécanique (3.2.1 et 3.2.2).</b> E = ½·m·v² + ½·k·x². En x = ±X_m, v = 0 : <span class="res">E = ½·k·X_m²</span>.</li>
+<li><b>Lecture de la figure 3 (3.2.3).</b> Au sommet de la parabole (v = 0), Ep = 3,6·10⁻² J : donc <span class="res">E = 3,6·10⁻² J</span> et k = 2E / X_m² = 2 × 0,036 / 0,12² ≈ <span class="res">5,0 N/m</span>, en accord avec 3.1.</li>
+<li><b>Ep = Ec (3.2.4).</b> Ep = E/2 donne ½·k·x² = E/2, soit <span class="res">x = ±X_m/√2 ≈ ±8,5 cm</span>. Ec = E/2 donne ½·m·v² = E/2, soit <span class="res">v = ±√(E/m) = ±0,60 m/s</span>.</li>
+</ol>
+
+<h3>Exercice 4 · Solénoïde et circuit RL (4 pts)</h3>
+<ol class="q">
+<li><b>Champ au centre O (4.1.1).</b> Le champ est axial, dirigé de la face Sud vers la face Nord à l'intérieur du solénoïde. B = μ₀·N·I / ℓ = 4π·10⁻⁷ × 500 × 25·10⁻³ / 0,30 = <span class="res">5,2·10⁻⁵ T</span>.</li>
+<li><b>Angle de déviation (4.1.2).</b> L'axe du solénoïde est perpendiculaire au méridien magnétique, donc B⃗ est perpendiculaire à B⃗_H. L'aiguille s'oriente selon la résultante : tan α = B / B_H = 5,2·10⁻⁵ / 2·10⁻⁵ = 2,62, soit <span class="res">α ≈ 69°</span>.</li>
+<li><b>Inductance (4.2.1).</b> L = μ₀·N²·π·r² / ℓ = 4π·10⁻⁷ × 500² × π × (2,5·10⁻²)² / 0,30 = <span class="res">≈ 2,1·10⁻³ H (2,1 mH)</span>.</li>
+<li><b>Équation différentielle (4.2.2).</b> Loi des mailles, avec r = 0 : E = L·di/dt + R·i, soit <span class="res">di/dt + (R/L)·i = E/L</span>.</li>
+<li><b>Vérification (4.2.3).</b> i(t) = I_p(1 − e^{−t/τ}) avec <span class="res">I_p = E/R = 12/150 = 0,080 A</span> et <span class="res">τ = L/R ≈ 1,4·10⁻⁵ s</span>. En dérivant : L·di/dt + R·i = L·I_p/τ·e^{−t/τ} + R·I_p(1 − e^{−t/τ}) = R·I_p = E : l'équation est vérifiée.</li>
+<li><b>Énergie à t = τ (4.2.4).</b> i(τ) = I_p(1 − e⁻¹) = 0,080 × 0,632 = 0,0506 A ; E_m = ½·L·i² = ½ × 2,06·10⁻³ × (0,0506)² ≈ <span class="res">2,6·10⁻⁶ J</span>.</li>
+</ol>
+
+<h3>Exercice 5 · Spectre de l'atome d'hydrogène (4 pts)</h3>
+<ol class="q">
+<li><b>Énergie fondamentale (5.1).</b> E₁ = −E₀/1² = <span class="res">−13,6 eV</span>.</li>
+<li><b>Radiation absorbée (5.2).</b> Depuis n = 2 (E₂ = −3,4 eV), l'atome absorbe un photon d'énergie égale à E_p − E₂. Pour λ = 657 nm : E = hc/λ = 1,89 eV, soit E₃ − E₂ = −1,51 + 3,40 = 1,89 eV : <span class="res">la radiation de 657 nm est absorbée</span> (transition 2 → 3). La radiation de 520 nm (2,39 eV) ne correspond à aucune transition depuis n = 2.</li>
+<li><b>Relation de Rydberg (5.3.1).</b> hc/λ = E_n − E_p = E₀(1/p² − 1/n²), donc 1/λ = R_H(1/p² − 1/n²) avec <span class="res">R_H = E₀ / (h·c)</span> ≈ 1,09·10⁷ m⁻¹.</li>
+<li><b>Valeur de p (5.3.2).</b> Pour n = 4 et λ = 1,86 µm : 1/p² = 1/λR_H + 1/16 = 5,38·10⁵ / 1,09·10⁷ + 0,0625 = 0,1116, donc p² ≈ 9 et <span class="res">p = 3</span>.</li>
+<li><b>Ionisation depuis l'état fondamental (5.4).</b> Il faut E = E₀ = 13,6 eV, donc λ = hc / E₀ = 6,626·10⁻³⁴ × 3·10⁸ / (13,6 × 1,6·10⁻¹⁹) ≈ <span class="res">9,1·10⁻⁸ m (91 nm)</span>.</li>
+<li><b>Nature des franges (5.5.1).</b> Franges rectilignes, parallèles à S₁S₂, alternativement brillantes et sombres, de même largeur (équidistantes).</li>
+<li><b>Interfrange (5.5.2).</b> L'interfrange i est la distance entre deux franges brillantes consécutives. La différence de marche en M d'abscisse x est δ = a·x/D ; la frange brillante d'ordre k vérifie δ = kλ, donc i = λ·D / a.</li>
+<li><b>Largeur de fente (5.5.3).</b> La dixième frange sombre est à d = (10 − ½)·i = 9,5 i : i = 3,423 / 9,5 = 0,360 mm, et <span class="res">a = λD / i = 652·10⁻⁹ × 1 / 3,60·10⁻⁴ ≈ 1,8·10⁻³ m (1,8 mm)</span>.</li>
+</ol>
+
+<h2 id="c2023">Session 2023 · Épreuve du 1er groupe (S2, S2A, S4, S5)</h2>
+<p class="mut">Sujet : physique/s2/archives/sujet-2023-g1.pdf</p>
+
+<h3>Exercice 1 · Estérification de l'acide méthanoïque (4 pts)</h3>
+<ol class="q">
+<li><b>Formule brute (1.1).</b> Alcool saturé à n atomes de carbone : <span class="res">CₙH₂ₙ₊₂O</span>.</li>
+<li><b>Formule de l'alcool B (1.2).</b> L'hydratation d'un alcène CₙH₂ₙ donne l'alcool CₙH₂ₙ₊₂O. Masse molaire de l'alcène : 5,6 g pour 0,1 mol, donc M = 56 g/mol, soit C₄H₈. L'alcool a pour masse molaire 7,4 / 0,1 = 74 g/mol : <span class="res">C₄H₁₀O</span>.</li>
+<li><b>Nom de B (1.3).</b> Le composé d'oxydation réagit avec la DNPH (c'est une cétone) mais pas avec la liqueur de Fehling : B est un alcool secondaire. <span class="res">B = butan-2-ol, CH₃–CH(OH)–CH₂–CH₃</span>.</li>
+<li><b>Ester E (1.4.1).</b> <span class="res">Méthanoate de 1-méthylpropyle (méthanoate de sec-butyle), H–COO–CH(CH₃)–CH₂–CH₃</span>.</li>
+<li><b>Équation-bilan (1.4.2).</b> HCOOH + C₄H₁₀O ⇌ C₅H₁₀O₂ + H₂O.</li>
+<li><b>Concentration de l'ester (1.5.1).</b> Acide consommé : (40 − n) mmol, formé dans V = 5 mL = 5·10⁻³ L. [ester] = (40 − n)·10⁻³ / 5·10⁻³ = <span class="res">0,2·(40 − n)</span> mol/L (n en mmol).</li>
+<li><b>Tableau et courbe (1.5.2).</b>
+<table>
+<tr><th>t (min)</th><th>0</th><th>2</th><th>4</th><th>6</th><th>9</th><th>12</th><th>15</th><th>20</th><th>30</th><th>40</th><th>50</th></tr>
+<tr><th>n (mmol)</th><td>40,0</td><td>32,0</td><td>27,2</td><td>24,8</td><td>22,0</td><td>20,0</td><td>18,3</td><td>16,8</td><td>15,6</td><td>14,0</td><td>14,0</td></tr>
+<tr><th>[ester] (mol/L)</th><td>0</td><td>1,6</td><td>2,56</td><td>3,04</td><td>3,6</td><td>4,0</td><td>4,34</td><td>4,64</td><td>4,88</td><td>5,2</td><td>5,2</td></tr>
+</table>
+La courbe croît vite puis se stabilise vers 5,2 mol/L à partir de 40 min. Échelle : 1 cm pour 4 min en abscisse, 1 cm pour 0,5 mol/L en ordonnée.</li>
+<li><b>Vitesse volumique (1.5.3).</b> v = d[ester]/dt (mol·L⁻¹·min⁻¹). Lecture de la tangente : <span class="res">v(4 min) ≈ 0,4 mol·L⁻¹·min⁻¹</span> et <span class="res">v(20 min) ≈ 0,04 mol·L⁻¹·min⁻¹</span>. La vitesse diminue au cours du temps, car la concentration des réactifs diminue.</li>
+<li><b>Composition finale (1.5.4).</b> Acide restant : 14 mmol ; alcool restant : 40 − 26 = 14 mmol ; ester formé : 26 mmol ; eau formée : 26 mmol. Rendement : 26 / 40 = 65 %.</li>
+</ol>
+
+<h3>Exercice 2 · Acides α-aminés : leucine et dipeptide (4 pts)</h3>
+<ol class="q">
+<li><b>Équivalence (2.1.1).</b> L'équivalence acido-basique est atteinte lorsque les quantités d'acide et de base mises en présence sont stœchiométriques (n(H₃O⁺) = n(HO⁻) versés).</li>
+<li><b>Masse molaire de A (2.1.2).</b> Quantité d'acide dans 10 mL : n = C_b·V_b = 0,10 × 6,1·10⁻³ = 6,1·10⁻⁴ mol ; dans 250 mL : 6,1·10⁻⁴ × 25 = 1,525·10⁻² mol. M = 2,0 / 1,525·10⁻² ≈ <span class="res">131 g/mol</span>. Cela correspond à la leucine (C₆H₁₃NO₂) : <span class="res">(CH₃)₂CH–CH₂–CH(NH₂)–COOH, acide 2-amino-4-méthylpentanoïque</span>.</li>
+<li><b>Chiralité et Fischer (2.1.3).</b> Le carbone α porte quatre groupes différents (H, NH₂, COOH, CH₂–CH(CH₃)₂) : la molécule est <span class="res">chirale</span>. Pour l'énantiomère L : COOH en haut, chaîne isobutyle en bas, NH₂ à gauche.</li>
+<li><b>Formes ionisées (2.2.1).</b> Trois formes : cation H₃N⁺–CH(R)–COOH (forme acide) ; zwitterion H₃N⁺–CH(R)–COO⁻ ; anion H₂N–CH(R)–COO⁻ (forme basique), avec R = CH₂–CH(CH₃)₂. Couple 1 : H₃N⁺–CH(R)–COOH / H₃N⁺–CH(R)–COO⁻, <span class="res">pKa₁ = 2,4</span>. Couple 2 : H₃N⁺–CH(R)–COO⁻ / H₂N–CH(R)–COO⁻, <span class="res">pKa₂ = 9,6</span>.</li>
+<li><b>Concentrations à pH = 6,0 (2.2.2).</b> Comme pKa₁ < pH < pKa₂, le zwitterion prédomine. [cation]/[zwitterion] = 10^(pKa₁ − pH) = 10^(−3,6) ≈ 2,5·10⁻⁴ ; [anion]/[zwitterion] = 10^(pH − pKa₂) = 10^(−3,6) ≈ 2,5·10⁻⁴. Donc [zwitterion] ≈ C_L = <span class="res">1,0·10⁻² mol/L</span>, [cation] ≈ [anion] ≈ <span class="res">2,5·10⁻⁶ mol/L</span>, [H₃O⁺] = 10⁻⁶ mol/L et [HO⁻] = 10⁻⁸ mol/L.</li>
+<li><b>Condensation (2.3).</b> Le dipeptide est formé de la leucine (N-terminale) et de la valine (C-terminale) : (CH₃)₂CH–CH₂–CH(NH₂)–COOH + (CH₃)₂CH–CH(NH₂)–COOH → (CH₃)₂CH–CH₂–CH(NH₂)–CO–NH–CH(CH(CH₃)₂)–COOH + H₂O. La liaison peptidique est le groupe <span class="res">–CO–NH–</span> encadré entre les deux résidus.</li>
+</ol>
+
+<h3>Exercice 3 · Projectile sur une piste (4 pts)</h3>
+<ol class="q">
+<li><b>Vitesse en M et en O (3.1).</b> Repérage : θ = (CA, CM) avec C le centre du quart de cercle. La hauteur de M au-dessus de O est r(1 − sin θ). Conservation de l'énergie : <span class="res">v_M = √(v_A² + 2·g·r·sin θ)</span>. En O (θ = 90°) : <span class="res">v_O = √(v_A² + 2·g·r)</span>.</li>
+<li><b>Réaction de la piste (3.2).</b> Théorème du centre d'inertie suivant la normale : R − m·g·sin θ = m·v_M²/r, soit <span class="res">R = m·(v_A²/r + 3·g·sin θ)</span>. Maximum en O (θ = 90°) : <span class="res">R_max = m·(v_A²/r + 3g)</span>.</li>
+<li><b>Équations horaires après B (3.3.1).</b> Dans le repère (B, x, y), le projectile n'est soumis qu'à son poids : a_x = 0, a_y = −g. Donc x = V_B·cos α·t et y = V_B·sin α·t − ½g·t² (origine des dates en B).</li>
+<li><b>Équation de la trajectoire (3.3.2).</b> En éliminant t : <span class="res">y = −g / (2·V_B²·cos²α) · x² + tan α · x</span>, soit P = −g / (2·V_B²·cos²α) et Q = tan α.</li>
+<li><b>Hauteur h et vitesse V_A (3.3.3).</b> Le point d'impact est à x = D = 5,28 m, à y = −h. Donc −h = P·D² + Q·D, soit h = g·D² / (2·V_B²·cos²α) − D·tan α = 3,72 − 3,05 ≈ <span class="res">0,67 m</span>. Conservation de l'énergie entre O et B : V_O² = V_B² + 2gh = 49 + 13,1 = 62,1 m²/s², soit V_O ≈ 7,9 m/s. Puis V_A² = V_O² − 2gr = 62,1 − 19,6 = 42,5, donc <span class="res">V_A ≈ 6,5 m/s</span>.</li>
+</ol>
+
+<h3>Exercice 4 · Oscillateurs mécanique et électrique (4 pts)</h3>
+<ol class="q">
+<li><b>Équation différentielle (4.1.1).</b> Seule la force de rappel −k·x agit horizontalement : m·ẍ = −k·x, soit <span class="res">ẍ + (k/m)·x = 0</span>.</li>
+<li><b>Solution et constantes (4.1.2).</b> Pour x = A·cos(2πt/T₀ + φ) : ẍ = −(2π/T₀)²·x, donc (2π/T₀)² = k/m, soit <span class="res">T₀ = 2π√(m/k) = 2π√(1,0·10⁻²) ≈ 0,63 s</span>. Amplitude : A = X₀ = <span class="res">4,0 cm</span>. Phase : à t = 0, x = X₀ et v = 0, donc cos φ = 1 : <span class="res">φ = 0</span>.</li>
+<li><b>Grandeur mécanique de q (4.2.1).</b> L'équation L·q̈ + q/C = 0 a la même forme que m·ẍ + k·x = 0 : la charge q correspond à l'<span class="res">abscisse x</span>.</li>
+<li><b>Correspondances (4.2.2).</b> L (inductance) joue le rôle de la masse m ; 1/C joue le rôle de la raideur k.</li>
+<li><b>Charge instantanée (4.2.3).</b> Avec les conditions initiales q(0) = Q₀ et i(0) = 0, la solution est q = Q₀·cos(2πt/T₀′), avec <span class="res">T₀′ = 2π√(LC)</span>. Numériquement : T₀′ = 2π√(0,10 × 10,0·10⁻⁶) = 2π × 1,0·10⁻³ ≈ <span class="res">6,3·10⁻³ s</span>.</li>
+<li><b>Représentation (4.2.4).</b> Sur [0 ; 2T₀′] : à t = 0, q = Q₀ (maximum) ; passage par zéro à T₀′/4 ; minimum −Q₀ à T₀′/2 ; passage par zéro à 3T₀′/4 ; maximum à T₀′ ; puis le cycle se répète jusqu'à 2T₀′.</li>
+<li><b>Facteur d'amortissement (4.2.5).</b> Pour le circuit réel, la grandeur correspondante aux frottements est la <span class="res">résistance R</span> du circuit (effet Joule), qui dissipe l'énergie électromagnétique.</li>
+</ol>
+
+<h3>Exercice 5 · Interférences de Young et photon (4 pts)</h3>
+<ol class="q">
+<li><b>Observation (5.1).</b> Dans la zone de recouvrement des faisceaux issus de S₁ et S₂ on observe des franges brillantes et sombres alternées : les deux ondes sont cohérentes et interfèrent.</li>
+<li><b>Définitions (5.2.1).</b> Longueur d'onde : distance parcourue par l'onde pendant une période. Interfrange : distance entre deux franges brillantes (ou sombres) consécutives.</li>
+<li><b>Ordre d'interférence (5.2.2).</b> δ = a·x / D, donc <span class="res">p = a·x / (D·λ)</span>.</li>
+<li><b>Interfrange (5.2.3).</b> Frange brillante d'ordre p : δ = pλ, donc <span class="res">i = λD / a</span>. Pour λ₁ = 0,560 µm : i₁ = 0,560·10⁻⁶ × 1 / 2·10⁻³ = <span class="res">0,28 mm</span>.</li>
+<li><b>Spectroscope (5.3).</b> En x = 1,68 mm : pour λ₁, x / i₁ = 6 : frange brillante, donc la raie λ₁ apparaît. Pour λ₂ = 0,448 µm, i₂ = 0,224 mm et x / i₂ = 7,5 : demi-entier, donc frange sombre : la raie λ₂ n'apparaît pas. Seule <span class="res">λ₁ est visible</span>.</li>
+<li><b>Énergie du photon (5.4.1).</b> E = hc/λ₁ = 6,62·10⁻³⁴ × 3·10⁸ / 0,560·10⁻⁶ = 3,55·10⁻¹⁹ J, soit <span class="res">≈ 2,2 eV</span>.</li>
+<li><b>Métal choisi (5.4.2).</b> Il faut λ₁ ≤ λ_seuil : le <span class="res">césium (650 nm)</span> convient ; le sodium (520 nm) ne convient pas.</li>
+<li><b>Vitesse maximale (5.4.3).</b> ½·m·v_max² = hc(1/λ₁ − 1/λ_s) = 6,62·10⁻³⁴ × 3·10⁸ × (1,786·10⁶ − 1,538·10⁶) ≈ 4,9·10⁻²⁰ J. Avec m = 9,1·10⁻³¹ kg : <span class="res">v_max ≈ 3,3·10⁵ m/s</span>.</li>
+<li><b>Niveau m (5.5.1).</b> 1/λ = R_H(1/n² − 1/m²) avec n = 2 et λ = 0,486 µm : 1/m² = 1/4 − 2,06·10⁶ / 1,097·10⁷ = 0,0624, donc m² = 16 : <span class="res">m = 4</span> (transition 4 → 2).</li>
+<li><b>Énergie d'ionisation depuis n = 2 (5.5.2).</b> E = E₀/n² = 13,6 / 4 = <span class="res">3,4 eV</span>.</li>
+</ol>
+
+<h2 id="c2024">Session 2024 · Épreuve du 1er groupe (S2, S2A, S4, S5)</h2>
+<p class="mut">Sujet : physique/s2/archives/sujet-2024-g1.pdf · Corrigé non officiel, les valeurs lues sur la figure 1 et la figure 4 sont des lectures graphiques.</p>
+
+<h3>Exercice 1 · Synthèse de l'éthanoate de benzyle (4 pts)</h3>
+<ol class="q">
+<li><b>Caractéristiques de la réaction (1.1.1).</b> Estérification : réaction lente, limitée (réversible) et athermique. L'acide sulfurique concentré joue le rôle de <span class="res">catalyseur</span> : il accélère la réaction sans être consommé et déplace l'équilibre en favorisant la formation de l'ester (il est aussi déshydratant).</li>
+<li><b>Équation bilan (1.1.3).</b> CH₃COOH + C₆H₅–CH₂OH ⇌ CH₃COO–CH₂–C₆H₅ + H₂O.</li>
+<li><b>Avantage de l'anhydride (1.2.1).</b> La réaction est <span class="res">rapide et totale</span> (non limitée), contrairement à l'estérification.</li>
+<li><b>Équation bilan (1.2.2).</b> (CH₃CO)₂O + C₆H₅–CH₂OH → CH₃COO–CH₂–C₆H₅ + CH₃COOH.</li>
+<li><b>Réactif en excès (1.2.3).</b> n(phénylméthanol) = 3,0 / 108 = 2,78·10⁻² mol. n(anhydride) = ρ·V / M = 1,08 × 2,50 / 102 = 2,65·10⁻² mol. Les coefficients stœchiométriques sont 1 : <span class="res">le phénylméthanol est en excès</span> (environ 5 %).</li>
+<li><b>Rendement (1.2.4).</b> L'anhydride est limitant : n(ester) théorique = 2,65·10⁻² mol, soit m_th = 2,65·10⁻² × 150 = 3,97 g. Rendement : r = 3,5 / 3,97 ≈ <span class="res">88 %</span>.</li>
+<li><b>Vitesses volumiques de disparition (1.3.1).</b> v = −dC/dt, lue sur la tangente à la courbe (C en mmol·L⁻¹, t en min). À t₁ = 40 min : C ≈ 15,5 mmol·L⁻¹ et la pente vaut environ −0,11 : <span class="res">v₁ ≈ 0,11 mmol·L⁻¹·min⁻¹</span>. À t₂ = 120 min : la pente vaut environ −0,045 : <span class="res">v₂ ≈ 0,045 mmol·L⁻¹·min⁻¹</span>. La vitesse diminue car la concentration en anhydride diminue.</li>
+<li><b>Temps de demi-réaction (1.3.2).</b> Définition : durée au bout de laquelle l'avancement atteint la moitié de sa valeur finale (ici, la concentration en anhydride est divisée par deux : C = C₀/2 = 10 mmol·L⁻¹). Lecture : <span class="res">t½ ≈ 115 min</span>.</li>
+</ol>
+
+<h3>Exercice 2 · Dosage d'une amine (4 pts)</h3>
+<ol class="q">
+<li><b>Base selon Brønsted (2.1).</b> Une base est une espèce capable de capter un proton H⁺.</li>
+<li><b>Schéma du dosage (2.2).</b> Burette graduée contenant la solution d'acide chlorhydrique (Ca = 0,05 mol·L⁻¹), bécher contenant V = 20 mL de la solution S, agitateur magnétique, électrode du pH-mètre plongée dans le bécher, avec légendes.</li>
+<li><b>Courbe pH = f(Va) (2.3.1).</b> Échelles : 1 cm pour 5 mL en abscisse, 1 cm pour une unité de pH en ordonnée. Courbe décroissante, avec un saut brutal de pH entre 39 et 41,5 mL.</li>
+<li><b>Point d'équivalence et pKa (2.3.2).</b> Le saut de pH est centré sur <span class="res">Vₑ = 40 mL</span>, pHₑ ≈ 6,1. La demi-équivalence est atteinte pour Va = Vₑ / 2 = 20 mL, où pH = pKa : <span class="res">pKa = 10,7</span>. Ce pKa correspond au couple C₂H₅NH₃⁺ / C₂H₅NH₂ : la base dosée est l'<span class="res">éthylamine C₂H₅NH₂</span>.</li>
+<li><b>Concentration C₀ (2.3.3).</b> À l'équivalence : C_S · V = Ca · Vₑ, soit C_S = 0,05 × 40 / 20 = 0,10 mol·L⁻¹. La solution S est diluée 500 / 20 = 25 fois : <span class="res">C₀ = 25 × 0,10 = 2,5 mol·L⁻¹</span>.</li>
+<li><b>Espèces à la demi-équivalence (2.3.4).</b> Le texte indique 40 mL, mais c'est à l'équivalence que la concentration en B devient négligeable. Pour retrouver le pKa, on se place à la demi-équivalence (20 mL) : n(B) restant = n(BH⁺) formé = 2,0·10⁻³ − 1,0·10⁻³ = 1,0·10⁻³ mol, dans V_tot = 40 mL. D'où <span class="res">[B] = [BH⁺] = 2,5·10⁻² mol·L⁻¹</span> et pH = pKa, cohérent avec la lecture.</li>
+<li><b>Équation de la réaction support (2.4.1).</b> C₂H₅NH₂ + H₃O⁺ → C₂H₅NH₃⁺ + H₂O.</li>
+<li><b>Constante de réaction (2.4.2).</b> Kr = 1 / Ka(BH⁺/B) = 10^pKa = 10^10,7 ≈ <span class="res">5·10¹⁰</span>. Kr ≫ 1 : la réaction est quasi totale, ce qui rend le dosage possible.</li>
+<li><b>Décarboxylation (2.5).</b> R–CH(NH₂)–COOH → R–CH₂–NH₂ + CO₂. Comme l'amine est C₂H₅NH₂ = CH₃–CH₂–NH₂, on identifie <span class="res">R = CH₃</span> : l'acide aminé est l'alanine.</li>
+</ol>
+
+<h3>Exercice 3 · Spectrographe de masse (4 pts)</h3>
+<ol class="q">
+<li><b>Signe de U_P1P2 (3.1.1).</b> Les ions positifs sont accélérés de P₁ vers P₂ : ils vont des potentiels élevés vers les potentiels faibles, donc <span class="res">U_P1P2 > 0</span>.</li>
+<li><b>Vitesse de ⁶³Cu²⁺ en O₂ (3.1.2).</b> Théorème de l'énergie cinétique : ½ m v² = q U₀, soit v = √(2qU₀ / m) = √(2 × 2 × 1,6·10⁻¹⁹ × 5·10³ / (63 × 1,67·10⁻²⁷)) ≈ <span class="res">1,74·10⁵ m·s⁻¹</span>.</li>
+<li><b>Relation entre v, v', m, m' (3.1.3).</b> ½ m v² = ½ m' v'² = qU₀ donc <span class="res">m v² = m' v'²</span>, soit v / v' = √(m' / m).</li>
+<li><b>Valeur de x (3.1.4).</b> m' / m = (v / v')² = 1,016² = 1,032, donc m' = 63 × 1,032 ≈ 65,0 u : <span class="res">x = 65</span> (isotope ⁶⁵Cu).</li>
+<li><b>Sens de B (3.2.1).</b> Pour une trajectoire rectiligne, la force électrique qE et la force magnétique qv×B se compensent. Le champ E est dirigé de P (potentiel élevé) vers Q. Si P est au-dessus de Q, la force magnétique doit être dirigée vers le haut : <span class="res">B est perpendiculaire au plan de la figure, orienté vers l'arrière (entrant)</span>.</li>
+<li><b>Expression et valeur de B (3.2.2).</b> qE = qvB, donc B = E / v = U / (d v) = (1,50·10³ / 0,20) / (1,74·10⁵) ≈ <span class="res">4,3·10⁻² T</span>. Les ions ⁶⁵Cu²⁺ (plus lourds, donc plus lents) subissent une force magnétique plus faible que la force électrique : ils sont déviés <span class="res">vers la plaque Q</span>.</li>
+<li><b>Valeur de B' (3.2.3).</b> Il faut v' = U / (d B') : B' = U / (d v') avec v' = v / 1,016 = 1,72·10⁵ m·s⁻¹, donc <span class="res">B' ≈ 4,4·10⁻² T</span>.</li>
+<li><b>Rayon de la trajectoire (3.3.1).</b> Dans la chambre de déviation, qvB₀ = m v² / R, donc R = m v / (q B₀) = (63 × 1,67·10⁻²⁷ × 1,74·10⁵) / (2 × 1,6·10⁻¹⁹ × 0,5) ≈ <span class="res">0,115 m (11,5 cm)</span>.</li>
+<li><b>Pourcentages (3.3.2).</b> I = N q, donc N / N' = I / I' = 3 : ⁶³Cu = 3 / 4 = <span class="res">75 %</span> et ⁶⁵Cu = <span class="res">25 %</span>. Vérification : 0,75 × 63 + 0,25 × 65 = 63,5 u, valeur de la masse molaire du cuivre naturel.</li>
+</ol>
+
+<h3>Exercice 4 · Circuit RLC série en régime sinusoïdal (4 pts)</h3>
+<ol class="q">
+<li><b>Schéma et branchements (4.1).</b> Générateur, résistor R = 16 Ω, bobine (L, r négligeable), condensateur C et ampèremètre en série. La voie Y₁ de l'oscilloscope est branchée aux bornes du générateur (tension u), la voie Y₂ aux bornes de la bobine (tension uL), la masse commune étant reliée au point commun aux deux voies.</li>
+<li><b>Identification des courbes (4.2.1).</b> Sur la figure 4, la courbe C₂ atteint son maximum <i>avant</i> la courbe C₁ : c'est donc la courbe la plus en avance, soit <span class="res">C₂ = uL(t)</span> et C₁ = u(t).</li>
+<li><b>Lecture des oscillogrammes (4.2.2).</b> Sensibilité 2 V/div : la courbe C₂ monte à 5 div, soit <span class="res">ULm = 10 V</span> ; la courbe C₁ monte à 3 div, soit <span class="res">Um = 6 V</span>. Période : 4 divisions de 2,5 ms, soit T = 10 ms, donc <span class="res">N = 100 Hz</span>. Décalage entre les maxima : 1 division, soit 2,5 ms = T / 4, donc <span class="res">φ(uL/u) = +π/2 rad</span> (uL est en avance de 90° sur u).</li>
+<li><b>Équations horaires (4.3.1).</b> u(t) = 6 cos(200πt) (V) et uL(t) = 10 cos(200πt + π/2) (V).</li>
+<li><b>Phase de i par rapport à u (4.3.2).</b> La tension uL est en avance de π/2 sur i (bobine pure), donc φ(i/uL) = −π/2 et φ(i/u) = −π/2 + π/2 = <span class="res">0</span>.</li>
+<li><b>Résonance d'intensité (4.3.3).</b> u et i sont en phase : l'impédance vaut alors Z = R, et l'intensité est maximale. Il y a résonance d'intensité.</li>
+<li><b>Grandeurs (4.4).</b> Intensité maximale Im = Um / R = 6 / 16 = 0,375 A. L'ampèremètre (valeur efficace) indique I = Im / √2 ≈ <span class="res">0,27 A</span>.
+Inductance : ULm = ω L Im, donc L = 10 / (200π × 0,375) ≈ <span class="res">4,2·10⁻² H (42 mH)</span>.
+Capacité : résonance ω² = 1 / (LC), donc C = 1 / (ω² L) = 1 / ((200π)² × 4,2·10⁻²) ≈ <span class="res">6,0·10⁻⁵ F (60 µF)</span>.
+Bande passante : ΔN = R / (2πL) = 16 / (2π × 4,2·10⁻²) ≈ <span class="res">60 Hz</span>.</li>
+</ol>
+
+<h3>Exercice 5 · Effet photoélectrique et atome d'hydrogène (4 pts)</h3>
+<ol class="q">
+<li><b>Définition et modèle (5.1.1).</b> L'effet photoélectrique est l'émission d'électrons par un métal éclairé par une radiation suffisamment énergétique. Il s'explique par le <span class="res">modèle particulaire de la lumière</span> (photons, E = hc / λ).</li>
+<li><b>Vitesse de l'électron (5.1.2).</b> ½ m v² = Ec = 0,55 × 1,6·10⁻¹⁹ = 8,8·10⁻²⁰ J, donc v = √(2 Ec / m) ≈ <span class="res">4,4·10⁵ m·s⁻¹</span>.</li>
+<li><b>Travail d'extraction (5.1.3).</b> W₀ est l'énergie minimale qu'il faut fournir pour arracher un électron au métal. Énergie du photon : E = hc / λ = 6,63·10⁻³⁴ × 3,0·10⁸ / 435,3·10⁻⁹ ≈ 4,57·10⁻¹⁹ J = 2,86 eV. Donc W₀ = E − Ec = 2,86 − 0,55 = <span class="res">2,31 eV (≈ 3,7·10⁻¹⁹ J)</span>.</li>
+<li><b>Effet observé avec λ₁ = 580 nm (5.1.4).</b> Énergie du photon : 6,63·10⁻³⁴ × 3,0·10⁸ / 580·10⁻⁹ ≈ 3,43·10⁻¹⁹ J = 2,14 eV. Comme 2,14 eV < W₀ = 2,31 eV (seuil à 538 nm), <span class="res">l'effet photoélectrique n'est pas observé</span>.</li>
+<li><b>Niveau m (5.2.1).</b> Énergie du niveau 2 : E₂ = −13,6 / 4 = −3,4 eV. Le photon de 435,3 nm apporte 2,86 eV : E_m = −3,4 + 2,86 = −0,54 eV. Or E_m = −13,6 / m², soit m² = 25 : <span class="res">m = 5</span> (absorption de la transition 2 → 5, à représenter par une flèche montante entre les niveaux n = 2 et n = 5).</li>
+<li><b>État final (5.2.2).</b> Depuis l'état fondamental (E₁ = −13,6 eV), l'énergie reçue vaut 14,0 eV : E = −13,6 + 14,0 = +0,4 eV > 0. <span class="res">L'atome est ionisé</span> : l'électron est libéré avec une énergie cinétique de 0,4 eV.</li>
+</ol>
 
 <h2 id="c2025">Session 2025 · Épreuve du 1er groupe</h2>
 
