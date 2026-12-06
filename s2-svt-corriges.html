@@ -106,5 +106,26 @@ footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 </main>
 <footer>Corrigés non officiels rédigés par Claude (IA), vérifiés par calcul. Ils ne remplacent pas les corrigés officiels de l'Office du Baccalauréat.</footer>
 <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(function(){});}</script>
+<script>
+(function(){
+var hs=[].slice.call(document.querySelectorAll('h2[id^="c"]'));
+if(!hs.length)return;
+function isHead(n){return n.tagName==='H2'&&/^c\d{4}/.test(n.id||'')}
+var secs=hs.map(function(h){var a=[h],n=h.nextElementSibling;while(n&&!isHead(n)){a.push(n);n=n.nextElementSibling}return a});
+var bar=document.createElement('p');bar.style.cssText='margin:10px 0';
+var all=document.createElement('a');all.href='#';all.textContent='Afficher toutes les années';all.style.cssText='font-weight:700';
+bar.appendChild(all);
+hs[0].parentNode.insertBefore(bar,hs[0]);
+function show(id){
+  var found=false;
+  secs.forEach(function(a,i){var on=!id||hs[i].id===id;if(on)found=true;a.forEach(function(n){n.style.display=on?'':'none'})});
+  if(id){all.style.display='';var t=document.getElementById(id);if(t)t.scrollIntoView()}else{all.style.display='none'}
+}
+all.onclick=function(e){e.preventDefault();history.replaceState(null,'',location.pathname);show('')};
+function cur(){var h=location.hash.slice(1);return hs.some(function(x){return x.id===h})?h:''}
+window.addEventListener('hashchange',function(){show(cur())});
+show(cur());
+})();
+</script>
 </body>
 </html>

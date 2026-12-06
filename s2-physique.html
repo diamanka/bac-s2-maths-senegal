@@ -79,15 +79,28 @@ if(SEC!=='ann'){app.innerHTML=h+'<div class="note">Cette partie n\'est pas encor
   window.scrollTo(0,0);
 }
 function bindSec(){[].forEach.call(app.querySelectorAll("button.sec"),function(b){b.onclick=function(){SEC=b.getAttribute("data-s");home()}})}
+function loadInline(e){
+  var p=e.cl.split('#'),page=p[0],id=p[1],z=document.getElementById("corr");
+  z.innerHTML='<p class="note">Chargement du corrigé…</p>';
+  fetch(page).then(function(r){return r.text()}).then(function(t){
+    var d=new DOMParser().parseFromString(t,'text/html'),h=d.getElementById(id);
+    if(!h){z.innerHTML='<div class="note">Corrigé introuvable.</div>';return}
+    var out=[],n=h.nextElementSibling;
+    while(n&&!(n.tagName==='H2'&&/^c\d{4}/.test(n.id||''))){out.push(n.outerHTML);n=n.nextElementSibling}
+    z.innerHTML='<h2>Correction – Bac '+e.y+'</h2><div class="warn"><b>NON OFFICIEL.</b> Ce corrigé est rédigé et vérifié par calcul ; il n\'est pas celui de l\'Office du Baccalauréat.</div>'+out.join('')+'<button class="back" id="bk2">← Toutes les années</button>';
+    document.getElementById("bk2").onclick=home;z.scrollIntoView();
+  }).catch(function(){z.innerHTML='<div class="note">Impossible de charger le corrigé.</div>'});
+}
 function show(y){
   var e=L().filter(function(x){return x.y===y})[0];
   var h='<button class="back" id="bk">← Toutes les années</button><h2>Sciences physiques – Bac '+y+''+'</h2>';
   if(e.n)h+='<p class="note">'+e.n+'</p>';
   h+=imgs(e.s,e.sp);
-  h+='<div id="corr">'+(e.c?'<button class="b" id="go">Je veux voir la correction</button>':(e.cl?'<a class="b" href="'+e.cl+'">Voir mon corrigé rédigé (NON OFFICIEL)</a>':'<div class="note"><b>Pas de correction disponible pour ce sujet.</b></div>'))+'</div>';
+  h+='<div id="corr">'+(e.c?'<button class="b" id="go">Je veux voir la correction</button>':(e.cl?'<button class="b" id="go2">Je veux voir mon corrigé rédigé (NON OFFICIEL)</button>':'<div class="note"><b>Pas de correction disponible pour ce sujet.</b></div>'))+'</div>';
   app.innerHTML=h;
   document.getElementById("bk").onclick=home;
   window.scrollTo(0,0);
+  if(e.cl&&!e.c){document.getElementById("go2").onclick=function(){loadInline(e)};}
   if(e.c){
     document.getElementById("go").onclick=function(){
       var z=document.getElementById("corr");
