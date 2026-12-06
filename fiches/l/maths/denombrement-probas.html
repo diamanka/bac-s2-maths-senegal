@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dénombrement et probabilités – Fiche de révision L · Mathématiques</title>
+<style>:root{--c1:#d35400;--c2:#f5b041;--soft:#f4f6fb}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}
+.box ul{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.25em 0}
+.formula{background:var(--soft);border-radius:10px;padding:8px 12px;margin:8px 0;font-family:Georgia,"Times New Roman",serif;font-size:1.02rem;overflow-x:auto}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}
+.ex{border-left-color:#16a085}.ex h2{color:#16a085}
+.met{border-left-color:#1b5fc4}.met h2{color:#1b5fc4}
+.bac{border-left-color:#8a5a00}.bac h2{color:#8a5a00}
+.fig svg{width:100%;height:auto;max-width:460px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:center}.tbl th{background:#f1f4fb}
+.back{display:inline-flex;align-items:center;gap:8px;margin:10px 0;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;text-decoration:none;font-weight:700;font-size:1.05rem;box-shadow:0 2px 6px rgba(20,30,60,.18)}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+</style></head><body>
+<header class="hero"><div class="ico">🎲</div><h1>Dénombrement et probabilités</h1><p>Fiche de révision · Séries L · Mathématiques</p></header>
+<main>
+<a class="back" href="index.html">← Toutes les fiches de mathématiques L</a>
+<section class="box "><h2>À retenir</h2><ul><li>Arrangements (ordre compte) : A<sub>n</sub><sup>p</sup> = n!/(n − p)!</li><li>Combinaisons (ordre ne compte pas) : C<sub>n</sub><sup>p</sup> = n!/(p!(n − p)!)</li><li>Probabilité d’une issue favorable : nombre de cas favorables / nombre de cas possibles (cas équiprobables).</li></ul></section><section class="box met"><h2>Méthode : tirages successifs sans remise</h2><ul><li>Tirer successivement et sans remise p objets parmi n : il y a A<sub>n</sub><sup>p</sup> tirages ordonnés, tous équiprobables.</li><li>Pour un tirage simultané, on compte les combinaisons C<sub>n</sub><sup>p</sup> : le résultat est le même que l’ordre soit pris en compte ou non, car il y a p! ordres par combinaison.</li></ul></section><section class="box ex"><h2>Exemple résolu</h2><ul><li>Une urne contient 1 jeton vert, 2 jaunes et 3 rouges (6 jetons). On tire 3 jetons sans remise. Probabilité d’avoir trois couleurs différentes ?</li><li>Cas favorables (sans ordre) : 1 × 2 × 3 = 6 ; cas possibles : C<sub>6</sub><sup>3</sup> = 20.</li><div class="formula">P = 6 / 20 = 3/10</div><li>Vérification avec les arrangements : 36 tirages ordonnés favorables sur A<sub>6</sub><sup>3</sup> = 120, soit 36/120 = 3/10.</li></ul></section><section class="box piege"><h2>Pièges</h2><ul><li>Ne pas confondre A<sub>n</sub><sup>p</sup> et C<sub>n</sub><sup>p</sup> : A<sub>n</sub><sup>p</sup> = p! × C<sub>n</sub><sup>p</sup>.</li><li>Une probabilité est toujours comprise entre 0 et 1, et la somme des probabilités de toutes les issues vaut 1.</li></ul></section><section class="box fig"><h2>Schéma</h2><svg viewBox="0 0 460 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagramme de probabilité"><rect width="460" height="230" fill="#fff"/><line x1="50" y1="190" x2="410" y2="190" stroke="#333"/><rect x="50.0" y="70" width="108.0" height="120" fill="#1e8449" opacity="0.85"/><text x="104.0" y="60" font-size="13" font-weight="700" text-anchor="middle" fill="#1e8449">3/10</text><text x="104.0" y="206" font-size="11" text-anchor="middle" fill="#333">Favorable</text><rect x="158.0" y="70" width="252.0" height="120" fill="#b9770e" opacity="0.85"/><text x="284.0" y="60" font-size="13" font-weight="700" text-anchor="middle" fill="#b9770e">7/10</text><text x="284.0" y="206" font-size="11" text-anchor="middle" fill="#333">Autres tirages</text><text x="50" y="224" font-size="10" fill="#555">Total = 1 : la probabilité est une part de l’ensemble des tirages possibles.</text></svg><p class="cap">Probabilité de l’événement « trois couleurs différentes » : 3/10.</p></section><section class="box bac"><h2>Dans le sujet 2024 (L1/L2)</h2><ul><li>Exercice 1 (QCM, item 4) : tirages successifs sans remise de trois jetons, avec les réponses 1/20, 3/10 et A<sub>1</sub>×A<sub>1</sub>×A<sub>1</sub> / A<sub>6</sub><sup>3</sup>.</li></ul></section><p class="foot">Fiche rédigée par Claude (IA) ; à relire et à compléter avec votre professeur.</p></main></body></html>
