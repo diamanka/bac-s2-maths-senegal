@@ -38,10 +38,21 @@ footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 .fcard b{display:block;font-size:1.02rem;margin-top:6px}
 .fcard small{opacity:.9}
 
+
+.tabs{display:flex;gap:8px;margin:0 0 14px}
+.tab{flex:1;padding:12px 8px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.tab.t-ann.on{background:#1a7f4b;border-color:#1a7f4b;color:#fff}
+.tab.t-ent.on{background:#1b5fc4;border-color:#1b5fc4;color:#fff}
+.tab.t-ann{border-color:#1a7f4b}
+.tab.t-ent{border-color:#1b5fc4}
+.tab.t-fic.on{background:#8a5a00;border-color:#8a5a00;color:#fff}
+.tab.t-fic{border-color:#8a5a00}
+[].forEach.call(app.querySelectorAll(".tab"),function(b){b.onclick=function(){tab=b.getAttribute("data-t");store.set("bacs2tab",tab);home()}
+.tabs{display:flex;gap:8px;margin:12px 16px;flex-wrap:wrap}
 </style>
 <style id="back-fix">.back,button.back,#bk{display:inline-flex!important;align-items:center;gap:8px;margin:8px 0 16px!important;padding:11px 18px!important;border-radius:12px;background:#1b5fc4!important;color:#fff!important;border:0;font:inherit;font-weight:700;font-size:1.1rem!important;text-decoration:none;cursor:pointer;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover,button.back:hover,#bk:hover{filter:brightness(1.08)}</style></head>
 <body>
-<header><h1 id="htitle">Annales Bac L2 – Mathématiques</h1><p id="hsub">Baccalauréat du Sénégal, série L2 · sujets officiels, puis demandez la correction</p></header><p style="margin:12px 16px 0"><a href="fiches/l/maths/index.html" style="display:inline-block;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;text-decoration:none;font-weight:700">📚 Fiches de révision · Mathématiques</a></p>
+<header><h1 id="htitle">Annales Bac L2 – Mathématiques</h1><p id="hsub">Baccalauréat du Sénégal, série L2 · sujets officiels, puis demandez la correction</p></header><nav class="tabs"><a class="tab t-ann on" href="l2-maths.html">📄 Annales du Bac</a><a class="tab t-fic" href="fiches/l/maths/index.html">📚 Fiches de révision</a></nav>
 <main id="app"></main>
 <footer id="foot"></footer>
 <script>
