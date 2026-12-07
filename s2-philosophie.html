@@ -38,11 +38,16 @@ footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 .fcard b{display:block;font-size:1.02rem;margin-top:6px}
 .fcard small{opacity:.9}
 
+.tab.t-fic{border-color:#8a5a00;color:#8a5a00}.tab.t-fic.on{background:#8a5a00;border-color:#8a5a00;color:#fff}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:10px}
+.fcard{display:block;text-decoration:none;color:#fff;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 2px 6px rgba(20,30,60,.15)}
+.fcard .ico{display:block;font-size:2rem}.fcard b{display:block;margin-top:6px}.fcard small{opacity:.9}
+.hint{color:var(--mut);font-size:.9rem}
 </style>
 <style id="back-fix">.back,button.back,#bk{display:inline-flex!important;align-items:center;gap:8px;margin:8px 0 16px!important;padding:11px 18px!important;border-radius:12px;background:#1b5fc4!important;color:#fff!important;border:0;font:inherit;font-weight:700;font-size:1.1rem!important;text-decoration:none;cursor:pointer;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover,button.back:hover,#bk:hover{filter:brightness(1.08)}</style></head>
 <body>
 <header><h1 id="htitle">Annales Philosophie</h1><p id="hsub">Baccalauréat du Sénégal · lisez le sujet, puis demandez la correction</p></header>
-<main id="app"></main>
+<main><div class="tabs"><button class="tab on" id="bt-ann" type="button">📄 Annales du Bac</button><button class="tab t-fic" id="bt-fic" type="button">📚 Fiches de révision</button></div><div id="app"></div><div id="pt-fic" hidden><p class="hint">Une fiche par notion du programme : l'essentiel, les auteurs, un plan type et les pièges à éviter.</p><div class="fgrid"><a class="fcard" href="fiches/philosophie/conscience.html" style="--c1:#6c3483;--c2:#af7ac5"><span class="ico">🪞</span><b>La conscience</b><small>Fiche · Philosophie</small></a><a class="fcard" href="fiches/philosophie/liberte.html" style="--c1:#1e8449;--c2:#58d68d"><span class="ico">🕊️</span><b>La liberté</b><small>Fiche · Philosophie</small></a><a class="fcard" href="fiches/philosophie/verite.html" style="--c1:#1b5fc4;--c2:#4aa3ff"><span class="ico">🔦</span><b>La vérité</b><small>Fiche · Philosophie</small></a><a class="fcard" href="fiches/philosophie/devoir.html" style="--c1:#b9770e;--c2:#f8c471"><span class="ico">⚖️</span><b>Le devoir</b><small>Fiche · Philosophie</small></a><a class="fcard" href="fiches/philosophie/etat.html" style="--c1:#7d3c98;--c2:#d7bde2"><span class="ico">🏛️</span><b>L'État</b><small>Fiche · Philosophie</small></a><a class="fcard" href="fiches/philosophie/art.html" style="--c1:#c0392b;--c2:#f1948a"><span class="ico">🎨</span><b>L'art</b><small>Fiche · Philosophie</small></a></div></div></main>
 <footer id="foot"></footer>
 <script>
 var DATA={"s2": [{"g": 2, "y": 2026, "s": "philosophie/s2/2026_g2_sujet.pdf", "sp": 1, "n": "Sujet de l'Office du Baccalauréat publié depuis officedubac.sn (en-tête UCAD, Office du Baccalauréat et série lisibles). Séries S, 2e groupe, session normale 2026. Aucun corrigé trouvé."}, {"g": 3, "y": 2026, "s": "philosophie/s2/2026_g3_sujet.pdf", "sp": 1, "n": "Sujet de l'Office du Baccalauréat publié depuis officedubac.sn (en-tête UCAD, Office du Baccalauréat et série lisibles). Séries S, 1er groupe, session de remplacement 2026. Aucun corrigé trouvé."}, {"g": 2, "y": 2025, "s": "philosophie/s2/2025_g2_sujet.pdf", "sp": 1, "n": "Sujet officiel du 2e groupe 2025, publié sur officedubac.sn. Aucun corrigé officiel trouvé. Corrigé non officiel rédigé par Claude (IA) : <a href=\"s2-philosophie-corriges.html#c2025\">ici</a> (NON OFFICIEL)."}, {"g": 3, "y": 2025, "s": "philosophie/s2/2025_g3_sujet.pdf", "sp": 1, "n": "Sujet de l'Office du Baccalauréat publié depuis officedubac.sn (en-tête UCAD, Office du Baccalauréat et série lisibles). Séries S, 1er groupe, session de remplacement 2025. Aucun corrigé trouvé."}, {"g": 1, "y": 2024, "s": "philosophie/s2/2024_g1_sujet.pdf", "sp": 1, "n": "Sujet vérifié : en-tête UCAD, Office du Baccalauréat et série S1-S2 (copie du PDF téléchargé depuis Samabac, source non officielle). Corrigé non disponible.", "c": null, "cp": null}, {"g": 2, "y": 2024, "s": "philosophie/s2/2024_g2_sujet.pdf", "sp": 1, "n": "Sujet officiel du 2e groupe 2024, publié sur officedubac.sn (code d'épreuve RB, session de remplacement). Aucun corrigé officiel trouvé. Corrigé non officiel rédigé par Claude (IA) : <a href=\"s2-philosophie-corriges.html#c2024\">ici</a> (NON OFFICIEL)."}, {"g": 3, "y": 2024, "s": "philosophie/s2/2024_g3_sujet.pdf", "sp": 1, "n": "Sujet de l'Office du Baccalauréat publié depuis officedubac.sn (en-tête UCAD, Office du Baccalauréat et série lisibles). Séries S, 1er groupe, session de remplacement 2024. Aucun corrigé trouvé."}]};
@@ -113,6 +118,11 @@ function show(y){
 }
 home();
 </script>
-<p style="text-align:center;margin:16px"><a href="fiches/philosophie/index.html">📚 Fiches de révision de philosophie</a></p>
+
+<script>
+(function(){var a=document.getElementById("bt-ann"),f=document.getElementById("bt-fic"),p=document.getElementById("app"),q=document.getElementById("pt-fic");
+function show(w){var fic=w==="fic";p.style.display=fic?"none":"";q.hidden=!fic;a.classList.toggle("on",!fic);f.classList.toggle("on",fic);}
+a.onclick=function(){show("ann")};f.onclick=function(){show("fic")};})();
+</script>
 </body>
 </html>
