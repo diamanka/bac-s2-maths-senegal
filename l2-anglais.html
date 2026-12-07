@@ -47,7 +47,7 @@ footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 </style>
 <style id="back-fix">.back,button.back,#bk{display:inline-flex!important;align-items:center;gap:8px;margin:8px 0 16px!important;padding:11px 18px!important;border-radius:12px;background:#1b5fc4!important;color:#fff!important;border:0;font:inherit;font-weight:700;font-size:1.1rem!important;text-decoration:none;cursor:pointer;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover,button.back:hover,#bk:hover{filter:brightness(1.08)}</style></head>
 <body>
-<header><h1 id="htitle">Annales Bac L2 – Anglais</h1><p id="hsub">Baccalauréat du Sénégal, série L2 · sujets officiels, puis demandez la correction</p></header>
+<header><h1 id="htitle">Annales Bac L2 – Anglais</h1><p id="hsub">Baccalauréat du Sénégal, série L2 · sujets officiels, puis demandez la correction</p></header><p id="pt-top" style="max-width:900px;margin:10px auto 0;padding:0 16px"></p>
 <main><div class="pt-tabs"><button class="pt-tab on" id="pt-ann" type="button">📄 Annales du Bac</button><button class="pt-tab t-fic" id="pt-fic" type="button">📚 Fiches de révision</button></div><div id="app"></div><div id="pt-panel" hidden><p class="pt-hint">Une fiche par notion du programme : l'essentiel, les repères, un plan ou une méthode et les pièges à éviter.</p><div class="pt-fgrid"><a class="pt-fcard" href="fiches/l2-anglais/grammaire-temps.html" style="--c1:#1b5fc4;--c2:#4aa3ff"><span class="ico">⏳</span><b>Les temps de l'anglais</b><small>Fiche · Série L2</small></a><a class="pt-fcard" href="fiches/l2-anglais/comprehension-texte.html" style="--c1:#117a65;--c2:#76d7c4"><span class="ico">📖</span><b>Compréhension de texte</b><small>Fiche · Série L2</small></a><a class="pt-fcard" href="fiches/l2-anglais/expression-ecrite.html" style="--c1:#8e44ad;--c2:#c39bd3"><span class="ico">✍️</span><b>Expression écrite</b><small>Fiche · Série L2</small></a><a class="pt-fcard" href="fiches/l2-anglais/vocabulaire-contexte.html" style="--c1:#d35400;--c2:#f5b041"><span class="ico">🔤</span><b>Vocabulaire et faux amis</b><small>Fiche · Série L2</small></a></div></div></main>
 <footer id="foot"></footer>
 <script>
@@ -123,6 +123,11 @@ home();
 (function(){var a=document.getElementById("pt-ann"),f=document.getElementById("pt-fic"),p=document.getElementById("app"),q=document.getElementById("pt-panel");
 function show(w){var fic=w==="fic";p.style.display=fic?"none":"";q.hidden=!fic;a.classList.toggle("on",!fic);f.classList.toggle("on",fic);}
 a.onclick=function(){show("ann")};f.onclick=function(){show("fic")};})();
+</script>
+<script>
+(function(){var app=document.getElementById("app"),top=document.getElementById("pt-top");
+function mv(){var b=app.querySelector(":scope > a.back");if(b&&top){top.appendChild(b);}}
+new MutationObserver(mv).observe(app,{childList:true});mv();})();
 </script>
 </body>
 </html>
