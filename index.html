@@ -423,7 +423,7 @@ document.querySelectorAll(".tags button").forEach(b=>b.addEventListener("click",
 const years=document.getElementById("years");
 for(let y=2026;y>=1997;y--){
   const b=document.createElement("button");b.type="button";b.textContent=y;b.setAttribute("aria-pressed","false");
-  b.addEventListener("click",()=>{yearSel=(yearSel===y)?null:y;syncYears();run();});
+  b.addEventListener("click",()=>{yearSel=(yearSel===y)?null:y;syncYears();run();resBox.scrollIntoView({behavior:"smooth",block:"start"});});
   years.appendChild(b);
 }
 function syncYears(){years.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(+b.textContent===yearSel)));}
