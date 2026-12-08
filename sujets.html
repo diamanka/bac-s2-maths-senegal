@@ -56,8 +56,8 @@ function L(){
  return G===1?YEARS:G===2?YEARS2:YEARS3
 }
 function P(y){
- if(SER==="s1"){return G===1?"sujets/s1/g1/"+y+"/":G===2?"sujets/s1/g2/"+y+"/":"sujets/s1/rempl/"+y+"/"}
- return G===1?"sujets/"+y+"/":G===2?"sujets/g2/"+y+"/":"sujets/rempl/"+y+"/"
+ if(SER==="s1"){return G===1?"sujets/s1/g1"+y+"/":G===2?"sujets/s1/g2/"+y+"/":"sujets/s1/rempl"+y+"/"}
+ return G===1?"sujets/"+y+"/":G===2?"sujets/g2/"+y+"/":"sujets/rempl"+y+"/"
 }
 function imgs(y,t,n){var h='<div class="pages">';for(var i=1;i<=n;i++)h+='<img loading="lazy" alt="Épreuve '+y+(t==="s"?" – sujet":" – corrigé")+', page '+i+'" src="'+P(y)+t+i+'.jpg">';return h+'</div>'}
 function syncHeader(){
@@ -69,7 +69,7 @@ function syncHeader(){
 }
 function home(){
  syncHeader();
- var h='<a class="back" href="'+(SER==="s1"?"s1.html":"s2-maths.html")+'">← Retour aux matières</a>'+(SER==="s1"?'<a class="back" href="fiches/s1/index.html" style="margin-left:14px">Fiches de révision →</a>':'')+'<div class="tabs"><button class="tab t1'+(G===1?' on':'')+'" data-g="1">1er groupe</button><button class="tab t2'+(G===2?' on':'')+'" data-g="2">2ème groupe</button><button class="tab t3'+(G===3?' on':'')+'" data-g="3">'+(SER==="s1"?"Remplacement":"Remplacement")+'</button></div><p class="hint">Choisissez une année.</p><div class="grid g'+G+'">';
+ var h='<a class="back" href="'+(SER==="s1"?"s1/":"s2/maths/")+'">← Retour aux matières</a>'+(SER==="s1"?'<a class="back" href="fiches/s1/index.html" style="margin-left:14px">Fiches de révision →</a>':'')+'<div class="tabs"><button class="tab t1'+(G===1?' on':'')+'" data-g="1">1er groupe</button><button class="tab t2'+(G===2?' on':'')+'" data-g="2">2ème groupe</button><button class="tab t3'+(G===3?' on':'')+'" data-g="3">'+(SER==="s1"?"Remplacement":"Remplacement")+'</button></div><p class="hint">Choisissez une année.</p><div class="grid g'+G+'">';
  L().forEach(function(e){
   if(!e.s){h+='<div class="yr off"><b>'+e.y+'</b><small>Sujet non disponible</small></div>';return}
   h+='<button class="yr" data-y="'+e.y+'"><b>'+e.y+'</b><small>'+(e.c?'<span class="okc">✓ Sujet + corrigé</span>':'Sujet seul')+'</small></button>'});

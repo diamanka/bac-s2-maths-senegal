@@ -1,46 +1,438 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Annales Bac Sénégal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annales du Bac Sénégal — toutes séries, 1997–2026</title>
+<meta name="description" content="Annales corrigées du baccalauréat sénégalais : sujets officiels et corrigés de 1997 à 2026, toutes séries (S1, S2, L'1, L2, LA, techniques). Recherche par série, matière et année.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta name="theme-color" content="#1b3a6b">
+<meta name="theme-color" content="#fdfaf6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e08a00;--ok:#1a7f4b;--line:#dbe1ee}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--ok:#4cc38a;--line:#2b3858}}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-header{background:var(--pri);color:#fff;padding:18px 16px}header h1{margin:0;font-size:1.3rem}header p{margin:4px 0 0;opacity:.9;font-size:.92rem}
-main{max-width:760px;margin:0 auto;padding:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
-.ch{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;color:inherit;text-decoration:none;border-top:4px solid #1b5fc4}
-a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
-.ch b{display:block;font-size:1.05rem}.ch small{color:var(--mut)}
-.ch.off{opacity:.55;border-top-color:var(--line)}
-.tag{display:inline-block;font-size:.78rem;color:var(--mut);margin-top:6px}
-.back{color:var(--pri);text-decoration:none;font-size:.95rem}
-.hint{color:var(--mut);font-size:.9rem}
-footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
+/* ---------- Jetons : primitifs -> sémantiques -> composants ---------- */
+:root{
+  --p-paper:#fdfaf6; --p-ink:#262626; --p-butter:#f2e297; --p-crimson:#db3356;
+  --paper:var(--p-paper); --ink:var(--p-ink);
+  --ink-2:#59544a;                    /* dérivé : encre désaturée, ratio 7:1 sur paper */
+  --line:#e3dccb;                     /* dérivé : échelle paper->ink */
+  --accent:var(--p-butter); --signal:var(--p-crimson);
+  --accent-ink:#262626;
+  --grid-line:rgba(38,38,38,.055);
+  --radius:7px;
+}
+[data-theme="dark"]{
+  --paper:#221f1b; --ink:#f2ecdf;
+  --ink-2:#b4ac9d;
+  --line:#443f36;
+  --accent:#f2e297; --signal:#f0607f;
+  --accent-ink:#262626;
+  --grid-line:rgba(242,236,223,.05);
+}
+/* ---------- Base ---------- */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Spectral",Georgia,serif; font-size:17px; line-height:1.65;
+  color:var(--ink); background:var(--paper);
+  background-image:
+    linear-gradient(var(--grid-line) 1px,transparent 1px),
+    linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);
+  background-size:24px 24px;
+  -webkit-font-smoothing:antialiased;
+  min-height:100dvh;
+}
+::selection{background:var(--accent);color:var(--accent-ink)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:2px}
+button{font:inherit;cursor:pointer;color:inherit}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.12;text-wrap:balance;font-weight:600}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* ---------- En-tête ---------- */
+header.site{
+  position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--paper) 92%,transparent);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{display:flex;align-items:baseline;gap:10px;font-weight:700;font-size:1.05rem}
+.brand .sq{width:11px;height:11px;background:var(--signal);display:inline-block;transform:translateY(1px)}
+nav.top{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+nav.top a,nav.top button.theme{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;
+  padding:10px 12px;background:none;border:0;border-radius:var(--radius);
+  transition:background .18s ease;
+}
+nav.top a:hover,nav.top button.theme:hover{background:var(--accent);color:var(--accent-ink)}
+nav.top button.theme svg{display:inline-block;vertical-align:-2px;margin-right:6px}
+/* ---------- Hero ---------- */
+.hero{padding:72px 0 56px;position:relative}
+.kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2)}
+.kicker b{color:var(--signal);font-weight:600}
+.hero h1{font-size:clamp(2.1rem,5.6vw,3.6rem);max-width:16ch;margin:.5em 0 .35em}
+.hero h1 em{font-style:italic;font-weight:500}
+.hero p.lede{max-width:58ch;color:var(--ink-2);font-size:1.05rem}
+.stamp{
+  position:absolute;right:20px;top:64px;transform:rotate(6deg);
+  border:2px solid var(--signal);color:var(--signal);border-radius:6px;
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:600;font-size:.8rem;letter-spacing:.14em;
+  padding:8px 14px;text-transform:uppercase;opacity:.9;
+}
+/* ---------- Recherche ---------- */
+.search{margin-top:34px;max-width:640px}
+.search form{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:8px;transition:border-color .18s ease}
+.search form:focus-within{border-color:var(--signal)}
+.search .prompt{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:600;color:var(--signal)}
+.search input{
+  flex:1;min-width:0;border:0;background:none;color:var(--ink);
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:1rem;letter-spacing:.02em;
+}
+.search input::placeholder{color:var(--ink-2)}
+.search input:focus{outline:none}
+.search button{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;
+  background:var(--ink);color:var(--paper);border:0;border-radius:var(--radius);padding:10px 18px;
+  transition:transform .15s ease;
+}
+.search button:hover{transform:translateY(-1px)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tags button{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.8rem;color:var(--ink-2);
+  background:none;border:1px solid var(--line);border-radius:99px;padding:8px 14px;min-height:44px;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.tags button:hover{background:var(--accent);color:var(--accent-ink);border-color:transparent}
+/* ---------- Résultats ---------- */
+.results{margin-top:22px;max-width:640px;display:none}
+.results.open{display:block}
+.results .count{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:6px}
+.rrow{display:flex;align-items:baseline;gap:10px;padding:10px 2px;border-radius:4px;transition:background .15s ease}
+.rrow:hover{background:var(--accent)}
+.rrow:hover .rt::before{content:"> ";color:var(--signal);font-family:"IBM Plex Mono",ui-monospace,monospace}
+.rrow .rt{font-weight:600;white-space:nowrap}
+.rrow .dots{flex:1;border-bottom:1px dotted var(--ink-2);transform:translateY(-5px);min-width:16px}
+.rrow .ry{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.8rem;color:var(--ink-2);white-space:nowrap}
+.results .empty{padding:12px 2px;color:var(--ink-2);font-style:italic}
+/* ---------- Statistiques ---------- */
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:44px;border-top:1px solid var(--line);padding-top:18px}
+.stats div{display:flex;flex-direction:column}
+.stats b{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:1.35rem;font-weight:600}
+.stats span{font-size:.85rem;color:var(--ink-2)}
+/* ---------- Sections ---------- */
+section.block{padding:56px 0}
+.shead{display:flex;align-items:baseline;gap:14px;margin-bottom:26px}
+.shead .no{font-family:"IBM Plex Mono",ui-monospace,monospace;color:var(--signal);font-weight:600;font-size:.85rem}
+.shead h2{font-size:clamp(1.5rem,3.4vw,2.1rem)}
+.shead .rule{flex:1;border-top:1px solid var(--line);transform:translateY(-6px)}
+/* ---------- Nouveautés ---------- */
+.news{background:var(--accent);color:var(--accent-ink);border-block:1px solid var(--line);--signal:#a31234}
+.news .shead .no{color:#8c6d00}
+.news .wrap{padding-top:40px;padding-bottom:44px}
+.news ul{list-style:none}
+.news li{padding:0;border-bottom:1px dashed rgba(38,38,38,.25)}
+.news li a{display:flex;align-items:baseline;gap:12px;padding:10px 0;min-height:44px;color:inherit;border-radius:4px}
+.news li a:hover .nmat{text-decoration:underline;text-underline-offset:3px}
+.news li:last-child{border-bottom:0}
+.news .nserie{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:600;font-size:.85rem;min-width:44px}
+.news .nmat{font-weight:600}
+.news .ndots{flex:1;border-bottom:1px dotted rgba(38,38,38,.45);transform:translateY(-5px);min-width:16px}
+.news .ny{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.8rem}
+.badge{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--signal);border:1.5px solid var(--signal);border-radius:4px;padding:2px 7px;white-space:nowrap}
+/* ---------- Familles de séries (colonnes décalées) ---------- */
+.fams{display:grid;gap:28px;grid-template-columns:1fr}
+@media (min-width:820px){
+  .fams{grid-template-columns:repeat(3,1fr);align-items:start}
+  .fam:nth-child(1){margin-top:56px}
+  .fam:nth-child(2){margin-top:0}
+  .fam:nth-child(3){margin-top:28px}
+}
+.fam{border-top:3px solid var(--ink);padding-top:14px}
+.fam h3{font-size:1.25rem;margin-bottom:2px}
+.fam .sub{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);margin-bottom:14px}
+.fam ul{list-style:none}
+.fam li a{display:flex;align-items:baseline;gap:10px;padding:11px 2px;min-height:44px;border-radius:4px;transition:background .15s ease}
+.fam li a:hover{background:var(--accent);color:var(--accent-ink)}
+.fam li a:hover .fs::before{content:"> ";color:var(--signal);font-family:"IBM Plex Mono",ui-monospace,monospace}
+.fam .fs{font-weight:600;white-space:nowrap}
+.fam .fd{flex:1;border-bottom:1px dotted var(--ink-2);transform:translateY(-5px);min-width:14px}
+.fam .fm{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.74rem;color:var(--ink-2);text-align:right}
+.fam li a:hover .fm{color:var(--accent-ink)}
+.fam .note{margin-top:12px;font-size:.85rem;color:var(--ink-2);font-style:italic}
+/* ---------- Index par année ---------- */
+.years{display:flex;flex-wrap:wrap;gap:6px}
+.years button{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.88rem;
+  background:none;border:1px solid var(--line);border-radius:var(--radius);
+  padding:10px 14px;min-height:44px;min-width:56px;color:var(--ink);
+  transition:background .15s ease,border-color .15s ease;
+}
+.years button:hover{background:var(--accent);border-color:transparent;color:var(--accent-ink)}
+.years button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.yhint{margin-top:14px;font-size:.85rem;color:var(--ink-2)}
+/* ---------- Méthode ---------- */
+.method{display:grid;gap:24px;grid-template-columns:1fr}
+@media (min-width:760px){.method{grid-template-columns:1fr 1fr}}
+.method .col h3{font-size:1.15rem;margin-bottom:6px}
+.method .col .num{font-family:"IBM Plex Mono",ui-monospace,monospace;color:var(--signal);font-weight:600;font-size:.85rem}
+.method .col p{color:var(--ink-2);font-size:.95rem}
+/* ---------- Pied ---------- */
+footer.site{border-top:1px solid var(--line);padding:36px 0 48px;margin-top:24px}
+footer .cols{display:grid;gap:20px;grid-template-columns:1fr}
+@media (min-width:700px){footer .cols{grid-template-columns:2fr 1fr}}
+footer p{font-size:.88rem;color:var(--ink-2);max-width:62ch}
+footer .lbl{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-bottom:8px}
+footer a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+footer a:hover{text-decoration-color:var(--signal)}
+@media (max-width:700px){.stamp{display:none}.hero{padding:48px 0 40px}}
 </style>
-<style id="back-fix">.back,button.back,#bk{display:inline-flex!important;align-items:center;gap:8px;margin:8px 0 16px!important;padding:11px 18px!important;border-radius:12px;background:#1b5fc4!important;color:#fff!important;border:0;font:inherit;font-weight:700;font-size:1.1rem!important;text-decoration:none;cursor:pointer;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover,button.back:hover,#bk:hover{filter:brightness(1.08)}</style></head>
+</head>
 <body>
-<header><h1>Annales Bac Sénégal</h1><p>Annales corrigées du baccalauréat sénégalais et entraînement par chapitre. Choisissez votre série.</p></header>
-<main>
 
-<div class="grid">
-<a class="ch" href="s1.html"><b>Série S1</b><small>Mathématiques : annales de 2006 à 2026, sujets et corrigés.</small></a>
-<a class="ch" href="s2.html"><b>Série S2</b><small>Mathématiques : annales, fiches de révision et entraînement par chapitre.</small></a>
-<a class="ch" href="l1.html"><b>Série L'1</b><small>Annales et matières de la série L'1.</small></a>
-<a class="ch" href="l2.html"><b>Série L2</b><small>Annales et matières de la série L2.</small></a>
-<a class="ch" href="la.html"><b>Série LA (L arabe)</b><small>Annales et matières de la série LA, avec la série L-AR regroupée.</small></a>
-<a class="ch" href="techniques.html"><b>Séries techniques</b><small>Séries S3, S4, S5, STEG, STIDD, T1-T2 et F6 : une page par série, sujets de 2023, 2024 et 2026.</small></a>
-<a class="ch" href="civilisation-s.html"><b>Civilisation arabo-islamique S1A-S2A</b><small>Sujets officiels 2024, 2025 et 2026.</small></a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Annales du Bac Sénégal — accueil">
+      <span class="sq" aria-hidden="true"></span>Annales<span style="font-weight:400">· Bac Sénégal</span>
+    </a>
+    <nav class="top" aria-label="Navigation principale">
+      <a href="#nouveautes">Nouveautés</a>
+      <a href="#series">Séries</a>
+      <a href="#annees">Années</a>
+      <a href="#methode">Méthode</a>
+      <button class="theme" id="themeToggle" type="button" aria-label="Basculer le thème clair / sombre">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" fill="currentColor" stroke="none" opacity=".35"/></svg><span id="themeLabel">Sombre</span>
+      </button>
+    </nav>
+  </div>
+</header>
 
-</div>
+<main id="top">
+
+  <!-- HERO + RECHERCHE -->
+  <div class="wrap hero">
+    <div class="stamp" aria-hidden="true">Session 2026</div>
+    <p class="kicker">Office du Baccalauréat · Dakar — <b>Annales corrigées</b></p>
+    <h1>Trente ans d'épreuves du bac, <em>classées, corrigées,</em> prêtes à travailler.</h1>
+    <p class="lede">Sujets officiels et corrigés du baccalauréat sénégalais, de 1997 à 2026, pour toutes les séries. Cherchez une épreuve, ou choisissez votre série ci-dessous.</p>
+
+    <div class="search">
+      <form id="searchForm" role="search" aria-label="Rechercher une épreuve">
+        <span class="prompt" aria-hidden="true">&gt;</span>
+        <input id="q" type="search" autocomplete="off" spellcheck="false"
+               placeholder="S2 maths 2024, philo L2, physique…"
+               aria-label="Rechercher par série, matière ou année">
+        <button type="submit">Chercher</button>
+      </form>
+      <div class="tags" role="group" aria-label="Recherches rapides">
+        <button type="button" data-q="S2 maths">#S2 · Maths</button>
+        <button type="button" data-q="2026">#Session 2026</button>
+        <button type="button" data-q="L2 français">#L2 · Français</button>
+        <button type="button" data-q="STEG">#STEG</button>
+        <button type="button" data-q="philosophie">#Philosophie</button>
+      </div>
+      <div class="results" id="results" aria-live="polite">
+        <p class="count" id="resCount"></p>
+        <div id="resList"></div>
+      </div>
+    </div>
+
+    <div class="stats" aria-label="Le site en chiffres">
+      <div><b>1997–2026</b><span>30 sessions d'annales</span></div>
+      <div><b>13</b><span>séries générales et techniques</span></div>
+      <div><b>20</b><span>matières couvertes</span></div>
+      <div><b>2</b><span>outils : annales + entraînement par chapitre</span></div>
+    </div>
+  </div>
+
+  <!-- NOUVEAUTÉS -->
+  <section class="news" id="nouveautes" aria-labelledby="t-nouv">
+    <div class="wrap">
+      <div class="shead"><span class="no">01</span><h2 id="t-nouv">Nouveautés — session 2026</h2><span class="rule"></span></div>
+      <ul>
+        <li><a href="s2/maths/"><span class="nserie">S2</span><span class="nmat">Mathématiques — sujet et corrigé, 1<sup>er</sup> groupe</span><span class="ndots"></span><span class="badge">Corrigé</span><span class="ny">2026</span></a></li>
+        <li><a href="l1/allemand/"><span class="nserie">L'1</span><span class="nmat">Allemand — sujets et corrigés des trois groupes</span><span class="ndots"></span><span class="badge">Nouveau</span><span class="ny">2026</span></a></li>
+        <li><a href="s2/physique/"><span class="nserie">S2</span><span class="nmat">Sciences physiques — sujets officiels</span><span class="ndots"></span><span class="ny">2026</span></a></li>
+        <li><a href="la/civilisation/"><span class="nserie">LA</span><span class="nmat">Civilisation arabo-islamique — sujets officiels</span><span class="ndots"></span><span class="ny">2026</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SÉRIES -->
+  <section class="block" id="series" aria-labelledby="t-series">
+    <div class="wrap">
+      <div class="shead"><span class="no">02</span><h2 id="t-series">Choisissez votre série</h2><span class="rule"></span></div>
+      <div class="fams">
+
+        <div class="fam">
+          <h3>Séries scientifiques</h3>
+          <p class="sub">Maths · Physique · SVT</p>
+          <ul>
+            <li><a href="s2/"><span class="fs">S2</span><span class="fd"></span><span class="fm">Annales 1997–2026<br>+ entraînement par chapitre</span></a></li>
+            <li><a href="s1/"><span class="fs">S1</span><span class="fd"></span><span class="fm">Maths 2006–2026<br>Physique · SVT</span></a></li>
+            <li><a href="s1a-s2a/"><span class="fs">S1A · S2A</span><span class="fd"></span><span class="fm">Civilisation<br>arabo-islamique</span></a></li>
+          </ul>
+          <p class="note">Les matières littéraires du bac S (français, anglais, philo…) sont rangées dans chaque série.</p>
+        </div>
+
+        <div class="fam">
+          <h3>Séries littéraires</h3>
+          <p class="sub">Lettres · Langues · Philosophie</p>
+          <ul>
+            <li><a href="l1/"><span class="fs">L'1</span><span class="fd"></span><span class="fm">11 matières<br>dont 8 langues</span></a></li>
+            <li><a href="l2/"><span class="fs">L2</span><span class="fd"></span><span class="fm">14 matières<br>dont économie</span></a></li>
+            <li><a href="la/"><span class="fs">LA</span><span class="fd"></span><span class="fm">regroupe L-AR<br>études islamiques</span></a></li>
+          </ul>
+          <p class="note">La série LA regroupe désormais les annales de l'ancienne série L-AR.</p>
+        </div>
+
+        <div class="fam">
+          <h3>Séries techniques</h3>
+          <p class="sub">Industriel · Tertiaire · Agricole</p>
+          <ul>
+            <li><a href="techniques/s3/"><span class="fs">S3</span><span class="fd"></span><span class="fm">Sujets 2023–2026</span></a></li>
+            <li><a href="techniques/s4-s5/"><span class="fs">S4 · S5</span><span class="fd"></span><span class="fm">Sujets 2023–2026</span></a></li>
+            <li><a href="techniques/steg/"><span class="fs">STEG</span><span class="fd"></span><span class="fm">Gestion · économie</span></a></li>
+            <li><a href="techniques/stidd/"><span class="fs">STIDD</span><span class="fd"></span><span class="fm">Développement durable</span></a></li>
+            <li><a href="techniques/t1-t2/"><span class="fs">T1 · T2</span><span class="fd"></span><span class="fm">Sujets 2023–2026</span></a></li>
+            <li><a href="techniques/f6/"><span class="fs">F6</span><span class="fd"></span><span class="fm">Sujets 2023–2026</span></a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ANNÉES -->
+  <section class="block" id="annees" aria-labelledby="t-annees">
+    <div class="wrap">
+      <div class="shead"><span class="no">03</span><h2 id="t-annees">Toutes les épreuves, par année</h2><span class="rule"></span></div>
+      <div class="years" id="years" role="group" aria-label="Filtrer par année"></div>
+      <p class="yhint">Une année sélectionnée filtre la recherche ci-dessus.</p>
+    </div>
+  </section>
+
+  <!-- MÉTHODE -->
+  <section class="block" id="methode" aria-labelledby="t-methode">
+    <div class="wrap">
+      <div class="shead"><span class="no">04</span><h2 id="t-methode">Comment travailler avec le site</h2><span class="rule"></span></div>
+      <div class="method">
+        <div class="col">
+          <p class="num">Étape 1 — Chapitres</p>
+          <h3>On s'entraîne d'abord par chapitre</h3>
+          <p>Fiches de révision et questions d'entraînement originales, inspirées des types d'exercices du bac (S2 pour l'instant). On consolide chapitre par chapitre : limites, probabilités, nombres complexes…</p>
+        </div>
+        <div class="col">
+          <p class="num">Étape 2 — Annales</p>
+          <h3>Puis on enchaîne les sujets complets</h3>
+          <p>Les épreuves officielles de 1997 à 2026, en conditions réelles : on lit le sujet, on cherche, puis on ouvre le corrigé. Les deux outils se complètent, dans cet ordre.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
-<footer>Les corrigés non officiels sont rédigés par Claude (IA) et vérifiés par calcul ; faites-les relire par votre professeur.</footer>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <p class="lbl">Sources et avertissement</p>
+      <p>Sujets et corrigés officiels de l'Office du Baccalauréat (UCAD, Dakar), d'après officedubac.sn et sigmaths.net. Les corrigés non officiels sont rédigés par IA et vérifiés par calcul — faites-les relire par votre professeur.</p>
+    </div>
+    <div>
+      <p class="lbl">Crédits</p>
+      <p>Créé par Ousmane Diamanka, ingénieur en data science et automatisation robotique.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- Données réelles (extrait du dépôt) ---------- */
+const BASE="";
+const INDEX=[
+ {s:"S2",m:"Mathématiques",y0:1997,y1:2026,note:"Sujets + corrigés · fiches · entraînement",u:"s2/maths/"},
+ {s:"S2",m:"Sciences physiques",y0:2023,y1:2026,note:"Sujets + corrigés officiels",u:"s2/physique/"},
+ {s:"S2",m:"SVT",y0:2023,y1:2026,note:"Sujets + corrigés officiels",u:"s2/svt/"},
+ {s:"S2",m:"Français",y0:2024,y1:2026,note:"Sujets officiels",u:"s2/francais/"},
+ {s:"S2",m:"Anglais",y0:2024,y1:2026,note:"Sujets officiels",u:"s2/anglais/"},
+ {s:"S2",m:"Philosophie",y0:2024,y1:2025,note:"Sujets officiels",u:"s2/philosophie/"},
+ {s:"S2",m:"Histoire-Géographie",y0:2024,y1:2026,note:"Sujets officiels",u:"s2/histoire-geographie/"},
+ {s:"S1",m:"Mathématiques",y0:2006,y1:2026,note:"Sujets + corrigés",u:"s1/maths/"},
+ {s:"S1",m:"Sciences physiques",y0:2023,y1:2026,note:"Sujets + corrigés",u:"s1/physique/"},
+ {s:"S1",m:"SVT",y0:2023,y1:2026,note:"Sujets + corrigés",u:"s1/svt/"},
+ {s:"S1",m:"Français",y0:2024,y1:2026,note:"Sujets officiels",u:"s1/francais/"},
+ {s:"S1",m:"Anglais",y0:2024,y1:2026,note:"Sujets officiels",u:"s1/anglais/"},
+ {s:"S1",m:"Philosophie",y0:2024,y1:2026,note:"Sujets officiels",u:"s1/philosophie/"},
+ {s:"S1",m:"Histoire-Géographie",y0:2024,y1:2026,note:"Sujets officiels",u:"s1/histoire-geographie/"},
+ {s:"S1A·S2A",m:"Civilisation arabo-islamique",y0:2024,y1:2026,note:"Sujets officiels",u:"s1a-s2a/"},
+ {s:"L'1",m:"Français",y0:2024,y1:2026,note:"Sujets officiels",u:"l1/francais/"},
+ {s:"L'1",m:"Anglais",y0:2024,y1:2026,note:"Sujets officiels",u:"l1/anglais/"},
+ {s:"L'1",m:"Allemand",y0:2024,y1:2026,note:"Sujets + corrigés",u:"l1/allemand/"},
+ {s:"L'1",m:"Espagnol",y0:2024,y1:2026,note:"Sujets officiels",u:"l1/espagnol/"},
+ {s:"L'1",m:"Arabe",y0:2024,y1:2026,note:"Sujets officiels",u:"l1/arabe/"},
+ {s:"L'1",m:"Philosophie",y0:2024,y1:2026,note:"Sujets officiels",u:"l1/philosophie/"},
+ {s:"L'1",m:"Mathématiques",y0:2024,y1:2026,note:"Sujets officiels",u:"l1/maths/"},
+ {s:"L2",m:"Français",y0:2024,y1:2026,note:"Sujets officiels",u:"l2/francais/"},
+ {s:"L2",m:"Anglais",y0:2024,y1:2026,note:"Sujets officiels",u:"l2/anglais/"},
+ {s:"L2",m:"Économie",y0:2024,y1:2026,note:"Sujets officiels",u:"l2/economie/"},
+ {s:"L2",m:"Mathématiques",y0:2024,y1:2026,note:"Sujets officiels",u:"l2/maths/"},
+ {s:"L2",m:"Sciences physiques",y0:2024,y1:2026,note:"Sujets officiels",u:"l2/physique/"},
+ {s:"L2",m:"SVT",y0:2024,y1:2026,note:"Sujets officiels",u:"l2/svt/"},
+ {s:"LA",m:"Arabe",y0:2024,y1:2026,note:"Sujets officiels (LA + L-AR)",u:"la/arabe/"},
+ {s:"LA",m:"Études islamiques",y0:2024,y1:2026,note:"Sujets officiels",u:"la/etudes-islamiques/"},
+ {s:"LA",m:"Littérature arabe",y0:2024,y1:2026,note:"Sujets officiels",u:"la/litterature-arabe/"},
+ {s:"LA",m:"Philosophie",y0:2024,y1:2026,note:"Sujets officiels",u:"la/philosophie/"},
+ {s:"STEG",m:"Toutes matières",y0:2023,y1:2026,note:"Sujets par matière",u:"techniques/steg/"},
+ {s:"STIDD",m:"Toutes matières",y0:2023,y1:2026,note:"Sujets par matière",u:"techniques/stidd/"},
+ {s:"S3",m:"Toutes matières",y0:2023,y1:2026,note:"Sujets par matière",u:"techniques/s3/"},
+ {s:"S4·S5",m:"Toutes matières",y0:2023,y1:2026,note:"Sujets par matière",u:"techniques/s4-s5/"},
+ {s:"T1·T2",m:"Toutes matières",y0:2023,y1:2026,note:"Sujets par matière",u:"techniques/t1-t2/"},
+ {s:"F6",m:"Toutes matières",y0:2023,y1:2026,note:"Sujets par matière",u:"techniques/f6/"}
+];
+const NORM=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/['’]/g,"");
+const ALIAS={maths:"mathematiques",math:"mathematiques",philo:"philosophie",eco:"economie",pc:"physique",physiques:"physique",sp:"physique",hg:"histoire",geo:"geographie",esp:"espagnol",all:"allemand",ang:"anglais",fr:"francais",civ:"civilisation",islam:"islamiques",lar:"la"};
+const EXPAND=t=>ALIAS[t]||t;
+const q=document.getElementById("q"),resBox=document.getElementById("results"),
+      resList=document.getElementById("resList"),resCount=document.getElementById("resCount");
+let yearSel=null;
+function run(){
+  const tokens=NORM(q.value).split(/\s+/).filter(Boolean);
+  const hits=INDEX.filter(e=>{
+    const hay=NORM(e.s+" "+e.m+" "+e.note);
+    const txt=tokens.filter(t=>!/^\d{4}$/.test(t)).every(t=>hay.includes(EXPAND(t)));
+    const yrs=tokens.filter(t=>/^\d{4}$/.test(t)).map(Number);
+    const yearOk=yrs.every(y=>y>=e.y0&&y<=e.y1)&&(yearSel===null||(yearSel>=e.y0&&yearSel<=e.y1));
+    return txt&&yearOk;
+  });
+  resBox.classList.add("open");
+  resCount.textContent=hits.length?hits.length+" résultat"+(hits.length>1?"s":""):"Aucun résultat";
+  resList.innerHTML=hits.length
+    ?hits.map(e=>`<a class="rrow" href="${BASE+e.u}"><span class="rt">${e.s} · ${e.m}</span><span class="dots"></span><span class="ry">${e.y0}–${e.y1} · ${e.note}</span></a>`).join("")
+    :`<p class="empty">Essayez une autre série, matière ou année — par exemple « S1 physique 2025 ».</p>`;
+}
+document.getElementById("searchForm").addEventListener("submit",ev=>{ev.preventDefault();run();resBox.scrollIntoView({behavior:"smooth",block:"nearest"});});
+q.addEventListener("input",()=>{ if(q.value.trim().length>1||yearSel!==null) run(); else resBox.classList.remove("open"); });
+document.querySelectorAll(".tags button").forEach(b=>b.addEventListener("click",()=>{
+  yearSel=null;syncYears();q.value=b.dataset.q;run();q.focus();
+}));
+/* ---------- Index par année ---------- */
+const years=document.getElementById("years");
+for(let y=2026;y>=1997;y--){
+  const b=document.createElement("button");b.type="button";b.textContent=y;b.setAttribute("aria-pressed","false");
+  b.addEventListener("click",()=>{yearSel=(yearSel===y)?null:y;syncYears();run();});
+  years.appendChild(b);
+}
+function syncYears(){years.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(+b.textContent===yearSel)));}
+/* ---------- Thème ---------- */
+const root=document.documentElement,tgl=document.getElementById("themeToggle"),tglL=document.getElementById("themeLabel");
+function setTheme(t){root.dataset.theme=t;localStorage.setItem("abs-theme",t);tglL.textContent=t==="dark"?"Clair":"Sombre";}
+setTheme(localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+tgl.addEventListener("click",()=>setTheme(root.dataset.theme==="dark"?"light":"dark"));
+</script>
 <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(function(){});}</script>
 </body>
 </html>
