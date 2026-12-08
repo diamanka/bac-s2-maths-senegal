@@ -38,11 +38,12 @@ footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 .fcard b{display:block;font-size:1.02rem;margin-top:6px}
 .fcard small{opacity:.9}
 
+.tab.t-fic{border-color:#8a5a00;color:#8a5a00}.tab.t-fic.on{background:#8a5a00;border-color:#8a5a00;color:#fff}
 </style>
 <style id="back-fix">.back,button.back,#bk{display:inline-flex!important;align-items:center;gap:8px;margin:8px 0 16px!important;padding:11px 18px!important;border-radius:12px;background:#1b5fc4!important;color:#fff!important;border:0;font:inherit;font-weight:700;font-size:1.1rem!important;text-decoration:none;cursor:pointer;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover,button.back:hover,#bk:hover{filter:brightness(1.08)}</style></head>
 <body>
-<header><h1 id="htitle">Annales Anglais</h1><p id="hsub">Baccalauréat du Sénégal · lisez le sujet, puis demandez la correction</p></header>
-<main id="app"></main>
+<header><h1 id="htitle">Annales Anglais</h1><p id="hsub">Baccalauréat du Sénégal · lisez le sujet, puis demandez la correction</p></header><p id="pt-top" style="max-width:900px;margin:10px auto 0;padding:0 16px"></p>
+<main><div class="tabs"><button class="tab on" id="bt-ann" type="button">📄 Annales du Bac</button><button class="tab t-fic" id="bt-fic" type="button">📚 Fiches de révision</button></div><div id="app"></div><div id="pt-fic" hidden><p class="hint">Une fiche par notion du programme : l'essentiel, un tableau récapitulatif, la méthode et les pièges à éviter.</p><div class="fgrid"><a class="fcard" href="fiches/l2-anglais/grammaire-temps.html" style="--c1:#1b5fc4;--c2:#4aa3ff"><span class="ico">⏳</span><b>Les temps de l'anglais</b><small>Fiche · Anglais</small></a><a class="fcard" href="fiches/l2-anglais/comprehension-texte.html" style="--c1:#117a65;--c2:#76d7c4"><span class="ico">📖</span><b>Compréhension de texte</b><small>Fiche · Anglais</small></a><a class="fcard" href="fiches/l2-anglais/expression-ecrite.html" style="--c1:#8e44ad;--c2:#c39bd3"><span class="ico">✍️</span><b>Expression écrite</b><small>Fiche · Anglais</small></a><a class="fcard" href="fiches/l2-anglais/vocabulaire-contexte.html" style="--c1:#d35400;--c2:#f5b041"><span class="ico">🔤</span><b>Vocabulaire et faux amis</b><small>Fiche · Anglais</small></a></div></div></main>
 <footer id="foot"></footer>
 <script>
 var DATA={"s2":[{"g":1,"y":2026,"s":"anglais/s2/2026_g1_sujet.pdf","sp":3,"n":"Sujet officiel du 1er groupe 2026, publié sur officedubac.sn. Aucun corrigé officiel trouvé pour l'instant."},{"g":1,"y":2025,"s":"anglais/s2/2025_g1_sujet.pdf","sp":4,"n":"Sujet officiel du 1er groupe 2025, publié sur officedubac.sn. Le corrigé officiel (ANSWER KEY) figure à la fin du PDF."},{"g":1,"y":2024,"s":"anglais/s2/2024_g1_sujet.pdf","sp":3,"n":"Sujet officiel du 1er groupe 2024, publié sur officedubac.sn. Aucun corrigé officiel séparé trouvé."},{"g":3,"y":2024,"s":"anglais/s2/2024_rempl_sujet.pdf","sp":4,"n":"Sujet officiel de la session de remplacement 2024 (1er groupe), publié sur officedubac.sn. Le corrigé officiel (ANSWER KEY) figure à la fin du PDF."}]};
@@ -112,6 +113,16 @@ function show(y){
   }
 }
 home();
+</script>
+<script>
+(function(){var a=document.getElementById("bt-ann"),f=document.getElementById("bt-fic"),p=document.getElementById("app"),q=document.getElementById("pt-fic");
+function show(w){var fic=w==="fic";p.style.display=fic?"none":"";q.hidden=!fic;a.classList.toggle("on",!fic);f.classList.toggle("on",fic);}
+a.onclick=function(){show("ann")};f.onclick=function(){show("fic")};})();
+</script>
+<script>
+(function(){var app=document.getElementById("app"),top=document.getElementById("pt-top");
+function mv(){var b=app.querySelector(":scope > a.back");if(b&&top){top.appendChild(b);}}
+new MutationObserver(mv).observe(app,{childList:true});mv();})();
 </script>
 </body>
 </html>
