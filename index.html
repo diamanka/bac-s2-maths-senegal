@@ -174,7 +174,8 @@ section.block{padding:56px 0}
 }
 .years button:hover{background:var(--accent);border-color:transparent;color:var(--accent-ink)}
 .years button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.yhint{margin-top:14px;font-size:.85rem;color:var(--ink-2)}
+.yrow{margin-top:18px}.ylab{display:block;font-size:.85rem;color:var(--ink-2);margin-bottom:8px}
+.years button{font-size:.8rem;padding:8px 10px;min-height:38px;min-width:52px}
 /* ---------- Méthode ---------- */
 .method{display:grid;gap:24px;grid-template-columns:1fr}
 @media (min-width:760px){.method{grid-template-columns:1fr 1fr}}
@@ -202,7 +203,7 @@ footer a:hover{text-decoration-color:var(--signal)}
     <nav class="top" aria-label="Navigation principale">
       <a href="#nouveautes">Nouveautés</a>
       <a href="#series">Séries</a>
-      <a href="#annees">Années</a>
+      <a href="#recherche">Années</a>
       <a href="#methode">Méthode</a>
       <button class="theme" id="themeToggle" type="button" aria-label="Basculer le thème clair / sombre">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" fill="currentColor" stroke="none" opacity=".35"/></svg><span id="themeLabel">Sombre</span>
@@ -220,7 +221,7 @@ footer a:hover{text-decoration-color:var(--signal)}
     <h1>Trente ans d'épreuves du bac, <em>classées, corrigées,</em> prêtes à travailler.</h1>
     <p class="lede">Sujets officiels et corrigés du baccalauréat sénégalais, de 1997 à 2026, pour toutes les séries. Cherchez une épreuve, ou choisissez votre série ci-dessous.</p>
 
-    <div class="search">
+    <div class="search" id="recherche">
       <form id="searchForm" role="search" aria-label="Rechercher une épreuve">
         <span class="prompt" aria-hidden="true">&gt;</span>
         <input id="q" type="search" autocomplete="off" spellcheck="false"
@@ -228,6 +229,10 @@ footer a:hover{text-decoration-color:var(--signal)}
                aria-label="Rechercher par série, matière ou année">
         <button type="submit">Chercher</button>
       </form>
+      <div class="yrow">
+        <span class="ylab">Par année :</span>
+        <div class="years" id="years" role="group" aria-label="Filtrer par année"></div>
+      </div>
       <div class="tags" role="group" aria-label="Recherches rapides">
         <button type="button" data-q="S2 maths">#S2 · Maths</button>
         <button type="button" data-q="2026">#Session 2026</button>
@@ -308,14 +313,6 @@ footer a:hover{text-decoration-color:var(--signal)}
   </section>
 
   <!-- ANNÉES -->
-  <section class="block" id="annees" aria-labelledby="t-annees">
-    <div class="wrap">
-      <div class="shead"><span class="no">03</span><h2 id="t-annees">Toutes les épreuves, par année</h2><span class="rule"></span></div>
-      <div class="years" id="years" role="group" aria-label="Filtrer par année"></div>
-      <p class="yhint">Une année sélectionnée filtre la recherche ci-dessus.</p>
-    </div>
-  </section>
-
   <!-- MÉTHODE -->
   <section class="block" id="methode" aria-labelledby="t-methode">
     <div class="wrap">
