@@ -95,7 +95,7 @@ function show(y){
   var e=L().filter(function(x){return x.y===y})[0];
   var h='<button class="back" id="bk">← Toutes les années</button><h2>Français – Bac '+y+''+'</h2>';
   if(e.n)h+='<p class="note">'+e.n+'</p>';
-  h+=e.s?imgs(e.s,e.sp):'';
+  h+=e.s?(e.sp?imgs(e.s,e.sp):'<div style="margin:10px 0"><a class="b" href="'+e.s+'" target="_blank" rel="noopener">📄 Ouvrir le sujet (PDF)</a></div>'):'
   h+='<div id="corr">'+(e.c?'<button class="b" id="go">Je veux voir la correction</button>':(e.cl?'<button class="b" id="go2">Je veux voir mon corrigé rédigé (NON OFFICIEL)</button>':'<div class="note"><b>Pas de correction disponible pour ce sujet.</b></div>'))+'</div>';
   app.innerHTML=h;
   document.getElementById("bk").onclick=home;
