@@ -165,17 +165,11 @@ section.block{padding:56px 0}
 .fam li a:hover .fm{color:var(--accent-ink)}
 .fam .note{margin-top:12px;font-size:.85rem;color:var(--ink-2);font-style:italic}
 /* ---------- Index par année ---------- */
-.years{display:flex;flex-wrap:wrap;gap:6px}
-.years button{
   font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.88rem;
   background:none;border:1px solid var(--line);border-radius:var(--radius);
   padding:10px 14px;min-height:44px;min-width:56px;color:var(--ink);
   transition:background .15s ease,border-color .15s ease;
 }
-.years button:hover{background:var(--accent);border-color:transparent;color:var(--accent-ink)}
-.years button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.yrow{margin-top:18px}.ylab{display:block;font-size:.85rem;color:var(--ink-2);margin-bottom:8px}
-.years button{font-size:.8rem;padding:8px 10px;min-height:38px;min-width:52px}
 /* ---------- Méthode ---------- */
 .method{display:grid;gap:24px;grid-template-columns:1fr}
 @media (min-width:760px){.method{grid-template-columns:1fr 1fr}}
@@ -229,10 +223,6 @@ footer a:hover{text-decoration-color:var(--signal)}
                aria-label="Rechercher par série, matière ou année">
         <button type="submit">Chercher</button>
       </form>
-      <div class="yrow">
-        <span class="ylab">Par année :</span>
-        <div class="years" id="years" role="group" aria-label="Filtrer par année"></div>
-      </div>
       <div class="tags" role="group" aria-label="Recherches rapides">
         <button type="button" data-q="S2 maths">#S2 · Maths</button>
         <button type="button" data-q="2026">#Session 2026</button>
@@ -255,9 +245,16 @@ footer a:hover{text-decoration-color:var(--signal)}
   </div>
 
   <!-- NOUVEAUTÉS -->
+    <section class="block" id="annees" aria-labelledby="t-annees">
+    <div class="wrap">
+      <div class="shead"><span class="no">01</span><h2 id="t-annees">Index par année</h2><span class="rule"></span></div>
+      <p class="hint2">Chaque session rassemble toutes les épreuves de l'année, toutes séries confondues.</p>
+      <div class="ygrid2"><a href="annees/2026/">2026<small>232 docs</small></a><a href="annees/2025/">2025<small>198 docs</small></a><a href="annees/2024/">2024<small>361 docs</small></a><a href="annees/2023/">2023<small>94 docs</small></a><a href="annees/2022/">2022<small>37 docs</small></a><a href="annees/2021/">2021<small>83 docs</small></a><a href="annees/2020/">2020<small>11 docs</small></a><a href="annees/2019/">2019<small>16 docs</small></a><a href="annees/2018/">2018<small>10 docs</small></a><a href="annees/2017/">2017<small>10 docs</small></a><a href="annees/2016/">2016<small>8 docs</small></a><a href="annees/2015/">2015<small>7 docs</small></a><a href="annees/2014/">2014<small>10 docs</small></a><a href="annees/2013/">2013<small>7 docs</small></a><a href="annees/2012/">2012<small>9 docs</small></a><a href="annees/2011/">2011<small>9 docs</small></a><a href="annees/2010/">2010<small>8 docs</small></a><a href="annees/2009/">2009<small>7 docs</small></a><a href="annees/2008/">2008<small>7 docs</small></a><a href="annees/2007/">2007<small>4 docs</small></a><a href="annees/2006/">2006<small>5 docs</small></a></div>
+    </div>
+  </section>
   <section class="news" id="nouveautes" aria-labelledby="t-nouv">
     <div class="wrap">
-      <div class="shead"><span class="no">01</span><h2 id="t-nouv">Nouveautés — session 2026</h2><span class="rule"></span></div>
+      <div class="shead"><span class="no">02</span><h2 id="t-nouv">Nouveautés — session 2026</h2><span class="rule"></span></div>
       <ul>
         <li><a href="s2/maths/"><span class="nserie">S2</span><span class="nmat">Mathématiques — sujet et corrigé, 1<sup>er</sup> groupe</span><span class="ndots"></span><span class="badge">Corrigé</span><span class="ny">2026</span></a></li>
         <li><a href="l1/allemand/"><span class="nserie">L'1</span><span class="nmat">Allemand — sujets et corrigés des trois groupes</span><span class="ndots"></span><span class="badge">Nouveau</span><span class="ny">2026</span></a></li>
@@ -270,7 +267,7 @@ footer a:hover{text-decoration-color:var(--signal)}
   <!-- SÉRIES -->
   <section class="block" id="series" aria-labelledby="t-series">
     <div class="wrap">
-      <div class="shead"><span class="no">02</span><h2 id="t-series">Choisissez votre série</h2><span class="rule"></span></div>
+      <div class="shead"><span class="no">03</span><h2 id="t-series">Choisissez votre série</h2><span class="rule"></span></div>
       <div class="fams">
 
         <div class="fam">
@@ -323,13 +320,6 @@ footer a:hover{text-decoration-color:var(--signal)}
     </div>
   </section>
 
-    <section class="block" id="annees" aria-labelledby="t-annees">
-    <div class="wrap">
-      <div class="shead"><span class="no">03</span><h2 id="t-annees">Index par année</h2><span class="rule"></span></div>
-      <p class="hint2">Chaque session rassemble toutes les épreuves de l'année, toutes séries confondues.</p>
-      <div class="ygrid2"><a href="annees/2026/">2026<small>232 docs</small></a><a href="annees/2025/">2025<small>198 docs</small></a><a href="annees/2024/">2024<small>361 docs</small></a><a href="annees/2023/">2023<small>94 docs</small></a><a href="annees/2022/">2022<small>37 docs</small></a><a href="annees/2021/">2021<small>83 docs</small></a><a href="annees/2020/">2020<small>11 docs</small></a><a href="annees/2019/">2019<small>16 docs</small></a><a href="annees/2018/">2018<small>10 docs</small></a><a href="annees/2017/">2017<small>10 docs</small></a><a href="annees/2016/">2016<small>8 docs</small></a><a href="annees/2015/">2015<small>7 docs</small></a><a href="annees/2014/">2014<small>10 docs</small></a><a href="annees/2013/">2013<small>7 docs</small></a><a href="annees/2012/">2012<small>9 docs</small></a><a href="annees/2011/">2011<small>9 docs</small></a><a href="annees/2010/">2010<small>8 docs</small></a><a href="annees/2009/">2009<small>7 docs</small></a><a href="annees/2008/">2008<small>7 docs</small></a><a href="annees/2007/">2007<small>4 docs</small></a><a href="annees/2006/">2006<small>5 docs</small></a></div>
-    </div>
-  </section>
 
   
   <!-- MÉTHODE -->
@@ -440,9 +430,9 @@ const years=document.getElementById("years");
 for(let y=2026;y>=1997;y--){
   const b=document.createElement("button");b.type="button";b.textContent=y;b.setAttribute("aria-pressed","false");
   b.addEventListener("click",()=>{yearSel=(yearSel===y)?null:y;syncYears();run();resBox.scrollIntoView({behavior:"smooth",block:"start"});});
-  years.appendChild(b);
+  if(years)years.appendChild(b);
 }
-function syncYears(){years.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(+b.textContent===yearSel)));}
+function syncYears(){if(!years)return;years.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(+b.textContent===yearSel)));}
 /* ---------- Thème ---------- */
 const root=document.documentElement,tgl=document.getElementById("themeToggle"),tglL=document.getElementById("themeLabel");
 function setTheme(t){root.dataset.theme=t;localStorage.setItem("abs-theme",t);tglL.textContent=t==="dark"?"Clair":"Sombre";}
