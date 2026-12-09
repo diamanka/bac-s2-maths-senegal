@@ -203,7 +203,7 @@ footer a:hover{text-decoration-color:var(--signal)}
     <nav class="top" aria-label="Navigation principale">
       <a href="#nouveautes">Nouveautés</a>
       <a href="#series">Séries</a>
-      <a href="#recherche">Années</a>
+      <a href="annees/">Années</a>
       <a href="#methode">Méthode</a>
       <button class="theme" id="themeToggle" type="button" aria-label="Basculer le thème clair / sombre">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" fill="currentColor" stroke="none" opacity=".35"/></svg><span id="themeLabel">Sombre</span>
@@ -312,7 +312,26 @@ footer a:hover{text-decoration-color:var(--signal)}
     </div>
   </section>
 
-  <!-- ANNÉES -->
+  <style>.ygrid2{display:flex;flex-wrap:wrap;gap:10px}.ygrid2 a{display:block;padding:10px 14px;border:1px solid var(--line,#dbe1ee);border-radius:10px;background:var(--card,#fff);color:inherit;text-decoration:none;font-weight:600}.ygrid2 a small{display:block;font-weight:400;color:var(--mut,#5b6785);font-size:.8rem}</style>
+  <section class="block" id="autres-series" aria-labelledby="t-autres">
+    <div class="wrap">
+      <div class="shead"><span class="no">+</span><h2 id="t-autres">Autres séries &amp; filières</h2><span class="rule"></span></div>
+      <div class="grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;max-width:1080px;margin:0 auto"><a class="ch" href="lar/"><b>Série LAR</b><small>Français, anglais et histoire-géographie.</small></a>
+<a class="ch" href="s3/"><b>Série S3</b><small>Filière technique : maths, français, anglais, physique, philosophie.</small></a>
+<a class="ch" href="s4-s5/"><b>Séries S4-S5</b><small>Filières techniques : maths, français, SVT, anglais, philosophie.</small></a>
+<a class="ch" href="techniques/"><b>Filières techniques</b><small>STEG, STIDD, F6, T1-T2 : épreuves de spécialité.</small></a></div>
+    </div>
+  </section>
+
+    <section class="block" id="annees" aria-labelledby="t-annees">
+    <div class="wrap">
+      <div class="shead"><span class="no">03</span><h2 id="t-annees">Index par année</h2><span class="rule"></span></div>
+      <p class="hint2">Chaque session rassemble toutes les épreuves de l'année, toutes séries confondues.</p>
+      <div class="ygrid2"><a href="2026/">2026<small>232 docs</small></a><a href="2025/">2025<small>198 docs</small></a><a href="2024/">2024<small>311 docs</small></a><a href="2023/">2023<small>53 docs</small></a><a href="2022/">2022<small>5 docs</small></a><a href="2021/">2021<small>6 docs</small></a><a href="2020/">2020<small>11 docs</small></a><a href="2019/">2019<small>14 docs</small></a><a href="2018/">2018<small>10 docs</small></a><a href="2017/">2017<small>10 docs</small></a><a href="2016/">2016<small>8 docs</small></a><a href="2015/">2015<small>7 docs</small></a><a href="2014/">2014<small>10 docs</small></a><a href="2013/">2013<small>7 docs</small></a><a href="2012/">2012<small>9 docs</small></a><a href="2011/">2011<small>9 docs</small></a><a href="2010/">2010<small>8 docs</small></a><a href="2009/">2009<small>7 docs</small></a><a href="2008/">2008<small>7 docs</small></a><a href="2007/">2007<small>4 docs</small></a><a href="2006/">2006<small>5 docs</small></a></div>
+    </div>
+  </section>
+
+  
   <!-- MÉTHODE -->
   <section class="block" id="methode" aria-labelledby="t-methode">
     <div class="wrap">
