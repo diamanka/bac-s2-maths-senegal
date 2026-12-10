@@ -44,7 +44,7 @@ footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 .grid .yr{min-width:0;overflow-wrap:anywhere}.b{overflow-wrap:anywhere}
 @media(prefers-color-scheme:dark){header,.tab.on,button.b{color:#101c31}}
 </style>
-<link rel="stylesheet" href="../../annales-ui.css"><script defer src="../../annales-ui.js"></script></head>
+<link rel="stylesheet" href="../../annales-ui.css?v=311"><script defer src="../../annales-ui.js?v=311"></script></head>
 <body>
 <header><h1 id="htitle">Annales du Bac L’1 – Français</h1><p id="hsub">Baccalauréat du Sénégal · sujets et corrigés par groupe</p></header>
 <main><div class="secs"><button class="sec on" id="pt-ann" type="button">Annales du Bac</button><button class="sec" id="bt-exercices" aria-pressed="false" type="button">Exercices</button></div><div id="app"></div><section id="exercices" hidden><h2>Exercices corrigés</h2><p>Choisissez un chapitre ou un thème pour ouvrir ses exercices.</p><ul><li><a href="../../exercices/francais-theme-01.html">Thème 1 : La poésie, la Négritude et l&#x27;engagement (3 Sujets Types)</a> <small>(3)</small></li><li><a href="../../exercices/francais-theme-02.html">Thème 2 : Le roman africain et francophone (3 Sujets Types)</a> <small>(3)</small></li><li><a href="../../exercices/francais-theme-03.html">Thème 3 : Le théâtre (Pouvoir, révolte et condition humaine — 3 Sujets Types)</a> <small>(3)</small></li><li><a href="../../exercices/francais-theme-04.html">Thème 4 : L&#x27;essai, la culture et les défis contemporains (3 Sujets Types)</a> <small>(3)</small></li></ul></section></main>
@@ -71,9 +71,8 @@ function home(){
   var entries=L();
   if(!entries.length)h+='<p class="note">Aucun document pour ce groupe.</p>';
   h+='<div class="ann-grid">'+entries.map(function(e,i){
-    var status=e.s?(e.c?'✓ Sujet + corrigé':(e.cl?'✓ Sujet + corrigé rédigé (non officiel)':'Sujet seul')):(e.c?'Corrigé seul':'Corrigé rédigé (non officiel)');
-    if(e.cn)status+=' (statut non vérifié)';
-    var meta=(groupKey(e.g)==='r'?GROUPS[e.g]+(e.code?' · ':''):'')+(e.code||'');
+    var status=e.s?(e.c||e.cl?'Sujet + corrigé':'Pas de corrigé disponible'):'Pas de sujet disponible';
+    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';
     return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl)&&!e.cn?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
   }).join('')+'</div></div>';
   app.innerHTML=h;
@@ -82,20 +81,18 @@ function home(){
   bindSec();
 }
 function bindSec(){app.querySelectorAll('button.sec').forEach(function(b){b.onclick=function(){SEC=b.dataset.s;home()}});}
-function pdf(link,label){return '<div class="ann-pdf"><div class="ann-pdf-tools"><a class="b" href="'+esc(link)+'">'+label+'</a><button type="button" class="ann-preview-toggle" aria-expanded="false">Aperçu dans la page</button></div></div>'}
+function reader(link,label,auto){return '<div class="ann-reader" data-kind="'+(/\.pdf(?:[?#]|$)/i.test(link)?'pdf':'html')+'"'+(auto?' data-auto':'')+'><a href="'+esc(link)+'">'+label+'</a><div class="ann-render"></div></div>'}
 function show(e){
-  var h='<div class="ann-ui"><button class="back" id="bk">← Toutes les années</button><h2>'+esc(document.getElementById('htitle').textContent.replace('Annales du Bac ','Bac '))+' · '+e.y+'</h2><p>'+GROUPS[e.g]+(e.code?' · '+esc(e.code):'')+'</p>';
-  if(e.n)h+='<p class="note">'+esc(e.n)+'</p>';
-  if(e.s)h+=pdf(e.s,'Ouvrir le sujet (PDF)');
-  if(e.seul)h+='<p class="note">Ce corrigé est conservé à part : aucun sujet ne lui est associé ici.</p>';
-  if(e.cn)h+='<p class="warn">Le statut officiel de ce corrigé n’est pas confirmé.</p>';
-  if(e.c||e.cl)h+='<button class="b" id="go" aria-expanded="false" aria-controls="corr">Je veux voir la correction</button><div id="corr" hidden>'+(e.c?pdf(e.c,'Ouvrir le corrigé (PDF)'):'')+(e.cl?'<p><a href="'+esc(e.cl)+'">Voir le corrigé rédigé (NON OFFICIEL)</a></p>':'')+'</div>';
-  if(!e.c&&!e.cl)h+='<p class="note">Aucun corrigé associé à ce sujet.</p>';
+  var h='<div class="ann-ui"><button class="back" id="bk">← Toutes les années</button><h2>'+e.y+' · '+GROUPS[e.g]+'</h2>';
+  if(e.s)h+=reader(e.s,'Sujet',true);
+  else h+='<p>Pas de sujet disponible</p>';
+  if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+(e.c?reader(e.c,'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
+  else h+='<p>Pas de corrigé disponible</p>';
   app.innerHTML=h+'</div>';
   var back=document.getElementById('bk');
   back.onclick=function(){home();var card=app.querySelectorAll('button.yr')[L().indexOf(e)];if(card)card.focus()};
   back.focus({preventScroll:true});
-  if(e.c||e.cl)document.getElementById('go').onclick=function(){var z=document.getElementById('corr');z.hidden=!z.hidden;this.setAttribute('aria-expanded',String(!z.hidden));if(!z.hidden)z.querySelector('a').focus()};
+  if(window.Annales)window.Annales.openIn(app);
   window.scrollTo(0,0);
 }
 home();

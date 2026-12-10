@@ -1,4 +1,14 @@
 (() => {
+  const vendor = new URL('lecteur-pdf/', document.currentScript.src);
+  let engine;
+  const loadPDF = () => engine ??= import(new URL('pdf.min.mjs', vendor)).then(pdf => {
+    pdf.GlobalWorkerOptions.workerSrc = new URL('pdf.worker.min.mjs', vendor).href;
+    return pdf;
+  });
+  const states = new WeakMap();
+  const active = new Set();
+  const visible = node => node.isConnected && !node.closest('[hidden], details:not([open])') && !!node.getClientRects().length;
+
   function filter(root, group) {
     for (const tab of root.querySelectorAll('.ann-tabs button')) tab.setAttribute('aria-pressed', String(tab.dataset.g === group));
     for (const card of root.querySelectorAll('.ann-card[data-g]')) {
@@ -7,23 +17,122 @@
     }
     for (const section of root.querySelectorAll('.ann-section')) section.hidden = !section.querySelector('.ann-card:not([hidden])');
   }
-  document.addEventListener('click', (event) => {
+
+  function clear(reader) {
+    const state = states.get(reader);
+    if (!state) return;
+    states.delete(reader);
+    active.delete(reader);
+    state.observer?.disconnect();
+    state.task?.destroy().catch(() => {});
+    reader.querySelector('.ann-render').replaceChildren();
+    delete reader.dataset.open;
+  }
+
+  async function render(reader) {
+    if (states.has(reader) || !visible(reader)) return;
+    const link = reader.querySelector('a');
+    const view = reader.querySelector('.ann-render');
+    const title = link.textContent;
+    const state = {};
+    active.add(reader);
+    states.set(reader, state);
+    reader.dataset.open = 'true';
+    const live = () => states.get(reader) === state;
+    const fail = () => {
+      if (!live()) return;
+      clear(reader);
+      view.textContent = 'Le document ne s’affiche pas ici.';
+      reader.dataset.failed = 'true';
+    };
+    if (reader.dataset.kind === 'images') {
+      for (const [i, src] of JSON.parse(reader.dataset.images).entries()) {
+        const img = new Image();
+        img.alt = `${title} — page ${i + 1}`;
+        img.loading = i ? 'lazy' : 'eager';
+        img.onerror = fail;
+        img.src = src;
+        view.append(img);
+      }
+      return;
+    }
+    if (reader.dataset.kind === 'html') {
+      const frame = document.createElement('iframe');
+      frame.title = title;
+      frame.src = link.href;
+      view.append(frame);
+      return;
+    }
+    view.textContent = 'Chargement…';
+    try {
+      const pdf = await loadPDF();
+      if (!live()) return;
+      const dir = name => new URL(name + '/', vendor).href;
+      state.task = pdf.getDocument({url:link.href, cMapUrl:dir('cmaps'), cMapPacked:true,
+        standardFontDataUrl:dir('standard_fonts'), wasmUrl:dir('wasm'), isEvalSupported:false});
+      const file = await state.task.promise;
+      if (!live()) return;
+      const paint = async (slot, n) => {
+        const sheet = await file.getPage(n);
+        if (!live()) return;
+        const unit = sheet.getViewport({scale:1});
+        const width = Math.min(1500, Math.max(760, (view.clientWidth || 380) * Math.min(2, devicePixelRatio || 1)));
+        const viewport = sheet.getViewport({scale:width / unit.width});
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.ceil(viewport.width);
+        canvas.height = Math.ceil(viewport.height);
+        canvas.setAttribute('role','img');
+        canvas.setAttribute('aria-label',`${title} — page ${n}`);
+        await sheet.render({canvas, canvasContext:canvas.getContext('2d'), viewport}).promise;
+        if (live()) slot.replaceChildren(canvas);
+      };
+      const first = document.createElement('div');
+      await paint(first, 1);
+      if (!live()) return;
+      view.replaceChildren(first);
+      state.observer = new IntersectionObserver(entries => {
+        for (const entry of entries) if (entry.isIntersecting) {
+          state.observer.unobserve(entry.target);
+          paint(entry.target, Number(entry.target.dataset.page)).catch(fail);
+        }
+      }, {rootMargin:'400px'});
+      for (let n=2;n<=file.numPages;n++) {
+        const slot = document.createElement('div');
+        slot.className = 'ann-sheet';
+        slot.dataset.page = n;
+        view.append(slot);
+        state.observer.observe(slot);
+      }
+    } catch { fail(); }
+  }
+
+  function openIn(root) {
+    for (const reader of active) if (!visible(reader)) clear(reader);
+    for (const reader of root.querySelectorAll('.ann-reader[data-auto]:not([data-failed])')) {
+      if (visible(reader)) render(reader);
+    }
+  }
+  window.Annales = {openIn};
+  document.addEventListener('toggle', event => {
+    const box = event.target;
+    if (!box.matches?.('.ann-card,.ann-correction')) return;
+    if (box.open && box.matches('.ann-card')) {
+      for (const other of box.parentElement.querySelectorAll('.ann-card[open]')) if (other !== box) other.open = false;
+    }
+    if (!box.open) {
+      for (const reader of box.querySelectorAll('.ann-reader')) clear(reader);
+      for (const inner of box.querySelectorAll('details[open]')) inner.open = false;
+    } else openIn(box);
+  }, true);
+  document.addEventListener('click', event => {
     const tab = event.target.closest('.ann-catalogue .ann-tabs button');
     if (tab) filter(tab.closest('.ann-catalogue'), tab.dataset.g);
-    const button = event.target.closest('.ann-preview-toggle');
-    if (!button) return;
-    const wrap = button.closest('.ann-pdf');
-    const frame = wrap.querySelector('iframe');
-    if (frame) frame.remove();
-    else {
-      const link = wrap.querySelector('a');
-      const preview = document.createElement('iframe');
-      preview.className = 'ann-preview';
-      preview.title = link.textContent.trim();
-      preview.src = link.href;
-      wrap.append(preview);
-    }
-    button.textContent = frame ? 'Aperçu dans la page' : 'Fermer l’aperçu';
-    button.setAttribute('aria-expanded', String(!frame));
+    const link = event.target.closest('.ann-reader > a');
+    if (!link || link.parentElement.dataset.failed || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    render(link.parentElement);
   });
+  new MutationObserver(() => {
+    for (const reader of active) if (!reader.isConnected) clear(reader);
+  }).observe(document.body,{childList:true,subtree:true});
 })();
