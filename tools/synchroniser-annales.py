@@ -37,6 +37,12 @@ CODES_COURTS = {
     'philosophie/l2/2022_g2_sujet.pdf': '22G02NB0112',
 }
 decoder = json.JSONDecoder()
+# Codes d’anciens en-têtes : vérifier ces documents sans élargir l’appariement.
+ENTETES_ANCIENS = {
+    'francais/l1/2019_g1_sujet.pdf': ('01-19 G 01 A-20', r'01-19\s+G\s+01\s+A-\s*20', 2),
+    'francais/l2/2019_g1_sujet.pdf': ('01-19 G 01 A-20', r'01-19\s+G\s+01\s+A-\s*20', 2),
+    'francais/l2/2020_g1_sujet.pdf': ('2020 G 36 A 01', r'2020\s+G\s+36\s+A\s+01', 1),
+}
 # Fichiers conservés à leur URL d’origine, mais dont le contenu n’est pas un énoncé.
 AIDES = {
     'e09d6a8852ec8fbc1a555721634ba115c1811a85d4f6ed75269628bd7cecb3e8': 'Grille d’évaluation',
@@ -65,6 +71,7 @@ def local(page, url):
     return p.as_posix() if p.is_file() else None
 
 def groups(p, codes):
+    if p in ENTETES_ANCIENS: return 1
     if len(codes) == 1:
         flags = set(codes[0][-6:-4]); return (2 if 'B' in flags else 1) + (2 if 'R' in flags else 0)
     n = Path(p).stem.lower()
@@ -84,6 +91,11 @@ def inspect(p):
         if p in CODES_COURTS:
             codes = sorted(set(codes) | set(re.findall(r'\d{2}G\d{2}[NR][AB]\d{4}', t)))
             assert codes == [CODES_COURTS[p]], (p, codes)
+    if p in ENTETES_ANCIENS:
+        code, pattern, count = ENTETES_ANCIENS[p]
+        t = subprocess.check_output(['pdftotext', '-layout', p, '-'], text=True)
+        assert len(re.findall(pattern, t)) == count, p
+        codes = [code]
     return p, hashlib.sha256(raw).hexdigest(), codes
 
 def label(s): return SER.get(s, s.upper())
@@ -152,6 +164,10 @@ def main():
     with ThreadPoolExecutor(10) as pool:
         meta = {p:(sha,cs) for p,sha,cs in pool.map(inspect,paths)}
     for p in paths:
+        if p == 'francais/l2/2020_g1_sujet.pdf':
+            # L’en-tête indique L-AR. Garder l’ancienne URL du PDF fonctionnelle.
+            assert meta[p][0] == '647fcde3bd66710be479ddc18e11efafc12052791eb06e3c94e83fcc09b5b967', p
+            dims[p] = ('lar', *dims[p][1:])
         if meta[p][0] in AIDES:
             dims[p] = (*dims[p][:3], 'aide')
         if meta[p][0] == '449468c938340d527748f429bdc4d59553de32d9fb9f4f2d425ea0df443f0465':
@@ -185,6 +201,7 @@ def main():
             common_papers.append((subject, series, code))
     non_official = {canon(p) for p in non_official if p in meta}
     def year(p):
+        if p in ENTETES_ANCIENS: return dims[p][2]
         ys = {int(c[:4]) if c[4]=='G' else 2000+int(c[:2]) for c in meta[p][1]}
         return next(iter(ys)) if len(ys)==1 else dims[p][2]
     corr = defaultdict(list)
