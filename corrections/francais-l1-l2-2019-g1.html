@@ -11,10 +11,15 @@ section article+article{border-top:1px solid var(--line);margin-top:1rem;padding
 body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
 @media(prefers-color-scheme:dark){body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}}
 /*home-pill*/
-.home-pi<span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>ll{position:fixed;right:14px;bottom:14px;z-index:60;display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
 .home-pill:hover{background:#1b3a6b}
+.home-pill.search-pill{background:#00853f}
+.home-pill.search-pill:hover{background:#006b33}
+.home-pill.print-pill{background:#e31b23;border:0;cursor:pointer}
+.home-pill.print-pill:hover{background:#b21419}
 @media(prefers-color-scheme:dark){.home-pill{background:#8fb3ff;color:#101822}.home-pill:hover{background:#a8c6ff}}
-</style></head>
+</style><style id="print-css">@media print{.nav-pills,.navigation{display:none!important}body::before{display:none}body{background:#fff!important;color:#000!important}header{background:#fff!important;border:0}main,header>div{max-width:none}.solution,.avis{background:#fff!important;box-shadow:none;border:1px solid #bbb}h1,h2,h3,.kicker,th{color:#000!important}a{color:#000!important;text-decoration:none}img{max-width:100%!important}figure,.table{break-inside:avoid}h2,h3{break-after:avoid}}</style></head>
 <body><header><div><p class="kicker">Baccalauréat du Sénégal · L’1 et L2 · 2019 · 1er groupe</p><h1>Français — Corrigé</h1><nav class="navigation" aria-label="Navigation"><a class="back" href="../annales-par-serie/l1/#francais">← Annales L’1</a><a class="back" href="../annales-par-serie/l2/#francais">← Annales L2</a><a href="../francais/l1/2019_g1_sujet.pdf">Consulter le sujet original</a></nav></div></header>
 <main>
 <p class="avis"><strong>NON OFFICIEL</strong> · Proposition de corrigé rédigée par une IA à partir des deux pages du sujet portant l’en-tête de l’Office du Baccalauréat. Code imprimé : 01-19 G 01 A-20. L’épreuve est commune aux séries L1a, L1b, L’1 et L2.</p>
@@ -52,4 +57,4 @@ body::before{content:"";display:block;height:3px;background:linear-gradient(90de
 <h3>III. Définition et conclusion</h3>
 <p>Le théâtre est l’art de représenter une action devant des spectateurs par des voix, des corps, des gestes et un espace de jeu. Il emprunte à la vie des situations qu’il choisit et transforme ; en retour, il donne à voir les conventions, les rôles et les conflits auxquels nous ne prêtons pas toujours attention. Il n’est donc ni une simple copie de la vie ni un divertissement qui en serait entièrement séparé.</p>
 </section>
-</main></body></html>
+</main><span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a><button class="home-pill print-pill" type="button" onclick="window.print()" aria-label="Imprimer le corrigé">🖨 Imprimer</button></span></body></html>

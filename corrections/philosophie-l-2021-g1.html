@@ -11,10 +11,15 @@ section article+article{border-top:1px solid var(--line);margin-top:1rem;padding
 body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
 @media(prefers-color-scheme:dark){body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}}
 /*home-pill*/
-.home-pi<span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>ll{position:fixed;right:14px;bottom:14px;z-index:60;display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
 .home-pill:hover{background:#1b3a6b}
+.home-pill.search-pill{background:#00853f}
+.home-pill.search-pill:hover{background:#006b33}
+.home-pill.print-pill{background:#e31b23;border:0;cursor:pointer}
+.home-pill.print-pill:hover{background:#b21419}
 @media(prefers-color-scheme:dark){.home-pill{background:#8fb3ff;color:#101822}.home-pill:hover{background:#a8c6ff}}
-</style></head>
+</style><style id="print-css">@media print{.nav-pills,.navigation{display:none!important}body::before{display:none}body{background:#fff!important;color:#000!important}header{background:#fff!important;border:0}main,header>div{max-width:none}.solution,.avis{background:#fff!important;box-shadow:none;border:1px solid #bbb}h1,h2,h3,.kicker,th{color:#000!important}a{color:#000!important;text-decoration:none}img{max-width:100%!important}figure,.table{break-inside:avoid}h2,h3{break-after:avoid}}</style></head>
 <body><header><div><p class="kicker">Baccalauréat du Sénégal · L’1, L2 et LA · 2021 · 1er groupe</p><h1>Philosophie — Corrigé</h1><nav class="navigation" aria-label="Navigation"><a class="back" href="../annales-par-serie/l1/#philosophie">← Annales L’1</a><a class="back" href="../annales-par-serie/l2/#philosophie">← Annales L2</a><a class="back" href="../annales-par-serie/la/#philosophie">← Annales LA</a><a href="../philosophie/l2/2021_g1_sujet.pdf">Consulter le sujet original</a></nav></div></header>
 <main>
 <p class="avis"><strong>NON OFFICIEL</strong> · Proposition de corrigé rédigée par une IA à partir du sujet portant l’en-tête de l’Office du Baccalauréat. Code imprimé : 21G02NA0128. L’épreuve est commune aux séries L1a, L1b, L’1, L2 et LA.</p>
@@ -52,4 +57,4 @@ body::before{content:"";display:block;height:3px;background:linear-gradient(90de
 <p>La thèse est convaincante dans le cas de la liberté de parole : je peux expliquer, réviser ou défendre ma position parce que d’autres peuvent me répondre sans crainte. Mais des personnes également libres peuvent vouloir des choses incompatibles, par exemple occuper au même moment un lieu commun pour deux activités différentes. Une règle débattue et révisable peut alors limiter ce que chacun fait à un instant donné, tout en empêchant qu’un seul groupe accapare le lieu. C’est une réponse possible à l’objection ; ce n’est pas une règle que l’extrait attribue à Bakounine.</p>
 <p><strong>Conclusion possible.</strong> La liberté des autres ne supprime ni les conflits ni la nécessité de trouver des règles communes. La force du texte est de distinguer le pouvoir d’imposer sa volonté de la liberté qu’on exerce au milieu de personnes reconnues comme ses égales.</p>
 </section>
-</main></body></html>
+</main><span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a><button class="home-pill print-pill" type="button" onclick="window.print()" aria-label="Imprimer le corrigé">🖨 Imprimer</button></span></body></html>
