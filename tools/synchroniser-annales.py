@@ -44,6 +44,7 @@ def local(page, url):
     u = urlsplit(url)
     if u.scheme or u.netloc: return None
     p = Path(os.path.normpath(Path(page).parent / unquote(u.path)))
+    if p.is_dir(): p /= 'index.html'
     return p.as_posix() if p.is_file() else None
 
 def groups(p, codes):
@@ -76,6 +77,8 @@ def main():
     config = {}
     hints = defaultdict(dict)
     weak = {}
+    non_official = set()
+    legacy_written = set()
     for page in sorted(Path('.').glob('**/index.html')):
         h = read(page)
         if args.restaurer_depuis:
@@ -89,16 +92,23 @@ def main():
         series, mat = ('lar',page.parts[-2]) if page.parts[:2] == ('la','l-ar') else page.parts[:2]
         key = series if series in d else next(iter(d))
         config[page] = (h,a,b,series,mat)
-        for e in d[key]:
+        groups_to_restore=[(series,e) for e in d[key]]
+        if series in ('s1','s2') and all(k in d for k in ('s1','s2')):
+            other='s1' if series=='s2' else 's2'
+            groups_to_restore.extend((other,e) for e in d[other])
+        for restored_series,e in groups_to_restore:
             s = local(page,e.get('s')); c = local(page,e.get('c')); cl = local(page,e.get('cl'))
-            if not s: continue
-            if c: weak[(series,mat,s)] = c
             if cl:
                 frag = urlsplit(e['cl']).fragment
                 if not frag or re.search(r'\bid=["\']'+re.escape(frag)+r'["\']',read(cl)):
-                    hints[(series,mat,s)]['cl'] = cl + ('#'+frag if frag else '')
+                    link=cl+('#'+frag if frag else '')
+                    if s: hints[(restored_series,mat,s)]['cl'] = link
+                    if e.get('y',0)>=2006: legacy_written.add((restored_series,mat,e['y'],e.get('g',0),link))
+                    if cl.endswith('.pdf'): non_official.add(cl)
+            if not s: continue
+            if c: weak[(restored_series,mat,s)] = c
             for k in ('sp','cp','cn','n'):
-                if k in e: hints[(series,mat,s)][k] = e[k]
+                if k in e: hints[(restored_series,mat,s)][k] = e[k]
 
     paths = []
     dims = {}
@@ -121,6 +131,7 @@ def main():
     for p in sorted(paths, key=lambda p:(not bool(re.search(r'\d{4}_g[123][ab]?_(?:sujet|corrige)\.pdf$',p)),p)):
         canonical.setdefault((meta[p][0],dims[p][3]),p)
     def canon(p): return canonical[(meta[p][0],dims[p][3])]
+    non_official = {canon(p) for p in non_official if p in meta}
     def year(p):
         ys = {int(c[:4]) for c in meta[p][1]}
         return next(iter(ys)) if len(ys)==1 else dims[p][2]
@@ -160,11 +171,22 @@ def main():
         if 'c' in e:
             paired.add((s,m,e['c']))
             if h.get('cn') and not candidates: e['cn']=True
+            if e['c'] in non_official: e['cn']=True
         if h.get('cl'): e['cl']=h['cl']
+        if e.get('cl') in meta:
+            e['cl']=canon(e['cl']); paired.add((s,m,e['cl']))
+            if e.get('c')==e['cl']: e.pop('c'); e.pop('cn',None)
         # Les notes anciennes peuvent affirmer qu’un corrigé maintenant rétabli est absent.
         n=h.get('n','')
         if n and not re.search(r'corrig|aucun|disponible|relecture|<',n,re.I): e['n']=n
         records[s,m].append(e)
+
+    active_written={(s,m,e['cl']) for (s,m),entries in records.items() for e in entries if e.get('cl')}
+    for s,m,y,g,p in sorted(legacy_written):
+        link=canon(p) if p in meta else p
+        if (s,m,link) in active_written: continue
+        active_written.add((s,m,link)); paired.add((s,m,link))
+        records[s,m].append({'y':y,'g':g if g in GROUP else 0,'cl':link,'seul':True})
 
     for p in paths:
         s,m,_,kind=dims[p]
@@ -172,6 +194,7 @@ def main():
         seen.add((s,m,canon(p)))
         cs=meta[p][1]
         e={'y':year(p),'g':groups(p,cs),'c':canon(p),'seul':True}
+        if canon(p) in non_official: e['cn']=True
         if len(cs)==1: e['code']=cs[0]
         records[s,m].append(e)
 
@@ -321,7 +344,7 @@ function home(){
   var entries=L();
   if(!entries.length)h+='<p class="note">Aucun document pour ce groupe.</p>';
   h+='<div class="grid">'+entries.map(function(e,i){
-    var status=e.s?(e.c?'Sujet + corrigé':(e.cl?'Sujet + corrigé rédigé':'Sujet seul')):'Corrigé seul';
+    var status=e.s?(e.c?'Sujet + corrigé':(e.cl?'Sujet + corrigé rédigé':'Sujet seul')):(e.c?'Corrigé seul':'Corrigé rédigé (non officiel)');
     if(e.cn)status+=' (statut non vérifié)';
     return '<button class="yr" data-i="'+i+'"><b>'+e.y+'</b><small>'+status+(e.code?'<br>'+esc(e.code):'')+'</small></button>';
   }).join('')+'</div>';
