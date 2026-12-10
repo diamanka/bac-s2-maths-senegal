@@ -195,19 +195,7 @@ footer a{text-decoration:underline;text-underline-offset:3px;text-decoration-col
 footer a:hover{text-decoration-color:var(--signal)}
 @media (max-width:700px){.hero{padding:48px 0 40px}}
 
-#autres-series .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;max-width:1080px;margin:0 auto}
-#autres-series .ch{
-  display:block;border:1px solid var(--line);border-top:3px solid var(--ink);
-  border-radius:var(--radius);background:var(--paper);padding:16px 18px;min-height:44px;
-  transition:background .15s ease,border-color .15s ease,transform .15s ease;
-}
-#autres-series .ch:hover{background:var(--accent);border-color:transparent;transform:translateY(-2px)}
-#autres-series .ch{align-items:flex-start;text-align:left}
-#autres-series .ch b{display:block;margin-bottom:6px}
-#autres-series .ch small{display:block;line-height:1.55;color:var(--ink-2)}
-#autres-series .ch:hover small{color:var(--accent-ink)}
-
-@media (max-width:600px){body{overflow-x:hidden}#autres-series .grid{grid-template-columns:1fr!important;max-width:100%!important}.ygrid2{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}}
+@media (max-width:600px){body{overflow-x:hidden}}
 </style>
 </head>
 <body>
@@ -299,6 +287,7 @@ footer a:hover{text-decoration-color:var(--signal)}
             <li><a href="l1/"><span class="fs">L&#39;1</span><span class="fd"></span><span class="fm">11 matières<br>dont 8 langues</span></a></li>
             <li><a href="l2/"><span class="fs">L2</span><span class="fd"></span><span class="fm">14 matières<br>dont économie</span></a></li>
             <li><a href="la/"><span class="fs">LA</span><span class="fd"></span><span class="fm">regroupe L-AR<br>études islamiques</span></a></li>
+            <li><a href="lar/"><span class="fs">LAR</span><span class="fd"></span><span class="fm">Français · anglais<br>histoire-géographie</span></a></li>
           </ul>
           <p class="note">La série LA regroupe désormais les annales de l'ancienne série L-AR.</p>
         </div>
@@ -320,18 +309,7 @@ footer a:hover{text-decoration-color:var(--signal)}
     </div>
   </section>
 
-  <section class="block" id="autres-series" aria-labelledby="t-autres">
-    <div class="wrap">
-      <div class="shead"><span class="no">+</span><h2 id="t-autres">Autres séries &amp; filières</h2><span class="rule"></span></div>
-      <div class="grid"><a class="ch" href="lar/"><b>Série LAR</b><small>Français, anglais et histoire-géographie.</small></a>
-<a class="ch" href="s3/"><b>Série S3</b><small>Filière technique : maths, français, anglais, physique, philosophie.</small></a>
-<a class="ch" href="s4-s5/"><b>Séries S4-S5</b><small>Filières techniques : maths, français, SVT, anglais, philosophie.</small></a>
-<a class="ch" href="techniques/"><b>Filières techniques</b><small>STEG, STIDD, F6, T1-T2 : épreuves de spécialité.</small></a></div>
-    </div>
-  </section>
 
-
-  
   <!-- MÉTHODE -->
   <section class="block" id="methode" aria-labelledby="t-methode">
     <div class="wrap">
