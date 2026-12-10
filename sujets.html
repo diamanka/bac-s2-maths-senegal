@@ -86,7 +86,8 @@ function show(y){
  app.innerHTML=h;document.getElementById("bk").onclick=home;window.scrollTo(0,0);
  if(e.c)document.getElementById("go").onclick=function(){document.getElementById("corr").innerHTML='<h2>Correction – Bac '+y+'</h2>'+imgs(y,"c",e.c)+'<button class="back" id="bk2">← Toutes les années</button>';document.getElementById("bk2").onclick=home;document.getElementById("corr").scrollIntoView()}
 }
-home();
+var _y=parseInt(new URLSearchParams(location.search).get("y"),10);
+if(_y&&L().some(function(x){return x.y===_y&&x.s})){show(_y)}else{home()};
 </script>
 </body>
 </html>
