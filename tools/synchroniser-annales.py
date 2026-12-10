@@ -31,6 +31,8 @@ CODES_COURTS = {
     'economie/l2/2021_g1_sujet.pdf': '21G23NA0149',
     'economie/l2/2021_g2_sujet.pdf': '21G23NB0133',
     'economie/l2/2022_g1_sujet.pdf': '22G23NA0149',
+    'philosophie/l2/2021_g1_sujet.pdf': '21G02NA0128',
+    'philosophie/la/2021_g1_sujet.pdf': '21G02NA0128',
     'philosophie/l2/2021_g2_sujet.pdf': '21G02NB0112',
     'philosophie/l2/2022_g2_sujet.pdf': '22G02NB0112',
 }
