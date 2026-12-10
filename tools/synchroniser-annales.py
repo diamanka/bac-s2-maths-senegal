@@ -217,7 +217,7 @@ def main():
         return p+('?' + u.query if u.query else '')+('#'+u.fragment if u.fragment else '')
 
     def assets(page):
-        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=311")}"><script defer src="{url(page,"annales-ui.js?v=311")}"></script>'
+        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=313")}"><script defer src="{url(page,"annales-ui.js?v=313")}"></script>'
 
     def with_assets(page,h):
         h=re.sub(r'<link rel="stylesheet" href="[^"]*annales-ui\.css(?:\?[^\"]*)?"><script defer src="[^"]*annales-ui\.js(?:\?[^\"]*)?"></script>',lambda _:assets(page),h,count=1)
@@ -282,8 +282,8 @@ def main():
                     e={k:v for k,v in e.items() if k!='s'}
                     if not (e.get('c') or e.get('cl')): continue
                 item.setdefault('alternatives',[]).append(e)
-            return sorted(result+list(archived.values()),key=lambda e:(-e['y'],e['g'],not bool(e.get('s') or e.get('scan'))))
-        for s,m in sorted(buckets,key=lambda x:(list(SER).index(x[0]) if x[0] in SER else len(SER),x[0],x[1]!='maths',matlabel(x[1]))):
+            return sorted(result+list(archived.values()),key=lambda e:(-e['y'],e['g'],not bool(e.get('s') or e.get('scan')),e.get('code',''),e.get('s',''),e.get('c',''),e.get('cl','')))
+        for s,m in sorted(buckets,key=lambda x:(list(SER).index(x[0]) if x[0] in SER else len(SER),x[0],x[1]!='maths',matlabel(x[1]),x[1])):
             if not buckets[s,m]: continue
             rows=[]
             entries=visible_entries(buckets[s,m])
@@ -292,7 +292,7 @@ def main():
             for e in entries:
                 subject=bool(e.get('s') or e.get('scan'))
                 corrected=bool(e.get('c') or e.get('cl') or e.get('scan_c'))
-                status=('Sujet + corrigé' if corrected else 'Pas de corrigé disponible') if subject else 'Pas de sujet disponible'
+                status=('Sujet + corrigé' if corrected else 'Sujet seul') if subject else 'Pas de sujet disponible'
                 links=[]; corrections=[]
                 if e.get('s'): links.append(doc(e['s'],'Sujet',auto=True))
                 elif e.get('scan'): links.append(doc(e['scan'],'Sujet',e['imgs'][0],True))
@@ -318,7 +318,7 @@ def main():
                 if subject and variants[key]>1:
                     ordinal[key]+=1
                     group_label+=f'<small class="ann-meta">Sujet {ordinal[key]}</small>'
-                rows.append(f'<details class="ann-card" data-g="{e["g"]}"'+('' if visible else ' hidden')+f'><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small>{group_label}</summary><div class="ann-docs">'+''.join(links)+'</div></details>')
+                rows.append(f'<details class="ann-card" data-g="{e["g"]}"'+('' if visible else ' hidden')+f'><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small>{group_label}</summary><div class="ann-docs">'+''.join(links)+'<button type="button" class="ann-close">← Retour aux épreuves</button></div></details>')
             ttl='' if maths else '<h2>'+escape(matlabel(m)+(f' · {label(s)}' if annual else ''))+'</h2>'
             ident='' if annual else f' id="{escape(m)}"'
             out.append(f'<section class="ch ann-section"{ident}>{ttl}<div class="ann-grid">'+''.join(rows)+'</div></section>')
@@ -393,6 +393,8 @@ def main():
             else:
                 h=re.sub(r"^  h\+='<iframe id=\"annf\".*?\n",lambda _:block,h,count=1,flags=re.M)
             h=re.sub(r'^window\.fitF=.*?\n','',h,flags=re.M)
+            if 'id="maths-retour"' not in h:
+                h=h.replace('<main id="app"></main>','<nav class="ann-maths-nav" aria-label="Retour à la série"><a class="back" id="maths-retour" href="../">← Matières de la série '+label(s)+'</a></nav><main id="app"></main>',1)
         else:
             h=re.sub(r'<section class="annales-catalogue".*?</div></section>','',h,count=1,flags=re.S)
             h=re.sub(r'<!-- Début catalogue PDF -->.*?<!-- Fin catalogue PDF -->','',h,count=1,flags=re.S)
@@ -402,6 +404,22 @@ def main():
         grid='<div class="ygrid2">'+''.join(f'<a href="{prefix}{y}/">{y}<small>{n} doc'+('s' if n!=1 else '')+'</small></a>' for y,n in ycards)+'</div>'
         h=re.sub(r'<div class="ygrid2">.*?</div>',lambda _:grid,read(p),count=1,flags=re.S)
         write(p,h)
+    # Même point d’installation et même nom, quelle que soit la page ouverte.
+    for p in sorted(Path('.').glob('**/*.html')):
+        if any(part.startswith('.') for part in p.parts): continue
+        h=read(p)
+        if re.search(r'\bhttp-equiv=["\']refresh["\']',h,re.I): continue
+        tags=''
+        if not re.search(r'<link\b[^>]*\brel=["\']manifest["\']',h,re.I):
+            tags+=f'<link rel="manifest" href="{url(p,"manifest.json")}">'
+        if not re.search(r'<link\b[^>]*\brel=["\']apple-touch-icon["\']',h,re.I):
+            tags+=f'<link rel="apple-touch-icon" href="{url(p,"icon-192.png")}">'
+        for key in ('application-name','apple-mobile-web-app-title'):
+            if key not in h: tags+=f'<meta name="{key}" content="Annales Bac Sénégal">'
+        if tags:
+            h,n=re.subn(r'<meta\s+charset=[^>]+>',lambda m:m[0]+tags,h,count=1,flags=re.I)
+            assert n, f'En-tête sans jeu de caractères : {p}'
+            write(p,h)
     print(f'{len(config)} pages matière ; {len(panel)} séries ; {len(year_index)} années ; {len(paths)} PDF ; {len(exact)} couples exacts ; {len(mismatches)} couples homonymes écartés')
 
 
@@ -427,7 +445,7 @@ function home(){
   var entries=L();
   if(!entries.length)h+='<p class="note">Aucun document pour ce groupe.</p>';
   h+='<div class="ann-grid">'+entries.map(function(e,i){
-    var status=e.s?(e.c||e.cl?'Sujet + corrigé':'Pas de corrigé disponible'):'Pas de sujet disponible';
+    var status=e.s?(e.c||e.cl?'Sujet + corrigé':'Sujet seul'):'Pas de sujet disponible';
     var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';
     return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl)&&!e.cn?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
   }).join('')+'</div></div>';
@@ -443,7 +461,6 @@ function show(e){
   if(e.s)h+=reader(e.s,'Sujet',true);
   else h+='<p>Pas de sujet disponible</p>';
   if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+(e.c?reader(e.c,'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
-  else h+='<p>Pas de corrigé disponible</p>';
   app.innerHTML=h+'</div>';
   var back=document.getElementById('bk');
   back.onclick=function(){home();var card=app.querySelectorAll('button.yr')[L().indexOf(e)];if(card)card.focus()};

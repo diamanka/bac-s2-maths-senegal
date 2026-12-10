@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Annales du Bac L2 – SVT</title>
 <link rel="manifest" href="../../manifest.json">
@@ -44,7 +44,7 @@ footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 .grid .yr{min-width:0;overflow-wrap:anywhere}.b{overflow-wrap:anywhere}
 @media(prefers-color-scheme:dark){header,.tab.on,button.b{color:#101c31}}
 </style>
-<link rel="stylesheet" href="../../annales-ui.css?v=311"><script defer src="../../annales-ui.js?v=311"></script></head>
+<link rel="stylesheet" href="../../annales-ui.css?v=313"><script defer src="../../annales-ui.js?v=313"></script></head>
 <body>
 <header><h1 id="htitle">Annales du Bac L2 – SVT</h1><p id="hsub">Baccalauréat du Sénégal · sujets et corrigés par groupe</p></header>
 <main><div class="secs"><button class="sec on" id="pt-ann" type="button">Annales du Bac</button><button class="sec" id="bt-exercices" aria-pressed="false" type="button">Exercices</button></div><div id="app"></div><section id="exercices" hidden><h2>Exercices corrigés</h2><p>Choisissez un chapitre ou un thème pour ouvrir ses exercices.</p><ul><li><a href="../../exercices/svt-l1l2-ch01.html">Chapitre 1 : Le système nerveux et la communication nerveuse</a> <small>(5)</small></li><li><a href="../../exercices/svt-l1l2-ch02.html">Chapitre 2 : Reproduction humaine et maîtrise de la fécondité</a> <small>(5)</small></li><li><a href="../../exercices/svt-l1l2-ch03.html">Chapitre 3 : Immunologie et défense de l&#x27;organisme (VIH/SIDA)</a> <small>(5)</small></li><li><a href="../../exercices/svt-l1l2-ch04.html">Chapitre 4 : Génétique et hérédité humaine</a> <small>(5)</small></li></ul></section></main>
@@ -71,7 +71,7 @@ function home(){
   var entries=L();
   if(!entries.length)h+='<p class="note">Aucun document pour ce groupe.</p>';
   h+='<div class="ann-grid">'+entries.map(function(e,i){
-    var status=e.s?(e.c||e.cl?'Sujet + corrigé':'Pas de corrigé disponible'):'Pas de sujet disponible';
+    var status=e.s?(e.c||e.cl?'Sujet + corrigé':'Sujet seul'):'Pas de sujet disponible';
     var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';
     return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl)&&!e.cn?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
   }).join('')+'</div></div>';
@@ -87,7 +87,6 @@ function show(e){
   if(e.s)h+=reader(e.s,'Sujet',true);
   else h+='<p>Pas de sujet disponible</p>';
   if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+(e.c?reader(e.c,'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
-  else h+='<p>Pas de corrigé disponible</p>';
   app.innerHTML=h+'</div>';
   var back=document.getElementById('bk');
   back.onclick=function(){home();var card=app.querySelectorAll('button.yr')[L().indexOf(e)];if(card)card.focus()};

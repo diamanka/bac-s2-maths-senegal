@@ -125,6 +125,15 @@
     } else openIn(box);
   }, true);
   document.addEventListener('click', event => {
+    const close = event.target.closest('.ann-close');
+    if (close) {
+      const card = close.closest('.ann-card');
+      const summary = card.querySelector(':scope > summary');
+      card.open = false;
+      summary.focus({preventScroll:true});
+      summary.scrollIntoView({block:'nearest'});
+      return;
+    }
     const tab = event.target.closest('.ann-catalogue .ann-tabs button');
     if (tab) filter(tab.closest('.ann-catalogue'), tab.dataset.g);
     const link = event.target.closest('.ann-reader > a');
