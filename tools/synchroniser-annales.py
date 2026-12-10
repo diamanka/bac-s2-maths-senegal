@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Construit les deux vues sur le même inventaire. À exécuter depuis n'importe quel dossier."""
 import argparse
-from collections import defaultdict
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
 from html import escape
@@ -286,7 +286,10 @@ def main():
         for s,m in sorted(buckets,key=lambda x:(list(SER).index(x[0]) if x[0] in SER else len(SER),x[0],x[1]!='maths',matlabel(x[1]))):
             if not buckets[s,m]: continue
             rows=[]
-            for e in visible_entries(buckets[s,m]):
+            entries=visible_entries(buckets[s,m])
+            variants=Counter((e['y'],e['g']) for e in entries if e.get('s') or e.get('scan'))
+            ordinal=Counter()
+            for e in entries:
                 subject=bool(e.get('s') or e.get('scan'))
                 corrected=bool(e.get('c') or e.get('cl') or e.get('scan_c'))
                 status=('Sujet + corrigé' if corrected else 'Pas de corrigé disponible') if subject else 'Pas de sujet disponible'
@@ -311,6 +314,10 @@ def main():
                 ok=' class="ann-ok"' if subject and corrected and not e.get('cn') else ''
                 visible=e['g']==int(selected) if selected.isdigit() else selected=='all' or e['g'] in (3,4)
                 group_label=f'<small class="ann-meta">{escape(GROUP[e["g"]])}</small>' if not maths or e['g'] in (3,4) else ''
+                key=e['y'],e['g']
+                if subject and variants[key]>1:
+                    ordinal[key]+=1
+                    group_label+=f'<small class="ann-meta">Sujet {ordinal[key]}</small>'
                 rows.append(f'<details class="ann-card" data-g="{e["g"]}"'+('' if visible else ' hidden')+f'><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small>{group_label}</summary><div class="ann-docs">'+''.join(links)+'</div></details>')
             ttl='' if maths else '<h2>'+escape(matlabel(m)+(f' · {label(s)}' if annual else ''))+'</h2>'
             ident='' if annual else f' id="{escape(m)}"'
@@ -358,13 +365,20 @@ def main():
             start='<!-- Début annales techniques -->'; end='<!-- Fin annales techniques -->'
             h=re.sub(re.escape(start)+'.*?'+re.escape(end),'',h,flags=re.S)
             if '<details class="ann-archive">' not in h:
-                h=re.sub(r'(?=<h2>)','<details class="ann-archive"><summary>Archives : scans et notices par session</summary>',h,count=1)
+                h=re.sub(r'(?=<h2>)','<details class="ann-archive"><summary>Archives par session</summary>',h,count=1)
                 if '<details class="ann-archive">' in h: h=h.replace('</main>','</details></main>',1)
             block=start+cards(p,panel[s])+end
             if '<details class="ann-archive">' in h: h=h.replace('<details class="ann-archive">',block+'<details class="ann-archive">',1)
             else: h=h.replace('</main>',block+'</main>',1)
-            h=with_assets(p,h)
+            h=with_assets(p,h.replace('Archives : scans et notices par session','Archives par session'))
         write(p,h)
+    p=Path('s1a-s2a/index.html')
+    h=read(p)
+    k=('s1a-s2a','civilisation')
+    block=cards(p,{k:panel[k[0]][k]},maths=True)
+    h=re.sub(r'(<a class="back"[^>]*>.*?</a>).*?</main>',lambda m:m[1]+block+'</main>',h,count=1,flags=re.S)
+    h=re.sub(r'(<header>.*?<p>).*?(</p>)',r'\1Sujets et corrigés du baccalauréat du Sénégal\2',h,count=1,flags=re.S)
+    write(p,with_assets(p,h))
     for p,s,m in [(Path(f'{s}/maths/index.html'),s,'maths') for s in ('s1','s2')]+[(Path('l2/philosophie/index.html'),'l2','philosophie')]:
         h=read(p)
         c=f'<details class="annales-catalogue" style="margin:1rem 0"><summary>Sujets et corrigés PDF</summary>{cards(p,{(s,m):records.get((s,m),[])})}</details>'
