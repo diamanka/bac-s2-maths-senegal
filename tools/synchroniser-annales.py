@@ -80,6 +80,10 @@ def main():
     weak = {}
     non_official = set()
     legacy_written = set()
+    # Les nouveaux corrigés rédigés sont rattachés à un PDF précis, jamais
+    # à un intitulé de matière ou à une combinaison année/groupe seule.
+    registry = json.loads(read('corrections/index-rediges.json'))
+    registered_pages = {item['corrige'] for item in registry}
     for page in sorted(Path('.').glob('**/index.html')):
         h = read(page)
         if args.restaurer_depuis:
@@ -99,7 +103,7 @@ def main():
             groups_to_restore.extend((other,e) for e in d[other])
         for restored_series,e in groups_to_restore:
             s = local(page,e.get('s')); c = local(page,e.get('c')); cl = local(page,e.get('cl'))
-            if cl:
+            if cl and cl not in registered_pages:
                 frag = urlsplit(e['cl']).fragment
                 if not frag or re.search(r'\bid=["\']'+re.escape(frag)+r'["\']',read(cl)):
                     link=cl+('#'+frag if frag else '')
@@ -132,6 +136,22 @@ def main():
     for p in sorted(paths, key=lambda p:(not bool(re.search(r'\d{4}_g[123][ab]?_(?:sujet|corrige)\.pdf$',p)),p)):
         canonical.setdefault((meta[p][0],dims[p][3]),p)
     def canon(p): return canonical[(meta[p][0],dims[p][3])]
+
+    authored = {}
+    common_papers = []
+    for item in registry:
+        subject, link = item['sujet'], item['corrige']
+        sha, codes = meta[subject]
+        code = item['code']
+        assert dims[subject][3]=='s' and sha==item['sha256'] and codes==[code], item
+        assert Path(link).parent==Path('corrections') and Path(link).suffix=='.html', item
+        assert f'<meta name="code-epreuve" content="{code}">' in read(link), item
+        key=(sha,code)
+        assert key not in authored, item
+        authored[key]=link
+        for series in item.get('series_communes', []):
+            assert series in SER and series!=dims[subject][0], item
+            common_papers.append((subject, series, code))
     non_official = {canon(p) for p in non_official if p in meta}
     def year(p):
         ys = {int(c[:4]) for c in meta[p][1]}
@@ -174,6 +194,9 @@ def main():
             if h.get('cn') and not candidates: e['cn']=True
             if e['c'] in non_official: e['cn']=True
         if h.get('cl'): e['cl']=h['cl']
+        if not (e.get('c') or e.get('cl')) and len(cs)==1:
+            link=authored.get((meta[p][0],cs[0]))
+            if link: e['cl']=link
         if e.get('cl') in meta:
             e['cl']=canon(e['cl']); paired.add((s,m,e['cl']))
             if e.get('c')==e['cl']: e.pop('c'); e.pop('cn',None)
@@ -181,6 +204,14 @@ def main():
         n=h.get('n','')
         if n and not re.search(r'corrig|aucun|disponible|relecture|<',n,re.I): e['n']=n
         records[s,m].append(e)
+
+    # Un sujet officiellement commun peut être absent du dossier d'une des
+    # séries. Réutiliser son PDF d'origine, sans créer de copie ni de doublon.
+    for subject, series, code in common_papers:
+        origin, matter, _, _ = dims[subject]
+        if any(e.get('code')==code for e in records[series,matter]): continue
+        source=next(e for e in records[origin,matter] if e.get('s')==canon(subject))
+        records[series,matter].append(source.copy())
 
     active_written={(s,m,e['cl']) for (s,m),entries in records.items() for e in entries if e.get('cl')}
     for s,m,y,g,p in sorted(legacy_written):
