@@ -64,6 +64,15 @@ AIDES = {
     'e09d6a8852ec8fbc1a555721634ba115c1811a85d4f6ed75269628bd7cecb3e8': 'Grille d’évaluation',
     '85e234b79b057372b0389aab87c9dbcbdd1ad4570c7277622b5756e3ce39bb45': 'Canevas d’évaluation',
 }
+# Scans sans couche texte : le code, lu sur l’image et contrôlé visuellement,
+# est rattaché à l’empreinte exacte du PDF. Ne pas élargir ce périmètre.
+CODES_SCANS = {
+    '3a9a24ecc838c0ed51f03438fca5c70f0fc7bb2757aaf94bf7f642a3b2fa17be': '13G01A01',
+    '4dc120d6cbbeba1233cc6775bf4b1962ef6e550fdd07f41284165052aa0f4a2b': '14G01A01',
+    '85e341875708cee68a311a266b354febb929c89e521373b42a972df8db63a621': '13G01B01',
+    '87af918c6ddd35350870e21888cb353e0d4b811dd69aadcb9717c8175fe6659c': '14G01B01',
+    'f062f57d371215c1d5d898c6160b2c6a5b3f1e47b32bb27cb23997cf8892dd70': '17G01B01',
+}
 # En-têtes vérifiés ; conserver les URL historiques. Le scan LA 2017 n’a
 # pas de code texte fiable : seule son empreinte autorise le reclassement.
 SERIES_RECTIFIEES = {
@@ -97,7 +106,11 @@ def local(page, url):
 def groups(p, codes):
     if p in ENTETES_ANCIENS: return 2 if re.search(r'\bB\b', codes[0]) else 1
     if len(codes) == 1:
-        flags = set(codes[0][-6:-4]); return (2 if 'B' in flags else 1) + (2 if 'R' in flags else 0)
+        c = codes[0]
+        # Codes compacts à deux chiffres (scans) : l’indicateur de groupe est
+        # le sixième caractère ; sinon les deux avant-derniers caractères.
+        flags = set(c[-3] if len(c) == 8 else c[-6:-4])
+        return (2 if 'B' in flags else 1) + (2 if 'R' in flags else 0)
     n = Path(p).stem.lower()
     if 'rempl' in n or re.search(r'\bg3', n) or re.search(r'_g3', n): return 3
     if re.search(r'[_-]g2', n): return 2
@@ -120,7 +133,10 @@ def inspect(p):
         t = subprocess.check_output(['pdftotext', '-layout', p, '-'], text=True)
         assert len(re.findall(pattern, t)) == count, p
         codes = [code]
-    return p, hashlib.sha256(raw).hexdigest(), codes
+    sha = hashlib.sha256(raw).hexdigest()
+    if sha in CODES_SCANS:
+        codes = [CODES_SCANS[sha]]
+    return p, sha, codes
 
 def label(s): return SER.get(s, s.upper())
 def matlabel(m): return MAT.get(m, m.replace('-', ' ').capitalize())
