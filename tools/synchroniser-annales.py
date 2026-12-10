@@ -25,6 +25,13 @@ MAT = dict(maths='Mathématiques', physique='Sciences physiques', svt='SVT',
 GROUP = {1:'1er groupe', 2:'2e groupe', 3:'Remplacement – 1er groupe', 4:'Remplacement – 2e groupe', 0:'Groupe non indiqué'}
 FILTERS = [('1','1er groupe'),('2','2e groupe'),('r','Remplacement'),('0','Groupe non indiqué')]
 DOC = re.compile(r'(20\d{2})G[A-Z]{1,5}\d{2}(?:[NR][AB]|[AB][NR])\d{4}')
+# Lire le code à deux chiffres tel qu’il est imprimé sur ces épreuves.
+# Le périmètre est volontairement limité aux fichiers contrôlés.
+CODES_COURTS = {
+    'economie/l2/2021_g1_sujet.pdf': '21G23NA0149',
+    'economie/l2/2021_g2_sujet.pdf': '21G23NB0133',
+    'economie/l2/2022_g1_sujet.pdf': '22G23NA0149',
+}
 decoder = json.JSONDecoder()
 # Fichiers conservés à leur URL d’origine, mais dont le contenu n’est pas un énoncé.
 AIDES = {
@@ -66,10 +73,13 @@ def inspect(p):
     raw = Path(p).read_bytes()
     assert raw.startswith(b'%PDF'), p
     codes = []
-    if re.search(r'202[3-9]', Path(p).name):
+    if p in CODES_COURTS or re.search(r'202[3-9]', Path(p).name):
         res = subprocess.run(['pdftotext','-l','6',p,'-'], capture_output=True, check=True)
         t = re.sub(r'\s+', '', res.stdout.decode('utf-8', 'replace')).upper()
         codes = sorted({re.sub(r'([AB])([NR])(\d{4})$', r'\2\1\3', m[0]) for m in DOC.finditer(t)})
+        if p in CODES_COURTS:
+            codes = sorted(set(codes) | set(re.findall(r'\d{2}G\d{2}[NR][AB]\d{4}', t)))
+            assert codes == [CODES_COURTS[p]], (p, codes)
     return p, hashlib.sha256(raw).hexdigest(), codes
 
 def label(s): return SER.get(s, s.upper())
@@ -171,7 +181,7 @@ def main():
             common_papers.append((subject, series, code))
     non_official = {canon(p) for p in non_official if p in meta}
     def year(p):
-        ys = {int(c[:4]) for c in meta[p][1]}
+        ys = {int(c[:4]) if c[4]=='G' else 2000+int(c[:2]) for c in meta[p][1]}
         return next(iter(ys)) if len(ys)==1 else dims[p][2]
     corr = defaultdict(list)
     for p in paths:
