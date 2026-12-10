@@ -39,6 +39,12 @@ CODES_COURTS = {
 decoder = json.JSONDecoder()
 # Codes d’anciens en-têtes : vérifier ces documents sans élargir l’appariement.
 ENTETES_ANCIENS = {
+    'francais/l1/2006_g1_sujet.pdf': ('06 G 01 A 01', r'\b06\s+G\s+01\s+A\s+01\b', 2),
+    # En 2007 la deuxième page imprime A01 sans espace.
+    'francais/l1/2007_g1_sujet.pdf': ('07 G 01 A 01', r'\b07\s+G\s+01\s+A\s*01\b', 2),
+    'francais/l1/2008_g1_sujet.pdf': ('08 G 01 A 01', r'\b08\s+G\s+01\s+A\s+01\b', 2),
+    'francais/l2/2009_g1_sujet.pdf': ('09 G 01 A 01', r'\b09\s+G\s+01\s+A\s+01\b', 2),
+    'francais/l1/2011_g1_sujet.pdf': ('11 G 01 A 01', r'\b11\s+G\s+01\s+A\s+01\b', 2),
     'francais/l2/2006_g2_sujet.pdf': ('06 G 01 B 01', r'\b06\s+G\s+01\s+B\s+01\b', 1),
     'francais/l1/2010_g1_sujet.pdf': ('10 G 01 A 01', r'\b10\s+G\s+01\s+A\s+01\b', 2),
     'francais/l2/2011_g2_sujet.pdf': ('11 G 01 B 01', r'\b11\s+G\s+01\s+B\s+01\b', 2),
@@ -57,6 +63,14 @@ ENTETES_ANCIENS = {
 AIDES = {
     'e09d6a8852ec8fbc1a555721634ba115c1811a85d4f6ed75269628bd7cecb3e8': 'Grille d’évaluation',
     '85e234b79b057372b0389aab87c9dbcbdd1ad4570c7277622b5756e3ce39bb45': 'Canevas d’évaluation',
+}
+# En-têtes vérifiés ; conserver les URL historiques. Le scan LA 2017 n’a
+# pas de code texte fiable : seule son empreinte autorise le reclassement.
+SERIES_RECTIFIEES = {
+    'francais/l1/2017_g1_sujet.pdf': ('640b197d7fca97f99aafd2c477fa51a84c660f2c16852e746ee8dcb0b93afc3f', 'la', None),
+    'philosophie/l1/2024_rempl_sujet.pdf': ('84fb154ddda4170691ae99da9ed2c0fa312795dfc236a9b803f8d78603ee245c', 's2', '2024GS03RA0108'),
+    'philosophie/l2/2024_rempl_sujet.pdf': ('8b56156adca6df80d2cdef3b05a8a11818043628ad1b5256f238cbed84dba59c', 'lar', '2024GL43RB0149'),
+    'philosophie/la/2024_g3b_sujet.pdf': ('8b56156adca6df80d2cdef3b05a8a11818043628ad1b5256f238cbed84dba59c', 'lar', '2024GL43RB0149'),
 }
 
 def read(p): return Path(p).read_text(encoding='utf-8')
@@ -174,6 +188,10 @@ def main():
     with ThreadPoolExecutor(10) as pool:
         meta = {p:(sha,cs) for p,sha,cs in pool.map(inspect,paths)}
     for p in paths:
+        if p in SERIES_RECTIFIEES:
+            sha, series, code = SERIES_RECTIFIEES[p]
+            assert meta[p] == (sha, [code] if code else []), p
+            dims[p] = (series, *dims[p][1:])
         if p == 'francais/l2/2020_g1_sujet.pdf':
             # L’en-tête indique L-AR. Garder l’ancienne URL du PDF fonctionnelle.
             assert meta[p][0] == '647fcde3bd66710be479ddc18e11efafc12052791eb06e3c94e83fcc09b5b967', p
