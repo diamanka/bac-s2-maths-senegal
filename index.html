@@ -78,12 +78,6 @@ nav.top button.theme svg{display:inline-block;vertical-align:-2px;margin-right:6
 .hero h1{font-size:clamp(2.1rem,5.6vw,3.6rem);max-width:16ch;margin:.5em 0 .35em}
 .hero h1 em{font-style:italic;font-weight:500}
 .hero p.lede{max-width:58ch;color:var(--ink-2);font-size:1.05rem}
-.stamp{
-  position:absolute;right:20px;top:64px;transform:rotate(6deg);
-  border:2px solid var(--signal);color:var(--signal);border-radius:6px;
-  font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:600;font-size:.8rem;letter-spacing:.14em;
-  padding:8px 14px;text-transform:uppercase;opacity:.9;
-}
 /* ---------- Recherche ---------- */
 .search{margin-top:34px;max-width:640px}
 .search form{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:8px;transition:border-color .18s ease}
@@ -140,20 +134,6 @@ section[id],main [id]{scroll-margin-top:84px}
 .shead .no{font-family:"IBM Plex Mono",ui-monospace,monospace;color:var(--signal);font-weight:600;font-size:.85rem}
 .shead h2{font-size:clamp(1.5rem,3.4vw,2.1rem)}
 .shead .rule{flex:1;border-top:1px solid var(--line);transform:translateY(-6px)}
-/* ---------- Nouveautés ---------- */
-.news{background:var(--accent);color:var(--accent-ink);border-block:1px solid var(--line);--signal:#a31234}
-.news .shead .no{color:#8c6d00}
-.news .wrap{padding-top:40px;padding-bottom:44px}
-.news ul{list-style:none}
-.news li{padding:0;border-bottom:1px dashed rgba(38,38,38,.25)}
-.news li a{display:flex;align-items:baseline;gap:12px;padding:10px 0;min-height:44px;color:inherit;border-radius:4px}
-.news li a:hover .nmat{text-decoration:underline;text-underline-offset:3px}
-.news li:last-child{border-bottom:0}
-.news .nserie{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:600;font-size:.85rem;min-width:44px}
-.news .nmat{font-weight:600}
-.news .ndots{flex:1;border-bottom:1px dotted rgba(38,38,38,.45);transform:translateY(-5px);min-width:16px}
-.news .ny{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.8rem}
-.badge{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--signal);border:1.5px solid var(--signal);border-radius:4px;padding:2px 7px;white-space:nowrap}
 /* ---------- Familles de séries (colonnes décalées) ---------- */
 .fams{display:grid;gap:28px;grid-template-columns:1fr}
 @media (min-width:820px){
@@ -199,7 +179,7 @@ footer p{font-size:.88rem;color:var(--ink-2);max-width:62ch}
 footer .lbl{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-bottom:8px}
 footer a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
 footer a:hover{text-decoration-color:var(--signal)}
-@media (max-width:700px){.stamp{display:none}.hero{padding:48px 0 40px}}
+@media (max-width:700px){.hero{padding:48px 0 40px}}
 
 #autres-series .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;max-width:1080px;margin:0 auto}
 #autres-series .ch{
@@ -224,7 +204,6 @@ footer a:hover{text-decoration-color:var(--signal)}
       <img src="logo.png" alt="" width="34" height="34" style="border-radius:8px;vertical-align:middle;margin-right:8px">Annales<span style="font-weight:400">· Bac Sénégal</span>
     </a>
     <nav class="top" aria-label="Navigation principale">
-      <a href="#nouveautes">Nouveautés</a>
       <a href="#series">Séries</a>
       <a href="annees/">Années</a>
       <a href="exercices/">Exercices</a>
@@ -240,8 +219,6 @@ footer a:hover{text-decoration-color:var(--signal)}
 
   <!-- HERO + RECHERCHE -->
   <div class="wrap hero">
-    <div class="stamp" aria-hidden="true">Session 2026</div>
-    <p class="kicker">Office du Baccalauréat — <b>Annales corrigées</b></p>
     <h1>Trente ans d'épreuves du bac, <em>classées, corrigées,</em> prêtes à travailler.</h1>
     <p class="lede">Sujets officiels et corrigés du baccalauréat sénégalais, de 1997 à 2026, pour toutes les séries. Cherchez une épreuve, ou choisissez votre série ci-dessous.</p>
 
@@ -283,22 +260,11 @@ footer a:hover{text-decoration-color:var(--signal)}
       <div class="ygrid2"><a href="annees/2026/">2026<small>221 docs</small></a><a href="annees/2025/">2025<small>182 docs</small></a><a href="annees/2024/">2024<small>267 docs</small></a><a href="annees/2023/">2023<small>83 docs</small></a><a href="annees/2022/">2022<small>42 docs</small></a><a href="annees/2021/">2021<small>78 docs</small></a><a href="annees/2020/">2020<small>23 docs</small></a><a href="annees/2019/">2019<small>26 docs</small></a><a href="annees/2018/">2018<small>26 docs</small></a><a href="annees/2017/">2017<small>29 docs</small></a><a href="annees/2016/">2016<small>24 docs</small></a><a href="annees/2015/">2015<small>14 docs</small></a><a href="annees/2014/">2014<small>26 docs</small></a><a href="annees/2013/">2013<small>27 docs</small></a><a href="annees/2012/">2012<small>34 docs</small></a><a href="annees/2011/">2011<small>36 docs</small></a><a href="annees/2010/">2010<small>34 docs</small></a><a href="annees/2009/">2009<small>26 docs</small></a><a href="annees/2008/">2008<small>26 docs</small></a><a href="annees/2007/">2007<small>18 docs</small></a><a href="annees/2006/">2006<small>25 docs</small></a><a href="annees/2005/">2005<small>4 docs</small></a><a href="annees/2004/">2004<small>6 docs</small></a><a href="annees/2003/">2003<small>2 docs</small></a><a href="annees/2002/">2002<small>4 docs</small></a><a href="annees/2001/">2001<small>4 docs</small></a><a href="annees/2000/">2000<small>4 docs</small></a><a href="annees/1999/">1999<small>6 docs</small></a><a href="annees/1998/">1998<small>4 docs</small></a><a href="annees/1997/">1997<small>2 docs</small></a></div>
     </div>
   </section>
-  <section class="news" id="nouveautes" aria-labelledby="t-nouv">
-    <div class="wrap">
-      <div class="shead"><span class="no">02</span><h2 id="t-nouv">Nouveautés — session 2026</h2><span class="rule"></span></div>
-      <ul>
-        <li><a href="s2/maths/"><span class="nserie">S2</span><span class="nmat">Mathématiques — sujet et corrigé, 1<sup>er</sup> groupe</span><span class="ndots"></span><span class="badge">Corrigé</span><span class="ny">2026</span></a></li>
-        <li><a href="l1/allemand/"><span class="nserie">L&#39;1</span><span class="nmat">Allemand — sujets et corrigés des trois groupes</span><span class="ndots"></span><span class="badge">Nouveau</span><span class="ny">2026</span></a></li>
-        <li><a href="s2/physique/"><span class="nserie">S2</span><span class="nmat">Sciences physiques — sujets officiels</span><span class="ndots"></span><span class="ny">2026</span></a></li>
-        <li><a href="la/civilisation/"><span class="nserie">LA</span><span class="nmat">Civilisation arabo-islamique — sujets officiels</span><span class="ndots"></span><span class="ny">2026</span></a></li>
-      </ul>
-    </div>
-  </section>
 
   <!-- SÉRIES -->
   <section class="block" id="series" aria-labelledby="t-series">
     <div class="wrap">
-      <div class="shead"><span class="no">03</span><h2 id="t-series">Choisissez votre série</h2><span class="rule"></span></div>
+      <div class="shead"><span class="no">02</span><h2 id="t-series">Choisissez votre série</h2><span class="rule"></span></div>
       <div class="fams">
 
         <div class="fam">
@@ -355,7 +321,7 @@ footer a:hover{text-decoration-color:var(--signal)}
   <!-- MÉTHODE -->
   <section class="block" id="methode" aria-labelledby="t-methode">
     <div class="wrap">
-      <div class="shead"><span class="no">04</span><h2 id="t-methode">Comment travailler avec le site</h2><span class="rule"></span></div>
+      <div class="shead"><span class="no">03</span><h2 id="t-methode">Comment travailler avec le site</h2><span class="rule"></span></div>
       <div class="method">
         <div class="col">
           <p class="num">Étape 1 — Chapitres</p>
