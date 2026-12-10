@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#1b3a6b">
 <link rel="icon" type="image/png" href="icon-192.png">
 <style>
-:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e08a00;--ok:#1a7f4b;--line:#dbe1ee}
+:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e8c800;--ok:#1a7f4b;--line:#dbe1ee}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--ok:#4cc38a;--line:#2b3858}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -30,6 +30,9 @@ button.b{font:inherit;padding:13px 18px;border-radius:10px;border:0;background:v
 p.note{background:#fff7e0;border:1px solid #f0d58a;border-radius:8px;padding:8px 10px;font-size:.85rem}.tabs{display:flex;gap:8px;margin:10px 0}.tab{flex:1;padding:10px 4px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}.tab.t1{border-color:#1a7f4b}.tab.t2{border-color:#e08a00}.tab.t3{border-color:#7b3fb3}.tab.t1.on{background:#1a7f4b;color:#fff}.tab.t2.on{background:#e08a00;color:#fff}.tab.t3.on{background:#7b3fb3;color:#fff}.g1 .yr{border-top:5px solid #1a7f4b}.g2 .yr{border-top:5px solid #e08a00}.g3 .yr{border-top:5px solid #7b3fb3}.yr .okc{color:#1a7f4b;font-weight:600}.by{margin-top:10px;font-weight:600;color:var(--ink)}footer{max-width:860px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
 .sertabs{display:flex;gap:8px;margin:0 0 10px}.ser{flex:1;padding:11px 6px;border:2px solid var(--pri);border-radius:10px;background:var(--card);color:var(--pri);font:inherit;font-weight:700;cursor:pointer}.ser.on{background:var(--pri);color:#fff}
 .embed header,.embed footer,.embed .pback{display:none!important}
+/*senegal*/
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+@media(prefers-color-scheme:dark){body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}}
 </style>
 </head>
 <body>

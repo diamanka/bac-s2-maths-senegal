@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" href="../icon-192.png"><link rel="apple-touch-icon" href="../icon-192.png">
 <meta name="theme-color" content="#1b3a6b">
 <style>
-:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e08a00;--ok:#1a7f4b;--line:#dbe1ee}
+:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e8c800;--ok:#1a7f4b;--line:#dbe1ee}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--ok:#4cc38a;--line:#2b3858}}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
 header{background:var(--pri);color:#fff;padding:18px 16px}header h1{margin:0;font-size:1.3rem}header p{margin:4px 0 0;opacity:.9;font-size:.92rem}
@@ -20,6 +20,9 @@ a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
 .ch b{display:block;font-size:1.05rem}.ch small{color:var(--mut)}
 .back{color:var(--pri);text-decoration:none;font-size:.95rem}
 footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
+/*senegal*/
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+@media(prefers-color-scheme:dark){body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}}
 </style>
 </head>
 <body>

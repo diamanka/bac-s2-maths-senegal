@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="../../icon-192.png">
 <meta name="theme-color" content="#1b3a6b">
 <style>
-:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e08a00;--ok:#1a7f4b;--line:#dbe1ee;--warn:#fff4dc;--warnink:#7a4b00}
+:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e8c800;--ok:#1a7f4b;--line:#dbe1ee;--warn:#fff4dc;--warnink:#7a4b00}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--line:#2b3858;--warn:#3a2e12;--warnink:#ffd58a}}
 *{box-sizing:border-box}body{margin:0;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
 header{background:var(--pri);color:#fff;padding:18px 16px}header h1{margin:0;font-size:1.25rem}header p{margin:4px 0 0;font-size:.9rem;opacity:.9}
@@ -38,6 +38,9 @@ footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 .fcard b{display:block;font-size:1.02rem;margin-top:6px}
 .fcard small{opacity:.9}
 
+/*senegal*/
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+@media(prefers-color-scheme:dark){body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}}
 </style>
 <style>
 .pt-tabs{display:flex;gap:8px;margin:0 0 14px}.pt-tab{flex:1;padding:12px 8px;border:2px solid #1b3a6b;border-radius:12px;background:#fff;color:#1b3a6b;font:inherit;font-weight:700;cursor:pointer}
