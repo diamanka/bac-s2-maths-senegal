@@ -39,6 +39,14 @@ CODES_COURTS = {
 decoder = json.JSONDecoder()
 # Codes d’anciens en-têtes : vérifier ces documents sans élargir l’appariement.
 ENTETES_ANCIENS = {
+    'francais/l2/2006_g2_sujet.pdf': ('06 G 01 B 01', r'\b06\s+G\s+01\s+B\s+01\b', 1),
+    'francais/l1/2010_g1_sujet.pdf': ('10 G 01 A 01', r'\b10\s+G\s+01\s+A\s+01\b', 2),
+    'francais/l2/2011_g2_sujet.pdf': ('11 G 01 B 01', r'\b11\s+G\s+01\s+B\s+01\b', 2),
+    'francais/l1/2012_g1_sujet.pdf': ('12 G 01 A 01', r'\b12\s+G\s+01\s+A\s+01\b', 2),
+    'francais/l1/2012_g2_sujet.pdf': ('12 G 01 B 01', r'\b12\s+G\s+01\s+B\s+01\b', 1),
+    'francais/l1/2015_g1_sujet.pdf': ('15 G 01 A 01', r'\b15\s+G\s+01\s+A\s+01\b', 2),
+    'francais/l2/2015_g1_sujet.pdf': ('15 G 01 A 01', r'\b15\s+G\s+01\s+A\s+01\b', 2),
+    'francais/l1/2016_g2_sujet.pdf': ('16 G 01 B 01', r'\b16\s+G\s+01\s+B\s+01\b', 1),
     'francais/l1/2016_g1_sujet.pdf': ('16 G 01 A 01', r'\b16\s+G\s+01\s+A\s+01\b', 2),
     'francais/l2/2016_g1_sujet.pdf': ('16 G 01 A 01', r'\b16\s+G\s+01\s+A\s+01\b', 2),
     'francais/l1/2019_g1_sujet.pdf': ('01-19 G 01 A-20', r'01-19\s+G\s+01\s+A-\s*20', 2),
@@ -73,7 +81,7 @@ def local(page, url):
     return p.as_posix() if p.is_file() else None
 
 def groups(p, codes):
-    if p in ENTETES_ANCIENS: return 1
+    if p in ENTETES_ANCIENS: return 2 if re.search(r'\bB\b', codes[0]) else 1
     if len(codes) == 1:
         flags = set(codes[0][-6:-4]); return (2 if 'B' in flags else 1) + (2 if 'R' in flags else 0)
     n = Path(p).stem.lower()
