@@ -8,29 +8,29 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta name="theme-color" content="#fdfaf6">
+<meta name="theme-color" content="#f2f8fc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* ---------- Jetons : primitifs -> sémantiques -> composants ---------- */
 :root{
-  --p-paper:#fdfaf6; --p-ink:#262626; --p-butter:#f2e297; --p-crimson:#db3356;
+  --p-paper:#f2f8fc; --p-ink:#16212e; --p-butter:#fdef42; --p-crimson:#e31b23; --p-green:#00853f;
   --paper:var(--p-paper); --ink:var(--p-ink);
-  --ink-2:#59544a;                    /* dérivé : encre désaturée, ratio 7:1 sur paper */
-  --line:#e3dccb;                     /* dérivé : échelle paper->ink */
-  --accent:var(--p-butter); --signal:var(--p-crimson);
-  --accent-ink:#262626;
-  --grid-line:rgba(38,38,38,.055);
+  --ink-2:#54627a;                    /* dérivé : encre désaturée, ratio 7:1 sur paper */
+  --line:#d5e2ec;                     /* dérivé : échelle paper->ink */
+  --accent:var(--p-butter); --signal:var(--p-crimson); --green:var(--p-green);
+  --accent-ink:#16212e;
+  --grid-line:rgba(22,33,46,.055);
   --radius:7px;
 }
 [data-theme="dark"]{
-  --paper:#221f1b; --ink:#f2ecdf;
-  --ink-2:#b4ac9d;
-  --line:#443f36;
-  --accent:#f2e297; --signal:#f0607f;
-  --accent-ink:#262626;
-  --grid-line:rgba(242,236,223,.05);
+  --paper:#101822; --ink:#e8f0f7;
+  --ink-2:#9db1c6;
+  --line:#2a3a4d;
+  --accent:#fdef42; --signal:#ff5560; --green:#35c66f;
+  --accent-ink:#16212e;
+  --grid-line:rgba(232,240,247,.05);
 }
 /* ---------- Base ---------- */
 *{box-sizing:border-box;margin:0;padding:0}
@@ -59,6 +59,13 @@ header.site{
   background:color-mix(in srgb,var(--paper) 92%,transparent);
   backdrop-filter:blur(6px);
   border-bottom:1px solid var(--line);
+}
+header.site::after{
+  content:"";display:block;height:3px;
+  background:linear-gradient(90deg,var(--p-green,#00853f) 0 33.33%,#fdef42 33.33% 66.66%,var(--p-crimson,#e31b23) 66.66% 100%);
+}
+[data-theme="dark"] header.site::after{
+  background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%);
 }
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
 .brand{display:flex;align-items:baseline;gap:10px;font-weight:700;font-size:1.05rem}
@@ -125,13 +132,15 @@ section[id],main [id]{scroll-margin-top:84px}
 .cta{
   display:inline-flex;align-items:center;gap:8px;margin-top:22px;
   font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600;
-  background:var(--ink);color:var(--paper);border:1px solid var(--ink);border-radius:var(--radius);padding:12px 20px;
-  transition:transform .15s ease,box-shadow .15s ease;
+  background:var(--green);color:#fff;border:1px solid var(--green);border-radius:var(--radius);padding:12px 20px;
+  transition:transform .15s ease,box-shadow .15s ease,background .15s ease;
 }
-.cta:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(38,38,38,.18)}
+.cta:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,133,63,.28)}
+[data-theme="dark"] .cta{color:#101822}
+[data-theme="dark"] .cta:hover{box-shadow:0 6px 14px rgba(53,198,111,.28)}
 .cta .arr{font-family:inherit}
 .shead{display:flex;align-items:baseline;gap:14px;margin-bottom:26px}
-.shead .no{font-family:"IBM Plex Mono",ui-monospace,monospace;color:var(--signal);font-weight:600;font-size:.85rem}
+.shead .no{font-family:"IBM Plex Mono",ui-monospace,monospace;color:var(--green);font-weight:600;font-size:.85rem}
 .shead h2{font-size:clamp(1.5rem,3.4vw,2.1rem)}
 .shead .rule{flex:1;border-top:1px solid var(--line);transform:translateY(-6px)}
 /* ---------- Familles de séries (colonnes décalées) ---------- */
@@ -143,6 +152,9 @@ section[id],main [id]{scroll-margin-top:84px}
   .fam:nth-child(3){margin-top:28px}
 }
 .fam{border-top:3px solid var(--ink);padding-top:14px}
+.fam:nth-child(1){border-top-color:var(--green)}
+.fam:nth-child(2){border-top-color:#e8c800}
+.fam:nth-child(3){border-top-color:var(--signal)}
 .fam h3{font-size:1.25rem;margin-bottom:2px}
 .fam .sub{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);margin-bottom:14px}
 .fam ul{list-style:none}
