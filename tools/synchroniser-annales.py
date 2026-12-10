@@ -23,6 +23,7 @@ MAT = dict(maths='Mathématiques', physique='Sciences physiques', svt='SVT',
            civilisation='Civilisation', **{'histoire-geographie':'Histoire-géographie',
            'litterature-arabe':'Littérature arabe', 'etudes-islamiques':'Études islamiques'})
 GROUP = {1:'1er groupe', 2:'2e groupe', 3:'Remplacement – 1er groupe', 4:'Remplacement – 2e groupe', 0:'Groupe non indiqué'}
+FILTERS = [('1','1er groupe'),('2','2e groupe'),('r','Remplacement'),('0','Groupe non indiqué')]
 DOC = re.compile(r'(20\d{2})G[A-Z]{1,5}\d{2}(?:[NR][AB]|[AB][NR])\d{4}')
 decoder = json.JSONDecoder()
 
@@ -213,13 +214,22 @@ def main():
         u=urlsplit(target); p=quote(os.path.relpath(u.path,Path(page).parent),safe='/')
         return p+('?' + u.query if u.query else '')+('#'+u.fragment if u.fragment else '')
 
+    def assets(page):
+        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css")}"><script defer src="{url(page,"annales-ui.js")}"></script>'
+
+    def with_assets(page,h):
+        if 'annales-ui.css' not in h:
+            if '</head>' in h: h=h.replace('</head>',assets(page)+'</head>',1)
+            else: h=h.replace('<body>',assets(page)+'<body>',1)
+        return h
+
     for p,(h,a,b,s,m) in config.items():
         entries=records.get((s,m),[])
         if m=='histoire-geographie': entries=sorted(entries+records.get((s,'histoire'),[]),key=lambda e:(-e['y'],e['g']))
         data=[{k:(url(p,v) if k in ('s','c','cl') else v) for k,v in e.items()} for e in entries]
         h=h[:a]+json.dumps({s:data},ensure_ascii=False).replace('</','<\\/')+h[b:]
         h=re.sub(r'var SER\s*=.*?;', 'var SER='+json.dumps(s)+';', h,count=1)
-        h=re.sub(r'var G\s*=.*?;', 'var G=(+(new URLSearchParams(location.search)).get("g"))||((DATA[SER].find(function(e){return e.g===1})||DATA[SER][0]||{g:1}).g);',h,count=1)
+        h=re.sub(r'var G\s*=.*?;', 'var G=Number(new URLSearchParams(location.search).get("g") ?? (DATA[SER].find(e=>e.g===1)||DATA[SER][0]||{g:1}).g);',h,count=1)
         ttl=f'Annales du Bac {label(s)} – {matlabel(m)}'
         h=re.sub(r'<title>.*?</title>',f'<title>{escape(ttl)}</title>',h,count=1,flags=re.S)
         h=re.sub(r'(<h1 id="htitle">).*?(</h1>)',lambda q:q[1]+escape(ttl)+q[2],h,count=1,flags=re.S)
@@ -239,33 +249,48 @@ def main():
             h=h[:a0]+interface(h[a0:b0])+h[b0:]
         if 'id="pt-ann"' in h:
             h=re.sub(r"^  h\+='<div class=\"secs\"'?.*?\[\[\"ann\",\"📄 Annales du Bac\"\]\]\.map.*?\n",'',h,flags=re.M)
-        write(p,h)
+        write(p,with_assets(p,h))
 
     css=re.search(r'<style>(.*?)</style>',read('annees/index.html'),re.S)[1]
-    extra_css='\n.ch{min-width:0;overflow-wrap:anywhere}.ch h2{font-size:1.02rem;margin:.15rem 0 .65rem}.row a{display:inline-block;padding:3px 0}'
-    if extra_css not in css: css += extra_css
     year_index=defaultdict(list)
     panel={}
     def cards(page,buckets, annual=False):
         out=[]
+        groups={str(e['g']) if e['g'] not in (3,4) else 'r' for entries in buckets.values() for e in entries}
+        filters=''.join(f'<button type="button" data-g="{g}" aria-pressed="{"true" if g=="all" else "false"}">{label}</button>' for g,label in [('all','Tous les groupes'),*FILTERS] if g=='all' or g in groups)
+        def link(target,text,pdf=False):
+            a=f'<a href="{escape(url(page,target))}">{escape(text)}</a>'
+            if not pdf: return a
+            return '<div class="ann-pdf"><div class="ann-pdf-tools">'+a+'<button type="button" class="ann-preview-toggle" aria-expanded="false">Aperçu dans la page</button></div></div>'
         for s,m in sorted(buckets,key=lambda x:(list(SER).index(x[0]) if x[0] in SER else len(SER),x[0],x[1]!='maths',matlabel(x[1]))):
             if not buckets[s,m]: continue
             rows=[]
             for e in buckets[s,m]:
-                links=[]
-                if e.get('scan'): links.append(('Scans : sujet'+(' et corrigé' if e['scan_c'] else ''),e['scan']))
-                if e.get('s'): links.append(('Sujet PDF',e['s']))
+                subject=bool(e.get('s') or e.get('scan'))
+                corrected=bool(e.get('c') or e.get('cl') or e.get('scan_c'))
+                status=('✓ Sujet + corrigé' if corrected else 'Sujet seul') if subject else 'Corrigé seul'
+                if e.get('cl') and not e.get('c'): status+= ' rédigé (non officiel)' if subject else ' (non officiel)'
+                if e.get('cn'): status+=' · statut non vérifié'
+                if e.get('scan'): status+=' · scans'
+                links=[]; corrections=[]
+                if e.get('scan'): links.append(link(e['scan'],'Lire le sujet scanné'+(' et accéder à sa correction' if e['scan_c'] else '')))
+                if e.get('s'): links.append(link(e['s'],'Ouvrir le sujet (PDF)',True))
                 if e.get('c'):
-                    lbl='Corrigé PDF' if e.get('s') else 'Corrigé PDF (sujet non associé)'
+                    lbl='Ouvrir le corrigé (PDF)'
                     if e.get('cn'): lbl+=' — statut non vérifié'
-                    links.append((lbl,e['c']))
-                if e.get('cl'): links.append(('Corrigé rédigé (non officiel)',e['cl']))
-                title=(str(e['y'])+' · ' if not annual else '')+GROUP[e['g']]+(' · '+e['code'] if e.get('code') else '')
-                rows.append('<p class="row">'+escape(title)+'<br>'+ ' · '.join(f'<a href="{escape(url(page,t))}">{escape(l)}</a>' for l,t in links)+'</p>')
+                    corrections.append(link(e['c'],lbl,True))
+                if e.get('cl'): corrections.append(link(e['cl'],'Voir le corrigé rédigé (NON OFFICIEL)'))
+                if not subject: links.append('<p>Aucun sujet associé à ce corrigé.</p>')
+                if corrections: links.append('<details class="ann-correction"><summary>Je veux voir la correction</summary>'+' '.join(corrections)+'</details>')
+                if not corrected: links.append('<p>Aucun corrigé associé à ce sujet.</p>')
+                title=GROUP[e['g']]+(' · '+e['code'] if e.get('code') else '')
+                ok=' class="ann-ok"' if subject and corrected and not e.get('cn') else ''
+                rows.append(f'<details class="ann-card" data-g="{e["g"]}"><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small><small class="ann-meta">{escape(title)}</small></summary><div class="ann-docs">'+''.join(links)+'</div></details>')
             ttl=matlabel(m)+(f' · {label(s)}' if annual else '')
             ident='' if annual else f' id="{escape(m)}"'
-            out.append(f'<section class="ch"{ident}><h2>{escape(ttl)}</h2>'+''.join(rows)+'</section>')
-        return '<div class="grid">'+''.join(out)+'</div>'
+            out.append(f'<section class="ch ann-section"{ident}><h2>{escape(ttl)}</h2><div class="ann-grid">'+''.join(rows)+'</div></section>')
+        hint='Choisissez une épreuve.' if annual else 'Choisissez une année.'
+        return '<div class="ann-ui ann-catalogue"><div class="ann-tabs" role="group" aria-label="Filtrer par groupe">'+filters+'</div><p class="ann-hint">'+hint+'</p>'+''.join(out)+'</div>'
 
     for k in set(records)|set(scans):
         both=sorted(records.get(k,[])+scans.get(k,[]),key=lambda e:(-e['y'],e['g'],e.get('code','')))
@@ -273,7 +298,7 @@ def main():
         panel.setdefault(k[0],{})[k]=both
     def page(p,title,desc,body):
         depth=len(Path(p).parent.parts); root='../'*depth
-        return f'''<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><link rel="icon" href="{root}icon-192.png"><style>{css}</style><body><header><h1>{escape(title)}</h1><p>{escape(desc)}</p></header><main>{body}</main><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("{root}sw.js").catch(function(){{}});</script></body></html>\n'''
+        return f'''<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><link rel="icon" href="{root}icon-192.png"><style>{css}</style>{assets(p)}<body><header><h1>{escape(title)}</h1><p>{escape(desc)}</p></header><main>{body}</main><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("{root}sw.js").catch(function(){{}});</script></body></html>\n'''
     ycards=[]
     for y,entries in sorted(year_index.items(),reverse=True):
         p=f'annees/{y}/index.html'; buckets=defaultdict(list); unique=set()
@@ -303,6 +328,16 @@ def main():
                 h=h.replace(f'href="{m}/"',f'href="{href}#{m}"')
         if s=='s3': h=h.replace('href="technique/"',f'href="{href}"')
         if p.parts[0]=='techniques': h=h.replace('href="../technique/','href="../../technique/')
+        if p.parts[0]=='techniques':
+            start='<!-- Début annales techniques -->'; end='<!-- Fin annales techniques -->'
+            h=re.sub(re.escape(start)+'.*?'+re.escape(end),'',h,flags=re.S)
+            if '<details class="ann-archive">' not in h:
+                h=re.sub(r'(?=<h2>)','<details class="ann-archive"><summary>Archives : scans et notices par session</summary>',h,count=1)
+                if '<details class="ann-archive">' in h: h=h.replace('</main>','</details></main>',1)
+            block=start+cards(p,panel[s])+end
+            if '<details class="ann-archive">' in h: h=h.replace('<details class="ann-archive">',block+'<details class="ann-archive">',1)
+            else: h=h.replace('</main>',block+'</main>',1)
+            h=with_assets(p,h)
         write(p,h)
     for p,s,m in [(Path(f'{s}/maths/index.html'),s,'maths') for s in ('s1','s2')]+[(Path('l2/philosophie/index.html'),'l2','philosophie')]:
         h=read(p)
@@ -316,7 +351,7 @@ def main():
             h=re.sub(r'<section class="annales-catalogue".*?</div></section>','',h,count=1,flags=re.S)
             h=re.sub(r'<!-- Début catalogue PDF -->.*?<!-- Fin catalogue PDF -->','',h,count=1,flags=re.S)
             h=h.replace('</main>','<!-- Début catalogue PDF -->'+c+'<!-- Fin catalogue PDF --></main>',1)
-        write(p,h)
+        write(p,with_assets(p,h))
     for p,prefix in [('index.html','annees/'),('annees/index.html','')]:
         grid='<div class="ygrid2">'+''.join(f'<a href="{prefix}{y}/">{y}<small>{n} doc'+('s' if n!=1 else '')+'</small></a>' for y,n in ycards)+'</div>'
         h=re.sub(r'<div class="ygrid2">.*?</div>',lambda _:grid,read(p),count=1,flags=re.S)
@@ -333,39 +368,44 @@ def interface(old):
         start=old.index("  var h='<a class=\"back\""); end=old.index('  var groups=',start)
         tabs=old[start:end]
     return '''// Annales : interface commune
-function L(){return DATA[SER].filter(function(e){return e.g===G});}
+function groupKey(g){return g===3||g===4||g==="r"?"r":String(g);}
+function L(){return DATA[SER].filter(function(e){return groupKey(e.g)===groupKey(G)});}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]});}
 var GROUPS={0:"Groupe non indiqué",1:"1er groupe",2:"2e groupe",3:"Remplacement – 1er groupe",4:"Remplacement – 2e groupe"};
 function home(){
 // Onglets pédagogiques conservés
 '''+tabs+'''// Fin des onglets pédagogiques
-  var groups=[1,2,3,4,0].filter(function(g){return DATA[SER].some(function(e){return e.g===g})});
-  h+='<div class="tabs">'+groups.map(function(g){return '<button class="tab'+(G===g?' on':'')+'" data-g="'+g+'">'+GROUPS[g]+'</button>'}).join('')+'</div>';
+  var groups=["1","2","r","0"].filter(function(g){return DATA[SER].some(function(e){return groupKey(e.g)===g})});
+  if(groups.length && !groups.includes(groupKey(G)))G=groups[0];
+  h+='<div class="ann-ui"><div class="ann-tabs" role="group" aria-label="Filtrer par groupe">'+groups.map(function(g){return '<button type="button" class="tab" aria-pressed="'+(groupKey(G)===g)+'" data-g="'+g+'">'+(g==='r'?'Remplacement':GROUPS[g])+'</button>'}).join('')+'</div><p class="ann-hint">Choisissez une année.</p>';
   var entries=L();
   if(!entries.length)h+='<p class="note">Aucun document pour ce groupe.</p>';
-  h+='<div class="grid">'+entries.map(function(e,i){
-    var status=e.s?(e.c?'Sujet + corrigé':(e.cl?'Sujet + corrigé rédigé':'Sujet seul')):(e.c?'Corrigé seul':'Corrigé rédigé (non officiel)');
+  h+='<div class="ann-grid">'+entries.map(function(e,i){
+    var status=e.s?(e.c?'✓ Sujet + corrigé':(e.cl?'✓ Sujet + corrigé rédigé (non officiel)':'Sujet seul')):(e.c?'Corrigé seul':'Corrigé rédigé (non officiel)');
     if(e.cn)status+=' (statut non vérifié)';
-    return '<button class="yr" data-i="'+i+'"><b>'+e.y+'</b><small>'+status+(e.code?'<br>'+esc(e.code):'')+'</small></button>';
-  }).join('')+'</div>';
+    var meta=(groupKey(e.g)==='r'?GROUPS[e.g]+(e.code?' · ':''):'')+(e.code||'');
+    return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl)&&!e.cn?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
+  }).join('')+'</div></div>';
   app.innerHTML=h;
   app.querySelectorAll('button.yr').forEach(function(b){b.onclick=function(){show(entries[+b.dataset.i])}});
-  app.querySelectorAll('button.tab').forEach(function(b){b.onclick=function(){G=+b.dataset.g;home()}});
+  app.querySelectorAll('.ann-tabs button').forEach(function(b){b.onclick=function(){G=b.dataset.g;home();app.querySelector('.ann-tabs button[aria-pressed=true]').focus({preventScroll:true})}});
   bindSec();
 }
 function bindSec(){app.querySelectorAll('button.sec').forEach(function(b){b.onclick=function(){SEC=b.dataset.s;home()}});}
+function pdf(link,label){return '<div class="ann-pdf"><div class="ann-pdf-tools"><a class="b" href="'+esc(link)+'">'+label+'</a><button type="button" class="ann-preview-toggle" aria-expanded="false">Aperçu dans la page</button></div></div>'}
 function show(e){
-  var h='<button class="back" id="bk">← Toutes les années</button><h2>'+esc(document.getElementById('htitle').textContent.replace('Annales du Bac ','Bac '))+' · '+e.y+'</h2><p>'+GROUPS[e.g]+(e.code?' · '+esc(e.code):'')+'</p>';
+  var h='<div class="ann-ui"><button class="back" id="bk">← Toutes les années</button><h2>'+esc(document.getElementById('htitle').textContent.replace('Annales du Bac ','Bac '))+' · '+e.y+'</h2><p>'+GROUPS[e.g]+(e.code?' · '+esc(e.code):'')+'</p>';
   if(e.n)h+='<p class="note">'+esc(e.n)+'</p>';
-  if(e.s)h+='<p><a class="b" href="'+esc(e.s)+'">Ouvrir le sujet (PDF)</a></p>';
+  if(e.s)h+=pdf(e.s,'Ouvrir le sujet (PDF)');
   if(e.seul)h+='<p class="note">Ce corrigé est conservé à part : aucun sujet ne lui est associé ici.</p>';
   if(e.cn)h+='<p class="warn">Le statut officiel de ce corrigé n’est pas confirmé.</p>';
-  if(e.c)h+='<button class="b" id="go" aria-expanded="false" aria-controls="corr">Je veux voir la correction</button><div id="corr" hidden><p><a class="b" href="'+esc(e.c)+'">Ouvrir le corrigé (PDF)</a></p></div>';
-  if(e.cl)h+='<p><a href="'+esc(e.cl)+'">Voir le corrigé rédigé (NON OFFICIEL)</a></p>';
+  if(e.c||e.cl)h+='<button class="b" id="go" aria-expanded="false" aria-controls="corr">Je veux voir la correction</button><div id="corr" hidden>'+(e.c?pdf(e.c,'Ouvrir le corrigé (PDF)'):'')+(e.cl?'<p><a href="'+esc(e.cl)+'">Voir le corrigé rédigé (NON OFFICIEL)</a></p>':'')+'</div>';
   if(!e.c&&!e.cl)h+='<p class="note">Aucun corrigé associé à ce sujet.</p>';
-  app.innerHTML=h;
-  document.getElementById('bk').onclick=home;
-  if(e.c)document.getElementById('go').onclick=function(){var z=document.getElementById('corr');z.hidden=!z.hidden;this.setAttribute('aria-expanded',String(!z.hidden));if(!z.hidden)z.querySelector('a').focus()};
+  app.innerHTML=h+'</div>';
+  var back=document.getElementById('bk');
+  back.onclick=function(){home();var card=app.querySelectorAll('button.yr')[L().indexOf(e)];if(card)card.focus()};
+  back.focus({preventScroll:true});
+  if(e.c||e.cl)document.getElementById('go').onclick=function(){var z=document.getElementById('corr');z.hidden=!z.hidden;this.setAttribute('aria-expanded',String(!z.hidden));if(!z.hidden)z.querySelector('a').focus()};
   window.scrollTo(0,0);
 }
 home();

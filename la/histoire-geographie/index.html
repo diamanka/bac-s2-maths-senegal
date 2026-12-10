@@ -53,7 +53,7 @@ footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 .grid .yr{min-width:0;overflow-wrap:anywhere}.b{overflow-wrap:anywhere}
 @media(prefers-color-scheme:dark){header,.tab.on,button.b{color:#101c31}}
 </style>
-</head>
+<link rel="stylesheet" href="../../annales-ui.css"><script defer src="../../annales-ui.js"></script></head>
 <body>
 <header><h1 id="htitle">Annales du Bac LA – Histoire-géographie</h1><p id="hsub">Baccalauréat du Sénégal · sujets et corrigés par groupe</p></header>
 <p id="pt-top" style="max-width:900px;margin:10px auto 0;padding:0 16px"></p>
@@ -62,11 +62,12 @@ footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 <script>
 var DATA={"la": [{"y": 2026, "g": 1, "s": "../../histoire-geographie/la/2026_g1_sujet.pdf", "code": "2026GL44NA0150"}, {"y": 2026, "g": 2, "s": "../../histoire-geographie/la/2026_g2_sujet.pdf"}, {"y": 2025, "g": 2, "s": "../../histoire-geographie/la/2025_g2_sujet.pdf", "code": "2025GL44NB0169"}, {"y": 2025, "g": 3, "s": "../../histoire-geographie/la/2025_g3_sujet.pdf", "code": "2025GL44RA0150"}, {"y": 2024, "g": 1, "s": "../../histoire-geographie/l1/2024_g1_sujet.pdf", "code": "2024GL44NA0150"}, {"y": 2024, "g": 2, "s": "../../histoire-geographie/la/2024_g2_sujet.pdf", "code": "2024GL44NB0169"}, {"y": 2024, "g": 3, "s": "../../histoire-geographie/la/2024_g3_sujet.pdf", "code": "2024GL44RA0150"}]};
 var SER="la";
-var G=(+(new URLSearchParams(location.search)).get("g"))||((DATA[SER].find(function(e){return e.g===1})||DATA[SER][0]||{g:1}).g);
+var G=Number(new URLSearchParams(location.search).get("g") ?? (DATA[SER].find(e=>e.g===1)||DATA[SER][0]||{g:1}).g);
 var SEC="ann";
 var app=document.getElementById("app");
 // Annales : interface commune
-function L(){return DATA[SER].filter(function(e){return e.g===G});}
+function groupKey(g){return g===3||g===4||g==="r"?"r":String(g);}
+function L(){return DATA[SER].filter(function(e){return groupKey(e.g)===groupKey(G)});}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]});}
 var GROUPS={0:"Groupe non indiqué",1:"1er groupe",2:"2e groupe",3:"Remplacement – 1er groupe",4:"Remplacement – 2e groupe"};
 function home(){
@@ -74,33 +75,37 @@ function home(){
   var h='<a class="back" href="../">← Matières de la série LA</a>';
   if(SEC==='fic'){var FC=[["encephale", "🧠", "Organisation de l'encéphale", "#117a65", "#48c9b0"], ["moelle", "🦴", "Organisation de la moelle épinière", "#117a65", "#48c9b0"], ["neurone-tissu", "🔬", "Structure du tissu nerveux", "#117a65", "#48c9b0"], ["proprietes-nerveuses", "⚡", "Propriétés du tissu nerveux", "#117a65", "#48c9b0"], ["potentiels", "📈", "Phénomènes électriques de l'influx nerveux", "#117a65", "#48c9b0"], ["conduction", "➡", "Conduction de l'influx nerveux", "#117a65", "#48c9b0"], ["synapse", "🔗", "Transmission synaptique", "#117a65", "#48c9b0"], ["reflexes", "🦵", "Mouvements involontaires ou réflexes", "#117a65", "#48c9b0"], ["mouvements-volontaires", "🚶", "Mouvements volontaires ou spontanés", "#117a65", "#48c9b0"], ["muscle-structure", "💪", "Structure du muscle strié squelettique", "#922b21", "#ec7063"], ["muscle-fonctionnement", "🏋", "Différents aspects du fonctionnement du muscle", "#922b21", "#ec7063"], ["automatisme-cardiaque", "❤️", "Automatisme cardiaque", "#7b241c", "#f1948a"], ["pression-arterielle", "🩺", "Régulation de la pression artérielle", "#7b241c", "#f1948a"], ["milieu-interieur", "💧", "Composition et rôles du milieu intérieur", "#7b241c", "#f1948a"], ["homeostasie", "⚖", "Régulation de la constance du milieu intérieur", "#7b241c", "#f1948a"], ["glycemie", "🍬", "Régulation de la glycémie", "#7b241c", "#f1948a"], ["systeme-immunitaire", "🛡", "Le système immunitaire", "#6c3483", "#bb8fce"], ["reponse-immunitaire", "🧬", "La réponse immunitaire", "#6c3483", "#bb8fce"], ["vih-sida", "🎗", "Dysfonctionnement du système immunitaire : le VIH/sida", "#6c3483", "#bb8fce"], ["aides-immunitaire", "💉", "Aides à la réponse immunitaire", "#6c3483", "#bb8fce"], ["gametogenese", "🧫", "Organes reproducteurs, gamètes et gamétogenèse", "#b9770e", "#f8c471"], ["fecondation", "🥚", "La fécondation", "#b9770e", "#f8c471"], ["regulation-genitale", "🔁", "Régulation du fonctionnement des appareils reproducteurs", "#b9770e", "#f8c471"], ["gestation", "🤰", "Gestation et accouchement", "#b9770e", "#f8c471"], ["lactation", "🍼", "La lactation", "#b9770e", "#f8c471"], ["contraception", "🛑", "Quelques méthodes contraceptives", "#b9770e", "#f8c471"], ["spermaphytes", "🌸", "Reproduction des spermaphytes", "#1e8449", "#58d68d"], ["lois-statistiques", "📊", "Lois statistiques de la transmission des caractères", "#1b5fc4", "#4aa3ff"], ["heredite-humaine", "🌳", "Hérédité chez l'espèce humaine", "#1b5fc4", "#4aa3ff"], ["biotechnologies", "🧪", "Biotechnologies", "#1e8449", "#58d68d"]];h+='<p class="hint">Une fiche par leçon : l\'essentiel du cours, les théorèmes, les pièges à éviter, un exemple résolu et une méthode type Bac.</p><div class="fgrid">'+FC.map(function(c){return '<a class="fcard" href="../../fiches/svt/'+c[0]+'.html" style="--c1:'+c[3]+';--c2:'+c[4]+'"><span class="ico">'+c[1]+'</span><b>'+c[2]+'</b><small>Fiche · Série S2</small></a>'}).join('')+'</div>';app.innerHTML=h;bindSec();return;}if(SEC!=='ann'){app.innerHTML=h+'<div class="note">Cette partie n\'est pas encore disponible pour les SVT.</div>';bindSec();return;}
 // Fin des onglets pédagogiques
-  var groups=[1,2,3,4,0].filter(function(g){return DATA[SER].some(function(e){return e.g===g})});
-  h+='<div class="tabs">'+groups.map(function(g){return '<button class="tab'+(G===g?' on':'')+'" data-g="'+g+'">'+GROUPS[g]+'</button>'}).join('')+'</div>';
+  var groups=["1","2","r","0"].filter(function(g){return DATA[SER].some(function(e){return groupKey(e.g)===g})});
+  if(groups.length && !groups.includes(groupKey(G)))G=groups[0];
+  h+='<div class="ann-ui"><div class="ann-tabs" role="group" aria-label="Filtrer par groupe">'+groups.map(function(g){return '<button type="button" class="tab" aria-pressed="'+(groupKey(G)===g)+'" data-g="'+g+'">'+(g==='r'?'Remplacement':GROUPS[g])+'</button>'}).join('')+'</div><p class="ann-hint">Choisissez une année.</p>';
   var entries=L();
   if(!entries.length)h+='<p class="note">Aucun document pour ce groupe.</p>';
-  h+='<div class="grid">'+entries.map(function(e,i){
-    var status=e.s?(e.c?'Sujet + corrigé':(e.cl?'Sujet + corrigé rédigé':'Sujet seul')):(e.c?'Corrigé seul':'Corrigé rédigé (non officiel)');
+  h+='<div class="ann-grid">'+entries.map(function(e,i){
+    var status=e.s?(e.c?'✓ Sujet + corrigé':(e.cl?'✓ Sujet + corrigé rédigé (non officiel)':'Sujet seul')):(e.c?'Corrigé seul':'Corrigé rédigé (non officiel)');
     if(e.cn)status+=' (statut non vérifié)';
-    return '<button class="yr" data-i="'+i+'"><b>'+e.y+'</b><small>'+status+(e.code?'<br>'+esc(e.code):'')+'</small></button>';
-  }).join('')+'</div>';
+    var meta=(groupKey(e.g)==='r'?GROUPS[e.g]+(e.code?' · ':''):'')+(e.code||'');
+    return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl)&&!e.cn?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
+  }).join('')+'</div></div>';
   app.innerHTML=h;
   app.querySelectorAll('button.yr').forEach(function(b){b.onclick=function(){show(entries[+b.dataset.i])}});
-  app.querySelectorAll('button.tab').forEach(function(b){b.onclick=function(){G=+b.dataset.g;home()}});
+  app.querySelectorAll('.ann-tabs button').forEach(function(b){b.onclick=function(){G=b.dataset.g;home();app.querySelector('.ann-tabs button[aria-pressed=true]').focus({preventScroll:true})}});
   bindSec();
 }
 function bindSec(){app.querySelectorAll('button.sec').forEach(function(b){b.onclick=function(){SEC=b.dataset.s;home()}});}
+function pdf(link,label){return '<div class="ann-pdf"><div class="ann-pdf-tools"><a class="b" href="'+esc(link)+'">'+label+'</a><button type="button" class="ann-preview-toggle" aria-expanded="false">Aperçu dans la page</button></div></div>'}
 function show(e){
-  var h='<button class="back" id="bk">← Toutes les années</button><h2>'+esc(document.getElementById('htitle').textContent.replace('Annales du Bac ','Bac '))+' · '+e.y+'</h2><p>'+GROUPS[e.g]+(e.code?' · '+esc(e.code):'')+'</p>';
+  var h='<div class="ann-ui"><button class="back" id="bk">← Toutes les années</button><h2>'+esc(document.getElementById('htitle').textContent.replace('Annales du Bac ','Bac '))+' · '+e.y+'</h2><p>'+GROUPS[e.g]+(e.code?' · '+esc(e.code):'')+'</p>';
   if(e.n)h+='<p class="note">'+esc(e.n)+'</p>';
-  if(e.s)h+='<p><a class="b" href="'+esc(e.s)+'">Ouvrir le sujet (PDF)</a></p>';
+  if(e.s)h+=pdf(e.s,'Ouvrir le sujet (PDF)');
   if(e.seul)h+='<p class="note">Ce corrigé est conservé à part : aucun sujet ne lui est associé ici.</p>';
   if(e.cn)h+='<p class="warn">Le statut officiel de ce corrigé n’est pas confirmé.</p>';
-  if(e.c)h+='<button class="b" id="go" aria-expanded="false" aria-controls="corr">Je veux voir la correction</button><div id="corr" hidden><p><a class="b" href="'+esc(e.c)+'">Ouvrir le corrigé (PDF)</a></p></div>';
-  if(e.cl)h+='<p><a href="'+esc(e.cl)+'">Voir le corrigé rédigé (NON OFFICIEL)</a></p>';
+  if(e.c||e.cl)h+='<button class="b" id="go" aria-expanded="false" aria-controls="corr">Je veux voir la correction</button><div id="corr" hidden>'+(e.c?pdf(e.c,'Ouvrir le corrigé (PDF)'):'')+(e.cl?'<p><a href="'+esc(e.cl)+'">Voir le corrigé rédigé (NON OFFICIEL)</a></p>':'')+'</div>';
   if(!e.c&&!e.cl)h+='<p class="note">Aucun corrigé associé à ce sujet.</p>';
-  app.innerHTML=h;
-  document.getElementById('bk').onclick=home;
-  if(e.c)document.getElementById('go').onclick=function(){var z=document.getElementById('corr');z.hidden=!z.hidden;this.setAttribute('aria-expanded',String(!z.hidden));if(!z.hidden)z.querySelector('a').focus()};
+  app.innerHTML=h+'</div>';
+  var back=document.getElementById('bk');
+  back.onclick=function(){home();var card=app.querySelectorAll('button.yr')[L().indexOf(e)];if(card)card.focus()};
+  back.focus({preventScroll:true});
+  if(e.c||e.cl)document.getElementById('go').onclick=function(){var z=document.getElementById('corr');z.hidden=!z.hidden;this.setAttribute('aria-expanded',String(!z.hidden));if(!z.hidden)z.querySelector('a').focus()};
   window.scrollTo(0,0);
 }
 home();
