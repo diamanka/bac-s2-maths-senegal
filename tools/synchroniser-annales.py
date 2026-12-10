@@ -143,6 +143,12 @@ def main():
         if meta[p][0] == '449468c938340d527748f429bdc4d59553de32d9fb9f4f2d425ea0df443f0465':
             # PDF de commentaires conservé, mais sans provenance officielle établie.
             non_official.add(p)
+    # La première page de cette épreuve porte un code altéré (« NA01NO 1 ») par la
+    # composition de l'Office ; la page 2 porte le code complet. On retient ce dernier.
+    CODES_REPRIS = {'histoire-geographie/l2/2026_g1_sujet.pdf': '2026GLS19-20NA0127', 'histoire-geographie/l2/2025_g1_sujet.pdf': '2025GLS19-20RA0127', 'histoire-geographie/s2/2025_g2_sujet.pdf': '2025GLS19-20NB0127', 'histoire/l1/2025_g1_corrige.pdf': '2025GLS19-20RA0127'}
+    for p in paths:
+        if p in CODES_REPRIS:
+            meta[p] = (meta[p][0], [CODES_REPRIS[p]])
     canonical = {}
     for p in sorted(paths, key=lambda p:(not bool(re.search(r'\d{4}_g[123][ab]?_(?:sujet|corrige)\.pdf$',p)),p)):
         canonical.setdefault((meta[p][0],dims[p][3]),p)
