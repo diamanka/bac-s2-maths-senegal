@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal">
+<meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Séries S4-S5 · Annales Bac Sénégal</title>
 <meta name="description" content="Sujets et corrigés Séries S4-S5 du baccalauréat sénégalais.">
@@ -13,9 +13,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e8c800;--ok:#1a7f4b;--line:#dbe1ee}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--ok:#4cc38a;--line:#2b3858}}
+:root[data-theme="dark"]{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--ok:#4cc38a;--line:#2b3858}
 *{box-sizing:border-box}body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-header{background:var(--pri);color:#fff;padding:18px 16px}header h1{margin:0;font-size:1.3rem}header p{margin:4px 0 0;opacity:.9;font-size:.92rem}
+header{position:sticky;top:0;z-index:20;background:rgba(220,235,247,.94);backdrop-filter:blur(6px);color:var(--ink);padding:18px 16px;border-bottom:1px solid var(--line)}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}:root[data-theme="dark"] header::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}header h1{margin:0;font-size:1.3rem}header p{margin:4px 0 0;opacity:.9;font-size:.92rem}
 main{max-width:760px;margin:0 auto;padding:16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
 .ch{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;color:inherit;text-decoration:none;border-top:4px solid #1b5fc4}
@@ -24,20 +24,21 @@ a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
 .back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18);font-size:.95rem;margin:4px 8px 12px 0}.back:hover{filter:brightness(1.08)}
 footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
 /*senegal*/
-body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
-@media(prefers-color-scheme:dark){body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}}
+
+:root[data-theme="dark"] 
 /*home-pill*/
 .nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
 .home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
 .home-pill:hover{background:#1b3a6b}
 .home-pill.search-pill{background:#00853f}
 .home-pill.search-pill:hover{background:#006b33}
-@media(prefers-color-scheme:dark){.home-pill{background:#8fb3ff;color:#101822}.home-pill:hover{background:#a8c6ff}.home-pill.search-pill{background:#35c66f;color:#101822}.home-pill.search-pill:hover{background:#4bd885}}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}:root[data-theme="dark"] .home-pill.search-pill:hover{background:#4bd885}
 </style>
 </head>
 <body>
 <header><h1>Séries S4-S5</h1><p>Choisissez une matière.</p></header><main><p class="annales-catalogue"><a href="../annales-par-serie/s4-s5/index.html">Tous les sujets et corrigés de la série</a></p><p><a class="back" href="../">← Accueil</a></p><div class="grid"><p class="hint">Sujets en cours d'ajout.</p></div></main>
 <footer>Les corrigés non officiels sont rédigés par Claude (IA) et vérifiés par calcul&nbsp;; faites-les relire par votre professeur.</footer>
 <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("../sw.js").catch(function(){});}</script>
-<span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span></body>
+<span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span><style>:root[data-theme="dark"]{color-scheme:dark}.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#dbe1ee);background:var(--card,#fff);color:inherit;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}.th-toggle:hover{filter:brightness(1.07)}</style><button class="th-toggle" type="button" aria-label="Basculer le theme clair / sombre" title="Basculer clair / sombre">◐</button>
+</body>
 </html>

@@ -1,5 +1,5 @@
 .ann-ui{--g1:#1a7f4b;--g2:#ae6300;--gr:#7b3fb3;--accent:#66748b;--paper:var(--card,#fff);--edge:var(--line,#dbe1ee);--muted:var(--mut,#5b6785);--green:#176c40}
-@media(prefers-color-scheme:dark){.ann-ui{--paper:var(--card,#18223a);--edge:var(--line,#2b3858);--muted:var(--mut,#b3c1dc);--green:#77daa4}}
+:root[data-theme="dark"] .ann-ui{--paper:var(--card,#18223a);--edge:var(--line,#2b3858);--muted:var(--mut,#b3c1dc);--green:#77daa4}
 .ann-ui [data-g="1"]{--accent:var(--g1)}.ann-ui [data-g="2"]{--accent:var(--g2)}.ann-ui [data-g="3"],.ann-ui [data-g="4"],.ann-ui [data-g="r"]{--accent:var(--gr)}
 .ann-ui .ann-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .ann-ui .ann-tabs button{flex:1 1 7rem;min-width:0;padding:9px 4px;border:2px solid var(--accent);border-radius:10px;background:var(--paper);color:inherit;font:inherit;font-size:.82rem;font-weight:650;cursor:pointer;overflow-wrap:normal;hyphens:auto}
