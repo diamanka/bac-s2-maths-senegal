@@ -39,6 +39,8 @@ CODES_COURTS = {
 decoder = json.JSONDecoder()
 # Codes d’anciens en-têtes : vérifier ces documents sans élargir l’appariement.
 ENTETES_ANCIENS = {
+    'francais/l1/2016_g1_sujet.pdf': ('16 G 01 A 01', r'\b16\s+G\s+01\s+A\s+01\b', 2),
+    'francais/l2/2016_g1_sujet.pdf': ('16 G 01 A 01', r'\b16\s+G\s+01\s+A\s+01\b', 2),
     'francais/l1/2019_g1_sujet.pdf': ('01-19 G 01 A-20', r'01-19\s+G\s+01\s+A-\s*20', 2),
     'francais/l2/2019_g1_sujet.pdf': ('01-19 G 01 A-20', r'01-19\s+G\s+01\s+A-\s*20', 2),
     'francais/l2/2020_g1_sujet.pdf': ('2020 G 36 A 01', r'2020\s+G\s+36\s+A\s+01', 1),
