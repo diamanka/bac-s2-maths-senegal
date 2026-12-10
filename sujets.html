@@ -56,8 +56,8 @@ function L(){
  return G===1?YEARS:G===2?YEARS2:YEARS3
 }
 function P(y){
- if(SER==="s1"){return G===1?"sujets/s1/g1"+y+"/":G===2?"sujets/s1/g2/"+y+"/":"sujets/s1/rempl"+y+"/"}
- return G===1?"sujets/"+y+"/":G===2?"sujets/g2/"+y+"/":"sujets/rempl"+y+"/"
+ if(SER==="s1"){return G===1?"sujets/s1/g1/"+y+"/":G===2?"sujets/s1/g2/"+y+"/":"sujets/s1/rempl/"+y+"/"}
+ return G===1?"sujets/"+y+"/":G===2?"sujets/g2/"+y+"/":"sujets/rempl/"+y+"/"
 }
 function imgs(y,t,n){var h='<div class="pages">';for(var i=1;i<=n;i++)h+='<img loading="lazy" alt="Épreuve '+y+(t==="s"?" – sujet":" – corrigé")+', page '+i+'" src="'+P(y)+t+i+'.jpg">';return h+'</div>'}
 function syncHeader(){
