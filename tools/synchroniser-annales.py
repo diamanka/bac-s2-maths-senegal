@@ -26,6 +26,11 @@ GROUP = {1:'1er groupe', 2:'2e groupe', 3:'Remplacement – 1er groupe', 4:'Remp
 FILTERS = [('1','1er groupe'),('2','2e groupe'),('r','Remplacement'),('0','Groupe non indiqué')]
 DOC = re.compile(r'(20\d{2})G[A-Z]{1,5}\d{2}(?:[NR][AB]|[AB][NR])\d{4}')
 decoder = json.JSONDecoder()
+# Fichiers conservés à leur URL d’origine, mais dont le contenu n’est pas un énoncé.
+AIDES = {
+    'e09d6a8852ec8fbc1a555721634ba115c1811a85d4f6ed75269628bd7cecb3e8': 'Grille d’évaluation',
+    '85e234b79b057372b0389aab87c9dbcbdd1ad4570c7277622b5756e3ce39bb45': 'Canevas d’évaluation',
+}
 
 def read(p): return Path(p).read_text(encoding='utf-8')
 def write(p, s):
@@ -132,6 +137,12 @@ def main():
         pp = str(p); paths.append(pp); dims[pp] = (s,m,int(y[0]),'c' if 'corrige' in p.name else 's')
     with ThreadPoolExecutor(10) as pool:
         meta = {p:(sha,cs) for p,sha,cs in pool.map(inspect,paths)}
+    for p in paths:
+        if meta[p][0] in AIDES:
+            dims[p] = (*dims[p][:3], 'aide')
+        if meta[p][0] == '449468c938340d527748f429bdc4d59553de32d9fb9f4f2d425ea0df443f0465':
+            # PDF de commentaires conservé, mais sans provenance officielle établie.
+            non_official.add(p)
     canonical = {}
     for p in sorted(paths, key=lambda p:(not bool(re.search(r'\d{4}_g[123][ab]?_(?:sujet|corrige)\.pdf$',p)),p)):
         canonical.setdefault((meta[p][0],dims[p][3]),p)
@@ -222,10 +233,11 @@ def main():
 
     for p in paths:
         s,m,_,kind=dims[p]
-        if kind!='c' or (s,m,canon(p)) in paired or (s,m,canon(p)) in seen: continue
+        if kind not in ('c','aide') or (s,m,canon(p)) in paired or (s,m,canon(p)) in seen: continue
         seen.add((s,m,canon(p)))
         cs=meta[p][1]
         e={'y':year(p),'g':groups(p,cs),'c':canon(p),'seul':True}
+        if kind=='aide': e['aide']=AIDES[meta[p][0]]
         if canon(p) in non_official: e['cn']=True
         if len(cs)==1: e['code']=cs[0]
         records[s,m].append(e)
@@ -333,9 +345,9 @@ def main():
                         corrections.append('<p class="ann-note">'+note+'</p>')
                     corrections.append(doc(e['scan'],'Corrigé',e['imgs'][1],True))
                 if e.get('c'):
-                    corrections.append(doc(e['c'],'Corrigé'+(' — statut non vérifié' if e.get('cn') else ''),auto=not e.get('scan_c')))
+                    corrections.append(doc(e['c'],e.get('aide') or 'Corrigé'+(' — statut non vérifié' if e.get('cn') else ''),auto=not e.get('scan_c')))
                 if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c'))))
-                if corrections: links.append('<details class="ann-correction"><summary>Voir le corrigé</summary>'+''.join(corrections)+'</details>')
+                if corrections: links.append('<details class="ann-correction"><summary>'+('Voir le document' if e.get('aide') else 'Voir le corrigé')+'</summary>'+''.join(corrections)+'</details>')
                 if e.get('alternatives'):
                     other=[]
                     for v in e['alternatives']:
@@ -491,7 +503,7 @@ function show(e){
   var h='<div class="ann-ui"><button class="back" id="bk">← Toutes les années</button><h2>'+e.y+' · '+GROUPS[e.g]+'</h2>';
   if(e.s)h+=reader(e.s,'Sujet',true);
   else h+='<p>Pas de sujet disponible</p>';
-  if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+(e.c?reader(e.c,'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
+  if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>'+(e.aide?'Voir le document':'Voir le corrigé')+'</summary>'+(e.c?reader(e.c,e.aide?esc(e.aide):'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
   app.innerHTML=h+'</div>';
   var back=document.getElementById('bk');
   back.onclick=function(){home();var card=app.querySelectorAll('button.yr')[L().indexOf(e)];if(card)card.focus()};

@@ -87,7 +87,7 @@ function show(e){
   var h='<div class="ann-ui"><button class="back" id="bk">← Toutes les années</button><h2>'+e.y+' · '+GROUPS[e.g]+'</h2>';
   if(e.s)h+=reader(e.s,'Sujet',true);
   else h+='<p>Pas de sujet disponible</p>';
-  if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+(e.c?reader(e.c,'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
+  if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>'+(e.aide?'Voir le document':'Voir le corrigé')+'</summary>'+(e.c?reader(e.c,e.aide?esc(e.aide):'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
   app.innerHTML=h+'</div>';
   var back=document.getElementById('bk');
   back.onclick=function(){home();var card=app.querySelectorAll('button.yr')[L().indexOf(e)];if(card)card.focus()};
