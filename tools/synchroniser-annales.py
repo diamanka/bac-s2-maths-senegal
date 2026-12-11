@@ -260,6 +260,14 @@ def main():
     for p in paths:
         if dims[p][3]=='c':
             for c in meta[p][1]: corr[c].append(p)
+    ckey = lambda c: (lambda m: (m[0],m[1],m[2],m[3]) if m else None)(
+        __import__('re').match(r'^(\d{4})G([A-Z0-9]+?)([NR])([AB])(\d{4})$',c))
+    corrk = defaultdict(list)
+    for p in paths:
+        if dims[p][3]=='c':
+            for c in meta[p][1]:
+                k=ckey(c)
+                if k: corrk[k].append(p)
     records = defaultdict(list)
     seen = set(); paired = set(); mismatches = set(); exact = set()
     for p in paths:
@@ -275,6 +283,12 @@ def main():
         e={'y':y,'g':g,'s':canon(p)}
         if len(cs)==1: e['code']=cs[0]
         candidates = {q for code in cs for q in corr[code] if dims[q][1]==m}
+        if not candidates and y>=2023:
+            # Pairage par année + séries + groupe : le n° d'épreuve du code est
+            # secondaire (règle validée sur SVT S1-S1A 2023, sujet 0125 / corrigé 0131).
+            for code in cs:
+                k=ckey(code)
+                if k: candidates.update(q for q in corrk.get(k,()) if dims[q][1]==m)
         if candidates:
             # Préférer le fichier voisin, puis les corrections de la même série/matière.
             cp = min(candidates,key=lambda q:(q not in (near,previous),dims[q][:2]!=(s,m),len(meta[q][1])!=1,'samabac' not in q,q))
