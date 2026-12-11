@@ -225,7 +225,7 @@ def main():
             non_official.add(p)
     # La première page de cette épreuve porte un code altéré (« NA01NO 1 ») par la
     # composition de l'Office ; la page 2 porte le code complet. On retient ce dernier.
-    CODES_REPRIS = {'histoire-geographie/l2/2026_g1_sujet.pdf': '2026GLS19-20NA0127', 'histoire-geographie/l2/2025_g1_sujet.pdf': '2025GLS19-20RA0127', 'histoire-geographie/s2/2025_g2_sujet.pdf': '2025GLS19-20NB0127', 'histoire/l1/2025_g1_corrige.pdf': '2025GLS19-20RA0127'}
+    CODES_REPRIS = {'litterature-arabe/la/2024_rempl_sujet.pdf': '2024GLS38RA0144', 'histoire-geographie/l2/2026_g1_sujet.pdf': '2026GLS19-20NA0127', 'histoire-geographie/l2/2025_g1_sujet.pdf': '2025GLS19-20RA0127', 'histoire-geographie/s2/2025_g2_sujet.pdf': '2025GLS19-20NB0127', 'histoire/l1/2025_g1_corrige.pdf': '2025GLS19-20RA0127'}
     for p in paths:
         if p in CODES_REPRIS:
             meta[p] = (meta[p][0], [CODES_REPRIS[p]])
