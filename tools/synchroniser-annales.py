@@ -282,8 +282,15 @@ def main():
         else:
             for q in dict.fromkeys((previous,near)):
                 if q not in meta or dims[q][3]!='c' or dims[q][1]!=m or year(q)!=y: continue
-                if (cs and meta[q][1]) or (meta[q][1] and groups(q,meta[q][1])!=g):
+                if meta[q][1] and groups(q,meta[q][1])!=g:
                     mismatches.add((p,q)); continue
+                    if cs and meta[q][1] and set(cs)!=set(meta[q][1]):
+                        # Pairage par année + séries + groupe : le numéro d'épreuve du
+                        # code peut différer entre le sujet et le corrigé officiel
+                        # (ex. SVT S1-S1A 2023, sujet 0125 / corrigé 0131).
+                        if y>=2023:
+                            e['c']=canon(q); break
+                        mismatches.add((p,q)); continue
                 # Liens historiques sans deux codes lisibles : ne pas inventer de nouvel appariement récent.
                 if q==previous or y<=2022:
                     e['c']=canon(q); e['cn']=True if y>=2023 else h.get('cn',False); break
