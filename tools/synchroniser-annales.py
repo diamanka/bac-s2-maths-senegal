@@ -67,6 +67,11 @@ AIDES = {
 # Scans sans couche texte : le code, lu sur l’image et contrôlé visuellement,
 # est rattaché à l’empreinte exacte du PDF. Ne pas élargir ce périmètre.
 CODES_SCANS = {
+    '03bfa9ed5880b31e880aa7412fdc20d03ad5cd0ddf2ee0e48336be5a1c96ed99': '2026GLS19-20NA0127',
+    '7444a7cef82554c01ea65e18db8f4dcbad5b77784f50d6841863c5f7d7825f01': '2025GLS19-20RA0127',
+    '4fa631261fd93977569d40c1e3684167487bb911bbd5fa5e5e2fda9fee63f2bd': '2025GLS19-20NB0127',
+    '0bd0643e178d8aac75ecd50b98030b2aa8171dbefa322094c86b965949ffa5e4': '2026GLS19-20NB0126-27',
+    '1283ab66162b79dcf03a89a16d77e826549dac23bc7ce51bd7bdf6c293eeed2b': '21G01NA0127',
     '3a9a24ecc838c0ed51f03438fca5c70f0fc7bb2757aaf94bf7f642a3b2fa17be': '13G01A01',
     '4dc120d6cbbeba1233cc6775bf4b1962ef6e550fdd07f41284165052aa0f4a2b': '14G01A01',
     '85e341875708cee68a311a266b354febb929c89e521373b42a972df8db63a621': '13G01B01',
@@ -233,6 +238,8 @@ def main():
     common_papers = []
     for item in registry:
         subject, link = item['sujet'], item['corrige']
+        if not subject.endswith('.pdf'):
+            continue  # pièces non PDF (maths 2025 en JPG) gérées hors générateur
         sha, codes = meta[subject]
         code = item['code']
         assert dims[subject][3]=='s' and sha==item['sha256'] and codes==[code], item
