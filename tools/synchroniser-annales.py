@@ -78,6 +78,11 @@ CODES_SCANS = {
     '87af918c6ddd35350870e21888cb353e0d4b811dd69aadcb9717c8175fe6659c': '14G01B01',
     'f062f57d371215c1d5d898c6160b2c6a5b3f1e47b32bb27cb23997cf8892dd70': '17G01B01',
     'd12cbf661e842bad0101b0959a7e31f9921a7860abb48b53756fbe8494ac5b13': '2025G18-27NB0128',
+    '351ec7c29a3ccd867e49a3fe8ba8013eff03c112a328bd69857f066ca825862a': '2024GS21NA0124',
+    '8f1b33f9f5672a293aeaab316020829e4975ea64f3897d02563c157e542564fc': '2024GS21NB0124',
+    'b3c393ca9576367c611414e3cbdbb4fe598f5ae0a518ba702c1c03f956079e94': '2024GS34NB0140',
+    'cd29c53dae466e030d30e7ff52a00846daba82851e5dbe74f0fc53ee8b13da31': '2024GS37NB0145',
+    'cf3b6ac8b12a9236ba89de0c63c26d1a8ea89d994354c4abdcca2e99ab5bd258': '2024GLS38NA0144',
 }
 # En-têtes vérifiés ; conserver les URL historiques. Le scan LA 2017 n’a
 # pas de code texte fiable : seule son empreinte autorise le reclassement.
