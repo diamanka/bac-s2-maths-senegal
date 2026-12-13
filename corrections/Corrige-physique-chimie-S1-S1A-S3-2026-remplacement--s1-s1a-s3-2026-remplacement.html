@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. Suivi cinétique de la formation du diiode · corrigé</title>
+<style>
+body{font:1rem/1.6 system-ui,sans-serif;color:#142536;background:#f4f7fa;margin:0}
+main{box-sizing:border-box;max-width:57rem;margin:auto;background:white;padding:clamp(1rem,4vw,3rem)}
+h1,h2{line-height:1.2;color:#123954}h2{border-top:1px solid #d5e0e8;padding-top:1rem}
+a{color:#145484}canvas{display:block;width:100%;height:auto}figure{margin:1rem 0}figcaption{font-size:.92rem}
+aside{background:#edf4fa;padding:.8rem}table{border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{border:1px solid #bacbd8;padding:.3rem .5rem;text-align:right}.table{overflow:auto}
+</style>
+</head>
+<body><main><p><a href="Index-corriges-bac-general.html">Index des corrigés</a></p><article>
+<h1>Physique-chimie S1–S1A–S3 · Bac 2026</h1>
+<p>Premier groupe, session de remplacement. Sujet 2026GS18RA0123. <a href="../physique/s1/2026_g3_sujet.pdf">Énoncé et annexes</a></p>
+<aside>Les calculs suivent les données imprimées. Les exercices 3 et 5 comportent des conditions incompatibles avec certains résultats demandés. Les points concernés sont expliqués dans le corrigé.</aside>
+<section>
+<h2>1. Suivi cinétique de la formation du diiode</h2>
+<p><strong>1.1.</strong> n₀(I⁻) = 0,40 × 0,100 = 4,0 × 10⁻² mol et n₀(S₂O₈²⁻) = 0,030 × 0,100 = 3,0 × 10⁻³ mol. On compare n₀(I⁻)/2 = 2,0 × 10⁻² mol à n₀(S₂O₈²⁻). Le peroxodisulfate est limitant. La quantité finale de diiode attendue dans les 200 mL est de 3,0 × 10⁻³ mol.</p>
+<p><strong>1.2.1–1.2.2.</strong> I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻. À l’équivalence, le prélèvement contient n<sub>p</sub>(I₂) = C₃V<sub>éq</sub>/2, avec V<sub>éq</sub> en litres.</p>
+<div class="table"><table><caption>Quantité de diiode dans un prélèvement de 10 mL</caption>
+<tr><th scope="row">t (min)</th><td>0</td><td>5</td><td>10</td><td>15</td><td>20</td><td>30</td></tr>
+<tr><th scope="row">n<sub>p</sub>(I₂) (µmol)</th><td>0</td><td>40</td><td>70</td><td>90</td><td>100</td><td>110</td></tr>
+</table></div>
+<figure><canvas id="diiode" width="640" height="285" role="img" aria-label="Courbe croissante du diiode mesuré. Les points à 10 et 15 minutes encadrent 75 micromoles."></canvas><figcaption>1.2.3. Évolution du diiode dans un prélèvement. À la main, tracer une courbe régulière au voisinage des points.</figcaption></figure>
+<p><strong>1.2.4.</strong> Dans 10 mL, la quantité finale attendue vaut 3,0 mmol × (10/200) = 150 µmol. Le temps de demi-réaction correspond à 75 µmol sur cette courbe. Entre les points à 10 et 15 min, on lit environ 11 min. La dernière mesure à 30 min est inférieure à la quantité finale attendue.</p>
+<p><strong>1.3.</strong> La vitesse volumique vaut v = (1/V) dn(I₂)/dt pour la quantité totale, ou v = (1/V<sub>p</sub>) dn<sub>p</sub>/dt avec les données du graphique, puisque n(I₂) = (V/V<sub>p</sub>)n<sub>p</sub>. Les pentes des tangentes se lisent approximativement à 8 µmol·min⁻¹ vers 3 min et 5 µmol·min⁻¹ à 10 min. On peut les estimer à l’aide des intervalles 0–5 min et 5–15 min. Les vitesses valent ainsi environ 8 × 10⁻⁴ et 5 × 10⁻⁴ mol·L⁻¹·min⁻¹. La pente décroît à mesure que la réaction consomme les réactifs.</p>
+</section>
+<section>
+<h2>2. Dosage de l’acide méthanoïque</h2>
+<p><strong>2.1.</strong> Un litre de solution pèse 1 180 g et contient théoriquement 0,33 × 1 180 = 389,4 g d’acide. Avec M = 46,0 g·mol⁻¹, C₀<sub>th</sub> = 389,4/46,0 ≈ 8,5 mol·L⁻¹.</p>
+<p><strong>2.2.</strong> Il faut un facteur de dilution 100. Avec la verrerie proposée, faire deux dilutions au dixième. Prélever 10,0 mL de S₀ à la pipette jaugée, les introduire dans une fiole de 100,0 mL contenant un peu d’eau distillée, compléter au trait et homogénéiser. Recommencer à partir de cette solution intermédiaire avec une pipette de 10,0 mL et une fiole de 100,0 mL.</p>
+<p><strong>2.3.1.</strong> Placer une burette contenant la solution de soude au-dessus du bécher qui contient les 10,0 mL de S₁. Dans le bécher, placer un barreau aimanté et immerger l’électrode reliée au pH-mètre. Agiter doucement et ajouter la base par petites portions en relevant le pH et le volume versé.</p>
+<p><strong>2.3.2.</strong> HCOOH + OH⁻ → HCOO⁻ + H₂O. À l’équivalence, la quantité d’ions OH⁻ ajoutée est égale à la quantité initiale d’acide. C₁<sub>exp</sub> = 0,075 × 11/10 = 0,0825 mol·L⁻¹, donc C₀<sub>exp</sub> = 8,25 mol·L⁻¹. La teneur massique mesurée vaut 100 × 8,25 × 46,0 / 1 180 ≈ 32,2 %. L’écart relatif vaut environ 2,5 %. Le résultat est proche des 33 % annoncés. Une décision formelle de conformité demanderait une tolérance ou une incertitude de mesure.</p>
+</section>
+<section>
+<h2>3. Mouvement dans le condensateur</h2>
+<p><strong>3.1.1.</strong> La plaque Q en bas est au potentiel le plus élevé, donc le champ électrique est dirigé vers le haut. On note A = qU/(md) − g l’accélération selon Oy. D’après la figure 1, la composante verticale de la vitesse initiale est négative. En posant u = v₀ sin θ et b = v₀ cos θ, on obtient x = ut, y = −bt + At²/2 et y(x) = −bx/u + Ax²/(2u²).</p>
+<p><strong>3.1.2.</strong> Pour θ = 50°, u ≈ 6,89 m·s⁻¹, b ≈ 5,79 m·s⁻¹ et t<sub>s</sub> = ℓ/u ≈ 0,0290 s. Il faut y &gt; −d/2 = −0,060 m. Quand A ≤ b/t<sub>s</sub>, y décroît jusqu’à l’extrémité et sa valeur y(t<sub>s</sub>) est au plus −bt<sub>s</sub>/2 ≈ −0,084 m. Dans le cas A &gt; b/t<sub>s</sub>, le minimum est atteint à t = b/A et vaut −b²/(2A). Il faut alors A &gt; b²/d ≈ 279 m·s⁻², ce qui satisfait bien A &gt; b/t<sub>s</sub>. On trouve U &gt; (md/q)(g + b²/d) ≈ 6,94 kV pour éviter Q. À l’égalité, la trajectoire est tangente à Q. Cette condition porte sur Q. Une tension suffisamment forte peut aussi provoquer un choc sur la plaque supérieure P.</p>
+<p><strong>3.1.3.</strong> Pour sortir en O′(ℓ,0), il faut Aℓ = 2bu = v₀² sin(2θ). À 60 kV, A = 2 490 m·s⁻², donc sin(2θ) devrait valoir 2 490 × 0,20/81 ≈ 6,15. Comme un sinus est compris entre −1 et 1, aucun angle réel ne convient. La durée et la vitesse demandées pour cette sortie en O′ ne peuvent donc pas être calculées avec la tension imprimée.</p>
+<p><strong>3.2.</strong> Pour une tension compatible avec une sortie en O′, on aurait t<sub>s</sub> = ℓ/u et v′<sub>0y</sub> = −b + At<sub>s</sub> = b. Après la sortie, avec la même origine des temps, x = ut et y = b(t − t<sub>s</sub>) − g(t − t<sub>s</sub>)²/2. En posant Δx = x − ℓ, cela donne y = bΔx/u − g(Δx/u)²/2. Le point d’impact serait J(L,y(L)), avec v<sub>J</sub> = √[u² + (b − g(L − ℓ)/u)²]. Les valeurs numériques associées à la sortie en O′ exigent de corriger les données de la question 3.1.3.</p>
+</section>
+<section>
+<h2>4. Accéléromètre et condensateur</h2>
+<p><strong>4.1.</strong> a<sub>x</sub> = (U<sub>S</sub> − U₀)/k₀ = (2,02 − 1,50)/0,0306 ≈ 17,0 m·s⁻². Pour la moto, a<sub>moy</sub> = (100/3,6)/3 ≈ 9,26 m·s⁻². L’accélération instantanée mesurée du drone vaut environ 1,83 fois l’accélération moyenne calculée de la moto.</p>
+<p><strong>4.2.1–4.2.3.</strong> L’armature supérieure, reliée à R, accumule une charge positive. L’armature inférieure, reliée à la masse, accumule une charge négative. La loi des mailles donne E = Ri + u<sub>C</sub>, avec i = C du<sub>C</sub>/dt. L’équation est RC du<sub>C</sub>/dt + u<sub>C</sub> = E. Avec u<sub>C</sub>(0) = 0, sa solution est u<sub>C</sub> = E(1 − exp(−t/τ)), où τ = RC.</p>
+<p><strong>4.2.4.</strong> À t = τ, u<sub>C</sub> = E(1 − 1/e) ≈ 3,16 V. La courbe 1, plus rapide, correspond à R₂ = 250 kΩ et donne τ₂ ≈ 25 ms. La courbe 2 correspond à R₁ = 500 kΩ et donne τ₁ ≈ 50 ms. Les deux rapports τ/R donnent C ≈ 1,0 × 10⁻⁷ F.</p>
+<p><strong>4.2.5.1.</strong> Dans le modèle demandé avec la permittivité de l’air, C = ε<sub>air</sub>a²/d, d’où d ≈ 5,5 × 10⁻⁶ m. C’est l’écart équivalent dans l’air. Pour en déduire l’épaisseur réelle d’un film qui remplirait l’entrefer, il faudrait employer la permittivité du polyéthylène.</p>
+<p><strong>4.2.5.2–4.2.5.3.</strong> i₁(t) = (E/R₁) exp(−t/τ₁) = 10 exp(−t/τ₁) µA. Le courant de charge décroît de 10 µA vers zéro.</p>
+<div class="table"><table><caption>Intensité de charge pour R₁</caption>
+<tr><th scope="row">t/τ₁</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+<tr><th scope="row">i₁ (µA)</th><td>10,0</td><td>3,68</td><td>1,35</td><td>0,498</td><td>0,183</td><td>0,0674</td></tr>
+</table></div>
+<figure><canvas id="charge" width="640" height="285" role="img" aria-label="Courbe exponentielle décroissante de 10 microampères à environ 0,067 microampère en cinq constantes de temps."></canvas><figcaption>Intensité de charge. Pour le tracé sur papier, placer 0,5 τ₁ par centimètre horizontal et 1 µA par centimètre vertical.</figcaption></figure>
+</section>
+<section>
+<h2>5. Interférences de Young et effet photoélectrique</h2>
+<p><strong>5.1.1.</strong> Sur la figure 4, tracer les segments S₁M et S₂M vers un même point M de l’écran. On observe une alternance de franges brillantes et sombres due à la superposition de deux ondes cohérentes. Une frange est sombre pour δ = (k + ½)λ₂, donc x<sub>k</sub> = (k + ½)λ₂D/a. La distance entre deux minima adjacents est i₂ = λ₂D/a. Entre les centres de neuf franges consécutives de même nature, il y a huit interfranges. Avec L = 78,0 mm, i₂ = 9,75 mm et λ₂ = i₂a/D = 6,50 µm, soit 6 500 nm. Cette valeur est dans l’infrarouge, en contradiction avec les radiations visibles annoncées.</p>
+<p><strong>5.1.2.1–5.1.2.2.</strong> L’ordre 2 donne x₂ = 2λD/a. La distance mesurée donne |λ₂ − λ₁| = aL₁/(2D) = 170 nm. Avec l’ordre λ₂ &gt; λ₁ demandé par l’énoncé, Q = 170 nm, λ₁ = 6 330 nm et λ₃ = (13/12)λ₁ = 6 857,5 nm. Toutes ces valeurs sont hors du spectre visible de la figure 5. La distance seule fournit la valeur absolue de la différence.</p>
+<p><strong>5.1.2.3–5.1.2.4.</strong> Pour une extinction simultanée, on devrait avoir (2k₁ + 1)λ₁ = (2k₂ + 1)λ₂. Comme λ₂/λ₁ = 650/633 est irréductible et possède un numérateur pair, il ne peut être égal au rapport de deux entiers impairs. Avec les valeurs imprimées, il n’existe donc aucune distance L₂ de ce type, ni de couleur à indiquer à ce point.</p>
+<p><strong>5.2.</strong> Le seuil du sodium vaut λ<sub>seuil</sub> = hc/W₀ ≈ 517 nm. Toutes les longueurs d’onde calculées dépassent le seuil, donc aucun électron n’est éjecté et aucune vitesse maximale d’éjection ne s’applique à ces données. En général, pour λ ≤ λ<sub>seuil</sub>, v<sub>max</sub> = √[2(hc/λ − W₀)/m<sub>e</sub>], avec les énergies en joules. Les interférences sont expliquées par la superposition d’ondes, tandis que le seuil photoélectrique s’explique par l’échange d’énergie par photons d’énergie hc/λ.</p>
+</section>
+</article></main></body></html>
