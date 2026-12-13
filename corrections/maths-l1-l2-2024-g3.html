@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="code-epreuve" content="2026GL22NA0128"><title>Mathématiques · L’1 et L2 · 2024 · remplacement 1er groupe — Corrigé non officiel</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:#172744;--mut:#475a76;--primary:#174d90;--page:#f3f6fb;--card:#fff;--line:#cdd9ec;--notice:#fff4d8}
+:root[data-theme="dark"]{--ink:#e8efff;--mut:#bdcbe3;--primary:#a6ccff;--page:#10192a;--card:#17243b;--line:#344968;--notice:#33291d}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.62 "Spectral",system-ui,sans-serif}main,header>div{max-width:800px;margin:auto;padding:1rem}header{position:sticky;top:0;z-index:20;background:rgba(220,235,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}:root[data-theme="dark"] header::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}h1{font-size:clamp(1.45rem,5vw,2.25rem);line-height:1.2;margin:.35rem 0}.kicker{color:var(--mut);font-weight:650;margin:0}a{color:var(--primary)}.navigation{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:.55rem 0 0}.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover{filter:brightness(1.08)}.avis{background:var(--notice);padding:.75rem 1rem;border-radius:.5rem}.solution{padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:.7rem;margin:1rem 0}h2{font-size:1.2rem;margin:0 0 .55rem;color:var(--primary)}h3{font-size:1.03rem;margin:.9rem 0 .2rem}ol,ul{padding-left:1.55rem}li+li{margin-top:.45rem}p{margin:.55rem 0}.table{overflow-x:auto}table{border-collapse:collapse;text-align:left;width:100%;font-variant-numeric:tabular-nums}th,td{padding:.45rem;border-bottom:1px solid var(--line)}th{color:var(--mut)}figure{margin:1rem 0 0}img{display:block;width:100%;max-width:660px;border-radius:.45rem}figcaption{color:var(--mut);font-size:.9rem;margin-top:.35rem}/*senegal*/
+
+:root[data-theme="dark"] 
+/*home-pill*/
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill:hover{background:#1b3a6b}
+.home-pill.search-pill{background:#00853f}
+.home-pill.search-pill:hover{background:#006b33}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}
+</style></head>
+<body><header><div><p class="kicker">Baccalauréat du Sénégal · L’1, L2 et LA · 2024 · remplacement 1er groupe</p><h1>Mathématiques — Corrigé</h1><nav class="navigation" aria-label="Navigation"><a class="back" href="../l1/maths/">← Retour aux annales L’1</a><a class="back" href="../l2/maths/">← Annales L2</a><a href="../maths/l1/2024_g3_sujet.pdf">Consulter le sujet original</a></nav></div></header>
+<main><p class="avis"><strong>NON OFFICIEL</strong> · Proposition rédigée par une IA, non relue par un enseignant. Calculs vérifiés par ordinateur. Code de l’épreuve : 2024GL22RA0128.</p>
+<section class="solution"><h2>Exercice 1 (4 points) — QCM</h2>
+<p><strong>1. Réponse b.</strong> (f∘g)(x) = f(√(x−2)) = (2(x−2) − 1)/((x−2) + 2) = <strong>(2x − 5)/x</strong>, définie pour x ≥ 2.</p>
+<p><strong>2. Réponse c.</strong> (x+1)/x &gt; 0 ⟺ x &lt; −1 ou x &gt; 0, donc D_f = ]−∞ ; −1[ ∪ ]0 ; +∞[ (la réponse a est fausse). En −∞, (x+1)/x → 1 et ln((x+1)/x) → 0, donc f(x) − x → 0 : la droite y = x est asymptote en −∞.</p>
+<p><strong>3. Réponse c.</strong> Moyenne de X = 16/4 = 4 (et non 3) ; moyenne de Y = 12/4 = 3 (et non 4).
+cov(X, Y) = (1/4)(2×3 + 3×3 + 5×1 + 6×5) − 4×3 = 50/4 − 12 = <strong>1/2</strong>.</p>
+<p><strong>4. Réponse a.</strong> Somme des termes d'une suite géométrique de raison 3 et de premier terme 1 : S_n = (3^(n+1) − 1)/(3 − 1) = <strong>(3^(n+1) − 1)/2</strong>.</p>
+<h2>Exercice 2 (6 points)</h2>
+<p><strong>1.</strong> −1 est racine évidente : (−1)³ − 4(−1)² + (−1) + 6 = −1 − 4 − 1 + 6 = 0.
+Factorisation : x³ − 4x² + x + 6 = (x + 1)(x² − 5x + 6) = (x + 1)(x − 2)(x − 3).
+Solutions : <strong>S = {−1 ; 2 ; 3}</strong>.</p>
+<p><strong>2.a</strong> On pose X = eˣ &gt; 0 : X³ − 4X² + X + 6 = 0, donc X ∈ {−1 ; 2 ; 3}. La valeur −1 est rejetée (eˣ &gt; 0).
+Solutions : <strong>x = ln 2 ou x = ln 3</strong>.</p>
+<p><strong>2.b</strong> ln x + ln(x² − 4x + 3) = ln(2x − 6).
+Conditions d'existence : x &gt; 0, x² − 4x + 3 &gt; 0 (soit x &lt; 1 ou x &gt; 3) et 2x − 6 &gt; 0 (soit x &gt; 3). L'ensemble de validité est donc <strong>x &gt; 3</strong>.
+L'équation donne x(x² − 4x + 3) = 2x − 6, soit x³ − 4x² + x + 6 = 0, dont les racines sont −1, 2 et 3. Aucune n'est strictement supérieure à 3.
+<strong>L'équation n'a pas de solution : S = ∅.</strong></p>
+<p><strong>3.a</strong> En ajoutant les deux premières équations : 3x = 6, donc x = 2.
+La deuxième donne z = y + 2 ; la troisième : −2 + 3y + 2(y + 2) = 7, soit 5y = 5 et y = 1, puis z = 3.
+<strong>Solution : (x ; y ; z) = (2 ; 1 ; 3).</strong></p>
+<p><strong>3.b</strong> En posant X = eˣ, Y = e^y, Z = e^z, on retrouve le système précédent : X = 2, Y = 1, Z = 3.
+Donc <strong>x = ln 2, y = 0, z = ln 3</strong>.</p>
+<h2>Problème (10 points) — f(x) = (−x² + 2x − 5)/(2(x − 1))</h2>
+<p><strong>1.</strong> Le dénominateur 2(x − 1) s'annule pour x = 1 seulement, donc <strong>D_f = ]−∞ ; 1[ ∪ ]1 ; +∞[</strong>.</p>
+<p><strong>2.</strong> En −∞ : f(x) ~ −x²/(2x) = −x/2 → <strong>+∞</strong>. En +∞ : → <strong>−∞</strong>.
+En x = 1, le numérateur vaut −1 + 2 − 5 = −4 ≠ 0 :
+- x → 1⁻ : 2(x − 1) → 0⁻, donc f(x) → <strong>+∞</strong> ;
+- x → 1⁺ : 2(x − 1) → 0⁺, donc f(x) → <strong>−∞</strong>.</p>
+<p>La droite <strong>x = 1 est asymptote verticale</strong> à (C_f).</p>
+<p><strong>3.a</strong> On écrit f(x) = ax + b + c/(2(x − 1)). En multipliant par 2(x − 1) :
+−x² + 2x − 5 = 2a x² + (2b − 2a)x + (c − 2b).
+Par identification : 2a = −1 donc <strong>a = −1/2</strong> ; 2b − 2a = 2 donc <strong>b = 1/2</strong> ; c − 2b = −5 donc <strong>c = −4</strong>.
+Ainsi f(x) = (1/2)(−x + 1) − 2/(x − 1).</p>
+<p><strong>3.b</strong> f(x) − (1/2)(−x + 1) = −2/(x − 1) → 0 quand x → ±∞. Donc <strong>(D) : y = (1/2)(−x + 1) est asymptote oblique</strong> à (C_f) en −∞ et en +∞.</p>
+<p><strong>4.a</strong> Avec u(x) = −x² + 2x − 5 et v(x) = 2(x − 1) :
+f′ = (u′v − uv′)/v² = [(−2x + 2)·2(x − 1) − (−x² + 2x − 5)·2]/(4(x − 1)²).
+Le numérateur vaut 2[(−2x² + 4x − 2) + (x² − 2x + 5)] = 2(−x² + 2x + 3).
+Donc <strong>f′(x) = (−x² + 2x + 3)/(2(x − 1)²)</strong>.</p>
+<p><strong>4.b</strong> −x² + 2x + 3 = −(x − 3)(x + 1). Le dénominateur est toujours positif, donc :
+- f′(x) &lt; 0 sur ]−∞ ; −1[ et sur ]3 ; +∞[ ;
+- f′(x) &gt; 0 sur ]−1 ; 1[ et sur ]1 ; 3[ ;
+- f′(x) = 0 pour x = −1 et x = 3.</p>
+<p><strong>4.c</strong> f décroît sur ]−∞ ; −1], croît sur [−1 ; 1[, croît sur ]1 ; 3], décroît sur [3 ; +∞[.
+f(−1) = (−1 − 2 − 5)/(−4) = <strong>2</strong> (minimum local) ; f(3) = (−9 + 6 − 5)/4 = <strong>−2</strong> (maximum local).</p>
+<p><strong>5.</strong> Pour tout h ≠ 0 tel que 1 ± h ∈ D_f :
+f(1 + h) = (−h² − 4)/(2h) et f(1 − h) = (−h² − 4)/(−2h) = (h² + 4)/(2h).
+Donc f(1 + h) + f(1 − h) = 0 = 2 × 0 : le point <strong>I(1 ; 0) est centre de symétrie</strong> de (C_f).</p>
+<p><strong>6.</strong> Tracé (1 cm par unité) : asymptotes x = 1 et y = (1/2)(−x + 1), branche gauche passant par le minimum local (−1 ; 2), branche droite par le maximum local (3 ; −2).</p></section>
+</main><span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span><style>:root[data-theme="dark"]{color-scheme:dark}.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#dbe1ee);background:var(--card,#fff);color:inherit;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}.th-toggle:hover{filter:brightness(1.07)}</style><button class="th-toggle" type="button" aria-label="Basculer le theme clair / sombre" title="Basculer clair / sombre">◐</button>
+</body></html>
