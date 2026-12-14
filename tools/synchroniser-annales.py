@@ -93,6 +93,14 @@ SERIES_RECTIFIEES = {
     'philosophie/l1/2024_rempl_sujet.pdf': ('84fb154ddda4170691ae99da9ed2c0fa312795dfc236a9b803f8d78603ee245c', 's2', '2024GS03RA0108'),
     'philosophie/l2/2024_rempl_sujet.pdf': ('8b56156adca6df80d2cdef3b05a8a11818043628ad1b5256f238cbed84dba59c', 'lar', '2024GL43RB0149'),
     'philosophie/la/2024_g3b_sujet.pdf': ('8b56156adca6df80d2cdef3b05a8a11818043628ad1b5256f238cbed84dba59c', 'lar', '2024GL43RB0149'),
+    'francais/s2/2023_g1b_sujet.pdf': ('e667e277134ca9151e3b9a7ce43dfe06ab65f54842d1d2c02af6d8cb3520768a', 's1a-s2a', '2023GS37NA0145'),
+    'francais/s2/2024_g2b_corrige.pdf': ('d1aa94ec8ffcec824fac23e1bad3de3053c9515696dc5d3b51aa62915e41bcf0', 's1a-s2a', '2024GS37NB0145'),
+    'francais/s2/2024_g2b_sujet.pdf': ('6a254f9f047c48662edeef876656bbb90ab1cc54dc4f03781fa230860c00a2ca', 's1a-s2a', '2024GS37NB0145'),
+    'francais/s2/2024_g3b_sujet.pdf': ('82315699d15cf67148f7aa4893bc5d7f79f095fd942c23570b22eb2c222be56a', 's1a-s2a', '2024GS37RA0145'),
+    'francais/s2/2025_g1b_sujet.pdf': ('fa2e9c9595f26f5a3b9c1b1d90d764e56a93cd027cbc7f70cce4cfe85f51f7fd', 's1a-s2a', '2025GS37NA0145'),
+    'francais/s2/2026_g1b_sujet.pdf': ('bec688ba7782a6b610fa8daa82fd02c4ec8dc296a33886cce92ea2c03ccb6834', 's1a-s2a', '2026GS37NA0145'),
+    'francais/s2/2026_g2b_corrige.pdf': ('abb811f090ff9f4073cfd6e1443ac7a22af808c5538c872514cbf29e9e8875d9', 's1a-s2a', '2026GS37NB0145'),
+    'francais/s2/2026_g2b_sujet.pdf': ('3175d91a21a995976a5b75a3c945e62c3c299f719e32c54469eb272d5eb3a24b', 's1a-s2a', '2026GS37NB0145'),
 }
 
 def read(p): return Path(p).read_text(encoding='utf-8')
@@ -428,7 +436,15 @@ def main():
                 return (e2.get('c') and bare(g.get('c'))==bare(e2['c'])) or (e2.get('cl') and bare(g.get('cl'))==bare(e2['cl'])) or not (g.get('c') or g.get('cl'))
             hit=next((g for g in pool+extra if same(g)),None)
             if hit is None:
-                pool.append(e2); appended+=1; continue
+                sp0=bare(e2.get('s') or '')
+                if sp0 in meta and dims[sp0][3] in ('s','c') and dims[sp0][0]!=ser0:
+                    # Entree heritee visant un PDF reclasse dans une autre serie :
+                    # rattacher ses documents a l'enregistrement de la bonne serie.
+                    other=records[(dims[sp0][0],dims[sp0][1])]
+                    hit=(next((g2 for g2 in other if not g2.get('scan') and bare(g2.get('s'))==sp0 and (g2['y'],g2['g'])==(e2['y'],e2['g'])),None)
+                         or next((g2 for g2 in other if not g2.get('scan') and g2.get('s') and (g2['y'],g2['g'])==(e2['y'],e2['g'])),None))
+                if hit is None:
+                    pool.append(e2); appended+=1; continue
             for k in ('c','cl'):
                 if e2.get(k):
                     if not hit.get(k): hit[k]=e2[k]; reattached+=1
@@ -438,6 +454,24 @@ def main():
             if e2.get('c') and bare(hit.get('c'))==bare(e2['c']) and e2.get('cn'): hit['cn']=True
     print(f'fusion : {reattached} liens rattachés, {appended} entrées reprises, {len(conflicts)} conflits')
     for c in conflicts[:60]: print('  conflit',c)
+    # Dedup par code d'epreuve : deux PDF du meme code dans la meme serie/matiere
+    # sont la meme epreuve (scan double, ou corrige seul a fusionner au sujet) ;
+    # garder l'enregistrement le plus complet, fusionner les documents.
+    dedup = 0
+    for (s, m), entries in records.items():
+        byc = defaultdict(list)
+        for e in entries:
+            if e.get('code'): byc[e['code']].append(e)
+        for code, grp in byc.items():
+            if len(grp) < 2: continue
+            grp.sort(key=lambda e: not bare(e.get('s') or '').startswith(f'{m}/{s}/'))
+            keep = grp[0]
+            for e in grp[1:]:
+                for k in ('s','c','cl','aide'):
+                    if e.get(k) and not keep.get(k): keep[k] = e[k]
+                keep['cn'] = keep.get('cn') or e.get('cn')
+                entries.remove(e); dedup += 1
+    print(f'doublons par code retires : {dedup}')
     # Harmonisation : un corrige redige « seul » (sans sujet) ne cree pas de
     # carte supplementaire quand la meme session (annee, groupe) a deja une
     # entree avec sujet ; son lien est repris si l'entree reelle manque encore
