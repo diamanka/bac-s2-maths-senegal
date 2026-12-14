@@ -151,6 +151,7 @@ def inspect(p):
         codes = [CODES_SCANS[sha]]
     return p, sha, codes
 
+def glob_corriges(): return [str(q) for q in Path('corrections').glob('*.html')]
 def label(s): return SER.get(s, s.upper())
 def matlabel(m): return MAT.get(m, m.replace('-', ' ').capitalize())
 
@@ -418,7 +419,7 @@ def main():
         return p+('?' + u.query if u.query else '')+('#'+u.fragment if u.fragment else '')
 
     def assets(page):
-        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=313")}"><script defer src="{url(page,"annales-ui.js?v=313")}"></script>'
+        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=314")}"><script defer src="{url(page,"annales-ui.js?v=314")}"></script>'
 
     def with_assets(page,h):
         h=re.sub(r'<link rel="stylesheet" href="[^"]*annales-ui\.css(?:\?[^\"]*)?"><script defer src="[^"]*annales-ui\.js(?:\?[^\"]*)?"></script>',lambda _:assets(page),h,count=1)
@@ -427,6 +428,23 @@ def main():
             else: h=h.replace('<body>',assets(page)+'<body>',1)
         return h
 
+    # Format « document » : tous les corrigés rédigés (pages HTML) reçoivent la même feuille de style
+    # et le même script (lisible sur téléphone, encadré non officiel après le contenu, PDF/impression).
+    doc_pages={Path(q) for q in glob_corriges()}
+    for entries in records.values():
+        for e in entries:
+            if e.get('cl'):
+                q=e['cl'].split('#')[0]
+                if q.endswith('.html') and not urlsplit(q).scheme: doc_pages.add(Path(q))
+    for q in sorted(doc_pages):
+        if not q.is_file() or q.name.startswith('Index-'): continue
+        h=read(q)
+        if 'document.css' in h: continue
+        css=url(q,'corrections/document.css'); js=url(q,'corrections/document.js')
+        tags=f'<link rel="stylesheet" href="{css}"><script defer src="{js}"></script>'
+        if '</head>' in h: h=h.replace('</head>',tags+'</head>',1)
+        else: h=re.sub(r'(<meta\s+name="viewport"[^>]*>)',lambda m:m[1]+tags,h,count=1) if re.search(r'<meta\s+name="viewport"',h) else h.replace('<title>',tags+'<title>',1)
+        write(q,h)
     for p,(h,a,b,s,m) in config.items():
         entries=records.get((s,m),[])
         if m=='histoire-geographie': entries=sorted(entries+records.get((s,'histoire'),[]),key=lambda e:(-e['y'],e['g']))

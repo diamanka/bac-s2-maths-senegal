@@ -60,6 +60,15 @@
       const frame = document.createElement('iframe');
       frame.title = title;
       frame.src = link.href;
+      frame.addEventListener('load', () => {
+        try {
+          const doc = frame.contentDocument; if (!doc) return;
+          const fit = () => { frame.style.height = Math.max(doc.documentElement.scrollHeight, doc.body.scrollHeight) + 'px'; };
+          fit();
+          if (window.ResizeObserver) new ResizeObserver(fit).observe(doc.body);
+          doc.fonts?.ready.then(fit);
+        } catch {}
+      });
       view.append(frame);
       return;
     }
