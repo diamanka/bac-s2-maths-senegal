@@ -483,9 +483,21 @@ def main():
         for grp in byyg.values():
             reals = [e for e in grp if e.get('s') or e.get('scan')]
             if not reals: continue
-            for e in [x for x in grp if not (x.get('s') or x.get('scan')) and not x.get('c') and x.get('cl')]:
-                real = next((r for r in reals if not (r.get('c') or r.get('cl'))), None)
-                if real: real['cl'] = e['cl']
+            for e in [x for x in grp if not (x.get('s') or x.get('scan'))]:
+                # tout corrige seul (page HTML ou PDF) d'une session deja couverte
+                # par un sujet : liens repris si l'entree reelle manque de corrige,
+                # sinon l'orphelin est simplement retire.
+                if e.get('cl'):
+                    real = next((r for r in reals if not r.get('cl')), None)
+                    if real:
+                        real['cl'] = e['cl']
+                        real['aide'] = real.get('aide') or e.get('aide')
+                if e.get('c'):
+                    real = next((r for r in reals if not r.get('c')), None)
+                    if real:
+                        real['c'] = e['c']
+                        real['cn'] = real.get('cn') or e.get('cn')
+                        real['aide'] = real.get('aide') or e.get('aide')
                 entries.remove(e); removed_orph += 1
     print(f'corrige-seul orphelins retires (session deja couverte par un sujet) : {removed_orph}')
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
