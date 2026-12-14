@@ -419,7 +419,7 @@ def main():
         return p+('?' + u.query if u.query else '')+('#'+u.fragment if u.fragment else '')
 
     def assets(page):
-        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=314")}"><script defer src="{url(page,"annales-ui.js?v=314")}"></script>'
+        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=315")}"><script defer src="{url(page,"annales-ui.js?v=315")}"></script>'
 
     def with_assets(page,h):
         h=re.sub(r'<link rel="stylesheet" href="[^"]*annales-ui\.css(?:\?[^\"]*)?"><script defer src="[^"]*annales-ui\.js(?:\?[^\"]*)?"></script>',lambda _:assets(page),h,count=1)

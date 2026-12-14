@@ -57,6 +57,20 @@
       return;
     }
     if (reader.dataset.kind === 'html') {
+      let ext = false;
+      try { ext = new URL(link.href, location.href).origin !== location.origin; } catch {}
+      if (ext) {
+        const box = document.createElement('div');
+        box.style.cssText = 'padding:1.5rem 1rem;text-align:center;line-height:1.6';
+        const p = document.createElement('p');
+        p.textContent = 'Ce corrigé est hébergé sur un autre site, qui n’autorise pas son affichage ici.';
+        const a = document.createElement('a');
+        a.href = link.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        a.textContent = 'Ouvrir le corrigé sur le site d’origine';
+        a.style.cssText = 'display:inline-block;padding:.7rem 1.2rem;background:#00853f;color:#fff;border-radius:8px;text-decoration:none;font-weight:600';
+        box.append(p, a); view.append(box);
+        return;
+      }
       const frame = document.createElement('iframe');
       frame.title = title;
       frame.src = link.href;
