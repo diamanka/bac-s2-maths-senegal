@@ -25,3 +25,30 @@
     o.appendChild(p);main.appendChild(o);
   }
 })();
+// 3. page regroupant plusieurs années : n'afficher que la section demandée par l'ancre (#2026-g1)
+(function(){
+  var main=document.querySelector('main'); if(!main)return;
+  function isStart(n){return n.nodeType===1&&n.id&&/^\d{4}(-|$)/.test(n.id)}
+  function apply(){
+    var id=decodeURIComponent((location.hash||'').slice(1));
+    var all=[].slice.call(main.querySelectorAll('[id]')).filter(isStart);
+    if(!id||all.length<2)return;
+    var t=document.getElementById(id); if(!t||!isStart(t))return;
+    var parent=t.parentNode, kids=[].slice.call(parent.childNodes), keep=false, mine=false;
+    kids.forEach(function(n){
+      if(n.nodeType===1&&(n.classList.contains('doc-notice')||n.classList.contains('doc-outils'))){n.style.display='';return}
+      if(isStart(n)||(n.nodeType===1&&n.tagName===t.tagName&&n.id&&/^\d{4}/.test(n.id)))mine=(n===t);
+      else if(n.nodeType===1&&n.tagName===t.tagName&&t.tagName.charAt(0)==='H'&&n.tagName===t.tagName)mine=false;
+      if(n.nodeType===1){
+        if(n===t){mine=true}
+        // un titre de même niveau sans identifiant d'année termine la section
+        if(mine===false&&!isStart(n)&&/^H[1-3]$/.test(n.tagName)&&n.tagName>t.tagName)mine=false;
+        n.style.display=mine?'':'none';
+      }
+    });
+    // un titre de niveau supérieur ou égal sans ancre (ex. h1 d'intro) reste masqué s'il suit la section : acceptable
+    var h1=main.querySelector('h1'); if(h1)h1.style.display='';
+    window.scrollTo(0,0);
+  }
+  apply(); window.addEventListener('hashchange',apply);
+})();
