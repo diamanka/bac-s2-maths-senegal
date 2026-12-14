@@ -160,6 +160,7 @@ def main():
     args = ap.parse_args()
     # Les anciennes données ne servent que d’indices (vignettes, notes, corrigés rédigés).
     config = {}
+    prev = {}
     hints = defaultdict(dict)
     weak = {}
     non_official = set()
@@ -181,6 +182,7 @@ def main():
         series, mat = ('lar',page.parts[-2]) if page.parts[:2] == ('la','l-ar') else page.parts[:2]
         key = series if series in d else next(iter(d))
         config[page] = (h,a,b,series,mat)
+        prev[page] = d[key]
         groups_to_restore=[(series,e) for e in d[key]]
         if series in ('s1','s2') and all(k in d for k in ('s1','s2')):
             other='s1' if series=='s2' else 's2'
@@ -371,9 +373,48 @@ def main():
                     scans[series,'maths'].append({'y':y,'g':g,'scan':f'sujets.html?ser={series}&g={g}&y={y}','scan_c':bool(n['c']),
                         'imgs':[[str(folder/f'{k}{i}.jpg') for i in range(1,n[k]+1)] for k in ('s','c')],
                         'scan_note':e.get('n','') if re.search(r'non officiel|esquisse',e.get('n',''),re.I) else ''})
+    # Fusion : l'état déjà publié dans les pages matière (corrigés PDF groupés, liens externes,
+    # notes) ne doit jamais disparaître quand l'inventaire est reconstruit.
+    def rootrel(page,target):
+        u=urlsplit(target)
+        if u.scheme or u.netloc: return target
+        q=Path(os.path.normpath(Path(page).parent/unquote(u.path))).as_posix()
+        return q+('#'+u.fragment if u.fragment else '')
+    def bare(x): return x.split('#')[0] if x else x
+    conflicts=[]; reattached=0; appended=0
+    for page,(h0,a0,b0,ser0,mat0) in config.items():
+        pool=records[(ser0,mat0)]
+        extra=records.get((ser0,'histoire'),[]) if mat0=='histoire-geographie' else []
+        for ce in prev[page]:
+            e2=dict(ce)
+            for k in ('s','c','cl'):
+                if e2.get(k):
+                    r=rootrel(page,e2[k]); path=bare(r)
+                    if path in meta and dims[path][3] in ('s','c'): r=canon(path)+(r[len(path):])
+                    e2[k]=r
+            def same(g):
+                if g.get('scan'): return False
+                if (g['y'],g['g'])!=(e2['y'],e2['g']): return False
+                if e2.get('s'): return g.get('s')==e2['s']
+                if g.get('s'): return False
+                return (e2.get('c') and bare(g.get('c'))==bare(e2['c'])) or (e2.get('cl') and bare(g.get('cl'))==bare(e2['cl'])) or not (g.get('c') or g.get('cl'))
+            hit=next((g for g in pool+extra if same(g)),None)
+            if hit is None:
+                pool.append(e2); appended+=1; continue
+            for k in ('c','cl'):
+                if e2.get(k):
+                    if not hit.get(k): hit[k]=e2[k]; reattached+=1
+                    elif bare(hit[k])!=bare(e2[k]): conflicts.append((page.as_posix(),e2['y'],e2['g'],k,hit[k],e2[k]))
+            for k in ('cn','n','aide','code'):
+                if k in e2 and k not in hit: hit[k]=e2[k]
+            if e2.get('c') and bare(hit.get('c'))==bare(e2['c']) and e2.get('cn'): hit['cn']=True
+    print(f'fusion : {reattached} liens rattachés, {appended} entrées reprises, {len(conflicts)} conflits')
+    for c in conflicts[:60]: print('  conflit',c)
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
     def url(page,target):
-        u=urlsplit(target); p=quote(os.path.relpath(u.path,Path(page).parent),safe='/')
+        u=urlsplit(target)
+        if u.scheme or u.netloc: return target
+        p=quote(os.path.relpath(u.path,Path(page).parent),safe='/')
         return p+('?' + u.query if u.query else '')+('#'+u.fragment if u.fragment else '')
 
     def assets(page):
