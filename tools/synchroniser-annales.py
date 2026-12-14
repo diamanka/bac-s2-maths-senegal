@@ -170,6 +170,25 @@ def main():
     # à un intitulé de matière ou à une combinaison année/groupe seule.
     registry = json.loads(read('corrections/index-rediges.json'))
     registered_pages = {item['corrige'] for item in registry}
+    # Tout corrige redige portant un code d"epreuve imprime est rattache au sujet
+    # du meme code, dans la vue par serie ET dans la vue par annee, pour toutes
+    # les series ou le sujet figure (duplications de sujets communs comprises).
+    registered_pages |= {f'corrections/{q.name}' for q in Path('corrections').glob('*.html')
+                         if re.search(r'<meta name="code-epreuve" content="[A-Z0-9]+">', read(q))}
+    authored_by_code = {}
+    authored_ids = {}
+    for q in sorted(Path('corrections').glob('*.html')):
+        if q.name == 'index.html' or '--' in q.name: continue
+        hred = read(q)
+        codes_red = re.findall(r'<meta name="code-epreuve" content="([A-Z0-9]+)">', hred)
+        if not codes_red: continue
+        link_red = f'corrections/{q.name}'
+        authored_ids[link_red] = re.findall(r'id="([a-z0-9-]*\d{4}-g\d[a-z]?)"', hred)
+        for code_red in codes_red:
+            if code_red in authored_by_code and authored_by_code[code_red] != link_red:
+                print('AVERTISSEMENT code partage:', code_red, authored_by_code[code_red], link_red)
+                continue
+            authored_by_code[code_red] = link_red
     for page in sorted(Path('.').glob('**/index.html')):
         h = read(page)
         if args.restaurer_depuis:
@@ -325,6 +344,14 @@ def main():
             if h.get('cn') and not candidates: e['cn']=True
             if e['c'] in non_official: e['cn']=True
         if h.get('cl'): e['cl']=h['cl']
+        if len(cs)==1 and authored_by_code.get(cs[0]):
+            # Un redige au meme code imprime s'affiche partout ou le sujet figure
+            # (vue par serie ET par annee) ; il remplace la variante PDF du meme redige.
+            lred = authored_by_code[cs[0]]
+            cids = [i for i in authored_ids.get(lred,[]) if re.fullmatch(rf'[a-z0-9-]*{y}-g{g}', i)]
+            fred = '#'+cids[0] if len(cids)==1 else ''
+            if not e.get('cl') or e['cl'].split('#')[0].startswith('corrections/pdf/'):
+                e['cl'] = lred+fred
         if not (e.get('c') or e.get('cl')) and len(cs)==1:
             link=authored.get((meta[p][0],cs[0]))
             if link: e['cl']=link
