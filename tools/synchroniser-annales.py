@@ -438,6 +438,22 @@ def main():
             if e2.get('c') and bare(hit.get('c'))==bare(e2['c']) and e2.get('cn'): hit['cn']=True
     print(f'fusion : {reattached} liens rattachés, {appended} entrées reprises, {len(conflicts)} conflits')
     for c in conflicts[:60]: print('  conflit',c)
+    # Harmonisation : un corrige redige « seul » (sans sujet) ne cree pas de
+    # carte supplementaire quand la meme session (annee, groupe) a deja une
+    # entree avec sujet ; son lien est repris si l'entree reelle manque encore
+    # de corrige, sinon l'entree orpheline est retirée.
+    removed_orph = 0
+    for entries in records.values():
+        byyg = defaultdict(list)
+        for e in entries: byyg[(e['y'], e['g'])].append(e)
+        for grp in byyg.values():
+            reals = [e for e in grp if e.get('s') or e.get('scan')]
+            if not reals: continue
+            for e in [x for x in grp if not (x.get('s') or x.get('scan')) and not x.get('c') and x.get('cl')]:
+                real = next((r for r in reals if not (r.get('c') or r.get('cl'))), None)
+                if real: real['cl'] = e['cl']
+                entries.remove(e); removed_orph += 1
+    print(f'corrige-seul orphelins retires (session deja couverte par un sujet) : {removed_orph}')
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
     def url(page,target):
         u=urlsplit(target)
