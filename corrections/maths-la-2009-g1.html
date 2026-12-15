@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="code-epreuve" content="09 G 26 A 01 (1er groupe)"><title>Mathématiques S2 — 1er groupe 2009 — corrigé rédigé</title><link rel="stylesheet" href="document.css"><script defer src="document.js"></script></head>
+<body><main>
+<div class="doc-bandeau"><b>Mathématiques — corrigé rédigé (non officiel)</b><span>Séries : S2-S2A-S4-S5 · coef. 5</span><span>Session 2009 — 1er groupe</span><span>Code 09 G 26 A 01</span></div>
+<p>Corrigé rédigé établi par nos soins à partir du sujet officiel. Il n’est pas le corrigé de l’Office du Baccalauréat. Les calculs ont été refaits à partir de l’énoncé ; les valeurs numériques sont arrondies.</p>
+
+<section class="ex" id="ex1"><h2>Exercice I (3 points)</h2>
+<div class="rep">
+<ol>
+<li><b>Établir que r² = aa′.</b> La droite (D₁) a pour coefficient a = Cov(X,Y)/V(X). La droite (D₂) s’écrit x = a′y + b′ avec a′ = Cov(X,Y)/V(Y). Donc aa′ = Cov(X,Y)²/(V(X)·V(Y)) = r².</li>
+<li><b>a) Coefficient de corrélation.</b> De y = 2,4x on tire a = 2,4. De 3,5y − 9x + 24 = 0 on tire x = (3,5/9)y + 24/9, donc a′ = 3,5/9 = 7/18. Alors r² = 2,4 × 7/18 = 14/15. Comme la covariance est positive, r est positif : <b>r = √(14/15) ≈ 0,966</b>.</li>
+<li><b>b) Moyennes.</b> Le point moyen (x̄ ; ȳ) appartient aux deux droites. On résout y = 2,4x et 9x − 3,5y − 24 = 0 : 9x − 8,4x − 24 = 0, soit 0,6x = 24. D’où <b>x̄ = 40 et ȳ = 96</b>. Vérification : 3,5 × 96 − 9 × 40 + 24 = 336 − 360 + 24 = 0.</li>
+</ol>
+</div>
+</section>
+
+<section class="ex" id="ex2"><h2>Exercice II (5 points)</h2>
+<div class="rep">
+<p>L’urne contient 12 jetons : P(x = 1) = 4/12 = 1/3, P(x = e) = 2/12 = 1/6, P(x = 1/e) = 6/12 = 1/2. Le même tableau vaut pour y, et les deux tirages sont indépendants. Comme ln 1 = 0, ln e = 1 et ln(1/e) = −1, on a z = a + ib avec a = ln x et b = ln y, et :</p>
+<table>
+<tr><th>valeur de ln</th><th>0 (jeton 1)</th><th>1 (jeton e)</th><th>−1 (jeton 1/e)</th></tr>
+<tr><td>probabilité</td><td>1/3</td><td>1/6</td><td>1/2</td></tr>
+</table>
+<ol>
+<li>
+<ul>
+<li><b>A : « M ∈ axe des abscisses »</b> ⇔ b = 0 ⇔ y = 1 : P(A) = <b>1/3</b>.</li>
+<li><b>B : « M ∈ axe des ordonnées »</b> ⇔ a = 0 ⇔ x = 1 : P(B) = <b>1/3</b>.</li>
+<li><b>C : « M appartient aux deux axes »</b> ⇔ M = O ⇔ x = y = 1 : P(C) = (1/3)² = <b>1/9</b>.</li>
+<li><b>D : « M n’appartient à aucun axe »</b> ⇔ x ≠ 1 et y ≠ 1 : P(D) = (2/3)² = <b>4/9</b>.</li>
+<li><b>E : « (OM, i) = −π/4 »</b> ⇔ a = −b > 0 ⇔ (a ; b) = (1 ; −1), soit x = e et y = 1/e : P(E) = (1/6)(1/2) = <b>1/12</b>.</li>
+<li><b>F : « M appartient au cercle trigonométrique »</b> ⇔ a² + b² = 1 ⇔ (a ; b) ∈ {(0 ; ±1), (±1 ; 0)}. Donc P(F) = (1/3)(2/3) + (1/3)(2/3) = <b>4/9</b>.</li>
+</ul>
+</li>
+<li>
+<ul>
+<li><b>a) Loi de X.</b> X = OM = √(a² + b²). Posons u = a² et v = b² : u vaut 0 avec la probabilité 1/3 et 1 avec la probabilité 2/3 ; même loi pour v ; u et v sont indépendants. Alors X² = u + v ∈ {0, 1, 2} et :
+<ul>
+<li>X = 0 : u = v = 0, probabilité 1/9 ;</li>
+<li>X = 1 : (u, v) = (1, 0) ou (0, 1), probabilité 2 × (2/3)(1/3) = 4/9 ;</li>
+<li>X = √2 : u = v = 1, probabilité 4/9.</li>
+</ul>
+Loi : x₁ = 0 (p = 1/9), x₂ = 1 (p = 4/9), x₃ = √2 (p = 4/9). Total = 1.</li>
+<li><b>b) Fonction de répartition.</b> F(t) = P(X ≤ t) vaut 0 si t < 0 ; 1/9 si 0 ≤ t < 1 ; 5/9 si 1 ≤ t < √2 ; 1 si t ≥ √2.</li>
+</ul>
+</li>
+</ol>
+</div>
+</section>
+
+<section class="ex" id="ex3"><h2>Exercice III (5 points)</h2>
+<div class="rep">
+<ol>
+<li><b>Équation (E) : y″ + 2y′ + y = 0.</b> Son équation caractéristique r² + 2r + 1 = (r + 1)² = 0 a une racine double −1. Les solutions sont <b>y = (Ax + B)e^(−x)</b>, A et B réels.</li>
+<li><b>Réels a et b.</b> Pour h(x) = ax + b : h′ = a et h″ = 0. L’équation (E′) donne 2a + ax + b = x + 3 pour tout x, donc a = 1 et 2a + b = 3, soit b = 1. Ainsi <b>h(x) = x + 1</b>.</li>
+<li>
+<ul>
+<li><b>a)</b> Notons L(y) = y″ + 2y′ + y, application linéaire. L(h) = x + 3. Pour toute fonction g : L(g) = x + 3 ⇔ L(g) − L(h) = 0 ⇔ L(g − h) = 0. Donc g est solution de (E′) si et seulement si g − h est solution de (E).</li>
+<li><b>b)</b> Les solutions de (E′) sont <b>y = (Ax + B)e^(−x) + x + 1</b>.</li>
+<li><b>c)</b> Si f(x) = (Ax + B)e^(−x), alors f(0) = B = 2 et f′(x) = (A − Ax − B)e^(−x), donc f′(0) = A − B = −1, soit A = 1. La solution cherchée est <b>f(x) = (x + 2)e^(−x)</b>.</li>
+</ul>
+</li>
+<li>
+<ul>
+<li><b>a) Variations de k(x) = (x + 2)e^(−x).</b> k′(x) = e^(−x) − (x + 2)e^(−x) = −(x + 1)e^(−x). Le signe de k′ est celui de −(x + 1) : k′ > 0 pour x < −1, k′ < 0 pour x > −1. Donc k est strictement croissante sur ]−∞ ; −1] et strictement décroissante sur [−1 ; +∞[, avec maximum k(−1) = e. Limites : k(x) → −∞ en −∞ ; k(x) → 0 en +∞ (avec k(x) > 0 pour x > −2).</li>
+<li><b>b) Tangente en 0.</b> k(0) = 2 et k′(0) = −1, donc <b>(T) : y = −x + 2</b>.</li>
+<li><b>c) Point d’inflexion.</b> k″(x) = −e^(−x) + (x + 1)e^(−x) = x·e^(−x). Le signe de k″ est celui de x : k″ < 0 pour x < 0, k″ > 0 pour x > 0. La courbe change de concavité en x = 0, et k(0) = 2 : <b>I(0 ; 2) est un point d’inflexion</b>. On vérifie aussi que I appartient à (T).</li>
+<li><b>d) Tracé.</b> Voir la figure ci-dessous.</li>
+</ul>
+</li>
+</ol>
+<figure class="schema">
+<svg viewBox="0 0 360 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Courbe de k et tangente en 0">
+<line x1="30" y1="182.5" x2="340" y2="182.5" stroke="#444" stroke-width="1"/>
+<line x1="99.2" y1="40" x2="99.2" y2="230" stroke="#444" stroke-width="1"/>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="2" points="30,76.2 53.1,53.4 76.2,65.0 99.2,87.5 122.3,110.5 145.4,130.1 191.5,156.8 237.7,170.7 283.8,177.3 329.9,180.3"/>
+<line x1="76.2" y1="63.8" x2="214.6" y2="206.3" stroke="#d6262c" stroke-width="1.5"/>
+<circle cx="99.2" cy="87.5" r="3.5" fill="#d6262c"/>
+<text x="104" y="80" font-size="11" fill="#d6262c">I(0 ; 2)</text>
+<text x="300" y="165" font-size="11" fill="#1d4ed8">(C)</text>
+<text x="222" y="200" font-size="11" fill="#d6262c">(T) : y = −x + 2</text>
+<text x="53" y="196" font-size="10" text-anchor="middle" fill="#444">−1</text>
+<text x="145" y="196" font-size="10" text-anchor="middle" fill="#444">1</text>
+<text x="191" y="196" font-size="10" text-anchor="middle" fill="#444">2</text>
+</svg>
+<figcaption>Courbe (C) de k et tangente (T) en I(0 ; 2). Repère orthonormé d’unité graphique approximative.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="ex" id="ex4"><h2>Exercice IV (7 points)</h2>
+<div class="rep">
+<ol>
+<li>
+<ul>
+<li><b>1a) Variations de f(x) = 2 ln(x + 1)</b> sur ]−1 ; +∞[. f′(x) = 2/(x + 1) > 0 : f est strictement croissante. Limites : f(x) → −∞ quand x → −1 (droite x = −1 asymptote verticale) et f(x) → +∞ quand x → +∞. Points utiles : f(0) = 0, f(1) = 2 ln 2 ≈ 1,39, f(3) = 2 ln 4 ≈ 2,77, f(5) = 2 ln 6 ≈ 3,58.</li>
+<li><b>Courbe (C)</b> : voir la figure ci-dessous (unité : 2 cm dans le sujet).</li>
+<li><b>1b) Bijection.</b> Soit l(x) = f(x) − x. l′(x) = 2/(x + 1) − 1 = (1 − x)/(x + 1) < 0 pour x > 1 : l est continue et strictement décroissante sur [2 ; +∞[. On a l(2) = 2 ln 3 − 2 ≈ 0,197 > 0 et l(x) → −∞ quand x → +∞ (car ln(x + 1) est négligeable devant x). D’après le théorème de la bijection, l réalise une bijection de [2 ; +∞[ sur ]−∞ ; 0,197]. Comme 0 appartient à cet intervalle, l(x) = 0 admet une solution unique λ, et λ > 2 puisque l(2) > 0. Numériquement, l(2,512) > 0 > l(2,513), donc <b>λ ≈ 2,513</b>.</li>
+</ul>
+</li>
+<li>
+<ul>
+<li><b>2a) Représentation des quatre premiers termes.</b> Par la méthode des escaliers (figure ci-dessous) : U₁ ≈ 3,58, U₂ ≈ 3,04, U₃ ≈ 2,79, U₄ ≈ 2,67. Les termes se rapprochent de λ.</li>
+<li><b>2b) Minoration par récurrence.</b> U₀ = 5 ≥ 2. Si U<sub>n</sub> ≥ 2, alors 1 + U<sub>n</sub> ≥ 3 et U<sub>n+1</sub> = 2 ln(1 + U<sub>n</sub>) ≥ 2 ln 3 ≥ 2, car ln 3 ≥ 1 ⇔ 3 ≥ e. Donc U<sub>n</sub> ≥ 2 pour tout n.</li>
+<li><b>2c) Majoration de f′.</b> Pour x ≥ 2, x + 1 ≥ 3, donc 0 < f′(x) = 2/(x + 1) ≤ 2/3.</li>
+<li><b>2d) Inégalité et convergence.</b> Par l’inégalité des accroissements finis appliquée à f sur [2 ; +∞[ (où U<sub>n</sub> et λ se trouvent, car tous deux sont ≥ 2) : |U<sub>n+1</sub> − λ| = |f(U<sub>n</sub>) − f(λ)| ≤ (2/3)|U<sub>n</sub> − λ|. Par récurrence, |U<sub>n</sub> − λ| ≤ (2/3)<sup>n</sup>|U₀ − λ|. Comme λ ≥ 2, on a |U₀ − λ| = 5 − λ ≤ 3, donc |U<sub>n+1</sub> − λ| ≤ 3 (2/3)<sup>n+1</sup> = 2 (2/3)<sup>n</sup>. Comme (2/3)<sup>n</sup> → 0, la suite (U<sub>n</sub>) converge vers λ.</li>
+<li><b>2e) Rang p.</b> Avec la majoration, on cherche p tel que 2(2/3)<sup>p−1</sup> ≤ 10<sup>−2</sup>, soit (p − 1) ≥ ln(0,005)/ln(2/3) ≈ 13,07. Le plus petit entier est p − 1 = 14, donc <b>p = 15</b> : 2(2/3)<sup>13</sup> ≈ 0,0103 > 10<sup>−2</sup> et 2(2/3)<sup>14</sup> ≈ 0,0068 ≤ 10<sup>−2</sup>. <b>U<sub>p</sub> est une valeur approchée de λ à 10<sup>−2</sup> près.</b></li>
+</ul>
+</li>
+</ol>
+<figure class="schema">
+<svg viewBox="0 0 380 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Courbe de f, droite y = x et escaliers de la suite">
+<line x1="40" y1="40" x2="40" y2="260" stroke="#999" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="40" y1="210" x2="360" y2="210" stroke="#444" stroke-width="1"/>
+<line x1="89.2" y1="40" x2="89.2" y2="255" stroke="#444" stroke-width="1"/>
+<line x1="40" y1="250" x2="286.2" y2="50" stroke="#666" stroke-width="1.2"/>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="2" points="70,249.5 89.2,210 113.8,177.6 138.5,154.5 187.7,122.1 236.9,99.1 286.2,81.2 335.4,66.7"/>
+<polyline fill="none" stroke="#d6262c" stroke-width="1.3" points="335.4,210 335.4,66.7 265.6,66.7 265.6,88.2 239.1,88.2 239.1,98.2 226.8,98.2 226.8,103.3 220.6,103.3"/>
+<circle cx="212.9" cy="109.5" r="3.5" fill="#111"/>
+<text x="196" y="130" font-size="11" text-anchor="end" fill="#111">λ ≈ 2,513</text>
+<text x="345" y="60" font-size="11" fill="#1d4ed8">(C)</text>
+<text x="250" y="40" font-size="11" fill="#666">y = x</text>
+<text x="335" y="226" font-size="10" text-anchor="middle" fill="#d6262c">U₀ = 5</text>
+<text x="100" y="262" font-size="10" fill="#444">−1 : asymptote</text>
+</svg>
+<figcaption>Courbe (C) de f, droite y = x et escaliers (en rouge) des premiers termes de la suite (U<sub>n</sub>) à partir de U₀ = 5 ; le point noir est λ.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="ex" id="remarques"><h2>Remarques</h2>
+<ol>
+<li>La majoration donne p = 15 de façon sûre. Le calcul direct des termes (U₈ ≈ 2,528, |U₈ − λ| ≈ 0,016 ; U₉ ≈ 2,522, |U₉ − λ| ≈ 0,009) montre que le plus petit rang réel est p = 9. La majoration reste valable, mais elle est grossière.</li>
+<li>Dans le sujet, l’inégalité de la question 2d est écrite sous la forme |U<sub>n+1</sub> − λ| ≤ 2(2/3)<sup>n</sup>. Elle est vérifiée ici.</li>
+<li>Le sujet donne les formules des questions 2c à 2e sous une mise en forme altérée. Les énoncés utilisés ici sont ceux qui se déduisent du texte lisible.</li>
+</ol>
+</section>
+</main></body></html>
