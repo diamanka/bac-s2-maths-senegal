@@ -655,7 +655,7 @@ def main():
                    and r['corrige_pdf'] in (e.get('c'),e.get('cl'))]
             assert len(found)==1,(series,r['sujet'],len(found))
             e=found[0];e['g']=r['groupe']
-            doc=dict(href=r['illustration'],label='Version illustrée du corrigé (HTML)')
+            doc=dict(href=r['illustration'],label=r.get('libelle','Version illustrée du corrigé (HTML)'))
             if doc not in e.setdefault('documents',[]):e['documents'].append(doc)
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
     def url(page,target):
