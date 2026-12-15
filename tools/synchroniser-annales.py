@@ -655,7 +655,7 @@ def main():
                    and r['corrige_pdf'] in (e.get('c'),e.get('cl'))]
             assert len(found)==1,(series,r['sujet'],len(found))
             e=found[0];e['g']=r['groupe']
-            doc=dict(href=r['illustration'],label=r.get('libelle','Version illustrée du corrigé (HTML)'))
+            doc=dict(href=r['illustration'],label=r.get('libelle','Version illustrée du corrigé (HTML)'),type='illustration')
             if doc not in e.setdefault('documents',[]):e['documents'].append(doc)
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
     def url(page,target):
@@ -789,9 +789,18 @@ def main():
                 if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c') or e.get('corrige_images'))))
                 only_aid=e.get('aide') and (not e.get('cl') and not re.match(r'^Corrigé',e['aide'],re.I))
                 if corrections: links.append('<details class="ann-correction"><summary>'+('Voir le document' if only_aid else 'Voir le corrigé')+'</summary>'+''.join(corrections)+'</details>')
-                if e.get('documents'):
+                documents=e.get('documents',())
+                # Certains cahiers scannés regroupent la version PDF sous
+                # « Autres documents ». Conserver l’accès au compagnon de
+                # cette version, dont la page cite précisément le PDF.
+                figures={x['href']:x for source in (e, *e.get('alternatives',()))
+                         for x in source.get('documents',()) if x.get('type')=='illustration'}
+                for x in figures.values():
+                    links.append(f'<p class="ann-illustration-link"><strong><a href="{escape(url(page,x["href"]))}">{escape(x["label"])}</a></strong></p>')
+                others=[x for x in documents if x.get('type')!='illustration']
+                if others:
                     links.append('<details class="ann-correction"><summary>Documents complémentaires</summary>'
-                                 + ''.join(f'<p><a href="{escape(url(page,x["href"]))}">{escape(x["label"])}</a></p>' for x in e['documents'])+'</details>')
+                                 + ''.join(f'<p><a href="{escape(url(page,x["href"]))}">{escape(x["label"])}</a></p>' for x in others)+'</details>')
                 if e.get('alternatives'):
                     other=[]
                     for v in e['alternatives']:
@@ -1065,7 +1074,13 @@ home();
         rendered=rendered.replace("(e.aide?'Voir le document':'Voir le corrigé')",
                                   "(e.aide&&!e.cl&&!/^Corrigé/i.test(e.aide)?'Voir le document':'Voir le corrigé')")
     if supplements:
-        docs = """  if(e.documents && e.documents.length)h+='<details class="ann-correction"><summary>Documents complémentaires</summary>'+e.documents.map(function(doc){return '<p><a href="'+esc(doc.href)+'">'+esc(doc.label)+'</a></p>'}).join('')+'</details>';"""
+        docs = """  if(e.documents && e.documents.length){
+    e.documents.filter(function(doc){return doc.type==='illustration';}).forEach(function(doc){
+      h+='<p class="ann-illustration-link"><strong><a href="'+esc(doc.href)+'">'+esc(doc.label)+'</a></strong></p>';
+    });
+    var supplements=e.documents.filter(function(doc){return doc.type!=='illustration';});
+    if(supplements.length)h+='<details class="ann-correction"><summary>Documents complémentaires</summary>'+supplements.map(function(doc){return '<p><a href="'+esc(doc.href)+'">'+esc(doc.label)+'</a></p>'}).join('')+'</details>';
+  }"""
         rendered = rendered.replace("  app.innerHTML=h+'</div>';", docs+"\n  app.innerHTML=h+'</div>';")
     return rendered
 
