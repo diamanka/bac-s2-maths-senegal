@@ -22,7 +22,12 @@ MAT = dict(maths='Mathématiques', physique='Sciences physiques', svt='SVT',
            allemand='Allemand', arabe='Arabe', espagnol='Espagnol', italien='Italien',
            portugais='Portugais', russe='Russe', grec='Grec', latin='Latin', economie='Économie',
            civilisation='Civilisation', **{'histoire-geographie':'Histoire-géographie',
-           'litterature-arabe':'Littérature arabe', 'etudes-islamiques':'Études islamiques'})
+           'litterature-arabe':'Littérature arabe', 'etudes-islamiques':'Études islamiques',
+           'analyse-fabrication-technologie-automatisme':'Analyse de fabrication, technologie et automatisme',
+           'construction-mecanique':'Construction mécanique', 'phytotechnie':'Phytotechnie',
+           'transformation-conservation-agroalimentaire':'Transformation et conservation agroalimentaire',
+           'connaissance-du-monde':'Connaissance du monde', 'technique-labo':'Technique du laboratoire de chimie',
+           'cmc':'Connaissance du monde contemporain'})
 GROUP = {1:'1er groupe', 2:'2e groupe', 3:'Remplacement – 1er groupe', 4:'Remplacement – 2e groupe', 0:'Groupe non indiqué'}
 FILTERS = [('1','1er groupe'),('2','2e groupe'),('r','Remplacement'),('0','Groupe non indiqué')]
 DOC = re.compile(r'(20\d{2})G[A-Z]{1,5}\d{2}(?:[NR][AB]|[AB][NR])\d{4}')
@@ -624,6 +629,16 @@ def main():
                     docs.append({k:x[k] for k in ('href','label')})
                 entries[:]=[other for other in entries if not (
                     other.get('s')==x['href'] and other['y']==e['y'] and other['g'] in (e['g'],x.get('groupe',e['g'])))]
+    runpy.run_path('tools/classer-annales-verifiees.py')['appliquer'](records, meta, canon)
+    r=json.loads(read('tools/maths-s3-corrige-scan.json'))
+    assert meta[r['sujet']][0]==r['empreinte']
+    for category in ('images_sujet','images_corrige'):
+        for img,sha in r[category].items():
+            assert hashlib.sha256(Path(img).read_bytes()).hexdigest()==sha,img
+    scanned=[e for e in records[r['serie'],r['matiere']] if
+             (e['y'],e['g'],e.get('s'))==(r['annee'],r['groupe'],r['sujet'])]
+    assert len(scanned)==1,scanned
+    scanned[0]['corrige_images']={'href':r['corrige'],'pages':list(r['images_corrige'])}
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
     def url(page,target):
         u=urlsplit(target)
@@ -683,14 +698,13 @@ def main():
         if is_philo_l2:
             # La liste principale contient les mêmes sujets, corrections et suppléments.
             h=re.sub(r'<!-- Début catalogue PDF -->.*?<!-- Fin catalogue PDF -->','',h,count=1,flags=re.S)
-        if is_philo_l2 or s in ('s2','s1','l1','l2'):
-            h=re.sub(r'^var G=.*?;$',lambda q:q[0].replace('var G=Number(', 'var G=(new URLSearchParams(location.search).get("g")==="all")?"all":Number(',1),h,count=1,flags=re.M)
+        h=re.sub(r'^var G=.*?;$',lambda q:q[0].replace('var G=Number(', 'var G=(new URLSearchParams(location.search).get("g")==="all")?"all":Number(',1),h,count=1,flags=re.M)
         if '// Annales : interface commune' in h:
             a0=h.index('// Annales : interface commune'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2 or s in ('s2','s1','l1','l2'), s2_corrections=s in ('s2','s1','l1','l2'))+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=True, s2_corrections=True)+h[b0:]
         else:
             a0=h.index('function L()'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2 or s in ('s2','s1','l1','l2'), s2_corrections=s in ('s2','s1','l1','l2'))+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=True, s2_corrections=True)+h[b0:]
         if 'id="pt-ann"' in h:
             h=re.sub(r"^  h\+='<div class=\"secs\"'?.*?\[\[\"ann\",\"📄 Annales du Bac\"\]\]\.map.*?\n",'',h,flags=re.M)
         write(p,with_assets(p,h))
@@ -739,7 +753,7 @@ def main():
             ordinal=Counter()
             for e in entries:
                 subject=bool(e.get('s') or e.get('scan'))
-                corrected=bool(e.get('c') or e.get('cl') or e.get('scan_c'))
+                corrected=bool(e.get('c') or e.get('cl') or e.get('scan_c') or e.get('corrige_images'))
                 status=('Sujet + corrigé' if corrected else 'Sujet seul') if subject else 'Pas de sujet disponible'
                 links=[]; corrections=[]
                 if e.get('s'): links.append(doc(e['s'],'Sujet',auto=True))
@@ -749,10 +763,13 @@ def main():
                         note='Corrigé non officiel.' if 'non officiel' in e['scan_note'].lower() else 'Esquisse officielle de corrigé.'
                         corrections.append('<p class="ann-note">'+note+'</p>')
                     corrections.append(doc(e['scan'],'Corrigé',e['imgs'][1],True))
+                if e.get('corrige_images'):
+                    cimg=e['corrige_images']
+                    corrections.append(doc(cimg['href'],'Corrigé',cimg['pages'],True))
                 if e.get('c'):
-                    corrections.append(doc(e['c'],e.get('aide') or 'Corrigé'+(' — statut non vérifié' if e.get('cn') else ''),auto=not e.get('scan_c')))
-                if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c'))))
-                only_aid=e.get('aide') and (s not in ('s2','s1','l1','l2') or (not e.get('cl') and not re.match(r'^Corrigé',e['aide'],re.I)))
+                    corrections.append(doc(e['c'],e.get('aide') or 'Corrigé'+(' — statut non vérifié' if e.get('cn') else ''),auto=not (e.get('scan_c') or e.get('corrige_images'))))
+                if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c') or e.get('corrige_images'))))
+                only_aid=e.get('aide') and (not e.get('cl') and not re.match(r'^Corrigé',e['aide'],re.I))
                 if corrections: links.append('<details class="ann-correction"><summary>'+('Voir le document' if only_aid else 'Voir le corrigé')+'</summary>'+''.join(corrections)+'</details>')
                 if e.get('documents'):
                     links.append('<details class="ann-correction"><summary>Documents complémentaires</summary>'
@@ -849,6 +866,20 @@ def main():
         if p.parts[0]=='techniques':
             start='<!-- Début annales techniques -->'; end='<!-- Fin annales techniques -->'
             h=re.sub(re.escape(start)+'.*?'+re.escape(end),'',h,flags=re.S)
+            # Corriger aussi les notices historiques, sans effacer les anciens PDF.
+            if s=='f6':
+                h=h.replace('📄 Grec — Bac 2023</summary><a class="pdf" href="../../technique/f6/bac-2023-f6-grec-sujet-g1.pdf"',
+                            '📄 Technique du laboratoire de chimie — Bac 2023</summary><a class="pdf" href="../../technique/f6/bac-2023-f6-grec-sujet-g1.pdf"')
+            if s=='steg':
+                h=h.replace('📄 Économie — Bac 2018</summary><a class="pdf" href="../../technique/steg/bac-2018-steg-economie-sujet-g1.pdf"',
+                            '📄 Économie — Bac 2024, remplacement du 2e groupe</summary><a class="pdf" href="../../technique/steg/bac-2018-steg-economie-sujet-g1.pdf"')
+            if s in ('steg','stidd'):
+                pattern=rf'📄 Histoire-Géographie — Bac 2026</summary>(<a class="pdf" href="../../technique/{s}/bac-2026-{s}-histoire-geographie-sujet-g1.pdf">)Sujet \(PDF\)'
+                h=re.sub(pattern,lambda q:'Connaissance du monde contemporain — Bac 2026</summary>'+q[1]+'Grille de correction (PDF)',h,count=1)
+            if s=='stidd':
+                old='href="../../technique/stidd/bac-2023-stidd-physique-sujet-g1.pdf">Sujet (PDF)</a></details>'
+                new='href="../../technique/stidd/bac-2023-stidd-physique-sujet-g1.pdf">Sujet (PDF)</a> <a class="pdf" href="../../techniques/stidd/physique/2023_g1_corrige.pdf">Corrigé (PDF)</a></details>'
+                h=h.replace(old,new)
             if '<details class="ann-archive">' not in h:
                 h=re.sub(r'(?=<h2>)','<details class="ann-archive"><summary>Archives par session</summary>',h,count=1)
                 if '<details class="ann-archive">' in h: h=h.replace('</main>','</details></main>',1)
@@ -860,7 +891,7 @@ def main():
     p=Path('s1a-s2a/index.html')
     h=read(p)
     k=('s1a-s2a','civilisation')
-    block=cards(p,{k:panel[k[0]][k]},maths=True)
+    block=cards(p,{k:panel[k[0]][k]})
     h=re.sub(r'(<a class="back"[^>]*>.*?</a>).*?</main>',lambda m:m[1]+block+'</main>',h,count=1,flags=re.S)
     h=re.sub(r'(<header>.*?<p>).*?(</p>)',r'\1Sujets et corrigés du baccalauréat du Sénégal\2',h,count=1,flags=re.S)
     write(p,with_assets(p,h))
