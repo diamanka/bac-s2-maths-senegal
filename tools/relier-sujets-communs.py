@@ -1,0 +1,104 @@
+"""Raccords documentés d’après les séries imprimées sur les sujets."""
+from collections import defaultdict
+from pathlib import Path
+import json
+
+def appliquer(records, meta, canon):
+    registry = json.loads(Path('tools/sujets-communs-verifies.json').read_text(encoding='utf-8'))
+    fixes = registry['rectifications']
+    proofs = registry['liaisons']
+    for rule in proofs:
+        p = rule['subject']
+        assert p in meta and meta[p][0] == rule['sha256'], (p, 'version du sujet modifiée')
+    for p, fix in fixes.items():
+        assert p in meta and meta[p][0] == fix['sha256'], (p, 'version du sujet modifiée')
+    def key(e):
+        p = e.get('s')
+        return canon(p) if p in meta else p
+    allowed = ('c','cl','aide','cn','documents')
+    compact = {'s1a-s2a': {'S1A','S2A'},'s4-s5': {'S4','S5'},'t1-t2': {'T1','T2'},
+               'l1': {'L1A','L1B',"L'1"}}
+    def merge_same(a,b):
+        for k in ('c','cl','aide','cn','code','documents','edition','series_note'):
+            if k in b and (k not in a or not a[k]):
+                # Garder le statut et le libellé du PDF auquel ils appartiennent.
+                if k in ('aide','cn') and b.get('c')!=a.get('c'):continue
+                a[k]=b[k]
+    # Corriger les associations explicitement contrôlées avant de partager un sujet.
+    def rectify(e,p,fix):
+        if 'groupe' in fix:e['g']=fix['groupe']
+        if fix.get('sans_pdf') and e.get('c') in (
+                'maths/l1/2023_g1_corrige.pdf','maths/la/2023_g1_corrige.pdf'):
+            for k in ('c','cn','aide'):e.pop(k,None)
+        if fix.get('cl_non') and e.get('cl') in (
+                'maths/l1/2023_g1_corrige.pdf','maths/la/2023_g1_corrige.pdf'):
+            e.pop('cl',None)
+        if 'cl' in fix:e['cl']=fix['cl']
+        if 'c' in fix and (not e.get('c') or e.get('c') in fix.get('remplacer_pdf',())):
+            for k in ('cn','aide'):e.pop(k,None)
+            e['c']=fix['c']
+            if 'aide' in fix:e['aide']=fix['aide']
+    for (s,m),entries in records.items():
+        for e in entries[:]:
+            p=key(e)
+            if p not in fixes:continue
+            fix=fixes[p]
+            if [s,m] in fix.get('retirer_des_sections',()):
+                entries.remove(e)
+                continue
+            rectify(e,p,fix)
+    # L’histoire-géographie peut apparaître sous deux noms hérités. Un même
+    # fichier, à année/groupe identiques, ne doit produire qu’une fiche.
+    history = 'histoire-geographie'
+    for series in sorted({s for s,m in records if m in ('histoire',history)}):
+        recent = records[series,history]
+        legacy = records[series,'histoire']
+        index = {}
+        for e in recent[:]:
+            if not e.get('s'):continue
+            k=(e['y'],e['g'],key(e))
+            if k in index: merge_same(index[k],e);recent.remove(e)
+            else: index[k]=e
+        for e in legacy[:]:
+            if not e.get('s'):continue
+            k=(e['y'],e['g'],key(e))
+            if k in index: merge_same(index[k],e)
+            else: index[k]=e;recent.append(e)
+            legacy.remove(e)
+    indexed = defaultdict(list)
+    for (s,m),entries in records.items():
+        for e in entries:
+            if e.get('s'):indexed[s,m,key(e),e['y'],e['g']].append(e)
+    for rule in proofs:
+        p,m,y,g = rule['subject'],rule['matter'],rule['year'],rule['group']
+        for s in rule['series']:
+            entries=records[s,m]
+            token=(s,m,key({'s':p}),y,g)
+            same=indexed[token]
+            if same:
+                keep=same[0]
+                for duplicate in same[1:]:
+                    merge_same(keep,duplicate)
+                    entries.remove(duplicate)
+                indexed[token]=[keep]
+            else:
+                keep={'y':y,'g':g,'s':p}
+                cs=meta[p][1]
+                if len(cs)==1:keep['code']=cs[0]
+                entries.append(keep)
+                indexed[token]=[keep]
+            if s in compact:
+                printed=[x for x in rule['printed'] if x in compact[s]]
+                if printed and set(printed)!=compact[s] and printed!=['L1']:
+                    keep['series_note']='Séries : '+', '.join(printed)
+            fix=fixes.get(p)
+            if fix:rectify(keep,p,fix)
+            # Une correction existante peut être spécifique à la série ; ne pas
+            # l’écraser par un lien trouvé ailleurs sauf rectification documentée.
+            docs=rule.get('correction',{})
+            for k in allowed:
+                if k not in docs or keep.get(k):continue
+                if k in ('aide','cn') and keep.get('c')!=docs.get('c'):continue
+                keep[k]=docs[k]
+    for k in list(records):
+        if not records[k]:del records[k]

@@ -4,6 +4,7 @@ import argparse
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
+import runpy
 from html import escape
 from pathlib import Path
 import json
@@ -148,7 +149,8 @@ def groups(p, codes):
         c = codes[0]
         # Codes compacts à deux chiffres (scans) : l’indicateur de groupe est
         # le sixième caractère ; sinon les deux avant-derniers caractères.
-        flags = set(c[-3] if len(c) == 8 else c[-6:-4])
+        group_code = re.search(r'([NR])([AB])\d{4}(?:-\d{2})?$', c)
+        flags = set(group_code.groups() if group_code else (c[-3] if len(c) == 8 else c[-6:-4]))
         return (2 if 'B' in flags else 1) + (2 if 'R' in flags else 0)
     n = Path(p).stem.lower()
     if 'rempl' in n or re.search(r'\bg3', n) or re.search(r'_g3', n): return 3
@@ -202,6 +204,7 @@ def main():
     registered_pages |= {f'corrections/{q.name}' for q in Path('corrections').glob('*.html')
                          if re.search(r'<meta name="code-epreuve" content="[A-Z0-9]+">', read(q))}
     authored_by_code = {}
+    ambiguous_codes = set()
     authored_ids = {}
     for q in sorted(Path('corrections').glob('*.html')):
         if q.name == 'index.html' or '--' in q.name: continue
@@ -212,9 +215,12 @@ def main():
         authored_ids[link_red] = re.findall(r'id="([a-z0-9-]*\d{4}-g\d[a-z]?)"', hred)
         for code_red in codes_red:
             if code_red in authored_by_code and authored_by_code[code_red] != link_red:
-                print('AVERTISSEMENT code partage:', code_red, authored_by_code[code_red], link_red)
+                print('AVERTISSEMENT code partagé, pas d’association automatique :', code_red)
+                ambiguous_codes.add(code_red)
                 continue
             authored_by_code[code_red] = link_red
+    for code in ambiguous_codes:
+        authored_by_code.pop(code,None)
     for page in sorted(Path('.').glob('**/index.html')):
         h = read(page)
         if args.restaurer_depuis:
@@ -463,6 +469,9 @@ def main():
                 if not any(e2.get(k) for k in ('s','c','cl')): continue
             if mat0 == 'philosophie' and ser0 == 'l2' and e2.get('s') == PHILO_L2_2010_REMPLACEMENT:
                 e2['g'] = 3  # La liste historique peut encore contenir l’alias g=1.
+            paper = bare(e2.get('s'))
+            if paper == 'histoire-geographie/l1/2026_g2_sujet.pdf': e2['g'] = 2
+            if paper == 'histoire-geographie/l1/2024_g1b_sujet.pdf': e2['g'] = 3
             def same(g):
                 if g.get('scan'): return False
                 if (g['y'],g['g'])!=(e2['y'],e2['g']): return False
@@ -552,6 +561,7 @@ def main():
     for e in records['la','philosophie']:
         if e['g'] == 3 and e.get('code') in PHILO_LA_REMPLACEMENTS:
             e['edition'] = PHILO_LA_REMPLACEMENTS[e['code']]
+    runpy.run_path('tools/relier-sujets-communs.py')['appliquer'](records, meta, canon)
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
     def url(page,target):
         u=urlsplit(target)
@@ -560,7 +570,7 @@ def main():
         return p+('?' + u.query if u.query else '')+('#'+u.fragment if u.fragment else '')
 
     def assets(page):
-        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=315")}"><script defer src="{url(page,"annales-ui.js?v=315")}"></script>'
+        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=315")}"><script defer src="{url(page,"annales-ui.js?v=316")}"></script>'
 
     def with_assets(page,h):
         h=re.sub(r'<link rel="stylesheet" href="[^"]*annales-ui\.css(?:\?[^\"]*)?"><script defer src="[^"]*annales-ui\.js(?:\?[^\"]*)?"></script>',lambda _:assets(page),h,count=1)
@@ -609,10 +619,10 @@ def main():
             h=h.replace('</head>',responsive+'\n</head>',1)
         if '// Annales : interface commune' in h:
             a0=h.index('// Annales : interface commune'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=(s in ('l1','l2') and m=='philosophie'))+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries))+h[b0:]
         else:
             a0=h.index('function L()'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=(s in ('l1','l2') and m=='philosophie'))+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries))+h[b0:]
         if 'id="pt-ann"' in h:
             h=re.sub(r"^  h\+='<div class=\"secs\"'?.*?\[\[\"ann\",\"📄 Annales du Bac\"\]\]\.map.*?\n",'',h,flags=re.M)
         write(p,with_assets(p,h))
@@ -681,6 +691,8 @@ def main():
                 visible=e['g']==int(selected) if selected.isdigit() else selected=='all' or e['g'] in (3,4)
                 group_label=f'<small class="ann-meta">{escape(GROUP[e["g"]])}</small>' if not maths or e['g'] in (3,4) else ''
                 key=e['y'],e['g']
+                if e.get('series_note'):
+                    group_label+=f'<small class="ann-meta">{escape(e["series_note"])}</small>'
                 if e.get('edition'):
                     group_label+=f'<small class="ann-meta">{escape(e["edition"])}</small>'
                 elif subject and variants[key]>1:
@@ -688,7 +700,7 @@ def main():
                     group_label+=f'<small class="ann-meta">Sujet {ordinal[key]}</small>'
                 rows.append(f'<details class="ann-card" data-g="{e["g"]}"'+('' if visible else ' hidden')+f'><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small>{group_label}</summary><div class="ann-docs">'+''.join(links)+'<button type="button" class="ann-close">← Retour aux épreuves</button></div></details>')
             ttl='' if maths else '<h2>'+escape(matlabel(m)+(f' · {label(s)}' if annual else ''))+'</h2>'
-            ident='' if annual else f' id="{escape(m)}"'
+            ident=f' id="{escape(s+"-"+m if annual else m)}"'
             out.append(f'<section class="ch ann-section"{ident}>{ttl}<div class="ann-grid">'+''.join(rows)+'</div></section>')
         hint='Choisissez une épreuve.' if annual else 'Choisissez une année.'
         return '<div class="ann-ui ann-catalogue"><div class="ann-tabs" role="group" aria-label="Filtrer par groupe">'+filters+'</div><p class="ann-hint">'+hint+'</p>'+''.join(out)+'</div>'
@@ -729,6 +741,18 @@ def main():
             if not (p.parent/m/'index.html').is_file():
                 h=h.replace(f'href="{m}/"',f'href="{href}#{m}"')
         if s=='s3': h=h.replace('href="technique/"',f'href="{href}"')
+        if s in ('s3','s4-s5','s1a-s2a','lar','la'):
+            debut='<!-- Début accès matières communes -->'; fin='<!-- Fin accès matières communes -->'
+            h=re.sub(re.escape(debut)+'.*?'+re.escape(fin),'',h,flags=re.S)
+            matieres=[]
+            for _,m in sorted(panel[s]):
+                if not any(e.get('s') or e.get('scan') for e in panel[s][s,m]):continue
+                if m not in MAT or (p.parent/m/'index.html').is_file(): continue
+                target=f'{href}#{m}'
+                if target not in h:matieres.append(f'<a href="{target}">{escape(matlabel(m))}</a>')
+            if matieres:
+                nav=debut+'<nav aria-label="Annales par matière"><p>'+ ' · '.join(matieres)+'</p></nav>'+fin
+                h=h.replace('</main>',nav+'</main>',1)
         if p.parts[0]=='techniques': h=h.replace('href="../technique/','href="../../technique/')
         if p.parts[0]=='techniques':
             start='<!-- Début annales techniques -->'; end='<!-- Fin annales techniques -->'
@@ -769,6 +793,42 @@ def main():
             h=re.sub(r'<!-- Début catalogue PDF -->.*?<!-- Fin catalogue PDF -->','',h,count=1,flags=re.S)
             h=h.replace('</main>','<!-- Début catalogue PDF -->'+c+'<!-- Fin catalogue PDF --></main>',1)
         write(p,with_assets(p,h))
+    # La recherche publie les mêmes matières et années que les catalogues,
+    # tout en conservant ses entrées indépendantes (fiches, exercices, corrigés).
+    search_index='recherche/search-index.json'
+    if Path(search_index).is_file():
+        other=[]
+        for item in json.loads(read(search_index)):
+            address=item.get('u','')
+            if re.fullmatch(r'annales-par-serie/[^/]+/(?:index\.html)?#[^#]+',address):continue
+            if re.fullmatch(r'annees/\d{4}/(?:index\.html)?(?:#[^#]+)?',address) and re.search(r' · .* — Bac \d{4}$',item.get('t','')):continue
+            other.append(item)
+        results=[]
+        for series,buckets in sorted(panel.items()):
+            for _,matter in sorted(buckets):
+                slug=f'{series} {label(series).lower()} {matlabel(matter).lower()}'
+                if series=='lar':slug+=' la l-ar'
+                if series=='l1':slug+=' l1 l1a l1b'
+                results.append(dict(t=f'{matlabel(matter)} — Annales {label(series)}',
+                                    u=f'annales-par-serie/{series}/#{matter}',k=f'{slug} annales sujets corrigés bac'))
+        for y,entries in sorted(year_index.items(),reverse=True):
+            for series,matter in sorted({k for k,_ in entries}):
+                slug=f'{series} {label(series).lower()} {matlabel(matter).lower()}'
+                if series=='lar':slug+=' la l-ar'
+                if series=='l1':slug+=' l1 l1a l1b'
+                results.append(dict(t=f'{matlabel(matter)} · {label(series)} — Bac {y}',
+                                    u=f'annees/{y}/#{series}-{matter}',k=f'{slug} {y} bac sujets corrigés annales'))
+        payload=json.dumps(results+other,ensure_ascii=False,separators=(',',':'))+'\n'
+        write(search_index,payload)
+        rev=hashlib.sha256(payload.encode('utf-8')).hexdigest()[:12]
+        p=Path('recherche/index.html')
+        if p.is_file():
+            h=read(p)
+            h=re.sub(r'fetch\("search-index\.json(?:\?v=[0-9a-f]+)?"\)',
+                     lambda _: f'fetch("search-index.json?v={rev}")',h,count=1)
+            h=re.sub(r'Parcourez les [0-9 \u202f]+ documents du site',
+                     f'Parcourez les {len(results)+len(other):,} documents du site'.replace(',', ' '), h, count=1)
+            write(p,h)
     for p,prefix in [('index.html','annees/'),('annees/index.html','')]:
         grid='<div class="ygrid2">'+''.join(f'<a href="{prefix}{y}/">{y}<small>{n} doc'+('s' if n!=1 else '')+'</small></a>' for y,n in ycards)+'</div>'
         h=re.sub(r'<div class="ygrid2">.*?</div>',lambda _:grid,read(p),count=1,flags=re.S)
@@ -792,7 +852,7 @@ def main():
     print(f'{len(config)} pages matière ; {len(panel)} séries ; {len(year_index)} années ; {len(paths)} PDF ; {len(exact)} couples exacts ; {len(mismatches)} couples homonymes écartés')
 
 
-def interface(old, editions=False, supplements=False):
+def interface(old, editions=False, supplements=False, series_notes=False):
     # Conserver fiches/exercices et leurs contenus ; remplacer seulement le rendu des annales.
     if '// Onglets pédagogiques conservés' in old:
         start=old.index('// Onglets pédagogiques conservés')+len('// Onglets pédagogiques conservés\n')
@@ -846,6 +906,11 @@ home();
         ).replace(
             "+e.y+' · '+GROUPS[e.g]+'</h2>';",
             "+e.y+' · '+GROUPS[e.g]+(e.edition?' · '+esc(e.edition):'')+'</h2>';",
+        )
+    if series_notes:
+        rendered = rendered.replace(
+            "    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';",
+            "    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';\n    if(e.series_note)meta+=(meta?' · ':'')+e.series_note;",
         )
     if supplements:
         docs = """  if(e.documents && e.documents.length)h+='<details class="ann-correction"><summary>Documents complémentaires</summary>'+e.documents.map(function(doc){return '<p><a href="'+esc(doc.href)+'">'+esc(doc.label)+'</a></p>'}).join('')+'</details>';"""

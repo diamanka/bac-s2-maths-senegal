@@ -95,6 +95,10 @@
         standardFontDataUrl:dir('standard_fonts'), wasmUrl:dir('wasm'), isEvalSupported:false});
       const file = await state.task.promise;
       if (!live()) return;
+      const anchor = new URL(link.href).hash;
+      const page = /^#page=(\d+)$/.exec(anchor);
+      const n = page ? Number(page[1]) : 1;
+      const start = Number.isSafeInteger(n) && n >= 1 && n <= file.numPages ? n : 1;
       const paint = async (slot, n) => {
         const sheet = await file.getPage(n);
         if (!live()) return;
@@ -110,7 +114,7 @@
         if (live()) slot.replaceChildren(canvas);
       };
       const first = document.createElement('div');
-      await paint(first, 1);
+      await paint(first, start);
       if (!live()) return;
       view.replaceChildren(first);
       state.observer = new IntersectionObserver(entries => {
@@ -119,7 +123,7 @@
           paint(entry.target, Number(entry.target.dataset.page)).catch(fail);
         }
       }, {rootMargin:'400px'});
-      for (let n=2;n<=file.numPages;n++) {
+      for (let n=start+1;n<=file.numPages;n++) {
         const slot = document.createElement('div');
         slot.className = 'ann-sheet';
         slot.dataset.page = n;
