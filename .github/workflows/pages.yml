@@ -20,7 +20,7 @@ jobs:
       PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,6 +49,8 @@ jobs:
           for attempt in {1..15}; do
             if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" \
               | jq -e --arg name "$PAGES_ARTIFACT" 'any(.artifacts[]; .name == $name and .expired == false)' >/dev/null; then
+              # Pages peut voir le paquet un peu après l’API Actions.
+              sleep 15
               exit 0
             fi
             sleep 8
@@ -56,6 +58,16 @@ jobs:
           echo 'Le paquet Pages est introuvable ; relancez le déploiement.' >&2
           exit 1
       - id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
+
+      - name: Attendre avant de réessayer Pages
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 25
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
         with:
           artifact_name: ${{ env.PAGES_ARTIFACT }}
