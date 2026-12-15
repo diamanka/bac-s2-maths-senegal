@@ -731,11 +731,12 @@ def main():
         for (serie, matiere), entries in records.items():
             if matiere != r['matiere']: continue
             for e in entries:
-                if (e['y'], e['g']) != (r['annee'], r['groupe']): continue
+                if e['y'] != r['annee'] or e['g'] not in (r['groupe'], r.get('groupe_source', r['groupe'])): continue
                 if e.get('s') not in meta or meta[e['s']][0] != r['empreinte']: continue
                 assert not any(e.get(k) for k in ('c', 'scan_c', 'corrige_images', 'alternatives')), (serie, r['sujet'], e)
                 assert e.get('cl') in (None, r['corrige']), (serie, r['sujet'], e['cl'])
                 assert e.get('sujet_extrait', e['s']) == r['sujet_affiche'], (serie, r['sujet'])
+                e['g'] = r['groupe']
                 e['cl'] = r['corrige']
                 seen.append(serie)
         assert sorted(seen) == sorted(r['series']), (r['sujet'], seen)
