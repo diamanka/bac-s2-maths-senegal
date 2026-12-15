@@ -203,6 +203,8 @@ def main():
     # à un intitulé de matière ou à une combinaison année/groupe seule.
     registry = json.loads(read('corrections/index-rediges.json'))
     registered_pages = {item['corrige'] for item in registry}
+    nouveaux_rediges = json.loads(read('tools/corriges-rediges-sans-corrige.json'))
+    registered_pages.update(item['corrige'] for item in nouveaux_rediges)
     # Tout corrige redige portant un code d"epreuve imprime est rattache au sujet
     # du meme code, dans la vue par serie ET dans la vue par annee, pour toutes
     # les series ou le sujet figure (duplications de sujets communs comprises).
@@ -718,6 +720,25 @@ def main():
             e=found[0];e['g']=r['groupe']
             doc=dict(href=r['illustration'],label=r.get('libelle','Version illustrée du corrigé (HTML)'),type='illustration')
             if doc not in e.setdefault('documents',[]):e['documents'].append(doc)
+    # Nouveaux corrigés rédigés : ne jamais remplacer ou compléter automatiquement
+    # un corrigé existant. Rattacher uniquement l'épreuve exacte, dans toutes
+    # ses séries préexistantes, sans créer de nouvelle fiche.
+    for r in nouveaux_rediges:
+        assert meta[r['sujet']][0] == r['empreinte'], r['sujet']
+        assert hashlib.sha256(Path(r['sujet_affiche']).read_bytes()).hexdigest() == r['empreinte_affiche'], r['sujet_affiche']
+        assert r['code'] in read(r['corrige']), r['corrige']
+        seen = []
+        for (serie, matiere), entries in records.items():
+            if matiere != r['matiere']: continue
+            for e in entries:
+                if (e['y'], e['g']) != (r['annee'], r['groupe']): continue
+                if e.get('s') not in meta or meta[e['s']][0] != r['empreinte']: continue
+                assert not any(e.get(k) for k in ('c', 'scan_c', 'corrige_images', 'alternatives')), (serie, r['sujet'], e)
+                assert e.get('cl') in (None, r['corrige']), (serie, r['sujet'], e['cl'])
+                assert e.get('sujet_extrait', e['s']) == r['sujet_affiche'], (serie, r['sujet'])
+                e['cl'] = r['corrige']
+                seen.append(serie)
+        assert sorted(seen) == sorted(r['series']), (r['sujet'], seen)
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
     def url(page,target):
         u=urlsplit(target)
