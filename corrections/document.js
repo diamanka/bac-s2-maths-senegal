@@ -1,4 +1,4 @@
-/* Format « document » : classe de page, badge en tête, encadré non officiel après le contenu, impression en PDF. */
+/* Format « document » : classe de page, badge en tête, encadré non officiel après le contenu. */
 (function(){
   var b=document.body; if(!b)return;
   var main=b.querySelector('main');
@@ -18,14 +18,8 @@
     else if(main.firstElementChild){var bd=document.createElement('p');bd.innerHTML='<span class="doc-badge">Corrigé non officiel — voir l’encadré en fin de document</span>';main.insertBefore(bd,main.firstElementChild)}
     main.appendChild(note);
   }
-  // 2. outils : imprimer / enregistrer en PDF
-  if(!main.querySelector('.doc-outils')){
-    var o=document.createElement('div');o.className='doc-outils';
-    var p=document.createElement('button');p.type='button';p.textContent='⬇ Enregistrer en PDF / imprimer';p.onclick=function(){window.print()};
-    o.appendChild(p);main.appendChild(o);
-  }
 })();
-// 3. page regroupant plusieurs années : n'afficher que la section demandée par l'ancre (#2026-g1)
+// 2. page regroupant plusieurs années : n'afficher que la section demandée par l'ancre (#2026-g1)
 (function(){
   var main=document.querySelector('main'); if(!main)return;
   function isStart(n){return n.nodeType===1&&n.id&&/^\d{4}(-|$)/.test(n.id)}

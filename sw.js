@@ -15,6 +15,16 @@ self.addEventListener("fetch",function(e){
   }).catch(function(){return caches.match(e.request).then(function(hit){return hit||caches.match("./")})}));
   return;
  }
+ // Le script des corrigés doit être actualisé même si l’ancienne version est en cache.
+ var u=new URL(e.request.url), doc=new URL("corrections/document.js",self.registration.scope);
+ if(u.origin===doc.origin&&u.pathname===doc.pathname){
+  e.respondWith(fetch(e.request,{cache:"reload"}).then(function(res){
+   if(!res.ok)throw new Error("Script indisponible");
+   var cp=res.clone();
+   return caches.open(CACHE).then(function(c){return c.put(e.request,cp)}).catch(function(){}).then(function(){return res});
+  }).catch(function(){return caches.match(e.request).then(function(hit){return hit||Response.error()})}));
+  return;
+ }
  e.respondWith(caches.match(e.request).then(function(hit){
   var net=fetch(e.request).then(function(res){if(res&&res.ok&&res.status===200&&new URL(e.request.url).origin===location.origin&&res.headers.get("content-length")!=="0"){var cp=res.clone();caches.open(CACHE).then(function(c){c.put(e.request,cp)})}return res}).catch(function(){return hit});
   return hit||net;
