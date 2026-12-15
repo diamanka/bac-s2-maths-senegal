@@ -88,7 +88,7 @@ mark{background:var(--accent);color:#16212e;border-radius:2px;padding:0 1px}
   <div class="hero">
     <p class="kicker">Recherche globale</p>
     <h1>Retrouvez une épreuve, une fiche ou un corrigé.</h1>
-    <p class="lede">Parcourez les 1 071 documents du site : annales par série et par année, fiches de révision, exercices corrigés et corrigés rédigés.</p>
+    <p class="lede">Parcourez les 1 503 documents du site : annales par série et par année, fiches de révision, exercices corrigés et corrigés rédigés.</p>
     <div class="search">
       <form id="f" role="search" aria-label="Rechercher dans tout le site">
         <span class="prompt" aria-hidden="true">&gt;</span>
@@ -112,7 +112,7 @@ const ALIAS={maths:"mathematiques",math:"mathematiques",philo:"philosophie",eco:
 const EXPAND=t=>ALIAS[t]||t;
 const q=document.getElementById("q"),c=document.getElementById("c"),l=document.getElementById("l");
 let INDEX=[];
-fetch("search-index.json").then(r=>r.json()).then(d=>{INDEX=d;run();}).catch(()=>{c.textContent="Index de recherche indisponible";});
+fetch("search-index.json?v=5be420512b0f").then(r=>r.json()).then(d=>{INDEX=d;run();}).catch(()=>{c.textContent="Index de recherche indisponible";});
 function esc(s){const d=document.createElement("div");d.textContent=s;return d.innerHTML;}
 function hl(t,tokens){
   let out=esc(t);
