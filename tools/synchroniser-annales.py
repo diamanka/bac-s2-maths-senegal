@@ -634,12 +634,17 @@ def main():
 </style>'''
         if 'id="annales-reflow"' not in h:
             h=h.replace('</head>',responsive+'\n</head>',1)
+        is_philo_l2=(s,m)==('l2','philosophie')
+        if is_philo_l2:
+            # La liste principale contient les mêmes sujets, corrections et suppléments.
+            h=re.sub(r'<!-- Début catalogue PDF -->.*?<!-- Fin catalogue PDF -->','',h,count=1,flags=re.S)
+            h=re.sub(r'^var G=.*?;$',lambda q:q[0].replace('var G=Number(', 'var G=(new URLSearchParams(location.search).get("g")==="all")?"all":Number(',1),h,count=1,flags=re.M)
         if '// Annales : interface commune' in h:
             a0=h.index('// Annales : interface commune'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries))+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2)+h[b0:]
         else:
             a0=h.index('function L()'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries))+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2)+h[b0:]
         if 'id="pt-ann"' in h:
             h=re.sub(r"^  h\+='<div class=\"secs\"'?.*?\[\[\"ann\",\"📄 Annales du Bac\"\]\]\.map.*?\n",'',h,flags=re.M)
         write(p,with_assets(p,h))
@@ -796,26 +801,22 @@ def main():
     h=re.sub(r'(<a class="back"[^>]*>.*?</a>).*?</main>',lambda m:m[1]+block+'</main>',h,count=1,flags=re.S)
     h=re.sub(r'(<header>.*?<p>).*?(</p>)',r'\1Sujets et corrigés du baccalauréat du Sénégal\2',h,count=1,flags=re.S)
     write(p,with_assets(p,h))
-    for p,s,m in [(Path(f'{s}/maths/index.html'),s,'maths') for s in ('s1','s2')]+[(Path('l2/philosophie/index.html'),'l2','philosophie')]:
+    for s in ('s1','s2'):
+        p=Path(f'{s}/maths/index.html')
+        m='maths'
         h=read(p)
-        c=f'<details class="annales-catalogue" style="margin:1rem 0"><summary>Sujets et corrigés PDF</summary>{cards(p,{(s,m):records.get((s,m),[])})}</details>'
-        if s in ('s1','s2'):
-            # Une seule interface Annales, comme dans les deux catalogues.
-            c='<h2>Sujets et corrigés</h2>'+cards(p,{(s,m):panel[s][s,m]},maths=True)
-            h=re.sub(r'  h\+="<section class=\\"annales-catalogue[^\n]*\n','',h,count=1)
-            block='  // Début catalogue PDF\n  h+='+json.dumps(c,ensure_ascii=False)+';\n  // Fin catalogue PDF\n'
-            if '  // Début catalogue PDF\n' in h:
-                h=re.sub(r'  // Début catalogue PDF\n.*?  // Fin catalogue PDF\n',lambda _:block,h,count=1,flags=re.S)
-                h=re.sub(r"^  h\+='<iframe id=\"annf\".*?\n",'',h,flags=re.M)
-            else:
-                h=re.sub(r"^  h\+='<iframe id=\"annf\".*?\n",lambda _:block,h,count=1,flags=re.M)
-            h=re.sub(r'^window\.fitF=.*?\n','',h,flags=re.M)
-            if 'id="maths-retour"' not in h:
-                h=h.replace('<main id="app"></main>','<nav class="ann-maths-nav" aria-label="Retour à la série"><a class="back" id="maths-retour" href="../">← Matières de la série '+label(s)+'</a></nav><main id="app"></main>',1)
+        # Une seule interface Annales, comme dans les deux catalogues.
+        c='<h2>Sujets et corrigés</h2>'+cards(p,{(s,m):panel[s][s,m]},maths=True)
+        h=re.sub(r'  h\+="<section class=\\"annales-catalogue[^\n]*\n','',h,count=1)
+        block='  // Début catalogue PDF\n  h+='+json.dumps(c,ensure_ascii=False)+';\n  // Fin catalogue PDF\n'
+        if '  // Début catalogue PDF\n' in h:
+            h=re.sub(r'  // Début catalogue PDF\n.*?  // Fin catalogue PDF\n',lambda _:block,h,count=1,flags=re.S)
+            h=re.sub(r"^  h\+='<iframe id=\"annf\".*?\n",'',h,flags=re.M)
         else:
-            h=re.sub(r'<section class="annales-catalogue".*?</div></section>','',h,count=1,flags=re.S)
-            h=re.sub(r'<!-- Début catalogue PDF -->.*?<!-- Fin catalogue PDF -->','',h,count=1,flags=re.S)
-            h=h.replace('</main>','<!-- Début catalogue PDF -->'+c+'<!-- Fin catalogue PDF --></main>',1)
+            h=re.sub(r"^  h\+='<iframe id=\"annf\".*?\n",lambda _:block,h,count=1,flags=re.M)
+        h=re.sub(r'^window\.fitF=.*?\n','',h,flags=re.M)
+        if 'id="maths-retour"' not in h:
+            h=h.replace('<main id="app"></main>','<nav class="ann-maths-nav" aria-label="Retour à la série"><a class="back" id="maths-retour" href="../">← Matières de la série '+label(s)+'</a></nav><main id="app"></main>',1)
         write(p,with_assets(p,h))
     # La recherche publie les mêmes matières et années que les catalogues,
     # tout en conservant ses entrées indépendantes (fiches, exercices, corrigés).
@@ -876,7 +877,7 @@ def main():
     print(f'{len(config)} pages matière ; {len(panel)} séries ; {len(year_index)} années ; {len(paths)} PDF ; {len(exact)} couples exacts ; {len(mismatches)} couples homonymes écartés')
 
 
-def interface(old, editions=False, supplements=False, series_notes=False):
+def interface(old, editions=False, supplements=False, series_notes=False, all_groups=False):
     # Conserver fiches/exercices et leurs contenus ; remplacer seulement le rendu des annales.
     if '// Onglets pédagogiques conservés' in old:
         start=old.index('// Onglets pédagogiques conservés')+len('// Onglets pédagogiques conservés\n')
@@ -923,6 +924,18 @@ function show(e){
 }
 home();
 '''
+    if all_groups:
+        rendered = rendered.replace(
+            "return groupKey(e.g)===groupKey(G)", "return G==='all'||groupKey(e.g)===groupKey(G)",
+        ).replace(
+            '["1","2","r","0"].filter(function(g){return DATA[SER].some',
+            '["all","1","2","r","0"].filter(function(g){return g==="all"||DATA[SER].some',
+        ).replace(
+            "(g==='r'?'Remplacement':GROUPS[g])", "(g==='all'?'Tous les groupes':g==='r'?'Remplacement':GROUPS[g])",
+        ).replace(
+            "var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';",
+            "var meta=G==='all'||groupKey(e.g)==='r'?GROUPS[e.g]:'';",
+        )
     if editions:
         rendered = rendered.replace(
             "    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';",
