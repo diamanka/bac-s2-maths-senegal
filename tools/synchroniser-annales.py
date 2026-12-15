@@ -443,6 +443,20 @@ def main():
                     scans[series,'maths'].append({'y':y,'g':g,'scan':f'sujets.html?ser={series}&g={g}&y={y}','scan_c':bool(n['c']),
                         'imgs':[[str(folder/f'{k}{i}.jpg') for i in range(1,n[k]+1)] for k in ('s','c')],
                         'scan_note':e.get('n','') if re.search(r'non officiel|esquisse',e.get('n',''),re.I) else ''})
+    # Figures d’aide pour les épreuves dont le sujet et le corrigé sont
+    # déjà conservés comme scans (pas de PDF du sujet dupliqué).
+    for r in json.loads(read('tools/corriges-scans-illustres.json')):
+        for p,h in {**r['images'],**r['images_corrige'],r['corrige']:r['corrige_sha256']}.items():
+            assert hashlib.sha256(Path(p).read_bytes()).hexdigest()==h,p
+        illustration=read(r['path'])
+        assert '<figure' in illustration and '<svg' in illustration,r['path']
+        for serie in r['series']:
+            found=[e for e in scans[serie,r['matiere']] if
+                   (e['y'],e['g'],e['scan'])==(r['annee'],r['groupe'],r['scan'])
+                   and e['imgs'][0]==list(r['images']) and e['imgs'][1]==list(r['images_corrige'])]
+            assert len(found)==1,(serie,r['scan'])
+            found[0].setdefault('documents',[]).append(dict(
+                href=r['path'],label='Voir les figures du corrigé (HTML)',type='illustration'))
     # Fusion : l'état déjà publié dans les pages matière (corrigés PDF groupés, liens externes,
     # notes) ne doit jamais disparaître quand l'inventaire est reconstruit.
     def rootrel(page,target):
