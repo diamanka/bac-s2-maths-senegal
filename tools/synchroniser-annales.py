@@ -721,7 +721,8 @@ def main():
             doc=dict(href=r['illustration'],label=r.get('libelle','Version illustrée du corrigé (HTML)'),type='illustration')
             if doc not in e.setdefault('documents',[]):e['documents'].append(doc)
     # Nouveaux corrigés rédigés : ne jamais remplacer ou compléter automatiquement
-    # un corrigé existant. Rattacher uniquement l'épreuve exacte, dans toutes
+    # un corrigé existant, sauf déplacement explicite d’un PDF externe vérifié
+    # vers les références. Rattacher uniquement l’épreuve exacte, dans toutes
     # ses séries préexistantes, sans créer de nouvelle fiche.
     for r in nouveaux_rediges:
         assert meta[r['sujet']][0] == r['empreinte'], r['sujet']
@@ -733,6 +734,18 @@ def main():
             for e in entries:
                 if e['y'] != r['annee'] or e['g'] not in (r['groupe'], r.get('groupe_source', r['groupe'])): continue
                 if e.get('s') not in meta or meta[e['s']][0] != r['empreinte']: continue
+                ref=r.get('reference_externe')
+                if ref:
+                    # Autorisation de conserver l’ancien PDF externe en référence.
+                    # Refuser tout autre corrigé, et garder la règle régénérable.
+                    uref=urlsplit(ref)
+                    assert uref.scheme=='https' and uref.hostname and not (uref.username or uref.password) and uref.path, ref
+                    assert e.get('c') in (None, ref), (serie, r['sujet'], e.get('c'))
+                    if e.get('c') == ref:
+                        for k in ('c','cn','aide'):
+                            e.pop(k,None)
+                    doc=dict(href=ref,label='Corrigé externe de référence (PDF)')
+                    if doc not in e.setdefault('documents',[]): e['documents'].append(doc)
                 assert not any(e.get(k) for k in ('c', 'scan_c', 'corrige_images', 'alternatives')), (serie, r['sujet'], e)
                 assert e.get('cl') in (None, r['corrige']), (serie, r['sujet'], e['cl'])
                 assert e.get('sujet_extrait', e['s']) == r['sujet_affiche'], (serie, r['sujet'])
