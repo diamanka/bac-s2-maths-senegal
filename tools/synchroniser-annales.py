@@ -636,6 +636,12 @@ def main():
         assert meta[r['original']][0]==r['empreinte'],r['original']
         for k in ('sujet','corrige'):
             assert hashlib.sha256(Path(r[k]).read_bytes()).hexdigest()==r[k+'_sha256'],r[k]
+        aliases_corriges={r['corrige'],r.get('ancien_corrige')}
+        for alias in r.get('corriges_equivalents',()):
+            assert hashlib.sha256(Path(alias['path']).read_bytes()).hexdigest()==alias['sha256'],alias['path']
+            aliases_corriges.add(alias['path'])
+        a_retirer=r.get('corrige_a_retirer')
+        if a_retirer: assert hashlib.sha256(Path(a_retirer).read_bytes()).hexdigest()==r['empreinte_corrige_a_retirer'],a_retirer
         seen=set()
         for (serie,matiere),es in records.items():
             if matiere!='anglais': continue
@@ -643,7 +649,7 @@ def main():
                 if e['y']!=r['annee'] or e['g']!=r['groupe'] or e.get('s') not in meta or meta[e['s']][0]!=r['empreinte']: continue
                 seen.add(serie)
                 e['sujet_extrait']=r['sujet']
-                e['corrige_extrait']=r['corrige']
+                e['corrige_extrait']=e.get('c') if e.get('c') in {d['path'] for d in r.get('corriges_equivalents',())} else r['corrige']
                 supplements=e.setdefault('documents',[])
                 original=dict(href=r['original'],label='PDF d’origine (sujet et corrigé)')
                 if original not in supplements: supplements.append(original)
@@ -653,9 +659,9 @@ def main():
                         e.pop('c',None)
                         e.pop('aide',None)
                         e.pop('cn',None)
-                    elif e['c']==r.get('ancien_corrige'):
+                    elif e['c'] in aliases_corriges or e['c']==a_retirer:
                         doc=dict(href=e['c'],label='Autre version du corrigé')
-                        if e['c']!=r['corrige'] and doc not in supplements: supplements.append(doc)
+                        if e['c']==r.get('ancien_corrige') and e['c']!=e['corrige_extrait'] and doc not in supplements: supplements.append(doc)
                         e.pop('c',None)
                         e.pop('aide',None)
                         e.pop('cn',None)
