@@ -15,7 +15,13 @@
 .home-pill.search-pill{background:#00853f}
 .home-pill.search-pill:hover{background:#006b33}
 :root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}
-</style><link rel="stylesheet" href="document.css"><script defer src="document.js"></script></head>
+</style><link rel="stylesheet" href="document.css"><script defer src="document.js"></script><style id="figures-pedagogiques">
+figure.figure-pedagogique{margin:1.35rem auto;max-width:37rem;text-align:center;padding:.7rem;border:1px solid #9aacc3;border-radius:.75rem;break-inside:avoid}
+.figure-pedagogique svg{display:block;width:100%;height:auto;margin:auto;background:#fff;border-radius:.45rem}
+.figure-pedagogique figcaption{font-size:.94rem;line-height:1.45;margin:.6rem 0 0;text-align:left}
+@media print{figure.figure-pedagogique{max-width:27rem;break-inside:avoid}}
+</style>
+</head>
 <body><header><div><p class="kicker">Baccalauréat du Sénégal · S2-S2A-S4-S5 · 2026 · 2e groupe</p><h1>Mathématiques — Corrigé</h1><nav class="navigation" aria-label="Navigation"><a class="back" href="../s2/maths/">← Retour aux annales S2</a><a href="../maths/s2/2026_g2_sujet.pdf">Consulter le sujet original</a></nav></div></header>
 <main><p class="avis"><strong>NON OFFICIEL</strong> · Proposition rédigée par une IA, non relue par un enseignant. Calculs vérifiés par ordinateur. Code de l’épreuve : 2026GS26NB0132.</p>
 <section class="solution"><h2>Exercice 1 (10 points) — QCM justifié</h2>
@@ -54,6 +60,18 @@ Le nombre √3 étant réel strictement positif, le point B est l'image de A par
 <strong>z′ = i·z + a(1 − i)</strong>.</p>
 <p><strong>4.b</strong> Le point C a pour affixe ā, donc d = i·ā + a(1 − i) = a + i(ā − a).
 Or a = √3/2 + i/2, donc ā − a = −2i × Im(a) = −2i × (1/2) = −i.
-Par conséquent i(ā − a) = i × (−i) = 1, et <strong>d = a + 1</strong>.</p></section>
+Par conséquent i(ā − a) = i × (−i) = 1, et <strong>d = a + 1</strong>.</p>
+<figure class="figure-pedagogique" id="illustration-homothetie-rotation"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 282" role="img" aria-label="Homothétie de centre O et rotation de centre A" font-family="system-ui,sans-serif" fill="#162844"><title>Homothétie de centre O et rotation de centre A</title><desc>O, A et B appartiennent à la même demi-droite. Le segment AC est vertical vers le bas. Sa rotation de plus 90 degrés autour de A donne AD, horizontal vers la droite. AC et AD ont la même longueur.</desc><rect width="380" height="282" rx="12" fill="#fff"/>
+<defs><marker id="complexe-fleche" orient="auto" markerWidth="7" markerHeight="7" refX="5.8" refY="3.5"><path d="M0 0L7 3.5 0 7Z" fill="#793693"/></marker></defs>
+<path d="M22 164H362M42 245V34" fill="none" stroke="#233955" stroke-width="1.5"/>
+<text x="332" y="185" font-size="13">Réel</text><text x="19" y="25" font-size="13">Imaginaire</text>
+<path d="M42 164 L231.00 54.88" stroke="#23705a" stroke-width="3"/>
+<path d="M151.12 227.00V101.00 H277.12" stroke="#793693" stroke-width="1.7" fill="none" stroke-dasharray="6 4"/>
+<path d="M151.12 227.00 A126 126 0 0 0 276.72 110.00" stroke="#793693" stroke-width="2.8" fill="none" marker-end="url(#complexe-fleche)"/>
+<path d="M151.12 116.00h15v-15" stroke="#793693" fill="none" stroke-width="1.7"/>
+<text x="221" y="251" fill="#642e81" font-size="14">Rotation +90°</text>
+<text x="66" y="49" fill="#19654e" font-size="14">O, A et B alignés</text>
+<text x="25" y="184" font-size="15" font-weight="700">O</text><circle cx="151.12" cy="101.00" r="5" fill="#184e99" stroke="#fff" stroke-width="1.5"/><text x="132.12" y="94.00" font-size="16" font-weight="700">A</text><circle cx="231.00" cy="54.88" r="5" fill="#184e99" stroke="#fff" stroke-width="1.5"/><text x="240.00" y="54.88" font-size="16" font-weight="700">B</text><circle cx="151.12" cy="227.00" r="5" fill="#184e99" stroke="#fff" stroke-width="1.5"/><text x="134.12" y="247.00" font-size="16" font-weight="700">C</text><circle cx="277.12" cy="101.00" r="5" fill="#184e99" stroke="#fff" stroke-width="1.5"/><text x="287.12" y="95.00" font-size="16" font-weight="700">D</text></svg><figcaption><strong>Deux transformations.</strong> L’homothétie place B sur la demi-droite [OA), à √3 fois la distance OA. La rotation de centre A envoie C sur D : un quart de tour dans le sens direct fait passer le segment vertical AC à l’horizontale vers la droite.</figcaption></figure>
+</section>
 </main><span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span><style>:root[data-theme="dark"]{color-scheme:dark}.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#dbe1ee);background:var(--card,#fff);color:inherit;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}.th-toggle:hover{filter:brightness(1.07)}</style><button class="th-toggle" type="button" aria-label="Basculer le theme clair / sombre" title="Basculer clair / sombre">◐</button>
 </body></html>
