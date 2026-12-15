@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="code-epreuve" content="15 G 18 A 01 (1er groupe)"><title>Sciences physiques S1-S3 — 1er groupe 2015 — corrigé rédigé</title><link rel="stylesheet" href="document.css"><script defer src="document.js"></script></head>
+<body><main>
+<div class="doc-bandeau"><b>Sciences physiques — corrigé rédigé (non officiel)</b><span>Séries : S1 · S1A · S3</span><span>Session normale 2015 — 1er groupe</span><span>Code 15 G 18 A 01</span></div>
+<p>Corrigé rédigé des cinq exercices, établi par nos soins à partir du sujet officiel. Il n’est pas le corrigé de l’Office du Baccalauréat. Les valeurs de la figure 1 sont lues sur le graphe, avec une incertitude d’environ ±0,2 mL ; les anomalies de l’énoncé sont signalées dans le texte et récapitulées à la fin.</p>
+
+<section class="ex" id="ex1"><h2>Exercice 1 — Cinétique de la décomposition de l’eau oxygénée (3 points)</h2>
+<p class="q">1.1 Relation entre C, V₁ et V₀</p>
+<div class="rep"><p>À l’équivalence, le permanganate versé, de quantité n(MnO₄⁻) = C₁·V₁, a réagi avec tout le peroxyde d’hydrogène du prélèvement de volume V₀, de quantité n(H₂O₂) = C·V₀. D’après les coefficients de l’équation (2 MnO₄⁻ pour 5 H₂O₂) :</p>
+<p class="formule">n(MnO₄⁻) / n(H₂O₂) = 2 / 5 &nbsp;⇒&nbsp; C₁·V₁ / (C·V₀) = 2 / 5 &nbsp;⇒&nbsp; <span class="res">C = 5·C₁·V₁ / (2·V₀)</span></p>
+<p>Avec C₁ = 2,0·10⁻² mol·L⁻¹ et V₀ = 10 mL, on obtient <span class="formule">C = 5,0·10⁻³ · V₁</span> (C en mol·L⁻¹, V₁ en mL). À t = 0, V₁ = 18 mL donne C₀ ≈ 0,090 mol·L⁻¹.</p></div>
+
+<figure class="schema"><svg viewBox="0 0 640 350" role="img" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="12">
+<!-- axes -->
+<line x1="60" y1="300" x2="600" y2="300" stroke="#222" stroke-width="1.5"/>
+<line x1="60" y1="300" x2="60" y2="30" stroke="#222" stroke-width="1.5"/>
+<polygon points="600,300 592,296 592,304" fill="#222"/>
+<polygon points="60,30 56,38 64,38" fill="#222"/>
+<!-- grille légère -->
+<g stroke="#e4e4e4" stroke-width="1">
+<line x1="60" y1="248" x2="600" y2="248"/><line x1="60" y1="196" x2="600" y2="196"/><line x1="60" y1="144" x2="600" y2="144"/><line x1="60" y1="92" x2="600" y2="92"/>
+<line x1="143" y1="300" x2="143" y2="30"/><line x1="226" y1="300" x2="226" y2="30"/><line x1="310" y1="300" x2="310" y2="30"/><line x1="393" y1="300" x2="393" y2="30"/><line x1="476" y1="300" x2="476" y2="30"/><line x1="560" y1="300" x2="560" y2="30"/>
+</g>
+<!-- graduations -->
+<g fill="#333" text-anchor="middle">
+<text x="60" y="316">0</text><text x="143" y="316">10</text><text x="226" y="316">20</text><text x="310" y="316">30</text><text x="393" y="316">40</text><text x="476" y="316">50</text><text x="560" y="316">60</text>
+</g>
+<g fill="#333" text-anchor="end">
+<text x="52" y="304">0</text><text x="52" y="252">4</text><text x="52" y="200">8</text><text x="52" y="148">12</text><text x="52" y="96">16</text><text x="52" y="44">20</text>
+</g>
+<text x="600" y="334" text-anchor="end">t (min)</text>
+<text x="66" y="22">V₁ (mL)</text>
+<!-- courbe V1(t) -->
+<polyline fill="none" stroke="#1f5fa8" stroke-width="2.5" points="60,66 101,105 143,134 185,157 227,177 268,196 352,217 393,228 477,240 560,253"/>
+<!-- points expérimentaux -->
+<g fill="#c0392b"><circle cx="101" cy="105" r="3"/><circle cx="143" cy="134" r="3"/><circle cx="185" cy="157" r="3"/><circle cx="227" cy="177" r="3"/><circle cx="268" cy="196" r="3"/><circle cx="352" cy="217" r="3"/><circle cx="393" cy="228" r="3"/><circle cx="477" cy="240" r="3"/><circle cx="560" cy="253" r="3"/></g>
+<!-- tangente à t = 0 -->
+<line x1="60" y1="66" x2="160" y2="160" stroke="#e67e22" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="168" y="172" fill="#e67e22">tangente en t = 0 : pente ≈ −0,6 mL·min⁻¹</text>
+<!-- construction du t1/2 -->
+<line x1="60" y1="183" x2="248" y2="183" stroke="#2e8b57" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="248" y1="183" x2="248" y2="300" stroke="#2e8b57" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="248" cy="183" r="4" fill="#2e8b57"/>
+<text x="252" y="290" fill="#2e8b57">t½ ≈ 22,5 min</text>
+<text x="64" y="178" fill="#2e8b57">V₁ = 9 mL</text>
+</svg>
+<figcaption>Figure A — Exploitation du graphe V₁(t) : tangente à l’origine (vitesse initiale) et construction du temps de demi-réaction t½ (V₁ tombe de 18 à 9 mL).</figcaption></figure>
+
+<p class="q">1.2.1 Vitesse volumique de disparition</p>
+<div class="rep"><p>La vitesse volumique de disparition de l’eau oxygénée est <span class="res">v(t) = − dC/dt</span> (en mol·L⁻¹·min⁻¹).</p>
+<p>D’après 1.1, C = 5,0·10⁻³·V₁, donc :</p>
+<p class="formule">v(t) = −(5·C₁ / (2·V₀)) · dV₁/dt = <span class="res">−5,0·10⁻³ · dV₁/dt</span></p>
+<p>La dérivée dV₁/dt est la pente de la tangente à la courbe de la figure A ; elle est négative, donc v(t) est positive.</p></div>
+
+<p class="q">1.2.2 Vitesses aux instants t₀ = 0 et t₁</p>
+<div class="rep"><p>En t₀ = 0, la tangente passe de 18 mL à environ 15 mL en 5 min : dV₁/dt ≈ −0,6 mL·min⁻¹. D’où :</p>
+<p class="formule">v(0) ≈ 5,0·10⁻³ × 0,6 = <span class="res">3,0·10⁻³ mol·L⁻¹·min⁻¹</span></p>
+<p>Pour l’instant t₁ (voir la remarque n°1 : l’énoncé écrit « 25 s », mais l’axe du graphe est en minutes ; on prend donc t₁ = 25 min, où V₁ ≈ 8,0 mL), la pente de la tangente vaut environ −0,22 mL·min⁻¹ :</p>
+<p class="formule">v(25 min) ≈ 5,0·10⁻³ × 0,22 = <span class="res">1,1·10⁻³ mol·L⁻¹·min⁻¹</span></p>
+<p>La vitesse diminue au cours du temps parce que la concentration en H₂O₂ diminue : la vitesse est proportionnelle à C (question 1.2.3).</p></div>
+
+<p class="q">1.2.3 Expression de C(t)</p>
+<div class="rep"><p>On écrit v = k·C et v = −dC/dt, donc dC/dt = −k·C. Séparation des variables : dC/C = −k·dt, soit ln C = −k·t + ln C₀. Ainsi :</p>
+<p class="formule"><span class="res">C(t) = C₀ · e^(−k·t)</span></p></div>
+
+<p class="q">1.2.4 Constante k</p>
+<div class="rep"><p>Pour t = t½, C = C₀/2, donc e^(−k·t½) = 1/2 et <span class="formule">k = ln 2 / t½</span>.</p>
+<p>Le graphe donne t½ ≈ 22,5 min (V₁ = 9,0 mL), d’où <span class="res">k ≈ 0,693 / 22,5 ≈ 3,1·10⁻² min⁻¹</span>.</p>
+<p>Vérification : à t = 60 min, V₁ = 3,6 mL, soit C(60)/C₀ = 0,2 ; on trouve k = ln 5 / 60 ≈ 2,7·10⁻² min⁻¹. L’écart reste compatible avec la précision de lecture du graphe.</p></div>
+
+<p class="q">1.2.5 Temps de demi-réaction</p>
+<div class="rep"><p>Le temps de demi-réaction est le temps au bout duquel la moitié de l’eau oxygénée initiale a disparu, c’est-à-dire V₁ = V₁(0)/2 = 9 mL :</p>
+<p class="formule"><span class="res">t½ ≈ 22 à 23 min (≈ 22,5 min)</span></p></div>
+</section>
+
+<section class="ex" id="ex2"><h2>Exercice 2 — La tyrosine (3 points)</h2>
+<p class="q">2.1 Formule brute de la tyrosine</p>
+<div class="rep"><p>Carbone : le CO₂ contient tout le carbone. n(CO₂) = 1,42 / 44 = 3,23·10⁻² mol, donc m(C) = 3,23·10⁻² × 12 = 0,387 g.</p>
+<p>Hydrogène : l’eau contient tout l’hydrogène. n(H₂O) = 0,354 / 18 = 1,97·10⁻² mol, donc n(H) = 3,93·10⁻² mol et m(H) = 0,0396 g.</p>
+<p class="formule">%C = 0,387 / 0,648 = <span class="res">59,8 %</span> &nbsp;; &nbsp;%H = 0,0396 / 0,648 = <span class="res">6,1 %</span></p>
+<p>Azote (un seul atome) : %N = 14 / 181 = 7,7 %. Oxygène : %O = 100 − 59,8 − 6,1 − 7,7 = 26,4 %.</p>
+<p>Nombres d’atomes dans M = 181 g·mol⁻¹ : C : 0,598 × 181 / 12 = 9 ; H : 0,061 × 181 / 1 = 11 ; N : 1 ; O : 0,264 × 181 / 16 = 3.</p>
+<p class="formule">Formule brute : <span class="res">C₉H₁₁NO₃</span> (M = 9×12 + 11 + 14 + 3×16 = 181 g·mol⁻¹ ✓)</p></div>
+
+<p class="q">2.2 Groupe fonctionnel caractéristique des acides α-aminés</p>
+<div class="rep"><p>Le groupe caractéristique est l’ensemble <span class="res">–CH(NH₂)–COOH</span> : un groupe amine (–NH₂) porté par le carbone voisin du groupe carboxyle (–COOH). C’est le carbone en position α qui porte ces deux fonctions.</p></div>
+
+<p class="q">2.3.1 Chiralité et représentations de Fischer</p>
+<div class="rep"><p>Le carbone en α porte quatre substituants différents : –H, –NH₂, –COOH et –CH₂–C₆H₄–OH. Il est asymétrique, donc la molécule est chirale.</p></div>
+<figure class="schema"><svg viewBox="0 0 400 210" role="img" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="13">
+<!-- L -->
+<g stroke="#222" stroke-width="2">
+<line x1="100" y1="45" x2="100" y2="165"/><line x1="40" y1="105" x2="160" y2="105"/>
+</g>
+<g fill="#222" text-anchor="middle"><text x="100" y="30">COOH</text><text x="100" y="186">CH₂–C₆H₄–OH</text><text x="26" y="110">H₂N</text><text x="180" y="110">H</text>
+<text x="100" y="206" font-weight="bold">Configuration L</text></g>
+<!-- D -->
+<g stroke="#222" stroke-width="2">
+<line x1="300" y1="45" x2="300" y2="165"/><line x1="240" y1="105" x2="360" y2="105"/>
+</g>
+<g fill="#222" text-anchor="middle"><text x="300" y="30">COOH</text><text x="300" y="186">CH₂–C₆H₄–OH</text><text x="240" y="110">H</text><text x="374" y="110">H₂N</text>
+<text x="300" y="206" font-weight="bold">Configuration D</text></g>
+</svg>
+<figcaption>Représentations de Fischer des configurations L et D de la tyrosine : liaisons horizontales vers l’observateur, liaisons verticales vers l’arrière. Les deux configurations sont images l’une de l’autre dans un miroir.</figcaption></figure>
+
+<p class="q">2.3.2 Forme amphion</p>
+<div class="rep"><p>En solution aqueuse, la tyrosine existe sous forme d’amphion (ion dipolaire) :</p>
+<p class="formule">⁺H₃N–CH(CH₂–C₆H₄–OH)–COO⁻</p>
+<p>Couples acide/base associés : <span class="formule">⁺H₃N–CH(R)–COOH / ⁺H₃N–CH(R)–COO⁻</span> (pKa₁ = 2,2) et <span class="formule">⁺H₃N–CH(R)–COO⁻ / H₂N–CH(R)–COO⁻</span> (pKa₂ = 9,1), avec R = CH₂–C₆H₄–OH.</p></div>
+
+<p class="q">2.3.3 Relation entre pHi, pKa₁ et pKa₂ ; valeur pour la tyrosine</p>
+<div class="rep"><p>Notons H₂A⁺ la forme cationique, HA± l’amphion et A⁻ la forme anionique. Les deux constantes sont :</p>
+<p class="formule">Ka₁ = [H₃O⁺][HA±] / [H₂A⁺] &nbsp;; &nbsp;Ka₂ = [H₃O⁺][A⁻] / [HA±]</p>
+<p>Leur produit donne Ka₁·Ka₂ = [H₃O⁺]² · [A⁻] / [H₂A⁺]. Au point isoélectrique, [H₂A⁺] = [A⁻] (pas de charge nette), donc [H₃O⁺]² = Ka₁·Ka₂, soit :</p>
+<p class="formule"><span class="res">pHi = (pKa₁ + pKa₂) / 2</span></p>
+<p class="formule">pHi = (2,2 + 9,1) / 2 = <span class="res">5,65 ≈ 5,7</span></p></div>
+<figure class="schema"><svg viewBox="0 0 560 150" role="img" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="12">
+<line x1="40" y1="80" x2="540" y2="80" stroke="#222" stroke-width="1.6"/>
+<polygon points="540,80 532,76 532,84" fill="#222"/>
+<g fill="#333" text-anchor="middle">
+<text x="40" y="98">0</text><text x="124" y="98">2</text><text x="207" y="98">4</text><text x="290" y="98">6</text><text x="374" y="98">8</text><text x="457" y="98">10</text><text x="540" y="98">12</text>
+</g>
+<text x="546" y="84">pH</text>
+<!-- domaines -->
+<rect x="40" y="30" width="92" height="36" fill="#f4d6c9"/>
+<rect x="132" y="30" width="287" height="36" fill="#cfe7d4"/>
+<rect x="419" y="30" width="121" height="36" fill="#d4e3f5"/>
+<text x="86" y="52" text-anchor="middle">H₂A⁺</text>
+<text x="275" y="52" text-anchor="middle">amphion HA± (forme prédominante)</text>
+<text x="479" y="52" text-anchor="middle">A⁻</text>
+<!-- pKa et pHi -->
+<line x1="132" y1="24" x2="132" y2="80" stroke="#c0392b" stroke-dasharray="4 3"/>
+<line x1="419" y1="24" x2="419" y2="80" stroke="#c0392b" stroke-dasharray="4 3"/>
+<line x1="275" y1="20" x2="275" y2="80" stroke="#1f5fa8" stroke-width="2"/>
+<text x="132" y="16" text-anchor="middle" fill="#c0392b">pKa₁ = 2,2</text>
+<text x="419" y="16" text-anchor="middle" fill="#c0392b">pKa₂ = 9,1</text>
+<text x="275" y="136" text-anchor="middle" fill="#1f5fa8" font-weight="bold">pHi = 5,65</text>
+</svg>
+<figcaption>Diagramme de prédominance de la tyrosine en fonction du pH : le pH du point isoélectrique se situe au milieu entre les deux pKa, où l’amphion domine.</figcaption></figure>
+</section>
+
+<section class="ex" id="ex3"><h2>Exercice 3 — Mouvement d’un projectile (4 points)</h2>
+<p class="q">3.1.1 Forces et accélération</p>
+<div class="rep"><p>L’air est négligé : le projectile n’est soumis qu’à son poids <span class="formule">P = m·g</span>. Le théorème du centre d’inertie donne <span class="formule">a = g</span>, vecteur vertical dirigé vers le bas. Ses composantes sont aₓ = 0 et a_y = −g.</p></div>
+
+<p class="q">3.1.2 Vecteur vitesse et vecteur position</p>
+<div class="rep"><p>Par intégration, en tenant compte de v₀ = (v₀·cos α ; v₀·sin α) à t = 0 et de OM₀ = H·j :</p>
+<p class="formule">v(t) : &nbsp;vₓ = v₀·cos α &nbsp;; &nbsp;v_y = v₀·sin α − g·t</p>
+<p class="formule">OM(t) : &nbsp;x = v₀·cos α · t &nbsp;; &nbsp;y = H + v₀·sin α · t − ½·g·t²</p></div>
+
+<figure class="schema"><svg viewBox="0 0 640 350" role="img" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="12">
+<!-- repère -->
+<line x1="60" y1="300" x2="610" y2="300" stroke="#222" stroke-width="1.4"/>
+<polygon points="610,300 602,296 602,304" fill="#222"/>
+<line x1="60" y1="300" x2="60" y2="40" stroke="#222" stroke-width="1.4"/>
+<polygon points="60,40 56,48 64,48" fill="#222"/>
+<text x="598" y="292">x</text><text x="66" y="48">y</text><text x="48" y="318">O</text>
+<!-- mer -->
+<rect x="60" y="300" width="500" height="6" fill="#9ec9e8"/>
+<text x="572" y="296" fill="#1f5fa8">niveau de la mer</text>
+<!-- trajectoire (échelle verticale exagérée) -->
+<polyline fill="none" stroke="#c0392b" stroke-width="2.4" points="60,208.6 110,149.9 160,106.6 210,78.3 260,64.7 310,66.4 360,83 410,114.7 460,161.3 510,223.1 560,300"/>
+<!-- cible -->
+<line x1="560" y1="300" x2="560" y2="282" stroke="#222" stroke-width="3"/>
+<circle cx="560" cy="282" r="5" fill="#2e8b57"/>
+<text x="566" y="276" fill="#2e8b57" font-weight="bold">C</text>
+<!-- hauteur H -->
+<line x1="60" y1="208.6" x2="60" y2="300" stroke="#555" stroke-dasharray="4 3"/>
+<line x1="50" y1="208.6" x2="70" y2="208.6" stroke="#555"/>
+<text x="20" y="254" fill="#555">H = 80 m</text>
+<circle cx="60" cy="208.6" r="4" fill="#c0392b"/><text x="66" y="200" fill="#c0392b">M₀</text>
+<!-- vitesse initiale -->
+<line x1="60" y1="208.6" x2="104" y2="180.6" stroke="#222" stroke-width="2"/>
+<polygon points="104,180.6 96,181 100,188" fill="#222"/>
+<text x="106" y="176">v₀</text>
+<path d="M 92 208.6 A 32 32 0 0 0 88 192" fill="none" stroke="#222"/>
+<text x="96" y="200">α</text>
+<!-- sommet -->
+<line x1="260" y1="64.7" x2="260" y2="300" stroke="#999" stroke-dasharray="2 4"/>
+<circle cx="260" cy="64.7" r="3.5" fill="#c0392b"/>
+<text x="268" y="62" fill="#c0392b">hₘ ≈ 207 m</text>
+<!-- distance D -->
+<line x1="60" y1="330" x2="560" y2="330" stroke="#222"/>
+<line x1="60" y1="324" x2="60" y2="336" stroke="#222"/><line x1="560" y1="324" x2="560" y2="336" stroke="#222"/>
+<text x="296" y="346" text-anchor="middle">D = 1 km (OC = D)</text>
+</svg>
+<figcaption>Trajectoire du projectile lancé de M₀ (à H = 80 m) avec l’angle α = 30°, passant par la cible C située sur la mer à la distance D. Schéma non à l’échelle : l’échelle verticale est exagérée pour faire apparaître la trajectoire.</figcaption></figure>
+
+<p class="q">3.1.3 a) Temps de vol jusqu’à C</p>
+<div class="rep"><p>Au point C, x = D = v₀·cos α · t₁, d’où :</p>
+<p class="formule"><span class="res">t₁ = D / (v₀·cos α)</span></p></div>
+
+<p class="q">3.1.3 b) Expression de v₀ et valeur numérique</p>
+<div class="rep"><p>C est atteint lorsque y(t₁) = 0 :</p>
+<p class="formule">H + D·tan α − g·D² / (2·v₀²·cos² α) = 0</p>
+<p class="formule">v₀ = √[ g·D² / (2·cos²α·(H + D·tan α)) ]</p>
+<p class="formule">Application : cos²30° = 0,75 ; tan 30° = 0,577 ; H + D·tan α = 80 + 577 = 657 m</p>
+<p class="formule">v₀² = 10 × 10⁶ / (2 × 0,75 × 657) ≈ 1,01·10⁴ m²·s⁻² &nbsp;⇒&nbsp; <span class="res">v₀ ≈ 1,0·10² m·s⁻¹</span></p></div>
+
+<p class="q">3.1.3 c) Hauteur maximale au-dessus de la mer</p>
+<div class="rep"><p>Au sommet, v_y = 0, donc t_s = v₀·sin α / g et la hauteur gagnée est (v₀·sin α)² / (2g). En remplaçant v₀² par son expression :</p>
+<p class="formule"><span class="res">hₘ = H + D²·tan²α / [4·(H + D·tan α)]</span></p>
+<p class="formule">Application : hₘ = 80 + (10⁶ × 1/3) / (4 × 657) ≈ 80 + 127 = <span class="res">≈ 207 m</span></p></div>
+
+<p class="q">3.2 Tir depuis O avec la vitesse v₀′</p>
+<div class="rep"><p>Lancé depuis O (H = 0), le projectile retombe au niveau de la mer à la distance x = v₀′²·sin 2α / g.</p>
+<p>Lorsque la vitesse fait l’angle α₁, il tombe en deçà de la cible, à D − L/2 ; avec α₂, il tombe au-delà, à D + L/2 (interprétation retenue, voir la remarque n°3).</p>
+<p class="formule">3.2.1 &nbsp;d₁ = D − L/2 = v₀′²·sin 2α₁ / g &nbsp;; &nbsp;d₂ = D + L/2 = v₀′²·sin 2α₂ / g</p>
+<p class="formule">3.2.2 &nbsp;D = (d₁ + d₂)/2 = <span class="res">v₀′²·(sin 2α₁ + sin 2α₂) / (2g)</span></p></div>
+
+<p class="q">3.2.3 Angle de tir et valeur de v₀′ (α₁ = 30°, α₂ = 45°, D = 1 km)</p>
+<div class="rep"><p>Avec l’expression de 3.2.2 : sin 2α₁ + sin 2α₂ = sin 60° + sin 90° = 0,866 + 1 = 1,866. Donc :</p>
+<p class="formule">v₀′² = 2 × 10 × 1000 / 1,866 ≈ 1,07·10⁴ m²·s⁻² &nbsp;⇒&nbsp; <span class="res">v₀′ ≈ 1,0·10² m·s⁻¹</span></p>
+<p>La distance d’écart entre les deux tirs vaut L = v₀′²·(sin 2α₂ − sin 2α₁) / g ≈ 1,07·10⁴ × 0,134 / 10 ≈ 1,4·10² m.</p></div>
+</section>
+
+<section class="ex" id="ex4"><h2>Exercice 4 — Dispositif d’alarme à condensateur (6 points)</h2>
+<p class="q">4.1.1 Intensité du courant de charge</p>
+<div class="rep"><p>Avec le sens choisi sur la figure 4, la charge du condensateur donne <span class="res">i(t) = C · du_C/dt</span>.</p></div>
+<figure class="schema"><svg viewBox="0 0 340 200" role="img" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="13">
+<g stroke="#222" stroke-width="2" fill="none">
+<polyline points="60,50 60,160 280,160 280,50 60,50"/>
+</g>
+<!-- générateur E -->
+<circle cx="60" cy="105" r="18" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="60" y="110" text-anchor="middle">E</text>
+<!-- R au bas -->
+<rect x="150" y="152" width="50" height="16" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="175" y="186" text-anchor="middle">R</text>
+<!-- C à droite -->
+<line x1="280" y1="85" x2="280" y2="125" stroke="#222" stroke-width="3"/>
+<line x1="270" y1="85" x2="290" y2="85" stroke="#222" stroke-width="3"/>
+<line x1="270" y1="125" x2="290" y2="125" stroke="#222" stroke-width="3"/>
+<text x="300" y="110">C</text>
+<!-- interrupteur K en position 1 -->
+<line x1="160" y1="50" x2="200" y2="50" stroke="#222" stroke-width="2"/>
+<circle cx="160" cy="50" r="3" fill="#222"/>
+<line x1="160" y1="50" x2="184" y2="32" stroke="#c0392b" stroke-width="2.5"/>
+<text x="180" y="24" fill="#c0392b" font-weight="bold">K</text>
+<text x="200" y="40">position 1 (charge)</text>
+<!-- flèche du courant -->
+<line x1="110" y1="50" x2="120" y2="50" stroke="#1f5fa8" stroke-width="2"/>
+<polygon points="122,50 116,46 116,54" fill="#1f5fa8"/>
+<text x="90" y="40" fill="#1f5fa8">i</text>
+</svg>
+<figcaption>Circuit de charge : générateur E = 18 V, résistance R = 47 kΩ, condensateur C, interrupteur K en position 1. Le sens de i est celui de la figure 4 de l’énoncé.</figcaption></figure>
+
+<p class="q">4.1.2 Équation différentielle de la charge</p>
+<div class="rep"><p>Loi des mailles : E = R·i + u_C. En remplaçant i par C·du_C/dt :</p>
+<p class="formule">E = R·C·du_C/dt + u_C &nbsp;⇒&nbsp; <span class="res">du_C/dt + u_C/(R·C) = E/(R·C)</span></p></div>
+
+<p class="q">4.1.3 Constantes A, B et α</p>
+<div class="rep"><p>On vérifie que u_C(t) = A·e^(−αt) + B est solution : du_C/dt = −αA·e^(−αt), et l’équation donne −αA·e^(−αt) + (A·e^(−αt) + B)/(RC) = E/(RC) pour tout t. Donc :</p>
+<p class="formule">α = <span class="res">1/(R·C)</span> &nbsp;; &nbsp;B = <span class="res">E = 18 V</span> (car u_C(∞) = E)</p>
+<p class="formule">u_C(0) = A + B = U₀ &nbsp;⇒&nbsp; A = <span class="res">U₀ − E = 3 − 18 = −15 V</span></p></div>
+
+<p class="q">4.1.4 Régime permanent</p>
+<div class="rep"><p>En régime permanent continu, le condensateur se comporte comme un interrupteur ouvert : <span class="res">i = 0</span> et <span class="res">u_C = E = 18 V</span>.</p></div>
+
+<p class="q">4.1.5 Capacité pour u_C = 3E/4 en 0,20 s</p>
+<div class="rep"><p>À partir de 4.1.3 : u_C(t) = E − (E − U₀)·e^(−t/τ), donc 3E/4 = 13,5 V lorsque 15·e^(−t/τ) = 4,5, soit e^(−t/τ) = 0,30.</p>
+<p class="formule">t/τ = ln(1/0,30) = 1,20 &nbsp;⇒&nbsp; τ = 0,20 / 1,20 = 0,166 s</p>
+<p class="formule">C = τ / R = 0,166 / 47 000 ≈ <span class="res">3,5 µF</span></p></div>
+
+<figure class="schema"><svg viewBox="0 0 340 200" role="img" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="13">
+<g stroke="#222" stroke-width="2" fill="none">
+<polyline points="60,50 60,160 280,160 280,50 60,50"/>
+</g>
+<!-- source de tension U0 (sur le côté gauche) -->
+<circle cx="60" cy="105" r="18" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="60" y="101" text-anchor="middle" font-size="11">U₀</text>
+<text x="60" y="116" text-anchor="middle" font-size="9">3 V</text>
+<!-- R1 au bas -->
+<rect x="150" y="152" width="50" height="16" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="175" y="186" text-anchor="middle">R₁</text>
+<!-- C à droite -->
+<line x1="280" y1="85" x2="280" y2="125" stroke="#222" stroke-width="3"/>
+<line x1="270" y1="85" x2="290" y2="85" stroke="#222" stroke-width="3"/>
+<line x1="270" y1="125" x2="290" y2="125" stroke="#222" stroke-width="3"/>
+<text x="300" y="110">C</text>
+<!-- flèche de u_C -->
+<line x1="260" y1="30" x2="300" y2="30" stroke="#c0392b" stroke-width="1.8"/>
+<polygon points="302,30 294,26 294,34" fill="#c0392b"/>
+<text x="262" y="22" fill="#c0392b">u_C</text>
+<line x1="280" y1="30" x2="280" y2="50" stroke="#c0392b" stroke-width="1.5"/>
+<text x="110" y="40" fill="#1f5fa8">sens du courant de décharge</text>
+</svg>
+<figcaption>Circuit de commande de la sirène (4.2.1) : le condensateur C se décharge dans R₁ = 4,70 MΩ, la tension à vide U₀ = 3 V étant représentée par une source idéale en série. Interrupteur K en position 2, origine des temps à la bascule.</figcaption></figure>
+
+<p class="q">4.2.1.1 Schéma et tension u_C(t)</p>
+<div class="rep"><p>Le schéma est celui de la figure ci-dessus : le condensateur, la source U₀ et R₁ forment une boucle, et la flèche de u_C est fléchée aux bornes du condensateur.</p></div>
+
+<p class="q">4.2.1.2 Équation différentielle</p>
+<div class="rep"><p>Loi des mailles avec i = C·du_C/dt (sens du courant de décharge) : u_C − U₀ + R₁·i = 0, soit :</p>
+<p class="formule"><span class="res">du_C/dt + u_C/(R₁·C) = U₀/(R₁·C)</span></p></div>
+
+<p class="q">4.2.1.3 Solution et expressions de A′, B′ et α′</p>
+<div class="rep"><p>On vérifie que u_C = A′·e^(−α′t) + B′ convient, avec :</p>
+<p class="formule">α′ = <span class="res">1/(R₁·C) = 1 / (4,70·10⁶ × 3,5·10⁻⁶) ≈ 6,1·10⁻² s⁻¹</span> (soit τ′ = R₁C ≈ 16,5 s)</p>
+<p class="formule">B′ = <span class="res">U₀ = 3 V</span> &nbsp;; &nbsp;A′ = u_C(0) − U₀ = E − U₀ = <span class="res">15 V</span></p></div>
+
+<p class="q">4.2.1.4 Durée de fonctionnement de la sirène</p>
+<div class="rep"><p>La sirène fonctionne tant que u_C ≥ U_min = 9 V :</p>
+<p class="formule">15·e^(−t/τ′) + 3 = 9 &nbsp;⇒&nbsp; e^(−t/τ′) = 0,40 &nbsp;⇒&nbsp; t = τ′·ln(2,5) = 16,5 × 0,916</p>
+<p class="formule"><span class="res">t ≈ 15 s</span></p></div>
+
+<figure class="schema"><svg viewBox="0 0 640 330" role="img" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="12">
+<line x1="60" y1="300" x2="600" y2="300" stroke="#222" stroke-width="1.5"/>
+<polygon points="600,300 592,296 592,304" fill="#222"/>
+<line x1="60" y1="300" x2="60" y2="30" stroke="#222" stroke-width="1.5"/>
+<polygon points="60,30 56,38 64,38" fill="#222"/>
+<text x="596" y="318" text-anchor="end">t (s)</text>
+<text x="66" y="26">u_C (V)</text>
+<g fill="#333" text-anchor="middle">
+<text x="60" y="316">0</text><text x="185" y="316">10</text><text x="310" y="316">20</text><text x="435" y="316">30</text><text x="560" y="316">40</text>
+</g>
+<g fill="#333" text-anchor="end">
+<text x="52" y="304">0</text><text x="52" y="252">3</text><text x="52" y="200">6</text><text x="52" y="148">9</text><text x="52" y="96">12</text><text x="52" y="66">18</text>
+</g>
+<!-- seuils -->
+<line x1="60" y1="66" x2="600" y2="66" stroke="#999" stroke-dasharray="5 4"/>
+<text x="600" y="60" text-anchor="end" fill="#666">E = 18 V</text>
+<line x1="60" y1="261" x2="600" y2="261" stroke="#999" stroke-dasharray="5 4"/>
+<text x="600" y="255" text-anchor="end" fill="#666">U₀ = 3 V</text>
+<line x1="60" y1="183" x2="600" y2="183" stroke="#2e8b57" stroke-dasharray="5 4"/>
+<text x="600" y="177" text-anchor="end" fill="#2e8b57">U_min = 9 V</text>
+<!-- courbe u_C(t) = 15 e^(-t/16,5) + 3 -->
+<polyline fill="none" stroke="#1f5fa8" stroke-width="2.6" points="60,66 122,117 185,155 248,183 310,203 372,218 435,230 560,244"/>
+<!-- point d'intersection -->
+<circle cx="248" cy="183" r="4.5" fill="#2e8b57"/>
+<line x1="248" y1="183" x2="248" y2="300" stroke="#2e8b57" stroke-dasharray="3 3"/>
+<text x="254" y="292" fill="#2e8b57">t ≈ 15 s</text>
+</svg>
+<figcaption>Décharge du condensateur dans le circuit de commande : u_C(t) = 15·e^(−t/16,5) + 3 (en volts). La sirène s’arrête lorsque u_C descend sous 9 V, soit après environ 15 s.</figcaption></figure>
+
+<p class="q">4.2.2.1 Circuit LC sans résistance : équation et solution</p>
+<div class="rep"><p>Avec R_d négligeable, la maille donne L·d²u_C/dt² + u_C = 0, soit :</p>
+<p class="formule">d²u_C/dt² + u_C/(L·C) = 0</p>
+<p>La solution u_C = K·cos(2πt/T₀ + φ) convient si <span class="res">T₀ = 2π√(LC)</span>. Numériquement : √(10⁻² × 3,5·10⁻⁶) = 1,87·10⁻⁴ s, d’où <span class="res">T₀ ≈ 1,18·10⁻³ s</span>.</p>
+<p>Conditions initiales : u_C(0) = E = 18 V et i(0) = 0 (courant nul car le condensateur est chargé à l’instant de la bascule et la dérivée de u_C est nulle). On obtient <span class="res">φ = 0</span> et <span class="res">K = E = 18 V</span>.</p></div>
+
+<figure class="schema"><svg viewBox="0 0 340 200" role="img" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="13">
+<g stroke="#222" stroke-width="2" fill="none">
+<polyline points="60,50 60,160 280,160 280,50 60,50"/>
+</g>
+<!-- C à gauche -->
+<line x1="60" y1="85" x2="60" y2="125" stroke="#222" stroke-width="3"/>
+<line x1="50" y1="85" x2="70" y2="85" stroke="#222" stroke-width="3"/>
+<line x1="50" y1="125" x2="70" y2="125" stroke="#222" stroke-width="3"/>
+<text x="26" y="110">C</text>
+<!-- bobine L en haut -->
+<rect x="150" y="42" width="60" height="16" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="180" y="36" text-anchor="middle">L = 10 mH</text>
+<!-- R_d à droite -->
+<rect x="272" y="88" width="16" height="44" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="302" y="112">R_d</text>
+<text x="180" y="186" text-anchor="middle">Figure 5 — circuit de commande RLC en série</text>
+</svg>
+<figcaption>Circuit de commande étudié en 4.2.2 : condensateur C, bobine L et résistance R_d montés en série.</figcaption></figure>
+
+<p class="q">4.2.2.2 a) Équation avec R_d = 500 Ω</p>
+<div class="rep"><p>Loi des mailles : L·di/dt + R_d·i + u_C = 0 avec i = C·du_C/dt, donc L·C·d²u_C/dt² + R_d·C·du_C/dt + u_C = 0. En divisant par LC :</p>
+<p class="formule">d²u_C/dt² + (R_d/L)·du_C/dt + u_C/(LC) = 0</p>
+<p>En posant 2δ = R_d/L et 4π²/T₀² = 1/(LC), on retrouve la forme demandée :</p>
+<p class="formule"><span class="res">d²u_C/dt² + 2δ·du_C/dt + (4π²/T₀²)·u_C = 0</span> avec <span class="res">δ = R_d / (2L) = 2,5·10⁴ s⁻¹</span></p></div>
+
+<p class="q">4.2.2.2 b) Régime et pseudo-période</p>
+<div class="rep"><p>Le discriminant réduit de l’équation est Δ′ = δ² − 4π²/T₀². Ici δ² = 6,25·10⁸ s⁻² et 4π²/T₀² = 1/(LC) ≈ 2,86·10⁷ s⁻², donc Δ′ &gt; 0 : le régime est <span class="res">apériodique</span> (la résistance R_d = 500 Ω dépasse la résistance critique R_c = 2√(L/C) ≈ 107 Ω).</p>
+<p>Il n’existe donc pas de pseudo-période réelle avec ces valeurs : la formule T = 2π/√(1/(LC) − R_d²/(4L²)) donne une racine négative. L’énoncé imprime « R_d²/4L », ce qui n’est pas homogène ; avec la formule imprimée, on obtiendrait T ≈ 1,33·10⁻³ s, supérieure à T₀ ≈ 1,18·10⁻³ s. Voir la remarque n°5.</p></div>
+</section>
+
+<section class="ex" id="ex5"><h2>Exercice 5 — L’atome d’hydrogène (4 points)</h2>
+<p class="q">5.1.1 Relation entre λ, n et p</p>
+<div class="rep"><p>La transition du niveau n vers le niveau p (n &gt; p) libère ou absorbe un photon d’énergie hc/λ = E_n − E_p = E₀·(1/p² − 1/n²). Donc :</p>
+<p class="formule">1/λ = R_H·(1/p² − 1/n²) avec <span class="res">R_H = E₀ / (h·c)</span></p></div>
+
+<p class="q">5.1.2 Valeur de la constante de Rydberg (SI)</p>
+<div class="rep"><p>E₀ = 13,6 eV = 13,6 × 1,6·10⁻¹⁹ = 2,18·10⁻¹⁸ J ; h·c = 6,62·10⁻³⁴ × 3,0·10⁸ = 1,99·10⁻²⁵ J·m.</p>
+<p class="formule">R_H = 2,18·10⁻¹⁸ / 1,99·10⁻²⁵ = <span class="res">1,10·10⁷ m⁻¹</span></p></div>
+
+<p class="q">5.1.3 Plus petite longueur d’onde émise et fréquence associée</p>
+<div class="rep"><p>La plus petite longueur d’onde correspond à la plus grande énergie : transition de n = ∞ vers p = 1, donc 1/λ = R_H.</p>
+<p class="formule">λ_min = 1/R_H = 9,13·10⁻⁸ m = <span class="res">91,3 nm</span> &nbsp;; &nbsp;ν = c/λ_min = 3,0·10⁸ / 9,13·10⁻⁸ = <span class="res">3,3·10¹⁵ Hz</span></p></div>
+
+<p class="q">5.1.4 Énergie d’ionisation depuis l’état fondamental</p>
+<div class="rep"><p>L’ionisation correspond au passage de n = 1 à n = ∞ (E = 0). <span class="res">E_ion = E₀ = 13,6 eV</span> (soit 2,18·10⁻¹⁸ J).</p></div>
+
+<p class="q">5.2.1 Niveaux de départ pour λ₁ et λ₂ (série de p = 2)</p>
+<div class="rep"><p>Ce sont des transitions vers p = 2 (série de Balmer, dans le visible).</p>
+<p class="formule">λ₁ = 486,1 nm : 1/λ₁ = R_H(1/4 − 1/n²) ⇒ 1/n² = 1/4 − 1/(λ₁R_H) = 0,25 − 0,1875 = 0,0625 ⇒ <span class="res">n = 4</span></p>
+<p class="formule">λ₂ = 434,1 nm : 1/n² = 0,25 − 1/(434,1·10⁻⁹ × 1,10·10⁷) = 0,25 − 0,21 = 0,04 ⇒ <span class="res">n = 5</span></p></div>
+
+<p class="q">5.2.2 Plus petite longueur d’onde de la série</p>
+<div class="rep"><p>Elle correspond à n → ∞ : 1/λ = R_H/4, donc λ_min = 4/R_H = 4 / 1,10·10⁷ = <span class="res">365 nm</span> (limite de Balmer, dans l’ultraviolet).</p></div>
+
+<p class="q">5.3.1 Absorption par les atomes dans l’état fondamental</p>
+<div class="rep"><p>Un atome dans l’état fondamental n’absorbe qu’un photon dont l’énergie égale exactement E_p − E₁ pour un niveau p accessible.</p>
+<p class="formule">λ₃ = 102,6 nm : 1/λ₃ = R_H(1 − 1/9) ⇒ transition 1 → 3, <span class="res">photon absorbé</span>.</p>
+<p class="formule">λ₄ = 100,9 nm : aucune transition 1 → p ne donne cette longueur d’onde (1 → 4 donne 97,3 nm), <span class="res">photon non absorbé</span>.</p>
+<p>Le photon de longueur d’onde λ₃ est donc le seul absorbé (voir la remarque n°4 sur la valeur de λ₄).</p></div>
+
+<p class="q">5.3.2 Photon de 14,9 eV</p>
+<div class="rep"><p>E_photon = 14,9 eV &gt; E_ion = 13,6 eV. Le photon peut arracher l’électron de l’atome : il y a <span class="res">ionisation</span>. L’électron éjecté emporte l’excédent d’énergie sous forme d’énergie cinétique :</p>
+<p class="formule">E_c = 14,9 − 13,6 = <span class="res">1,3 eV</span></p></div>
+
+<figure class="schema"><svg viewBox="0 0 600 340" role="img" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="12">
+<!-- niveaux (schéma non à l'échelle) -->
+<g stroke="#222" stroke-width="2">
+<line x1="170" y1="290" x2="580" y2="290"/>
+<line x1="170" y1="210" x2="580" y2="210"/>
+<line x1="170" y1="150" x2="580" y2="150"/>
+<line x1="170" y1="110" x2="580" y2="110"/>
+<line x1="170" y1="80" x2="580" y2="80"/>
+<line x1="170" y1="40" x2="580" y2="40" stroke-dasharray="6 4" stroke="#888"/>
+</g>
+<g fill="#222">
+<text x="10" y="294">n = 1 : E₁ = −13,6 eV</text>
+<text x="10" y="214">n = 2 : E₂ = −3,40 eV</text>
+<text x="10" y="154">n = 3 : E₃ = −1,51 eV</text>
+<text x="10" y="114">n = 4 : E₄ = −0,85 eV</text>
+<text x="10" y="84">n = 5 : E₅ = −0,54 eV</text>
+<text x="10" y="44" fill="#666">n = ∞ : E = 0 (ionisation)</text>
+</g>
+<!-- 1 -> 3 absorption (102,6 nm) -->
+<line x1="215" y1="290" x2="215" y2="156" stroke="#555" stroke-width="2"/>
+<polygon points="215,150 210,160 220,160" fill="#555"/>
+<text x="222" y="230" fill="#555">1 → 3 : 102,6 nm (absorbé)</text>
+<!-- 4 -> 2 (486,1 nm) -->
+<line x1="330" y1="110" x2="330" y2="206" stroke="#2e8b57" stroke-width="2"/>
+<polygon points="330,210 325,200 335,200" fill="#2e8b57"/>
+<text x="338" y="166" fill="#2e8b57">4 → 2 : 486,1 nm</text>
+<!-- 5 -> 2 (434,1 nm) -->
+<line x1="455" y1="80" x2="455" y2="206" stroke="#8e44ad" stroke-width="2"/>
+<polygon points="455,210 450,200 460,200" fill="#8e44ad"/>
+<text x="462" y="146" fill="#8e44ad">5 → 2 : 434,1 nm</text>
+<!-- ionisation par photon de 14,9 eV -->
+<line x1="560" y1="290" x2="560" y2="26" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 3"/>
+<polygon points="560,22 555,32 565,32" fill="#c0392b"/>
+<text x="422" y="60" fill="#c0392b" text-anchor="end">photon 14,9 eV : ionisation, E_c = 1,3 eV</text>
+</svg>
+<figcaption>Diagramme des niveaux d’énergie de l’atome d’hydrogène (schéma non à l’échelle) : transitions utilisées dans l’exercice, dont la série de Balmer (p = 2) et l’ionisation par le photon de 14,9 eV.</figcaption></figure>
+</section>
+
+<section class="ex" id="remarques"><h2>Remarques sur l’énoncé et points à vérifier</h2>
+<ol>
+<li>Exercice 1, question 1.2.2 : l’énoncé écrit « t₁ = 25 s », alors que l’axe du graphe est en minutes. Nous avons pris t₁ = 25 min, où V₁ ≈ 8 mL.</li>
+<li>Exercice 1, question 1.2.4 : la valeur de k dépend de la lecture du graphe (t½ ≈ 22 à 23 min) ; elle est donnée avec une précision de l’ordre de 10 %.</li>
+<li>Exercice 3, questions 3.2 et 3.2.3 : l’énoncé ne précise pas la signification exacte de d₁ et d₂ ni de l’angle θ. Nous avons retenu l’interprétation décrite en 3.2 (chute en deçà de la cible avec α₁, au-delà avec α₂), qui donne la relation demandée en 3.2.2.</li>
+<li>Exercice 5, question 5.3.1 : la longueur d’onde λ₄ = 100,9 nm ne correspond à aucune transition de l’atome d’hydrogène depuis le niveau fondamental (la transition 1 → 4 donne 97,3 nm). La conclusion (photon non absorbé) reste la même.</li>
+<li>Exercice 4, question 4.2.2.2 b) : la formule imprimée « R_d²/4L » n’est pas homogène ; la formule correcte est R_d²/(4L²). Avec R_d = 500 Ω, le régime est apériodique et il n’existe pas de pseudo-période réelle. Le modèle de la question 4.2.1 suppose une tension à vide U₀ = 3 V en série dans la boucle ; sans cette source (U₀ = 0), la sirène s’arrêterait au bout de τ′·ln 2 ≈ 11 s au lieu de 15 s.</li>
+</ol>
+</section>
+</main></body></html>
