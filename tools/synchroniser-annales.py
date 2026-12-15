@@ -639,6 +639,24 @@ def main():
              (e['y'],e['g'],e.get('s'))==(r['annee'],r['groupe'],r['sujet'])]
     assert len(scanned)==1,scanned
     scanned[0]['corrige_images']={'href':r['corrige'],'pages':list(r['images_corrige'])}
+    # Accompagner certains corrigés PDF d’une version locale illustrée sans
+    # remplacer le document ; garde-fous sur l’épreuve et le corrigé exacts.
+    for r in json.loads(read('tools/corriges-illustres.json')):
+        assert meta[r['sujet']][0]==r['empreinte'],r['sujet']
+        assert hashlib.sha256(Path(r['corrige_pdf']).read_bytes()).hexdigest()==r['empreinte_corrige'],r['corrige_pdf']
+        u=urlsplit(r['illustration']); page_ill=read(u.path)
+        if u.fragment: assert f'id="{u.fragment}"' in page_ill,r['illustration']
+        assert '<figure' in page_ill and '<svg' in page_ill,r['illustration']
+        for series in r['series']:
+            es=records[series,r['matiere']]
+            found=[e for e in es if e['y']==r['annee']
+                   and e['g'] in (r['groupe_source'],r['groupe'])
+                   and e.get('s') in meta and meta[e['s']][0]==r['empreinte']
+                   and r['corrige_pdf'] in (e.get('c'),e.get('cl'))]
+            assert len(found)==1,(series,r['sujet'],len(found))
+            e=found[0];e['g']=r['groupe']
+            doc=dict(href=r['illustration'],label='Version illustrée du corrigé (HTML)')
+            if doc not in e.setdefault('documents',[]):e['documents'].append(doc)
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
     def url(page,target):
         u=urlsplit(target)
