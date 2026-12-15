@@ -579,6 +579,43 @@ def main():
             rule=by_subject.get(e.get('s'))
             if rule and (e['y'],e['g'])==(rule['annee'],rule['groupe']) and not e.get('cl'):
                 e['cl']=rule['corrige']
+    # Appariements contrôlés dans les annales S2 : une règle n’est applicable
+    # qu’au PDF exact. Les autres séries restent intactes pendant cette étape.
+    for rule in json.loads(read('tools/corriges-s2-verifies.json')):
+        paper=rule['sujet']
+        assert meta[paper][0]==rule['empreinte'],paper
+        entries=records['s2',rule['matiere']]
+        same=[e for e in entries if e.get('s')==paper and e['y']==rule['annee']]
+        assert same,(rule['matiere'],paper)
+        e=same[0]
+        for duplicate in same[1:]:
+            for k,v in duplicate.items():
+                if not e.get(k):e[k]=v
+            entries.remove(duplicate)
+        e['g']=rule['groupe']
+        for k in ('c','cl','code','aide'):
+            if k in rule: e[k]=rule[k]
+        for k in ('c','cl'):
+            if k not in rule:continue
+            u=urlsplit(rule[k])
+            if not u.scheme:
+                assert Path(u.path).is_file(),u.path
+                if u.fragment and u.path.endswith('.html'):
+                    assert f'id="{u.fragment}"' in read(u.path),rule[k]
+        # La reprise historique d’un corrigé web ne doit pas créer une fiche
+        # sans sujet si ce même document est déjà attaché au sujet vérifié.
+        entries[:]=[other for other in entries if not (
+            not other.get('s') and not other.get('scan') and not other.get('documents')
+            and (other['y'],other['g'])==(e['y'],e['g'])
+            and any(other.get(k) and other[k]==e.get(k) for k in ('c','cl'))
+            and all(not other.get(k) or other[k]==e.get(k) for k in ('c','cl')))]
+        for x in rule.get('exemplaires',()):
+            assert meta[x['href']][0]==x['empreinte'],x['href']
+            docs=e.setdefault('documents',[])
+            if not any(d['href']==x['href'] for d in docs):
+                docs.append({k:x[k] for k in ('href','label')})
+            entries[:]=[other for other in entries if not (
+                other.get('s')==x['href'] and other['y']==e['y'] and other['g']==e['g'])]
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
     def url(page,target):
         u=urlsplit(target)
@@ -638,13 +675,14 @@ def main():
         if is_philo_l2:
             # La liste principale contient les mêmes sujets, corrections et suppléments.
             h=re.sub(r'<!-- Début catalogue PDF -->.*?<!-- Fin catalogue PDF -->','',h,count=1,flags=re.S)
+        if is_philo_l2 or s=='s2':
             h=re.sub(r'^var G=.*?;$',lambda q:q[0].replace('var G=Number(', 'var G=(new URLSearchParams(location.search).get("g")==="all")?"all":Number(',1),h,count=1,flags=re.M)
         if '// Annales : interface commune' in h:
             a0=h.index('// Annales : interface commune'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2)+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2 or s=='s2', s2_corrections=s=='s2')+h[b0:]
         else:
             a0=h.index('function L()'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2)+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2 or s=='s2', s2_corrections=s=='s2')+h[b0:]
         if 'id="pt-ann"' in h:
             h=re.sub(r"^  h\+='<div class=\"secs\"'?.*?\[\[\"ann\",\"📄 Annales du Bac\"\]\]\.map.*?\n",'',h,flags=re.M)
         write(p,with_assets(p,h))
@@ -706,7 +744,8 @@ def main():
                 if e.get('c'):
                     corrections.append(doc(e['c'],e.get('aide') or 'Corrigé'+(' — statut non vérifié' if e.get('cn') else ''),auto=not e.get('scan_c')))
                 if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c'))))
-                if corrections: links.append('<details class="ann-correction"><summary>'+('Voir le document' if e.get('aide') else 'Voir le corrigé')+'</summary>'+''.join(corrections)+'</details>')
+                only_aid=e.get('aide') and (s!='s2' or (not e.get('cl') and not re.match(r'^Corrigé',e['aide'],re.I)))
+                if corrections: links.append('<details class="ann-correction"><summary>'+('Voir le document' if only_aid else 'Voir le corrigé')+'</summary>'+''.join(corrections)+'</details>')
                 if e.get('documents'):
                     links.append('<details class="ann-correction"><summary>Documents complémentaires</summary>'
                                  + ''.join(f'<p><a href="{escape(url(page,x["href"]))}">{escape(x["label"])}</a></p>' for x in e['documents'])+'</details>')
@@ -886,7 +925,7 @@ def main():
     print(f'{len(config)} pages matière ; {len(panel)} séries ; {len(year_index)} années ; {len(paths)} PDF ; {len(exact)} couples exacts ; {len(mismatches)} couples homonymes écartés')
 
 
-def interface(old, editions=False, supplements=False, series_notes=False, all_groups=False):
+def interface(old, editions=False, supplements=False, series_notes=False, all_groups=False, s2_corrections=False):
     # Conserver fiches/exercices et leurs contenus ; remplacer seulement le rendu des annales.
     if '// Onglets pédagogiques conservés' in old:
         start=old.index('// Onglets pédagogiques conservés')+len('// Onglets pédagogiques conservés\n')
@@ -958,6 +997,9 @@ home();
             "    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';",
             "    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';\n    if(e.series_note)meta+=(meta?' · ':'')+e.series_note;",
         )
+    if s2_corrections:
+        rendered=rendered.replace("(e.aide?'Voir le document':'Voir le corrigé')",
+                                  "(e.aide&&!e.cl&&!/^Corrigé/i.test(e.aide)?'Voir le document':'Voir le corrigé')")
     if supplements:
         docs = """  if(e.documents && e.documents.length)h+='<details class="ann-correction"><summary>Documents complémentaires</summary>'+e.documents.map(function(doc){return '<p><a href="'+esc(doc.href)+'">'+esc(doc.label)+'</a></p>'}).join('')+'</details>';"""
         rendered = rendered.replace("  app.innerHTML=h+'</div>';", docs+"\n  app.innerHTML=h+'</div>';")
