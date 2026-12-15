@@ -630,6 +630,21 @@ def main():
                 entries[:]=[other for other in entries if not (
                     other.get('s')==x['href'] and other['y']==e['y'] and other['g'] in (e['g'],x.get('groupe',e['g'])))]
     runpy.run_path('tools/classer-annales-verifiees.py')['appliquer'](records, meta, canon)
+    # Des corrigés issus d’un recueil ont une page et un PDF individuels.
+    # Proposer la page imprimable comme document principal, avec le PDF conservé.
+    documents_corriges={}
+    for d in json.loads(read('tools/corriges-formats-document.json')):
+        assert hashlib.sha256(Path(d['pdf']).read_bytes()).hexdigest()==d['sha256_pdf'],d['pdf']
+        h=read(d['html'])
+        a=re.findall(r'<article\b[^>]*>.*?</article>',h,re.S)
+        assert len(a)==1 and hashlib.sha256(a[0].encode()).hexdigest()==d['sha256_article'],d['html']
+        documents_corriges[d['pdf']]=d['html']
+    for entries in records.values():
+        for e in entries:
+            c=e.get('c')
+            if c in documents_corriges and not e.get('cl'):
+                e['cl']=documents_corriges[c]
+                e['document_en_premier']=True
     r=json.loads(read('tools/maths-s3-corrige-scan.json'))
     assert meta[r['sujet']][0]==r['empreinte']
     for category in ('images_sujet','images_corrige'):
@@ -786,9 +801,12 @@ def main():
                 if e.get('corrige_images'):
                     cimg=e['corrige_images']
                     corrections.append(doc(cimg['href'],'Corrigé',cimg['pages'],True))
-                if e.get('c'):
-                    corrections.append(doc(e['c'],e.get('aide') or 'Corrigé'+(' — statut non vérifié' if e.get('cn') else ''),auto=not (e.get('scan_c') or e.get('corrige_images'))))
-                if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c') or e.get('corrige_images'))))
+                if e.get('document_en_premier'):
+                    corrections.extend((doc(e['cl'],'Corrigé rédigé (format document)',auto=True),doc(e['c'],'Télécharger le corrigé PDF')))
+                else:
+                    if e.get('c'):
+                        corrections.append(doc(e['c'],e.get('aide') or 'Corrigé'+(' — statut non vérifié' if e.get('cn') else ''),auto=not (e.get('scan_c') or e.get('corrige_images'))))
+                    if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c') or e.get('corrige_images'))))
                 only_aid=e.get('aide') and (not e.get('cl') and not re.match(r'^Corrigé',e['aide'],re.I))
                 if corrections: links.append('<details class="ann-correction"><summary>'+('Voir le document' if only_aid else 'Voir le corrigé')+'</summary>'+''.join(corrections)+'</details>')
                 documents=e.get('documents',())
@@ -1037,7 +1055,8 @@ function show(e){
   var h='<div class="ann-ui"><button class="back" id="bk">← Toutes les années</button><h2>'+e.y+' · '+GROUPS[e.g]+'</h2>';
   if(e.s)h+=reader(e.s,'Sujet',true);
   else h+='<p>Pas de sujet disponible</p>';
-  if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>'+(e.aide?'Voir le document':'Voir le corrigé')+'</summary>'+(e.c?reader(e.c,e.aide?esc(e.aide):'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
+  if(e.document_en_premier)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+reader(e.cl,'Corrigé rédigé (format document)',true)+reader(e.c,'Télécharger le corrigé PDF',false)+'</details>';
+  else if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>'+(e.aide?'Voir le document':'Voir le corrigé')+'</summary>'+(e.c?reader(e.c,e.aide?esc(e.aide):'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
   app.innerHTML=h+'</div>';
   var back=document.getElementById('bk');
   back.onclick=function(){home();var card=app.querySelectorAll('button.yr')[L().indexOf(e)];if(card)card.focus()};
