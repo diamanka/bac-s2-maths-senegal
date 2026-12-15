@@ -64,7 +64,11 @@
     },
     "histoire-geographie/l1/2024_g1b_sujet.pdf": {
       "groupe": 3,
-      "sha256": "44fa1911404381c1fbb7cd101c807175075a98ba34e8a82612c739f073cf051d"
+      "sha256": "44fa1911404381c1fbb7cd101c807175075a98ba34e8a82612c739f073cf051d",
+      "cl": "l2/histoire-geographie/corrige-2024-non-officiel.html",
+      "corriges_complementaires": [
+        "https://samacours.com/classe/terminale/matiere/geographie/manuel/annales/bac-2024-1er-groupe-sujet-de-remplacement"
+      ]
     },
     "maths/la/2023_g1_sujet.pdf": {
       "c": "maths/la/2023_g1_corrige.pdf",
@@ -310,6 +314,28 @@
       "c": "corrections/pdf/Redige-philosophie-L2-2019-g2--c.pdf",
       "aide": "Corrigé rédigé (non officiel)",
       "sha256": "5039baa5e10c03af1d4c50a2959568d6f3af4e3f4cd0ce6e1ab404017c4f380d"
+    },
+    "histoire-geographie/l2/2024_g1_sujet.pdf": {
+      "sha256": "6234278047b81c3ded6695a992e489a707f04bc4d938b13aa8e41f832b4dd3c5",
+      "retirer_cl": "l2/histoire-geographie/corrige-2024-non-officiel.html"
+    },
+    "maths/l1/2021_g1_sujet.pdf": {
+      "sha256": "79e28640a22f1e6a153a6e5e1cc9b44021403804fc69a8a70544de19c696f832",
+      "cl": "corrections/Corriges-mathematiques-L-2021.html#2021-g1"
+    },
+    "maths/l1/2021_g2_sujet.pdf": {
+      "sha256": "0273f228ae9756555f4e45d44309468c42573cce8c576b5136335d7e7b4df9b9",
+      "retirer_des_sections": [
+        [
+          "l1",
+          "maths"
+        ],
+        [
+          "l2",
+          "maths"
+        ]
+      ],
+      "cl": "corrections/Corriges-mathematiques-L-2021.html#2021-lar-g2"
     }
   },
   "liaisons": [
@@ -2669,7 +2695,11 @@
         "L'1",
         "L1B",
         "L2"
-      ]
+      ],
+      "correction": {
+        "c": "arabe/la/2025_g2b_corrige.pdf"
+      },
+      "empreinte_corrige": "0692fa3b1b30798301ab6b88f632938dca842d0d05c9171fc6756bcbca87b019"
     },
     {
       "subject": "arabe/la/2025_g3_sujet.pdf",
@@ -9724,7 +9754,11 @@
         "L1B",
         "L2",
         "L'1"
-      ]
+      ],
+      "correction": {
+        "c": "portugais/l2/2024_g1_corrige.pdf"
+      },
+      "empreinte_corrige": "08688a4dd4160c32cd08cdb59a7968171a1f77b60a28ca25fc6c51462f170351"
     },
     {
       "subject": "portugais/l2/2024_g2_sujet.pdf",
@@ -11255,6 +11289,104 @@
       "printed": [
         "STEG",
         "STIDD"
+      ]
+    },
+    {
+      "subject": "histoire-geographie/l1/2024_g1b_sujet.pdf",
+      "sha256": "44fa1911404381c1fbb7cd101c807175075a98ba34e8a82612c739f073cf051d",
+      "year": 2024,
+      "group": 3,
+      "matter": "histoire-geographie",
+      "series": [
+        "l1",
+        "l2",
+        "la",
+        "s1",
+        "s1a-s2a",
+        "s2",
+        "s4",
+        "s4-s5",
+        "s5"
+      ],
+      "printed": [
+        "L2",
+        "LA",
+        "L1A",
+        "L1B",
+        "L'1",
+        "S1",
+        "S2",
+        "S2A",
+        "S4",
+        "S5"
+      ],
+      "correction": {
+        "cl": "l2/histoire-geographie/corrige-2024-non-officiel.html"
+      }
+    },
+    {
+      "subject": "svt/l1/2018_g1_sujet.pdf",
+      "sha256": "29ba02c85e5cdafe1788986b598c66cd57370c03d903f028b4a377ef664e167e",
+      "year": 2018,
+      "group": 1,
+      "matter": "svt",
+      "series": [
+        "l2"
+      ],
+      "printed": [
+        "L2"
+      ]
+    },
+    {
+      "subject": "svt/l1/2014_g2_sujet.pdf",
+      "sha256": "9383116a861ba20f5bdea160a7f3d46e84fd2f78c06ddbfd98d825740ce2ca36",
+      "year": 2014,
+      "group": 2,
+      "matter": "svt",
+      "series": [
+        "l2"
+      ],
+      "printed": [
+        "L2"
+      ]
+    },
+    {
+      "subject": "svt/l1/2013_g2_sujet.pdf",
+      "sha256": "e47feccf7c5e6d562dc5d645ebbb1af6d282f34b31ab6829423a76a867dc3f5c",
+      "year": 2013,
+      "group": 2,
+      "matter": "svt",
+      "series": [
+        "l2"
+      ],
+      "printed": [
+        "L2"
+      ]
+    },
+    {
+      "subject": "svt/l1/2010_g2_sujet.pdf",
+      "sha256": "8d0a4d03292df1463a0474a909425ad7518e5315f321bd3c240ca392fb1254b9",
+      "year": 2010,
+      "group": 2,
+      "matter": "svt",
+      "series": [
+        "l2"
+      ],
+      "printed": [
+        "L2"
+      ]
+    },
+    {
+      "subject": "maths/l1/2021_g2_sujet.pdf",
+      "sha256": "0273f228ae9756555f4e45d44309468c42573cce8c576b5136335d7e7b4df9b9",
+      "year": 2021,
+      "group": 2,
+      "matter": "maths",
+      "series": [
+        "lar"
+      ],
+      "printed": [
+        "L-AR"
       ]
     }
   ]

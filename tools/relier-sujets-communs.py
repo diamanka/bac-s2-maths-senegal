@@ -10,6 +10,9 @@ def appliquer(records, meta, canon):
     for rule in proofs:
         p = rule['subject']
         assert p in meta and meta[p][0] == rule['sha256'], (p, 'version du sujet modifiée')
+        if rule.get('empreinte_corrige'):
+            c=rule['correction']['c']
+            assert c in meta and meta[c][0]==rule['empreinte_corrige'], (c, 'version du corrigé modifiée')
     for p, fix in fixes.items():
         assert p in meta and meta[p][0] == fix['sha256'], (p, 'version du sujet modifiée')
     def key(e):
@@ -33,7 +36,13 @@ def appliquer(records, meta, canon):
         if fix.get('cl_non') and e.get('cl') in (
                 'maths/l1/2023_g1_corrige.pdf','maths/la/2023_g1_corrige.pdf'):
             e.pop('cl',None)
+        if fix.get('retirer_cl') and e.get('cl')==fix['retirer_cl']:e.pop('cl')
         if 'cl' in fix:e['cl']=fix['cl']
+        if e.get('c') and e['c'] in fix.get('corriges_complementaires',()):
+            docs=e.setdefault('documents',[])
+            if not any(d['href']==e['c'] for d in docs):
+                docs.append(dict(href=e['c'],label='Autre corrigé (site tiers)'))
+            for k in ('c','cn','aide'):e.pop(k,None)
         if 'c' in fix and (not e.get('c') or e.get('c') in fix.get('remplacer_pdf',())):
             for k in ('cn','aide'):e.pop(k,None)
             e['c']=fix['c']
@@ -100,5 +109,13 @@ def appliquer(records, meta, canon):
                 if k not in docs or keep.get(k):continue
                 if k in ('aide','cn') and keep.get('c')!=docs.get('c'):continue
                 keep[k]=docs[k]
+    # Si un corrigé a été déplacé vers le sujet exact, ne pas maintenir
+    # au groupe d'origine une fiche vide qui renvoie au même document.
+    deplaces = {fix['retirer_cl'] for fix in fixes.values() if fix.get('retirer_cl')}
+    for entries in records.values():
+        attaches = {(e['y'],e.get('cl')) for e in entries if e.get('s') and e.get('cl') in deplaces}
+        entries[:] = [e for e in entries if not (
+            not any(e.get(k) for k in ('s','scan','c','documents'))
+            and (e['y'],e.get('cl')) in attaches)]
     for k in list(records):
         if not records[k]:del records[k]

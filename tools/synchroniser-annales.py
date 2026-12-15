@@ -580,7 +580,7 @@ def main():
             if rule and (e['y'],e['g'])==(rule['annee'],rule['groupe']) and not e.get('cl'):
                 e['cl']=rule['corrige']
     # Appariements vérifiés sur le PDF exact, par série.
-    for scope in ('s2','s1'):
+    for scope in ('s2','s1','l1','l2'):
         for rule in json.loads(read(f'tools/corriges-{scope}-verifies.json')):
             paper=rule['sujet']
             assert meta[paper][0]==rule['empreinte'],paper
@@ -606,6 +606,8 @@ def main():
                 u=urlsplit(rule[k])
                 if not u.scheme:
                     assert Path(u.path).is_file(),u.path
+                    if rule.get('empreinte_corrige'):
+                        assert hashlib.sha256(Path(u.path).read_bytes()).hexdigest()==rule['empreinte_corrige'],u.path
                     if u.fragment and u.path.endswith('.html'):
                         assert f'id="{u.fragment}"' in read(u.path),rule[k]
             # La reprise historique d’un corrigé web ne doit pas créer une fiche
@@ -681,14 +683,14 @@ def main():
         if is_philo_l2:
             # La liste principale contient les mêmes sujets, corrections et suppléments.
             h=re.sub(r'<!-- Début catalogue PDF -->.*?<!-- Fin catalogue PDF -->','',h,count=1,flags=re.S)
-        if is_philo_l2 or s in ('s2','s1'):
+        if is_philo_l2 or s in ('s2','s1','l1','l2'):
             h=re.sub(r'^var G=.*?;$',lambda q:q[0].replace('var G=Number(', 'var G=(new URLSearchParams(location.search).get("g")==="all")?"all":Number(',1),h,count=1,flags=re.M)
         if '// Annales : interface commune' in h:
             a0=h.index('// Annales : interface commune'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2 or s in ('s2','s1'), s2_corrections=s in ('s2','s1'))+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2 or s in ('s2','s1','l1','l2'), s2_corrections=s in ('s2','s1','l1','l2'))+h[b0:]
         else:
             a0=h.index('function L()'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2 or s in ('s2','s1'), s2_corrections=s in ('s2','s1'))+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=is_philo_l2 or s in ('s2','s1','l1','l2'), s2_corrections=s in ('s2','s1','l1','l2'))+h[b0:]
         if 'id="pt-ann"' in h:
             h=re.sub(r"^  h\+='<div class=\"secs\"'?.*?\[\[\"ann\",\"📄 Annales du Bac\"\]\]\.map.*?\n",'',h,flags=re.M)
         write(p,with_assets(p,h))
@@ -750,7 +752,7 @@ def main():
                 if e.get('c'):
                     corrections.append(doc(e['c'],e.get('aide') or 'Corrigé'+(' — statut non vérifié' if e.get('cn') else ''),auto=not e.get('scan_c')))
                 if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c'))))
-                only_aid=e.get('aide') and (s not in ('s2','s1') or (not e.get('cl') and not re.match(r'^Corrigé',e['aide'],re.I)))
+                only_aid=e.get('aide') and (s not in ('s2','s1','l1','l2') or (not e.get('cl') and not re.match(r'^Corrigé',e['aide'],re.I)))
                 if corrections: links.append('<details class="ann-correction"><summary>'+('Voir le document' if only_aid else 'Voir le corrigé')+'</summary>'+''.join(corrections)+'</details>')
                 if e.get('documents'):
                     links.append('<details class="ann-correction"><summary>Documents complémentaires</summary>'
@@ -781,6 +783,7 @@ def main():
 
     for k in set(records)|set(scans):
         both=sorted(records.get(k,[])+scans.get(k,[]),key=lambda e:(-e['y'],e['g'],e.get('code','')))
+        if not both: continue
         for e in both: year_index[e['y']].append((k,e))
         panel.setdefault(k[0],{})[k]=both
     def page(p,title,desc,body):
@@ -815,14 +818,20 @@ def main():
             if not (p.parent/m/'index.html').is_file():
                 h=h.replace(f'href="{m}/"',f'href="{href}#{m}"')
         if s=='s3': h=h.replace('href="technique/"',f'href="{href}"')
-        if s=='l2':
-            # Suivre les années des sujets publiés, sans compter les corrigés isolés.
-            years=sorted({e['y'] for e in panel[s].get((s,'philosophie'),[]) if e.get('s') or e.get('scan')})
-            if years:
+        if s in ('l1','l2'):
+            # L'intervalle est calculé d'après les sujets, pas les corrigés isolés.
+            for _,m in sorted(panel[s]):
+                years=sorted({e['y'] for e in panel[s][s,m] if e.get('s') or e.get('scan')})
+                if not years: continue
                 period=f'en {years[0]}' if len(years)==1 else f'de {years[0]} à {years[-1]}'
-                caption=f"Annales {period} : sujets et corrigés lorsqu'ils existent."
-                h=re.sub(r'(<a class="ch" href="philosophie/"><b>Philosophie</b><small>)[^<]*(</small></a>)',
-                         lambda m:m[1]+escape(caption,quote=False)+m[2],h,count=1)
+                caption=escape(f"Annales {period} : sujets et corrigés lorsqu'ils existent.",quote=False)
+                target=f'{href}#{m}'
+                anchors=rf'{re.escape(m)}/|{re.escape(target)}'
+                pattern=rf'(<a class="ch" href="(?:{anchors})"><b>[^<]+</b><small>)[^<]*(</small></a>)'
+                h,n=re.subn(pattern,lambda q:q[1]+caption+q[2],h,count=1)
+                if not n and s=='l1' and m in ('italien','russe'):
+                    tile=f'<a class="ch" href="{target}"><b>{escape(matlabel(m))}</b><small>{caption}</small></a>'
+                    h=re.sub(r'(</div>\s*</main>)',lambda q:tile+'\n'+q[1],h,count=1)
 
         if s in ('s3','s4-s5','s1a-s2a','lar','la'):
             debut='<!-- Début accès matières communes -->'; fin='<!-- Fin accès matières communes -->'
@@ -1000,8 +1009,8 @@ home();
         )
     if series_notes:
         rendered = rendered.replace(
-            "    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';",
-            "    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';\n    if(e.series_note)meta+=(meta?' · ':'')+e.series_note;",
+            "    return '<button type=", 
+            "    if(e.series_note)meta+=(meta?' · ':'')+e.series_note;\n    return '<button type=",
         )
     if s2_corrections:
         rendered=rendered.replace("(e.aide?'Voir le document':'Voir le corrigé')",
