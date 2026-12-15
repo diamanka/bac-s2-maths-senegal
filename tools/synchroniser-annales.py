@@ -562,6 +562,23 @@ def main():
         if e['g'] == 3 and e.get('code') in PHILO_LA_REMPLACEMENTS:
             e['edition'] = PHILO_LA_REMPLACEMENTS[e['code']]
     runpy.run_path('tools/relier-sujets-communs.py')['appliquer'](records, meta, canon)
+    # Quatre cahiers vérifiés sur le code imprimé et sur les pages du scan.
+    # Jamais de rapprochement à partir de la seule année ou du seul groupe.
+    scan_corriges = {}
+    for rule in json.loads(read('tools/maths-s2-corriges-scans.json')):
+        paper=rule['sujet']; correction=rule['corrige']
+        assert meta[paper]==(rule['empreinte'],[rule['code']]), paper
+        assert f'<meta name="code-epreuve" content="{rule["code"]}">' in read(correction), correction
+        for img, sha in rule['images'].items():
+            assert hashlib.sha256(Path(img).read_bytes()).hexdigest()==sha, img
+        scan_corriges[(rule['annee'],rule['groupe'])]=rule
+    by_subject = {r['sujet']: r for r in scan_corriges.values()}
+    for (series,matiere), entries in records.items():
+        if matiere!='maths': continue
+        for e in entries:
+            rule=by_subject.get(e.get('s'))
+            if rule and (e['y'],e['g'])==(rule['annee'],rule['groupe']) and not e.get('cl'):
+                e['cl']=rule['corrige']
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
     def url(page,target):
         u=urlsplit(target)
@@ -654,6 +671,13 @@ def main():
                     item['s']=e['s']
                     e={k:v for k,v in e.items() if k!='s'}
                     if not (e.get('c') or e.get('cl')): continue
+                rule=scan_corriges.get(key) if (s,m)==('s2','maths') else None
+                if (rule and not item.get('scan_c') and e.get('s')==rule['sujet']
+                        and item['imgs'][0]==list(rule['images'])):
+                    item['cl']=rule['corrige']
+                    # Garder le PDF à disposition sans afficher le même corrigé deux fois.
+                    if e.get('cl')==item['cl']:
+                        e={k:v for k,v in e.items() if k!='cl'}
                 item.setdefault('alternatives',[]).append(e)
             return sorted(result+list(archived.values()),key=lambda e:(-e['y'],e['g'],not bool(e.get('s') or e.get('scan')),e.get('code',''),e.get('s',''),e.get('c',''),e.get('cl','')))
         for s,m in sorted(buckets,key=lambda x:(list(SER).index(x[0]) if x[0] in SER else len(SER),x[0],x[1]!='maths',matlabel(x[1]),x[1])):
