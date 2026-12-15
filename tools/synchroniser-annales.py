@@ -469,6 +469,10 @@ def main():
         u=urlsplit(target)
         if u.scheme or u.netloc: return target
         q=Path(os.path.normpath(Path(page).parent/unquote(u.path))).as_posix()
+        # Ancien lien mal relativisé : il vise cette même page, pas un autre corrigé.
+        svt_l2='corrections/Corriges-SVT-L2-2021-2024-2025.html'
+        if re.fullmatch(r'(?:\.\./)+'+re.escape(svt_l2),q) and Path(svt_l2).is_file():
+            q=svt_l2
         return q+('#'+u.fragment if u.fragment else '')
     def bare(x): return x.split('#')[0] if x else x
     conflicts=[]; reattached=0; appended=0
@@ -477,6 +481,10 @@ def main():
         extra=records.get((ser0,'histoire'),[]) if mat0=='histoire-geographie' else []
         for ce in prev[page]:
             e2=dict(ce)
+            if e2.get('documents'):
+                # DATA utilise des liens relatifs à la page, tandis que les
+                # enregistrements et catalogues attendent des chemins racine.
+                e2['documents']=[dict(d,href=rootrel(page,d['href'])) for d in e2['documents']]
             for k in ('s','c','cl'):
                 if e2.get(k):
                     r=rootrel(page,e2[k]); path=bare(r)
@@ -753,7 +761,52 @@ def main():
                 e['cl'] = r['corrige']
                 seen.append(serie)
         assert sorted(seen) == sorted(r['series']), (r['sujet'], seen)
-    for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
+    # Nettoyer les références héritées au dernier moment : un PDF absent ne
+    # compte pas comme sujet, mais le corrigé valide reste consultable séparément.
+    def lien_valide(href):
+        u=urlsplit(href)
+        return bool(u.scheme or u.netloc or (not Path(u.path).is_absolute()
+                    and '..' not in Path(u.path).parts and Path(u.path).is_file()))
+    for (serie,matiere), entries in records.items():
+        for e in entries:
+            if e.get('documents'):
+                docs={}
+                for d in e['documents']:
+                    if lien_valide(d['href']): docs.setdefault(d['href'],d)
+                if docs: e['documents']=list(docs.values())
+                else: e.pop('documents')
+            for k in ('s','sujet_extrait','c','cl'):
+                if e.get(k) and not lien_valide(e[k]):
+                    print('Lien hérité écarté :',serie,matiere,e.pop(k))
+                    if k=='c':
+                        for flag in ('cn','aide','document_en_premier'): e.pop(flag,None)
+                    elif k=='cl': e.pop('document_en_premier',None)
+            if not (e.get('s') or e.get('scan')):
+                e.pop('sujet_extrait',None)
+                e['seul']=True
+        # Retirer uniquement la carte sans sujet dont les mêmes liens sont
+        # déjà présents sur une autre carte ; ne rien rattacher par élimination.
+        def liens(e): return {e[k] for k in ('c','cl') if e.get(k)}
+        seen=set()
+        kept=[]
+        for e in entries:
+            if not (e.get('s') or e.get('scan')) and not e.get('documents'):
+                urls=liens(e)
+                key=(e['y'],e['g'],frozenset(urls))
+                if not urls or key in seen or any((r.get('s') or r.get('scan'))
+                        and (r['y'],r['g'])==(e['y'],e['g']) and urls <= liens(r) for r in entries):
+                    continue
+                seen.add(key)
+            kept.append(e)
+        entries[:]=sorted(kept,key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
+
+    # Alias classé comme matière à cause de son nom de fichier. La carte de
+    # maths S3 présente déjà exactement le même lien canonique.
+    cle_alias=('s3','bac-2026-s3-maths-corrige-g1')
+    entries=records.get(cle_alias,[])
+    entries[:]=[e for e in entries if e.get('s') or e.get('documents') or not any(
+        r.get('s') and (r['y'],r['g'])==(e['y'],e['g']) and liens(e) <= liens(r)
+        for r in records.get(('s3','maths'),[]))]
     def url(page,target):
         u=urlsplit(target)
         if u.scheme or u.netloc: return target
