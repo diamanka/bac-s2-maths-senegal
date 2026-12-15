@@ -630,6 +630,36 @@ def main():
                 entries[:]=[other for other in entries if not (
                     other.get('s')==x['href'] and other['y']==e['y'] and other['g'] in (e['g'],x.get('groupe',e['g'])))]
     runpy.run_path('tools/classer-annales-verifiees.py')['appliquer'](records, meta, canon)
+    # Les PDF d’anglais vérifiés contiennent un sujet puis une clé de correction.
+    # Garder le PDF source pour l’appariement et exposer chaque extrait séparément.
+    for r in json.loads(read('tools/sujets-anglais-corriges-extraits.json')):
+        assert meta[r['original']][0]==r['empreinte'],r['original']
+        for k in ('sujet','corrige'):
+            assert hashlib.sha256(Path(r[k]).read_bytes()).hexdigest()==r[k+'_sha256'],r[k]
+        seen=set()
+        for (serie,matiere),es in records.items():
+            if matiere!='anglais': continue
+            for e in es:
+                if e['y']!=r['annee'] or e['g']!=r['groupe'] or e.get('s') not in meta or meta[e['s']][0]!=r['empreinte']: continue
+                seen.add(serie)
+                e['sujet_extrait']=r['sujet']
+                e['corrige_extrait']=r['corrige']
+                supplements=e.setdefault('documents',[])
+                original=dict(href=r['original'],label='PDF d’origine (sujet et corrigé)')
+                if original not in supplements: supplements.append(original)
+                if e.get('c'):
+                    c_path=urlsplit(e['c']).path
+                    if c_path in meta and meta[c_path][0]==r['empreinte']:
+                        e.pop('c',None)
+                        e.pop('aide',None)
+                        e.pop('cn',None)
+                    elif e['c']==r.get('ancien_corrige'):
+                        doc=dict(href=e['c'],label='Autre version du corrigé')
+                        if e['c']!=r['corrige'] and doc not in supplements: supplements.append(doc)
+                        e.pop('c',None)
+                        e.pop('aide',None)
+                        e.pop('cn',None)
+        assert set(r['series']).issubset(seen),(r['original'],sorted(seen),r['series'])
     # Des corrigés issus d’un recueil ont une page et un PDF individuels.
     # Proposer la page imprimable comme document principal, avec le PDF conservé.
     documents_corriges={}
@@ -711,7 +741,7 @@ def main():
     for p,(h,a,b,s,m) in config.items():
         entries=records.get((s,m),[])
         if m=='histoire-geographie': entries=sorted(entries+records.get((s,'histoire'),[]),key=lambda e:(-e['y'],e['g']))
-        data=[{k:(url(p,v) if k in ('s','c','cl') else v) for k,v in e.items()} for e in entries]
+        data=[{k:(url(p,v) if k in ('s','c','cl','sujet_extrait','corrige_extrait') else v) for k,v in e.items()} for e in entries]
         for e in data:
             if e.get('documents'):
                 e['documents'] = [dict(doc,href=url(p,doc['href'])) for doc in e['documents']]
@@ -788,10 +818,10 @@ def main():
             ordinal=Counter()
             for e in entries:
                 subject=bool(e.get('s') or e.get('scan'))
-                corrected=bool(e.get('c') or e.get('cl') or e.get('scan_c') or e.get('corrige_images'))
+                corrected=bool(e.get('corrige_extrait') or e.get('c') or e.get('cl') or e.get('scan_c') or e.get('corrige_images'))
                 status=('Sujet + corrigé' if corrected else 'Sujet seul') if subject else 'Pas de sujet disponible'
                 links=[]; corrections=[]
-                if e.get('s'): links.append(doc(e['s'],'Sujet',auto=True))
+                if e.get('s'): links.append(doc(e.get('sujet_extrait',e['s']),'Sujet',auto=True))
                 elif e.get('scan'): links.append(doc(e['scan'],'Sujet',e['imgs'][0],True))
                 if e.get('scan_c'):
                     if e['scan_note']:
@@ -801,13 +831,15 @@ def main():
                 if e.get('corrige_images'):
                     cimg=e['corrige_images']
                     corrections.append(doc(cimg['href'],'Corrigé',cimg['pages'],True))
+                if e.get('corrige_extrait'):
+                    corrections.append(doc(e['corrige_extrait'],'Corrigé (Answer Key)',auto=True))
                 if e.get('document_en_premier'):
                     corrections.extend((doc(e['cl'],'Corrigé rédigé (format document)',auto=True),doc(e['c'],'Télécharger le corrigé PDF')))
                 else:
                     if e.get('c'):
                         corrections.append(doc(e['c'],e.get('aide') or 'Corrigé'+(' — statut non vérifié' if e.get('cn') else ''),auto=not (e.get('scan_c') or e.get('corrige_images'))))
                     if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c') or e.get('corrige_images'))))
-                only_aid=e.get('aide') and (not e.get('cl') and not re.match(r'^Corrigé',e['aide'],re.I))
+                only_aid=not e.get('corrige_extrait') and e.get('aide') and (not e.get('cl') and not re.match(r'^Corrigé',e['aide'],re.I))
                 if corrections: links.append('<details class="ann-correction"><summary>'+('Voir le document' if only_aid else 'Voir le corrigé')+'</summary>'+''.join(corrections)+'</details>')
                 documents=e.get('documents',())
                 # Certains cahiers scannés regroupent la version PDF sous
@@ -1040,9 +1072,9 @@ function home(){
   var entries=L();
   if(!entries.length)h+='<p class="note">Aucun document pour ce groupe.</p>';
   h+='<div class="ann-grid">'+entries.map(function(e,i){
-    var status=e.s?(e.c||e.cl?'Sujet + corrigé':'Sujet seul'):'Pas de sujet disponible';
+    var status=e.s?(e.c||e.cl||e.corrige_extrait?'Sujet + corrigé':'Sujet seul'):'Pas de sujet disponible';
     var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';
-    return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl)&&!e.cn?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
+    return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl||e.corrige_extrait)&&!e.cn?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
   }).join('')+'</div></div>';
   app.innerHTML=h;
   app.querySelectorAll('button.yr').forEach(function(b){b.onclick=function(){show(entries[+b.dataset.i])}});
@@ -1053,9 +1085,10 @@ function bindSec(){app.querySelectorAll('button.sec').forEach(function(b){b.oncl
 function reader(link,label,auto){return '<div class="ann-reader" data-kind="'+(/\\.pdf(?:[?#]|$)/i.test(link)?'pdf':'html')+'"'+(auto?' data-auto':'')+'><a href="'+esc(link)+'">'+label+'</a><div class="ann-render"></div></div>'}
 function show(e){
   var h='<div class="ann-ui"><button class="back" id="bk">← Toutes les années</button><h2>'+e.y+' · '+GROUPS[e.g]+'</h2>';
-  if(e.s)h+=reader(e.s,'Sujet',true);
+  if(e.s)h+=reader(e.sujet_extrait||e.s,'Sujet',true);
   else h+='<p>Pas de sujet disponible</p>';
-  if(e.document_en_premier)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+reader(e.cl,'Corrigé rédigé (format document)',true)+reader(e.c,'Télécharger le corrigé PDF',false)+'</details>';
+  if(e.corrige_extrait)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+reader(e.corrige_extrait,'Corrigé (Answer Key)',true)+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',false):'')+(e.c?reader(e.c,'Autre version du corrigé',false):'')+'</details>';
+  else if(e.document_en_premier)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+reader(e.cl,'Corrigé rédigé (format document)',true)+reader(e.c,'Télécharger le corrigé PDF',false)+'</details>';
   else if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>'+(e.aide?'Voir le document':'Voir le corrigé')+'</summary>'+(e.c?reader(e.c,e.aide?esc(e.aide):'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
   app.innerHTML=h+'</div>';
   var back=document.getElementById('bk');
