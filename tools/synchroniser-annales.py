@@ -853,7 +853,7 @@ def main():
                         docs=[doc(v[k],txt) for k,txt in [('s','Sujet'),('c','Corrigé'+(' — statut non vérifié' if v.get('cn') else '')),('cl','Corrigé rédigé (non officiel)')] if v.get(k)]
                         other.append('<div class="ann-variant">'+''.join(docs)+'</div>')
                     links.append('<details class="ann-alternatives"><summary>Autres documents</summary>'+''.join(other)+'</details>')
-                ok=' class="ann-ok"' if subject and corrected and not e.get('cn') else ''
+                ok=' class="ann-ok"' if subject and corrected else ''
                 visible=e['g']==int(selected) if selected.isdigit() else selected=='all' or e['g'] in (3,4)
                 group_label=f'<small class="ann-meta">{escape(GROUP[e["g"]])}</small>' if not maths or e['g'] in (3,4) else ''
                 key=e['y'],e['g']
@@ -1068,7 +1068,7 @@ function home(){
   h+='<div class="ann-grid">'+entries.map(function(e,i){
     var status=e.s?(e.c||e.cl?'Sujet + corrigé':'Sujet seul'):'Pas de sujet disponible';
     var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';
-    return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl)&&!e.cn?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
+    return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl)?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
   }).join('')+'</div></div>';
   app.innerHTML=h;
   app.querySelectorAll('button.yr').forEach(function(b){b.onclick=function(){show(entries[+b.dataset.i])}});
