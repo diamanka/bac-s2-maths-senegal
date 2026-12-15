@@ -678,7 +678,7 @@ def main():
     for entries in records.values():
         for e in entries:
             c=e.get('c')
-            if c in documents_corriges and not e.get('cl'):
+            if c in documents_corriges and e.get('cl') in (None, documents_corriges[c]):
                 e['cl']=documents_corriges[c]
                 e['document_en_premier']=True
     r=json.loads(read('tools/maths-s3-corrige-scan.json'))
