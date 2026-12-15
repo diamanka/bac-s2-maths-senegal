@@ -643,7 +643,9 @@ def main():
     # remplacer le document ; garde-fous sur l’épreuve et le corrigé exacts.
     for r in json.loads(read('tools/corriges-illustres.json')):
         assert meta[r['sujet']][0]==r['empreinte'],r['sujet']
-        assert hashlib.sha256(Path(r['corrige_pdf']).read_bytes()).hexdigest()==r['empreinte_corrige'],r['corrige_pdf']
+        corrige_paths={r['corrige_pdf'], *r.get('corriges_equivalents', ())}
+        for pdf in corrige_paths:
+            assert hashlib.sha256(Path(pdf).read_bytes()).hexdigest()==r['empreinte_corrige'],pdf
         u=urlsplit(r['illustration']); page_ill=read(u.path)
         if u.fragment: assert f'id="{u.fragment}"' in page_ill,r['illustration']
         assert '<figure' in page_ill and '<svg' in page_ill,r['illustration']
@@ -652,7 +654,7 @@ def main():
             found=[e for e in es if e['y']==r['annee']
                    and e['g'] in (r['groupe_source'],r['groupe'])
                    and e.get('s') in meta and meta[e['s']][0]==r['empreinte']
-                   and r['corrige_pdf'] in (e.get('c'),e.get('cl'))]
+                   and corrige_paths.intersection((e.get('c'),e.get('cl')))]
             assert len(found)==1,(series,r['sujet'],len(found))
             e=found[0];e['g']=r['groupe']
             doc=dict(href=r['illustration'],label=r.get('libelle','Version illustrée du corrigé (HTML)'),type='illustration')
