@@ -36,6 +36,23 @@ CODES_COURTS = {
     'philosophie/l2/2021_g2_sujet.pdf': '21G02NB0112',
     'philosophie/l2/2022_g2_sujet.pdf': '22G02NB0112',
 }
+# Philosophie : exceptions contrôlées sur les en-têtes et le contenu,
+# indépendantes de l’ancienne présentation HTML.
+PHILO_L2_2010_REMPLACEMENT = 'philosophie/l2/2010_g1_vr_sujet.pdf'
+PHILO_L_2024_CANEVAS = 'philosophie/l1/bac-2024-l1-philosophie-corrige-g1.pdf'
+PHILO_L_2026_CANEVAS = 'philosophie/l1/bac-2026-l1-philosophie-corrige-g1.pdf'
+PHILO_L_CANEVAS_SHA = {
+    '29e41b6b99a3f94b7c3bb6e8ff6d1a97fbe11ce4fd2e0ee0122e4b13388d0876',
+    '345e39da62659e04889a4af228c41aecdeac916b9c242541bfc01da4974a4ee4',
+}
+PHILO_LA_REMPLACEMENTS = {
+    f'{year}{suffix}': title
+    for year in (2024, 2026)
+    for suffix, title in (
+        ('GL02RA0107', 'Sujet commun en français'),
+        ('GL43RA0149', 'Sujet L-AR en arabe'),
+    )
+}
 decoder = json.JSONDecoder()
 # Codes d’anciens en-têtes : vérifier ces documents sans élargir l’appariement.
 ENTETES_ANCIENS = {
@@ -125,6 +142,7 @@ def local(page, url):
     return p.as_posix() if p.is_file() else None
 
 def groups(p, codes):
+    if p == PHILO_L2_2010_REMPLACEMENT: return 3  # en-tête : 10 G 02 A R
     if p in ENTETES_ANCIENS: return 2 if re.search(r'\bB\b', codes[0]) else 1
     if len(codes) == 1:
         c = codes[0]
@@ -225,7 +243,8 @@ def main():
                     if e.get('y',0)>=2006: legacy_written.add((restored_series,mat,e['y'],e.get('g',0),link))
                     if cl.endswith('.pdf'): non_official.add(cl)
             if not s: continue
-            if c: weak[(restored_series,mat,s)] = c
+            if c and not (restored_series == 's1' and mat == 'philosophie' and c == PHILO_L_2024_CANEVAS):
+                weak[(restored_series,mat,s)] = c
             for k in ('sp','cp','cn','n'):
                 if k in e: hints[(restored_series,mat,s)][k] = e[k]
 
@@ -255,6 +274,10 @@ def main():
             # L’en-tête indique L-AR. Garder l’ancienne URL du PDF fonctionnelle.
             assert meta[p][0] == '647fcde3bd66710be479ddc18e11efafc12052791eb06e3c94e83fcc09b5b967', p
             dims[p] = ('lar', *dims[p][1:])
+        if meta[p][0] in PHILO_L_CANEVAS_SHA:
+            # Deux chemins (L1 / S1) servent des octets identiques pour 2024.
+            # Un canevas des séries L n’est jamais candidat à un appariement.
+            dims[p] = (*dims[p][:3], 'supplement')
         if meta[p][0] in AIDES:
             dims[p] = (*dims[p][:3], 'aide')
         if meta[p][0] == '449468c938340d527748f429bdc4d59553de32d9fb9f4f2d425ea0df443f0465':
@@ -428,6 +451,18 @@ def main():
                     r=rootrel(page,e2[k]); path=bare(r)
                     if path in meta and dims[path][3] in ('s','c'): r=canon(path)+(r[len(path):])
                     e2[k]=r
+            if mat0 == 'philosophie':
+                # Ni un ancien lien, ni une copie sous un autre nom ne peuvent
+                # réinstaller ces canevas comme corrigés principaux.
+                for k in ('c','cl'):
+                    p0 = bare(e2.get(k))
+                    if p0 in meta and meta[p0][0] in PHILO_L_CANEVAS_SHA:
+                        e2.pop(k)
+                        if k == 'c':
+                            for flag in ('cn','aide'): e2.pop(flag, None)
+                if not any(e2.get(k) for k in ('s','c','cl')): continue
+            if mat0 == 'philosophie' and ser0 == 'l2' and e2.get('s') == PHILO_L2_2010_REMPLACEMENT:
+                e2['g'] = 3  # La liste historique peut encore contenir l’alias g=1.
             def same(g):
                 if g.get('scan'): return False
                 if (g['y'],g['g'])!=(e2['y'],e2['g']): return False
@@ -500,6 +535,23 @@ def main():
                         real['aide'] = real.get('aide') or e.get('aide')
                 entries.remove(e); removed_orph += 1
     print(f'corrige-seul orphelins retires (session deja couverte par un sujet) : {removed_orph}')
+    # Conserver les canevas vérifiés comme suppléments, sans les confondre
+    # avec les sujets ou les corrigés rédigés du document principal.
+    supplements = (
+        ('l1','2024GL02NA0107',PHILO_L_2024_CANEVAS,'Canevas d’évaluation (le sujet 2 diffère)'),
+        ('l1','2026GL02NA0107',PHILO_L_2026_CANEVAS,'Canevas d’évaluation'),
+        ('l2','2026GL02NA0107',PHILO_L_2026_CANEVAS,'Canevas d’évaluation'),
+    )
+    for series, code, href, title in supplements:
+        if href in meta:
+            for e in records[series,'philosophie']:
+                if e.get('s') and e.get('code') == code:
+                    if e.get('c') == href:
+                        for k in ('c','cn','aide'): e.pop(k, None)
+                    e.setdefault('documents', []).append(dict(href=href,label=title))
+    for e in records['la','philosophie']:
+        if e['g'] == 3 and e.get('code') in PHILO_LA_REMPLACEMENTS:
+            e['edition'] = PHILO_LA_REMPLACEMENTS[e['code']]
     for entries in records.values(): entries.sort(key=lambda e:(-e['y'],e['g'],e.get('code',''),e.get('s',''),e.get('c','')))
     def url(page,target):
         u=urlsplit(target)
@@ -538,6 +590,9 @@ def main():
         entries=records.get((s,m),[])
         if m=='histoire-geographie': entries=sorted(entries+records.get((s,'histoire'),[]),key=lambda e:(-e['y'],e['g']))
         data=[{k:(url(p,v) if k in ('s','c','cl') else v) for k,v in e.items()} for e in entries]
+        for e in data:
+            if e.get('documents'):
+                e['documents'] = [dict(doc,href=url(p,doc['href'])) for doc in e['documents']]
         h=h[:a]+json.dumps({s:data},ensure_ascii=False).replace('</','<\\/')+h[b:]
         h=re.sub(r'var SER\s*=.*?;', 'var SER='+json.dumps(s)+';', h,count=1)
         h=re.sub(r'var G\s*=.*?;', 'var G=Number(new URLSearchParams(location.search).get("g") ?? (DATA[SER].find(e=>e.g===1)||DATA[SER][0]||{g:1}).g);',h,count=1)
@@ -554,10 +609,10 @@ def main():
             h=h.replace('</head>',responsive+'\n</head>',1)
         if '// Annales : interface commune' in h:
             a0=h.index('// Annales : interface commune'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0])+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=(s in ('l1','l2') and m=='philosophie'))+h[b0:]
         else:
             a0=h.index('function L()'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0])+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=(s in ('l1','l2') and m=='philosophie'))+h[b0:]
         if 'id="pt-ann"' in h:
             h=re.sub(r"^  h\+='<div class=\"secs\"'?.*?\[\[\"ann\",\"📄 Annales du Bac\"\]\]\.map.*?\n",'',h,flags=re.M)
         write(p,with_assets(p,h))
@@ -613,6 +668,9 @@ def main():
                     corrections.append(doc(e['c'],e.get('aide') or 'Corrigé'+(' — statut non vérifié' if e.get('cn') else ''),auto=not e.get('scan_c')))
                 if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c'))))
                 if corrections: links.append('<details class="ann-correction"><summary>'+('Voir le document' if e.get('aide') else 'Voir le corrigé')+'</summary>'+''.join(corrections)+'</details>')
+                if e.get('documents'):
+                    links.append('<details class="ann-correction"><summary>Documents complémentaires</summary>'
+                                 + ''.join(f'<p><a href="{escape(url(page,x["href"]))}">{escape(x["label"])}</a></p>' for x in e['documents'])+'</details>')
                 if e.get('alternatives'):
                     other=[]
                     for v in e['alternatives']:
@@ -623,7 +681,9 @@ def main():
                 visible=e['g']==int(selected) if selected.isdigit() else selected=='all' or e['g'] in (3,4)
                 group_label=f'<small class="ann-meta">{escape(GROUP[e["g"]])}</small>' if not maths or e['g'] in (3,4) else ''
                 key=e['y'],e['g']
-                if subject and variants[key]>1:
+                if e.get('edition'):
+                    group_label+=f'<small class="ann-meta">{escape(e["edition"])}</small>'
+                elif subject and variants[key]>1:
                     ordinal[key]+=1
                     group_label+=f'<small class="ann-meta">Sujet {ordinal[key]}</small>'
                 rows.append(f'<details class="ann-card" data-g="{e["g"]}"'+('' if visible else ' hidden')+f'><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small>{group_label}</summary><div class="ann-docs">'+''.join(links)+'<button type="button" class="ann-close">← Retour aux épreuves</button></div></details>')
@@ -646,6 +706,7 @@ def main():
         for k,e in entries:
             buckets[k].append(e)
             unique.update(e[f] for f in ('s','c','cl') if e.get(f))
+            unique.update(doc['href'] for doc in e.get('documents', ()))
             if e.get('scan'): unique.update(e['scan']+'#'+k for k in (('s','c') if e['scan_c'] else ('s',)))
         count=len(unique)
         ycards.append((y,count))
@@ -731,7 +792,7 @@ def main():
     print(f'{len(config)} pages matière ; {len(panel)} séries ; {len(year_index)} années ; {len(paths)} PDF ; {len(exact)} couples exacts ; {len(mismatches)} couples homonymes écartés')
 
 
-def interface(old):
+def interface(old, editions=False, supplements=False):
     # Conserver fiches/exercices et leurs contenus ; remplacer seulement le rendu des annales.
     if '// Onglets pédagogiques conservés' in old:
         start=old.index('// Onglets pédagogiques conservés')+len('// Onglets pédagogiques conservés\n')
@@ -739,7 +800,7 @@ def interface(old):
     else:
         start=old.index("  var h='<a class=\"back\""); end=old.index('  var groups=',start)
         tabs=old[start:end]
-    return '''// Annales : interface commune
+    rendered = '''// Annales : interface commune
 function groupKey(g){return g===3||g===4||g==="r"?"r":String(g);}
 function L(){return DATA[SER].filter(function(e){return groupKey(e.g)===groupKey(G)});}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]});}
@@ -778,5 +839,17 @@ function show(e){
 }
 home();
 '''
+    if editions:
+        rendered = rendered.replace(
+            "    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';",
+            "    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';\n    if(e.edition)meta+=(meta?' · ':'')+e.edition;",
+        ).replace(
+            "+e.y+' · '+GROUPS[e.g]+'</h2>';",
+            "+e.y+' · '+GROUPS[e.g]+(e.edition?' · '+esc(e.edition):'')+'</h2>';",
+        )
+    if supplements:
+        docs = """  if(e.documents && e.documents.length)h+='<details class="ann-correction"><summary>Documents complémentaires</summary>'+e.documents.map(function(doc){return '<p><a href="'+esc(doc.href)+'">'+esc(doc.label)+'</a></p>'}).join('')+'</details>';"""
+        rendered = rendered.replace("  app.innerHTML=h+'</div>';", docs+"\n  app.innerHTML=h+'</div>';")
+    return rendered
 
 if __name__=='__main__': main()
