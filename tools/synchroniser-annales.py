@@ -446,7 +446,11 @@ def main():
     # Figures d’aide pour les épreuves dont le sujet et le corrigé sont
     # déjà conservés comme scans (pas de PDF du sujet dupliqué).
     for r in json.loads(read('tools/corriges-scans-illustres.json')):
-        for p,h in {**r['images'],**r['images_corrige'],r['corrige']:r['corrige_sha256']}.items():
+        sources = {**r['images'], **r['images_corrige']}
+        assert bool(r.get('corrige')) == bool(r.get('corrige_sha256')), r['scan']
+        if r.get('corrige'):
+            sources[r['corrige']] = r['corrige_sha256']
+        for p,h in sources.items():
             assert hashlib.sha256(Path(p).read_bytes()).hexdigest()==h,p
         illustration=read(r['path'])
         assert '<figure' in illustration and '<svg' in illustration,r['path']
