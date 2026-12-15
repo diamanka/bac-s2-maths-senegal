@@ -770,6 +770,15 @@ def main():
             if not (p.parent/m/'index.html').is_file():
                 h=h.replace(f'href="{m}/"',f'href="{href}#{m}"')
         if s=='s3': h=h.replace('href="technique/"',f'href="{href}"')
+        if s=='l2':
+            # Suivre les années des sujets publiés, sans compter les corrigés isolés.
+            years=sorted({e['y'] for e in panel[s].get((s,'philosophie'),[]) if e.get('s') or e.get('scan')})
+            if years:
+                period=f'en {years[0]}' if len(years)==1 else f'de {years[0]} à {years[-1]}'
+                caption=f"Annales {period} : sujets et corrigés lorsqu'ils existent."
+                h=re.sub(r'(<a class="ch" href="philosophie/"><b>Philosophie</b><small>)[^<]*(</small></a>)',
+                         lambda m:m[1]+escape(caption,quote=False)+m[2],h,count=1)
+
         if s in ('s3','s4-s5','s1a-s2a','lar','la'):
             debut='<!-- Début accès matières communes -->'; fin='<!-- Fin accès matières communes -->'
             h=re.sub(re.escape(debut)+'.*?'+re.escape(fin),'',h,flags=re.S)
