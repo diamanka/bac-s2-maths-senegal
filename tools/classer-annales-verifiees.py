@@ -81,6 +81,8 @@ def appliquer(records, meta, canon):
                 e[key]=value
                 if key=='c' and 'aide' in r:e['aide']=r['aide']
                 if key=='c' and 'cn' in r:e['cn']=r['cn']
+            if r.get('corrige_partiel') and e.get('cl') == r.get('cl') and not e.get('c'):
+                e['corrige_partiel'] = True
             es[:]=[x for x in es if not (
                 not (x.get('s') or x.get('scan') or x.get('documents'))
                 and x['y']==e['y'] and x['g'] in (e['g'],original,0)
