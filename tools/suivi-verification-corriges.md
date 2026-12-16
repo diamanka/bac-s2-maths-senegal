@@ -72,6 +72,8 @@ et externes d'abord.
 | 2026-12-16 | Rapatriement des corrigés externes anciens : anglais L 2012 LV1/LV2, anglais L 2010 LV1, SVT S2 2020 et 2019, philosophie séries S 2021 2e groupe | Correspondance des codes d’épreuve entre énoncés hébergés et pages locales déjà présentes sur le site ; réponses non contrôlées une à une | 8 lignes repointées vers les pages locales, **Rédigé non vérifié** ; mention de statut ajoutée sur les pages. Index : 345 corrigés, 38 Officiel, 31 Rédigé vérifié, 268 Rédigé non vérifié, 5 Partiel, 3 Externe |
 | 2026-12-16 | Corrigés externes restants (3) | Inventaire sans consultation des corrigés tiers | Anglais séries S 2014 : énoncé hébergé illisible en extraction, page locale candidate au code 14 G 33 A 01 à confirmer visuellement. Philosophie séries S 2022 2e groupe et physique S1-S1A-S3 2021 remplacement : aucune page locale de la même épreuve (les candidates sont les séries L et le sujet normal), à rédiger depuis les énoncés |
 
+| 2026-12-16 | Derniers corrigés externes (3) : anglais S 2014 G1, philosophie S 2022 G2, physique S1-S1A-S3 2021 remplacement G1 | Énoncés hébergés relus (anglais rendu en images : code 14 G 33 A 01, S1-S2-S2A-S4-S5, 1er groupe, confirmé visuellement) ; contrôle en 4 points de chaque page locale existante, aucun corrigé tiers consulté ; recalcul indépendant complet en physique, figures lues visuellement | 3 lignes repointées en local et promues **Rédigé vérifié** ; sous-barèmes ajoutés partout ; citations d'anglais complétées ; philosophie complétée (situation 21a-21d, Q2-Q4 renforcées) ; physique : t1/2 ≈ 41 min, tableau 4.2.1 et schéma de Fischer ajoutés, réserves affichées sur les incohérences de l'énoncé (plateau ΔP incompatible avec x_maxRT/V, barème ex.5 détaillé 3,5/4). Étiquette physique de l'index corrigée en s1-s1a-s3, 1 · remplacement. Index : 345 corrigés, 38 Officiel, 34 Rédigé vérifié, 268 Rédigé non vérifié, 5 Partiel, **0 Externe** |
+
 ## À faire ensuite
 
 - Compléter puis promouvoir : maths S2 remplacement 2025 et 2024 (1er
@@ -83,6 +85,6 @@ et externes d'abord.
   (`maths/s2/2024_g2_corrige.pdf`, `maths/s1/2025_g1_sujet.pdf`,
   `maths/s1a-s2a/2024_g1_sujet.pdf`) en mettant à jour les références.
 - Vérifier de fond les esquisses SVT sans en-tête officiel 2024–2025 et les PDF physique des catalogues non encore étiquetés (2025/2024 1ers groupes notamment). Dédupliquer `physique/s1/2024_rempl_corrige.pdf` et renommer les PDF SVT au nom trompeur listés au journal.
-- Rédiger les 3 corrigés externes restants (anglais S 2014 après confirmation visuelle du code, philosophie S 2022 2e groupe, physique 2021 remplacement) et confirmer visuellement les figures SVT L2 2026 et le passage souligné HG 2024 remplacement.
+- Confirmer visuellement les figures SVT L2 2026 et le passage souligné HG 2024 remplacement.
 - Généraliser badge de statut + « Signaler une erreur » à toutes les pages
   de corrigés (aujourd'hui : index + 3 corrigés récents à titre de modèle).
