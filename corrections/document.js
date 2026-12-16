@@ -57,8 +57,13 @@
     cur.push(n);
   });
   if(cur.length)groups.push(cur);
-  // seules les fiches avec au moins deux parties passent en feuilles
-  if(groups.filter(function(g){return g.some(starts)}).length<2)return;
+  // une seule partie : toute la fiche tient sur une feuille A4 (sans navigation)
+  if(groups.filter(function(g){return g.some(starts)}).length<2){
+    var solo=document.createElement('div');solo.className='sheets';
+    var one=document.createElement('section');one.className='sheet';one.setAttribute('aria-label','Feuille 1');
+    kids.forEach(function(n){one.appendChild(n)});solo.appendChild(one);main.appendChild(solo);
+    return;
+  }
   var wrap=document.createElement('div');wrap.className='sheets';
   var sheets=groups.map(function(g,i){
     var s=document.createElement('section');s.className='sheet';s.setAttribute('aria-label','Feuille '+(i+1));
