@@ -24,7 +24,7 @@
   var main=document.querySelector('main'); if(!main)return;
   function isStart(n){return n.nodeType===1&&n.id&&/^\d{4}(-|$)/.test(n.id)}
   function apply(){
-    var id=decodeURIComponent((location.hash||'').slice(1));
+    var id;try{id=decodeURIComponent((location.hash||'').slice(1))}catch{return}
     var all=[].slice.call(main.querySelectorAll('[id]')).filter(isStart);
     if(!id||all.length<2)return;
     var t=document.getElementById(id); if(!t||!isStart(t))return;
@@ -44,10 +44,15 @@
     var h1=main.querySelector('h1'); if(h1)h1.style.display='';
     window.scrollTo(0,0);
   }
-  apply(); window.addEventListener('hashchange',apply);
+  apply();
+  window.addEventListener('hashchange',function(){
+    if(document.documentElement.classList.contains('doc-lecture')&&/(?:19|20)\d{2}/.test(location.hash))location.reload();
+    else if(!document.documentElement.classList.contains('doc-lecture'))apply();
+  });
 })();
 // 3. mise en pages « feuilles » : chaque partie (bandeau, exercice, remarques) devient une feuille A4 à feuilleter
 (function(){
+  if(new URLSearchParams(location.search).get('lecture')==='document'||document.querySelector('meta[name=annales-corrige-redige]'))return;
   var main=document.querySelector('main'); if(!main)return;
   var kids=[].slice.call(main.childNodes);
   var starts=function(n){return n.nodeType===1&&(n.classList.contains('ex')||n.id==='remarques')};
@@ -106,3 +111,119 @@
   window.addEventListener('afterprint',function(){show(pos)});
   show(0);
 })();
+
+if(new URLSearchParams(location.search).get('lecture')==='document'||document.querySelector('meta[name=annales-corrige-redige]')){
+// Lecture intégrée : feuilles A4 successives, comme le lecteur de PDF, sans convertir le contenu.
+(function(){
+  var main=document.querySelector('main');
+  if(!main||main.querySelector('.sheets'))return;
+  var largeur=794, hauteur=1123, marge=48;
+  var html=document.documentElement;
+  html.classList.add('doc-lecture');
+  var wrap=document.createElement('div');wrap.className='sheets doc-feuilles';wrap.setAttribute('aria-label','Pages du corrigé');
+  // Une ancre d’épreuve doit garder sa session, y compris les anciens identifiants
+  // qui commencent par le nom de la série plutôt que par l’année.
+  function isoler(){
+    var id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}
+    var t=id&&document.getElementById(id);
+    if(!t||!main.contains(t))return;
+    if(/^H[1-4]$/.test(t.tagName)&&/(?:19|20)\d{2}/.test(id)){
+      var l=Number(t.tagName[1]),parent=t.parentElement;
+      var contenu=false,termine=false;
+      for(var n of parent.children){
+        if(n===t){n.hidden=false;n.style.display='';contenu=true;continue}
+        if(contenu&&/^H[1-4]$/.test(n.tagName)&&Number(n.tagName[1])<=l)termine=true;
+        if(!n.matches('.doc-notice')&&(!contenu||termine))n.hidden=true;
+      }
+    }else if(t.matches('article,section')&&Array.from(t.parentElement.children).some(function(n){return n!==t&&n.matches('article[id],section[id]')})){
+      for(var n of t.parentElement.children)if(n!==t&&n.matches('article,section')&&!n.matches('.doc-notice'))n.hidden=true;
+    }
+  }
+  isoler();
+  var sources=[].slice.call(main.childNodes);
+  main.appendChild(wrap);
+  var page=null;
+  var fittable=typeof window.ResizeObserver==='function';
+  function ajuste(){
+    var scale=Math.min(1,wrap.clientWidth/largeur);
+    if(!scale)return;
+    for(var slot of wrap.children){
+      var s=slot.firstElementChild;
+      s.style.transform='scale('+scale+')';
+      var h=Math.ceil(s.offsetHeight*scale);
+      if(slot.style.height!==h+'px')slot.style.height=h+'px';
+    }
+  }
+  var ro=fittable?new ResizeObserver(ajuste):null;
+  if(ro)ro.observe(wrap);
+  function cree(){
+    var slot=document.createElement('div');slot.className='doc-feuille-slot';
+    var sheet=document.createElement('section');sheet.className='sheet doc-feuille';sheet.setAttribute('aria-label','Page '+(wrap.childElementCount+1));
+    var corps=document.createElement('div');corps.className='doc-feuille-corps';
+    sheet.append(corps);slot.append(sheet);wrap.append(slot);
+    if(ro)ro.observe(sheet);
+    return corps;
+  }
+  function visible(n){return n.nodeType===1?!n.hidden&&getComputedStyle(n).display!=='none'&&!['SCRIPT','STYLE','TEMPLATE'].includes(n.tagName):n.nodeType===3&&!!n.textContent.trim()}
+  function blocs(n,origine){
+    if(n.nodeType!==1||!['SECTION','ARTICLE'].includes(n.tagName)||n.matches('.doc-notice,.schema,.rep,.formule,[data-no-split]'))return [{n:n,origine:origine}];
+    var enfants=[].slice.call(n.childNodes).filter(visible);
+    // Garder les conteneurs en grille et les petits ensembles intacts.
+    if(enfants.length<2||getComputedStyle(n).display!=='block')return [{n:n,origine:origine}];
+    return enfants.map(function(e,i){return {n:e,origine:n,premier:i===0}});
+  }
+  function remplir(){
+    var visibles=sources.filter(visible);
+    // Des corrigés anciens mettent tout le texte dans un article unique.
+    if(visibles.length===1&&visibles[0].nodeType===1&&visibles[0].tagName==='ARTICLE'){
+      visibles=[].slice.call(visibles[0].childNodes).filter(visible);
+    }
+    var groupes=visibles.flatMap(function(n){return blocs(n,null)});
+    if(!groupes.length){wrap.remove();html.classList.remove('doc-lecture');return}
+    var dernier=null,conteneur=null;
+    var origineVue=new WeakSet();
+    function attache(bloc){
+      if(!page)page=cree();
+      if(bloc.origine){
+        if(!conteneur||dernier!==bloc.origine||conteneur.parentNode!==page){
+          conteneur=bloc.origine.cloneNode(false);
+          if(origineVue.has(bloc.origine))conteneur.removeAttribute('id');
+          page.append(conteneur);
+        }
+        conteneur.append(bloc.n);
+        dernier=bloc.origine;
+      }else{
+        page.append(bloc.n);dernier=null;conteneur=null;
+      }
+    }
+    function occupe(except){
+      return Array.from(page.childNodes).some(function(q){return q===except?q.childNodes.length>1:visible(q)});
+    }
+    var hauteurUtilisable=hauteur-2*marge;
+    groupes.forEach(function(bloc,i){
+      // Mesurer avec le bloc suivant pour ne pas isoler un titre au bas d’une feuille.
+      var titre=bloc.n.nodeType===1&&/^H[1-6]$/.test(bloc.n.tagName);
+      var avant=page&&page.childNodes.length>0;
+      attache(bloc);
+      var parent=bloc.n.parentNode;
+      var utile=parent===page?Array.from(page.childNodes).some(function(q){return q!==bloc.n&&visible(q)}):occupe(parent);
+      var reserve=titre&&i+1<groupes.length?70:0;
+      if(avant&&utile&&page.offsetHeight+reserve>hauteurUtilisable){
+        bloc.n.remove();
+        if(parent!==page&&!parent.childNodes.length)parent.remove();
+        page=cree();dernier=null;conteneur=null;attache(bloc);
+      }
+      if(bloc.origine)origineVue.add(bloc.origine);
+    });
+    // Les nœuds déplacés sont conservés sans duplication de texte ni de commandes.
+    sources.forEach(function(n){if(n.parentNode===main)n.remove()});
+    ajuste();
+    requestAnimationFrame(ajuste);
+    document.fonts?.ready.then(ajuste);
+    window.addEventListener('resize',ajuste,{passive:true});
+  }
+  // Stabiliser les polices avant le calcul des sauts de page.
+  if(document.fonts?.ready)Promise.race([document.fonts.ready,new Promise(function(resolve){setTimeout(resolve,700)})]).then(remplir);
+  else remplir();
+})();
+}

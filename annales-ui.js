@@ -24,6 +24,7 @@
     states.delete(reader);
     active.delete(reader);
     state.observer?.disconnect();
+    state.frameObserver?.disconnect();
     state.task?.destroy().catch(() => {});
     reader.querySelector('.ann-render').replaceChildren();
     delete reader.dataset.open;
@@ -73,7 +74,13 @@
       }
       const frame = document.createElement('iframe');
       frame.title = title;
-      frame.src = link.href;
+      const written = /^Corrigé rédigé/i.test(title.trim()) && /\.html$/i.test(new URL(link.href).pathname);
+      if (written) {
+        const url = new URL(link.href);
+        url.searchParams.set('lecture','document');
+        frame.classList.add('ann-frame-document');
+        frame.src = url.href;
+      } else frame.src = link.href;
       frame.addEventListener('load', () => {
         try {
           const doc = frame.contentDocument; if (!doc) return;
@@ -81,10 +88,14 @@
           const fit = () => {
             // hauteur de la feuille affichée (la page découpée en feuilles), sans le vide restant
             const h = main ? Math.ceil(main.getBoundingClientRect().bottom + 24) : Math.max(doc.documentElement.scrollHeight, doc.body.scrollHeight);
-            frame.style.height = h + 'px';
+            if (live() && frame.style.height !== h + 'px') frame.style.height = h + 'px';
           };
           fit();
-          if (window.ResizeObserver) { const ro = new ResizeObserver(fit); ro.observe(doc.body); if (main) ro.observe(main); }
+          if (window.ResizeObserver) {
+            state.frameObserver?.disconnect();
+            state.frameObserver = new ResizeObserver(fit);
+            state.frameObserver.observe(doc.body); if (main) state.frameObserver.observe(main);
+          }
           doc.addEventListener('click', () => setTimeout(fit, 0), true);
           doc.fonts?.ready.then(fit);
         } catch {}

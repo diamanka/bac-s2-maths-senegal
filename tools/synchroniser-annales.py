@@ -943,7 +943,7 @@ def main():
         return p+('?' + u.query if u.query else '')+('#'+u.fragment if u.fragment else '')
 
     def assets(page):
-        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=315")}"><script defer src="{url(page,"annales-ui.js?v=316")}"></script>'
+        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=317")}"><script defer src="{url(page,"annales-ui.js?v=317")}"></script>'
 
     def with_assets(page,h):
         h=re.sub(r'<link rel="stylesheet" href="[^"]*annales-ui\.css(?:\?[^\"]*)?"><script defer src="[^"]*annales-ui\.js(?:\?[^\"]*)?"></script>',lambda _:assets(page),h,count=1)
@@ -955,17 +955,27 @@ def main():
     # Format « document » : tous les corrigés rédigés (pages HTML) reçoivent la même feuille de style
     # et le même script (lisible sur téléphone, encadré non officiel après le contenu, PDF/impression).
     doc_pages={Path(q) for q in glob_corriges()}
+    doc_rediges=set()
     for entries in records.values():
         for e in entries:
             if e.get('cl'):
                 q=e['cl'].split('#')[0]
-                if q.endswith('.html') and not urlsplit(q).scheme: doc_pages.add(Path(q))
+                if q.endswith('.html') and not urlsplit(q).scheme:
+                    doc_pages.add(Path(q))
+                    doc_rediges.add(Path(q))
     for q in sorted(doc_pages):
         if not q.is_file() or q.name.startswith('Index-'): continue
         h=read(q)
-        if 'document.css' in h: continue
-        css=url(q,'corrections/document.css'); js=url(q,'corrections/document.js')
-        tags=f'<link rel="stylesheet" href="{css}"><script defer src="{js}"></script>'
+        css=url(q,'corrections/document.css?v=317'); js=url(q,'corrections/document.js?v=317')
+        av=h
+        h,ncss=re.subn(r'''(href=["'])[^"']*\bdocument\.css(?:\?[^"']*)?(?=["'])''',lambda m:m[1]+css,h,count=1)
+        h,njs=re.subn(r'''(src=["'])[^"']*\bdocument\.js(?:\?[^"']*)?(?=["'])''',lambda m:m[1]+js,h,count=1)
+        tags=('' if ncss else f'<link rel="stylesheet" href="{css}">')+('' if njs else f'<script defer src="{js}"></script>')
+        if q in doc_rediges and 'name="annales-corrige-redige"' not in h:
+            tags+='<meta name="annales-corrige-redige" content="1">'
+        if not tags:
+            if h!=av:write(q,h)
+            continue
         if '</head>' in h: h=h.replace('</head>',tags+'</head>',1)
         else: h=re.sub(r'(<meta\s+name="viewport"[^>]*>)',lambda m:m[1]+tags,h,count=1) if re.search(r'<meta\s+name="viewport"',h) else h.replace('<title>',tags+'<title>',1)
         write(q,h)

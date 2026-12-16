@@ -55,3 +55,15 @@ body.doc-page main:has(.sheets){background:#dfe5ec;border:0;box-shadow:none;padd
 @media print{body.doc-page main:has(.sheets){background:#fff;padding:0}.sheets .sheet{box-shadow:none;margin:0;padding:0;max-width:none;min-height:0}}
 
 body.doc-page{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+
+/* Lecture continue : même emprise et même rythme de pages que le PDF intégré. */
+html.doc-lecture,html.doc-lecture body.doc-page{margin:0;padding:0;background:transparent;overflow-x:hidden;color-scheme:light}
+html.doc-lecture body.doc-page main:has(.doc-feuilles){background:transparent;box-shadow:none;border:0;margin:0;padding:0;max-width:none;line-height:1.55}
+.doc-lecture .doc-feuille-slot{position:relative;direction:ltr;width:100%;margin:0 auto 8px;max-width:794px}
+html[dir="rtl"].doc-lecture .doc-feuille,.doc-lecture body[dir="rtl"] .doc-feuille{direction:rtl}
+.doc-lecture .doc-feuilles .doc-feuille{width:794px;max-width:none;min-height:1123px;box-sizing:border-box;margin:0;padding:48px;border:1px solid #d5dbe3;border-radius:0;box-shadow:none;transform-origin:top left;background:#fff;color:#172734}
+.doc-lecture .doc-feuille-corps{display:flow-root;max-width:100%;overflow-wrap:anywhere}
+.doc-lecture body.doc-page .doc-feuille h1,.doc-lecture body.doc-page .doc-feuille h2,.doc-lecture body.doc-page .doc-feuille h3,.doc-lecture body.doc-page .doc-feuille h4{color:#143a55}
+.doc-lecture body.doc-page .doc-feuille a{color:#174c89;text-decoration:underline}
+.doc-lecture .doc-feuille [style*="position:fixed"],.doc-lecture .nav-pills,.doc-lecture .th-toggle,.doc-lecture .doc-outils,.doc-lecture .sheet-nav{display:none!important}
+@media print{.doc-lecture .doc-feuille-slot{height:auto!important;max-width:none;break-after:page}.doc-lecture .doc-feuille-slot:last-child{break-after:auto}.doc-lecture .doc-feuilles .doc-feuille{width:auto;min-height:0;border:0;padding:0;transform:none!important;break-after:auto}}
