@@ -742,6 +742,16 @@ def main():
             for e in entries:
                 if e['y'] != r['annee'] or e['g'] not in (r['groupe'], r.get('groupe_source', r['groupe'])): continue
                 if e.get('s') not in meta or meta[e['s']][0] != r['empreinte']: continue
+                bareme = r.get('bareme_methodologique')
+                if bareme:
+                    # Ce PDF exact donne une méthode et un barème, sans réponse au sujet.
+                    # Il reste consultable comme document complémentaire, aux deux entrées.
+                    assert hashlib.sha256(Path(bareme).read_bytes()).hexdigest() == r['empreinte_bareme'], bareme
+                    assert e.get('c') in (None, bareme), (serie, r['sujet'], e.get('c'))
+                    if e.get('c') == bareme:
+                        for k in ('c','cn','aide','document_en_premier'): e.pop(k,None)
+                    doc = dict(href=bareme,label='Barème méthodologique (PDF)')
+                    if doc not in e.setdefault('documents',[]): e['documents'].append(doc)
                 ref=r.get('reference_externe')
                 if ref:
                     # Autorisation de conserver l’ancien PDF externe en référence.
