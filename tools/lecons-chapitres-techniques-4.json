@@ -1,0 +1,146 @@
+{
+  "analyse-fabrication-technologie-automatisme": [
+    {
+      "titre": "S3 — Lire une cote tolérancée et rédiger un contrôle",
+      "objectif": "Distinguer dessin de définition et document de fabrication, calculer les limites d’une cote et justifier une décision de contrôle à partir de mesures données.",
+      "sections": [
+        {
+          "titre": "1. Passer du dessin de définition à la fiche de contrôle",
+          "paragraphes": [
+            "Le dessin de définition décrit ce que la pièce terminée doit respecter : surfaces, dimensions, références et éventuelles tolérances. Un croquis de phase décrit quant à lui ce qui est réalisé ou contrôlé à une étape donnée. Avant de transcrire une cote sur une fiche, identifier les deux surfaces qui en fixent les extrémités, la direction de mesure et l’unité portée au plan.",
+            "La valeur écrite sur le dessin fait foi : ne pas poser une règle sur une reproduction pour remplacer une cote écrite. Une cote inscrite de 50 mm signifie 50 mm sur la pièce, que le dessin soit à l’échelle 1:1, agrandi ou réduit. Les indications « contrôle du brut » et « contrôle final » ne désignent pas nécessairement les mêmes dimensions."
+          ]
+        },
+        {
+          "titre": "2. Calculer les limites et l’intervalle de tolérance",
+          "paragraphes": [
+            "Pour une cote nominale N, avec écart inférieur e_inf et écart supérieur e_sup, la limite minimale vaut N + e_inf et la limite maximale N + e_sup. Les écarts étant signés, une cote peut avoir deux écarts négatifs, deux écarts positifs, ou des écarts de signes différents.",
+            "L’intervalle de tolérance est la largeur de la plage : IT = limite maximale − limite minimale, ou e_sup − e_inf. Avec 40 mm, écart inférieur −0,10 mm et écart supérieur +0,20 mm, on obtient [39,90 ; 40,20] mm, de largeur 0,30 mm. L’intervalle n’est pas symétrique autour de 40 mm, et 0,30 mm n’est pas l’écart maximal autorisé de part et d’autre."
+          ]
+        },
+        {
+          "titre": "3. Exemple travaillé : une fiche papier pour un support de bureau",
+          "paragraphes": [
+            "Le plan fictif donne deux cotes. La largeur a vaut nominalement 40 mm, avec les écarts −0,10 et +0,20 mm ; la longueur b vaut nominalement 60 mm, avec les écarts −0,15 et −0,05 mm. La fiche de contrôle indique a : [39,90 ; 40,20] mm (IT = 0,30 mm) et b : [59,85 ; 59,95] mm (IT = 0,10 mm).",
+            "Dans l’exercice, les mesures sont supposées exactes. Avec a = 40,18 mm et b = 59,96 mm, a respecte la plage admise, mais b dépasse sa limite haute de 0,01 mm. On écrit « b non conforme » avec le motif : la pièce ne peut pas être déclarée conforme à ces deux exigences. Ce constat ne permet pas, à lui seul, de déterminer la cause de l’écart."
+          ]
+        },
+        {
+          "titre": "4. Erreurs fréquentes : lire un signe et conclure trop vite",
+          "paragraphes": [
+            "Si l’écart supérieur de b est −0,05 mm, calculer 60 − 0,05, et non 60 + 0,05. Traiter chaque cote séparément : une valeur trop grande sur a ne se compense pas avec une valeur trop petite sur b, sauf si l’énoncé définit explicitement une autre condition.",
+            "Sur une copie, distinguer la décision du modèle, qui suppose ici des mesures exactes, de celle d’un atelier réel. Si une valeur est très proche d’une limite et que l’incertitude de mesure est donnée, suivre la règle de décision demandée ; ne pas inventer une précision que la mesure ne fournit pas. Cette fiche ne décrit aucun réglage de machine."
+          ]
+        }
+      ],
+      "exercice": "Pour un intercalaire de rangement fictif, le plan donne une largeur de 32 mm avec −0,10 et +0,05 mm, et une longueur de 55 mm avec +0,02 et +0,12 mm. Préparer les deux lignes du contrôle (nominal, limites, IT), puis statuer pour des mesures supposées exactes de 32,05 mm et 55,01 mm, avec limites incluses.",
+      "reponse": "Largeur : nominal 32 mm, limites [31,90 ; 32,05] mm et IT = 0,15 mm. La mesure de 32,05 mm est admise puisqu’elle est exactement à la limite supérieure incluse. Longueur : nominal 55 mm, limites [55,02 ; 55,12] mm et IT = 0,10 mm. La mesure de 55,01 mm est sous le minimum de 0,01 mm. La pièce ne respecte donc pas les deux cotes, même si sa largeur est admise.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : Analyse de fabrication, technologie et automatisme, S3, 2026, 1er groupe, cotation de fabrication et contrôle",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/AFTGAUTO-2026.pdf#page=2"
+        }
+      ],
+      "figure": {
+        "type": "etapes",
+        "titre": "Transformer une cote de plan en décision de contrôle",
+        "etapes": [
+          {
+            "titre": "Plan : largeur a",
+            "texte": "40 mm ; écart inférieur −0,10 mm, écart supérieur +0,20 mm."
+          },
+          {
+            "titre": "Fenêtre d’acceptation",
+            "texte": "Minimum 39,90 mm ; maximum 40,20 mm. La largeur de la fenêtre est 0,30 mm."
+          },
+          {
+            "titre": "Relevé de la largeur a",
+            "texte": "40,18 mm appartient à [39,90 ; 40,20] : largeur admise dans le modèle."
+          },
+          {
+            "titre": "Contrôle de la pièce",
+            "texte": "La décision globale dépend aussi des autres cotes, dont la longueur b."
+          }
+        ],
+        "legende": "La cote nominale, les deux limites et la mesure ont des rôles différents. Une mesure admise ne valide que l’exigence contrôlée."
+      },
+      "id": "lire-tolerance-controle",
+      "series": [
+        "s3"
+      ],
+      "portee": "Analyse, fabrication, technologie et automatisme, série S3."
+    }
+  ],
+  "genie-mecanique": [
+    {
+      "titre": "STIDD M — Chaîne de cotes et jeu axial au pire cas",
+      "objectif": "Choisir deux surfaces qui définissent un jeu, écrire la chaîne orientée des cotes et déterminer les jeux minimal et maximal sans les confondre avec la valeur nominale.",
+      "sections": [
+        {
+          "titre": "1. Repérer la condition fonctionnelle",
+          "paragraphes": [
+            "Une condition fonctionnelle exprime ce que doit permettre l’ensemble assemblé, par exemple laisser un espace entre l’extrémité d’un intercalaire et la face interne d’un cadre. On appelle J la distance dirigée entre ces deux surfaces, dans la direction étudiée. Avec la convention choisie ici, J > 0 signifie un espace et J < 0 un recouvrement géométrique.",
+            "Le dessin de définition d’une pièce porte ses propres cotes ; le jeu apparaît souvent seulement après assemblage. Pour déterminer J, suivre les surfaces de contact dans la même direction en passant par les cotes qui gouvernent réellement cet espace. Ne pas ajouter des segments redondants ou des cotes dans une direction perpendiculaire."
+          ]
+        },
+        {
+          "titre": "2. Tracer une boucle et écrire les signes",
+          "paragraphes": [
+            "Dans le modèle de cette fiche, l’ouverture A est mesurée depuis la face gauche du cadre jusqu’à sa face droite. L’intercalaire, de largeur B, est appliqué contre la même face gauche. Le trajet depuis la gauche atteint d’abord l’extrémité de l’intercalaire, puis l’extrémité du jour restant : B + J = A. On isole J : J = A − B.",
+            "Pour calculer le minimum possible, prendre la plus petite valeur des termes ajoutés et la plus grande des termes soustraits. Pour le maximum, faire l’inverse. Ici J_min = A_min − B_max et J_max = A_max − B_min. C’est un bilan au pire cas supposant que les dimensions peuvent varier indépendamment dans leurs limites ; il ne décrit pas la fréquence de chaque jeu."
+          ]
+        },
+        {
+          "titre": "3. Exemple travaillé : un cadre de porte-étiquette fictif",
+          "paragraphes": [
+            "A mesure entre 50,00 et 50,20 mm, B entre 49,60 et 49,80 mm. On retient les milieux 50,10 et 49,70 mm pour décrire un écart de référence de 0,40 mm. Mais le plus petit jeu est 50,00 − 49,80 = 0,20 mm, et le plus grand 50,20 − 49,60 = 0,60 mm.",
+            "Le cahier des charges fictif demande un jeu de 0,15 à 0,70 mm. L’intervalle possible [0,20 ; 0,60] est inclus dans l’intervalle demandé : selon ce modèle, toutes les combinaisons admises respectent la condition. Contrôle de cohérence : la largeur de l’intervalle obtenu, 0,40 mm, égale la somme de celles d’A et de B dans cette chaîne simple."
+          ]
+        },
+        {
+          "titre": "4. Erreurs fréquentes : prendre les deux minima ensemble",
+          "paragraphes": [
+            "A_min − B_min ne donne pas en général le plus petit jeu. Réduire B libère de l’espace, donc lors de la recherche d’un jeu minimal il faut au contraire agrandir B. Dessiner deux positions extrêmes et se demander ce qui resserre l’espace.",
+            "Une valeur nominale convenable n’est pas une garantie. Un jeu minimal négatif indique qu’au moins une combinaison théorique peut produire une interférence ; cela ne signifie pas que tous les montages la présentent. Le cours vérifie un assemblage de papeterie sur papier, pas un dimensionnement d’équipement réel."
+          ]
+        }
+      ],
+      "exercice": "Dans un cadre d’étiquette fictif, l’ouverture A peut valoir de 72,10 à 72,30 mm. Deux rectangles de papier rigide B et C sont placés côte à côte et alignés depuis la face gauche. B est compris entre 30,00 et 30,15 mm ; C entre 41,85 et 42,05 mm. Écrire la chaîne et décider si le jeu demandé, 0,00 mm ≤ J ≤ 0,50 mm, est garanti.",
+      "reponse": "En suivant la largeur, B + C + J = A, donc J = A − B − C. Les rectangles les plus larges dans la plus petite ouverture donnent J_min = 72,10 − 30,15 − 42,05 = −0,10 mm. Les rectangles les plus étroits dans la plus grande ouverture donnent J_max = 72,30 − 30,00 − 41,85 = 0,45 mm. La borne supérieure respecte 0,50 mm, mais la borne inférieure est négative : il existe une combinaison théorique qui gêne l’assemblage. Le jeu demandé n’est pas garanti.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : Génie mécanique, STIDD M, 2026, 1er groupe, feuille 6/10, question 12 de cotation fonctionnelle",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/06/STIDD-Genie-Mecanique-GP1-2026-VERSION-IGEF.pdf#page=6"
+        }
+      ],
+      "figure": {
+        "type": "etapes",
+        "titre": "Le trajet de la chaîne de cotes vu de gauche à droite",
+        "etapes": [
+          {
+            "titre": "Départ commun",
+            "texte": "La face gauche du cadre sert de départ à A et à B."
+          },
+          {
+            "titre": "Parcourir B",
+            "texte": "La largeur de l’intercalaire conduit à sa face droite."
+          },
+          {
+            "titre": "Ajouter J",
+            "texte": "Le jeu franchit l’écart jusqu’à la face droite intérieure du cadre."
+          },
+          {
+            "titre": "Vérifier la fermeture",
+            "texte": "Le trajet B puis J atteint le même point que A : B + J = A."
+          }
+        ],
+        "legende": "Trajet spatial orienté. Pour le jeu le plus petit, associer la plus petite ouverture A à l’intercalaire B le plus large."
+      },
+      "id": "chaine-cotes-jeu",
+      "series": [
+        "stidd"
+      ],
+      "portee": "Génie mécanique, spécialité STIDD M, tel qu’indiqué dans l’épreuve 2026."
+    }
+  ]
+}

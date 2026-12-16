@@ -1,0 +1,143 @@
+{
+  "phytotechnie": [
+    {
+      "titre": "Irrigation d’un verger : lire les unités et établir un bilan d’eau",
+      "objectif": "En terminale S4, calculer un volume total à partir de la dose, de la fréquence et de l’effectif. Distinguer une dose par arbre d’une dose pour une surface ; comparer deux scénarios à durée identique.",
+      "sections": [
+        {
+          "titre": "Repérer la bonne ligne du tableau",
+          "paragraphes": [
+            "Un tableau d’irrigation peut distinguer l’âge des arbres, le type de sol et la période. Avant de calculer, identifier la situation demandée et relever la dose avec toutes ses unités. Une donnée de 18 L par arbre et par passage ne désigne ni un volume hebdomadaire ni le volume pour l’ensemble du verger.",
+            "Repérer séparément le nombre d’arbres concernés, le nombre de passages par semaine et le nombre de semaines. Si l’énoncé donne un calendrier d’interventions plutôt qu’une fréquence, compter les passages réellement prévus."
+          ]
+        },
+        {
+          "titre": "Passer de la dose individuelle au volume total",
+          "paragraphes": [
+            "Volume (en L) = dose (en L/arbre/passage) × effectif (en arbres) × nombre de passages. Par exemple, avec des données fictives, 8 arbres à 18 L chacun et 2 passages par semaine reçoivent 288 L par semaine : 18 × 8 × 2.",
+            "Sur quatre semaines, le volume est de 1 152 L, soit 1,152 m³, puisque 1 m³ = 1 000 L. Si l’effectif ou la dose change au milieu de la période, calculer chaque période séparément, puis additionner."
+          ]
+        },
+        {
+          "titre": "Si la donnée porte sur la surface",
+          "paragraphes": [
+            "Une dose exprimée en litres par mètre carré et par semaine se multiplie d’abord par la surface effectivement arrosée, pas nécessairement par la parcelle entière. Avec 10 L/m²/semaine sur 1,5 m² par arbre, le volume hebdomadaire par arbre vaut 15 L. On multiplie ensuite par le nombre d’arbres et le nombre de semaines. Ce second taux contient déjà la fréquence hebdomadaire.",
+            "Erreur fréquente : multiplier une dose déjà hebdomadaire par le nombre de passages, ou remplacer automatiquement « un mois » par quatre semaines. Dans un exercice, suivre la durée indiquée et rendre l’hypothèse explicite si une conversion est nécessaire. Les nombres fictifs de cette fiche servent au calcul ; ce ne sont pas des doses à appliquer au champ."
+          ]
+        }
+      ],
+      "exercice": "Données inventées : 12 arbres reçoivent chacun 16 L par passage. Deux passages sont prévus chaque semaine pendant trois semaines. Calcule le volume prévu en L et en m³. Un des six passages est ensuite annulé : quel est le volume réel, et de combien a-t-il diminué ?",
+      "reponse": "Le volume d’un passage est 12 × 16 = 192 L. Le volume prévu pour six passages est 1 152 L = 1,152 m³. Après annulation, cinq passages donnent 960 L = 0,960 m³. La diminution est de 192 L, soit la quantité d’un passage, et représente 1/6 du volume prévu, environ 16,7 %.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : sujet officiel de phytotechnie S4 2026, 1er groupe, sujet 2 (tableau d’irrigation)",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/Phytotechnie-S4-1er-gr-2026.pdf"
+        }
+      ],
+      "figure": {
+        "type": "graphe",
+        "titre": "Volume cumulé du verger fictif au fil des passages",
+        "abscisse": "Nombre de passages réalisés",
+        "ordonnee": "Volume cumulé (L)",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            192
+          ],
+          [
+            2,
+            384
+          ],
+          [
+            3,
+            576
+          ],
+          [
+            4,
+            768
+          ],
+          [
+            5,
+            960
+          ],
+          [
+            6,
+            1152
+          ]
+        ],
+        "legende": "Données fictives de l’exercice. Chaque passage ajoute exactement 192 L ; avec cinq passages au lieu de six, on lit 960 L."
+      },
+      "id": "lire-bilan-eau",
+      "series": [
+        "s4",
+        "s4-s5"
+      ],
+      "portee": "Chapitre ancré dans l’épreuve de phytotechnie de S4 ; données fictives, pas de consigne d’irrigation."
+    }
+  ],
+  "chimie": [
+    {
+      "titre": "Concentration et dilution : interpréter les données d’un énoncé",
+      "objectif": "Pour la série F6, distinguer concentration et quantité de soluté, puis calculer un volume final ou un facteur de dilution à partir de données théoriques. Fiche de calcul, sans protocole de laboratoire.",
+      "sections": [
+        {
+          "titre": "Lire les valeurs et leurs unités",
+          "paragraphes": [
+            "La concentration molaire C indique le nombre de moles de soluté par litre de solution. On écrit n = C × V, avec n en mol, C en mol/L et V en L. Une concentration massique Cm se lit en g/L et relie une masse à un volume : m = Cm × V. Il ne faut pas utiliser des g/L à la place des mol/L dans la formule de n.",
+            "Avant le calcul, repérer ce qui décrit la portion initiale retenue et ce qui décrit la solution finale. Une quantité et une concentration ne sont pas interchangeables : 0,10 mol/L ne signifie pas que le prélèvement contient 0,10 mol."
+          ]
+        },
+        {
+          "titre": "Ce qui reste constant dans le modèle de dilution",
+          "paragraphes": [
+            "La dilution diminue la concentration en augmentant le volume de la solution. Pour la portion choisie, si aucun soluté n’est ajouté ni perdu, la quantité de soluté reste constante : Ci × Vi = Cf × Vf. Le facteur de dilution vaut F = Ci/Cf = Vf/Vi ; F est sans unité et vaut au moins 1 dans ce modèle.",
+            "Exemple fictif, calcul sur papier avec un colorant alimentaire : une portion de 25 mL correspond à Ci = 4,0 mmol/L. Si Cf = 1,0 mmol/L, F = 4,0 et Vf = 100 mL. La quantité est la même dans les deux états : 4,0 × 0,025 = 0,100 mmol et 1,0 × 0,100 = 0,100 mmol."
+          ]
+        },
+        {
+          "titre": "Contrôles rapides et erreur fréquente",
+          "paragraphes": [
+            "Un volume final plus grand doit correspondre à une concentration finale plus petite. Vérifier l’ordre de grandeur par un calcul inverse : si le volume est multiplié par quatre, la concentration est divisée par quatre.",
+            "Ne pas confondre volume final et augmentation de volume. Dans l’exemple, l’augmentation vaut 100 − 25 = 75 mL. Des volumes tous les deux en mL conviennent dans le rapport Vf/Vi ; convertir en litres pour calculer n à partir d’une concentration exprimée par litre."
+          ]
+        }
+      ],
+      "exercice": "Données inventées pour un colorant alimentaire : le prélèvement fictif fait 40 mL et la concentration initiale est de 6,0 mmol/L. La concentration finale recherchée est de 1,5 mmol/L. Déterminer le facteur, le volume final, l’augmentation de volume et la quantité de soluté. Sans manipulation.",
+      "reponse": "F = 6,0/1,5 = 4 ; Vf = 4 × 40 = 160 mL. L’augmentation de volume est 160 − 40 = 120 mL. La quantité de soluté vaut n = 6,0 × 0,040 = 0,240 mmol, soit 2,40 × 10⁻⁴ mol. Contrôle : 1,5 × 0,160 = 0,240 mmol, identique après dilution.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : sujet officiel de chimie F6 2026, 1er groupe, question 1.2 (thème de la dilution)",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/06/SUJET-1er-Gr_F6_CHIMIE_2026.pdf"
+        }
+      ],
+      "figure": {
+        "type": "etapes",
+        "titre": "Suivre la quantité de soluté sans changer d’unité",
+        "etapes": [
+          {
+            "titre": "État initial",
+            "texte": "40 mL et 6,0 mmol/L, soit 0,240 mmol de soluté."
+          },
+          {
+            "titre": "Facteur de dilution",
+            "texte": "C est divisée par 4 ; V est multiplié par 4."
+          },
+          {
+            "titre": "État final",
+            "texte": "160 mL et 1,5 mmol/L. Le produit C × V vaut encore 0,240 mmol."
+          }
+        ],
+        "legende": "Données fictives pour un colorant alimentaire. Ce schéma décrit le modèle de conservation, pas des manipulations de laboratoire."
+      },
+      "id": "facteur-dilution-conservation",
+      "series": [
+        "f6"
+      ],
+      "portee": "Chapitre de calcul pour F6 ; exemples sur données fictives, sans protocole expérimental."
+    }
+  ]
+}

@@ -47,6 +47,21 @@ def figure(f):
         assert 2<=len(f['etapes'])<=6,f
         cards=''.join(f'<li><b>{texte(x["titre"])}</b><span>{texte(x["texte"])}</span></li>' for x in f['etapes'])
         return f'<figure class="lc-figure"><h3>{title}</h3><ol class="lc-etapes">{cards}</ol><figcaption>{caption}</figcaption></figure>'
+    if f.get('type')=='triangle':
+        p,q=f['p'],f['q']
+        assert all(isinstance(v,(int,float)) and math.isfinite(v) and v>0 for v in (p,q)),f
+        s=math.hypot(p,q)
+        scale=min(293/p,160/q)
+        x=round(80+p*scale,2);y=round(205-q*scale,2)
+        n=lambda v:format(v,'.5g').replace('.',',')
+        alt=f'{title} : puissance active {n(p)} W, puissance réactive {n(q)} var, puissance apparente {n(s)} VA'
+        svg=(f'<svg viewBox="0 0 550 246" role="img" aria-label="{alt}" xmlns="http://www.w3.org/2000/svg">'
+             f'<path class="lc-axis" d="M80 205H{x}V{y}"/><path class="lc-curve" d="M80 205L{x} {y}"/>'
+             f'<path class="lc-axis" d="M{x-13} 205v-13h13"/>'
+             f'<text x="{(80+x)/2}" y="230" text-anchor="middle">P = {n(p)} W</text>'
+             f'<text x="{x+14}" y="{(205+y)/2}">Q = {n(q)} var</text>'
+             f'<text x="{(80+x)/2-12}" y="{(205+y)/2-14}" text-anchor="middle">S = {n(s)} VA</text></svg>')
+        return f'<figure class="lc-figure"><h3>{title}</h3>{svg}<figcaption>{caption}</figcaption></figure>'
     if f.get('type') in ('pedigree','menisque'):
         pieces={
             'pedigree': """
