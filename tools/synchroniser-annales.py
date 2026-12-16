@@ -227,6 +227,8 @@ def main():
     registered_pages = {item['corrige'] for item in registry}
     nouveaux_rediges = json.loads(read('tools/corriges-rediges-sans-corrige.json'))
     registered_pages.update(item['corrige'] for item in nouveaux_rediges)
+    transcriptions_document = json.loads(read('tools/sujets-transcrits-en-document.json'))
+    registered_pages.update(item['corrige'] for item in transcriptions_document if item.get('corrige'))
     # Tout corrige redige portant un code d"epreuve imprime est rattache au sujet
     # du meme code, dans la vue par serie ET dans la vue par annee, pour toutes
     # les series ou le sujet figure (duplications de sujets communs comprises).
@@ -1010,6 +1012,21 @@ def main():
                     e['cl'],e['code']=lien,code
             garder.append(e)
         es[:]=garder
+    # Les transcriptions corrigées sont appariées après la fusion automatique.
+    # Leur chemin exact, leur empreinte et leur session évitent les homonymes.
+    for r in transcriptions_document:
+        if not (corrige := r.get('corrige')): continue
+        p = Path(r['sujet'])
+        assert p.suffix == '.html' and hashlib.sha256(read(p).partition('<body>')[2].encode('utf-8')).hexdigest() == r['empreinte_corps'], p
+        assert p.is_file() and Path(corrige).is_file()
+        for serie in r['series_catalogue']:
+            fiches = [e for e in records[serie,r['matiere']] if
+                      e.get('s') == r['sujet'] and (e['y'],e['g']) == (r['annee'],r['groupe'])]
+            assert len(fiches) == 1, (serie,p)
+            fiche = fiches[0]
+            assert not fiche.get('c') and fiche.get('cl') in (None,corrige), (serie,p)
+            assert fiche.get('code') in (None,r['code']), (serie,p)
+            fiche['cl'],fiche['code'] = corrige,r['code']
     def url(page,target):
         u=urlsplit(target)
         if u.scheme or u.netloc: return target
@@ -1509,7 +1526,7 @@ def main():
         write(p,h)
     # Seuls les sujets transcrits retenus individuellement adoptent le lecteur
     # paginé. L’empreinte porte sur le corps, sans les métadonnées PWA produites.
-    sujets_transcrits = json.loads(read('tools/sujets-transcrits-en-document.json'))
+    sujets_transcrits = transcriptions_document
     for regle in sujets_transcrits:
         p = Path(regle['sujet'])
         assert p.suffix == '.html' and p.is_file(), p
