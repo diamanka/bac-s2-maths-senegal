@@ -1521,9 +1521,12 @@ def main():
         if 'name="annales-sujet-transcrit"' in h:
             continue
         tags = '<meta name="annales-sujet-transcrit" content="1">'
+        if series_imprimees := regle.get('series_imprimees'):
+            donnees = escape('|'.join(series_imprimees), quote=True)
+            tags += f'<meta name="annales-series-sujet-transcrit" content="{donnees}">'
         tags += f'<link rel="stylesheet" href="{url(p,"corrections/document.css?v=318")}">'
         tags += f'<link rel="stylesheet" href="{url(p,"corrections/sujet-transcrit.css?v=1")}">'
-        tags += f'<script defer src="{url(p,"corrections/sujet-transcrit.js?v=1")}"></script>'
+        tags += f'<script defer src="{url(p,"corrections/sujet-transcrit.js?v=2")}"></script>'
         tags += f'<script defer src="{url(p,"corrections/document.js?v=320")}"></script>'
         write(p, h.replace('</head>', tags + '</head>', 1))
     print(f'{len(sujets_transcrits)} transcriptions sélectionnées en format document.')

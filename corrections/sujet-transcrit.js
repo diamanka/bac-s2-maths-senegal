@@ -31,7 +31,15 @@
   make(left, 'strong', '', 'Annales du Bac Sénégal');
   make(left, 'div', 'doc-bac-label', 'Transcription pédagogique');
   const right = make(row, 'div', 'doc-bac-meta');
-  for (const child of sourceMeta.childNodes) right.append(child.cloneNode(true));
+  const printed = document.querySelector('meta[name="annales-series-sujet-transcrit"]')?.content;
+  const elements = [...sourceMeta.childNodes];
+  const end = elements.findIndex(n => n.nodeName === 'BR');
+  if (printed && end >= 0) {
+    make(right, 'strong', 'doc-bac-series', printed.split('|').join(' · '));
+    for (const child of elements.slice(end + 1)) right.append(child.cloneNode(true));
+  } else {
+    for (const child of elements) right.append(child.cloneNode(true));
+  }
   const title = make(header, 'div', 'doc-bac-titre');
   make(title, 'strong', '', banner.querySelector('strong')?.textContent?.trim() || 'Sujet du Bac');
   const status = /partiell/i.test(banner.querySelector('.badge')?.textContent || '');
