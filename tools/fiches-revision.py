@@ -13,7 +13,7 @@ EXISTANTES = {
     'economie': [('l2-economie','Notions d’économie de la série L2')],
     'francais': [('l2-francais','Français : méthodes et fiches littéraires')],
     'histoire-geographie': [('l2-histoire-geographie','Repères d’histoire et de géographie L2')],
-    'maths': [('l/maths','Mathématiques : fiches des séries L'),('s1','Chapitres de mathématiques S1'),('s2','Chapitres de mathématiques S2')],
+    'maths': [('l/maths','Mathématiques : fiches des séries L'),('s1','Mathématiques S1 et S1A : fiches par chapitre'),('s2','Mathématiques S2 et S2A : fiches par chapitre')],
     'philosophie': [('philosophie','Méthodes et notions de philosophie')],
     'physique': [('l2-physique','Chapitres de sciences physiques L2'),('physique-s1','Chapitres S1'),('physique-s2','Chapitres S2')],
     'svt': [('svt','Fiches thématiques de SVT')],
@@ -22,7 +22,7 @@ EXISTANTES = {
 # mais ne doivent pas apparaître comme cours d’une autre série.
 SERIES_BANQUES = {
     'l/maths': {'l1','l2'},
-    's1': {'s1','s3'}, 's2': {'s2'},
+    's1': {'s1','s1a','s1a-s2a','s3'}, 's2': {'s2','s2a','s1a-s2a'},
     'l2-physique': {'l2'}, 'physique-s1': {'s1','s3'}, 'physique-s2': {'s2'},
     'l2-economie': {'l2'},
 }
@@ -75,7 +75,7 @@ def serie_page(p):
     parts=Path(p).parts
     if len(parts)>=3 and parts[:2]==('la','l-ar'):return 'lar'
     if parts[0] in ('annales-par-serie','techniques') and len(parts)>=3:return parts[1]
-    if parts[0] in ('s1','s2','s3','s4','s5','s1a-s2a','s4-s5','l1','l2','la','lar','steg','stidd','f6','t1-t2'):
+    if parts[0] in ('s1','s1a','s2','s2a','s3','s4','s5','s1a-s2a','s4-s5','l1','l2','la','lar','steg','stidd','f6','t1-t2'):
         return parts[0]
     return None
 
@@ -96,6 +96,15 @@ def cartes(p,mat,fiches,url,matlabel):
 
 def complements(p,mat,url):
     serie=serie_page(p)
+    # Bac commun S2–S2A–S4–S5 : complexes et probabilités (2024),
+    # logarithme et exponentielle (2025). Ne pas assimiler tous les cours.
+    if mat=='maths' and serie in {'s4','s5','s4-s5'}:
+        return ''.join(carte(p,f'fiches/s2/{f}.html',t,'Notion du bac commun S2 · S2A · S4 · S5',url,i,'📖')
+                       for i,(f,t) in enumerate((
+                           ('complexes','Nombres complexes'),
+                           ('probas','Probabilités'),
+                           ('exp-log','Exponentielle et logarithme'),
+                       )) if Path(f'fiches/s2/{f}.html').is_file())
     return ''.join(carte(p,f'fiches/{d}/index.html',t,'Fiches par chapitre',url,i+2,'📖')
                    for i,(d,t) in enumerate(EXISTANTES.get(mat,()))
                    if (not serie or d not in SERIES_BANQUES or serie in SERIES_BANQUES[d])
