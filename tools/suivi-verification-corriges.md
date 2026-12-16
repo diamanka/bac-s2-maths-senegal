@@ -74,17 +74,22 @@ et externes d'abord.
 
 | 2026-12-16 | Derniers corrigés externes (3) : anglais S 2014 G1, philosophie S 2022 G2, physique S1-S1A-S3 2021 remplacement G1 | Énoncés hébergés relus (anglais rendu en images : code 14 G 33 A 01, S1-S2-S2A-S4-S5, 1er groupe, confirmé visuellement) ; contrôle en 4 points de chaque page locale existante, aucun corrigé tiers consulté ; recalcul indépendant complet en physique, figures lues visuellement | 3 lignes repointées en local et promues **Rédigé vérifié** ; sous-barèmes ajoutés partout ; citations d'anglais complétées ; philosophie complétée (situation 21a-21d, Q2-Q4 renforcées) ; physique : t1/2 ≈ 41 min, tableau 4.2.1 et schéma de Fischer ajoutés, réserves affichées sur les incohérences de l'énoncé (plateau ΔP incompatible avec x_maxRT/V, barème ex.5 détaillé 3,5/4). Étiquette physique de l'index corrigée en s1-s1a-s3, 1 · remplacement. Index : 345 corrigés, 38 Officiel, 34 Rédigé vérifié, 268 Rédigé non vérifié, 5 Partiel, **0 Externe** |
 
+| 2026-12-16 | Maths S2 2025, remplacement 1er groupe (`corrections/maths-s2-2025-remplacement-g1.html`) | Complétion puis contrôle en 4 points, recalculs indépendants | Aucun résultat faux ; fusion avec le doublon plus complet (numérotation, valeurs exactes), tableaux de variations et d'effectifs composés, schéma SVG des points, barème par question ajouté et étiqueté indicatif (barème détaillé officiel non retrouvé). Doublon devenu redirection, lien `sujets.html` repointé. **Promu Rédigé vérifié** |
+| 2026-12-16 | Maths S2 2024, remplacement 1er groupe (`corrections/maths-s2-2024-remplacement-g1.html`) | Complétion puis contrôle en 4 points, recalculs indépendants | Aucun résultat faux ; numérotation 3.c/3.d et 4.a–4.c corrigée (affichées 4 et 5), tableaux de g et f composés, constructions et barème indicatif ajoutés. Doublon devenu redirection, lien `sujets.html` repointé. **Promu Rédigé vérifié** |
+| 2026-12-16 | SVT S2 2025, groupes 1 et 2 (esquisses `svt/s2/2025_g1_corrige.pdf`, `svt/s2/2025_g2_corrige.pdf`) | Vérification de fond en 4 points depuis les énoncés, figures lues en image, valeurs recalculées | Codes 2025GS28NA0134 et 2025GS28NB0134 conformes, réponses justes, barèmes totalisant 20. Réserves mineures : déduction doc.1 surinterprétée et synthèse ADH mince (G1) ; coquille et Q3 mince (G2). **Promus Rédigé vérifié** (badge index, PDF non modifiés) |
+| 2026-12-16 | SVT S2 2025 remplacement et SVT S1 2025 groupe 1 (esquisses `svt/s2/2025_g3_corrige.pdf`, `svt/s1/2025_g1_corrige.pdf`) | Vérification de fond en 4 points | Restent **Rédigé non vérifié** : remplacement — communication absente, barème 18,25/20, causalité aménorrhée inversée, Q4b non démontrable ; S1 — ex.1 Q1 répond insuline/deux types au lieu de bétatrophine/type 2 seulement, étiquettes du pedigree erronées. Promotion après correction des PDF ou réécriture HTML |
+| 2026-12-16 | SVT S2 2024 groupe 1 et SVT S1 2024 groupe 1 (esquisses `svt/s2/2024_g1_corrige.pdf`, `svt/s1/samabac/2024_2024GS25NA0125_corrige.pdf`) | Vérification de fond en 4 points, figures lues en image, valeurs recalculées | Codes 2024GS28NA0134 et 2024GS25NA0125 conformes, réponses justes, barèmes 20. Réserves mineures de formulation/notation. **Promus Rédigé vérifié** (badge index, PDF non modifiés) |
+| 2026-12-16 | SVT 2024 restantes : S2 remplacement G1/G2, S1 G2, S1 remplacement G1 (esquisses PDF) | Vérification de fond en 4 points | Restent **Rédigé non vérifié**, erreurs précises : proportions 83/17 écrites 87/13 et exercice coté 8/7 (S2 rempl. G1) ; analyse du test 3 inversée et QCM item 6 incomplet (S2 rempl. G2) ; annotations 4/9 du testicule permutées (S1 G2) ; proportions mâles [Teb]/[neb] doublées en conclusion (S1 rempl. G1). Promotion après correction des PDF ou réécriture HTML. Index : 345 corrigés, 38 Officiel, 40 Rédigé vérifié, 262 Rédigé non vérifié, 5 Partiel, 0 Externe |
+
 ## À faire ensuite
 
-- Compléter puis promouvoir : maths S2 remplacement 2025 et 2024 (1er
-  groupe), scans maths S1 2025 et 2024 (2e groupe) après régénération
-  corrigée ; vérifier le corrigé S1 2024 remplacement (PDF sans en-tête
-  officiel). Fusionner les doublons `maths-s2-2025-remplacement.html` et
-  `maths-s2-2024-remplacement.html` avec leurs versions `-g1`, et corriger
-  le lien dans `sujets.html`. Renommer les PDF au nom trompeur
+- Compléter puis promouvoir : scans maths S1 2025 et 2024 (2e groupe)
+  après régénération corrigée ou réécriture HTML ; vérifier le corrigé
+  S1 2024 remplacement (PDF sans en-tête officiel). Renommer les PDF au nom trompeur
   (`maths/s2/2024_g2_corrige.pdf`, `maths/s1/2025_g1_sujet.pdf`,
   `maths/s1a-s2a/2024_g1_sujet.pdf`) en mettant à jour les références.
-- Vérifier de fond les esquisses SVT sans en-tête officiel 2024–2025 et les PDF physique des catalogues non encore étiquetés (2025/2024 1ers groupes notamment). Dédupliquer `physique/s1/2024_rempl_corrige.pdf` et renommer les PDF SVT au nom trompeur listés au journal.
+- Corriger ou réécrire en HTML les 6 esquisses SVT 2024–2025 restées non vérifiées (erreurs au journal), puis les promouvoir. Vérifier les PDF physique des catalogues non encore étiquetés (2025/2024 1ers groupes notamment). Dédupliquer `physique/s1/2024_rempl_corrige.pdf` et renommer les PDF SVT au nom trompeur listés au journal.
+- Continuer la file des 262 non vérifiés par années décroissantes : 2026 (15 lignes, surtout L-AR, philosophie S 2e groupe/remplacement, français SA, HG S1), 2025 (25), 2024 (30), puis 2023 et avant. Inventaire du 16/12/2026 avant ce lot : 2026:15, 2025:25, 2024:30, 2023:9, 2022:8, 2021:17, 2020:8, 2019:8, 2018:10, 2017:12, 2016:11, 2015:5, 2014:11, 2013:12, 2012:16, 2011:11, 2010:20, 2009:13, 2008:13, 2007:5, 2006:9.
 - Confirmer visuellement les figures SVT L2 2026 et le passage souligné HG 2024 remplacement.
 - Généraliser badge de statut + « Signaler une erreur » à toutes les pages
   de corrigés (aujourd'hui : index + 3 corrigés récents à titre de modèle).
