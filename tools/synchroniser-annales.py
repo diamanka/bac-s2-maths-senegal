@@ -967,7 +967,7 @@ def main():
         out=[]
         groups={str(e['g']) if e['g'] not in (3,4) else 'r' for entries in buckets.values() for e in entries}
         selected=next((g for g,_ in FILTERS if g in groups),'all') if maths else 'all'
-        filters=''.join(f'<button type="button" data-g="{g}" aria-pressed="{str(g==selected).lower()}">{label}</button>' for g,label in ([('all','Tous les groupes')] if not maths else [])+FILTERS if g=='all' or g in groups)
+        filters=''.join(f'<button type="button" data-g="{g}" aria-pressed="{str(g==selected).lower()}">{label}</button>' for g,label in [('all','Tous les groupes')]+FILTERS if g=='all' or g in groups)
         def doc(target,text,images=None,auto=False):
             kind='images' if images else ('pdf' if urlsplit(target).path.lower().endswith('.pdf') else 'html')
             a=f'<a href="{escape(url(page,target))}">{escape(text)}</a>'
@@ -1045,7 +1045,7 @@ def main():
                     links.append('<details class="ann-alternatives"><summary>Autres documents</summary>'+''.join(other)+'</details>')
                 ok=' class="ann-ok"' if subject and corrected else ''
                 visible=e['g']==int(selected) if selected.isdigit() else selected=='all' or e['g'] in (3,4)
-                group_label=f'<small class="ann-meta">{escape(GROUP[e["g"]])}</small>' if not maths or e['g'] in (3,4) else ''
+                group_label=f'<small class="ann-meta">{escape(GROUP[e["g"]])}</small>'
                 key=e['y'],e['g']
                 if e.get('series_note'):
                     group_label+=f'<small class="ann-meta">{escape(e["series_note"])}</small>'
