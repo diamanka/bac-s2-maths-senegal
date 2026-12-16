@@ -40,6 +40,14 @@
   } else {
     for (const child of elements) right.append(child.cloneNode(true));
   }
+  const verified = document.querySelector('meta[name="annales-code-sujet-transcrit"]')?.content;
+  if (verified) {
+    for (const n of right.childNodes) {
+      if (n.nodeType === 3 && /^\s*Code\s*:/.test(n.textContent)) {
+        n.textContent = 'Code : ' + verified;
+      }
+    }
+  }
   const title = make(header, 'div', 'doc-bac-titre');
   make(title, 'strong', '', banner.querySelector('strong')?.textContent?.trim() || 'Sujet du Bac');
   const status = /partiell/i.test(banner.querySelector('.badge')?.textContent || '');

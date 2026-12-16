@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="annales-corrige-redige" content="1"><meta name="annales-corrige-marque" content="1"><meta name="annales-series-imprimees" content="L2|L1|L1a|L1b|L’1|LA">
+<title>Mathématiques : probabilités et étude de fonctions · 2018 · Corrigé non officiel | Annales du Bac Sénégal</title>
+<link rel="stylesheet" href="document.css?v=318"><link rel="stylesheet" href="sujet-transcrit.css?v=1"><script defer src="document.js?v=320"></script>
+<style>
+:root{font-family:Georgia,serif;color:#172734;background:#eef2f8}
+body{margin:0;line-height:1.55}header,main{max-width:794px;margin:auto;padding:.75rem 1rem}
+body>header{background:#edf3f9;border-bottom:1px solid #c0cede}
+h1{font-size:clamp(1.35rem,4vw,2rem);line-height:1.18}
+h2,h3{line-height:1.25;color:#143a55}p{margin:.5rem 0}li{margin-block:.45rem}
+nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem}a{color:#174c89}
+.avis,.sample{border:1px solid #9db5d0;border-radius:.35rem;padding:.65rem .85rem}
+.avis{background:#f8f2dc;color:#49380f}.sample{border-inline-start:.28rem solid #315e8d}
+.table-calc{border-collapse:collapse;font-size:.95em;max-width:100%}.table-calc th,.table-calc td{border:1px solid #9db5d0;padding:.28rem .4rem}.table-calc caption{font-weight:bold;padding:.3rem}.eq{font-variant-numeric:lining-nums;color:#183958}figure{margin:.8rem auto}figure img{width:100%;height:auto}figcaption{font-size:.92em}</style></head>
+<body><header><nav aria-label="Retour aux annales"><a href="../l1/maths/">Mathématiques L’1</a><a href="../l2/maths/">Mathématiques L2</a><a href="../annales-par-serie/la/">Annales LA</a><a href="../annees/2018/">Annales 2018</a></nav><h1>Mathématiques : probabilités et étude de fonctions</h1></header>
+<main><p class="avis"><strong>Corrigé non officiel.</strong> Proposition pédagogique d’après l’épreuve 01 G 22 A 18, sans valeur de barème officiel.</p>
+<p><strong>2018 · 1er groupe</strong> · L2, L1, L1a, L1b, L’1 et LA · <a href="../maths/l1/2018_g1_sujet.html">Voir le sujet transcrit en format document</a> · <a href="https://www.niangprogrammeur.com/epreuves/117/apercu">Voir la copie PDF de l’épreuve</a></p>
+<section class="solution">
+<p class="lead">Le fac-similé confirme que la valeur 200 figure dans la première colonne, et que le tirage 100 + 50 correspond à la deuxième colonne (150). La transcription du sujet est conservée comme référence partielle ; ce corrigé suit le scan original.</p>
+<h2>Exercice 1 · Tirage de pièces</h2>
+<p>On distingue les six pièces, même lorsqu’elles ont la même valeur. Un tirage simultané est une paire non ordonnée. Il y a donc <span class="eq">C<sub>6</sub><sup>2</sup> = 15</span> paires équiprobables, mais <strong>les cinq gains ne sont pas équiprobables</strong>.</p>
+<table class="table-calc"><caption>Les cinq types de tirages</caption><thead><tr><th>Pièces (F CFA)</th><th>Gain</th><th>Nombre de paires</th></tr></thead><tbody><tr><td>100 + 100</td><td>200</td><td>3</td></tr><tr><td>100 + 50</td><td>150</td><td>6</td></tr><tr><td>100 + 25</td><td>125</td><td>3</td></tr><tr><td>50 + 50</td><td>100</td><td>1</td></tr><tr><td>50 + 25</td><td>75</td><td>2</td></tr></tbody></table>
+<p>Par exemple, pour 100 + 50, chacune des trois pièces de 100 peut être associée à chacune des deux pièces de 50, d’où six paires. Pour deux pièces de 100, on prélève deux pièces parmi trois : trois paires, et non six. Le total <span class="eq">3+6+3+1+2 = 15</span> vérifie que tous les cas sont comptés une fois.</p>
+<ul><li><span class="eq">P(A) = 3/15 = 1/5</span>, car seul 100 + 100 donne 200.</li><li><span class="eq">P(B) = (3+1)/15 = 4/15</span>, en additionnant les paires 100 + 100 et 50 + 50.</li><li><span class="eq">P(C) = (3+6)/15 = 3/5</span>, car « au moins » inclut 150.</li><li><span class="eq">P(D) = 1−3/15 = 4/5</span>, car le seul gain strictement supérieur à 150 vaut 200. Les événements <span class="eq">C</span> et <span class="eq">D</span> ne sont pas complémentaires : ils partagent le gain 150.</li></ul>
+<h2>Exercice 2 · Primitive et intégrale</h2>
+<ol><li>Pour tout réel <span class="eq">x</span>, <span class="eq">e<sup>x</sup>+1&gt;0</span>, donc <span class="eq">D<sub>h</sub> = ℝ</span>.</li><li>On écrit <span class="eq">2e<sup>x</sup>+1 = (e<sup>x</sup>+1)+e<sup>x</sup></span>. En divisant par <span class="eq">e<sup>x</sup>+1</span>, on obtient <span class="eq">h(x) = 1+e<sup>x</sup>/(e<sup>x</sup>+1)</span>.</li><li>La règle <span class="eq">(ln u)' = u'/u</span> donne <span class="eq">K'(x) = 1+e<sup>x</sup>/(e<sup>x</sup>+1) = h(x)</span>. Ainsi <span class="eq">K</span> est une primitive de <span class="eq">h</span> sur <span class="eq">ℝ</span>.</li><li>On soustrait les valeurs de la primitive aux bornes : <span class="eq">J = K(2)−K(0) = 2+ln(e<sup>2</sup>+1)−ln 2</span>, soit <span class="eq">2+ln((e<sup>2</sup>+1)/2)</span>.</li></ol>
+<h2>Exercice 3 · Courbe rationnelle</h2>
+<ol>
+<li><strong>Domaine.</strong> Le dénominateur se factorise en <span class="eq">(x+3)(x−1)</span>. On exclut ses deux racines : <span class="eq">D<sub>f</sub> = ℝ ∖ {−3,1}</span>.</li>
+<li><strong>Limites.</strong> À gauche de −3 et à droite de 1, le dénominateur est positif ; entre les deux, il est négatif. Le numérateur reste strictement positif au voisinage des pôles. Il en résulte :
+<ul><li>en <span class="eq">−3<sup>−</sup></span> et <span class="eq">1<sup>+</sup></span>, la limite vaut <span class="eq">+∞</span> ;</li><li>en <span class="eq">−3<sup>+</sup></span> et <span class="eq">1<sup>−</sup></span>, elle vaut <span class="eq">−∞</span> ;</li><li>aux deux infinis, elle vaut <span class="eq">1</span>, en divisant par <span class="eq">x<sup>2</sup></span>.</li></ul></li>
+<li><strong>Asymptotes.</strong> Les droites <span class="eq">x = −3</span> et <span class="eq">x = 1</span> sont verticales, la droite <span class="eq">y = 1</span> est horizontale aux deux infinis.</li>
+<li><strong>Dérivée.</strong> Le numérateur issu de la règle du quotient est <span class="eq">2x(x<sup>2</sup>+2x−3)−x<sup>2</sup>(2x+2) = 2x<sup>2</sup>−6x</span>. Ainsi <span class="eq">f'(x) = 2x(x−3)/(x<sup>2</sup>+2x−3)<sup>2</sup></span>.</li>
+<li><strong>Variations.</strong> Sur le domaine, le carré au dénominateur est strictement positif. Le produit <span class="eq">x(x−3)</span> est positif avant 0 et après 3, négatif entre 0 et 3, et nul en 0 et 3. On coupe le tableau aux points exclus, même lorsque le signe ne change pas.
+<table class="table-calc"><caption>Variations par intervalle</caption><thead><tr><th>Intervalle</th><th>Signe intérieur de <span class="eq">f'</span></th><th>Variation de <span class="eq">f</span></th></tr></thead><tbody><tr><td><span class="eq">]−∞;−3[</span></td><td>+</td><td><span class="eq">1 ↗ +∞</span></td></tr><tr><td><span class="eq">]−3;0]</span></td><td>+</td><td><span class="eq">−∞ ↗ 0</span></td></tr><tr><td><span class="eq">[0;1[</span></td><td>−</td><td><span class="eq">0 ↘ −∞</span></td></tr><tr><td><span class="eq">]1;3]</span></td><td>−</td><td><span class="eq">+∞ ↘ 3/4</span></td></tr><tr><td><span class="eq">[3;+∞[</span></td><td>+</td><td><span class="eq">3/4 ↗ 1</span></td></tr></tbody></table>
+<p>On a <span class="eq">f(0) = 0</span> et <span class="eq">f(3) = 9/12 = 3/4</span>.</p></li>
+<li><strong>Tangente.</strong> En <span class="eq">a = 3/2</span>, le numérateur et le dénominateur valent <span class="eq">9/4</span>, donc <span class="eq">f(a) = 1</span>. La dérivée vaut <span class="eq">(−9/2)/(81/16) = −8/9</span>. On obtient <span class="eq">y = 1−8/9(x−3/2) = −(8/9)x+7/3</span>.</li>
+<li><strong>Tracé.</strong> On trace d’abord les trois asymptotes, puis on place <span class="eq">O = (0,0)</span>, <span class="eq">A = (3/2,1)</span> et <span class="eq">M = (3,3/4)</span>. La courbe peut rencontrer son asymptote horizontale : ici, elle la coupe en <span class="eq">A</span>. On trace la tangente en <span class="eq">A</span> de pente <span class="eq">−8/9</span>, sans la confondre avec l’asymptote <span class="eq">y = 1</span>.</li>
+</ol>
+<figure><img src="figures-maths-l-2018-g1-courbe.svg" alt="Courbe en bleu, asymptotes en pointillé gris et tangente oblique en brun, dans un repère orthonormé."><figcaption>Courbe en bleu, tangente (T) en brun, asymptotes en pointillé. A est le point de tangence, M le minimum de la branche droite.</figcaption></figure>
+</section>
+</main></body></html>

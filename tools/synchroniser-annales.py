@@ -1022,6 +1022,13 @@ def main():
         for serie in r['series_catalogue']:
             fiches = [e for e in records[serie,r['matiere']] if
                       e.get('s') == r['sujet'] and (e['y'],e['g']) == (r['annee'],r['groupe'])]
+            if not fiches and serie in r.get('series_ajoutees', []):
+                corpus = records[serie,r['matiere']]
+                assert not any(e.get('code') == r['code'] for e in corpus), (serie,p)
+                nouvelle = dict(y=r['annee'],g=r['groupe'],s=r['sujet'],
+                                aide='Transcription partielle non officielle')
+                corpus.append(nouvelle)
+                fiches = [nouvelle]
             assert len(fiches) == 1, (serie,p)
             fiche = fiches[0]
             assert not fiche.get('c') and fiche.get('cl') in (None,corrige), (serie,p)
@@ -1541,9 +1548,11 @@ def main():
         if series_imprimees := regle.get('series_imprimees'):
             donnees = escape('|'.join(series_imprimees), quote=True)
             tags += f'<meta name="annales-series-sujet-transcrit" content="{donnees}">'
+        if code_verifie := regle.get('code_verifie'):
+            tags += f'<meta name="annales-code-sujet-transcrit" content="{escape(code_verifie, quote=True)}">'
         tags += f'<link rel="stylesheet" href="{url(p,"corrections/document.css?v=318")}">'
         tags += f'<link rel="stylesheet" href="{url(p,"corrections/sujet-transcrit.css?v=1")}">'
-        tags += f'<script defer src="{url(p,"corrections/sujet-transcrit.js?v=2")}"></script>'
+        tags += f'<script defer src="{url(p,"corrections/sujet-transcrit.js?v=3")}"></script>'
         tags += f'<script defer src="{url(p,"corrections/document.js?v=320")}"></script>'
         write(p, h.replace('</head>', tags + '</head>', 1))
     print(f'{len(sujets_transcrits)} transcriptions sélectionnées en format document.')
