@@ -4,6 +4,7 @@
   var main=b.querySelector('main');
   if(!main){main=document.createElement('main');while(b.firstChild){if(b.firstChild.nodeName==='SCRIPT'){b.removeChild(b.firstChild);continue}main.appendChild(b.firstChild)}b.appendChild(main)}
   b.classList.add('doc-page');
+  if(document.querySelector('meta[name=annales-sujet-transcrit]'))return;
   var txt=function(n){return (n.textContent||'').toLowerCase()};
   // 1. le texte « non officiel » de l'en-tête devient un badge ; l'encadré complet est placé à la fin
   var box=main.querySelector('.avis,.nb,.doc-notice');
@@ -52,7 +53,7 @@
 })();
 // 3. mise en pages « feuilles » : chaque partie (bandeau, exercice, remarques) devient une feuille A4 à feuilleter
 (function(){
-  if(new URLSearchParams(location.search).get('lecture')==='document'||document.querySelector('meta[name=annales-corrige-redige]'))return;
+  if(new URLSearchParams(location.search).get('lecture')==='document'||document.querySelector('meta[name=annales-corrige-redige]')||document.querySelector('meta[name=annales-sujet-transcrit]'))return;
   var main=document.querySelector('main'); if(!main)return;
   var kids=[].slice.call(main.childNodes);
   var starts=function(n){return n.nodeType===1&&(n.classList.contains('ex')||n.id==='remarques')};
@@ -112,7 +113,7 @@
   show(0);
 })();
 
-if(new URLSearchParams(location.search).get('lecture')==='document'||document.querySelector('meta[name=annales-corrige-redige]')){
+if(new URLSearchParams(location.search).get('lecture')==='document'||document.querySelector('meta[name=annales-corrige-redige]')||document.querySelector('meta[name=annales-sujet-transcrit]')){
 // Lecture intégrée : feuilles A4 successives, comme le lecteur de PDF, sans convertir le contenu.
 (function(){
   var main=document.querySelector('main');
@@ -120,7 +121,7 @@ if(new URLSearchParams(location.search).get('lecture')==='document'||document.qu
   var largeur=794, hauteur=1123, marge=48;
   var html=document.documentElement;
   html.classList.add('doc-lecture');
-  var wrap=document.createElement('div');wrap.className='sheets doc-feuilles';wrap.setAttribute('aria-label','Pages du corrigé');
+  var wrap=document.createElement('div');wrap.className='sheets doc-feuilles';wrap.setAttribute('aria-label',html.querySelector('meta[name=annales-sujet-transcrit]')?'Pages du sujet transcrit':'Pages du corrigé');
   // Une ancre d’épreuve doit garder sa session, y compris les anciens identifiants
   // qui commencent par le nom de la série plutôt que par l’année.
   function isoler(){
@@ -155,12 +156,26 @@ if(new URLSearchParams(location.search).get('lecture')==='document'||document.qu
       boite.setAttribute('aria-label','Références de l’épreuve');
       var ligne=ajoute(boite,'div','doc-bac-ligne');
       var src=ajoute(ligne,'div','doc-bac-source');
-      ajoute(src,'div','doc-bac-label','Sujet de référence');
-      ajoute(src,'strong',null,'Office du Baccalauréat');
-      ajoute(src,'div',null,'Baccalauréat du Sénégal');
+      if(document.querySelector('meta[name=annales-corrige-marque]')){
+        boite.classList.add('doc-entete-annales');
+        var logo=ajoute(src,'img','doc-logo-annales');
+        logo.src=new URL('../logo.png',document.currentScript.src).href;
+        logo.width=52;logo.height=52;logo.alt='';
+        ajoute(src,'strong',null,'Annales du Bac Sénégal');
+        ajoute(src,'div','doc-bac-label','Corrigé pédagogique');
+      }else{
+        ajoute(src,'div','doc-bac-label','Sujet de référence');
+        ajoute(src,'strong',null,'Office du Baccalauréat');
+        ajoute(src,'div',null,'Baccalauréat du Sénégal');
+      }
       var ref=ajoute(ligne,'div','doc-bac-meta');
-      ajoute(ref,'div','doc-bac-label',d.series.length===1?'Série':'Séries');
-      ajoute(ref,'strong','doc-bac-series',d.series.join(' · '));
+      var series=d.series;
+      if(boite.classList.contains('doc-entete-annales')){
+        var imprimees=document.querySelector('meta[name=annales-series-imprimees]');
+        if(imprimees?.content)series=imprimees.content.split('|').map(s=>s.trim()).filter(Boolean);
+      }
+      ajoute(ref,'div','doc-bac-label',series.length===1?'Série':'Séries');
+      ajoute(ref,'strong','doc-bac-series',series.join(' · '));
       var session=[d.annee,d.groupe].filter(Boolean).join(' · ');
       if(session)ajoute(ref,'div',null,session);
       if(d.code)ajoute(ref,'div','doc-bac-code','Code : '+d.code);

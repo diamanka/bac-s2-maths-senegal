@@ -1017,7 +1017,7 @@ def main():
         return p+('?' + u.query if u.query else '')+('#'+u.fragment if u.fragment else '')
 
     def assets(page):
-        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=319")}"><script defer src="{url(page,"annales-ui.js?v=319")}"></script>'
+        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=319")}"><script defer src="{url(page,"annales-ui.js?v=320")}"></script>'
 
     def with_assets(page,h):
         h=re.sub(r'<link rel="stylesheet" href="[^"]*annales-ui\.css(?:\?[^\"]*)?"><script defer src="[^"]*annales-ui\.js(?:\?[^\"]*)?"></script>',lambda _:assets(page),h,count=1)
@@ -1130,7 +1130,7 @@ def main():
     for q in sorted(doc_pages):
         if not q.is_file() or q.name.startswith('Index-'): continue
         h=read(q)
-        css=url(q,'corrections/document.css?v=318'); js=url(q,'corrections/document.js?v=318')
+        css=url(q,'corrections/document.css?v=318'); js=url(q,'corrections/document.js?v=320')
         av=h
         h,ncss=re.subn(r'''(href=["'])[^"']*\bdocument\.css(?:\?[^"']*)?(?=["'])''',lambda m:m[1]+css,h,count=1)
         h,njs=re.subn(r'''(src=["'])[^"']*\bdocument\.js(?:\?[^"']*)?(?=["'])''',lambda m:m[1]+js,h,count=1)
@@ -1507,6 +1507,26 @@ def main():
             raccourci=debut+'<p><a class="back" href="fiches/revision/">Fiches de révision par matière</a></p>'+fin
             h=h.replace(grid,raccourci+grid,1)
         write(p,h)
+    # Seuls les sujets transcrits retenus individuellement adoptent le lecteur
+    # paginé. L’empreinte porte sur le corps, sans les métadonnées PWA produites.
+    sujets_transcrits = json.loads(read('tools/sujets-transcrits-en-document.json'))
+    for regle in sujets_transcrits:
+        p = Path(regle['sujet'])
+        assert p.suffix == '.html' and p.is_file(), p
+        h = read(p)
+        corps = h.partition('<body>')[2]
+        assert hashlib.sha256(corps.encode('utf-8')).hexdigest() == regle['empreinte_corps'], p
+        assert all(x in h for x in ('class="entete"', 'class="card"', 'class="bandeau"', 'class="warn"')), p
+        assert re.search(r'Transcription (?:partielle )?non officielle', h, re.I), p
+        if 'name="annales-sujet-transcrit"' in h:
+            continue
+        tags = '<meta name="annales-sujet-transcrit" content="1">'
+        tags += f'<link rel="stylesheet" href="{url(p,"corrections/document.css?v=318")}">'
+        tags += f'<link rel="stylesheet" href="{url(p,"corrections/sujet-transcrit.css?v=1")}">'
+        tags += f'<script defer src="{url(p,"corrections/sujet-transcrit.js?v=1")}"></script>'
+        tags += f'<script defer src="{url(p,"corrections/document.js?v=320")}"></script>'
+        write(p, h.replace('</head>', tags + '</head>', 1))
+    print(f'{len(sujets_transcrits)} transcriptions sélectionnées en format document.')
     # Même point d’installation et même nom, quelle que soit la page ouverte.
     for p in sorted(Path('.').glob('**/*.html')):
         if any(part.startswith('.') for part in p.parts): continue

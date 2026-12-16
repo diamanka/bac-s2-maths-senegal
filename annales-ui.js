@@ -125,6 +125,7 @@
       frame.addEventListener('load', () => {
         try {
           const doc = frame.contentDocument; if (!doc) return;
+          if(doc.querySelector('meta[name=annales-sujet-transcrit]'))frame.classList.add('ann-frame-document');
           const main = doc.querySelector('main');
           const fit = () => {
             // hauteur de la feuille affichée (la page découpée en feuilles), sans le vide restant
