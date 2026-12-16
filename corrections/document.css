@@ -46,3 +46,10 @@ body.doc-page ol,body.doc-page ul{padding-left:1.3rem}
 .sheet[hidden]{display:none}
 .sheet{min-height:20rem}
 @media print{.sheet-nav{display:none!important}.sheet[hidden]{display:block!important}.sheet{break-after:page;min-height:0}.sheet:last-child{break-after:auto}}
+/* affichage « document » : chaque partie du corrigé est une page blanche, sur fond gris, comme dans le lecteur PDF */
+body.doc-page main:has(.sheets){background:#dfe5ec;border:0;box-shadow:none;padding:.8rem .4rem 1rem}
+.sheets .sheet{background:#fff;max-width:794px;box-sizing:border-box;margin:0 auto .9rem;padding:clamp(1.1rem,5vw,3rem);border-radius:2px;box-shadow:0 1px 3px rgba(0,0,0,.18),0 6px 18px rgba(0,0,0,.08)}
+@media(min-width:760px){.sheets .sheet{min-height:1123px}}
+.sheets .sheet .doc-bandeau{margin-top:0}
+.sheet-nav{max-width:794px;margin:.5rem auto .6rem;padding:0 .2rem}
+@media print{body.doc-page main:has(.sheets){background:#fff;padding:0}.sheets .sheet{box-shadow:none;margin:0;padding:0;max-width:none;min-height:0}}
