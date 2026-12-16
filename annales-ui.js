@@ -77,9 +77,15 @@
       frame.addEventListener('load', () => {
         try {
           const doc = frame.contentDocument; if (!doc) return;
-          const fit = () => { frame.style.height = Math.max(doc.documentElement.scrollHeight, doc.body.scrollHeight) + 'px'; };
+          const main = doc.querySelector('main');
+          const fit = () => {
+            // hauteur de la feuille affichée (la page découpée en feuilles), sans le vide restant
+            const h = main ? Math.ceil(main.getBoundingClientRect().bottom + 24) : Math.max(doc.documentElement.scrollHeight, doc.body.scrollHeight);
+            frame.style.height = h + 'px';
+          };
           fit();
-          if (window.ResizeObserver) new ResizeObserver(fit).observe(doc.body);
+          if (window.ResizeObserver) { const ro = new ResizeObserver(fit); ro.observe(doc.body); if (main) ro.observe(main); }
+          doc.addEventListener('click', () => setTimeout(fit, 0), true);
           doc.fonts?.ready.then(fit);
         } catch {}
       });
