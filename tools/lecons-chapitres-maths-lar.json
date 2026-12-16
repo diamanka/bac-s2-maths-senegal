@@ -1,0 +1,304 @@
+{
+  "maths": [
+    {
+      "id": "lar-suites-arithmetiques",
+      "titre": "Suites arithmétiques : terme, cumul et seuil",
+      "objectif": "Reconnaître une évolution à écart constant et distinguer le montant d’une période, le total déjà versé et le solde.",
+      "series": [
+        "lar"
+      ],
+      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels de 2025 et 2026 ; il ne présente pas l’intégralité du programme.",
+      "sections": [
+        {
+          "titre": "Reconnaître une suite arithmétique · المتتالية الحسابية",
+          "paragraphes": [
+            "Une suite attribue une valeur uₙ à chaque rang entier n. Le rang (الرتبة) sert à repérer une date ou une étape ; le terme (الحدّ) est la valeur à cette étape. Si le même nombre r est ajouté à chaque passage, on a uₙ₊₁ = uₙ + r. La raison (الأساس) est alors la différence uₙ₊₁ − uₙ, dans la même unité que uₙ.",
+            "Dans 12, 16, 20, les différences valent 4 ; dans 12, 16, 21, elles valent 4 puis 5. Trois valeurs d’écart égal ne suffisent pas à prouver que le modèle vaut ensuite : l’énoncé doit préciser la règle, ou on doit la déduire d’une relation donnée. Une hausse de 4 000 F CFA chaque mois est additive. Une hausse de 4 % chaque mois est multiplicative : n’appliquez pas la même formule."
+          ]
+        },
+        {
+          "titre": "Trouver un terme sans tout recalculer",
+          "paragraphes": [
+            "Si le terme u₁ correspond au premier mois, entre le 1er et le nᵉ il y a n − 1 passages : uₙ = u₁ + (n − 1)r. Si le départ est au rang 0, uₙ = u₀ + nr. Plus généralement, u_b − u_a = (b − a)r. Pour vérifier une formule, remplacez n par le premier rang annoncé : vous devez retrouver sa valeur.",
+            "Exemple original : un atelier verse 12 000 F CFA le premier mois, puis ajoute 4 000 F CFA à chaque versement. En milliers de F CFA, uₙ = 12 + 4(n − 1). Le cinquième versement vaut donc 28, soit 28 000 F CFA, car quatre augmentations ont eu lieu. Pour retrouver la raison à partir de u₂ = 16 et u₅ = 28, on divise l’écart 12 par trois passages, pas par quatre."
+          ]
+        },
+        {
+          "titre": "Calculer une somme et lire le solde · المجموع",
+          "paragraphes": [
+            "Sₙ = u₁ + ⋯ + uₙ = n(u₁ + uₙ)/2. Pourquoi ? Écrivez la somme une fois dans l’ordre et une fois à l’envers. À chaque colonne, le terme qui augmente de r est compensé par celui qui diminue de r. Les n colonnes donnent donc 2Sₙ = n(u₁ + uₙ). Cette méthode vaut aussi si la raison est négative. Entre les rangs a et b inclus, le nombre de termes est b − a + 1.",
+            "Pour l’atelier, S₅ = 5(12 + 28)/2 = 100 milliers de F CFA. Avec un objectif de 135 000 F CFA et sans frais ni intérêts, il manque alors 35 000 F CFA. S₆ = 132 et S₇ = 168 en milliers : le seuil est franchi pour la première fois au 7ᵉ mois. Si le dernier versement est plafonné au solde, on ne verse que 3 000 F CFA au 7ᵉ mois. Avec des versements positifs, le cumul est croissant : comparer les deux rangs voisins prouve la minimalité."
+          ]
+        },
+        {
+          "titre": "Rédiger une réponse qui distingue les trois montants",
+          "paragraphes": [
+            "Avant de calculer, notez le rang et sa date, puis écrivez la quantité attendue : uₙ pour le versement du mois, Sₙ pour tout ce qui a été versé, capital de départ − Sₙ pour ce qui reste dans un modèle sans frais. Pour un seuil A, cherchez le premier entier n avec Sₙ ≥ A : arrondir un résultat sans vérifier les deux rangs voisins ne suffit pas.",
+            "En 2025, le sujet demande de décrire un salaire hebdomadaire puis de calculer un versement et un total. En 2026, le remboursement demande de distinguer somme payée, reste dû et nombre de mois. Les nombres de l’atelier sont différents des données des deux épreuves."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "graphe",
+        "titre": "Versement d’un mois et cumul depuis le début",
+        "abscisse": "Mois (rang entier)",
+        "ordonnee": "Milliers de F CFA",
+        "nom": "Versement du mois",
+        "points": [
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            4,
+            24
+          ],
+          [
+            5,
+            28
+          ]
+        ],
+        "comparaison": {
+          "nom": "Somme versée depuis le début",
+          "points": [
+            [
+              1,
+              12
+            ],
+            [
+              2,
+              28
+            ],
+            [
+              3,
+              48
+            ],
+            [
+              4,
+              72
+            ],
+            [
+              5,
+              100
+            ]
+          ]
+        },
+        "legende": "Les marqueurs correspondent aux seuls rangs définis ; les traits servent de guides. Au rang 5, le versement vaut 28 et le cumul vaut 100. Les écarts entre les cumuls successifs valent les versements."
+      },
+      "exercice": "Une association prévoit 9 000 F CFA la première semaine, puis augmente le versement de 2 000 F CFA à chaque semaine. Écrivez uₙ, calculez le sixième versement et le total des six premières semaines. À quelle semaine atteint-elle pour la première fois 70 000 F CFA ?",
+      "reponse": "En milliers de F CFA, uₙ = 9 + 2(n − 1). u₆ = 19 et S₆ = 6(9 + 19)/2 = 84. Comme u₅ = 17, S₅ = 5(9 + 17)/2 = 65. Les versements étant tous positifs, le seuil est atteint pour la première fois en semaine 6 : 65 < 70 ≤ 84.",
+      "revision": {
+        "prerequis": "Calculer un écart, identifier une unité et résoudre une inégalité simple.",
+        "au_bac": "Justifier le choix du modèle par la différence, puis préciser ce que représente chaque montant.",
+        "verifier": "Si u₀ = 18 et r = −3, que valent u₄ et la somme de u₀ à u₄ ?",
+        "explication": "u₄ = 18 − 4 × 3 = 6. Il y a cinq termes (18, 15, 12, 9 et 6), donc le total vaut 5(18 + 6)/2 = 60."
+      },
+      "references": [
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+        },
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lar-probabilites-tirage",
+      "titre": "Probabilités d’un tirage : lire, compter, justifier",
+      "objectif": "Passer d’une condition écrite en français ou en arabe à une liste d’issues ou à une lecture de tableau.",
+      "series": [
+        "lar"
+      ],
+      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels de 2025 et 2026 ; il ne présente pas l’intégralité du programme.",
+      "sections": [
+        {
+          "titre": "Définir l’univers et les événements",
+          "paragraphes": [
+            "L’univers Ω (فضاء العيّنات) est l’ensemble des résultats possibles ; une issue est un résultat individuel ; un événement (حادثة) est un ensemble d’issues. Quand toutes les issues ont la même probabilité, P(A) = nombre d’issues favorables / nombre total d’issues. Avant d’utiliser ce quotient, expliquez pourquoi les unités tirées sont équiprobables : le simple fait qu’il y ait deux catégories ne signifie pas qu’elles ont chacune une probabilité de 1/2.",
+            "Exemple : on tire au hasard un ticket parmi douze, numérotés de 1 à 12. Il y a douze issues équiprobables, pas seulement les deux issues « pair » et « impair ». Avec A = « porter un numéro multiple de 3 », les issues favorables sont 3, 6, 9 et 12, d’où P(A) = 4/12 = 1/3."
+          ]
+        },
+        {
+          "titre": "Traduire précisément « et », « ou », « au moins »",
+          "paragraphes": [
+            "A ∩ B, l’intersection (التقاطع), signifie que les deux conditions doivent être vraies. A ∪ B, la réunion (الاتحاد), signifie qu’au moins l’une est vraie, y compris les deux à la fois. Si l’on additionne les effectifs de A et de B, les issues communes sont comptées deux fois : n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Le complément Aᶜ signifie « pas A » et P(Aᶜ) = 1 − P(A).",
+            "Dans l’exemple des tickets, si B = « numéro au moins égal à 9 », alors B = {9, 10, 11, 12}. A ∩ B = {9, 12} ; A ∪ B contient six tickets. Ainsi P(A ou B) = (4 + 4 − 2)/12 = 1/2, tandis que P(A et B) = 2/12 = 1/6. « Au moins 9 » inclut 9 ; « strictement supérieur à 9 » l’exclut."
+          ]
+        },
+        {
+          "titre": "Lire un tableau à double entrée",
+          "paragraphes": [
+            "Dans le tableau original ci-dessous, chaque objet est choisi avec la même probabilité. La case ligne Bleu, colonne Modèle 1 compte 5 objets sur 24, donc P(Bleu et Modèle 1) = 5/24. La marge de la ligne donne P(Bleu) = 8/24. La marge de la colonne donne P(Modèle 1) = 10/24.",
+            "Pour « Bleu ou Modèle 1 », on obtient (8 + 10 − 5)/24 = 13/24. Vérification par le complément : les 7 objets rouges du Modèle 2 et les 4 verts du Modèle 2 ne satisfont aucune condition. Il reste 24 − 11 = 13 objets. Dans ce calcul, le dénominateur est toujours 24. Si le tirage était restreint à la seule ligne bleue, il ne resterait que huit objets possibles : ce serait une autre expérience."
+          ]
+        },
+        {
+          "titre": "Méthode de rédaction au bac",
+          "paragraphes": [
+            "Donnez d’abord l’univers ou l’effectif total. Reformulez ensuite l’événement avec ses bornes et ses connecteurs. Écrivez enfin le numérateur explicite, le quotient puis le résultat simplifié. Vérifiez que le résultat est entre 0 et 1 et que la probabilité d’un « et » ne dépasse aucune des probabilités prises séparément.",
+            "Le sujet L-AR 2025 utilise un tableau par couleur et par modèle ; celui de 2026 utilise des objets numérotés et combine parité et seuil. Une lecture attentive des mots « au moins », « inférieur » et « ou » fait donc partie du calcul, et pas seulement de l’introduction."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "tableau",
+        "titre": "Tirage d’un objet dans un stock fictif",
+        "entetes": [
+          "Couleur",
+          "Modèle 1",
+          "Modèle 2",
+          "Total"
+        ],
+        "lignes": [
+          [
+            "Bleu",
+            "5",
+            "3",
+            "8"
+          ],
+          [
+            "Rouge",
+            "2",
+            "7",
+            "9"
+          ],
+          [
+            "Vert",
+            "3",
+            "4",
+            "7"
+          ],
+          [
+            "Total",
+            "10",
+            "14",
+            "24"
+          ]
+        ],
+        "legende": "L’intersection se lit dans une case, une caractéristique seule se lit dans une marge. Les marges donnent le même total général."
+      },
+      "exercice": "On tire un ticket numéroté de 1 à 18 au hasard. Soit A = « numéro impair » et B = « numéro inférieur ou égal à 6 ». Calculez P(A), P(B), P(A et B), P(A ou B) et P(ni A ni B).",
+      "reponse": "A a 9 issues et B en a 6. Les tickets 1, 3 et 5 sont dans A et B. On obtient P(A) = 1/2 ; P(B) = 1/3 ; P(A ∩ B) = 1/6 ; P(A ∪ B) = (9 + 6 − 3)/18 = 2/3 ; et P(ni A ni B) = 1 − 2/3 = 1/3. Vérification : les numéros pairs strictement supérieurs à 6 sont 8, 10, 12, 14, 16 et 18.",
+      "revision": {
+        "prerequis": "Savoir comparer des entiers, simplifier des fractions et lire un tableau à double entrée.",
+        "au_bac": "Chercher si l’événement demandé est une case, une marge, une intersection ou une réunion.",
+        "verifier": "Dans le tableau, quelle est la probabilité de tirer un objet vert ou du Modèle 2 ?",
+        "explication": "La ligne verte compte 7 objets, la colonne Modèle 2 en compte 14, et leur intersection en compte 4. La réunion vaut donc (7 + 14 − 4)/24 = 17/24."
+      },
+      "references": [
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+        },
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lar-statistiques-effectifs-cumules",
+      "titre": "Statistiques : effectifs, classes et pourcentages",
+      "objectif": "Construire un tableau d’effectifs cumulés et savoir ce que les classes permettent de conclure.",
+      "series": [
+        "lar"
+      ],
+      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels de 2025 et 2026 ; il ne présente pas l’intégralité du programme.",
+      "sections": [
+        {
+          "titre": "Comprendre classe, centre et effectif",
+          "paragraphes": [
+            "Un effectif (التكرار) compte les observations. L’effectif total N est la somme des effectifs des classes. Une classe (فئة) regroupe des valeurs dans un intervalle : [5 ; 10[ comprend 5 mais non 10. Les classes doivent permettre de classer chaque observation une seule fois. Leur centre est (borne basse + borne haute)/2 ; ce n’est ni l’effectif ni une mesure observée.",
+            "Dans notre exemple fictif de notes sur 20, les classes sont [0 ; 5[, [5 ; 10[, [10 ; 15[ et [15 ; 20]. La dernière inclut 20 pour ne perdre aucune note maximale. Le centre de [10 ; 15[ vaut 12,5 et son effectif vaut 14. Si l’effectif total 40 et les trois premières lignes 6, 10, 14 sont connus, l’effectif manquant vaut 40 − (6 + 10 + 14) = 10."
+          ]
+        },
+        {
+          "titre": "Construire le cumulé croissant",
+          "paragraphes": [
+            "L’effectif cumulé croissant (التكرار المتراكم الصاعد) additionne la ligne courante et toutes les classes précédentes. Commencez par 6 ; ajoutez 10 pour obtenir 16 ; ajoutez 14 pour obtenir 30 ; ajoutez 10 pour retrouver 40. Le cumulé ne décroît jamais et finit à N. Une classe isolée se retrouve en soustrayant deux cumulés voisins : 30 − 16 = 14.",
+            "La fréquence est un quotient : effectif de la classe / N. Le pourcentage de la classe [10 ; 15[ vaut 100 × 14/40 = 35 %. Le pourcentage cumulé jusqu’à cette classe vaut 100 × 30/40 = 75 %. Ce ne sont pas deux façons de nommer la même quantité : 35 % concerne une classe, 75 % en regroupe trois."
+          ]
+        },
+        {
+          "titre": "Répondre aux questions de seuil sans inventer des notes",
+          "paragraphes": [
+            "Dans l’exemple, les notes strictement inférieures à 15 se trouvent dans les trois premières classes : 30 élèves, soit 75 %. Les notes au moins égales à 15 concernent les 10 élèves restants, soit 25 %. On peut déduire ce résultat par complément : 100 % − 75 % = 25 %. Il serait en revanche impossible de donner exactement la proportion strictement supérieure à 15 si l’on ne sait pas combien de notes valent exactement 15.",
+            "Si le seuil est 12, il coupe une classe. Les 10 élèves de la dernière classe ont tous au moins 12 et les 16 des deux premières classes sont tous en dessous. Les 14 de [10 ; 15[ peuvent se répartir des deux côtés. On peut donc encadrer la proportion de notes au moins égales à 12 entre 25 % et 60 %, mais pas donner de valeur exacte sans données supplémentaires. N’inventez pas une répartition uniforme."
+          ]
+        },
+        {
+          "titre": "Organiser le tableau au bac",
+          "paragraphes": [
+            "Séparez les colonnes : classes, centres, effectifs, effectifs cumulés et pourcentages. Notez le dénominateur N et indiquez si le pourcentage est simple ou cumulé. Vérifiez le dernier cumul, le retour à 100 % pour la somme des pourcentages simples à l’arrondi près, et les crochets de l’intervalle avant d’utiliser un complément.",
+            "L’épreuve L-AR 2026 fait compléter un tableau de notes groupées avec effectif total, centre et cumulé. Celle de 2025 mobilise aussi le contrôle des totaux, dans un tableau à double entrée plutôt que dans un tableau de classes. Les données ci-dessous sont originales : elles servent à refaire les gestes sans mémoriser les réponses des annales."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "tableau",
+        "titre": "Notes fictives de 40 élèves : effectifs et cumulés",
+        "entetes": [
+          "Classe",
+          "Centre",
+          "Effectif",
+          "Cumulé"
+        ],
+        "lignes": [
+          [
+            "[0 ; 5[",
+            "2,5",
+            "6",
+            "6"
+          ],
+          [
+            "[5 ; 10[",
+            "7,5",
+            "10",
+            "16"
+          ],
+          [
+            "[10 ; 15[",
+            "12,5",
+            "14",
+            "30"
+          ],
+          [
+            "[15 ; 20]",
+            "17,5",
+            "10",
+            "40"
+          ]
+        ],
+        "legende": "Le cumulé de la ligne [10 ; 15[ vaut 30. Il compte toutes les notes inférieures à 15 et non les seules 14 valeurs de cette classe."
+      },
+      "exercice": "Sur 50 notes, les classes [0 ; 8[, [8 ; 12[, [12 ; 16[, [16 ; 20] ont pour effectifs 7, 18, x et 9. Trouvez x et les quatre cumulés. Calculez les pourcentages de notes inférieures à 12 et de notes au moins égales à 12. Peut-on donner la part strictement supérieure à 12 ?",
+      "reponse": "x = 50 − (7 + 18 + 9) = 16. Les cumulés valent 7, 25, 41 et 50. Avant 12, il y a 25 notes sur 50, soit 50 %. À partir de 12, il y en a aussi 25 sur 50. Pour un seuil strictement supérieur à 12, il faudrait retirer le nombre exact de notes égales à 12 ; le tableau ne le donne pas.",
+      "revision": {
+        "prerequis": "Lire les crochets d’un intervalle et passer d’un quotient à un pourcentage.",
+        "au_bac": "Ne pas confondre centre d’une classe, effectif de la classe et effectif cumulé.",
+        "verifier": "Deux cumulés successifs valent 22 et 37 sur un total de 50. Quel est le pourcentage de la deuxième classe prise seule ?",
+        "explication": "La classe ajoute 37 − 22 = 15 observations. Son pourcentage simple est 100 × 15/50 = 30 %, tandis que le pourcentage cumulé est 74 %."
+      },
+      "references": [
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+        },
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
+        }
+      ]
+    }
+  ]
+}
