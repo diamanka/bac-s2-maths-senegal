@@ -69,6 +69,55 @@ def complements(p,mat,url):
 def grille(cards):
     return '<div class="fgrid revision-grille">'+cards+'</div>'
 
+def entete_exercices():
+    return ('<div class="ex-intro"><span class="ex-badge">Entraînement</span>'
+            '<h2>Exercices corrigés</h2><p>Essayez d’abord, puis ouvrez le corrigé pour vous vérifier.</p></div>')
+
+def entrainement(p,mat,fiches,url):
+    mat=ALIASES.get(mat,mat)
+    cards=[]
+    for i,f in enumerate(fiches.get(mat,()),1):
+        fiche=url(p,f'fiches/revision/{mat}/fiche-{i}.html')
+        cards.append(f"""<article class="ex-card"><span class="ex-badge">Exercice {i:02}</span>
+<h3>{escape(f['titre'])}</h3><p>{escape(f['exercice'])}</p>
+<details><summary>Voir le corrigé</summary><p>{escape(f['reponse'])}</p></details>
+<p><a href="{escape(fiche)}">Revoir la fiche</a></p></article>""")
+    assert cards, (p,mat)
+    return '<div class="ex-grid">'+''.join(cards)+'</div>'
+
+def habiller_exercices(h,p,mat,fiches,url):
+    debut='<!-- Début style des exercices -->'
+    fin='<!-- Fin style des exercices -->'
+    if debut in h:return h
+    style=f'<link rel="stylesheet" href="{escape(url(p,"exercices-ui.css?v=1"))}">'
+    h=re.sub(r'<body(?: class="matiere-modele")?>',lambda m:debut+style+fin+m[0],h,count=1)
+    if 'data-revision-mode="exercices"' in h:
+        return h
+    # Préserver tous les liens des banques historiques, y compris les sujets blancs.
+    historique=r'<h2>Exercices corrigés</h2><p>[^<]+</p>(?:<h3>[^<]+</h3>)?<ul>.*?</ul>(?:<h3>[^<]+</h3><ul>.*?</ul>)?'
+    if re.search(historique,h):
+        h=h.replace('>Exercices</button>','>✏️ Exercices</button>').replace('["exercices","Exercices"]','["exercices","✏️ Exercices"]')
+        if "if(SEC==='exercices')" in h:
+            h=re.sub(r'(var SEC=)([^;]+);',lambda m:m[1]+"location.hash==='#exercices'?'exercices':("+m[2]+');',h,count=1)
+        h=re.sub(r'(var tab=)([^;]+);',lambda m:m[1]+"location.hash==='#exercices'?'exercices':("+m[2]+');',h,count=1)
+        def enrichir(m):
+            bloc=m[0][m[0].index('</p>')+4:]
+            bloc=re.sub(r'<small>\((\d+)\)</small>',lambda q:'<small>'+q[1]+(' exercice' if q[1]=='1' else ' exercices')+'</small>',bloc)
+            return '<div class="exercices-ui">'+entete_exercices()+bloc+'</div>'
+        return re.sub(historique,enrichir,h,count=1,flags=re.S)
+    bouton=re.search(r'<button[^>]*id="(?P<base>pt|bt)-fic"[^>]*>.*?</button>',h)
+    if bouton:
+        base=bouton['base']
+        panel='pt-fic' if base=='bt' else 'pt-panel'
+        insert='<button class="pt-tab tab" id="bt-exercices" type="button" aria-pressed="false">✏️ Exercices</button>'
+        h=h[:bouton.end()]+insert+h[bouton.end():]
+        bloc='<section class="exercices-ui" id="exercices" hidden>'+entete_exercices()+entrainement(p,mat,fiches,url)+'</section>'
+        js="""<script>(()=>{const ex=document.getElementById('bt-exercices'), a=document.getElementById('BASE-ann'), f=document.getElementById('BASE-fic'), app=document.getElementById('app'), fic=document.getElementById('FICPANEL'), box=document.getElementById('exercices');
+const tabs=[a,f,ex]; function select(b){for(const t of tabs){t.classList.toggle('on',t===b);t.setAttribute('aria-pressed',String(t===b));}box.hidden=b!==ex;app.hidden=b!==a;fic.hidden=b!==f;}
+for(const b of tabs)b.addEventListener('click',()=>select(b));select(location.hash==='#exercices'?ex:a);})();</script>""".replace('BASE',base).replace('FICPANEL',panel)
+        return h.replace('</main>',bloc+'</main>',1).replace('</body>',js+'</body>',1)
+    raise AssertionError(f'Gabarit Exercices à vérifier : {p}')
+
 def inserer(h,p,mat,fiches,url,matlabel):
     h=re.sub(re.escape(DEBUT)+r'.*?'+re.escape(FIN),'',h,flags=re.S)
     chapitres=cartes(p,mat,fiches,url,matlabel)
@@ -105,13 +154,15 @@ def inserer(h,p,mat,fiches,url,matlabel):
     extra=' fiche-navigation' if full else ''
     menu=(f'<div class="tabs revision-tabs{extra}" role="group" aria-label="Contenu de la matière">'
           '<button class="tab t-ann on" data-revision-mode="annales" type="button" aria-pressed="true">📄 Annales du Bac</button>'
-          '<button class="tab t-fic" data-revision-mode="fiches" type="button" aria-pressed="false">📚 Fiches de révision</button></div>')
+          '<button class="tab t-fic" data-revision-mode="fiches" type="button" aria-pressed="false">📚 Fiches de révision</button>'
+          '<button class="tab" data-revision-mode="exercices" type="button" aria-pressed="false">✏️ Exercices</button></div>')
     panel=f'<section class="revision-panel{extra}" aria-label="Fiches de révision" hidden>'+texte+grille(chapitres+complements(p,ALIASES.get(mat,mat),url))+'</section>'
-    controller="""<script>(()=>{const tabs=document.querySelector('.revision-tabs'),panel=document.querySelector('.revision-panel'),ann=document.querySelector('#app,.ann-catalogue');
+    panel+=f'<section class="exercices-ui{extra}" id="exercices" hidden>'+entete_exercices()+entrainement(p,mat,fiches,url)+'</section>'
+    controller="""<script>(()=>{const tabs=document.querySelector('.revision-tabs'),panel=document.querySelector('.revision-panel'),ex=document.getElementById('exercices'),ann=document.querySelector('#app,.ann-catalogue');
 if(!tabs||!panel||!ann)return;
-function change(mode){const f=mode==='fiches';panel.hidden=!f;ann.classList.toggle('revision-annales-hidden',f);for(const b of tabs.querySelectorAll('button')){const active=b.dataset.revisionMode===mode;b.classList.toggle('on',active);b.setAttribute('aria-pressed',String(active));}}
+function change(mode){panel.hidden=mode!=='fiches';ex.hidden=mode!=='exercices';ann.classList.toggle('revision-annales-hidden',mode!=='annales');for(const b of tabs.querySelectorAll('button')){const active=b.dataset.revisionMode===mode;b.classList.toggle('on',active);b.setAttribute('aria-pressed',String(active));}}
 tabs.addEventListener('click',e=>{const b=e.target.closest('button[data-revision-mode]');if(b)change(b.dataset.revisionMode)});
-if(new URLSearchParams(location.search).get('vue')==='fiches')change('fiches');})();</script>"""
+if(location.hash==='#exercices')change('exercices');else if(new URLSearchParams(location.search).get('vue')==='fiches')change('fiches');})();</script>"""
     if full:
         # Ces anciens gabarits impriment parfois un onglet Annales seul.
         # La rangée commune le remplace, sans retirer le panneau Annales.
@@ -146,6 +197,7 @@ def unifier_tete(h,p,serie,url,label):
         retour='la/l-ar/index.html'
     else:
         retour=f'{serie}/index.html'
+        if not Path(retour).is_file() and Path(f'techniques/{serie}/index.html').is_file():retour=f'techniques/{serie}/index.html'
         if not Path(retour).is_file():retour=f'annales-par-serie/{serie}/index.html'
     nav=(f'<nav class="matiere-retour" aria-label="Retour à la série">'
          f'<a href="{escape(url(p,retour))}">← Matières de la série {escape(label(serie))}</a></nav>')

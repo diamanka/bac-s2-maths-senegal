@@ -46,7 +46,7 @@ def ordonner_tuiles(h, serie):
     tuile = re.compile(r'<a class="ch" href="([^"]+)">.*?</a>', re.S)
     def trier(m):
         liens = iter(sorted(tuile.finditer(m[2]),
-                            key=lambda a: ordre_matiere(serie, a[1].removesuffix('/'))))
+                            key=lambda a: ordre_matiere(serie, (urlsplit(a[1]).fragment or Path(urlsplit(a[1]).path.removesuffix('index.html').rstrip('/')).name))))
         return m[1]+tuile.sub(lambda _: next(liens)[0], m[2])+m[3]
     return grille.sub(trier, h, count=1)
 
@@ -999,12 +999,18 @@ def main():
         if 'id="pt-ann"' in h:
             h=re.sub(r"^  h\+='<div class=\"secs\"'?.*?\[\[\"ann\",\"📄 Annales du Bac\"\]\]\.map.*?\n",'',h,flags=re.M)
         h=revision['inserer'](h,p,m,fiches,url,matlabel)
+        h=revision['habiller_exercices'](h,p,m,fiches,url)
         h=revision['unifier_tete'](h,p,s,url,label)
         write(p,with_assets(p,h))
 
     css=re.search(r'<style>(.*?)</style>',read('annees/index.html'),re.S)[1]
     year_index=defaultdict(list)
     panel={}
+    pages_matiere={(s,m):str(p) for p,(_,_,_,s,m) in config.items()}
+    for s in ('s1','s2'):
+        pages_matiere[s,'maths']=f'{s}/maths/index.html'
+    for m in ('italien','russe'):
+        pages_matiere['l1',m]=f'l1/{m}/index.html'
     def cards(page,buckets, annual=False, maths=False, revision_lien=True):
         out=[]
         groups={str(e['g']) if e['g'] not in (3,4) else 'r' for entries in buckets.values() for e in entries}
@@ -1099,7 +1105,12 @@ def main():
                 rows.append(f'<details class="ann-card" data-g="{e["g"]}"'+('' if visible else ' hidden')+f'><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small>{group_label}</summary><div class="ann-docs">'+''.join(links)+'<button type="button" class="ann-close">← Retour aux épreuves</button></div></details>')
             ttl='' if maths else '<h2>'+escape(matlabel(m)+(f' · {label(s)}' if annual else ''))+'</h2>'
             ident=f' id="{escape(s+"-"+m if annual else m)}"'
-            fiches_lien=revision['lien'](page,m,fiches,url,matlabel) if revision_lien and not annual and not maths else ''
+            fiches_lien=''
+            if revision_lien and not annual and not maths:
+                cible=pages_matiere.get((s,m))
+                if cible:
+                    fiches_lien=(f'<p class="matiere-acces"><a class="back" href="{escape(url(page,cible))}">Ouvrir {escape(matlabel(m))}</a> '
+                        f'<a class="back" href="{escape(url(page,cible+"#exercices"))}">Exercices</a></p>'+revision['lien'](page,m,fiches,url,matlabel))
             out.append(f'<section class="ch ann-section"{ident}>{ttl}{fiches_lien}<div class="ann-grid">'+''.join(rows)+'</div></section>')
         hint='Choisissez une épreuve.' if annual else 'Choisissez une année.'
         return '<div class="ann-ui ann-catalogue"><div class="ann-tabs" role="group" aria-label="Filtrer par groupe">'+filters+'</div><p class="ann-hint">'+hint+'</p>'+''.join(out)+'</div>'
@@ -1109,6 +1120,12 @@ def main():
         if not both: continue
         for e in both: year_index[e['y']].append((k,e))
         panel.setdefault(k[0],{})[k]=both
+    pages_nouvelles={}
+    for s,buckets in sorted(panel.items()):
+        for _,m in sorted(buckets):
+            if (s,m) not in pages_matiere:
+                target=f'annales-par-serie/{s}/{m}/index.html'
+                pages_matiere[s,m]=pages_nouvelles[s,m]=target
     def page(p,title,desc,body):
         depth=len(Path(p).parent.parts); root='../'*depth
         return f'''<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><link rel="icon" href="{root}icon-192.png"><style>{css}</style>{assets(p)}<body><header><h1>{escape(title)}</h1><p>{escape(desc)}</p></header><main>{body}</main><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("{root}sw.js").catch(function(){{}});</script></body></html>\n'''
@@ -1133,19 +1150,19 @@ def main():
 
     # Ces tuiles ouvrent une matière, pas le catalogue de la série à une ancre.
     # Les pages dédiées reprennent exactement les mêmes entrées que les index.
-    pages_matiere = {}
-    for serie, matiere in (('l1', 'italien'), ('l1', 'russe')):
-        key = (serie, matiere)
-        entries = panel.get(serie, {}).get(key)
+    for m in ('italien','russe'):
+        pages_nouvelles['l1',m]=pages_matiere['l1',m]
+    for (serie,matiere),p in sorted(pages_nouvelles.items()):
+        key=(serie,matiere)
+        entries=panel.get(serie,{}).get(key)
         if not entries:
             continue
-        p = f'{serie}/{matiere}/index.html'
-        pages_matiere[key] = p
-        nav = '<p class="matiere-raccourcis"><a href="../../annees/">Index par année</a></p>'
+        nav=f'<p class="matiere-raccourcis"><a href="{escape(url(p,"annees/index.html"))}">Index par année</a></p>'
         content=page(p, f'Annales du Bac {label(serie)} – {matlabel(matiere)}',
                      'Baccalauréat du Sénégal · sujets et corrigés par groupe',
                      cards(p, {key: entries}, revision_lien=False) + nav)
         content=revision['inserer'](content,p,matiere,fiches,url,matlabel)
+        content=revision['habiller_exercices'](content,p,matiere,fiches,url)
         write(p,revision['unifier_tete'](content,p,serie,url,label))
 
     for p in [Path(f'{s}/index.html') for s in panel]+list(Path('techniques').glob('*/index.html')):
@@ -1157,8 +1174,11 @@ def main():
         if 'class="annales-catalogue"' not in h:
             h=re.sub(r'<main(?:\s[^>]*)?>',lambda m:m[0]+c,h,count=1)
         for m in (k[1] for k in panel[s]):
-            if not (p.parent/m/'index.html').is_file():
-                h=h.replace(f'href="{m}/"',f'href="{href}#{m}"')
+            cible=pages_matiere.get((s,m))
+            if cible:
+                if not (p.parent/m/'index.html').is_file():
+                    h=h.replace(f'href="{m}/"',f'href="{url(p,cible)}"')
+                h=h.replace(f'href="{href}#{m}"',f'href="{url(p,cible)}"')
         if s=='s3': h=h.replace('href="technique/"',f'href="{href}"')
         if s in ('l1','l2'):
             # L'intervalle est calculé d'après les sujets, pas les corrigés isolés.
@@ -1168,11 +1188,11 @@ def main():
                 period=f'en {years[0]}' if len(years)==1 else f'de {years[0]} à {years[-1]}'
                 caption=escape(f"Annales {period} : sujets et corrigés lorsqu'ils existent.",quote=False)
                 catalogue_target=f'{href}#{m}'
-                target=f'{m}/' if (s,m) in pages_matiere else catalogue_target
-                anchors=rf'{re.escape(m)}/|{re.escape(catalogue_target)}'
+                target=url(p,pages_matiere[s,m]) if (s,m) in pages_matiere else catalogue_target
+                anchors=rf'{re.escape(m)}/|{re.escape(catalogue_target)}|{re.escape(target)}'
                 pattern=rf'(<a class="ch" href=")((?:{anchors}))("><b>[^<]+</b><small>)[^<]*(</small></a>)'
                 h,n=re.subn(pattern,lambda q:q[1]+(target if (s,m) in pages_matiere else q[2])+q[3]+caption+q[4],h,count=1)
-                if not n and (s,m) in pages_matiere:
+                if not n and s=='l1' and m in ('italien','russe'):
                     tile=f'<a class="ch" href="{target}"><b>{escape(matlabel(m))}</b><small>{caption}</small></a>'
                     h=re.sub(r'(</div>\s*</main>)',lambda q:tile+'\n'+q[1],h,count=1)
 
@@ -1186,7 +1206,7 @@ def main():
             for _,m in sorted(panel[s]):
                 if not any(e.get('s') or e.get('scan') for e in panel[s][s,m]):continue
                 if m not in MAT or (p.parent/m/'index.html').is_file(): continue
-                target=f'{href}#{m}'
+                target=url(p,pages_matiere[s,m])
                 if target not in h:matieres.append(f'<a href="{target}">{escape(matlabel(m))}</a>')
             if matieres:
                 nav=debut+'<nav aria-label="Annales par matière"><p>'+ ' · '.join(matieres)+'</p></nav>'+fin
@@ -1240,6 +1260,7 @@ def main():
         h=re.sub(r'^window\.fitF=.*?\n','',h,flags=re.M)
         if 'id="maths-retour"' not in h:
             h=h.replace('<main id="app"></main>','<nav class="ann-maths-nav" aria-label="Retour à la série"><a class="back" id="maths-retour" href="../">← Matières de la série '+label(s)+'</a></nav><main id="app"></main>',1)
+        h=revision['habiller_exercices'](h,p,m,fiches,url)
         write(p,with_assets(p,h))
     # La recherche publie les mêmes matières et années que les catalogues,
     # tout en conservant ses entrées indépendantes (fiches, exercices, corrigés).
@@ -1249,7 +1270,7 @@ def main():
         dedicated_search={p.removesuffix('index.html') for p in pages_matiere.values()}
         for item in json.loads(read(search_index)):
             address=item.get('u','')
-            if address in dedicated_search and re.search(r' — Annales L',item.get('t','')):continue
+            if address.removesuffix('index.html') in dedicated_search and ' — Annales ' in item.get('t',''):continue
             if re.fullmatch(r'annales-par-serie/[^/]+/(?:index\.html)?#[^#]+',address):continue
             if re.fullmatch(r'annees/\d{4}/(?:index\.html)?(?:#[^#]+)?',address) and re.search(r' · .* — Bac \d{4}$',item.get('t','')):continue
             other.append(item)
