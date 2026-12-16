@@ -35,3 +35,16 @@
 .lc-figure table{width:100%;table-layout:auto}
 .lc-figure th:last-child,.lc-figure td:last-child,.lc-figure th:nth-child(2){overflow-wrap:normal;word-break:normal}
 .lc-figure th,.lc-figure td{padding:.28rem .4rem}
+.lc-section[id]{scroll-margin-top:8.5rem}
+.lc-reperes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.65rem;margin:1rem 0}
+.lc-reperes>p{margin:0;padding:.85rem 1rem;border:1px solid var(--line,#d6dfec);border-radius:.7rem;background:var(--card,#fff)}
+.lc-reperes>p>b{display:block;color:var(--pri,#225da6);margin-bottom:.2rem}
+.lc-plan{padding:.35rem .85rem;margin:.75rem 0;border:1px solid var(--line,#d6dfec);border-radius:.65rem;background:var(--card,#fff)}
+.lc-plan summary{cursor:pointer;min-height:44px;align-content:center;font-weight:650}
+.lc-plan ol{padding-inline-start:1.55rem}
+.lc-plan ol li{margin:.35rem 0}
+.lc-auto{border-inline-start:4px solid #347855}
+.lc-table-wrap{overflow-x:auto;max-width:100%}
+.lc-table-wrap table{margin:.35rem 0 .65rem}
+.lc-table-wrap td,.lc-table-wrap th{overflow-wrap:anywhere;white-space:normal}
+.lc-plan :focus-visible,.lc-table-wrap:focus-visible{outline:2px solid currentColor;outline-offset:3px}

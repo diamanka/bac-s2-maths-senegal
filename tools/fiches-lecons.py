@@ -33,6 +33,9 @@ def charger():
                 if f.get('series'):
                     assert all(re.fullmatch(r'[a-z0-9-]+',s) for s in f['series']),ident
                 if f.get('lang'):assert f['lang'] in ('ar','fr','en','it','pt','ru','es','de','la','grc'),ident
+                if f.get('revision'):
+                    rev=f['revision']
+                    for key in ('prerequis','au_bac','verifier','explication'):texte(rev[key])
                 if f.get('figure'):figure(f['figure'])
         result.update(data)
     return result
@@ -43,6 +46,14 @@ def chemin(mat,f):
 def figure(f):
     title=texte(f['titre'])
     caption=texte(f['legende'])
+    if f.get('type')=='tableau':
+        cols=f['entetes']
+        assert 2<=len(cols)<=4 and all(len(r)==len(cols) for r in f['lignes']),f
+        head=''.join(f'<th scope="col">{texte(c)}</th>' for c in cols)
+        rows=''.join('<tr>'+''.join(f'<td dir="auto">{texte(c)}</td>' for c in r)+'</tr>' for r in f['lignes'])
+        return (f'<figure class="lc-figure"><h3>{title}</h3><div class="lc-table-wrap" tabindex="0" role="region" aria-label="{title}">'
+                f'<table aria-label="{title}"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+                f'<figcaption>{caption}</figcaption></figure>')
     if f.get('type')=='etapes':
         assert 2<=len(f['etapes'])<=6,f
         cards=''.join(f'<li><b>{texte(x["titre"])}</b><span>{texte(x["texte"])}</span></li>' for x in f['etapes'])
@@ -62,6 +73,17 @@ def figure(f):
              f'<text x="{x+14}" y="{(205+y)/2}">Q = {n(q)} var</text>'
              f'<text x="{(80+x)/2-12}" y="{(205+y)/2-14}" text-anchor="middle">S = {n(s)} VA</text></svg>')
         return f'<figure class="lc-figure"><h3>{title}</h3>{svg}<figcaption>{caption}</figcaption></figure>'
+    if f.get('type')=='reglette':
+        return f'''<figure class="lc-figure"><h3>{title}</h3>
+<svg viewBox="0 0 550 246" role="img" aria-label="Réglette appuyée en A et B. Les deux appuis réagissent vers le haut et la charge de 12 N agit vers le bas à 0,20 m de A." xmlns="http://www.w3.org/2000/svg">
+<path class="lc-axis" d="M66 112H484 M92 116l-16 25h32z M444 116l-16 25h32z"/>
+<path class="lc-curve" d="M92 101V51m-8 9 8-9 8 9 M444 101V51m-8 9 8-9 8 9"/>
+<path class="lc-dash" d="M209 50v57"/><path class="lc-axis" d="M201 99l8 9 8-9"/>
+<text x="92" y="33" text-anchor="middle">R_A</text><text x="444" y="33" text-anchor="middle">R_B</text><text x="209" y="33" text-anchor="middle">12 N</text>
+<text x="92" y="160" text-anchor="middle">A</text><text x="444" y="160" text-anchor="middle">B</text>
+<path class="lc-gridline" d="M92 170v54m117-100v90m235-44v54 M92 181h117 M92 213h352"/>
+<text x="150" y="178" text-anchor="middle">0,20 m</text><text x="268" y="209" text-anchor="middle">0,60 m</text>
+</svg><figcaption>{caption}</figcaption></figure>'''
     if f.get('type') in ('pedigree','menisque'):
         pieces={
             'pedigree': """
@@ -132,11 +154,24 @@ def corps(p,f,url):
     details=f'<article class="lc-lecon" lang="{lang}"'+(' dir="rtl"' if lang=='ar' else '')+'>'
     if f.get('portee'):
         meta+=f'<p class="lc-portee">{texte(f["portee"])}</p>'
+    revision=f.get('revision')
+    if revision:
+        meta+=('<div class="lc-reperes"><p><b>Prérequis</b> '+texte(revision['prerequis'])+'</p>'
+               '<p><b>Au bac</b> '+texte(revision['au_bac'])+'</p></div>')
+        routes=''.join(f'<li><a href="#partie-{i}">{texte(section["titre"])}</a></li>'
+                       for i,section in enumerate(f['sections'],1))
+        meta+=('<nav class="lc-plan" aria-label="Plan de la leçon"><details><summary>Plan de la leçon</summary>'
+               '<ol>'+routes+'<li><a href="#entrainement">Exercices corrigés</a></li></ol></details></nav>')
     illustration=figure(f['figure']) if f.get('figure') else ''
-    for i,s in enumerate(f['sections']):
-        paragraphs=''.join(f'<p>{texte(t)}</p>' for t in s['paragraphes'])
-        details+=f'<section class="lc-section"><h2>{texte(s["titre"])}</h2>{paragraphs}</section>'
-        if i==1 and illustration:details+=illustration
-    details+='<section class="lc-section"><h2>À vous de jouer</h2>'+f'<p>{texte(f["exercice"])}</p><details><summary>Voir le corrigé</summary><p>{texte(f["reponse"])}</p></details></section></article>'
+    for i,section in enumerate(f['sections'],1):
+        paragraphs=''.join(f'<p>{texte(t)}</p>' for t in section['paragraphes'])
+        details+=f'<section class="lc-section" id="partie-{i}"><h2>{texte(section["titre"])}</h2>{paragraphs}</section>'
+        if i==2 and illustration:details+=illustration
+    details+='<section class="lc-section" id="entrainement"><h2>À vous de jouer</h2>'+f'<p>{texte(f["exercice"])}</p><details><summary>Voir le corrigé</summary><p>{texte(f["reponse"])}</p></details></section>'
+    if revision:
+        details+=('<section class="lc-section lc-auto"><h2>Vérifiez que vous avez compris</h2><p>'
+                 +texte(revision['verifier'])+'</p><details><summary>Vérifier ma réponse</summary><p>'
+                 +texte(revision['explication'])+'</p></details></section>')
+    details+='</article>'
     refs=''.join(f'<li><a href="{escape(url(p,q["url"]))}">{texte(q["titre"])}</a></li>' for q in f['references'])
     return meta+details+'<footer class="lc-sources"><h2>Sources et prolongements</h2><ul>'+refs+'</ul></footer>'

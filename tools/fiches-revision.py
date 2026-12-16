@@ -264,7 +264,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-off
                 liens.append(a(q,LECON['chemin'](m,lecons[i-1]),'Chapitre précédent'))
             if i+1<len(lecons):
                 liens.append(a(q,LECON['chemin'](m,lecons[i+1]),'Chapitre suivant'))
-            style_lecon=f'<link rel="stylesheet" href="{escape(url(q,"fiches-lecons.css?v=1"))}">'
+            style_lecon=f'<link rel="stylesheet" href="{escape(url(q,"fiches-lecons.css?v=2"))}">'
             nav_lecon='<nav class="lc-nav" aria-label="Navigation des leçons">'+''.join(liens)+'</nav>'
             scope=('<p class="lc-portee">Parcours : '+escape(' · '.join(label(s) for s in f['series']))+'</p>') if f.get('series') else ''
             write(q,page(q,f['titre'],f'Leçon de révision · {txt}',

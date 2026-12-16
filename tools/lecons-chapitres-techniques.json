@@ -5,6 +5,12 @@
       "objectif": "À partir d’une situation de gestion, distinguer les entités, leurs attributs et leurs liens, puis justifier les deux cardinalités d’une association.",
       "sections": [
         {
+          "titre": "Lire un énoncé comme des règles de gestion",
+          "paragraphes": [
+            "Distinguer type et occurrence : CLUB est un type ; « Club lecture » en est une occurrence. Une donnée comme le nom décrit une occurrence mais n’est pas nécessairement unique. L’identifiant, noté #, doit distinguer deux occurrences même si leurs noms coïncident ; les cardinalités sont des nombres d’associations, sans unité."
+          ]
+        },
+        {
           "titre": "1. Repérer les objets dont on doit mémoriser les données",
           "paragraphes": [
             "Une entité est un type d’objet du domaine étudié : par exemple CLUB ou ADHÉRENT. Un adhérent précis est une occurrence de l’entité ADHÉRENT. Une propriété qui décrit l’objet est un attribut : le nom d’un club n’est pas à lui seul une autre entité.",
@@ -26,10 +32,28 @@
           ]
         },
         {
+          "titre": "Vérifier sur un jeu de données minimal",
+          "paragraphes": [
+            "Deux adhérents portant le même nom peuvent exister si leurs identifiants diffèrent. On peut affecter les deux à C01 et laisser C02 vide ; ce jeu satisfait (1,1) et (0,N). L’affectation du même adhérent à C01 et C02 viole (1,1), même si les deux clubs acceptent plusieurs adhérents."
+          ]
+        },
+        {
           "titre": "4. Erreur fréquente : placer le 1 du mauvais côté",
           "paragraphes": [
             "Ne pas demander « combien d’adhérents compte un club ? » pour remplir le nombre près d’ADHÉRENT. Près d’une entité, on part d’une de ses occurrences et on compte combien de fois elle participe à l’association. Une lecture à voix haute dans les deux sens repère l’inversion.",
             "Au niveau conceptuel, on décrit le domaine étudié : il n’est pas nécessaire d’ajouter une clé étrangère dans une entité à ce stade. Cette implantation relève du modèle de données relationnel si la consigne le demande."
+          ]
+        },
+        {
+          "titre": "Variante corrigée : une adhésion facultative et multiple",
+          "paragraphes": [
+            "Si un élève peut ne participer à aucun atelier ou à plusieurs et si un atelier ne s’ouvre qu’avec au moins un élève, les cardinalités sont (0,N) côté ÉLÈVE et (1,N) côté ATELIER. Tester les cas zéro, un, deux : zéro est permis pour l’élève et refusé pour l’atelier. L’association PARTAGER ou le nom « inscription » ne suffit pas à déduire ces bornes."
+          ]
+        },
+        {
+          "titre": "Schéma de lecture",
+          "paragraphes": [
+            "Deux rectangles représentent les entités, l’association occupe le centre. Relier chaque entité au centre par un trait étiqueté min,max près de l’entité ; ajouter deux phrases de lecture sous la figure, chacune commençant par « Pour une occurrence de… »."
           ]
         }
       ],
@@ -63,7 +87,13 @@
       "id": "modele-conceptuel-de-donnees",
       "series": [
         "steg"
-      ]
+      ],
+      "revision": {
+        "prerequis": "Distinguer une catégorie d’objet, un exemple de cette catégorie et une information qu’on lui associe.",
+        "au_bac": "Lis la règle métier dans deux sens. Formule pour chaque entité « une occurrence de… peut/doit être liée à combien de… ? », puis déduis minimum et maximum séparément.",
+        "verifier": "Un titre peut figurer au catalogue sans qu’aucun exemplaire ne soit encore acheté. Quel minimum faut-il du côté TITRE ?",
+        "explication": "0 : l’existence d’un titre du catalogue n’impose pas encore l’existence d’un exemplaire."
+      }
     }
   ],
   "transformation-conservation-agroalimentaire": [
@@ -71,6 +101,12 @@
       "titre": "S5 — Bilan matière et rendement massique",
       "objectif": "Tracer le bilan d’un lot, calculer une masse inconnue et distinguer rendement global et récupération d’un constituant.",
       "sections": [
+        {
+          "titre": "Prérequis et notations",
+          "paragraphes": [
+            "Sur un même lot, m est une masse en kg ; w est une fraction massique sans unité avec w = pourcentage divisé par 100. Le bilan porte sur des flux identifiés à la frontière, pas sur ce qui circule à l’intérieur. Sans accumulation ni ajout, ∑ m_entrée = ∑ m_sortie."
+          ]
+        },
         {
           "titre": "1. Fixer la limite du bilan",
           "paragraphes": [
@@ -93,10 +129,28 @@
           ]
         },
         {
+          "titre": "Calculer du global au détail",
+          "paragraphes": [
+            "Dans le lot fictif de 80 kg, le produit contient 3,2/50 = 6,4 % du constituant, contre 5 % à l’entrée : il est plus concentré. Les autres sorties représentent ensemble 30 kg et contiennent 0,8 kg, soit environ 2,67 % en moyenne. La moyenne pondérée par les masses, et non la moyenne simple des pourcentages, restitue 5 %."
+          ]
+        },
+        {
           "titre": "4. Erreur fréquente : prendre la masse totale au mauvais endroit",
           "paragraphes": [
             "La teneur d’un constituant dans le produit est (3,2/50) × 100 = 6,4 %, ce qui ne signifie pas que 6,4 % du constituant initial a été récupéré. Les deux questions ont des dénominateurs différents.",
             "Écrire une phrase et l’unité sous chaque résultat. Un calcul qui donne une sortie inconnue négative invite à rechercher une unité incompatible, une entrée oubliée ou une hypothèse fausse sur l’accumulation. Ce cours traite des bilans sur papier, pas de paramètres de conservation ou de sécurité d’un produit."
+          ]
+        },
+        {
+          "titre": "Variante corrigée : vérifier une donnée impossible",
+          "paragraphes": [
+            "Un lot de 50 kg à 10 % donne 20 kg de produit à 30 %. Il contient 5 kg de matière à l’entrée, mais le seul produit en contiendrait 6 kg. Sans apport ni création de cette matière, c’est incompatible. Ne pas conclure à une masse négative dans le coproduit : repérer l’hypothèse ou la donnée à revoir."
+          ]
+        },
+        {
+          "titre": "Schéma et autocontrôle",
+          "paragraphes": [
+            "Afficher une boîte « frontière du bilan », une flèche entrante à 80 kg et trois flèches sortantes à 50, 24 et 6 kg. Sous l’entrée, écrire 4 kg de constituant ; sous le produit, 3,2 kg ; sous une accolade regroupant les deux autres sorties, 0,8 kg au total sans répartir arbitrairement cette quantité."
           ]
         }
       ],
@@ -135,7 +189,13 @@
       "series": [
         "s5",
         "s4-s5"
-      ]
+      ],
+      "revision": {
+        "prerequis": "Calculer un pourcentage d’une masse et distinguer masse d’un lot et masse d’un constituant.",
+        "au_bac": "Dessine d’abord la frontière du bilan. Fais un bilan de masse totale puis un autre du constituant si l’énoncé le conserve. Vérifie ensuite que le dénominateur correspond au rendement demandé.",
+        "verifier": "Un produit représente 30 % de la masse d’entrée et contient 80 % du constituant entrant. Est-ce contradictoire ?",
+        "explication": "Non. Le premier rapport porte sur la masse totale ; le second sur un constituant qui peut se retrouver principalement dans une sortie."
+      }
     }
   ],
   "technique-labo": [
@@ -143,6 +203,12 @@
       "titre": "F6 — Choisir la verrerie et lire un volume",
       "objectif": "Distinguer récipient de mélange et instrument de mesure, puis justifier une lecture et sa précision dans un exercice de laboratoire.",
       "sections": [
+        {
+          "titre": "Prérequis : repères et finesse d’une échelle",
+          "paragraphes": [
+            "1 L = 1 000 mL, 1 mL = 1 cm³. La valeur d’un intervalle est la différence entre deux graduations chiffrées divisée par le nombre d’intervalles, pas par le nombre de traits extrêmes inclus. Une valeur nominale n’est ni une graduation ni une garantie d’exactitude."
+          ]
+        },
         {
           "titre": "1. Partir de la tâche : contenir, prélever ou délivrer ?",
           "paragraphes": [
@@ -165,10 +231,28 @@
           ]
         },
         {
+          "titre": "Vérifier une lecture sur deux repères",
+          "paragraphes": [
+            "Entre 10 et 15 mL, si le dessin indique dix intervalles égaux, l’intervalle vaut 0,5 mL. Le quatrième intervalle après 10 mL donne 12,0 mL sur ce dessin. Contrôle depuis l’autre repère : six intervalles avant 15 mL donnent 15 − 6 × 0,5 = 12,0 mL. Cela vérifie le comptage, pas l’exactitude de l’instrument."
+          ]
+        },
+        {
           "titre": "4. Erreur fréquente : confondre précision et nombre de chiffres",
           "paragraphes": [
             "Afficher 12,000 mL n’améliore pas un relevé effectué sur une graduation ordinaire. Mentionner l’instrument, l’unité et la valeur relevée est plus informatif que rajouter des chiffres non observés.",
             "Avant de rendre la copie, vérifier trois points : l’appareil est adapté au volume et à la précision ; le bon point du ménisque est lu sans parallaxe ; le calcul correspond au volume demandé. Les exemples ci-dessus ne concernent que de l’eau ou des lectures théoriques."
+          ]
+        },
+        {
+          "titre": "Variante corrigée : volume délivré ou lecture finale",
+          "paragraphes": [
+            "Sur le dessin d’une burette, le bas du ménisque passe de 2,3 mL à 14,8 mL sur une échelle croissante vers le bas. Le volume délivré vaut 12,5 mL. Une seconde lecture finale à 18,1 mL représenterait 3,3 mL supplémentaires et 15,8 mL au total depuis le début : 12,5 + 3,3 = 15,8."
+          ]
+        },
+        {
+          "titre": "Schéma de comparaison",
+          "paragraphes": [
+            "Dessiner une éprouvette avec 10 et 15 mL et dix intervalles ; tracer la ligne horizontale de l’œil au bas du ménisque. À côté, représenter deux vues d’une burette avec la flèche croissante vers le bas, les seules lectures utiles et la soustraction clairement indiquée."
           ]
         }
       ],
@@ -188,7 +272,13 @@
       "id": "verrerie-menisque-volume",
       "series": [
         "f6"
-      ]
+      ],
+      "revision": {
+        "prerequis": "Distinguer millilitre et litre ; savoir compter les intervalles entre deux graduations repérées.",
+        "au_bac": "Nomme la tâche avant l’instrument : contenir un volume donné, prélever un seul volume ou mesurer des volumes variables. Fais ensuite la lecture avec les unités, l’instrument et la position de l’œil.",
+        "verifier": "Deux graduations marquées 10 et 15 mL sont séparées par dix intervalles égaux. Combien vaut un intervalle ?",
+        "explication": "0,5 mL. Il faut diviser l’écart de 5 mL par dix intervalles, pas compter les traits repères comme des intervalles."
+      }
     }
   ]
 }

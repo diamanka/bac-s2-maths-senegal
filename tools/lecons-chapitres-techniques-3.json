@@ -5,6 +5,12 @@
       "objectif": "Lire une relation entre une consigne et une vitesse dans un modèle théorique, calculer une valeur intermédiaire puis distinguer consigne, mesure et écart.",
       "sections": [
         {
+          "titre": "Prérequis, notations et unités",
+          "paragraphes": [
+            "Utiliser u en V et n en tr/min pour les seules valeurs fictives lues sur papier. Une interpolation linéaire en deux points est une lecture entre ces points ; la grandeur mesurée n_m est distincte de l’indication n_c associée à la consigne. La pente prend l’unité (tr/min)/V et l’écart e = n_c − n_m l’unité tr/min."
+          ]
+        },
+        {
           "titre": "1. Trois grandeurs à ne pas confondre",
           "paragraphes": [
             "Une consigne décrit la valeur que l’on souhaite obtenir. La mesure décrit la valeur effectivement observée. La commande est l’action calculée pour agir sur le système : elle n’a pas forcément la même unité que la consigne. Si une consigne est donnée sous forme de tension, il faut d’abord la convertir en vitesse avant de lui soustraire la vitesse mesurée.",
@@ -26,10 +32,28 @@
           ]
         },
         {
+          "titre": "Reprendre et contrôler l’exemple travaillé",
+          "paragraphes": [
+            "Sur la maquette à 24 (tr/min)/V, contrôler le couple (3 V ; 72 tr/min) en revenant dans l’autre sens : 72/24 = 3 V. Un même écart absolu de 6 tr/min ne représente pas toujours la même proportion : il correspond à 6/72 ≈ 8,3 % de 72 tr/min et à 6/48 = 12,5 % de 48 tr/min. Un pourcentage d’écart doit donc nommer la référence et ne se calcule pas avec une consigne nulle."
+          ]
+        },
+        {
           "titre": "4. Erreur fréquente : une mauvaise conversion ou une fausse origine",
           "paragraphes": [
             "On ne soustrait jamais 3 V de 66 tr/min. Il faut passer par la caractéristique puis comparer deux vitesses. Inversement, 72 tr/min et 72 V n’ont pas la même signification, même si leurs écritures contiennent le même nombre.",
             "Si les seules données sont 2 V → 40 tr/min et 5 V → 100 tr/min, la pente se lit sur les différences. Pour voir si elle passe par l’origine, calculer l’ordonnée à zéro du modèle ; ne pas le décréter à partir du seul mot « linéaire ». Ces calculs ne justifient pas un raccordement réel."
+          ]
+        },
+        {
+          "titre": "Deuxième exercice : variante corrigée",
+          "paragraphes": [
+            "Variante corrigée : l’échelle donne 2 V → 30 tr/min et 6 V → 90 tr/min ; pour 5 V, la pente est (90 − 30)/(6 − 2) = 15 (tr/min)/V, donc 30 + 15 × (5 − 2) = 75 tr/min. Une mesure de 78 tr/min donne −3 tr/min selon la convention. La moitié de la plage de tensions, 4 V, correspond à 60 tr/min, ce qui vérifie la lecture affine."
+          ]
+        },
+        {
+          "titre": "Schéma à suivre",
+          "paragraphes": [
+            "Figure : tracer seulement le segment entre les deux repères de la variante ; à 5 V, prolonger en pointillés jusqu’à 75 tr/min. Si la mesure est représentée, la montrer comme point distinct à 78 tr/min et légender explicitement l’écart −3 tr/min."
           ]
         }
       ],
@@ -78,7 +102,13 @@
       "series": [
         "t1-t2"
       ],
-      "portee": "Analyse des systèmes électriques, série T2."
+      "portee": "Analyse des systèmes électriques, série T2.",
+      "revision": {
+        "prerequis": "Lire deux coordonnées et calculer la pente à partir d’écarts avec leurs unités.",
+        "au_bac": "Choisis deux points qui encadrent la valeur cherchée. Si le segment est linéaire, relie la variation de l’entrée à celle de la sortie et vérifie que le résultat est entre les deux valeurs lues.",
+        "verifier": "Une consigne de 3 V est entre 48 tr/min à 2 V et 96 tr/min à 4 V. Quelle lecture donne une interpolation linéaire ?",
+        "explication": "72 tr/min. Trois volts est au milieu de l’intervalle d’entrée ; 72 est donc au milieu des deux consignes."
+      }
     }
   ],
   "t2-electrotechnique": [
@@ -86,6 +116,12 @@
       "titre": "T2 — Puissance active, réactive et apparente",
       "objectif": "Identifier les trois puissances en régime sinusoïdal, utiliser leur triangle et distinguer rendement et facteur de puissance.",
       "sections": [
+        {
+          "titre": "Prérequis, notations et unités",
+          "paragraphes": [
+            "Dans le triangle de puissances du modèle sinusoïdal, P est la puissance active (W), Q la puissance réactive (var) et S la puissance apparente (VA). Le facteur de puissance P/S est adimensionnel sous les hypothèses du cours ; le rendement η = P_utile/P_absorbée rapporte deux puissances actives. Les tensions et courants donnés sont efficaces."
+          ]
+        },
         {
           "titre": "1. Comprendre les trois grandeurs",
           "paragraphes": [
@@ -108,10 +144,22 @@
           ]
         },
         {
+          "titre": "Reprendre et contrôler l’exemple travaillé",
+          "paragraphes": [
+            "Contrôle par reconstruction : dans le banc fictif, 12² + 9² = 225 = 15², 12/15 = 0,80 et 9,6/12 = 0,80. Leur égalité numérique est accidentelle : P/S décrit le triangle électrique tandis que η décrit la part utile de P. Le signe positif de Q vient du caractère inductif annoncé, pas de la racine carrée seule."
+          ]
+        },
+        {
           "titre": "4. Erreur fréquente : mélanger unités et rapports",
           "paragraphes": [
             "Ne pas écrire S = P + Q : les deux côtés du triangle se combinent par Pythagore. Ne pas retrancher Q de P pour trouver les pertes : les pertes actives se calculent avec P et P_u. Enfin, si η vaut 75 %, entrer 0,75 dans la division, et non 75.",
             "Faire une dernière vérification : pour un récepteur aux grandeurs positives, P_u ≤ P ≤ S numériquement dans les unités appropriées. Dans le modèle retenu, des milliers de watts à partir de quelques dizaines de VA signaleraient une erreur de conversion ou de lecture."
+          ]
+        },
+        {
+          "titre": "Deuxième exercice : variante corrigée",
+          "paragraphes": [
+            "Variante corrigée : le triangle fictif a P = 8 W et |Q| = 6 var, avec caractère capacitif sous la convention Q < 0. Alors Q = −6 var, S = √(64 + 36) = 10 VA et P/S = 0,80. Si η = 0,75, P_utile = 6 W et les pertes actives valent 2 W. Le signe de Q ne change ni S ni le rendement donné."
           ]
         }
       ],
@@ -134,7 +182,13 @@
       "series": [
         "t1-t2"
       ],
-      "portee": "Électrotechnique, série T2."
+      "portee": "Électrotechnique, série T2.",
+      "revision": {
+        "prerequis": "Reconnaître les valeurs efficaces, le théorème de Pythagore et les unités W, var et VA.",
+        "au_bac": "Lis d’abord ce que l’énoncé donne : tension de ligne ou monophasée, rendement ou facteur de puissance. Écris les grandeurs séparément et contrôle P utile ≤ P ≤ S avant de conclure.",
+        "verifier": "Un rendement de 0,80 et un facteur de puissance de 0,80 décrivent-ils le même rapport ?",
+        "explication": "Non. Le rendement compare deux puissances actives ; le facteur de puissance compare puissance active et apparente dans le modèle sinusoïdal."
+      }
     }
   ],
   "t1-metallurgie": [
@@ -142,6 +196,12 @@
       "titre": "T1 — Diagramme binaire : compositions et masses des phases",
       "objectif": "Lire une isotherme dans un domaine biphasé, déterminer les fractions massiques avec la règle du levier et vérifier les bilans.",
       "sections": [
+        {
+          "titre": "Prérequis, notations et unités",
+          "paragraphes": [
+            "Lire le diagramme à température fixée : axe horizontal en pourcentage massique de B, température sur l’axe vertical. C_0 est la composition globale, C_α et C_β les compositions distinctes de chaque phase ; f_α et f_β sont des fractions de la masse totale. Une distance entre deux lectures en pourcentage s’exprime en points de pourcentage."
+          ]
+        },
         {
           "titre": "1. Situer la composition globale et les phases",
           "paragraphes": [
@@ -164,10 +224,28 @@
           ]
         },
         {
+          "titre": "Reprendre et contrôler l’exemple travaillé",
+          "paragraphes": [
+            "Démonstration dans l’exemple : f_α + f_β = 1 et 0,20 f_α + 0,70 f_β = 0,40. En remplaçant f_α par 1 − f_β, on obtient (0,70 − 0,20) f_β = 0,40 − 0,20, donc f_β = 0,40. L’algèbre et la lecture graphique donnent ainsi le même résultat."
+          ]
+        },
+        {
           "titre": "4. Erreur fréquente : lire les longueurs du mauvais côté",
           "paragraphes": [
             "Le point de composition globale est plus près de la composition de α que de celle de β dans l’exemple : il doit donc y avoir davantage de α. Si le calcul donne 40 % de α et 60 % de β, les segments ont probablement été inversés.",
             "Ne pas appliquer le levier dans une zone monophasée ou lorsque les extrémités de la ligne n’ont pas été lues à la même température. Le cours ne prescrit ni températures de mise en œuvre ni traitement d’un alliage réel ; l’exemple est numérique et fictif."
+          ]
+        },
+        {
+          "titre": "Deuxième exercice : variante corrigée",
+          "paragraphes": [
+            "Variante corrigée : mêmes limites fictives 20 % et 70 %, un lot de 20 kg à 65 % donne f_β = (65 − 20)/50 = 0,90, donc 18 kg de β et 2 kg de α. Contrôle : 18 × 0,70 + 2 × 0,20 = 13 kg, soit 65 % de 20 kg. Si C_0 est hors du segment, ne pas appliquer ces fractions à α + β : relire le domaine indiqué par le diagramme."
+          ]
+        },
+        {
+          "titre": "Schéma à suivre",
+          "paragraphes": [
+            "Figure : représenter l’isotherme horizontale avec 20 %, 40 % et 70 % explicitement alignés sur le même axe. Dessiner deux accolades de 20 et 30 points ; relier chacune à la phase d’en face et afficher le contrôle f_α + f_β = 1. Le diagramme reste fictif."
           ]
         }
       ],
@@ -202,7 +280,13 @@
       "series": [
         "t1-t2"
       ],
-      "portee": "Métallurgie, série T1. Diagramme fictif de lecture, sans procédé de fabrication."
+      "portee": "Métallurgie, série T1. Diagramme fictif de lecture, sans procédé de fabrication.",
+      "revision": {
+        "prerequis": "Lire une teneur sur un axe de composition et distinguer une fraction de phase d’une teneur dans cette phase.",
+        "au_bac": "Sur l’isotherme, lis les compositions aux extrémités puis place la composition globale. Pour une phase, prends le bras opposé et vérifie que les deux fractions font 1.",
+        "verifier": "La composition globale s’approche de l’extrémité α. Quelle phase devient majoritaire ?",
+        "explication": "La phase α. Le bras opposé à α augmente quand la composition globale se rapproche de son extrémité."
+      }
     }
   ]
 }

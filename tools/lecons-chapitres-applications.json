@@ -4,37 +4,228 @@
       "id": "comparer-energie-cycle-usage",
       "titre": "STIDD — Comparer l’énergie consommée sur un cycle d’usage",
       "objectif": "Distinguer puissance et énergie, additionner les phases d’un cycle, puis comparer deux solutions qui rendent le même service.",
-      "series": ["stidd"],
+      "series": [
+        "stidd"
+      ],
       "portee": "Le dossier technique DT1 d’ETC 2026 évoque l’efficacité énergétique et le mode veille. Les nombres et comparaisons de cette leçon sont fictifs.",
       "sections": [
-        {"titre":"1. Une puissance n’est pas une consommation","paragraphes":["La puissance indique la rapidité avec laquelle un appareil transforme ou consomme de l’énergie. À puissance électrique constante, E = P × Δt. Si P est en watts et Δt en heures, E s’écrit en wattheures. Un kilowattheure vaut 1 000 Wh et 3,6 MJ.","Pour une puissance qui change selon les phases, on calcule séparément l’énergie de chaque phase, puis on additionne. Si un dossier donne une puissance utile de sortie et non une puissance électrique absorbée, on ne les confond pas : le rendement η = P utile ÷ P absorbée permet de passer de l’une à l’autre si les données suffisent."]},
-        {"titre":"2. Poser les limites de la comparaison","paragraphes":["Fixer un service identique : même quantité produite et même qualité attendue. Fixer aussi une fenêtre d’observation commune. Distinguer fonctionnement, veille et arrêt selon les données. Ne pas traiter la veille comme un arrêt si sa puissance est non nulle.","Sur un graphe énergie–temps, une pente plus forte signifie que l’énergie totale augmente plus vite. Tant que l’appareil tire de la puissance, l’énergie cumulée ne baisse pas. Quand il passe d’une phase très consommatrice à la veille, la pente diminue."]},
-        {"titre":"3. Exemple travaillé : une puissance plus élevée peut coûter moins d’énergie","paragraphes":["Deux appareils réalisent le même lot fictif sur une fenêtre de quatre heures. A fonctionne à 120 W pendant 2 h puis attend à 10 W pendant 2 h : 240 + 20 = 260 Wh. B fonctionne à 150 W pendant 1 h puis attend à 20 W pendant 3 h : 150 + 60 = 210 Wh.","À la fin de la première heure, B a déjà consommé plus que A (150 contre 120 Wh). À quatre heures, B a consommé 50 Wh de moins, parce que sa phase active est plus courte. Le résultat ne signifie pas que B consomme moins à tous les instants ni dans tous les usages."]},
-        {"titre":"4. Vérifications et pièges d’épreuve","paragraphes":["Convertir avant de calculer : 30 min = 0,5 h, et non 0,30 h. Dire « 250 W consommés en une journée » est incomplet si l’on veut une énergie ; annoncer par exemple 250 Wh si le calcul le donne.","Revenir à la question : une comparaison sur l’usage ne suffit pas pour conclure à un meilleur bilan de cycle de vie. Il manquerait notamment des données sur la fabrication, la durée de vie et le traitement en fin de vie."]}
+        {
+          "titre": "1. Une puissance n’est pas une consommation",
+          "paragraphes": [
+            "La puissance indique la rapidité avec laquelle un appareil transforme ou consomme de l’énergie. À puissance électrique constante, E = P × Δt. Si P est en watts et Δt en heures, E s’écrit en wattheures. Un kilowattheure vaut 1 000 Wh et 3,6 MJ.",
+            "Pour une puissance qui change selon les phases, on calcule séparément l’énergie de chaque phase, puis on additionne. Si un dossier donne une puissance utile de sortie et non une puissance électrique absorbée, on ne les confond pas : le rendement η = P utile ÷ P absorbée permet de passer de l’une à l’autre si les données suffisent.",
+            "Un test simple aide à identifier la grandeur : la puissance peut être lue à un instant ; l’énergie consommée se compte entre deux instants. Ainsi, une indication de 120 W ne permet pas de trouver l’énergie d’une journée sans savoir combien de temps l’appareil fonctionne et ce qu’il consomme en veille.",
+            "Le wattheure est une unité d’énergie et non de puissance. Pour convertir des Wh en kWh, diviser par 1 000. En unités SI, si la puissance est exprimée en W et la durée en secondes, le calcul donne des joules. Par exemple 50 Wh correspondent à 50 × 3 600 = 180 000 J."
+          ]
+        },
+        {
+          "titre": "2. Poser les limites de la comparaison",
+          "paragraphes": [
+            "Fixer un service identique : même quantité produite et même qualité attendue. Fixer aussi une fenêtre d’observation commune. Distinguer fonctionnement, veille et arrêt selon les données. Ne pas traiter la veille comme un arrêt si sa puissance est non nulle.",
+            "Sur un graphe énergie–temps, une pente plus forte signifie que l’énergie totale augmente plus vite. Tant que l’appareil tire de la puissance, l’énergie cumulée ne baisse pas. Quand il passe d’une phase très consommatrice à la veille, la pente diminue."
+          ]
+        },
+        {
+          "titre": "3. Exemple travaillé : une puissance plus élevée peut coûter moins d’énergie",
+          "paragraphes": [
+            "Deux appareils réalisent le même lot fictif sur une fenêtre de quatre heures. A fonctionne à 120 W pendant 2 h puis attend à 10 W pendant 2 h : 240 + 20 = 260 Wh. B fonctionne à 150 W pendant 1 h puis attend à 20 W pendant 3 h : 150 + 60 = 210 Wh.",
+            "À la fin de la première heure, B a déjà consommé plus que A (150 contre 120 Wh). À quatre heures, B a consommé 50 Wh de moins, parce que sa phase active est plus courte. Le résultat ne signifie pas que B consomme moins à tous les instants ni dans tous les usages."
+          ]
+        },
+        {
+          "titre": "4. Lire l’évolution pendant le cycle, pas seulement la dernière valeur",
+          "paragraphes": [
+            "À deux heures, A totalise 240 Wh (il vient de terminer sa phase active). B totalise 150 Wh de marche et 20 Wh de veille : 170 Wh. On peut donc dire que les deux courbes se croisent après la première heure et avant la deuxième, puisque l’ordre des consommations s’inverse.",
+            "L’instant d’égalité se calcule dans cet intervalle : pour A, E_A = 120 × t ; pour B, E_B = 150 + 20 × (t − 1). Avec t en heures, l’égalité donne 120t = 130 + 20t, soit t = 1,30 h (1 h 18 min). Ce point correspond à la même énergie cumulée, pas à la même puissance : A consomme encore 120 W et B est déjà à 20 W.",
+            "Sur une année fictive de 120 cycles identiques, l’écart d’usage de 50 Wh par cycle donne 6 000 Wh, soit 6 kWh. L’extrapolation suppose que durée de fonctionnement, veille et service restent identiques. On ne peut pas déduire une facture sans tarif, ni un impact environnemental total sans autres données."
+          ]
+        },
+        {
+          "titre": "5. Vérifications et pièges d’épreuve",
+          "paragraphes": [
+            "Convertir avant de calculer : 30 min = 0,5 h, et non 0,30 h. Dire « 250 W consommés en une journée » est incomplet si l’on veut une énergie ; annoncer par exemple 250 Wh si le calcul le donne.",
+            "Revenir à la question : une comparaison sur l’usage ne suffit pas pour conclure à un meilleur bilan de cycle de vie. Il manquerait notamment des données sur la fabrication, la durée de vie et le traitement en fin de vie."
+          ]
+        },
+        {
+          "titre": "6. Application indépendante : comparer par unité de service",
+          "paragraphes": [
+            "Supposons que deux essais ne produisent pas le même nombre de pièces. Une machine consomme 240 Wh pour 8 pièces, une autre 270 Wh pour 12 pièces. Comparer les totaux seuls mélangerait des quantités de service différentes.",
+            "Réponse : 240 ÷ 8 = 30 Wh/pièce ; 270 ÷ 12 = 22,5 Wh/pièce. Le second essai a utilisé plus d’énergie en tout, mais moins par pièce. On ne conclut à une préférence que si les pièces ont la même qualité et si les frontières et conditions des deux mesures sont comparables."
+          ]
+        }
       ],
-      "exercice":"Deux dispositifs rendent le même service pendant une fenêtre de trois heures. A fonctionne à 200 W pendant 1 h 30 puis passe en veille à 8 W. B fonctionne à 250 W pendant 1 h puis passe en veille à 12 W. Calculer l’énergie totale de chacun, leur écart en Wh et l’économie de B en pourcentage par rapport à A.",
-      "reponse":"A : 200 × 1,5 + 8 × 1,5 = 312 Wh. B : 250 × 1 + 12 × 2 = 274 Wh. L’écart est de 38 Wh, soit 0,038 kWh. L’économie relative à A vaut 38 ÷ 312 × 100 ≈ 12,2 %. La référence est A, puisque la question demande la baisse par rapport à A.",
-      "references":[{"titre":"Office du baccalauréat : enseignement technologique commun STIDD, 2026, 1er groupe, dossier DT1 et développement durable","url":"https://diamanka.github.io/bac-s2-maths-senegal/technique/stidd/2026_etc_sujet.pdf"}],
-      "figure":{"type":"graphe","titre":"Énergie cumulée sur un cycle fictif de quatre heures","abscisse":"Temps dans le cycle (h)","ordonnee":"Énergie cumulée (Wh)","nom":"Appareil A","points":[[0,0],[1,120],[2,240],[3,250],[4,260]],"comparaison":{"nom":"Appareil B","points":[[0,0],[1,150],[2,170],[3,190],[4,210]]},"legende":"Même lot réalisé, puissances constantes par phase. Les ruptures de pente correspondent au passage d’un appareil en veille."}
+      "exercice": "Deux dispositifs rendent le même service pendant une fenêtre de trois heures. A fonctionne à 200 W pendant 1 h 30 puis passe en veille à 8 W. B fonctionne à 250 W pendant 1 h puis passe en veille à 12 W. Calculer l’énergie totale de chacun, leur écart en Wh et l’économie de B en pourcentage par rapport à A.",
+      "reponse": "A : 200 × 1,5 + 8 × 1,5 = 312 Wh. B : 250 × 1 + 12 × 2 = 274 Wh. L’écart est de 38 Wh, soit 0,038 kWh. L’économie relative à A vaut 38 ÷ 312 × 100 ≈ 12,2 %. La référence est A, puisque la question demande la baisse par rapport à A.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : enseignement technologique commun STIDD, 2026, 1er groupe, dossier DT1 et développement durable",
+          "url": "https://diamanka.github.io/bac-s2-maths-senegal/technique/stidd/2026_etc_sujet.pdf"
+        }
+      ],
+      "figure": {
+        "type": "graphe",
+        "titre": "Énergie cumulée sur un cycle fictif de quatre heures",
+        "abscisse": "Temps dans le cycle (h)",
+        "ordonnee": "Énergie cumulée (Wh)",
+        "nom": "Appareil A",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            120
+          ],
+          [
+            2,
+            240
+          ],
+          [
+            3,
+            250
+          ],
+          [
+            4,
+            260
+          ]
+        ],
+        "comparaison": {
+          "nom": "Appareil B",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              150
+            ],
+            [
+              2,
+              170
+            ],
+            [
+              3,
+              190
+            ],
+            [
+              4,
+              210
+            ]
+          ]
+        },
+        "legende": "Même lot réalisé, puissances constantes par phase. Les ruptures de pente correspondent au passage d’un appareil en veille."
+      },
+      "revision": {
+        "prerequis": "Multiplier une grandeur par une durée ; savoir que 1 h = 60 min et que 1 kWh = 1 000 Wh.",
+        "au_bac": "Si un dossier technique distingue marche, veille et arrêt, trace un tableau puissance × durée. Compare des cycles qui rendent le même service ; conclus à partir des totaux, pas des puissances affichées.",
+        "verifier": "Une courbe d’énergie cumulée monte-t-elle encore pendant une veille à 8 W ?",
+        "explication": "Oui : sa pente est plus faible, mais l’énergie continue d’augmenter. Pendant une heure, cette veille ajoute 8 Wh."
+      }
     }
   ],
   "technologie-maladies": [
     {
-      "id":"lire-etiquette-danger-prevention",
-      "titre":"F6 — Lire une étiquette et distinguer danger, exposition et prévention",
-      "objectif":"Justifier une réponse de prévention à partir d’un document d’épreuve, sans confondre le danger d’un produit et le risque dans une situation réelle.",
-      "series":["f6"],
-      "portee":"La partie B de l’épreuve 2026 demande de lire une étiquette et d’en tirer un danger et des précautions. Ce chapitre est une méthode d’examen, pas une procédure de manipulation.",
-      "sections":[
-        {"titre":"1. Repérer le type d’information demandé","paragraphes":["Une étiquette identifie le produit et apporte des informations sur ses dangers. Le pictogramme sert de signal visuel ; il ne remplace ni le texte de la mention ni les autres indications. Pour répondre à une question, relire la partie exacte du document qu’elle désigne.","Une mention peut décrire un danger, par exemple la possibilité d’un incendie. Une précaution indique ce qu’il faut faire ou éviter. Dans une annale qui reproduit un ancien classement, fonder la réponse sur la formulation du document, sans présenter son code comme la notation actuelle."]},
-        {"titre":"2. Expliquer le risque dans la situation décrite","paragraphes":["Le danger est la propriété ou l’élément susceptible de causer un dommage. L’exposition décrit la rencontre avec ce danger : contact, inhalation, proximité d’une source d’allumage, durée ou fréquence. Le risque dépend alors des conditions de la situation et des conséquences possibles.","L’ordre d’écriture utile est : source du danger, situation d’exposition, dommage possible, mesure qui interrompt le lien. Une phrase comme « le produit est dangereux » ne dit ni pour qui ni comment. Une phrase comme « un produit inflammable est stocké à côté d’une source de chaleur ; un incendie pourrait se déclarer » donne le mécanisme qu’il faut prévenir."]},
-        {"titre":"3. Justifier la mesure proposée","paragraphes":["En principe, chercher d’abord à supprimer le danger ou à réduire l’exposition à la source. Une mesure collective agit sur la situation pour plusieurs personnes. Les équipements individuels viennent si nécessaire en complément, et ne remplacent pas une organisation sûre.","Exemple fictif, sans manipulation : dans une réserve scolaire, une allée est encombrée aux heures où plusieurs classes circulent. L’encombrement est le danger, le passage fréquent augmente l’exposition et une chute est un dommage possible. Une zone de stockage dédiée et une allée libérée coupent le mécanisme en amont."]},
-        {"titre":"4. Relire le raisonnement comme dans une copie","paragraphes":["Entourer le verbe de consigne : relever exige un élément explicite du document ; expliquer demande de relier cet élément à la situation ; proposer demande une mesure justifiée. Si la consigne demande deux précautions, donner deux mesures différentes, pas la même idée reformulée.","Éviter de déduire une maladie ou un diagnostic d’un pictogramme seul. On peut identifier un risque et le prévenir sans être autorisé à conclure qu’un dommage s’est effectivement produit."]}
+      "id": "lire-etiquette-danger-prevention",
+      "titre": "F6 — Lire une étiquette et distinguer danger, exposition et prévention",
+      "objectif": "Justifier une réponse de prévention à partir d’un document d’épreuve, sans confondre le danger d’un produit et le risque dans une situation réelle.",
+      "series": [
+        "f6"
       ],
-      "exercice":"Dans un dossier fictif, un pictogramme de flamme accompagne la mention « peut s’enflammer facilement ». L’étiquette précise de tenir le produit à l’écart d’une source de chaleur. La situation décrite place le produit à proximité d’un appareil très chaud. Identifiez un danger, une situation d’exposition et un dommage. Proposez une mesure collective et montrez ce qu’elle change.",
-      "reponse":"Danger : le produit peut s’enflammer. Situation dangereuse : la proximité d’une source de chaleur. Dommage possible : un incendie et, selon les circonstances, des brûlures. Prévoir un stockage adapté hors de cette zone interrompt la proximité entre le produit et la source de chaleur pour tous les usagers. La mesure proposée correspond à la précaution lue sur l’étiquette ; elle ne se contente pas de redire que le produit est inflammable.",
-      "references":[{"titre":"Office du baccalauréat : technologie et maladies professionnelles F6, premier groupe 2026, partie B","url":"https://diamanka.github.io/bac-s2-maths-senegal/technique/f6/2026_technologie_maladies_sujet.pdf"},{"titre":"INRS : repères généraux sur l’étiquette de danger","url":"https://www.inrs.fr/risques/classification-etiquetage-produits-chimiques/ce-qu-il-faut-retenir.html"},{"titre":"INRS : priorité à la protection collective","url":"https://www.inrs.fr/risques/chimiques/protection-collective.html"}],
-      "figure":{"type":"etapes","titre":"Quatre éléments d’une réponse argumentée","etapes":[{"titre":"Danger","texte":"Une propriété ou un élément qui peut faire du mal."},{"titre":"Exposition","texte":"La situation qui met une personne ou une installation en présence du danger."},{"titre":"Dommage","texte":"Ce qui pourrait arriver si le danger se concrétise."},{"titre":"Prévention","texte":"Une mesure qui supprime le danger ou réduit l’exposition."}],"legende":"L’étiquette décrit principalement le danger et les précautions ; le scénario d’exercice permet de préciser l’exposition."}
+      "portee": "La partie B de l’épreuve 2026 demande de lire une étiquette et d’en tirer un danger et des précautions. Ce chapitre est une méthode d’examen, pas une procédure de manipulation.",
+      "sections": [
+        {
+          "titre": "1. Repérer le type d’information demandé",
+          "paragraphes": [
+            "Une étiquette identifie le produit et apporte des informations sur ses dangers. Le pictogramme sert de signal visuel ; il ne remplace ni le texte de la mention ni les autres indications. Pour répondre à une question, relire la partie exacte du document qu’elle désigne.",
+            "Une mention peut décrire un danger, par exemple la possibilité d’un incendie. Une précaution indique ce qu’il faut faire ou éviter. Dans une annale qui reproduit un ancien classement, fonder la réponse sur la formulation du document, sans présenter son code comme la notation actuelle.",
+            "Dans le sujet F6 de 2026, l’étiquette reproduite comporte des mentions de danger et des précautions. Par exemple, « Nocif par inhalation et par ingestion » indique deux voies d’exposition, tandis qu’une consigne d’éloignement des sources d’allumage est une précaution. Pour justifier la réponse, repère à chaque fois le fragment qui répond à la consigne au lieu de recopier toute l’étiquette."
+          ]
+        },
+        {
+          "titre": "2. Expliquer le risque dans la situation décrite",
+          "paragraphes": [
+            "Le danger est la propriété ou l’élément susceptible de causer un dommage. L’exposition décrit la rencontre avec ce danger : contact, inhalation, proximité d’une source d’allumage, durée ou fréquence. Le risque dépend alors des conditions de la situation et des conséquences possibles.",
+            "L’ordre d’écriture utile est : source du danger, situation d’exposition, dommage possible, mesure qui interrompt le lien. Une phrase comme « le produit est dangereux » ne dit ni pour qui ni comment. Une phrase comme « un produit inflammable est stocké à côté d’une source de chaleur ; un incendie pourrait se déclarer » donne le mécanisme qu’il faut prévenir."
+          ]
+        },
+        {
+          "titre": "3. Formuler une réponse en trois phrases",
+          "paragraphes": [
+            "Première phrase : citer le fait écrit dans le document (« le produit est inflammable »). Deuxième phrase : décrire la situation observée (« le récipient se trouve près d’une source d’allumage »). Troisième phrase : nommer le dommage possible puis la mesure qui réduit le risque. Le connecteur « donc » doit relier deux idées appuyées par le document, et non introduire une certitude que l’on n’a pas.",
+            "La gravité qualifie les conséquences d’un dommage potentiel ; la probabilité dépend du scénario, notamment de la fréquence de l’exposition. Un pictogramme seul ne permet pas d’attribuer un chiffre à la probabilité. De même, si le dossier n’indique pas de durée ni de mesure, ne propose pas de seuil ou de durée d’exposition inventés.",
+            "Si deux voies d’exposition sont nommées, garde-les séparées. L’inhalation concerne ce qui est respiré ; l’ingestion concerne ce qui est avalé. Dans une copie, relier chacune à la situation quand le dossier le demande, sans confondre l’une avec un contact cutané."
+          ]
+        },
+        {
+          "titre": "4. Justifier la mesure proposée",
+          "paragraphes": [
+            "En principe, chercher d’abord à supprimer le danger ou à réduire l’exposition à la source. Une mesure collective agit sur la situation pour plusieurs personnes. Les équipements individuels viennent si nécessaire en complément, et ne remplacent pas une organisation sûre.",
+            "Exemple fictif, sans manipulation : dans une réserve scolaire, une allée est encombrée aux heures où plusieurs classes circulent. L’encombrement est le danger, le passage fréquent augmente l’exposition et une chute est un dommage possible. Une zone de stockage dédiée et une allée libérée coupent le mécanisme en amont."
+          ]
+        },
+        {
+          "titre": "5. Relire le raisonnement comme dans une copie",
+          "paragraphes": [
+            "Entourer le verbe de consigne : relever exige un élément explicite du document ; expliquer demande de relier cet élément à la situation ; proposer demande une mesure justifiée. Si la consigne demande deux précautions, donner deux mesures différentes, pas la même idée reformulée.",
+            "Éviter de déduire une maladie ou un diagnostic d’un pictogramme seul. On peut identifier un risque et le prévenir sans être autorisé à conclure qu’un dommage s’est effectivement produit."
+          ]
+        },
+        {
+          "titre": "6. Application indépendante : corriger une réponse trop vague",
+          "paragraphes": [
+            "Situation d’école fictive : dans un local de rangement, le passage vers la sortie est encombré et plusieurs personnes l’empruntent. Un élève écrit : « Il y a un danger, il faut faire attention. » Proposer une meilleure réponse.",
+            "Réponse : « Les objets dans l’allée créent un obstacle sur un trajet fréquent. Un usager peut trébucher et se blesser. Ranger les objets dans un emplacement séparé et vérifier que l’accès reste libre retire la cause commune. » La nouvelle formulation précise le danger, la rencontre avec lui, le dommage et une mesure vérifiable. Elle vise tout le groupe, et pas seulement l’attention de celui qui passe."
+          ]
+        }
+      ],
+      "exercice": "Dans un dossier fictif, un pictogramme de flamme accompagne la mention « peut s’enflammer facilement ». L’étiquette précise de tenir le produit à l’écart d’une source de chaleur. La situation décrite place le produit à proximité d’un appareil très chaud. Identifiez un danger, une situation d’exposition et un dommage. Proposez une mesure collective et montrez ce qu’elle change.",
+      "reponse": "Danger : le produit peut s’enflammer. Situation dangereuse : la proximité d’une source de chaleur. Dommage possible : un incendie et, selon les circonstances, des brûlures. Prévoir un stockage adapté hors de cette zone interrompt la proximité entre le produit et la source de chaleur pour tous les usagers. La mesure proposée correspond à la précaution lue sur l’étiquette ; elle ne se contente pas de redire que le produit est inflammable.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : technologie et maladies professionnelles F6, premier groupe 2026, partie B",
+          "url": "https://diamanka.github.io/bac-s2-maths-senegal/technique/f6/2026_technologie_maladies_sujet.pdf"
+        },
+        {
+          "titre": "INRS : repères généraux sur l’étiquette de danger",
+          "url": "https://www.inrs.fr/risques/classification-etiquetage-produits-chimiques/ce-qu-il-faut-retenir.html"
+        },
+        {
+          "titre": "INRS : priorité à la protection collective",
+          "url": "https://www.inrs.fr/risques/chimiques/protection-collective.html"
+        }
+      ],
+      "figure": {
+        "type": "etapes",
+        "titre": "Quatre éléments d’une réponse argumentée",
+        "etapes": [
+          {
+            "titre": "Danger",
+            "texte": "Une propriété ou un élément qui peut faire du mal."
+          },
+          {
+            "titre": "Exposition",
+            "texte": "La situation qui met une personne ou une installation en présence du danger."
+          },
+          {
+            "titre": "Dommage",
+            "texte": "Ce qui pourrait arriver si le danger se concrétise."
+          },
+          {
+            "titre": "Prévention",
+            "texte": "Une mesure qui supprime le danger ou réduit l’exposition."
+          }
+        ],
+        "legende": "L’étiquette décrit principalement le danger et les précautions ; le scénario d’exercice permet de préciser l’exposition."
+      },
+      "revision": {
+        "prerequis": "Savoir repérer un pictogramme, une phrase de danger et une consigne dans un document.",
+        "au_bac": "Si la consigne dit « relever », reprends l’information de l’étiquette ; si elle dit « expliquer », relie cette information à la situation et au dommage possible. Une précaution proposée doit répondre au risque décrit.",
+        "verifier": "Une mention « peut s’enflammer facilement » décrit-elle le danger ou le dommage après un accident ?",
+        "explication": "Elle décrit le danger. Un incendie ou une brûlure sont des dommages possibles, pas des conséquences certaines."
+      }
     }
   ]
 }

@@ -5,6 +5,12 @@
       "objectif": "Distinguer dessin de définition et document de fabrication, calculer les limites d’une cote et justifier une décision de contrôle à partir de mesures données.",
       "sections": [
         {
+          "titre": "Prérequis, notations et unités",
+          "paragraphes": [
+            "Points de départ : lire le nominal et distinguer l’écart inférieur e_i de l’écart supérieur e_s, avec e_i ≤ e_s ; leur signe indique la position par rapport au nominal, non le statut de la cote. Les valeurs sont exprimées ici en mm ; si un écart est donné en µm, 100 µm = 0,100 mm."
+          ]
+        },
+        {
           "titre": "1. Passer du dessin de définition à la fiche de contrôle",
           "paragraphes": [
             "Le dessin de définition décrit ce que la pièce terminée doit respecter : surfaces, dimensions, références et éventuelles tolérances. Un croquis de phase décrit quant à lui ce qui est réalisé ou contrôlé à une étape donnée. Avant de transcrire une cote sur une fiche, identifier les deux surfaces qui en fixent les extrémités, la direction de mesure et l’unité portée au plan.",
@@ -26,10 +32,28 @@
           ]
         },
         {
+          "titre": "Reprendre et contrôler l’exemple travaillé",
+          "paragraphes": [
+            "Contrôle de cohérence : pour b, l’écart supérieur −0,05 mm place la borne haute sous 60 mm ; la largeur de la plage est (−0,05) − (−0,15) = 0,10 mm. Comparer à l’écart constaté b_mesuré − b_nominal = −0,04 mm donne la même décision que la comparaison des limites : −0,04 > −0,05."
+          ]
+        },
+        {
           "titre": "4. Erreurs fréquentes : lire un signe et conclure trop vite",
           "paragraphes": [
             "Si l’écart supérieur de b est −0,05 mm, calculer 60 − 0,05, et non 60 + 0,05. Traiter chaque cote séparément : une valeur trop grande sur a ne se compense pas avec une valeur trop petite sur b, sauf si l’énoncé définit explicitement une autre condition.",
             "Sur une copie, distinguer la décision du modèle, qui suppose ici des mesures exactes, de celle d’un atelier réel. Si une valeur est très proche d’une limite et que l’incertitude de mesure est donnée, suivre la règle de décision demandée ; ne pas inventer une précision que la mesure ne fournit pas. Cette fiche ne décrit aucun réglage de machine."
+          ]
+        },
+        {
+          "titre": "Deuxième exercice : variante corrigée",
+          "paragraphes": [
+            "Variante corrigée : cote fictive de 25 mm à −80/+20 µm. Les limites sont 24,920 et 25,020 mm ; IT = 0,100 mm. Une lecture supposée exacte de 24,919 mm est sous le minimum de 0,001 mm. Il ne faut pas la déclarer conforme en arrondissant à 24,92 ; dans une situation réelle, si l’incertitude est significative à cette échelle, il faut une règle de décision spécifiée."
+          ]
+        },
+        {
+          "titre": "Schéma à suivre",
+          "paragraphes": [
+            "Figure : tracer deux axes en mm, avec les intervalles admissibles, la cote nominale et la mesure. Sur l’axe de b, représenter le nominal hors de la zone à droite ; la mesure à 59,96 est elle aussi hors zone mais plus près de la borne. Ajouter les valeurs textuelles pour ne rien faire dépendre de la longueur visuelle."
           ]
         }
       ],
@@ -68,7 +92,13 @@
       "series": [
         "s3"
       ],
-      "portee": "Analyse, fabrication, technologie et automatisme, série S3."
+      "portee": "Analyse, fabrication, technologie et automatisme, série S3.",
+      "revision": {
+        "prerequis": "Comparer des décimaux métriques et lire les signes plus et moins relatifs à la cote nominale.",
+        "au_bac": "Écris nominal, limites et intervalle de tolérance séparément. Compare ensuite la mesure aux limites, dans la même unité et avec la convention donnée pour les bornes.",
+        "verifier": "Pour 20 mm avec +0,10 mm et +0,25 mm, 20,00 mm est-il recevable ?",
+        "explication": "Non : le minimum est 20,10 mm. Les deux écarts étant positifs, la cote nominale n’appartient pas ici à l’intervalle."
+      }
     }
   ],
   "genie-mecanique": [
@@ -76,6 +106,12 @@
       "titre": "STIDD M — Chaîne de cotes et jeu axial au pire cas",
       "objectif": "Choisir deux surfaces qui définissent un jeu, écrire la chaîne orientée des cotes et déterminer les jeux minimal et maximal sans les confondre avec la valeur nominale.",
       "sections": [
+        {
+          "titre": "Prérequis, notations et unités",
+          "paragraphes": [
+            "Prérequis : lire des intervalles de cotes exprimés en mm. Le jeu est une longueur orientée ; J > 0 représente un espace libre, J = 0 un contact idéal et J < 0 un recouvrement théorique. Chercher des bornes au pire cas revient ici à admettre toutes les combinaisons des intervalles des pièces."
+          ]
+        },
         {
           "titre": "1. Repérer la condition fonctionnelle",
           "paragraphes": [
@@ -98,10 +134,28 @@
           ]
         },
         {
+          "titre": "Reprendre et contrôler l’exemple travaillé",
+          "paragraphes": [
+            "Dans l’exemple, écrire deux lignes d’assemblage explicites : cas serré, A = 50,00 et B = 49,80, donne J = 0,20 ; cas large, A = 50,20 et B = 49,60, donne J = 0,60. Ce choix se justifie par la monotonie : augmenter A augmente J, augmenter B diminue J. Le jeu central de 0,40 mm ne suffit pas à vérifier le cahier des charges."
+          ]
+        },
+        {
           "titre": "4. Erreurs fréquentes : prendre les deux minima ensemble",
           "paragraphes": [
             "A_min − B_min ne donne pas en général le plus petit jeu. Réduire B libère de l’espace, donc lors de la recherche d’un jeu minimal il faut au contraire agrandir B. Dessiner deux positions extrêmes et se demander ce qui resserre l’espace.",
             "Une valeur nominale convenable n’est pas une garantie. Un jeu minimal négatif indique qu’au moins une combinaison théorique peut produire une interférence ; cela ne signifie pas que tous les montages la présentent. Le cours vérifie un assemblage de papeterie sur papier, pas un dimensionnement d’équipement réel."
+          ]
+        },
+        {
+          "titre": "Deuxième exercice : variante corrigée",
+          "paragraphes": [
+            "Variante corrigée : une ouverture [64,00 ; 64,15] et deux éléments [24,80 ; 24,90] et [38,95 ; 39,00] donnent J_min = 64,00 − 24,90 − 39,00 = 0,10 et J_max = 64,15 − 24,80 − 38,95 = 0,40 mm. Une exigence [0,05 ; 0,45] est garantie. Vérifier la dispersion : 0,40 − 0,10 = 0,15 + 0,10 + 0,05 = 0,30 mm."
+          ]
+        },
+        {
+          "titre": "Schéma à suivre",
+          "paragraphes": [
+            "Figure : décomposer l’ouverture A avec trois flèches contiguës B, C et J. Sous le dessin, tracer deux barres « jeu calculé » et « jeu demandé » sur le même axe en mm, puis mettre en évidence l’inclusion ; pour l’exercice principal, tracer le passage sous zéro de la borne min."
           ]
         }
       ],
@@ -140,7 +194,13 @@
       "series": [
         "stidd"
       ],
-      "portee": "Génie mécanique, spécialité STIDD M, tel qu’indiqué dans l’épreuve 2026."
+      "portee": "Génie mécanique, spécialité STIDD M, tel qu’indiqué dans l’épreuve 2026.",
+      "revision": {
+        "prerequis": "Lire une cote minimale et maximale et choisir un sens positif sur l’axe d’assemblage.",
+        "au_bac": "Trace la chaîne orientée avant de substituer les nombres. Maximiser une somme ne consiste pas à remplacer toutes les dimensions par leurs maxima si certaines sont soustraites. Un jeu mini négatif signale une combinaison défavorable.",
+        "verifier": "Pour J = A − B, quelles bornes utiliser pour J minimal ?",
+        "explication": "A minimal et B maximal. Le jeu diminue quand l’ouverture rétrécit ou quand la pièce s’élargit."
+      }
     }
   ]
 }
