@@ -11,13 +11,23 @@ ALIASES = {'histoire':'histoire-geographie', 'bac-2024-s3-anglais-corrige-g1':'a
 EXISTANTES = {
     'anglais': [('l2-anglais','Anglais : temps, compréhension, écrit et vocabulaire')],
     'economie': [('l2-economie','Notions d’économie de la série L2')],
-    'francais': [('l2-francais','Méthodes du français et fiches thématiques L2')],
+    'francais': [('l2-francais','Français : méthodes et fiches littéraires')],
     'histoire-geographie': [('l2-histoire-geographie','Repères d’histoire et de géographie L2')],
-    'maths': [('s1','Chapitres de mathématiques S1'),('s2','Chapitres de mathématiques S2')],
+    'maths': [('l/maths','Mathématiques : fiches des séries L'),('s1','Chapitres de mathématiques S1'),('s2','Chapitres de mathématiques S2')],
     'philosophie': [('philosophie','Méthodes et notions de philosophie')],
     'physique': [('l2-physique','Chapitres de sciences physiques L2'),('physique-s1','Chapitres S1'),('physique-s2','Chapitres S2')],
     'svt': [('svt','Fiches thématiques de SVT')],
 }
+# Les banques spécialisées restent disponibles dans l’index commun,
+# mais ne doivent pas apparaître comme cours d’une autre série.
+SERIES_BANQUES = {
+    'l/maths': {'l1','l2'},
+    's1': {'s1','s3'}, 's2': {'s2'},
+    'l2-physique': {'l2'}, 'physique-s1': {'s1','s3'}, 'physique-s2': {'s2'},
+    'l2-economie': {'l2'},
+}
+# Ces vues natives n’avaient pas de lien vers les méthodes communes.
+BANQUES_AJOUTEES = {('l1','anglais'),('l1','francais'),('l1','maths'),('l2','maths')}
 DEBUT='<!-- Début accès fiches de révision -->'
 FIN='<!-- Fin accès fiches de révision -->'
 
@@ -34,6 +44,8 @@ def charger():
                 assert f['exercice'].strip() and f['reponse'].strip(), mat
                 if f.get('source'):
                     assert urlsplit(f['source']).scheme=='https' and urlsplit(f['source']).netloc,mat
+                if f.get('series'):
+                    assert all(re.fullmatch(r'[a-z0-9-]+',s) for s in f['series']),mat
             result[mat]=fiches
     return result
 
@@ -76,13 +88,18 @@ def cartes(p,mat,fiches,url,matlabel):
     detaillees=''.join(carte(p,LECON['chemin'](mat,f),f['titre'],
                         f'Leçon détaillée · {matlabel(mat)}',url,i,'📖')
                       for i,f in enumerate(lecons_page(p,mat)))
+    serie=serie_page(p)
     return detaillees+''.join(carte(p,f'fiches/revision/{mat}/fiche-{i+1}.html',f['titre'],
                         f'Fiche · {matlabel(mat)}',url,i)
-                   for i,f in enumerate(fiches.get(mat,())))
+                   for i,f in enumerate(fiches.get(mat,()))
+                   if not serie or not f.get('series') or serie in f['series'])
 
 def complements(p,mat,url):
+    serie=serie_page(p)
     return ''.join(carte(p,f'fiches/{d}/index.html',t,'Fiches par chapitre',url,i+2,'📖')
-                   for i,(d,t) in enumerate(EXISTANTES.get(mat,())) if Path(f'fiches/{d}/index.html').is_file())
+                   for i,(d,t) in enumerate(EXISTANTES.get(mat,()))
+                   if (not serie or d not in SERIES_BANQUES or serie in SERIES_BANQUES[d])
+                   and Path(f'fiches/{d}/index.html').is_file())
 
 def grille(cards):
     return '<div class="fgrid revision-grille">'+cards+'</div>'
@@ -139,7 +156,16 @@ for(const b of tabs)b.addEventListener('click',()=>select(b));select(location.ha
 def inserer(h,p,mat,fiches,url,matlabel):
     h=re.sub(re.escape(DEBUT)+r'.*?'+re.escape(FIN),'',h,flags=re.S)
     chapitres=cartes(p,mat,fiches,url,matlabel)
-    if not chapitres:return h
+    mat_index=ALIASES.get(mat,mat)
+    plus=complements(p,mat_index,url)
+    ajoute=(serie_page(p),mat_index) in BANQUES_AJOUTEES
+    if not chapitres and not (ajoute and plus):return h
+    if ajoute:
+        if mat_index=='maths':
+            # Remplacer l'ancien lien texte par la carte, sans doublon.
+            legacy=escape(url(p,'fiches/l/maths/index.html')).removesuffix('index.html')
+            h=re.sub(r'<p(?: [^>]*)?><a href="'+re.escape(legacy)+r'(?:index\.html)?">Fiches de mathématiques des séries littéraires</a></p>','',h,count=1)
+        chapitres+=plus
     h=re.sub(r'<body(?: class="matiere-modele")?>',lambda x:marque(ressources(p,url))+x[0],h,count=1)
     debut_js='/* début cartes révision */'
     fin_js='/* fin cartes révision */'
@@ -176,7 +202,7 @@ def inserer(h,p,mat,fiches,url,matlabel):
           '<button class="tab t-ann on" data-revision-mode="annales" type="button" aria-pressed="true">📄 Annales du Bac</button>'
           '<button class="tab t-fic" data-revision-mode="fiches" type="button" aria-pressed="false">📚 Fiches de révision</button>'
           '<button class="tab" data-revision-mode="exercices" type="button" aria-pressed="false">✏️ Exercices</button></div>')
-    panel=f'<section class="revision-panel{extra}" aria-label="Fiches de révision" hidden>'+texte+grille(chapitres+complements(p,ALIASES.get(mat,mat),url))+'</section>'
+    panel=f'<section class="revision-panel{extra}" aria-label="Fiches de révision" hidden>'+texte+grille(chapitres+(plus if not ajoute else ''))+'</section>'
     panel+=f'<section class="exercices-ui{extra}" id="exercices" hidden>'+entete_exercices()+entrainement(p,mat,fiches,url)+'</section>'
     controller="""<script>(()=>{const tabs=document.querySelector('.revision-tabs'),panel=document.querySelector('.revision-panel'),ex=document.getElementById('exercices'),ann=document.querySelector('#app,.ann-catalogue');
 if(!tabs||!panel||!ann)return;
