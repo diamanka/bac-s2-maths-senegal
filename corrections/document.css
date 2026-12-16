@@ -67,3 +67,32 @@ html[dir="rtl"].doc-lecture .doc-feuille,.doc-lecture body[dir="rtl"] .doc-feuil
 .doc-lecture body.doc-page .doc-feuille a{color:#174c89;text-decoration:underline}
 .doc-lecture .doc-feuille [style*="position:fixed"],.doc-lecture .nav-pills,.doc-lecture .th-toggle,.doc-lecture .doc-outils,.doc-lecture .sheet-nav{display:none!important}
 @media print{.doc-lecture .doc-feuille-slot{height:auto!important;max-width:none;break-after:page}.doc-lecture .doc-feuille-slot:last-child{break-after:auto}.doc-lecture .doc-feuilles .doc-feuille{width:auto;min-height:0;border:0;padding:0;transform:none!important;break-after:auto}}
+
+/* Le cartouche appartient au corrigé, pas à l'en-tête du site. */
+.doc-lecture .doc-entete-bac{
+  background:#fff;color:#15233a;border:2px solid #263956;break-inside:avoid;
+  border-radius:3px;margin:0 0 1.15rem;font:500 17px/1.35 system-ui,sans-serif;
+  text-align:left;overflow-wrap:anywhere;box-sizing:border-box
+}
+.doc-lecture .doc-bac-ligne{display:grid;grid-template-columns:1fr 1fr}
+.doc-lecture .doc-bac-source,.doc-lecture .doc-bac-meta{padding:.75rem .9rem;min-width:0}
+.doc-lecture .doc-bac-meta{border-inline-start:1px solid #aeb8c9;text-align:right}
+.doc-lecture .doc-bac-label{font-size:15px;letter-spacing:.045em;font-weight:650;color:#384b68}
+.doc-lecture .doc-bac-ligne strong{display:block;font-size:21px;margin:.18rem 0}
+.doc-lecture .doc-bac-code{font-variant-numeric:tabular-nums;margin-top:.18rem}
+.doc-lecture .doc-bac-titre{
+  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.45rem .8rem;
+  padding:.55rem .7rem;border-top:1px solid #aeb8c9;text-align:center;background:#f4f6fb
+}
+.doc-lecture .doc-bac-titre strong{font-size:20px}
+.doc-lecture .doc-bac-non-officiel{
+  padding:.13rem .5rem;border:1px solid #946316;border-radius:4px;
+  color:#533800;background:#fff3d4;font-weight:750
+}
+.doc-lecture .doc-bac-sujet{color:#17447d;text-underline-offset:.14em}
+@media(max-width:520px){
+  .doc-lecture .doc-entete-bac{font-size:23px}
+  .doc-lecture .doc-bac-label{font-size:20px;letter-spacing:.025em}
+  .doc-lecture .doc-bac-ligne strong{font-size:29px}
+  .doc-lecture .doc-bac-titre strong{font-size:26px}
+}

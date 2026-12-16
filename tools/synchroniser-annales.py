@@ -952,27 +952,90 @@ def main():
             else: h=h.replace('<body>',assets(page)+'<body>',1)
         return h
 
-    # Format « document » : tous les corrigés rédigés (pages HTML) reçoivent la même feuille de style
-    # et le même script (lisible sur téléphone, encadré non officiel après le contenu, PDF/impression).
+    # En-tête imprimé : uniquement les corrigés HTML rattachés au catalogue final.
+    # Une ancre délimite une épreuve d’un recueil ; ne jamais y mélanger les sessions.
     doc_pages={Path(q) for q in glob_corriges()}
-    doc_rediges=set()
-    for entries in records.values():
+    doc_entetes=defaultdict(lambda: defaultdict(list))
+    for (serie,matiere),entries in records.items():
         for e in entries:
-            if e.get('cl'):
-                q=e['cl'].split('#')[0]
-                if q.endswith('.html') and not urlsplit(q).scheme:
-                    doc_pages.add(Path(q))
-                    doc_rediges.add(Path(q))
+            link=urlsplit(e.get('cl') or '')
+            if link.scheme or link.netloc or not link.path.endswith('.html'):
+                continue
+            q=Path(link.path)
+            doc_pages.add(q)
+            doc_entetes[q][unquote(link.fragment)].append((serie,matiere,e))
+    titres_pdf={}
+    def titre_pdf(s):
+        # Lecture bornée à l'en-tête de la première page ; aucun OCR deviné.
+        if not s or s not in meta:
+            return ''
+        if s not in titres_pdf:
+            brut=subprocess.run(['pdftotext','-layout','-f','1','-l','1',s,'-'],
+                                 capture_output=True,check=False).stdout.decode(errors='replace')
+            haut='\n'.join(brut.splitlines()[:12])
+            titres_pdf[s]=haut if re.search(r'OFFICE DU BACCALAUR[ÉE]AT',haut,re.I) else ''
+        return titres_pdf[s]
+    def champ_pdf(e, kind):
+        haut=titre_pdf(e.get('s'))
+        if kind=='code':
+            y=str(e.get('y',''))
+            # Anciens sujets : « 09 G 24 A 01 ». L’année doit correspondre.
+            if not re.fullmatch(r'(?:19|20)[0-9]{2}',y):
+                return None
+            trouvés={re.sub(r'[ \t]+',' ',c) for c in re.findall(
+                rf'(?<![A-Z0-9])(?:{y}|{y[-2:]})[ \t]+G[ \t]*[0-9]{{2}}[ \t]+[A-Z][ \t]*[0-9]{{2}}(?![A-Z0-9])',haut)}
+            return next(iter(trouvés)) if len(trouvés)==1 else None
+        groupes=set(re.findall(r'[EÉ]preuve[ \t]+du[ \t]+([12])(?:er|ère|e|ème|eme)[ \t]+groupe',haut,re.I))
+        return GROUP[int(next(iter(groupes)))] if len(groupes)==1 else None
+    def entetes_doc(page):
+        result={}
+        for ancre, lignes in doc_entetes.get(page,{}).items():
+            # Les séries sont les rattachements du site, pas un coefficient ni
+            # une extrapolation aux séries voisines à partir d’un nom de fichier.
+            def serie_affichee(s,e):
+                variante=re.fullmatch(r'Séries? : (S1A|S2A)',e.get('series_note',''))
+                return variante[1] if s=='s1a-s2a' and variante else label(s)
+            d=dict(series=list(dict.fromkeys(serie_affichee(s,e) for s,_,e in sorted(lignes,key=lambda r:r[0]))))
+            for nom, valeurs in (
+                ('matiere',{matlabel(m) for _,m,_ in lignes}),
+                ('annee',{e.get('y') for _,_,e in lignes}),
+                ('groupe',{GROUP.get(e.get('g')) if e.get('g') else champ_pdf(e,'groupe') for _,_,e in lignes}),
+            ):
+                if len(valeurs)==1 and (valeur:=next(iter(valeurs))):
+                    d[nom]=valeur
+            sujets={e.get('s') for _,_,e in lignes if e.get('s')}
+            def code_fiable(e):
+                cs=meta.get(e.get('s'),(None,[]))[1]
+                candidat=e.get('code') or (cs[0] if len(cs)==1 else champ_pdf(e,'code'))
+                if candidat and re.fullmatch(r'[A-Z0-9][A-Z0-9 -]{4,36}',candidat,re.I):
+                    return candidat
+                return None
+            codes={code_fiable(e) for _,_,e in lignes}
+            if len(codes)==1 and (code:=next(iter(codes))):
+                d['code']=code
+            # Ne pas choisir arbitrairement un énoncé lorsque l'URL est partagée
+            # entre des fichiers différents. Les liens préexistants sont conservés.
+            if len(sujets)==1:
+                sujet=next(iter(sujets))
+                u=urlsplit(sujet)
+                if not u.scheme and not u.netloc and u.path.endswith('.pdf'):
+                    d['sujet']=url(page,sujet)
+            result[ancre]=d
+        return result
     for q in sorted(doc_pages):
         if not q.is_file() or q.name.startswith('Index-'): continue
         h=read(q)
-        css=url(q,'corrections/document.css?v=317'); js=url(q,'corrections/document.js?v=317')
+        css=url(q,'corrections/document.css?v=318'); js=url(q,'corrections/document.js?v=318')
         av=h
         h,ncss=re.subn(r'''(href=["'])[^"']*\bdocument\.css(?:\?[^"']*)?(?=["'])''',lambda m:m[1]+css,h,count=1)
         h,njs=re.subn(r'''(src=["'])[^"']*\bdocument\.js(?:\?[^"']*)?(?=["'])''',lambda m:m[1]+js,h,count=1)
         tags=('' if ncss else f'<link rel="stylesheet" href="{css}">')+('' if njs else f'<script defer src="{js}"></script>')
-        if q in doc_rediges and 'name="annales-corrige-redige"' not in h:
-            tags+='<meta name="annales-corrige-redige" content="1">'
+        h=re.sub(r'<script type="application/json" id="annales-entetes">.*?</script>', '', h, count=1, flags=re.S)
+        if q in doc_entetes:
+            if 'name="annales-corrige-redige"' not in h:
+                tags+='<meta name="annales-corrige-redige" content="1">'
+            donnees=json.dumps(entetes_doc(q),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+            tags+=f'<script type="application/json" id="annales-entetes">{donnees}</script>'
         if not tags:
             if h!=av:write(q,h)
             continue

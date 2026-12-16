@@ -140,6 +140,57 @@ if(new URLSearchParams(location.search).get('lecture')==='document'||document.qu
     }
   }
   isoler();
+  function poserEntetes(){
+    var metadonnees=document.getElementById('annales-entetes');
+    if(!metadonnees)return;
+    var index,id;
+    try{index=JSON.parse(metadonnees.textContent);id=decodeURIComponent(location.hash.slice(1))}catch{return}
+    function ajoute(parent,tag,classe,texte){
+      var n=document.createElement(tag);if(classe)n.className=classe;
+      if(texte)n.textContent=texte;parent.appendChild(n);return n;
+    }
+    function fabrique(d){
+      var boite=document.createElement('div');boite.className='doc-entete-bac';
+      boite.dir='ltr';boite.lang='fr';boite.setAttribute('role','group');
+      boite.setAttribute('aria-label','Références de l’épreuve');
+      var ligne=ajoute(boite,'div','doc-bac-ligne');
+      var src=ajoute(ligne,'div','doc-bac-source');
+      ajoute(src,'div','doc-bac-label','Sujet de référence');
+      ajoute(src,'strong',null,'Office du Baccalauréat');
+      ajoute(src,'div',null,'Baccalauréat du Sénégal');
+      var ref=ajoute(ligne,'div','doc-bac-meta');
+      ajoute(ref,'div','doc-bac-label',d.series.length===1?'Série':'Séries');
+      ajoute(ref,'strong','doc-bac-series',d.series.join(' · '));
+      var session=[d.annee,d.groupe].filter(Boolean).join(' · ');
+      if(session)ajoute(ref,'div',null,session);
+      if(d.code)ajoute(ref,'div','doc-bac-code','Code : '+d.code);
+      var titre=ajoute(boite,'div','doc-bac-titre');
+      if(d.matiere)ajoute(titre,'strong',null,d.matiere);
+      ajoute(titre,'span','doc-bac-non-officiel','Corrigé non officiel');
+      if(d.sujet){
+        var a=ajoute(titre,'a','doc-bac-sujet','Voir le sujet original');
+        a.href=d.sujet;a.target='_blank';a.rel='noopener';
+      }
+      return boite;
+    }
+    var aLaCle=function(k){return Object.prototype.hasOwnProperty.call(index,k)};
+    if(id&&aLaCle(id)){
+      main.insertBefore(fabrique(index[id]),main.firstChild);
+    }else if(aLaCle('')){
+      main.insertBefore(fabrique(index['']),main.firstChild);
+    }else{
+      // En accès direct à un recueil, chaque section reçoit sa propre référence.
+      Object.keys(index).forEach(function(k){
+        var cible=document.getElementById(k);
+        if(cible&&main.contains(cible)){
+          var entete=fabrique(index[k]);
+          if(cible.matches('section,article'))cible.prepend(entete);
+          else cible.before(entete);
+        }
+      });
+    }
+  }
+  poserEntetes();
   var sources=[].slice.call(main.childNodes);
   main.appendChild(wrap);
   var page=null;
@@ -202,7 +253,7 @@ if(new URLSearchParams(location.search).get('lecture')==='document'||document.qu
     var hauteurUtilisable=hauteur-2*marge;
     groupes.forEach(function(bloc,i){
       // Mesurer avec le bloc suivant pour ne pas isoler un titre au bas d’une feuille.
-      var titre=bloc.n.nodeType===1&&/^H[1-6]$/.test(bloc.n.tagName);
+      var titre=bloc.n.nodeType===1&&bloc.n.matches('h1,h2,h3,h4,h5,h6,.doc-entete-bac');
       var avant=page&&page.childNodes.length>0;
       attache(bloc);
       var parent=bloc.n.parentNode;
