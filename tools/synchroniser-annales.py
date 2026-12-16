@@ -28,6 +28,28 @@ MAT = dict(maths='Mathématiques', physique='Sciences physiques', svt='SVT',
            'transformation-conservation-agroalimentaire':'Transformation et conservation agroalimentaire',
            'connaissance-du-monde':'Connaissance du monde', 'technique-labo':'Technique du laboratoire de chimie',
            'cmc':'Connaissance du monde contemporain'})
+# Priorités d’affichage par série ; le reste conserve son ordre habituel.
+MATIERES_EN_TETE = {
+    's1': ('maths', 'physique', 'svt'),
+    's2': ('maths', 'physique', 'svt'),
+    'l1': ('histoire-geographie', 'philosophie', 'francais'),
+    'l2': ('histoire-geographie', 'philosophie', 'francais'),
+}
+
+def ordre_matiere(serie, matiere):
+    ordre = MATIERES_EN_TETE.get(serie, ())
+    return ordre.index(matiere) if matiere in ordre else len(ordre)
+
+def ordonner_tuiles(h, serie):
+    # Ne déplacer que les tuiles de la grille, sans retoucher leurs liens ni leurs libellés.
+    grille = re.compile(r'(<div class="grid">)(.*?)(</div>)', re.S)
+    tuile = re.compile(r'<a class="ch" href="([^"]+)">.*?</a>', re.S)
+    def trier(m):
+        liens = iter(sorted(tuile.finditer(m[2]),
+                            key=lambda a: ordre_matiere(serie, a[1].removesuffix('/'))))
+        return m[1]+tuile.sub(lambda _: next(liens)[0], m[2])+m[3]
+    return grille.sub(trier, h, count=1)
+
 GROUP = {1:'1er groupe', 2:'2e groupe', 3:'Remplacement – 1er groupe', 4:'Remplacement – 2e groupe', 0:'Groupe non indiqué'}
 FILTERS = [('1','1er groupe'),('2','2e groupe'),('r','Remplacement'),('0','Groupe non indiqué')]
 DOC = re.compile(r'(20\d{2})G[A-Z]{1,5}\d{2}(?:[NR][AB]|[AB][NR])\d{4}')
@@ -965,7 +987,7 @@ def main():
                         e={k:v for k,v in e.items() if k!='cl'}
                 item.setdefault('alternatives',[]).append(e)
             return sorted(result+list(archived.values()),key=lambda e:(-e['y'],e['g'],not bool(e.get('s') or e.get('scan')),e.get('code',''),e.get('s',''),e.get('c',''),e.get('cl','')))
-        for s,m in sorted(buckets,key=lambda x:(list(SER).index(x[0]) if x[0] in SER else len(SER),x[0],x[1]!='maths',matlabel(x[1]),x[1])):
+        for s,m in sorted(buckets,key=lambda x:(list(SER).index(x[0]) if x[0] in SER else len(SER),x[0],ordre_matiere(*x),x[1]!='maths',matlabel(x[1]),x[1])):
             if not buckets[s,m]: continue
             rows=[]
             entries=visible_entries(buckets[s,m])
@@ -1098,6 +1120,9 @@ def main():
                 if not n and (s,m) in pages_matiere:
                     tile=f'<a class="ch" href="{target}"><b>{escape(matlabel(m))}</b><small>{caption}</small></a>'
                     h=re.sub(r'(</div>\s*</main>)',lambda q:tile+'\n'+q[1],h,count=1)
+
+        if s in MATIERES_EN_TETE:
+            h=ordonner_tuiles(h,s)
 
         if s in ('s3','s4-s5','s1a-s2a','lar','la'):
             debut='<!-- Début accès matières communes -->'; fin='<!-- Fin accès matières communes -->'
