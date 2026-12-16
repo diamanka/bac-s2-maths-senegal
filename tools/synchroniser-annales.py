@@ -1055,6 +1055,22 @@ def main():
         if not Path(f'{s}/index.html').exists(): back='../../techniques/'
         write(p,page(p,f'Annales du Bac – {label(s)}','Sujets et corrigés par matière, du plus récent au plus ancien.',f'<p><a class="back" href="{back}">← Retour aux matières</a> · <a class="back" href="../../annees/">Index par année</a></p>'+cards(p,buckets)))
 
+    # Ces tuiles ouvrent une matière, pas le catalogue de la série à une ancre.
+    # Les pages dédiées reprennent exactement les mêmes entrées que les index.
+    pages_matiere = {}
+    for serie, matiere in (('l1', 'italien'), ('l1', 'russe')):
+        key = (serie, matiere)
+        entries = panel.get(serie, {}).get(key)
+        if not entries:
+            continue
+        p = f'{serie}/{matiere}/index.html'
+        pages_matiere[key] = p
+        nav = ('<p><a class="back" href="../">← Retour aux matières</a> · '
+               '<a class="back" href="../../annees/">Index par année</a></p>')
+        write(p, page(p, f'Annales du Bac {label(serie)} – {matlabel(matiere)}',
+                      'Baccalauréat du Sénégal · sujets et corrigés par groupe',
+                      nav + cards(p, {key: entries})))
+
     for p in [Path(f'{s}/index.html') for s in panel]+list(Path('techniques').glob('*/index.html')):
         if not p.is_file(): continue
         s=p.parent.name
@@ -1074,11 +1090,12 @@ def main():
                 if not years: continue
                 period=f'en {years[0]}' if len(years)==1 else f'de {years[0]} à {years[-1]}'
                 caption=escape(f"Annales {period} : sujets et corrigés lorsqu'ils existent.",quote=False)
-                target=f'{href}#{m}'
-                anchors=rf'{re.escape(m)}/|{re.escape(target)}'
-                pattern=rf'(<a class="ch" href="(?:{anchors})"><b>[^<]+</b><small>)[^<]*(</small></a>)'
-                h,n=re.subn(pattern,lambda q:q[1]+caption+q[2],h,count=1)
-                if not n and s=='l1' and m in ('italien','russe'):
+                catalogue_target=f'{href}#{m}'
+                target=f'{m}/' if (s,m) in pages_matiere else catalogue_target
+                anchors=rf'{re.escape(m)}/|{re.escape(catalogue_target)}'
+                pattern=rf'(<a class="ch" href=")((?:{anchors}))("><b>[^<]+</b><small>)[^<]*(</small></a>)'
+                h,n=re.subn(pattern,lambda q:q[1]+(target if (s,m) in pages_matiere else q[2])+q[3]+caption+q[4],h,count=1)
+                if not n and (s,m) in pages_matiere:
                     tile=f'<a class="ch" href="{target}"><b>{escape(matlabel(m))}</b><small>{caption}</small></a>'
                     h=re.sub(r'(</div>\s*</main>)',lambda q:tile+'\n'+q[1],h,count=1)
 
@@ -1149,8 +1166,10 @@ def main():
     search_index='recherche/search-index.json'
     if Path(search_index).is_file():
         other=[]
+        dedicated_search={p.removesuffix('index.html') for p in pages_matiere.values()}
         for item in json.loads(read(search_index)):
             address=item.get('u','')
+            if address in dedicated_search and re.search(r' — Annales L',item.get('t','')):continue
             if re.fullmatch(r'annales-par-serie/[^/]+/(?:index\.html)?#[^#]+',address):continue
             if re.fullmatch(r'annees/\d{4}/(?:index\.html)?(?:#[^#]+)?',address) and re.search(r' · .* — Bac \d{4}$',item.get('t','')):continue
             other.append(item)
@@ -1161,7 +1180,8 @@ def main():
                 if series=='lar':slug+=' la l-ar'
                 if series=='l1':slug+=' l1 l1a l1b'
                 results.append(dict(t=f'{matlabel(matter)} — Annales {label(series)}',
-                                    u=f'annales-par-serie/{series}/#{matter}',k=f'{slug} annales sujets corrigés bac'))
+                                    u=pages_matiere.get((series,matter),f'annales-par-serie/{series}/#{matter}').removesuffix('index.html'),
+                                    k=f'{slug} annales sujets corrigés bac'))
         for y,entries in sorted(year_index.items(),reverse=True):
             for series,matter in sorted({k for k,_ in entries}):
                 slug=f'{series} {label(series).lower()} {matlabel(matter).lower()}'
