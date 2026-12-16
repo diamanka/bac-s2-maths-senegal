@@ -73,7 +73,7 @@ def inserer(h,p,mat,fiches,url,matlabel):
     h=re.sub(re.escape(DEBUT)+r'.*?'+re.escape(FIN),'',h,flags=re.S)
     chapitres=cartes(p,mat,fiches,url,matlabel)
     if not chapitres:return h
-    h=h.replace('<body>',marque(ressources(p,url))+'<body>',1)
+    h=re.sub(r'<body(?: class="matiere-modele")?>',lambda x:marque(ressources(p,url))+x[0],h,count=1)
     debut_js='/* début cartes révision */'
     fin_js='/* fin cartes révision */'
     h=re.sub(re.escape(debut_js)+r'.*?'+re.escape(fin_js),'',h,flags=re.S)
@@ -113,11 +113,43 @@ function change(mode){const f=mode==='fiches';panel.hidden=!f;ann.classList.togg
 tabs.addEventListener('click',e=>{const b=e.target.closest('button[data-revision-mode]');if(b)change(b.dataset.revisionMode)});
 if(new URLSearchParams(location.search).get('vue')==='fiches')change('fiches');})();</script>"""
     if full:
+        # Ces anciens gabarits impriment parfois un onglet Annales seul.
+        # La rangée commune le remplace, sans retirer le panneau Annales.
+        single='[["ann","📄 Annales du Bac"]].map'
+        h=''.join(line for line in h.splitlines(keepends=True)
+                  if not (single in line and "h+='<div class=" in line))
         return re.sub(r'<main\b[^>]*\bid="app"[^>]*>',lambda m:marque(menu+panel)+m[0],h,count=1).replace('</body>',marque(controller)+'</body>',1)
     trigger='<div class="ann-ui ann-catalogue">'
     if trigger in h:
         return h.replace(trigger,marque(menu+panel)+trigger,1).replace('</body>',marque(controller)+'</body>',1)
     return h
+
+def unifier_tete(h,p,serie,url,label):
+    debut='<!-- Début en-tête matière commun -->'
+    fin='<!-- Fin en-tête matière commun -->'
+    h=re.sub(re.escape(debut)+r'.*?'+re.escape(fin),'',h,flags=re.S)
+    h=re.sub(r'<body(?: class="matiere-modele")?>','<body class="matiere-modele">',h,count=1)
+    style=f'<link rel="stylesheet" href="{escape(url(p,"annales-matiere-ui.css?v=1"))}">'
+    # Conserver les liens spécialisés un peu plus bas, après le contenu.
+    # Écarter seulement le retour redondant de l'ancien bandeau.
+    legacy=r'<p class="lien-index"[^>]*>.*?</p>'
+    old=re.search(legacy,h,re.S)
+    if old:
+        links=re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',old[0],re.S)
+        extra=['<a href="'+escape(href,quote=True)+'">'+txt+'</a>'
+               for href,txt in links if 'Toutes les matières' not in txt]
+        h=re.sub(legacy,'',h,count=1,flags=re.S)
+        if extra:
+            nav='<p class="matiere-raccourcis">'+' · '.join(extra)+'</p>'
+            h=h.replace('</main>','</main>'+nav,1)
+    if serie=='lar':
+        retour='la/l-ar/index.html'
+    else:
+        retour=f'{serie}/index.html'
+        if not Path(retour).is_file():retour=f'annales-par-serie/{serie}/index.html'
+    nav=(f'<nav class="matiere-retour" aria-label="Retour à la série">'
+         f'<a href="{escape(url(p,retour))}">← Matières de la série {escape(label(serie))}</a></nav>')
+    return h.replace('<body class="matiere-modele">',debut+style+fin+'<body class="matiere-modele">',1).replace('</header>','</header>'+debut+nav+fin,1)
 
 def publier(fiches,panel,page,write,url,matlabel,label):
     hub='fiches/revision/index.html'

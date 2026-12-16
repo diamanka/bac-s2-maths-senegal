@@ -999,6 +999,7 @@ def main():
         if 'id="pt-ann"' in h:
             h=re.sub(r"^  h\+='<div class=\"secs\"'?.*?\[\[\"ann\",\"📄 Annales du Bac\"\]\]\.map.*?\n",'',h,flags=re.M)
         h=revision['inserer'](h,p,m,fiches,url,matlabel)
+        h=revision['unifier_tete'](h,p,s,url,label)
         write(p,with_assets(p,h))
 
     css=re.search(r'<style>(.*?)</style>',read('annees/index.html'),re.S)[1]
@@ -1140,12 +1141,12 @@ def main():
             continue
         p = f'{serie}/{matiere}/index.html'
         pages_matiere[key] = p
-        nav = ('<p><a class="back" href="../">← Retour aux matières</a> · '
-               '<a class="back" href="../../annees/">Index par année</a></p>')
+        nav = '<p class="matiere-raccourcis"><a href="../../annees/">Index par année</a></p>'
         content=page(p, f'Annales du Bac {label(serie)} – {matlabel(matiere)}',
                      'Baccalauréat du Sénégal · sujets et corrigés par groupe',
-                     nav + cards(p, {key: entries}, revision_lien=False))
-        write(p,revision['inserer'](content,p,matiere,fiches,url,matlabel))
+                     cards(p, {key: entries}, revision_lien=False) + nav)
+        content=revision['inserer'](content,p,matiere,fiches,url,matlabel)
+        write(p,revision['unifier_tete'](content,p,serie,url,label))
 
     for p in [Path(f'{s}/index.html') for s in panel]+list(Path('techniques').glob('*/index.html')):
         if not p.is_file(): continue

@@ -1,0 +1,15 @@
+/* Même en-tête de navigation et même rythme que sur Maths S2. */
+body.matiere-modele{margin:0;font:17px/1.5 "Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.matiere-modele>header h1{margin:0;font-size:1.25rem;padding-right:2.5rem;overflow-wrap:anywhere}
+.matiere-modele>header p{margin:4px 0 0;font-size:.9rem;opacity:.9}
+.matiere-modele>main{width:100%;max-width:760px;margin:0 auto;padding:16px}
+.matiere-modele>.matiere-retour{box-sizing:border-box;max-width:760px;margin:0 auto;padding:4px 16px 0}
+.matiere-modele>.matiere-retour>a{display:inline-flex;align-items:center;gap:8px;margin:0;padding:11px 18px;min-height:44px;border:0;border-radius:12px;background:#1b5fc4;color:#fff;font:inherit;font-weight:700;font-size:1.1rem;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18)}
+.matiere-modele>.matiere-retour>a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.matiere-modele .hub-back,.matiere-modele #pt-top:empty,.matiere-modele #pt-top>a.back,.matiere-modele #app>a.back[href="../"],.matiere-modele #app>a.back[href="../../"]{display:none!important}
+.matiere-modele .matiere-raccourcis{max-width:760px;margin:0 auto;padding:0 16px 24px;font-size:.9rem}
+.matiere-modele :is(.revision-tabs,.secs:has(>#pt-fic),.tabs:has(>#bt-fic),.pt-tabs:has(>#pt-fic),.secs:has(>[data-s="fic"])){gap:8px;margin:0 0 14px;flex-wrap:nowrap}
+.matiere-modele>.revision-tabs.fiche-navigation{max-width:760px;padding:0 16px;margin:16px auto 0!important}
+.matiere-modele>.revision-panel.fiche-navigation{max-width:760px;margin:14px auto;padding-inline:16px}
+.matiere-modele .ann-ui .ann-tabs{margin-top:0}
+.matiere-modele .ann-ui .ann-grid{grid-auto-rows:minmax(0,auto)}
