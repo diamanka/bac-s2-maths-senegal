@@ -299,6 +299,304 @@
           "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
         }
       ]
+    },
+    {
+      "id": "lar-logarithmes-exponentielles",
+      "titre": "Logarithmes et exponentielles : résoudre une équation",
+      "objectif": "Identifier la base, fixer le domaine de définition et vérifier les solutions dans l’égalité de départ.",
+      "series": [
+        "lar"
+      ],
+      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels cités, avec des exemples originaux.",
+      "sections": [
+        {
+          "titre": "Comprendre la relation entre puissance et logarithme",
+          "paragraphes": [
+            "Pour une base a strictement positive et différente de 1, logₐ(t) est l’exposant auquel on doit élever a pour obtenir t. On écrit logₐ(t) = u si et seulement si aᵘ = t, avec t > 0. En particulier, log₂(8) = 3 car 2³ = 8 ; log₂(1/4) = −2 car 2⁻² = 1/4. En arabe, le logarithme est اللوغاريتم, la base الأساس et le domaine de définition مجموعة التعريف.",
+            "Les équations ne travaillent pas toutes en base 10 : ln désigne le logarithme de base e, et une base explicitement écrite reste celle de l’exercice. La base et l’argument jouent des rôles différents : dans logₓ(81) = 4, la base inconnue impose x > 0 et x ≠ 1. L’équation devient x⁴ = 81. Des deux solutions réelles 3 et −3, seule 3 est admissible."
+          ]
+        },
+        {
+          "titre": "Déterminer les valeurs admissibles avant le calcul",
+          "paragraphes": [
+            "À droite du symbole log, chaque argument doit être strictement positif. Dans log₁₀(x − 1) + log₁₀(x + 2), il faut x − 1 > 0 et x + 2 > 0, donc x > 1. Le produit (x − 1)(x + 2) peut aussi être positif lorsque x < −2, mais dans cet intervalle les deux logarithmes de départ sont indéfinis. Établissez les contraintes avant de regrouper les logarithmes.",
+            "Ce que montre la figure : le graphe de log₂ commence à droite de zéro et rencontre l’axe horizontal en x = 1. Il peut prendre des valeurs négatives : log₂(1/2) = −1. C’est l’argument qui doit rester positif, pas le résultat du logarithme."
+          ]
+        },
+        {
+          "titre": "Somme, différence et vérification",
+          "paragraphes": [
+            "Pour A > 0 et B > 0, logₐ(A) + logₐ(B) = logₐ(AB) et logₐ(A) − logₐ(B) = logₐ(A/B). Il n’existe pas de règle logₐ(A + B) = logₐ(A) + logₐ(B). Exemple : log₁₀(x − 1) + log₁₀(x + 2) = 1. Sur x > 1, cela donne (x − 1)(x + 2) = 10, soit (x − 3)(x + 4) = 0. La racine −4 est exclue ; x = 3 donne bien deux arguments positifs, 2 et 5, dont le produit vaut 10.",
+            "Avec une différence, le quotient est dans le même ordre : log₂(x + 2) − log₂(x − 1) = 2 devient (x + 2)/(x − 1) = 4 sur x > 1. L’équation linéaire x + 2 = 4x − 4 donne x = 2. Vérification : log₂(4) − log₂(1) = 2 − 0 = 2."
+          ]
+        },
+        {
+          "titre": "Réduire une équation exponentielle à des exposants",
+          "paragraphes": [
+            "Pour a > 0, a ≠ 1, la fonction x ↦ aˣ est strictement monotone : deux puissances de même base sont égales exactement quand leurs exposants sont égaux. Par exemple, 4ˣ⁻¹ = 8 devient 2²⁽ˣ⁻¹⁾ = 2³, donc 2(x − 1) = 3 et x = 5/2. Si les deux bases diffèrent mais partagent le même exposant, on peut d’abord factoriser : 3ˣ × 2ˣ = 6ˣ. On ne peut pas faire la même chose dans une somme.",
+            "Si on ne peut pas reconnaître la puissance, on peut utiliser x = ln(b)/ln(a) pour aˣ = b, avec b > 0 et a ≠ 1. Par exemple 2ˣ = 7 admet la solution exacte ln(7)/ln(2). Pour une inégalité et une base entre 0 et 1, la fonction est décroissante et renverse l’ordre. Le sujet 2024 mêle lois des logarithmes et équations exponentielles ; les sujets 2025 et 2026 permettent de retravailler les conditions d’existence."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "graphe",
+        "titre": "La fonction log₂ : l’argument reste positif",
+        "abscisse": "Argument t",
+        "ordonnee": "log₂(t)",
+        "points": [
+          [
+            0.25,
+            -2
+          ],
+          [
+            0.5,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1.414214,
+            0.5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2.828427,
+            1.5
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5.656854,
+            2.5
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        "legende": "La courbe est représentée sur quelques points calculés, reliés pour faciliter la lecture. Elle ne s’arrête pas à t = 0,25 et ne touche jamais l’axe vertical t = 0."
+      },
+      "exercice": "Résoudre dans ℝ : a) log₂(x − 2) + log₂(x + 1) = 2 ; b) 9ˣ⁺¹ = 27. Donner les conditions de a) et justifier le rejet éventuel.",
+      "reponse": "a) Il faut x > 2. Le produit (x − 2)(x + 1) vaut 4, donc x² − x − 6 = 0, soit (x − 3)(x + 2) = 0. On retient 3, car −2 est hors domaine. À x = 3 les arguments sont 1 et 4, donc la somme vaut 2. b) Les deux membres s’écrivent en base 3 : 3²⁽ˣ⁺¹⁾ = 3³, d’où 2(x + 1) = 3 et x = 1/2.",
+      "revision": {
+        "prerequis": "Manipuler les puissances, résoudre une inégalité simple et factoriser un trinôme.",
+        "au_bac": "Écrivez le domaine avant le regroupement, puis concluez avec les seules solutions admissibles.",
+        "verifier": "Pourquoi log₂(x − 1) + log₂(x + 1) = log₂(x² − 1) ne permet-elle pas d’accepter x = −2 ?",
+        "explication": "Le produit vaut 3, mais les deux arguments de départ valent −3 et −1. L’égalité de transformation n’est vraie que sur x > 1."
+      },
+      "references": [
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2024/07/maths-l-ar-1er-gr.pdf"
+        },
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+        },
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
+        },
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 2e groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/Maths-L-AR-2e-gr-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lar-suites-geometriques",
+      "titre": "Suites géométriques : coefficients, taux et écarts",
+      "objectif": "Passer d’une variation en pourcentage à une suite géométrique.",
+      "series": [
+        "lar"
+      ],
+      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels cités, avec des exemples originaux.",
+      "sections": [
+        {
+          "titre": "Reconnaître un facteur multiplicatif fixe",
+          "paragraphes": [
+            "Dans une suite géométrique (متتالية هندسية), le terme suivant est toujours obtenu en multipliant le terme courant par une même raison q : uₙ₊₁ = q × uₙ. On compare donc les quotients successifs lorsque les termes sont non nuls. Dans 200, 160, 128, les différences ne sont pas constantes, mais 160/200 = 128/160 = 0,8. La diminution porte chaque fois sur le terme courant, et non sur la valeur initiale.",
+            "Une hausse de 15 % correspond à q = 1 + 15/100 = 1,15 ; une baisse de 15 % à q = 0,85. Une hausse de 20 % suivie d’une baisse de 20 % donne 1,20 × 0,80 = 0,96 : on ne revient pas au départ. Deux hausses de 10 % donnent un facteur 1,21, pas 1,20."
+          ]
+        },
+        {
+          "titre": "Exprimer un terme et retrouver la raison",
+          "paragraphes": [
+            "Au rang 0, uₙ = u₀ × qⁿ. Au rang 1, uₙ = u₁ × qⁿ⁻¹. La différence des rangs compte les passages : de u₂ à u₅ il y en a trois, donc u₅ = u₂ q³. Pour u₂ = 18, u₅ = 144 et q > 0, on a q³ = 8 puis q = 2. Si la puissance est paire et que le signe de q n’est pas fixé, il faut étudier le signe au lieu de choisir automatiquement la racine positive.",
+            "Dans une consommation qui vaut 200 unités au départ et baisse de 20 % par période, uₙ = 200 × 0,8ⁿ. Au rang 3, elle vaut 102,4. Si on cherche quand elle passe sous 100, on constate que u₃ = 102,4 et u₄ = 81,92 ; la suite étant décroissante et les montants positifs, le premier passage est au rang 4. On compare les deux rangs voisins ; une valeur décimale du rang ne correspond pas à une période terminée."
+          ]
+        },
+        {
+          "titre": "Recentrer une suite définie par multiplication puis addition",
+          "paragraphes": [
+            "Si uₙ₊₁ = a uₙ + b, le terme ajouté b empêche en général la suite u d’être géométrique. Cherchez une valeur d’équilibre L qui ne change pas dans la règle : L = aL + b. Si a ≠ 1, L = b/(1 − a). Pour vₙ = uₙ − L, on obtient vₙ₊₁ = a uₙ + b − L = a(uₙ − L) = a vₙ, car b = (1 − a)L.",
+            "Exemple original : u₀ = 240 et uₙ₊₁ = 0,8uₙ + 30. L = 150 et v₀ = 90, donc uₙ = 150 + 90 × 0,8ⁿ. À chaque étape, c’est l’écart à 150 qui baisse de 20 %, pas uₙ. Comme 0 < 0,8 < 1, l’écart positif tend vers zéro et uₙ s’approche de 150 par valeurs supérieures. Si u₀ < L dans ce même modèle, l’écart est négatif mais sa valeur absolue diminue : la suite s’approche alors de L par valeurs inférieures."
+          ]
+        },
+        {
+          "titre": "Ne pas confondre terme, somme et modèle observé",
+          "paragraphes": [
+            "Pour q ≠ 1, la somme des n premiers termes à partir de u₀ vaut u₀(1 − qⁿ)/(1 − q). On l’obtient en soustrayant qS de S : les termes intermédiaires s’annulent. Pour q = 1, la somme est n × u₀. Par exemple, quatre termes 3, 6, 12, 24 totalisent 45 ; le quatrième terme seul vaut 24. Cette formule ne s’applique pas directement à uₙ quand uₙ = L + vₙ : dans ce cas, on additionne n copies de L puis les termes vₙ.",
+            "Dans le sujet normal 2024, l’exercice demande de soustraire une valeur fixe pour obtenir une suite géométrique. Le remplacement de la même année demande notamment de retrouver une raison ou le nombre de termes. Dites ce que vous démontrez : un rapport constant pour la suite géométrique, et un écart constant seulement pour une suite arithmétique."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "tableau",
+        "titre": "Observer la valeur et son écart à l’équilibre",
+        "entetes": [
+          "Rang n",
+          "Valeur uₙ",
+          "Écart à 150",
+          "Facteur de l’écart"
+        ],
+        "lignes": [
+          [
+            "0",
+            "240",
+            "90",
+            "Départ"
+          ],
+          [
+            "1",
+            "222",
+            "72",
+            "× 0,8"
+          ],
+          [
+            "2",
+            "207,6",
+            "57,6",
+            "× 0,8"
+          ],
+          [
+            "3",
+            "196,08",
+            "46,08",
+            "× 0,8"
+          ]
+        ],
+        "legende": "Données de l’exemple. La dernière colonne concerne l’écart à l’équilibre ; elle ne décrit pas le quotient entre deux valeurs uₙ."
+      },
+      "exercice": "Soit u₀ = 280 et uₙ₊₁ = 0,75uₙ + 40. Trouver la valeur d’équilibre, calculer u₂ et déterminer le premier rang où uₙ est inférieur à 220.",
+      "reponse": "L = 40/(1 − 0,75) = 160. L’écart initial vaut 120, donc uₙ = 160 + 120 × 0,75ⁿ. u₁ = 250, u₂ = 227,5, et u₃ = 210,625. La suite est décroissante car l’écart positif est multiplié par 0,75. Le premier rang est 3, puisque 227,5 ≥ 220 et 210,625 < 220.",
+      "revision": {
+        "prerequis": "Multiplier par un coefficient, calculer une puissance et comparer deux termes.",
+        "au_bac": "Si une constante est ajoutée à chaque étape, testez un changement de suite avant de parler de raison géométrique.",
+        "verifier": "Dans uₙ₊₁ = 0,6uₙ + 20, avec u₀ = 30, la suite se rapproche-t-elle de l’équilibre par-dessus ou par-dessous ?",
+        "explication": "L = 50. L’écart u₀ − 50 = −20 reste négatif, mais sa valeur absolue est multipliée par 0,6. La suite monte donc vers 50 par-dessous."
+      },
+      "references": [
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2024/07/maths-l-ar-1er-gr.pdf"
+        },
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2024, remplacement, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2024/10/maths-l-ar-1er-rempl-1er-gr-24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lar-probabilites-sans-remise",
+      "titre": "Probabilités : deux tirages sans remise",
+      "objectif": "Construire un arbre dont les probabilités changent après le premier tirage, puis traiter les chemins dans le bon ordre.",
+      "series": [
+        "lar"
+      ],
+      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels cités, avec des exemples originaux.",
+      "sections": [
+        {
+          "titre": "Reconnaître ce que le tirage change",
+          "paragraphes": [
+            "« Sans remise » (بدون إرجاع) signifie que le premier objet n’est pas remis dans le sac. Le total baisse d’une unité et l’effectif de la couleur obtenue baisse lui aussi d’une unité. Les autres effectifs restent identiques. Ainsi, dans un sac de 3 rouges et 2 bleues, après une rouge il reste 2 R et 2 B ; après une bleue il reste 3 R et 1 B. Le tableau ou l’arbre doit distinguer ces deux situations.",
+            "Avec remise, on retrouverait au second tirage le même contenu qu’au premier. Ici, P(bleue au deuxième sachant rouge au premier) = 2/4, et P(bleue au deuxième sachant bleue au premier) = 1/4 ; elles ne sont pas égales. La probabilité conditionnelle (الاحتمال الشرطي) se lit dans le nouvel état du sac, pas dans le sac initial."
+          ]
+        },
+        {
+          "titre": "Multiplier sur un chemin, additionner entre chemins",
+          "paragraphes": [
+            "Pour tracer l’arbre, inscrivez d’abord R : 3/5 et B : 2/5. Puis, depuis R, inscrivez R : 2/4 et B : 2/4 ; depuis B, R : 3/4 et B : 1/4. La somme des probabilités qui partent d’un même nœud doit être 1. Pour suivre un chemin, multipliez : P(R puis B) = 3/5 × 2/4 = 3/10.",
+            "Pour avoir une boule de chaque couleur, on accepte deux chemins distincts : R puis B, et B puis R. Les deux ne peuvent pas se produire ensemble. On additionne donc 3/10 + 3/10 = 3/5. Doubler le premier chemin fonctionne ici par symétrie du dénombrement, mais écrire les deux chemins évite d’étendre cette astuce à un événement qui n’est pas symétrique."
+          ]
+        },
+        {
+          "titre": "Choisir entre liste de chemins et complément",
+          "paragraphes": [
+            "« Deux boules de même couleur » correspond à RR ou BB : P = 3/10 + 1/10 = 2/5. « Deux couleurs différentes » est le complément, d’où 1 − 2/5 = 3/5. « Au moins une bleue » comprend RB, BR et BB ; son complément est RR seul, d’où 7/10. Ne confondez pas « exactement une bleue » et « au moins une bleue » : le premier exclut BB, le second l’inclut.",
+            "Avec trois couleurs, « différentes » se traite souvent plus vite par le complément : additionnez les chemins des trois couleurs identiques, puis retirez ce total de 1. Si l’ordre est explicitement donné, par exemple « une bleue puis une verte », ne rajoutez pas le chemin inverse. Commencez par écrire en toutes lettres les chemins que l’énoncé autorise."
+          ]
+        },
+        {
+          "titre": "Contrôler le résultat sans refaire tout l’arbre",
+          "paragraphes": [
+            "On peut traiter les cinq objets comme distincts. Il y a 5 × 4 = 20 paires ordonnées équiprobables, puisque chaque premier objet a quatre seconds objets possibles. Le chemin R puis B correspond à 3 × 2 = 6 paires, soit 6/20 = 3/10. Le chemin « deux rouges » correspond à 3 × 2 et non 3 × 3 : le même objet ne peut pas être tiré une deuxième fois.",
+            "Le premier groupe 2025 exerce la sélection d’un unique objet selon deux critères ; le second groupe 2026 passe explicitement à deux tirages sans remise et demande notamment un ordre précis puis des couleurs différentes. Le passage de l’un à l’autre consiste à tenir compte du contenu restant avant la seconde sélection."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "tableau",
+        "titre": "Les quatre chemins pour un sac de 3 rouges et 2 bleues",
+        "entetes": [
+          "Chemin",
+          "Probabilité du 1er tirage",
+          "Probabilité du 2e sachant le 1er",
+          "Produit"
+        ],
+        "lignes": [
+          [
+            "R puis R",
+            "3/5",
+            "2/4",
+            "3/10"
+          ],
+          [
+            "R puis B",
+            "3/5",
+            "2/4",
+            "3/10"
+          ],
+          [
+            "B puis R",
+            "2/5",
+            "3/4",
+            "3/10"
+          ],
+          [
+            "B puis B",
+            "2/5",
+            "1/4",
+            "1/10"
+          ]
+        ],
+        "legende": "La troisième colonne correspond à la deuxième branche d’un arbre. Les quatre produits forment une partition des résultats et leur somme vaut 1."
+      },
+      "exercice": "Un sac contient deux rouges, deux vertes et une jaune. On tire deux boules sans remise. Calculer a) P(jaune puis rouge), b) P(deux couleurs différentes), c) P(exactement une jaune).",
+      "reponse": "a) Le chemin jaune puis rouge vaut (1/5)(2/4) = 1/10. b) Le complément de « différentes » donne RR : (2/5)(1/4) = 1/10, VV : 1/10 et JJ : 0. La probabilité cherchée vaut 1 − 2/10 = 4/5. c) « Jaune puis non jaune » vaut (1/5)(4/4) = 1/5 et « non jaune puis jaune » vaut (4/5)(1/4) = 1/5. La somme vaut 2/5.",
+      "revision": {
+        "prerequis": "Lire les probabilités d’un tirage et savoir additionner des fractions.",
+        "au_bac": "Réécrivez l’effectif restant au deuxième tirage ; multipliez le long d’un chemin, additionnez les chemins qui conviennent.",
+        "verifier": "Avec 3 rouges et 2 bleues, la probabilité de tirer deux bleues est-elle 2/5 × 2/5 ?",
+        "explication": "Non. Après la première bleue, il n’en reste qu’une parmi quatre boules, donc le bon produit est 2/5 × 1/4 = 1/10."
+      },
+      "references": [
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+        },
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 2e groupe",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/Maths-L-AR-2e-gr-26.pdf"
+        }
+      ]
     }
   ]
 }
