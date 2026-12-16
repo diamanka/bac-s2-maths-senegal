@@ -234,11 +234,16 @@ def main():
     # les series ou le sujet figure (duplications de sujets communs comprises).
     registered_pages |= {f'corrections/{q.name}' for q in Path('corrections').glob('*.html')
                          if re.search(r'<meta name="code-epreuve" content="[A-Z0-9]+">', read(q))}
+    # Les transcriptions officielles complémentaires restent disponibles sans
+    # écraser le corrigé rédigé déjà rattaché à cette épreuve exacte.
+    references_officielles_html = {item['reference_officielle_html'] for item in nouveaux_rediges
+                                   if item.get('reference_officielle_html')}
+    registered_pages.update(references_officielles_html)
     authored_by_code = {}
     ambiguous_codes = set()
     authored_ids = {}
     for q in sorted(Path('corrections').glob('*.html')):
-        if q.name == 'index.html' or '--' in q.name: continue
+        if q.name == 'index.html' or '--' in q.name or str(q) in references_officielles_html: continue
         hred = read(q)
         codes_red = re.findall(r'<meta name="code-epreuve" content="([A-Z0-9]+)">', hred)
         if not codes_red: continue
@@ -778,6 +783,14 @@ def main():
             for e in entries:
                 if e['y'] != r['annee'] or e['g'] not in (r['groupe'], r.get('groupe_source', r['groupe'])): continue
                 if e.get('s') not in meta or meta[e['s']][0] != r['empreinte']: continue
+                officielle = r.get('reference_officielle_html')
+                if officielle:
+                    assert hashlib.sha256(Path(officielle).read_bytes()).hexdigest() == r['empreinte_reference_officielle_html'], officielle
+                    assert re.search(r'<meta name="code-epreuve" content="' + re.escape(r['code']) + r'">', read(officielle)), officielle
+                    if e.get('cl') == officielle:
+                        e.pop('cl')
+                    doc = dict(href=officielle,label='Transcription du corrigé officiel (HTML)')
+                    if doc not in e.setdefault('documents',[]): e['documents'].append(doc)
                 bareme = r.get('bareme_methodologique')
                 if bareme:
                     # Ce PDF exact donne une méthode et un barème, sans réponse au sujet.
