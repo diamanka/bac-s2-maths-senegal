@@ -1,0 +1,194 @@
+{
+  "informatique-gestion": [
+    {
+      "titre": "STEG — Construire un modèle conceptuel de données",
+      "objectif": "À partir d’une situation de gestion, distinguer les entités, leurs attributs et leurs liens, puis justifier les deux cardinalités d’une association.",
+      "sections": [
+        {
+          "titre": "1. Repérer les objets dont on doit mémoriser les données",
+          "paragraphes": [
+            "Une entité est un type d’objet du domaine étudié : par exemple CLUB ou ADHÉRENT. Un adhérent précis est une occurrence de l’entité ADHÉRENT. Une propriété qui décrit l’objet est un attribut : le nom d’un club n’est pas à lui seul une autre entité.",
+            "L’identifiant distingue sans ambiguïté chaque occurrence. Deux adhérents peuvent porter le même nom : on préfère donc un numéro individuel. Dans un dictionnaire de données, indiquer pour chaque attribut son sens et, si demandé, son type ; par exemple idAdherent (entier, numéro unique), nomAdherent (texte, nom à afficher)."
+          ]
+        },
+        {
+          "titre": "2. Lire les cardinalités dans les deux sens",
+          "paragraphes": [
+            "Relier les entités par un verbe, ici ADHÉRER À. Pour trouver la cardinalité près d’ADHÉRENT, partir d’un seul adhérent et demander à combien de clubs il peut appartenir. Refaire la question en partant d’un seul club. Dans la notation (min,max), 0 est facultatif, 1 impose une occurrence au minimum s’il est à gauche, et N signifie plusieurs possibles s’il est à droite.",
+            "N’introduire une contrainte que si le texte l’impose : « au plus un » donne un maximum de 1 mais ne fixe pas le minimum. On ne décide pas qu’un club a au moins un adhérent si l’énoncé autorise des clubs nouvellement créés et encore vides."
+          ]
+        },
+        {
+          "titre": "3. Exemple travaillé : une inscription unique",
+          "paragraphes": [
+            "Un foyer scolaire gère plusieurs clubs. Chaque adhérent enregistré est inscrit dans exactement un club ; un club peut être créé avant toute inscription, puis accueillir plusieurs adhérents. On retient ADHÉRENT (#idAdherent, nomAdherent) et CLUB (#idClub, nomClub). Le signe # désigne ici l’identifiant.",
+            "L’association ADHÉRER À porte (1,1) du côté ADHÉRENT et (0,N) du côté CLUB. Vérification : un adhérent sans club contredirait la règle ; un club sans adhérent n’y contredit pas. La possibilité d’avoir dix adhérents dans un même club se traduit aussi correctement."
+          ]
+        },
+        {
+          "titre": "4. Erreur fréquente : placer le 1 du mauvais côté",
+          "paragraphes": [
+            "Ne pas demander « combien d’adhérents compte un club ? » pour remplir le nombre près d’ADHÉRENT. Près d’une entité, on part d’une de ses occurrences et on compte combien de fois elle participe à l’association. Une lecture à voix haute dans les deux sens repère l’inversion.",
+            "Au niveau conceptuel, on décrit le domaine étudié : il n’est pas nécessaire d’ajouter une clé étrangère dans une entité à ce stade. Cette implantation relève du modèle de données relationnel si la consigne le demande."
+          ]
+        }
+      ],
+      "exercice": "Une bibliothèque scolaire gère les exemplaires physiques de ses titres. Chaque exemplaire appartient à un seul titre. Le catalogue peut contenir un titre avant l’achat du premier exemplaire et plusieurs exemplaires par titre. Proposer deux entités, deux attributs pour chacune dont un identifiant, le nom de l’association et ses cardinalités.",
+      "reponse": "TITRE (#idTitre, libelleTitre) et EXEMPLAIRE (#idExemplaire, etat). Pour EXEMPLAIRE — EST UN EXEMPLAIRE DE — TITRE : (1,1) du côté EXEMPLAIRE, puisqu’un exemplaire appartient obligatoirement à un seul titre ; (0,N) du côté TITRE, puisque le catalogue accepte zéro exemplaire et que plusieurs sont possibles. Un texte comme « Introduction aux sciences » n’identifie pas un exemplaire physique : plusieurs copies peuvent porter ce titre.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : Informatique de gestion, STEG, 2026, 1er groupe, exercice 2",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/06/Informatique-de-Gestion-1er-gr-STEG.pdf"
+        }
+      ],
+      "figure": {
+        "type": "etapes",
+        "titre": "La même association lue dans les deux sens",
+        "etapes": [
+          {
+            "titre": "ADHÉRENT (1,1)",
+            "texte": "En partant d’un adhérent : un club obligatoire, un seul autorisé."
+          },
+          {
+            "titre": "ADHÉRER À",
+            "texte": "L’association traduit une inscription, pas une simple ressemblance entre les noms."
+          },
+          {
+            "titre": "CLUB (0,N)",
+            "texte": "En partant d’un club : aucun adhérent possible au début, plusieurs possibles ensuite."
+          }
+        ],
+        "legende": "Ce schéma de lecture représente le mini-cas du cours ; les valeurs changent si les règles de gestion changent."
+      },
+      "id": "modele-conceptuel-de-donnees",
+      "series": [
+        "steg"
+      ]
+    }
+  ],
+  "transformation-conservation-agroalimentaire": [
+    {
+      "titre": "S5 — Bilan matière et rendement massique",
+      "objectif": "Tracer le bilan d’un lot, calculer une masse inconnue et distinguer rendement global et récupération d’un constituant.",
+      "sections": [
+        {
+          "titre": "1. Fixer la limite du bilan",
+          "paragraphes": [
+            "Le bilan matière comptabilise la masse qui entre, qui sort et qui varie dans une limite choisie. Cette limite peut englober un appareil, une étape ou l’ensemble d’une transformation. Pour un lot, exprimer toutes les masses en kilogrammes et conserver la même limite pour chaque terme.",
+            "L’écriture complète est : entrées − sorties = variation de la masse présente dans la limite. Sans accumulation nette, les entrées sont égales aux sorties. Dans les sorties, compter produit recherché, coproduits, rejets et, le cas échéant, vapeur ou résidus. « Ne pas négliger » est différent de « masse inconnue »."
+          ]
+        },
+        {
+          "titre": "2. Mesurer un rendement et suivre un constituant",
+          "paragraphes": [
+            "Le rendement massique choisi ici est la masse de produit recherché divisée par la masse de matière première engagée, multipliée par 100. Il faut nommer le produit retenu et la base du calcul : un rendement d’une étape n’a pas forcément la même base que celui de tout le lot.",
+            "Pour un constituant, multiplier la masse du flux par sa fraction massique : 5 % signifie 0,05 kg de constituant par kg de flux. Un bilan sur un constituant fonctionne s’il n’est ni créé ni consommé dans le modèle choisi. Le taux de récupération compare la masse de ce seul constituant dans le produit retenu à celle reçue à l’entrée."
+          ]
+        },
+        {
+          "titre": "3. Exemple travaillé : un lot fictif de 80 kg",
+          "paragraphes": [
+            "Un lot de 80 kg quitte une étape sous forme de 50 kg de produit retenu, 24 kg de coproduit et d’une sortie résiduelle. L’énoncé ne retient aucune accumulation. La masse résiduelle vaut 80 − 50 − 24 = 6 kg. Vérification : 50 + 24 + 6 = 80 kg. Le rendement massique du produit retenu vaut 50/80 × 100 = 62,5 %.",
+            "Si le lot entrant contient 5 % d’un constituant conservé, il en reçoit 80 × 0,05 = 4 kg. S’il y en a 3,2 kg dans le produit retenu, son taux de récupération vaut 3,2/4 × 100 = 80 %. Les 0,8 kg restants se trouvent dans les autres sorties, sans qu’on puisse déterminer leur répartition avec ces seules données."
+          ]
+        },
+        {
+          "titre": "4. Erreur fréquente : prendre la masse totale au mauvais endroit",
+          "paragraphes": [
+            "La teneur d’un constituant dans le produit est (3,2/50) × 100 = 6,4 %, ce qui ne signifie pas que 6,4 % du constituant initial a été récupéré. Les deux questions ont des dénominateurs différents.",
+            "Écrire une phrase et l’unité sous chaque résultat. Un calcul qui donne une sortie inconnue négative invite à rechercher une unité incompatible, une entrée oubliée ou une hypothèse fausse sur l’accumulation. Ce cours traite des bilans sur papier, pas de paramètres de conservation ou de sécurité d’un produit."
+          ]
+        }
+      ],
+      "exercice": "Un lot fictif de 120 kg contient 6 % de matière grasse. Une étape livre 35 kg d’un produit qui contient 18 % de matière grasse ; le reste sort en un seul coproduit. Sans réaction ni accumulation : 1) calculer la masse du coproduit ; 2) trouver le rendement massique du produit ; 3) déterminer le taux de récupération de matière grasse et sa teneur dans le coproduit.",
+      "reponse": "1) 120 − 35 = 85 kg de coproduit. 2) (35/120) × 100 ≈ 29,2 %. 3) Le lot entrant contient 120 × 0,06 = 7,2 kg de matière grasse. Le produit en contient 35 × 0,18 = 6,3 kg : le taux de récupération est (6,3/7,2) × 100 = 87,5 %. Le coproduit contient les 0,9 kg restants ; sa teneur est (0,9/85) × 100 ≈ 1,06 %. Les 29,2 % et 87,5 % ne décrivent donc pas la même chose.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : Transformation et conservation agroalimentaire, S5, 2026, 1er groupe, exercice 2",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/TECHN-DE-TRANS-ET-DE-CONS-AGRO-1er-gr-S5-2026.pdf"
+        }
+      ],
+      "figure": {
+        "type": "etapes",
+        "titre": "Bilan fictif : suivre deux grandeurs à chaque sortie",
+        "etapes": [
+          {
+            "titre": "Entrée",
+            "texte": "80 kg de lot, dont 4 kg du constituant suivi."
+          },
+          {
+            "titre": "Étape étudiée",
+            "texte": "Aucune accumulation ; le constituant est conservé."
+          },
+          {
+            "titre": "Produit retenu",
+            "texte": "50 kg de produit, dont 3,2 kg du constituant."
+          },
+          {
+            "titre": "Autres sorties",
+            "texte": "24 + 6 = 30 kg au total ; 0,8 kg du constituant au total."
+          }
+        ],
+        "legende": "Les deux dernières cases sont deux branches de sortie de la même étape, pas deux transformations en série. Les bilans 80 = 50 + 30 kg et 4 = 3,2 + 0,8 kg sont distincts."
+      },
+      "id": "bilan-matiere-rendement",
+      "series": [
+        "s5",
+        "s4-s5"
+      ]
+    }
+  ],
+  "technique-labo": [
+    {
+      "titre": "F6 — Choisir la verrerie et lire un volume",
+      "objectif": "Distinguer récipient de mélange et instrument de mesure, puis justifier une lecture et sa précision dans un exercice de laboratoire.",
+      "sections": [
+        {
+          "titre": "1. Partir de la tâche : contenir, prélever ou délivrer ?",
+          "paragraphes": [
+            "Un bécher est commode pour contenir et mélanger ; ses repères servent en général à estimer un volume, pas à l’établir précisément. Une éprouvette graduée permet de lire différents volumes à l’aide d’une graduation. La capacité maximale d’un récipient ne dit pas, à elle seule, s’il convient pour la mesure demandée.",
+            "Une pipette jaugée à un trait délivre un volume nominal déterminé dans ses conditions d’emploi. Une fiole jaugée contient un volume final déterminé lorsque le liquide est au trait. Une burette graduée permet de relever un écart entre deux positions : se demander toujours si la consigne porte sur un volume contenu, prélevé ou délivré."
+          ]
+        },
+        {
+          "titre": "2. Lire la graduation sans parallaxe",
+          "paragraphes": [
+            "Pour un ménisque concave, comme celui de l’eau dans une éprouvette en verre, on lit le point bas. L’œil est à la même hauteur que le ménisque. Vu de trop haut ou de trop bas, l’alignement entre liquide et graduation est faussé : c’est la parallaxe.",
+            "Déterminer la valeur d’un petit intervalle en comptant les espaces, pas les traits. Entre 10 et 15 mL, s’il y a dix intervalles égaux, un petit intervalle vaut (15 − 10)/10 = 0,5 mL. Écrire le résultat avec une précision compatible avec la lecture demandée, sans faire passer une graduation pour une garantie d’exactitude."
+          ]
+        },
+        {
+          "titre": "3. Exemple travaillé : choisir parmi trois instruments",
+          "paragraphes": [
+            "Il s’agit de mesurer environ 12 mL d’eau et on dispose d’un bécher de 100 mL, d’une pipette jaugée à un trait de 20 mL et d’une éprouvette graduée de 20 mL divisée en intervalles de 0,5 mL. Choisir l’éprouvette : elle permet une lecture à 12 mL. La pipette délivre son volume nominal de 20 mL et le bécher est moins adapté à une mesure.",
+            "Si l’on doit ensuite connaître un volume délivré à partir de deux lectures d’une burette dont l’échelle augmente vers le bas, on soustrait la valeur initiale à la valeur finale. Une lecture qui passe de 1,4 à 8,6 mL correspond à 7,2 mL délivrés, et non à 8,6 mL."
+          ]
+        },
+        {
+          "titre": "4. Erreur fréquente : confondre précision et nombre de chiffres",
+          "paragraphes": [
+            "Afficher 12,000 mL n’améliore pas un relevé effectué sur une graduation ordinaire. Mentionner l’instrument, l’unité et la valeur relevée est plus informatif que rajouter des chiffres non observés.",
+            "Avant de rendre la copie, vérifier trois points : l’appareil est adapté au volume et à la précision ; le bon point du ménisque est lu sans parallaxe ; le calcul correspond au volume demandé. Les exemples ci-dessus ne concernent que de l’eau ou des lectures théoriques."
+          ]
+        }
+      ],
+      "exercice": "Pour relever environ 17 mL d’eau sur une graduation de 0,5 mL, choisir entre un bécher de 100 mL, une éprouvette graduée de 25 mL et une pipette jaugée à un trait de 20 mL. Le point bas du ménisque est au troisième petit intervalle après 16 mL. Quelle lecture annoncer ?",
+      "reponse": "L’éprouvette est la seule option proposée qui permette de relever précisément un volume variable proche de 17 mL. En comptant trois intervalles de 0,5 mL après 16 mL, on obtient 16 + 3 × 0,5 = 17,5 mL. On lit le bas du ménisque en plaçant l’œil à son niveau et on n’ajoute pas de zéros non justifiés.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : Technique du laboratoire de chimie, F6, 2026, 1er groupe, partie A, question 3",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/06/SUJET_G1_TECHNIQUE-DU-LABORATOIRE-DE-CHIMIE_2026.pdf"
+        }
+      ],
+      "figure": {
+        "type": "menisque",
+        "titre": "Éprouvette graduée : où lire le volume de l’eau ?",
+        "legende": "Le point bas du ménisque est à 12,0 mL. Les petites graduations valent 0,5 mL. L’œil est à la même hauteur que le point de lecture, pas au-dessus ni en dessous."
+      },
+      "id": "verrerie-menisque-volume",
+      "series": [
+        "f6"
+      ]
+    }
+  ]
+}

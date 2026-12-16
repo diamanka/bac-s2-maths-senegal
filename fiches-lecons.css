@@ -1,0 +1,37 @@
+/* Leçons détaillées ; conserve les couleurs et la typographie du site. */
+.lc-objectif,.lc-section,.lc-figure,.lc-sources{margin:1rem 0;padding:clamp(.85rem,3vw,1.3rem);background:var(--card,#fff);border:1px solid var(--line,#d6dfec);border-radius:.85rem;overflow-wrap:anywhere}
+.lc-objectif{border-inline-start:4px solid var(--pri,#225da6);font-size:1.04em}
+.lc-portee,.lc-axes,.lc-nav{margin:.65rem 0;color:var(--mut,#516478)}
+.lc-section h2,.lc-sources h2,.lc-figure h3{margin:.1rem 0 .65rem;font-size:1.22rem;line-height:1.25}
+.lc-section p,.lc-figure figcaption{margin:.6rem 0;white-space:pre-line}
+.lc-section details,.lc-figure details{border:1px solid var(--line,#d6dfec);padding:.5rem .7rem;border-radius:.5rem}
+.lc-section summary,.lc-figure summary{cursor:pointer;min-height:44px;align-content:center;font-weight:650}
+.lc-figure svg{width:100%;height:auto;max-height:300px;display:block;margin:auto;direction:ltr}
+.lc-figure svg text{font:15px system-ui,sans-serif;fill:currentColor}
+.lc-gridline{stroke:currentColor;opacity:.22;stroke-width:1}
+.lc-axis{fill:none;stroke:currentColor;stroke-width:1.5}
+.lc-curve{fill:none;stroke:var(--pri,#1b649a);stroke-width:3}
+.lc-point{fill:var(--pri,#1b649a);stroke:var(--card,#fff);stroke-width:1}
+.lc-etapes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:.6rem;list-style-position:inside;margin:.5rem 0;padding:0}
+.lc-etapes li{padding:.75rem;border-radius:.55rem;border:1px solid var(--line,#d6dfec);border-top:3px solid var(--pri,#225da6)}
+.lc-etapes span{display:block;margin-top:.3rem}
+.lc-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem}
+.lc-sources ul{padding-inline-start:1.4rem}
+.lc-figure table{margin:.5rem 0;border-collapse:collapse;max-width:100%}
+.lc-figure th,.lc-figure td{padding:.28rem .6rem;border:1px solid var(--line,#d6dfec);text-align:start}
+.lc-sources a,.lc-nav a{text-underline-offset:.2em}
+.lc-section :focus-visible,.lc-sources :focus-visible,.lc-figure :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.lc-curve-alt,.lc-dash{fill:none;stroke:#9b450b;stroke-width:3;stroke-dasharray:8 5}
+.lc-point-alt{fill:#9b450b;stroke:var(--card,#fff);stroke-width:1}
+.lc-keys{display:flex;flex-wrap:wrap;gap:.45rem 1rem}
+.lc-key::before{content:"";display:inline-block;width:1.55rem;border-top:3px solid var(--pri,#1b649a);vertical-align:middle;margin-inline-end:.4rem}
+.lc-key-alt::before{border-top:3px dashed #9b450b}
+.lc-symbol{fill:var(--card,#fff);stroke:currentColor;stroke-width:2}
+.lc-affected{fill:var(--pri,#225da6);stroke:currentColor}
+.lc-liquid{fill:#80cadc;opacity:.5}
+:root[data-theme=dark] .lc-curve-alt,:root[data-theme=dark] .lc-dash,:root[data-theme=dark] .lc-key-alt::before{stroke:#f2af74;border-color:#f2af74}
+:root[data-theme=dark] .lc-point-alt{fill:#f2af74}
+.lc-figure svg text{font-size:18px}
+.lc-figure table{width:100%;table-layout:auto}
+.lc-figure th:last-child,.lc-figure td:last-child,.lc-figure th:nth-child(2){overflow-wrap:normal;word-break:normal}
+.lc-figure th,.lc-figure td{padding:.28rem .4rem}

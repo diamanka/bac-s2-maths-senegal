@@ -1,0 +1,209 @@
+{
+  "construction-mecanique": [
+    {
+      "titre": "S3 — Rapport et sens de rotation d’un train d’engrenages",
+      "objectif": "Lire un trajet de transmission sur un schéma, calculer son rapport signé et distinguer l’effet d’un pignon intermédiaire de celui de deux roues solidaires d’un même arbre.",
+      "sections": [
+        {
+          "titre": "1. Repérer le chemin qui transmet le mouvement",
+          "paragraphes": [
+            "Partir de l’arbre d’entrée et suivre jusqu’à l’arbre de sortie uniquement les roues reliées par une transmission active. Dans un dessin d’ensemble, deux roues voisines ne sont pas forcément en prise ; deux roues qui portent le même axe ne sont pas forcément solidaires. Utiliser les repères et le schéma cinématique fournis.",
+            "Pour deux roues extérieures effectivement en prise, les dentures ont la même vitesse tangentielle aux cercles primitifs. Dans le modèle idéal, la valeur du rapport de vitesses de sortie sur entrée est Z menante/Z menée, où Z désigne le nombre de dents. Les deux roues tournent en sens opposés : leur rapport signé est négatif si les axes parallèles partagent la même convention de sens."
+          ]
+        },
+        {
+          "titre": "2. Multiplier les rapports dans un train",
+          "paragraphes": [
+            "Deux roues solidaires d’un même arbre tournent à la même vitesse angulaire : entre elles, il n’y a aucun rapport de dents à appliquer. Pour plusieurs prises extérieures en série, multiplier les rapports et compter les inversions. Un nombre pair de prises conserve le sens initial ; un nombre impair l’inverse.",
+            "Lorsqu’une seule et même roue intermédiaire est menée par une première puis en entraîne une troisième, son nombre de dents figure une fois au dénominateur, une fois au numérateur : il se simplifie. Cette roue joue sur le sens par l’ajout d’une prise, mais pas sur la valeur du rapport entre les deux roues extrêmes."
+          ]
+        },
+        {
+          "titre": "3. Exemple travaillé : une maquette de bureau",
+          "paragraphes": [
+            "La roue A de 18 dents entraîne B de 36 dents. Une roue C de 15 dents est solidaire de B ; C entraîne D de 45 dents. A tourne à 120 tr/min, dans le sens choisi positif. Le premier rapport vaut −18/36 = −1/2 ; le second −15/45 = −1/3.",
+            "Le rapport D/A vaut (−1/2) × (−1/3) = +1/6. B et C tournent donc à −60 tr/min ; D tourne à +20 tr/min, dans le sens d’A. L’ordre de grandeur est cohérent : deux étages où la menée a plus de dents donnent une réduction importante."
+          ]
+        },
+        {
+          "titre": "4. Erreur fréquente : compter un arbre comme une prise",
+          "paragraphes": [
+            "L’écriture A → B → C → D ne signifie pas qu’il y a trois contacts entre dentures. Sur l’arbre commun de B et C, il n’y a ni inversion ni changement de vitesse. Annoter d’abord le schéma avec « prise extérieure » ou « même arbre ».",
+            "Indiquer la convention du rapport : ici r = n(sortie)/n(entrée). Certains documents définissent l’inverse comme rapport de réduction. Ne pas transformer 1/6 en 6 sans préciser que la grandeur demandée a changé."
+          ]
+        }
+      ],
+      "exercice": "Une maquette possède un pignon P de 20 dents entraînant Q de 50 dents. Sur le même arbre que Q est fixée R, de 16 dents, qui entraîne S de 32 dents. P tourne à +150 tr/min. Trouver la vitesse de Q, la vitesse de S et son sens. Puis, dans une deuxième chaîne indépendante, P de 20 dents entraîne une roue intermédiaire unique de 27 dents qui entraîne directement une roue finale de 50 dents : trouver la vitesse finale.",
+      "reponse": "Premier train : Q = −150 × 20/50 = −60 tr/min. R est solidaire de Q et tourne aussi à −60 tr/min. S = (−60) × (−16/32) = +30 tr/min ; les deux prises extérieures gardent le sens de P. Deuxième train : le rapport est (−20/27) × (−27/50) = +20/50 ; la sortie vaut +60 tr/min. Le nombre 27 s’est simplifié parce qu’il s’agit de la même roue intermédiaire.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : Construction mécanique, S3, 2026, 1er groupe, questions 4–5 et étude de la transmission",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/CONS-MECA-1er-Groupe-S3-2026.pdf"
+        }
+      ],
+      "figure": {
+        "type": "etapes",
+        "titre": "Suivre les vitesses de la maquette de l’exemple",
+        "etapes": [
+          {
+            "titre": "A — entrée",
+            "texte": "18 dents ; +120 tr/min."
+          },
+          {
+            "titre": "Prise A/B",
+            "texte": "B a 36 dents ; n(B) = −60 tr/min."
+          },
+          {
+            "titre": "Même arbre B/C",
+            "texte": "C a 15 dents, mais n(C) = n(B) = −60 tr/min."
+          },
+          {
+            "titre": "Prise C/D",
+            "texte": "D a 45 dents ; n(D) = +20 tr/min."
+          }
+        ],
+        "legende": "Une prise extérieure inverse le signe ; la liaison solidaire sur un même arbre ne l’inverse pas."
+      },
+      "id": "rapports-train-engrenages",
+      "series": [
+        "s3"
+      ]
+    }
+  ],
+  "genie-electrique": [
+    {
+      "titre": "STIDD/E — Lire un GRAFCET : étapes, transitions et conditions",
+      "objectif": "Traduire une description séquentielle en étapes et réceptivités, puis déterminer quelle action reste active en suivant un scénario.",
+      "sections": [
+        {
+          "titre": "1. Distinguer action, étape et réceptivité",
+          "paragraphes": [
+            "Un GRAFCET décrit la succession d’états d’une partie commande. Une étape peut être active ou inactive ; elle peut être associée à une action, par exemple afficher un message. L’étape initiale est signalée par un double encadrement dans le symbole normalisé.",
+            "Une transition sépare les étapes. Sa réceptivité est une proposition logique, par exemple « bouton suivant pressé » ou « temps écoulé ». Une condition n’est pas une action : écrire « afficher » comme réceptivité ne dit pas quel événement autorise le passage."
+          ]
+        },
+        {
+          "titre": "2. Suivre une séquence simple",
+          "paragraphes": [
+            "Une transition ne peut être franchie que si toutes les étapes qui la précèdent immédiatement sont actives et si sa réceptivité est vraie. Dans une chaîne linéaire comme celle de cette fiche, son franchissement désactive l’étape amont et active l’étape aval.",
+            "Une commande de retour déjà vraie ne suffit pas à sauter les étapes précédentes : la transition de retour doit d’abord être validée par l’étape qui la précède. Pour éviter l’ambiguïté d’un bouton maintenu, dire si la condition représente un appui nouveau (événement) ou l’état du bouton."
+          ]
+        },
+        {
+          "titre": "3. Exemple travaillé : panneaux d’un petit musée",
+          "paragraphes": [
+            "L’étape 0 est initiale et affiche « Bienvenue ». Après un nouvel appui sur le bouton Suivant, l’étape 1 affiche « La visite commence ». Après trois secondes comptées à partir de l’entrée dans l’étape 1, l’étape 2 présente un plan. Un nouvel appui sur Retour fait repasser à l’étape 0.",
+            "À l’instant 0, l’étape 0 est active. Si Suivant est pressé à t = 4 s, le texte de l’étape 1 s’affiche de 4 s jusqu’au franchissement à t = 7 s. Si Retour avait été pressé à t = 6 s, cet événement n’aurait rien changé : l’étape 2 n’était pas active. Après t = 7 s, le plan reste affiché jusqu’à un nouvel appui sur Retour."
+          ]
+        },
+        {
+          "titre": "4. Erreur fréquente : démarrer la temporisation au mauvais moment",
+          "paragraphes": [
+            "Si on mesure trois secondes depuis la mise sous tension au lieu de les mesurer depuis l’activation de l’étape 1, la transition peut devenir immédiatement franchissable quand le visiteur appuie sur Suivant. Le temps doit avoir l’origine prévue par la description.",
+            "Cette fiche traite la lecture théorique d’une séquence d’affichage. Une séquence de commande ne constitue ni un schéma de raccordement, ni à elle seule une analyse de sécurité."
+          ]
+        }
+      ],
+      "exercice": "Une séquence d’écran possède trois étapes : X0 affiche Accueil ; un nouvel appui sur Démarrer active X1, qui affiche Question ; cinq secondes après activation de X1, X2 affiche Réponse ; un nouvel appui sur Retour, accepté seulement en X2, ramène à X0. Démarrer est pressé à t = 2 s ; Retour est pressé à t = 6 s puis à t = 9 s. Quel texte est affiché à t = 1 s, 4 s, 8 s et 10 s ?",
+      "reponse": "À 1 s : Accueil, X0. À 4 s : Question, X1. La temporisation expire à 2 + 5 = 7 s et l’appui de 6 s ne peut pas franchir le retour depuis X2, encore inactive. À 8 s : Réponse, X2. À 9 s, le nouvel appui est accepté car X2 est active ; à 10 s : Accueil, X0.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : Génie électrique, spécialité STIDD/E (en-tête STIDDE), 2026, 1er groupe, partie commande",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/06/GE-STIDD-1-er-groupe-2026-Version-IGEFcorrige.pdf"
+        }
+      ],
+      "figure": {
+        "type": "etapes",
+        "titre": "Lire le cycle d’affichage de haut en bas",
+        "etapes": [
+          {
+            "titre": "X0 — étape initiale",
+            "texte": "Afficher « Bienvenue ». Transition vers X1 : nouvel appui sur Suivant."
+          },
+          {
+            "titre": "X1 — étape temporisée",
+            "texte": "Afficher « La visite commence ». Transition vers X2 : 3 s depuis l’activation de X1."
+          },
+          {
+            "titre": "X2 — attente de retour",
+            "texte": "Afficher le plan. Transition de retour vers X0 : nouvel appui sur Retour."
+          }
+        ],
+        "legende": "Ce diagramme de lecture alterne étape (titre) et condition de transition (texte). La dernière transition revient à X0 ; le symbole normalisé d’une étape initiale est un double carré."
+      },
+      "id": "lire-les-etapes-du-grafcet",
+      "series": [
+        "stidd"
+      ],
+      "portee": "Chapitre ancré dans l’épreuve de génie électrique STIDD/E. L’exemple porte sur un écran de musée."
+    }
+  ],
+  "t1-mecanique": [
+    {
+      "titre": "T1 — Équilibre d’un solide : bilan des forces et moments",
+      "objectif": "Isoler un système au repos, placer ses actions extérieures, puis calculer deux réactions d’appui au moyen de l’équilibre des forces et des moments.",
+      "sections": [
+        {
+          "titre": "1. Choisir le solide à isoler",
+          "paragraphes": [
+            "Le bilan recense seulement les actions extérieures appliquées au solide choisi. Une action de contact entre deux éléments tous deux compris dans ce solide est interne ; elle ne figure pas sur son bilan global. Pour une force, noter point d’application, direction, sens et intensité éventuelle.",
+            "Dans le modèle de cette fiche, une réglette horizontale est posée sur deux appuis idéaux ; seules des forces verticales interviennent. Les réactions sont des inconnues que l’on dessine vers le haut et que l’on vérifie ensuite. Si le poids de la réglette est négligé, ne pas l’ajouter. S’il est donné, l’ajouter à son centre de gravité indiqué."
+          ]
+        },
+        {
+          "titre": "2. Écrire les deux équations utiles",
+          "paragraphes": [
+            "À l’équilibre, la somme des forces verticales est nulle. Avec le haut positif, une charge dirigée vers le bas est négative. Cette équation donne souvent la somme des deux réactions, sans encore indiquer comment elle se répartit.",
+            "La somme des moments autour d’un même point est également nulle. Pour une force perpendiculaire au segment horizontal qui la sépare du point choisi, la valeur du moment est F × d, en N·m. Si la ligne d’action passe par le point, le bras de levier est nul. Prendre les moments autour d’un appui élimine donc sa réaction de cette équation."
+          ]
+        },
+        {
+          "titre": "3. Exemple travaillé : une réglette sur table",
+          "paragraphes": [
+            "Deux appuis A et B sont séparés par 0,60 m. Une charge verticale de 12 N agit à 0,20 m de A. Le poids de la réglette est négligé. Notons R_A et R_B les réactions vers le haut. Équilibre vertical : R_A + R_B − 12 = 0.",
+            "Autour de A, avec le sens antihoraire positif : +0,60 R_B − 12 × 0,20 = 0. Donc R_B = 4 N, et R_A = 12 − 4 = 8 N. L’appui A, plus proche de la charge, porte davantage dans ce modèle. Vérifier les unités et les deux équations avant de conclure."
+          ]
+        },
+        {
+          "titre": "4. Erreur fréquente : utiliser la distance depuis le mauvais point",
+          "paragraphes": [
+            "Pour des moments autour de A, toutes les distances sont mesurées depuis A, pas tantôt depuis A, tantôt depuis B. On peut vérifier en prenant B comme nouveau point, mais on doit alors changer les deux distances et les signes de rotation associés.",
+            "Une somme de forces nulle n’implique pas à elle seule l’équilibre : deux forces contraires sur des lignes d’action différentes peuvent créer une rotation. À l’inverse, avoir une somme de moments nulle autour d’un point ne suffit pas à empêcher la translation."
+          ]
+        }
+      ],
+      "exercice": "Sur une réglette avec appuis A et B espacés de 0,80 m, une figurine exerce 8 N à 0,20 m de A et un jeton exerce 4 N à 0,60 m de A. Le poids de la réglette est négligé. Trouver les réactions et vérifier le résultat en prenant les moments autour de B.",
+      "reponse": "Équilibre vertical : R_A + R_B = 12 N. Autour de A : 0,80 R_B − 0,20 × 8 − 0,60 × 4 = 0, d’où R_B = (1,6 + 2,4)/0,80 = 5 N et R_A = 7 N. Vérification autour de B, antihoraire positif : −0,80 × 7 + 0,60 × 8 + 0,20 × 4 = −5,6 + 4,8 + 0,8 = 0 N·m. La répartition et le bilan des forces sont cohérents.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : corrigé de mécanique T1, 2025, 1er groupe, partie II, bilan des actions et équations de statique",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/06/Corrige-Mecanique-Bac-t1.pdf#page=5"
+        }
+      ],
+      "figure": {
+        "type": "etapes",
+        "titre": "Bilan des forces, positions de gauche à droite",
+        "etapes": [
+          {
+            "titre": "A — x = 0 m",
+            "texte": "Réaction R_A vers le haut. Moment nul autour de A."
+          },
+          {
+            "titre": "Charge — x = 0,20 m",
+            "texte": "Force de 12 N vers le bas ; moment −2,4 N·m autour de A."
+          },
+          {
+            "titre": "B — x = 0,60 m",
+            "texte": "Réaction R_B vers le haut ; moment +0,60 R_B autour de A."
+          }
+        ],
+        "legende": "Positions indiquées le long de la réglette fictive de l’exemple, et non dans l’ordre d’apparition des forces. Sens antihoraire choisi positif."
+      },
+      "id": "equilibre-forces-moments",
+      "series": [
+        "t1-t2"
+      ],
+      "portee": "Chapitre de mécanique T1, pas une fiche du programme de T2."
+    }
+  ]
+}

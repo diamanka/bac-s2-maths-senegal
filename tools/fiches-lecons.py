@@ -1,0 +1,127 @@
+"""Leçons originales par chapitre et illustrations accessibles."""
+import json,re,math
+from html import escape
+from pathlib import Path
+from urllib.parse import urlsplit
+
+def texte(v):
+    assert isinstance(v,str) and v.strip(), v
+    return escape(v)
+
+def charger():
+    result={}
+    for path in sorted(Path('tools').glob('lecons-chapitres-*.json')):
+        data=json.loads(path.read_text(encoding='utf-8'))
+        assert not result.keys() & data.keys(),path
+        for mat,lecons in data.items():
+            assert re.fullmatch(r'[a-z0-9-]+',mat) and isinstance(lecons,list) and lecons
+            ids=set()
+            for f in lecons:
+                ident=f['id']
+                assert re.fullmatch(r'[a-z0-9-]+',ident) and ident not in ids,mat
+                ids.add(ident)
+                for k in ('titre','objectif','exercice','reponse'):texte(f[k])
+                assert len(f['sections'])>=3,(mat,ident)
+                for s in f['sections']:
+                    texte(s['titre'])
+                    assert len(s['paragraphes'])>=1 and all(texte(p) for p in s['paragraphes']),ident
+                assert len(f['references'])>0,ident
+                for source in f['references']:
+                    texte(source['titre'])
+                    u=urlsplit(source['url'])
+                    assert u.scheme=='https' and u.hostname and not (u.username or u.password),source
+                if f.get('series'):
+                    assert all(re.fullmatch(r'[a-z0-9-]+',s) for s in f['series']),ident
+                if f.get('lang'):assert f['lang'] in ('ar','fr','en','it','pt','ru','es','de','la','grc'),ident
+                if f.get('figure'):figure(f['figure'])
+        result.update(data)
+    return result
+
+def chemin(mat,f):
+    return f'fiches/revision/{mat}/chapitre-{f["id"]}.html'
+
+def figure(f):
+    title=texte(f['titre'])
+    caption=texte(f['legende'])
+    if f.get('type')=='etapes':
+        assert 2<=len(f['etapes'])<=6,f
+        cards=''.join(f'<li><b>{texte(x["titre"])}</b><span>{texte(x["texte"])}</span></li>' for x in f['etapes'])
+        return f'<figure class="lc-figure"><h3>{title}</h3><ol class="lc-etapes">{cards}</ol><figcaption>{caption}</figcaption></figure>'
+    if f.get('type') in ('pedigree','menisque'):
+        pieces={
+            'pedigree': """
+<svg viewBox="0 0 550 270" role="img" aria-label="Un père Aa et une mère Aa ont un enfant aa et un enfant de phénotype dominant" xmlns="http://www.w3.org/2000/svg">
+<path class="lc-axis" d="M197 61H352 M275 61V120 M175 120H370 M175 120V167 M370 120V167"/>
+<rect class="lc-symbol" x="155" y="40" width="42" height="42" rx="2"/><circle class="lc-symbol" cx="373" cy="61" r="21"/>
+<rect class="lc-symbol lc-affected" x="154" y="167" width="42" height="42" rx="2"/><circle class="lc-symbol" cx="370" cy="188" r="21"/>
+<text x="176" y="30" text-anchor="middle">Parent : Aa</text><text x="373" y="30" text-anchor="middle">Parent : Aa</text>
+<text x="175" y="232" text-anchor="middle">Enfant : aa</text><text x="370" y="232" text-anchor="middle">Enfant : AA ou Aa</text>
+</svg>""",
+            'menisque': """
+<svg viewBox="0 0 550 258" role="img" aria-label="Ménisque concave : son point le plus bas est à la graduation 12 millilitres" xmlns="http://www.w3.org/2000/svg">
+<path class="lc-liquid" d="M142 140Q185 164 228 140V218H142Z"/>
+<path class="lc-axis" d="M141 66V218H229V66 M142 140Q185 164 228 140"/>
+<path class="lc-axis" d="M141 200h18 M141 188h10 M141 176h10 M141 164h10 M141 152h18 M141 140h10 M141 128h10 M141 116h10 M141 104h10 M141 92h10 M141 80h18"/>
+<text x="126" y="205" text-anchor="end">10 mL</text><text x="126" y="157" text-anchor="end">12 mL</text><text x="126" y="85" text-anchor="end">15 mL</text>
+<path class="lc-dash" d="M186 152H347"/><path class="lc-axis" d="M347 152Q367 132 387 152Q367 172 347 152Z"/><circle class="lc-affected" cx="367" cy="152" r="4"/>
+<text x="402" y="157">Regard à niveau</text>
+</svg>"""
+        }
+        return f'<figure class="lc-figure"><h3>{title}</h3>{pieces[f["type"]]}<figcaption>{caption}</figcaption></figure>'
+    assert f['type']=='graphe',f
+    xl,yl=texte(f['abscisse']),texte(f['ordonnee'])
+    pts=f['points']
+    assert 2<=len(pts)<=25 and all(len(p)==2 and all(isinstance(v,(int,float)) and math.isfinite(v) for v in p) for p in pts),f
+    assert all(pts[i][0]<pts[i+1][0] for i in range(len(pts)-1)),f
+    comp=f.get('comparaison')
+    X=[p[0] for p in pts];Y=[p[1] for p in pts]
+    if comp:
+        assert [p[0] for p in comp['points']]==X,f
+        assert all(len(p)==2 and all(isinstance(v,(int,float)) and math.isfinite(v) for v in p) for p in comp['points']),f
+        Y.extend(p[1] for p in comp['points'])
+    xmin,xmax=min(X),max(X);ymin,ymax=min(Y),max(Y)
+    if ymin==ymax:ymin-=1;ymax+=1
+    def x(v):return round(58+450*(v-xmin)/(xmax-xmin),2)
+    def y(v):return round(213-165*(v-ymin)/(ymax-ymin),2)
+    def n(v):return format(v,'.5g').replace('.',',')
+    def coords(a,b,i):return a+(b-a)*i/4
+    svg=[f'<svg viewBox="0 0 550 246" role="img" aria-label="{title} : {yl} en fonction de {xl}" xmlns="http://www.w3.org/2000/svg">']
+    for i in range(5):
+        val=coords(ymin,ymax,i); v=y(val)
+        svg.append(f'<path class="lc-gridline" d="M58 {v}H508"/><text x="50" y="{v+4}" text-anchor="end">{n(val)}</text>')
+    for i in range(5):
+        val=coords(xmin,xmax,i);v=x(val)
+        svg.append(f'<path class="lc-gridline" d="M{v} 48V213"/><text x="{v}" y="234" text-anchor="middle">{n(val)}</text>')
+    svg.append('<path class="lc-axis" d="M58 48v165h450"/>')
+    coords_xy=' '.join(f'{x(u)},{y(v)}' for u,v in pts)
+    svg.append(f'<polyline points="{coords_xy}" class="lc-curve"/>')
+    svg.extend(f'<circle cx="{x(u)}" cy="{y(v)}" r="4" class="lc-point"/>' for u,v in pts)
+    if comp:
+        coords_comp=' '.join(f'{x(u)},{y(v)}' for u,v in comp['points'])
+        svg.append(f'<polyline points="{coords_comp}" class="lc-curve-alt"/>')
+        svg.extend(f'<rect x="{x(u)-3}" y="{y(v)-3}" width="6" height="6" class="lc-point-alt"/>' for u,v in comp['points'])
+    svg.append('</svg>')
+    series1=texte(f.get('nom',f['ordonnee']))
+    series2=texte(comp['nom']) if comp else ''
+    legend=(f'<p class="lc-keys"><span class="lc-key">{series1} (trait plein)</span><span class="lc-key lc-key-alt">{series2} (pointillés)</span></p>' if comp else '')
+    header=f'<th scope="col">{xl}</th><th scope="col">{series1}</th>'+ (f'<th scope="col">{series2}</th>' if comp else '')
+    rows=''.join(f'<tr><td>{n(u)}</td><td>{n(v)}</td>'+(f'<td>{n(comp["points"][i][1])}</td>' if comp else '')+'</tr>'
+                 for i,(u,v) in enumerate(pts))
+    table=f'<table><thead><tr>{header}</tr></thead><tbody>{rows}</tbody></table>'
+    return (f'<figure class="lc-figure"><h3>{title}</h3><p class="lc-axes"><b>Horizontal :</b> {xl} · <b>Vertical :</b> {yl}</p>'+
+            ''.join(svg)+legend+f'<figcaption>{caption}</figcaption><details><summary>Lire les valeurs du graphique</summary>{table}</details></figure>')
+
+def corps(p,f,url):
+    meta=f'<p class="lc-objectif"><strong>Objectif.</strong> {texte(f["objectif"])}</p>'
+    lang=f.get('lang','fr')
+    details=f'<article class="lc-lecon" lang="{lang}"'+(' dir="rtl"' if lang=='ar' else '')+'>'
+    if f.get('portee'):
+        meta+=f'<p class="lc-portee">{texte(f["portee"])}</p>'
+    illustration=figure(f['figure']) if f.get('figure') else ''
+    for i,s in enumerate(f['sections']):
+        paragraphs=''.join(f'<p>{texte(t)}</p>' for t in s['paragraphes'])
+        details+=f'<section class="lc-section"><h2>{texte(s["titre"])}</h2>{paragraphs}</section>'
+        if i==1 and illustration:details+=illustration
+    details+='<section class="lc-section"><h2>À vous de jouer</h2>'+f'<p>{texte(f["exercice"])}</p><details><summary>Voir le corrigé</summary><p>{texte(f["reponse"])}</p></details></section></article>'
+    refs=''.join(f'<li><a href="{escape(url(p,q["url"]))}">{texte(q["titre"])}</a></li>' for q in f['references'])
+    return meta+details+'<footer class="lc-sources"><h2>Sources et prolongements</h2><ul>'+refs+'</ul></footer>'

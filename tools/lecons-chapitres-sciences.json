@@ -1,0 +1,166 @@
+{
+  "svt": [
+    {
+      "titre": "Régulation de la glycémie : raisonner avec un témoin",
+      "objectif": "Décrire une courbe avec des nombres et construire une conclusion qui ne dépasse pas le document. Cette fiche approfondit la méthode d’analyse en complément du cours de glycémie.",
+      "sections": [
+        {
+          "titre": "Du phénomène au mécanisme",
+          "paragraphes": [
+            "La glycémie est la concentration de glucose dans le sang. Après un apport de glucose, elle peut augmenter avant de redescendre près de sa valeur initiale : c’est une observation, pas à elle seule une preuve du rôle d’une hormone précise.",
+            "Dans le modèle étudié en classe, une hausse de la glycémie favorise la sécrétion d’insuline par le pancréas. L’insuline favorise notamment l’utilisation et le stockage du glucose et limite la libération hépatique. Le glucagon agit dans le sens opposé lors d’une baisse, notamment en favorisant la libération hépatique de glucose. Les effets tendent à compenser l’écart de départ."
+          ]
+        },
+        {
+          "titre": "Méthode : décrire, comparer, interpréter",
+          "paragraphes": [
+            "Décrire d’abord : nommer les variables et unités, relever le point de départ, le maximum ou minimum et la valeur de fin, avec les temps associés. Puis comparer des valeurs mesurées aux mêmes temps plutôt que deux points pris au hasard.",
+            "Quand le document compare deux groupes, repérer le groupe témoin et le facteur étudié. Si la durée, la quantité de glucose apportée ou la glycémie initiale diffèrent aussi, l’écart ne peut pas être imputé sans précaution au seul facteur étudié."
+          ]
+        },
+        {
+          "titre": "Exemple et raisonnement à éviter",
+          "paragraphes": [
+            "Sur la figure fictive, la concentration du témoin augmente de 0,90 à 1,22 g/L en 45 minutes puis redescend à 0,92 g/L à 120 minutes. Au même instant, le groupe B est encore à 1,18 g/L. Le retour du témoin près du niveau initial est compatible avec une régulation ; la comparaison permet de décrire un écart, pas d’identifier seule son mécanisme.",
+            "Écrire « l’insuline a été mesurée et a augmenté » serait injustifié : seule la glycémie est représentée. On peut invoquer le mécanisme connu comme explication plausible, en indiquant que ce n’est pas une mesure de la figure."
+          ]
+        }
+      ],
+      "exercice": "Nouvelle expérience fictive : après un apport de glucose identique, la glycémie des deux groupes part de 0,88 g/L, puis augmente. À 90 minutes, elle vaut 0,97 g/L chez le témoin et 1,27 g/L dans le groupe B. Calculez l’écart à ce moment, comparez le retour vers la valeur initiale et indiquez une mesure qui permettrait de savoir si une hormone est en cause.",
+      "reponse": "À 90 minutes, B dépasse le témoin de 1,27 − 0,97 = 0,30 g/L. Le témoin se trouve à 0,09 g/L au-dessus de la valeur initiale, contre 0,39 g/L pour B : il est donc davantage revenu vers sa valeur de départ. Si toutes les autres conditions sont identiques, le facteur étudié est associé à ce retour moins marqué dans B. Pour savoir si une hormone est en cause, il faudrait mesurer sa concentration à des temps comparables : la seule courbe de glycémie ne suffit pas.",
+      "references": [
+        {
+          "titre": "Programme de SVT, terminale L2 : régulation de la glycémie et intervention du pancréas",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programmes_SVT_Tles_LS.pdf#page=9"
+        }
+      ],
+      "figure": {
+        "type": "graphe",
+        "titre": "Exemple fictif d’évolution après un apport de glucose",
+        "abscisse": "Temps depuis l’apport (min)",
+        "ordonnee": "Glycémie (g/L)",
+        "points": [
+          [
+            0,
+            0.9
+          ],
+          [
+            15,
+            1.06
+          ],
+          [
+            30,
+            1.17
+          ],
+          [
+            45,
+            1.22
+          ],
+          [
+            60,
+            1.15
+          ],
+          [
+            90,
+            0.99
+          ],
+          [
+            120,
+            0.92
+          ]
+        ],
+        "legende": "Données inventées pour apprendre la lecture d’un graphique, non valeurs de diagnostic. Entre 45 et 120 minutes, la glycémie du témoin baisse de 0,30 g/L ; à 120 minutes, celle de B est supérieure de 0,26 g/L.",
+        "nom": "Témoin",
+        "comparaison": {
+          "nom": "Groupe B",
+          "points": [
+            [
+              0,
+              0.9
+            ],
+            [
+              15,
+              1.08
+            ],
+            [
+              30,
+              1.2
+            ],
+            [
+              45,
+              1.26
+            ],
+            [
+              60,
+              1.24
+            ],
+            [
+              90,
+              1.2
+            ],
+            [
+              120,
+              1.18
+            ]
+          ]
+        }
+      },
+      "id": "glycemie-comparer-temoin",
+      "series": [
+        "l2"
+      ]
+    },
+    {
+      "titre": "Arbre généalogique : déduire un génotype et raisonner sous condition",
+      "objectif": "Justifier une transmission autosomique récessive lorsque l’énoncé donne les hypothèses, puis calculer une probabilité conditionnelle sans confondre génotype et phénotype.",
+      "sections": [
+        {
+          "titre": "Partir des hypothèses et des liens de parenté",
+          "paragraphes": [
+            "Dans un modèle où un caractère est déterminé par un seul gène autosomique à dominance complète, notons A l’allèle dominant et a l’allèle récessif. Les génotypes AA et Aa ont le même phénotype dominant ; aa a le phénotype récessif.",
+            "Si deux parents présentent le phénotype dominant et ont un enfant aa, cet enfant a reçu a de chacun des deux parents. Chacun a donc le génotype Aa dans ce modèle. Lire d’abord les liens génération par génération : ne pas confondre un frère ou une sœur avec un parent."
+          ]
+        },
+        {
+          "titre": "Croisement puis information donnée",
+          "paragraphes": [
+            "Pour Aa × Aa, les quatre combinaisons équiprobables sont AA, Aa, aA et aa. Si l’on sait qu’un autre enfant de ces parents présente le phénotype dominant, on écarte aa : parmi les trois possibilités restantes, deux correspondent au génotype Aa.",
+            "La probabilité d’être porteur de a, sachant que le phénotype est dominant, vaut alors 2/3. La probabilité sans information sur le phénotype aurait été 1/2. Les données de l’énoncé changent donc le dénominateur."
+          ]
+        },
+        {
+          "titre": "Erreur fréquente : déduire trop vite la localisation",
+          "paragraphes": [
+            "Voir le caractère chez les deux sexes ne prouve pas à lui seul que le gène est autosomique. Dans l’exercice de cette fiche, cette localisation est donnée explicitement. Dans un sujet où elle ne l’est pas, il faut rechercher si un mode de transmission peut être exclu, puis justifier le résultat par les relations observées."
+          ]
+        }
+      ],
+      "exercice": "Dans un arbre fictif, deux parents de phénotype dominant ont un enfant au phénotype récessif. Leur deuxième enfant présente le phénotype dominant. On suppose le modèle autosomique à dominance complète décrit ci-dessus. Quel est le génotype des parents ? Quelle est la probabilité que leur deuxième enfant soit hétérozygote ?",
+      "reponse": "Le premier enfant est aa ; chacun des parents lui a transmis a. Ils sont de phénotype dominant et portent a, donc tous deux Aa. Sachant que le deuxième enfant présente le phénotype dominant, il appartient à l’un des cas AA, Aa, aA. Deux cas sur trois correspondent à Aa : la réponse est 2/3. C’est une probabilité du modèle, pas un diagnostic.",
+      "references": [
+        {
+          "titre": "Épreuve officielle de SVT L2, premier groupe 2024 : arbre généalogique autosomique",
+          "url": "https://officedubac.sn/wp-content/uploads/2024/07/SVT-L2-1ER-GR.pdf#page=2"
+        },
+        {
+          "titre": "Épreuve officielle de SVT 2023, S2, S2A, S4 et S5",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/02/SVT-S2S2A.pdf#page=1"
+        }
+      ],
+      "figure": {
+        "type": "pedigree",
+        "titre": "Arbre fictif : des parents Aa et deux phénotypes possibles",
+        "legende": "Les symboles vides indiquent un phénotype dominant et le symbole coloré un phénotype récessif. Les génotypes des parents se déduisent de l’enfant aa. Le génotype du deuxième enfant demeure inconnu : AA ou Aa."
+      },
+      "id": "arbre-genealogique-probabilite",
+      "series": [
+        "l2",
+        "s2",
+        "s1a-s2a",
+        "s4",
+        "s4-s5",
+        "s5"
+      ]
+    }
+  ]
+}

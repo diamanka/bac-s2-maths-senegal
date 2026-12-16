@@ -1,8 +1,11 @@
 """Fiches de révision : données éditoriales et pages statiques, sans toucher aux annales."""
-import json,re
+import json,re,runpy
 from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
+
+LECON = runpy.run_path('tools/fiches-lecons.py')
+LECONS = LECON['charger']()
 
 ALIASES = {'histoire':'histoire-geographie', 'bac-2024-s3-anglais-corrige-g1':'anglais'}
 EXISTANTES = {
@@ -56,9 +59,24 @@ def carte(p,target,title,subtitle,url,i=0,icone='📚'):
             f'<span class="ico" aria-hidden="true">{icone}</span><b>{escape(title)}</b>'
             f'<small>{escape(subtitle)}</small></a>')
 
+def serie_page(p):
+    parts=Path(p).parts
+    if len(parts)>=3 and parts[:2]==('la','l-ar'):return 'lar'
+    if parts[0] in ('annales-par-serie','techniques') and len(parts)>=3:return parts[1]
+    if parts[0] in ('s1','s2','s3','s4','s5','s1a-s2a','s4-s5','l1','l2','la','lar','steg','stidd','f6','t1-t2'):
+        return parts[0]
+    return None
+
+def lecons_page(p,mat):
+    s=serie_page(p)
+    return [f for f in LECONS.get(ALIASES.get(mat,mat),()) if not s or not f.get('series') or s in f['series']]
+
 def cartes(p,mat,fiches,url,matlabel):
     mat=ALIASES.get(mat,mat)
-    return ''.join(carte(p,f'fiches/revision/{mat}/fiche-{i+1}.html',f['titre'],
+    detaillees=''.join(carte(p,LECON['chemin'](mat,f),f['titre'],
+                        f'Leçon détaillée · {matlabel(mat)}',url,i,'📖')
+                      for i,f in enumerate(lecons_page(p,mat)))
+    return detaillees+''.join(carte(p,f'fiches/revision/{mat}/fiche-{i+1}.html',f['titre'],
                         f'Fiche · {matlabel(mat)}',url,i)
                    for i,f in enumerate(fiches.get(mat,())))
 
@@ -131,7 +149,9 @@ def inserer(h,p,mat,fiches,url,matlabel):
     if '[["ann","📄 Annales du Bac"],["fic","📚 Fiches de révision"]' in h and '+FC.map(' in h:
         html_cards=json.dumps(chapitres,ensure_ascii=False).replace('</','<\\/')
         return h.replace('+FC.map(', '+'+debut_js+html_cards+'+'+fin_js+'FC.map(',1)
-    texte='<p class="hint">Choisissez une fiche : l’essentiel, une méthode et un exercice corrigé.</p>'
+    texte=('<p class="hint">Choisissez une leçon par chapitre ou une fiche de synthèse.</p>'
+           if lecons_page(p,mat) else
+           '<p class="hint">Choisissez une fiche : l’essentiel, une méthode et un exercice corrigé.</p>')
     panneau=r'<(?:div|section)\b[^>]*\bid="(?:pt-panel|pt-fic)"[^>]*>'
     pm=re.search(panneau,h); ancien=re.search(r'<button\b[^>]*\bid="(?:pt-fic|bt-fic)"',h)
     if pm and ancien:
@@ -221,17 +241,34 @@ a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-off
     def a(p,target,label):
         return f'<a href="{escape(url(p,target))}">{escape(label)}</a>'
     pages=[]
+    assert set(LECONS)<=set(matieres) and set(LECONS)<=set(fiches),set(LECONS)-set(matieres)
     for m in sorted(matieres,key=matlabel):
         p=chemin(m,fiches)
         if not p:continue
         txt=matlabel(m)
-        pages.append(carte(hub,p,txt,'Fiches de révision',url,len(pages)))
+        lecons=LECONS.get(m,[])
+        nb=len(lecons)
+        repere=(f'{nb} '+('leçon détaillée' if nb==1 else 'leçons détaillées')) if nb else 'Fiches de révision'
+        pages.append(carte(hub,p,txt,repere,url,len(pages)))
         nav='<p><a class="back" href="../">← Toutes les matières</a></p>'
-        intro='<p class="rev-note">Choisissez une fiche : l’essentiel, une méthode et un exercice corrigé.</p>'
+        intro=('<p class="rev-note">Leçons par chapitre et fiches de synthèse. Les leçons sont ajoutées au fur et à mesure.</p>'
+               if lecons else '<p class="rev-note">Choisissez une fiche : l’essentiel, une méthode et un exercice corrigé.</p>')
         annales=' · '.join(a(p,f'annales-par-serie/{s}/index.html#{actual}',label(s)) for s,actual in sorted(set(matieres[m])))
         write(p,page(p,f'Fiches de révision · {txt}','Annales du Bac Sénégal',
                      ressources(p,url)+style+nav+intro+grille(cartes(p,m,fiches,url,matlabel)+complements(p,m,url))+
                      f'<h2>S’entraîner avec les annales</h2><p>{annales}</p>'))
+        for i,f in enumerate(lecons):
+            q=LECON['chemin'](m,f)
+            liens=[a(q,p,f'← Fiches de {txt}')]
+            if i:
+                liens.append(a(q,LECON['chemin'](m,lecons[i-1]),'Chapitre précédent'))
+            if i+1<len(lecons):
+                liens.append(a(q,LECON['chemin'](m,lecons[i+1]),'Chapitre suivant'))
+            style_lecon=f'<link rel="stylesheet" href="{escape(url(q,"fiches-lecons.css?v=1"))}">'
+            nav_lecon='<nav class="lc-nav" aria-label="Navigation des leçons">'+''.join(liens)+'</nav>'
+            scope=('<p class="lc-portee">Parcours : '+escape(' · '.join(label(s) for s in f['series']))+'</p>') if f.get('series') else ''
+            write(q,page(q,f['titre'],f'Leçon de révision · {txt}',
+                         style_lecon+nav_lecon+scope+LECON['corps'](q,f,url)))
         for i,f in enumerate(fiches[m],1):
             q=f'fiches/revision/{m}/fiche-{i}.html'
             points=''.join(f'<li>{escape(x)}</li>' for x in f['points'])
