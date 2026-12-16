@@ -966,7 +966,7 @@ def main():
     css=re.search(r'<style>(.*?)</style>',read('annees/index.html'),re.S)[1]
     year_index=defaultdict(list)
     panel={}
-    def cards(page,buckets, annual=False, maths=False):
+    def cards(page,buckets, annual=False, maths=False, revision_lien=True):
         out=[]
         groups={str(e['g']) if e['g'] not in (3,4) else 'r' for entries in buckets.values() for e in entries}
         selected=next((g for g,_ in FILTERS if g in groups),'all') if maths else 'all'
@@ -1060,7 +1060,7 @@ def main():
                 rows.append(f'<details class="ann-card" data-g="{e["g"]}"'+('' if visible else ' hidden')+f'><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small>{group_label}</summary><div class="ann-docs">'+''.join(links)+'<button type="button" class="ann-close">← Retour aux épreuves</button></div></details>')
             ttl='' if maths else '<h2>'+escape(matlabel(m)+(f' · {label(s)}' if annual else ''))+'</h2>'
             ident=f' id="{escape(s+"-"+m if annual else m)}"'
-            fiches_lien=revision['lien'](page,m,fiches,url,matlabel) if not annual and not maths else ''
+            fiches_lien=revision['lien'](page,m,fiches,url,matlabel) if revision_lien and not annual and not maths else ''
             out.append(f'<section class="ch ann-section"{ident}>{ttl}{fiches_lien}<div class="ann-grid">'+''.join(rows)+'</div></section>')
         hint='Choisissez une épreuve.' if annual else 'Choisissez une année.'
         return '<div class="ann-ui ann-catalogue"><div class="ann-tabs" role="group" aria-label="Filtrer par groupe">'+filters+'</div><p class="ann-hint">'+hint+'</p>'+''.join(out)+'</div>'
@@ -1104,9 +1104,10 @@ def main():
         pages_matiere[key] = p
         nav = ('<p><a class="back" href="../">← Retour aux matières</a> · '
                '<a class="back" href="../../annees/">Index par année</a></p>')
-        write(p, page(p, f'Annales du Bac {label(serie)} – {matlabel(matiere)}',
-                      'Baccalauréat du Sénégal · sujets et corrigés par groupe',
-                      nav + cards(p, {key: entries})))
+        content=page(p, f'Annales du Bac {label(serie)} – {matlabel(matiere)}',
+                     'Baccalauréat du Sénégal · sujets et corrigés par groupe',
+                     nav + cards(p, {key: entries}, revision_lien=False))
+        write(p,revision['inserer'](content,p,matiere,fiches,url,matlabel))
 
     for p in [Path(f'{s}/index.html') for s in panel]+list(Path('techniques').glob('*/index.html')):
         if not p.is_file(): continue

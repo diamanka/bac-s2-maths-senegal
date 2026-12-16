@@ -43,23 +43,81 @@ def lien(p,mat,fiches,url,matlabel,texte='Fiches de révision'):
     if not cible:return ''
     return f'<p class="revision-acces" style="max-width:780px;margin:.65rem auto;padding-inline:.6rem"><a class="back" href="{escape(url(p,cible))}" aria-label="{escape(texte+" : "+matlabel(ALIASES.get(mat,mat)))}">{escape(texte)}</a></p>'
 
+def marque(s):
+    return DEBUT+s+FIN
+
+def ressources(p,url):
+    return f'<link rel="stylesheet" href="{escape(url(p,"fiches-revision-ui.css?v=1"))}">'
+
+def carte(p,target,title,subtitle,url,i=0,icone='📚'):
+    couleurs=[('#174b9b','#255fb3'),('#1e6844','#257451'),('#714083','#754588'),('#8a4c18','#9d5124')]
+    c1,c2=couleurs[i%len(couleurs)]
+    return (f'<a class="fcard revision-carte" href="{escape(url(p,target))}" style="--c1:{c1};--c2:{c2}">'
+            f'<span class="ico" aria-hidden="true">{icone}</span><b>{escape(title)}</b>'
+            f'<small>{escape(subtitle)}</small></a>')
+
+def cartes(p,mat,fiches,url,matlabel):
+    mat=ALIASES.get(mat,mat)
+    return ''.join(carte(p,f'fiches/revision/{mat}/fiche-{i+1}.html',f['titre'],
+                        f'Fiche · {matlabel(mat)}',url,i)
+                   for i,f in enumerate(fiches.get(mat,())))
+
+def complements(p,mat,url):
+    return ''.join(carte(p,f'fiches/{d}/index.html',t,'Fiches par chapitre',url,i+2,'📖')
+                   for i,(d,t) in enumerate(EXISTANTES.get(mat,())) if Path(f'fiches/{d}/index.html').is_file())
+
+def grille(cards):
+    return '<div class="fgrid revision-grille">'+cards+'</div>'
+
 def inserer(h,p,mat,fiches,url,matlabel):
     h=re.sub(re.escape(DEBUT)+r'.*?'+re.escape(FIN),'',h,flags=re.S)
-    bouton=lien(p,mat,fiches,url,matlabel)
-    if not bouton:return h
-    # Les onglets existants restent en place et gagnent une fiche complémentaire.
-    panneau=r'<div\b[^>]*\bid="(?:pt-panel|pt-fic)"[^>]*>'
-    if re.search(panneau,h):
-        complement=lien(p,mat,fiches,url,matlabel,'Voir la fiche méthode')
-        return re.sub(panneau,lambda m:m[0]+DEBUT+complement+FIN,h,count=1)
-    # Insérer après le retour lorsqu’il existe ; ne changer aucun autre bouton.
-    nav=r'<nav\b[^>]*\bclass="hub-back"[^>]*>.*?</nav>'
-    if re.search(nav,h,re.S):
-        return re.sub(nav,lambda m:m[0]+DEBUT+bouton+FIN,h,count=1,flags=re.S)
-    if re.search(r'<main\b[^>]*\bid="app"[^>]*>',h):
-        return re.sub(r'<main\b[^>]*\bid="app"[^>]*>',
-                      lambda m:DEBUT+bouton+FIN+m[0],h,count=1)
-    return re.sub(r'<main(?:\s[^>]*)?>',lambda m:m[0]+DEBUT+bouton+FIN,h,count=1)
+    chapitres=cartes(p,mat,fiches,url,matlabel)
+    if not chapitres:return h
+    h=h.replace('<body>',marque(ressources(p,url))+'<body>',1)
+    debut_js='/* début cartes révision */'
+    fin_js='/* fin cartes révision */'
+    h=re.sub(re.escape(debut_js)+r'.*?'+re.escape(fin_js),'',h,flags=re.S)
+    if '[[["ann","📄 Annales du Bac"],["fic"' in h:
+        raise AssertionError('Entrée irrégulière des onglets')
+    if '[["ann","📄 Annales du Bac"],["fic","📚 Fiches de révision"]' in h and '+FC.map(' in h:
+        html_cards=json.dumps(chapitres,ensure_ascii=False).replace('</','<\\/')
+        return h.replace('+FC.map(', '+'+debut_js+html_cards+'+'+fin_js+'FC.map(',1)
+    texte='<p class="hint">Choisissez une fiche : l’essentiel, une méthode et un exercice corrigé.</p>'
+    panneau=r'<(?:div|section)\b[^>]*\bid="(?:pt-panel|pt-fic)"[^>]*>'
+    pm=re.search(panneau,h); ancien=re.search(r'<button\b[^>]*\bid="(?:pt-fic|bt-fic)"',h)
+    if pm and ancien:
+        g=re.search(r'<div class="(?:pt-)?fgrid">',h[pm.end():],re.S)
+        if g and g.start()<1800:
+            pos=pm.end()+g.end()
+            return h[:pos]+marque(chapitres)+h[pos:]
+        return h[:pm.end()]+marque(texte+grille(chapitres))+h[pm.end():]
+    if 'id="onglets-exercices-script"' in h and 'id="pt-ann"' in h:
+        m=re.search(r'<button[^>]*\bid="pt-ann"[^>]*>.*?</button>',h,re.S)
+        if m:
+            bouton='<button class="sec t-fic" id="pt-fic" type="button" aria-pressed="false">📚 Fiches de révision</button>'
+            h=h[:m.end()]+marque(bouton)+h[m.end():]
+            if pm:
+                m=re.search(panneau,h)
+                return h[:m.end()]+marque(texte+grille(chapitres))+h[m.end():]
+            panel='<section id="pt-panel" class="revision-panel" hidden>'+texte+grille(chapitres)+'</section>'
+            return h.replace('</main>',marque(panel)+'</main>',1)
+    full=bool(re.search(r'<main\b[^>]*\bid="app"[^>]*>',h))
+    extra=' fiche-navigation' if full else ''
+    menu=(f'<div class="tabs revision-tabs{extra}" role="group" aria-label="Contenu de la matière">'
+          '<button class="tab t-ann on" data-revision-mode="annales" type="button" aria-pressed="true">📄 Annales du Bac</button>'
+          '<button class="tab t-fic" data-revision-mode="fiches" type="button" aria-pressed="false">📚 Fiches de révision</button></div>')
+    panel=f'<section class="revision-panel{extra}" aria-label="Fiches de révision" hidden>'+texte+grille(chapitres+complements(p,ALIASES.get(mat,mat),url))+'</section>'
+    controller="""<script>(()=>{const tabs=document.querySelector('.revision-tabs'),panel=document.querySelector('.revision-panel'),ann=document.querySelector('#app,.ann-catalogue');
+if(!tabs||!panel||!ann)return;
+function change(mode){const f=mode==='fiches';panel.hidden=!f;ann.classList.toggle('revision-annales-hidden',f);for(const b of tabs.querySelectorAll('button')){const active=b.dataset.revisionMode===mode;b.classList.toggle('on',active);b.setAttribute('aria-pressed',String(active));}}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button[data-revision-mode]');if(b)change(b.dataset.revisionMode)});
+if(new URLSearchParams(location.search).get('vue')==='fiches')change('fiches');})();</script>"""
+    if full:
+        return re.sub(r'<main\b[^>]*\bid="app"[^>]*>',lambda m:marque(menu+panel)+m[0],h,count=1).replace('</body>',marque(controller)+'</body>',1)
+    trigger='<div class="ann-ui ann-catalogue">'
+    if trigger in h:
+        return h.replace(trigger,marque(menu+panel)+trigger,1).replace('</body>',marque(controller)+'</body>',1)
+    return h
 
 def publier(fiches,panel,page,write,url,matlabel,label):
     hub='fiches/revision/index.html'
@@ -83,19 +141,21 @@ a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-off
         p=chemin(m,fiches)
         if not p:continue
         txt=matlabel(m)
-        pages.append(f'<a class="ch" href="{escape(url(hub,p))}"><b>{escape(txt)}</b><small>Repères et exercice corrigé</small></a>')
-        nav=('<p><a class="back" href="../">← Toutes les fiches</a></p>'
-             '<p class="rev-note">Fiches de travail non officielles : des repères pour réviser et s’entraîner, pas un programme complet.</p>')
-        articles=[]
-        for f in fiches[m]:
+        pages.append(carte(hub,p,txt,'Fiches de révision',url,len(pages)))
+        nav='<p><a class="back" href="../">← Toutes les matières</a></p>'
+        intro='<p class="rev-note">Choisissez une fiche : l’essentiel, une méthode et un exercice corrigé.</p>'
+        annales=' · '.join(a(p,f'annales-par-serie/{s}/index.html#{actual}',label(s)) for s,actual in sorted(set(matieres[m])))
+        write(p,page(p,f'Fiches de révision · {txt}','Annales du Bac Sénégal',
+                     ressources(p,url)+style+nav+intro+grille(cartes(p,m,fiches,url,matlabel)+complements(p,m,url))+
+                     f'<h2>S’entraîner avec les annales</h2><p>{annales}</p>'))
+        for i,f in enumerate(fiches[m],1):
+            q=f'fiches/revision/{m}/fiche-{i}.html'
             points=''.join(f'<li>{escape(x)}</li>' for x in f['points'])
-            source=f'<p class="rev-note">{a(p,f["source"],f.get("source_label","Source"))}</p>' if f.get('source') else ''
-            articles.append(f'<article class="ch rev-sheet"><h2>{escape(f["titre"])}</h2><ul class="rev-list">{points}</ul><h3>À vous de jouer</h3><p>{escape(f["exercice"])}</p><details><summary>Voir le corrigé de l’exercice</summary><p>{escape(f["reponse"])}</p></details>{source}</article>')
-        annales=' · '.join(a(p,f'annales-par-serie/{s}/index.html#{actual}',label(s)) for s,actual in dict.fromkeys(matieres[m]))
-        complements=''.join(f'<li>{a(p,"fiches/"+d+"/index.html",t)}</li>' for d,t in EXISTANTES.get(m,()) if Path(f'fiches/{d}/index.html').is_file())
-        plus=f'<h2>Fiches par chapitre</h2><ul class="rev-links">{complements}</ul>' if complements else ''
-        write(p,page(p,f'Fiches de révision · {txt}','Annales du Bac Sénégal',style+nav+''.join(articles)+plus+f'<h2>S’entraîner avec les annales</h2><p>{annales}</p>'))
+            source=f'<p class="rev-note">{a(q,f["source"],f.get("source_label","Source"))}</p>' if f.get('source') else ''
+            article=f'<article class="ch rev-sheet"><h2>L’essentiel</h2><ul class="rev-list">{points}</ul><h2>À vous de jouer</h2><p>{escape(f["exercice"])}</p><details><summary>Voir le corrigé de l’exercice</summary><p>{escape(f["reponse"])}</p></details>{source}</article>'
+            back=f'<p><a class="back" href="./">← Fiches de {escape(txt)}</a></p><p class="rev-note">Fiche de travail non officielle.</p>'
+            write(q,page(q,f['titre'],f'Fiche de révision · {txt}',style+back+article))
     if pages:
-        write(hub,page(hub,'Fiches de révision du Bac','Une fiche méthode et un exercice corrigé par matière',
-                       style+'<p><a class="back" href="../../">← Accueil des annales</a></p><div class="rev-index">'+''.join(pages)+'</div>'))
+        write(hub,page(hub,'Fiches de révision du Bac','Repères et exercices corrigés par matière',
+                       ressources(hub,url)+style+'<p><a class="back" href="../../">← Accueil des annales</a></p>'+grille(''.join(pages))))
     return sorted(set(matieres)-set(fiches))
