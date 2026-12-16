@@ -203,6 +203,231 @@
       "series": [
         "lar"
       ]
+    },
+    {
+      "id": "geo-comparer-deux-croissances",
+      "titre": "Géographie : tracer et comparer deux courbes de croissance",
+      "objectif": "Construire un graphique comparable, commenter les écarts en points et le mettre en relation avec un second document sans confondre taux, niveau et solde.",
+      "series": [
+        "l1",
+        "l2",
+        "la",
+        "s1",
+        "s2",
+        "s1a-s2a",
+        "s4-s5",
+        "s4",
+        "s5"
+      ],
+      "portee": "La méthode est attestée par l’épreuve commune 2026 de géographie pour L1a, L1b, L’1, L2, LA, S1, S2, S2A, S4 et S5. Pour la page commune S1A–S2A, c’est S2A qui figure sur l’épreuve. Les exemples ci-dessous utilisent des données fictives, pas les réponses du sujet.",
+      "revision": {
+        "prerequis": "Savoir placer des coordonnées dans un repère, lire un pourcentage et soustraire des nombres relatifs.",
+        "au_bac": "Le sujet commun 2026 demande de placer deux taux de croissance sur le même repère, puis de les interpréter en mobilisant le solde commercial et le texte.",
+        "verifier": "Une croissance passe de 3,8 % à 2,4 %. Le PIB a-t-il diminué ? De combien le taux a-t-il varié ?",
+        "explication": "Non : le taux reste positif et le PIB augmente encore, mais moins vite. Le taux a baissé de 1,4 point de pourcentage."
+      },
+      "sections": [
+        {
+          "titre": "Vérifier que l’on compare bien le même indicateur",
+          "paragraphes": [
+            "Le PIB mesure la valeur de la production dans un pays sur une période. Le taux de croissance du PIB réel indique de combien cette production a varié par rapport à la période précédente une fois l’effet des prix pris en compte. Deux pays peuvent avoir des PIB très différents et un même taux de croissance. Un pays plus petit qui croît plus vite ne devient pas automatiquement le plus riche ou le plus puissant.",
+            "Avant le tracé, repère l’indicateur, son unité, les pays et les années. Ne mélange pas, par exemple, une croissance du PIB réel en pourcentage et un PIB exprimé en milliards d’unités monétaires. S’il manque une année, ne donne pas un point arbitraire : signale la lacune. Les segments du graphique relient les observations disponibles ; ils ne prouvent pas ce qui s’est produit chaque mois."
+          ]
+        },
+        {
+          "titre": "Tracer deux séries sur les mêmes axes",
+          "paragraphes": [
+            "En abscisse, place les années dans l’ordre avec un pas régulier. En ordonnée, note « Croissance annuelle du PIB réel (%) » et choisis une seule échelle pour les deux pays. Pour les valeurs positives de l’exemple, un axe de 0 à 4 % convient sur papier, par exemple 1 cm pour 1 point ; si une des valeurs était négative, il faudrait faire apparaître zéro et la partie négative. Ne reporte jamais une série sur une seconde échelle pour la rendre plus visible : on risquerait de comparer des hauteurs non équivalentes.",
+            "Donne au graphique un titre avec l’indicateur, les territoires et la période. Place tous les points en contrôlant les unités, relie ceux d’un même pays et ajoute une légende qui distingue les deux tracés, par exemple trait continu et pointillé. Termine par une vérification simple : la valeur la plus forte du tableau doit être le point le plus haut du graphique."
+          ]
+        },
+        {
+          "titre": "Exemple rédigé : un écart se réduit",
+          "paragraphes": [
+            "Dans le graphique fictif, le taux du pays A passe de 2,0 % à 3,8 % puis à 2,4 %. Il accélère puis ralentit, mais ne devient pas négatif. Le pays B passe de 1,1 % à 1,9 % puis à 2,2 % : sa croissance accélère sur les deux intervalles. En 2023, l’écart vaut 3,8 − 1,9 = 1,9 point ; en 2024, il ne vaut plus que 2,4 − 2,2 = 0,2 point. A reste devant pour le taux de croissance, sans que le graphique permette de dire lequel des deux PIB est le plus élevé.",
+            "Un écart entre deux taux se mesure ici en points de pourcentage. Dire que l’écart final est de « 0,2 % du PIB » serait faux : nous soustrayons deux taux et ne calculons ni une part du PIB ni une variation relative du taux initial."
+          ]
+        },
+        {
+          "titre": "Mettre en relation avec le commerce extérieur",
+          "paragraphes": [
+            "Le solde commercial se calcule en soustrayant les importations des exportations sur le même périmètre et avec la même unité. Dans un second document fictif, A passe de 31 − 26 = +5 à 35 − 31 = +4 milliards : son excédent se réduit, même si ses exportations augmentent. B passe de 20 − 23 = −3 à 27 − 29 = −2 : il reste en déficit, mais son déficit se réduit. Ne confonds pas l’amélioration du solde avec une hausse automatique des exportations : les deux flux interviennent.",
+            "Croise plutôt que juxtaposer. Dans notre exemple, B accélère tout en réduisant son déficit, alors qu’A ralentit à la fin de la période et conserve un excédent. Ce constat ne démontre pas que le solde a causé le changement de croissance. Au bac, indique si le texte apporte une explication, cite le fait précis qui la soutient et distingue les périodes si elles ne coïncident pas."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "graphe",
+        "titre": "Croissance annuelle du PIB réel : pays A et B, 2022–2024",
+        "abscisse": "Année",
+        "ordonnee": "Croissance (%)",
+        "points": [
+          [
+            2022,
+            2
+          ],
+          [
+            2023,
+            3.8
+          ],
+          [
+            2024,
+            2.4
+          ]
+        ],
+        "comparaison": {
+          "nom": "Pays B",
+          "points": [
+            [
+              2022,
+              1.1
+            ],
+            [
+              2023,
+              1.9
+            ],
+            [
+              2024,
+              2.2
+            ]
+          ]
+        },
+        "legende": "Données fictives. Trait continu : pays A ; second tracé : pays B. Le maximum de A est en 2023 ; les deux valeurs se rapprochent en 2024.",
+        "nom": "Pays A",
+        "graduations_x": [
+          2022,
+          2023,
+          2024
+        ],
+        "graduations_y": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "exercice": "Pour une autre période fictive, C a des taux de 2,5 %, 1,0 % et −0,5 %, D de 0,5 %, 1,5 % et 2,0 %. Trace les six points sur le même repère. Décris les évolutions, calcule l’écart final, puis compare les soldes de C (exportations 18, importations 21) et D (exportations 24, importations 20), en milliards.",
+      "reponse": "Prends une échelle d’ordonnées allant au moins de −0,5 % à 2,5 % et place le zéro. C ralentit puis entre en phase de contraction l’année finale ; D accélère. L’écart final est de 2,0 − (−0,5) = 2,5 points en faveur de D. C enregistre un déficit de 18 − 21 = −3 milliards ; D un excédent de 24 − 20 = +4 milliards. Ni ces taux ni ces soldes ne suffisent à classer la taille des économies ou à conclure à une causalité.",
+      "references": [
+        {
+          "titre": "Office du Bac du Sénégal : géographie de terminale, compétences et études des États-Unis et de la Chine",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Geographie_Tle.pdf#page=35"
+        },
+        {
+          "titre": "Histoire-géographie L–S, bac 2026, 1er groupe, consigne 1 de géographie (2026GLS19-20NA0127)",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/HG-LS-1er-gr-26.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "geo-estimer-population-taux",
+      "titre": "Géographie : estimer une population et expliquer les limites du calcul",
+      "objectif": "Passer des taux de natalité et de mortalité au taux d’accroissement naturel, puis commenter une projection sans la présenter comme une prédiction.",
+      "series": [
+        "l1",
+        "l2",
+        "la",
+        "s1",
+        "s2",
+        "s1a-s2a",
+        "s4-s5",
+        "s4",
+        "s5"
+      ],
+      "portee": "La consigne 2 de géographie du bac commun 2026 demande une estimation démographique fondée sur les indicateurs du dossier. Elle concerne L1a, L1b, L’1, L2, LA, S1, S2, S2A, S4 et S5 (sur la page S1A–S2A, S2A est la série attestée). Les chiffres ci-dessous sont fictifs.",
+      "revision": {
+        "prerequis": "Savoir convertir des pourcentages et des taux pour mille, et calculer une puissance.",
+        "au_bac": "Passe de la natalité et de la mortalité au taux annuel, indique les hypothèses, puis rattache l’estimation à un constat démographique fourni par le dossier.",
+        "verifier": "Un accroissement naturel de −4 ‰ signifie-t-il une baisse de 4 % par an ?",
+        "explication": "Non : −4 ‰ = −0,4 % = −0,004 en écriture décimale. Le facteur annuel est 0,996."
+      },
+      "sections": [
+        {
+          "titre": "Partir des mouvements de population",
+          "paragraphes": [
+            "L’accroissement naturel est la différence entre les naissances et les décès sur une période. Si le taux brut de natalité est de 8 ‰ et celui de mortalité de 12 ‰, leur différence vaut −4 ‰ : sur une année et pour mille habitants, les décès excèdent les naissances de quatre. On peut écrire −0,4 % ou −0,004 en valeur décimale, suivant l’usage du calcul.",
+            "Ce solde ne tient pas compte des migrations. La variation totale de la population combine les naissances moins les décès et les entrées moins les sorties. Si le dossier ne donne pas de taux migratoire, dis précisément que tu prolonges seulement la composante naturelle, en supposant un solde migratoire nul. S’il donne déjà un taux total, n’ajoute pas le solde naturel une seconde fois."
+          ]
+        },
+        {
+          "titre": "Calculer avec la bonne durée et la bonne unité",
+          "paragraphes": [
+            "Si la population initiale est P₀ et le taux annuel est r en décimal, le modèle à taux constant donne P₀ × (1 + r)ⁿ après n ans. On applique le même facteur chaque année, mais à une population qui évolue. Un taux négatif donne un facteur inférieur à 1 et positif dans les exemples de cette leçon. Si l’énoncé donne 2025 comme départ et 2045 comme arrivée, n vaut 20 ; il ne faut pas compter 21 années en incluant les deux dates.",
+            "Exemple fictif : 40 millions d’habitants en 2025, natalité de 8 ‰ et mortalité de 12 ‰. Le taux naturel annuel est −0,004. En prolongeant ce taux et sans migration nette, P₂₀₄₅ = 40 × 0,996²⁰ ≈ 36,92 millions. À un chiffre après la virgule, on obtient environ 36,9 millions. Garde des chiffres suffisants pendant le calcul et indique l’unité dès le départ."
+          ]
+        },
+        {
+          "titre": "Lire et discuter le scénario",
+          "paragraphes": [
+            "Dans ce scénario, la population diminue d’environ 3,1 millions en vingt ans. Ce résultat est conditionnel : il prolonge deux taux observés sur une seule période. S’ils changent, la trajectoire change. Par exemple, avec une natalité stable mais une mortalité qui baisse, le solde naturel peut se rapprocher de zéro. Une arrivée nette de migrants pourrait aussi atténuer la baisse totale ; sans données, il est impossible de la chiffrer sérieusement.",
+            "Distingue la baisse des effectifs et le vieillissement. Une baisse du nombre d’habitants ne suffit pas à démontrer que la part des personnes âgées augmente. Pour l’affirmer, utilise les données de structure par âge ou le texte du dossier. Puis explique les effets possibles — besoins de soins, retraites, évolution de la population active — sans les présenter comme des conséquences automatiques."
+          ]
+        },
+        {
+          "titre": "Présenter un calcul convaincant dans la copie",
+          "paragraphes": [
+            "Présente la soustraction des taux avec l’unité pour mille, puis la conversion, le nombre d’années et la formule. Termine par une phrase qui commence par « Si ces taux se maintenaient… » ; elle indique le statut du résultat. Un calcul linéaire soustrayant chaque année la quantité de départ n’est qu’une approximation et doit être annoncé comme tel ; ne le substitue pas silencieusement au modèle composé.",
+            "Vérifie le sens avant de rendre ta copie : taux négatif, résultat inférieur au départ ; taux positif, résultat supérieur ; même unité au départ et à l’arrivée. Si aucun document n’est fourni sur les migrations ou les âges, signale la limite plutôt que d’inventer une cause ou un chiffre."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "graphe",
+        "titre": "Projection fictive à taux naturel constant de −0,4 % par an",
+        "abscisse": "Année",
+        "ordonnee": "Millions d’habitants",
+        "points": [
+          [
+            2025,
+            40
+          ],
+          [
+            2030,
+            39.21
+          ],
+          [
+            2035,
+            38.43
+          ],
+          [
+            2040,
+            37.67
+          ],
+          [
+            2045,
+            36.92
+          ]
+        ],
+        "legende": "Modèle calculé à partir de 40 millions en 2025, sans migration nette. Les points sont arrondis ; ce n’est pas une prévision fondée sur des données nationales. L’axe vertical va de 36 à 40 millions et ne part pas de zéro.",
+        "nom": "Population (millions)",
+        "graduations_x": [
+          2025,
+          2030,
+          2035,
+          2040,
+          2045
+        ],
+        "graduations_y": [
+          36,
+          37,
+          38,
+          39,
+          40
+        ]
+      },
+      "exercice": "Un territoire fictif compte 25 millions d’habitants en 2030. Son taux de natalité est de 15 ‰, son taux de mortalité de 9 ‰. En l’absence de donnée migratoire, estime la population en 2040 à taux constant. Puis explique en une phrase comment un taux net de migration de −2 ‰ par an, s’il était connu et constant, modifierait cette estimation.",
+      "reponse": "L’accroissement naturel est 15 − 9 = +6 ‰, soit +0,6 % ou 0,006 en décimal. En dix ans, sans migration nette, 25 × 1,006¹⁰ ≈ 26,54 millions. Avec un taux net de migration de −2 ‰, le taux total serait approximativement +4 ‰ : 25 × 1,004¹⁰ ≈ 26,02 millions. La population augmenterait encore, mais moins vite. Ces deux résultats dépendent du maintien des taux supposés.",
+      "references": [
+        {
+          "titre": "Office du Bac du Sénégal : programme de géographie, problèmes démographiques de la Chine",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Geographie_Tle.pdf#page=37"
+        },
+        {
+          "titre": "Histoire-géographie L–S, bac 2026, 1er groupe, consigne 2 de géographie (2026GLS19-20NA0127)",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/HG-LS-1er-gr-26.pdf#page=2"
+        }
+      ]
     }
   ]
 }

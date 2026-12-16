@@ -117,17 +117,28 @@ def figure(f):
         assert all(len(p)==2 and all(isinstance(v,(int,float)) and math.isfinite(v) for v in p) for p in comp['points']),f
         Y.extend(p[1] for p in comp['points'])
     xmin,xmax=min(X),max(X);ymin,ymax=min(Y),max(Y)
+    def graduations(cle,vmin,vmax):
+        valeurs=f.get(cle)
+        if valeurs is None:return None
+        assert isinstance(valeurs,list) and 2<=len(valeurs)<=8,f
+        assert all(isinstance(v,(int,float)) and math.isfinite(v) for v in valeurs),f
+        assert all(a<b for a,b in zip(valeurs,valeurs[1:])),f
+        assert valeurs[0]<=vmin<=vmax<=valeurs[-1],f
+        return valeurs
+    gx=graduations('graduations_x',xmin,xmax); gy=graduations('graduations_y',ymin,ymax)
+    if gx:xmin,xmax=gx[0],gx[-1]
+    if gy:ymin,ymax=gy[0],gy[-1]
     if ymin==ymax:ymin-=1;ymax+=1
     def x(v):return round(58+450*(v-xmin)/(xmax-xmin),2)
     def y(v):return round(213-165*(v-ymin)/(ymax-ymin),2)
     def n(v):return format(v,'.5g').replace('.',',')
     def coords(a,b,i):return a+(b-a)*i/4
     svg=[f'<svg viewBox="0 0 550 246" role="img" aria-label="{title} : {yl} en fonction de {xl}" xmlns="http://www.w3.org/2000/svg">']
-    for i in range(5):
-        val=coords(ymin,ymax,i); v=y(val)
+    for val in gy or [coords(ymin,ymax,i) for i in range(5)]:
+        v=y(val)
         svg.append(f'<path class="lc-gridline" d="M58 {v}H508"/><text x="50" y="{v+4}" text-anchor="end">{n(val)}</text>')
-    for i in range(5):
-        val=coords(xmin,xmax,i);v=x(val)
+    for val in gx or [coords(xmin,xmax,i) for i in range(5)]:
+        v=x(val)
         svg.append(f'<path class="lc-gridline" d="M{v} 48V213"/><text x="{v}" y="234" text-anchor="middle">{n(val)}</text>')
     svg.append('<path class="lc-axis" d="M58 48v165h450"/>')
     coords_xy=' '.join(f'{x(u)},{y(v)}' for u,v in pts)
