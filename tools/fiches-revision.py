@@ -47,7 +47,7 @@ def marque(s):
     return DEBUT+s+FIN
 
 def ressources(p,url):
-    return f'<link rel="stylesheet" href="{escape(url(p,"fiches-revision-ui.css?v=1"))}">'
+    return f'<link rel="stylesheet" href="{escape(url(p,"fiches-revision-ui.css?v=2"))}">'
 
 def carte(p,target,title,subtitle,url,i=0,icone='📚'):
     couleurs=[('#174b9b','#255fb3'),('#1e6844','#257451'),('#714083','#754588'),('#8a4c18','#9d5124')]

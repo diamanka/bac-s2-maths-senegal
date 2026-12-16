@@ -15,3 +15,12 @@ a.revision-carte{display:block;width:100%;border:0;border-radius:16px;padding:18
 .secs>[data-s="fic"]{border:2px solid #8a5a00;color:#8a5a00}
 .secs>[data-s="fic"].on{background:#8a5a00;border-color:#8a5a00;color:#fff}
 :root[data-theme="dark"] .secs>[data-s="fic"]:not(.on){color:#ffd78b}
+/* Même rangée d’onglets que Maths S2 ; le texte peut revenir à la ligne. */
+:is(.revision-tabs,.secs:has(>#pt-fic),.tabs:has(>#bt-fic),.pt-tabs:has(>#pt-fic),.secs:has(>[data-s="fic"])){flex-wrap:nowrap}
+:is(.revision-tabs,.secs:has(>#pt-fic),.tabs:has(>#bt-fic),.pt-tabs:has(>#pt-fic),.secs:has(>[data-s="fic"]))>button{flex:1 1 0;min-width:0;padding:12px 8px;border:2px solid var(--line,#dbe1ee);border-radius:12px;font-weight:600;white-space:normal;overflow-wrap:normal}
+:is(.revision-tabs,.secs:has(>#pt-fic),.tabs:has(>#bt-fic),.pt-tabs:has(>#pt-fic),.secs:has(>[data-s="fic"]))>button:not(.on){background:var(--card,#fff);color:var(--ink,#16213a)}
+:is(.revision-tabs,.secs:has(>#pt-fic),.tabs:has(>#bt-fic),.pt-tabs:has(>#pt-fic),.secs:has(>[data-s="fic"]))>:is(#pt-ann,#bt-ann,[data-s="ann"],[data-revision-mode="annales"]){border-color:#1a7f4b}
+:is(.revision-tabs,.secs:has(>#pt-fic),.tabs:has(>#bt-fic),.pt-tabs:has(>#pt-fic),.secs:has(>[data-s="fic"]))>:is(#pt-ann,#bt-ann,[data-s="ann"],[data-revision-mode="annales"]).on{background:#1a7f4b;color:#fff}
+:is(.revision-tabs,.secs:has(>#pt-fic),.tabs:has(>#bt-fic),.pt-tabs:has(>#pt-fic),.secs:has(>[data-s="fic"]))>:is(#pt-fic,#bt-fic,[data-s="fic"],[data-revision-mode="fiches"]){border-color:#8a5a00}
+:is(.revision-tabs,.secs:has(>#pt-fic),.tabs:has(>#bt-fic),.pt-tabs:has(>#pt-fic),.secs:has(>[data-s="fic"]))>:is(#pt-fic,#bt-fic,[data-s="fic"],[data-revision-mode="fiches"]).on{background:#8a5a00;color:#fff}
+@media(max-width:420px){:is(.revision-tabs,.secs:has(>#pt-fic),.tabs:has(>#bt-fic),.pt-tabs:has(>#pt-fic),.secs:has(>[data-s="fic"]))>button{font-size:.77rem;padding-inline:5px}}
