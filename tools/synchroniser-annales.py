@@ -759,6 +759,7 @@ def main():
                 assert e.get('sujet_extrait', e['s']) == r['sujet_affiche'], (serie, r['sujet'])
                 e['g'] = r['groupe']
                 e['cl'] = r['corrige']
+                if r.get('partiel'): e['corrige_partiel'] = True
                 seen.append(serie)
         assert sorted(seen) == sorted(r['series']), (r['sujet'], seen)
     # Nettoyer les références héritées au dernier moment : un PDF absent ne
@@ -937,7 +938,7 @@ def main():
             for e in entries:
                 subject=bool(e.get('s') or e.get('scan'))
                 corrected=bool(e.get('c') or e.get('cl') or e.get('scan_c') or e.get('corrige_images'))
-                status=('Sujet + corrigé' if corrected else 'Sujet seul') if subject else 'Pas de sujet disponible'
+                status=(('Sujet + corrigé partiel' if e.get('corrige_partiel') else 'Sujet + corrigé') if corrected else 'Sujet seul') if subject else 'Pas de sujet disponible'
                 links=[]; corrections=[]
                 if e.get('s'): links.append(doc(e.get('sujet_extrait',e['s']),'Sujet',auto=True))
                 elif e.get('scan'): links.append(doc(e['scan'],'Sujet',e['imgs'][0],True))
@@ -954,7 +955,7 @@ def main():
                 else:
                     if e.get('c'):
                         corrections.append(doc(e['c'],e.get('aide') or 'Corrigé'+(' — statut non vérifié' if e.get('cn') else ''),auto=not (e.get('scan_c') or e.get('corrige_images'))))
-                    if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c') or e.get('corrige_images'))))
+                    if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé partiel (non officiel)' if e.get('corrige_partiel') else 'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c') or e.get('corrige_images'))))
                 only_aid=e.get('aide') and (not e.get('cl') and not re.match(r'^Corrigé',e['aide'],re.I))
                 if corrections: links.append('<details class="ann-correction"><summary>'+('Voir le document' if only_aid else 'Voir le corrigé')+'</summary>'+''.join(corrections)+'</details>')
                 documents=e.get('documents',())
@@ -1188,7 +1189,7 @@ function home(){
   var entries=L();
   if(!entries.length)h+='<p class="note">Aucun document pour ce groupe.</p>';
   h+='<div class="ann-grid">'+entries.map(function(e,i){
-    var status=e.s?(e.c||e.cl?'Sujet + corrigé':'Sujet seul'):'Pas de sujet disponible';
+    var status=e.s?(e.c||e.cl?(e.corrige_partiel?'Sujet + corrigé partiel':'Sujet + corrigé'):'Sujet seul'):'Pas de sujet disponible';
     var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';
     return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl)?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
   }).join('')+'</div></div>';
@@ -1204,7 +1205,7 @@ function show(e){
   if(e.s)h+=reader(e.sujet_extrait||e.s,'Sujet',true);
   else h+='<p>Pas de sujet disponible</p>';
   if(e.document_en_premier)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+reader(e.cl,'Corrigé rédigé (format document)',true)+reader(e.c,'Télécharger le corrigé PDF',false)+'</details>';
-  else if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>'+(e.aide?'Voir le document':'Voir le corrigé')+'</summary>'+(e.c?reader(e.c,e.aide?esc(e.aide):'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
+  else if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>'+(e.aide?'Voir le document':'Voir le corrigé')+'</summary>'+(e.c?reader(e.c,e.aide?esc(e.aide):'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,e.corrige_partiel?'Corrigé rédigé partiel (non officiel)':'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
   app.innerHTML=h+'</div>';
   var back=document.getElementById('bk');
   back.onclick=function(){home();var card=app.querySelectorAll('button.yr')[L().indexOf(e)];if(card)card.focus()};
