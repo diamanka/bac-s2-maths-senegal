@@ -318,6 +318,11 @@ def main():
         if meta[p][0] == '449468c938340d527748f429bdc4d59553de32d9fb9f4f2d425ea0df443f0465':
             # PDF de commentaires conservé, mais sans provenance officielle établie.
             non_official.add(p)
+        if meta[p][0] == 'f72a4a0bb712cfb934e9b2e2f9678b94a7cfb63f50f5a36570273b5dc2daebfa':
+            # Les deux copies françaises de 2021 sont en réalité un corrigé
+            # de poésie en arabe. Conserver les PDF aux anciennes URL, sans
+            # les lier au français ni à une autre épreuve non identifiée.
+            dims[p] = (*dims[p][:3], 'hors-catalogue')
     # La première page de cette épreuve porte un code altéré (« NA01NO 1 ») par la
     # composition de l'Office ; la page 2 porte le code complet. On retient ce dernier.
     CODES_REPRIS = {'litterature-arabe/la/2024_rempl_sujet.pdf': '2024GLS38RA0144', 'histoire-geographie/l2/2026_g1_sujet.pdf': '2026GLS19-20NA0127', 'histoire-geographie/l2/2025_g1_sujet.pdf': '2025GLS19-20RA0127', 'histoire-geographie/s2/2025_g2_sujet.pdf': '2025GLS19-20NB0127', 'histoire/l1/2025_g1_corrige.pdf': '2025GLS19-20RA0127'}
@@ -798,6 +803,10 @@ def main():
     # compte pas comme sujet, mais le corrigé valide reste consultable séparément.
     def lien_valide(href):
         u=urlsplit(href)
+        # L'ancienne page matière peut encore réintroduire un document exclu.
+        ent = dims.get(unquote(u.path))
+        if not (u.scheme or u.netloc) and ent and ent[3]=='hors-catalogue':
+            return False
         return bool(u.scheme or u.netloc or (not Path(u.path).is_absolute()
                     and '..' not in Path(u.path).parts and Path(u.path).is_file()))
     for (serie,matiere), entries in records.items():
