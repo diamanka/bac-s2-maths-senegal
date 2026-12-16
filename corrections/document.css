@@ -39,3 +39,10 @@ body.doc-page ol,body.doc-page ul{padding-left:1.3rem}
 :root[data-theme="dark"] .doc-notice{background:#33291d;color:#f3dfae;border-color:#c99a2e}
 @media print{body.doc-page{background:#fff}.doc-outils,.nav-pills,header .navigation,.back,.th-toggle{display:none!important}body.doc-page main{box-shadow:none;border:0;margin:0;max-width:none}.rep,.schema,.doc-notice{break-inside:avoid}@page{size:A4;margin:14mm}}
 @media(max-width:640px){body.doc-page header,body.doc-page .top,body.doc-page .site-header{position:static!important}}
+/* feuilles : un exercice par page, feuilletage précédent/suivant */
+.sheet-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem;margin:.6rem 0 .9rem;font:600 .9rem system-ui,sans-serif;color:var(--mut,#555)}
+.sheet-nav button{padding:.45rem .9rem;border-radius:.5rem;border:1px solid #1b5fc4;background:#fff;color:#1b5fc4;font:600 .9rem system-ui,sans-serif;cursor:pointer}
+.sheet-nav button:disabled{opacity:.4;cursor:default}
+.sheet[hidden]{display:none}
+.sheet{min-height:20rem}
+@media print{.sheet-nav{display:none!important}.sheet[hidden]{display:block!important}.sheet{break-after:page;min-height:0}.sheet:last-child{break-after:auto}}

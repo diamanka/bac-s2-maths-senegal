@@ -46,3 +46,58 @@
   }
   apply(); window.addEventListener('hashchange',apply);
 })();
+// 3. mise en pages « feuilles » : chaque partie (bandeau, exercice, remarques) devient une feuille A4 à feuilleter
+(function(){
+  var main=document.querySelector('main'); if(!main)return;
+  var kids=[].slice.call(main.childNodes);
+  var starts=function(n){return n.nodeType===1&&(n.classList.contains('ex')||n.id==='remarques')};
+  var groups=[], cur=[];
+  kids.forEach(function(n){
+    if(starts(n)&&cur.length){groups.push(cur);cur=[]}
+    cur.push(n);
+  });
+  if(cur.length)groups.push(cur);
+  // seules les fiches avec au moins deux parties passent en feuilles
+  if(groups.filter(function(g){return g.some(starts)}).length<2)return;
+  var wrap=document.createElement('div');wrap.className='sheets';
+  var sheets=groups.map(function(g,i){
+    var s=document.createElement('section');s.className='sheet';s.setAttribute('aria-label','Feuille '+(i+1));
+    g.forEach(function(n){s.appendChild(n)});
+    wrap.appendChild(s);return s;
+  });
+  main.appendChild(wrap);
+  var nav=function(){
+    var d=document.createElement('nav');d.className='sheet-nav';
+    d.innerHTML='<button type="button" data-dir="-1">← Feuille précédente</button><span class="sheet-count"></span><button type="button" data-dir="1">Feuille suivante →</button>';
+    return d;
+  };
+  var top=nav(), bottom=nav();
+  wrap.parentNode.insertBefore(top,wrap);
+  wrap.parentNode.insertBefore(bottom,wrap.nextSibling);
+  var pos=0;
+  function show(i){
+    pos=Math.max(0,Math.min(sheets.length-1,i));
+    sheets.forEach(function(s,k){s.hidden=(k!==pos)});
+    [top,bottom].forEach(function(d){
+      d.querySelector('.sheet-count').textContent='Feuille '+(pos+1)+' / '+sheets.length;
+      d.querySelectorAll('button').forEach(function(b){
+        b.disabled=(b.dataset.dir==='-1'&&pos===0)||(b.dataset.dir==='1'&&pos===sheets.length-1);
+      });
+    });
+    window.scrollTo(0,0);
+  }
+  [top,bottom].forEach(function(d){
+    d.addEventListener('click',function(e){
+      var b=e.target.closest('button'); if(!b)return;
+      show(pos+parseInt(b.dataset.dir,10));
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.target.closest&&e.target.closest('input,textarea,select'))return;
+    if(e.key==='ArrowRight')show(pos+1);
+    if(e.key==='ArrowLeft')show(pos-1);
+  });
+  window.addEventListener('beforeprint',function(){sheets.forEach(function(s){s.hidden=false})});
+  window.addEventListener('afterprint',function(){show(pos)});
+  show(0);
+})();
