@@ -465,7 +465,8 @@ def main():
     scans_lecture_registre=json.loads(read('tools/scans-lecture.json'))
     scans_lecture={p:r['image'] for p,r in scans_lecture_registre.items() if Path(r['image']).is_file()}
     viewer=re.sub(r'(/\* Début scans de lecture \*/).*?(/\* Fin scans de lecture \*/)',
-                  lambda m:m[1]+'var SCANS_LECTURE='+json.dumps(scans_lecture,ensure_ascii=False)+';'+m[2],viewer,count=1,flags=re.S)
+                  lambda m:m[1]+'var SCANS_LECTURE='+json.dumps(scans_lecture,ensure_ascii=False)+';'
+                           +'var MARQUES_NUMERISATION='+json.dumps([p for p in scans_lecture if scans_lecture_registre[p].get('method')=='scanner'])+';'+m[2],viewer,count=1,flags=re.S)
     write('sujets.html',viewer)
 
     scans=defaultdict(list)
@@ -1030,7 +1031,10 @@ def main():
             source=''
             if nettoye:
                 original=target+'&original=1'+('&corr=1' if text=='Corrigé' else '')
-                source=('<p class="ann-note">Copie de lecture. Crédit du scan : Mouhamadou Ka, professeur au LCOFT. '
+                credit = ('Crédit du scan : Mouhamadou Ka, professeur au LCOFT. '
+                          if any(im in scans_lecture and scans_lecture_registre[im].get('method')!='scanner' for im in images)
+                          else 'Marque de numérisation retirée dans la marge. ')
+                source=('<p class="ann-note">Copie de lecture. '+credit+
                         f'<a href="{escape(url(page,original))}">Voir le scan original</a></p>')
             return f'<div class="ann-reader" data-kind="{kind}"'+(' data-auto' if auto else '')+extra+'>'+a+source+'<div class="ann-render"></div></div>'
         def visible_entries(entries):

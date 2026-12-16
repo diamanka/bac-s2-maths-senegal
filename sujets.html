@@ -76,19 +76,21 @@ function P(y,g){
  if(SER==="s1"){return g===1?"sujets/s1/g1/"+y+"/":g===2?"sujets/s1/g2/"+y+"/":"sujets/s1/rempl/"+y+"/"}
  return g===1?"sujets/"+y+"/":g===2?"sujets/g2/"+y+"/":"sujets/rempl/"+y+"/"
 }
-/* Début scans de lecture */var SCANS_LECTURE={};/* Fin scans de lecture */
+/* Début scans de lecture */var SCANS_LECTURE={};var MARQUES_NUMERISATION=[];/* Fin scans de lecture */
 var MODE_ORIGINAL=new URLSearchParams(location.search).get("original")==="1";
 function imgs(y,g,t,n){
- var h='<div class="pages">',changed=false;
+ var h='<div class="pages">',changed=false,withCredit=false;
  for(var i=1;i<=n;i++){
   var original=P(y,g)+t+i+'.jpg',image=(!MODE_ORIGINAL&&SCANS_LECTURE[original])||original;
   changed=changed||image!==original;
+  withCredit=withCredit||(image!==original&&!MARQUES_NUMERISATION.includes(original));
   h+='<img loading="lazy" alt="Épreuve '+y+(t==="s"?" – sujet":" – corrigé")+', page '+i+'" src="'+image+'">';
  }
  var note='';
  if(changed){
   var q='?ser='+SER+'&amp;g='+g+'&amp;y='+y+'&amp;original=1'+(t==='c'?'&amp;corr=1':'');
-  note='<p class="note">Copie de lecture. Crédit du scan : Mouhamadou Ka, professeur au LCOFT. <a href="'+q+'">Voir le scan original</a></p>';
+  var mention=withCredit?'Crédit du scan : Mouhamadou Ka, professeur au LCOFT. ':'Marque de numérisation retirée dans la marge. ';
+  note='<p class="note">Copie de lecture. '+mention+'<a href="'+q+'">Voir le scan original</a></p>';
  }
  return note+h+'</div>';
 }
