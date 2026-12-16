@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Analyse des systèmes électriques T2 2026 – Corrigé non officiel</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:#172744;--mut:#475a76;--primary:#174d90;--page:#f3f6fb;--card:#fff;--line:#cdd9ec;--notice:#fff4d8}
+:root[data-theme="dark"]{--ink:#e8efff;--mut:#bdcbe3;--primary:#a6ccff;--page:#10192a;--card:#17243b;--line:#344968;--notice:#33291d}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.62 "Spectral",system-ui,sans-serif}main,header>div{max-width:800px;margin:auto;padding:1rem}header{position:sticky;top:0;z-index:20;background:rgba(220,235,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}:root[data-theme="dark"] header::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}h1{font-size:clamp(1.45rem,5vw,2.25rem);line-height:1.2;margin:.35rem 0}.kicker{color:var(--mut);font-weight:650;margin:0}a{color:var(--primary)}.navigation{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:.55rem 0 0}.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover{filter:brightness(1.08)}.avis{background:var(--notice);padding:.75rem 1rem;border-radius:.5rem}.solution{padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:.7rem;margin:1rem 0}h2{font-size:1.2rem;margin:0 0 .55rem;color:var(--primary)}h3{font-size:1.03rem;margin:.9rem 0 .2rem}ol,ul{padding-left:1.55rem}li+li{margin-top:.45rem}p{margin:.55rem 0}.table{overflow-x:auto}table{border-collapse:collapse;text-align:left;width:100%;font-variant-numeric:tabular-nums}th,td{padding:.45rem;border-bottom:1px solid var(--line)}th{color:var(--mut)}figure{margin:1rem 0 0}img{display:block;width:100%;max-width:660px;border-radius:.45rem}figcaption{color:var(--mut);font-size:.9rem;margin-top:.35rem}/*senegal*/
+
+:root[data-theme="dark"] 
+/*home-pill*/
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill:hover{background:#1b3a6b}
+.home-pill.search-pill{background:#00853f}
+.home-pill.search-pill:hover{background:#006b33}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}
+</style><link rel="stylesheet" href="document.css"><script defer src="document.js"></script><meta name="code-epreuve" content="2026TT216NA0144"><style>main table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{padding:.32em;vertical-align:top;border:1px solid var(--line);overflow-wrap:anywhere}main figure{margin:.75rem 0}main figure svg{width:100%;height:auto;max-width:530px;display:block;margin:auto}figcaption{font-size:.92em;color:var(--mut);padding:.5rem 0}section[id]{scroll-margin-top:12rem}@media(max-width:390px){td,th{font-size:.78rem;padding:.25em}}</style></head><body><header><div><p class="kicker">Baccalauréat du Sénégal · Série T2 · 2026 · 1er groupe</p><h1>Analyse des systèmes électriques</h1><nav aria-label="Navigation"><a href="../annales-par-serie/t1-t2/#t2-ase">← Annales T2</a> · <a href="../technique/t1t2/2026_t2_ase_sujet.pdf">Sujet original (PDF)</a></nav></div></header><main><p class="avis"><strong>NON OFFICIEL</strong> · Proposition rédigée par une IA, non relue par un enseignant. Code : <b>2026TT216NA0144</b>.</p><div><p><a href="#ex1">Partie 1</a> · <a href="#ex2">Partie 2</a> · <a href="#ex3">Partie 3</a> · <a href="#ex4">Partie 4</a> · <a href="#ex5">Partie 5</a></p><p>Le moteur M1 entraîne la boudineuse ; le moteur M2 entraîne le convoyeur. Les schémas ci-dessous servent à résoudre l’épreuve, pas à câbler ou dimensionner une installation réelle.</p>
+<section id="ex1">
+<h2>1. Bilan des puissances du moteur M2</h2>
+<p><strong>1.1.</strong> Le réseau fournit 400 V <em>entre phases</em>. On choisit le couplage <strong>étoile</strong> : chaque enroulement reçoit 400/√3 ≈ 231 V, soit environ 230 V. Sur la plaque du DR1, relier ensemble W2, U2 et V2 ; raccorder les trois phases séparément à U1, V1 et W1. Le point étoile n’est pas relié au neutre.</p>
+<p><strong>1.2.</strong> Sur le DR1, inscrire à gauche la puissance électrique absorbée P<sub>a</sub>, puis au point de passage la puissance transmise au rotor P<sub>tr</sub> et à droite la puissance utile P<sub>u</sub>. Les sorties vers le bas sont, dans l’ordre : pertes Joule au stator, pertes fer au stator, pertes Joule au rotor et pertes mécaniques. Les pertes fer rotoriques sont négligées.</p>
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="titre-bilan" role="img" viewBox="0 0 320 278"><title id="titre-bilan">Bilan de puissance du moteur M2</title>
+<g fill="currentColor" font-family="system-ui,sans-serif" font-size="12">
+<text x="20" y="18">2 020,3 W absorbés</text><text x="20" y="85">1 733,2 W transmis au rotor</text>
+<text x="20" y="151">1 652,3 W mécaniques</text><text x="20" y="227">1 501,3 W utiles sur l’arbre</text>
+<text x="146" y="45">– 136,1 W Joule stator</text><text x="146" y="62">– 151 W fer stator</text>
+<text x="146" y="121">– 80,9 W Joule rotor</text><text x="146" y="190">– 151 W mécaniques</text>
+</g>
+<path d="M37 24v44l-4-7m4 7 4-7 M37 91v43l-4-7m4 7 4-7 M37 159v51l-4-7m4 7 4-7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M38 43h101 M38 59h101 M38 117h101 M38 186h101" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4"/>
+</svg><figcaption>À chaque étape du bilan, on retire les pertes à la puissance entrante. Valeurs arrondies après calcul.</figcaption>
+</figure>
+<p><strong>1.3.</strong> P<sub>a</sub> = √3 × 400 × 3,6 × 0,81 = <strong>2 020,3 W</strong>. U est la tension composée et I le courant de ligne.</p>
+<p><strong>1.4.</strong> En étoile, le courant d’un enroulement égale le courant de ligne : P<sub>js</sub> = 3RI² = 3 × 3,5 × 3,6² = <strong>136,1 W</strong>.</p>
+<p><strong>1.5.</strong> P<sub>tr</sub> = P<sub>a</sub> − P<sub>js</sub> − P<sub>fs</sub> = 2 020,3 − 136,1 − 151 = <strong>1 733,2 W</strong>. Les pertes mécaniques interviennent plus loin, pas avant le rotor.</p>
+<p><strong>1.6.</strong> Avec 4 pôles, le synchronisme vaut n<sub>s</sub> = 120 × 50/4 = 1 500 tr/min. Le glissement est g = (1 500 − 1 430)/1 500 = 0,04667. Ainsi P<sub>jr</sub> = gP<sub>tr</sub> = <strong>80,9 W</strong>. P<sub>tot</sub> = P<sub>js</sub> + P<sub>fs</sub> + P<sub>jr</sub> + P<sub>méc</sub> = <strong>519,0 W</strong>.</p>
+<p><strong>1.7.</strong> P<sub>u</sub> = P<sub>a</sub> − P<sub>tot</sub> ≈ 1 501,3 W ; η = P<sub>u</sub>/P<sub>a</sub> ≈ <strong>74,3 %</strong>. Avec le couple nominal donné, le contrôle T × 2πn/60 donne 1 497,5 W : les deux résultats concordent à environ 4 W près, compte tenu des arrondis des données.</p>
+</section>
+<section id="ex2">
+<h2>2. Variateur de vitesse du convoyeur</h2>
+<p><strong>2.1.</strong> Le DT1 couvre 380 à 480 V triphasés. Lire la ligne 1,5 kW demandée : <strong>ATV71E5U15N4</strong>. Cette référence se retrouve dans la nomenclature du DR2.</p>
+<p><strong>2.2.</strong> Le curseur ne débite pas de courant dans le modèle du DR2. Le potentiomètre forme donc un pont diviseur de 1 000 Ω : V<sub>r</sub> = 10 × R<sub>1</sub>/(R<sub>0</sub> + R<sub>1</sub>). À 6 V, <strong>R<sub>1</sub> = 600 Ω</strong> (en bas, du curseur au 0 V) et <strong>R<sub>0</sub> = 400 Ω</strong> (en haut).</p>
+<p><strong>2.3.</strong> La proportionnalité est donnée : n<sub>r</sub> = (6/10) × 1 430 = <strong>858 tr/min</strong>.</p>
+<p><strong>2.4.</strong> Sur le DR2, compléter les trois voies dans le même ordre de phases : R, S, T → disjoncteur magnétothermique tripolaire Q1 → contacts de puissance KM4 → R/L1, S/L2, T/L3 du variateur. À sa sortie, U/T1, V/T2, W/T3 rejoignent respectivement U, V, W du moteur M2. Le conducteur PE du croquis relie les masses et ne passe pas dans un contact de puissance. Les autres liaisons déjà imprimées sur le DR2 ne sont pas à reproduire dans les cases de puissance.</p>
+<p><strong>2.5.</strong> Sur le secondaire du transformateur du DR2, après Q3 et l’arrêt S1 (contact normalement fermé, d’où S̄1), placer deux branches en parallèle : le bouton de marche S2 (normalement ouvert), ou la série <em>a</em> et <em>km4</em>. Réunir les branches avant la bobine KM4, qui revient à l’autre borne du secondaire. Le contact auxiliaire <em>km4</em> est normalement ouvert et permet le maintien ; le contact <em>a</em> doit conduire quand la formule donne a = 1. Le sujet ne précise pas le numéro de ses bornes ni la configuration du relais du variateur.</p>
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="titre-km4" role="img" viewBox="0 0 320 125"><title id="titre-km4">Traduction de l’équation de commande de KM4</title>
+<g fill="none" stroke="currentColor" stroke-width="1.6">
+<path d="M10 60H55 M80 60h25v-27h30m25 0h35v27h23 M105 60v28h12m23 0h14m23 0h18V60m72 0h42"/>
+<path d="M55 60l24-9 M145 30v7m10-7v7 M126 85v7m10-7v7 M160 85v7m10-7v7"/><rect x="218" y="49" width="49" height="22" rx="3"/>
+<path d="M135 33h10m10 0h5 M117 88h9m10 0h4 M154 88h6m10 0h7"/>
+</g>
+<g fill="currentColor" font-family="system-ui,sans-serif" font-size="12">
+<text x="21" y="51">Q3</text><text x="55" y="38">S̄1</text><text x="143" y="23">S2</text><text x="125" y="106">a</text><text x="154" y="106">km4</text><text x="225" y="64">KM4</text>
+</g>
+</svg><figcaption>On lit le schéma de gauche à droite : autorisation Q3, arrêt S1, puis ordre de marche S2 ou maintien si a et km4 conduisent. Schéma logique simplifié, pas un plan d’installation.</figcaption>
+</figure>
+</section>
+<section id="ex3">
+<h2>3. Couplage et appareillage du moteur M1</h2>
+<p><strong>3.1.</strong> La puissance active absorbée est 4 000/0,85 = 4 705,9 W. Le courant de ligne nominal vaut I<sub>1</sub> = 4 705,9/(√3 × 400 × 0,8) = <strong>8,49 A</strong>.</p>
+<p><strong>3.2–3.3.</strong> Démarrage en <strong>étoile</strong> (réduction de la tension par enroulement à 400/√3 ≈ 231 V), puis marche normale en <strong>triangle</strong>. Chaque enroulement est donc prévu pour <strong>400 V</strong> ; la plaque correspondrait à 400 V Δ / 690 V Y. Ce n’est pas le moteur 230/400 V de la question 1.</p>
+<p><strong>3.4.</strong> Lire la légende de la feuille 5 : KM2 est le contacteur <em>ligne</em>, KM1 <em>étoile</em> et KM3 <em>triangle</em>. Toutes les phases traversent KM2 avant la séparation des branches. En triangle, le courant nominal de chaque branche, donc celui vu par F1 et par KM3, vaut I<sub>1</sub>/√3 ≈ <strong>4,90 A</strong>. Le repère usuel de choix pour KM1 en étoile-triangle est I<sub>1</sub>/3 ≈ <strong>2,83 A</strong> ; ce n’est pas le courant instantané de démarrage, non calculable avec les données.</p>
+<table>
+<thead><tr><th scope="col">Repère</th><th scope="col">Critères de l’exercice</th><th scope="col">Choix dans les documents</th></tr></thead>
+<tbody>
+<tr><th scope="row">Q1</th><td>Sectionneur porte-fusibles tripolaire, en amont : courant de ligne 8,49 A, tension d’emploi au moins 400 V.</td><td>DT2 : <strong>LS1 D323</strong> (bloc 25 A, 3 pôles, cartouches 10 × 38, raccordement à ressort). LS1 D32 si raccordement par vis exigé. Le calibre du bloc n’est pas celui des cartouches.</td></tr>
+<tr><th scope="row">KM2</th><td>Contacteur tripolaire de ligne, 8,49 A, 400 V, catégorie AC-3.</td><td>DT4 : <strong>LC1 D09…</strong> (9 A, 4 kW à 400 V).</td></tr>
+<tr><th scope="row">KM1</th><td>Contacteur tripolaire étoile, dimensionnement 2,83 A, circuit 400 V.</td><td>DT4 : <strong>LC1 D09…</strong>, plus petit modèle de la gamme montrée.</td></tr>
+<tr><th scope="row">KM3</th><td>Contacteur tripolaire triangle, 4,90 A, circuit 400 V.</td><td>DT4 : <strong>LC1 D09…</strong>, plus petit modèle de la gamme montrée.</td></tr>
+<tr><th scope="row">F1</th><td>Relais thermique tripolaire classe 10 A (classe de déclenchement), sur les branches à 4,90 A en marche ; réglage <strong>4,90 A</strong> ; circuit 400 V.</td><td>DT3 : <strong>LRD 10</strong>, plage 4 à 6 A, compatible avec le contacteur D09 indiqué.</td></tr>
+</tbody>
+</table>
+<p>Le DT4 donne des références de base : ne pas inventer le suffixe de bobine des contacteurs de M1, dont la tension de commande n’est pas spécifiée. Le 230 V du DR2 concerne KM4 et le variateur de M2. La coordination exacte des protections nécessite d’autres données que les extraits fournis.</p>
+</section>
+<section id="ex4">
+<h2>4. Défaut d’isolement en régime TT</h2>
+<p>L’intitulé de la feuille 5 mentionne « M3 », mais le texte et le DR4 désignent M1 ; le calcul s’appuie sur les résistances et la tension données.</p>
+<p><strong>4.1.</strong> Premier T : un point de la source (ici le neutre) est relié directement à la terre. Second T : les masses de l’installation sont reliées à une prise de terre locale, distincte de celle du neutre.</p>
+<p><strong>4.2.</strong> Lors d’un premier défaut phase–masse, un courant s’écoule par le conducteur de protection et les prises de terre ; une tension apparaît entre la masse et la terre de référence. Le retour ne se fait pas par un conducteur neutre de la charge.</p>
+<p><strong>4.3.</strong> Boucle équivalente : <strong>phase → défaut → masse → R<sub>m</sub> → terre → R<sub>n</sub> → neutre de la source</strong>. Dans ce modèle, les deux résistances sont en série avec une source phase–neutre d’environ 230 V ; les autres impédances sont négligées.</p>
+<p><strong>4.4.</strong> I<sub>d</sub> ≈ 230/(15 + 10) = <strong>9,2 A</strong>.</p>
+<p><strong>4.5.</strong> U<sub>d</sub> = R<sub>m</sub>I<sub>d</sub> = 15 × 9,2 = <strong>138 V</strong>. Multiplier par R<sub>m</sub> seulement : on mesure la tension de la masse par rapport à la terre.</p>
+<p><strong>4.6.</strong> <strong>Non, pas sans coupure automatique adaptée.</strong> 138 V dépasse la limite de 50 V du sujet. Le courant d’un tel défaut ne garantit pas une coupure assez rapide par la seule protection contre les surintensités ; il faut une protection différentielle adaptée.</p>
+<p><strong>4.7.</strong> Le critère de l’exercice est R<sub>m</sub>I<sub>Δn</sub> ≤ U<sub>L</sub>, d’où I<sub>Δn</sub> ≤ 50/15 = <strong>3,33 A</strong>. C’est une borne supérieure, pas un calibre à acheter. Un seuil différentiel de 300 mA, à titre d’exemple, satisfait ce calcul (15 × 0,3 = 4,5 V) ; le type, les temps de coupure et les exigences d’une installation réelle ne se déduisent pas de cette seule inégalité.</p>
+</section>
+<section id="ex5">
+<h2>5. Section du câble C1 (DT5 à DT7)</h2>
+<p><strong>5.1.</strong> Le courant d’emploi est celui de M1 en marche normale : I<sub>b</sub> = <strong>8,49 A</strong> (question 3.1). La puissance P de la formule DT5 est la puissance électrique active absorbée, non les 4 kW utiles.</p>
+<p><strong>5.2.</strong> Le sujet ne fixe pas séparément le calibre et le type des cartouches protégeant C1 ; la valeur dépend de ce choix. En prenant pour le calcul scolaire des cartouches <strong>12 A</strong> en amont (calibre supérieur à 8,49 A, par exemple dans la colonne aM du DT3), appliquer la règle DT5 pour les fusibles de moins de 16 A : I<sub>z</sub> = 1,31 × 12 = <strong>15,72 A</strong>. Le bloc porte-fusibles 25 A ne fixe pas I<sub>n</sub> du fusible. Ce calcul ne remplace pas une vérification de coordination des appareils.</p>
+<p><strong>5.3.</strong> Câble <em>multiconducteur</em> sur chemin de câbles perforé : lettre <strong>E</strong> (DT5, tableau 1).</p>
+<p><strong>5.4.</strong> Pour la pose donnée, DT6 indique <strong>K<sub>1</sub> = 1</strong> (E, autres cas) ; <strong>K<sub>2</sub> = 0,82</strong> (C1 + C2 + C3, trois câbles supposés jointifs et en une seule couche, chemin perforé) ; <strong>K<sub>3</sub> = 0,93</strong> (PVC, 35 °C).</p>
+<p><strong>5.5.</strong> K = 1 × 0,82 × 0,93 = <strong>0,7626</strong>. Il faut lire le tableau pour un courant fictif I′<sub>z</sub> = I<sub>z</sub>/K = 15,72/0,7626 ≈ <strong>20,61 A</strong>.</p>
+<p><strong>5.6.</strong> Dans le DT7, lire <strong>cuivre, lettre E, PVC3</strong> : les trois phases sont chargées. À 1,5 mm², le tableau donne 18,5 A, insuffisant ; à 2,5 mm², il donne 25 A, suffisant. Avec l’hypothèse de protection annoncée, le tableau conduit à <strong>2,5 mm²</strong>. Pour un calibre ou un dispositif différent, reprendre d’abord 5.2, puis le calcul de I′<sub>z</sub>.</p>
+</section>
+</div></main></body></html>

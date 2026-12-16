@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Génie mécanique STIDD 2026 – Corrigé non officiel</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:#172744;--mut:#475a76;--primary:#174d90;--page:#f3f6fb;--card:#fff;--line:#cdd9ec;--notice:#fff4d8}
+:root[data-theme="dark"]{--ink:#e8efff;--mut:#bdcbe3;--primary:#a6ccff;--page:#10192a;--card:#17243b;--line:#344968;--notice:#33291d}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.62 "Spectral",system-ui,sans-serif}main,header>div{max-width:800px;margin:auto;padding:1rem}header{position:sticky;top:0;z-index:20;background:rgba(220,235,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}:root[data-theme="dark"] header::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}h1{font-size:clamp(1.45rem,5vw,2.25rem);line-height:1.2;margin:.35rem 0}.kicker{color:var(--mut);font-weight:650;margin:0}a{color:var(--primary)}.navigation{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:.55rem 0 0}.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover{filter:brightness(1.08)}.avis{background:var(--notice);padding:.75rem 1rem;border-radius:.5rem}.solution{padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:.7rem;margin:1rem 0}h2{font-size:1.2rem;margin:0 0 .55rem;color:var(--primary)}h3{font-size:1.03rem;margin:.9rem 0 .2rem}ol,ul{padding-left:1.55rem}li+li{margin-top:.45rem}p{margin:.55rem 0}.table{overflow-x:auto}table{border-collapse:collapse;text-align:left;width:100%;font-variant-numeric:tabular-nums}th,td{padding:.45rem;border-bottom:1px solid var(--line)}th{color:var(--mut)}figure{margin:1rem 0 0}img{display:block;width:100%;max-width:660px;border-radius:.45rem}figcaption{color:var(--mut);font-size:.9rem;margin-top:.35rem}/*senegal*/
+
+:root[data-theme="dark"] 
+/*home-pill*/
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill:hover{background:#1b3a6b}
+.home-pill.search-pill{background:#00853f}
+.home-pill.search-pill:hover{background:#006b33}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}
+</style><link rel="stylesheet" href="document.css"><script defer src="document.js"></script><meta name="code-epreuve" content="2026TIDDM23NA0151"><style>main table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{padding:.32em;vertical-align:top;border:1px solid var(--line);overflow-wrap:anywhere}main figure{margin:.75rem 0}main figure svg{width:100%;height:auto;max-width:530px;display:block;margin:auto}figcaption{font-size:.92em;color:var(--mut);padding:.5rem 0}section[id]{scroll-margin-top:12rem}@media(max-width:390px){td,th{font-size:.78rem;padding:.25em}}</style></head><body><header><div><p class="kicker">Baccalauréat du Sénégal · Série STIDD · 2026 · 1er groupe</p><h1>Génie mécanique</h1><nav aria-label="Navigation"><a href="../annales-par-serie/stidd/#genie-mecanique">← Annales STIDD</a> · <a href="../technique/stidd/2026_genie_mecanique_sujet.pdf">Sujet original (PDF)</a></nav></div></header><main><p class="avis"><strong>NON OFFICIEL</strong> · Proposition rédigée par une IA, non relue par un enseignant. Code : <b>2026TIDDM23NA0151</b>.</p><div><p><a href="#ex1">Partie 1</a> · <a href="#ex2">Partie 2</a> · <a href="#ex3">Partie 3</a></p><section id="ex1">
+<h2>A. Étude du système d’hydroformage</h2>
+<p>Les repères des pièces sont ceux du dessin DT3 et de sa nomenclature DT4. Pour la cotation, reprendre les nouveaux repères 01 à 15 du DR2 : ils ne sont pas ceux de DT3.</p>
+<h3>Q1 à Q6. Technologie</h3>
+<ol>
+<li><strong>EN-GJL-150</strong> : fonte grise à graphite lamellaire, classe de résistance minimale à la traction de 150 MPa. <strong>X30Cr13</strong> : acier fortement allié au chrome (inoxydable martensitique), environ 0,30&nbsp;% de carbone et 13&nbsp;% de chrome en masse.</li>
+<li><strong>1</strong> : roulement à billes à une rangée et à contact radial (roulement rigide à billes, type BC en désignation scolaire). Le dessin ne donne pas une série commerciale complète. <strong>3</strong> : garniture de frein à friction de type Ferodo, appliquée sur la surface conique.</li>
+<li><strong>1</strong> assure le guidage en rotation de l’arbre tout en transmettant les efforts aux supports. <strong>3</strong> fournit la surface de frottement qui freine l’élément tournant par rapport au montant fixe 2.</li>
+<li><strong>A</strong> : frein à friction, pour ralentir puis immobiliser la chaîne entraînée. <strong>B</strong> : embrayage multidisque, pour solidariser ou séparer en rotation l’arbre 14 et le groupe poulie-cloche 10–11. <strong>C</strong> : accouplement élastique entre 14 et 29, qui transmet le couple avec une souplesse limitée. <strong>D</strong> : pompe à piston, qui aspire puis refoule le liquide de travail en transformant l’entraînement mécanique en énergie hydraulique.</li>
+<li>Transmission par <strong>adhérence</strong> entre les faces des disques 7 et 8 quand le mécanisme presse leur empilage. Le glissement transitoire au serrage rend l’enclenchement progressif ; il ne constitue pas le régime normal une fois le couple établi.</li>
+<li>L’accouplement de C peut compenser de petits défauts d’alignement et amortir des à-coups torsionnels. Il ne remplace ni les paliers, ni le réglage de l’alignement.</li>
+</ol>
+<h3>Q7 à Q11. Cinématique, cylindrée et puissance</h3>
+<p><strong>Q7.</strong> Dans le DR1, compléter l’ovale au-dessus de l’arbre par la <strong>rotule</strong> entre le patin 18 et le piston 19. Sur l’horizontale, de gauche à droite :</p>
+<ol>
+<li>Le guidage de 29 dans 27 est un <strong>pivot</strong> d’axe horizontal si l’on représente la liaison globale des deux paliers 28 et 17. Si le symbole désigne seulement le palier à aiguilles 28, dessiner un <strong>pivot glissant</strong> local ; l’arrêt axial global vient de l’autre palier.</li>
+<li><strong>Accouplement</strong> de 29 avec 14, assimilé à un encastrement pour la transmission de la rotation en modèle cinématique rigide.</li>
+<li><strong>Pivot</strong> de l’ensemble 10–11 par rapport à 14, coaxial à l’arbre. Les disques peuvent bloquer ce degré de liberté par adhérence.</li>
+<li><strong>Glissière</strong> axiale de 4 par rapport à l’arbre 14 (ou son corps 5 solidaire en rotation), guidée par la forme longitudinale représentée en DT3.</li>
+<li><strong>Pivot</strong> de 14 par rapport au montant 2, axe horizontal commun.</li>
+</ol>
+<p><strong>Q8.1.</strong> C’est un système <strong>excentrique et patin suiveur</strong>, avec rappel du piston : la rotation de l’excentrique transforme le mouvement en translation alternative. <strong>Q8.2.</strong> Le montage complet n’est pas réversible comme transmission continue : depuis une poussée du piston seul, on ne commande ni le sens ni un tour entier de l’arbre, notamment aux points morts. Cela n’exclut pas un couple de retour en certaines positions.</p>
+<p><strong>Q9.</strong> La course est le double de l’excentration réelle, pas le diamètre du piston. Sur DT3, les deux traits d’axe, au niveau de l’excentrique et de l’arbre 29, sont séparés d’environ 5&nbsp;mm sur le dessin annoncé à l’échelle 1:2. On peut aussi contrôler visuellement que cet écart représente environ le quart du diamètre de piston dessiné (20&nbsp;mm). L’excentration réelle vaut donc environ 10&nbsp;mm, et la <strong>course ≈ 20&nbsp;mm</strong>. Sur écran, mesurer le rapport, pas une longueur en millimètres sans étalonnage.</p>
+<p><strong>Q10.</strong> Le diamètre réel du piston est 2 × 20 = 40&nbsp;mm. Avec une phase de refoulement par tour, la cylindrée théorique est V = (π × 40² / 4) × 20 ≈ 25&nbsp;133&nbsp;mm³, soit <strong>25,1&nbsp;cm³ par tour</strong>. Les fuites éventuelles ne sont pas incluses.</p>
+<p><strong>Q11.</strong> Entre trois disques 7 et trois disques 8 alternés, on compte cinq interfaces 7/8. Avec le rayon moyen R = (D + d)/4 = 69,55&nbsp;mm, F = 2500&nbsp;N et f = 0,1, le couple de frottement vaut 5fFR ≈ 86,94&nbsp;N·m. La vitesse angulaire à 1500&nbsp;tr/min vaut 50π&nbsp;rad/s, d’où <strong>P ≈ 13,66&nbsp;kW</strong>. On n’ajoute pas de face d’un flasque si son rôle de surface de friction supplémentaire n’est pas établi. Le modèle du rayon moyen est une approximation ; l’emploi de la formule de pression uniforme donne un résultat très proche.</p>
+<h3>Q12 à Q16. Cotes et roulements</h3>
+<p><strong>Q12.</strong> Orienter les deux jeux vers la droite. Voici un tracé à reporter sur le DR2 avec le roulement 03 prenant appui par ses faces gauches sur les épaulements de 01 et 02. Noter P le plan commun de ces appuis, F le plan de montage du couvercle 14 sur le carter 02 et E le plan d’appui de l’accouplement 07 sur l’arbre 01. On n’ajoute pas la largeur du roulement lorsque les deux cotes se rejoignent dans le même plan P.</p>
+<ul>
+<li><strong>JA.</strong> Partir de la paroi intérieure gauche de 02, aller jusqu’à P (cote A<sub>02</sub> vers la droite), puis jusqu’au bout gauche de 01 (cote A<sub>01</sub> vers la gauche). JA = A<sub>02</sub> − A<sub>01</sub>, donc <strong>JA<sub>min</sub> = A<sub>02,min</sub> − A<sub>01,max</sub></strong>.</li>
+<li><strong>JB.</strong> Partir de la face droite de 14, revenir à F (longueur B<sub>14</sub> vers la gauche), revenir de F à P (longueur B<sub>02</sub> vers la gauche), puis aller de P à E (longueur B<sub>01</sub> vers la droite). Sous l’hypothèse figurée que la face gauche de 07 est en appui en E, JB = B<sub>01</sub> − B<sub>02</sub> − B<sub>14</sub>, donc <strong>JB<sub>max</sub> = B<sub>01,max</sub> − B<sub>02,min</sub> − B<sub>14,min</sub></strong>. Si l’appui de 07 est reporté sur son autre extrémité dans une autre solution de montage, ajouter à la chaîne l’épaisseur signée traversée sur 07.</li>
+</ul>
+<p><strong>Q13.</strong> Dans le DR3, finir les deux portées coaxiales des bagues intérieures sur l’arbre 14 et les alésages correspondants des bagues extérieures dans le moyeu 10. Prévoir des arrêts axiaux : épaulements dans le moyeu et retenue du côté démontable par un couvercle ou un anneau, puis épaulement de l’arbre côté B et retenue réglable du côté A (par exemple rondelle d’appui et écrou). Les arrêts appuient sur les bagues correspondantes, pas sur les billes ; laisser la place aux rayons d’épaulement et au démontage.</p>
+<p><strong>Q14.</strong> Le repère C représente un joint radial à lèvre : emmancher son enveloppe dans le couvercle fixe par rapport à la poulie et faire porter sa lèvre sur la piste lisse de 14, ressort orienté vers le côté à lubrifier (vers les roulements A–B dans cette vue). Le joint ne centre pas l’arbre.</p>
+<p><strong>Q15.</strong> Dans le modèle scolaire « moyeu tournant, effort de courroie de direction fixe », la bague extérieure qui tourne sous la charge demande un montage serré dans le moyeu (par exemple logement N7 selon charge et catalogue) et la bague intérieure peut être montée glissante sur la portée d’arbre (par exemple g6). Dans un calcul réel, réexaminer séparément la rotation de chaque bague par rapport à la direction de charge dans les différents états de l’embrayage : si la charge tourne aussi par rapport à la bague intérieure, un ajustement serré côté arbre peut s’imposer.</p>
+<p><strong>Q16.</strong> Avec cette solution, régler axialement sur les <strong>bagues intérieures</strong>, accessibles du côté démontable et montées glissantes dans le modèle choisi. Les bagues extérieures serrées prennent référence dans le moyeu.</p>
+<h3>Q17 et Q18. Dimensionnement de l’arbre</h3>
+<p><strong>Q17.</strong> En B, l’arbre subit la torsion, l’effort tranchant et la flexion. Le moment de torsion maximal est <strong>20&nbsp;000&nbsp;N·mm</strong>. De part et d’autre de B, l’effort tranchant change de signe sous la force ponctuelle de 400&nbsp;N ; son module maximal vaut <strong>200&nbsp;N</strong>. Le module du moment fléchissant maximal en B vaut 200 × 26 = <strong>5200&nbsp;N·mm</strong>.</p>
+<p><strong>Q18.</strong> Avec la relation fournie, I<sub>Gz</sub>/v = πd³/32 et σ<sub>adm</sub> = 375/3 = 125&nbsp;N/mm². L’inégalité 32√(5200² + 20&nbsp;000²)/(πd³) ≤ 125 donne <strong>d ≥ 11,90&nbsp;mm</strong>, soit 12&nbsp;mm par arrondi au supérieur pour ce modèle. Cette valeur ne contrôle pas les entailles, la fatigue ni les portées de roulement.</p>
+</section>
+<section id="ex2">
+<h2>B. Étude de production</h2>
+<h3>Q19 à Q23. Tournage de l’arbre 14</h3>
+<p><strong>Q19.</strong> Usinage par enlèvement de matière, procédé de <strong>tournage</strong> ; opération de <strong>rainurage extérieur</strong> ; outil à gorge extérieure (outil à saigner à plaquette de largeur adaptée). Les surfaces sont les flancs et le fond de la gorge 7–8–9.</p>
+<p><strong>Q20.</strong> Placer l’arête de l’outil face à la gorge, perpendiculairement à l’axe de la pièce et à hauteur de centre. La pièce tourne (mouvement de coupe, tangent à sa surface) et l’outil avance radialement vers l’axe. L’éventuel déplacement axial sert à finir les flancs si la plaquette ne couvre pas toute la largeur.</p>
+<p><strong>Q21–22.</strong> Montage mixte : prise côté gauche dans un mandrin trois mors approprié et soutien par une contre-pointe tournante côté droit, engagée dans le trou de centre montré au DR4. Le rapport 245/30 ≈ 8,2 rend le soutien utile contre la flexion de cette pièce élancée. Le mandrin entraîne ; la contre-pointe soutient.</p>
+<p><strong>Q23.</strong> Pour la passe axiale de diamètre 30&nbsp;mm, n = 1000V<sub>c</sub>/(πD) ≈ 318,3&nbsp;tr/min. La vitesse d’avance est fn ≈ 47,75&nbsp;mm/min. Si l’on retient la longueur nominale de 200&nbsp;mm indiquée jusqu’à la face 1, plus les 2&nbsp;mm d’engagement, on obtient T<sub>t</sub> = 202/47,75 ≈ <strong>4,23&nbsp;min</strong>, soit <strong>4&nbsp;min 14&nbsp;s</strong>. Attention : 200&nbsp;mm cote la distance 5–1, pas la seule longueur cylindrique 5–8. Si la passe Ø30 s’arrête au flanc 8 et ne couvre pas le bout, il faut retrancher la gorge de 5&nbsp;mm ainsi que la longueur 7–1 non cotée : T<sub>t</sub> = (197 − L<sub>7–1</sub>)/47,75&nbsp;min. La passe de dressage de la face 5 serait un calcul différent (avance radiale).</p>
+<h3>Q24 à Q28. Traitement thermique et structure de l’aluminium</h3>
+<p><strong>Q24.</strong> Donner à l’arbre le compromis dureté–ténacité requis : le durcir par trempe puis réduire sa fragilité grâce au revenu.</p>
+<p><strong>Q25.</strong> La trempe d’un acier apte produit généralement une structure dure, mais fragile et chargée de contraintes internes. Le revenu, effectué à une température inférieure à celle de l’austénitisation, détend cette structure et rend l’arbre moins sensible à la rupture brutale.</p>
+<figure>
+<svg viewBox="0 0 350 195" role="img" aria-labelledby="gm-thermal-title">
+<title id="gm-thermal-title">Allure de la température pour une trempe suivie d’un revenu</title>
+<rect x="1" y="1" width="348" height="193" rx="8" fill="#f3f8fc"/>
+<path d="M37 24V163H329m-7-5 7 5-7 5M32 31l5-7 5 7" fill="none" stroke="#1b364c" stroke-width="2"/>
+<path d="M43 149l48-97h52l14 97h20l29-55h54l44 55" fill="none" stroke="#167189" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#18374f" font-family="sans-serif" font-size="12">
+<text x="12" y="19">T (°C)</text><text x="304" y="183">temps</text><text x="69" y="42">Austénitisation</text>
+<text x="148" y="76">Trempe</text><text x="209" y="84">Revenu</text><text x="247" y="117">Refroidissement</text>
+</g></svg>
+<figcaption><strong>Q26.</strong> Chauffer et maintenir, refroidir rapidement pour tremper, réchauffer à une température plus basse, maintenir puis refroidir. Les températures et durées exactes ne sont pas précisées.</figcaption>
+</figure>
+<p><strong>Q27.</strong> Par rapport à l’état trempé seul, le revenu diminue généralement la dureté et la résistance maximale tout en améliorant la ténacité et en réduisant les contraintes internes. L’acier ainsi traité reste généralement plus dur que dans son état initial recuit, selon le revenu et la nuance choisis.</p>
+<dl>
+<dt><strong>Q28.1. Diamètre de la sphère</strong></dt><dd>Dans une maille CFC, les centres se touchent le long d’une diagonale de face : a√2 = 4r. Le diamètre est 2r = a/√2 = <strong>2,86 × 10<sup>−10</sup>&nbsp;m</strong>.</dd>
+<dt><strong>Q28.2. Volume de la maille</strong></dt><dd>a³ = <strong>6,64 × 10<sup>−29</sup>&nbsp;m³</strong>.</dd>
+<dt><strong>Q28.3. Volume occupé</strong></dt><dd>Les 8 sommets comptent pour 8/8 et les 6 centres de faces pour 6/2, soit 4 atomes par maille. Dans le modèle de sphères jointives, 4 × 4πr³/3 = <strong>4,92 × 10<sup>−29</sup>&nbsp;m³</strong> (environ 74&nbsp;% du volume).</dd>
+<dt><strong>Q28.4. Masse volumique</strong></dt><dd>La masse de la maille est 4M/N<sub>A</sub>. Avec M = 0,027&nbsp;kg/mol et N<sub>A</sub> = 6,022&nbsp;140&nbsp;76 × 10<sup>23</sup>&nbsp;mol<sup>−1</sup>, ρ = 4M/(N<sub>A</sub>a³) ≈ <strong>2700&nbsp;kg/m³</strong>.</dd>
+</dl>
+<h3>Q29 et Q30. Vérin double effet</h3>
+<p><strong>Q29.</strong> À la sortie, le fluide pousse sur toute la section du piston, du côté sans tige. À 4&nbsp;bar = 0,4&nbsp;N/mm², F<sub>th</sub> = 0,4 × π × 30²/4 ≈ <strong>283&nbsp;N</strong>. En appliquant le coefficient fourni s = 0,5 comme facteur d’utilisation, l’effort retenu est <strong>141&nbsp;N</strong>. On ne soustrait la section de tige que pour la rentrée à pression comparable.</p>
+<p><strong>Q30.</strong> Relier l’alimentation d’air préparé à l’orifice 1 du distributeur 5/2, les échappements aux orifices 3 et 5, l’orifice 2 à la chambre de fond (sans tige) et le 4 à la chambre de tige. Les deux commandes électropneumatiques Y+ et Y− déplacent le tiroir bistable. Monter le régulateur de débit unidirectionnel (RDU) sur la ligne 2 pour <strong>étrangler vers la chambre de fond</strong> et laisser passer librement en sens inverse. Cette orientation règle l’admission pendant la sortie, conformément à l’énoncé.</p>
+<table>
+<thead><tr><th>Position du 5/2</th><th>Pression</th><th>Échappement</th></tr></thead>
+<tbody><tr><td>Y+ : sortie</td><td>1 → 2 (par le RDU)</td><td>4 → 5</td></tr><tr><td>Y− : rentrée</td><td>1 → 4</td><td>2 → 3 (clapet libre)</td></tr></tbody>
+</table>
+</section>
+<section id="ex3">
+<h2>Q31. GRAFCET de l’unité de traitement (partie commande)</h2>
+<p>Les noms suivants sont ceux de DT2 ; KM1, KM2+ et KM2− sont traités comme ordres moteurs, malgré l’en-tête « Capteurs » dans le tableau de l’épreuve. t1 à t5 désignent les fins des temporisations. La sortie du plateau est haute lors de chaque déplacement horizontal.</p>
+<table>
+<thead><tr><th>Étape</th><th>Action(s) de commande</th><th>Réceptivité, puis étape</th></tr></thead>
+<tbody>
+<tr><td>0 (initiale)</td><td>Attente au poste de chargement</td><td>S1 · L1 · Dcy · St → 1 ; S1 · L1 · Dcy · ¬St → 30</td></tr>
+<tr><td>1</td><td>KM2+ : monter</td><td>L2 → 2</td></tr>
+<tr><td>2–4 : décapage</td><td>2 KM1, 3 KM2−, 4 lancer T1 (5 min)</td><td>S2 → 3 ; L1 → 4 ; t1 → 5</td></tr>
+<tr><td>5–8 : rinçage 1</td><td>5 KM2+, 6 KM1, 7 KM2−, 8 lancer T2 (5 min)</td><td>L2 → 6 ; S3 → 7 ; L1 → 8 ; t2 → 9</td></tr>
+<tr><td>9–12 : étamage</td><td>9 KM2+, 10 KM1, 11 KM2−, 12 lancer T3 (7 min)</td><td>L2 → 10 ; S4 → 11 ; L1 → 12 ; t3 → 13</td></tr>
+<tr><td>13–16 : rinçage 2</td><td>13 KM2+, 14 KM1, 15 KM2−, 16 lancer T4 (5 min)</td><td>L2 → 14 ; S5 → 15 ; L1 → 16 ; t4 → 17</td></tr>
+<tr><td>17–20 : déchargement</td><td>17 KM2+, 18 KM1, 19 KM2−, 20 comptabiliser une pièce à l’entrée de l’étape</td><td>L2 → 18 ; S6 → 19 ; L1 → 20 ; cnt = 5 → 21 ; cnt &lt; 5 → 24</td></tr>
+<tr><td>21–23 : évacuation du bac</td><td>21 d+, 22 d−, 23 remise à zéro de CNT</td><td>S10 → 22 ; S11 → 23 ; fin de remise à zéro → 24</td></tr>
+<tr><td>24–26 : remise en place</td><td>24 KM2+, 25 retour horizontal, 26 KM2−</td><td>L2 → 25 ; S1 → 26 ; L1 → 0</td></tr>
+<tr><td>30 : défaut de chargement</td><td>Allumer H et lancer T5 (5 s)</td><td>t5 → 0</td></tr>
+</tbody>
+</table>
+<p>Au passage à l’étape 20, incrémenter une seule fois après dépose (et tester le compteur après cette mise à jour). L’énoncé ne précise ni la commande de retour horizontal ni un détecteur dédié de fin de déchargement : les étapes 19–20 et 24–26 donnent une solution de principe en prenant L1 comme fin de descente et en supposant un retour commandable jusqu’à S1, sans inventer d’adresse de sortie. L’absence de pièce au départ réinitialise la séquence après 5&nbsp;s sans vider un compteur de lot déjà entamé ; l’énoncé ne stipule pas l’effacement de ce compteur en cas de défaut.</p>
+</section>
+</div></main></body></html>
