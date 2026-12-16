@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Génie électrique STIDD 2026 – Corrigé non officiel</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:#172744;--mut:#475a76;--primary:#174d90;--page:#f3f6fb;--card:#fff;--line:#cdd9ec;--notice:#fff4d8}
+:root[data-theme="dark"]{--ink:#e8efff;--mut:#bdcbe3;--primary:#a6ccff;--page:#10192a;--card:#17243b;--line:#344968;--notice:#33291d}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.62 "Spectral",system-ui,sans-serif}main,header>div{max-width:800px;margin:auto;padding:1rem}header{position:sticky;top:0;z-index:20;background:rgba(220,235,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}:root[data-theme="dark"] header::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}h1{font-size:clamp(1.45rem,5vw,2.25rem);line-height:1.2;margin:.35rem 0}.kicker{color:var(--mut);font-weight:650;margin:0}a{color:var(--primary)}.navigation{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:.55rem 0 0}.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover{filter:brightness(1.08)}.avis{background:var(--notice);padding:.75rem 1rem;border-radius:.5rem}.solution{padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:.7rem;margin:1rem 0}h2{font-size:1.2rem;margin:0 0 .55rem;color:var(--primary)}h3{font-size:1.03rem;margin:.9rem 0 .2rem}ol,ul{padding-left:1.55rem}li+li{margin-top:.45rem}p{margin:.55rem 0}.table{overflow-x:auto}table{border-collapse:collapse;text-align:left;width:100%;font-variant-numeric:tabular-nums}th,td{padding:.45rem;border-bottom:1px solid var(--line)}th{color:var(--mut)}figure{margin:1rem 0 0}img{display:block;width:100%;max-width:660px;border-radius:.45rem}figcaption{color:var(--mut);font-size:.9rem;margin-top:.35rem}/*senegal*/
+
+:root[data-theme="dark"] 
+/*home-pill*/
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill:hover{background:#1b3a6b}
+.home-pill.search-pill{background:#00853f}
+.home-pill.search-pill:hover{background:#006b33}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}
+</style><link rel="stylesheet" href="document.css"><script defer src="document.js"></script><meta name="code-epreuve" content="TISSE22A0150"><style>
+ main table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{padding:.32em;vertical-align:top;border:1px solid var(--line);overflow-wrap:anywhere}
+ main figure{margin:.75rem 0}main figure svg{width:100%;height:auto;max-width:530px;display:block;margin:auto}
+ figcaption{font-size:.92em;color:var(--mut);padding:.5rem 0}
+ section[id]{scroll-margin-top:12rem}
+ @media(max-width:390px){td,th{font-size:.78rem;padding:.25em}}
+ </style></head><body><header><div><p class="kicker">Baccalauréat du Sénégal · Série STIDD · 2026 · 1er groupe</p><h1>Génie électrique</h1><nav aria-label="Navigation"><a href="../annales-par-serie/stidd/#genie-electrique">← Annales STIDD</a> · <a href="../technique/stidd/2026_genie_electrique_sujet.pdf">Sujet original (PDF)</a></nav></div></header><main><p class="avis"><strong>NON OFFICIEL</strong> · Proposition rédigée par une IA, non relue par un enseignant. Code : <b>TISSE22A0150</b>.</p><div><p><a href="#ex1">Première partie</a> · <a href="#ex2">Deuxième partie</a> · <a href="#ex3">Troisième partie</a> · <a href="#ex4">Quatrième partie</a></p><section id="ex1">
+<h2>A. Partie commande (DR1)</h2>
+<p>On reprend les étapes 0 à 10 du document réponse. <strong>Xᵢ</strong> désigne l'étape i active. Le compteur <strong>N</strong> compte les sacs remplis par trémie ; il est remis à zéro à l'entrée de l'étape 2. On note <strong>t₂</strong> les 5 s de marche initiale du tapis T1, <strong>tₐ</strong> les 5 s depuis le lancement en avant de T2 et du moulin, <strong>tₑ</strong> la fin d'un démarrage étoile et <strong>t₁₀</strong> les 20 s indiquées à l'étape 10 du DR1. Le sujet ne fixe pas de durée de démarrage en étoile.</p>
+<ol>
+<li><strong>Étapes, actions et réceptivités.</strong>
+<table><caption>Un GRAFCET possible pour le cycle décrit</caption><colgroup><col style="width:12%"><col style="width:44%"><col style="width:44%"></colgroup><thead><tr><th scope="col">Étape</th><th scope="col">Actions continues ou à l'entrée</th><th scope="col">Sortie d'étape</th></tr></thead><tbody>
+<tr><th scope="row">0</th><td>Repos ; aucune commande de marche.</td><td>S1 · S7 → 1.</td></tr>
+<tr><th scope="row">1</th><td>H1 clignote.</td><td>Impulsion S2 → 2.</td></tr>
+<tr><th scope="row">2</th><td>KM1 ; démarrer la temporisation t₂ et remettre N à 0 à l'entrée. H1 éteint.</td><td>t₂ → 3.</td></tr>
+<tr><th scope="row">3</th><td>KM1 + KM7 : tapis T1 et décortiqueuse.</td><td>S3 → 4.</td></tr>
+<tr><th scope="row">4</th><td>H1 fixe. KM1 et KM7 sont coupés.</td><td>S4 → 5.</td></tr>
+<tr><th scope="row">5</th><td>KM2 + KM4 + KM6 : T2 avant en étoile et moulin ; lancer la temporisation tₐ de 5 s à l'entrée. Garder V1 et EV fermées.</td><td>Fin du démarrage étoile → 6, avec coupure préalable de KM4.</td></tr>
+<tr><th scope="row">6</th><td>KM2 + KM5 + KM6 : T2 avant en triangle et moulin. La temporisation tₐ reste référencée au lancement précédent.</td><td>S4 · tₐ → 7.</td></tr>
+<tr><th scope="row">7</th><td>KM2 + KM5 + KM6 + KV1 + KV2 : ouverture de la trémie et du moulin, avec tapis et moulin en marche.</td><td>S4 · S5 → 8.</td></tr>
+<tr><th scope="row">8</th><td>KM6 et H2. T2 arrêté, KV1 et KV2 coupées. Incrémenter N une seule fois à l'entrée.</td><td>Si N &lt; 4 et un nouveau sac est posé après dégagement → 5. Si N = 4 et ¬S4 → 9.</td></tr>
+<tr><th scope="row">9</th><td>KM3 + KM4 : départ de T2 en arrière, en étoile.</td><td>Fin du démarrage étoile → 10, avec coupure préalable de KM4.</td></tr>
+<tr><th scope="row">10</th><td>KM3 + KM5 : T2 en arrière, en triangle. Temporisation t₁₀.</td><td>t₁₀ · S6 → 0 ; t₁₀ · ¬S6 → 2, sans S2.</td></tr>
+</tbody></table>
+<p>Pour la boucle de l'étape 8, mémoriser d'abord le dégagement de la place (S4 et S5 relâchés), puis autoriser la remontée de S4. Un sac plein resté en place ne doit pas compter comme le suivant. L'ouverture de KV1 et KV2 doit attendre que le tapis soit en régime de remplissage. Si l'on compte strictement 20 s de marche arrière comme l'indique le texte, les mesurer dès le début de l'étape 9 ; l'écriture imprimée <em>T10/X10/20 s</em> les compte depuis l'étape 10. Les deux conventions ne coïncident que si l'on néglige la durée de l'étape 9. S0 est une demande d'arrêt prioritaire au niveau de la commande ; le DR1 ne détaille pas sa logique de réarmement.</p>
+</li>
+<li><strong>Équations d'étapes.</strong> Notons <em>R</em> « un nouveau sac est posé après dégagement et N &lt; 4 », <em>F</em> « ¬S4 et N = 4 », et <em>tₑ₉</em> la fin du départ étoile arrière. En écriture activation–maintien, Xᵢ⁺ représente l'état suivant dans le modèle discret :
+<ul>
+<li><strong>X₂⁺ = X₁·S2 + X₁₀·t₁₀·¬S6 + X₂·¬t₂.</strong></li>
+<li><strong>X₉⁺ = X₈·F + X₉·¬tₑ₉.</strong></li>
+<li><strong>X₅⁺ = X₄·S4 + X₈·R + X₅·¬tₑ₅</strong>, avec tₑ₅ la fin du départ étoile avant.</li>
+</ul>
+<p>Les deux premiers termes de X₂⁺ et X₅⁺ décrivent les arrivées possibles ; le dernier terme conserve l'étape tant que sa réceptivité de sortie est fausse. Les équations sont écrites hors demande S0.</p></li>
+</ol>
+</section>
+<section id="ex2">
+<h2>B. Moteurs asynchrones (DR2 et DR3)</h2>
+<ol>
+<li><strong>Plaque de M1 :</strong> 230 V entre phases en triangle (6,65 A) ou 400 V entre phases en étoile (3,84 A) ; puissance mécanique nominale 1,5 kW ; vitesse 1 440 tr/min ; rendement indiqué 76 % ; cos φ = 0,78. Sur le réseau du sujet, la ligne pertinente est <strong>400 V / étoile / 3,84 A</strong>.</li>
+<li><strong>Bilan des puissances.</strong> De Pₐ à Pₜᵣ, retrancher les pertes Joule au stator puis les pertes fer du stator. De Pₜᵣ à Pₜᵣ(1−g), retrancher les pertes Joule au rotor Pₜᵣ·g, où g est le glissement. De Pₜᵣ(1−g) à Pᵤ, retrancher enfin les pertes mécaniques.</li>
+<li><strong>Puissance absorbée par M1.</strong> En triphasé équilibré, Pₐ = √3 · U · I · cos φ, avec U entre phases. D'où √3 × 400 × 3,84 × 0,78 ≈ <strong>2 075 W</strong>. Le quotient 1 500/0,76 fournirait environ 1 974 W avec les deux autres valeurs nominales indiquées ; la plaque ne donne pas exactement le même résultat. Ici on emploie la formule demandée avec les valeurs électriques lues.</li>
+<li><strong>Couplage théorique de M1, sur le dessin.</strong> Identifier les enroulements U–X, V–Y et W–Z ; représenter les trois extrémités X, Y, Z réunies au point étoile, et les entrées U, V, W du côté des trois phases. Ainsi chaque enroulement reçoit U/√3 ≈ 230 V. Ne pas interpréter le dessin comme une procédure d'intervention sur une installation.</li>
+<li><strong>Puissance utile de M3 :</strong> Pᵤ = η·Pₐ = 0,85 × 8 824 = <strong>7 500,4 W ≈ 7,50 kW</strong>. On n'applique pas le cos φ une deuxième fois puisque Pₐ est déjà une puissance active.</li>
+<li><strong>Principe du schéma de puissance de M2.</strong> Dans le DR3, Q1 est en amont des deux contacteurs de sens. Si l'on nomme U1, V1, W1 les trois entrées et U2, V2, W2 leurs extrémités respectives, compléter le schéma par les correspondances théoriques suivantes :
+<ul>
+<li>KM2 : ordre direct L1 → U1, L2 → V1, L3 → W1. KM3 : ordre inverse en échangeant L1 et L3. Le croisement de deux phases est déjà amorcé dans le dessin.</li>
+<li>KM4 : fermer l'étoile en réunissant U2, V2 et W2. KM5 : fermer le triangle en associant U2–V1, V2–W1 et W2–U1.</li>
+<li>En avant : KM2 + KM4 au départ, puis KM2 + KM5 en régime. En arrière : KM3 + KM4, puis KM3 + KM5. Les paires KM2/KM3 et KM4/KM5 sont mutuellement exclusives. Le cas suppose que M2 est prévu pour tourner en triangle à la tension composée de son réseau ; la plaque de M1 ne peut pas servir à cette vérification.</li>
+</ul>
+</li></ol>
+</section>
+<section id="ex3">
+<h2>C. Transformateur, pont redresseur et moteur continu (DR4 à DR6)</h2>
+<p>Le DR4 parle d'un moteur continu pour T2, alors que la description de l'unité et le DR3 présentent M2 comme un moteur asynchrone triphasé. Le DR6 parle en outre d'un « store ». On traite ici le <strong>modèle autonome MCC1</strong> du DR4 au DR6, sans le confondre avec M2.</p>
+<h3>1. Transformateur (DR4)</h3>
+<ol>
+<li><strong>Amplitude.</strong> Sur CH2, la crête est à environ 3,8 divisions au-dessus de la ligne zéro. Avec 10 V/div, U₂,max ≈ <strong>38 V</strong>, ou environ 40 V si on lit la crête à la division entière. Il s'agit d'une valeur de crête, pas d'une valeur efficace.</li>
+<li><strong>Fonction.</strong> Abaisser la tension alternative et séparer électriquement primaire et secondaire comme sur le schéma. L'alternatif est redressé à l'étage suivant ; le transformateur seul ne fournit pas une tension continue.</li>
+</ol>
+<h3>2. Redresseur (DR5)</h3>
+<ol>
+<li><strong>Chemins du courant.</strong> Pour u₂ &gt; 0, D1 et D4 conduisent (interrupteurs fermés) ; D2 et D3 sont bloquées. Courant : borne haute du secondaire → D1 → charge du haut vers le bas → D4 → borne basse. Pour u₂ &lt; 0, D2 et D3 conduisent ; D1 et D4 sont bloquées. Courant : borne basse → D2 → charge dans le même sens → D3 → borne haute. Ce repérage reprend les quatre étiquettes du DR4.</li>
+<li><strong>Chronogramme.</strong> Avec les diodes idéales, <strong>u₃(t) = |u₂(t)|</strong>. Reproduire les bosses positives et retourner la demi-onde négative de 10 à 20 ms au-dessus de l'axe du temps.</li>
+<li><strong>Fréquence.</strong> u₂ a pour période 20 ms. Les bosses de u₃ reviennent toutes les 10 ms ; f₃ = 1/(10×10⁻³) = <strong>100 Hz</strong>. La polarité est constante, mais pas la valeur de u₃. Le courant constant du DR5 est une hypothèse du modèle.</li>
+</ol>
+<figure>
+<svg viewBox="0 0 360 152" role="img" aria-labelledby="ond-title ond-desc" style="width:100%;max-width:500px;height:auto">
+<title id="ond-title">Tension de sortie du pont monophasé double alternance</title>
+<desc id="ond-desc">Trois demi-ondes toutes positives ; zéros à zéro, dix, vingt et trente millisecondes et maxima environ à cinq, quinze et vingt-cinq millisecondes.</desc>
+<path d="M37 18v100h279" fill="none" stroke="currentColor"/>
+<path d="M37 118 Q82 16 127 118 Q172 16 217 118 Q262 16 307 118" fill="none" stroke="#1b7a58" stroke-width="3"/>
+<path d="M127 114v9m90-9v9m90-9v9" stroke="currentColor"/>
+<g fill="currentColor" font-size="12"><text x="8" y="19">u₃</text><text x="18" y="118">0</text><text x="120" y="138">10</text><text x="210" y="138">20</text><text x="299" y="138">30</text><text x="319" y="118">t (ms)</text></g>
+</svg>
+<figcaption>Allure qualitative : les demi-alternances deviennent toutes positives. Le tracé part de u₃ = 0 à t = 0.</figcaption>
+</figure>
+<h3>3. Induit du moteur continu (DR6)</h3>
+<ol>
+<li><strong>Modèle de Thévenin.</strong> Résistance interne R en série avec une source idéale de force contre-électromotrice E, opposée à la tension d'alimentation dans le sens du courant moteur. En convention récepteur : Uₘ = E + R·I.</li>
+<li><strong>Puissance absorbée.</strong> Pₐ = Uₘ·I = 24 × 0,210 = <strong>5,04 W</strong>.</li>
+<li><strong>Force contre-électromotrice.</strong> E = 24 − 24 × 0,210 = <strong>18,96 V</strong>.</li>
+<li><strong>Pertes Joule.</strong> Pⱼ = R·I² = 24 × (0,210)² = <strong>1,0584 W ≈ 1,06 W</strong>.</li>
+<li><strong>Puissance utile dans ce modèle.</strong> Pᵤ = Pₐ − Pⱼ = E·I = <strong>3,9816 W ≈ 3,98 W</strong>, si les autres pertes sont négligées faute de données. Rigoureusement E·I est la puissance électromagnétique convertie ; la puissance d'arbre serait inférieure en présence de pertes mécaniques.</li>
+<li><strong>Rendement modélisé.</strong> η = Pᵤ/Pₐ = 3,9816/5,04 = <strong>0,79, soit 79 %</strong>. Le couple fourni n'est pas nécessaire pour cette question.</li>
+</ol>
+</section>
+<section id="ex4">
+<h2>D. Impacts et valorisation (DR7)</h2>
+<ol>
+<li><strong>Impacts.</strong> Les résidus organiques non gérés se décomposent, peuvent attirer des nuisibles, produire des odeurs et dégrader la qualité des eaux par leurs écoulements. Les emballages abandonnés persistent dans le milieu ; ils peuvent s'accumuler dans les sols et les drains. Le brûlage à l'air libre crée aussi des fumées polluantes.</li>
+<li><strong>Réduction et valorisation.</strong> Limiter les pertes à la source puis séparer les résidus organiques des emballages. Après contrôle de leur qualité et selon la filière locale, valoriser les résidus propres en alimentation animale, compostage ou méthanisation. Choisir des emballages compatibles avec l'hygiène alimentaire mais mieux dimensionnés, et organiser le tri pour le réemploi ou le recyclage lorsque la filière le permet.</li>
+</ol>
+<p><small>Appui de méthode : <a href="https://www.se.com/fr/fr/faqs/FA19820/">Schneider Electric, tension nominale et couplage des moteurs asynchrones</a>.</small></p>
+</section>
+</div></main></body></html>
