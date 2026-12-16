@@ -1071,7 +1071,10 @@ def main():
                 corrected=bool(e.get('c') or e.get('cl') or e.get('scan_c') or e.get('corrige_images'))
                 status=(('Sujet + corrigé partiel' if e.get('corrige_partiel') else 'Sujet + corrigé') if corrected else 'Sujet seul') if subject else 'Pas de sujet disponible'
                 links=[]; corrections=[]
-                if e.get('s'): links.append(doc(e.get('sujet_extrait',e['s']),'Sujet',auto=True))
+                if e.get('sujet_distant'):
+                    cible=escape(url(page,e['sujet_extrait']))
+                    links.append(f'<p><a href="{cible}">Sujet</a> <small>(PDF complet, source externe)</small></p>')
+                elif e.get('s'): links.append(doc(e.get('sujet_extrait',e['s']),'Sujet',auto=True))
                 elif e.get('scan'): links.append(doc(e['scan'],'Sujet',e['imgs'][0],True))
                 if e.get('scan_c'):
                     if e['scan_note']:
@@ -1380,7 +1383,8 @@ function bindSec(){app.querySelectorAll('button.sec').forEach(function(b){b.oncl
 function reader(link,label,auto){return '<div class="ann-reader" data-kind="'+(/\\.pdf(?:[?#]|$)/i.test(link)?'pdf':'html')+'"'+(auto?' data-auto':'')+'><a href="'+esc(link)+'">'+label+'</a><div class="ann-render"></div></div>'}
 function show(e){
   var h='<div class="ann-ui"><button class="back" id="bk">← Toutes les années</button><h2>'+e.y+' · '+GROUPS[e.g]+'</h2>';
-  if(e.s)h+=reader(e.sujet_extrait||e.s,'Sujet',true);
+  if(e.sujet_distant)h+='<p><a href="'+esc(e.sujet_extrait)+'">Sujet</a> <small>(PDF complet, source externe)</small></p>';
+  else if(e.s)h+=reader(e.sujet_extrait||e.s,'Sujet',true);
   else h+='<p>Pas de sujet disponible</p>';
   if(e.document_en_premier)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+reader(e.cl,'Corrigé rédigé (format document)',true)+reader(e.c,'Télécharger le corrigé PDF',false)+'</details>';
   else if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>'+(e.aide?'Voir le document':'Voir le corrigé')+'</summary>'+(e.c?reader(e.c,e.aide?esc(e.aide):'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,e.corrige_partiel?'Corrigé rédigé partiel (non officiel)':'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';

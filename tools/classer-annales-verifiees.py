@@ -63,6 +63,16 @@ def appliquer(records, meta, canon):
             e['y']=r['annee']; e['g']=r['groupe']
             for k in ('code','series_note'):
                 if k in r: e[k]=r[k]
+            complet=r.get('sujet_complet')
+            if complet:
+                target=urlsplit(complet['href'])
+                assert target.scheme=='https' and target.hostname and not (target.username or target.password), paper
+                assert len(complet['sha256'])==64 and all(x in '0123456789abcdef' for x in complet['sha256']),paper
+                assert e.get('sujet_extrait') in (None,complet['href']),paper
+                e['sujet_extrait']=complet['href']
+                e['sujet_distant']=True
+                doc=dict(href=e['s'],label='Premier exemplaire archivé (PDF incomplet)')
+                if doc not in e.setdefault('documents',[]):e['documents'].append(doc)
             removed=r.get('retirer_corriges',())
             for key in ('c','cl'):
                 if e.get(key) in removed:
