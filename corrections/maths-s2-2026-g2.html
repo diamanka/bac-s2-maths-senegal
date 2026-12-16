@@ -23,10 +23,10 @@ figure.figure-pedagogique{margin:1.35rem auto;max-width:37rem;text-align:center;
 </style>
 </head>
 <body><header><div><p class="kicker">Baccalauréat du Sénégal · S2-S2A-S4-S5 · 2026 · 2e groupe</p><h1>Mathématiques — Corrigé</h1><nav class="navigation" aria-label="Navigation"><a class="back" href="../s2/maths/">← Retour aux annales S2</a><a href="../maths/s2/2026_g2_sujet.pdf">Consulter le sujet original</a></nav></div></header>
-<main><p class="avis"><strong>NON OFFICIEL</strong> · Proposition rédigée par une IA, non relue par un enseignant. Calculs vérifiés par ordinateur. Code de l’épreuve : 2026GS26NB0132.</p><p class="statut-corrige"><strong>Statut : Rédigé non vérifié</strong> (grille de statuts du site, attribué le 16/12/2026 ; relecture par un enseignant non documentée) · <a href="https://github.com/diamanka/bac-s2-maths-senegal/issues/new?title=Erreur%20possible%20dans%20un%20corrig%C3%A9&amp;body=Page%20concern%C3%A9e%20%3A%20corrections/maths-s2-2026-g2.html%0AQuestion%20concern%C3%A9e%20%3A%20%0AErreur%20soup%C3%A7onn%C3%A9e%20%3A%20">Signaler une erreur</a></p>
+<main><p class="avis"><strong>NON OFFICIEL</strong> · Proposition rédigée par une IA, vérifiée question par question le 16/12/2026 (recalculs indépendants, contrôle consigné dans le suivi de vérification du site) ; relecture par un enseignant non documentée. Code de l’épreuve : 2026GS26NB0132.</p><p class="statut-corrige"><strong>Statut : Rédigé vérifié</strong> (grille de statuts du site ; contrôle en 4 points effectué le 16/12/2026, voir tools/suivi-verification-corriges.md) · <a href="https://github.com/diamanka/bac-s2-maths-senegal/issues/new?title=Erreur%20possible%20dans%20un%20corrig%C3%A9&amp;body=Page%20concern%C3%A9e%20%3A%20corrections/maths-s2-2026-g2.html%0AQuestion%20concern%C3%A9e%20%3A%20%0AErreur%20soup%C3%A7onn%C3%A9e%20%3A%20">Signaler une erreur</a></p>
 <section class="solution"><h2>Exercice 1 (10 points) — QCM justifié</h2>
 <p><strong>1. Réponse a : −1 + i.</strong>
-(√2/2 + i√2/2) = e^(iπ/4), donc sa puissance 2026 vaut e^(i·2026π/4) = e^(i·506,5π) = e^(iπ/2) = i.
+(√2/2 + i√2/2) = e^(iπ/4), donc sa puissance 2026 vaut e^(i·2026π/4) = e^(i·506,5π) = e^(i·506π)·e^(iπ/2) = e^(iπ/2) = i (506π correspond à 253 tours complets).
 Par ailleurs 2026 = 4 × 506 + 2, donc i²⁰²⁶ = i² = −1.
 La somme vaut <strong>−1 + i</strong>.</p>
 <p><strong>2. Réponse b : U_n = 2^(1−n).</strong>
@@ -35,20 +35,20 @@ La somme vaut <strong>−1 + i</strong>.</p>
 A et B étant indépendants, P(A ∪ B) = P(A) + P(B) − P(A)·P(B) = 2/7 + (5/7)P(B).
 L'égalité 2/7 + (5/7)P(B) = 3/4 donne (5/7)P(B) = 13/28, soit <strong>P(B) = 13/20</strong>.</p>
 <p><strong>4. Réponse a : I = 1.</strong>
-En posant t = 1 − x : I = ∫₀¹ t·eᵗ dt = [(t − 1)eᵗ]₀¹ = 0 − (−1) = <strong>1</strong>.</p>
+En posant t = 1 − x (donc dx = −dt, et les bornes 0 et 1 deviennent 1 et 0) : I = ∫₁⁰ t·eᵗ·(−dt) = ∫₀¹ t·eᵗ dt = [(t − 1)eᵗ]₀¹ = 0 − (−1) = <strong>1</strong>.</p>
 <p><strong>5. Réponse b : f(x) = e^(2x).</strong>
 L'équation caractéristique r² − 3r + 2 = 0 a pour racines 1 et 2, donc f(x) = A·eˣ + B·e^(2x).
 Les conditions f(0) = A + B = 1 et f′(0) = A + 2B = 2 donnent A = 0 et B = 1, d'où <strong>f(x) = e^(2x)</strong>.</p>
 <h2>Exercice 2 (4 points) — L'épargne pour la voiture</h2>
 <p>Le père épargne 200 000 F en janvier 2026, puis 5 % de plus chaque mois : les versements forment une suite géométrique de premier terme 200 000 et de raison 1,05.</p>
-<p>Somme épargnée au bout de n mois :
+<p>Somme épargnée après n versements :
 S(n) = 200 000 × (1,05ⁿ − 1)/(1,05 − 1) = <strong>4 000 000 × (1,05ⁿ − 1)</strong>.</p>
-<p>Il faut S(n) ≥ 5 060 000, soit 1,05ⁿ ≥ 2,265.
+<p>Il faut S(n) ≥ 5 060 000, soit 1,05ⁿ ≥ 2,265. S étant croissante (versements positifs), on cherche le plus petit entier n convenable ; par logarithme, n ≥ ln 2,265 / ln 1,05 ≈ 16,76.
 - n = 16 : S(16) ≈ 4 731 498 F, insuffisant ;
 - n = 17 : S(17) ≈ 5 168 073 F, suffisant.</p>
-<p><strong>Au bout de 17 mois</strong>, c'est-à-dire en mai 2027, le père disposera de la somme nécessaire (environ 5 168 073 F).</p>
+<p><strong>Au 17ᵉ versement, en mai 2027</strong> (soit 16 mois après le premier versement de janvier 2026), le père disposera de la somme nécessaire (environ 5 168 073 F).</p>
 <h2>Exercice 3 (6 points) — Nombres complexes et transformations</h2>
-<p><strong>1.</strong> z² − √3 z + 1 = 0 : Δ = 3 − 4 = −1, donc √Δ = i.
+<p><strong>1.</strong> z² − √3 z + 1 = 0 : Δ = 3 − 4 = −1 = i².
 <strong>Solutions : z = (√3 + i)/2 et z = (√3 − i)/2.</strong></p>
 <p><strong>2.a</strong> a = e^(iπ/6) = cos(π/6) + i·sin(π/6) = <strong>√3/2 + i/2</strong>.</p>
 <p><strong>2.b</strong> Avec b = 3/2 + i·√3/2 et ā = √3/2 − i/2 :
