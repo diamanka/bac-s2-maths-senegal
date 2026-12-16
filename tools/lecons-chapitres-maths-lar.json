@@ -597,6 +597,96 @@
           "url": "https://officedubac.sn/wp-content/uploads/2026/07/Maths-L-AR-2e-gr-26.pdf"
         }
       ]
+    },
+    {
+      "id": "lar-fonctions-rationnelles",
+      "titre": "Fonctions rationnelles : domaine, images et dérivée",
+      "objectif": "Lire un quotient de deux expressions, exclure les valeurs interdites et interpréter la dérivée de chaque côté d’une coupure.",
+      "series": [
+        "lar"
+      ],
+      "portee": "Terminale L-AR. Le domaine, le calcul d’images et la dérivée d’un quotient sont attestés par le sujet officiel de 2025 ; les variations prolongent cette méthode.",
+      "sections": [
+        {
+          "titre": "Commencer par le domaine",
+          "paragraphes": [
+            "Une fonction rationnelle est un quotient de deux polynômes. La valeur f(x) n’existe que lorsque son dénominateur est non nul. Pour f(x) = (2x + 3)/(x − 2), la valeur interdite est 2 : le domaine (مجموعة التعريف) est ℝ ∖ {2}, soit ]−∞ ; 2[ ∪ ]2 ; +∞[. Résolvez d’abord l’équation du dénominateur, sans poser le numérateur égal à zéro.",
+            "Ne confondez pas une valeur interdite et une image nulle. Ici f(−3/2) = 0, car 2x + 3 s’annule et le dénominateur ne s’annule pas. Au contraire, f(2) n’est pas nul : il n’est pas défini. Dans h(x) = (x² − 4)/(x − 2), on peut simplifier en x + 2 seulement pour x ≠ 2. La simplification ne rend pas à la formule initiale la valeur manquante."
+          ]
+        },
+        {
+          "titre": "Calculer une image et contrôler son signe",
+          "paragraphes": [
+            "Pour trouver une image (صورة), remplacez x par la valeur demandée dans les deux morceaux du quotient, sans supprimer les parenthèses. Dans l’exemple, f(0) = 3/(−2) = −3/2 ; f(−1) = (−2 + 3)/(−1 − 2) = −1/3 ; f(3) = (6 + 3)/(3 − 2) = 9. Un calcul rapide du signe du numérateur et du dénominateur permet de repérer les erreurs.",
+            "Pour une image d’un nombre irrationnel, vous pouvez garder une valeur exacte. Par exemple f(√2) = (2√2 + 3)/(√2 − 2), qui est négative car √2 < 2 et le numérateur est positif. Ne remplacez pas √2 par 1,4 avant d’avoir établi le résultat exact."
+          ]
+        },
+        {
+          "titre": "Dériver un quotient sans inverser les termes",
+          "paragraphes": [
+            "Si f = u/v, sur les intervalles où u et v sont dérivables et v ≠ 0, alors f′ = (u′v − uv′)/v². Dans l’exemple, u = 2x + 3, v = x − 2, u′ = 2 et v′ = 1. Le numérateur de la dérivée vaut 2(x − 2) − (2x + 3) = −7. On obtient f′(x) = −7/(x − 2)², pour x ≠ 2.",
+            "Une vérification indépendante consiste à réécrire f(x) = 2 + 7/(x − 2), puisque 2(x − 2) + 7 = 2x + 3. La dérivée du terme constant est nulle et celle de 7/(x − 2) est bien −7/(x − 2)². La règle n’est pas u′/v′ ; dériver séparément haut et bas ferait disparaître à tort la valeur interdite."
+          ]
+        },
+        {
+          "titre": "Interpréter les deux intervalles, sans les relier",
+          "paragraphes": [
+            "Comme (x − 2)² est strictement positif sur le domaine, la dérivée est négative sur chacun des deux intervalles. On écrit que f décroît sur ]−∞ ; 2[ et sur ]2 ; +∞[, séparément. On ne conclut pas qu’elle décroît d’un seul bloc sur tous les réels : f(−1) = −1/3 < 9 = f(3) alors que −1 < 3.",
+            "Dans la réécriture 2 + 7/(x − 2), pour x proche de 2 à gauche, le dénominateur est négatif et très petit : le quotient tend vers −∞. À droite, il tend vers +∞. Quand |x| devient grand, 7/(x − 2) se rapproche de 0 et f(x) se rapproche de 2. Si l’exercice ne demande que les images, le domaine et la dérivée, ces repères servent à vérifier, pas à remplacer les calculs demandés."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "tableau",
+        "titre": "Une valeur interdite sépare deux branches",
+        "entetes": [
+          "x",
+          "Substitution",
+          "Image"
+        ],
+        "lignes": [
+          [
+            "0",
+            "3/(−2)",
+            "−3/2"
+          ],
+          [
+            "1",
+            "5/(−1)",
+            "−5"
+          ],
+          [
+            "2",
+            "7/0",
+            "Non définie"
+          ],
+          [
+            "3",
+            "9/1",
+            "9"
+          ],
+          [
+            "4",
+            "11/2",
+            "11/2"
+          ]
+        ],
+        "legende": "À gauche comme à droite, les valeurs baissent quand x augmente. Les deux branches ne se raccordent pas en x = 2."
+      },
+      "exercice": "Soit g(x) = (3x − 4)/(x + 1). Donnez son domaine, calculez g(0) et g(2), puis calculez g′ et donnez son signe.",
+      "reponse": "x = −1 est interdit. g(0) = −4 et g(2) = 2/3. Le numérateur de g′ vaut 3(x + 1) − (3x − 4) = 7, d’où g′(x) = 7/(x + 1)² > 0 sur chacun des deux intervalles du domaine. On vérifie avec g(x) = 3 − 7/(x + 1).",
+      "revision": {
+        "prerequis": "Calculer une fraction, résoudre une équation du premier degré et dériver une fonction affine.",
+        "au_bac": "Séparez le domaine, les images et la dérivée. Conservez x ≠ valeur interdite dans chaque conclusion.",
+        "verifier": "Peut-on donner h(3) = 6 pour h(x) = (x² − 9)/(x − 3), parce que la formule se simplifie en x + 3 ?",
+        "explication": "Non. La simplification vaut seulement pour x ≠ 3, où la division est définie. On peut créer une autre fonction en ajoutant la valeur 6, mais ce n’est plus le domaine initial."
+      },
+      "references": [
+        {
+          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe, exercice 2",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+        }
+      ]
     }
   ]
 }
