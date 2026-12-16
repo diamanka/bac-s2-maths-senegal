@@ -1,0 +1,167 @@
+{
+  "analyse-fabrication-technologie-automatisme": {
+    "titre": "Lire un dessin avant de préparer la fabrication",
+    "points": [
+      "Distinguer une cote nominale de son intervalle admissible : pour 25 ± 0,10 mm, l’intervalle est [24,90 ; 25,10] mm.",
+      "Une gamme énumère des opérations dans un ordre justifié ; le contrôle vérifie une exigence mesurable du dessin."
+    ],
+    "exercice": "Le dessin exige une largeur de 25 ± 0,10 mm. Un contrôle donne 25,12 mm. La pièce satisfait-elle cette cote ?",
+    "reponse": "Non. Le maximum est 25,10 mm ; la mesure est au-dessus de cette limite de 0,02 mm.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/s3/2026_g1a_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "construction-mecanique": {
+    "titre": "Vues, coupe et échelle",
+    "points": [
+      "La vue de face, de dessus et la vue de côté décrivent une même pièce ; une coupe montre les détails intérieurs que le contour seul ne révèle pas.",
+      "Dans un dessin coté, la cote inscrite prime sur la longueur mesurée à la règle. À l’échelle 1:2, la dimension dessinée est la moitié de la dimension réelle."
+    ],
+    "exercice": "À l’échelle 1:2, un segment non coté représente 18 mm sur le dessin. Quelle longueur réelle correspond à ce segment ?",
+    "reponse": "36 mm. L’échelle 1:2 signifie 1 mm sur le dessin pour 2 mm sur la pièce ; 18 × 2 = 36.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/s3/2026_g1b_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "phytotechnie": {
+    "titre": "Semis : raisonner sur la levée",
+    "points": [
+      "Le taux de germination est le rapport entre le nombre de graines germées et le nombre de graines mises en essai.",
+      "Pour comparer deux lots, garder les mêmes conditions d’observation et noter le nombre de graines testées. Germination en essai et levée en plein champ ne sont pas forcément égales."
+    ],
+    "exercice": "Dans un essai, 36 graines sur 40 germent. Quel est le taux observé ?",
+    "reponse": "90 % : (36 ÷ 40) × 100 = 90. Ce résultat décrit l’essai réalisé, pas une garantie de levée au champ.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/s4/2026_g1_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "transformation-conservation-agroalimentaire": {
+    "titre": "Bilan matière et rendement massique",
+    "points": [
+      "Écrire d’abord les entrées et les sorties qui franchissent la même limite. Sans accumulation, la masse entrante égale la somme des masses sortantes, y compris les pertes et coproduits.",
+      "Le rendement massique se calcule en divisant la masse du produit retenu par la masse de matière première engagée, puis en multipliant par 100."
+    ],
+    "exercice": "Un lot de 50 kg donne 38 kg de produit retenu et 12 kg de coproduits. Le bilan se ferme-t-il ? Quel rendement ?",
+    "reponse": "Oui : 38 + 12 = 50 kg. Le rendement du produit retenu est (38 ÷ 50) × 100 = 76 %. Les coproduits comptent dans le bilan, pas dans ce rendement.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/s5/2026_g1_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "informatique-gestion": {
+    "titre": "Tableur : quantités, prix et total",
+    "points": [
+      "Une formule dans un tableur commence par =. On sépare les valeurs saisies (quantité, prix unitaire) des valeurs calculées.",
+      "Une référence relative comme B2 suit le déplacement lors de la recopie. Une référence absolue comme $E$1 reste fixe, utile pour un même coefficient."
+    ],
+    "exercice": "B2 contient 4 articles, C2 contient un prix unitaire de 750 F CFA. Quelle formule calcule le prix de la ligne ? Que devient-elle une ligne plus bas ?",
+    "reponse": "=B2*C2 donne 3 000 F CFA. Recopiée vers le bas, la formule devient =B3*C3 ; les numéros de ligne suivent la position.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/steg/2026_informatique_gestion_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "etc": {
+    "titre": "Énergie d’usage et choix technique",
+    "points": [
+      "La puissance décrit un débit d’énergie ; l’énergie dépend aussi de la durée. Pour une puissance constante : E = P × t.",
+      "Pour comparer des objets, conserver le même service et le même scénario d’usage. Une baisse d’énergie en fonctionnement n’est pas à elle seule une analyse de cycle de vie."
+    ],
+    "exercice": "Une lampe fictive de 8 W et une de 12 W éclairent autant. Elles fonctionneraient chacune 5 h. Quelle économie d’énergie donne la première ?",
+    "reponse": "(12 − 8) × 5 = 20 Wh, soit 0,020 kWh. L’unité Wh correspond ici à une puissance en W multipliée par une durée en h.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/stidd/2026_etc_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "genie-electrique": {
+    "titre": "Fonctions et informations dans un système",
+    "points": [
+      "La chaîne d’information acquiert une donnée, la traite et communique une décision ; la chaîne d’énergie rend possible l’action physique.",
+      "Dans un schéma fonctionnel, préciser ce que chaque flèche transporte : une information (état, ordre) ou de l’énergie."
+    ],
+    "exercice": "Dans un éclairage de maquette, un capteur signale une baisse de lumière, une carte décide, puis une LED s’allume. Quelles sont les fonctions du capteur et de la LED ?",
+    "reponse": "Le capteur acquiert l’information ; la carte traite cette information. La LED agit : elle convertit l’énergie électrique en lumière. Le signal du capteur n’est pas l’énergie qui alimente la LED.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/stidd/2026_genie_electrique_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "genie-mecanique": {
+    "titre": "Comprendre une transmission par roues dentées",
+    "points": [
+      "Deux roues dentées extérieures en prise tournent en sens opposés. Dans un modèle idéal, la vitesse de sortie vaut la vitesse d’entrée multipliée par le rapport dents entrantes/dents sortantes.",
+      "Vérifier le sens et l’ordre de grandeur : une roue menée qui a davantage de dents tourne moins vite que la roue menante."
+    ],
+    "exercice": "Un jouet de bureau comprend une roue de 20 dents entraînant une roue de 40 dents. Si la première tourne à 60 tr/min, que fait la seconde ?",
+    "reponse": "30 tr/min en sens opposé : 60 × 20/40 = 30. La roue de sortie tourne deux fois moins vite ; l’engrènement extérieur inverse le sens.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/stidd/2026_genie_mecanique_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "chimie": {
+    "titre": "Concentration massique et unités",
+    "points": [
+      "La concentration massique est la masse de soluté par volume de solution : Cₘ = m/V.",
+      "Pour donner Cₘ en g/L, exprimer m en g et V en L. Le volume à prendre est celui de la solution finale."
+    ],
+    "exercice": "Une solution d’eau salée contient 2 g de sel dans 250 mL de solution. Quelle est sa concentration massique ?",
+    "reponse": "250 mL = 0,250 L. Cₘ = 2/0,250 = 8 g/L. Ce n’est pas 8 g dans le flacon : c’est la masse correspondant à un litre au même rapport.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/f6/2026_chimie_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "technique-labo": {
+    "titre": "Mesurer un volume et rendre compte",
+    "points": [
+      "Pour un volume fixé, distinguer la verrerie jaugée des simples graduations indicatives d’un bécher.",
+      "Pour lire le ménisque de l’eau dans un récipient gradué, placer l’œil à son niveau et lire le bas du ménisque. Reporter l’unité et éviter des décimales que la graduation ne permet pas de lire."
+    ],
+    "exercice": "On lit de l’eau dans une éprouvette graduée, mais l’œil est au-dessus de la graduation. Quel est le problème et comment vérifier la lecture ?",
+    "reponse": "L’angle de vue peut décaler la lecture : c’est une erreur de parallaxe. Replacer l’œil au niveau du ménisque, sur une surface stable, puis relire le bas de la courbe.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/f6/2026_technique_labo_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "technologie-maladies": {
+    "titre": "Repérer un danger et proposer une prévention",
+    "points": [
+      "Un danger est une source possible de dommage ; le risque dépend de la situation d’exposition et de ses conséquences.",
+      "Décrire la situation de travail et agir d’abord à la source ou par protection collective. Ne pas confondre une mesure de prévention avec un diagnostic médical."
+    ],
+    "exercice": "Des cartons obstruent régulièrement l’allée de rangement d’un atelier. Identifier le danger, un dommage possible et une mesure collective.",
+    "reponse": "Le passage obstrué crée un danger de trébuchement ; une chute est un dommage possible. Prévoir un emplacement de stockage hors du passage et garder l’allée dégagée agit sur la cause pour toute l’équipe.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/f6/2026_technologie_maladies_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "t1-mecanique": {
+    "titre": "Moment d’une force dans un modèle de levier",
+    "points": [
+      "Le moment par rapport à un axe vaut F × d, où d est la distance perpendiculaire de la ligne d’action de la force à l’axe.",
+      "Choisir un sens positif, puis comparer les moments opposés ; une somme nulle est la condition d’équilibre en rotation du modèle."
+    ],
+    "exercice": "Sur une petite balance, une force de 2 N agit à 0,15 m à gauche. Quelle force verticale faut-il à 0,10 m à droite pour équilibrer l’ensemble, si le poids du support est négligé ?",
+    "reponse": "Les moments doivent être égaux et opposés. 2 × 0,15 = 0,30 N·m ; la force opposée doit donc valoir 0,30/0,10 = 3 N.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/t1t2/2026_t1_mecanique_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "t1-metallurgie": {
+    "titre": "Comparer les propriétés des métaux",
+    "points": [
+      "La dureté décrit la résistance locale à la pénétration ; la ductilité décrit l’aptitude à se déformer plastiquement avant rupture.",
+      "Choisir une propriété en fonction de l’usage : une surface résistante à la pénétration et une pièce à mettre en forme ne recherchent pas forcément la même caractéristique."
+    ],
+    "exercice": "Le matériau A s’allonge nettement avant rupture dans un essai de traction. B s’allonge très peu avant rupture. Que peut-on affirmer à partir de cette seule observation ?",
+    "reponse": "Dans ces conditions d’essai, A est plus ductile que B. On ne peut pas en déduire lequel est plus dur : il faudrait une mesure de dureté distincte.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/t1t2/2026_t1_metallurgie_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "t2-ase": {
+    "titre": "Lire un système par blocs fonctionnels",
+    "points": [
+      "Sur un schéma fonctionnel, repérer l’entrée, ce que le système transforme et la sortie recherchée.",
+      "Séparer l’ordre de commande de l’énergie mobilisée pour agir. Suivre une flèche avec son étiquette plutôt que de supposer la fonction d’un bloc."
+    ],
+    "exercice": "Une maquette dispose d’un bouton qui envoie l’ordre « allumer », d’une commande et d’un voyant alimenté par une pile. Repérer l’entrée de commande, l’action visible et la source d’énergie.",
+    "reponse": "Le bouton fournit l’ordre d’entrée ; l’action visible est l’allumage du voyant ; la pile est la source d’énergie. Un ordre peut exister même si la source ne permet pas à l’action d’avoir lieu.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/t1t2/2026_t2_ase_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  },
+  "t2-electrotechnique": {
+    "titre": "Courant, tension et puissance en continu",
+    "points": [
+      "Dans un modèle de récepteur en courant continu, la puissance électrique absorbée vaut P = U × I.",
+      "Exprimer la tension en volts et le courant en ampères pour obtenir des watts ; 100 mA = 0,100 A. Les données de l’exercice décrivent un modèle, pas des instructions de raccordement."
+    ],
+    "exercice": "Sur une maquette, un voyant absorbe 100 mA sous 5 V. Quelle puissance électrique absorbe-t-il ?",
+    "reponse": "0,50 W : il faut d’abord convertir 100 mA en 0,100 A, puis 5 × 0,100 = 0,50 W.",
+    "source": "https://diamanka.github.io/bac-s2-maths-senegal/technique/t1t2/2026_t2_electrotechnique_sujet.pdf",
+    "source_label": "Voir le sujet du bac 2026"
+  }
+}

@@ -924,6 +924,8 @@ def main():
         if '</head>' in h: h=h.replace('</head>',tags+'</head>',1)
         else: h=re.sub(r'(<meta\s+name="viewport"[^>]*>)',lambda m:m[1]+tags,h,count=1) if re.search(r'<meta\s+name="viewport"',h) else h.replace('<title>',tags+'<title>',1)
         write(q,h)
+    revision = runpy.run_path('tools/fiches-revision.py')
+    fiches = revision['charger']()
     for p,(h,a,b,s,m) in config.items():
         entries=records.get((s,m),[])
         if m=='histoire-geographie': entries=sorted(entries+records.get((s,'histoire'),[]),key=lambda e:(-e['y'],e['g']))
@@ -958,6 +960,7 @@ def main():
             h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=True, s2_corrections=True)+h[b0:]
         if 'id="pt-ann"' in h:
             h=re.sub(r"^  h\+='<div class=\"secs\"'?.*?\[\[\"ann\",\"📄 Annales du Bac\"\]\]\.map.*?\n",'',h,flags=re.M)
+        h=revision['inserer'](h,p,m,fiches,url,matlabel)
         write(p,with_assets(p,h))
 
     css=re.search(r'<style>(.*?)</style>',read('annees/index.html'),re.S)[1]
@@ -1057,7 +1060,8 @@ def main():
                 rows.append(f'<details class="ann-card" data-g="{e["g"]}"'+('' if visible else ' hidden')+f'><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small>{group_label}</summary><div class="ann-docs">'+''.join(links)+'<button type="button" class="ann-close">← Retour aux épreuves</button></div></details>')
             ttl='' if maths else '<h2>'+escape(matlabel(m)+(f' · {label(s)}' if annual else ''))+'</h2>'
             ident=f' id="{escape(s+"-"+m if annual else m)}"'
-            out.append(f'<section class="ch ann-section"{ident}>{ttl}<div class="ann-grid">'+''.join(rows)+'</div></section>')
+            fiches_lien=revision['lien'](page,m,fiches,url,matlabel) if not annual and not maths else ''
+            out.append(f'<section class="ch ann-section"{ident}>{ttl}{fiches_lien}<div class="ann-grid">'+''.join(rows)+'</div></section>')
         hint='Choisissez une épreuve.' if annual else 'Choisissez une année.'
         return '<div class="ann-ui ann-catalogue"><div class="ann-tabs" role="group" aria-label="Filtrer par groupe">'+filters+'</div><p class="ann-hint">'+hint+'</p>'+''.join(out)+'</div>'
 
@@ -1069,6 +1073,8 @@ def main():
     def page(p,title,desc,body):
         depth=len(Path(p).parent.parts); root='../'*depth
         return f'''<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><link rel="icon" href="{root}icon-192.png"><style>{css}</style>{assets(p)}<body><header><h1>{escape(title)}</h1><p>{escape(desc)}</p></header><main>{body}</main><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("{root}sw.js").catch(function(){{}});</script></body></html>\n'''
+    manque_fiches=revision['publier'](fiches,panel,page,write,url,matlabel,label)
+    if manque_fiches: print('Fiches de révision encore à rédiger :', ', '.join(manque_fiches))
     ycards=[]
     for y,entries in sorted(year_index.items(),reverse=True):
         p=f'annees/{y}/index.html'; buckets=defaultdict(list); unique=set()
@@ -1237,6 +1243,11 @@ def main():
     for p,prefix in [('index.html','annees/'),('annees/index.html','')]:
         grid='<div class="ygrid2">'+''.join(f'<a href="{prefix}{y}/">{y}<small>{n} doc'+('s' if n!=1 else '')+'</small></a>' for y,n in ycards)+'</div>'
         h=re.sub(r'<div class="ygrid2">.*?</div>',lambda _:grid,read(p),count=1,flags=re.S)
+        if p=='index.html' and fiches:
+            debut='<!-- Début accès global aux fiches -->';fin='<!-- Fin accès global aux fiches -->'
+            h=re.sub(re.escape(debut)+r'.*?'+re.escape(fin),'',h,flags=re.S)
+            raccourci=debut+'<p><a class="back" href="fiches/revision/">Fiches de révision par matière</a></p>'+fin
+            h=h.replace(grid,raccourci+grid,1)
         write(p,h)
     # Même point d’installation et même nom, quelle que soit la page ouverte.
     for p in sorted(Path('.').glob('**/*.html')):

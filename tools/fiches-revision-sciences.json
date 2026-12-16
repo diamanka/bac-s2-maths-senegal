@@ -1,0 +1,77 @@
+{
+  "maths": [
+    {
+      "titre": "Probabilité conditionnelle",
+      "points": [
+        "Pour P(B)>0, P(A|B)=P(A∩B)/P(B).",
+        "Dans un tableau d’effectifs, la condition fixe le dénominateur.",
+        "Ne pas inverser P(A|B) et P(B|A)."
+      ],
+      "exercice": "Sur 40 élèves, 25 pratiquent un sport, et 10 de ces 25 jouent au basket. Un élève est choisi au hasard : quelle est la probabilité qu’il joue au basket sachant qu’il pratique un sport ?",
+      "reponse": "10/25=0,40 : seuls les 25 sportifs forment la population de référence ; 10/40 serait la probabilité sans condition.",
+      "source": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf#page=15",
+      "source_label": "Programme de mathématiques – Office du baccalauréat"
+    },
+    {
+      "titre": "Module et argument d’un complexe · séries scientifiques",
+      "points": [
+        "Pour z = a + ib, le point image est (a, b) et |z| = √(a² + b²).",
+        "Pour z ≠ 0, choisir l’angle selon le quadrant. L’argument est défini modulo 2π."
+      ],
+      "exercice": "Écrire z = −1 + i sous forme trigonométrique.",
+      "reponse": "Le module vaut √2 ; le point est en haut à gauche. Un argument est 3π/4, car son cosinus est −1/√2 et son sinus 1/√2. Ainsi z = √2[cos(3π/4) + i sin(3π/4)].",
+      "source": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf#page=14",
+      "source_label": "Programme officiel de mathématiques"
+    }
+  ],
+  "physique": [
+    {
+      "titre": "Puissance et énergie électrique",
+      "points": [
+        "P=U×I en courant continu.",
+        "E=P×t pour une puissance constante.",
+        "W×s donne des joules ; W×h donne des wattheures."
+      ],
+      "exercice": "Une lampe de 6 W fonctionne 30 min. Calculer l’énergie en Wh et en joules.",
+      "reponse": "30 min=0,5 h=1 800 s ; E=3 Wh=10 800 J. Il s’agit d’une énergie consommée, pas de la puissance nominale.",
+      "source": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Sciences-Physiques_Tle_LS.pdf#page=7",
+      "source_label": "Programme de sciences physiques – Office du baccalauréat"
+    },
+    {
+      "titre": "La constante de temps d’un circuit RC · séries scientifiques",
+      "points": [
+        "Pour une résistance R et un condensateur C, τ = RC en unités SI.",
+        "Pour la charge à partir de zéro sous une tension constante E, uC(t) = E[1 − exp(−t/τ)]. À t = τ, la tension est proche de 63 % de E."
+      ],
+      "exercice": "Dans un exercice théorique, R = 2,0 kΩ, C = 100 µF et E = 5,0 V. Calculer τ et uC(τ).",
+      "reponse": "R = 2 000 Ω et C = 10⁻⁴ F, donc τ = 0,20 s. À τ, uC ≈ 0,632 × 5,0 = 3,16 V, soit environ 3,2 V.",
+      "source": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Sciences-Physiques_Tle_LS.pdf#page=48",
+      "source_label": "Programme officiel de sciences physiques"
+    }
+  ],
+  "svt": [
+    {
+      "titre": "Lire une courbe de glycémie",
+      "points": [
+        "La glycémie est la concentration de glucose dans le sang.",
+        "Lire unités, tendance et temps avant d’interpréter.",
+        "L’insuline contribue à la baisse de la glycémie quand elle augmente après un repas, le glucagon contribue à sa hausse quand elle diminue."
+      ],
+      "exercice": "Dans un document fictif : 0,90 g/L avant un repas, 1,20 g/L après 45 min puis 0,91 g/L après 2 h. Décrire et interpréter.",
+      "reponse": "Hausse de 0,30 g/L puis retour près de la valeur initiale, compatible avec une régulation ; la courbe seule ne mesure ni les hormones ni leur concentration.",
+      "source": "https://officedubac.sn/wp-content/uploads/2026/01/Programmes_SVT_Tles_LS.pdf#page=9",
+      "source_label": "Programme de SVT – Office du baccalauréat"
+    },
+    {
+      "titre": "Hérédité : lire un tableau de croisement",
+      "points": [
+        "Le génotype décrit les allèles ; le phénotype correspond au caractère observé. En dominance complète, Aa et AA partagent le phénotype dominant.",
+        "Une probabilité par descendant n’est pas une garantie pour une petite descendance."
+      ],
+      "exercice": "Dans un modèle fictif de plante, A donne une fleur violette et a une fleur blanche. Quelle proportion de plantes blanches attend-on pour Aa × Aa ?",
+      "reponse": "Les quatre combinaisons équiprobables sont AA, Aa, aA et aa. Seul aa produit une fleur blanche : 1/4, soit 25 %. Quatre plantes ne donnent pas forcément exactement une fleur blanche.",
+      "source": "https://officedubac.sn/wp-content/uploads/2026/01/Programmes_SVT_Tles_LS.pdf#page=79",
+      "source_label": "Programme officiel de SVT"
+    }
+  ]
+}
