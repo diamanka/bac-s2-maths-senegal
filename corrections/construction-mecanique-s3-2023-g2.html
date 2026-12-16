@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Construction mécanique S3 2023 – Corrigé non officiel</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--ink:#172744;--mut:#475a76;--primary:#174d90;--page:#f3f6fb;--card:#fff;--line:#cdd9ec;--notice:#fff4d8}
+:root[data-theme="dark"]{--ink:#e8efff;--mut:#bdcbe3;--primary:#a6ccff;--page:#10192a;--card:#17243b;--line:#344968;--notice:#33291d}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.62 "Spectral",system-ui,sans-serif}main,header>div{max-width:800px;margin:auto;padding:1rem}header{position:sticky;top:0;z-index:20;background:rgba(220,235,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}:root[data-theme="dark"] header::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}h1{font-size:clamp(1.45rem,5vw,2.25rem);line-height:1.2;margin:.35rem 0}.kicker{color:var(--mut);font-weight:650;margin:0}a{color:var(--primary)}.navigation{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:.55rem 0 0}.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover{filter:brightness(1.08)}.avis{background:var(--notice);padding:.75rem 1rem;border-radius:.5rem}.solution{padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:.7rem;margin:1rem 0}h2{font-size:1.2rem;margin:0 0 .55rem;color:var(--primary)}h3{font-size:1.03rem;margin:.9rem 0 .2rem}ol,ul{padding-left:1.55rem}li+li{margin-top:.45rem}p{margin:.55rem 0}.table{overflow-x:auto}table{border-collapse:collapse;text-align:left;width:100%;font-variant-numeric:tabular-nums}th,td{padding:.45rem;border-bottom:1px solid var(--line)}th{color:var(--mut)}figure{margin:1rem 0 0}img{display:block;width:100%;max-width:660px;border-radius:.45rem}figcaption{color:var(--mut);font-size:.9rem;margin-top:.35rem}/*senegal*/
+
+:root[data-theme="dark"] 
+/*home-pill*/
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill:hover{background:#1b3a6b}
+.home-pill.search-pill{background:#00853f}
+.home-pill.search-pill:hover{background:#006b33}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}
+</style><link rel="stylesheet" href="document.css"><script defer src="document.js"></script><meta name="code-epreuve" content="2023GS29NB0135"><style>
+ main table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{padding:.32em;vertical-align:top;border:1px solid var(--line);overflow-wrap:anywhere}
+ main figure{margin:.75rem 0}main figure svg{width:100%;height:auto;max-width:530px;display:block;margin:auto}
+ figcaption{font-size:.92em;color:var(--mut);padding:.5rem 0}
+ section[id]{scroll-margin-top:12rem}
+ @media(max-width:390px){td,th{font-size:.78rem;padding:.25em}}
+ </style></head><body><header><div><p class="kicker">Baccalauréat du Sénégal · Série S3 · 2023 · 2e groupe</p><h1>Construction mécanique</h1><nav aria-label="Navigation"><a href="../annales-par-serie/s3/#construction-mecanique">← Annales S3</a> · <a href="../technique/s3/2023_g2_sujet.pdf">Sujet original (PDF)</a></nav></div></header><main><p class="avis"><strong>NON OFFICIEL</strong> · Proposition rédigée par une IA, non relue par un enseignant. Code : <b>2023GS29NB0135</b>.</p><div><p><a href="#ex1">Première partie</a> · <a href="#ex2">Deuxième partie</a> · <a href="#ex3">Troisième partie</a></p><section id="ex1">
+<h2>II · Étude fonctionnelle</h2>
+<h3>1 · Pompe d’alimentation Pa</h3>
+<ol>
+<li><strong>Type :</strong> pompe volumétrique rotative à palettes coulissantes, dont le rotor 5 est excentré dans la bague 4.</li>
+<li><strong>Sens de rotation :</strong> sur la coupe F–F, tracer une flèche <strong>antihoraire</strong>. L’entrée se situe à gauche, en bas ; les chambres y progressent vers la zone plus large du bas et de la droite. Elles remontent ensuite vers la zone de refoulement en haut, où leur volume décroît.</li>
+<li><strong>Fonctionnement :</strong> l’arbre 2 entraîne le rotor 5. Les quatre palettes 6 coulissent dans ses rainures et suivent la bague excentrée. Entre deux palettes, un volume qui augmente aspire le gazole ; ce volume se referme et transporte le carburant ; quand il diminue au débouché du refoulement, il pousse le gazole vers le carter. Il s’agit du circuit d’alimentation, distinct de la haute pression d’injection.</li>
+<li><strong>Modèle de la liaison 2/5 :</strong> liaison complète (encastrement) au fonctionnement. Le rotor tourne avec l’arbre, sans mouvement relatif fonctionnel.</li>
+<li><strong>Solution constructive :</strong> centrage du rotor sur la portée cylindrique de l’arbre, entraînement par la <strong>clavette-disque 3</strong> visible sur le dessin, immobilisation axiale par les faces d’appui du montage. La clavette, à elle seule, ne fixe pas le rotor axialement.</li>
+<li><strong>Lecture graphique :</strong> tracer la verticale N = 1 500 tr/min, puis reporter horizontalement ses deux intersections avec la bande de tolérance. Ne pas prendre les extrémités des segments à 2 000 tr/min.</li>
+<li><strong>Valeurs :</strong> à 300 tr/min, la bande est de 2,2 à 2,8 daN/cm² ; à 2 000, de 6,7 à 7,3 daN/cm². Les deux limites tracées sont rectilignes entre ces points. Avec (1 500 − 300)/(2 000 − 300) = 12/17, on obtient P<sub>min</sub> ≈ <strong>5,38 daN/cm²</strong> et P<sub>max</sub> ≈ <strong>5,98 daN/cm²</strong> (en lecture graphique : environ 5,4 et 6,0). On note ici P₁ la borne basse et P₂ la borne haute.</li>
+</ol>
+<figure><svg viewBox="0 0 360 204" role="img" aria-labelledby="titre-s3-cm-2023-zone" style="width:100%;height:auto;max-width:560px">
+<title id="titre-s3-cm-2023-zone">En traçant la verticale à 1 500 tours par minute, on coupe la bande de tolérance à environ 5,4 puis 6,0 décanewtons par centimètre carré.</title>
+<g stroke="currentColor" fill="none" stroke-width="1"><path d="M56 19v148h282"/><path d="M97 168v6m166-6v6m69-6v6"/></g>
+<path d="M97 114L332 38V49L97 124Z" fill="#b9ddf1" stroke="#226f93" stroke-width="1.5"/>
+<g stroke="#a94b26" fill="none" stroke-dasharray="4 3"><path d="M263 165V60M56 60h207M56 71h207"/></g>
+<g fill="#a94b26"><circle cx="263" cy="60" r="3"/><circle cx="263" cy="71" r="3"/></g>
+<g fill="currentColor" font-size="12"><text x="5" y="13">P (daN/cm²)</text><text x="18" y="58">6,0</text><text x="18" y="79">5,4</text><text x="84" y="187">300</text><text x="245" y="187">1 500</text><text x="310" y="187">2 000</text><text x="270" y="201">N (tr/min)</text></g>
+</svg><figcaption>Reconstitution de la bande imprimée. En notation française, 1 daN/cm² = 1 bar.</figcaption></figure>
+<h3>2 · Classes d’équivalence du modèle</h3>
+<p>On regroupe les pièces qui n’ont pas de mouvement relatif dans la phase de fonctionnement considérée, et non les pièces simplement en contact. Le râteau ne demande ni les ressorts, ni les palettes, ni les éléments de l’avance. Les masselottes symétriques ont le même repère 17 ; sur un modèle complet elles pivoteront chacune à leur propre articulation.</p>
+<ul>
+<li><strong>SE0, bâti et éléments fixes :</strong> 1, 4, 7, 13, 15, 22, 23, 24, 25, 26, 31. L’axe 13 est solidaire du bâti ; ce sont le pignon et sa cloche qui tournent autour de lui. La bague 7 est la plaque d’appui qui ferme la pompe à palettes du côté fixe.</li>
+<li><strong>SE1, arbre et son entraînement :</strong> 2, 3, 5, 8, 9, 11 (tampons 9 traités comme solidaires dans le modèle).</li>
+<li><strong>SE2, porte-masselottes :</strong> 14 et 16.</li>
+<li><strong>SE3 :</strong> 17, une masselotte représentative.</li>
+<li><strong>SE4 :</strong> 18, manchon coulissant du régulateur.</li>
+<li><strong>SE5 :</strong> 20 et 21, embout du ressort et levier du régulateur ; l’embout est rattaché à l’extrémité K du levier dans le modèle cinématique simplifié.</li>
+<li><strong>SE6 :</strong> 28, tiroir de régulation.</li>
+<li><strong>SE7 :</strong> 27, 29, 30, 33, partie mobile de pompage dans le modèle de la feuille 5.</li>
+</ul>
+<h3>3 et 4 · Liaisons et implantation des symboles</h3>
+<ul>
+<li><strong>Guidages par SE0 :</strong> pivot SE0–SE1 autour de l’axe de l’arbre 2 (zone L1) ; pivot SE0–SE2 autour de l’axe 13 (zone L2) ; pivot glissant SE0–SE4 sur ce même axe pour le manchon 18, qui peut coulisser, sans dispositif antirotation montré (également en L2). Le pivot du levier SE0–SE5 est déjà indiqué au point L. Le piston SE7 est en pivot glissant dans la chemise 26 par rapport à SE0.</li>
+<li><strong>Régulateur :</strong> l’engrènement SE1–SE2 est le contact linéaire rectiligne repéré P. La masselotte SE3 pivote dans la cloche SE2 au point Q. Les contacts SE3–SE4, aux appuis M ou M1, sont donnés comme linéaires rectilignes. Le manchon SE4 pousse l’extrémité du levier SE5 en N : contact ponctuel sur le modèle. La liaison SE5–SE6 en J est la linéaire annulaire donnée.</li>
+<li><strong>Partie de pompage :</strong> la glissière SE1–SE7 indiquée par le sujet transmet la rotation en laissant le mouvement axial. En <strong>L3</strong>, placer le symbole du pivot glissant SE6–SE7, axe du piston 27 : le tiroir 28 et le piston peuvent se déplacer axialement l’un par rapport à l’autre et ne sont pas solidaires en rotation.</li>
+</ul>
+</section>
+<section id="ex2">
+<h2>III · Transmission de puissance</h2>
+<p>On prend la denture droite extérieure standard sans déport : h<sub>a</sub> = m, h<sub>f</sub> = 1,25m, d = mZ, d<sub>a</sub> = d + 2h<sub>a</sub>, d<sub>f</sub> = d − 2h<sub>f</sub>. Toutes les longueurs ci-dessous sont en millimètres.</p>
+<ul>
+<li><strong>Roue 8 :</strong> m = 1,5 ; Z = 40 ; h<sub>a</sub> = 1,5 ; h<sub>f</sub> = 1,875 ; d = 60 ; d<sub>f</sub> = 56,25 ; d<sub>a</sub> = 63.</li>
+<li><strong>Roue 14 :</strong> m = 1,5 ; Z = 26 ; h<sub>a</sub> = 1,5 ; h<sub>f</sub> = 1,875 ; d = 39 ; d<sub>f</sub> = 35,25 ; d<sub>a</sub> = 42.</li>
+<li><strong>Entraxe commun :</strong> a = (60 + 39)/2 = <strong>49,5 mm</strong>.</li>
+</ul>
+<p><strong>3.2 :</strong> |N₁₄| = N₈ × Z₈/Z₁₄ = 1 500 × 40/26 ≈ <strong>2 308 tr/min</strong>. Les roues extérieures tournent en sens opposés ; si on choisit N₈ positif, N₁₄ est négatif sur des axes orientés de la même façon.</p>
+<p><strong>3.3 :</strong> ω = 2πN/60. Si ω₈ = <strong>+157,08 rad/s</strong>, alors ω₁₄ ≈ <strong>−241,66 rad/s</strong>. Dans des cases demandant seulement les modules, noter 157,08 et 241,66 rad/s.</p>
+<p><strong>Dernière question (numérotée 4.4 dans le sujet) :</strong> elle impose <strong>d₈ = 55,5 mm pour ce calcul</strong>, alors que le diamètre primitif issu du module et de 40 dents vaut 60 mm. Selon la donnée demandée : v = 157,08 × 0,0555/2 ≈ <strong>4,36 m/s</strong>, tangentiellement. Si on utilisait à la place le diamètre primitif de 60 mm du tableau, on obtiendrait 4,71 m/s ; ne pas mêler les deux hypothèses.</p>
+<h2>IV · Chaîne de cotes de la condition a</h2>
+<p>La cote condition <strong>a</strong> se lit, en haut de la coupe, entre la face supérieure de l’écrou 50 et l’extrémité de l’axe 44. En partant du plan où le levier 48 prend appui sur la portée de l’axe, relever vers le haut la longueur utile L₄₄ jusqu’au bout de l’axe, puis retirer l’épaisseur e₄₈ du levier, l’épaisseur e₄₉ de la rondelle sous écrou, et la hauteur h₅₀ de l’écrou. La chaîne minimale est donc <strong>a = L₄₄ − e₄₈ − e₄₉ − h₅₀</strong>. Sur le dessin, faire correspondre les extrémités des vecteurs aux plans de contact successifs ; ne pas utiliser l’échelle pour inventer les tolérances. La rondelle 47, située côté couvercle, n’est pas à ajouter si l’origine est prise au plan 44–48 ; si on prend une origine plus basse, on doit d’abord reporter sur les deux chemins le même décalage d’origine.</p>
+</section>
+<section id="ex3">
+<h2>V · Étude de conception</h2>
+<h3>1 · Immobiliser complètement le rotor 5 sur l’arbre 2</h3>
+<p>Prévoir un alésage de rotor centré sur une portée cylindrique de l’arbre ; une clavette-disque entre ses deux rainures reprend le couple. Immobiliser axialement le rotor sur l’arbre entre un épaulement et un anneau d’arrêt (ou une rondelle et un dispositif fileté adapté). Le rotor est ainsi maintenu dans les deux sens axiaux sans que la clavette ait à remplir ce rôle. Préserver le jeu de fonctionnement des faces de la pompe par rapport aux parties fixes.</p>
+<h3>2 · Guidage à deux roulements, étanchéité et ajustements</h3>
+<ol>
+<li>Dans la coupe de la feuille 7, prolonger l’arbre à travers les deux bagues intérieures. Dessiner leurs portées cylindriques distinctes, les épaulements et les arrêts axiaux. Les bagues extérieures se centrent dans deux alésages coaxiaux du carter 1.</li>
+<li><strong>Un palier fixe et un palier libre :</strong> au roulement gauche, retenir la bague extérieure entre épaulement et couvercle ou anneau, et la bague intérieure entre épaulement et arrêt. Ce roulement positionne axialement l’arbre. Au roulement droit, bloquer la bague intérieure sur l’arbre, mais laisser à la bague extérieure un coulissement axial limité dans son alésage : on compense la dilatation sans précharger les deux roulements l’un contre l’autre.</li>
+<li><strong>Étanchéité :</strong> placer un joint radial à lèvre du côté de la sortie d’arbre, avant le premier roulement, dans un logement du carter. Sur la coupe, orienter la lèvre principale vers le volume de gazole et montrer sa portée lisse sur l’arbre. Un couvercle rapporté peut recevoir un joint statique sur son plan de montage. Un roulement étanche ne suffit pas à lui seul à obturer le passage de l’arbre à travers le carter.</li>
+<li><strong>Ajustements indicatifs :</strong> pour une charge de direction fixe dans le carter, bagues intérieures tournantes et serrées sur des portées <strong>k6</strong>, logement de bagues extérieures <strong>H7</strong>, en particulier au palier libre. Ce sont des classes proposées pour l’épreuve, pas des valeurs universelles ; le dimensionnement dépend du roulement, de la charge et des températures.</li>
+</ol>
+<figure><svg viewBox="0 0 360 191" role="img" aria-labelledby="titre-s3-cm-2023-pal" style="width:100%;height:auto;max-width:560px">
+<title id="titre-s3-cm-2023-pal">Sur le même arbre, le palier gauche fixe la position, le palier droit autorise la dilatation et un joint radial bouche la sortie du carter côté gauche.</title>
+<g fill="currentColor" text-anchor="middle" font-size="12"><text x="102" y="18">Palier fixe</text><text x="223" y="18">Palier libre</text><text x="322" y="70">Rotor 5</text><text x="180" y="138">Arbre 2</text><text x="60" y="164">Joint radial</text><text x="236" y="171">Bague extérieure coulissante</text></g>
+<g fill="#e1eff8" stroke="#217197" stroke-width="1.6"><path d="M63 40h213v13H63zm0 73h213v13H63z"/><path d="M15 78h331v20H15z"/></g>
+<g fill="#9fcce4" stroke="#217197" stroke-width="1.5"><rect x="87" y="53" width="31" height="25"/><rect x="87" y="98" width="31" height="15"/><rect x="211" y="53" width="31" height="25"/><rect x="211" y="98" width="31" height="15"/><path d="M291 73h44v30h-44z"/></g>
+<g fill="white" stroke="#217197"><circle cx="102" cy="64" r="6"/><circle cx="102" cy="106" r="5"/><circle cx="226" cy="64" r="6"/><circle cx="226" cy="106" r="5"/></g>
+<g fill="none" stroke="#aa4922" stroke-width="1.7"><path d="M64 54v22l11 8m-11 29V99l11-8m-17 63l12-48m134-76h43m-43 0 6-4m-6 4 6 4m37-4-6-4m6 4-6 4m-5 129v-32"/></g>
+</svg><figcaption>Implantation de principe, non à l’échelle. Le joint est à gauche ; le rotor est solidaire de l’arbre à droite.</figcaption></figure>
+<p>Repères : <a href="https://officedubac.sn/wp-content/uploads/2025/02/Cons-Meca-S3-2e-gr-2023.pdf">sujet de l’Office du baccalauréat</a> ; <a href="https://khkgears.net/new/gear_knowledge/gear-nomenclature/root-clearance.html">KHK, hauteurs de référence d’une denture</a> ; <a href="https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process/bearing-interfaces/seat-tolerances-for-standard-conditions">SKF, tolérances des portées de roulements</a>.</p>
+</section>
+</div></main></body></html>
