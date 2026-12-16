@@ -32,8 +32,8 @@ MAT = dict(maths='Mathématiques', physique='Sciences physiques', svt='SVT',
 MATIERES_EN_TETE = {
     's1': ('maths', 'physique', 'svt'),
     's2': ('maths', 'physique', 'svt'),
-    'l1': ('histoire-geographie', 'philosophie', 'francais'),
-    'l2': ('histoire-geographie', 'philosophie', 'francais'),
+    'l1': ('histoire-geographie', 'philosophie', 'francais', 'anglais'),
+    'l2': ('histoire-geographie', 'philosophie', 'francais', 'anglais'),
 }
 
 def ordre_matiere(serie, matiere):
