@@ -112,7 +112,7 @@ const ALIAS={maths:"mathematiques",math:"mathematiques",philo:"philosophie",eco:
 const EXPAND=t=>ALIAS[t]||t;
 const q=document.getElementById("q"),c=document.getElementById("c"),l=document.getElementById("l");
 let INDEX=[];
-fetch("search-index.json?v=c714e3a2e2e4").then(r=>r.json()).then(d=>{INDEX=d;run();}).catch(()=>{c.textContent="Index de recherche indisponible";});
+fetch("search-index.json?v=63ba94f1eb11").then(r=>r.json()).then(d=>{INDEX=d;run();}).catch(()=>{c.textContent="Index de recherche indisponible";});
 function esc(s){const d=document.createElement("div");d.textContent=s;return d.innerHTML;}
 function hl(t,tokens){
   let out=esc(t);
