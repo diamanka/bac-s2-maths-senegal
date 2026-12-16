@@ -824,6 +824,28 @@ def main():
                        for k in ('c', 'cl', 'scan_c', 'corrige_images')):
                     continue
                 e['corrige_images'] = {'href': r['corrige'], 'pages': list(r['images_corrige'])}
+    # Un seul sujet par épreuve : garder le corrigé HTML commun et proposer
+    # l’autre PDF comme exemplaire, sans le supprimer ni toucher aux corrigés PDF.
+    for r in json.loads(read('tools/exemplaires-html-verifies.json')):
+        assert meta[r['sujet']][0] == r['empreinte'], r['sujet']
+        assert meta[r['autre']][0] == r['empreinte_autre'], r['autre']
+        for serie in r['series']:
+            entries = records[serie, r['matiere']]
+            candidates = [e for e in entries if (e['y'], e['g']) == (r['annee'], r['groupe'])]
+            main = [e for e in candidates if e.get('s') == r['sujet']]
+            other = [e for e in candidates if e.get('s') == r['autre']]
+            if len(main) != 1 or len(other) != 1:
+                continue
+            main, other = main[0], other[0]
+            if any(e.get(k) for e in (main, other) for k in ('c', 'scan', 'scan_c', 'corrige_images', 'alternatives', 'sujet_extrait')):
+                continue
+            if main.get('cl') != r['corrige'] or other.get('cl') != r['corrige']:
+                continue
+            docs = main.setdefault('documents', [])
+            for doc in (dict(href=r['autre'], label=r['libelle']), *other.get('documents', [])):
+                if not any(d['href'] == doc['href'] for d in docs):
+                    docs.append(doc)
+            entries[:] = [e for e in entries if e is not other]
     def url(page,target):
         u=urlsplit(target)
         if u.scheme or u.netloc: return target
