@@ -1,5 +1,46 @@
 (() => {
-  const vendor = new URL('lecteur-pdf/', document.currentScript.src);
+  const racine = new URL('./', document.currentScript.src);
+  const vendor = new URL('lecteur-pdf/', racine);
+  const indexPDF = new URL('corrections/entetes-pdf-rediges.json?v=319', racine);
+  let cartouchesPDF;
+  async function entetePDF(lien) {
+    const u = new URL(lien.href);
+    const dossier = new URL('corrections/pdf/', racine);
+    if (u.origin !== dossier.origin || !u.pathname.startsWith(dossier.pathname) || !/\.pdf$/i.test(u.pathname)) return null;
+    const index = await (cartouchesPDF ??= fetch(indexPDF).then(r => r.ok ? r.json() : null)
+      .catch(() => null));
+    const cle = decodeURIComponent(u.pathname.slice(racine.pathname.length));
+    const a = decodeURIComponent(u.hash.slice(1));
+    return index?.[cle]?.[a] || null;
+  }
+  function cartouchePDF(d) {
+    const box = document.createElement('div');
+    box.className = 'ann-pdf-entete';
+    box.setAttribute('role','group');box.setAttribute('aria-label','Références de l’épreuve');
+    box.lang='fr';box.dir='ltr';
+    const ajouter = (p, t, c, v) => {
+      const n = document.createElement(t); if(c)n.className=c; if(v)n.textContent=v;
+      p.append(n);return n;
+    };
+    const ligne=ajouter(box,'div','ann-pdf-entete-ligne');
+    const source=ajouter(ligne,'div','ann-pdf-entete-source');
+    ajouter(source,'div','ann-pdf-entete-label','Sujet de référence');
+    ajouter(source,'strong','','Office du Baccalauréat');
+    ajouter(source,'div','','Baccalauréat du Sénégal');
+    const ref=ajouter(ligne,'div','ann-pdf-entete-ref');
+    ajouter(ref,'div','ann-pdf-entete-label',d.series.length===1?'Série':'Séries');
+    ajouter(ref,'strong','ann-pdf-entete-series',d.series.join(' · '));
+    if(d.annee||d.groupe)ajouter(ref,'div','',[d.annee,d.groupe].filter(Boolean).join(' · '));
+    if(d.code)ajouter(ref,'div','','Code : '+d.code);
+    const titre=ajouter(box,'div','ann-pdf-entete-titre');
+    if(d.matiere)ajouter(titre,'strong','',d.matiere);
+    ajouter(titre,'span','ann-pdf-entete-badge','Corrigé non officiel');
+    if(d.sujet){
+      const a=ajouter(titre,'a','','Voir le sujet original');
+      a.href=new URL(d.sujet,racine).href;a.target='_blank';a.rel='noopener';
+    }
+    return box;
+  }
   let engine;
   const loadPDF = () => engine ??= import(new URL('pdf.min.mjs', vendor)).then(pdf => {
     pdf.GlobalWorkerOptions.workerSrc = new URL('pdf.worker.min.mjs', vendor).href;
@@ -104,6 +145,10 @@
       return;
     }
     view.textContent = 'Chargement…';
+    // L’en-tête du lecteur est indépendant du fichier original et du chargement PDF.js.
+    entetePDF(link).then(d => {
+      if(d && live() && !reader.querySelector('.ann-pdf-entete')) view.before(cartouchePDF(d));
+    }).catch(() => {});
     try {
       const pdf = await loadPDF();
       if (!live()) return;

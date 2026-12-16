@@ -43,3 +43,14 @@
 }
 
 .ann-ui .ann-render iframe.ann-frame-document{border:0;min-height:0;height:0;overflow:hidden}
+
+/* Cartouche du lecteur : les fichiers PDF d'origine restent intacts. */
+.ann-pdf-entete{background:#fff;color:#15233a;border:2px solid #263956;border-radius:3px;margin:.65rem auto;text-align:left;overflow-wrap:anywhere;box-sizing:border-box;font:500 clamp(.75rem,2.4vw,1rem)/1.35 system-ui,sans-serif}
+.ann-pdf-entete-ligne{display:grid;grid-template-columns:1fr 1fr}
+.ann-pdf-entete-source,.ann-pdf-entete-ref{padding:.55rem .65rem;min-width:0}
+.ann-pdf-entete-ref{border-inline-start:1px solid #aeb8c9;text-align:right}
+.ann-pdf-entete-label{font-size:.85em;font-weight:650;letter-spacing:.025em;color:#384b68}
+.ann-pdf-entete-ligne strong{display:block;font-size:1.15em;margin:.2rem 0}
+.ann-pdf-entete-titre{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.35rem .65rem;padding:.45rem .55rem;border-top:1px solid #aeb8c9;text-align:center;background:#f4f6fb}
+.ann-pdf-entete-badge{padding:.1rem .42rem;border:1px solid #946316;border-radius:4px;color:#533800;background:#fff3d4;font-weight:750}
+.ann-pdf-entete .ann-pdf-entete-titre a{display:inline;color:#17447d;text-underline-offset:.14em}

@@ -943,7 +943,7 @@ def main():
         return p+('?' + u.query if u.query else '')+('#'+u.fragment if u.fragment else '')
 
     def assets(page):
-        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=317")}"><script defer src="{url(page,"annales-ui.js?v=317")}"></script>'
+        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=319")}"><script defer src="{url(page,"annales-ui.js?v=319")}"></script>'
 
     def with_assets(page,h):
         h=re.sub(r'<link rel="stylesheet" href="[^"]*annales-ui\.css(?:\?[^\"]*)?"><script defer src="[^"]*annales-ui\.js(?:\?[^\"]*)?"></script>',lambda _:assets(page),h,count=1)
@@ -987,9 +987,9 @@ def main():
             return next(iter(trouvés)) if len(trouvés)==1 else None
         groupes=set(re.findall(r'[EÉ]preuve[ \t]+du[ \t]+([12])(?:er|ère|e|ème|eme)[ \t]+groupe',haut,re.I))
         return GROUP[int(next(iter(groupes)))] if len(groupes)==1 else None
-    def entetes_doc(page):
+    def entetes_doc(page, index=doc_entetes, relatif=None):
         result={}
-        for ancre, lignes in doc_entetes.get(page,{}).items():
+        for ancre, lignes in index.get(page,{}).items():
             # Les séries sont les rattachements du site, pas un coefficient ni
             # une extrapolation aux séries voisines à partir d’un nom de fichier.
             def serie_affichee(s,e):
@@ -1019,9 +1019,37 @@ def main():
                 sujet=next(iter(sujets))
                 u=urlsplit(sujet)
                 if not u.scheme and not u.netloc and u.path.endswith('.pdf'):
-                    d['sujet']=url(page,sujet)
+                    d['sujet']=url(relatif or page,sujet)
             result[ancre]=d
         return result
+    # Une partie des corrigés rédigés est lue en PDF. Décorer uniquement le
+    # lecteur, sans modifier les octets, les URL ni les documents officiels.
+    pdf_rediges=defaultdict(lambda: defaultdict(list))
+    pdf_statut={}
+    def redige_non_officiel(p):
+        if p not in pdf_statut:
+            entete=subprocess.run(['pdftotext','-layout','-f','1','-l','1',str(p),'-'],
+                                  capture_output=True,check=False).stdout.decode(errors='replace')
+            haut=' '.join(' '.join(entete.splitlines()[:32]).split())
+            pdf_statut[p]=bool(re.search(r'corrig[ée]\s+r[ée]dig[ée]\s*[—–:-]?\s*non officiel',haut,re.I))
+        return pdf_statut[p]
+    for (serie,matiere),entries in records.items():
+        for e in entries:
+            for field in ('c','cl'):
+                link=urlsplit(e.get(field) or '')
+                q=Path(link.path)
+                if (link.scheme or link.netloc or q.parts[:2]!=('corrections','pdf')
+                        or q.suffix.lower()!='.pdf' or not q.is_file() or not redige_non_officiel(q)):
+                    continue
+                pdf_rediges[q][unquote(link.fragment)].append((serie,matiere,e))
+    cartouches={str(q):entetes_doc(q,pdf_rediges,Path('index.html')) for q in sorted(pdf_rediges)}
+    # Énoncé de maths 2019 : en-tête lisible, distinct des anciennes routes.
+    exemple='corrections/pdf/Redige-maths-LA-2019-g1--c.pdf'
+    sujet='maths/l1/2019_g1_sujet.pdf'
+    if (exemple in cartouches and cartouches[exemple].get('',{}).get('sujet')==sujet
+            and meta.get(sujet,(None,))[0]=='d2784651286d63f836998013c3d24bc576a31ce8cdd53a0b8cbd0f37db2db2c2'):
+        cartouches[exemple][''].update(series=['L1a','L1b','L’1','LA'],code='01-19 G 22 A-20')
+    write('corrections/entetes-pdf-rediges.json',json.dumps(cartouches,ensure_ascii=False,separators=(',',':'))+'\n')
     for q in sorted(doc_pages):
         if not q.is_file() or q.name.startswith('Index-'): continue
         h=read(q)
