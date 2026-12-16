@@ -28,6 +28,16 @@ SERIES_BANQUES = {
 }
 # Ces vues natives n’avaient pas de lien vers les méthodes communes.
 BANQUES_AJOUTEES = {('l1','anglais'),('l1','francais'),('l1','maths'),('l2','maths')}
+# Les méthodes de ces matières sont consultables dans tous leurs parcours.
+# Le champ series demeure la provenance des épreuves et exemples, pas le public.
+MATIERES_PARTAGEES = {'anglais','francais','philosophie'}
+SERIES_COURTES = {'l1':'L’1','lar':'L-AR','s1a-s2a':'S1A–S2A','s4-s5':'S4–S5','t1-t2':'T1–T2'}
+def sous_titre_lecon(f,mat,matlabel):
+    ss=f.get('series',())
+    if mat in MATIERES_PARTAGEES and ss:
+        contexte='séries S' if set(ss)=={'s1','s2','s3','s1a-s2a','s4-s5','s4','s5'} else ', '.join(SERIES_COURTES.get(k,k.upper()) for k in ss)
+        return 'Leçon partagée · Appui : '+contexte
+    return 'Leçon détaillée · '+matlabel(mat)
 DEBUT='<!-- Début accès fiches de révision -->'
 FIN='<!-- Fin accès fiches de révision -->'
 
@@ -81,12 +91,13 @@ def serie_page(p):
 
 def lecons_page(p,mat):
     s=serie_page(p)
-    return [f for f in LECONS.get(ALIASES.get(mat,mat),()) if not s or not f.get('series') or s in f['series']]
+    mat=ALIASES.get(mat,mat)
+    return [f for f in LECONS.get(mat,()) if mat in MATIERES_PARTAGEES or not s or not f.get('series') or s in f['series']]
 
 def cartes(p,mat,fiches,url,matlabel):
     mat=ALIASES.get(mat,mat)
     detaillees=''.join(carte(p,LECON['chemin'](mat,f),f['titre'],
-                        f'Leçon détaillée · {matlabel(mat)}',url,i,'📖')
+                        sous_titre_lecon(f,mat,matlabel),url,i,'📖')
                       for i,f in enumerate(lecons_page(p,mat)))
     serie=serie_page(p)
     return detaillees+''.join(carte(p,f'fiches/revision/{mat}/fiche-{i+1}.html',f['titre'],
@@ -168,6 +179,13 @@ def inserer(h,p,mat,fiches,url,matlabel):
     mat_index=ALIASES.get(mat,mat)
     plus=complements(p,mat_index,url)
     ajoute=(serie_page(p),mat_index) in BANQUES_AJOUTEES
+    if mat_index in MATIERES_PARTAGEES:
+        # Pas de seconde carte vers une banque déjà exposée par des liens natifs.
+        deja=any(any(url(p,a.as_posix()) in h or escape(url(p,a.as_posix())) in h
+                      for a in Path(f'fiches/{d}').glob('*.html'))
+                 for d,_ in EXISTANTES.get(mat_index,()))
+        ajoute=not deja
+        if deja:plus=''
     if not chapitres and not (ajoute and plus):return h
     if ajoute:
         if mat_index=='maths':
@@ -301,7 +319,8 @@ a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-off
                 liens.append(a(q,LECON['chemin'](m,lecons[i+1]),'Chapitre suivant'))
             style_lecon=f'<link rel="stylesheet" href="{escape(url(q,"fiches-lecons.css?v=2"))}">'
             nav_lecon='<nav class="lc-nav" aria-label="Navigation des leçons">'+''.join(liens)+'</nav>'
-            scope=('<p class="lc-portee">Parcours : '+escape(' · '.join(label(s) for s in f['series']))+'</p>') if f.get('series') else ''
+            titre_scope='Épreuves et exemples de référence : ' if m in MATIERES_PARTAGEES else 'Parcours : '
+            scope=('<p class="lc-portee">'+titre_scope+escape(' · '.join(label(s) for s in f['series']))+'</p>') if f.get('series') else ''
             write(q,page(q,f['titre'],f'Leçon de révision · {txt}',
                          style_lecon+nav_lecon+scope+LECON['corps'](q,f,url)))
         for i,f in enumerate(fiches[m],1):
