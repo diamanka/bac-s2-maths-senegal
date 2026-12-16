@@ -120,7 +120,10 @@ function home(){
 function show(y,g){
  var e=L(g).find(function(x){return x.y===y});
  if(!e||!e.s){home();return}
- var h='<button class="back" id="bk">← Toutes les années</button><h2>Épreuve de mathématiques – Bac '+y+' · '+GROUP_LABEL[g]+'</h2>'+imgs(y,g,"s",e.s);
+ var h='<button class="back" id="bk">← Toutes les années</button><h2>Épreuve de mathématiques – Bac '+y+' · '+GROUP_LABEL[g]+'</h2>';
+ if(SER==="s1"&&y===2016&&g===1&&!MODE_ORIGINAL){
+  h+='<p><a class="b" href="maths/s1/2016_g1_sujet.pdf">Ouvrir le sujet PDF sans filigrane</a></p><details><summary>Voir le scan original</summary>'+imgs(y,g,"s",e.s)+'</details>';
+ }else h+=imgs(y,g,"s",e.s);
  if(e.c)h+='<div id="corr"><button class="b" id="go">Voir le corrigé</button></div>';
  else if(e.cl)h+='<div id="corr"><p class="note">Aucun corrigé officiel n\'est disponible. Un corrigé NON OFFICIEL, rédigé pour cette application et non relu par un enseignant, est consultable :</p><p><a class="b" href="'+e.cl+'">Voir le corrigé rédigé (NON OFFICIEL)</a></p></div>';
  app.innerHTML=h;document.getElementById("bk").onclick=home;window.scrollTo(0,0);
