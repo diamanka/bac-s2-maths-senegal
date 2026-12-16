@@ -936,6 +936,80 @@ def main():
                 for other in e.get('alternatives',()):
                     if other not in main.setdefault('alternatives',[]): main['alternatives'].append(other)
                 es.remove(e)
+    # Les clés d’évaluation d’anglais vérifiées ne constituent pas des corrigés
+    # pédagogiques. Retirer leurs liens de correction, sans supprimer les fichiers
+    # ni perdre les versions complètes des sujets avec annexe.
+    revisions_anglais=json.loads(read('tools/anglais-cles-retirees.json'))
+    empreintes_anglais={}
+    def empreinte_anglais(lien):
+        u=urlsplit(lien or '')
+        if u.scheme or u.netloc or not u.path:
+            return None
+        p=unquote(u.path)
+        if p not in empreintes_anglais:
+            f=Path(p)
+            empreintes_anglais[p]=(meta[p][0] if p in meta else
+                hashlib.sha256(f.read_bytes()).hexdigest() if f.is_file() else None)
+        return empreintes_anglais[p]
+    anciennes_cles=set()
+    for cle in revisions_anglais['pdf']:
+        assert empreinte_anglais(cle['ancien'])==cle['empreinte'],cle['ancien']
+        anciennes_cles.add(cle['empreinte'])
+    sujets_anglais={}
+    for sujet in revisions_anglais['sujets']:
+        assert empreinte_anglais(sujet['original'])==sujet['empreinte'],sujet['original']
+        assert empreinte_anglais(sujet['lecture'])==sujet['empreinte_lecture'],sujet['lecture']
+        sujets_anglais[sujet['empreinte']]=sujet
+    rediges_anglais=defaultdict(list)
+    for r in revisions_anglais['corriges']:
+        assert empreinte_anglais(r['sujet'])==r['empreinte'],r['sujet']
+        assert Path(urlsplit(r['corrige']).path).is_file(),r['corrige']
+        rediges_anglais[r['empreinte']].append(r)
+        if r.get('creer_fiche'):
+            # L'ancienne clé orpheline n'était pas un sujet. Cette copie de
+            # l'énoncé a été vérifiée sur les deux pages (code et séries).
+            for serie in r['series']:
+                es=records[serie,'anglais']
+                if not any((e['y'],e['g'])==(r['annee'],r['groupe']) and
+                           (empreinte_anglais(e.get('s'))==r['empreinte'] or
+                            e.get('s') and e.get('code')==r['code']) for e in es):
+                    es.append(dict(y=r['annee'],g=r['groupe'],s=r['sujet'],code=r['code'],cl=r['corrige']))
+    codes_anglais_valides={r['corrige']:r['code'] for r in revisions_anglais['corriges']}
+    for (serie,matiere),es in records.items():
+        if matiere!='anglais':continue
+        garder=[]
+        for e in es:
+            a_retirer=False
+            for champ in ('c','cl'):
+                if empreinte_anglais(e.get(champ)) in anciennes_cles:
+                    e.pop(champ)
+                    a_retirer=True
+                    if champ=='c':
+                        for fanion in ('aide','cn'):e.pop(fanion,None)
+            if a_retirer:
+                e.pop('document_en_premier',None)
+                if e.get('seul') and not any(e.get(k) for k in ('s','c','cl','scan','documents')):
+                    continue
+            if 'documents' in e:
+                e['documents']=[d for d in e['documents'] if not (
+                    empreinte_anglais(d.get('href')) in anciennes_cles and
+                    re.search(r'corrig|answer key|clé de correction',d['label'],re.I))]
+                if not e['documents']:e.pop('documents')
+            dig=empreinte_anglais(e.get('s'))
+            copie=sujets_anglais.get(dig)
+            if copie and (e['y'],e['g'])==(copie['annee'],copie['groupe']):
+                e['sujet_extrait']=copie['lecture']
+                original=dict(href=copie['original'],label='PDF d’origine (document complet)')
+                if original not in e.setdefault('documents',[]):e['documents'].append(original)
+            selection={r['corrige']:r['code'] for d in {dig,empreinte_anglais(e.get('sujet_extrait'))}
+                       for r in rediges_anglais.get(d,()) if (e['y'],e['g'])==(r['annee'],r['groupe'])
+                       and serie in r['series']}
+            if len(selection)==1:
+                lien,code=next(iter(selection.items()))
+                if not e.get('c') and e.get('cl') in (None,lien):
+                    e['cl'],e['code']=lien,code
+            garder.append(e)
+        es[:]=garder
     def url(page,target):
         u=urlsplit(target)
         if u.scheme or u.netloc: return target
@@ -1020,6 +1094,9 @@ def main():
                 u=urlsplit(sujet)
                 if not u.scheme and not u.netloc and u.path.endswith('.pdf'):
                     d['sujet']=url(relatif or page,sujet)
+            code_verifie=codes_anglais_valides.get(str(page)+('#'+ancre if ancre else ''))
+            if code_verifie:
+                d['code']=code_verifie
             result[ancre]=d
         return result
     # Une partie des corrigés rédigés est lue en PDF. Décorer uniquement le
