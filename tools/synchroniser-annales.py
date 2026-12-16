@@ -849,8 +849,12 @@ def main():
             main, other = main[0], other[0]
             if any(e.get(k) for e in (main, other) for k in ('c', 'scan', 'scan_c', 'corrige_images', 'alternatives', 'sujet_extrait')):
                 continue
-            if main.get('cl') != r['corrige'] or other.get('cl') != r['corrige']:
+            previous = (main.get('cl'), other.get('cl'))
+            if r['corrige'] not in previous or any(cl not in (None, r['corrige']) for cl in previous):
                 continue
+            # Au second passage, le PDF alternatif peut être réindexé sans lien.
+            # L'unique corrigé vérifié reste attaché à l'exemplaire principal.
+            main['cl'] = r['corrige']
             docs = main.setdefault('documents', [])
             for doc in (dict(href=r['autre'], label=r['libelle']), *other.get('documents', [])):
                 if not any(d['href'] == doc['href'] for d in docs):
