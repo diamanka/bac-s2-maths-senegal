@@ -76,7 +76,23 @@ function P(y,g){
  if(SER==="s1"){return g===1?"sujets/s1/g1/"+y+"/":g===2?"sujets/s1/g2/"+y+"/":"sujets/s1/rempl/"+y+"/"}
  return g===1?"sujets/"+y+"/":g===2?"sujets/g2/"+y+"/":"sujets/rempl/"+y+"/"
 }
-function imgs(y,g,t,n){var h='<div class="pages">';for(var i=1;i<=n;i++)h+='<img loading="lazy" alt="Épreuve '+y+(t==="s"?" – sujet":" – corrigé")+', page '+i+'" src="'+P(y,g)+t+i+'.jpg">';return h+'</div>'}
+/* Début scans de lecture */var SCANS_LECTURE={};/* Fin scans de lecture */
+var MODE_ORIGINAL=new URLSearchParams(location.search).get("original")==="1";
+function imgs(y,g,t,n){
+ var h='<div class="pages">',changed=false;
+ for(var i=1;i<=n;i++){
+  var original=P(y,g)+t+i+'.jpg',image=(!MODE_ORIGINAL&&SCANS_LECTURE[original])||original;
+  changed=changed||image!==original;
+  h+='<img loading="lazy" alt="Épreuve '+y+(t==="s"?" – sujet":" – corrigé")+', page '+i+'" src="'+image+'">';
+ }
+ var note='';
+ if(changed){
+  var q='?ser='+SER+'&amp;g='+g+'&amp;y='+y+'&amp;original=1'+(t==='c'?'&amp;corr=1':'');
+  note='<p class="note">Copie de lecture. Crédit du scan : Mouhamadou Ka, professeur au LCOFT. <a href="'+q+'">Voir le scan original</a></p>';
+ }
+ return note+h+'</div>';
+}
+
 function syncHeader(){
  document.getElementById("htitle").textContent=SER==="s1"?"Annales du Bac S1 Sénégal – Mathématiques":"Annales du Bac S2 Sénégal – Mathématiques";
  document.getElementById("hsub").textContent=SER==="s1"?"Baccalauréat du Sénégal, série S1 (2006 à 2023) · lisez le sujet, cherchez, puis demandez la correction":"Baccalauréat du Sénégal, épreuves de 1997 à 2026 · lisez le sujet, cherchez, puis demandez la correction";

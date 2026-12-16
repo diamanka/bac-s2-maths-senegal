@@ -462,6 +462,12 @@ def main():
 
     # Les scans de mathématiques restent accessibles, y compris l’archive avant 2006.
     viewer=read('sujets.html')
+    scans_lecture_registre=json.loads(read('tools/scans-lecture.json'))
+    scans_lecture={p:r['image'] for p,r in scans_lecture_registre.items() if Path(r['image']).is_file()}
+    viewer=re.sub(r'(/\* Début scans de lecture \*/).*?(/\* Fin scans de lecture \*/)',
+                  lambda m:m[1]+'var SCANS_LECTURE='+json.dumps(scans_lecture,ensure_ascii=False)+';'+m[2],viewer,count=1,flags=re.S)
+    write('sujets.html',viewer)
+
     scans=defaultdict(list)
     for series,names in [('s1',['YEARS_S1_1','YEARS_S1_2','YEARS_S1_3']),('s2',['YEARS','YEARS2','YEARS3'])]:
         for g,name in enumerate(names,1):
@@ -1019,8 +1025,14 @@ def main():
         def doc(target,text,images=None,auto=False):
             kind='images' if images else ('pdf' if urlsplit(target).path.lower().endswith('.pdf') else 'html')
             a=f'<a href="{escape(url(page,target))}">{escape(text)}</a>'
-            extra=f' data-images="{escape(json.dumps([url(page,im) for im in images]))}"' if images else ''
-            return f'<div class="ann-reader" data-kind="{kind}"'+(' data-auto' if auto else '')+extra+'>'+a+'<div class="ann-render"></div></div>'
+            nettoye=bool(images and any(im in scans_lecture for im in images))
+            extra=f' data-images="{escape(json.dumps([url(page,scans_lecture.get(im,im)) for im in images]))}"' if images else ''
+            source=''
+            if nettoye:
+                original=target+'&original=1'+('&corr=1' if text=='Corrigé' else '')
+                source=('<p class="ann-note">Copie de lecture. Crédit du scan : Mouhamadou Ka, professeur au LCOFT. '
+                        f'<a href="{escape(url(page,original))}">Voir le scan original</a></p>')
+            return f'<div class="ann-reader" data-kind="{kind}"'+(' data-auto' if auto else '')+extra+'>'+a+source+'<div class="ann-render"></div></div>'
         def visible_entries(entries):
             # Regrouper les documents sans déduire de nouveaux appariements.
             archived={(e['y'],e['g']):e.copy() for e in entries if e.get('scan')}
