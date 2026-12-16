@@ -891,6 +891,44 @@ def main():
                 if not any(d['href'] == doc['href'] for d in docs):
                     docs.append(doc)
             entries[:] = [e for e in entries if e is not other]
+    # Dix recueils vérifiés : les premières pages reproduisent exactement
+    # l'énoncé et la dernière page est son corrigé. Ne jamais présenter le
+    # recueil comme un second sujet, ni montrer les réponses en ouvrant l'énoncé.
+    for r in json.loads(read('tools/sujets-avec-corrige-annexe.json')):
+        propre, complet = r['sujet'], r['complet']
+        assert meta[propre][0]==r['empreinte'] and meta[complet][0]==r['empreinte_complet'],r
+        for (serie,matiere),es in records.items():
+            if matiere!=r['matiere']: continue
+            eligibles=[e for e in es if (e['y'],e['g'])==(r['annee'],r['groupe'])
+                       and e.get('code') in (None,r['code']) and e.get('s') in (propre,complet)]
+            combines=[e for e in eligibles if e['s']==complet]
+            if not combines: continue
+            nettoyes=[e for e in eligibles if e['s']==propre]
+            if len(nettoyes)>1 or len(combines)>1 or any(e.get('scan') or e.get('corrige_images') for e in eligibles): continue
+            main=(nettoyes or combines)[0]
+            main['s']=propre
+            main.setdefault('code',r['code'])
+            docs=main.setdefault('documents',[])
+            def garder(doc):
+                if not any(d['href']==doc['href'] for d in docs):
+                    docs.append(doc)
+            garder(dict(href=complet,label='Document d’origine : sujet et corrigé réunis (PDF)'))
+            for e in combines:
+                if e is main: continue
+                for field in ('c','cl'):
+                    h=e.get(field)
+                    if not h: continue
+                    if not main.get(field):
+                        main[field]=h
+                        if field=='c' and 'cn' in e: main['cn']=e['cn']
+                    elif h!=main[field]:
+                        garder(dict(href=h,label='Autre exemplaire du corrigé'))
+                for field in ('series_note','sujet_extrait','n','edition'):
+                    if not main.get(field) and e.get(field): main[field]=e[field]
+                for d in e.get('documents',()): garder(d)
+                for other in e.get('alternatives',()):
+                    if other not in main.setdefault('alternatives',[]): main['alternatives'].append(other)
+                es.remove(e)
     def url(page,target):
         u=urlsplit(target)
         if u.scheme or u.netloc: return target
