@@ -807,6 +807,22 @@ def main():
     entries[:]=[e for e in entries if e.get('s') or e.get('documents') or not any(
         r.get('s') and (r['y'],r['g'])==(e['y'],e['g']) and liens(e) <= liens(r)
         for r in records.get(('s3','maths'),[]))]
+    # Rétablir l’accès à une archive existante depuis la fiche PDF du même sujet.
+    # L’appariement est validé pour le PDF exact, la session et les images de l’archive.
+    for r in json.loads(read('tools/maths-rattachements-archives.json')):
+        assert meta[r['sujet']][0] == r['empreinte'], r['sujet']
+        for collection in ('images_sujet', 'images_corrige'):
+            for img, sha in r[collection].items():
+                assert hashlib.sha256(Path(img).read_bytes()).hexdigest() == sha, img
+        for serie in r['series']:
+            found = [e for e in records[serie, 'maths']
+                     if (e['y'], e['g'], e.get('s')) == (r['annee'], r['groupe'], r['sujet'])]
+            # Ne jamais supplanter un corrigé présent ou publié après l’audit.
+            for e in found:
+                if any(v.get(k) for v in (e, *e.get('alternatives', ()))
+                       for k in ('c', 'cl', 'scan_c', 'corrige_images')):
+                    continue
+                e['corrige_images'] = {'href': r['corrige'], 'pages': list(r['images_corrige'])}
     def url(page,target):
         u=urlsplit(target)
         if u.scheme or u.netloc: return target

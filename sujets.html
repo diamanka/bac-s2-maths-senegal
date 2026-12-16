@@ -98,7 +98,13 @@ function show(y){
  if(e.c)document.getElementById("go").onclick=function(){var n=e.n||'';document.getElementById("corr").innerHTML='<h2>Corrigé</h2>'+(/non officiel/i.test(n)?'<p class="note">Corrigé non officiel.</p>':/esquisse/i.test(n)?'<p class="note">Esquisse officielle de corrigé.</p>':'')+imgs(y,"c",e.c);document.getElementById("corr").scrollIntoView()}
 }
 var _y=parseInt(new URLSearchParams(location.search).get("y"),10);
-if(_y&&L().some(function(x){return x.y===_y&&x.s})){show(_y)}else{home()};
+if(_y&&L().some(function(x){return x.y===_y&&x.s})){
+ show(_y);
+ if(new URLSearchParams(location.search).get("corr")==="1"){
+  var go=document.getElementById("go");
+  if(go)go.click();
+ }
+}else{home()};
 </script>
 <style>:root[data-theme="dark"]{color-scheme:dark}.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#dbe1ee);background:var(--card,#fff);color:inherit;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}.th-toggle:hover{filter:brightness(1.07)}</style><button class="th-toggle" type="button" aria-label="Basculer le theme clair / sombre" title="Basculer clair / sombre">◐</button>
 </body>
