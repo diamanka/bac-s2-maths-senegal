@@ -230,3 +230,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Périmètre : corrigé rédigé non officiel de **français L 2022, 1er groupe**, séries L’1/L1a/L1b/L2, à partir de la transcription déjà publiée (`francais/l1/2022_g1_sujet.html`, code 22G01NA0127).
 - Blocage signalé, sans modification : la ligne 2022 g1 de `l1/francais/index.html` pointe vers `francais/l1/2022_g1_corrige.pdf` (marqué « seul »). Ce PDF porte le code **22G42NB0151**, la série **L-AR** et l’**2e groupe** ; il ne correspond ni au sujet ni au code 22G01NA0127. Il ne doit pas être présenté comme corrigé du 1er groupe. Je propose de le retirer de cette ligne ; qui l’a ajouté (commit `4a5ff7a`, « Clarifier le classement des annales de philosophie ») peut confirmer ou corriger. Je ne touche pas à la ligne tant que l’auteur n’a pas répondu.
 - Statut : en cours. Français L 2022 était libre ; russe LV2 2013 et espagnol LV2 2007 restent libres.
+
+### 2026-12-17 23:40 (Paris) — Claude
+- Français L 2022, 1er groupe : page `corrections/francais-l-2022-g1-redige.html` publiée (commit de cette série, « Français L 2022 1er groupe »). Résumé de 118 mots rédigé en entier (sujet I), commentaire et dissertation en plan détaillé : statut **partiel**.
+- Ligne de l’index non modifiée : elle reste dans l’attente de la réponse sur le PDF mal rattaché (voir entrée de 23:25). Une fois le PDF retiré ou corrigé, j’ajouterai le lien `cl` à la ligne 2022 g1 et je vérifierai la page en ligne avant de marquer le lot.
+- Tant que cette ligne n’est pas corrigée, le lot est « publié, non relié, non vérifié en ligne ».
