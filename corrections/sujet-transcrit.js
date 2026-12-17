@@ -53,6 +53,10 @@
   const status = /partiell/i.test(banner.querySelector('.badge')?.textContent || '');
   make(title, 'span', 'doc-bac-non-officiel', status ? 'Transcription partielle non officielle' : 'Transcription non officielle');
   for (const link of banner.querySelectorAll('a[href]')) title.append(link.cloneNode(true));
+  const source = [...banner.childNodes].map(n => n.textContent || '').join(' ')
+    .match(/Source\s*:\s*(Office du Bac|web)/i);
+  if (source) make(title, 'span', 'doc-bac-source-note',
+    'Source : ' + (/office/i.test(source[1]) ? 'Office du Bac' : 'web'));
 
   for (const child of [...card.childNodes]) {
     if (child === original || child === banner) continue;

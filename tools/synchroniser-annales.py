@@ -1283,10 +1283,29 @@ def main():
         h,njs=re.subn(r'''(src=["'])[^"']*\bdocument\.js(?:\?[^"']*)?(?=["'])''',lambda m:m[1]+js,h,count=1)
         tags=('' if ncss else f'<link rel="stylesheet" href="{css}">')+('' if njs else f'<script defer src="{js}"></script>')
         h=re.sub(r'<script type="application/json" id="annales-entetes">.*?</script>', '', h, count=1, flags=re.S)
-        if q in doc_entetes:
+        # Un sujet transcrit n'est pas un corrigé : pas d'en-tête corrigé.
+        entetes_q = entetes_doc(q) if q in doc_entetes and 'annales-sujet-transcrit' not in h else None
+        if entetes_q is None:
+            # Jumeau HTML d'un corrigé rédigé PDF déjà cartouché : reprendre
+            # ses références vérifiées (séries, matière, année, groupe, code).
+            jumeau = cartouches.get('corrections/pdf/' + q.name.replace('.html', '.pdf'))
+            if jumeau:
+                entetes_q = {a: dict(d) for a, d in jumeau.items()}
+                for d in entetes_q.values():
+                    if d.get('sujet'):
+                        d['sujet'] = url(q, d['sujet'])
+        if entetes_q is not None:
             if 'name="annales-corrige-redige"' not in h:
                 tags+='<meta name="annales-corrige-redige" content="1">'
-            donnees=json.dumps(entetes_doc(q),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+            # Règle d'affichage : tout corrigé rédigé porte le logo du site,
+            # jamais l'en-tête « Office du Baccalauréat ».
+            if 'name="annales-corrige-marque"' not in h:
+                tags+='<meta name="annales-corrige-marque" content="1">'
+            code_page = re.search(r'<meta name="code-epreuve" content="([^"]+)">', h)
+            if code_page:
+                for d in entetes_q.values():
+                    d.setdefault('code', code_page[1])
+            donnees=json.dumps(entetes_q,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
             tags+=f'<script type="application/json" id="annales-entetes">{donnees}</script>'
         if not tags:
             if h!=av:write(q,h)
@@ -1730,13 +1749,26 @@ def main():
         write(p,h)
     # Seuls les sujets transcrits retenus individuellement adoptent le lecteur
     # paginé. L’empreinte porte sur le corps, sans les métadonnées PWA produites.
-    sujets_transcrits = transcriptions_document
+    # Règle d'affichage : tout sujet transcrit en HTML adopte le format
+    # document (logo du site, séries, code, groupe, mention non officielle),
+    # pas seulement la sélection du registre. Les sujets PDF/image ne sont
+    # pas concernés. La sélection du registre garde ses séries/code vérifiés.
+    regles_connues = {r['sujet'] for r in transcriptions_document}
+    sujets_transcrits = list(transcriptions_document)
+    for p in sorted(Path('.').glob('*/*/*_sujet.html')):
+        if str(p) in regles_connues or 'corrections' in p.parts:
+            continue
+        h = read(p)
+        if all(x in h for x in ('class="entete"', 'class="card"', 'class="bandeau"', 'class="warn"')) \
+                and re.search(r'Transcription (?:partielle )?non officielle', h, re.I):
+            sujets_transcrits.append({'sujet': str(p), 'auto': True})
     for regle in sujets_transcrits:
         p = Path(regle['sujet'])
         assert p.suffix == '.html' and p.is_file(), p
         h = read(p)
         corps = h.partition('<body>')[2]
-        assert hashlib.sha256(corps.encode('utf-8')).hexdigest() == regle['empreinte_corps'], p
+        if not regle.get('auto'):
+            assert hashlib.sha256(corps.encode('utf-8')).hexdigest() == regle['empreinte_corps'], p
         assert all(x in h for x in ('class="entete"', 'class="card"', 'class="bandeau"', 'class="warn"')), p
         assert re.search(r'Transcription (?:partielle )?non officielle', h, re.I), p
         if 'name="annales-sujet-transcrit"' in h:
@@ -1752,7 +1784,7 @@ def main():
         tags += f'<script defer src="{url(p,"corrections/sujet-transcrit.js?v=3")}"></script>'
         tags += f'<script defer src="{url(p,"corrections/document.js?v=320")}"></script>'
         write(p, h.replace('</head>', tags + '</head>', 1))
-    print(f'{len(sujets_transcrits)} transcriptions sélectionnées en format document.')
+    print(f'{len(sujets_transcrits)} transcriptions en format document (registre + découverte automatique).')
     # Même point d’installation et même nom, quelle que soit la page ouverte.
     for p in sorted(Path('.').glob('**/*.html')):
         if any(part.startswith('.') for part in p.parts): continue
