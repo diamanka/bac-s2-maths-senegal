@@ -214,6 +214,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--restaurer-depuis', help='Version saine des gabarits, pour une réparation unique')
     args = ap.parse_args()
+    registre_rapatries = Path('tools/pdf-officiels-rapatries.json')
+    rapatries = json.loads(registre_rapatries.read_text()) if registre_rapatries.is_file() else []
+    corriges_rapatries = {r['pdf'] for r in rapatries if r['type'] == 'corrige'}
     # Les anciennes données ne servent que d’indices (vignettes, notes, corrigés rédigés).
     config = {}
     prev = {}
@@ -285,7 +288,7 @@ def main():
                     if e.get('y',0)>=2006: legacy_written.add((restored_series,mat,e['y'],e.get('g',0),link))
                     if cl.endswith('.pdf'): non_official.add(cl)
             if not s: continue
-            if c and not (restored_series == 's1' and mat == 'philosophie' and c == PHILO_L_2024_CANEVAS):
+            if c and c not in corriges_rapatries and not (restored_series == 's1' and mat == 'philosophie' and c == PHILO_L_2024_CANEVAS):
                 weak[(restored_series,mat,s)] = c
             for k in ('sp','cp','cn','n'):
                 if k in e: hints[(restored_series,mat,s)][k] = e[k]
@@ -1313,6 +1316,9 @@ def main():
         if '</head>' in h: h=h.replace('</head>',tags+'</head>',1)
         else: h=re.sub(r'(<meta\s+name="viewport"[^>]*>)',lambda m:m[1]+tags,h,count=1) if re.search(r'<meta\s+name="viewport"',h) else h.replace('<title>',tags+'<title>',1)
         write(q,h)
+    if rapatries:
+        promotion = runpy.run_path('tools/pdf_officiels_rapatries.py')
+        promotion['appliquer'](records, rapatries)
     revision = runpy.run_path('tools/fiches-revision.py')
     fiches = revision['charger']()
     for p,(h,a,b,s,m) in config.items():
@@ -1574,6 +1580,7 @@ def main():
         for k,e in entries:
             buckets[k].append(e)
             unique.update(e[f] for f in ('s','c','cl') if e.get(f))
+            if e.get('sujet_pdf_rapatrie'): unique.add(e['sujet_extrait'])
             unique.update(doc['href'] for doc in e.get('documents', ()))
             if e.get('scan'): unique.update(e['scan']+'#'+k for k in (('s','c') if e['scan_c'] else ('s',)))
         count=len(unique)

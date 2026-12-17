@@ -1,0 +1,49 @@
+"""Promouvoir des PDF officiels déjà vérifiés, sans changer l'identité des fiches."""
+from hashlib import sha256
+from pathlib import Path
+import re
+
+
+def appliquer(records, regles, racine=Path('.')):
+    """Vérifier le lot entier avant toute mutation de fiches."""
+    cibles = []
+    cles = set()
+    for r in regles:
+        assert r['type'] in ('sujet','corrige'), r
+        chemin = Path(r['pdf'])
+        assert chemin.parts[0] == 'documents-externes' and '..' not in chemin.parts and chemin.suffix == '.pdf', chemin
+        contenu = (racine / chemin).read_bytes()
+        assert contenu.startswith(b'%PDF-') and sha256(contenu).hexdigest() == r['sha256'], chemin
+        source = (racine / r['sujet']).read_bytes()
+        assert sha256(source).hexdigest() == r['sha256_sujet'], r['sujet']
+        normalize = lambda s: re.sub(r'[^A-Z0-9]', '', s.upper())
+        assert r['series'] and len(set(r['series'])) == len(r['series']), r
+        for serie in r['series']:
+            cle = (serie, r['matiere'], r['sujet'], r['type'])
+            assert cle not in cles, cle
+            cles.add(cle)
+            matches = [e for e in records[serie,r['matiere']] if (e.get('s'),e.get('y'),e.get('g')) == (r['sujet'],r['annee'],r['groupe'])]
+            assert len(matches) == 1, (cle,matches)
+            e = matches[0]
+            assert normalize(e.get('code','')) == normalize(r['code']), (cle,e.get('code'))
+            if r['type'] == 'sujet':
+                assert r['sujet'].endswith('.html'), cle
+                assert not e.get('sujet_distant') and e.get('sujet_extrait') in (None,r['pdf']), cle
+            else:
+                assert not any(e.get(k) for k in ('scan_c','corrige_images','alternatives','document_en_premier')), cle
+                assert e.get('c') in (None,r['pdf']) and e.get('cl') in (r['corrige_redige'], None), cle
+                assert e.get('c') or e.get('cl') == r['corrige_redige'], cle
+            cibles.append((e, r))
+    for e,r in cibles:
+        if r['type'] == 'sujet':
+            e['sujet_extrait'] = r['pdf']
+            e['sujet_pdf_rapatrie'] = True
+            doc = {'href':r['sujet'], 'label':'Transcription du sujet (HTML, non officielle)'}
+        else:
+            e['c'] = r['pdf']
+            e['aide'] = 'Corrigé officiel (PDF)'
+            for champ in ('cl','cn','corrige_partiel'):
+                e.pop(champ, None)
+            doc = {'href':r['corrige_redige'], 'label':'Corrigé rédigé non officiel (complément)'}
+        if not any(d.get('href') == doc['href'] for d in e.setdefault('documents',[])):
+            e['documents'].append(doc)
