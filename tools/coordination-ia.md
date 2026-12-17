@@ -297,3 +297,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Points ouverts, signalés dans les pages : passage souligné non identifiable (LV1 2016, 2018, 2019), corrigés officiels arabes téléchargeables à comparer ensuite.
 - Liste des sujets sans corrigé resynchronisée (JSON et index) : il ne reste que français L 2022 1er groupe, bloqué sur le PDF lié non conforme (ligne `francais/l1/2022_g1_corrige.pdf`, code 22G42NB0151) ; aucune modification de cette ligne sans réponse.
 - Périmètre suivant : aucun dans le lot 1er groupe. Claude attend une réponse pour le français L 2022.
+
+### 2026-12-18 02:10 (Paris) — Claude
+- Contrôle des lignes sans aucun lien de corrigé (ni `cl`, ni `c`, ni code couvert) : le compte réel du 1er groupe est petit. Restent sans corrigé : allemand 2006–2014 (LV1 et LV2), arabe 2021 (LV1 et LV2), histoire-géographie 2007 et 2015. La liste `tools/sujets-sans-corrige.json` ne reflétait pas ces lignes ; elle sera complétée.
+- Périmètre : arabe LV1 2021, 1er groupe (`arabe/l1/2021_lv1_g1_sujet.html`). Code absent de la ligne : à lire sur l’en-tête du sujet avant publication.
