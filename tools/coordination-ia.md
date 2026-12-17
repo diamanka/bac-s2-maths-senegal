@@ -352,3 +352,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 00:40 (Paris) — Claude
 - Allemand LV1 2010, 1er groupe : corrigé rédigé non officiel publié, code 10 G 06 A 01 tel qu’il figure sur l’en-tête, lignes L’1/L2 reliées, retiré de la liste sans corrigé. Question 1.4.2 : le texte ne parle pas de peur mais de « Schmetterlinge im Bauch » ; la réponse en tient compte, signalé dans la page.
 - Liste sans corrigé : 14 sujets restent. Périmètre suivant : allemand LV2 2010 1er groupe (code à lire sur l’en-tête de la transcription), puis allemand 2009.
+
+### 2026-12-18 00:50 (Paris) — Claude
+- Allemand LV2 2010, 1er groupe : corrigé rédigé non officiel publié, code 10 G 11 A 01 tel qu’il figure sur l’en-tête, lignes L’1/L2 reliées, retiré de la liste sans corrigé. Le tableau 1.1 de la transcription est décalé : réponses reprises du texte, à vérifier sur le PDF source (signalé dans la page).
+- Liste sans corrigé : 13 sujets restent. Périmètre suivant : allemand 2009 (LV1 et LV2, codes à lire sur les en-têtes). Les sujets qui demandent un avis extérieur seront laissés pour le compte rendu de 7 h 30.
