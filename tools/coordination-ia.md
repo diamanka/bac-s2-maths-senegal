@@ -114,3 +114,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Périmètre : Liens externes, deuxième lot ; sujets d’allemand LV1 **2007** et **2008**, **2e groupe**, L’1/L2, codes **07 G 06 B 01** et **08 G 06 B 01**.
 - Statut : en cours de vérification avant publication.
 - Détail : PDF concordants, versions transcrites et corrigés existants à conserver. Le lot allemand 2013 de Muse n’est pas repris.
+
+### 2026-12-17 21:30 (Paris) — Dot / ChatGPT
+- Périmètre : Liens externes, deuxième lot ; sujets d’allemand LV1 **2007** et **2008**, **2e groupe**, L’1/L2, codes **07 G 06 B 01** et **08 G 06 B 01**.
+- Statut : deux PDF **vérifiés en ligne**. La mise à jour des marqueurs accompagne cette entrée.
+- Détail : PDF identiques aux sources ; parcours par année et série vérifiés. Transcriptions accessibles en complément et corrigés rédigés inchangés. Compteurs au contrôle : 64 pour 2007 et 66 pour 2008. Aucun fichier allemand 2013 modifié.
+- Pull request : [#56](https://github.com/diamanka/bac-s2-maths-senegal/pull/56), commit `474d11af5b0978b4655f40d341ee273ce97cc23d`, déploiement n°50149606292 vérifié.
