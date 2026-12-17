@@ -1,0 +1,83 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="annales-corrige-redige" content="1"><meta name="annales-corrige-marque" content="1"><meta name="annales-series-imprimees" content="L1a|L1b|L'1|LA|L2"><title>Mathématiques L1a-L1b-L'1-LA-L2 2012 · Corrigé rédigé partiel | Annales du Bac Sénégal</title><link rel="stylesheet" href="document.css?v=318"><link rel="stylesheet" href="sujet-transcrit.css?v=1"><script defer src="document.js?v=320"></script>
+<style>:root{font:17px/1.53 Georgia,serif;color:#172734;background:#eef2f8}body{margin:0}header,main{max-width:794px;margin:auto;padding:.75rem 1rem}body>header{background:#edf3f9;border-bottom:1px solid #c0cede}h1{font-size:clamp(1.35rem,4vw,2rem);line-height:1.18}h2,h3{line-height:1.25;color:#143a55}p{margin:.5rem 0}li{margin-block:.45rem}nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem}a{color:#174c89}.note{border:1px solid #d5bd79;border-radius:.35rem;padding:.65rem .85rem;background:#fff8e4;color:#49380f}.methode{border-inline-start:4px solid #315e8d;padding:.4rem .8rem;background:#edf5fa}.reserve{border:1px solid #c98a8a;border-radius:.35rem;padding:.65rem .85rem;background:#fdf0f0}.calc{background:#f4f7fb;border:1px solid #c0cede;border-radius:.35rem;padding:.6rem .85rem;overflow-x:auto}table{border-collapse:collapse;margin:.6rem 0;width:100%;font-size:.95em}th,td{border:1px solid #9db4c8;padding:.35rem .5rem;text-align:left;vertical-align:top}th{background:#dfeaf4}.tab{overflow-x:auto}figure{margin:1rem 0;padding:.6rem;background:#fff;border:1px solid #c0cede;border-radius:.4rem}figure svg{width:100%;height:auto;display:block}figcaption{font-size:.92em;color:#33475c;margin-top:.45rem}.bareme{font-weight:bold;color:#315e8d}</style><script type="application/json" id="annales-entetes">{"": {"series": ["L1a", "L1b", "L'1", "LA", "L2"], "matiere": "Mathématiques", "annee": 2012, "groupe": "1er groupe", "code": "12 G 22 A 01"}}</script></head>
+<body><header><nav aria-label="Retour aux annales"><a href="../">Accueil</a><a href="../annees/2012/">Annales 2012</a></nav><h1>Mathématiques 2012 · Séries L1a-L1b-L'1-LA-L2, 1er groupe — corrigé rédigé partiel</h1></header>
+<main>
+<p class="note"><strong>Corrigé rédigé non officiel — partiel.</strong> Proposition rédigée originale pour l'épreuve de <strong>Mathématiques, 1er groupe, 2012</strong> — séries <strong>L1a-L1b-L'1-LA-L2 (coef. 2)</strong>, durée 3 heures, code d'épreuve vérifié sur l'énoncé : <strong>12 G 22 A 01</strong>. Source : Office du Bac.</p>
+<p><a href="../maths/l1/2012_g1_sujet.html">Voir le sujet</a></p>
+<p class="reserve"><strong>Réserve de lecture — pourquoi ce corrigé est partiel.</strong> Dans la transcription du sujet dont dispose ce corrigé, les numérateurs et dénominateurs des fractions de l'exercice n°3 sont illisibles (absents à l'affichage dans le document officiel consulté), ainsi que les bornes de l'intégrale de la question 9.c. Les exercices n°1 et n°2 sont donc corrigés intégralement, tandis que pour l'exercice n°3 seules les conclusions qui se déduisent des parties lisibles de l'énoncé sont établies ; les questions qui exigent l'expression exacte de la fraction (dérivée, variations, tangente, tracé, primitive, intégrale) sont signalées comme intraitables en l'état, sans aucune valeur inventée. Dès qu'une copie lisible du sujet sera disponible, cette partie pourra être complétée.</p>
+<p><strong>Barème vérifié :</strong> Exercice n°1 : 4,5 points ; Exercice n°2 : 4,5 points ; Exercice n°3 : 11 points. Total : 4,5 + 4,5 + 11 = <strong>20 points</strong>.</p>
+
+<section><h2>Exercice n°1 (4,5 points) — Suite arithmétique, prime annuelle</h2>
+<p><em>En 2010, une entreprise verse une prime annuelle à chaque employé ; elle augmente de 5 000 F chaque année. Prime initiale U<sub>1</sub> = 50 000 F ; U<sub>n</sub> est la prime versée la n<sup>ième</sup> année.</em></p>
+<h3>1) Calcul de U<sub>2</sub> et U<sub>3</sub> <span class="bareme">(0,5 point)</span></h3>
+<p>Chaque année, on ajoute 5 000 F : U<sub>2</sub> = 50 000 + 5 000 = <strong>55 000 F</strong> et U<sub>3</sub> = 55 000 + 5 000 = <strong>60 000 F</strong>.</p>
+<h3>2) a) Relation de récurrence et nature de la suite <span class="bareme">(0,75 point)</span></h3>
+<p>L'augmentation étant constante, pour tout n ≥ 1 : <strong>U<sub>n+1</sub> = U<sub>n</sub> + 5 000</strong>. La suite (U<sub>n</sub>) est donc <strong>arithmétique de raison r = 5 000</strong> et de premier terme U<sub>1</sub> = 50 000.</p>
+<h3>2) b) Expression de U<sub>n</sub> en fonction de n <span class="bareme">(0,75 point)</span></h3>
+<p>Pour une suite arithmétique, U<sub>n</sub> = U<sub>1</sub> + (n − 1)r, soit :</p>
+<p class="calc">U<sub>n</sub> = 50 000 + (n − 1) × 5 000 = <strong>5 000n + 45 000</strong> (en francs). Contrôle : n = 1 donne 50 000 ✓ ; n = 3 donne 60 000 ✓.</p>
+<h3>3) Année où la prime atteindra 145 000 F <span class="bareme">(1 point)</span></h3>
+<p>On résout U<sub>n</sub> = 145 000, soit 5 000n + 45 000 = 145 000, donc 5 000n = 100 000 et n = 20. La 20<sup>ième</sup> année à partir de 2010 (année 1) est 2010 + 19 = <strong>2029</strong>. La prime atteindra 145 000 F en <strong>2029</strong>.</p>
+<h3>4) Montant total des primes de 2010 à 2029 <span class="bareme">(1,5 point)</span></h3>
+<p>De 2010 à 2029 inclus, il y a 20 primes : U<sub>1</sub> à U<sub>20</sub>, avec U<sub>20</sub> = 145 000 F d'après la question 3. La somme des termes d'une suite arithmétique vaut (nombre de termes) × (premier + dernier)/2 :</p>
+<p class="calc">S = 20 × (50 000 + 145 000)/2 = 20 × 97 500 = <strong>1 950 000 F</strong>.</p>
+<p>Un employé percevrait donc au total <strong>1 950 000 F</strong> de primes entre 2010 et 2029.</p>
+</section>
+
+<section><h2>Exercice n°2 (4,5 points) — Statistique à deux variables, ajustement linéaire</h2>
+<p><em>Nombre d'abonnés y d'un opérateur téléphonique selon le prix x de la minute de communication (en F CFA) :</em></p>
+<div class="tab"><table><tr><th>x<sub>i</sub></th><td>200</td><td>240</td><td>220</td><td>160</td><td>150</td><td>140</td></tr>
+<tr><th>y<sub>i</sub></th><td>250 000</td><td>190 000</td><td>230 000</td><td>300 000</td><td>310 000</td><td>320 000</td></tr></table></div>
+<p><strong>Calculs préliminaires</strong> (n = 6 observations). Moyennes : x̄ = (200 + 240 + 220 + 160 + 150 + 140)/6 = 1 110/6 = <strong>185</strong> ; ȳ = 1 600 000/6 ≈ <strong>266 667</strong>. Sommes des carrés et produits des écarts, recalculées terme à terme :</p>
+<p class="calc">Σ(x<sub>i</sub> − x̄)<sup>2</sup> = 15<sup>2</sup> + 55<sup>2</sup> + 35<sup>2</sup> + (−25)<sup>2</sup> + (−35)<sup>2</sup> + (−45)<sup>2</sup> = 225 + 3 025 + 1 225 + 625 + 1 225 + 2 025 = <strong>8 350</strong>.<br>
+Σ(x<sub>i</sub> − x̄)(y<sub>i</sub> − ȳ) = <strong>−10 500 000</strong> ; Σ(y<sub>i</sub> − ȳ)<sup>2</sup> ≈ <strong>13 333 333 333</strong>.<br>
+D'où V(x) = 8 350/6 ≈ 1 391,67 (σ<sub>x</sub> ≈ 37,30) ; V(y) ≈ 2 222 222 222 (σ<sub>y</sub> ≈ 47 140) ; cov(x, y) = −10 500 000/6 = −1 750 000.</p>
+<h3>1) Coefficient de corrélation linéaire <span class="bareme">(2,5 points)</span></h3>
+<p class="calc">r = cov(x, y)/(σ<sub>x</sub>σ<sub>y</sub>) = −1 750 000/(37,30 × 47 140) ≈ <strong>−0,995</strong>.</p>
+<p>|r| est très proche de 1 : la corrélation linéaire est <strong>très forte</strong>, et le signe négatif traduit une liaison décroissante — quand le tarif augmente, le nombre d'abonnés diminue, de façon presque parfaitement alignée. Un ajustement par une droite est donc justifié.</p>
+<h3>2) Droite de régression de y en x <span class="bareme">(1 point)</span></h3>
+<p>La droite D<sub>y/x</sub> passe par le point moyen G(185 ; 266 667) et a pour coefficient directeur a = cov(x, y)/V(x) = Σ(x<sub>i</sub> − x̄)(y<sub>i</sub> − ȳ)/Σ(x<sub>i</sub> − x̄)<sup>2</sup> :</p>
+<p class="calc">a = −10 500 000/8 350 ≈ −1 257,49 ; b = ȳ − a·x̄ ≈ 266 667 + 1 257,49 × 185 ≈ 499 301.<br>
+<strong>D<sub>y/x</sub> : y = −1 257,49x + 499 301</strong> (x en F CFA, y en nombre d'abonnés).</p>
+<p>Interprétation : chaque franc de hausse du prix de la minute est associé, dans ce modèle, à environ 1 257 abonnés de moins.</p>
+<h3>3) Estimation pour un tarif de 100 F la minute <span class="bareme">(1 point)</span></h3>
+<p class="calc">y ≈ −1 257,49 × 100 + 499 301 ≈ <strong>373 553</strong>, soit environ <strong>374 000 abonnés</strong>.</p>
+<p>C'est une extrapolation (100 F est en dehors de l'intervalle observé, de 140 à 240 F) : l'estimation suppose que la tendance linéaire se prolonge, ce qui reste une hypothèse.</p>
+<figure><svg viewBox="0 0 640 430" role="img" aria-label="Graphique original du nuage de points et de la droite de régression, exercice 2 de 2012">
+<rect x="5" y="5" width="630" height="420" fill="#fbfdff" stroke="#315e8d"/>
+<g stroke="#d7e3ef"><path d="M101.8 30V380M260.6 30V380M419.4 30V380M578.2 30V380M70 30H610M70 170H610M70 310H610"/></g>
+<path d="M70 380H610M70 30V380" stroke="#172734" stroke-width="1.6"/>
+<path d="M101.8 67L578.2 331.1" stroke="#1e8449" stroke-width="2.2"/>
+<g fill="#174c89"><circle cx="419.4" cy="240" r="5"/><circle cx="546.5" cy="324" r="5"/><circle cx="482.9" cy="268" r="5"/><circle cx="292.4" cy="170" r="5"/><circle cx="260.6" cy="156" r="5"/><circle cx="228.8" cy="142" r="5"/></g>
+<circle cx="101.8" cy="67" r="5.5" fill="none" stroke="#c0392b" stroke-width="2.2"/>
+<g font-size="13"><text x="80" y="402">100</text><text x="239" y="402">150</text><text x="398" y="402">200</text><text x="557" y="402">250</text>
+<text x="560" y="425">prix de la minute x (F CFA)</text>
+<text x="8" y="34">400 000</text><text x="8" y="174">300 000</text><text x="8" y="314">200 000</text>
+<text x="14" y="395">abonnés y</text>
+<text x="330" y="215" fill="#1e8449">D<tspan baseline-shift="sub" font-size="10">y/x</tspan> : y = −1 257,49x + 499 301</text>
+<text x="112" y="60" fill="#c0392b">estimation à 100 F : ≈ 373 553</text></g>
+</svg><figcaption><strong>Figure originale</strong> (coordonnées calculées à partir du tableau). Nuage de points (x<sub>i</sub>, y<sub>i</sub>) et droite de régression D<sub>y/x</sub> ; l'alignement presque parfait correspond à r ≈ −0,995. Le point cerclé en rouge est l'estimation extrapolée pour un tarif de 100 F la minute.</figcaption></figure>
+</section>
+
+<section><h2>Exercice n°3 (11 points) — Étude de fonction : partie lisible et limites du document</h2>
+<p class="reserve"><strong>Rappel.</strong> L'énoncé lisible dit : « On considère la fonction f définie par f(x) = x − <em>[fraction illisible]</em> », puis demande de vérifier des écritures f(x) = x − 1 + <em>[fraction illisible]</em> et f(x) = x + 1 − <em>[fraction illisible]</em>, d'étudier les asymptotes D<sub>1</sub> : y = x − 1 en +∞ et D<sub>2</sub> : y = x + 1 en −∞, de montrer f′(x) = <em>[illisible]</em>/(<em>[illisible]</em>)<sup>2</sup>, de dresser le tableau de variation, la tangente en 0, le tracé, puis une primitive sur ℝ et une intégrale à bornes illisibles. Sans les fractions, aucune valeur propre à f ne peut être affirmée : ce qui suit distingue ce qui se déduit du texte imprimé de ce qui reste intraitable.</p>
+<h3>1) Ensemble de définition <span class="bareme">(0,5 point)</span></h3>
+<p>Les questions 2, 5 et 9.a sont énoncées « pour tout réel x », et la question 9.b demande une primitive de f <strong>sur ℝ</strong> : d'après le texte même de l'énoncé, f est donc définie sur <strong>D = ℝ</strong>. (La vérification directe, à partir de l'expression de f, exigerait la fraction illisible : c'est elle qu'il faudrait contrôler, par exemple l'absence de dénominateur nul.)</p>
+<h3>2) Écritures de f(x) <span class="bareme">(1,5 point)</span> — intraitable en l'état</h3>
+<p>Vérifier f(x) = x − 1 + [fraction] puis f(x) = x + 1 − [fraction] est un calcul de réduction au même dénominateur qui suppose de connaître les fractions. <strong>Non traité</strong> : les expressions exactes sont illisibles dans le document consulté, et les reconstituer par conjecture serait inventer l'énoncé.</p>
+<h3>3) Limites en +∞ et −∞ <span class="bareme">(1 point)</span></h3>
+<p>Ce qui suit découle des asymptotes annoncées à la question 4, non d'un calcul sur l'expression (illisible) : si D<sub>1</sub> : y = x − 1 est asymptote en +∞, alors f(x) − (x − 1) → 0, donc f(x) se comporte comme x − 1 et <strong>lim<sub>x→+∞</sub> f(x) = +∞</strong>. De même, D<sub>2</sub> : y = x + 1 asymptote en −∞ donne <strong>lim<sub>x→−∞</sub> f(x) = −∞</strong>. La démonstration attendue au baccalauréat passerait par les écritures de la question 2 : dans f(x) = x − 1 + [fraction], montrer que la fraction tend vers 0 en +∞ ; dans f(x) = x + 1 − [fraction], qu'elle tend vers 0 en −∞.</p>
+<h3>4) Asymptotes obliques <span class="bareme">(0,5 + 0,5 point)</span></h3>
+<p><strong>Méthode attendue, à appliquer dès la fraction connue.</strong> a) f(x) − (x − 1) est exactement la fraction de la première écriture de la question 2 : si elle tend vers 0 en +∞, alors <strong>D<sub>1</sub> : y = x − 1 est asymptote oblique à la courbe en +∞</strong>. b) De même, f(x) − (x + 1) est l'opposé de la fraction de la seconde écriture : si elle tend vers 0 en −∞, alors <strong>D<sub>2</sub> : y = x + 1 est asymptote à la courbe en −∞</strong>. Les limites des fractions ne peuvent pas être vérifiées ici, faute d'expressions lisibles.</p>
+<h3>5) à 8) Dérivée, variations, tangente, tracé <span class="bareme">(1,5 + 1 + 1 + 1,5 point)</span> — intraitables en l'état</h3>
+<ul>
+<li><strong>5.</strong> L'énoncé annonce f′(x) sous la forme d'un quotient dont le dénominateur est un carré, donc positif ou nul ; mais le numérateur, illisible, décide du signe de f′. Sans lui, aucune conclusion de monotonie n'est possible.</li>
+<li><strong>6.</strong> Le tableau de variation exige le signe de f′ et les valeurs aux extremums éventuels : <strong>non dressé</strong>, faute de dérivée lisible. On sait seulement, d'après les questions 3 et 4, que la courbe arrive de −∞ le long de D<sub>2</sub> : y = x + 1 et repart vers +∞ le long de D<sub>1</sub> : y = x − 1.</li>
+<li><strong>7.</strong> La tangente en 0 aurait pour équation y = f(0) + f′(0)·x ; f(0) et f′(0) dépendent de la fraction illisible : <strong>non calculés</strong>.</li>
+<li><strong>8.</strong> Le tracé complet (courbe, D<sub>1</sub>, D<sub>2</sub>, tangente T) suppose les éléments précédents : <strong>non réalisé</strong> pour la courbe de f. Le graphique de ce corrigé est donc celui, entièrement calculé, de l'exercice n°2.</li>
+</ul>
+<h3>9) Primitive et intégrale <span class="bareme">(0,5 + 0,75 + 0,75 point)</span> — intraitables en l'état</h3>
+<p>a) La vérification f(x) = x + 1 − [fraction] est celle déjà rencontrée à la question 2. b) Une primitive de x + 1 est x<sup>2</sup>/2 + x ; il resterait à primitiver la fraction illisible, ce qui donne la forme F(x) = x<sup>2</sup>/2 + x − [primitive de la fraction] + C, sans qu'on puisse écrire le terme manquant. c) Les bornes de l'intégrale I sont elles aussi illisibles : <strong>aucune valeur de I n'est proposée</strong>.</p>
+<p><strong>Bilan de l'exercice n°3.</strong> Sont établis à partir du texte lisible : D = ℝ, les limites ±∞ (via les asymptotes annoncées) et la méthode des asymptotes. Restent à compléter dès qu'une copie lisible sera disponible : les écritures de f, la dérivée et son signe, le tableau de variation, la tangente en 0, le tracé, la primitive explicite et l'intégrale — soit l'essentiel des 11 points de l'exercice.</p>
+</section>
+</main></body></html>
