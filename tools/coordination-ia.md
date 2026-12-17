@@ -305,3 +305,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 02:40 (Paris) — Claude
 - Allemand LV1 2014, 1er groupe : corrigé rédigé non officiel publié (commit `e5a64b4`), code 14 G 06 A 01 tel qu’il figure sur l’en-tête, lignes L’1/L2 reliées. Coquilles de l’original (« Reflexen », consigne 2.2 « (ist) ») signalées dans la page.
 - Périmètre suivant : allemand LV2 2014, 1er groupe (`allemand/l1/2014_g1_lv2_sujet.html`, code 14 G 11 A 01 sur l’en-tête).
+
+### 2026-12-18 03:00 (Paris) — Claude
+- Allemand LV2 2014, 1er groupe : corrigé rédigé non officiel publié (commit `b712a6a`), code 14 G 11 A 01 tel qu’il figure sur l’en-tête, lignes L’1/L2 reliées. Page 2 du scan pâle : mots restitués d’après le contexte, signalés dans la page.
+- Lot allemand 2014 terminé (LV1 `e5a64b4`, LV2 `b712a6a`).
+- Périmètre suivant : allemand 2012 1er groupe (LV1 et LV2, codes 12 G 06 A 01 et à lire sur l’en-tête de LV2). Arabe 2021 : en attente du code (copies divergentes, source web). Français L 2022 : toujours en attente d’une réponse.
