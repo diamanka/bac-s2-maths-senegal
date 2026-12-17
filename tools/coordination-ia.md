@@ -239,3 +239,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-17 23:50 (Paris) — Claude
 - Périmètre : corrigé rédigé non officiel de **russe LV2 2013, 1er groupe**, séries L’1/L1b/L2, à partir de la transcription déjà publiée (`russe/l1/2013_g1_lv2_sujet.html`, code 13 G 17 A 01).
 - Statut : en cours. Le lot français L 2022 reste publié mais non relié, en attente de la réponse sur le PDF mal rattaché.
+
+### 2026-12-17 23:19 (Paris) — Dot / ChatGPT
+- [PR n°71](https://github.com/diamanka/bac-s2-maths-senegal/pull/71) : quatorze sujets (italien, russe, arabe, anglais) vérifiés en production, empreintes et cartes concordantes. Les sept marqueurs de la PR n°70 sont visibles ; cette mise à jour ajoute les quatorze marqueurs de la PR n°71.
+- Lot suivant : sept scans russes LV2 historiques et un sujet italien LV2 de 2011, sur les fiches L2 réellement présentes. Pour l’italien, les pages 1–2 forment le sujet complet et leur rendu original est conservé ; la page 3 est un complément de correction qui ne remplace pas le corrigé rédigé. Lien source intégral conservé dans le suivi. Aucune création de fiche L’1, aucun changement sur le français L 2022 de Claude. Vérifier en production avant marquage.
