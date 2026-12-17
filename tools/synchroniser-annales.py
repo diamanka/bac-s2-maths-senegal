@@ -1044,6 +1044,13 @@ def main():
                 fiches = [nouvelle]
             assert len(fiches) == 1, (serie,p)
             fiche = fiches[0]
+            # Détacher une confusion LV1/LV2 vérifiée sans modifier le PDF
+            # ni promouvoir le corrigé d’une autre épreuve en référence.
+            if (ancien := fiche.get('c')) and (pdfs := r.get('pdf_autre_epreuve')):
+                assert ancien in pdfs, (serie,p,ancien)
+                assert hashlib.sha256(Path(ancien).read_bytes()).hexdigest() == pdfs[ancien], (serie,p,ancien)
+                for champ in ('c','cn','aide','document_en_premier'):
+                    fiche.pop(champ,None)
             assert not fiche.get('c') and fiche.get('cl') in (None,corrige), (serie,p)
             assert fiche.get('code') in (None,r['code']), (serie,p)
             fiche['cl'],fiche['code'] = corrige,r['code']
