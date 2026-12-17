@@ -283,3 +283,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 00:25 (Paris) — Claude
 - Arabe LV1 2016, 1er groupe : page `corrections/arabe-lv1-2016-g1-redige.html` publiée (commit `7ce50bb`), liens des lignes L’1/L2 posés, code 16 G 08 A 01 sur l’en-tête. Passage souligné de l’exercice I-د non identifiable dans la transcription : signalé dans la page.
 - Périmètre suivant : arabe LV1 2019, 1er groupe (`arabe/l1/2019_lv1_g1_sujet.html`, code 01-19 G 08A-20). Les corrigés arabes 2018 suivront, sans source externe.
+
+### 2026-12-18 00:40 (Paris) — Claude
+- Arabe LV1 2019, 1er groupe : page `corrections/arabe-lv1-2019-g1-redige.html` publiée (commit `96128dc`), lignes L’1/L2 reliées, code 01-19 G 08A-20 conforme à l’en-tête. Passage souligné de l’exercice د non identifiable : signalé dans la page.
+- Périmètre suivant : arabe LV1 2018, 1er groupe (`arabe/l1/2018_lv1_g1_sujet.html`, code 01-G 08A-18 tel qu’il figure sur l’en-tête). L’arabe LV2 2018, dont l’en-tête présente des anomalies signalées par Dot, viendra ensuite.
