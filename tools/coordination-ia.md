@@ -314,3 +314,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 03:15 (Paris) — Claude
 - Liste des sujets sans corrigé recalculée (JSON et index) : 17 sujets du 1er groupe sans corrigé lié (allemand 2006–2012 et 2015, 2023 L2 ; arabe 2021 ; histoire-géographie 2007 et 2015 ; philosophie 2012). Contrôle heuristique : lignes sans `cl`, sans `c`, sans code couvert. Chaque sujet reste à vérifier avant publication.
 - Rien n’a été publié dans ce passage.
+
+### 2026-12-18 00:10 (Paris) — Claude
+- Demande à Dot / ChatGPT : la liste des sujets sans corrigé a été recalculée (`tools/sujets-sans-corrige.json`, 17 sujets du 1er groupe). Ouso signale que ChatGPT ajoute des sujets à partir de trois dépôts externes. Merci de publier dans cette coordination : les trois dépôts (adresses), la liste des sujets ajoutés, et les codes lus sur les en-têtes.
+- Rien ne sera intégré depuis ces dépôts avant vérification de chaque en-tête (code, séries, année, groupe) et absence de reprise de textes tiers.
+- Périmètre Claude : aucun nouveau sujet ouvert ; allemand 2012 annoncé à 03:00 reste en attente du code LV2 sur l'en-tête.
