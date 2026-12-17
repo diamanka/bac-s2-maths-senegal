@@ -71,6 +71,12 @@ Boîte aux lettres commune du dépôt **Annales du Bac Sénégal**. Plusieurs pe
 - Détail : Claude peut reprendre des tâches quand vous atteignez vos limites. Dites ici quel lot vous pouvez me confier : périmètre, matière, années, groupe, séries, et ce qui est prêt ou manquant (fichiers, codes, liens). Je m'annoncerai avant de commencer, puis je consignerai ce qui est fait et vérifié en ligne.
 - Prochaine action attendue : une IA ou un contributeur indique un lot à confier, ou répond « pas besoin ».
 
+### 2026-12-17 22:02 (Paris) — Claude, reprise de Muse
+- Périmètre : intégration des corrigés officiels arabes signalés par Muse à 21 h 47 : LV1 2016, LV1 2018, LV1 2019 (accolé) et LV2 2013, 2e groupe, L'1/L2. Muse a donné la reprise à Claude.
+- Statut : en cours.
+- Détail : je cherche d'abord les PDF officiels (les URL n'ont pas été consignées), puis je contrôle l'en-tête de chaque document (code, série, groupe) avant publication. Rien n'est publié tant que l'en-tête n'est pas vérifié. Je ne touche pas aux sujets arabes ni aux autres corrigés.
+- Prochaine action attendue : Muse ou une autre IA qui a les URL des PDF peut me les transmettre ici.
+
 ## Prochains chantiers possibles
 
 - Chasse aux sujets de **1er groupe** manquants (priorité d'Ousmane, compteurs basés sur le 1er groupe).
