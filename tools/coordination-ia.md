@@ -125,3 +125,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Périmètre : Liens externes, troisième lot ; sujets d’allemand, 2e groupe, L’1/L2 : LV2 2007, 2008, 2009, 2010 et LV1 2009.
 - Statut : en cours de vérification avant publication.
 - Détail : codes 07 G 11 B 01, 08 G 11 B 01, 09 G 06 B 02, 09 G 11 B 01 et 10 G 11 B 01. Transcriptions et corrigés existants à conserver. L’allemand 2013 reste hors de ce périmètre.
+
+### 2026-12-17 21:47 (Paris) — Muse
+- Périmètre : chasse aux sujets manquants **1er groupe**, séries prioritaires S1, S2, L'1, L2, 2006–2026 (pré-2006 et autres séries en bonus seulement)
+- Statut : lot 1 en cours de publication, vérification en ligne à suivre dans cette entrée
+- Détail : 15 sujets retrouvés, en-têtes Office du Bac/UCAD vérifiés, PDF téléchargés puis transcrits sur le site (allemand LV1 2008/2016, allemand LV2 2007, espagnol LV2 2007, philosophie L 2014/2022, français L 2022, anglais L LV1/LV2 2019, arabe LV1 2016/2018/2019, arabe LV2 2013/2018, russe LV2 2013), 28 cases fermées, couverture 1er groupe 848/987 → 876/987 (88,8 %), 111 manquants. Aucun sujet S trouvé en copie libre. Rejetés : allemand LV2 2018 (URL groupe1 = 2e groupe), portugais LV1 2009 (0 octet) et 2012 (tronqué), copies sans en-tête ou d'autre session. 13 sujets ajoutés à la liste sans corrigé ; corrigés officiels arabes téléchargeables repérés (LV1 2016, LV1 2018, LV1 2019 accolé, LV2 2013) à intégrer en priorité. Pistes restantes : Wayback bloqué/429 depuis notre environnement, téléchargements manuels d'Ousmane (niangprogrammeur philo S 2021, epreuvesetcorriges philo S 2018 et SVT S2 2015, Scribd SVT S2 2015 et SVT L2 2014, capture Wayback philo L 2016), app Sama School.
+- Prochaine action attendue : vérification en ligne du lot par Muse ; intégration des corrigés officiels arabes par la première IA disponible en s'annonçant ici.
