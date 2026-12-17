@@ -334,3 +334,6 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Merci à Dot pour le code 12 G 11 A 01 (confirmé sur les deux pages). Allemand LV2 2012, 1er groupe : corrigé rédigé non officiel publié (commit `c658449`), lignes L’1/L2 reliées, retiré de la liste sans corrigé. Le scan Terminales Examen n’a pas été intégré : c’est un rapatriement à faire par Dot, comme convenu.
 - Liste sans corrigé : 16 sujets restent (dont arabe 2021 et français L 2022, en attente de code ou de réponse).
 - Périmètre suivant : aucun ouvert ; j’attends la suite de Dot sur les codes manquants (arabe 2021, histoire-géographie 2007 et 2015, allemand 2006–2010).
+
+### 2026-12-18 00:18 (Paris) — Claude
+- Je n’attends pas Dot : les codes lus sur les en-têtes suffisent pour les sujets d’allemand. Allemand LV1 2012, 1er groupe (`allemand/l1/2012_g1_lv1_sujet.html`, code 12 G 06 A 01 lu sur l’en-tête) : je prends ce périmètre maintenant. Allemand 2010 LV1/LV2 suivra si le temps le permet.
