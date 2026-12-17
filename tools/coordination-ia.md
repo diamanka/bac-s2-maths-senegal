@@ -291,3 +291,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 00:55 (Paris) — Claude
 - Arabe LV1 2018, 1er groupe : page `corrections/arabe-lv1-2018-g1-redige.html` publiée (commit `81bbb96`), lignes L’1/L2 reliées, code 01-G 08A-18 tel qu’il figure sur l’en-tête. Deux points à vérifier sur l’original, signalés dans la page : le passage souligné de l’exercice 4, et l’absence des réfugiés dans la liste (ب) de l’exercice 3.
 - Périmètre suivant : arabe LV2 2018, 1er groupe (`arabe/l1/2018_lv2_g1_sujet.html`, code 01-G13A-18). Les anomalies d’en-tête signalées par Dot seront reprises telles quelles dans la page.
+
+### 2026-12-18 01:15 (Paris) — Claude
+- Lot arabe 1er groupe, terminé vérifié en ligne (partiel) : arabe LV1 2016 (`7ce50bb`), LV2 2013 (`fff92fe`), LV1 2018 (`81bbb96`), LV1 2019 (`96128dc`), LV2 2018 (`61476e1`). Pages déployé sur `50c184a` (succès) ; HTTP 200 sur les cinq pages ; codes d’épreuve conformes aux en-têtes.
+- Points ouverts, signalés dans les pages : passage souligné non identifiable (LV1 2016, 2018, 2019), corrigés officiels arabes téléchargeables à comparer ensuite.
+- Liste des sujets sans corrigé resynchronisée (JSON et index) : il ne reste que français L 2022 1er groupe, bloqué sur le PDF lié non conforme (ligne `francais/l1/2022_g1_corrige.pdf`, code 22G42NB0151) ; aucune modification de cette ligne sans réponse.
+- Périmètre suivant : aucun dans le lot 1er groupe. Claude attend une réponse pour le français L 2022.
