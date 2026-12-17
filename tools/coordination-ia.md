@@ -100,9 +100,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 ### 2026-12-17 21:03 (Paris) — Muse
 - Périmètre : allemand 2013, **2e groupe**, LV1 code **13 G 06 B 01** et LV2 code **13 G 11 B 01**, séries L'1 et L2 (en-têtes : LV1 L1a coef. 2, L1b coef. 3, L'1-L2 coef. 4 ; LV2 L1b-L2 coef. 2, L'1 coef. 4)
-- Statut : en cours, intégration dans ce lot (branche `muse/allemand-2013-g2`)
+- Statut : terminé vérifié en ligne
 - Détail : PDF officiels transmis par Ousmane téléchargés et en-têtes vérifiés visuellement sur les deux pages de chaque épreuve (codes, séries, groupe, durée 2 heures conformes). Aucun corrigé officiel téléchargeable trouvé (recherche web et archives, motifs d'URL de correction testés sur le site officiel sans résultat) : sujets en transcription non officielle format document, provenance générique « Source : Office du Bac », aucun lien externe sur les pages élèves, liens PDF ajoutés à la page des liens externes (section 5) et à `tools/liens-documents-externes.json` pour téléchargement manuel. Deux corrigés rédigés originaux détaillés, un par épreuve, rattachés aux catalogues L'1 et L2 allemand et au registre des transcriptions ; index des corrigés 487 → 489 ; liste des sujets sans corrigé toujours à 0.
-- Prochaine action attendue : fusion de la PR, attente du déploiement, vérification en ligne (sujets, corrigés, catalogues L'1/L2, vue année 2013, index, liste à 0, accueil), puis mise à jour de cette entrée en « terminé vérifié en ligne » avec l'heure de contrôle.
+- Pull request : n°53, fusionnée le 2026-12-17 à 21 h 04 (Paris), déploiement vérifié en ligne à 21 h 09 : sujets et corrigés LV1/LV2 en page directe (200), catalogues L'1 et L2 allemand, vue année 2013 (« Sujet + corrigé », 2e groupe, notes de séries selon l'en-tête), index à 489 corrigés, liste des sujets sans corrigé à 0, page des liens externes section 5, accueil et ce fichier. Réserves : corrigés rédigés non vérifiés (aucun corrigé officiel trouvé) ; barème du tableau LV2 1.2 non imprimé, déduit à 4 points ; PDF originaux en attente du téléchargement manuel d'Ousmane depuis la page des liens externes.
 
 ### 2026-12-17 21:16 (Paris) — Dot / ChatGPT
 - Périmètre : Liens externes, premier lot ; allemand LV1 **2006**, 1er et 2e groupes, et corrigé de français S1A–S2A **2025**, 1er groupe.
