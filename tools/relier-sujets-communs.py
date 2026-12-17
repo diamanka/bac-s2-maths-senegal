@@ -1,6 +1,7 @@
 """Raccords documentés d’après les séries imprimées sur les sujets."""
 from collections import defaultdict
 from pathlib import Path
+import hashlib
 import json
 
 def appliquer(records, meta, canon):
@@ -12,7 +13,11 @@ def appliquer(records, meta, canon):
         assert p in meta and meta[p][0] == rule['sha256'], (p, 'version du sujet modifiée')
         if rule.get('empreinte_corrige'):
             c=rule['correction']['c']
-            assert c in meta and meta[c][0]==rule['empreinte_corrige'], (c, 'version du corrigé modifiée')
+            if c in meta: actual=meta[c][0]
+            else:
+                assert Path(c).parts[:2]==('corrections','pdf') and Path(c).is_file(),c
+                actual=hashlib.sha256(Path(c).read_bytes()).hexdigest()
+            assert actual==rule['empreinte_corrige'], (c, 'version du corrigé modifiée')
     for p, fix in fixes.items():
         assert p in meta and meta[p][0] == fix['sha256'], (p, 'version du sujet modifiée')
     def key(e):
@@ -96,6 +101,22 @@ def appliquer(records, meta, canon):
                 if len(cs)==1:keep['code']=cs[0]
                 entries.append(keep)
                 indexed[token]=[keep]
+            if (code := rule.get('code')):
+                assert keep.get('code') in (None,code), (s,p)
+                keep['code']=code
+            if (t := rule.get('transcription_equivalente')) and s in t['series']:
+                q=Path(t['sujet'])
+                body=q.read_text(encoding='utf-8').partition('<body>')[2]
+                assert hashlib.sha256(body.encode('utf-8')).hexdigest()==t['empreinte_corps'], q
+                clones=[e for e in entries if e.get('s')==t['sujet'] and (e['y'],e['g'])==(y,g)]
+                assert len(clones)<=1, (s,q)
+                for clone in clones:
+                    assert not any(clone.get(k) for k in ('c','cl','scan','documents','alternatives')), (s,q)
+                    entries.remove(clone)
+                lien=dict(href=t['sujet'],label='Autre lecture : transcription non officielle (HTML)')
+                if lien not in keep.setdefault('documents',[]):keep['documents'].append(lien)
+            for doc in rule.get('complements',()):
+                if doc not in keep.setdefault('documents',[]):keep['documents'].append(doc)
             if s in compact:
                 printed=[x for x in rule['printed'] if x in compact[s]]
                 if printed and set(printed)!=compact[s] and printed!=['L1']:
