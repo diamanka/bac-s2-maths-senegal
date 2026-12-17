@@ -5,6 +5,7 @@
   if(!main){main=document.createElement('main');while(b.firstChild){if(b.firstChild.nodeName==='SCRIPT'){b.removeChild(b.firstChild);continue}main.appendChild(b.firstChild)}b.appendChild(main)}
   b.classList.add('doc-page');
   if(document.querySelector('meta[name=annales-sujet-transcrit]'))return;
+  if(document.querySelector('meta[name=annales-corrige-officiel]'))return;
   var txt=function(n){return (n.textContent||'').toLowerCase()};
   // 1. le texte « non officiel » de l'en-tête devient un badge ; l'encadré complet est placé à la fin
   var box=main.querySelector('.avis,.nb,.doc-notice');
@@ -178,7 +179,7 @@ if(new URLSearchParams(location.search).get('lecture')==='document'||document.qu
       ajoute(ref,'strong','doc-bac-series',series.join(' · '));
       var session=[d.annee,d.groupe].filter(Boolean).join(' · ');
       if(session)ajoute(ref,'div',null,session);
-      if(d.code)ajoute(ref,'div','doc-bac-code','Code : '+d.code);
+      ajoute(ref,'div','doc-bac-code','Code : '+(d.code||'non reproduit'));
       var titre=ajoute(boite,'div','doc-bac-titre');
       if(d.matiere)ajoute(titre,'strong',null,d.matiere);
       ajoute(titre,'span','doc-bac-non-officiel','Corrigé non officiel');
