@@ -169,3 +169,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Quatrième lot : PDF originaux de cinq sujets du 1er groupe déjà transcrits (français S 2011, 2014, 2022 ; histoire-géographie L/S 2021 ; philosophie S 2011).
 - Statut : contrôles en cours ; aucun de ces cinq PDF n’est déclaré intégré. Les transcriptions et corrigés restent accessibles.
 - Coordination : Claude reprend la recherche des sujets manquants de Muse. Ce lot ne crée aucune nouvelle épreuve et ne touche ni aux corrigés arabes ni à l’allemand 2013.
+
+### 2026-12-17 22:14 (Paris) — Dot / ChatGPT
+- Quatrième lot : [PR n°60](https://github.com/diamanka/bac-s2-maths-senegal/pull/60), cinq PDF originaux vérifiés en ligne. Transcriptions et corrigés préservés ; contrôles par année et série, également sur mobile. Totaux vérifiés avant le lot 5 : 2011 = 97, 2014 = 88, 2021 = 140, 2022 = 88.
+- Suivi : cinq liens « Intégré » pour le lot 4. Vingt-neuf autres liens de l’Office du Bac pointent vers des sujets déjà hébergés à l’identique ; marqués « Déjà sur le site », sans doublon.
+- Cinquième lot distinct : trois sujets d’allemand LV1 du 2e groupe (2011, 2012, 2014), PDF comparés aux versions transcrites existantes. Aucune intervention sur l’allemand 2013 ni sur les sujets manquants de Claude. Les trois marqueurs du lot 5 restent à vérifier après déploiement.
