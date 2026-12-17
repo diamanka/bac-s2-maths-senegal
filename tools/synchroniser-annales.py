@@ -1035,6 +1035,27 @@ def main():
                     e['cl'],e['code']=lien,code
             garder.append(e)
         es[:]=garder
+    # Regrouper uniquement une transcription et sa copie PDF vérifiées
+    # de la même épreuve. Le PDF de lecture et son corrigé restent principaux.
+    for r in revisions_anglais['corriges']:
+        t = r.get('transcription_equivalente')
+        if not t: continue
+        p = Path(t['sujet'])
+        assert p.suffix == '.html'
+        corps = read(p).partition('<body>')[2]
+        assert r['code'] in corps and hashlib.sha256(corps.encode()).hexdigest() == t['empreinte_corps'], p
+        assert set(t['series']).issubset(r['series']), p
+        for serie in t['series']:
+            es = records[serie,'anglais']
+            filtres = [e for e in es if (e['y'],e['g']) == (r['annee'],r['groupe'])]
+            pdf = [e for e in filtres if e.get('s') == r['sujet'] and e.get('cl') == r['corrige'] and e.get('code') == r['code']]
+            html = [e for e in filtres if e.get('s') == t['sujet']]
+            assert len(pdf) == 1 and len(html) <= 1, (serie,p)
+            for e in html:
+                assert not any(e.get(k) for k in ('c','cl','scan','scan_c','corrige_images','alternatives','documents')), (serie,p)
+                es.remove(e)
+            doc = dict(href=t['sujet'],label='Autre lecture : transcription non officielle (HTML)')
+            if doc not in pdf[0].setdefault('documents',[]): pdf[0]['documents'].append(doc)
     # Les transcriptions corrigées sont appariées après la fusion automatique.
     # Leur chemin exact, leur empreinte et leur session évitent les homonymes.
     for r in transcriptions_document:
