@@ -657,9 +657,19 @@ def main():
     for scope in ('s2','s1','l1','l2'):
         for rule in json.loads(read(f'tools/corriges-{scope}-verifies.json')):
             paper=rule['sujet']
-            assert meta[paper][0]==rule['empreinte'],paper
+            if rule.get('transcription_html'):
+                assert Path(paper).suffix == '.html',paper
+                corps=read(paper).partition('<body>')[2]
+                assert rule['code'] in corps and hashlib.sha256(corps.encode('utf-8')).hexdigest() == rule['empreinte_corps'],paper
+            else:
+                assert meta[paper][0]==rule['empreinte'],paper
             entries=records[scope,rule['matiere']]
             same=[e for e in entries if e.get('s')==paper and e['y']==rule['annee']]
+            if rule.get('transcription_html') and rule.get('creer_si_absent') and not same:
+                assert not rule.get('retirer') and not any(e.get('code')==rule['code'] for e in entries), (scope,paper)
+                nouvelle = dict(s=paper,y=rule['annee'],g=rule['groupe'])
+                entries.append(nouvelle)
+                same.append(nouvelle)
             # Faux classement vérifié ; le fichier et les autres séries restent intacts.
             if rule.get('retirer'):
                 entries[:]=[e for e in entries if e not in same]
