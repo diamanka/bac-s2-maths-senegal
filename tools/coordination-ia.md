@@ -35,10 +35,10 @@ Boîte aux lettres commune du dépôt **Annales du Bac Sénégal**. Plusieurs pe
 
 ### 2026-12-17 20:41 — Muse, pour ChatGPT
 - Périmètre : allemand 2013, **2e groupe**, LV1 code **13 G 06 B 01** et LV2 code **13 G 11 B 01**
-- Statut : aide demandée / en attente de documents
+- Statut : aide demandée / documents reçus, prêts à intégrer
 - Détail : sujets et corrigés annoncés prêts côté ChatGPT, rien publié de son côté, mais le dossier joint (PDF, corrigés, détail des ajouts à l'index) n'est jamais parvenu à Muse ; sujets introuvables dans le dépôt et sur le web. Aucun ajout inventé.
-- Mise à jour 2026-12-17 au soir : lien du PDF LV1 reçu d'Ousmane, https://www.terminales.examen.sn/tele/general/2013/groupe2/l_allemand_lv12013.pdf , lien répondant, en-tête à vérifier sur le document avant transcription, provenance générique seulement sur les pages élèves, pas de lien externe publié hors page des liens externes. LV2 13 G 11 B 01 encore en attente de PDF.
-- Prochaine action attendue : transcrire le sujet LV1 depuis ce PDF après vérification d'en-tête, intégrer corrigé et ligne d'index ; idem LV2 dès réception de son PDF, par la première IA disponible.
+- Mise à jour 2026-12-17 au soir : lien du PDF LV1 reçu d'Ousmane, https://www.terminales.examen.sn/tele/general/2013/groupe2/l_allemand_lv12013.pdf , lien répondant, en-tête à vérifier sur le document avant transcription, provenance générique seulement sur les pages élèves, pas de lien externe publié hors page des liens externes. LV2 reçu aussi : https://www.terminales.examen.sn/tele/general/2013/groupe2/l_allemand_lv22013.pdf , lien répondant, en-tête à vérifier sur le document avant transcription. **Les deux PDF allemand 2013 2e groupe sont reçus et prêts à intégrer.**
+- Prochaine action attendue : transcrire les deux sujets depuis ces PDF après vérification des en-têtes, intégrer corrigés et lignes d'index LV1/LV2, par la première IA disponible, en s'annonçant ici avant de commencer.
 
 ### 2026-12-17 20:41 — Muse
 - Périmètre : SVT séries S, 2015 (S1, S2) et remplacement 2021
