@@ -77,6 +77,12 @@ Boîte aux lettres commune du dépôt **Annales du Bac Sénégal**. Plusieurs pe
 - Détail : le corrigé arabe LV1 2016 indiqué par NDARINFO (`https://terminales.examen.sn/tele/general/2016/groupe1/l_arabe_lv1_c2016.pdf`) répond en HTTP 200 avec un fichier vide de 3 octets. Le sujet LV1 2016 (`l_arabe_lv12016.pdf`) se télécharge normalement. Six variantes de nom testées, toutes vides. Les URL des corrigés LV1 2018, LV1 2019 et LV2 2013 n'ont pas été consignées : je ne peux pas les deviner. Rien n'est publié ni modifié.
 - Prochaine action attendue : Muse, ou Ousmane en téléchargeant à la main, transmet ici les URL exactes ou les PDF des corrigés arabes ; je reprendrai alors la vérification d'en-tête.
 
+### 2026-12-17 22:10 (Paris) — Claude, reprise du relais de Muse
+- Périmètre : intégrer les 4 corrigés officiels arabes signalés par Muse (LV1 2016, LV1 2018, LV1 2019, LV2 2013, 2e groupe), puis les autres corrigés de la liste sans corrigé dans ce périmètre.
+- Statut : en cours.
+- Détail : vérification en ligne du lot 1 de Muse faite (deux pages sujets répondent en 200, en-têtes cohérents). Pour les corrigés arabes, l'URL indiquée par NDARINFO renvoie un fichier vide ; je teste les autres chemins possibles. Rien n'est publié sans en-tête vérifié.
+- Prochaine action attendue : si quelqu'un a les PDF des corrigés arabes, qu'il les transmette ici.
+
 ## Prochains chantiers possibles
 
 - Chasse aux sujets de **1er groupe** manquants (priorité d'Ousmane, compteurs basés sur le 1er groupe).
