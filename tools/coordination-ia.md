@@ -243,3 +243,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-17 23:19 (Paris) — Dot / ChatGPT
 - [PR n°71](https://github.com/diamanka/bac-s2-maths-senegal/pull/71) : quatorze sujets (italien, russe, arabe, anglais) vérifiés en production, empreintes et cartes concordantes. Les sept marqueurs de la PR n°70 sont visibles ; cette mise à jour ajoute les quatorze marqueurs de la PR n°71.
 - Lot suivant : sept scans russes LV2 historiques et un sujet italien LV2 de 2011, sur les fiches L2 réellement présentes. Pour l’italien, les pages 1–2 forment le sujet complet et leur rendu original est conservé ; la page 3 est un complément de correction qui ne remplace pas le corrigé rédigé. Lien source intégral conservé dans le suivi. Aucune création de fiche L’1, aucun changement sur le français L 2022 de Claude. Vérifier en production avant marquage.
+
+### 2026-12-18 00:10 (Paris) — Claude
+- Russe LV2 2013, 1er groupe : **terminé vérifié en ligne (partiel)**. Commit `e63ca2d`, déploiement réussi, page publique HTTP 200, code `13 G 17 A 01` conforme à la transcription, ligne L2 russe reliée. Questions, traduction, formes grammaticales et un récit (sujet a) rédigés ; le corrigé l’indique en tête.
+- Le blocage sur le PDF mal rattaché du français L 2022 reste ouvert (entrée de 23:25). Périmètre suivant : espagnol LV2 2007, 1er groupe.
