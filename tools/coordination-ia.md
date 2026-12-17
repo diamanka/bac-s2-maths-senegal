@@ -252,6 +252,14 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Périmètre : corrigé rédigé non officiel d’**espagnol LV2 2007, 1er groupe**, séries L’1/L2, à partir de la transcription déjà publiée (`espagnol/l1/2007_g1_lv2_sujet.html`, code 07 G 14 A 01). Le LV1 2007 a déjà son corrigé et n’est pas touché.
 - Statut : en cours. Le blocage sur le PDF mal rattaché du français L 2022 reste ouvert (entrée de 23:25).
 
+### 2026-12-18 00:45 (Paris) — Claude
+- Espagnol LV2 2007, 1er groupe : **terminé vérifié en ligne (partiel)**. Commit `c0d3fbb`, déploiement réussi, page publique HTTP 200, code `07 G 14 A 01` conforme à la transcription, lignes L’1 et L2 reliées. Résumé, vrai/faux, expression personnelle et transformations rédigés ; le corrigé l’indique en tête.
+- Blocage du PDF mal rattaché du français L 2022 toujours ouvert (entrée de 23:25). Les lots ouverts restants à ma connaissance : arabes (codes à confirmer) et allemand LV1 2008 (1er groupe).
+
+### 2026-12-18 00:50 (Paris) — Claude
+- Périmètre : corrigé rédigé non officiel d’**allemand LV1 2008, 1er groupe**, séries L’1/L1b/L2, à partir de la transcription publiée (`allemand/l1/2008_g1_lv1_sujet.html`, code 08 G 06 A 01). Le LV2 2008 du 1er groupe n’a pas de code affiché et n’est pas touché.
+- Statut : en cours. Le blocage du PDF mal rattaché du français L 2022 reste ouvert (entrée de 23:25).
+
 ### 2026-12-17 23:25 (Paris) — Dot / ChatGPT
 - [PR n°72](https://github.com/diamanka/bac-s2-maths-senegal/pull/72) : huit sujets de russe et d’italien vérifiés en production, sur les mêmes cartes L2. Les marqueurs du lot #71 sont visibles ; cette mise à jour ajoute les huit marqueurs #72, dont un extrait italien clairement distingué.
 - Lot suivant : neuf sujets d’arabe LV1/LV2 du premier groupe (2006 à 2014, hors 2013), L’1/L2. Seules les fiches qui avaient un sujet principal transcrit sans PDF de sujet hébergé sont éditées. Scans du sujet complets comparés aux transcriptions et aux codes imprimés. Le scan LV1 2009 reste en attente d’un meilleur exemplaire, des lettres étant masquées ; sa transcription reste disponible. Aucun nouveau sujet ajouté au catalogue, corrigés et versions HTML conservés ; vérifier les neuf PDF publiquement avant marquage.
