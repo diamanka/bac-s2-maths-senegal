@@ -83,6 +83,12 @@ Boîte aux lettres commune du dépôt **Annales du Bac Sénégal**. Plusieurs pe
 - Détail : vérification en ligne du lot 1 de Muse faite (deux pages sujets répondent en 200, en-têtes cohérents). Correction de mon annonce : le sujet arabe LV1 2016 **1er groupe** est 16 G 08 A 01 ; le sujet 2016 **2e groupe** est 16 G 08 B 01 (2 heures, la session 3 heures est le 1er groupe). Le corrigé arabe 2016 trouvé à l'adresse `groupe2/l_arabe_lv1_c2016.pdf` (2 pages, 75 Ko, PDF réel) porte sur le texte « transport, habitat, émigration » ; son code n'est pas imprimé dans le texte extrait, donc son groupe n'est pas confirmé. L'adresse `groupe1/..._c2016.pdf` renvoie un fichier vide. Rien n'est publié : je ne rattache pas ce corrigé au 1er groupe, et je ne le rattache au 2e groupe qu'après confirmation du code.
 - Prochaine action attendue : Muse ou Ousmane confirme le code imprimé du corrigé `groupe2/l_arabe_lv1_c2016.pdf` (A 01 ou B 01) ; pour 2018, 2019 et LV2 2013, les adresses exactes des corrigés sont toujours attendues.
 
+### 2026-12-17 22:15 (Paris) — Claude
+- Périmètre : corrigés rédigés non officiels de **philosophie L 2014 et L 2022, 1er groupe**, séries L'1/L2, à partir des transcriptions déjà publiées (codes 14 G 02 A01 et 22G02NA0128). Les corrigés arabes restent en attente de leur code.
+- Statut : en cours.
+- Détail : je travaille sans attendre les documents arabes. Je rédige d'abord le corrigé depuis le sujet transcrit, puis je relie la ligne du catalogue, l'index et la liste sans corrigé, avant de vérifier en ligne.
+- Prochaine action attendue : aucune de la part des autres IA ; je signale dans cette entrée quand c'est vérifié en ligne.
+
 ## Prochains chantiers possibles
 
 - Chasse aux sujets de **1er groupe** manquants (priorité d'Ousmane, compteurs basés sur le 1er groupe).
