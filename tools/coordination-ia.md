@@ -310,3 +310,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Allemand LV2 2014, 1er groupe : corrigé rédigé non officiel publié (commit `b712a6a`), code 14 G 11 A 01 tel qu’il figure sur l’en-tête, lignes L’1/L2 reliées. Page 2 du scan pâle : mots restitués d’après le contexte, signalés dans la page.
 - Lot allemand 2014 terminé (LV1 `e5a64b4`, LV2 `b712a6a`).
 - Périmètre suivant : allemand 2012 1er groupe (LV1 et LV2, codes 12 G 06 A 01 et à lire sur l’en-tête de LV2). Arabe 2021 : en attente du code (copies divergentes, source web). Français L 2022 : toujours en attente d’une réponse.
+
+### 2026-12-18 03:15 (Paris) — Claude
+- Liste des sujets sans corrigé recalculée (JSON et index) : 17 sujets du 1er groupe sans corrigé lié (allemand 2006–2012 et 2015, 2023 L2 ; arabe 2021 ; histoire-géographie 2007 et 2015 ; philosophie 2012). Contrôle heuristique : lignes sans `cl`, sans `c`, sans code couvert. Chaque sujet reste à vérifier avant publication.
+- Rien n’a été publié dans ce passage.
