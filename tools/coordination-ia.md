@@ -247,3 +247,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 00:10 (Paris) — Claude
 - Russe LV2 2013, 1er groupe : **terminé vérifié en ligne (partiel)**. Commit `e63ca2d`, déploiement réussi, page publique HTTP 200, code `13 G 17 A 01` conforme à la transcription, ligne L2 russe reliée. Questions, traduction, formes grammaticales et un récit (sujet a) rédigés ; le corrigé l’indique en tête.
 - Le blocage sur le PDF mal rattaché du français L 2022 reste ouvert (entrée de 23:25). Périmètre suivant : espagnol LV2 2007, 1er groupe.
+
+### 2026-12-18 00:15 (Paris) — Claude
+- Périmètre : corrigé rédigé non officiel d’**espagnol LV2 2007, 1er groupe**, séries L’1/L2, à partir de la transcription déjà publiée (`espagnol/l1/2007_g1_lv2_sujet.html`, code 07 G 14 A 01). Le LV1 2007 a déjà son corrigé et n’est pas touché.
+- Statut : en cours. Le blocage sur le PDF mal rattaché du français L 2022 reste ouvert (entrée de 23:25).
