@@ -1459,6 +1459,80 @@ def main():
         hint='Choisissez une épreuve.' if annual else 'Choisissez une année.'
         return '<div class="ann-ui ann-catalogue"><div class="ann-tabs" role="group" aria-label="Filtrer par groupe">'+filters+'</div><p class="ann-hint">'+hint+'</p>'+''.join(out)+'</div>'
 
+    # Découverte automatique des corrigés rédigés publiés sans enregistrement
+    # (ni registre, ni meta code-epreuve, ni lien « cl » dans un catalogue) :
+    # sans elle, un nouveau corrigé n'entrait ni dans la vue par année ni
+    # dans le compteur « docs » de l'accueil, recalculé ci-dessous à partir
+    # des mêmes enregistrements. On ne rattache que les pages marquées
+    # « annales-corrige-redige » ou nommées *-redige.html, à une seule année
+    # lisible dans le titre ; le rattachement se fait sur matière, année et
+    # groupe, dans chaque série imprimée, sans jamais remplacer un corrigé
+    # déjà rattaché. À défaut d'épreuve correspondante, le corrigé reste
+    # consultable seul, comme les anciens corrigés hérités.
+    connus=set()
+    for entries in records.values():
+        for e in entries:
+            for source in (e, *e.get('alternatives', ())):
+                for champ in ('s','c','cl'):
+                    if source.get(champ): connus.add(urlsplit(source[champ]).path)
+                for doc in source.get('documents', ()):
+                    connus.add(urlsplit(doc['href']).path)
+    MATIERES_TITRE=[('histoire-géographie','histoire-geographie'),('histoire','histoire'),
+        ('littérature arabe','litterature-arabe'),('études islamiques','etudes-islamiques'),
+        ('sciences physiques','physique'),('physique','physique'),('mathématiques','maths'),
+        ('maths','maths'),('français','francais'),('anglais','anglais'),('allemand','allemand'),
+        ('espagnol','espagnol'),('portugais','portugais'),('italien','italien'),('russe','russe'),
+        ('arabe','arabe'),('philosophie','philosophie'),('économie','economie'),('svt','svt'),
+        ('grec','grec'),('latin','latin'),('civilisation','civilisation')]
+    decouverts=0
+    for q in sorted(Path('corrections').glob('*.html')):
+        lien=f'corrections/{q.name}'
+        if lien in connus or q.name.startswith('Index'): continue
+        h=read(q)
+        if 'name="annales-corrige-redige"' not in h and not q.name.endswith('-redige.html'):
+            continue
+        titre=re.search(r'<title>(.*?)</title>',h,re.S)
+        titre=re.sub(r'<[^>]+>',' ',titre[1]) if titre else ''
+        annees={int(a) for a in re.findall(r'\b(?:19|20)\d{2}\b',titre)}
+        if len(annees)!=1: continue
+        annee=annees.pop()
+        bas=titre.lower()
+        matiere=next((m for mot,m in MATIERES_TITRE if bas.startswith(mot)),None)
+        if not matiere:
+            matiere=next((m for mot,m in MATIERES_TITRE if q.name.startswith(mot.replace('é','e'))),None)
+        if not matiere: continue
+        groupe=3 if 'remplacement' in bas else 2 if '2e groupe' in bas else 1 if '1er groupe' in bas else 0
+        if not groupe:
+            mg=re.search(r'[-_]g([12])\b',q.name)
+            groupe=int(mg[1]) if mg else 0
+        series=[]
+        meta_series=re.search(r'name="annales-series-imprimees" content="([^"]+)"',h)
+        if meta_series:
+            for nom in re.split(r'[|,/]',meta_series[1]):
+                nom=nom.strip().lower().replace('’',"'")
+                nom={'l1a':'l1','l1b':'l1',"l'1":'l1','l1':'l1','l2':'l2','s1':'s1','s2':'s2',
+                     's3':'s3','s4':'s4','s5':'s5','la':'la','l-ar':'lar','lar':'lar'}.get(nom)
+                if nom and nom not in series: series.append(nom)
+        if not series:
+            for jeton,serie in (('-l1-','l1'),('-l2-','l2'),('-l-','l1'),('-s1-','s1'),
+                                ('-s2-','s2'),('-s-','s1')):
+                if jeton in q.name and serie not in series: series.append(serie)
+            if '-l-' in q.name and 'l2' not in series: series.append('l2')
+            if '-s-' in q.name and 's2' not in series: series.append('s2')
+        rattaches=[]
+        for serie in series:
+            for mat in ({matiere,'histoire'} if matiere=='histoire-geographie' else {matiere}):
+                for e in records.get((serie,mat),[]):
+                    if e['y']==annee and e['g']==groupe and not e.get('cl'):
+                        e['cl']=lien; rattaches.append(serie); break
+                if serie in rattaches: break
+        if not rattaches:
+            if not series: continue
+            records[series[0],matiere].append({'y':annee,'g':groupe,'cl':lien,'seul':True})
+        connus.add(lien); decouverts+=1
+    if decouverts:
+        print(f'Corrigés rédigés découverts automatiquement : {decouverts}')
+
     for k in set(records)|set(scans):
         both=sorted(records.get(k,[])+scans.get(k,[]),key=lambda e:(-e['y'],e['g'],e.get('code','')))
         if not both: continue
