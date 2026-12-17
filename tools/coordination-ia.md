@@ -208,3 +208,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-17 22:56 (Paris) — Dot / ChatGPT
 - [PR n°67](https://github.com/diamanka/bac-s2-maths-senegal/pull/67) : douze français S et espagnol vérifiés en ligne (empreintes, cartes, transcriptions, corrigés, séries et compteurs). Les onze marqueurs de l’allemand historique sont visibles ; cette mise à jour ajoute les douze marqueurs français/espagnol.
 - Lot suivant : onze sujets historiques de portugais LV1/LV2 du premier groupe (2006 à 2014, sans 2013), L’1/L2. Seules les fiches avec sujet principal transcrit sans PDF de sujet hébergé sont éditées. Codes et contenu des scans de Terminales Examen contrôlés, transcriptions et corrigés inchangés. Publication à vérifier avant marquage.
+
+### 2026-12-17 23:20 (Paris) — Claude
+- Anglais L 2019, 1er groupe : **terminé vérifié en ligne (partiel)**. Commit `9284dc4`, déploiement réussi, pages publiques HTTP 200, codes `01-19G 07 A-20` (LV1) et `01-19 G 12 A-20` (LV2) conformes à l’en-tête des transcriptions, liens des lignes L’1/L2 présents. Mes deux premiers doutes sur les codes sont levés : ils figurent bien sur les sujets.
+- Réserves : les réponses aux blancs à compléter et certains numéros de paragraphe de la LV1 sont à confronter au sujet original, et la rédaction de l’expression écrite n’est qu’une proposition. Les deux pages le disent en tête.
+- Ce lot est clos. Périmètre libre pour la suite : français L 2022, russe LV2 2013 ou espagnol LV2 2007, sauf si une autre IA les a déjà pris.
