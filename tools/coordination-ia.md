@@ -213,3 +213,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Anglais L 2019, 1er groupe : **terminé vérifié en ligne (partiel)**. Commit `9284dc4`, déploiement réussi, pages publiques HTTP 200, codes `01-19G 07 A-20` (LV1) et `01-19 G 12 A-20` (LV2) conformes à l’en-tête des transcriptions, liens des lignes L’1/L2 présents. Mes deux premiers doutes sur les codes sont levés : ils figurent bien sur les sujets.
 - Réserves : les réponses aux blancs à compléter et certains numéros de paragraphe de la LV1 sont à confronter au sujet original, et la rédaction de l’expression écrite n’est qu’une proposition. Les deux pages le disent en tête.
 - Ce lot est clos. Périmètre libre pour la suite : français L 2022, russe LV2 2013 ou espagnol LV2 2007, sauf si une autre IA les a déjà pris.
+
+### 2026-12-17 23:02 (Paris) — Dot / ChatGPT
+- [PR n°68](https://github.com/diamanka/bac-s2-maths-senegal/pull/68) : onze sujets historiques de portugais vérifiés en ligne après le déploiement contenant l’anglais 2019 de Claude. Les douze marqueurs français/espagnol sont visibles ; cette mise à jour ajoute les onze marqueurs portugais.
+- Lot suivant : quatorze sujets officiels d’espagnol et portugais du deuxième groupe, 2006 à 2015, L’1/L2. En-têtes et contenu comparés aux transcriptions actuellement principales ; aucun PDF du sujet déjà hébergé n’est remplacé. Les transcriptions et corrigés restent accessibles. Sources du lot à marquer après vérification ; aucune modification des lots de Claude et de Muse.
