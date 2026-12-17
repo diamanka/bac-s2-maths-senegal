@@ -575,11 +575,27 @@ def main():
     # Dedup par code d'epreuve : deux PDF du meme code dans la meme serie/matiere
     # sont la meme epreuve (scan double, ou corrige seul a fusionner au sujet) ;
     # garder l'enregistrement le plus complet, fusionner les documents.
+    # Certains sujets de langues impriment le même code pour deux LV
+    # différentes. Le registre n'autorise une distinction que sur les deux
+    # énoncés exacts et le corrigé PDF déjà attribué à l'autre épreuve.
+    distincts = defaultdict(set)
+    for r in transcriptions_document:
+        v = r.get('homonyme_verifie')
+        if not v: continue
+        p = r['sujet']
+        corps = read(p).partition('<body>')[2]
+        assert r['code'] in corps and hashlib.sha256(corps.encode()).hexdigest() == r['empreinte_corps'], p
+        for champ in ('sujet','corrige'):
+            assert hashlib.sha256(Path(v[champ]).read_bytes()).hexdigest() == v[champ+'_sha256'], v[champ]
+        for s in r['series_catalogue']:
+            distincts[s,r['matiere'],r['code']].update((p,v['sujet']))
     dedup = 0
     for (s, m), entries in records.items():
         byc = defaultdict(list)
         for e in entries:
-            if e.get('code'): byc[e['code']].append(e)
+            if e.get('code'):
+                p = e.get('s')
+                byc[e['code'],p if p in distincts.get((s,m,e['code']),()) else None].append(e)
         for code, grp in byc.items():
             if len(grp) < 2: continue
             grp.sort(key=lambda e: not bare(e.get('s') or '').startswith(f'{m}/{s}/'))
@@ -1088,9 +1104,16 @@ def main():
         for serie in r['series_catalogue']:
             fiches = [e for e in records[serie,r['matiere']] if
                       e.get('s') == r['sujet'] and (e['y'],e['g']) == (r['annee'],r['groupe'])]
+            if (v := r.get('homonyme_verifie')):
+                autres = [e for e in records[serie,r['matiere']]
+                          if (e.get('s'),e.get('code'),e['y'],e['g']) == (v['sujet'],r['code'],r['annee'],r['groupe'])]
+                assert len(autres) == 1 and autres[0].get('c') == v['corrige'], (serie,p)
+                autres[0]['series_note'] = v['note']
+                if (autres[0].get('aide') or '').startswith('LV1'):
+                    autres[0].pop('aide')
             if not fiches and serie in r.get('series_ajoutees', []):
                 corpus = records[serie,r['matiere']]
-                assert not any(e.get('code') == r['code'] for e in corpus), (serie,p)
+                assert all(e.get('code') != r['code'] or v and e.get('s') == v['sujet'] for e in corpus), (serie,p)
                 nouvelle = dict(y=r['annee'],g=r['groupe'],s=r['sujet'],
                                 aide='Transcription partielle non officielle')
                 corpus.append(nouvelle)
