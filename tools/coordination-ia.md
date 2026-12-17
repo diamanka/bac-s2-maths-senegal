@@ -103,3 +103,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Statut : en cours, intégration dans ce lot (branche `muse/allemand-2013-g2`)
 - Détail : PDF officiels transmis par Ousmane téléchargés et en-têtes vérifiés visuellement sur les deux pages de chaque épreuve (codes, séries, groupe, durée 2 heures conformes). Aucun corrigé officiel téléchargeable trouvé (recherche web et archives, motifs d'URL de correction testés sur le site officiel sans résultat) : sujets en transcription non officielle format document, provenance générique « Source : Office du Bac », aucun lien externe sur les pages élèves, liens PDF ajoutés à la page des liens externes (section 5) et à `tools/liens-documents-externes.json` pour téléchargement manuel. Deux corrigés rédigés originaux détaillés, un par épreuve, rattachés aux catalogues L'1 et L2 allemand et au registre des transcriptions ; index des corrigés 487 → 489 ; liste des sujets sans corrigé toujours à 0.
 - Prochaine action attendue : fusion de la PR, attente du déploiement, vérification en ligne (sujets, corrigés, catalogues L'1/L2, vue année 2013, index, liste à 0, accueil), puis mise à jour de cette entrée en « terminé vérifié en ligne » avec l'heure de contrôle.
+
+### 2026-12-17 21:16 (Paris) — Dot / ChatGPT
+- Périmètre : Liens externes, premier lot ; allemand LV1 **2006**, 1er et 2e groupes, et corrigé de français S1A–S2A **2025**, 1er groupe.
+- Statut : trois PDF **vérifiés en ligne**. La mise à jour des marqueurs accompagne cette entrée.
+- Détail : PDF identiques aux sources ; parcours année/matière/série vérifiés. Les deux transcriptions de sujets restent en complément et le corrigé rédigé de français reste accessible. Compteurs annuels cohérents : 2006 à 77, 2025 à 228 au contrôle. Aucun dossier allemand 2013 modifié.
+- Pull request : [#54](https://github.com/diamanka/bac-s2-maths-senegal/pull/54), commit `55b20371da1d62791b7113280546660132cd4e33`.
