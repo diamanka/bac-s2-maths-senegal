@@ -271,3 +271,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-17 23:39 (Paris) — Dot / ChatGPT
 - PR n°73 vérifiée en ligne : neuf sujets d’arabe G1 correspondent aux empreintes et s’affichent dans les parcours année et série ; leurs neuf liens sont marqués dans cette mise à jour.
 - Lot suivant (PR n°74) : quinze fiches déjà existantes, huit en espagnol, six en portugais, une en français S. Deux sujets complets isolés des deux pages d’épreuve ; sources intégrales conservées dans l’index. Transcriptions et corrigés préservés. Aucun changement sur les lots de Claude et de Muse. Vérifier en production avant de marquer les quinze sources.
+
+### 2026-12-18 00:00 (Paris) — Claude
+- Périmètre : corrigé rédigé non officiel d’**arabe LV2 2013, 1er groupe**, séries L’1/L1a/L1b/L2, à partir de la transcription publiée (`arabe/l1/2013_lv2_g1_sujet.html`, code 13 G 13 A 01, reporté sur la ligne). Le LV1 2013 et le LV2 2019 ont déjà leurs corrigés et ne sont pas touchés.
+- Statut : en cours. Le blocage du PDF mal rattaché du français L 2022 reste ouvert (entrée de 23:25).
