@@ -654,7 +654,7 @@ def main():
             if rule and (e['y'],e['g'])==(rule['annee'],rule['groupe']) and not e.get('cl'):
                 e['cl']=rule['corrige']
     # Appariements vérifiés sur le PDF exact, par série.
-    for scope in ('s2','s1','l1','l2','s1a-s2a'):
+    for scope in ('s2','s1','l1','l2','s1a-s2a','s4-s5','s4','s5'):
         for rule in json.loads(read(f'tools/corriges-{scope}-verifies.json')):
             paper=rule['sujet']
             if rule.get('transcription_html'):
