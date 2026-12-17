@@ -1105,8 +1105,14 @@ def main():
                 for champ in ('c','cn','aide','document_en_premier'):
                     fiche.pop(champ,None)
             assert not fiche.get('c') and fiche.get('cl') in (None,corrige), (serie,p)
-            assert fiche.get('code') in (None,r['code']), (serie,p)
-            fiche['cl'],fiche['code'] = corrige,r['code']
+            if (code := r.get('code')):
+                assert fiche.get('code') in (None,code), (serie,p)
+                fiche['code'] = code
+            else:
+                # Si l’en-tête du sujet est illisible ou absent, le corps et les
+                # deux entrées exactes permettent l’appariement sans inventer de code.
+                assert not r.get('series_ajoutees'), p
+            fiche['cl'] = corrige
         # Le PDF d’une autre épreuve est conservé comme corrigé seul, pas
         # rattaché à un énoncé de même année/groupe dont le code est différent.
         for reference in r.get('pdf_a_conserver', ()):
