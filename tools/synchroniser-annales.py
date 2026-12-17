@@ -1056,6 +1056,28 @@ def main():
                 es.remove(e)
             doc = dict(href=t['sujet'],label='Autre lecture : transcription non officielle (HTML)')
             if doc not in pdf[0].setdefault('documents',[]): pdf[0]['documents'].append(doc)
+    # Empêcher le rapprochement de la session normale et des sujets de remplacement.
+    # Chaque PDF et chaque énoncé touché a été relu et est identifié par empreinte.
+    for r in transcriptions_document:
+        for reference in r.get('pdf_a_conserver', ()):
+            pdf = reference['pdf']
+            assert hashlib.sha256(Path(pdf).read_bytes()).hexdigest() == r['pdf_autre_epreuve'][pdf], pdf
+            for serie in r['series_catalogue']:
+                corpus = records[serie,r['matiere']]
+                for fiche in list(corpus):
+                    if fiche.get('c') != pdf or fiche.get('code') == reference['code']:
+                        continue
+                    p = fiche.get('s')
+                    if not p:
+                        # Le corrigé seul sera représenté avec son code ci-dessous.
+                        assert not any(fiche.get(k) for k in ('cl','scan','documents')), (serie,pdf)
+                        corpus.remove(fiche)
+                        continue
+                    assert p in reference['sources'], (serie,p,pdf)
+                    assert (fiche['y'],fiche['g']) == (r['annee'],r['groupe']), (serie,p,pdf)
+                    assert hashlib.sha256(read(p).partition('<body>')[2].encode('utf-8')).hexdigest() == reference['sources'][p], p
+                    for champ in ('c','cn','aide','document_en_premier'):
+                        fiche.pop(champ,None)
     # Les transcriptions corrigées sont appariées après la fusion automatique.
     # Leur chemin exact, leur empreinte et leur session évitent les homonymes.
     for r in transcriptions_document:
@@ -1085,6 +1107,21 @@ def main():
             assert not fiche.get('c') and fiche.get('cl') in (None,corrige), (serie,p)
             assert fiche.get('code') in (None,r['code']), (serie,p)
             fiche['cl'],fiche['code'] = corrige,r['code']
+        # Le PDF d’une autre épreuve est conservé comme corrigé seul, pas
+        # rattaché à un énoncé de même année/groupe dont le code est différent.
+        for reference in r.get('pdf_a_conserver', ()):
+            pdf = reference['pdf']
+            assert hashlib.sha256(Path(pdf).read_bytes()).hexdigest() == r['pdf_autre_epreuve'][pdf], pdf
+            for serie in r['series_catalogue']:
+                corpus = records[serie,r['matiere']]
+                correspondances = [e for e in corpus if e.get('code') == reference['code']]
+                if correspondances:
+                    assert len(correspondances) == 1 and correspondances[0].get('c') == pdf, (serie,pdf)
+                    continue
+                assert not any(e.get('c') == pdf for e in corpus), (serie,pdf)
+                corpus.append(dict(y=r['annee'],g=r['groupe'],code=reference['code'],c=pdf,
+                                   aide='Corrigé PDF · '+reference['libelle']+' · '+reference['code'],
+                                   series_note=reference['libelle']))
     def url(page,target):
         u=urlsplit(target)
         if u.scheme or u.netloc: return target
