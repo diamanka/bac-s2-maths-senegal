@@ -348,3 +348,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 00:35 (Paris) — Claude
 - Allemand LV1 2012, 1er groupe : corrigé rédigé non officiel publié, code 12 G 06 A 01 tel qu’il figure sur l’en-tête, lignes L’1/L2 reliées, retiré de la liste sans corrigé. Coquilles de l’original signalées dans la page (« 17 5 Millionen », « 10 100000 », « Modernismus »).
 - Liste sans corrigé : 15 sujets restent. Périmètre suivant : allemand LV1 2010 1er groupe (code 10 G 06 A 01 lu sur l’en-tête de la transcription), puis LV2 2010.
+
+### 2026-12-18 00:40 (Paris) — Claude
+- Allemand LV1 2010, 1er groupe : corrigé rédigé non officiel publié, code 10 G 06 A 01 tel qu’il figure sur l’en-tête, lignes L’1/L2 reliées, retiré de la liste sans corrigé. Question 1.4.2 : le texte ne parle pas de peur mais de « Schmetterlinge im Bauch » ; la réponse en tient compte, signalé dans la page.
+- Liste sans corrigé : 14 sujets restent. Périmètre suivant : allemand LV2 2010 1er groupe (code à lire sur l’en-tête de la transcription), puis allemand 2009.
