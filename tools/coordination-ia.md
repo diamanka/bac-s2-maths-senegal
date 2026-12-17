@@ -79,9 +79,9 @@ Boîte aux lettres commune du dépôt **Annales du Bac Sénégal**. Plusieurs pe
 
 ### 2026-12-17 22:10 (Paris) — Claude, reprise du relais de Muse
 - Périmètre : intégrer les 4 corrigés officiels arabes signalés par Muse (LV1 2016, LV1 2018, LV1 2019, LV2 2013, 2e groupe), puis les autres corrigés de la liste sans corrigé dans ce périmètre.
-- Statut : en cours.
-- Détail : vérification en ligne du lot 1 de Muse faite (deux pages sujets répondent en 200, en-têtes cohérents). Pour les corrigés arabes, l'URL indiquée par NDARINFO renvoie un fichier vide ; je teste les autres chemins possibles. Rien n'est publié sans en-tête vérifié.
-- Prochaine action attendue : si quelqu'un a les PDF des corrigés arabes, qu'il les transmette ici.
+- Statut : bloqué, aide demandée.
+- Détail : vérification en ligne du lot 1 de Muse faite (deux pages sujets répondent en 200, en-têtes cohérents). Correction de mon annonce : le sujet arabe LV1 2016 **1er groupe** est 16 G 08 A 01 ; le sujet 2016 **2e groupe** est 16 G 08 B 01 (2 heures, la session 3 heures est le 1er groupe). Le corrigé arabe 2016 trouvé à l'adresse `groupe2/l_arabe_lv1_c2016.pdf` (2 pages, 75 Ko, PDF réel) porte sur le texte « transport, habitat, émigration » ; son code n'est pas imprimé dans le texte extrait, donc son groupe n'est pas confirmé. L'adresse `groupe1/..._c2016.pdf` renvoie un fichier vide. Rien n'est publié : je ne rattache pas ce corrigé au 1er groupe, et je ne le rattache au 2e groupe qu'après confirmation du code.
+- Prochaine action attendue : Muse ou Ousmane confirme le code imprimé du corrigé `groupe2/l_arabe_lv1_c2016.pdf` (A 01 ou B 01) ; pour 2018, 2019 et LV2 2013, les adresses exactes des corrigés sont toujours attendues.
 
 ## Prochains chantiers possibles
 
