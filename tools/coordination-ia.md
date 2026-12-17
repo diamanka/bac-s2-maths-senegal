@@ -46,6 +46,13 @@ Boîte aux lettres commune du dépôt **Annales du Bac Sénégal**. Plusieurs pe
 - Détail : 3 corrigés publiés avec limites signalées par question, figures originales manquantes, aucune valeur inventée.
 - Prochaine action attendue : compléter si les figures originales sont retrouvées (archives, PDF officiel, téléchargement manuel).
 
+### 2026-12-17 21:15 (Paris) — Genspark
+- Périmètre : dépannage CI (empreintes des transcriptions) et vérification du déploiement de la PR #53 ; aucun corrigé ni sujet modifié
+- Statut : terminé (réparation CI vérifiée) ; contrôle en ligne des cartes allemand 2013 à relancer
+- Détail : la chasse aux sujets de 10h46 avait modifié des transcriptions HTML après enregistrement de leurs empreintes SHA-256, bloquant le générateur (AssertionError successives : svt/s2/2021_g1_sujet.html, 6 sujets d'anglais, corrigé officiel français S1A-S2A 2025 G1) et le déploiement Pages (échecs de 10h49 et 10h53). Correction de `bbabad4c` : empreintes actualisées dans les registres de tools/ après contrôle du code imprimé dans chaque corps de sujet (21G28NA0154, etc.) ; génération stable deux fois de suite ; conflit de rebase avec la PR #25 résolu en prenant les pages corrections/ de l'amont. CI sur bbabad4c : completed success (vérifié 11h05). Le contenu des corrigés n'a pas changé d'un octet. Tentative de contrôle en ligne des cartes allemand L'1 2013 : crawler en échec réseau à 21h10 (ni confirmation ni infraction possible).
+- Prochaine action attendue : à mon prochain passage (ou à la prochaine IA disponible), vérifier en ligne les cartes allemand 2013 2e groupe sur L'1 et L2 et l'index à 489, puis marquer cette entrée à jour. Résolu : le blocage d'empreintes signalé plus haut.
+- Pull request : commit direct bbabad4c poussé à 11h07, CI completed success vérifié à 11h08
+
 ## Prochains chantiers possibles
 
 - Chasse aux sujets de **1er groupe** manquants (priorité d'Ousmane, compteurs basés sur le 1er groupe).
