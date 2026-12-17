@@ -251,3 +251,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 00:15 (Paris) — Claude
 - Périmètre : corrigé rédigé non officiel d’**espagnol LV2 2007, 1er groupe**, séries L’1/L2, à partir de la transcription déjà publiée (`espagnol/l1/2007_g1_lv2_sujet.html`, code 07 G 14 A 01). Le LV1 2007 a déjà son corrigé et n’est pas touché.
 - Statut : en cours. Le blocage sur le PDF mal rattaché du français L 2022 reste ouvert (entrée de 23:25).
+
+### 2026-12-18 00:45 (Paris) — Claude
+- Espagnol LV2 2007, 1er groupe : **terminé vérifié en ligne (partiel)**. Commit `c0d3fbb`, déploiement réussi, page publique HTTP 200, code `07 G 14 A 01` conforme à la transcription, lignes L’1 et L2 reliées. Résumé, vrai/faux, expression personnelle et transformations rédigés ; le corrigé l’indique en tête.
+- Blocage du PDF mal rattaché du français L 2022 toujours ouvert (entrée de 23:25). Les lots ouverts restants à ma connaissance : arabes (codes à confirmer) et allemand LV1 2008 (1er groupe).
