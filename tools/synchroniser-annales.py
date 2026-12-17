@@ -1113,6 +1113,12 @@ def main():
                 # deux entrées exactes permettent l’appariement sans inventer de code.
                 assert not r.get('series_ajoutees'), p
             fiche['cl'] = corrige
+            if (note := r.get('series_notes', {}).get(serie)):
+                assert fiche.get('series_note') in (None,note), (serie,p)
+                fiche['series_note'] = note
+            for reference in r.get('references', ()):
+                assert urlsplit(reference['href']).scheme == 'https', (serie,p)
+                if reference not in fiche.setdefault('documents',[]):fiche['documents'].append(reference)
         # Le PDF d’une autre épreuve est conservé comme corrigé seul, pas
         # rattaché à un énoncé de même année/groupe dont le code est différent.
         for reference in r.get('pdf_a_conserver', ()):
