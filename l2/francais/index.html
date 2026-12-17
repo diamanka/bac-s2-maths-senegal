@@ -63,7 +63,7 @@ footer{max-width:900px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 .grid .yr{min-width:0;overflow-wrap:anywhere}.b{overflow-wrap:anywhere}
 :root[data-theme="dark"] .tab.on,:root[data-theme="dark"] button.b{color:#101c31}
 </style>
-<link rel="stylesheet" href="../../annales-ui.css?v=315"><script defer src="../../annales-ui.js?v=316"></script></head>
+<link rel="stylesheet" href="../../annales-ui.css?v=319"><script defer src="../../annales-ui.js?v=320"></script></head>
 <!-- Début style des exercices --><link rel="stylesheet" href="../../exercices-ui.css?v=1"><!-- Fin style des exercices --><!-- Début accès fiches de révision --><link rel="stylesheet" href="../../fiches-revision-ui.css?v=2"><!-- Fin accès fiches de révision --><!-- Début en-tête matière commun --><link rel="stylesheet" href="../../annales-matiere-ui.css?v=1"><!-- Fin en-tête matière commun --><body class="matiere-modele">
 <header><h1 id="htitle">Annales du Bac L2 – Français</h1><p id="hsub">Baccalauréat du Sénégal · sujets et corrigés par groupe</p></header><!-- Début en-tête matière commun --><nav class="matiere-retour" aria-label="Retour à la série"><a href="../index.html">← Matières de la série L2</a></nav><!-- Fin en-tête matière commun -->
 
@@ -93,6 +93,7 @@ function home(){
   h+='<div class="ann-grid">'+entries.map(function(e,i){
     var status=e.s?(e.c||e.cl?(e.corrige_partiel?'Sujet + corrigé partiel':'Sujet + corrigé'):'Sujet seul'):'Pas de sujet disponible';
     var meta=G==='all'||groupKey(e.g)==='r'?GROUPS[e.g]:'';
+    if(e.series_note)meta+=(meta?' · ':'')+e.series_note;
     return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl)?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
   }).join('')+'</div></div>';
   app.innerHTML=h;
