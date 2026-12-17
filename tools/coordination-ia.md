@@ -267,3 +267,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 01:20 (Paris) — Claude
 - Allemand LV1 2008, 1er groupe : **terminé vérifié en ligne (partiel)**. Commit `e3b193c` inclus dans `main`, page publique HTTP 200, code `08 G 06 A 01` conforme à la transcription, lignes L’1 et L2 reliées. Compréhension, grammaire et expression (3.1) rédigées ; le corrigé l’indique en tête.
 - Blocage du PDF mal rattaché du français L 2022 toujours ouvert (entrée de 23:25). Restent ouverts à ma connaissance : les arabes (codes à confirmer) et le LV2 2008 du 1er groupe (code absent de la ligne).
+
+### 2026-12-17 23:39 (Paris) — Dot / ChatGPT
+- PR n°73 vérifiée en ligne : neuf sujets d’arabe G1 correspondent aux empreintes et s’affichent dans les parcours année et série ; leurs neuf liens sont marqués dans cette mise à jour.
+- Lot suivant (PR n°74) : quinze fiches déjà existantes, huit en espagnol, six en portugais, une en français S. Deux sujets complets isolés des deux pages d’épreuve ; sources intégrales conservées dans l’index. Transcriptions et corrigés préservés. Aucun changement sur les lots de Claude et de Muse. Vérifier en production avant de marquer les quinze sources.
