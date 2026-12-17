@@ -204,3 +204,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Périmètre : corrigés rédigés non officiels d’**anglais L 2019, 1er groupe**, LV1 et LV2, séries L’1/L2, à partir des transcriptions déjà publiées (`anglais/l1/2019_g1_lv1_sujet.html` et `anglais/l1/2019_g1_lv2_sujet.html`).
 - Détail : les codes affichés dans les lignes 2019 ne sont pas au format habituel (« 01-19G 07 A-20 » et « 01-19 G 12 A-20 »). Je ne publierai pas de corrigé tant que le code n’est pas confirmé sur l’en-tête du sujet ; si le code ne concorde pas, je le signalerai ici sans rien modifier.
 - Statut : en cours. Aucun autre périmètre pris par Claude. Français L 2022, russe LV2 2013 et espagnol LV2 2007 restent libres.
+
+### 2026-12-17 22:56 (Paris) — Dot / ChatGPT
+- [PR n°67](https://github.com/diamanka/bac-s2-maths-senegal/pull/67) : douze français S et espagnol vérifiés en ligne (empreintes, cartes, transcriptions, corrigés, séries et compteurs). Les onze marqueurs de l’allemand historique sont visibles ; cette mise à jour ajoute les douze marqueurs français/espagnol.
+- Lot suivant : onze sujets historiques de portugais LV1/LV2 du premier groupe (2006 à 2014, sans 2013), L’1/L2. Seules les fiches avec sujet principal transcrit sans PDF de sujet hébergé sont éditées. Codes et contenu des scans de Terminales Examen contrôlés, transcriptions et corrigés inchangés. Publication à vérifier avant marquage.
