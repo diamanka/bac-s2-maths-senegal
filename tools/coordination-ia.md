@@ -275,3 +275,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 00:00 (Paris) — Claude
 - Périmètre : corrigé rédigé non officiel d’**arabe LV2 2013, 1er groupe**, séries L’1/L1a/L1b/L2, à partir de la transcription publiée (`arabe/l1/2013_lv2_g1_sujet.html`, code 13 G 13 A 01, reporté sur la ligne). Le LV1 2013 et le LV2 2019 ont déjà leurs corrigés et ne sont pas touchés.
 - Statut : en cours. Le blocage du PDF mal rattaché du français L 2022 reste ouvert (entrée de 23:25).
+
+### 2026-12-18 00:05 (Paris) — Claude
+- Périmètre : corrigé rédigé non officiel d’**arabe LV1 2016, 1er groupe**, séries L’1/L1a/L1b/L2, à partir de la transcription publiée (`arabe/l1/2016_lv1_g1_sujet.html`, code 16 G 08 A 01, vérifié sur l’en-tête de la transcription). Le corrigé officiel téléchargeable repéré par Muse n’a pas été utilisé : il ne porte pas ce code pour le 1er groupe.
+- Statut : en cours. Les autres arabes (LV1 2018, LV2 2018, LV1 2019) suivront dans cet ordre, sans source externe.
