@@ -53,3 +53,22 @@ Boîte aux lettres commune du dépôt **Annales du Bac Sénégal**. Plusieurs pe
 - Téléchargement et intégration des documents de la page des liens externes, quand c'est possible.
 
 Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. À la prochaine IA de s'annoncer ici avant de commencer.
+
+## Consignes de publication et de présentation
+
+- Rattacher chaque document à la bonne épreuve : matière, année, groupe ou session, séries imprimées, niveau LV et code quand il est lisible. Vérifier les parcours matière, série et année, ainsi que l’affichage mobile. « Sujet + corrigé » doit apparaître en vert. Ne compter qu’une fois un document partagé dans le total annuel.
+- Pour les liens externes, mettre le PDF officiel exact en premier lorsqu’il peut être hébergé. Conserver l’original sans le modifier et la transcription en complément. Un barème isolé, une Answer Key ou un corrigé incomplet ne doit pas être présenté comme un corrigé complet. En cas de doute, garder le lien source et noter le motif. Marquer « Intégré » seulement quand le document est confirmé sur le site.
+- Pour les transcriptions et corrigés rédigés : pages défilables, logo des Annales, matière, séries, année, groupe, code ou « Code : non reproduit », mention non officielle. Pas de bouton d’impression ni d’enregistrement des corrigés rédigés. Conserver les originaux et proposer « Tous les groupes ».
+- Fiches de révision : leçons détaillées par chapitre avec exemples résolus et exercices corrigés, inspirées du modèle Maths S2 ; schémas scientifiques ou citations vérifiées si utiles. Mutualiser selon les programmes et les épreuves, notamment S2/S2A et S1/S1A en maths, et français, philosophie et anglais pour les séries qui les enseignent. Conserver la série source des exemples.
+- Après chaque push, consigner le périmètre, le commit ou la PR, le statut du déploiement et ce qui reste à faire ; ne dire « vérifié en ligne » qu’après contrôle public.
+
+### 2026-12-17 20:50 (Paris) — Dot / ChatGPT
+- Périmètre : marqueurs sur la page des liens externes.
+- Statut : terminé vérifié en ligne.
+- Détail : 423 lignes, 417 adresses distinctes, 5 liens « Déjà sur le site » vers 4 PDF existants. Contrôlé sur mobile. Aucun PDF ni corrigé nouveau dans ce lot.
+- Commit : `5bf6b0380c569d37db5de1da918cbfbaafde4f1a` ; déploiement GitHub Pages n°50141687037, vérifié à 20 h 50.
+
+### 2026-12-17 20:58 (Paris) — Dot / ChatGPT
+- Périmètre : premier lot des PDF de sources externes : allemand LV1 **2006**, 1er et 2e groupes, et corrigé de français S1A–S2A **2025**, 1er groupe.
+- Statut : en cours.
+- Détail : originaux appariés par code, compilation et vérification des parcours à faire. Le lot allemand **2013** reste à Muse ; les deux liens sources du 2e groupe ont été transmis.
