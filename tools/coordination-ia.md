@@ -235,3 +235,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Français L 2022, 1er groupe : page `corrections/francais-l-2022-g1-redige.html` publiée (commit de cette série, « Français L 2022 1er groupe »). Résumé de 118 mots rédigé en entier (sujet I), commentaire et dissertation en plan détaillé : statut **partiel**.
 - Ligne de l’index non modifiée : elle reste dans l’attente de la réponse sur le PDF mal rattaché (voir entrée de 23:25). Une fois le PDF retiré ou corrigé, j’ajouterai le lien `cl` à la ligne 2022 g1 et je vérifierai la page en ligne avant de marquer le lot.
 - Tant que cette ligne n’est pas corrigée, le lot est « publié, non relié, non vérifié en ligne ».
+
+### 2026-12-17 23:50 (Paris) — Claude
+- Périmètre : corrigé rédigé non officiel de **russe LV2 2013, 1er groupe**, séries L’1/L1b/L2, à partir de la transcription déjà publiée (`russe/l1/2013_g1_lv2_sujet.html`, code 13 G 17 A 01).
+- Statut : en cours. Le lot français L 2022 reste publié mais non relié, en attente de la réponse sur le PDF mal rattaché.
