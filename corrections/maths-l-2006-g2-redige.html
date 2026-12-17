@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="annales-corrige-redige" content="1"><meta name="annales-corrige-marque" content="1"><meta name="annales-series-imprimees" content="L1a|L1b|L1|LA">
+<title>Mathématiques séries L · 2006 · 2e groupe · Corrigé non officiel | Annales du Bac Sénégal</title>
+<link rel="stylesheet" href="document.css?v=318"><link rel="stylesheet" href="sujet-transcrit.css?v=1"><script defer src="document.js?v=320"></script>
+<style>
+:root{font-family:Georgia,serif;color:#172734;background:#eef2f8}
+body{margin:0;line-height:1.55}header,main{max-width:794px;margin:auto;padding:.75rem 1rem}
+body>header{background:#edf3f9;border-bottom:1px solid #c0cede}
+h1{font-size:clamp(1.35rem,4vw,2rem);line-height:1.18}
+h2,h3{line-height:1.25;color:#143a55}p{margin:.5rem 0}li{margin-block:.45rem}
+nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem}a{color:#174c89}
+.avis,.verif{border:1px solid #9db5d0;border-radius:.35rem;padding:.65rem .85rem}
+.avis{background:#f8f2dc;color:#49380f}.verif{background:#eef6ee;border-inline-start:.28rem solid #3d7a44}
+.tabwrap{overflow-x:auto}table{border-collapse:collapse;margin:.6rem auto;min-width:min(100%,520px)}
+th,td{border:1px solid #9db5d0;padding:.35rem .55rem;text-align:center}
+figure{margin:.8rem auto;max-width:560px}figure svg{width:100%;height:auto;background:#fff;border:1px solid #c0cede}
+figcaption{font-size:.92em;text-align:center}
+</style><script type="application/json" id="annales-entetes">{"":{"series":["L’1","LA"],"matiere":"Mathématiques","annee":2006,"groupe":"2e groupe","code":"06 G 22 B 01"}}</script></head>
+<body><header><nav aria-label="Retour aux annales"><a href="../l1/maths/">Maths L’1</a><a href="../annales-par-serie/la/#maths">Annales LA</a><a href="../annees/2006/">Annales 2006</a></nav><h1>Mathématiques des séries L · 2006 · 2e groupe</h1></header>
+<main><p class="avis"><strong>Corrigé rédigé non officiel.</strong> Proposition pédagogique originale d’après l’épreuve 06 G 22 B 01, recalculée indépendamment. Il ne s’agit pas du barème de l’Office du Bac. Source de l’énoncé : Office du Bac. Réserves : il s’agit du sujet de 2e groupe ; l’en-tête de la page 1 de la transcription porte « Séries : L1a-L1b-L1-LA » (« L1 » imprimé ainsi, sans L2) et celui de la page 2 « Séries : L ». Le graphique de l’exercice III est un ajout pédagogique : l’énoncé ne demandait pas de tracé.</p>
+<p><strong>2006 · 2e groupe</strong> · L1a, L1b, L1, LA (coef. 2) · Durée : 1 h 30 · <a href="../maths/l1/2006_g2_sujet.html">Voir le sujet transcrit</a></p>
+<section class="solution">
+<p>Le corrigé suit le barème de l’énoncé : exercice I, 5 points ; exercice II, 7 points ; exercice III, 8 points ; soit 20 points au total.</p>
+
+<h2>Exercice I — Logarithme et intégrale <small>(05 points)</small></h2>
+<p>Soit G(x) = 2x + ln((3x + 1)/(x − 1)).</p>
+
+<h3>1) a. Ensemble de définition <small>(01 point)</small></h3>
+<p>G(x) est défini si et seulement si l’argument du logarithme est strictement positif :</p>
+<p style="text-align:center">(3x + 1)/(x − 1) &gt; 0.</p>
+<p>Le numérateur s’annule en x = −1/3 et le dénominateur en x = 1. Un quotient est strictement positif lorsque numérateur et dénominateur ont le même signe, c’est-à-dire à l’extérieur des racines :</p>
+<div class="tabwrap"><table>
+<tr><th>x</th><td>−∞</td><td></td><td>−1/3</td><td></td><td>1</td><td></td><td>+∞</td></tr>
+<tr><th>3x + 1</th><td></td><td>−</td><td>0</td><td>+</td><td></td><td>+</td><td></td></tr>
+<tr><th>x − 1</th><td></td><td>−</td><td></td><td>−</td><td>0</td><td>+</td><td></td></tr>
+<tr><th>(3x + 1)/(x − 1)</th><td></td><td>+</td><td>0</td><td>−</td><td>‖</td><td>+</td><td></td></tr>
+</table></div>
+<p style="text-align:center"><strong>D<sub>G</sub> = ]−∞, −1/3[ ∪ ]1, +∞[.</strong></p>
+
+<h3>1) b. Dérivée sur ]1, +∞[ <small>(01 point)</small></h3>
+<p>Pour x &gt; 1, on a 3x + 1 &gt; 0 et x − 1 &gt; 0, donc on peut écrire ln((3x + 1)/(x − 1)) = ln(3x + 1) − ln(x − 1). En dérivant terme à terme, avec (ln u)′ = u′/u :</p>
+<p style="text-align:center">G′(x) = 2 + 3/(3x + 1) − 1/(x − 1).</p>
+<p>C’est exactement la fonction g introduite à la question suivante : <strong>G′(x) = g(x)</strong> pour tout x ∈ ]1, +∞[.</p>
+
+<h3>2) Forme réduite de g <small>(01 point)</small></h3>
+<p>Pour x &gt; 1, réduisons 3/(3x + 1) − 1/(x − 1) au dénominateur commun (3x + 1)(x − 1) :</p>
+<p style="text-align:center">3/(3x + 1) − 1/(x − 1) = [3(x − 1) − (3x + 1)]/((3x + 1)(x − 1)) = (3x − 3 − 3x − 1)/((3x + 1)(x − 1)) = −4/((3x + 1)(x − 1)).</p>
+<p>Donc, pour tout x ∈ ]1, +∞[ :</p>
+<p style="text-align:center"><strong>g(x) = 2 − 4/((3x + 1)(x − 1))</strong>.</p>
+
+<h3>3) Calcul de l’intégrale <small>(02 points)</small></h3>
+<p>Sur [2, 3] ⊂ ]1, +∞[, g est la dérivée de G d’après la question 1) b. Une primitive de g sur ]1, +∞[ est donc G elle-même, et :</p>
+<p style="text-align:center">I = ∫<sub>2</sub><sup>3</sup> g(x) dx = G(3) − G(2).</p>
+<p>Or G(3) = 2×3 + ln((9 + 1)/(3 − 1)) = 6 + ln(10/2) = 6 + ln 5, et G(2) = 2×2 + ln((6 + 1)/(2 − 1)) = 4 + ln 7. Donc</p>
+<p style="text-align:center"><strong>I = (6 + ln 5) − (4 + ln 7) = 2 + ln(5/7) = 2 + ln 5 − ln 7 ≈ 1,66</strong>.</p>
+<p class="verif"><strong>Vérification numérique :</strong> ln(5/7) ≈ −0,336, d’où I ≈ 1,664. C’est cohérent avec les valeurs de g aux bornes : g(2) = 2 − 4/(7×1) = 2 − 4/7 ≈ 1,43 et g(3) = 2 − 4/(10×2) = 2 − 0,2 = 1,8 ; l’intégrale sur un intervalle de longueur 1 doit être comprise entre le minimum et le maximum de g, et 1,43 &lt; 1,66 &lt; 1,8.</p>
+
+<h2>Exercice II — Système linéaire et suite géométrique <small>(07 points)</small></h2>
+<h3>1) Résolution du système <small>(02,5 points)</small></h3>
+<p>On résout dans ℝ<sup>3</sup> :</p>
+<p style="text-align:center">(1) 2x − y − 2z = 2<br>(2) x + 3y − 4z = 3<br>(3) x + y + 2z = 4</p>
+<p><em>Élimination de x.</em> On calcule (1) − 2×(3) : (2x − y − 2z) − 2(x + y + 2z) = 2 − 8, soit −3y − 6z = −6, c’est-à-dire</p>
+<p style="text-align:center">(4) y + 2z = 2.</p>
+<p>On calcule aussi (2) − (3) : (x + 3y − 4z) − (x + y + 2z) = 3 − 4, soit</p>
+<p style="text-align:center">(5) 2y − 6z = −1.</p>
+<p><em>Résolution en y et z.</em> De (4), y = 2 − 2z. En reportant dans (5) : 2(2 − 2z) − 6z = −1, soit 4 − 10z = −1, donc 10z = 5 et <strong>z = 1/2</strong>. Alors y = 2 − 2×(1/2) = 2 − 1 = <strong>1</strong>.</p>
+<p><em>Retour à x.</em> L’équation (3) donne x = 4 − y − 2z = 4 − 1 − 1 = <strong>2</strong>.</p>
+<p style="text-align:center"><strong>L’unique solution est (x ; y ; z) = (2 ; 1 ; 1/2).</strong></p>
+<p class="verif"><strong>Vérification par substitution :</strong> 2×2 − 1 − 2×(1/2) = 4 − 1 − 1 = 2 ✓ ; 2 + 3×1 − 4×(1/2) = 2 + 3 − 2 = 3 ✓ ; 2 + 1 + 2×(1/2) = 4 ✓. Les trois équations sont satisfaites.</p>
+
+<h3>2) a. Nature de la suite <small>(01,5 point)</small></h3>
+<p>Les solutions du système, rangées dans l’ordre décroissant, sont les trois premiers termes de (U<sub>n</sub>) :</p>
+<p style="text-align:center">U<sub>1</sub> = 2, U<sub>2</sub> = 1, U<sub>3</sub> = 1/2.</p>
+<p>On a U<sub>2</sub>/U<sub>1</sub> = 1/2 et U<sub>3</sub>/U<sub>2</sub> = (1/2)/1 = 1/2 : chaque terme s’obtient en multipliant le précédent par 1/2. (Ce n’est pas une suite arithmétique : les différences valent −1 puis −1/2.)</p>
+<p style="text-align:center"><strong>(U<sub>n</sub>) est géométrique, de premier terme U<sub>1</sub> = 2 et de raison q = 1/2.</strong></p>
+
+<h3>2) b. Expression de U<sub>n</sub> <small>(01 point)</small></h3>
+<p>Pour une suite géométrique, U<sub>n</sub> = U<sub>1</sub>×q<sup>n−1</sup>. Donc, pour tout entier n ≥ 1 :</p>
+<p style="text-align:center"><strong>U<sub>n</sub> = 2×(1/2)<sup>n−1</sup> = 2<sup>2−n</sup></strong>.</p>
+<p><em>Contrôle :</em> n = 1 donne 2<sup>1</sup> = 2 ; n = 2 donne 2<sup>0</sup> = 1 ; n = 3 donne 2<sup>−1</sup> = 1/2 ; n = 4 donne 1/4. On retrouve bien les trois premiers termes.</p>
+
+<h3>2) c. Somme S<sub>n</sub> <small>(02 points)</small></h3>
+<p>S<sub>n</sub> = U<sub>1</sub> + U<sub>2</sub> + … + U<sub>n</sub> est la somme des n premiers termes d’une suite géométrique de raison q = 1/2 ≠ 1 :</p>
+<p style="text-align:center">S<sub>n</sub> = U<sub>1</sub>×(1 − q<sup>n</sup>)/(1 − q) = 2×(1 − (1/2)<sup>n</sup>)/(1 − 1/2) = 2×(1 − (1/2)<sup>n</sup>)/(1/2).</p>
+<p style="text-align:center"><strong>S<sub>n</sub> = 4(1 − (1/2)<sup>n</sup>) = 4 − 2<sup>2−n</sup></strong> pour tout entier n ≥ 1.</p>
+<p class="verif"><strong>Vérification :</strong> pour n = 3, S<sub>3</sub> = 2 + 1 + 1/2 = 3,5, et la formule donne 4 − 2<sup>−1</sup> = 4 − 0,5 = 3,5 ✓. Pour n = 1 : 4 − 2 = 2 = U<sub>1</sub> ✓. Quand n grandit, S<sub>n</sub> se rapproche de 4 sans jamais l’atteindre.</p>
+
+<h2>Exercice III — Étude d’une fonction avec exponentielle <small>(08 points)</small></h2>
+<p>On étudie f définie sur ℝ par f(x) = x + 2 − 4e<sup>x</sup>/(e<sup>x</sup> + 2). (Le dénominateur e<sup>x</sup> + 2 est toujours strictement positif, donc f est bien définie et dérivable sur ℝ tout entier.)</p>
+
+<h3>1) Deuxième écriture de f <small>(02 points)</small></h3>
+<p>Réduisons chaque membre au dénominateur e<sup>x</sup> + 2. D’une part :</p>
+<p style="text-align:center">2 − 4e<sup>x</sup>/(e<sup>x</sup> + 2) = [2(e<sup>x</sup> + 2) − 4e<sup>x</sup>]/(e<sup>x</sup> + 2) = (2e<sup>x</sup> + 4 − 4e<sup>x</sup>)/(e<sup>x</sup> + 2) = (4 − 2e<sup>x</sup>)/(e<sup>x</sup> + 2).</p>
+<p>D’autre part :</p>
+<p style="text-align:center">−2 + 8/(e<sup>x</sup> + 2) = [−2(e<sup>x</sup> + 2) + 8]/(e<sup>x</sup> + 2) = (−2e<sup>x</sup> − 4 + 8)/(e<sup>x</sup> + 2) = (4 − 2e<sup>x</sup>)/(e<sup>x</sup> + 2).</p>
+<p>Les deux expressions sont égales, donc pour tout x ∈ ℝ :</p>
+<p style="text-align:center"><strong>f(x) = x − 2 + 8/(e<sup>x</sup> + 2)</strong>.</p>
+<p><em>Contrôle en x = 0 :</em> première écriture, 0 + 2 − 4×1/(1 + 2) = 2 − 4/3 = 2/3 ; deuxième écriture, 0 − 2 + 8/3 = 2/3 ✓.</p>
+
+<h3>2) a. Limites en −∞ et en +∞ <small>(02 points)</small></h3>
+<p><em>En −∞</em>, on utilise la première écriture : e<sup>x</sup> → 0, donc 4e<sup>x</sup>/(e<sup>x</sup> + 2) → 0/(0 + 2) = 0, et x + 2 → −∞. Donc</p>
+<p style="text-align:center"><strong>lim<sub>x→−∞</sub> f(x) = −∞</strong>.</p>
+<p><em>En +∞</em>, on utilise la deuxième écriture : e<sup>x</sup> → +∞, donc 8/(e<sup>x</sup> + 2) → 0, et x − 2 → +∞. Donc</p>
+<p style="text-align:center"><strong>lim<sub>x→+∞</sub> f(x) = +∞</strong>.</p>
+
+<h3>2) b. Asymptotes obliques <small>(02 points)</small></h3>
+<p><em>Droite (D<sub>1</sub>) : y = x − 2, en +∞.</em> D’après la deuxième écriture,</p>
+<p style="text-align:center">f(x) − (x − 2) = 8/(e<sup>x</sup> + 2) → 0 quand x → +∞.</p>
+<p>Donc <strong>(D<sub>1</sub>) est asymptote à (C<sub>f</sub>) en +∞</strong>. De plus, 8/(e<sup>x</sup> + 2) &gt; 0 pour tout x : la courbe est toujours <em>au-dessus</em> de (D<sub>1</sub>).</p>
+<p><em>Droite (D<sub>2</sub>) : y = x + 2, en −∞.</em> D’après la première écriture,</p>
+<p style="text-align:center">f(x) − (x + 2) = −4e<sup>x</sup>/(e<sup>x</sup> + 2) → 0 quand x → −∞ (car e<sup>x</sup> → 0).</p>
+<p>Donc <strong>(D<sub>2</sub>) est asymptote à (C<sub>f</sub>) en −∞</strong>. De plus, −4e<sup>x</sup>/(e<sup>x</sup> + 2) &lt; 0 pour tout x : la courbe est toujours <em>en dessous</em> de (D<sub>2</sub>). La courbe (C<sub>f</sub>) reste ainsi comprise entre les deux droites parallèles (D<sub>1</sub>) et (D<sub>2</sub>).</p>
+<p class="verif"><strong>Vérification numérique :</strong> f(4) = 6 − 4e<sup>4</sup>/(e<sup>4</sup> + 2) ≈ 2,14, alors que (D<sub>1</sub>) donne 4 − 2 = 2 : écart ≈ 0,14 = 8/(e<sup>4</sup> + 2), qui diminue quand x grandit. f(−4) = −2 − 4e<sup>−4</sup>/(e<sup>−4</sup> + 2) ≈ −2,04, alors que (D<sub>2</sub>) donne −4 + 2 = −2 : écart ≈ −0,04, qui tend vers 0 quand x diminue.</p>
+
+<h3>3) Dérivée, signe et tableau de variation <small>(02 points)</small></h3>
+<p>On dérive la deuxième écriture f(x) = x − 2 + 8(e<sup>x</sup> + 2)<sup>−1</sup>. La dérivée de 8/(e<sup>x</sup> + 2) est −8e<sup>x</sup>/(e<sup>x</sup> + 2)<sup>2</sup>, donc :</p>
+<p style="text-align:center">f′(x) = 1 − 8e<sup>x</sup>/(e<sup>x</sup> + 2)<sup>2</sup> = [(e<sup>x</sup> + 2)<sup>2</sup> − 8e<sup>x</sup>]/(e<sup>x</sup> + 2)<sup>2</sup> = (e<sup>2x</sup> + 4e<sup>x</sup> + 4 − 8e<sup>x</sup>)/(e<sup>x</sup> + 2)<sup>2</sup> = (e<sup>2x</sup> − 4e<sup>x</sup> + 4)/(e<sup>x</sup> + 2)<sup>2</sup>.</p>
+<p>Le numérateur est un carré parfait, (e<sup>x</sup> − 2)<sup>2</sup> = e<sup>2x</sup> − 4e<sup>x</sup> + 4. Donc</p>
+<p style="text-align:center"><strong>f′(x) = ((e<sup>x</sup> − 2)/(e<sup>x</sup> + 2))<sup>2</sup></strong> pour tout x ∈ ℝ.</p>
+<p><em>Signe :</em> f′(x) est un carré, donc <strong>f′(x) ≥ 0</strong> pour tout x. Il s’annule uniquement lorsque e<sup>x</sup> − 2 = 0, c’est-à-dire e<sup>x</sup> = 2, soit <strong>x = ln 2</strong>. En ce point, f(ln 2) = ln 2 − 2 + 8/(2 + 2) = ln 2 − 2 + 2 = ln 2 ≈ 0,69 : la tangente y est horizontale, mais la fonction continue de croître (le zéro de f′ est isolé).</p>
+<p>f est donc <strong>strictement croissante sur ℝ</strong>, de −∞ à +∞ :</p>
+<div class="tabwrap"><table>
+<tr><th>x</th><td>−∞</td><td></td><td>ln 2</td><td></td><td>+∞</td></tr>
+<tr><th>f′(x)</th><td></td><td>+</td><td>0</td><td>+</td><td></td></tr>
+<tr><th>f(x)</th><td>−∞</td><td>↗</td><td>ln 2</td><td>↗</td><td>+∞</td></tr>
+</table></div>
+<p class="verif"><strong>Vérification numérique :</strong> f(−2) ≈ −0,25, f(−1) ≈ 0,38, f(0) = 2/3 ≈ 0,67, f(ln 2) = ln 2 ≈ 0,69, f(1) ≈ 0,70, f(2) ≈ 0,85, f(3) ≈ 1,36 : les valeurs croissent bien, très lentement autour de ln 2 où la tangente est horizontale.</p>
+<figure>
+<svg viewBox="0 0 560 460" role="img" aria-label="Courbe de f(x) = x + 2 − 4e^x/(e^x + 2), asymptotes obliques y = x + 2 en moins l’infini et y = x − 2 en plus l’infini, tangente horizontale au point (ln 2 ; ln 2)">
+<line x1="20" y1="300" x2="540" y2="300" stroke="#172734" stroke-width="1.5"/>
+<line x1="260" y1="440" x2="260" y2="20" stroke="#172734" stroke-width="1.5"/>
+<polygon points="540,300 530,295 530,305" fill="#172734"/>
+<polygon points="260,20 255,30 265,30" fill="#172734"/>
+<line x1="52" y1="404" x2="364" y2="92" stroke="#b03a2e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="208" y1="456" x2="494" y2="170" stroke="#2e6db0" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline fill="none" stroke="#174c89" stroke-width="2.5" points="52.0,405.9 60.8,397.4 69.7,389.0 78.5,380.6 87.4,372.3 96.2,364.2 105.0,356.1 113.9,348.2 122.7,340.4 131.6,332.9 140.4,325.5 149.2,318.4 158.1,311.6 166.9,305.1 175.8,299.0 184.6,293.2 193.4,287.9 202.3,283.1 211.1,278.9 220.0,275.1 228.8,272.0 237.6,269.4 246.5,267.4 255.3,265.9 264.2,264.9 273.0,264.3 281.8,264.0 290.7,264.0 299.5,264.0 308.4,263.9 317.2,263.7 326.0,263.2 334.9,262.2 343.7,260.9 352.6,259.0 361.4,256.5 370.2,253.5 379.1,249.9 387.9,245.7 396.8,241.0 405.6,235.8 414.4,230.2 423.3,224.1 432.1,217.7 441.0,211.0 449.8,203.9 458.6,196.6 467.5,189.1 476.3,181.4 485.2,173.5 494.0,165.5"/>
+<circle cx="296" cy="264" r="4" fill="#174c89"/>
+<text x="306" y="258" font-size="15">(ln 2 ; ln 2)</text>
+<text x="66" y="392" font-size="15" fill="#b03a2e">(D<tspan baseline-shift="sub" font-size="12">2</tspan>) y = x + 2</text>
+<text x="392" y="212" font-size="15" fill="#2e6db0">(D<tspan baseline-shift="sub" font-size="12">1</tspan>) y = x − 2</text>
+<text x="120" y="330" font-size="16" fill="#174c89">(C<tspan baseline-shift="sub" font-size="12">f</tspan>)</text>
+<text x="242" y="318" font-size="15">O</text>
+<text x="522" y="290" font-size="15">x</text>
+<text x="268" y="34" font-size="15">y</text>
+</svg>
+<figcaption>Courbe (C<sub>f</sub>) entre ses asymptotes obliques (D<sub>2</sub>) en −∞ et (D<sub>1</sub>) en +∞ ; tangente horizontale au point (ln 2 ; ln 2). Tracé pédagogique, non demandé par l’énoncé.</figcaption>
+</figure>
+</section>
+</main></body></html>
