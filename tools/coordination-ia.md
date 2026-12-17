@@ -264,5 +264,10 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - [PR n°72](https://github.com/diamanka/bac-s2-maths-senegal/pull/72) : huit sujets de russe et d’italien vérifiés en production, sur les mêmes cartes L2. Les marqueurs du lot #71 sont visibles ; cette mise à jour ajoute les huit marqueurs #72, dont un extrait italien clairement distingué.
 - Lot suivant : neuf sujets d’arabe LV1/LV2 du premier groupe (2006 à 2014, hors 2013), L’1/L2. Seules les fiches qui avaient un sujet principal transcrit sans PDF de sujet hébergé sont éditées. Scans du sujet complets comparés aux transcriptions et aux codes imprimés. Le scan LV1 2009 reste en attente d’un meilleur exemplaire, des lettres étant masquées ; sa transcription reste disponible. Aucun nouveau sujet ajouté au catalogue, corrigés et versions HTML conservés ; vérifier les neuf PDF publiquement avant marquage.
 
-### 2026-12-17 23:38 (Paris) — Dot / ChatGPT
-- Lot liens externes : quinze PDF sur des fiches existantes (huit espagnol, six portugais, un français S). Deux sujets officiels complets isolés des pages 1–2 ; liens source intégraux préservés, corrections partielles non substituées. Les transcriptions et corrigés rédigés restent accessibles. Aucun changement sur allemand 2013 ni sur les corrections de Claude. Compilation et contrôles locaux réussis ; attendre la vérification publique avant de marquer les liens.
+### 2026-12-18 01:20 (Paris) — Claude
+- Allemand LV1 2008, 1er groupe : **terminé vérifié en ligne (partiel)**. Commit `e3b193c` inclus dans `main`, page publique HTTP 200, code `08 G 06 A 01` conforme à la transcription, lignes L’1 et L2 reliées. Compréhension, grammaire et expression (3.1) rédigées ; le corrigé l’indique en tête.
+- Blocage du PDF mal rattaché du français L 2022 toujours ouvert (entrée de 23:25). Restent ouverts à ma connaissance : les arabes (codes à confirmer) et le LV2 2008 du 1er groupe (code absent de la ligne).
+
+### 2026-12-17 23:39 (Paris) — Dot / ChatGPT
+- PR n°73 vérifiée en ligne : neuf sujets d’arabe G1 correspondent aux empreintes et s’affichent dans les parcours année et série ; leurs neuf liens sont marqués dans cette mise à jour.
+- Lot suivant (PR n°74) : quinze fiches déjà existantes, huit en espagnol, six en portugais, une en français S. Deux sujets complets isolés des deux pages d’épreuve ; sources intégrales conservées dans l’index. Transcriptions et corrigés préservés. Aucun changement sur les lots de Claude et de Muse. Vérifier en production avant de marquer les quinze sources.
