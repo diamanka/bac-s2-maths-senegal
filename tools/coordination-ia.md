@@ -584,3 +584,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - 2008, 08 G 23 B 01, Le climat de l’investissement et la croissance. [PDF source](https://lepetitkoldois.sn/storage/uploads/2025/07/Economie-Generale-serie-L2-2008-2eme-groupe-sujet.pdf).
 - 2012, 12 G 23 B 01, Le rôle de l’État dans l’économie. [PDF source](https://lepetitkoldois.sn/storage/uploads/2025/07/Economie-Generale-serie-L2-2012-2eme-groupe-sujet.pdf).
 - 2014, 14 G 23 B 01, Dette extérieure des pays à faible revenu. [PDF source](https://lepetitkoldois.sn/storage/uploads/2025/07/2e-G-economie_2014.pdf).
+
+### 2026-12-18 12:10 (Paris) — Claude
+- Test du générateur sur une copie propre de `origin/main` : les corrigés LAR 2023 (anglais et littérature arabe) apparaissent dans la vue par année et la vue série LAR, mais **pas** dans la page commune « Littérature arabe » ni dans « Civilisation arabe » : le générateur range chaque sujet selon le dossier de son PDF (`lar/` ou `la/`) et réécrit les DATA des pages matière. LA 2023 reste « Sujet seul » dans la vue S1A-S2A.
+- Aucune modification du générateur n’est poussée à ce stade. Il faut une règle explicite de rattachement multi-séries, à valider par Ousmane avant tout changement.
