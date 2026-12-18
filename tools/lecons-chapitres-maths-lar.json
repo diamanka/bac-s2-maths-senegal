@@ -1253,6 +1253,58 @@
      "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
     }
    ]
+  },
+  {
+   "id": "s-geometrie-espace-plan",
+   "titre": "Géométrie dans l’espace : équation d’un plan",
+   "objectif": "Écrire l’équation d’un plan à partir d’un point et d’un vecteur normal, tester l’appartenance d’un point, puis calculer une distance à un plan.",
+   "series": [
+    "s1",
+    "s2",
+    "s1a-s2a"
+   ],
+   "portee": "Séries S (S1, S2, S1A-S2A). Compétences attestées par les sujets de bac S ; exemples originaux.",
+   "sections": [
+    {
+     "titre": "Vecteur normal et équation cartésienne",
+     "paragraphes": [
+      "Un plan est défini par un point A et un vecteur normal n(a ; b ; c) non nul, orthogonal à toutes les directions du plan. Un point M(x ; y ; z) appartient au plan si et seulement si le vecteur AM est orthogonal à n, soit a(x − xA) + b(y − yA) + c(z − zA) = 0.",
+      "Développée, cette équation prend la forme ax + by + cz + d = 0."
+     ]
+    },
+    {
+     "titre": "Appartenance d’un point",
+     "paragraphes": [
+      "Pour savoir si un point appartient au plan, on remplace ses coordonnées dans l’équation : si l’on obtient 0, le point est sur le plan, sinon il n’y est pas.",
+      "C’est la méthode la plus rapide dans un exercice à plusieurs questions : elle permet de contrôler un résultat sans refaire les calculs."
+     ]
+    },
+    {
+     "titre": "Distance d’un point à un plan",
+     "paragraphes": [
+      "La distance d’un point P(x₀ ; y₀ ; z₀) au plan d’équation ax + by + cz + d = 0 vaut |ax₀ + by₀ + cz₀ + d| / √(a² + b² + c²). Elle est mesurée sur la perpendiculaire au plan passant par P.",
+      "Cette formule se vérifie sur un cas simple : le plan z = 0 et le point (0 ; 0 ; 3) donnent bien 3."
+     ]
+    }
+   ],
+   "exercice": "Dans l’espace, on considère le plan passant par A(1 ; 0 ; 2) de vecteur normal n(2 ; −1 ; 1). a) Déterminer une équation cartésienne de ce plan. b) Le point B(3 ; 1 ; 1) appartient-il au plan ? c) Calculer la distance de l’origine O au plan.",
+   "reponse": "a) 2(x − 1) − y + (z − 2) = 0, soit 2x − y + z − 4 = 0. b) 2×3 − 1 + 1 − 4 = 2 ≠ 0 : B n’appartient pas au plan. c) d(O ; plan) = |−4| / √(4 + 1 + 1) = 4/√6 = 2√6/3 ≈ 1,63.",
+   "revision": {
+    "prerequis": "Coordonnées d’un vecteur, produit scalaire, racine carrée, distance entre deux points.",
+    "au_bac": "Écrivez d’abord l’équation ax + by + cz + d = 0 en développant, puis remplacez les coordonnées pour tester un point ou calculer une distance.",
+    "verifier": "Pourquoi le point B(3 ; 1 ; 1) n’est-il pas sur le plan 2x − y + z − 4 = 0 ?",
+    "explication": "En remplaçant : 2×3 − 1 + 1 − 4 = 2, valeur non nulle. Le point n’annule pas l’équation : il est en dehors du plan."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Programme de mathématiques (séries S)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf"
+    },
+    {
+     "titre": "Annales de mathématiques S sur le site",
+     "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
+    }
+   ]
   }
  ]
 }
