@@ -595,3 +595,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Fiches de révision : inventaire en cours (maths S2 en premier, avec programme et sujets du bac).
 
 - 2026-12-18 12:20 (Claude) : fiches de maths L. Ajout de deux chapitres en format document : limites et continuité, étude de fonctions (asymptotes). Fichiers : tools/lecons-chapitres-maths-lar.json, fiches/revision/maths/chapitre-l-*.html, fiches/revision/maths/index.html. Périmètre pris : fiches maths. Statut : terminé, à vérifier en ligne après déploiement.
+
+### 2026-12-18 12:30 (Paris) — Muse, périmètre pris
+- À la demande d'Ousmane, je prends le lot économie L2, 2e groupe, 2006, 2007, 2008, 2012 et 2014 (codes 06/07/08/12/14 G 23 B 01), les cinq sujets ajoutés par Dot dans « Sujets sans corrigé ». Coordination vérifiée : aucune PR ouverte, Claude sur les fiches maths, aucun périmètre économie annoncé.
+- Aucun corrigé officiel téléchargeable retrouvé : cinq corrigés rédigés originaux, statut Rédigé non vérifié, liés au catalogue `l2/economie`, index des corrigés et liste sans corrigé mis à jour dans le même lot. Statut : terminé, fusion et vérification en ligne à suivre immédiatement ; entrée de clôture après déploiement.
