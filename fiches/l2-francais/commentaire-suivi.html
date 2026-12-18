@@ -45,4 +45,10 @@ body::before{content:"";display:block;height:3px;background:linear-gradient(90de
 <section class="box piege"><h2>Pièges à éviter</h2><ul><li>Confondre <span class="hl">commentaire suivi</span> (ordre du texte) et <span class="hl">commentaire composé</span> (axes d&#x27;étude).</li><li><span class="hl">Paraphraser</span> au lieu d&#x27;analyser.</li><li>Mouvements <span class="hl">trop nombreux</span> ou trop courts.</li><li>Oublier de relier chaque étape à la précédente.</li></ul></section>
 <p class="foot">Fiche rédigée pour accompagner le cours de français ; exemples inventés pour la fiche, sans extraits de sujets officiels. À faire relire par ton professeur, qui peut adapter les contenus au programme de ta série. Elle ne reproduit aucun sujet ni corrigé officiel de l'Office du Baccalauréat.</p>
 </main><style>:root[data-theme="dark"]{color-scheme:dark}.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#dbe1ee);background:var(--card,#fff);color:inherit;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}.th-toggle:hover{filter:brightness(1.07)}</style><button class="th-toggle" type="button" aria-label="Basculer le theme clair / sombre" title="Basculer clair / sombre">◐</button>
-</body></html>
+<script id="retour-serie">(function(){try{var q=new URLSearchParams(location.search).get("r"),t=null;
+var re=/^\/(?:.*\/)?((?:s1|s2|l1|l2|la|lar|s3|s4|s5|steg|stidd|t1-t2|f6|s1a-s2a|s4-s5)|annales-par-serie\/[a-z0-9-]+)\/(francais|anglais|philosophie|histoire-geographie|maths|physique)\/?(?:index\.html)?$/;
+function ok(p){return /^[a-z0-9\/-]+$/.test(p)}
+if(q&&ok(q))t=q.replace(/\/+$/,"")+"/";
+else if(document.referrer){var u=new URL(document.referrer);if(u.origin===location.origin){var m=re.exec(u.pathname);if(m)t=(m[1].indexOf("annales-par-serie")==0?m[1]:m[1])+"/"+m[2]+"/";}}
+if(!t)return;var root="../../";var as=document.querySelectorAll("a");
+for(var i=0;i<as.length;i++){var x=(as[i].textContent||"").trim();if(x.indexOf("\u2190")==0&&!/Accueil/.test(x)&&!/Fiches de/.test(x)&&!/Toutes les/.test(x)){as[i].setAttribute("href",root+t);as[i].removeAttribute("onclick");break}}}catch(e){}})();</script></body></html>

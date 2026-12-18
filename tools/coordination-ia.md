@@ -784,3 +784,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Libellé des fiches étalées : « Série S3, même programme que S1 ».
 - S3 maths : les liens des scans ouvrent `sujets.html?ser=s3` (alias de S1 dans le lecteur, retour vers la matière S3).
 - sw.js : cache v536 pour forcer le rafraîchissement.
+
+## 2026-12-18 20:05 — Claude (chat Ousmane) — fiches français, anglais, philosophie, histoire-géographie dans toutes les séries
+- Consigne d'Ousmane : mêmes fiches partout (S1, S2, S3, L1, L2…), version la plus complète, et liens qui restent dans la série concernée.
+- `tools/fiches-revision.py` (`complements`) : pour ces quatre matières, les fiches de la banque commune (`fiches/l2-francais`, `l2-anglais`, `philosophie`, `l2-histoire-geographie`) sont étalées directement sur toutes les pages de série, au lieu d'une seule carte d'index. Test en copie propre : exit 0.
+- `carte` : liens vers les fiches de banque avec `?r=<page de la série>` ; chaque fiche de banque (89 fichiers `fiches/{l2-francais,l2-anglais,philosophie,l2-histoire-geographie,physique-s1,s1}/*.html`) porte un petit script `retour-serie` qui renvoie le lien « ← Retour » vers la matière de la série d'origine (paramètre `r`, sinon page précédente). Remplacer le script si on recopie ces fiches.
+- sw.js : cache v537.

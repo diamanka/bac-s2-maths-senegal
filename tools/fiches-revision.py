@@ -102,10 +102,13 @@ def marque(s):
 def ressources(p,url):
     return f'<link rel="stylesheet" href="{escape(url(p,"fiches-revision-ui.css?v=2"))}">'
 
+BANQUES_RETOUR=re.compile(r'fiches/(?:l2-francais|l2-anglais|philosophie|l2-histoire-geographie|physique-s1|s1)/(?!index\.html)[^/]+\.html$')
 def carte(p,target,title,subtitle,url,i=0,icone='📚'):
     couleurs=[('#174b9b','#255fb3'),('#1e6844','#257451'),('#714083','#754588'),('#8a4c18','#9d5124')]
     c1,c2=couleurs[i%len(couleurs)]
-    return (f'<a class="fcard revision-carte" href="{escape(url(p,target))}" style="--c1:{c1};--c2:{c2}">'
+    lien_=url(p,target)
+    if BANQUES_RETOUR.search(target) and Path(p).parent.as_posix()!='.':lien_+='?r='+str(Path(p).parent.as_posix())
+    return (f'<a class="fcard revision-carte" href="{escape(lien_)}" style="--c1:{c1};--c2:{c2}">'
             f'<span class="ico" aria-hidden="true">{icone}</span><b>{escape(title)}</b>'
             f'<small>{escape(subtitle)}</small></a>')
 
@@ -171,6 +174,21 @@ def complements(p,mat,url):
                            ('probas','Probabilités'),
                            ('exp-log','Fonctions usuelles : exponentielle et logarithme'),
                        )) if Path(f'fiches/s2/{f}.html').is_file())
+    # Français, anglais, philosophie, histoire-géographie : mêmes fiches dans toutes les séries,
+    # étalées directement (la version la plus complète, celle de la banque commune).
+    if mat in MATIERES_PARTAGEES and EXISTANTES.get(mat):
+        etales_c=''
+        n=0
+        for d,_ in EXISTANTES[mat]:
+            ip=Path(f'fiches/{d}/index.html')
+            if not ip.is_file():continue
+            idx=ip.read_text(encoding='utf-8')
+            for m in re.finditer(r'<a class="card" href="([^"]+\.html)"[^>]*><span class="ico">([^<]*)</span><b>([^<]+)</b><small>([^<]+)</small>',idx):
+                href,ico,titre,sous=m.groups()
+                if not Path(f'fiches/{d}/{href}').is_file():continue
+                etales_c+=carte(p,f'fiches/{d}/{href}',unescape(titre),unescape(sous),url,n,ico)
+                n+=1
+        if etales_c:return etales_c
     return etales+''.join(carte(p,f'fiches/{d}/index.html',t,'Fiches par chapitre',url,i+2,'📖')
                    for i,(d,t) in enumerate(EXISTANTES.get(mat,()))
                    if (not serie or d not in SERIES_BANQUES or serie in SERIES_BANQUES[d])
