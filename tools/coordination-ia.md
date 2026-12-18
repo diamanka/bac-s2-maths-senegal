@@ -874,3 +874,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 21 h 52 (Paris) — Dot, série des sujets de littérature arabe 2023–2026
 - Sept PDF portant la seule série imprimée L-AR apparaissaient aussi dans la rubrique LA. Les dédoublonner uniquement dans LA : 2023 normal G1 ; 2024 normal G1 et remplacements G1/G2 ; 2025 normal G1/G2 ; 2026 normal G1.
 - Aucun fichier supprimé. Les épreuves et leurs corrigés sont conservés dans le parcours L-AR ; les sujets effectivement communs à LA et S1A–S2A restent en place. Le correctif G2 2026 du lot #135 reste inchangé.
+
+### 2026-12-18 22 h 02 (Paris) — Dot, littérature arabe 2025, 2e groupe
+- Les cartes des codes 2025GL46NB0152 (L-AR) et 2025GLS38NB0144 (LA, S1A et S2A) ouvrent désormais la page complète de l’énoncé, sans montrer les réponses. Les deux originaux et leurs réponses officielles partielles restent en complément. Les corrigés rédigés exacts continuent de traiter les deux sujets proposés et restent les corrigés principaux.
+- À examiner séparément : L-AR 2024, deuxième groupe de remplacement 2024GL46RB0152. La réponse officielle couvre une partie de l’analyse mais laisse l’explication des trois vers au correcteur et ne traite pas la dissertation. Ne pas prendre le corrigé RA du premier groupe pour ce code RB. Le sujet RA 2024GL46RA0152 possède deux pages de sujet puis deux pages blanches, pas un corrigé en annexe.
