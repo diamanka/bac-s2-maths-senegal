@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Séries S4-S5 · Annales Bac Sénégal</title>
-<meta name="description" content="Sujets et corrigés Séries S4-S5 du baccalauréat sénégalais.">
+<title>Série S4–S5 – Annales Bac Sénégal</title>
 <link rel="manifest" href="../manifest.json">
-<link rel="icon" type="image/png" href="../icon-192.png"><link rel="apple-touch-icon" href="../icon-192.png">
+<link rel="icon" type="image/png" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../icon-192.png">
 <meta name="theme-color" content="#1b3a6b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +21,10 @@ main{max-width:760px;margin:0 auto;padding:16px}
 .ch{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;color:inherit;text-decoration:none;border-top:4px solid #1b5fc4}
 a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
 .ch b{display:block;font-size:1.05rem}.ch small{color:var(--mut)}
+.ch.off{opacity:.55;border-top-color:var(--line)}
+.tag{display:inline-block;font-size:.78rem;color:var(--mut);margin-top:6px}
 .back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18);font-size:.95rem;margin:4px 8px 12px 0}.back:hover{filter:brightness(1.08)}
+.hint{color:var(--mut);font-size:.9rem}
 footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
 /*senegal*/
 
@@ -34,10 +37,12 @@ footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font
 .home-pill.search-pill:hover{background:#006b33}
 :root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}:root[data-theme="dark"] .home-pill.search-pill:hover{background:#4bd885}
 </style>
-</head>
+<style id="back-fix">.back,button.back,#bk{display:inline-flex!important;align-items:center;gap:8px;margin:8px 0 16px!important;padding:11px 18px!important;border-radius:12px;background:#1b5fc4!important;color:#fff!important;border:0;font:inherit;font-weight:700;font-size:1.1rem!important;text-decoration:none;cursor:pointer;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover,button.back:hover,#bk:hover{filter:brightness(1.08)}</style></head>
 <body>
-<header><h1>Séries S4-S5</h1><p>Choisissez une matière.</p></header><main><p class="annales-catalogue"><a href="../annales-par-serie/s4-s5/index.html">Tous les sujets et corrigés de la série</a></p><p><a class="back" href="../">← Accueil</a></p><div class="grid"><p class="hint">Sujets en cours d'ajout.</p></div><!-- Début accès matières communes --><nav aria-label="Annales par matière"><p><a href="../annales-par-serie/s4-s5/anglais/index.html">Anglais</a> · <a href="../annales-par-serie/s4-s5/connaissance-du-monde/index.html">Connaissance du monde</a> · <a href="../annales-par-serie/s4-s5/francais/index.html">Français</a> · <a href="../annales-par-serie/s4-s5/histoire-geographie/index.html">Histoire-géographie</a> · <a href="../annales-par-serie/s4-s5/maths/index.html">Mathématiques</a> · <a href="../annales-par-serie/s4-s5/philosophie/index.html">Philosophie</a> · <a href="../annales-par-serie/s4-s5/physique/index.html">Sciences physiques</a> · <a href="../annales-par-serie/s4-s5/svt/index.html">SVT</a></p></nav><!-- Fin accès matières communes --></main>
-<footer>Les corrigés non officiels sont rédigés par Claude (IA) et vérifiés par calcul&nbsp;; faites-les relire par votre professeur.</footer>
+<header><h1>Série S4–S5</h1><p>Choisissez une matière.</p></header>
+
+<main><p class="annales-catalogue"><a href="../annales-par-serie/s4-s5/index.html">Tous les sujets et corrigés de la série</a></p><p><a class="back" href="../">← Accueil</a></p><div class="grid"><a class="ch" href="../annales-par-serie/s4-s5/maths/index.html"><b>Mathématiques</b><small>Annales de 2007 à 2026 : sujets et corrigés lorsqu’ils existent.</small></a><a class="ch" href="../annales-par-serie/s4-s5/physique/index.html"><b>Sciences physiques</b><small>Annales de 2006 à 2026 : sujets et corrigés lorsqu’ils existent.</small></a><a class="ch" href="../annales-par-serie/s4-s5/svt/index.html"><b>SVT</b><small>Annales de 2006 à 2026 : sujets et corrigés lorsqu’ils existent.</small></a><a class="ch" href="../annales-par-serie/s4-s5/anglais/index.html"><b>Anglais</b><small>Annales de 2006 à 2026 : sujets et corrigés lorsqu’ils existent.</small></a><a class="ch" href="../annales-par-serie/s4-s5/connaissance-du-monde/index.html"><b>Connaissance du monde</b><small>Annales de 2023 à 2026 : sujets et corrigés lorsqu’ils existent.</small></a><a class="ch" href="../annales-par-serie/s4-s5/francais/index.html"><b>Français</b><small>Annales de 2006 à 2026 : sujets et corrigés lorsqu’ils existent.</small></a><a class="ch" href="../annales-par-serie/s4-s5/histoire-geographie/index.html"><b>Histoire-géographie</b><small>Annales de 2007 à 2026 : sujets et corrigés lorsqu’ils existent.</small></a><a class="ch" href="../annales-par-serie/s4-s5/philosophie/index.html"><b>Philosophie</b><small>Annales de 2006 à 2026 : sujets et corrigés lorsqu’ils existent.</small></a></div></main>
+<footer>Les corrigés non officiels sont rédigés par Claude (IA) et vérifiés par calcul ; faites-les relire par votre professeur.</footer>
 <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("../sw.js").catch(function(){});}</script>
 <span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span><style>:root[data-theme="dark"]{color-scheme:dark}.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#dbe1ee);background:var(--card,#fff);color:inherit;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}.th-toggle:hover{filter:brightness(1.07)}</style><button class="th-toggle" type="button" aria-label="Basculer le theme clair / sombre" title="Basculer clair / sombre">◐</button>
 </body>

@@ -661,3 +661,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 - PDF original de 2006 (06 G 22 B 01) : transcription conservée, corrigé rédigé du même sujet relié.
 - Quatre sujets à corriger : L 2011 (11 G 22 B 01), L 2017 (17 G 22 B 01), L-AR 2018 (02-G39B-18, arabe) et L 2021 (21G22NB0132, distinct du L-AR 21G45NB0154). Sources et liens dans la liste « Sujets sans corrigé ». Vérifier cette liste avant de commencer.
+
+### 2026-12-18 16:50 (Paris) — Claude, séries techniques
+- Périmètre : accueil des séries techniques (S3, S4, S5, S4-S5, STIDD, STEG, T1-T2, F6) aligné sur S2 : l’accueil ouvre directement la liste des matières, puis chaque matière présente annales, fiches de révision et exercices. Les anciennes pages `techniques/<série>/` ne sont plus liées depuis l’accueil.
+- Fichiers : `tools/synchroniser-annales.py` (écriture des pages de série à partir du gabarit S2), `index.html` (liens de l’accueil), pages `<série>/index.html` créées ou régénérées, pages de matière `annales-par-serie/<série>/*` (lien de retour seulement).
+- Test en copie propre : exit 0. Vérification en ligne : à faire après déploiement.
+- Restent ouverts : F6 « Chimie » à fusionner dans « Sciences physiques » ; doublon « Anglais » en S3 (corrigé rattaché au mauvais sujet).

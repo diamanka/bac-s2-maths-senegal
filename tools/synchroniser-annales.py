@@ -1588,6 +1588,23 @@ def main():
     def page(p,title,desc,body):
         depth=len(Path(p).parent.parts); root='../'*depth
         return f'''<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><link rel="icon" href="{root}icon-192.png"><style>{css}</style>{assets(p)}<body><header><h1>{escape(title)}</h1><p>{escape(desc)}</p></header><main>{body}</main><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("{root}sw.js").catch(function(){{}});</script></body></html>\n'''
+    # Séries techniques : accueil identique à S2 (matières directement), puis annales, fiches et exercices.
+    # La page de série est écrite avant les pages de matière, qui renvoient vers elle.
+    gabarit_hub=read('s2/index.html')
+    for s in ('s3','s4','s5','s4-s5','stidd','steg','t1-t2','f6'):
+        if s not in panel: continue
+        tuiles=[]
+        for _,m in sorted(panel[s], key=lambda k:(ordre_matiere(s,k[1]),matlabel(k[1]))):
+            ys=[e['y'] for e in panel[s][s,m]]
+            cible=f'annales-par-serie/{s}/{m}/index.html'
+            tuiles.append(f'<a class="ch" href="{escape(url(f"{s}/index.html",cible))}"><b>{escape(matlabel(m))}</b><small>Annales de {min(ys)} à {max(ys)} : sujets et corrigés lorsqu’ils existent.</small></a>')
+        titre=escape(label(s))
+        h=gabarit_hub.replace('<title>Série S2 – Annales Bac Sénégal</title>',f'<title>Série {titre} – Annales Bac Sénégal</title>',1)
+        h=re.sub(r'<p id="lien-exercices".*?</p>','',h,count=1,flags=re.S)
+        h=re.sub(r'<header>.*?</header>',lambda _:f'<header><h1>Série {titre}</h1><p>Choisissez une matière.</p></header>',h,count=1,flags=re.S)
+        corps=f'<main><p class="annales-catalogue"><a href="../annales-par-serie/{s}/index.html">Tous les sujets et corrigés de la série</a></p><p><a class="back" href="../">← Accueil</a></p><div class="grid">{"".join(tuiles)}</div></main>'
+        h=re.sub(r'<main>.*?</main>',lambda _:corps,h,count=1,flags=re.S)
+        write(f'{s}/index.html',h)
     manque_fiches=revision['publier'](fiches,panel,page,write,url,matlabel,label)
     if manque_fiches: print('Fiches de révision encore à rédiger :', ', '.join(manque_fiches))
     ycards=[]
