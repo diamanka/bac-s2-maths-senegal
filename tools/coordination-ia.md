@@ -721,3 +721,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 18:12 (Paris) — Claude, fiches S2 limites-primitives et suites
 - Périmètre : ajout de la continuité (théorème des valeurs intermédiaires, exemple chiffré), des primitives d’une fonction continue (figure), et du sens de variation d’une suite (méthode et exemple). Les autres fiches S2 déjà complètes ne sont pas modifiées.
 - Fichiers : `fiches/s2/limites-primitives.html`, `fiches/s2/suites.html`. Test en copie propre : exit 0.
+
+### 2026-12-18 18:40 (Paris) — Claude, figures et sphère des fiches de mathématiques
+- Périmètre : fiche S2 « Suites » (représentation en escalier de uₙ₊₁ = 0,5 uₙ + 1, avec figure) ; fiche S2 « Limites et primitives » (aire sous la courbe de x² entre 0 et 2 = F(2) − F(0) = 8/3, avec figure) ; fiche S1 « Géométrie de l’espace » (nouvelle section « La sphère » : équation, sphère de diamètre [AB], section par un plan, plan tangent, deux exemples calculés, figure).
+- Fichiers : `fiches/s2/suites.html`, `fiches/s2/limites-primitives.html`, `fiches/s1/geometrie-espace.html`. Test en copie propre : exit 0.
+- Restent : relire les fiches S1 et S2 les plus enrichies ; vérification contre les sujets 2024–2026 non faite.
