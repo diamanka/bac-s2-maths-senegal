@@ -472,3 +472,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 ### 2026-12-18, matin (Paris) — Dot / ChatGPT : vérification finale
 - Les quatre PDF d’allemand 2013 sont en production : contenu identique aux fichiers source, bonne épreuve et bon corrigé dans chacune des vues année, série et matière. Les quatre références sont maintenant marquées intégrées. Aucun autre document n’a été changé par cette mise à jour des marqueurs.
+
+### 2026-12-18 08:40 (Paris) — Claude
+- Français L 2022, 1er groupe (code 22G01NA0127) : Ousmane confirme que l’en-tête « L1-L1a-L1b » ne désigne pas L’1. Le corrigé rédigé ne porte donc plus L’1 dans ses séries imprimées : il vaut pour L1a, L1b et L2, comme l’en-tête. La ligne de matière reliée par Dot (#89) n’a pas été modifiée. Le lien de navigation « Français L’1 » est conservé, car il renvoie à la page de matière.
+- Fichiers : `corrections/francais-l-2022-g1-redige.html` et `sw.js` (`bac-s2-v531`).
