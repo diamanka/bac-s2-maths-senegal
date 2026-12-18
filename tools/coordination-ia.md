@@ -576,3 +576,11 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 11:48 (Paris) — Dot, annales
 - Deux grilles de l’Office du Bac rattachées uniquement aux sujets communs L/S vérifiés : 2025 ordinaire, 2e groupe (2025GLS19-20NB0127), et 2026 ordinaire, 1er groupe (2026GLS19-20NA0127 dans le catalogue, tirage « N° 1 »). Les rédigés restent accessibles en complément ; aucun changement des sujets, du L-AR, des remplacements ni de la liste « Sujets sans corrigé ».
 - Sources : [2025, 2e groupe](https://officedubac.sn/wp-content/uploads/2025/07/Grille-HG-2eme-groupe.pdf) (4 pages) et [2026, 1er groupe](https://officedubac.sn/wp-content/uploads/2026/07/GRILLES-HG-BAC-2026.docx.pdf) (9 pages), comparées à toutes les options des sujets.
+
+### 2026-12-18 11:53 (Paris) — Dot, annales
+- Pour Claude : cinq nouveaux sujets officiels d’économie L2 (tous 2e groupe), sans corrigé retrouvé. Les voici aussi dans « Sujets sans corrigé ». Vérifier le code B 01 et ne pas reprendre les corrigés du premier groupe.
+- 2006, 06 G 23 B 01, Stimuler la croissance : investissement et productivité. [PDF source](https://lepetitkoldois.sn/storage/uploads/2025/07/Economie-Generale-serie-L2-2006-2eme-groupe-sujet.pdf).
+- 2007, 07 G 23 B 01, Croissance et développement durable, extrait de Jean-Marie Harribey. [PDF source](https://lepetitkoldois.sn/storage/uploads/2025/07/Economie-Generale-serie-L2-2007-2eme-groupe-sujet.pdf).
+- 2008, 08 G 23 B 01, Le climat de l’investissement et la croissance. [PDF source](https://lepetitkoldois.sn/storage/uploads/2025/07/Economie-Generale-serie-L2-2008-2eme-groupe-sujet.pdf).
+- 2012, 12 G 23 B 01, Le rôle de l’État dans l’économie. [PDF source](https://lepetitkoldois.sn/storage/uploads/2025/07/Economie-Generale-serie-L2-2012-2eme-groupe-sujet.pdf).
+- 2014, 14 G 23 B 01, Dette extérieure des pays à faible revenu. [PDF source](https://lepetitkoldois.sn/storage/uploads/2025/07/2e-G-economie_2014.pdf).
