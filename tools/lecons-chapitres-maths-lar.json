@@ -1305,6 +1305,58 @@
      "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
     }
    ]
+  },
+  {
+   "id": "s-arithmetique-pgcd-bezout",
+   "titre": "Arithmétique : PGCD, algorithme d’Euclide et identité de Bézout",
+   "objectif": "Calculer le PGCD de deux entiers par l’algorithme d’Euclide, écrire l’identité de Bézout, puis résoudre une équation diophantienne simple.",
+   "series": [
+    "s1",
+    "s2",
+    "s1a-s2a"
+   ],
+   "portee": "Séries S (S1, S2, S1A-S2A). Compétences attestées par les sujets de bac S ; exemples originaux.",
+   "sections": [
+    {
+     "titre": "Divisibilité et PGCD",
+     "paragraphes": [
+      "Un entier a divise b s’il existe k entier tel que b = ak. Le PGCD de deux entiers est le plus grand diviseur commun.",
+      "L’algorithme d’Euclide applique des divisions successives : PGCD(a, b) = PGCD(b, r) où r est le reste de a par b, jusqu’à obtenir un reste nul."
+     ]
+    },
+    {
+     "titre": "Algorithme d’Euclide et identité de Bézout",
+     "paragraphes": [
+      "Pour 252 et 198 : 252 = 198 × 1 + 54, 198 = 54 × 3 + 36, 54 = 36 × 1 + 18, 36 = 18 × 2 + 0. Le PGCD vaut 18.",
+      "On remonte les divisions pour écrire 18 = 252u + 198v avec u et v entiers : ici 18 = 4 × 252 − 5 × 198. C’est l’identité de Bézout."
+     ]
+    },
+    {
+     "titre": "Équation ax + by = c",
+     "paragraphes": [
+      "L’équation 252x − 198y = 18 admet des solutions entières si et seulement si son second membre est multiple du PGCD (ici 18). On la simplifie par 18 : 14x − 11y = 1.",
+      "Une solution particulière est (4 ; 5). Les solutions générales sont x = 4 + 11k et y = 5 + 14k, avec k entier."
+     ]
+    }
+   ],
+   "exercice": "a) Calculer le PGCD de 252 et 198 par l’algorithme d’Euclide. b) Écrire l’identité de Bézout correspondante. c) Vérifier que (x ; y) = (4 + 11k ; 5 + 14k) est solution de 252x − 198y = 18, pour tout entier k.",
+   "reponse": "a) PGCD(252 ; 198) = 18 (divisions : 252 = 198 + 54, 198 = 3×54 + 36, 54 = 36 + 18, 36 = 2×18). b) 18 = 4 × 252 − 5 × 198. c) 252(4 + 11k) − 198(5 + 14k) = 1008 + 2772k − 990 − 2772k = 18.",
+   "revision": {
+    "prerequis": "Division euclidienne, multiples et diviseurs, résolution d’une équation du premier degré.",
+    "au_bac": "Présentez les divisions euclidiennes en colonne, puis remontez-les pour écrire l’identité de Bézout. Vérifiez la solution en remplaçant dans l’équation.",
+    "verifier": "Pourquoi l’équation 252x − 198y = 1 n’a-t-elle pas de solution entière ?",
+    "explication": "Le PGCD de 252 et 198 vaut 18, qui ne divise pas 1. Une équation ax + by = c n’a de solutions entières que si le PGCD divise c."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Programme de mathématiques (séries S)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf"
+    },
+    {
+     "titre": "Annales de mathématiques S sur le site",
+     "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
+    }
+   ]
   }
  ]
 }

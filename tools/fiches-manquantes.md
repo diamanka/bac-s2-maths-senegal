@@ -39,6 +39,8 @@ Source des chapitres : sujets de bac publiés (1997 à 2026 selon disponibilité
 | Loi binomiale : schéma de Bernoulli et espérance | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-loi-binomiale.html |
 | Étude d’une fonction rationnelle : dérivée, variations, asymptotes (limites et dérivation S) | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-etude-fonction-rationnelle.html |
 | Géométrie dans l’espace : équation d’un plan, distance | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-geometrie-espace-plan.html |
+| Arithmétique : PGCD, Euclide, Bézout | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-arithmetique-pgcd-bezout.html |
+| Exponentielle et logarithme (S), trigonométrie, équations différentielles | à faire |
 
 Fiches existantes : « Probabilité conditionnelle » et « Module et argument d’un complexe » (séries scientifiques).
 
