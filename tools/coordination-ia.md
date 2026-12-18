@@ -862,3 +862,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 21 h 35 (Paris) — Dot, 35 transcriptions de langues retirées après contrôle public
 - Allemand 3, espagnol 13, italien 7, portugais 12 : correspondance par code, contenu et pagination intégrale, empreinte du PDF public contrôlée. Les anciennes adresses redirigent vers le PDF ; les corrigés ne changent pas.
 - Cas laissés en place : pagination ambiguë (dont allemand LV1 2009 G2), extraits à vérifier, et sujets sans concordance suffisante. Ce lot n’ajoute pas de nouvelles épreuves.
+
+### 2026-12-18 21 h 39 (Paris) — Dot, annuités constantes en maths STEG
+- Nouveau chapitre réservé à STEG : actualisation, tableau d’amortissement, comparaison intérêts/capital et exercices corrigés. Portée limitée à une compétence attestée par l’exercice 2 des épreuves officielles STEG 2023 et du remplacement 2024.
+- Navigation de la leçon séparée de celles des séries L et S. Aucun changement de sujet, de corrigé ni de fiche existante.
