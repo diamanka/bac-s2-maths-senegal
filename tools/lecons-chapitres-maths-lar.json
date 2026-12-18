@@ -1045,6 +1045,58 @@
      "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
     }
    ]
+  },
+  {
+   "id": "s-recurrence-suites",
+   "titre": "Raisonnement par récurrence et suites définies par récurrence",
+   "objectif": "Démontrer une propriété par récurrence, puis étudier une suite définie par récurrence : majoration, monotonie et limite.",
+   "series": [
+    "s1",
+    "s2",
+    "s1a-s2a"
+   ],
+   "portee": "Séries S (S1, S2, S1A-S2A). Compétences attestées par les sujets de bac S ; exemples originaux.",
+   "sections": [
+    {
+     "titre": "Le principe de récurrence",
+     "paragraphes": [
+      "Pour démontrer qu’une propriété P(n) est vraie pour tout entier n ≥ n₀, on démontre deux étapes : l’initialisation, qui vérifie P(n₀), et l’hérédité, qui montre que si P(n) est vraie, alors P(n + 1) l’est aussi.",
+      "Par exemple, pour 1 + 2 + … + n = n(n + 1)/2 : l’initialisation vaut 1 = 1 ; si la formule est vraie au rang n, on ajoute n + 1 et on obtient (n + 1)(n + 2)/2."
+     ]
+    },
+    {
+     "titre": "Suite définie par récurrence : majoration",
+     "paragraphes": [
+      "Pour une suite uₙ₊₁ = f(uₙ), on prouve souvent un encadrement par récurrence. Pour u₀ = 0 et uₙ₊₁ = uₙ/2 + 1, on montre que uₙ < 2 : u₀ = 0 < 2, et si uₙ < 2, alors uₙ₊₁ = uₙ/2 + 1 < 1 + 1 = 2.",
+      "L’hypothèse de récurrence sert ici à borner la suite, et non à calculer un terme : c’est le point clé de la rédaction."
+     ]
+    },
+    {
+     "titre": "Monotonie et limite",
+     "paragraphes": [
+      "La monotonie se démontre souvent par le signe de uₙ₊₁ − uₙ. Ici uₙ₊₁ − uₙ = 1 − uₙ/2, positif car uₙ < 2 : la suite est croissante et majorée, donc convergente.",
+      "Sa limite ℓ, si elle existe, vérifie ℓ = ℓ/2 + 1, soit ℓ = 2. On passe à la limite dans la relation de récurrence, en admettant la continuité de la fonction associée."
+     ]
+    }
+   ],
+   "exercice": "Soit u₀ = 0 et uₙ₊₁ = uₙ/2 + 1. a) Calculer u₁ et u₂. b) Montrer par récurrence que uₙ < 2 pour tout entier n. c) Montrer que la suite est croissante et déterminer sa limite.",
+   "reponse": "a) u₁ = 1 et u₂ = 3/2. b) Initialisation : u₀ = 0 < 2. Hérédité : si uₙ < 2, alors uₙ/2 < 1 et uₙ₊₁ < 2. c) uₙ₊₁ − uₙ = 1 − uₙ/2 > 0 car uₙ < 2 : la suite est croissante. Majorée par 2, elle converge vers ℓ tel que ℓ = ℓ/2 + 1, donc ℓ = 2.",
+   "revision": {
+    "prerequis": "Suites arithmétiques et géométriques, inégalités, signe d’une différence.",
+    "au_bac": "Rédigez toujours l’initialisation puis l’hérédité en écrivant explicitement P(n + 1) ; le passage à la limite se justifie par la relation de récurrence.",
+    "verifier": "Pourquoi l’initialisation est-elle indispensable dans un raisonnement par récurrence ?",
+    "explication": "Sans un premier cas vrai, l’implication P(n) ⇒ P(n + 1) ne prouve rien : elle n’impose aucune valeur de départ à la propriété."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Programme de mathématiques (séries S)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf"
+    },
+    {
+     "titre": "Annales de mathématiques S sur le site",
+     "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
+    }
+   ]
   }
  ]
 }
