@@ -646,3 +646,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - [2008 (S1, S2, S3, S4, S5), 08 G 03 B 01](https://lepetitkoldois.sn/storage/uploads/2025/07/Philosophie-serie-S1-2008-2eme-groupe-sujet.pdf) : Descartes : raison et diversité des facultés
 - [2017 (S1, S2, S2A, S4, S5), 17 G 03 B 01](https://lepetitkoldois.sn/storage/uploads/2025/07/s_philo2017.pdf) : Platon : Socrate refuse d’apitoyer ses juges. Seule S2A est imprimée parmi les séries A.
 - [2022 (L-AR), 22G43NB0152](https://lepetitkoldois.sn/storage/uploads/2025/07/Epreuve-de-Philo-L-AR-2e.pdf) : Hume : la société fortifie les capacités humaines, épreuve rédigée en arabe.
+
+### 2026-12-18 (Paris) — Dot, annales
+- Histoire-géographie du deuxième groupe de 2021 : trois originaux, bien distincts du premier groupe et, en L-AR, de la session ordinaire. Les deux variantes L–S sont indiquées par leur code ; la grille d’une variante ne s’applique jamais à l’autre.
+- [21G19-20NB0147](https://www.banquedesepreuves.com/index.php/epreuve-bac-2021-histoire-geographie-l-s-2eme-groupe-dakar-senegal/download) : Jérusalem et Afrique subsaharienne. Grille de l’Office du Bac du même sujet, pages physiques 22–26 du [recueil du Petit Koldois](https://lepetitkoldois.sn/epreuves-et-corriges-histoire-et-geographie-deuxieme-groupe-bac-2016-a-2024), vérifiée sur les quatre consignes.
+- [21G19-20NB0247](https://www.banquedesepreuves.com/index.php/component/edocman/epreuve-bac-2021-histoire-geographie-l-s-2eme-groupe-dakar-senegal-2/download?Itemid=) : Grande Guerre et zone euro. Fond de carte à rendre, page 2.. Signalé dans « Sujets sans corrigé ».
+- [21G44RB0153](https://www.banquedesepreuves.com/index.php/epreuve-bac-2021-histoire-geographie-l-ar-2eme-groupe-dakar-senegal-2/download) : De Gaulle en 1964 et économie du Sénégal. Même sujet en français (p. 1–2) et en arabe (p. 3–4).. Signalé dans « Sujets sans corrigé ».
