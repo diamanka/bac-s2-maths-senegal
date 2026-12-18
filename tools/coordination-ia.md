@@ -656,3 +656,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 15:40 (Paris) — Claude, fiches de révision
 - Séparation des niveaux : mathématiques L (maths-l) et sciences physiques L2 (physique-l) ont leur propre page de fiches ; mathématiques S et sciences physiques S restent sur leur page. S1 et S3 partagent les chapitres de S1 (géométrie dans l’espace, arithmétique, intégrale, récurrence, complexes, loi binomiale, fonction rationnelle).
 - Fichiers touchés : `tools/fiches-revision.py` (générateur des pages de fiches) et `tools/lecons-chapitres-maths-lar.json` (ajout de la série S3 aux leçons S1). Test en copie propre : exit 0. Pages régénérées copiées : `fiches/revision/maths*`, `fiches/revision/physique*`, `fiches/revision/index.html`, et les pages maths/physique des séries concernées.
+
+### Archives : mathématiques L et L-AR, 2e groupe
+
+- PDF original de 2006 (06 G 22 B 01) : transcription conservée, corrigé rédigé du même sujet relié.
+- Quatre sujets à corriger : L 2011 (11 G 22 B 01), L 2017 (17 G 22 B 01), L-AR 2018 (02-G39B-18, arabe) et L 2021 (21G22NB0132, distinct du L-AR 21G45NB0154). Sources et liens dans la liste « Sujets sans corrigé ». Vérifier cette liste avant de commencer.
