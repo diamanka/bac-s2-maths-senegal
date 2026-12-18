@@ -539,3 +539,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Décision d’Ousmane : pas de nouvel onglet. Les items arabes (littérature arabe L-AR 2023 et LA/S1A-S2A 2023) sont à ranger dans les pages « Arabe » existantes : `l1/arabe` et `l2/arabe` pour la L-AR, `la/arabe` pour la LA/S1A-S2A. Aucun nouvel onglet « anglais L-AR » n’est créé.
 - Constat : `litterature-arabe/` n’a pas de page d’index (seulement des dossiers `la/` et `lar/`) ; les lignes ne peuvent donc être ajoutées qu’après rédaction des corrigés. Rien n’est publié à cette heure.
 - Anglais L-AR 2023 : le rangement exact reste à confirmer (la demande ne concerne peut-être que les items arabes).
+
+### 2026-12-18 10:45 (Paris) — Claude
+- Anglais L-AR 2023, 1er groupe (**2023GL41NA0147**) : corrigé rédigé non officiel de l’expression écrite rédigé (`corrections/anglais-2023gl41na0147-redige.html`, deux modèles). **Non relié** : la ligne de matière attend le rangement demandé. La référence reste dans « Sujets sans corrigé » jusqu’à la liaison.
+- Suite : littérature arabe L-AR et LA/S1A-S2A 2023, à lire et rédiger.
