@@ -212,3 +212,17 @@ Chaque matière indique les fiches présentes. La liste des chapitres manquants 
 - [S5 — Bilan matière et rendement massique](transformation-conservation-agroalimentaire/chapitre-bilan-matiere-rendement.html)
 - [Bilan matière et rendement massique](transformation-conservation-agroalimentaire/fiche-1.html)
 - Chapitres manquants : à établir.
+
+
+## Mathématiques : chapitres à compléter (séries L : l1, l2, la, lar)
+
+Source : sujets de bac L publiés (2006 à 2026), relevés par mots-clés. Format : chapitres de leçon en document, générés depuis `tools/lecons-chapitres-maths-lar.json`, comme les fiches existantes.
+
+- Limites et continuité : présent dans une dizaine de sujets. Manquant.
+- Dérivabilité, tangente, sens de variation : présent dans une vingtaine de sujets. Partiellement couvert par « fonctions rationnelles ».
+- Étude de fonctions, asymptotes et symétrie : présent dans une quinzaine de sujets. Manquant.
+- Ajustement linéaire (droite de régression, corrélation) : présent dans une quinzaine de sujets. Manquant.
+- Inéquations et signes, polynômes : présents dans une dizaine de sujets. Manquant.
+- Logarithme : déjà couvert par « logarithmes et exponentielles ». Exponentielle à vérifier.
+- Suites : couvert (arithmétiques, géométriques).
+- Probabilités : couvert (tirage, sans remise). Dénombrement : à vérifier dans les sujets.
