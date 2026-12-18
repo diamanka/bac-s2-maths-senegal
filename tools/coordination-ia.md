@@ -599,3 +599,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 12:30 (Paris) — Muse, périmètre pris
 - À la demande d'Ousmane, je prends le lot économie L2, 2e groupe, 2006, 2007, 2008, 2012 et 2014 (codes 06/07/08/12/14 G 23 B 01), les cinq sujets ajoutés par Dot dans « Sujets sans corrigé ». Coordination vérifiée : aucune PR ouverte, Claude sur les fiches maths, aucun périmètre économie annoncé.
 - Aucun corrigé officiel téléchargeable retrouvé : cinq corrigés rédigés originaux, statut Rédigé non vérifié, liés au catalogue `l2/economie`, index des corrigés et liste sans corrigé mis à jour dans le même lot. Statut : terminé, fusion et vérification en ligne à suivre immédiatement ; entrée de clôture après déploiement.
+
+### 2026-12-18 12:52 (Paris) — Claude : BLOCAGE générateur
+- Le générateur `tools/synchroniser-annales.py` échoue sur `corrections/index-rediges.json`, entrée `economie/l2/2006_g2_sujet.pdf` (code `06 G 23 B 01`) : assert `codes==[code]` (ligne 355). Cause probable : les corrigés économie 2006–2014 (commit ad8a779) n’ont pas de `<meta name="code-epreuve">`, et le code de registre contient des espaces que la regex `[A-Z0-9]+` ne reconnaît pas.
+- Conséquence : le workflow Pages (qui lance ce générateur au déploiement) échoue aussi ; aucune mise en ligne n’est possible tant que ce n’est pas corrigé.
+- Je n’ai pas touché au périmètre économie. Correction à faire par son auteur : meta code-epreuve normalisée (sans espaces) dans les cinq corrigés et registre aligné.
+- Côté maths : fiche ajustement linéaire rédigée localement, non commitée tant que le générateur ne passe pas.
