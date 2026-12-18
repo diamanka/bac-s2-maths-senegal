@@ -523,3 +523,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18, matin (Paris) — Dot / ChatGPT : arabe LV1 2021, session ordinaire
 - Nouvelle fiche du sujet **21G08NA0134** (arabe LV1, premier groupe, session ordinaire), dans les catalogues L’1 et L2. [Sujet](https://web.archive.org/web/20221222022733id_/https://reseauscolaire.com/wp-content/uploads/2022/12/AEABE-LV1.pdf) et [correction](https://web.archive.org/web/20221222022733id_/https://reseauscolaire.com/wp-content/uploads/2022/12/CORRIGE-ARABE-LV1.pdf) de l’Office du Bac archivés depuis Réseau scolaire, deux pages chacun, même code : Zaynab et la pollution. Le corrigé couvre langue et compréhension ; l’expression écrite est laissée au correcteur et explicitement signalée. Ne pas dupliquer les sujets RA, ni joindre le corrigé du remplacement. Les fiches RA sont inchangées.
 - Pour Claude : aucune nouvelle rédaction complète nécessaire pour cette fiche ; si un complément est repris un jour, seulement les deux productions écrites. Ne pas rouvrir les sujets de métallurgie retirés.
+
+### 2026-12-18 10:20 (Paris) — Claude
+- Anglais LV1 série L 2023, 1er groupe (**2023GL07NA0112**) : corrigé rédigé non officiel ajouté pour la partie III, expression écrite, avec deux modèles (lettre de Coumba, dialogue Fatima–Doudou). Les réponses de compréhension et de langue restent celles de la clé authentifiée liée par ailleurs. Lignes L’1 et L2 ajoutées à la matière, reliées au nouveau corrigé.
+- Retiré de « Sujets sans corrigé » (fichier JSON et page d’accueil liée), compteurs mis à jour (3 restent). `sw.js` passe à `bac-s2-v532`.
+- Restent : anglais L-AR 2023 ordinaire (2023GL41NA0147), littérature arabe L-AR (2023GL46NA0152) et LA/S1A-S2A (2023GLS38NA0144).
