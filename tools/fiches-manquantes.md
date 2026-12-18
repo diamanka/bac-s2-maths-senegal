@@ -12,7 +12,7 @@ Source des chapitres : sujets de bac publiés (1997 à 2026 selon disponibilité
 | Étude de fonctions : asymptotes et branches infinies | fait (en ligne après déploiement) | fiches/revision/maths/chapitre-l-etude-fonctions-asymptotes.html |
 | Dérivabilité, tangentes, sens de variation | fait (en ligne après déploiement) | fiches/revision/maths/chapitre-l-derivabilite-tangente.html |
 | Ajustement linéaire (droite de régression, corrélation) | fait (en ligne après déploiement) | fiches/revision/maths/chapitre-l-ajustement-lineaire.html |
-| Inéquations et signes ; polynômes (Hörner) | à faire | — |
+| Inéquations et signes ; polynômes (Hörner) | fait (en ligne après déploiement) | fiches/revision/maths/chapitre-l-inequations-polynomes.html |
 | Dénombrement | à vérifier dans les sujets | — |
 | Exponentielle (rappel) | à vérifier | — |
 

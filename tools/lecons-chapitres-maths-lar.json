@@ -936,6 +936,63 @@
      "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
     }
    ]
+  },
+  {
+   "id": "l-inequations-polynomes",
+   "titre": "Inéquations et polynômes : factoriser et étudier le signe",
+   "objectif": "Factoriser un polynôme en connaissant une racine, dresser le tableau de signes, puis résoudre une inéquation rationnelle.",
+   "series": [
+    "l1",
+    "l2",
+    "la",
+    "lar"
+   ],
+   "portee": "Séries L (L1, L2, LA, LAR). Compétences attestées par les sujets de bac L ; exemples originaux.",
+   "sections": [
+    {
+     "titre": "Factoriser avec une racine connue",
+     "paragraphes": [
+      "Si P(a) = 0, le polynôme P est divisible par (x − a) : P(x) = (x − a)·q(x), où q est de degré inférieur d’une unité. La méthode de Hörner donne directement les coefficients de q.",
+      "Pour P(x) = x³ − 2x² − 5x + 6, on a P(1) = 0. Le quotient est x² − x − 6 = (x − 3)(x + 2), donc P(x) = (x − 1)(x − 3)(x + 2)."
+     ]
+    },
+    {
+     "titre": "Tableau de signes",
+     "paragraphes": [
+      "Chaque facteur linéaire change de signe en sa racine. Le signe du produit se lit en multipliant les signes des facteurs sur chaque intervalle défini par les racines.",
+      "Pour P, les racines sont −2, 1 et 3. On trouve P(x) > 0 sur ]−2 ; 1[ ∪ ]3 ; +∞[ et P(x) < 0 sur ]−∞ ; −2[ ∪ ]1 ; 3[, avec P = 0 aux trois racines."
+     ]
+    },
+    {
+     "titre": "Inéquation rationnelle",
+     "paragraphes": [
+      "Pour résoudre un quotient (2x − 1)/(x − 4) ≥ 0, on dresse le tableau de signes du numérateur et du dénominateur. La valeur qui annule le dénominateur est exclue, même si l’inégalité est large.",
+      "Le numérateur s’annule en 1/2 (solution, car l’inégalité est large) et le dénominateur en 4 (exclue). La solution est ]−∞ ; 1/2] ∪ ]4 ; +∞[."
+     ]
+    }
+   ],
+   "exercice": "Soit P(x) = x³ − 2x² − 5x + 6. a) Vérifier que P(1) = 0 et factoriser P. b) Étudier le signe de P(x). c) Résoudre dans ℝ l’inéquation (2x − 1)/(x − 4) ≥ 0.",
+   "reponse": "a) P(1) = 1 − 2 − 5 + 6 = 0, et P(x) = (x − 1)(x − 3)(x + 2). b) P est positif sur ]−2 ; 1[ ∪ ]3 ; +∞[, négatif sur ]−∞ ; −2[ ∪ ]1 ; 3[, nul en −2, 1 et 3. c) Le quotient est positif ou nul sur ]−∞ ; 1/2] ∪ ]4 ; +∞[ ; 4 est exclu car il annule le dénominateur.",
+   "revision": {
+    "prerequis": "Identités remarquables, résolution d’une équation du second degré, tableau de signes d’une fonction affine.",
+    "au_bac": "Notez les racines de chaque facteur avant de remplir le tableau de signes ; une valeur interdite n’est jamais solution.",
+    "verifier": "Pourquoi 4 n’est-il pas solution de (2x − 1)/(x − 4) ≥ 0 ?",
+    "explication": "4 annule le dénominateur : l’expression n’est pas définie en 4. Il est donc exclu, même si l’inégalité est large."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Programme de mathématiques (séries L)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2024/07/maths-l-ar-1er-gr.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+    }
+   ]
   }
  ]
 }
