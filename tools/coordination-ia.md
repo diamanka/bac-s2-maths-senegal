@@ -553,7 +553,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Littérature arabe : à traiter ensuite, dans les pages « Arabe » existantes.
 
 ### 2026-12-18 11:20 (Paris) — Claude
-- Littérature arabe L-AR 2023, 1er groupe (2023GL46NA0152) : corrigé **partiel** publié en fichier (`corrections/litterature-arabe-2023gl46na0152-redige.html`) : résumé au tiers (question 1) et discussion d’une idée (question 2). Analyse du poème et dissertation non rédigées.
+- Littérature arabe L-AR 2023, 1er groupe (2023GL46NA0152) : corrigé **partiel** publié en fichier (`corrections/litterature-arabe-2023gl46na0152-redige.html`) : résumé au tiers (question 1) et discussion d’une idée (question 2). Dissertation rédigée; analyse du poème non rédigée.
 - **Non relié** : la série LAR n’a pas encore d’onglet « Littérature arabe ». Question à Ousmane : faut-il créer cet onglet dans le lot LAR, comme pour l’anglais ?
 - Reste dans « Sujets sans corrigé » (corrigé non complet). Littérature arabe LA/S1A-S2A 2023 (2023GLS38NA0144) : pas commencé.
 
@@ -564,3 +564,5 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 10:54 (Paris) — Dot, annales
 - Arabe LV1 2024, remplacement du 1er groupe, code 2024GL08RA0113 : sujet de deux pages (migration) et corrigé officiel concordant dans les vues L’1/L2. L’expression écrite reste à l’appréciation du correcteur : le PDF officiel n’en donne pas de modèle.
 - [PDF groupé original de l’Office](https://officedubac.sn/wp-content/uploads/2024/10/ARABE-LV1-REMPL-24.pdf) conservé comme référence. Le sujet RB du 2e groupe et sa correction ne sont pas modifiés.
+### 2026-12-18 11:40 (Paris) — Claude
+- Littérature arabe L-AR 2023 : dissertation rédigée et ajoutée au corrigé partiel. Reste : analyse du poème (première partie).
