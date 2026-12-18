@@ -1362,6 +1362,90 @@
      "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
     }
    ]
+  },
+  {
+   "id": "annuites-constantes-steg",
+   "titre": "STEG : construire un tableau d’amortissement à annuités constantes",
+   "objectif": "Calculer le versement annuel, séparer intérêts et capital remboursé, puis vérifier le capital restant dû.",
+   "series": [
+    "steg"
+   ],
+   "portee": "Approfondissement d’une compétence évaluée en maths au bac STEG : session normale 2023 et remplacement 2024, exercice 2. La leçon ne prétend pas couvrir tout le programme.",
+   "revision": {
+    "prerequis": "Savoir écrire 10 % sous la forme 0,10, calculer une somme géométrique finie et distinguer un montant initial d’un solde.",
+    "au_bac": "En 2023, l’épreuve demande de retrouver le taux à partir des écarts entre amortissements. En 2024, elle demande de calculer une annuité et de dresser le tableau.",
+    "verifier": "À taux positif et à annuité constante, la part d’intérêts augmente-t-elle ou diminue-t-elle à mesure qu’on rembourse ?",
+    "explication": "Elle diminue : le taux reste le même, mais il s’applique à un capital restant de plus en plus faible. La part consacrée au remboursement du capital augmente donc."
+   },
+   "sections": [
+    {
+     "titre": "1. Lire les données et placer les échéances",
+     "paragraphes": [
+      "On emprunte D francs CFA au départ. Le taux i est annuel, la première échéance arrive au bout d’un an et les n versements ont le même montant a. Ce montant est l’annuité. Il paie à la fois les intérêts de l’année et une partie du capital emprunté.",
+      "L’amortissement est uniquement la partie de l’annuité qui rembourse le capital. Ne l’appelle pas « mensualité » et ne le confonds pas avec l’annuité. Dans cette leçon, les paiements sont annuels, sans frais, et les soldes sont calculés juste après une échéance."
+     ]
+    },
+    {
+     "titre": "2. Retrouver le montant du versement",
+     "paragraphes": [
+      "L’égalité de valeur à la date de départ donne D = a[(1+i)⁻¹ + (1+i)⁻² + … + (1+i)⁻ⁿ]. Chaque paiement est ramené à la même date. Par la somme géométrique, a = D × i / [1 − (1+i)⁻ⁿ] pour i non nul. Si i = 0, on partage le capital en n parts égales : a = D/n.",
+      "Vérifie que le taux et le rythme des versements portent bien sur la même période. Pour un solde demandé entre deux échéances, utilise la convention de calcul des intérêts indiquée par l’énoncé ; n’applique pas d’office un taux trimestriel lorsque seul un taux annuel est fourni."
+     ]
+    },
+    {
+     "titre": "3. Construire une ligne, puis la suivante",
+     "paragraphes": [
+      "Au début de l’année j, le capital restant est Dⱼ₋₁. Calcule d’abord les intérêts Iⱼ = i × Dⱼ₋₁. La part de capital remboursée vaut Aⱼ = a − Iⱼ. Enfin, Dⱼ = Dⱼ₋₁ − Aⱼ. Ce nouveau solde sert de départ à la ligne suivante.",
+      "Exemple original : D = 21 000 F CFA, i = 10 %, n = 2. La formule donne a = 12 100 F CFA. La première année, on paie 2 100 F d’intérêts ; il reste donc 10 000 F pour amortir le capital, qui passe de 21 000 à 11 000 F. La deuxième année, on paie 1 100 F d’intérêts et on rembourse les 11 000 F restants."
+     ]
+    },
+    {
+     "titre": "4. Exploiter les amortissements et contrôler le résultat",
+     "paragraphes": [
+      "Quand on rembourse Aⱼ de capital, les intérêts de l’année suivante baissent de i × Aⱼ. Puisque l’annuité ne change pas, l’amortissement augmente d’autant : Aⱼ₊₁ = Aⱼ × (1+i). Les amortissements forment donc une suite géométrique ; les annuités, elles, restent constantes.",
+      "Les écarts consécutifs suivent la même raison : Aⱼ₊₁ − Aⱼ = i × Aⱼ. Par exemple, (A₅ − A₄)/(A₂ − A₁) = (1+i)³, car les deux écarts sont séparés par trois passages à l’amortissement suivant. On peut en déduire le taux quand ces deux écarts sont donnés et non nuls.",
+      "À la fin, vérifie que la somme des amortissements égale le capital initial et que la dernière ligne donne un solde nul, à l’arrondi près. Le total des intérêts est n × a − D. Pour éviter un écart artificiel, garde la précision pendant les calculs et arrondis seulement à l’affichage."
+     ]
+    }
+   ],
+   "figure": {
+    "type": "tableau",
+    "titre": "Exemple : deux annuités constantes de 12 100 F CFA",
+    "entetes": [
+     "Année",
+     "Intérêts (F CFA)",
+     "Capital remboursé (F CFA)",
+     "Capital restant (F CFA)"
+    ],
+    "lignes": [
+     [
+      "1",
+      "2 100",
+      "10 000",
+      "11 000"
+     ],
+     [
+      "2",
+      "1 100",
+      "11 000",
+      "0"
+     ]
+    ],
+    "legende": "Chaque ligne totalise 12 100 F CFA pour intérêts plus capital remboursé. Les intérêts baissent ; l’amortissement augmente."
+   },
+   "exercice": "Un capital de 39 600 F CFA est remboursé par deux annuités constantes. Le taux est de 20 % par an et le premier versement se fait après un an. 1. Calcule l’annuité. 2. Construis les deux lignes du tableau. 3. Calcule le total des intérêts et vérifie que le deuxième amortissement vaut 1,20 fois le premier. 4. Avec le même capital et deux échéances, quel serait le versement si le taux était nul ?",
+   "reponse": "1. a = 39 600 × 0,20 / [1 − (1,20)⁻²] = 25 920 F CFA. 2. Année 1 : intérêts 7 920 F, amortissement 18 000 F, solde 21 600 F. Année 2 : intérêts 4 320 F, amortissement 21 600 F, solde 0 F. 3. Le total des intérêts est 12 240 F ; 21 600 = 1,20 × 18 000. 4. À taux nul, chaque versement vaut 39 600 ÷ 2 = 19 800 F CFA.",
+   "references": [
+    {
+     "titre": "Office du Baccalauréat, Maths STEG 2023, 1er groupe 2023TSTEG37NA012, exercice 2 : retrouver le taux et les amortissements",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/03/EPREUVE-Maths-STEG-1ER-GR-2023.pdf#page=1"
+    },
+    {
+     "titre": "Office du Baccalauréat, Maths STEG 2024, remplacement 1er groupe 2024TSTEG37RA0112, exercice 2 : annuité et tableau",
+     "url": "https://officedubac.sn/wp-content/uploads/2024/10/maths-steg-rempl-1er-gr-2024.pdf#page=1"
+    }
+   ],
+   "navigation_groupe": "steg"
   }
  ]
 }

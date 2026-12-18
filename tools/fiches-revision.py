@@ -419,13 +419,18 @@ a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-off
         if m!=b:
             # Les leçons et fiches d'une matière L sont écrites avec la matière de base.
             continue
-        for i,f in enumerate(tout):
+        for f in tout:
             q=LECON['chemin'](m,f)
             liens=[a(q,p,f'← Fiches de {txt}')]
+            # Une série à parcours propre (par exemple Maths STEG) ne doit
+            # pas devenir le chapitre suivant d’une autre série.
+            nav_groupe=f.get('navigation_groupe')
+            parcours=[g for g in tout if g.get('navigation_groupe') == nav_groupe]
+            i=parcours.index(f)
             if i:
-                liens.append(a(q,LECON['chemin'](m,tout[i-1]),'Chapitre précédent'))
-            if i+1<len(tout):
-                liens.append(a(q,LECON['chemin'](m,tout[i+1]),'Chapitre suivant'))
+                liens.append(a(q,LECON['chemin'](m,parcours[i-1]),'Chapitre précédent'))
+            if i+1<len(parcours):
+                liens.append(a(q,LECON['chemin'](m,parcours[i+1]),'Chapitre suivant'))
             style_lecon=f'<link rel="stylesheet" href="{escape(url(q,"fiches-lecons.css?v=2"))}">'
             nav_lecon='<nav class="lc-nav" aria-label="Navigation des leçons">'+''.join(liens)+'</nav>'
             titre_scope='Épreuves et exemples de référence : ' if m in MATIERES_PARTAGEES else 'Parcours : '
