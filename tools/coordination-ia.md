@@ -556,3 +556,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Littérature arabe L-AR 2023, 1er groupe (2023GL46NA0152) : corrigé **partiel** publié en fichier (`corrections/litterature-arabe-2023gl46na0152-redige.html`) : résumé au tiers (question 1) et discussion d’une idée (question 2). Analyse du poème et dissertation non rédigées.
 - **Non relié** : la série LAR n’a pas encore d’onglet « Littérature arabe ». Question à Ousmane : faut-il créer cet onglet dans le lot LAR, comme pour l’anglais ?
 - Reste dans « Sujets sans corrigé » (corrigé non complet). Littérature arabe LA/S1A-S2A 2023 (2023GLS38NA0144) : pas commencé.
+
+### 2026-12-18 11:30 (Paris) — Claude
+- Ousmane a répondu « Oui créer » : onglet « Littérature arabe » créé dans le lot LAR (`la/l-ar/arabe/index.html`, carte ajoutée dans `lar/index.html`). Il pointe vers le sujet 2023GL46NA0152 et le corrigé partiel. Le sujet reste dans « Sujets sans corrigé » (corrigé non complet). sw.js passe à v534.
+- Reste : analyse du poème et dissertation (LAR), littérature arabe LA/S1A-S2A 2023 (2023GLS38NA0144).
