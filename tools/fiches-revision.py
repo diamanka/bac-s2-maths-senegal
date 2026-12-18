@@ -123,6 +123,9 @@ def lecons_page(p,mat):
 
 def cartes(p,mat,fiches,url,matlabel):
     matlabel=avec_libelles(matlabel)
+    # S3 et S1A–S2A suivent S1 en maths et en sciences physiques : seules les fiches de S1 (étalées par
+    # `complements`) sont proposées ; les anciennes fiches générales de ces séries sont retirées.
+    if serie_page(p) in ('s3','s1a','s1a-s2a') and mat in ('maths','physique'):return ''
     m=vue(p,mat); b=base_de(m)
     detaillees=''.join(carte(p,LECON['chemin'](b,f),f['titre'],
                         sous_titre_lecon(f,m,matlabel),url,i,'📖')
@@ -240,7 +243,8 @@ def inserer(h,p,mat,fiches,url,matlabel):
                  for d,_ in EXISTANTES.get(mat_index,()))
         ajoute=not deja
         if deja:plus=''
-    if not chapitres and not (ajoute and plus):return h
+    forcer=bool(plus) and serie_page(p) in ('s3','s1a','s1a-s2a') and mat_index in ('maths','physique')
+    if not chapitres and not (ajoute and plus) and not forcer:return h
     if ajoute:
         if mat_index=='maths':
             # Remplacer l'ancien lien texte par la carte, sans doublon.
@@ -257,7 +261,7 @@ def inserer(h,p,mat,fiches,url,matlabel):
         html_cards=json.dumps(chapitres,ensure_ascii=False).replace('</','<\\/')
         return h.replace('+FC.map(', '+'+debut_js+html_cards+'+'+fin_js+'FC.map(',1)
     texte=('<p class="hint">Choisissez une leçon par chapitre ou une fiche de synthèse.</p>'
-           if lecons_page(p,mat) else
+           if lecons_page(p,mat) and not forcer else
            '<p class="hint">Choisissez une fiche : l’essentiel, une méthode et un exercice corrigé.</p>')
     panneau=r'<(?:div|section)\b[^>]*\bid="(?:pt-panel|pt-fic)"[^>]*>'
     pm=re.search(panneau,h); ancien=re.search(r'<button\b[^>]*\bid="(?:pt-fic|bt-fic)"',h)

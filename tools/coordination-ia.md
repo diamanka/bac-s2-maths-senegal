@@ -772,3 +772,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Onglet « Fiches de révision » de sciences physiques sur S3 et S1A–S2A : les 15 fiches (Chimie puis Physique, avec matière et chapitre) sont étalées directement (`tools/fiches-revision.py`, `complements`).
 - S1A–S2A : `s1a-s2a/index.html` n’affichait que la civilisation arabo-islamique ; c’est maintenant un menu de dix matières (maths, sciences physiques, SVT en tête) ; tuile et recherche de l’accueil mises à jour ; le générateur ne l’écrase plus.
 - Test en copie propre : exit 0.
+
+### 2026-12-18 19:40 (Paris) — Claude, S3 et S1A–S2A : retrait des anciennes fiches générales
+- Consigne d’Ousmane : sur S3, puis sur S1A, retirer en maths et en sciences physiques les fiches qui existaient avant l’import depuis S1 (fiches générales « Sciences physiques » et leçons détaillées, fiches générales de maths) ; ne garder que les fiches de S1.
+- `tools/fiches-revision.py` (`cartes`, `inserer`) : pour S3 et S1A–S2A, plus de fiches générales ni de leçons détaillées en maths et en sciences physiques ; restent les fiches de S1 étalées (maths : 9 fiches S1 ; physique : 15 fiches, Chimie puis Physique). S1A–S2A garde en maths la carte « Mathématiques S2 et S2A : fiches par chapitre » (S2A suit le programme de S2).
+- L’onglet Exercices de ces pages n’a pas été modifié.
+- Test en copie propre : exit 0.
