@@ -133,7 +133,7 @@ def cartes(p,mat,fiches,url,matlabel):
     if ALIASES.get(mat,mat) in MATIERES_PARTAGEES:return ''
     # Mathématiques L'1/L2 (demande d'Ousmane, 19/12) : pas de cartes éparses dans
     # l'onglet Fiches, l'entrée mène directement à l'index des fiches des séries L,
-    # qui regroupe aussi les leçons détaillées par chapitre.
+    # sans les cartes « Leçon détaillée » répétées (demande d'Ousmane, 19/12).
     if mat=='maths' and serie_page(p) in ('l1','l2'):return ''
     m=vue(p,mat); b=base_de(m)
     detaillees=''.join(carte(p,LECON['chemin'](b,f),f['titre'],
@@ -299,6 +299,9 @@ def inserer(h,p,mat,fiches,url,matlabel):
                      'style="display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none">Fiches de révision</a>')
         h,n=re.subn(r'<(?:button|a)\b[^>]*\bid="pt-fic"[^>]*>.*?</(?:button|a)>',lien_fiches,h,count=1,flags=re.S)
         assert n==1,(p,'onglet fiches maths L introuvable')
+        # Ne pas continuer : le panneau et le bouton d'onglet génériques
+        # réinjecteraient un second onglet « Fiches de révision » à côté du lien.
+        return re.sub(r'<body(?: class="matiere-modele")?>',lambda x:marque(ressources(p,url))+x[0],h,count=1)
     h=re.sub(r'<body(?: class="matiere-modele")?>',lambda x:marque(ressources(p,url))+x[0],h,count=1)
     debut_js='/* début cartes révision */'
     fin_js='/* fin cartes révision */'
