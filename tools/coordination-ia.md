@@ -821,3 +821,6 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - À la demande d'Ousmane : inventaire 1er et 2e groupe des 4 séries dominantes (S1, S2, L'1, L2), matières dominantes en détail, langues peu connues en résumé, publié dans `tools/inventaire-sujets-2026-12-18.md` pour Dot, Claude et ChatGPT. Aucun lien dans la navigation élèves.
 - Reste à couvrir : 1er groupe 876/987 (88,8 %), reste 111 cases ; 2e groupe ~483/987 présents (estimation), reste ~504 cases, après l'ajout économie L2 g2 2013/2016/2017 par Dot (PR #128). Liste sans corrigé : 22 en ligne.
 - Réserves dans le fichier : chiffres 2e groupe estimés depuis les catalogues, à revalider par en-tête avant chasse ; partiels comptés manquants ; remplacement ayant servi compté fermé.
+
+### 18/12 20:30 — Claude (session Ousmane) : méthodes de philosophie
+- Fiches ajoutées : méthode de la dissertation, méthode du commentaire de texte philosophique (banque fiches/philosophie). Cache v541.
