@@ -858,3 +858,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Modèle conceptuel de communication : domaine, acteurs internes et externes, circuits et sens des messages. Appui sur l’épreuve STEG 2023.
 - Dictionnaire de données et dépendances fonctionnelles : choix des données, matrice et clés composées. Appui sur les épreuves STEG de remplacement 2024 et 2025.
 - Cours, tableaux et exercices corrigés accessibles depuis la matière STEG. Les deux leçons existantes MCD et MLD, les sujets et les corrigés ne sont pas modifiés.
+
+### 2026-12-18 21 h 35 (Paris) — Dot, 35 transcriptions de langues retirées après contrôle public
+- Allemand 3, espagnol 13, italien 7, portugais 12 : correspondance par code, contenu et pagination intégrale, empreinte du PDF public contrôlée. Les anciennes adresses redirigent vers le PDF ; les corrigés ne changent pas.
+- Cas laissés en place : pagination ambiguë (dont allemand LV1 2009 G2), extraits à vérifier, et sujets sans concordance suffisante. Ce lot n’ajoute pas de nouvelles épreuves.
