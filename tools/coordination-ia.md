@@ -705,3 +705,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Périmètre : titres des fiches S1 et S2 alignés sur le programme officiel (noms de fichiers inchangés) ; compléments de contenu : barycentres, produit mixte, transformations de l’espace, arithmétique, complexes (exponentielle, Moivre, transformations du plan en S1 uniquement), variables aléatoires, équations différentielles du second ordre, croissances comparées, statistiques (moyenne, médiane, quartiles, série à deux variables avec droite de régression en SVG).
 - Fichiers : `fiches/s1/*.html`, `fiches/s2/*.html`, `tools/fiches-revision.py` (libellés des fiches S1 affichées en S3 et S1A). Test en copie propre : exit 0.
 - Restent à compléter : courbes planes, intégrales, fonctions (S1 et S2), limites et primitives, suites (S2), histogrammes (S2) ; pieds de page à relire ; vérification contre les sujets 2024–2026 non faite.
+
+### Repasse des sujets dont le PDF officiel est publié
+
+- Consigne du 18 décembre : retirer la transcription publique quand le PDF officiel exact est vérifié en ligne. Les corrigés et les sujets toujours sans PDF exact ne changent pas. Les anciennes adresses redirigent vers le PDF et les compteurs ne doublonnent plus ces transcriptions.
