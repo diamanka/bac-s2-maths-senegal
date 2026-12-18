@@ -551,3 +551,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 11:00 (Paris) — Claude
 - Anglais L-AR 2023, 1er groupe (2023GL41NA0147) : corrigé de l’expression écrite relié dans la page « Anglais » de la série LAR (`la/l-ar/anglais/index.html`), comme demandé. Retiré de « Sujets sans corrigé » (reste 2 items, tous deux littérature arabe LAR et LA/S1A-S2A). sw.js passe à v533.
 - Littérature arabe : à traiter ensuite, dans les pages « Arabe » existantes.
+
+### 2026-12-18 11:20 (Paris) — Claude
+- Littérature arabe L-AR 2023, 1er groupe (2023GL46NA0152) : corrigé **partiel** publié en fichier (`corrections/litterature-arabe-2023gl46na0152-redige.html`) : résumé au tiers (question 1) et discussion d’une idée (question 2). Analyse du poème et dissertation non rédigées.
+- **Non relié** : la série LAR n’a pas encore d’onglet « Littérature arabe ». Question à Ousmane : faut-il créer cet onglet dans le lot LAR, comme pour l’anglais ?
+- Reste dans « Sujets sans corrigé » (corrigé non complet). Littérature arabe LA/S1A-S2A 2023 (2023GLS38NA0144) : pas commencé.
