@@ -1,6 +1,6 @@
 """Fiches de révision : données éditoriales et pages statiques, sans toucher aux annales."""
 import json,re,runpy
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -147,6 +147,18 @@ def complements(p,mat,url):
         etales=''.join(carte(p,f'fiches/s1/{f}.html',t,'Fiche · Série S1, même programme',url,i,ico)
                        for i,(f,t,ico) in enumerate(S1_FICHES)
                        if Path(f'fiches/s1/{f}.html').is_file())
+    # S3 et S1A–S2A partagent le programme de sciences physiques de S1/S2 : les fiches
+    # (chimie d'abord, puis physique) sont étalées directement, avec matière et chapitre.
+    if mat=='physique' and serie in {'s3','s1a','s1a-s2a'} and Path('fiches/physique-s1/index.html').is_file():
+        idx=Path('fiches/physique-s1/index.html').read_text(encoding='utf-8')
+        etales_ph=''
+        n=0
+        for m in re.finditer(r'<a class="card" href="([^"]+\.html)"[^>]*><span class="ico">[^<]*</span><b>([^<]+)</b><small>([^<]+)</small>',idx):
+            href,titre,sous=m.groups()
+            if not Path('fiches/physique-s1/'+href).is_file():continue
+            etales_ph+=carte(p,f'fiches/physique-s1/{href}',unescape(titre),unescape(sous),url,n,'⚗️' if 'Chimie' in sous else '⚛️')
+            n+=1
+        if etales_ph:return etales_ph
     # Bac commun S2–S2A–S4–S5 : complexes et probabilités (2024),
     # logarithme et exponentielle (2025). Ne pas assimiler tous les cours.
     if mat=='maths' and serie in {'s4','s5','s4-s5'}:

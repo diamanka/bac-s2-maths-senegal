@@ -764,3 +764,11 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 19:06 (Paris) — Dot, archives : sciences physiques S1–S1A–S3 2024
 - Premier groupe de remplacement, code du sujet `2024GS18RA0123`. Corrigé de huit pages publié par l’Office du Bac, recoupé avec les cinq exercices du sujet. Le corrigé rédigé par notre équipe reste en complément.
 - Ne pas confondre avec `2024GS18NA0123` (session normale, 1er groupe) ni avec `2024G18-27RB0128` (remplacement, 2e groupe). Aucun changement aux fiches de cours ni à ces deux autres épreuves.
+
+### 2026-12-18 19:25 (Paris) — Claude, S3 : mêmes sujets et corrigés que S1 (maths, sciences physiques) ; S1A–S2A
+- Consigne d’Ousmane : S3 a les mêmes mathématiques et les mêmes sciences physiques que S1 ; tout ce que S1 publie doit aussi apparaître sur S3.
+- `tools/synchroniser-annales.py` (avant la construction des pages) : pour `maths` et `physique`, chaque épreuve, scan ou corrigé de S1 absent de S3 y est repris (sans doublon, comparé par empreinte). Maths S3 : 15 → 43 épreuves (comme S1). Sciences physiques : corrigés rédigés 2015 et 2026 (1er groupe) ajoutés.
+- Ce contrôle d’appartenance à S3 ne repose plus sur la série imprimée pour ces deux matières : à revoir si un sujet S1 ancien se révélait ne pas concerner S3.
+- Onglet « Fiches de révision » de sciences physiques sur S3 et S1A–S2A : les 15 fiches (Chimie puis Physique, avec matière et chapitre) sont étalées directement (`tools/fiches-revision.py`, `complements`).
+- S1A–S2A : `s1a-s2a/index.html` n’affichait que la civilisation arabo-islamique ; c’est maintenant un menu de dix matières (maths, sciences physiques, SVT en tête) ; tuile et recherche de l’accueil mises à jour ; le générateur ne l’écrase plus.
+- Test en copie propre : exit 0.

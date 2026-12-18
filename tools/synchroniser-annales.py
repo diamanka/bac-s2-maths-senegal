@@ -1581,6 +1581,26 @@ def main():
     if decouverts:
         print(f'Corrigés rédigés découverts automatiquement : {decouverts}')
 
+    # Consigne d’Ousmane (2026-12-18) : S3 a les mêmes sujets et corrigés que S1 en
+    # mathématiques et en sciences physiques. Tout ce que S1 publie est donc repris sur S3.
+    import copy
+    def cle_partage(e):
+        sujet=e.get('s') or e.get('scan')
+        return (e['y'],e['g'],canon(sujet) if sujet in meta else sujet)
+    for m_ in ('maths','physique'):
+        for source,cible in ((records,records),(scans,scans)):
+            deja={cle_partage(e):e for e in cible.get(('s3',m_),[])}
+            for e in source.get(('s1',m_),[]):
+                k_=cle_partage(e)
+                if k_ in deja:
+                    t=deja[k_]
+                    for champ in ('c','cl','cn','aide','scan_c','imgs'):
+                        if e.get(champ) and not t.get(champ):t[champ]=copy.deepcopy(e[champ])
+                    for d_ in e.get('documents',()):
+                        if d_ not in t.setdefault('documents',[]):t['documents'].append(copy.deepcopy(d_))
+                else:
+                    cible[('s3',m_)].append(copy.deepcopy(e))
+                    deja[k_]=cible[('s3',m_)][-1]
     for k in set(records)|set(scans):
         both=sorted(records.get(k,[])+scans.get(k,[]),key=lambda e:(-e['y'],e['g'],e.get('code','')))
         if not both: continue
