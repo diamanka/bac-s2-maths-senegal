@@ -978,7 +978,11 @@ def main():
             nettoyes=[e for e in eligibles if e['s']==propre]
             if len(nettoyes)>1 or len(combines)>1 or any(e.get('scan') or e.get('corrige_images') for e in eligibles): continue
             main=(nettoyes or combines)[0]
-            main['s']=propre
+            # Un extrait de lecture conserve l'identité de son PDF source :
+            # les corrigés restent rattachés au même sujet et le compteur ne
+            # comptabilise pas deux fois l'original et sa première page.
+            extrait_lecture = r.get('extrait_lecture') is True
+            main['s']=complet if extrait_lecture else propre
             main.setdefault('code',r['code'])
             docs=main.setdefault('documents',[])
             def garder(doc):
@@ -1001,6 +1005,8 @@ def main():
                 for other in e.get('alternatives',()):
                     if other not in main.setdefault('alternatives',[]): main['alternatives'].append(other)
                 es.remove(e)
+            if extrait_lecture:
+                main['sujet_extrait'] = propre
             if (redige := r.get('corrige_redige_pdf')):
                 assert main.get('c') == redige, (serie, r['code'], main.get('c'))
                 main['aide'] = 'Corrigé rédigé (non officiel)'
