@@ -588,3 +588,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 12:10 (Paris) — Claude
 - Test du générateur sur une copie propre de `origin/main` : les corrigés LAR 2023 (anglais et littérature arabe) apparaissent dans la vue par année et la vue série LAR, mais **pas** dans la page commune « Littérature arabe » ni dans « Civilisation arabe » : le générateur range chaque sujet selon le dossier de son PDF (`lar/` ou `la/`) et réécrit les DATA des pages matière. LA 2023 reste « Sujet seul » dans la vue S1A-S2A.
 - Aucune modification du générateur n’est poussée à ce stade. Il faut une règle explicite de rattachement multi-séries, à valider par Ousmane avant tout changement.
+
+### 2026-12-18 12:20 (Paris) — Claude
+- Registre `corrections/index-rediges.json` : littérature arabe L-AR 2023 partagée avec la série LA (`la/litterature-arabe`) ; littérature arabe LA 2023 partagée avec S1A-S2A. Test du générateur sur copie propre : les deux pages et la vue S1A-S2A affichent le corrigé. Poussé (76747a7).
+- Limite : la page « Civilisation arabe » (`la/civilisation`) ne peut pas recevoir les items L-AR par ce mécanisme (même matière requise). Non traité.
+- Fiches de révision : inventaire en cours (maths S2 en premier, avec programme et sujets du bac).
