@@ -717,3 +717,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 18:05 (Paris) — Claude, fiche S2 « Nombres complexes »
 - Périmètre : retrait de la section « Géométrie et similitudes » (rapport de complexes pour les triangles, ensembles de points, barycentre) de la fiche S2, conformément à la consigne : pas de géométrie du plan en S2.
 - Fichier : `fiches/s2/complexes.html`. Test en copie propre : exit 0.
+
+### 2026-12-18 18:12 (Paris) — Claude, fiches S2 limites-primitives et suites
+- Périmètre : ajout de la continuité (théorème des valeurs intermédiaires, exemple chiffré), des primitives d’une fonction continue (figure), et du sens de variation d’une suite (méthode et exemple). Les autres fiches S2 déjà complètes ne sont pas modifiées.
+- Fichiers : `fiches/s2/limites-primitives.html`, `fiches/s2/suites.html`. Test en copie propre : exit 0.
