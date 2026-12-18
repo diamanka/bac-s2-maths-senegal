@@ -62,7 +62,9 @@ def appliquer(records, regles, racine=Path('.')):
             e['aide'] = f'Canevas officiel (PDF, {pages})' if pages else 'Corrigé officiel (PDF)'
             for champ in ('cl','cn','corrige_partiel'):
                 e.pop(champ, None)
-            doc = {'href':r['corrige_redige'], 'label':'Corrigé rédigé non officiel (complément)'}
+            libelle = ('Autre proposition de corrigé (PDF, complément)' if r.get('autre_proposition_pdf')
+                       else 'Corrigé rédigé non officiel (complément)')
+            doc = {'href':r['corrige_redige'], 'label':libelle}
         if not any(d.get('href') == doc['href'] for d in e.setdefault('documents',[])):
             e['documents'].append(doc)
 

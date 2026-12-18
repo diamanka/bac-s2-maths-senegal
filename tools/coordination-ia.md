@@ -726,3 +726,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Périmètre : fiche S2 « Suites » (représentation en escalier de uₙ₊₁ = 0,5 uₙ + 1, avec figure) ; fiche S2 « Limites et primitives » (aire sous la courbe de x² entre 0 et 2 = F(2) − F(0) = 8/3, avec figure) ; fiche S1 « Géométrie de l’espace » (nouvelle section « La sphère » : équation, sphère de diamètre [AB], section par un plan, plan tangent, deux exemples calculés, figure).
 - Fichiers : `fiches/s2/suites.html`, `fiches/s2/limites-primitives.html`, `fiches/s1/geometrie-espace.html`. Test en copie propre : exit 0.
 - Restent : relire les fiches S1 et S2 les plus enrichies ; vérification contre les sujets 2024–2026 non faite.
+
+### Français LA 2026, deuxième groupe
+
+- Sujet 2026GL36NB0142, texte de René Maran : grille détaillée publiée par l’Office du Bac (pages 2 et 3 du document source) mise en premier. La proposition déjà publiée reste accessible en complément ; le sujet séparé ne change pas.
