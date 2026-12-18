@@ -778,3 +778,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - `tools/fiches-revision.py` (`cartes`, `inserer`) : pour S3 et S1A–S2A, plus de fiches générales ni de leçons détaillées en maths et en sciences physiques ; restent les fiches de S1 étalées (maths : 9 fiches S1 ; physique : 15 fiches, Chimie puis Physique). S1A–S2A garde en maths la carte « Mathématiques S2 et S2A : fiches par chapitre » (S2A suit le programme de S2).
 - L’onglet Exercices de ces pages n’a pas été modifié.
 - Test en copie propre : exit 0.
+
+## 2026-12-18 19:50 — Claude (chat Ousmane) — S3 / S1A : libellés, exercices, liens, cache
+- Onglet Exercices de S3 et S1A–S2A (maths, physique) : retrait des anciens exercices généraux (carte unique « Même programme que S1 » vers les exercices S1).
+- Libellé des fiches étalées : « Série S3, même programme que S1 ».
+- S3 maths : les liens des scans ouvrent `sujets.html?ser=s3` (alias de S1 dans le lecteur, retour vers la matière S3).
+- sw.js : cache v536 pour forcer le rafraîchissement.

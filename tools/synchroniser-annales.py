@@ -1601,6 +1601,8 @@ def main():
                 else:
                     cible[('s3',m_)].append(copy.deepcopy(e))
                     deja[k_]=cible[('s3',m_)][-1]
+    for e in scans.get(('s3','maths'),[]):
+        if e.get('scan'):e['scan']=e['scan'].replace('ser=s1','ser=s3')
     for k in set(records)|set(scans):
         both=sorted(records.get(k,[])+scans.get(k,[]),key=lambda e:(-e['y'],e['g'],e.get('code','')))
         if not both: continue

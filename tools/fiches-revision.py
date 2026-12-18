@@ -147,7 +147,7 @@ def complements(p,mat,url):
     # S3 et S1A suivent le programme de S1 : ses fiches sont étalées directement, sans onglet S1.
     etales=''
     if mat=='maths' and serie in {'s3','s1a','s1a-s2a'}:
-        etales=''.join(carte(p,f'fiches/s1/{f}.html',t,'Fiche · Série S1, même programme',url,i,ico)
+        etales=''.join(carte(p,f'fiches/s1/{f}.html',t,'Fiche · Série '+serie_page(p).upper()+', même programme que S1',url,i,ico)
                        for i,(f,t,ico) in enumerate(S1_FICHES)
                        if Path(f'fiches/s1/{f}.html').is_file())
     # S3 et S1A–S2A partagent le programme de sciences physiques de S1/S2 : les fiches
@@ -187,6 +187,12 @@ def entete_exercices():
 def entrainement(p,mat,fiches,url):
     m=vue(p,mat); b=base_de(m)
     cards=[]
+    if serie_page(p) in ('s3','s1a','s1a-s2a') and ALIASES.get(m,m) in ('maths','physique'):
+        # Plus d'exercices généraux : renvoi vers les exercices de S1 (même programme).
+        cible=url(p,f"annales-par-serie/s1/{ALIASES.get(m,m)}/index.html")+'#exercices'
+        return ('<div class="ex-grid"><article class="ex-card"><span class="ex-badge">Même programme que S1</span>'
+                '<h3>Exercices corrigés</h3><p>Les exercices de cette matière sont ceux de la série S1 (même programme).</p>'
+                f'<p><a href="{escape(cible)}">Ouvrir les exercices</a></p></article></div>')
     for i,f in enumerate(fiches.get(b,()),1):
         if not visible(p,m,f): continue
         fiche=url(p,f'fiches/revision/{b}/fiche-{i}.html')
