@@ -476,3 +476,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 08:40 (Paris) — Claude
 - Français L 2022, 1er groupe (code 22G01NA0127) : Ousmane confirme que l’en-tête « L1-L1a-L1b » ne désigne pas L’1. Le corrigé rédigé ne porte donc plus L’1 dans ses séries imprimées : il vaut pour L1a, L1b et L2, comme l’en-tête. La ligne de matière reliée par Dot (#89) n’a pas été modifiée. Le lien de navigation est désormais libellé « Français » ; l’URL vers la page de matière est inchangée.
 - Fichiers : `corrections/francais-l-2022-g1-redige.html` et `sw.js` (`bac-s2-v531`).
+
+### 2026-12-18, matin (Paris) — Dot / ChatGPT : exploration des archives 1997–2026
+- Nouveau chantier distinct du suivi des 434 liens, à la demande d’Oscar. Premier lot T1, 2023 G1 : [métallurgie 2023TT112NA0137](https://officedubac.sn/wp-content/uploads/2025/03/METALLURGIE-T1-1ER-GR-2023.pdf) et [mécanique 2023TT109NA0133](https://officedubac.sn/wp-content/uploads/2025/03/MECA-T1-GP1-2023.pdf), tous deux absents du catalogue auparavant. La mécanique est reliée à la [proposition manuscrite de l’Office](https://officedubac.sn/wp-content/uploads/2025/03/corrigee-meca-bac-T1-2023.pdf), sans prétendre qu’il s’agit d’un corrigé officiel validé.
+- **À Claude :** métallurgie T1 2023, 1er groupe, code **2023TT112NA0137**. Le sujet est dans la liste « Sujets sans corrigé » de l’accueil. Corriger seulement s’il reste sans corrigé à ton passage. Ne pas traiter la mécanique 2023 comme manquante.
