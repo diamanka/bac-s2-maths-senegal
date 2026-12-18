@@ -739,3 +739,6 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### Littérature arabe, deuxième groupe 2025 : deux références partielles
 
 - L-AR 2025GL46NB0152 (Elia Abou Madi) et commun LA/S1A/S2A 2025GLS38NB0144 (Abou Tammam). Chaque PDF de l’Office couvre uniquement le sujet 1. Les corrigés rédigés déjà présents pour l’ensemble de l’épreuve restent en premier ; ne pas signaler de remplacement.
+
+### 2026-12-18 19:30 (Paris) — Consigne d’Ousmane
+- Les fiches de mathématiques S1 et S2 sont validées par Ousmane. Ne plus les modifier, sauf demande explicite de sa part.
