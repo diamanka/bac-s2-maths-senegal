@@ -164,6 +164,193 @@
           "url": "https://officedubac.sn/wp-content/uploads/2025/10/Informatique-R-2025.pdf#page=1"
         }
       ]
+    },
+    {
+      "id": "modele-conceptuel-de-communication",
+      "titre": "STEG — Représenter les échanges d’un service avec un MCC",
+      "objectif": "Délimiter un domaine, distinguer acteurs internes et externes, et représenter les messages dans le bon sens.",
+      "series": [
+        "steg"
+      ],
+      "portee": "Approfondissement d’une compétence observée à l’épreuve d’informatique de gestion du bac STEG 2023, exercice 2. La leçon ne prétend pas couvrir tout le programme.",
+      "sections": [
+        {
+          "titre": "1. Choisir le domaine et sa frontière",
+          "paragraphes": [
+            "Le domaine étudié est l’activité décrite par l’énoncé, pas forcément l’entreprise entière. Énonce-le en une phrase : « traiter les demandes de prêt de matériel de la médiathèque ». Ne retiens que les échanges utiles à cette activité.",
+            "Un acteur est un rôle qui émet ou reçoit un message. Il est interne s’il appartient au domaine que tu viens de délimiter ; externe s’il échange avec lui sans en faire partie. Un technicien peut appartenir à l’établissement mais être externe à une activité particulière. Fais ton choix à partir du texte et indique la frontière retenue."
+          ]
+        },
+        {
+          "titre": "2. Nommer, orienter et vérifier chaque flux",
+          "paragraphes": [
+            "Un flux est le message qui circule : demande signée, avis, confirmation ou certificat. Pour chaque échange, écris « émetteur → destinataire : nom du message ». L’exposition « le demandeur reçoit l’avis envoyé par le secrétariat » donne secrétariat → demandeur : avis. La flèche ne suit pas l’ordre des mots, mais le mouvement de l’information.",
+            "Le modèle conceptuel de communication (MCC) représente qui échange quoi. Il ne dessine pas les colonnes d’une base de données : c’est un autre problème. S’il est utile de numéroter les flèches pour suivre le récit, garde une flèche distincte pour chaque message. Si une procédure peut suivre plusieurs branches, n’invente pas d’échange absent du sujet."
+          ]
+        },
+        {
+          "titre": "3. Exemple travaillé : une demande de prêt",
+          "paragraphes": [
+            "Domaine : traitement des prêts de matériel par le service de la médiathèque. Acteurs internes : accueil et responsable du matériel. Acteur externe : enseignant demandeur. Lorsque l’enseignant dépose une demande, l’accueil la transmet au responsable, qui rend son avis à l’accueil. L’accueil communique enfin la décision à l’enseignant.",
+            "Ce récit donne quatre messages, pas trois. La demande s’échange d’abord de l’enseignant vers l’accueil, puis de l’accueil vers le responsable. Certaines flèches reviennent ensuite en sens inverse, mais avec un contenu différent : avis, puis décision. Même si la remise physique du matériel est possible, elle n’est pas demandée ici.",
+            "Sur la copie, dessine un grand cadre pour le service. Place « Accueil » et « Responsable du matériel » dedans, « Enseignant » à gauche, dehors. Trace les quatre flèches du tableau. Pour deux messages qui relient les mêmes acteurs en sens inverse, garde deux traits séparés et écris un nom le long de chacun."
+          ]
+        },
+        {
+          "titre": "4. Décider si un échange entre acteurs externes est pertinent",
+          "paragraphes": [
+            "Un échange n’est pas à écarter seulement parce que ses deux acteurs sont externes. Demande-toi s’il est décrit et s’il fait partie de la procédure étudiée. Explique la convention retenue : dans un modèle des échanges de la procédure, tu peux montrer un flux externe–externe qui déclenche la suite ; dans une vue limitée aux échanges du service, note-le comme contexte plutôt que de déplacer arbitrairement un acteur à l’intérieur.",
+            "Application : une candidate obtient d’une entreprise une attestation avant de transmettre son dossier à l’école. Si le domaine est le traitement des dossiers par l’école, la candidate et l’entreprise restent externes ; le secrétariat de l’école est interne. L’attestation peut expliquer le déclenchement de la démarche, mais sa flèche d’origine va de l’entreprise à la candidate, jamais au secrétariat si le texte ne le dit pas."
+          ]
+        },
+        {
+          "titre": "5. Relire le modèle comme une copie de bac",
+          "paragraphes": [
+            "Entoure la frontière et vérifie que chaque acteur a au moins un échange. Relis chaque flèche à voix basse : « qui envoie quoi à qui ? ». Deux acteurs ne sont pas un seul rectangle parce qu’ils sont tous les deux internes : leurs rôles et leurs messages peuvent différer.",
+            "Quand une réponse est envoyée au demandeur par un intermédiaire, ne remplace pas deux flux par un seul. Si l’énoncé te demande seulement un MCC, une notation claire avec frontière, acteurs, flèches et noms suffit ; n’ajoute pas de cardinalités de modèle conceptuel de données."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "tableau",
+        "titre": "Prêt de matériel : quatre messages à dessiner",
+        "entetes": [
+          "N°",
+          "Émetteur",
+          "Message",
+          "Destinataire"
+        ],
+        "lignes": [
+          [
+            "1",
+            "Enseignant",
+            "Demande de prêt",
+            "Accueil"
+          ],
+          [
+            "2",
+            "Accueil",
+            "Demande transmise",
+            "Responsable"
+          ],
+          [
+            "3",
+            "Responsable",
+            "Avis sur le prêt",
+            "Accueil"
+          ],
+          [
+            "4",
+            "Accueil",
+            "Décision",
+            "Enseignant"
+          ]
+        ],
+        "legende": "Encadre l’accueil et le responsable à l’intérieur du domaine. L’enseignant est à l’extérieur. Sur le schéma, lis la flèche de l’émetteur vers le destinataire."
+      },
+      "exercice": "Domaine : gérer les inscriptions d’une maison de quartier. Une habitante transmet sa demande à l’accueil. L’accueil demande au responsable des ateliers s’il reste une place ; le responsable lui envoie son avis. Si l’avis est positif, l’accueil confirme l’inscription à l’habitante et envoie un avis de paiement à la caisse municipale, qui est extérieure au domaine. 1. Classe les acteurs. 2. Représente et nomme chaque flux. 3. Quels flux ne sont déclenchés que si l’avis est positif ?",
+      "reponse": "1. Internes : accueil et responsable des ateliers. Externes : habitante et caisse municipale. 2. Habitante → accueil : demande d’inscription ; accueil → responsable : question sur la disponibilité ; responsable → accueil : avis ; accueil → habitante : confirmation ; accueil → caisse municipale : avis de paiement. 3. Les deux derniers flux sont conditionnels. On ne dessine pas de règlement en retour, car le texte n’en mentionne pas.",
+      "references": [
+        {
+          "titre": "Office du Baccalauréat, Informatique de gestion STEG 2023, 1er groupe 2023TSTEG10NA0115, exercice 2 : domaine, acteurs et modèle conceptuel de communication",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/03/EPREUVE-Informatique-STEG-1ER-GR-2023.pdf#page=1"
+        }
+      ],
+      "revision": {
+        "prerequis": "Savoir repérer un émetteur et un destinataire dans une phrase.",
+        "au_bac": "L’exercice 2 de 2023 demande successivement le domaine, la classification des acteurs et le MCC. Préparer ces trois réponses séparément.",
+        "verifier": "Une responsable envoie le résultat à l’accueil, qui informe le demandeur. Combien de flux tracer ?",
+        "explication": "Deux : responsable → accueil (résultat), puis accueil → demandeur (information). Le demandeur ne reçoit pas directement un message de la responsable."
+      }
+    },
+    {
+      "id": "dictionnaire-de-donnees-dependances-fonctionnelles",
+      "titre": "STEG — Du dictionnaire de données aux dépendances fonctionnelles",
+      "objectif": "Choisir des données utiles et écrire des dépendances simples ou à clé composée avant de dessiner le MCD.",
+      "series": [
+        "steg"
+      ],
+      "portee": "Approfondissement d’une compétence attestée par l’exercice 2 des épreuves d’informatique de gestion du bac STEG (remplacement, 2024 et 2025). La matrice est demandée explicitement en 2024. Cette leçon ne couvre pas tout le programme.",
+      "sections": [
+        {
+          "titre": "1. Traduire les règles en données utilisables",
+          "paragraphes": [
+            "Le dictionnaire de données décrit ce que l’on doit connaître. Donne à chaque donnée un nom unique, une définition et un type : par exemple, « tarifFacturé », montant effectivement payé pour un billet, entier en F CFA. Un code qui peut commencer par zéro reste du texte. « Téléphone » est du texte aussi : on ne fait pas d’addition avec un numéro.",
+            "Écarte les doublons de sens, pas les distinctions utiles. Ne confonds pas le tarif d’une exposition avec le montant réellement payé. Un montant que l’on peut recalculer à partir de valeurs conservées est généralement dérivé ; on peut cependant conserver un montant effectivement facturé lorsque la règle l’exige, notamment pour garder l’historique. Une date ou un lieu n’est obligatoire que si le récit l’impose."
+          ]
+        },
+        {
+          "titre": "2. Lire X → Y sans te fier à un échantillon",
+          "paragraphes": [
+            "X → Y veut dire qu’à une même valeur de X ne peuvent jamais correspondre deux valeurs différentes de Y, tant que les règles s’appliquent. Lis « X détermine Y ». X est le déterminant. Deux visiteurs peuvent porter le même nom : le code visiteur donne le nom, mais le nom ne donne pas forcément le code.",
+            "Un seul contre-exemple autorisé suffit pour barrer une flèche. Si deux billets pour la même exposition peuvent recevoir des réductions différentes, codeExposition ne détermine pas tarifFacturé. Deux montants identiques observés dans un tableau ne prouvent rien."
+          ]
+        },
+        {
+          "titre": "3. Exemple travaillé : une billetterie d’exposition",
+          "paragraphes": [
+            "Chaque billet a un code unique, correspond à un seul visiteur et à une seule exposition, et porte son prix payé. Plusieurs billets peuvent concerner le même visiteur ou la même exposition. Le titre appartient à l’exposition et le nom appartient au visiteur. Le tableau distingue ces trois sources d’information.",
+            "Écris d’abord les flèches : codeBillet → codeVisiteur, codeExposition, tarifFacturé ; codeVisiteur → nomVisiteur ; codeExposition → titreExposition. Ensuite, codeBillet détermine aussi le titre par l’intermédiaire du code exposition. Si l’on attend les dépendances directes, conserve la chaîne plutôt que de rattacher le titre au billet.",
+            "Pour tracer une petite matrice, place les déterminants en lignes et les données déterminées en colonnes. À l’intersection, coche les dépendances directes : ligne codeBillet, colonne tarifFacturé, une coche ; ligne codeExposition, même colonne, pas de coche. Énonce la convention en en-tête plutôt que d’attendre que le lecteur devine le sens du tableau."
+          ]
+        },
+        {
+          "titre": "4. Quand une seule donnée ne suffit pas",
+          "paragraphes": [
+            "Si une salle ne peut avoir qu’une réservation au même créneau mais peut en avoir plusieurs à des horaires différents, la paire (codeSalle, identifiantCréneau) détermine le responsable de cette réservation. Ni l’un ni l’autre ne suffit seul : plusieurs salles peuvent être réservées au même créneau et une salle peut accueillir plusieurs réservations successives.",
+            "Si le numéro du créneau recommence chaque jour, la date doit aussi intervenir : (codeSalle, date, numéroCréneau) → codeResponsable. Pour tester une clé composée, retire un élément à la fois et cherche si deux résultats différents deviennent possibles. Ensuite seulement, passe au modèle conceptuel de données."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "tableau",
+        "titre": "Billetterie : matrice des dépendances directes, extrait",
+        "entetes": [
+          "Déterminant",
+          "Tarif payé",
+          "Nom du visiteur",
+          "Titre de l’exposition"
+        ],
+        "lignes": [
+          [
+            "Code du billet",
+            "✓",
+            "—",
+            "—"
+          ],
+          [
+            "Code du visiteur",
+            "—",
+            "✓",
+            "—"
+          ],
+          [
+            "Code de l’exposition",
+            "—",
+            "—",
+            "✓"
+          ]
+        ],
+        "legende": "✓ : dépendance directe. Le billet donne aussi le titre, mais indirectement par le code de l’exposition. Cet extrait ne montre pas les deux codes portés par le billet."
+      },
+      "exercice": "Une maison de quartier réserve des salles. Chaque salle a un code et une capacité. Les numéros de créneau (1, 2, 3) recommencent chaque jour. Une salle ne peut être attribuée qu’à un responsable par date et créneau. Chaque responsable a un code et un nom. 1. Décris dateRéservation, capacitéSalle et codeResponsable dans un dictionnaire. 2. Donne les déterminants directs de capacitéSalle, nomResponsable et du code du responsable d’une réservation. 3. Donne un exemple montrant pourquoi (codeSalle, numéroCréneau) ne suffit pas.",
+      "reponse": "1. dateRéservation : jour de la réservation, type date, obligatoire ; capacitéSalle : nombre maximal de personnes, entier positif, unité personnes ; codeResponsable : identifiant du responsable, type texte. 2. codeSalle → capacitéSalle ; codeResponsable → nomResponsable ; (codeSalle, dateRéservation, numéroCréneau) → codeResponsable. 3. Pour la salle A, Luc peut réserver le créneau 1 un lundi et Awa le créneau 1 un mardi. Même salle et même numéro, mais responsables différents : il faut la date.",
+      "references": [
+        {
+          "titre": "Office du Baccalauréat, Informatique de gestion STEG 2024, remplacement 1er groupe 2024TSTEG10RA0115, exercice 2 : dictionnaire et matrice des dépendances",
+          "url": "https://officedubac.sn/wp-content/uploads/2024/10/INFORMATIQUE-DE-GESTION-REMPL-1ER-GR.pdf#page=1"
+        },
+        {
+          "titre": "Office du Baccalauréat, Informatique de gestion STEG 2025, remplacement 1er groupe 2025TSTEG10RA0215, exercice 2 : dictionnaire de données",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/10/Informatique-R-2025.pdf#page=1"
+        }
+      ],
+      "revision": {
+        "prerequis": "Lire une règle de gestion et distinguer un identifiant d’un libellé.",
+        "au_bac": "Sépare le dictionnaire, les dépendances et le MCD. Donne d’abord les flèches certaines, puis teste celles qui pourraient être fausses.",
+        "verifier": "Si un exposant propose un tarif différent à deux visiteurs de la même exposition, peut-on écrire codeExposition → tarifFacturé ?",
+        "explication": "Non : la même exposition correspond à deux montants facturés. Pour la règle décrite, le code du billet les distingue."
+      }
     }
   ],
   "transformation-conservation-agroalimentaire": [
