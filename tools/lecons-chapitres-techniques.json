@@ -94,6 +94,76 @@
         "verifier": "Un titre peut figurer au catalogue sans qu’aucun exemplaire ne soit encore acheté. Quel minimum faut-il du côté TITRE ?",
         "explication": "0 : l’existence d’un titre du catalogue n’impose pas encore l’existence d’un exemplaire."
       }
+    },
+    {
+      "id": "modele-logique-de-donnees",
+      "titre": "STEG — Passer du MCD aux tables du modèle logique",
+      "objectif": "Placer les clés primaires et étrangères, et créer une table de liaison lorsque chaque côté d’une association peut avoir plusieurs occurrences.",
+      "series": [
+        "steg"
+      ],
+      "portee": "Approfondissement d’une compétence évaluée aux épreuves de remplacement 2024 et 2025 de la série STEG. Ce chapitre prolonge la leçon sur le modèle conceptuel de données (MCD).",
+      "sections": [
+        {
+          "titre": "1. Du dessin aux tables",
+          "paragraphes": [
+            "Le modèle conceptuel de données (MCD) décrit les objets étudiés et les liens entre eux, sans choisir un logiciel. Le modèle logique de données (MLD) décrit les tables qui pourront mémoriser ces données et la façon de relier leurs lignes.",
+            "Avant de transformer une association, relis les cardinalités des deux côtés et distingue le minimum (peut-on n’avoir aucun lien ?) du maximum (peut-on avoir plusieurs liens ?). Chaque entité devient une table. Son identifiant devient sa clé primaire : deux lignes de cette table ne peuvent pas porter la même valeur de clé primaire. Une clé étrangère désigne une ligne d’une autre table ; elle peut se répéter quand plusieurs lignes désignent le même objet."
+          ]
+        },
+        {
+          "titre": "2. Un seul responsable par salle : où va la clé ?",
+          "paragraphes": [
+            "Dans une médiathèque fictive, chaque salle dépend d’un seul service. Un service peut n’avoir aucune salle ou en gérer plusieurs. Les tables sont SERVICE (id_service, nom) et SALLE (id_salle, libellé, id_service). Dans SERVICE, la clé primaire est id_service ; dans SALLE, c’est id_salle. Dans SALLE, id_service est une clé étrangère obligatoire : chaque salle doit désigner son service.",
+            "Pour savoir où la placer, prends une salle, pas un service : dans une ligne SALLE, il n’y a qu’un service à indiquer. Dans une ligne SERVICE, il peut y avoir plusieurs salles ; une seule colonne id_salle ne suffirait pas. Les salles S1 et S2 peuvent donc toutes deux indiquer le service V1, sans dupliquer V1 dans SERVICE."
+          ]
+        },
+        {
+          "titre": "3. Plusieurs de chaque côté : créer une table de liaison",
+          "paragraphes": [
+            "Une association fictive prête du matériel. Un adhérent peut recevoir plusieurs équipements et un équipement peut être prêté à plusieurs adhérents au fil du temps. Crée les tables ADHERENT (id_adherent, nom) et EQUIPEMENT (id_equipement, libellé), puis une table PRET (id_pret, id_adherent, id_equipement, date_sortie, date_retour). id_adherent et id_equipement y sont des clés étrangères. Les dates décrivent le prêt, pas l’adhérent ni l’équipement.",
+            "Si le règlement permet de prêter deux fois le même équipement au même adhérent, la paire (id_adherent, id_equipement) se répète : elle ne peut pas identifier le prêt. Ici, on attribue un id_pret unique à chaque prêt. Pour un lien qui ne peut se produire qu’une fois par paire, comme l’inscription à un atelier unique, la paire peut au contraire être la clé primaire composée de la table de liaison."
+          ]
+        },
+        {
+          "titre": "4. Tester le modèle avec quelques lignes",
+          "paragraphes": [
+            "Suppose que le prêt P1 relie A1 à E2 le 7 avril et que P2 relie les mêmes personnes et objets le 12 avril. Les deux lignes sont possibles parce que P1 et P2 sont différents. En revanche, un prêt qui désigne A99 alors qu’aucun adhérent ne porte cet identifiant doit être refusé par la règle d’intégrité référentielle.",
+            "Si une date de retour n’est pas encore connue, l’énoncé peut autoriser de la laisser vide. Cela ne permet pas de laisser vides les identifiants de l’adhérent et de l’équipement pour ce prêt. Après le dessin, vérifie séparément l’unicité des clés, l’existence des références et le caractère obligatoire ou facultatif de chaque lien."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "etapes",
+        "titre": "Choisir où mémoriser le lien",
+        "etapes": [
+          {
+            "titre": "Identifier",
+            "texte": "Entité → table ; identifiant de l’entité → clé primaire."
+          },
+          {
+            "titre": "Maximum un d’un côté seulement",
+            "texte": "Placer la clé étrangère dans la table dont chaque ligne ne désigne qu’une ligne de l’autre table."
+          },
+          {
+            "titre": "Maximum plusieurs des deux côtés",
+            "texte": "Créer une table de liaison ; y placer les deux clés étrangères et les données du lien."
+          }
+        ],
+        "legende": "La cardinalité minimale indique si le lien est obligatoire ; elle n’indique pas de quel côté placer la clé."
+      },
+      "exercice": "Une bibliothèque a plusieurs rayons. Chaque ouvrage est rangé dans exactement un rayon. Un lecteur peut participer à plusieurs ateliers ; chaque atelier peut recevoir plusieurs lecteurs. Une personne ne s’inscrit qu’une fois au même atelier, et l’on mémorise la date d’inscription. 1. Dessine les tables et repère les clés. 2. Deux ouvrages peuvent-ils porter le même identifiant de rayon ? 3. Pourquoi ne pas conserver la date d’inscription dans LECTEUR ?",
+      "reponse": "1. RAYON (id_rayon, libellé), OUVRAGE (id_ouvrage, titre, id_rayon), LECTEUR (id_lecteur, nom), ATELIER (id_atelier, intitulé), INSCRIPTION (id_lecteur, id_atelier, date_inscription). Le premier attribut est la clé primaire des quatre premières tables. Dans OUVRAGE, id_rayon est une clé étrangère obligatoire. Dans INSCRIPTION, la paire (id_lecteur, id_atelier) est la clé primaire et les deux attributs sont aussi clés étrangères. 2. Oui, un rayon peut contenir plusieurs ouvrages. 3. Le même lecteur peut s’inscrire à deux ateliers à des dates différentes. La date décrit la paire lecteur–atelier, donc l’inscription.",
+      "references": [
+        {
+          "titre": "Office du Baccalauréat, Informatique de gestion STEG 2024, remplacement 1er groupe 2024TSTEG10RA0115, exercice 2 : modèle logique",
+          "url": "https://officedubac.sn/wp-content/uploads/2024/10/INFORMATIQUE-DE-GESTION-REMPL-1ER-GR.pdf#page=1"
+        },
+        {
+          "titre": "Office du Baccalauréat, Informatique de gestion STEG 2025, remplacement 1er groupe 2025TSTEG10RA0215, exercice 2 : modèle logique",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/10/Informatique-R-2025.pdf#page=1"
+        }
+      ]
     }
   ],
   "transformation-conservation-agroalimentaire": [
