@@ -866,3 +866,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 21 h 39 (Paris) — Dot, annuités constantes en maths STEG
 - Nouveau chapitre réservé à STEG : actualisation, tableau d’amortissement, comparaison intérêts/capital et exercices corrigés. Portée limitée à une compétence attestée par l’exercice 2 des épreuves officielles STEG 2023 et du remplacement 2024.
 - Navigation de la leçon séparée de celles des séries L et S. Aucun changement de sujet, de corrigé ni de fiche existante.
+
+### 2026-12-18 21 h 47 (Paris) — Dot, deux sujets de philosophie S (archives)
+- **2016, 2e groupe, 16 G 03 B 01** : [Platon, Ménon](../philosophie/s1/2016_g2_sujet.pdf), lecture sur la réminiscence et l’égalité devant le savoir, quatre questions. [PDF source](https://www.banquedesepreuves.com/index.php/component/edocman/epreuve-de-philosophie-bac-series-s1-s2-s2a-s4-s5-2eme-groupe-annee-2016-senegal/download). Séries imprimées S1, S2, S2A, S4, S5 ; ni S1A ni S3. Corrigé exact à rédiger.
+- **2018, 1er groupe, 01 - G 03 A - 18** : [sujet original](../philosophie/s1/2018_g1_sujet.pdf), société/conflits, critique/vérité, commentaire de Claude Tresmontant. [PDF source](https://www.banquedesepreuves.com/index.php/component/edocman/epreuve-bac-2018-philosophie-1er-groupe-groupe-s-senegal/download). Séries imprimées S1, S1A, S2, S2A, S3, S4, S5. Corrigé exact à rédiger. Ne pas confondre avec l’épreuve L de Durkheim, déjà au catalogue.
