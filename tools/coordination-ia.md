@@ -675,3 +675,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 17:05 (Paris) — Claude, fiches de mathématiques S3 et S1A
 - Périmètre : pages de mathématiques S3 et S1A-S2A (S1A) : la carte « Mathématiques S1 et S1A : fiches par chapitre » est remplacée par les neuf fiches S1 étalées directement. La carte S2 reste en S1A. Aucun onglet S1 en S3.
 - Fichiers : `tools/fiches-revision.py`, `annales-par-serie/s3/maths/index.html`, `annales-par-serie/s1a-s2a/maths/index.html`. Test en copie propre : exit 0.
+
+### 2026-12-18 17:20 (Paris) — Claude, F6 et S3
+- F6 : la chimie (sujet, corrigé et leçon « dilution ») est rangée dans « Sciences physiques » ; la matière « Chimie » n’apparaît plus. Fiche de concentration massique marquée « Discipline : Chimie ».
+- S3 : le corrigé nommé « anglais » (`technique/s3/bac-2024-s3-anglais-corrige-g1.pdf`) est rattaché à construction mécanique 2024, son contenu étant celui de cette épreuve. Le doublon « Anglais » disparaît.
+- Fichiers : registres (`annales-autres-series-verifiees.json`, `corriges-illustres.json`, fiches et leçons), `tools/synchroniser-annales.py`, `tools/fiches-revision.py`. Test en copie propre : exit 0. Pages générées copiées : `f6/`, `s3/`, `annales-par-serie/f6/`, `fiches/revision/physique/`.
+- Pages orphelines non supprimées : `annales-par-serie/f6/chimie/`, `fiches/revision/chimie/` (encore liées depuis `corrections/Index-liens-documents-externes.html`), `annales-par-serie/s3/bac-2024-s3-anglais-corrige-g1/`.

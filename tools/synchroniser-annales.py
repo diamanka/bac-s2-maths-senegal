@@ -29,7 +29,7 @@ MAT = dict(maths='Mathématiques', physique='Sciences physiques', svt='SVT',
            'connaissance-du-monde':'Connaissance du monde', 'technique-labo':'Technique du laboratoire de chimie',
            'cmc':'Connaissance du monde contemporain',
            # Séries techniques : sujets rangés sans matière précise, et corrigé d’anglais S3 rangé en anglais.
-           'etc':'Autre matière','bac-2024-s3-anglais-corrige-g1':'Anglais'})
+           'etc':'Autre matière'})
 # Priorités d’affichage par série ; le reste conserve son ordre habituel.
 MATIERES_EN_TETE = {
     's1': ('maths', 'physique', 'svt'),
@@ -46,6 +46,8 @@ MATIERES_EN_TETE = {
     'f6': ('maths', 'physique'),
     't1-t2': ('maths', 'physique'),
 }
+
+MATIERE_PAR_FICHIER = {'technique/s3/bac-2024-s3-anglais-corrige-g1.pdf': 'construction-mecanique'}
 
 def ordre_matiere(serie, matiere):
     ordre = MATIERES_EN_TETE.get(serie, ())
@@ -317,6 +319,8 @@ def main():
             m = m if m in MAT else m.replace('_','-')
         elif p.parts[0] in ('technique','techniques') and len(p.parts)==3:
             s = p.parts[1]; m = re.sub(r'^(?:19|20)\d{2}_|_(?:remplacement_)?(?:sujet|corrige)$','',p.stem).replace('_','-')
+            # Corrigé S3 nommé « anglais » par erreur : son contenu est celui de construction mécanique 2024.
+            m = MATIERE_PAR_FICHIER.get(str(p), m)
         elif p.parts[0] in MAT and len(p.parts)>=3:
             m,s = p.parts[:2]
         else: continue

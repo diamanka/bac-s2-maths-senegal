@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 LECON = runpy.run_path('tools/fiches-lecons.py')
 LECONS = LECON['charger']()
 
-ALIASES = {'histoire':'histoire-geographie', 'bac-2024-s3-anglais-corrige-g1':'anglais'}
+ALIASES = {'histoire':'histoire-geographie'}
 EXISTANTES = {
     'anglais': [('l2-anglais','Anglais : temps, compréhension, écrit et vocabulaire')],
     'economie': [('l2-economie','Notions d’économie de la série L2')],
