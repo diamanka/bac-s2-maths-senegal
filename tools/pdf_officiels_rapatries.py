@@ -45,7 +45,10 @@ def appliquer(records, regles, racine=Path('.')):
                 if r.get('sha256_corrige_redige'):
                     # Un ancien corrigé rédigé peut lui-même être au format PDF.
                     ancien_corrige = Path(r['corrige_redige'])
-                    assert len(ancien_corrige.parts) == 3 and ancien_corrige.parts[0] == r['matiere'], cle
+                    assert len(ancien_corrige.parts) == 3 and (
+                        ancien_corrige.parts[0] == r['matiere']
+                        or (r.get('grille_officielle') is True and ancien_corrige.parts[:2] == ('corrections', 'pdf'))
+                    ), cle
                     assert not ancien_corrige.is_absolute() and '..' not in ancien_corrige.parts and ancien_corrige.suffix == '.pdf', cle
                     assert sha256((racine / ancien_corrige).read_bytes()).hexdigest() == r['sha256_corrige_redige'], cle
                     assert e.get('c') in (r['corrige_redige'], r['pdf']) and not e.get('cl'), cle
@@ -67,6 +70,8 @@ def appliquer(records, regles, racine=Path('.')):
                 e['documents'] = [d for d in e.get('documents', []) if d.get('href') != r['pdf']]
             pages = r.get('canevas_pages')
             e['aide'] = f'Canevas officiel (PDF, {pages})' if pages else 'Corrigé officiel (PDF)'
+            if r.get('grille_officielle') is True:
+                e['aide'] = 'Corrigé officiel : grille de correction (PDF)'
             for champ in ('cl','cn','corrige_partiel'):
                 e.pop(champ, None)
             libelle = ('Autre proposition de corrigé (PDF, complément)' if r.get('autre_proposition_pdf')
