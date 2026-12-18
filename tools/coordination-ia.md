@@ -696,3 +696,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Périmètre : retrait des mots arabes dans les leçons de méthode « commentaire historique » et « géographie : données énergétiques » (L-AR). Les étudiants en français ne lisent pas l’arabe. Les verbes de consigne sont expliqués en français seul.
 - Fichier : `tools/lecons-chapitres-histoire-geographie-lar.json`. Test en copie propre : exit 0.
 - Vérification en ligne : à faire après déploiement.
+
+### Philosophie 2026 : canevas commun de l’Office du Bac
+
+- Le PDF de référence déjà hébergé est identique à la publication de l’Office du Bac du 30 juin 2026 (empreinte SHA-256 dans le registre). Aucun fichier PDF ajouté. Les deux parties recoupent les trois sujets de leur série, malgré la coquille « 2016 » dans le titre. L : pages 1 à 6 ; S : pages 6 à 9.
+- Premier groupe ordinaire seulement. Corrigé de commentaire rédigé en L et corrigés rédigés en S toujours accessibles ; S3 ne figure pas sur le canevas et garde son parcours.

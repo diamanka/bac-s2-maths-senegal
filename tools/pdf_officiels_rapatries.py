@@ -37,8 +37,16 @@ def appliquer(records, regles, racine=Path('.')):
                 assert not e.get('sujet_distant') and e.get('sujet_extrait') in (None,r['pdf']), cle
             else:
                 assert not any(e.get(k) for k in ('scan_c','corrige_images','alternatives','document_en_premier')), cle
-                assert e.get('c') in (None,r['pdf']) and e.get('cl') in (r['corrige_redige'], None), cle
-                assert e.get('c') or e.get('cl') == r['corrige_redige'], cle
+                if r.get('sha256_corrige_redige'):
+                    # Un ancien corrigé rédigé peut lui-même être au format PDF.
+                    ancien_corrige = Path(r['corrige_redige'])
+                    assert len(ancien_corrige.parts) == 3 and ancien_corrige.parts[0] == r['matiere'], cle
+                    assert not ancien_corrige.is_absolute() and '..' not in ancien_corrige.parts and ancien_corrige.suffix == '.pdf', cle
+                    assert sha256((racine / ancien_corrige).read_bytes()).hexdigest() == r['sha256_corrige_redige'], cle
+                    assert e.get('c') in (r['corrige_redige'], r['pdf']) and not e.get('cl'), cle
+                else:
+                    assert e.get('c') in (None,r['pdf']) and e.get('cl') in (r['corrige_redige'], None), cle
+                    assert e.get('c') or e.get('cl') == r['corrige_redige'], cle
             cibles.append((e, r))
     for e,r in cibles:
         if r['type'] == 'sujet':
@@ -50,7 +58,8 @@ def appliquer(records, regles, racine=Path('.')):
             if r.get('pdf_deja_heberge'):
                 # La même référence peut déjà apparaître parmi les compléments.
                 e['documents'] = [d for d in e.get('documents', []) if d.get('href') != r['pdf']]
-            e['aide'] = 'Corrigé officiel (PDF)'
+            pages = r.get('canevas_pages')
+            e['aide'] = f'Canevas officiel (PDF, {pages})' if pages else 'Corrigé officiel (PDF)'
             for champ in ('cl','cn','corrige_partiel'):
                 e.pop(champ, None)
             doc = {'href':r['corrige_redige'], 'label':'Corrigé rédigé non officiel (complément)'}
