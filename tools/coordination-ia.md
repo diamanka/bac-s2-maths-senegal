@@ -608,3 +608,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 ### 2026-12-18 12:53 (Paris) — Dot, annales
 - Rétablissement du déploiement des cinq corrigés d’économie L2 du 2e groupe de Muse : codes anciens lus sur les énoncés (nombre d’occurrences vérifié), empreintes inchangées et mêmes codes inscrits dans les cinq en-têtes HTML. Aucun changement de contenu des corrigés, des PDF ou des contrôles du registre.
+
+### 2026-12-18 12:57 (Paris) — Dot, annales
+- Deux nouveaux sujets d’histoire-géographie du 2e groupe : 2019, code 01-19 G 19-20 B-20 (pages 1–2, fond de carte vierge), et 2023, code 2023GLS19-20NB0126 (pages 1–2). Fichiers d’épreuves préservés à l’identique ; séries limitées à l’en-tête (2019 inclut S2A mais pas S1A ; 2023 inclut S4/S5 mais pas S1A/S2A ni L-AR).
+- Leurs grilles concordent sur les deux volets : 2019, décolonisation et traité de Rome ; 2023, résolution 242 et inégalités. Grilles extraites des pages physiques 9–11 et 38–41 du [recueil publié par Le Petit Koldois](https://lepetitkoldois.sn/epreuves-et-corriges-histoire-et-geographie-deuxieme-groupe-bac-2016-a-2024). La grille 2019 porte l’en-tête de l’Office du Bac ; en 2023 la provenance officielle de l’extrait n’est pas confirmée et le libellé ne la revendique pas. Aucune entrée dans « Sujets sans corrigé » (une grille complète existe pour chaque sujet).
