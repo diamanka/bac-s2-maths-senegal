@@ -38,6 +38,7 @@ MATIERES_EN_TETE = {
     'l2': ('histoire-geographie', 'philosophie', 'francais', 'anglais'),
     # Séries techniques : mêmes premières matières que S2 (mathématiques, sciences physiques).
     's3': ('maths', 'physique', 'svt'),
+    's1a-s2a': ('maths', 'physique', 'svt'),
     's4': ('maths', 'physique', 'svt'),
     's5': ('maths', 'physique', 'svt'),
     's4-s5': ('maths', 'physique', 'svt'),
@@ -1720,13 +1721,7 @@ def main():
             else: h=h.replace('</main>',block+'</main>',1)
             h=with_assets(p,h.replace('Archives : scans et notices par session','Archives par session'))
         write(p,h)
-    p=Path('s1a-s2a/index.html')
-    h=read(p)
-    k=('s1a-s2a','civilisation')
-    block=cards(p,{k:panel[k[0]][k]})
-    h=re.sub(r'(<a class="back"[^>]*>.*?</a>).*?</main>',lambda m:m[1]+block+'</main>',h,count=1,flags=re.S)
-    h=re.sub(r'(<header>.*?<p>).*?(</p>)',r'\1Sujets et corrigés du baccalauréat du Sénégal\2',h,count=1,flags=re.S)
-    write(p,with_assets(p,h))
+    # S1A–S2A : la page de série est un menu de matières (comme S3), conservé tel quel.
     for s in ('s1','s2'):
         p=Path(f'{s}/maths/index.html')
         m='maths'
