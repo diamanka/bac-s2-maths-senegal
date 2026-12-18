@@ -27,7 +27,9 @@ MAT = dict(maths='Mathématiques', physique='Sciences physiques', svt='SVT',
            'construction-mecanique':'Construction mécanique', 'phytotechnie':'Phytotechnie',
            'transformation-conservation-agroalimentaire':'Transformation et conservation agroalimentaire',
            'connaissance-du-monde':'Connaissance du monde', 'technique-labo':'Technique du laboratoire de chimie',
-           'cmc':'Connaissance du monde contemporain'})
+           'cmc':'Connaissance du monde contemporain',
+           # Séries techniques : sujets rangés sans matière précise, et corrigé d’anglais S3 rangé en anglais.
+           'etc':'Autre matière','bac-2024-s3-anglais-corrige-g1':'Anglais'})
 # Priorités d’affichage par série ; le reste conserve son ordre habituel.
 MATIERES_EN_TETE = {
     's1': ('maths', 'physique', 'svt'),
