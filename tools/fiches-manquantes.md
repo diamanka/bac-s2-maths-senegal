@@ -10,7 +10,7 @@ Source des chapitres : sujets de bac publiés (1997 à 2026 selon disponibilité
 |---|---|---|
 | Limites et continuité | fait (en ligne après déploiement) | fiches/revision/maths/chapitre-l-limites-continuite.html |
 | Étude de fonctions : asymptotes et branches infinies | fait (en ligne après déploiement) | fiches/revision/maths/chapitre-l-etude-fonctions-asymptotes.html |
-| Dérivabilité, tangentes, sens de variation | à faire | — |
+| Dérivabilité, tangentes, sens de variation | fait (en ligne après déploiement) | fiches/revision/maths/chapitre-l-derivabilite-tangente.html |
 | Ajustement linéaire (droite de régression, corrélation) | à faire | — |
 | Inéquations et signes ; polynômes (Hörner) | à faire | — |
 | Dénombrement | à vérifier dans les sujets | — |
