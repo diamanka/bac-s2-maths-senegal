@@ -701,3 +701,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 - Le PDF de référence déjà hébergé est identique à la publication de l’Office du Bac du 30 juin 2026 (empreinte SHA-256 dans le registre). Aucun fichier PDF ajouté. Les deux parties recoupent les trois sujets de leur série, malgré la coquille « 2016 » dans le titre. L : pages 1 à 6 ; S : pages 6 à 9.
 - Premier groupe ordinaire seulement. Corrigé de commentaire rédigé en L et corrigés rédigés en S toujours accessibles ; S3 ne figure pas sur le canevas et garde son parcours.
+### 2026-12-18 17:55 (Paris) — Claude, fiches de mathématiques S1 et S2
+- Périmètre : titres des fiches S1 et S2 alignés sur le programme officiel (noms de fichiers inchangés) ; compléments de contenu : barycentres, produit mixte, transformations de l’espace, arithmétique, complexes (exponentielle, Moivre, transformations du plan en S1 uniquement), variables aléatoires, équations différentielles du second ordre, croissances comparées, statistiques (moyenne, médiane, quartiles, série à deux variables avec droite de régression en SVG).
+- Fichiers : `fiches/s1/*.html`, `fiches/s2/*.html`, `tools/fiches-revision.py` (libellés des fiches S1 affichées en S3 et S1A). Test en copie propre : exit 0.
+- Restent à compléter : courbes planes, intégrales, fonctions (S1 et S2), limites et primitives, suites (S2), histogrammes (S2) ; pieds de page à relire ; vérification contre les sujets 2024–2026 non faite.

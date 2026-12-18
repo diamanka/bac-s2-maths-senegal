@@ -134,8 +134,8 @@ def cartes(p,mat,fiches,url,matlabel):
 
 S1_FICHES=(
     ('geometrie-espace','Géométrie dans l’espace','🧊'),('arithmetique','Arithmétique','🔢'),
-    ('suites-probas','Suites et probabilités','🎯'),('fonctions','Étude de fonctions','📊'),
-    ('transformations','Complexes et transformations','🔷'),('integrales','Intégrales et aires','∫'),
+    ('suites-probas','Suites numériques et probabilités','🎯'),('fonctions','Fonctions','📊'),
+    ('transformations','Nombres complexes','🔷'),('integrales','Calcul intégral','∫'),
     ('equations-diff','Équations différentielles','y′'),('geometrie-plane','Géométrie plane','📐'),
     ('courbes-planes','Courbes planes','🔶'),
 )
@@ -154,7 +154,7 @@ def complements(p,mat,url):
                        for i,(f,t) in enumerate((
                            ('complexes','Nombres complexes'),
                            ('probas','Probabilités'),
-                           ('exp-log','Exponentielle et logarithme'),
+                           ('exp-log','Fonctions usuelles : exponentielle et logarithme'),
                        )) if Path(f'fiches/s2/{f}.html').is_file())
     return etales+''.join(carte(p,f'fiches/{d}/index.html',t,'Fiches par chapitre',url,i+2,'📖')
                    for i,(d,t) in enumerate(EXISTANTES.get(mat,()))
