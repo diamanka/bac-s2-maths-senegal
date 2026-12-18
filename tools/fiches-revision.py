@@ -261,6 +261,16 @@ def inserer(h,p,mat,fiches,url,matlabel):
     h=re.sub(re.escape(DEBUT)+r'.*?'+re.escape(FIN),'',h,flags=re.S)
     chapitres=cartes(p,mat,fiches,url,matlabel)
     mat_index=ALIASES.get(mat,mat)
+    if mat_index in MATIERES_PARTAGEES:
+        # Pages natives (S1, S2, L1, L2…) : leurs cartes statiques vers la banque commune sont remplacées
+        # par les cartes à jour (noms du programme officiel, fiches ajoutées, retour vers la série).
+        banques='|'.join(re.escape(d) for d,_ in EXISTANTES.get(mat_index,()))
+        motif=re.compile(r'<a class="(?:pt-)?fcard"[^>]*href="[^"]*fiches/(?:'+banques+r')/(?!index\.html)[a-z0-9-]+\.html[^"]*"[^>]*>.*?</a>',re.S)
+        trouves=list(motif.finditer(h))
+        if trouves:
+            neuves=complements(p,vue(p,mat_index),url)
+            if neuves:
+                h=h[:trouves[0].start()]+neuves+motif.sub('',h[trouves[0].end():])
     plus=complements(p,vue(p,mat_index),url)
     ajoute=(serie_page(p),mat_index) in BANQUES_AJOUTEES
     if mat_index in MATIERES_PARTAGEES:

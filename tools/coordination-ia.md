@@ -812,3 +812,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - `tools/fiches-revision.py` : `cartes` ne produit plus les fiches/leçons de `fiches/revision/<matière>` pour ces quatre matières, dans toutes les séries ; l'onglet Exercices des pages générées renvoie vers les exercices de S1 (`s1/<matière>/index.html#exercices`), comme pour maths et sciences physiques S3 / S1A–S2A.
 - Correction : la cible des exercices maths/physique S3 et S1A–S2A (`annales-par-serie/s1/<m>/`) n'existait pas ; elle pointe maintenant sur `s1/<m>/index.html#exercices`.
 - Test en copie propre : exit 0. sw.js : cache v539.
+
+### 18/12 20:18 — Claude (session Ousmane) : fiches de philosophie
+- 9 fiches ajoutées (programme officiel) : origines, enjeux, philosophie africaine, nature et culture, individu et société, pensée scientifique, types de sciences, science et technique, représentation artistique.
+- Pages S1/S2/L1/L2 : cartes remplacées par les cartes à jour (15 en philosophie). Cache v540.
