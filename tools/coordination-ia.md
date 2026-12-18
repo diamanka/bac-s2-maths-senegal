@@ -760,3 +760,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - `s1/physique/index.html` et `s2/physique/index.html` : même ordre, même étiquette (« Fiche · Chimie · C1–C2 · Série S2 ») et intertitres Chimie / Physique.
 - Chaque fiche : sous-titre « Chimie · Chapitre C4 · Séries S » ou « Physique · Chapitres P3 et P6 · Séries S ».
 - Test en copie propre : exit 0.
+
+### 2026-12-18 19:06 (Paris) — Dot, archives : sciences physiques S1–S1A–S3 2024
+- Premier groupe de remplacement, code du sujet `2024GS18RA0123`. Corrigé de huit pages publié par l’Office du Bac, recoupé avec les cinq exercices du sujet. Le corrigé rédigé par notre équipe reste en complément.
+- Ne pas confondre avec `2024GS18NA0123` (session normale, 1er groupe) ni avec `2024G18-27RB0128` (remplacement, 2e groupe). Aucun changement aux fiches de cours ni à ces deux autres épreuves.
