@@ -73,6 +73,12 @@ def appliquer(records, meta, canon):
                 e['sujet_distant']=True
                 doc=dict(href=e['s'],label='Premier exemplaire archivé (PDF incomplet)')
                 if doc not in e.setdefault('documents',[]):e['documents'].append(doc)
+            for reference in r.get('documents_reference', ()):
+                ref=reference['href']
+                assert ref.startswith('documents-externes/') and Path(ref).suffix=='.pdf', ref
+                verifier(ref,reference['empreinte'])
+                d=dict(href=ref,label=reference['label'])
+                if d not in e.setdefault('documents',[]):e['documents'].append(d)
             removed=r.get('retirer_corriges',())
             for key in ('c','cl'):
                 if e.get(key) in removed:
