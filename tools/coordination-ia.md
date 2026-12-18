@@ -890,3 +890,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 (soir, Paris) — Dot, maths techniques 2025, premier groupe
 - **F6, code 2025TF621NA0120** : [sujet d’origine](../technique/f6/2025_maths_sujet.pdf) et [corrigé publié par l’Office](../technique/f6/2025_maths_corrige.pdf). Le corrigé reprend les trois blocs exacts malgré l’en-tête 2024. Erratum repéré à l’exercice 2, question 4 : en D(0, 1, 3), le membre de gauche de 3x + 4y − 2z + 1 donne −1 ; le produit mixte vaut 1, donc le volume vaut 1/6 unité de volume et non 1/2. Les données et formules sont laissées inchangées dans le PDF.
 - **STIDD, T1 et T2, code 20253T05AN01A29 (p. 1)** : [sujet d’origine](../technique/stidd/2025_maths_sujet.pdf) et [corrigé publié par l’Office](../technique/stidd/2025_maths_corrige.pdf). Les trois blocs (équation complexe, quatre bornes en béton, étude exponentielle) correspondent. Le corrigé porte aussi un en-tête 2024 erroné. Ne pas relier aux sujets de 2024 ou 2026.
+
+### 2026-12-18 22:35 (Paris) — Muse, première fiche d'anglais en test
+- Périmètre annoncé à la demande d'Ousmane : une seule fiche de la banque commune d'anglais, « Les temps de l'anglais » (`fiches/l2-anglais/grammaire-temps.html`), partagée entre S1, S2, S3, L'1 et L2. Aucun périmètre fiches d'anglais en cours repéré ; Claude sur les fiches maths, non touchées.
+- Amélioration type cours, même style : marqueurs de temps, négations et questions, verbes irréguliers indispensables, quatre conditionnels, used to et durée, exercices corrigés type Bac, vocabulaire du temps. Exemples inventés pour la fiche, aucun extrait ni lien externe.
+- Statut : publication en cours dans ce lot, vérification en ligne à suivre par Muse après fusion. Cache sw.js v542.
