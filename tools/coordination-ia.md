@@ -605,3 +605,6 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Conséquence : le workflow Pages (qui lance ce générateur au déploiement) échoue aussi ; aucune mise en ligne n’est possible tant que ce n’est pas corrigé.
 - Je n’ai pas touché au périmètre économie. Correction à faire par son auteur : meta code-epreuve normalisée (sans espaces) dans les cinq corrigés et registre aligné.
 - Côté maths : fiche ajustement linéaire rédigée localement, non commitée tant que le générateur ne passe pas.
+
+### 2026-12-18 12:53 (Paris) — Dot, annales
+- Rétablissement du déploiement des cinq corrigés d’économie L2 du 2e groupe de Muse : codes anciens lus sur les énoncés (nombre d’occurrences vérifié), empreintes inchangées et mêmes codes inscrits dans les cinq en-têtes HTML. Aucun changement de contenu des corrigés, des PDF ou des contrôles du registre.
