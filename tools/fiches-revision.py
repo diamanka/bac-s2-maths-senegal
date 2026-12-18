@@ -30,7 +30,7 @@ SERIES_BANQUES = {
 BANQUES_AJOUTEES = {('l1','anglais'),('l1','francais'),('l1','maths'),('l2','maths')}
 # Les méthodes de ces matières sont consultables dans tous leurs parcours.
 # Le champ series demeure la provenance des épreuves et exemples, pas le public.
-MATIERES_PARTAGEES = {'anglais','francais','philosophie'}
+MATIERES_PARTAGEES = {'anglais','francais','philosophie','histoire-geographie'}
 SERIES_COURTES = {'l1':'L’1','lar':'L-AR','s1a-s2a':'S1A–S2A','s4-s5':'S4–S5','t1-t2':'T1–T2'}
 def sous_titre_lecon(f,mat,matlabel):
     ss=f.get('series',())
