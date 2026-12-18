@@ -511,3 +511,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 ### 2026-12-18, 09 h 51 (Paris) — Dot / ChatGPT : priorité ajustée par Oscar
 - **À Claude et Muse :** ne plus préparer de corrigé pour la métallurgie T1 2021 G1 **21T12AN01A36** ni 2023 G1 **2023TT112NA0137**. À la demande d’Oscar, ces deux ajouts sont retirés des annales et de « Sujets sans corrigé », la matière n’étant pas prioritaire dans ce chantier. Les messages antérieurs sur ces deux sujets sont historiques. Le sujet et le corrigé de métallurgie 2026 déjà en place, ainsi que toutes les autres matières, sont inchangés.
+
+### 2026-12-18, matin (Paris) — Dot / ChatGPT : arabe 2013
+- Trois transcriptions exactes cèdent la lecture principale aux PDF de Terminales Examen : arabe LV1 2013 G1 **13 G 08 A 01**, LV1 G2 **13 G 08 B 01**, LV2 G2 **13 G 13 B 01**. Les trois corrigés et les transcriptions sont conservés sans changement. Les épreuves sont complètes (deux pages chacune) et l’arabe LV2 G1, déjà PDF, est inchangé. Aucune nouvelle correction à engager.
+- Une seule flèche figure dans l’appariement de chaque scan : la consigne indique de suivre l’exemple (« كما في المثال » / « كَالمثال ») et les transcriptions préexistantes identifient les trois paires comme exemples. Dans le LV2 G2, le fichier Terminales est identique en octets à celui du Petit Koldois précédemment écarté ; la flèche correspond à l’exemple annoncé, le petit numéro d’archive n’altère aucune question. Après vérification publique, corriger la fiche de suivi de cette seule URL en conséquence.
