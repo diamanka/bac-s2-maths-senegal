@@ -16,7 +16,7 @@ EXISTANTES = {
     'maths': [('s1','Mathématiques S1 et S1A : fiches par chapitre'),('s2','Mathématiques S2 et S2A : fiches par chapitre')],
     'maths-l': [('l/maths','Mathématiques : fiches des séries L')],
     'philosophie': [('philosophie','Méthodes et notions de philosophie')],
-    'physique': [('physique-s1','Chapitres S1'),('physique-s2','Chapitres S2')],
+    'physique': [('physique-s1','Sciences physiques S : chapitres')],
     'physique-l': [('l2-physique','Chapitres de sciences physiques L2')],
     'svt': [('svt','Fiches thématiques de SVT')],
 }
@@ -25,7 +25,7 @@ EXISTANTES = {
 SERIES_BANQUES = {
     'l/maths': {'l1','l2'},
     's1': {'s1','s1a','s1a-s2a','s3'}, 's2': {'s2','s2a','s1a-s2a'},
-    'l2-physique': {'l2'}, 'physique-s1': {'s1','s3'}, 'physique-s2': {'s2'},
+    'l2-physique': {'l2'}, 'physique-s1': {'s1','s2','s3','s1a-s2a'},
     'l2-economie': {'l2'},
 }
 # Ces vues natives n’avaient pas de lien vers les méthodes communes.

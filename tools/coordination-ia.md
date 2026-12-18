@@ -681,3 +681,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - S3 : le corrigé nommé « anglais » (`technique/s3/bac-2024-s3-anglais-corrige-g1.pdf`) est rattaché à construction mécanique 2024, son contenu étant celui de cette épreuve. Le doublon « Anglais » disparaît.
 - Fichiers : registres (`annales-autres-series-verifiees.json`, `corriges-illustres.json`, fiches et leçons), `tools/synchroniser-annales.py`, `tools/fiches-revision.py`. Test en copie propre : exit 0. Pages générées copiées : `f6/`, `s3/`, `annales-par-serie/f6/`, `fiches/revision/physique/`.
 - Pages orphelines non supprimées : `annales-par-serie/f6/chimie/`, `fiches/revision/chimie/` (encore liées depuis `corrections/Index-liens-documents-externes.html`), `annales-par-serie/s3/bac-2024-s3-anglais-corrige-g1/`.
+
+### 2026-12-18 17:25 (Paris) — Claude, sciences physiques S
+- Périmètre : fiches de sciences physiques des séries S1, S2, S3 et S1A-S2A. Un seul jeu de fiches (15 pages, dossier `fiches/physique-s1/`) remplace les deux jeux identiques S1 et S2 ; le dossier `fiches/physique-s2/` (doublon) est supprimé. La leçon de titrage acido-basique est ouverte aux mêmes séries.
+- Fichiers : `tools/fiches-revision.py` (registre : une seule carte « Sciences physiques S »), `tools/lecons-chapitres-physique-l2.json` (séries de la leçon de titrage), `fiches/physique-s1/*.html` (libellés « Sciences physiques S », retour vers la matière), `fiches/revision/physique/index.html` (une seule carte), suppression de `fiches/physique-s2/`. Test en copie propre : exit 0.
+- Vérification en ligne : à faire après déploiement.
+- Restent ouverts : le nom du dossier `physique-s1` est conservé pour ne pas casser les liens ; la fiche « Puissance et énergie électrique » n’a pas de série et apparaît aussi dans les pages L ; l’arabe retiré de l’histoire-géographie L-AR n’est pas encore commité.
