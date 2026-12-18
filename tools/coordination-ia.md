@@ -713,3 +713,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Périmètre : enrichissement des 18 fiches S1 et S2 à partir du programme officiel et de l’ensemble des sujets disponibles (pas seulement 2024–2026). Ajouts : courbes paramétrées complètes, histogramme et moyenne/médiane par classes (S2), exemples et méthodes. Aucune mention de sujet dans le texte ; présentation de l’index S1 corrigée en conséquence.
 - Fichiers : `fiches/s1/*.html`, `fiches/s2/*.html`. Test en copie propre : exit 0.
 - Point ouvert : la fiche S2 « Nombres complexes » contient une section « Géométrie et similitudes », alors que la consigne est de ne pas traiter les transformations du plan en S2. À trancher avant de la retirer.
+
+### 2026-12-18 18:05 (Paris) — Claude, fiche S2 « Nombres complexes »
+- Périmètre : retrait de la section « Géométrie et similitudes » (rapport de complexes pour les triangles, ensembles de points, barycentre) de la fiche S2, conformément à la consigne : pas de géométrie du plan en S2.
+- Fichier : `fiches/s2/complexes.html`. Test en copie propre : exit 0.
