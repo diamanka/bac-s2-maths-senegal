@@ -1,169 +1,216 @@
 {
-  "phytotechnie": [
+ "phytotechnie": [
+  {
+   "titre": "Irrigation d’un verger : lire les unités et établir un bilan d’eau",
+   "objectif": "Terminale S4, calcul de volumes à partir d’un tableau, à l’image du sujet 2 de phytotechnie 2026. Déterminer le total d’une période et justifier l’unité utilisée. Toutes les valeurs pédagogiques de cette fiche sont fictives, non prescriptives.",
+   "sections": [
     {
-      "titre": "Irrigation d’un verger : lire les unités et établir un bilan d’eau",
-      "objectif": "Terminale S4, calcul de volumes à partir d’un tableau, à l’image du sujet 2 de phytotechnie 2026. Déterminer le total d’une période et justifier l’unité utilisée. Toutes les valeurs pédagogiques de cette fiche sont fictives, non prescriptives.",
-      "sections": [
-        {
-          "titre": "Prérequis : mesure par arbre, par surface et par période",
-          "paragraphes": [
-            "Un volume s’exprime ici en litres (L) ou en mètres cubes (m³) : 1 m³ vaut 1 000 L. Une dose par arbre s’applique à l’effectif considéré. Une dose par mètre carré s’applique à une surface : la surface effectivement arrosée peut être différente de la surface totale de la parcelle.",
-            "Une fréquence sert à compter les passages ; elle n’est ni une dose ni une durée. Deux passages par semaine pendant trois semaines donnent six passages, si aucun n’est annulé. En revanche, il ne faut pas multiplier par deux un taux qui donne déjà une dose pour la semaine entière."
-          ]
-        },
-        {
-          "titre": "Lire le tableau et prévoir les produits",
-          "paragraphes": [
-            "Repérer dans l’énoncé les critères qui choisissent la ligne (âge, sol, période), puis recopier la valeur avec son unité complète. Écrire « 14 L/arbre/passage » plutôt que simplement « 14 L ». Vérifier que le nombre d’arbres concerne le même ensemble que le tableau : s’il y a deux groupes recevant des doses différentes, calculer chaque groupe séparément.",
-            "Pour une dose en L/arbre/passage, multiplier d’abord par les arbres pour obtenir les litres d’un passage, puis par le nombre de passages pour obtenir le volume de la période. Pour une dose en L/m²/semaine, multiplier par la surface effectivement arrosée pour obtenir les litres d’une semaine, puis par le nombre de semaines. Les quotients par arbre, passage, mètre carré ou semaine disparaissent lorsqu’on multiplie par la grandeur correspondante."
-          ]
-        },
-        {
-          "titre": "Exemple guidé : traiter une durée découpée",
-          "paragraphes": [
-            "Données inventées : une zone de 10 arbres de même âge a 1,2 m² de surface arrosée par arbre. Le tableau fictif indique 12 L/m²/semaine pendant les deux premières semaines puis 8 L/m²/semaine pendant la troisième. La surface concernée est 10 × 1,2 = 12 m². Les deux premières semaines représentent 12 × 12 × 2 = 288 L ; la troisième représente 8 × 12 × 1 = 96 L. Le total est 384 L, soit 0,384 m³.",
-            "Vérification : le total est compris entre 3 × 96 = 288 L (si les trois semaines avaient le plus petit taux) et 3 × 144 = 432 L (si elles avaient le plus grand). Il ne faut pas faire une moyenne simple de 12 et 8 : le premier taux dure deux semaines."
-          ]
-        },
-        {
-          "titre": "Ce que le bilan indique, et ce qu’il n’indique pas",
-          "paragraphes": [
-            "Le calcul donne le volume prévu ou distribué dans les hypothèses de l’énoncé. Il ne prouve pas quelle quantité atteint les racines ni quelle dose serait appropriée dans un verger réel. Une mesure de volume à l’entrée du système et un besoin biologique ne décrivent pas la même chose.",
-            "Autres pièges : confondre la dose d’un passage avec le total d’une semaine, ou remplacer automatiquement un mois par quatre semaines. Si un calendrier réel est donné, compter les passages ; si l’exercice adopte quatre semaines comme convention, l’indiquer. Pour une période dont la dose ou l’effectif change, additionner les volumes des périodes avant de convertir en m³."
-          ]
-        }
-      ],
-      "exercice": "Données inventées : 12 arbres reçoivent chacun 16 L par passage. Deux passages sont prévus chaque semaine pendant trois semaines. Calculer le volume prévu, puis le volume réel si un passage est annulé. Variante : sur les cinq passages conservés, deux ne concernent que 9 arbres. Quel volume total faut-il alors comptabiliser ?",
-      "reponse": "Un passage complet représente 192 L. Six passages donnent 1 152 L, soit 1,152 m³ ; après annulation, cinq passages donnent 960 L, soit 0,960 m³. Dans la variante, trois passages concernent 12 arbres (3 × 192 = 576 L) et deux passent à 9 arbres (2 × 9 × 16 = 288 L). Total : 864 L, soit 0,864 m³.",
-      "references": [
-        {
-          "titre": "Office du baccalauréat : sujet officiel de phytotechnie S4 2026, 1er groupe, sujet 2 (tableau d’irrigation)",
-          "url": "https://officedubac.sn/wp-content/uploads/2026/07/Phytotechnie-S4-1er-gr-2026.pdf"
-        }
-      ],
-      "figure": {
-        "type": "graphe",
-        "titre": "Volume cumulé du verger fictif au fil des passages",
-        "abscisse": "Nombre de passages réalisés",
-        "ordonnee": "Volume cumulé (L)",
-        "points": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            192
-          ],
-          [
-            2,
-            384
-          ],
-          [
-            3,
-            576
-          ],
-          [
-            4,
-            768
-          ],
-          [
-            5,
-            960
-          ],
-          [
-            6,
-            1152
-          ]
-        ],
-        "legende": "Données fictives de l’exercice. Chaque passage ajoute exactement 192 L ; avec cinq passages au lieu de six, on lit 960 L."
-      },
-      "id": "lire-bilan-eau",
-      "series": [
-        "s4",
-        "s4-s5"
-      ],
-      "portee": "Chapitre ancré dans l’épreuve de phytotechnie de S4 ; données fictives, pas de consigne d’irrigation.",
-      "revision": {
-        "prerequis": "Convertir mètres cubes et litres, et reconnaître la différence entre un débit et un volume.",
-        "au_bac": "Recopie d’abord les unités du tableau. Garde la même base de temps dans tous les calculs, puis vérifie que le résultat représente bien un volume cumulé et non un débit.",
-        "verifier": "Un débit fictif de 2 L/min appliqué pendant 15 minutes correspond à quel volume ?",
-        "explication": "30 L dans le modèle à débit constant. Le calcul est débit × durée ; le résultat n’est pas une recommandation pour un verger réel."
-      }
-    }
-  ],
-  "chimie": [
+     "titre": "Prérequis : mesure par arbre, par surface et par période",
+     "paragraphes": [
+      "Un volume s’exprime ici en litres (L) ou en mètres cubes (m³) : 1 m³ vaut 1 000 L. Une dose par arbre s’applique à l’effectif considéré. Une dose par mètre carré s’applique à une surface : la surface effectivement arrosée peut être différente de la surface totale de la parcelle.",
+      "Une fréquence sert à compter les passages ; elle n’est ni une dose ni une durée. Deux passages par semaine pendant trois semaines donnent six passages, si aucun n’est annulé. En revanche, il ne faut pas multiplier par deux un taux qui donne déjà une dose pour la semaine entière."
+     ]
+    },
     {
-      "titre": "Concentration et dilution : interpréter les données d’un énoncé",
-      "objectif": "Série F6, calcul de dilution, thème de la question 1.2 de l’épreuve 2026. Construire un tableau initial/final, justifier la quantité conservée et vérifier le calcul. La fiche est théorique, sans protocole ni réactif de l’épreuve.",
-      "sections": [
-        {
-          "titre": "Prérequis : bien distinguer n, C et V",
-          "paragraphes": [
-            "La quantité de matière n se mesure en moles (mol). La concentration molaire C se mesure en mol/L : elle indique la quantité de matière par litre de solution. Le volume V est celui de la solution considérée. La relation est n = C × V, avec V en litres si C est en mol/L. On peut aussi calculer en mmol si C est en mmol/L et V en L.",
-            "Ne pas confondre concentration molaire et concentration massique. La première compte la quantité de matière par litre ; la seconde indique une masse par litre, par exemple en g/L. Ainsi, multiplier 2,0 g/L par 0,20 L donne 0,40 g, et non 0,40 mol. La question doit indiquer quelle grandeur est demandée."
-          ]
-        },
-        {
-          "titre": "Établir la relation de dilution",
-          "paragraphes": [
-            "Sur le papier, on suppose que la même quantité de soluté se retrouve dans la solution finale : aucun soluté n’est perdu, ajouté ou transformé. En écrivant séparément nᵢ = Cᵢ × Vᵢ et n𝒇 = C𝒇 × V𝒇, puis nᵢ = n𝒇, on obtient Cᵢ × Vᵢ = C𝒇 × V𝒇.",
-            "Le facteur de dilution est F = Cᵢ/C𝒇 = V𝒇/Vᵢ. Ce rapport n’a pas d’unité. Il faut donner les deux concentrations dans la même unité et les deux volumes dans la même unité pour former les rapports. Pour une dilution, F est supérieur à 1 ; F = 1 correspond à des concentrations et volumes inchangés."
-          ]
-        },
-        {
-          "titre": "Méthode pas à pas et exemple guidé",
-          "paragraphes": [
-            "1. Classer chaque donnée dans la colonne initiale ou finale et relever l’inconnue. 2. Convertir les unités si nécessaire. 3. Isoler l’inconnue dans CᵢVᵢ = C𝒇V𝒇. 4. Contrôler que la concentration diminue si le volume augmente, puis recalculer la quantité de soluté des deux côtés si le résultat est incertain.",
-            "Prenons un colorant alimentaire fictif, étudié uniquement sur papier. Le volume passe de 30 mL à 150 mL et la concentration initiale est de 2,5 mmol/L. Le facteur vaut 150/30 = 5, donc C𝒇 = 2,5/5 = 0,50 mmol/L. Le bilan confirme 2,5 × 0,030 = 0,075 mmol, et 0,50 × 0,150 = 0,075 mmol."
-          ]
-        },
-        {
-          "titre": "Ce que conserve le modèle et erreurs fréquentes",
-          "paragraphes": [
-            "La quantité de soluté reste la même dans les conditions fixées ; la concentration ne reste pas la même. La différence V𝒇 − Vᵢ n’est pas le volume final : dans l’exemple guidé, on obtient une augmentation de 120 mL mais un volume final de 150 mL.",
-            "Pourquoi deux volumes tous deux en mL conviennent-ils dans F mais pas dans la valeur de n exprimée en mmol ? Dans un rapport, le même facteur de conversion vaut au numérateur et au dénominateur, donc il s’annule. Pour calculer n, on multiplie par une concentration qui s’exprime par litre et on doit convertir le seul volume utilisé."
-          ]
-        }
-      ],
-      "exercice": "Données fictives, calcul sur papier : pour un colorant alimentaire, Cᵢ = 6,0 mmol/L et Vᵢ = 40 mL. On cherche une concentration finale de 1,5 mmol/L. Calculer F, V𝒇 et n en mmol. Variante : s’il est indiqué à la place que le volume final vaut 120 mL, déterminer la nouvelle concentration finale.",
-      "reponse": "F = 6,0/1,5 = 4 ; V𝒇 = 4 × 40 = 160 mL. n = 6,0 × 0,040 = 0,240 mmol, soit 2,40 × 10⁻⁴ mol. Contrôle : 1,5 × 0,160 = 0,240 mmol. Dans la variante, F = 120/40 = 3 et C𝒇 = 6,0/3 = 2,0 mmol/L. La quantité est toujours 0,240 mmol : 2,0 × 0,120 = 0,240 mmol.",
-      "references": [
-        {
-          "titre": "Office du baccalauréat : sujet officiel de chimie F6 2026, 1er groupe, question 1.2 (thème de la dilution)",
-          "url": "https://officedubac.sn/wp-content/uploads/2026/06/SUJET-1er-Gr_F6_CHIMIE_2026.pdf"
-        }
-      ],
-      "figure": {
-        "type": "etapes",
-        "titre": "Suivre la quantité de soluté sans changer d’unité",
-        "etapes": [
-          {
-            "titre": "État initial",
-            "texte": "40 mL et 6,0 mmol/L, soit 0,240 mmol de soluté."
-          },
-          {
-            "titre": "Facteur de dilution",
-            "texte": "C est divisée par 4 ; V est multiplié par 4."
-          },
-          {
-            "titre": "État final",
-            "texte": "160 mL et 1,5 mmol/L. Le produit C × V vaut encore 0,240 mmol."
-          }
-        ],
-        "legende": "Données fictives pour un colorant alimentaire. Ce schéma décrit le modèle de conservation, pas des manipulations de laboratoire."
-      },
-      "id": "facteur-dilution-conservation",
-      "series": [
-        "f6"
-      ],
-      "portee": "Chapitre de calcul pour F6 ; exemples sur données fictives, sans protocole expérimental.",
-      "revision": {
-        "prerequis": "Distinguer concentration et quantité de matière, et convertir des volumes vers une unité commune.",
-        "au_bac": "Dans un exercice sur une dilution, indique quel soluté tu suis et si sa quantité est conservée. Écris la relation avant de saisir les nombres, puis vérifie le sens de variation de la concentration.",
-        "verifier": "Si le volume final vaut trois fois le volume prélevé, que devient la concentration dans le modèle ?",
-        "explication": "Elle est divisée par trois si la quantité de soluté se conserve. Le facteur de dilution vaut trois, pas un tiers."
-      }
+     "titre": "Lire le tableau et prévoir les produits",
+     "paragraphes": [
+      "Repérer dans l’énoncé les critères qui choisissent la ligne (âge, sol, période), puis recopier la valeur avec son unité complète. Écrire « 14 L/arbre/passage » plutôt que simplement « 14 L ». Vérifier que le nombre d’arbres concerne le même ensemble que le tableau : s’il y a deux groupes recevant des doses différentes, calculer chaque groupe séparément.",
+      "Pour une dose en L/arbre/passage, multiplier d’abord par les arbres pour obtenir les litres d’un passage, puis par le nombre de passages pour obtenir le volume de la période. Pour une dose en L/m²/semaine, multiplier par la surface effectivement arrosée pour obtenir les litres d’une semaine, puis par le nombre de semaines. Les quotients par arbre, passage, mètre carré ou semaine disparaissent lorsqu’on multiplie par la grandeur correspondante."
+     ]
+    },
+    {
+     "titre": "Exemple guidé : traiter une durée découpée",
+     "paragraphes": [
+      "Données inventées : une zone de 10 arbres de même âge a 1,2 m² de surface arrosée par arbre. Le tableau fictif indique 12 L/m²/semaine pendant les deux premières semaines puis 8 L/m²/semaine pendant la troisième. La surface concernée est 10 × 1,2 = 12 m². Les deux premières semaines représentent 12 × 12 × 2 = 288 L ; la troisième représente 8 × 12 × 1 = 96 L. Le total est 384 L, soit 0,384 m³.",
+      "Vérification : le total est compris entre 3 × 96 = 288 L (si les trois semaines avaient le plus petit taux) et 3 × 144 = 432 L (si elles avaient le plus grand). Il ne faut pas faire une moyenne simple de 12 et 8 : le premier taux dure deux semaines."
+     ]
+    },
+    {
+     "titre": "Ce que le bilan indique, et ce qu’il n’indique pas",
+     "paragraphes": [
+      "Le calcul donne le volume prévu ou distribué dans les hypothèses de l’énoncé. Il ne prouve pas quelle quantité atteint les racines ni quelle dose serait appropriée dans un verger réel. Une mesure de volume à l’entrée du système et un besoin biologique ne décrivent pas la même chose.",
+      "Autres pièges : confondre la dose d’un passage avec le total d’une semaine, ou remplacer automatiquement un mois par quatre semaines. Si un calendrier réel est donné, compter les passages ; si l’exercice adopte quatre semaines comme convention, l’indiquer. Pour une période dont la dose ou l’effectif change, additionner les volumes des périodes avant de convertir en m³."
+     ]
     }
-  ]
+   ],
+   "exercice": "Données inventées : 12 arbres reçoivent chacun 16 L par passage. Deux passages sont prévus chaque semaine pendant trois semaines. Calculer le volume prévu, puis le volume réel si un passage est annulé. Variante : sur les cinq passages conservés, deux ne concernent que 9 arbres. Quel volume total faut-il alors comptabiliser ?",
+   "reponse": "Un passage complet représente 192 L. Six passages donnent 1 152 L, soit 1,152 m³ ; après annulation, cinq passages donnent 960 L, soit 0,960 m³. Dans la variante, trois passages concernent 12 arbres (3 × 192 = 576 L) et deux passent à 9 arbres (2 × 9 × 16 = 288 L). Total : 864 L, soit 0,864 m³.",
+   "references": [
+    {
+     "titre": "Office du baccalauréat : sujet officiel de phytotechnie S4 2026, 1er groupe, sujet 2 (tableau d’irrigation)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/07/Phytotechnie-S4-1er-gr-2026.pdf"
+    }
+   ],
+   "figure": {
+    "type": "graphe",
+    "titre": "Volume cumulé du verger fictif au fil des passages",
+    "abscisse": "Nombre de passages réalisés",
+    "ordonnee": "Volume cumulé (L)",
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      192
+     ],
+     [
+      2,
+      384
+     ],
+     [
+      3,
+      576
+     ],
+     [
+      4,
+      768
+     ],
+     [
+      5,
+      960
+     ],
+     [
+      6,
+      1152
+     ]
+    ],
+    "legende": "Données fictives de l’exercice. Chaque passage ajoute exactement 192 L ; avec cinq passages au lieu de six, on lit 960 L."
+   },
+   "id": "lire-bilan-eau",
+   "series": [
+    "s4",
+    "s4-s5"
+   ],
+   "portee": "Chapitre ancré dans l’épreuve de phytotechnie de S4 ; données fictives, pas de consigne d’irrigation.",
+   "revision": {
+    "prerequis": "Convertir mètres cubes et litres, et reconnaître la différence entre un débit et un volume.",
+    "au_bac": "Recopie d’abord les unités du tableau. Garde la même base de temps dans tous les calculs, puis vérifie que le résultat représente bien un volume cumulé et non un débit.",
+    "verifier": "Un débit fictif de 2 L/min appliqué pendant 15 minutes correspond à quel volume ?",
+    "explication": "30 L dans le modèle à débit constant. Le calcul est débit × durée ; le résultat n’est pas une recommandation pour un verger réel."
+   }
+  }
+ ],
+ "chimie": [
+  {
+   "titre": "Concentration et dilution : interpréter les données d’un énoncé",
+   "objectif": "Série F6, calcul de dilution, thème de la question 1.2 de l’épreuve 2026. Construire un tableau initial/final, justifier la quantité conservée et vérifier le calcul. La fiche est théorique, sans protocole ni réactif de l’épreuve.",
+   "sections": [
+    {
+     "titre": "Prérequis : bien distinguer n, C et V",
+     "paragraphes": [
+      "La quantité de matière n se mesure en moles (mol). La concentration molaire C se mesure en mol/L : elle indique la quantité de matière par litre de solution. Le volume V est celui de la solution considérée. La relation est n = C × V, avec V en litres si C est en mol/L. On peut aussi calculer en mmol si C est en mmol/L et V en L.",
+      "Ne pas confondre concentration molaire et concentration massique. La première compte la quantité de matière par litre ; la seconde indique une masse par litre, par exemple en g/L. Ainsi, multiplier 2,0 g/L par 0,20 L donne 0,40 g, et non 0,40 mol. La question doit indiquer quelle grandeur est demandée."
+     ]
+    },
+    {
+     "titre": "Établir la relation de dilution",
+     "paragraphes": [
+      "Sur le papier, on suppose que la même quantité de soluté se retrouve dans la solution finale : aucun soluté n’est perdu, ajouté ou transformé. En écrivant séparément nᵢ = Cᵢ × Vᵢ et n𝒇 = C𝒇 × V𝒇, puis nᵢ = n𝒇, on obtient Cᵢ × Vᵢ = C𝒇 × V𝒇.",
+      "Le facteur de dilution est F = Cᵢ/C𝒇 = V𝒇/Vᵢ. Ce rapport n’a pas d’unité. Il faut donner les deux concentrations dans la même unité et les deux volumes dans la même unité pour former les rapports. Pour une dilution, F est supérieur à 1 ; F = 1 correspond à des concentrations et volumes inchangés."
+     ]
+    },
+    {
+     "titre": "Méthode pas à pas et exemple guidé",
+     "paragraphes": [
+      "1. Classer chaque donnée dans la colonne initiale ou finale et relever l’inconnue. 2. Convertir les unités si nécessaire. 3. Isoler l’inconnue dans CᵢVᵢ = C𝒇V𝒇. 4. Contrôler que la concentration diminue si le volume augmente, puis recalculer la quantité de soluté des deux côtés si le résultat est incertain.",
+      "Prenons un colorant alimentaire fictif, étudié uniquement sur papier. Le volume passe de 30 mL à 150 mL et la concentration initiale est de 2,5 mmol/L. Le facteur vaut 150/30 = 5, donc C𝒇 = 2,5/5 = 0,50 mmol/L. Le bilan confirme 2,5 × 0,030 = 0,075 mmol, et 0,50 × 0,150 = 0,075 mmol."
+     ]
+    },
+    {
+     "titre": "Ce que conserve le modèle et erreurs fréquentes",
+     "paragraphes": [
+      "La quantité de soluté reste la même dans les conditions fixées ; la concentration ne reste pas la même. La différence V𝒇 − Vᵢ n’est pas le volume final : dans l’exemple guidé, on obtient une augmentation de 120 mL mais un volume final de 150 mL.",
+      "Pourquoi deux volumes tous deux en mL conviennent-ils dans F mais pas dans la valeur de n exprimée en mmol ? Dans un rapport, le même facteur de conversion vaut au numérateur et au dénominateur, donc il s’annule. Pour calculer n, on multiplie par une concentration qui s’exprime par litre et on doit convertir le seul volume utilisé."
+     ]
+    }
+   ],
+   "exercice": "Données fictives, calcul sur papier : pour un colorant alimentaire, Cᵢ = 6,0 mmol/L et Vᵢ = 40 mL. On cherche une concentration finale de 1,5 mmol/L. Calculer F, V𝒇 et n en mmol. Variante : s’il est indiqué à la place que le volume final vaut 120 mL, déterminer la nouvelle concentration finale.",
+   "reponse": "F = 6,0/1,5 = 4 ; V𝒇 = 4 × 40 = 160 mL. n = 6,0 × 0,040 = 0,240 mmol, soit 2,40 × 10⁻⁴ mol. Contrôle : 1,5 × 0,160 = 0,240 mmol. Dans la variante, F = 120/40 = 3 et C𝒇 = 6,0/3 = 2,0 mmol/L. La quantité est toujours 0,240 mmol : 2,0 × 0,120 = 0,240 mmol.",
+   "references": [
+    {
+     "titre": "Office du baccalauréat : sujet officiel de chimie F6 2026, 1er groupe, question 1.2 (thème de la dilution)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/06/SUJET-1er-Gr_F6_CHIMIE_2026.pdf"
+    }
+   ],
+   "figure": {
+    "type": "etapes",
+    "titre": "Suivre la quantité de soluté sans changer d’unité",
+    "etapes": [
+     {
+      "titre": "État initial",
+      "texte": "40 mL et 6,0 mmol/L, soit 0,240 mmol de soluté."
+     },
+     {
+      "titre": "Facteur de dilution",
+      "texte": "C est divisée par 4 ; V est multiplié par 4."
+     },
+     {
+      "titre": "État final",
+      "texte": "160 mL et 1,5 mmol/L. Le produit C × V vaut encore 0,240 mmol."
+     }
+    ],
+    "legende": "Données fictives pour un colorant alimentaire. Ce schéma décrit le modèle de conservation, pas des manipulations de laboratoire."
+   },
+   "id": "facteur-dilution-conservation",
+   "series": [
+    "f6"
+   ],
+   "portee": "Chapitre de calcul pour F6 ; exemples sur données fictives, sans protocole expérimental.",
+   "revision": {
+    "prerequis": "Distinguer concentration et quantité de matière, et convertir des volumes vers une unité commune.",
+    "au_bac": "Dans un exercice sur une dilution, indique quel soluté tu suis et si sa quantité est conservée. Écris la relation avant de saisir les nombres, puis vérifie le sens de variation de la concentration.",
+    "verifier": "Si le volume final vaut trois fois le volume prélevé, que devient la concentration dans le modèle ?",
+    "explication": "Elle est divisée par trois si la quantité de soluté se conserve. Le facteur de dilution vaut trois, pas un tiers."
+   }
+  },
+  {
+   "id": "s-titrage-equivalence-acido-basique",
+   "titre": "Titrage acido-basique : repérer l’équivalence et calculer une concentration",
+   "objectif": "Relier les quantités de matière à l’équivalence d’un titrage acido-basique, calculer une concentration inconnue et choisir un indicateur adapté.",
+   "series": [
+    "s1",
+    "s2"
+   ],
+   "portee": "Séries S1 et S2 (sciences physiques : chimie). Exemples originaux.",
+   "sections": [
+    {
+     "titre": "Réaction de titrage et équivalence",
+     "paragraphes": [
+      "Lors du dosage d’un acide fort par une base forte, la réaction est H₃O⁺ + HO⁻ → 2 H₂O. À l’équivalence, les réactifs ont été introduits dans les proportions stœchiométriques : il ne reste ni acide ni base en excès.",
+      "Pour un monoacide et une monobase réagissant 1 pour 1, cette condition s’écrit Cₐ·Vₐ = C_b·V_b. Les volumes doivent être exprimés dans la même unité, par exemple en litres."
+     ]
+    },
+    {
+     "titre": "Repérer l’équivalence",
+     "paragraphes": [
+      "Le pH-mètre montre un saut de pH brusque autour de l’équivalence. Pour un acide fort titré par une base forte, le pH à l’équivalence vaut 7 à 25 °C : la solution finale ne contient que des ions spectateurs et de l’eau.",
+      "Un indicateur coloré convient si sa zone de virage contient le pH à l’équivalence. La courbe de titrage permet aussi de lire le volume équivalent au point d’inflexion."
+     ]
+    },
+    {
+     "titre": "Calculer une concentration inconnue",
+     "paragraphes": [
+      "On mesure le volume versé à l’équivalence, V_eq, puis on applique Cₐ = C_b·V_eq / Vₐ. La précision dépend de la lecture du volume : on fait souvent deux titrages concordants avant de retenir la moyenne.",
+      "Le résultat doit être présenté avec son unité mol·L⁻¹ et un nombre de chiffres significatifs cohérent avec les données."
+     ]
+    }
+   ],
+   "exercice": "On titre 20,0 mL d’une solution d’acide chlorhydrique de concentration inconnue par une solution d’hydroxyde de sodium de concentration 0,10 mol·L⁻¹. L’équivalence est atteinte pour un volume de 16,0 mL de base. a) Écrire l’équation de la réaction. b) Calculer la concentration de l’acide. c) Donner le pH à l’équivalence et un indicateur adapté.",
+   "reponse": "a) H₃O⁺ + HO⁻ → 2 H₂O (l’acide chlorhydrique est fort et totalement dissocié). b) Cₐ = C_b·V_eq / Vₐ = 0,10 × 16,0 / 20,0 = 0,080 mol·L⁻¹. c) Le pH à l’équivalence vaut 7 ; un indicateur dont la zone de virage contient 7, comme le bleu de bromothymol (zone 6,0 à 7,6), convient.",
+   "revision": {
+    "prerequis": "Concentration molaire, équation de réaction acido-basique, stœchiométrie.",
+    "au_bac": "Écrivez l’équation avant la relation d’équivalence, convertissez les mL en L et conservez les chiffres significatifs des données.",
+    "verifier": "Pourquoi le pH à l’équivalence vaut-il 7 pour l’acide chlorhydrique titré par la soude ?",
+    "explication": "À l’équivalence, il ne reste ni ions H₃O⁺ ni ions HO⁻ en excès : la solution ne contient que du chlorure de sodium et de l’eau, qui est neutre."
+   },
+   "references": [
+    {
+     "titre": "Site Annales Bac Sénégal",
+     "url": "https://diamanka.github.io/bac-s2-maths-senegal/"
+    }
+   ]
+  }
+ ]
 }
