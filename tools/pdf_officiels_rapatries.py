@@ -11,7 +11,13 @@ def appliquer(records, regles, racine=Path('.')):
     for r in regles:
         assert r['type'] in ('sujet','corrige'), r
         chemin = Path(r['pdf'])
-        assert chemin.parts[0] == 'documents-externes' and '..' not in chemin.parts and chemin.suffix == '.pdf', chemin
+        ancien = r.get('pdf_deja_heberge') is True
+        assert chemin.parts and not chemin.is_absolute() and '..' not in chemin.parts and chemin.suffix == '.pdf', chemin
+        if ancien:
+            assert r['type'] == 'corrige' and len(chemin.parts) == 3 and chemin.parts[0] == r['matiere'], chemin
+            assert r['pdf'] != r['sujet'], chemin
+        else:
+            assert len(chemin.parts) >= 2 and chemin.parts[0] == 'documents-externes', chemin
         contenu = (racine / chemin).read_bytes()
         assert contenu.startswith(b'%PDF-') and sha256(contenu).hexdigest() == r['sha256'], chemin
         source = (racine / r['sujet']).read_bytes()
@@ -41,6 +47,9 @@ def appliquer(records, regles, racine=Path('.')):
             doc = {'href':r['sujet'], 'label':'Transcription du sujet (HTML, non officielle)'}
         else:
             e['c'] = r['pdf']
+            if r.get('pdf_deja_heberge'):
+                # La même référence peut déjà apparaître parmi les compléments.
+                e['documents'] = [d for d in e.get('documents', []) if d.get('href') != r['pdf']]
             e['aide'] = 'Corrigé officiel (PDF)'
             for champ in ('cl','cn','corrige_partiel'):
                 e.pop(champ, None)

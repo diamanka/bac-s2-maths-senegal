@@ -667,3 +667,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Fichiers : `tools/synchroniser-annales.py` (écriture des pages de série à partir du gabarit S2), `index.html` (liens de l’accueil), pages `<série>/index.html` créées ou régénérées, pages de matière `annales-par-serie/<série>/*` (lien de retour seulement).
 - Test en copie propre : exit 0. Vérification en ligne : à faire après déploiement.
 - Restent ouverts : F6 « Chimie » à fusionner dans « Sciences physiques » ; doublon « Anglais » en S3 (corrigé rattaché au mauvais sujet).
+
+### Philosophie 2025 : canevas officiels du premier groupe
+
+- L (2025GL02NA0107) : le canevas de l’Office déjà hébergé est affiché comme corrigé principal, sans dupliquer le fichier. Le corrigé rédigé reste en complément.
+- S (2025GS03NA0108) : canevas de l’Office ajouté pour les séries de son en-tête. S3 conserve le corrigé rédigé ; le 2e groupe et les remplacements ne sont pas modifiés.
