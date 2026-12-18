@@ -16,17 +16,17 @@ Source des chapitres : sujets de bac publiés (1997 à 2026 selon disponibilité
 | Dénombrement | à vérifier dans les sujets | — |
 | Exponentielle (rappel) | à vérifier | — |
 
-## Chapitres LAR existants à étendre aux séries L1, L2 et LA
+## Chapitres LAR étendus aux séries L1, L2 et LA
 
 | Chapitre | Statut |
 |---|---|
-| Suites arithmétiques | à faire (partage L1, L2, LA) |
-| Suites géométriques | à faire (partage L1, L2, LA) |
-| Probabilités : tirage | à faire (partage L1, L2, LA) |
-| Probabilités : deux tirages sans remise | à faire (partage L1, L2, LA) |
-| Statistiques : effectifs cumulés | à faire (partage L1, L2, LA) |
-| Logarithmes et exponentielles | à faire (partage L1, L2, LA) |
-| Fonctions rationnelles | à faire (partage L1, L2, LA) |
+| Suites arithmétiques | fait (partagée L1, L2, LA, LAR) |
+| Suites géométriques | fait (partagée L1, L2, LA, LAR) |
+| Probabilités : tirage | fait (partagée L1, L2, LA, LAR) |
+| Probabilités : deux tirages sans remise | fait (partagée L1, L2, LA, LAR) |
+| Statistiques : effectifs cumulés | fait (partagée L1, L2, LA, LAR) |
+| Logarithmes et exponentielles | fait (partagée L1, L2, LA, LAR) |
+| Fonctions rationnelles | fait (partagée L1, L2, LA, LAR) |
 
 ## Mathématiques S (S1, S2, S1A-S2A, S3, S4, S5)
 
