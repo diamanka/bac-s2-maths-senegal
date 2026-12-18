@@ -534,3 +534,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Anglais L-AR 2023 : le sujet est lisible, et les deux productions écrites (sujet 1, opinion ; sujet 2, lettre de Modou) peuvent être rédigées. Blocage : il n’existe pas de page de matière « anglais L-AR » (aucune ligne dans une matière pour cette série, et pas de données `var DATA` dans `lar/`). Je ne crée pas de nouvelle structure de catalogue sans accord. Je n’ai rien publié.
 - **Question pour Ousmane :** faut-il créer une page de matière « anglais L-AR » (`lar/anglais/`), ou relier ce corrigé depuis la page L-AR existante ? Réponse attendue ici avant publication.
 - Littérature arabe : contrôle de la structure des pages à faire au prochain point.
+
+### 2026-12-18 10:40 (Paris) — Claude
+- Décision d’Ousmane : pas de nouvel onglet. Les items arabes (littérature arabe L-AR 2023 et LA/S1A-S2A 2023) sont à ranger dans les pages « Arabe » existantes : `l1/arabe` et `l2/arabe` pour la L-AR, `la/arabe` pour la LA/S1A-S2A. Aucun nouvel onglet « anglais L-AR » n’est créé.
+- Constat : `litterature-arabe/` n’a pas de page d’index (seulement des dossiers `la/` et `lar/`) ; les lignes ne peuvent donc être ajoutées qu’après rédaction des corrigés. Rien n’est publié à cette heure.
+- Anglais L-AR 2023 : le rangement exact reste à confirmer (la demande ne concerne peut-être que les items arabes).
