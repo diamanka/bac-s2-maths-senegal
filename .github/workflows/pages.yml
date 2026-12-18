@@ -17,18 +17,29 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     env:
-      # Le flux HTTP/2 de git fetch a interrompu plusieurs déploiements avant la génération.
-      GIT_CONFIG_COUNT: "1"
-      GIT_CONFIG_KEY_0: http.version
-      GIT_CONFIG_VALUE_0: HTTP/1.1
       PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - id: checkout
+        uses: actions/checkout@v4
+        continue-on-error: true
         with:
           fetch-depth: 1          # depot volumineux : historique inutile
+      - name: Récupérer l’archive du commit si Git est indisponible
+        if: steps.checkout.outcome == 'failure'
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_dir="$(mktemp -d "$RUNNER_TEMP/annales-source.XXXXXX")"
+          curl --fail --location --silent --show-error --retry 4 --retry-all-errors --connect-timeout 15 --max-time 240 \
+            "https://codeload.github.com/${GITHUB_REPOSITORY}/tar.gz/${GITHUB_SHA}" -o "$source_dir/source.tar.gz"
+          mkdir "$source_dir/files"
+          tar -xzf "$source_dir/source.tar.gz" --strip-components=1 -C "$source_dir/files"
+          test -f "$source_dir/files/index.html"
+          test -f "$source_dir/files/tools/synchroniser-annales.py"
+          rsync -a --exclude .git "$source_dir/files/" "$GITHUB_WORKSPACE/"
       - name: Recalculer les vues et les compteurs (années, séries, matières)
         run: |
           sudo apt-get install -y --no-install-recommends poppler-utils python3-numpy python3-pil >/dev/null
