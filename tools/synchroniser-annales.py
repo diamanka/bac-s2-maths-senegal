@@ -984,7 +984,7 @@ def main():
             def garder(doc):
                 if not any(d['href']==doc['href'] for d in docs):
                     docs.append(doc)
-            garder(dict(href=complet,label='Document d’origine : sujet et corrigé réunis (PDF)'))
+            garder(dict(href=complet,label=r.get('libelle_complet','Document d’origine : sujet et corrigé réunis (PDF)')))
             for e in combines:
                 if e is main: continue
                 for field in ('c','cl'):
@@ -1001,6 +1001,9 @@ def main():
                 for other in e.get('alternatives',()):
                     if other not in main.setdefault('alternatives',[]): main['alternatives'].append(other)
                 es.remove(e)
+            if (redige := r.get('corrige_redige_pdf')):
+                assert main.get('c') == redige, (serie, r['code'], main.get('c'))
+                main['aide'] = 'Corrigé rédigé (non officiel)'
     # Les clés d’évaluation d’anglais vérifiées ne constituent pas des corrigés
     # pédagogiques. Retirer leurs liens de correction, sans supprimer les fichiers
     # ni perdre les versions complètes des sujets avec annexe.
