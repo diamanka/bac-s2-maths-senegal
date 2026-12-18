@@ -993,6 +993,58 @@
      "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
     }
    ]
+  },
+  {
+   "id": "s-integrale-primitive-aire",
+   "titre": "Intégrale : primitive, aire et relation de Chasles",
+   "objectif": "Calculer une intégrale à l’aide d’une primitive, interpréter le résultat comme une aire, puis utiliser la relation de Chasles.",
+   "series": [
+    "s1",
+    "s2",
+    "s1a-s2a"
+   ],
+   "portee": "Séries S (S1, S2, S1A-S2A). Compétences attestées par les sujets de bac S ; exemples originaux.",
+   "sections": [
+    {
+     "titre": "Primitive et intégrale",
+     "paragraphes": [
+      "Une primitive F de f sur un intervalle vérifie F′ = f. Pour f(x) = 3x² + x, une primitive est F(x) = x³ + x²/2.",
+      "L’intégrale de f de a à b vaut ∫ₐᵇ f(x) dx = F(b) − F(a), quelle que soit la primitive choisie, car deux primitives ne diffèrent que d’une constante. On écrit [F(x)]ₐᵇ pour F(b) − F(a)."
+     ]
+    },
+    {
+     "titre": "Interprétation en aire",
+     "paragraphes": [
+      "Si f est positive sur [a ; b], l’intégrale est l’aire, en unités d’aire, du domaine compris entre la courbe, l’axe des abscisses et les droites x = a et x = b.",
+      "Si f change de signe, l’intégrale compte les aires au-dessus de l’axe positivement et celles au-dessous négativement. Pour f(x) = x sur [−1 ; 1], l’intégrale vaut 0 : les deux aires se compensent."
+     ]
+    },
+    {
+     "titre": "Linéarité et relation de Chasles",
+     "paragraphes": [
+      "L’intégrale est linéaire : ∫ (f + g) = ∫ f + ∫ g, et ∫ λf = λ∫ f. La relation de Chasles découpe l’intervalle : ∫ₐᶜ f = ∫ₐᵇ f + ∫ᵇᶜ f.",
+      "Ces règles permettent de calculer une intégrale d’une somme de fonctions usuelles, terme par terme, puis d’additionner les résultats."
+     ]
+    }
+   ],
+   "exercice": "a) Calculer ∫₀² (3x² + x) dx. b) Calculer ∫₁³ 2x dx et vérifier le résultat par l’aire d’un trapèze.",
+   "reponse": "a) F(x) = x³ + x²/2, donc ∫₀² = F(2) − F(0) = (8 + 2) − 0 = 10. b) ∫₁³ 2x dx = [x²]₁³ = 9 − 1 = 8. Le domaine est un trapèze de bases 2 et 6 et de hauteur 2 : aire (2 + 6)/2 × 2 = 8. Le résultat est cohérent.",
+   "revision": {
+    "prerequis": "Primitives des fonctions usuelles (xⁿ, x), calcul d’un trapèze.",
+    "au_bac": "Écrivez la primitive avant les bornes, puis calculez F(b) − F(a) ; si la fonction est négative sur l’intervalle, l’intégrale est négative.",
+    "verifier": "Que vaut ∫₋₁¹ x dx, et pourquoi ?",
+    "explication": "0 : [x²/2] donne 1/2 − 1/2 = 0. L’aire à droite de l’origine et l’aire à gauche ont la même valeur absolue, mais des signes opposés."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Programme de mathématiques (séries S)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf"
+    },
+    {
+     "titre": "Annales de mathématiques S sur le site",
+     "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
+    }
+   ]
   }
  ]
 }
