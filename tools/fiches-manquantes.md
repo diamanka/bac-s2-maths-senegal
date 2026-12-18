@@ -38,8 +38,8 @@ Source des chapitres : sujets de bac publiés (1997 à 2026 selon disponibilité
 | Nombres complexes : conjugué, quotient, équation du second degré | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-complexes-forme-algebrique.html |
 | Loi binomiale : schéma de Bernoulli et espérance | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-loi-binomiale.html |
 | Étude d’une fonction rationnelle : dérivée, variations, asymptotes (limites et dérivation S) | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-etude-fonction-rationnelle.html |
-| Géométrie dans l’espace : équation d’un plan, distance | fait, série S1 seulement (en ligne après déploiement) : fiches/revision/maths/chapitre-s-geometrie-espace-plan.html |
-| Arithmétique : PGCD, Euclide, Bézout | fait, série S1 seulement (en ligne après déploiement) : fiches/revision/maths/chapitre-s-arithmetique-pgcd-bezout.html |
+| Géométrie dans l’espace : équation d’un plan, distance | fait, séries S1 et S1A-S2A (en ligne après déploiement) : fiches/revision/maths/chapitre-s-geometrie-espace-plan.html |
+| Arithmétique : PGCD, Euclide, Bézout | fait, séries S1 et S1A-S2A (en ligne après déploiement) : fiches/revision/maths/chapitre-s-arithmetique-pgcd-bezout.html |
 | Exponentielle et logarithme (S), trigonométrie, équations différentielles | à faire |
 
 Fiches existantes : « Probabilité conditionnelle » et « Module et argument d’un complexe » (séries scientifiques).
