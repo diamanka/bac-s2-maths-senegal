@@ -9,7 +9,7 @@ def appliquer(records, regles, racine=Path('.')):
     cibles = []
     cles = set()
     for r in regles:
-        assert r['type'] in ('sujet','corrige'), r
+        assert r['type'] in ('sujet','corrige','corrige_partiel'), r
         chemin = Path(r['pdf'])
         ancien = r.get('pdf_deja_heberge') is True
         assert chemin.parts and not chemin.is_absolute() and '..' not in chemin.parts and chemin.suffix == '.pdf', chemin
@@ -35,6 +35,11 @@ def appliquer(records, regles, racine=Path('.')):
             if r['type'] == 'sujet':
                 assert r['sujet'].endswith('.html'), cle
                 assert not e.get('sujet_distant') and e.get('sujet_extrait') in (None,r['pdf']), cle
+            elif r['type'] == 'corrige_partiel':
+                # Le correctif officiel ne couvre qu'une partie de l'épreuve :
+                # ni le statut ni le corrigé principal existant ne sont modifiés.
+                assert e.get('c') or e.get('cl'), cle
+                assert r['pdf'] not in (e.get('s'), e.get('c')), cle
             else:
                 assert not any(e.get(k) for k in ('scan_c','corrige_images','alternatives','document_en_premier')), cle
                 if r.get('sha256_corrige_redige'):
@@ -53,6 +58,8 @@ def appliquer(records, regles, racine=Path('.')):
             e['sujet_extrait'] = r['pdf']
             e['sujet_pdf_rapatrie'] = True
             doc = {'href':r['sujet'], 'label':'Transcription du sujet (HTML, non officielle)'}
+        elif r['type'] == 'corrige_partiel':
+            doc = {'href':r['pdf'], 'label':'Corrigé officiel partiel : sujet 1 seulement (PDF)'}
         else:
             e['c'] = r['pdf']
             if r.get('pdf_deja_heberge'):
