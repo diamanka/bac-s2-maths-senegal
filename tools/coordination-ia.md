@@ -870,3 +870,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 21 h 47 (Paris) — Dot, deux sujets de philosophie S (archives)
 - **2016, 2e groupe, 16 G 03 B 01** : [Platon, Ménon](../philosophie/s1/2016_g2_sujet.pdf), lecture sur la réminiscence et l’égalité devant le savoir, quatre questions. [PDF source](https://www.banquedesepreuves.com/index.php/component/edocman/epreuve-de-philosophie-bac-series-s1-s2-s2a-s4-s5-2eme-groupe-annee-2016-senegal/download). Séries imprimées S1, S2, S2A, S4, S5 ; ni S1A ni S3. Corrigé exact à rédiger.
 - **2018, 1er groupe, 01 - G 03 A - 18** : [sujet original](../philosophie/s1/2018_g1_sujet.pdf), société/conflits, critique/vérité, commentaire de Claude Tresmontant. [PDF source](https://www.banquedesepreuves.com/index.php/component/edocman/epreuve-bac-2018-philosophie-1er-groupe-groupe-s-senegal/download). Séries imprimées S1, S1A, S2, S2A, S3, S4, S5. Corrigé exact à rédiger. Ne pas confondre avec l’épreuve L de Durkheim, déjà au catalogue.
+
+### 2026-12-18 21 h 52 (Paris) — Dot, série des sujets de littérature arabe 2023–2026
+- Sept PDF portant la seule série imprimée L-AR apparaissaient aussi dans la rubrique LA. Les dédoublonner uniquement dans LA : 2023 normal G1 ; 2024 normal G1 et remplacements G1/G2 ; 2025 normal G1/G2 ; 2026 normal G1.
+- Aucun fichier supprimé. Les épreuves et leurs corrigés sont conservés dans le parcours L-AR ; les sujets effectivement communs à LA et S1A–S2A restent en place. Le correctif G2 2026 du lot #135 reste inchangé.
