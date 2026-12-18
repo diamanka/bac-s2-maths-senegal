@@ -1336,9 +1336,11 @@ def main():
         if '</head>' in h: h=h.replace('</head>',tags+'</head>',1)
         else: h=re.sub(r'(<meta\s+name="viewport"[^>]*>)',lambda m:m[1]+tags,h,count=1) if re.search(r'<meta\s+name="viewport"',h) else h.replace('<title>',tags+'<title>',1)
         write(q,h)
+    retraits = {}
     if rapatries:
         promotion = runpy.run_path('tools/pdf_officiels_rapatries.py')
         promotion['appliquer'](records, rapatries)
+        retraits = promotion['retirer_transcriptions'](records, rapatries)
     revision = runpy.run_path('tools/fiches-revision.py')
     fiches = revision['charger']()
     for p,(h,a,b,s,m) in config.items():
@@ -1616,7 +1618,7 @@ def main():
         p=f'annees/{y}/index.html'; buckets=defaultdict(list); unique=set()
         for k,e in entries:
             buckets[k].append(e)
-            unique.update(e[f] for f in ('s','c','cl') if e.get(f))
+            unique.update(e[f] for f in ('s','c','cl') if e.get(f) and not (f == 's' and e.get('sujet_transcription_retiree')))
             if e.get('sujet_pdf_rapatrie'): unique.add(e['sujet_extrait'])
             unique.update(doc['href'] for doc in e.get('documents', ()))
             if e.get('scan'): unique.update(e['scan']+'#'+k for k in (('s','c') if e['scan_c'] else ('s',)))
@@ -1845,6 +1847,16 @@ def main():
             h,n=re.subn(r'<meta\s+charset=[^>]+>',lambda m:m[0]+tags,h,count=1,flags=re.I)
             assert n, f'En-tête sans jeu de caractères : {p}'
             write(p,h)
+    # Les sources archivées restent disponibles au générateur, sans être
+    # exposées aux lecteurs. Les anciennes adresses continuent de fonctionner.
+    for ancien,pdf in retraits.items():
+        cible = escape(url(Path(ancien),pdf), quote=True)
+        write(ancien, '<!doctype html><html lang="fr"><head><meta charset="utf-8">'
+              '<meta name="viewport" content="width=device-width, initial-scale=1">'
+              f'<meta http-equiv="refresh" content="0;url={cible}">'
+              f'<link rel="canonical" href="{cible}"><title>Sujet officiel (PDF)</title>'
+              f'</head><body><p><a href="{cible}">Ouvrir le sujet officiel (PDF)</a></p></body></html>')
+    print(f'{len(retraits)} transcriptions retirées du site, avec redirection vers le PDF exact.')
     print(f'{len(config)} pages matière ; {len(panel)} séries ; {len(year_index)} années ; {len(paths)} PDF ; {len(exact)} couples exacts ; {len(mismatches)} couples homonymes écartés')
 
 

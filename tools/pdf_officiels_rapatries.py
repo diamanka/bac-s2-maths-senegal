@@ -65,3 +65,26 @@ def appliquer(records, regles, racine=Path('.')):
             doc = {'href':r['corrige_redige'], 'label':'Corrigé rédigé non officiel (complément)'}
         if not any(d.get('href') == doc['href'] for d in e.setdefault('documents',[])):
             e['documents'].append(doc)
+
+def retirer_transcriptions(records, regles):
+    """Retirer de la publication les transcriptions remplacées dans toutes leurs fiches."""
+    cibles = {r['sujet']: r['pdf'] for r in regles if r['type'] == 'sujet' and r.get('retirer_transcription') is True}
+    usages = {chemin: [] for chemin in cibles}
+    for fiches in records.values():
+        for fiche in fiches:
+            if fiche.get('s') in usages:
+                usages[fiche['s']].append(fiche)
+    retraits = {}
+    for sujet,pdf in cibles.items():
+        fiches = usages[sujet]
+        if not fiches or not all(f.get('sujet_pdf_rapatrie') and f.get('sujet_extrait') == pdf for f in fiches):
+            print(f'Transcription conservée, vérification à compléter pour toutes ses séries : {sujet}')
+            continue
+        retraits[sujet] = pdf
+        for fiche in fiches:
+            fiche['sujet_transcription_retiree'] = True
+    for fiches in records.values():
+        for fiche in fiches:
+            if fiche.get('documents'):
+                fiche['documents'] = [d for d in fiche['documents'] if d.get('href') not in retraits]
+    return retraits
