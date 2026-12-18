@@ -966,3 +966,6 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Problème : sur les pages mathématiques L2 (et L'1), l'onglet Fiches étalait les leçons détaillées par chapitre et la fiche Probabilité conditionnelle, puis tout en bas la carte « Mathématiques : fiches des séries L », d'où une répétition.
 - Correction : les cartes éparses sont retirées du panneau Fiches de L'1 et L2 (`tools/fiches-revision.py`, fonction `cartes`), l'onglet « Fiches de révision » mène directement à l'index complet `fiches/l/maths/index.html` (suites, logarithme et exponentielle, intégrales…), et les 12 leçons détaillées par chapitre ainsi que la fiche Probabilité conditionnelle sont ajoutées à cet index pour qu'aucune fiche ne soit perdue. Sujets et corrigés inchangés. Cache sw.js v552.
 - Statut : publication en cours dans ce lot, vérification en ligne à suivre par Muse après fusion.
+
+### 2026-12-19 (Paris) — Dot, fin du lot histoire-géographie du premier groupe
+- Après contrôle public, les transcriptions 2008, 2013 et 2014 redirigent vers les originaux. Les corrigés rédigés restent accessibles. Le PDF 2014 contient la carte du territoire allemand en page 3.
