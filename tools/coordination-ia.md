@@ -691,3 +691,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 17:35 (Paris) — Claude, correctif sciences physiques S2
 - Périmètre : la page S2 « Physique » pointait encore vers le dossier supprimé `fiches/physique-s2/` (liens des fiches, 404). Liens redirigés vers `fiches/physique-s1/` ; entrées de l’index de recherche de ce dossier retirées.
 - Fichiers : `s2/physique/index.html`, `recherche/search-index.json`. Test en copie propre : exit 0, aucune référence restante.
+
+### 2026-12-18 17:45 (Paris) — Claude, histoire-géographie L-AR
+- Périmètre : retrait des mots arabes dans les leçons de méthode « commentaire historique » et « géographie : données énergétiques » (L-AR). Les étudiants en français ne lisent pas l’arabe. Les verbes de consigne sont expliqués en français seul.
+- Fichier : `tools/lecons-chapitres-histoire-geographie-lar.json`. Test en copie propre : exit 0.
+- Vérification en ligne : à faire après déploiement.
