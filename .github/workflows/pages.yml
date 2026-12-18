@@ -32,14 +32,13 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          source_dir="$(mktemp -d "$RUNNER_TEMP/annales-source.XXXXXX")"
+          archive="$(mktemp "$RUNNER_TEMP/annales-source.XXXXXX.tar.gz")"
+          trap 'rm -f -- "$archive"' EXIT
           curl --fail --location --silent --show-error --retry 4 --retry-all-errors --connect-timeout 15 --max-time 240 \
-            "https://codeload.github.com/${GITHUB_REPOSITORY}/tar.gz/${GITHUB_SHA}" -o "$source_dir/source.tar.gz"
-          mkdir "$source_dir/files"
-          tar -xzf "$source_dir/source.tar.gz" --strip-components=1 -C "$source_dir/files"
-          test -f "$source_dir/files/index.html"
-          test -f "$source_dir/files/tools/synchroniser-annales.py"
-          rsync -a --exclude .git "$source_dir/files/" "$GITHUB_WORKSPACE/"
+            "https://codeload.github.com/${GITHUB_REPOSITORY}/tar.gz/${GITHUB_SHA}" -o "$archive"
+          tar -xzf "$archive" --strip-components=1 -C "$GITHUB_WORKSPACE"
+          test -f "$GITHUB_WORKSPACE/index.html"
+          test -f "$GITHUB_WORKSPACE/tools/synchroniser-annales.py"
       - name: Recalculer les vues et les compteurs (années, séries, matières)
         run: |
           sudo apt-get install -y --no-install-recommends poppler-utils python3-numpy python3-pil >/dev/null
