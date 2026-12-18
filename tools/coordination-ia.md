@@ -625,3 +625,12 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 13:24 (Paris) — Dot, annales
 - Deuxième groupe HG 2020 : sujet absent jusqu’ici, code 2020 G 19-20 B 01, réuni à sa grille concordante (colonisation / discours de Valdiodio Ndiaye et étude de la Chine). Extraits des pages physiques 12–13 et 14–19 du [recueil](https://lepetitkoldois.sn/epreuves-et-corriges-histoire-et-geographie-deuxieme-groupe-bac-2016-a-2024). Les séries suivent l’en-tête : L1a/L1b/L’1, L2, LA, S1/S1A/S2/S2A.
 - Deuxième groupe HG 2022 : épreuve déjà présente, 22G19-20NB0131 ; [grille de l’Office du Bac](https://lepetitkoldois.sn/storage/uploads/2025/07/GRIILLE-HG-2e-TOUR-BAC-2022.pdf) vérifiée et mise en premier, ancien corrigé rédigé toujours accessible. Ni L-AR, ni premier groupe, ni liste « Sujets sans corrigé » modifiés.
+
+### 2026-12-18 (Paris) — Dot, annales
+- Six sujets d’histoire-géographie du deuxième groupe (groupe et séries vérifiés à l’en-tête), sans corrigé exact retrouvé. Le remplacement de 2012 est séparé du deuxième groupe ordinaire. Tous sont signalés dans « Sujets sans corrigé ». La série A de 2007 est S2A uniquement ; aucun ajout en L-AR.
+- [2006, 06 G 19-20 B 01](https://lepetitkoldois.sn/storage/uploads/2025/07/HG-2006-2e-groupe.pdf) : Tiers-Monde et indicateurs socio-économiques de l’Allemagne.
+- [2007, 07 G 19-20 B 01](https://lepetitkoldois.sn/storage/uploads/2025/07/HG-2007-2e-groupe.pdf) : Discours de Gorbatchev et puissance commerciale chinoise.
+- [2011, 11 G -19-20 B 01](https://lepetitkoldois.sn/storage/uploads/2025/07/HG-2011-2e-groupe-1.pdf) : Nouveaux défis de l’ONU et démographie de l’Union européenne.
+- [2012, 12 G 19-20 B 01](https://lepetitkoldois.sn/storage/uploads/2025/07/HG-2014-2e-groupe.pdf) : Bilan de la Seconde Guerre mondiale et leadership chinois en Asie-Pacifique. Le nom 2014 du fichier source est erroné : le sujet imprimé est bien de 2012..
+- [2012 (remplacement), 12 G 19-20 B R](https://lepetitkoldois.sn/storage/uploads/2025/07/HG-2012-2e-groupe-R.pdf) : Session de remplacement : bilan de l’ONU et montée des pays émergents.
+- [2013, 13 G 19-20 B 01](https://lepetitkoldois.sn/storage/uploads/2025/07/HG-2013-2e-groupe-.pdf) : Discours de François Mitterrand en 1989 et Amérique du Nord.
