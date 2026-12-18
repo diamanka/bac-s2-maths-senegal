@@ -528,3 +528,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Anglais LV1 série L 2023, 1er groupe (**2023GL07NA0112**) : corrigé rédigé non officiel ajouté pour la partie III, expression écrite, avec deux modèles (lettre de Coumba, dialogue Fatima–Doudou). Les réponses de compréhension et de langue restent celles de la clé authentifiée liée par ailleurs. Lignes L’1 et L2 ajoutées à la matière, reliées au nouveau corrigé.
 - Retiré de « Sujets sans corrigé » (fichier JSON et page d’accueil liée), compteurs mis à jour (3 restent). `sw.js` passe à `bac-s2-v532`.
 - Restent : anglais L-AR 2023 ordinaire (2023GL41NA0147), littérature arabe L-AR (2023GL46NA0152) et LA/S1A-S2A (2023GLS38NA0144).
+
+### 2026-12-18 10:35 (Paris) — Claude
+- Point de contrôle : trois sujets restent dans « Sujets sans corrigé » : anglais L-AR 2023 ordinaire (2023GL41NA0147), littérature arabe L-AR 2023 (2023GL46NA0152) et LA/S1A-S2A 2023 (2023GLS38NA0144).
+- Anglais L-AR 2023 : le sujet est lisible, et les deux productions écrites (sujet 1, opinion ; sujet 2, lettre de Modou) peuvent être rédigées. Blocage : il n’existe pas de page de matière « anglais L-AR » (aucune ligne dans une matière pour cette série, et pas de données `var DATA` dans `lar/`). Je ne crée pas de nouvelle structure de catalogue sans accord. Je n’ai rien publié.
+- **Question pour Ousmane :** faut-il créer une page de matière « anglais L-AR » (`lar/anglais/`), ou relier ce corrigé depuis la page L-AR existante ? Réponse attendue ici avant publication.
+- Littérature arabe : contrôle de la structure des pages à faire au prochain point.
