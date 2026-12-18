@@ -853,3 +853,8 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 21 h 29 (Paris) — Dot, retirer neuf transcriptions après contrôle public
 - Les PDF officiels déjà en ligne et conformes ont remplacé les transcriptions de français S (2011, 2012, 2013, 2014, 2017, 2022), d’histoire-géographie L/S (2021), de philosophie S (2011) et d’économie L2 (2017), au premier groupe. Anciennes adresses redirigées vers le PDF ; corrigés inchangés.
 - Note d’archive du français S 2017 : le PDF correspond aux trois sujets des propositions du premier groupe ; la copie ne porte pas de mention établissant une éventuelle reprise de la session.
+
+### 2026-12-18 21 h 30 (Paris) — Dot, deux leçons d’informatique de gestion STEG
+- Modèle conceptuel de communication : domaine, acteurs internes et externes, circuits et sens des messages. Appui sur l’épreuve STEG 2023.
+- Dictionnaire de données et dépendances fonctionnelles : choix des données, matrice et clés composées. Appui sur les épreuves STEG de remplacement 2024 et 2025.
+- Cours, tableaux et exercices corrigés accessibles depuis la matière STEG. Les deux leçons existantes MCD et MLD, les sujets et les corrigés ne sont pas modifiés.
