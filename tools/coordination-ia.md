@@ -742,3 +742,10 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 ### 2026-12-18 19:30 (Paris) — Consigne d’Ousmane
 - Les fiches de mathématiques S1 et S2 sont validées par Ousmane. Ne plus les modifier, sauf demande explicite de sa part.
+
+### 2026-12-18 19:50 (Paris) — Claude, fiches de sciences physiques S (S1, S2, S3, S1A/S2A)
+- Consigne d’Ousmane : S1 et S2 ont le même programme de physique-chimie ; un seul jeu de fiches (`fiches/physique-s1/`), titres alignés sur le programme officiel (Office du Bac, programmes de sciences physiques, tome 1 : P1 à P15 et C1 à C9).
+- Titres des 12 fiches alignés sur les intitulés du programme (noms de fichiers inchangés) dans les fiches, les index `fiches/physique-s1/`, `s1/physique/`, `s2/physique/` et `recherche/search-index.json`. « Estérification et hydrolyse » et « Cinétique chimique » inchangées.
+- Nouvelle fiche : `fiches/physique-s1/acides-amines.html` (C9 « Acides α-aminés » : chiralité, projection de Fischer avec figure, zwitterion, pH isoélectrique, liaison peptidique, trois exemples calculés).
+- Compléments : auto-induction et inductance du solénoïde (`dipoles-rl-rc.html`, P8) ; autoprotolyse de l’eau, pOH et indicateurs colorés (`acides-bases.html`, C5).
+- Test en copie propre : exit 0. Pas de comparaison avec les sujets 2024–2026 (consigne du jour). Reste possible : figures et exemples supplémentaires fiche par fiche, sur demande.
