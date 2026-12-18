@@ -13,9 +13,11 @@ EXISTANTES = {
     'economie': [('l2-economie','Notions d’économie de la série L2')],
     'francais': [('l2-francais','Français : méthodes et fiches littéraires')],
     'histoire-geographie': [('l2-histoire-geographie','Repères d’histoire et de géographie L2')],
-    'maths': [('l/maths','Mathématiques : fiches des séries L'),('s1','Mathématiques S1 et S1A : fiches par chapitre'),('s2','Mathématiques S2 et S2A : fiches par chapitre')],
+    'maths': [('s1','Mathématiques S1 et S1A : fiches par chapitre'),('s2','Mathématiques S2 et S2A : fiches par chapitre')],
+    'maths-l': [('l/maths','Mathématiques : fiches des séries L')],
     'philosophie': [('philosophie','Méthodes et notions de philosophie')],
-    'physique': [('l2-physique','Chapitres de sciences physiques L2'),('physique-s1','Chapitres S1'),('physique-s2','Chapitres S2')],
+    'physique': [('physique-s1','Chapitres S1'),('physique-s2','Chapitres S2')],
+    'physique-l': [('l2-physique','Chapitres de sciences physiques L2')],
     'svt': [('svt','Fiches thématiques de SVT')],
 }
 # Les banques spécialisées restent disponibles dans l’index commun,
@@ -59,14 +61,40 @@ def charger():
             result[mat]=fiches
     return result
 
+# Les séries L ont un niveau différent des séries S : mathématiques et sciences physiques
+# ont donc une page propre pour les L (maths-l, physique-l), distincte des pages S.
+NIVEAU_L={'l1','l2','la','lar'}
+VIRTUELS={'maths-l':'maths','physique-l':'physique'}
+LIBELLES_VIRTUELS={'maths-l':'Mathématiques L','physique-l':'Sciences physiques L2'}
+def avec_libelles(matlabel):
+    return lambda m: LIBELLES_VIRTUELS.get(m) or matlabel(m)
+def base_de(mat):
+    return VIRTUELS.get(mat,mat)
+def vue(p,mat):
+    # Mathématiques et physique d'une série L : la version L de la matière.
+    mat=ALIASES.get(mat,mat)
+    if mat in ('maths','physique') and serie_page(p) in NIVEAU_L: return mat+'-l'
+    return mat
+def visible(p,mat,f,lecon=False):
+    ss=f.get('series')
+    if not ss: return True
+    if lecon and base_de(mat) in MATIERES_PARTAGEES: return True
+    s=serie_page(p)
+    if s: return s in ss
+    if mat in VIRTUELS: return any(x in NIVEAU_L for x in ss)
+    if mat in ('maths','physique'): return any(x not in NIVEAU_L for x in ss)
+    return True
+
 def chemin(mat,fiches):
     mat=ALIASES.get(mat,mat)
-    return f'fiches/revision/{mat}/index.html' if mat in fiches else None
+    return f'fiches/revision/{mat}/index.html' if mat in fiches or mat in VIRTUELS else None
 
 def lien(p,mat,fiches,url,matlabel,texte='Fiches de révision'):
-    cible=chemin(mat,fiches)
+    matlabel=avec_libelles(matlabel)
+    m=vue(p,mat)
+    cible=chemin(m,fiches)
     if not cible:return ''
-    return f'<p class="revision-acces" style="max-width:780px;margin:.65rem auto;padding-inline:.6rem"><a class="back" href="{escape(url(p,cible))}" aria-label="{escape(texte+" : "+matlabel(ALIASES.get(mat,mat)))}">{escape(texte)}</a></p>'
+    return f'<p class="revision-acces" style="max-width:780px;margin:.65rem auto;padding-inline:.6rem"><a class="back" href="{escape(url(p,cible))}" aria-label="{escape(texte+" : "+matlabel(m))}">{escape(texte)}</a></p>'
 
 def marque(s):
     return DEBUT+s+FIN
@@ -90,20 +118,19 @@ def serie_page(p):
     return None
 
 def lecons_page(p,mat):
-    s=serie_page(p)
-    mat=ALIASES.get(mat,mat)
-    return [f for f in LECONS.get(mat,()) if mat in MATIERES_PARTAGEES or not s or not f.get('series') or s in f['series']]
+    m=vue(p,mat)
+    return [f for f in LECONS.get(base_de(m),()) if visible(p,m,f,True)]
 
 def cartes(p,mat,fiches,url,matlabel):
-    mat=ALIASES.get(mat,mat)
-    detaillees=''.join(carte(p,LECON['chemin'](mat,f),f['titre'],
-                        sous_titre_lecon(f,mat,matlabel),url,i,'📖')
-                      for i,f in enumerate(lecons_page(p,mat)))
-    serie=serie_page(p)
-    return detaillees+''.join(carte(p,f'fiches/revision/{mat}/fiche-{i+1}.html',f['titre'],
-                        f'Fiche · {matlabel(mat)}',url,i)
-                   for i,f in enumerate(fiches.get(mat,()))
-                   if not serie or not f.get('series') or serie in f['series'])
+    matlabel=avec_libelles(matlabel)
+    m=vue(p,mat); b=base_de(m)
+    detaillees=''.join(carte(p,LECON['chemin'](b,f),f['titre'],
+                        sous_titre_lecon(f,m,matlabel),url,i,'📖')
+                      for i,f in enumerate(lecons_page(p,m)))
+    return detaillees+''.join(carte(p,f'fiches/revision/{b}/fiche-{i+1}.html',f['titre'],
+                        f'Fiche · {matlabel(m)}',url,i)
+                   for i,f in enumerate(fiches.get(b,()))
+                   if visible(p,m,f))
 
 def complements(p,mat,url):
     serie=serie_page(p)
@@ -129,10 +156,11 @@ def entete_exercices():
             '<h2>Exercices corrigés</h2><p>Essayez d’abord, puis ouvrez le corrigé pour vous vérifier.</p></div>')
 
 def entrainement(p,mat,fiches,url):
-    mat=ALIASES.get(mat,mat)
+    m=vue(p,mat); b=base_de(m)
     cards=[]
-    for i,f in enumerate(fiches.get(mat,()),1):
-        fiche=url(p,f'fiches/revision/{mat}/fiche-{i}.html')
+    for i,f in enumerate(fiches.get(b,()),1):
+        if not visible(p,m,f): continue
+        fiche=url(p,f'fiches/revision/{b}/fiche-{i}.html')
         cards.append(f"""<article class="ex-card"><span class="ex-badge">Exercice {i:02}</span>
 <h3>{escape(f['titre'])}</h3><p>{escape(f['exercice'])}</p>
 <details><summary>Voir le corrigé</summary><p>{escape(f['reponse'])}</p></details>
@@ -177,7 +205,7 @@ def inserer(h,p,mat,fiches,url,matlabel):
     h=re.sub(re.escape(DEBUT)+r'.*?'+re.escape(FIN),'',h,flags=re.S)
     chapitres=cartes(p,mat,fiches,url,matlabel)
     mat_index=ALIASES.get(mat,mat)
-    plus=complements(p,mat_index,url)
+    plus=complements(p,vue(p,mat_index),url)
     ajoute=(serie_page(p),mat_index) in BANQUES_AJOUTEES
     if mat_index in MATIERES_PARTAGEES:
         # Pas de seconde carte vers une banque déjà exposée par des liens natifs.
@@ -277,11 +305,20 @@ def unifier_tete(h,p,serie,url,label):
     return h.replace('<body class="matiere-modele">',debut+style+fin+'<body class="matiere-modele">',1).replace('</header>','</header>'+debut+nav+fin,1)
 
 def publier(fiches,panel,page,write,url,matlabel,label):
+    matlabel=avec_libelles(matlabel)
     hub='fiches/revision/index.html'
     matieres={}
     for s,buckets in panel.items():
         for _,m in buckets:
             matieres.setdefault(ALIASES.get(m,m),[]).append((s,m))
+    # Annales des séries L rangées dans la matière L ; celles des séries S restent dans la matière S.
+    for base,v in VIRTUELS.items():
+        if base in matieres:
+            niveau_l=[x for x in matieres[base] if x[0] in NIVEAU_L]
+            matieres[base]=[x for x in matieres[base] if x[0] not in NIVEAU_L]
+            matieres[v]=niveau_l
+    for v in VIRTUELS:
+        matieres.setdefault(v,[])
     style='''<style>
 .rev-note{color:var(--mut);margin:.4rem 0 1rem}
 .rev-list>li{margin:.45rem 0;line-height:1.55}
@@ -298,8 +335,10 @@ a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-off
     for m in sorted(matieres,key=matlabel):
         p=chemin(m,fiches)
         if not p:continue
+        b=base_de(m)
         txt=matlabel(m)
-        lecons=LECONS.get(m,[])
+        tout=LECONS.get(b,[])
+        lecons=[f for f in tout if visible(p,m,f,True)]
         nb=len(lecons)
         repere=(f'{nb} '+('leçon détaillée' if nb==1 else 'leçons détaillées')) if nb else 'Fiches de révision'
         pages.append(carte(hub,p,txt,repere,url,len(pages)))
@@ -309,21 +348,24 @@ a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-off
         annales=' · '.join(a(p,f'annales-par-serie/{s}/index.html#{actual}',label(s)) for s,actual in sorted(set(matieres[m])))
         write(p,page(p,f'Fiches de révision · {txt}','Annales du Bac Sénégal',
                      ressources(p,url)+style+nav+intro+grille(cartes(p,m,fiches,url,matlabel)+complements(p,m,url))+
-                     f'<h2>S’entraîner avec les annales</h2><p>{annales}</p>'))
-        for i,f in enumerate(lecons):
+                     (f'<h2>S’entraîner avec les annales</h2><p>{annales}</p>' if annales else '')))
+        if m!=b:
+            # Les leçons et fiches d'une matière L sont écrites avec la matière de base.
+            continue
+        for i,f in enumerate(tout):
             q=LECON['chemin'](m,f)
             liens=[a(q,p,f'← Fiches de {txt}')]
             if i:
-                liens.append(a(q,LECON['chemin'](m,lecons[i-1]),'Chapitre précédent'))
-            if i+1<len(lecons):
-                liens.append(a(q,LECON['chemin'](m,lecons[i+1]),'Chapitre suivant'))
+                liens.append(a(q,LECON['chemin'](m,tout[i-1]),'Chapitre précédent'))
+            if i+1<len(tout):
+                liens.append(a(q,LECON['chemin'](m,tout[i+1]),'Chapitre suivant'))
             style_lecon=f'<link rel="stylesheet" href="{escape(url(q,"fiches-lecons.css?v=2"))}">'
             nav_lecon='<nav class="lc-nav" aria-label="Navigation des leçons">'+''.join(liens)+'</nav>'
             titre_scope='Épreuves et exemples de référence : ' if m in MATIERES_PARTAGEES else 'Parcours : '
             scope=('<p class="lc-portee">'+titre_scope+escape(' · '.join(label(s) for s in f['series']))+'</p>') if f.get('series') else ''
             write(q,page(q,f['titre'],f'Leçon de révision · {txt}',
                          style_lecon+nav_lecon+scope+LECON['corps'](q,f,url)))
-        for i,f in enumerate(fiches[m],1):
+        for i,f in enumerate(fiches.get(m,[]),1):
             q=f'fiches/revision/{m}/fiche-{i}.html'
             points=''.join(f'<li>{escape(x)}</li>' for x in f['points'])
             source=f'<p class="rev-note">{a(q,f["source"],f.get("source_label","Source"))}</p>' if f.get('source') else ''
@@ -334,4 +376,4 @@ a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-off
     if pages:
         write(hub,page(hub,'Fiches de révision du Bac','Repères et exercices corrigés par matière',
                        ressources(hub,url)+style+'<p><a class="back" href="../../">← Accueil des annales</a></p>'+grille(''.join(pages))))
-    return sorted(set(matieres)-set(fiches))
+    return sorted(set(m for m in matieres if m not in VIRTUELS)-set(fiches))
