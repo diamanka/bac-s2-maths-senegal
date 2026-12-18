@@ -6,6 +6,12 @@
 - 2e groupe (estimation catalogues+fichiers, même matrice 987) : ~483/987 présents, reste ~504 cases. S1 ~66/147, S2 ~69/147, L'1 ~170/336, L2 ~178/357.
 - Cases ≠ épreuves uniques : sujets partagés comptés par série (HG L/S, français/philo/maths/anglais L, langues L'1/L2).
 
+## Contrôles complémentaires du 18 décembre, 21 h (Paris)
+- **Économie L2, 2e groupe** : 2010 et 2011 sont maintenant en ligne (13e et 14e années couvertes selon cette matrice). Le remplacement 2021 `21G23RB0133` est aussi en ligne et distinct du sujet ordinaire ; pas de case supplémentaire pour 2021.
+- **Français L’1/L2, 2e groupe** : le sujet commun 2022 `22G37NB0148` est en ligne ; une épreuve, deux cases dans cette matrice.
+- **Anglais S1/S2, 2e groupe, session normale** : non programmé en 2025 et en 2026 selon les calendriers officiels [2025, p. 2](https://www.officedubac.sn/wp-content/uploads/2025/06/Calendrier-S.pdf#page=2) et [2026, p. 2](https://officedubac.sn/wp-content/uploads/2026/05/2-Calendrier-Bac-General-Series-S.pdf#page=2). Ne pas compter ces quatre cases comme manquantes ; pas de conclusion pour les autres années ou remplacements.
+- Les totaux affichés plus haut sont le relevé initial de Muse ; ne pas en déduire un nouveau total sans recalcul complet.
+
 ## Ajouts récents de Dot (18/12, coordination)
 Économie L2 g2 2006/2007/2008/2012/2014 ; français L g2 2007/2009 ; HG g2 2006/2007/2011/2012(+rempl.)/2013/2019/2020/2021(2 variantes)/2023 ; philo S g2 2008/2017 ; maths L g2 2011/2017/2021 ; arabe LV1 2024 remplacement g1 ; physique S1 2024 remplacement g1 (corrigé) ; STEG bonus hors matrice (info 2024 rempl., éco 2025). Économie L2 g2 2013/2016/2017 (PR #128). Liste sans corrigé : 22 en ligne à 20 h 18 (19 + 3 économie L2).
 
