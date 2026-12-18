@@ -1,0 +1,47 @@
+# Index de suivi des fiches manquantes
+
+Mis à jour le 18 décembre 2026. Statuts : **à faire**, **en cours**, **fait** (en ligne après déploiement : à vérifier).
+Règles de partage : mathématiques partagées entre les séries L (L1, L2, LA, LAR) ; physique partagée entre les séries S ; français, anglais et philosophie partagés entre toutes les séries qui les ont.
+Source des chapitres : sujets de bac publiés (1997 à 2026 selon disponibilité). Le programme officiel sert de repère.
+
+## Mathématiques L (L1, L2, LA, LAR)
+
+| Chapitre | Statut | Fichier |
+|---|---|---|
+| Limites et continuité | fait (en ligne après déploiement) | fiches/revision/maths/chapitre-l-limites-continuite.html |
+| Étude de fonctions : asymptotes et branches infinies | fait (en ligne après déploiement) | fiches/revision/maths/chapitre-l-etude-fonctions-asymptotes.html |
+| Dérivabilité, tangentes, sens de variation | à faire | — |
+| Ajustement linéaire (droite de régression, corrélation) | à faire | — |
+| Inéquations et signes ; polynômes (Hörner) | à faire | — |
+| Dénombrement | à vérifier dans les sujets | — |
+| Exponentielle (rappel) | à vérifier | — |
+
+## Chapitres LAR existants à étendre aux séries L1, L2 et LA
+
+| Chapitre | Statut |
+|---|---|
+| Suites arithmétiques | à faire (partage L1, L2, LA) |
+| Suites géométriques | à faire (partage L1, L2, LA) |
+| Probabilités : tirage | à faire (partage L1, L2, LA) |
+| Probabilités : deux tirages sans remise | à faire (partage L1, L2, LA) |
+| Statistiques : effectifs cumulés | à faire (partage L1, L2, LA) |
+| Logarithmes et exponentielles | à faire (partage L1, L2, LA) |
+| Fonctions rationnelles | à faire (partage L1, L2, LA) |
+
+## Mathématiques S (S1, S2, S1A-S2A, S3, S4, S5)
+
+| Chapitre | Statut |
+|---|---|
+| Ensemble des chapitres S | à établir (programme S et sujets S à relever) |
+
+Fiches existantes : « Probabilité conditionnelle » et « Module et argument d’un complexe » (séries scientifiques).
+
+## Physique (séries S, partagée)
+
+| Chapitre | Statut |
+|---|---|
+| Liste des chapitres | à établir (sujets de physique S à relever) |
+
+## Autres matières
+
+Voir `tools/fiches-checklist.md` pour l’état des dossiers. Chaque matière y est à compléter selon le même principe : relever les chapitres dans les sujets, puis cocher ici.
