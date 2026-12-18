@@ -34,6 +34,15 @@ MATIERES_EN_TETE = {
     's2': ('maths', 'physique', 'svt'),
     'l1': ('histoire-geographie', 'philosophie', 'francais', 'anglais'),
     'l2': ('histoire-geographie', 'philosophie', 'francais', 'anglais'),
+    # Séries techniques : mêmes premières matières que S2 (mathématiques, sciences physiques).
+    's3': ('maths', 'physique', 'svt'),
+    's4': ('maths', 'physique', 'svt'),
+    's5': ('maths', 'physique', 'svt'),
+    's4-s5': ('maths', 'physique', 'svt'),
+    'stidd': ('maths', 'physique'),
+    'steg': ('maths', 'physique'),
+    'f6': ('maths', 'physique'),
+    't1-t2': ('maths', 'physique'),
 }
 
 def ordre_matiere(serie, matiere):
