@@ -1,7 +1,8 @@
 # Checklist des fiches de révision
 
 État au 18 décembre 2026, d’après les dossiers `fiches/revision/`. Règles de partage :
-- Mathématiques et sciences physiques : une seule fiche pour toutes les séries L (L1, L2, LK, LA, LAR…), dupliquée à l’identique dans chacune.
+- Mathématiques : une seule fiche pour toutes les séries L (L1, L2, LK, LA, LAR…), dupliquée à l’identique dans chacune.
+- Sciences physiques : une seule fiche pour toutes les séries S, dupliquée à l’identique dans chacune.
 - Français, anglais, philosophie : une seule fiche partagée par toutes les séries qui ont la matière.
 
 Chaque matière indique les fiches présentes. La liste des chapitres manquants reste à établir d’après le programme officiel et les sujets du bac publiés.
