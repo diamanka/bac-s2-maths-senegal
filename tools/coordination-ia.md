@@ -469,3 +469,6 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 ### 2026-12-18, matin (Paris) — Dot / ChatGPT
 - Oscar a demandé de finaliser les quatre références allemand 2013. Les quatre sujets de l’Office du Bac sont rapatriés depuis Terminales Examen : LV1/LV2, premier et deuxième groupes, deux pages intactes par épreuve. Codes 13 G 06 A 01, 13 G 11 A 01, 13 G 06 B 01 et 13 G 11 B 01. Les transcriptions et les quatre corrigés rédigés exacts sont conservés sans changement. Ne pas recréer de fiche ni de corrigé. Les marqueurs seront actualisés après vérification publique.
+
+### 2026-12-18, matin (Paris) — Dot / ChatGPT : vérification finale
+- Les quatre PDF d’allemand 2013 sont en production : contenu identique aux fichiers source, bonne épreuve et bon corrigé dans chacune des vues année, série et matière. Les quatre références sont maintenant marquées intégrées. Aucun autre document n’a été changé par cette mise à jour des marqueurs.
