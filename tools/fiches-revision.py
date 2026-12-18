@@ -131,6 +131,10 @@ def cartes(p,mat,fiches,url,matlabel):
     if serie_page(p) in ('s3','s1a','s1a-s2a') and mat in ('maths','physique'):return ''
     # Français, anglais, philosophie, histoire-géographie : seules les fiches de la banque commune sont proposées.
     if ALIASES.get(mat,mat) in MATIERES_PARTAGEES:return ''
+    # Mathématiques L'1/L2 (demande d'Ousmane, 19/12) : pas de cartes éparses dans
+    # l'onglet Fiches, l'entrée mène directement à l'index des fiches des séries L,
+    # qui regroupe aussi les leçons détaillées par chapitre.
+    if mat=='maths' and serie_page(p) in ('l1','l2'):return ''
     m=vue(p,mat); b=base_de(m)
     detaillees=''.join(carte(p,LECON['chemin'](b,f),f['titre'],
                         sous_titre_lecon(f,m,matlabel),url,i,'📖')
@@ -288,6 +292,13 @@ def inserer(h,p,mat,fiches,url,matlabel):
             legacy=escape(url(p,'fiches/l/maths/index.html')).removesuffix('index.html')
             h=re.sub(r'<p(?: [^>]*)?><a href="'+re.escape(legacy)+r'(?:index\.html)?">Fiches de mathématiques des séries littéraires</a></p>','',h,count=1)
         chapitres+=plus
+    if mat_index=='maths' and serie_page(p) in ('l1','l2'):
+        # Onglet Fiches = lien direct vers l'index complet des fiches des séries L.
+        cible=escape(url(p,'fiches/l/maths/index.html'))
+        lien_fiches=(f'<a class="sec" id="pt-fic" href="{cible}" '
+                     'style="display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none">Fiches de révision</a>')
+        h,n=re.subn(r'<(?:button|a)\b[^>]*\bid="pt-fic"[^>]*>.*?</(?:button|a)>',lien_fiches,h,count=1,flags=re.S)
+        assert n==1,(p,'onglet fiches maths L introuvable')
     h=re.sub(r'<body(?: class="matiere-modele")?>',lambda x:marque(ressources(p,url))+x[0],h,count=1)
     debut_js='/* début cartes révision */'
     fin_js='/* fin cartes révision */'
