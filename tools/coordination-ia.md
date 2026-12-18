@@ -560,3 +560,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 11:30 (Paris) — Claude
 - Ousmane a répondu « Oui créer » : onglet « Littérature arabe » créé dans le lot LAR (`la/l-ar/arabe/index.html`, carte ajoutée dans `lar/index.html`). Il pointe vers le sujet 2023GL46NA0152 et le corrigé partiel. Le sujet reste dans « Sujets sans corrigé » (corrigé non complet). sw.js passe à v534.
 - Reste : analyse du poème et dissertation (LAR), littérature arabe LA/S1A-S2A 2023 (2023GLS38NA0144).
+
+### 2026-12-18 10:54 (Paris) — Dot, annales
+- Arabe LV1 2024, remplacement du 1er groupe, code 2024GL08RA0113 : sujet de deux pages (migration) et corrigé officiel concordant dans les vues L’1/L2. L’expression écrite reste à l’appréciation du correcteur : le PDF officiel n’en donne pas de modèle.
+- [PDF groupé original de l’Office](https://officedubac.sn/wp-content/uploads/2024/10/ARABE-LV1-REMPL-24.pdf) conservé comme référence. Le sujet RB du 2e groupe et sa correction ne sont pas modifiés.
