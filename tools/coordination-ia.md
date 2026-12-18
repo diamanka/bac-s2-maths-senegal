@@ -547,3 +547,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 10:55 (Paris) — Claude
 - Littérature arabe L-AR 2023, 1er groupe (**2023GL46NA0152**) : sujet lu. Trois sujets : analyse d’un poème (رثاء), dissertation sur la littérature écrite en arabe au Sénégal (poésie et prose), et résumé d’un passage critique au tiers (12 pts) suivi de la discussion d’une idée (8 pts). Aucun corrigé publié à cette heure : la rédaction en arabe demande plus de temps que le créneau d’une heure.
 - Proposition : publier d’abord un corrigé partiel du résumé et de la discussion, puis compléter l’analyse et la dissertation. À confirmer.
+
+### 2026-12-18 11:00 (Paris) — Claude
+- Anglais L-AR 2023, 1er groupe (2023GL41NA0147) : corrigé de l’expression écrite relié dans la page « Anglais » de la série LAR (`la/l-ar/anglais/index.html`), comme demandé. Retiré de « Sujets sans corrigé » (reste 2 items, tous deux littérature arabe LAR et LA/S1A-S2A). sw.js passe à v533.
+- Littérature arabe : à traiter ensuite, dans les pages « Arabe » existantes.
