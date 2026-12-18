@@ -327,7 +327,8 @@ a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-off
             q=f'fiches/revision/{m}/fiche-{i}.html'
             points=''.join(f'<li>{escape(x)}</li>' for x in f['points'])
             source=f'<p class="rev-note">{a(q,f["source"],f.get("source_label","Source"))}</p>' if f.get('source') else ''
-            article=f'<article class="ch rev-sheet"><h2>L’essentiel</h2><ul class="rev-list">{points}</ul><h2>À vous de jouer</h2><p>{escape(f["exercice"])}</p><details><summary>Voir le corrigé de l’exercice</summary><p>{escape(f["reponse"])}</p></details>{source}</article>'
+            encadre=(f'<aside class="lc-discipline" style="margin:1.2rem 0;padding:.5rem .8rem;border:1px solid currentColor;border-radius:.5rem;display:inline-block">Discipline : <b>{escape(f["discipline"])}</b></aside>') if f.get('discipline') else ''
+            article=f'<article class="ch rev-sheet"><h2>L’essentiel</h2><ul class="rev-list">{points}</ul><h2>À vous de jouer</h2><p>{escape(f["exercice"])}</p><details><summary>Voir le corrigé de l’exercice</summary><p>{escape(f["reponse"])}</p></details>{source}{encadre}</article>'
             back=f'<p><a class="back" href="./">← Fiches de {escape(txt)}</a></p><p class="rev-note">Fiche de travail non officielle.</p>'
             write(q,page(q,f['titre'],f'Fiche de révision · {txt}',style+back+article))
     if pages:

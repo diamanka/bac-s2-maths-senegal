@@ -634,3 +634,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - [2012, 12 G 19-20 B 01](https://lepetitkoldois.sn/storage/uploads/2025/07/HG-2014-2e-groupe.pdf) : Bilan de la Seconde Guerre mondiale et leadership chinois en Asie-Pacifique. Le nom 2014 du fichier source est erroné : le sujet imprimé est bien de 2012..
 - [2012 (remplacement), 12 G 19-20 B R](https://lepetitkoldois.sn/storage/uploads/2025/07/HG-2012-2e-groupe-R.pdf) : Session de remplacement : bilan de l’ONU et montée des pays émergents.
 - [2013, 13 G 19-20 B 01](https://lepetitkoldois.sn/storage/uploads/2025/07/HG-2013-2e-groupe-.pdf) : Discours de François Mitterrand en 1989 et Amérique du Nord.
+
+### 2026-12-18 14:40 (Paris) — Claude, fiches de révision
+- Périmètre : chimie du titrage acido-basique (S1, S2) et chimie de l’estérification (L2) rangées dans la section « sciences physiques », comme au bac (deux premiers exercices de chimie, trois de physique). Fichiers touchés : `tools/lecons-chapitres-physique-l2.json` (ajout seul, sans reformatage), `tools/lecons-chapitres-sciences-2.json` (retrait de la leçon déplacée), `tools/fiches-revision-sciences.json`, `tools/fiches-lecons.py` et `tools/fiches-revision.py` (encadré « Discipline » en bas de page), `tools/lecons-chapitres-histoire-geographie-lar.json` (encadré Histoire/Géographie).
+- Test du générateur en copie propre : exit 0. Pages régénérées et copiées : `fiches/revision/physique/*`, `fiches/revision/histoire-geographie/` (quatre chapitres), `fiches/revision/index.html`.

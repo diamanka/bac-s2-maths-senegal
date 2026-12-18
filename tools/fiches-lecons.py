@@ -159,6 +159,12 @@ def figure(f):
     return (f'<figure class="lc-figure"><h3>{title}</h3><p class="lc-axes"><b>Horizontal :</b> {xl} · <b>Vertical :</b> {yl}</p>'+
             ''.join(svg)+legend+f'<figcaption>{caption}</figcaption><details><summary>Lire les valeurs du graphique</summary>{table}</details></figure>')
 
+def encadre_discipline(f):
+    # Encadré de fin de page : la discipline du cours (Physique, Chimie, Histoire, Géographie).
+    d=f.get('discipline')
+    return (f'<aside class="lc-discipline" style="margin:1.2rem 0;padding:.5rem .8rem;border:1px solid currentColor;border-radius:.5rem;display:inline-block">'
+            f'Discipline : <b>{escape(d)}</b></aside>') if d else ''
+
 def corps(p,f,url):
     meta=f'<p class="lc-objectif"><strong>Objectif.</strong> {texte(f["objectif"])}</p>'
     lang=f.get('lang','fr')
@@ -185,4 +191,4 @@ def corps(p,f,url):
                  +texte(revision['explication'])+'</p></details></section>')
     details+='</article>'
     refs=''.join(f'<li><a href="{escape(url(p,q["url"]))}">{texte(q["titre"])}</a></li>' for q in f['references'])
-    return meta+details+'<footer class="lc-sources"><h2>Sources et prolongements</h2><ul>'+refs+'</ul></footer>'
+    return meta+details+encadre_discipline(f)+'<footer class="lc-sources"><h2>Sources et prolongements</h2><ul>'+refs+'</ul></footer>'
