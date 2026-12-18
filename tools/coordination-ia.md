@@ -753,3 +753,10 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 ### 2026-12-18 20:10 (Paris) — Claude, compléments des fiches de sciences physiques S
 - Périmètre (programme officiel, mêmes fiches pour S1, S2, S3, S1A/S2A) : quantité de mouvement et mouvement rectiligne sinusoïdal avec figure (`cinematique-dynamique.html`, P1–P2) ; énergie du satellite et vitesse de libération (`satellites.html`, P4) ; rails de Laplace et roue de Barlow (`magnetisme-laplace.html`, P7) ; spectrographe de masse avec figure (`projectiles-champs.html`, P6) ; puissance en régime forcé et pendules (`oscillations.html`, P10–P11) ; cellule photoélectrique et potentiel d’arrêt (`atome-photon.html`, P13) ; datation (`nucleaire.html`, P15) ; nomenclature des dérivés d’acides (`acides-carboxyliques.html`, C3). Un exemple chiffré vérifié par calcul pour chaque ajout, sauf quantité de mouvement et pendules (exemple dans le texte).
 - Test en copie propre : exit 0. Pas de comparaison avec les sujets 2024–2026 (consigne du jour).
+
+### 2026-12-18 20:40 (Paris) — Claude, classement chimie puis physique des fiches de sciences physiques
+- Consigne d’Ousmane : classer d’abord la chimie, puis la physique, et indiquer la matière et le chapitre au lieu de « Série S2 ».
+- `fiches/physique-s1/index.html` (page commune à S1, S2, S3, S1A–S2A) : deux rubriques, « Chimie » (C1 à C9) puis « Physique » (P1 à P15), dans l’ordre du programme officiel ; chaque carte indique « Fiche · Chimie · C3 » ou « Fiche · Physique · P4 ».
+- `s1/physique/index.html` et `s2/physique/index.html` : même ordre, même étiquette (« Fiche · Chimie · C1–C2 · Série S2 ») et intertitres Chimie / Physique.
+- Chaque fiche : sous-titre « Chimie · Chapitre C4 · Séries S » ou « Physique · Chapitres P3 et P6 · Séries S ».
+- Test en copie propre : exit 0.
