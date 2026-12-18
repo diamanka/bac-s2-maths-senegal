@@ -572,3 +572,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Littérature arabe LA, S1A, S2A 2023 (2023GLS38NA0144) : corrigé complet (explication du poème, sujet d’écriture, résumé et discussion), lié dans la même page.
 - « Sujets sans corrigé » : vide. Compteurs à 0. sw.js passe à v535.
 - À vérifier : la page S1A-S2A du dossier `annales-par-serie/s1a-s2a/litterature-arabe/` (générée) n’a pas été touchée.
+
+### 2026-12-18 11:48 (Paris) — Dot, annales
+- Deux grilles de l’Office du Bac rattachées uniquement aux sujets communs L/S vérifiés : 2025 ordinaire, 2e groupe (2025GLS19-20NB0127), et 2026 ordinaire, 1er groupe (2026GLS19-20NA0127 dans le catalogue, tirage « N° 1 »). Les rédigés restent accessibles en complément ; aucun changement des sujets, du L-AR, des remplacements ni de la liste « Sujets sans corrigé ».
+- Sources : [2025, 2e groupe](https://officedubac.sn/wp-content/uploads/2025/07/Grille-HG-2eme-groupe.pdf) (4 pages) et [2026, 1er groupe](https://officedubac.sn/wp-content/uploads/2026/07/GRILLES-HG-BAC-2026.docx.pdf) (9 pages), comparées à toutes les options des sujets.
