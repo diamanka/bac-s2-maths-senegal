@@ -132,8 +132,21 @@ def cartes(p,mat,fiches,url,matlabel):
                    for i,f in enumerate(fiches.get(b,()))
                    if visible(p,m,f))
 
+S1_FICHES=(
+    ('geometrie-espace','Géométrie dans l’espace','🧊'),('arithmetique','Arithmétique','🔢'),
+    ('suites-probas','Suites et probabilités','🎯'),('fonctions','Étude de fonctions','📊'),
+    ('transformations','Complexes et transformations','🔷'),('integrales','Intégrales et aires','∫'),
+    ('equations-diff','Équations différentielles','y′'),('geometrie-plane','Géométrie plane','📐'),
+    ('courbes-planes','Courbes planes','🔶'),
+)
 def complements(p,mat,url):
     serie=serie_page(p)
+    # S3 et S1A suivent le programme de S1 : ses fiches sont étalées directement, sans onglet S1.
+    etales=''
+    if mat=='maths' and serie in {'s3','s1a','s1a-s2a'}:
+        etales=''.join(carte(p,f'fiches/s1/{f}.html',t,'Fiche · Série S1, même programme',url,i,ico)
+                       for i,(f,t,ico) in enumerate(S1_FICHES)
+                       if Path(f'fiches/s1/{f}.html').is_file())
     # Bac commun S2–S2A–S4–S5 : complexes et probabilités (2024),
     # logarithme et exponentielle (2025). Ne pas assimiler tous les cours.
     if mat=='maths' and serie in {'s4','s5','s4-s5'}:
@@ -143,9 +156,10 @@ def complements(p,mat,url):
                            ('probas','Probabilités'),
                            ('exp-log','Exponentielle et logarithme'),
                        )) if Path(f'fiches/s2/{f}.html').is_file())
-    return ''.join(carte(p,f'fiches/{d}/index.html',t,'Fiches par chapitre',url,i+2,'📖')
+    return etales+''.join(carte(p,f'fiches/{d}/index.html',t,'Fiches par chapitre',url,i+2,'📖')
                    for i,(d,t) in enumerate(EXISTANTES.get(mat,()))
                    if (not serie or d not in SERIES_BANQUES or serie in SERIES_BANQUES[d])
+                   and not (etales and d=='s1')
                    and Path(f'fiches/{d}/index.html').is_file())
 
 def grille(cards):

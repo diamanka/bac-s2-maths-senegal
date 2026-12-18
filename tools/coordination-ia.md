@@ -672,3 +672,6 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 - L (2025GL02NA0107) : le canevas de l’Office déjà hébergé est affiché comme corrigé principal, sans dupliquer le fichier. Le corrigé rédigé reste en complément.
 - S (2025GS03NA0108) : canevas de l’Office ajouté pour les séries de son en-tête. S3 conserve le corrigé rédigé ; le 2e groupe et les remplacements ne sont pas modifiés.
+### 2026-12-18 17:05 (Paris) — Claude, fiches de mathématiques S3 et S1A
+- Périmètre : pages de mathématiques S3 et S1A-S2A (S1A) : la carte « Mathématiques S1 et S1A : fiches par chapitre » est remplacée par les neuf fiches S1 étalées directement. La carte S2 reste en S1A. Aucun onglet S1 en S3.
+- Fichiers : `tools/fiches-revision.py`, `annales-par-serie/s3/maths/index.html`, `annales-par-serie/s1a-s2a/maths/index.html`. Test en copie propre : exit 0.
