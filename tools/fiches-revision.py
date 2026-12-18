@@ -129,6 +129,8 @@ def cartes(p,mat,fiches,url,matlabel):
     # S3 et S1A–S2A suivent S1 en maths et en sciences physiques : seules les fiches de S1 (étalées par
     # `complements`) sont proposées ; les anciennes fiches générales de ces séries sont retirées.
     if serie_page(p) in ('s3','s1a','s1a-s2a') and mat in ('maths','physique'):return ''
+    # Français, anglais, philosophie, histoire-géographie : seules les fiches de la banque commune sont proposées.
+    if ALIASES.get(mat,mat) in MATIERES_PARTAGEES:return ''
     m=vue(p,mat); b=base_de(m)
     detaillees=''.join(carte(p,LECON['chemin'](b,f),f['titre'],
                         sous_titre_lecon(f,m,matlabel),url,i,'📖')
@@ -205,9 +207,10 @@ def entete_exercices():
 def entrainement(p,mat,fiches,url):
     m=vue(p,mat); b=base_de(m)
     cards=[]
-    if serie_page(p) in ('s3','s1a','s1a-s2a') and ALIASES.get(m,m) in ('maths','physique'):
+    mi=ALIASES.get(m,m)
+    if (serie_page(p) in ('s3','s1a','s1a-s2a') and mi in ('maths','physique')) or mi in MATIERES_PARTAGEES:
         # Plus d'exercices généraux : renvoi vers les exercices de S1 (même programme).
-        cible=url(p,f"annales-par-serie/s1/{ALIASES.get(m,m)}/index.html")+'#exercices'
+        cible=url(p,f"s1/{mi}/index.html")+'#exercices'
         return ('<div class="ex-grid"><article class="ex-card"><span class="ex-badge">Même programme que S1</span>'
                 '<h3>Exercices corrigés</h3><p>Les exercices de cette matière sont ceux de la série S1 (même programme).</p>'
                 f'<p><a href="{escape(cible)}">Ouvrir les exercices</a></p></article></div>')
@@ -267,7 +270,7 @@ def inserer(h,p,mat,fiches,url,matlabel):
                  for d,_ in EXISTANTES.get(mat_index,()))
         ajoute=not deja
         if deja:plus=''
-    forcer=bool(plus) and serie_page(p) in ('s3','s1a','s1a-s2a') and mat_index in ('maths','physique')
+    forcer=bool(plus) and ((serie_page(p) in ('s3','s1a','s1a-s2a') and mat_index in ('maths','physique')) or mat_index in MATIERES_PARTAGEES)
     if not chapitres and not (ajoute and plus) and not forcer:return h
     if ajoute:
         if mat_index=='maths':

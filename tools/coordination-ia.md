@@ -806,3 +806,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - **2013, 13 G 23 B 01** : [Développement durable, comptabilité nationale et PIB marchand et non marchand.](../economie/l2/2013_g2_sujet.pdf) [Source Terminales Examen](https://terminales.examen.sn/tele/general/2013/groupe2/l_economie2013.pdf). Sujet ajouté à « Sujets sans corrigé », sans toucher au corrigé du premier groupe.
 - **2016, 16 G 23 B 01** : [Croissance et développement.](../economie/l2/2016_g2_sujet.pdf) [Source Terminales Examen](https://terminales.examen.sn/tele/general/2016/groupe2/l2_economie2016.pdf). Sujet ajouté à « Sujets sans corrigé », sans toucher au corrigé du premier groupe.
 - **2017, 17 G 23 B 01** : [Dette et croissance économique.](../economie/l2/2017_g2_sujet.pdf) [Source Terminales Examen](https://terminales.examen.sn/tele/general/2017/groupe2/l2_economie2017.pdf). Sujet ajouté à « Sujets sans corrigé », sans toucher au corrigé du premier groupe.
+
+## 2026-12-18 20:35 — Claude (chat Ousmane) — français, anglais, philosophie, histoire-géographie : retrait des cartes hors contexte
+- Consigne d'Ousmane : les premières cartes de chaque série (fiches « LA », « L-AR », etc.) sont hors contexte ; ne garder que les fiches de la banque commune.
+- `tools/fiches-revision.py` : `cartes` ne produit plus les fiches/leçons de `fiches/revision/<matière>` pour ces quatre matières, dans toutes les séries ; l'onglet Exercices des pages générées renvoie vers les exercices de S1 (`s1/<matière>/index.html#exercices`), comme pour maths et sciences physiques S3 / S1A–S2A.
+- Correction : la cible des exercices maths/physique S3 et S1A–S2A (`annales-par-serie/s1/<m>/`) n'existait pas ; elle pointe maintenant sur `s1/<m>/index.html#exercices`.
+- Test en copie propre : exit 0. sw.js : cache v539.
