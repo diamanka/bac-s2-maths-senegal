@@ -879,6 +879,63 @@
      "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
     }
    ]
+  },
+  {
+   "id": "l-ajustement-lineaire",
+   "titre": "Ajustement linéaire : droite de régression et prévision",
+   "objectif": "Calculer le point moyen, la droite de régression de Y en X et le coefficient de corrélation, puis faire une prévision avec prudence.",
+   "series": [
+    "l1",
+    "l2",
+    "la",
+    "lar"
+   ],
+   "portee": "Séries L (L1, L2, LA, LAR). Compétences attestées par les sujets de bac L ; exemples originaux.",
+   "sections": [
+    {
+     "titre": "Nuage de points et point moyen",
+     "paragraphes": [
+      "Un nuage de points M(x ; y) représente une série statistique à deux variables. Le point moyen G a pour coordonnées (x̄ ; ȳ), où x̄ et ȳ sont les moyennes des deux séries. Si le nuage est allongé le long d’une droite, on peut chercher un ajustement affine.",
+      "Le point moyen appartient toujours à la droite de régression : c’est un contrôle utile après le calcul."
+     ]
+    },
+    {
+     "titre": "Droite de régression de Y en X",
+     "paragraphes": [
+      "La droite des moindres carrés est y = ax + b, avec a = Σ(xᵢ − x̄)(yᵢ − ȳ) / Σ(xᵢ − x̄)² et b = ȳ − a·x̄. Le signe de a donne le sens de la liaison.",
+      "Pour interpréter, on dit que la droite ajuste le nuage au sens des moindres carrés ; on ne démontre pas la formule au bac, on l’applique avec les totaux du tableau."
+     ]
+    },
+    {
+     "titre": "Coefficient de corrélation et prévision",
+     "paragraphes": [
+      "Le coefficient de corrélation r = Σ(xᵢ − x̄)(yᵢ − ȳ) / √(Σ(xᵢ − x̄)² · Σ(yᵢ − ȳ)²) est compris entre −1 et 1. Plus |r| est proche de 1, plus la liaison linéaire est forte.",
+      "Une prévision se fait en remplaçant x par la valeur voulue dans y = ax + b. Elle est fiable à l’intérieur des valeurs observées ; prolonger la droite au-delà est une extrapolation, à présenter avec prudence."
+     ]
+    }
+   ],
+   "exercice": "Une série donne x = 1, 2, 3, 4 et y = 3, 5, 6, 8. a) Calculer x̄ et ȳ. b) Déterminer la droite de régression de y en x (a = Σ(xᵢ − x̄)(yᵢ − ȳ)/Σ(xᵢ − x̄)²). c) Donner la prévision pour x = 5. d) Calculer r et l’interpréter.",
+   "reponse": "a) x̄ = 2,5 et ȳ = 5,5. b) Σ(xᵢ − x̄)(yᵢ − ȳ) = 8 et Σ(xᵢ − x̄)² = 5, donc a = 1,6 ; b = 5,5 − 1,6 × 2,5 = 1,5 : y = 1,6x + 1,5. c) Pour x = 5, y = 9,5. d) Σ(yᵢ − ȳ)² = 13, donc r = 8/√65 ≈ 0,99 : la liaison linéaire est très forte et positive.",
+   "revision": {
+    "prerequis": "Moyennes, sommes de produits, racine carrée, résolution d’une équation du premier degré.",
+    "au_bac": "Remplissez le tableau des écarts (xᵢ − x̄) et (yᵢ − ȳ) avant de calculer a, puis vérifiez que la droite passe par le point moyen.",
+    "verifier": "Pourquoi la droite de régression passe-t-elle par le point moyen (2,5 ; 5,5) dans l’exercice ?",
+    "explication": "Par construction b = ȳ − a·x̄, donc a·x̄ + b = ȳ : en x̄ = 2,5, la droite vaut 1,6 × 2,5 + 1,5 = 5,5."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Programme de mathématiques (séries L)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2024/07/maths-l-ar-1er-gr.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+    }
+   ]
   }
  ]
 }
