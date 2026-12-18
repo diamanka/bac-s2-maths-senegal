@@ -1201,6 +1201,58 @@
      "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
     }
    ]
+  },
+  {
+   "id": "s-etude-fonction-rationnelle",
+   "titre": "Étude d’une fonction rationnelle : dérivée, variations et asymptotes",
+   "objectif": "Calculer la dérivée d’un quotient, dresser le tableau de variations, puis déterminer les limites et les asymptotes d’une fonction rationnelle.",
+   "series": [
+    "s1",
+    "s2",
+    "s1a-s2a"
+   ],
+   "portee": "Séries S (S1, S2, S1A-S2A). Compétences attestées par les sujets de bac S ; exemples originaux.",
+   "sections": [
+    {
+     "titre": "Dérivée d’un quotient et signe",
+     "paragraphes": [
+      "Pour f = u/v, f′ = (u′v − uv′)/v². Le signe de f′ se lit sur le numérateur, puisque v² est positif (v ≠ 0).",
+      "Pour f(x) = x²/(x + 1) sur ℝ \\ {−1}, f′(x) = (2x(x + 1) − x²)/(x + 1)² = x(x + 2)/(x + 1)². La dérivée s’annule en 0 et −2."
+     ]
+    },
+    {
+     "titre": "Tableau de variations",
+     "paragraphes": [
+      "On reporte les zéros de f′ et la valeur interdite −1 dans un tableau. f′ est positive sur ]−∞ ; −2[ et ]0 ; +∞[, négative sur ]−2 ; −1[ et ]−1 ; 0[.",
+      "f est donc croissante sur ]−∞ ; −2], décroissante sur [−2 ; −1[ et ]−1 ; 0], puis croissante sur [0 ; +∞[. Elle admet un maximum local f(−2) = −4 et un minimum local f(0) = 0."
+     ]
+    },
+    {
+     "titre": "Limites et asymptotes",
+     "paragraphes": [
+      "En −1, le numérateur vaut 1 et le dénominateur tend vers 0 : la droite x = −1 est asymptote verticale, avec des limites infinies de signes opposés à gauche et à droite.",
+      "Par division, x² = (x + 1)(x − 1) + 1, donc f(x) = x − 1 + 1/(x + 1). Comme 1/(x + 1) tend vers 0 à l’infini, la droite y = x − 1 est asymptote oblique."
+     ]
+    }
+   ],
+   "exercice": "Soit f(x) = x²/(x + 1) sur ℝ \\ {−1}. a) Calculer f′(x) et étudier son signe. b) Dresser le tableau de variations. c) Déterminer l’asymptote verticale et l’asymptote oblique.",
+   "reponse": "a) f′(x) = x(x + 2)/(x + 1)², négative entre −2 et 0 (sauf en −1), positive ailleurs. b) f croît sur ]−∞ ; −2], décroît sur [−2 ; −1[ et ]−1 ; 0], croît sur [0 ; +∞[ ; f(−2) = −4 et f(0) = 0. c) x = −1 est asymptote verticale ; y = x − 1 est asymptote oblique, car f(x) = x − 1 + 1/(x + 1).",
+   "revision": {
+    "prerequis": "Dérivée d’un quotient, signe d’un produit, division euclidienne d’un polynôme par un binôme.",
+    "au_bac": "Factorisez la dérivée avant d’étudier son signe, notez les valeurs interdites dans le tableau et faites la division avant de conclure à une asymptote oblique.",
+    "verifier": "Pourquoi la droite y = x − 1 est-elle asymptote oblique à la courbe ?",
+    "explication": "f(x) − (x − 1) = 1/(x + 1) tend vers 0 quand x tend vers ±∞ : la courbe se rapproche de la droite à l’infini."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Programme de mathématiques (séries S)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf"
+    },
+    {
+     "titre": "Annales de mathématiques S sur le site",
+     "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
+    }
+   ]
   }
  ]
 }

@@ -37,6 +37,7 @@ Source des chapitres : sujets de bac publiés (1997 à 2026 selon disponibilité
 | Raisonnement par récurrence et suites définies par récurrence | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-recurrence-suites.html |
 | Nombres complexes : conjugué, quotient, équation du second degré | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-complexes-forme-algebrique.html |
 | Loi binomiale : schéma de Bernoulli et espérance | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-loi-binomiale.html |
+| Étude d’une fonction rationnelle : dérivée, variations, asymptotes (limites et dérivation S) | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-etude-fonction-rationnelle.html |
 
 Fiches existantes : « Probabilité conditionnelle » et « Module et argument d’un complexe » (séries scientifiques).
 
