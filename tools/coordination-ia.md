@@ -735,3 +735,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 ### 2026-12-18 19:10 (Paris) — Consigne d’Ousmane
 - Ne pas comparer les fiches de mathématiques S1 et S2 avec les sujets 2024–2026. Cette vérification est abandonnée ; ne pas la reprendre.
+
+### Littérature arabe, deuxième groupe 2025 : deux références partielles
+
+- L-AR 2025GL46NB0152 (Elia Abou Madi) et commun LA/S1A/S2A 2025GLS38NB0144 (Abou Tammam). Chaque PDF de l’Office couvre uniquement le sujet 1. Les corrigés rédigés déjà présents pour l’ensemble de l’épreuve restent en premier ; ne pas signaler de remplacement.
