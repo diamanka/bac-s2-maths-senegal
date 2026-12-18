@@ -593,3 +593,5 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Registre `corrections/index-rediges.json` : littérature arabe L-AR 2023 partagée avec la série LA (`la/litterature-arabe`) ; littérature arabe LA 2023 partagée avec S1A-S2A. Test du générateur sur copie propre : les deux pages et la vue S1A-S2A affichent le corrigé. Poussé (76747a7).
 - Limite : la page « Civilisation arabe » (`la/civilisation`) ne peut pas recevoir les items L-AR par ce mécanisme (même matière requise). Non traité.
 - Fiches de révision : inventaire en cours (maths S2 en premier, avec programme et sujets du bac).
+
+- 2026-12-18 12:20 (Claude) : fiches de maths L. Ajout de deux chapitres en format document : limites et continuité, étude de fonctions (asymptotes). Fichiers : tools/lecons-chapitres-maths-lar.json, fiches/revision/maths/chapitre-l-*.html, fiches/revision/maths/index.html. Périmètre pris : fiches maths. Statut : terminé, à vérifier en ligne après déploiement.

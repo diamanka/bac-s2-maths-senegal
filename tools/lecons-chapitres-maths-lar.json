@@ -1,692 +1,806 @@
 {
-  "maths": [
+ "maths": [
+  {
+   "id": "lar-suites-arithmetiques",
+   "titre": "Suites arithmétiques : terme, cumul et seuil",
+   "objectif": "Reconnaître une évolution à écart constant et distinguer le montant d’une période, le total déjà versé et le solde.",
+   "series": [
+    "lar"
+   ],
+   "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels de 2025 et 2026 ; il ne présente pas l’intégralité du programme.",
+   "sections": [
     {
-      "id": "lar-suites-arithmetiques",
-      "titre": "Suites arithmétiques : terme, cumul et seuil",
-      "objectif": "Reconnaître une évolution à écart constant et distinguer le montant d’une période, le total déjà versé et le solde.",
-      "series": [
-        "lar"
-      ],
-      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels de 2025 et 2026 ; il ne présente pas l’intégralité du programme.",
-      "sections": [
-        {
-          "titre": "Reconnaître une suite arithmétique · المتتالية الحسابية",
-          "paragraphes": [
-            "Une suite attribue une valeur uₙ à chaque rang entier n. Le rang (الرتبة) sert à repérer une date ou une étape ; le terme (الحدّ) est la valeur à cette étape. Si le même nombre r est ajouté à chaque passage, on a uₙ₊₁ = uₙ + r. La raison (الأساس) est alors la différence uₙ₊₁ − uₙ, dans la même unité que uₙ.",
-            "Dans 12, 16, 20, les différences valent 4 ; dans 12, 16, 21, elles valent 4 puis 5. Trois valeurs d’écart égal ne suffisent pas à prouver que le modèle vaut ensuite : l’énoncé doit préciser la règle, ou on doit la déduire d’une relation donnée. Une hausse de 4 000 F CFA chaque mois est additive. Une hausse de 4 % chaque mois est multiplicative : n’appliquez pas la même formule."
-          ]
-        },
-        {
-          "titre": "Trouver un terme sans tout recalculer",
-          "paragraphes": [
-            "Si le terme u₁ correspond au premier mois, entre le 1er et le nᵉ il y a n − 1 passages : uₙ = u₁ + (n − 1)r. Si le départ est au rang 0, uₙ = u₀ + nr. Plus généralement, u_b − u_a = (b − a)r. Pour vérifier une formule, remplacez n par le premier rang annoncé : vous devez retrouver sa valeur.",
-            "Exemple original : un atelier verse 12 000 F CFA le premier mois, puis ajoute 4 000 F CFA à chaque versement. En milliers de F CFA, uₙ = 12 + 4(n − 1). Le cinquième versement vaut donc 28, soit 28 000 F CFA, car quatre augmentations ont eu lieu. Pour retrouver la raison à partir de u₂ = 16 et u₅ = 28, on divise l’écart 12 par trois passages, pas par quatre."
-          ]
-        },
-        {
-          "titre": "Calculer une somme et lire le solde · المجموع",
-          "paragraphes": [
-            "Sₙ = u₁ + ⋯ + uₙ = n(u₁ + uₙ)/2. Pourquoi ? Écrivez la somme une fois dans l’ordre et une fois à l’envers. À chaque colonne, le terme qui augmente de r est compensé par celui qui diminue de r. Les n colonnes donnent donc 2Sₙ = n(u₁ + uₙ). Cette méthode vaut aussi si la raison est négative. Entre les rangs a et b inclus, le nombre de termes est b − a + 1.",
-            "Pour l’atelier, S₅ = 5(12 + 28)/2 = 100 milliers de F CFA. Avec un objectif de 135 000 F CFA et sans frais ni intérêts, il manque alors 35 000 F CFA. S₆ = 132 et S₇ = 168 en milliers : le seuil est franchi pour la première fois au 7ᵉ mois. Si le dernier versement est plafonné au solde, on ne verse que 3 000 F CFA au 7ᵉ mois. Avec des versements positifs, le cumul est croissant : comparer les deux rangs voisins prouve la minimalité."
-          ]
-        },
-        {
-          "titre": "Rédiger une réponse qui distingue les trois montants",
-          "paragraphes": [
-            "Avant de calculer, notez le rang et sa date, puis écrivez la quantité attendue : uₙ pour le versement du mois, Sₙ pour tout ce qui a été versé, capital de départ − Sₙ pour ce qui reste dans un modèle sans frais. Pour un seuil A, cherchez le premier entier n avec Sₙ ≥ A : arrondir un résultat sans vérifier les deux rangs voisins ne suffit pas.",
-            "En 2025, le sujet demande de décrire un salaire hebdomadaire puis de calculer un versement et un total. En 2026, le remboursement demande de distinguer somme payée, reste dû et nombre de mois. Les nombres de l’atelier sont différents des données des deux épreuves."
-          ]
-        }
-      ],
-      "figure": {
-        "type": "graphe",
-        "titre": "Versement d’un mois et cumul depuis le début",
-        "abscisse": "Mois (rang entier)",
-        "ordonnee": "Milliers de F CFA",
-        "nom": "Versement du mois",
-        "points": [
-          [
-            1,
-            12
-          ],
-          [
-            2,
-            16
-          ],
-          [
-            3,
-            20
-          ],
-          [
-            4,
-            24
-          ],
-          [
-            5,
-            28
-          ]
-        ],
-        "comparaison": {
-          "nom": "Somme versée depuis le début",
-          "points": [
-            [
-              1,
-              12
-            ],
-            [
-              2,
-              28
-            ],
-            [
-              3,
-              48
-            ],
-            [
-              4,
-              72
-            ],
-            [
-              5,
-              100
-            ]
-          ]
-        },
-        "legende": "Les marqueurs correspondent aux seuls rangs définis ; les traits servent de guides. Au rang 5, le versement vaut 28 et le cumul vaut 100. Les écarts entre les cumuls successifs valent les versements."
-      },
-      "exercice": "Une association prévoit 9 000 F CFA la première semaine, puis augmente le versement de 2 000 F CFA à chaque semaine. Écrivez uₙ, calculez le sixième versement et le total des six premières semaines. À quelle semaine atteint-elle pour la première fois 70 000 F CFA ?",
-      "reponse": "En milliers de F CFA, uₙ = 9 + 2(n − 1). u₆ = 19 et S₆ = 6(9 + 19)/2 = 84. Comme u₅ = 17, S₅ = 5(9 + 17)/2 = 65. Les versements étant tous positifs, le seuil est atteint pour la première fois en semaine 6 : 65 < 70 ≤ 84.",
-      "revision": {
-        "prerequis": "Calculer un écart, identifier une unité et résoudre une inégalité simple.",
-        "au_bac": "Justifier le choix du modèle par la différence, puis préciser ce que représente chaque montant.",
-        "verifier": "Si u₀ = 18 et r = −3, que valent u₄ et la somme de u₀ à u₄ ?",
-        "explication": "u₄ = 18 − 4 × 3 = 6. Il y a cinq termes (18, 15, 12, 9 et 6), donc le total vaut 5(18 + 6)/2 = 60."
-      },
-      "references": [
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
-        },
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
-        }
-      ]
+     "titre": "Reconnaître une suite arithmétique · المتتالية الحسابية",
+     "paragraphes": [
+      "Une suite attribue une valeur uₙ à chaque rang entier n. Le rang (الرتبة) sert à repérer une date ou une étape ; le terme (الحدّ) est la valeur à cette étape. Si le même nombre r est ajouté à chaque passage, on a uₙ₊₁ = uₙ + r. La raison (الأساس) est alors la différence uₙ₊₁ − uₙ, dans la même unité que uₙ.",
+      "Dans 12, 16, 20, les différences valent 4 ; dans 12, 16, 21, elles valent 4 puis 5. Trois valeurs d’écart égal ne suffisent pas à prouver que le modèle vaut ensuite : l’énoncé doit préciser la règle, ou on doit la déduire d’une relation donnée. Une hausse de 4 000 F CFA chaque mois est additive. Une hausse de 4 % chaque mois est multiplicative : n’appliquez pas la même formule."
+     ]
     },
     {
-      "id": "lar-probabilites-tirage",
-      "titre": "Probabilités d’un tirage : lire, compter, justifier",
-      "objectif": "Passer d’une condition écrite en français ou en arabe à une liste d’issues ou à une lecture de tableau.",
-      "series": [
-        "lar"
-      ],
-      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels de 2025 et 2026 ; il ne présente pas l’intégralité du programme.",
-      "sections": [
-        {
-          "titre": "Définir l’univers et les événements",
-          "paragraphes": [
-            "L’univers Ω (فضاء العيّنات) est l’ensemble des résultats possibles ; une issue est un résultat individuel ; un événement (حادثة) est un ensemble d’issues. Quand toutes les issues ont la même probabilité, P(A) = nombre d’issues favorables / nombre total d’issues. Avant d’utiliser ce quotient, expliquez pourquoi les unités tirées sont équiprobables : le simple fait qu’il y ait deux catégories ne signifie pas qu’elles ont chacune une probabilité de 1/2.",
-            "Exemple : on tire au hasard un ticket parmi douze, numérotés de 1 à 12. Il y a douze issues équiprobables, pas seulement les deux issues « pair » et « impair ». Avec A = « porter un numéro multiple de 3 », les issues favorables sont 3, 6, 9 et 12, d’où P(A) = 4/12 = 1/3."
-          ]
-        },
-        {
-          "titre": "Traduire précisément « et », « ou », « au moins »",
-          "paragraphes": [
-            "A ∩ B, l’intersection (التقاطع), signifie que les deux conditions doivent être vraies. A ∪ B, la réunion (الاتحاد), signifie qu’au moins l’une est vraie, y compris les deux à la fois. Si l’on additionne les effectifs de A et de B, les issues communes sont comptées deux fois : n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Le complément Aᶜ signifie « pas A » et P(Aᶜ) = 1 − P(A).",
-            "Dans l’exemple des tickets, si B = « numéro au moins égal à 9 », alors B = {9, 10, 11, 12}. A ∩ B = {9, 12} ; A ∪ B contient six tickets. Ainsi P(A ou B) = (4 + 4 − 2)/12 = 1/2, tandis que P(A et B) = 2/12 = 1/6. « Au moins 9 » inclut 9 ; « strictement supérieur à 9 » l’exclut."
-          ]
-        },
-        {
-          "titre": "Lire un tableau à double entrée",
-          "paragraphes": [
-            "Dans le tableau original ci-dessous, chaque objet est choisi avec la même probabilité. La case ligne Bleu, colonne Modèle 1 compte 5 objets sur 24, donc P(Bleu et Modèle 1) = 5/24. La marge de la ligne donne P(Bleu) = 8/24. La marge de la colonne donne P(Modèle 1) = 10/24.",
-            "Pour « Bleu ou Modèle 1 », on obtient (8 + 10 − 5)/24 = 13/24. Vérification par le complément : les 7 objets rouges du Modèle 2 et les 4 verts du Modèle 2 ne satisfont aucune condition. Il reste 24 − 11 = 13 objets. Dans ce calcul, le dénominateur est toujours 24. Si le tirage était restreint à la seule ligne bleue, il ne resterait que huit objets possibles : ce serait une autre expérience."
-          ]
-        },
-        {
-          "titre": "Méthode de rédaction au bac",
-          "paragraphes": [
-            "Donnez d’abord l’univers ou l’effectif total. Reformulez ensuite l’événement avec ses bornes et ses connecteurs. Écrivez enfin le numérateur explicite, le quotient puis le résultat simplifié. Vérifiez que le résultat est entre 0 et 1 et que la probabilité d’un « et » ne dépasse aucune des probabilités prises séparément.",
-            "Le sujet L-AR 2025 utilise un tableau par couleur et par modèle ; celui de 2026 utilise des objets numérotés et combine parité et seuil. Une lecture attentive des mots « au moins », « inférieur » et « ou » fait donc partie du calcul, et pas seulement de l’introduction."
-          ]
-        }
-      ],
-      "figure": {
-        "type": "tableau",
-        "titre": "Tirage d’un objet dans un stock fictif",
-        "entetes": [
-          "Couleur",
-          "Modèle 1",
-          "Modèle 2",
-          "Total"
-        ],
-        "lignes": [
-          [
-            "Bleu",
-            "5",
-            "3",
-            "8"
-          ],
-          [
-            "Rouge",
-            "2",
-            "7",
-            "9"
-          ],
-          [
-            "Vert",
-            "3",
-            "4",
-            "7"
-          ],
-          [
-            "Total",
-            "10",
-            "14",
-            "24"
-          ]
-        ],
-        "legende": "L’intersection se lit dans une case, une caractéristique seule se lit dans une marge. Les marges donnent le même total général."
-      },
-      "exercice": "On tire un ticket numéroté de 1 à 18 au hasard. Soit A = « numéro impair » et B = « numéro inférieur ou égal à 6 ». Calculez P(A), P(B), P(A et B), P(A ou B) et P(ni A ni B).",
-      "reponse": "A a 9 issues et B en a 6. Les tickets 1, 3 et 5 sont dans A et B. On obtient P(A) = 1/2 ; P(B) = 1/3 ; P(A ∩ B) = 1/6 ; P(A ∪ B) = (9 + 6 − 3)/18 = 2/3 ; et P(ni A ni B) = 1 − 2/3 = 1/3. Vérification : les numéros pairs strictement supérieurs à 6 sont 8, 10, 12, 14, 16 et 18.",
-      "revision": {
-        "prerequis": "Savoir comparer des entiers, simplifier des fractions et lire un tableau à double entrée.",
-        "au_bac": "Chercher si l’événement demandé est une case, une marge, une intersection ou une réunion.",
-        "verifier": "Dans le tableau, quelle est la probabilité de tirer un objet vert ou du Modèle 2 ?",
-        "explication": "La ligne verte compte 7 objets, la colonne Modèle 2 en compte 14, et leur intersection en compte 4. La réunion vaut donc (7 + 14 − 4)/24 = 17/24."
-      },
-      "references": [
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
-        },
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
-        }
-      ]
+     "titre": "Trouver un terme sans tout recalculer",
+     "paragraphes": [
+      "Si le terme u₁ correspond au premier mois, entre le 1er et le nᵉ il y a n − 1 passages : uₙ = u₁ + (n − 1)r. Si le départ est au rang 0, uₙ = u₀ + nr. Plus généralement, u_b − u_a = (b − a)r. Pour vérifier une formule, remplacez n par le premier rang annoncé : vous devez retrouver sa valeur.",
+      "Exemple original : un atelier verse 12 000 F CFA le premier mois, puis ajoute 4 000 F CFA à chaque versement. En milliers de F CFA, uₙ = 12 + 4(n − 1). Le cinquième versement vaut donc 28, soit 28 000 F CFA, car quatre augmentations ont eu lieu. Pour retrouver la raison à partir de u₂ = 16 et u₅ = 28, on divise l’écart 12 par trois passages, pas par quatre."
+     ]
     },
     {
-      "id": "lar-statistiques-effectifs-cumules",
-      "titre": "Statistiques : effectifs, classes et pourcentages",
-      "objectif": "Construire un tableau d’effectifs cumulés et savoir ce que les classes permettent de conclure.",
-      "series": [
-        "lar"
-      ],
-      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels de 2025 et 2026 ; il ne présente pas l’intégralité du programme.",
-      "sections": [
-        {
-          "titre": "Comprendre classe, centre et effectif",
-          "paragraphes": [
-            "Un effectif (التكرار) compte les observations. L’effectif total N est la somme des effectifs des classes. Une classe (فئة) regroupe des valeurs dans un intervalle : [5 ; 10[ comprend 5 mais non 10. Les classes doivent permettre de classer chaque observation une seule fois. Leur centre est (borne basse + borne haute)/2 ; ce n’est ni l’effectif ni une mesure observée.",
-            "Dans notre exemple fictif de notes sur 20, les classes sont [0 ; 5[, [5 ; 10[, [10 ; 15[ et [15 ; 20]. La dernière inclut 20 pour ne perdre aucune note maximale. Le centre de [10 ; 15[ vaut 12,5 et son effectif vaut 14. Si l’effectif total 40 et les trois premières lignes 6, 10, 14 sont connus, l’effectif manquant vaut 40 − (6 + 10 + 14) = 10."
-          ]
-        },
-        {
-          "titre": "Construire le cumulé croissant",
-          "paragraphes": [
-            "L’effectif cumulé croissant (التكرار المتراكم الصاعد) additionne la ligne courante et toutes les classes précédentes. Commencez par 6 ; ajoutez 10 pour obtenir 16 ; ajoutez 14 pour obtenir 30 ; ajoutez 10 pour retrouver 40. Le cumulé ne décroît jamais et finit à N. Une classe isolée se retrouve en soustrayant deux cumulés voisins : 30 − 16 = 14.",
-            "La fréquence est un quotient : effectif de la classe / N. Le pourcentage de la classe [10 ; 15[ vaut 100 × 14/40 = 35 %. Le pourcentage cumulé jusqu’à cette classe vaut 100 × 30/40 = 75 %. Ce ne sont pas deux façons de nommer la même quantité : 35 % concerne une classe, 75 % en regroupe trois."
-          ]
-        },
-        {
-          "titre": "Répondre aux questions de seuil sans inventer des notes",
-          "paragraphes": [
-            "Dans l’exemple, les notes strictement inférieures à 15 se trouvent dans les trois premières classes : 30 élèves, soit 75 %. Les notes au moins égales à 15 concernent les 10 élèves restants, soit 25 %. On peut déduire ce résultat par complément : 100 % − 75 % = 25 %. Il serait en revanche impossible de donner exactement la proportion strictement supérieure à 15 si l’on ne sait pas combien de notes valent exactement 15.",
-            "Si le seuil est 12, il coupe une classe. Les 10 élèves de la dernière classe ont tous au moins 12 et les 16 des deux premières classes sont tous en dessous. Les 14 de [10 ; 15[ peuvent se répartir des deux côtés. On peut donc encadrer la proportion de notes au moins égales à 12 entre 25 % et 60 %, mais pas donner de valeur exacte sans données supplémentaires. N’inventez pas une répartition uniforme."
-          ]
-        },
-        {
-          "titre": "Organiser le tableau au bac",
-          "paragraphes": [
-            "Séparez les colonnes : classes, centres, effectifs, effectifs cumulés et pourcentages. Notez le dénominateur N et indiquez si le pourcentage est simple ou cumulé. Vérifiez le dernier cumul, le retour à 100 % pour la somme des pourcentages simples à l’arrondi près, et les crochets de l’intervalle avant d’utiliser un complément.",
-            "L’épreuve L-AR 2026 fait compléter un tableau de notes groupées avec effectif total, centre et cumulé. Celle de 2025 mobilise aussi le contrôle des totaux, dans un tableau à double entrée plutôt que dans un tableau de classes. Les données ci-dessous sont originales : elles servent à refaire les gestes sans mémoriser les réponses des annales."
-          ]
-        }
-      ],
-      "figure": {
-        "type": "tableau",
-        "titre": "Notes fictives de 40 élèves : effectifs et cumulés",
-        "entetes": [
-          "Classe",
-          "Centre",
-          "Effectif",
-          "Cumulé"
-        ],
-        "lignes": [
-          [
-            "[0 ; 5[",
-            "2,5",
-            "6",
-            "6"
-          ],
-          [
-            "[5 ; 10[",
-            "7,5",
-            "10",
-            "16"
-          ],
-          [
-            "[10 ; 15[",
-            "12,5",
-            "14",
-            "30"
-          ],
-          [
-            "[15 ; 20]",
-            "17,5",
-            "10",
-            "40"
-          ]
-        ],
-        "legende": "Le cumulé de la ligne [10 ; 15[ vaut 30. Il compte toutes les notes inférieures à 15 et non les seules 14 valeurs de cette classe."
-      },
-      "exercice": "Sur 50 notes, les classes [0 ; 8[, [8 ; 12[, [12 ; 16[, [16 ; 20] ont pour effectifs 7, 18, x et 9. Trouvez x et les quatre cumulés. Calculez les pourcentages de notes inférieures à 12 et de notes au moins égales à 12. Peut-on donner la part strictement supérieure à 12 ?",
-      "reponse": "x = 50 − (7 + 18 + 9) = 16. Les cumulés valent 7, 25, 41 et 50. Avant 12, il y a 25 notes sur 50, soit 50 %. À partir de 12, il y en a aussi 25 sur 50. Pour un seuil strictement supérieur à 12, il faudrait retirer le nombre exact de notes égales à 12 ; le tableau ne le donne pas.",
-      "revision": {
-        "prerequis": "Lire les crochets d’un intervalle et passer d’un quotient à un pourcentage.",
-        "au_bac": "Ne pas confondre centre d’une classe, effectif de la classe et effectif cumulé.",
-        "verifier": "Deux cumulés successifs valent 22 et 37 sur un total de 50. Quel est le pourcentage de la deuxième classe prise seule ?",
-        "explication": "La classe ajoute 37 − 22 = 15 observations. Son pourcentage simple est 100 × 15/50 = 30 %, tandis que le pourcentage cumulé est 74 %."
-      },
-      "references": [
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
-        },
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
-        }
-      ]
+     "titre": "Calculer une somme et lire le solde · المجموع",
+     "paragraphes": [
+      "Sₙ = u₁ + ⋯ + uₙ = n(u₁ + uₙ)/2. Pourquoi ? Écrivez la somme une fois dans l’ordre et une fois à l’envers. À chaque colonne, le terme qui augmente de r est compensé par celui qui diminue de r. Les n colonnes donnent donc 2Sₙ = n(u₁ + uₙ). Cette méthode vaut aussi si la raison est négative. Entre les rangs a et b inclus, le nombre de termes est b − a + 1.",
+      "Pour l’atelier, S₅ = 5(12 + 28)/2 = 100 milliers de F CFA. Avec un objectif de 135 000 F CFA et sans frais ni intérêts, il manque alors 35 000 F CFA. S₆ = 132 et S₇ = 168 en milliers : le seuil est franchi pour la première fois au 7ᵉ mois. Si le dernier versement est plafonné au solde, on ne verse que 3 000 F CFA au 7ᵉ mois. Avec des versements positifs, le cumul est croissant : comparer les deux rangs voisins prouve la minimalité."
+     ]
     },
     {
-      "id": "lar-logarithmes-exponentielles",
-      "titre": "Logarithmes et exponentielles : résoudre une équation",
-      "objectif": "Identifier la base, fixer le domaine de définition et vérifier les solutions dans l’égalité de départ.",
-      "series": [
-        "lar"
-      ],
-      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels cités, avec des exemples originaux.",
-      "sections": [
-        {
-          "titre": "Comprendre la relation entre puissance et logarithme",
-          "paragraphes": [
-            "Pour une base a strictement positive et différente de 1, logₐ(t) est l’exposant auquel on doit élever a pour obtenir t. On écrit logₐ(t) = u si et seulement si aᵘ = t, avec t > 0. En particulier, log₂(8) = 3 car 2³ = 8 ; log₂(1/4) = −2 car 2⁻² = 1/4. En arabe, le logarithme est اللوغاريتم, la base الأساس et le domaine de définition مجموعة التعريف.",
-            "Les équations ne travaillent pas toutes en base 10 : ln désigne le logarithme de base e, et une base explicitement écrite reste celle de l’exercice. La base et l’argument jouent des rôles différents : dans logₓ(81) = 4, la base inconnue impose x > 0 et x ≠ 1. L’équation devient x⁴ = 81. Des deux solutions réelles 3 et −3, seule 3 est admissible."
-          ]
-        },
-        {
-          "titre": "Déterminer les valeurs admissibles avant le calcul",
-          "paragraphes": [
-            "À droite du symbole log, chaque argument doit être strictement positif. Dans log₁₀(x − 1) + log₁₀(x + 2), il faut x − 1 > 0 et x + 2 > 0, donc x > 1. Le produit (x − 1)(x + 2) peut aussi être positif lorsque x < −2, mais dans cet intervalle les deux logarithmes de départ sont indéfinis. Établissez les contraintes avant de regrouper les logarithmes.",
-            "Ce que montre la figure : le graphe de log₂ commence à droite de zéro et rencontre l’axe horizontal en x = 1. Il peut prendre des valeurs négatives : log₂(1/2) = −1. C’est l’argument qui doit rester positif, pas le résultat du logarithme."
-          ]
-        },
-        {
-          "titre": "Somme, différence et vérification",
-          "paragraphes": [
-            "Pour A > 0 et B > 0, logₐ(A) + logₐ(B) = logₐ(AB) et logₐ(A) − logₐ(B) = logₐ(A/B). Il n’existe pas de règle logₐ(A + B) = logₐ(A) + logₐ(B). Exemple : log₁₀(x − 1) + log₁₀(x + 2) = 1. Sur x > 1, cela donne (x − 1)(x + 2) = 10, soit (x − 3)(x + 4) = 0. La racine −4 est exclue ; x = 3 donne bien deux arguments positifs, 2 et 5, dont le produit vaut 10.",
-            "Avec une différence, le quotient est dans le même ordre : log₂(x + 2) − log₂(x − 1) = 2 devient (x + 2)/(x − 1) = 4 sur x > 1. L’équation linéaire x + 2 = 4x − 4 donne x = 2. Vérification : log₂(4) − log₂(1) = 2 − 0 = 2."
-          ]
-        },
-        {
-          "titre": "Réduire une équation exponentielle à des exposants",
-          "paragraphes": [
-            "Pour a > 0, a ≠ 1, la fonction x ↦ aˣ est strictement monotone : deux puissances de même base sont égales exactement quand leurs exposants sont égaux. Par exemple, 4ˣ⁻¹ = 8 devient 2²⁽ˣ⁻¹⁾ = 2³, donc 2(x − 1) = 3 et x = 5/2. Si les deux bases diffèrent mais partagent le même exposant, on peut d’abord factoriser : 3ˣ × 2ˣ = 6ˣ. On ne peut pas faire la même chose dans une somme.",
-            "Si on ne peut pas reconnaître la puissance, on peut utiliser x = ln(b)/ln(a) pour aˣ = b, avec b > 0 et a ≠ 1. Par exemple 2ˣ = 7 admet la solution exacte ln(7)/ln(2). Pour une inégalité et une base entre 0 et 1, la fonction est décroissante et renverse l’ordre. Le sujet 2024 mêle lois des logarithmes et équations exponentielles ; les sujets 2025 et 2026 permettent de retravailler les conditions d’existence."
-          ]
-        }
-      ],
-      "figure": {
-        "type": "graphe",
-        "titre": "La fonction log₂ : l’argument reste positif",
-        "abscisse": "Argument t",
-        "ordonnee": "log₂(t)",
-        "points": [
-          [
-            0.25,
-            -2
-          ],
-          [
-            0.5,
-            -1
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            1.414214,
-            0.5
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            2.828427,
-            1.5
-          ],
-          [
-            4,
-            2
-          ],
-          [
-            5.656854,
-            2.5
-          ],
-          [
-            8,
-            3
-          ]
-        ],
-        "legende": "La courbe est représentée sur quelques points calculés, reliés pour faciliter la lecture. Elle ne s’arrête pas à t = 0,25 et ne touche jamais l’axe vertical t = 0."
-      },
-      "exercice": "Résoudre dans ℝ : a) log₂(x − 2) + log₂(x + 1) = 2 ; b) 9ˣ⁺¹ = 27. Donner les conditions de a) et justifier le rejet éventuel.",
-      "reponse": "a) Il faut x > 2. Le produit (x − 2)(x + 1) vaut 4, donc x² − x − 6 = 0, soit (x − 3)(x + 2) = 0. On retient 3, car −2 est hors domaine. À x = 3 les arguments sont 1 et 4, donc la somme vaut 2. b) Les deux membres s’écrivent en base 3 : 3²⁽ˣ⁺¹⁾ = 3³, d’où 2(x + 1) = 3 et x = 1/2.",
-      "revision": {
-        "prerequis": "Manipuler les puissances, résoudre une inégalité simple et factoriser un trinôme.",
-        "au_bac": "Écrivez le domaine avant le regroupement, puis concluez avec les seules solutions admissibles.",
-        "verifier": "Pourquoi log₂(x − 1) + log₂(x + 1) = log₂(x² − 1) ne permet-elle pas d’accepter x = −2 ?",
-        "explication": "Le produit vaut 3, mais les deux arguments de départ valent −3 et −1. L’égalité de transformation n’est vraie que sur x > 1."
-      },
-      "references": [
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2024/07/maths-l-ar-1er-gr.pdf"
-        },
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
-        },
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
-        },
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 2e groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2026/07/Maths-L-AR-2e-gr-26.pdf"
-        }
-      ]
-    },
-    {
-      "id": "lar-suites-geometriques",
-      "titre": "Suites géométriques : coefficients, taux et écarts",
-      "objectif": "Passer d’une variation en pourcentage à une suite géométrique.",
-      "series": [
-        "lar"
-      ],
-      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels cités, avec des exemples originaux.",
-      "sections": [
-        {
-          "titre": "Reconnaître un facteur multiplicatif fixe",
-          "paragraphes": [
-            "Dans une suite géométrique (متتالية هندسية), le terme suivant est toujours obtenu en multipliant le terme courant par une même raison q : uₙ₊₁ = q × uₙ. On compare donc les quotients successifs lorsque les termes sont non nuls. Dans 200, 160, 128, les différences ne sont pas constantes, mais 160/200 = 128/160 = 0,8. La diminution porte chaque fois sur le terme courant, et non sur la valeur initiale.",
-            "Une hausse de 15 % correspond à q = 1 + 15/100 = 1,15 ; une baisse de 15 % à q = 0,85. Une hausse de 20 % suivie d’une baisse de 20 % donne 1,20 × 0,80 = 0,96 : on ne revient pas au départ. Deux hausses de 10 % donnent un facteur 1,21, pas 1,20."
-          ]
-        },
-        {
-          "titre": "Exprimer un terme et retrouver la raison",
-          "paragraphes": [
-            "Au rang 0, uₙ = u₀ × qⁿ. Au rang 1, uₙ = u₁ × qⁿ⁻¹. La différence des rangs compte les passages : de u₂ à u₅ il y en a trois, donc u₅ = u₂ q³. Pour u₂ = 18, u₅ = 144 et q > 0, on a q³ = 8 puis q = 2. Si la puissance est paire et que le signe de q n’est pas fixé, il faut étudier le signe au lieu de choisir automatiquement la racine positive.",
-            "Dans une consommation qui vaut 200 unités au départ et baisse de 20 % par période, uₙ = 200 × 0,8ⁿ. Au rang 3, elle vaut 102,4. Si on cherche quand elle passe sous 100, on constate que u₃ = 102,4 et u₄ = 81,92 ; la suite étant décroissante et les montants positifs, le premier passage est au rang 4. On compare les deux rangs voisins ; une valeur décimale du rang ne correspond pas à une période terminée."
-          ]
-        },
-        {
-          "titre": "Recentrer une suite définie par multiplication puis addition",
-          "paragraphes": [
-            "Si uₙ₊₁ = a uₙ + b, le terme ajouté b empêche en général la suite u d’être géométrique. Cherchez une valeur d’équilibre L qui ne change pas dans la règle : L = aL + b. Si a ≠ 1, L = b/(1 − a). Pour vₙ = uₙ − L, on obtient vₙ₊₁ = a uₙ + b − L = a(uₙ − L) = a vₙ, car b = (1 − a)L.",
-            "Exemple original : u₀ = 240 et uₙ₊₁ = 0,8uₙ + 30. L = 150 et v₀ = 90, donc uₙ = 150 + 90 × 0,8ⁿ. À chaque étape, c’est l’écart à 150 qui baisse de 20 %, pas uₙ. Comme 0 < 0,8 < 1, l’écart positif tend vers zéro et uₙ s’approche de 150 par valeurs supérieures. Si u₀ < L dans ce même modèle, l’écart est négatif mais sa valeur absolue diminue : la suite s’approche alors de L par valeurs inférieures."
-          ]
-        },
-        {
-          "titre": "Ne pas confondre terme, somme et modèle observé",
-          "paragraphes": [
-            "Pour q ≠ 1, la somme des n premiers termes à partir de u₀ vaut u₀(1 − qⁿ)/(1 − q). On l’obtient en soustrayant qS de S : les termes intermédiaires s’annulent. Pour q = 1, la somme est n × u₀. Par exemple, quatre termes 3, 6, 12, 24 totalisent 45 ; le quatrième terme seul vaut 24. Cette formule ne s’applique pas directement à uₙ quand uₙ = L + vₙ : dans ce cas, on additionne n copies de L puis les termes vₙ.",
-            "Dans le sujet normal 2024, l’exercice demande de soustraire une valeur fixe pour obtenir une suite géométrique. Le remplacement de la même année demande notamment de retrouver une raison ou le nombre de termes. Dites ce que vous démontrez : un rapport constant pour la suite géométrique, et un écart constant seulement pour une suite arithmétique."
-          ]
-        }
-      ],
-      "figure": {
-        "type": "tableau",
-        "titre": "Observer la valeur et son écart à l’équilibre",
-        "entetes": [
-          "Rang n",
-          "Valeur uₙ",
-          "Écart à 150",
-          "Facteur de l’écart"
-        ],
-        "lignes": [
-          [
-            "0",
-            "240",
-            "90",
-            "Départ"
-          ],
-          [
-            "1",
-            "222",
-            "72",
-            "× 0,8"
-          ],
-          [
-            "2",
-            "207,6",
-            "57,6",
-            "× 0,8"
-          ],
-          [
-            "3",
-            "196,08",
-            "46,08",
-            "× 0,8"
-          ]
-        ],
-        "legende": "Données de l’exemple. La dernière colonne concerne l’écart à l’équilibre ; elle ne décrit pas le quotient entre deux valeurs uₙ."
-      },
-      "exercice": "Soit u₀ = 280 et uₙ₊₁ = 0,75uₙ + 40. Trouver la valeur d’équilibre, calculer u₂ et déterminer le premier rang où uₙ est inférieur à 220.",
-      "reponse": "L = 40/(1 − 0,75) = 160. L’écart initial vaut 120, donc uₙ = 160 + 120 × 0,75ⁿ. u₁ = 250, u₂ = 227,5, et u₃ = 210,625. La suite est décroissante car l’écart positif est multiplié par 0,75. Le premier rang est 3, puisque 227,5 ≥ 220 et 210,625 < 220.",
-      "revision": {
-        "prerequis": "Multiplier par un coefficient, calculer une puissance et comparer deux termes.",
-        "au_bac": "Si une constante est ajoutée à chaque étape, testez un changement de suite avant de parler de raison géométrique.",
-        "verifier": "Dans uₙ₊₁ = 0,6uₙ + 20, avec u₀ = 30, la suite se rapproche-t-elle de l’équilibre par-dessus ou par-dessous ?",
-        "explication": "L = 50. L’écart u₀ − 50 = −20 reste négatif, mais sa valeur absolue est multipliée par 0,6. La suite monte donc vers 50 par-dessous."
-      },
-      "references": [
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2024/07/maths-l-ar-1er-gr.pdf"
-        },
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2024, remplacement, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2024/10/maths-l-ar-1er-rempl-1er-gr-24.pdf"
-        }
-      ]
-    },
-    {
-      "id": "lar-probabilites-sans-remise",
-      "titre": "Probabilités : deux tirages sans remise",
-      "objectif": "Construire un arbre dont les probabilités changent après le premier tirage, puis traiter les chemins dans le bon ordre.",
-      "series": [
-        "lar"
-      ],
-      "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels cités, avec des exemples originaux.",
-      "sections": [
-        {
-          "titre": "Reconnaître ce que le tirage change",
-          "paragraphes": [
-            "« Sans remise » (بدون إرجاع) signifie que le premier objet n’est pas remis dans le sac. Le total baisse d’une unité et l’effectif de la couleur obtenue baisse lui aussi d’une unité. Les autres effectifs restent identiques. Ainsi, dans un sac de 3 rouges et 2 bleues, après une rouge il reste 2 R et 2 B ; après une bleue il reste 3 R et 1 B. Le tableau ou l’arbre doit distinguer ces deux situations.",
-            "Avec remise, on retrouverait au second tirage le même contenu qu’au premier. Ici, P(bleue au deuxième sachant rouge au premier) = 2/4, et P(bleue au deuxième sachant bleue au premier) = 1/4 ; elles ne sont pas égales. La probabilité conditionnelle (الاحتمال الشرطي) se lit dans le nouvel état du sac, pas dans le sac initial."
-          ]
-        },
-        {
-          "titre": "Multiplier sur un chemin, additionner entre chemins",
-          "paragraphes": [
-            "Pour tracer l’arbre, inscrivez d’abord R : 3/5 et B : 2/5. Puis, depuis R, inscrivez R : 2/4 et B : 2/4 ; depuis B, R : 3/4 et B : 1/4. La somme des probabilités qui partent d’un même nœud doit être 1. Pour suivre un chemin, multipliez : P(R puis B) = 3/5 × 2/4 = 3/10.",
-            "Pour avoir une boule de chaque couleur, on accepte deux chemins distincts : R puis B, et B puis R. Les deux ne peuvent pas se produire ensemble. On additionne donc 3/10 + 3/10 = 3/5. Doubler le premier chemin fonctionne ici par symétrie du dénombrement, mais écrire les deux chemins évite d’étendre cette astuce à un événement qui n’est pas symétrique."
-          ]
-        },
-        {
-          "titre": "Choisir entre liste de chemins et complément",
-          "paragraphes": [
-            "« Deux boules de même couleur » correspond à RR ou BB : P = 3/10 + 1/10 = 2/5. « Deux couleurs différentes » est le complément, d’où 1 − 2/5 = 3/5. « Au moins une bleue » comprend RB, BR et BB ; son complément est RR seul, d’où 7/10. Ne confondez pas « exactement une bleue » et « au moins une bleue » : le premier exclut BB, le second l’inclut.",
-            "Avec trois couleurs, « différentes » se traite souvent plus vite par le complément : additionnez les chemins des trois couleurs identiques, puis retirez ce total de 1. Si l’ordre est explicitement donné, par exemple « une bleue puis une verte », ne rajoutez pas le chemin inverse. Commencez par écrire en toutes lettres les chemins que l’énoncé autorise."
-          ]
-        },
-        {
-          "titre": "Contrôler le résultat sans refaire tout l’arbre",
-          "paragraphes": [
-            "On peut traiter les cinq objets comme distincts. Il y a 5 × 4 = 20 paires ordonnées équiprobables, puisque chaque premier objet a quatre seconds objets possibles. Le chemin R puis B correspond à 3 × 2 = 6 paires, soit 6/20 = 3/10. Le chemin « deux rouges » correspond à 3 × 2 et non 3 × 3 : le même objet ne peut pas être tiré une deuxième fois.",
-            "Le premier groupe 2025 exerce la sélection d’un unique objet selon deux critères ; le second groupe 2026 passe explicitement à deux tirages sans remise et demande notamment un ordre précis puis des couleurs différentes. Le passage de l’un à l’autre consiste à tenir compte du contenu restant avant la seconde sélection."
-          ]
-        }
-      ],
-      "figure": {
-        "type": "tableau",
-        "titre": "Les quatre chemins pour un sac de 3 rouges et 2 bleues",
-        "entetes": [
-          "Chemin",
-          "Probabilité du 1er tirage",
-          "Probabilité du 2e sachant le 1er",
-          "Produit"
-        ],
-        "lignes": [
-          [
-            "R puis R",
-            "3/5",
-            "2/4",
-            "3/10"
-          ],
-          [
-            "R puis B",
-            "3/5",
-            "2/4",
-            "3/10"
-          ],
-          [
-            "B puis R",
-            "2/5",
-            "3/4",
-            "3/10"
-          ],
-          [
-            "B puis B",
-            "2/5",
-            "1/4",
-            "1/10"
-          ]
-        ],
-        "legende": "La troisième colonne correspond à la deuxième branche d’un arbre. Les quatre produits forment une partition des résultats et leur somme vaut 1."
-      },
-      "exercice": "Un sac contient deux rouges, deux vertes et une jaune. On tire deux boules sans remise. Calculer a) P(jaune puis rouge), b) P(deux couleurs différentes), c) P(exactement une jaune).",
-      "reponse": "a) Le chemin jaune puis rouge vaut (1/5)(2/4) = 1/10. b) Le complément de « différentes » donne RR : (2/5)(1/4) = 1/10, VV : 1/10 et JJ : 0. La probabilité cherchée vaut 1 − 2/10 = 4/5. c) « Jaune puis non jaune » vaut (1/5)(4/4) = 1/5 et « non jaune puis jaune » vaut (4/5)(1/4) = 1/5. La somme vaut 2/5.",
-      "revision": {
-        "prerequis": "Lire les probabilités d’un tirage et savoir additionner des fractions.",
-        "au_bac": "Réécrivez l’effectif restant au deuxième tirage ; multipliez le long d’un chemin, additionnez les chemins qui conviennent.",
-        "verifier": "Avec 3 rouges et 2 bleues, la probabilité de tirer deux bleues est-elle 2/5 × 2/5 ?",
-        "explication": "Non. Après la première bleue, il n’en reste qu’une parmi quatre boules, donc le bon produit est 2/5 × 1/4 = 1/10."
-      },
-      "references": [
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
-        },
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 2e groupe",
-          "url": "https://officedubac.sn/wp-content/uploads/2026/07/Maths-L-AR-2e-gr-26.pdf"
-        }
-      ]
-    },
-    {
-      "id": "lar-fonctions-rationnelles",
-      "titre": "Fonctions rationnelles : domaine, images et dérivée",
-      "objectif": "Lire un quotient de deux expressions, exclure les valeurs interdites et interpréter la dérivée de chaque côté d’une coupure.",
-      "series": [
-        "lar"
-      ],
-      "portee": "Terminale L-AR. Le domaine, le calcul d’images et la dérivée d’un quotient sont attestés par le sujet officiel de 2025 ; les variations prolongent cette méthode.",
-      "sections": [
-        {
-          "titre": "Commencer par le domaine",
-          "paragraphes": [
-            "Une fonction rationnelle est un quotient de deux polynômes. La valeur f(x) n’existe que lorsque son dénominateur est non nul. Pour f(x) = (2x + 3)/(x − 2), la valeur interdite est 2 : le domaine (مجموعة التعريف) est ℝ ∖ {2}, soit ]−∞ ; 2[ ∪ ]2 ; +∞[. Résolvez d’abord l’équation du dénominateur, sans poser le numérateur égal à zéro.",
-            "Ne confondez pas une valeur interdite et une image nulle. Ici f(−3/2) = 0, car 2x + 3 s’annule et le dénominateur ne s’annule pas. Au contraire, f(2) n’est pas nul : il n’est pas défini. Dans h(x) = (x² − 4)/(x − 2), on peut simplifier en x + 2 seulement pour x ≠ 2. La simplification ne rend pas à la formule initiale la valeur manquante."
-          ]
-        },
-        {
-          "titre": "Calculer une image et contrôler son signe",
-          "paragraphes": [
-            "Pour trouver une image (صورة), remplacez x par la valeur demandée dans les deux morceaux du quotient, sans supprimer les parenthèses. Dans l’exemple, f(0) = 3/(−2) = −3/2 ; f(−1) = (−2 + 3)/(−1 − 2) = −1/3 ; f(3) = (6 + 3)/(3 − 2) = 9. Un calcul rapide du signe du numérateur et du dénominateur permet de repérer les erreurs.",
-            "Pour une image d’un nombre irrationnel, vous pouvez garder une valeur exacte. Par exemple f(√2) = (2√2 + 3)/(√2 − 2), qui est négative car √2 < 2 et le numérateur est positif. Ne remplacez pas √2 par 1,4 avant d’avoir établi le résultat exact."
-          ]
-        },
-        {
-          "titre": "Dériver un quotient sans inverser les termes",
-          "paragraphes": [
-            "Si f = u/v, sur les intervalles où u et v sont dérivables et v ≠ 0, alors f′ = (u′v − uv′)/v². Dans l’exemple, u = 2x + 3, v = x − 2, u′ = 2 et v′ = 1. Le numérateur de la dérivée vaut 2(x − 2) − (2x + 3) = −7. On obtient f′(x) = −7/(x − 2)², pour x ≠ 2.",
-            "Une vérification indépendante consiste à réécrire f(x) = 2 + 7/(x − 2), puisque 2(x − 2) + 7 = 2x + 3. La dérivée du terme constant est nulle et celle de 7/(x − 2) est bien −7/(x − 2)². La règle n’est pas u′/v′ ; dériver séparément haut et bas ferait disparaître à tort la valeur interdite."
-          ]
-        },
-        {
-          "titre": "Interpréter les deux intervalles, sans les relier",
-          "paragraphes": [
-            "Comme (x − 2)² est strictement positif sur le domaine, la dérivée est négative sur chacun des deux intervalles. On écrit que f décroît sur ]−∞ ; 2[ et sur ]2 ; +∞[, séparément. On ne conclut pas qu’elle décroît d’un seul bloc sur tous les réels : f(−1) = −1/3 < 9 = f(3) alors que −1 < 3.",
-            "Dans la réécriture 2 + 7/(x − 2), pour x proche de 2 à gauche, le dénominateur est négatif et très petit : le quotient tend vers −∞. À droite, il tend vers +∞. Quand |x| devient grand, 7/(x − 2) se rapproche de 0 et f(x) se rapproche de 2. Si l’exercice ne demande que les images, le domaine et la dérivée, ces repères servent à vérifier, pas à remplacer les calculs demandés."
-          ]
-        }
-      ],
-      "figure": {
-        "type": "tableau",
-        "titre": "Une valeur interdite sépare deux branches",
-        "entetes": [
-          "x",
-          "Substitution",
-          "Image"
-        ],
-        "lignes": [
-          [
-            "0",
-            "3/(−2)",
-            "−3/2"
-          ],
-          [
-            "1",
-            "5/(−1)",
-            "−5"
-          ],
-          [
-            "2",
-            "7/0",
-            "Non définie"
-          ],
-          [
-            "3",
-            "9/1",
-            "9"
-          ],
-          [
-            "4",
-            "11/2",
-            "11/2"
-          ]
-        ],
-        "legende": "À gauche comme à droite, les valeurs baissent quand x augmente. Les deux branches ne se raccordent pas en x = 2."
-      },
-      "exercice": "Soit g(x) = (3x − 4)/(x + 1). Donnez son domaine, calculez g(0) et g(2), puis calculez g′ et donnez son signe.",
-      "reponse": "x = −1 est interdit. g(0) = −4 et g(2) = 2/3. Le numérateur de g′ vaut 3(x + 1) − (3x − 4) = 7, d’où g′(x) = 7/(x + 1)² > 0 sur chacun des deux intervalles du domaine. On vérifie avec g(x) = 3 − 7/(x + 1).",
-      "revision": {
-        "prerequis": "Calculer une fraction, résoudre une équation du premier degré et dériver une fonction affine.",
-        "au_bac": "Séparez le domaine, les images et la dérivée. Conservez x ≠ valeur interdite dans chaque conclusion.",
-        "verifier": "Peut-on donner h(3) = 6 pour h(x) = (x² − 9)/(x − 3), parce que la formule se simplifie en x + 3 ?",
-        "explication": "Non. La simplification vaut seulement pour x ≠ 3, où la division est définie. On peut créer une autre fonction en ajoutant la valeur 6, mais ce n’est plus le domaine initial."
-      },
-      "references": [
-        {
-          "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe, exercice 2",
-          "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
-        }
-      ]
+     "titre": "Rédiger une réponse qui distingue les trois montants",
+     "paragraphes": [
+      "Avant de calculer, notez le rang et sa date, puis écrivez la quantité attendue : uₙ pour le versement du mois, Sₙ pour tout ce qui a été versé, capital de départ − Sₙ pour ce qui reste dans un modèle sans frais. Pour un seuil A, cherchez le premier entier n avec Sₙ ≥ A : arrondir un résultat sans vérifier les deux rangs voisins ne suffit pas.",
+      "En 2025, le sujet demande de décrire un salaire hebdomadaire puis de calculer un versement et un total. En 2026, le remboursement demande de distinguer somme payée, reste dû et nombre de mois. Les nombres de l’atelier sont différents des données des deux épreuves."
+     ]
     }
-  ]
+   ],
+   "figure": {
+    "type": "graphe",
+    "titre": "Versement d’un mois et cumul depuis le début",
+    "abscisse": "Mois (rang entier)",
+    "ordonnee": "Milliers de F CFA",
+    "nom": "Versement du mois",
+    "points": [
+     [
+      1,
+      12
+     ],
+     [
+      2,
+      16
+     ],
+     [
+      3,
+      20
+     ],
+     [
+      4,
+      24
+     ],
+     [
+      5,
+      28
+     ]
+    ],
+    "comparaison": {
+     "nom": "Somme versée depuis le début",
+     "points": [
+      [
+       1,
+       12
+      ],
+      [
+       2,
+       28
+      ],
+      [
+       3,
+       48
+      ],
+      [
+       4,
+       72
+      ],
+      [
+       5,
+       100
+      ]
+     ]
+    },
+    "legende": "Les marqueurs correspondent aux seuls rangs définis ; les traits servent de guides. Au rang 5, le versement vaut 28 et le cumul vaut 100. Les écarts entre les cumuls successifs valent les versements."
+   },
+   "exercice": "Une association prévoit 9 000 F CFA la première semaine, puis augmente le versement de 2 000 F CFA à chaque semaine. Écrivez uₙ, calculez le sixième versement et le total des six premières semaines. À quelle semaine atteint-elle pour la première fois 70 000 F CFA ?",
+   "reponse": "En milliers de F CFA, uₙ = 9 + 2(n − 1). u₆ = 19 et S₆ = 6(9 + 19)/2 = 84. Comme u₅ = 17, S₅ = 5(9 + 17)/2 = 65. Les versements étant tous positifs, le seuil est atteint pour la première fois en semaine 6 : 65 < 70 ≤ 84.",
+   "revision": {
+    "prerequis": "Calculer un écart, identifier une unité et résoudre une inégalité simple.",
+    "au_bac": "Justifier le choix du modèle par la différence, puis préciser ce que représente chaque montant.",
+    "verifier": "Si u₀ = 18 et r = −3, que valent u₄ et la somme de u₀ à u₄ ?",
+    "explication": "u₄ = 18 − 4 × 3 = 6. Il y a cinq termes (18, 15, 12, 9 et 6), donc le total vaut 5(18 + 6)/2 = 60."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lar-probabilites-tirage",
+   "titre": "Probabilités d’un tirage : lire, compter, justifier",
+   "objectif": "Passer d’une condition écrite en français ou en arabe à une liste d’issues ou à une lecture de tableau.",
+   "series": [
+    "lar"
+   ],
+   "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels de 2025 et 2026 ; il ne présente pas l’intégralité du programme.",
+   "sections": [
+    {
+     "titre": "Définir l’univers et les événements",
+     "paragraphes": [
+      "L’univers Ω (فضاء العيّنات) est l’ensemble des résultats possibles ; une issue est un résultat individuel ; un événement (حادثة) est un ensemble d’issues. Quand toutes les issues ont la même probabilité, P(A) = nombre d’issues favorables / nombre total d’issues. Avant d’utiliser ce quotient, expliquez pourquoi les unités tirées sont équiprobables : le simple fait qu’il y ait deux catégories ne signifie pas qu’elles ont chacune une probabilité de 1/2.",
+      "Exemple : on tire au hasard un ticket parmi douze, numérotés de 1 à 12. Il y a douze issues équiprobables, pas seulement les deux issues « pair » et « impair ». Avec A = « porter un numéro multiple de 3 », les issues favorables sont 3, 6, 9 et 12, d’où P(A) = 4/12 = 1/3."
+     ]
+    },
+    {
+     "titre": "Traduire précisément « et », « ou », « au moins »",
+     "paragraphes": [
+      "A ∩ B, l’intersection (التقاطع), signifie que les deux conditions doivent être vraies. A ∪ B, la réunion (الاتحاد), signifie qu’au moins l’une est vraie, y compris les deux à la fois. Si l’on additionne les effectifs de A et de B, les issues communes sont comptées deux fois : n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Le complément Aᶜ signifie « pas A » et P(Aᶜ) = 1 − P(A).",
+      "Dans l’exemple des tickets, si B = « numéro au moins égal à 9 », alors B = {9, 10, 11, 12}. A ∩ B = {9, 12} ; A ∪ B contient six tickets. Ainsi P(A ou B) = (4 + 4 − 2)/12 = 1/2, tandis que P(A et B) = 2/12 = 1/6. « Au moins 9 » inclut 9 ; « strictement supérieur à 9 » l’exclut."
+     ]
+    },
+    {
+     "titre": "Lire un tableau à double entrée",
+     "paragraphes": [
+      "Dans le tableau original ci-dessous, chaque objet est choisi avec la même probabilité. La case ligne Bleu, colonne Modèle 1 compte 5 objets sur 24, donc P(Bleu et Modèle 1) = 5/24. La marge de la ligne donne P(Bleu) = 8/24. La marge de la colonne donne P(Modèle 1) = 10/24.",
+      "Pour « Bleu ou Modèle 1 », on obtient (8 + 10 − 5)/24 = 13/24. Vérification par le complément : les 7 objets rouges du Modèle 2 et les 4 verts du Modèle 2 ne satisfont aucune condition. Il reste 24 − 11 = 13 objets. Dans ce calcul, le dénominateur est toujours 24. Si le tirage était restreint à la seule ligne bleue, il ne resterait que huit objets possibles : ce serait une autre expérience."
+     ]
+    },
+    {
+     "titre": "Méthode de rédaction au bac",
+     "paragraphes": [
+      "Donnez d’abord l’univers ou l’effectif total. Reformulez ensuite l’événement avec ses bornes et ses connecteurs. Écrivez enfin le numérateur explicite, le quotient puis le résultat simplifié. Vérifiez que le résultat est entre 0 et 1 et que la probabilité d’un « et » ne dépasse aucune des probabilités prises séparément.",
+      "Le sujet L-AR 2025 utilise un tableau par couleur et par modèle ; celui de 2026 utilise des objets numérotés et combine parité et seuil. Une lecture attentive des mots « au moins », « inférieur » et « ou » fait donc partie du calcul, et pas seulement de l’introduction."
+     ]
+    }
+   ],
+   "figure": {
+    "type": "tableau",
+    "titre": "Tirage d’un objet dans un stock fictif",
+    "entetes": [
+     "Couleur",
+     "Modèle 1",
+     "Modèle 2",
+     "Total"
+    ],
+    "lignes": [
+     [
+      "Bleu",
+      "5",
+      "3",
+      "8"
+     ],
+     [
+      "Rouge",
+      "2",
+      "7",
+      "9"
+     ],
+     [
+      "Vert",
+      "3",
+      "4",
+      "7"
+     ],
+     [
+      "Total",
+      "10",
+      "14",
+      "24"
+     ]
+    ],
+    "legende": "L’intersection se lit dans une case, une caractéristique seule se lit dans une marge. Les marges donnent le même total général."
+   },
+   "exercice": "On tire un ticket numéroté de 1 à 18 au hasard. Soit A = « numéro impair » et B = « numéro inférieur ou égal à 6 ». Calculez P(A), P(B), P(A et B), P(A ou B) et P(ni A ni B).",
+   "reponse": "A a 9 issues et B en a 6. Les tickets 1, 3 et 5 sont dans A et B. On obtient P(A) = 1/2 ; P(B) = 1/3 ; P(A ∩ B) = 1/6 ; P(A ∪ B) = (9 + 6 − 3)/18 = 2/3 ; et P(ni A ni B) = 1 − 2/3 = 1/3. Vérification : les numéros pairs strictement supérieurs à 6 sont 8, 10, 12, 14, 16 et 18.",
+   "revision": {
+    "prerequis": "Savoir comparer des entiers, simplifier des fractions et lire un tableau à double entrée.",
+    "au_bac": "Chercher si l’événement demandé est une case, une marge, une intersection ou une réunion.",
+    "verifier": "Dans le tableau, quelle est la probabilité de tirer un objet vert ou du Modèle 2 ?",
+    "explication": "La ligne verte compte 7 objets, la colonne Modèle 2 en compte 14, et leur intersection en compte 4. La réunion vaut donc (7 + 14 − 4)/24 = 17/24."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lar-statistiques-effectifs-cumules",
+   "titre": "Statistiques : effectifs, classes et pourcentages",
+   "objectif": "Construire un tableau d’effectifs cumulés et savoir ce que les classes permettent de conclure.",
+   "series": [
+    "lar"
+   ],
+   "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels de 2025 et 2026 ; il ne présente pas l’intégralité du programme.",
+   "sections": [
+    {
+     "titre": "Comprendre classe, centre et effectif",
+     "paragraphes": [
+      "Un effectif (التكرار) compte les observations. L’effectif total N est la somme des effectifs des classes. Une classe (فئة) regroupe des valeurs dans un intervalle : [5 ; 10[ comprend 5 mais non 10. Les classes doivent permettre de classer chaque observation une seule fois. Leur centre est (borne basse + borne haute)/2 ; ce n’est ni l’effectif ni une mesure observée.",
+      "Dans notre exemple fictif de notes sur 20, les classes sont [0 ; 5[, [5 ; 10[, [10 ; 15[ et [15 ; 20]. La dernière inclut 20 pour ne perdre aucune note maximale. Le centre de [10 ; 15[ vaut 12,5 et son effectif vaut 14. Si l’effectif total 40 et les trois premières lignes 6, 10, 14 sont connus, l’effectif manquant vaut 40 − (6 + 10 + 14) = 10."
+     ]
+    },
+    {
+     "titre": "Construire le cumulé croissant",
+     "paragraphes": [
+      "L’effectif cumulé croissant (التكرار المتراكم الصاعد) additionne la ligne courante et toutes les classes précédentes. Commencez par 6 ; ajoutez 10 pour obtenir 16 ; ajoutez 14 pour obtenir 30 ; ajoutez 10 pour retrouver 40. Le cumulé ne décroît jamais et finit à N. Une classe isolée se retrouve en soustrayant deux cumulés voisins : 30 − 16 = 14.",
+      "La fréquence est un quotient : effectif de la classe / N. Le pourcentage de la classe [10 ; 15[ vaut 100 × 14/40 = 35 %. Le pourcentage cumulé jusqu’à cette classe vaut 100 × 30/40 = 75 %. Ce ne sont pas deux façons de nommer la même quantité : 35 % concerne une classe, 75 % en regroupe trois."
+     ]
+    },
+    {
+     "titre": "Répondre aux questions de seuil sans inventer des notes",
+     "paragraphes": [
+      "Dans l’exemple, les notes strictement inférieures à 15 se trouvent dans les trois premières classes : 30 élèves, soit 75 %. Les notes au moins égales à 15 concernent les 10 élèves restants, soit 25 %. On peut déduire ce résultat par complément : 100 % − 75 % = 25 %. Il serait en revanche impossible de donner exactement la proportion strictement supérieure à 15 si l’on ne sait pas combien de notes valent exactement 15.",
+      "Si le seuil est 12, il coupe une classe. Les 10 élèves de la dernière classe ont tous au moins 12 et les 16 des deux premières classes sont tous en dessous. Les 14 de [10 ; 15[ peuvent se répartir des deux côtés. On peut donc encadrer la proportion de notes au moins égales à 12 entre 25 % et 60 %, mais pas donner de valeur exacte sans données supplémentaires. N’inventez pas une répartition uniforme."
+     ]
+    },
+    {
+     "titre": "Organiser le tableau au bac",
+     "paragraphes": [
+      "Séparez les colonnes : classes, centres, effectifs, effectifs cumulés et pourcentages. Notez le dénominateur N et indiquez si le pourcentage est simple ou cumulé. Vérifiez le dernier cumul, le retour à 100 % pour la somme des pourcentages simples à l’arrondi près, et les crochets de l’intervalle avant d’utiliser un complément.",
+      "L’épreuve L-AR 2026 fait compléter un tableau de notes groupées avec effectif total, centre et cumulé. Celle de 2025 mobilise aussi le contrôle des totaux, dans un tableau à double entrée plutôt que dans un tableau de classes. Les données ci-dessous sont originales : elles servent à refaire les gestes sans mémoriser les réponses des annales."
+     ]
+    }
+   ],
+   "figure": {
+    "type": "tableau",
+    "titre": "Notes fictives de 40 élèves : effectifs et cumulés",
+    "entetes": [
+     "Classe",
+     "Centre",
+     "Effectif",
+     "Cumulé"
+    ],
+    "lignes": [
+     [
+      "[0 ; 5[",
+      "2,5",
+      "6",
+      "6"
+     ],
+     [
+      "[5 ; 10[",
+      "7,5",
+      "10",
+      "16"
+     ],
+     [
+      "[10 ; 15[",
+      "12,5",
+      "14",
+      "30"
+     ],
+     [
+      "[15 ; 20]",
+      "17,5",
+      "10",
+      "40"
+     ]
+    ],
+    "legende": "Le cumulé de la ligne [10 ; 15[ vaut 30. Il compte toutes les notes inférieures à 15 et non les seules 14 valeurs de cette classe."
+   },
+   "exercice": "Sur 50 notes, les classes [0 ; 8[, [8 ; 12[, [12 ; 16[, [16 ; 20] ont pour effectifs 7, 18, x et 9. Trouvez x et les quatre cumulés. Calculez les pourcentages de notes inférieures à 12 et de notes au moins égales à 12. Peut-on donner la part strictement supérieure à 12 ?",
+   "reponse": "x = 50 − (7 + 18 + 9) = 16. Les cumulés valent 7, 25, 41 et 50. Avant 12, il y a 25 notes sur 50, soit 50 %. À partir de 12, il y en a aussi 25 sur 50. Pour un seuil strictement supérieur à 12, il faudrait retirer le nombre exact de notes égales à 12 ; le tableau ne le donne pas.",
+   "revision": {
+    "prerequis": "Lire les crochets d’un intervalle et passer d’un quotient à un pourcentage.",
+    "au_bac": "Ne pas confondre centre d’une classe, effectif de la classe et effectif cumulé.",
+    "verifier": "Deux cumulés successifs valent 22 et 37 sur un total de 50. Quel est le pourcentage de la deuxième classe prise seule ?",
+    "explication": "La classe ajoute 37 − 22 = 15 observations. Son pourcentage simple est 100 × 15/50 = 30 %, tandis que le pourcentage cumulé est 74 %."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lar-logarithmes-exponentielles",
+   "titre": "Logarithmes et exponentielles : résoudre une équation",
+   "objectif": "Identifier la base, fixer le domaine de définition et vérifier les solutions dans l’égalité de départ.",
+   "series": [
+    "lar"
+   ],
+   "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels cités, avec des exemples originaux.",
+   "sections": [
+    {
+     "titre": "Comprendre la relation entre puissance et logarithme",
+     "paragraphes": [
+      "Pour une base a strictement positive et différente de 1, logₐ(t) est l’exposant auquel on doit élever a pour obtenir t. On écrit logₐ(t) = u si et seulement si aᵘ = t, avec t > 0. En particulier, log₂(8) = 3 car 2³ = 8 ; log₂(1/4) = −2 car 2⁻² = 1/4. En arabe, le logarithme est اللوغاريتم, la base الأساس et le domaine de définition مجموعة التعريف.",
+      "Les équations ne travaillent pas toutes en base 10 : ln désigne le logarithme de base e, et une base explicitement écrite reste celle de l’exercice. La base et l’argument jouent des rôles différents : dans logₓ(81) = 4, la base inconnue impose x > 0 et x ≠ 1. L’équation devient x⁴ = 81. Des deux solutions réelles 3 et −3, seule 3 est admissible."
+     ]
+    },
+    {
+     "titre": "Déterminer les valeurs admissibles avant le calcul",
+     "paragraphes": [
+      "À droite du symbole log, chaque argument doit être strictement positif. Dans log₁₀(x − 1) + log₁₀(x + 2), il faut x − 1 > 0 et x + 2 > 0, donc x > 1. Le produit (x − 1)(x + 2) peut aussi être positif lorsque x < −2, mais dans cet intervalle les deux logarithmes de départ sont indéfinis. Établissez les contraintes avant de regrouper les logarithmes.",
+      "Ce que montre la figure : le graphe de log₂ commence à droite de zéro et rencontre l’axe horizontal en x = 1. Il peut prendre des valeurs négatives : log₂(1/2) = −1. C’est l’argument qui doit rester positif, pas le résultat du logarithme."
+     ]
+    },
+    {
+     "titre": "Somme, différence et vérification",
+     "paragraphes": [
+      "Pour A > 0 et B > 0, logₐ(A) + logₐ(B) = logₐ(AB) et logₐ(A) − logₐ(B) = logₐ(A/B). Il n’existe pas de règle logₐ(A + B) = logₐ(A) + logₐ(B). Exemple : log₁₀(x − 1) + log₁₀(x + 2) = 1. Sur x > 1, cela donne (x − 1)(x + 2) = 10, soit (x − 3)(x + 4) = 0. La racine −4 est exclue ; x = 3 donne bien deux arguments positifs, 2 et 5, dont le produit vaut 10.",
+      "Avec une différence, le quotient est dans le même ordre : log₂(x + 2) − log₂(x − 1) = 2 devient (x + 2)/(x − 1) = 4 sur x > 1. L’équation linéaire x + 2 = 4x − 4 donne x = 2. Vérification : log₂(4) − log₂(1) = 2 − 0 = 2."
+     ]
+    },
+    {
+     "titre": "Réduire une équation exponentielle à des exposants",
+     "paragraphes": [
+      "Pour a > 0, a ≠ 1, la fonction x ↦ aˣ est strictement monotone : deux puissances de même base sont égales exactement quand leurs exposants sont égaux. Par exemple, 4ˣ⁻¹ = 8 devient 2²⁽ˣ⁻¹⁾ = 2³, donc 2(x − 1) = 3 et x = 5/2. Si les deux bases diffèrent mais partagent le même exposant, on peut d’abord factoriser : 3ˣ × 2ˣ = 6ˣ. On ne peut pas faire la même chose dans une somme.",
+      "Si on ne peut pas reconnaître la puissance, on peut utiliser x = ln(b)/ln(a) pour aˣ = b, avec b > 0 et a ≠ 1. Par exemple 2ˣ = 7 admet la solution exacte ln(7)/ln(2). Pour une inégalité et une base entre 0 et 1, la fonction est décroissante et renverse l’ordre. Le sujet 2024 mêle lois des logarithmes et équations exponentielles ; les sujets 2025 et 2026 permettent de retravailler les conditions d’existence."
+     ]
+    }
+   ],
+   "figure": {
+    "type": "graphe",
+    "titre": "La fonction log₂ : l’argument reste positif",
+    "abscisse": "Argument t",
+    "ordonnee": "log₂(t)",
+    "points": [
+     [
+      0.25,
+      -2
+     ],
+     [
+      0.5,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1.414214,
+      0.5
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2.828427,
+      1.5
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5.656854,
+      2.5
+     ],
+     [
+      8,
+      3
+     ]
+    ],
+    "legende": "La courbe est représentée sur quelques points calculés, reliés pour faciliter la lecture. Elle ne s’arrête pas à t = 0,25 et ne touche jamais l’axe vertical t = 0."
+   },
+   "exercice": "Résoudre dans ℝ : a) log₂(x − 2) + log₂(x + 1) = 2 ; b) 9ˣ⁺¹ = 27. Donner les conditions de a) et justifier le rejet éventuel.",
+   "reponse": "a) Il faut x > 2. Le produit (x − 2)(x + 1) vaut 4, donc x² − x − 6 = 0, soit (x − 3)(x + 2) = 0. On retient 3, car −2 est hors domaine. À x = 3 les arguments sont 1 et 4, donc la somme vaut 2. b) Les deux membres s’écrivent en base 3 : 3²⁽ˣ⁺¹⁾ = 3³, d’où 2(x + 1) = 3 et x = 1/2.",
+   "revision": {
+    "prerequis": "Manipuler les puissances, résoudre une inégalité simple et factoriser un trinôme.",
+    "au_bac": "Écrivez le domaine avant le regroupement, puis concluez avec les seules solutions admissibles.",
+    "verifier": "Pourquoi log₂(x − 1) + log₂(x + 1) = log₂(x² − 1) ne permet-elle pas d’accepter x = −2 ?",
+    "explication": "Le produit vaut 3, mais les deux arguments de départ valent −3 et −1. L’égalité de transformation n’est vraie que sur x > 1."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2024/07/maths-l-ar-1er-gr.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 2e groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/07/Maths-L-AR-2e-gr-26.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lar-suites-geometriques",
+   "titre": "Suites géométriques : coefficients, taux et écarts",
+   "objectif": "Passer d’une variation en pourcentage à une suite géométrique.",
+   "series": [
+    "lar"
+   ],
+   "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels cités, avec des exemples originaux.",
+   "sections": [
+    {
+     "titre": "Reconnaître un facteur multiplicatif fixe",
+     "paragraphes": [
+      "Dans une suite géométrique (متتالية هندسية), le terme suivant est toujours obtenu en multipliant le terme courant par une même raison q : uₙ₊₁ = q × uₙ. On compare donc les quotients successifs lorsque les termes sont non nuls. Dans 200, 160, 128, les différences ne sont pas constantes, mais 160/200 = 128/160 = 0,8. La diminution porte chaque fois sur le terme courant, et non sur la valeur initiale.",
+      "Une hausse de 15 % correspond à q = 1 + 15/100 = 1,15 ; une baisse de 15 % à q = 0,85. Une hausse de 20 % suivie d’une baisse de 20 % donne 1,20 × 0,80 = 0,96 : on ne revient pas au départ. Deux hausses de 10 % donnent un facteur 1,21, pas 1,20."
+     ]
+    },
+    {
+     "titre": "Exprimer un terme et retrouver la raison",
+     "paragraphes": [
+      "Au rang 0, uₙ = u₀ × qⁿ. Au rang 1, uₙ = u₁ × qⁿ⁻¹. La différence des rangs compte les passages : de u₂ à u₅ il y en a trois, donc u₅ = u₂ q³. Pour u₂ = 18, u₅ = 144 et q > 0, on a q³ = 8 puis q = 2. Si la puissance est paire et que le signe de q n’est pas fixé, il faut étudier le signe au lieu de choisir automatiquement la racine positive.",
+      "Dans une consommation qui vaut 200 unités au départ et baisse de 20 % par période, uₙ = 200 × 0,8ⁿ. Au rang 3, elle vaut 102,4. Si on cherche quand elle passe sous 100, on constate que u₃ = 102,4 et u₄ = 81,92 ; la suite étant décroissante et les montants positifs, le premier passage est au rang 4. On compare les deux rangs voisins ; une valeur décimale du rang ne correspond pas à une période terminée."
+     ]
+    },
+    {
+     "titre": "Recentrer une suite définie par multiplication puis addition",
+     "paragraphes": [
+      "Si uₙ₊₁ = a uₙ + b, le terme ajouté b empêche en général la suite u d’être géométrique. Cherchez une valeur d’équilibre L qui ne change pas dans la règle : L = aL + b. Si a ≠ 1, L = b/(1 − a). Pour vₙ = uₙ − L, on obtient vₙ₊₁ = a uₙ + b − L = a(uₙ − L) = a vₙ, car b = (1 − a)L.",
+      "Exemple original : u₀ = 240 et uₙ₊₁ = 0,8uₙ + 30. L = 150 et v₀ = 90, donc uₙ = 150 + 90 × 0,8ⁿ. À chaque étape, c’est l’écart à 150 qui baisse de 20 %, pas uₙ. Comme 0 < 0,8 < 1, l’écart positif tend vers zéro et uₙ s’approche de 150 par valeurs supérieures. Si u₀ < L dans ce même modèle, l’écart est négatif mais sa valeur absolue diminue : la suite s’approche alors de L par valeurs inférieures."
+     ]
+    },
+    {
+     "titre": "Ne pas confondre terme, somme et modèle observé",
+     "paragraphes": [
+      "Pour q ≠ 1, la somme des n premiers termes à partir de u₀ vaut u₀(1 − qⁿ)/(1 − q). On l’obtient en soustrayant qS de S : les termes intermédiaires s’annulent. Pour q = 1, la somme est n × u₀. Par exemple, quatre termes 3, 6, 12, 24 totalisent 45 ; le quatrième terme seul vaut 24. Cette formule ne s’applique pas directement à uₙ quand uₙ = L + vₙ : dans ce cas, on additionne n copies de L puis les termes vₙ.",
+      "Dans le sujet normal 2024, l’exercice demande de soustraire une valeur fixe pour obtenir une suite géométrique. Le remplacement de la même année demande notamment de retrouver une raison ou le nombre de termes. Dites ce que vous démontrez : un rapport constant pour la suite géométrique, et un écart constant seulement pour une suite arithmétique."
+     ]
+    }
+   ],
+   "figure": {
+    "type": "tableau",
+    "titre": "Observer la valeur et son écart à l’équilibre",
+    "entetes": [
+     "Rang n",
+     "Valeur uₙ",
+     "Écart à 150",
+     "Facteur de l’écart"
+    ],
+    "lignes": [
+     [
+      "0",
+      "240",
+      "90",
+      "Départ"
+     ],
+     [
+      "1",
+      "222",
+      "72",
+      "× 0,8"
+     ],
+     [
+      "2",
+      "207,6",
+      "57,6",
+      "× 0,8"
+     ],
+     [
+      "3",
+      "196,08",
+      "46,08",
+      "× 0,8"
+     ]
+    ],
+    "legende": "Données de l’exemple. La dernière colonne concerne l’écart à l’équilibre ; elle ne décrit pas le quotient entre deux valeurs uₙ."
+   },
+   "exercice": "Soit u₀ = 280 et uₙ₊₁ = 0,75uₙ + 40. Trouver la valeur d’équilibre, calculer u₂ et déterminer le premier rang où uₙ est inférieur à 220.",
+   "reponse": "L = 40/(1 − 0,75) = 160. L’écart initial vaut 120, donc uₙ = 160 + 120 × 0,75ⁿ. u₁ = 250, u₂ = 227,5, et u₃ = 210,625. La suite est décroissante car l’écart positif est multiplié par 0,75. Le premier rang est 3, puisque 227,5 ≥ 220 et 210,625 < 220.",
+   "revision": {
+    "prerequis": "Multiplier par un coefficient, calculer une puissance et comparer deux termes.",
+    "au_bac": "Si une constante est ajoutée à chaque étape, testez un changement de suite avant de parler de raison géométrique.",
+    "verifier": "Dans uₙ₊₁ = 0,6uₙ + 20, avec u₀ = 30, la suite se rapproche-t-elle de l’équilibre par-dessus ou par-dessous ?",
+    "explication": "L = 50. L’écart u₀ − 50 = −20 reste négatif, mais sa valeur absolue est multipliée par 0,6. La suite monte donc vers 50 par-dessous."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2024/07/maths-l-ar-1er-gr.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2024, remplacement, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2024/10/maths-l-ar-1er-rempl-1er-gr-24.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lar-probabilites-sans-remise",
+   "titre": "Probabilités : deux tirages sans remise",
+   "objectif": "Construire un arbre dont les probabilités changent après le premier tirage, puis traiter les chemins dans le bon ordre.",
+   "series": [
+    "lar"
+   ],
+   "portee": "Terminale L-AR. Ce chapitre travaille des compétences attestées par les sujets officiels cités, avec des exemples originaux.",
+   "sections": [
+    {
+     "titre": "Reconnaître ce que le tirage change",
+     "paragraphes": [
+      "« Sans remise » (بدون إرجاع) signifie que le premier objet n’est pas remis dans le sac. Le total baisse d’une unité et l’effectif de la couleur obtenue baisse lui aussi d’une unité. Les autres effectifs restent identiques. Ainsi, dans un sac de 3 rouges et 2 bleues, après une rouge il reste 2 R et 2 B ; après une bleue il reste 3 R et 1 B. Le tableau ou l’arbre doit distinguer ces deux situations.",
+      "Avec remise, on retrouverait au second tirage le même contenu qu’au premier. Ici, P(bleue au deuxième sachant rouge au premier) = 2/4, et P(bleue au deuxième sachant bleue au premier) = 1/4 ; elles ne sont pas égales. La probabilité conditionnelle (الاحتمال الشرطي) se lit dans le nouvel état du sac, pas dans le sac initial."
+     ]
+    },
+    {
+     "titre": "Multiplier sur un chemin, additionner entre chemins",
+     "paragraphes": [
+      "Pour tracer l’arbre, inscrivez d’abord R : 3/5 et B : 2/5. Puis, depuis R, inscrivez R : 2/4 et B : 2/4 ; depuis B, R : 3/4 et B : 1/4. La somme des probabilités qui partent d’un même nœud doit être 1. Pour suivre un chemin, multipliez : P(R puis B) = 3/5 × 2/4 = 3/10.",
+      "Pour avoir une boule de chaque couleur, on accepte deux chemins distincts : R puis B, et B puis R. Les deux ne peuvent pas se produire ensemble. On additionne donc 3/10 + 3/10 = 3/5. Doubler le premier chemin fonctionne ici par symétrie du dénombrement, mais écrire les deux chemins évite d’étendre cette astuce à un événement qui n’est pas symétrique."
+     ]
+    },
+    {
+     "titre": "Choisir entre liste de chemins et complément",
+     "paragraphes": [
+      "« Deux boules de même couleur » correspond à RR ou BB : P = 3/10 + 1/10 = 2/5. « Deux couleurs différentes » est le complément, d’où 1 − 2/5 = 3/5. « Au moins une bleue » comprend RB, BR et BB ; son complément est RR seul, d’où 7/10. Ne confondez pas « exactement une bleue » et « au moins une bleue » : le premier exclut BB, le second l’inclut.",
+      "Avec trois couleurs, « différentes » se traite souvent plus vite par le complément : additionnez les chemins des trois couleurs identiques, puis retirez ce total de 1. Si l’ordre est explicitement donné, par exemple « une bleue puis une verte », ne rajoutez pas le chemin inverse. Commencez par écrire en toutes lettres les chemins que l’énoncé autorise."
+     ]
+    },
+    {
+     "titre": "Contrôler le résultat sans refaire tout l’arbre",
+     "paragraphes": [
+      "On peut traiter les cinq objets comme distincts. Il y a 5 × 4 = 20 paires ordonnées équiprobables, puisque chaque premier objet a quatre seconds objets possibles. Le chemin R puis B correspond à 3 × 2 = 6 paires, soit 6/20 = 3/10. Le chemin « deux rouges » correspond à 3 × 2 et non 3 × 3 : le même objet ne peut pas être tiré une deuxième fois.",
+      "Le premier groupe 2025 exerce la sélection d’un unique objet selon deux critères ; le second groupe 2026 passe explicitement à deux tirages sans remise et demande notamment un ordre précis puis des couleurs différentes. Le passage de l’un à l’autre consiste à tenir compte du contenu restant avant la seconde sélection."
+     ]
+    }
+   ],
+   "figure": {
+    "type": "tableau",
+    "titre": "Les quatre chemins pour un sac de 3 rouges et 2 bleues",
+    "entetes": [
+     "Chemin",
+     "Probabilité du 1er tirage",
+     "Probabilité du 2e sachant le 1er",
+     "Produit"
+    ],
+    "lignes": [
+     [
+      "R puis R",
+      "3/5",
+      "2/4",
+      "3/10"
+     ],
+     [
+      "R puis B",
+      "3/5",
+      "2/4",
+      "3/10"
+     ],
+     [
+      "B puis R",
+      "2/5",
+      "3/4",
+      "3/10"
+     ],
+     [
+      "B puis B",
+      "2/5",
+      "1/4",
+      "1/10"
+     ]
+    ],
+    "legende": "La troisième colonne correspond à la deuxième branche d’un arbre. Les quatre produits forment une partition des résultats et leur somme vaut 1."
+   },
+   "exercice": "Un sac contient deux rouges, deux vertes et une jaune. On tire deux boules sans remise. Calculer a) P(jaune puis rouge), b) P(deux couleurs différentes), c) P(exactement une jaune).",
+   "reponse": "a) Le chemin jaune puis rouge vaut (1/5)(2/4) = 1/10. b) Le complément de « différentes » donne RR : (2/5)(1/4) = 1/10, VV : 1/10 et JJ : 0. La probabilité cherchée vaut 1 − 2/10 = 4/5. c) « Jaune puis non jaune » vaut (1/5)(4/4) = 1/5 et « non jaune puis jaune » vaut (4/5)(1/4) = 1/5. La somme vaut 2/5.",
+   "revision": {
+    "prerequis": "Lire les probabilités d’un tirage et savoir additionner des fractions.",
+    "au_bac": "Réécrivez l’effectif restant au deuxième tirage ; multipliez le long d’un chemin, additionnez les chemins qui conviennent.",
+    "verifier": "Avec 3 rouges et 2 bleues, la probabilité de tirer deux bleues est-elle 2/5 × 2/5 ?",
+    "explication": "Non. Après la première bleue, il n’en reste qu’une parmi quatre boules, donc le bon produit est 2/5 × 1/4 = 1/10."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2026, session normale, 2e groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/07/Maths-L-AR-2e-gr-26.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lar-fonctions-rationnelles",
+   "titre": "Fonctions rationnelles : domaine, images et dérivée",
+   "objectif": "Lire un quotient de deux expressions, exclure les valeurs interdites et interpréter la dérivée de chaque côté d’une coupure.",
+   "series": [
+    "lar"
+   ],
+   "portee": "Terminale L-AR. Le domaine, le calcul d’images et la dérivée d’un quotient sont attestés par le sujet officiel de 2025 ; les variations prolongent cette méthode.",
+   "sections": [
+    {
+     "titre": "Commencer par le domaine",
+     "paragraphes": [
+      "Une fonction rationnelle est un quotient de deux polynômes. La valeur f(x) n’existe que lorsque son dénominateur est non nul. Pour f(x) = (2x + 3)/(x − 2), la valeur interdite est 2 : le domaine (مجموعة التعريف) est ℝ ∖ {2}, soit ]−∞ ; 2[ ∪ ]2 ; +∞[. Résolvez d’abord l’équation du dénominateur, sans poser le numérateur égal à zéro.",
+      "Ne confondez pas une valeur interdite et une image nulle. Ici f(−3/2) = 0, car 2x + 3 s’annule et le dénominateur ne s’annule pas. Au contraire, f(2) n’est pas nul : il n’est pas défini. Dans h(x) = (x² − 4)/(x − 2), on peut simplifier en x + 2 seulement pour x ≠ 2. La simplification ne rend pas à la formule initiale la valeur manquante."
+     ]
+    },
+    {
+     "titre": "Calculer une image et contrôler son signe",
+     "paragraphes": [
+      "Pour trouver une image (صورة), remplacez x par la valeur demandée dans les deux morceaux du quotient, sans supprimer les parenthèses. Dans l’exemple, f(0) = 3/(−2) = −3/2 ; f(−1) = (−2 + 3)/(−1 − 2) = −1/3 ; f(3) = (6 + 3)/(3 − 2) = 9. Un calcul rapide du signe du numérateur et du dénominateur permet de repérer les erreurs.",
+      "Pour une image d’un nombre irrationnel, vous pouvez garder une valeur exacte. Par exemple f(√2) = (2√2 + 3)/(√2 − 2), qui est négative car √2 < 2 et le numérateur est positif. Ne remplacez pas √2 par 1,4 avant d’avoir établi le résultat exact."
+     ]
+    },
+    {
+     "titre": "Dériver un quotient sans inverser les termes",
+     "paragraphes": [
+      "Si f = u/v, sur les intervalles où u et v sont dérivables et v ≠ 0, alors f′ = (u′v − uv′)/v². Dans l’exemple, u = 2x + 3, v = x − 2, u′ = 2 et v′ = 1. Le numérateur de la dérivée vaut 2(x − 2) − (2x + 3) = −7. On obtient f′(x) = −7/(x − 2)², pour x ≠ 2.",
+      "Une vérification indépendante consiste à réécrire f(x) = 2 + 7/(x − 2), puisque 2(x − 2) + 7 = 2x + 3. La dérivée du terme constant est nulle et celle de 7/(x − 2) est bien −7/(x − 2)². La règle n’est pas u′/v′ ; dériver séparément haut et bas ferait disparaître à tort la valeur interdite."
+     ]
+    },
+    {
+     "titre": "Interpréter les deux intervalles, sans les relier",
+     "paragraphes": [
+      "Comme (x − 2)² est strictement positif sur le domaine, la dérivée est négative sur chacun des deux intervalles. On écrit que f décroît sur ]−∞ ; 2[ et sur ]2 ; +∞[, séparément. On ne conclut pas qu’elle décroît d’un seul bloc sur tous les réels : f(−1) = −1/3 < 9 = f(3) alors que −1 < 3.",
+      "Dans la réécriture 2 + 7/(x − 2), pour x proche de 2 à gauche, le dénominateur est négatif et très petit : le quotient tend vers −∞. À droite, il tend vers +∞. Quand |x| devient grand, 7/(x − 2) se rapproche de 0 et f(x) se rapproche de 2. Si l’exercice ne demande que les images, le domaine et la dérivée, ces repères servent à vérifier, pas à remplacer les calculs demandés."
+     ]
+    }
+   ],
+   "figure": {
+    "type": "tableau",
+    "titre": "Une valeur interdite sépare deux branches",
+    "entetes": [
+     "x",
+     "Substitution",
+     "Image"
+    ],
+    "lignes": [
+     [
+      "0",
+      "3/(−2)",
+      "−3/2"
+     ],
+     [
+      "1",
+      "5/(−1)",
+      "−5"
+     ],
+     [
+      "2",
+      "7/0",
+      "Non définie"
+     ],
+     [
+      "3",
+      "9/1",
+      "9"
+     ],
+     [
+      "4",
+      "11/2",
+      "11/2"
+     ]
+    ],
+    "legende": "À gauche comme à droite, les valeurs baissent quand x augmente. Les deux branches ne se raccordent pas en x = 2."
+   },
+   "exercice": "Soit g(x) = (3x − 4)/(x + 1). Donnez son domaine, calculez g(0) et g(2), puis calculez g′ et donnez son signe.",
+   "reponse": "x = −1 est interdit. g(0) = −4 et g(2) = 2/3. Le numérateur de g′ vaut 3(x + 1) − (3x − 4) = 7, d’où g′(x) = 7/(x + 1)² > 0 sur chacun des deux intervalles du domaine. On vérifie avec g(x) = 3 − 7/(x + 1).",
+   "revision": {
+    "prerequis": "Calculer une fraction, résoudre une équation du premier degré et dériver une fonction affine.",
+    "au_bac": "Séparez le domaine, les images et la dérivée. Conservez x ≠ valeur interdite dans chaque conclusion.",
+    "verifier": "Peut-on donner h(3) = 6 pour h(x) = (x² − 9)/(x − 3), parce que la formule se simplifie en x + 3 ?",
+    "explication": "Non. La simplification vaut seulement pour x ≠ 3, où la division est définie. On peut créer une autre fonction en ajoutant la valeur 6, mais ce n’est plus le domaine initial."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe, exercice 2",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "l-limites-continuite",
+   "titre": "Limites et continuité : lever une indétermination",
+   "objectif": "Calculer une limite en repérant la forme indéterminée, la lever par factorisation ou par le terme dominant, puis conclure sur la continuité en un point.",
+   "series": [
+    "l1",
+    "l2",
+    "la",
+    "lar"
+   ],
+   "portee": "Séries L (L1, L2, LA, LAR). Compétences attestées par les sujets de bac L ; exemples originaux.",
+   "sections": [
+    {
+     "titre": "Limite à l’infini : le terme dominant",
+     "paragraphes": [
+      "À l’infini, un polynôme se comporte comme son terme de plus haut degré : la limite de 3x² − x + 1 en +∞ est celle de 3x², soit +∞.",
+      "Pour un quotient de polynômes de même degré, on divise numérateur et dénominateur par le terme dominant. Ainsi (3x² − x + 1)/(x² + 5) tend vers 3 en +∞, car les termes d’ordre inférieur deviennent négligeables."
+     ]
+    },
+    {
+     "titre": "Forme indéterminée 0/0 en un point",
+     "paragraphes": [
+      "Si le numérateur et le dénominateur tendent tous deux vers 0 en a, on ne peut pas conclure directement : la forme est indéterminée. Un numérateur de la forme x² − 9 se factorise en (x − 3)(x + 3), et le facteur (x − 3) s’annule en même temps que le dénominateur.",
+      "Après simplification par x − 3, on obtient lim (x + 3) = 6 quand x tend vers 3. La limite demandée vaut donc 6, même si la fonction n’est pas définie en 3."
+     ]
+    },
+    {
+     "titre": "Continuité en un point et prolongement",
+     "paragraphes": [
+      "Une fonction f est continue en x₀ si f(x₀) existe et si lim f(x) = f(x₀) quand x tend vers x₀. Une fonction rationnelle est continue sur tout intervalle où elle est définie.",
+      "Pour rendre continue la fonction f(x) = (x² − 9)/(x − 3) en 3, on pose f(3) = 6 : c’est le prolongement par continuité. Si l’on posait f(3) = m avec m ≠ 6, la fonction serait définie en 3 mais discontinue."
+     ]
+    }
+   ],
+   "exercice": "a) Calculer lim (x² − 9)/(x − 3) quand x tend vers 3. b) Calculer lim (3x² − x + 1)/(x² + 5) quand x tend vers +∞. c) Soit f(x) = (x² − 9)/(x − 3) pour x ≠ 3, et f(3) = m. Déterminer m pour que f soit continue en 3.",
+   "reponse": "a) On factorise : (x² − 9)/(x − 3) = x + 3 pour x ≠ 3, donc la limite vaut 6. b) Le quotient se comporte comme 3x²/x² = 3 : la limite vaut 3. c) La continuité en 3 exige m = lim f(x) = 6.",
+   "revision": {
+    "prerequis": "Factoriser a² − b², comparer les termes de plus haut degré d’un polynôme.",
+    "au_bac": "Écrivez d’abord la forme de l’indétermination (0/0 ou ∞/∞), puis factorisez ou divisez par le terme dominant avant de conclure.",
+    "verifier": "Pourquoi ne peut-on pas dire directement que lim (x² − 9)/(x − 3) = 0/0 = 0 ?",
+    "explication": "0/0 n’est pas une valeur : les deux termes tendent vers 0 à la même vitesse. Il faut simplifier par x − 3 pour trouver la vraie limite, ici 6."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Programme de mathématiques (séries L)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2024/07/maths-l-ar-1er-gr.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "l-etude-fonctions-asymptotes",
+   "titre": "Étude de fonctions : asymptotes et branches infinies",
+   "objectif": "Déterminer les asymptotes verticale, horizontale ou oblique d’une fonction rationnelle, puis situer la courbe par rapport à l’asymptote oblique.",
+   "series": [
+    "l1",
+    "l2",
+    "la",
+    "lar"
+   ],
+   "portee": "Séries L (L1, L2, LA, LAR). Compétences attestées par les sujets de bac L ; exemples originaux.",
+   "sections": [
+    {
+     "titre": "Asymptote verticale",
+     "paragraphes": [
+      "La droite d’équation x = a est asymptote verticale à la courbe si la limite de f quand x tend vers a vaut +∞ ou −∞.",
+      "Pour f(x) = (2x + 1)/(x − 1), le numérateur vaut 3 en 1 alors que le dénominateur tend vers 0 : la droite x = 1 est asymptote verticale."
+     ]
+    },
+    {
+     "titre": "Asymptote horizontale et asymptote oblique",
+     "paragraphes": [
+      "Si lim f(x) = b (réel) quand x tend vers +∞ ou −∞, la droite y = b est asymptote horizontale. Pour f ci-dessus, le quotient tend vers 2 : y = 2 est asymptote horizontale.",
+      "Si le degré du numérateur vaut celui du dénominateur plus 1, on effectue la division euclidienne : f(x) = ax + b + R(x)/D(x), avec R/D qui tend vers 0 à l’infini. La droite y = ax + b est alors asymptote oblique."
+     ]
+    },
+    {
+     "titre": "Position de la courbe et branches infinies",
+     "paragraphes": [
+      "Pour situer la courbe par rapport à l’asymptote oblique, on étudie le signe de f(x) − (ax + b). Ce signe change au point où la courbe croise la droite, ce qui n’arrive pas pour une asymptote verticale.",
+      "Lorsque lim f(x) = ±∞ sans asymptote linéaire, on parle de branche parabolique. Le programme demande de reconnaître ces branches sans en faire une théorie."
+     ]
+    }
+   ],
+   "exercice": "Soit f(x) = (x² + 1)/(x − 1). a) Déterminer l’asymptote verticale. b) Montrer que f(x) = x + 1 + 2/(x − 1) et en déduire l’asymptote oblique. c) Étudier la position de la courbe par rapport à cette asymptote.",
+   "reponse": "a) Le numérateur vaut 2 en 1 et le dénominateur tend vers 0 : x = 1 est asymptote verticale. b) Par division, x² + 1 = (x − 1)(x + 1) + 2, donc f(x) = x + 1 + 2/(x − 1). Comme 2/(x − 1) tend vers 0 à l’infini, y = x + 1 est asymptote oblique. c) f(x) − (x + 1) = 2/(x − 1) est positif pour x > 1 (courbe au-dessus) et négatif pour x < 1 (courbe en dessous).",
+   "revision": {
+    "prerequis": "Division euclidienne d’un polynôme par x − 1, limites à l’infini d’un quotient, signe d’un quotient.",
+    "au_bac": "Faites la division avant de conclure à une asymptote oblique, et étudiez le signe de f(x) − (ax + b) pour la position.",
+    "verifier": "Pourquoi la fonction f(x) = x + 1/x n’a-t-elle pas d’asymptote horizontale ?",
+    "explication": "Son image tend vers +∞ en +∞ et vers −∞ en −∞ : aucune limite finie n’existe. L’asymptote est oblique, d’équation y = x."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Programme de mathématiques (séries L)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2024/07/maths-l-ar-1er-gr.pdf"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
+    }
+   ]
+  }
+ ]
 }
