@@ -566,3 +566,9 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - [PDF groupé original de l’Office](https://officedubac.sn/wp-content/uploads/2024/10/ARABE-LV1-REMPL-24.pdf) conservé comme référence. Le sujet RB du 2e groupe et sa correction ne sont pas modifiés.
 ### 2026-12-18 11:40 (Paris) — Claude
 - Littérature arabe L-AR 2023 : dissertation rédigée et ajoutée au corrigé partiel. Reste : analyse du poème (première partie).
+
+### 2026-12-18 12:00 (Paris) — Claude
+- Littérature arabe L-AR 2023 (2023GL46NA0152) : corrigé complet (analyse du poème, dissertation, résumé et discussion), rédigé en fichier et lié dans l’onglet LAR et dans la page « Littérature arabe » commune LA/LAR/S1A-S2A (`la/litterature-arabe/index.html`).
+- Littérature arabe LA, S1A, S2A 2023 (2023GLS38NA0144) : corrigé complet (explication du poème, sujet d’écriture, résumé et discussion), lié dans la même page.
+- « Sujets sans corrigé » : vide. Compteurs à 0. sw.js passe à v535.
+- À vérifier : la page S1A-S2A du dossier `annales-par-serie/s1a-s2a/litterature-arabe/` (générée) n’a pas été touchée.
