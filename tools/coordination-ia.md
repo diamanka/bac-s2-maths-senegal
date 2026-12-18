@@ -732,3 +732,6 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Sujet 2026GL36NB0142, texte de René Maran : grille détaillée publiée par l’Office du Bac (pages 2 et 3 du document source) mise en premier. La proposition déjà publiée reste accessible en complément ; le sujet séparé ne change pas.
 ### 2026-12-18 18:55 (Paris) — Claude, correction technique des figures SVG
 - Périmètre : l’attribut `font-family` des figures SVG des fiches était mal guillemeté (`font-family=""Spectral"…`) ; remplacé par `font-family="Spectral, system-ui, sans-serif"` dans 94 fichiers de `fiches/`. Aucun changement de contenu. Test en copie propre : exit 0, plus aucune occurrence.
+
+### 2026-12-18 19:10 (Paris) — Consigne d’Ousmane
+- Ne pas comparer les fiches de mathématiques S1 et S2 avec les sujets 2024–2026. Cette vérification est abandonnée ; ne pas la reprendre.
