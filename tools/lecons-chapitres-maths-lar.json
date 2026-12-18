@@ -1097,6 +1097,58 @@
      "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
     }
    ]
+  },
+  {
+   "id": "s-complexes-forme-algebrique",
+   "titre": "Nombres complexes : conjugué, quotient et équation du second degré",
+   "objectif": "Écrire un complexe sous forme algébrique, calculer son conjugué et un quotient, puis résoudre une équation du second degré à coefficients réels.",
+   "series": [
+    "s1",
+    "s2",
+    "s1a-s2a"
+   ],
+   "portee": "Séries S (S1, S2, S1A-S2A). Compétences attestées par les sujets de bac S ; exemples originaux.",
+   "sections": [
+    {
+     "titre": "Forme algébrique et conjugué",
+     "paragraphes": [
+      "Tout complexe s’écrit z = a + ib, avec a et b réels et i² = −1. Son conjugué est z̄ = a − ib. Le produit z·z̄ = a² + b² est réel positif, et |z|² = z·z̄.",
+      "Pour z = 3 − 4i, on a z̄ = 3 + 4i et |z|² = 9 + 16 = 25."
+     ]
+    },
+    {
+     "titre": "Quotient et inverse",
+     "paragraphes": [
+      "Pour écrire un quotient sous forme algébrique, on multiplie le numérateur et le dénominateur par le conjugué du dénominateur. Ainsi 1/z = z̄/|z|² pour z ≠ 0.",
+      "Pour 1/(1 + i), on multiplie par (1 − i) : le dénominateur vaut 2, donc 1/(1 + i) = (1 − i)/2."
+     ]
+    },
+    {
+     "titre": "Équation du second degré à coefficients réels",
+     "paragraphes": [
+      "Pour az² + bz + c = 0 avec a, b, c réels, on calcule Δ = b² − 4ac. Si Δ < 0, les deux solutions sont complexes conjuguées : z = (−b ± i√(−Δ))/(2a).",
+      "Pour z² − 2z + 5 = 0, Δ = 4 − 20 = −16 : les solutions sont 1 + 2i et 1 − 2i."
+     ]
+    }
+   ],
+   "exercice": "a) Résoudre dans ℂ l’équation z² − 2z + 5 = 0. b) Écrire (2 + i)/(1 − i) sous forme algébrique. c) Vérifier que le produit des deux solutions de a) vaut 5.",
+   "reponse": "a) Δ = −16, donc z = (2 ± 4i)/2 = 1 ± 2i. b) On multiplie par (1 + i) : (2 + i)(1 + i) = 1 + 3i et le dénominateur vaut 2, donc (2 + i)/(1 − i) = 1/2 + (3/2)i. c) (1 + 2i)(1 − 2i) = 1 + 4 = 5.",
+   "revision": {
+    "prerequis": "Calcul sur les complexes (i² = −1), discriminant d’un trinôme, forme conjuguée.",
+    "au_bac": "Pour un quotient, multipliez par le conjugué du dénominateur. Pour une équation à coefficients réels, les solutions non réelles viennent par paires conjuguées.",
+    "verifier": "Pourquoi les solutions de z² − 2z + 5 = 0 sont-elles conjuguées ?",
+    "explication": "Les coefficients sont réels et Δ < 0 : les deux solutions valent 1 + 2i et 1 − 2i, qui sont conjuguées."
+   },
+   "references": [
+    {
+     "titre": "Office du baccalauréat · Programme de mathématiques (séries S)",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf"
+    },
+    {
+     "titre": "Annales de mathématiques S sur le site",
+     "url": "https://diamanka.github.io/bac-s2-maths-senegal/maths/s2/index.html"
+    }
+   ]
   }
  ]
 }

@@ -35,6 +35,7 @@ Source des chapitres : sujets de bac publiés (1997 à 2026 selon disponibilité
 | Relevé des sujets S (2006 à 2026, mots-clés) : complexes (presque tous les sujets), suites, limites, dérivation, intégrales, probabilités, géométrie dans l’espace, arithmétique, récurrence, équations différentielles, trigonométrie, exponentielle et logarithme, statistiques | à faire (un chapitre par fiche, série S1, S2, S1A-S2A) |
 | Intégrale : primitive, aire et relation de Chasles | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-integrale-primitive-aire.html |
 | Raisonnement par récurrence et suites définies par récurrence | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-recurrence-suites.html |
+| Nombres complexes : conjugué, quotient, équation du second degré | fait (en ligne après déploiement) : fiches/revision/maths/chapitre-s-complexes-forme-algebrique.html |
 
 Fiches existantes : « Probabilité conditionnelle » et « Module et argument d’un complexe » (séries scientifiques).
 
