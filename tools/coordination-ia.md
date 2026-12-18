@@ -687,3 +687,7 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 - Fichiers : `tools/fiches-revision.py` (registre : une seule carte « Sciences physiques S »), `tools/lecons-chapitres-physique-l2.json` (séries de la leçon de titrage), `fiches/physique-s1/*.html` (libellés « Sciences physiques S », retour vers la matière), `fiches/revision/physique/index.html` (une seule carte), suppression de `fiches/physique-s2/`. Test en copie propre : exit 0.
 - Vérification en ligne : à faire après déploiement.
 - Restent ouverts : le nom du dossier `physique-s1` est conservé pour ne pas casser les liens ; la fiche « Puissance et énergie électrique » n’a pas de série et apparaît aussi dans les pages L ; l’arabe retiré de l’histoire-géographie L-AR n’est pas encore commité.
+
+### 2026-12-18 17:35 (Paris) — Claude, correctif sciences physiques S2
+- Périmètre : la page S2 « Physique » pointait encore vers le dossier supprimé `fiches/physique-s2/` (liens des fiches, 404). Liens redirigés vers `fiches/physique-s1/` ; entrées de l’index de recherche de ce dossier retirées.
+- Fichiers : `s2/physique/index.html`, `recherche/search-index.json`. Test en copie propre : exit 0, aucune référence restante.
