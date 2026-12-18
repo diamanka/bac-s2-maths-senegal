@@ -47,7 +47,8 @@ def appliquer(records, regles, racine=Path('.')):
                     ancien_corrige = Path(r['corrige_redige'])
                     assert len(ancien_corrige.parts) == 3 and (
                         ancien_corrige.parts[0] == r['matiere']
-                        or (r.get('grille_officielle') is True and ancien_corrige.parts[:2] == ('corrections', 'pdf'))
+                        or ((r.get('grille_officielle') is True or r.get('canevas_pages'))
+                            and ancien_corrige.parts[:2] == ('corrections', 'pdf'))
                     ), cle
                     assert not ancien_corrige.is_absolute() and '..' not in ancien_corrige.parts and ancien_corrige.suffix == '.pdf', cle
                     assert sha256((racine / ancien_corrige).read_bytes()).hexdigest() == r['sha256_corrige_redige'], cle
