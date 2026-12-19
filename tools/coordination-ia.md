@@ -1103,3 +1103,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Périmètre : philosophie S1, S2, S2A, S4, S5, remplacement 1er groupe, 2010 (10 G 03 A R), 2011 (11 G 03 A R), 2013 (13 G 03 A R).
 - Corrigés rédigés non officiels (plans détaillés des 3 sujets chaque année) : corrections/philosophie-s-2010-g3-remplacement.html, ...-2011-..., ...-2013-... Retirés de la liste sans corrigé (70 restants).
 - Suite en cours : philosophie L 2011 et 2013 (remplacement), français L 2012 et 2013 (remplacement).
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés L, remplacement 2011-2013
+- Philosophie L’1/L1a/L1b/L2/LA 2011 (11 G 02 A R) et 2013 (13 G 02 A R) ; français L’1/L1a/L1b/L2 2012 (12 G 01 A R) et 2013 (13 G 01 A R). Corrigés rédigés non officiels, résumés comptés (108-132 et 90-110 mots). Retirés de la liste sans corrigé : 66 restants.
+- Suite prévue : anglais 2010-2011, économie L2 2010/2012, histoire-géographie remplacement 2010-2011 (à confirmer qu’aucun autre contributeur ne les a pris).
