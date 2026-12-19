@@ -536,6 +536,116 @@
         "verifier": "Deux graduations marquées 10 et 15 mL sont séparées par dix intervalles égaux. Combien vaut un intervalle ?",
         "explication": "0,5 mL. Il faut diviser l’écart de 5 mL par dix intervalles, pas compter les traits repères comme des intervalles."
       }
+    },
+    {
+      "id": "titrage-conductimetrique-equivalence",
+      "titre": "F6 — Lire l’équivalence d’un titrage conductimétrique",
+      "objectif": "Repérer un changement de pente, lire le volume équivalent puis calculer la concentration initiale du prélèvement.",
+      "series": [
+        "f6"
+      ],
+      "portee": "Technique du laboratoire de chimie, série F6. Cette leçon approfondit la lecture graphique attestée à l’épreuve sénégalaise du premier groupe de 2023 ; elle ne décrit pas l’ensemble du programme. Tous les nombres d’entraînement sont fictifs.",
+      "revision": {
+        "prerequis": "Lire les axes et leurs unités ; utiliser n = C × V et les coefficients d’une équation ajustée.",
+        "au_bac": "L’exercice 2 de 2023 demande d’exploiter un tableau de conductivité et de déterminer une équivalence. La méthode ci-dessous distingue le point mesuré du point lu par prolongement.",
+        "verifier": "Le plus petit résultat mesuré est à 8 mL. Est-ce forcément le volume équivalent ?",
+        "explication": "Non. Si l’intersection est entre deux mesures, aucun point relevé ne correspond exactement à l’équivalence."
+      },
+      "sections": [
+        {
+          "titre": "1. Associer chaque axe à la bonne grandeur",
+          "paragraphes": [
+            "On appelle solution titrée celle dont on cherche la concentration et titrant celle dont la concentration est connue. Le graphique suit la conductivité σ du mélange en fonction du volume V de titrant ajouté. V est en abscisse ; la conductivité σ est en ordonnée. Indique toujours les unités du tableau : ici, mL et mS·cm⁻¹.",
+            "Des ions mobiles transportent le courant dans la solution. Leur nature et leur concentration influencent la conductivité. Avant et après l’équivalence, le réactif ajouté ne joue pas le même rôle : avant, il est consommé par la réaction de titrage ; après, il peut rester en excès. Les deux tendances du signal peuvent donc différer. Une baisse suivie d’une hausse est un cas fréquent, mais ce n’est pas une condition générale."
+          ]
+        },
+        {
+          "titre": "2. Tracer les deux tendances et projeter l’intersection",
+          "paragraphes": [
+            "Place les points sans supposer qu’un relevé tombe exactement à l’équivalence. Si les deux zones sont approximativement linéaires, trace une droite représentative de chaque zone et prolonge-les jusqu’à leur intersection. En présence de petites fluctuations, ne force pas la droite à travers chaque point. Lis ensuite l’abscisse de l’intersection par projection verticale sur l’axe des volumes.",
+            "Dans le graphique fictif, les premières mesures suivent σ = 9,6 − 0,30V et les dernières σ = 1,2 + 0,40V, avec V exprimé en mL. À l’intersection, 9,6 − 0,30V = 1,2 + 0,40V, donc Vₑ = 12,0 mL. Il n’y a pas de mesure à 12 mL : l’intersection est une estimation à partir des deux tendances. Sur une copie où le tracé est peu net, annonce une valeur approchée plutôt qu’un nombre de décimales injustifié."
+          ]
+        },
+        {
+          "titre": "3. Calculer à partir des quantités de matière",
+          "paragraphes": [
+            "À l’équivalence, les réactifs sont introduits dans les proportions de l’équation ajustée. Pour a A + b B → produits, avec A titré et B titrant, on a n(A) / a = n(B) / b. Si les coefficients valent tous deux 1, la relation devient Cₐ × Vₐ = Cᵦ × Vₑ, où Vₐ désigne le volume initial prélevé, pas le volume total dans le bécher.",
+            "Exemple : un prélèvement fictif de 20,0 mL est titré par un titrant à 0,0500 mol·L⁻¹, dans un rapport 1:1, avec Vₑ = 12,0 mL. La quantité de titrant vaut 0,0500 × 0,0120 = 6,00 × 10⁻⁴ mol. La concentration cherchée vaut 6,00 × 10⁻⁴ / 0,0200 = 0,0300 mol·L⁻¹. La même opération s’écrit 0,0500 × 12,0 / 20,0 : le rapport de deux volumes exprimés dans la même unité est sans unité."
+          ]
+        },
+        {
+          "titre": "4. Relire le résultat : les pièges qui changent la réponse",
+          "paragraphes": [
+            "Ne lis pas l’ordonnée de l’intersection à la place du volume. Ne prends pas le dernier volume du tableau ni le volume correspondant au point mesuré le plus bas par automatisme. Si la rupture de pente est mal définie, explique pourquoi l’équivalence est incertaine.",
+            "Pour calculer une quantité de matière avec C en mol·L⁻¹, convertis V en litres. Si une solution mère a d’abord été diluée, le calcul du titrage donne la concentration de la solution effectivement prélevée ; ne remonte à la solution mère qu’en appliquant le facteur de dilution donné. Enfin, contrôle les coefficients avant de supposer un rapport 1:1."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "graphe",
+        "titre": "Données simulées : lire un changement de pente",
+        "abscisse": "Volume de titrant ajouté (mL)",
+        "ordonnee": "Conductivité (mS·cm⁻¹)",
+        "points": [
+          [
+            0,
+            9.6
+          ],
+          [
+            4,
+            8.4
+          ],
+          [
+            8,
+            7.2
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            16,
+            7.6
+          ],
+          [
+            20,
+            9.2
+          ],
+          [
+            24,
+            10.8
+          ]
+        ],
+        "graduations_x": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "graduations_y": [
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "legende": "Les sommets à 0, 4, 8, 16, 20 et 24 mL représentent les mesures simulées. Le sommet à 12 mL représente l’intersection calculée, pas une mesure. Les segments représentent les deux tendances."
+      },
+      "exercice": "Données fictives, réaction de titrage 1:1. Le volume prélevé est de 25,0 mL ; la concentration du titrant est de 0,0800 mol·L⁻¹. Pour les deux zones, σ = 8,0 − 0,20V et σ = 3,0 + 0,30V (V en mL). 1. Trouve Vₑ en égalant les expressions. 2. Détermine la quantité de titrant à l’équivalence, puis la concentration du prélèvement. 3. Pourquoi ne peut-on pas remplacer Vₑ par le volume du dernier relevé ?",
+      "reponse": "1. 8,0 − 0,20V = 3,0 + 0,30V, donc 5,0 = 0,50V et Vₑ = 10,0 mL. 2. n(B) = 0,0800 × 0,0100 = 8,00 × 10⁻⁴ mol. Le rapport 1:1 donne la même quantité de A dans le prélèvement : Cₐ = 8,00 × 10⁻⁴ / 0,0250 = 0,0320 mol·L⁻¹. 3. Le dernier relevé peut avoir été fait après l’équivalence ; le volume recherché est celui où les deux tendances se croisent.",
+      "references": [
+        {
+          "titre": "Office du Baccalauréat, Technique du laboratoire de chimie F6, premier groupe 2023, 2023TF626NA0125, exercice 2",
+          "url": "https://officedubac.sn/wp-content/uploads/2025/03/EPREUVE-TECHN-LAB-CHIMIE-1ER-GR-2023.pdf#page=2"
+        },
+        {
+          "titre": "Éduscol, ressources de physique-chimie : principes du titrage par suivi conductimétrique (appui méthodologique)",
+          "url": "https://eduscol.education.gouv.fr/media/126107/download?attachment=#page=4"
+        }
+      ]
     }
   ]
 }

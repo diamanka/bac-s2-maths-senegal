@@ -1149,3 +1149,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de mathématiques L, 2e groupe 2010, 2011, 2012, 2013, 2014, 2017, 2018 et 2021 (g2b)
 - Huit sujets L1/L2 (et LA pour 2017, 2018, 2021). Liste sans corrigé : 22. Cache v583. Reste : français (S1, L1, LA, L-AR), maths L-AR 2018 (arabe), histoire-géographie 2021, philosophie L-AR 2022 (arabe), informatique de gestion STEG 2024, économie STEG 2025.
+
+### 2026-12-19 (Paris) — Dot, leçon de technique de laboratoire F6
+- [Lire l’équivalence d’un titrage conductimétrique](../fiches/revision/technique-labo/chapitre-titrage-conductimetrique-equivalence.html) : graphique et données fictives, comparaison des deux pentes, calcul par stœchiométrie et exercice corrigé. Appui : Office du Bac, F6 2023, exercice 2. La leçon de verrerie reste en place ; aucun sujet ni corrigé d’annales modifié.
