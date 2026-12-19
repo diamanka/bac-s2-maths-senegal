@@ -1027,3 +1027,14 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - **2013, 13 G 22 B 01** : [sujet original](../maths/l1/2013_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2013/groupe2/l_math2013.pdf)). Suite arithmétique, QCM et équations avec logarithmes et exponentielles.
 - **2014, 14 G 22 B 01** : [sujet original](../maths/l1/2014_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2014/groupe2/l_math2014.pdf)). QCM, régression linéaire et étude d’une fonction logarithmique.
 - En-tête générique « Séries L », indiqué comme tel. Aucun corrigé complet retrouvé : sujets signalés dans « Sujets sans corrigé ».
+
+
+### 2026-12-19 (Paris) — Dot, retrait des transcriptions de mathématiques L en double
+- Après contrôle public, les anciens liens HTML 2010 (premier groupe) et 2016 (deuxième groupe) redirigent vers les originaux. Les liens aux corrigés sont inchangés en L’1, L2 et LA.
+
+
+### 2026-12-19 (Paris) — Dot, originaux de mathématiques en L’1 et LA (premier groupe)
+- **2011, 11 G 22 A 01** : [PDF authentique](../documents-externes/maths-l-2011-g1-sujet-officiel.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2011/groupe1/l_math2011.pdf)). Polynôme, tirages sans remise, fonction logarithmique et asymptotes.
+- **2013, 13 G 22 A 01** : [PDF authentique](../documents-externes/maths-l-2013-g1-sujet-officiel.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2013/groupe1/l_math2013.pdf)). Étude de la cubique, suite récurrente et dénombrement.
+- **2014, 14 G 22 A 01** : [PDF authentique](../documents-externes/maths-l-2014-g1-sujet-officiel.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2014/groupe1/l_math2014.pdf)). Probabilités, corrélation et fonction logarithmique.
+- Les trois en-têtes impriment L1a, L1b, L’1 et LA, pas L2. Corrigés conservés et liés à L’1 et LA ; retrait de l’ancien rattachement L2 non confirmé. Ne pas traiter ces trois originaux comme des épreuves L2 ni comme de nouveaux sujets.
