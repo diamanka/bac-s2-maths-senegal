@@ -1097,3 +1097,4 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Dot, original de SVT L2 2020, premier groupe
 - [Sujet original complet](../documents-externes/svt-l2-2020-g1-sujet.pdf), **2020 G 24BIS A 01**, deux pages avec graphiques et tableau. Pages 1 et 2 de la [copie Socialnetlink](https://www.socialnetlink.org/wp-content/uploads/2020/11/SUJET-SVT-L2-01-2020-1.pdf), comparées visuellement à l’extraction. Le [corrigé déjà hébergé](../documents-externes/svt-l2-2020-g1-corrige.pdf) reste rattaché à la même fiche L2. Aucun ajout aux séries S.
+- Après contrôle de la publication, la transcription est retirée de la consultation et son ancienne adresse redirige vers le PDF ; le corrigé PDF garde son adresse.
