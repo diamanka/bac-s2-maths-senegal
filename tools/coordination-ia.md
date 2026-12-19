@@ -1073,3 +1073,8 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - **Anglais LV1 L1a, L1b, L’1 et L2, 2011, 11 G 07 A R** : [sujet original](../anglais/l1/2011_g3_lv1_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2011/groupe1/lv1_anglais2011.pdf)). Le dopage dans le sport. Pages 1 à 3 du document original ; page 4 = clé et barème seulement, pas un corrigé complet.
 - **Anglais LV2 L1b, L’1, L2 et LA, 2011, 11 G 12 A R** : [sujet original](../anglais/l2/2011_g3_lv2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2011/groupe1/lv2_anglais2011.pdf)). The gender gap in education : inégalités dans l’accès à l’éducation.
 - Ne pas compter la clé 2011 LV1 comme un corrigé complet. Les trois épreuves sont dans « Sujets sans corrigé ».
+
+### 2026-12-19 (Paris) — Dot, deux compléments initialement servis par un site tiers
+- **Histoire-géographie L–S, 2017, premier groupe** : [grilles de l’Office](../documents-externes/hg-2017-g1-grille-office.pdf) hébergées à l’identique, 10 pages, [source](https://terminales.examen.sn/tele/general/2017/groupe1/hg_c2017.pdf). Le corrigé rédigé et les sujets existants restent en place.
+- **SVT L2, 2019, premier groupe, 01-19 G 24 BIS A-20** : [corrigé PDF de l’épreuve](../documents-externes/svt-l2-2019-g1-corrige.pdf) hébergé à l’identique, 2 pages, [source](https://www.terminales.examen.sn/tele/general/2019/groupe1/l_svt_c2019.pdf). Le sujet (testostérone, hémorragie et exercice 2) reste intact.
+- Ce lot ne crée aucune nouvelle fiche. La clé d’anglais LV1 2017 G2 n’est pas intégrée comme corrigé complet.
