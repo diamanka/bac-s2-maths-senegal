@@ -90,6 +90,70 @@
     "verifier": "Un débit fictif de 2 L/min appliqué pendant 15 minutes correspond à quel volume ?",
     "explication": "30 L dans le modèle à débit constant. Le calcul est débit × durée ; le résultat n’est pas une recommandation pour un verger réel."
    }
+  },
+  {
+   "id": "densite-plantation-s4",
+   "titre": "S4 — Calculer une densité de plantation et compter les pieds",
+   "objectif": "Passer des écartements à une densité par hectare, puis calculer le nombre de pieds en tenant compte des allées et des bords.",
+   "series": [
+    "s4",
+    "s4-s5"
+   ],
+   "navigation_groupe": "s4",
+   "portee": "Phytotechnie, série S4. Compétence attestée par des épreuves du premier groupe de 2019 et 2026. Plans et écartements de la fiche fictifs, sans recommandation agronomique.",
+   "revision": {
+    "prerequis": "Calculer l’aire d’un rectangle, convertir les centimètres en mètres et les hectares en mètres carrés.",
+    "au_bac": "En 2026, le sujet 1 demande un effectif à partir d’une surface et de deux écartements, alors que le sujet 2 demande une densité avec une allée. En 2019, la deuxième partie distingue densité de plantation et quantité de semences.",
+    "verifier": "Si on double seulement la distance entre deux rangées, que devient la densité théorique ?",
+    "explication": "Elle est divisée par deux : chaque pied occupe théoriquement deux fois plus de surface. Sur une parcelle réelle, le résultat exact dépend aussi des bords."
+   },
+   "sections": [
+    {
+     "titre": "1. Associer une surface à chaque pied",
+     "paragraphes": [
+      "Dans une disposition régulière en rangs rectangulaires, note e la distance entre deux rangées et p la distance entre deux pieds d’un même rang. Convertis les deux distances en mètres. Par exemple, 50 cm = 0,50 m, et non 0,05 m. Une place correspond à une case de e × p m².",
+      "Une densité indique un effectif par unité de surface. Pour un hectare effectivement planté, la densité théorique est 10 000 / (e × p) pieds/ha, car 1 ha = 10 000 m². Un effectif, lui, se compte simplement en pieds. Une quantité de semences est une autre donnée : on ne peut pas déduire une masse de semences de la seule densité."
+     ]
+    },
+    {
+     "titre": "2. Retrancher les allées et distinguer deux calculs",
+     "paragraphes": [
+      "La surface brute est celle de toute la parcelle. La surface utile est celle qui reste après exclusion des allées et des autres zones non plantées. On enlève l’aire occupée, pas seulement la largeur de l’allée. Si les dimensions ou la disposition ne suffisent pas, indique clairement l’hypothèse utilisée.",
+      "Diviser la surface utile par l’aire d’une case donne une estimation de l’effectif. Si tu as un plan et que chaque pied doit se trouver au centre d’une case complète, compte les rangées et les pieds par rang dans chaque rectangle utile. Cela revient à prendre la partie entière de chaque quotient de longueur séparément, pas à arrondir le quotient des aires à la fin."
+     ]
+    },
+    {
+     "titre": "3. Exemple travaillé : une allée au milieu",
+     "paragraphes": [
+      "Une parcelle fictive mesure 48 m de large sur 30 m de long. Une allée centrale de 8 m traverse toute la longueur. La surface utile est (48 − 8) × 30 = 1 200 m², répartie en deux bandes de 20 m de large. Les rangs suivent la longueur ; leurs intervalles sont e = 4 m, avec p = 3 m entre deux pieds d’un rang.",
+      "Une case vaut 4 × 3 = 12 m². Le quotient d’aires donne 100 pieds. Le plan le confirme, avec 20 / 4 = 5 rangées et 30 / 3 = 10 pieds par rang, soit 2 × 5 × 10 = 100. Densité rapportée à la surface utile : 100 / 0,12 ≈ 833 pieds/ha utile. Densité rapportée à la surface brute (1 440 m²) : 100 / 0,144 ≈ 694 pieds/ha brut."
+     ]
+    },
+    {
+     "titre": "4. Éviter les erreurs de lecture",
+     "paragraphes": [
+      "Avant de calculer, souligne la grandeur demandée : un nombre de pieds, une densité par hectare utile ou une densité par hectare brut. Les deux densités répondent à deux questions différentes. Écris l’unité du résultat et ne compte jamais l’allée comme plantée.",
+      "Si une bande a 22 m de large et que les rangées sont espacées de 4 m, le modèle des cases complètes n’autorise que cinq rangées : un reste de 2 m ne forme pas une nouvelle case. Si l’énoncé donne une autre règle pour les bords, utilise cette règle plutôt que d’imposer le modèle des cases complètes."
+     ]
+    }
+   ],
+   "figure": {
+    "type": "plantation-s4",
+    "titre": "Le plan distingue les deux distances et l’allée",
+    "legende": "Vue de dessus de la parcelle fictive : deux bandes utiles de 20 m sur 30 m de part et d’autre d’une allée de 8 m. Les 10 marques dans le sens de la longueur et les 5 rangées par bande représentent toutes les places du modèle."
+   },
+   "exercice": "Une parcelle rectangulaire a 60 m de large sur 24 m de long. Une allée centrale de 12 m traverse toute sa longueur. Dans les deux bandes, les rangées suivent la longueur et sont espacées de 4 m ; le long du rang un pied occupe une case de 3 m. Les pieds sont au centre de cases complètes. 1. Calcule la surface utile. 2. Donne le nombre exact de pieds et la densité par hectare brut. 3. On retire encore 2 m de largeur sur toute la longueur d’une seule bande. Compare le quotient des aires et le comptage exact.",
+   "reponse": "1. Les bandes font chacune (60 − 12) / 2 = 24 m de large ; la surface utile est 2 × 24 × 24 = 1 152 m². 2. Par bande : 6 rangées et 8 pieds par rang. Total : 96. La surface brute est 1 440 m², soit 0,144 ha ; la densité brute vaut 96 / 0,144 ≈ 667 pieds/ha. 3. La surface utile devient (24 + 22) × 24 = 1 104 m² ; le quotient des aires donne 1 104 / 12 = 92 places. Le plan donne 6 rangées d’un côté et 5 de l’autre, chacune avec 8 pieds : 88 pieds. Le quotient d’aires ne voit pas la bande résiduelle trop étroite pour une case complète.",
+   "references": [
+    {
+     "titre": "Office du Baccalauréat, phytotechnie S4 2026 G1, 2026GS439NA0156, sujet 1 Q3 et sujet 2 Q2",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/07/Phytotechnie-S4-1er-gr-2026.pdf#page=1"
+    },
+    {
+     "titre": "Office du Baccalauréat, phytotechnie S4 2019 G1, 01 19 G 39 A 20, partie II Q2 et Q9.1 (copie Réseau Scolaire)",
+     "url": "https://reseauscolaire.com/wp-content/uploads/2022/12/Phytotechnie-S4-1er-gr-2019.pdf#page=1"
+    }
+   ]
   }
  ]
 }

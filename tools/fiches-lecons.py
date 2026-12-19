@@ -58,6 +58,30 @@ def figure(f):
         assert 2<=len(f['etapes'])<=6,f
         cards=''.join(f'<li><b>{texte(x["titre"])}</b><span>{texte(x["texte"])}</span></li>' for x in f['etapes'])
         return f'<figure class="lc-figure"><h3>{title}</h3><ol class="lc-etapes">{cards}</ol><figcaption>{caption}</figcaption></figure>'
+    if f.get('type')=='plantation-s4':
+        # Deux bandes de 20 × 30 m et une allée de 8 m, à 5 unités SVG par mètre.
+        cols=[46,66,86,106,126,186,206,226,246,266]
+        grille=''.join(f'<path d="M{x} 58V208"/>' for x in cols)
+        pieds=''.join(f'<circle cx="{x}" cy="{65.5+15*i}" r="2.6"/>' for x in cols for i in range(10))
+        svg=f"""<svg viewBox="0 0 360 324" role="img" aria-label="Plan de la parcelle : deux bandes utiles de 20 m de large avec une allée de 8 m entre elles. Chaque bande contient cinq rangées de dix pieds sur 30 m de longueur. Quatre mètres entre rangées, trois mètres entre pieds." xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="s4-allee" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#f3f4f6"/><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" stroke="#64748b" stroke-width="1"/></pattern></defs>
+<rect x="36" y="58" width="240" height="150" fill="#edf8ee" stroke="#274c3b" stroke-width="1.5"/>
+<rect x="136" y="58" width="40" height="150" fill="url(#s4-allee)" stroke="#374151" stroke-width="1.5"/>
+<g fill="none" stroke="#4b6a57" stroke-opacity=".35" stroke-width="1">{grille}</g>
+<g fill="#166534">{pieds}</g>
+<g stroke="#183452" stroke-width="1.4" fill="none">
+<path d="M36 40H136m-100-5v10m100-10v10 M136 40H176m0-5v10 M176 40H276m0-5v10 M297 58V208m-5-150h10m-10 150h10"/>
+<path d="M46 224H66m-20-4v8m20-8v8 M273 65.5H282V80.5H273"/>
+</g>
+<g font-family="system-ui,sans-serif" font-weight="650" font-size="16" fill="#183452" text-anchor="middle" style="font-size:16px">
+<text x="86" y="29">20 m</text><text x="156" y="29">8 m</text><text x="226" y="29">20 m</text>
+<text x="320" y="134">30 m</text>
+<text x="56" y="249">4 m</text>
+<text x="318" y="75">3 m</text>
+<text x="86" y="275">50 pieds</text><text x="226" y="275">50 pieds</text>
+<text x="156" y="307" fill="#374151">Zone hachurée : allée</text>
+</g></svg>"""
+        return f'<figure class="lc-figure"><h3>{title}</h3>{svg}<figcaption>{caption}</figcaption></figure>'
     if f.get('type')=='tetraedre-f6':
         svg = """<svg viewBox="0 0 360 245" role="img" aria-label="Tétraèdre de sommet S et base ABC. La hauteur SH, en pointillés, rejoint H à angle droit dans le plan de la base." xmlns="http://www.w3.org/2000/svg">
 <path d="M56 202 L305 202 L222 114 Z" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2.4" stroke-linejoin="round"/>
