@@ -1146,3 +1146,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’économie générale L2, 2e groupe 2010, 2011, 2013, 2016, 2017 et remplacement 2021
 - Cinq sujets du 2e groupe et celui de 2021 (21G23RB0133). Liste sans corrigé : 30. Cache v582. Reste : français (S1, L1, LA, L-AR), maths L, histoire-géographie 2021, philosophie L-AR 2022, informatique de gestion STEG 2024, économie STEG 2025.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de mathématiques L, 2e groupe 2010, 2011, 2012, 2013, 2014, 2017, 2018 et 2021 (g2b)
+- Huit sujets L1/L2 (et LA pour 2017, 2018, 2021). Liste sans corrigé : 22. Cache v583. Reste : français (S1, L1, LA, L-AR), maths L-AR 2018 (arabe), histoire-géographie 2021, philosophie L-AR 2022 (arabe), informatique de gestion STEG 2024, économie STEG 2025.
