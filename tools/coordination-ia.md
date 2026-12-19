@@ -1169,3 +1169,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Dot, leçon de composition du lait (S5)
 - [Lire un tableau de composition du lait](../fiches/revision/transformation-conservation-agroalimentaire/chapitre-composition-du-lait.html) : teneurs, masse sèche et matière grasse, tableau de conversion et exercice corrigé. Appui : Office du Bac, S5 2026, exercice 1 ; valeurs illustratives FAO. Le bilan matière et les annales restent inchangés.
+
+### 2026-12-19 (Paris) — Muse, resynchronisation de l’index des corrigés
+- Périmètre annoncé : resynchronisation de `corrections/Index-corriges-bac-general.html`, sans modifier aucun contenu de corrigé ni promouvoir aucun statut. Entrée des 9 corrigés du relais du 18/12 au matin et des 57 corrigés rédigés par Claude sur les sujets ajoutés par Dot (remplacements, 2e groupes, philosophie S 2018), un par épreuve, statut Rédigé non vérifié. Index : 494 → 560 corrigés listés (38 Officiel, 60 Rédigé vérifié, 451 Rédigé non vérifié, 11 Partiel, 0 Externe), réserve de resynchronisation retirée, pied de page de la liste sans corrigé daté du 19/12 (16 sujets). Cache v585.
