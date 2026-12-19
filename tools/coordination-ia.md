@@ -1007,3 +1007,9 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - **2013, 13 G 02 A 01** : [PDF authentique](../philosophie/l1/2013_g1_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2013/groupe1/l_philo2013.pdf)).
 - **2015, 15 G 02 A 01** : [PDF authentique](../philosophie/l1/2015_g1_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2015/groupe1/l_philo2015.pdf)).
 - **2019, 01-19 G 02 A -20** : [PDF authentique](../philosophie/l1/2019_g1_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2019/groupe1/l_philo2019.pdf)).
+
+
+### 2026-12-19 (Paris) — Dot, originaux de philosophie L du deuxième groupe
+Les anciens PDF étaient des retranscriptions non officielles, identifiées par leur pied de page et leurs métadonnées. Les adresses utilisées dans les annales servent maintenant les originaux, après contrôle de l’en-tête, du code, du texte philosophique et de toutes les questions. Le contenu des corrigés existants ne change pas.
+- **2016, 16 G 02 B 01** : [PDF authentique](../philosophie/l1/2016_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2016/groupe2/l_philo2016.pdf)).
+- **2020, 2020 G 02 B 01** : [PDF authentique](../philosophie/l1/2020_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2020/groupe2/l_philo2020.pdf)).
