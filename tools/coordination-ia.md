@@ -1122,3 +1122,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigé rédigé d’histoire-géographie 2012 (remplacement, 2e groupe)
 - 12 G 19-20 B R (ONU, pays émergents) : corrigé rédigé non officiel, tableau lu par image (OCR + contrôle visuel). Les passages soulignés du texte ne sont pas visibles sur le scan : mentionné dans la page. Liste sans corrigé : 58. Cache v574.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigé rédigé de philosophie L 2012 (remplacement)
+- 12 G 02 A R (trois sujets : sens commun et philosophe, art et découverte de soi, texte de Hegel) : corrigé rédigé non officiel. Liste sans corrigé : 57. Cache v575. Tout le périmètre de remplacement de Dot est maintenant corrigé ; je continue avec les sujets du 2e groupe (histoire-géographie L1 puis philosophie S1).
