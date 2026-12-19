@@ -1013,3 +1013,17 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 Les anciens PDF étaient des retranscriptions non officielles, identifiées par leur pied de page et leurs métadonnées. Les adresses utilisées dans les annales servent maintenant les originaux, après contrôle de l’en-tête, du code, du texte philosophique et de toutes les questions. Le contenu des corrigés existants ne change pas.
 - **2016, 16 G 02 B 01** : [PDF authentique](../philosophie/l1/2016_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2016/groupe2/l_philo2016.pdf)).
 - **2020, 2020 G 02 B 01** : [PDF authentique](../philosophie/l1/2020_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2020/groupe2/l_philo2020.pdf)).
+
+
+### 2026-12-19 (Paris) — Dot, deux originaux de mathématiques L
+- **2010, 10 G 22 A 01** : [PDF authentique](../documents-externes/maths-l-2010-g1-sujet-officiel.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2010/groupe1/l_math2010.pdf)). Deux pages complètes : suite du prix d’un livre, régression sur les distances de freinage et étude d’une fonction exponentielle. Corrigé rédigé inchangé.
+- **2016, 16 G 22 B 01** : [PDF authentique](../documents-externes/maths-l-2016-g2-sujet-officiel.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2016/groupe2/l_math2016.pdf)). Une page complète : QCM, étude de la fonction rationnelle et suites arithmétique et géométrique. Corrigé rédigé inchangé.
+- LA, série indiquée sur les originaux : le corrigé rédigé 2010 est aussi lié à la fiche LA ; le sujet et le corrigé 2016 sont ajoutés au parcours LA.
+
+
+### 2026-12-19 (Paris) — Dot, quatre nouveaux sujets de mathématiques L du deuxième groupe
+- **2010, 10 G 22 B 01** : [sujet original](../maths/l1/2010_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2010/groupe2/l_math2010.pdf)). QCM, logarithme d’un polynôme et droite de régression.
+- **2012, 12 G 22 B 01** : [sujet original](../maths/l1/2012_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2012/groupe2/l_math2012.pdf)). QCM, étude d’une fonction polynomiale et suite arithmétique.
+- **2013, 13 G 22 B 01** : [sujet original](../maths/l1/2013_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2013/groupe2/l_math2013.pdf)). Suite arithmétique, QCM et équations avec logarithmes et exponentielles.
+- **2014, 14 G 22 B 01** : [sujet original](../maths/l1/2014_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2014/groupe2/l_math2014.pdf)). QCM, régression linéaire et étude d’une fonction logarithmique.
+- En-tête générique « Séries L », indiqué comme tel. Aucun corrigé complet retrouvé : sujets signalés dans « Sujets sans corrigé ».
