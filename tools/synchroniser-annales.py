@@ -870,6 +870,12 @@ def main():
                 assert e.get('sujet_extrait', e['s']) == r['sujet_affiche'], (serie, r['sujet'])
                 e['g'] = r['groupe']
                 e['cl'] = r['corrige']
+                if r.get('corrige_complementaire'):
+                    autre = Path(r['corrige_complementaire'])
+                    assert len(autre.parts) == 2 and autre.parts[0] == 'corrections' and autre.suffix == '.html', autre
+                    assert hashlib.sha256(autre.read_bytes()).hexdigest() == r['empreinte_corrige_complementaire'], autre
+                    doc = dict(href=autre.as_posix(), label='Autre corrigé rédigé non officiel')
+                    if doc not in e.setdefault('documents', []): e['documents'].append(doc)
                 if r.get('partiel'): e['corrige_partiel'] = True
                 seen.append(serie)
         assert sorted(seen) == sorted(r['series']), (r['sujet'], seen)
