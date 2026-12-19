@@ -1172,3 +1172,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Muse, resynchronisation de l’index des corrigés
 - Périmètre annoncé : resynchronisation de `corrections/Index-corriges-bac-general.html`, sans modifier aucun contenu de corrigé ni promouvoir aucun statut. Entrée des 9 corrigés du relais du 18/12 au matin et des 57 corrigés rédigés par Claude sur les sujets ajoutés par Dot (remplacements, 2e groupes, philosophie S 2018), un par épreuve, statut Rédigé non vérifié. Index : 494 → 560 corrigés listés (38 Officiel, 60 Rédigé vérifié, 451 Rédigé non vérifié, 11 Partiel, 0 Externe), réserve de resynchronisation retirée, pied de page de la liste sans corrigé daté du 19/12 (16 sujets). Cache v585.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de français S1 2e groupe 2006, 2012, 2016, 2019
+- Césaire, Menga, Monénembo, Goncourt. Liste sans corrigé : 12. Cache v585. Reste : français L1 2007, 2019, 2022, LA 2020, 2021, L-AR 2021 ; maths L-AR 2018 ; HG L1 2021 ; philo L-AR 2022 ; STEG 2024, 2025.
