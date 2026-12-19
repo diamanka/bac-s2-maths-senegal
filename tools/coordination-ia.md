@@ -1128,3 +1128,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’histoire-géographie, 2e groupe 2012 et 2013
 - 12 G 19-20 B 01 (bilan de la 2de guerre mondiale, leadership chinois) et 13 G 19-20 B 01 (Mitterrand 1989, démographie nord-américaine, TAN calculés). Liste sans corrigé : 55. Cache v576. Prochains : histoire-géographie 2006, 2007, 2010, 2011, 2016, 2017 (2e groupe), puis philosophie S1.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’histoire-géographie, 2e groupe 2006, 2007, 2011
+- 06 G 19-20 B 01 (Tiers Monde ; Allemagne, taux d’activité calculés), 07 G 19-20 B 01 (Gorbatchev ; Chine), 11 G -19-20 B 01 (ONU ; population de l’UE). Liste sans corrigé : 52. Cache v577. Prochains : histoire-géographie 2010, 2016, 2017 (2e groupe, 2010 et 2017 scannés), puis philosophie S1.
