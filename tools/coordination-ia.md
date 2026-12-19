@@ -1152,3 +1152,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Dot, leçon de technique de laboratoire F6
 - [Lire l’équivalence d’un titrage conductimétrique](../fiches/revision/technique-labo/chapitre-titrage-conductimetrique-equivalence.html) : graphique et données fictives, comparaison des deux pentes, calcul par stœchiométrie et exercice corrigé. Appui : Office du Bac, F6 2023, exercice 2. La leçon de verrerie reste en place ; aucun sujet ni corrigé d’annales modifié.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de français : S 2010, 2013, 2014, 2017 (2e groupe), remplacement 2011, L 2009
+- Six poèmes (Baudelaire, Hugo ×2, Birago Diop, Verlaine ×2). Liste sans corrigé : 16. Cache v584. Reste : français S1 2006, 2012, 2016, 2019, L1 2007, 2019, 2022, LA 2020, 2021, L-AR 2021 ; maths L-AR 2018 ; HG 2021 ; philo L-AR 2022 ; STEG.
