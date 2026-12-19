@@ -1078,3 +1078,10 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - **Histoire-géographie L–S, 2017, premier groupe** : [grilles de l’Office](../documents-externes/hg-2017-g1-grille-office.pdf) hébergées à l’identique, 10 pages, [source](https://terminales.examen.sn/tele/general/2017/groupe1/hg_c2017.pdf). Le corrigé rédigé et les sujets existants restent en place.
 - **SVT L2, 2019, premier groupe, 01-19 G 24 BIS A-20** : [corrigé PDF de l’épreuve](../documents-externes/svt-l2-2019-g1-corrige.pdf) hébergé à l’identique, 2 pages, [source](https://www.terminales.examen.sn/tele/general/2019/groupe1/l_svt_c2019.pdf). Le sujet (testostérone, hémorragie et exercice 2) reste intact.
 - Ce lot ne crée aucune nouvelle fiche. La clé d’anglais LV1 2017 G2 n’est pas intégrée comme corrigé complet.
+
+### 2026-12-19 (Paris) — Dot, trois corrigés de SVT hébergés à l’identique
+- **SVT L2, 2020, premier groupe, 2020 G 24BIS A 01** : [corrigé PDF](../documents-externes/svt-l2-2020-g1-corrige.pdf), 2 pages ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2020/groupe1/l_svt_c2020.pdf)).
+- **SVT S1–S1A, 2020, premier groupe, 2020 G 25 A 01** : [corrigé PDF](../documents-externes/svt-s1-s1a-2020-g1-corrige.pdf), 3 pages ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2020/groupe1/s1_svt_c2020.pdf)).
+- **SVT S2–S2A–S4–S5, 2021, premier groupe, 21G28NA0154** : [corrigé PDF](../documents-externes/svt-s2-s2a-s4-s5-2021-g1-corrige.pdf), 6 pages ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2021/groupe1/s2_svt_c2021.pdf)).
+- Les trois corrigés étaient déjà liés en externe. Aucune nouvelle fiche, aucun retrait de sujet ou de corrigé rédigé.
+- **SVT S1–S1A 2020**, même code : [sujet original intégral](../documents-externes/svt-s1-s1a-2020-g1-sujet.pdf), trois pages, tableaux et figures complets ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2020/groupe1/s1_svt2020.pdf)). Retirer la transcription après contrôle public du PDF et du corrigé. Les autres sujets restent inchangés.
