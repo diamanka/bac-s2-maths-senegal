@@ -22,7 +22,15 @@ def appliquer(records, meta, canon):
         return bool(p and p in meta and meta[p][0] in hashes)
     applied=0
     for r in configuration:
-        paper=r['sujet']; sha=r['empreinte']; assert meta[paper][0]==sha,paper
+        paper=r['sujet']; sha=r['empreinte']
+        # Un original rapatrié n'entre pas dans la détection automatique :
+        # autoriser uniquement une entrée locale PDF certifiée par empreinte.
+        if paper not in meta:
+            chemin = Path(paper)
+            assert len(chemin.parts) == 2 and chemin.parts[0] == 'documents-externes' and chemin.suffix == '.pdf', paper
+            verifier(paper, sha)
+        else:
+            assert meta[paper][0] == sha, paper
         hashes={sha}
         for alias in r.get('alias',()):
             assert meta[alias['href']][0]==alias['empreinte'],alias['href']
@@ -45,7 +53,7 @@ def appliquer(records, meta, canon):
             es=records[scope,matter]
             def good_session(e):
                 return e['y']==r['annee'] and e['g'] in (original,r['groupe'])
-            candidates=[e for e in es if same(e.get('s'),hashes) and (good_session(e) or r.get('reclasser'))]
+            candidates=[e for e in es if (e.get('s') == paper or same(e.get('s'),hashes)) and (good_session(e) or r.get('reclasser'))]
             if not candidates and not r.get('creer_si_absent') and not r.get('reclasser'):
                 print('Contrôle : sujet non retrouvé dans la section',scope,matter,paper); continue
             e=candidates[0] if candidates else {'s':paper,'y':r['annee'],'g':r['groupe']}
