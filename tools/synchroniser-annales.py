@@ -98,6 +98,8 @@ PHILO_LA_REMPLACEMENTS = {
 decoder = json.JSONDecoder()
 # Codes d’anciens en-têtes : vérifier ces documents sans élargir l’appariement.
 ENTETES_ANCIENS = {
+    'philosophie/l1/2013_g1_sujet.pdf': ('13 G 02 A 01', r'\b13\s+G\s+02\s+A\s+01\b', 1),
+    'philosophie/l2/2013_g1_sujet.pdf': ('13 G 02 A 01', r'\b13\s+G\s+02\s+A\s+01\b', 1),
     'economie/l2/2006_g2_sujet.pdf': ('06 G 23 B 01', r'\b06\s+G\s+23\s+B\s+01\b', 2),
     'economie/l2/2007_g2_sujet.pdf': ('07 G 23 B 01', r'\b07\s+G\s+23\s+B\s+01\b', 1),
     'economie/l2/2008_g2_sujet.pdf': ('08 G 23 B 01', r'\b08\s+G\s+23\s+B\s+01\b', 2),

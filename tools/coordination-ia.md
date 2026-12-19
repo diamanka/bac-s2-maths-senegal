@@ -997,3 +997,13 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 ### 2026-12-19 (Paris) — Dot, français LA 2020, deuxième groupe
 - **2020 G 34 BIS B 01** : [sujet original](../francais/la/2020_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2020/groupe2/l_francais2020.pdf)). Une page complète. Camara Laye, « À ma mère » : vocabulaire, grammaire, conjugaison et compréhension. Aucun corrigé complet retrouvé : signalé dans « Sujets sans corrigé ».
+
+
+### 2026-12-19 (Paris) — Dot, originaux de philosophie L du premier groupe
+Les anciens PDF étaient des retranscriptions non officielles, identifiées par leur pied de page et leurs métadonnées. Les adresses utilisées dans les annales servent maintenant les originaux, après contrôle de l’en-tête, du code et des trois choix. Le contenu des corrigés existants ne change pas.
+- **2006, 06 G 02 A 01** : [PDF authentique](../philosophie/l1/2006_g1_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2006/groupe1/l_philo2006.pdf)).
+- **2010, 10 G 02 A 01** : [PDF authentique](../philosophie/l1/2010_g1_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2010/groupe1/l_philo2010.pdf)).
+- **2011, 11 G 02 A 01** : [PDF authentique](../philosophie/l1/2011_g1_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2011/groupe1/l_philo2011.pdf)).
+- **2013, 13 G 02 A 01** : [PDF authentique](../philosophie/l1/2013_g1_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2013/groupe1/l_philo2013.pdf)).
+- **2015, 15 G 02 A 01** : [PDF authentique](../philosophie/l1/2015_g1_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2015/groupe1/l_philo2015.pdf)).
+- **2019, 01-19 G 02 A -20** : [PDF authentique](../philosophie/l1/2019_g1_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2019/groupe1/l_philo2019.pdf)).
