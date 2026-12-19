@@ -1131,3 +1131,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’histoire-géographie, 2e groupe 2006, 2007, 2011
 - 06 G 19-20 B 01 (Tiers Monde ; Allemagne, taux d’activité calculés), 07 G 19-20 B 01 (Gorbatchev ; Chine), 11 G -19-20 B 01 (ONU ; population de l’UE). Liste sans corrigé : 52. Cache v577. Prochains : histoire-géographie 2010, 2016, 2017 (2e groupe, 2010 et 2017 scannés), puis philosophie S1.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’histoire-géographie, 2e groupe 2010, 2016, 2017
+- 10 G 19 B 01 (Révolution culturelle ; Japon, taux de couverture calculés), 16 G 19-20 B 01 (ONU ; apports financiers à l’Afrique), 17 G 19-20 B 01 (Jinnah ; Triade et BRICS, fond de carte non reproduit). Liste sans corrigé : 49. Cache v578. Histoire-géographie L1 du 2e groupe terminée (hors 2021) ; je passe à la philosophie S1.
