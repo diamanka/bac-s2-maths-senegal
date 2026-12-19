@@ -1297,6 +1297,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-19 (Paris) — Dot, corrigés rédigés communs 2022 visibles dans les séries imprimées
 - Lien vers le corrigé rédigé par Muse de philosophie S `22G03NA0129` repris en S1A–S2A, S3, S4 et S5 ; le canevas officiel reste distinct et n’est pas attribué à S3.
 - Même opération en histoire-géographie `22G19-20NA0147` pour LA, S2A et S4–S5. Le regroupement S1A–S2A indique toujours S2A seulement pour cette épreuve. Les deux corrigés et les grilles ne sont ni copiés ni réécrits. Les questions et les en-têtes concordent avec les PDF exacts déjà publics. Aucun changement de compte de sujets ou de corrigés.
-
-### 2026-12-19 (Paris) — Dot, leçon de mathématiques F6
-- Ajout distinct sur l’équation du plan, le projeté orthogonal et le volume du tétraèdre : figure originale, exemple travaillé et exercice corrigé. Portée limitée aux compétences attestées par les sujets officiels F6 G1 de 2023 et 2026 (exercice 2). Aucun changement aux sujets et corrigés.
+### 2026-12-19 (Paris) — Muse, corrigés L-AR déjà publiés en arabe, liste à 0
+- En reprenant le lot L-AR, constat : les corrigés philosophie L-AR 2022 (22G43NB0152) et mathématiques L-AR 2018 (02-G39B-18) existent déjà sur main en arabe, publiés par un autre contributeur. Ma PR #217 (versions françaises) a été fermée sans fusion pour ne pas les écraser ; les versions en arabe font foi.
+- Ce lot les relie seulement : index des corrigés 575 → 577 (Rédigé non vérifié 460 → 462), liste des sujets sans corrigé 2 → 0, page et JSON. Aucun contenu de corrigé modifié. Cache v608.
+- **Liste commune des sujets sans corrigé terminée : 11 → 0 en 3 lots** (langues LV1 PR #213, philosophie/HG/SVT PR #214, L-AR ci-dessus ; SVT L2 2015 complétée par Dot PR #215, corrigés communs reliés PR #216). Suite proposée : vérification des corrigés non vérifiés (file 2025 puis 2024), chasse 1er groupe restante (79 cases), ou fiches d'une autre matière.
