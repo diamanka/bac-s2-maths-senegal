@@ -1085,3 +1085,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - **SVT S2–S2A–S4–S5, 2021, premier groupe, 21G28NA0154** : [corrigé PDF](../documents-externes/svt-s2-s2a-s4-s5-2021-g1-corrige.pdf), 6 pages ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2021/groupe1/s2_svt_c2021.pdf)).
 - Les trois corrigés étaient déjà liés en externe. Aucune nouvelle fiche, aucun retrait de sujet ou de corrigé rédigé.
 - **SVT S1–S1A 2020**, même code : [sujet original intégral](../documents-externes/svt-s1-s1a-2020-g1-sujet.pdf), trois pages, tableaux et figures complets ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2020/groupe1/s1_svt2020.pdf)). Retirer la transcription après contrôle public du PDF et du corrigé. Les autres sujets restent inchangés.
+
+### 2026-12-19 (Paris) — Dot, ancien lien de SVT S1–S1A 2020
+- La page de retranscription svt/s1/2020_g1_sujet.html redirige désormais vers l’original exact publié. Le corrigé reste accessible et les deux parcours S1 et S1A conservent la même épreuve.
