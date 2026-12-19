@@ -8,11 +8,17 @@ son nom de fichier ; la balise <img> reçoit loading="lazy" et
 decoding="async" si elle n'a pas déjà un attribut loading.
 
 Le script est idempotent : relancé, il ne trouve plus de data URI.
+
+Il ignore les pages dont le corps html est vérifié par empreinte sha256
+(entrées « sujet » + « empreinte_corps » des JSON de tools/, contrôlées par
+tools/synchroniser-annales.py pendant le déploiement Pages) : les modifier
+fait échouer le déploiement.
 """
 from __future__ import annotations
 
 import base64
 import binascii
+import json
 import re
 import sys
 from pathlib import Path
@@ -35,6 +41,29 @@ def pages() -> list[Path]:
         for chemin in RACINE.rglob("*.html")
         if ".git" not in chemin.parts and chemin.is_file()
     )
+
+
+def pages_protegees() -> set[str]:
+    """Chemins (au format posix) des pages dont le corps est verrouille par empreinte."""
+    protegees: set[str] = set()
+
+    def parcourir(objet: object) -> None:
+        if isinstance(objet, dict):
+            sujet = objet.get("sujet")
+            if isinstance(sujet, str) and objet.get("empreinte_corps"):
+                protegees.add(sujet.replace("\\", "/"))
+            for valeur in objet.values():
+                parcourir(valeur)
+        elif isinstance(objet, list):
+            for valeur in objet:
+                parcourir(valeur)
+
+    for fichier in sorted((RACINE / "tools").glob("*.json")):
+        try:
+            parcourir(json.loads(fichier.read_text(encoding="utf-8")))
+        except (ValueError, OSError):
+            continue
+    return protegees
 
 
 def traiter(chemin: Path) -> tuple[int, int]:
@@ -74,7 +103,13 @@ def traiter(chemin: Path) -> tuple[int, int]:
 def main() -> None:
     total = 0
     pages_touchees = 0
+    protegees = pages_protegees()
+    ignorees = 0
     for chemin in pages():
+        if chemin.relative_to(RACINE).as_posix() in protegees:
+            if DATA_URI.search(chemin.read_bytes().decode("utf-8", errors="ignore")):
+                ignorees += 1
+            continue
         avant = chemin.stat().st_size
         nombre, _ = traiter(chemin)
         if nombre:
@@ -82,6 +117,8 @@ def main() -> None:
             pages_touchees += 1
             apres = chemin.stat().st_size
             print(f"{chemin.relative_to(RACINE)}: {nombre} image(s), {avant} -> {apres} octets")
+    if ignorees:
+        print(f"{ignorees} page(s) verrouillée(s) par empreinte ignorée(s) (vérifiées au déploiement).")
     if total == 0:
         print("Aucune image base64 à extraire.")
     else:
