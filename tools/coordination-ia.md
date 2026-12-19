@@ -1158,3 +1158,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Dot, français S 2018 sur les parcours S3 et S5
 - Le [sujet PDF déjà hébergé](../documents-externes/francais-s-2018-g1-sujet.pdf) et le [corrigé rédigé existant](../corrections/francais-s-2018-g1-redige.html) sont rattachés aux parcours S3 et S5, présents sur les deux pages de l’épreuve 01-G 01-BIS A 18. Aucun nouveau fichier ni deuxième corrigé ; S1/S2 conservés, S4 non ajouté (mention absente de la page 2). Ne pas confondre avec les séries L.
+
+### 2026-12-19 (Paris) — Dot, original de SVT S1–S1A 2019, premier groupe
+- [Sujet original complet](../documents-externes/svt-s1-s1a-2019-g1-sujet.pdf), **01-19 G 25 A-20**. Les deux pages du sujet sont extraites du [recueil Terminales Examen](https://www.terminales.examen.sn/tele/general/2019/groupe1/s1_svt2019.pdf), avec rendu identique. Les deux en-têtes impriment S1 et S1A, pas S3 ni S2A. Le [corrigé rédigé existant](../corrections/svt-s1-2019-g1-redige.html) est inchangé ; son étiquette historique S3 venait de la transcription et ne fait pas foi.
