@@ -1038,3 +1038,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - **2013, 13 G 22 A 01** : [PDF authentique](../documents-externes/maths-l-2013-g1-sujet-officiel.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2013/groupe1/l_math2013.pdf)). Étude de la cubique, suite récurrente et dénombrement.
 - **2014, 14 G 22 A 01** : [PDF authentique](../documents-externes/maths-l-2014-g1-sujet-officiel.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2014/groupe1/l_math2014.pdf)). Probabilités, corrélation et fonction logarithmique.
 - Les trois en-têtes impriment L1a, L1b, L’1 et LA, pas L2. Corrigés conservés et liés à L’1 et LA ; retrait de l’ancien rattachement L2 non confirmé. Ne pas traiter ces trois originaux comme des épreuves L2 ni comme de nouveaux sujets.
+
+
+### 2026-12-19 (Paris) — Dot, retrait des transcriptions de mathématiques L en double
+- Après contrôle public, les anciens liens HTML du premier groupe 2011, 2013 et 2014 redirigent vers les originaux. Les corrigés restent accessibles en L’1 et LA, seules séries du catalogue imprimées sur ces sujets.
