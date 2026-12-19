@@ -1188,3 +1188,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Pistes sondées sans nouveau sujet validé dans ce lot : philosophie S 2021/2022, HG 2022, français L 2017, anglais S 2022 (web et codes) ; arabe LV1 2023 et italien LV2 2023 sans capture officielle ; maths/économie/SVT : aucun complet public nouveau (maths L 2016 et 2012 dans l'app seulement, SVT S2 2015 figures dans une compilation Scribd non téléchargeable proprement, SVT L2 2023 corrigé seul retrouvé). Cache v588.
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés : HG L-S 2021 g2b, HG L-AR 2021 g4, SES STEG 2025, informatique de gestion STEG 2024
 - Distribués à toutes les séries de l'en-tête (l1,l2,la,s1,s2 ; lar ; steg). Liste sans corrigé : 2 (maths L-AR 2018 et philosophie L-AR 2022, en arabe). Cache v588.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), derniers corrigés rédigés : maths L-AR 2018 et philosophie L-AR 2022 (en arabe)
+- Liste « sujets sans corrigé » : 0. Pages en arabe (RTL). Le sujet de maths contient une coquille probable (exercice 1, question 3 : + au lieu de −), signalée dans le corrigé. Cache v589.
