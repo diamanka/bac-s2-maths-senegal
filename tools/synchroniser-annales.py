@@ -1088,6 +1088,7 @@ def main():
         es[:]=garder
     # Regrouper uniquement une transcription et sa copie PDF vérifiées
     # de la même épreuve. Le PDF de lecture et son corrigé restent principaux.
+    retraits_anglais = {}
     for r in revisions_anglais['corriges']:
         t = r.get('transcription_equivalente')
         if not t: continue
@@ -1105,8 +1106,12 @@ def main():
             for e in html:
                 assert not any(e.get(k) for k in ('c','cl','scan','scan_c','corrige_images','alternatives','documents')), (serie,p)
                 es.remove(e)
-            doc = dict(href=t['sujet'],label='Autre lecture : transcription non officielle (HTML)')
-            if doc not in pdf[0].setdefault('documents',[]): pdf[0]['documents'].append(doc)
+            if t.get('retirer_transcription') is True:
+                retraits_anglais[t['sujet']] = r['sujet']
+                pdf[0]['documents'] = [d for d in pdf[0].get('documents',[]) if d.get('href') != t['sujet']]
+            else:
+                doc = dict(href=t['sujet'],label='Autre lecture : transcription non officielle (HTML)')
+                if doc not in pdf[0].setdefault('documents',[]): pdf[0]['documents'].append(doc)
     # Empêcher le rapprochement de la session normale et des sujets de remplacement.
     # Chaque PDF et chaque énoncé touché a été relu et est identifié par empreinte.
     for r in transcriptions_document:
@@ -1171,6 +1176,8 @@ def main():
                 # deux entrées exactes permettent l’appariement sans inventer de code.
                 assert not r.get('series_ajoutees'), p
             fiche['cl'] = corrige
+            if r.get('partiel') is True:
+                fiche['corrige_partiel'] = True
             if (note := r.get('series_notes', {}).get(serie)):
                 assert fiche.get('series_note') in (None,note), (serie,p)
                 fiche['series_note'] = note
@@ -1353,6 +1360,12 @@ def main():
         promotion = runpy.run_path('tools/pdf_officiels_rapatries.py')
         promotion['appliquer'](records, rapatries)
         retraits = promotion['retirer_transcriptions'](records, rapatries)
+    assert not retraits.keys() & retraits_anglais.keys()
+    for e in (fiche for fiches in records.values() for fiche in fiches):
+        assert e.get('s') not in retraits_anglais, e
+        if e.get('documents'):
+            e['documents'] = [d for d in e['documents'] if d.get('href') not in retraits_anglais]
+    retraits.update(retraits_anglais)
     revision = runpy.run_path('tools/fiches-revision.py')
     fiches = revision['charger']()
     for p,(h,a,b,s,m) in config.items():
