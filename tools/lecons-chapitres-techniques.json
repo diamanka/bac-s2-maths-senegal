@@ -453,6 +453,105 @@
         "verifier": "Un produit représente 30 % de la masse d’entrée et contient 80 % du constituant entrant. Est-ce contradictoire ?",
         "explication": "Non. Le premier rapport porte sur la masse totale ; le second sur un constituant qui peut se retrouver principalement dans une sortie."
       }
+    },
+    {
+      "id": "composition-du-lait",
+      "titre": "S5 — Lire un tableau de composition du lait",
+      "objectif": "Lire une teneur en g pour 100 g, calculer la quantité d’un constituant dans un échantillon et distinguer matière sèche et matière grasse.",
+      "series": [
+        "s5"
+      ],
+      "portee": "Techniques de transformation et de conservation des produits agroalimentaires, série S5. Cette leçon approfondit le tableau de composition demandé dans l’exercice 1 du premier groupe 2026 ; elle ne décrit pas l’ensemble du programme. Elle complète la leçon sur les bilans sans étudier un procédé de fabrication.",
+      "revision": {
+        "prerequis": "Calculer un pourcentage d’une masse et convertir des kilogrammes en grammes.",
+        "au_bac": "L’exercice 1 de 2026 demande de compléter un tableau des constituants du lait. Commence par identifier la grandeur attendue, puis veille à comparer des teneurs sur une même base.",
+        "verifier": "Un tableau indique 87,5 g d’eau et 3,7 g de matière grasse pour 100 g de lait. La matière sèche vaut-elle 3,7 g ou 12,5 g pour 100 g ?",
+        "explication": "12,5 g : c’est tout ce qui n’est pas eau. La matière grasse, 3,7 g, n’en constitue qu’une partie."
+      },
+      "sections": [
+        {
+          "titre": "1. Identifier ce que compte chaque ligne",
+          "paragraphes": [
+            "Le lait de vache contient surtout de l’eau. Les autres constituants du tableau appartiennent à plusieurs familles : le lactose est un glucide, la matière grasse est formée de lipides et les protéines constituent une autre famille. Les minéraux figurent séparément. La ligne « matière grasse » ne désigne donc pas tout ce qui reste après l’eau.",
+            "Une teneur massique de 4,8 % signifie ici 4,8 g de lactose pour 100 g de lait. Si le tableau est exprimé en g pour 100 mL, c’est un volume qui sert de base et non une masse. Pour passer de l’un à l’autre, il faut une masse volumique connue ; ne suppose pas qu’un millilitre de lait pèse exactement un gramme."
+          ]
+        },
+        {
+          "titre": "2. Passer de 100 g à un échantillon réel",
+          "paragraphes": [
+            "Repère d’abord la masse de l’échantillon. Pour une masse totale m et une teneur t en pourcentage massique, la masse du constituant vaut m × t / 100, dans la même unité que m. Par exemple, 250 g représentent 2,5 fois la base de 100 g : multiplie chaque valeur de la première colonne numérique par 2,5.",
+            "Le tableau utilise des moyennes publiées par la FAO pour illustrer le calcul. Ce sont des repères, pas des valeurs imposées : la composition du lait de vache peut notamment varier selon la race, l’alimentation et la saison. Dans un sujet, prends en priorité les données fournies pour le lot étudié."
+          ]
+        },
+        {
+          "titre": "3. Séparer eau, matière sèche et matière grasse",
+          "paragraphes": [
+            "La matière sèche correspond à la masse totale moins la masse d’eau. Pour 250 g dans l’exemple, elle vaut 250 − 218,75 = 31,25 g. On vérifie en additionnant les quatre masses qui ne sont pas de l’eau : 12,00 + 9,25 + 8,25 + 1,75 = 31,25 g. La teneur en matière sèche est de 31,25 / 250 × 100 = 12,5 % du lait.",
+            "Si l’on demande quelle part de la matière sèche est grasse, le dénominateur change : 9,25 / 31,25 × 100 = 29,6 %. Cela ne contredit pas les 3,7 % du départ : 3,7 % du lait et 29,6 % de sa matière sèche comparent les mêmes 9,25 g de matière grasse à deux masses différentes."
+          ]
+        },
+        {
+          "titre": "4. Vérifier la cohérence sans inventer de données",
+          "paragraphes": [
+            "Pour un tableau exhaustif comme l’exemple, la somme des teneurs est 100 %. Si un tableau ne donne que quelques constituants, ou si les valeurs sont arrondies, la somme des lignes peut être différente. Ne donne pas automatiquement au reste le nom d’un constituant particulier : il peut réunir plusieurs constituants absents du tableau.",
+            "Vérifie la base de chaque résultat (échantillon entier ou matière sèche), l’unité et l’ordre de grandeur. La masse de matière grasse ne peut pas dépasser la masse sèche. Une teneur issue d’un tableau de composition ne permet pas, à elle seule, de conclure à la qualité sanitaire du lot."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "tableau",
+        "titre": "Même composition, deux masses de référence",
+        "entetes": [
+          "Constituant",
+          "Pour 100 g de lait (g)",
+          "Pour 250 g de lait (g)"
+        ],
+        "lignes": [
+          [
+            "Eau",
+            "87,5",
+            "218,75"
+          ],
+          [
+            "Lactose",
+            "4,8",
+            "12,00"
+          ],
+          [
+            "Matière grasse",
+            "3,7",
+            "9,25"
+          ],
+          [
+            "Protéines",
+            "3,3",
+            "8,25"
+          ],
+          [
+            "Minéraux",
+            "0,7",
+            "1,75"
+          ],
+          [
+            "Total",
+            "100",
+            "250,00"
+          ]
+        ],
+        "legende": "La dernière colonne est calculée en multipliant la précédente par 2,5. Les valeurs illustrent la moyenne du tableau FAO et ne sont pas une mesure de ce lot fictif."
+      },
+      "exercice": "Un échantillon fictif de 500 g contient, en g pour 100 g : eau 88,0 ; lactose 4,7 ; protéines 3,3 ; matière grasse 3,2 ; minéraux 0,8. 1. Calcule les masses de lactose et de matière grasse. 2. Détermine la masse sèche par différence puis vérifie-la par addition. 3. Calcule le pourcentage de matière grasse dans la matière sèche. 4. Peut-on déduire la masse de lactose dans 500 mL avec ce seul tableau ?",
+      "reponse": "1. La masse vaut 5 fois chaque valeur pour 100 g : 23,5 g de lactose et 16,0 g de matière grasse. 2. Eau : 440 g, donc matière sèche : 500 − 440 = 60 g. Vérification : 23,5 + 16,5 + 16,0 + 4,0 = 60 g. 3. 16 / 60 × 100, soit environ 26,7 % de la matière sèche. 4. Non. La référence du tableau est une masse ; il faudrait une masse volumique ou connaître la masse des 500 mL.",
+      "references": [
+        {
+          "titre": "Office du Baccalauréat, Techniques de transformation et de conservation des produits agroalimentaires, S5, premier groupe 2026, 2026S551NA0160, exercice 1, question 2",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/07/TECHN-DE-TRANS-ET-DE-CONS-AGRO-1er-gr-S5-2026.pdf#page=1"
+        },
+        {
+          "titre": "FAO, Georges Codjia, Milk Composition, tableau de la composition moyenne et de sa variabilité, diapositive 5",
+          "url": "https://www.fao.org/fileadmin/templates/est/COMM_MARKETS_MONITORING/Dairy/Documents/04_Codjia_School_Milk_programmes_pres.pdf#page=5"
+        }
+      ]
     }
   ],
   "technique-labo": [
