@@ -1,24 +1,232 @@
-<!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mathématiques L-AR 2018 2e groupe – Corrigé non officiel (en arabe)</title><link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--ink:#172744;--mut:#475a76;--primary:#174d90;--page:#f3f6fb;--card:#fff;--line:#cdd9ec;--notice:#fff4d8}
-:root[data-theme="dark"]{--ink:#e8efff;--mut:#bdcbe3;--primary:#a6ccff;--page:#10192a;--card:#17243b;--line:#344968;--notice:#33291d}
-*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.62 "Spectral",system-ui,sans-serif}main,header>div{max-width:800px;margin:auto;padding:1rem}header{position:sticky;top:0;z-index:20;background:rgba(220,235,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}:root[data-theme="dark"] header::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}h1{font-size:clamp(1.45rem,5vw,2.25rem);line-height:1.2;margin:.35rem 0}.kicker{color:var(--mut);font-weight:650;margin:0}a{color:var(--primary)}.navigation{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:.55rem 0 0}.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18)}.back:hover{filter:brightness(1.08)}.avis{background:var(--notice);padding:.75rem 1rem;border-radius:.5rem}.solution{padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:.7rem;margin:1rem 0}h2{font-size:1.2rem;margin:0 0 .55rem;color:var(--primary)}h3{font-size:1.03rem;margin:.9rem 0 .2rem}ol,ul{padding-left:1.55rem}li+li{margin-top:.45rem}p{margin:.55rem 0}.table{overflow-x:auto}table{border-collapse:collapse;text-align:left;width:100%;font-variant-numeric:tabular-nums}th,td{padding:.45rem;border-bottom:1px solid var(--line)}th{color:var(--mut)}figure{margin:1rem 0 0}img{display:block;width:100%;max-width:660px;border-radius:.45rem}figcaption{color:var(--mut);font-size:.9rem;margin-top:.35rem}/*senegal*/
-
-:root[data-theme="dark"] 
-/*home-pill*/
-.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
-.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
-.home-pill:hover{background:#1b3a6b}
-.home-pill.search-pill{background:#00853f}
-.home-pill.search-pill:hover{background:#006b33}
-:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}
-</style><link rel="stylesheet" href="document.css?v=318"><script defer src="document.js?v=320"></script><meta name="code-epreuve" content="02-G39B-18">
-<meta name="annales-corrige-redige" content="1"><script type="application/json" id="annales-entetes">{"": {"series": ["L-AR"], "matiere": "Mathématiques", "annee": 2018, "groupe": "2e groupe", "code": "02-G39B-18", "sujet": "../maths/lar/2018_g2_sujet.pdf"}}</script></head>
-<body><header><div><p class="kicker">Baccalauréat du Sénégal · L-AR · 2018 · épreuve du 2e groupe</p>
-<h1>Mathématiques L-AR 2018, 2e groupe : corrigé rédigé (en arabe)</h1><nav aria-label="Source et annales"><a href="../annales-par-serie/lar/#maths">Annales LAR</a> · <a href="../maths/lar/2018_g2_sujet.pdf">Sujet original (PDF)</a></nav></div></header>
-<main><p class="avis"><strong>NON OFFICIEL</strong> · Proposition rédigée par une IA, non relue par un enseignant. Code : <b>02-G39B-18</b>. Propositions pour s’entraîner, pas un barème officiel.</p>
-<section id="s1"><h2>Corrigé en arabe : logarithmes, rectangles, suites</h2><style>[lang=ar][dir=rtl]{font-size:clamp(1.05rem,3vw,1.21rem);line-height:1.9}</style><div lang="ar" dir="rtl"><h3>التمرين الأول (6 د)</h3><p><strong>ملاحظة:</strong> «لو» تعني اللوغاريتم (log)؛ وفي السؤال الأول الأساس هو 10 (اللوغاريتم العشري).</p><p><strong>1)</strong> نستعمل خاصّيّتي المجموع واللوغاريتم الأسّي: <bdi dir="ltr">log(40/9) + 4·log 5 + 2·log 6 = log(40/9) + log(5<sup>4</sup>) + log(6<sup>2</sup>)</bdi> ثمّ <bdi dir="ltr">= log[(40/9) × 625 × 36]</bdi>. وبما أنّ <bdi dir="ltr">36/9 = 4</bdi> فإنّ الجداء يساوي <bdi dir="ltr">40 × 625 × 4 = 100 000 = 10<sup>5</sup></bdi>، إذن المجموع يساوي <bdi dir="ltr">log(10<sup>5</sup>) = 5</bdi> وهو المطلوب.</p><p><strong>2)</strong> <bdi dir="ltr">log<sub>4</sub>(2/5) + log<sub>4</sub>(20) − log<sub>4</sub>(8) = log<sub>4</sub>[(2/5) × 20 / 8]</bdi> ، والجداء <bdi dir="ltr">(2/5) × 20 = 8</bdi> ثمّ <bdi dir="ltr">8/8 = 1</bdi>، فالمجموع يساوي <bdi dir="ltr">log<sub>4</sub>(1) = 0</bdi> وهو المطلوب.</p><p><strong>3)</strong> <strong>تنبيه:</strong> كما هي مطبوعة في الورقة (علامة + قبل <bdi dir="ltr">log<sub>3</sub>(10)</bdi>) تؤول المسألة إلى <bdi dir="ltr">log<sub>3</sub>(15 × 6 × 10) = log<sub>3</sub>(900)</bdi> وهو لا يساوي 2، فالأرجح أنّ الحدّ الأخير مسبوق بعلامة − (خطأ مطبعي). ومع هذا التصحيح: <bdi dir="ltr">log<sub>3</sub>(15) + log<sub>3</sub>(6) − log<sub>3</sub>(10) = log<sub>3</sub>(15 × 6 / 10) = log<sub>3</sub>(9) = log<sub>3</sub>(3<sup>2</sup>) = 2</bdi> وهو المطلوب.</p><h3>التمرين الثاني (6 د)</h3><p><strong>المستطيل الأوّل:</strong> المساحة <bdi dir="ltr">x<sup>2</sup> − 4x = x(x − 4)</bdi> والطول <bdi dir="ltr">x</bdi>، فعرضه <bdi dir="ltr">x − 4</bdi> (مع <bdi dir="ltr">x > 4</bdi>).</p><p><strong>المستطيل الثاني:</strong> المساحة <bdi dir="ltr">x<sup>2</sup> + 6x = x(x + 6)</bdi> والطول <bdi dir="ltr">x + 6</bdi>، فعرضه <bdi dir="ltr">x</bdi>.</p><p><strong>الشرط:</strong> النسبة بين عرض المستطيل الأوّل وطول المستطيل الثاني تساوي <bdi dir="ltr">1/2</bdi>: <bdi dir="ltr">(x − 4)/(x + 6) = 1/2</bdi>، أي <bdi dir="ltr">2(x − 4) = x + 6</bdi>، أي <bdi dir="ltr">2x − 8 = x + 6</bdi>، ومنه <strong><bdi dir="ltr">x = 14</bdi></strong> (وهو يحقّق <bdi dir="ltr">x > 4</bdi> و<bdi dir="ltr">x ≠ 0</bdi>).</p><p><strong>المساحتان:</strong> مساحة الأوّل <bdi dir="ltr">14<sup>2</sup> − 4 × 14 = 196 − 56 = 140</bdi> سنتم<sup>2</sup>، ومساحة الثاني <bdi dir="ltr">14<sup>2</sup> + 6 × 14 = 196 + 84 = 280</bdi> سنتم<sup>2</sup>.</p><p><strong>التحقّق:</strong> عرض الأوّل <bdi dir="ltr">14 − 4 = 10</bdi> وطول الثاني <bdi dir="ltr">14 + 6 = 20</bdi>، والنسبة <bdi dir="ltr">10/20 = 1/2</bdi> ✓.</p><h3>التمرين الثالث (8 د)</h3><p><strong>1) أ)</strong> الحدّ العام لمتوالية حسابية: <bdi dir="ltr">c<sub>n</sub> = c<sub>1</sub> + (n − 1)r</bdi>، أي <bdi dir="ltr">17 = 5 + 2(n − 1)</bdi>، فـ <bdi dir="ltr">n − 1 = 6</bdi> ومنه <strong><bdi dir="ltr">n = 7</bdi></strong> حدودٍ.</p><p><strong>ب)</strong> المجموع <bdi dir="ltr">S = n(c<sub>1</sub> + c<sub>n</sub>)/2 = 7 × (5 + 17)/2 = 7 × 11 = 77</bdi>.</p><p><strong>2)</strong> في المتوالية الهندسية: <bdi dir="ltr">q<sub>9</sub> = q<sub>1</sub> × r<sup>8</sup></bdi>، أي <bdi dir="ltr">1280 = 5 × r<sup>8</sup></bdi>، فـ <bdi dir="ltr">r<sup>8</sup> = 256 = 2<sup>8</sup></bdi>. إذن الأساس <strong><bdi dir="ltr">r = 2</bdi></strong> (ويصلح أيضًا <bdi dir="ltr">r = −2</bdi> رياضيًّا لأنّ الأُسّ زوجيّ، لكن المتوالية المعتادة ذات أساس موجب).</p><p><strong>3)</strong> المتوالية الهندسية التي حدّها الأوّل 81 وأساسها <bdi dir="ltr">1/3</bdi> حدّها العام: <bdi dir="ltr">g<sub>n</sub> = 81 × (1/3)<sup>n−1</sup> = 3<sup>4</sup> × 3<sup>−(n−1)</sup> = 3<sup>5−n</sup></bdi>. وحدودها: <bdi dir="ltr">81, 27, 9, 3, 1, 1/3, 1/9, …</bdi>، وهي متناقصة ومتقاربة نحو 0، ومجموع حدودها اللامتناهي <bdi dir="ltr">81/(1 − 1/3) = 121,5</bdi>.</p></div></section>
-</main></body></html>
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="annales-corrige-redige" content="1"><meta name="code-epreuve" content="02G39B18">
+<title>Mathématiques — Bac 2018, série L-AR, 2e groupe — corrigé rédigé</title><style>body{margin:0;font:17px/1.65 Georgia,serif;background:#f5f7fb;color:#16213a}main{max-width:860px;margin:0 auto;padding:24px 18px 48px}.card{background:#fff;border:1px solid #dbe1ee;border-radius:12px;padding:24px}.meta{font-family:system-ui,sans-serif;color:#5b6785}.entete{display:flex;justify-content:space-between;gap:16px;border:2px solid #1b3a6b;border-radius:10px;padding:14px 16px;font-family:system-ui,sans-serif}.entete .d{text-align:right}.entete b{color:#1b3a6b}.bandeau{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#1b3a6b;color:#fff;border-radius:10px;padding:10px 14px;margin:14px 0;font-family:system-ui,sans-serif}.badge{background:#e8c800;color:#16213a;border-radius:999px;padding:2px 10px;font-weight:700;font-size:.85rem}.warn{font-family:system-ui,sans-serif;background:#fff8d6;border:1px solid #e8c800;border-radius:10px;padding:12px 14px}h1{font-size:1.5rem}a{color:#1b3a6b}table{border-collapse:collapse;margin:10px 0}th,td{border:1px solid #dbe1ee;padding:6px 10px;text-align:left}.tabwrap{overflow-x:auto}blockquote{border-left:4px solid #e8c800;margin:12px 0;padding:4px 14px}.math{font-family:Georgia,serif;background:#f0f3fa;padding:2px 6px;border-radius:4px}</style></head><body><main><div class="card">
+<p class="meta"><a href="../index.html">← Accueil</a> · <a href="Index-corriges-bac-general.html">Index des corrigés</a> · <a href="Index-sujets-sans-corrige.html">Sujets sans corrigé</a></p>
+<div class="entete"><div class="g" style="display:flex;gap:12px;align-items:center"><img src="../logo.png" alt="Logo des Annales du Bac Sénégal" width="52" height="52" style="border-radius:10px;flex:0 0 auto"><div><b>Annales du Bac Sénégal</b><br>Office du Baccalauréat<br>Baccalauréat du Sénégal</div></div><div class="d">Série L-AR (coef. 2)<br>2018 · 2e groupe<br>Code : 02-G39B-18</div></div>
+<div class="bandeau"><strong>Mathématiques</strong><span class="badge">Corrigé rédigé non officiel, non vérifié</span><span>Source : web</span></div>
+<h1>Mathématiques — Bac 2018, série L-AR, 2e groupe — corrigé rédigé</h1>
+<p class="meta">Série L-AR (coef. 2) · 2018 · 2e groupe · Code d'épreuve : 02-G39B-18</p>
+<p class="warn"><strong>Corrigé rédigé non officiel</strong>, proposition pédagogique rédigée pour le site le 19 décembre 2026 à partir du sujet officiel (code 02-G39B-18). Aucun corrigé officiel complet téléchargeable n'a été retrouvé lors de la recherche du 19/12/2026. Il n'a pas été relu par un enseignant : statut honnête « Rédigé non vérifié ». Les réserves éventuelles sont signalées dans le texte.</p>
+<ul>
+<li><strong>Série :</strong> L-AR</li>
+<li><strong>Code de l’épreuve :</strong> 02-G39B-18</li>
+<li><strong>Groupe :</strong> 2e groupe</li>
+<li><strong>Durée indiquée sur le sujet :</strong> 1 heure 30</li>
+<li><strong>Coefficient indiqué sur le sujet :</strong> 2</li>
+<li><strong>Statut :</strong> corrigé original rédigé, <strong>non officiel</strong></li>
+</ul>
+<blockquote><p><strong>Réserve de langue :</strong> l’épreuve originale est rédigée en arabe et les candidats de la série L-AR travaillent en arabe. Les énoncés ci-dessous sont traduits fidèlement en français et le corrigé est rédigé en français. Dans le sujet, « لو » désigne le logarithme ; sans indice, il s’agit du logarithme décimal, noté ici <span class="math">\log</span>. Avec un indice, par exemple <span class="math">\log_4</span>, il s’agit du logarithme en base <span class="math">4</span>.</p></blockquote>
+<blockquote><p><strong>Point de vigilance sur l’énoncé imprimé :</strong> la troisième égalité de l’exercice 1 est fausse telle qu’elle est imprimée, avec deux signes « + ». Elle est traitée honnêtement ci-dessous : on calcule sa vraie valeur, puis on démontre l’égalité corrigée, obtenue en remplaçant le second « + » par « − ». Il ne faut pas « démontrer » une égalité fausse.</p></blockquote>
+<h2>Exercice 1 — Logarithmes (6 points)</h2>
+<h3>Énoncé traduit</h3>
+<p>Démontrer que :</p>
+<ol>
+<li><span class="math">\displaystyle \log\left(\frac{40}{9}\right)+4\log(5)+2\log(6)=5</span>. <strong>(2 points)</strong></li>
+<li><span class="math">\displaystyle \log_4\left(\frac25\right)+\log_4(20)-\log_4(8)=0</span>. <strong>(2 points)</strong></li>
+<li><span class="math">\displaystyle \log_3(15)+\log_3(6)+\log_3(10)=2</span>. <strong>(2 points)</strong></li>
+</ol>
+<p><em>(égalité telle qu’imprimée ; voir la remarque ci-dessous)</em></p>
+<h3>Rappel des propriétés utilisées</h3>
+<p>Pour des nombres strictement positifs et une base <span class="math">a&gt;0</span>, <span class="math">a\ne1</span> :</p>
+<p>$$</p>
+<p>\log_a(xy)=\log_a x+\log_a y,</p>
+<p>\qquad</p>
+<p>\log_a\left(\frac{x}{y}\right)=\log_a x-\log_a y,</p>
+<p>\qquad</p>
+<p>\log_a(x^n)=n\log_a x.</p>
+<p>$$</p>
+<p>En particulier, <span class="math">\log_a(1)=0</span> et <span class="math">\log_a(a^n)=n</span>. Pour le logarithme décimal, <span class="math">\log(10^n)=n</span>.</p>
+<h3>1. Première égalité</h3>
+<p>On transforme les coefficients en puissances :</p>
+<p>$$</p>
+<p>4\log(5)=\log(5^4), \qquad 2\log(6)=\log(6^2).</p>
+<p>$$</p>
+<p>Donc :</p>
+<p>$$</p>
+<p>\begin{aligned}</p>
+<p>\log\left(\frac{40}{9}\right)+4\log(5)+2\log(6)</p>
+<p>&amp;=\log\left(\frac{40}{9}\times5^4\times6^2\right)\\</p>
+<p>&amp;=\log\left(\frac{40}{9}\times625\times36\right).</p>
+<p>\end{aligned}</p>
+<p>$$</p>
+<p>Or <span class="math">\dfrac{36}{9}=4</span>, donc :</p>
+<p>$$</p>
+<p>\frac{40}{9}\times625\times36</p>
+<p>=40\times625\times4</p>
+<p>=100\,000</p>
+<p>=10^5.</p>
+<p>$$</p>
+<p>Par conséquent :</p>
+<p>$$</p>
+<p>\log\left(\frac{40}{9}\right)+4\log(5)+2\log(6)</p>
+<p>=\log(10^5)=\boxed{5}.</p>
+<p>$$</p>
+<h3>2. Deuxième égalité</h3>
+<p>Les trois logarithmes ont la même base <span class="math">4</span>. On regroupe le produit et le quotient :</p>
+<p>$$</p>
+<p>\begin{aligned}</p>
+<p>\log_4\left(\frac25\right)+\log_4(20)-\log_4(8)</p>
+<p>&amp;=\log_4\left(\frac{\frac25\times20}{8}\right)\\</p>
+<p>&amp;=\log_4\left(\frac{8}{8}\right)\\</p>
+<p>&amp;=\log_4(1)\\</p>
+<p>&amp;=\boxed{0}.</p>
+<p>\end{aligned}</p>
+<p>$$</p>
+<h3>3. Troisième égalité : erreur dans l’énoncé imprimé</h3>
+<p>Telle qu’elle est imprimée, avec deux signes « + », l’égalité demandée est <strong>fausse</strong>. En effet :</p>
+<p>$$</p>
+<p>\log_3(15)+\log_3(6)+\log_3(10)</p>
+<p>=\log_3(15\times6\times10)</p>
+<p>=\log_3(900).</p>
+<p>$$</p>
+<p>Or <span class="math">3^2=9</span>, et non <span class="math">900</span>. La valeur exacte de l’expression imprimée est donc <span class="math">\log_3(900)</span>, soit environ <span class="math">6{,}19</span>, et non <span class="math">2</span>.</p>
+<p>L’égalité devient correcte si le second signe « + » est remplacé par un signe « − », c’est-à-dire si l’énoncé visé est :</p>
+<p>$$</p>
+<p>\log_3(15)+\log_3(6)-\log_3(10)=2.</p>
+<p>$$</p>
+<p>Dans ce cas :</p>
+<p>$$</p>
+<p>\begin{aligned}</p>
+<p>\log_3(15)+\log_3(6)-\log_3(10)</p>
+<p>&amp;=\log_3\left(\frac{15\times6}{10}\right)\\</p>
+<p>&amp;=\log_3\left(\frac{90}{10}\right)\\</p>
+<p>&amp;=\log_3(9)\\</p>
+<p>&amp;=\log_3(3^2)\\</p>
+<p>&amp;=\boxed{2}.</p>
+<p>\end{aligned}</p>
+<p>$$</p>
+<p><strong>Conclusion pour cette question :</strong> l’égalité corrigée avec « − » est démontrée ; l’égalité imprimée avec « + » ne peut pas l’être, car elle est mathématiquement fausse.</p>
+<h2>Exercice 2 — Deux rectangles (6 points)</h2>
+<h3>Énoncé traduit</h3>
+<p>Soient deux rectangles. L’aire de l’un est <span class="math">(x^2-4x)\ \mathrm{cm}^2</span> et sa longueur est <span class="math">x\ \mathrm{cm}</span> ; l’aire de l’autre est <span class="math">(x^2+6x)\ \mathrm{cm}^2</span> et sa longueur est <span class="math">(x+6)\ \mathrm{cm}</span>, avec <span class="math">x\ne0</span>. Si le rapport entre la largeur du premier rectangle et la longueur du second rectangle est égal à <span class="math">\dfrac12</span>, quelle est la valeur numérique de chacune des deux aires ?</p>
+<h3>Résolution</h3>
+<p>Pour un rectangle, <span class="math">\text{aire}=\text{longueur}\times\text{largeur}</span>, donc :</p>
+<p>$$</p>
+<p>\text{largeur}=\frac{\text{aire}}{\text{longueur}}.</p>
+<p>$$</p>
+<p>La largeur du premier rectangle vaut, puisque <span class="math">x\ne0</span> :</p>
+<p>$$</p>
+<p>\ell_1=\frac{x^2-4x}{x}</p>
+<p>=\frac{x(x-4)}{x}</p>
+<p>=x-4.</p>
+<p>$$</p>
+<p>La longueur du second rectangle est <span class="math">x+6</span>. Le rapport indiqué dans l’énoncé donne donc :</p>
+<p>$$</p>
+<p>\frac{x-4}{x+6}=\frac12.</p>
+<p>$$</p>
+<p>On résout cette équation. Le dénominateur doit être non nul, ce qui sera vérifié à la fin :</p>
+<p>$$</p>
+<p>\begin{aligned}</p>
+<p>2(x-4)&amp;=x+6\\</p>
+<p>2x-8&amp;=x+6\\</p>
+<p>2x-x&amp;=6+8\\</p>
+<p>x&amp;=14.</p>
+<p>\end{aligned}</p>
+<p>$$</p>
+<p>On remplace <span class="math">x</span> par <span class="math">14</span> dans les deux aires.</p>
+<p><strong>Première aire :</strong></p>
+<p>$$</p>
+<p>A_1=x^2-4x=14^2-4\times14=196-56=\boxed{140\ \mathrm{cm}^2}.</p>
+<p>$$</p>
+<p><strong>Seconde aire :</strong></p>
+<p>$$</p>
+<p>A_2=x^2+6x=14^2+6\times14=196+84=\boxed{280\ \mathrm{cm}^2}.</p>
+<p>$$</p>
+<h3>Vérification</h3>
+<p>La largeur du premier rectangle est <span class="math">x-4=14-4=10\ \mathrm{cm}</span>, et la longueur du second est <span class="math">x+6=20\ \mathrm{cm}</span>. Leur rapport vaut bien :</p>
+<p>$$</p>
+<p>\frac{10}{20}=\frac12.</p>
+<p>$$</p>
+<p>De plus, toutes les dimensions obtenues sont strictement positives, ce qui est cohérent pour des rectangles.</p>
+<h2>Exercice 3 — Suites arithmétique et géométriques (8 points)</h2>
+<h3>Énoncé traduit</h3>
+<ol>
+<li>Soit une suite arithmétique <span class="math">(u_n)</span> de premier terme <span class="math">u_1=5</span>, de dernier terme <span class="math">u_n=17</span> et de raison <span class="math">r=2</span>.</li>
+</ol>
+<ul>
+<li><strong>a)</strong> Calculer le nombre de termes de cette suite, c’est-à-dire la valeur de <span class="math">n</span>. <strong>(2 points)</strong></li>
+<li><strong>b)</strong> Calculer la somme de ses termes, c’est-à-dire <span class="math">u_1+u_2+\cdots+u_n</span>. <strong>(2 points)</strong></li>
+</ul>
+<ol>
+<li>Soit une suite géométrique <span class="math">(v_n)</span> dont le neuvième terme est <span class="math">1280</span> et le premier terme est <span class="math">5</span>. Calculer sa raison. <strong>(2 points)</strong></li>
+<li>Déterminer une suite géométrique de premier terme <span class="math">81</span> et de raison <span class="math">\dfrac13</span>. <strong>(2 points)</strong></li>
+</ol>
+<h3>1. Suite arithmétique</h3>
+<p>Pour une suite arithmétique de premier terme <span class="math">u_1</span> et de raison <span class="math">r</span>, le terme de rang <span class="math">n</span> est :</p>
+<p>$$</p>
+<p>u_n=u_1+(n-1)r.</p>
+<p>$$</p>
+<h4>a) Nombre de termes</h4>
+<p>Ici, <span class="math">u_1=5</span>, <span class="math">r=2</span> et <span class="math">u_n=17</span>. Donc :</p>
+<p>$$</p>
+<p>\begin{aligned}</p>
+<p>17&amp;=5+(n-1)\times2\\</p>
+<p>17&amp;=5+2n-2\\</p>
+<p>17&amp;=2n+3\\</p>
+<p>2n&amp;=14\\</p>
+<p>n&amp;=\boxed{7}.</p>
+<p>\end{aligned}</p>
+<p>$$</p>
+<p>La suite comporte donc <strong>7 termes</strong>. Ce sont :</p>
+<p>$$</p>
+<p>5,\ 7,\ 9,\ 11,\ 13,\ 15,\ 17.</p>
+<p>$$</p>
+<h4>b) Somme des termes</h4>
+<p>La somme de <span class="math">n</span> termes d’une suite arithmétique est :</p>
+<p>$$</p>
+<p>S_n=\frac{n}{2}\left(u_1+u_n\right).</p>
+<p>$$</p>
+<p>Donc :</p>
+<p>$$</p>
+<p>S_7=\frac72(5+17)=\frac72\times22=7\times11=\boxed{77}.</p>
+<p>$$</p>
+<p>Vérification par addition directe :</p>
+<p>$$</p>
+<p>5+7+9+11+13+15+17=77.</p>
+<p>$$</p>
+<h3>2. Raison d’une suite géométrique</h3>
+<p>Pour une suite géométrique de premier terme <span class="math">v_1</span> et de raison <span class="math">q</span>, le terme de rang <span class="math">n</span> est :</p>
+<p>$$</p>
+<p>v_n=v_1q^{\,n-1}.</p>
+<p>$$</p>
+<p>Le neuvième terme vaut <span class="math">1280</span> et le premier terme vaut <span class="math">5</span>, donc :</p>
+<p>$$</p>
+<p>1280=5q^{9-1}=5q^8.</p>
+<p>$$</p>
+<p>Ainsi :</p>
+<p>$$</p>
+<p>q^8=\frac{1280}{5}=256=2^8.</p>
+<p>$$</p>
+<p>Si, comme on le suppose habituellement dans ce type d’exercice, la raison cherchée est positive, alors :</p>
+<p>$$</p>
+<p>\boxed{q=2}.</p>
+<p>$$</p>
+<p><strong>Remarque de rigueur :</strong> sans hypothèse de positivité, l’équation <span class="math">q^8=256</span> admet aussi la solution réelle <span class="math">q=-2</span>. La réponse positive attendue est <span class="math">2</span> ; mathématiquement, les deux raisons réelles possibles sont <span class="math">2</span> et <span class="math">-2</span>.</p>
+<p>Vérification avec <span class="math">q=2</span> :</p>
+<p>$$</p>
+<p>5,\ 10,\ 20,\ 40,\ 80,\ 160,\ 320,\ 640,\ 1280,</p>
+<p>$$</p>
+<p>et le neuvième terme est bien <span class="math">1280</span>.</p>
+<h3>3. Suite géométrique de premier terme 81 et de raison 1/3</h3>
+<p>En numérotant le premier terme <span class="math">u_1=81</span>, le terme général est :</p>
+<p>$$</p>
+<p>u_n=81\left(\frac13\right)^{n-1}</p>
+<p>\qquad (n\ge1).</p>
+<p>$$</p>
+<p>On peut aussi écrire, puisque <span class="math">81=3^4</span> :</p>
+<p>$$</p>
+<p>u_n=3^{5-n}.</p>
+<p>$$</p>
+<p>Les premiers termes sont :</p>
+<p>$$</p>
+<p>81,\ 27,\ 9,\ 3,\ 1,\ \frac13,\ \frac19,\ \ldots</p>
+<p>$$</p>
+<p>Chaque terme s’obtient en multipliant le précédent par <span class="math">\dfrac13</span>, comme demandé.</p>
+<h2>Résultats à retenir</h2>
+<ul>
+<li>Exercice 1 : les deux premières égalités sont démontrées ; la troisième est fausse telle qu’imprimée et devient vraie si le second « + » est remplacé par « − ».</li>
+<li>Exercice 2 : <span class="math">x=14</span> ; les aires valent <span class="math">140\ \mathrm{cm}^2</span> et <span class="math">280\ \mathrm{cm}^2</span>.</li>
+<li>Exercice 3 : la suite arithmétique a <span class="math">7</span> termes et leur somme vaut <span class="math">77</span> ; la raison positive de la suite géométrique du 2 est <span class="math">2</span> (avec aussi <span class="math">-2</span> si aucune positivité n’est imposée) ; la suite du 3 a pour terme général <span class="math">u_n=81\left(\dfrac13\right)^{n-1}</span>.</li>
+</ul>
+<p class="meta">Sujet : <a href="../maths/lar/2018_g2_sujet.pdf">voir le sujet</a>.</p>
+</div></main></body></html>
