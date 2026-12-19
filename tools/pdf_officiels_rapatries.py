@@ -61,6 +61,12 @@ def appliquer(records, regles, racine=Path('.')):
         if r['type'] == 'sujet':
             e['sujet_extrait'] = r['pdf']
             e['sujet_pdf_rapatrie'] = True
+            if r.get('series_note'):
+                e['series_note'] = r['series_note']
+            if (partiel := r.get('corrige_partiel')) and e.get('cl') == partiel:
+                # Ne pas laisser un badge partiel après remplacement du corrigé.
+                if re.search(r'<title>[^<]*corrigé partiel', (racine / partiel).read_text(), re.IGNORECASE):
+                    e['corrige_partiel'] = True
             doc = {'href':r['sujet'], 'label':'Transcription du sujet (HTML, non officielle)'}
         elif r['type'] == 'corrige_partiel':
             doc = {'href':r['pdf'], 'label':r.get('libelle', 'Corrigé officiel partiel : sujet 1 seulement (PDF)')}

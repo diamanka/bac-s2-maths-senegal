@@ -1408,3 +1408,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-20, 0 h (Paris) — Dot, original de SVT S2 2015 retrouvé
 - SVT, 2015, premier groupe, 15 G 28 A 01 : [original complet de la Banque des Épreuves](https://www.banquedesepreuves.com/index.php/component/edocman/epreuve-de-sciences-de-la-vie-et-de-la-terre-bac-series-s2-s2a-s4-s5-1er-groupe-annee-2015-senegal/download?Itemid=), trois pages et six documents, en-têtes identiques à la transcription. Le [PDF](../documents-externes/svt-s2-s2a-s4-s5-2015-g1-sujet.pdf) est ajouté à la fiche S2 ; l’en-tête confirme aussi S2A, S4 et S5. Le corrigé rédigé partiel reste inchangé. Le retrait de la transcription interviendra après contrôle public. Ce n’est ni le sujet S1 ni celui de L2.
+
+### 2026-12-20, 0 h (Paris) — Dot, rattachements de SVT 2015
+- Après contrôle octet pour octet de l’original en ligne, l’ancienne adresse de la transcription SVT 2015 S2 est redirigée vers le PDF. L’épreuve est aussi rattachée aux parcours S2A (pas S1A), S4 et S5. Le corrigé rédigé partiel reste inchangé et accessible.
