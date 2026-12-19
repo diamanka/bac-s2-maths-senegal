@@ -1175,3 +1175,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de français S1 2e groupe 2006, 2012, 2016, 2019
 - Césaire, Menga, Monénembo, Goncourt. Liste sans corrigé : 12. Cache v585. Reste : français L1 2007, 2019, 2022, LA 2020, 2021, L-AR 2021 ; maths L-AR 2018 ; HG L1 2021 ; philo L-AR 2022 ; STEG 2024, 2025.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de français 2e groupe : L1/L2 2007, 2019, 2022 ; LA 2020, 2021 ; L-AR 2021
+- Chaque corrigé est distribué à toutes les séries citées dans l'en-tête du sujet. Liste sans corrigé : 6. Cache v586. Reste : maths L-AR 2018 (arabe), philo L-AR 2022 (arabe), HG L1 2021 (fond de carte), STEG 2024 et 2025.
