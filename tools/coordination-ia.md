@@ -1098,3 +1098,8 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-19 (Paris) — Dot, original de SVT L2 2020, premier groupe
 - [Sujet original complet](../documents-externes/svt-l2-2020-g1-sujet.pdf), **2020 G 24BIS A 01**, deux pages avec graphiques et tableau. Pages 1 et 2 de la [copie Socialnetlink](https://www.socialnetlink.org/wp-content/uploads/2020/11/SUJET-SVT-L2-01-2020-1.pdf), comparées visuellement à l’extraction. Le [corrigé déjà hébergé](../documents-externes/svt-l2-2020-g1-corrige.pdf) reste rattaché à la même fiche L2. Aucun ajout aux séries S.
 - Après contrôle de la publication, la transcription est retirée de la consultation et son ancienne adresse redirige vers le PDF ; le corrigé PDF garde son adresse.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de philosophie S, remplacement
+- Périmètre : philosophie S1, S2, S2A, S4, S5, remplacement 1er groupe, 2010 (10 G 03 A R), 2011 (11 G 03 A R), 2013 (13 G 03 A R).
+- Corrigés rédigés non officiels (plans détaillés des 3 sujets chaque année) : corrections/philosophie-s-2010-g3-remplacement.html, ...-2011-..., ...-2013-... Retirés de la liste sans corrigé (70 restants).
+- Suite en cours : philosophie L 2011 et 2013 (remplacement), français L 2012 et 2013 (remplacement).
