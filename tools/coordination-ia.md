@@ -1088,3 +1088,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Dot, ancien lien de SVT S1–S1A 2020
 - La page de retranscription svt/s1/2020_g1_sujet.html redirige désormais vers l’original exact publié. Le corrigé reste accessible et les deux parcours S1 et S1A conservent la même épreuve.
+
+### 2026-12-19 (Paris) — Dot, original de français S 2018, premier groupe
+- [PDF original complet](../documents-externes/francais-s-2018-g1-sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2018/groupe1/s_francais2018.pdf)) : 01-G 01-BIS A 18, résumé sur l’expérimentation animale, commentaire « La faim » de Victor Hugo et dissertation sur la fiction. Page 1 : S1, S2, S3, S4 et S5 ; page 2 : S1, S2, S3 et S5. Le PDF remplace la transcription sur les parcours S1/S2 existants. Corrigé rédigé maintenu. Ne pas étendre le scan aux séries L sans en-tête vérifié.
