@@ -1143,3 +1143,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de philosophie L, 2e groupe 2006, 2010, 2012
 - Descartes (2006), Rousseau (2010 : droit du plus fort ; 2012 : premières sociétés). Reste en philosophie : 2022 série L-AR (sujet en arabe, Hume), non traité. Liste sans corrigé : 36. Cache v581. Prochains : français (S1, L1, LA, L-AR), maths, économie L2.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’économie générale L2, 2e groupe 2010, 2011, 2013, 2016, 2017 et remplacement 2021
+- Cinq sujets du 2e groupe et celui de 2021 (21G23RB0133). Liste sans corrigé : 30. Cache v582. Reste : français (S1, L1, LA, L-AR), maths L, histoire-géographie 2021, philosophie L-AR 2022, informatique de gestion STEG 2024, économie STEG 2025.
