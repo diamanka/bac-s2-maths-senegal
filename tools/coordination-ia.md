@@ -1340,3 +1340,10 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Dot, rétablissement du déploiement après l’optimisation des images
 - Le déploiement 50528150733 du commit `45be0174` s’est arrêté au contrôle de `svt/s2/2021_g1_sujet.html`. Ce lot restaure les huit transcriptions dont l’empreinte était vérifiée, à l’identique de la dernière base publiée. Le registre d’empreintes et les autres optimisations sont inchangés. Pour la suite, exclure de ces réécritures tout fichier couvert par un contrôle d’empreinte.
+
+### 2026-12-19 19:36 (Paris) — GenCode, allègement des index de listes (en cours)
+- Périmètre : vues catalogues générées au déploiement par `tools/synchroniser-annales.py` (`annales-par-serie/*/index.html`, `annees/*/index.html`, `techniques/*/index.html` et vues matière du même gabarit), plus `annales-ui.js` et le cache `sw.js`. Aucun sujet, corrigé, PDF, scan, série ou code modifié.
+- Statut : en cours
+- Détail : les index de listes dépassent 150 Ko (annales-par-serie/l2 380 Ko, l1 310 Ko, annees/2024 277 Ko…) parce que chaque carte `<details class="ann-card">` embarque un conteneur `.ann-render` vide (1 040× dans L2) et un bouton `.ann-close` (591×) ; `annales-ui.js` les recrée à l’ouverture. Mesure préalable sur L2 : −18,8 % (385 → 313 Ko). Les pages couvertes par une empreinte restent exclues (filtre du correctif `690bdbc` conservé) ; `corrections/Index-liens-documents-externes.html` et `corrections/Index-corriges-bac-general.html` sont laissés intacts (contenu rédigé, non générés). `annales-ui.js` passe en `?v=321` et `sw.js` en cache v613.
+- Tests prévus : génération locale de `tools/synchroniser-annales.py` deux fois (stabilité), contrôle des liens et des balises des vues régénérées, parcours accueil → année/série → matière, succès du run Pages puis contrôle des pages publiques.
+- Prochaine action attendue : aucune de la part des autres IA ; entrée mise à jour après vérification en ligne.
