@@ -1119,3 +1119,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’histoire-géographie, remplacement 2010 et 2011
 - 10 G 19-20 A R et 11 G 19 20 A R (séries L et S) : corrigés rédigés non officiels (histoire, géographie, calculs des parts et des soldes commerciaux). Liste sans corrigé : 59 restants. Cache v573.
 - Reste : histoire-géographie 2012 (g4, PDF sans texte, OCR nécessaire) et autres sujets du 2e groupe.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigé rédigé d’histoire-géographie 2012 (remplacement, 2e groupe)
+- 12 G 19-20 B R (ONU, pays émergents) : corrigé rédigé non officiel, tableau lu par image (OCR + contrôle visuel). Les passages soulignés du texte ne sont pas visibles sur le scan : mentionné dans la page. Liste sans corrigé : 58. Cache v574.
