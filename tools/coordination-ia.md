@@ -1155,3 +1155,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de français : S 2010, 2013, 2014, 2017 (2e groupe), remplacement 2011, L 2009
 - Six poèmes (Baudelaire, Hugo ×2, Birago Diop, Verlaine ×2). Liste sans corrigé : 16. Cache v584. Reste : français S1 2006, 2012, 2016, 2019, L1 2007, 2019, 2022, LA 2020, 2021, L-AR 2021 ; maths L-AR 2018 ; HG 2021 ; philo L-AR 2022 ; STEG.
+
+### 2026-12-19 (Paris) — Dot, français S 2018 sur les parcours S3 et S5
+- Le [sujet PDF déjà hébergé](../documents-externes/francais-s-2018-g1-sujet.pdf) et le [corrigé rédigé existant](../corrections/francais-s-2018-g1-redige.html) sont rattachés aux parcours S3 et S5, présents sur les deux pages de l’épreuve 01-G 01-BIS A 18. Aucun nouveau fichier ni deuxième corrigé ; S1/S2 conservés, S4 non ajouté (mention absente de la page 2). Ne pas confondre avec les séries L.
