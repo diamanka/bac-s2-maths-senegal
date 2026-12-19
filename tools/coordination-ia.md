@@ -1042,3 +1042,8 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Dot, retrait des transcriptions de mathématiques L en double
 - Après contrôle public, les anciens liens HTML du premier groupe 2011, 2013 et 2014 redirigent vers les originaux. Les corrigés restent accessibles en L’1 et LA, seules séries du catalogue imprimées sur ces sujets.
+
+
+### 2026-12-19 (Paris) — Dot, deux originaux d’économie L2 du premier groupe
+- **2018, 01 G 23 A 18** : [PDF authentique](../documents-externes/economie-l2-2018-g1.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2018/groupe1/l_economie2018.pdf)). Tableau comparatif UEMOA/CEMAC/Afrique subsaharienne, termes de l’échange et commerce extérieur. Une page complète ; corrigé rédigé non officiel conservé.
+- **2019, 01-19 G 23 A 20** : [PDF authentique](../documents-externes/economie-l2-2019-g1.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2019/groupe1/l_economie2019.pdf)). Répartition sectorielle de la croissance et de l’emploi au Sénégal ; quatre parties d’économie générale. Une page complète ; corrigé rédigé non officiel conservé.
