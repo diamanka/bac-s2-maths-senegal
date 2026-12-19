@@ -58,6 +58,21 @@ def figure(f):
         assert 2<=len(f['etapes'])<=6,f
         cards=''.join(f'<li><b>{texte(x["titre"])}</b><span>{texte(x["texte"])}</span></li>' for x in f['etapes'])
         return f'<figure class="lc-figure"><h3>{title}</h3><ol class="lc-etapes">{cards}</ol><figcaption>{caption}</figcaption></figure>'
+    if f.get('type')=='tetraedre-f6':
+        svg = """<svg viewBox="0 0 360 245" role="img" aria-label="Tétraèdre de sommet S et base ABC. La hauteur SH, en pointillés, rejoint H à angle droit dans le plan de la base." xmlns="http://www.w3.org/2000/svg">
+<path d="M56 202 L305 202 L222 114 Z" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M56 202 L172 33 L305 202" fill="none" stroke="#1e3a8a" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M172 33 L222 114" fill="none" stroke="#4f79c7" stroke-width="2.4" stroke-dasharray="5 5"/>
+<path d="M172 33 V174" fill="none" stroke="#b74275" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M172 161 H185 V174 H172 M185 174 H201" fill="none" stroke="#b74275" stroke-width="2"/>
+<g fill="#4f79c7"><circle cx="56" cy="202" r="3.5"/><circle cx="305" cy="202" r="3.5"/><circle cx="222" cy="114" r="3.5"/><circle cx="172" cy="33" r="3.5"/></g>
+<circle cx="172" cy="174" r="3.5" fill="#b74275"/>
+<g font-family="system-ui,sans-serif" font-weight="700" font-size="18" fill="#172554">
+<text x="40" y="221">A</text><text x="308" y="221">B</text><text x="232" y="117">C</text><text x="166" y="23">S</text></g>
+<g font-family="system-ui,sans-serif" font-weight="700" font-size="16" fill="#831843">
+<text x="150" y="179">H</text><text x="139" y="132">SH</text></g>
+</svg>"""
+        return f'<figure class="lc-figure"><h3>{title}</h3>{svg}<figcaption>{caption}</figcaption></figure>'
     if f.get('type')=='mediatrices-f6':
         # Repère orthonormé : O=(200,310), une unité vaut 60.
         # A=(-1,0), B=(3,0), C=(1,4) et M=(1,1.5).

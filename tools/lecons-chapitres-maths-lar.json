@@ -1509,6 +1509,69 @@
      "url": "https://officedubac.sn/wp-content/uploads/2025/03/Maths-F6-GP1-2023.pdf#page=1"
     }
    ]
+  },
+  {
+   "id": "hauteur-volume-tetraedre-f6",
+   "titre": "F6 — De l’équation d’un plan au volume d’un tétraèdre",
+   "objectif": "Déterminer un plan à partir de trois points, calculer une hauteur perpendiculaire et utiliser cette hauteur pour calculer un volume.",
+   "series": [
+    "f6"
+   ],
+   "navigation_groupe": "f6",
+   "portee": "Mathématiques, série F6. Cette fiche approfondit des compétences évaluées au premier groupe en 2023 et 2026 ; elle ne décrit pas l’ensemble du programme. Les exemples sont inventés.",
+   "revision": {
+    "prerequis": "Calculer un vecteur à partir de deux points, un produit scalaire et la norme d’un vecteur dans un repère orthonormé.",
+    "au_bac": "L’exercice 2 de 2023 enchaîne plan, distance et volume. En 2026, l’exercice 2 demande aussi de justifier que trois points définissent un plan, de déterminer son équation et de montrer qu’un quatrième point est hors du plan.",
+    "verifier": "Peut-on prendre la longueur d’une arête reliant le sommet à la base comme hauteur ?",
+    "explication": "Seulement si cette arête est perpendiculaire au plan de la base. En général, il faut la distance du sommet à ce plan."
+   },
+   "sections": [
+    {
+     "titre": "1. Trois points définissent-ils un plan ?",
+     "paragraphes": [
+      "Calcule les vecteurs AB et AC. S’ils ne sont pas colinéaires, les trois points A, B et C définissent un plan unique. Une équation s’écrit ax + by + cz + d = 0 avec (a, b, c) non nul. Ce triplet est un vecteur normal au plan.",
+      "Pour proposer un vecteur normal, vérifie que son produit scalaire avec AB et AC est nul. Ensuite, remplace x, y et z par les coordonnées de A pour trouver d. Contrôle l’équation en y substituant B et C."
+     ]
+    },
+    {
+     "titre": "2. Du sommet à la base : trouver la vraie hauteur",
+     "paragraphes": [
+      "Un point S(xₛ ; yₛ ; zₛ) est hors du plan si axₛ + byₛ + czₛ + d ≠ 0. La hauteur du tétraèdre est alors h = |axₛ + byₛ + czₛ + d| / √(a² + b² + c²). Le dénominateur est nécessaire : une équation de plan peut être multipliée par n’importe quel nombre non nul sans changer la distance.",
+      "Pourquoi la formule ? Si H est le projeté de S sur le plan, le vecteur HS est parallèle au vecteur normal. Le produit scalaire du normal avec HS vaut axₛ + byₛ + czₛ + d, puisque H vérifie l’équation. Sa valeur absolue vaut aussi la norme du normal multipliée par HS."
+     ]
+    },
+    {
+     "titre": "3. Exemple travaillé : une base qui n’est pas horizontale",
+     "paragraphes": [
+      "Dans un repère orthonormé en centimètres, A(3 ; 0 ; 0), B(0 ; 3 ; 0) et C(0 ; 0 ; 3) ne sont pas alignés. Leur plan est x + y + z − 3 = 0 : les trois points le vérifient. S(2 ; 2 ; 2) ne le vérifie pas. La hauteur vaut |2 + 2 + 2 − 3| / √3 = √3 cm. Le projeté H(1 ; 1 ; 1) appartient au plan et le vecteur HS a pour coordonnées (1 ; 1 ; 1) : il est bien perpendiculaire au plan. Ici, la hauteur n’est pas une arête latérale.",
+      "Les trois côtés de la base valent 3√2 cm. La base est donc un triangle équilatéral d’aire (√3 / 4) × (3√2)² = 9√3 / 2 cm². Le volume vaut (aire de la base × hauteur) / 3, soit (9√3 / 2 × √3) / 3 = 9/2 cm³."
+     ]
+    },
+    {
+     "titre": "4. Les trois erreurs à éviter",
+     "paragraphes": [
+      "Ne confonds pas hauteur et arête latérale. Ne retire pas la valeur absolue si l’expression du plan est négative. Conserve une seule unité de longueur dans tout le calcul ; une aire s’exprime en unités carrées et un volume en unités cubes.",
+      "Avant d’appliquer la formule, vérifie que la base n’est pas alignée et que S est hors du plan. Si S appartient au plan, la hauteur est nulle et les quatre points ne forment pas un tétraèdre non aplati."
+     ]
+    }
+   ],
+   "figure": {
+    "type": "tetraedre-f6",
+    "titre": "La hauteur relie le sommet à son projeté",
+    "legende": "Le segment SH est perpendiculaire au plan de la base ABC. La hauteur peut aussi tomber en dehors du triangle de base. Schéma en perspective, non à l’échelle."
+   },
+   "exercice": "Dans un repère orthonormé en centimètres, A(0 ; 0 ; 0), B(4 ; 0 ; 0), C(0 ; 3 ; 0) et S(1 ; 1 ; 6). 1. Justifie que ABC définit un plan et trouve une équation. 2. Calcule la hauteur et le volume du tétraèdre. 3. Que devient le volume si S est remplacé par S′(1 ; 1 ; 0) ?",
+   "reponse": "1. AB et AC sont non nuls et dirigés selon deux axes différents ; le plan est z = 0. 2. La hauteur vaut |6| = 6 cm. La base est rectangle en A et son aire est 4 × 3 / 2 = 6 cm². Le volume vaut 6 × 6 / 3 = 12 cm³. 3. S′ est dans le plan de la base : la hauteur et le volume sont nuls.",
+   "references": [
+    {
+     "titre": "Office du Baccalauréat, Mathématiques F6 2023 G1, 2023TF621NA0120, exercice 2, questions 1–3",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/03/Maths-F6-GP1-2023.pdf#page=1"
+    },
+    {
+     "titre": "Office du Baccalauréat, Mathématiques F6 2026 G1, 2026TF621NA0120, exercice 2, questions 1–3",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/06/MATHS_F6-1er-Groupe-2026.pdf#page=1"
+    }
+   ]
   }
  ]
 }
