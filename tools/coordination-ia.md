@@ -1289,8 +1289,16 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Recherche d'officiel refaite : aucun corrigé officiel complet retrouvé pour les 5 sujets (canevas philosophie S 2022 et grilles HG 2022 de Dot = grilles, pas des corrigés rédigés, conservés comme documents officiels à côté).
 - Corrigés rédigés originaux format document logo du site : philosophie S 2022 (22G03NA0129), histoire-géographie 2022 (22G19-20NA0147, L'1/L2/S1/S2), philosophie S 2018 (01 - G 03 A - 18), philosophie S 2021 remplacement (21G03RA0129', session normale toujours manquante), statut Rédigé non vérifié ; SVT L2 2015 (15 G 24 Bis A 01) statut **Partiel** honnête : figure du document 1 tronquée dans la copie consultée, exploitation de documents qualitative sans valeur inventée, parties I et III complètes.
 - Index des corrigés 570 → 575 (Rédigé non vérifié 455 → 459, Partiel 11 → 12). Liste sans corrigé 7 → 2. Cache v605.
+
+### 2026-12-19 (Paris) — Dot, corrigé SVT L2 2015 complété avec le PDF original
+- La correction de Muse pour `15 G 24 Bis A 01` est conservée à la même adresse. L’original publié par #211–#212 fournit les deux courbes complètes, absentes de l’extraction utilisée pour le premier corrigé. Partie II complétée avec les unités, les trois pics et des durées lues approximativement (cycle voisin de 28 jours), sans prétendre connaître la date des règles. Arbre généalogique tracé à partir de la famille exacte ; exclusion du récessif lié à X explicitée. Enoncé officiel intact.
+- Statut : **Rédigé non vérifié** (non officiel, pas de relecture par un enseignant documentée). Index : 575 corrigés, rédigés non vérifiés 459 → 460, partiels 12 → 11. Aucun autre sujet ou corrigé retouché. Lien source SVT L2 : toujours traité ; désormais corrigé rédigé disponible.
+
+### 2026-12-19 (Paris) — Dot, corrigés rédigés communs 2022 visibles dans les séries imprimées
+- Lien vers le corrigé rédigé par Muse de philosophie S `22G03NA0129` repris en S1A–S2A, S3, S4 et S5 ; le canevas officiel reste distinct et n’est pas attribué à S3.
+- Même opération en histoire-géographie `22G19-20NA0147` pour LA, S2A et S4–S5. Le regroupement S1A–S2A indique toujours S2A seulement pour cette épreuve. Les deux corrigés et les grilles ne sont ni copiés ni réécrits. Les questions et les en-têtes concordent avec les PDF exacts déjà publics. Aucun changement de compte de sujets ou de corrigés.
 ### 2026-12-19 (Paris) — Muse, corrigés des sujets sans corrigé, lot L-AR, liste à 0
 - Recherche d'officiel refaite (codes exacts, recherche en arabe pour la philosophie) : aucun corrigé officiel retrouvé pour les 2 sujets L-AR.
 - Corrigés rédigés originaux en français, réserve de langue signalée (épreuves en arabe), format document logo du site, statut Rédigé non vérifié : philosophie L-AR 2022 2e groupe (22G43NB0152, Hume) et mathématiques L-AR 2018 2e groupe (02-G39B-18, calculs vérifiés ; 3e égalité de l'exercice 1 fausse telle qu'imprimée, traitée honnêtement avec égalité corrigée).
-- Index des corrigés 575 → 577 (Rédigé non vérifié 459 → 461). **Liste des sujets sans corrigé : 2 → 0.** Cache v606.
+- Index des corrigés 575 → 577 (Rédigé non vérifié 460 → 462, SVT L2 2015 complétée par Dot en PR #215). **Liste des sujets sans corrigé : 2 → 0.** Cache v608.
 - Suite proposée : vérification des corrigés non vérifiés (file 2025 puis 2024), chasse 1er groupe restante (79 cases, pistes compilations 2021/2022 et app), ou fiches d'une autre matière.
