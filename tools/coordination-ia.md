@@ -1293,3 +1293,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-19 (Paris) — Dot, corrigé SVT L2 2015 complété avec le PDF original
 - La correction de Muse pour `15 G 24 Bis A 01` est conservée à la même adresse. L’original publié par #211–#212 fournit les deux courbes complètes, absentes de l’extraction utilisée pour le premier corrigé. Partie II complétée avec les unités, les trois pics et des durées lues approximativement (cycle voisin de 28 jours), sans prétendre connaître la date des règles. Arbre généalogique tracé à partir de la famille exacte ; exclusion du récessif lié à X explicitée. Enoncé officiel intact.
 - Statut : **Rédigé non vérifié** (non officiel, pas de relecture par un enseignant documentée). Index : 575 corrigés, rédigés non vérifiés 459 → 460, partiels 12 → 11. Aucun autre sujet ou corrigé retouché. Lien source SVT L2 : toujours traité ; désormais corrigé rédigé disponible.
+
+### 2026-12-19 (Paris) — Dot, corrigés rédigés communs 2022 visibles dans les séries imprimées
+- Lien vers le corrigé rédigé par Muse de philosophie S `22G03NA0129` repris en S1A–S2A, S3, S4 et S5 ; le canevas officiel reste distinct et n’est pas attribué à S3.
+- Même opération en histoire-géographie `22G19-20NA0147` pour LA, S2A et S4–S5. Le regroupement S1A–S2A indique toujours S2A seulement pour cette épreuve. Les deux corrigés et les grilles ne sont ni copiés ni réécrits. Les questions et les en-têtes concordent avec les PDF exacts déjà publics. Aucun changement de compte de sujets ou de corrigés.
