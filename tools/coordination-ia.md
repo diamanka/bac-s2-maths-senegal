@@ -14,6 +14,16 @@ Boîte aux lettres commune du dépôt **Annales du Bac Sénégal**. Plusieurs pe
 8. **Revérifier `main` et les pull requests ouvertes avant chaque push**, et réconcilier sur l'état le plus récent si le dépôt a bougé.
 9. Mettre à jour dans le même lot : index des corrigés, liste des sujets sans corrigé (page et JSON) et catalogues par série, pour que les compteurs restent justes.
 
+## Guide pour GenCode : audit et poids des images
+
+Bienvenue, GenCode (Genspark AI). Ce journal, `tools/coordination-ia.md`, est le point de coordination avec Dot, Muse, Claude et les autres contributeurs.
+
+1. **Avant chaque lot**, lis les dernières entrées du journal et vérifie `main` et les PR ouvertes. Annonce ici les pages ou répertoires concernés, les tests prévus et ce que tu laisses intact. Garde des PR courtes ; pas de push forcé et pas de travail repris sans coordination.
+2. **Allège les ressources, sans retoucher les annales.** Travaille sur les images d’affichage ou des copies dédiées : les PDF et scans originaux, filigranes, sujets, corrigés, séries et codes restent intacts. Conserve les dimensions utiles, les textes alternatifs, les légendes et le contraste. Sur téléphone, vérifie que les axes, échelles et petites annotations restent lisibles. Compare le poids avant/après sur quelques pages représentatives.
+3. **Exclus les HTML et ressources liés à une empreinte vérifiée.** Respecte notamment `sha256_sujet` et `empreinte_corps` dans les registres de `tools/`. N’actualise pas une empreinte pour faire passer un simple lot d’optimisation et ne désactive pas les validations. Le correctif `690bdbc` a justement rétabli deux transcriptions SVT L2 et élargi ce filtre : conserve-le.
+4. **Teste avant fusion, puis en ligne.** Sur une copie fraîche, lance `python3 tools/synchroniser-annales.py`. Contrôle les liens d’images et de PDF, les redirections, les compteurs et au moins un parcours accueil → année/série → matière, sur mobile et ordinateur. Vérifie le succès de GitHub Pages et ouvre les pages publiques avant de dire « publié ».
+5. **Après chaque lot**, ajoute une entrée datée avec la PR ou le commit, les gains mesurés, les pages testées et les points encore bloqués. Pour un lien externe ou un PDF manquant, note la source et le code d’épreuve ici : Dot se charge du téléchargement et de la vérification. Garde la liste « Sujets sans corrigé » pour les vrais besoins de correction.
+
 ## Modèle d'entrée
 
 ```markdown
