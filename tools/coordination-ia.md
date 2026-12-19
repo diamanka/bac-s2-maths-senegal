@@ -1140,3 +1140,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de philosophie S, 2014, 2016, 2017, 2019 (2e groupe) et 2018 (1er groupe)
 - Platon (Ménon, Apologie) et les trois sujets de 2018. Liste sans corrigé : 39. Cache v580. Prochains : philosophie L (Rousseau, Descartes), puis français, maths, économie.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de philosophie L, 2e groupe 2006, 2010, 2012
+- Descartes (2006), Rousseau (2010 : droit du plus fort ; 2012 : premières sociétés). Reste en philosophie : 2022 série L-AR (sujet en arabe, Hume), non traité. Liste sans corrigé : 36. Cache v581. Prochains : français (S1, L1, LA, L-AR), maths, économie L2.
