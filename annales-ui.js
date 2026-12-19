@@ -67,14 +67,18 @@
     state.observer?.disconnect();
     state.frameObserver?.disconnect();
     state.task?.destroy().catch(() => {});
-    reader.querySelector('.ann-render').replaceChildren();
+    reader.querySelector('.ann-render')?.replaceChildren();
     delete reader.dataset.open;
+  }
+
+  function zoneRendu(reader) {
+    return reader.querySelector('.ann-render') ?? reader.appendChild(Object.assign(document.createElement('div'), {className:'ann-render'}));
   }
 
   async function render(reader) {
     if (states.has(reader) || !visible(reader)) return;
     const link = reader.querySelector('a');
-    const view = reader.querySelector('.ann-render');
+    const view = zoneRendu(reader);
     const title = link.textContent;
     const state = {};
     active.add(reader);
@@ -208,6 +212,12 @@
     if (!box.matches?.('.ann-card,.ann-correction')) return;
     if (box.open && box.matches('.ann-card')) {
       for (const other of box.parentElement.querySelectorAll('.ann-card[open]')) if (other !== box) other.open = false;
+      const docs = box.querySelector(':scope > .ann-docs');
+      if (docs && !docs.querySelector('.ann-close')) {
+        const bouton = document.createElement('button');
+        bouton.type = 'button'; bouton.className = 'ann-close'; bouton.textContent = '← Retour aux épreuves';
+        docs.append(bouton);
+      }
     }
     if (!box.open) {
       for (const reader of box.querySelectorAll('.ann-reader')) clear(reader);

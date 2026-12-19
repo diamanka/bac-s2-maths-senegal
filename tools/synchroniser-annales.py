@@ -1206,7 +1206,7 @@ def main():
         return p+('?' + u.query if u.query else '')+('#'+u.fragment if u.fragment else '')
 
     def assets(page):
-        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=319")}"><script defer src="{url(page,"annales-ui.js?v=320")}"></script>'
+        return f'<link rel="stylesheet" href="{url(page,"annales-ui.css?v=319")}"><script defer src="{url(page,"annales-ui.js?v=321")}"></script>'
 
     def with_assets(page,h):
         h=re.sub(r'<link rel="stylesheet" href="[^"]*annales-ui\.css(?:\?[^\"]*)?"><script defer src="[^"]*annales-ui\.js(?:\?[^\"]*)?"></script>',lambda _:assets(page),h,count=1)
@@ -1433,7 +1433,7 @@ def main():
                           else 'Marque de numérisation retirée dans la marge. ')
                 source=('<p class="ann-note">Copie de lecture. '+credit+
                         f'<a href="{escape(url(page,original))}">Voir le scan original</a></p>')
-            return f'<div class="ann-reader" data-kind="{kind}"'+(' data-auto' if auto else '')+extra+'>'+a+source+'<div class="ann-render"></div></div>'
+            return f'<div class="ann-reader" data-kind="{kind}"'+(' data-auto' if auto else '')+extra+'>'+a+source+'</div>'
         def visible_entries(entries):
             # Regrouper les documents sans déduire de nouveaux appariements.
             archived={(e['y'],e['g']):e.copy() for e in entries if e.get('scan')}
@@ -1518,7 +1518,7 @@ def main():
                 elif subject and variants[key]>1:
                     ordinal[key]+=1
                     group_label+=f'<small class="ann-meta">Sujet {ordinal[key]}</small>'
-                rows.append(f'<details class="ann-card" data-g="{e["g"]}"'+('' if visible else ' hidden')+f'><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small>{group_label}</summary><div class="ann-docs">'+''.join(links)+'<button type="button" class="ann-close">← Retour aux épreuves</button></div></details>')
+                rows.append(f'<details class="ann-card" data-g="{e["g"]}"'+('' if visible else ' hidden')+f'><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small>{group_label}</summary><div class="ann-docs">'+''.join(links)+'</div></details>')
             ttl='' if maths else '<h2>'+escape(matlabel(m)+(f' · {label(s)}' if annual else ''))+'</h2>'
             ident=f' id="{escape(s+"-"+m if annual else m)}"'
             fiches_lien=''
