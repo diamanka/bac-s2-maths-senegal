@@ -89,6 +89,8 @@ et externes d'abord.
 
 | 2026-12-19 | Vérification 2025, lot arabe/philosophie/civilisation : études islamiques L-AR g1/g2/remplacement, littérature arabe g1 (L-AR et LA-S1A-S2A) et g2 (2 épreuves), philosophie L-AR g1/remplacement/2e groupe remplacement, philosophie S 2e groupe et remplacement, civilisation S1A-S2A | Contrôle complet en 4 points depuis les énoncés, résumés mesurés, littérature g2 confrontée aux réponses annexées aux PDF | **14 lignes promues Rédigé vérifié** (60 → 75 avec la ligne s1/philosophie du remplacement S ajoutée, index 577 → 578, non vérifiés 462 → 448). Corrections : versets البقرة ٢٦٤–٢٦٦ vocalisés insérés et سبب النزول corrigé (EI g2), citation d'al-Shāfiʿī, résumé littérature L-AR porté au tiers, nom chiffré de la mère corrigé, جناس Abū Tammām corrigé, وكالة complétée, barèmes /20 ajoutés partout, liens externes retirés, libellés d'index « 1/2 · remplacement » au lieu de groupes 3/4. Restent 2025 non vérifiés : maths S1 g2 (scan), SVT S2 remplacement et SVT S1 g1 (esquisses PDF) — réécriture HTML à faire, erreurs au journal du 16/12 toujours présentes |
 
+| 2026-12-19 | Vérification 2025, lot sciences : maths S1 2e groupe (2025GS21NB0124), SVT S1 1er groupe (2025GS25NA0125), SVT S2 remplacement (2025GS28RA0134) | Réécriture HTML complète des 3 corrigés, recalculs maths indépendants, barèmes repris question par question | **3 lignes promues Rédigé vérifié** (75 → 78, non vérifiés 448 → 445, index 578). Maths : tracé et tableau de variations ajoutés, f′(0)=0 démontré. SVT S1 : ex.1 Q1 corrigée, bétatrophine pour le type 2 seulement. SVT S2 : barème 18,25 → 20, causalité aménorrhée remise dans le bon sens, Q4b ramenée à ce que montrent les documents, communication ajoutée. Les PDF/scans d'origine restent hébergés comme esquisses, l'index pointe vers les pages HTML. **File 2025 terminée**, suite file 2024 |
+
 ## À faire ensuite
 
 - Compléter puis promouvoir : scans maths S1 2025 et 2024 (2e groupe)
@@ -97,7 +99,7 @@ et externes d'abord.
   (`maths/s2/2024_g2_corrige.pdf`, `maths/s1/2025_g1_sujet.pdf`,
   `maths/s1a-s2a/2024_g1_sujet.pdf`) en mettant à jour les références.
 - Corriger ou réécrire en HTML les 6 esquisses SVT 2024–2025 restées non vérifiées (erreurs au journal), puis les promouvoir. Vérifier les PDF physique des catalogues non encore étiquetés (2025/2024 1ers groupes notamment). Dédupliquer `physique/s1/2024_rempl_corrige.pdf` et renommer les PDF SVT au nom trompeur listés au journal.
-- Continuer la file des non vérifiés par années décroissantes (2026 terminé le 17/12/2026 ; 2025 : lot arabe/philosophie/civilisation promu le 19/12/2026, restent maths S1 g2 et les 2 esquisses SVT à réécrire en HTML). Inventaire du 17/12/2026 : 2024:27, 2023:9, 2022:8, 2021:17, 2020:8, 2019:8, 2018:10, 2017:12, 2016:11, 2015:5, 2014:11, 2013:12, 2012:16, 2011:11, 2010:20, 2009:13, 2008:13, 2007:5, 2006:9.
+- Continuer la file des non vérifiés par années décroissantes (2026 terminé le 17/12/2026 ; 2025 terminé le 19/12/2026). Inventaire du 17/12/2026 : 2024:27, 2023:9, 2022:8, 2021:17, 2020:8, 2019:8, 2018:10, 2017:12, 2016:11, 2015:5, 2014:11, 2013:12, 2012:16, 2011:11, 2010:20, 2009:13, 2008:13, 2007:5, 2006:9.
 - Confirmer visuellement les figures SVT L2 2026 et le passage souligné HG 2024 remplacement.
 - Généraliser badge de statut + « Signaler une erreur » à toutes les pages
   de corrigés (aujourd'hui : index + 3 corrigés récents à titre de modèle).
