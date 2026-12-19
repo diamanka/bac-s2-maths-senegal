@@ -58,6 +58,20 @@ def figure(f):
         assert 2<=len(f['etapes'])<=6,f
         cards=''.join(f'<li><b>{texte(x["titre"])}</b><span>{texte(x["texte"])}</span></li>' for x in f['etapes'])
         return f'<figure class="lc-figure"><h3>{title}</h3><ol class="lc-etapes">{cards}</ol><figcaption>{caption}</figcaption></figure>'
+    if f.get('type')=='mediatrices-f6':
+        # Repère orthonormé : O=(200,310), une unité vaut 60.
+        # A=(-1,0), B=(3,0), C=(1,4) et M=(1,1.5).
+        return f'''<figure class="lc-figure"><h3>{title}</h3>
+<svg viewBox="0 0 520 405" role="img" aria-label="Dans le repère, A est en moins un, zéro, B en trois, zéro et C en un, quatre. Les médiatrices de AB et AC se coupent en M, de coordonnées un et un virgule cinq. Le cercle de centre M passe par A, B et C." xmlns="http://www.w3.org/2000/svg">
+<path class="lc-gridline" d="M56 310H459m-259 67V58" />
+<text x="468" y="316">x</text><text x="193" y="53">y</text><text x="188" y="331">O</text>
+<circle class="lc-axis" style="fill:none" cx="260" cy="220" r="150"/>
+<path class="lc-axis" style="fill:none" d="M140 310L380 310 260 70Z"/>
+<path class="lc-dash" style="fill:none" d="M260 47V376 M108 144L426 303"/>
+<circle class="lc-point" cx="140" cy="310" r="5"/><circle class="lc-point" cx="380" cy="310" r="5"/><circle class="lc-point" cx="260" cy="70" r="5"/><circle class="lc-point-alt" cx="260" cy="220" r="6"/>
+<text x="126" y="332" text-anchor="end">A</text><text x="392" y="329">B</text><text x="272" y="74">C</text><text x="274" y="218">M</text>
+<text x="270" y="40">Médiatrice de [AB]</text><text x="86" y="111" text-anchor="middle">Médiatrice</text><text x="86" y="132" text-anchor="middle">de [AC]</text>
+</svg><figcaption>{caption}</figcaption></figure>'''
     if f.get('type')=='triangle':
         p,q=f['p'],f['q']
         assert all(isinstance(v,(int,float)) and math.isfinite(v) and v>0 for v in (p,q)),f

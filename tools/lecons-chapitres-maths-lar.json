@@ -1446,6 +1446,65 @@
     }
    ],
    "navigation_groupe": "steg"
+  },
+  {
+   "id": "point-equidistant-f6",
+   "titre": "F6 — Trouver un point équidistant de trois points",
+   "objectif": "Passer des affixes aux coordonnées, déterminer le centre du cercle passant par trois points et vérifier la position trouvée.",
+   "series": [
+    "f6"
+   ],
+   "navigation_groupe": "f6",
+   "portee": "Mathématiques, série F6. Cette leçon approfondit une compétence évaluée à l’épreuve du premier groupe 2026 ; elle ne décrit pas l’ensemble du programme. Les données d’entraînement sont inventées.",
+   "revision": {
+    "prerequis": "Lire les parties réelle et imaginaire d’une affixe, calculer une distance dans un repère orthonormé et résoudre un système de deux équations du premier degré.",
+    "au_bac": "L’exercice 1 de 2026 demande de déterminer une affixe à égale distance de trois positions. Après avoir établi leurs coordonnées, écris deux égalités de distance indépendantes.",
+    "verifier": "Pourquoi peut-on remplacer MA = MB par MA² = MB² ?",
+    "explication": "Les distances sont positives ou nulles. Deux nombres non négatifs sont égaux si et seulement si leurs carrés sont égaux."
+   },
+   "sections": [
+    {
+     "titre": "1. Traduire la distance à partir d’une affixe",
+     "paragraphes": [
+      "L’affixe a = xₐ + iyₐ représente A(xₐ ; yₐ). Si M a pour affixe z = x + iy, alors MA = |z − a| et MA² = (x − xₐ)² + (y − yₐ)². La différence z − a représente le déplacement d’A vers M ; le module en donne la longueur.",
+      "Équidistant de A, B et C signifie MA = MB = MC. Deux égalités suffisent, par exemple MA² = MB² et MA² = MC². Ne fais pas la moyenne des trois affixes : elle donne le centre de gravité du triangle, qui n’est pas généralement à égale distance de ses sommets."
+     ]
+    },
+    {
+     "titre": "2. Écrire deux médiatrices ou deux équations",
+     "paragraphes": [
+      "La médiatrice de [AB] est l’ensemble des points à égale distance de A et B. Elle passe par le milieu du segment et lui est perpendiculaire. L’intersection avec la médiatrice de [AC] est aussi à égale distance de B et C. C’est le centre du cercle qui passe par les trois points.",
+      "En calcul, développe MA² = MB² : les termes x² et y² apparaissent des deux côtés et s’annulent. Il reste 2(xᵦ − xₐ)x + 2(yᵦ − yₐ)y = xᵦ² + yᵦ² − xₐ² − yₐ². Écris la seconde équation en remplaçant B par C, puis résous le système."
+     ]
+    },
+    {
+     "titre": "3. Exemple travaillé : retrouver les coordonnées et le rayon",
+     "paragraphes": [
+      "Soit A(−1 ; 0), B(3 ; 0) et C(1 ; 4). [AB] est horizontal et son milieu est (1 ; 0), donc sa médiatrice est la droite x = 1. Sur cette droite, MA² = 4 + y² et MC² = (y − 4)². L’égalité donne 4 + y² = y² − 8y + 16, soit 8y = 12. On obtient M(1 ; 1,5), d’affixe 1 + 1,5i.",
+      "Vérification : MA² = MB² = 4 + 2,25 = 6,25 et MC² = (1,5 − 4)² = 6,25. Les trois distances valent 2,5 unités. Si une distance diffère lors de la vérification, reprends la mise en équation ou les signes lors du développement."
+     ]
+    },
+    {
+     "titre": "4. Reconnaître les cas particuliers",
+     "paragraphes": [
+      "Si les trois points sont distincts et non alignés, les médiatrices se coupent en un point unique. Pour trois points distincts alignés, les médiatrices de [AB] et [AC] sont parallèles et distinctes : aucune position ne convient. Si deux points coïncident et le troisième est distinct, il ne reste qu’une seule condition : toute la médiatrice convient. Si les trois points coïncident, tout point du plan convient.",
+      "Le centre n’est pas toujours à l’intérieur du triangle. Ne rejette pas une solution pour cette seule raison. En revanche, si le problème impose une zone autorisée, vérifie cette contrainte séparément."
+     ]
+    }
+   ],
+   "figure": {
+    "type": "mediatrices-f6",
+    "titre": "L’intersection des deux médiatrices",
+    "legende": "M(1 ; 1,5) est l’intersection des médiatrices en pointillés. Le cercle de centre M et de rayon 2,5 unités passe par A, B et C. Les deux axes ont la même échelle."
+   },
+   "exercice": "On donne A d’affixe 0, B d’affixe 4 + 2i et C d’affixe 2 + 6i. 1. Écris les coordonnées de B et C et justifie que A, B et C ne sont pas alignés. 2. Pour M(x ; y), simplifie MA² = MB² et MA² = MC². 3. Donne l’affixe de M et vérifie les trois distances. 4. Si on remplace C par C′(8 ; 4), existe-t-il encore un point équidistant ?",
+   "reponse": "1. B(4 ; 2) et C(2 ; 6). Leurs vecteurs depuis A ne sont pas proportionnels : si la première coordonnée était divisée par 2, la seconde deviendrait 1, et non 6. 2. Avec B : 8x + 4y = 20, soit 2x + y = 5 ; avec C : 4x + 12y = 40, soit x + 3y = 10. 3. On obtient x = 1 et y = 3, donc z = 1 + 3i. Les trois carrés valent respectivement 1 + 9, 9 + 1 et 1 + 9, soit 10. Le rayon est √10. 4. Le vecteur AC′ est le double du vecteur AB : les trois points distincts sont alignés. Les médiatrices n’ont pas d’intersection.",
+   "references": [
+    {
+     "titre": "Office du Baccalauréat, Mathématiques F6, premier groupe 2026, 2026TF621NA0120, exercice 1, questions 3–4",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/06/MATHS_F6-1er-Groupe-2026.pdf#page=1"
+    }
+   ]
   }
  ]
 }
