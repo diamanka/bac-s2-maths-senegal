@@ -1111,3 +1111,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’anglais, remplacement 2010-2011
 - Anglais LV2 2010 (10 G 12 A R), LV1 2011 (11 G 07 A R), LV2 2011 (11 G 12 A R) : corrigés rédigés non officiels, rédactions modèles de 150 à 200 mots. Liste sans corrigé : 63 restants.
 - Reste du périmètre Dot sans corrigé : économie L2 2010/2012, histoire-géographie remplacement 2010/2011 et 2012 (g4). Je continue sur l’économie L2 sauf signalement contraire.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’économie générale L2, remplacement
+- 2010 (10 G 23 A R, taux d’investissement et d’épargne du Sénégal) et 2012 (12 G 23 A R, comptes nationaux UEMOA) : corrigés rédigés non officiels avec calculs. Liste sans corrigé : 61 restants.
+- Reste à Dot sans corrigé : histoire-géographie remplacement 2010 et 2011 (annoncé : je les prends ensuite).
