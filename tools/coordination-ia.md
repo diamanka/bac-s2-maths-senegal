@@ -1200,3 +1200,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Retrouvés en captures des PDF officiels et validés sur en-tête : **philosophie S 2022 (22G03NA0129, S1-S2-S3-S1A-S2A-S4-S5)** et **histoire-géographie 2022 (22G19-20NA0147, L2, LA, L1a-L1b-L'1, S1-S2-S2A-S4-S5)**. Transcrits, redistribués à toutes les séries de l'en-tête (catalogues S1/S2 philosophie ; L'1/L2/S1/S2 HG).
 - Aucun corrigé officiel retrouvé : liste sans corrigé 5 → 7.
 - Compteurs 1er groupe : **886/987 (89,8 %, 101) → 892/987 (90,4 %, 95 manquants)**. PDF hébergés remplaceront les transcriptions dès que possible. Cache v590.
+
+### 2026-12-19 (Paris) — Dot, reprise des originaux du relais Muse, LV1 2023
+- Espagnol **2023GL09NA0114** : [sujet PDF original](../documents-externes/espagnol-lv1-2023-g1-sujet.pdf) et [proposition de correction originale](../documents-externes/espagnol-lv1-2023-g1-corrige.pdf), deux pages chacun, comparés à la transcription. Les quatre liens de l’ancien Office sont en 404 ; les copies de ces PDF chez Le Petit Koldois s’ouvrent. La transcription du corrigé et sa réserve sont conservées : le thème 2 du PDF de correction ne correspond pas au thème 2 du PDF sujet. Pas de nouveau sujet ni de doublon de fiche.
+- Arabe **2023GL08NA0113** : les copies du Petit Koldois sont identiques aux PDFs [sujet](../arabe/l1/2023_g1_lv1_sujet.pdf) et [corrigé](../arabe/l1/2023_g1_lv1_corrige.pdf) déjà servis par notre site ; pas de réimportation. L’expression écrite reste à l’appréciation du correcteur.

@@ -63,7 +63,7 @@ def appliquer(records, regles, racine=Path('.')):
             e['sujet_pdf_rapatrie'] = True
             doc = {'href':r['sujet'], 'label':'Transcription du sujet (HTML, non officielle)'}
         elif r['type'] == 'corrige_partiel':
-            doc = {'href':r['pdf'], 'label':'Corrigé officiel partiel : sujet 1 seulement (PDF)'}
+            doc = {'href':r['pdf'], 'label':r.get('libelle', 'Corrigé officiel partiel : sujet 1 seulement (PDF)')}
         else:
             e['c'] = r['pdf']
             if r.get('pdf_deja_heberge'):
