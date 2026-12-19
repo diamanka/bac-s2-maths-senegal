@@ -1,17 +1,31 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal">
+<meta charset="utf-8">
+<script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}})()</script>
+<meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Annales du Bac Sénégal — toutes séries, 1997–2026</title>
-<meta name="description" content="Annales corrigées du baccalauréat sénégalais : sujets officiels de 1997 à 2026, corrigés officiels et rédigés, fiches de révision et exercices, toutes séries (S1, S2, L1, L2, LA, techniques). Recherche par série, matière et année.">
+<meta name="description" content="Annales corrigées du bac sénégalais, toutes séries : sujets officiels de 1997 à 2026, corrigés, fiches de révision et exercices par chapitre.">
+<link rel="canonical" href="https://diamanka.github.io/bac-s2-maths-senegal/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Annales Bac Sénégal">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Annales du Bac Sénégal — toutes séries, 1997–2026">
+<meta property="og:description" content="Sujets officiels de 1997 à 2026, corrigés, fiches de révision et exercices par chapitre : annales du bac sénégalais, toutes séries.">
+<meta property="og:url" content="https://diamanka.github.io/bac-s2-maths-senegal/">
+<meta property="og:image" content="https://diamanka.github.io/bac-s2-maths-senegal/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Annales du Bac Sénégal — toutes séries, 1997–2026">
+<meta name="twitter:description" content="Sujets officiels de 1997 à 2026, corrigés, fiches de révision et exercices par chapitre : annales du bac sénégalais, toutes séries.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta name="theme-color" content="#f2f8fc">
+<meta name="theme-color" content="#f2f8fc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101822" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* ---------- Jetons : primitifs -> sémantiques -> composants ---------- */
 :root{
@@ -33,6 +47,7 @@
   --blue:#8fb3ff; --blue-2:#a8c6ff; --blue-tint:#182233;
   --accent-ink:#16212e;
   --grid-line:rgba(232,240,247,.05);
+  color-scheme:dark;
 }
 /* ---------- Base ---------- */
 *{box-sizing:border-box;margin:0;padding:0}
@@ -70,7 +85,7 @@ header.site::after{
   background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%);
 }
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
-.brand{display:flex;align-items:baseline;gap:10px;font-weight:700;font-size:1.05rem}
+.brand{display:flex;align-items:baseline;gap:10px;font-weight:600;font-size:1.05rem}
 .brand .sq{width:11px;height:11px;background:var(--signal);display:inline-block;transform:translateY(1px)}
 nav.top{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
 nav.top a,nav.top button.theme{
@@ -85,7 +100,7 @@ nav.top button.theme svg{display:inline-block;vertical-align:-2px;margin-right:6
 .kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2)}
 .kicker b{color:var(--signal);font-weight:600}
 .hero h1{font-size:clamp(2.1rem,5.6vw,3.6rem);max-width:16ch;margin:.5em 0 .35em}
-.hero h1 em{font-style:italic;font-weight:500}
+.hero h1 em{font-style:italic;font-weight:400}
 .hero p.lede{max-width:58ch;color:var(--ink-2);font-size:1.05rem}
 /* ---------- Recherche ---------- */
 .search{margin-top:34px;max-width:640px}
@@ -97,7 +112,7 @@ nav.top button.theme svg{display:inline-block;vertical-align:-2px;margin-right:6
   font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:1rem;letter-spacing:.02em;
 }
 .search input::placeholder{color:var(--ink-2)}
-.search input:focus{outline:none}
+.search input:focus:not(:focus-visible){outline:none}
 .search button{
   font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;
   background:var(--blue);color:#fff;border:0;border-radius:var(--radius);padding:10px 18px;
@@ -115,13 +130,16 @@ nav.top button.theme svg{display:inline-block;vertical-align:-2px;margin-right:6
 .results{margin-top:22px;max-width:640px;display:none}
 .results.open{display:block}
 .results .count{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:6px}
-.rrow{display:flex;align-items:baseline;gap:10px;padding:10px 2px;border-radius:4px;transition:background .15s ease}
+.rrow{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:10px 2px;border-radius:4px;transition:background .15s ease}
 .rrow:hover{background:var(--accent)}
 .rrow:hover .rt::before{content:"> ";color:var(--signal);font-family:"IBM Plex Mono",ui-monospace,monospace}
-.rrow .rt{font-weight:600;white-space:nowrap}
+.rrow .rt{font-weight:600}
 .rrow .dots{flex:1;border-bottom:1px dotted var(--ink-2);transform:translateY(-5px);min-width:16px}
-.rrow .ry{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.8rem;color:var(--ink-2);white-space:nowrap}
+.rrow .ry{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.8rem;color:var(--ink-2)}
 .results .empty{padding:12px 2px;color:var(--ink-2);font-style:italic}
+.results .more{margin-top:12px}
+.results .more a{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--blue-2);text-decoration:underline;text-underline-offset:3px}
+.results .more a:hover{color:var(--signal)}
 /* ---------- Statistiques ---------- */
 .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:44px;border-top:1px solid var(--line);padding-top:18px}
 .stats div{display:flex;flex-direction:column}
@@ -131,6 +149,8 @@ nav.top button.theme svg{display:inline-block;vertical-align:-2px;margin-right:6
 section.block{padding:56px 0}
 section[id],main [id]{scroll-margin-top:84px}
 .hint2{color:var(--ink-2);font-size:.95rem;max-width:62ch;margin-bottom:4px}
+.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:600;font-size:.95rem;margin:4px 8px 12px 0;box-shadow:0 2px 6px rgba(20,30,60,.18);transition:background .15s ease}
+.back:hover{background:#1b3a6b}
 .cta{
   display:inline-flex;align-items:center;gap:8px;margin-top:22px;
   font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600;
@@ -197,13 +217,14 @@ footer a:hover{text-decoration-color:var(--signal)}
 
 @media (max-width:600px){body{overflow-x:hidden}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Annales Bac Sénégal","alternateName":"Annales du Bac Sénégal","url":"https://diamanka.github.io/bac-s2-maths-senegal/","description":"Annales corrigées du bac sénégalais, toutes séries : sujets officiels de 1997 à 2026, corrigés, fiches de révision et exercices par chapitre.","inLanguage":"fr","author":{"@type":"Person","name":"Ousmane Diamanka"},"potentialAction":{"@type":"SearchAction","target":"https://diamanka.github.io/bac-s2-maths-senegal/recherche/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 </head>
 <body>
 
 <header class="site">
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="Annales du Bac Sénégal — accueil">
-      <img src="logo.png" alt="" width="34" height="34" style="border-radius:8px;vertical-align:middle;margin-right:8px">Annales<span style="font-weight:400">· Bac Sénégal</span>
+      <img src="logo-96.webp" alt="" width="34" height="34" style="border-radius:8px;vertical-align:middle;margin-right:8px">Annales<span style="font-weight:400">· Bac Sénégal</span>
     </a>
     <nav class="top" aria-label="Navigation principale">
       <a href="#series">Séries</a>
@@ -247,10 +268,11 @@ footer a:hover{text-decoration-color:var(--signal)}
       <div class="results" id="results" aria-live="polite">
         <p class="count" id="resCount"></p>
         <div id="resList"></div>
+        <p class="more"><a id="moreLink" href="recherche/">Recherche complète : fiches, exercices, corrigés <span aria-hidden="true">→</span></a></p>
       </div>
     </div>
 
-    <div class="stats" aria-label="Le site en chiffres">
+    <div class="stats" role="group" aria-label="Le site en chiffres">
       <div><b>1997–2026</b><span>30 sessions d'annales</span></div>
       <div><b>13</b><span>séries générales et techniques</span></div>
       <div><b>20</b><span>matières couvertes</span></div>
@@ -352,66 +374,161 @@ footer a:hover{text-decoration-color:var(--signal)}
 /* ---------- Données réelles (extrait du dépôt) ---------- */
 const BASE="";
 const INDEX=[
+ {s:"S2",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"s2/anglais/"},
+ {s:"S2",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"s2/francais/"},
+ {s:"S2",m:"Histoire-géographie",y0:2007,y1:2026,note:"Sujets officiels",u:"s2/histoire-geographie/"},
  {s:"S2",m:"Mathématiques",y0:1997,y1:2026,note:"Sujets + corrigés · fiches · exercices",u:"s2/maths/"},
+ {s:"S2",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"s2/philosophie/"},
  {s:"S2",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets + corrigés officiels",u:"s2/physique/"},
  {s:"S2",m:"SVT",y0:2006,y1:2026,note:"Sujets + corrigés officiels",u:"s2/svt/"},
- {s:"S2",m:"Français",y0:2010,y1:2026,note:"Sujets officiels",u:"s2/francais/"},
- {s:"S2",m:"Anglais",y0:2008,y1:2026,note:"Sujets officiels",u:"s2/anglais/"},
- {s:"S2",m:"Philosophie",y0:2024,y1:2025,note:"Sujets officiels",u:"s2/philosophie/"},
- {s:"S2",m:"Histoire-Géographie",y0:2024,y1:2026,note:"Sujets officiels",u:"s2/histoire-geographie/"},
+ {s:"S1",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"s1/anglais/"},
+ {s:"S1",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"s1/francais/"},
+ {s:"S1",m:"Histoire-géographie",y0:2007,y1:2026,note:"Sujets officiels",u:"s1/histoire-geographie/"},
+ {s:"S1",m:"Italien",y0:2023,y1:2023,note:"Sujets officiels",u:"annales-par-serie/s1/italien/"},
  {s:"S1",m:"Mathématiques",y0:2006,y1:2026,note:"Sujets + corrigés",u:"s1/maths/"},
+ {s:"S1",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"s1/philosophie/"},
+ {s:"S1",m:"Portugais",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1/portugais/"},
  {s:"S1",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets + corrigés",u:"s1/physique/"},
  {s:"S1",m:"SVT",y0:2006,y1:2026,note:"Sujets + corrigés",u:"s1/svt/"},
- {s:"S1",m:"Français",y0:2008,y1:2026,note:"Sujets officiels",u:"s1/francais/"},
- {s:"S1",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"s1/anglais/"},
- {s:"S1",m:"Philosophie",y0:2024,y1:2026,note:"Sujets officiels",u:"s1/philosophie/"},
- {s:"S1",m:"Histoire-Géographie",y0:2024,y1:2026,note:"Sujets officiels",u:"s1/histoire-geographie/"},
+ {s:"S1A·S2A",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/anglais/"},
+ {s:"S1A·S2A",m:"Arabe",y0:2021,y1:2021,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/arabe/"},
+ {s:"S1A·S2A",m:"Civilisation",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/civilisation/"},
+ {s:"S1A·S2A",m:"Français",y0:2011,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/francais/"},
+ {s:"S1A·S2A",m:"Histoire-géographie",y0:2010,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/histoire-geographie/"},
+ {s:"S1A·S2A",m:"Littérature arabe",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/litterature-arabe/"},
  {s:"S1A·S2A",m:"Mathématiques",y0:2007,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/maths/"},
+ {s:"S1A·S2A",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/philosophie/"},
  {s:"S1A·S2A",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/physique/"},
  {s:"S1A·S2A",m:"SVT",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/svt/"},
- {s:"S1A·S2A",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/philosophie/"},
- {s:"S1A·S2A",m:"Français",y0:2011,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/francais/"},
- {s:"S1A·S2A",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/anglais/"},
- {s:"S1A·S2A",m:"Histoire-Géographie",y0:2010,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/histoire-geographie/"},
- {s:"S1A·S2A",m:"Littérature arabe",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/litterature-arabe/"},
- {s:"S1A·S2A",m:"Civilisation arabo-islamique",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/civilisation/"},
- {s:"L1",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"l1/francais/"},
+ {s:"L1",m:"Allemand",y0:2006,y1:2026,note:"Sujets + corrigés",u:"l1/allemand/"},
  {s:"L1",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"l1/anglais/"},
- {s:"L1",m:"Allemand",y0:2022,y1:2026,note:"Sujets + corrigés",u:"l1/allemand/"},
- {s:"L1",m:"Espagnol",y0:2022,y1:2026,note:"Sujets officiels",u:"l1/espagnol/"},
- {s:"L1",m:"Arabe",y0:2024,y1:2026,note:"Sujets officiels",u:"l1/arabe/"},
- {s:"L1",m:"Philosophie",y0:2021,y1:2026,note:"Sujets officiels",u:"l1/philosophie/"},
- {s:"L1",m:"Mathématiques",y0:2021,y1:2026,note:"Sujets officiels",u:"l1/maths/"},
- {s:"L2",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/francais/"},
+ {s:"L1",m:"Arabe",y0:2006,y1:2026,note:"Sujets officiels",u:"l1/arabe/"},
+ {s:"L1",m:"Espagnol",y0:2006,y1:2026,note:"Sujets officiels",u:"l1/espagnol/"},
+ {s:"L1",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"l1/francais/"},
+ {s:"L1",m:"Grec",y0:2023,y1:2026,note:"Sujets officiels",u:"l1/grec/"},
+ {s:"L1",m:"Histoire-géographie",y0:2007,y1:2026,note:"Sujets officiels",u:"l1/histoire-geographie/"},
+ {s:"L1",m:"Italien",y0:2016,y1:2026,note:"Sujets officiels",u:"l1/italien/"},
+ {s:"L1",m:"Latin",y0:2024,y1:2026,note:"Sujets officiels",u:"l1/latin/"},
+ {s:"L1",m:"Mathématiques",y0:2006,y1:2026,note:"Sujets officiels",u:"l1/maths/"},
+ {s:"L1",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"l1/philosophie/"},
+ {s:"L1",m:"Portugais",y0:2006,y1:2026,note:"Sujets officiels",u:"l1/portugais/"},
+ {s:"L1",m:"Russe",y0:2017,y1:2026,note:"Sujets officiels",u:"l1/russe/"},
+ {s:"L2",m:"Allemand",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/allemand/"},
  {s:"L2",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/anglais/"},
- {s:"L2",m:"Économie",y0:2021,y1:2026,note:"Sujets officiels",u:"l2/economie/"},
- {s:"L2",m:"Mathématiques",y0:2021,y1:2026,note:"Sujets officiels",u:"l2/maths/"},
+ {s:"L2",m:"Arabe",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/arabe/"},
+ {s:"L2",m:"Espagnol",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/espagnol/"},
+ {s:"L2",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/francais/"},
+ {s:"L2",m:"Histoire-géographie",y0:2007,y1:2026,note:"Sujets officiels",u:"l2/histoire-geographie/"},
+ {s:"L2",m:"Italien",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/italien/"},
+ {s:"L2",m:"Mathématiques",y0:2007,y1:2026,note:"Sujets officiels",u:"l2/maths/"},
+ {s:"L2",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/philosophie/"},
+ {s:"L2",m:"Portugais",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/portugais/"},
+ {s:"L2",m:"Russe",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/russe/"},
  {s:"L2",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/physique/"},
- {s:"L2",m:"SVT",y0:2012,y1:2026,note:"Sujets officiels",u:"l2/svt/"},
+ {s:"L2",m:"SVT",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/svt/"},
+ {s:"L2",m:"Économie",y0:2006,y1:2026,note:"Sujets officiels",u:"l2/economie/"},
+ {s:"LA",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/la/anglais/"},
  {s:"LA",m:"Arabe",y0:2021,y1:2026,note:"Sujets officiels (LA + L-AR)",u:"la/arabe/"},
- {s:"LA",m:"Études islamiques",y0:2021,y1:2026,note:"Sujets officiels",u:"la/etudes-islamiques/"},
+ {s:"LA",m:"Civilisation",y0:2023,y1:2026,note:"Sujets officiels",u:"la/civilisation/"},
+ {s:"LA",m:"Français",y0:2017,y1:2026,note:"Sujets officiels",u:"la/francais/"},
+ {s:"LA",m:"Histoire-géographie",y0:2008,y1:2026,note:"Sujets officiels",u:"la/histoire-geographie/"},
  {s:"LA",m:"Littérature arabe",y0:2024,y1:2026,note:"Sujets officiels",u:"la/litterature-arabe/"},
- {s:"LA",m:"Philosophie",y0:2021,y1:2026,note:"Sujets officiels",u:"la/philosophie/"},
+ {s:"LA",m:"Mathématiques",y0:2008,y1:2026,note:"Sujets officiels",u:"la/maths/"},
+ {s:"LA",m:"Philosophie",y0:2007,y1:2026,note:"Sujets officiels",u:"la/philosophie/"},
+ {s:"LA",m:"Études islamiques",y0:2021,y1:2026,note:"Sujets officiels",u:"la/etudes-islamiques/"},
+ {s:"L-AR",m:"Anglais",y0:2021,y1:2026,note:"Sujets officiels",u:"la/l-ar/anglais/"},
+ {s:"L-AR",m:"Français",y0:2020,y1:2026,note:"Sujets officiels",u:"annales-par-serie/lar/francais/"},
+ {s:"L-AR",m:"Histoire-géographie",y0:2021,y1:2026,note:"Sujets officiels",u:"annales-par-serie/lar/histoire-geographie/"},
+ {s:"L-AR",m:"Littérature arabe",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/lar/litterature-arabe/"},
+ {s:"L-AR",m:"Mathématiques",y0:2021,y1:2026,note:"Sujets officiels",u:"annales-par-serie/lar/maths/"},
+ {s:"L-AR",m:"Philosophie",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/lar/philosophie/"},
+ {s:"L-AR",m:"Études islamiques",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/lar/etudes-islamiques/"},
+ {s:"STEG",m:"Anglais",y0:2021,y1:2026,note:"Sujets officiels",u:"annales-par-serie/steg/anglais/"},
+ {s:"STEG",m:"Connaissance du monde contemporain",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/steg/cmc/"},
+ {s:"STEG",m:"Espagnol",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/steg/espagnol/"},
+ {s:"STEG",m:"Français",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/steg/francais/"},
+ {s:"STEG",m:"Informatique gestion",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/steg/informatique-gestion/"},
+ {s:"STEG",m:"Mathématiques",y0:2021,y1:2026,note:"Sujets officiels",u:"annales-par-serie/steg/maths/"},
+ {s:"STEG",m:"Philosophie",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/steg/philosophie/"},
  {s:"STEG",m:"Toutes matières",y0:2018,y1:2026,note:"Sujets par matière",u:"steg/"},
+ {s:"STEG",m:"Économie",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/steg/economie/"},
+ {s:"STIDD",m:"Anglais",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/stidd/anglais/"},
+ {s:"STIDD",m:"Connaissance du monde contemporain",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/stidd/cmc/"},
+ {s:"STIDD",m:"Etc",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/stidd/etc/"},
+ {s:"STIDD",m:"Français",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/stidd/francais/"},
+ {s:"STIDD",m:"Genie electrique",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/stidd/genie-electrique/"},
+ {s:"STIDD",m:"Genie mecanique",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/stidd/genie-mecanique/"},
+ {s:"STIDD",m:"Mathématiques",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/stidd/maths/"},
+ {s:"STIDD",m:"Philosophie",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/stidd/philosophie/"},
+ {s:"STIDD",m:"Sciences physiques",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/stidd/physique/"},
  {s:"STIDD",m:"Toutes matières",y0:2023,y1:2026,note:"Sujets par matière",u:"stidd/"},
+ {s:"S3",m:"Analyse de fabrication, technologie et automatisme",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s3/analyse-fabrication-technologie-automatisme/"},
+ {s:"S3",m:"Anglais",y0:2019,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s3/anglais/"},
+ {s:"S3",m:"Construction mécanique",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s3/construction-mecanique/"},
+ {s:"S3",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s3/francais/"},
+ {s:"S3",m:"Histoire-géographie",y0:2021,y1:2021,note:"Sujets officiels",u:"annales-par-serie/s3/histoire-geographie/"},
+ {s:"S3",m:"Mathématiques",y0:2015,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s3/maths/"},
+ {s:"S3",m:"Philosophie",y0:2015,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s3/philosophie/"},
+ {s:"S3",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s3/physique/"},
  {s:"S3",m:"Toutes matières",y0:2006,y1:2026,note:"Sujets par matière",u:"s3/"},
+ {s:"S4·S5",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4-s5/anglais/"},
+ {s:"S4·S5",m:"Connaissance du monde",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4-s5/connaissance-du-monde/"},
+ {s:"S4·S5",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4-s5/francais/"},
+ {s:"S4·S5",m:"Histoire-géographie",y0:2008,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4-s5/histoire-geographie/"},
+ {s:"S4·S5",m:"Mathématiques",y0:2007,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4-s5/maths/"},
+ {s:"S4·S5",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4-s5/philosophie/"},
+ {s:"S4·S5",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4-s5/physique/"},
+ {s:"S4·S5",m:"SVT",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4-s5/svt/"},
  {s:"S4·S5",m:"Toutes matières",y0:2021,y1:2026,note:"Sujets par matière",u:"s4-s5/"},
+ {s:"S4",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4/anglais/"},
+ {s:"S4",m:"Connaissance du monde",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4/connaissance-du-monde/"},
+ {s:"S4",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4/francais/"},
+ {s:"S4",m:"Histoire-géographie",y0:2008,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4/histoire-geographie/"},
+ {s:"S4",m:"Mathématiques",y0:2007,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4/maths/"},
+ {s:"S4",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4/philosophie/"},
+ {s:"S4",m:"Phytotechnie",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4/phytotechnie/"},
+ {s:"S4",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4/physique/"},
+ {s:"S4",m:"SVT",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s4/svt/"},
+ {s:"S5",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s5/anglais/"},
+ {s:"S5",m:"Connaissance du monde",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s5/connaissance-du-monde/"},
+ {s:"S5",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s5/francais/"},
+ {s:"S5",m:"Histoire-géographie",y0:2008,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s5/histoire-geographie/"},
+ {s:"S5",m:"Mathématiques",y0:2007,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s5/maths/"},
+ {s:"S5",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s5/philosophie/"},
+ {s:"S5",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s5/physique/"},
+ {s:"S5",m:"SVT",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s5/svt/"},
+ {s:"S5",m:"Transformation et conservation agroalimentaire",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s5/transformation-conservation-agroalimentaire/"},
+ {s:"T1·T2",m:"Anglais",y0:2021,y1:2026,note:"Sujets officiels",u:"annales-par-serie/t1-t2/anglais/"},
+ {s:"T1·T2",m:"Français",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/t1-t2/francais/"},
+ {s:"T1·T2",m:"Mathématiques",y0:2021,y1:2026,note:"Sujets officiels",u:"annales-par-serie/t1-t2/maths/"},
+ {s:"T1·T2",m:"Sciences physiques",y0:2020,y1:2026,note:"Sujets officiels",u:"annales-par-serie/t1-t2/physique/"},
+ {s:"T1·T2",m:"T1 mecanique",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/t1-t2/t1-mecanique/"},
+ {s:"T1·T2",m:"T1 metallurgie",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/t1-t2/t1-metallurgie/"},
+ {s:"T1·T2",m:"T2 ase",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/t1-t2/t2-ase/"},
+ {s:"T1·T2",m:"T2 electrotechnique",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/t1-t2/t2-electrotechnique/"},
  {s:"T1·T2",m:"Toutes matières",y0:2020,y1:2026,note:"Sujets par matière",u:"t1-t2/"},
+ {s:"F6",m:"Anglais",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/f6/anglais/"},
+ {s:"F6",m:"Chimie",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/f6/chimie/"},
+ {s:"F6",m:"Français",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/f6/francais/"},
+ {s:"F6",m:"Mathématiques",y0:2021,y1:2026,note:"Sujets officiels",u:"annales-par-serie/f6/maths/"},
+ {s:"F6",m:"Sciences physiques",y0:2021,y1:2026,note:"Sujets officiels",u:"annales-par-serie/f6/physique/"},
+ {s:"F6",m:"Technique du laboratoire de chimie",y0:2023,y1:2026,note:"Sujets officiels",u:"annales-par-serie/f6/technique-labo/"},
+ {s:"F6",m:"Technologie maladies",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/f6/technologie-maladies/"},
  {s:"F6",m:"Toutes matières",y0:2021,y1:2026,note:"Sujets par matière",u:"f6/"}
 ];
 const NORM=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/['’]/g,"");
-const ALIAS={maths:"mathematiques",math:"mathematiques",philo:"philosophie",eco:"economie",pc:"physique",physiques:"physique",sp:"physique",hg:"histoire",geo:"geographie",esp:"espagnol",all:"allemand",ang:"anglais",fr:"francais",civ:"civilisation",islam:"islamiques",lar:"la"};
+const ALIAS={maths:"mathematiques",math:"mathematiques",philo:"philosophie",eco:"economie",pc:"physique",physiques:"physique",sp:"physique",hg:"histoire",geo:"geographie",esp:"espagnol",all:"allemand",ang:"anglais",fr:"francais",civ:"civilisation",islam:"islamiques",lar:"l-ar"};
 const EXPAND=t=>ALIAS[t]||t;
 const q=document.getElementById("q"),resBox=document.getElementById("results"),
-      resList=document.getElementById("resList"),resCount=document.getElementById("resCount");
-let yearSel=null;
+      resList=document.getElementById("resList"),resCount=document.getElementById("resCount"),
+      moreLink=document.getElementById("moreLink");
 function run(){
   const tokens=NORM(q.value).split(/\s+/).filter(Boolean);
   const hits=INDEX.filter(e=>{
     const hay=NORM(e.s+" "+e.m+" "+e.note);
     const txt=tokens.filter(t=>!/^\d{4}$/.test(t)).every(t=>hay.includes(EXPAND(t)));
     const yrs=tokens.filter(t=>/^\d{4}$/.test(t)).map(Number);
-    const yearOk=yrs.every(y=>y>=e.y0&&y<=e.y1)&&(yearSel===null||(yearSel>=e.y0&&yearSel<=e.y1));
+    const yearOk=yrs.every(y=>y>=e.y0&&y<=e.y1);
     return txt&&yearOk;
   });
   resBox.classList.add("open");
@@ -419,24 +536,18 @@ function run(){
   resList.innerHTML=hits.length
     ?hits.map(e=>`<a class="rrow" href="${BASE+e.u}"><span class="rt">${e.s} · ${e.m}</span><span class="dots"></span><span class="ry">${e.y0}–${e.y1} · ${e.note}</span></a>`).join("")
     :`<p class="empty">Essayez une autre série, matière ou année — par exemple « S1 physique 2025 ».</p>`;
+  const terme=q.value.trim();
+  moreLink.href="recherche/"+(terme?"?q="+encodeURIComponent(terme):"");
 }
 document.getElementById("searchForm").addEventListener("submit",ev=>{ev.preventDefault();run();resBox.scrollIntoView({behavior:"smooth",block:"nearest"});});
-q.addEventListener("input",()=>{ if(q.value.trim().length>1||yearSel!==null) run(); else resBox.classList.remove("open"); });
+q.addEventListener("input",()=>{ if(q.value.trim().length>1) run(); else resBox.classList.remove("open"); });
 document.querySelectorAll(".tags button").forEach(b=>b.addEventListener("click",()=>{
-  yearSel=null;syncYears();q.value=b.dataset.q;run();q.focus();
+  q.value=b.dataset.q;run();q.focus();
 }));
-/* ---------- Index par année ---------- */
-const years=document.getElementById("years");
-for(let y=2026;y>=1997;y--){
-  const b=document.createElement("button");b.type="button";b.textContent=y;b.setAttribute("aria-pressed","false");
-  b.addEventListener("click",()=>{yearSel=(yearSel===y)?null:y;syncYears();run();resBox.scrollIntoView({behavior:"smooth",block:"start"});});
-  if(years)years.appendChild(b);
-}
-function syncYears(){if(!years)return;years.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(+b.textContent===yearSel)));}
 /* ---------- Thème ---------- */
 const root=document.documentElement,tgl=document.getElementById("themeToggle"),tglL=document.getElementById("themeLabel");
-function setTheme(t){root.dataset.theme=t;localStorage.setItem("abs-theme",t);tglL.textContent=t==="dark"?"Clair":"Sombre";}
-setTheme(localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+function setTheme(t){root.dataset.theme=t;try{localStorage.setItem("abs-theme",t)}catch(e){}tglL.textContent=t==="dark"?"Clair":"Sombre";}
+setTheme(root.dataset.theme==="dark"?"dark":"light");
 tgl.addEventListener("click",()=>setTheme(root.dataset.theme==="dark"?"light":"dark"));
 </script>
 <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(function(){});}</script>
