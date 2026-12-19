@@ -696,7 +696,7 @@ def main():
             if rule and (e['y'],e['g'])==(rule['annee'],rule['groupe']) and not e.get('cl'):
                 e['cl']=rule['corrige']
     # Appariements vérifiés sur le PDF exact, par série.
-    for scope in ('s2','s1','l1','l2','s1a-s2a','s4-s5','s4','s5'):
+    for scope in ('s2','s1','l1','l2','s1a-s2a','s3','s4-s5','s4','s5'):
         for rule in json.loads(read(f'tools/corriges-{scope}-verifies.json')):
             paper=rule['sujet']
             if rule.get('transcription_html'):
@@ -725,7 +725,7 @@ def main():
             e['g']=rule['groupe']
             if rule.get('remplacer_corriges'):
                 for k in ('c','cl','aide','cn'): e.pop(k,None)
-            for k in ('c','cl','code','aide'):
+            for k in ('c','cl','code','aide','series_note'):
                 if k in rule: e[k]=rule[k]
             for k in ('c','cl'):
                 if k not in rule:continue
