@@ -77,7 +77,7 @@ def appliquer(records, regles, racine=Path('.')):
                 e.pop(champ, None)
             libelle = ('Autre proposition de corrigé (PDF, complément)' if r.get('autre_proposition_pdf')
                        else 'Corrigé rédigé non officiel (complément)')
-            doc = {'href':r['corrige_redige'], 'label':libelle}
+            doc = {'href':r['corrige_redige'], 'label':r.get('libelle_corrige_conserve', libelle)}
         if not any(d.get('href') == doc['href'] for d in e.setdefault('documents',[])):
             e['documents'].append(doc)
 
