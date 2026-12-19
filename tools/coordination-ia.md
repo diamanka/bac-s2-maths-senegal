@@ -1137,3 +1137,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de philosophie S, 2e groupe 2008, 2010, 2011, 2012, 2013
 - Descartes (2008) et Platon, Ménon (2010 à 2013). Les sujets scannés sont lus par OCR. Liste sans corrigé : 44. Cache v579. Prochains : philosophie 2014, 2016, 2017, 2019 (S, 2e groupe) et 2018 (1er groupe), puis philosophie L, français, maths, économie.
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés de philosophie S, 2014, 2016, 2017, 2019 (2e groupe) et 2018 (1er groupe)
+- Platon (Ménon, Apologie) et les trois sujets de 2018. Liste sans corrigé : 39. Cache v580. Prochains : philosophie L (Rousseau, Descartes), puis français, maths, économie.
