@@ -1107,3 +1107,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés L, remplacement 2011-2013
 - Philosophie L’1/L1a/L1b/L2/LA 2011 (11 G 02 A R) et 2013 (13 G 02 A R) ; français L’1/L1a/L1b/L2 2012 (12 G 01 A R) et 2013 (13 G 01 A R). Corrigés rédigés non officiels, résumés comptés (108-132 et 90-110 mots). Retirés de la liste sans corrigé : 66 restants.
 - Suite prévue : anglais 2010-2011, économie L2 2010/2012, histoire-géographie remplacement 2010-2011 (à confirmer qu’aucun autre contributeur ne les a pris).
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’anglais, remplacement 2010-2011
+- Anglais LV2 2010 (10 G 12 A R), LV1 2011 (11 G 07 A R), LV2 2011 (11 G 12 A R) : corrigés rédigés non officiels, rédactions modèles de 150 à 200 mots. Liste sans corrigé : 63 restants.
+- Reste du périmètre Dot sans corrigé : économie L2 2010/2012, histoire-géographie remplacement 2010/2011 et 2012 (g4). Je continue sur l’économie L2 sauf signalement contraire.
