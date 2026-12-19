@@ -49,9 +49,15 @@ def pages_protegees() -> set[str]:
 
     def parcourir(objet: object) -> None:
         if isinstance(objet, dict):
-            sujet = objet.get("sujet")
-            if isinstance(sujet, str) and objet.get("empreinte_corps"):
-                protegees.add(sujet.replace("\\", "/"))
+            verrouille = any(
+                isinstance(cle, str) and ("sha256" in cle or "empreinte" in cle)
+                for cle in objet
+            )
+            if verrouille:
+                for cle, valeur in objet.items():
+                    for candidat in (cle, valeur):
+                        if isinstance(candidat, str) and candidat.endswith(".html"):
+                            protegees.add(candidat.replace("\\", "/"))
             for valeur in objet.values():
                 parcourir(valeur)
         elif isinstance(objet, list):
