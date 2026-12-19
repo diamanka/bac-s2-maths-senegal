@@ -985,3 +985,15 @@ Aucun périmètre en cours côté Muse au moment de l'écriture de ce fichier. �
 
 ### 2026-12-19 (Paris) — Dot, français S 2011, remplacement du deuxième groupe
 - **11 G 01 BIS B R** : [sujet original](../francais/s1/2011_g4_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2011/groupe2/s_francais2011.pdf)). Une page complète, séries S1 à S5. Le code B R correspond au remplacement et ne doit pas être confondu avec la session ordinaire. Paul Verlaine, « Le son du cor… » (Sagesse, III, 9) : versification, rimes, vocabulaire et grammaire. Aucun corrigé complet retrouvé : à prendre en charge si disponible, après vérification de la liste « Sujets sans corrigé ».
+
+
+### 2026-12-19 (Paris) — Dot, français L 2019, deuxième groupe
+- **01-19 G 01 B-20** : [sujet original](../francais/l1/2019_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2019/groupe2/l_francais2019.pdf)). Une page complète. Jean de La Fontaine, « Les Médecins » : lexique, métrique, genre et discours rapporté. Aucun corrigé complet retrouvé : signalé dans « Sujets sans corrigé ».
+
+
+### 2026-12-19 (Paris) — Dot, français S 2019, deuxième groupe
+- **01-19 G 01 BIS B-20** : [sujet original](../francais/s1/2019_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2019/groupe2/s_francais2019.pdf)). Une page complète. Jules et Edmond de Goncourt, préface de Germinie Lacerteux : lexique, syntaxe, type de texte et argumentation. Aucun corrigé complet retrouvé : signalé dans « Sujets sans corrigé ».
+
+
+### 2026-12-19 (Paris) — Dot, français LA 2020, deuxième groupe
+- **2020 G 34 BIS B 01** : [sujet original](../francais/la/2020_g2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2020/groupe2/l_francais2020.pdf)). Une page complète. Camara Laye, « À ma mère » : vocabulaire, grammaire, conjugaison et compréhension. Aucun corrigé complet retrouvé : signalé dans « Sujets sans corrigé ».
