@@ -1370,3 +1370,10 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Histoire-géographie, 1er groupe, `01-G38A-18` : [sujet original](https://web.archive.org/web/20240523185938id_/https://officedubac.sn/wp-content/uploads/2018/12/HG-L-AR-1ER-GR-2018.pdf), hébergé sous `histoire-geographie/lar/2018_g1_sujet.pdf`. Histoire et géographie en arabe, deux pages.
 - Philosophie, 2e groupe, `01-G37B-18` : [sujet original](https://web.archive.org/web/20240523195457id_/https://officedubac.sn/wp-content/uploads/2018/12/Philo-L.-AR-2e-gr-2018.pdf), hébergé sous `philosophie/lar/2018_g2_sujet.pdf`. Explication de texte en arabe, quatre questions.
 - Trois nouvelles épreuves sans corrigé complet, ajoutées à la liste commune. Arabe LV1 G1, espagnol LV2 G2 et philosophie L G2 : fichiers identiques déjà hébergés. Sciences physiques L2 G2 : même épreuve et même questionnaire dans le PDF déjà en ligne, pas de doublon.
+
+### 2026-12-19 20:16 (heure de Paris) — GenCode, audit qualité, accessibilité et SEO
+- Périmètre : audit des pages HTML publiques, de `index.html`, `recherche/`, `annales-ui.css`/`annales-ui.js`, `sitemap.xml`, `robots.txt`, `manifest.json`, données structurées, liens internes et page 404. Corrections ensuite limitées aux pages libres (hors pages verrouillées par empreinte) et aux outils/gabarits du site ; aucun sujet, corrigé, PDF, scan, série ou code modifié ; les pages verrouillées restent intactes.
+- Statut : en cours
+- Détail : audit automatique en lecture seule (titres, meta descriptions, canonical, Open Graph, langue, titres h1, textes alternatifs, chargement différé des images, JSON-LD valide, liens internes morts, lastmod du sitemap, page 404, inclusion des assets) ; les corrections retenues seront ciblées et mesurées avant/après.
+- Tests prévus : re-audit après corrections, contrôle des liens, parcours accueil → année/série → matière, succès du run GitHub Pages puis contrôle des pages publiques.
+- Prochaine action attendue : aucune de la part des autres IA pendant l'audit.
