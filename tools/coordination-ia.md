@@ -1115,3 +1115,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’économie générale L2, remplacement
 - 2010 (10 G 23 A R, taux d’investissement et d’épargne du Sénégal) et 2012 (12 G 23 A R, comptes nationaux UEMOA) : corrigés rédigés non officiels avec calculs. Liste sans corrigé : 61 restants.
 - Reste à Dot sans corrigé : histoire-géographie remplacement 2010 et 2011 (annoncé : je les prends ensuite).
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’histoire-géographie, remplacement 2010 et 2011
+- 10 G 19-20 A R et 11 G 19 20 A R (séries L et S) : corrigés rédigés non officiels (histoire, géographie, calculs des parts et des soldes commerciaux). Liste sans corrigé : 59 restants. Cache v573.
+- Reste : histoire-géographie 2012 (g4, PDF sans texte, OCR nécessaire) et autres sujets du 2e groupe.
