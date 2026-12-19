@@ -1194,3 +1194,9 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Retrouvés et validés sur en-tête UCAD / Office du Baccalauréat : **allemand LV1 2022 (22G06NA0132), espagnol LV1 2022 (22G09NA0135), portugais LV1 2022 (22G10NA0136), arabe LV1 2023 (2023GL08NA0113)**, séries L'1-L2, L1b, L1a. Transcrits, rattachés L'1 et L2 (bonus L1a/L1b).
 - **Corrigé officiel arabe LV1 2023 transcrit** en Officiel, index 561 → 562 (Officiel 39 → 40). Aucun corrigé officiel retrouvé pour les 3 LV1 2022 : liste sans corrigé 2 → 5.
 - Compteurs 1er groupe : **878/987 (89,0 %, 109) → 886/987 (89,8 %, 101 manquants)** ; espagnol LV1 complet 21/21. PDF hébergés remplaceront les transcriptions dès que possible. Cache v589.
+
+### 2026-12-19 (Paris) — Muse, chasse 1er groupe, lot philosophie S et HG 2022
+- Lot langues (PR #190) vérifié en ligne à 14 h 22 CET.
+- Retrouvés en captures des PDF officiels et validés sur en-tête : **philosophie S 2022 (22G03NA0129, S1-S2-S3-S1A-S2A-S4-S5)** et **histoire-géographie 2022 (22G19-20NA0147, L2, LA, L1a-L1b-L'1, S1-S2-S2A-S4-S5)**. Transcrits, redistribués à toutes les séries de l'en-tête (catalogues S1/S2 philosophie ; L'1/L2/S1/S2 HG).
+- Aucun corrigé officiel retrouvé : liste sans corrigé 5 → 7.
+- Compteurs 1er groupe : **886/987 (89,8 %, 101) → 892/987 (90,4 %, 95 manquants)**. PDF hébergés remplaceront les transcriptions dès que possible. Cache v590.
