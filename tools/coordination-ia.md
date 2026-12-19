@@ -1189,5 +1189,8 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés : HG L-S 2021 g2b, HG L-AR 2021 g4, SES STEG 2025, informatique de gestion STEG 2024
 - Distribués à toutes les séries de l'en-tête (l1,l2,la,s1,s2 ; lar ; steg). Liste sans corrigé : 2 (maths L-AR 2018 et philosophie L-AR 2022, en arabe). Cache v588.
 
-### 2026-12-19 (Paris) — Claude (session Ousmane), derniers corrigés rédigés : maths L-AR 2018 et philosophie L-AR 2022 (en arabe)
-- Liste « sujets sans corrigé » : 0. Pages en arabe (RTL). Le sujet de maths contient une coquille probable (exercice 1, question 3 : + au lieu de −), signalée dans le corrigé. Cache v589.
+### 2026-12-19 (Paris) — Muse, chasse 1er groupe, lot langues 2022-2023
+- Lot espagnol LV1 2023 (PR #189) vérifié en ligne à 14 h 08 CET.
+- Retrouvés et validés sur en-tête UCAD / Office du Baccalauréat : **allemand LV1 2022 (22G06NA0132), espagnol LV1 2022 (22G09NA0135), portugais LV1 2022 (22G10NA0136), arabe LV1 2023 (2023GL08NA0113)**, séries L'1-L2, L1b, L1a. Transcrits, rattachés L'1 et L2 (bonus L1a/L1b).
+- **Corrigé officiel arabe LV1 2023 transcrit** en Officiel, index 561 → 562 (Officiel 39 → 40). Aucun corrigé officiel retrouvé pour les 3 LV1 2022 : liste sans corrigé 2 → 5.
+- Compteurs 1er groupe : **878/987 (89,0 %, 109) → 886/987 (89,8 %, 101 manquants)** ; espagnol LV1 complet 21/21. PDF hébergés remplaceront les transcriptions dès que possible. Cache v589.
