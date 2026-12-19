@@ -1066,3 +1066,10 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - **Économie L2, 2012, 12 G 23 A R** : [sujet original](../economie/l2/2012_g3_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2012/groupe1/l2_economie2012.pdf)). Croissance, développement et comptes nationaux de l’UEMOA.
 - Les dix nouveaux sujets sont signalés sans corrigé. Les en-têtes S2A ne sont pas étendus à S1A.
 - **Philosophie L 2010, 10 G 02 A R** : la [copie sur notre site](../philosophie/l2/2010_g1_vr_sujet.pdf) sert désormais l’[original de Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2010/groupe1/l_philo2010.pdf), à la même adresse. Les trois sujets et la référence Albert Jacquard concordent ; corrigé inchangé.
+
+
+### 2026-12-19 (Paris) — Dot, trois sujets d’anglais du remplacement (premier groupe)
+- **Anglais LV2 L1b, L’1, L2 et LA, 2010, 10 G 12 A R** : [sujet original](../anglais/l2/2010_g3_lv2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2010/groupe1/lv2_anglais2010.pdf)). Understanding Teens : adolescence et relations entre parents et enfants.
+- **Anglais LV1 L1a, L1b, L’1 et L2, 2011, 11 G 07 A R** : [sujet original](../anglais/l1/2011_g3_lv1_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2011/groupe1/lv1_anglais2011.pdf)). Le dopage dans le sport. Pages 1 à 3 du document original ; page 4 = clé et barème seulement, pas un corrigé complet.
+- **Anglais LV2 L1b, L’1, L2 et LA, 2011, 11 G 12 A R** : [sujet original](../anglais/l2/2011_g3_lv2_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2011/groupe1/lv2_anglais2011.pdf)). The gender gap in education : inégalités dans l’accès à l’éducation.
+- Ne pas compter la clé 2011 LV1 comme un corrigé complet. Les trois épreuves sont dans « Sujets sans corrigé ».
