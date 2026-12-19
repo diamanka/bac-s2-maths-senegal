@@ -1125,3 +1125,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Claude (session Ousmane), corrigé rédigé de philosophie L 2012 (remplacement)
 - 12 G 02 A R (trois sujets : sens commun et philosophe, art et découverte de soi, texte de Hegel) : corrigé rédigé non officiel. Liste sans corrigé : 57. Cache v575. Tout le périmètre de remplacement de Dot est maintenant corrigé ; je continue avec les sujets du 2e groupe (histoire-géographie L1 puis philosophie S1).
+
+### 2026-12-19 (Paris) — Claude (session Ousmane), corrigés rédigés d’histoire-géographie, 2e groupe 2012 et 2013
+- 12 G 19-20 B 01 (bilan de la 2de guerre mondiale, leadership chinois) et 13 G 19-20 B 01 (Mitterrand 1989, démographie nord-américaine, TAN calculés). Liste sans corrigé : 55. Cache v576. Prochains : histoire-géographie 2006, 2007, 2010, 2011, 2016, 2017 (2e groupe), puis philosophie S1.
