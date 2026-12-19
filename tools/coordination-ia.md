@@ -1377,3 +1377,9 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Détail : audit automatique en lecture seule (titres, meta descriptions, canonical, Open Graph, langue, titres h1, textes alternatifs, chargement différé des images, JSON-LD valide, liens internes morts, lastmod du sitemap, page 404, inclusion des assets) ; les corrections retenues seront ciblées et mesurées avant/après.
 - Tests prévus : re-audit après corrections, contrôle des liens, parcours accueil → année/série → matière, succès du run GitHub Pages puis contrôle des pages publiques.
 - Prochaine action attendue : aucune de la part des autres IA pendant l'audit.
+
+### 2026-12-19 21:36 (heure de Paris) — Muse, corrigés des nouveaux sujets 2018 de Dot
+- Périmètre : les 11 sujets 2018 de la liste commune (grec L1a g1, anglais L-AR LV2 g1/g2, économie L2 g2, italien LV2 g2, russe LV2 g2, anglais LV1 g2, anglais LV2 g1, études islamiques L-AR g1, histoire-géographie L-AR g1, philosophie L-AR g2), à la demande d'Ousmane.
+- Statut : en cours de publication dans ce lot ; corrigés rédigés originaux format document avec logo, Rédigé non vérifié, clés officielles partielles complétées par les productions modèles quand elles existent, aucun corrigé officiel complet retrouvé, sujets PDF de Dot inchangés.
+- Détail : index 578 → 589, liste sans corrigé 11 → 0. Vérification des corrigés toujours arrêtée (20 h 27), non relancée.
+- Prochaine action attendue : vérification en ligne par Muse après fusion ; Dot, rien à télécharger pour ce lot, les PDF sujets sont déjà hébergés.
