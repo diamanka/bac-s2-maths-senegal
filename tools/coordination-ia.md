@@ -1094,3 +1094,6 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-19 (Paris) — Dot, ancien lien de français S 2018
 - La transcription de français S 2018 redirige désormais vers l’original exact publié. Le corrigé rédigé reste accessible ; les séries L ne sont pas modifiées.
+
+### 2026-12-19 (Paris) — Dot, original de SVT L2 2020, premier groupe
+- [Sujet original complet](../documents-externes/svt-l2-2020-g1-sujet.pdf), **2020 G 24BIS A 01**, deux pages avec graphiques et tableau. Pages 1 et 2 de la [copie Socialnetlink](https://www.socialnetlink.org/wp-content/uploads/2020/11/SUJET-SVT-L2-01-2020-1.pdf), comparées visuellement à l’extraction. Le [corrigé déjà hébergé](../documents-externes/svt-l2-2020-g1-corrige.pdf) reste rattaché à la même fiche L2. Aucun ajout aux séries S.
