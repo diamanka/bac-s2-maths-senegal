@@ -1047,3 +1047,22 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-19 (Paris) — Dot, deux originaux d’économie L2 du premier groupe
 - **2018, 01 G 23 A 18** : [PDF authentique](../documents-externes/economie-l2-2018-g1.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2018/groupe1/l_economie2018.pdf)). Tableau comparatif UEMOA/CEMAC/Afrique subsaharienne, termes de l’échange et commerce extérieur. Une page complète ; corrigé rédigé non officiel conservé.
 - **2019, 01-19 G 23 A 20** : [PDF authentique](../documents-externes/economie-l2-2019-g1.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/general/2019/groupe1/l_economie2019.pdf)). Répartition sectorielle de la croissance et de l’emploi au Sénégal ; quatre parties d’économie générale. Une page complète ; corrigé rédigé non officiel conservé.
+
+
+### 2026-12-19 (Paris) — Dot, redirections économie L2 2018 et 2019
+- Après contrôle des originaux publiés, les anciennes adresses HTML du premier groupe redirigent vers les PDF exacts. Corrigés rédigés inchangés.
+
+
+### 2026-12-19 (Paris) — Dot, annales du remplacement (premier groupe)
+- **Histoire-géographie L’1, L2, LA, S1, S2, S2A, S4 et S5, 2010, 10 G 19-20 A R** : [sujet original](../histoire-geographie/l1/2010_g3_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2010/groupe1/hg2010.pdf)). Trois pages, dont le planisphère des investissements directs à l’étranger.
+- **Histoire-géographie L’1, L2, LA, S1, S2, S2A, S4 et S5, 2011, 11 G 19 20 A R** : [sujet original](../histoire-geographie/l1/2011_g3_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2011/groupe1/hg2011.pdf)). Deux pages, dont le graphique du déficit budgétaire ; code abrégé « 11 G 20 A R » en deuxième page.
+- **Philosophie S1, S2, S2A, S4 et S5, 2010, 10 G 03 A R** : [sujet original](../philosophie/s1/2010_g3_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2010/groupe1/s_philo2010.pdf)). Liberté, science et commentaire de texte.
+- **Philosophie L’1, L1a, L1b, L2 et LA, 2011, 11 G 02 A R** : [sujet original](../philosophie/l1/2011_g3_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2011/groupe1/l_philo2011.pdf)). Art, rôle de la philosophie et commentaire de texte.
+- **Philosophie S1, S2, S2A, S4 et S5, 2011, 11 G 03 A R** : [sujet original](../philosophie/s1/2011_g3_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2011/groupe1/s_philo2011.pdf)). Sciences humaines, dissertation et commentaire de texte.
+- **Philosophie L’1, L1a, L1b et L2, 2013, 13 G 02 A R** : [sujet original](../philosophie/l1/2013_g3_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2013/groupe1/l_philo2013.pdf)). Contradiction, dissertation et commentaire de texte.
+- **Philosophie S1, S2, S2A, S4 et S5, 2013, 13 G 03 A R** : [sujet original](../philosophie/s1/2013_g3_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2013/groupe1/s_philo2013.pdf)). Penser par soi-même, rôle de l’artiste et commentaire de texte.
+- **Français L’1, L1a, L1b et L2, 2012, 12 G 01 A R** : [sujet original](../francais/l1/2012_g3_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2012/groupe1/l_francais2012.pdf)). Résumé-discussion, commentaire de Victor Hugo et dissertation.
+- **Français L’1, L1a, L1b et L2, 2013, 13 G 01 A R** : [sujet original](../francais/l1/2013_g3_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2013/groupe1/l_francais2013.pdf)). Résumé-discussion, commentaire de Senghor et dissertation.
+- **Économie L2, 2012, 12 G 23 A R** : [sujet original](../economie/l2/2012_g3_sujet.pdf) ([source Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2012/groupe1/l2_economie2012.pdf)). Croissance, développement et comptes nationaux de l’UEMOA.
+- Les dix nouveaux sujets sont signalés sans corrigé. Les en-têtes S2A ne sont pas étendus à S1A.
+- **Philosophie L 2010, 10 G 02 A R** : la [copie sur notre site](../philosophie/l2/2010_g1_vr_sujet.pdf) sert désormais l’[original de Terminales Examen](https://www.terminales.examen.sn/tele/rempl/2010/groupe1/l_philo2010.pdf), à la même adresse. Les trois sujets et la référence Albert Jacquard concordent ; corrigé inchangé.
