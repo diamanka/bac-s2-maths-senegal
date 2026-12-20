@@ -143,6 +143,20 @@
     }
   }
 
+  // Hiérarchiser les seules expressions que le corrigé signale déjà en gras.
+  // Pas d'inférence sur le rôle ni de modification des expressions d'origine.
+  if (mode === 'corrige' && script.dataset.rythme === 'oui') {
+    for (const mot of main.querySelectorAll('p > strong, li > strong, p > b, li > b')) {
+      const t = mot.textContent.trim();
+      const p = mot.parentElement;
+      if (!t || t.length > 58 || t.length === p.textContent.trim().length) continue;
+      if (mot.closest('aside, details, table, a, .doc-entete-bac, .fiche-intertitre, [class*="meta"]')) continue;
+      mot.classList.add('fiche-mot-utile');
+      if (/:$/.test(t) && p.firstElementChild === mot && !p.textContent.slice(0, p.textContent.indexOf(t)).trim())
+        p.classList.add('fiche-transition');
+    }
+  }
+
   if (mode === 'corrige' && script.dataset.repere) {
     const bloc = document.createElement('aside');
     bloc.className = 'fiche-repere';

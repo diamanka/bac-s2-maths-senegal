@@ -136,3 +136,10 @@ body.fiche-litteraire p[data-fiche-role] {
 body.fiche-litteraire p[data-fiche-role="entree"] {border-color:#785a92}
 body.fiche-litteraire p[data-fiche-role="argument"] {border-color:#285981}
 body.fiche-litteraire p[data-fiche-role="conclusion"] {border-color:#367762;background:#edf7f0}
+
+/* Repères en marge, inspirés des fiches de cours : pas de grands aplats. */
+body.fiche-litteraire .fiche-mot-utile {color:#783c11;background:#fff3dc;border-radius:.16em;padding-inline:.1em}
+body.fiche-litteraire .fiche-transition {
+  border-inline-start:.18rem solid #b5c9db;padding-inline-start:.58rem;margin-block:.6rem;
+}
+body.fiche-litteraire .fiche-transition > .fiche-mot-utile {color:#1f4b69;background:#edf5f9}

@@ -83,6 +83,48 @@ PAGES=[
     ('corrections/arabe-l-2018-g2-lv1-redige.html', 'corrige', {'repere': 'Pour remettre des mots en ordre, repère d’abord le verbe ou le thème de la phrase, puis vérifie où se rattachent les compléments.'}),
     ('arabe/l1/2018_lv2_g2_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
     ('corrections/arabe-l-2018-g2-lv2-redige.html', 'corrige', {'repere': 'Pour relier un mot à son contraire, vérifie le sens dans la phrase, pas seulement la ressemblance entre les formes.'}),
+    ('allemand/l1/2016_g1_lv2_sujet.html', 'sujet', {'source': 'web', 'parties': 'de'}),
+    ('corrections/allemand-16g11a01-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('allemand/l1/2017_g1_lv1_sujet.html', 'sujet', {'source': 'web', 'parties': 'de'}),
+    ('corrections/allemand-17g06a01-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('allemand/l1/2017_g1_lv2_sujet.html', 'sujet', {'source': 'web', 'parties': 'de'}),
+    ('corrections/allemand-17g11a01-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('allemand/l1/2017_g2_lv1_sujet.html', 'sujet', {'source': 'web', 'parties': 'de'}),
+    ('corrections/allemand-17g06b01-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('allemand/l1/2018_g1_lv1_sujet.html', 'sujet', {'source': 'web', 'parties': 'de'}),
+    ('corrections/allemand-01g06a18-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('allemand/l1/2018_g2_lv1_sujet.html', 'sujet', {'source': 'web', 'parties': 'de'}),
+    ('corrections/allemand-01g06b18-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('allemand/l1/2019_g2_lv2_sujet.html', 'sujet', {'source': 'web', 'parties': 'de'}),
+    ('corrections/allemand-0119g11b20-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('allemand/l1/2020_g1_lv1_sujet.html', 'sujet', {'source': 'web', 'parties': 'de'}),
+    ('corrections/allemand-2020g06a01-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('allemand/l1/2020_g1_lv2_sujet.html', 'sujet', {'source': 'web', 'parties': 'de'}),
+    ('corrections/allemand-2020g11a01-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('espagnol/l1/2016_g1_lv1_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-16g09a01-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('espagnol/l1/2017_g1_lv1_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-17g09a01-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('espagnol/l1/2018_g1_lv1_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-01g09a18-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('espagnol/l1/2018_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-01g14a18-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('espagnol/l1/2018_g2_lv2_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-01g14b18-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('espagnol/l1/2019_g1_lv1_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-0119g09a20-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('espagnol/l1/2019_g2_lv1_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-0119g09b20-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('espagnol/l1/2020_g1_lv1_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-2020g09a01-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('espagnol/l1/2021_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-l-2021-rempl-g1-lv2-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('portugais/l1/2018_g1_lv1_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/portugais-01g10a18-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('portugais/l1/2020_g1_lv1_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/portugais-2020g10a01-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('portugais/l1/2020_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/portugais-2020g16a01-redige.html', 'corrige', {'rythme': 'oui'}),
 ]
 
 def ajouter_styles():
@@ -98,7 +140,7 @@ def ajouter_styles():
         assert marqueur in contenu and contenu.count(b'<head>')==1, p
         prefix='../'*(p.count('/')-1) if p.startswith('corrections/') else '../../corrections/'
         attrs=' '.join(f'data-{k}="{escape(v,quote=True)}"' for k,v in data.items())
-        tags=f'<link rel="stylesheet" href="{prefix}lecture-fiches-litteraires.css?v=5"><script defer src="{prefix}lecture-fiches-litteraires.js?v=5" data-fiche="{mode}" {attrs}></script>'
+        tags=f'<link rel="stylesheet" href="{prefix}lecture-fiches-litteraires.css?v=6"><script defer src="{prefix}lecture-fiches-litteraires.js?v=6" data-fiche="{mode}" {attrs}></script>'
         fichier.write_bytes(contenu.replace(b'<head>',b'<head>'+tags.encode(),1))
         compte+=1
     print(f'{compte} transcriptions ou corrigés littéraires mis en forme.')
