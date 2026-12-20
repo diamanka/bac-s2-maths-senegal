@@ -25,7 +25,7 @@ EXISTANTES = {
 SERIES_BANQUES = {
     'l/maths': {'l1','l2'},
     's1': {'s1','s1a','s1a-s2a','s3'}, 's2': {'s2','s2a','s1a-s2a'},
-    'l2-physique': {'l2'}, 'physique-s1': {'s1','s2','s3','s1a-s2a'},
+    'l2-physique': {'l2'}, 'physique-s1': {'s1','s2','s3','s1a','s2a','s1a-s2a'},
     'l2-economie': {'l2'},
 }
 # Ces vues natives n’avaient pas de lien vers les méthodes communes.
@@ -33,7 +33,7 @@ BANQUES_AJOUTEES = {('l1','anglais'),('l1','francais'),('l1','maths'),('l2','mat
 # Les méthodes de ces matières sont consultables dans tous leurs parcours.
 # Le champ series demeure la provenance des épreuves et exemples, pas le public.
 MATIERES_PARTAGEES = {'anglais','francais','philosophie','histoire-geographie'}
-SERIES_COURTES = {'l1':'L’1','lar':'L-AR','s1a-s2a':'S1A–S2A','s4-s5':'S4–S5','t1-t2':'T1–T2'}
+SERIES_COURTES = {'l1':'L’1','lar':'L-AR','s1a':'S1A','s2a':'S2A','s1a-s2a':'S1A–S2A','s4-s5':'S4–S5','t1-t2':'T1–T2'}
 def sous_titre_lecon(f,mat,matlabel):
     ss=f.get('series',())
     if mat in MATIERES_PARTAGEES and ss:
@@ -128,7 +128,7 @@ def cartes(p,mat,fiches,url,matlabel):
     matlabel=avec_libelles(matlabel)
     # S3 et S1A–S2A suivent S1 en maths et en sciences physiques : seules les fiches de S1 (étalées par
     # `complements`) sont proposées ; les anciennes fiches générales de ces séries sont retirées.
-    if serie_page(p) in ('s3','s1a','s1a-s2a') and mat in ('maths','physique'):return ''
+    if serie_page(p) in ('s3','s1a','s2a','s1a-s2a') and mat in ('maths','physique'):return ''
     # Français, anglais, philosophie, histoire-géographie : seules les fiches de la banque commune sont proposées.
     if ALIASES.get(mat,mat) in MATIERES_PARTAGEES:return ''
     # Mathématiques L'1/L2 (demande d'Ousmane, 19/12) : pas de cartes éparses dans
@@ -159,9 +159,20 @@ def complements(p,mat,url):
         etales=''.join(carte(p,f'fiches/s1/{f}.html',t,'Fiche · Série '+serie_page(p).upper()+', même programme que S1',url,i,ico)
                        for i,(f,t,ico) in enumerate(S1_FICHES)
                        if Path(f'fiches/s1/{f}.html').is_file())
+    # S2A suit le programme de S2 en mathématiques : fiches de S2 étalées,
+    # mêmes fiches partagées, sans duplication (demande d'Ousmane, 2026-12-20).
+    if mat=='maths' and serie=='s2a':
+        return ''.join(carte(p,f'fiches/s2/{f}.html',t,'Fiche · Série S2A, même programme que S2',url,i,ico)
+                       for i,(f,t,ico) in enumerate((
+                           ('complexes','Nombres complexes'),('probas','Probabilités'),
+                           ('suites','Suites numériques'),('limites-primitives','Limites et primitives'),
+                           ('exp-log','Fonctions usuelles : exponentielle et logarithme'),
+                           ('integrales','Calcul intégral'),('statistiques','Statistiques'),
+                           ('equations-diff','Équations différentielles'),
+                       )) if Path(f'fiches/s2/{f}.html').is_file())
     # S3 et S1A–S2A partagent le programme de sciences physiques de S1/S2 : les fiches
     # (chimie d'abord, puis physique) sont étalées directement, avec matière et chapitre.
-    if mat=='physique' and serie in {'s3','s1a','s1a-s2a'} and Path('fiches/physique-s1/index.html').is_file():
+    if mat=='physique' and serie in {'s3','s1a','s2a','s1a-s2a'} and Path('fiches/physique-s1/index.html').is_file():
         idx=Path('fiches/physique-s1/index.html').read_text(encoding='utf-8')
         etales_ph=''
         n=0
@@ -212,7 +223,7 @@ def entrainement(p,mat,fiches,url):
     m=vue(p,mat); b=base_de(m)
     cards=[]
     mi=ALIASES.get(m,m)
-    if (serie_page(p) in ('s3','s1a','s1a-s2a') and mi in ('maths','physique')) or mi in MATIERES_PARTAGEES:
+    if (serie_page(p) in ('s3','s1a','s2a','s1a-s2a') and mi in ('maths','physique')) or mi in MATIERES_PARTAGEES:
         # Plus d'exercices généraux : renvoi vers les exercices de S1 (même programme).
         cible=url(p,f"s1/{mi}/index.html")+'#exercices'
         return ('<div class="ex-grid"><article class="ex-card"><span class="ex-badge">Même programme que S1</span>'
@@ -284,7 +295,7 @@ def inserer(h,p,mat,fiches,url,matlabel):
                  for d,_ in EXISTANTES.get(mat_index,()))
         ajoute=not deja
         if deja:plus=''
-    forcer=bool(plus) and ((serie_page(p) in ('s3','s1a','s1a-s2a') and mat_index in ('maths','physique')) or mat_index in MATIERES_PARTAGEES)
+    forcer=bool(plus) and ((serie_page(p) in ('s3','s1a','s2a','s1a-s2a') and mat_index in ('maths','physique')) or mat_index in MATIERES_PARTAGEES)
     if not chapitres and not (ajoute and plus) and not forcer:return h
     if ajoute:
         if mat_index=='maths':

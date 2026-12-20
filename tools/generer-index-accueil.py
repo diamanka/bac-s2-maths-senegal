@@ -17,7 +17,7 @@ ACCUEIL = ROOT / "index.html"
 
 # (slug de série dans les chemins, code affiché) — ordre des familles du site.
 SERIES = [
-    ("s2", "S2"), ("s1", "S1"), ("s1a-s2a", "S1A·S2A"),
+    ("s1", "S1"), ("s2", "S2"), ("s1a", "S1A"), ("s2a", "S2A"),
     ("l1", "L1"), ("l2", "L2"), ("la", "LA"), ("lar", "L-AR"),
     ("steg", "STEG"), ("stidd", "STIDD"), ("s3", "S3"), ("s4-s5", "S4·S5"),
     ("s4", "S4"), ("s5", "S5"), ("t1-t2", "T1·T2"), ("f6", "F6"),

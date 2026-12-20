@@ -15,7 +15,7 @@ from urllib.parse import quote, unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
-SER = dict(s1='S1', s2='S2', l1="L’1", l2='L2', la='LA', lar='L-AR',
+SER = dict(s1='S1', s2='S2', s1a='S1A', s2a='S2A', l1="L’1", l2='L2', la='LA', lar='L-AR',
            **{'s1a-s2a':'S1A–S2A', 's4-s5':'S4–S5', 't1-t2':'T1–T2'})
 MAT = dict(maths='Mathématiques', physique='Sciences physiques', svt='SVT',
            anglais='Anglais', francais='Français', histoire='Histoire', philosophie='Philosophie',
@@ -38,6 +38,8 @@ MATIERES_EN_TETE = {
     'l2': ('histoire-geographie', 'philosophie', 'francais', 'anglais'),
     # Séries techniques : mêmes premières matières que S2 (mathématiques, sciences physiques).
     's3': ('maths', 'physique', 'svt'),
+    's1a': ('maths', 'physique', 'svt'),
+    's2a': ('maths', 'physique', 'svt'),
     's1a-s2a': ('maths', 'physique', 'svt'),
     's4': ('maths', 'physique', 'svt'),
     's5': ('maths', 'physique', 'svt'),
@@ -1221,6 +1223,54 @@ def main():
             else: h=h.replace('<body>',assets(page)+'<body>',1)
         return h
 
+    # Séparation S1A / S2A (demande d'Ousmane, 2026-12-20) : deux entités
+    # distinctes, S1A proche de S1, S2A proche de S2. Chaque épreuve est
+    # réaffectée selon les séries imprimées sur son en-tête, jamais devinée :
+    # note de séries de la fiche, registre des sujets communs vérifiés
+    # (champ printed), registre des transcriptions (series_imprimees).
+    # Sans mention distinguant S1A et S2A, l'épreuve reste commune aux deux
+    # (français et civilisation S1A-S2A, matières littéraires communes).
+    # Les fiches de révision restent partagées, sans duplication.
+    imprimees_communs = {}
+    for regle in json.loads(read('tools/sujets-communs-verifies.json'))['liaisons']:
+        if 's1a-s2a' in regle['series']:
+            cible = tuple(x.lower() for x in regle['printed'] if x in ('S1A', 'S2A'))
+            if cible:
+                imprimees_communs[(regle['matter'], regle['subject'])] = cible
+                if regle.get('code'):
+                    imprimees_communs[(regle['matter'], regle['code'])] = cible
+    imprimees_transcrits = {}
+    for regle in transcriptions_document:
+        cible = tuple(x.lower() for x in regle.get('series_imprimees', ()) if x in ('S1A', 'S2A'))
+        if cible:
+            imprimees_transcrits[regle['sujet']] = cible
+    def series_sa(matiere, e):
+        note = e.get('series_note', '')
+        exacte = re.fullmatch(r'Séries? : (S1A|S2A)', note)
+        if exacte:
+            return (exacte[1].lower(),)
+        if 'S1A' in note or 'S2A' in note:
+            return tuple(x for x in ('s1a', 's2a') if x.upper() in note)
+        for cle in ((matiere, e.get('s')), (matiere, e.get('code'))):
+            if cle in imprimees_communs:
+                return imprimees_communs[cle]
+        if e.get('s') in imprimees_transcrits:
+            return imprimees_transcrits[e['s']]
+        return ('s1a', 's2a')
+    import copy as _copy_sa
+    for (serie, matiere), entrees in list(records.items()):
+        if serie != 's1a-s2a':
+            continue
+        for e in entrees:
+            for cible in series_sa(matiere, e):
+                copie = _copy_sa.deepcopy(e)
+                # La note « Séries : S1A » devient inutile dans la vue séparée.
+                if re.fullmatch(r'Séries? : (S1A|S2A)', copie.get('series_note', '')):
+                    copie.pop('series_note')
+                records[cible, matiere].append(copie)
+        del records[serie, matiere]
+    print('S1A/S2A séparées selon les séries imprimées sur les en-têtes.')
+
     # En-tête imprimé : uniquement les corrigés HTML rattachés au catalogue final.
     # Une ancre délimite une épreuve d’un recueil ; ne jamais y mélanger les sessions.
     doc_pages={Path(q) for q in glob_corriges()}
@@ -1589,10 +1639,10 @@ def main():
             for nom in re.split(r'[|,/]',meta_series[1]):
                 nom=nom.strip().lower().replace('’',"'")
                 nom={'l1a':'l1','l1b':'l1',"l'1":'l1','l1':'l1','l2':'l2','s1':'s1','s2':'s2',
-                     's3':'s3','s4':'s4','s5':'s5','la':'la','l-ar':'lar','lar':'lar'}.get(nom)
+                     's3':'s3','s4':'s4','s5':'s5','la':'la','l-ar':'lar','lar':'lar','s1a':'s1a','s2a':'s2a'}.get(nom)
                 if nom and nom not in series: series.append(nom)
         if not series:
-            for jeton,serie in (('-l1-','l1'),('-l2-','l2'),('-l-','l1'),('-s1-','s1'),
+            for jeton,serie in (('-s1a-','s1a'),('-s2a-','s2a'),('-l1-','l1'),('-l2-','l2'),('-l-','l1'),('-s1-','s1'),
                                 ('-s2-','s2'),('-s-','s1')):
                 if jeton in q.name and serie not in series: series.append(serie)
             if '-l-' in q.name and 'l2' not in series: series.append('l2')
@@ -1650,7 +1700,7 @@ def main():
     # Séries techniques : accueil identique à S2 (matières directement), puis annales, fiches et exercices.
     # La page de série est écrite avant les pages de matière, qui renvoient vers elle.
     gabarit_hub=read('s2/index.html')
-    for s in ('s3','s4','s5','s4-s5','stidd','steg','t1-t2','f6'):
+    for s in ('s1a','s2a','s3','s4','s5','s4-s5','stidd','steg','t1-t2','f6'):
         if s not in panel: continue
         tuiles=[]
         for _,m in sorted(panel[s], key=lambda k:(ordre_matiere(s,k[1]),matlabel(k[1]))):
@@ -1735,7 +1785,7 @@ def main():
         if s in MATIERES_EN_TETE:
             h=ordonner_tuiles(h,s)
 
-        if s in ('s3','s4-s5','s1a-s2a','lar','la'):
+        if s in ('s3','s4-s5','s1a','s2a','lar','la'):
             debut='<!-- Début accès matières communes -->'; fin='<!-- Fin accès matières communes -->'
             h=re.sub(re.escape(debut)+'.*?'+re.escape(fin),'',h,flags=re.S)
             matieres=[]
@@ -1773,7 +1823,7 @@ def main():
             else: h=h.replace('</main>',block+'</main>',1)
             h=with_assets(p,h.replace('Archives : scans et notices par session','Archives par session'))
         write(p,h)
-    # S1A–S2A : la page de série est un menu de matières (comme S3), conservé tel quel.
+    # S1A et S2A : pages de série en menu de matières, générées ci-dessus.
     for s in ('s1','s2'):
         p=Path(f'{s}/maths/index.html')
         m='maths'
@@ -1904,6 +1954,18 @@ def main():
               f'<link rel="canonical" href="{cible}"><title>Sujet officiel (PDF)</title>'
               f'</head><body><p><a href="{cible}">Ouvrir le sujet officiel (PDF)</a></p></body></html>')
     print(f'{len(retraits)} transcriptions retirées du site, avec redirection vers le PDF exact.')
+    # Anciennes adresses du catalogue combiné S1A–S2A : redirection vers le
+    # choix entre les deux séries séparées, pour ne pas servir un catalogue
+    # périmé. Les sujets et corrigés eux-mêmes ne bougent pas.
+    for ancien in [Path('annales-par-serie/s1a-s2a/index.html')] + sorted(Path('annales-par-serie/s1a-s2a').glob('*/index.html')):
+        matiere_ancien = ancien.parent.name
+        cible = '../../s1a-s2a/' if matiere_ancien == 's1a-s2a' else f'../../../s1a-s2a/?matiere={matiere_ancien}'
+        write(ancien, '<!doctype html><html lang="fr"><head><meta charset="utf-8">'
+              '<meta name="viewport" content="width=device-width, initial-scale=1">'
+              f'<meta http-equiv="refresh" content="0;url={cible}">'
+              '<title>Séries S1A et S2A séparées</title></head><body>'
+              f'<p>Les séries S1A et S2A sont désormais séparées : <a href="{cible}">choisir S1A ou S2A</a>.</p>'
+              '</body></html>')
     print(f'{len(config)} pages matière ; {len(panel)} séries ; {len(year_index)} années ; {len(paths)} PDF ; {len(exact)} couples exacts ; {len(mismatches)} couples homonymes écartés')
 
 
