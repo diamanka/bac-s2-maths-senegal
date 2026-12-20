@@ -253,6 +253,20 @@ PAGES=[
     ('corrections/russe-0119g17a20-redige.html', 'corrige', {'rythme': 'oui'}),
     ('russe/l1/2020_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
     ('corrections/russe-2020g17a01-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('allemand/l1/2014_g1_lv2_sujet.html', 'sujet', {'source': 'web', 'parties': 'de', 'partiel': 'oui'}),
+    ('corrections/allemand-lv2-2014-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('espagnol/l1/2014_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-l-2014-g1-lv2-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('russe/l1/2007_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/russe-l-2007-g1-lv2-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('russe/l1/2009_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/russe-l-2009-g1-lv2-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('russe/l1/2010_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/russe-l-2010-g1-lv2-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('russe/l1/2011_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/russe-l-2011-g1-lv2-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('russe/l1/2012_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/russe-l-2012-g1-lv2-redige.html', 'corrige', {'rythme': 'oui'}),
 ]
 
 def ajouter_styles():
