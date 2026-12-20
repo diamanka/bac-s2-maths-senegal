@@ -173,3 +173,47 @@ body.doc-page p.doc-remarque>strong:first-child{color:var(--doc-ambre)}
 /* Résultats encadrés : texte vert foncé sur fond vert doux, bien repérable */
 body.doc-page .res,body.doc-page strong.doc-res{color:#006b34}
 @media print{body.doc-page .q,body.doc-page .rep strong,body.doc-page .res,body.doc-page strong.doc-res{color:#000}}
+
+/* ===== Style couleurs proposé à Ousmane (20/12/2026 21 h 02) =====
+   Mots clés en couleurs différentes, rôles stables partout, pas d'arc-en-ciel :
+   titres bleu profond ; bandeau Exercice/Problème vert texte blanc ;
+   sous-parties et questions violet ; mots clés et définitions orange foncé
+   gras sur fond jaune très clair ; méthode/astuce turquoise encadré fond
+   bleu très clair ; attention/piège rouge doux encadré fond rose très clair ;
+   résultats et formules finales encadrés verts ; exemples fond gris-bleu très
+   clair, titre bleu ; dissertation/commentaire : problématique violet,
+   arguments bleu, exemples orange, conclusion vert. Contraste téléphone,
+   énoncés fidèles, seule la présentation change. */
+body.doc-page{--doc-bleu-profond:#143a55;--doc-mot:#b34a00;--doc-mot-doux:#fff6dd;--doc-methode-doux:#e8f4fb;--doc-attention:#c0392b;--doc-attention-doux:#fdecea;--doc-exemple-doux:#eef2f7}
+body.doc-page main h1{color:var(--doc-bleu-profond)}
+body.doc-page main h3,body.doc-page main h4{color:var(--doc-violet)}
+body.doc-page .q{color:var(--doc-violet)}
+/* Mots clés : gras hors réponses/résultats, orange foncé sur jaune très clair */
+body.doc-page main p strong,body.doc-page main li strong{color:var(--doc-mot);background:var(--doc-mot-doux);padding:.02rem .25rem;border-radius:.3rem}
+body.doc-page .rep strong,body.doc-page .res strong,body.doc-page strong.doc-res,body.doc-page .doc-bandeau strong,body.doc-page table strong{color:inherit;background:none;padding:0}
+body.doc-page .rep strong{color:#006b34}
+/* Définitions : orange foncé, fond jaune très clair */
+body.doc-page main h2.doc-def,body.doc-page main h3.doc-def{color:var(--doc-mot);background:var(--doc-mot-doux);border-left-color:#e8a33d}
+body.doc-page p.doc-def{border-left-color:#e8a33d;background:var(--doc-mot-doux)}
+body.doc-page p.doc-def>strong:first-child{color:var(--doc-mot)}
+/* Méthode / astuce : turquoise, fond bleu très clair */
+body.doc-page main h2.doc-methode,body.doc-page main h3.doc-methode{color:var(--doc-turquoise);background:var(--doc-methode-doux);border-left-color:var(--doc-turquoise)}
+body.doc-page p.doc-methode{border-left-color:var(--doc-turquoise);background:var(--doc-methode-doux)}
+body.doc-page p.doc-methode>strong:first-child{color:var(--doc-turquoise)}
+/* Attention / piège : rouge doux, fond rose très clair */
+body.doc-page main h2.doc-attention,body.doc-page main h3.doc-attention{color:var(--doc-attention);background:var(--doc-attention-doux);border-left-color:var(--doc-attention)}
+body.doc-page p.doc-attention{border-left-color:var(--doc-attention);background:var(--doc-attention-doux)}
+body.doc-page p.doc-attention>strong:first-child{color:var(--doc-attention)}
+/* Exemples : fond gris-bleu très clair, titre bleu */
+body.doc-page p.doc-exemple,body.doc-page .doc-exemple{border-left:5px solid var(--doc-bleu);background:var(--doc-exemple-doux);padding:.55rem .85rem;border-radius:0 .5rem .5rem 0;margin:.7rem 0}
+body.doc-page p.doc-exemple>strong:first-child{color:var(--doc-bleu)}
+body.doc-page main h2.doc-exemple,body.doc-page main h3.doc-exemple{color:var(--doc-bleu);background:var(--doc-exemple-doux);border:0;border-left:6px solid var(--doc-bleu);border-radius:0 .55rem .55rem 0;padding:.45rem .85rem;margin:1.5rem 0 .7rem}
+/* Dissertation / commentaire : problématique violet, arguments bleu, exemples orange, conclusion vert */
+body.doc-page p.doc-problematique{border-left:5px solid var(--doc-violet);background:var(--doc-violet-doux);padding:.55rem .85rem;border-radius:0 .5rem .5rem 0;margin:.7rem 0}
+body.doc-page p.doc-problematique>strong:first-child{color:var(--doc-violet)}
+body.doc-page p.doc-argument{border-left:5px solid var(--doc-bleu);background:var(--doc-bleu-doux);padding:.55rem .85rem;border-radius:0 .5rem .5rem 0;margin:.7rem 0}
+body.doc-page p.doc-argument>strong:first-child{color:var(--doc-bleu)}
+body.doc-page p.doc-conclusion{border-left:5px solid var(--doc-vert);background:var(--doc-vert-doux);padding:.55rem .85rem;border-radius:0 .5rem .5rem 0;margin:.7rem 0}
+body.doc-page p.doc-conclusion>strong:first-child{color:#006b34}
+body.doc-page main h2.doc-conclusion,body.doc-page main h3.doc-conclusion{color:#006b34;background:var(--doc-vert-doux);border:0;border-left:6px solid var(--doc-vert);border-radius:0 .55rem .55rem 0;padding:.45rem .85rem;margin:1.5rem 0 .7rem}
+@media print{body.doc-page main p strong,body.doc-page main li strong{color:#000;background:none}}

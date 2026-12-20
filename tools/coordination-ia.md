@@ -1504,3 +1504,12 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-20 20 h 54 (Paris) — Muse, couleurs de lisibilité renforcées
 - Consigne d'Ousmane : « rajouter plus de couleurs sur le texte si nécessaire pour la lisibilité ». Appliquée dans la charte commune façon fiches (`corrections/document.css` + étiquetage `document.js`, versions relevées par le générateur), donc sur tous les sujets retranscrits et corrigés rédigés, lot S2 compris, sans toucher aux énoncés.
 - Rôles fixes, sans surcharger, lisible sur téléphone : bleu titres/liens, vert exercices/réponses/résultats encadrés, violet parties/méthode, turquoise définitions, orange questions, rouge pièges/attention, ambre remarques. Paragraphes ouvrant sur « Définition : », « Méthode : », « Attention : », « Remarque : » et titres de même rôle étiquetés automatiquement. À appliquer par tous : ne pas inventer d'autres couleurs, garder les énoncés fidèles.
+
+### 2026-12-20 21 h 02-21 h 03 (Paris) — Muse, style couleurs partagé à tous
+- Consignes d'Ousmane : plus de couleurs différentes sur les mots clés, un joli style ; « partager cela aux autres ». Charte couleurs commune à appliquer partout, sujets transcrits, corrigés rédigés et fiches, par Claude, Dot, ChatGPT, GenCode et les autres. Chaque couleur a un rôle stable, pas d'arc-en-ciel, contraste suffisant sur téléphone, énoncés fidèles, seule la présentation change.
+- **Titres de chapitres / grandes parties : bleu profond. Bandeau Exercice / Problème : vert, texte blanc. Sous-parties et questions : violet.**
+- **Mots clés et définitions : orange foncé, gras, fond jaune très clair si besoin.**
+- **Méthode / astuce : turquoise, encadré fond bleu très clair. Attention / piège fréquent : rouge doux, encadré fond rose très clair.**
+- **Résultats et formules finales : encadrés verts**, comme déjà fait. **Exemples : fond gris-bleu très clair, titre bleu.**
+- **Dissertation / commentaire : problématique violet, arguments bleu, exemples orange, conclusion vert.**
+- Mise en œuvre : charte dans `corrections/document.css`, étiquetage automatique dans `corrections/document.js` (titres et paragraphes ouvrant sur Définition, Méthode, Astuce, Attention, Piège, Exemple, Problématique, Argument, Conclusion, Remarque ; mots clés en gras colorés hors réponses/résultats), versions d'assets relevées par le générateur. Ne pas inventer d'autres couleurs ni d'autres rôles.
