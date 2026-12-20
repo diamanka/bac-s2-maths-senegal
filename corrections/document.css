@@ -96,3 +96,41 @@ html[dir="rtl"].doc-lecture .doc-feuille,.doc-lecture body[dir="rtl"] .doc-feuil
   .doc-lecture .doc-bac-ligne strong{font-size:29px}
   .doc-lecture .doc-bac-titre strong{font-size:26px}
 }
+
+/* ===== Mise en forme « fiches » (chantier du 20/12/2026) =====
+   Charte commune aux sujets retranscrits et aux corrigés rédigés, inspirée
+   des fiches de révision : bleu pour les titres, vert pour les exercices et
+   les résultats encadrés, violet pour les parties et la méthode, rouge
+   réservé aux pièges. Seule la présentation change : les énoncés restent
+   fidèles au texte original, aucune phrase n'est modifiée. */
+body.doc-page{--doc-bleu:#1b5fc4;--doc-vert:#00853f;--doc-vert-doux:rgba(0,133,63,.08);--doc-violet:#7d3c98;--doc-violet-doux:rgba(125,60,152,.07);--doc-bleu-doux:rgba(27,95,196,.07)}
+body.doc-page main h2{color:var(--doc-bleu);border-bottom:2px solid var(--doc-bleu-doux);padding-bottom:.3rem}
+body.doc-page main h3{color:var(--doc-violet)}
+/* Exercice / problème : bandeau vert façon fiche, bien différencié */
+body.doc-page main h2.doc-exo,body.doc-page main h3.doc-exo{
+  color:#fff;background:linear-gradient(135deg,#00853f,#16a085);border:0;border-radius:.55rem;
+  padding:.5rem .85rem;margin:1.7rem 0 .8rem;font-size:1.12rem;line-height:1.35}
+body.doc-page main h2.doc-exo::before,body.doc-page main h3.doc-exo::before{content:none}
+/* Partie / sujet / dissertation / commentaire : grandes lignes violettes */
+body.doc-page main h2.doc-partie,body.doc-page main h3.doc-partie{
+  color:var(--doc-violet);background:var(--doc-violet-doux);border:0;border-left:6px solid var(--doc-violet);
+  border-radius:0 .55rem .55rem 0;padding:.45rem .85rem;margin:1.5rem 0 .7rem}
+/* Boîtes façon fiches */
+body.doc-page .ex,body.doc-page .solution{border:1px solid var(--line,#d5e2ec);border-left:6px solid var(--doc-bleu);border-radius:.7rem;padding:.9rem 1rem;margin:1.1rem 0;background:var(--card,#fff)}
+body.doc-page .ex>h2{color:var(--doc-bleu)}
+body.doc-page .rep{border-left:5px solid var(--doc-vert);background:var(--doc-vert-doux)}
+body.doc-page blockquote{border-left:5px solid var(--doc-violet);background:var(--doc-violet-doux)}
+body.doc-page table th{background:var(--doc-bleu-doux);color:var(--doc-bleu)}
+/* Formules et résultats encadrés, comme à la fin d'un raisonnement */
+body.doc-page .formule{border:1.5px solid var(--doc-bleu);background:var(--doc-bleu-doux);border-radius:.5rem;padding:.55rem .7rem;font-weight:600}
+body.doc-page .res,body.doc-page strong.doc-res{
+  display:inline-block;margin:.25rem 0;padding:.18rem .65rem;border:2px solid var(--doc-vert);
+  border-radius:.45rem;background:var(--doc-vert-doux);font-weight:750;overflow-wrap:anywhere}
+/* Encadré jaune réduit : petite référence, deux lignes maximum, le sujet remonte */
+body.doc-page .warn,body.doc-page .avis,body.doc-page .doc-notice{
+  margin:.5rem 0 .8rem;padding:.4rem .7rem;border:1px solid #d9b64a;border-radius:.5rem;
+  background:#fff8e1;color:#5c4300;font-size:.86rem;line-height:1.45}
+body.doc-page .doc-notice strong{display:inline;margin:0 .35rem 0 0}
+body.doc-page .doc-notice p{margin:.25rem 0 0}
+:root[data-theme="dark"] body.doc-page .warn,:root[data-theme="dark"] body.doc-page .avis{background:#33291d;color:#f3dfae;border-color:#c99a2e}
+@media print{body.doc-page main h2.doc-exo{color:#00853f;background:#fff;border:2px solid #00853f}body.doc-page .res,body.doc-page strong.doc-res{background:#fff}}
