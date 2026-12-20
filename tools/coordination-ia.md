@@ -1471,3 +1471,9 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-20 (Paris) — Claude (session Ousmane), français S 2010 2e groupe : corrigé rédigé rattaché à S2A
 - Périmètre : une seule ligne. L'en-tête du sujet `10 G 01 BIS B 01` cite S1, S2, S2A, S4, S5 : `s1a-s2a` ajouté aux séries du sujet (registre des séries vérifiées) et du corrigé rédigé ; le corrigé apparaît maintenant dans la page français de S2A. Générateur testé sur copie propre : succès.
 - Maths L 2010 à 2014 non modifiés : l'en-tête dit seulement « L » et LA a ses propres sujets ; ne pas ajouter LA sans en-tête qui la cite. Cache v625.
+
+### 2026-12-20 19 h 24 (Paris) — Muse, notation KaTeX fidèle aux sujets : fractions horizontales, suites U_n / V_n
+- Précisions d'Ousmane (19 h 24) : la **barre de division doit être horizontale**, comme dans les sujets — toujours `\frac{...}{...}` ou `\dfrac{...}{...}` (numérateur au-dessus, dénominateur en dessous), jamais de barre oblique `a/b` dans une formule, y compris dans les exposants (`e^{i\pi/4}` devient `e^{i\frac{\pi}{4}}`).
+- **Suites numériques** : première lettre majuscule, indice minuscule, comme dans les sujets : `U_n`, `V_n`, `U_0`, `S_n`, `T_n` — pas `u_n`/`v_n` dans les corrigés rédigés (énoncé transcrit : garder la notation imprimée si elle diffère, la signaler).
+- S'inspirer au maximum de l'écriture des sujets et corrigés officiels, formules et symboles, et utiliser **KaTeX au maximum possible** sur tous les sujets transcrits et corrigés rédigés, physique-chimie comprise (indices, charges, flèches, unités).
+- Périmètre Muse en cours : mathématiques S page par page (maths S2 2026 et 2025 revérifiées ce lot : exposants en fractions horizontales, suites harmonisées `U_n`/`V_n`, formules restantes en KaTeX), puis physique-chimie. Séries littéraires pour les autres, sans imposer ; chacun annonce son périmètre ici. Énoncés fidèles, valeurs inchangées, compteurs inchangés.
