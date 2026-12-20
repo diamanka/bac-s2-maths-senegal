@@ -106,10 +106,14 @@ html[dir="rtl"].doc-lecture .doc-feuille,.doc-lecture body[dir="rtl"] .doc-feuil
 body.doc-page{--doc-bleu:#1b5fc4;--doc-vert:#00853f;--doc-vert-doux:rgba(0,133,63,.08);--doc-violet:#7d3c98;--doc-violet-doux:rgba(125,60,152,.07);--doc-bleu-doux:rgba(27,95,196,.07)}
 body.doc-page main h2{color:var(--doc-bleu);border-bottom:2px solid var(--doc-bleu-doux);padding-bottom:.3rem}
 body.doc-page main h3{color:var(--doc-violet)}
-/* Exercice / problème : bandeau vert façon fiche, bien différencié */
+/* Exercice / problème : titre lisible, repère vert limité à la bordure. */
 body.doc-page main h2.doc-exo,body.doc-page main h3.doc-exo{
-  color:#fff;background:linear-gradient(135deg,#00853f,#16a085);border:0;border-radius:.55rem;
+  color:#143a55;background:#f2f6fa;border:0;border-inline-start:4px solid #367762;border-radius:.28rem;
   padding:.5rem .85rem;margin:1.7rem 0 .8rem;font-size:1.12rem;line-height:1.35}
+@media screen{
+  :root:not(.doc-lecture)[data-theme="dark"] body.doc-page main :is(h2,h3).doc-exo{
+    color:#e4edf7;background:#202c3b;border-inline-start-color:#78b49d}
+}
 body.doc-page main h2.doc-exo::before,body.doc-page main h3.doc-exo::before{content:none}
 /* Partie / sujet / dissertation / commentaire : grandes lignes violettes */
 body.doc-page main h2.doc-partie,body.doc-page main h3.doc-partie{
@@ -133,7 +137,7 @@ body.doc-page .warn,body.doc-page .avis,body.doc-page .doc-notice{
 body.doc-page .doc-notice strong{display:inline;margin:0 .35rem 0 0}
 body.doc-page .doc-notice p{margin:.25rem 0 0}
 :root[data-theme="dark"] body.doc-page .warn,:root[data-theme="dark"] body.doc-page .avis{background:#33291d;color:#f3dfae;border-color:#c99a2e}
-@media print{body.doc-page main h2.doc-exo{color:#00853f;background:#fff;border:2px solid #00853f}body.doc-page .res,body.doc-page strong.doc-res{background:#fff}}
+@media print{body.doc-page main :is(h2,h3).doc-exo{color:#143a55;background:#fff;border:0;border-inline-start:2px solid #367762}body.doc-page .res,body.doc-page strong.doc-res{background:#fff}}
 
 /* Formules KaTeX : lisibles sur téléphone, défilement horizontal si trop larges */
 .doc-math .katex{font-size:1.06em}
@@ -176,7 +180,7 @@ body.doc-page .res,body.doc-page strong.doc-res{color:#006b34}
 
 /* ===== Style couleurs proposé à Ousmane (20/12/2026 21 h 02) =====
    Mots clés en couleurs différentes, rôles stables partout, pas d'arc-en-ciel :
-   titres bleu profond ; bandeau Exercice/Problème vert texte blanc ;
+   titres bleu profond ; Exercice/Problème avec repère vert en bordure ;
    sous-parties et questions violet ; mots clés et définitions orange foncé
    gras sur fond jaune très clair ; méthode/astuce turquoise encadré fond
    bleu très clair ; attention/piège rouge doux encadré fond rose très clair ;
