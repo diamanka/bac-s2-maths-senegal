@@ -80,7 +80,7 @@ def visible(p,mat,f,lecon=False):
     if not ss: return True
     if lecon and base_de(mat) in MATIERES_PARTAGEES: return True
     s=serie_page(p)
-    if s: return s in ss
+    if s: return s in ss or (s in ('s1a','s2a') and 's1a-s2a' in ss)
     if mat in VIRTUELS: return any(x in NIVEAU_L for x in ss)
     if mat in ('maths','physique'): return any(x not in NIVEAU_L for x in ss)
     return True
@@ -225,9 +225,10 @@ def entrainement(p,mat,fiches,url):
     mi=ALIASES.get(m,m)
     if (serie_page(p) in ('s3','s1a','s2a','s1a-s2a') and mi in ('maths','physique')) or mi in MATIERES_PARTAGEES:
         # Plus d'exercices généraux : renvoi vers les exercices de S1 (même programme).
-        cible=url(p,f"s1/{mi}/index.html")+'#exercices'
-        return ('<div class="ex-grid"><article class="ex-card"><span class="ex-badge">Même programme que S1</span>'
-                '<h3>Exercices corrigés</h3><p>Les exercices de cette matière sont ceux de la série S1 (même programme).</p>'
+        ref='s2' if serie_page(p)=='s2a' else 's1'
+        cible=url(p,f"{ref}/{mi}/index.html")+'#exercices'
+        return ('<div class="ex-grid"><article class="ex-card"><span class="ex-badge">Même programme que '+ref.upper()+'</span>'
+                '<h3>Exercices corrigés</h3><p>Les exercices de cette matière sont ceux de la série '+ref.upper()+' (même programme).</p>'
                 f'<p><a href="{escape(cible)}">Ouvrir les exercices</a></p></article></div>')
     for i,f in enumerate(fiches.get(b,()),1):
         if not visible(p,m,f): continue
