@@ -1269,6 +1269,19 @@ def main():
                     copie.pop('series_note')
                 records[cible, matiere].append(copie)
         del records[serie, matiere]
+    # Les règles de promotion des PDF rapatriés nomment encore l'ancienne
+    # entité combinée : les traduire vers les séries séparées où la fiche
+    # a réellement été réaffectée, sinon la promotion ne trouve plus la
+    # fiche et le déploiement échoue.
+    for regle in rapatries:
+        if 's1a-s2a' not in regle['series']:
+            continue
+        cibles = [s for s in ('s1a', 's2a')
+                  if any((e.get('s'), e.get('y'), e.get('g')) ==
+                         (regle['sujet'], regle['annee'], regle['groupe'])
+                         for e in records.get((s, regle['matiere']), ()))]
+        assert cibles, regle
+        regle['series'] = [s for s in regle['series'] if s != 's1a-s2a'] + cibles
     print('S1A/S2A séparées selon les séries imprimées sur les en-têtes.')
 
     # En-tête imprimé : uniquement les corrigés HTML rattachés au catalogue final.

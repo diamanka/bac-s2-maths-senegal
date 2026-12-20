@@ -1433,3 +1433,8 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Fiches de révision : mêmes fiches partagées partout, aucune duplication ; S1A suit les fiches S1 en maths/physique, S2A celles de S2 en maths et la banque physique commune.
 - Accueil : ordre S1, S2, S1A, S2A. Anciennes adresses du catalogue combiné redirigées vers le choix S1A/S2A. Compteurs 1er groupe prioritaires inchangés : 908/987 (92,0 %, 79 manquants).
 - Prochaine action attendue : ne pas recréer d'entité combinée S1A-S2A ; tout nouveau sujet est rattaché à S1A et/ou S2A selon son en-tête imprimé.
+
+### 2026-12-20 14 h 30 (Paris) — Muse, déblocage du déploiement S1A/S2A
+- Les runs Pages des PR #240 et #241 ont échoué à l'étape générateur, la séparation n'était donc pas en ligne. Cause reproduite en local sur clone complet : la séparation supprime les fiches `s1a-s2a` avant la promotion des PDF rapatriés, dont 32 règles nomment encore l'ancienne entité combinée ; ensuite les fiches maths S2A dépaquetttaient 3 valeurs sur des tuples de 2.
+- Correctif : traduction des règles `s1a-s2a` vers S1A/S2A selon les fiches réellement réaffectées, icône fixe pour les fiches maths S2A. Générateur relancé en local : succès, hubs S1A/S2A, catalogues maths/physique séparés, philosophie ancienne absente de S1A, redirections de l'ancien catalogue, compteurs 908/987 inchangés.
+- Prochaine action attendue : vérification en ligne après déploiement avant de déclarer le lot terminé ; ne pas recréer d'entité combinée.
