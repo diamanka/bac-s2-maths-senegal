@@ -19,6 +19,14 @@ PAGES=[
     ('corrections/arabe-l-2019-g1-lv2-redige.html','corrige',{'repere':'En traduction, vérifie d’abord qui parle et à qui. Relis ensuite le passage en français pour vérifier que les pronoms désignent toujours les bonnes personnes.'}),
     ('corrections/arabe-l-2019-g2-lv2-redige.html','corrige',{'repere':'Dans une question de compréhension, distingue ce que chaque personnage affirme de ce que le récit présente comme un fait.'}),
     ('corrections/arabe-l-2021-g2-lv2-redige.html','corrige',{'repere':'Pour compléter un dialogue, relis la réplique précédente : ta réponse doit lui faire suite et garder le même interlocuteur.'}),
+    ('arabe/l1/2009_lv1_g1_sujet.html','sujet',{'source':'web','langue':'ar'}),
+    ('arabe/l1/2015_lv1_g1_sujet.html','sujet',{'source':'Office du Bac','langue':'ar'}),
+    ('arabe/l1/2016_lv1_g2_sujet.html','sujet',{'source':'web','langue':'ar'}),
+    ('portugais/l1/2015_g1_lv1_sujet.html','sujet',{'source':'Office du Bac'}),
+    ('corrections/arabe-l-2009-g1-lv1-redige.html','corrige',{'repere':'Pour un changement de nombre, repère d’abord le sujet. Vérifie ensuite séparément les pronoms, les noms et les accords qui en dépendent.'}),
+    ('corrections/arabe-l-2015-g1-lv1-redige.html','corrige',{'repere':'Dans une question vrai ou faux, commence par décider si l’énoncé correspond au texte, puis relève le passage précis qui justifie ta réponse.'}),
+    ('corrections/arabe-l-2016-g2-lv1-redige.html','corrige',{'repere':'En traduction, vérifie les liens entre les idées (cause, conséquence, opposition) avant de chercher à rendre chaque mot isolément.'}),
+    ('corrections/portugais-l-2015-g1-lv1-redige.html','corrige',{'repere':'Pour respecter les 120 à 150 mots de la production écrite, prépare deux arguments illustrés, puis compte les mots après la relecture.'}),
 ]
 
 def ajouter_styles():
