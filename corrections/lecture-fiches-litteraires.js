@@ -122,6 +122,27 @@
     if (partie) titre.dataset.teinte = String(index++ % 3);
   }
 
+  // Les réponses restent intactes : seul le rôle des paragraphes est signalé.
+  if (mode === 'corrige' && script.dataset.ensayo === 'oui') {
+    for (const tema of main.querySelectorAll('h3')) {
+      if (!/^Tema\s+[12]\s*[—–-]/iu.test(tema.textContent.trim())) continue;
+      tema.dataset.ficheRole = 'question';
+      const paragraphs = [];
+      for (let p = tema.nextElementSibling; p && !p.matches('h1,h2,h3'); p = p.nextElementSibling) {
+        const bloc = p.matches('.sample[lang="es"]') ? [...p.querySelectorAll(':scope > p')] : [p];
+        for (const n of bloc) {
+          if (n.matches('p') && !n.querySelector('small') && n.textContent.trim()) paragraphs.push(n);
+        }
+      }
+      if (paragraphs.length < 2) continue;
+      paragraphs.forEach((p,i) => {
+        if (/^(?:En conclusi[oó]n|Para concluir|Por eso)\b/iu.test(p.textContent.trim()) && i === paragraphs.length-1)
+          p.dataset.ficheRole = 'conclusion';
+        else p.dataset.ficheRole = i === 0 ? 'entree' : 'argument';
+      });
+    }
+  }
+
   if (mode === 'corrige' && script.dataset.repere) {
     const bloc = document.createElement('aside');
     bloc.className = 'fiche-repere';

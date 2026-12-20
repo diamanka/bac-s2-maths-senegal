@@ -45,6 +45,44 @@ PAGES=[
     ('corrections/maths-l-2008-g1-redige.html','corrige',{'maths':'oui','resultats':'0,96|y ≈ 76,17 x + 811,25|1 801 milliards de FCFA|y = 3(x + 2)'}),
     ('corrections/maths-l-2012-g1-redige.html','corrige',{'maths':'oui','resultats':'55 000 F|60 000 F|5 000n + 45 000|1 950 000 F|−0,995|374 000 abonnés'}),
     ('corrections/maths-l-2015-g1-redige.html','corrige',{'maths':'oui','resultats':'1/15|4/15|140/429|56/143|142/143|1,10 cm²','fractions':'1/15|4/15|140/429|56/143|142/143'}),
+    ('espagnol/l1/2013_g1_lv1_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-l-2013-g1-lv1-redige.html', 'corrige', {'ensayo': 'oui', 'repere': 'Dans un essai d’analyse, sépare deux causes distinctes, puis relie chaque solution au problème qu’elle cherche à résoudre.'}),
+    ('espagnol/l1/2013_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-l-2013-g1-lv2-redige.html', 'corrige', {'ensayo': 'oui', 'repere': 'Dans un commentaire, identifie le détail choisi, puis explique le contraste que ce détail fait apparaître dans le texte.'}),
+    ('espagnol/l1/2013_g2_lv1_sujet.html', 'sujet', {'source': 'web', 'titres-noyes': 'I- COMPRENSIÓN (08 Puntos)|II- COMPETENCIA LINGÜÍSTICA (06 Puntos)|III- ENSAYO (06 Puntos)'}),
+    ('corrections/espagnol-l-2013-g2-lv1-redige.html', 'corrige', {'ensayo': 'oui', 'repere': 'Si le sujet demande causes, conséquences et solutions, annonce les trois axes, puis vérifie que chaque paragraphe remplit son rôle.'}),
+    ('espagnol/l1/2014_g1_lv1_sujet.html', 'sujet', {'source': 'web'}),
+    ('corrections/espagnol-l-2014-g1-lv1-redige.html', 'corrige', {'ensayo': 'oui', 'repere': 'Lorsque tu donnes ton avis, formule ta position en une phrase et illustre chaque argument par un exemple précis.'}),
+    ('espagnol/l1/2014_g2_lv1_sujet.html', 'sujet', {'source': 'web', 'titres-noyes': 'I. COMPRENSIÓN (08 puntos)|II. COMPETENCIA LINGÜÍSTICA (6 puntos)|III. ENSAYO — Elige un tema y trátalo. (6 puntos)'}),
+    ('corrections/espagnol-l-2014-g2-lv1-redige.html', 'corrige', {'ensayo': 'oui', 'repere': 'Un discours commence en s’adressant à son public et se termine par un appel clair. Choisis au moins un argument qui justifie cet appel.'}),
+    ('arabe/l1/2006_lv1_g1_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2006-g1-lv1-redige.html', 'corrige', {'repere': 'Dans une question de compréhension, repère d’abord le passage qui répond à la consigne. Relis ta réponse pour vérifier qu’elle ne dit ni plus ni moins que ce passage.'}),
+    ('arabe/l1/2007_lv1_g1_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2007-g1-lv1-redige.html', 'corrige', {}),
+    ('arabe/l1/2007_lv2_g1_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2007-g1-lv2-redige.html', 'corrige', {'repere': 'Quand la consigne te demande de justifier, donne la réponse puis relève les mots du texte qui la prouvent.'}),
+    ('arabe/l1/2008_lv2_g1_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2008-g1-lv2-redige.html', 'corrige', {}),
+    ('arabe/l1/2009_lv2_g1_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2009-g1-lv2-redige.html', 'corrige', {}),
+    ('arabe/l1/2010_lv1_g1_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2010-g1-lv1-redige.html', 'corrige', {}),
+    ('arabe/l1/2010_lv1_g2_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2010-g2-lv1-redige.html', 'corrige', {}),
+    ('arabe/l1/2010_lv2_g1_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2010-g1-lv2-redige.html', 'corrige', {}),
+    ('arabe/l1/2010_lv2_g2_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2010-g2-lv2-redige.html', 'corrige', {'repere': 'En traduction, vérifie d’abord qui fait l’action et à quel moment. Reformule ensuite en français sans changer le sens.'}),
+    ('arabe/l1/2014_lv1_g1_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2014-g1-lv1-redige.html', 'corrige', {'repere': 'Si une consigne cite un mot sous une forme différente de celle du texte, relis le passage entier pour vérifier à quoi elle renvoie.'}),
+    ('arabe/l1/2014_lv2_g1_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2014-g1-lv2-redige.html', 'corrige', {}),
+    ('arabe/l1/2016_lv2_g2_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2016-g2-lv2-redige.html', 'corrige', {}),
+    ('arabe/l1/2018_lv1_g2_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2018-g2-lv1-redige.html', 'corrige', {'repere': 'Pour remettre des mots en ordre, repère d’abord le verbe ou le thème de la phrase, puis vérifie où se rattachent les compléments.'}),
+    ('arabe/l1/2018_lv2_g2_sujet.html', 'sujet', {'source': 'web', 'langue': 'ar'}),
+    ('corrections/arabe-l-2018-g2-lv2-redige.html', 'corrige', {'repere': 'Pour relier un mot à son contraire, vérifie le sens dans la phrase, pas seulement la ressemblance entre les formes.'}),
 ]
 
 def ajouter_styles():
@@ -60,7 +98,7 @@ def ajouter_styles():
         assert marqueur in contenu and contenu.count(b'<head>')==1, p
         prefix='../'*(p.count('/')-1) if p.startswith('corrections/') else '../../corrections/'
         attrs=' '.join(f'data-{k}="{escape(v,quote=True)}"' for k,v in data.items())
-        tags=f'<link rel="stylesheet" href="{prefix}lecture-fiches-litteraires.css?v=4"><script defer src="{prefix}lecture-fiches-litteraires.js?v=4" data-fiche="{mode}" {attrs}></script>'
+        tags=f'<link rel="stylesheet" href="{prefix}lecture-fiches-litteraires.css?v=5"><script defer src="{prefix}lecture-fiches-litteraires.js?v=5" data-fiche="{mode}" {attrs}></script>'
         fichier.write_bytes(contenu.replace(b'<head>',b'<head>'+tags.encode(),1))
         compte+=1
     print(f'{compte} transcriptions ou corrigés littéraires mis en forme.')

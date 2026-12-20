@@ -54,7 +54,7 @@ body.fiche-litteraire .fiche-provenance {
 }
 body.fiche-litteraire .fiche-provenance summary {cursor:pointer;text-decoration:underline}
 body.fiche-litteraire .fiche-repere {
-  background:#e8f5ef;color:#143d33;border-inline-start:4px solid #367762;
+  background:#e8f5f7;color:#15454d;border-inline-start:4px solid #267485;
   border-radius:.3rem;margin:1.1rem 0;padding:.58rem .75rem;break-inside:avoid;
 }
 body.fiche-litteraire .fiche-repere p {margin:.2rem 0}
@@ -126,3 +126,13 @@ body.fiche-litteraire .fiche-resultat math {vertical-align:middle}
 @media print {
   body.fiche-litteraire .fiche-exercice,body.fiche-litteraire .fiche-resultat {print-color-adjust:exact;-webkit-print-color-adjust:exact}
 }
+
+body.fiche-litteraire [data-fiche-role="question"] {
+  color:#502f69;border-block-end-color:#9174a8;
+}
+body.fiche-litteraire p[data-fiche-role] {
+  border-inline-start:.2rem solid;padding-inline-start:.6rem;break-inside:avoid;
+}
+body.fiche-litteraire p[data-fiche-role="entree"] {border-color:#785a92}
+body.fiche-litteraire p[data-fiche-role="argument"] {border-color:#285981}
+body.fiche-litteraire p[data-fiche-role="conclusion"] {border-color:#367762;background:#edf7f0}
