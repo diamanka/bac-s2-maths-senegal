@@ -42,7 +42,9 @@ window.__annalesMathReady=(function(){
     var t=(h.textContent||'').trim();
     if(/^(exercice|probl[èe]me)\b/i.test(t))h.classList.add('doc-exo');
     else if(/^(d[ée]finitions?|propri[ée]t[ée]s?|th[ée]or[èe]me)\b/i.test(t))h.classList.add('doc-def');
-    else if(/^(m[ée]thode|d[ée]marche|plan)\b/i.test(t))h.classList.add('doc-methode');
+    else if(/^(m[ée]thode|d[ée]marche|plan|astuces?)\b/i.test(t))h.classList.add('doc-methode');
+    else if(/^exemples?\b/i.test(t))h.classList.add('doc-exemple');
+    else if(/^conclusion\b/i.test(t))h.classList.add('doc-conclusion');
     else if(/^(attention|pi[èe]ges?|erreurs?\s+fr[ée]quentes?)\b/i.test(t))h.classList.add('doc-attention');
     else if(/^(partie|sujet\s*\d|dissertation|commentaire|texte|question\s*\d|i{1,3}\s*[.)-])/i.test(t))h.classList.add('doc-partie');
   });
@@ -51,7 +53,11 @@ window.__annalesMathReady=(function(){
   main.querySelectorAll('p').forEach(function(p){
     var t=(p.textContent||'').trim();
     if(/^d[ée]finitions?\s*:/i.test(t))p.classList.add('doc-def');
-    else if(/^(m[ée]thode|d[ée]marche)\s*:/i.test(t))p.classList.add('doc-methode');
+    else if(/^(m[ée]thode|d[ée]marche|astuce)\s*:/i.test(t))p.classList.add('doc-methode');
+    else if(/^exemples?\s*:/i.test(t))p.classList.add('doc-exemple');
+    else if(/^probl[ée]matique\s*:/i.test(t))p.classList.add('doc-problematique');
+    else if(/^arguments?\s*:/i.test(t))p.classList.add('doc-argument');
+    else if(/^conclusion\s*:/i.test(t))p.classList.add('doc-conclusion');
     else if(/^(attention|pi[èe]ge)\s*:/i.test(t))p.classList.add('doc-attention');
     else if(/^(remarques?|note)\s*:/i.test(t))p.classList.add('doc-remarque');
   });
