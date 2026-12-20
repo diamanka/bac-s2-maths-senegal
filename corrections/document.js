@@ -1,3 +1,35 @@
+/* Mise en forme « fiches » (20/12/2026) : étiquetage de présentation seule.
+   Aucun texte n'est modifié, sauf l'encadré jaune des sujets retranscrits,
+   réduit à une petite référence de deux lignes maximum pour que le sujet
+   remonte. Les énoncés restent fidèles au texte original. */
+(function(){
+  var main=document.querySelector('main'); if(!main)return;
+  // Titres d'exercice / de partie : classes pour les bandeaux colorés.
+  main.querySelectorAll('h2,h3').forEach(function(h){
+    var t=(h.textContent||'').trim();
+    if(/^(exercice|probl[èe]me)\b/i.test(t))h.classList.add('doc-exo');
+    else if(/^(partie|sujet\s*\d|dissertation|commentaire|texte|question\s*\d|i{1,3}\s*[.)-])/i.test(t))h.classList.add('doc-partie');
+  });
+  // Résultats encadrés : le <strong> final d'un paragraphe de corrigé,
+  // quand il porte une égalité ou une réponse. Présentation seule.
+  if(document.querySelector('meta[name=annales-corrige-redige]')){
+    main.querySelectorAll('p > strong:last-child').forEach(function(s){
+      var t=(s.textContent||'').trim();
+      if(t.length>140)return;
+      if(/=/.test(t)||/^(r[ée]ponse|solutions?|r[ée]sultat|donc|d['’]o[ùu])\b/i.test(t))s.classList.add('doc-res');
+    });
+  }
+  // Encadré jaune des sujets retranscrits : petite référence seulement.
+  if(document.querySelector('meta[name=annales-sujet-transcrit]')){
+    var bandeau=main.querySelector('.bandeau');
+    var src=bandeau?(bandeau.textContent||'').match(/Source\s*:\s*(Office du Bac|web)/i):null;
+    var partielle=bandeau&&/partiell/i.test(bandeau.textContent||'');
+    var ref=(src&&/office/i.test(src[1]))
+      ? 'Sujet retranscrit depuis l’Office du Bac — transcription '+(partielle?'partielle ':'')+'non officielle.'
+      : 'Sujet retranscrit (source : web) — transcription '+(partielle?'partielle ':'')+'non officielle.';
+    main.querySelectorAll('.warn').forEach(function(w){w.textContent=ref});
+  }
+})();
 /* Format « document » : classe de page, badge en tête, encadré non officiel après le contenu. */
 (function(){
   var b=document.body; if(!b)return;
