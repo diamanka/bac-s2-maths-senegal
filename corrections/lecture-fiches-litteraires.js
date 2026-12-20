@@ -37,16 +37,44 @@
     card.append(details);
   }
 
+  // Les intitulés hérités de l'OCR qui partagent un paragraphe avec une question
+  // sont repérés mot pour mot ; seul leur habillage change.
+  const titresNoyes = mode === 'sujet' ? (script.dataset.titresNoyes || '').split('|').filter(Boolean) : [];
+  for (const intitule of titresNoyes) {
+    const parcours = document.createTreeWalker(main, NodeFilter.SHOW_TEXT, {
+      acceptNode(n) {
+        return n.parentElement.closest('p') && !n.parentElement.closest('details,h2,h3,h4') &&
+          n.data.includes(intitule) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+      }
+    });
+    const texte = parcours.nextNode();
+    if (!texte) continue;
+    const titreTexte = texte.splitText(texte.data.indexOf(intitule));
+    titreTexte.splitText(intitule.length);
+    const titre = document.createElement('span');
+    titre.className = 'fiche-intertitre fiche-partie fiche-partie-isolee';
+    titre.dataset.teinte = String((titresNoyes.indexOf(intitule)+1)%3);
+    titre.setAttribute('role','heading');
+    titre.setAttribute('aria-level','3');
+    titreTexte.before(titre);
+    titre.append(titreTexte);
+  }
+
   const ar = mode === 'sujet' && script.dataset.langue === 'ar';
-  const candidats = [...main.querySelectorAll(ar ? 'h2,h3,h4,[lang="ar"] p:has(> strong:first-child)' : 'h2,h3,h4')];
+  const economie = mode === 'sujet' && script.dataset.parties === 'eco';
+  const allemand = mode === 'sujet' && script.dataset.parties === 'de';
+  const candidats = [...main.querySelectorAll('h2,h3,h4' +
+    (ar ? ',[lang="ar"] p:has(> strong:first-child)' : economie ? ',p:has(> strong:first-child)' : ''))];
   const grandesPartiesAr = /^(?:أولا|اولا|ثانيا|ثالثا)\s*(?::|：|[-–—])/u;
   let index = 0;
   for (const h of candidats) {
     const texte = h.textContent.trim();
     const texteSansVoyelles = texte.replace(/[\u064B-\u065F\u0670]/gu,'');
     const partie = mode === 'corrige' ? h.tagName === 'H2' :
-      /^(?:SUJET\s+(?:[IVX]+|\d+)|[IVX]+\s*[.)–—:\-])/i.test(texte) ||
-      (ar && grandesPartiesAr.test(texteSansVoyelles));
+      /^(?:SUJET\s+(?:[IVX]+|\d+)|[IVX]+\s*[.)–—:/\-])/i.test(texte) ||
+      (ar && grandesPartiesAr.test(texteSansVoyelles)) ||
+      (economie && h.tagName === 'P' && /^[A-D]\.\s+\p{Lu}/u.test(texte)) ||
+      (allemand && h.tagName === 'H3' && /^[1-3][.\s]+(?:COMPREHENSION|COMPETENCE|EXPRESSION)/u.test(texte));
     if (h.tagName === 'P' && !partie) continue;
     if (!partie && h.tagName === 'H2' && mode === 'sujet') continue;
     const titre = h.tagName === 'P' ? h.firstElementChild : h;
