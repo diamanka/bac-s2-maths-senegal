@@ -105,7 +105,9 @@ def appliquer(records, meta, canon):
                 e[key]=value
                 if key=='c' and 'aide' in r:e['aide']=r['aide']
                 if key=='c' and 'cn' in r:e['cn']=r['cn']
-            if r.get('corrige_partiel') and e.get('cl') == r.get('cl') and not e.get('c'):
+            partiel_html = e.get('cl') == r.get('cl') and not e.get('c')
+            partiel_pdf = r.get('c') and e.get('c') == r['c'] and not e.get('cl')
+            if r.get('corrige_partiel') and (partiel_html or partiel_pdf):
                 e['corrige_partiel'] = True
             es[:]=[x for x in es if not (
                 not (x.get('s') or x.get('scan') or x.get('documents'))
