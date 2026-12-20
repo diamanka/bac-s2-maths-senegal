@@ -1411,3 +1411,8 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-20, 0 h (Paris) — Dot, rattachements de SVT 2015
 - Après contrôle octet pour octet de l’original en ligne, l’ancienne adresse de la transcription SVT 2015 S2 est redirigée vers le PDF. L’épreuve est aussi rattachée aux parcours S2A (pas S1A), S4 et S5. Le corrigé rédigé partiel reste inchangé et accessible.
+
+### 2026-12-20, 3 h (Paris) — Dot, deux transcriptions d’allemand redirigées
+- [Allemand LV2 2007](../allemand/l2/2007_g1_sujet.pdf) (07 G 11 A 01, L1b/L’1/L2) et [LV1 2016](../allemand/l1/2016_g1_sujet.pdf) (16 G 06 A 01, L1a/L1b/L’1/L2) : originaux de Terminales Examen déjà publics et identiques octet pour octet. Retrait des deux transcriptions redondantes, ancienne adresse redirigée et corrigé de chaque épreuve conservé. Ne pas retélécharger.
+- Philosophie L 2014 : PDF de Terminales Examen déjà hébergé à l’identique. Espagnol LV1 2023 : la copie archivée de l’Office est identique au corrigé déjà hébergé, utilisé en complément (thème 2 différent) ; pas de doublon. Le sujet de physique L2 2015 proposé par ABM est également identique à notre PDF.
+- Philosophie S 2021, remplacement : le lien de téléchargement de NiangProgrammeur n’a pas livré de fichier exploitable lors du contrôle. La transcription et son corrigé restent en place. Ne pas confondre avec la session normale.
