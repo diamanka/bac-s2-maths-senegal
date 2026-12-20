@@ -37,6 +37,14 @@ PAGES=[
     ('corrections/russe-l-2006-g2-lv2-redige.html','corrige',{'repere':'Repère la fonction de chaque mot dans la phrase avant de choisir sa terminaison ; relis aussi les accords dans le groupe nominal.'}),
     ('corrections/allemand-15g06a01-redige.html','corrige',{'repere':'Pour réviser le discours rapporté, identifie qui parle, situe le verbe conjugué et vérifie que les pronoms gardent le bon référent.'}),
     ('corrections/economie-l2-2008-g1-redige.html','corrige',{'repere':'Dans une comparaison, indique l’unité et les deux années. Avant de conclure, vérifie que le signe du solde correspond bien à la différence calculée.'}),
+    ('maths/l1/2007_g1_sujet.html','sujet',{'source':'Office du Bac','maths':'oui'}),
+    ('maths/l1/2008_g1_sujet.html','sujet',{'source':'Office du Bac','maths':'oui'}),
+    ('maths/l1/2012_g1_sujet.html','sujet',{'source':'Office du Bac','partiel':'oui','maths':'oui'}),
+    ('maths/l1/2015_g1_sujet.html','sujet',{'source':'web','maths':'oui'}),
+    ('corrections/maths-l-2007-g1-redige.html','corrige',{'maths':'oui','resultats':'y = 1,125 x − 56|76 444 F CFA|76 500 F|13,5 − 4 ln 4 ≈ 7,95 unités d\'aire'}),
+    ('corrections/maths-l-2008-g1-redige.html','corrige',{'maths':'oui','resultats':'0,96|y ≈ 76,17 x + 811,25|1 801 milliards de FCFA|y = 3(x + 2)'}),
+    ('corrections/maths-l-2012-g1-redige.html','corrige',{'maths':'oui','resultats':'55 000 F|60 000 F|5 000n + 45 000|1 950 000 F|−0,995|374 000 abonnés'}),
+    ('corrections/maths-l-2015-g1-redige.html','corrige',{'maths':'oui','resultats':'1/15|4/15|140/429|56/143|142/143|1,10 cm²','fractions':'1/15|4/15|140/429|56/143|142/143'}),
 ]
 
 def ajouter_styles():
@@ -52,7 +60,7 @@ def ajouter_styles():
         assert marqueur in contenu and contenu.count(b'<head>')==1, p
         prefix='../'*(p.count('/')-1) if p.startswith('corrections/') else '../../corrections/'
         attrs=' '.join(f'data-{k}="{escape(v,quote=True)}"' for k,v in data.items())
-        tags=f'<link rel="stylesheet" href="{prefix}lecture-fiches-litteraires.css?v=3"><script defer src="{prefix}lecture-fiches-litteraires.js?v=3" data-fiche="{mode}" {attrs}></script>'
+        tags=f'<link rel="stylesheet" href="{prefix}lecture-fiches-litteraires.css?v=4"><script defer src="{prefix}lecture-fiches-litteraires.js?v=4" data-fiche="{mode}" {attrs}></script>'
         fichier.write_bytes(contenu.replace(b'<head>',b'<head>'+tags.encode(),1))
         compte+=1
     print(f'{compte} transcriptions ou corrigés littéraires mis en forme.')
