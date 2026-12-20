@@ -58,6 +58,42 @@ def figure(f):
         assert 2<=len(f['etapes'])<=6,f
         cards=''.join(f'<li><b>{texte(x["titre"])}</b><span>{texte(x["texte"])}</span></li>' for x in f['etapes'])
         return f'<figure class="lc-figure"><h3>{title}</h3><ol class="lc-etapes">{cards}</ol><figcaption>{caption}</figcaption></figure>'
+    if f.get('type')=='greffe-placage-s4':
+        # Dessin de principe original : le trait foncé marque le bord de contact.
+        svg = """<svg viewBox="0 0 360 412" role="img" aria-labelledby="gp-titre gp-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="gp-titre">Les trois temps de la greffe par placage</title>
+<desc id="gp-desc">Le rameau de la variété choisie est appliqué contre le côté du porte-greffe. Leurs cambiums se touchent à la jonction, tenue par une ligature. Après la reprise, une pousse sort du greffon vers le haut et le porte-greffe est rabattu au-dessus de la jonction.</desc>
+<g fill="#f2f7fb" stroke="#c7d7e4"><rect x="3" y="4" width="354" height="126" rx="12"/><rect x="3" y="138" width="354" height="126" rx="12"/><rect x="3" y="272" width="354" height="136" rx="12"/></g>
+<g stroke="#704621" stroke-width="2.2" fill="#edcfa4" stroke-linejoin="round">
+<path d="M37 24h27v29l-7 11 7 11v36H37z"/>
+<path d="M52 157h29v50l-6 10 6 8v22H52z"/>
+<path d="M52 319h29v30l-6 10 6 8v25H52z"/>
+</g>
+<g stroke="#704621" stroke-width="2" fill="none" stroke-linecap="round">
+<path d="M46 109l-11 9m18-9 12 9m-4-10 14 7m-13 130 14 8m-19-7-10 9m16 138 14 13m-19-11-9 9"/>
+</g>
+<g stroke="#1b604d" stroke-width="2.2" fill="#a5d6bd" stroke-linejoin="round">
+<path d="M103 32h14v63l-14 13V78l5-9-5-8z"/>
+<path d="M81 168h15v45l-15 17-6-13 6-10z"/>
+<path d="M81 311h15v45l-15 17-6-14 6-10z"/>
+</g>
+<g stroke="#1b604d" stroke-width="2.1" fill="#c6ead5" stroke-linecap="round">
+<path d="M111 49q14-19 21-8-7 15-21 8m-23 134q15-18 25-8-6 14-25 8m1 126q8-30 27-21-3 15-27 21"/>
+</g>
+<g stroke="#004e51" stroke-width="3" stroke-linecap="round"><path d="M63 54l-6 10 6 10m40-12 5 7-5 9m-23 129-5 10 5 9m0 123-5 10 5 9"/></g>
+<g fill="none" stroke="#77437d" stroke-width="3" stroke-linecap="round"><path d="M48 211l52-4m-52 13 52-4m-52 13 52-4"/></g>
+<path d="M48 316h34" fill="none" stroke="#a53e39" stroke-width="2.5" stroke-dasharray="4 3"/>
+<g fill="#143a55" font-family="system-ui,sans-serif" font-weight="750" style="font-size:17px">
+<text x="137" y="34">1. Préparer</text><text x="137" y="168">2. Maintenir le placage</text><text x="137" y="302">3. Observer la reprise</text>
+</g>
+<g fill="#253b4f" font-family="system-ui,sans-serif" style="font-size:14px">
+<text x="137" y="56">Brun : porte-greffe</text><text x="137" y="76">avec ses racines.</text><text x="137" y="96">Vert : greffon de la</text><text x="137" y="116">variété choisie.</text>
+<text x="137" y="194">Trait : bord de contact</text><text x="137" y="215">des cambiums.</text><text x="137" y="236">Violet : ligature.</text>
+<text x="137" y="328">Pousse issue du greffon.</text><text x="137" y="349">Pointillé : rabattage</text><text x="137" y="370">après reprise, au-dessus</text><text x="137" y="391">de la jonction.</text>
+</g>
+</svg>"""
+        return f'<figure class="lc-figure"><h3>{title}</h3>{svg}<figcaption>{caption}</figcaption></figure>'
+
     if f.get('type')=='plantation-s4':
         # Deux bandes de 20 × 30 m et une allée de 8 m, à 5 unités SVG par mètre.
         cols=[46,66,86,106,126,186,206,226,246,266]
