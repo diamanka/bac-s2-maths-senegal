@@ -41,7 +41,19 @@ window.__annalesMathReady=(function(){
   main.querySelectorAll('h2,h3').forEach(function(h){
     var t=(h.textContent||'').trim();
     if(/^(exercice|probl[èe]me)\b/i.test(t))h.classList.add('doc-exo');
+    else if(/^(d[ée]finitions?|propri[ée]t[ée]s?|th[ée]or[èe]me)\b/i.test(t))h.classList.add('doc-def');
+    else if(/^(m[ée]thode|d[ée]marche|plan)\b/i.test(t))h.classList.add('doc-methode');
+    else if(/^(attention|pi[èe]ges?|erreurs?\s+fr[ée]quentes?)\b/i.test(t))h.classList.add('doc-attention');
     else if(/^(partie|sujet\s*\d|dissertation|commentaire|texte|question\s*\d|i{1,3}\s*[.)-])/i.test(t))h.classList.add('doc-partie');
+  });
+  // Couleurs de lisibilité (20/12/2026 20 h 54) : paragraphes ouvrant sur
+  // Définition / Méthode / Attention / Remarque, étiquetés par rôle.
+  main.querySelectorAll('p').forEach(function(p){
+    var t=(p.textContent||'').trim();
+    if(/^d[ée]finitions?\s*:/i.test(t))p.classList.add('doc-def');
+    else if(/^(m[ée]thode|d[ée]marche)\s*:/i.test(t))p.classList.add('doc-methode');
+    else if(/^(attention|pi[èe]ge)\s*:/i.test(t))p.classList.add('doc-attention');
+    else if(/^(remarques?|note)\s*:/i.test(t))p.classList.add('doc-remarque');
   });
   // Résultats encadrés : le <strong> final d'un paragraphe de corrigé,
   // quand il porte une égalité ou une réponse. Présentation seule.
