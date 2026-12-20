@@ -162,8 +162,8 @@ def complements(p,mat,url):
     # S2A suit le programme de S2 en mathématiques : fiches de S2 étalées,
     # mêmes fiches partagées, sans duplication (demande d'Ousmane, 2026-12-20).
     if mat=='maths' and serie=='s2a':
-        return ''.join(carte(p,f'fiches/s2/{f}.html',t,'Fiche · Série S2A, même programme que S2',url,i,ico)
-                       for i,(f,t,ico) in enumerate((
+        return ''.join(carte(p,f'fiches/s2/{f}.html',t,'Fiche · Série S2A, même programme que S2',url,i,'📐')
+                       for i,(f,t) in enumerate((
                            ('complexes','Nombres complexes'),('probas','Probabilités'),
                            ('suites','Suites numériques'),('limites-primitives','Limites et primitives'),
                            ('exp-log','Fonctions usuelles : exponentielle et logarithme'),
