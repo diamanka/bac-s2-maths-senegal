@@ -24,7 +24,7 @@
     const statut = document.createElement('strong');
     statut.textContent = 'Transcription non officielle';
     const reference = document.createElement('span');
-    reference.textContent = script.dataset.partiel === 'oui' ? 'Source : web · partielle' : 'Source : ' + source;
+    reference.textContent = 'Source : ' + source + (script.dataset.partiel === 'oui' ? ' · partielle' : '');
     courte.append(statut,reference);
     original.before(courte);
     const details = document.createElement('details');
@@ -60,6 +60,41 @@
     titre.append(titreTexte);
   }
 
+  // En maths L, seul un intitulé autonome reçoit le bandeau vert.
+  // Les résultats à encadrer sont une liste relue pour chaque corrigé.
+  if (script.dataset.maths === 'oui') {
+    for (const h of main.querySelectorAll('h2,h3,h4,p > strong:only-child')) {
+      const t = h.textContent.trim();
+      if (!/^\[?(?:exercice|probl[eè]me)\s*(?=\w|\(|\]|$)/iu.test(t)) continue;
+      h.classList.add('fiche-intertitre','fiche-exercice');
+      if (h.matches('strong')) {
+        h.setAttribute('role','heading');
+        h.setAttribute('aria-level','3');
+      }
+    }
+    const nettoyer = t => t.replace(/\s+/gu,' ').trim();
+    const resultats = new Set((script.dataset.resultats || '').split('|').filter(Boolean));
+    const fractions = new Set((script.dataset.fractions || '').split('|').filter(Boolean));
+    const maths = 'http://www.w3.org/1998/Math/MathML';
+    for (const n of main.querySelectorAll('p strong,li strong')) {
+      const t = nettoyer(n.textContent);
+      if (!resultats.has(t) || n.closest('.fiche-exercice')) continue;
+      n.classList.add('fiche-resultat');
+      if (!fractions.has(t) || n.childElementCount || !/^\d+\/\d+$/.test(t)) continue;
+      // Fragments numériques littéraux vérifiés : pas de calcul ni de réinterprétation.
+      const m = document.createElementNS(maths,'math');
+      m.setAttribute('aria-label',t);
+      const f = document.createElementNS(maths,'mfrac');
+      for (const part of t.split('/')) {
+        const val = document.createElementNS(maths,'mn');
+        val.textContent = part;
+        f.append(val);
+      }
+      m.append(f);
+      n.replaceChildren(m);
+    }
+  }
+
   const ar = mode === 'sujet' && script.dataset.langue === 'ar';
   const economie = mode === 'sujet' && script.dataset.parties === 'eco';
   const allemand = mode === 'sujet' && script.dataset.parties === 'de';
@@ -68,6 +103,7 @@
   const grandesPartiesAr = /^(?:أولا|اولا|ثانيا|ثالثا)\s*(?::|：|[-–—])/u;
   let index = 0;
   for (const h of candidats) {
+    if (h.classList.contains('fiche-exercice')) continue;
     const texte = h.textContent.trim();
     const texteSansVoyelles = texte.replace(/[\u064B-\u065F\u0670]/gu,'');
     const partie = mode === 'corrige' ? h.tagName === 'H2' :

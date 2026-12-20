@@ -109,3 +109,20 @@ body.fiche-litteraire .fiche-repere strong {font:700 .87rem/1.35 system-ui,sans-
 body.fiche-litteraire strong.fiche-partie {display:block}
 
 body.fiche-litteraire .fiche-partie-isolee {display:block}
+
+html.doc-lecture body.fiche-litteraire.doc-page .doc-feuille .fiche-exercice,
+body.fiche-litteraire .fiche-exercice {
+  display:block;color:#16483a;background:#e8f5ef;
+  border-inline-start:.26rem solid #367762;border-radius:.25rem;
+  padding:.42rem .65rem;font-size:1.04rem;line-height:1.3;
+}
+body.fiche-litteraire .fiche-resultat {
+  display:inline-block;max-inline-size:100%;box-sizing:border-box;
+  overflow-wrap:anywhere;white-space:normal;
+  border:1.5px solid #367762;border-radius:.28rem;
+  color:#15483a;background:#e8f5ef;padding:.08rem .36rem;
+}
+body.fiche-litteraire .fiche-resultat math {vertical-align:middle}
+@media print {
+  body.fiche-litteraire .fiche-exercice,body.fiche-litteraire .fiche-resultat {print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
