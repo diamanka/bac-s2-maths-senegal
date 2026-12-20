@@ -134,3 +134,10 @@ body.doc-page .doc-notice strong{display:inline;margin:0 .35rem 0 0}
 body.doc-page .doc-notice p{margin:.25rem 0 0}
 :root[data-theme="dark"] body.doc-page .warn,:root[data-theme="dark"] body.doc-page .avis{background:#33291d;color:#f3dfae;border-color:#c99a2e}
 @media print{body.doc-page main h2.doc-exo{color:#00853f;background:#fff;border:2px solid #00853f}body.doc-page .res,body.doc-page strong.doc-res{background:#fff}}
+
+/* Formules KaTeX : lisibles sur téléphone, défilement horizontal si trop larges */
+.doc-math .katex{font-size:1.06em}
+.doc-math .katex-display{overflow-x:auto;overflow-y:hidden;padding:.35rem .2rem;margin:.7rem 0}
+.doc-math .katex-display>.katex{white-space:nowrap}
+body.doc-page .formule .katex-display{margin:.2rem 0}
+@media(max-width:640px){.doc-math .katex{font-size:1em}}

@@ -15,7 +15,7 @@
 .home-pill.search-pill{background:#00853f}
 .home-pill.search-pill:hover{background:#006b33}
 :root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}
-</style><link rel="stylesheet" href="document.css?v=318"><script defer src="document.js?v=320"></script><style id="figures-pedagogiques">
+</style><link rel="stylesheet" href="document.css?v=319"><script defer src="document.js?v=321"></script><style id="figures-pedagogiques">
 figure.figure-pedagogique{margin:1.35rem auto;max-width:37rem;text-align:center;padding:.7rem;border:1px solid #9aacc3;border-radius:.75rem;break-inside:avoid}
 .figure-pedagogique svg{display:block;width:100%;height:auto;margin:auto;background:#fff;border-radius:.45rem}
 .figure-pedagogique figcaption{font-size:.94rem;line-height:1.45;margin:.6rem 0 0;text-align:left}
@@ -25,32 +25,22 @@ figure.figure-pedagogique{margin:1.35rem auto;max-width:37rem;text-align:center;
 <body><header><div><p class="kicker">Baccalauréat du Sénégal · S2-S2A-S4-S5 · 2026 · 2e groupe</p><h1>Mathématiques — Corrigé</h1><nav class="navigation" aria-label="Navigation"><a class="back" href="../s2/maths/">← Retour aux annales S2</a><a href="../maths/s2/2026_g2_sujet.pdf">Consulter le sujet original</a></nav></div></header>
 <main><p class="avis"><strong>NON OFFICIEL</strong> · Proposition rédigée par une IA, vérifiée question par question le 16/12/2026 (recalculs indépendants, contrôle consigné dans le suivi de vérification du site) ; relecture par un enseignant non documentée. Code de l’épreuve : 2026GS26NB0132.</p><p class="statut-corrige"><strong>Statut : Rédigé vérifié</strong> (grille de statuts du site ; contrôle en 4 points effectué le 16/12/2026, voir tools/suivi-verification-corriges.md) · <a href="https://github.com/diamanka/bac-s2-maths-senegal/issues/new?title=Erreur%20possible%20dans%20un%20corrig%C3%A9&amp;body=Page%20concern%C3%A9e%20%3A%20corrections/maths-s2-2026-g2.html%0AQuestion%20concern%C3%A9e%20%3A%20%0AErreur%20soup%C3%A7onn%C3%A9e%20%3A%20">Signaler une erreur</a></p>
 <section class="solution"><h2>Exercice 1 (10 points) — QCM justifié</h2>
-<p><strong>1. Réponse a : −1 + i.</strong>
-(√2/2 + i√2/2) = e^(iπ/4), donc sa puissance 2026 vaut e^(i·2026π/4) = e^(i·506,5π) = e^(i·506π)·e^(iπ/2) = e^(iπ/2) = i (506π correspond à 253 tours complets).
-Par ailleurs 2026 = 4 × 506 + 2, donc i²⁰²⁶ = i² = −1.
-La somme vaut <strong>−1 + i</strong>.</p>
-<p><strong>2. Réponse b : U_n = 2^(1−n).</strong>
-(U_n) est géométrique de raison 1/2 et de premier terme U₀ = 2, donc U_n = 2 × (1/2)ⁿ = 2^(1−n). Elle converge vers 0, ce qui écarte la réponse a.</p>
-<p><strong>3. Réponse c : P(B) = 13/20.</strong>
-A et B étant indépendants, P(A ∪ B) = P(A) + P(B) − P(A)·P(B) = 2/7 + (5/7)P(B).
-L'égalité 2/7 + (5/7)P(B) = 3/4 donne (5/7)P(B) = 13/28, soit <strong>P(B) = 13/20</strong>.</p>
-<p><strong>4. Réponse a : I = 1.</strong>
-En posant t = 1 − x (donc dx = −dt, et les bornes 0 et 1 deviennent 1 et 0) : I = ∫₁⁰ t·eᵗ·(−dt) = ∫₀¹ t·eᵗ dt = [(t − 1)eᵗ]₀¹ = 0 − (−1) = <strong>1</strong>.</p>
-<p><strong>5. Réponse b : f(x) = e^(2x).</strong>
-L'équation caractéristique r² − 3r + 2 = 0 a pour racines 1 et 2, donc f(x) = A·eˣ + B·e^(2x).
-Les conditions f(0) = A + B = 1 et f′(0) = A + 2B = 2 donnent A = 0 et B = 1, d'où <strong>f(x) = e^(2x)</strong>.</p>
+<p><strong>1. Réponse a : \(-1+i\).</strong> \(\left(\frac{\sqrt2}{2}+i\frac{\sqrt2}{2}\right)=e^{i\pi/4}\), donc sa puissance 2026 vaut \(e^{i\cdot 2026\pi/4}=e^{i\cdot506{,}5\pi}=e^{i\cdot506\pi}\cdot e^{i\pi/2}=e^{i\pi/2}=i\) (\(506\pi\) correspond à 253 tours complets). Par ailleurs \(2026=4\times506+2\), donc \(i^{2026}=i^2=-1\). La somme vaut <strong>\(\boxed{-1+i}\)</strong>.</p>
+<p><strong>2. Réponse b : \(U_n=2^{1-n}\).</strong> \((U_n)\) est géométrique de raison \(\frac12\) et de premier terme \(U_0=2\), donc \(U_n=2\times\left(\frac12\right)^n=2^{1-n}\). Elle converge vers 0, ce qui écarte la réponse a.</p>
+<p><strong>3. Réponse c : \(P(B)=\frac{13}{20}\).</strong> A et B étant indépendants, \(P(A\cup B)=P(A)+P(B)-P(A)\cdot P(B)=\frac27+\frac57P(B)\). L'égalité \(\frac27+\frac57P(B)=\frac34\) donne \(\frac57P(B)=\frac{13}{28}\), soit <strong>\(\boxed{P(B)=\dfrac{13}{20}}\)</strong>.</p>
+<p><strong>4. Réponse a : \(I=1\).</strong> En posant \(t=1-x\) (donc \(dx=-dt\), et les bornes 0 et 1 deviennent 1 et 0) : \[I=\int_1^0 t e^t(-dt)=\int_0^1 t e^t\,dt=\left[(t-1)e^t\right]_0^1=0-(-1)=\boxed{1}.\]</p>
+<p><strong>5. Réponse b : \(f(x)=e^{2x}\).</strong> L'équation caractéristique \(r^2-3r+2=0\) a pour racines 1 et 2, donc \(f(x)=Ae^x+Be^{2x}\). Les conditions \(f(0)=A+B=1\) et \(f'(0)=A+2B=2\) donnent \(A=0\) et \(B=1\), d'où <strong>\(\boxed{f(x)=e^{2x}}\)</strong>.</p>
 <h2>Exercice 2 (4 points) — L'épargne pour la voiture</h2>
 <p>Le père épargne 200 000 F en janvier 2026, puis 5 % de plus chaque mois : les versements forment une suite géométrique de premier terme 200 000 et de raison 1,05.</p>
 <p>Somme épargnée après n versements :
-S(n) = 200 000 × (1,05ⁿ − 1)/(1,05 − 1) = <strong>4 000 000 × (1,05ⁿ − 1)</strong>.</p>
-<p>Il faut S(n) ≥ 5 060 000, soit 1,05ⁿ ≥ 2,265. S étant croissante (versements positifs), on cherche le plus petit entier n convenable ; par logarithme, n ≥ ln 2,265 / ln 1,05 ≈ 16,76.
+\[S(n)=200\,000\times\frac{1{,}05^n-1}{1{,}05-1}=\boxed{4\,000\,000\times\left(1{,}05^n-1\right)}.\]</p>
+<p>Il faut \(S(n)\ge 5\,060\,000\), soit \(1{,}05^n\ge2{,}265\). S étant croissante (versements positifs), on cherche le plus petit entier \(n\) convenable ; par logarithme, \(n\ge\frac{\ln 2{,}265}{\ln 1{,}05}\approx16{,}76\).
 - n = 16 : S(16) ≈ 4 731 498 F, insuffisant ;
 - n = 17 : S(17) ≈ 5 168 073 F, suffisant.</p>
 <p><strong>Au 17ᵉ versement, en mai 2027</strong> (soit 16 mois après le premier versement de janvier 2026), le père disposera de la somme nécessaire (environ 5 168 073 F).</p>
 <h2>Exercice 3 (6 points) — Nombres complexes et transformations</h2>
-<p><strong>1.</strong> z² − √3 z + 1 = 0 : Δ = 3 − 4 = −1 = i².
-<strong>Solutions : z = (√3 + i)/2 et z = (√3 − i)/2.</strong></p>
-<p><strong>2.a</strong> a = e^(iπ/6) = cos(π/6) + i·sin(π/6) = <strong>√3/2 + i/2</strong>.</p>
+<p><strong>1.</strong> \(z^2-\sqrt3\,z+1=0\) : \(\Delta=3-4=-1=i^2\). <strong>Solutions : \(\boxed{z=\dfrac{\sqrt3+i}{2}}\) et \(\boxed{z=\dfrac{\sqrt3-i}{2}}\).</strong></p>
+<p><strong>2.a</strong> \(a=e^{i\pi/6}=\cos\frac{\pi}{6}+i\sin\frac{\pi}{6}=\) <strong>\(\boxed{\dfrac{\sqrt3}{2}+\dfrac{i}{2}}\)</strong>.</p>
 <p><strong>2.b</strong> Avec b = 3/2 + i·√3/2 et ā = √3/2 − i/2 :
 ā·b = (√3/2)(3/2) + (√3/2)(i√3/2) − (i/2)(3/2) − (i/2)(i√3/2)
 = 3√3/4 + 3i/4 − 3i/4 + √3/4 = <strong>√3</strong>.</p>
