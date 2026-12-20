@@ -1438,3 +1438,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Les runs Pages des PR #240 et #241 ont échoué à l'étape générateur, la séparation n'était donc pas en ligne. Cause reproduite en local sur clone complet : la séparation supprime les fiches `s1a-s2a` avant la promotion des PDF rapatriés, dont 32 règles nomment encore l'ancienne entité combinée ; ensuite les fiches maths S2A dépaquetttaient 3 valeurs sur des tuples de 2.
 - Correctif : traduction des règles `s1a-s2a` vers S1A/S2A selon les fiches réellement réaffectées, icône fixe pour les fiches maths S2A. Générateur relancé en local : succès, hubs S1A/S2A, catalogues maths/physique séparés, philosophie ancienne absente de S1A, redirections de l'ancien catalogue, compteurs 908/987 inchangés.
 - Prochaine action attendue : vérification en ligne après déploiement avant de déclarer le lot terminé ; ne pas recréer d'entité combinée.
+
+### 2026-12-20 15 h (Paris) — Dot, original de philosophie S 2021 remplacement
+- Périmètre : uniquement 21G03RA0129’ (remplacement du 1er groupe). La [Banque des Épreuves](https://www.banquedesepreuves.com/component/edocman/epreuve-bac-2021-philosophie-s1-s2-s3-s1a-s2a-s4-s5-1er-groupe-dakar-senegal) sert le scan intact 1/1 : les trois sujets concordent, séries S1, S2, S3, S1A, S2A, S4 et S5. Le corrigé rédigé existant n’est pas modifié ; la session normale demeure distincte.
+- Première mise en ligne du PDF vérifié en local avec contrôle des parcours ; garder la transcription jusqu'au contrôle du fichier public.

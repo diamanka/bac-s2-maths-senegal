@@ -61,6 +61,8 @@ def appliquer(records, regles, racine=Path('.')):
         if r['type'] == 'sujet':
             e['sujet_extrait'] = r['pdf']
             e['sujet_pdf_rapatrie'] = True
+            if aide := r.get('aide_sujet'):
+                e['aide'] = aide
             if r.get('series_note'):
                 e['series_note'] = r['series_note']
             if (partiel := r.get('corrige_partiel')) and e.get('cl') == partiel:
