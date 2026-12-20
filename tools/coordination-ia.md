@@ -1500,3 +1500,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-20 20 h 44 (Paris) — Muse, KaTeX S2 : complément et déblocage déploiement
 - Le lot unique S2 (PR n°264) est fusionné mais le déploiement échouait : l'empreinte du corps du sujet SVT S2 2021 transcrit dans `tools/sujets-transcrits-en-document.json` n'avait pas suivi la conversion KaTeX des unités. Empreinte recalculée ici, énoncé inchangé.
 - Complément du même périmètre, repérés après coup dans l'index des corrigés (liste du dossier tronquée à 1 000 entrées) : 8 corrigés SVT S2 convertis en KaTeX (2007, 2015, 2017, 2020, 2021, 2021 remplacement, 2022, 2026), mêmes règles, `document.js?v=321`.
+
+### 2026-12-20 20 h 54 (Paris) — Muse, couleurs de lisibilité renforcées
+- Consigne d'Ousmane : « rajouter plus de couleurs sur le texte si nécessaire pour la lisibilité ». Appliquée dans la charte commune façon fiches (`corrections/document.css` + étiquetage `document.js`, versions relevées par le générateur), donc sur tous les sujets retranscrits et corrigés rédigés, lot S2 compris, sans toucher aux énoncés.
+- Rôles fixes, sans surcharger, lisible sur téléphone : bleu titres/liens, vert exercices/réponses/résultats encadrés, violet parties/méthode, turquoise définitions, orange questions, rouge pièges/attention, ambre remarques. Paragraphes ouvrant sur « Définition : », « Méthode : », « Attention : », « Remarque : » et titres de même rôle étiquetés automatiquement. À appliquer par tous : ne pas inventer d'autres couleurs, garder les énoncés fidèles.

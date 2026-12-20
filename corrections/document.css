@@ -141,3 +141,35 @@ body.doc-page .doc-notice p{margin:.25rem 0 0}
 .doc-math .katex-display>.katex{white-space:nowrap}
 body.doc-page .formule .katex-display{margin:.2rem 0}
 @media(max-width:640px){.doc-math .katex{font-size:1em}}
+
+/* ===== Couleurs de lisibilité renforcées (consigne Ousmane, 20/12/2026 20 h 54) =====
+   Plus de couleurs sur le texte si nécessaire pour la lisibilité, sans
+   surcharger : chaque couleur a un rôle fixe, lisible sur téléphone.
+   Bleu = titres et liens, vert = exercices/réponses/résultats, violet =
+   parties/méthode, turquoise = définitions, orange = questions,
+   rouge = pièges/attention, ambre = remarques. Énoncés fidèles. */
+body.doc-page{--doc-turquoise:#0e7c86;--doc-turquoise-doux:rgba(14,124,134,.08);--doc-orange:#c2570a;--doc-rouge:#b3261e;--doc-rouge-doux:rgba(179,38,30,.07);--doc-ambre:#8a6100;--doc-ambre-doux:rgba(217,182,74,.16)}
+body.doc-page main h4{color:var(--doc-turquoise)}
+body.doc-page main a{color:var(--doc-bleu);text-decoration-color:rgba(27,95,196,.45);text-underline-offset:.14em}
+body.doc-page main li::marker{color:var(--doc-bleu);font-weight:700}
+body.doc-page .q{color:var(--doc-orange)}
+body.doc-page .rep strong{color:#006b34}
+body.doc-page table tr:nth-child(even) td{background:rgba(27,95,196,.045)}
+body.doc-page figcaption{color:var(--doc-violet)}
+body.doc-page code{color:var(--doc-rouge);background:var(--doc-rouge-doux);padding:.05rem .3rem;border-radius:.3rem}
+/* Définitions : turquoise ; méthode : violet ; attention/pièges : rouge ; remarques : ambre */
+body.doc-page main h2.doc-def,body.doc-page main h3.doc-def{color:var(--doc-turquoise);background:var(--doc-turquoise-doux);border:0;border-left:6px solid var(--doc-turquoise);border-radius:0 .55rem .55rem 0;padding:.45rem .85rem;margin:1.5rem 0 .7rem}
+body.doc-page main h2.doc-methode,body.doc-page main h3.doc-methode{color:var(--doc-violet);background:var(--doc-violet-doux);border:0;border-left:6px solid var(--doc-violet);border-radius:0 .55rem .55rem 0;padding:.45rem .85rem;margin:1.5rem 0 .7rem}
+body.doc-page main h2.doc-attention,body.doc-page main h3.doc-attention{color:var(--doc-rouge);background:var(--doc-rouge-doux);border:0;border-left:6px solid var(--doc-rouge);border-radius:0 .55rem .55rem 0;padding:.45rem .85rem;margin:1.5rem 0 .7rem}
+body.doc-page p.doc-def,body.doc-page p.doc-methode,body.doc-page p.doc-attention,body.doc-page p.doc-remarque{padding:.55rem .85rem;border-radius:0 .5rem .5rem 0;margin:.7rem 0}
+body.doc-page p.doc-def{border-left:5px solid var(--doc-turquoise);background:var(--doc-turquoise-doux)}
+body.doc-page p.doc-methode{border-left:5px solid var(--doc-violet);background:var(--doc-violet-doux)}
+body.doc-page p.doc-attention{border-left:5px solid var(--doc-rouge);background:var(--doc-rouge-doux)}
+body.doc-page p.doc-remarque{border-left:5px solid #d9b64a;background:var(--doc-ambre-doux)}
+body.doc-page p.doc-def>strong:first-child{color:var(--doc-turquoise)}
+body.doc-page p.doc-methode>strong:first-child{color:var(--doc-violet)}
+body.doc-page p.doc-attention>strong:first-child{color:var(--doc-rouge)}
+body.doc-page p.doc-remarque>strong:first-child{color:var(--doc-ambre)}
+/* Résultats encadrés : texte vert foncé sur fond vert doux, bien repérable */
+body.doc-page .res,body.doc-page strong.doc-res{color:#006b34}
+@media print{body.doc-page .q,body.doc-page .rep strong,body.doc-page .res,body.doc-page strong.doc-res{color:#000}}
