@@ -1979,6 +1979,8 @@ def main():
               '<title>Séries S1A et S2A séparées</title></head><body>'
               f'<p>Les séries S1A et S2A sont désormais séparées : <a href="{cible}">choisir S1A ou S2A</a>.</p>'
               '</body></html>')
+    # Présentation opt-in, une fois les empreintes des sources contrôlées.
+    runpy.run_path(str(ROOT / 'tools/presenter-fiches-litteraires.py'))['ajouter_styles']()
     print(f'{len(config)} pages matière ; {len(panel)} séries ; {len(year_index)} années ; {len(paths)} PDF ; {len(exact)} couples exacts ; {len(mismatches)} couples homonymes écartés')
 
 

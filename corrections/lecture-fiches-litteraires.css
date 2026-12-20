@@ -1,0 +1,107 @@
+/* Mise en page retenue individuellement, sans effet sur les autres annales. */
+body.fiche-litteraire {
+  --fiche-encre:#17273a;
+  --fiche-bleu:#173d66;
+  --fiche-mauve:#502f69;
+  --fiche-vert:#174c3d;
+}
+body.fiche-litteraire .fiche-intertitre {
+  color:var(--fiche-encre);
+  font-family:system-ui,sans-serif;
+  line-height:1.28;
+  margin-block:1.25rem .55rem;
+  break-after:avoid;
+}
+html.doc-lecture body.fiche-litteraire.doc-page .doc-feuille .fiche-partie,
+body.fiche-litteraire .fiche-partie {
+  color:var(--fiche-bleu);
+  background:#e9f2fb;
+  border-inline-start:.26rem solid #35638b;
+  border-radius:.25rem;
+  padding:.48rem .68rem;
+  font-size:clamp(1.02rem,2.4vw,1.28rem);
+}
+html.doc-lecture body.fiche-litteraire.doc-page .doc-feuille .fiche-partie[data-teinte="1"],
+body.fiche-litteraire .fiche-partie[data-teinte="1"] {
+  color:var(--fiche-mauve);
+  background:#f3ecf8;
+  border-inline-start-color:#785a92;
+}
+html.doc-lecture body.fiche-litteraire.doc-page .doc-feuille .fiche-partie[data-teinte="2"],
+body.fiche-litteraire .fiche-partie[data-teinte="2"] {
+  color:var(--fiche-vert);
+  background:#e8f5ef;
+  border-inline-start-color:#367762;
+}
+body.fiche-litteraire .fiche-sous-partie {
+  color:#26394d;
+  font-size:1.01rem;
+  padding-block-end:.2rem;
+  border-block-end:1px solid #d5e0ed;
+}
+body.fiche-litteraire .fiche-source-courte {
+  background:#fff6db;color:#4d3515;border-inline-start:3px solid #a36922;
+  border-radius:.25rem;padding:.27rem .54rem;margin:.36rem 0 .58rem;
+  font:500 .76rem/1.26 system-ui,sans-serif;
+}
+body.fiche-litteraire .fiche-source-courte strong,
+body.fiche-litteraire .fiche-source-courte span {display:block}
+body.fiche-litteraire.fiche-est-sujet .doc-bac-titre :is(.doc-bac-non-officiel,.doc-bac-source-note),
+body.fiche-litteraire.fiche-est-sujet .doc-bac-source .doc-bac-label {display:none}
+body.fiche-litteraire.fiche-est-sujet .doc-entete-bac {margin-block-end:.36rem}
+body.fiche-litteraire .fiche-provenance {
+  margin:1.1rem 0 .45rem;font:500 .85rem/1.4 system-ui,sans-serif;color:#31465a;
+}
+body.fiche-litteraire .fiche-provenance summary {cursor:pointer;text-decoration:underline}
+body.fiche-litteraire .fiche-repere {
+  background:#e8f5ef;color:#143d33;border-inline-start:4px solid #367762;
+  border-radius:.3rem;margin:1.1rem 0;padding:.58rem .75rem;break-inside:avoid;
+}
+body.fiche-litteraire .fiche-repere p {margin:.2rem 0}
+body.fiche-litteraire .fiche-repere strong {font:700 .87rem/1.35 system-ui,sans-serif}
+@media screen and (max-width:640px) {
+  /* Les feuilles conservent leurs sauts pour l'impression et l'écran large.
+     Sur téléphone elles redeviennent un texte continu, sans miniaturisation. */
+  html.doc-lecture body.fiche-mobile-fluide.doc-page .doc-feuilles {
+    background:#fff;color:var(--fiche-encre);padding:.84rem;margin:0;
+    font-size:1rem;line-height:1.57;
+  }
+  html.doc-lecture body.fiche-mobile-fluide.doc-page .doc-feuille-slot,
+  html.doc-lecture body.fiche-mobile-fluide.doc-page .doc-feuille,
+  html.doc-lecture body.fiche-mobile-fluide.doc-page .doc-feuille-corps {
+    display:contents;transform:none!important;
+  }
+  html.doc-lecture body.fiche-litteraire.doc-page .doc-feuilles h1 {font-size:clamp(1.18rem,5.2vw,1.54rem)}
+  body.fiche-litteraire.fiche-est-sujet .doc-logo-annales {width:34px;height:34px}
+  body.fiche-litteraire.fiche-est-sujet .doc-bac-source {min-height:0}
+}
+@media print {
+  body.fiche-litteraire .fiche-provenance:not([open]) {display:none}
+  body.fiche-litteraire .fiche-partie {print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+@media print {
+  /* Laisser le navigateur répartir naturellement l'énoncé sur le papier. */
+  @page fiche-sujet {size:A4;margin:11mm}
+  body.fiche-est-sujet {page:fiche-sujet}
+  html.doc-lecture body.fiche-est-sujet .doc-feuille-slot,
+  html.doc-lecture body.fiche-est-sujet .doc-feuille,
+  html.doc-lecture body.fiche-est-sujet .doc-feuille-corps {display:contents}
+  html.doc-lecture body.fiche-est-sujet .doc-feuilles {font-size:10.75pt;line-height:1.27}
+  html.doc-lecture body.fiche-est-sujet .doc-feuilles h1 {font-size:15pt;margin:.4rem 0}
+  html.doc-lecture body.fiche-est-sujet .doc-feuilles p {margin-block:.28em}
+  html.doc-lecture body.fiche-est-sujet .doc-feuilles .fiche-intertitre {margin-block:.53rem .26rem}
+  html.doc-lecture body.fiche-est-sujet .doc-feuilles .doc-bac-source {min-height:0}
+  html.doc-lecture body.fiche-est-sujet .doc-feuilles .doc-logo-annales {width:34px;height:34px}
+}
+@media screen and (max-width:640px) {
+  html.doc-lecture body.fiche-litteraire .doc-entete-bac {font-size:.77rem;line-height:1.28}
+  html.doc-lecture body.fiche-litteraire .doc-bac-ligne {grid-template-columns:1fr 1.15fr}
+  html.doc-lecture body.fiche-litteraire :is(.doc-bac-source,.doc-bac-meta) {padding:.43rem .5rem;overflow-wrap:normal}
+  html.doc-lecture body.fiche-litteraire .doc-bac-source strong,
+  html.doc-lecture body.fiche-litteraire .doc-bac-meta strong {font-size:.81rem;line-height:1.25}
+  html.doc-lecture body.fiche-litteraire .doc-logo-annales {width:27px;height:27px;margin-inline-end:.34rem}
+  html.doc-lecture body.fiche-litteraire .doc-bac-label {font-size:.72rem}
+  html.doc-lecture body.fiche-litteraire .doc-bac-titre {padding:.3rem .5rem;gap:.32rem}
+  html.doc-lecture body.fiche-litteraire .doc-bac-titre strong {font-size:.94rem}
+  html.doc-lecture body.fiche-est-sujet .doc-bac-titre:not(:has(a)) {display:none}
+}
