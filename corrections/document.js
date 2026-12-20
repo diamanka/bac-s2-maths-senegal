@@ -1,3 +1,36 @@
+/* Formules scientifiques (20/12/2026) : KaTeX, choisi plus léger que MathJax
+   pour un site statique lu sur téléphone. Chargé seulement si la page contient
+   des formules \(...\), \[...\] ou $$...$$, pour ne pas alourdir les autres
+   pages. Convention pour tous les périmètres : écrire les fractions, racines,
+   puissances, indices, intégrales et symboles en LaTeX entre \( et \), les
+   formules centrées entre \[ et \], résultat final encadré avec \boxed{...}
+   ou la classe .doc-res. Corrigés maths/sciences aussi détaillés que
+   nécessaire, aucune limite d'une page pour les corrigés. */
+window.__annalesMathReady=(function(){
+  var main=document.querySelector('main'); if(!main)return Promise.resolve(false);
+  var txt=main.textContent||'';
+  if(!/\\\(|\\\[|\$\$/.test(txt))return Promise.resolve(false);
+  var base='https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/';
+  function css(href){return new Promise(function(res){var l=document.createElement('link');l.rel='stylesheet';l.href=href;l.onload=function(){res(true)};l.onerror=function(){res(false)};document.head.appendChild(l)})}
+  function js(src){return new Promise(function(res){var s=document.createElement('script');s.src=src;s.onload=function(){res(true)};s.onerror=function(){res(false)};document.head.appendChild(s)})}
+  return Promise.race([
+    css(base+'katex.min.css').then(function(){return js(base+'katex.min.js')})
+      .then(function(){return js(base+'contrib/auto-render.min.js')})
+      .then(function(){
+        if(window.renderMathInElement){
+          renderMathInElement(main,{delimiters:[
+            {left:'\\[',right:'\\]',display:true},
+            {left:'$$',right:'$$',display:true},
+            {left:'\\(',right:'\\)',display:false}
+          ],throwOnError:false,strict:false});
+          document.documentElement.classList.add('doc-math');
+          return true;
+        }
+        return false;
+      }),
+    new Promise(function(res){setTimeout(function(){res(false)},4000)})
+  ]).catch(function(){return false});
+})();
 /* Mise en forme « fiches » (20/12/2026) : étiquetage de présentation seule.
    Aucun texte n'est modifié, sauf l'encadré jaune des sujets retranscrits,
    réduit à une petite référence de deux lignes maximum pour que le sujet
@@ -322,7 +355,5 @@ if(new URLSearchParams(location.search).get('lecture')==='document'||document.qu
     window.addEventListener('resize',ajuste,{passive:true});
   }
   // Stabiliser les polices avant le calcul des sauts de page.
-  if(document.fonts?.ready)Promise.race([document.fonts.ready,new Promise(function(resolve){setTimeout(resolve,700)})]).then(remplir);
-  else remplir();
-})();
+  Promise.all([window.__annalesMathReady||Promise.resolve(false),document.fonts?.ready?Promise.race([document.fonts.ready,new Promise(function(resolve){setTimeout(resolve,700)})]):Promise.resolve()]).then(remplir);})();
 }
