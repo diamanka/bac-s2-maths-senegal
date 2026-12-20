@@ -299,9 +299,10 @@ footer a:hover{text-decoration-color:var(--signal)}
           <h3>Séries scientifiques</h3>
           <p class="sub">Maths · Physique · SVT</p>
           <ul>
-            <li><a href="s2/"><span class="fs">S2</span><span class="fd"></span><span class="fm">Annales 1997–2026<br>Maths · Physique · SVT</span></a></li>
             <li><a href="s1/"><span class="fs">S1</span><span class="fd"></span><span class="fm">Annales 2006–2026<br>Maths · Physique · SVT</span></a></li>
-            <li><a href="s1a-s2a/"><span class="fs">S1A · S2A</span><span class="fd"></span><span class="fm">Annales 2006–2026<br>Maths · Physique · SVT · 7 autres matières</span></a></li>
+            <li><a href="s2/"><span class="fs">S2</span><span class="fd"></span><span class="fm">Annales 1997–2026<br>Maths · Physique · SVT</span></a></li>
+            <li><a href="s1a/"><span class="fs">S1A</span><span class="fd"></span><span class="fm">Annales 2011–2026<br>Maths · Physique · SVT · 7 autres matières</span></a></li>
+            <li><a href="s2a/"><span class="fs">S2A</span><span class="fd"></span><span class="fm">Annales 2006–2026<br>Maths · Physique · SVT · 7 autres matières</span></a></li>
           </ul>
           <p class="note">Les matières littéraires du bac S (français, anglais, philo…) sont rangées dans chaque série.</p>
         </div>
@@ -374,13 +375,6 @@ footer a:hover{text-decoration-color:var(--signal)}
 /* ---------- Données réelles (extrait du dépôt) ---------- */
 const BASE="";
 const INDEX=[
- {s:"S2",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"s2/anglais/"},
- {s:"S2",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"s2/francais/"},
- {s:"S2",m:"Histoire-géographie",y0:2007,y1:2026,note:"Sujets officiels",u:"s2/histoire-geographie/"},
- {s:"S2",m:"Mathématiques",y0:1997,y1:2026,note:"Sujets + corrigés · fiches · exercices",u:"s2/maths/"},
- {s:"S2",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"s2/philosophie/"},
- {s:"S2",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets + corrigés officiels",u:"s2/physique/"},
- {s:"S2",m:"SVT",y0:2006,y1:2026,note:"Sujets + corrigés officiels",u:"s2/svt/"},
  {s:"S1",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"s1/anglais/"},
  {s:"S1",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"s1/francais/"},
  {s:"S1",m:"Histoire-géographie",y0:2007,y1:2026,note:"Sujets officiels",u:"s1/histoire-geographie/"},
@@ -390,16 +384,33 @@ const INDEX=[
  {s:"S1",m:"Portugais",y0:2026,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1/portugais/"},
  {s:"S1",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets + corrigés",u:"s1/physique/"},
  {s:"S1",m:"SVT",y0:2006,y1:2026,note:"Sujets + corrigés",u:"s1/svt/"},
- {s:"S1A·S2A",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/anglais/"},
- {s:"S1A·S2A",m:"Arabe",y0:2021,y1:2021,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/arabe/"},
- {s:"S1A·S2A",m:"Civilisation",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/civilisation/"},
- {s:"S1A·S2A",m:"Français",y0:2011,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/francais/"},
- {s:"S1A·S2A",m:"Histoire-géographie",y0:2010,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/histoire-geographie/"},
- {s:"S1A·S2A",m:"Littérature arabe",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/litterature-arabe/"},
- {s:"S1A·S2A",m:"Mathématiques",y0:2007,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/maths/"},
- {s:"S1A·S2A",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/philosophie/"},
- {s:"S1A·S2A",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/physique/"},
- {s:"S1A·S2A",m:"SVT",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a-s2a/svt/"},
+ {s:"S2",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"s2/anglais/"},
+ {s:"S2",m:"Français",y0:2006,y1:2026,note:"Sujets officiels",u:"s2/francais/"},
+ {s:"S2",m:"Histoire-géographie",y0:2007,y1:2026,note:"Sujets officiels",u:"s2/histoire-geographie/"},
+ {s:"S2",m:"Mathématiques",y0:1997,y1:2026,note:"Sujets + corrigés · fiches · exercices",u:"s2/maths/"},
+ {s:"S2",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"s2/philosophie/"},
+ {s:"S2",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets + corrigés officiels",u:"s2/physique/"},
+ {s:"S2",m:"SVT",y0:2006,y1:2026,note:"Sujets + corrigés officiels",u:"s2/svt/"},
+ {s:"S1A",m:"Anglais",y0:2015,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a/anglais/"},
+ {s:"S1A",m:"Arabe",y0:2021,y1:2021,note:"Sujets officiels",u:"annales-par-serie/s1a/arabe/"},
+ {s:"S1A",m:"Civilisation",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a/civilisation/"},
+ {s:"S1A",m:"Français",y0:2011,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a/francais/"},
+ {s:"S1A",m:"Histoire-géographie",y0:2020,y1:2021,note:"Sujets officiels",u:"annales-par-serie/s1a/histoire-geographie/"},
+ {s:"S1A",m:"Littérature arabe",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a/litterature-arabe/"},
+ {s:"S1A",m:"Mathématiques",y0:2020,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a/maths/"},
+ {s:"S1A",m:"Philosophie",y0:2015,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a/philosophie/"},
+ {s:"S1A",m:"Sciences physiques",y0:2015,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a/physique/"},
+ {s:"S1A",m:"SVT",y0:2016,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s1a/svt/"},
+ {s:"S2A",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s2a/anglais/"},
+ {s:"S2A",m:"Arabe",y0:2021,y1:2021,note:"Sujets officiels",u:"annales-par-serie/s2a/arabe/"},
+ {s:"S2A",m:"Civilisation",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s2a/civilisation/"},
+ {s:"S2A",m:"Français",y0:2011,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s2a/francais/"},
+ {s:"S2A",m:"Histoire-géographie",y0:2010,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s2a/histoire-geographie/"},
+ {s:"S2A",m:"Littérature arabe",y0:2024,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s2a/litterature-arabe/"},
+ {s:"S2A",m:"Mathématiques",y0:2007,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s2a/maths/"},
+ {s:"S2A",m:"Philosophie",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s2a/philosophie/"},
+ {s:"S2A",m:"Sciences physiques",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s2a/physique/"},
+ {s:"S2A",m:"SVT",y0:2006,y1:2026,note:"Sujets officiels",u:"annales-par-serie/s2a/svt/"},
  {s:"L1",m:"Allemand",y0:2006,y1:2026,note:"Sujets + corrigés",u:"l1/allemand/"},
  {s:"L1",m:"Anglais",y0:2006,y1:2026,note:"Sujets officiels",u:"l1/anglais/"},
  {s:"L1",m:"Arabe",y0:2006,y1:2026,note:"Sujets officiels",u:"l1/arabe/"},
