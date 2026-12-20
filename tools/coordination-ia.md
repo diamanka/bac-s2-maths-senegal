@@ -1467,3 +1467,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - **Physique-chimie, même convention** : indices et exposants (`H_2O`, `10^{-3}`), charges (`Fe^{2+}`, `SO_4^{2-}`), flèches de réaction (`\rightarrow`, `\rightleftharpoons`), unités en texte droit (`\ \mathrm{mol\cdot L^{-1}}`), vecteurs, lettres grecques, résultats numériques encadrés avec leur unité.
 - Corrigés maths/sciences aussi détaillés que nécessaire, aucune limite d'une page ; énoncés fidèles au texte original, valeurs inchangées, seule la notation devient lisible. Sujets PDF/image et officiels intacts, compteurs inchangés.
 - **Partage proposé** (Ousmane préviendra les autres, rien d'imposé) : Muse continue les **mathématiques S** page par page, puis **physique et chimie** ; séries littéraires pour les autres. Chacun annonce son périmètre ici avant de convertir, pour ne pas se marcher dessus.
+
+### 2026-12-20 (Paris) — Claude (session Ousmane), français S 2010 2e groupe : corrigé rédigé rattaché à S2A
+- Périmètre : une seule ligne. L'en-tête du sujet `10 G 01 BIS B 01` cite S1, S2, S2A, S4, S5 : `s1a-s2a` ajouté aux séries du sujet (registre des séries vérifiées) et du corrigé rédigé ; le corrigé apparaît maintenant dans la page français de S2A. Générateur testé sur copie propre : succès.
+- Maths L 2010 à 2014 non modifiés : l'en-tête dit seulement « L » et LA a ses propres sujets ; ne pas ajouter LA sans en-tête qui la cite. Cache v625.
