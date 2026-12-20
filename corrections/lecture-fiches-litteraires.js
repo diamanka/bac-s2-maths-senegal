@@ -37,20 +37,32 @@
     card.append(details);
   }
 
-  const candidats = [...main.querySelectorAll('h2,h3,h4')];
+  const ar = mode === 'sujet' && script.dataset.langue === 'ar';
+  const candidats = [...main.querySelectorAll(ar ? 'h2,h3,h4,[lang="ar"] p:has(> strong:first-child)' : 'h2,h3,h4')];
+  const grandesPartiesAr = /^(?:أولا|اولا|ثانيا|ثالثا)\s*(?::|：|[-–—])/u;
   let index = 0;
   for (const h of candidats) {
     const texte = h.textContent.trim();
+    const texteSansVoyelles = texte.replace(/[\u064B-\u065F\u0670]/gu,'');
     const partie = mode === 'corrige' ? h.tagName === 'H2' :
-      /^(?:SUJET\s+(?:[IVX]+|\d+)|[IVX]+\s*[.)–—:])/i.test(texte);
+      /^(?:SUJET\s+(?:[IVX]+|\d+)|[IVX]+\s*[.)–—:\-])/i.test(texte) ||
+      (ar && grandesPartiesAr.test(texteSansVoyelles));
+    if (h.tagName === 'P' && !partie) continue;
     if (!partie && h.tagName === 'H2' && mode === 'sujet') continue;
-    h.classList.add('fiche-intertitre',partie ? 'fiche-partie' : 'fiche-sous-partie');
-    if (partie) h.dataset.teinte = String(index++ % 3);
+    const titre = h.tagName === 'P' ? h.firstElementChild : h;
+    if (h.tagName === 'P') {
+      titre.setAttribute('role','heading');
+      titre.setAttribute('aria-level','3');
+    }
+    titre.classList.add('fiche-intertitre',partie ? 'fiche-partie' : 'fiche-sous-partie');
+    if (partie) titre.dataset.teinte = String(index++ % 3);
   }
 
   if (mode === 'corrige' && script.dataset.repere) {
     const bloc = document.createElement('aside');
     bloc.className = 'fiche-repere';
+    bloc.lang = 'fr';
+    bloc.dir = 'ltr';
     bloc.setAttribute('aria-label','Repère de révision');
     const titre = document.createElement('strong');
     titre.textContent = 'Repère de révision';
