@@ -1443,3 +1443,8 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Périmètre : uniquement 21G03RA0129’ (remplacement du 1er groupe). La [Banque des Épreuves](https://www.banquedesepreuves.com/component/edocman/epreuve-bac-2021-philosophie-s1-s2-s3-s1a-s2a-s4-s5-1er-groupe-dakar-senegal) sert le scan intact 1/1 : les trois sujets concordent, séries S1, S2, S3, S1A, S2A, S4 et S5. Le corrigé rédigé existant n’est pas modifié ; la session normale demeure distincte.
 - Première mise en ligne du PDF vérifié en local avec contrôle des parcours ; garder la transcription jusqu'au contrôle du fichier public.
 - #243 : à 15 h 09 Paris, PDF public contrôlé octet pour octet (SHA-256 `6a1d68aab3c4955089006989ad355f0b3e22e3b1abc6040f69c98a30ae55b289`), accessible depuis la page 2021 et dans les sept séries. Corrigé rédigé maintenu partout. Le second lot ne retire que la transcription du sujet, en redirigeant son ancienne adresse vers le PDF exact ; le lien périmé est retiré de la liste de travail.
+
+### 20 décembre 2026 — Portugais, 2e groupe
+- LV1, code 17 G 10 B 01 : [source Terminales Examen](https://terminales.examen.sn/tele/general/2017/groupe2/l_portugais_lv12017.pdf) ; [sujet](../documents-externes/portugais-2017-lv1-g2-sujet.pdf) et [corrigé partiel](../documents-externes/portugais-2017-lv1-g2-corrige-partiel.pdf).
+- LV2, code 17 G 16 B 01 : [source Terminales Examen](https://terminales.examen.sn/tele/general/2017/groupe2/l_portugais_lv22017.pdf) ; [sujet](../documents-externes/portugais-2017-lv2-g2-sujet.pdf) et [corrigé partiel](../documents-externes/portugais-2017-lv2-g2-corrige-partiel.pdf).
+- Séries imprimées : L’1, L1b, L2. Les deux corrigés d’origine n’incluent pas la production écrite.
