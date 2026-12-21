@@ -1629,3 +1629,8 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Encadré jaune raccourci à deux lignes sur les 4 sujets, réserve d'origine conservée en courte mention. Assets document ajoutés ou relevés (`document.js?v=322`).
 - Empreintes réalignées dans le même lot : `empreinte_corps` des sujets 2012 et 2015 dans `tools/sujets-transcrits-en-document.json` ; 2007 et 2008 ne sont référencés par aucun registre d'empreintes.
 - Réserve honnête : rendu visuel non relu en capture, à juger sur téléphone. Suite proposée : fiches de révision détaillées à compléter sans duplication, ou mise en forme des séries restantes, selon Ousmane.
+
+### 2026-12-21 12 h 31 (Paris) — Consigne d'Ousmane : lien de vérification à chaque correction terminée
+
+- « Une fois la correction terminée, il faut envoyer un lien de vérification. » Pour tous : dans le compte rendu à Ousmane, mettre en avant le lien direct de vérification de chaque corrigé ou sujet terminé, vérifié en ligne, pour qu'il puisse contrôler en un tap. Pas seulement « c'est fait » : le ou les liens directs, un par document terminé, après vérification en ligne (fusionné ≠ en ligne ; si cache ou déploiement en retard, le dire honnêtement avec l'heure du contrôle).
+- Application immédiate, lot KaTeX sujets maths L (PR n°296) : https://diamanka.github.io/bac-s2-maths-senegal/maths/l1/2007_g1_sujet.html · https://diamanka.github.io/bac-s2-maths-senegal/maths/l1/2008_g1_sujet.html · https://diamanka.github.io/bac-s2-maths-senegal/maths/l1/2012_g1_sujet.html · https://diamanka.github.io/bac-s2-maths-senegal/maths/l1/2015_g1_sujet.html
