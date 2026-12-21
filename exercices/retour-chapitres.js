@@ -1,33 +1,50 @@
+/* Les fiches partagées renvoient à la page matière qui a ouvert l’exercice. */
 (function(){
-  // Bouton « Retour aux chapitres » : revient à la liste des chapitres
-  // de la série et de la matière d'où l'on vient (?de=<série>), pour
-  // toutes les séries — S1/S2/L'1/L2 (pages à la racine) comme les
-  // autres séries (pages sous annales-par-serie/<série>/<matière>/).
-  // Redistribution 21/12/2026 : fiches et exercices suivent les mêmes
-  // regroupements que les sujets.
   var params=new URLSearchParams(location.search);
   var de=(params.get('de')||'').toLowerCase();
   var file=location.pathname.split('/').pop().replace(/\.html$/,'');
-  var MATIERES=[[/^maths-tc-|^maths-s1-/,'maths'],[/^maths-l1l2-/,'maths'],
-    [/^pc-s2-/,'physique'],[/^pc-l1l2-/,'physique'],[/^svt-/,'svt'],
+  var modern=document.querySelectorAll('a.retour-chapitres');
+  var liens=modern.length?modern:document.querySelectorAll('a[href="../index.html"],a[href="./index.html"],a[href="index.html"]');
+  if(!liens.length)return;
+  var MATIERES=[[/^maths-(?:tc|s1|l1l2)-/,'maths'],[/^pc-(?:s2|l1l2)-/,'physique'],[/^svt-/,'svt'],
     [/^francais-/,'francais'],[/^philo-/,'philosophie'],[/^anglais-/,'anglais'],
-    [/^histoire-|^geo-/,'histoire-geographie'],[/^economie-/,'economie'],
+    [/^(?:histoire|geo)-/,'histoire-geographie'],[/^economie-/,'economie'],
     [/^(allemand|espagnol|portugais|arabe|italien|russe)-/,'$1']];
-  var matiere='';
-  for(var i=0;i<MATIERES.length;i++){var m=file.match(MATIERES[i][0]);
-    if(m){matiere=MATIERES[i][1].replace('$1',m[1]||'');break;}}
-  var SERIES_RACINE={s1:1,s2:1,l1:1,l2:1};
-  var SERIES_AUTRES={s1a:1,s2a:1,'s1a-s2a':1,s3:1,s4:1,s5:1,'s4-s5':1,
-    la:1,lar:1,steg:1,stidd:1,'t1-t2':1,f6:1};
-  if(!de||!matiere)return;
-  var cible;
-  if(SERIES_RACINE[de])cible='../'+de+'/'+matiere+'/index.html#exercices';
-  else if(SERIES_AUTRES[de])cible='../annales-par-serie/'+de+'/'+matiere+'/index.html#exercices';
-  else return;
-  var liens=document.querySelectorAll('a[href="../index.html"],a[href="./index.html"],a[href="index.html"]');
+  var matiere=modern.length?liens[0].dataset.matiere:'';
+  for(var i=0;!matiere&&i<MATIERES.length;i++){
+    var m=file.match(MATIERES[i][0]);
+    if(m)matiere=MATIERES[i][1].replace('$1',m[1]||'');
+  }
+  var SERIES_RACINE=['s1','s2','l1','l2','la'];
+  var SERIES_AUTRES=['s1a','s2a','s1a-s2a','s3','s4','s5','s4-s5','lar','steg','stidd','t1-t2','f6'];
+  function connue(s){return SERIES_RACINE.includes(s)||SERIES_AUTRES.includes(s);}
+  function discipline(s){return s==='f6'&&/^pc-s2-ch(?:09|10|11|12)$/.test(file)?'chimie':matiere;}
+  function route(path){
+    var m=path.match(/^(?:(annales-par-serie)\/([a-z0-9-]+)|(la\/l-ar)|([a-z0-9-]+))\/([a-z0-9-]+)\/index\.html$/);
+    if(!m)return '';
+    var s=m[2]||(m[3]?'lar':m[4]);
+    return connue(s)&&(!de||s===de)&&m[5]===discipline(s)?path:'';
+  }
+  var depuis=params.get('depuis')||'';
+  var cible=route(depuis);
+  // Les anciennes cartes n’indiquent pas la page : accepter le référent du site si c’est bien la matière.
+  if(!cible&&document.referrer){
+    var ref=new URL(document.referrer);
+    var root=new URL('../',location.href);
+    if(ref.origin===root.origin&&ref.pathname.startsWith(root.pathname)){
+      var chemin=ref.pathname.slice(root.pathname.length);
+      if(chemin==='exercices/'||chemin==='exercices/index.html')cible='exercices/index.html';
+      else cible=route(chemin.endsWith('/')?chemin+'index.html':chemin);
+    }
+  }
+  if(!cible&&connue(de)&&matiere){
+    var prefix=SERIES_RACINE.includes(de)?de:de==='lar'?'la/l-ar':'annales-par-serie/'+de;
+    cible=prefix+'/'+discipline(de)+'/index.html';
+  }
+  if(!cible)return;
   liens.forEach(function(a){
-    if(/retour|chapitres|exercices/i.test(a.textContent)){
-      a.setAttribute('href',cible);
+    if(modern.length||/retour|chapitres|exercices/i.test(a.textContent)){
+      a.setAttribute('href','../'+cible+(cible==='exercices/index.html'?'':'#exercices'));
       a.textContent='← Retour aux chapitres';
     }
   });
