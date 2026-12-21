@@ -83,3 +83,24 @@ Matières sans banque d'exercices par chapitre : économie L2, langues vivantes
   des lots, en signalant chaque écart ici.
 - Compteurs « 10 exercices » mis à jour au catalogue et sur les pages maths S1/S2.
   Compteurs sujets 912/987 et index des corrigés 605 inchangés.
+
+## Lot 3 (21/12/2026, Muse) — Maths S1 arithmétique/espace, physique S chapitres 1 à 4, correctif KaTeX
+
+- Correctif urgent (capture Ousmane 18 h 14, chapitre 3 maths, formules brutes
+  visibles) : chargeur KaTeX durci sur les 10 pages maths S converties
+  (déclenchement au chargement complet, réessais, `throwOnError:false`) ;
+  formules des 10 pages contrôlées par rendu réel local, 0 formule brute
+  restante après rendu. Même chargeur sur les pages du lot.
+- Maths S1 arithmétique (chapitre 11) et géométrie dans l'espace (chapitre 12) :
+  existants relus, corrects et au programme, conservés ; +5 exercices par
+  chapitre, soit 10 ; KaTeX ; intitulé propre « Mathématiques S1 », fiche
+  correspondante nommée comme la fiche (« Arithmétique », « Géométrie dans
+  l'espace ») ; libellé « Exercice N ».
+- Sciences physiques S1/S2 chapitres 1 à 4 : existants relus, concordance
+  programme/fiches vérifiée ; +5 exercices par chapitre, soit 10 ; KaTeX ;
+  intitulé propre « Sciences physiques S1 · S2 », fiche correspondante nommée
+  comme la fiche.
+- Compteurs « 10 exercices » mis à jour au catalogue, page maths S1 et page
+  physique S2. Compteurs sujets 912/987 et index des corrigés 605 inchangés.
+- Suite : physique S chapitres 5 à 12, puis SVT S, puis +2 sujets types par
+  thème littéraire.
