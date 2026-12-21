@@ -1,3 +1,16 @@
+/* Bouton accueil partout, pas de bouton recherche sur les exercices (Ousmane 21/12). */
+(function(){
+  document.querySelectorAll('a.search-pill').forEach(function(a){a.remove();});
+  if(!document.querySelector('a.home-pill')){
+    var st=document.createElement('style');
+    st.textContent='.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}';
+    document.head.appendChild(st);
+    var span=document.createElement('span'); span.className='nav-pills';
+    span.innerHTML='<a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a>';
+    document.body.appendChild(span);
+  }
+  document.querySelectorAll('nav.jump').forEach(function(n){n.remove();});
+})();
 /* Les fiches partagées renvoient à la page matière qui a ouvert l’exercice. */
 (function(){
   var params=new URLSearchParams(location.search);
