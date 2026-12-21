@@ -1572,6 +1572,90 @@
      "url": "https://officedubac.sn/wp-content/uploads/2026/06/MATHS_F6-1er-Groupe-2026.pdf#page=1"
     }
    ]
+  },
+  {
+   "id": "fonction-auxiliaire-signes-f6",
+   "titre": "F6 — Étudier un signe avec une fonction auxiliaire",
+   "objectif": "Utiliser le signe d’une fonction auxiliaire pour lire les variations d’une fonction ou comparer deux courbes.",
+   "series": [
+    "f6"
+   ],
+   "navigation_groupe": "f6",
+   "portee": "Mathématiques, série F6. Deux usages attestés au premier groupe en 2025 et 2026 ; la fiche ne décrit pas l’ensemble du programme. Tous les exemples et exercices sont originaux.",
+   "revision": {
+    "prerequis": "Connaître le domaine du logarithme, dériver un quotient et lire un tableau de signes.",
+    "au_bac": "En 2025, problème A puis B.2 : le signe étudié sert à lire celui de la dérivée. En 2026, problème I puis II.2 : le signe étudié sert à placer la courbe par rapport à une droite.",
+    "verifier": "Si g(x) est positif et f(x) − x = g(x), peut-on en conclure que f est croissante ?",
+    "explication": "Non. La courbe de f est au-dessus de la droite y = x sur cet intervalle. Pour parler de croissance, il faut étudier le signe de f′."
+   },
+   "sections": [
+    {
+     "titre": "1. Choisir l’expression dont le signe répond à la question",
+     "paragraphes": [
+      "Une fonction auxiliaire g sert à isoler un signe que l’on sait étudier. Pour les variations de f, exprime f′ en fonction de g. Pour situer la courbe de f par rapport à une droite d’équation y = ax + b, étudie la différence f(x) − (ax + b). Si c’est cette différence qui vaut g(x), g(x) > 0 veut dire « au-dessus » et g(x) < 0 « au-dessous ».",
+      "Commence par le domaine commun. Dans un quotient, tu peux ne garder que le numérateur pour le signe si le dénominateur est strictement positif partout sur l’intervalle étudié. Si le dénominateur est négatif, le signe s’inverse ; s’il s’annule, la valeur est exclue."
+     ]
+    },
+    {
+     "titre": "2. Exemple guidé : passer du signe aux variations",
+     "paragraphes": [
+      "Pour x > 0, pose f(x) = ln(x)/x. La règle du quotient donne f′(x) = [1 − ln(x)]/x². Comme x² > 0, on étudie g(x) = 1 − ln(x). La fonction ln est croissante et ln(e) = 1 : g est positif avant e, nul en e et négatif après e.",
+      "On reporte les signes sur la ligne de f′, puis les flèches sur la ligne de f. Ainsi f croît jusqu’à e et décroît ensuite : elle atteint son maximum 1/e. Attention : une valeur nulle de la dérivée ne suffit pas à elle seule pour conclure à un maximum ; ici, c’est le passage de + à − qui le montre."
+     ]
+    },
+    {
+     "titre": "3. Exemple guidé : passer du signe à la position",
+     "paragraphes": [
+      "Sur ]0 ; +∞[, soit h(x) = x + ln(x) + 1/x − 1. Pour comparer sa courbe à y = x, pose k(x) = h(x) − x = ln(x) + 1/x − 1. Ici, on n’étudie pas h′ : on doit établir le signe de k.",
+      "On a k′(x) = (x − 1)/x². Comme x² est positif, k décroît avant 1 et croît après 1. Son minimum est k(1) = 0. La courbe de h est donc au-dessus de y = x des deux côtés de 1 et la rencontre en (1 ; 1), sans la traverser. Remarque : le signe négatif de k′ avant 1 n’implique pas que k soit négatif."
+     ]
+    },
+    {
+     "titre": "4. Les contrôles avant de conclure",
+     "paragraphes": [
+      "Écris sur ta copie quelle expression est étudiée : g, f′ ou f − (ax + b). Un zéro de f′ marque une pente nulle ; un zéro de f − (ax + b) marque une intersection. Les deux conclusions ne sont pas interchangeables.",
+      "Dans un tableau de variations complet, ajoute les valeurs aux points critiques ainsi que les limites aux bornes demandées. N’inscris jamais une valeur calculée en un point hors du domaine."
+     ]
+    }
+   ],
+   "figure": {
+    "type": "tableau",
+    "titre": "Le signe de g donne ici le signe de f′",
+    "entetes": [
+     "x",
+     "]0 ; e[",
+     "e",
+     "]e ; +∞["
+    ],
+    "lignes": [
+     [
+      "g(x) et f′(x)",
+      "+",
+      "0",
+      "−"
+     ],
+     [
+      "f",
+      "croît",
+      "maximum : 1/e",
+      "décroît"
+     ]
+    ],
+    "legende": "Ce tableau résume le sens de variation. Une étude complète ajouterait les limites en 0 et en +∞."
+   },
+   "exercice": "Sur ]0 ; +∞[, considère p(x) = ln(x) − x + 1. 1. Calcule p′(x) puis, à l’aide du signe de 1 − x, détermine les variations de p et son maximum. 2. Compare sa courbe à la droite d’équation y = 1 − x. Donne le point d’intersection et précise si la courbe traverse la droite.",
+   "reponse": "1. p′(x) = 1/x − 1 = (1 − x)/x. Comme x > 0, la dérivée est positive avant 1, nulle en 1 et négative après 1. La fonction croît puis décroît ; son maximum est p(1) = 0. 2. p(x) − (1 − x) = ln(x), négatif pour 0 < x < 1, nul en 1, positif pour x > 1. La courbe coupe donc la droite en (1 ; 0), en passant du dessous au-dessus.",
+   "references": [
+    {
+     "titre": "Office du Baccalauréat, Mathématiques F6 2025, premier groupe, 2025TF621NA0120, problème A.3 et B.2",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/06/MATHS-F6_G1-2025.pdf#page=2"
+    },
+    {
+     "titre": "Office du Baccalauréat, Mathématiques F6 2026, premier groupe, 2026TF621NA0120, problème I et II.2",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/06/MATHS_F6-1er-Groupe-2026.pdf#page=2"
+    }
+   ]
   }
+
  ]
 }
