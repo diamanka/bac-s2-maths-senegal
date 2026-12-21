@@ -104,3 +104,16 @@ Matières sans banque d'exercices par chapitre : économie L2, langues vivantes
   physique S2. Compteurs sujets 912/987 et index des corrigés 605 inchangés.
 - Suite : physique S chapitres 5 à 12, puis SVT S, puis +2 sujets types par
   thème littéraire.
+
+
+## Lot 4 (21/12/2026, Muse) — Physique S chapitres 5 à 12
+
+- Sciences physiques S1/S2 chapitres 5 à 12 : existants relus, concordance
+  programme/fiches vérifiée, conservés ; +5 exercices par chapitre, soit 10 ;
+  KaTeX chargeur durci ; intitulé propre « Sciences physiques S1 · S2 »,
+  fiches correspondantes nommées comme les fiches (chapitres 8 et 9 renvoient
+  à plusieurs fiches, leurs thèmes couvrant plusieurs leçons) ; libellé
+  « Exercice N ». Physique S complète à 10 par chapitre.
+- Compteurs « 10 exercices » mis à jour au catalogue et page physique S2.
+  Compteurs sujets 912/987 et index des corrigés 605 inchangés.
+- Suite : SVT S (+5 par chapitre), puis +2 sujets types par thème littéraire.
