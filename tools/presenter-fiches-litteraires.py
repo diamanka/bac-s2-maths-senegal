@@ -284,6 +284,14 @@ PAGES=[
     ('corrections/philosophie-s-2007-g1-redige.html', 'corrige', {'rythme': 'oui'}),
     ('corrections/philosophie-s-2009-g1-redige.html', 'corrige', {'rythme': 'oui'}),
     ('corrections/philosophie-s-2010-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/histoire-geographie-2021-1er-groupe-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/histoire-geographie-2022-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/histoire-geographie-l-s-2012-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/histoire-geographie-l-s-2010-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/histoire-geographie-l-s-2008-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/histoire-geographie-l-s-2009-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/histoire-geographie-l-s-2011-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/histoire-geographie-l-s-2013-g1-redige.html', 'corrige', {'rythme': 'oui'}),
 ]
 
 def ajouter_styles():
