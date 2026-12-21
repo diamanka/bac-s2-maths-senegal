@@ -192,6 +192,26 @@ def local(page, url):
     if p.is_dir(): p /= 'index.html'
     return p.as_posix() if p.is_file() else None
 
+def ajuster_libelle_pdf_officiel(retraits):
+    """Mettre à jour uniquement les liens qui mènent à un sujet PDF déjà vérifié."""
+    motif = re.compile(r'(<a href="([^"]+)">)Voir le sujet transcrit en format document(</a>)')
+    nombre = 0
+    for p in Path('corrections').glob('*.html'):
+        avant = read(p)
+
+        def remplacer(m):
+            cible = local(p, m[2])
+            if cible in retraits:
+                return f'{m[1]}Voir le sujet officiel (PDF){m[3]}'
+            return m[0]
+
+        apres = motif.sub(remplacer, avant)
+        if apres != avant:
+            write(p, apres)
+            nombre += 1
+    return nombre
+
+
 def groups(p, codes):
     if p == PHILO_L2_2010_REMPLACEMENT: return 3  # en-tête : 10 G 02 A R
     if p in ENTETES_ANCIENS: return 2 if re.search(r'\bB\b', codes[0]) else 1
@@ -1974,6 +1994,7 @@ def main():
               f'<link rel="canonical" href="{cible}"><title>Sujet officiel (PDF)</title>'
               f'</head><body><p><a href="{cible}">Ouvrir le sujet officiel (PDF)</a></p></body></html>')
     print(f'{len(retraits)} transcriptions retirées du site, avec redirection vers le PDF exact.')
+    print(f'{ajuster_libelle_pdf_officiel(retraits)} libellés de liens harmonisés avec le PDF officiel.')
     # Anciennes adresses du catalogue combiné S1A–S2A : redirection vers le
     # choix entre les deux séries séparées, pour ne pas servir un catalogue
     # périmé. Les sujets et corrigés eux-mêmes ne bougent pas.
