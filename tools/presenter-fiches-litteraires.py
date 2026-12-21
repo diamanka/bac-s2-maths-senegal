@@ -300,6 +300,14 @@ PAGES=[
     ('corrections/francais-s-2014-g1-redige.html', 'corrige', {'rythme': 'oui'}),
     ('corrections/histoire-geographie-l-s-2007-g1-redige.html', 'corrige', {'rythme': 'oui'}),
     ('corrections/histoire-geographie-l-s-2014-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/francais-l1-l2-2006-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/francais-l1-l2-2007-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/francais-l1-l2-2008-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/francais-l1-l2-2009-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/francais-l1-l2-2010-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/francais-l1-l2-2011-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/francais-l1-l2-2012-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/francais-l1-l2-2013-g1.html', 'corrige', {'rythme': 'oui'}),
 ]
 
 def ajouter_styles():
