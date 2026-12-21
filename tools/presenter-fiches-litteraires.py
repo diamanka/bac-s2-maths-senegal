@@ -279,6 +279,11 @@ PAGES=[
     ('anglais/s1/2023_g1_sujet.html', 'sujet', {'source': 'Office du Bac (archive web)'}),
     ('corrections/anglais-2023gs33na0139-redige.html', 'corrige', {'rythme': 'oui'}),
     ('corrections/anglais-s-2019-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/philosophie-l-2007-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/philosophie-s-2006-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/philosophie-s-2007-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/philosophie-s-2009-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/philosophie-s-2010-g1-redige.html', 'corrige', {'rythme': 'oui'}),
 ]
 
 def ajouter_styles():
