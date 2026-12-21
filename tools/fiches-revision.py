@@ -2,7 +2,7 @@
 import json,re,runpy
 from html import escape, unescape
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlencode, urlsplit
 
 LECON = runpy.run_path('tools/fiches-lecons.py')
 LECONS = LECON['charger']()
@@ -278,7 +278,8 @@ def cartes_exercices(p,mat,url):
     titres=_titres_exercices(); cards=[]
     for i,f in enumerate(fichiers,1):
         if not Path(f'exercices/{f}.html').is_file():continue
-        cible=url(p,f'exercices/{f}.html')+(f'?de={serie}' if serie else '')
+        origine=urlencode({'de':serie,'depuis':Path(p).as_posix()}) if serie else ''
+        cible=url(p,f'exercices/{f}.html')+('?' + origine if origine else '')
         cards.append(f'<article class="ex-card"><span class="ex-badge">Chapitre {i}</span>'
           f'<h3>{escape(titres.get(f,f))}</h3>'
           f'<p><a href="{escape(cible)}">Ouvrir les exercices corrigés</a></p></article>')
