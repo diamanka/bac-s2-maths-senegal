@@ -1610,3 +1610,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-21 (Paris) — Dot, français L 2017 premier groupe : complément de correction
 - [Terminales Examen, propositions de correction](https://www.terminales.examen.sn/tele/general/2017/groupe1/l_francais_c2017.pdf) : quatre pages intégrales, grilles et pistes pour le résumé-discussion (migration), le commentaire (René Depestre) et la dissertation (poésie et détresse). Le document se présente comme indicatif ; pas de code ni de signature de l’Office du Bac. SHA-256 : `ff379d28757840d64d06181f3044e2a6e83fcbf67e91b09e492bfd26b0ab1509`. Complément PDF uniquement ; sujet transcrit et corrigé rédigé de Muse préservés. Le PDF de sujet voisin est l’épreuve distincte de LA et ne remplace pas la transcription.
+
+### 2026-12-21 (Paris) — Dot, chapitre de maths F6 : fonction auxiliaire et signe
+- Ajout distinct du travail de Muse sur les corrigés : un chapitre de méthode accessible dans F6 seulement. Sources : Office du Bac, premier groupe 2025 (2025TF621NA0120, problème A.3 et B.2), et 2026 (2026TF621NA0120, problème I et II.2). Les deux usages (variations et position par rapport à une droite) sont enseignés sur des exemples originaux.
+- Registre de leçons seul avec ce journal ; anciens chapitres, sujets et corrigés inchangés. Aucun programme F6 complet revendiqué.
