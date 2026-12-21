@@ -149,3 +149,25 @@ Matières sans banque d'exercices par chapitre : économie L2, langues vivantes
   l'ouverture des corrigés ; contrôle DOM fidèle local, 0 formule brute,
   0 erreur. Règle Ousmane 19 h 02 : vérifier à chaque fois avant de passer
   au lot suivant, rendu visuel KaTeX compris.
+
+## Lot 6 (21/12/2026, Muse) — Sujets types littéraires
+
+- Français (4 thèmes), philosophie (4 domaines), histoire (3 parties),
+  géographie (3 parties), anglais (2 pages) : existants Gemini relus,
+  concordance programme/fiches vérifiée, conservés ; +2 sujets types par
+  page, soit 5 par thème/domaine/partie, 32 sujets types nouveaux, sans
+  duplication, sujets inventés étiquetés, textes supports inventés étiquetés,
+  aucune citation inventée attribuée à un auteur réel, corrigés lisibles
+  (problématique en violet, exemples en orange, méthode en turquoise,
+  attention en rouge doux), « Voir le corrigé », fiches correspondantes
+  nommées et liées en en-tête, navigation redondante retirée, retour vers
+  chapitres série/matière conservé. Histoire et géographie séparées.
+- Compteurs « 5 Sujets Types » mis à jour au catalogue et sur les pages
+  série/matière S1, S2, L'1, L2 (français, philosophie,
+  histoire-géographie, anglais). Compteurs sujets 912/987 et index des
+  corrigés 605 inchangés.
+- Correctif KaTeX pré-rendu (PR n°351) confirmé par Ousmane le 21/12 au
+  soir ; physique chapitre 11 et SVT chapitre 1 encore en copie crawlée de
+  19 h 11 CET à la relecture, à recontrôler en version fraîche.
+- Suite : matières sans banque (économie L2, langues vivantes), après
+  vérification en ligne de ce lot.
