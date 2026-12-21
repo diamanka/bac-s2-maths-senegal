@@ -23,6 +23,109 @@ details{background:var(--correct);border:1px solid var(--line);border-radius:.5r
 .home-pill.search-pill{background:#00853f}
 .home-pill.search-pill:hover{background:#006b33}
 :root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}:root[data-theme="dark"] .home-pill.search-pill:hover{background:#4bd885}
-header{position:sticky;top:0;z-index:20;background:rgba(220,235,247,.94);backdrop-filter:blur(6px);color:var(--ink);padding:18px 16px;border-bottom:1px solid var(--line)}header h1{margin:0;font-size:1.25rem}header p{margin:4px 0 0;opacity:.9;font-size:.92rem}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}:root[data-theme="dark"] header::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18);font-size:.95rem;margin:4px 8px 12px 0}.back:hover{filter:brightness(1.08)}</style><link rel="stylesheet" href="exercices-lisibles.css"><script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']]}};</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><body><header><h1>Chapitre 4 : Fonctions logarithmes</h1><p>Mathématiques · S1 · S2 · Exercices corrigés, hors annales officielles. Cherchez d’abord, puis ouvrez le corrigé.</p></header><main><p><a class="back retour-chapitres" data-series="s1 s2" data-matiere="maths" data-matiere-label="Mathématiques" href="../s1/maths/#exercices">← Chapitres Mathématiques S1</a></p><nav class="jump" aria-label="Dans cette page"><a href="#exercice-1">Exercice 1</a><a href="#exercice-2">Exercice 2</a><a href="#exercice-3">Exercice 3</a><a href="#exercice-4">Exercice 4</a><a href="#exercice-5">Exercice 5</a></nav><article class="unit" id="exercice-1"><div class="label">Exercice 1 · Application directe</div><h2>Propriétés algébriques, équations et inéquations logarithmiques</h2><div class="content enonce"><ol><li>Résoudre dans $\mathbb{R}$ : $\ln(x - 1) + \ln(x + 2) = \ln(4)$.</li><li>Résoudre dans $\mathbb{R}$ : $(\ln x)^2 - 3\ln x + 2 \le 0$.</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>Domaine : $x &gt; 1$. $(x - 1)(x + 2) = 4 \iff x^2 + x - 6 = 0 \implies x = 2$ (car $-3 \notin ]1 ; +\infty[$).</li><li>Domaine : $x &gt; 0$. En posant $X = \ln x$, $X^2 - 3X + 2 \le 0 \iff 1 \le X \le 2 \iff x \in [e ; e^2]$.</li></ol></div></details></article><article class="unit" id="exercice-2"><div class="label">Exercice 2</div><h2>Croissances comparées et limites usuelles</h2><div class="content enonce"><p>Calculer les limites suivantes :</p><ol><li>$\lim\limits_{x \to +\infty} \dfrac{\ln(x^2 + 1)}{x}$</li><li>$\lim\limits_{x \to 0^+} x^2 \ln x$</li><li>$\lim\limits_{x \to 1} \dfrac{\ln x}{x - 1}$</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>$\dfrac{2\ln x + \ln(1 + 1/x^2)}{x} \xrightarrow[x \to +\infty]{} 0$.</li><li>$x^2 \ln x = x (x \ln x) \xrightarrow[x \to 0^+]{} 0 \times 0 = 0$.</li><li>Taux d'accroissement de $\ln$ en $1$ : $\ln'(1) = 1$.</li></ol></div></details></article><article class="unit" id="exercice-3"><div class="label">Exercice 3 · Standard Bac</div><h2>Fonction auxiliaire et étude de signe</h2><div class="content enonce"><p>Soit $g(x) = x^2 - 1 + 2\ln x$ définie sur $]0 ; +\infty[$.</p><ol><li>Calculer $g'(x)$ et dresser le tableau de variations de $g$.</li><li>Calculer $g(1)$ et en déduire le signe de $g(x)$ sur $]0 ; +\infty[$.</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>$g'(x) = 2x + \dfrac{2}{x} &gt; 0$ sur $]0 ; +\infty[$ : $g$ est strictement croissante de $-\infty$ à $+\infty$.</li><li>$g(1) = 0$, donc $g(x) &lt; 0$ sur $]0 ; 1[$ et $g(x) &gt; 0$ sur $]1 ; +\infty[$.</li></ol></div></details></article><article class="unit" id="exercice-4"><div class="label">Exercice 4 · Type Bac</div><h2>Étude d&#x27;une fonction rationnelle-logarithmique (Type Bac)</h2><div class="content enonce"><p>Soit $f(x) = x - 1 - \dfrac{2\ln x}{x}$ définie sur $]0 ; +\infty[$.</p><ol><li>Montrer que $f'(x) = \dfrac{g(x)}{x^2}$ où $g(x) = x^2 - 2 + 2\ln x$ est strictement croissante et s'annule en $\alpha \in ]1,2 ; 1,3[$.</li><li>Dresser le tableau de variations de $f$ et montrer que $f(\alpha) = \alpha - 2 + \dfrac{2}{\alpha}$.</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>$f'(x) = 1 - \dfrac{2 - 2\ln x}{x^2} = \dfrac{x^2 - 2 + 2\ln x}{x^2}$.</li><li>$f$ décroît sur $]0 ; \alpha]$ et croît sur $[\alpha ; +\infty[$. De $g(\alpha) = 0 \iff 2\ln\alpha = 2 - \alpha^2$, on tire $f(\alpha) = \alpha - 1 - \dfrac{2 - \alpha^2}{\alpha} = 2\alpha - 1 - \dfrac{2}{\alpha}$.</li></ol></div></details></article><article class="unit" id="exercice-5"><div class="label">Exercice 5 · Synthèse Type Bac</div><h2>Logarithme décimal et application à l&#x27;échelle de pH / magnitude</h2><div class="content enonce"><p>La magnitude $M$ d'un séisme est liée à l'énergie libérée $E$ (en joules) par $M = \dfrac{2}{3}\log_{10}(E) - 3,2$.</p><ol><li>Exprimer $E$ en fonction de $M$.</li><li>Par combien est multipliée l'énergie libérée lorsque la magnitude augmente de $1$ unité ?</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>$\log_{10}(E) = 1,5(M + 3,2) \implies E = 10^{1,5M + 4,8}$.</li><li>$\dfrac{E(M+1)}{E(M)} = 10^{1,5} = 10\sqrt{10} \approx 31,6$ fois plus d'énergie.</li></ol></div></details></article></main><p><a class="back retour-chapitres" data-series="s1 s2" data-matiere="maths" data-matiere-label="Mathématiques" href="../s1/maths/#exercices">← Chapitres Mathématiques S1</a></p><span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span><style>:root[data-theme="dark"]{color-scheme:dark}.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#dbe1ee);background:var(--card,#fff);color:inherit;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}.th-toggle:hover{filter:brightness(1.07)}</style><button class="th-toggle" type="button" aria-label="Basculer le theme clair / sombre" title="Basculer clair / sombre">◐</button>
+header{position:sticky;top:0;z-index:20;background:rgba(220,235,247,.94);backdrop-filter:blur(6px);color:var(--ink);padding:18px 16px;border-bottom:1px solid var(--line)}header h1{margin:0;font-size:1.25rem}header p{margin:4px 0 0;opacity:.9;font-size:.92rem}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}:root[data-theme="dark"] header::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18);font-size:.95rem;margin:4px 8px 12px 0}.back:hover{filter:brightness(1.08)}</style><link rel="stylesheet" href="exercices-lisibles.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\(',right:'\)',display:false},{left:'\[',right:'\]',display:true}]})"></script><body><header><h1>Mathématiques S1 · S2</h1><p>Chapitre 4 : Fonctions logarithmes · Fiche correspondante : <a href="../fiches/s2/exp-log.html">Fonctions usuelles : exponentielle et logarithme</a> · Exercices corrigés</p></header><main><article class="unit" id="exercice-1"><div class="label">Exercice 1</div><h2>Propriétés algébriques, équations et inéquations logarithmiques</h2><div class="content enonce"><ol><li>Résoudre dans \(\mathbb{R}\) : \(\ln(x - 1) + \ln(x + 2) = \ln(4)\).</li><li>Résoudre dans \(\mathbb{R}\) : \((\ln x)^2 - 3\ln x + 2 \le 0\).</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>Domaine : \(x &gt; 1\). \((x - 1)(x + 2) = 4 \iff x^2 + x - 6 = 0 \implies x = 2\) (car \(-3 \notin ]1 ; +\infty[\)).</li><li>Domaine : \(x &gt; 0\). En posant \(X = \ln x\), \(X^2 - 3X + 2 \le 0 \iff 1 \le X \le 2 \iff x \in [e ; e^2]\).</li></ol></div></details></article><article class="unit" id="exercice-2"><div class="label">Exercice 2</div><h2>Croissances comparées et limites usuelles</h2><div class="content enonce"><p>Calculer les limites suivantes :</p><ol><li>\(\lim\limits_{x \to +\infty} \dfrac{\ln(x^2 + 1)}{x}\)</li><li>\(\lim\limits_{x \to 0^+} x^2 \ln x\)</li><li>\(\lim\limits_{x \to 1} \dfrac{\ln x}{x - 1}\)</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>\(\dfrac{2\ln x + \ln(1 + 1/x^2)}{x} \xrightarrow[x \to +\infty]{} 0\).</li><li>\(x^2 \ln x = x (x \ln x) \xrightarrow[x \to 0^+]{} 0 \times 0 = 0\).</li><li>Taux d'accroissement de \(\ln\) en \(1\) : \(\ln'(1) = 1\).</li></ol></div></details></article><article class="unit" id="exercice-3"><div class="label">Exercice 3</div><h2>Fonction auxiliaire et étude de signe</h2><div class="content enonce"><p>Soit \(g(x) = x^2 - 1 + 2\ln x\) définie sur \(]0 ; +\infty[\).</p><ol><li>Calculer \(g'(x)\) et dresser le tableau de variations de \(g\).</li><li>Calculer \(g(1)\) et en déduire le signe de \(g(x)\) sur \(]0 ; +\infty[\).</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>\(g'(x) = 2x + \dfrac{2}{x} &gt; 0\) sur \(]0 ; +\infty[\) : \(g\) est strictement croissante de \(-\infty\) à \(+\infty\).</li><li>\(g(1) = 0\), donc \(g(x) &lt; 0\) sur \(]0 ; 1[\) et \(g(x) &gt; 0\) sur \(]1 ; +\infty[\).</li></ol></div></details></article><article class="unit" id="exercice-4"><div class="label">Exercice 4</div><h2>Étude d&#x27;une fonction rationnelle-logarithmique (Type Bac)</h2><div class="content enonce"><p>Soit \(f(x) = x - 1 - \dfrac{2\ln x}{x}\) définie sur \(]0 ; +\infty[\).</p><ol><li>Montrer que \(f'(x) = \dfrac{g(x)}{x^2}\) où \(g(x) = x^2 - 2 + 2\ln x\) est strictement croissante et s'annule en \(\alpha \in ]1,2 ; 1,3[\).</li><li>Dresser le tableau de variations de \(f\) et montrer que \(f(\alpha) = 2\alpha - 1 - \dfrac{2}{\alpha}\).</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>\(f'(x) = 1 - \dfrac{2 - 2\ln x}{x^2} = \dfrac{x^2 - 2 + 2\ln x}{x^2}\).</li><li>\(f\) décroît sur \(]0 ; \alpha]\) et croît sur \([\alpha ; +\infty[\). De \(g(\alpha) = 0 \iff 2\ln\alpha = 2 - \alpha^2\), on tire \(f(\alpha) = \alpha - 1 - \dfrac{2 - \alpha^2}{\alpha} = 2\alpha - 1 - \dfrac{2}{\alpha}\).</li></ol></div></details></article><article class="unit" id="exercice-5"><div class="label">Exercice 5</div><h2>Logarithme décimal et application à l&#x27;échelle de pH / magnitude</h2><div class="content enonce"><p>La magnitude \(M\) d'un séisme est liée à l'énergie libérée \(E\) (en joules) par \(M = \dfrac{2}{3}\log_{10}(E) - 3,2\).</p><ol><li>Exprimer \(E\) en fonction de \(M\).</li><li>Par combien est multipliée l'énergie libérée lorsque la magnitude augmente de \(1\) unité ?</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>\(\log_{10}(E) = 1,5(M + 3,2) \implies E = 10^{1,5M + 4,8}\).</li><li>\(\dfrac{E(M+1)}{E(M)} = 10^{1,5} = 10\sqrt{10} \approx 31,6\) fois plus d'énergie.</li></ol></div></details></article><article class="unit" id="exercice-6">
+<div class="label">Exercice 6</div>
+<h2>Inéquation logarithmique</h2>
+<div class="content enonce">
+<p>Résoudre dans \(\mathbb{R}\) l'inéquation :</p>
+\[\ln(2x-1)\leq \ln(x+3).\]
+</div>
+<details>
+<summary>Voir le corrigé</summary>
+<div class="content corrige">
+<div class="methode"><strong>Méthode :</strong> on commence toujours par le domaine de validité, puis on utilise la croissance stricte de la fonction \(\ln\).</div>
+<p><span class="etape">Étape 1 —</span> Il faut \(2x-1&gt;0\) et \(x+3&gt;0\), soit \(x&gt;\dfrac{1}{2}\) et \(x&gt;-3\). Le domaine de validité est donc \(\left]\dfrac{1}{2};+\infty\right[\).</p>
+<p><span class="etape">Étape 2 —</span> Sur ce domaine, comme \(\ln\) est strictement croissante, l'inéquation équivaut à \(2x-1\leq x+3\), soit \(x\leq 4\).</p>
+<p><span class="etape">Étape 3 —</span> En intersectant avec le domaine de validité, on obtient l'ensemble des solutions.</p>
+<div class="resultat">\(\boxed{S=\left]\dfrac{1}{2};4\right]}\)</div>
+</div>
+</details>
+</article>
+
+<article class="unit" id="exercice-7">
+<div class="label">Exercice 7</div>
+<h2>Système avec des logarithmes</h2>
+<div class="content enonce">
+<p>Résoudre dans \(\mathbb{R}^{2}\) le système :</p>
+\[\begin{cases}\ln x+\ln y=\ln 12\\ \ln x-\ln y=\ln 3\end{cases}\]
+</div>
+<details>
+<summary>Voir le corrigé</summary>
+<div class="content corrige">
+<p><span class="etape">Étape 1 —</span> Le système n'a de sens que si \(x&gt;0\) et \(y&gt;0\).</p>
+<p><span class="etape">Étape 2 —</span> En utilisant \(\ln x+\ln y=\ln(xy)\) et \(\ln x-\ln y=\ln\left(\dfrac{x}{y}\right)\), puis l'injectivité de \(\ln\), le système équivaut à :</p>
+\[\begin{cases}xy=12\\ \dfrac{x}{y}=3\end{cases}\]
+<p>La deuxième équation donne \(x=3y\). En reportant dans la première : \(3y^{2}=12\), soit \(y^{2}=4\). Comme \(y&gt;0\), \(y=2\), puis \(x=3\times 2=6\).</p>
+<div class="attention"><strong>Attention :</strong> \(y^{2}=4\) donne \(y=2\) ou \(y=-2\), mais \(y=-2\) est rejeté car \(\ln y\) n'existe pas.</div>
+<p><span class="etape">Étape 3 —</span> Vérification : \(\ln 6+\ln 2=\ln 12\) et \(\ln 6-\ln 2=\ln 3\).</p>
+<div class="resultat">\(\boxed{S=\{(6;2)\}}\)</div>
+</div>
+</details>
+</article>
+
+<article class="unit" id="exercice-8">
+<div class="label">Exercice 8</div>
+<h2>Étude d'une fonction logarithme d'un trinôme</h2>
+<div class="content enonce">
+<p>Soit \(f\) définie par \(f(x)=\ln(x^{2}-4x+5)\).</p>
+<p>1. Déterminer l'ensemble de définition de \(f\).</p>
+<p>2. Calculer \(f'(x)\), étudier son signe et dresser le tableau de variations de \(f\).</p>
+<p>3. En déduire le minimum de \(f\) sur \(\mathbb{R}\).</p>
+</div>
+<details>
+<summary>Voir le corrigé</summary>
+<div class="content corrige">
+<p><span class="etape">Étape 1 —</span> \(x^{2}-4x+5=(x-2)^{2}+1&gt;0\) pour tout réel \(x\). Donc \(f\) est définie sur \(\mathbb{R}\) tout entier.</p>
+<div class="methode"><strong>Méthode :</strong> la dérivée de \(\ln(u)\) est \(\dfrac{u'}{u}\).</div>
+<p><span class="etape">Étape 2 —</span> Avec \(u(x)=x^{2}-4x+5\), \(u'(x)=2x-4\), donc :</p>
+\[f'(x)=\dfrac{2x-4}{x^{2}-4x+5}.\]
+<p>Le dénominateur est toujours strictement positif, donc \(f'(x)\) a le signe de \(2x-4\) : négatif si \(x&lt;2\), nul en \(x=2\), positif si \(x&gt;2\). Ainsi \(f\) décroît sur \(]-\infty;2]\) puis croît sur \([2;+\infty[\), avec \(\lim\limits_{x\to\pm\infty}f(x)=+\infty\).</p>
+<p><span class="etape">Étape 3 —</span> Le minimum est atteint en \(x=2\) et vaut \(f(2)=\ln(4-8+5)=\ln 1=0\).</p>
+<div class="resultat">\(\boxed{f'(x)=\dfrac{2x-4}{x^{2}-4x+5}\ \text{; minimum }0\ \text{en }x=2}\)</div>
+</div>
+</details>
+</article>
+
+<article class="unit" id="exercice-9">
+<div class="label">Exercice 9</div>
+<h2>Limite et prolongement par continuité</h2>
+<div class="content enonce">
+<p>Soit \(f\) définie pour \(x&gt;0\) par \(f(x)=\dfrac{\ln(1+3x)}{x}\).</p>
+<p>1. Calculer \(\lim\limits_{x\to 0^{+}}f(x)\).</p>
+<p>2. On prolonge \(f\) en posant \(f(0)=3\). Le prolongement obtenu est-il continu en \(0\) ? Justifier.</p>
+</div>
+<details>
+<summary>Voir le corrigé</summary>
+<div class="content corrige">
+<div class="methode"><strong>Méthode :</strong> on se ramène à la limite de référence \(\lim\limits_{t\to 0}\dfrac{\ln(1+t)}{t}=1\).</div>
+<p><span class="etape">Étape 1 —</span> On écrit \(f(x)=3\times\dfrac{\ln(1+3x)}{3x}\). En posant \(t=3x\), quand \(x\to 0^{+}\), \(t\to 0^{+}\) et \(\dfrac{\ln(1+t)}{t}\to 1\). Donc :</p>
+\[\lim\limits_{x\to 0^{+}}f(x)=3\times 1=3.\]
+<p><span class="etape">Étape 2 —</span> La limite de \(f\) en \(0\) par valeurs positives vaut \(3\), qui est exactement la valeur \(f(0)=3\) choisie pour le prolongement. Le prolongement est donc continu en \(0\) (à droite).</p>
+<div class="resultat">\(\boxed{\lim\limits_{x\to 0^{+}}\dfrac{\ln(1+3x)}{x}=3\ \text{; prolongement continu en }0}\)</div>
+</div>
+</details>
+</article>
+
+<article class="unit" id="exercice-10">
+<div class="label">Exercice 10</div>
+<h2>Temps de doublement d'un capital</h2>
+<div class="content enonce">
+<p>Un capital \(C_{0}&gt;0\) est placé à intérêts composés au taux annuel de \(5\,\%\). Après \(n\) années entières, le capital vaut \(C_{n}=C_{0}\times 1{,}05^{n}\).</p>
+<p>1. Écrire l'inéquation traduisant « le capital a au moins doublé après \(n\) années ».</p>
+<p>2. À l'aide du logarithme népérien, déterminer le plus petit entier \(n\) tel que le capital ait au moins doublé.</p>
+</div>
+<details>
+<summary>Voir le corrigé</summary>
+<div class="content corrige">
+<p><span class="etape">Étape 1 —</span> Le capital a au moins doublé si \(C_{n}\geq 2C_{0}\), soit \(C_{0}\times 1{,}05^{n}\geq 2C_{0}\). Comme \(C_{0}&gt;0\), on simplifie :</p>
+\[1{,}05^{n}\geq 2.\]
+<div class="methode"><strong>Méthode :</strong> pour isoler un exposant, on applique \(\ln\) aux deux membres, en gardant le sens de l'inégalité car \(\ln\) est croissante.</div>
+<p><span class="etape">Étape 2 —</span> En appliquant \(\ln\) : \(n\ln(1{,}05)\geq \ln 2\). Comme \(\ln(1{,}05)&gt;0\), on obtient :</p>
+\[n\geq \dfrac{\ln 2}{\ln(1{,}05)}\approx \dfrac{0{,}693}{0{,}0488}\approx 14{,}21.\]
+<p>Le plus petit entier \(n\) vérifiant cette inégalité est donc \(15\).</p>
+<div class="resultat">\(\boxed{n\geq \dfrac{\ln 2}{\ln(1{,}05)}\approx 14{,}21\ \text{; le capital double au bout de }15\ \text{ans}}\)</div>
+</div>
+</details>
+</article>
+</main><p><a class="back retour-chapitres" data-series="s1 s2" data-matiere="maths" data-matiere-label="Mathématiques" href="../s1/maths/#exercices">← Chapitres Mathématiques S1</a></p><span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span><style>:root[data-theme="dark"]{color-scheme:dark}.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#dbe1ee);background:var(--card,#fff);color:inherit;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}.th-toggle:hover{filter:brightness(1.07)}</style><button class="th-toggle" type="button" aria-label="Basculer le theme clair / sombre" title="Basculer clair / sombre">◐</button>
 <script defer src="retour-chapitres.js"></script></body></html>

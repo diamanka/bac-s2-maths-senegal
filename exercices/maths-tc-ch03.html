@@ -23,6 +23,119 @@ details{background:var(--correct);border:1px solid var(--line);border-radius:.5r
 .home-pill.search-pill{background:#00853f}
 .home-pill.search-pill:hover{background:#006b33}
 :root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill:hover{background:#a8c6ff}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}:root[data-theme="dark"] .home-pill.search-pill:hover{background:#4bd885}
-header{position:sticky;top:0;z-index:20;background:rgba(220,235,247,.94);backdrop-filter:blur(6px);color:var(--ink);padding:18px 16px;border-bottom:1px solid var(--line)}header h1{margin:0;font-size:1.25rem}header p{margin:4px 0 0;opacity:.9;font-size:.92rem}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}:root[data-theme="dark"] header::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18);font-size:.95rem;margin:4px 8px 12px 0}.back:hover{filter:brightness(1.08)}</style><link rel="stylesheet" href="exercices-lisibles.css"><script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']]}};</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><body><header><h1>Chapitre 3 : Dérivation et étude de fonctions</h1><p>Mathématiques · S1 · S2 · Exercices corrigés, hors annales officielles. Cherchez d’abord, puis ouvrez le corrigé.</p></header><main><p><a class="back retour-chapitres" data-series="s1 s2" data-matiere="maths" data-matiere-label="Mathématiques" href="../s1/maths/#exercices">← Chapitres Mathématiques S1</a></p><nav class="jump" aria-label="Dans cette page"><a href="#exercice-1">Exercice 1</a><a href="#exercice-2">Exercice 2</a><a href="#exercice-3">Exercice 3</a><a href="#exercice-4">Exercice 4</a><a href="#exercice-5">Exercice 5</a></nav><article class="unit" id="exercice-1"><div class="label">Exercice 1 · Application directe</div><h2>Calculs de dérivées composées et trigonométriques</h2><div class="content enonce"><p>Calculer la fonction dérivée $f'(x)$ sur l'intervalle précisé :</p><ol><li>$f(x) = (2x^2 - 3x + 1)^4$ sur $\mathbb{R}$</li><li>$f(x) = \sqrt{3x^2 + 4}$ sur $\mathbb{R}$</li><li>$f(x) = \cos^3(2x)$ sur $\mathbb{R}$</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>$f'(x) = 4(4x - 3)(2x^2 - 3x + 1)^3$.</li><li>$f'(x) = \dfrac{6x}{2\sqrt{3x^2 + 4}} = \dfrac{3x}{\sqrt{3x^2 + 4}}$.</li><li>$f'(x) = 3 \times (-2\sin(2x)) \cos^2(2x) = -6\sin(2x)\cos^2(2x)$.</li></ol></div></details></article><article class="unit" id="exercice-2"><div class="label">Exercice 2</div><h2>Tangentes à une courbe et point d&#x27;inflexion</h2><div class="content enonce"><p>Soit $f(x) = x^3 - 3x^2 + 4x + 1$ sur $\mathbb{R}$.</p><ol><li>Déterminer l'équation de la tangente $(T)$ à $(\mathcal{C}_f)$ au point d'abscisse $x_0 = 1$.</li><li>Montrer que le point $I(1 ; 3)$ est un point d'inflexion de $(\mathcal{C}_f)$.</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>$f(1) = 3$, $f'(x) = 3x^2 - 6x + 4 \implies f'(1) = 1$, d'où $(T) : y = 1(x - 1) + 3 = x + 2$.</li><li>$f''(x) = 6x - 6$ s'annule et change de signe en $x = 1$ : $I(1 ; 3)$ est bien un point d'inflexion.</li></ol></div></details></article><article class="unit" id="exercice-3"><div class="label">Exercice 3 · Standard Bac</div><h2>Inégalité des accroissements finis</h2><div class="content enonce"><p>Soit $f(x) = \sqrt{x}$ sur $[1 ; +\infty[$.</p><ol><li>Encadrer $f'(x)$ sur $[4 ; 5]$.</li><li>En déduire à l'aide de l'inégalité des accroissements finis un encadrement de $\sqrt{5} - 2$.</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>$f'(x) = \dfrac{1}{2\sqrt{x}}$ est décroissante sur $[4 ; 5]$, donc $\dfrac{1}{2\sqrt{5}} \le f'(x) \le \dfrac{1}{4}$.</li><li>En appliquant l'IAF entre $4$ et $5$ ($5 - 4 = 1$) : $\dfrac{1}{2\sqrt{5}} \le \sqrt{5} - 2 \le \dfrac{1}{4}$ (soit $0,20 \le \sqrt{5} - 2 \le 0,25$).</li></ol></div></details></article><article class="unit" id="exercice-4"><div class="label">Exercice 4 · Type Bac</div><h2>Dérivabilité d&#x27;une fonction réciproque</h2><div class="content enonce"><p>Soit $f(x) = x + \sin x$ sur $[0 ; \pi]$.</p><ol><li>Montrer que $f$ réalise une bijection de $[0 ; \pi]$ sur $[0 ; \pi]$.</li><li>Justifier que $f^{-1}$ est dérivable en $y_0 = \dfrac{\pi}{2} + 1$ et calculer $(f^{-1})'\left(\dfrac{\pi}{2} + 1\right)$.</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>$f'(x) = 1 + \cos x &gt; 0$ sur $[0 ; \pi[$ : $f$ est continue et strictement croissante de $[0 ; \pi]$ sur $[0 ; \pi]$.</li><li>Comme $f(\pi/2) = \frac{\pi}{2} + 1$ et $f'(\pi/2) = 1 \neq 0$, $f^{-1}$ est dérivable en $\frac{\pi}{2} + 1$ et $(f^{-1})'(\frac{\pi}{2}+1) = \frac{1}{f'(\pi/2)} = 1$.</li></ol></div></details></article><article class="unit" id="exercice-5"><div class="label">Exercice 5 · Synthèse Type Bac</div><h2>Problème d&#x27;optimisation géométrique</h2><div class="content enonce"><p>On souhaite fabriquer une boîte cylindrique fermée de volume fixé $V = 1\text{ L} = 1\text{ dm}^3$ en minimisant la surface totale de tôle utilisée.</p><ol><li>Exprimer la hauteur $h$ puis l'aire totale $S(r)$ en fonction du rayon $r &gt; 0$.</li><li>Déterminer le rayon optimal $r_0$ et vérifier qu'alors $h_0 = 2r_0$.</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>$V = \pi r^2 h = 1 \implies h = \dfrac{1}{\pi r^2}$, d'où $S(r) = 2\pi r^2 + 2\pi r h = 2\pi r^2 + \dfrac{2}{r}$.</li><li>$S'(r) = 4\pi r - \dfrac{2}{r^2} = \dfrac{4\pi r^3 - 2}{r^2} = 0 \iff r_0 = \dfrac{1}{\sqrt[3]{2\pi}}$. Alors $h_0 = \dfrac{1}{\pi r_0^2} = 2r_0$.</li></ol></div></details></article></main><p><a class="back retour-chapitres" data-series="s1 s2" data-matiere="maths" data-matiere-label="Mathématiques" href="../s1/maths/#exercices">← Chapitres Mathématiques S1</a></p><span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span><style>:root[data-theme="dark"]{color-scheme:dark}.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#dbe1ee);background:var(--card,#fff);color:inherit;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}.th-toggle:hover{filter:brightness(1.07)}</style><button class="th-toggle" type="button" aria-label="Basculer le theme clair / sombre" title="Basculer clair / sombre">◐</button>
+header{position:sticky;top:0;z-index:20;background:rgba(220,235,247,.94);backdrop-filter:blur(6px);color:var(--ink);padding:18px 16px;border-bottom:1px solid var(--line)}header h1{margin:0;font-size:1.25rem}header p{margin:4px 0 0;opacity:.9;font-size:.92rem}header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}:root[data-theme="dark"] header::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18);font-size:.95rem;margin:4px 8px 12px 0}.back:hover{filter:brightness(1.08)}</style><link rel="stylesheet" href="exercices-lisibles.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\(',right:'\)',display:false},{left:'\[',right:'\]',display:true}]})"></script><body><header><h1>Mathématiques S1 · S2</h1><p>Chapitre 3 : Dérivation et étude de fonctions · Fiche correspondante : <a href="../fiches/s2/fonctions.html">Fonctions</a> · Exercices corrigés</p></header><main><article class="unit" id="exercice-1"><div class="label">Exercice 1</div><h2>Calculs de dérivées composées et trigonométriques</h2><div class="content enonce"><p>Calculer la fonction dérivée \(f'(x)\) sur l'intervalle précisé :</p><ol><li>\(f(x) = (2x^2 - 3x + 1)^4\) sur \(\mathbb{R}\)</li><li>\(f(x) = \sqrt{3x^2 + 4}\) sur \(\mathbb{R}\)</li><li>\(f(x) = \cos^3(2x)\) sur \(\mathbb{R}\)</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>\(f'(x) = 4(4x - 3)(2x^2 - 3x + 1)^3\).</li><li>\(f'(x) = \dfrac{6x}{2\sqrt{3x^2 + 4}} = \dfrac{3x}{\sqrt{3x^2 + 4}}\).</li><li>\(f'(x) = 3 \times (-2\sin(2x)) \cos^2(2x) = -6\sin(2x)\cos^2(2x)\).</li></ol></div></details></article><article class="unit" id="exercice-2"><div class="label">Exercice 2</div><h2>Tangentes à une courbe et point d&#x27;inflexion</h2><div class="content enonce"><p>Soit \(f(x) = x^3 - 3x^2 + 4x + 1\) sur \(\mathbb{R}\).</p><ol><li>Déterminer l'équation de la tangente \((T)\) à \((\mathcal{C}_f)\) au point d'abscisse \(x_0 = 1\).</li><li>Montrer que le point \(I(1 ; 3)\) est un point d'inflexion de \((\mathcal{C}_f)\).</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>\(f(1) = 3\), \(f'(x) = 3x^2 - 6x + 4 \implies f'(1) = 1\), d'où \((T) : y = 1(x - 1) + 3 = x + 2\).</li><li>\(f''(x) = 6x - 6\) s'annule et change de signe en \(x = 1\) : \(I(1 ; 3)\) est bien un point d'inflexion.</li></ol></div></details></article><article class="unit" id="exercice-3"><div class="label">Exercice 3</div><h2>Inégalité des accroissements finis</h2><div class="content enonce"><p>Soit \(f(x) = \sqrt{x}\) sur \([1 ; +\infty[\).</p><ol><li>Encadrer \(f'(x)\) sur \([4 ; 5]\).</li><li>En déduire à l'aide de l'inégalité des accroissements finis un encadrement de \(\sqrt{5} - 2\).</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>\(f'(x) = \dfrac{1}{2\sqrt{x}}\) est décroissante sur \([4 ; 5]\), donc \(\dfrac{1}{2\sqrt{5}} \le f'(x) \le \dfrac{1}{4}\).</li><li>En appliquant l'IAF entre \(4\) et \(5\) (\(5 - 4 = 1\)) : \(\dfrac{1}{2\sqrt{5}} \le \sqrt{5} - 2 \le \dfrac{1}{4}\) (soit \(0,20 \le \sqrt{5} - 2 \le 0,25\)).</li></ol></div></details></article><article class="unit" id="exercice-4"><div class="label">Exercice 4</div><h2>Dérivabilité d&#x27;une fonction réciproque</h2><div class="content enonce"><p>Soit \(f(x) = x + \sin x\) sur \([0 ; \pi]\).</p><ol><li>Montrer que \(f\) réalise une bijection de \([0 ; \pi]\) sur \([0 ; \pi]\).</li><li>Justifier que \(f^{-1}\) est dérivable en \(y_0 = \dfrac{\pi}{2} + 1\) et calculer \((f^{-1})'\left(\dfrac{\pi}{2} + 1\right)\).</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>\(f'(x) = 1 + \cos x &gt; 0\) sur \([0 ; \pi[\) : \(f\) est continue et strictement croissante de \([0 ; \pi]\) sur \([0 ; \pi]\).</li><li>Comme \(f(\pi/2) = \frac{\pi}{2} + 1\) et \(f'(\pi/2) = 1 \neq 0\), \(f^{-1}\) est dérivable en \(\frac{\pi}{2} + 1\) et \((f^{-1})'(\frac{\pi}{2}+1) = \frac{1}{f'(\pi/2)} = 1\).</li></ol></div></details></article><article class="unit" id="exercice-5"><div class="label">Exercice 5</div><h2>Problème d&#x27;optimisation géométrique</h2><div class="content enonce"><p>On souhaite fabriquer une boîte cylindrique fermée de volume fixé \(V = 1\text{ L} = 1\text{ dm}^3\) en minimisant la surface totale de tôle utilisée.</p><ol><li>Exprimer la hauteur \(h\) puis l'aire totale \(S(r)\) en fonction du rayon \(r &gt; 0\).</li><li>Déterminer le rayon optimal \(r_0\) et vérifier qu'alors \(h_0 = 2r_0\).</li></ol></div><details><summary>Voir le corrigé</summary><div class="content corrige"><ol><li>\(V = \pi r^2 h = 1 \implies h = \dfrac{1}{\pi r^2}\), d'où \(S(r) = 2\pi r^2 + 2\pi r h = 2\pi r^2 + \dfrac{2}{r}\).</li><li>\(S'(r) = 4\pi r - \dfrac{2}{r^2} = \dfrac{4\pi r^3 - 2}{r^2} = 0 \iff r_0 = \dfrac{1}{\sqrt[3]{2\pi}}\). Alors \(h_0 = \dfrac{1}{\pi r_0^2} = 2r_0\).</li></ol></div></details></article><article class="unit" id="exercice-6">
+<div class="label">Exercice 6</div>
+<h2>Variations d'une fonction rationnelle</h2>
+<div class="content enonce">
+<p>Soit \(f\) définie par \(f(x)=\dfrac{2x-1}{x+2}\).</p>
+<p>1. Déterminer l'ensemble de définition de \(f\).</p>
+<p>2. Calculer \(f'(x)\), étudier son signe et dresser le tableau de variations de \(f\).</p>
+<p>3. Déterminer les asymptotes à la courbe de \(f\).</p>
+</div>
+<details>
+<summary>Voir le corrigé</summary>
+<div class="content corrige">
+<div class="methode"><strong>Méthode :</strong> pour un quotient \(\dfrac{u}{v}\), on utilise \(f'=\dfrac{u'v-uv'}{v^{2}}\).</div>
+<p><span class="etape">Étape 1 —</span> \(f\) est définie si \(x+2\neq 0\), donc sur \(\mathbb{R}\setminus\{-2\}\).</p>
+<p><span class="etape">Étape 2 —</span> Avec \(u(x)=2x-1\) et \(v(x)=x+2\) :</p>
+\[f'(x)=\dfrac{2(x+2)-(2x-1)}{(x+2)^{2}}=\dfrac{5}{(x+2)^{2}}>0.\]
+<p>Donc \(f\) est strictement croissante sur \(]-\infty;-2[\) et strictement croissante sur \(]-2;+\infty[\).</p>
+<div class="attention"><strong>Attention :</strong> on ne dit pas que \(f\) est croissante sur tout son ensemble de définition, car il est coupé en deux intervalles.</div>
+<p><span class="etape">Étape 3 —</span> \(\lim\limits_{x\to -2^{-}}f(x)=+\infty\) et \(\lim\limits_{x\to -2^{+}}f(x)=-\infty\) : la droite d'équation \(x=-2\) est asymptote verticale. De plus, \(\lim\limits_{x\to\pm\infty}f(x)=2\) : la droite d'équation \(y=2\) est asymptote horizontale.</p>
+<div class="resultat">\(\boxed{f'(x)=\dfrac{5}{(x+2)^{2}}>0\ \text{; asymptotes : }x=-2\ \text{et}\ y=2}\)</div>
+</div>
+</details>
+</article>
+
+<article class="unit" id="exercice-7">
+<div class="label">Exercice 7</div>
+<h2>Continuité et dérivabilité en un point de raccord</h2>
+<div class="content enonce">
+<p>Soit \(f\) définie par :</p>
+\[f(x)=\begin{cases}x^{2}+1 & \text{si }x\leq 1\\ 2x & \text{si }x>1\end{cases}\]
+<p>1. Étudier la continuité de \(f\) en \(1\).</p>
+<p>2. Étudier la dérivabilité de \(f\) en \(1\) et, si elle est dérivable, donner l'équation de la tangente à sa courbe au point d'abscisse \(1\).</p>
+</div>
+<details>
+<summary>Voir le corrigé</summary>
+<div class="content corrige">
+<p><span class="etape">Étape 1 —</span> \(f(1)=1^{2}+1=2\). À gauche, \(\lim\limits_{x\to 1^{-}}f(x)=\lim\limits_{x\to 1^{-}}(x^{2}+1)=2\). À droite, \(\lim\limits_{x\to 1^{+}}f(x)=\lim\limits_{x\to 1^{+}}2x=2\). Les deux limites valent \(f(1)\) : \(f\) est continue en \(1\).</p>
+<div class="methode"><strong>Méthode :</strong> pour la dérivabilité en un point de raccord, on compare les dérivées à gauche et à droite.</div>
+<p><span class="etape">Étape 2 —</span> À gauche, la dérivée de \(x^{2}+1\) est \(2x\), qui vaut \(2\) en \(1\). À droite, la dérivée de \(2x\) est \(2\). Les dérivées à gauche et à droite sont égales : \(f\) est dérivable en \(1\) et \(f'(1)=2\).</p>
+<p><span class="etape">Étape 3 —</span> La tangente au point \((1;2)\) a pour équation \(y=f(1)+f'(1)(x-1)=2+2(x-1)\), soit \(y=2x\).</p>
+<div class="resultat">\(\boxed{f\ \text{continue et dérivable en }1,\ f'(1)=2,\ \text{tangente : }y=2x}\)</div>
+</div>
+</details>
+</article>
+
+<article class="unit" id="exercice-8">
+<div class="label">Exercice 8</div>
+<h2>Extrema d'une fonction polynôme de degré 4</h2>
+<div class="content enonce">
+<p>Soit \(g\) définie sur \(\mathbb{R}\) par \(g(x)=x^{4}-2x^{2}+3\).</p>
+<p>1. Calculer \(g'(x)\) et la factoriser.</p>
+<p>2. Étudier le signe de \(g'(x)\) et dresser le tableau de variations de \(g\).</p>
+<p>3. En déduire les extrema locaux de \(g\) et son minimum global.</p>
+</div>
+<details>
+<summary>Voir le corrigé</summary>
+<div class="content corrige">
+<p><span class="etape">Étape 1 —</span> \(g'(x)=4x^{3}-4x=4x(x^{2}-1)=4x(x-1)(x+1)\).</p>
+<p><span class="etape">Étape 2 —</span> \(g'(x)\) s'annule en \(-1\), \(0\) et \(1\). Son signe est celui du produit \(x(x-1)(x+1)\) :</p>
+<ul>
+<li>sur \(]-\infty;-1[\) : \(g'(x)&lt;0\), \(g\) décroît de \(+\infty\) à \(g(-1)=2\) ;</li>
+<li>sur \(]-1;0[\) : \(g'(x)&gt;0\), \(g\) croît de \(2\) à \(g(0)=3\) ;</li>
+<li>sur \(]0;1[\) : \(g'(x)&lt;0\), \(g\) décroît de \(3\) à \(g(1)=2\) ;</li>
+<li>sur \(]1;+\infty[\) : \(g'(x)&gt;0\), \(g\) croît de \(2\) à \(+\infty\).</li>
+</ul>
+<p><span class="etape">Étape 3 —</span> \(g\) admet deux minima locaux égaux à \(2\), atteints en \(-1\) et en \(1\), et un maximum local égal à \(3\), atteint en \(0\). Comme \(g(x)\to +\infty\) aux deux infinis, le minimum global de \(g\) sur \(\mathbb{R}\) est \(2\).</p>
+<div class="resultat">\(\boxed{g'(x)=4x(x-1)(x+1)\ \text{; minimum global }2\ \text{en }x=-1\ \text{et }x=1}\)</div>
+</div>
+</details>
+</article>
+
+<article class="unit" id="exercice-9">
+<div class="label">Exercice 9</div>
+<h2>Démontrer une inégalité par l'étude d'une fonction</h2>
+<div class="content enonce">
+<p>On veut démontrer que, pour tout \(x\geq 0\) :</p>
+\[\sqrt{1+x}\leq 1+\dfrac{x}{2}.\]
+<p>1. On pose \(h(x)=1+\dfrac{x}{2}-\sqrt{1+x}\) pour \(x\geq 0\). Calculer \(h'(x)\) et étudier son signe.</p>
+<p>2. En déduire l'inégalité demandée. Pour quelle valeur de \(x\) y a-t-il égalité ?</p>
+</div>
+<details>
+<summary>Voir le corrigé</summary>
+<div class="content corrige">
+<div class="methode"><strong>Méthode :</strong> pour démontrer une inégalité, on étudie le signe de la différence des deux membres.</div>
+<p><span class="etape">Étape 1 —</span> \(h\) est dérivable sur \([0;+\infty[\) et :</p>
+\[h'(x)=\dfrac{1}{2}-\dfrac{1}{2\sqrt{1+x}}=\dfrac{\sqrt{1+x}-1}{2\sqrt{1+x}}.\]
+<p>Pour \(x\geq 0\), \(\sqrt{1+x}\geq 1\), donc le numérateur est positif ou nul et \(h'(x)\geq 0\). Ainsi \(h\) est croissante sur \([0;+\infty[\).</p>
+<p><span class="etape">Étape 2 —</span> Or \(h(0)=1-1=0\). Comme \(h\) est croissante, pour \(x\geq 0\), \(h(x)\geq h(0)=0\), c'est-à-dire \(1+\dfrac{x}{2}-\sqrt{1+x}\geq 0\). L'égalité n'a lieu que pour \(x=0\), car \(h'(x)&gt;0\) pour \(x&gt;0\).</p>
+<div class="resultat">\(\boxed{\forall x\geq 0,\ \sqrt{1+x}\leq 1+\dfrac{x}{2}\ \text{, égalité seulement en }x=0}\)</div>
+</div>
+</details>
+</article>
+
+<article class="unit" id="exercice-10">
+<div class="label">Exercice 10</div>
+<h2>Optimisation : rectangle inscrit sous une parabole</h2>
+<div class="content enonce">
+<p>Dans un repère orthonormé, on considère la parabole d'équation \(y=4-x^{2}\). Pour \(x\in[0;2]\), on construit le rectangle de sommets \((-x;0)\), \((x;0)\), \((x;4-x^{2})\) et \((-x;4-x^{2})\).</p>
+<p>1. Exprimer l'aire \(A(x)\) de ce rectangle en fonction de \(x\).</p>
+<p>2. Étudier les variations de \(A\) sur \([0;2]\).</p>
+<p>3. Déterminer la valeur de \(x\) qui rend l'aire maximale et calculer cette aire maximale.</p>
+</div>
+<details>
+<summary>Voir le corrigé</summary>
+<div class="content corrige">
+<p><span class="etape">Étape 1 —</span> La largeur du rectangle vaut \(2x\) et sa hauteur vaut \(4-x^{2}\), donc :</p>
+\[A(x)=2x(4-x^{2})=8x-2x^{3}.\]
+<p><span class="etape">Étape 2 —</span> \(A'(x)=8-6x^{2}=2(4-3x^{2})\). Sur \([0;2]\), \(A'(x)=0\) pour \(x^{2}=\dfrac{4}{3}\), soit \(x=\dfrac{2}{\sqrt{3}}\). \(A'\) est positive avant cette valeur et négative après : \(A\) croît sur \(\left[0;\dfrac{2}{\sqrt{3}}\right]\) puis décroît sur \(\left[\dfrac{2}{\sqrt{3}};2\right]\).</p>
+<p><span class="etape">Étape 3 —</span> L'aire est donc maximale pour \(x=\dfrac{2}{\sqrt{3}}\). Sa valeur est :</p>
+\[A\left(\dfrac{2}{\sqrt{3}}\right)=8\times\dfrac{2}{\sqrt{3}}-2\times\dfrac{8}{3\sqrt{3}}=\dfrac{16}{\sqrt{3}}-\dfrac{16}{3\sqrt{3}}=\dfrac{32}{3\sqrt{3}}=\dfrac{32\sqrt{3}}{9}.\]
+<div class="resultat">\(\boxed{x=\dfrac{2}{\sqrt{3}}\ \text{; aire maximale }A_{\max}=\dfrac{32\sqrt{3}}{9}}\)</div>
+</div>
+</details>
+</article>
+</main><p><a class="back retour-chapitres" data-series="s1 s2" data-matiere="maths" data-matiere-label="Mathématiques" href="../s1/maths/#exercices">← Chapitres Mathématiques S1</a></p><span class="nav-pills"><a class="home-pill" href="../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span><style>:root[data-theme="dark"]{color-scheme:dark}.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#dbe1ee);background:var(--card,#fff);color:inherit;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}.th-toggle:hover{filter:brightness(1.07)}</style><button class="th-toggle" type="button" aria-label="Basculer le theme clair / sombre" title="Basculer clair / sombre">◐</button>
 <script defer src="retour-chapitres.js"></script></body></html>
