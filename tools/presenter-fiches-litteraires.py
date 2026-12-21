@@ -322,6 +322,12 @@ PAGES=[
     ('corrections/philosophie-l-2022-g1-redige.html', 'corrige', {'rythme': 'oui'}),
     ('corrections/philosophie-l-2023-g1-redige.html', 'corrige', {'rythme': 'oui'}),
     ('corrections/philosophie-l-2024-remplacement-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/economie-l2-2019-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/economie-l2-2021-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/economie-l2-2022-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/economie-l2-2023-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/economie-l2-2024-remplacement-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/economie-l2-2026-g1.html', 'corrige', {'rythme': 'oui'}),
 ]
 
 def ajouter_styles():
