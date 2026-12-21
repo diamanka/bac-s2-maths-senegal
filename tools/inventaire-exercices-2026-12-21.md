@@ -171,3 +171,21 @@ Matières sans banque d'exercices par chapitre : économie L2, langues vivantes
   19 h 11 CET à la relecture, à recontrôler en version fraîche.
 - Suite : matières sans banque (économie L2, langues vivantes), après
   vérification en ligne de ce lot.
+
+## Lot 7 (21/12/2026, Muse) — Économie L2
+
+- Vérification préalable : SVT chapitre 1 pré-rendu relu en version fraîche à
+  20 h 05 CET ; français thème 1 encore en ancienne copie de 20 h 00 CET,
+  réserve du lot 6 maintenue, Ousmane a dit de continuer.
+- Création de la banque économie L2 : 5 chapitres regroupant les 10 fiches
+  sous leurs noms exacts, circuit économique et offre et demande ; comptes
+  nationaux et UEMOA et PIB nominal, réel et déflateur ; investissement et
+  épargne et croissance et développement ; commerce international et balance
+  commerciale et taux d'ouverture ; IDE et transfert de technologie et
+  concurrence déloyale. 5 exercices par chapitre, 25 au total, calculs
+  vérifiés, méthode, attention, résultats encadrés, « Voir le corrigé »,
+  retour vers les chapitres économie L2. L'exercice déjà présent sur la page
+  L2 est repris au chapitre 4. Catalogue et page L2 économie mis à jour.
+- Économie L2 n'est plus sans banque. Restent sans banque : langues vivantes.
+  Compteurs sujets 912/987 et index des corrigés 605 inchangés.
+- Suite : langues vivantes, après vérification en ligne de ce lot.
