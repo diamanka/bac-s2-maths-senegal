@@ -189,6 +189,143 @@
         "verifier": "Après Aa × Aa, le résultat 2/3 s’applique-t-il à tout enfant, sans autre information ?",
         "explication": "Non. La probabilité brute d’être Aa est 1/2. Les 2/3 s’obtiennent quand le phénotype dominant est déjà observé dans ce modèle."
       }
+    },
+    {
+      "id": "renouvellement-atp-muscle",
+      "titre": "Expliquer comment le muscle renouvelle son ATP",
+      "objectif": "Lire des données sur un muscle en activité et expliquer comment il maintient sa réserve d’ATP malgré son utilisation.",
+      "portee": "SVT Terminale S1 et S2 : approfondissement de l’énergie de la contraction musculaire (S1, leçon 9 ; S2, leçon 11). Données et exercices inventés pour apprendre à raisonner.",
+      "series": [
+        "s1",
+        "s2"
+      ],
+      "revision": {
+        "prerequis": "Savoir que la contraction utilise de l’ATP et reconnaître le rôle des mitochondries dans la respiration cellulaire.",
+        "au_bac": "Cite d’abord deux valeurs avec leur unité ou leur indice, explique le mécanisme qu’elles appuient, puis précise ce que le document ne permet pas de mesurer.",
+        "verifier": "Une réserve d’ATP presque constante pendant l’effort signifie-t-elle que le muscle n’en consomme presque pas ?",
+        "explication": "Non. Une réserve stable indique que la production est proche de la consommation sur la période observée. Ces deux flux peuvent être élevés."
+      },
+      "sections": [
+        {
+          "titre": "Une réserve n’est pas un débit",
+          "paragraphes": [
+            "L’ATP, ou adénosine triphosphate, est utilisé par la fibre musculaire, notamment par la myosine pendant son cycle et par les pompes qui ramènent le calcium dans sa réserve. L’hydrolyse de l’ATP donne de l’ADP et du phosphate inorganique (Pi). Le muscle renouvelle l’ATP en ajoutant à nouveau un phosphate à l’ADP.",
+            "Dans un réservoir d’eau dont le niveau reste stable, l’entrée peut compenser une sortie importante. De même, une quantité d’ATP presque stable ne prouve ni l’absence de consommation ni la grandeur du débit : elle renseigne sur l’équilibre entre l’ATP formé et l’ATP utilisé."
+          ]
+        },
+        {
+          "titre": "Trois voies qui peuvent contribuer en même temps",
+          "paragraphes": [
+            "Le transfert depuis la phosphocréatine (PCr) est rapide : la phosphocréatine cède son phosphate à l’ADP, ce qui forme de l’ATP et libère de la créatine. Cela aide à couvrir une forte hausse de la demande, mais la réserve de PCr est limitée.",
+            "La glycolyse dégrade le glucose en pyruvate et produit de l’ATP dans le cytoplasme. Une partie du pyruvate peut être transformée en lactate : cette étape ne forme pas d’ATP directement, mais elle régénère une molécule (le NAD⁺) nécessaire à la poursuite de la glycolyse.",
+            "La respiration mitochondriale utilise du dioxygène (O₂) et permet de produire beaucoup plus d’ATP par glucose que la glycolyse seule. Ces voies ne s’allument pas l’une après l’autre à des durées fixes : leurs parts varient avec l’intensité, la durée de l’effort et le muscle étudié."
+          ]
+        },
+        {
+          "titre": "Exemple guidé : relier une observation à son mécanisme",
+          "paragraphes": [
+            "1. Décrire le graphique. À 10 secondes, l’indice de phosphocréatine passe de 100 à 64, tandis que celui de l’ATP ne passe que de 100 à 98. Chaque valeur est rapportée à la valeur de repos de la même substance : on ne compare pas des concentrations absolues.",
+            "2. Expliquer le début de l’effort. La diminution nette de la phosphocréatine est compatible avec son utilisation pour régénérer rapidement de l’ATP. Le faible changement de la réserve d’ATP est compatible avec un renouvellement proche de sa consommation.",
+            "3. Croiser si possible avec un autre indice. Dans le même exemple fictif, le débit de consommation de dioxygène passe de l’indice 100 au repos à 150 à 10 s puis 290 à 90 s : cela appuie une participation accrue de la respiration pendant l’effort étudié. Cela ne montre ni que cette voie était absente au début ni sa part exacte dans l’ATP produit."
+          ]
+        },
+        {
+          "titre": "Pièges et limites de l’interprétation",
+          "paragraphes": [
+            "Une baisse de 36 points de l’indice de PCr ne signifie pas que 36 % de l’ATP formé vient de cette voie. Un indice mesure ici l’évolution d’une réserve, pas la contribution d’une voie à la production totale.",
+            "Ne tire pas une cause unique de fatigue ni une conclusion d’absence de dioxygène à partir de la présence de lactate. Pour attribuer une contribution chiffrée à chaque voie, il faut des données supplémentaires sur les flux, pas seulement sur les réserves."
+          ]
+        }
+      ],
+      "figure": {
+        "type": "graphe",
+        "titre": "ATP et phosphocréatine au cours d’un effort fictif",
+        "abscisse": "Temps (s)",
+        "ordonnee": "Réserve (indice 100 au repos)",
+        "nom": "ATP",
+        "points": [
+          [
+            0,
+            100
+          ],
+          [
+            10,
+            98
+          ],
+          [
+            30,
+            97
+          ],
+          [
+            60,
+            96
+          ],
+          [
+            90,
+            95
+          ]
+        ],
+        "comparaison": {
+          "nom": "PCr",
+          "points": [
+            [
+              0,
+              100
+            ],
+            [
+              10,
+              64
+            ],
+            [
+              30,
+              54
+            ],
+            [
+              60,
+              50
+            ],
+            [
+              90,
+              47
+            ]
+          ]
+        },
+        "graduations_x": [
+          0,
+          10,
+          30,
+          60,
+          90
+        ],
+        "graduations_y": [
+          0,
+          25,
+          50,
+          75,
+          100
+        ],
+        "legende": "PCr : phosphocréatine. Données inventées, exprimées en indices distincts. Les points sont les valeurs utilisées ; les traits aident à suivre chaque évolution et ne remplacent pas des valeurs mesurées entre les points."
+      },
+      "exercice": "Données fictives, toutes en indice 100 au repos : après 15 s d’effort, ATP 97, PCr 58 et débit de consommation de dioxygène 145 ; après 75 s, ATP 96, PCr 51 et débit de consommation de dioxygène 260. 1. Compare les deux réserves au repos et à 15 s. 2. Explique comment la PCr contribue au maintien de l’ATP. 3. Que suggère l’évolution du dioxygène ? Peut-on en déduire la part exacte d’ATP fournie par la respiration ?",
+      "reponse": "1. À 15 s, la réserve d’ATP a baissé de 3 points et celle de PCr de 42 points par rapport à leurs indices de repos. 2. La PCr cède un phosphate à l’ADP pour reformer rapidement de l’ATP. Sa baisse est compatible avec la mobilisation de cette réserve ; elle n’implique pas que cette voie soit la seule. 3. De 15 à 75 s, le débit de consommation d’O₂ passe de 145 à 260, ce qui suggère une participation accrue de la respiration. Le document ne fournit pas les flux d’ATP par voie : on ne peut pas calculer sa part.",
+      "references": [
+        {
+          "titre": "Office du Bac du Sénégal : programme de SVT Terminale S1, leçon 9, page imprimée 31",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programmes_SVT_Tles_LS.pdf#page=32"
+        },
+        {
+          "titre": "Office du Bac du Sénégal : programme de SVT Terminale S2, leçon 11, page imprimée 59",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programmes_SVT_Tles_LS.pdf#page=60"
+        },
+        {
+          "titre": "Bac Sénégal, SVT S2 2017, premier groupe, partie I : énergie de la contraction",
+          "url": "https://www.terminales.examen.sn/tele/general/2017/groupe1/s2_svt2017.pdf#page=1"
+        },
+        {
+          "titre": "Lanza et coll. (2006), Journal of Physiology : données sur les voies de renouvellement de l’ATP dans le muscle humain",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2000678/"
+        }
+      ]
     }
   ]
 }
