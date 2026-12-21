@@ -1577,4 +1577,5 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 
 ### 2026-12-21 (Paris) — Dot, rattachements L’1 du russe LV2
 - Périmètre : cinq épreuves du premier groupe (2007, 2009, 2010, 2011 et 2012). Les scans complets de l’Office du Bac indiquent L’1 et L1b-L2. Les documents publics sont identiques aux fichiers versionnés. Accès L’1 ajouté aux mêmes PDF et corrigés rédigés que L2 ; aucun sujet, corrigé ou texte ajouté ni modifié.
-- Statut : générateur et 25 cheminements vérifiés localement sans doublon ; vérification Pages et des liens publics après fusion. Les transcriptions complémentaires ne sont pas retirées dans ce lot, en attendant le contrôle des nouveaux parcours.
+- Statut : générateur et 25 cheminements vérifiés localement sans doublon ; publication vérifiée, PR #284, Pages 50708221018 : 25 cheminements publics contrôlés, cinq PDF officiels inchangés et les cinq corrigés rédigés préservés.
+- Suite : retrait à la publication des cinq transcriptions complémentaires uniquement, après le contrôle en ligne des originaux et des parcours L’1/L2. Les anciennes adresses redirigent chacune vers le bon PDF dans le site généré ; aucun corrigé n’est retiré.
