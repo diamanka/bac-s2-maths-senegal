@@ -1811,3 +1811,9 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Appui : Office du baccalauréat, ETC STIDD 2026, 1er groupe, code 2026TIDD21NA0149, partie B questions 9–10, DT7. Programme sénégalais complet non confirmé, portée limitée à la compétence attestée.
 - Statut : leçon et calculs testés à 320/390/1100 px depuis le catalogue STIDD, avec figure, corrigé déroulant, source et index. Vérifier en ligne après déploiement.
 - Suivi annales : le PDF d’anglais S 2019 #324/#326, les cinq séries et l’index 2019 ont été vérifiés en ligne à 15 h 14 (Pages 50818814728) ; corps du corrigé préservé. Les cinq corrigés philo #330 ont été vérifiés à 15 h 31, Pages 50819667041. Aucun chevauchement avec les fiches de Muse.
+
+### 2026-12-21 17 h 11 (Paris) — Dot, mise en forme des corrigés et libellés des PDF
+- #338 : huit corrigés d’histoire-géographie du premier groupe (2008 à 2013, 2021, 2022), déploiement 50829398991 réussi, fichiers publics identiques aux versions testées.
+- #339 : français S 2006, 2007, 2011 à 2014 et histoire-géographie L–S 2007 et 2014, premier groupe. Corps, figures et tableaux inchangés ; titres et lecture testés à 320/390/1100 px. Pages 50841980813 réussi, huit HTML publics comparés octet pour octet.
+- #340 (en cours) : le libellé du lien sur les corrigés emploie « Voir le sujet officiel (PDF) » uniquement si l’ancienne transcription est déjà redirigée vers le PDF exact enregistré ; liens, fichiers et corrigés inchangés. 76 libellés attendus, 34 contrôles laissés intacts ; vérifier en ligne après déploiement.
+- Archives : aucun nouveau lien de Muse dans l’index. Philosophie S 2021 normale : candidat listé mais téléchargement avec connexion ; canevas distinct de l’énoncé et pas de texte du sujet 3. Français L 2018 : ne pas associer le barème (Henley/Vargas Llosa) à la transcription (Saint-Girons/Hugo/Eco).
