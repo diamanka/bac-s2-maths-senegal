@@ -271,6 +271,11 @@ PAGES=[
     ('corrections/philosophie-s-2012-g1-redige.html', 'corrige', {'rythme': 'oui'}),
     ('francais/l1/2017_g1_source-web.html', 'sujet', {'source': 'web'}),
     ('corrections/francais-l1-l2-2017-g1.html', 'corrige', {'rythme': 'oui'}),
+    # L’anglais S 2015 utilise les mêmes intertitres A/B/C en paragraphes que les fiches économie.
+    ('philosophie/s1/2023_g1_sujet.html', 'sujet', {'source': 'Office du Bac (canevas)', 'partiel': 'oui'}),
+    ('corrections/philosophie-s-2023-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('anglais/s1/2015_g1_sujet.html', 'sujet', {'source': 'web', 'parties': 'eco'}),
+    ('corrections/anglais-s-2015-g1-redige.html', 'corrige', {'rythme': 'oui'}),
 ]
 
 def ajouter_styles():
