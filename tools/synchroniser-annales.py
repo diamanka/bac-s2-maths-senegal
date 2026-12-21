@@ -2003,7 +2003,7 @@ def main():
         write(ancien, '<!doctype html><html lang="fr"><head><meta charset="utf-8">'
               '<meta name="viewport" content="width=device-width, initial-scale=1">'
               f'<meta http-equiv="refresh" content="0;url={cible}">'
-              f'<link rel="canonical" href="{cible}"><title>Sujet officiel (PDF)</title>'
+              f'<link rel="canonical" href="{cible}"><title>Sujet officiel (PDF) — {escape(" ".join(Path(ancien).parts[:-1]).upper())} {escape(Path(ancien).stem.replace("_sujet","").replace("_"," "))}</title>'
               f'</head><body><p><a href="{cible}">Ouvrir le sujet officiel (PDF)</a></p></body></html>')
     print(f'{len(retraits)} transcriptions retirées du site, avec redirection vers le PDF exact.')
     print(f'{ajuster_libelle_pdf_officiel(retraits)} libellés de liens harmonisés avec le PDF officiel.')
@@ -2016,7 +2016,7 @@ def main():
         write(ancien, '<!doctype html><html lang="fr"><head><meta charset="utf-8">'
               '<meta name="viewport" content="width=device-width, initial-scale=1">'
               f'<meta http-equiv="refresh" content="0;url={cible}">'
-              '<title>Séries S1A et S2A séparées</title></head><body>'
+              f'<title>Séries S1A et S2A séparées — {escape(matiere_ancien)}</title></head><body>'
               f'<p>Les séries S1A et S2A sont désormais séparées : <a href="{cible}">choisir S1A ou S2A</a>.</p>'
               '</body></html>')
     # Présentation opt-in, une fois les empreintes des sources contrôlées.
