@@ -280,9 +280,10 @@ def cartes_exercices(p,mat,url):
         if not Path(f'exercices/{f}.html').is_file():continue
         origine=urlencode({'de':serie,'depuis':Path(p).as_posix()}) if serie else ''
         cible=url(p,f'exercices/{f}.html')+('?' + origine if origine else '')
-        cards.append(f'<article class="ex-card"><span class="ex-badge">Chapitre {i}</span>'
-          f'<h3>{escape(titres.get(f,f))}</h3>'
-          f'<p><a href="{escape(cible)}">Ouvrir les exercices corrigés</a></p></article>')
+        # Lien directement sur le nom du chapitre, comme en S2 (capture Ousmane
+        # 21/12 22 h 08, S3) : pas de lien « Ouvrir… » séparé, carte propre.
+        cards.append(f'<article class="ex-card"><h3><a href="{escape(cible)}">'
+          f'{escape(titres.get(f,f))}</a></h3></article>')
     return '<div class="ex-grid">'+''.join(cards)+'</div>' if cards else ''
 
 def entrainement(p,mat,fiches,url):
@@ -304,8 +305,8 @@ def entrainement(p,mat,fiches,url):
 def habiller_exercices(h,p,mat,fiches,url):
     debut='<!-- Début style des exercices -->'
     fin='<!-- Fin style des exercices -->'
-    if debut in h:return h
-    style=f'<link rel="stylesheet" href="{escape(url(p,"exercices-ui.css?v=1"))}">'
+    if debut in h:return re.sub(r'exercices-ui\.css\?v=\d+','exercices-ui.css?v=2',h)
+    style=f'<link rel="stylesheet" href="{escape(url(p,"exercices-ui.css?v=2"))}">'
     h=re.sub(r'<body(?: class="matiere-modele")?>',lambda m:debut+style+fin+m[0],h,count=1)
     if 'data-revision-mode="exercices"' in h:
         return h

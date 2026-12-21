@@ -12,6 +12,8 @@ body :is(button[data-t="exercices"],button[data-s="exercices"],button[data-revis
 .exercices-ui :is(.ex-grid,ul){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:.75rem;list-style:none;padding:0;margin:.85rem 0}
 .exercices-ui :is(.ex-card,li){min-width:0;margin:0;padding:1rem;border:1px solid var(--ex-border);border-top:3px solid var(--ex);border-radius:.85rem;background:var(--card,#fff);overflow-wrap:anywhere}
 .exercices-ui h3{margin:.65rem 0 .25rem;font-size:1.04rem}
+.exercices-ui .ex-card h3{margin:0}
+.exercices-ui .ex-card h3 a{display:block;min-height:44px;align-content:center}
 .exercices-ui .ex-card p{margin:.45rem 0 .65rem}
 .exercices-ui .ex-card details{border-top:1px solid var(--ex-border);margin-top:.75rem;padding-top:.45rem}
 .exercices-ui :is(a,summary){color:var(--ex);text-underline-offset:.18em;font-weight:650}
