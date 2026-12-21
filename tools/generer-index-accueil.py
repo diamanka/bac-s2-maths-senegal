@@ -27,10 +27,10 @@ ORDRE = {slug: i for i, (slug, _) in enumerate(SERIES)}
 
 # Hubs de séries techniques : une entrée « Toutes matières » par série.
 HUBS = [
-    dict(serie="steg", s="STEG", m="Toutes matières", y0=2018, y1=2026, note="Sujets par matière", u="steg/"),
+    dict(serie="steg", s="STEG", m="Toutes matières", y0=2021, y1=2026, note="Sujets par matière", u="steg/"),
     dict(serie="stidd", s="STIDD", m="Toutes matières", y0=2023, y1=2026, note="Sujets par matière", u="stidd/"),
     dict(serie="s3", s="S3", m="Toutes matières", y0=2006, y1=2026, note="Sujets par matière", u="s3/"),
-    dict(serie="s4-s5", s="S4·S5", m="Toutes matières", y0=2021, y1=2026, note="Sujets par matière", u="s4-s5/"),
+    dict(serie="s4-s5", s="S4·S5", m="Toutes matières", y0=2006, y1=2026, note="Sujets par matière", u="s4-s5/"),
     dict(serie="t1-t2", s="T1·T2", m="Toutes matières", y0=2020, y1=2026, note="Sujets par matière", u="t1-t2/"),
     dict(serie="f6", s="F6", m="Toutes matières", y0=2021, y1=2026, note="Sujets par matière", u="f6/"),
 ]
