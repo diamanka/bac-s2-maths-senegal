@@ -52,3 +52,34 @@ Matières sans banque d'exercices par chapitre : économie L2, langues vivantes
    histoire-géographie, anglais), format sujets types, pas d'exercices calculables.
 4. Chapitres manquants par rapport aux fiches et matières sans banque (économie L2,
    langues), après accord sur le périmètre.
+
+## Lot 2 (21/12/2026, Muse) — Maths S chapitres 3 à 10
+
+- Exercices existants (Gemini) relus, concordance programme/fiches vérifiée, conservés.
+  Deux correctifs : chapitre 4 exercice 4, énoncé corrigé en
+  f(α) = 2α − 1 − 2/α (l'énoncé portait α − 2 + 2/α, le corrigé avait raison) ;
+  chapitre 6 exercice 4, justification de la décroissance de (I_n) ajoutée.
+- +5 exercices par chapitre (6 à 10), soit 10 par chapitre, sans duplication des
+  thèmes existants, calculs vérifiés, corrigés en étapes, méthode/attention en
+  couleur, résultats encadrés, « Voir le corrigé », KaTeX (conversion des 8 pages
+  de MathJax vers KaTeX, fractions horizontales, indices collés).
+- Présentation simplifiée (consigne Ousmane 21/12 17 h 56) : en haut de page un
+  intitulé propre « Mathématiques S1 · S2 », chapitre et fiche correspondante ;
+  encadrés redondants retirés (navigation « Exercice 1 / Exercice 2… », retour
+  encadré du haut), libellé réduit à « Exercice N » ; retour vers les chapitres
+  de la série/matière conservé en bas de page.
+- Même nom pour fiche et série d'exercices (consigne Ousmane 21/12 17 h 55) :
+  chaque page d'exercices affiche l'intitulé exact de la fiche correspondante,
+  avec lien. Correspondance maths S : chapitres 1 à 3 → fiche « Fonctions » ;
+  chapitres 4 et 5 → « Fonctions usuelles : exponentielle et logarithme » ;
+  chapitre 6 → « Calcul intégral » ; chapitre 7 → « Équations différentielles
+  linéaires » ; chapitre 8 → « Suites numériques » ; chapitre 9 → « Nombres
+  complexes » ; chapitre 10 → « Probabilités ».
+- Écarts restants à aligner : les fiches maths S sont plus larges que les
+  chapitres d'exercices (une fiche couvre plusieurs chapitres, voir ci-dessus) ;
+  arithmétique et géométrie dans l'espace S1 encore à 5 exercices, fiches
+  correspondantes à nommer de la même façon au lot suivant ; alignement des
+  intitulés à faire dans les autres matières (physique, SVT, littéraire) au fil
+  des lots, en signalant chaque écart ici.
+- Compteurs « 10 exercices » mis à jour au catalogue et sur les pages maths S1/S2.
+  Compteurs sujets 912/987 et index des corrigés 605 inchangés.
