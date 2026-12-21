@@ -124,6 +124,97 @@
         "verifier": "Une courbe d’énergie cumulée monte-t-elle encore pendant une veille à 8 W ?",
         "explication": "Oui : sa pente est plus faible, mais l’énergie continue d’augmenter. Pendant une heure, cette veille ajoute 8 Wh."
       }
+    },
+    {
+      "id": "rendement-transmission-reducteur-stidd",
+      "titre": "STIDD — Calculer la vitesse et la puissance d’une transmission",
+      "objectif": "Lire le trajet d’une transmission, calculer une vitesse de rotation et retrouver la puissance utile ou la puissance nécessaire à l’entrée.",
+      "series": [
+        "stidd"
+      ],
+      "portee": "Approfondissement des compétences évaluées en ETC STIDD 2026, 1er groupe, partie B, questions 9–10 et document DT7. Le programme complet sénégalais d’ETC n’a pas été vérifié. Les exemples et exercices concernent un convoyeur fictif de colis ; ils ne reprennent pas le montage de l’épreuve.",
+      "sections": [
+        {
+          "titre": "1. Repérer l’entrée, la sortie et les deux grandeurs",
+          "paragraphes": [
+            "Une transmission reçoit un mouvement sur un arbre d’entrée et le transmet à un arbre de sortie. La vitesse de rotation n indique le nombre de tours par minute (tr/min). La puissance mécanique P indique le débit d’énergie transmis ; elle se mesure en watts (W) ou en kilowatts (kW).",
+            "On peut avoir une sortie trois fois plus lente sans avoir une puissance trois fois plus faible. Le rapport de transmission compare des vitesses ; le rendement compare des puissances. Commence par tracer les flèches dans le sens du transfert, puis écris n et P aux endroits où les données sont connues."
+          ]
+        },
+        {
+          "titre": "2. Calculer le rapport de vitesse dans le bon sens",
+          "paragraphes": [
+            "Dans cette leçon, on note r = n_sortie ÷ n_entrée (vitesses prises en valeur positive). Si r est inférieur à 1, la transmission ralentit la rotation ; si r vaut 1, elle ne la change pas. Certains documents donnent le rapport inverse n_entrée ÷ n_sortie : écris la définition avant de remplacer les valeurs.",
+            "Pour deux poulies reliées par une courroie idéale sans glissement, r = D_motrice ÷ D_menée. La courroie parcourt la même longueur à chaque contact : une grande poulie met plus de temps à faire un tour. Pour deux roues dentées en prise, r = Z_motrice ÷ Z_menée, où Z désigne le nombre de dents. Sur un même arbre solidaire, toutes les pièces tournent à la même vitesse.",
+            "Vers la sortie, on multiplie par r ; pour remonter de la sortie vers l’entrée, on divise par r. Si deux étages se suivent, le rapport d’ensemble vaut r₁ × r₂. Ne calcule le sens de rotation que si la question le demande : il dépend du montage, alors qu’on travaille ici sur la valeur de la vitesse."
+          ]
+        },
+        {
+          "titre": "3. Calculer le rendement sans le confondre avec le rapport",
+          "paragraphes": [
+            "Pour un étage passif en régime stable, η = P_sortie ÷ P_entrée, soit P_sortie = η × P_entrée, avec 0 < η ≤ 1 dans les cas de cette fiche. Un rendement de 90 % s’écrit 0,90 dans le calcul. La puissance perdue vaut P_entrée − P_sortie ; elle correspond notamment aux frottements, souvent sous forme de chaleur.",
+            "Si la sortie est imposée, P_entrée = P_sortie ÷ η. Avec des étages en série, le rendement total est le produit des rendements si la sortie du premier étage entre intégralement dans le suivant : η_total = η₁ × η₂. On n’additionne ni les rendements ni les pourcentages de perte de chaque étage, car ils ne portent pas tous sur la même puissance d’entrée."
+          ]
+        },
+        {
+          "titre": "4. Exemple travaillé : un convoyeur de colis",
+          "paragraphes": [
+            "L’arbre d’entrée tourne à 1 200 tr/min et reçoit 240 W de puissance mécanique. Un pignon moteur de 18 dents entraîne une roue de 54 dents. Le rendement mécanique vaut 0,90. Le rapport de vitesse vaut 18 ÷ 54 = 1/3 : la sortie tourne à 400 tr/min. En revanche, la puissance de sortie est 0,90 × 240 = 216 W et les pertes valent 24 W.",
+            "Vérification en remontant : 400 ÷ (1/3) = 1 200 tr/min et 216 ÷ 0,90 = 240 W. Si ce même étage devait fournir 180 W à sa sortie au rendement supposé inchangé, il faudrait 200 W mécaniques à son entrée. Cela ne donne pas la puissance électrique absorbée par le moteur : il faudrait aussi connaître son rendement."
+          ]
+        },
+        {
+          "titre": "5. Les contrôles qui évitent les erreurs",
+          "paragraphes": [
+            "Dans un réducteur, une valeur de sortie supérieure à celle de l’entrée signale souvent un rapport inversé. Dans une transmission passive, une puissance utile plus grande que la puissance d’entrée signale un rendement mal utilisé ou des points de mesure mal identifiés.",
+            "Convertis toutes les puissances dans la même unité avant de soustraire : 0,24 kW = 240 W. Les hypothèses comptent : les formules de courroie supposent l’absence de glissement et les rendements du dossier valent pour les conditions de l’exercice."
+          ]
+        },
+        {
+          "titre": "6. Entraînement minute : même vitesse, pertes différentes",
+          "paragraphes": [
+            "Deux transmissions fictives ont le même rapport r = 1/2 mais des rendements 0,80 et 0,95. Avec la même vitesse et 100 W à l’entrée, est-ce la vitesse utile ou la puissance utile qui change ?",
+            "La vitesse utile est la même, égale à la moitié de la vitesse d’entrée. Les puissances de sortie valent 80 W et 95 W. Le rapport de vitesse est identique, mais les pertes diffèrent : 20 W contre 5 W."
+          ]
+        }
+      ],
+      "exercice": "Un convoyeur de colis reçoit 960 tr/min et 160 W mécaniques. La poulie motrice mesure 50 mm de diamètre, la poulie menée 100 mm ; le rendement de cet étage vaut 0,80. Sur l’arbre de la poulie menée, un pignon de 20 dents entraîne une roue de 40 dents ; le rendement vaut 0,90. Donner vitesse et puissance après chaque étage, rendement global et puissance totale perdue. Puis retrouver la puissance à l’entrée nécessaire à une sortie de 144 W si les rendements ne changent pas.",
+      "reponse": "Étage 1 : r₁ = 50/100 = 1/2 ; 480 tr/min et 160 × 0,80 = 128 W. Étage 2 : r₂ = 20/40 = 1/2 ; 240 tr/min et 128 × 0,90 = 115,2 W. Le rendement total vaut 0,80 × 0,90 = 0,72, soit 72 %. Les pertes totales sont 160 − 115,2 = 44,8 W, que l’on retrouve par 32 + 12,8. Pour fournir 144 W à la sortie, l’entrée doit fournir 144 ÷ 0,72 = 200 W mécaniques.",
+      "references": [
+        {
+          "titre": "Office du baccalauréat : ETC STIDD, 2026, 1er groupe, code 2026TIDD21NA0149, partie B, questions 9–10 (feuille 10)",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/06/ETC-STIDD-GP1-2026-.pdf#page=10"
+        }
+      ],
+      "figure": {
+        "type": "etapes",
+        "titre": "Le trajet de la vitesse et de la puissance dans l’exemple",
+        "etapes": [
+          {
+            "titre": "Entrée",
+            "texte": "1 200 tr/min et 240 W mécaniques."
+          },
+          {
+            "titre": "Transmission",
+            "texte": "18 dents vers 54 dents : r = 1/3 ; rendement mécanique η = 90 %."
+          },
+          {
+            "titre": "Sortie utile",
+            "texte": "400 tr/min et 216 W."
+          },
+          {
+            "titre": "Bilan",
+            "texte": "240 W = 216 W utiles + 24 W de pertes."
+          }
+        ],
+        "legende": "La vitesse traverse le rapport r. La puissance traverse le rendement η. Le bilan ne porte que sur les puissances."
+      },
+      "revision": {
+        "prerequis": "Calculer un quotient, convertir un pourcentage en nombre décimal et passer de kW à W.",
+        "au_bac": "Encadre d’abord entrée et sortie dans le dossier. Trace une ligne pour les vitesses et une autre pour les puissances ; multiplie vers l’aval et divise pour remonter.",
+        "verifier": "Un rendement de 80 % et une sortie de 80 W signifient-ils une entrée à 64 W ?",
+        "explication": "Non. La sortie représente 80 % de l’entrée : 80 ÷ 0,80 = 100 W à l’entrée, dont 20 W de pertes."
+      }
     }
   ],
   "technologie-maladies": [
