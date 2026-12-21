@@ -117,3 +117,35 @@ Matières sans banque d'exercices par chapitre : économie L2, langues vivantes
 - Compteurs « 10 exercices » mis à jour au catalogue et page physique S2.
   Compteurs sujets 912/987 et index des corrigés 605 inchangés.
 - Suite : SVT S (+5 par chapitre), puis +2 sujets types par thème littéraire.
+
+## Lot 5 (21/12/2026, Muse) — SVT S chapitres 1 à 7
+
+- Sciences de la vie et de la Terre S1/S2, 7 chapitres : existants relus,
+  concordance programme/fiches vérifiée, conservés ; +5 exercices par
+  chapitre, soit 10 ; KaTeX chargeur durci (conversion des 7 pages de MathJax
+  vers KaTeX, 732 formules contrôlées, 0 erreur) ; intitulé propre
+  « SVT S1 · S2 », fiches correspondantes nommées comme les fiches
+  (chapitres 1 à 6 renvoient à plusieurs fiches, leurs thèmes couvrant
+  plusieurs leçons ; chapitre 7 énergétique cellulaire sans fiche dédiée
+  dans la banque `fiches/svt/`, écart signalé) ; libellé « Exercice N »,
+  encadrés redondants retirés, retour vers chapitres série/matière.
+- Correctifs sur les existants : chapitre 1 exercice 4, seuil corrigé de
+  −58 à −60 mV (le bilan +11 mV ne franchissait pas −58 mV depuis −70 mV) ;
+  chapitre 2 exercice 1, définitions du fuseau neuromusculaire et du
+  motoneurone alpha ajoutées ; chapitre 3 exercice 1, définitions ajoutées
+  et « interleukine 2 » généralisé en « interleukines » (exercice 3) ;
+  chapitre 6 exercice 2, cas du Muflier ajouté à l'énoncé (le titre
+  l'annonçait sans le traiter) ; chapitre 7 exercice 3, coquille
+  « ext{pH} » corrigée, et bilan ATP classique 36 à 38 réconcilié avec le
+  rendement maximal moderne d'environ 32 ATP (exercice 7 nouveau).
+- SVT S complète à 10 par chapitre ; sciences S complètes (maths, physique,
+  SVT). Compteurs « 10 exercices » mis à jour au catalogue et page SVT S2.
+  Compteurs sujets 912/987 et index des corrigés 605 inchangés.
+- Suite : +2 sujets types par thème littéraire (français, philosophie,
+  histoire-géographie, anglais).
+- Correctif KaTeX urgent (capture Ousmane 19 h 00, physique chapitre 11) :
+  chargeur durci v2 sur les 31 pages maths/physique/SVT S, trois CDN en
+  secours, déclenchement dès le DOM prêt, réessais 40 s, re-rendu à
+  l'ouverture des corrigés ; contrôle DOM fidèle local, 0 formule brute,
+  0 erreur. Règle Ousmane 19 h 02 : vérifier à chaque fois avant de passer
+  au lot suivant, rendu visuel KaTeX compris.
