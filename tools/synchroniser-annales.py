@@ -29,7 +29,7 @@ MAT = dict(maths='Mathématiques', physique='Sciences physiques', svt='SVT',
            'connaissance-du-monde':'Connaissance du monde', 'technique-labo':'Technique du laboratoire de chimie',
            'cmc':'Connaissance du monde contemporain',
            # Séries techniques : sujets rangés sans matière précise, et corrigé d’anglais S3 rangé en anglais.
-           'etc':'Autre matière'})
+           'etc':'ETC — Enseignement technologique commun', 'genie-electrique':'Génie électrique', 'genie-mecanique':'Génie mécanique', 'informatique-gestion':'Informatique de gestion', 't1-mecanique':'T1 · Mécanique', 't1-metallurgie':'T1 · Métallurgie', 't2-ase':'T2 · ASE — Analyse des systèmes électriques', 't2-electrotechnique':'T2 · Électrotechnique-électronique', 'technologie-maladies':'Technologie et maladies professionnelles', 'chimie':'Chimie'})
 # Priorités d’affichage par série ; le reste conserve son ordre habituel.
 MATIERES_EN_TETE = {
     's1': ('maths', 'physique', 'svt'),
@@ -1737,9 +1737,21 @@ def main():
         if s not in panel: continue
         tuiles=[]
         for _,m in sorted(panel[s], key=lambda k:(ordre_matiere(s,k[1]),matlabel(k[1]))):
-            ys=[e['y'] for e in panel[s][s,m]]
+            entrees=panel[s][s,m]; ys=[e['y'] for e in entrees]
+            periode=f'Annales {ys[0]}' if min(ys)==max(ys) else f'Annales de {min(ys)} à {max(ys)}'
             cible=f'annales-par-serie/{s}/{m}/index.html'
-            tuiles.append(f'<a class="ch" href="{escape(url(f"{s}/index.html",cible))}"><b>{escape(matlabel(m))}</b><small>Annales de {min(ys)} à {max(ys)} : sujets et corrigés lorsqu’ils existent.</small></a>')
+            tuiles.append(f'<a class="ch" href="{escape(url(f"{s}/index.html",cible))}"><b>{escape(matlabel(m))}</b><small>{periode} · {len(entrees)} épreuve{"s" if len(entrees)!=1 else ""} : sujets et corrigés lorsqu’ils existent.</small></a>')
+        # Matières propres à une série du couple, absentes du panneau commun :
+        # sans ces tuiles, elles sont inaccessibles depuis l'accueil.
+        if s=='s4-s5':
+            for serie_spec,mat_spec in (('s4','phytotechnie'),('s5','transformation-conservation-agroalimentaire')):
+                if (serie_spec,mat_spec) in panel.get(serie_spec,{}):
+                    entrees=panel[serie_spec][serie_spec,mat_spec]; ys=[e['y'] for e in entrees]
+                    periode=f'Annales {ys[0]}' if min(ys)==max(ys) else f'Annales de {min(ys)} à {max(ys)}'
+                    cible=f'annales-par-serie/{serie_spec}/{mat_spec}/index.html'
+                    tuiles.append(f'<a class="ch" href="{escape(url(f"{s}/index.html",cible))}"><b>{escape(matlabel(mat_spec))} ({label(serie_spec)})</b><small>{periode} · {len(entrees)} épreuve{"s" if len(entrees)!=1 else ""} : sujets et corrigés lorsqu’ils existent.</small></a>')
+        if s=='f6' and Path('annales-par-serie/f6/chimie/index.html').is_file() and ('f6','chimie') not in panel[s]:
+            tuiles.append(f'<a class="ch" href="{escape(url(f"{s}/index.html","annales-par-serie/f6/chimie/index.html"))}"><b>Chimie</b><small>Annales 2026 : sujets et corrigés lorsqu’ils existent.</small></a>')
         titre=escape(label(s))
         h=gabarit_hub.replace('<title>Série S2 – Annales Bac Sénégal</title>',f'<title>Série {titre} – Annales Bac Sénégal</title>',1)
         h=re.sub(r'<p id="lien-exercices".*?</p>','',h,count=1,flags=re.S)
