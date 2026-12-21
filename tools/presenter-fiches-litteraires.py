@@ -267,6 +267,10 @@ PAGES=[
     ('corrections/russe-l-2011-g1-lv2-redige.html', 'corrige', {'rythme': 'oui'}),
     ('russe/l1/2012_g1_lv2_sujet.html', 'sujet', {'source': 'web'}),
     ('corrections/russe-l-2012-g1-lv2-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('philosophie/s1/2012_g1_sujet.html', 'sujet', {'source': 'web', 'titres-noyes': 'Sujet 1|Sujet 2|Sujet 3'}),
+    ('corrections/philosophie-s-2012-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('francais/l1/2017_g1_source-web.html', 'sujet', {'source': 'web'}),
+    ('corrections/francais-l1-l2-2017-g1.html', 'corrige', {'rythme': 'oui'}),
 ]
 
 def ajouter_styles():
