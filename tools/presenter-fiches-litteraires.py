@@ -316,6 +316,12 @@ PAGES=[
     ('corrections/francais-l1-l2-2023-g1.html', 'corrige', {'rythme': 'oui'}),
     ('corrections/francais-l1-l2-2024-g1.html', 'corrige', {'rythme': 'oui'}),
     ('corrections/francais-l1-l2-2026-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/philosophie-l-2012-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/philosophie-l-2014-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/philosophie-l-2021-g1.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/philosophie-l-2022-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/philosophie-l-2023-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/philosophie-l-2024-remplacement-g1.html', 'corrige', {'rythme': 'oui'}),
 ]
 
 def ajouter_styles():
