@@ -1992,6 +1992,15 @@ def main():
             tags+=f'<link rel="apple-touch-icon" href="{url(p,"icon-192.png")}">'
         for key in ('application-name','apple-mobile-web-app-title'):
             if key not in h: tags+=f'<meta name="{key}" content="Annales Bac Sénégal">'
+        # Description pour les moteurs de recherche, dérivée du titre de la page.
+        if not re.search(r'<meta\b[^>]*\bname=["\']description["\']',h,re.I) and not re.search(r'name=["\']robots["\'][^>]*noindex',h,re.I):
+            mt = re.search(r'<title>(.*?)</title>',h,re.S|re.I)
+            if mt:
+                from html import unescape as _un
+                titre = re.sub(r'\s*[—-]\s*Annales Bac Sénégal\s*$','',_un(re.sub(r'\s+',' ',mt.group(1)).strip()))
+                if titre:
+                    desc = f'{titre}. Annales du bac sénégalais : sujets et corrigés en ligne, Annales Bac Sénégal.'
+                    tags += f'<meta name="description" content="{escape(desc[:200], quote=True)}">'
         if tags:
             h,n=re.subn(r'<meta\s+charset=[^>]+>',lambda m:m[0]+tags,h,count=1,flags=re.I)
             assert n, f'En-tête sans jeu de caractères : {p}'
