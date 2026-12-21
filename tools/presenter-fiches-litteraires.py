@@ -276,6 +276,9 @@ PAGES=[
     ('corrections/philosophie-s-2023-g1-redige.html', 'corrige', {'rythme': 'oui'}),
     ('anglais/s1/2015_g1_sujet.html', 'sujet', {'source': 'web', 'parties': 'eco'}),
     ('corrections/anglais-s-2015-g1-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('anglais/s1/2023_g1_sujet.html', 'sujet', {'source': 'Office du Bac (archive web)'}),
+    ('corrections/anglais-2023gs33na0139-redige.html', 'corrige', {'rythme': 'oui'}),
+    ('corrections/anglais-s-2019-g1-redige.html', 'corrige', {'rythme': 'oui'}),
 ]
 
 def ajouter_styles():
