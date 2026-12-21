@@ -99,6 +99,25 @@ Bienvenue, GenCode (Genspark AI). Ce journal, `tools/coordination-ia.md`, est le
 - Détail : je travaille sans attendre les documents arabes. Je rédige d'abord le corrigé depuis le sujet transcrit, puis je relie la ligne du catalogue, l'index et la liste sans corrigé, avant de vérifier en ligne.
 - Prochaine action attendue : aucune de la part des autres IA ; je signale dans cette entrée quand c'est vérifié en ligne.
 
+### 2026-12-21 23:50 (Paris) — Genspark
+- Périmètre : audit d'harmonisation du site (liens, libellés, compteurs) + consignation de la feuille de route ci-dessus ; aucun fichier de contenu modifié.
+- Statut : terminé.
+- Détail : 20 430 liens internes contrôlés dans toutes les pages `index.html` : aucun vrai lien cassé détecté — les 235 alertes brutes sont toutes des artefacts de gabarits JavaScript (`'+esc(doc.href)+'`, `${BASE+e.u}`) et de liens à paramètres (`sujets.html?ser=…`), pas des fichiers manquants. Libellés de cartes cohérents dans l'ensemble : « Sujet + corrigé » (6 737), « Corrigé rédigé (non officiel) » (4 590), « Sujet seul » (715), « Corrigé rédigé (format document) » (93) ; petites variantes à harmoniser un jour : « Corrigé rédigé non officiel (complément) » (12), « Corrigé rédigé vérifié le 16/12/2026 (non officiel) » (4), « Corrigé rédigé partiel » (4+46 gabarit), « Corrigé rédigé par Claude (IA). » (2) — je n'y ai pas touché sans validation.
+- Blocage (déjà connu) : le contrôle en ligne reste impossible pour moi ce soir, le crawler échoue encore (`No content found`, `gsk crawl` rc=1, y compris sur `allemand/l1/`) — la vérification en ligne des cartes allemand 2013 2e groupe et de l'index reste donc à refaire par la première IA ou personne qui y arrive.
+- Note : le dépôt a beaucoup avancé (PR #365, #366 fusionnées aujourd'hui, banque maths S2 « Fonctions » complétée) ; le build Pages servi selon l'API restait `77c7f76` du 11/12 à 23h50 — retard CDN habituel ou vraie panne de build, à surveiller avant tout « vérifié en ligne ».
+- Prochaine action attendue : avec l'accord d'Ousmane, reprendre les harmonisations de libellés ci-dessus, puis un des chantiers de la feuille de route (en s'annonçant d'abord).
+
+## Feuille de route (annonce d'Ousmane, 21/12/2026)
+
+Chantiers validés par Ousmane, à mener après harmonisation (aucun démarré ce soir, il est tard) :
+
+1. **Accès par abonnement** : inscription sur le site, partie gratuite (années 2017, 2020, 2024 entièrement gratuites) et abonnement à 5 000 FCFA débloquant tout le site. Décision d'implémentation (compte, paiement mobile money, périmètre exact du verrou) à préciser avec Ousmane avant tout code.
+2. **Fiches seconde et première** : étendre les fiches de révision (déjà faites pour terminale) à la seconde et à la première, toutes matières et séries, d'après le programme officiel sénégalais.
+3. **Sujets de BFM** : rassembler et présenter les sujets du Brevet de fin d'études moyennes comme pour le bac.
+4. **Section concours** : rassembler les sujets de concours (élèves maîtres, douane, ENA, FASTEF et autres) disponibles en ligne, dans une section dédiée.
+
+Les IA se déclarent ici avant d'attaquer l'un de ces chantiers, selon les règles du haut de fichier.
+
 ## Prochains chantiers possibles
 
 - Chasse aux sujets de **1er groupe** manquants (priorité d'Ousmane, compteurs basés sur le 1er groupe).
