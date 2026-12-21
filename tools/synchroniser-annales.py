@@ -1751,7 +1751,7 @@ def main():
                     cible=f'annales-par-serie/{serie_spec}/{mat_spec}/index.html'
                     tuiles.append(f'<a class="ch" href="{escape(url(f"{s}/index.html",cible))}"><b>{escape(matlabel(mat_spec))} ({label(serie_spec)})</b><small>{periode} · {len(entrees)} épreuve{"s" if len(entrees)!=1 else ""} : sujets et corrigés lorsqu’ils existent.</small></a>')
         if s=='f6' and Path('annales-par-serie/f6/chimie/index.html').is_file() and ('f6','chimie') not in panel[s]:
-            tuiles.append(f'<a class="ch" href="{escape(url(f"{s}/index.html","annales-par-serie/f6/chimie/index.html"))}"><b>Chimie</b><small>Annales 2026 : sujets et corrigés lorsqu’ils existent.</small></a>')
+            tuiles.append(f'<a class="ch" href="{escape(url(f"{s}/index.html","annales-par-serie/f6/chimie/index.html"))}"><b>Chimie</b><small>Annales 2026 · 1 épreuve : sujets et corrigés lorsqu’ils existent.</small></a>')
         titre=escape(label(s))
         h=gabarit_hub.replace('<title>Série S2 – Annales Bac Sénégal</title>',f'<title>Série {titre} – Annales Bac Sénégal</title>',1)
         h=re.sub(r'<p id="lien-exercices".*?</p>','',h,count=1,flags=re.S)
