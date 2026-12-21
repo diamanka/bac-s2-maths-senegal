@@ -1,3 +1,17 @@
+/* Bouton accueil généralisé (Ousmane 21/12) : retour rapide à l'accueil partout,
+   autres boutons du haut inchangés. */
+(() => {
+  if (document.querySelector('a.home-pill')) return;
+  const racine = new URL('./', document.currentScript.src);
+  if (location.pathname === racine.pathname || location.pathname === racine.pathname + 'index.html') return;
+  const st = document.createElement('style');
+  st.textContent = '.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}';
+  document.head.appendChild(st);
+  const span = document.createElement('span'); span.className = 'nav-pills';
+  const a = document.createElement('a'); a.className = 'home-pill'; a.href = racine.href;
+  a.setAttribute('aria-label', 'Retour à l’accueil'); a.textContent = '← Accueil';
+  span.append(a); document.body.append(span);
+})();
 (() => {
   const racine = new URL('./', document.currentScript.src);
   const vendor = new URL('lecteur-pdf/', racine);
