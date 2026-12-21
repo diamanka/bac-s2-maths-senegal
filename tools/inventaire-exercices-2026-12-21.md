@@ -204,3 +204,8 @@ Matières sans banque d'exercices par chapitre : économie L2, langues vivantes
   Catalogue mis à jour dans les sections L'1 et L2.
 - Toutes les matières ont désormais une banque d'exercices par chapitre.
   Compteurs sujets 912/987 et index des corrigés 605 inchangés.
+
+
+## Redistribution aux autres séries (21/12/2026 soir)
+
+Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas seulement les exemples). Même principe que les sujets : fiches et exercices suivent les regroupements imprimés sur les en-têtes, sans deviner. Correspondances prouvées (registre `tools/sujets-communs-verifies.json`, champ `printed`, et sujets techniques 2025/2026) : maths S1=S1A=S3, S2=S2A=S4=S5 ; physique banque S unique (S1/S2/S3/SA/S4/S5) ; SVT S1=S1A, S2=S2A=S4=S5 ; littérature arabe LA=S1A=S2A ; français/philosophie/anglais/histoire-géographie sujets types communs reliés partout (épreuves parfois distinctes pour LA/L-AR/techniques : pas de libellé « même programme ») ; STEG maths/économie/espagnol, STIDD/T1·T2/F6 maths-physique (chimie F6 en appoint) en sous-ensembles prouvés. Implémentation dans `tools/fiches-revision.py` (`BANQUES_EXERCICES`, cartes chapitres directes au lieu du renvoi unique), `exercices/retour-chapitres.js` (?de=<série>, toutes séries), catalogue `exercices/index.html` (sections autres séries), accueil. Sans banque à relier (création à venir si Ousmane le demande) : informatique de gestion, génie mécanique/électrique, ETC, analyse-fabrication, construction mécanique, phytotechnie, transformation, connaissance du monde, civilisation, arabe LA/SA (programme non prouvé), grec/latin. Ne pas supprimer le lien Exercices de l'accueil ni les exercices guidés des fiches (consignes d'Ousmane).
