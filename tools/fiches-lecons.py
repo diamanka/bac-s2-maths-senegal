@@ -43,9 +43,51 @@ def charger():
 def chemin(mat,f):
     return f'fiches/revision/{mat}/chapitre-{f["id"]}.html'
 
+def barres_parts_mondiales(f, title, caption):
+    """Deux parts en %, barres horizontales groupées et tableau accessible."""
+    rows = f['lignes']
+    assert len(rows) == 3 and all(len(r) == 3 for r in rows), f
+    assert len({r[0] for r in rows}) == len(rows), f
+    assert all(type(v) is int and 0 <= v <= 100 for r in rows for v in r[1:]), f
+    assert all(sum(r[i] for r in rows) == 100 for i in (1, 2)), f
+    axis_max = min(100, 10 * math.ceil(max(v for r in rows for v in r[1:]) / 10) + 10)
+    plot_x, width = 54, 255
+    x = lambda v: plot_x + width * v / axis_max
+    svg = [
+        f'<svg viewBox="0 0 360 281" role="img" aria-labelledby="pm-title pm-desc" xmlns="http://www.w3.org/2000/svg">',
+        f'<title id="pm-title">{title}</title>',
+        '<desc id="pm-desc">Deux barres par région, même échelle depuis zéro. Toutes les valeurs sont dans le tableau qui suit.</desc>',
+        '<g font-family="system-ui,sans-serif" font-size="15" fill="#17283c">',
+        '<text x="54" y="21">Part du total mondial (%)</text>',
+        '<rect x="54" y="35" width="17" height="12" rx="2" fill="#155f83"/><text x="79" y="46">Population</text>',
+        '<rect x="196" y="35" width="17" height="12" rx="2" fill="#985020"/><text x="221" y="46">PIB</text>',
+    ]
+    step = 20 if axis_max >= 90 else 10
+    for v in sorted(set(range(0, axis_max + 1, step)) | {axis_max}):
+        xx = x(v)
+        svg.append(f'<path d="M{xx:.2f} 65V244" stroke="#bccbd7"/><text x="{xx:.2f}" y="265" text-anchor="middle">{v}</text>')
+    svg.append('<path d="M54 65V244H309" fill="none" stroke="#455d72" stroke-width="1.5"/>')
+    for i, (name, population, pib) in enumerate(rows):
+        yy = 75 + 57 * i
+        svg.append(f'<text x="32" y="{yy + 22}" font-weight="700" text-anchor="middle">{texte(name)}</text>')
+        for dy, v, color in [(0, population, '#155f83'), (21, pib, '#985020')]:
+            xx = x(v)
+            svg.append(f'<rect x="54" y="{yy+dy}" width="{xx-54:.2f}" height="15" rx="2" fill="{color}"/>'
+                       f'<text x="{xx+5:.2f}" y="{yy+dy+13}">{v}</text>')
+    svg.append('</g></svg>')
+    values = ''.join(f'<tr><th scope="row">{texte(r[0])}</th><td>{r[1]} %</td><td>{r[2]} %</td></tr>' for r in rows)
+    return (f'<figure class="lc-figure"><h3>{title}</h3>' + ''.join(svg) +
+            f'<figcaption>{caption}</figcaption><details><summary>Lire les valeurs du graphique</summary>'
+            '<div class="lc-table-wrap" role="region" tabindex="0" aria-label="Valeurs du graphique de population et PIB">'
+            '<table><thead><tr><th scope="col">Région</th><th scope="col">Population</th><th scope="col">PIB</th></tr></thead>'
+            f'<tbody>{values}</tbody></table></div></details></figure>')
+
+
 def figure(f):
     title=texte(f['titre'])
     caption=texte(f['legende'])
+    if f.get('type')=='parts-mondiales':
+        return barres_parts_mondiales(f, title, caption)
     if f.get('type')=='tableau':
         cols=f['entetes']
         assert 2<=len(cols)<=4 and all(len(r)==len(cols) for r in f['lignes']),f
