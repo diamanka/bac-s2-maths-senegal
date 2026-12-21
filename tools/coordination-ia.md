@@ -1583,3 +1583,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 ### 2026-12-21 (Paris) — Dot, français L 2017, premier groupe
 - Périmètre : la copie web du sujet de français L du premier groupe 2017, rattachée aux parcours L’1/L2. Trois pages vérifiées, attribuées à Promouvoir Compétences, sans code ni en-tête officiel ajouté. La fiche du site donne accès à la transcription externe ; aucun PDF ni corrigé n’est ajouté ou remplacé.
 - Source : [Promouvoir Compétences](https://promouvoircompetences.com/en/download-paper.php?y=690-epreuve-de-francais-1er-groupe-baccalaureat-general-2017-serie-l-senegal). Le scan officiel complet reste à retrouver ; ne pas confondre avec l’épreuve du deuxième groupe.
+
+### 2026-12-21 (Paris) — Dot, SVT L2 2018, deuxième groupe
+- Périmètre : sujet de SVT L2 2018 du deuxième groupe, code imprimé `01 G 24 Bis B 18`. [Archive du PDF de l’Office du Bac](https://web.archive.org/web/20240523200303id_/https://officedubac.sn/wp-content/uploads/2018/12/SVT-L2-2e-gr-2018.pdf), deux pages, schémas et grille vérifiés. PDF hébergé sans modification (SHA-256 `b95825d444351252364603a73e99dfb8c34f4cf330cdb9d48474ad91dbb2b2f6`).
+- Pas de corrigé du deuxième groupe identifié : une entrée dans la liste des sujets à corriger. Le sujet et les corrigés du premier groupe restent inchangés. Aucun lien ajouté hors L2.
