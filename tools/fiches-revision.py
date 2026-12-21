@@ -161,15 +161,16 @@ def complements(p,mat,url):
                        if Path(f'fiches/s1/{f}.html').is_file())
     # S2A suit le programme de S2 en mathématiques : fiches de S2 étalées,
     # mêmes fiches partagées, sans duplication (demande d'Ousmane, 2026-12-20).
-    if mat=='maths' and serie in {'s2a','s4','s5','s4-s5'}:
-        return ''.join(carte(p,f'fiches/s2/{f}.html',t,'Fiche · Même programme que S2',url,i,'📐')
-                       for i,(f,t) in enumerate((
-                           ('complexes','Nombres complexes'),('probas','Probabilités'),
-                           ('suites','Suites numériques'),('limites-primitives','Limites et primitives'),
-                           ('exp-log','Fonctions usuelles : exponentielle et logarithme'),
-                           ('integrales','Calcul intégral'),('statistiques','Statistiques'),
-                           ('equations-diff','Équations différentielles'),
-                       )) if Path(f'fiches/s2/{f}.html').is_file())
+    if mat=='maths' and serie in {'s2a','s4','s5','s4-s5'} and Path('fiches/s2/index.html').is_file():
+        # Banque S2 lue sur son index natif, comme physique/économie : aucune fiche
+        # omise quand la banque grandit (fonctions.html, 9e fiche, manquait à la
+        # liste codée en dur de 8 fiches — audit du 21/12/2026 au soir).
+        idx=Path('fiches/s2/index.html').read_text(encoding='utf-8'); out=''; n=0
+        for m in re.finditer(r'<a class="card" href="([^"]+\.html)"[^>]*><span class="ico">([^<]*)</span><b>([^<]+)</b><small>([^<]+)</small>',idx):
+            href,ico,titre,sous=m.groups()
+            if Path('fiches/s2/'+href).is_file():
+                out+=carte(p,f'fiches/s2/{href}',unescape(titre),'Fiche · Même programme que S2',url,n,ico); n+=1
+        if out:return out
     # S3 et S1A–S2A partagent le programme de sciences physiques de S1/S2 : les fiches
     # (chimie d'abord, puis physique) sont étalées directement, avec matière et chapitre.
     if mat=='physique' and serie in {'s3','s1a','s2a','s1a-s2a','s4','s5','s4-s5','stidd','t1-t2','f6'} and Path('fiches/physique-s1/index.html').is_file():
@@ -282,8 +283,12 @@ def cartes_exercices(p,mat,url):
         cible=url(p,f'exercices/{f}.html')+('?' + origine if origine else '')
         # Lien directement sur le nom du chapitre, comme en S2 (capture Ousmane
         # 21/12 22 h 08, S3) : pas de lien « Ouvrir… » séparé, carte propre.
+        # Français S1A/S2A (et littéraires) : aucun en-tête ne prouve un même sujet,
+        # on libelle « sujets types communs », jamais « même sujet/programme ».
+        libelle=('<small style="display:block">Sujets types communs</small>'
+                 if mi in _LIT and serie in ('s1a','s2a','s1a-s2a') else '')
         cards.append(f'<article class="ex-card"><h3><a href="{escape(cible)}">'
-          f'{escape(titres.get(f,f))}</a></h3></article>')
+          f'{escape(titres.get(f,f))}</a></h3>{libelle}</article>')
     return '<div class="ex-grid">'+''.join(cards)+'</div>' if cards else ''
 
 def entrainement(p,mat,fiches,url):
