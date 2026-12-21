@@ -23,10 +23,10 @@ EXISTANTES = {
 # Les banques spécialisées restent disponibles dans l’index commun,
 # mais ne doivent pas apparaître comme cours d’une autre série.
 SERIES_BANQUES = {
-    'l/maths': {'l1','l2'},
-    's1': {'s1','s1a','s1a-s2a','s3'}, 's2': {'s2','s2a','s1a-s2a'},
-    'l2-physique': {'l2'}, 'physique-s1': {'s1','s2','s3','s1a','s2a','s1a-s2a'},
-    'l2-economie': {'l2'},
+    'l/maths': {'l1','l2','steg','la'},
+    's1': {'s1','s1a','s1a-s2a','s3'}, 's2': {'s2','s2a','s1a-s2a','s4','s5','s4-s5'},
+    'l2-physique': {'l2'}, 'physique-s1': {'s1','s2','s3','s1a','s2a','s1a-s2a','s4','s5','s4-s5','stidd','t1-t2','f6'},
+    'l2-economie': {'l2','steg'},
 }
 # Ces vues natives n’avaient pas de lien vers les méthodes communes.
 BANQUES_AJOUTEES = {('l1','anglais'),('l1','francais'),('l1','maths'),('l2','maths')}
@@ -128,7 +128,7 @@ def cartes(p,mat,fiches,url,matlabel):
     matlabel=avec_libelles(matlabel)
     # S3 et S1A–S2A suivent S1 en maths et en sciences physiques : seules les fiches de S1 (étalées par
     # `complements`) sont proposées ; les anciennes fiches générales de ces séries sont retirées.
-    if serie_page(p) in ('s3','s1a','s2a','s1a-s2a') and mat in ('maths','physique'):return ''
+    if serie_page(p) in ('s3','s1a','s2a','s1a-s2a','s4','s5','s4-s5') and mat in ('maths','physique'):return ''
     # Français, anglais, philosophie, histoire-géographie : seules les fiches de la banque commune sont proposées.
     if ALIASES.get(mat,mat) in MATIERES_PARTAGEES:return ''
     # Mathématiques L'1/L2 (demande d'Ousmane, 19/12) : pas de cartes éparses dans
@@ -161,8 +161,8 @@ def complements(p,mat,url):
                        if Path(f'fiches/s1/{f}.html').is_file())
     # S2A suit le programme de S2 en mathématiques : fiches de S2 étalées,
     # mêmes fiches partagées, sans duplication (demande d'Ousmane, 2026-12-20).
-    if mat=='maths' and serie=='s2a':
-        return ''.join(carte(p,f'fiches/s2/{f}.html',t,'Fiche · Série S2A, même programme que S2',url,i,'📐')
+    if mat=='maths' and serie in {'s2a','s4','s5','s4-s5'}:
+        return ''.join(carte(p,f'fiches/s2/{f}.html',t,'Fiche · Même programme que S2',url,i,'📐')
                        for i,(f,t) in enumerate((
                            ('complexes','Nombres complexes'),('probas','Probabilités'),
                            ('suites','Suites numériques'),('limites-primitives','Limites et primitives'),
@@ -172,7 +172,7 @@ def complements(p,mat,url):
                        )) if Path(f'fiches/s2/{f}.html').is_file())
     # S3 et S1A–S2A partagent le programme de sciences physiques de S1/S2 : les fiches
     # (chimie d'abord, puis physique) sont étalées directement, avec matière et chapitre.
-    if mat=='physique' and serie in {'s3','s1a','s2a','s1a-s2a'} and Path('fiches/physique-s1/index.html').is_file():
+    if mat=='physique' and serie in {'s3','s1a','s2a','s1a-s2a','s4','s5','s4-s5','stidd','t1-t2','f6'} and Path('fiches/physique-s1/index.html').is_file():
         idx=Path('fiches/physique-s1/index.html').read_text(encoding='utf-8')
         etales_ph=''
         n=0
@@ -182,15 +182,23 @@ def complements(p,mat,url):
             etales_ph+=carte(p,f'fiches/physique-s1/{href}',unescape(titre),unescape(sous),url,n,'⚗️' if 'Chimie' in sous else '⚛️')
             n+=1
         if etales_ph:return etales_ph
-    # Bac commun S2–S2A–S4–S5 : complexes et probabilités (2024),
-    # logarithme et exponentielle (2025). Ne pas assimiler tous les cours.
-    if mat=='maths' and serie in {'s4','s5','s4-s5'}:
-        return ''.join(carte(p,f'fiches/s2/{f}.html',t,'Notion du bac commun S2 · S2A · S4 · S5',url,i,'📖')
-                       for i,(f,t) in enumerate((
-                           ('complexes','Nombres complexes'),
-                           ('probas','Probabilités'),
-                           ('exp-log','Fonctions usuelles : exponentielle et logarithme'),
-                       )) if Path(f'fiches/s2/{f}.html').is_file())
+    # Maths S4·S5 = S2 (28 sujets communs imprimés) : banque S2 complète étalée ci-dessus.
+    # Économie STEG : banque L2 étalée (thèmes du sujet STEG : PIB, croissance, commerce).
+    if mat=='economie' and serie=='steg' and Path('fiches/l2-economie/index.html').is_file():
+        idx=Path('fiches/l2-economie/index.html').read_text(encoding='utf-8'); out=''; n=0
+        for m in re.finditer(r'<a class="card" href="([^"]+\.html)"[^>]*><span class="ico">([^<]*)</span><b>([^<]+)</b><small>([^<]+)</small>',idx):
+            href,ico,titre,sous=m.groups()
+            if Path('fiches/l2-economie/'+href).is_file():
+                out+=carte(p,f'fiches/l2-economie/{href}',unescape(titre),unescape(sous),url,n,ico); n+=1
+        if out:return out
+    # Maths STEG et LA : fiches des séries L étalées (suites, log/exp, fonctions).
+    if mat=='maths' and serie in {'steg','la'} and Path('fiches/l/maths/index.html').is_file():
+        idx=Path('fiches/l/maths/index.html').read_text(encoding='utf-8'); out=''; n=0
+        for m in re.finditer(r'<a class="card" href="([^"]+\.html)"[^>]*>(.*?)</a>',idx,re.S):
+            href,inner=m.groups(); titre=re.sub(r'<[^>]+>',' ',inner); titre=' '.join(unescape(titre).split())
+            if titre and Path('fiches/l/maths/'+href).is_file():
+                out+=carte(p,f'fiches/l/maths/{href}',titre,'Fiche · Mathématiques séries L',url,n,'📐'); n+=1
+        if out:return out
     # Français, anglais, philosophie, histoire-géographie : mêmes fiches dans toutes les séries,
     # étalées directement (la version la plus complète, celle de la banque commune).
     if mat in MATIERES_PARTAGEES and EXISTANTES.get(mat):
@@ -219,17 +227,69 @@ def entete_exercices():
     return ('<div class="ex-intro"><span class="ex-badge">Entraînement</span>'
             '<h2>Exercices corrigés</h2><p>Essayez d’abord, puis ouvrez le corrigé pour vous vérifier.</p></div>')
 
+# Redistribution des banques d'exercices par chapitre aux autres séries (21/12/2026,
+# demande d'Ousmane) : correspondances établies sur les sujets communs imprimés
+# (tools/sujets-communs-verifies.json) et les en-têtes, matière par matière.
+# Maths S1=S1A=S3, S2=S2A=S4=S5 ; physique banque S unique ; SVT S1=S1A, S2=S2A=S4=S5 ;
+# français/philo/anglais/HG sujets types communs (épreuves parfois distinctes : libellé
+# « sujets types communs », pas « même programme », pour LA/L-AR/techniques) ;
+# techniques : sous-ensembles prouvés par les sujets 2025/2026, matières spécifiques
+# sans banque laissées en exercice générique.
+_TC=[f'maths-tc-ch{i:02}' for i in range(1,11)]
+_PC=[f'pc-s2-ch{i:02}' for i in range(1,13)]
+_SVT=[f'svt-s2-ch{i:02}' for i in range(1,8)]
+_LIT={'francais':[f'francais-theme-{i:02}' for i in range(1,5)],
+ 'philosophie':[f'philo-domaine-{i:02}' for i in range(1,5)],
+ 'anglais':['anglais-th1-3','anglais-th4-6'],
+ 'histoire-geographie':[f'histoire-p{i}' for i in range(1,4)]+[f'geo-p{i}' for i in range(1,4)]}
+BANQUES_EXERCICES={}
+for _s in ('s3','s1a','s1a-s2a'):
+    BANQUES_EXERCICES[_s,'maths']=_TC+['maths-s1-arithmetique','maths-s1-espace']
+    BANQUES_EXERCICES[_s,'physique']=_PC
+for _s in ('s2a','s4','s5','s4-s5'):
+    BANQUES_EXERCICES[_s,'maths']=_TC; BANQUES_EXERCICES[_s,'physique']=_PC; BANQUES_EXERCICES[_s,'svt']=_SVT
+BANQUES_EXERCICES['s1a','svt']=_SVT; BANQUES_EXERCICES['s1a-s2a','svt']=_SVT
+for _s in ('stidd','t1-t2','f6'):
+    BANQUES_EXERCICES[_s,'maths']=_TC[:6]+['maths-tc-ch09','maths-s1-espace']
+BANQUES_EXERCICES['stidd','physique']=['pc-s2-ch03','pc-s2-ch05','pc-s2-ch08','pc-s2-ch09','pc-s2-ch11']
+BANQUES_EXERCICES['t1-t2','physique']=['pc-s2-ch03','pc-s2-ch04','pc-s2-ch08','pc-s2-ch09']
+BANQUES_EXERCICES['f6','physique']=['pc-s2-ch05','pc-s2-ch06','pc-s2-ch07','pc-s2-ch08']
+BANQUES_EXERCICES['f6','chimie']=['pc-s2-ch09','pc-s2-ch10','pc-s2-ch11','pc-s2-ch12']
+BANQUES_EXERCICES['steg','maths']=[f'maths-l1l2-ch{i:02}' for i in range(1,6)]
+BANQUES_EXERCICES['steg','economie']=[f'economie-l2-ch{i:02}' for i in range(1,6)]
+BANQUES_EXERCICES['steg','espagnol']=['espagnol-theme-01','espagnol-theme-02']
+BANQUES_EXERCICES['la','maths']=[f'maths-l1l2-ch{i:02}' for i in range(1,7)]
+for _lang in ('allemand','espagnol','portugais','arabe','italien','russe'):
+    for _s in ('l1','l2'):
+        BANQUES_EXERCICES[_s,_lang]=[_lang+'-theme-01',_lang+'-theme-02']
+def _titres_exercices():
+    titres={}
+    ip=Path('exercices/index.html')
+    if ip.is_file():
+        for href,inner in re.findall(r'<a[^>]+href="([a-z0-9-]+)\.html"[^>]*>(.*?)</a>',ip.read_text(encoding='utf-8'),re.S):
+            txt=' '.join(unescape(re.sub(r'<[^>]+>',' ',inner)).split())
+            txt=re.sub(r'\s*\d+ (exercices|sujets types)$','',txt,flags=re.I)
+            if txt and href not in titres:titres[href]=txt
+    return titres
+def cartes_exercices(p,mat,url):
+    serie=serie_page(p); mi=ALIASES.get(mat,mat)
+    fichiers=BANQUES_EXERCICES.get((serie,mi)) or (_LIT.get(mi) if serie else None)
+    if not fichiers:return ''
+    titres=_titres_exercices(); cards=[]
+    for i,f in enumerate(fichiers,1):
+        if not Path(f'exercices/{f}.html').is_file():continue
+        cible=url(p,f'exercices/{f}.html')+(f'?de={serie}' if serie else '')
+        cards.append(f'<article class="ex-card"><span class="ex-badge">Chapitre {i}</span>'
+          f'<h3>{escape(titres.get(f,f))}</h3>'
+          f'<p><a href="{escape(cible)}">Ouvrir les exercices corrigés</a></p></article>')
+    return '<div class="ex-grid">'+''.join(cards)+'</div>' if cards else ''
+
 def entrainement(p,mat,fiches,url):
     m=vue(p,mat); b=base_de(m)
     cards=[]
     mi=ALIASES.get(m,m)
-    if (serie_page(p) in ('s3','s1a','s2a','s1a-s2a') and mi in ('maths','physique')) or mi in MATIERES_PARTAGEES:
-        # Plus d'exercices généraux : renvoi vers les exercices de S1 (même programme).
-        ref='s2' if serie_page(p)=='s2a' else 's1'
-        cible=url(p,f"{ref}/{mi}/index.html")+'#exercices'
-        return ('<div class="ex-grid"><article class="ex-card"><span class="ex-badge">Même programme que '+ref.upper()+'</span>'
-                '<h3>Exercices corrigés</h3><p>Les exercices de cette matière sont ceux de la série '+ref.upper()+' (même programme).</p>'
-                f'<p><a href="{escape(cible)}">Ouvrir les exercices</a></p></article></div>')
+    banque=cartes_exercices(p,mat,url)
+    if banque:return banque
     for i,f in enumerate(fiches.get(b,()),1):
         if not visible(p,m,f): continue
         fiche=url(p,f'fiches/revision/{b}/fiche-{i}.html')
@@ -296,7 +356,7 @@ def inserer(h,p,mat,fiches,url,matlabel):
                  for d,_ in EXISTANTES.get(mat_index,()))
         ajoute=not deja
         if deja:plus=''
-    forcer=bool(plus) and ((serie_page(p) in ('s3','s1a','s2a','s1a-s2a') and mat_index in ('maths','physique')) or mat_index in MATIERES_PARTAGEES)
+    forcer=bool(plus) and ((serie_page(p) in ('s3','s1a','s2a','s1a-s2a','s4','s5','s4-s5','steg','stidd','t1-t2','f6','la','lar') ) or mat_index in MATIERES_PARTAGEES)
     if not chapitres and not (ajoute and plus) and not forcer:return h
     if ajoute:
         if mat_index=='maths':
