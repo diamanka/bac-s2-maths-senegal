@@ -189,3 +189,18 @@ Matières sans banque d'exercices par chapitre : économie L2, langues vivantes
 - Économie L2 n'est plus sans banque. Restent sans banque : langues vivantes.
   Compteurs sujets 912/987 et index des corrigés 605 inchangés.
 - Suite : langues vivantes, après vérification en ligne de ce lot.
+
+## Lot 8 (21/12/2026, Muse) — Langues vivantes
+
+- Vérification préalable : 404 économie levé et vérifié en ligne à 20 h 15 CET ;
+  français thème 1 à 5 sujets types vérifié. Étiquettes catalogue littéraire
+  corrigées : « 3 exercices » devient « 5 sujets types » sous les titres
+  « 5 Sujets Types ».
+- Création de la banque langues vivantes, dernière matière sans banque :
+  12 pages, 2 par langue (espagnol, allemand, portugais, arabe, italien,
+  russe), intitulés exacts des fiches de `fiches/revision/{langue}/`,
+  5 exercices par page, 60 au total, méthode, attention, résultats
+  encadrés, « Voir le corrigé », retour vers les chapitres L'1/L2.
+  Catalogue mis à jour dans les sections L'1 et L2.
+- Toutes les matières ont désormais une banque d'exercices par chapitre.
+  Compteurs sujets 912/987 et index des corrigés 605 inchangés.
