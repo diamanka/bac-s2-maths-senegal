@@ -83,9 +83,56 @@ def barres_parts_mondiales(f, title, caption):
             f'<tbody>{values}</tbody></table></div></details></figure>')
 
 
+def structure_pib_100(f, title, caption):
+    """Deux bandes verticales : parts calculées sur les montants de leur année."""
+    montants = f['montants']
+    assert len(montants) == 2 and all(len(m) == 3 for m in montants), f
+    assert all(type(v) is int and v > 0 for m in montants for v in m), f
+    parts = [[100 * v / sum(m) for v in m] for m in montants]
+    noms = ('Primaire', 'Secondaire', 'Tertiaire')
+    couleurs = ('#18577a', '#695293', '#885022')
+    fmt = lambda v: f'{v:.2f}'.rstrip('0').rstrip('.').replace('.', ',')
+    svg = [
+        '<svg viewBox="0 0 320 314" role="img" aria-labelledby="sp-title sp-desc" xmlns="http://www.w3.org/2000/svg">',
+        f'<title id="sp-title">{title}</title>',
+        '<desc id="sp-desc">Deux bandes verticales de 0 à 100 %. Les valeurs et les montants figurent dans le tableau qui suit.</desc>',
+        '<g font-family="system-ui,sans-serif" font-size="15" fill="#17283c">',
+        '<text x="55" y="21">Part du PIB (%)</text>',
+    ]
+    for v in range(0, 101, 25):
+        yy = 229 - 1.8 * v
+        svg.append(f'<path d="M56 {yy:.2f}H293" stroke="#bccbd7"/>'
+                   f'<text x="46" y="{yy+5:.2f}" text-anchor="end">{v}</text>')
+    for x, annee, valeurs in zip((86, 200), ('A', 'B'), parts):
+        bas = 229
+        for v, couleur in zip(valeurs, couleurs):
+            h = 1.8 * v
+            haut = bas - h
+            svg.append(f'<rect x="{x}" y="{haut:.3f}" width="68" height="{h:.3f}" fill="{couleur}" stroke="#fff"/>')
+            if h >= 22:
+                svg.append(f'<text x="{x+34}" y="{haut+h/2+5:.3f}" style="fill:#fff" text-anchor="middle">{fmt(v)} %</text>')
+            bas = haut
+        svg.append(f'<text x="{x+34}" y="253" text-anchor="middle" font-weight="700">Année {annee}</text>')
+    for x, nom, couleur in zip((13, 114, 232), noms, couleurs):
+        svg.append(f'<rect x="{x}" y="276" width="12" height="12" rx="2" fill="{couleur}"/>'
+                   f'<text x="{x+17}" y="287" style="font-size:16px">{nom}</text>')
+    svg.append('</g></svg>')
+    rows = ''.join(f'<tr><th scope="row" style="font-size:.875rem;white-space:nowrap">{n}</th><td>{montants[0][i]} · {fmt(parts[0][i])} %</td>'
+                   f'<td>{montants[1][i]} · {fmt(parts[1][i])} %</td></tr>' for i, n in enumerate(noms))
+    rows += f'<tr><th scope="row">Total</th><td>{sum(montants[0])} · 100 %</td><td>{sum(montants[1])} · 100 %</td></tr>'
+    return (f'<figure class="lc-figure"><h3>{title}</h3>' + ''.join(svg) +
+            f'<figcaption>{caption}</figcaption><details><summary>Lire les valeurs du graphique</summary>'
+            '<div class="lc-table-wrap" role="region" tabindex="0" aria-label="Valeurs du graphique de structure du PIB">'
+            '<table><caption>Montants en milliards de F CFA et parts en %</caption><thead><tr>'
+            '<th scope="col">Secteur</th><th scope="col">Année A</th><th scope="col">Année B</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div></details></figure>')
+
+
 def figure(f):
     title=texte(f['titre'])
     caption=texte(f['legende'])
+    if f.get('type')=='structure-pib-100':
+        return structure_pib_100(f, title, caption)
     if f.get('type')=='parts-mondiales':
         return barres_parts_mondiales(f, title, caption)
     if f.get('type')=='tableau':
