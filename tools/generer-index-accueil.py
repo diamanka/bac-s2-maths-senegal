@@ -73,7 +73,11 @@ def construire():
             serie, matiere = "lar", matiere[len("l-ar/"):]
         assert serie in CODE, (u, titre)
         ancre = f"{serie}-{matiere.replace('/', '-')}"
-        annees = ancres.get(ancre)
+        annees = set(ancres.get(ancre) or ())
+        page = ROOT / u / "index.html"
+        if page.is_file():
+            annees |= {int(a) for a in re.findall(
+                r"<b>((?:19|20)\d\d)</b>", page.read_text(encoding="utf-8", errors="ignore"))}
         assert annees, f"années introuvables pour {u} (ancre {ancre})"
         entrees.append(dict(
             serie=serie, s=CODE[serie], m=titre.split(" — Annales ")[0],
