@@ -1579,3 +1579,7 @@ Les anciens PDF étaient des retranscriptions non officielles, identifiées par 
 - Périmètre : cinq épreuves du premier groupe (2007, 2009, 2010, 2011 et 2012). Les scans complets de l’Office du Bac indiquent L’1 et L1b-L2. Les documents publics sont identiques aux fichiers versionnés. Accès L’1 ajouté aux mêmes PDF et corrigés rédigés que L2 ; aucun sujet, corrigé ou texte ajouté ni modifié.
 - Statut : générateur et 25 cheminements vérifiés localement sans doublon ; publication vérifiée, PR #284, Pages 50708221018 : 25 cheminements publics contrôlés, cinq PDF officiels inchangés et les cinq corrigés rédigés préservés.
 - Suite : retrait à la publication des cinq transcriptions complémentaires uniquement, après le contrôle en ligne des originaux et des parcours L’1/L2. Les anciennes adresses redirigent chacune vers le bon PDF dans le site généré ; aucun corrigé n’est retiré.
+
+### 2026-12-21 (Paris) — Dot, français L 2017, premier groupe
+- Périmètre : la copie web du sujet de français L du premier groupe 2017, rattachée aux parcours L’1/L2. Trois pages vérifiées, attribuées à Promouvoir Compétences, sans code ni en-tête officiel ajouté. La fiche du site donne accès à la transcription externe ; aucun PDF ni corrigé n’est ajouté ou remplacé.
+- Source : [Promouvoir Compétences](https://promouvoircompetences.com/en/download-paper.php?y=690-epreuve-de-francais-1er-groupe-baccalaureat-general-2017-serie-l-senegal). Le scan officiel complet reste à retrouver ; ne pas confondre avec l’épreuve du deuxième groupe.
