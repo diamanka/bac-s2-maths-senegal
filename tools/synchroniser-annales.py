@@ -72,6 +72,8 @@ DOC = re.compile(r'(20\d{2})G[A-Z]{1,5}\d{2}(?:[NR][AB]|[AB][NR])\d{4}')
 # Lire le code à deux chiffres tel qu’il est imprimé sur ces épreuves.
 # Le périmètre est volontairement limité aux fichiers contrôlés.
 CODES_COURTS = {
+    'espagnol/l2/2021_g1_sujet.pdf': '21G14NA0140',
+    'espagnol/l2/2021_g1_corrige.pdf': '21G14NA0140',
     'economie/l2/2021_g1_sujet.pdf': '21G23NA0149',
     'economie/l2/2021_g2_sujet.pdf': '21G23NB0133',
     'economie/l2/2022_g1_sujet.pdf': '22G23NA0149',
