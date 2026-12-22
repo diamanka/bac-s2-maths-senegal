@@ -2009,3 +2009,5 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 2026-12-22 23 h 02 (Paris) — Dot, carte redondante anglais 2021
 - Dans les parcours S1/S2, 2021 premier groupe affichait à la fois « Pas de sujet disponible » et le couple exact sujet + corrigé 21G33NA0159. Les deux cartes pointent sur le même corrigé rédigé. Le générateur retire uniquement la fiche sans sujet strictement identique au corrigé déjà relié au PDF enregistré (année, groupe, chemin et code concordants). Tous les autres documents, variantes et parcours restent préservés. Compilation Python et fixture : correction des deux doublons, conservation des cas distincts, des documents complémentaires, du remplacement, des autres séries/matières et idempotence. Déploiement puis contrôle public à faire.
+
+- #382 Pages 51181369564 succès : les index par année et série sont corrigés (7 occurrences annuelles au lieu de 9), mais les deux pages matière génèrent leurs cartes plus tôt. Appeler le même filtre avant ce rendu, en conservant le second contrôle avant les index. Compilation et placement contrôlés ; déploiement à vérifier dans les deux pages matière.
