@@ -18,6 +18,9 @@ def appliquer(records, meta, canon):
                 assert Path(c).parts[:2]==('corrections','pdf') and Path(c).is_file(),c
                 actual=hashlib.sha256(Path(c).read_bytes()).hexdigest()
             assert actual==rule['empreinte_corrige'], (c, 'version du corrigé modifiée')
+        if (combine := rule.get('corrige_seul_combine')):
+            h=combine['href']
+            assert h in meta and meta[h][0]==combine['sha256'], (h, 'version du recueil modifiée')
     for p, fix in fixes.items():
         assert p in meta and meta[p][0] == fix['sha256'], (p, 'version du sujet modifiée')
     def key(e):
@@ -130,6 +133,13 @@ def appliquer(records, meta, canon):
                 if k not in docs or keep.get(k):continue
                 if k in ('aide','cn') and keep.get('c')!=docs.get('c'):continue
                 keep[k]=docs[k]
+            # Un recueil déjà couvert par les deux extraits vérifiés reste un
+            # complément, non une seconde carte de corrigé sans sujet.
+            if (combine := rule.get('corrige_seul_combine')) and keep.get('c') == docs.get('c'):
+                entries[:] = [e for e in entries if not (
+                    e.get('seul') and e.get('code') == rule.get('code')
+                    and (e['y'],e['g']) == (y,g) and e.get('c') == combine['href']
+                    and not any(e.get(k) for k in ('s','cl','scan','documents','alternatives','corrige_images')))]
     # Si un corrigé a été déplacé vers le sujet exact, ne pas maintenir
     # au groupe d'origine une fiche vide qui renvoie au même document.
     deplaces = {fix['retirer_cl'] for fix in fixes.values() if fix.get('retirer_cl')}
