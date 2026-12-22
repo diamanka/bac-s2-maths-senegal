@@ -215,3 +215,8 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 - Économie L2 : cinquième banque déjà existante conservée ; nouvelle page distincte `exercices/economie-l2-structure-pib.html`, cinq exercices corrigés sur la fiche exacte « Comparer la structure du PIB avec un diagramme à 100 % ». Les cinq pages historiques et leurs 25 exercices ne changent pas ; total visé 6 pages, 30 exercices. Accès direct par les titres dans l'onglet Économie L2, catalogue L2 et retour L2. Pas de partage STEG sans preuve de cette fiche spécifique.
 - SVT S1/S2 : le chapitre 7 contient déjà 10 exercices, dont les numéros 5 et 9 sur le muscle et l'ATP. Lien ajouté vers la fiche récente dédiée, aucun exercice/corrigé remplacé. Les autres cartes et liens sont conservés.
+
+
+## Relais Dot (22/12/2026, 21 h 38 Paris)
+
+- Quatre nouvelles banques distinctes : allemand thème 03 (choisir l’actif ou le passif avec werden, 6 exercices) ; portugais thème 03 (pronoms compléments, 5) ; italien thème 03 (hypothèse avec se, 5) ; russe thème 03 (verbes de déplacement, 5). 21 exercices supplémentaires, corrigés dépliables, données et phrases originales. Les huit banques historiques et leurs 40 exercices sont conservés, soit 61 exercices pour les quatre langues, partagés entre L’1 et L2 sans duplication des pages. Chaque fiche nouvelle/ancienne concernée reçoit deux liens de prolongement (parcours L’1, L2) ; chaque banque renvoie à la leçon et retourne au bon onglet via retour-chapitres.js. Catalogue général et registre uniquement L’1/L2 ; autres matières et annales inchangées.
