@@ -263,6 +263,9 @@ BANQUES_EXERCICES['la','maths']=[f'maths-l1l2-ch{i:02}' for i in range(1,7)]
 for _lang in ('allemand','espagnol','portugais','arabe','italien','russe'):
     for _s in ('l1','l2'):
         BANQUES_EXERCICES[_s,_lang]=[_lang+'-theme-01',_lang+'-theme-02']
+for _s in ('l1','l2'):
+    for _lang in ('allemand','portugais','italien','russe'):
+        BANQUES_EXERCICES[_s,_lang].append(_lang+'-theme-03')
 def _titres_exercices():
     titres={}
     ip=Path('exercices/index.html')
