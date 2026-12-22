@@ -1497,7 +1497,7 @@ def main():
         # au PDF exact. Ne retirer que la carte strictement redondante de 2021,
         # et uniquement si le couple vérifié est bien présent dans la série.
         for r in revisions_anglais['corriges']:
-            if r['code'] != '21G33NA0159':
+            if r['code'] not in ('21G33NA0159', '21G12NA0138'):
                 continue
             for serie in r['series']:
                 es = records.get((serie, 'anglais'), [])
