@@ -1750,6 +1750,19 @@ def main():
                     deja[k_]=cible[('s3',m_)][-1]
     for e in scans.get(('s3','maths'),[]):
         if e.get('scan'):e['scan']=e['scan'].replace('ser=s1','ser=s3')
+    # Une reprise tardive des sujets d'anglais peut laisser la carte du
+    # corrigé seul, même lorsque ce même corrigé est désormais associé
+    # au PDF exact. Ne retirer que la carte strictement redondante de 2021,
+    # et uniquement si le couple vérifié est bien présent dans la série.
+    for r in revisions_anglais['corriges']:
+        if r['code'] != '21G33NA0159':
+            continue
+        for serie in r['series']:
+            es = records.get((serie, 'anglais'), [])
+            if any((e['y'], e['g'], e.get('s'), e.get('cl'), e.get('code')) ==
+                   (r['annee'], r['groupe'], r['sujet'], r['corrige'], r['code']) for e in es):
+                orphelin = dict(y=r['annee'], g=r['groupe'], cl=r['corrige'], seul=True)
+                es[:] = [e for e in es if e != orphelin]
     for k in set(records)|set(scans):
         both=sorted(records.get(k,[])+scans.get(k,[]),key=lambda e:(-e['y'],e['g'],e.get('code','')))
         if not both: continue
