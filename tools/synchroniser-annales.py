@@ -702,6 +702,22 @@ def main():
         if e['g'] == 3 and e.get('code') in PHILO_LA_REMPLACEMENTS:
             e['edition'] = PHILO_LA_REMPLACEMENTS[e['code']]
     runpy.run_path('tools/relier-sujets-communs.py')['appliquer'](records, meta, canon)
+    # Une source web complète, consultable sans réhébergement d'un scan filigrané.
+    # Code et séries imprimées vérifiés sur la page intégrale 1/1.
+    web_2016 = dict(y=2016, g=1, s='philosophie/s1/2016_g1_sujet-source-web.html', code='16G03A01',
+                    cl='corrections/philosophie-s-2016-g1-redige.html')
+    assert '16 G 03 A 01' in read(web_2016['s'])
+    assert '<meta name="code-epreuve" content="16G03A01">' in read(web_2016['cl'])
+    for serie in ('s1', 's2', 's1a-s2a', 's4-s5', 's4', 's5'):
+        entries = records[serie, 'philosophie']
+        exact = [e for e in entries if e.get('code') == web_2016['code'] or e.get('s') == web_2016['s']]
+        assert len(exact) <= 1, (serie, web_2016['code'])
+        if not exact:
+            entries.append(dict(web_2016))
+        else:
+            assert (exact[0]['y'], exact[0]['g']) == (2016, 1)
+            for k, v in web_2016.items():
+                if not exact[0].get(k): exact[0][k] = v
     # Quatre cahiers vérifiés sur le code imprimé et sur les pages du scan.
     # Jamais de rapprochement à partir de la seule année ou du seul groupe.
     scan_corriges = {}
