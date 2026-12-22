@@ -1183,7 +1183,23 @@ def main():
     # Les transcriptions corrigées sont appariées après la fusion automatique.
     # Leur chemin exact, leur empreinte et leur session évitent les homonymes.
     for r in transcriptions_document:
-        if not (corrige := r.get('corrige')): continue
+        if not (corrige := r.get('corrige')):
+            # Un sujet transcrit peut avoir un PDF source exact vérifié, tout en
+            # conservant le corrigé déjà relié et le statut de la transcription.
+            if r.get('references'):
+                p = Path(r['sujet'])
+                assert p.is_file() and p.suffix == '.html'
+                assert hashlib.sha256(read(p).partition('<body>')[2].encode('utf-8')).hexdigest() == r['empreinte_corps'], p
+                assert all(urlsplit(ref['href']).scheme == 'https' for ref in r['references']), p
+                matches = [e for (serie, matiere), entries in records.items()
+                           if matiere == r['matiere'] for e in entries
+                           if (e.get('s'), e['y'], e['g']) == (r['sujet'], r['annee'], r['groupe'])]
+                assert matches, p
+                for e in matches:
+                    assert e.get('code') in (None, r['code']), (p, e.get('code'))
+                    for reference in r['references']:
+                        if reference not in e.setdefault('documents', []): e['documents'].append(reference)
+            continue
         p = Path(r['sujet'])
         assert p.suffix == '.html' and hashlib.sha256(read(p).partition('<body>')[2].encode('utf-8')).hexdigest() == r['empreinte_corps'], p
         assert p.is_file() and Path(corrige).is_file()
