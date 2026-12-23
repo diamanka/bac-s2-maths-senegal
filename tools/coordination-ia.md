@@ -2185,3 +2185,8 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 - Ajouter uniquement référence locale et corrigé pédagogique original (compréhension 9 points, compétence linguistique 7 points, expression 4 points, deux propositions originales), rattachement L’1/L2. Index 621 corrigés dont 490 non vérifiés, 69 lacunes prioritaires inchangées. Vérifier en ligne avant déclaration.
 
 - Contrôle public du lot #427, Pages 51449071339 success : fiche enrichie, graphique lisible avec axes/valeurs, lien vers banque de dix exercices et retour fonctionnels ; S1/S2 et parcours scientifiques (via banque) confirmés, tous les exercices antérieurs préservés.
+
+
+### 24 décembre 2026 — Dot, 0 h 04 (Paris) : repère PDF français L 2017
+- Promouvoir Compétences, copie dactylographiée en trois pages 1/3–3/3, HTTP 200, SHA-256 537eee6956e253c774653255381a6d89fd02dce7b1fea91335e33a7cb2b77558, dates de création 2017 et modification 2021 dans les métadonnées. Les trois sujets (Zouari, Depestre, Hölderlin) correspondent à la transcription déjà hébergée ; source AlloSujets également concordante sur les trois sujets, avec variantes textuelles. Aucun en-tête ni code de l'Office du Bac, ni preuve de la session effectivement composée après les fuites du 5 juillet ; ne pas fermer les deux lacunes et ne pas héberger le PDF filigrané. Ajouter le lien public comme copie secondaire depuis le sujet et l'index. Conserver intégralement l'énoncé et les corrigés.
+- Contrôle après #428 : arabe LV1 2020 remplacement, Pages 51450049687 succès, les deux catalogues et la page annuelle sont vérifiés. Harmoniser uniquement le H1 de la correction avec le remplacement déjà précisé dans l'en-tête (2020 G 08 A R). 918/987, 69 lacunes et 621 corrections distinctes inchangées.
