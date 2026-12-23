@@ -244,6 +244,8 @@ _LIT={'francais':[f'francais-theme-{i:02}' for i in range(1,5)],
  'anglais':['anglais-th1-3','anglais-th4-6'],
  'histoire-geographie':[f'histoire-p{i}' for i in range(1,4)]+[f'geo-p{i}' for i in range(1,4)]}
 BANQUES_EXERCICES={}
+for _s in ('s1','s2','l1','l2'):
+    BANQUES_EXERCICES[_s,'francais']=_LIT['francais']+['francais-commentaire-suivi']
 for _s in ('s3','s1a','s1a-s2a'):
     BANQUES_EXERCICES[_s,'maths']=_TC+['maths-s1-arithmetique','maths-s1-espace']
     BANQUES_EXERCICES[_s,'physique']=_PC
@@ -283,6 +285,7 @@ def _titres_exercices():
     titres.setdefault('maths-l-integrales-aires', 'Chapitre 7 : Primitives, intégrales et aires (6 exercices)')
     titres.setdefault('maths-l-ajustement-lineaire', 'Chapitre 8 : Ajustement linéaire et prévisions (6 exercices)')
     titres.setdefault('maths-l-fonctions-composees', 'Chapitre 9 : Fonctions composées (6 exercices)')
+    titres.setdefault('francais-commentaire-suivi', 'Thème 5 : Le commentaire suivi (5 sujets types)')
     return titres
 def cartes_exercices(p,mat,url):
     serie=serie_page(p); mi=ALIASES.get(mat,mat)

@@ -2135,3 +2135,7 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 23 décembre 2026 — Dot, 18 h 10 (Paris) : économie L2 2008, données recoupées
 - Le Rapport Zone franc 2006 (Banque de France/BCEAO, PDF p. 29) confirme 1 227,0 milliards de BOK en 2004, comme plusieurs reproductions pédagogiques, et les valeurs déjà utilisées dans le corrigé rédigé non officiel 08 G23 A01. Ajouter au catalogue le lien vers cette source de données, clairement distincte d'un sujet original, et préciser dans la liste des lacunes que le corrigé recoupe les chiffres mais que le scan reste à retrouver. Ne modifier ni le sujet transcrit protégé par empreinte, ni le corrigé existant, ni le statut partiel, ni les 69 clés. Aucun nouveau sujet ou PDF annoncé.
+
+### 23 décembre 2026 — Dot, 19 h 03 (Paris) : français, commentaire suivi
+- Cinq sujets types originaux corrigés sur la méthode du commentaire suivi (poésie, narration, théâtre, texte argumentatif, description) : textes rédigés pour l'entraînement, sans œuvre ou auteur réel attribué. Source programme Terminale L1/L’1/L2/S1/S2, p. 8 ; bac S 2023 2023G34NA0160 sujet II et L 2024 de remplacement 2024GL01RA0106 sujet 2. Liens vers fiche native et catalogues des quatre séries prioritaires. Aucun sujet/corrigé d'annale recopié ou modifié.
+- Corriger l'ancien compteur du thème 3 théâtre (5 sujets types déjà présents, et non 3). Les quatre banques antérieures et leurs contenus restent inchangés.
