@@ -220,3 +220,8 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 ## Relais Dot (22/12/2026, 21 h 38 Paris)
 
 - Quatre nouvelles banques distinctes : allemand thème 03 (choisir l’actif ou le passif avec werden, 6 exercices) ; portugais thème 03 (pronoms compléments, 5) ; italien thème 03 (hypothèse avec se, 5) ; russe thème 03 (verbes de déplacement, 5). 21 exercices supplémentaires, corrigés dépliables, données et phrases originales. Les huit banques historiques et leurs 40 exercices sont conservés, soit 61 exercices pour les quatre langues, partagés entre L’1 et L2 sans duplication des pages. Chaque fiche nouvelle/ancienne concernée reçoit deux liens de prolongement (parcours L’1, L2) ; chaque banque renvoie à la leçon et retourne au bon onglet via retour-chapitres.js. Catalogue général et registre uniquement L’1/L2 ; autres matières et annales inchangées.
+
+
+## Relais Dot (23/12/2026, 8 h 05 Paris) — Latin et grec ancien
+
+- Deux banques par matière, cinq exercices corrigés chacune : latin (fonctions et imparfait passif, L1a/L1b) et grec ancien (sujet/objet et participe, L1a). Total 20 exercices, dont les deux applications des fiches de synthèse reprises sans modification, 18 nouveaux. Les quatre fiches restent intactes, liens réciproques et catalogue L’1 seuls ; aucune attribution à L2. Exercices originaux non officiels, rattachés aux compétences épreuves 2026 déjà référencées dans les fiches ; grammaires Allen–Greenough et Goodell pour contrôle.
