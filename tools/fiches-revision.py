@@ -250,6 +250,10 @@ for _s in ('s3','s1a','s1a-s2a'):
 for _s in ('s2a','s4','s5','s4-s5'):
     BANQUES_EXERCICES[_s,'maths']=_TC; BANQUES_EXERCICES[_s,'physique']=_PC; BANQUES_EXERCICES[_s,'svt']=_SVT
 BANQUES_EXERCICES['s1a','svt']=_SVT; BANQUES_EXERCICES['s1a-s2a','svt']=_SVT
+# Application ciblée : arbre généalogique et probabilités (fiche S2/S2A/S4/S5/L2).
+# Copier les listes pour ne pas modifier la banque S1 partagée.
+for _s in ('s2a','s1a-s2a','s4','s5','s4-s5'):
+    BANQUES_EXERCICES[_s,'svt']=BANQUES_EXERCICES[_s,'svt']+['svt-arbre-genealogique-probabilites']
 for _s in ('stidd','t1-t2','f6'):
     BANQUES_EXERCICES[_s,'maths']=_TC[:6]+['maths-tc-ch09','maths-s1-espace']
 BANQUES_EXERCICES['stidd','physique']=['pc-s2-ch03','pc-s2-ch05','pc-s2-ch08','pc-s2-ch09','pc-s2-ch11']
