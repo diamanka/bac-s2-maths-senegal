@@ -890,27 +890,35 @@
     "la",
     "lar"
    ],
-   "portee": "Séries L (L1, L2, LA, LAR). Compétences attestées par les sujets de bac L ; exemples originaux.",
+   "portee": "Terminale L : ajustement linéaire au programme et au bac L 2025 (L1a, L1b, L’1, L2, LA). Fiche également accessible en L-AR comme approfondissement ; l’alignement sur le programme spécifique L-AR n’est pas établi. Exemples originaux.",
    "sections": [
     {
      "titre": "Nuage de points et point moyen",
      "paragraphes": [
       "Un nuage de points M(x ; y) représente une série statistique à deux variables. Le point moyen G a pour coordonnées (x̄ ; ȳ), où x̄ et ȳ sont les moyennes des deux séries. Si le nuage est allongé le long d’une droite, on peut chercher un ajustement affine.",
-      "Le point moyen appartient toujours à la droite de régression : c’est un contrôle utile après le calcul."
+      "Lorsque les valeurs de x ne sont pas toutes identiques, le point moyen appartient à la droite de régression de Y en X. C’est un contrôle utile après le calcul."
      ]
     },
     {
      "titre": "Droite de régression de Y en X",
      "paragraphes": [
       "La droite des moindres carrés est y = ax + b, avec a = Σ(xᵢ − x̄)(yᵢ − ȳ) / Σ(xᵢ − x̄)² et b = ȳ − a·x̄. Le signe de a donne le sens de la liaison.",
-      "Pour interpréter, on dit que la droite ajuste le nuage au sens des moindres carrés ; on ne démontre pas la formule au bac, on l’applique avec les totaux du tableau."
+      "Pour appliquer la méthode, note Sxx = Σ(xᵢ − x̄)², Sxy = Σ(xᵢ − x̄)(yᵢ − ȳ) et Syy = Σ(yᵢ − ȳ)². Vérifie que Sxx > 0, puis calcule a = Sxy/Sxx et b = ȳ − a × x̄. La droite minimise la somme des carrés des écarts verticaux entre les valeurs observées et les valeurs estimées. La régression de X en Y n’est généralement pas l’inverse de celle de Y en X.",
+      "Exemple travaillé : x = 1, 2, 3 et y = 2, 5, 5. Les moyennes sont x̄ = 2 et ȳ = 4. Le tableau donne Sxx = 2, Sxy = 3 et Syy = 6. Ainsi a = 1,5, b = 1 et ŷ = 1,5x + 1. Contrôle : pour x = 2, ŷ = 4. Pour x = 2,5, ŷ = 4,75. La prédiction n’est pas une observation réelle."
      ]
     },
     {
      "titre": "Coefficient de corrélation et prévision",
      "paragraphes": [
-      "Le coefficient de corrélation r = Σ(xᵢ − x̄)(yᵢ − ȳ) / √(Σ(xᵢ − x̄)² · Σ(yᵢ − ȳ)²) est compris entre −1 et 1. Plus |r| est proche de 1, plus la liaison linéaire est forte.",
-      "Une prévision se fait en remplaçant x par la valeur voulue dans y = ax + b. Elle est fiable à l’intérieur des valeurs observées ; prolonger la droite au-delà est une extrapolation, à présenter avec prudence."
+      "Si Sxx et Syy sont strictement positifs, r = Sxy/√(Sxx × Syy) est compris entre −1 et 1. Plus |r| est proche de 1, plus la liaison linéaire est forte. Dans l’exemple, r = 3/√12 ≈ 0,87. Si l’une des variables est constante, r n’est pas défini. Un r proche de 0 indique seulement une faible liaison linéaire, pas nécessairement l’absence de toute relation.",
+      "Une prévision se fait en remplaçant x par la valeur voulue dans y = ax + b. Une interpolation (dans l’intervalle observé) est généralement moins risquée qu’une extrapolation (en dehors), sans garantie de fiabilité. Examine le nuage, la qualité de l’ajustement et la stabilité du phénomène. Une corrélation seule ne prouve pas une causalité."
+     ]
+    },
+    {
+     "titre": "Méthode au bac et erreurs fréquentes",
+     "paragraphes": [
+      "1. Identifie la variable explicative x et la variable à prévoir y ; indique les unités. 2. Calcule les moyennes et les trois sommes centrées. 3. Calcule a et b sans arrondis prématurés. 4. Vérifie G, puis r si les deux variances sont non nulles. 5. Remplace x par la valeur demandée et interprète avec l’unité de y.",
+      "Ne confonds pas Sxy avec Σxᵢyᵢ, ni le coefficient de corrélation avec la pente. Ne permute pas les variables, et distingue estimation d’une valeur réellement mesurée. Si une consigne impose un arrondi par défaut, respecte-la seulement à la précision requise."
      ]
     }
    ],
@@ -918,24 +926,67 @@
    "reponse": "a) x̄ = 2,5 et ȳ = 5,5. b) Σ(xᵢ − x̄)(yᵢ − ȳ) = 8 et Σ(xᵢ − x̄)² = 5, donc a = 1,6 ; b = 5,5 − 1,6 × 2,5 = 1,5 : y = 1,6x + 1,5. c) Pour x = 5, y = 9,5. d) Σ(yᵢ − ȳ)² = 13, donc r = 8/√65 ≈ 0,99 : la liaison linéaire est très forte et positive.",
    "revision": {
     "prerequis": "Moyennes, sommes de produits, racine carrée, résolution d’une équation du premier degré.",
-    "au_bac": "Remplissez le tableau des écarts (xᵢ − x̄) et (yᵢ − ȳ) avant de calculer a, puis vérifiez que la droite passe par le point moyen.",
+    "au_bac": "Le programme Terminale L (statistique, p. 97) prévoit l’ajustement linéaire. L’exercice 2 du bac L 2025 demande d’estimer un chiffre d’affaires à partir du nombre de points de vente. Calculez les écarts et vérifiez le point moyen.",
     "verifier": "Pourquoi la droite de régression passe-t-elle par le point moyen (2,5 ; 5,5) dans l’exercice ?",
     "explication": "Par construction b = ȳ − a·x̄, donc a·x̄ + b = ȳ : en x̄ = 2,5, la droite vaut 1,6 × 2,5 + 1,5 = 5,5."
    },
    "references": [
     {
-     "titre": "Office du baccalauréat · Programme de mathématiques (séries L)",
-     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf"
+     "titre": "Office du baccalauréat · Programme de mathématiques Terminale L, statistique, page 97",
+     "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Maths-LS.pdf#page=5"
     },
     {
-     "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe",
+     "titre": "Office du baccalauréat · Bac L 2025, exercice 2, 2025GL22NA0128 (L1a, L1b, L’1, L2, LA)",
+     "url": "https://officedubac.sn/wp-content/uploads/2025/07/MATHS-L.pdf#page=2"
+    },
+    {
+     "titre": "Office du baccalauréat · Maths L-AR 2024, session normale, 1er groupe (statistique à une variable, prolongement distinct)",
      "url": "https://officedubac.sn/wp-content/uploads/2024/07/maths-l-ar-1er-gr.pdf"
     },
     {
-     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe",
+     "titre": "Office du baccalauréat · Maths L-AR 2025, session normale, 1er groupe (probabilités, prolongement distinct)",
      "url": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf"
     }
-   ]
+   ],
+   "figure": {
+    "type": "tableau",
+    "titre": "Tableau des écarts centrés de l’exemple",
+    "entetes": [
+     "xᵢ − x̄",
+     "yᵢ − ȳ",
+     "Produit",
+     "(xᵢ − x̄)²"
+    ],
+    "lignes": [
+     [
+      "−1",
+      "−2",
+      "2",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "Somme : 0",
+      "Somme : 0",
+      "3",
+      "2"
+     ]
+    ],
+    "legende": "La somme des carrés des écarts de y vaut 4 + 1 + 1 = 6."
+   },
+   "banque_exercices": "exercices/maths-l-ajustement-lineaire.html",
+   "libelle_banque": "S’entraîner : 6 exercices corrigés (L’1, L2, LA)"
   },
   {
    "id": "l-inequations-polynomes",
