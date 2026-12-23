@@ -1489,6 +1489,26 @@ def main():
         if e.get('documents'):
             e['documents'] = [d for d in e['documents'] if d.get('href') not in retraits_anglais]
     retraits.update(retraits_anglais)
+    # SVT 2021 normal : le corrigé PDF de même code peut être retrouvé
+    # automatiquement pendant la collecte. Les deux versions PDF inversent
+    # les pressions systolique/diastolique p. 3 ; conserver la réécriture
+    # pédagogique en premier, et les versions originales en complément.
+    corrige_svt_2021 = 'documents-externes/svt-s2-s2a-s4-s5-2021-g1-corrige.pdf'
+    redige_svt_2021 = 'corrections/svt-s2-2021-g1-redige.html'
+    for (serie, matiere), entries in records.items():
+        if matiere != 'svt': continue
+        for e in entries:
+            if (e.get('s'), e['y'], e['g'], e.get('code')) != ('svt/s2/2021_g1_sujet.html', 2021, 1, '21G28NA0154'):
+                continue
+            assert Path(redige_svt_2021).is_file()
+            assert e.get('cl') in (None, redige_svt_2021), (serie, e)
+            e['cl'] = redige_svt_2021
+            if e.get('c') == corrige_svt_2021:
+                assert hashlib.sha256(Path(corrige_svt_2021).read_bytes()).hexdigest() == 'b5328fd469801476e68cf853ebf6b7eb6f14d31b5a29c24c98faa6e389f30d93'
+                doc = {'href':corrige_svt_2021, 'label':'Autre version du corrigé d’origine (PDF, 6 pages ; même inversion p. 3)'}
+                if doc not in e.setdefault('documents', []): e['documents'].append(doc)
+                for k in ('c','cn','document_en_premier','aide'):
+                    e.pop(k, None)
     revision = runpy.run_path('tools/fiches-revision.py')
     fiches = revision['charger']()
     def retirer_carte_anglais_2021_redondante():
