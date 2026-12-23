@@ -265,7 +265,7 @@ BANQUES_EXERCICES['f6','chimie']=['pc-s2-ch09','pc-s2-ch10','pc-s2-ch11','pc-s2-
 BANQUES_EXERCICES['steg','maths']=[f'maths-l1l2-ch{i:02}' for i in range(1,6)]
 BANQUES_EXERCICES['steg','economie']=[f'economie-l2-ch{i:02}' for i in range(1,6)]
 BANQUES_EXERCICES['steg','espagnol']=['espagnol-theme-01','espagnol-theme-02']
-BANQUES_EXERCICES['la','maths']=[f'maths-l1l2-ch{i:02}' for i in range(1,7)]+['maths-l-integrales-aires','maths-l-ajustement-lineaire','maths-l-fonctions-composees']
+BANQUES_EXERCICES['la','maths']=[f'maths-l1l2-ch{i:02}' for i in range(1,7)]+['maths-l-integrales-aires','maths-l-ajustement-lineaire','maths-l-fonctions-composees','maths-l-systemes-equations']
 for _lang in ('allemand','espagnol','portugais','arabe','italien','russe'):
     for _s in ('l1','l2'):
         BANQUES_EXERCICES[_s,_lang]=[_lang+'-theme-01',_lang+'-theme-02']
@@ -285,6 +285,7 @@ def _titres_exercices():
     titres.setdefault('maths-l-integrales-aires', 'Chapitre 7 : Primitives, intégrales et aires (6 exercices)')
     titres.setdefault('maths-l-ajustement-lineaire', 'Chapitre 8 : Ajustement linéaire et prévisions (6 exercices)')
     titres.setdefault('maths-l-fonctions-composees', 'Chapitre 9 : Fonctions composées (6 exercices)')
+    titres.setdefault('maths-l-systemes-equations', 'Chapitre 10 : Systèmes d’équations (6 exercices)')
     titres.setdefault('francais-commentaire-suivi', 'Thème 5 : Le commentaire suivi (5 sujets types)')
     return titres
 def cartes_exercices(p,mat,url):
