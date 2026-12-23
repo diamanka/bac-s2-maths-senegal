@@ -69,51 +69,197 @@
       "id": "s-titrage-equivalence-acido-basique",
       "discipline": "Chimie",
       "titre": "Titrage acido-basique : repérer l’équivalence et calculer une concentration",
-      "objectif": "Relier les quantités de matière à l’équivalence d’un titrage acido-basique, calculer une concentration inconnue et choisir un indicateur adapté.",
+      "objectif": "Interpréter une courbe de titrage acido-basique, distinguer équivalence et demi-équivalence, retrouver une concentration et choisir un indicateur coloré.",
       "series": [
         "s1",
         "s2",
-      "s3",
-      "s1a-s2a"
+        "s3",
+        "s1a-s2a",
+        "s4-s5",
+        "s4",
+        "s5"
       ],
-      "portee": "Séries S (sciences physiques : chimie). Exemples originaux.",
+      "portee": "Terminale scientifique : chimie C6 (acide fort–base forte) et C8 (dosage d’un acide ou d’une base faible), séries S1, S2 et parcours scientifiques communs indiqués. Données et courbes fictives, à étudier sur papier.",
       "sections": [
         {
-          "titre": "Réaction de titrage et équivalence",
+          "titre": "Réaction support et équivalence",
           "paragraphes": [
-            "Lors du dosage d’un acide fort par une base forte, la réaction est H₃O⁺ + HO⁻ → 2 H₂O. À l’équivalence, les réactifs ont été introduits dans les proportions stœchiométriques : il ne reste ni acide ni base en excès.",
-            "Pour un monoacide et une monobase réagissant 1 pour 1, cette condition s’écrit Cₐ·Vₐ = C_b·V_b. Les volumes doivent être exprimés dans la même unité, par exemple en litres."
+            "Le titrage sert à déterminer une quantité de matière ou une concentration à partir d’une réaction rapide et considérée comme totale, de stœchiométrie connue. Pour un acide fort et une base forte, le bilan ionique est H₃O⁺ + HO⁻ → 2 H₂O. Le réactif titré est celui dont on cherche la quantité initiale ; le titrant est celui dont la concentration est connue.",
+            "À l’équivalence, les quantités introduites sont dans les proportions des coefficients. Pour a A + b B → produits, n(A)/a = n(B)/b à l’équivalence. Si la réaction est 1:1, on obtient Cₐ·Vₐ = C_b·V_E. Avant l’équivalence, le réactif titré est encore en excès ; après, c’est le titrant qui est en excès. Attention : équivalence ne veut pas forcément dire pH neutre."
           ]
         },
         {
-          "titre": "Repérer l’équivalence",
+          "titre": "Lire le volume équivalent sur une courbe",
           "paragraphes": [
-            "Le pH-mètre montre un saut de pH brusque autour de l’équivalence. Pour un acide fort titré par une base forte, le pH à l’équivalence vaut 7 à 25 °C : la solution finale ne contient que des ions spectateurs et de l’eau.",
-            "Un indicateur coloré convient si sa zone de virage contient le pH à l’équivalence. La courbe de titrage permet aussi de lire le volume équivalent au point d’inflexion."
+            "Une courbe pH = f(V) place le volume de titrant en abscisse et le pH en ordonnée. Quand on ajoute une base à un acide, la courbe monte ; dans le sens inverse, elle descend. Repérer le saut de pH, puis le point d’inflexion au voisinage de l’équivalence (variation maximale du pH par mL ajouté). Si un graphique dérivé est fourni, V_E se lit à l’extremum de dpH/dV. La méthode graphique des tangentes parallèles est une autre manière de repérer le centre du saut.",
+            "Lire V_E en abscisse et pH_E en ordonnée. Dans l’exemple graphique, les deux réactions sont 1:1 et la même quantité d’acide est étudiée : V_E = 16,0 mL dans les deux cas, malgré des pH initiaux et des pH_E différents."
           ]
         },
         {
-          "titre": "Calculer une concentration inconnue",
+          "titre": "Comprendre le pH à l’équivalence et à la demi-équivalence",
           "paragraphes": [
-            "On mesure le volume versé à l’équivalence, V_eq, puis on applique Cₐ = C_b·V_eq / Vₐ. La précision dépend de la lecture du volume : on fait souvent deux titrages concordants avant de retenir la moyenne.",
-            "Le résultat doit être présenté avec son unité mol·L⁻¹ et un nombre de chiffres significatifs cohérent avec les données."
+            "À 25 °C, un acide fort titré par une base forte donne pH_E = 7 pour le modèle scolaire où seuls des ions spectateurs restent en solution. Pour un acide faible AH titré par HO⁻, le bilan est AH + HO⁻ → A⁻ + H₂O : l’ion A⁻ peut réagir avec l’eau et le pH_E est supérieur à 7. Pour une base faible titrée par un acide fort, l’acide conjugué rend généralement le pH_E inférieur à 7.",
+            "À la demi-équivalence, V = V_E/2 : dans le titrage d’un monoacide faible par une base forte, on a approximativement autant de AH que de A⁻ ; donc pH ≈ pKₐ du couple AH/A⁻. Cette lecture permet de retrouver pKₐ. Pour une base faible titrée par un acide fort, la relation est la même pour le couple acide/base conjugués à la demi-équivalence. Ne pas appliquer la relation pH = pKₐ à un dosage fort/fort."
+          ]
+        },
+        {
+          "titre": "Calculer une concentration et choisir un indicateur",
+          "paragraphes": [
+            "Écrire d’abord le bilan, relever les coefficients et isoler la grandeur inconnue. Pour un titrage 1:1, Cₐ = C_b·V_E/Vₐ. Dans le rapport V_E/Vₐ, les deux volumes peuvent être en mL ; pour calculer n = C·V en mol, V doit être en litres. Vérifier la cohérence de l’unité et des chiffres significatifs.",
+            "Un indicateur coloré est adapté si sa zone de virage se trouve dans le saut de pH, suffisamment près de l’équivalence pour limiter l’écart de volume. Le bleu de bromothymol (environ 6,0–7,6) convient souvent à un titrage fort/fort à 25 °C ; pour un acide faible et une base forte, comparer la zone de virage des indicateurs à la courbe. Il n’existe pas un choix universel indépendant de la courbe et des concentrations."
           ]
         }
       ],
       "exercice": "On titre 20,0 mL d’une solution d’acide chlorhydrique de concentration inconnue par une solution d’hydroxyde de sodium de concentration 0,10 mol·L⁻¹. L’équivalence est atteinte pour un volume de 16,0 mL de base. a) Écrire l’équation de la réaction. b) Calculer la concentration de l’acide. c) Donner le pH à l’équivalence et un indicateur adapté.",
-      "reponse": "a) H₃O⁺ + HO⁻ → 2 H₂O (l’acide chlorhydrique est fort et totalement dissocié). b) Cₐ = C_b·V_eq / Vₐ = 0,10 × 16,0 / 20,0 = 0,080 mol·L⁻¹. c) Le pH à l’équivalence vaut 7 ; un indicateur dont la zone de virage contient 7, comme le bleu de bromothymol (zone 6,0 à 7,6), convient.",
+      "reponse": "a) H₃O⁺ + HO⁻ → 2 H₂O (l’acide chlorhydrique est fort et totalement dissocié). b) Cₐ = C_b·V_eq / Vₐ = 0,10 × 16,0 / 20,0 = 0,080 mol·L⁻¹. c) À 25 °C, le pH à l’équivalence vaut 7 ; un indicateur dont la zone de virage contient 7, comme le bleu de bromothymol (zone 6,0 à 7,6), convient.",
       "revision": {
-        "prerequis": "Concentration molaire, équation de réaction acido-basique, stœchiométrie.",
-        "au_bac": "Écrivez l’équation avant la relation d’équivalence, convertissez les mL en L et conservez les chiffres significatifs des données.",
-        "verifier": "Pourquoi le pH à l’équivalence vaut-il 7 pour l’acide chlorhydrique titré par la soude ?",
-        "explication": "À l’équivalence, il ne reste ni ions H₃O⁺ ni ions HO⁻ en excès : la solution ne contient que du chlorure de sodium et de l’eau, qui est neutre."
+        "prerequis": "Concentration molaire, équations acido-basiques, stœchiométrie, pH et pKₐ.",
+        "au_bac": "2024 S1, exercice 2 (dosage, équivalence et pKₐ) ; 2024 S2, exercice 2 (lecture de la courbe, équivalence, demi-équivalence, concentration et pKₐ). Commencer par le bilan réactionnel.",
+        "verifier": "Sur la courbe de l’acide faible, V_E = 16 mL. À quel volume lit-on pKₐ ? Pourquoi le pH_E n’est-il pas 7 ?",
+        "explication": "À V_E/2 = 8,0 mL, le pH lu est environ 4,75, proche du pKₐ. À l’équivalence, la base conjuguée A⁻ est présente ; son hydrolyse rend la solution basique (pH_E ≈ 8,70 dans le graphique)."
       },
       "references": [
         {
-          "titre": "Site Annales Bac Sénégal",
-          "url": "https://diamanka.github.io/bac-s2-maths-senegal/"
+          "titre": "Office du Bac : programme de Terminale S, chimie C6 (fort/fort)",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Sciences-Physiques_Tle_LS.pdf#page=68"
+        },
+        {
+          "titre": "Office du Bac : programme de Terminale S, chimie C8 (dosages)",
+          "url": "https://officedubac.sn/wp-content/uploads/2026/01/Programme_Sciences-Physiques_Tle_LS.pdf#page=72"
+        },
+        {
+          "titre": "Bac S1, S1A, S3 2024, 1er groupe, exercice 2 (2024GS18NA0123)",
+          "url": "https://diamanka.github.io/bac-s2-maths-senegal/physique/s1/2024_g1_sujet.pdf#page=2"
+        },
+        {
+          "titre": "Bac S2, S2A, S4, S5 2024, 1er groupe, exercice 2 (2024GS27NA0133)",
+          "url": "https://diamanka.github.io/bac-s2-maths-senegal/physique/s2/2024_g1_sujet.pdf#page=2"
         }
-      ]
+      ],
+      "banque_exercices": "exercices/pc-s2-ch11.html",
+      "libelle_banque": "S’entraîner : 10 exercices corrigés (nos 4, 5, 8 et 9 consacrés aux dosages)",
+      "figure": {
+        "type": "graphe",
+        "titre": "Deux courbes théoriques à comparer",
+        "abscisse": "Volume de base ajouté (mL)",
+        "ordonnee": "pH",
+        "nom": "Acide fort",
+        "points": [
+          [
+            0,
+            1.1
+          ],
+          [
+            4,
+            1.3
+          ],
+          [
+            8,
+            1.54
+          ],
+          [
+            12,
+            1.9
+          ],
+          [
+            15,
+            2.54
+          ],
+          [
+            15.9,
+            3.56
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            16.1,
+            10.44
+          ],
+          [
+            17,
+            11.43
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            24,
+            12.26
+          ]
+        ],
+        "comparaison": {
+          "nom": "Acide faible (pKₐ ≈ 4,74)",
+          "points": [
+            [
+              0,
+              2.92
+            ],
+            [
+              4,
+              4.27
+            ],
+            [
+              8,
+              4.75
+            ],
+            [
+              12,
+              5.22
+            ],
+            [
+              15,
+              5.92
+            ],
+            [
+              15.9,
+              6.95
+            ],
+            [
+              16,
+              8.7
+            ],
+            [
+              16.1,
+              10.44
+            ],
+            [
+              17,
+              11.43
+            ],
+            [
+              20,
+              12
+            ],
+            [
+              24,
+              12.26
+            ]
+          ]
+        },
+        "graduations_x": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24
+        ],
+        "graduations_y": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14
+        ],
+        "legende": "Données théoriques arrondies à 25 °C, mêmes quantités initiales (1,60 mmol d’acide dans 20,0 mL) et titrant 1:1, sans protocole pratique. Les deux sauts sont proches de 16,0 mL ; pH_E = 7,00 (fort) ou 8,70 (faible). Sur la courbe faible, pH ≈ 4,75 à 8,0 mL : c’est la demi-équivalence."
+      }
     },
 {
    "titre": "Concentration et dilution : interpréter les données d’un énoncé",
