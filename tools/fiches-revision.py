@@ -244,6 +244,9 @@ _LIT={'francais':[f'francais-theme-{i:02}' for i in range(1,5)],
  'anglais':['anglais-th1-3','anglais-th4-6'],
  'histoire-geographie':[f'histoire-p{i}' for i in range(1,4)]+[f'geo-p{i}' for i in range(1,4)]}
 BANQUES_EXERCICES={}
+# Méthodes du sujet commun HG L-S 2026 ; S2A attestée, pas S1A.
+for _s in ('s1','s2','l1','l2','la','s2a','s1a-s2a','s4','s5','s4-s5'):
+    BANQUES_EXERCICES[_s,'histoire-geographie']=_LIT['histoire-geographie']+['geo-methodes-donnees']
 for _s in ('s1','s2','l1','l2'):
     BANQUES_EXERCICES[_s,'francais']=_LIT['francais']+['francais-commentaire-suivi']
 for _s in ('s3','s1a','s1a-s2a'):
@@ -303,6 +306,8 @@ def cartes_exercices(p,mat,url):
         # on libelle « sujets types communs », jamais « même sujet/programme ».
         libelle=('<small style="display:block">Sujets types communs</small>'
                  if mi in _LIT and serie in ('s1a','s2a','s1a-s2a') else '')
+        if f=='geo-methodes-donnees' and serie=='s1a-s2a':
+            libelle='<small style="display:block">S2A : épreuve commune attestée</small>'
         cards.append(f'<article class="ex-card"><h3><a href="{escape(cible)}">'
           f'{escape(titres.get(f,f))}</a></h3>{libelle}</article>')
     return '<div class="ex-grid">'+''.join(cards)+'</div>' if cards else ''
