@@ -322,9 +322,8 @@ def entrainement(p,mat,fiches,url):
     cards=[]
     mi=ALIASES.get(m,m)
     banque=cartes_exercices(p,mat,url)
-    if banque:
-        extra=carte_banque_weber(p,mat,url)
-        return banque[:-6]+extra+'</div>' if extra else banque
+    extra=carte_banque_weber(p,mat,url)
+    if banque and not extra:return banque
     for i,f in enumerate(fiches.get(b,()),1):
         if not visible(p,m,f): continue
         fiche=url(p,f'fiches/revision/{b}/fiche-{i}.html')
@@ -332,8 +331,8 @@ def entrainement(p,mat,fiches,url):
 <h3>{escape(f['titre'])}</h3><p>{escape(f['exercice'])}</p>
 <details><summary>Voir le corrigé</summary><p>{escape(f['reponse'])}</p></details>
 <p><a href="{escape(fiche)}">Revoir la fiche</a></p></article>""")
-    extra=carte_banque_weber(p,mat,url)
     if extra:cards.append(extra)
+    if banque:return banque[:-6]+''.join(cards)+'</div>'
     assert cards, (p,mat)
     return '<div class="ex-grid">'+''.join(cards)+'</div>'
 
