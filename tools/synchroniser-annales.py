@@ -718,6 +718,23 @@ def main():
             assert (exact[0]['y'], exact[0]['g']) == (2016, 1)
             for k, v in web_2016.items():
                 if not exact[0].get(k): exact[0][k] = v
+    # Copie web intégrale consultable, 2009, groupe 1 de remplacement : code imprimé vérifié.
+    # Ne pas confondre avec 09 G 19-20 A 01 (session normale) ni étendre à S1A.
+    hg_web_2009 = dict(y=2009, g=3, s='histoire-geographie/l1/2009_rempl_sujet-source-web.html',
+                       code='09 G 19-20 A R', aide='Copie web consultable · 4 pages · code vérifié',
+                       cl='corrections/histoire-geographie-l-s-2009-remplacement-redige.html')
+    assert '09 G 19-20 A R' in read(hg_web_2009['s'])
+    assert '<meta name="code-epreuve" content="09G19-20AR">' in read(hg_web_2009['cl'])
+    for serie in ('s1', 's2', 's2a', 'l1', 'l2', 'la', 's4', 's5', 's4-s5'):
+        entries = records[serie, 'histoire-geographie']
+        exact = [e for e in entries if re.sub(r'\s+', '', e.get('code', '')) == '09G19-20AR' or e.get('s') == hg_web_2009['s']]
+        assert len(exact) <= 1, (serie, '09G19-20AR')
+        if not exact:
+            entries.append(dict(hg_web_2009))
+        else:
+            assert (exact[0]['y'], exact[0]['g']) == (2009, 3)
+            for k, v in hg_web_2009.items():
+                if not exact[0].get(k): exact[0][k] = v
     # Quatre cahiers vérifiés sur le code imprimé et sur les pages du scan.
     # Jamais de rapprochement à partir de la seule année ou du seul groupe.
     scan_corriges = {}

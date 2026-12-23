@@ -2168,3 +2168,8 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 - Raccorder les deux fiches existantes `geo-comparer-deux-croissances` et `geo-estimer-population-taux` via leur source JSON et les cartes du catalogue ; S1/S2/L’1/L2 prioritaires, LA et séries attestées via générateur (page S1A–S2A précisant S2A). Préserver les 3 banques géographiques existantes et tous les sujets/corrigés/PDF d’annales. Aucun contenu de sujet officiel reproduit.
 
 - Contrôle public : les quatre parcours prioritaires et S2A/S4/S5/S4–S5 ont bien le nouveau lien. L’ancienne page combinée S1A–S2A redirige désormais au choix de série ; S2A séparée confirmée. LA utilise un panneau statique différent, auquel ajouter directement une carte vers les 5 sujets et les deux fiches, sans supprimer son exercice d’interprétation existant.
+
+
+### 23 décembre 2026 — Dot, 22 h 25 (Paris) : histoire-géographie L–S 2009, remplacement
+- Copie web intégrale de quatre pages consultable sans compte (Scribd, titre automatique erroné « 2024 », en-tête et pages imprimés 09 G 19-20 A R contrôlés ; source secondaire, pas de téléchargement séparé). Référence locale et corrigé pédagogique original des quatre sujets, dont calculs démographiques et diagramme exact. Coquille du total 60–64 ans identifiée par somme des deux sexes (163 535), effectifs 10 852 147 vérifiés ; taux variable et incertitudes du document 3 signalés.
+- Rattacher à S1/S2/L’1/L2/LA et S2A/S4/S5/S4–S5 par le générateur, sans S1A ni S3 ; session normale 09 G 19-20 A 01 intacte. 69 lacunes prioritaires inchangées (session supplémentaire) ; index 620 corrigés dont 489 non vérifiés. Ne pas prétendre avoir rapatrié le PDF. Contrôler en ligne après Pages.
