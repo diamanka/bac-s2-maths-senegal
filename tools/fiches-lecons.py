@@ -36,6 +36,9 @@ def charger():
                 if f.get('revision'):
                     rev=f['revision']
                     for key in ('prerequis','au_bac','verifier','explication'):texte(rev[key])
+                if f.get('banque_exercices'):
+                    assert re.fullmatch(r'exercices/[a-z0-9-]+\.html',f['banque_exercices']),ident
+                    assert Path(f['banque_exercices']).is_file(),ident
                 if f.get('figure'):figure(f['figure'])
         result.update(data)
     return result
@@ -363,6 +366,8 @@ def corps(p,f,url):
         details+=f'<section class="lc-section" id="partie-{i}"><h2>{texte(section["titre"])}</h2>{paragraphs}</section>'
         if i==2 and illustration:details+=illustration
     details+='<section class="lc-section" id="entrainement"><h2>À vous de jouer</h2>'+f'<p>{texte(f["exercice"])}</p><details><summary>Voir le corrigé</summary><p>{texte(f["reponse"])}</p></details></section>'
+    if f.get('banque_exercices'):
+        details+=f'<p><a href="{escape(url(p,f["banque_exercices"]))}">S’entraîner : 5 sujets types corrigés</a></p>'
     if revision:
         details+=('<section class="lc-section lc-auto"><h2>Vérifiez que vous avez compris</h2><p>'
                  +texte(revision['verifier'])+'</p><details><summary>Vérifier ma réponse</summary><p>'

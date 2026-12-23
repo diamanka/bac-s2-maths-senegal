@@ -296,12 +296,35 @@ def cartes_exercices(p,mat,url):
           f'{escape(titres.get(f,f))}</a></h3>{libelle}</article>')
     return '<div class="ex-grid">'+''.join(cards)+'</div>' if cards else ''
 
+def lien_banque_weber(p,mat,url):
+    # Le commentaire de philosophie S 2026 inclut ces séries ; pas les séries L.
+    serie=serie_page(p)
+    if ALIASES.get(mat,mat)!='philosophie' or serie not in ('s1','s2','s3','s1a','s2a','s1a-s2a','s4','s5','s4-s5'):
+        return ''
+    chemin='exercices/philo-art-science-weber.html'
+    if not Path(chemin).is_file():return ''
+    origine=urlencode({'de':serie,'depuis':Path(p).as_posix()})
+    return escape(url(p,chemin)+'?'+origine)
+
+def carte_banque_weber(p,mat,url):
+    lien=lien_banque_weber(p,mat,url)
+    return (f'<article class="ex-card"><h3><a href="{lien}">Art et science : 5 sujets types corrigés</a></h3></article>' if lien else '')
+
+def ajouter_banque_weber_historique(h,p,mat,url):
+    lien=lien_banque_weber(p,mat,url)
+    if not lien or 'philo-art-science-weber.html' in h:return h
+    # Les pages natives S1/S2 conservent leurs quatre banques d’origine.
+    motif=r'(<li><a href="[^"]*philo-domaine-04\.html"[^>]*>.*?</a>\s*<small>[^<]*</small></li>)'
+    return re.sub(motif,lambda m:m[0]+f'<li><a href="{lien}">Art et science : 5 sujets types corrigés</a> <small>5 sujets types</small></li>',h,count=1,flags=re.S)
+
 def entrainement(p,mat,fiches,url):
     m=vue(p,mat); b=base_de(m)
     cards=[]
     mi=ALIASES.get(m,m)
     banque=cartes_exercices(p,mat,url)
-    if banque:return banque
+    if banque:
+        extra=carte_banque_weber(p,mat,url)
+        return banque[:-6]+extra+'</div>' if extra else banque
     for i,f in enumerate(fiches.get(b,()),1):
         if not visible(p,m,f): continue
         fiche=url(p,f'fiches/revision/{b}/fiche-{i}.html')
@@ -309,13 +332,15 @@ def entrainement(p,mat,fiches,url):
 <h3>{escape(f['titre'])}</h3><p>{escape(f['exercice'])}</p>
 <details><summary>Voir le corrigé</summary><p>{escape(f['reponse'])}</p></details>
 <p><a href="{escape(fiche)}">Revoir la fiche</a></p></article>""")
+    extra=carte_banque_weber(p,mat,url)
+    if extra:cards.append(extra)
     assert cards, (p,mat)
     return '<div class="ex-grid">'+''.join(cards)+'</div>'
 
 def habiller_exercices(h,p,mat,fiches,url):
     debut='<!-- Début style des exercices -->'
     fin='<!-- Fin style des exercices -->'
-    if debut in h:return re.sub(r'exercices-ui\.css\?v=\d+','exercices-ui.css?v=2',h)
+    if debut in h:return ajouter_banque_weber_historique(re.sub(r'exercices-ui\.css\?v=\d+','exercices-ui.css?v=2',h),p,mat,url)
     style=f'<link rel="stylesheet" href="{escape(url(p,"exercices-ui.css?v=2"))}">'
     h=re.sub(r'<body(?: class="matiere-modele")?>',lambda m:debut+style+fin+m[0],h,count=1)
     if 'data-revision-mode="exercices"' in h:
@@ -331,7 +356,7 @@ def habiller_exercices(h,p,mat,fiches,url):
             bloc=m[0][m[0].index('</p>')+4:]
             bloc=re.sub(r'<small>\((\d+)\)</small>',lambda q:'<small>'+q[1]+(' exercice' if q[1]=='1' else ' exercices')+'</small>',bloc)
             return '<div class="exercices-ui">'+entete_exercices()+bloc+'</div>'
-        return re.sub(historique,enrichir,h,count=1,flags=re.S)
+        return ajouter_banque_weber_historique(re.sub(historique,enrichir,h,count=1,flags=re.S),p,mat,url)
     bouton=re.search(r'<button[^>]*id="(?P<base>pt|bt)-fic"[^>]*>.*?</button>',h)
     if bouton:
         base=bouton['base']
