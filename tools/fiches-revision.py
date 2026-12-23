@@ -266,6 +266,8 @@ for _lang in ('allemand','espagnol','portugais','arabe','italien','russe'):
 for _s in ('l1','l2'):
     for _lang in ('allemand','portugais','italien','russe'):
         BANQUES_EXERCICES[_s,_lang].append(_lang+'-theme-03')
+for _lang in ('latin','grec'):
+    BANQUES_EXERCICES['l1',_lang]=[_lang+'-theme-01',_lang+'-theme-02']
 def _titres_exercices():
     titres={}
     ip=Path('exercices/index.html')
@@ -539,6 +541,9 @@ a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-off
             source=f'<p class="rev-note">{a(q,f["source"],f.get("source_label","Source"))}</p>' if f.get('source') else ''
             encadre=(f'<aside class="lc-discipline" style="margin:1.2rem 0;padding:.5rem .8rem;border:1px solid currentColor;border-radius:.5rem;display:inline-block">Discipline : <b>{escape(f["discipline"])}</b></aside>') if f.get('discipline') else ''
             article=f'<article class="ch rev-sheet"><h2>L’essentiel</h2><ul class="rev-list">{points}</ul><h2>À vous de jouer</h2><p>{escape(f["exercice"])}</p><details><summary>Voir le corrigé de l’exercice</summary><p>{escape(f["reponse"])}</p></details>{source}{encadre}</article>'
+            if m in ('latin','grec') and i==1:
+                destination=f'exercices/{m}-theme-01.html'
+                article += '<p>'+a(q,destination,'S’entraîner : 5 exercices corrigés')+'</p>'
             back=f'<p><a class="back" href="./">← Fiches de {escape(txt)}</a></p><p class="rev-note">Fiche de travail non officielle.</p>'
             write(q,page(q,f['titre'],f'Fiche de révision · {txt}',style+back+article))
     if pages:
