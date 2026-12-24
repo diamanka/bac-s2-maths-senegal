@@ -6,6 +6,22 @@ img{max-width:100%;height:auto}
   table{display:block;max-width:100%;overflow-x:auto}
 }
 
+/* Lisibilité des fiches de cours en mode sombre : appliquer fond et texte ensemble.
+   Préfixe préservé par outils de génération des cartes Terminale. */
+:root[data-theme="dark"] body:has(header.hero ~ main .box){--bg:#10141f;--card:#182033;--ink:#e6eaf6;--mut:#a6b1cc;--line:#33405e;background:var(--bg);color:var(--ink)}
+:root[data-theme="dark"] header.hero ~ main .box{background-color:#182033;color:#e6eaf6}
+:root[data-theme="dark"] header.hero ~ main .box table :is(th,td){border-color:#33405e}
+:root[data-theme="dark"] header.hero ~ main .box table th{background:#222c45;color:#e6eaf6}
+:root[data-theme="dark"] header.hero ~ main .box details{background:#1b2540;color:#e6eaf6;border-color:#33405e}
+:root[data-theme="dark"] header.hero ~ main .box a:not(.back){color:#a7c7ff}
+:root[data-theme="dark"] header.hero ~ main .box :is(h2,h3,.hl){color:#c6d9ff;color:color-mix(in srgb,var(--c1,#1b5fc4) 35%,#fff)}
+:root[data-theme="dark"] header.hero ~ main .box.piege :is(h2,h3){color:#ffb6ad}
+:root[data-theme="dark"] header.hero ~ main .box.ex :is(h2,h3),:root[data-theme="dark"] header.hero ~ main .box summary{color:#91e6d3}
+:root[data-theme="dark"] header.hero ~ main .box.meth :is(h2,h3){color:#dcc1ff}
+:root[data-theme="dark"] header.hero ~ main .box.exo :is(h2,h3){color:#ffcc80}
+:root[data-theme="dark"] header.hero ~ main .box .dt{color:#a7c7ff}
+:root[data-theme="dark"] header.hero ~ main :is(.cap,.foot){color:#c3cede}
+
 /* Cartes des matières (terminale) : couleur, icône et motif propres à chaque matière et série */
 a.ch[href^="maths/"],a.ch[href*="/maths/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#1b5fc4,#4aa3ff);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
 a.ch[href^="maths/"] b,a.ch[href*="/maths/"] b,a.ch[href^="maths/"] small,a.ch[href*="/maths/"] small{position:relative;color:#fff}a.ch[href^="maths/"] small,a.ch[href*="/maths/"] small{opacity:.92}

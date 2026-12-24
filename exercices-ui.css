@@ -28,11 +28,11 @@ body :is(button[data-t="exercices"],button[data-s="exercices"],button[data-revis
 
 /* Liste des chapitres d'exercices : mêmes cartes colorées numérotées que les fiches de révision */
 .exercices-ui ul{counter-reset:exch}
-.exercices-ui ul>li:not(.zz){counter-increment:exch;border:0;border-radius:16px;padding:16px 18px;color:#fff;background:linear-gradient(135deg,var(--c1,#1b5fc4),var(--c2,#4aa3ff));box-shadow:0 2px 6px rgba(20,30,60,.15)}
-.exercices-ui ul>li:not(.zz):nth-child(6n+2){--c1:#1e8449;--c2:#58d68d}.exercices-ui ul>li:not(.zz):nth-child(6n+3){--c1:#16a085;--c2:#48c9b0}.exercices-ui ul>li:not(.zz):nth-child(6n+4){--c1:#8e44ad;--c2:#c39bd3}.exercices-ui ul>li:not(.zz):nth-child(6n+5){--c1:#d35400;--c2:#f5b041}.exercices-ui ul>li:not(.zz):nth-child(6n+6){--c1:#7d3c98;--c2:#d7bde2}
-.exercices-ui ul>li:not(.zz)::before{content:counter(exch);display:block;font:700 1.5rem ui-monospace,monospace}
+.exercices-ui ul>li:not(.zz){counter-increment:exch;--c1:#174f9d;--c2:#2767aa;border:0;border-radius:16px;padding:16px 18px;color:#fff;background:linear-gradient(135deg,var(--c1,#174f9d),var(--c2,#2767aa));box-shadow:0 2px 6px rgba(20,30,60,.15)}
+.exercices-ui ul>li:not(.zz):nth-child(6n+2){--c1:#14613a;--c2:#25764a}.exercices-ui ul>li:not(.zz):nth-child(6n+3){--c1:#0c6255;--c2:#14786b}.exercices-ui ul>li:not(.zz):nth-child(6n+4){--c1:#69348c;--c2:#85549a}.exercices-ui ul>li:not(.zz):nth-child(6n+5){--c1:#9c3d00;--c2:#a0510b}.exercices-ui ul>li:not(.zz):nth-child(6n+6){--c1:#63357e;--c2:#805797}
+.exercices-ui ul>li:not(.zz)::before{content:"Banque " counter(exch);display:block;margin-bottom:.3rem;font:700 1.05rem ui-monospace,monospace}
 .exercices-ui ul>li:not(.zz) a{color:#fff;text-decoration:none}.exercices-ui ul>li:not(.zz) a:hover{text-decoration:underline}
-.exercices-ui ul>li:not(.zz) small{color:#fff;opacity:.92}
+.exercices-ui ul>li:not(.zz) small{color:#fff;opacity:1}
 
 /* Encadré d'introduction des fiches (même forme que celui des exercices, en ocre) */
 p.hint:has(+ .fgrid),p.hint:has(+ .revision-grille){padding:1rem 1.15rem;border:1px solid #e6d3a3;border-radius:1rem;background:#fbf3df;color:inherit;margin:0 0 .85rem}
