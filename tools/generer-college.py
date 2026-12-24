@@ -153,7 +153,7 @@ def annales_html(slug):
 
 def onglets_sujet(annales):
     onglets = ('<div class="tabs" role="tablist">'
-               '<button class="tab t-ann on" role="tab" aria-selected="true" data-t="annales">📄 Annales du Bac</button>'
+               '<button class="tab t-ann on" role="tab" aria-selected="true" data-t="annales">📄 Annales du BFEM</button>'
                '<button class="tab t-fic" role="tab" aria-selected="false" data-t="fiches">📚 Fiches de révision</button>'
                '<button class="tab t-exo" role="tab" aria-selected="false" data-t="exercices">✏️ Exercices</button>'
                '</div>')
