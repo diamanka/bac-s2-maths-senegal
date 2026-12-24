@@ -134,14 +134,12 @@ for ser, label in SERIES.items():
             items.append(f'<li><a href="{cid}.html">{escape(title)}</a> <small>{badge}</small></li>')
         sections.append(f'<section class="unit" id="{section}"><h3>{escape(name)}</h3>'
                         f'<ol class="chapters">{"".join(items)}</ol></section>')
-        subject_links += update_link(ROOT / ser / mat / 'index.html', f'../../exercices/#{section}',
-                                     'Exercices corrigés par chapitre')
+        subject_links += 0
     sections.append('</section>')
-    update_link(ROOT / ser / 'index.html', f'../exercices/#{ser}', 'Exercices corrigés de la série')
 
 total = sum(len(e) for _, e, _, _, _ in chapters.values())
 mock_count = sum(mock for _, _, _, mock, _ in chapters.values())
-(OUT / 'index.html').write_text(page('Exercices corrigés par chapitre', '../',
+(ROOT / 'tools' / 'data' / 'titres-exercices.html').write_text(page('Exercices corrigés par chapitre', '../',
     '<nav><a href="../">← Accueil</a></nav><header class="intro"><div class="label">Cahier d’entraînement · Terminale</div>'
     '<h1>Exercices corrigés par chapitre</h1><p>Choisissez votre série, puis votre matière. '
     f'Le catalogue contient {len(chapters) - mock_count} chapitres et thèmes, et {mock_count} sujets blancs.</p></header>'
@@ -166,17 +164,7 @@ for ser, slugs in fiches.items():
             assert update_link(path, f'../../exercices/{cid}.html', f'Exercices corrigés : {title}',
                                marker='</h1>', key=cid)
 
-home = ROOT / 'index.html'
-text = home.read_text()
-if 'href="exercices/"' not in text:
-    assert '<a href="#methode">Méthode</a>' in text
-    text = text.replace('<a href="#methode">Méthode</a>',
-                        '<a href="exercices/">Exercices</a>\n      <a href="#methode">Méthode</a>', 1)
-    assert '<div class="search" id="recherche">' in text
-    text = text.replace('<div class="search" id="recherche">',
-                        '<p><a href="exercices/">S’entraîner avec les exercices corrigés par chapitre →</a></p>\n'
-                        '    <div class="search" id="recherche">', 1)
-    home.write_text(text)
+
 
 print(f'{len(chapters)} pages de contenu, dont {mock_count} sujets blancs ; {total} entrées corrigées ; '
       f'{subject_links} pages matière reliées ; {sum(map(len, fiches.values()))} fiches maths reliées.')

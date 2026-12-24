@@ -2260,3 +2260,7 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 2026-12-24 13 h 00 (Paris) — Claude (Ousmane), liste des exercices : mêmes cartes que les chapitres
 - Demande d'Ousmane : la liste des exercices doit avoir le même affichage que les chapitres/fiches (cartes colorées numérotées), en terminale comme en première et seconde. `exercices/index.html` : seul le CSS de `.chapters` change (cartes en dégradé numérotées, liens et « N exercices » conservés, aucune donnée ni lien modifié) ; même bloc ajouté dans `tools/import-exercices.py` pour que la régénération le garde. Lycée : l'onglet Exercices reprend les cartes des fiches (`tools/generer-lycee.py`). Cache v641.
+
+### 24/12 13 h 20 — Exercices : accès uniquement par l'onglet de la matière
+- Page globale `exercices/index.html` supprimée (déplacée en `tools/data/titres-exercices.html`, source interne des titres). Liens retirés : bac.html, accueil, pages de série.
+- `exercices-ui.css` : les listes de chapitres d'exercices des matières ont les mêmes cartes colorées que les fiches.

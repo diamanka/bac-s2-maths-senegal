@@ -282,7 +282,7 @@ for _lang in ('latin','grec'):
     BANQUES_EXERCICES['l1',_lang]=[_lang+'-theme-01',_lang+'-theme-02']
 def _titres_exercices():
     titres={}
-    ip=Path('exercices/index.html')
+    ip=Path('tools/data/titres-exercices.html')
     if ip.is_file():
         for href,inner in re.findall(r'<a[^>]+href="([a-z0-9-]+)\.html"[^>]*>(.*?)</a>',ip.read_text(encoding='utf-8'),re.S):
             txt=' '.join(unescape(re.sub(r'<[^>]+>',' ',inner)).split())
