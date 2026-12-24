@@ -43,6 +43,50 @@ CHAPITRES = {
     ],
 }
 
+def _pc(phys, chim):
+    return [f"Physique · {x}" for x in phys] + [f"Chimie · {x}" for x in chim]
+
+
+_PREM_S_PHYS = ["Travail et puissance", "Énergie cinétique", "Énergie potentielle. Énergie mécanique",
+                "Calorimétrie", "Force et champ électrostatiques",
+                "Travail de la force électrostatique. Énergie potentielle électrostatique",
+                "Énergie électrique mise en jeu dans un circuit électrique",
+                "Condensateurs : capacité, énergie emmagasinée",
+                "Amplificateur opérationnel : montages dérivateur et intégrateur ; applications",
+                "Propagation des signaux, ondes progressives, interférences mécaniques",
+                "Étude expérimentale des lentilles minces"]
+_PREM_S_CHIM = ["Généralités sur la chimie organique", "Les alcanes",
+                "Les chaînes carbonées insaturées : alcènes et alcynes", "Le benzène", "Les composés oxygénés",
+                "Notion de couple oxydant – réducteur",
+                "Classification qualitative des couples oxydant-réducteur ion métallique/métal",
+                "Classification quantitative des couples oxydant-réducteur",
+                "Généralisation de l’oxydoréduction en solution aqueuse", "Électrolyses, bilan quantitatif",
+                "Oxydoréduction par voie sèche", "Thèmes : phosphates, engrais, matières plastiques"]
+CHAPITRES[("premiere", "s1", "physique")] = _pc(_PREM_S_PHYS, _PREM_S_CHIM)
+CHAPITRES[("premiere", "s2", "physique")] = _pc(_PREM_S_PHYS, _PREM_S_CHIM)
+CHAPITRES[("premiere", "l2", "physique")] = _pc(
+    ["Étude expérimentale du mouvement de chute libre", "Travail et puissance", "Énergie cinétique",
+     "Énergie mécanique", "Étude expérimentale des lentilles minces"],
+    ["Généralités en chimie organique", "Les alcanes",
+     "Les chaînes carbonées insaturées : les alcènes et les alcynes", "Les composés organiques oxygénés",
+     "Réaction d’oxydoréduction ion métallique/métal", "Piles électrochimiques : exemple de la pile Daniell"])
+CHAPITRES[("seconde", "s", "physique")] = _pc(
+    ["Phénomènes d’électrisation", "Généralités sur le courant électrique", "Intensité du courant électrique",
+     "Tension électrique", "Dipôles passifs", "Dipôles actifs",
+     "Amplificateur opérationnel : amplification d’une tension", "Généralités sur le mouvement",
+     "Généralités sur les forces", "Le poids – La masse – Relation entre poids et masse",
+     "Équilibre d’un solide soumis à des forces non parallèles", "Équilibre d’un solide mobile autour d’un axe",
+     "Propagation rectiligne de la lumière", "Réflexion de la lumière", "Réfraction – dispersion de la lumière"],
+    ["Mélanges et corps purs", "Éléments, atomes, classification périodique des éléments", "Liaisons chimiques",
+     "Mole, grandeurs molaires", "Réactions chimiques. Équation-bilan", "Généralités sur les solutions aqueuses",
+     "Solution aqueuse acide", "Solution aqueuse basique", "Notion de pH – Indicateurs colorés",
+     "Caractérisation de quelques ions"])
+CHAPITRES[("seconde", "l", "physique")] = _pc(
+    ["L’électricité dans notre environnement", "Le circuit électrique", "Notion d’intensité et de tension",
+     "Mouvements – Vitesse", "Interaction entre objets : la force", "Poids, masse d’un corps, relation poids-masse"],
+    ["Mélanges et corps purs", "Structure de la matière – Quantité de matière", "Transformations de la matière",
+     "Solutions acides, basiques et neutres"])
+
 NIVEAUX = {
     "premiere": {
         "titre": "Première",
