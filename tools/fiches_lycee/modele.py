@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Gabarit commun des fiches leçons du lycée (même présentation que fiches/s1/*.html de terminale)."""
 from html import escape
+from .mise_en_relief import termes as mots_cles, relief as mettre_en_relief
 
 CSS = """:root{--c1:%(c1)s;--c2:%(c2)s;--soft:#f3f0fa}
 :root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
@@ -69,13 +70,19 @@ def page(c, prev=None, nxt=None):
 def _page(c, prev=None, nxt=None):
     """c : dict(titre, ico, c1, c2, sous, retenir, formules, vocab, sections, exemples, methode, pieges, exercices, source)"""
     corps = []
-    corps.append(box("À retenir", ul(c["retenir"])))
+    # Les fiches mathématiques conservent leurs balises de formules ; le CSS commun
+    # met en relief les termes déjà balisés. Pour les fiches en texte, ajouter quelques
+    # repères issus du vocabulaire, sans modifier le contenu ni les références.
+    termes = mots_cles(c) if c.get("plain_text") else []
+    resume_seen=set();cours_seen=set()
+    resume = mettre_en_relief(ul(c["retenir"]),termes,resume_seen,limit=5)
+    corps.append(box("À retenir", resume))
     corps.append(box(c.get("repere_title", "Formules à connaître"), table(c.get("repere_columns", ["Objet", "Formule"]), c["formules"])))
     corps.append(box("Vocabulaire clé", ul(c["vocab"])))
     for k, (t, html) in enumerate(c["sections"], 1):
-        corps.append(box(f"{k}. {t}", html))
+        corps.append(box(f"{k}. {t}", mettre_en_relief(html,termes,cours_seen,limit=4)))
     for t, html in c["exemples"]:
-        corps.append(box(t, html, "ex"))
+        corps.append(box(t, mettre_en_relief(html,termes,cours_seen,limit=3), "ex"))
     corps.append(box("Méthode type", ul(c["methode"]), "meth"))
     corps.append(box("Pièges à éviter", ul(c["pieges"]), "piege"))
     exo_html = box("À vous de jouer", "".join(exo(i, e, s) for i, (e, s) in enumerate(c["exercices"], 1)), "exo")
@@ -90,7 +97,7 @@ def _page(c, prev=None, nxt=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<style>{CSS % dict(c1=c['c1'], c2=c['c2'])}{c.get("extra_css", "")}</style></head>
+<style>{CSS % dict(c1=c['c1'], c2=c['c2'])}{c.get("extra_css", "")}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
 <body>
 <span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
 <header class="hero"><div class="ico">{c['ico']}</div><h1>{escape(c['titre'])}</h1><p>{escape(c['sous'])}</p></header>

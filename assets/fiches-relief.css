@@ -1,0 +1,12 @@
+/* Annales Bac Sénégal — repères pédagogiques, couleurs accessibles, sans dépendance distante. */
+:root{--lecture-cle:#155a78;--lecture-label:#214d68;--lecture-tint:#edf5f9}
+:root[data-theme="dark"]{--lecture-cle:#b4edff;--lecture-label:#b4edff;--lecture-tint:#213249}
+.box b,.box strong,.box .study-key,.box .hl,.box .dt{color:var(--lecture-cle);font-weight:750}
+:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box strong,:root[data-theme="dark"] .box .study-key,:root[data-theme="dark"] .box .hl,:root[data-theme="dark"] .box .dt{color:var(--lecture-cle)}
+.box .study-key{font-weight:800}
+.box .tbl th{font-weight:750;color:var(--lecture-label);background:var(--lecture-tint)}
+.box .tbl td:first-child{font-weight:700;color:var(--lecture-label)}
+:root[data-theme="dark"] .box .tbl th,:root[data-theme="dark"] .box .tbl td:first-child{color:var(--lecture-label)}
+.box .tbl td,.box .tbl th{vertical-align:top;overflow-wrap:break-word}
+/* L’information est toujours présente sous forme de texte gras, même sans couleurs. */
+@media (max-width:390px){.box .tbl td,.box .tbl th{padding:6px;}}
