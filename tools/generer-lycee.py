@@ -65,8 +65,15 @@ h2{font-size:1.25rem;margin:1.8rem 0 .4rem}
 .card .tag{display:inline-block;font:600 .78rem "IBM Plex Mono",monospace;background:var(--accent);color:#16212e;border-radius:4px;padding:.05rem .45rem;margin-bottom:.4rem}
 .soon{border:1px dashed var(--line);border-radius:var(--radius);padding:1rem 1.2rem;margin:.6rem 0;max-width:46rem}
 .back{margin:1.6rem 0}
+.tabs{display:flex;gap:.5rem;margin:1.2rem 0 .4rem;border-bottom:2px solid var(--line)}
+.tabs button{font:600 1rem "Spectral",Georgia,serif;padding:.6rem 1.1rem;border:1px solid var(--line);border-bottom:0;border-radius:var(--radius) var(--radius) 0 0;background:var(--blue-tint);color:var(--ink);cursor:pointer;margin-bottom:-2px}
+.tabs button[aria-selected="true"]{background:var(--accent);color:#16212e;border-color:var(--accent)}
+.js .panel[hidden]{display:none}
 footer{border-top:1px solid var(--line);padding:1.2rem 0 2rem;color:var(--ink-2);font-size:.9rem;margin-top:2rem}
 """
+
+
+TABS_JS = """<script>(function(){document.documentElement.className+=" js";var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));function show(n){tabs.forEach(function(b){var on=b.id==="t-"+n;b.setAttribute("aria-selected",on);document.getElementById(b.getAttribute("aria-controls")).hidden=!on});}tabs.forEach(function(b){b.addEventListener("click",function(){var n=b.id.slice(2);show(n);try{history.replaceState(null,"","#"+n)}catch(e){}})});show(location.hash==="#exercices"?"exercices":"fiches");})();</script>"""
 
 
 def nav(r):
@@ -132,11 +139,14 @@ def main():
                 corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › <a href="../../">{T}</a> › '
                          f'<a href="../">{sl}</a> › {escape(ml)}</p>'
                          f'<h1>{escape(ml)} <em>{T} {sl}</em></h1>'
-                         '<h2>Fiches de cours</h2>'
-                         '<div class="soon"><p><strong>En préparation.</strong> Les fiches suivront le programme officiel, chapitre par chapitre.</p></div>'
-                         '<h2>Séries d’exercices</h2>'
-                         '<div class="soon"><p><strong>En préparation.</strong> Des séries d’exercices corrigées, classées par chapitre.</p></div>'
-                         f'<p class="back"><a href="../">← {T} {sl}</a></p>')
+                         '<div class="tabs" role="tablist" aria-label="Contenu de la matière">'
+                         '<button type="button" role="tab" id="t-fiches" aria-controls="fiches" aria-selected="true">Fiches</button>'
+                         '<button type="button" role="tab" id="t-exercices" aria-controls="exercices" aria-selected="false">Exercices</button></div>'
+                         '<section class="panel" id="fiches" role="tabpanel" aria-labelledby="t-fiches"><h2>Fiches de cours</h2>'
+                         '<ol class="chapters"></ol><div class="soon"><p><strong>En préparation.</strong> Une fiche par chapitre du programme officiel, comme en terminale.</p></div></section>'
+                         '<section class="panel" id="exercices" role="tabpanel" aria-labelledby="t-exercices"><h2>Séries d’exercices</h2>'
+                         '<ol class="chapters"></ol><div class="soon"><p><strong>En préparation.</strong> Des exercices corrigés par chapitre, dans le même ordre que les fiches.</p></div></section>'
+                         f'<p class="back"><a href="../">← {T} {sl}</a></p>' + TABS_JS)
                 page(f"lycee/{nk}/{sk}/{mk}/index.html", f"{ml} — {T} {sl}",
                      f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices (en préparation).", r, corps)
     # page Lycée

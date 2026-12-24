@@ -2241,3 +2241,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 2026-12-24 11 h 30 (Paris) — Claude (Ousmane), Première S2 : langues précisées
 - Précision d'Ousmane : en Première S2, l'anglais est la LV1 et la deuxième langue peut être l'allemand, l'espagnol ou le portugais. Liste S2 corrigée (trois langues seulement : allemand, espagnol, portugais ; arabe, italien et russe retirés de S2). Cache v636.
+
+### 2026-12-24 11 h 45 (Paris) — Claude (Ousmane), Première / Seconde : onglets Fiches et Exercices
+- Demande d'Ousmane : onglets « Fiches » et « Exercices » sur toutes les pages matière de Première et Seconde, avec la même structure qu'en terminale (une fiche par chapitre ; exercices corrigés par chapitre dans le même ordre). Onglets en place (`tools/generer-lycee.py`, 67 pages régénérées, ouverture par `#fiches` / `#exercices`). Contenu des chapitres encore vide : les chapitres suivront le programme officiel, matière par matière, en commençant par les maths. Cache v637.
