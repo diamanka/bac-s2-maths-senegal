@@ -24,6 +24,25 @@ LV2 = [("espagnol", "Espagnol"), ("allemand", "Allemand"), ("arabe", "Arabe"),
 LV2_S = [("allemand", "Allemand"), ("espagnol", "Espagnol"), ("portugais", "Portugais")]
 ANC = [("latin", "Latin"), ("grec", "Grec")]
 
+# Chapitres par matière (progression annuelle officielle), dans l'ordre du programme.
+CHAPITRES = {
+    ("premiere", "s1", "maths"): [
+        "Polynômes, équations, inéquations et systèmes",
+        "Applications",
+        "Compléments sur le calcul vectoriel",
+        "Angles orientés et trigonométrie",
+        "Fonction numérique d’une variable réelle : généralités",
+        "Limites et continuité",
+        "Suites numériques",
+        "Transformations ponctuelles et isométries",
+        "Dérivation",
+        "Étude de fonctions et primitives",
+        "Dénombrement",
+        "Géométrie dans l’espace",
+        "Statistique",
+    ],
+}
+
 NIVEAUX = {
     "premiere": {
         "titre": "Première",
@@ -69,6 +88,7 @@ h2{font-size:1.25rem;margin:1.8rem 0 .4rem}
 .tabs button{font:600 1rem "Spectral",Georgia,serif;padding:.6rem 1.1rem;border:1px solid var(--line);border-bottom:0;border-radius:var(--radius) var(--radius) 0 0;background:var(--blue-tint);color:var(--ink);cursor:pointer;margin-bottom:-2px}
 .tabs button[aria-selected="true"]{background:var(--accent);color:#16212e;border-color:var(--accent)}
 .js .panel[hidden]{display:none}
+.chapters{margin:.6rem 0 1rem 1.4rem;max-width:46rem}.chapters li{margin:.35rem 0}.chapters small{color:var(--ink-2);font-size:.82rem;margin-left:.4rem}
 footer{border-top:1px solid var(--line);padding:1.2rem 0 2rem;color:var(--ink-2);font-size:.9rem;margin-top:2rem}
 """
 
@@ -136,16 +156,24 @@ def main():
                  f"{T} {sl} au Sénégal : matières, fiches de cours et séries d’exercices.", r, corps)
             for mk, ml in mats:
                 r = "../../../../"
+                chs = CHAPITRES.get((nk, sk, mk), [])
+
+                def liste(msg, chs=chs):
+                    if not chs:
+                        return f'<div class="soon"><p><strong>En préparation.</strong> {msg}</p></div>'
+                    return '<ol class="chapters">' + "".join(
+                        f'<li>Chapitre {i} : {escape(c)} <small>bientôt</small></li>' for i, c in enumerate(chs, 1)) + '</ol>'
+
                 corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › <a href="../../">{T}</a> › '
                          f'<a href="../">{sl}</a> › {escape(ml)}</p>'
                          f'<h1>{escape(ml)} <em>{T} {sl}</em></h1>'
                          '<div class="tabs" role="tablist" aria-label="Contenu de la matière">'
                          '<button type="button" role="tab" id="t-fiches" aria-controls="fiches" aria-selected="true">Fiches</button>'
                          '<button type="button" role="tab" id="t-exercices" aria-controls="exercices" aria-selected="false">Exercices</button></div>'
-                         '<section class="panel" id="fiches" role="tabpanel" aria-labelledby="t-fiches"><h2>Fiches de cours</h2>'
-                         '<ol class="chapters"></ol><div class="soon"><p><strong>En préparation.</strong> Une fiche par chapitre du programme officiel, comme en terminale.</p></div></section>'
-                         '<section class="panel" id="exercices" role="tabpanel" aria-labelledby="t-exercices"><h2>Séries d’exercices</h2>'
-                         '<ol class="chapters"></ol><div class="soon"><p><strong>En préparation.</strong> Des exercices corrigés par chapitre, dans le même ordre que les fiches.</p></div></section>'
+                         '<section class="panel" id="fiches" role="tabpanel" aria-labelledby="t-fiches"><h2>Fiches de cours</h2>' +
+                         liste("Une fiche par chapitre du programme officiel, comme en terminale.") + '</section>' +
+                         '<section class="panel" id="exercices" role="tabpanel" aria-labelledby="t-exercices"><h2>Séries d’exercices</h2>' +
+                         liste("Des exercices corrigés par chapitre, dans le même ordre que les fiches.") + '</section>' +
                          f'<p class="back"><a href="../">← {T} {sl}</a></p>' + TABS_JS)
                 page(f"lycee/{nk}/{sk}/{mk}/index.html", f"{ml} — {T} {sl}",
                      f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices (en préparation).", r, corps)
