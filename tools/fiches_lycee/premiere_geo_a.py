@@ -7,9 +7,36 @@ from . import schemas_geo as G
 SRC = ("Intitulés : programme officiel de géographie (Office du Baccalauréat, Sénégal), section Première. "
        "Fiche rédigée par une IA, non officielle : à faire relire par un professeur.")
 
+# Titres parlants (choisis par Ousmane) ; le titre officiel reste en sous-titre.
+CLEAR = {
+    1: "Un monde inégal : riches et pauvres",
+    2: "Un monde de peuples, de langues et de croyances",
+    3: "Croître ou freiner : la politique démographique",
+    4: "Partir : les migrations dans le monde",
+    5: "Qui sont les habitants ? Les structures de la population",
+    6: "Lire une pyramide des âges",
+    7: "Où vit-on ? La répartition de la population",
+    8: "Serrés ou dispersés : les densités",
+    9: "Les campagnes d’hier : l’agriculture traditionnelle",
+    10: "Cultiver pour vendre : les cultures commerciales",
+    11: "Les campagnes qui changent",
+    12: "L’Europe rurale : une agriculture intensive",
+    13: "Les pays neufs : conquérir de nouvelles terres",
+    14: "La mer nourricière : la pêche",
+    15: "La ville : un espace qui concentre",
+    16: "Des villes qui grandissent : l’urbanisation",
+    17: "L’industrie dans la ville",
+    18: "Commerce et services : la ville qui vend",
+    19: "La ville en crise : les problèmes urbains",
+    20: "Relier le monde : transports et télécoms",
+    21: "Les flux qui relient : les techniques d’échanges",
+    22: "Commerce mondial : qui gagne, qui perd ?",
+    23: "Ensemble, on est plus fort : les espaces d’intégration",
+}
+
 def mkg(num, titre, ico, partie, retenir, formules, vocab, sections, exemples, methode, pieges, exercices, duree="1 h"):
-    return dict(slug=f"geo-{num:02d}", titre=f"Géographie · {titre}", ico=ico, c1="#7e5109", c2="#f0b27a",
-                niveau="Première", sous=f"Fiche leçon · Première · Géographie · Leçon {num} ({partie}) · {duree}",
+    return dict(slug=f"geo-{num:02d}", titre=f"Géographie · {CLEAR.get(num, titre)}", ico=ico, c1="#7e5109", c2="#f0b27a",
+                niveau="Première", sous=f"Programme officiel : {titre} · Leçon {num} ({partie}) · {duree}",
                 source=SRC, retenir=retenir, formules=formules, vocab=vocab, sections=sections,
                 exemples=exemples, methode=methode, pieges=pieges, exercices=exercices)
 
