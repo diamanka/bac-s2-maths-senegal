@@ -66,7 +66,7 @@ def _page(c, prev=None, nxt=None):
     """c : dict(titre, ico, c1, c2, sous, retenir, formules, vocab, sections, exemples, methode, pieges, exercices, source)"""
     corps = []
     corps.append(box("À retenir", ul(c["retenir"])))
-    corps.append(box("Formules à connaître", table(["Objet", "Formule"], c["formules"])))
+    corps.append(box(c.get("repere_title", "Formules à connaître"), table(c.get("repere_columns", ["Objet", "Formule"]), c["formules"])))
     corps.append(box("Vocabulaire clé", ul(c["vocab"])))
     for k, (t, html) in enumerate(c["sections"], 1):
         corps.append(box(f"{k}. {t}", html))
@@ -74,7 +74,9 @@ def _page(c, prev=None, nxt=None):
         corps.append(box(t, html, "ex"))
     corps.append(box("Méthode type", ul(c["methode"]), "meth"))
     corps.append(box("Pièges à éviter", ul(c["pieges"]), "piege"))
-    corps.append(box("À vous de jouer", "".join(exo(i, e, s) for i, (e, s) in enumerate(c["exercices"], 1)), "exo"))
+    exo_html = box("À vous de jouer", "".join(exo(i, e, s) for i, (e, s) in enumerate(c["exercices"], 1)), "exo")
+    if c.get("exo_anchor"): exo_html = exo_html.replace('<section class="', '<section id="entrainement" class="', 1)
+    corps.append(exo_html)
     nav = ""
     if prev: nav += f'<a class="back" href="{prev[0]}">← {escape(prev[1])}</a> '
     if nxt: nav += f'<a class="back" href="{nxt[0]}">{escape(nxt[1])} →</a>'
@@ -84,7 +86,7 @@ def _page(c, prev=None, nxt=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<style>{CSS % dict(c1=c['c1'], c2=c['c2'])}</style></head>
+<style>{CSS % dict(c1=c['c1'], c2=c['c2'])}{c.get("extra_css", "")}</style></head>
 <body>
 <span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
 <header class="hero"><div class="ico">{c['ico']}</div><h1>{escape(c['titre'])}</h1><p>{escape(c['sous'])}</p></header>

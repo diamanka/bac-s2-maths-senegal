@@ -313,9 +313,11 @@ def main():
                 r = "../../../../"
                 chs = CHAPITRES.get((nk, sk, mk), [])
                 if chs:
+                    _fr_prem = nk == "premiere" and mk == "francais"
+                    _intro = ('<p>Fiches communes de Première : œuvres, repères, méthodes et exercices. <a href="../../francais-programme.html">Consulter le programme et les sources</a>.</p>' if _fr_prem
+                              else '<p>Une fiche par chapitre du programme : l’essentiel du cours, les formules et une méthode.</p>')
                     fiches = ('<div class="intro-box"><span class="badge">Révision</span><h2>Fiches de révision</h2>'
-                              '<p>Une fiche par chapitre du programme : l’essentiel du cours, les formules et une méthode.</p></div>'
-                              '<ul class="cards-fiches">') + "".join(
+                              + _intro + '</div><ul class="cards-fiches">') + "".join(
                         (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
                          f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Fiche leçon · {T} {sl} · disponible</small></a></li>'
                          if c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
@@ -325,8 +327,11 @@ def main():
                     exos = ('<div class="intro-box"><span class="badge">Entraînement</span><h2>Exercices corrigés</h2>'
                             '<p>Dans le même ordre que les fiches : essayez d’abord, puis ouvrez le corrigé.</p></div>'
                             '<ul class="cards-fiches">' + "".join(
-                        f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                        f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>'
+                        (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}#entrainement" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
+                         f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>5 exercices corrigés · {T} {sl}</small></a></li>'
+                         if _fr_prem and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
+                         f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
+                         f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>')
                         for i, c in enumerate(chs)) + '</ul>')
                 else:
                     fiches = ('<div class="soon"><p><strong>En préparation.</strong> '
