@@ -12,27 +12,42 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../../../site-nav.css"><script defer src="../../../../site-nav.js"></script>
 <style>
-:root{--paper:#f2f8fc;--ink:#16212e;--ink-2:#54627a;--line:#d5e2ec;--accent:#fdef42;--signal:#e31b23;--green:#00853f;--blue:#1b5fc4;--blue-2:#1b3a6b;--blue-tint:#dcebf7;--grid-line:rgba(22,33,46,.055);--radius:7px}
-[data-theme="dark"]{--paper:#101822;--ink:#e8f0f7;--ink-2:#9db1c6;--line:#2a3a4d;--blue:#8fb3ff;--blue-2:#a8c6ff;--blue-tint:#182233;--grid-line:rgba(232,240,247,.05);color-scheme:dark}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Spectral",Georgia,serif;font-size:17px;line-height:1.65;color:var(--ink);background:var(--paper);background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);background-size:24px 24px;min-height:100dvh}
-a{color:inherit}:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 1.1rem}
-.crumb{font-size:.92rem;color:var(--ink-2);margin:1.4rem 0 0}.crumb a{color:var(--blue)}
-h1{font-size:clamp(1.7rem,5vw,2.8rem);line-height:1.15;margin:.6rem 0 .8rem}h1 em{color:var(--blue)}
-h2{font-size:1.25rem;margin:1.8rem 0 .4rem}
-.lede{color:var(--ink-2);max-width:46rem;margin-bottom:1.2rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.2rem 0 2.5rem}
-.card{display:block;text-decoration:none;background:var(--blue-tint);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
-.card:hover{border-color:var(--blue)}.card b{display:block;font-size:1.2rem;margin-bottom:.2rem}.card small{color:var(--ink-2);font-size:.92rem}
-.card .tag{display:inline-block;font:600 .78rem "IBM Plex Mono",monospace;background:var(--accent);color:#16212e;border-radius:4px;padding:.05rem .45rem;margin-bottom:.4rem}
-.soon{border:1px dashed var(--line);border-radius:var(--radius);padding:1rem 1.2rem;margin:.6rem 0;max-width:46rem}
-.back{margin:1.6rem 0}
-.tabs{display:flex;gap:.5rem;margin:1.2rem 0 .4rem;border-bottom:2px solid var(--line)}
-.tabs button{font:600 1rem "Spectral",Georgia,serif;padding:.6rem 1.1rem;border:1px solid var(--line);border-bottom:0;border-radius:var(--radius) var(--radius) 0 0;background:var(--blue-tint);color:var(--ink);cursor:pointer;margin-bottom:-2px}
-.tabs button[aria-selected="true"]{background:var(--accent);color:#16212e;border-color:var(--accent)}
+:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e8c800;--line:#dbe1ee}
+:root[data-theme="dark"]{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--line:#2b3858}
+*{box-sizing:border-box}body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;min-height:100dvh}
+a{color:inherit}:focus-visible{outline:2px solid #e31b23;outline-offset:3px}
+header{background:rgba(220,235,247,.94);color:var(--ink);padding:18px 16px;border-bottom:1px solid var(--line);position:relative}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}
+header h1{margin:0;font-size:1.3rem}header p{margin:4px 0 0;opacity:.9;font-size:.92rem}
+main{max-width:760px;margin:0 auto;padding:16px}
+.crumb{font-size:.9rem;color:var(--mut);margin:0 0 10px}.crumb a{color:#1b5fc4}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.ch{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;color:inherit;text-decoration:none;border-top:4px solid #1b5fc4}
+a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
+.ch b{display:block;font-size:1.05rem}.ch small{color:var(--mut)}
+.ch.on{border-top-color:#fdef42}
+.tag{display:inline-block;font:600 .78rem "IBM Plex Mono",monospace;background:#fdef42;color:#16213a;border-radius:4px;padding:.05rem .45rem;margin-bottom:.4rem}
+.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18);font-size:.95rem;margin:12px 0}.back:hover{filter:brightness(1.08)}
+.tabs{display:flex;gap:8px;margin:6px 0 14px}
+.tabs button{flex:1;min-height:44px;padding:12px 8px;border:2px solid #8a5a00;border-radius:12px;background:var(--card);color:var(--ink);font:600 .95rem "Spectral",system-ui,sans-serif;text-align:center;cursor:pointer}
+.tabs button.t-ex{border-color:#7652a2;color:#593382}
+.tabs button[aria-selected="true"]{background:#8a5a00;color:#fff}
+.tabs button.t-ex[aria-selected="true"]{background:#654093;border-color:#654093;color:#fff}
+:root[data-theme="dark"] .tabs button.t-ex:not([aria-selected="true"]){color:#e2c9ff;border-color:#b499d4}
 .js .panel[hidden]{display:none}
-.chapters{margin:.6rem 0 1rem 1.4rem;max-width:46rem}.chapters li{margin:.35rem 0}.chapters small{color:var(--ink-2);font-size:.82rem;margin-left:.4rem}
-footer{border-top:1px solid var(--line);padding:1.2rem 0 2rem;color:var(--ink-2);font-size:.9rem;margin-top:2rem}
+.panel h2{font-size:1.15rem;margin:.2rem 0 .8rem}
+.cards-fiches{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.fiche{display:block;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+.fiche .ico{font:700 1.6rem "IBM Plex Mono",monospace}.fiche b{display:block;font-size:1.05rem;margin-top:6px}.fiche small{opacity:.9}
+.exos{--ex:#593382;--ex-bg:#f3ecfb;--ex-border:#d8c6ec}
+:root[data-theme="dark"] .exos{--ex:#e2c9ff;--ex-bg:#2e2140;--ex-border:#715594}
+.exos .intro{padding:1rem 1.15rem;border:1px solid var(--ex-border);border-radius:1rem;background:var(--ex-bg);margin-bottom:.85rem}
+.exos .intro b{color:var(--ex)}
+.exos ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:.75rem;list-style:none;padding:0;margin:.85rem 0}
+.exos li{padding:1rem;border:1px solid var(--ex-border);border-top:3px solid var(--ex);border-radius:.85rem;background:var(--card);overflow-wrap:anywhere}
+.exos li b{color:var(--ex)}.exos li small{display:block;color:var(--mut)}
+.soon{border:1px dashed var(--line);border-radius:14px;padding:1rem 1.2rem;margin:.6rem 0;background:var(--card)}
+footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
 </style></head><body>
-<nav class="lvl" aria-label="Niveaux"><ul><li><a class="l" href="../../../../index.html">Accueil</a></li><li class="has"><a class="l" href="../../../../college/">Collège</a><div class="sub"><a href="../../../../college/bfem/">Troisième – BFEM</a></div></li><li class="has"><a class="l" href="../../../../lycee/" aria-current="page">Lycée</a><div class="sub"><a href="../../../../lycee/seconde/">Seconde</a><a href="../../../../lycee/premiere/">Première</a><a href="../../../../bac.html">Terminale – BAC</a></div></li><li class="has"><a class="l" href="../../../../concours/">Concours</a><div class="sub"><a href="../../../../concours/crem/">CREM</a><a href="../../../../concours/fastef/">FASTEF</a></div></li></ul></nav><main class="wrap"><p class="crumb"><a href="../../../../lycee/">Lycée</a> › <a href="../../">Première</a> › <a href="../">L2</a> › Portugais</p><h1>Portugais <em>Première L2</em></h1><div class="tabs" role="tablist" aria-label="Contenu de la matière"><button type="button" role="tab" id="t-fiches" aria-controls="fiches" aria-selected="true">Fiches</button><button type="button" role="tab" id="t-exercices" aria-controls="exercices" aria-selected="false">Exercices</button></div><section class="panel" id="fiches" role="tabpanel" aria-labelledby="t-fiches"><h2>Fiches de cours</h2><div class="soon"><p><strong>En préparation.</strong> Une fiche par chapitre du programme officiel, comme en terminale.</p></div></section><section class="panel" id="exercices" role="tabpanel" aria-labelledby="t-exercices"><h2>Séries d’exercices</h2><div class="soon"><p><strong>En préparation.</strong> Des exercices corrigés par chapitre, dans le même ordre que les fiches.</p></div></section><p class="back"><a href="../">← Première L2</a></p><script>(function(){document.documentElement.className+=" js";var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));function show(n){tabs.forEach(function(b){var on=b.id==="t-"+n;b.setAttribute("aria-selected",on);document.getElementById(b.getAttribute("aria-controls")).hidden=!on});}tabs.forEach(function(b){b.addEventListener("click",function(){var n=b.id.slice(2);show(n);try{history.replaceState(null,"","#"+n)}catch(e){}})});show(location.hash==="#exercices"?"exercices":"fiches");})();</script></main><footer><div class="wrap">Annales Bac Sénégal · sujets, corrigés et fiches pour les élèves du Sénégal.</div></footer></body></html>
+<nav class="lvl" aria-label="Niveaux"><ul><li><a class="l" href="../../../../index.html">Accueil</a></li><li class="has"><a class="l" href="../../../../college/">Collège</a><div class="sub"><a href="../../../../college/bfem/">Troisième – BFEM</a></div></li><li class="has"><a class="l" href="../../../../lycee/" aria-current="page">Lycée</a><div class="sub"><a href="../../../../lycee/seconde/">Seconde</a><a href="../../../../lycee/premiere/">Première</a><a href="../../../../bac.html">Terminale – BAC</a></div></li><li class="has"><a class="l" href="../../../../concours/">Concours</a><div class="sub"><a href="../../../../concours/crem/">CREM</a><a href="../../../../concours/fastef/">FASTEF</a></div></li></ul></nav><header><h1>Portugais · Première L2</h1><p>Fiches de révision et exercices corrigés, selon le programme officiel.</p></header><main><p class="crumb"><a href="../../../../lycee/">Lycée</a> › <a href="../../">Première</a> › <a href="../">L2</a> › Portugais</p><div class="tabs" role="tablist" aria-label="Contenu de la matière"><button type="button" role="tab" id="t-fiches" aria-controls="fiches" aria-selected="true">📚 Fiches de révision</button><button type="button" class="t-ex" role="tab" id="t-exercices" aria-controls="exercices" aria-selected="false">✏️ Exercices corrigés</button></div><section class="panel" id="fiches" role="tabpanel" aria-labelledby="t-fiches"><div class="soon"><p><strong>En préparation.</strong> Une fiche par chapitre du programme officiel, comme en terminale.</p></div></section><section class="panel exos" id="exercices" role="tabpanel" aria-labelledby="t-exercices"><div class="soon"><p><strong>En préparation.</strong> Des exercices corrigés par chapitre, dans le même ordre que les fiches.</p></div></section><a class="back" href="../">← Première L2</a><script>(function(){document.documentElement.className+=" js";var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));function show(n){tabs.forEach(function(b){var on=b.id==="t-"+n;b.setAttribute("aria-selected",on);document.getElementById(b.getAttribute("aria-controls")).hidden=!on});}tabs.forEach(function(b){b.addEventListener("click",function(){var n=b.id.slice(2);show(n);try{history.replaceState(null,"","#"+n)}catch(e){}})});show(location.hash==="#exercices"?"exercices":"fiches");})();</script></main><footer>Annales Bac Sénégal · sujets, corrigés et fiches pour les élèves du Sénégal.</footer></body></html>

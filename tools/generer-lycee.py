@@ -68,29 +68,47 @@ NIVEAUX = {
     },
 }
 
-CSS = """:root{--paper:#f2f8fc;--ink:#16212e;--ink-2:#54627a;--line:#d5e2ec;--accent:#fdef42;--signal:#e31b23;--green:#00853f;--blue:#1b5fc4;--blue-2:#1b3a6b;--blue-tint:#dcebf7;--grid-line:rgba(22,33,46,.055);--radius:7px}
-[data-theme="dark"]{--paper:#101822;--ink:#e8f0f7;--ink-2:#9db1c6;--line:#2a3a4d;--blue:#8fb3ff;--blue-2:#a8c6ff;--blue-tint:#182233;--grid-line:rgba(232,240,247,.05);color-scheme:dark}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Spectral",Georgia,serif;font-size:17px;line-height:1.65;color:var(--ink);background:var(--paper);background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);background-size:24px 24px;min-height:100dvh}
-a{color:inherit}:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 1.1rem}
-.crumb{font-size:.92rem;color:var(--ink-2);margin:1.4rem 0 0}.crumb a{color:var(--blue)}
-h1{font-size:clamp(1.7rem,5vw,2.8rem);line-height:1.15;margin:.6rem 0 .8rem}h1 em{color:var(--blue)}
-h2{font-size:1.25rem;margin:1.8rem 0 .4rem}
-.lede{color:var(--ink-2);max-width:46rem;margin-bottom:1.2rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.2rem 0 2.5rem}
-.card{display:block;text-decoration:none;background:var(--blue-tint);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
-.card:hover{border-color:var(--blue)}.card b{display:block;font-size:1.2rem;margin-bottom:.2rem}.card small{color:var(--ink-2);font-size:.92rem}
-.card .tag{display:inline-block;font:600 .78rem "IBM Plex Mono",monospace;background:var(--accent);color:#16212e;border-radius:4px;padding:.05rem .45rem;margin-bottom:.4rem}
-.soon{border:1px dashed var(--line);border-radius:var(--radius);padding:1rem 1.2rem;margin:.6rem 0;max-width:46rem}
-.back{margin:1.6rem 0}
-.tabs{display:flex;gap:.5rem;margin:1.2rem 0 .4rem;border-bottom:2px solid var(--line)}
-.tabs button{font:600 1rem "Spectral",Georgia,serif;padding:.6rem 1.1rem;border:1px solid var(--line);border-bottom:0;border-radius:var(--radius) var(--radius) 0 0;background:var(--blue-tint);color:var(--ink);cursor:pointer;margin-bottom:-2px}
-.tabs button[aria-selected="true"]{background:var(--accent);color:#16212e;border-color:var(--accent)}
+CSS = """:root{--bg:#f5f7fb;--card:#fff;--ink:#16213a;--mut:#5b6785;--pri:#1b3a6b;--acc:#e8c800;--line:#dbe1ee}
+:root[data-theme="dark"]{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--mut:#9aa8c7;--pri:#8fb3ff;--acc:#ffb84d;--line:#2b3858}
+*{box-sizing:border-box}body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;min-height:100dvh}
+a{color:inherit}:focus-visible{outline:2px solid #e31b23;outline-offset:3px}
+header{background:rgba(220,235,247,.94);color:var(--ink);padding:18px 16px;border-bottom:1px solid var(--line);position:relative}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] header{background:rgba(24,34,51,.94)}
+header h1{margin:0;font-size:1.3rem}header p{margin:4px 0 0;opacity:.9;font-size:.92rem}
+main{max-width:760px;margin:0 auto;padding:16px}
+.crumb{font-size:.9rem;color:var(--mut);margin:0 0 10px}.crumb a{color:#1b5fc4}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.ch{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;color:inherit;text-decoration:none;border-top:4px solid #1b5fc4}
+a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
+.ch b{display:block;font-size:1.05rem}.ch small{color:var(--mut)}
+.ch.on{border-top-color:#fdef42}
+.tag{display:inline-block;font:600 .78rem "IBM Plex Mono",monospace;background:#fdef42;color:#16213a;border-radius:4px;padding:.05rem .45rem;margin-bottom:.4rem}
+.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:#1b5fc4;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.18);font-size:.95rem;margin:12px 0}.back:hover{filter:brightness(1.08)}
+.tabs{display:flex;gap:8px;margin:6px 0 14px}
+.tabs button{flex:1;min-height:44px;padding:12px 8px;border:2px solid #8a5a00;border-radius:12px;background:var(--card);color:var(--ink);font:600 .95rem "Spectral",system-ui,sans-serif;text-align:center;cursor:pointer}
+.tabs button.t-ex{border-color:#7652a2;color:#593382}
+.tabs button[aria-selected="true"]{background:#8a5a00;color:#fff}
+.tabs button.t-ex[aria-selected="true"]{background:#654093;border-color:#654093;color:#fff}
+:root[data-theme="dark"] .tabs button.t-ex:not([aria-selected="true"]){color:#e2c9ff;border-color:#b499d4}
 .js .panel[hidden]{display:none}
-.chapters{margin:.6rem 0 1rem 1.4rem;max-width:46rem}.chapters li{margin:.35rem 0}.chapters small{color:var(--ink-2);font-size:.82rem;margin-left:.4rem}
-footer{border-top:1px solid var(--line);padding:1.2rem 0 2rem;color:var(--ink-2);font-size:.9rem;margin-top:2rem}
+.panel h2{font-size:1.15rem;margin:.2rem 0 .8rem}
+.cards-fiches{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.fiche{display:block;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+.fiche .ico{font:700 1.6rem "IBM Plex Mono",monospace}.fiche b{display:block;font-size:1.05rem;margin-top:6px}.fiche small{opacity:.9}
+.exos{--ex:#593382;--ex-bg:#f3ecfb;--ex-border:#d8c6ec}
+:root[data-theme="dark"] .exos{--ex:#e2c9ff;--ex-bg:#2e2140;--ex-border:#715594}
+.exos .intro{padding:1rem 1.15rem;border:1px solid var(--ex-border);border-radius:1rem;background:var(--ex-bg);margin-bottom:.85rem}
+.exos .intro b{color:var(--ex)}
+.exos ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:.75rem;list-style:none;padding:0;margin:.85rem 0}
+.exos li{padding:1rem;border:1px solid var(--ex-border);border-top:3px solid var(--ex);border-radius:.85rem;background:var(--card);overflow-wrap:anywhere}
+.exos li b{color:var(--ex)}.exos li small{display:block;color:var(--mut)}
+.soon{border:1px dashed var(--line);border-radius:14px;padding:1rem 1.2rem;margin:.6rem 0;background:var(--card)}
+footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
 """
+
+PALETTE = [("#1b5fc4", "#4aa3ff"), ("#1e8449", "#58d68d"), ("#16a085", "#48c9b0"),
+           ("#8e44ad", "#c39bd3"), ("#d35400", "#f5b041"), ("#7d3c98", "#d7bde2")]
 
 
 TABS_JS = """<script>(function(){document.documentElement.className+=" js";var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));function show(n){tabs.forEach(function(b){var on=b.id==="t-"+n;b.setAttribute("aria-selected",on);document.getElementById(b.getAttribute("aria-controls")).hidden=!on});}tabs.forEach(function(b){b.addEventListener("click",function(){var n=b.id.slice(2);show(n);try{history.replaceState(null,"","#"+n)}catch(e){}})});show(location.hash==="#exercices"?"exercices":"fiches");})();</script>"""
@@ -108,7 +126,7 @@ def nav(r):
     )
 
 
-def page(rel, titre, desc, r, corps):
+def page(rel, titre, desc, r, h1, sous, corps):
     url = SITE + rel
     h = f"""<!doctype html>
 <html lang="fr"><head><meta charset="utf-8">
@@ -125,66 +143,70 @@ def page(rel, titre, desc, r, corps):
 <link rel="stylesheet" href="{r}site-nav.css"><script defer src="{r}site-nav.js"></script>
 <style>
 {CSS}</style></head><body>
-{nav(r)}<main class="wrap">{corps}</main><footer><div class="wrap">Annales Bac Sénégal · sujets, corrigés et fiches pour les élèves du Sénégal.</div></footer></body></html>
+{nav(r)}<header><h1>{h1}</h1><p>{sous}</p></header><main>{corps}</main><footer>Annales Bac Sénégal · sujets, corrigés et fiches pour les élèves du Sénégal.</footer></body></html>
 """
     p = ROOT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(h, encoding="utf-8")
 
 
+def carte(href, titre, petit, tag=None, on=False):
+    t = f'<span class="tag">{tag}</span>' if tag else ""
+    return f'<a class="ch{" on" if on else ""}" href="{href}">{t}<b>{escape(titre)}</b><small>{escape(petit)}</small></a>'
+
+
 def main():
     for nk, niv in NIVEAUX.items():
         T = niv["titre"]
-        # page du niveau : liste des séries
         r = "../../"
-        cartes = "".join(
-            f'<a class="card" href="{s[0]}/"><span class="tag">{s[1]}</span><b>{escape(s[2])}</b><small>{escape(s[3])}</small></a>'
-            for s in niv["series"])
-        corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › {T}</p><h1>{T}</h1>'
-                 f'<p class="lede">Choisissez votre série.</p><div class="cards">{cartes}</div>'
-                 f'<p class="back"><a href="{r}lycee/">← Lycée</a></p>')
-        page(f"lycee/{nk}/index.html", T, f"{T} au Sénégal : choisir sa série et ses matières.", r, corps)
+        cartes = "".join(carte(f"{s[0]}/", s[2], s[3], tag=s[1]) for s in niv["series"])
+        corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › {T}</p><div class="grid">{cartes}</div>'
+                 f'<a class="back" href="{r}lycee/">← Lycée</a>')
+        page(f"lycee/{nk}/index.html", T, f"{T} au Sénégal : choisir sa série et ses matières.", r,
+             T, "Choisissez votre série.", corps)
         for sk, sl, sname, sdesc, mats in niv["series"]:
             r = "../../../"
-            cartes = "".join(
-                f'<a class="card" href="{m[0]}/"><b>{escape(m[1])}</b><small>Fiches de cours et séries d’exercices.</small></a>'
-                for m in mats)
+            cartes = "".join(carte(f"{m[0]}/", m[1], "Fiches de cours et exercices corrigés.") for m in mats)
             corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › <a href="../">{T}</a> › {sl}</p>'
-                     f'<h1>{T} {sl}</h1><p class="lede">{escape(sname)}. Choisissez une matière.</p>'
-                     f'<div class="cards">{cartes}</div><p class="back"><a href="../">← {T}</a></p>')
+                     f'<div class="grid">{cartes}</div><a class="back" href="../">← {T}</a>')
             page(f"lycee/{nk}/{sk}/index.html", f"{T} {sl}",
-                 f"{T} {sl} au Sénégal : matières, fiches de cours et séries d’exercices.", r, corps)
+                 f"{T} {sl} au Sénégal : matières, fiches de cours et séries d’exercices.", r,
+                 f"{T} {sl}", f"{sname}. Choisissez une matière.", corps)
             for mk, ml in mats:
                 r = "../../../../"
                 chs = CHAPITRES.get((nk, sk, mk), [])
-
-                def liste(msg, chs=chs):
-                    if not chs:
-                        return f'<div class="soon"><p><strong>En préparation.</strong> {msg}</p></div>'
-                    return '<ol class="chapters">' + "".join(
-                        f'<li>Chapitre {i} : {escape(c)} <small>bientôt</small></li>' for i, c in enumerate(chs, 1)) + '</ol>'
-
+                if chs:
+                    fiches = '<ul class="cards-fiches">' + "".join(
+                        f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
+                        f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Fiche · {T} {sl} · bientôt</small></span></li>'
+                        for i, c in enumerate(chs)) + '</ul>'
+                    exos = ('<div class="intro"><b>Exercices corrigés par chapitre</b><br>Dans le même ordre que les fiches.</div><ul>' + "".join(
+                        f'<li><b>Chapitre {i + 1} : {escape(c)}</b><small>Exercices bientôt</small></li>'
+                        for i, c in enumerate(chs)) + '</ul>')
+                else:
+                    fiches = ('<div class="soon"><p><strong>En préparation.</strong> '
+                              'Une fiche par chapitre du programme officiel, comme en terminale.</p></div>')
+                    exos = ('<div class="soon"><p><strong>En préparation.</strong> '
+                            'Des exercices corrigés par chapitre, dans le même ordre que les fiches.</p></div>')
                 corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › <a href="../../">{T}</a> › '
                          f'<a href="../">{sl}</a> › {escape(ml)}</p>'
-                         f'<h1>{escape(ml)} <em>{T} {sl}</em></h1>'
                          '<div class="tabs" role="tablist" aria-label="Contenu de la matière">'
-                         '<button type="button" role="tab" id="t-fiches" aria-controls="fiches" aria-selected="true">Fiches</button>'
-                         '<button type="button" role="tab" id="t-exercices" aria-controls="exercices" aria-selected="false">Exercices</button></div>'
-                         '<section class="panel" id="fiches" role="tabpanel" aria-labelledby="t-fiches"><h2>Fiches de cours</h2>' +
-                         liste("Une fiche par chapitre du programme officiel, comme en terminale.") + '</section>' +
-                         '<section class="panel" id="exercices" role="tabpanel" aria-labelledby="t-exercices"><h2>Séries d’exercices</h2>' +
-                         liste("Des exercices corrigés par chapitre, dans le même ordre que les fiches.") + '</section>' +
-                         f'<p class="back"><a href="../">← {T} {sl}</a></p>' + TABS_JS)
+                         '<button type="button" role="tab" id="t-fiches" aria-controls="fiches" aria-selected="true">📚 Fiches de révision</button>'
+                         '<button type="button" class="t-ex" role="tab" id="t-exercices" aria-controls="exercices" aria-selected="false">✏️ Exercices corrigés</button></div>'
+                         f'<section class="panel" id="fiches" role="tabpanel" aria-labelledby="t-fiches">{fiches}</section>'
+                         f'<section class="panel exos" id="exercices" role="tabpanel" aria-labelledby="t-exercices">{exos}</section>'
+                         f'<a class="back" href="../">← {T} {sl}</a>' + TABS_JS)
                 page(f"lycee/{nk}/{sk}/{mk}/index.html", f"{ml} — {T} {sl}",
-                     f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices (en préparation).", r, corps)
-    # page Lycée
+                     f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices (en préparation).", r,
+                     f"{escape(ml)} · {T} {sl}", "Fiches de révision et exercices corrigés, selon le programme officiel.", corps)
     r = "../"
-    corps = ('<h1>Lycée</h1><p class="lede">Choisissez votre classe.</p><div class="cards">'
-             '<a class="card" href="seconde/"><b>Seconde</b><small>Séries S et L.</small></a>'
-             '<a class="card" href="premiere/"><b>Première</b><small>Séries S1, S2, L1 et L2.</small></a>'
-             f'<a class="card on" href="{r}bac.html"><b>Terminale – BAC</b><small>Annales, fiches et exercices.</small></a>'
-             '</div>')
-    page("lycee/index.html", "Lycée", "Lycée au Sénégal : seconde, première et terminale.", r, corps)
+    corps = ('<div class="grid">'
+             + carte("seconde/", "Seconde", "Séries S et L.")
+             + carte("premiere/", "Première", "Séries S1, S2, L1 et L2.")
+             + carte(f"{r}bac.html", "Terminale – BAC", "Annales, fiches et exercices.", on=True)
+             + '</div>')
+    page("lycee/index.html", "Lycée", "Lycée au Sénégal : seconde, première et terminale.", r,
+         "Lycée", "Choisissez votre classe.", corps)
 
 
 if __name__ == "__main__":
