@@ -126,6 +126,9 @@ tasks_g={
 for n,(q,a) in tasks_h.items(): task(HIST[n-1],q,a)
 for n,(q,a) in tasks_g.items(): task(GEO[n-1],q,a)
 
+from .premiere_hg_detail_suite import enrichir as enrichir_detail_suite
+enrichir_detail_suite(HIST,GEO)
+
 HG_L=deepcopy(HIST+GEO)
 HG_S=deepcopy(HIST+GEO)
 legacy={1:"hist-01",3:"hist-09",5:"hist-02",7:"hist-03",9:"hist-04",11:"hist-10",12:"hist-11",13:"hist-05",15:"hist-12",16:"hist-13",19:"hist-08",20:"hist-14"}
