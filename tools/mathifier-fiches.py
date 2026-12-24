@@ -18,7 +18,8 @@ for f in sys.argv[1:]:
     new = mathify_html(t)
     depth = len(p.parts) - 1
     tag = '<script src="' + '../' * depth + 'fiches-math.js?v=3"></script>'
-    if 'fiches-math.js' not in new and '\\(' in new:
+    has_loader = 'katex' in new
+    if 'fiches-math.js' not in new and not has_loader and '\\(' in new:
         new = new.replace('</body>', tag + '</body>', 1)
         if '.katex{' not in new:
             new = new.replace('</style></head>', CSS + '</style></head>', 1)
