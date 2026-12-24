@@ -2297,3 +2297,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 24 décembre 2026 — Dot, 12 h 15 (Paris) : cinq exercices du muscle strié S1/S2
 - Programme officiel SVT : leçons 8–9 S1 et 10–11 S2 (p. 28–30 et 56–58) ; compétences attestées par 2025GS25NA0125 et 10 G 25 A R. Banque originale « Du muscle au sarcomère » : structure macroscopique et microscopique, deux états du sarcomère, lecture de données, hypothèse du glissement, exposé annoté. Trois SVG originaux dont un dans la correction, deux tableaux. Ajouter à la fiche muscle-structure et relier les exercices 3–5 à muscle-fonctionnement, aux onglets SVT S1/S2 ; garder les anciens exercices ATP et unité motrice. Aucun sujet/corrigé d’annales modifié. Index global reste supprimé ; titres internes uniquement. Vérifier les parcours publics et les dessins.
+
+## 24/12 12 h 40 — Claude : visuels des matières et séries sur toutes les séries de terminale
+- `tools/generer-css-terminale.py` régénère le bloc de `mobile-fix.css` : sélecteurs `href^="slug/"` et `href*="/slug/"`, donc S1A, S2A, LA, LAR, S3, S4, S4-S5, S5, STEG, STIDD, T1-T2, F6 + cartes des séries techniques. Cache `bac-s2-v652`.
