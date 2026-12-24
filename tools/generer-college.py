@@ -14,7 +14,26 @@ MARQUEUR = "/*BFEM-EXTRA*/"
 # Sources vérifiées (en-tête lu, aucun contenu recopié).
 # groupe : "1" = 1er groupe, "2" = 2e groupe, "r" = remplacement ; une liste séparée par des espaces si plusieurs.
 SOURCES = {
+    "histoire-geographie": [
+        dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
+             titre="Sujet d’histoire et de géographie", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
+             fichier="college/bfem/sujets/histoire-geographie/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
+    ],
+    "espagnol": [
+        dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
+             titre="Sujet d’espagnol", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
+             fichier="college/bfem/sujets/espagnol/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
+    ],
+    "anglais": [
+        dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
+             titre="Sujet d’anglais", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
+             fichier="college/bfem/sujets/anglais/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
+    ],
     "mathematiques": [
+        dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
+             titre="Sujet de mathématiques", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
+             fichier="college/bfem/sujets/mathematiques/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
+
         dict(annee="2018", groupe="1", session="Session normale · 1<sup>er</sup> groupe (juillet)", session_court="Session normale",
              titre="Sujet de mathématiques", note="Durée 2 h, coefficient 3. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Fichier à ajouter sur le site.",
              fichier=None, url=None, lien=None),
@@ -23,6 +42,10 @@ SOURCES = {
              fichier=None, url=None, lien=None),
     ],
     "svt": [
+        dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
+             titre="Sujet de SVT", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
+             fichier="college/bfem/sujets/svt/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
+
         dict(annee="2018", groupe="r", session="Session de remplacement · octobre 2018", session_court="Remplacement",
              titre="Sujet de SVT", note="Session de remplacement, premier groupe, octobre 2018. Durée 1 h 30, coefficient 2. Fichier d’origine : AUF.",
              fichier="college/bfem/sujets/svt/2018_octobre_remplacement.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/Sujet-4-Octobre-2018-Remplacement.pdf",
@@ -69,12 +92,20 @@ SOURCES = {
              corrige=dict(fichier="college/bfem/sujets/svt/2015_secours_juillet_corrige.pdf", note="Corrigé de la session de secours de juillet 2015, extrait du document AUF. Non officiel : document d’un tiers."), lien="Ouvrir le sujet (PDF)"),
     ],
     "physique-chimie": [
+        dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
+             titre="Sujet de physique-chimie", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
+             fichier="college/bfem/sujets/physique-chimie/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
+
         dict(annee="2016", groupe="1", session="Session d’octobre 2016 · 1<sup>er</sup> groupe", session_court="Octobre 2016",
              titre="Sujet de sciences physiques", note="Épreuve de sciences physiques du 1<sup>er</sup> groupe, session d’octobre 2016. Durée 1 h 30, coefficient 2. L’en-tête porte le titre du BFEM mais pas le sceau du ministère. Fichier d’origine : AUF.",
              fichier="college/bfem/sujets/physique-chimie/2016_octobre_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2016-Physique-Chimie-octobre.pdf",
              lien="Ouvrir le sujet (PDF)"),
     ],
     "francais": [
+        dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
+             titre="Composition française et texte suivi de questions", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
+             fichier="college/bfem/sujets/francais/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
+
         dict(annee="2017", groupe="1", session="Session normale · juillet 2017", session_court="Juillet 2017",
              titre="Sujet de composition française", note="Épreuve de composition française, 2 h, coefficient 2. En-tête officiel : ministère de l’Éducation nationale, Direction des examens et concours. Fichier d’origine : AUF.",
              fichier="college/bfem/sujets/francais/2017_juillet_composition.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2017-Franc%CC%A7ais-Juillet.pdf",
