@@ -46,6 +46,8 @@ def table(entetes, lignes):
     return t + "</table></div>"
 
 def fig(svg, legende):
+    if "<svg" in svg and not svg.rstrip().endswith("</svg>"):
+        svg += "</svg>"
     return f'<div class="fig">{svg}<p class="cap">{legende}</p></div>'
 
 def hl(s): return f'<span class="hl">{s}</span>'

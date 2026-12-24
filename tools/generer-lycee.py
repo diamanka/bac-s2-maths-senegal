@@ -363,7 +363,7 @@ def main():
                             '<ul class="cards-fiches">' + "".join(
                         (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}#entrainement" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
                          f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>5 exercices corrigés · {T} {sl}</small></a></li>'
-                         if (_fr_prem or _en_prem) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
+                         if (_fr_prem or _en_prem or (nk == "premiere" and sk in ("s1", "s2") and mk == "svt" and c == "Biologie · Organisation structurale et ultrastructurale de la cellule")) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
                          f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
                          f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>')
                         for i, c in enumerate(chs)) + '</ul>')

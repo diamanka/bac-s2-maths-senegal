@@ -40,6 +40,7 @@ for _slug, _svg, _leg in [
     SCH.ajouter(_par[_slug], _svg, _leg)
 # SVT de Première (liste de chapitres fournie par Ousmane) : fiches S1 et S2, même contenu.
 from fiches_lycee.premiere_svt import SVT_ALL
+SCH.ajouter(next(c for c in SVT_ALL if c["slug"] == "cellule-organisation"), SCH.cellule_comparee(), "Comparaison de trois cellules types (schéma original, non à l’échelle).", sec=0)
 for _slug, _svg, _leg in [
     ("echanges-cellulaires", SCH.osmose(), "Osmose : l’eau traverse la membrane vers le milieu le plus concentré."),
     ("structure-globe", SCH.couches(), "Couches internes du globe, de la croûte au noyau."),
