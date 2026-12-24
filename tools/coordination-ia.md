@@ -2224,3 +2224,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 2026-12-24 11 h 40 (Paris) — Claude (Ousmane), onglet « Années » de l'accueil du bac
 - Demande d'Ousmane : dans le menu de l'accueil du bac, « Années » doit mener à la section des années de cette même page, pas à la page séparée `annees/`. `bac.html` : lien `annees/` remplacé par l'ancre `#annees` (la page `annees/` reste accessible ailleurs). Cache v632.
+
+### 2026-12-24 11 h 50 (Paris) — Claude (Ousmane), onglet Exercices retiré du menu de l'accueil du bac
+- Demande d'Ousmane : pas d'onglet « Exercices » dans le menu de l'accueil du bac (les exercices se trouvent dans les chapitres, par série et matière). `bac.html` : lien du menu supprimé ; le bouton « Exercices corrigés par chapitre » du haut de page et la page `exercices/` sont conservés. Cache v633.
