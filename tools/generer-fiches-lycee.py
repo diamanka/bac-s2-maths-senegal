@@ -71,13 +71,16 @@ GEO_S2 = _copy.deepcopy(GEO_ALL)
 # Histoire de Première (liste fournie par Ousmane, 8 chapitres) : S1 et S2, même liste.
 from fiches_lycee.premiere_hist_a import H_A
 from fiches_lycee.premiere_hist_b import H_B
+from fiches_lycee.premiere_hist_c import H_C
 from fiches_lycee import schemas_hist as SH
-HIST_ALL = H_A + H_B
+HIST_ALL = H_A + H_B + H_C
 _hpar = {c["slug"]: c for c in HIST_ALL}
 SH.ajouter(_hpar["hist-03"], SH.regles("Les règles de la conférence de Berlin", ["Liberté de commerce dans le bassin du Congo", "Libre navigation sur le Congo et le Niger", "Occupation effective pour être reconnu"]), "Les principes adoptés à Berlin en 1884-1885 (schéma simplifié).", sec=1)
 SH.ajouter(_hpar["hist-05"], SH.frise("1914-1918 : chronologie de la Première Guerre mondiale", [("1914","Sarajevo"),("1916","Verdun, la Somme"),("1917","États-Unis entrent"),("1918","Armistice")]), "Les grandes dates de la guerre (schéma simplifié).", sec=1)
 SH.ajouter(_hist06 := _hpar["hist-06"], SH.chaine("La chaîne de la crise de 1929", ["Krach boursier", "Faillites bancaires", "Baisse de la consommation", "Chômage", "Protectionnisme"]), "Enchaînement des causes et conséquences de la crise (schéma simplifié).", sec=0)
 SH.ajouter(_hpar["hist-08"], SH.frise("1939-1945 : chronologie de la Seconde Guerre mondiale", [("1939","Pologne"),("1940","Défaite française"),("1941","Pearl Harbor"),("1944","Normandie"),("1945","Fin en Europe")]), "Les grandes dates de la guerre (schéma simplifié).", sec=1)
+SH.ajouter(_hpar["hist-12"], SH.frise("1905-1922 : de la révolution avortée à l’URSS", [("1905","Défaite face au Japon"),("1917","Février et octobre"),("1918","Brest-Litovsk"),("1922","Création de l’URSS")]), "Les grandes étapes de la révolution russe (schéma simplifié).", sec=1)
+SH.ajouter(_hpar["hist-13"], SH.frise("1911-1945 : la Chine en révolution et en guerre", [("1911","Révolution"),("1912","République"),("1931","Mandchourie"),("1937","Guerre"),("1945","Fin de la guerre")]), "Les grandes étapes de la Chine de 1911 à 1945 (schéma simplifié).", sec=1)
 HG_S1 = HIST_ALL + GEO_ALL
 HG_S2 = _copy.deepcopy(HIST_ALL) + GEO_S2
 LOTS = {

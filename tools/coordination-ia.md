@@ -2437,3 +2437,10 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 - Histoire et géographie sont regroupées dans un même dossier : `fiches/premiere-s1-histoire-geographie/` et `fiches/premiere-s2-histoire-geographie/` (31 fiches chacun : 8 histoire, 23 géographie). Les anciens dossiers `premiere-s1-geographie` et `premiere-s2-geographie` sont supprimés.
 - Contrôle : formules KaTeX valides (7 343, 0 erreur), rendu 390 px propre.
 - Reste : SVT, physique-chimie et mathématiques à élargir au même niveau de détail ; listes des autres matières à recevoir.
+
+### 24 décembre 2026 — Claude pour Ousmane, 15 h 35 (Paris) : compléments d'histoire de Première
+- Ajout de six thèmes à la liste d'histoire de huit chapitres (les huit restent inchangés) : syndicalisme et socialisme ; impérialisme en Asie ; impérialisme en Amérique et dans les Caraïbes ; révolution russe ; Chine de 1911 à 1945 ; Sénégal dans la Première Guerre mondiale.
+- Source de ces six thèmes : liste trouvée en ligne (DeepSeek), non officielle : à vérifier avec le programme officiel. Ousmane a demandé ce complément à la voix.
+- Fiches : `tools/fiches_lycee/premiere_hist_c.py` (hist-09 à hist-14). Deux frises ajoutées (révolution russe, Chine).
+- Dossiers : 37 fiches par série (14 histoire, 23 géographie).
+- Contrôle : formules KaTeX valides (7 343, 0 erreur), rendu 390 px propre.
