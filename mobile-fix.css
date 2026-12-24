@@ -1,0 +1,7 @@
+/* Affichage mobile : évite le défilement horizontal de la page (formules longues, tableaux, images). */
+img{max-width:100%;height:auto}
+@media (max-width:760px){
+  math[display="block"],mjx-container[display="true"],.katex-display{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden}
+  p,dd,blockquote,figcaption{overflow-x:auto;overflow-y:hidden}
+  table{display:block;max-width:100%;overflow-x:auto}
+}

@@ -189,7 +189,7 @@ section[id],main [id]{scroll-margin-top:84px}
 .fam li a:hover .fm{color:var(--accent-ink)}
 .fam .note{margin-top:12px;font-size:.85rem;color:var(--ink-2);font-style:italic}
 /* ---------- Index par année ---------- */
-.ygrid2{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.ygrid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;margin-top:18px}
 .ygrid2 a{
   font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.88rem;font-weight:600;
   display:block;padding:10px 14px;min-height:44px;min-width:56px;color:var(--ink);
@@ -197,6 +197,7 @@ section[id],main [id]{scroll-margin-top:84px}
   transition:background .15s ease,border-color .15s ease,transform .15s ease;
 }
 .ygrid2 a small{display:block;font-weight:400;font-size:.78rem;color:var(--ink-2)}
+.ygrid2 a{text-align:center}
 .ygrid2 a:hover{background:var(--accent);border-color:transparent;transform:translateY(-2px)}
 .ygrid2 a:hover small{color:var(--accent-ink)}
 /* ---------- Méthode ---------- */

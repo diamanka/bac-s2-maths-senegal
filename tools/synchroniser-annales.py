@@ -2088,6 +2088,8 @@ def main():
                 if titre:
                     desc = f'{titre}. Annales du bac sénégalais : sujets et corrigés en ligne, Annales Bac Sénégal.'
                     tags += f'<meta name="description" content="{escape(desc[:200], quote=True)}">'
+        if 'mobile-fix.css' not in h and 'name="viewport"' in h and not re.search(r'name=["\']robots["\'][^>]*noindex',h,re.I):
+            tags+=f'<link rel="stylesheet" href="{url(p,"mobile-fix.css?v=1")}">'
         if tags:
             h,n=re.subn(r'<meta\s+charset=[^>]+>',lambda m:m[0]+tags,h,count=1,flags=re.I)
             assert n, f'En-tête sans jeu de caractères : {p}'
