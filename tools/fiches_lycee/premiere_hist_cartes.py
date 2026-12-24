@@ -37,6 +37,25 @@ REGIONS_1914=[
  ['Indépendance (beige)','Liberia, indépendant depuis 1847 ; Éthiopie (Abyssinie sur la carte), qui préserve son indépendance après Adoua en 1896.']
 ]
 
+POWER_COLORS={
+ 'France (violet)':('France','Violet','#b993d6'),
+ 'Royaume-Uni (rose)':('Royaume-Uni','Rose','#ffb3bb'),
+ 'Allemagne (bleu)':('Allemagne','Bleu','#1517e9'),
+ 'Belgique (jaune-orangé)':('Belgique','Jaune-orangé','#ffcc00'),
+ 'Portugal (vert foncé)':('Portugal','Vert foncé','#008000'),
+ 'Italie (vert clair)':('Italie','Vert clair','#92ff43'),
+ 'Espagne (jaune vif)':('Espagne','Jaune vif','#ffe900'),
+ 'Indépendance (beige)':('Indépendance','Beige','#e8dcb3')
+}
+
+def power_table(rows):
+    result=[]
+    for key,explanation in rows:
+        name,color,swatch=POWER_COLORS[key]
+        label=f'<strong class="map-key" style="display:block;font-size:1.16em;line-height:1.25;font-weight:800">{name}</strong><span style="display:inline-flex;align-items:center;gap:5px;font-size:.88em;margin-top:3px"><span aria-hidden="true" style="display:inline-block;flex:0 0 .85em;width:.85em;height:.85em;border:1px solid #6b7280;border-radius:2px;background:{swatch}"></span>{color}</span>'
+        result.append((label,explanation))
+    return '<div id="legende-1914" style="scroll-margin-top:12px">'+table(['Puissance / couleur','Territoires et repères'],result)+'</div>'
+
 COMMON_REF='Programme CNHG, septembre 2004, Première, histoire, leçons 6 et 8 (Office du Baccalauréat, PDF du programme p. 24–25). UNESCO, Histoire générale de l’Afrique, vol. VI–VII. Fiche pédagogique non officielle ; les supports de travail sont intégralement intégrés à la page.'
 
 def enrichir(c,n):
@@ -49,7 +68,7 @@ def enrichir(c,n):
         c['source']=COMMON_REF+' Carte : H. Kiepert, Africa, Neuer Handatlas nº 33 (1870), collection Leibniz-Institut für Länderkunde, Wikimedia Commons (CC0).'
         c['sections']=[
           ('Carte historique de 1870', C1870+'<p>Cette carte originale de 1870, en allemand, représente aussi le relief et les cours d’eau. Les contours colorés et les noms d’époque sont à analyser comme des indications historiques ; les zones intérieures ne sont pas forcément des espaces sans États ni pouvoirs. Le tableau traduit et contextualise l’information pour étudier sans consulter un autre site.</p>'),
-          ('Un continent aux situations politiques multiples','<p>À la veille de la forte accélération des conquêtes coloniales, l’implantation européenne demeure très inégale. Dans certaines régions, des comptoirs relient le commerce intérieur aux marchés extérieurs. D’autres territoires, comme l’Algérie et le Cap, sont déjà soumis à une colonisation plus étendue. De nombreux États, royaumes et sociétés africains organisent leurs propres activités, alliances, échanges et institutions.</p>'+table(['Région','Repères vers 1870'],REGIONS_1870)),
+          ('Un continent aux situations politiques multiples','<p>À la veille de la forte accélération des conquêtes coloniales, l’implantation européenne demeure très inégale. Dans certaines régions, des comptoirs relient le commerce intérieur aux marchés extérieurs. D’autres territoires, comme l’Algérie et le Cap, sont déjà soumis à une colonisation plus étendue. De nombreux États, royaumes et sociétés africains organisent leurs propres activités, alliances, échanges et institutions.</p>'+table(['Région','Repères vers 1870'],[(f'<strong class="map-key" style="display:block;font-size:1.16em;line-height:1.25;font-weight:800">{a}</strong>',b) for a,b in REGIONS_1870])),
           ('Le Sénégal et l’Afrique occidentale','<p>Saint-Louis et Gorée constituent des points anciens de présence française ; Dakar connaît un essor à partir du milieu du XIXe siècle. Les autorités françaises étendent leur influence, notamment dans la vallée du Sénégal, mais les royaumes et pouvoirs locaux continuent d’agir, de négocier et de résister. Une implantation sur la côte ne signifie donc pas que tout le territoire du Sénégal actuel est déjà conquis.</p>'),
           ('Du commerce au partage territorial','<p>Les rivalités commerciales, les intérêts stratégiques et la recherche de prestige s’accentuent au cours de la seconde moitié du XIXe siècle. Les transformations aboutissent, entre autres, à la conférence de Berlin (1884–1885), puis aux conquêtes, accords et résistances qui modifient progressivement les frontières. Compare avec <a href="hist-p08.html">la carte de 1914 intégrée à la leçon 8</a>.</p>')]
         c['exemples']=[('Commentaire guidé, entièrement sur cette page','<p><b>Observation :</b> des zones littorales apparaissent clairement sur le document, alors que le statut de nombreux espaces intérieurs reste difficile à déduire. <b>Explication :</b> les implantations européennes sont localisées et inégales ; les États africains jouent toujours un rôle majeur. <b>Limite :</b> la carte est conçue par un cartographe européen ; elle n’est ni un recensement de tous les États africains ni une photographie uniforme du contrôle territorial.</p>')]
@@ -63,7 +82,7 @@ def enrichir(c,n):
         c['source']=COMMON_REF+' Carte de synthèse : Hogweard, Carte de l’Afrique en 1914 (1er octobre 2024), Wikimedia Commons, domaine public déclaré ; fichier original SHA-1 94133dba20685ea12521331f0f8ae95241967673. Référence historique complémentaire : Wagner & Debes, Africa, 1914, Library of Congress (notice 2021668660).'
         c['sections']=[
           ('Carte commentée de l’Afrique vers 1914',C1914+'<p>La carte représente les principales possessions et zones de domination à la veille de la Première Guerre mondiale. Les couleurs signalent les puissances coloniales ou les situations d’indépendance, non un contrôle identique dans chaque région. L’occupation britannique de l’Égypte date de 1882 ; le protectorat britannique formel est proclamé en décembre 1914, après le début du conflit.</p>'),
-          ('Les principales puissances et leurs territoires',table(['Légende / statut','Exemples à localiser'],REGIONS_1914)+'<p>Les protectorats, colonies et dépendances ne présentent pas tous le même statut juridique. L’AOF et l’AEF sont des fédérations coloniales françaises : les anciennes dénominations (Côte-de-l’Or, Haut-Sénégal et Niger, Rhodésies, etc.) ne coïncident pas toujours avec les États actuels.</p>'),
+          ('Les principales puissances et leurs territoires',power_table(REGIONS_1914)+'<p>Les protectorats, colonies et dépendances ne présentent pas tous le même statut juridique. L’AOF et l’AEF sont des fédérations coloniales françaises : les anciennes dénominations (Côte-de-l’Or, Haut-Sénégal et Niger, Rhodésies, etc.) ne coïncident pas toujours avec les États actuels.</p>'),
           ('Le Sénégal dans l’Afrique occidentale française','<p>L’Afrique occidentale française est constituée en 1895 et Dakar devient sa capitale en 1902. Le Sénégal est intégré à cette organisation régionale, qui comprend plusieurs colonies ; les limites et structures administratives évoluent. Les activités, notamment l’arachide, les transports et les villes portuaires, sont insérées dans les circuits coloniaux. Les populations ne sont pas de simples objets de la domination : elles négocient, travaillent, organisent leurs communautés et opposent des résistances.</p>'),
           ('Comparer 1870 et 1914 : un changement majeur','<p>En 1870, la présence coloniale européenne reste concentrée dans des noyaux de domination et de nombreux ports, tandis que des puissances africaines contrôlent d’importants espaces. Entre 1870 et 1914, l’impérialisme européen s’accélère : rivalités politiques, commerciales et stratégiques, conférences, accords et conquêtes. La conférence de Berlin (1884–1885) favorise la compétition sans partager elle-même chaque territoire. En 1914, la quasi-totalité de l’Afrique est revendiquée ou administrée par des puissances coloniales, à l’exception notable de l’Éthiopie et du Liberia.</p>'+table(['Vers 1870','Vers 1914'],[['Implantations inégales et souverainetés africaines nombreuses.','Territoires coloniaux beaucoup plus étendus, statuts divers.'],['Comptoirs, commerce, premières colonisations.','Fédérations coloniales, administrations, exportations et infrastructures.'],['Autonomie de nombreux États et sociétés.','Indépendance du Liberia et de l’Éthiopie ; résistances et négociations continuent.']])+'<p>Voir aussi <a href="hist-p06.html">la carte d’époque de 1870, sur notre site</a>.</p>'),
           ('Limites du document','<p>Une carte de synthèse réalisée de nos jours aide à visualiser les statuts et les lieux. Elle simplifie nécessairement les situations historiques, ne démontre ni les conditions de vie ni l’étendue concrète de l’autorité dans chaque localité. Elle doit être distinguée d’un document d’époque et complétée par des connaissances historiques.</p>')]
@@ -74,4 +93,26 @@ def enrichir(c,n):
            ("Associe Sénégal, Nigeria, Congo belge, Angola, Togo, Libye et Sahara espagnol à leurs puissances vers 1914.","<p>Sénégal : France ; Nigeria : Royaume-Uni ; Congo belge : Belgique ; Angola : Portugal ; Togo : Allemagne ; Libye : Italie ; Sahara espagnol : Espagne.</p>"),
            ("Commentaire : explique la phrase « une couleur ne suffit pas à établir un contrôle uniforme ».","<p>La couleur code un statut ou une revendication. Dans un protectorat, l’autorité locale peut subsister formellement ; dans de nombreux territoires, les administrations restent inégalement implantées et les populations conservent des formes d’autonomie ou de résistance. Il faut donc distinguer carte politique et réalité du pouvoir.</p>"),
            ("Sujet type : « Comparez les positions européennes en Afrique en 1870 et en 1914. » Rédige une introduction et propose un plan.","<p>Au XIXe siècle, les relations entre l’Europe et l’Afrique se transforment profondément : les implantations commerciales et colonisations inégales s’étendent en quelques décennies. Comment expliquer ce passage à une domination territoriale étendue ? I. Diversité des positions vers 1870 ; II. Rivalités, Berlin et expansion coloniale ; III. Afrique vers 1914 : statuts, indépendances, résistances et limites du partage. La conclusion doit souligner que l’évolution est majeure mais que la souveraineté et la maîtrise effective ne coïncident pas partout.</p>")]
+    termes = ["implantations européennes", "comptoirs", "colonisation", "souveraineté", "royaumes", "conférence de Berlin", "Liberia", "Éthiopie", "Afrique occidentale française", "Afrique équatoriale française", "protectorat", "contrôle effectif", "résistances", "carte de synthèse", "document d’époque"]
+    import re
+    def relief(texte):
+        # Un terme est signalé au plus une fois par passage. Ne jamais modifier les balises ou liens.
+        chunks=re.split(r'(<[^>]*>)',texte)
+        seen=set();depth=0
+        for i,chunk in enumerate(chunks):
+            if i%2:
+                if re.match(r'<(?:strong|b|a|svg)\b',chunk,flags=re.I):depth+=1
+                if re.match(r'</(?:strong|b|a|svg)\b',chunk,flags=re.I):depth=max(0,depth-1)
+                continue
+            if depth:continue
+            for term in termes:
+                if term in seen:continue
+                pattern=re.compile(r'(?<![\w])'+re.escape(term)+r'(?![\w])',re.I)
+                if pattern.search(chunk):
+                    chunk=pattern.sub(lambda m:'<strong class="map-key">'+m.group(0)+'</strong>',chunk,count=1);seen.add(term)
+            chunks[i]=chunk
+        return ''.join(chunks)
+    c['retenir']=[relief(t) for t in c['retenir']]
+    c['sections']=[(t,relief(h)) for t,h in c['sections']]
+    c['exemples']=[(t,relief(h)) for t,h in c['exemples']]
     return c

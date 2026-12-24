@@ -5,6 +5,7 @@ from html import escape
 from .premiere_svt_s1 import SVT_S1
 from .premiere_svt_s2 import SVT_S2
 from .premiere_svt import SVT_ALL
+from .premiere_svt_detail import enrichir as approfondir_s2
 
 def parcours(serie, legacy):
     courses=deepcopy(SVT_S1 if serie=="s1" else SVT_S2)
@@ -24,6 +25,8 @@ def parcours(serie, legacy):
                     e=(e[0],"La rhyolite : composition chimique globale proche de celle du granite, mais texture généralement plus fine.")
                 c["exercices"].append(e)
         if not 5<=len(c["exercices"])<=10: raise ValueError(f"{serie} {slug} {len(c['exercices'])}")
+    if serie=="s2":
+        for c in courses: approfondir_s2(c)
     links_s1={
       "constituants-matiere-vivante":["cellule-organisation"],"enzymes":["respiration"],"support-information-genetique":["synthese-proteines"],
       "respiration-fermentations":["respiration","fermentation"],"structure-globe":["introduction-geologie"],"tectonique-plaques":["introduction-geologie"],
