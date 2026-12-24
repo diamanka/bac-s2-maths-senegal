@@ -2227,3 +2227,7 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 2026-12-24 11 h 50 (Paris) — Claude (Ousmane), onglet Exercices retiré du menu de l'accueil du bac
 - Demande d'Ousmane : pas d'onglet « Exercices » dans le menu de l'accueil du bac (les exercices se trouvent dans les chapitres, par série et matière). `bac.html` : lien du menu supprimé ; le bouton « Exercices corrigés par chapitre » du haut de page et la page `exercices/` sont conservés. Cache v633.
+
+### 2026-12-24 11 h 30 (Paris) — Claude (Ousmane), Lycée : pages Première et Seconde (structure)
+- Demande d'Ousmane (voix) : pour Première (S1, S2, L1, L2) et Seconde (S et L), même parcours que la terminale : niveau → séries → matières → page matière (fiches de cours puis séries d'exercices). Créé par `tools/generer-lycee.py` (liste des matières dans `NIVEAUX`, à relancer après modification) : `lycee/`, `lycee/premiere/`, `lycee/seconde/`, 6 pages série, 1 page par matière (67 pages au total). Les fiches et exercices sont « en préparation » : aucun contenu de fiche créé, aucune fiche de maths S1/S2 touchée.
+- Listes de matières déduites de : programme officiel de SVT 2015 (Seconde L et S ; Première L2, S1, S2 ; pas de L1), orientation en seconde (sencampus) et organisation des séries en terminale sur ce site. **À valider par Ousmane** (philosophie en L, histoire-géographie en S, langues en L1 et L2). Générateur : exit 0, 0 Traceback sur copie propre ; rendu mobile vérifié, sans débordement. Cache v634.
