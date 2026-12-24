@@ -55,7 +55,8 @@ def hl(s): return f'<span class="hl">{s}</span>'
 def dt(s): return f'<span class="dt">{s}</span>'
 
 def exo(num, enonce, corrige):
-    return (f'<h3>Exercice {num}</h3><p>{enonce}</p>'
+    contenu = enonce if enonce.startswith('<div class="exercise-document">') else f'<p>{enonce}</p>'
+    return (f'<h3>Exercice {num}</h3>{contenu}'
             f'<details><summary>Voir le corrigé</summary>{corrige}</details>')
 
 import sys, pathlib
