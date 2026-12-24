@@ -2250,3 +2250,7 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 2026-12-24 12 h 30 (Paris) — Claude (Ousmane), Lycée : style aligné sur la terminale
 - Demande d'Ousmane : onglets, encadrés et listes de Première / Seconde doivent suivre le style de la terminale. `tools/generer-lycee.py` : même palette et mêmes composants que les pages terminale (bandeau d'en-tête avec filet tricolore, cartes `.ch` à bord bleu pour séries et matières, onglets « 📚 Fiches de révision » (ocre) et « ✏️ Exercices corrigés » (violet), fiches en cartes dégradées numérotées, exercices en encadrés violets, bouton « ← » bleu). Pages du Lycée, de Première, de Seconde régénérées (67 pages). Rendu vérifié sur mobile, sans débordement. Cache v639.
+
+
+### 24 décembre 2026 — Dot, 11 h 30 (Paris) : cinq exercices du P12, S1/S2
+- Programme officiel p. 158–159, notions et limites contrôlées (Office du Bac) et compétences attestées par 2025GS27NA0133, exercice 5.2, et 07 G 27 A 01, exercice 4. Ajouter banque originale sur géométrie des fentes de Young, mesure des interfranges, ordres algébriques, variations de paramètres et lumière à plusieurs couleurs ; deux dessins et un tableau. Corriger le repère erroné dans la fiche interférences : k=2 correspond à la troisième frange sombre côté positif, la deuxième à 1,5i ; distinguer n interfranges de N=n+1 franges. Préciser phase initiale et amplitude. Conserver ch08 et le cours antérieur. Aucun sujet/corrigé d’annales ou fichier de navigation de Claude modifié. Vérifier affichage et accès publics.
