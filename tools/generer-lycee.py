@@ -233,7 +233,7 @@ import json as _json, pathlib as _pl
 _ip = _pl.Path(__file__).parent / "fiches-lycee-index.json"
 PRETES = _json.loads(_ip.read_text(encoding="utf-8")) if _ip.exists() else {}
 # Nouvelles ressources Première : ordre du parcours vérifié dans l’index des fiches.
-for _s, _m in (("l1","histoire-geographie"),("l2","histoire-geographie"),("l1","espagnol"),("l2","espagnol"),("s2","espagnol"),("l2","economie"),("l1","maths"),("l2","maths"),("l2","physique"),("s2","italien"),("l1","italien"),("l2","italien"),("l1","arabe"),("l2","arabe"),("l1","latin"),("l1","grec"),("l2","svt"),("s2","allemand"),("l1","allemand"),("l2","allemand"),("s2","portugais"),("l1","portugais"),("l2","portugais"),("l1","russe"),("l2","russe"),("l1","philosophie"),("l2","philosophie")):
+for _s, _m in (("s1","histoire-geographie"),("s2","histoire-geographie"),("l1","histoire-geographie"),("l2","histoire-geographie"),("l1","espagnol"),("l2","espagnol"),("s2","espagnol"),("l2","economie"),("l1","maths"),("l2","maths"),("l2","physique"),("s2","italien"),("l1","italien"),("l2","italien"),("l1","arabe"),("l2","arabe"),("l1","latin"),("l1","grec"),("l2","svt"),("s2","allemand"),("l1","allemand"),("l2","allemand"),("s2","portugais"),("l1","portugais"),("l2","portugais"),("l1","russe"),("l2","russe"),("l1","philosophie"),("l2","philosophie")):
     _p=PRETES.get(f"premiere/{_s}/{_m}", {})
     if _p: CHAPITRES[("premiere",_s,_m)] = list(_p)
 
@@ -354,7 +354,7 @@ def main():
                 if chs:
                     _fr_prem = nk == "premiere" and mk == "francais"
                     _en_prem = nk == "premiere" and mk == "anglais"
-                    _hg_l_prem = nk == "premiere" and sk in ("l1","l2") and mk == "histoire-geographie"
+                    _hg_l_prem = nk == "premiere" and sk in ("s1","s2","l1","l2") and mk == "histoire-geographie"
                     _esp_prem = nk == "premiere" and sk in ("s2","l1","l2") and mk == "espagnol"
                     _eco_prem = nk == "premiere" and sk == "l2" and mk == "economie"
                     _math_l_prem = nk == "premiere" and sk in ("l1","l2") and mk == "maths"
@@ -395,11 +395,15 @@ def main():
                             '<p>Dans le même ordre que les fiches : essayez d’abord, puis ouvrez le corrigé.</p></div>'
                             '<ul class="cards-fiches">' + "".join(
                         (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}#entrainement" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>{"3 exercices et sujets types corrigés" if _hg_l_prem else "5 exercices corrigés"} · {T} {sl}</small></a></li>'
+                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>{"Exercices et sujets types corrigés" if _hg_l_prem else "10 exercices corrigés" if _en_prem else "5 exercices corrigés"} · {T} {sl}</small></a></li>'
                          if (_fr_prem or _en_prem or _hg_l_prem or _esp_prem or _eco_prem or _math_l_prem or _pc_l_prem or _ita_prem or _ar_prem or _anc_prem or _svt_l_prem or _de_prem or _pt_prem or _ru_prem or _ph_init or (nk == "premiere" and sk in ("s1", "s2") and mk == "svt" and c == "Biologie · Organisation structurale et ultrastructurale de la cellule")) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
                          f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
                          f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>')
                         for i, c in enumerate(chs)) + '</ul>')
+                    if _hg_l_prem and sk in ("s1","s2"):
+                        sup=f"{r}fiches/premiere-{sk}-histoire-geographie/"
+                        fiches+=f'<div class="intro-box"><h3>Pour approfondir la leçon 17</h3><p><a href="{sup}hist-06.html">La crise de 1929</a> · <a href="{sup}hist-07.html">La montée des fascismes en Europe</a></p></div>'
+                        exos+=f'<div class="intro-box"><h3>Exercices complémentaires · leçon 17</h3><p><a href="{sup}hist-06.html#entrainement">La crise de 1929</a> · <a href="{sup}hist-07.html#entrainement">La montée des fascismes en Europe</a></p></div>'
                     if _de_prem or _pt_prem:
                         cut=6 if _de_prem else 5
                         marker=f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][chs[cut]]}'

@@ -75,41 +75,10 @@ for _c in SVT_ALL:
     _x["source"] = _x.get("source", "") + " Même liste de chapitres pour S2 (la S2 est plus approfondie)."
     PC_SVT_S2.append(_x)
 
-# Géographie de Première (programme officiel trouvé sur officedubac.sn) : 23 leçons, S1 et S2.
+# Histoire et géographie de Première : 23 + 23 leçons nationales communes L/S.
+# Les deux anciens cours séparés crise/fascismes demeurent des approfondissements.
+from fiches_lycee.premiere_hg import HG_L, HG_S, HG_SUP
 import copy as _copy
-from fiches_lycee.premiere_geo_a import L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11
-from fiches_lycee.premiere_geo_b import GEO_B
-from fiches_lycee import schemas_geo as SG
-from fiches_lycee.premiere_geo_l import GEO_L  # before decorating the separate S resources
-GEO_ALL = [L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11] + GEO_B
-_gpar = {c["slug"]: c for c in GEO_ALL}
-SG.ajouter(_gpar["geo-03"], SG.transition(), "Les quatre phases de la transition démographique (schéma simplifié, non à l’échelle).", sec=1)
-SG.ajouter(_gpar["geo-06"], SG.pyramide(), "Exemple de pyramide des âges de type progressif (schéma simplifié).", sec=0)
-SG.ajouter(_gpar["geo-23"], SG.integration(), "Les étapes de l’intégration économique, du libre-échange à l’union économique et monétaire.", sec=0)
-SG.ajouter(_gpar["geo-04"], SG.flux(), "Un flux migratoire relie un lieu de départ à un lieu d’accueil (schéma simplifié).", sec=1)
-SG.ajouter(_gpar["geo-15"], SG.zones(), "Organisation schématique d’une ville en zones concentriques (schéma simplifié, non à l’échelle).", sec=1)
-SG.ajouter(_gpar["geo-22"], SG.echange(), "Les deux sens de l’échange entre le Nord et le Sud (schéma simplifié).", sec=1)
-GEO_S2 = _copy.deepcopy(GEO_ALL)
-# Histoire de Première (liste fournie par Ousmane, 8 chapitres) : S1 et S2, même liste.
-from fiches_lycee.premiere_hist_a import H_A
-from fiches_lycee.premiere_hist_b import H_B
-from fiches_lycee.premiere_hist_c import H_C
-from fiches_lycee import schemas_hist as SH
-from fiches_lycee.premiere_hist_l import HIST_L  # copy before S chapters are decorated
-HIST_ALL = H_A + H_B + H_C
-_hpar = {c["slug"]: c for c in HIST_ALL}
-SH.ajouter(_hpar["hist-03"], SH.regles("Les règles de la conférence de Berlin", ["Liberté de commerce dans le bassin du Congo", "Libre navigation sur le Congo et le Niger", "Occupation effective pour être reconnu"]), "Les principes adoptés à Berlin en 1884-1885 (schéma simplifié).", sec=1)
-SH.ajouter(_hpar["hist-05"], SH.frise("1914-1918 : chronologie de la Première Guerre mondiale", [("1914","Sarajevo"),("1916","Verdun, la Somme"),("1917","États-Unis entrent"),("1918","Armistice")]), "Les grandes dates de la guerre (schéma simplifié).", sec=1)
-SH.ajouter(_hist06 := _hpar["hist-06"], SH.chaine("La chaîne de la crise de 1929", ["Krach boursier", "Faillites bancaires", "Baisse de la consommation", "Chômage", "Protectionnisme"]), "Enchaînement des causes et conséquences de la crise (schéma simplifié).", sec=0)
-SH.ajouter(_hpar["hist-08"], SH.frise("1939-1945 : chronologie de la Seconde Guerre mondiale", [("1939","Pologne"),("1940","Défaite française"),("1941","Pearl Harbor"),("1944","Normandie"),("1945","Fin en Europe")]), "Les grandes dates de la guerre (schéma simplifié).", sec=1)
-SH.ajouter(_hpar["hist-12"], SH.frise("1905-1922 : de la révolution avortée à l’URSS", [("1905","Défaite face au Japon"),("1917","Février et octobre"),("1918","Brest-Litovsk"),("1922","Création de l’URSS")]), "Les grandes étapes de la révolution russe (schéma simplifié).", sec=1)
-SH.ajouter(_hpar["hist-13"], SH.frise("1911-1945 : la Chine en révolution et en guerre", [("1911","Révolution"),("1912","République"),("1931","Mandchourie"),("1937","Guerre"),("1945","Fin de la guerre")]), "Les grandes étapes de la Chine de 1911 à 1945 (schéma simplifié).", sec=1)
-SH.ajouter(_hpar["hist-01"], SH.chaine("Des innovations à la croissance industrielle", ["Progrès scientifiques (chimie, métallurgie)", "Machine à vapeur, acier produit en masse", "Grandes usines et concentration ouvrière", "Villes industrielles en expansion"]), "Enchaînement des transformations du XIXe siècle (schéma simplifié).", sec=0)
-SH.ajouter(_hpar["hist-02"], SH.regles("Trois familles de causes de l’impérialisme", ["Économiques : matières premières et débouchés", "Politiques : rivalité et prestige des États", "Idéologiques : mission civilisatrice et supériorité proclamée"]), "Les causes de l’impérialisme européen (schéma simplifié).", sec=0)
-SH.ajouter(_hpar["hist-04"], SH.frise("1886-1900 : la résistance et la défaite", [("1886","Mort de Lat Dior"),("1894","Reddition de Béhanzin"),("1898","Capture de Samory Touré"),("1900","Samory exilé au Gabon")]), "Quelques grandes dates de la résistance africaine (schéma simplifié).", sec=0)
-SH.ajouter(_hpar["hist-07"], SH.frise("1922-1936 : la montée des régimes autoritaires", [("1922","Mussolini au pouvoir en Italie"),("1929","Krach de Wall Street"),("1933","Hitler chancelier en Allemagne"),("1936","Guerre d’Espagne")]), "Les grandes étapes de la montée des fascismes (schéma simplifié).", sec=0)
-HG_S1 = HIST_ALL + GEO_ALL
-HG_S2 = _copy.deepcopy(HIST_ALL) + GEO_S2
 from fiches_lycee.premiere_espagnol import ESP_L, ESP_S
 from fiches_lycee.premiere_economie import ECO_L2
 from fiches_lycee.premiere_maths_l import MATHS_L
@@ -146,8 +115,8 @@ LOTS = {
     ("premiere", "l1", "maths"): ("premiere-l1-maths", _copy.deepcopy(MATHS_L)),
     ("premiere", "l2", "maths"): ("premiere-l2-maths", _copy.deepcopy(MATHS_L)),
     ("premiere", "l2", "economie"): ("premiere-l2-economie", _copy.deepcopy(ECO_L2)),
-    ("premiere", "l1", "histoire-geographie"): ("premiere-l1-histoire-geographie", _copy.deepcopy(HIST_L + GEO_L)),
-    ("premiere", "l2", "histoire-geographie"): ("premiere-l2-histoire-geographie", _copy.deepcopy(HIST_L + GEO_L)),
+    ("premiere", "l1", "histoire-geographie"): ("premiere-l1-histoire-geographie", _copy.deepcopy(HG_L)),
+    ("premiere", "l2", "histoire-geographie"): ("premiere-l2-histoire-geographie", _copy.deepcopy(HG_L)),
     ("premiere", "l1", "espagnol"): ("premiere-l1-espagnol", _copy.deepcopy(ESP_L)),
     ("premiere", "l2", "espagnol"): ("premiere-l2-espagnol", _copy.deepcopy(ESP_L)),
     ("premiere", "s2", "espagnol"): ("premiere-s2-espagnol", _copy.deepcopy(ESP_S)),
@@ -155,8 +124,8 @@ LOTS = {
     ("premiere", "s2", "francais"): ("premiere-s2-francais", _copy.deepcopy(FR_PREM)),
     ("premiere", "l1", "francais"): ("premiere-l1-francais", _copy.deepcopy(FR_PREM)),
     ("premiere", "l2", "francais"): ("premiere-l2-francais", _copy.deepcopy(FR_PREM)),
-    ("premiere", "s1", "histoire-geographie"): ("premiere-s1-histoire-geographie", HG_S1),
-    ("premiere", "s2", "histoire-geographie"): ("premiere-s2-histoire-geographie", HG_S2),
+    ("premiere", "s1", "histoire-geographie"): ("premiere-s1-histoire-geographie", _copy.deepcopy(HG_S)),
+    ("premiere", "s2", "histoire-geographie"): ("premiere-s2-histoire-geographie", _copy.deepcopy(HG_S)),
     ("premiere", "s1", "svt"): ("premiere-s1-svt", SVT_ALL),
     ("premiere", "s2", "svt"): ("premiere-s2-svt", PC_SVT_S2),
     ("premiere", "s1", "maths"): ("premiere-s1", CHAPS_S1),
@@ -189,5 +158,11 @@ for (nk, sk, mk), (dossier, chaps) in LOTS.items():
                 nxt = None
         (d / f"{c['slug']}.html").write_text(page(c, prev, nxt), encoding="utf-8")
         index.setdefault(f"{nk}/{sk}/{mk}", {})[c["titre"]] = f"fiches/{dossier}/{c['slug']}.html"
+# Les suppléments restent accessibles aux anciennes URL, hors du catalogue officiel.
+for sk in ("s1", "s2"):
+    d=RACINE / "fiches" / f"premiere-{sk}-histoire-geographie"
+    for c in _copy.deepcopy(HG_SUP):
+        c["retour"]=f"../../lycee/premiere/{sk}/histoire-geographie/"
+        (d/f"{c['slug']}.html").write_text(page(c,None,("hist-p17.html","Leçon 17 : crise et fascisme")),encoding="utf-8")
 (RACINE / "tools" / "fiches-lycee-index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
 print("fiches générées :", sum(len(v) for v in index.values()))
