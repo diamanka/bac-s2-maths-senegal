@@ -2235,3 +2235,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 24 décembre 2026 — Dot, 11 h (Paris) : banque P13/P14, physique S1/S2
 - Programme officiel Terminale S, chapitres P13 (p. 160) et P14 (p. 161), contrôlé : dix exercices originaux progressifs, cinq par chapitre, solutions dépliables, tableau de données et schéma de transitions. Limiter les exercices aux notions du programme ; le potentiel d’arrêt et la cellule sont explicitement hors programme P13, signalés comme approfondissements facultatifs sur la fiche native, sans retirer le contenu antérieur. Banque mixte ch08 préservée intégralement, lien depuis la fiche et les parcours S1/S2. Aucun sujet/corrigé d’annales ni fichier de navigation de Claude modifié. Vérifier la mise en ligne après Pages.
+
+### 2026-12-24 11 h 20 (Paris) — Claude (Ousmane), Première S2 : deuxième langue
+- Demande d'Ousmane : en Première S2, une deuxième langue est possible. Ajout des six langues vivantes (espagnol, allemand, arabe, italien, portugais, russe) à la liste de Première S2 dans `tools/generer-lycee.py` ; pages régénérées. Liste exacte des langues à confirmer par Ousmane. Cache v635.
