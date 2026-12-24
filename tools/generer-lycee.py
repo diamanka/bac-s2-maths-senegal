@@ -231,6 +231,11 @@ PALETTE = [("#1b5fc4", "#4aa3ff"), ("#1e8449", "#58d68d"), ("#16a085", "#48c9b0"
 import json as _json, pathlib as _pl
 _ip = _pl.Path(__file__).parent / "fiches-lycee-index.json"
 PRETES = _json.loads(_ip.read_text(encoding="utf-8")) if _ip.exists() else {}
+# Nouvelles ressources Première : ordre du parcours vérifié dans l’index des fiches.
+for _s, _m in (("l1","histoire-geographie"),("l2","histoire-geographie"),("l1","espagnol"),("l2","espagnol"),("s2","espagnol"),("l2","economie"),("l1","maths"),("l2","maths")):
+    _p=PRETES.get(f"premiere/{_s}/{_m}", {})
+    if _p: CHAPITRES[("premiere",_s,_m)] = list(_p)
+
 TABS_JS = """<script>(function(){document.documentElement.className+=" js";var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));function show(n){tabs.forEach(function(b){var on=b.id==="t-"+n;b.setAttribute("aria-selected",on);document.getElementById(b.getAttribute("aria-controls")).hidden=!on});}tabs.forEach(function(b){b.addEventListener("click",function(){var n=b.id.slice(2);show(n);try{history.replaceState(null,"","#"+n)}catch(e){}})});show(location.hash==="#exercices"?"exercices":"fiches");})();</script>"""
 
 
@@ -347,8 +352,16 @@ def main():
                 if chs:
                     _fr_prem = nk == "premiere" and mk == "francais"
                     _en_prem = nk == "premiere" and mk == "anglais"
+                    _hg_l_prem = nk == "premiere" and sk in ("l1","l2") and mk == "histoire-geographie"
+                    _esp_prem = nk == "premiere" and sk in ("s2","l1","l2") and mk == "espagnol"
+                    _eco_prem = nk == "premiere" and sk == "l2" and mk == "economie"
+                    _math_l_prem = nk == "premiere" and sk in ("l1","l2") and mk == "maths"
                     _intro = ('<p>Fiches communes de Première : œuvres, repères, méthodes et exercices. <a href="../../francais-programme.html">Consulter le programme et les sources</a>.</p>' if _fr_prem
                               else '<p>Thèmes adaptés aux séries L ou S, fiches et exercices en anglais. <a href="../../anglais-programme.html">Consulter le programme et les sources</a>.</p>' if _en_prem
+                              else '<p>Géographie : les 23 leçons du <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Geographie_Tle.pdf#page=33">programme publié par l’Office du Bac (PDF p.33–34)</a>. Les leçons d’histoire (<a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Histoire_Tle.pdf#page=24">programme p.24–25</a>) sont en préparation.</p>' if _hg_l_prem
+                              else '<p>Espagnol choisi comme langue vivante : dossiers et ateliers de révision fondés sur <a href="https://ojsspdc.ulpgc.es/ojs/index.php/ElGuiniguada/article/download/280/257/#page=13">l’étude du programme national de 2006</a>. Progression pédagogique non officielle ; PDF national intégral non retrouvé.</p>' if _esp_prem
+                              else '<p>Quatre chapitres et trois ateliers méthodologiques, d’après la <a href="https://studylibfr.com/doc/10213400/programme-e-g--1ere-l2">copie consultable du programme sénégalais d’économie générale de Première L2</a>. Exemples et exercices originaux.</p>' if _eco_prem
+                              else '<p>Onze fiches pédagogiques communes L1/L2 d’après le référentiel d’octobre 2006 : <a href="https://www.apams.gouv.sn/node/91">référence APAMS</a> et <a href="https://fr.scribd.com/document/919006876/Math-Series-l">copie web consultée, p.88–94</a>.</p>' if _math_l_prem
                               else '<p>Une fiche par chapitre du programme : l’essentiel du cours, les formules et une méthode.</p>')
                     fiches = ('<div class="intro-box"><span class="badge">Révision</span><h2>Fiches de révision</h2>'
                               + _intro + '</div><ul class="cards-fiches">') + "".join(
@@ -362,8 +375,8 @@ def main():
                             '<p>Dans le même ordre que les fiches : essayez d’abord, puis ouvrez le corrigé.</p></div>'
                             '<ul class="cards-fiches">' + "".join(
                         (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}#entrainement" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                         f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>5 exercices corrigés · {T} {sl}</small></a></li>'
-                         if (_fr_prem or _en_prem or (nk == "premiere" and sk in ("s1", "s2") and mk == "svt" and c == "Biologie · Organisation structurale et ultrastructurale de la cellule")) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
+                         f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>{"3 exercices et sujets types corrigés" if _hg_l_prem else "5 exercices corrigés"} · {T} {sl}</small></a></li>'
+                         if (_fr_prem or _en_prem or _hg_l_prem or _esp_prem or _eco_prem or _math_l_prem or (nk == "premiere" and sk in ("s1", "s2") and mk == "svt" and c == "Biologie · Organisation structurale et ultrastructurale de la cellule")) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
                          f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
                          f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>')
                         for i, c in enumerate(chs)) + '</ul>')
@@ -386,10 +399,14 @@ def main():
                          f'<section class="panel exos" id="exercices" role="tabpanel" aria-labelledby="t-exercices">{exos}</section>'
                          f'<a class="back" href="../">← {T} {sl}</a>' + TABS_JS)
                 page(f"lycee/{nk}/{sk}/{mk}/index.html", f"{ml} — {T} {sl}",
-                     f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices (en préparation).", r,
+                     (f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices." if nk=="premiere" and ((sk in ("l1","l2") and mk=="histoire-geographie") or (sk in ("s2","l1","l2") and mk=="espagnol") or (sk=="l2" and mk=="economie") or (sk in ("l1","l2") and mk=="maths")) else f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices (en préparation)."), r,
                      f"{escape(ml)} · {T} {sl}",
                      ("Fiches de révision et exercices corrigés. Programme tiré du web (non officiel), à vérifier."
-                      if (nk == "premiere" and mk == "maths") else
+                      if (nk == "premiere" and sk in ("s1","s2") and mk == "maths") else
+                      "Fiches de mathématiques et exercices corrigés, programme L documenté." if nk=="premiere" and sk in ("l1","l2") and mk=="maths" else
+                      "Fiches de géographie et sujets types corrigés ; histoire en préparation." if nk=="premiere" and sk in ("l1","l2") and mk=="histoire-geographie" else
+                      "Fiches de révision, textes originaux et exercices corrigés ; programme documenté par une source académique." if nk=="premiere" and sk in ("s2","l1","l2") and mk=="espagnol" else
+                      "Cours, méthodes et exercices corrigés, d’après une copie consultable du curriculum." if nk=="premiere" and sk=="l2" and mk=="economie" else
                       "Fiches de révision et exercices corrigés, selon le programme officiel."), corps)
     r = "../"
     corps = ('<div class="grid">'
