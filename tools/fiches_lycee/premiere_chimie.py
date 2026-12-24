@@ -296,3 +296,190 @@ C12 = mkc(12, "Thèmes : phosphates, engrais, matières plastiques", "🌱", "#1
     ])
 
 CHIMIE = [C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12]
+
+# ---- Enrichissement référencé IGEN 2008 (Première S1/S2) ----
+from .modele import fig
+_URL_CH = "https://joobpc.yolasite.com/resources/PROGRAMME_DE_SC_PHY/Progr%201%C3%A8re%20S.pdf"
+def _chsvg(label,body,h=205):
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 {h}" role="img" aria-label="{label}"><rect width="360" height="{h}" rx="8" fill="#ffffff"/><g fill="#203044" font-family="Arial,sans-serif" font-size="12">{body}</g></svg>'
+def _chadd(c,n,pg,h,sections=(),reperes=(),retenir=(),exercices=(),exemples=(),methode=(),pieges=()):
+    c["source"]=f'Fiche non officielle, exercices originaux et données fictives. <a href="{_URL_CH}#page={pg[0]-99}">Programme national de sciences physiques, IGEN, août 2008, pp. {pg[0]}–{pg[1]}</a> (Première S1/S2). Les transformations chimiques sont étudiées comme bilans ou résultats fournis, non comme protocoles.'
+    c["sous"]=f"Fiche leçon · Première S1/S2 · Chimie {n} · {h} h"
+    c["exo_anchor"]=True
+    c["sections"]+=list(sections)
+    c["formules"] += [[dt(a),hl(b)] for a,b in reperes]
+    c["retenir"]+=list(retenir)
+    c["exercices"]+=list(exercices)
+    c["exemples"]+=list(exemples)
+    c["methode"]+=list(methode)
+    c["pieges"]+=list(pieges)
+
+_iso=_chsvg("Isomères de chaîne de formule C4H10",
+'<rect x="14" y="12" width="332" height="76" rx="8" fill="#e0f2fe"/><text x="26" y="34" font-weight="bold">Butane</text><text x="26" y="62" font-size="17">CH₃–CH₂–CH₂–CH₃</text><rect x="14" y="102" width="332" height="91" rx="8" fill="#dcfce7"/><text x="26" y="123" font-weight="bold">2-méthylpropane</text><text x="26" y="151" font-size="17">CH₃–CH(CH₃)–CH₃</text><text x="26" y="176">Même formule brute ; connectivité différente.</text>')
+_chadd(C1,1,(120,121),3,
+sections=[("Analyse qualitative et quantitative","<p>Une analyse qualitative identifie les éléments présents dans un composé ; l’analyse quantitative évalue leurs masses ou proportions. Pour un composé de masse molaire M, la fraction massique w(X) d’un élément X permet de calculer son indice n(X)=w(X)×M/M(X). Les indices obtenus doivent être des entiers compatibles avec la masse molaire (tenir compte des arrondis). La présence de carbone ne suffit pas toujours à classer un composé comme organique, par exemple CO₂ ou les carbonates.</p>"),
+ ("Isomérie plane",fig(_iso,"Isomères de chaîne : les quatre carbones ne sont pas connectés de la même façon.")+"<p>L’isomérie de chaîne concerne l’enchaînement des carbones ; celle de position, l’emplacement d’une liaison ou d’un groupe ; celle de fonction, le groupe caractéristique. La géométrie spatiale est abordée dans les chapitres suivants.</p>")],
+reperes=[("Fraction massique","w(X) = m(X)/m"),("Indice d’un élément","n(X) = w(X) M / M(X)")],
+exercices=[("Un composé C,H,O contient 40 % C, 6,67 % H et 53,33 % O ; M=60 g/mol. Formule ?","Indices C=0,40×60/12=2 ; H≈4 ; O≈2. <b>C₂H₄O₂</b>."),
+ ("Calculer le pourcentage massique de carbone dans CH₄.","12/16×100=<b>75 %</b>."),
+ ("Écrire deux isomères de chaîne de C₄H₁₀.","<b>CH₃–CH₂–CH₂–CH₃</b> et <b>CH₃–CH(CH₃)–CH₃</b>."),
+ ("M=46 g/mol, 52,17 % C, 13,04 % H, reste O. Formule brute ?","C≈2, H≈6, O≈1 ; <b>C₂H₆O</b>."),
+ ("CH₃–CH₂OH et CH₃–O–CH₃ : nature de l’isomérie ?","Isomérie de <b>fonction</b> : alcool et éther, même formule C₂H₆O.")],
+methode=["Utiliser fractions massiques et masse molaire ; vérifier la cohérence des indices entiers."],
+pieges=["Confondre fraction massique et nombre d’atomes."])
+C1["retenir"][0]="La chimie organique étudie principalement les composés carbonés ; dans les structures usuelles neutres, C forme quatre liaisons, H une, O deux, N souvent trois."
+C1["sections"][1]=("Isomérie","<p>Deux isomères de constitution ont même formule brute mais connectivité différente ; leurs propriétés peuvent différer. Il faut comparer les enchaînements.</p>")
+
+_newman=_chsvg("Conformations de l’éthane en projection de Newman",
+'<text x="20" y="21" font-weight="bold">Éclipsée</text><text x="208" y="21" font-weight="bold">Décalée</text><circle cx="87" cy="93" r="32" fill="#fff" stroke="#64748b" stroke-width="2"/><circle cx="87" cy="93" r="4" fill="#172b42"/><g stroke="#b45309" stroke-width="5" stroke-linecap="round"><path d="M87 61 V33 M115 109 L141 124 M59 109 L33 124"/></g><g stroke="#1d4ed8" stroke-width="2.5"><path d="M87 93 V36 M87 93 L139 123 M87 93 L35 123"/></g><text x="80" y="27">H</text><text x="146" y="131">H</text><text x="18" y="131">H</text><circle cx="267" cy="93" r="32" fill="#fff" stroke="#64748b" stroke-width="2"/><circle cx="267" cy="93" r="4" fill="#172b42"/><g stroke="#b45309" stroke-width="3"><path d="M295 77 L321 62 M267 125 V155 M239 77 L213 62"/></g><g stroke="#1d4ed8" stroke-width="2.5"><path d="M267 93 V36 M267 93 L319 123 M267 93 L215 123"/></g><text x="260" y="27">H</text><text x="326" y="131">H</text><text x="199" y="131">H</text><text x="324" y="62">H</text><text x="259" y="168">H</text><text x="199" y="62">H</text><text x="18" y="189" fill="#1d4ed8">Bleu : C avant</text><text x="190" y="189" fill="#b45309">Orange : C arrière</text>')
+C2["retenir"][0]="Les alcanes acycliques saturés suivent CₙH₂ₙ₊₂ ; les cycloalcanes monocycliques saturés suivent CₙH₂ₙ."
+C2["formules"][0]=[dt("Alcane acyclique"),hl("CₙH₂ₙ₊₂")]
+_chadd(C2,2,(121,123),4,
+sections=[("Géométrie et conformations",fig(_newman,"Vue selon l’axe C–C de l’éthane : deux conformations d’une même molécule.")+"<p>Un carbone saturé à quatre liaisons simples est approximativement tétraédrique (terme scolaire « tétragonal », angle ≈109,5°). Une projection de Newman regarde selon la liaison C–C. Les conformations décalée et éclipsée peuvent s’interconvertir par rotation autour de la liaison simple sans briser de liaison.</p>"),
+ ("Nomenclature des chaînes ramifiées et cycliques","<p>Choisir la plus longue chaîne, numéroter avec les plus petits indices, repérer méthyle, éthyle et autres substituants. CH₃–CH(CH₃)–CH₂–CH₃ correspond au 2-méthylbutane. Pour une chaîne cyclique saturée monocyclique, le nom commence par cyclo-. Les formules générales supposent l’absence d’autres insaturations.</p>")],
+reperes=[("Cycloalcane monocyclique","CₙH₂ₙ"),("Combustion complète théorique","CₙH₂ₙ₊₂ + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O")],
+exercices=[("Nommer CH₃–CH(CH₃)–CH₃.","<b>2-méthylpropane</b>."),
+ ("Nommer CH₃–CH₂–CH(CH₃)–CH₂–CH₃.","<b>3-méthylpentane</b>."),
+ ("Formule du cyclohexane ?","<b>C₆H₁₂</b>."),
+ ("Un alcane acyclique a M=58 g/mol. Déterminer n.","M=12n+(2n+2)=14n+2 ; n=(58−2)/14=4 ; <b>C₄H₁₀</b>."),
+ ("La conformère décalée et l’éclipsée de l’éthane ont-elles des connectivités différentes ?","Non : conformations différentes d’une même molécule par rotation C–C.")],
+pieges=["Appliquer CₙH₂ₙ₊₂ aux cycles saturés."])
+
+_cistrans=_chsvg("Isomérie géométrique du but-2-ène",
+'<text x="16" y="25" font-weight="bold">cis (Z)</text><text x="199" y="25" font-weight="bold">trans (E)</text><g stroke="#334155" stroke-width="2"><path d="M61 91 H116 M61 97 H116 M61 91 L36 56 M61 97 L36 132 M116 91 L141 56 M116 97 L141 132 M241 91 H296 M241 97 H296 M241 91 L216 56 M241 97 L216 132 M296 91 L321 56 M296 97 L321 132"/></g><g fill="#fff"><rect x="53" y="87" width="13" height="13"/><rect x="109" y="87" width="13" height="13"/><rect x="233" y="87" width="13" height="13"/><rect x="289" y="87" width="13" height="13"/></g><g font-size="13"><text x="55" y="98">C</text><text x="111" y="98">C</text><text x="235" y="98">C</text><text x="291" y="98">C</text><text x="14" y="51">CH₃</text><text x="137" y="51">CH₃</text><text x="27" y="146">H</text><text x="140" y="146">H</text><text x="195" y="51">CH₃</text><text x="320" y="51">H</text><text x="207" y="146">H</text><text x="315" y="146">CH₃</text></g><text x="18" y="182">Deux groupes CH₃</text><text x="18" y="197">du même côté</text><text x="198" y="182">Groupes CH₃</text><text x="198" y="197">de côtés opposés</text>')
+C3["retenir"][0]="Alcènes et alcynes acycliques à une seule liaison multiple : CₙH₂ₙ (une double liaison) et CₙH₂ₙ₋₂ (une triple liaison)."
+C3["retenir"][2]="Règle de Markovnikov (cas usuels d’addition électrophile de HX sur un alcène dissymétrique, sans conditions particulières) : H s’ajoute généralement au carbone portant le plus d’hydrogènes."
+C3["sections"][1]=("Additions","<p>Une addition sur un alcène transforme généralement la double liaison en liaison simple. Sur un alcyne, une ou deux additions sont possibles selon la transformation ; un produit intermédiaire peut rester insaturé. Les équations illustrent des bilans, pas des conditions de préparation.</p>")
+_chadd(C3,3,(123,124),5,
+sections=[("Géométrie et stéréoisomérie",fig(_cistrans,"But-2-ène : la rotation autour de C=C est bloquée dans le modèle ; la géométrie différencie Z et E.")+"<p>Chaque carbone de la double liaison est trigonal plan (angles proches de 120°). Ceux d'une triple liaison sont linéaires (180°). L’isomérie Z/E nécessite deux substituants distincts sur chacun des carbones de la double liaison. Pour but-2-ène, CH₃ est prioritaire sur H : Z du même côté, E des côtés opposés.</p>"),
+ ("Noms, tautomérie et polymères","<p>Numéroter la chaîne contenant la liaison multiple en minimisant son indice : but-1-ène ou but-2-yne. Deux tautomères sont des isomères de constitution en équilibre par déplacement d’un proton et d’une liaison multiple ; exemple conceptuel d’un énol et d’un composé carbonylé. Les motifs de polymères se déduisent des monomères : éthène → [–CH₂–CH₂–]ₙ ; chloroéthène (dérivé vinylique) → [–CH₂–CHCl–]ₙ. On ne traite pas de mécanismes ni de préparations.</p>")],
+exercices=[("Nommer CH₃–CH₂–CH=CH₂.","<b>But-1-ène</b>."),
+ ("Écrire la formule brute d’un alcyne acyclique mono-insaturé à 5 carbones.","<b>C₅H₈</b>."),
+ ("Pourquoi but-1-ène n’a-t-il pas d’isomères Z/E ?","Le carbone terminal CH₂ porte deux hydrogènes identiques."),
+ ("Dans le but-2-ène Z, les groupes CH₃ sont où ?","<b>Du même côté</b> de la double liaison."),
+ ("Donner le motif du polypropylène à partir de CH₂=CH–CH₃.","<b>[–CH₂–CH(CH₃)–]ₙ</b>.")],
+pieges=["Utiliser la règle de Markovnikov comme universelle ; préciser le cadre des additions étudiées."])
+
+_arom=_chsvg("Positions de deux substituants sur un cycle aromatique",
+'<g stroke="#334155" stroke-width="2" fill="none"><polygon points="58,51 88,68 88,103 58,120 28,103 28,68"/><circle cx="58" cy="85.5" r="21"/><polygon points="180,51 210,68 210,103 180,120 150,103 150,68"/><circle cx="180" cy="85.5" r="21"/><polygon points="302,51 332,68 332,103 302,120 272,103 272,68"/><circle cx="302" cy="85.5" r="21"/></g><g fill="#b45309"><circle cx="58" cy="51" r="5"/><circle cx="88" cy="68" r="5"/><circle cx="180" cy="51" r="5"/><circle cx="210" cy="103" r="5"/><circle cx="302" cy="51" r="5"/><circle cx="302" cy="120" r="5"/></g><text x="31" y="145" font-weight="bold">ortho</text><text x="42" y="160">1,2</text><text x="160" y="145" font-weight="bold">méta</text><text x="169" y="160">1,3</text><text x="288" y="145" font-weight="bold">para</text><text x="292" y="160">1,4</text><text x="16" y="185">Points orange = positions des deux substituants</text>',198)
+C4["retenir"][0]="Le benzène C₆H₆ est un cycle plan aromatique ; les doubles liaisons alternées de Kekulé sont des représentations limites d’électrons π délocalisés."
+C4["pieges"][0]="Prendre une représentation de Kekulé pour une alternance fixe de trois liaisons différentes."
+_chadd(C4,4,(124,125),3,
+sections=[("Cycle aromatique et dérivés","<p>Les six carbones du benzène ont une géométrie trigonale plane. Les électrons π délocalisés stabilisent le cycle ; les liaisons C–C sont équivalentes. Deux représentations de Kekulé ou un cercle inscrit dans l’hexagone traduisent cette délocalisation. Toluène (C₆H₅–CH₃), phénol (C₆H₅–OH) et aniline (C₆H₅–NH₂) sont des dérivés aromatiques.</p>"+fig(_arom,"Positions ortho, méta et para, illustrées sans règles de substitution ou conditions de synthèse.")),
+ ("Reconnaître sans manipuler","<p>Pour deux substituants, les positions 1,2 (ortho), 1,3 (méta), 1,4 (para) correspondent à des isomères de position. Les règles d’orientation ne sont pas au programme. Le benzène est dangereux pour la santé ; le chapitre présente sa structure et des équations de principe, et non des instructions de réaction.</p>")],
+exercices=[("Quel est le nombre total de carbones et d’hydrogènes du benzène ?","<b>6 C et 6 H</b>."),
+ ("Pourquoi les représentations de Kekulé ne décrivent-elles pas des doubles liaisons fixes ?","Les électrons π sont <b>délocalisés</b> dans le cycle aromatique."),
+ ("Deux substituants aux positions 1 et 3 : dénomination ?","<b>Méta</b>."),
+ ("Quel est le nom usuel de C₆H₅–CH₃ ?","<b>Toluène</b> (méthylbenzène)."),
+ ("Deux groupes méthyle sont séparés par un carbone dans le cycle. Isomère du xylène ?","Positions 1,3 : <b>méta-xylène</b>.")],
+pieges=["Confondre stabilité aromatique et innocuité."])
+
+_groupes=_chsvg("Fonctions oxygénées usuelles",
+'<text x="15" y="21" font-weight="bold">Famille</text><text x="163" y="21" font-weight="bold">Groupe</text><g stroke="#cbd5e1"><path d="M12 30 H348 M12 60 H348 M12 90 H348 M12 120 H348 M12 150 H348 M12 180 H348"/></g><text x="15" y="49">Alcool</text><text x="163" y="49">R–<tspan fill="#0f766e" font-weight="bold">OH</tspan></text><text x="15" y="79">Éther-oxyde</text><text x="163" y="79">R–<tspan fill="#0f766e" font-weight="bold">O</tspan>–R′</text><text x="15" y="109">Aldéhyde</text><text x="163" y="109">R–<tspan fill="#0f766e" font-weight="bold">C(=O)–H</tspan></text><text x="15" y="139">Cétone</text><text x="163" y="139">R–<tspan fill="#0f766e" font-weight="bold">C(=O)</tspan>–R′</text><text x="15" y="169">Acide</text><text x="163" y="169">R–<tspan fill="#0f766e" font-weight="bold">C(=O)–OH</tspan></text><text x="15" y="199">Ester</text><text x="163" y="199">R–<tspan fill="#0f766e" font-weight="bold">C(=O)–O</tspan>–R′</text>',211)
+C5["sections"][1]=("Pour mémoire : transformations des alcools (approfondissement Terminale)","<p>Le programme de Première cible la reconnaissance des fonctions et les tests d’aldéhydes/cétones. À titre d’aperçu seulement, l’oxydation ménagée d’un alcool primaire peut produire un aldéhyde puis un acide ; celle d’un secondaire, une cétone. Ce n’est pas un protocole, et les propriétés chimiques détaillées des alcools sont étudiées en Terminale.</p>")
+C5["vocab"][1]="<b>Alcool primaire</b> : carbone porteur de –OH lié à un seul autre carbone (le méthanol est le cas limite)."
+C5["methode"]=["Repérer le groupe caractéristique.","Pour les alcools, compter les carbones liés au carbone porteur d’OH.","Nommer la famille ; distinguer aldéhydes et cétones par les résultats fournis."]
+_chadd(C5,5,(125,126),6,
+sections=[("Les six familles oxygénées",fig(_groupes,"Groupes caractéristiques distingués par les liaisons et les atomes.")+"<p>Exemples : méthoxyméthane CH₃–O–CH₃ (éther-oxyde), propanone CH₃–CO–CH₃ (cétone), éthanoate de méthyle CH₃–COO–CH₃ (ester). L’isomérie de fonction peut opposer alcool/éther, aldéhyde/cétone ou acide/ester de même formule brute. Le carbone portant l’OH d’un alcool peut être primaire, secondaire ou tertiaire selon son voisinage.</p>"),
+ ("Analyser les résultats de tests","<p>La DNPH donne classiquement un précipité avec aldéhydes et cétones. Le réactif de Schiff donne généralement une coloration caractéristique avec les aldéhydes simples ; Fehling et Tollens peuvent révéler des propriétés réductrices d’aldéhydes (avec limites et exceptions). Interpréter une observation fournie, sans reproduire ces manipulations ni en déduire une identité moléculaire unique sans données complémentaires.</p>")],
+reperes=[("Éther-oxyde","R–O–R′"),("Cétone","R–CO–R′"),("Ester","R–COO–R′")],
+exercices=[("Nommer CH₃–CO–CH₃ et identifier la fonction.","<b>Propanone</b>, cétone."),
+ ("Identifier CH₃–O–CH₂–CH₃.","<b>Méthoxyéthane</b>, éther-oxyde."),
+ ("Nommer CH₃–COO–CH₃.","<b>Éthanoate de méthyle</b>, ester."),
+ ("Classer CH₃–CH(OH)–CH₂–CH₃.","<b>Alcool secondaire</b> : butan-2-ol."),
+ ("Entre propanal et propanone, un document indique DNPH positive, Schiff positive. Espèce compatible ?","<b>Propanal</b> (aldéhyde) dans cet exemple scolaire.")],
+pieges=["Confondre test de fonction et identification unique."],
+methode=["Utiliser plusieurs observations et les comparer à un témoin ou au document de référence."])
+
+_redox=_chsvg("Transfert d'électrons entre les couples Zn2+/Zn et Cu2+/Cu",
+'<rect x="14" y="31" width="145" height="62" rx="8" fill="#e0f2fe"/><rect x="201" y="31" width="145" height="62" rx="8" fill="#dcfce7"/><text x="26" y="52" font-weight="bold">Oxydation</text><text x="26" y="73">Zn → Zn²⁺ + 2e⁻</text><text x="212" y="52" font-weight="bold">Réduction</text><text x="212" y="73">Cu²⁺ + 2e⁻ → Cu</text><path d="M90 95 V123 H271 V95" stroke="#b45309" stroke-width="2" fill="none"/><path d="M265 103 L271 95 L277 103" stroke="#b45309" stroke-width="2" fill="none"/><text x="127" y="116">2 électrons</text><text x="22" y="159" font-weight="bold">Bilan :</text><text x="75" y="159">Zn + Cu²⁺ → Zn²⁺ + Cu</text><text x="22" y="183">Charge +2 de chaque côté</text>')
+_chadd(C6,6,(127,128),4,
+sections=[("Ions, métaux et demi-équations",fig(_redox,"Électrons cédés et captés en nombre égal ; aucun électron ne figure dans l’équation-bilan.")+"<p>Une observation fournie d’un métal qui disparaît et d’un dépôt métallique qui apparaît peut être interprétée par transfert d’électrons. Les ions Cu²⁺ donnent souvent une solution bleue ; Fe²⁺ peut être vert pâle, Fe³⁺ jaune-brun selon conditions ; ces couleurs seules ne suffisent pas à établir l’identité. Le couple s’écrit oxydant/réducteur, que l'on considère la réduction ou l’oxydation.</p>"),
+ ("Équilibrer et interpréter","<p>Écrire les deux demi-équations en conservant éléments et charges. Multiplier, si besoin, pour égaliser les électrons cédés et captés. Par exemple si Zn se transforme en Zn²⁺ et Ag⁺ en Ag, le bilan formel est Zn + 2 Ag⁺ → Zn²⁺ + 2 Ag. La charge totale est +2 de chaque côté.</p>")],
+exercices=[("Compléter Zn → Zn²⁺ + … et nommer le processus.","<b>2 e⁻</b> ; oxydation."),
+ ("Compléter Cu²⁺ + … → Cu.","<b>2 e⁻</b> ; réduction."),
+ ("Dans le bilan Zn + 2 Ag⁺ → Zn²⁺ + 2 Ag, oxydant et réducteur ?","Oxydant : Ag⁺ ; réducteur : Zn."),
+ ("Équilibrer sur le papier Fe + Ag⁺ → Fe²⁺ + Ag (réaction donnée).","<b>Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag</b>."),
+ ("Pourquoi les électrons ne figurent-ils pas au bilan ?","Leur nombre cédé égale leur nombre capté ; ils se simplifient en additionnant les demi-équations.")],
+pieges=["Inverser systématiquement notation du couple et sens de la réaction."])
+
+_gamma=_chsvg("Classement qualitatif et règle du gamma",
+'<text x="15" y="21" font-weight="bold">Oxydants</text><text x="248" y="21" font-weight="bold">Réducteurs</text><g fill="#e2e8f0"><rect x="14" y="35" width="332" height="30" rx="5"/><rect x="14" y="72" width="332" height="30" rx="5"/><rect x="14" y="109" width="332" height="30" rx="5"/><rect x="14" y="146" width="332" height="30" rx="5"/></g><g font-size="15"><text x="27" y="55">Ag⁺</text><text x="271" y="55">Ag</text><text x="27" y="92">Cu²⁺</text><text x="271" y="92">Cu</text><text x="27" y="129">Fe²⁺</text><text x="271" y="129">Fe</text><text x="27" y="166">Zn²⁺</text><text x="271" y="166">Zn</text></g><path d="M88 87 H232 L96 161 H232" stroke="#b45309" stroke-width="3" fill="none"/><text x="101" y="82" font-weight="bold" fill="#b45309">Cu²⁺ / Zn</text><text x="15" y="195">Pouvoir oxydant croît vers le haut.</text><text x="15" y="210">Pouvoir réducteur croît vers le bas.</text>',221)
+_chadd(C7,7,(128,129),6,
+sections=[("Comparer et classer",fig(_gamma,"Exemple de classement usuel : règle du gamma pour choisir l’oxydant Cu²⁺ et le réducteur Zn.")+"<p>Sur cette échelle, plus le couple est haut, plus son oxydant est fort ; plus il est bas, plus son réducteur est fort. La règle du gamma aide à repérer une transformation favorable entre l’oxydant le plus fort et le réducteur le plus fort. Dans les conditions standard ou comparables, les produits sont l’oxydant et le réducteur les plus faibles. Une passivation ou des effets cinétiques peuvent empêcher une observation rapide.</p>"),
+ ("Observations fictives et classement","<p>Supposons que Cu²⁺ réagisse avec Fe et que Ag⁺ réagisse avec Cu ; ces observations soutiennent l’ordre Fe²⁺/Fe &lt; Cu²⁺/Cu &lt; Ag⁺/Ag. La règle prédit alors une réaction favorable entre Ag⁺ et Fe, sous les hypothèses du classement. Un bilan chimique doit malgré tout conserver les charges et les atomes.</p>")],
+exercices=[("À partir de l’échelle illustrée, quel métal est le réducteur le plus fort parmi Ag et Zn ?","<b>Zn</b>."),
+ ("Cu²⁺ et Zn sont mis en présence dans un dossier de données. Bilan favorable attendu ?","<b>Cu²⁺ + Zn → Cu + Zn²⁺</b>."),
+ ("Sur la même échelle, Ag⁺ peut-il oxyder Fe ?","Oui, sens favorable dans les conditions comparables : Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag."),
+ ("Fe²⁺ peut-il oxyder Cu dans les conditions comparables de l’échelle ?","Non dans le sens écrit : Cu n’est pas un réducteur assez fort par rapport à Fe²⁺."),
+ ("Une réaction prévue favorable n’est pas observée immédiatement. Est-ce forcément une erreur de classement ?","Non : cinétique, passivation, concentrations et milieu peuvent intervenir.")],
+pieges=["Confondre prévision thermodynamique et vitesse réelle."])
+
+_cell=_chsvg("Pile Daniell et sens des transferts",
+'<rect x="17" y="73" width="142" height="108" rx="6" fill="#dbeafe" stroke="#334155"/><rect x="201" y="73" width="142" height="108" rx="6" fill="#dbeafe" stroke="#334155"/><rect x="50" y="46" width="19" height="105" fill="#94a3b8" stroke="#334155"/><rect x="291" y="46" width="19" height="105" fill="#ea9a54" stroke="#92400e"/><path d="M60 46 V33 H300 V46" stroke="#334155" stroke-width="3" fill="none"/><path d="M115 33 H242 M233 26 L242 33 L233 40" stroke="#b45309" stroke-width="3" fill="none"/><text x="115" y="20" fill="#b45309" font-weight="bold">e⁻ : Zn → Cu</text><path d="M122 143 V78 Q122 62 144 62 H217 Q239 62 239 78 V143" stroke="#0f766e" stroke-width="8" fill="none"/><text x="141" y="55">Pont salin</text><text x="27" y="171">Zn²⁺</text><text x="264" y="171">Cu²⁺</text><text x="19" y="198">Zn : anode −</text><text x="251" y="198">Cu : cathode +</text>',211)
+_chadd(C8,8,(129,130),6,
+sections=[("Mesurer et comparer les potentiels","<p>On compare les potentiels standard de réduction E° à des conditions de référence, avec l’électrode standard à hydrogène (E°=0 V). Pour les couples donnés : Ag⁺/Ag +0,80 V ; Cu²⁺/Cu +0,34 V ; Fe²⁺/Fe −0,44 V ; Zn²⁺/Zn −0,76 V. Dans un modèle standard, E°pile=E°cathode−E°anode. Une différence positive indique le sens thermodynamiquement favorable standard ; ce n’est pas une garantie de rapidité.</p>"),
+ ("Pile Daniell",fig(_cell,"Pile Daniell en décharge : électrons externes de Zn vers Cu ; le pont salin ferme le circuit par circulation ionique.")+"<p>Zn s’oxyde à l’anode négative, Cu²⁺ se réduit à la cathode positive. Le pont salin maintient l’électroneutralité des compartiments ; les électrons passent dans le conducteur extérieur. La tension standard à vide peut être modélisée par la différence de potentiels ; en charge la tension dépend notamment de la résistance interne et du courant.</p>")],
+reperes=[("f.é.m. standard","E°pile = E°cathode − E°anode"),("Référence","E°(H⁺/H₂) = 0 V")],
+exercices=[("E°(Cu²⁺/Cu)=+0,34 V et E°(Zn²⁺/Zn)=−0,76 V. f.é.m. standard de Daniell ?","0,34−(−0,76)= <b>1,10 V</b>."),
+ ("E°(Ag⁺/Ag)=0,80 V et E°(Zn²⁺/Zn)=−0,76 V. Valeur standard ?","0,80−(−0,76)= <b>1,56 V</b>."),
+ ("Quel est le sens du courant conventionnel extérieur de la pile Daniell ?","De la cathode + en cuivre vers l’anode − en zinc ; opposé aux électrons."),
+ ("Le pont salin transporte-t-il les électrons ?","Non : <b>des ions</b> circulent pour maintenir l’électroneutralité."),
+ ("E°pile positive signifie-t-elle toujours une réaction instantanée ?","Non : elle renseigne sur la thermodynamique standard, pas directement sur la vitesse.")],
+pieges=["Multiplier E° par le coefficient stœchiométrique d’une demi-équation."])
+
+_balance=_chsvg("Méthode d’équilibrage ion-électron",
+'<rect x="14" y="12" width="332" height="43" rx="8" fill="#e0f2fe"/><text x="26" y="30" font-weight="bold">1. Équilibrer les éléments autres que O et H</text><text x="26" y="46">Puis O avec H₂O, H avec H⁺ en milieu acide</text><path d="M180 55 V71 M174 65 L180 71 L186 65" stroke="#334155" stroke-width="2" fill="none"/><rect x="14" y="74" width="332" height="43" rx="8" fill="#dcfce7"/><text x="26" y="92" font-weight="bold">2. Équilibrer la charge avec e⁻</text><text x="26" y="108">Écrire les deux demi-équations</text><path d="M180 117 V133 M174 127 L180 133 L186 127" stroke="#334155" stroke-width="2" fill="none"/><rect x="14" y="136" width="332" height="52" rx="8" fill="#ffedd5"/><text x="26" y="154" font-weight="bold">3. Égaliser et éliminer les électrons</text><text x="26" y="171">Vérifier atomes et charge globale</text>',201)
+C9["retenir"][0]="En solution aqueuse, les électrons ne restent pas libres dans l’écriture globale ; en milieu acide, les demi-équations peuvent être équilibrées avec H⁺, H₂O et e⁻."
+_chadd(C9,9,(130,131),5,
+sections=[("Équilibrer en solution aqueuse",fig(_balance,"Étapes de la méthode ion-électron en milieu acide.")+"<p>Les couples ne se limitent pas aux ions métalliques et métaux. En milieu acide, on complète O avec H₂O, H avec H⁺ puis la charge avec e⁻. Si un bilan est écrit en milieu basique, on adapte en ajoutant OH⁻ pour neutraliser les H⁺ et simplifie l’eau ; vérifier les conditions indiquées. La conservation des atomes et charges doit être contrôlée séparément.</p>"),
+ ("Quantités et données de réaction","<p>À partir d’une équation fournie, l’avancement fictif détermine les quantités consommées selon les coefficients stœchiométriques. Le réactif limitant est celui qui conduit au plus petit rapport ninitial/coefficient. Les exercices portent sur des calculs et bilans fournis, non sur des protocoles.</p>")],
+exercices=[("Compléter la demi-équation de Fe³⁺/Fe²⁺ en réduction.","Fe³⁺ + <b>e⁻</b> → Fe²⁺."),
+ ("Compléter la demi-équation de MnO₄⁻/Mn²⁺ en milieu acide.","MnO₄⁻ + 8 H⁺ + 5 e⁻ → <b>Mn²⁺ + 4 H₂O</b>."),
+ ("Quel coefficient devant Fe²⁺ dans le bilan donné avec MnO₄⁻ (5 e⁻ captés par MnO₄⁻, un e⁻ cédé par Fe²⁺) ?","<b>5</b>, pour égaliser les électrons."),
+ ("Vérifier la charge dans Cr₂O₇²⁻ +14 H⁺ +6 e⁻ → 2 Cr³⁺ +7 H₂O.","Gauche −2+14−6=+6 ; droite 2×3=+6. Charges conservées."),
+ ("Dans le bilan fictif A + 2 B → produits, 0,10 mol A et 0,12 mol B. Réactif limitant et avancement maximal ?","A : 0,10/1 ; B : 0,12/2=0,06. <b>B limitant ; ξmax=0,06 mol</b>.")],
+pieges=["Utiliser H⁺ sans vérifier le milieu demandé."])
+_electro=_chsvg("Convention des électrodes en électrolyse",
+'<rect x="21" y="86" width="318" height="96" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="2"/><rect x="70" y="61" width="18" height="85" fill="#94a3b8" stroke="#334155"/><rect x="272" y="61" width="18" height="85" fill="#94a3b8" stroke="#334155"/><path d="M79 61 V36 H139 M221 36 H281 V61" stroke="#334155" stroke-width="2" fill="none"/><rect x="139" y="20" width="82" height="34" rx="5" fill="#f3f4f6" stroke="#334155"/><text x="151" y="40" font-weight="bold">+ DC −</text><text x="47" y="164" font-weight="bold">Anode (+)</text><text x="232" y="164" font-weight="bold">Cathode (−)</text><text x="47" y="177">Oxydation</text><text x="232" y="177">Réduction</text><text x="147" y="110">Électrolyte</text><text x="18" y="198">Modèle de principe : aucune manipulation proposée.</text>',211)
+C10["vocab"][1]="<b>Constante de Faraday</b> F : charge en valeur absolue d’une mole d’électrons, ≈ 96 500 C/mol."
+C10["vocab"][2]="<b>Cathode</b> : électrode où a lieu une réduction ; un dépôt métallique est un résultat possible, pas systématique."
+C10["sections"][0]=("Principe","<p>Un générateur impose un courant qui provoque une transformation électrochimique. À l’anode positive se déroule une oxydation ; à la cathode négative, une réduction. Les espèces formées peuvent dépendre du soluté, du solvant et des électrodes ; l’observation des produits complète les prévisions. Le générateur fournit de l’énergie.</p>")
+_chadd(C10,10,(131,132),6,
+sections=[("Électrodes et bilan",fig(_electro,"Électrolyse : le générateur impose la transformation ; signe des électrodes différent de celui d’une pile en décharge.")+"<p>Le nombre de moles d’électrons est ne=It/F. Si z électrons participent à la formation d’une mole de produit, nproduit=ne/z dans le modèle à rendement faradique de 100 %. Les surtensions et réactions concurrentes peuvent modifier les produits et les rendements ; il faut utiliser les résultats et le modèle fournis dans l’exercice.</p>"),
+ ("Applications","<p>Des applications industrielles incluent purification des métaux et dépôts de surface. Les données de courant, charge et quantité sont ici des problèmes théoriques, sans protocole ou conditions de préparation. Une électrolyse peut consommer ou produire une espèce à une électrode selon les demi-équations du dossier.</p>")],
+reperes=[("Masse théorique","m = MIt/(zF)"),("Rendement faradique","ηF = n observée / n théorique")],
+exercices=[("Une charge de 19 300 C correspond à combien de moles e⁻ ?","19 300/96 500 = <b>0,20 mol</b>."),
+ ("Une demi-équation abstraite M²⁺ + 2 e⁻ → M reçoit 0,20 mol e⁻ dans un modèle idéal. Quantité M ?","0,20/2 = <b>0,10 mol</b>."),
+ ("Dans le modèle précédent, masse molaire fictive M=50 g/mol. Masse formée ?","0,10×50=<b>5 g</b>."),
+ ("La quantité théorique calculée vaut 0,10 mol, observée 0,08 mol. Rendement faradique ?","0,08/0,10 = <b>80 %</b>."),
+ ("Dans une électrolyse, à quelle électrode a lieu une réduction ?","La <b>cathode négative</b> dans ce mode de fonctionnement.")],
+pieges=["Confondre signe des électrodes d’une pile en décharge et d’une électrolyse."])
+
+_oxnum=_chsvg("Nombres d’oxydation avant et après",
+'<rect x="13" y="20" width="334" height="72" rx="8" fill="#fee2e2"/><text x="26" y="41" font-weight="bold">Oxydation : nombre augmente</text><text x="26" y="64">Fe : 0</text><path d="M89 60 H211 M200 53 L211 60 L200 67" stroke="#b45309" stroke-width="2" fill="none"/><text x="225" y="64">Fe : +II</text><rect x="13" y="108" width="334" height="72" rx="8" fill="#dbeafe"/><text x="26" y="129" font-weight="bold">Réduction : nombre diminue</text><text x="26" y="152">O : 0</text><path d="M89 148 H211 M200 141 L211 148 L200 155" stroke="#1d4ed8" stroke-width="2" fill="none"/><text x="225" y="152">O : −II</text><text x="20" y="195">Exemple conceptuel : 2 Fe + O₂ → 2 FeO</text>',209)
+C11["sections"][0]=("Réactions sans solution aqueuse","<p>Des réactions d’oxydoréduction peuvent se produire entre phases solides ou gazeuses. La métallurgie exploite des transformations d’oxydes, et la corrosion illustre une oxydation plus lente. Les bilans donnés ici sont utilisés uniquement pour attribuer les nombres d’oxydation et raisonner, sans conditions de réalisation.</p>")
+_chadd(C11,11,(132,133),4,
+sections=[("Électronégativité et nombres d'oxydation",fig(_oxnum,"Évolution formelle de nombres d’oxydation ; les charges formelles ne sont pas un mécanisme expérimental.")+"<p>L’électronégativité (échelle de Pauling) mesure la tendance relative d’un atome à attirer les électrons d’une liaison. Pour attribuer un nombre d’oxydation, on considère formellement les électrons de liaison du côté de l’élément le plus électronégatif. Un corps simple a n.o.=0 ; un ion monoatomique a le n.o. égal à sa charge ; la somme vaut zéro dans une molécule neutre, la charge dans un ion polyatomique. O vaut habituellement −II sauf exceptions ; H habituellement +I avec les non-métaux.</p>"),
+ ("Corrosion et prévention","<p>Le fer peut se corroder dans un milieu contenant notamment eau et dioxygène ; sels, état de surface et nature du milieu influencent les phénomènes. La corrosion peut toucher uniformément une surface ou se concentrer sur certaines zones. Les méthodes de protection étudiées qualitativement incluent revêtement isolant, passivation, alliage ou protection électrochimique. Choisir une solution réelle requiert une évaluation technique du milieu, sans recettes pratiques dans cette fiche.</p>")],
+exercices=[("Nombre d’oxydation du carbone dans CO₂ (O=−II) ?","C+2(−II)=0 donc <b>+IV</b>."),
+ ("Nombre d’oxydation du manganèse dans MnO₄⁻ (O=−II) ?","Mn−8=−1 donc <b>+VII</b>."),
+ ("Dans 2 Mg + O₂ → 2 MgO, quel élément est oxydé et quel est réduit ?","Mg passe 0→+II, oxydé ; O passe 0→−II, réduit."),
+ ("Pourquoi le nombre d’oxydation ne correspond-il pas toujours à une charge ionique réelle ?","C’est une attribution formelle des électrons, utile aussi dans les liaisons covalentes."),
+ ("Donner deux catégories de protection contre la corrosion.","Revêtement isolant et passivation (alliage ou protection électrochimique possibles selon contexte).")],
+pieges=["Attribuer systématiquement des charges ioniques réelles aux nombres d’oxydation."])
+
+_polym=_chsvg("Du monomère éthène au motif de polyéthylène",
+'<rect x="14" y="18" width="332" height="54" rx="8" fill="#e0f2fe"/><text x="28" y="39" font-weight="bold">Monomères</text><text x="28" y="59" font-size="16">CH₂=CH₂   CH₂=CH₂   CH₂=CH₂</text><path d="M180 73 V100 M173 92 L180 100 L187 92" stroke="#0f766e" stroke-width="2" fill="none"/><rect x="14" y="104" width="332" height="65" rx="8" fill="#dcfce7"/><text x="28" y="124" font-weight="bold">Motif de la chaîne</text><text x="36" y="149" font-size="17">…–CH₂–CH₂–CH₂–CH₂–…</text><path d="M83 154 V160 H166 V154" fill="none" stroke="#334155" stroke-width="1.5"/><text x="119" y="190" font-weight="bold">[–CH₂–CH₂–]ₙ</text>',204)
+C12["retenir"][1]="Les engrais NPK apportent azote, phosphore et potassium ; la notation commerciale indique habituellement des pourcentages en masse de N, P₂O₅ équivalent et K₂O équivalent, non nécessairement du phosphore et potassium élémentaires."
+_chadd(C12,12,(102,133),2,
+sections=[("Phosphates et ressources du Sénégal","<p>Le Sénégal possède des ressources phosphatées, notamment à Taïba et dans d’autres zones du bassin sédimentaire. Les phosphates servent à produire des engrais phosphatés et d’autres produits industriels. N, P et K jouent des rôles différents dans la nutrition des plantes. Le choix d’un apport dépend du sol et des cultures ; les exercices portent sur la lecture théorique d’une étiquette, sans recommandation de préparation ou d’application.</p>"),
+ ("Matières plastiques et cycle de vie",fig(_polym,"Le motif répétitif du polyéthylène provient du monomère éthène ; la chaîne est schématique.")+"<p>Le polyéthylène (PE), le polypropylène (PP) et le PVC possèdent des motifs distincts issus de monomères différents. Les plastiques sont utiles pour biens durables, isolation et emballages, mais leur gestion demande réduction, réemploi ou collecte selon le matériau et les filières disponibles. Un code de résine identifie la famille de matériau, non la garantie locale de recyclage.</p>")],
+reperes=[("NPK x–y–z","% N ; % P₂O₅ équivalent ; % K₂O équivalent"),("Polypropylène","[–CH₂–CH(CH₃)–]ₙ"),("PVC","[–CH₂–CHCl–]ₙ")],
+exercices=[("Sur une étiquette fictive 10–20–10, le deuxième nombre correspond-il à 20 % de P élémentaire ?","Non : <b>20 % en masse de P₂O₅ équivalent</b> dans la convention NPK usuelle."),
+ ("Identifier le motif du PVC.","<b>[–CH₂–CHCl–]ₙ</b>."),
+ ("Calculer la masse molaire du motif de polypropylène (C₃H₆).","3×12+6 = <b>42 g/mol</b>."),
+ ("Un modèle de polyéthylène a 500 motifs de 28 g/mol, sans compter extrémités. Masse molaire modèle ?","500×28 = <b>14 000 g/mol</b>."),
+ ("Citer une ressource phosphatée connue du Sénégal et un enjeu environnemental lié aux plastiques.","Phosphates de Taïba ; collecte/gestion des déchets, dispersion dans les milieux ou recyclage selon les filières.")],
+pieges=["Confondre P₂O₅ équivalent et pourcentage de P élémentaire.","Présenter tous les plastiques comme automatiquement recyclables."])
+C12["source"]='Fiche non officielle, exercices originaux et données fictives. <a href="'+_URL_CH+'#page=3">Sommaire IGEN 2008, p. 102</a> (C12 : 2 h), <a href="'+_URL_CH+'#page=34">indications p. 133</a>. <a href="https://energie-mines.gouv.sn/potentialites-minieres/">Ministère : potentialités minières du Sénégal</a>.'

@@ -1,0 +1,159 @@
+# -*- coding: utf-8 -*-
+"""Deuxième lot Première S1 ; 69 exercices de la v1 préservés, 40 nouveaux.
+Ajouts issus du référentiel 2006 et de PHARES 2025-26, exercices originaux."""
+from copy import deepcopy
+from .premiere_maths_s1 import S1 as BASE_S1, enrich, svg, line
+from .modele import fig, dt, hl, txt, pt
+S1=deepcopy(BASE_S1)
+def feasible():
+    X=lambda x:42+47*x;Y=lambda y:224-42*y
+    b=line(42,20,42,224)+line(42,224,335,224)
+    b+=f'<polygon points="{X(0)},{Y(0)} {X(3)},{Y(0)} {X(3)},{Y(2)} {X(1)},{Y(4)} {X(0)},{Y(4)}" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>'
+    b+=line(X(3),24,X(3),224,dash='d')+line(42,Y(4),326,Y(4),dash='d')+line(42,Y(5),X(5),224,dash='d')
+    for x in range(1,6):b+=txt(X(x),243,x)
+    for y in range(1,6):b+=txt(29,Y(y)+4,y)
+    b+=pt(X(3),Y(2),'#b91c1c',5)+txt(X(3)+9,Y(2)-9,'(3 ; 2)','#b91c1c','start')
+    return svg('Domaine des contraintes linéaires',b+txt(180,261,'Zone verte : solutions admissibles','#166534'),270)
+c=S1[0];c['sections']=[(t,h.replace('>Δ < 0</text>','>Δ &lt; 0</text>')) for t,h in c['sections']]
+enrich(c,'32–33','2–3',[
+ 'Avant de mettre une inéquation irrationnelle au carré, séparer les cas selon le signe de son membre de droite.',
+ 'Programmation linéaire : représenter les contraintes, trouver les sommets du domaine borné puis comparer l’objectif.'
+],[[dt('Division euclidienne'),hl('P=DQ+R')+' ; deg R &lt; deg D ou R=0'],[dt('Équivalence'),hl('√A≤B')+' ⇔ A≥0, B≥0 et A≤B²'],[dt('Équivalence'),hl('√A≥B')+' ⇔ A≥0 et [B≤0 ou (B&gt;0 et A≥B²)]']],[
+ ('Identification, systèmes et inéquations irrationnelles','<p>P=x³−2x²−x+2, P(1)=0. Écrire P=(x−1)(x²+ax+b), identifier : a−1=−2 donc a=−1 ; b−a=−1 donc b=−2. Ainsi P=(x−1)(x−2)(x+1). Dans Gauss, échanger des lignes si le pivot est nul ; remplacer une ligne par elle-même plus un multiple d’une autre, puis remonter et vérifier.</p><p>√(x+2)≥x : domaine x≥−2. Pour x≤0, vraie ; pour x&gt;0, carré : (x−2)(x+1)≤0. Solution [−2;2].</p>'),
+ ('Programmation linéaire : modèle fictif','<p>x,y≥0, x+y≤5, x≤3, y≤4. Maximiser 3x+2y aux sommets : (0;0)→0 ; (3;0)→9 ; (3;2)→13 ; (1;4)→11 ; (0;4)→8. Maximum 13 pour (3;2). Si quantités entières, vérifier intégralité.</p>'+fig(feasible(),'Contraintes fictives ; maximum de l’objectif linéaire au sommet (3;2).'))
+],[
+ ('Factoriser P(x)=x³−4x²+x+6 sachant que 2 est racine.','<p>Horner (2) : 1,−2,−3, reste 0. P=(x−2)(x²−2x−3)=(x−2)(x−3)(x+1).</p>'),
+ ('Résoudre √(x+1)=x−1.','<p>x≥1 ; x+1=(x−1)² ⇔ x(x−3)=0. Seul x=3 respecte le domaine et √4=2. <b>S={3}</b>.</p>'),
+ ('Résoudre √(2x+3) ≤ x+1.','<p>x≥−1 implique 2x+3≥0. Au carré : x²≥2. Avec x≥−1, <b>S=[√2;+∞[</b>.</p>'),
+ ('Résoudre par Gauss : x+y+z=6 ; 2x−y+z=3 ; 3x+y−z=2.','<p>L₂−2L₁ : −3y−z=−9. L₃−3L₁ : −2y−4z=−16. 4×première−seconde : −10y=−20 ; y=2, z=3, x=1. Les trois égalités sont vérifiées : <b>(1;2;3)</b>.</p>'),
+ ('Pour les contraintes du polygone vert, maximiser 2x+4y.','<p>Aux sommets : 0,6,14,18,16. Maximum <b>18 en (1;4)</b>.</p>')
+])
+def mapping():
+    b='<rect x="36" y="35" width="70" height="170" rx="28" fill="#dbeafe" stroke="#1d4ed8"/><rect x="244" y="35" width="70" height="170" rx="28" fill="#dcfce7" stroke="#15803d"/>'+txt(75,25,'E')+txt(280,25,'F')
+    for i,(l,r) in enumerate(zip(['a','b','c'],['1','2','3'])):y=65+i*50;b+=txt(70,y+5,l,'#1e3a8a')+txt(279,y+5,r,'#166534')
+    b+='<path d="M91 65H258 m-7 -4 l7 4 -7 4 M91 115L258 65 m-8 0 l8 0 -7 6 M91 165L258 115 m-7 -1 l7 1 -6 5" fill="none" stroke="#475569" stroke-width="2"/>'
+    return svg('Application entre ensembles finis',b+txt(180,225,'1 a deux antécédents ; 3 n’en a aucun.','#334155'),248)
+c=S1[1]
+enrich(c,'32','4',[
+ 'Restriction à A⊂E : conserver les images sur A. Prolongement : application sur un ensemble contenant E et coïncidant avec f sur E.',
+ 'Sur des ensembles finis, une injection E→F impose card E≤card F ; une surjection impose card E≥card F.'
+],[[dt('Restriction'),hl('f|A : A→F')+' ; x↦f(x)'],[dt('Prolongement'),hl('g|E=f')+' si E⊂Dg']],[
+ ('Restriction, prolongement et diagrammes','<p>f(x)=x² sur [0;+∞[ est injective. La même expression sur ℝ est un prolongement g non injectif. Restreindre x² à ]−∞;0] vers [0;+∞[ donne la réciproque −√y. Pour des ensembles finis de même cardinal, injection ou surjection suffit à rendre une application bijective ; ce résultat ne se généralise pas automatiquement aux ensembles infinis.</p>'+fig(mapping(),'Non injective : a et b ont la même image ; non surjective : 3 n’a aucun antécédent.'))
+],[
+ ('Soit f : {a,b,c} → {1,2,3}, f(a)=1, f(b)=1, f(c)=2. Déterminer f(E), f⁻¹({1,3}), puis injection et surjection.','<p>f(E)={1,2}, f⁻¹({1,3})={a,b}. Ni injective ni surjective. L’image réciproque d’un ensemble existe même sans bijection.</p>'),
+ ('Restreindre f(x)=x²−4 à ]−∞ ; 0] et choisir l’arrivée pour définir une bijection.','<p>Strictement décroissante, image [−4;+∞[. Réciproque : <b>f⁻¹(y)=−√(y+4)</b>, y≥−4.</p>'),
+ ('Prolonger f(x)=2x−3 définie sur [0 ; 2] à ℝ, puis dire si le prolongement vers ℝ est bijectif.','<p>g(x)=2x−3 coïncide sur [0;2]. Pour tout y réel, antécédent unique x=(y+3)/2 : bijective.</p>'),
+ ('Une application d’un ensemble de 5 éléments vers un ensemble de 3 éléments peut-elle être injective ? Peut-elle être surjective ?','<p>Injection impossible ; surjection possible, par exemple images 1,2,3,1,2.</p>'),
+ ('f(x)=x+2, g(x)=3x sur ℝ. Calculer (g∘f)⁻¹ de deux façons.','<p>g∘f=3x+6, inverse (y−6)/3. Aussi f⁻¹∘g⁻¹(y)=y/3−2 ; identiques.</p>')
+])
+def arc():
+    b='<circle cx="180" cy="120" r="85" fill="#fff" stroke="#94a3b8" stroke-dasharray="5 4"/><path d="M95 120A85 85 0 0 1 265 120" stroke="#15803d" stroke-width="4" fill="none"/><path d="M95 120H265 M180 35L95 120 M180 35L265 120" stroke="#1e40af" stroke-width="2" fill="none"/><path d="M170 45L180 55L190 45" stroke="#b91c1c" stroke-width="1.8" fill="none"/>'
+    for x,y,n,dx,dy in [(95,120,'A',-13,9),(265,120,'B',13,9),(180,35,'M',0,-9),(180,120,'O',0,17)]:b+=pt(x,y,'#1e40af',4)+txt(x+dx,y+dy,n,'#1e40af')
+    return svg('Arc capable d’un angle orienté π/2',b+txt(180,230,'Arc supérieur : angle orienté +π/2','#166534'))
+c=S1[3];c['retenir'][1]+=' La tangente est définie si cos x≠0.'
+enrich(c,'31','5–6',[
+ 'Angle orienté : (u,v)+(v,w) ≡ (u,w) modulo 2π, vecteurs non nuls.',
+ 'tan x=tan a ⇔ x=a+kπ, k entier, lorsque les tangentes existent.'
+],[[dt('Tangente somme'),hl('tan(a+b)=(tan a+tan b)/(1−tan a tan b)')+' lorsque tout est défini'],[dt('Tangente différence'),hl('tan(a−b)=(tan a−tan b)/(1+tan a tan b)')+' lorsque tout est défini'],[dt('Tangente double'),hl('tan 2a=2tan a/(1−tan²a)')+' lorsque tout est défini']],[
+ ('Angles inscrits et construction de l’arc capable','<p>Un angle inscrit intercepte un arc : sa mesure non orientée vaut la moitié de celle de l’arc ne contenant pas son sommet. Pour [AB], angle AMB=π/2 donne le cercle de diamètre AB privé de A et B. Pour l’angle orienté +π/2 modulo 2π, retenir le bon demi-cercle.</p>'+fig(arc(),'A à gauche et B à droite : le demi-cercle supérieur fournit (MA⃗;MB⃗)=π/2 modulo 2π.')+'<p>Pour 0&lt;θ&lt;π, tracer AB. Du même côté de AB, construire les demi-droites de A et B formant avec AB et BA un angle (π−θ)/2. Leur intersection M donne le triangle isocèle d’angle au sommet θ. Construire son cercle circonscrit et retenir l’arc AB contenant M, sans A ni B. Pour l’orientation, vérifier un point test.</p>'),
+ ('Inéquations trigonométriques','<p>cos x≥1/2 : x∈[−π/3+2kπ;π/3+2kπ]. Pour tan x, exclure π/2+kπ et utiliser sa croissance sur chaque intervalle ]−π/2+kπ;π/2+kπ[. Pour ax, poser t=ax et diviser en tenant compte du signe de a.</p>')
+],[
+ ('Résoudre tan(2x)=√3 dans [0 ; π[.','<p>2x=π/3+kπ. <b>x∈{π/6;2π/3}</b>.</p>'),
+ ('Résoudre cos x ≥ 1/2 dans [0 ; 2π[.','<p><b>[0;π/3]∪[5π/3;2π[</b>.</p>'),
+ ('Résoudre sin(2x) ≤ 0 sur [0 ; π].','<p>2x∈[0;2π], sinus nul en 0,π,2π et négatif entre π et 2π. <b>{0}∪[π/2;π]</b>.</p>'),
+ ('A(−1 ; 0), B(1 ; 0), M(0 ; 1). Vérifier que l’angle orienté (MA⃗ ; MB⃗) est π/2.','<p>MA⃗=(−1;−1), MB⃗=(1;−1), produit scalaire nul ; orientation directe car (−1)(−1)−(−1)(1)=2&gt;0. π/2 modulo 2π.</p>'),
+ ('Calculer tan(π/12) à partir de π/4−π/6.','<p>(1−1/√3)/(1+1/√3)=(√3−1)/(√3+1)=<b>2−√3</b>.</p>')
+])
+def assoc():
+    X=lambda x:180+50*x;Y=lambda y:142-50*y;b=line(24,142,336,142)+line(180,15,180,235)
+    for x in [-2,-1,1,2]:b+=txt(X(x),157,x)
+    for f,col,dash in [(lambda x:.5*x*x-1,'#1d4ed8','stroke-dasharray="5 4"'),(lambda x:abs(.5*x*x-1),'#b91c1c','')]:
+        arr=[f'{X(-2.7+5.4*i/100):.1f},{Y(f(-2.7+5.4*i/100)):.1f}' for i in range(101)];b+=f'<path d="M{" L".join(arr)}" stroke="{col}" stroke-width="2.5" fill="none" {dash}/>'
+    return svg('Fonction et valeur absolue',b+txt(180,246,'f pointillée ; |f| rouge','#334155'),265)
+c=S1[4];c['retenir'][2]=c['retenir'][2].replace('f(x + T) = f(x).','T &gt; 0, domaine stable par translation de T et f(x+T)=f(x).')
+enrich(c,'34–35','6–7',[
+ 'f(x−a) : translation horizontale de a ; f(x)+b, translation verticale de b.',
+ '|f(x)| : réfléchir les parties négatives ; f(|x|) : reproduire la branche de droite par symétrie.'
+],[[dt('Domaine g∘f'),hl('x∈Df et f(x)∈Dg')],[dt('Image réciproque'),hl('f⁻¹(J)={x∈Df : f(x)∈J}')]],[
+ ('Fonctions associées et lecture graphique','<p>Pour f(x−a) translater de (a;0), pour f(x)+b de (0;b). Pour |f| garder les points au-dessus de Ox et réfléchir les autres. Pour f(|x|), le domaine est l’ensemble des x dont |x|∈Df ; la fonction est paire. Les intersections avec y=k donnent les antécédents de k.</p>'+fig(assoc(),'Exemple f(x)=x²/2−1 ; les parties négatives sont réfléchies pour |f|.')),
+ ('Comparaison, bornes et composition','<p>Comparer f et g revient à étudier f−g. Un majorant peut ne pas être atteint : x sur ]0;1[ est majorée par 1 sans maximum. Deux fonctions monotones de même sens donnent une composée croissante ; de sens opposés, décroissante, en vérifiant les intervalles et les images intermédiaires.</p>')
+],[
+ ('Pour f(x)=x², comparer f et g(x)=2x sur ℝ.','<p>f−g=x(x−2), positif ou nul si x≤0 ou x≥2. f≥g sur ]−∞;0]∪[2;+∞[, f&lt;g sur ]0;2[.</p>'),
+ ('Pour f(x)=x²/2−1, trouver les zéros de f et décrire la courbe de |f|.','<p>Zéros ±√2. Sur ]−√2;√2[, f&lt;0 : réfléchir cette partie par rapport à Ox ; ailleurs la courbe reste inchangée.</p>'),
+ ('Soit g(x)=√(3−x²). Décomposer g et déterminer son domaine.','<p>u(x)=3−x², v(t)=√t ; g=v∘u. 3−x²≥0 : <b>D=[−√3;√3]</b>.</p>'),
+ ('Pour f(x)=x² sur [−2 ; 3], déterminer f([−1 ; 2]) et f⁻¹([1 ; 4]) en respectant le domaine.','<p>f([−1;2])=[0;4]. 1≤|x|≤2 : <b>[−2;−1]∪[1;2]</b>.</p>'),
+ ('La fonction f(x)=1/(1+x²) sur ℝ est-elle bornée ? Donne son maximum et indique si 0 est atteint.','<p>0&lt;f≤1 ; maximum 1 en 0. 0 minorant jamais atteint, donc aucun minimum.</p>')
+])
+def continuity():
+    X=lambda x:60+65*x;Y=lambda y:210-43*y;b=line(24,210,336,210)+line(60,25,60,225)+line(X(0),Y(1),X(3.4),Y(4.4),'#0f766e')
+    b+=f'<circle cx="{X(1)}" cy="{Y(2)}" r="5.5" fill="#fff" stroke="#b91c1c" stroke-width="2.5"/>'+line(X(1),Y(2)+8,X(1),210,dash='d')+line(60,Y(2),X(1)-8,Y(2),dash='d')+txt(X(1),226,'1')+txt(45,Y(2)+4,'2')+txt(220,154,'valeur à définir','#b91c1c')
+    return svg('Trou dans la courbe et prolongement continu',b+txt(180,244,'limite en 1 = 2','#166534'))
+c=S1[5];c['vocab'][3]='<b>Continuité</b> en a : f(a) existe et la limite de f en a égale f(a), avec limites latérales appropriées aux bornes.'
+enrich(c,'35','9',[
+ 'En un point intérieur du domaine d’étude, limite ℓ si les limites latérales existent et égalent ℓ.',
+ 'Si f n’est pas définie en a mais admet une limite finie ℓ, définir le prolongement continu par f(a)=ℓ.'
+],[[dt('Continuité à droite'),hl('lim_{x→a⁺} f(x)=f(a)')],[dt('Continuité à gauche'),hl('lim_{x→a⁻} f(x)=f(a)')]],[
+ ('Continuité par morceaux et prolongement','<p>f(x)=(x²−1)/(x−1), x≠1 : f=x+1. Limite 2 en 1. Définir F(1)=2 et F=f ailleurs prolonge par continuité.</p>'+fig(continuity(),'Ajouter exactement le point (1;2).')+'<p>f=x+1 si x&lt;0, f=2+x si x≥0 : limites gauche 1 et droite 2. Continue à droite mais pas à gauche ni en 0.</p>'),
+ ('Limites trigonométriques et valeurs intermédiaires','<p>En radians sin x/x→1 au voisinage de 0 ; sin(3x)/x→3. La continuité permet au moins un antécédent d’une valeur intermédiaire ; elle ne suffit pas à garantir l’unicité.</p>')
+],[
+ ('Calculer lim_{x→0} sin(4x)/(2x).','<p>2·sin(4x)/(4x)→<b>2</b>.</p>'),
+ ('Prolonger par continuité f(x)=(x²−9)/(x−3) en 3.','<p>f=x+3 pour x≠3 ; limite 6, définir F(3)=6.</p>'),
+ ('Soit f(x)=2x+1 pour x&lt;2, f(x)=x²+1 pour x≥2. Est-elle continue en 2 ?','<p>Limites gauche/droite 5 et f(2)=5 : continue.</p>'),
+ ('Pour g(x)=x−√(x²+1), calculer la limite en +∞.','<p>g=−1/(x+√(x²+1))→<b>0</b> par valeurs négatives.</p>'),
+ ('Montrer sans affirmer l’unicité que x³−4x+1=0 admet une racine dans ]0 ; 1[.','<p>Polynôme continu ; f(0)=1&gt;0, f(1)=−2&lt;0. TVI : au moins une racine ; ce raisonnement seul ne prouve pas l’unicité.</p>')
+])
+def cobweb():
+    X=lambda x:47+105*x;Y=lambda y:220-105*y;b=line(30,220,336,220)+line(47,20,47,239)+line(X(0),Y(0),X(1.95),Y(1.95),dash='d')+line(X(0),Y(1),X(1.95),Y(1.975),'#0f766e')
+    u=.5;arr=[(u,0)]
+    for i in range(4):v=1+u/2;arr.extend([(u,v),(v,v)]);u=v
+    b+='<path d="M'+' L'.join(f'{X(x):.1f},{Y(y):.1f}' for x,y in arr)+'" stroke="#b91c1c" stroke-width="2" fill="none"/>'
+    return svg('Construction graphique d’une récurrence',b+txt(X(.5),238,'u₀','#b91c1c')+txt(255,35,'y = x')+txt(128,74,'f(x)=1+x/2','#0f766e')+txt(180,259,'Verticale vers f, horizontale vers y=x','#334155'),270)
+c=S1[6];c['retenir'][-1]='qⁿ→0 si |q|&lt;1 ; q=1 donne une suite constante ; q=−1 oscille ; |q|&gt;1 diverge. Pour vₙ=v₀qⁿ, v₀=0 donne une suite constante.';c['sections'][2]=(c['sections'][2][0],c['sections'][2][1].replace('u_{n+1} = a u_n + b, on pose','u_{n+1} = a u_n + b avec a ≠ 1, on pose'))
+enrich(c,'33–34','4–5',[
+ 'Suite récurrente : calculer uₙ₊₁=f(uₙ) en partant du terme initial. Conjecturer ne remplace pas une preuve.',
+ 'Suite croissante majorée ou décroissante minorée : convergence.'
+],[[dt('Somme géométrique si q=1'),hl('N × premier terme')],[dt('Somme'),hl('1+q+…+qⁿ=(1−qⁿ⁺¹)/(1−q)')+' si q≠1']],[
+ ('Représentation d’une récurrence','<p>u₀=1/2, uₙ₊₁=1+uₙ/2. Monter verticalement depuis u₀ jusqu’à la courbe de f, puis horizontalement jusqu’à y=x, recommencer. Termes 1/2,5/4,13/8,29/16,… ; le graphique suggère convergence vers 2, à prouver.</p>'+fig(cobweb(),'Quatre itérations de f(x)=1+x/2.')),
+ ('Comparaison et limites de référence','<p>1/n, 1/√n (n≥1) tendent vers 0. Si 0≤uₙ≤1/n alors uₙ→0. Une suite périodique non constante telle (−1)ⁿ diverge. Si a=1 dans la récurrence affine, uₙ₊₁=uₙ+b est arithmétique.</p>')
+],[
+ ('On donne u₀=2 et uₙ₊₁=(uₙ+6)/2. Calculer u₁,u₂,u₃ puis conjecturer la limite.','<p>u₁=4,u₂=5,u₃=11/2. Conjecture : 6, sans preuve à ce stade.</p>'),
+ ('Pour la même suite, montrer que uₙ&lt;6 et déterminer uₙ.','<p>2&lt;6. Si uₙ&lt;6 alors (uₙ+6)/2&lt;6. wₙ=uₙ−6, wₙ₊₁=wₙ/2, w₀=−4 ; <b>uₙ=6−4(1/2)ⁿ</b>→6.</p>'),
+ ('Montrer par récurrence que 2ⁿ ≥ n+1 pour tout n≥0.','<p>n=0 : 1≥1. Si 2ⁿ≥n+1, 2ⁿ⁺¹≥2n+2≥n+2. Conclusion pour n≥0.</p>'),
+ ('Calculer S = 5+10+20+…+160.','<p>Premier terme 5, raison 2. 160=5×2⁵ ; six termes, S=5(2⁶−1)=<b>315</b>.</p>'),
+ ('Déterminer les limites ou la divergence de 1/√n, (−1)ⁿ et 4−3/n pour n≥1.','<p>0 ; divergence par alternance ; <b>4</b>.</p>')
+])
+def corner():
+    X=lambda x:180+56*x;Y=lambda y:182-56*y;b=line(20,182,340,182)+line(180,20,180,218)+line(X(-2.6),Y(2.6),X(0),Y(0),'#1d4ed8')+line(X(0),Y(0),X(2.6),Y(2.6),'#1d4ed8')+pt(180,182,'#b91c1c',5)+txt(165,200,'O','#b91c1c')+txt(95,70,'pente −1','#1d4ed8')+txt(265,70,'pente +1','#1d4ed8')
+    return svg('Demi-tangentes de la valeur absolue',b+txt(180,233,'Pas de tangente unique en O','#b91c1c'))
+c=S1[8];c['vocab'][0]='<b>Dérivabilité</b> en a : le taux d’accroissement a une limite finie.'
+enrich(c,'36–37','11–12',[
+ 'À un raccordement, examiner les taux gauche/droite ; deux nombres dérivés finis différents excluent la dérivabilité.',
+ 'Un point où f′ s’annule n’est pas nécessairement un extremum : étudier le signe de f′.'
+],[[dt('Demi-tangente droite'),hl('f′d(a)=lim_{h→0⁺}(f(a+h)−f(a))/h')],[dt('Demi-tangente gauche'),hl('f′g(a)=lim_{h→0⁻}(f(a+h)−f(a))/h')]],[
+ ('Dérivées latérales et valeur absolue','<p>f=|x| en 0 : taux |h|/h, à droite 1, à gauche −1. Continue mais non dérivable.</p>'+fig(corner(),'Deux demi-tangentes de pentes distinctes.')+'<p>Pour |g(x)| avec g dérivable et g(a)≠0, le signe de g est localement constant : dériver g ou −g. Si g(a)=0, étudier les deux taux. |x²|=x² est dérivable en 0.</p>'),
+ ('Approximation affine et extrema','<p>f(a+h)≈f(a)+h f′(a) pour h petit. √(4,04)≈2+0,04/4=2,01, pas une égalité. f(x)=x³ : f′(0)=0 mais fonction strictement croissante, pas d’extremum local en 0.</p>')
+],[
+ ('Calculer par la définition le nombre dérivé de f(x)=x²+1 en a=−2.','<p>Taux ((−2+h)²+1−5)/h=−4+h→<b>−4</b>.</p>'),
+ ('Étudier la dérivabilité en 1 de f(x)=|x−1|.','<p>f(1)=0, taux |h|/h. Limite gauche −1, droite 1, donc non dérivable.</p>'),
+ ('Dériver f(x)=√(3x+1) et préciser l’intervalle de dérivabilité.','<p>D=[−1/3;+∞[ ; dérivable sur ]−1/3;+∞[, f′=<b>3/(2√(3x+1))</b>. Taux à droite du bord→+∞, pas de dérivée finie.</p>'),
+ ('Étudier les variations de f(x)=x³−6x²+9x.','<p>f′=3(x−1)(x−3) ; positive avant 1 et après 3, négative entre 1 et 3. Maximum local f(1)=4 ; minimum local f(3)=0.</p>'),
+ ('Avec f(x)=1/x, donner une approximation affine de f(2,02).','<p>f(2)=1/2, f′(2)=−1/4. f(2,02)≈1/2−0,02/4=<b>0,495</b>.</p>')
+])
+def venn():
+    b='<rect x="20" y="19" width="320" height="185" fill="#f8fafc" stroke="#64748b" rx="10"/><circle cx="131" cy="111" r="72" fill="#bfdbfe" fill-opacity=".72" stroke="#1e40af" stroke-width="2"/><circle cx="229" cy="111" r="72" fill="#bbf7d0" fill-opacity=".66" stroke="#15803d" stroke-width="2"/>'
+    b+=txt(106,45,'A','#1e40af')+txt(255,45,'B','#166534')+txt(91,116,'12','#1e40af')+txt(180,116,'6')+txt(269,116,'8','#166534')+txt(312,192,'4')
+    return svg('Dénombrement de deux ensembles',b+txt(180,225,'A ∪ B : 26 ; univers : 30','#334155'),235)
+c=S1[10];c['retenir'][0]=c['retenir'][0].replace('p choix successifs indépendants','p choix successifs dont le nombre de possibilités à chaque étape est fixé')
+enrich(c,'29','8',[
+ 'Card(A∪B)=card A+card B−card(A∩B). Dans E fini, card(E∖A)=card E−card A.',
+ 'Pour E de p éléments, F de n éléments, nᵖ applications E→F ; les injections sont les arrangements de p parmi n (0 si p&gt;n).'
+],[[dt('Réunion'),hl('card(A∪B)=card A+card B−card(A∩B)')],[dt('Applications'),hl('nᵖ')],[dt('Bijections entre deux ensembles à n éléments'),hl('n!')]],[
+ ('Cardinal, réunion, complémentaire et tableau','<p>30 élèves fictifs, 18 pratiquent A, 14 B, 6 les deux. A seul 12, B seul 8, réunion 26, aucun 4. Les quatre catégories sont disjointes. Un tableau à double entrée fonctionne de la même façon : lignes A oui/non et colonnes B oui/non.</p>'+fig(venn(),'Effectifs fictifs ; compter une seule fois l’intersection.')),
+ ('Applications, injections, bijections','<p>Application E→F : liste ordonnée de p images parmi n, répétitions autorisées, nᵖ. Injection : n(n−1)…(n−p+1) si p≤n. Bijections entre ensembles de même taille n : n!. Ces modèles diffèrent du choix non ordonné d’un sous-ensemble.</p>')
+],[
+ ('Dans un groupe de 30, card A=18, card B=14, card(A∩B)=6. Calculer card(A∪B) et le nombre dans aucun.','<p>18+14−6=26 ; aucun 30−26=4. <b>26 et 4</b>.</p>'),
+ ('On affecte 3 élèves distincts à 4 ateliers, plusieurs élèves peuvent choisir le même. Combien d’affectations ? Et si les ateliers doivent être différents ?','<p>4³=64 ; injections 4×3×2=24. <b>64 et 24</b>.</p>'),
+ ('Combien de bijections entre deux ensembles à cinq éléments ?','<p>5!=<b>120</b>.</p>'),
+ ('Un ensemble E contient 6 éléments. Combien de sous-ensembles, et combien contiennent exactement 2 éléments ?','<p>2⁶=64 ; C(6;2)=15.</p>'),
+ ('Un comité de 4 élèves est choisi parmi 6 filles et 5 garçons. Combien contiennent exactement deux filles ?','<p>C(6;2)×C(5;2)=15×10=<b>150</b>.</p>')
+])

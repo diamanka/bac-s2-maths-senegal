@@ -290,3 +290,185 @@ P11 = mkp(11, "Étude expérimentale des lentilles minces", "🔍", "#117a65", "
     ])
 
 PHYSIQUE = [P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11]
+
+# ---- Enrichissement conforme au référentiel IGEN 2008 (Première S1/S2) ----
+from .modele import fig
+_URL_S = "https://joobpc.yolasite.com/resources/PROGRAMME_DE_SC_PHY/Progr%201%C3%A8re%20S.pdf"
+def _m(s):
+    return r"\(" + s.replace("<","&lt;").replace(">","&gt;") + r"\)"
+def _svg(label,body,h=205):
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 {h}" role="img" aria-label="{label}"><rect width="360" height="{h}" rx="8" fill="#fff"/><g font-family="Arial,sans-serif" font-size="12" fill="#203044">{body}</g></svg>'
+def _add(c,n,pg,h,sections=(),reperes=(),retenir=(),exercices=(),exemples=(),methode=(),pieges=()):
+    c["source"]=f'Fiche non officielle, exercices originaux et données fictives. <a href="{_URL_S}#page={pg[0]-99}">Programme national de sciences physiques, IGEN, août 2008, pp. {pg[0]}–{pg[1]}</a> (Première S1/S2).'
+    c["sous"]=f"Fiche leçon · Première S1/S2 · Physique {n} · {h} h"
+    c["exo_anchor"]=True
+    c["sections"]+=list(sections)
+    c["formules"] += [[dt(a),hl(b)] for a,b in reperes]
+    c["retenir"]+=list(retenir)
+    c["exercices"]+=list(exercices)
+    c["exemples"]+=list(exemples)
+    c["methode"]+=list(methode)
+    c["pieges"]+=list(pieges)
+
+_rot=_svg("Travail d’une force tangentielle et moment par rapport à un axe fixe",
+'<circle cx="116" cy="111" r="63" fill="#e0f2fe" stroke="#1d4ed8" stroke-width="2"/><circle cx="116" cy="111" r="5" fill="#334155"/><path d="M116 111 H179" stroke="#334155" stroke-width="2"/><text x="139" y="103">R</text><path d="M179 111 V38 M172 46 L179 38 L186 46" stroke="#b45309" stroke-width="3" fill="none"/><text x="187" y="58" fill="#b45309" font-weight="bold">F</text><path d="M156 105 A41 41 0 0 0 115 70" fill="none" stroke="#0f766e" stroke-width="2"/><path d="M124 66 L115 70 L123 75" stroke="#0f766e" fill="none" stroke-width="2"/><text x="137" y="72">θ</text><text x="20" y="194">O : axe perpendiculaire au dessin</text><text x="215" y="105" font-weight="bold">Moment</text><text x="215" y="124">M = F × R</text><text x="215" y="148">Travail</text><text x="215" y="167">W = M × θ</text>')
+_add(P1,1,(104,105),6,
+sections=[("Travail du poids et d’un moment constant","<p>Sur un axe vertical orienté vers le haut, "+_m("W_P=mg(z_A-z_B)")+". Le poids est une force conservative : son travail dépend des altitudes, non de la longueur du trajet. Pour une rotation autour d’un axe fixe, si le moment algébrique M de la force reste constant, "+_m("W=M\\Delta\\theta")+" (angle en radians). La puissance correspondante vaut "+_m("P=M\\omega")+".</p>"+fig(_rot,"Force tangentielle et rotation autour de O ; moment M constant dans le modèle.")),
+ ("Forces variables (expressions admises)","<p>Le calcul général du travail d’une force variable est hors programme. Pour la tension d’un ressort, "+_m("W_{1\\to2}=\\tfrac12 k(x_1^2-x_2^2)")+" ; pour un couple de torsion, "+_m("W_{1\\to2}=\\tfrac12 C(\\theta_1^2-\\theta_2^2)")+". Ces expressions sont données sans démonstration. La puissance caractérise le rythme du transfert : 1 cheval-vapeur vaut environ 736 W.</p>")],
+reperes=[("Poids",_m("W_P=mg(z_A-z_B)")),("Rotation, moment constant",_m("W=M\\Delta\\theta")),("Puissance en rotation",_m("P=M\\omega"))],
+retenir=["Le travail du poids dépend seulement du dénivelé ; pour un moment constant autour d’un axe fixe, travail = moment algébrique × angle (rad)."],
+exercices=[("Une caisse descend de 1,5 m ; masse 8 kg, g = 10. Travail du poids ?","W = 8×10×1,5 = <b>120 J</b>."),
+ ("Une force de 60 N inclinée de 60° sur un déplacement horizontal de 5 m. Travail ?","W = 60×5×0,5 = <b>150 J</b>."),
+ ("Un moment moteur constant de 4 N·m agit sur une rotation de 3 rad. Travail et puissance à ω = 2 rad/s ?","W = 4×3 = <b>12 J</b> ; P = 4×2 = <b>8 W</b>."),
+ ("Ressort de raideur 200 N/m : x₁=0,10 m, x₂=0,04 m. Calculer le travail de sa tension (formule fournie).","W = ½×200×(0,01−0,0016) = <b>0,84 J</b>."),
+ ("Un moteur de 2 ch-vapeur développe quelle puissance approximative ?","2×736 = <b>1 472 W ≈ 1,47 kW</b>.")],
+methode=["En rotation, vérifier que le moment est constant ; convertir l’angle en radians."],
+pieges=["Utiliser W = Fd cos α pour une force variable sans vérifier son domaine d’application."])
+
+_inertie=_svg("Comparaison des moments d'inertie, anneau et disque de mêmes masse et rayon",
+'<text x="20" y="23" font-weight="bold">Anneau mince</text><text x="205" y="23" font-weight="bold">Disque plein</text><circle cx="88" cy="93" r="53" fill="none" stroke="#1d4ed8" stroke-width="8"/><circle cx="88" cy="93" r="4" fill="#334155"/><path d="M88 93 H141" stroke="#334155" stroke-width="2"/><text x="109" y="86">R</text><circle cx="267" cy="93" r="53" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><circle cx="267" cy="93" r="4" fill="#334155"/><path d="M267 93 H320" stroke="#334155" stroke-width="2"/><text x="288" y="86">R</text><text x="37" y="164" font-weight="bold">J = MR²</text><text x="219" y="164" font-weight="bold">J = MR²/2</text><text x="20" y="189">Même axe central, masse M et rayon R identiques.</text>')
+_add(P2,2,(105,106),5,
+sections=[("Énergie d’un solide en rotation","<p>Pour un solide autour d’un axe fixe, "+_m("E_c=\\tfrac12J\\omega^2")+" ; J est le moment d’inertie en kg·m². Il dépend de l’axe et de la répartition des masses. Pour des solides homogènes usuels : cerceau "+_m("J=MR^2")+", disque ou cylindre plein autour de l’axe de symétrie "+_m("J=\\tfrac12MR^2")+", sphère pleine autour d’un diamètre "+_m("J=\\tfrac25MR^2")+". Le théorème de Huygens est hors programme.</p>"+fig(_inertie,"À rayon et masse identiques, la masse de l’anneau est plus éloignée de l’axe : son moment d’inertie est supérieur.")),
+ ("Choix du référentiel et bilan","<p>L’énergie cinétique dépend du référentiel et est positive ou nulle. Le théorème s’applique entre deux états du solide : "+_m("\\Delta E_c=\\sum W(F_i)")+". La somme des travaux est algébrique. Pour une rotation, on utilise les travaux des forces ou couples appliqués selon leur effet sur le mouvement.</p>")],
+reperes=[("Rotation",_m("E_c=\\tfrac12J\\omega^2")),("Anneau",_m("J=MR^2")),("Disque ou cylindre",_m("J=\\tfrac12MR^2")),("Sphère pleine",_m("J=\\tfrac25MR^2"))],
+exercices=[("Un disque plein homogène M = 2 kg, R = 0,20 m. Calculer J.","J = ½×2×0,04 = <b>0,04 kg·m²</b>."),
+ ("Le disque précédent tourne à 10 rad/s. Énergie cinétique ?","Ec = ½×0,04×100 = <b>2 J</b>."),
+ ("Un anneau de même masse et rayon tourne à 10 rad/s. Comparer.","J = 2×0,04 = 0,08 kg·m² ; Ec = <b>4 J</b>, deux fois celle du disque."),
+ ("Un chariot de 2 kg roule à 3 m/s. Somme des travaux +7 J. Vitesse finale ?","Ec initiale = 9 J ; finale = 16 J ; v = √(2×16/2) = <b>4 m/s</b>."),
+ ("Une vitesse double à masse constante. Facteur de variation de Ec ?","<b>4</b> : l’énergie est proportionnelle au carré de la vitesse.")],
+methode=["Choisir translation ou rotation ; identifier l’axe associé à J."],
+pieges=["Confondre vitesse linéaire et vitesse angulaire."])
+
+_pot=_svg("Énergie potentielle élastique selon la déformation",
+'<path d="M43 22 V160 H340" stroke="#334155" stroke-width="2" fill="none"/><text x="9" y="19">Ep (J)</text><text x="300" y="199">x (m)</text><path d="M48 36 Q185 280 322 36" stroke="#0f766e" stroke-width="3" fill="none"/><path d="M43 83 H338" stroke="#b45309" stroke-width="2" stroke-dasharray="4 3"/><text x="213" y="72">Em constante</text><circle cx="185" cy="158" r="4" fill="#0f766e"/><text x="195" y="149">minimum</text><path d="M78 83 V160 M292 83 V160" stroke="#64748b" stroke-dasharray="3 3"/><text x="71" y="180">−xm</text><text x="182" y="180">0</text><text x="284" y="180">xm</text>')
+_add(P3,3,(106,107),6,
+sections=[("Énergie élastique et de torsion","<p>On choisit une référence d’énergie potentielle : pesanteur "+_m("E_{pp}=mgz+C_0")+", ressort "+_m("E_{pe}=\\tfrac12 kx^2")+", torsion "+_m("E_{pt}=\\tfrac12 C\\theta^2")+". La variation d’énergie potentielle associée à une force conservative vaut l’opposé de son travail. Écrire la frontière du système pour distinguer forces intérieures et extérieures.</p>"),
+ ("Puits et barrière d’énergie",fig(_pot,"Énergie potentielle d’un ressort. Pour Em fixée, seules les positions où Ep ≤ Em sont accessibles.")+"<p>La différence Em−Ep est l’énergie cinétique. Aux points de rebroussement, Ec=0. Un système conservatif reste dans son puits si son énergie est insuffisante pour atteindre la barrière. Avec des frottements, l’énergie mécanique diminue ; l’énergie totale est conservée en tenant compte des autres formes.</p>")],
+reperes=[("Pesanteur et référence",_m("E_{pp}=mgz+C_0")),("Ressort",_m("E_{pe}=\\tfrac12kx^2")),("Torsion",_m("E_{pt}=\\tfrac12C\\theta^2")),("Théorème",_m("\\Delta E_p=-W_{cons}")+" ; "+_m("\\Delta E_m=\\sum W_{autres}"))],
+exercices=[("Ressort k=200 N/m comprimé de 5 cm. Epe ?","½×200×0,05² = <b>0,25 J</b>."),
+ ("Constante de torsion 0,40 N·m/rad ; θ=0,50 rad. Ept ?","½×0,40×0,25 = <b>0,05 J</b>."),
+ ("Em initiale 30 J ; travail des frottements −8 J. Em finale ?","<b>22 J</b>."),
+ ("Masse 0,50 kg gagne 2 m d’altitude, g=10. Variation Epp et travail poids ?","ΔEpp= <b>10 J</b> ; W poids = <b>−10 J</b>."),
+ ("Une particule possède Em=12 J ; barrière 15 J, sans dissipation ni apport. Peut-elle l’atteindre ?","Non : Ec = Em−Ep deviendrait négative avant la barrière.")],
+methode=["Définir l’état de référence et le système avant tout bilan."],
+pieges=["Compter à la fois ΔEp et le travail de la force conservative associée dans le même bilan d’énergie mécanique."])
+
+_therm=_svg("Bilan thermique entre deux corps dans un calorimètre idéal",
+'<rect x="17" y="33" width="326" height="130" rx="14" fill="#edf2f7" stroke="#64748b" stroke-width="2"/><rect x="29" y="50" width="133" height="90" rx="8" fill="#fee2e2"/><rect x="198" y="50" width="133" height="90" rx="8" fill="#dbeafe"/><text x="44" y="72" font-weight="bold">Corps chaud</text><text x="44" y="101">T initiale haute</text><text x="44" y="123">Q &lt; 0</text><text x="212" y="72" font-weight="bold">Corps froid</text><text x="212" y="101">T initiale basse</text><text x="212" y="123">Q &gt; 0</text><path d="M160 87 H199 M188 78 L199 87 L188 96" stroke="#b45309" stroke-width="3" fill="none"/><text x="106" y="21">Système isolé idéal</text><text x="66" y="188">À l’équilibre : même température T</text>')
+_add(P4,4,(107,109),6,
+sections=[("Température, chaleur et transferts","<p>La température caractérise l’état thermique ; la chaleur est une énergie transférée à cause d’une différence de température. Conduction : échange dans la matière, sans transport macroscopique de matière ; convection : circulation d’un fluide ; rayonnement : transfert électromagnétique. Par convention, Q est positif pour un système qui reçoit de l’énergie et négatif s’il en cède.</p>"),
+ ("Calorimètre et changements d’état",fig(_therm,"Bilan thermique : les échanges internes se compensent dans un calorimètre idéalisé.")+"<p>La capacité thermique C d’un corps vaut mc (J/K). Si le calorimètre intervient, inclure "+_m("Q_{cal}=C_{cal}(T_f-T_i)")+" dans la somme. Pour fusion/vaporisation, "+_m("Q=mL")+" positif ; pour solidification/liquéfaction, négatif. Une réaction exothermique fournit de l’énergie au milieu. Dans un modèle calorimétrique, on peut déduire le transfert de réaction des autres termes du bilan.</p>")],
+reperes=[("Capacité thermique",_m("C=mc")),("Calorimètre",_m("Q_{cal}=C_{cal}\\Delta T")),("Réaction en système idéal",_m("Q_{reac}=-\\sum Q_{milieu}"))],
+exercices=[("200 g d’eau à 80 °C et 300 g à 20 °C sont mélangés sans pertes, c identique. Température finale ?","(0,2×80+0,3×20)/0,5 = <b>44 °C</b>."),
+ ("Un calorimètre de C=80 J/K passe de 20 à 25 °C. Q ?","80×5 = <b>400 J</b>."),
+ ("0,5 kg d’eau refroidit de 35 à 25 °C. Q de l’eau ?","0,5×4180×(−10)= <b>−20,9 kJ</b>."),
+ ("0,10 kg d’eau à 0 °C se solidifie ; Lfusion=334 kJ/kg. Q ?","Solidification libère l’énergie : Q=−0,1×334 = <b>−33,4 kJ</b>."),
+ ("Dans un modèle, le milieu reçoit 5,0 kJ et le calorimètre 0,2 kJ. Quel transfert est associé à la réaction, sans pertes ?","Qréac=−(5,0+0,2)= <b>−5,2 kJ</b> ; exothermique.")],
+methode=["Attribuer un signe à chaque échange et écrire ΣQ=0 avant de calculer T finale."],
+pieges=["Confondre chaleur et température ; oublier l’énergie reçue par le calorimètre."])
+
+_super=_svg("Superposition des champs créés en un point par deux charges positives",
+'<circle cx="66" cy="145" r="13" fill="#fee2e2" stroke="#b91c1c"/><text x="60" y="150" font-weight="bold">+</text><circle cx="66" cy="48" r="13" fill="#fee2e2" stroke="#b91c1c"/><text x="60" y="53" font-weight="bold">+</text><text x="29" y="170">q₁</text><text x="29" y="36">q₂</text><circle cx="176" cy="96" r="4" fill="#334155"/><text x="167" y="116">M</text><path d="M66 145 L176 96 M66 48 L176 96" stroke="#94a3b8" stroke-dasharray="4 3"/><g stroke="#1d4ed8" stroke-width="2.5" fill="none"><path d="M176 96 L245 65 M235 64 L245 65 L239 74"/><path d="M176 96 L245 127 M239 118 L245 127 L235 127"/></g><text x="247" y="62">E₁</text><text x="247" y="142">E₂</text><path d="M176 96 H314 M304 88 L314 96 L304 104" stroke="#0f766e" stroke-width="3" fill="none"/><text x="252" y="86" fill="#0f766e">E résultant</text><text x="20" y="190">Charges identiques ; point M sur la médiatrice.</text>')
+_add(P5,5,(109,110),6,
+sections=[("Champ résultant et lignes de champ",fig(_super,"En M, deux champs de même intensité : composantes verticales opposées et horizontales de même sens.")+"<p>Le champ d’une charge positive est dirigé vers l’extérieur, celui d’une charge négative vers la charge. Une ligne de champ est tangente au vecteur champ ; son orientation suit celui-ci. Les lignes ne se coupent pas dans un domaine où le champ est défini et non nul. Entre deux plaques planes opposées et loin des bords, le champ est approximativement uniforme, de la plaque positive vers la négative.</p>"),
+ ("Addition vectorielle","<p>Le champ résultant est la somme vectorielle "+_m("\\vec E=\\vec E_1+\\vec E_2+\\cdots")+". Pour des vecteurs perpendiculaires, la norme se calcule par Pythagore. Pour une charge-test négative, la force est opposée au champ ; le champ lui-même n’est pas inversé par le signe de cette charge-test.</p>")],
+reperes=[("Superposition",_m("\\vec E=\\sum_i\\vec E_i")),("Force : norme",_m("F=|q|E"))],
+exercices=[("q = −2 µC dans un champ uniforme de 3 000 N/C orienté à droite. Force ?","F = 2×10⁻⁶×3000 = <b>0,006 N vers la gauche</b>."),
+ ("Une source ponctuelle positive de 4 µC ; point à 0,20 m. E ?","E = 9×10⁹×4×10⁻⁶/0,04 = <b>9×10⁵ N/C</b>, dirigé à l’opposé de la source."),
+ ("Deux champs perpendiculaires ont pour intensités 300 et 400 N/C. Champ résultant ?","√(300²+400²) = <b>500 N/C</b>."),
+ ("Deux charges positives identiques sont à égale distance d’un point situé entre elles sur leur axe. Champ résultant en ce point ?","<b>Nul</b> : champs de même norme et sens opposés."),
+ ("Distance entre deux charges multipliée par 3, charges inchangées. Facteur de force ?","La norme est divisée par 3² = <b>9</b>.")],
+methode=["Tracer les vecteurs avant de sommer les champs."],
+pieges=["Additionner systématiquement leurs normes au lieu des vecteurs."])
+
+_potentiel=_svg("Champ uniforme et équipotentielles",
+'<rect x="22" y="24" width="13" height="135" fill="#fecaca" stroke="#991b1b"/><rect x="325" y="24" width="13" height="135" fill="#bfdbfe" stroke="#1d4ed8"/><text x="14" y="18">+100 V</text><text x="307" y="18">0 V</text><g stroke="#94a3b8" stroke-dasharray="4 3"><path d="M108 24 V159 M180 24 V159 M252 24 V159"/></g><g stroke="#0f766e" stroke-width="2" fill="none"><path d="M48 54 H307 M297 47 L307 54 L297 61 M48 94 H307 M297 87 L307 94 L297 101 M48 134 H307 M297 127 L307 134 L297 141"/></g><text x="94" y="177">75 V</text><text x="166" y="177">50 V</text><text x="238" y="177">25 V</text><text x="128" y="45" fill="#0f766e" font-weight="bold">E vers V décroissant</text><circle cx="108" cy="114" r="4" fill="#334155"/><text x="97" y="109">A</text><circle cx="252" cy="114" r="4" fill="#334155"/><text x="248" y="109">B</text>')
+_add(P6,6,(111,112),5,
+sections=[("Potentiel, tension et champ",fig(_potentiel,"Champ uniforme dirigé des potentiels élevés vers les faibles ; les lignes pointillées sont des équipotentielles.")+"<p>Dans un champ uniforme, "+_m("W_{AB}=q\\vec E\\cdot\\overrightarrow{AB}")+". Si AB est parallèle au champ dans son sens, "+_m("V_A-V_B=Ed")+". Plus généralement, W=q(VA−VB), indépendant du chemin. Une équipotentielle a V constant ; le travail entre deux points de cette surface est nul.</p>"),
+ ("Énergie et électronvolt","<p>Le potentiel est défini à une constante additive près. Ep=qV est lié à ce choix, tandis que ΔEp est indépendant de la référence. L’électronvolt (eV) correspond à l’énergie acquise en valeur absolue par une charge élémentaire franchissant une tension de 1 V : 1 eV ≈ 1,6×10⁻¹⁹ J. Pour la force seule, une charge positive est accélérée vers les faibles potentiels si elle part du repos ; une charge négative vers les potentiels élevés.</p>")],
+reperes=[("Champ uniforme",_m("W=q\\vec E\\cdot\\overrightarrow{AB}")),("Variation",_m("\\Delta E_p=-W")),("Électronvolt",_m("1\\,eV=1.6\\times10^{-19}\\,J"))],
+exercices=[("q = +3 µC de A=80 V à B=20 V. Travail et ΔEp ?","W=3×10⁻⁶×60=<b>1,8×10⁻⁴ J</b> ; ΔEp=−1,8×10⁻⁴ J."),
+ ("q=−2 µC de 0 V à 50 V. Travail ?","W=(−2×10⁻⁶)×(−50)= <b>+10⁻⁴ J</b>."),
+ ("Deux points A et B ont le même potentiel. Travail électrostatique d’une charge entre A et B ?","<b>Nul</b>, quel que soit le chemin."),
+ ("E=500 V/m ; déplacement de 4 cm dans le sens du champ, q=4 µC. Calculer UAB puis W.","U=500×0,04=20 V ; W=4×10⁻⁶×20 = <b>8×10⁻⁵ J</b>."),
+ ("Une énergie de 5 eV vaut combien en J ?","5×1,6×10⁻¹⁹ = <b>8×10⁻¹⁹ J</b>.")],
+pieges=["Utiliser E=U/d hors champ uniforme ou pour une distance non parallèle au champ."])
+P6["sections"][0]=("Travail et tension","<p>La force électrique sur une charge positive est orientée vers les potentiels décroissants ; pour une charge négative, c’est l’inverse. Le mouvement effectif dépend aussi des autres forces et de la vitesse initiale.</p>")
+
+_ener=_svg("Bilan de puissance d’un récepteur électrique actif",
+'<rect x="15" y="25" width="330" height="42" rx="8" fill="#dbeafe"/><text x="28" y="43" font-weight="bold">Puissance reçue : U × I</text><text x="28" y="58">U = E′ + r′I (convention récepteur)</text><path d="M180 67 V89 H93 V107 M180 89 H267 V107" stroke="#334155" stroke-width="2" fill="none"/><rect x="15" y="107" width="152" height="65" rx="8" fill="#dcfce7"/><text x="27" y="127" font-weight="bold">Utile</text><text x="27" y="147">E′ × I</text><text x="27" y="162">Conversion autre forme</text><rect x="193" y="107" width="152" height="65" rx="8" fill="#ffedd5"/><text x="205" y="127" font-weight="bold">Dissipée</text><text x="205" y="147">r′ × I²</text><text x="205" y="162">Effet Joule</text><text x="20" y="194">Bilan du modèle : U I = E′I + r′I²</text>')
+_add(P7,7,(112,114),6,
+sections=[("Conventions et bilan d’un récepteur",fig(_ener,"Récepteur actif linéaire : une puissance utile, une puissance dissipée.")+"<p>Dans la convention récepteur, u et i sont orientés de sorte que p=ui est positive pour un dipôle qui reçoit de l’énergie. Un récepteur actif modélisé par E′ et r′ vérifie "+_m("U=E'+r'I")+". Puissance totale UI, puissance utile E′I, puissance dissipée r′I². Son rendement énergétique vaut η=E′/U sous les hypothèses du modèle.</p>"),
+ ("Générateur et circuit complet","<p>Pour un générateur fournissant du courant I à un circuit, la tension disponible est "+_m("U=E-rI")+". Puissance engendrée EI, disponible UI, perte interne rI² ; rendement UI/(EI)=U/E. Si on conserve la convention récepteur, la puissance algébrique du générateur est négative. Dans un circuit série simple alimentant un récepteur E′, r′ en opposition, avec résistance R : "+_m("I=\\frac{E-E'}{R+r+r'}")+" dans le sens supposé si E&gt;E′. Les bilans expliquent les pertes ; les calculs sont des modèles scolaires à basse tension et non des instructions de câblage domestique.</p>")],
+reperes=[("Générateur",_m("U=E-rI")+" ; "+_m("\\eta=U/E")),("Récepteur",_m("U=E'+r'I")+" ; "+_m("\\eta=E'/U")),("Loi de Pouillet, modèle série",_m("I=(E-E')/(R+r+r')"))],
+exercices=[("Un générateur fictif E=12 V, r=1 Ω délivre 2 A. U et puissance utile extérieure ?","U=12−2=10 V ; UI = <b>20 W</b>."),
+ ("Dans le même générateur, perte interne et rendement ?","rI²=4 W ; EI=24 W ; η=20/24≈ <b>83,3 %</b>."),
+ ("Récepteur actif E′=6 V, r′=2 Ω, I=1 A. U, Pu et pertes ?","U=8 V, Pu=6 W, pertes=2 W, η=<b>75 %</b>."),
+ ("Circuit série fictif : E=10 V, E′=4 V, r=1 Ω, r′=2 Ω, R=3 Ω. I ?","I=(10−4)/(1+2+3) = <b>1 A</b>."),
+ ("Un appareil de 100 W fonctionne 3 h. Énergie en kWh et J ?","0,100×3=0,30 kWh ; 0,30×3,6×10⁶ = <b>1,08×10⁶ J</b>.")],
+methode=["Identifier la convention et distinguer puissance totale, utile et pertes."],
+pieges=["Employer E à la place de U aux bornes d’un générateur en charge."])
+_charge=_svg("Charge d’un condensateur idéal en fonction de la tension",
+'<path d="M48 18 V155 H342" stroke="#334155" stroke-width="2" fill="none"/><text x="8" y="15">Q (µC)</text><text x="305" y="199">U (V)</text><path d="M48 155 L300 29" stroke="#0f766e" stroke-width="3"/><path d="M174 155 V92 H48" stroke="#94a3b8" stroke-dasharray="4 3" fill="none"/><circle cx="174" cy="92" r="4" fill="#0f766e"/><text x="158" y="174">5</text><text x="290" y="174">10</text><text x="19" y="96">50</text><text x="16" y="34">100</text><circle cx="300" cy="29" r="4" fill="#0f766e"/><text x="68" y="44">Pente = C = 10 µF</text><text x="25" y="174">0</text>')
+_add(P8,8,(114,115),4,
+sections=[("Armatures, charge et tension","<p>Deux armatures conductrices sont séparées par un diélectrique isolant. Dans un modèle idéal et en convention récepteur, l’armature portant q est au potentiel supérieur si q est positif ; les charges des deux armatures sont opposées. La capacité est caractérisée par la proportionnalité q=Cu ; la pente de q en fonction de u est C. En phase de charge et décharge, la tension évolue, sans imposer l’étude des lois exponentielles (au programme de Terminale).</p>"+fig(_charge,"Données fictives d’un condensateur de 10 µF ; la pente q/u vaut sa capacité.")),
+ ("Énergie et courant","<p>La puissance instantanée est ui et le courant est la vitesse de variation de charge : "+_m("i=\\frac{dq}{dt}=C\\frac{du}{dt}")+". L’énergie emmagasinée est "+_m("E=\\tfrac12Cu^2=\\tfrac12qu")+" dans le modèle idéal. Un condensateur réel présente aussi des pertes ; sa décharge peut transférer l’énergie à d’autres composants.</p>")],
+reperes=[("Courant",_m("i=C\\frac{du}{dt}")),("Énergie",_m("E=\\tfrac12QU"))],
+exercices=[("Dans le graphique, Q vaut 50 µC pour U=5 V. C ?","C=Q/U=<b>10 µF</b>."),
+ ("C=20 µF, tension passe de 2 V à 6 V. Variation de charge ?","ΔQ=20×10⁻⁶×4= <b>80 µC</b>."),
+ ("C=5 µF ; tension varie linéairement de 4 V en 0,20 s. Courant dans le modèle ?","i=5×10⁻⁶×20= <b>100 µA</b>."),
+ ("C=100 µF et U=5 V. Énergie ?","½×100×10⁻⁶×25= <b>1,25 mJ</b>."),
+ ("U augmente de 2 V à 6 V, C constante. Facteur de charge et d’énergie ?","Charge ×3 ; énergie ×<b>9</b>.")],
+pieges=["Présenter les lois exponentielles de charge comme exigibles dans ce chapitre de Première."])
+P8["retenir"][2] = "Un condensateur idéal stocke et restitue de l’énergie électrique ; les composants réels présentent aussi des pertes."
+
+def _ao_symbol(in_cond=False):
+    # Le schéma indique uniquement les composants idéalisés, sans connexions d'alimentation.
+    r_in='<path d="M56 104 H72 M72 95 L80 113 L88 95 L96 113 L104 95 L112 113 L120 95 L128 104 H151" fill="none" stroke="#334155" stroke-width="2"/><text x="91" y="89">R</text>'
+    c_in='<path d="M56 104 H94 M94 91 V117 M102 91 V117 M102 104 H151" stroke="#334155" stroke-width="2" fill="none"/><text x="90" y="85">C</text>'
+    r_fb='<path d="M151 104 V42 H187 L195 33 L203 51 L211 33 L219 51 L227 33 L235 51 L243 42 H295 V121" stroke="#334155" stroke-width="2" fill="none"/><text x="209" y="26">R</text>'
+    c_fb='<path d="M151 104 V42 H211 M211 29 V55 M219 29 V55 M219 42 H295 V121" stroke="#334155" stroke-width="2" fill="none"/><text x="210" y="23">C</text>'
+    return _svg("Montage dérivateur inverseur" if in_cond else "Montage intégrateur inverseur",'<text x="17" y="108">uₑ</text>'+ (c_in if in_cond else r_in) + (r_fb if in_cond else c_fb) + '<path d="M151 104 H182 M151 138 H182 M151 138 V165 M137 165 H165 M141 171 H161 M145 177 H157" stroke="#334155" stroke-width="2" fill="none"/><path d="M182 83 V159 L253 121 Z" stroke="#1d4ed8" stroke-width="2" fill="#dbeafe"/><text x="187" y="108" font-weight="bold">−</text><text x="187" y="142" font-weight="bold">+</text><path d="M253 121 H331" stroke="#334155" stroke-width="2"/><circle cx="151" cy="104" r="3" fill="#334155"/><circle cx="295" cy="121" r="3" fill="#334155"/><text x="333" y="125">uₛ</text><text x="15" y="195">AO idéal ; alimentations non représentées</text>',207)
+P9["retenir"][2]="Montage intégrateur : "+_m("u_s(t)=u_s(t_0)-\\frac1{RC}\\int_{t_0}^t u_e(\\tau)\\,d\\tau")+". La condition initiale compte."
+P9["formules"][2]=[dt("Intégrateur"),hl(_m("\\Delta u_s=-\\frac1{RC}\\int_{t_0}^t u_e(\\tau)\\,d\\tau"))]
+P9["exemples"][0]=("Exemple résolu 1 : intégrateur","<p>Avec R=10 kΩ, C=1 µF, RC=0,01 s. Si u_e=1 V pendant 0,01 s et u_s(0)=0, variation de sortie = −(1/0,01)×1×0,01=<b>−1 V</b>. La tension décroît linéairement dans le modèle non saturé.</p>")
+P9["exercices"][1]=("Pour un intégrateur R=100 kΩ, C=1 µF, u_e=0,5 V pendant 0,2 s, u_s(0)=0, et fonctionnement linéaire. Quelle est u_s ?","RC=0,1 s ; u_s=−(1/0,1)×0,5×0,2=<b>−1 V</b>.")
+_add(P9,9,(115,116),6,
+sections=[("Montage dérivateur",fig(_ao_symbol(True),"Dérivateur inverseur : condensateur en entrée et résistance en rétroaction.")+"<p>L’entrée inverseuse est au potentiel de l’entrée non inverseuse dans le modèle linéaire idéal. Aucun courant ne pénètre dans les entrées. Le courant du condensateur d’entrée est donc égal au courant de rétroaction : "+_m("C\\frac{du_e}{dt}=-\\frac{u_s}{R}")+".</p>"),
+ ("Montage intégrateur",fig(_ao_symbol(False),"Intégrateur inverseur : résistance en entrée et condensateur en rétroaction.")+"<p>Le même bilan nodal donne "+_m("\\frac{u_e}{R}=-C\\frac{du_s}{dt}")+". L’intégration entre deux instants conduit à "+_m("u_s(t)-u_s(0)=-\\frac1{RC}\\int_0^t u_e(\\tau)d\\tau")+". La tension de sortie ne peut pas dépasser les limites d’alimentation réelles. Un dérivateur peut mettre en évidence une variation rapide de signal ; un intégrateur transforme un signal constant en rampe.</p>")],
+reperes=[("Intégrateur, dérivée",_m("\\frac{du_s}{dt}=-\\frac{u_e}{RC}")),("Intégrateur, entrée constante",_m("u_s(t)=u_s(0)-\\frac{u_e}{RC}t"))],
+exercices=[("Quel montage place C en entrée et R en boucle de rétroaction ?","<b>Dérivateur inverseur</b>."),
+ ("Dérivateur RC=0,02 s ; entrée constante 3 V, hors transition. Sortie ?","du_e/dt=0 ; <b>0 V</b>."),
+ ("Dérivateur RC=0,01 s ; rampe u_e=−5t V. Sortie ?","−0,01×(−5)= <b>+0,05 V</b>."),
+ ("Intégrateur RC=0,1 s, entrée 2 V constante pendant 0,05 s, sortie initiale +0,3 V. Sortie ?","0,3−(2/0,1)×0,05 = <b>−0,7 V</b>."),
+ ("Sortie théorique −15 V, alimentation limitant la sortie à environ ±10 V. La formule linéaire convient-elle ?","Non : saturation probable vers la limite négative ; la relation idéale linéaire ne décrit plus la sortie.")],
+pieges=["Oublier la tension de sortie initiale dans une intégration."])
+
+_spatial=_svg("Représentations spatiale et temporelle d’une onde sinusoïdale",
+'<text x="16" y="18" font-weight="bold">Instant fixé : y(x)</text><path d="M18 61 H343 M35 26 V93" stroke="#64748b" stroke-width="1.5"/><path d="M35 61 Q55 22 75 61 T115 61 T155 61 T195 61 T235 61 T275 61 T315 61" stroke="#0f766e" stroke-width="2.5" fill="none"/><path d="M35 96 H115 M35 92 V100 M115 92 V100" stroke="#334155" stroke-width="1.5"/><text x="65" y="110">λ</text><text x="332" y="75">x</text><text x="16" y="132" font-weight="bold">Point fixé : y(t)</text><path d="M18 174 H343 M35 138 V207" stroke="#64748b" stroke-width="1.5"/><path d="M35 174 Q55 135 75 174 T115 174 T155 174 T195 174 T235 174 T275 174 T315 174" stroke="#1d4ed8" stroke-width="2.5" fill="none"/><path d="M35 211 H115 M35 207 V215 M115 207 V215" stroke="#334155" stroke-width="1.5"/><text x="67" y="225">T</text><text x="332" y="187">t</text>',235)
+_add(P10,10,(116,118),6,
+sections=[("Signal et propagation","<p>Un signal peut être un ébranlement ponctuel ; une onde progressive est la propagation d’une perturbation. Les ondes mécaniques nécessitent un milieu matériel, contrairement aux ondes électromagnétiques. Une onde transversale déplace localement le milieu perpendiculairement à la propagation, une longitudinale parallèlement ; une onde de torsion implique une déformation angulaire. Le signal est émis à un endroit et détecté après un retard "+_m("\\tau=d/v")+". L’amortissement peut diminuer l’amplitude ; la fréquence source reste imposée dans un milieu linéaire.</p>"),
+ ("Représentations et phase",fig(_spatial,"En haut : distance entre deux points en même phase à un instant donné. En bas : durée entre deux états identiques au même point.")+"<p>La relation λ=vT permet de passer entre période temporelle et spatiale. À distance d, pour une propagation sans déformation, y_M(t)=y_S(t−d/v). Deux sources cohérentes en phase ont des interférences constructives pour δ=kλ et destructives pour δ=(k+½)λ. L’annulation est complète si les amplitudes sont égales ; sinon il reste un minimum non nul. Réflexion et réfraction sont d’autres comportements possibles des signaux mécaniques.</p>")],
+reperes=[("Retard",_m("\\tau=d/v")),("État vibratoire (modèle)",_m("y_M(t)=y_S(t-\\tau)")),("Période",_m("T=1/f"))],
+exercices=[("Un signal parcourt 12 m en 0,04 s. Célérité ?","12/0,04 = <b>300 m/s</b>."),
+ ("Une onde de fréquence 5 Hz et célérité 2 m/s. Longueur d’onde et période ?","λ=2/5=0,40 m ; T=1/5=<b>0,20 s</b>."),
+ ("Une source vibre à 10 Hz. Deux points distants de 0,60 m sur la direction de propagation, v=3 m/s : retard ?","τ=0,60/3= <b>0,20 s</b>, soit deux périodes."),
+ ("Deux sources en phase ont λ=3 cm et distances à M de 12 et 18 cm. Interférence ?","δ=6 cm=2λ : <b>constructive</b>."),
+ ("Deux ondes opposées en phase instantanée ont amplitudes 3 mm et 1 mm. Annulation complète ?","Non : dans le modèle linéaire, amplitude résultante au minimum = <b>2 mm</b>.")],
+pieges=["Appliquer v=λf à un signal non périodique sans longueur d’onde définie."])
+P10["retenir"][0]="Une onde progressive transporte de l’énergie sans transport global de matière ; pour une onde périodique, "+_m("v=\\lambda/T=\\lambda f")+"."
+
+_divlens=_svg("Construction d’une image par lentille divergente",
+'<path d="M12 102 H349" stroke="#64748b" stroke-dasharray="4 3"/><path d="M180 24 V176 M174 24 L180 33 L186 24 M174 176 L180 167 L186 176" stroke="#1d4ed8" stroke-width="2" fill="none"/><path d="M36 102 V52 L30 63 M36 52 L42 63 M132 102 V85.33 L127 92 M132 85.33 L137 92" stroke="#172b42" stroke-width="3" fill="none"/><path d="M36 52 H180 L252 2 M36 52 L324 152" stroke="#b45309" fill="none" stroke-width="2"/><path d="M180 52 L108 102" stroke="#b45309" stroke-dasharray="4 3" fill="none"/><text x="20" y="44">B</text><text x="19" y="118">A</text><text x="116" y="77">B′</text><text x="125" y="118">A′</text><text x="185" y="116">O</text><circle cx="108" cy="102" r="3"/><circle cx="252" cy="102" r="3"/><text x="102" y="118">F′</text><text x="247" y="118">F</text><text x="15" y="190">Prolongement arrière en pointillé</text>')
+P11["vocab"][0]="<b>Foyer image</b> F′ : point de convergence des rayons parallèles à l’axe après la lentille convergente, ou point d’où semblent diverger les rayons pour une divergente."
+_add(P11,11,(118,119),6,
+sections=[("Lentille divergente, foyers et plans",fig(_divlens,"Lentille divergente : image virtuelle droite, réduite ; F′ du côté incident.")+"<p>Une lentille divergente a f′&lt;0, contrairement à une convergente. Le rayon parallèle à l’axe semble provenir de F′ après réfraction ; le rayon passant par O reste non dévié dans le modèle mince. Le foyer objet F vérifie OF=−OF′ ; les plans focaux sont perpendiculaires à l’axe principal. Une image virtuelle ne peut pas être recueillie directement sur un écran.</p>"),
+ ("Association simple et instruments","<p>Pour deux lentilles minces accolées, la vergence équivalente est la somme des vergences. Pour deux lentilles séparées, en construction, l’image intermédiaire de la première devient l’objet de la seconde ; utiliser leurs repères distincts. L’œil est modélisé par un système convergent formant l’image sur la rétine. Une loupe (objet à l'intérieur de la distance focale) donne une image virtuelle agrandie ; un objectif et un oculaire constituent un microscope. Les verres correcteurs répondent à des défauts de vision : myopie généralement divergente, hypermétropie convergente.</p>")],
+reperes=[("Vergence (accolées)",_m("V_{eq}=V_1+V_2")),("Image divergente","Pour un objet réel : virtuelle, droite, réduite (modèle mince)")],
+exercices=[("Une lentille de f′=−20 cm : vergence ?","−20 cm=−0,20 m ; V=1/(−0,20)= <b>−5 δ</b>."),
+ ("f′=−10 cm, OA=−20 cm. Calculer OA′ et γ.","1/OA′=−1/10−1/20=−3/20 ; OA′≈−6,67 cm ; γ≈+0,33 : <b>image virtuelle droite réduite</b>."),
+ ("Convergente f′=10 cm, OA=−5 cm. OA′, γ ?","1/OA′=1/10−1/5=−1/10 ; OA′=−10 cm ; γ=+2 : <b>image virtuelle agrandie</b>."),
+ ("Deux lentilles accolées +4 δ et −1 δ. Vergence et f′ équivalente ?","Veq=+3 δ, f′eq=1/3 m≈ <b>33,3 cm</b>, convergente."),
+ ("Quel type de verre corrige généralement la myopie ?","<b>Divergent</b> ; la correction effective est déterminée par un professionnel de santé.")],
+pieges=["Déduire une image projetable de toute solution de la conjugaison."])
+P11["sections"][0]=("Construction et propriétés","<p>Le rayon passant par le centre optique n’est pas dévié pour une lentille mince. Pour une convergente, le rayon incident parallèle à l’axe ressort en passant par F′ ; pour une divergente, son prolongement arrière passe par F′.</p>")
