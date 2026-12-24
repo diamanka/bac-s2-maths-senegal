@@ -47,6 +47,7 @@ for _slug, _svg, _leg in [
 ]:
     SCH.ajouter(next(c for c in SVT_ALL if c["slug"] == _slug), _svg, _leg)
 from fiches_lycee import schemas_hist as SH
+from fiches_lycee.premiere_francais import FR_PREM
 def _svt(sub):
     return next(c for c in SVT_ALL if sub in c["titre"])
 SH.ajouter(_svt("photosynth"), SH.chaine("De la lumière à la matière organique", ["Lumière captée par la chlorophylle", "Photolyse de l’eau : dégagement de dioxygène", "Production d’ATP et de NADPH", "Fixation du CO₂ : matière organique"]), "Les deux phases de la photosynthèse (schéma simplifié).", sec=0)
@@ -106,6 +107,10 @@ SH.ajouter(_hpar["hist-07"], SH.frise("1922-1936 : la montée des régimes autor
 HG_S1 = HIST_ALL + GEO_ALL
 HG_S2 = _copy.deepcopy(HIST_ALL) + GEO_S2
 LOTS = {
+    ("premiere", "s1", "francais"): ("premiere-s1-francais", _copy.deepcopy(FR_PREM)),
+    ("premiere", "s2", "francais"): ("premiere-s2-francais", _copy.deepcopy(FR_PREM)),
+    ("premiere", "l1", "francais"): ("premiere-l1-francais", _copy.deepcopy(FR_PREM)),
+    ("premiere", "l2", "francais"): ("premiere-l2-francais", _copy.deepcopy(FR_PREM)),
     ("premiere", "s1", "histoire-geographie"): ("premiere-s1-histoire-geographie", HG_S1),
     ("premiere", "s2", "histoire-geographie"): ("premiere-s2-histoire-geographie", HG_S2),
     ("premiere", "s1", "svt"): ("premiere-s1-svt", SVT_ALL),

@@ -97,6 +97,21 @@ CHAPITRES[("seconde", "l", "physique")] = _pc(
     ["Mélanges et corps purs", "Structure de la matière – Quantité de matière", "Transformations de la matière",
      "Solutions acides, basiques et neutres"])
 
+# Français de Première (structure proposée par DeepSeek, non vérifiée)
+_PREM_FR = [
+    "Français · Le romantisme",
+    "Français · Le réalisme et le naturalisme",
+    "Français · Le parnasse",
+    "Français · Le symbolisme",
+    "Français · La littérature négro-africaine (1920-1945)",
+    "Français · La littérature négro-africaine (1945-1960)",
+    "Français · La littérature négro-africaine (1960 à nos jours)",
+    "Français · Méthode : les types d’exercices",
+]
+
+for _s in ("s1", "s2", "l1", "l2"):
+    CHAPITRES[("premiere", _s, "francais")] = _PREM_FR
+
 NIVEAUX = {
     "premiere": {
         "titre": "Première",
