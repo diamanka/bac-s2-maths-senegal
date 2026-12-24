@@ -178,4 +178,46 @@ F8 = mkf(8, "Méthode : les types d’exercices", "🖋️",
         ("Quelle est la différence entre commentaire et dissertation ?", "Le commentaire analyse un texte ; la dissertation répond à une question par une argumentation."),
     ], duree="1 h")
 
-FR_PREM = [F1, F2, F3, F4, F5, F6, F7, F8]
+F9 = mkf(9, "La littérature négro-africaine : le théâtre", "🎭",
+    retenir=[
+        "Le théâtre négro-africain met en scène l’histoire, la colonisation et les conflits de valeurs.",
+        "Il emprunte souvent des formes européennes pour dire une réalité africaine.",
+        "Œuvres à retenir : L’Exil d’Albouri (Cheik Aliou Ndao), Monsieur Thôgô-Gnini (Bernard Dadié), La Tragédie du roi Christophe (Aimé Césaire, œuvre intégrale).",
+    ],
+    repere="Extraits : Cheik Aliou Ndao, L’Exil d’Albouri · Bernard Dadié, Monsieur Thôgô-Gnini · Œuvre intégrale : Aimé Césaire, La Tragédie du roi Christophe",
+    vocab=["<b>Didascalie</b> : indication scénique qui guide le jeu et la mise en scène.", "<b>Tragédie</b> : œuvre où le héros est confronté à un destin qui le dépasse."],
+    sections=[
+        ("Le théâtre de l’histoire", "<p>Cheik Aliou Ndao, dans <i>L’Exil d’Albouri</i>, met en scène la résistance d’un chef face à la pénétration coloniale.</p>"),
+        ("La satire sociale", "<p>Bernard Dadié utilise la comédie pour critiquer les travers de la société et des politiques.</p>"),
+        ("La tragédie du pouvoir", "<p>Césaire, dans <i>La Tragédie du roi Christophe</i>, montre la chute d’un souverain qui reproduit la domination qu’il combattait.</p>"),
+    ],
+    exemples=[("Lire une scène", "<p>Une réplique qui oppose deux personnages révèle un conflit de valeurs : c’est le moteur de la scène.</p>")],
+    methode=["Repérer les personnages, le lieu et l’enjeu de la scène.", "Analyser le discours : répliques, monologues, didascalies.", "Relier la scène au thème de l’histoire ou du pouvoir."],
+    pieges=["Oublier les didascalies : elles font partie du sens.", "Confondre tragédie et drame."],
+    exercices=[
+        ("Quel dramaturge écrit La Tragédie du roi Christophe ?", "Aimé Césaire."),
+        ("Quel est le thème central de L’Exil d’Albouri ?", "La résistance d’un chef face à la colonisation."),
+    ])
+
+F10 = mkf(10, "La littérature négro-africaine : la poésie et la négritude", "🥁",
+    retenir=[
+        "La négritude est un mouvement poétique qui affirme l’identité noire et la fierté culturelle.",
+        "Léopold Sédar Senghor, Aimé Césaire et Léon-Gontran Damas en sont des figures majeures.",
+        "Extraits à retenir : Lettres d’hivernage (Senghor), Arc musical (Tchicaya U Tam’si).",
+    ],
+    repere="1937 : Léon-Gontran Damas, Pigments · Extraits : Léopold Sédar Senghor, Lettres d’hivernage · Tchicaya U Tam’si, Arc musical",
+    vocab=["<b>Négritude</b> : mouvement qui revendique l’identité noire face à la domination coloniale.", "<b>Vers libre</b> : vers sans régularité stricte de mètre ni de rimes."],
+    sections=[
+        ("Revendiquer l’identité", "<p>La négritude refuse le mépris colonial et affirme la valeur des cultures africaines et de la mémoire noire.</p>"),
+        ("Une poésie de la mémoire", "<p>Senghor, dans ses poèmes, évoque la terre, le souvenir et la nostalgie de l’Afrique, en utilisant des images de la nature sénégalaise.</p>"),
+        ("La poésie après la négritude", "<p>Tchicaya U Tam’si prolonge la recherche poétique par des images plus libres et une forme plus ouverte.</p>"),
+    ],
+    exemples=[("Un poème à commenter", "<p>Dans un extrait de Senghor, le lecteur repère les images de la terre et la voix du poète qui parle au nom de son peuple.</p>")],
+    methode=["Repérer le « nous » et le « je » : identité collective ou personnelle.", "Analyser les images et leur sens symbolique.", "Relier le poème à la revendication identitaire."],
+    pieges=["Réduire la négritude à un slogan : c’est aussi une recherche poétique.", "Confondre les poètes et leurs recueils."],
+    exercices=[
+        ("Qui sont trois figures de la négritude ?", "Senghor, Césaire, Damas (deux réponses suffisent)."),
+        ("Que revendique la négritude ?", "L’identité noire et la valeur des cultures africaines face au mépris colonial."),
+    ])
+
+FR_PREM = [F1, F2, F3, F4, F5, F6, F7, F8, F9, F10]

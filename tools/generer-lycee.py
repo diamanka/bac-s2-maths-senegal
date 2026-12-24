@@ -107,6 +107,8 @@ _PREM_FR = [
     "Français · La littérature négro-africaine (1945-1960)",
     "Français · La littérature négro-africaine (1960 à nos jours)",
     "Français · Méthode : les types d’exercices",
+    "Français · La littérature négro-africaine : le théâtre",
+    "Français · La littérature négro-africaine : la poésie et la négritude",
 ]
 
 for _s in ("s1", "s2", "l1", "l2"):
