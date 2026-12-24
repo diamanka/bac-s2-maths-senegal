@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-var CACHE="bac-s2-v687";
-=======
 var CACHE="bac-s2-v688";
->>>>>>> 6687adb (Ajoute le français de Première (8 chapitres, S1 S2 L1 L2), cache v688)
 var CORE=["./","index.html","bac.html","site-nav.css","site-nav.js","manifest.json","icon-192.png","icon-512.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(CORE)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf("bac-s2-")===0&&k!==CACHE}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
