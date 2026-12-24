@@ -134,6 +134,8 @@ from .premiere_hg_derniers_visuels import enrichir as enrichir_derniers_visuels
 enrichir_derniers_visuels(HIST,GEO)
 from .premiere_hg_sujets_types import enrichir as enrichir_sujets_types
 enrichir_sujets_types(HIST,GEO)
+from .premiere_hg_approfondir_types import enrichir as enrichir_hg_types_plus
+enrichir_hg_types_plus(HIST,GEO)
 
 HG_L=deepcopy(HIST+GEO)
 HG_S=deepcopy(HIST+GEO)
