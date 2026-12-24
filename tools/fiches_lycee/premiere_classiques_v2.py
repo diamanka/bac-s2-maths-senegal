@@ -131,3 +131,7 @@ add("grec-scansion","Approfondissement : oral, césure et conventions",
     ("Découpe le schéma abstrait en six pieds : — — — ∪ ∪ — — — ∪ ∪ — ∪ ∪ — ×.","","Spondée, dactyle, spondée, dactyle, dactyle, final —×. Il s’agit d’une suite de quantités inventée, non d’un vers historique.","— — | — ∪ ∪ | — — | — ∪ ∪ | — ∪ ∪ | — ×"),
     ("Explique la différence entre quantité naturelle, quantité par position et correption avec les exemples étudiés.","","ω est longue par nature ; une syllabe peut être lourde devant deux consonnes comme ἔν devant ν de ἔννεπε ; μοι est abrégé devant ἔννεπε dans ce vers par correption épique. Le contexte métrique compte.","ω · ἔννεπε · μοι ἔννεπε")
     ],("Ne pas déplacer les limites des mots pour fabriquer une césure : vérifier leur position à l’intérieur des pieds.",))
+
+from .premiere_classiques_russe_visuels import classiques as visuels_classiques
+visuels_classiques(LATIN_L1)
+visuels_classiques(GREC_L1A)

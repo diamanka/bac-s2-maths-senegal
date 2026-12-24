@@ -117,3 +117,6 @@ def enrich(old):
 RUSSE=[enrich(x) for x in OLD]
 assert len(RUSSE)==len(ADD)==9
 assert all(len(x["exercices"])==9 for x in RUSSE)
+
+from .premiere_classiques_russe_visuels import russe as visuels_russe
+visuels_russe(RUSSE)
