@@ -50,7 +50,10 @@ EXTRA_CSS = (".bfem-list{list-style:none;padding:0;margin:1rem 0;max-width:46rem
              ".mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:.8rem;list-style:none;padding:0;margin:1rem 0}"
              ".mat-grid a{display:block;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;text-decoration:none;background:var(--card)}"
              ".mat-grid a:hover{border-color:var(--blue)}"
-             ".mat-grid b{display:block;font-size:1.1rem}.mat-grid small{color:var(--ink-2)}")
+             ".mat-grid b{display:block;font-size:1.1rem}.mat-grid small{color:var(--ink-2)}"
+             ".tabs{display:flex;gap:8px;margin:1rem 0}.tab{flex:1;padding:10px 8px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}"
+             ".tab.on{background:#1b5fc4;border-color:#1b5fc4;color:#fff}.panel[hidden]{display:none}"
+             ".tab-js-off .tabs{display:none}")
 
 
 def modele():
@@ -94,21 +97,37 @@ def corps_accueil():
             '<p><a href="../../index.html">← Retour à l’accueil</a></p>')
 
 
-def corps_matiere(slug, nom):
-    if slug == "deuxieme-langue":
-        items = "".join(f'<li><b>{langue}</b><small>En préparation.</small></li>' for langue in LANGUES)
-        bloc = f'<p>Deuxième langue au BFEM. Un élève qui la choisit ne fait pas de physique-chimie.</p><ul class="bfem-list">{items}</ul>'
-        return (f'<h1>Troisième – BFEM · {nom}</h1>' + bloc +
-                '<p><a href="../">← Retour aux matières du BFEM</a></p>')
+def sujets_html(slug):
     if slug in SOURCES:
         items = "".join(
             f'<li><b>{s["titre"]}</b><small>{s["note"]}</small><br><a href="{s["url"]}" rel="noopener">{s["lien"]}</a></li>'
             for s in SOURCES[slug])
-        bloc = f'<p>Sujets publics du BFEM, avec leur source. Les documents ne sont pas recopiés : chaque lien ouvre le PDF d’origine.</p><ul class="bfem-list">{items}</ul>'
-    else:
-        bloc = '<p>Les sujets publics de cette matière ne sont pas encore rassemblés ici.</p>'
-    return (f'<h1>Troisième – BFEM · {nom}</h1>' + bloc +
-            '<p><small>Les fiches par chapitre de cette matière ne sont pas encore écrites.</small></p>'
+        return ('<p>Sujets publics du BFEM, avec leur source. Les documents ne sont pas recopiés : '
+                'chaque lien ouvre le PDF d’origine.</p><ul class="bfem-list">' + items + '</ul>')
+    if slug == "deuxieme-langue":
+        items = "".join(f'<li><b>{langue}</b><small>Sujets en cours de recherche.</small></li>' for langue in LANGUES)
+        return '<p>Sujets de deuxième langue, par langue.</p><ul class="bfem-list">' + items + '</ul>'
+    return '<p>Les sujets publics de cette matière ne sont pas encore rassemblés ici.</p>'
+
+
+def corps_matiere(slug, nom):
+    onglets = ('<div class="tabs" role="tablist">'
+               '<button class="tab on" role="tab" aria-selected="true" data-t="enonces">📄 Énoncés</button>'
+               '<button class="tab" role="tab" aria-selected="false" data-t="fiches">📚 Fiches de révision</button>'
+               '<button class="tab" role="tab" aria-selected="false" data-t="exercices">✏️ Exercices</button>'
+               '</div>')
+    panneaux = (
+        '<section class="panel" data-p="enonces">' + sujets_html(slug) + '</section>'
+        '<section class="panel" data-p="fiches" hidden><p><strong>En préparation.</strong> '
+        'Les fiches de révision de cette matière arrivent bientôt.</p></section>'
+        '<section class="panel" data-p="exercices" hidden><p><strong>En préparation.</strong> '
+        'Les exercices corrigés de cette matière arrivent bientôt.</p></section>')
+    script = ('<script>(function(){var b=document.querySelectorAll(".tab");'
+              'b.forEach(function(x){x.addEventListener("click",function(){'
+              'b.forEach(function(y){var on=y===x;y.classList.toggle("on",on);y.setAttribute("aria-selected",on)});'
+              'document.querySelectorAll(".panel").forEach(function(p){p.hidden=p.dataset.p!==x.dataset.t});'
+              '})})})();</script>')
+    return (f'<h1>Troisième – BFEM · {nom}</h1>' + onglets + panneaux + script +
             '<p><a href="../">← Retour aux matières du BFEM</a></p>')
 
 
