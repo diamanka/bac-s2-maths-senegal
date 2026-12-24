@@ -86,3 +86,33 @@ def page(c, prev=None, nxt=None):
 <div>{nav}</div>
 <p class="foot">{c['source']}</p>
 </main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button></body></html>"""
+
+SOURCE_P1S1 = "Fiche de cours non officielle, rédigée par une IA à partir de la liste des chapitres de Première S1 ; exemples calculés et vérifiés. À faire relire par ton professeur, qui peut compléter avec le programme officiel de ta série."
+
+def mk(num, **kw):
+    kw.setdefault("niveau", "Première S1")
+    kw.setdefault("sous", f"Fiche leçon · Première S1 · Mathématiques · Chapitre {num}")
+    kw.setdefault("source", SOURCE_P1S1)
+    return kw
+
+# ---- aides graphiques (SVG) ----
+def svg_open(w, h, label, fs=22):
+    return (f'<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{label}" '
+            f'font-family="Spectral, system-ui, sans-serif" font-size="{fs}"><rect width="{w}" height="{h}" fill="#fff" rx="10"/>')
+
+def courbe(f, x0, x1, ox, oy, sx, sy, n=120, col="#0e6655", w=3.5):
+    pts = []
+    for i in range(n + 1):
+        x = x0 + (x1 - x0) * i / n
+        pts.append(f"{ox + sx * x:.1f},{oy - sy * f(x):.1f}")
+    return f'<path d="M{" L".join(pts)}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linejoin="round"/>'
+
+def axes(ox, oy, x0, x1, y0, y1):
+    return (f'<line x1="{x0}" y1="{oy}" x2="{x1}" y2="{oy}" stroke="#5b6785" stroke-width="1.5"/>'
+            f'<line x1="{ox}" y1="{y0}" x2="{ox}" y2="{y1}" stroke="#5b6785" stroke-width="1.5"/>')
+
+def txt(x, y, t, col="#1d2540", anchor="middle", bold=True):
+    return f'<text x="{x}" y="{y}" text-anchor="{anchor}" fill="{col}"' + (' font-weight="700"' if bold else '') + f'>{t}</text>'
+
+def pt(x, y, col="#c0392b", r=6):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{col}"/>'
