@@ -2303,3 +2303,7 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ## 24/12 13 h — Claude : regroupement de matières voisines (séries non prioritaires)
 - `FUSIONS` dans `tools/synchroniser-annales.py` : LA = Langue arabe + Littérature arabe ; Civilisation + Études islamiques ; S1A et S2A = Langue arabe + Littérature arabe. Chaque document garde son étiquette (champ `edition`). Anciennes pages de matière : redirection. `la/index.html` : tuiles mises à jour. Cache `bac-s2-v653`.
+
+### 2026-12-24 13 h 15 (Paris) — Claude (Ousmane), langues européennes pour les séries S du lycée + consigne fiches leçons de première/seconde
+- Langues ajoutées aux séries scientifiques : Première S1 (nouveau), Première S2 et Seconde S : allemand, espagnol, italien, portugais, russe (ni latin ni grec, qui restent en L). `LV2_S` dans `tools/generer-lycee.py`. Cache v654.
+- **Consigne d'Ousmane pour les fiches de première, seconde, etc.** : ce sont des *fascicules* de leçons (pas de sujet de bac) : fiches de leçons détaillées, avec exemples résolus et illustrations/graphiques, **présentation identique aux fiches de terminale S1** (`fiches/s1/*.html` : encadrés « À retenir », « Formules à connaître » en tableau, « Vocabulaire clé », sections numérotées avec figures SVG, « Exemple résolu », « Méthode », « Pièges à éviter »). Elles s'appuient sur le programme officiel et les textes officiels trouvés, rédigées par nous en nos mots. Ne pas modifier les fiches S1/S2 de terminale.

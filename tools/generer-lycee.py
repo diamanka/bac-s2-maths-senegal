@@ -21,7 +21,7 @@ PH = ("philosophie", "Philosophie")
 ECO = ("economie", "Économie")
 LV2 = [("espagnol", "Espagnol"), ("allemand", "Allemand"), ("arabe", "Arabe"),
        ("italien", "Italien"), ("portugais", "Portugais"), ("russe", "Russe")]
-LV2_S = [("allemand", "Allemand"), ("espagnol", "Espagnol"), ("portugais", "Portugais")]
+LV2_S = [("allemand", "Allemand"), ("espagnol", "Espagnol"), ("italien", "Italien"), ("portugais", "Portugais"), ("russe", "Russe")]
 ANC = [("latin", "Latin"), ("grec", "Grec")]
 
 # Chapitres par matière (progression annuelle officielle), dans l'ordre du programme.
@@ -92,7 +92,7 @@ NIVEAUX = {
         "titre": "Première",
         "series": [
             ("s1", "S1", "Sciences exactes", "Mathématiques et sciences physiques en dominante.",
-             [M, PC, SVT, FR, EN, HG]),
+             [M, PC, SVT, FR, EN, HG] + LV2_S),
             ("s2", "S2", "Sciences expérimentales", "SVT, sciences physiques et mathématiques en dominante.",
              [M, PC, SVT, FR, EN, HG] + LV2_S),
             ("l1", "L1", "Lettres et langues", "Français, philosophie et langues en dominante.",
@@ -105,7 +105,7 @@ NIVEAUX = {
         "titre": "Seconde",
         "series": [
             ("s", "S", "Série scientifique", "Mathématiques, sciences physiques et SVT.",
-             [M, PC, SVT, FR, EN, HG]),
+             [M, PC, SVT, FR, EN, HG] + LV2_S),
             ("l", "L", "Série littéraire", "Français, philosophie, histoire-géographie et langues.",
              [FR, PH, HG, EN, M, PC, SVT] + LV2),
         ],
