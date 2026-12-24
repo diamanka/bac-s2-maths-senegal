@@ -144,6 +144,9 @@ a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
 .serie .mats{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.serie .mats span{background:rgba(255,255,255,.2);border-radius:999px;padding:3px 10px;font-size:.82rem}
 .serie.mat{padding:16px 18px}.serie.mat .lt{font-size:1.9rem;padding:2px 10px}
 .serie.hero{margin:0 0 14px;cursor:default}
+.serie{position:relative;overflow:hidden}.serie>*{position:relative}
+.serie>.deco{position:absolute;right:12px;top:10px;text-align:right;white-space:pre;font:700 1.25rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none;letter-spacing:.02em}
+.serie.mat>.deco{font-size:1.05rem}
 .serie .go{display:block;margin-top:12px;font-weight:700}
 .fiche{display:block;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
 .fiche .ico{font:700 1.6rem "IBM Plex Mono",monospace}.fiche b{display:block;font-size:1.05rem;margin-top:6px}.fiche small{opacity:.9}
@@ -213,6 +216,15 @@ MATIERE_STYLE = {"maths": ("📐", "#1b5fc4", "#4aa3ff"), "physique": ("⚗️",
                  "anglais": ("🗣️", "#154360", "#3498db"), "histoire-geographie": ("🌍", "#b9770e", "#f5b041"),
                  "philosophie": ("💭", "#6c3483", "#bb8fce"), "economie": ("📊", "#117a65", "#48c9b0"),
                  "latin": ("🏛️", "#7e5109", "#d4ac0d"), "grec": ("🏺", "#7e5109", "#d4ac0d")}
+DECO_MATIERE = {"maths": "∑  π  ∞\n∫ √x dx\nx² + y²", "physique": "F = m·a\nE = mc²\n⚛  λ  Ω",
+                "svt": "🧬  🌿\nADN · ARN\n🔬  🧫", "francais": "« »  ✒️\nAa  ¶\n📜  ❝",
+                "anglais": "Hello!\nA B C\nAa  Bb", "histoire-geographie": "🗺️  🌍\n1789 · 1960\n⏳  🧭",
+                "philosophie": "?  ∴  ⚖\nÊtre · Savoir\n💭", "economie": "📈  %  €\nPIB · F CFA\n📊",
+                "latin": "SPQR\nVeni · Vidi\nA · Z", "grec": "α  β  γ\nΩ  Σ  π\nΦ  Δ"}
+DECO_LANG = "Aa  Bb\nHola · Hallo\nمرحبا"
+DECO_SERIE = {"s1": "∑  ∫  π\n⚛  E = mc²\nF = m·a", "s2": "🧬  ⚗️  🔬\nADN · pH\n∫  🌿",
+              "l1": "« »  ✒️\nAa · Hola\n📖", "l2": "🌍  ⚖️  💭\n1789\n📈  %",
+              "s": "∑  ∫  π\n⚛  🧬\nF = m·a", "l": "« »  ✒️\nAa · Hola\n📖  🌍"}
 LANG_STYLE = ("🗣️", "#0e6655", "#45b39d")
 
 
@@ -230,7 +242,7 @@ def main():
             chips = "".join(f"<span>{escape(n)}</span>" for n in noms[:6]) + (f"<span>+{len(noms) - 6}</span>" if len(noms) > 6 else "")
             em, c1, c2 = SERIE_STYLE.get(s[0], ("📘", PALETTE[i % 6][0], PALETTE[i % 6][1]))
             return (f'<a class="serie" href="{s[0]}/" style="--c1:{c1};--c2:{c2}">'
-                    f'<span class="lt">{em} {escape(s[1])}</span><b>{escape(s[2])}</b><small>{escape(s[3])}</small>'
+                    f'<span class="deco" aria-hidden="true">{DECO_SERIE.get(s[0], "")}</span><span class="lt">{em} {escape(s[1])}</span><b>{escape(s[2])}</b><small>{escape(s[3])}</small>'
                     f'<span class="mats">{chips}</span><span class="go">{len(noms)} matières →</span></a>')
         cartes = "".join(serie(i, s) for i, s in enumerate(niv["series"]))
         corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › {T}</p><div class="grid">{cartes}</div>'
@@ -244,6 +256,7 @@ def main():
                 n = len(CHAPITRES.get((nk, sk, m[0]), []))
                 info = f"{n} chapitres" if n else "Fiches et exercices · bientôt"
                 return (f'<a class="serie mat" href="{m[0]}/" style="--c1:{c1};--c2:{c2}">'
+                        f'<span class="deco" aria-hidden="true">{DECO_MATIERE.get(m[0], DECO_LANG)}</span>'
                         f'<span class="lt">{em}</span><b>{escape(m[1])}</b><small>{info}</small></a>')
             cartes = "".join(matiere(m) for m in mats)
             corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › <a href="../">{T}</a> › {sl}</p>'
@@ -274,7 +287,7 @@ def main():
                             'Des exercices corrigés par chapitre, dans le même ordre que les fiches.</p></div>')
                 em, c1, c2 = MATIERE_STYLE.get(mk, LANG_STYLE)
                 nch = len(chs)
-                banniere = (f'<div class="serie mat hero" style="--c1:{c1};--c2:{c2}"><span class="lt">{em}</span>'
+                banniere = (f'<div class="serie mat hero" style="--c1:{c1};--c2:{c2}"><span class="deco" aria-hidden="true">{DECO_MATIERE.get(mk, DECO_LANG)}</span><span class="lt">{em}</span>'
                             f'<b>{escape(ml)}</b><small>{T} · série {sl}'
                             + (f' · {nch} chapitres' if nch else '') + '</small></div>')
                 corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › <a href="../../">{T}</a> › '
