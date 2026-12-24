@@ -351,7 +351,11 @@ def matiere_corps(slug, nom):
     retour = '<p><a class="back" href="../">← Matières du BFEM</a></p>'
     entete_m = entete(f"Troisième – BFEM · {nom}", "Brevet de fin d’études moyennes · annales et exercices")
     if True:
-        corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug)) + '</main>')
+        bas = ''
+        if slug in ('mathematiques', 'physique-chimie', 'svt'):
+            bas = ('<p class="ann-note"><strong>En-tête non vérifié.</strong> Source non officielle : les sujets de 2015 et 2017 '
+                   'proviennent de copies publiées par l’AUF, dont l’en-tête officiel n’a pas été vérifié.</p>')
+        corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug)) + bas + '</main>')
     return ('<link rel="stylesheet" href="../../../annales-ui.css?v=1"><script defer src="../../../annales-ui.js?v=1"></script>'
             + entete_m + corps + SCRIPT)
 
