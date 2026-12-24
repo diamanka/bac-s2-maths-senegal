@@ -2691,6 +2691,12 @@ Dernières leçons à quatre activités (H5 impérialisme, H17 crise et fascisme
 
 #495 : Pages 51676599132 success ; 32/32 URL publiques SHA identique après normalisation méta et mobile-fix, 5 corrigés chacune. Huit parcours 320/390 px sans débordement, deux corrigés ouverts par fiche et tableaux adaptatifs. 16 sujets types, huit SVG et données historiques Musset publiés. Les dix PDF BFEM Claude sont conservés.
 
+### 25/12/2026 — Claude, BFEM 2020, 2023 et 2024 ressaisis
+- Ressaisis d'après des copies tamponnées visibles sur Scribd : maths 2020 g1 et 2024 g1, PC 2020 et 2023 g1, SVT 2020, 2023 g1 et 2024 g1, composition 2020. Figures redessinées, aucun scan publié.
+- PC 2020 remplacé : l'ancienne transcription (sunudaara) donnait C = 2,90·10⁻¹ pour l'éosine, la copie porte 2,90·10⁻².
+- Maths 2020 de sunudaara : ce n'est pas le 1er groupe normal. Gardé avec « session et groupe non précisés » (groupe "x", visible sous « Tous les groupes »).
+- Non ressaisis (textes d'auteurs ou documents cités) : dictée, texte suivi, langues, HG et EC 2020. Lien dans « Liens externes ».
+
 ### 24/12/2026 — Claude, BFEM par groupe et concours CREM/FASTEF (23 h 55 Paris)
 BFEM : session 2021 complète, histoire-géographie 2023, retranscriptions RESAFAD-Sénégal 2016 à 2019 (CC BY-SA) ajoutées. PDF AUF de maths et PC 2015 à 2017 découpés par groupe (un PDF = un groupe). Règle d’Ousmane : l’onglet « Liens externes BFEM » ne garde que les liens non exploités, pour les autres IA. À trouver : copies officielles BFEM 2020, 2022, 2023 (hors HG) et 2024 (sauf français et espagnol). Ajoutés le 25/12 : maths 2018 (IREMPT), français et espagnol 2024, sept énoncés transcrits de sunudaara.com, puis maths, PC et SVT 2005 à 2014 transcrits et français 2015 à 2017 découpé par épreuve.
 Concours : pages CREM et FASTEF remplies, générées par `tools/generer-concours.py`.

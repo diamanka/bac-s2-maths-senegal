@@ -214,8 +214,8 @@ for _slug, _g_, _c, _f in [
 N_TR = "En-tête non vérifié : énoncé transcrit depuis sunudaara.com, la copie d’origine n’a pas été vue. Transcription non officielle."
 for _slug, _a, _g_, _c, _f in [
     ("mathematiques", "2023", "1", "Transcription · " + GR["1"], "2023_g1_transcrit"), ("mathematiques", "2022", "1", "Transcription", "2022_transcrit"),
-    ("mathematiques", "2020", "1", "Transcription", "2020_transcrit"), ("mathematiques", "2019", "2", "Transcription · " + GR["2"], "2019_g2_transcrit"),
-    ("physique-chimie", "2022", "1", "Transcription", "2022_transcrit"), ("physique-chimie", "2020", "1", "Transcription", "2020_transcrit"),
+    ("mathematiques", "2019", "2", "Transcription · " + GR["2"], "2019_g2_transcrit"),
+    ("physique-chimie", "2022", "1", "Transcription", "2022_transcrit"),
     ("svt", "2022", "1", "Transcription", "2022_transcrit"),
 ]:
     _ajout(_slug, _a, _g_, _c, "Sujet", _f + ".pdf", N_TR, "https://www.sunudaara.com/")
@@ -245,6 +245,24 @@ for _slug, _annees in [("mathematiques", "2014 2013 2012 2011 2010"), ("physique
     for _a in _annees.split():
         _ajout(_slug, _a, "1", "Transcription", "Sujet", f"{_a}_transcrit.pdf", N_TR, "https://www.sunudaara.com/")
 
+
+# Énoncés relus sur des copies tamponnées visibles en ligne mais non téléchargeables, puis ressaisis (figures redessinées).
+N_VU = "Énoncé ressaisi d’après une copie consultable sur Scribd, où le tampon du ministère de l’Éducation nationale du Sénégal est visible. Transcription non officielle."
+_S20 = "https://fr.scribd.com/document/948937788/BFEM-2020-TOUTES-LES-MATIERES-Scannes-779717304"
+for _slug, _a, _c, _f, _u in [
+    ("mathematiques", "2024", "", "2024_g1", "https://www.scribd.com/document/769729844/Epreuve-et-corrige-bfem-2024-mathematiques-1er-groupe"),
+    ("mathematiques", "2020", "", "2020_g1", _S20),
+    ("physique-chimie", "2023", "", "2023_g1", "https://www.scribd.com/document/679095218/EPREUVE-BFEM-2023-PHYSIQUE-CHIMIE-SESSION-NORMALE-1ER-GROUPE-SENEGAL"),
+    ("physique-chimie", "2020", "", "2020", _S20),
+    ("svt", "2024", "", "2024_g1", "https://www.scribd.com/document/781630943/Bfem-2024-Svt"),
+    ("svt", "2023", "", "2023_g1", "https://www.scribd.com/document/753412543/Bfem-2023-Epreuve-de-SVT"),
+    ("svt", "2020", "", "2020", _S20),
+    ("francais", "2020", "Composition · ", "2020_composition", _S20),
+]:
+    _ajout(_slug, _a, "1", _c + "Transcription · " + GR["1"], "Sujet", _f + "_transcrit.pdf", N_VU, _u)
+# Énoncé de sunudaara daté 2020, différent de celui du 1er groupe (session normale) : session et groupe inconnus.
+_ajout("mathematiques", "2020", "x", "Transcription · session et groupe non précisés", "Sujet", "2020_transcrit.pdf",
+       "Ce n’est pas le sujet du 1<sup>er</sup> groupe de la session normale : le site d’origine ne précise ni la session ni le groupe. " + N_TR, "https://www.sunudaara.com/")
 
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
@@ -441,10 +459,8 @@ LIENS_EXTERNES = [
      "Téléchargement réservé aux comptes Scribd."),
     ("https://www.niangprogrammeur.com/epreuves/examen/bfem", "BFEM 2014 à 2026, presque toutes les matières (niangprogrammeur.com)",
      "Sujets annoncés gratuits, mais le téléchargement demande un compte. À récupérer en priorité : 2026, 2024, 2023, 2022 et 2014."),
-    ("https://fr.scribd.com/document/948937788/BFEM-2020-TOUTES-LES-MATIERES-Scannes-779717304", "BFEM 2020, toutes les matières, scannées (Scribd)",
-     "Téléchargement réservé aux comptes Scribd."),
-    ("https://fr.scribd.com/document/1056293726/Sujet-Du-1er-Groupe-Bfem-2024-Mathematiques", "BFEM 2024, mathématiques, 1er groupe (Scribd)",
-     "Téléchargement réservé aux comptes Scribd."),
+    ("https://fr.scribd.com/document/948937788/BFEM-2020-TOUTES-LES-MATIERES-Scannes-779717304", "BFEM 2020, matières restantes (Scribd)",
+     "Mathématiques, SVT, physique-chimie et composition française sont déjà sur le site. Restent la dictée, les questions de texte, l’histoire-géographie, l’éducation civique et les langues : copies visibles, téléchargement réservé aux comptes Scribd."),
     ("https://concoursn.com/bfem-2024-epreuves-des-mathematiques-2eme-groupe/", "BFEM 2024, mathématiques, 2e groupe (concoursn.com)",
      "Seule la page 2 du sujet est en ligne : la page 1 manque, remplacée par erreur par le français."),
     ("https://sujetcorrige.com/sujets-bfem-senegal?start=50", "Sujets BFEM Sénégal, page 2 (sujetcorrige.com)",
