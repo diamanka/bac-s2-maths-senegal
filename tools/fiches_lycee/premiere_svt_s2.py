@@ -119,7 +119,7 @@ pieges=["Assimiler ration à un menu imposé à tous.","Confondre part (%) et qu
 exercices=[("Deux rations fournissent la même énergie mais l’une manque durablement de certains minéraux. Sont-elles équivalentes ?","Non : l’équilibre inclut la qualité et les micronutriments."),
  ("Pourquoi la ration d'un adolescent actif et celle d'un adulte sédentaire peuvent-elles différer ?","Croissance et activité influencent les besoins ; ils dépendent du contexte."),
  ("Avec 200 g de glucides, 60 g de protéines, 40 g de lipides, calculer l’énergie modèle.","200×17 + 60×17 + 40×38 = <b>5 940 kJ</b>."),
- ("En supposant 4 000 kJ apportés sous forme de glucides sur 8 000 kJ totaux, part ?","4 000/8 000×100 = <b>50 %</b>."),
+ ("En supposant 4 000 kJ apportés sous forme de glucides sur 8 000 kJ totaux, part ?","4000/8000×100 = <b>50 %</b>."),
  ("Un document fictif indique faible diversité alimentaire et manque d’un nutriment. Quel problème peut-on évoquer ?","Un risque d’apport insuffisant durable ; aucune conclusion clinique sans autre évaluation."),
  ("Le diagramme des parts énergétiques suffit-il à évaluer une ration ?","Non ; il manque quantité totale, eau, vitamines, minéraux et besoins de la personne.")])
 MAP=fresh(17,"Étude de la carte géologique","carte-geologique",2,79,

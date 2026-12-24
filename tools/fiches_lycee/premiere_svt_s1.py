@@ -42,7 +42,7 @@ TECH=make(1,"Les techniques d’étude de la cellule vivante","techniques-etude-
 ["Repérer le type de document et la méthode.","Chercher la barre d’échelle, les unités et le témoin.","Expliquer l’information apportée et la limite de la méthode."],
 ["Assimiler grossissement élevé et bonne résolution.","Considérer toute micrographie comme observation de cellule vivante.","Déduire la nature d’une molécule sans spécificité ni témoin."],
 [("Une cellule de 12 mm sur une image comporte une barre de 3 mm valant 2 µm. Taille réelle ?","12/3 × 2 = <b>8 µm</b>."),
- ("Une structure de 5 µm apparaît longue de 25 mm. Grossissement ?","25 mm = 25 000 µm ; 25 000/5 = <b>5 000×</b>."),
+ ("Une structure de 5 µm apparaît longue de 25 mm. Grossissement ?","25 mm = 25 000 µm ; 25000/5 = <b>5 000×</b>."),
  ("Quelle méthode révèle le plus finement l’ultrastructure ?","Le <b>microscope électronique</b> ; l’observation requiert généralement un matériel préparé, non vivant."),
  ("Un document montre une coloration de Feulgen positive dans le noyau et témoin négatif. Que localise-t-elle ?","Elle indique la présence d’<b>ADN</b> dans la région nucléaire."),
  ("Un culot contient surtout des mitochondries mais quelques fragments de membranes. Est-il pur ?","Non ; c’est une fraction <b>enrichie</b> en mitochondries, pas une fraction pure."),
@@ -58,7 +58,7 @@ CELL=extend(adapt(SVT_L2[0],2,6,59,slug="cellule-organisation"),
  formules=[("Réticulum rugueux et Golgi","Synthèse et maturation/tri de protéines destinées à certaines voies"),("Thylakoïdes","Membranes internes des chloroplastes")])
 BACT=extend(adapt(SVT_L2[1],3,2,60),
  sections=[("Comparer sans surinterpréter","<p>Un schéma générique de bactérie et de virus permet de classer des structures. Le virus est une entité non cellulaire, parfois entourée d’une enveloppe lipidique ; son matériel génétique est ADN ou ARN. Le document peut montrer une capside ou une forme, mais ces caractères ne suffisent pas à déterminer une espèce précise. Aucun protocole de culture ou d’infection n’est proposé.</p>")],
- exercices=[("Une image schématique montre une cellule A de 2 µm et une particule virale B de 100 nm. Rapport des tailles ?","2 µm = 2 000 nm ; 2 000/100 = <b>20</b>. La taille seule n’est pas un critère d’identité."),
+ exercices=[("Une image schématique montre une cellule A de 2 µm et une particule virale B de 100 nm. Rapport des tailles ?","2 µm = 2 000 nm ; 2000/100 = <b>20</b>. La taille seule n’est pas un critère d’identité."),
  ("Un tableau indique qu’une entité a ARN, capside et enveloppe mais pas de cytoplasme ni de ribosomes. Conclusion ?","Compatible avec un <b>virus enveloppé</b>. Cela ne permet pas de définir son espèce.")])
 ECH=extend(adapt(SVT_L2[2],4,4,60,slug="echanges-cellulaires"),
  sections=[("Lire des données de dialyse","<p>Document fictif : un compartiment contient glucose et amidon, l’autre initialement de l’eau ; la membrane modèle est perméable à l’eau et au glucose mais pas à l’amidon. La présence ultérieure de glucose dans l’autre compartiment indique une diffusion de glucose. L’absence d’amidon à cet endroit est cohérente avec l’énoncé de perméabilité. En cas d’écart, vérifier l’intégrité du dispositif et les limites du test.</p>")],

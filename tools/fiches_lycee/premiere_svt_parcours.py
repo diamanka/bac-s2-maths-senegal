@@ -9,6 +9,7 @@ from .premiere_svt_detail import enrichir as approfondir_s2
 from .premiere_svt_complements import enrichir_complement
 from .premiere_svt_officiel_suite import enrichir as approfondir_suite
 from .premiere_svt_geologie_detail import enrichir as approfondir_geologie
+from .premiere_svt_precision import enrichir as approfondir_precision
 
 def parcours(serie, legacy):
     courses=deepcopy(SVT_S1 if serie=="s1" else SVT_S2)
@@ -33,6 +34,7 @@ def parcours(serie, legacy):
             approfondir_s2(c)
             approfondir_suite(c)
             approfondir_geologie(c)
+            approfondir_precision(c)
     links_s1={
       "constituants-matiere-vivante":["cellule-organisation"],"enzymes":["respiration"],"support-information-genetique":["synthese-proteines"],
       "respiration-fermentations":["respiration","fermentation"],"structure-globe":["introduction-geologie"],"tectonique-plaques":["introduction-geologie"],
@@ -58,6 +60,7 @@ def parcours(serie, legacy):
             for x in valid:
                 index[x].setdefault("_complements",[]).append((slug,c["titre"]))
         enrichir_complement(c)
+        approfondir_precision(c)
         supp.append(c)
     for c in courses:
         if c.get("_complements"):

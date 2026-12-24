@@ -240,13 +240,13 @@ C10 = mkc(10, "Électrolyses, bilan quantitatif", "🔋", "#1d8348", "#abebc6", 
         ("Principe", "<p>Le générateur force les électrons à circuler dans le sens inverse de la réaction spontanée. Le courant I et la durée t donnent la charge transférée.</p>"),
         ("Bilan quantitatif", "<p>La charge transférée permet de connaître la quantité d’électrons, donc de matière formée ou consommée.</p>"),
     ],
-    exemples=[("Exemple résolu 1 : dépôt de cuivre", "<p>I = 2 A pendant 1 h : Q = 7200 C, n(e⁻) = 7200 / 96 500 ≈ 0,0746 mol. Cu²⁺ + 2 e⁻ = Cu : n(Cu) = 0,0373 mol, "
+    exemples=[("Exemple résolu 1 : dépôt de cuivre", "<p>I = 2 A pendant 1 h : Q = 7200 C, n(e⁻) = 7200 / 96500 ≈ 0,0746 mol. Cu²⁺ + 2 e⁻ = Cu : n(Cu) = 0,0373 mol, "
         "soit <b>m ≈ 0,0373 × 63,5 ≈ 2,37 g</b> de cuivre déposé.</p>")],
     methode=["Convertir le temps en secondes.", "Calculer Q puis n(e⁻).", "Diviser par le nombre d’électrons de la demi-équation, puis calculer la masse."],
     pieges=["Oublier de convertir les heures en secondes.", "Diviser par 1 au lieu de 2 pour un couple qui échange deux électrons."],
     exercices=[
         ("Quelle charge traverse un circuit parcouru par 0,5 A pendant 10 min ?", "Q = 0,5 × 600 = <b>300 C</b>."),
-        ("Combien de moles d’électrons correspondent à 9650 C ?", "n(e⁻) = 9650 / 96 500 = <b>0,1 mol</b>."),
+        ("Combien de moles d’électrons correspondent à 9650 C ?", "n(e⁻) = 9650 / 96500 = <b>0,1 mol</b>."),
     ])
 
 C11 = mkc(11, "Oxydoréduction par voie sèche", "🔥", "#1d8348", "#abebc6", slug="oxydoreduction-voie-seche",
@@ -449,7 +449,7 @@ _chadd(C10,10,(131,132),6,
 sections=[("Électrodes et bilan",fig(_electro,"Électrolyse : le générateur impose la transformation ; signe des électrodes différent de celui d’une pile en décharge.")+"<p>Le nombre de moles d’électrons est ne=It/F. Si z électrons participent à la formation d’une mole de produit, nproduit=ne/z dans le modèle à rendement faradique de 100 %. Les surtensions et réactions concurrentes peuvent modifier les produits et les rendements ; il faut utiliser les résultats et le modèle fournis dans l’exercice.</p>"),
  ("Applications","<p>Des applications industrielles incluent purification des métaux et dépôts de surface. Les données de courant, charge et quantité sont ici des problèmes théoriques, sans protocole ou conditions de préparation. Une électrolyse peut consommer ou produire une espèce à une électrode selon les demi-équations du dossier.</p>")],
 reperes=[("Masse théorique","m = MIt/(zF)"),("Rendement faradique","ηF = n observée / n théorique")],
-exercices=[("Une charge de 19 300 C correspond à combien de moles e⁻ ?","19 300/96 500 = <b>0,20 mol</b>."),
+exercices=[("Une charge de 19 300 C correspond à combien de moles e⁻ ?","19300/96500 = <b>0,20 mol</b>."),
  ("Une demi-équation abstraite M²⁺ + 2 e⁻ → M reçoit 0,20 mol e⁻ dans un modèle idéal. Quantité M ?","0,20/2 = <b>0,10 mol</b>."),
  ("Dans le modèle précédent, masse molaire fictive M=50 g/mol. Masse formée ?","0,10×50=<b>5 g</b>."),
  ("La quantité théorique calculée vaut 0,10 mol, observée 0,08 mol. Rendement faradique ?","0,08/0,10 = <b>80 %</b>."),
