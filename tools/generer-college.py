@@ -48,6 +48,18 @@ SOURCES = {
              fichier="college/bfem/sujets/svt/2015_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015.pdf",
              lien="Ouvrir le sujet (PDF)"),
     ],
+    "physique-chimie": [
+        dict(annee="2016", groupe="1", session="Session d’octobre 2016 · 1<sup>er</sup> groupe", session_court="Octobre 2016",
+             titre="Sujet de sciences physiques", note="Épreuve de sciences physiques du 1<sup>er</sup> groupe, session d’octobre 2016. Durée 1 h 30, coefficient 2. L’en-tête porte le titre du BFEM mais pas le sceau du ministère. Fichier d’origine : AUF.",
+             fichier="college/bfem/sujets/physique-chimie/2016_octobre_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2016-Physique-Chimie-octobre.pdf",
+             lien="Ouvrir le sujet (PDF)"),
+    ],
+    "francais": [
+        dict(annee="2017", groupe="1", session="Session normale · juillet 2017", session_court="Juillet 2017",
+             titre="Sujet de composition française", note="Épreuve de composition française, 2 h, coefficient 2. En-tête officiel : ministère de l’Éducation nationale, Direction des examens et concours. Fichier d’origine : AUF.",
+             fichier="college/bfem/sujets/francais/2017_juillet_composition.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2017-Franc%CC%A7ais-Juillet.pdf",
+             lien="Ouvrir le sujet (PDF)"),
+    ],
 }
 
 # Matières : même liste que la seconde et la terminale (sans les LV2 de seconde, remplacées par la « deuxième langue »).
