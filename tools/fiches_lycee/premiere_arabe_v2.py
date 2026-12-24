@@ -155,3 +155,6 @@ def enrich(old):
 ARABE_L=[enrich(x) for x in OLD]
 assert len(ARABE_L)==len(ADD)==13
 assert all(len(x["exercices"])==9 for x in ARABE_L)
+
+from .premiere_arabe_visuels import enrichir as visuels_arabe
+visuels_arabe(ARABE_L)
