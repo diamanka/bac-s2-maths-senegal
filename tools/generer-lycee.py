@@ -145,6 +145,7 @@ for _s in ('s1', 's2'):
 for _s in ('l1', 'l2'):
     CHAPITRES[('premiere', _s, 'anglais')] = _PREM_EN_L
 
+
 NIVEAUX = {
     "premiere": {
         "titre": "Première",
@@ -386,7 +387,10 @@ def main():
                          f'<a class="back" href="../">← {T} {sl}</a>' + TABS_JS)
                 page(f"lycee/{nk}/{sk}/{mk}/index.html", f"{ml} — {T} {sl}",
                      f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices (en préparation).", r,
-                     f"{escape(ml)} · {T} {sl}", "Fiches de révision et exercices corrigés, selon le programme officiel.", corps)
+                     f"{escape(ml)} · {T} {sl}",
+                     ("Fiches de révision et exercices corrigés. Programme tiré du web (non officiel), à vérifier."
+                      if (nk == "premiere" and mk == "maths") else
+                      "Fiches de révision et exercices corrigés, selon le programme officiel."), corps)
     r = "../"
     corps = ('<div class="grid">'
              + carte("seconde/", "Seconde", "Séries S et L.")
