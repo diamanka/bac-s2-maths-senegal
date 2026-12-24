@@ -108,6 +108,16 @@ def _strip_par(x):
         return x[1:-1]
     return x
 
+# Unités écrites en oblique (m/s, J/kg, kg/m³) : une unité n'est pas une opération, la barre reste oblique.
+_UBASE = r"(?:[kMmcnpµμ]?(?:Ω|Hz|V|A|W|J|N|g|s|m|L|mol|Pa|K|eV|bar)|min|°C)"
+_UEXP2 = r"(?:[⁻⁺]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+|\^\u27e6[0-9+\-]+\u27e7)?"
+UNIT_OPERAND = re.compile(r"^" + _UBASE + _UEXP2 + r"(?:·" + _UBASE + _UEXP2 + r")*$")
+def _unit_body(u):
+    u = u.replace("µ", "μ").replace("·", "\\cdot ").replace("Ω", "\\Omega ").replace("μ", "\\mu ")
+    return re.sub(r"[⁻⁺]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+", lambda x: "^" + OPEN + "".join(SUP[c] for c in x.group()) + CLOSE, u)
+def _unit_slash(num, den):
+    return "\\mathrm" + OPEN + _unit_body(num) + "\u2215" + _unit_body(den) + CLOSE
+
 def _fractions(s):
     guard = 0
     while "/" in s and guard < 200:
@@ -124,6 +134,9 @@ def _fractions(s):
         if L >= a or R <= b:  # pas d'opérande : on neutralise ce slash
             s = s[:i] + "\u2215" + s[i + 1:]; continue
         num, den = _strip_par(s[L:a]), _strip_par(s[b:R])
+        if UNIT_OPERAND.match(num) and UNIT_OPERAND.match(den):
+            s = s[:L] + _unit_slash(num, den) + s[R:]
+            continue
         s = s[:L] + f"\\frac{OPEN}{num}{CLOSE}{OPEN}{den}{CLOSE}" + s[R:]
     return s.replace("\u2215", "/")
 
