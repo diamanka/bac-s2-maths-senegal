@@ -99,8 +99,8 @@ CHAPITRES[("seconde", "l", "physique")] = _pc(
 
 # Français de Première (structure proposée par DeepSeek, non vérifiée)
 _PREM_FR = [
-    "Français · Le romantisme : poésie, roman et drame : poésie, roman et drame",
-    "Français · Le réalisme et le naturalisme : roman français : roman français",
+    "Français · Le romantisme : poésie, roman et drame",
+    "Français · Le réalisme et le naturalisme : roman français",
     "Français · Le parnasse",
     "Français · Le symbolisme",
     "Français · Roman africain : mœurs, traditions et débuts (repères 1920-1945)",

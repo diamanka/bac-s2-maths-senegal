@@ -57,7 +57,7 @@ SH.ajouter(_svt("enzymes"), SH.regles("Trois propriétés d’une enzyme", ["Sp�
 SH.ajouter(_svt("séismes"), SH.chaine("De la contrainte à la secousse", ["Accumulation de contraintes dans la roche", "Rupture brutale le long d’une faille", "Propagation des ondes sismiques", "Secousses ressenties en surface"]), "Le mécanisme d’un séisme (schéma simplifié).", sec=0)
 for _c in PC_S1:
     if "Travail et puissance" in _c["titre"]:
-        SH.ajouter(_c, SH.regles("Le signe du travail d’une force", ["Force dans le sens du déplacement : travail moteur", "Force perpendiculaire au déplacement : travail nul", "Force opposée au déplacement : travail résistant"]), "Selon l’angle entre la force et le déplacement (schéma simplifié).", sec=0)
+        SCH.ajouter(_c, SCH.travail(), "Trois angles repères entre la force F et le déplacement d (schéma simplifié).", sec=0)
     if "Notion de couple" in _c["titre"]:
         SH.ajouter(_c, SH.regles("Vocabulaire de l’oxydoréduction", ["Oxydation : perte d’électrons", "Réduction : gain d’électrons", "Oxydant et réducteur forment un couple"]), "Les mots clés de l’oxydoréduction (schéma simplifié).", sec=0)
     if "Électrolyses" in _c["titre"]:
