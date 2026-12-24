@@ -25,8 +25,7 @@ LV2_S = [("allemand", "Allemand"), ("espagnol", "Espagnol"), ("italien", "Italie
 ANC = [("latin", "Latin"), ("grec", "Grec")]
 
 # Chapitres par matière (progression annuelle officielle), dans l'ordre du programme.
-CHAPITRES = {
-    ("premiere", "s1", "maths"): [
+_PREM_MATHS = [
         "Polynômes, équations, inéquations et systèmes",
         "Applications",
         "Compléments sur le calcul vectoriel",
@@ -40,7 +39,10 @@ CHAPITRES = {
         "Dénombrement",
         "Géométrie dans l’espace",
         "Statistique",
-    ],
+]
+CHAPITRES = {
+    ("premiere", "s1", "maths"): _PREM_MATHS,
+    ("premiere", "s2", "maths"): _PREM_MATHS,  # provisoire : liste S1 en attendant la liste S2 validée
 }
 
 def _pc(phys, chim):

@@ -1,14 +1,25 @@
 #!/usr/bin/env python3
 """Génère les fiches leçons du lycée (fiches/<niveau-serie>/*.html) et tools/fiches-lycee-index.json
 (lu par generer-lycee.py pour relier les cartes). Relancer ensuite : python3 tools/generer-lycee.py"""
-import json, sys
+import copy, json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from fiches_lycee.modele import page
 from fiches_lycee import p1s1_maths_01, p1s1_maths_02, p1s1_maths_03_05 as m35, p1s1_maths_06_08 as m68, p1s1_maths_09_11 as m911, p1s1_maths_12_13 as m1213
 
 RACINE = Path(__file__).resolve().parent.parent
-LOTS = {("premiere", "s1", "maths"): ("premiere-s1", [p1s1_maths_01.C, p1s1_maths_02.C, m35.C3, m35.C4, m35.C5, m68.C6, m68.C7, m68.C8, m911.C9, m911.C10, m911.C11, m1213.C12, m1213.C13])}
+CHAPS_S1 = [p1s1_maths_01.C, p1s1_maths_02.C, m35.C3, m35.C4, m35.C5, m68.C6, m68.C7, m68.C8, m911.C9, m911.C10, m911.C11, m1213.C12, m1213.C13]
+# Première S2 : même liste de chapitres que S1 en attendant la liste S2 validée par Ousmane.
+# Copies profondes, avec le niveau et la source réécrits pour la série S2.
+CHAPS_S2 = []
+for _c in CHAPS_S1:
+    _x = copy.deepcopy(_c)
+    for _k, _v in list(_x.items()):
+        if isinstance(_v, str):
+            _x[_k] = _v.replace("Première S1", "Première S2").replace("de Première S1", "de Première S2")
+    _x["source"] = _x.get("source", "").replace("Première S2", "Première S2") + " Liste de chapitres provisoire : identique à Première S1, en attente de validation pour la série S2."
+    CHAPS_S2.append(_x)
+LOTS = {("premiere", "s1", "maths"): ("premiere-s1", CHAPS_S1), ("premiere", "s2", "maths"): ("premiere-s2", CHAPS_S2)}
 
 index = {}
 for (nk, sk, mk), (dossier, chaps) in LOTS.items():
