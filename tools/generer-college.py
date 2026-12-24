@@ -16,19 +16,17 @@ MARQUEUR = "/*BFEM-EXTRA*/"
 SOURCES = {
     "mathematiques": [
         dict(annee="2018", groupe="1", session="Session normale · 1<sup>er</sup> groupe (juillet)", session_court="Session normale",
-             titre="Sujet de mathématiques", note="Durée 2 h, coefficient 3. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours.",
-             url="https://sitestest.ucad.sn/IREMPTdrupal/sites/default/files/2018Epreuve1%287%29.pdf",
-             lien="Ouvrir le sujet (UCAD, IREMPT)"),
+             titre="Sujet de mathématiques", note="Durée 2 h, coefficient 3. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Fichier à ajouter sur le site.",
+             fichier=None, url=None, lien=None),
         dict(annee="2015", groupe="1", session="Correction · 1<sup>er</sup> groupe (juillet)", session_court="Correction",
-             titre="Correction de mathématiques", note="Le document ne précise pas s’il est officiel ou produit par un tiers : à considérer comme non officiel.",
-             url="https://sitestest.ucad.sn/IREMPTdrupal/sites/default/files/BFEM_2015_Maths_1er_GroupeCorrection.pdf",
-             lien="Ouvrir la correction (UCAD, IREMPT)"),
+             titre="Correction de mathématiques", note="Le document ne précise pas s’il est officiel ou produit par un tiers : à considérer comme non officiel. Fichier à ajouter sur le site.",
+             fichier=None, url=None, lien=None),
     ],
     "svt": [
         dict(annee="2015", groupe="1 r", session="Trois sessions : normale (juillet), secours (juillet), normale (octobre)", session_court="3 sessions",
-             titre="Sujets de SVT", note="Durée 1 h 30, coefficient 2. Fichier hébergé par l’AUF.",
-             url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015.pdf",
-             lien="Ouvrir le fichier (AUF)"),
+             titre="Sujet de SVT", note="BFEM, session normale de juillet 2015, sujet unique. Durée 1 h 30, coefficient 2. Fichier d’origine : AUF.",
+             fichier="college/bfem/sujets/svt/2015_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015.pdf",
+             lien="Ouvrir le sujet (PDF)"),
     ],
 }
 
@@ -137,18 +135,20 @@ def carte_annee(s):
     classe = {"2": " g-2", "r": " g-r"}.get(s["groupe"].split()[0], "")
     est_corrige = s["titre"].lower().startswith("correction")
     ok = "Corrigé" if est_corrige else "Sujet"
-    if est_corrige:
-        docs = (f'<details class="ann-correction" open><summary>Voir le corrigé</summary>'
-                f'<p class="ann-note">{s["note"]}</p>'
-                f'<div class="ann-reader"><a href="{s["url"]}" rel="noopener">{s["lien"]}</a></div></details>')
+    if s.get("fichier"):
+        lecteur = (f'<div class="ann-reader" data-kind="pdf" data-auto><a href="../sujets/{s["fichier"].split("/sujets/")[1]}">{ok}</a>'
+                   f'<div class="ann-render"></div></div>')
     else:
-        docs = (f'<div class="ann-reader" data-kind="pdf"><a href="{s["url"]}" rel="noopener">{s["lien"]}</a></div>'
-                f'<p class="ann-note">{s["note"]}</p>')
+        lecteur = f'<p class="ann-note">Le {ok.lower()} n’est pas encore ajouté sur le site.</p>'
+    note = f'<p class="ann-note">{s["note"]}</p>'
+    if est_corrige:
+        docs = f'<details class="ann-correction" open><summary>Voir le corrigé</summary>{lecteur}</details>{note}'
+    else:
+        docs = f'{lecteur}{note}'
     return (f'<details class="ann-card{classe}" data-g="{s["groupe"]}">'
             f'<summary><b>{s["annee"]}</b><small class="ann-ok">{ok}</small>'
             f'<small class="ann-meta">{s["session_court"]}</small></summary>'
-            f'<div class="ann-docs">{docs}'
-            f'<button type="button" class="ann-close">← Retour aux épreuves</button></div></details>')
+            f'<div class="ann-docs">{docs}</div></details>')
 
 
 def annales_html(slug):
@@ -160,8 +160,8 @@ def annales_html(slug):
                '<button type="button" class="p-1" data-g="1" aria-pressed="false">1er groupe</button>'
                '<button type="button" class="p-2" data-g="2" aria-pressed="false">2e groupe</button>'
                '<button type="button" class="p-r" data-g="r" aria-pressed="false">Remplacement</button></div>')
-    return (f'<h2>Sujets et corrigés</h2>{filtres}<p class="hint">Choisissez une année.</p>'
-            '<div class="ann-grid">' + "".join(carte_annee(s) for s in entrees) + '</div>')
+    return (f'<h2>Sujets et corrigés</h2><div class="ann-ui ann-catalogue">{filtres}<p class="hint">Choisissez une année.</p>'
+            '<section class="ch ann-section"><div class="ann-grid">' + "".join(carte_annee(s) for s in entrees) + '</div></section></div>')
 
 
 def onglets_sujet(annales):
@@ -185,14 +185,6 @@ SCRIPT = ('<script>(function(){'
           'b.forEach(function(y){var on=y===x;y.classList.toggle("on",on);y.setAttribute("aria-selected",on)});'
           'document.querySelectorAll(".panel").forEach(function(p){p.hidden=p.dataset.p!==x.dataset.t});'
           '})});'
-          'var f=document.querySelectorAll(".ann-tabs button");'
-          'f.forEach(function(x){x.addEventListener("click",function(){'
-          'f.forEach(function(y){y.setAttribute("aria-pressed",y===x)});'
-          'var g=x.dataset.g;'
-          'document.querySelectorAll(".ann-card[data-g]").forEach(function(c){'
-          'c.hidden=!(g==="all"||(" "+c.dataset.g+" ").indexOf(" "+g+" ")>-1)})'
-          '})});'
-          'document.querySelectorAll(".ann-close").forEach(function(b){b.addEventListener("click",function(){var d=b.closest("details");d.open=false;d.scrollIntoView({block:"center"})})});'
           'var l=document.querySelectorAll(".lang-tabs button");'
           'l.forEach(function(x){x.addEventListener("click",function(){'
           'l.forEach(function(y){y.setAttribute("aria-pressed",y===x)});'
@@ -206,7 +198,8 @@ def matiere_corps(slug, nom):
     entete_m = entete(f"Troisième – BFEM · {nom}", "Brevet de fin d’études moyennes · annales et exercices")
     if True:
         corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug)) + '</main>')
-    return entete_m + corps + SCRIPT
+    return ('<link rel="stylesheet" href="../../../annales-ui.css?v=1"><script defer src="../../../annales-ui.js?v=1"></script>'
+            + entete_m + corps + SCRIPT)
 
 
 def main():
