@@ -5,3 +5,69 @@ img{max-width:100%;height:auto}
   p,dd,blockquote,figcaption{overflow-x:auto;overflow-y:hidden}
   table{display:block;max-width:100%;overflow-x:auto}
 }
+
+/* Cartes des matières (terminale) : couleur, icône et motif propres à chaque matière */
+a.ch[href^="maths/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#1b5fc4,#4aa3ff);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="maths/"] b,a.ch[href^="maths/"] small{position:relative;color:#fff}a.ch[href^="maths/"] small{opacity:.92}
+a.ch[href^="maths/"]::before{content:"📐";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="maths/"]::after{content:"∑  π  ∞\A ∫ √x dx\A x² + y²";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="physique/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#4a3fb5,#8d7df0);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="physique/"] b,a.ch[href^="physique/"] small{position:relative;color:#fff}a.ch[href^="physique/"] small{opacity:.92}
+a.ch[href^="physique/"]::before{content:"⚗️";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="physique/"]::after{content:"F = m·a\A E = mc²\A ⚛  λ  Ω";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="svt/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#1e8449,#58d68d);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="svt/"] b,a.ch[href^="svt/"] small{position:relative;color:#fff}a.ch[href^="svt/"] small{opacity:.92}
+a.ch[href^="svt/"]::before{content:"🧬";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="svt/"]::after{content:"🧬  🌿\A ADN · ARN\A 🔬  🧫";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="francais/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#3949ab,#ec407a);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="francais/"] b,a.ch[href^="francais/"] small{position:relative;color:#fff}a.ch[href^="francais/"] small{opacity:.92}
+a.ch[href^="francais/"]::before{content:"🗼";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="francais/"]::after{content:"🗼  « »\A À la plume\A 📚  ✒️";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="anglais/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#1b2a49,#c0392b);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="anglais/"] b,a.ch[href^="anglais/"] small{position:relative;color:#fff}a.ch[href^="anglais/"] small{opacity:.92}
+a.ch[href^="anglais/"]::before{content:"🎡";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="anglais/"]::after{content:"🎡  ☕\A Hello!\A A B C";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="histoire-geographie/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#b9770e,#f5b041);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="histoire-geographie/"] b,a.ch[href^="histoire-geographie/"] small{position:relative;color:#fff}a.ch[href^="histoire-geographie/"] small{opacity:.92}
+a.ch[href^="histoire-geographie/"]::before{content:"🌍";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="histoire-geographie/"]::after{content:"🗺️  🌍\A 1789 · 1960\A ⏳  🧭";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="philosophie/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#6c3483,#bb8fce);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="philosophie/"] b,a.ch[href^="philosophie/"] small{position:relative;color:#fff}a.ch[href^="philosophie/"] small{opacity:.92}
+a.ch[href^="philosophie/"]::before{content:"💭";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="philosophie/"]::after{content:"?  ∴  ⚖\A Être · Savoir\A 💭";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="economie/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#117a65,#48c9b0);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="economie/"] b,a.ch[href^="economie/"] small{position:relative;color:#fff}a.ch[href^="economie/"] small{opacity:.92}
+a.ch[href^="economie/"]::before{content:"📊";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="economie/"]::after{content:"📈  %  €\A PIB · F CFA\A 📊";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="latin/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#7e5109,#d4ac0d);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="latin/"] b,a.ch[href^="latin/"] small{position:relative;color:#fff}a.ch[href^="latin/"] small{opacity:.92}
+a.ch[href^="latin/"]::before{content:"🏛️";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="latin/"]::after{content:"SPQR\A Veni · Vidi\A A · Z";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="grec/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#1f618d,#85c1e9);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="grec/"] b,a.ch[href^="grec/"] small{position:relative;color:#fff}a.ch[href^="grec/"] small{opacity:.92}
+a.ch[href^="grec/"]::before{content:"🏺";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="grec/"]::after{content:"α  β  γ\A Ω  Σ  π\A Φ  Δ";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="espagnol/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#c0392b,#f4b400);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="espagnol/"] b,a.ch[href^="espagnol/"] small{position:relative;color:#fff}a.ch[href^="espagnol/"] small{opacity:.92}
+a.ch[href^="espagnol/"]::before{content:"💃";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="espagnol/"]::after{content:"¡Hola!\A 💃  🐂\A ñ  ¿?";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="allemand/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#212121,#b71c1c);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="allemand/"] b,a.ch[href^="allemand/"] small{position:relative;color:#fff}a.ch[href^="allemand/"] small{opacity:.92}
+a.ch[href^="allemand/"]::before{content:"🥨";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="allemand/"]::after{content:"Hallo!\A 🥨  🏰\A ä  ö  ß";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="arabe/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#145a32,#27ae60);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="arabe/"] b,a.ch[href^="arabe/"] small{position:relative;color:#fff}a.ch[href^="arabe/"] small{opacity:.92}
+a.ch[href^="arabe/"]::before{content:"🕌";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="arabe/"]::after{content:"مرحبا\A 🕌  ☪\A سلام";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="italien/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#138d75,#cd6155);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="italien/"] b,a.ch[href^="italien/"] small{position:relative;color:#fff}a.ch[href^="italien/"] small{opacity:.92}
+a.ch[href^="italien/"]::before{content:"🍕";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="italien/"]::after{content:"Ciao!\A 🍕  🏛️\A à  è  ò";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="portugais/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b7a75,#f4a261);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="portugais/"] b,a.ch[href^="portugais/"] small{position:relative;color:#fff}a.ch[href^="portugais/"] small{opacity:.92}
+a.ch[href^="portugais/"]::before{content:"⛵";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="portugais/"]::after{content:"Olá!\A ⛵  🌊\A ã  ç  õ";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}
+a.ch[href^="russe/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#1f3a93,#c0392b);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+a.ch[href^="russe/"] b,a.ch[href^="russe/"] small{position:relative;color:#fff}a.ch[href^="russe/"] small{opacity:.92}
+a.ch[href^="russe/"]::before{content:"🪆";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}
+a.ch[href^="russe/"]::after{content:"Привет!\A 🪆  ❄️\A Ж  Я  Ю";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}

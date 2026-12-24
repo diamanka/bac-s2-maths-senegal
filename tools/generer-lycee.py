@@ -212,15 +212,20 @@ SERIE_STYLE = {"s1": ("📐", "#1b5fc4", "#4aa3ff"), "s2": ("🧬", "#1e8449", "
                "l1": ("📖", "#d35400", "#f5b041"), "l2": ("🌍", "#7d3c98", "#c39bd3"),
                "s": ("🔬", "#1b5fc4", "#4aa3ff"), "l": ("📖", "#d35400", "#f5b041")}
 MATIERE_STYLE = {"maths": ("📐", "#1b5fc4", "#4aa3ff"), "physique": ("⚗️", "#4a3fb5", "#8d7df0"),
-                 "svt": ("🧬", "#1e8449", "#58d68d"), "francais": ("📚", "#c0392b", "#ec7063"),
-                 "anglais": ("🗣️", "#154360", "#3498db"), "histoire-geographie": ("🌍", "#b9770e", "#f5b041"),
+                 "svt": ("🧬", "#1e8449", "#58d68d"), "francais": ("🗼", "#3949ab", "#ec407a"),
+                 "anglais": ("🎡", "#1b2a49", "#c0392b"), "histoire-geographie": ("🌍", "#b9770e", "#f5b041"),
                  "philosophie": ("💭", "#6c3483", "#bb8fce"), "economie": ("📊", "#117a65", "#48c9b0"),
-                 "latin": ("🏛️", "#7e5109", "#d4ac0d"), "grec": ("🏺", "#7e5109", "#d4ac0d")}
+                 "latin": ("🏛️", "#7e5109", "#d4ac0d"), "grec": ("🏺", "#1f618d", "#85c1e9"),
+                 "espagnol": ("💃", "#c0392b", "#f4b400"), "allemand": ("🥨", "#212121", "#b71c1c"),
+                 "arabe": ("🕌", "#145a32", "#27ae60"), "italien": ("🍕", "#138d75", "#cd6155"),
+                 "portugais": ("⛵", "#0b7a75", "#f4a261"), "russe": ("🪆", "#1f3a93", "#c0392b")}
 DECO_MATIERE = {"maths": "∑  π  ∞\n∫ √x dx\nx² + y²", "physique": "F = m·a\nE = mc²\n⚛  λ  Ω",
-                "svt": "🧬  🌿\nADN · ARN\n🔬  🧫", "francais": "« »  ✒️\nAa  ¶\n📜  ❝",
-                "anglais": "Hello!\nA B C\nAa  Bb", "histoire-geographie": "🗺️  🌍\n1789 · 1960\n⏳  🧭",
+                "svt": "🧬  🌿\nADN · ARN\n🔬  🧫", "francais": "🗼  « »\nÀ la plume\n📚  ✒️",
+                "anglais": "🎡  ☕\nHello!\nA B C", "histoire-geographie": "🗺️  🌍\n1789 · 1960\n⏳  🧭",
                 "philosophie": "?  ∴  ⚖\nÊtre · Savoir\n💭", "economie": "📈  %  €\nPIB · F CFA\n📊",
-                "latin": "SPQR\nVeni · Vidi\nA · Z", "grec": "α  β  γ\nΩ  Σ  π\nΦ  Δ"}
+                "latin": "SPQR\nVeni · Vidi\nA · Z", "grec": "α  β  γ\nΩ  Σ  π\nΦ  Δ",
+                "espagnol": "¡Hola!\n💃  🐂\nñ  ¿?", "allemand": "Hallo!\n🥨  🏰\nä  ö  ß", "arabe": "مرحبا\n🕌  ☪\nسلام",
+                "italien": "Ciao!\n🍕  🏛️\nà  è  ò", "portugais": "Olá!\n⛵  🌊\nã  ç  õ", "russe": "Привет!\n🪆  ❄️\nЖ  Я  Ю"}
 DECO_LANG = "Aa  Bb\nHola · Hallo\nمرحبا"
 DECO_SERIE = {"s1": "∑  ∫  π\n⚛  E = mc²\nF = m·a", "s2": "🧬  ⚗️  🔬\nADN · pH\n∫  🌿",
               "l1": "« »  ✒️\nAa · Hola\n📖", "l2": "🌍  ⚖️  💭\n1789\n📈  %",
