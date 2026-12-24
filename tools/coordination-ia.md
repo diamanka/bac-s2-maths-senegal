@@ -2444,3 +2444,8 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 - Fiches : `tools/fiches_lycee/premiere_hist_c.py` (hist-09 à hist-14). Deux frises ajoutées (révolution russe, Chine).
 - Dossiers : 37 fiches par série (14 histoire, 23 géographie).
 - Contrôle : formules KaTeX valides (7 343, 0 erreur), rendu 390 px propre.
+
+### 24 décembre 2026 — Claude pour Ousmane, 15 h 45 (Paris) : lisibilité des schémas
+- Frises d'histoire et chaînes de causes passées en mise en page verticale (une ligne ou une boîte par étape) : plus de chevauchement de libellés sur téléphone.
+- Schémas de géographie (transition démographique, pyramide, niveaux d'intégration) corrigés : titres coupés, libellés Hommes/Femmes et textes débordants.
+- Contrôles : KaTeX valide ; rendu 390 px vérifié visuellement pour les schémas d'histoire et de géographie.
