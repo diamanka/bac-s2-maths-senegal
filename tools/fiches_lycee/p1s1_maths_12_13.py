@@ -68,7 +68,7 @@ C13 = mk(13, slug="statistique", titre="Statistique", ico="📊", c1="#cb4335", 
         f"Changement affine y = ax + b : {hl('ȳ = a x̄ + b')} ; {hl('σ_y = |a| σ_x')}.",
         f"Moyenne de deux groupes : {hl('moyenne pondérée par les effectifs')}.",
     ],
-    formules=[[dt("Moyenne"), hl("x̄ = (n₁x₁ + … + n_px_p)/N")], [dt("Variance"), hl("V = Σ nᵢ(xᵢ − x̄)²/N = Σ nᵢxᵢ²/N − x̄²")], [dt("Écart type"), hl("σ = √V")], [dt("Étendue"), "plus grande valeur − plus petite valeur"], [dt("Écart interquartile"), hl("Q₃ − Q₁")], [dt("Fréquence"), hl("fᵢ = nᵢ/N")]],
+    formules=[[dt("Moyenne"), hl("x̄ = (n₁x₁ + … + nₚxₚ)/N")], [dt("Variance"), hl("V = Σ nᵢ(xᵢ − x̄)²/N = Σ nᵢxᵢ²/N − x̄²")], [dt("Écart type"), hl("σ = √V")], [dt("Étendue"), "plus grande valeur − plus petite valeur"], [dt("Écart interquartile"), hl("Q₃ − Q₁")], [dt("Fréquence"), hl("fᵢ = nᵢ/N")]],
     vocab=["<b>Population</b>, <b>individu</b>, <b>caractère</b> (quantitatif ou qualitatif).", "<b>Effectif</b> nᵢ et <b>fréquence</b> fᵢ.", "<b>Effectifs cumulés croissants</b>.", "<b>Classe</b> : intervalle [a ; b[.", "<b>Paramètres de position</b> (moyenne, médiane) et de <b>dispersion</b> (variance, écart type, étendue)."],
     sections=[
         ("Séries statistiques à une variable", "<p>On dresse le tableau des effectifs, des fréquences et des effectifs cumulés. La médiane et les quartiles se lisent sur ces cumuls : pour N valeurs ordonnées, Q₁ est la première valeur dont le rang est au moins N/4, Q₃ celle dont le rang est au moins 3N/4.</p>"),

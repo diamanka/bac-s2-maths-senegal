@@ -29,7 +29,7 @@ def svg_cubique():
     s += '<text x="320" y="30" text-anchor="middle" font-weight="700" fill="#1d2540">P(x) = (x − 3)(2x − 1)(x + 2)</text>'
     s += f'<line x1="20" y1="{oy}" x2="620" y2="{oy}" stroke="#5b6785" stroke-width="1.5"/><line x1="{ox}" y1="50" x2="{ox}" y2="290" stroke="#5b6785" stroke-width="1.5"/>'
     s += f'<path d="{_path(f, -2.5, 3.5, ox, oy, sx, sy, 160)}" fill="none" stroke="#0e6655" stroke-width="3.5" stroke-linejoin="round"/>'
-    for x, lab, dy in ((-2, "−2", 30), (0.5, "1/2", 32), (3, "3", 30)):
+    for x, lab, dy in ((-2, "−2", 30), (0.5, "0,5", 32), (3, "3", 30)):
         s += f'<circle cx="{ox+sx*x:.1f}" cy="{oy}" r="6.5" fill="#c0392b"/><text x="{ox+sx*x:.1f}" y="{oy+dy}" text-anchor="middle" fill="#c0392b" font-weight="700">{lab}</text>'
     s += '<text x="560" y="100" text-anchor="middle" fill="#0e6655" font-weight="700">P &gt; 0</text><text x="85" y="250" text-anchor="middle" fill="#0e6655" font-weight="700">P &lt; 0</text>'
     return s + "</svg>"

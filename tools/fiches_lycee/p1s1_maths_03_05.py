@@ -8,7 +8,7 @@ def svg_bary():
     s += '<line x1="70" y1="130" x2="570" y2="130" stroke="#5b6785" stroke-width="3"/>'
     s += pt(70, 130, "#1d2540", 8) + pt(570, 130, "#1d2540", 8) + pt(237, 130, "#c0392b", 9)
     s += txt(70, 175, "A (coef. 2)") + txt(570, 175, "B (coef. 1)") + txt(237, 100, "G", "#c0392b")
-    s += txt(320, 40, "G = bar{(A, 2) ; (B, 1)} : AG = (1/3) AB") + txt(320, 205, "plus proche du point le plus « lourd »", "#5b6785", "middle", False)
+    s += txt(320, 40, "G = barycentre de (A, 2) et (B, 1) : 3AG = AB") + txt(320, 205, "plus proche du point le plus « lourd »", "#5b6785", "middle", False)
     return s + "</svg>"
 
 C3 = mk(3, slug="calcul-vectoriel", titre="Compléments sur le calcul vectoriel", ico="➡️", c1="#b9770e", c2="#f5b041",
@@ -63,7 +63,15 @@ def svg_cercle():
     for deg, lab in ((0, "0"), (30, "π/6"), (45, "π/4"), (60, "π/3"), (90, "π/2"), (120, "2π/3"), (135, "3π/4"), (150, "5π/6"), (180, "π"), (210, "7π/6"), (225, "5π/4"), (240, "4π/3"), (270, "3π/2"), (300, "5π/3"), (315, "7π/4"), (330, "11π/6")):
         a = math.radians(deg); x = ox + R * math.cos(a); y = oy - R * math.sin(a)
         lx = ox + (R + 30) * math.cos(a); ly = oy - (R + 30) * math.sin(a) + 6
-        s += pt(f"{x:.1f}", f"{y:.1f}", "#c0392b", 5) + f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="middle" font-size="17" fill="#1d2540" font-weight="700">{lab}</text>'
+        s += pt(f"{x:.1f}", f"{y:.1f}", "#c0392b", 5)
+        if "/" in lab:
+            nu, de = lab.split("/"); w = 9 * max(len(nu), len(de)) + 4
+            cy = ly - 6
+            s += (f'<text x="{lx:.1f}" y="{cy-4:.1f}" text-anchor="middle" font-size="16" fill="#1d2540" font-weight="700">{nu}</text>'
+                  f'<line x1="{lx-w/2:.1f}" y1="{cy:.1f}" x2="{lx+w/2:.1f}" y2="{cy:.1f}" stroke="#1d2540" stroke-width="1.6"/>'
+                  f'<text x="{lx:.1f}" y="{cy+14:.1f}" text-anchor="middle" font-size="16" fill="#1d2540" font-weight="700">{de}</text>')
+        else:
+            s += f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="middle" font-size="17" fill="#1d2540" font-weight="700">{lab}</text>'
     s += txt(ox + R + 12, oy - 8, "cos", "#1b5fc4", "start") + txt(ox + 12, oy - R - 6, "sin", "#1b5fc4", "start")
     return s + "</svg>"
 

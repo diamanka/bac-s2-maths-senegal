@@ -56,8 +56,8 @@ def svg_suite():
 
 C7 = mk(7, slug="suites-numeriques", titre="Suites numériques", ico="🔢", c1="#117a65", c2="#52be80",
     retenir=[
-        f"{hl('Arithmétique')} (raison r) : u_{{n+1}} = u_n + r ; {hl('u_n = u_p + (n − p)r')} ; somme = {hl('(nombre de termes) × (premier + dernier)/2')}.",
-        f"{hl('Géométrique')} (raison q) : u_{{n+1}} = q u_n ; {hl('u_n = u_p q^{n−p}')} ; somme = {hl('premier × (1 − q^{nb termes})/(1 − q)')} (q ≠ 1).",
+        f"{hl('Arithmétique')} (raison r) : u_{{n+1}} = u_n + r ; {hl('u_n = u_p + (n − p)r')} ; somme = {hl(r'\(N\times\dfrac{\text{premier terme}+\text{dernier terme}}{2}\)')} (N = nombre de termes).",
+        f"{hl('Géométrique')} (raison q) : u_{{n+1}} = q u_n ; {hl('u_n = u_p q^{n−p}')} ; somme = {hl(r'\(\text{premier terme}\times\dfrac{1-q^{N}}{1-q}\)')} (q ≠ 1, N = nombre de termes).",
         f"Monotonie : étudier le signe de {hl('u_{n+1} − u_n')} (ou comparer u_{{n+1}}/u_n à 1 si u_n &gt; 0).",
         f"{hl('Raisonnement par récurrence')} : initialisation, hérédité, conclusion.",
         f"Suite géométrique de raison q : converge vers 0 si |q| &lt; 1 ; diverge si q &gt; 1 (u₀ &gt; 0).",
@@ -96,7 +96,7 @@ def svg_rotation():
         s += f'<path d="{d}" fill="{fill}" stroke="{col}" stroke-width="3.5" stroke-linejoin="round" opacity=".9"/>'
     s += pt(ox, oy, "#c0392b", 7) + txt(ox+14, oy+24, "O", "#c0392b")
     s += txt(P(*C)[0], P(*C)[1]-12, "ABC", "#0e6655") + txt(P(*rot(C))[0], P(*rot(C))[1]-12, "A′B′C′", "#1b5fc4")
-    s += txt(320, 30, "(x ; y) ↦ (−y ; x)  : rotation d’angle π/2", "#1d2540")
+    s += txt(320, 30, "(x ; y) ↦ (−y ; x)  : rotation d’un quart de tour", "#1d2540")
     return s + "</svg>"
 
 C8 = mk(8, slug="transformations-isometries", titre="Transformations ponctuelles et isométries", ico="🔄", c1="#2874a6", c2="#85c1e9",

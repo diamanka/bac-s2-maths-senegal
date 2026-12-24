@@ -27,6 +27,7 @@ body::before{content:"";display:block;height:3px;background:linear-gradient(90de
 :root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
 :root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
 :root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
 .th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
 """
 
@@ -54,7 +55,14 @@ def exo(num, enonce, corrige):
     return (f'<h3>Exercice {num}</h3><p>{enonce}</p>'
             f'<details><summary>Voir le corrigé</summary>{corrige}</details>')
 
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+from mathifier import mathify_html
+
 def page(c, prev=None, nxt=None):
+    return mathify_html(_page(c, prev, nxt)).replace("</body></html>", '<script src="../../fiches-math.js?v=3"></script></body></html>')
+
+def _page(c, prev=None, nxt=None):
     """c : dict(titre, ico, c1, c2, sous, retenir, formules, vocab, sections, exemples, methode, pieges, exercices, source)"""
     corps = []
     corps.append(box("À retenir", ul(c["retenir"])))
