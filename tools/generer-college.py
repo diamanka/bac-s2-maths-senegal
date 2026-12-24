@@ -118,10 +118,6 @@ SOURCES = {
              titre="Composition française et texte suivi de questions", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
              fichier="college/bfem/sujets/francais/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
 
-        dict(annee="2017", groupe="1", session="Session normale · juillet 2017", session_court="Juillet 2017",
-             titre="Sujet de composition française", note="Épreuve de composition française, 2 h, coefficient 2. En-tête officiel : ministère de l’Éducation nationale, Direction des examens et concours. Fichier d’origine : AUF.",
-             fichier="college/bfem/sujets/francais/2017_juillet_composition.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2017-Franc%CC%A7ais-Juillet.pdf",
-             lien="Ouvrir le sujet (PDF)"),
     ],
 }
 
@@ -195,8 +191,8 @@ for _slug, _annees, _suffixe, _c in [
     ("mathematiques", "2019", "", "Sujet retranscrit"), ("physique-chimie", "2018 2019", "", "Sujet retranscrit"),
     ("svt", "2018 2019", "", "Sujet retranscrit"), ("espagnol", "2018 2019", "", "Sujet retranscrit"),
     ("anglais", "2016 2017 2018 2019", "", "Sujet retranscrit"), ("histoire-geographie", "2016 2017 2018 2019", "", "Sujet retranscrit"),
-    ("education-civique", "2016 2017 2018 2019", "", "Sujet retranscrit"), ("francais", "2016 2017 2018 2019", "tsq_", "Texte suivi de questions"),
-    ("francais", "2016", "composition_", "Composition"), ("francais", "2017 2018", "orthographe_", "Dictée"),
+    ("education-civique", "2016 2017 2018 2019", "", "Sujet retranscrit"), ("francais", "2018 2019", "tsq_", "Texte suivi de questions"),
+    ("francais", "2018", "orthographe_", "Dictée"),
 ]:
     for _a in _annees.split():
         _ajout(_slug, _a, "1", _c, "Sujet", f"{_a}_{_suffixe}resafad.pdf", N_RES, U_REU if _suffixe in ("composition_", "orthographe_") else U_IGN)
@@ -214,7 +210,7 @@ for _slug, _g_, _c, _f in [
     _ajout(_slug, "2024", _g_, _c + " · " + GR[_g_], "Sujet", _f + ".pdf", N_OFF + " Photo publiée par concoursn.com.", "https://concoursn.com/")
 
 # Énoncés transcrits depuis sunudaara.com, copie d'origine non vue.
-# SVT 2020 volontairement écarté : l'énoncé en ligne correspond à un BFEM blanc.
+# SVT 2020 volontairement écarté : l'énoncé en ligne reprend celui de 2012 (sans doute un BFEM blanc).
 N_TR = "En-tête non vérifié : énoncé transcrit depuis sunudaara.com, la copie d’origine n’a pas été vue. Transcription non officielle."
 for _slug, _a, _g_, _c, _f in [
     ("mathematiques", "2023", "1", "Transcription · " + GR["1"], "2023_g1_transcrit"), ("mathematiques", "2022", "1", "Transcription", "2022_transcrit"),
@@ -223,6 +219,31 @@ for _slug, _a, _g_, _c, _f in [
     ("svt", "2022", "1", "Transcription", "2022_transcrit"),
 ]:
     _ajout(_slug, _a, _g_, _c, "Sujet", _f + ".pdf", N_TR, "https://www.sunudaara.com/")
+
+# Français 2015 à 2017 : copies AUF découpées par épreuve. Le tampon du ministère est visible sur celles de 2017.
+# Attention : dans l'adresse des fichiers AUF, le « ç » s'écrit c + cédille combinante (%CC%A7).
+for _a, _mois, _fichier, _l in [
+    ("2017", "Octobre", "BFEM-2017-Franc%CC%A7ais-octobre.pdf", "composition dictee tsq_g1 tsq_g2"),
+    ("2017", "Juillet", "BFEM-2017-Franc%CC%A7ais-Juillet.pdf", "composition dictee tsq_g1 tsq_g2"),
+    ("2016", "Octobre", "BFEM-2016-Franc%CC%A7ais-octobre.pdf", "composition dictee tsq_g1 tsq_g2"),
+    ("2016", "Juillet", "BFEM-2016-Franc%CC%A7ais-Juillet.pdf", "composition dictee dictee_adaptee tsq_g1 tsq_g2"),
+    ("2015", "Octobre", "BFEM-2015-Franc%CC%A7ais-octobre.pdf", "composition dictee tsq_g1 tsq_g2"),
+    ("2015", "Juillet", "BFEM-2015-Franc%CC%A7ais-G1-et-secours-fin.pdf", "tsq_g2 tsq_secours"),
+]:
+    for _e in _l.split():
+        _nom = {"composition": "Composition", "dictee": "Dictée", "dictee_adaptee": "Dictée adaptée", "tsq_g1": "Questions de texte · " + GR["1"],
+                "tsq_g2": "Questions de texte · " + GR["2"], "tsq_secours": "Questions de texte · secours"}[_e]
+        _ajout("francais", _a, "2" if _e == "tsq_g2" else "r" if _e == "tsq_secours" else "1", f"{_mois} · {_nom}", "Sujet",
+               f"{_a}_{_mois.lower()}_{_e}.pdf", N_TAMPON if _a == "2017" else N_AUF, U_AUF + _fichier)
+
+# Énoncés anciens transcrits.
+_ajout("mathematiques", "2005", "1", "Juillet · transcription", "Sujet", "2005_juillet_transcrit.pdf",
+       "En-tête non vérifié : énoncé transcrit d’après une copie consultable sur Scribd, sans l’en-tête du ministère. Transcription non officielle.",
+       "https://fr.scribd.com/document/725026936/Epreuve-B-F-E-M-2005")
+for _slug, _annees in [("mathematiques", "2014 2013 2012 2011 2010"), ("physique-chimie", "2014 2013 2012 2011 2010 2009 2008 2007 2006 2005"),
+                       ("svt", "2014 2013 2012 2011 2010 2008 2005")]:
+    for _a in _annees.split():
+        _ajout(_slug, _a, "1", "Transcription", "Sujet", f"{_a}_transcrit.pdf", N_TR, "https://www.sunudaara.com/")
 
 
 MATIERES = [
@@ -418,8 +439,8 @@ LIENS_EXTERNES = [
      "Téléchargement réservé aux comptes Scribd."),
     ("https://www.scribd.com/document/781640119/BFEM-2024-E-preuves-facultatives", "BFEM 2024, épreuves facultatives (Scribd)",
      "Téléchargement réservé aux comptes Scribd."),
-    ("https://sunudaara.com/%C3%A9tiquettes/bfem", "BFEM 2005 à 2014, maths, physique-chimie et SVT (sunudaara.com)",
-     "Énoncés lisibles en ligne, sans PDF. À transcrire. Attention : la page « SVT 2020 » semble être un BFEM blanc."),
+    ("https://www.niangprogrammeur.com/epreuves/examen/bfem", "BFEM 2014 à 2026, presque toutes les matières (niangprogrammeur.com)",
+     "Sujets annoncés gratuits, mais le téléchargement demande un compte. À récupérer en priorité : 2026, 2024, 2023, 2022 et 2014."),
     ("https://fr.scribd.com/document/948937788/BFEM-2020-TOUTES-LES-MATIERES-Scannes-779717304", "BFEM 2020, toutes les matières, scannées (Scribd)",
      "Téléchargement réservé aux comptes Scribd."),
     ("https://fr.scribd.com/document/1056293726/Sujet-Du-1er-Groupe-Bfem-2024-Mathematiques", "BFEM 2024, mathématiques, 1er groupe (Scribd)",
