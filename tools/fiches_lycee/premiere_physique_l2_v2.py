@@ -110,3 +110,6 @@ for fiche in PC_L2:
     fiche['methode'].append('Vérifier l’unité, le signe et la cohérence du résultat. Les nouvelles données sont fictives.')
     fiche['exo_anchor']=True
 assert len(PC_L2)==11 and all(len(f['exercices'])==9 for f in PC_L2)
+
+from .premiere_eco_pc_visuels import physique as visuels_chimie
+visuels_chimie(PC_L2)
