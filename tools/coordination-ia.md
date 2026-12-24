@@ -2283,3 +2283,7 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 ### 24/12 15 h 15 — Pages matière de lycée : bannière colorée avec icône de la matière
 
 ### 24/12 15 h 30 — Motifs propres à chaque série et matière (formules, ADN, citations…) sur les cartes de lycée
+
+
+### 24 décembre 2026 — Dot, midi (Paris) : rattacher les fiches natives SVT aux exercices existants
+- 26 fiches natives S1/S2, 89 liens ciblés par numéro vers 56 exercices existants répartis dans les sept banques de dix exercices. Chaque lien renvoie au chapitre et à la série d’origine, S2 par défaut lorsqu’une fiche est propre à S2. Conserver intégralement les 70 exercices et toutes les fiches ; aucun nouveau sujet/corrigé/annale, aucun changement navigation de Claude. Ne pas prétendre avoir cinq exercices dédiés à toutes les leçons : lacunes franches muscle strié (sarcomère), milieu intérieur (composition/échanges), lactation, spermaphytes (double fécondation) ; couverture partielle à compléter sur les autres fiches à moins de 5 exercices ciblés. Vérifier 26 fiches, sept banques et retours en ligne.
