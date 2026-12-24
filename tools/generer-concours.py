@@ -10,11 +10,15 @@ BASE = Path(__file__).resolve().parent.parent / "concours"
 UCAD = "En-tête de l’UCAD et de la FASTEF visible sur la copie. Photo publiée par samabac.sn."
 CONCOURS = {
     "crem": ("CREM", "Concours de recrutement d’élèves-maîtres · sujets publics", [
+        ("Dictées", [
+            ("2025", "Admissibilité", "2025_dictee.pdf", "En-tête non vérifié : seule la dictée est visible sur la photo publiée par concoursn.com."),
+            ("2024", "Dictée", "2024_dictee.pdf", "En-tête non vérifié : seule la dictée est visible sur la photo publiée par concoursn.com."),
+        ]),
         ("Admission 2024", [
             ("2024", "Anglais", "2024_anglais.pdf", "En-tête officiel et tampon du ministère visibles sur la copie. Le bas de la page 2 est peu net. Photos publiées par samabac.sn."),
             ("2024", "Option français", "2024_cce_francais.pdf", "Contrôle de connaissances à enseigner : texte suivi de questions, mathématiques, sciences. Tampon du ministère visible. La photo de la page 2 est coupée à droite et porte une réponse manuscrite d’un candidat. Photos publiées par samabac.sn."),
         ])],
-        "Depuis 2026, la présélection a changé de format : ces sujets concernent l’admission de 2024."),
+        "Depuis 2026, la présélection a changé de format : ces sujets sont ceux des sessions précédentes."),
     "fastef": ("FASTEF", "Concours d’entrée à la FASTEF (UCAD, Dakar) · sujets publics", [
         ("Histoire-géographie", [
             ("2024", "Niveau licence", "2024_hg_licence.pdf", UCAD), ("2024", "Niveau master", "2024_hg_master.pdf", UCAD),

@@ -192,7 +192,7 @@ _ajout("histoire-geographie", "2023", "1", "Normale · " + GR["1"], "Sujet", "20
 
 # Retranscriptions RESAFAD – Sénégal, sans doublon avec les copies déjà publiées.
 for _slug, _annees, _suffixe, _c in [
-    ("mathematiques", "2018 2019", "", "Sujet retranscrit"), ("physique-chimie", "2018 2019", "", "Sujet retranscrit"),
+    ("mathematiques", "2019", "", "Sujet retranscrit"), ("physique-chimie", "2018 2019", "", "Sujet retranscrit"),
     ("svt", "2018 2019", "", "Sujet retranscrit"), ("espagnol", "2018 2019", "", "Sujet retranscrit"),
     ("anglais", "2016 2017 2018 2019", "", "Sujet retranscrit"), ("histoire-geographie", "2016 2017 2018 2019", "", "Sujet retranscrit"),
     ("education-civique", "2016 2017 2018 2019", "", "Sujet retranscrit"), ("francais", "2016 2017 2018 2019", "tsq_", "Texte suivi de questions"),
@@ -200,6 +200,29 @@ for _slug, _annees, _suffixe, _c in [
 ]:
     for _a in _annees.split():
         _ajout(_slug, _a, "1", _c, "Sujet", f"{_a}_{_suffixe}resafad.pdf", N_RES, U_REU if _suffixe in ("composition_", "orthographe_") else U_IGN)
+
+# Maths 2018 publiées par l'IREMPT de l'UCAD (en-tête de la Direction des examens et concours).
+for _g_ in "12":
+    _ajout("mathematiques", "2018", _g_, _g("Juillet", _g_), "Sujet", f"2018_juillet_g{_g_}.pdf",
+           N_OFF + " Fichier publié par l’IREMPT de l’UCAD.", "https://irempt.ucad.sn/fr/bfem-1er-et-2-ieme-groupe-maths")
+
+# Session 2024 : en-tête et tampon du ministère lus sur les photos publiées par concoursn.com.
+for _slug, _g_, _c, _f in [
+    ("francais", "1", "Composition", "2024_composition_g1"), ("francais", "1", "Texte suivi de questions", "2024_tsq_g1"),
+    ("francais", "2", "Texte suivi de questions", "2024_tsq_g2"), ("espagnol", "1", "Normale", "2024_normale_g1"),
+]:
+    _ajout(_slug, "2024", _g_, _c + " · " + GR[_g_], "Sujet", _f + ".pdf", N_OFF + " Photo publiée par concoursn.com.", "https://concoursn.com/")
+
+# Énoncés transcrits depuis sunudaara.com, copie d'origine non vue.
+# SVT 2020 volontairement écarté : l'énoncé en ligne correspond à un BFEM blanc.
+N_TR = "En-tête non vérifié : énoncé transcrit depuis sunudaara.com, la copie d’origine n’a pas été vue. Transcription non officielle."
+for _slug, _a, _g_, _c, _f in [
+    ("mathematiques", "2023", "1", "Transcription · " + GR["1"], "2023_g1_transcrit"), ("mathematiques", "2022", "1", "Transcription", "2022_transcrit"),
+    ("mathematiques", "2020", "1", "Transcription", "2020_transcrit"), ("mathematiques", "2019", "2", "Transcription · " + GR["2"], "2019_g2_transcrit"),
+    ("physique-chimie", "2022", "1", "Transcription", "2022_transcrit"), ("physique-chimie", "2020", "1", "Transcription", "2020_transcrit"),
+    ("svt", "2022", "1", "Transcription", "2022_transcrit"),
+]:
+    _ajout(_slug, _a, _g_, _c, "Sujet", _f + ".pdf", N_TR, "https://www.sunudaara.com/")
 
 
 MATIERES = [
@@ -380,7 +403,7 @@ def matiere_corps(slug, nom):
         bas = ''
         if any("non vérifié" in e["note"] or "non officielle" in e["note"] for e in SOURCES.get(slug, [])):
             bas = ('<p class="ann-note"><strong>En-tête non vérifié, source non officielle.</strong> Certains sujets de cette page viennent de copies '
-                   'publiées par l’AUF ou de retranscriptions de RESAFAD – Sénégal. La note de chaque sujet indique sa source.</p>')
+                   'publiées par l’AUF ou de transcriptions (RESAFAD – Sénégal, sunudaara.com). La note de chaque sujet indique sa source.</p>')
         corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug)) + bas + '</main>')
     return ('<link rel="stylesheet" href="../../../annales-ui.css?v=1"><script defer src="../../../annales-ui.js?v=1"></script>'
             + entete_m + corps + SCRIPT)
@@ -395,8 +418,14 @@ LIENS_EXTERNES = [
      "Téléchargement réservé aux comptes Scribd."),
     ("https://www.scribd.com/document/781640119/BFEM-2024-E-preuves-facultatives", "BFEM 2024, épreuves facultatives (Scribd)",
      "Téléchargement réservé aux comptes Scribd."),
-    ("https://sunudaara.com/%C3%A9tiquettes/bfem", "BFEM 2020 à 2022, SVT, physique-chimie et mathématiques (sunudaara.com)",
-     "Textes lisibles en ligne, sans PDF. À transcrire."),
+    ("https://sunudaara.com/%C3%A9tiquettes/bfem", "BFEM 2005 à 2014, maths, physique-chimie et SVT (sunudaara.com)",
+     "Énoncés lisibles en ligne, sans PDF. À transcrire. Attention : la page « SVT 2020 » semble être un BFEM blanc."),
+    ("https://fr.scribd.com/document/948937788/BFEM-2020-TOUTES-LES-MATIERES-Scannes-779717304", "BFEM 2020, toutes les matières, scannées (Scribd)",
+     "Téléchargement réservé aux comptes Scribd."),
+    ("https://fr.scribd.com/document/1056293726/Sujet-Du-1er-Groupe-Bfem-2024-Mathematiques", "BFEM 2024, mathématiques, 1er groupe (Scribd)",
+     "Téléchargement réservé aux comptes Scribd."),
+    ("https://concoursn.com/bfem-2024-epreuves-des-mathematiques-2eme-groupe/", "BFEM 2024, mathématiques, 2e groupe (concoursn.com)",
+     "Seule la page 2 du sujet est en ligne : la page 1 manque, remplacée par erreur par le français."),
     ("https://sujetcorrige.com/sujets-bfem-senegal?start=50", "Sujets BFEM Sénégal, page 2 (sujetcorrige.com)",
      "Liste de sujets 2018 et 2019 (anglais, mathématiques, SVT, PC, composition, orthographe). Téléchargements protégés par un contrôle Cloudflare : rien n’a été récupéré."),
     ("https://epreuvesetcorriges.com/categories/senegal/examens/bfem", "Catégorie BFEM (epreuvesetcorriges.com)",
