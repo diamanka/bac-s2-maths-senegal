@@ -223,7 +223,8 @@ def accueil_corps():
             f'<b>{nom}</b><small>{desc}</small></a>')
     return (entete("Troisième – BFEM", "Brevet de fin d’études moyennes · annales et exercices")
             + '<main class="wrap"><p><a class="back" href="../../index.html">← Accueil</a></p>'
-            '<h2>Matières du BFEM</h2><div class="grid">' + "".join(cartes) + '</div></main>')
+            '<h2>Matières du BFEM</h2><div class="grid">' + "".join(cartes) + '</div>'
+            '<p><a class="cta" href="liens-externes/">Liens externes BFEM →</a></p></main>')
 
 
 def carte_annee(s):
@@ -303,12 +304,37 @@ def matiere_corps(slug, nom):
             + entete_m + corps + SCRIPT)
 
 
+LIENS_EXTERNES = [
+    ("https://sujetcorrige.com/sujets-bfem-senegal?start=50", "Sujets BFEM Sénégal, page 2 (sujetcorrige.com)",
+     "Liste de sujets 2018 et 2019 (anglais, mathématiques, SVT, PC, composition, orthographe). Téléchargements protégés par un contrôle Cloudflare : rien n’a été récupéré."),
+    ("https://epreuvesetcorriges.com/categories/senegal/examens/bfem", "Catégorie BFEM (epreuvesetcorriges.com)",
+     "Fiches BFEM 2025, 2026 et blancs. Les PDF ne sont pas accessibles automatiquement : la fiche renvoie « Attention Required »."),
+    ("https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", "Épreuves du BFEM 2025 (cemdjibrildiaw.com)",
+     "Fichier Drive unique. Les épreuves de la session normale 1er groupe sont déjà publiées sur le site (mathématiques, SVT, physique-chimie, français, anglais, espagnol, histoire-géographie, arabe, éducation civique)."),
+]
+
+
+def liens_externes_corps():
+    items = "".join(
+        f'<li><a href="{url}" rel="noopener">{titre}</a><br><small>{note}</small></li>'
+        for url, titre, note in LIENS_EXTERNES)
+    return (entete("Liens externes BFEM", "Sources publiques repérées. Chaque lien est une source tierce, à vérifier avant publication.")
+            + '<p><a class="back" href="../../index.html">← Troisième – BFEM</a></p>'
+            '<h2>Sources à exploiter</h2><ul class="liste-liens">' + items + '</ul>'
+            '<p class="ann-note">Ajoutez ici de nouveaux liens au fur et à mesure. Un sujet n’est publié sur le site qu’après vérification de son en-tête officiel.</p>')
+
+
 def main():
     head, tail = modele()
     (BASE / "index.html").write_text(
         page("../../", "college/bfem/index.html", "Troisième – BFEM",
              "Troisième – BFEM : matières, sujets publics avec leur source, fiches et exercices.",
              accueil_corps(), head, tail), encoding="utf-8")
+    (BASE / "liens-externes").mkdir(exist_ok=True)
+    (BASE / "liens-externes" / "index.html").write_text(
+        page("../../../", "college/bfem/liens-externes/index.html", "Troisième – BFEM · Liens externes",
+             "Liens externes pour les sujets du BFEM au Sénégal.",
+             liens_externes_corps(), head, tail), encoding="utf-8")
     for slug, nom, *_ in MATIERES:
         dossier = BASE / slug
         dossier.mkdir(exist_ok=True)
@@ -316,7 +342,7 @@ def main():
             page("../../../", f"college/bfem/{slug}/index.html", f"Troisième – BFEM · {nom}",
                  f"Troisième – BFEM · {nom} : annales du BFEM, fiches et exercices.",
                  matiere_corps(slug, nom), head, tail), encoding="utf-8")
-    print("pages BFEM générées :", 1 + len(MATIERES))
+    print("pages BFEM générées :", 2 + len(MATIERES))
 
 
 if __name__ == "__main__":
