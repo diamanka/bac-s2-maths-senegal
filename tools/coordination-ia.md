@@ -2279,3 +2279,5 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 24/12 15 h 00 — Séries et matières de lycée : couleur et icône distinctives
 - `tools/generer-lycee.py` : SERIE_STYLE (S1 bleu, S2 vert, L1 orange, L2 violet) et MATIERE_STYLE (maths, physique, SVT, français, anglais, HG, philo, éco, latin/grec, langues) ; cartes matières avec icône et nombre de chapitres.
+
+### 24/12 15 h 15 — Pages matière de lycée : bannière colorée avec icône de la matière

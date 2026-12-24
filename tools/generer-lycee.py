@@ -143,6 +143,7 @@ a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
 .serie b{display:block;font-size:1.15rem;margin-top:8px}.serie small{display:block;opacity:.92;margin-top:4px;line-height:1.35}
 .serie .mats{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.serie .mats span{background:rgba(255,255,255,.2);border-radius:999px;padding:3px 10px;font-size:.82rem}
 .serie.mat{padding:16px 18px}.serie.mat .lt{font-size:1.9rem;padding:2px 10px}
+.serie.hero{margin:0 0 14px;cursor:default}
 .serie .go{display:block;margin-top:12px;font-weight:700}
 .fiche{display:block;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
 .fiche .ico{font:700 1.6rem "IBM Plex Mono",monospace}.fiche b{display:block;font-size:1.05rem;margin-top:6px}.fiche small{opacity:.9}
@@ -271,8 +272,13 @@ def main():
                               'Une fiche par chapitre du programme officiel, comme en terminale.</p></div>')
                     exos = ('<div class="soon"><p><strong>En préparation.</strong> '
                             'Des exercices corrigés par chapitre, dans le même ordre que les fiches.</p></div>')
+                em, c1, c2 = MATIERE_STYLE.get(mk, LANG_STYLE)
+                nch = len(chs)
+                banniere = (f'<div class="serie mat hero" style="--c1:{c1};--c2:{c2}"><span class="lt">{em}</span>'
+                            f'<b>{escape(ml)}</b><small>{T} · série {sl}'
+                            + (f' · {nch} chapitres' if nch else '') + '</small></div>')
                 corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › <a href="../../">{T}</a> › '
-                         f'<a href="../">{sl}</a> › {escape(ml)}</p>'
+                         f'<a href="../">{sl}</a> › {escape(ml)}</p>' + banniere +
                          '<div class="tabs" role="tablist" aria-label="Contenu de la matière">'
                          '<button type="button" role="tab" id="t-fiches" aria-controls="fiches" aria-selected="true">📚 Fiches de révision</button>'
                          '<button type="button" class="t-ex" role="tab" id="t-exercices" aria-controls="exercices" aria-selected="false">✏️ Exercices corrigés</button></div>'
