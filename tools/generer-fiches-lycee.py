@@ -111,6 +111,8 @@ LOTS = {
     ("premiere", "s2", "francais"): ("premiere-s2-francais", _copy.deepcopy(FR_PREM)),
     ("premiere", "l1", "francais"): ("premiere-l1-francais", _copy.deepcopy(FR_PREM)),
     ("premiere", "l2", "francais"): ("premiere-l2-francais", _copy.deepcopy(FR_PREM)),
+    ("seconde", "s", "francais"): ("seconde-s-francais", _copy.deepcopy(FR_PREM)),
+    ("seconde", "l", "francais"): ("seconde-l-francais", _copy.deepcopy(FR_PREM)),
     ("premiere", "s1", "histoire-geographie"): ("premiere-s1-histoire-geographie", HG_S1),
     ("premiere", "s2", "histoire-geographie"): ("premiere-s2-histoire-geographie", HG_S2),
     ("premiere", "s1", "svt"): ("premiere-s1-svt", SVT_ALL),
