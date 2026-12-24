@@ -2276,3 +2276,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 24/12 14 h 45 — Menu des niveaux compact sur mobile (Concours ne déborde plus)
 - `site-nav.css` : police et marges réduites sous 420 px, débordement horizontal coupé.
+
+### 24/12 15 h 00 — Séries et matières de lycée : couleur et icône distinctives
+- `tools/generer-lycee.py` : SERIE_STYLE (S1 bleu, S2 vert, L1 orange, L2 violet) et MATIERE_STYLE (maths, physique, SVT, français, anglais, HG, philo, éco, latin/grec, langues) ; cartes matières avec icône et nombre de chapitres.

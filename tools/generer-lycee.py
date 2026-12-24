@@ -142,6 +142,7 @@ a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
 .serie .lt{display:inline-block;font:700 1.5rem "IBM Plex Mono",monospace;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 12px}
 .serie b{display:block;font-size:1.15rem;margin-top:8px}.serie small{display:block;opacity:.92;margin-top:4px;line-height:1.35}
 .serie .mats{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.serie .mats span{background:rgba(255,255,255,.2);border-radius:999px;padding:3px 10px;font-size:.82rem}
+.serie.mat{padding:16px 18px}.serie.mat .lt{font-size:1.9rem;padding:2px 10px}
 .serie .go{display:block;margin-top:12px;font-weight:700}
 .fiche{display:block;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
 .fiche .ico{font:700 1.6rem "IBM Plex Mono",monospace}.fiche b{display:block;font-size:1.05rem;margin-top:6px}.fiche small{opacity:.9}
@@ -203,6 +204,17 @@ def page(rel, titre, desc, r, h1, sous, corps):
     p.write_text(h, encoding="utf-8")
 
 
+SERIE_STYLE = {"s1": ("📐", "#1b5fc4", "#4aa3ff"), "s2": ("🧬", "#1e8449", "#58d68d"),
+               "l1": ("📖", "#d35400", "#f5b041"), "l2": ("🌍", "#7d3c98", "#c39bd3"),
+               "s": ("🔬", "#1b5fc4", "#4aa3ff"), "l": ("📖", "#d35400", "#f5b041")}
+MATIERE_STYLE = {"maths": ("📐", "#1b5fc4", "#4aa3ff"), "physique": ("⚗️", "#4a3fb5", "#8d7df0"),
+                 "svt": ("🧬", "#1e8449", "#58d68d"), "francais": ("📚", "#c0392b", "#ec7063"),
+                 "anglais": ("🗣️", "#154360", "#3498db"), "histoire-geographie": ("🌍", "#b9770e", "#f5b041"),
+                 "philosophie": ("💭", "#6c3483", "#bb8fce"), "economie": ("📊", "#117a65", "#48c9b0"),
+                 "latin": ("🏛️", "#7e5109", "#d4ac0d"), "grec": ("🏺", "#7e5109", "#d4ac0d")}
+LANG_STYLE = ("🗣️", "#0e6655", "#45b39d")
+
+
 def carte(href, titre, petit, tag=None, on=False):
     t = f'<span class="tag">{tag}</span>' if tag else ""
     return f'<a class="ch{" on" if on else ""}" href="{href}">{t}<b>{escape(titre)}</b><small>{escape(petit)}</small></a>'
@@ -215,8 +227,9 @@ def main():
         def serie(i, s):
             noms = [m[1] for m in s[4]]
             chips = "".join(f"<span>{escape(n)}</span>" for n in noms[:6]) + (f"<span>+{len(noms) - 6}</span>" if len(noms) > 6 else "")
-            return (f'<a class="serie" href="{s[0]}/" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                    f'<span class="lt">{escape(s[1])}</span><b>{escape(s[2])}</b><small>{escape(s[3])}</small>'
+            em, c1, c2 = SERIE_STYLE.get(s[0], ("📘", PALETTE[i % 6][0], PALETTE[i % 6][1]))
+            return (f'<a class="serie" href="{s[0]}/" style="--c1:{c1};--c2:{c2}">'
+                    f'<span class="lt">{em} {escape(s[1])}</span><b>{escape(s[2])}</b><small>{escape(s[3])}</small>'
                     f'<span class="mats">{chips}</span><span class="go">{len(noms)} matières →</span></a>')
         cartes = "".join(serie(i, s) for i, s in enumerate(niv["series"]))
         corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › {T}</p><div class="grid">{cartes}</div>'
@@ -225,7 +238,13 @@ def main():
              T, "Choisissez votre série.", corps)
         for sk, sl, sname, sdesc, mats in niv["series"]:
             r = "../../../"
-            cartes = "".join(carte(f"{m[0]}/", m[1], "Fiches de cours et exercices corrigés.") for m in mats)
+            def matiere(m):
+                em, c1, c2 = MATIERE_STYLE.get(m[0], LANG_STYLE)
+                n = len(CHAPITRES.get((nk, sk, m[0]), []))
+                info = f"{n} chapitres" if n else "Fiches et exercices · bientôt"
+                return (f'<a class="serie mat" href="{m[0]}/" style="--c1:{c1};--c2:{c2}">'
+                        f'<span class="lt">{em}</span><b>{escape(m[1])}</b><small>{info}</small></a>')
+            cartes = "".join(matiere(m) for m in mats)
             corps = (f'<p class="crumb"><a href="{r}lycee/">Lycée</a> › <a href="../">{T}</a> › {sl}</p>'
                      f'<div class="grid">{cartes}</div><a class="back" href="../">← {T}</a>')
             page(f"lycee/{nk}/{sk}/index.html", f"{T} {sl}",
