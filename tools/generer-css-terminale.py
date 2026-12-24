@@ -48,15 +48,28 @@ SERIES = {  # href exact -> (icône, c1, c2, motif)
  "f6": ("🧪", "#ad1457", "#f06292", "H₂O  CO₂\n🧪  ⚗️\npH  mol"),
 }
 
+def couleur_lisible(c):
+    """Conserve la teinte ; réduit la luminosité jusqu'à un contraste de 5,5:1 avec du blanc."""
+    rgb = [int(c[i:i+2], 16) for i in (1, 3, 5)]
+    for pct in range(100, -1, -1):
+        v = [x * pct // 100 for x in rgb]
+        s = [x / 255 for x in v]
+        lin = [x / 12.92 if x <= .04045 else ((x + .055) / 1.055) ** 2.4 for x in s]
+        lum = sum(x*w for x,w in zip(lin, (.2126, .7152, .0722)))
+        if 1.05 / (lum + .05) >= 5.5:
+            return "#" + "".join(f"{x:02x}" for x in v)
+    return "#000000"
+
 def rule(sels, icon, c1, c2, deco):
+    c1, c2 = couleur_lisible(c1), couleur_lisible(c2)
     s = ",".join(sels)
     def w(suffix=""): return ",".join(x + suffix for x in sels)
     d = deco.replace("\n", "\\A ").replace('"', '\\"')
     return (
      f'{s}{{position:relative;overflow:hidden;background:linear-gradient(135deg,{c1},{c2});border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}}\n'
-     f'{w(" b")},{w(" small")}{{position:relative;color:#fff}}{w(" small")}{{opacity:.92}}\n'
+     f'{w(" b")},{w(" small")}{{position:relative;z-index:1;color:#fff}}{w(" small")}{{opacity:1}}\n'
      f'{w("::before")}{{content:"{icon}";display:inline-block;font-size:1.9rem;line-height:1.2;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px;margin-bottom:8px;position:relative}}\n'
-     f'{w("::after")}{{content:"{d}";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none}}\n')
+     f'{w("::after")}{{content:"{d}";white-space:pre;position:absolute;right:12px;top:10px;text-align:right;font:700 1.05rem/1.35 "IBM Plex Mono",monospace;opacity:.12;pointer-events:none}}\n')
 
 out = ["/* Cartes des matières (terminale) : couleur, icône et motif propres à chaque matière et série */\n"]
 for slug, (i, a, b) in MS.items():
