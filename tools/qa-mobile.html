@@ -168,7 +168,7 @@ small{display:block;color:#465879}
 <option value="../fiches/premiere-s2-svt/roches-magmatiques.html">Première SVT S2 : photos granite et basalte</option>
 <option value="../fiches/premiere-s2-svt/roches-metamorphiques.html">Première SVT S2 : photo gneiss</option>
 <option value="../fiches/premiere-s2-svt/cycle-roches.html">Première SVT S2 : cycle des roches</option>
-</select></label><label>Largeur<select id="width"><option value="320">320 px</option><option value="360">360 px</option><option value="390" selected>390 px</option><option value="430">430 px</option></select></label><button id="check" type="button">Mesurer maintenant</button></div>
+<option value="../portugais/l1/2015_g2_lv2_source-web.html">Portugais LV2 2015 : source web et entraînement</option></select></label><label>Largeur<select id="width"><option value="320">320 px</option><option value="360">360 px</option><option value="390" selected>390 px</option><option value="430">430 px</option></select></label><button id="check" type="button">Mesurer maintenant</button></div>
 <div id="metrics" role="status" aria-live="polite">Chargement…</div>
 <small>La mesure du document exclut les éléments cachés et n’assimile pas un tableau défilable à un débordement global. Les menus et boutons s’utilisent dans l’aperçu.</small>
 <div id="frame-wrap"><iframe id="preview" title="Aperçu de la page à largeur mobile"></iframe></div></main>
@@ -194,7 +194,7 @@ function measure(){
 function open(){
  const selection=page.options[page.selectedIndex].value;
  const target=new URL(selection,location.href);if(target.origin!==location.origin)return;
- target.searchParams.set("qa-responsive","1");loading=true;show("Chargement…");frame.src=target.href;
+ target.searchParams.set("qa-responsive","1");target.searchParams.set("qa-check",Date.now().toString(36));loading=true;show("Chargement…");frame.src=target.href;
 }
 function resize(){frame.style.width=width.value+"px";requestAnimationFrame(()=>requestAnimationFrame(measure))}
 frame.addEventListener("load",()=>{try{if(frame.contentDocument.URL==="about:blank")return}catch(e){}loading=false;requestAnimationFrame(()=>requestAnimationFrame(measure));try{frame.contentDocument.fonts.ready.then(measure)}catch(e){}});
