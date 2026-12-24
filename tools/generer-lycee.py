@@ -72,6 +72,10 @@ CHAPITRES[("premiere", "l2", "physique")] = _pc(
     ["Généralités en chimie organique", "Les alcanes",
      "Les chaînes carbonées insaturées : les alcènes et les alcynes", "Les composés organiques oxygénés",
      "Réaction d’oxydoréduction ion métallique/métal", "Piles électrochimiques : exemple de la pile Daniell"])
+# SVT de Première : titres des fiches (liste fournie par Ousmane), même liste en S1 et S2.
+_PREM_SVT = ['Biologie · Organisation structurale et ultrastructurale de la cellule', 'Biologie · Les échanges cellulaires', 'Biologie · Les constituants chimiques de la matière vivante', 'Biologie · Les enzymes et la catalyse enzymatique', 'Biologie · La division cellulaire : la mitose', 'Biologie · Le support de l’information génétique', 'Biologie · L’expression de l’information génétique : la synthèse des protéines', 'Biologie · Les besoins nutritifs et la digestion des aliments', 'Biologie · La respiration et les fermentations', 'Biologie · La photosynthèse', 'Géologie · Structure et composition du globe terrestre', 'Géologie · La tectonique des plaques', 'Géologie · Le volcanisme', 'Géologie · Les séismes', 'Géologie · Les roches magmatiques', 'Géologie · Les roches métamorphiques', 'Géologie · Les déformations des roches', 'Géologie · La chronologie en géologie']
+CHAPITRES[("premiere", "s1", "svt")] = _PREM_SVT
+CHAPITRES[("premiere", "s2", "svt")] = _PREM_SVT
 CHAPITRES[("seconde", "s", "physique")] = _pc(
     ["Phénomènes d’électrisation", "Généralités sur le courant électrique", "Intensité du courant électrique",
      "Tension électrique", "Dipôles passifs", "Dipôles actifs",

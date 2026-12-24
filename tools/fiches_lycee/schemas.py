@@ -124,3 +124,42 @@ def ajouter(chap, svg, legende, sec=0):
     """Insère une figure en tête de la section `sec` d'une fiche."""
     t, h = chap["sections"][sec]
     chap["sections"][sec] = (t, fig(svg, legende) + h)
+
+def osmose():
+    s = svg_open(600, 280, "Osmose à travers une membrane semi-perméable")
+    s += '<rect x="30" y="50" width="250" height="200" fill="#d6eaf8" stroke="#1d2540" stroke-width="2"/>'
+    s += '<rect x="320" y="50" width="250" height="200" fill="#d6eaf8" stroke="#1d2540" stroke-width="2"/>'
+    s += _ln(290, 50, 290, 250, "#1e8449", 8)
+    s += txt(155, 80, "Milieu peu concentré", bold=False) + txt(445, 80, "Milieu très concentré", bold=False)
+    for x, y in [(90, 130), (150, 170), (120, 210), (200, 120), (240, 210)]:
+        s += '<circle cx="%d" cy="%d" r="5" fill="#2e86c1"/>' % (x, y)
+    for x, y in [(370, 130), (420, 170), (390, 210), (480, 120), (450, 220), (500, 200)]:
+        s += '<circle cx="%d" cy="%d" r="5" fill="#c0392b"/>' % (x, y)
+    s += _arr(300, 150, 340, 150, "#1e8449", 1)
+    s += _arr(215, 150, 265, 150, "#1e8449", 4) + txt(240, 140, "eau", col="#1e8449")
+    s += txt(300, 270, "L’eau passe vers le milieu le plus concentré (osmose) ; la membrane laisse passer l’eau, pas les gros solutés", col="#5b6785", bold=False)
+    return s
+
+def couches():
+    s = svg_open(600, 300, "Structure interne du globe")
+    s += '<circle cx="300" cy="150" r="130" fill="#f5cba7" stroke="#1d2540" stroke-width="2"/>'
+    s += '<circle cx="300" cy="150" r="110" fill="#e59866" stroke="#1d2540" stroke-width="2"/>'
+    s += '<circle cx="300" cy="150" r="60" fill="#c0392b" stroke="#1d2540" stroke-width="2"/>'
+    s += '<circle cx="300" cy="150" r="30" fill="#f1c40f" stroke="#1d2540" stroke-width="2"/>'
+    s += txt(300, 90, "Croûte", bold=False) + txt(300, 128, "Manteau", bold=False) + txt(300, 168, "Noyau externe", col="#fff", bold=False) + txt(300, 155, "", bold=False)
+    s += txt(300, 152, "Noyau interne", col="#1d2540", bold=False)
+    s += txt(300, 285, "Croûte (fine) · manteau (épais) · noyau liquide puis solide (schéma non à l’échelle)", col="#5b6785", bold=False)
+    return s
+
+def plaques():
+    s = svg_open(600, 280, "Les trois types de limites de plaques")
+    s += '<rect x="20" y="60" width="170" height="160" fill="#eafaf1" stroke="#1d2540" stroke-width="2"/>'
+    s += _arr(190, 110, 210, 110, "#1e8449", 3) + _arr(190, 170, 170, 170, "#1e8449", 3) + _arr(90, 170, 110, 170, "#1e8449", 1)
+    s += txt(105, 240, "Divergence", bold=True) + txt(105, 258, "dorsale : la croûte s’écarte", bold=False)
+    s += '<rect x="215" y="60" width="170" height="160" fill="#fdf2e9" stroke="#1d2540" stroke-width="2"/>'
+    s += _arr(260, 110, 320, 170, "#c0392b", 3) + _arr(340, 110, 290, 170, "#c0392b", 3)
+    s += txt(300, 240, "Convergence", bold=True) + txt(300, 258, "subduction : une plaque plonge", bold=False)
+    s += '<rect x="410" y="60" width="170" height="160" fill="#eaf2f8" stroke="#1d2540" stroke-width="2"/>'
+    s += _arr(430, 110, 480, 110, "#2e86c1", 3) + _arr(560, 170, 510, 170, "#2e86c1", 3)
+    s += txt(495, 240, "Coulissage", bold=True) + txt(495, 258, "faille transformante", bold=False)
+    return s

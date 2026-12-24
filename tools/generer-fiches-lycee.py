@@ -38,12 +38,27 @@ for _slug, _svg, _leg in [
     ("classification-quantitative-oxydoreduction", SCH.pile(), "Pile Daniell : réaction spontanée qui produit un courant électrique."),
 ]:
     SCH.ajouter(_par[_slug], _svg, _leg)
+# SVT de Première (liste de chapitres fournie par Ousmane) : fiches S1 et S2, même contenu.
+from fiches_lycee.premiere_svt import SVT_ALL
+for _slug, _svg, _leg in [
+    ("echanges-cellulaires", SCH.osmose(), "Osmose : l’eau traverse la membrane vers le milieu le plus concentré."),
+    ("structure-globe", SCH.couches(), "Couches internes du globe, de la croûte au noyau."),
+    ("tectonique-plaques", SCH.plaques(), "Les trois types de limites de plaques : divergence, convergence, coulissage."),
+]:
+    SCH.ajouter(next(c for c in SVT_ALL if c["slug"] == _slug), _svg, _leg)
 PC_S2 = []
 for _c in PC_S1:
     _x = copy.deepcopy(_c)
     _x["source"] = _x.get("source", "") + " Liste de chapitres provisoire : identique à Première S1, en attente de validation pour la série S2."
     PC_S2.append(_x)
+PC_SVT_S2 = []
+for _c in SVT_ALL:
+    _x = copy.deepcopy(_c)
+    _x["source"] = _x.get("source", "") + " Même liste de chapitres pour S2 (la S2 est plus approfondie)."
+    PC_SVT_S2.append(_x)
 LOTS = {
+    ("premiere", "s1", "svt"): ("premiere-s1-svt", SVT_ALL),
+    ("premiere", "s2", "svt"): ("premiere-s2-svt", PC_SVT_S2),
     ("premiere", "s1", "maths"): ("premiere-s1", CHAPS_S1),
     ("premiere", "s2", "maths"): ("premiere-s2", CHAPS_S2),
     ("premiere", "s1", "physique"): ("premiere-s1-physique", PC_S1),
