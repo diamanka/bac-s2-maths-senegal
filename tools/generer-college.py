@@ -44,40 +44,6 @@ SOURCES = {
              titre="Sujet de mathématiques", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
              fichier="college/bfem/sujets/mathematiques/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
 
-        dict(annee="2018", groupe="1", session="Session normale · 1<sup>er</sup> groupe (juillet)", session_court="Session normale",
-             titre="Sujet de mathématiques", note="Durée 2 h, coefficient 3. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Fichier à ajouter sur le site.",
-             fichier=None, url=None, lien=None),
-        dict(annee="2015", groupe="1", session="Correction · 1<sup>er</sup> groupe (juillet)", session_court="Correction",
-             titre="Correction de mathématiques", note="Le document ne précise pas s’il est officiel ou produit par un tiers : à considérer comme non officiel. Fichier à ajouter sur le site.",
-             fichier=None, url=None, lien=None),
-        dict(annee="2016", groupe="1", session="Session normale · juillet 2016 · 1<sup>er</sup> groupe", session_court="Normale",
-             titre="Sujet de mathématiques", note="Copie tierce (AUF) : l’en-tête officiel du ministère n’est pas visible. Publiée à la demande du responsable du site, qui a vérifié qu’il s’agit du sujet du BFEM. Durée 2 h, coefficient 4.",
-             fichier="college/bfem/sujets/mathematiques/2016_juillet_sujet.pdf", url="https://apprendre.auf.org/ressource/sujet-brevet-de-fin-detudes-moyennes-bfem-2016-mathematiques/",
-             lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2016", groupe="1", session="Session d’octobre 2016 · 1<sup>er</sup> groupe", session_court="Octobre 2016",
-             titre="Sujet de mathématiques", note="Copie tierce (AUF) : l’en-tête officiel du ministère n’est pas visible. Publiée à la demande du responsable du site, qui a vérifié qu’il s’agit du sujet du BFEM. ",
-             fichier="college/bfem/sujets/mathematiques/2016_octobre_sujet.pdf", url="https://apprendre.auf.org/ressource/sujet-brevet-de-fin-detudes-moyennes-bfem-2016-mathematiques-2/",
-             lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2015", groupe="1", session="Session normale · juillet 2015 · 1<sup>er</sup> groupe et secours", session_court="Normale",
-             titre="Sujet de mathématiques", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication.",
-             fichier="college/bfem/sujets/mathematiques/2015_juillet_g1_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015-Mathematiques-G1-et-secours.pdf",
-             lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2015", groupe="1", session="Session d’octobre 2015", session_court="Octobre 2015",
-             titre="Sujet de mathématiques", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication. Groupe non lu sur la copie : à confirmer.",
-             fichier="college/bfem/sujets/mathematiques/2015_octobre_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015-Mathematiques-octobre.pdf",
-             lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2015", groupe="r", session="Session de remplacement · 2015", session_court="Remplacement",
-             titre="Sujet de mathématiques", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication.",
-             fichier="college/bfem/sujets/mathematiques/2015_remplacement_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015-Mathematiques-remplacement.pdf",
-             lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2017", groupe="2", session="Session normale · juillet 2017 · 2<sup>e</sup> groupe", session_court="Normale",
-             titre="Sujet de mathématiques", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication.",
-             fichier="college/bfem/sujets/mathematiques/2017_juillet_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2017-Mathematiques-juillet.pdf",
-             lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2017", groupe="1", session="Session d’octobre 2017", session_court="Octobre 2017",
-             titre="Sujet de mathématiques", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication. Groupe non lu sur la copie : à confirmer.",
-             fichier="college/bfem/sujets/mathematiques/2017_octobre_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2017-Mathematiques-octobre.pdf",
-             lien="Ouvrir le sujet (PDF)"),
     ],
     "svt": [
         dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
@@ -129,47 +95,23 @@ SOURCES = {
              fichier="college/bfem/sujets/svt/2015_secours_juillet_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015.pdf",
              corrige=dict(fichier="college/bfem/sujets/svt/2015_secours_juillet_corrige.pdf", note="Corrigé de la session de secours de juillet 2015, extrait du document AUF. Non officiel : document d’un tiers."), lien="Ouvrir le sujet (PDF)"),
         dict(annee="2017", groupe="1", session="Session normale d’octobre 2017", session_court="Octobre 2017",
-             titre="Sujet de SVT", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication. Groupe non lu sur la copie : à confirmer.",
+             titre="Sujet de SVT", note="En-tête non vérifié : copie publiée par l’AUF, le titre du BFEM est lisible mais pas l’en-tête du ministère.",
              fichier="college/bfem/sujets/svt/2017_octobre_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/Epreuve-1-session-octobre-2017.pdf",
              lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2017", groupe="r", session="Session de remplacement · juillet 2017", session_court="Remplacement juillet",
-             titre="Sujet de SVT", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication.",
+        dict(annee="2017", groupe="r", session="Session de secours · juillet 2017", session_court="Secours juillet",
+             titre="Sujet de SVT", note="En-tête non vérifié : copie publiée par l’AUF, le titre du BFEM est lisible mais pas l’en-tête du ministère.",
              fichier="college/bfem/sujets/svt/2017_remplacement_juillet_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/Epreuve-2-session-de-remplacement-de-juillet-2017.pdf",
              lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2017", groupe="r", session="Session de remplacement · octobre 2017", session_court="Remplacement octobre",
-             titre="Sujet de SVT", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication.",
+        dict(annee="2017", groupe="r", session="Session de secours · octobre 2017", session_court="Secours octobre",
+             titre="Sujet de SVT", note="En-tête non vérifié : copie publiée par l’AUF, le titre du BFEM est lisible mais pas l’en-tête du ministère.",
              fichier="college/bfem/sujets/svt/2017_remplacement_octobre_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/Epreuve-2-session-remplacement-octobre.pdf",
              lien="Ouvrir le sujet (PDF)"),
     ],
     "physique-chimie": [
-        dict(annee="2016", groupe="1", session="Session normale · juillet 2016 · 1<sup>er</sup> groupe", session_court="Normale",
-             titre="Sujet de sciences physiques", note="Copie tierce (AUF) : l’en-tête officiel du ministère n’est pas visible. Publiée à la demande du responsable du site, qui a vérifié qu’il s’agit du sujet du BFEM. Durée 1 h 30, coefficient 2.",
-             fichier="college/bfem/sujets/physique-chimie/2016_juillet_sujet.pdf", url="https://apprendre.auf.org/ressource/sujet-brevet-de-fin-detudes-moyennes-bfem-2016-physique-chimie/",
-             lien="Ouvrir le sujet (PDF)"),
         dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
              titre="Sujet de physique-chimie", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
              fichier="college/bfem/sujets/physique-chimie/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
 
-        dict(annee="2016", groupe="1", session="Session d’octobre 2016 · 1<sup>er</sup> groupe", session_court="Octobre 2016",
-             titre="Sujet de sciences physiques", note="Épreuve de sciences physiques du 1<sup>er</sup> groupe, session d’octobre 2016. Durée 1 h 30, coefficient 2. L’en-tête porte le titre du BFEM mais pas le sceau du ministère. Fichier d’origine : AUF.",
-             fichier="college/bfem/sujets/physique-chimie/2016_octobre_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2016-Physique-Chimie-octobre.pdf",
-             lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2015", groupe="1", session="Session normale · juillet 2015 · 1<sup>er</sup> groupe et secours", session_court="Normale",
-             titre="Sujet de sciences physiques", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication.",
-             fichier="college/bfem/sujets/physique-chimie/2015_juillet_g1_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015-Physique-Chimie-G1-et-secours.pdf",
-             lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2015", groupe="2", session="Session normale · juillet 2015 · 2<sup>e</sup> groupe", session_court="Normale",
-             titre="Sujet de sciences physiques", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication.",
-             fichier="college/bfem/sujets/physique-chimie/2015_juillet_g2_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015-Physique-Chimie-G2.pdf",
-             lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2017", groupe="1", session="Session normale · juillet 2017", session_court="Normale",
-             titre="Sujet de sciences physiques", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication. Groupe non lu sur la copie : à confirmer.",
-             fichier="college/bfem/sujets/physique-chimie/2017_juillet_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2017-Physique-Chimie-juillet.pdf",
-             lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2017", groupe="1", session="Session d’octobre 2017", session_court="Octobre 2017",
-             titre="Sujet de sciences physiques", note="En-tête non vérifié : copie tierce (AUF). Le titre est lisible, mais le tampon, l’encadré et le mot « Sénégal » n’ont pas été vérifiés. Publiée à la demande du responsable du site, qui la vérifiera après publication. Groupe non lu sur la copie : à confirmer.",
-             fichier="college/bfem/sujets/physique-chimie/2017_octobre_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2017-Physique-Chimie-octobre.pdf",
-             lien="Ouvrir le sujet (PDF)"),
     ],
     "francais": [
         dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
@@ -184,6 +126,82 @@ SOURCES = {
 }
 
 # Matières : même liste que la seconde et la terminale (sans les LV2 de seconde, remplacées par la « deuxième langue »).
+# Entrées ajoutées par lots : une fiche par sujet et par groupe.
+N_OFF = "En-tête officiel visible sur la copie : République du Sénégal, ministère de l’Éducation nationale."
+N_TAMPON = "Tampon « Ministère de l’Éducation nationale – Sénégal » visible sur la copie. Copie publiée par l’AUF."
+N_AUF = "En-tête non vérifié : copie publiée par l’AUF, le titre du BFEM est lisible mais pas l’en-tête du ministère."
+N_RES = ("Version retranscrite par RESAFAD – Sénégal (avec le soutien de l’OIF), sous licence CC BY-SA. "
+         "Source non officielle : ce n’est pas la copie d’origine, la session et le groupe n’y sont pas précisés.")
+U_AUF = "https://apprendre.auf.org/wp-content/uploads/2021/08/"
+U_IGN = "http://ignace.lescigales.org/telechargement.html"
+U_REU = "https://troisieme.reussite-sn.com/"
+GR = {"1": "1<sup>er</sup> groupe", "2": "2<sup>e</sup> groupe", "r": "secours"}
+
+
+def _ajout(slug, annee, groupe, court, titre, fichier, note, url, corrige=None):
+    e = dict(annee=annee, groupe=groupe, session=court, session_court=court, titre=titre, note=note,
+             fichier=f"college/bfem/sujets/{slug}/{fichier}", url=url, lien=None)
+    if corrige:
+        e["corrige"] = corrige
+    SOURCES[slug].append(e)
+
+
+def _g(mois, g):
+    return f"{mois} · {GR[g]}"
+
+
+for _a, _mois, _g_, _f, _n, _u in [
+    ("2017", "Juillet", "1", "2017_juillet_g1", N_AUF + " Le 2<sup>e</sup> groupe du même document porte le tampon du ministère.", "BFEM-2017-Mathematiques-juillet.pdf"),
+    ("2017", "Juillet", "2", "2017_juillet_g2", N_TAMPON, "BFEM-2017-Mathematiques-juillet.pdf"),
+    ("2017", "Octobre", "1", "2017_octobre_g1", N_AUF, "BFEM-2017-Mathematiques-octobre.pdf"),
+    ("2017", "Octobre", "2", "2017_octobre_g2", N_AUF, "BFEM-2017-Mathematiques-octobre.pdf"),
+    ("2016", "Juillet", "1", "2016_juillet_g1", N_AUF, "BFEM-2016-Mathematiques-juillet.pdf"),
+    ("2016", "Juillet", "2", "2016_juillet_g2", N_AUF, "BFEM-2016-Mathematiques-juillet.pdf"),
+    ("2016", "Octobre", "1", "2016_octobre_g1", N_AUF, "BFEM-2016-Mathematiques-octobre.pdf"),
+    ("2016", "Octobre", "2", "2016_octobre_g2", N_AUF, "BFEM-2016-Mathematiques-octobre.pdf"),
+    ("2015", "Juillet", "1", "2015_juillet_g1", N_AUF, "BFEM-2015-Mathematiques-G1-et-secours.pdf"),
+    ("2015", "Juillet", "2", "2015_juillet_g2", N_AUF, "BFEM-2015-Mathematiques-remplacement.pdf"),
+    ("2015", "Juillet", "r", "2015_juillet_secours", N_AUF, "BFEM-2015-Mathematiques-G1-et-secours.pdf"),
+    ("2015", "Octobre", "1", "2015_octobre_g1", N_AUF, "BFEM-2015-Mathematiques-octobre.pdf"),
+    ("2015", "Octobre", "2", "2015_octobre_g2", N_AUF, "BFEM-2015-Mathematiques-octobre.pdf"),
+]:
+    _ajout("mathematiques", _a, _g_, _g(_mois, _g_), "Sujet de mathématiques", _f + ".pdf", _n, U_AUF + _u,
+           dict(fichier="college/bfem/sujets/mathematiques/2015_juillet_g1_corrige.pdf",
+                note="Corrigé publié par l’IREMPT de l’UCAD (Dakar).") if _f == "2015_juillet_g1" else None)
+
+for _a, _mois, _g_, _u in [
+    ("2017", "Juillet", "1", "BFEM-2017-Physique-Chimie-juillet.pdf"), ("2017", "Juillet", "2", "BFEM-2017-Physique-Chimie-juillet.pdf"),
+    ("2017", "Octobre", "1", "BFEM-2017-Physique-Chimie-octobre.pdf"), ("2017", "Octobre", "2", "BFEM-2017-Physique-Chimie-octobre.pdf"),
+    ("2016", "Juillet", "1", "BFEM-2016-Physique-Chimie-juillet.pdf"), ("2016", "Juillet", "2", "BFEM-2016-Physique-Chimie-juillet.pdf"),
+    ("2016", "Octobre", "1", "BFEM-2016-Physique-Chimie-octobre.pdf"), ("2016", "Octobre", "2", "BFEM-2016-Physique-Chimie-octobre.pdf"),
+    ("2015", "Juillet", "1", "BFEM-2015-Physique-Chimie-G1-et-secours.pdf"), ("2015", "Juillet", "2", "BFEM-2015-Physique-Chimie-G2.pdf"),
+    ("2015", "Juillet", "r", "BFEM-2015-Physique-Chimie-G1-et-secours.pdf"),
+]:
+    _f = f"{_a}_{_mois.lower()}_" + ("secours" if _g_ == "r" else "g" + _g_) + ".pdf"
+    _ajout("physique-chimie", _a, _g_, _g(_mois, _g_), "Sujet de sciences physiques", _f, N_AUF, U_AUF + _u)
+
+# Session normale 2021 (1er groupe) et histoire-géographie 2023 : en-tête et tampon du ministère lus sur les copies.
+for _slug, _f, _c in [
+    ("mathematiques", "2021_normale_g1", ""), ("svt", "2021_normale_g1", ""), ("physique-chimie", "2021_normale_g1", ""),
+    ("anglais", "2021_normale_g1", ""), ("histoire-geographie", "2021_normale_g1", ""), ("education-civique", "2021_normale_g1", ""),
+    ("francais", "2021_composition_g1", "Composition"), ("francais", "2021_tsq_g1", "Texte suivi de questions"), ("francais", "2021_dictee_g1", "Dictée"),
+]:
+    _ajout(_slug, "2021", "1", (_c + " · " if _c else "Normale · ") + GR["1"], "Sujet", _f + ".pdf", N_OFF, U_REU)
+_ajout("histoire-geographie", "2023", "1", "Normale · " + GR["1"], "Sujet", "2023_normale_g1.pdf",
+       N_OFF + " Tampon de la Direction des examens et concours.", "https://samabac.sn/bfem-2023-epreuve-histoire-geographie-1er-groupe")
+
+# Retranscriptions RESAFAD – Sénégal, sans doublon avec les copies déjà publiées.
+for _slug, _annees, _suffixe, _c in [
+    ("mathematiques", "2018 2019", "", "Sujet retranscrit"), ("physique-chimie", "2018 2019", "", "Sujet retranscrit"),
+    ("svt", "2018 2019", "", "Sujet retranscrit"), ("espagnol", "2018 2019", "", "Sujet retranscrit"),
+    ("anglais", "2016 2017 2018 2019", "", "Sujet retranscrit"), ("histoire-geographie", "2016 2017 2018 2019", "", "Sujet retranscrit"),
+    ("education-civique", "2016 2017 2018 2019", "", "Sujet retranscrit"), ("francais", "2016 2017 2018 2019", "tsq_", "Texte suivi de questions"),
+    ("francais", "2016", "composition_", "Composition"), ("francais", "2017 2018", "orthographe_", "Dictée"),
+]:
+    for _a in _annees.split():
+        _ajout(_slug, _a, "1", _c, "Sujet", f"{_a}_{_suffixe}resafad.pdf", N_RES, U_REU if _suffixe in ("composition_", "orthographe_") else U_IGN)
+
+
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
     ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "8d7df0", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
@@ -254,7 +272,7 @@ def modele():
         t = t[:debut] + t[fin:]
     i = t.index('<main class="wrap">')
     j = t.index("</main>") + len("</main>")
-    head, tail = t[:i], t[j:]
+    head, tail = t[:i], re.sub(r"^(?:\s*</main>)+", "", t[j:])
     head = head.replace("</style></head>", EXTRA_CSS + "</style></head>", 1)
     return head, tail
 
@@ -360,35 +378,35 @@ def matiere_corps(slug, nom):
     entete_m = entete(f"Troisième – BFEM · {nom}", "Brevet de fin d’études moyennes · annales et exercices")
     if True:
         bas = ''
-        if slug in ('mathematiques', 'physique-chimie', 'svt'):
-            bas = ('<p class="ann-note"><strong>En-tête non vérifié.</strong> Source non officielle : les sujets de 2015 et 2017 '
-                   'proviennent de copies publiées par l’AUF, dont l’en-tête officiel n’a pas été vérifié.</p>')
+        if any("non vérifié" in e["note"] or "non officielle" in e["note"] for e in SOURCES.get(slug, [])):
+            bas = ('<p class="ann-note"><strong>En-tête non vérifié, source non officielle.</strong> Certains sujets de cette page viennent de copies '
+                   'publiées par l’AUF ou de retranscriptions de RESAFAD – Sénégal. La note de chaque sujet indique sa source.</p>')
         corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug)) + bas + '</main>')
     return ('<link rel="stylesheet" href="../../../annales-ui.css?v=1"><script defer src="../../../annales-ui.js?v=1"></script>'
             + entete_m + corps + SCRIPT)
 
 
 LIENS_EXTERNES = [
+    ("https://samabac.sn/bfem-2023-toutes-les-epreuves-proposees-pour-le-1er-groupe", "BFEM 2023, toutes les épreuves du 1er groupe (samabac.sn)",
+     "Les images des sujets ne s’affichent plus (erreur 404). À retrouver ailleurs."),
+    ("https://samabac.sn/category/epreuves-bfem", "BFEM 2022 et 2024 (samabac.sn)",
+     "Pages par matière, mais les images des sujets ne s’affichent plus (erreur 404). À retrouver ailleurs."),
+    ("https://fr.scribd.com/document/613520394/BFEM-2022-EPREUVE-PHYSIQUE-CHIMIE-1ER-GROUPE-SENEGAL", "BFEM 2022, physique-chimie, 1er groupe (Scribd)",
+     "Téléchargement réservé aux comptes Scribd."),
+    ("https://www.scribd.com/document/781640119/BFEM-2024-E-preuves-facultatives", "BFEM 2024, épreuves facultatives (Scribd)",
+     "Téléchargement réservé aux comptes Scribd."),
+    ("https://sunudaara.com/%C3%A9tiquettes/bfem", "BFEM 2020 à 2022, SVT, physique-chimie et mathématiques (sunudaara.com)",
+     "Textes lisibles en ligne, sans PDF. À transcrire."),
     ("https://sujetcorrige.com/sujets-bfem-senegal?start=50", "Sujets BFEM Sénégal, page 2 (sujetcorrige.com)",
      "Liste de sujets 2018 et 2019 (anglais, mathématiques, SVT, PC, composition, orthographe). Téléchargements protégés par un contrôle Cloudflare : rien n’a été récupéré."),
     ("https://epreuvesetcorriges.com/categories/senegal/examens/bfem", "Catégorie BFEM (epreuvesetcorriges.com)",
      "Fiches BFEM 2025, 2026 et blancs. Les PDF ne sont pas accessibles automatiquement : la fiche renvoie « Attention Required »."),
-    ("https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", "Épreuves du BFEM 2025 (cemdjibrildiaw.com)",
-     "Fichier Drive unique. Les épreuves de la session normale 1er groupe sont déjà publiées sur le site (mathématiques, SVT, physique-chimie, français, anglais, espagnol, histoire-géographie, arabe, éducation civique)."),
     ("https://concoursn.com/?p=427893", "Correction du texte suivi, BFEM 2025 (concoursn.com) — non officiel",
      "Corrigé d’un tiers, non officiel. Il n’est pas rattaché au sujet sur le site : à vérifier avant tout rattachement."),
     ("https://concoursn.com/?p=395475", "Proposition de correction du texte suivi, BFEM 2024, 1er groupe (concoursn.com) — non officiel",
      "Proposition de correction d’un tiers, non officielle."),
     ("https://samabac.sn/bfem-2024-proposition-de-correction-de-lepreuve-anglais-1er-groupe", "Proposition de correction de l’épreuve d’anglais, BFEM 2024, 1er groupe (samabac.sn) — non officiel",
      "Correction d’un tiers, non officielle."),
-    ("https://apprendre.auf.org/ressource/sujet-brevet-de-fin-detudes-moyennes-bfem-2016-mathematiques/", "BFEM 2016 – Mathématiques, juillet, 1er groupe (apprendre.auf.org) — en-tête non vérifié",
-     "Sujet tiers. Le titre « Examen du B.F.E.M-2016 » est lisible, mais l’en-tête officiel du ministère n’est pas visible sur la copie. Hébergé sur le site, à la demande du responsable du site."),
-    ("https://apprendre.auf.org/ressource/sujet-brevet-de-fin-detudes-moyennes-bfem-2016-mathematiques-2/", "BFEM 2016 – Mathématiques, octobre (apprendre.auf.org) — en-tête non vérifié",
-     "Sujet tiers. L’en-tête officiel n’est pas visible sur la copie. Hébergé sur le site, à la demande du responsable du site."),
-    ("https://apprendre.auf.org/ressource/sujet-brevet-de-fin-detudes-moyennes-bfem-2016-physique-chimie/", "BFEM 2016 – Physique-chimie, juillet, 1er groupe (apprendre.auf.org) — en-tête non vérifié",
-     "Sujet tiers. Le titre « Brevet de fin d’études moyennes, session normale 2016 » est visible, mais pas l’en-tête du ministère. Hébergé sur le site, à la demande du responsable du site."),
-    ("https://apprendre.auf.org/ressource/sujet-brevet-de-fin-detudes-moyennes-bfem-2016-physique-chimie-2/", "BFEM 2016 – Physique-chimie, octobre (apprendre.auf.org) — en-tête non vérifié",
-     "Sujet tiers. Le titre « Brevet de fin d’études moyennes, session octobre 2016 » est visible, mais pas l’en-tête du ministère. Hébergé sur le site, à la demande du responsable du site."),
     ("https://www.sunudaara.com/node/2400", "Corrigé de mathématiques, BFEM 2012 (sunudaara.com) — non officiel",
      "Corrigé d’un tiers, non officiel. Sujet 2012 non publié sur le site."),
 ]
