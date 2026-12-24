@@ -14,15 +14,16 @@ def mkp(num, titre, ico, c1, c2, **kw):
 
 P1 = mkp(1, "Travail et puissance", "⚙️", "#b9770e", "#f8c471", slug="travail-puissance",
     retenir=[
-        f"Travail d’une force constante : {hl('W = F · d · cos α')} (α : angle entre la force et le déplacement).",
-        f"Si la force est dans le sens du déplacement, {hl('W = F · d')} ; si elle lui est perpendiculaire, W = 0.",
+        f"Travail d’une force constante : {hl('W = F × d × cos α')} (α : angle entre la force et le déplacement).",
+        f"Si la force est dans le sens du déplacement, {hl('W = F × d')} ; si elle lui est perpendiculaire, W = 0.",
         f"Puissance moyenne : {hl('P = W / Δt')}, en watts (W) ; 1 W = 1 J/s.",
+        f"Puissance instantanée d’une force : {hl('P = F × v × cos α')} (α : angle entre la force et la vitesse).",
         "Le travail est positif si la force aide le mouvement, négatif si elle s’y oppose (freinage, frottements).",
     ],
     formules=[
-        [dt("Travail"), hl("W = F · d · cos α") + " (en joules, J)"],
-        [dt("Puissance"), hl("P = W / Δt") + " (en watts, W)"],
-        [dt("Puissance et vitesse"), hl("P = F · v") + " (force constante, mouvement rectiligne)"],
+        [dt("Travail"), hl("W = F × d × cos α") + " (en joules, J)"],
+        [dt("Puissance moyenne"), hl("P = W / Δt") + " (en watts, W)"],
+        [dt("Puissance instantanée"), hl("P = F × v × cos α") + " ; si la force est dans le sens de la vitesse : P = F × v."],
     ],
     vocab=["<b>Travail</b> : énergie transférée par une force lors d’un déplacement.",
            "<b>Joule (J)</b> : unité d’énergie et de travail.",
@@ -31,15 +32,16 @@ P1 = mkp(1, "Travail et puissance", "⚙️", "#b9770e", "#f8c471", slug="travai
         ("Calcul du travail d’une force constante",
          "<p>Le travail dépend de la force, du déplacement et de l’angle entre les deux. Un poids ou une tension perpendiculaire au mouvement ne travaille pas.</p>"),
         ("Puissance",
-         "<p>La puissance mesure la rapidité du transfert d’énergie. Un moteur plus puissant effectue le même travail en moins de temps.</p>"),
+         "<p>La puissance moyenne est le travail divisé par la durée. La puissance instantanée d’une force est le produit scalaire de la force par la vitesse : P = F × v × cos α. Elle est positive pour une force motrice, négative pour une force résistante et nulle si la force est perpendiculaire à la vitesse.</p><p>Un moteur plus puissant effectue le même travail en moins de temps.</p>"),
     ],
     exemples=[("Exemple résolu 1 : tirer une caisse", "<p>Une force de 200 N, inclinée de 60° par rapport au sol, tire une caisse sur 10 m. "
-        "Travail : W = 200 × 10 × cos 60° = 200 × 10 × 0,5 = <b>1000 J</b>. Si ce travail est effectué en 20 s : P = 1000 / 20 = <b>50 W</b>.</p>")],
-    methode=["Identifier la force, le déplacement et l’angle entre eux.", "Calculer W = F · d · cos α, puis convertir le temps en secondes pour la puissance.", "Vérifier le signe : positif si la force aide le mouvement."],
-    pieges=["Oublier le cosinus de l’angle.", "Confondre travail (J) et puissance (W)."],
+        "Travail : W = 200 × 10 × cos 60° = 200 × 10 × 0,5 = <b>1000 J</b>. Si ce travail est effectué en 20 s : P (moyenne) = 1000 / 20 = <b>50 W</b>.</p><p>Si la vitesse est constante, v = 10 / 20 = 0,5 m/s. La puissance de cette force vaut aussi P = 200 × 0,5 × cos 60° = <b>50 W</b>.</p>")],
+    methode=["Identifier la force, le déplacement et l’angle entre eux.", "Calculer W = F × d × cos α, puis convertir le temps en secondes pour la puissance.", "Vérifier le signe : positif si la force aide le mouvement."],
+    pieges=["Oublier le cosinus de l’angle dans le calcul du travail ou de la puissance instantanée.", "Confondre travail (J) et puissance (W), ou puissance moyenne et instantanée."],
     exercices=[
         ("Un moteur fournit un travail de 4,5 kJ en 15 s. Quelle est sa puissance ?", "P = 4500 / 15 = <b>300 W</b>."),
-        ("Un poids de 10 N se déplace horizontalement de 5 m. Quel est son travail ?", "Le poids est vertical, le déplacement horizontal : cos 90° = 0, donc <b>W = 0 J</b>."),
+        ("Un objet de poids 10 N se déplace horizontalement de 5 m. Quel est le travail de son poids ?", "Le poids est vertical, le déplacement horizontal : cos 90° = 0, donc <b>W = 0 J</b>."),
+        ("Un mobile se déplace à 3 m/s. Une force de freinage de 12 N est dirigée en sens opposé à sa vitesse. Calculer la puissance de cette force.", "α = 180° ; cos 180° = −1. P = 12 × 3 × (−1) = <b>−36 W</b>. Le signe négatif signifie que la force retire de l’énergie au mobile."),
     ])
 
 P2 = mkp(2, "Énergie cinétique", "🏃", "#b9770e", "#f8c471", slug="energie-cinetique",

@@ -44,19 +44,32 @@ def condensateur():
     return s
 
 def pile():
-    s = svg_open(600, 300, "Pile Daniell cuivre-zinc")
-    s += '<rect x="80" y="110" width="150" height="150" rx="6" fill="#d6eaf8" stroke="#1d2540" stroke-width="2"/>'
-    s += '<rect x="370" y="110" width="150" height="150" rx="6" fill="#d6eaf8" stroke="#1d2540" stroke-width="2"/>'
-    s += '<rect x="150" y="60" width="16" height="150" fill="#7f8c8d"/>'
-    s += '<rect x="440" y="60" width="16" height="150" fill="#b9770e"/>'
-    s += _ln(158, 60, 158, 30) + _ln(448, 60, 448, 30) + _ln(158, 30, 448, 30)
-    s += '<circle cx="300" cy="30" r="14" fill="#fff" stroke="#1d2540" stroke-width="2"/>' + txt(300, 36, "V", bold=True)
-    s += _arr(220, 30, 180, 30, "#c0392b", 3) + txt(200, 22, "e⁻", col="#c0392b")
-    s += '<path d="M 230 180 Q 300 250 370 180" fill="none" stroke="#5b6785" stroke-width="10" stroke-linecap="round"/>' + txt(300, 268, "pont salin", col="#5b6785", bold=False)
-    s += txt(155, 290, "Zn : anode (oxydation)") + txt(445, 290, "Cu : cathode (réduction)")
-    s += txt(155, 100, "Zn²⁺", col="#1d2540") + txt(445, 100, "Cu²⁺", col="#1d2540")
-    s += txt(300, 80, "Réaction spontanée : Zn + Cu²⁺ → Zn²⁺ + Cu", col="#5b6785", bold=False)
-    return s
+    # Circuit fermé en fonctionnement : le zinc est le pôle négatif.
+    s = svg_open(360, 378, "Pile Daniell : électrons du zinc vers le cuivre", fs=14)
+    s += txt(180, 22, "Pile Daniell en fonctionnement", bold=True)
+    s += _ln(80, 148, 80, 94) + _ln(280, 148, 280, 94)
+    s += _ln(80, 94, 157, 94) + _ln(203, 94, 280, 94)
+    s += '<rect x="157" y="85" width="46" height="18" rx="3" fill="#eef2f8" stroke="#1d2540" stroke-width="2"/>'
+    s += txt(180, 76, "récepteur", col="#5b6785", bold=False)
+    s += _arr(95, 55, 265, 55, "#9f2f25", 3)
+    s += txt(180, 44, "électrons e⁻ : Zn → Cu", col="#9f2f25")
+    # Deux demi-piles et le pont salin.
+    for x in (20, 200):
+        s += f'<rect x="{x}" y="148" width="140" height="146" rx="7" fill="#fff" stroke="#1d2540" stroke-width="2"/>'
+        s += f'<rect x="{x+3}" y="190" width="134" height="101" rx="4" fill="#d6eaf8"/>'
+    s += '<rect x="70" y="142" width="20" height="115" fill="#7f8c8d" stroke="#1d2540" stroke-width="1.5"/>'
+    s += '<rect x="270" y="142" width="20" height="115" fill="#d68942" stroke="#1d2540" stroke-width="1.5"/>'
+    s += '<path d="M 130 225 V 158 Q 130 132 154 132 H 206 Q 230 132 230 158 V 225" fill="none" stroke="#176c58" stroke-width="9" stroke-linecap="round"/>'
+    s += txt(180, 120, "pont salin", col="#176c58")
+    s += txt(46, 212, "Zn²⁺", col="#173b75") + txt(314, 212, "Cu²⁺", col="#173b75")
+    s += txt(92, 275, "solution de Zn²⁺", col="#173b75", bold=False)
+    s += txt(268, 275, "solution de Cu²⁺", col="#173b75", bold=False)
+    s += txt(90, 316, "Zn : anode (−)", col="#414d57")
+    s += txt(270, 316, "Cu : cathode (+)", col="#8e4a12")
+    s += txt(90, 336, "Oxydation", col="#414d57", bold=False)
+    s += txt(270, 336, "Réduction", col="#8e4a12", bold=False)
+    s += txt(180, 361, "Zn + Cu²⁺ → Zn²⁺ + Cu", bold=True)
+    return s + "</svg>"
 
 def champ():
     s = svg_open(600, 300, "Champ électrostatique entre deux charges opposées")
@@ -108,6 +121,29 @@ def isomeres():
     s += txt(300, 290, "Même formule brute C₄H₁₀, enchaînements différents : ce sont des isomères", col="#5b6785", bold=False)
     return s
 
+def travail():
+    # Trois positions repères ; dans chaque cas le déplacement est vers la droite.
+    s = svg_open(360, 310, "Signe du travail selon l’angle entre force et déplacement", fs=15)
+    s += txt(180, 24, "Le signe du travail d’une force")
+    for top, force_x, angle, lab, color in [
+        (46, 132, "α = 0°", "W positif : moteur", "#166450"),
+        (132, 76, "α = 90°", "W nul", "#44546a"),
+        (218, 20, "α = 180°", "W négatif : résistant", "#9f2f25"),
+    ]:
+        cy = top + 31
+        s += f'<rect x="5" y="{top-7}" width="350" height="77" rx="9" fill="#f3f6fb" stroke="#c3ccda" stroke-width="1.2"/>'
+        # Une flèche rouge F et une flèche bleue d ont deux origines alignées
+        # lorsque les vecteurs sont colinéaires afin de rester discernables.
+        s += _arr(76, cy+15, 132, cy+15, "#1c5194", 3.2)
+        s += txt(106, cy+36, "d", col="#1c5194")
+        fy = cy
+        if angle == "α = 90°": fy = cy - 25
+        s += _arr(76, cy, force_x, fy, "#9f2f25", 3.2)
+        s += txt((76+force_x)/2 if force_x != 76 else 61, cy-8, "F", col="#9f2f25")
+        s += txt(162, cy-4, angle, anchor="start")
+        s += txt(162, cy+22, lab, col=color, anchor="start")
+    return s + "</svg>"
+
 def chute():
     s = svg_open(400, 300, "Énergie d'une bille qui tombe")
     s += _ln(40, 270, 360, 270, "#5b6785", 2)
@@ -141,15 +177,26 @@ def osmose():
     return s
 
 def couches():
-    s = svg_open(600, 300, "Structure interne du globe")
-    s += '<circle cx="300" cy="150" r="130" fill="#f5cba7" stroke="#1d2540" stroke-width="2"/>'
-    s += '<circle cx="300" cy="150" r="110" fill="#e59866" stroke="#1d2540" stroke-width="2"/>'
-    s += '<circle cx="300" cy="150" r="60" fill="#c0392b" stroke="#1d2540" stroke-width="2"/>'
-    s += '<circle cx="300" cy="150" r="30" fill="#f1c40f" stroke="#1d2540" stroke-width="2"/>'
-    s += txt(300, 90, "Croûte", bold=False) + txt(300, 128, "Manteau", bold=False) + txt(300, 168, "Noyau externe", col="#fff", bold=False) + txt(300, 155, "", bold=False)
-    s += txt(300, 152, "Noyau interne", col="#1d2540", bold=False)
-    s += txt(300, 285, "Croûte (fine) · manteau (épais) · noyau liquide puis solide (schéma non à l’échelle)", col="#5b6785", bold=False)
-    return s
+    s = svg_open(360, 304, "Coupe interne de la Terre : croûte, manteau, noyaux externe et interne", fs=15)
+    s += txt(180, 25, "Coupe simplifiée de la Terre")
+    # Disques concentriques : les rayons sont volontairement schématiques.
+    for r, color in [(103, "#ad855e"), (94, "#edaa62"), (57, "#ce6c45"), (27, "#f5db72")]:
+        s += f'<circle cx="117" cy="146" r="{r}" fill="{color}" stroke="#293344" stroke-width="1.6"/>'
+    # Les repères terminent chacun à l’intérieur de la couche correspondante.
+    for x, y, label_y, color in [(117, 47, 53, "#76532d"), (170, 83, 106, "#9a500f"), (167, 146, 161, "#9c3d25"), (132, 162, 217, "#756018")]:
+        end_x = 231
+        s += _ln(x, y, end_x-9, label_y-5, "#30394c", 1.8) + pt(x, y, "#30394c", 3.2)
+    s += txt(234, 49, "Croûte", col="#76532d", anchor="start")
+    s += txt(234, 68, "(solide)", col="#536074", anchor="start", bold=False)
+    s += txt(234, 102, "Manteau", col="#9a500f", anchor="start")
+    s += txt(234, 121, "(roche solide)", col="#536074", anchor="start", bold=False)
+    s += txt(234, 157, "Noyau externe", col="#9c3d25", anchor="start")
+    s += txt(234, 176, "(liquide)", col="#536074", anchor="start", bold=False)
+    s += txt(234, 213, "Noyau interne", col="#756018", anchor="start")
+    s += txt(234, 232, "(solide)", col="#536074", anchor="start", bold=False)
+    s += txt(180, 278, "Épaisseur de la croûte exagérée", col="#536074", bold=False)
+    s += txt(180, 294, "Schéma non à l’échelle", col="#536074", bold=False)
+    return s + "</svg>"
 
 def plaques():
     s = svg_open(600, 280, "Les trois types de limites de plaques")
