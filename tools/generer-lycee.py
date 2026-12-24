@@ -148,7 +148,7 @@ a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
 .serie>.deco{position:absolute;right:12px;top:10px;text-align:right;white-space:pre;font:700 1.25rem/1.35 "IBM Plex Mono",monospace;opacity:.26;pointer-events:none;letter-spacing:.02em}
 .serie.mat>.deco{font-size:1.05rem}
 .serie .go{display:block;margin-top:12px;font-weight:700}
-.fiche{display:block;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
+.fiche{display:block;text-decoration:none;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
 .fiche .ico{font:700 1.6rem "IBM Plex Mono",monospace}.fiche b{display:block;font-size:1.05rem;margin-top:6px}.fiche small{opacity:.9}
 .exos{--ex:#593382;--ex-bg:#f3ecfb;--ex-border:#d8c6ec}
 :root[data-theme="dark"] .exos{--ex:#e2c9ff;--ex-bg:#2e2140;--ex-border:#715594}
@@ -169,6 +169,9 @@ PALETTE = [("#1b5fc4", "#4aa3ff"), ("#1e8449", "#58d68d"), ("#16a085", "#48c9b0"
            ("#8e44ad", "#c39bd3"), ("#d35400", "#f5b041"), ("#7d3c98", "#d7bde2")]
 
 
+import json as _json, pathlib as _pl
+_ip = _pl.Path(__file__).parent / "fiches-lycee-index.json"
+PRETES = _json.loads(_ip.read_text(encoding="utf-8")) if _ip.exists() else {}
 TABS_JS = """<script>(function(){document.documentElement.className+=" js";var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));function show(n){tabs.forEach(function(b){var on=b.id==="t-"+n;b.setAttribute("aria-selected",on);document.getElementById(b.getAttribute("aria-controls")).hidden=!on});}tabs.forEach(function(b){b.addEventListener("click",function(){var n=b.id.slice(2);show(n);try{history.replaceState(null,"","#"+n)}catch(e){}})});show(location.hash==="#exercices"?"exercices":"fiches");})();</script>"""
 
 
@@ -286,8 +289,11 @@ def main():
                     fiches = ('<div class="intro-box"><span class="badge">Révision</span><h2>Fiches de révision</h2>'
                               '<p>Une fiche par chapitre du programme : l’essentiel du cours, les formules et une méthode.</p></div>'
                               '<ul class="cards-fiches">') + "".join(
-                        f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                        f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Fiche · {T} {sl} · bientôt</small></span></li>'
+                        (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
+                         f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Fiche leçon · {T} {sl} · disponible</small></a></li>'
+                         if c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
+                         f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
+                         f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Fiche · {T} {sl} · bientôt</small></span></li>')
                         for i, c in enumerate(chs)) + '</ul>'
                     exos = ('<div class="intro-box"><span class="badge">Entraînement</span><h2>Exercices corrigés</h2>'
                             '<p>Dans le même ordre que les fiches : essayez d’abord, puis ouvrez le corrigé.</p></div>'

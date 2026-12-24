@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+"""Génère les fiches leçons du lycée (fiches/<niveau-serie>/*.html) et tools/fiches-lycee-index.json
+(lu par generer-lycee.py pour relier les cartes). Relancer ensuite : python3 tools/generer-lycee.py"""
+import json, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+from fiches_lycee.modele import page
+from fiches_lycee import p1s1_maths_01
+
+RACINE = Path(__file__).resolve().parent.parent
+LOTS = {("premiere", "s1", "maths"): ("premiere-s1", [p1s1_maths_01.C])}
+
+index = {}
+for (nk, sk, mk), (dossier, chaps) in LOTS.items():
+    d = RACINE / "fiches" / dossier
+    d.mkdir(parents=True, exist_ok=True)
+    for i, c in enumerate(chaps):
+        c["retour"] = f"../../lycee/{nk}/{sk}/{mk}/"
+        prev = nxt = None
+        (d / f"{c['slug']}.html").write_text(page(c, prev, nxt), encoding="utf-8")
+        index.setdefault(f"{nk}/{sk}/{mk}", {})[c["titre"]] = f"fiches/{dossier}/{c['slug']}.html"
+(RACINE / "tools" / "fiches-lycee-index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+print("fiches générées :", sum(len(v) for v in index.values()))
