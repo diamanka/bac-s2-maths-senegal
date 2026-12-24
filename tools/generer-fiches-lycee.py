@@ -56,7 +56,21 @@ for _c in SVT_ALL:
     _x = copy.deepcopy(_c)
     _x["source"] = _x.get("source", "") + " Même liste de chapitres pour S2 (la S2 est plus approfondie)."
     PC_SVT_S2.append(_x)
+
+# Géographie de Première (programme officiel trouvé sur officedubac.sn) : 23 leçons, S1 et S2.
+import copy as _copy
+from fiches_lycee.premiere_geo_a import L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11
+from fiches_lycee.premiere_geo_b import GEO_B
+from fiches_lycee import schemas_geo as SG
+GEO_ALL = [L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11] + GEO_B
+_gpar = {c["slug"]: c for c in GEO_ALL}
+SG.ajouter(_gpar["geo-03"], SG.transition(), "Les quatre phases de la transition démographique (schéma simplifié, non à l’échelle).", sec=1)
+SG.ajouter(_gpar["geo-06"], SG.pyramide(), "Exemple de pyramide des âges de type progressif (schéma simplifié).", sec=0)
+SG.ajouter(_gpar["geo-23"], SG.integration(), "Les étapes de l’intégration économique, du libre-échange à l’union économique et monétaire.", sec=0)
+GEO_S2 = _copy.deepcopy(GEO_ALL)
 LOTS = {
+    ("premiere", "s1", "histoire-geographie"): ("premiere-s1-geographie", GEO_ALL),
+    ("premiere", "s2", "histoire-geographie"): ("premiere-s2-geographie", GEO_S2),
     ("premiere", "s1", "svt"): ("premiere-s1-svt", SVT_ALL),
     ("premiere", "s2", "svt"): ("premiere-s2-svt", PC_SVT_S2),
     ("premiere", "s1", "maths"): ("premiere-s1", CHAPS_S1),
