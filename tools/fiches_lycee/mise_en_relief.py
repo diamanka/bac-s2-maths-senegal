@@ -11,8 +11,19 @@ _TERM=re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿĀ-ž][A-Za-zÀ-ÖØ-öø-ÿĀ-ž ’'\
 
 def _plain(x):return unescape(re.sub(r'<[^>]+>','',str(x))).strip()
 
+# Les lexiques bilingues donnent parfois un mot différent de celui du texte.
+# Termes relus dans les six leçons ; ils préservent les formes et l'orthographe originales.
+_TERMS_REVIEWED={
+    'arabe-auteurs-lecture':['Ahmed Shawqi','Madiakhaté Kala','الثعلب والديك','وصف بلاد كجور','genre','interprétation','fable','patrimoine sénégalais'],
+    'arabe-nombres-tamyiz':['genre opposé','pluriel génitif','tamyīz','singulier accusatif','singulier génitif','ordinal','الترتيب','التمييز'],
+    'espagnol-invasion-napoleonica':['Constitution de Cadix','occupation napoléonienne','résistance espagnole','conditionnel','Hipótesis','Cortes','guerre d’Indépendance espagnole','Constitución de Cádiz'],
+    'italien-donne':['égalité','concession','subjonctif','Anche se','Benché','opportunità','competenze','discriminazione'],
+    'italien-salute-natalita':['taux de natalité','consentement libre','contraception','naissances vivantes','population moyenne','tasso di natalità','fonti affidabili','per mille'],
+    'italien-valori':['tradition','expressions de fréquence','quantificateurs','Non tutti','nessuno','alcuni','molti','abitudini'],
+}
+
 def termes(c):
-    out=[]
+    out=list(_TERMS_REVIEWED.get(c.get("slug"),[]))
     for item in c.get('vocab',[]):
         match=re.search(r'<(?:b|strong)(?:\s[^>]*)?>(.*?)</(?:b|strong)>',str(item),re.I)
         phrase=_plain(match.group(1) if match else item)
