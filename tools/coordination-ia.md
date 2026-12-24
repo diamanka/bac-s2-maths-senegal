@@ -2270,3 +2270,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 24/12 14 h 15 — Accueil : cartes de niveau retirées (doublon avec le menu du haut)
 - `index.html` : seul le menu (Accueil, Collège, Lycée, Concours) reste ; Terminale accessible via Lycée.
+
+### 24/12 14 h 30 — Séries de première et seconde : cartes en dégradé avec matières
+- `tools/generer-lycee.py` : cartes de série (lettre, nom, description, pastilles des matières, nombre de matières).
