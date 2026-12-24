@@ -7,6 +7,7 @@ from .premiere_hist_a import H_A,mkh
 from .premiere_hist_b import H_B
 from .premiere_hist_c import H_C
 from .premiere_hist_cartes import enrichir as enrichir_carte
+from .premiere_hist_detail import enrichir as approfondir
 
 SRC=('Programme de la Commission nationale d’histoire et de géographie, septembre 2004, '
      '<a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Histoire_Tle.pdf#page=24">Office du Baccalauréat, Première (PDF p.24–25)</a>. '
@@ -634,4 +635,4 @@ for n in range(1,24):
     c=M[n];c["slug"]=f"hist-p{n:02d}";c["sous"]=f"Première · Histoire · Leçon {n} du programme"+" · Activité de consolidation"*(n in (4,10,13,23))
     c["exo_anchor"]=True;c["plain_text"]=True;c["repere_title"]="Repères historiques";c["repere_columns"]=["Notion","À retenir"]
     c["extra_css"]=".fig svg{max-width:460px;width:100%;height:auto}.box{overflow-wrap:break-word}:root[data-theme='dark'] .cap{color:#c4cce1}:root[data-theme='dark'] .box a,:root[data-theme='dark'] .foot a{color:#a6d2ff}:root[data-theme='dark'] .box h2,:root[data-theme='dark'] .hl{color:#a6d2ff}:root[data-theme='dark'] .dt{color:#a6d2ff}"
-    HIST_L.append(c)
+    HIST_L.append(approfondir(c,n))
