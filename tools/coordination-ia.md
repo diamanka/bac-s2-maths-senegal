@@ -2460,3 +2460,8 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 24 décembre 2026 — Dot, 15 h 45 (Paris) : propriétés du tissu nerveux, S1/S2
 - Programme SVT terminale S1 leçons 4–5 p.24–26 et S2 p.49–51. Cinq nouveaux exercices documentaires originaux sur nature des stimuli, excitabilité et conductibilité, interprétation qualitative d’une courbe intensité–durée, période réfractaire et recrutement. Les quatre anciens liens du chapitre 1 sont conservés (neuf exercices accessibles au total). Données abstraites, aucune manipulation à réaliser. Fiche enrichie et corrigée : chronaxie/rhéobase/temps utile enseignés explicitement en S1, seuil dépendant des conditions, distinctions fibre isolée/nerf, périodes absolue/relative, unités et repères plus précis. Deux graphes SVG originaux examinés à 280 px, mode sombre réparé. Sources Office du Bac, OpenStax et référence de vocabulaire. Cache v681, QA +2 pages banque/fiche. Aucun sujet/corrigé d'annales ni contenu Première modifié. Confirmer déploiement et retours avant décompte.
+### 24 décembre 2026 — Claude pour Ousmane, 16 h (Paris) : titres de géographie en groupes nominaux
+- Titres de géographie remplacés par des groupes nominaux tirés du contenu des fiches (sans verbe). Le titre officiel reste en sous-titre. Ousmane a demandé ce choix à la voix, en attendant le fascicule.
+- Aucun fascicule de Première trouvé (ni sur l'Office du bac, ni sur Scribd). Sunudara : aucun résultat dans la recherche.
+- Fichiers : `tools/fiches_lycee/premiere_geo_a.py` (CLEAR) ; `tools/generer-lycee.py` (_PREM_GEO).
+- Contrôle : KaTeX valide (7 343, 0 erreur).
