@@ -13,7 +13,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent.parent
 INDEX_JSON = ROOT / "recherche" / "search-index.json"
-ACCUEIL = ROOT / "index.html"
+ACCUEIL = ROOT / "bac.html"
 
 # (slug de série dans les chemins, code affiché) — ordre des familles du site.
 SERIES = [
@@ -43,7 +43,7 @@ MOTIF_ENTREE = re.compile(
 
 def entrees_existantes(html):
     bloc = MOTIF_INDEX.search(html)
-    assert bloc, "const INDEX introuvable dans index.html"
+    assert bloc, "const INDEX introuvable dans bac.html"
     return {m.group(6): m.group(5) for m in MOTIF_ENTREE.finditer(bloc.group(0))}
 
 
@@ -103,7 +103,7 @@ def main():
     html, n = MOTIF_INDEX.subn(lambda _: nouveau, html, count=1)
     assert n == 1
     ACCUEIL.write_text(html, encoding="utf-8", newline="\n")
-    print(f"{len(entrees)} entrées écrites dans index.html")
+    print(f"{len(entrees)} entrées écrites dans bac.html")
 
 
 if __name__ == "__main__":

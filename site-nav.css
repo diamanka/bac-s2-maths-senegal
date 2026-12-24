@@ -1,0 +1,13 @@
+/* Barre des niveaux : Accueil · Collège · Lycée · Concours */
+.lvl{background:var(--blue-2,#1b3a6b);color:#fff;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:14px;position:relative;z-index:50}
+[data-theme="dark"] .lvl{background:#0b121b;border-bottom:1px solid var(--line,#2a3a4d)}
+.lvl ul{list-style:none;margin:0 auto;padding:0 .75rem;max-width:1120px;display:flex;flex-wrap:wrap;gap:0}
+.lvl li{position:relative}
+.lvl a.l,.lvl button.l{display:block;padding:.7rem 1rem;color:#fff;text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;letter-spacing:.02em}
+.lvl a.l:hover,.lvl li:focus-within>a.l,.lvl li:hover>a.l,.lvl a.l[aria-current="page"]{background:rgba(255,255,255,.14)}
+.lvl li.has>a.l::after{content:" \25BE";font-size:.8em;opacity:.8}
+.lvl .sub{display:none;position:absolute;left:0;top:100%;min-width:15rem;background:var(--paper,#f2f8fc);color:var(--ink,#16212e);border:1px solid var(--line,#d5e2ec);border-radius:0 0 7px 7px;box-shadow:0 10px 24px rgba(0,0,0,.18);padding:.35rem 0}
+.lvl li:hover>.sub,.lvl li:focus-within>.sub,.lvl li.open>.sub{display:block}
+.lvl .sub a{display:block;padding:.6rem 1rem;color:var(--ink,#16212e);text-decoration:none}
+.lvl .sub a:hover,.lvl .sub a:focus-visible{background:var(--accent,#fdef42);color:#16212e}
+@media (max-width:560px){.lvl a.l{padding:.65rem .7rem}.lvl .sub{min-width:13rem}}
