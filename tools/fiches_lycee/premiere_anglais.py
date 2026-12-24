@@ -920,7 +920,7 @@ ENRICH = {
 },
 "events-changes":{
 "title":"An historical document and its limits",
-"body":"""<p lang="en">After Senegal proclaimed its independence, a new constitution was adopted on 25 August 1960, according to a diplomatic letter from the Senegalese government preserved in the United Nations Treaty Series. On 28 September 1960, the United Nations General Assembly admitted Senegal as a member. These documents establish two specific historical milestones; they do not tell us everything about colonial rule, the independence movement or everyday life at the time.</p><p>Texte pédagogique reformulé à partir de <a href="https://treaties.un.org/doc/Publication/UNTS/Volume%20376/v376.pdf#page=95">UN Treaty Series, vol. 376, p. 81</a> et de la <a href="https://digitallibrary.un.org/record/206140?ln=en">résolution de l'Assemblée générale, 28 septembre 1960</a>. La date d'adhésion à l'ONU ne doit pas être confondue avec la date de célébration de l'indépendance.</p><p><b>Time and evidence:</b> <span lang="en">By the time Senegal joined the UN, a new constitution had been adopted. According to the letter… ; the document does not establish…</span></p>""",
+"body":"""<p lang="en">After Senegal proclaimed its independence, a new constitution was adopted on 25 August 1960, according to a diplomatic letter from the Senegalese government preserved in the United Nations Treaty Series. On 28 September 1960, the United Nations General Assembly admitted Senegal as a member. These documents establish two specific historical milestones; they do not tell us everything about colonial rule, the independence movement or everyday life at the time.</p><p>Texte pédagogique reformulé à partir de l’UN Treaty Series, vol. 376, p. 81, et de la résolution de l’Assemblée générale du 28 septembre 1960 (références facultatives en bas de page). La date d'adhésion à l'ONU ne doit pas être confondue avec la date de célébration de l'indépendance.</p><p><b>Time and evidence:</b> <span lang="en">By the time Senegal joined the UN, a new constitution had been adopted. According to the letter… ; the document does not establish…</span></p>""",
 "graph":[["25 August 1960","New constitution"],["28 September 1960","UN membership"],["Historical inquiry","Other sources needed"]],
 "ex":[("Which happened first, the new constitution or UN membership?","The new constitution (25 August 1960)."),
 ("Complete: By 28 September, a new constitution ____ (adopt).","had been adopted."),
@@ -1022,6 +1022,8 @@ def make(d):
     page["sous"] = page["sous"].replace("5 exercices corrigés", f'{len(page["exercices"])} exercices corrigés')
     page["extra_css"] += ".practice-card{padding:12px;border:1px solid #9bb9d2;border-radius:10px;overflow-wrap:anywhere;line-height:1.75}.practice-extension dt{font-weight:700}.practice-extension dd{margin:0 0 .45rem .8rem}.practice-extension a{overflow-wrap:anywhere}:root[data-theme='dark'] .practice-extension a{color:#bccdff}"
     page["source"] += " Compléments de compétences, fonctions et phonologie : CNA p.20–22. Fiches enrichies, dix activités originales corrigées chacune."
+    if d["id"] == "events-changes":
+        page["source"] += ' Références historiques facultatives (le passage et les exercices sont complets ci-dessus) : <a href="https://treaties.un.org/doc/Publication/UNTS/Volume%20376/v376.pdf#page=95">UN Treaty Series, vol. 376, p. 81</a> ; <a href="https://digitallibrary.un.org/record/206140?ln=en">résolution du 28 septembre 1960</a>.'
     return page
 
 ANG_L = [make(d) for d in DATA if "L" in d["stream"]]

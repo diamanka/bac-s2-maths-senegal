@@ -6,6 +6,7 @@ from .modele import fig,dt,hl
 from .premiere_hist_a import H_A,mkh
 from .premiere_hist_b import H_B
 from .premiere_hist_c import H_C
+from .premiere_hist_cartes import enrichir as enrichir_carte
 
 SRC=('Programme de la Commission nationale d’histoire et de géographie, septembre 2004, '
      '<a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Histoire_Tle.pdf#page=24">Office du Baccalauréat, Première (PDF p.24–25)</a>. '
@@ -623,9 +624,7 @@ for n,title,ico,ret,sections,example,exercises,link,linkname in NEW:
           pieges=["Inventer une information non présente dans le document.", "Confondre un exemple et une règle générale."],
           exercices=[(escape(q),"<p>"+escape(a)+"</p>") for q,a in exercises])
     c["source"]=SRC+(" <a href=\""+escape(link,quote=True)+"\">"+escape(linkname)+"</a>." if link else "")
-    if n==6:
-        c["source"]+=' Comparaison possible : <a href="https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~333183~90101341%3AAfrika">Stielers Hand-Atlas, Afrika, 1874 (David Rumsey Map Collection)</a>, carte postérieure de quatre ans, à ne pas confondre avec 1870.'
-    if n in (6,8):c["sections"].append(("Carte historique à consulter",'<p><a href="'+escape(link,quote=True)+'">'+escape(linkname)+'</a>. Notice et options d’affichage dans la collection d’origine ; aucun tracé de frontières inventé. Pour la carte de 1870, une interface d’image ancienne peut demander un autre mode d’affichage.</p>'))
+    if n in (6,8):c=enrichir_carte(c,n)
     if n==19:c["sections"][0]=(c["sections"][0][0],c["sections"][0][1]+timeline([("1939","Début du conflit en Europe"),("1940","Défaite française"),("1941","Extension mondiale"),("1945","Fin du conflit et création de l’ONU")],"Repères généraux de la Seconde Guerre mondiale"))
     if n==18:c["sections"][0]=(c["sections"][0][0],c["sections"][0][1]+timeline([("1919–1920","Pacte et mise en place de la SDN"),("Années 1930","Crises et affaiblissement"),("1945","Création de l’ONU")],"De la SDN à l’ONU"))
     M[n]=c
