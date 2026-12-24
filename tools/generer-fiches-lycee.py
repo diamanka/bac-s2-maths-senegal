@@ -24,6 +24,20 @@ for _c in CHAPS_S1:
 from fiches_lycee.premiere_physique import PHYSIQUE
 from fiches_lycee.premiere_chimie import CHIMIE
 PC_S1 = PHYSIQUE + CHIMIE
+# Schémas : ce qui se passe, pour les fiches où un dessin aide à comprendre (physique, chimie).
+from fiches_lycee import schemas as SCH
+_par = {c["slug"]: c for c in PC_S1}
+for _slug, _svg, _leg in [
+    ("lentilles-minces", SCH.lentille(), "Image d’un objet par une lentille convergente : construction avec les rayons remarquables."),
+    ("condensateurs", SCH.condensateur(), "Un générateur charge le condensateur : les plaques portent des charges opposées."),
+    ("force-champ-electrostatiques", SCH.champ(), "Champ électrostatique entre une charge positive et une charge négative."),
+    ("ondes-progressives-interferences", SCH.ondes(), "Interférences de deux sources en phase : zones de renforcement et d’annulation."),
+    ("energie-potentielle-mecanique", SCH.chute(), "Une bille qui tombe : l’énergie potentielle se transforme en énergie cinétique."),
+    ("chimie-organique-generalites", SCH.isomeres(), "Deux isomères de formule brute C₄H₁₀."),
+    ("benzene", SCH.benzene(), "Le cycle du benzène et la formule de Kékulé."),
+    ("classification-quantitative-oxydoreduction", SCH.pile(), "Pile Daniell : réaction spontanée qui produit un courant électrique."),
+]:
+    SCH.ajouter(_par[_slug], _svg, _leg)
 PC_S2 = []
 for _c in PC_S1:
     _x = copy.deepcopy(_c)
