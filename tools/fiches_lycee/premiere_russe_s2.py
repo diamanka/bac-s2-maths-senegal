@@ -101,3 +101,6 @@ for i, c in enumerate(RUSSE_S2, 1):
     c['extra_css'] += '.hero{background:linear-gradient(135deg,#78374e,#95566c)}'
 assert len(RUSSE_S2) == len(ADAPT) == 9
 assert all(len(x['exercices']) == 8 for x in RUSSE_S2)
+
+from .premiere_classiques_russe_visuels import russe as visuels_russe
+visuels_russe(RUSSE_S2)
