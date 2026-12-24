@@ -15,17 +15,17 @@ MARQUEUR = "/*BFEM-EXTRA*/"
 # groupe : "1" = 1er groupe, "2" = 2e groupe, "r" = remplacement ; une liste séparée par des espaces si plusieurs.
 SOURCES = {
     "mathematiques": [
-        dict(annee="2018", groupe="1", session="Session normale · 1<sup>er</sup> groupe (juillet)",
+        dict(annee="2018", groupe="1", session="Session normale · 1<sup>er</sup> groupe (juillet)", session_court="Session normale",
              titre="Sujet de mathématiques", note="Durée 2 h, coefficient 3. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours.",
              url="https://sitestest.ucad.sn/IREMPTdrupal/sites/default/files/2018Epreuve1%287%29.pdf",
              lien="Ouvrir le sujet (UCAD, IREMPT)"),
-        dict(annee="2015", groupe="1", session="Correction · 1<sup>er</sup> groupe (juillet)",
+        dict(annee="2015", groupe="1", session="Correction · 1<sup>er</sup> groupe (juillet)", session_court="Correction",
              titre="Correction de mathématiques", note="Le document ne précise pas s’il est officiel ou produit par un tiers : à considérer comme non officiel.",
              url="https://sitestest.ucad.sn/IREMPTdrupal/sites/default/files/BFEM_2015_Maths_1er_GroupeCorrection.pdf",
              lien="Ouvrir la correction (UCAD, IREMPT)"),
     ],
     "svt": [
-        dict(annee="2015", groupe="1 r", session="Trois sessions : normale (juillet), secours (juillet), normale (octobre)",
+        dict(annee="2015", groupe="1 r", session="Trois sessions : normale (juillet), secours (juillet), normale (octobre)", session_court="3 sessions",
              titre="Sujets de SVT", note="Durée 1 h 30, coefficient 2. Fichier hébergé par l’AUF.",
              url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015.pdf",
              lien="Ouvrir le fichier (AUF)"),
@@ -46,23 +46,46 @@ MATIERES = [
 LANGUES = ["Allemand", "Espagnol", "Italien", "Portugais", "Russe"]
 
 EXTRA_CSS = (MARQUEUR +
-             ".crumb{font-size:.9rem;color:var(--ink-2);margin:.2rem 0 .8rem}"
-             ".grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;list-style:none;padding:0;margin:1rem 0}"
+             "header{background:rgba(220,235,247,.94);color:var(--ink);padding:18px 16px;border-bottom:1px solid var(--line);position:relative}"
+             "header::after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}"
+             "header h1{font-size:1.5rem;margin:0}header p{margin:.2rem 0 0;color:var(--ink-2)}"
+             ".back{display:inline-block;background:#1b5fc4;color:#fff;text-decoration:none;padding:10px 16px;border-radius:12px;font-weight:600;margin:12px 0}"
              ".serie{display:block;position:relative;overflow:hidden;border-radius:18px;padding:16px 18px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.15)}"
+             ".grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin:1rem 0}"
              ".serie .lt{display:inline-block;font:700 1.9rem 'IBM Plex Mono',monospace;background:rgba(255,255,255,.2);border-radius:12px;padding:2px 10px}"
              ".serie b{display:block;font-size:1.15rem;margin-top:8px}"
              ".serie small{display:block;opacity:.92;margin-top:4px;line-height:1.35}"
              ".serie .deco{position:absolute;right:12px;top:10px;font:700 1rem/1.35 'IBM Plex Mono',monospace;opacity:.26;pointer-events:none}"
-             ".tabs{display:flex;gap:8px;margin:1rem 0 .8rem}.tab{flex:1;padding:10px 8px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}"
-             ".tab.on{background:#1b5fc4;border-color:#1b5fc4;color:#fff}.panel[hidden]{display:none}"
-             ".ann-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:.6rem 0}.ann-tabs button{padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}"
-             ".ann-tabs button[aria-pressed=true]{background:#1b5fc4;border-color:#1b5fc4;color:#fff}"
-             ".ann-list{display:grid;gap:10px;list-style:none;padding:0;margin:.8rem 0}"
-             ".ann-card{border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;background:var(--card)}"
-             ".ann-card summary{cursor:pointer;list-style:none}"
-             ".ann-card b{font-size:1.1rem}.ann-meta{display:block;color:var(--ink-2)}"
-             ".ann-card .ann-note{color:var(--ink-2);font-size:.92rem;margin:.4rem 0}"
-             ".ann-card[hidden]{display:none}")
+             ".tabs{display:flex;gap:8px;margin:0 0 14px}"
+             ".tab{flex:1;padding:12px 8px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}"
+             ".tab.t-ann{border-color:#1a7f4b}.tab.t-ann.on{background:#1a7f4b;border-color:#1a7f4b;color:#fff}"
+             ".tab.t-fic{border-color:#8a5a00}.tab.t-fic.on{background:#8a5a00;border-color:#8a5a00;color:#fff}"
+             ".tab.t-exo{border-color:#7d3c98}.tab.t-exo.on{background:#7d3c98;border-color:#7d3c98;color:#fff}"
+             ".panel[hidden]{display:none}"
+             "h2{font-size:1.4rem;margin:1rem 0 .6rem}"
+             ".ann-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 .6rem}"
+             ".ann-tabs button{flex:1 1 auto;padding:9px 12px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}"
+             ".ann-tabs button.p-1{border-color:#1a7f4b}.ann-tabs button.p-2{border-color:#b9770e}.ann-tabs button.p-r{border-color:#7d3c98}"
+             ".ann-tabs button[aria-pressed=true].p-1{background:#1a7f4b;color:#fff}"
+             ".ann-tabs button[aria-pressed=true].p-2{background:#b9770e;color:#fff}"
+             ".ann-tabs button[aria-pressed=true].p-r{background:#7d3c98;color:#fff}"
+             ".ann-tabs button[aria-pressed=true].p-all{background:#1b5fc4;color:#fff;border-color:#1b5fc4}"
+             ".hint{color:var(--ink-2)}"
+             ".ann-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:.8rem 0}"
+             ".ann-card{background:var(--card);border:1px solid var(--line);border-top:4px solid #1a7f4b;border-radius:12px}"
+             ".ann-card.g-2{border-top-color:#b9770e}.ann-card.g-r{border-top-color:#7d3c98}"
+             ".ann-card summary{list-style:none;cursor:pointer;padding:12px 10px;text-align:center}"
+             ".ann-card summary::-webkit-details-marker{display:none}"
+             ".ann-card summary b{display:block;font-size:1.3rem}"
+             ".ann-card .ok{display:block;color:#1a7f4b;font-weight:600;font-size:.9rem}"
+             ".ann-card .meta{display:block;color:var(--ink-2);font-size:.85rem}"
+             ".ann-card .plus{display:block;color:var(--ink-2)}"
+             ".ann-card[open] .plus{display:none}"
+             ".ann-docs{padding:0 12px 12px;font-size:.92rem}.ann-docs .note{color:var(--ink-2)}"
+             ".ann-card[hidden]{display:none}"
+             ".lang-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 1rem}"
+             ".lang-tabs button{padding:9px 14px;border:2px solid #117a65;border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}"
+             ".lang-tabs button[aria-pressed=true]{background:#117a65;color:#fff}")
 
 
 def modele():
@@ -90,6 +113,10 @@ def page(prefixe, slug_chemin, titre, desc, corps, head, tail):
     return h + f'<main class="wrap">{corps}</main>' + tail
 
 
+def entete(titre, sous):
+    return (f'<header><h1>{titre}</h1><p>{sous}</p></header>')
+
+
 def accueil_corps():
     cartes = []
     for slug, nom, ico, c1, c2, deco, desc in MATIERES:
@@ -97,43 +124,38 @@ def accueil_corps():
             f'<a class="serie mat" href="{slug}/" style="--c1:#{c1};--c2:#{c2}">'
             f'<span class="deco" aria-hidden="true">{deco}</span><span class="lt">{ico}</span>'
             f'<b>{nom}</b><small>{desc}</small></a>')
-    return ('<p class="crumb"><a href="../../index.html">Accueil</a> › Troisième</p>'
-            '<h1>Troisième – BFEM</h1>'
-            '<div class="grid">' + "".join(cartes) + '</div>')
+    return (entete("Troisième – BFEM", "Brevet de fin d’études moyennes · annales et exercices")
+            + '<main class="wrap"><p><a class="back" href="../../index.html">← Accueil</a></p>'
+            '<h2>Matières du BFEM</h2><div class="grid">' + "".join(cartes) + '</div></main>')
+
+
+def carte_annee(s):
+    classe = {"2": " g-2", "r": " g-r"}.get(s["groupe"].split()[0], "")
+    return (f'<details class="ann-card{classe}" data-g="{s["groupe"]}"><summary>'
+            f'<b>{s["annee"]}</b><span class="ok">Sujet + corrigé</span>'
+            f'<span class="meta">{s["session_court"]}</span><span class="plus">+</span></summary>'
+            f'<div class="ann-docs"><p class="note">{s["note"]}</p>'
+            f'<p><a href="{s["url"]}" rel="noopener">{s["lien"]}</a></p></div></details>')
 
 
 def annales_html(slug):
     entrees = sorted(SOURCES.get(slug, []), key=lambda s: s["annee"], reverse=True)
     if not entrees:
-        return ('<p>Les sujets publics de cette matière ne sont pas encore rassemblés ici.</p>')
+        return '<p>Les sujets publics de cette matière ne sont pas encore rassemblés ici.</p>'
     filtres = ('<div class="ann-tabs" role="group" aria-label="Filtrer par groupe">'
-               '<button type="button" data-g="all" aria-pressed="true">Tous les groupes</button>'
-               '<button type="button" data-g="1" aria-pressed="false">1er groupe</button>'
-               '<button type="button" data-g="2" aria-pressed="false">2e groupe</button>'
-               '<button type="button" data-g="r" aria-pressed="false">Remplacement</button></div>')
-    cartes = []
-    for s in entrees:
-        cartes.append(
-            f'<details class="ann-card" data-g="{s["groupe"]}"><summary><b>{s["annee"]}</b>'
-            f'<small class="ann-meta">{s["session"]}</small></summary>'
-            f'<div class="ann-docs"><p class="ann-note">{s["note"]}</p>'
-            f'<p><a href="{s["url"]}" rel="noopener">{s["lien"]}</a></p></div></details>')
-    return (filtres + '<p>Sujets publics du BFEM, avec leur source. Les documents ne sont pas recopiés : '
-            'chaque lien ouvre le PDF d’origine.</p>'
-            '<div class="ann-list">' + "".join(cartes) + '</div>')
+               '<button type="button" class="p-all" data-g="all" aria-pressed="true">Tous les groupes</button>'
+               '<button type="button" class="p-1" data-g="1" aria-pressed="false">1er groupe</button>'
+               '<button type="button" class="p-2" data-g="2" aria-pressed="false">2e groupe</button>'
+               '<button type="button" class="p-r" data-g="r" aria-pressed="false">Remplacement</button></div>')
+    return (f'<h2>Sujets et corrigés</h2>{filtres}<p class="hint">Choisissez une année.</p>'
+            '<div class="ann-grid">' + "".join(carte_annee(s) for s in entrees) + '</div>')
 
 
-def matiere_corps(slug, nom):
-    if slug == "deuxieme-langue":
-        annales = ('<p>Sujets de deuxième langue, par langue.</p><ul class="ann-list">'
-                   + "".join(f'<li class="ann-card"><b>{l}</b><small class="ann-meta">En préparation.</small></li>' for l in LANGUES)
-                   + '</ul>')
-    else:
-        annales = annales_html(slug)
+def onglets_sujet(annales):
     onglets = ('<div class="tabs" role="tablist">'
-               '<button class="tab on" role="tab" aria-selected="true" data-t="annales">📄 Annales du BFEM</button>'
-               '<button class="tab" role="tab" aria-selected="false" data-t="fiches">📚 Fiches de révision</button>'
-               '<button class="tab" role="tab" aria-selected="false" data-t="exercices">✏️ Exercices</button>'
+               '<button class="tab t-ann on" role="tab" aria-selected="true" data-t="annales">📄 Annales du Bac</button>'
+               '<button class="tab t-fic" role="tab" aria-selected="false" data-t="fiches">📚 Fiches de révision</button>'
+               '<button class="tab t-exo" role="tab" aria-selected="false" data-t="exercices">✏️ Exercices</button>'
                '</div>')
     panneaux = (
         '<section class="panel" data-p="annales">' + annales + '</section>'
@@ -141,22 +163,48 @@ def matiere_corps(slug, nom):
         'Les fiches de révision de cette matière arrivent bientôt.</p></section>'
         '<section class="panel" data-p="exercices" hidden><p><strong>En préparation.</strong> '
         'Les exercices corrigés de cette matière arrivent bientôt.</p></section>')
-    script = ('<script>(function(){'
-              'var b=document.querySelectorAll(".tab");'
-              'b.forEach(function(x){x.addEventListener("click",function(){'
-              'b.forEach(function(y){var on=y===x;y.classList.toggle("on",on);y.setAttribute("aria-selected",on)});'
-              'document.querySelectorAll(".panel").forEach(function(p){p.hidden=p.dataset.p!==x.dataset.t});'
-              '})});'
-              'var f=document.querySelectorAll(".ann-tabs button");'
-              'f.forEach(function(x){x.addEventListener("click",function(){'
-              'f.forEach(function(y){y.setAttribute("aria-pressed",y===x)});'
-              'var g=x.dataset.g;'
-              'document.querySelectorAll(".ann-card[data-g]").forEach(function(c){'
-              'c.hidden=!(g==="all"||(" "+c.dataset.g+" ").indexOf(" "+g+" ")>-1)})'
-              '})});'
-              '})();</script>')
-    return (f'<p class="crumb"><a href="../../../index.html">Accueil</a> › <a href="../">Troisième – BFEM</a> › {nom}</p>'
-            f'<h1>Troisième – BFEM · {nom}</h1>' + onglets + panneaux + script)
+    return onglets + panneaux
+
+
+SCRIPT = ('<script>(function(){'
+          'var b=document.querySelectorAll(".tab");'
+          'b.forEach(function(x){x.addEventListener("click",function(){'
+          'b.forEach(function(y){var on=y===x;y.classList.toggle("on",on);y.setAttribute("aria-selected",on)});'
+          'document.querySelectorAll(".panel").forEach(function(p){p.hidden=p.dataset.p!==x.dataset.t});'
+          '})});'
+          'var f=document.querySelectorAll(".ann-tabs button");'
+          'f.forEach(function(x){x.addEventListener("click",function(){'
+          'f.forEach(function(y){y.setAttribute("aria-pressed",y===x)});'
+          'var g=x.dataset.g;'
+          'document.querySelectorAll(".ann-card[data-g]").forEach(function(c){'
+          'c.hidden=!(g==="all"||(" "+c.dataset.g+" ").indexOf(" "+g+" ")>-1)})'
+          '})});'
+          'var l=document.querySelectorAll(".lang-tabs button");'
+          'l.forEach(function(x){x.addEventListener("click",function(){'
+          'l.forEach(function(y){y.setAttribute("aria-pressed",y===x)});'
+          'document.querySelectorAll(".lang-panel").forEach(function(p){p.hidden=p.dataset.l!==x.dataset.l})'
+          '})});'
+          '})();</script>')
+
+
+def matiere_corps(slug, nom):
+    retour = '<p><a class="back" href="../">← Matières du BFEM</a></p>'
+    entete_m = entete(f"Troisième – BFEM · {nom}", "Brevet de fin d’études moyennes · annales et exercices")
+    if slug == "deuxieme-langue":
+        boutons = "".join(
+            f'<button type="button" data-l="{l.lower()}" aria-pressed="{str(i == 0).lower()}">{l}</button>'
+            for i, l in enumerate(LANGUES))
+        blocs = "".join(
+            f'<section class="lang-panel" data-l="{l.lower()}"{"" if i == 0 else " hidden"}>'
+            + onglets_sujet('<p>Sujets de ' + l.lower() + ' : en cours de recherche.</p>')
+            + '</section>'
+            for i, l in enumerate(LANGUES))
+        corps = ('<main class="wrap">' + retour + '<h2>Langues</h2>'
+                 '<div class="lang-tabs" role="group" aria-label="Choisir la langue">' + boutons + '</div>'
+                 + blocs + '</main>')
+    else:
+        corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug)) + '</main>')
+    return entete_m + corps + SCRIPT
 
 
 def main():
