@@ -297,14 +297,14 @@ C12 = mkc(12, "Thèmes : phosphates, engrais, matières plastiques", "🌱", "#1
 
 CHIMIE = [C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12]
 
-# ---- Enrichissement référencé IGEN 2008 (Première S1/S2) ----
+# ---- Enrichissement référencé IGEN 2008 (Première S1 et S2) ----
 from .modele import fig
 _URL_CH = "https://joobpc.yolasite.com/resources/PROGRAMME_DE_SC_PHY/Progr%201%C3%A8re%20S.pdf"
 def _chsvg(label,body,h=205):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 {h}" role="img" aria-label="{label}"><rect width="360" height="{h}" rx="8" fill="#ffffff"/><g fill="#203044" font-family="Arial,sans-serif" font-size="12">{body}</g></svg>'
 def _chadd(c,n,pg,h,sections=(),reperes=(),retenir=(),exercices=(),exemples=(),methode=(),pieges=()):
-    c["source"]=f'Fiche non officielle, exercices originaux et données fictives. <a href="{_URL_CH}#page={pg[0]-99}">Programme national de sciences physiques, IGEN, août 2008, pp. {pg[0]}–{pg[1]}</a> (Première S1/S2). Les transformations chimiques sont étudiées comme bilans ou résultats fournis, non comme protocoles.'
-    c["sous"]=f"Fiche leçon · Première S1/S2 · Chimie {n} · {h} h"
+    c["source"]=f'Fiche non officielle, exercices originaux et données fictives. <a href="{_URL_CH}#page={pg[0]-99}">Programme national de sciences physiques, IGEN, août 2008, pp. {pg[0]}–{pg[1]}</a> (Première S1 et S2). Les transformations chimiques sont étudiées comme bilans ou résultats fournis, non comme protocoles.'
+    c["sous"]=f"Fiche leçon · Première S1 et S2 · Chimie {n} · {h} h"
     c["exo_anchor"]=True
     c["sections"]+=list(sections)
     c["formules"] += [[dt(a),hl(b)] for a,b in reperes]
@@ -483,3 +483,7 @@ exercices=[("Sur une étiquette fictive 10–20–10, le deuxième nombre corres
  ("Citer une ressource phosphatée connue du Sénégal et un enjeu environnemental lié aux plastiques.","Phosphates de Taïba ; collecte/gestion des déchets, dispersion dans les milieux ou recyclage selon les filières.")],
 pieges=["Confondre P₂O₅ équivalent et pourcentage de P élémentaire.","Présenter tous les plastiques comme automatiquement recyclables."])
 C12["source"]='Fiche non officielle, exercices originaux et données fictives. <a href="'+_URL_CH+'#page=3">Sommaire IGEN 2008, p. 102</a> (C12 : 2 h), <a href="'+_URL_CH+'#page=34">indications p. 133</a>. <a href="https://energie-mines.gouv.sn/potentialites-minieres/">Ministère : potentialités minières du Sénégal</a>.'
+
+from .premiere_pc_precision import enrichir as _precision_pc
+for _c in CHIMIE:
+    _precision_pc(_c)

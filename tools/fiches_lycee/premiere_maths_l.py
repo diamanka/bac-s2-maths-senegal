@@ -32,7 +32,7 @@ def mk(num, slug, titre, ico, color, retenir, formules, vocab, sections, exemple
     c1,c2=color
     exercices=[(e[3:-4] if e.startswith('<p>') and e.endswith('</p>') and e.count('<p>')==1 else e, a) for e,a in exercices]
     return dict(slug=slug, titre=titre, ico=ico, c1=c1,c2=c2,niveau='Première L',
-                sous=f'Fiche leçon · Première L1/L2 · Mathématiques · Chapitre {num}',
+                sous=f'Fiche leçon · Première L1 et L2 · Mathématiques · Chapitre {num}',
                 source=SRC+' Repère : '+ref+'.', retenir=retenir, formules=formules,
                 vocab=vocab, sections=sections, exemples=exemples, methode=methode,
                 pieges=pieges, exercices=exercices, exo_anchor=True)
