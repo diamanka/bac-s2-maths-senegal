@@ -2290,3 +2290,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 ### 24/12 16 h 00 — Langues avec symbole et couleurs propres ; mêmes cartes de matières en terminale
 - `tools/generer-lycee.py` : espagnol 💃, allemand 🥨, arabe 🕌, italien 🍕, portugais ⛵, russe 🪆, anglais 🎡, français 🗼, latin 🏛️, grec 🏺, chacun avec ses couleurs et motifs.
 - `mobile-fix.css` (injecté par la synchronisation, version ?v=2) : cartes colorées des listes de matières des séries de terminale (accueil Terminale – BAC inchangé).
+
+### 24/12 16 h 20 — Couleurs distinctes par matière, description propre à chaque matière (lycée + terminale)
+- Arabe vert/or, italien vert/rouge, portugais turquoise/jaune, économie ardoise ; motif par défaut sans « Hola » ; ligne descriptive par matière.

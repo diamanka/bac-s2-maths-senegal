@@ -214,11 +214,11 @@ SERIE_STYLE = {"s1": ("📐", "#1b5fc4", "#4aa3ff"), "s2": ("🧬", "#1e8449", "
 MATIERE_STYLE = {"maths": ("📐", "#1b5fc4", "#4aa3ff"), "physique": ("⚗️", "#4a3fb5", "#8d7df0"),
                  "svt": ("🧬", "#1e8449", "#58d68d"), "francais": ("🗼", "#3949ab", "#ec407a"),
                  "anglais": ("🎡", "#1b2a49", "#c0392b"), "histoire-geographie": ("🌍", "#b9770e", "#f5b041"),
-                 "philosophie": ("💭", "#6c3483", "#bb8fce"), "economie": ("📊", "#117a65", "#48c9b0"),
+                 "philosophie": ("💭", "#6c3483", "#bb8fce"), "economie": ("📊", "#455a64", "#78909c"),
                  "latin": ("🏛️", "#7e5109", "#d4ac0d"), "grec": ("🏺", "#1f618d", "#85c1e9"),
                  "espagnol": ("💃", "#c0392b", "#f4b400"), "allemand": ("🥨", "#212121", "#b71c1c"),
-                 "arabe": ("🕌", "#145a32", "#27ae60"), "italien": ("🍕", "#138d75", "#cd6155"),
-                 "portugais": ("⛵", "#0b7a75", "#f4a261"), "russe": ("🪆", "#1f3a93", "#c0392b")}
+                 "arabe": ("🕌", "#0b5345", "#d4ac0d"), "italien": ("🍕", "#2e7d32", "#e53935"),
+                 "portugais": ("⛵", "#006d77", "#ffb703"), "russe": ("🪆", "#1f3a93", "#c0392b")}
 DECO_MATIERE = {"maths": "∑  π  ∞\n∫ √x dx\nx² + y²", "physique": "F = m·a\nE = mc²\n⚛  λ  Ω",
                 "svt": "🧬  🌿\nADN · ARN\n🔬  🧫", "francais": "🗼  « »\nÀ la plume\n📚  ✒️",
                 "anglais": "🎡  ☕\nHello!\nA B C", "histoire-geographie": "🗺️  🌍\n1789 · 1960\n⏳  🧭",
@@ -226,10 +226,20 @@ DECO_MATIERE = {"maths": "∑  π  ∞\n∫ √x dx\nx² + y²", "physique": "F 
                 "latin": "SPQR\nVeni · Vidi\nA · Z", "grec": "α  β  γ\nΩ  Σ  π\nΦ  Δ",
                 "espagnol": "¡Hola!\n💃  🐂\nñ  ¿?", "allemand": "Hallo!\n🥨  🏰\nä  ö  ß", "arabe": "مرحبا\n🕌  ☪\nسلام",
                 "italien": "Ciao!\n🍕  🏛️\nà  è  ò", "portugais": "Olá!\n⛵  🌊\nã  ç  õ", "russe": "Привет!\n🪆  ❄️\nЖ  Я  Ю"}
-DECO_LANG = "Aa  Bb\nHola · Hallo\nمرحبا"
+DECO_LANG = "Aa  Bb\nHello\n✨"
 DECO_SERIE = {"s1": "∑  ∫  π\n⚛  E = mc²\nF = m·a", "s2": "🧬  ⚗️  🔬\nADN · pH\n∫  🌿",
               "l1": "« »  ✒️\nAa · Hola\n📖", "l2": "🌍  ⚖️  💭\n1789\n📈  %",
               "s": "∑  ∫  π\n⚛  🧬\nF = m·a", "l": "« »  ✒️\nAa · Hola\n📖  🌍"}
+DESC_MATIERE = {"maths": "Algèbre, analyse, géométrie et probabilités.", "physique": "Mécanique, électricité, optique et chimie.",
+                "svt": "Corps humain, génétique, écologie et géologie.", "francais": "Lecture, commentaire, dissertation et grammaire.",
+                "anglais": "Compréhension, expression écrite, grammaire et vocabulaire.",
+                "histoire-geographie": "Grandes périodes de l’histoire, cartes et territoires.",
+                "philosophie": "Notions, dissertations et explications de textes.",
+                "economie": "Production, échanges, monnaie et croissance.",
+                "latin": "Traduction, grammaire et civilisation romaine.", "grec": "Traduction, grammaire et civilisation grecque.",
+                "espagnol": "Compréhension, expression et civilisation hispanique.", "allemand": "Compréhension, expression et civilisation allemande.",
+                "arabe": "Lecture, grammaire, expression et littérature arabe.", "italien": "Compréhension, expression et civilisation italienne.",
+                "portugais": "Compréhension, expression et civilisation lusophone.", "russe": "Alphabet, grammaire, compréhension et expression."}
 LANG_STYLE = ("🗣️", "#0e6655", "#45b39d")
 
 
@@ -259,7 +269,7 @@ def main():
             def matiere(m):
                 em, c1, c2 = MATIERE_STYLE.get(m[0], LANG_STYLE)
                 n = len(CHAPITRES.get((nk, sk, m[0]), []))
-                info = f"{n} chapitres" if n else "Fiches et exercices · bientôt"
+                info = f"{n} chapitres" if n else DESC_MATIERE.get(m[0], "Fiches et exercices corrigés.")
                 return (f'<a class="serie mat" href="{m[0]}/" style="--c1:{c1};--c2:{c2}">'
                         f'<span class="deco" aria-hidden="true">{DECO_MATIERE.get(m[0], DECO_LANG)}</span>'
                         f'<span class="lt">{em}</span><b>{escape(m[1])}</b><small>{info}</small></a>')
