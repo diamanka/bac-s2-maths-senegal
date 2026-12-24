@@ -875,5 +875,154 @@ def make(d):
                 pieges=["Ne traduis pas mot à mot : repère la fonction de l’énoncé et le sens des structures.", "Dans une production, vérifie le sujet, le verbe, l’ordre des mots, les temps et le vocabulaire."],
                 exercices=[(f'<span lang="en">{escape(q)}</span>',f'<p lang="en">{escape(a)}</p>') for q,a in d["ex"]])
 
+# Phase 2 — enrichissements originaux. Les 65 exercices de DATA sont conservés.
+# Les exemples complémentaires ne sont ni des annales ni des extraits de manuels.
+ENRICH = {
+"jobs": {
+"title":"Career paths, employment and a sample CV",
+"body":"""<p lang="en">A fictional technical centre offers two routes: a repair apprenticeship and a short course in solar panel maintenance. Both involve practical work. A candidate who has completed the first course can apply for an apprenticeship, but completion does not guarantee employment. The centre asks applicants to provide evidence of their skills.</p>
+<p><b>Application form (fictional):</b></p><dl lang="en"><dt>Applicant</dt><dd>Aminata Ba (fictional)</dd><dt>Course requested</dt><dd>Repair apprenticeship</dd><dt>Availability</dt><dd>Weekdays after 3 pm</dd><dt>Training completed</dt><dd>Basic workshop safety</dd><dt>Reason for applying</dt><dd>To develop practical repair skills.</dd></dl>
+<p><b>Modèle de CV entièrement fictif</b></p><div lang="en" class="practice-card"><strong>Aminata Ba</strong><br>Contact: [fictional school contact]<br><b>Objective:</b> Repair apprenticeship<br><b>Education:</b> Première, fictional secondary school<br><b>Training:</b> Basic workshop safety<br><b>Skills:</b> Teamwork, keeping records, basic English<br><b>Activities:</b> School repair club<br><b>Availability:</b> Weekdays after 3 pm</div>
+<p>Un CV n'est ni une lettre ni un récit. Indique uniquement des qualifications réelles, avec dates exactes si connues ; évite d'exposer des informations privées dans un exercice en ligne.</p>""",
+"ex":[("What does the centre require besides course completion?","Evidence of the applicant's skills."),
+("Can we infer that every trainee will get a job? Justify.","No. Completion does not guarantee employment."),
+("Complete the form above for Aminata: requested course, availability and completed training.","Repair apprenticeship; weekdays after 3 pm; basic workshop safety."),
+("Write a CV with four headings for a fictional student who wants to train as an electrician.","Example: Objective: electrical training. Education: Première. Skills: teamwork and basic maths. Activities: science club. Use only fictional details here."),
+("Offer an interview time politely, and write a polite reply requesting clarification.","Example: Would you be available on Tuesday? — Thank you. Could you tell me what time the interview starts?")]
+},
+"leisure":{
+"title":"Sport, culture and entertainment",
+"body":"""<p lang="en">At a fictional school arts festival, the theatre performance starts at 4 pm, the football final at 5 pm and a free exhibition remains open until 7 pm. Issa wants to watch the match, but his friend prefers seeing the play. They decide to visit the exhibition together after the match and play have ended.</p><p><b>Agreeing and negotiating:</b> <span lang="en">I'd prefer to see the play. Shall we meet afterwards? That sounds good. I would rather not miss the final. Would you like me to save you a seat?</span> <i>Prefer X to Y</i> ; <i>would rather + base verb</i> ; <i>would like + to-infinitive</i>.</p>""",
+"ex":[("Which activity can the two friends do together later?","Visit the exhibition."),
+("What does 'remains open until 7 pm' imply?","They can still visit the exhibition before 7 pm."),
+("Complete: I'd rather ____ (see) the play; would you like ____ (join) me?","see; to join."),
+("Make an offer to someone attending the match, using Would you like…?","Example: Would you like me to save you a seat?"),
+("Compose an exchange of four turns: two different preferences, one compromise and an agreement.","Example: I'd prefer the match. — I'd rather see the play. — Shall we visit the exhibition afterwards? — That sounds good.")]
+},
+"economy":{
+"title":"Agriculture and sustainable development",
+"body":"""<p lang="en">A fictional village cooperative grows vegetables. During one season it harvests 100 baskets but loses 20 before sale. The following season it harvests 100 again and loses 10 after improving storage. The members can sell more produce without expanding the cultivated area. They still need to compare the cost of the new storage against any additional income.</p><p><b>Vocabulary:</b> harvest (récolte), storage (stockage), output (production), loss (perte), revenue (recette). <b>Economic distinction:</b> <span lang="en">Revenue is money received from sales; profit is revenue minus costs.</span> A reduction in losses is not proof of higher profit unless costs are known.</p><p><b>Expressing changes:</b> <span lang="en">Losses fell from 20 to 10 baskets, a decrease of 10 baskets, or 50%. The number sold rose from 80 to 90 baskets if all usable baskets were sold.</span></p>""",
+"chart":("Harvest losses",["Season 1","Season 2"],[20,10],20,"Baskets"),
+"ex":[("How many baskets remain usable in each season?","80 in season 1; 90 in season 2."),
+("Calculate the percentage reduction in losses, then state it in English.","(20 − 10) ÷ 20 × 100 = 50%. Losses fell by 50%."),
+("Why cannot we conclude that the cooperative made more profit?","The storage and other costs are not given; sales prices are also unknown."),
+("Rewrite using fewer: There were 20 lost baskets before and 10 afterwards.","There were fewer lost baskets afterwards than before."),
+("Write three sentences explaining how storage could support sustainable production.","Example: Better storage may reduce losses. The cooperative can use more of its harvest without increasing land use. However, it should compare costs and benefits before expanding the system.")]
+},
+"health-environment":{
+"title":"Well-being, accessibility and hygiene",
+"body":"""<p lang="en">A fictional youth centre wants its activities to be accessible to more pupils. The organisers check whether entrances are easy to use, provide written instructions as well as oral ones and ask participants for suggestions. During the sports day, they plan rest breaks, drinking water and clearly marked waste bins. They do not assume everyone has the same needs.</p><p><b>Inclusive language:</b> Ask what support is useful rather than guessing. <span lang="en">Could you tell us which adjustments would help? We need to make the entrance accessible. There is no need to disclose private medical information.</span> Les exemples travaillent le handicap, le bien-être et l'hygiène ; ils ne constituent pas des conseils médicaux.</p>""",
+"ex":[("Name two arrangements intended to improve accessibility.","Entrances that are easy to use; written as well as oral instructions."),
+("Why do the organisers ask for suggestions rather than assume the same needs?","Needs differ from person to person; that is implied by the last sentence."),
+("Distinguish necessity from lack of necessity: Pupils ____ disclose private medical information, but organisers ____ give clear instructions.","do not have to; need to / must."),
+("Rewrite politely: Tell me what support would help.","Could you tell me what support would help?"),
+("Write a four-line announcement explaining two inclusive arrangements and one hygiene measure.","Example: Instructions will be available in writing and orally. We will check the accessibility of entrances. Please use the marked waste bins. Contact the organisers if you need additional support.")]
+},
+"events-changes":{
+"title":"An historical document and its limits",
+"body":"""<p lang="en">After Senegal proclaimed its independence, a new constitution was adopted on 25 August 1960, according to a diplomatic letter from the Senegalese government preserved in the United Nations Treaty Series. On 28 September 1960, the United Nations General Assembly admitted Senegal as a member. These documents establish two specific historical milestones; they do not tell us everything about colonial rule, the independence movement or everyday life at the time.</p><p>Texte pédagogique reformulé à partir de <a href="https://treaties.un.org/doc/Publication/UNTS/Volume%20376/v376.pdf#page=95">UN Treaty Series, vol. 376, p. 81</a> et de la <a href="https://digitallibrary.un.org/record/206140?ln=en">résolution de l'Assemblée générale, 28 septembre 1960</a>. La date d'adhésion à l'ONU ne doit pas être confondue avec la date de célébration de l'indépendance.</p><p><b>Time and evidence:</b> <span lang="en">By the time Senegal joined the UN, a new constitution had been adopted. According to the letter… ; the document does not establish…</span></p>""",
+"graph":[["25 August 1960","New constitution"],["28 September 1960","UN membership"],["Historical inquiry","Other sources needed"]],
+"ex":[("Which happened first, the new constitution or UN membership?","The new constitution (25 August 1960)."),
+("Complete: By 28 September, a new constitution ____ (adopt).","had been adopted."),
+("Does the text establish how all Senegalese citizens experienced independence? Explain.","No. The documents establish institutional milestones, not everyone's daily experiences."),
+("Rewrite with according to: A diplomatic letter records the constitution date.","According to a diplomatic letter, the constitution was adopted on 25 August 1960."),
+("Write a three-sentence historical summary: two facts, then a limit.","Example: A new constitution was adopted on 25 August 1960. Senegal became a UN member on 28 September 1960. These records alone do not describe the whole independence movement.")]
+},
+"heritage":{
+"title":"Religious events, solidarity and respectful dialogue",
+"body":"""<p lang="en">In a fictional community, pupils from several religious and cultural backgrounds help at a volunteer event. Some participants mention celebrations that matter to their families, while others choose not to discuss personal beliefs. The group collects books for a community library and agrees that participation should not depend on sharing a particular belief. Each pupil is invited, but no one is required to disclose private convictions.</p><p><b>Language of respect:</b> <span lang="en">Some families celebrate differently. I respect that view, although my experience is different. We should avoid making assumptions. Everyone is welcome to take part.</span> Décris un fait particulier sans attribuer une pratique à toute une religion ou à toute une communauté.</p>""",
+"ex":[("What common goal does the group share?","Collecting books for a community library."),
+("What can we infer about participation and beliefs?","Participation is open regardless of religious or cultural background; sharing beliefs is not required."),
+("Replace the overgeneralisation: All families celebrate in the same way.","Different families may celebrate in different ways."),
+("Complete with although: I respect your view. My experience is different.","I respect your view, although my experience is different."),
+("Write a short report on a fictional act of solidarity, using one fact and one respectful observation.","Example: Twenty pupils collected books for a library. The participants had different backgrounds. They worked together without asking anyone to disclose personal beliefs.")]
+},
+"science-technology":{
+"title":"Invention, design and reliable information",
+"body":"""<p lang="en">A fictional science club develops a simple digital timetable that shows whether a school reading room is open. The first prototype uses coloured icons alone. Some users cannot distinguish the icons clearly, so the students add text labels and test the revised design with volunteers. The project shows how feedback can improve an invention.</p><p><b>Invention or discovery?</b> A discovery reveals something previously unknown; an invention is a newly devised tool, system or process. <span lang="en">The prototype was revised after users gave feedback. If the labels are clearer, fewer users may misinterpret the timetable.</span></p>""",
+"graph":[["Prototype","Coloured icons"],["Feedback","Some users confused"],["Revision","Add text labels"],["Test again","Compare results"]],
+"ex":[("What problem did users encounter?","Some could not distinguish the coloured icons clearly."),
+("Was the timetable a discovery or an invention? Justify.","An invention/design: students devised a new tool in the fictional situation."),
+("Use passive: The students added labels to the timetable.","Labels were added to the timetable by the students."),
+("Can the club claim that the revised design works for everyone before collecting feedback?","No; it needs to test the revised design and evaluate feedback."),
+("Explain the improvement process in four sentences with sequence markers.","Example: First, the students built a prototype. Next, they collected feedback. Then, they added labels. Finally, they tested the revised design.")]
+},
+"communication":{
+"title":"Advertisements, purpose and tone",
+"body":"""<p lang="en"><b>Message A (fictional advertisement):</b> Discover our exciting school festival! Join the workshops this Saturday. Places are limited, so register early.</p><p lang="en"><b>Message B (fictional notice):</b> The school festival takes place on Saturday from 9 am to 12 noon. Registration is required. Contact the school office for information.</p><p><b>Register and tone:</b> <span lang="en">Message A uses persuasive adjectives and an imperative to encourage action. Message B gives practical information in a neutral style.</span> Tone is how the writer sounds, purpose is what the writer wants to achieve, and register is the language level suitable for the situation.</p>""",
+"ex":[("Which message mainly persuades, and which mainly informs?","A mainly persuades; B mainly informs."),
+("Quote a phrase in Message A that creates urgency.","'Places are limited' or 'register early'."),
+("Which practical information in B is missing from A?","The exact time (9 am to 12 noon) or the school office contact."),
+("Rewrite A's invitation in a neutral formal register.","The school festival will take place on Saturday; participants are invited to register."),
+("Ask for clarification about opening hours and report the answer from B.","Example: Could you clarify the festival hours? — The notice says that it takes place from 9 am to noon.")]
+},
+"education":{
+"title":"Civics, peace and different ways of learning",
+"body":"""<p lang="en">A fictional school council discusses a disagreement about library rules. Instead of asking which group is louder, the representatives invite each group to explain its needs. They record proposals, look for a common solution and agree to review the rules after two weeks. In a separate class project, pupils compare knowledge gained through family storytelling, practical apprenticeship and formal schooling. They recognise that different ways of learning can complement one another.</p><p><b>Building an argument:</b> <span lang="en">In my view… ; one reason is… ; for example… ; on the other hand… ; therefore…</span> An effective argument gives reasons, recognises a different opinion, and proposes a realistic conclusion.</p>""",
+"ex":[("What two methods does the council use to resolve the disagreement?","Listening to both groups and seeking a shared solution; also recording proposals and reviewing rules."),
+("Why does it plan to review the rules after two weeks?","To find out whether the solution works and adjust it if necessary (inference)."),
+("Name two forms of learning mentioned besides formal schooling.","Family storytelling and practical apprenticeship."),
+("Use a relative clause to define a mediator.","Example: A mediator is someone who helps people discuss a disagreement."),
+("Write a six-sentence opinion paragraph on how a school can encourage peaceful dialogue.","Example: Schools should encourage respectful dialogue. Pupils can explain disagreements without insulting others. A council can listen to different views. Some decisions require compromise. The school should review its solutions. In this way, pupils can learn how to cooperate.")]
+},
+"noun-phrases":{
+"title":"Adverbs, pronoun reference and adjective order",
+"body":"""<p lang="en"><b>Adverb formation:</b> careful → carefully; happy → happily; easy → easily. Some forms are irregular: good → well; fast → fast; hard → hard. <i>Hardly</i> means almost not, not 'with effort'. Adjectives modify nouns; adverbs often modify verbs or adjectives.</p><p lang="en"><b>Pronoun reference:</b> 'Awa lent Mariama her book' is ambiguous. 'Awa lent her own book to Mariama' is clearer. <b>Adjective order:</b> opinion normally comes before size and colour: a beautiful small blue bag. The order can vary with emphasis.</p><p lang="en"><b>Prepositional phrases:</b> on the table; interested in science; responsible for the project; good at maths. Learn the expression as a unit.</p>""",
+"ex":[("Transform the adjective into an adverb: The pupil answers (careful).","carefully."),
+("Choose: She works (hard/hardly); she studies every evening.","hard."),
+("Rewrite to remove ambiguity: Awa lent Mariama her book. Awa owned it.","Awa lent her own book to Mariama."),
+("Put in typical order: blue / beautiful / small / a / bag.","a beautiful small blue bag."),
+("Complete the expressions: interested ___ science, good ___ maths, responsible ___ the project.","in; at; for.")]
+},
+"verb-forms":{
+"title":"Tense contrasts, progressive aspect and modals",
+"body":"""<p lang="en"><b>Present perfect / past simple:</b> I have lost my key (current result); I lost it yesterday (finished time). <b>Past progressive:</b> I was reading when the bell rang (background + event). <b>Past perfect:</b> I had read the report before the discussion began (earlier past).</p><p lang="en"><b>Future:</b> I am going to revise tonight (prior intention); I will help you (offer); the bus leaves at eight (scheduled departure). <b>Modal + perfect:</b> She might have forgotten (past possibility), he should have checked (past criticism/regret); context distinguishes certainty from speculation.</p>""",
+"graph":[["Earlier past","had finished"],["Past moment","discussion began"],["Now","report the sequence"]],
+"ex":[("Complete: While I ____ (read), the bell ____ (ring).","was reading; rang."),
+("Choose: I (have seen / saw) him yesterday.","saw."),
+("Make an immediate offer using will: your classmate needs help.","Example: I will help you."),
+("Express uncertainty about a past event: Perhaps she forgot the appointment.","She might have forgotten the appointment."),
+("Express past regret and rewrite as a type 3 conditional: I did not revise, so I failed.","I should have revised. If I had revised, I would have passed (hypothetical consequence in the exercise).")]
+},
+"sentence-communication":{
+"title":"Question tags, prepositions and practical exchanges",
+"body":"""<p lang="en"><b>Question tags:</b> a positive statement normally takes a negative tag: You know the answer, don't you? A negative statement takes a positive tag: He isn't here, is he? With <i>will</i>: She'll come, won't she? Intonation helps signal confirmation or a genuine question.</p><p lang="en"><b>Clarifying:</b> What do you mean by…? Could you repeat that, please? <b>Offering:</b> Shall I help you? <b>Asking advice:</b> What would you recommend? <b>Making a decision:</b> Let's choose the earlier option because…</p><p lang="en"><b>Prepositions:</b> at 8 am; on Monday; in January; depend on; apologise for; agree with a person / on a plan. Coordinators link equal clauses (and, but, or); subordinators introduce a dependent clause (because, although, if).</p>""",
+"ex":[("Add question tags: You enjoy English, ____? She isn't late, ____?","don't you; is she."),
+("Complete: We agreed ____ the plan and apologised ____ the delay.","on; for."),
+("Link the clauses with a coordinating conjunction: I wanted to attend. I was busy.","I wanted to attend, but I was busy."),
+("Use a polite clarification question after hearing an unfamiliar word.","Example: Could you explain what that word means, please?"),
+("Write a dialogue including an offer, a request for advice and a decision.","Example: Shall I help you choose? — What would you recommend? — The earlier session is less crowded. — Let's choose that one.")]
+},
+"four-skills":{
+"title":"Listening, connected speech, notes and visual information",
+"body":"""<p><b>Phonology (exemples textuels, usage britannique de référence, variations d'accent possibles).</b> <span lang="en">Long and short vowel contrast: ship /ʃɪp/ vs sheep /ʃiːp/. Diphthongs: day /deɪ/, time /taɪm/. Consonant clusters: school /skuːl/, street /striːt/. Weak forms in connected speech: to often /tə/, and often /ən(d)/ when unstressed; the full form may return with emphasis. The schwa /ə/ is frequent in unstressed syllables, e.g. the first syllable in about /əˈbaʊt/. In 'an apple', the final consonant of an can link to the next vowel. In rapid speech some speakers omit sounds (elision) or adapt a consonant to a neighbouring sound (assimilation); these are listening features, not rules to force.</span></p>
+<p><b>Stress and intonation:</b> <span lang="en">I wanted the BLUE bag (not the red one) vs I WANTED the blue bag (I did not necessarily buy it). Mark thought groups with / and practise pauses: After the meeting / we went home. Yes/no questions often rise and wh-questions often fall, but attitude and context can change the pattern.</span> Lis ces phrases avec un partenaire. Les majuscules représentent l'accent de phrase ; aucun audio n'est fourni.</p>
+<p lang="en"><b>Original listening/reading task:</b> On Tuesday, a club received 15 books; on Wednesday it received 25; on Thursday it received 10. The organiser said the club would sort the books on Friday. A volunteer said, 'That's quite a lot!' The listener must use tone and context to decide whether this is surprise, praise or another attitude.</p><p><b>Note-taking:</b> ne copie pas tout. Note les jours, quantités, action à venir ; vérifie les chiffres. Transforme ces notes en tableau ou en diagramme ; le tableau des données ne prouve pas quelle journée fut la plus efficace.</p>""",
+"graph":[["I wanted the BLUE bag","Focus: colour"],["I WANTED the blue bag","Focus: intention"],["Context and tone","Interpret attitude"]],
+"ex":[("Without looking, after a partner reads the new text aloud, list the days and the corresponding number of books.","Tuesday 15; Wednesday 25; Thursday 10."),
+("Create a table from the listening passage and calculate the total.","Tuesday | 15; Wednesday | 25; Thursday | 10; total 50 books."),
+("Identify the weak vowel in unstressed to /tə/ and the diphthong in day /deɪ/.","/ə/ (schwa); /eɪ/."),
+("Say 'I wanted the blue bag' with stress on BLUE, then on WANTED. What changes?","BLUE contrasts colour; WANTED stresses intention, possibly contrasting it with obtaining the bag. Practise with a partner."),
+("Can we decide the volunteer's exact attitude from the sentence alone? Give a two-sentence explanation.","No. 'That's quite a lot!' may express surprise, praise or another attitude; pitch, emphasis and context help the listener interpret it.")]
+}
+}
+
+# Enrich the original generator without modifying original exercise wording.
+_make_base = make
+def make(d):
+    page = _make_base(d)
+    ext = ENRICH[d["id"]]
+    addition = '<div class="practice-extension">'+ext["body"]+'</div>'
+    if "chart" in ext:
+        addition += fig(bar_chart(*ext["chart"]), "Données fictives : compare les valeurs et vérifie leur unité.")
+    if "graph" in ext:
+        addition += fig(scheme(ext["graph"]), "Repères complémentaires pour comprendre le texte et les expressions.")
+    page["sections"].append((ext["title"], addition))
+    page["exercices"].extend((f'<span lang="en">{escape(q)}</span>',f'<p lang="en">{escape(a)}</p>') for q,a in ext["ex"])
+    page["sous"] = page["sous"].replace("5 exercices corrigés", f'{len(page["exercices"])} exercices corrigés')
+    page["extra_css"] += ".practice-card{padding:12px;border:1px solid #9bb9d2;border-radius:10px;overflow-wrap:anywhere;line-height:1.75}.practice-extension dt{font-weight:700}.practice-extension dd{margin:0 0 .45rem .8rem}.practice-extension a{overflow-wrap:anywhere}:root[data-theme='dark'] .practice-extension a{color:#bccdff}"
+    page["source"] += " Compléments de compétences, fonctions et phonologie : CNA p.20–22. Fiches enrichies, dix activités originales corrigées chacune."
+    return page
+
 ANG_L = [make(d) for d in DATA if "L" in d["stream"]]
 ANG_S = [make(d) for d in DATA if "S" in d["stream"]]
