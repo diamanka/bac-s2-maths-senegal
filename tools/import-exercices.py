@@ -39,6 +39,13 @@ h1,h2,h3{line-height:1.2}h1,h2{font-family:Georgia,serif}h1{font-size:clamp(1.85
 .jump{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0}.jump a{border:1px solid var(--line);border-radius:.5rem;padding:.35rem .75rem;background:var(--card)}
 .unit{margin:1rem 0 1.6rem;padding:1rem 1.2rem;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:.5rem;overflow-wrap:break-word;scroll-margin-top:1rem}
 .unit h3{margin:.25rem 0 .75rem}.chapters{padding-left:1.4rem}.chapters li{margin:.65rem 0}.chapters small{color:var(--muted);display:inline-block;margin-left:.35rem}
+/* Liste des chapitres d'exercices : mêmes cartes colorées que les fiches */
+.chapters{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;counter-reset:ch}
+.chapters li{margin:0;counter-increment:ch;border-radius:16px;padding:14px 16px;color:#fff;background:linear-gradient(135deg,var(--c1,#1b5fc4),var(--c2,#4aa3ff));box-shadow:0 2px 6px rgba(20,30,60,.15);overflow-wrap:anywhere}
+.chapters li:nth-child(6n+2){--c1:#1e8449;--c2:#58d68d}.chapters li:nth-child(6n+3){--c1:#16a085;--c2:#48c9b0}.chapters li:nth-child(6n+4){--c1:#8e44ad;--c2:#c39bd3}.chapters li:nth-child(6n+5){--c1:#d35400;--c2:#f5b041}.chapters li:nth-child(6n+6){--c1:#7d3c98;--c2:#d7bde2}
+.chapters li::before{content:counter(ch);display:block;font:700 1.5rem ui-monospace,monospace}
+.chapters li a{display:block;color:#fff;font-weight:700;text-decoration:none;margin-top:4px}.chapters li a:hover{text-decoration:underline}
+.chapters li small{display:block;margin:2px 0 0;color:#fff;opacity:.9}
 details{background:var(--correct);border:1px solid var(--line);border-radius:.5rem;margin-top:1rem}summary{cursor:pointer;padding:.7rem 1rem;color:var(--accent);font-weight:700}details>div{padding:0 1rem .5rem}.content{overflow-x:auto}table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:.35em}blockquote{border-left:2px solid var(--line);margin-inline:0;padding-inline:1rem}
 '''
 MATH = '''<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\\\(','\\\\)']]}};</script>

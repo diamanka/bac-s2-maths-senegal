@@ -224,8 +224,10 @@ def main():
                         f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
                         f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Fiche · {T} {sl} · bientôt</small></span></li>'
                         for i, c in enumerate(chs)) + '</ul>'
-                    exos = ('<div class="intro"><b>Exercices corrigés par chapitre</b><br>Dans le même ordre que les fiches.</div><ul>' + "".join(
-                        f'<li><b>Chapitre {i + 1} : {escape(c)}</b><small>Exercices bientôt</small></li>'
+                    exos = ('<div class="intro"><b>Exercices corrigés par chapitre</b><br>Dans le même ordre que les fiches.</div>'
+                            '<ul class="cards-fiches">' + "".join(
+                        f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
+                        f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>'
                         for i, c in enumerate(chs)) + '</ul>')
                 else:
                     fiches = ('<div class="soon"><p><strong>En préparation.</strong> '
