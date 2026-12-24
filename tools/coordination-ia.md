@@ -2430,3 +2430,10 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 - Fiches : `tools/fiches_lycee/premiere_geo_a.py` (leçons 1 à 11) et `premiere_geo_b.py` (leçons 12 à 23) ; schémas `schemas_geo.py` (transition démographique, pyramide des âges, niveaux d'intégration). S1 dans `fiches/premiere-s1-geographie/` (23), copie dans `fiches/premiere-s2-geographie/` (23).
 - Contrôle : formules KaTeX valides (7 343, 0 erreur), rendu 390 px propre sur 3 pages.
 - À faire : fiches SVT à réécrire en version détaillée ; histoire après confirmation.
+
+### 24 décembre 2026 — Claude pour Ousmane, 15 h 45 (Paris) : histoire de Première S1 et S2
+- Liste d'histoire : les 8 chapitres fournis par Ousmane (confirmée à la voix : aucun programme sénégalais de Première trouvé en ligne).
+- Fiches : `tools/fiches_lycee/premiere_hist_a.py` (chapitres 1 à 4) et `premiere_hist_b.py` (chapitres 5 à 8). Schémas : `schemas_hist.py` (frises 1914-1918 et 1939-1945, chaîne de la crise de 1929, règles de Berlin).
+- Histoire et géographie sont regroupées dans un même dossier : `fiches/premiere-s1-histoire-geographie/` et `fiches/premiere-s2-histoire-geographie/` (31 fiches chacun : 8 histoire, 23 géographie). Les anciens dossiers `premiere-s1-geographie` et `premiere-s2-geographie` sont supprimés.
+- Contrôle : formules KaTeX valides (7 343, 0 erreur), rendu 390 px propre.
+- Reste : SVT, physique-chimie et mathématiques à élargir au même niveau de détail ; listes des autres matières à recevoir.

@@ -68,9 +68,21 @@ SG.ajouter(_gpar["geo-03"], SG.transition(), "Les quatre phases de la transition
 SG.ajouter(_gpar["geo-06"], SG.pyramide(), "Exemple de pyramide des âges de type progressif (schéma simplifié).", sec=0)
 SG.ajouter(_gpar["geo-23"], SG.integration(), "Les étapes de l’intégration économique, du libre-échange à l’union économique et monétaire.", sec=0)
 GEO_S2 = _copy.deepcopy(GEO_ALL)
+# Histoire de Première (liste fournie par Ousmane, 8 chapitres) : S1 et S2, même liste.
+from fiches_lycee.premiere_hist_a import H_A
+from fiches_lycee.premiere_hist_b import H_B
+from fiches_lycee import schemas_hist as SH
+HIST_ALL = H_A + H_B
+_hpar = {c["slug"]: c for c in HIST_ALL}
+SH.ajouter(_hpar["hist-03"], SH.regles("Les règles de la conférence de Berlin", ["Liberté de commerce dans le bassin du Congo", "Libre navigation sur le Congo et le Niger", "Occupation effective pour être reconnu"]), "Les principes adoptés à Berlin en 1884-1885 (schéma simplifié).", sec=1)
+SH.ajouter(_hpar["hist-05"], SH.frise("1914-1918 : chronologie de la Première Guerre mondiale", [("1914","Sarajevo"),("1916","Verdun, la Somme"),("1917","États-Unis entrent"),("1918","Armistice")]), "Les grandes dates de la guerre (schéma simplifié).", sec=1)
+SH.ajouter(_hist06 := _hpar["hist-06"], SH.chaine("La chaîne de la crise de 1929", ["Krach boursier", "Faillites bancaires", "Baisse de la consommation", "Chômage", "Protectionnisme"]), "Enchaînement des causes et conséquences de la crise (schéma simplifié).", sec=0)
+SH.ajouter(_hpar["hist-08"], SH.frise("1939-1945 : chronologie de la Seconde Guerre mondiale", [("1939","Pologne"),("1940","Défaite française"),("1941","Pearl Harbor"),("1944","Normandie"),("1945","Fin en Europe")]), "Les grandes dates de la guerre (schéma simplifié).", sec=1)
+HG_S1 = HIST_ALL + GEO_ALL
+HG_S2 = _copy.deepcopy(HIST_ALL) + GEO_S2
 LOTS = {
-    ("premiere", "s1", "histoire-geographie"): ("premiere-s1-geographie", GEO_ALL),
-    ("premiere", "s2", "histoire-geographie"): ("premiere-s2-geographie", GEO_S2),
+    ("premiere", "s1", "histoire-geographie"): ("premiere-s1-histoire-geographie", HG_S1),
+    ("premiere", "s2", "histoire-geographie"): ("premiere-s2-histoire-geographie", HG_S2),
     ("premiere", "s1", "svt"): ("premiere-s1-svt", SVT_ALL),
     ("premiere", "s2", "svt"): ("premiere-s2-svt", PC_SVT_S2),
     ("premiere", "s1", "maths"): ("premiere-s1", CHAPS_S1),
