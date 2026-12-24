@@ -8,6 +8,7 @@ from html import escape
 from .modele import fig
 from .premiere_geo_a import L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11
 from .premiere_geo_b import GEO_B
+from .premiere_geo_detail import enrichir as approfondir
 
 SRC = ('Commission nationale d’histoire et de géographie, septembre 2004 ; programme publié par l’Office du Baccalauréat, '
        '<a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Geographie_Tle.pdf#page=33">Première, PDF p. 33–34</a>. '
@@ -228,4 +229,4 @@ for number, (base, (label, prompt, answer)) in enumerate(zip([L1,L2,L3,L4,L5,L6,
         c["exercices"][-1]=(c["exercices"][-1][0],c["exercices"][-1][1]+compare())
     if number==22:
         c["exercices"][-1]=(c["exercices"][-1][0],c["exercices"][-1][1]+balances())
-    GEO_L.append(c)
+    GEO_L.append(approfondir(c,number))
