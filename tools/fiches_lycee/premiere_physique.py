@@ -291,7 +291,7 @@ P11 = mkp(11, "Étude expérimentale des lentilles minces", "🔍", "#117a65", "
 
 PHYSIQUE = [P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11]
 
-# ---- Enrichissement conforme au référentiel IGEN 2008 (Première S1/S2) ----
+# ---- Enrichissement conforme au référentiel IGEN 2008 (Première S1 et S2) ----
 from .modele import fig
 _URL_S = "https://joobpc.yolasite.com/resources/PROGRAMME_DE_SC_PHY/Progr%201%C3%A8re%20S.pdf"
 def _m(s):
@@ -299,8 +299,8 @@ def _m(s):
 def _svg(label,body,h=205):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 {h}" role="img" aria-label="{label}"><rect width="360" height="{h}" rx="8" fill="#fff"/><g font-family="Arial,sans-serif" font-size="12" fill="#203044">{body}</g></svg>'
 def _add(c,n,pg,h,sections=(),reperes=(),retenir=(),exercices=(),exemples=(),methode=(),pieges=()):
-    c["source"]=f'Fiche non officielle, exercices originaux et données fictives. <a href="{_URL_S}#page={pg[0]-99}">Programme national de sciences physiques, IGEN, août 2008, pp. {pg[0]}–{pg[1]}</a> (Première S1/S2).'
-    c["sous"]=f"Fiche leçon · Première S1/S2 · Physique {n} · {h} h"
+    c["source"]=f'Fiche non officielle, exercices originaux et données fictives. <a href="{_URL_S}#page={pg[0]-99}">Programme national de sciences physiques, IGEN, août 2008, pp. {pg[0]}–{pg[1]}</a> (Première S1 et S2).'
+    c["sous"]=f"Fiche leçon · Première S1 et S2 · Physique {n} · {h} h"
     c["exo_anchor"]=True
     c["sections"]+=list(sections)
     c["formules"] += [[dt(a),hl(b)] for a,b in reperes]
@@ -472,3 +472,7 @@ exercices=[("Une lentille de f′=−20 cm : vergence ?","−20 cm=−0,20 m ; V
  ("Quel type de verre corrige généralement la myopie ?","<b>Divergent</b> ; la correction effective est déterminée par un professionnel de santé.")],
 pieges=["Déduire une image projetable de toute solution de la conjugaison."])
 P11["sections"][0]=("Construction et propriétés","<p>Le rayon passant par le centre optique n’est pas dévié pour une lentille mince. Pour une convergente, le rayon incident parallèle à l’axe ressort en passant par F′ ; pour une divergente, son prolongement arrière passe par F′.</p>")
+
+from .premiere_pc_precision import enrichir as _precision_pc
+for _c in PHYSIQUE:
+    _precision_pc(_c)
