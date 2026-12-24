@@ -40,7 +40,11 @@ MATIERES = [
     ("francais", "Français", "📖", "b03a2e", "e67e73", "lecture · grammaire · dictée", "Lecture, grammaire, production écrite et dictée."),
     ("anglais", "Anglais", "🇬🇧", "7d3c98", "bb8fce", "grammar · vocabulary", "Compréhension, expression écrite, grammaire et vocabulaire."),
     ("histoire-geographie", "Histoire-Géographie", "🌍", "b9770e", "f5b041", "histoire · cartes · territoires", "Grandes périodes de l’histoire, cartes et territoires."),
-    ("deuxieme-langue", "Deuxième langue", "🗣️", "117a65", "48c9b0", "allemand · espagnol · italien", "Allemand, espagnol, italien, portugais, russe. Parcours sans physique-chimie."),
+    ("allemand", "Allemand", "🇩🇪", "117a65", "48c9b0", "Deutsch · Sprache", "Deuxième langue vivante : allemand."),
+    ("espagnol", "Espagnol", "🇪🇸", "117a65", "48c9b0", "español · idioma", "Deuxième langue vivante : espagnol."),
+    ("italien", "Italien", "🇮🇹", "117a65", "48c9b0", "italiano · lingua", "Deuxième langue vivante : italien."),
+    ("portugais", "Portugais", "🇵🇹", "117a65", "48c9b0", "português · língua", "Deuxième langue vivante : portugais."),
+    ("russe", "Russe", "🇷🇺", "117a65", "48c9b0", "русский · язык", "Deuxième langue vivante : russe."),
 ]
 
 LANGUES = ["Allemand", "Espagnol", "Italien", "Portugais", "Russe"]
@@ -190,19 +194,7 @@ SCRIPT = ('<script>(function(){'
 def matiere_corps(slug, nom):
     retour = '<p><a class="back" href="../">← Matières du BFEM</a></p>'
     entete_m = entete(f"Troisième – BFEM · {nom}", "Brevet de fin d’études moyennes · annales et exercices")
-    if slug == "deuxieme-langue":
-        boutons = "".join(
-            f'<button type="button" data-l="{l.lower()}" aria-pressed="{str(i == 0).lower()}">{l}</button>'
-            for i, l in enumerate(LANGUES))
-        blocs = "".join(
-            f'<section class="lang-panel" data-l="{l.lower()}"{"" if i == 0 else " hidden"}>'
-            + onglets_sujet('<p>Sujets de ' + l.lower() + ' : en cours de recherche.</p>')
-            + '</section>'
-            for i, l in enumerate(LANGUES))
-        corps = ('<main class="wrap">' + retour + '<h2>Langues</h2>'
-                 '<div class="lang-tabs" role="group" aria-label="Choisir la langue">' + boutons + '</div>'
-                 + blocs + '</main>')
-    else:
+    if True:
         corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug)) + '</main>')
     return entete_m + corps + SCRIPT
 
