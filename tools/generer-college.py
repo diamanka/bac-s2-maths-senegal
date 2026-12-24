@@ -37,14 +37,14 @@ MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
     ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "8d7df0", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
     ("svt", "SVT", "🧬", "1e8449", "58d68d", "🧬 🌿 ADN · ARN 🔬", "Corps humain, génétique, écologie et géologie."),
-    ("francais", "Français", "📖", "b03a2e", "e67e73", "lecture · grammaire · dictée", "Lecture, grammaire, production écrite et dictée."),
-    ("anglais", "Anglais", "🇬🇧", "7d3c98", "bb8fce", "grammar · vocabulary", "Compréhension, expression écrite, grammaire et vocabulaire."),
+    ("francais", "Français", "📖", "3949ab", "ec407a", "lecture · grammaire · dictée", "Lecture, grammaire, production écrite et dictée."),
+    ("anglais", "Anglais", "🇬🇧", "1b2a49", "c0392b", "grammar · vocabulary", "Compréhension, expression écrite, grammaire et vocabulaire."),
     ("histoire-geographie", "Histoire-Géographie", "🌍", "b9770e", "f5b041", "histoire · cartes · territoires", "Grandes périodes de l’histoire, cartes et territoires."),
-    ("allemand", "Allemand", "🇩🇪", "117a65", "48c9b0", "Deutsch · Sprache", "Deuxième langue vivante : allemand."),
-    ("espagnol", "Espagnol", "🇪🇸", "117a65", "48c9b0", "español · idioma", "Deuxième langue vivante : espagnol."),
-    ("italien", "Italien", "🇮🇹", "117a65", "48c9b0", "italiano · lingua", "Deuxième langue vivante : italien."),
-    ("portugais", "Portugais", "🇵🇹", "117a65", "48c9b0", "português · língua", "Deuxième langue vivante : portugais."),
-    ("russe", "Russe", "🇷🇺", "117a65", "48c9b0", "русский · язык", "Deuxième langue vivante : russe."),
+    ("allemand", "Allemand", "🇩🇪", "212121", "b71c1c", "Deutsch · Sprache", "Deuxième langue vivante : allemand."),
+    ("espagnol", "Espagnol", "🇪🇸", "c0392b", "f4b400", "español · idioma", "Deuxième langue vivante : espagnol."),
+    ("italien", "Italien", "🇮🇹", "2e7d32", "e53935", "italiano · lingua", "Deuxième langue vivante : italien."),
+    ("portugais", "Portugais", "🇵🇹", "006d77", "ffb703", "português · língua", "Deuxième langue vivante : portugais."),
+    ("russe", "Russe", "🇷🇺", "1f3a93", "c0392b", "русский · язык", "Deuxième langue vivante : russe."),
 ]
 
 LANGUES = ["Allemand", "Espagnol", "Italien", "Portugais", "Russe"]
