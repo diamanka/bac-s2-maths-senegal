@@ -72,13 +72,13 @@ from fiches_lycee.premiere_maths_l_v2 import MATHS_L
 from fiches_lycee.premiere_italien_v2 import ITA_L, ITA_S
 from fiches_lycee.premiere_allemand_v2 import ALL_L, ALL_S
 from fiches_lycee.premiere_portugais_v2 import POR_L, POR_S
-from fiches_lycee.premiere_russe import RUSSE
+from fiches_lycee.premiere_russe_v2 import RUSSE
 from fiches_lycee.premiere_russe_s2 import RUSSE_S2
-from fiches_lycee.premiere_philosophie import PHILO_INIT_L
+from fiches_lycee.premiere_philosophie_v2 import PHILO_INIT_L
 from fiches_lycee.premiere_physique_l2_v2 import PC_L2
 from fiches_lycee.premiere_svt_l2_v2 import SVT_L2
-from fiches_lycee.premiere_arabe import ARABE_L
-from fiches_lycee.premiere_classiques import LATIN_L1, GREC_L1A
+from fiches_lycee.premiere_arabe_v2 import ARABE_L
+from fiches_lycee.premiere_classiques_v2 import LATIN_L1, GREC_L1A
 
 LOTS = {
     ("premiere", "s2", "portugais"): ("premiere-s2-portugais", _copy.deepcopy(POR_S)),
