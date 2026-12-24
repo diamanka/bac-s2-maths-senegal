@@ -2513,3 +2513,5 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 - Claude (24 déc. 2026, 17 h 30) : Troisième BFEM. Page d'accueil avec une seule liste des matières (maths, physique-chimie, SVT, français, anglais, histoire-géographie, deuxième langue), pages par matière. Maths et SVT : sujets publics liés à leur source (UCAD, AUF), jamais recopiés ; correction 2015 marquée non officielle. Autres matières : en préparation. Générateur : tools/generer-college.py. sw.js bac-s2-v700.
 
 - Claude (24 déc. 2026, 17 h 33) : BFEM, chaque matière a trois onglets comme le bac : Énoncés, Fiches de révision, Exercices. Énoncés : sujets publics liés à leur source ; Fiches et Exercices : en préparation. Une seule liste de matières (physique-chimie et deuxième langue inclus). sw.js bac-s2-v701.
+
+- Claude (24 déc. 2026, 17 h 45) : BFEM sur le même chemin que le bac : liste des matières identique à la seconde/terminale, puis matière avec trois onglets (Annales du BFEM avec filtres par groupe et années décroissantes, Fiches de révision, Exercices). Sujets liés à leur source. sw.js bac-s2-v702.
