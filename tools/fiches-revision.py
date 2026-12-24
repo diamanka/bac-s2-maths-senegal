@@ -247,6 +247,9 @@ BANQUES_EXERCICES={}
 # Méthodes du sujet commun HG L-S 2026 ; S2A attestée, pas S1A.
 for _s in ('s1','s2','l1','l2','la','s2a','s1a-s2a','s4','s5','s4-s5'):
     BANQUES_EXERCICES[_s,'histoire-geographie']=_LIT['histoire-geographie']+['geo-methodes-donnees']
+# Deux compétences de l’anglais LV1 2025/2026, uniquement en L’1/L2.
+for _s in ('l1','l2'):
+    BANQUES_EXERCICES[_s,'anglais']=_LIT['anglais']+['anglais-lv1-references-derivation']
 for _s in ('s1','s2','l1','l2'):
     BANQUES_EXERCICES[_s,'francais']=_LIT['francais']+['francais-commentaire-suivi']
 for _s in ('s3','s1a','s1a-s2a'):
