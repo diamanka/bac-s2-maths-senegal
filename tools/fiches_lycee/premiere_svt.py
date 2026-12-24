@@ -22,21 +22,31 @@ SVT1 = mks(1, "Organisation structurale et ultrastructurale de la cellule", "�
     retenir=[
         "La cellule est l’unité structurale et fonctionnelle du vivant.",
         "Une cellule procaryote n’a pas de noyau délimité (bactéries) ; une cellule eucaryote en a un (animaux, végétaux, champignons).",
-        "La cellule végétale possède en plus une paroi, des chloroplastes et une grande vacuole ; la cellule animale n’a ni paroi ni chloroplaste.",
+        "Les cellules végétales et animales sont eucaryotes. Une cellule de feuille chlorophyllienne possède généralement une paroi, des chloroplastes et une grande vacuole ; une cellule animale typique n’a ni paroi cellulosique ni chloroplaste.",
     ],
-    formules=[[dt("Idée clé"), hl("Cellule végétale = cellule animale + paroi + chloroplastes + grande vacuole")]],
+    formules=[[dt("Idée clé"), hl("Les cellules animales et végétales partagent membrane, cytoplasme, noyau et nombreux organites ; la paroi et les chloroplastes caractérisent les cellules végétales chlorophylliennes.")]],
     vocab=["<b>Ultrastructure</b> : structure visible au microscope électronique.", "<b>Membrane plasmique</b> : enveloppe qui sépare la cellule de son milieu.", "<b>Cytoplasme</b> : ensemble du contenu de la cellule hors noyau."],
     sections=[
         ("Cellule eucaryote", "<p>Le noyau contient l’ADN. Le cytoplasme abrite les organites : mitochondries (respiration), réticulum endoplasmique et appareil de Golgi (fabrication et tri des protéines), ribosomes (synthèse des protéines).</p>"),
-        ("Procaryotes et eucaryotes", "<p>Chez les procaryotes, l’ADN est libre dans le cytoplasme et il n’y a pas d’organites entourés de membrane. Cette différence distingue les deux grands types de cellules.</p>"),
+        ("Procaryotes et eucaryotes", "<p>Chez une bactérie typique, l’ADN est regroupé dans une région appelée nucléoïde, sans enveloppe nucléaire ; elle possède des ribosomes mais pas les organites membranaires typiques des eucaryotes. La paroi bactérienne, lorsqu’elle existe, diffère de la paroi végétale.</p>"),
     ],
-    exemples=[("Exemple : comparer deux cellules", "<p>Une cellule de feuille possède des chloroplastes : elle réalise la photosynthèse. Une cellule musculaire ne possède pas de chloroplastes, mais beaucoup de mitochondries pour fournir l’énergie nécessaire à la contraction.</p>")],
-    methode=["Repérer si la cellule a un noyau délimité.", "Chercher les structures propres aux végétaux (paroi, chloroplastes, vacuole).", "Relier chaque organite à sa fonction."],
+    exemples=[("Exemple : comparer deux cellules", "<p>Une cellule de feuille chlorophyllienne possède des chloroplastes : elle peut réaliser la photosynthèse. Une cellule musculaire ne possède pas de chloroplastes, mais beaucoup de mitochondries pour fournir l’énergie nécessaire à la contraction.</p>")],
+    methode=["Repérer si la cellule a un noyau délimité.", "Rechercher une paroi cellulosique et, dans une cellule chlorophyllienne, des chloroplastes et une grande vacuole ; aucune structure isolée ne suffit toujours à identifier une cellule.", "Relier chaque organite à sa fonction."],
     pieges=["Confondre paroi (végétaux) et membrane plasmique (tous).", "Dire qu’une bactérie a un noyau."],
     exercices=[
-        ("Citer trois organites présents dans une cellule végétale et absents d’une cellule animale.", "La paroi, les chloroplastes et la grande vacuole."),
+        ("Citer trois structures caractéristiques d’une cellule de feuille chlorophyllienne par comparaison avec une cellule animale typique.", "La paroi cellulosique (qui n’est pas un organite), les chloroplastes et la grande vacuole centrale. Toutes les cellules végétales ne sont pas chlorophylliennes."),
         ("Quelle est la différence essentielle entre une bactérie et une cellule animale ?", "La bactérie est procaryote : son ADN n’est pas dans un noyau délimité."),
+        ("Une micrographie montre une membrane plasmique, un noyau et des mitochondries. Peut-on affirmer que la cellule est animale ?", "Non. Ces éléments sont aussi présents dans de nombreuses cellules végétales eucaryotes. Il faut d’autres indices : paroi, chloroplastes, vacuole, contexte du tissu."),
+        ("Dans un modèle où une cellule animale mesure 20 µm et une bactérie 2 µm, calcule le rapport de leurs tailles. Ce rapport permet-il d'identifier à lui seul ces cellules ?", "20 ÷ 2 = 10. La cellule animale du modèle est dix fois plus grande ; la taille seule ne suffit pas, et les valeurs sont illustratives."),
+        ("Pourquoi une cellule de racine végétale peut-elle ne pas contenir de chloroplastes alors qu’une cellule de feuille en possède ?", "Les organites dépendent de la fonction et de la différenciation. Les cellules de feuille chlorophylliennes photosynthétisent ; de nombreuses cellules de racine ne sont pas photosynthétiques."),
     ])
+
+# Le modèle est ciblé sur les cellules typiques ; les dessins ne sont pas à l’échelle.
+SVT1["exo_anchor"] = True
+SVT1["repere_title"] = "Repères structuraux"
+SVT1["repere_columns"] = ["Notion", "À retenir"]
+SVT1["extra_css"] = ":root[data-theme='dark'] .box h2,:root[data-theme='dark'] .box h3,:root[data-theme='dark'] .hl,:root[data-theme='dark'] .dt{color:#b4e8ca}:root[data-theme='dark'] summary{color:#86e1d3}"
+SVT1["source"] += ' Référence complémentaire : <a href="https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells">OpenStax Biology 2e (cellules eucaryotes)</a>.'
 
 SVT2 = mks(2, "Les échanges cellulaires", "💧", GB1, GB2, "echanges-cellulaires", B,
     retenir=[
