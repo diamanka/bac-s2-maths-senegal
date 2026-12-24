@@ -66,17 +66,17 @@ NEW_SVT_S2, SUPP_SVT_S2 = parcours("s2", SVT_ALL)
 # Les deux anciens cours séparés crise/fascismes demeurent des approfondissements.
 from fiches_lycee.premiere_hg import HG_L, HG_S, HG_SUP
 import copy as _copy
-from fiches_lycee.premiere_espagnol import ESP_L, ESP_S
-from fiches_lycee.premiere_economie import ECO_L2
-from fiches_lycee.premiere_maths_l import MATHS_L
-from fiches_lycee.premiere_italien import ITA_L, ITA_S
-from fiches_lycee.premiere_allemand import ALL_L, ALL_S
-from fiches_lycee.premiere_portugais import POR_L, POR_S
+from fiches_lycee.premiere_espagnol_v2 import ESP_L, ESP_S
+from fiches_lycee.premiere_economie_v2 import ECO_L2
+from fiches_lycee.premiere_maths_l_v2 import MATHS_L
+from fiches_lycee.premiere_italien_v2 import ITA_L, ITA_S
+from fiches_lycee.premiere_allemand_v2 import ALL_L, ALL_S
+from fiches_lycee.premiere_portugais_v2 import POR_L, POR_S
 from fiches_lycee.premiere_russe import RUSSE
 from fiches_lycee.premiere_russe_s2 import RUSSE_S2
 from fiches_lycee.premiere_philosophie import PHILO_INIT_L
-from fiches_lycee.premiere_physique_l2 import PC_L2
-from fiches_lycee.premiere_svt_l2 import SVT_L2
+from fiches_lycee.premiere_physique_l2_v2 import PC_L2
+from fiches_lycee.premiere_svt_l2_v2 import SVT_L2
 from fiches_lycee.premiere_arabe import ARABE_L
 from fiches_lycee.premiere_classiques import LATIN_L1, GREC_L1A
 
