@@ -2629,3 +2629,5 @@ Quatre leçons officielles CNHG 2004 approfondies dans les quatre séries (16 pa
 
 ### 24/12/2026 — Dot, Première S2 : trois leçons officielles SVT détaillées (21 h 52 Paris)
 Chromosomes (leçon 8), types de roches (19), roches sédimentaires/résiduelles (21) : deux approfondissements structurés par fiche, trois SVG originaux à fonte lisible, quatre photos WebP CC0 déjà hébergées (granite, basalte, gneiss, comparaison granite–arkose) et tableaux détaillés. Six exercices supplémentaires distincts, huit corrigés par leçon, données fictives clairement identifiées ; références NHGRI, USGS, NPS, BGS et IRD notice Dalafi. Générateur : 641 entrées inchangées en structure ; seules trois pages HTML modifiées. Hook premiere_svt_parcours.py et module premiere_svt_officiel_suite.py ; QA deux nouvelles options plus l’option chromosomes existante. Cache v739 ; vérifier Pages puis mobile avant annonce. Aucun PDF ni annale/college touché.
+
+#483 : Pages 51664582750 success ; 16 pages publiques, 5 exercices chacune et 2 SVG par page. Les quatre nouveaux parcours ont été contrôlés à 320/390 px sans débordement ; dernier corrigé ouvert sur chaque fiche.
