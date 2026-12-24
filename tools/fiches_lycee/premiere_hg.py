@@ -133,6 +133,7 @@ for n,slug in legacy.items(): HG_S[n-1]["slug"]=slug
 HG_S[16]["sections"].append(("Approfondissements : les anciennes fiches restent disponibles",'<ul><li><a href="hist-06.html">La crise de 1929</a></li><li><a href="hist-07.html">La montée des fascismes en Europe</a></li></ul>'))
 
 # Les suppléments ne sont pas des leçons supplémentaires du programme officiel.
+from .premiere_hg_complements import enrichir as enrichir_hg_complement
 HG_SUP=[]
 for old in H_A+H_B+H_C:
     if old["slug"] not in ("hist-06","hist-07"): continue
@@ -144,4 +145,4 @@ for old in H_A+H_B+H_C:
     c["repere_title"]="Repères historiques"; c["repere_columns"]=["Notion","À retenir"]
     c["sections"].append(("Retour au programme",'<p><a href="hist-p17.html">Leçon 17 : la montée du fascisme et la crise économique des années 30</a>.</p>'))
     add(c,hs[17] if old["slug"]=="hist-06" else timeline("Montée des régimes fascistes en Europe",[("1922","Mussolini au pouvoir en Italie"),("1933","Hitler chancelier en Allemagne"),("Années 1930","Expansion des régimes autoritaires")]))
-    HG_SUP.append(c)
+    HG_SUP.append(enrichir_hg_complement(c))

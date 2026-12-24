@@ -10,3 +10,13 @@
 .box .tbl td,.box .tbl th{vertical-align:top;overflow-wrap:break-word}
 /* L’information est toujours présente sous forme de texte gras, même sans couleurs. */
 @media (max-width:390px){.box .tbl td,.box .tbl th{padding:6px;}}
+
+/* Bandeaux de chapitre : même contraste que les fiches Terminale, sans changer l’accent de matière.
+   Valeurs de secours pour les navigateurs mobiles anciens, puis nuance de la palette locale. */
+header.hero{background:linear-gradient(135deg,#17475c,#243e66)!important;color:#fff!important}
+header.hero h1,header.hero p{color:#fff!important;opacity:1}
+@supports (color:color-mix(in srgb,#123456 50%,#102334)){
+  header.hero{background:linear-gradient(135deg,color-mix(in srgb,var(--c1,#155a78) 68%,#102334),color-mix(in srgb,var(--c2,#155a78) 38%,#102334))!important}
+  :root[data-theme="dark"] header.hero{background:linear-gradient(135deg,color-mix(in srgb,var(--c1,#155a78) 30%,#102334),color-mix(in srgb,var(--c2,#155a78) 30%,#102334))!important}
+}
+@media print{header.hero{background:#fff!important;color:#111!important;border-bottom:1px solid #444}header.hero h1,header.hero p{color:#111!important}}

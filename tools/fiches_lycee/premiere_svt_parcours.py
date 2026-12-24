@@ -6,6 +6,7 @@ from .premiere_svt_s1 import SVT_S1
 from .premiere_svt_s2 import SVT_S2
 from .premiere_svt import SVT_ALL
 from .premiere_svt_detail import enrichir as approfondir_s2
+from .premiere_svt_complements import enrichir_complement
 
 def parcours(serie, legacy):
     courses=deepcopy(SVT_S1 if serie=="s1" else SVT_S2)
@@ -51,6 +52,7 @@ def parcours(serie, legacy):
             c["sections"].append(("Lien avec les leçons officielles",'<ul>'+''.join(f'<li><a href="{escape(x)}.html">{escape(index[x]["titre"])}</a></li>' for x in valid)+'</ul>'))
             for x in valid:
                 index[x].setdefault("_complements",[]).append((slug,c["titre"]))
+        enrichir_complement(c)
         supp.append(c)
     for c in courses:
         if c.get("_complements"):
