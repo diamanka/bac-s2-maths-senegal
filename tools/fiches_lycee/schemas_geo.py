@@ -49,3 +49,55 @@ def integration():
 def ajouter(chap, svg, legende, sec=0):
     t, h = chap["sections"][sec]
     chap["sections"][sec] = (t, fig(svg, legende) + h)
+
+def zones():
+    # Zones concentriques de la ville (schéma simplifié, non à l'échelle) ; légende sous le dessin.
+    s = svg_open(620, 430, "Zones concentriques d’une ville", fs=20)
+    s += txt(310, 28, "Organisation schématique d’une ville", bold=True)
+    cx, cy = 310, 170
+    s += f'<circle cx="{cx}" cy="{cy}" r="135" fill="#fdf2e9" stroke="#1d2540" stroke-width="2"/>'
+    s += f'<circle cx="{cx}" cy="{cy}" r="85" fill="#f5cba7" stroke="#1d2540" stroke-width="2"/>'
+    s += f'<circle cx="{cx}" cy="{cy}" r="38" fill="#c0392b" stroke="#1d2540" stroke-width="2"/>'
+    s += txt(cx, cy + 6, "1", col="#fff", bold=True)
+    s += txt(cx, cy - 56, "2", bold=True) + txt(cx, cy - 110, "3", bold=True)
+    legende = [
+        ("1", "Centre : commerces, administration, transports"),
+        ("2", "Zone intermédiaire : habitat dense, services"),
+        ("3", "Périphérie : habitat étalé, zones industrielles"),
+    ]
+    y = 345
+    for num, lab in legende:
+        s += f'<circle cx="60" cy="{y - 7}" r="12" fill="#1d2540"/>'
+        s += txt(60, y - 1, num, col="#fff", bold=True)
+        s += txt(84, y, lab, col="#1d2540", anchor="start", bold=False)
+        y += 32
+    return s
+
+def flux():
+    # Flux migratoires : d'une zone de départ vers une zone d'accueil (schéma simplifié).
+    s = svg_open(620, 300, "Les grands flux migratoires", fs=20)
+    s += txt(310, 28, "Un flux migratoire relie un lieu de départ à un lieu d’accueil", bold=True)
+    s += '<rect x="30" y="90" width="210" height="110" rx="10" fill="#fdf2e9" stroke="#1d2540" stroke-width="2"/>'
+    s += txt(135, 130, "Lieu de départ", bold=True) + txt(135, 160, "pauvreté, chômage", col="#5b6785", bold=False)
+    s += '<rect x="380" y="90" width="210" height="110" rx="10" fill="#eaf2f8" stroke="#1d2540" stroke-width="2"/>'
+    s += txt(485, 130, "Lieu d’accueil", bold=True) + txt(485, 160, "emplois, salaires", col="#5b6785", bold=False)
+    for y in (115, 145, 175):
+        s += _arr(245, y, 370, y, "#c0392b", 3)
+    s += txt(310, 235, "Migrations internes (dans le pays)", col="#5b6785", bold=False)
+    s += txt(310, 262, "ou internationales (entre pays)", col="#5b6785", bold=False)
+    return s
+
+def echange():
+    # Échange inégal : deux sens d'échange entre le Nord et le Sud (schéma simplifié).
+    s = svg_open(620, 330, "L’échange inégal", fs=20)
+    s += txt(310, 28, "Un échange qui profite davantage au Nord", bold=True)
+    s += '<rect x="20" y="55" width="160" height="125" rx="10" fill="#eaf2f8" stroke="#1d2540" stroke-width="2"/>'
+    s += txt(100, 90, "Pays du Nord", bold=True) + txt(100, 114, "vend des", col="#5b6785", bold=False) + txt(100, 136, "produits", col="#5b6785", bold=False) + txt(100, 158, "manufacturés", col="#5b6785", bold=False)
+    s += '<rect x="440" y="55" width="160" height="125" rx="10" fill="#fdf2e9" stroke="#1d2540" stroke-width="2"/>'
+    s += txt(520, 90, "Pays du Sud", bold=True) + txt(520, 114, "vend des", col="#5b6785", bold=False) + txt(520, 136, "matières", col="#5b6785", bold=False) + txt(520, 158, "premières", col="#5b6785", bold=False)
+    s += _arr(435, 95, 185, 95, "#1d2540", 3) + txt(310, 86, "produits manufacturés", bold=False)
+    s += _arr(185, 145, 435, 145, "#c0392b", 3) + txt(310, 166, "matières premières", bold=False)
+    s += txt(310, 230, "Souvent, les prix des produits manufacturés", col="#5b6785", bold=False)
+    s += txt(310, 256, "augmentent plus vite que ceux des matières premières.", col="#5b6785", bold=False)
+    s += txt(310, 300, "Le Sud doit donc vendre davantage pour acheter autant.", col="#5b6785", bold=False)
+    return s

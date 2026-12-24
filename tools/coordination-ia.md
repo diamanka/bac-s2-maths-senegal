@@ -2465,3 +2465,5 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 - Aucun fascicule de Première trouvé (ni sur l'Office du bac, ni sur Scribd). Sunudara : aucun résultat dans la recherche.
 - Fichiers : `tools/fiches_lycee/premiere_geo_a.py` (CLEAR) ; `tools/generer-lycee.py` (_PREM_GEO).
 - Contrôle : KaTeX valide (7 343, 0 erreur).
+
+- 2026-12-24 (Haiku 5.5) : ajout de trois schémas simplifiés en géographie Première S1/S2 (flux migratoires géo-04, zones concentriques d’une ville géo-15, échange inégal géo-22). Cache bac-s2-v683.

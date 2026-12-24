@@ -67,6 +67,9 @@ _gpar = {c["slug"]: c for c in GEO_ALL}
 SG.ajouter(_gpar["geo-03"], SG.transition(), "Les quatre phases de la transition démographique (schéma simplifié, non à l’échelle).", sec=1)
 SG.ajouter(_gpar["geo-06"], SG.pyramide(), "Exemple de pyramide des âges de type progressif (schéma simplifié).", sec=0)
 SG.ajouter(_gpar["geo-23"], SG.integration(), "Les étapes de l’intégration économique, du libre-échange à l’union économique et monétaire.", sec=0)
+SG.ajouter(_gpar["geo-04"], SG.flux(), "Un flux migratoire relie un lieu de départ à un lieu d’accueil (schéma simplifié).", sec=1)
+SG.ajouter(_gpar["geo-15"], SG.zones(), "Organisation schématique d’une ville en zones concentriques (schéma simplifié, non à l’échelle).", sec=1)
+SG.ajouter(_gpar["geo-22"], SG.echange(), "Les deux sens de l’échange entre le Nord et le Sud (schéma simplifié).", sec=1)
 GEO_S2 = _copy.deepcopy(GEO_ALL)
 # Histoire de Première (liste fournie par Ousmane, 8 chapitres) : S1 et S2, même liste.
 from fiches_lycee.premiere_hist_a import H_A
