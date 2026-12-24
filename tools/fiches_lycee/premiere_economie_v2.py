@@ -170,3 +170,6 @@ expand("methodologie-question-analyse","Approfondissement : argumenter et appré
     ],("Vérifier les verbes de consigne, choisir un mécanisme et donner une limite précise.",),ref="La méthodologie 3 (question d’analyse) est attestée dans la section finale de la copie Scribd du curriculum, même si le sommaire de la copie StudyLib s’arrête aux deux premières méthodes.")
 
 # L’import n’altère pas les dictionnaires d’origine, les cinq exercices existants, leurs slugs ou leurs références.
+
+from .premiere_eco_pc_visuels import economie as visuels_economie
+visuels_economie(ECO_L2)
