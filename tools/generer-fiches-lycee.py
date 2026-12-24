@@ -95,6 +95,7 @@ from fiches_lycee.premiere_hist_a import H_A
 from fiches_lycee.premiere_hist_b import H_B
 from fiches_lycee.premiere_hist_c import H_C
 from fiches_lycee import schemas_hist as SH
+from fiches_lycee.premiere_hist_l import HIST_L  # copy before S chapters are decorated
 HIST_ALL = H_A + H_B + H_C
 _hpar = {c["slug"]: c for c in HIST_ALL}
 SH.ajouter(_hpar["hist-03"], SH.regles("Les règles de la conférence de Berlin", ["Liberté de commerce dans le bassin du Congo", "Libre navigation sur le Congo et le Niger", "Occupation effective pour être reconnu"]), "Les principes adoptés à Berlin en 1884-1885 (schéma simplifié).", sec=1)
@@ -112,13 +113,31 @@ HG_S2 = _copy.deepcopy(HIST_ALL) + GEO_S2
 from fiches_lycee.premiere_espagnol import ESP_L, ESP_S
 from fiches_lycee.premiere_economie import ECO_L2
 from fiches_lycee.premiere_maths_l import MATHS_L
+from fiches_lycee.premiere_italien import ITA_L, ITA_S
+from fiches_lycee.premiere_allemand import ALL_L, ALL_S
+from fiches_lycee.premiere_physique_l2 import PC_L2
+from fiches_lycee.premiere_svt_l2 import SVT_L2
+from fiches_lycee.premiere_arabe import ARABE_L
+from fiches_lycee.premiere_classiques import LATIN_L1, GREC_L1A
 
 LOTS = {
+    ("premiere", "s2", "allemand"): ("premiere-s2-allemand", _copy.deepcopy(ALL_S)),
+    ("premiere", "l1", "allemand"): ("premiere-l1-allemand", _copy.deepcopy(ALL_L)),
+    ("premiere", "l2", "allemand"): ("premiere-l2-allemand", _copy.deepcopy(ALL_L)),
+    ("premiere", "l2", "svt"): ("premiere-l2-svt", _copy.deepcopy(SVT_L2)),
+    ("premiere", "l1", "latin"): ("premiere-l1-latin", _copy.deepcopy(LATIN_L1)),
+    ("premiere", "l1", "grec"): ("premiere-l1-grec", _copy.deepcopy(GREC_L1A)),
+    ("premiere", "l2", "physique"): ("premiere-l2-physique", _copy.deepcopy(PC_L2)),
+    ("premiere", "s2", "italien"): ("premiere-s2-italien", _copy.deepcopy(ITA_S)),
+    ("premiere", "l1", "italien"): ("premiere-l1-italien", _copy.deepcopy(ITA_L)),
+    ("premiere", "l2", "italien"): ("premiere-l2-italien", _copy.deepcopy(ITA_L)),
+    ("premiere", "l1", "arabe"): ("premiere-l1-arabe", _copy.deepcopy(ARABE_L)),
+    ("premiere", "l2", "arabe"): ("premiere-l2-arabe", _copy.deepcopy(ARABE_L)),
     ("premiere", "l1", "maths"): ("premiere-l1-maths", _copy.deepcopy(MATHS_L)),
     ("premiere", "l2", "maths"): ("premiere-l2-maths", _copy.deepcopy(MATHS_L)),
     ("premiere", "l2", "economie"): ("premiere-l2-economie", _copy.deepcopy(ECO_L2)),
-    ("premiere", "l1", "histoire-geographie"): ("premiere-l1-histoire-geographie", _copy.deepcopy(GEO_L)),
-    ("premiere", "l2", "histoire-geographie"): ("premiere-l2-histoire-geographie", _copy.deepcopy(GEO_L)),
+    ("premiere", "l1", "histoire-geographie"): ("premiere-l1-histoire-geographie", _copy.deepcopy(HIST_L + GEO_L)),
+    ("premiere", "l2", "histoire-geographie"): ("premiere-l2-histoire-geographie", _copy.deepcopy(HIST_L + GEO_L)),
     ("premiere", "l1", "espagnol"): ("premiere-l1-espagnol", _copy.deepcopy(ESP_L)),
     ("premiere", "l2", "espagnol"): ("premiere-l2-espagnol", _copy.deepcopy(ESP_L)),
     ("premiere", "s2", "espagnol"): ("premiere-s2-espagnol", _copy.deepcopy(ESP_S)),
@@ -148,6 +167,11 @@ for (nk, sk, mk), (dossier, chaps) in LOTS.items():
         c["retour"] = f"../../lycee/{nk}/{sk}/{mk}/"
         prev = ((chaps[i-1]['slug']+'.html'), chaps[i-1]['titre']) if i else None
         nxt = ((chaps[i+1]['slug']+'.html'), chaps[i+1]['titre']) if i+1 < len(chaps) else None
+        if nk == "premiere" and mk == "allemand":
+            if prev and c["slug"].startswith("allemand-reg-") and prev[0].startswith("allemand-gc-"):
+                prev = None
+            if nxt and c["slug"].startswith("allemand-gc-") and nxt[0].startswith("allemand-reg-"):
+                nxt = None
         (d / f"{c['slug']}.html").write_text(page(c, prev, nxt), encoding="utf-8")
         index.setdefault(f"{nk}/{sk}/{mk}", {})[c["titre"]] = f"fiches/{dossier}/{c['slug']}.html"
 (RACINE / "tools" / "fiches-lycee-index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
