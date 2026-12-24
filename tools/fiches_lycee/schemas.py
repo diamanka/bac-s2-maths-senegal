@@ -15,33 +15,35 @@ def _ln(x1, y1, x2, y2, col="#1d2540", w=3):
     return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{col}" stroke-width="{w}" stroke-linecap="round"/>'
 
 def lentille():
-    s = svg_open(600, 300, "Image d'un objet par une lentille convergente")
-    s += _ln(20, 150, 580, 150, "#5b6785", 1.5)                     # axe optique
-    s += _ln(300, 60, 300, 240, "#0e6655", 4)                      # lentille
-    s += _arr(300, 60, 300, 50, "#0e6655", 3) + _arr(300, 240, 300, 250, "#0e6655", 3)
-    s += pt(220, 150, "#5b6785", 5) + pt(380, 150, "#5b6785", 5) + pt(300, 150, "#5b6785", 4)
-    s += txt(220, 172, "F") + txt(380, 172, "F′") + txt(300, 172, "O")
-    s += _arr(60, 150, 60, 90, "#c0392b", 4) + txt(48, 86, "B") + txt(48, 172, "A")   # objet AB
-    s += _arr(420, 150, 420, 180, "#2e86c1", 4) + txt(440, 186, "B′") + txt(436, 172, "A′")  # image A′B′
-    s += _ln(60, 90, 300, 90, "#c0392b", 2.5) + _ln(300, 90, 420, 180, "#c0392b", 2.5)     # rayon parallèle
-    s += _ln(60, 90, 420, 180, "#d4ac0d", 2.5)                    # rayon passant par O
-    s += txt(300, 290, "Objet réel placé avant le foyer F : image réelle, renversée, plus loin (schéma non à l’échelle)", col="#5b6785", bold=False)
-    return s
+    # Construction exacte d'un objet situé à 2f, dans un modèle de lentille mince.
+    s = svg_open(360, 215, "Lentille convergente : objet à deux distances focales", fs=14)
+    s += _ln(12, 100, 348, 100, "#5b6785", 1.4)
+    s += _ln(180, 26, 180, 174, "#0e6655", 2.5)
+    s += _arr(180, 35, 180, 24, "#0e6655", 2) + _arr(180, 165, 180, 176, "#0e6655", 2)
+    s += pt(120, 100, "#5b6785", 3) + pt(240, 100, "#5b6785", 3) + pt(180, 100, "#5b6785", 3)
+    s += txt(120, 116, "F") + txt(240, 116, "F′") + txt(180, 116, "O")
+    s += _arr(60, 100, 60, 50, "#c0392b", 3) + txt(48, 47, "B") + txt(48, 116, "A")
+    s += _arr(300, 100, 300, 150, "#1c5194", 3) + txt(318, 153, "B′") + txt(316, 95, "A′")
+    s += _ln(60, 50, 180, 50, "#b45309", 2) + _ln(180, 50, 300, 150, "#b45309", 2)
+    s += _ln(60, 50, 300, 150, "#b45309", 1.7)
+    s += txt(180, 193, "Objet à 2f : image réelle renversée", col="#5b6785", bold=False)
+    s += txt(180, 209, "de taille égale, à 2f de l’autre côté.", col="#5b6785", bold=False)
+    return s + "</svg>"
 
 def condensateur():
-    s = svg_open(500, 260, "Charge d'un condensateur")
-    s += _ln(60, 50, 210, 50) + _ln(290, 50, 440, 50) + _ln(440, 50, 440, 110) + _ln(440, 140, 440, 210)
-    s += _ln(60, 50, 60, 210) + _ln(60, 210, 440, 210)
-    s += _ln(60, 110, 60, 150) + '<circle cx="60" cy="130" r="20" fill="#fff" stroke="#1d2540" stroke-width="3"/>'
-    s += txt(60, 136, "+", bold=True) + txt(40, 133, "−", bold=False)
-    s += _ln(210, 50, 262, 30) + txt(250, 22, "K")
-    s += _ln(420, 110, 460, 110, "#1d2540", 4) + _ln(420, 140, 460, 140, "#1d2540", 4)
-    s += txt(478, 130, "C", bold=True) + txt(478, 210, "U", bold=True)
-    s += txt(425, 100, "+", col="#c0392b") + txt(425, 158, "−", col="#2e86c1")
-    s += _arr(320, 50, 300, 50, "#c0392b", 3)
-    s += txt(250, 80, "i", col="#c0392b", bold=False)
-    s += txt(250, 245, "Plaques chargées : +Q et −Q, avec Q = C·U", col="#5b6785", bold=False)
-    return s
+    s = svg_open(360, 220, "Charge d'un condensateur : circuit de principe", fs=14)
+    s += _ln(55, 38, 290, 38) + _ln(290, 38, 290, 94)
+    s += _ln(290, 126, 290, 175) + _ln(290, 175, 55, 175)
+    s += _ln(55, 38, 55, 83) + _ln(55, 127, 55, 175)
+    s += '<circle cx="55" cy="105" r="22" fill="#fff" stroke="#1d2540" stroke-width="2.5"/>'
+    s += txt(55, 99, "+") + txt(55, 120, "−")
+    s += _ln(271, 94, 309, 94, "#1d2540", 3) + _ln(271, 126, 309, 126, "#1d2540", 3)
+    s += txt(323, 96, "+Q", col="#b12d23") + txt(323, 128, "−Q", col="#20549a")
+    s += txt(258, 115, "C")
+    s += _arr(140, 38, 213, 38, "#b12d23", 2.5) + txt(177, 27, "i", col="#b12d23")
+    s += txt(124, 100, "Générateur", bold=False)
+    s += txt(180, 200, "Plaques opposées : +Q et −Q", bold=False) + txt(180, 216, "Q = C·U", bold=True)
+    return s + "</svg>"
 
 def pile():
     # Circuit fermé en fonctionnement : le zinc est le pôle négatif.
@@ -72,54 +74,56 @@ def pile():
     return s + "</svg>"
 
 def champ():
-    s = svg_open(600, 300, "Champ électrostatique entre deux charges opposées")
-    s += pt(190, 150, "#c0392b", 22) + txt(190, 158, "+", col="#fff")
-    s += pt(410, 150, "#2e86c1", 22) + txt(410, 158, "−", col="#fff")
-    for k in (-60, -30, 0, 30, 60):
-        s += _arr(215, 150 + k * 0.6, 383, 150 + k * 0.6, "#0e6655", 2.5)
-    s += txt(300, 270, "Les lignes de champ partent de la charge + vers la charge −", col="#5b6785", bold=False)
-    s += txt(300, 290, "Force sur une charge q : F = q·E ; attraction entre charges opposées", col="#5b6785", bold=False)
-    return s
+    s = svg_open(360, 228, "Champ électrique de charges opposées (schéma)", fs=14)
+    s += pt(65, 103, "#c0392b", 15) + txt(65, 108, "+", col="#fff")
+    s += pt(295, 103, "#2e86c1", 15) + txt(295, 108, "−", col="#fff")
+    for d, y in (("M70 89 C110 6 250 6 290 89",27),("M76 93 C136 45 224 45 284 93",57),("M80 103 H280",103),("M76 113 C136 161 224 161 284 113",149),("M70 117 C110 200 250 200 290 117",179)):
+        s += f'<path d="{d}" stroke="#0e6655" stroke-width="2" fill="none"/>'
+        s += f'<path d="M173 {y-4} L181 {y} L173 {y+4}" stroke="#0e6655" stroke-width="2" fill="none"/>'
+    s += txt(180, 204, "Sens du champ : du + vers le −.", col="#5b6785", bold=False)
+    s += txt(180, 221, "F = q·E ; sens opposé si q < 0.".replace("<","&lt;"), col="#5b6785", bold=False)
+    return s + "</svg>"
 
 def ondes():
-    s = svg_open(600, 300, "Interférences de deux sources en phase")
-    for r in range(30, 260, 40):
-        s += f'<circle cx="200" cy="150" r="{r}" fill="none" stroke="#2e86c1" stroke-width="2" opacity="0.6"/>'
-        s += f'<circle cx="400" cy="150" r="{r}" fill="none" stroke="#c0392b" stroke-width="2" opacity="0.6"/>'
-    s += pt(200, 150, "#1d2540", 6) + pt(400, 150, "#1d2540", 6)
-    s += txt(200, 130, "S₁") + txt(400, 130, "S₂")
-    s += txt(300, 290, "Maxima là où les deux ondes arrivent en phase, minima en opposition de phase", col="#5b6785", bold=False)
-    return s
+    s = svg_open(360, 256, "Fronts d'onde de deux sources en phase", fs=14)
+    for r in (22, 44, 66, 88):
+        s += f'<circle cx="128" cy="107" r="{r}" fill="none" stroke="#2e86c1" stroke-width="1.5" opacity="0.8"/>'
+        s += f'<circle cx="232" cy="107" r="{r}" fill="none" stroke="#c0392b" stroke-width="1.5" opacity="0.8"/>'
+    s += pt(128, 107, "#1d2540", 4) + pt(232, 107, "#1d2540", 4)
+    s += txt(110, 102, "S₁") + txt(251, 102, "S₂")
+    s += txt(180, 213, "Traits : fronts d’onde dans le modèle.", col="#5b6785", bold=False)
+    s += txt(180, 232, "Même phase : renforcement.", col="#5b6785", bold=False)
+    s += txt(180, 250, "Opposition de phase : minimum.", col="#5b6785", bold=False)
+    return s + "</svg>"
 
 def benzene():
-    s = svg_open(400, 300, "Structure du benzène")
-    pts_ = [(200 + 110 * math.cos(math.radians(a)), 150 + 110 * math.sin(math.radians(a))) for a in range(-90, 270, 60)]
+    s = svg_open(360, 230, "Benzène : représentation de Kékulé", fs=14)
+    pts_ = [(180 + 75 * math.cos(math.radians(a)), 103 + 75 * math.sin(math.radians(a))) for a in range(-90, 270, 60)]
     for i in range(6):
-        x1, y1 = pts_[i]; x2, y2 = pts_[(i + 1) % 6]
-        s += _ln(x1, y1, x2, y2, "#1d2540", 3)
-    for i in (0, 2, 4):  # doubles liaisons alternées (Kékulé)
-        x1, y1 = pts_[i]; x2, y2 = pts_[(i + 1) % 6]
-        cx, cy = 200, 150
-        f = 0.72
-        s += _ln(cx + (x1 - cx) * f, cy + (y1 - cy) * f, cx + (x2 - cx) * f, cy + (y2 - cy) * f, "#c0392b", 2.5)
-    s += txt(200, 158, "C₆H₆", bold=True) + txt(200, 290, "Cycle de 6 carbones, liaisons alternées (formule de Kékulé)", col="#5b6785", bold=False)
-    return s
+        x1,y1=pts_[i]; x2,y2=pts_[(i+1)%6]
+        s += _ln(x1,y1,x2,y2,"#1d2540",2.5)
+    for i in (0,2,4):
+        x1,y1=pts_[i];x2,y2=pts_[(i+1)%6];f=.73
+        s += _ln(180+(x1-180)*f,103+(y1-103)*f,180+(x2-180)*f,103+(y2-103)*f,"#c0392b",2)
+    s += txt(180,108,"C₆H₆")
+    s += txt(180,204,"Forme de Kékulé : liaisons alternées.",col="#5b6785",bold=False)
+    s += txt(180,220,"Électrons π délocalisés dans le cycle.",col="#5b6785",bold=False)
+    return s + "</svg>"
 
 def isomeres():
-    s = svg_open(600, 300, "Deux isomères de formule C₄H₁₀")
-    # butane : chaîne
-    xs = [(60, 150), (120, 110), (180, 150), (240, 110)]
-    for i in range(3): s += _ln(xs[i][0], xs[i][1], xs[i + 1][0], xs[i + 1][1])
-    for x, y in xs: s += pt(x, y, "#1d2540", 5)
-    s += txt(150, 220, "Butane", bold=True) + txt(150, 245, "CH₃–CH₂–CH₂–CH₃", col="#5b6785", bold=False)
-    # méthylpropane : carbone central
-    c = (450, 140)
-    for x, y in [(400, 200), (500, 200), (450, 80)]:
-        s += _ln(c[0], c[1], x, y); s += pt(x, y, "#1d2540", 5)
-    s += pt(c[0], c[1], "#1d2540", 5)
-    s += txt(450, 220, "Méthylpropane", bold=True) + txt(450, 245, "CH₃–CH(CH₃)–CH₃", col="#5b6785", bold=False)
-    s += txt(300, 290, "Même formule brute C₄H₁₀, enchaînements différents : ce sont des isomères", col="#5b6785", bold=False)
-    return s
+    s = svg_open(360, 214, "Butane et 2-méthylpropane : isomères de formule C4H10", fs=14)
+    xs=[(26,86),(65,60),(104,86),(143,60)]
+    for i in range(3):s += _ln(*xs[i],*xs[i+1],"#1d2540",2.5)
+    for x,y in xs:s += pt(x,y,"#1d2540",3)
+    s += txt(90,127,"Butane") + txt(90,146,"CH₃–CH₂–CH₂–CH₃",col="#5b6785",bold=False)
+    c=(270,70)
+    for x,y in ((231,97),(309,97),(270,31)):
+        s += _ln(*c,x,y,"#1d2540",2.5)+pt(x,y,"#1d2540",3)
+    s += pt(*c,"#1d2540",3)
+    s += txt(270,127,"2-méthylpropane") + txt(270,146,"CH₃–CH(CH₃)–CH₃",col="#5b6785",bold=False)
+    s += txt(180,182,"Même formule brute : C₄H₁₀.",col="#5b6785",bold=False)
+    s += txt(180,200,"Enchaînements différents.",col="#5b6785",bold=False)
+    return s + "</svg>"
 
 def travail():
     # Trois positions repères ; dans chaque cas le déplacement est vers la droite.
@@ -145,16 +149,19 @@ def travail():
     return s + "</svg>"
 
 def chute():
-    s = svg_open(400, 300, "Énergie d'une bille qui tombe")
-    s += _ln(40, 270, 360, 270, "#5b6785", 2)
-    s += '<circle cx="200" cy="70" r="14" fill="#c0392b"/>'
-    s += _arr(200, 40, 200, 20, "#1d2540", 2) if False else ""
-    s += _ln(260, 70, 260, 270, "#5b6785", 1.5) + _arr(260, 70, 260, 66, "#5b6785", 1.5)
-    s += txt(275, 160, "h", col="#5b6785", bold=False)
-    s += '<circle cx="200" cy="255" r="14" fill="#2e86c1"/>'
-    s += txt(200, 295, "Haut : Epp = m·g·h, Ec = 0", col="#1d2540", bold=False)
-    s += txt(60, 110, "Sans frottement :", col="#1d2540", bold=False) + txt(60, 130, "Em = Ec + Epp reste constante", col="#1d2540", bold=False)
-    return s
+    s = svg_open(360, 236, "Conversion d'énergie lors d'une chute sans frottement", fs=14)
+    s += pt(72,49,"#c0392b",10)+pt(72,176,"#20549a",10)
+    s += _arr(72,75,72,151,"#40546a",2.2)
+    s += '<path d="M40 49 V176 M34 49 H46 M34 176 H46" stroke="#64748b" stroke-width="1.5" fill="none"/>'
+    s += txt(27,116,"h",bold=False)
+    s += '<path d="M15 176 H345" stroke="#64748b" stroke-dasharray="4 3" fill="none"/>'
+    s += txt(100,38,"Départ (repos)",anchor="start")
+    s += txt(100,57,"Epp = m·g·h ; Ec = 0",anchor="start",bold=False)
+    s += txt(100,147,"Arrivée (niveau de référence)",anchor="start")
+    s += txt(100,165,"Epp = 0 ; Ec = m·g·h",anchor="start",bold=False)
+    s += txt(180,210,"Sans frottement :",col="#0e6655")
+    s += txt(180,228,"Em = Ec + Epp constante.",col="#0e6655",bold=False)
+    return s + "</svg>"
 
 def ajouter(chap, svg, legende, sec=0):
     """Insère une figure en tête de la section `sec` d'une fiche."""
