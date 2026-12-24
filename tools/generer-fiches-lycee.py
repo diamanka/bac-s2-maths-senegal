@@ -80,6 +80,7 @@ import copy as _copy
 from fiches_lycee.premiere_geo_a import L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11
 from fiches_lycee.premiere_geo_b import GEO_B
 from fiches_lycee import schemas_geo as SG
+from fiches_lycee.premiere_geo_l import GEO_L  # before decorating the separate S resources
 GEO_ALL = [L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11] + GEO_B
 _gpar = {c["slug"]: c for c in GEO_ALL}
 SG.ajouter(_gpar["geo-03"], SG.transition(), "Les quatre phases de la transition démographique (schéma simplifié, non à l’échelle).", sec=1)
@@ -108,7 +109,19 @@ SH.ajouter(_hpar["hist-04"], SH.frise("1886-1900 : la résistance et la défaite
 SH.ajouter(_hpar["hist-07"], SH.frise("1922-1936 : la montée des régimes autoritaires", [("1922","Mussolini au pouvoir en Italie"),("1929","Krach de Wall Street"),("1933","Hitler chancelier en Allemagne"),("1936","Guerre d’Espagne")]), "Les grandes étapes de la montée des fascismes (schéma simplifié).", sec=0)
 HG_S1 = HIST_ALL + GEO_ALL
 HG_S2 = _copy.deepcopy(HIST_ALL) + GEO_S2
+from fiches_lycee.premiere_espagnol import ESP_L, ESP_S
+from fiches_lycee.premiere_economie import ECO_L2
+from fiches_lycee.premiere_maths_l import MATHS_L
+
 LOTS = {
+    ("premiere", "l1", "maths"): ("premiere-l1-maths", _copy.deepcopy(MATHS_L)),
+    ("premiere", "l2", "maths"): ("premiere-l2-maths", _copy.deepcopy(MATHS_L)),
+    ("premiere", "l2", "economie"): ("premiere-l2-economie", _copy.deepcopy(ECO_L2)),
+    ("premiere", "l1", "histoire-geographie"): ("premiere-l1-histoire-geographie", _copy.deepcopy(GEO_L)),
+    ("premiere", "l2", "histoire-geographie"): ("premiere-l2-histoire-geographie", _copy.deepcopy(GEO_L)),
+    ("premiere", "l1", "espagnol"): ("premiere-l1-espagnol", _copy.deepcopy(ESP_L)),
+    ("premiere", "l2", "espagnol"): ("premiere-l2-espagnol", _copy.deepcopy(ESP_L)),
+    ("premiere", "s2", "espagnol"): ("premiere-s2-espagnol", _copy.deepcopy(ESP_S)),
     ("premiere", "s1", "francais"): ("premiere-s1-francais", _copy.deepcopy(FR_PREM)),
     ("premiere", "s2", "francais"): ("premiere-s2-francais", _copy.deepcopy(FR_PREM)),
     ("premiere", "l1", "francais"): ("premiere-l1-francais", _copy.deepcopy(FR_PREM)),
