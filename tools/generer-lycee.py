@@ -113,8 +113,6 @@ _PREM_FR = [
 
 for _s in ("s1", "s2", "l1", "l2"):
     CHAPITRES[("premiere", _s, "francais")] = _PREM_FR
-CHAPITRES[("seconde", "s", "francais")] = _PREM_FR
-CHAPITRES[("seconde", "l", "francais")] = _PREM_FR
 
 NIVEAUX = {
     "premiere": {
