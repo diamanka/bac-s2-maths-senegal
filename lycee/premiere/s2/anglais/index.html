@@ -44,9 +44,13 @@ a.ch:hover,a.ch:focus-visible{border-color:var(--acc);outline:none}
 :root[data-theme="dark"] .exos{--ex:#e2c9ff;--ex-bg:#2e2140;--ex-border:#715594}
 .exos .intro{padding:1rem 1.15rem;border:1px solid var(--ex-border);border-radius:1rem;background:var(--ex-bg);margin-bottom:.85rem}
 .exos .intro b{color:var(--ex)}
-.exos ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:.75rem;list-style:none;padding:0;margin:.85rem 0}
-.exos li{padding:1rem;border:1px solid var(--ex-border);border-top:3px solid var(--ex);border-radius:.85rem;background:var(--card);overflow-wrap:anywhere}
-.exos li b{color:var(--ex)}.exos li small{display:block;color:var(--mut)}
+.exos ul:not(.cards-fiches){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:.75rem;list-style:none;padding:0;margin:.85rem 0}
+.exos ul:not(.cards-fiches) li{padding:1rem;border:1px solid var(--ex-border);border-top:3px solid var(--ex);border-radius:.85rem;background:var(--card);overflow-wrap:anywhere}
+.exos ul:not(.cards-fiches) li b{color:var(--ex)}.exos ul:not(.cards-fiches) li small{display:block;color:var(--mut)}
+.intro-box{padding:1rem 1.15rem;border:1px solid var(--bd);border-radius:1rem;background:var(--bg);margin-bottom:.85rem;--bd:#e6d3a3;--bg:#fbf3df;--tx:#8a5a00}
+.exos .intro-box{--bd:#d8c6ec;--bg:#f3ecfb;--tx:#593382}
+.intro-box .badge{font:700 .73rem/1.3 system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--tx)}
+.intro-box h2{margin:.15rem 0;color:var(--tx);font-size:clamp(1.25rem,4vw,1.55rem)}.intro-box p{margin:.35rem 0 0}
 .soon{border:1px dashed var(--line);border-radius:14px;padding:1rem 1.2rem;margin:.6rem 0;background:var(--card)}
 footer{max-width:760px;margin:8px auto 28px;padding:0 16px;color:var(--mut);font-size:.82rem}
 </style></head><body>

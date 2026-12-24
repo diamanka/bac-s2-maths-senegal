@@ -33,3 +33,9 @@ body :is(button[data-t="exercices"],button[data-s="exercices"],button[data-revis
 .exercices-ui ul>li:not(.zz)::before{content:counter(exch);display:block;font:700 1.5rem ui-monospace,monospace}
 .exercices-ui ul>li:not(.zz) a{color:#fff;text-decoration:none}.exercices-ui ul>li:not(.zz) a:hover{text-decoration:underline}
 .exercices-ui ul>li:not(.zz) small{color:#fff;opacity:.92}
+
+/* Encadré d'introduction des fiches (même forme que celui des exercices, en ocre) */
+p.hint:has(+ .fgrid),p.hint:has(+ .revision-grille){padding:1rem 1.15rem;border:1px solid #e6d3a3;border-radius:1rem;background:#fbf3df;color:inherit;margin:0 0 .85rem}
+p.hint:has(+ .fgrid)::before,p.hint:has(+ .revision-grille)::before{content:"Révision · Fiches de révision";display:block;margin-bottom:.3rem;font:700 .73rem/1.3 system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#8a5a00}
+:root[data-theme="dark"] p.hint:has(+ .fgrid),:root[data-theme="dark"] p.hint:has(+ .revision-grille){background:#3a2f14;border-color:#7a6430}
+:root[data-theme="dark"] p.hint:has(+ .fgrid)::before,:root[data-theme="dark"] p.hint:has(+ .revision-grille)::before{color:#f0d28a}

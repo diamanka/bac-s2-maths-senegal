@@ -2264,3 +2264,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 ### 24/12 13 h 20 — Exercices : accès uniquement par l'onglet de la matière
 - Page globale `exercices/index.html` supprimée (déplacée en `tools/data/titres-exercices.html`, source interne des titres). Liens retirés : bac.html, accueil, pages de série.
 - `exercices-ui.css` : les listes de chapitres d'exercices des matières ont les mêmes cartes colorées que les fiches.
+
+### 24/12 14 h 00 — Encadrés d'introduction uniformes (fiches ocre, exercices violet)
+- Lycée : onglet Exercices corrigé (cartes en double) ; encadrés ajoutés sur Fiches et Exercices. Terminale : encadré ocre sur les listes de fiches (CSS `exercices-ui.css`).
