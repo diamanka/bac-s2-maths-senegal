@@ -60,7 +60,9 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from mathifier import mathify_html
 
 def page(c, prev=None, nxt=None):
-    return mathify_html(_page(c, prev, nxt)).replace("</body></html>", '<script src="../../fiches-math.js?v=3"></script></body></html>')
+    raw = _page(c, prev, nxt)
+    if c.get("plain_text"): return raw  # Language exercises: underscores and arrows are literal text.
+    return mathify_html(raw).replace("</body></html>", '<script src="../../fiches-math.js?v=3"></script></body></html>')
 
 def _page(c, prev=None, nxt=None):
     """c : dict(titre, ico, c1, c2, sous, retenir, formules, vocab, sections, exemples, methode, pieges, exercices, source)"""

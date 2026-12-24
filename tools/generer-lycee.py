@@ -97,7 +97,7 @@ CHAPITRES[("seconde", "l", "physique")] = _pc(
     ["Mélanges et corps purs", "Structure de la matière – Quantité de matière", "Transformations de la matière",
      "Solutions acides, basiques et neutres"])
 
-# Français de Première (structure proposée par DeepSeek, non vérifiée)
+# Français de Première : parcours pédagogique d’après la CNF (voir page programme).
 _PREM_FR = [
     "Français · Le romantisme : poésie, roman et drame",
     "Français · Le réalisme et le naturalisme : roman français",
@@ -113,6 +113,37 @@ _PREM_FR = [
 
 for _s in ("s1", "s2", "l1", "l2"):
     CHAPITRES[("premiere", _s, "francais")] = _PREM_FR
+
+# Anglais de Première : référentiel CNA 2017, parcours pédagogique distinct selon la série.
+_PREM_EN_S = [
+    "Anglais · Work, trades and careers",
+    "Anglais · Economy and consumption",
+    "Anglais · Health, welfare and environment",
+    "Anglais · Science and technology",
+    "Anglais · Information and communication",
+    "Anglais · Grammar workshop: nouns and descriptions",
+    "Anglais · Grammar workshop: tenses, modals and conditionals",
+    "Anglais · Grammar workshop: questions, linking and reporting",
+    "Anglais · Skills workshop: reading, writing, listening and speaking"
+]
+_PREM_EN_L = [
+    "Anglais · Work, trades and careers",
+    "Anglais · Free time and entertainment",
+    "Anglais · Economy and consumption",
+    "Anglais · Health, welfare and environment",
+    "Anglais · Events and changes",
+    "Anglais · Cultural heritage",
+    "Anglais · Information and communication",
+    "Anglais · Education and learning",
+    "Anglais · Grammar workshop: nouns and descriptions",
+    "Anglais · Grammar workshop: tenses, modals and conditionals",
+    "Anglais · Grammar workshop: questions, linking and reporting",
+    "Anglais · Skills workshop: reading, writing, listening and speaking"
+]
+for _s in ('s1', 's2'):
+    CHAPITRES[('premiere', _s, 'anglais')] = _PREM_EN_S
+for _s in ('l1', 'l2'):
+    CHAPITRES[('premiere', _s, 'anglais')] = _PREM_EN_L
 
 NIVEAUX = {
     "premiere": {
@@ -314,7 +345,9 @@ def main():
                 chs = CHAPITRES.get((nk, sk, mk), [])
                 if chs:
                     _fr_prem = nk == "premiere" and mk == "francais"
+                    _en_prem = nk == "premiere" and mk == "anglais"
                     _intro = ('<p>Fiches communes de Première : œuvres, repères, méthodes et exercices. <a href="../../francais-programme.html">Consulter le programme et les sources</a>.</p>' if _fr_prem
+                              else '<p>Thèmes adaptés aux séries L ou S, fiches et exercices en anglais. <a href="../../anglais-programme.html">Consulter le programme et les sources</a>.</p>' if _en_prem
                               else '<p>Une fiche par chapitre du programme : l’essentiel du cours, les formules et une méthode.</p>')
                     fiches = ('<div class="intro-box"><span class="badge">Révision</span><h2>Fiches de révision</h2>'
                               + _intro + '</div><ul class="cards-fiches">') + "".join(
@@ -329,7 +362,7 @@ def main():
                             '<ul class="cards-fiches">' + "".join(
                         (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}#entrainement" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
                          f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>5 exercices corrigés · {T} {sl}</small></a></li>'
-                         if _fr_prem and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
+                         if (_fr_prem or _en_prem) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
                          f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
                          f'<span class="ico">{i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>')
                         for i, c in enumerate(chs)) + '</ul>')

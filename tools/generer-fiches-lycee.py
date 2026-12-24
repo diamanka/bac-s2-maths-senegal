@@ -48,6 +48,7 @@ for _slug, _svg, _leg in [
     SCH.ajouter(next(c for c in SVT_ALL if c["slug"] == _slug), _svg, _leg)
 from fiches_lycee import schemas_hist as SH
 from fiches_lycee.premiere_francais import FR_PREM
+from fiches_lycee.premiere_anglais import ANG_L, ANG_S
 def _svt(sub):
     return next(c for c in SVT_ALL if sub in c["titre"])
 SH.ajouter(_svt("photosynth"), SH.chaine("De la lumière à la matière organique", ["Lumière captée par la chlorophylle", "Photolyse de l’eau : dégagement de dioxygène", "Production d’ATP et de NADPH", "Fixation du CO₂ : matière organique"]), "Les deux phases de la photosynthèse (schéma simplifié).", sec=0)
@@ -119,6 +120,10 @@ LOTS = {
     ("premiere", "s2", "maths"): ("premiere-s2", CHAPS_S2),
     ("premiere", "s1", "physique"): ("premiere-s1-physique", PC_S1),
     ("premiere", "s2", "physique"): ("premiere-s2-physique", PC_S2),
+    ("premiere", "s1", "anglais"): ("premiere-s1-anglais", _copy.deepcopy(ANG_S)),
+    ("premiere", "s2", "anglais"): ("premiere-s2-anglais", _copy.deepcopy(ANG_S)),
+    ("premiere", "l1", "anglais"): ("premiere-l1-anglais", _copy.deepcopy(ANG_L)),
+    ("premiere", "l2", "anglais"): ("premiere-l2-anglais", _copy.deepcopy(ANG_L)),
 }
 
 index = {}
