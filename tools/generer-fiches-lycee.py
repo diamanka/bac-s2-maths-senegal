@@ -19,7 +19,22 @@ for _c in CHAPS_S1:
             _x[_k] = _v.replace("Première S1", "Première S2").replace("de Première S1", "de Première S2")
     _x["source"] = _x.get("source", "").replace("Première S2", "Première S2") + " Liste de chapitres provisoire : identique à Première S1, en attente de validation pour la série S2."
     CHAPS_S2.append(_x)
-LOTS = {("premiere", "s1", "maths"): ("premiere-s1", CHAPS_S1), ("premiere", "s2", "maths"): ("premiere-s2", CHAPS_S2)}
+# Physique-chimie de Première : 11 chapitres de physique + 12 de chimie, écrits une fois dans S1
+# puis dupliqués pour S2 (même programme, liste provisoire comme en maths).
+from fiches_lycee.premiere_physique import PHYSIQUE
+from fiches_lycee.premiere_chimie import CHIMIE
+PC_S1 = PHYSIQUE + CHIMIE
+PC_S2 = []
+for _c in PC_S1:
+    _x = copy.deepcopy(_c)
+    _x["source"] = _x.get("source", "") + " Liste de chapitres provisoire : identique à Première S1, en attente de validation pour la série S2."
+    PC_S2.append(_x)
+LOTS = {
+    ("premiere", "s1", "maths"): ("premiere-s1", CHAPS_S1),
+    ("premiere", "s2", "maths"): ("premiere-s2", CHAPS_S2),
+    ("premiere", "s1", "physique"): ("premiere-s1-physique", PC_S1),
+    ("premiere", "s2", "physique"): ("premiere-s2-physique", PC_S2),
+}
 
 index = {}
 for (nk, sk, mk), (dossier, chaps) in LOTS.items():
