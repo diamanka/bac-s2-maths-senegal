@@ -38,11 +38,11 @@ SOURCES = {
         dict(annee="2015", groupe="1", session="Session normale · octobre 2015", session_court="Octobre 2015",
              titre="Sujet de SVT", note="BFEM session normale d’octobre 2015, sujet unique. Durée 1 h 30, coefficient 2. Fichier d’origine : AUF.",
              fichier="college/bfem/sujets/svt/2015_octobre_normale.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-SESSION-NORMALE-DOCTOBRE-2015.pdf",
-             lien="Ouvrir le sujet (PDF)"),
+             corrige=dict(fichier="college/bfem/sujets/svt/2015_octobre_normale_corrige.pdf", note="Corrigé de la session normale d’octobre 2015, extrait du document AUF. Non officiel : document d’un tiers."), lien="Ouvrir le sujet (PDF)"),
         dict(annee="2015", groupe="1", session="Session normale · juillet 2015", session_court="Normale",
              titre="Sujet de SVT", note="BFEM 2015, session normale de juillet, sujet unique (sans correction). Durée 1 h 30, coefficient 2. Fichier d’origine : AUF.",
              fichier="college/bfem/sujets/svt/2015_juillet_normale.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-SESSION-NORMALE-DE-JUILLET-2015.pdf",
-             lien="Ouvrir le sujet (PDF)"),
+             corrige=dict(fichier="college/bfem/sujets/svt/2015_juillet_normale_corrige.pdf", note="Corrigé de la session normale de juillet 2015, extrait du document AUF. Non officiel : document d’un tiers."), lien="Ouvrir le sujet (PDF)"),
         dict(annee="2016", groupe="1", session="Session normale · octobre 2016", session_court="Octobre 2016",
              titre="Sujet de SVT", note="BFEM session normale d’octobre 2016, sujet unique. Durée 1 h 30, coefficient 2. Fichier d’origine : AUF.",
              fichier="college/bfem/sujets/svt/2016_octobre_normale.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-SESSION-NORMALE-DOCTOBRE-2016.pdf",
@@ -66,11 +66,7 @@ SOURCES = {
         dict(annee="2015", groupe="r", session="Session de secours · juillet 2015", session_court="Secours",
              titre="Sujet de SVT", note="BFEM 2015, session de secours de juillet, sujet unique (sans correction). Durée 1 h 30, coefficient 2. Fichier d’origine : AUF.",
              fichier="college/bfem/sujets/svt/2015_secours_juillet_sujet.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015.pdf",
-             lien="Ouvrir le sujet (PDF)"),
-        dict(annee="2015", groupe="1", session="Correction · 2015", session_court="Correction",
-             titre="Corrigés de SVT", note="Corrigés des sessions de juillet normale, juillet secours et octobre 2015, extraits du document AUF. Non officiel : document d’un tiers, à considérer comme non officiel.",
-             fichier="college/bfem/sujets/svt/2015_corrige.pdf", url="https://apprendre.auf.org/wp-content/uploads/2021/08/BFEM-2015.pdf",
-             lien="Ouvrir le corrigé (PDF)"),
+             corrige=dict(fichier="college/bfem/sujets/svt/2015_secours_juillet_corrige.pdf", note="Corrigé de la session de secours de juillet 2015, extrait du document AUF. Non officiel : document d’un tiers."), lien="Ouvrir le sujet (PDF)"),
     ],
     "physique-chimie": [
         dict(annee="2016", groupe="1", session="Session d’octobre 2016 · 1<sup>er</sup> groupe", session_court="Octobre 2016",
@@ -201,6 +197,12 @@ def carte_annee(s):
         docs = f'<details class="ann-correction" open><summary>Voir le corrigé</summary>{lecteur}</details>{note}'
     else:
         docs = f'{lecteur}{note}'
+        if s.get("corrige"):
+            c = s["corrige"]
+            docs += (f'<details class="ann-correction"><summary>Voir le corrigé</summary>'
+                     f'<p class="ann-note">{c["note"]}</p>'
+                     f'<div class="ann-reader" data-kind="pdf" data-auto><a href="../sujets/{c["fichier"].split("/sujets/")[1]}">Corrigé</a>'
+                     f'<div class="ann-render"></div></div></details>')
     return (f'<details class="ann-card{classe}" data-g="{s["groupe"]}">'
             f'<summary><b>{s["annee"]}</b><small class="ann-ok">{ok}</small>'
             f'<small class="ann-meta">{s["session_court"]}</small></summary>'
