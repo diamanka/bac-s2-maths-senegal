@@ -402,6 +402,16 @@ def main():
     canonical = {}
     for p in sorted(paths, key=lambda p:(not bool(re.search(r'\d{4}_g[123][ab]?_(?:sujet|corrige)\.pdf$',p)),p)):
         canonical.setdefault((meta[p][0],dims[p][3]),p)
+    # Le PDF appelé 2025 dans l'ancien dossier S1A/S2A contient en réalité
+    # l'épreuve 2024GS28NA0134. Les deux originaux Office 2024 et 2025 sont
+    # vérifiés, distincts. Préférer le chemin 2024 correctement nommé, sans
+    # supprimer ni remplacer aucun ancien fichier.
+    svt_2024_sha='c40746067a889197475c300e58178b7a26de17c4f2e3b3619578a5b062488efe'
+    svt_2024_canon='svt/s2/2024_g1_sujet.pdf'
+    svt_2024_ancien='svt/s1a-s2a/2025_g1_sujet.pdf'
+    for svt_path in (svt_2024_canon,svt_2024_ancien):
+        assert meta[svt_path][0]==svt_2024_sha and dims[svt_path][3]=='s',svt_path
+    canonical[(svt_2024_sha,'s')]=svt_2024_canon
     def canon(p): return canonical[(meta[p][0],dims[p][3])]
 
     authored = {}
@@ -821,6 +831,33 @@ def main():
                 entries[:]=[other for other in entries if not (
                     other.get('s')==x['href'] and other['y']==e['y'] and other['g'] in (e['g'],x.get('groupe',e['g'])))]
     runpy.run_path('tools/classer-annales-verifiees.py')['appliquer'](records, meta, canon)
+    # Repère secondaire Français S 2016, sans PDF ni code imprimé vérifiés.
+    # Les trois sujets sont consultables et le roman est recoupé par son auteur.
+    # Garder les deux cases ouvertes : documents complémentaires uniquement,
+    # aucun champ s/c/cl ajouté et aucune assimilation à un original.
+    fr2016_docs = [
+        dict(href='francais/s1/2016_g1_sujet-source-web.html', label='Énoncés : copie web recoupée, original PDF à retrouver'),
+        dict(href='corrections/francais-s-2016-g1-redige.html', label='Proposition corrigée non officielle pour s’entraîner'),
+    ]
+    assert all(Path(d['href']).is_file() for d in fr2016_docs)
+    for serie in ('s1', 's2'):
+        entries = records[serie, 'francais']
+        found = [e for e in entries if e['y'] == 2016 and e['g'] == 1]
+        if len(found)>1:
+            # Ne jamais rattacher une source non authentifiée à une variante au hasard.
+            continue
+        if found:
+            e=found[0]
+        else:
+            e=dict(y=2016, g=1, seul=True)
+            entries.append(e)
+        if not (e.get('s') or e.get('scan')):
+            e['source_web_recue']=True
+            e['series_note']='Source web recoupée · original PDF et code à retrouver'
+        for d in fr2016_docs:
+            if not any(x.get('href') == d['href'] for x in e.setdefault('documents',[])):
+                e['documents'].append(dict(d))
+
     # Afficher les sujets d’anglais sans la clé annexée. Le document complet
     # reste accessible, sans promouvoir sa clé comme corrigé autonome.
     for r in json.loads(read('tools/sujets-anglais-corriges-extraits.json')):
@@ -1618,6 +1655,18 @@ def main():
         pages_matiere[s,'maths']=f'{s}/maths/index.html'
     for m in ('italien','russe'):
         pages_matiere['l1',m]=f'l1/{m}/index.html'
+    # Dossier combiné 2023GS26NA0132 : 2 pages de sujet, 8 de corrigé.
+    # Les dix images de lecture sont contrôlées par empreinte, sans dérivé PDF.
+    combine_2023_sha='3e0723e824cbf0d44844d75309ba9910255d05f86f4f271445a159d0b2488253'
+    combine_2023_pdf='maths/s2/2023_g1_sujet.pdf'
+    assert meta[combine_2023_pdf][0]==combine_2023_sha,combine_2023_pdf
+    combine_2023_images=json.loads(read('tools/maths-s2-2023-combine-images.json'))
+    for composition,images in combine_2023_images.items():
+        for image,sha in images.items():
+            assert hashlib.sha256(Path(image).read_bytes()).hexdigest()==sha,image
+    def combine_2023_document(href):
+        path=urlsplit(href or '').path
+        return path in meta and meta[path][0]==combine_2023_sha
     def cards(page,buckets, annual=False, maths=False, revision_lien=True):
         out=[]
         groups={str(e['g']) if e['g'] not in (3,4) else 'r' for entries in buckets.values() for e in entries}
@@ -1669,22 +1718,32 @@ def main():
             for e in entries:
                 subject=bool(e.get('s') or e.get('scan'))
                 corrected=bool(e.get('c') or e.get('cl') or e.get('scan_c') or e.get('corrige_images'))
-                status=(('Sujet + corrigé partiel' if e.get('corrige_partiel') else 'Sujet + corrigé') if corrected else 'Sujet seul') if subject else 'Pas de sujet disponible'
+                status=(('Sujet + corrigé partiel' if e.get('corrige_partiel') else 'Sujet + corrigé') if corrected else 'Sujet seul') if subject else ('Source web · PDF à retrouver' if e.get('source_web_recue') else 'Pas de sujet disponible')
                 links=[]; corrections=[]
-                if e.get('sujet_distant'):
+                separer_2023=(m=='maths' and e['y']==2023 and e['g']==1 and not e.get('scan')
+                              and combine_2023_document(e.get('s')))
+                if separer_2023:
+                    links.append(doc('sujets.html?ser=s2&g=1&y=2023','Sujet',list(combine_2023_images['images_sujet']),True))
+                elif e.get('sujet_distant'):
                     cible=escape(url(page,e['sujet_extrait']))
                     links.append(f'<p><a href="{cible}">Sujet</a> <small>(PDF complet, source externe)</small></p>')
                 elif e.get('s'): links.append(doc(e.get('sujet_extrait',e['s']),'Sujet',auto=True))
                 elif e.get('scan'): links.append(doc(e['scan'],'Sujet',e['imgs'][0],True))
-                if e.get('scan_c'):
+                if e.get('scan_c') and not separer_2023:
                     if e['scan_note']:
                         note='Corrigé non officiel.' if 'non officiel' in e['scan_note'].lower() else 'Esquisse officielle de corrigé.'
                         corrections.append('<p class="ann-note">'+note+'</p>')
                     corrections.append(doc(e['scan'],'Corrigé',e['imgs'][1],True))
-                if e.get('corrige_images'):
+                if e.get('corrige_images') and not separer_2023:
                     cimg=e['corrige_images']
                     corrections.append(doc(cimg['href'],'Corrigé',cimg['pages'],True))
-                if e.get('document_en_premier'):
+                if separer_2023:
+                    corrections.append(doc('sujets.html?ser=s2&g=1&y=2023&corr=1','Corrigé',list(combine_2023_images['images_corrige']),True))
+                    if e.get('c') and not combine_2023_document(e['c']):
+                        corrections.append(doc(e['c'],'Autre corrigé PDF',auto=False))
+                    if e.get('cl'):
+                        corrections.append(doc(e['cl'],'Corrigé rédigé (non officiel)',auto=False))
+                elif e.get('document_en_premier'):
                     corrections.extend((doc(e['cl'],'Corrigé rédigé (format document)',auto=True),doc(e['c'],'Télécharger le corrigé PDF')))
                 else:
                     if e.get('c'):
@@ -1692,7 +1751,10 @@ def main():
                     if e.get('cl'): corrections.append(doc(e['cl'],'Corrigé rédigé partiel (non officiel)' if e.get('corrige_partiel') else 'Corrigé rédigé (non officiel)',auto=not (e.get('c') or e.get('scan_c') or e.get('corrige_images'))))
                 only_aid=e.get('aide') and (not e.get('cl') and not re.match(r'^Corrigé',e['aide'],re.I))
                 if corrections: links.append('<details class="ann-correction"><summary>'+('Voir le document' if only_aid else 'Voir le corrigé')+'</summary>'+''.join(corrections)+'</details>')
-                documents=e.get('documents',())
+                documents=list(e.get('documents',()))
+                if separer_2023:
+                    documents=[d for d in documents if d.get('href')!=e['s']]
+                    documents.append(dict(href=e['s'],label='PDF complet : sujet pages 1–2, corrigé pages 3–10'))
                 # Certains cahiers scannés regroupent la version PDF sous
                 # « Autres documents ». Conserver l’accès au compagnon de
                 # cette version, dont la page cite précisément le PDF.
@@ -1702,12 +1764,21 @@ def main():
                     links.append(f'<p class="ann-illustration-link"><strong><a href="{escape(url(page,x["href"]))}">{escape(x["label"])}</a></strong></p>')
                 others=[x for x in documents if x.get('type')!='illustration']
                 if others:
-                    links.append('<details class="ann-correction"><summary>Documents complémentaires</summary>'
+                    links.append('<details class="ann-correction"'+(' open' if e.get('source_web_recue') else '')+'><summary>Documents complémentaires</summary>'
                                  + ''.join(f'<p><a href="{escape(url(page,x["href"]))}">{escape(x["label"])}</a></p>' for x in others)+'</details>')
                 if e.get('alternatives'):
                     other=[]
                     for v in e['alternatives']:
-                        docs=[doc(v[k],txt) for k,txt in [('s','Sujet'),('c','Corrigé'+(' — statut non vérifié' if v.get('cn') else '')),('cl','Corrigé rédigé (non officiel)')] if v.get(k)]
+                        docs=[]
+                        pdf_combine_affiche=False
+                        for k,txt in [('s','Sujet'),('c','Corrigé'+(' — statut non vérifié' if v.get('cn') else '')),('cl','Corrigé rédigé (non officiel)')]:
+                            if not v.get(k): continue
+                            if m=='maths' and e['y']==2023 and e['g']==1 and combine_2023_document(v[k]):
+                                if not pdf_combine_affiche:
+                                    docs.append(doc(v[k],'PDF complet : sujet pages 1–2, corrigé pages 3–10'))
+                                    pdf_combine_affiche=True
+                            else:
+                                docs.append(doc(v[k],txt))
                         other.append('<div class="ann-variant">'+''.join(docs)+'</div>')
                     links.append('<details class="ann-alternatives"><summary>Autres documents</summary>'+''.join(other)+'</details>')
                 ok=' class="ann-ok"' if subject and corrected else ''
@@ -2172,7 +2243,7 @@ function home(){
   var entries=L();
   if(!entries.length)h+='<p class="note">Aucun document pour ce groupe.</p>';
   h+='<div class="ann-grid">'+entries.map(function(e,i){
-    var status=e.s?(e.c||e.cl?(e.corrige_partiel?'Sujet + corrigé partiel':'Sujet + corrigé'):'Sujet seul'):'Pas de sujet disponible';
+    var status=e.s?(e.c||e.cl?(e.corrige_partiel?'Sujet + corrigé partiel':'Sujet + corrigé'):'Sujet seul'):(e.source_web_recue?'Source web · PDF à retrouver':'Pas de sujet disponible');
     var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';
     return '<button type="button" class="yr ann-card" data-g="'+e.g+'" data-i="'+i+'"><b>'+e.y+'</b><small'+(e.s&&(e.c||e.cl)?' class="ann-ok"':'')+'>'+status+'</small>'+(meta?'<small class="ann-meta">'+esc(meta)+'</small>':'')+'</button>';
   }).join('')+'</div></div>';
@@ -2187,6 +2258,7 @@ function show(e){
   var h='<div class="ann-ui"><button class="back" id="bk">← Toutes les années</button><h2>'+e.y+' · '+GROUPS[e.g]+'</h2>';
   if(e.sujet_distant)h+='<p><a href="'+esc(e.sujet_extrait)+'">Sujet</a> <small>(PDF complet, source externe)</small></p>';
   else if(e.s)h+=reader(e.sujet_extrait||e.s,'Sujet',true);
+  else if(e.source_web_recue)h+='<p>La copie web est consultable ; original PDF et code à retrouver. Voir les documents complémentaires.</p>';
   else h+='<p>Pas de sujet disponible</p>';
   if(e.document_en_premier)h+='<details id="corr" class="ann-correction"><summary>Voir le corrigé</summary>'+reader(e.cl,'Corrigé rédigé (format document)',true)+reader(e.c,'Télécharger le corrigé PDF',false)+'</details>';
   else if(e.c||e.cl)h+='<details id="corr" class="ann-correction"><summary>'+(e.aide?'Voir le document':'Voir le corrigé')+'</summary>'+(e.c?reader(e.c,e.aide?esc(e.aide):'Corrigé'+(e.cn?' — statut non vérifié':''),true):'')+(e.cl?reader(e.cl,e.corrige_partiel?'Corrigé rédigé partiel (non officiel)':'Corrigé rédigé (non officiel)',!e.c):'')+'</details>';
@@ -2232,7 +2304,7 @@ home();
       h+='<p class="ann-illustration-link"><strong><a href="'+esc(doc.href)+'">'+esc(doc.label)+'</a></strong></p>';
     });
     var supplements=e.documents.filter(function(doc){return doc.type!=='illustration';});
-    if(supplements.length)h+='<details class="ann-correction"><summary>Documents complémentaires</summary>'+supplements.map(function(doc){return '<p><a href="'+esc(doc.href)+'">'+esc(doc.label)+'</a></p>'}).join('')+'</details>';
+    if(supplements.length)h+='<details class="ann-correction"'+(e.source_web_recue?' open':'')+'><summary>Documents complémentaires</summary>'+supplements.map(function(doc){return '<p><a href="'+esc(doc.href)+'">'+esc(doc.label)+'</a></p>'}).join('')+'</details>';
   }"""
         rendered = rendered.replace("  app.innerHTML=h+'</div>';", docs+"\n  app.innerHTML=h+'</div>';")
     return rendered
