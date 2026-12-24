@@ -2238,3 +2238,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 2026-12-24 11 h 20 (Paris) — Claude (Ousmane), Première S2 : deuxième langue
 - Demande d'Ousmane : en Première S2, une deuxième langue est possible. Ajout des six langues vivantes (espagnol, allemand, arabe, italien, portugais, russe) à la liste de Première S2 dans `tools/generer-lycee.py` ; pages régénérées. Liste exacte des langues à confirmer par Ousmane. Cache v635.
+
+### 2026-12-24 11 h 30 (Paris) — Claude (Ousmane), Première S2 : langues précisées
+- Précision d'Ousmane : en Première S2, l'anglais est la LV1 et la deuxième langue peut être l'allemand, l'espagnol ou le portugais. Liste S2 corrigée (trois langues seulement : allemand, espagnol, portugais ; arabe, italien et russe retirés de S2). Cache v636.

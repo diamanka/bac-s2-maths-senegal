@@ -21,6 +21,7 @@ PH = ("philosophie", "Philosophie")
 ECO = ("economie", "Économie")
 LV2 = [("espagnol", "Espagnol"), ("allemand", "Allemand"), ("arabe", "Arabe"),
        ("italien", "Italien"), ("portugais", "Portugais"), ("russe", "Russe")]
+LV2_S = [("allemand", "Allemand"), ("espagnol", "Espagnol"), ("portugais", "Portugais")]
 ANC = [("latin", "Latin"), ("grec", "Grec")]
 
 NIVEAUX = {
@@ -30,7 +31,7 @@ NIVEAUX = {
             ("s1", "S1", "Sciences exactes", "Mathématiques et sciences physiques en dominante.",
              [M, PC, SVT, FR, EN, HG]),
             ("s2", "S2", "Sciences expérimentales", "SVT, sciences physiques et mathématiques en dominante.",
-             [M, PC, SVT, FR, EN, HG] + LV2),
+             [M, PC, SVT, FR, EN, HG] + LV2_S),
             ("l1", "L1", "Lettres et langues", "Français, philosophie et langues en dominante.",
              [FR, PH, EN, HG, M] + LV2 + ANC),
             ("l2", "L2", "Sciences sociales et humaines", "Histoire-géographie, philosophie, français et langues en dominante.",
