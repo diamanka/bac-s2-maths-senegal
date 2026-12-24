@@ -2267,3 +2267,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 24/12 14 h 00 — Encadrés d'introduction uniformes (fiches ocre, exercices violet)
 - Lycée : onglet Exercices corrigé (cartes en double) ; encadrés ajoutés sur Fiches et Exercices. Terminale : encadré ocre sur les listes de fiches (CSS `exercices-ui.css`).
+
+### 24/12 14 h 15 — Accueil : cartes de niveau retirées (doublon avec le menu du haut)
+- `index.html` : seul le menu (Accueil, Collège, Lycée, Concours) reste ; Terminale accessible via Lycée.
