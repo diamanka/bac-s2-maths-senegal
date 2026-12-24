@@ -1,0 +1,24 @@
+/* SVT Terminale — palettes lisibles sans modifier les contenus ni les figures. */
+:root[data-svt-palette="cardio"]{--svt-banner-start:#69251f;--svt-banner-end:#943d34;--svt-reading:#8d2920;--svt-reading-dark:#ffb6ad}
+:root[data-svt-palette="immunite"]{--svt-banner-start:#512866;--svt-banner-end:#70427d;--svt-reading:#633278;--svt-reading-dark:#e2c6ff}
+:root[data-svt-palette="reproduction"]{--svt-banner-start:#63450c;--svt-banner-end:#8a5a10;--svt-reading:#79520a;--svt-reading-dark:#f6c982}
+:root[data-svt-palette="vegetal"]{--svt-banner-start:#145c38;--svt-banner-end:#226a44;--svt-reading:#175c38;--svt-reading-dark:#a6efb8}
+:root[data-svt-palette="nerf"]{--svt-banner-start:#145b51;--svt-banner-end:#1d6b60;--svt-reading:#145b51;--svt-reading-dark:#a8eddb}
+:root[data-svt-palette="genetique"]{--svt-banner-start:#153f78;--svt-banner-end:#225c94;--svt-reading:#194c84;--svt-reading-dark:#bad7ff}
+:root[data-svt-palette] header.hero{background:linear-gradient(135deg,var(--svt-banner-start),var(--svt-banner-end))!important;color:#fff!important}
+:root[data-svt-palette] header.hero h1,:root[data-svt-palette] header.hero p{color:#fff!important;opacity:1}
+:root[data-svt-palette]:not([data-theme="dark"]) header.hero~main .box :is(h2,h3,.hl,b,strong){color:var(--svt-reading)}
+:root[data-svt-palette]:not([data-theme="dark"]) header.hero~main .box.ex :is(h2,h3){color:#12624e}
+:root[data-svt-palette]:not([data-theme="dark"]) header.hero~main .box.meth :is(h2,h3){color:#5f337a}
+:root[data-svt-palette]:not([data-theme="dark"]) header.hero~main .box.piege :is(h2,h3){color:#98372f}
+:root[data-svt-palette]:not([data-theme="dark"]) header.hero~main .box .dt{color:#174c89}
+:root[data-svt-palette][data-theme="dark"] header.hero~main .box :is(h2,h3,.hl,b,strong){color:var(--svt-reading-dark)}
+:root[data-svt-palette][data-theme="dark"] header.hero~main .box.ex :is(h2,h3){color:#91e6d3}
+:root[data-svt-palette][data-theme="dark"] header.hero~main .box.meth :is(h2,h3){color:#dcc1ff}
+:root[data-svt-palette][data-theme="dark"] header.hero~main .box.piege :is(h2,h3){color:#ffb6ad}
+:root[data-svt-palette][data-theme="dark"] header.hero~main .box .dt{color:#bad7ff}
+:root[data-svt-palette] header.hero~main .box :is(.hl,.dt,b,strong){font-weight:750}
+:root[data-svt-palette] header.hero~main .box a :is(b,strong){color:inherit}
+:root[data-svt-palette] header.hero~main .box table :is(th,td) .dt,:root[data-svt-palette] header.hero~main .box table th[scope="row"]{font-size:1.04em;font-weight:750}
+:root[data-svt-palette] header.hero~main .box a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media print{:root[data-svt-palette] header.hero{background:#fff!important;color:#111!important;border-bottom:1px solid #444}:root[data-svt-palette] header.hero h1,:root[data-svt-palette] header.hero p{color:#111!important}}
