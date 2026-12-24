@@ -95,6 +95,9 @@ body main :is(.serie,.fiche,.fcard)[style*="--c2:#ffb703" i]{--abs-readable-c2:#
 body main :is(.serie,.fiche,.fcard)[style*="--c1:#45b39d" i]{--abs-readable-c1:#2c7466}
 body main :is(.serie,.fiche,.fcard)[style*="--c2:#45b39d" i]{--abs-readable-c2:#2c7466}
 
+/* Une hauteur commune par rangée de chapitres (Lycée) ; pas de troncature des titres. */
+body main .cards-fiches > li > .fiche{height:100%}
+
 /* Les quatre séries de Première restent alignées sur deux colonnes lorsque l’écran le permet. */
 @media(min-width:560px){
   body main .grid:has(>a.serie:not(.mat)):not(:has(>a.serie.mat)){grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
