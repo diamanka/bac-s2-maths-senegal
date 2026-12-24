@@ -50,6 +50,19 @@ MATIERES_EN_TETE = {
     't1-t2': ('maths', 'physique'),
 }
 
+# (série, matière absorbée) -> (matière d’accueil, libellé des documents absorbés, libellé des documents d’accueil)
+FUSIONS = {
+    ('la','litterature-arabe'): ('arabe','Littérature arabe','Langue arabe'),
+    ('la','etudes-islamiques'): ('civilisation','Études islamiques','Civilisation arabo-islamique'),
+    ('s1a','litterature-arabe'): ('arabe','Littérature arabe','Langue arabe'),
+    ('s2a','litterature-arabe'): ('arabe','Littérature arabe','Langue arabe'),
+}
+TITRES_FUSION = {
+    ('la','arabe'): 'Langue et littérature arabes', ('la','civilisation'): 'Civilisation arabo-islamique et études islamiques',
+    ('s1a','arabe'): 'Langue et littérature arabes', ('s2a','arabe'): 'Langue et littérature arabes',
+}
+pages_fusionnees = {}
+
 MATIERE_PAR_FICHIER = {'technique/s3/bac-2024-s3-anglais-corrige-g1.pdf': 'construction-mecanique'}
 
 def ordre_matiere(serie, matiere):
@@ -1543,6 +1556,21 @@ def main():
                     orphelin = dict(y=r['annee'], g=r['groupe'], cl=r['corrige'], seul=True)
                     es[:] = [e for e in es if e != orphelin]
     retirer_carte_anglais_2021_redondante()
+    # Séries non prioritaires : matières voisines regroupées dans un seul onglet.
+    # Chaque document garde son étiquette d’origine (champ « edition »).
+    for (s_src,m_src),(m_dst,lib_src,lib_dst) in FUSIONS.items():
+        src=records.pop((s_src,m_src),[])
+        if not src: continue
+        dst=records[s_src,m_dst]
+        for e in dst: e.setdefault('edition',lib_dst)
+        for e in src:
+            e=dict(e); e['edition']=lib_src; dst.append(e)
+        dst.sort(key=lambda e:(-e['y'],e['g'],e.get('edition','')))
+        for pg in [q for q,v in config.items() if (v[3],v[4])==(s_src,m_src)]:
+            del config[pg]
+            pages_fusionnees[pg]=(s_src,m_dst)
+    for pg,(s_,m_) in pages_fusionnees.items():
+        write(str(pg),'<!doctype html><html lang="fr"><meta charset="utf-8"><title>Page regroupée</title><meta http-equiv="refresh" content="0;url=../'+m_+'/index.html"><link rel="canonical" href="../'+m_+'/index.html"><p><a href="../'+m_+'/index.html">Cette matière est regroupée ici.</a></p></html>')
     for p,(h,a,b,s,m) in config.items():
         entries=records.get((s,m),[])
         if m=='histoire-geographie': entries=sorted(entries+records.get((s,'histoire'),[]),key=lambda e:(-e['y'],e['g']))
@@ -1553,7 +1581,7 @@ def main():
         h=h[:a]+json.dumps({s:data},ensure_ascii=False).replace('</','<\\/')+h[b:]
         h=re.sub(r'var SER\s*=.*?;', 'var SER='+json.dumps(s)+';', h,count=1)
         h=re.sub(r'var G\s*=.*?;', 'var G=Number(new URLSearchParams(location.search).get("g") ?? (DATA[SER].find(e=>e.g===1)||DATA[SER][0]||{g:1}).g);',h,count=1)
-        ttl=f'Annales du Bac {label(s)} – {matlabel(m)}'
+        ttl=f'Annales du Bac {label(s)} – {TITRES_FUSION.get((s,m),matlabel(m))}'
         h=re.sub(r'<title>.*?</title>',f'<title>{escape(ttl)}</title>',h,count=1,flags=re.S)
         h=re.sub(r'(<h1 id="htitle">).*?(</h1>)',lambda q:q[1]+escape(ttl)+q[2],h,count=1,flags=re.S)
         h=re.sub(r'(<p id="hsub">).*?(</p>)',lambda q:q[1]+'Baccalauréat du Sénégal · sujets et corrigés par groupe'+q[2],h,count=1,flags=re.S)
@@ -1571,10 +1599,10 @@ def main():
         h=re.sub(r'^var G=.*?;$',lambda q:q[0].replace('var G=Number(', 'var G=(new URLSearchParams(location.search).get("g")==="all")?"all":Number(',1),h,count=1,flags=re.M)
         if '// Annales : interface commune' in h:
             a0=h.index('// Annales : interface commune'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=True, s2_corrections=True)+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie') or any(e.get('edition') for e in entries) and (s,m) in TITRES_FUSION, supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=True, s2_corrections=True)+h[b0:]
         else:
             a0=h.index('function L()'); b0=h.index('</script>',a0)
-            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie'), supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=True, s2_corrections=True)+h[b0:]
+            h=h[:a0]+interface(h[a0:b0], editions=(s,m)==('la','philosophie') or any(e.get('edition') for e in entries) and (s,m) in TITRES_FUSION, supplements=any(e.get('documents') for e in entries), series_notes=any(e.get('series_note') for e in entries), all_groups=True, s2_corrections=True)+h[b0:]
         if 'id="pt-ann"' in h:
             h=re.sub(r"^  h\+='<div class=\"secs\"'?.*?\[\[\"ann\",\"📄 Annales du Bac\"\]\]\.map.*?\n",'',h,flags=re.M)
         h=revision['inserer'](h,p,m,fiches,url,matlabel)
@@ -1694,13 +1722,13 @@ def main():
                     ordinal[key]+=1
                     group_label+=f'<small class="ann-meta">Sujet {ordinal[key]}</small>'
                 rows.append(f'<details class="ann-card" data-g="{e["g"]}"'+('' if visible else ' hidden')+f'><summary><b>{e["y"]}</b><small{ok}>{escape(status)}</small>{group_label}</summary><div class="ann-docs">'+''.join(links)+'</div></details>')
-            ttl='' if maths else '<h2>'+escape(matlabel(m)+(f' · {label(s)}' if annual else ''))+'</h2>'
+            ttl='' if maths else '<h2>'+escape(TITRES_FUSION.get((s,m),matlabel(m))+(f' · {label(s)}' if annual else ''))+'</h2>'
             ident=f' id="{escape(s+"-"+m if annual else m)}"'
             fiches_lien=''
             if revision_lien and not annual and not maths:
                 cible=pages_matiere.get((s,m))
                 if cible:
-                    fiches_lien=(f'<p class="matiere-acces"><a class="back" href="{escape(url(page,cible))}">Ouvrir {escape(matlabel(m))}</a> '
+                    fiches_lien=(f'<p class="matiere-acces"><a class="back" href="{escape(url(page,cible))}">Ouvrir {escape(TITRES_FUSION.get((s,m),matlabel(m)))}</a> '
                         f'<a class="back" href="{escape(url(page,cible+"#exercices"))}">Exercices</a></p>'+revision['lien'](page,m,fiches,url,matlabel))
             out.append(f'<section class="ch ann-section"{ident}>{ttl}{fiches_lien}<div class="ann-grid">'+''.join(rows)+'</div></section>')
         hint='Choisissez une épreuve.' if annual else 'Choisissez une année.'
@@ -1827,7 +1855,7 @@ def main():
             entrees=panel[s][s,m]; ys=[e['y'] for e in entrees]
             periode=f'Annales {ys[0]}' if min(ys)==max(ys) else f'Annales de {min(ys)} à {max(ys)}'
             cible=f'annales-par-serie/{s}/{m}/index.html'
-            tuiles.append(f'<a class="ch" href="{escape(url(f"{s}/index.html",cible))}"><b>{escape(matlabel(m))}</b><small>{periode} · {len(entrees)} épreuve{"s" if len(entrees)!=1 else ""} : sujets et corrigés lorsqu’ils existent.</small></a>')
+            tuiles.append(f'<a class="ch" href="{escape(url(f"{s}/index.html",cible))}"><b>{escape(TITRES_FUSION.get((s,m),matlabel(m)))}</b><small>{periode} · {len(entrees)} épreuve{"s" if len(entrees)!=1 else ""} : sujets et corrigés lorsqu’ils existent.</small></a>')
         # Matières propres à une série du couple, absentes du panneau commun :
         # sans ces tuiles, elles sont inaccessibles depuis l'accueil.
         if s=='s4-s5':
@@ -1876,7 +1904,7 @@ def main():
         if not entries:
             continue
         nav=f'<p class="matiere-raccourcis"><a href="{escape(url(p,"annees/index.html"))}">Index par année</a></p>'
-        content=page(p, f'Annales du Bac {label(serie)} – {matlabel(matiere)}',
+        content=page(p, f'Annales du Bac {label(serie)} – {TITRES_FUSION.get((serie,matiere),matlabel(matiere))}',
                      'Baccalauréat du Sénégal · sujets et corrigés par groupe',
                      cards(p, {key: entries}, revision_lien=False) + nav)
         content=revision['inserer'](content,p,matiere,fiches,url,matlabel)
@@ -2184,10 +2212,9 @@ home();
             "var meta=G==='all'||groupKey(e.g)==='r'?GROUPS[e.g]:'';",
         )
     if editions:
+        for meta_ in ("    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';", "    var meta=G==='all'||groupKey(e.g)==='r'?GROUPS[e.g]:'';"):
+            rendered = rendered.replace(meta_, meta_+"\n    if(e.edition)meta+=(meta?' · ':'')+e.edition;")
         rendered = rendered.replace(
-            "    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';",
-            "    var meta=groupKey(e.g)==='r'?GROUPS[e.g]:'';\n    if(e.edition)meta+=(meta?' · ':'')+e.edition;",
-        ).replace(
             "+e.y+' · '+GROUPS[e.g]+'</h2>';",
             "+e.y+' · '+GROUPS[e.g]+(e.edition?' · '+esc(e.edition):'')+'</h2>';",
         )

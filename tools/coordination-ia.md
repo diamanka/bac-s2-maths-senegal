@@ -2300,3 +2300,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ## 24/12 12 h 40 — Claude : visuels des matières et séries sur toutes les séries de terminale
 - `tools/generer-css-terminale.py` régénère le bloc de `mobile-fix.css` : sélecteurs `href^="slug/"` et `href*="/slug/"`, donc S1A, S2A, LA, LAR, S3, S4, S4-S5, S5, STEG, STIDD, T1-T2, F6 + cartes des séries techniques. Cache `bac-s2-v652`.
+
+## 24/12 13 h — Claude : regroupement de matières voisines (séries non prioritaires)
+- `FUSIONS` dans `tools/synchroniser-annales.py` : LA = Langue arabe + Littérature arabe ; Civilisation + Études islamiques ; S1A et S2A = Langue arabe + Littérature arabe. Chaque document garde son étiquette (champ `edition`). Anciennes pages de matière : redirection. `la/index.html` : tuiles mises à jour. Cache `bac-s2-v653`.
