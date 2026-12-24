@@ -115,12 +115,22 @@ from fiches_lycee.premiere_economie import ECO_L2
 from fiches_lycee.premiere_maths_l import MATHS_L
 from fiches_lycee.premiere_italien import ITA_L, ITA_S
 from fiches_lycee.premiere_allemand import ALL_L, ALL_S
+from fiches_lycee.premiere_portugais import POR_L, POR_S
+from fiches_lycee.premiere_russe import RUSSE
+from fiches_lycee.premiere_philosophie import PHILO_INIT_L
 from fiches_lycee.premiere_physique_l2 import PC_L2
 from fiches_lycee.premiere_svt_l2 import SVT_L2
 from fiches_lycee.premiere_arabe import ARABE_L
 from fiches_lycee.premiere_classiques import LATIN_L1, GREC_L1A
 
 LOTS = {
+    ("premiere", "s2", "portugais"): ("premiere-s2-portugais", _copy.deepcopy(POR_S)),
+    ("premiere", "l1", "portugais"): ("premiere-l1-portugais", _copy.deepcopy(POR_L)),
+    ("premiere", "l2", "portugais"): ("premiere-l2-portugais", _copy.deepcopy(POR_L)),
+    ("premiere", "l1", "russe"): ("premiere-l1-russe", _copy.deepcopy(RUSSE)),
+    ("premiere", "l2", "russe"): ("premiere-l2-russe", _copy.deepcopy(RUSSE)),
+    ("premiere", "l1", "philosophie"): ("premiere-l1-philosophie", _copy.deepcopy(PHILO_INIT_L)),
+    ("premiere", "l2", "philosophie"): ("premiere-l2-philosophie", _copy.deepcopy(PHILO_INIT_L)),
     ("premiere", "s2", "allemand"): ("premiere-s2-allemand", _copy.deepcopy(ALL_S)),
     ("premiere", "l1", "allemand"): ("premiere-l1-allemand", _copy.deepcopy(ALL_L)),
     ("premiere", "l2", "allemand"): ("premiere-l2-allemand", _copy.deepcopy(ALL_L)),
@@ -171,6 +181,11 @@ for (nk, sk, mk), (dossier, chaps) in LOTS.items():
             if prev and c["slug"].startswith("allemand-reg-") and prev[0].startswith("allemand-gc-"):
                 prev = None
             if nxt and c["slug"].startswith("allemand-gc-") and nxt[0].startswith("allemand-reg-"):
+                nxt = None
+        if nk == "premiere" and mk == "portugais":
+            if prev and c["slug"].startswith("portugais-normale-") and prev[0].startswith("portugais-gc-"):
+                prev = None
+            if nxt and c["slug"].startswith("portugais-gc-") and nxt[0].startswith("portugais-normale-"):
                 nxt = None
         (d / f"{c['slug']}.html").write_text(page(c, prev, nxt), encoding="utf-8")
         index.setdefault(f"{nk}/{sk}/{mk}", {})[c["titre"]] = f"fiches/{dossier}/{c['slug']}.html"

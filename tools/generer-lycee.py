@@ -18,6 +18,7 @@ FR = ("francais", "Français")
 EN = ("anglais", "Anglais")
 HG = ("histoire-geographie", "Histoire-Géographie")
 PH = ("philosophie", "Philosophie")
+PH_INIT = ("philosophie", "Philosophie · initiation facultative")
 ECO = ("economie", "Économie")
 LV2 = [("espagnol", "Espagnol"), ("allemand", "Allemand"), ("arabe", "Arabe"),
        ("italien", "Italien"), ("portugais", "Portugais"), ("russe", "Russe")]
@@ -154,10 +155,10 @@ NIVEAUX = {
              [M, PC, SVT, FR, EN, HG]),
             ("s2", "S2", "Sciences expérimentales", "SVT, sciences physiques et mathématiques en dominante.",
              [M, PC, SVT, FR, EN, HG] + LV2_S),
-            ("l1", "L1", "Lettres et langues", "Français, philosophie et langues en dominante.",
-             [FR, PH, EN, HG, M] + LV2 + ANC),
-            ("l2", "L2", "Sciences sociales et humaines", "Histoire-géographie, philosophie, français et langues en dominante.",
-             [FR, PH, HG, EN, M, PC, SVT, ECO] + LV2),
+            ("l1", "L1", "Lettres et langues", "Français et langues en dominante ; initiation philosophique facultative.",
+             [FR, PH_INIT, EN, HG, M] + LV2 + ANC),
+            ("l2", "L2", "Sciences sociales et humaines", "Histoire-géographie, français et langues en dominante ; initiation philosophique facultative.",
+             [FR, PH_INIT, HG, EN, M, PC, SVT, ECO] + LV2),
         ],
     },
     "seconde": {
@@ -232,7 +233,7 @@ import json as _json, pathlib as _pl
 _ip = _pl.Path(__file__).parent / "fiches-lycee-index.json"
 PRETES = _json.loads(_ip.read_text(encoding="utf-8")) if _ip.exists() else {}
 # Nouvelles ressources Première : ordre du parcours vérifié dans l’index des fiches.
-for _s, _m in (("l1","histoire-geographie"),("l2","histoire-geographie"),("l1","espagnol"),("l2","espagnol"),("s2","espagnol"),("l2","economie"),("l1","maths"),("l2","maths"),("l2","physique"),("s2","italien"),("l1","italien"),("l2","italien"),("l1","arabe"),("l2","arabe"),("l1","latin"),("l1","grec"),("l2","svt"),("s2","allemand"),("l1","allemand"),("l2","allemand")):
+for _s, _m in (("l1","histoire-geographie"),("l2","histoire-geographie"),("l1","espagnol"),("l2","espagnol"),("s2","espagnol"),("l2","economie"),("l1","maths"),("l2","maths"),("l2","physique"),("s2","italien"),("l1","italien"),("l2","italien"),("l1","arabe"),("l2","arabe"),("l1","latin"),("l1","grec"),("l2","svt"),("s2","allemand"),("l1","allemand"),("l2","allemand"),("s2","portugais"),("l1","portugais"),("l2","portugais"),("l1","russe"),("l2","russe"),("l1","philosophie"),("l2","philosophie")):
     _p=PRETES.get(f"premiere/{_s}/{_m}", {})
     if _p: CHAPITRES[("premiere",_s,_m)] = list(_p)
 
@@ -337,6 +338,7 @@ def main():
                 em, c1, c2 = MATIERE_STYLE.get(m[0], LANG_STYLE)
                 n = len(CHAPITRES.get((nk, sk, m[0]), []))
                 info = f"{n} chapitres" if n else DESC_MATIERE.get(m[0], "Fiches et exercices corrigés.")
+                if nk=="premiere" and sk=="s2" and m[0]=="russe": info="Option et programme à confirmer."
                 return (f'<a class="serie mat" href="{m[0]}/" style="--c1:{c1};--c2:{c2}">'
                         f'<span class="deco" aria-hidden="true">{DECO_MATIERE.get(m[0], DECO_LANG)}</span>'
                         f'<span class="lt">{em}</span><b>{escape(m[1])}</b><small>{info}</small></a>')
@@ -362,6 +364,9 @@ def main():
                     _anc_prem = nk == "premiere" and sk=="l1" and mk in ("latin","grec")
                     _svt_l_prem = nk == "premiere" and sk=="l2" and mk=="svt"
                     _de_prem = nk=="premiere" and sk in ("s2","l1","l2") and mk=="allemand"
+                    _pt_prem = nk=="premiere" and sk in ("s2","l1","l2") and mk=="portugais"
+                    _ru_prem = nk=="premiere" and sk in ("l1","l2") and mk=="russe"
+                    _ph_init = nk=="premiere" and sk in ("l1","l2") and mk=="philosophie"
                     _intro = ('<p>Fiches communes de Première : œuvres, repères, méthodes et exercices. <a href="../../francais-programme.html">Consulter le programme et les sources</a>.</p>' if _fr_prem
                               else '<p>Thèmes adaptés aux séries L ou S, fiches et exercices en anglais. <a href="../../anglais-programme.html">Consulter le programme et les sources</a>.</p>' if _en_prem
                               else '<p>Géographie : les 23 leçons du <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Geographie_Tle.pdf#page=33">programme publié par l’Office du Bac (PDF p.33–34)</a>. Histoire : 23 leçons du <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Histoire_Tle.pdf#page=24">programme d’histoire publié par l’Office du Bac (PDF p.24–25)</a>. Les listes de chapitres suivent les deux référentiels nationaux.</p>' if _hg_l_prem
@@ -374,32 +379,44 @@ def main():
                               else ('<p>Option Latin L1a/L1b : version, thème, lecture et versification. Repères du <a href="https://www.demarches-administratives.gouv.sn/storage/texte_references/brochure_troisieme_2004.pdf#page=10">CNOS</a> et des <a href="https://www.scribd.com/document/471466163/REAJUSTEMENT-DES-PROGRAMMES-SCOLAIRES-Copie-pdf">réajustements 2020</a>. Dossiers ciblés, programme annuel non retrouvé.</p>' if mk=="latin" else '<p>Option Grec ancien L1a uniquement : explication de textes, version, thème et scansion. Repères du <a href="https://www.demarches-administratives.gouv.sn/storage/texte_references/brochure_troisieme_2004.pdf#page=10">CNOS</a> et des <a href="https://www.scribd.com/document/471466163/REAJUSTEMENT-DES-PROGRAMMES-SCOLAIRES-Copie-pdf">réajustements 2020</a>. Dossiers ciblés, programme annuel non retrouvé.</p>') if _anc_prem
                               else '<p>Neuf leçons de SVT L2 d’après le <a href="https://asprofsvt.com/wp-content/uploads/2021/11/programme-SVT-2e-cycle-2015.pdf#page=47">programme national de septembre 2015 (copie publique, p.47 et 49–55)</a>. Fiches et exercices adaptés aux objectifs de la série.</p>' if _svt_l_prem
                               else '<p>Allemand LV choisi : <strong>deux parcours distincts</strong>, choisissez celui suivi avec votre professeur. Grands commençants (GC), <a href="https://fr.scribd.com/document/849148659/2-Ph-Allemand-Premiere-2025-Iapg">PHARES de Pikine-Guédiawaye 2024–2025</a> ; réguliers, <a href="https://www.cemdjibrildiaw.com/wp-content/uploads/2025/03/phares-allemand-2017-2018.pdf#page=42">PHARES Thiès 2017–2018 (p.42–51)</a>, actualisation nationale non confirmée. Dossiers pédagogiques, pas programme national exhaustif.</p>' if _de_prem
+                              else '<p>Portugais LV choisi : deux parcours distincts, d’après la <a href="https://www.scribd.com/document/934609692/Circulaire-Programme-de-PLE-Scan">circulaire IGEF du 21 mars 2025</a> (copie web intégrale consultée). Grands commençants : objectifs 6–10 du niveau intermédiaire ; normale : niveau avancé, thèmes 1–4 (famille, statut des femmes, éducation/jeunesse, loisirs). Suivez le parcours de votre professeur.</p>' if _pt_prem
+                              else '<p>Russe LV2 choisi en L’1/L2 : ressources de transition fondées sur des repères historiques et linguistiques. Programme détaillé actuel de Première non retrouvé. <a href="https://www.vie-publique.sn/docs/64dfdb51-9b8e-44c3-9d09-d7ca491634af/JO-4274-du-01-fevrier-1973.pdf#page=68">Décret de 1972 (historique, non confirmé en vigueur)</a>.</p>' if _ru_prem
+                              else '<p><strong>Initiation FACULTATIVE à la philosophie</strong>, en préparation de la Terminale ; aucune matière nationale obligatoire de Première ainsi attestée. Voir <a href="https://lesoleil.sn/opinions/tribune-dexpert/lepreuve-de-philosophie-au-dela-des-polemiques-par-bado-ndoye/">l’explication de Bado Ndoye, inspecteur général de philosophie (21 juillet 2026)</a>. Dossiers méthodologiques originaux, non programme officiel.</p>' if _ph_init
                               else '<p>Une fiche par chapitre du programme : l’essentiel du cours, les formules et une méthode.</p>')
                     fiches = ('<div class="intro-box"><span class="badge">Révision</span><h2>Fiches de révision</h2>'
                               + _intro + '</div><ul class="cards-fiches">') + "".join(
                         (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i + 1}</span><b>{escape(c)}</b><small>Fiche leçon · {T} {sl} · disponible</small></a></li>'
+                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>Fiche leçon · {T} {sl} · disponible</small></a></li>'
                          if c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
                          f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i + 1}</span><b>{escape(c)}</b><small>Fiche · {T} {sl} · bientôt</small></span></li>')
+                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>Fiche · {T} {sl} · bientôt</small></span></li>')
                         for i, c in enumerate(chs)) + '</ul>'
                     exos = ('<div class="intro-box"><span class="badge">Entraînement</span><h2>Exercices corrigés</h2>'
                             '<p>Dans le même ordre que les fiches : essayez d’abord, puis ouvrez le corrigé.</p></div>'
                             '<ul class="cards-fiches">' + "".join(
                         (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}#entrainement" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i + 1}</span><b>{escape(c)}</b><small>{"3 exercices et sujets types corrigés" if _hg_l_prem else "5 exercices corrigés"} · {T} {sl}</small></a></li>'
-                         if (_fr_prem or _en_prem or _hg_l_prem or _esp_prem or _eco_prem or _math_l_prem or _pc_l_prem or _ita_prem or _ar_prem or _anc_prem or _svt_l_prem or _de_prem or (nk == "premiere" and sk in ("s1", "s2") and mk == "svt" and c == "Biologie · Organisation structurale et ultrastructurale de la cellule")) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
+                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>{"3 exercices et sujets types corrigés" if _hg_l_prem else "5 exercices corrigés"} · {T} {sl}</small></a></li>'
+                         if (_fr_prem or _en_prem or _hg_l_prem or _esp_prem or _eco_prem or _math_l_prem or _pc_l_prem or _ita_prem or _ar_prem or _anc_prem or _svt_l_prem or _de_prem or _pt_prem or _ru_prem or _ph_init or (nk == "premiere" and sk in ("s1", "s2") and mk == "svt" and c == "Biologie · Organisation structurale et ultrastructurale de la cellule")) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
                          f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>')
+                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>')
                         for i, c in enumerate(chs)) + '</ul>')
-                    if _de_prem:
-                        marker=f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][chs[6]]}'
+                    if _de_prem or _pt_prem:
+                        cut=6 if _de_prem else 5
+                        marker=f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][chs[cut]]}'
+                        first_track="Parcours GC · Grands commençants (plus 2)" if _de_prem else "Parcours GC · Niveau intermédiaire (objectifs 6–10)"
+                        second_track="Parcours régulier (plus 3)" if _de_prem else "Parcours normal · Niveau avancé (thèmes 1–4)"
                         def separate_tracks(markup):
-                            markup=markup.replace('<ul class="cards-fiches">','<h3>Parcours GC · Grands commençants (plus 2)</h3><ul class="cards-fiches">',1)
-                            if marker not in markup: raise ValueError("Missing German track boundary")
-                            return markup.replace(marker,'</ul><h3>Parcours régulier (plus 3)</h3><ul class="cards-fiches">'+marker,1)
+                            markup=markup.replace('<ul class="cards-fiches">',f'<h3>{first_track}</h3><ul class="cards-fiches">',1)
+                            if marker not in markup: raise ValueError("Missing language track boundary")
+                            return markup.replace(marker,f'</ul><h3>{second_track}</h3><ul class="cards-fiches">'+marker,1)
                         fiches=separate_tracks(fiches)
                         exos=separate_tracks(exos)
+                    if _ph_init:
+                        exos=exos.replace("Dans le même ordre que les fiches : essayez d’abord, puis ouvrez le corrigé.","Entraînement facultatif au raisonnement : essayez d’abord, puis ouvrez le corrigé.")
+                elif nk=="premiere" and sk=="s2" and mk=="russe":
+                    fiches=('<div class="soon"><p><strong>Option russe en Première S2 : offre et programme à confirmer.</strong> Aucun programme actuel spécifique S2 n’a été retrouvé. Si votre établissement propose cette langue, '
+                            'les <a href="../../l1/russe/">ressources de transition L’1/L2</a> peuvent servir d’entraînement complémentaire, selon votre professeur ; elles ne sont pas un programme S2.</p></div>')
+                    exos=('<div class="soon"><p><strong>Entraînement facultatif.</strong> <a href="../../l1/russe/#exercices">Consulter les exercices de transition L’1/L2</a> sans les assimiler à un programme S2.</p></div>')
                 else:
                     fiches = ('<div class="soon"><p><strong>En préparation.</strong> '
                               'Une fiche par chapitre du programme officiel, comme en terminale.</p></div>')
@@ -419,7 +436,7 @@ def main():
                          f'<section class="panel exos" id="exercices" role="tabpanel" aria-labelledby="t-exercices">{exos}</section>'
                          f'<a class="back" href="../">← {T} {sl}</a>' + TABS_JS)
                 page(f"lycee/{nk}/{sk}/{mk}/index.html", f"{ml} — {T} {sl}",
-                     (f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices." if nk=="premiere" and ((sk in ("l1","l2") and mk=="histoire-geographie") or (sk in ("s2","l1","l2") and mk=="espagnol") or (sk=="l2" and mk=="economie") or (sk in ("l1","l2") and mk=="maths") or (sk=="l2" and mk=="physique") or (sk in ("s2","l1","l2") and mk=="italien") or (sk in ("l1","l2") and mk=="arabe") or (sk=="l1" and mk in ("latin","grec")) or (sk=="l2" and mk=="svt") or (sk in ("s2","l1","l2") and mk=="allemand")) else f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices (en préparation)."), r,
+                     (f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices." if nk=="premiere" and ((sk in ("l1","l2") and mk=="histoire-geographie") or (sk in ("s2","l1","l2") and mk=="espagnol") or (sk=="l2" and mk=="economie") or (sk in ("l1","l2") and mk=="maths") or (sk=="l2" and mk=="physique") or (sk in ("s2","l1","l2") and mk=="italien") or (sk in ("l1","l2") and mk=="arabe") or (sk=="l1" and mk in ("latin","grec")) or (sk=="l2" and mk=="svt") or (sk in ("s2","l1","l2") and mk in ("allemand","portugais")) or (sk in ("l1","l2") and mk in ("russe","philosophie")) or (sk=="s2" and mk=="russe")) else f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices (en préparation)."), r,
                      f"{escape(ml)} · {T} {sl}",
                      ("Fiches de révision et exercices corrigés. Programme tiré du web (non officiel), à vérifier."
                       if (nk == "premiere" and sk in ("s1","s2") and mk == "maths") else
@@ -434,6 +451,10 @@ def main():
                       "Ressources ciblées de l’option Grec ancien L1a, programme annuel non retrouvé." if nk=="premiere" and sk=="l1" and mk=="grec" else
                       "Fiches SVT L2 selon le programme de la Commission nationale, septembre 2015." if nk=="premiere" and sk=="l2" and mk=="svt" else
                       "Deux parcours autonomes d’allemand LV : grands commençants ou réguliers." if nk=="premiere" and sk in ("s2","l1","l2") and mk=="allemand" else
+                      "Portugais LV choisi : parcours GC ou normal, circulaire IGEF 2025." if nk=="premiere" and sk in ("s2","l1","l2") and mk=="portugais" else
+                      "Russe LV2 : ressources de transition non officielles, option L’1/L2." if nk=="premiere" and sk in ("l1","l2") and mk=="russe" else
+                      "L’offre russe en Première S2 et son programme restent à confirmer." if nk=="premiere" and sk=="s2" and mk=="russe" else
+                      "Initiation philosophique facultative pour préparer la Terminale ; non programme officiel de Première." if nk=="premiere" and sk in ("l1","l2") and mk=="philosophie" else
                       "Fiches de révision et exercices corrigés, selon le programme officiel."), corps)
     r = "../"
     corps = ('<div class="grid">'
