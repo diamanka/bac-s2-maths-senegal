@@ -128,6 +128,8 @@ for n,(q,a) in tasks_g.items(): task(GEO[n-1],q,a)
 
 from .premiere_hg_detail_suite import enrichir as enrichir_detail_suite
 enrichir_detail_suite(HIST,GEO)
+from .premiere_geo_suite import enrichir as enrichir_geo_suite
+enrichir_geo_suite(GEO)
 
 HG_L=deepcopy(HIST+GEO)
 HG_S=deepcopy(HIST+GEO)
