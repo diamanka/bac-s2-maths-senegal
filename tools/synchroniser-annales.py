@@ -1247,7 +1247,7 @@ def main():
                 corpus = records[serie,r['matiere']]
                 assert all(e.get('code') != r['code'] or v and e.get('s') == v['sujet'] for e in corpus), (serie,p)
                 nouvelle = dict(y=r['annee'],g=r['groupe'],s=r['sujet'],
-                                aide='Transcription partielle non officielle')
+                                aide=r.get('libelle_sujet','Transcription partielle non officielle'))
                 corpus.append(nouvelle)
                 fiches = [nouvelle]
             assert len(fiches) == 1, (serie,p)
