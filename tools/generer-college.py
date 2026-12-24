@@ -86,7 +86,7 @@ EXTRA_CSS = (MARQUEUR +
              ".ann-card .plus{display:block;color:var(--ink-2)}"
              ".ann-card[open] .plus{display:none}"
              ".ann-docs{padding:0 12px 12px;font-size:.92rem}.ann-docs .note{color:var(--ink-2)}"
-             ".ann-card[hidden]{display:none}"
+             ".ann-card[hidden]{display:none}"".ann-docs{padding:10px 12px 14px}.ann-docs .ann-reader{margin:6px 0}.ann-docs a{color:#1b5fc4;font-weight:600}"".ann-close{margin-top:10px;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;color:var(--ink)}"".ann-card summary small{display:block}"
              ".lang-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 1rem}"
              ".lang-tabs button{padding:9px 14px;border:2px solid #117a65;border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}"
              ".lang-tabs button[aria-pressed=true]{background:#117a65;color:#fff}")
@@ -135,11 +135,20 @@ def accueil_corps():
 
 def carte_annee(s):
     classe = {"2": " g-2", "r": " g-r"}.get(s["groupe"].split()[0], "")
-    return (f'<details class="ann-card{classe}" data-g="{s["groupe"]}"><summary>'
-            f'<b>{s["annee"]}</b><span class="ok">Sujet + corrigé</span>'
-            f'<span class="meta">{s["session_court"]}</span><span class="plus">+</span></summary>'
-            f'<div class="ann-docs"><p class="note">{s["note"]}</p>'
-            f'<p><a href="{s["url"]}" rel="noopener">{s["lien"]}</a></p></div></details>')
+    est_corrige = s["titre"].lower().startswith("correction")
+    ok = "Corrigé" if est_corrige else "Sujet"
+    if est_corrige:
+        docs = (f'<details class="ann-correction" open><summary>Voir le corrigé</summary>'
+                f'<p class="ann-note">{s["note"]}</p>'
+                f'<div class="ann-reader"><a href="{s["url"]}" rel="noopener">{s["lien"]}</a></div></details>')
+    else:
+        docs = (f'<div class="ann-reader" data-kind="pdf"><a href="{s["url"]}" rel="noopener">{s["lien"]}</a></div>'
+                f'<p class="ann-note">{s["note"]}</p>')
+    return (f'<details class="ann-card{classe}" data-g="{s["groupe"]}">'
+            f'<summary><b>{s["annee"]}</b><small class="ann-ok">{ok}</small>'
+            f'<small class="ann-meta">{s["session_court"]}</small></summary>'
+            f'<div class="ann-docs">{docs}'
+            f'<button type="button" class="ann-close">← Retour aux épreuves</button></div></details>')
 
 
 def annales_html(slug):
@@ -183,6 +192,7 @@ SCRIPT = ('<script>(function(){'
           'document.querySelectorAll(".ann-card[data-g]").forEach(function(c){'
           'c.hidden=!(g==="all"||(" "+c.dataset.g+" ").indexOf(" "+g+" ")>-1)})'
           '})});'
+          'document.querySelectorAll(".ann-close").forEach(function(b){b.addEventListener("click",function(){var d=b.closest("details");d.open=false;d.scrollIntoView({block:"center"})})});'
           'var l=document.querySelectorAll(".lang-tabs button");'
           'l.forEach(function(x){x.addEventListener("click",function(){'
           'l.forEach(function(y){y.setAttribute("aria-pressed",y===x)});'
