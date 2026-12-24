@@ -119,7 +119,7 @@ NIVEAUX = {
         "titre": "Première",
         "series": [
             ("s1", "S1", "Sciences exactes", "Mathématiques et sciences physiques en dominante.",
-             [M, PC, SVT, FR, EN, HG] + LV2_S),
+             [M, PC, SVT, FR, EN, HG]),
             ("s2", "S2", "Sciences expérimentales", "SVT, sciences physiques et mathématiques en dominante.",
              [M, PC, SVT, FR, EN, HG] + LV2_S),
             ("l1", "L1", "Lettres et langues", "Français, philosophie et langues en dominante.",
