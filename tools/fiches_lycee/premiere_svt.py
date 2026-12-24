@@ -317,7 +317,7 @@ GEO5 = mks(15, "Les roches magmatiques", "🪨", GG1, GG2, "roches-magmatiques",
     formules=[[dt("Repère"), hl("gros cristaux = refroidissement lent ; petits cristaux = refroidissement rapide")]],
     vocab=["<b>Plutonique</b> : roche formée en profondeur.", "<b>Volcanique</b> : roche formée en surface.", "<b>Cristallisation</b> : formation des minéraux à partir du magma."],
     sections=[
-        ("Classification", "<p>On distingue les roches selon leur lieu de formation et leur composition minérale. Le granite (plutonique) et le basalte (volcanique) ont la même composition de base mais des textures différentes.</p>"),
+        ("Classification", "<p>On distingue les roches selon leur lieu de formation et leur composition minérale. Le granite (plutonique) et la rhyolite (volcanique) ont des compositions chimiques globales proches, tout comme le gabbro (plutonique) et le basalte (volcanique). Les différences de texture reflètent notamment les conditions de refroidissement.</p>"),
         ("Interprétation", "<p>Observer la texture permet de remonter aux conditions de refroidissement du magma.</p>"),
     ],
     exemples=[("Exemple : granite et basalte", "<p>Le granite montre des cristaux visibles à l’œil nu, le basalte est très fin : le premier s’est refroidi en profondeur, le second en surface.</p>")],
@@ -325,7 +325,7 @@ GEO5 = mks(15, "Les roches magmatiques", "🪨", GG1, GG2, "roches-magmatiques",
     pieges=["Confondre roche volcanique et roche plutonique.", "Dire que le basalte est formé en profondeur."],
     exercices=[
         ("Une roche à gros cristaux visibles est-elle plutonique ou volcanique ?", "Plutonique."),
-        ("Quelle roche volcanique correspond au granite ?", "Le rhyolite (même composition, cristaux fins)."),
+        ("Quelle roche volcanique correspond au granite ?", "La rhyolite (composition globale proche du granite, cristaux généralement fins)."),
     ])
 
 GEO6 = mks(16, "Les roches métamorphiques", "⚒️", GG1, GG2, "roches-metamorphiques", G,

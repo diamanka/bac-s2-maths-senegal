@@ -232,8 +232,10 @@ PALETTE = [("#1b5fc4", "#4aa3ff"), ("#1e8449", "#58d68d"), ("#16a085", "#48c9b0"
 import json as _json, pathlib as _pl
 _ip = _pl.Path(__file__).parent / "fiches-lycee-index.json"
 PRETES = _json.loads(_ip.read_text(encoding="utf-8")) if _ip.exists() else {}
+_sp = _ip.with_name("fiches-lycee-supplements.json")
+SUPPLEMENTS = _json.loads(_sp.read_text(encoding="utf-8")) if _sp.exists() else {}
 # Nouvelles ressources Première : ordre du parcours vérifié dans l’index des fiches.
-for _s, _m in (("s1","histoire-geographie"),("s2","histoire-geographie"),("l1","histoire-geographie"),("l2","histoire-geographie"),("l1","espagnol"),("l2","espagnol"),("s2","espagnol"),("l2","economie"),("l1","maths"),("l2","maths"),("l2","physique"),("s2","italien"),("l1","italien"),("l2","italien"),("l1","arabe"),("l2","arabe"),("l1","latin"),("l1","grec"),("l2","svt"),("s2","allemand"),("l1","allemand"),("l2","allemand"),("s2","portugais"),("l1","portugais"),("l2","portugais"),("l1","russe"),("l2","russe"),("l1","philosophie"),("l2","philosophie")):
+for _s, _m in (("s1","svt"),("s2","svt"),("s1","histoire-geographie"),("s2","histoire-geographie"),("l1","histoire-geographie"),("l2","histoire-geographie"),("l1","espagnol"),("l2","espagnol"),("s2","espagnol"),("l2","economie"),("l1","maths"),("l2","maths"),("l2","physique"),("s2","italien"),("l1","italien"),("l2","italien"),("l1","arabe"),("l2","arabe"),("l1","latin"),("l1","grec"),("l2","svt"),("s2","allemand"),("l1","allemand"),("l2","allemand"),("s2","portugais"),("l1","portugais"),("l2","portugais"),("l1","russe"),("l2","russe"),("l1","philosophie"),("l2","philosophie")):
     _p=PRETES.get(f"premiere/{_s}/{_m}", {})
     if _p: CHAPITRES[("premiere",_s,_m)] = list(_p)
 
@@ -363,6 +365,7 @@ def main():
                     _ar_prem = nk == "premiere" and sk in ("l1","l2") and mk == "arabe"
                     _anc_prem = nk == "premiere" and sk=="l1" and mk in ("latin","grec")
                     _svt_l_prem = nk == "premiere" and sk=="l2" and mk=="svt"
+                    _svt_s_prem = nk == "premiere" and sk in ("s1","s2") and mk=="svt"
                     _de_prem = nk=="premiere" and sk in ("s2","l1","l2") and mk=="allemand"
                     _pt_prem = nk=="premiere" and sk in ("s2","l1","l2") and mk=="portugais"
                     _ru_prem = nk=="premiere" and sk in ("l1","l2") and mk=="russe"
@@ -377,6 +380,7 @@ def main():
                               else '<p>Italien choisi comme langue vivante : dossiers et ateliers d’après le <a href="https://fr.readkong.com/page/programme-d-italien-8752959">document IGEN commun à la Première et la Terminale (copie publique p.7–10)</a>. Découpage pédagogique, non officiel.</p>' if _ita_prem
                               else '<p>Arabe moderne LV1/LV2 pour les élèves concernés en L’1/L2, distinct de l’arabe classique. <a href="https://senprof2.education.sn/%C3%89l%C3%A8ves/4.Secondaire/2.Premi%C3%A8re/Enseignement%20arabeLV1-LV2/res/ARABE_1er_2019-2020.pdf">Manuel officiel SENPROF Première (2019–2020)</a> et progression PHARES 2025–2026.</p>' if _ar_prem
                               else ('<p>Option Latin L1a/L1b : version, thème, lecture et versification. Repères du <a href="https://www.demarches-administratives.gouv.sn/storage/texte_references/brochure_troisieme_2004.pdf#page=10">CNOS</a> et des <a href="https://www.scribd.com/document/471466163/REAJUSTEMENT-DES-PROGRAMMES-SCOLAIRES-Copie-pdf">réajustements 2020</a>. Dossiers ciblés, programme annuel non retrouvé.</p>' if mk=="latin" else '<p>Option Grec ancien L1a uniquement : explication de textes, version, thème et scansion. Repères du <a href="https://www.demarches-administratives.gouv.sn/storage/texte_references/brochure_troisieme_2004.pdf#page=10">CNOS</a> et des <a href="https://www.scribd.com/document/471466163/REAJUSTEMENT-DES-PROGRAMMES-SCOLAIRES-Copie-pdf">réajustements 2020</a>. Dossiers ciblés, programme annuel non retrouvé.</p>') if _anc_prem
+                              else (f'<p><strong>{10 if sk=="s1" else 28} leçons officielles de SVT {sl}</strong>, selon le <a href="https://svtdakar.e-monsite.com/medias/files/programme-svt-2e-cycle-2016-2017.pdf#page={56 if sk=="s1" else 66}">programme national de septembre 2015 (p. {56 if sk=="s1" else "66–67"})</a>. Les anciennes fiches hors progression restent disponibles dans les approfondissements.</p>') if _svt_s_prem
                               else '<p>Neuf leçons de SVT L2 d’après le <a href="https://asprofsvt.com/wp-content/uploads/2021/11/programme-SVT-2e-cycle-2015.pdf#page=47">programme national de septembre 2015 (copie publique, p.47 et 49–55)</a>. Fiches et exercices adaptés aux objectifs de la série.</p>' if _svt_l_prem
                               else '<p>Allemand LV choisi : <strong>deux parcours distincts</strong>, choisissez celui suivi avec votre professeur. Grands commençants (GC), <a href="https://fr.scribd.com/document/849148659/2-Ph-Allemand-Premiere-2025-Iapg">PHARES de Pikine-Guédiawaye 2024–2025</a> ; réguliers, <a href="https://www.cemdjibrildiaw.com/wp-content/uploads/2025/03/phares-allemand-2017-2018.pdf#page=42">PHARES Thiès 2017–2018 (p.42–51)</a>, actualisation nationale non confirmée. Dossiers pédagogiques, pas programme national exhaustif.</p>' if _de_prem
                               else '<p>Portugais LV choisi : deux parcours distincts, d’après la <a href="https://www.scribd.com/document/934609692/Circulaire-Programme-de-PLE-Scan">circulaire IGEF du 21 mars 2025</a> (copie web intégrale consultée). Grands commençants : objectifs 6–10 du niveau intermédiaire ; normale : niveau avancé, thèmes 1–4 (famille, statut des femmes, éducation/jeunesse, loisirs). Suivez le parcours de votre professeur.</p>' if _pt_prem
@@ -395,8 +399,8 @@ def main():
                             '<p>Dans le même ordre que les fiches : essayez d’abord, puis ouvrez le corrigé.</p></div>'
                             '<ul class="cards-fiches">' + "".join(
                         (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}#entrainement" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>{"Exercices et sujets types corrigés" if _hg_l_prem else "10 exercices corrigés" if _en_prem else "5 exercices corrigés"} · {T} {sl}</small></a></li>'
-                         if (_fr_prem or _en_prem or _hg_l_prem or _esp_prem or _eco_prem or _math_l_prem or _pc_l_prem or _ita_prem or _ar_prem or _anc_prem or _svt_l_prem or _de_prem or _pt_prem or _ru_prem or _ph_init or (nk == "premiere" and sk in ("s1", "s2") and mk == "svt" and c == "Biologie · Organisation structurale et ultrastructurale de la cellule")) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
+                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>{"Exercices et sujets types corrigés" if (_hg_l_prem or _fr_prem) else "10 exercices corrigés" if _en_prem else "5 à 10 exercices corrigés" if _svt_s_prem else "5 exercices corrigés"} · {T} {sl}</small></a></li>'
+                         if (_fr_prem or _en_prem or _hg_l_prem or _esp_prem or _eco_prem or _math_l_prem or _pc_l_prem or _ita_prem or _ar_prem or _anc_prem or _svt_l_prem or _svt_s_prem or _de_prem or _pt_prem or _ru_prem or _ph_init or (nk == "premiere" and sk in ("s1", "s2") and mk == "svt" and c == "Biologie · Organisation structurale et ultrastructurale de la cellule")) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
                          f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
                          f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>')
                         for i, c in enumerate(chs)) + '</ul>')
@@ -404,6 +408,11 @@ def main():
                         sup=f"{r}fiches/premiere-{sk}-histoire-geographie/"
                         fiches+=f'<div class="intro-box"><h3>Pour approfondir la leçon 17</h3><p><a href="{sup}hist-06.html">La crise de 1929</a> · <a href="{sup}hist-07.html">La montée des fascismes en Europe</a></p></div>'
                         exos+=f'<div class="intro-box"><h3>Exercices complémentaires · leçon 17</h3><p><a href="{sup}hist-06.html#entrainement">La crise de 1929</a> · <a href="{sup}hist-07.html#entrainement">La montée des fascismes en Europe</a></p></div>'
+                    if _svt_s_prem:
+                        supplements=SUPPLEMENTS.get(f"{nk}/{sk}/{mk}",{})
+                        if supplements:
+                            fiches+='<div class="intro-box"><h3>Approfondissements conservés (hors leçons officielles)</h3><ul>'+''.join(f'<li><a href="{r}{path}">{escape(title)}</a></li>' for title,path in supplements.items())+'</ul></div>'
+                            exos+='<div class="intro-box"><h3>Exercices complémentaires (hors leçons officielles)</h3><ul>'+''.join(f'<li><a href="{r}{path}#entrainement">{escape(title)}</a></li>' for title,path in supplements.items())+'</ul></div>'
                     if _de_prem or _pt_prem:
                         cut=6 if _de_prem else 5
                         marker=f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][chs[cut]]}'

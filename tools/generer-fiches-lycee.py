@@ -40,6 +40,8 @@ for _slug, _svg, _leg in [
     SCH.ajouter(_par[_slug], _svg, _leg)
 # SVT de Première (liste de chapitres fournie par Ousmane) : fiches S1 et S2, même contenu.
 from fiches_lycee.premiere_svt import SVT_ALL
+# Importer les nouveaux cours avant de décorer les anciennes fiches supplémentaires.
+from fiches_lycee.premiere_svt_parcours import parcours
 SCH.ajouter(next(c for c in SVT_ALL if c["slug"] == "cellule-organisation"), SCH.cellule_comparee(), "Comparaison de trois cellules types (schéma original, non à l’échelle).", sec=0)
 for _slug, _svg, _leg in [
     ("echanges-cellulaires", SCH.osmose(), "Osmose : l’eau traverse la membrane vers le milieu le plus concentré."),
@@ -69,11 +71,8 @@ for _c in PC_S1:
     _x = copy.deepcopy(_c)
     _x["source"] = _x.get("source", "") + " Liste de chapitres provisoire : identique à Première S1, en attente de validation pour la série S2."
     PC_S2.append(_x)
-PC_SVT_S2 = []
-for _c in SVT_ALL:
-    _x = copy.deepcopy(_c)
-    _x["source"] = _x.get("source", "") + " Même liste de chapitres pour S2 (la S2 est plus approfondie)."
-    PC_SVT_S2.append(_x)
+NEW_SVT_S1, SUPP_SVT_S1 = parcours("s1", SVT_ALL)
+NEW_SVT_S2, SUPP_SVT_S2 = parcours("s2", SVT_ALL)
 
 # Histoire et géographie de Première : 23 + 23 leçons nationales communes L/S.
 # Les deux anciens cours séparés crise/fascismes demeurent des approfondissements.
@@ -126,8 +125,8 @@ LOTS = {
     ("premiere", "l2", "francais"): ("premiere-l2-francais", _copy.deepcopy(FR_PREM)),
     ("premiere", "s1", "histoire-geographie"): ("premiere-s1-histoire-geographie", _copy.deepcopy(HG_S)),
     ("premiere", "s2", "histoire-geographie"): ("premiere-s2-histoire-geographie", _copy.deepcopy(HG_S)),
-    ("premiere", "s1", "svt"): ("premiere-s1-svt", SVT_ALL),
-    ("premiere", "s2", "svt"): ("premiere-s2-svt", PC_SVT_S2),
+    ("premiere", "s1", "svt"): ("premiere-s1-svt", NEW_SVT_S1),
+    ("premiere", "s2", "svt"): ("premiere-s2-svt", NEW_SVT_S2),
     ("premiere", "s1", "maths"): ("premiere-s1", CHAPS_S1),
     ("premiere", "s2", "maths"): ("premiere-s2", CHAPS_S2),
     ("premiere", "s1", "physique"): ("premiere-s1-physique", PC_S1),
@@ -164,5 +163,14 @@ for sk in ("s1", "s2"):
     for c in _copy.deepcopy(HG_SUP):
         c["retour"]=f"../../lycee/premiere/{sk}/histoire-geographie/"
         (d/f"{c['slug']}.html").write_text(page(c,None,("hist-p17.html","Leçon 17 : crise et fascisme")),encoding="utf-8")
+# Préserver les anciennes URL SVT hors progression officielle et leur accès.
+supp_index={}
+for sk,complements in (("s1",SUPP_SVT_S1),("s2",SUPP_SVT_S2)):
+    d=RACINE/"fiches"/f"premiere-{sk}-svt"
+    for c in complements:
+        c["retour"]=f"../../lycee/premiere/{sk}/svt/"
+        (d/f"{c['slug']}.html").write_text(page(c,None,None),encoding="utf-8")
+        supp_index.setdefault(f"premiere/{sk}/svt",{})[c["titre"]]=f"fiches/premiere-{sk}-svt/{c['slug']}.html"
+(RACINE/"tools"/"fiches-lycee-supplements.json").write_text(json.dumps(supp_index,ensure_ascii=False,indent=1),encoding="utf-8")
 (RACINE / "tools" / "fiches-lycee-index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
 print("fiches générées :", sum(len(v) for v in index.values()))
