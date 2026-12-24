@@ -2467,3 +2467,4 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 - Contrôle : KaTeX valide (7 343, 0 erreur).
 
 - 2026-12-24 (Haiku 5.5) : ajout de trois schémas simplifiés en géographie Première S1/S2 (flux migratoires géo-04, zones concentriques d’une ville géo-15, échange inégal géo-22). Cache bac-s2-v683.
+- 2026-12-24 (Haiku 5.5) : schémas ajoutés en histoire Première S1/S2 (hist-01 chaîne des innovations, hist-02 trois causes, hist-04 dates de la résistance, hist-07 montée des régimes autoritaires). Cache bac-s2-v684.
