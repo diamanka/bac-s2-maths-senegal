@@ -311,6 +311,14 @@ LIENS_EXTERNES = [
      "Fiches BFEM 2025, 2026 et blancs. Les PDF ne sont pas accessibles automatiquement : la fiche renvoie « Attention Required »."),
     ("https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", "Épreuves du BFEM 2025 (cemdjibrildiaw.com)",
      "Fichier Drive unique. Les épreuves de la session normale 1er groupe sont déjà publiées sur le site (mathématiques, SVT, physique-chimie, français, anglais, espagnol, histoire-géographie, arabe, éducation civique)."),
+    ("https://concoursn.com/?p=427893", "Correction du texte suivi, BFEM 2025 (concoursn.com) — non officiel",
+     "Corrigé d’un tiers, non officiel. Il n’est pas rattaché au sujet sur le site : à vérifier avant tout rattachement."),
+    ("https://concoursn.com/?p=395475", "Proposition de correction du texte suivi, BFEM 2024, 1er groupe (concoursn.com) — non officiel",
+     "Proposition de correction d’un tiers, non officielle."),
+    ("https://samabac.sn/bfem-2024-proposition-de-correction-de-lepreuve-anglais-1er-groupe", "Proposition de correction de l’épreuve d’anglais, BFEM 2024, 1er groupe (samabac.sn) — non officiel",
+     "Correction d’un tiers, non officielle."),
+    ("https://www.sunudaara.com/node/2400", "Corrigé de mathématiques, BFEM 2012 (sunudaara.com) — non officiel",
+     "Corrigé d’un tiers, non officiel. Sujet 2012 non publié sur le site."),
 ]
 
 
