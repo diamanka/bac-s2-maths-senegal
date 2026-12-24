@@ -15,6 +15,7 @@ SYM = {"−": "-", "×": r"\times ", "÷": r"\div ", "±": r"\pm ", "≤": r"\le
        "σ": r"\sigma ", "φ": r"\varphi ", "ω": r"\omega ", "Ω": r"\Omega ", "ρ": r"\rho ", "Φ": r"\Phi ", "Γ": r"\Gamma ", "Σ": r"\sum ", "τ": r"\tau ", "κ": r"\kappa "}
 FUNCS = {"cos", "sin", "tan", "lim", "ln", "exp", "max", "min", "det", "arg", "sup", "inf", "mod", "cotan", "Re", "Im", "pgcd", "ppcm", "card"}
 ALLOW_LOWER = {"ax", "bx", "cx", "ay", "by", "cy", "xy", "dx", "dy", "dt", "kx", "mx", "nx", "ab", "ac", "bc", "id", "pq", "uv", "xz", "yz", "at", "ci", "cz", "az", "bz", "ku", "kv", "ib", "ab", "ba", "ac", "ca", "cb", "yx", "zx", "zy", "xz", "iz", "Bt", "iy", "Ae", "Be", "Ce", "Ax", "Bx", "ar", "br", "cr", "ex", "xx", "yy", "zz"}
+STOPCAP = {"Le", "La", "Les", "Un", "Une", "Si", "On", "Il", "En", "Au", "Ce", "Se", "De", "Du", "Et", "Ou", "Or", "Ni", "Je", "Tu", "Ma", "Mon", "Ton", "Son", "Des", "Elle", "Ils", "Par", "Pour", "Sur", "Dans", "Mais", "Car", "Donc", "Ici", "Pas", "Que", "Qui", "Ses", "Ces", "Mes", "Tes", "Aux", "Nos", "Vos", "Cet", "Cette", "Sa", "Ta", "Me", "Te", "Ne", "Y"}
 OPS = set("+−=<>≤≥≠±×÷/⇒⇔→∈∉∪∩∘…↦≈-∖⊂")
 ALLOWED = re.compile(r"^[ÂĀĒĪŌŪA-Za-z0-9\u0370-\u03ff()\[\]{}+\-−×÷=<>≤≥≠±≈/^_√∞…′'|‖∈∉⊂∪∩∖″→↦⇒⇔∘,;:.*!Σ∫∅·⌈⌉⁺⁻ℝℕℤℚℂℓ°₀-₉₀₁₂₃₄₅₆₇₈₉₊₋ₙᵢₖₚₐₑₜₓₘⱼ⁰-⁹⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿᵖᵏⁱˣᵉᵃᵐᵗᵇʸ\u20d7\u0304]+$")
 TRIGGER = re.compile(r"Ā|Â|\b[a-zA-Z]\([^)]*\)|[√^_]|[₀₁₂₃₄₅₆₇₈₉₊₋ₙᵢₖₚₐₑₜₓₘⱼ⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿᵖᵏⁱˣᵉᵃᵐᵗᵇʸ]|\u20d7|\u0304|[Σ∫]|\blim\b|\S/\S|\S\s/\s\S")
@@ -152,8 +153,47 @@ def _braces_protect(s):
         s = out
     return s
 
+
+# formules chimiques : H₂O, CO₂, H₃O⁺, Fe²⁺, CH₃COOH, (−CH₂−CH₂−)ₙ … composées en romain
+CHEM = re.compile(r"(?<![A-Za-z0-9])((?:[A-Z][a-z]?[₀-₉]*|\([A-Z][A-Za-z₀-₉]*\)[₀-₉]*)+)((?:[⁰¹²³⁴⁵⁶⁷⁸⁹]*[⁺⁻])?)(?![A-Za-z0-9])")
+ELEM = {"H","He","Li","Be","B","C","N","O","F","Ne","Na","Mg","Al","Si","P","S","Cl","Ar","K","Ca","Ti","Cr","Mn","Fe","Co","Ni","Cu","Zn","Br","Ag","I","Ba","Au","Hg","Pb","Sn","Pt","V","U","Cs","Rn","Ra","Sr","Li","R","A","X"}
+ORG = {"H","C","N","O","S","P","Cl","F","Br","I","R"}
+def _is_chem(body, ch):
+    els = re.findall(r"[A-Z][a-z]?", re.sub(r"\(|\)", "", body))
+    if not els or any(e not in ELEM for e in els): return False
+    if ch: return True
+    subs = [bool(re.match(r"[₀-₉]", x)) for x in re.findall(r"[A-Z][a-z]?([₀-₉]*)", body)]
+    if len(els) == 1: return els[0] in {"O","H","N","F","Cl","Br","I","S","P"} and re.search(r"[₂-₉]", body) is not None
+    if all(re.findall(r"[A-Z][a-z]?([₀-₉]+)", body)) and len(re.findall(r"[A-Z][a-z]?([₀-₉]+)", body)) == len(els):
+        return set(els) <= ORG
+    return True
+def _chem_tex(m):
+    body, ch = m.group(1), m.group(2)
+    if not re.search(r"[₀-₉⁺⁻]", body + ch):
+        return m.group(0)
+    if not _is_chem(body, ch):
+        return m.group(0)
+    t = re.sub(r"[₀-₉]+", lambda x: "_" + OPEN + "".join(SUB[c] for c in x.group()) + CLOSE, body)
+    t += re.sub(r"[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]+", lambda x: "^" + OPEN + "".join(SUP[c] for c in x.group()) + CLOSE, ch) if ch else ""
+    return "\\mathrm" + OPEN + t + CLOSE
+
+# unités SI composées en romain (physique-chimie) : 25 m, 2 kΩ, 15 m·s⁻¹, 0,10 mol·L⁻¹
+UNITS = False
+_U1 = r"(?:[kMmcµμnp]?(?:Ω|Hz|V|A|W|F|H|J|N|T|g|s|m|L|mol|eV)|min|°C|K)"
+_UEXP = r"(?:[⁻⁺]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+)?"
+UNIT_RE = re.compile(r"(?<=[0-9])( ?)(" + _U1 + _UEXP + r"(?:[·/]" + _U1 + _UEXP + r")*)(?![A-Za-zÀ-ÿ'₀-₉])")
+def _unit_tex(m):
+    u = m.group(2).replace("µ", "μ")
+    u = re.sub(r"[⁻⁺]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+", lambda x: "^" + OPEN + "".join(SUP[c] for c in x.group()) + CLOSE, u)
+    u = u.replace("Ω", "\\Omega ").replace("μ", "\\mu ").replace("·", "\\cdot ")
+    return "\\," + "\\mathrm" + OPEN + u + CLOSE
+
 def to_tex(run):
     s = run.replace("Ā", "A\u0304").replace("Â", "\\widehat" + OPEN + "A" + CLOSE).replace("B̄", "B\u0304").replace("\u00a0", " ").replace("\u202f", " ")
+    if UNITS: s = UNIT_RE.sub(_unit_tex, s)
+    s = CHEM.sub(_chem_tex, s)
+    s = re.sub(r"(?<=[0-9])ᵉ", lambda m: "^" + OPEN + "\\mathrm" + OPEN + "e" + CLOSE + CLOSE, s)
+    s = re.sub(r"_([a-z]{2,6})\b", lambda m: "_" + OPEN + "\\mathrm" + OPEN + m.group(1) + CLOSE + CLOSE, s)
     s = _braces_protect(s)
     for tag in "^_":
         i = 0
@@ -193,22 +233,29 @@ def _is_math_token(tok):
     core = tok.rstrip(_PUNCT_END)
     if not core:
         return False
-    if core in {"·", "•", "–", "—"}:
+    if re.fullmatch(r"[A-Za-z]{2,}/[A-Za-z]{2,}", core):
+        return False
+    if core in {"·", "•", "–", "—"} or re.match(r"^[dDlLnNsStTcCmMjJ]['’]([A-Za-zÀ-ÿ].*)?$", core):
         return False
     if core in OPS or core in {"−"}:
+        return True
+    if re.fullmatch(CHEM.pattern.replace("(?<![A-Za-z0-9])", "").replace("(?![A-Za-z0-9])", ""), core) and re.search(r"[₀-₉⁺⁻]", core):
         return True
     if not ALLOWED.match(core):
         return False
     core_w = re.sub(r"[\^_]\([^()]*\)", "^X", core)
     for w in re.findall(r"[A-Za-z]{2,}", core_w):
         if w in FUNCS or w in ALLOW_LOWER: continue
+        if UNITS and w in {"mol", "min", "Hz", "eV", "kHz", "MHz", "mmol", "kg", "ms", "cm", "mm", "km", "kV", "mA", "mV", "kW", "mH", "nF", "pF", "mF", "kJ", "MeV"}: continue
         if re.search(re.escape(w) + r"[\^_²³ⁿ]", core): continue
+        if re.fullmatch(r"[A-Z]{1,3}[a-z]?", w) and w not in STOPCAP: continue
         if w.isupper() and len(w) <= 3: continue
         return False
     return True
 
 def _convert_text(text):
     parts = re.split(r"(\s+)", text)
+    parts = [q for p in parts for q in (re.split(r"(?<=^[dDlLnNsStTcCmMjJ]['’])(?=[A-Z])", p) if not p.isspace() else [p])]
     toks = [(p, (not p.isspace()) and _is_math_token(p)) for p in parts if p != ""]
     for k, (p, m) in enumerate(toks):
         if p == ";" and k >= 2 and k + 2 < len(toks) + 0 and toks[k - 2][1] and toks[k + 2][1]:

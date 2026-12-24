@@ -5,7 +5,11 @@ fractions à barre horizontale, radicaux couvrants, indices réels. Idempotent.
 Usage : python3 tools/mathifier-fiches.py fiches/s1/*.html fiches/s2/*.html"""
 import sys, re, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import mathifier
 from mathifier import mathify_html
+if '--physique' in sys.argv:
+    mathifier.UNITS = True
+    sys.argv.remove('--physique')
 CSS = '.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}'
 n = 0
 for f in sys.argv[1:]:
