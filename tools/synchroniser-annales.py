@@ -858,6 +858,26 @@ def main():
             if not any(x.get('href') == d['href'] for x in e.setdefault('documents',[])):
                 e['documents'].append(dict(d))
 
+    # Portugais LV2 2015 deuxième groupe : en-tête et deux pages d'une copie web recoupée.
+    # Le PDF original n'est pas disponible ; ne pas fermer les lacunes du premier groupe.
+    pt2015_doc=dict(href='portugais/l1/2015_g2_lv2_source-web.html', label='LV2 · Source web recoupée et entraînement corrigé (PDF original à retrouver)')
+    assert Path(pt2015_doc['href']).is_file()
+    for serie in ('l1','l2'):
+        entries=records[serie,'portugais']
+        found=[e for e in entries if e['y']==2015 and e['g']==2 and ''.join(x for x in e.get('code','').upper() if x.isalnum())=='15G16B01']
+        if len(found)>1:
+            continue
+        if found:
+            e=found[0]
+        else:
+            e=dict(y=2015,g=2,seul=True,code='15 G 16 B 01')
+            entries.append(e)
+        if not (e.get('s') or e.get('scan')):
+            e['source_web_recue']=True
+            e['series_note']='LV2 · Source web recoupée · PDF original à retrouver'
+        if not any(d.get('href')==pt2015_doc['href'] for d in e.setdefault('documents',[])):
+            e['documents'].append(dict(pt2015_doc))
+
     # Afficher les sujets d’anglais sans la clé annexée. Le document complet
     # reste accessible, sans promouvoir sa clé comme corrigé autonome.
     for r in json.loads(read('tools/sujets-anglais-corriges-extraits.json')):
