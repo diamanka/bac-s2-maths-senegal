@@ -14,6 +14,16 @@ MARQUEUR = "/*BFEM-EXTRA*/"
 # Sources vérifiées (en-tête lu, aucun contenu recopié).
 # groupe : "1" = 1er groupe, "2" = 2e groupe, "r" = remplacement ; une liste séparée par des espaces si plusieurs.
 SOURCES = {
+    "education-civique": [
+        dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
+             titre="Sujet d’éducation civique", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
+             fichier="college/bfem/sujets/education-civique/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
+    ],
+    "arabe": [
+        dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
+             titre="Sujet d’arabe (LV2)", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
+             fichier="college/bfem/sujets/arabe/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
+    ],
     "histoire-geographie": [
         dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
              titre="Sujet d’histoire et de géographie", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
@@ -121,6 +131,8 @@ MATIERES = [
     ("francais", "Français", "📖", "3949ab", "ec407a", "lecture · grammaire · dictée", "Lecture, grammaire, production écrite et dictée."),
     ("anglais", "Anglais", "🇬🇧", "1b2a49", "c0392b", "grammar · vocabulary", "Compréhension, expression écrite, grammaire et vocabulaire."),
     ("histoire-geographie", "Histoire-Géographie", "🌍", "b9770e", "f5b041", "histoire · cartes · territoires", "Grandes périodes de l’histoire, cartes et territoires."),
+    ("education-civique", "Éducation civique", "🏛️", "2e7d32", "66bb6a", "citoyen · droits · devoirs", "Institutions, droits et devoirs du citoyen."),
+    ("arabe", "Arabe", "🕌", "6d4c41", "a1887f", "العربية · langue", "Langue arabe (LV2)."),
     ("allemand", "Allemand", "🇩🇪", "212121", "b71c1c", "Deutsch · Sprache", "Deuxième langue vivante : allemand."),
     ("espagnol", "Espagnol", "🇪🇸", "c0392b", "f4b400", "español · idioma", "Deuxième langue vivante : espagnol."),
     ("italien", "Italien", "🇮🇹", "2e7d32", "e53935", "italiano · lingua", "Deuxième langue vivante : italien."),
