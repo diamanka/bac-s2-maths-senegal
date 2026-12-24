@@ -15,9 +15,9 @@ def mkf(num, titre, ico, retenir, repere, vocab, sections, exemples, methode, pi
                 source=SRC, exo_anchor=True, repere_title="Repères littéraires et méthodologiques", repere_columns=["Notion", "Repères"], extra_css=(":root[data-theme='dark'] .box h2,:root[data-theme='dark'] .box h3,:root[data-theme='dark'] .hl,:root[data-theme='dark'] .dt{color:#bacaff}:root[data-theme='dark'] summary{color:#86e1d3}:root[data-theme='dark'] .foot a{color:#bccdff}.foot a{overflow-wrap:anywhere}"), retenir=retenir, formules=[[dt("Repères"), hl(repere)]], vocab=vocab,
                 sections=sections, exemples=exemples, methode=methode, pieges=pieges, exercices=exercices)
 
-F1 = mkf(1, "Le romantisme", "🌙",
+F1 = mkf(1, "Le romantisme : poésie, roman et drame", "🌙",
     retenir=[
-        "Le romantisme (vers 1820-1850) met en avant l’émotion, le moi, la nature et la liberté.",
+        "Le romantisme : poésie, roman et drame (vers 1820-1850) met en avant l’émotion, le moi, la nature et la liberté.",
         "Le drame romantique remet en question certaines règles classiques et associe tragique et comique.",
         "Les grands auteurs : Lamartine, Hugo, Musset, Vigny, Chateaubriand.",
     ],
@@ -36,7 +36,7 @@ F1 = mkf(1, "Le romantisme", "🌙",
         ("Quelle est la règle défendue par Hugo dans la préface de Cromwell ?", "Le mélange des genres : tragique et comique peuvent se côtoyer."),
     ])
 
-F2 = mkf(2, "Le réalisme et le naturalisme", "🏭",
+F2 = mkf(2, "Le réalisme et le naturalisme : roman français", "🏭",
     retenir=[
         "Le réalisme s’affirme au XIXe siècle, notamment vers 1850, et construit une représentation vraisemblable du monde social.",
         "Le naturalisme s’inspire des sciences de son époque pour explorer l’influence des milieux et de l’hérédité ; un roman n’est pas une expérience scientifique.",
@@ -98,7 +98,7 @@ F4 = mkf(4, "Le symbolisme", "🌀",
         ("Que recherche Verlaine avant tout dans la poésie ?", "La musique : le son compte autant que le sens."),
     ])
 
-F5 = mkf(5, "La littérature négro-africaine (1920-1945)", "✊🏾",
+F5 = mkf(5, "Roman africain : mœurs, traditions et débuts (repères 1920-1945)", "✊🏾",
     retenir=[
         "Dans la première moitié du XXe siècle, des romans d’auteurs noirs de langue française explorent les sociétés africaines dans le contexte colonial.",
         "Les auteurs décrivent la société africaine et les rapports avec l’administration coloniale.",
@@ -118,7 +118,7 @@ F5 = mkf(5, "La littérature négro-africaine (1920-1945)", "✊🏾",
         ("Quel roman de 1935 décrit la jeunesse sénégalaise ?", "Karim, d’Ousmane Socé."),
     ])
 
-F6 = mkf(6, "La littérature négro-africaine (1945-1960)", "🌍",
+F6 = mkf(6, "Roman africain : contestation et décolonisation (repères 1945-1960)", "🌍",
     retenir=[
         "Après la Seconde Guerre mondiale, la littérature africaine dénonce la colonisation et exprime l’identité.",
         "L’enfance et la culture traditionnelle deviennent des thèmes majeurs.",
@@ -138,7 +138,7 @@ F6 = mkf(6, "La littérature négro-africaine (1945-1960)", "🌍",
         ("Pourquoi Une vie de boy est-il un roman critique ?", "Il montre la colonisation à travers le regard d’un domestique africain."),
     ])
 
-F7 = mkf(7, "La littérature négro-africaine (1960 à nos jours)", "🌱",
+F7 = mkf(7, "Roman africain : désenchantement et tendances récentes (depuis 1960)", "🌱",
     retenir=[
         "Après les indépendances, les œuvres interrogent le pouvoir, la modernité et la place de la tradition.",
         "Les romanciers critiquent aussi les régimes post-coloniaux.",
@@ -158,7 +158,7 @@ F7 = mkf(7, "La littérature négro-africaine (1960 à nos jours)", "🌱",
         ("Quel roman de Kourouma critique la désillusion des indépendances ?", "Les Soleils des indépendances (1968)."),
     ])
 
-F8 = mkf(8, "Méthode : les types d’exercices", "🖋️",
+F8 = mkf(8, "Méthodes : résumé, discussion, commentaire, dissertation et oral", "🖋️",
     retenir=[
         "Le commentaire composé analyse un texte en étapes : situer, lire, dégager des axes, conclure.",
         "La dissertation répond à une question par une problématique et un plan argumenté.",
@@ -179,7 +179,7 @@ F8 = mkf(8, "Méthode : les types d’exercices", "🖋️",
         ("Quelle est la différence entre commentaire et dissertation ?", "Le commentaire analyse un texte ; la dissertation répond à une question par une argumentation."),
     ], duree="1 h")
 
-F9 = mkf(9, "La littérature négro-africaine : le théâtre", "🎭",
+F9 = mkf(9, "Théâtre romantique et négro-africain", "🎭",
     retenir=[
         "Le théâtre négro-africain met en scène l’histoire, la colonisation et les conflits de valeurs.",
         "Il emprunte souvent des formes européennes pour dire une réalité africaine.",
@@ -200,7 +200,7 @@ F9 = mkf(9, "La littérature négro-africaine : le théâtre", "🎭",
         ("Quel est le thème central de L’Exil d’Albouri ?", "La résistance d’un chef face à la colonisation."),
     ])
 
-F10 = mkf(10, "La littérature négro-africaine : la poésie et la négritude", "🥁",
+F10 = mkf(10, "Poésie de la Négritude et autres voix africaines", "🥁",
     retenir=[
         "La négritude est un mouvement poétique qui affirme l’identité noire et la fierté culturelle.",
         "Léopold Sédar Senghor, Aimé Césaire et Léon-Gontran Damas en sont des figures majeures.",

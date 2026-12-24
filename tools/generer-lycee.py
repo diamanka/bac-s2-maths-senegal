@@ -99,16 +99,16 @@ CHAPITRES[("seconde", "l", "physique")] = _pc(
 
 # Français de Première (structure proposée par DeepSeek, non vérifiée)
 _PREM_FR = [
-    "Français · Le romantisme",
-    "Français · Le réalisme et le naturalisme",
+    "Français · Le romantisme : poésie, roman et drame",
+    "Français · Le réalisme et le naturalisme : roman français",
     "Français · Le parnasse",
     "Français · Le symbolisme",
-    "Français · La littérature négro-africaine (1920-1945)",
-    "Français · La littérature négro-africaine (1945-1960)",
-    "Français · La littérature négro-africaine (1960 à nos jours)",
-    "Français · Méthode : les types d’exercices",
-    "Français · La littérature négro-africaine : le théâtre",
-    "Français · La littérature négro-africaine : la poésie et la négritude",
+    "Français · Roman africain : mœurs, traditions et débuts (repères 1920-1945)",
+    "Français · Roman africain : contestation et décolonisation (repères 1945-1960)",
+    "Français · Roman africain : désenchantement et tendances récentes (depuis 1960)",
+    "Français · Méthodes : résumé, discussion, commentaire, dissertation et oral",
+    "Français · Théâtre romantique et négro-africain",
+    "Français · Poésie de la Négritude et autres voix africaines",
 ]
 
 for _s in ("s1", "s2", "l1", "l2"):
