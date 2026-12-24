@@ -46,6 +46,21 @@ for _slug, _svg, _leg in [
     ("tectonique-plaques", SCH.plaques(), "Les trois types de limites de plaques : divergence, convergence, coulissage."),
 ]:
     SCH.ajouter(next(c for c in SVT_ALL if c["slug"] == _slug), _svg, _leg)
+from fiches_lycee import schemas_hist as SH
+def _svt(sub):
+    return next(c for c in SVT_ALL if sub in c["titre"])
+SH.ajouter(_svt("photosynth"), SH.chaine("De la lumière à la matière organique", ["Lumière captée par la chlorophylle", "Photolyse de l’eau : dégagement de dioxygène", "Production d’ATP et de NADPH", "Fixation du CO₂ : matière organique"]), "Les deux phases de la photosynthèse (schéma simplifié).", sec=0)
+SH.ajouter(_svt("respiration"), SH.chaine("Dégrader le glucose pour produire de l’énergie", ["Glucose et dioxygène", "Glycolyse dans le cytoplasme", "Krebs et chaîne respiratoire", "CO₂, eau et énergie (ATP)"]), "Les étapes de la respiration cellulaire (schéma simplifié).", sec=0)
+SH.ajouter(_svt("mitose"), SH.chaine("Les quatre phases de la mitose", ["Prophase : condensation des chromosomes", "Métaphase : alignement au centre de la cellule", "Anaphase : séparation des chromatides", "Télophase : deux noyaux identiques"]), "Les étapes de la mitose (schéma simplifié).", sec=0)
+SH.ajouter(_svt("enzymes"), SH.regles("Trois propriétés d’une enzyme", ["Spécificité : un substrat reconnu par le site actif", "Efficacité : accélère fortement la réaction", "Sensibilité : température et pH"]), "Les propriétés des enzymes (schéma simplifié).", sec=0)
+SH.ajouter(_svt("séismes"), SH.chaine("De la contrainte à la secousse", ["Accumulation de contraintes dans la roche", "Rupture brutale le long d’une faille", "Propagation des ondes sismiques", "Secousses ressenties en surface"]), "Le mécanisme d’un séisme (schéma simplifié).", sec=0)
+for _c in PC_S1:
+    if "Travail et puissance" in _c["titre"]:
+        SH.ajouter(_c, SH.regles("Le signe du travail d’une force", ["Force dans le sens du déplacement : travail moteur", "Force perpendiculaire au déplacement : travail nul", "Force opposée au déplacement : travail résistant"]), "Selon l’angle entre la force et le déplacement (schéma simplifié).", sec=0)
+    if "Notion de couple" in _c["titre"]:
+        SH.ajouter(_c, SH.regles("Vocabulaire de l’oxydoréduction", ["Oxydation : perte d’électrons", "Réduction : gain d’électrons", "Oxydant et réducteur forment un couple"]), "Les mots clés de l’oxydoréduction (schéma simplifié).", sec=0)
+    if "Électrolyses" in _c["titre"]:
+        SH.ajouter(_c, SH.regles("Ce qui se passe dans une électrolyse", ["Un générateur impose le courant", "Cathode : réduction", "Anode : oxydation"]), "Le principe de l’électrolyse (schéma simplifié).", sec=0)
 PC_S2 = []
 for _c in PC_S1:
     _x = copy.deepcopy(_c)
