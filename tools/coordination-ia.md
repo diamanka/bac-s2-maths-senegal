@@ -2273,3 +2273,6 @@ Demande d'Ousmane (21 h 37, précisée 21 h 49 : toutes les autres séries, pas 
 
 ### 24/12 14 h 30 — Séries de première et seconde : cartes en dégradé avec matières
 - `tools/generer-lycee.py` : cartes de série (lettre, nom, description, pastilles des matières, nombre de matières).
+
+### 24/12 14 h 45 — Menu des niveaux compact sur mobile (Concours ne déborde plus)
+- `site-nav.css` : police et marges réduites sous 420 px, débordement horizontal coupé.
