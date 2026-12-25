@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2009, terminale T2 — Électrotechnique et électronique – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2009, terminale T2 — Électrotechnique et électronique</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2009_elec.pdf">Voir le sujet (PDF)</a>
+<section class="box meth"><h2>Le sujet</h2>
+<p>Trois problèmes indépendants : un thermostat à amplificateur opérationnel, une génératrice à courant continu, un transformateur monophasé puis triphasé.</p>
+</section>
+<section class="box"><h2>Problème 1 — 1.1 à 1.4</h2>
+<p><b>1.1.</b> Sur la courbe : \(R_{25}\approx\) <b>8,5 kΩ</b> et \(R_{50}\approx\) <b>4,5 kΩ</b>.</p>
+<p><b>1.2.</b> \(R_2=R_3\) : \(V_e^+=\frac{15}{2}=\) <b>7,5 V</b></p>
+<p><b>1.3.</b> \(V_e^-=15\,\frac{R_1}{R_1+R_{CTN}}\)</p>
+<ul>
+<li>25 °C : \(15\times\frac{4{,}7}{13{,}2}\approx\) <b>5,3 V</b></li>
+<li>50 °C : \(15\times\frac{4{,}7}{9{,}2}\approx\) <b>7,7 V</b></li>
+</ul>
+<p><b>1.4.</b> Fonctionnement en <b>comparateur</b>, en régime saturé (tout ou rien).</p>
+</section>
+<section class="box"><h2>Problème 1 — 1.5 à 1.10</h2>
+<p><b>1.5.</b></p>
+<div class="tbl"><table>
+<tr><th>Température</th><th>Comparaison</th><th>Transistor et relais</th><th>Lampe</th></tr>
+<tr><td>25 °C</td><td>7,5 > 5,3 : Vs = 13 V</td><td>saturé ; relais excité</td><td><b>allumée</b></td></tr>
+<tr><td>50 °C</td><td>7,5 < 7,7 : Vs = 2 V</td><td>bloqué ; relais au repos</td><td><b>éteinte</b></td></tr>
+</table></div>
+<p>À 2 V, la diode Zener (5,1 V) ne conduit pas : la base ne reçoit aucun courant. Le transistor travaille en <b>commutation</b> (bloqué ou saturé).</p>
+<p><b>1.6.</b> \(I_b=\frac{I_c}{\beta}=\frac{25}{150}\approx\) <b>0,17 mA</b></p>
+<p><b>1.7.</b> Maille : \(13=5{,}1+R_bI+0{,}8\), avec \(I=2I_b=0{,}333\) mA. \(R_b=\frac{7{,}1}{0{,}333}\approx\) <b>21,3 kΩ</b></p>
+<p><b>1.8.</b> Le courant doit être <b>au moins</b> 0,333 mA : on prend la valeur juste au-dessous, <b>18 kΩ</b> (courant : 0,39 mA). Avec 22 kΩ, il serait un peu trop faible.</p>
+<p><b>1.9.</b> D est une <b>diode de roue libre</b>. Quand le transistor se bloque, la bobine du relais créerait une forte surtension ; la diode laisse son courant s’éteindre et <b>protège le transistor</b>.</p>
+<p><b>1.10.</b> LED : <b>diode électroluminescente</b>. C’est un <b>témoin</b> : elle s’allume quand le relais est excité, donc quand la lampe chauffe.</p>
+</section>
+<section class="box"><h2>Problème 2 — 2.1 À vide</h2>
+<p><b>2.1.1.</b></p>
+<div class="fig"><svg viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M52 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="52" y="222" text-anchor="middle" font-size="11">0</text><path d="M122 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="122" y="222" text-anchor="middle" font-size="11">0,4</text><path d="M191 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="191" y="222" text-anchor="middle" font-size="11">0,8</text><path d="M261 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="261" y="222" text-anchor="middle" font-size="11">1,2</text><path d="M330 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="330" y="222" text-anchor="middle" font-size="11">1,6</text><path d="M400 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="400" y="222" text-anchor="middle" font-size="11">2</text><path d="M52 206H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="210" text-anchor="end" font-size="11">0</text><path d="M52 162H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="166" text-anchor="end" font-size="11">40</text><path d="M52 118H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="122" text-anchor="end" font-size="11">80</text><path d="M52 74H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="78" text-anchor="end" font-size="11">120</text><path d="M52 30H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="34" text-anchor="end" font-size="11">160</text><path d="M52 206L52 24" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 206L400 206" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 206L96 151L139 102L191 71L261 59L296 47L348 39L400 35" stroke="#1b5fc1" stroke-width="2.2" fill="none" /><circle cx="52" cy="206" r="3.2" fill="#1b5fc1"/><circle cx="96" cy="151" r="3.2" fill="#1b5fc1"/><circle cx="139" cy="102" r="3.2" fill="#1b5fc1"/><circle cx="191" cy="71" r="3.2" fill="#1b5fc1"/><circle cx="261" cy="59" r="3.2" fill="#1b5fc1"/><circle cx="296" cy="47" r="3.2" fill="#1b5fc1"/><circle cx="348" cy="39" r="3.2" fill="#1b5fc1"/><circle cx="400" cy="35" r="3.2" fill="#1b5fc1"/><path d="M52 206L252 28" stroke="#c0392b" stroke-width="2.2" fill="none" /><circle cx="207" cy="69" r="3.2" fill="#1e8449"/><text x="416" y="236" text-anchor="end" font-size="12">i (A)</text><text x="6" y="14" font-size="12">E (V)</text><text x="256" y="30" fill="#c0392b">E = 140 i</text><text x="214" y="87" fill="#1e8449">point de fonctionnement</text></svg>
+<p class="cap">Caractéristique à vide à 1 000 tr/min et droite E = 140 i.</p></div>
+<p><b>2.1.2.</b> Les deux courbes se coupent vers \(i\approx0{,}9\) A : <b>E₀ ≈ 125 V</b>.</p>
+<p><b>2.1.3.</b> À excitation constante, E est proportionnelle à la vitesse : \(n=1\,000\times\frac{130}{125}\approx\) <b>1 040 tr/min</b>.</p>
+<p><b>2.1.4.</b> La machine se désamorce quand la droite devient tangente à la courbe à l’origine. Pente à l’origine : \(\frac{50}{0{,}25}=200\) Ω. \(R_{hc}=200-115=\) <b>85 Ω</b> (on néglige \(R_a\)).</p>
+</section>
+<section class="box"><h2>Problème 2 — 2.2 En charge</h2>
+<ul>
+<li>Excitation : \(i=\frac{130}{115}=1{,}13\) A ; induit : \(I_a=20+1{,}13=21{,}13\) A.</li>
+<li>Fem réelle : \(E=130+0{,}15\times21{,}13=\) <b>133,2 V</b>.</li>
+<li>Fem à vide pour 1,13 A : sur une courbe régulière, environ <b>136 V</b>.</li>
+</ul>
+<p><b>Réaction magnétique d’induit : 136 − 133,2 ≈ 3 V.</b></p>
+</section>
+<section class="box piege"><h2>Un point douteux</h2>
+<p>Le point (1,20 A ; 133 V) sort de l’alignement : une courbe régulière donnerait 138 V. Si l’on relie les points par des segments, on lit 131 V à 1,13 A et la réaction d’induit serait négative, ce qui est impossible. Il faut donc lisser la courbe.</p>
+</section>
+<section class="box"><h2>Problème 3 — 3.1 à 3.3.2</h2>
+<p><b>3.1.</b> L’entrefer augmente la <b>réluctance</b> : il faut un courant magnétisant plus fort, et les fuites augmentent.</p>
+<p><b>3.2.</b> \(S=\pi\times0{,}02^2=1{,}257\times10^{-3}\) m². \(U_1=4{,}44\,N_1fB_{max}S=4{,}44\times400\times50\times1{,}14\times1{,}257\times10^{-3}\approx\) <b>127 V</b></p>
+<p><b>3.3.1.1.</b> \(I_{10}\), courant à vide, crée le flux et couvre les pertes fer. \(I'_1\), courant de réaction, <b>compense</b> l’effet magnétique du courant secondaire : \(I'_1=mI_2\).</p>
+<p><b>3.3.1.2.</b> En court-circuit, \(I_{10}\) est négligeable : \(m=\frac{I_{1cc}}{I_{2cc}}\). Ici \(m=\frac{700}{400}=1{,}75\) et \(I_{2cc}=\frac{21}{1{,}75}=12\) A.</p>
+<p><b>3.3.2.</b> À vide : \(U_{20}=1{,}75\times127=222{,}3\) V. En charge : \(Z=\sqrt{6{,}8^2+5{,}7^2}=8{,}87\) Ω, \(U_2=24\times8{,}87=213\) V.</p>
+<p>Chute relative : \(\frac{222{,}3-213}{222{,}3}\approx\) <b>4,2 %</b></p>
+</section>
+<section class="box"><h2>Problème 3 — 3.3.3 à 3.3.5</h2>
+<p><b>3.3.3.</b> Vu du secondaire : une source \(U_{20}=222{,}3\) V en série avec \(R_s\) et \(X_s\).</p>
+<ul>
+<li>\(R_s=\frac{P_{1cc}}{I_{2cc}^2}=\frac{40}{144}=\) <b>0,278 Ω</b></li>
+<li>\(Z_s=\frac{mU_{1cc}}{I_{2cc}}=\frac{5{,}25}{12}=0{,}4375\) Ω</li>
+<li>\(X_s=\sqrt{Z_s^2-R_s^2}=\) <b>0,338 Ω</b></li>
+</ul>
+<p><b>3.3.4.</b> Kapp : à partir de \(\underline U_2\), on ajoute \(R_sI_2=6{,}7\) V parallèle à \(\underline I_2\), puis \(X_sI_2=8{,}1\) V perpendiculaire à \(\underline I_2\) ; on obtient \(\underline U_{20}\). La charge est capacitive : \(\cos\varphi=0{,}766\), \(\sin\varphi=-0{,}642\), le courant est <b>en avance</b>.</p>
+<p>\(\displaystyle \Delta U\approx I_2(R_s\cos\varphi+X_s\sin\varphi)=24(0{,}213-0{,}217)\approx-0{,}1\text{ V}\)</p>
+<p>La chute est <b>presque nulle</b> : le condensateur compense les fuites.</p>
+</section>
+<section class="box piege"><h2>Données peu cohérentes</h2>
+<p>La mesure (24 A) donne une chute de 9 V, le diagramme de Kapp une chute nulle. Avec ces éléments, le courant devrait être de 25 A et non de 24 A. Signaler l’écart suffit : la méthode est juste.</p>
+<p><b>3.3.5.</b> \(P_2=6{,}8\times24^2=3\,917\) W ; pertes Joule \(0{,}278\times24^2=160\) W ; pertes fer 100 W.</p>
+<p>\(\eta=\frac{3\,917}{3\,917+160+100}\approx\) <b>93,8 %</b></p>
+</section>
+<section class="box"><h2>Problème 3 — 3.4 Transformateur triphasé</h2>
+<p><b>3.4.1.</b> Une bobine secondaire donne 222,3 V ; en étoile : \(222{,}3\times\sqrt3\approx\) <b>385 V</b> entre phases.</p>
+<p><b>3.4.2.1.</b> \(\cos\varphi=0{,}7\), \(\sin\varphi=0{,}714\) :</p>
+<ul>
+<li>\(\Delta V=24(0{,}27\times0{,}7+0{,}344\times0{,}714)=10{,}4\) V ; \(V_2=211{,}8\) V</li>
+<li>\(P_2=3\times211{,}8\times24\times0{,}7=10\,675\) W</li>
+<li>Pertes : \(3\times100+3\times0{,}27\times24^2=767\) W</li>
+</ul>
+<p>\(\eta=\frac{10\,675}{11\,442}\approx\) <b>93,3 %</b></p>
+<p><b>3.4.2.2.</b> Le rendement est maximal quand les pertes Joule égalent les pertes fer : \(I_2=\sqrt{\frac{100}{0{,}27}}\approx\) <b>19,2 A</b>.</p>
+<p><b>3.4.2.3.</b> \(V_2=222{,}3-19{,}2\times0{,}435=213{,}9\) V ; \(P_2\approx8\,650\) W ; pertes 600 W. \(\eta_{max}\approx\) <b>93,5 %</b></p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

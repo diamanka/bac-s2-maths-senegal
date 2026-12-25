@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2008, terminale T2 — Électrotechnique et électronique – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2008, terminale T2 — Électrotechnique et électronique</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2008_elec.pdf">Voir le sujet (PDF)</a>
+<section class="box meth"><h2>Le sujet</h2>
+<p>Cinq parties indépendantes autour d’un tapis d’embouteillage : réseau triphasé, moteur asynchrone, capteur de vitesse, variateur, amplificateur de différence.</p>
+</section>
+<section class="box"><h2>1. Réseau triphasé</h2>
+<p><b>1-1.</b> \(U=380\) V entre phases ; \(V=\frac{U}{\sqrt3}\approx220\) V entre phase et neutre.</p>
+<p><b>1-2.</b> Un voltmètre en position alternative (multimètre), branché en dérivation.</p>
+<p><b>1-3.</b> \(\omega=2\pi f=100\pi\approx314\) rad/s</p>
+<p><b>1-4.</b> \(v_2=V\sqrt2\cos\left(\omega t-\frac{2\pi}{3}\right)\) ; \(v_3=V\sqrt2\cos\left(\omega t-\frac{4\pi}{3}\right)\)</p>
+<p><b>1-5.</b> En volts : \(\underline V_1=[220\,;0]\), \(\underline V_2=[220\,;-120°]\), \(\underline V_3=[220\,;+120°]\).</p>
+<p><b>1-6.</b> \(\underline V_1+\underline V_2+\underline V_3=V(1+a^2+a)\) avec \(a=e^{j2\pi/3}\). Or \(a^2=-\frac12-j\frac{\sqrt3}{2}\) et \(a=-\frac12+j\frac{\sqrt3}{2}\) : la somme est <b>nulle</b>. Dans le sens indirect, \(a\) et \(a^2\) s’échangent, et le résultat est le même.</p>
+</section>
+<section class="box"><h2>2. Moteur asynchrone</h2>
+<p><b>2-1.</b> Un enroulement supporte 220 V, la plus petite tension de la plaque. Sur un réseau 380 V, il faut le couplage <b>étoile</b> : chaque enroulement reçoit 380/√3 = 220 V.</p>
+<p><b>2-2.</b></p>
+<ul>
+<li><b>Pôles</b> : la vitesse de synchronisme juste au-dessus de 1 400 est 1 500 tr/min : \(p=\frac{60\times50}{1\,500}=2\), soit <b>4 pôles</b>.</li>
+<li><b>Glissement</b> : \(g_n=\frac{1\,500-1\,400}{1\,500}=\) <b>6,7 %</b></li>
+<li><b>Puissance reçue</b> : \(P_{an}=\sqrt3\times380\times1{,}1\times0{,}76\approx\) <b>550 W</b></li>
+<li><b>Rendement</b> : \(\eta_n=\frac{390}{550}\approx\) <b>71 %</b></li>
+<li><b>Couple</b> : \(\Omega_n=\frac{2\pi\times1\,400}{60}=146{,}6\) rad/s ; \(T_{un}=\frac{390}{146{,}6}\approx\) <b>2,66 N·m</b></li>
+</ul>
+<p><b>2-3.</b> Couple de démarrage : 1,85 × 2,66 = 4,9 N·m ; maximal : 2,4 × 2,66 = 6,4 N·m.</p>
+<div class="fig"><svg viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M52 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="52" y="222" text-anchor="middle" font-size="11">0</text><path d="M161 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="161" y="222" text-anchor="middle" font-size="11">500</text><path d="M270 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="270" y="222" text-anchor="middle" font-size="11">1000</text><path d="M378 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="378" y="222" text-anchor="middle" font-size="11">1500</text><path d="M52 206H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="210" text-anchor="end" font-size="11">0</text><path d="M52 154H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="158" text-anchor="end" font-size="11">2</text><path d="M52 102H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="106" text-anchor="end" font-size="11">4</text><path d="M52 50H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="54" text-anchor="end" font-size="11">6</text><path d="M52 206L52 24" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 206L400 206" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 78L96 77L139 72L182 63L226 51L259 43L280 40L296 42L313 55L335 84L356 137L378 206" stroke="#1b5fc1" stroke-width="2.2" fill="none" /><circle cx="52" cy="78" r="3.2" fill="#c0392b"/><circle cx="280" cy="40" r="3.2" fill="#c0392b"/><circle cx="356" cy="137" r="3.2" fill="#c0392b"/><circle cx="378" cy="206" r="3.2" fill="#c0392b"/><text x="416" y="236" text-anchor="end" font-size="12">n (tr/min)</text><text x="6" y="14" font-size="12">Tu (N·m)</text><text x="364" y="137" fill="#c0392b">N</text><text x="382" y="197" fill="#c0392b">V</text><text x="56" y="92" fill="currentColor">démarrage</text><text x="265" y="32" fill="currentColor">max</text></svg>
+<p class="cap">N : 1 400 tr/min et 2,66 N·m. V : à vide, presque 1 500 tr/min et un couple nul. Allure entre les points connus.</p></div>
+<p><b>2-4.</b> Le moteur, couplé en étoile et alimenté par un autotransformateur triphasé à 380 V, entraîne une <b>charge réglable</b> : frein à poudre, ou génératrice à courant continu débitant dans un rhéostat. On place un voltmètre entre deux phases, un ampèremètre en ligne, un tachymètre et un couplemètre sur l’arbre.</p>
+<ol>
+<li>Démarrer à vide, vérifier \(U=380\) V, relever \(n\).</li>
+<li>Augmenter la charge par paliers, de 0 à 1,25 \(T_{un}\), soit 3,3 N·m.</li>
+<li>À chaque palier, noter \(T_u\) et \(n\), puis tracer \(T_u(n)\) : c’est presque une droite.</li>
+</ol>
+<p><b>Rôle de l’ampèremètre</b> : il ne sert pas au tracé. Il surveille le courant, pour ne pas dépasser longtemps 1,1 A et ne pas échauffer le moteur.</p>
+<p><b>2-5.</b> <b>Non.</b> En triangle, chaque enroulement recevrait 380 V au lieu de 220 V. Il faudrait un moteur 380/660 V.</p>
+</section>
+<section class="box"><h2>3. Capteur de vitesse</h2>
+<p><b>1.</b> Le courant est maximal quand \(U_{CE}\) est minimal, environ 0,7 V sur la courbe : \(i=\frac{12-0{,}7}{1\,200}\approx\) <b>9,4 mA</b>.</p>
+<p><b>2-1.</b> Il n’y a pas de retour de la sortie vers l’entrée « − » : régime <b>saturé</b> (non linéaire). C’est un <b>comparateur</b> simple.</p>
+<p><b>2-2.</b> \(U_2=12\,\frac{R_2}{R_1+R_2}\), donc \(R_2=R_1\frac{U_2}{12-U_2}=4{,}7\times\frac{6{,}5}{5{,}5}\approx\) <b>5,6 kΩ</b>.</p>
+<p><b>2-3.</b> \(i_2=\frac{12-6{,}5}{4{,}7}\approx\) <b>1,17 mA</b></p>
+<p><b>2-4.</b> \(U_{CE}\) est sur l’entrée « − » : si \(U_{CE}&gt;U_2\), <b>Us = 0 V</b> ; si \(U_{CE}&lt;U_2\), <b>Us = 12 V</b>.</p>
+<p><b>3.</b> La courbe \(U_{CE}\) coupe 6,5 V vers 13 ms, 28 ms et 43 ms.</p>
+<div class="fig"><svg viewBox="0 0 420 190" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M52 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="52" y="172" text-anchor="middle" font-size="11">0</text><path d="M110 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="110" y="172" text-anchor="middle" font-size="11">10</text><path d="M168 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="168" y="172" text-anchor="middle" font-size="11">20</text><path d="M226 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="226" y="172" text-anchor="middle" font-size="11">30</text><path d="M284 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="284" y="172" text-anchor="middle" font-size="11">40</text><path d="M342 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="342" y="172" text-anchor="middle" font-size="11">50</text><path d="M400 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="400" y="172" text-anchor="middle" font-size="11">60</text><path d="M52 156H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="160" text-anchor="end" font-size="11">0</text><path d="M52 118H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="122" text-anchor="end" font-size="11">4</text><path d="M52 81H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="85" text-anchor="end" font-size="11">8</text><path d="M52 43H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="47" text-anchor="end" font-size="11">12</text><path d="M52 156L52 24" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 156L400 156" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 43L127 43L127 156L214 156L214 43L301 43L301 156L342 156" stroke="#1b5fc1" stroke-width="2.2" fill="none" /><text x="416" y="186" text-anchor="end" font-size="12">t (ms)</text><text x="6" y="14" font-size="12">Us (V)</text></svg>
+<p class="cap">Us vaut 12 V quand un secteur blanc éclaire le phototransistor.</p></div>
+<p><b>4.</b> Période : 30 ms, donc \(f=\frac{1}{0{,}030}\approx\) <b>33,3 Hz</b>. Deux secteurs blancs donnent deux impulsions par tour : 33,3 ÷ 2 = 16,7 tr/s, soit <b>1 000 tr/min</b>.</p>
+</section>
+<section class="box"><h2>4. Variateur de vitesse</h2>
+<p><b>4-1.</b> Le champ tourne à \(n_s=\frac{f}{p}\) tr/s, soit \(\frac{60f}{p}\) tr/min. Par définition \(g=\frac{n_s-n'}{n_s}\), donc \(n'=n_s(1-g)=\frac{60(1-g)f}{p}\).</p>
+<p><b>4-2.</b> \(g\) varie peu et \(p\) est fixé par la construction : il faut faire varier la <b>fréquence f</b>.</p>
+<p><b>4-3-1.</b> À 20 Hz, \(n_s=600\) tr/min : on trace par le point (600 ; 0) la <b>parallèle</b> à la droite donnée.</p>
+<div class="fig"><svg viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M52 166V24" stroke="currentColor" stroke-opacity=".15"/><text x="52" y="182" text-anchor="middle" font-size="11">0</text><path d="M161 166V24" stroke="currentColor" stroke-opacity=".15"/><text x="161" y="182" text-anchor="middle" font-size="11">500</text><path d="M182 166V24" stroke="currentColor" stroke-opacity=".15"/><text x="182" y="182" text-anchor="middle" font-size="11">600</text><path d="M270 166V24" stroke="currentColor" stroke-opacity=".15"/><text x="270" y="182" text-anchor="middle" font-size="11">1000</text><path d="M378 166V24" stroke="currentColor" stroke-opacity=".15"/><text x="378" y="182" text-anchor="middle" font-size="11">1500</text><path d="M52 166H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="170" text-anchor="end" font-size="11">0</text><path d="M52 130H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="134" text-anchor="end" font-size="11">1</text><path d="M52 95H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="99" text-anchor="end" font-size="11">2</text><path d="M52 60H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="64" text-anchor="end" font-size="11">3</text><path d="M52 166L52 24" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 166L400 166" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M378 166L348 35" stroke="#1b5fc1" stroke-width="2.2" fill="none" /><path d="M182 166L152 35" stroke="#c0392b" stroke-width="2.2" fill="none" /><text x="416" y="196" text-anchor="end" font-size="12">n’ (tr/min)</text><text x="6" y="14" font-size="12">Tu (N·m)</text><text x="309" y="49" fill="#1b5fc1">50 Hz</text><text x="113" y="49" fill="#c0392b">20 Hz</text></svg>
+<p class="cap">Les deux droites sont parallèles.</p></div>
+<p><b>4-3-2.</b> \(\frac Vf=\frac{230}{50}=4{,}6\) V/Hz et \(n_s=30f\).</p>
+<div class="tbl"><table>
+<tr><th>Grandeur</th><th>1</th><th>2</th><th>3 et 4</th></tr>
+<tr><td>ns (tr/min)</td><td>1 500</td><td><b>600</b></td><td><b>300</b> ; 200</td></tr>
+<tr><td>f (Hz)</td><td>50</td><td>20</td><td><b>10</b> ; <b>6,67</b></td></tr>
+<tr><td>V (volts)</td><td>230</td><td><b>92</b></td><td>46 ; <b>30,7</b></td></tr>
+</table></div>
+<p><b>4-3-3.</b> \(f=50\times\frac{1\,500}{2\,000}=\) <b>37,5 Hz</b></p>
+</section>
+<section class="box"><h2>5. Montage à amplificateur</h2>
+<p><b>5-1.</b> \(I_+=I_-=0\).</p>
+<p><b>5-2.</b> \(U_d=0\). Le régime peut être linéaire, car \(R_2\) relie la sortie à l’entrée « − » : c’est une <b>contre-réaction</b>.</p>
+<p><b>5-3.</b> Diviseur de tension : \(V^+=\frac{R_2}{R_1+R_2}U_c\)</p>
+<p><b>5-4.</b> Comme \(I_-=0\), le même courant traverse \(R_1\) et \(R_2\) :</p>
+<p>\(\displaystyle \frac{U_{gt}-V^-}{R_1}=\frac{V^--U_s}{R_2}\)</p>
+<p>\(R_2U_{gt}+R_1U_s=(R_1+R_2)V^-\), d’où la relation demandée.</p>
+<p><b>5-5.</b> \(V^+=V^-\) donne \(R_2U_c=R_2U_{gt}+R_1U_s\) :</p>
+<p>\(\displaystyle U_s=\frac{R_2}{R_1}(U_c-U_{gt})\)</p>
+<p><b>5-6.</b> \(U_s=22\,(U_c-U_{gt})\)</p>
+<p><b>5-7.</b> C’est un <b>amplificateur de différence</b>. Il amplifie l’écart entre la vitesse voulue (\(U_c\)) et la vitesse mesurée (\(U_{gt}\)).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

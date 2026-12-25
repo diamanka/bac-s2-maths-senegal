@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2010, terminale T2 — Électrotechnique et électronique – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2010, terminale T2 — Électrotechnique et électronique</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2010_elec.pdf">Voir le sujet (PDF)</a>
+<section class="box meth"><h2>Le sujet</h2>
+<p>Quatre parties : alternateur d’éolienne, transformateur, moteur asynchrone, commande électronique de l’onduleur de secours.</p>
+</section>
+<section class="box"><h2>Partie A — Alternateur</h2>
+<p><b>A.1.</b> Tétrapolaire : \(p=2\). \(f=pn=2\times\frac{1\,500}{60}=\) <b>50 Hz</b></p>
+<p><b>A.2.</b> En étoile : \(E=\frac{380}{\sqrt3}\approx\) <b>219,4 V</b>. \(E=KNf\varphi\) avec 500 conducteurs par enroulement :</p>
+<p>\(\displaystyle \varphi=\frac{219{,}4}{2{,}25\times500\times50}\approx3{,}9\times10^{-3}\text{ Wb}\)</p>
+<p>(Si les 500 conducteurs étaient le total des trois phases, le flux serait trois fois plus grand.)</p>
+<p><b>A.3.</b> Une phase = une fem \(E\) en série avec \(R\) et \(X\). Pour \(J=1\) A : \(E=100\) V et \(I_{cc}=20\) A, donc \(Z=5\) Ω. \(X=\sqrt{5^2-0{,}1^2}\approx\) <b>5 Ω</b></p>
+<p><b>A.4.</b> Bilan de la charge :</p>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>P (W)</th><th>Q (var)</th></tr>
+<tr><td>Moteur</td><td>8 000</td><td>8 000 × 0,646 = 5 167</td></tr>
+<tr><td>9 lampes</td><td>360</td><td>0</td></tr>
+<tr><td><b>Total</b></td><td><b>8 360</b></td><td><b>5 167</b></td></tr>
+</table></div>
+<p>\(S=9\,828\) VA ; \(I=\frac{9\,828}{\sqrt3\times380}=\) <b>14,9 A</b> ; \(\cos\varphi=0{,}851\) ; \(\sin\varphi=0{,}526\).</p>
+<p>\(\displaystyle E=\sqrt{(V\cos\varphi)^2+(V\sin\varphi+XI)^2}=\sqrt{186{,}6^2+190^2}\approx266\text{ V}\)</p>
+<p><b>A.5.</b> La caractéristique donne 100 V par ampère : <b>J ≈ 2,66 A</b>.</p>
+<p><b>A.6.</b> Pertes : constantes 260 W ; excitation \(20\times2{,}66^2=142\) W ; induit \(3\times0{,}1\times14{,}9^2=67\) W. Total 469 W.</p>
+<p>\(\eta=\frac{8\,360}{8\,829}\approx\) <b>94,7 %</b></p>
+</section>
+<section class="box"><h2>Partie B — Transformateur</h2>
+<p><b>B.1.1.</b> \(n_1=\frac{U_1}{4{,}44fB_nS}=\frac{6\,600}{4{,}44\times50\times1{,}7\times0{,}026}\approx\) <b>673 spires</b></p>
+<p><b>B.1.2.</b> La qualité 1,2 W/kg est donnée pour 1 T ; les pertes varient comme \(B^2\) : \(1{,}2\times1{,}7^2\times320\approx\) <b>1 110 W</b>.</p>
+<p><b>B.2.</b> Le courant de l’essai n’est pas donné : on prend le courant nominal, <b>15 A</b> au secondaire (question B.4).</p>
+<ul>
+<li>Rapport par colonne : \(m=\frac{390/\sqrt3}{6\,600}=0{,}0341\)</li>
+<li>\(R_s=\frac{40}{3\times15^2}\approx\) <b>0,059 Ω</b></li>
+<li>\(Z_s=\frac{0{,}0341\times264}{15}=0{,}600\) Ω ; \(X_s\approx\) <b>0,597 Ω</b></li>
+</ul>
+<p><b>B.3.</b> \(I_2=\frac{8\,400}{\sqrt3\times380\times0{,}84}\approx\) <b>15,2 A</b>, courant de ligne et d’enroulement (étoile).</p>
+<p><b>B.4 et B.5.</b> \(V_{20}=225{,}2\) V. Pertes : 1 110 + 40 = 1 150 W.</p>
+<div class="tbl"><table>
+<tr><th>Grandeur</th><th>cos φ = 0,84 AR</th><th>cos φ = 1</th></tr>
+<tr><td>Chute (V)</td><td>15(0,059 × 0,84 + 0,597 × 0,543) = 5,6</td><td>15 × 0,059 = 0,9</td></tr>
+<tr><td>V₂ (V)</td><td>219,6</td><td>224,3</td></tr>
+<tr><td>P₂ (W)</td><td>8 300</td><td>10 090</td></tr>
+<tr><td><b>Rendement</b></td><td><b>87,8 %</b></td><td><b>89,8 %</b></td></tr>
+</table></div>
+<p>En charge, 219,6 × √3 = 380 V : c’est bien la tension annoncée.</p>
+</section>
+<section class="box"><h2>Partie C — C.1 à C.4</h2>
+<p>Il faut lire \(P_u\) = 7 600 <b>W</b>, et non kW.</p>
+<p><b>C.1.</b> \(N_s=\frac{60\times50}{2}=\) <b>1 500 tr/min</b> ; \(g_N=\frac{15}{1\,500}=\) <b>1 %</b></p>
+<p><b>C.2.</b> \(P_a\) → pertes Joule et fer du stator → puissance transmise \(P_{tr}\) → pertes Joule du rotor \(gP_{tr}\) → puissance électromagnétique (mécanique totale) → pertes mécaniques \(P_m\) → \(P_u\).</p>
+<p><b>C.3.</b> \(\Omega_N=155{,}5\) rad/s ; \(C_N=\frac{7\,600}{155{,}5}\approx\) <b>48,9 N·m</b> ; \(C_m=\frac{150}{155{,}5}\approx\) <b>0,96 N·m</b></p>
+<p><b>C.4.</b> \(P_{tr}(1-g)=7\,600+150\), donc \(P_{tr}=7\,828\) W. Pertes Joule rotor : <b>78 W</b>. \(P_a=\frac{7\,600}{0{,}95}=8\,000\) W ; pertes fer : 8 000 − 7 828 = <b>172 W</b> (pertes Joule du stator négligées).</p>
+</section>
+<section class="box"><h2>Partie C — C.5 Schéma équivalent</h2>
+<p><b>C.5.1.</b> Moteur en étoile, \(V=220\) V : \(R_m=\frac{3V^2}{P_{fer}}=\frac{145\,200}{171{,}7}\approx\) <b>846 Ω</b></p>
+<p><b>C.5.2.</b> \(P_{tr}=3\frac Rg I_2^2\) avec \(I_2^2=\frac{V^2}{(R/g)^2+(L\omega)^2}\), et \(C_E=\frac{P_{tr}}{\Omega_s}\). On multiplie haut et bas par \(g^2\) :</p>
+<p>\(\displaystyle C_E=\frac{3V^2}{\Omega_s}\times\frac{gR}{R^2+(gL\omega)^2}\)</p>
+<p>Pour \(R=gL\omega\) : \(C_{EM}=\frac{3V^2}{2\Omega_sL\omega}\)</p>
+<p><b>C.5.3.</b> \(C_{EN}=\frac{7\,828}{157{,}1}=49{,}8\) N·m ; \(C_{EM}=99{,}7\) N·m.</p>
+<p>\(L\omega=\frac{145\,200}{2\times157{,}1\times99{,}7}\approx\) <b>4,64 Ω</b></p>
+<p><b>C.5.4.</b> \(P_{tr}=3V^2\frac{r}{r^2+(L\omega)^2}=3V^2\,\frac{R/g_N}{(R/g_N)^2+(L\omega)^2}\)</p>
+<p><b>C.5.5.</b> \(r^2-18{,}55\,r+21{,}5=0\) : \(r=17{,}3\) Ω ou \(1{,}24\) Ω. On garde 17,3 Ω, bien plus grand que \(L\omega\). <b>R = 0,01 × 17,3 ≈ 0,17 Ω</b></p>
+</section>
+<section class="box"><h2>Partie D — Portes logiques</h2>
+<p><b>D.1.1.</b> Le CD 4001 contient quatre portes <b>NON-OU</b> (NOR) à deux entrées.</p>
+<p><b>D.1.2.</b></p>
+<div class="tbl"><table>
+<tr><th>Pin 1</th><th>Pin 2</th><th>Pin 3</th></tr>
+<tr><td>0</td><td>0</td><td><b>1</b></td></tr>
+<tr><td>0</td><td>1</td><td><b>0</b></td></tr>
+<tr><td>1</td><td>0</td><td><b>0</b></td></tr>
+<tr><td>1</td><td>1</td><td><b>0</b></td></tr>
+</table></div>
+<p><b>D.1.3.</b> \(S_3=\overline{E_1+E_2}\)</p>
+<p><b>D.1.4.</b> \(S_4=\overline{E_5+E_6}\). Sur le schéma, les entrées 5 et 6 sont reliées à la sortie 3 : \(S_4=\overline{S_3}\).</p>
+<p><b>D.1.5.</b> \(S_4=E_1+E_2\) : les portes I et II font un <b>OU</b>. L’onduleur démarre par le bouton BPM <b>ou</b> par le comparateur. Les portes III et IV forment une mémoire, effacée par BPA.</p>
+</section>
+<section class="box"><h2>Partie D — Amplificateurs et transistor</h2>
+<p><b>D.2.1.</b> IC1 : <b>comparateur</b>. IC2 : <b>amplificateur non inverseur</b>.</p>
+<p><b>D.2.2.</b> \(U_{ref}=12\times\frac{5}{10+5}=\) <b>4 V</b></p>
+<p><b>D.2.3.</b> \(U_2=\left(1+\frac{R_4}{R_3}\right)U_1=11\,U_1\), donc \(U_1=\frac{4}{11}\approx\) <b>0,364 V</b></p>
+<p><b>D.3.</b> \(n=\frac{0{,}364}{0{,}036}\approx\) <b>10,1 tr/s, soit 606 tr/min</b>. Au-dessous, \(U_2&lt;U_{ref}\) : la sortie de IC1 passe à l’état haut et l’onduleur est mis en service.</p>
+<p><b>D.4.</b> Relais : \(I_C=\frac{12}{200}=60\) mA ; \(I_B=\frac{60}{100}=0{,}6\) mA au moins. \(R_8\le\frac{12-0{,}7}{0{,}6}\approx\) <b>18,8 kΩ</b>. En pratique, on double \(I_B\) : 8,2 kΩ convient.</p>
+<p><b>D.5.</b> Diode de <b>roue libre</b> : elle protège T1 de la surtension de la bobine à l’ouverture.</p>
+<p><b>D.6.</b> R7 limite le courant de la LED : \(R_7=\frac{12-2{,}2}{0{,}020}=\) <b>490 Ω</b> (valeur normalisée : 560 Ω). Sur le schéma imprimé, L1 semble dessinée à l’envers : son anode doit être du côté + 12 V.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

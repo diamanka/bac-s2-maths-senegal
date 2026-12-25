@@ -1,0 +1,62 @@
+# Concours général 2008, terminale T2 — Électrotechnique et électronique | 🏆
+=meth Le sujet
+Cinq parties indépendantes autour d’un tapis d’embouteillage : réseau triphasé, moteur asynchrone, capteur de vitesse, variateur, amplificateur de différence.
+= 1. Réseau triphasé
+**1-1.** $U=380$ V entre phases ; $V=\frac{U}{\sqrt3}\approx220$ V entre phase et neutre.
+**1-2.** Un voltmètre en position alternative (multimètre), branché en dérivation.
+**1-3.** $\omega=2\pi f=100\pi\approx314$ rad/s
+**1-4.** $v_2=V\sqrt2\cos\left(\omega t-\frac{2\pi}{3}\right)$ ; $v_3=V\sqrt2\cos\left(\omega t-\frac{4\pi}{3}\right)$
+**1-5.** En volts : $\underline V_1=[220\,;0]$, $\underline V_2=[220\,;-120°]$, $\underline V_3=[220\,;+120°]$.
+**1-6.** $\underline V_1+\underline V_2+\underline V_3=V(1+a^2+a)$ avec $a=e^{j2\pi/3}$. Or $a^2=-\frac12-j\frac{\sqrt3}{2}$ et $a=-\frac12+j\frac{\sqrt3}{2}$ : la somme est **nulle**. Dans le sens indirect, $a$ et $a^2$ s’échangent, et le résultat est le même.
+= 2. Moteur asynchrone
+**2-1.** Un enroulement supporte 220 V, la plus petite tension de la plaque. Sur un réseau 380 V, il faut le couplage **étoile** : chaque enroulement reçoit 380/√3 = 220 V.
+**2-2.**
+- **Pôles** : la vitesse de synchronisme juste au-dessus de 1 400 est 1 500 tr/min : $p=\frac{60\times50}{1\,500}=2$, soit **4 pôles**.
+- **Glissement** : $g_n=\frac{1\,500-1\,400}{1\,500}=$ **6,7 %**
+- **Puissance reçue** : $P_{an}=\sqrt3\times380\times1{,}1\times0{,}76\approx$ **550 W**
+- **Rendement** : $\eta_n=\frac{390}{550}\approx$ **71 %**
+- **Couple** : $\Omega_n=\frac{2\pi\times1\,400}{60}=146{,}6$ rad/s ; $T_{un}=\frac{390}{146{,}6}\approx$ **2,66 N·m**
+**2-3.** Couple de démarrage : 1,85 × 2,66 = 4,9 N·m ; maximal : 2,4 × 2,66 = 6,4 N·m.
+svg:<svg viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M52 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="52" y="222" text-anchor="middle" font-size="11">0</text><path d="M161 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="161" y="222" text-anchor="middle" font-size="11">500</text><path d="M270 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="270" y="222" text-anchor="middle" font-size="11">1000</text><path d="M378 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="378" y="222" text-anchor="middle" font-size="11">1500</text><path d="M52 206H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="210" text-anchor="end" font-size="11">0</text><path d="M52 154H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="158" text-anchor="end" font-size="11">2</text><path d="M52 102H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="106" text-anchor="end" font-size="11">4</text><path d="M52 50H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="54" text-anchor="end" font-size="11">6</text><path d="M52 206L52 24" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 206L400 206" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 78L96 77L139 72L182 63L226 51L259 43L280 40L296 42L313 55L335 84L356 137L378 206" stroke="#1b5fc1" stroke-width="2.2" fill="none" /><circle cx="52" cy="78" r="3.2" fill="#c0392b"/><circle cx="280" cy="40" r="3.2" fill="#c0392b"/><circle cx="356" cy="137" r="3.2" fill="#c0392b"/><circle cx="378" cy="206" r="3.2" fill="#c0392b"/><text x="416" y="236" text-anchor="end" font-size="12">n (tr/min)</text><text x="6" y="14" font-size="12">Tu (N·m)</text><text x="364" y="137" fill="#c0392b">N</text><text x="382" y="197" fill="#c0392b">V</text><text x="56" y="92" fill="currentColor">démarrage</text><text x="265" y="32" fill="currentColor">max</text></svg>
+cap: N : 1 400 tr/min et 2,66 N·m. V : à vide, presque 1 500 tr/min et un couple nul. Allure entre les points connus.
+**2-4.** Le moteur, couplé en étoile et alimenté par un autotransformateur triphasé à 380 V, entraîne une **charge réglable** : frein à poudre, ou génératrice à courant continu débitant dans un rhéostat. On place un voltmètre entre deux phases, un ampèremètre en ligne, un tachymètre et un couplemètre sur l’arbre.
+1. Démarrer à vide, vérifier $U=380$ V, relever $n$.
+2. Augmenter la charge par paliers, de 0 à 1,25 $T_{un}$, soit 3,3 N·m.
+3. À chaque palier, noter $T_u$ et $n$, puis tracer $T_u(n)$ : c’est presque une droite.
+**Rôle de l’ampèremètre** : il ne sert pas au tracé. Il surveille le courant, pour ne pas dépasser longtemps 1,1 A et ne pas échauffer le moteur.
+**2-5.** **Non.** En triangle, chaque enroulement recevrait 380 V au lieu de 220 V. Il faudrait un moteur 380/660 V.
+= 3. Capteur de vitesse
+**1.** Le courant est maximal quand $U_{CE}$ est minimal, environ 0,7 V sur la courbe : $i=\frac{12-0{,}7}{1\,200}\approx$ **9,4 mA**.
+**2-1.** Il n’y a pas de retour de la sortie vers l’entrée « − » : régime **saturé** (non linéaire). C’est un **comparateur** simple.
+**2-2.** $U_2=12\,\frac{R_2}{R_1+R_2}$, donc $R_2=R_1\frac{U_2}{12-U_2}=4{,}7\times\frac{6{,}5}{5{,}5}\approx$ **5,6 kΩ**.
+**2-3.** $i_2=\frac{12-6{,}5}{4{,}7}\approx$ **1,17 mA**
+**2-4.** $U_{CE}$ est sur l’entrée « − » : si $U_{CE}>U_2$, **Us = 0 V** ; si $U_{CE}<U_2$, **Us = 12 V**.
+**3.** La courbe $U_{CE}$ coupe 6,5 V vers 13 ms, 28 ms et 43 ms.
+svg:<svg viewBox="0 0 420 190" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M52 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="52" y="172" text-anchor="middle" font-size="11">0</text><path d="M110 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="110" y="172" text-anchor="middle" font-size="11">10</text><path d="M168 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="168" y="172" text-anchor="middle" font-size="11">20</text><path d="M226 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="226" y="172" text-anchor="middle" font-size="11">30</text><path d="M284 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="284" y="172" text-anchor="middle" font-size="11">40</text><path d="M342 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="342" y="172" text-anchor="middle" font-size="11">50</text><path d="M400 156V24" stroke="currentColor" stroke-opacity=".15"/><text x="400" y="172" text-anchor="middle" font-size="11">60</text><path d="M52 156H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="160" text-anchor="end" font-size="11">0</text><path d="M52 118H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="122" text-anchor="end" font-size="11">4</text><path d="M52 81H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="85" text-anchor="end" font-size="11">8</text><path d="M52 43H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="47" text-anchor="end" font-size="11">12</text><path d="M52 156L52 24" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 156L400 156" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 43L127 43L127 156L214 156L214 43L301 43L301 156L342 156" stroke="#1b5fc1" stroke-width="2.2" fill="none" /><text x="416" y="186" text-anchor="end" font-size="12">t (ms)</text><text x="6" y="14" font-size="12">Us (V)</text></svg>
+cap: Us vaut 12 V quand un secteur blanc éclaire le phototransistor.
+**4.** Période : 30 ms, donc $f=\frac{1}{0{,}030}\approx$ **33,3 Hz**. Deux secteurs blancs donnent deux impulsions par tour : 33,3 ÷ 2 = 16,7 tr/s, soit **1 000 tr/min**.
+= 4. Variateur de vitesse
+**4-1.** Le champ tourne à $n_s=\frac{f}{p}$ tr/s, soit $\frac{60f}{p}$ tr/min. Par définition $g=\frac{n_s-n'}{n_s}$, donc $n'=n_s(1-g)=\frac{60(1-g)f}{p}$.
+**4-2.** $g$ varie peu et $p$ est fixé par la construction : il faut faire varier la **fréquence f**.
+**4-3-1.** À 20 Hz, $n_s=600$ tr/min : on trace par le point (600 ; 0) la **parallèle** à la droite donnée.
+svg:<svg viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M52 166V24" stroke="currentColor" stroke-opacity=".15"/><text x="52" y="182" text-anchor="middle" font-size="11">0</text><path d="M161 166V24" stroke="currentColor" stroke-opacity=".15"/><text x="161" y="182" text-anchor="middle" font-size="11">500</text><path d="M182 166V24" stroke="currentColor" stroke-opacity=".15"/><text x="182" y="182" text-anchor="middle" font-size="11">600</text><path d="M270 166V24" stroke="currentColor" stroke-opacity=".15"/><text x="270" y="182" text-anchor="middle" font-size="11">1000</text><path d="M378 166V24" stroke="currentColor" stroke-opacity=".15"/><text x="378" y="182" text-anchor="middle" font-size="11">1500</text><path d="M52 166H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="170" text-anchor="end" font-size="11">0</text><path d="M52 130H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="134" text-anchor="end" font-size="11">1</text><path d="M52 95H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="99" text-anchor="end" font-size="11">2</text><path d="M52 60H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="64" text-anchor="end" font-size="11">3</text><path d="M52 166L52 24" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 166L400 166" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M378 166L348 35" stroke="#1b5fc1" stroke-width="2.2" fill="none" /><path d="M182 166L152 35" stroke="#c0392b" stroke-width="2.2" fill="none" /><text x="416" y="196" text-anchor="end" font-size="12">n’ (tr/min)</text><text x="6" y="14" font-size="12">Tu (N·m)</text><text x="309" y="49" fill="#1b5fc1">50 Hz</text><text x="113" y="49" fill="#c0392b">20 Hz</text></svg>
+cap: Les deux droites sont parallèles.
+**4-3-2.** $\frac Vf=\frac{230}{50}=4{,}6$ V/Hz et $n_s=30f$.
+
+|Grandeur|1|2|3 et 4|
+|ns (tr/min)|1 500|**600**|**300** ; 200|
+|f (Hz)|50|20|**10** ; **6,67**|
+|V (volts)|230|**92**|46 ; **30,7**|
+
+**4-3-3.** $f=50\times\frac{1\,500}{2\,000}=$ **37,5 Hz**
+= 5. Montage à amplificateur
+**5-1.** $I_+=I_-=0$.
+**5-2.** $U_d=0$. Le régime peut être linéaire, car $R_2$ relie la sortie à l’entrée « − » : c’est une **contre-réaction**.
+**5-3.** Diviseur de tension : $V^+=\frac{R_2}{R_1+R_2}U_c$
+**5-4.** Comme $I_-=0$, le même courant traverse $R_1$ et $R_2$ :
+$\displaystyle \frac{U_{gt}-V^-}{R_1}=\frac{V^--U_s}{R_2}$
+$R_2U_{gt}+R_1U_s=(R_1+R_2)V^-$, d’où la relation demandée.
+**5-5.** $V^+=V^-$ donne $R_2U_c=R_2U_{gt}+R_1U_s$ :
+$\displaystyle U_s=\frac{R_2}{R_1}(U_c-U_{gt})$
+**5-6.** $U_s=22\,(U_c-U_{gt})$
+**5-7.** C’est un **amplificateur de différence**. Il amplifie l’écart entre la vitesse voulue ($U_c$) et la vitesse mesurée ($U_{gt}$).

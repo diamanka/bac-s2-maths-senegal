@@ -1,0 +1,74 @@
+# Concours général 2010, terminale T2 — Électrotechnique et électronique | 🏆
+=meth Le sujet
+Quatre parties : alternateur d’éolienne, transformateur, moteur asynchrone, commande électronique de l’onduleur de secours.
+= Partie A — Alternateur
+**A.1.** Tétrapolaire : $p=2$. $f=pn=2\times\frac{1\,500}{60}=$ **50 Hz**
+**A.2.** En étoile : $E=\frac{380}{\sqrt3}\approx$ **219,4 V**. $E=KNf\varphi$ avec 500 conducteurs par enroulement :
+$\displaystyle \varphi=\frac{219{,}4}{2{,}25\times500\times50}\approx3{,}9\times10^{-3}\text{ Wb}$
+(Si les 500 conducteurs étaient le total des trois phases, le flux serait trois fois plus grand.)
+**A.3.** Une phase = une fem $E$ en série avec $R$ et $X$. Pour $J=1$ A : $E=100$ V et $I_{cc}=20$ A, donc $Z=5$ Ω. $X=\sqrt{5^2-0{,}1^2}\approx$ **5 Ω**
+**A.4.** Bilan de la charge :
+
+|Élément|P (W)|Q (var)|
+|Moteur|8 000|8 000 × 0,646 = 5 167|
+|9 lampes|360|0|
+|**Total**|**8 360**|**5 167**|
+
+$S=9\,828$ VA ; $I=\frac{9\,828}{\sqrt3\times380}=$ **14,9 A** ; $\cos\varphi=0{,}851$ ; $\sin\varphi=0{,}526$.
+$\displaystyle E=\sqrt{(V\cos\varphi)^2+(V\sin\varphi+XI)^2}=\sqrt{186{,}6^2+190^2}\approx266\text{ V}$
+**A.5.** La caractéristique donne 100 V par ampère : **J ≈ 2,66 A**.
+**A.6.** Pertes : constantes 260 W ; excitation $20\times2{,}66^2=142$ W ; induit $3\times0{,}1\times14{,}9^2=67$ W. Total 469 W.
+$\eta=\frac{8\,360}{8\,829}\approx$ **94,7 %**
+= Partie B — Transformateur
+**B.1.1.** $n_1=\frac{U_1}{4{,}44fB_nS}=\frac{6\,600}{4{,}44\times50\times1{,}7\times0{,}026}\approx$ **673 spires**
+**B.1.2.** La qualité 1,2 W/kg est donnée pour 1 T ; les pertes varient comme $B^2$ : $1{,}2\times1{,}7^2\times320\approx$ **1 110 W**.
+**B.2.** Le courant de l’essai n’est pas donné : on prend le courant nominal, **15 A** au secondaire (question B.4).
+- Rapport par colonne : $m=\frac{390/\sqrt3}{6\,600}=0{,}0341$
+- $R_s=\frac{40}{3\times15^2}\approx$ **0,059 Ω**
+- $Z_s=\frac{0{,}0341\times264}{15}=0{,}600$ Ω ; $X_s\approx$ **0,597 Ω**
+**B.3.** $I_2=\frac{8\,400}{\sqrt3\times380\times0{,}84}\approx$ **15,2 A**, courant de ligne et d’enroulement (étoile).
+**B.4 et B.5.** $V_{20}=225{,}2$ V. Pertes : 1 110 + 40 = 1 150 W.
+
+|Grandeur|cos φ = 0,84 AR|cos φ = 1|
+|Chute (V)|15(0,059 × 0,84 + 0,597 × 0,543) = 5,6|15 × 0,059 = 0,9|
+|V₂ (V)|219,6|224,3|
+|P₂ (W)|8 300|10 090|
+|**Rendement**|**87,8 %**|**89,8 %**|
+
+En charge, 219,6 × √3 = 380 V : c’est bien la tension annoncée.
+= Partie C — C.1 à C.4
+Il faut lire $P_u$ = 7 600 **W**, et non kW.
+**C.1.** $N_s=\frac{60\times50}{2}=$ **1 500 tr/min** ; $g_N=\frac{15}{1\,500}=$ **1 %**
+**C.2.** $P_a$ → pertes Joule et fer du stator → puissance transmise $P_{tr}$ → pertes Joule du rotor $gP_{tr}$ → puissance électromagnétique (mécanique totale) → pertes mécaniques $P_m$ → $P_u$.
+**C.3.** $\Omega_N=155{,}5$ rad/s ; $C_N=\frac{7\,600}{155{,}5}\approx$ **48,9 N·m** ; $C_m=\frac{150}{155{,}5}\approx$ **0,96 N·m**
+**C.4.** $P_{tr}(1-g)=7\,600+150$, donc $P_{tr}=7\,828$ W. Pertes Joule rotor : **78 W**. $P_a=\frac{7\,600}{0{,}95}=8\,000$ W ; pertes fer : 8 000 − 7 828 = **172 W** (pertes Joule du stator négligées).
+= Partie C — C.5 Schéma équivalent
+**C.5.1.** Moteur en étoile, $V=220$ V : $R_m=\frac{3V^2}{P_{fer}}=\frac{145\,200}{171{,}7}\approx$ **846 Ω**
+**C.5.2.** $P_{tr}=3\frac Rg I_2^2$ avec $I_2^2=\frac{V^2}{(R/g)^2+(L\omega)^2}$, et $C_E=\frac{P_{tr}}{\Omega_s}$. On multiplie haut et bas par $g^2$ :
+$\displaystyle C_E=\frac{3V^2}{\Omega_s}\times\frac{gR}{R^2+(gL\omega)^2}$
+Pour $R=gL\omega$ : $C_{EM}=\frac{3V^2}{2\Omega_sL\omega}$
+**C.5.3.** $C_{EN}=\frac{7\,828}{157{,}1}=49{,}8$ N·m ; $C_{EM}=99{,}7$ N·m.
+$L\omega=\frac{145\,200}{2\times157{,}1\times99{,}7}\approx$ **4,64 Ω**
+**C.5.4.** $P_{tr}=3V^2\frac{r}{r^2+(L\omega)^2}=3V^2\,\frac{R/g_N}{(R/g_N)^2+(L\omega)^2}$
+**C.5.5.** $r^2-18{,}55\,r+21{,}5=0$ : $r=17{,}3$ Ω ou $1{,}24$ Ω. On garde 17,3 Ω, bien plus grand que $L\omega$. **R = 0,01 × 17,3 ≈ 0,17 Ω**
+= Partie D — Portes logiques
+**D.1.1.** Le CD 4001 contient quatre portes **NON-OU** (NOR) à deux entrées.
+**D.1.2.**
+
+|Pin 1|Pin 2|Pin 3|
+|0|0|**1**|
+|0|1|**0**|
+|1|0|**0**|
+|1|1|**0**|
+
+**D.1.3.** $S_3=\overline{E_1+E_2}$
+**D.1.4.** $S_4=\overline{E_5+E_6}$. Sur le schéma, les entrées 5 et 6 sont reliées à la sortie 3 : $S_4=\overline{S_3}$.
+**D.1.5.** $S_4=E_1+E_2$ : les portes I et II font un **OU**. L’onduleur démarre par le bouton BPM **ou** par le comparateur. Les portes III et IV forment une mémoire, effacée par BPA.
+= Partie D — Amplificateurs et transistor
+**D.2.1.** IC1 : **comparateur**. IC2 : **amplificateur non inverseur**.
+**D.2.2.** $U_{ref}=12\times\frac{5}{10+5}=$ **4 V**
+**D.2.3.** $U_2=\left(1+\frac{R_4}{R_3}\right)U_1=11\,U_1$, donc $U_1=\frac{4}{11}\approx$ **0,364 V**
+**D.3.** $n=\frac{0{,}364}{0{,}036}\approx$ **10,1 tr/s, soit 606 tr/min**. Au-dessous, $U_2<U_{ref}$ : la sortie de IC1 passe à l’état haut et l’onduleur est mis en service.
+**D.4.** Relais : $I_C=\frac{12}{200}=60$ mA ; $I_B=\frac{60}{100}=0{,}6$ mA au moins. $R_8\le\frac{12-0{,}7}{0{,}6}\approx$ **18,8 kΩ**. En pratique, on double $I_B$ : 8,2 kΩ convient.
+**D.5.** Diode de **roue libre** : elle protège T1 de la surtension de la bobine à l’ouverture.
+**D.6.** R7 limite le courant de la LED : $R_7=\frac{12-2{,}2}{0{,}020}=$ **490 Ω** (valeur normalisée : 560 Ω). Sur le schéma imprimé, L1 semble dessinée à l’envers : son anode doit être du côté + 12 V.
