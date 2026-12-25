@@ -21,6 +21,9 @@ T_SANTE = TR + "En-tête du ministère de la Santé visible sur la photo."
 T_DOUANE = TR + "En-tête non vérifié : le recueil lu est retapé, la copie d’origine n’a pas été vue. Les dictées ne sont pas reprises."
 ENSA = "En-tête de l’Université de Thiès et de l’ENSA visible. Document public de concoursensa.com."
 EMP = "En-tête « Concours d’entrée en 6e aux écoles militaires préparatoires » visible. Photo publiée par concoursn.com."
+EMPA = "En-tête « Concours d’entrée en 6e aux écoles militaires préparatoires » et écusson visibles. Copie publiée par reseauscolaire.com."
+EMPV = "Transcription non officielle, d’après un document retapé qui circule en ligne. En-tête non vérifié."
+DOUO = "En-tête de la Direction générale des Douanes visible. Copie publiée par concoursn.com."
 EMP5 = TR + "En-tête « Concours d’entrée en 6e aux écoles militaires préparatoires » visible sur la copie."
 CNFT = "En-tête officiel (République du Sénégal, ministère chargé de la Formation professionnelle) visible. Copie numérisée publiée par educationsn.com."
 SD = " L’année n’est pas écrite sur la copie."
@@ -481,7 +484,11 @@ CONCOURS = {
             ("2018", "Maths, contrôleurs et sous-officiers", "2018_maths_controleurs.pdf", TR + "En-tête de la Direction générale des Douanes visible sur le document lu."),
             ("2018", "Maths, agents de constatation et brevetés", "2018_maths_agents.pdf", TR + "En-tête de la Direction générale des Douanes cité par le document lu."),
             ("2018", "Culture générale", "2018_culture_generale.pdf", T_SUNU),
-            ("2013", "Mathématiques", "2013_maths.pdf", T_SUNU),
+        ]),
+        ("Concours direct 2013, sujets originaux", [
+            ("2013", "Section B, contrôleurs : droit, géographie, maths, dissertation", "2013_section_b.pdf", DOUO),
+            ("2013", "Section C : maths, dictée, géographie, dissertation", "2013_section_c.pdf", DOUO),
+            ("2013", "Section D : dictée et questions, géographie, maths, rédaction", "2013_section_d.pdf", DOUO),
         ]),
         ("Concours direct et professionnel", [
             ("2002", "Géographie, français, service pratique, procès-verbal", "2002.pdf", T_DOUANE),
@@ -507,6 +514,15 @@ CONCOURS = {
         ("Session 2025", [
             ("2025", "Mathématiques : opérations", "2025_operations.pdf", EMP5), ("2025", "Mathématiques : problème", "2025_probleme.pdf", EMP5),
             ("2025", "Rédaction", "2025_redaction.pdf", EMP5), ("2025", "Texte suivi de questions", "2025_texte.pdf", EMP5 + " Le texte d’auteur est résumé."),
+        ]),
+        ("Sessions 2019 à 2021 : dictée, texte, rédaction, opérations, problème", [
+            ("2021", "Session complète", "2021_complet.pdf", EMPA), ("2020", "Session complète", "2020_complet.pdf", EMPA),
+            ("2019", "Session complète", "2019_complet.pdf", EMPA),
+        ]),
+        ("Sessions plus anciennes", [
+            ("2001–2009", "Mathématiques : opérations (5 sessions)", "2001_2009_operations.pdf", EMPV),
+            ("2004–2008", "Mathématiques : problèmes (4 sessions)", "2004_2008_problemes.pdf", EMPV + " Deux croquis et trois fractions manquent dans la source."),
+            ("1994–2011", "Rédaction (11 sessions)", "1994_2011_redaction.pdf", EMPV),
         ])], ""),
     "ensa": ("ENSA Thiès", "Concours d’entrée à l’École nationale supérieure d’Agriculture (Université de Thiès)", [
         (nom_m, [(a, nom_m, f"{a}_{k}.pdf", ENSA) for a in ("2019", "2018", "2015", "2014", "2013", "2012", "2011")]
@@ -595,6 +611,7 @@ CONCOURS = {
 }
 # Uniquement les liens que nous n'avons pas pu exploiter (à reprendre par une autre IA ou à la main).
 LIENS_EXTERNES = [
+    ("https://web.archive.org/web/2022*/concoursn.com/wp-content/uploads/2022/12/EPREUVES-EMS*", "École militaire de santé : physique et chimie, 2003 à 2018", "Onze documents archivés, marqués du nom de M. Wahab Diop : nous ne les recopions pas. À consulter sur place."),
     ("https://physiquechimie.godaddysites.com/cgs", "Concours général : sciences physiques, 2004 à 2024", "Site de M. Wahab Diop : épreuves de première et de terminale S, dont 2012, 2013, 2016 et 2018 à 2024. À consulter sur place."),
     ("https://unapees.over-blog.com/2016/05/concours-general-2016-les-sujets.html", "Concours général 2016 : les sujets", "Blog de l’UNAPEES. La page demande de confirmer qu’on est humain : à ouvrir à la main."),
     ("https://fr.scribd.com/document/851428219/", "IPSL, maths et physique 2022", "Sujets remis en page par un centre de préparation : à consulter sur place."),
