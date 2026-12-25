@@ -21,3 +21,18 @@ footer .foot-links a:hover{text-decoration:underline}
 footer.lvl-foot{border-top:1px solid var(--line,#d5e2ec);padding:1.2rem 1.1rem 2rem;color:var(--ink-2,var(--mut,#54627a));font-size:.9rem;margin-top:2rem;max-width:none;text-align:left}
 footer.lvl-foot>.wrap{max-width:1120px;margin:0 auto;padding:0}
 [data-theme="dark"] footer .foot-links a{color:var(--blue,#8fb3ff)}
+
+/* Bandeau commun figé en haut avec le trait tricolore du Sénégal (5 px), sur toutes les pages (Grok, 25/12/2026, demande d'Ousmane). */
+/* position:fixed plutôt que sticky : sur les pages de lecture des corrigés, html/body ont overflow-x:hidden, ce qui empêche sticky de fonctionner. La cale .lvl-spacer garde la place du bandeau. */
+nav.lvl{position:fixed;top:0;left:0;right:0;z-index:60}
+.lvl-spacer{display:block;width:100%;margin:0;padding:0;border:0;pointer-events:none}
+@media print{nav.lvl{position:static}nav.lvl::after{display:none}.lvl-spacer{display:none}}
+nav.lvl::after{content:"";display:block;height:5px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+[data-theme="dark"] nav.lvl::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+/* Pages dont l'en-tête de titre est déjà figé (bac.html, séries, matières, années...) : il se cale sous la barre commune, sans chevauchement. */
+html.lvl-on{scroll-padding-top:calc(var(--lvl-h,0px) + 8px)}
+html.lvl-on :is(header,header.site){top:var(--lvl-h,0px)}
+/* Un seul trait tricolore, celui du bandeau commun : les traits des en-têtes de page et du haut de page sont masqués quand la barre commune est présente. */
+html.lvl-on body::before,html.lvl-on header::after,html.lvl-on header.site::after{display:none}
+/* Bouton clair/sombre (en haut à droite) : placé sous le bandeau figé pour ne pas le recouvrir. */
+html.lvl-on .th-toggle{top:calc(var(--lvl-h,0px) + 10px)}

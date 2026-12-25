@@ -108,6 +108,14 @@ function run(){
  }
  bind(nav);
  footer();
+ // Hauteur du bandeau figé, pour caler les en-têtes de page déjà figés juste dessous.
+ var root=document.documentElement;
+ root.classList.add("lvl-on");
+ var spacer=document.querySelector(".lvl-spacer");
+ if(!spacer){spacer=document.createElement("div");spacer.className="lvl-spacer";spacer.setAttribute("aria-hidden","true");nav.parentNode.insertBefore(spacer,nav.nextSibling)}
+ var setH=function(){var h=nav.offsetHeight;root.style.setProperty("--lvl-h",h+"px");spacer.style.height=h+"px"};
+ setH();
+ if(window.ResizeObserver)new ResizeObserver(setH).observe(nav);else window.addEventListener("resize",setH);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
 })();
