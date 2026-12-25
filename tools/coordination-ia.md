@@ -2729,8 +2729,10 @@ Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://f
 - Même archive, à exploiter ensuite : Concours général 2004 à 2017 (`terminales.examen.sn/tele/cg/`), CFEE et entrée en sixième 1992 à 2012 (`cm2.examen.sn`).
 
 ### Septième vague (25/12/2026, Claude) : Concours général sénégalais
-- Nouvelle page `concours/concours-general/` : 159 sujets officiels, première et terminale, 2004 à 2010, 2014, 2015 et 2017, toutes matières (langues, latin, grec, comptabilité, électrotechnique, études islamiques comprises). Source : archive publique de `terminales.examen.sn/tele/cg/`.
-- Années 2011 à 2013, 2016 et après 2017 absentes de l’archive : à chercher ailleurs.
+- Nouvelle page `concours/concours-general/` : 159 sujets officiels et 8 transcriptions, première et terminale, 2004 à 2010, 2014, 2015 et 2017, toutes matières (langues, latin, grec, comptabilité, électrotechnique, études islamiques comprises). Source : archive publique de `terminales.examen.sn/tele/cg/`.
+- Ajout de 8 transcriptions : maths première 2022 et 2024, maths terminale 2025 et 2026 (2026 incomplète : introduction du problème 2 absente), histoire terminale 2021, histoire première 2014, géographie terminale 2014, anglais première 2025 (page 5 absente).
+- Manquent : 2011 à 2013, 2016, 2018 à 2020, 2023 et la plupart des matières après 2017. Physique 2004 à 2024 sur le site de M. Wahab Diop (référence seulement, lien externe).
+- Écarté : Scribd 733460780 (maths 2021, page d’un livre commercial « Axlou Toth »).
 - Fichiers non récupérés : terminale physique 2004, SVT 2009, citoyenneté 2005, histoire 2006 ; première anglais 2006. Le fichier « portugais 2005 » est en fait le sujet 2007 : écarté.
 - À vérifier : électrotechnique 2015 (en-tête « 2014 »), maths 2014 (formules effacées dans l’original).
 

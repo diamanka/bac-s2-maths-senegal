@@ -9,6 +9,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent.parent / "concours"
 TR = "Transcription non officielle : sujet ressaisi d’après une copie consultable en ligne. "
 T_EPT = "Énoncé ressaisi d’après une copie lisible en ligne, à l’en-tête de la République du Sénégal et de l’École polytechnique de Thiès. Transcription non officielle."
+CG_V = TR + "En-tête du Concours général sénégalais visible sur la copie. "
 T_CG = "Sujet officiel, avec l’en-tête du Concours général sénégalais et son code. Fichier repris de l’archive publique du site Terminales Examen."
 CG_Y = " Année à vérifier : le code est celui de 2015, mais l’en-tête porte 2014."
 CG_F = " Attention : certaines formules sont effacées dans le fichier d’origine."
@@ -50,6 +51,8 @@ CONCOURS = {
     # DEBUT concours general (bloc fabriqué par lots, ne pas éditer à la main)
     "concours-general": ("Concours général", "Concours général sénégalais, classes de première et de terminale", [
         ("Terminale · Mathématiques", [
+            ("2026", "Mathématiques", "t_2026_math.pdf", TR + "En-tête non vérifié : version retapée trouvée en ligne, sans l’introduction du problème 2."),
+            ("2025", "Mathématiques", "t_2025_math.pdf", CG_V),
             ("2017", "Mathématiques", "t_2017_math.pdf", T_CG),
             ("2015", "Mathématiques", "t_2015_math.pdf", T_CG),
             ("2014", "Mathématiques", "t_2014_math.pdf", T_CG + CG_F),
@@ -87,6 +90,7 @@ CONCOURS = {
             ("2004", "Philosophie", "t_2004_philo.pdf", T_CG),
         ]),
         ("Terminale · Histoire", [
+            ("2021", "Histoire", "t_2021_hist.pdf", CG_V + "Le texte de presse est résumé."),
             ("2017", "Histoire", "t_2017_hist.pdf", T_CG),
             ("2015", "Histoire", "t_2015_hist.pdf", T_CG),
             ("2005", "Histoire", "t_2005_hist.pdf", T_CG),
@@ -95,6 +99,7 @@ CONCOURS = {
         ("Terminale · Géographie", [
             ("2017", "Géographie", "t_2017_geo.pdf", T_CG),
             ("2015", "Géographie", "t_2015_geo.pdf", T_CG),
+            ("2014", "Géographie", "t_2014_geo.pdf", CG_V + "Le texte d’auteur est résumé."),
             ("2006", "Géographie", "t_2006_geo.pdf", T_CG),
             ("2005", "Géographie", "t_2005_geo.pdf", T_CG),
             ("2004", "Géographie", "t_2004_geo.pdf", T_CG),
@@ -128,6 +133,8 @@ CONCOURS = {
             ("2017", "Études islamiques", "t_2017_islam.pdf", T_CG),
         ]),
         ("Première · Mathématiques", [
+            ("2024", "Mathématiques", "p_2024_math.pdf", CG_V),
+            ("2022", "Mathématiques", "p_2022_math.pdf", CG_V),
             ("2017", "Mathématiques", "p_2017_math.pdf", T_CG),
             ("2015", "Mathématiques", "p_2015_math.pdf", T_CG),
             ("2014", "Mathématiques", "p_2014_math.pdf", T_CG + CG_F),
@@ -154,6 +161,7 @@ CONCOURS = {
         ("Première · Histoire", [
             ("2017", "Histoire", "p_2017_hist.pdf", T_CG),
             ("2015", "Histoire", "p_2015_hist.pdf", T_CG),
+            ("2014", "Histoire", "p_2014_hist.pdf", CG_V),
             ("2010", "Histoire", "p_2010_hist.pdf", T_CG),
             ("2009", "Histoire", "p_2009_hist.pdf", T_CG),
             ("2008", "Histoire", "p_2008_hist.pdf", T_CG),
@@ -185,6 +193,7 @@ CONCOURS = {
             ("2004", "Citoyenneté et droits de l’homme", "p_2004_citoyen.pdf", T_CG),
         ]),
         ("Première · Anglais", [
+            ("2025", "Anglais", "p_2025_anglais.pdf", CG_V + "Texte de presse résumé ; la dernière page manque."),
             ("2017", "Anglais", "p_2017_anglais.pdf", T_CG),
             ("2015", "Anglais", "p_2015_anglais.pdf", T_CG),
             ("2009", "Anglais", "p_2009_anglais.pdf", T_CG),
@@ -376,6 +385,8 @@ CONCOURS = {
 }
 # Uniquement les liens que nous n'avons pas pu exploiter (à reprendre par une autre IA ou à la main).
 LIENS_EXTERNES = [
+    ("https://physiquechimie.godaddysites.com/cgs", "Concours général : sciences physiques, 2004 à 2024", "Site de M. Wahab Diop : épreuves de première et de terminale S, dont 2012, 2013, 2016 et 2018 à 2024. À consulter sur place."),
+    ("https://unapees.over-blog.com/2016/05/concours-general-2016-les-sujets.html", "Concours général 2016 : les sujets", "Blog de l’UNAPEES. La page demande de confirmer qu’on est humain : à ouvrir à la main."),
     ("https://fr.scribd.com/document/750490836/Epreuves-de-Francais-Concours-ENSETP-20240607-232627-0000", "ENSETP, français", "Le texte d’étude du sujet sans date se lit ici."),
     ("https://www.ecoledesdouanes.sn/", "École des Douanes", "Sujets de 2018 annoncés sur le site : le téléchargement des fichiers est refusé."),
     ("https://www.passkoncours.ai/nos-concours/endss", "ENDSS, 2011 à 2019", "Dix-huit épreuves annoncées, dont 2017, 2018 et 2019 : il faut un compte."),
