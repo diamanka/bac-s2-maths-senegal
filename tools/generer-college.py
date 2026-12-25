@@ -489,6 +489,7 @@ _COFF = "Corrigé officiel ressaisi d’après une copie qui porte le tampon de 
 for _s, _f, _k, _n in (
     ("mathematiques", "2022_transcrit", "2022_g1_corrige_officiel_transcrit", _COFF),
     ("svt", "2021_normale_g1", "2021_g1_corrige_officiel_transcrit", _COFF),
+    ("mathematiques", "2021_normale_g1", "2021_g1_corrige_officiel_transcrit", _COFF),
     ("physique-chimie", "2024_g1_transcrit", "2024_g1_corrige_officiel_transcrit", _COFF),
     ("svt", "2025_normale_g1_sujet", "2025_g1_corrige_transcrit", "Corrigé ressaisi d’après un document à l’en-tête du ministère, sans tampon visible. Transcription non officielle."),
 ):
@@ -512,6 +513,11 @@ _ajout("technologie", "2021", "x", "Éducation technologique · Transcription", 
 _ajout("education-civique", "2026", "1", "Transcription · " + GR["1"], "Sujet", "2026_g1_transcrit.pdf",
        "Énoncé ressaisi d’après une copie publiée sur Facebook, tampon du ministère visible. Les deux documents sont résumés. Transcription non officielle.",
        "https://www.facebook.com/EcolesAuSenegal/posts/1754328563363093/")
+
+_ajout("francais", "2021", "2", "Texte et questions · " + GR["2"], "Sujet", "2021_tsq_g2_transcrit.pdf",
+       N_VU + " Le texte à lire est résumé.", _SC + "753864101/TSQ-2nd-Tour-BFEM-2021")
+_ajout("arabe", "2021", "2", "LV2 · Transcription · " + GR["2"], "Sujet", "2021_g2_transcrit.pdf",
+       N_VU + " Voyelles à vérifier sur la copie en cas de doute.", _SC + "893314181/BFEM-2021-2nd-Tour")
 
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
@@ -702,7 +708,7 @@ def matiere_corps(slug, nom):
 
 
 LIENS_EXTERNES = [
-    ("https://www.facebook.com/mesenegal/posts/996816211082622/", "BFEM 2021, épreuve d’arabe LV (Facebook)",
+    ("https://www.facebook.com/mesenegal/posts/996816211082622/", "BFEM 2021, épreuve d’arabe LV, 1er groupe (Facebook)",
      "Copie tamponnée de deux pages. À l’écran, le bord droit est coupé : le début de chaque ligne manque. La photo entière demande un compte."),
     ("https://www.gauthmath.com/solution/1805440397140997/BREVET-DE-FIN-D-TUDES-MOYENNES-B-F-E-M-SESSION-NORMALE-PREMIER-GROUPE-D-PREUVES-", "BFEM 2024, option franco-arabe, corrigé d’éducation religieuse, page 1 (gauthmath.com)",
      "Photo peu nette d’un corrigé officiel en arabe. À transcrire par un relecteur arabophone. La page 2 manque."),
