@@ -697,13 +697,48 @@ corps = ('<h1>Liens externes des concours</h1><p class="lede">Des sources repér
 i, j = h.index('<main class="wrap">'), h.rindex("</main>")
 f.write_text(h[:i] + '<main class="wrap">' + corps + h[j:], encoding="utf-8")
 
+# Conserver la présentation et les logos locaux mis en place par Grok.
+# Les métadonnées et le nombre de documents continuent à venir de CONCOURS.
+LOGOS_RUBRIQUES = {
+    "crem": ("education.svg", "Logo du ministère de l’Éducation nationale"),
+    "concours-general": ("education.svg", "Logo du ministère de l’Éducation nationale"),
+    "cfee": ("education.svg", "Logo du ministère de l’Éducation nationale"),
+    "fastef": ("fastef.svg", "Logo de la FASTEF"),
+    "sante": ("endss.svg", "Logo de l’ENDSS"),
+    "douanes": ("douanes.svg", "Logo des Douanes sénégalaises"),
+    "police": ("police.svg", "Insigne de la Police nationale"),
+    "gendarmerie": ("gendarmerie.svg", "Insigne de la Gendarmerie nationale"),
+    "armee": ("ensoa.svg", "Insigne de l’ENSOA"),
+    "ecoles-militaires": ("prytanee.svg", "Insigne du Prytanée militaire de Saint-Louis"),
+    "ensa": ("ensa.svg", "Logo de l’ENSA Thiès"),
+    "esp": ("ucad.svg", "Logo de l’UCAD, utilisé par l’ESP"),
+    "cnft": ("decpc.svg", "Logo de la DECPC"),
+    "lsed": ("lsed.svg", "Logo du Lycée scientifique d’excellence de Diourbel"),
+    "ept": ("ept.svg", "Logo de l’EPT"),
+    "esea": ("esea.svg", "Logo de l’ESEA"),
+    "esmt": ("esmt.svg", "Logo de l’ESMT"),
+    "ipsl": ("ipsl.svg", "Logo de l’IPSL"),
+    "ena": ("ena.svg", "Logo de l’ENA"),
+    "greffe": ("cfj.svg", "Logo du Centre de formation judiciaire"),
+    "liens-externes": ("liens-externes.svg", ""),
+}
+
+def carte_rubrique(slug, nom, description):
+    logo = ""
+    if slug in LOGOS_RUBRIQUES:
+        fichier, alt = LOGOS_RUBRIQUES[slug]
+        if (BASE / "logos" / fichier).is_file():
+            decoratif = ' aria-hidden="true"' if not alt else ""
+            logo = f'<span class="logo"><img src="logos/{fichier}" alt="{alt}"{decoratif} loading="eager" decoding="async"></span>'
+    return f'<a class="card" href="{slug}/">{logo}<span class="txt"><b>{nom}</b><small>{description}</small></span></a>'
+
 f = BASE / "index.html"
 h = f.read_text(encoding="utf-8")
 corps = '<h1>Concours</h1><p class="lede">Sujets de concours du Sénégal rassemblés sur le Web. Chaque sujet indique si son en-tête a été vu ou non.</p><div class="cards">'
 for slug, (nom, sous, groupes, avis) in CONCOURS.items():
     n = sum(len(g[1]) for g in groupes)
-    corps += f'<a class="card" href="{slug}/"><b>{nom}</b><small>{sous}. {n} document{"s" if n > 1 else ""}.</small></a>'
-corps += '<a class="card" href="liens-externes/"><b>Liens externes</b><small>Sources repérées, sujets à voir sur place.</small></a></div>'
+    corps += carte_rubrique(slug, nom, f'{sous}. {n} document{"s" if n > 1 else ""}.')
+corps += carte_rubrique("liens-externes", "Liens externes", "Sources repérées, sujets à voir sur place.") + '</div>'
 i, j = h.index('<main class="wrap">'), h.rindex("</main>")
 f.write_text(h[:i] + '<main class="wrap">' + corps + h[j:], encoding="utf-8")
 print("pages concours générées :", len(CONCOURS))
