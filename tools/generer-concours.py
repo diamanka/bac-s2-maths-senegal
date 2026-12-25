@@ -27,6 +27,8 @@ SD = " L’année n’est pas écrite sur la copie."
 T_LSED = TR + "Tampon du ministère de l’Éducation nationale visible sur la photo."
 UCAD = "En-tête de l’UCAD et de la FASTEF visible sur la copie. Photo publiée par samabac.sn."
 IPSL = "En-tête de l’Université Gaston Berger visible sur la copie. "
+LSED21 = TR + "Tampon « Confidentiel » du ministère de l’Éducation nationale visible sur la copie. "
+ESEA = "En-tête de l’ESEA visible sur la copie. "
 CONCOURS = {
     "crem": ("CREM", "Concours de recrutement d’élèves-maîtres · sujets publics", [
         ("Présélection 2026", [
@@ -498,6 +500,11 @@ CONCOURS = {
             ("2010", "Rédaction", "2010_francais.pdf", CNFT), ("1996", "Rédaction", "1996_francais.pdf", CNFT),
         ])], "Ces centres forment entre autres les techniciens des eaux et forêts, de l’agriculture et de l’élevage. Le format du concours a pu changer depuis."),
     "lsed": ("Lycée d’excellence de Diourbel", "Concours d’entrée en seconde au Lycée scientifique d’excellence de Diourbel (niveau troisième)", [
+        ("Session 2021", [
+            ("2021", "Mathématiques, épreuve 1", "2021_maths_1.pdf", LSED21 + "Figure redessinée."), ("2021", "Mathématiques, épreuve 2", "2021_maths_2.pdf", LSED21),
+            ("2021", "Sciences physiques", "2021_pc.pdf", LSED21 + "Circuit redessiné."), ("2021", "SVT", "2021_svt.pdf", LSED21 + "Graphiques redessinés ; trois figures sont décrites, pas reproduites."),
+            ("2021", "Français : composition et texte", "2021_francais.pdf", LSED21 + "Le texte est résumé, avec sa source."),
+        ]),
         ("Session 2018", [
             ("2018", "Mathématiques, épreuve 1", "2018_maths_1.pdf", T_LSED + " Figures redessinées."), ("2018", "Mathématiques, épreuve 2", "2018_maths_2.pdf", T_LSED),
             ("2018", "Sciences physiques", "2018_pc.pdf", T_LSED + " Circuit redessiné."), ("2018", "SVT", "2018_svt.pdf", T_LSED + " Documents redessinés et simplifiés."),
@@ -524,7 +531,13 @@ CONCOURS = {
         ("Autres épreuves", [
             ("2024", "Physique", "2024_physique.pdf", T_EPT), ("2024", "Français", "2024_francais.pdf", T_EPT), ("2024", "Anglais", "2024_anglais.pdf", T_EPT),
         ])], ""),
+    "esea": ("ESEA (ex-ENEA)", "Concours d’entrée à l’École supérieure d’économie appliquée, UCAD, Dakar (niveau bac)", [
+        ("2022", [("2022", "Culture générale", "2022_culture_generale.pdf", TR + ESEA), ("2022", "Économie du développement", "2022_economie.pdf", TR + ESEA), ("2022", "Mathématiques, option PEGO", "2022_maths_pego.pdf", TR + ESEA)]),
+        ("Mathématiques, options ATEGU et DECOF", [("2017", "Session 2017-2018", "2017_maths.pdf", TR + ESEA + "Photo peu nette."), ("2015", "Session 2015", "2015_maths.pdf", TR + ESEA + "Bord de la page coupé : quelques mots complétés entre crochets."), ("2014", "Session 2014", "2014_maths.pdf", TR + ESEA + "Photo peu nette : les nombres douteux sont signalés."), ("2013", "Session 2013-2014", "2013_maths.pdf", TR + ESEA + "Photo peu nette et bord coupé : les passages douteux sont signalés.")]),
+        ("Culture générale, sessions plus anciennes", [("2010–2013", "Sessions 2010, 2011 et 2013", "2010_2013_culture_generale.pdf", T_SUNU + " Une longue citation est résumée.")])], ""),
     "ipsl": ("IPSL Saint-Louis", "Concours d’entrée à l’Institut polytechnique de Saint-Louis, Université Gaston Berger (niveau bac)", [
+        ("2019-2020", [("2020", "Mathématiques, 20 questions", "2020_maths.pdf", TR + IPSL), ("2020", "Physique, 40 questions", "2020_physique.pdf", TR + IPSL), ("2020", "Français, 40 questions", "2020_francais.pdf", TR + IPSL)]),
+        ("2018-2019", [("2019", "Anglais, 40 questions", "2018_anglais.pdf", TR + IPSL + "Année 2018-2019 sur l’en-tête. Les textes de lecture sont résumés.")]),
         ("2018", [("2018", "Mathématiques", "2018_maths.pdf", TR + IPSL), ("2018", "Physique, première page", "2018_physique.pdf", TR + IPSL + "La copie s’arrête à l’exercice 2 (12 points sur 20)."), ("2018", "Français", "2018_francais.pdf", TR + IPSL + "La citation est résumée.")]),
         ("2014", [("2014", "Mathématiques", "2014_maths.pdf", TR + IPSL), ("2014", "Physique", "2014_physique.pdf", TR + IPSL), ("2014", "Français", "2014_francais.pdf", TR + IPSL)])], ""),
     "uam": ("UAM Diamniadio", "Concours d’entrée aux écoles supérieures de l’Université Amadou Mahtar Mbow (niveau bac)", [
