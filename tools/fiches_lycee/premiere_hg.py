@@ -150,6 +150,8 @@ from .premiere_geo_filieres_2026 import enrichir as enrichir_geo_filieres
 enrichir_geo_filieres(GEO)
 from .premiere_geo_villes_2026 import enrichir as enrichir_geo_villes
 enrichir_geo_villes(GEO)
+from .premiere_geo_activites_2026 import enrichir as enrichir_geo_activites
+enrichir_geo_activites(GEO)
 
 HG_L=deepcopy(HIST+GEO)
 HG_S=deepcopy(HIST+GEO)
