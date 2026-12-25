@@ -641,7 +641,7 @@ def statut_sujet(titre,note):
         'les dictées ne sont pas reprises', 'deux croquis et trois fractions manquent',
         'trois figures sont décrites, pas reproduites', 'résumés de texte et tests psychotechniques non repris',
         'la copie s’arrête à la page 2 sur 3', 'pages 1 et 2 sur 4',
-        'la copie s’arrête à l’exercice 2 (12 points sur 20)',
+        'la copie s’arrête à l’exercice 2 (12 points sur 20)', 'sans l’introduction du problème 2',
     )
     if any(x in n for x in incomplet) or (titre=='Admissibilité' and 'seule la dictée est visible' in n):
         return 'Sujet partiel'
@@ -657,6 +657,8 @@ def carte(annee, titre, fichier, note, faits=(), plans=False):
     statut = statut_sujet(titre, note)
     sujet = '<small class="ann-ok">Sujet</small>' if statut == 'Sujet' else f'<small class="ann-limited"><strong>{statut}</strong></small>'
     badge_corrige = '<small class="ann-limited"><strong>Corrigé d’extrait</strong></small>' if statut == 'Sujet partiel' else '<small class="ann-ok">Corrigé</small>'
+    if 'sans l’introduction du problème 2' in note.casefold():
+        badge_corrige = '<small class="ann-limited"><strong>Corrigé sous réserve</strong></small>'
     if plans:
         badge_corrige = '<small class="ann-limited"><strong>Plans</strong></small>'
     ok = badge_corrige if cle in faits else ""
