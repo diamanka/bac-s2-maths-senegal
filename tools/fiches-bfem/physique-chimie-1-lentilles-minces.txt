@@ -1,0 +1,55 @@
+# Lentilles minces | 🔍
+= À retenir
+- Une lentille **convergente** a des bords minces : elle rapproche les rayons. Une lentille **divergente** a des bords épais : elle les écarte.
+- La vergence est l’inverse de la distance focale : $C=\dfrac1f$, avec $f$ en mètres et $C$ en dioptries (δ).
+- Un œil myope se corrige avec une lentille divergente, un œil hypermétrope ou presbyte avec une lentille convergente.
+= 1. Le vocabulaire
+|Mot|Sens|
+|Axe optique|droite qui passe par le centre $O$, perpendiculaire à la lentille|
+|Centre optique $O$|un rayon qui passe par $O$ n’est pas dévié|
+|Foyer image $F'$|point où se rejoignent les rayons arrivés parallèles à l’axe (lentille convergente)|
+|Foyer objet $F$|symétrique de $F'$ par rapport à $O$|
+|Distance focale $f$|distance $OF=OF'$|
+= 2. Les trois rayons à savoir tracer
+Avec une lentille convergente :
+1. le rayon qui passe par $O$ continue **tout droit** ;
+2. le rayon **parallèle à l’axe** ressort en passant par $F'$ ;
+3. le rayon qui passe par $F$ ressort **parallèle à l’axe**.
+Deux de ces rayons suffisent pour trouver l’image.
+svg:<svg viewBox="0 0 480 230" role="img" aria-label="Image d’un objet AB par une lentille convergente : image A’B’ réelle et renversée" font-family="sans-serif" font-size="15" fill="currentColor"><path d="M10 110H470" stroke="currentColor" stroke-width="1.500"/><path d="M220 18V202M213 28L220 16L227 28M213 192L220 204L227 192" fill="none" stroke="#1b5fc4" stroke-width="2.600"/><g stroke="#d68910" stroke-width="2"><path d="M70 60H220L370 185" fill="none"/><path d="M70 60L445 185" fill="none"/></g><g stroke="#16a085" stroke-width="3.500"><path d="M70 110V60"/></g><path d="M66 68L70 58L74 68Z" fill="#16a085"/><text x="52" y="128">A</text><text x="52" y="58">B</text><circle cx="160" cy="110" r="4" fill="#c0392b"/><circle cx="280" cy="110" r="4" fill="#c0392b"/><text x="154" y="130">F</text><text x="274" y="100">F’</text><text x="226" y="128">O</text><path d="M320 110V143.300" stroke="#c0392b" stroke-width="3.500"/><g fill="#d68910"><path d="M140 54L154 60L140 66Z"/><path d="M247 74L252 88L238 81Z"/><path d="M139 76L149 87L134 88Z"/></g><text x="314" y="102">A’</text><text x="312" y="166">B’</text></svg>
+cap: L’objet AB (vert) est au-delà de F. L’image (rouge) est réelle, renversée, et se trouve au croisement des rayons.
+= 3. Où se forme l’image ?
+|Position de l’objet (lentille convergente)|Image|
+|à plus de $2f$|réelle, renversée, plus petite (appareil photo)|
+|à $2f$|réelle, renversée, de même taille|
+|entre $f$ et $2f$|réelle, renversée, plus grande (projecteur)|
+|à moins de $f$|virtuelle, droite, plus grande (loupe)|
+Une lentille **divergente** donne toujours, pour un objet réel, une image virtuelle, droite et plus petite.
+= 4. L’œil et ses défauts
+|Défaut|L’image se forme…|Correction|
+|Myopie : on voit mal de loin|en avant de la rétine|lentille divergente|
+|Hypermétropie : on voit mal de près|en arrière de la rétine|lentille convergente|
+|Presbytie : l’œil accommode moins avec l’âge|en arrière de la rétine pour un objet proche|lentille convergente|
+=ex Exemple · Calculer une vergence
+Une lentille convergente a une distance focale de 20 cm. $f=0{,}20$ m, donc $C=\dfrac{1}{0{,}20}=5$ δ.
+Une lentille divergente a une vergence négative : $C=-2$ δ correspond à une distance focale de $\dfrac12=0{,}5$ m.
+=meth Méthode type : construire une image
+1. Tracer l’axe optique, la lentille, puis placer $O$, $F$ et $F'$ à l’échelle.
+2. Placer l’objet $AB$, avec $A$ sur l’axe.
+3. Tracer deux rayons issus de $B$ : celui qui passe par $O$ et celui qui est parallèle à l’axe.
+4. Leur croisement donne $B'$. Abaisser la perpendiculaire à l’axe pour trouver $A'$.
+=piege Pièges à éviter
+- Laisser $f$ en centimètres dans $C=\dfrac1f$.
+- Donner une lentille convergente à un myope.
+- Oublier les flèches qui indiquent le sens de la lumière.
+=exo
+E Une lentille convergente a une vergence de 8 δ. Calculer sa distance focale en centimètres.
+C $f=\dfrac1C=\dfrac18=0{,}125$ m, soit 12,5 cm.
+E On touche deux lentilles : la première est plus mince au centre, la seconde plus mince aux bords. Donner leur nature.
+C La première a des bords épais : elle est divergente. La seconde a des bords minces : elle est convergente.
+E Un objet est placé à 6 cm d’une lentille convergente de distance focale 10 cm. Quelle est la nature de l’image ? Quel est cet usage ?
+C L’objet est à moins de $f$ : l’image est virtuelle, droite et plus grande. C’est la loupe.
+E Fatou porte des verres de vergence −3 δ. a) Quel défaut corrigent-ils ? b) Calculer leur distance focale.
+C a) La vergence est négative : les verres sont divergents. Fatou est myope. b) $f=\dfrac13\approx0{,}33$ m, soit environ 33 cm.
+E [Type BFEM] Un objet $AB$ de 2 cm est placé à 6 cm d’une lentille convergente de distance focale 3 cm. a) Calculer la vergence. b) Construire l’image à l’échelle 1. c) Donner sa position, sa taille et sa nature.
+C a) $C=\dfrac1{0{,}03}\approx33{,}3$ δ. // b) On trace le rayon passant par $O$ et le rayon parallèle à l’axe, qui ressort par $F'$. // c) L’objet est à $2f$. L’image est à 6 cm de l’autre côté de la lentille. Elle mesure 2 cm, elle est réelle et renversée.

@@ -13,7 +13,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 SRC = RACINE / 'tools' / 'fiches-bfem'
-NOMS = {'mathematiques': 'Mathématiques'}
+NOMS = {'mathematiques': 'Mathématiques', 'physique-chimie': 'Physique-chimie'}
 
 
 def chapitres(matiere):

@@ -1,0 +1,46 @@
+# Résistance électrique | 🎛️
+= À retenir
+- Un conducteur ohmique s’oppose au passage du courant : c’est sa **résistance** $R$, en ohms (Ω).
+- Loi d’Ohm : $U=R\times I$.
+- En série, les résistances s’additionnent. En dérivation, ce sont leurs **inverses** qui s’additionnent.
+- La caractéristique d’un conducteur ohmique est une **droite passant par l’origine**.
+= Formules à connaître
+|Situation|Formule|
+|Loi d’Ohm|$U=R\,I$ ; $R=\dfrac UI$ ; $I=\dfrac UR$|
+|Résistance d’un fil|$R=\rho\,\dfrac{\ell}{S}$|
+|Association en série|$R_e=R_1+R_2$|
+|Association en dérivation|$\dfrac1{R_e}=\dfrac1{R_1}+\dfrac1{R_2}$, soit $R_e=\dfrac{R_1R_2}{R_1+R_2}$|
+|Pont diviseur de tension|$U_1=U\times\dfrac{R_1}{R_1+R_2}$|
+$\rho$ : résistivité du métal, en Ω·m ; $\ell$ : longueur, en m ; $S$ : section, en m².
+Un fil **long** résiste davantage ; un fil **gros** résiste moins.
+= 1. La caractéristique intensité-tension
+svg:<svg viewBox="0 0 420 260" role="img" aria-label="Caractéristique d’un conducteur ohmique : droite passant par l’origine et le point 0,2 ampère, 4 volts" font-family="sans-serif" font-size="14" fill="currentColor"><g stroke="currentColor" stroke-opacity=".14"><path d="M120 20V220M180 20V220M240 20V220M300 20V220M360 20V220M60 180H370M60 140H370M60 100H370M60 60H370"/></g><path d="M60 12V220H396" fill="none" stroke="currentColor" stroke-width="2"/><path d="M60 220L345 30" stroke="#1b5fc4" stroke-width="3"/><path d="M60 140H180V220" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/><g fill="#1b5fc4"><circle cx="120" cy="180" r="4"/><circle cx="180" cy="140" r="4"/><circle cx="240" cy="100" r="4"/><circle cx="300" cy="60" r="4"/></g><g text-anchor="middle"><text x="120" y="238">0,1</text><text x="180" y="238">0,2</text><text x="240" y="238">0,3</text><text x="300" y="238">0,4</text><text x="386" y="238">I (A)</text></g><g text-anchor="end"><text x="54" y="185">2</text><text x="54" y="145">4</text><text x="54" y="105">6</text><text x="54" y="65">8</text></g><text x="66" y="20">U (V)</text></svg>
+cap: La droite passe par (0,2 A ; 4 V). Sa pente donne la résistance : R = 4 ÷ 0,2 = 20 Ω.
+=ex Exemple 1 · Série et dérivation
+On dispose de $R_1=30$ Ω et $R_2=60$ Ω.
+En série : $R_e=30+60=90$ Ω. En dérivation : $R_e=\dfrac{30\times60}{30+60}=\dfrac{1800}{90}=20$ Ω.
+La résistance équivalente en dérivation est toujours **plus petite** que la plus petite des deux.
+=ex Exemple 2 · Pont diviseur
+Les mêmes résistances sont en série sous $U=12$ V. $U_1=12\times\dfrac{30}{90}=4$ V et $U_2=12\times\dfrac{60}{90}=8$ V. On vérifie : $4+8=12$ V.
+= 2. La résistance du corps humain
+La peau mouillée résiste beaucoup moins que la peau sèche. Sous la même tension, le courant est donc plus fort et le danger plus grand. On ne touche jamais un appareil électrique avec les mains mouillées. Une tension de 220 V peut tuer.
+=meth Méthode type au BFEM
+1. Repérer les associations : série ou dérivation.
+2. Calculer d’abord les groupes en dérivation, puis ajouter ce qui est en série.
+3. Appliquer la loi d’Ohm au circuit entier pour l’intensité principale.
+4. Revenir à chaque résistance avec sa tension ou son intensité.
+=piege Pièges à éviter
+- Laisser l’intensité en milliampères : 50 mA = 0,05 A.
+- Oublier d’inverser à la fin : $\dfrac1{R_e}=0{,}05$ donne $R_e=20$ Ω.
+- Appliquer la tension du générateur à une seule résistance d’un montage en série.
+=exo
+E Un conducteur de 47 Ω est traversé par 0,2 A. Calculer la tension à ses bornes.
+C $U=47\times0{,}2=9{,}4$ V.
+E Sous 6 V, un conducteur est traversé par 30 mA. Calculer sa résistance.
+C $R=\dfrac6{0{,}03}=200$ Ω.
+E Deux conducteurs de 40 Ω sont montés en dérivation, et l’ensemble est en série avec un conducteur de 10 Ω. Calculer la résistance équivalente.
+C En dérivation : $\dfrac{40\times40}{80}=20$ Ω. Avec le troisième : $20+10=30$ Ω.
+E On double la longueur d’un fil. Que devient sa résistance ? Et si on double sa section ?
+C Longueur doublée : résistance doublée. Section doublée : résistance divisée par 2.
+E [Type BFEM] Un générateur de 24 V alimente $R_1=20$ Ω en série avec un groupe formé de $R_2=60$ Ω et $R_3=30$ Ω en dérivation. a) Calculer la résistance du groupe, puis celle du circuit. b) Calculer l’intensité principale. c) Calculer la tension aux bornes de $R_1$ et celle aux bornes du groupe. d) Calculer les intensités dans $R_2$ et $R_3$.
+C a) Groupe : $\dfrac{60\times30}{90}=20$ Ω. Circuit : $20+20=40$ Ω. // b) $I=\dfrac{24}{40}=0{,}6$ A. // c) $U_1=20\times0{,}6=12$ V ; le groupe a $24-12=12$ V. // d) $I_2=\dfrac{12}{60}=0{,}2$ A et $I_3=\dfrac{12}{30}=0{,}4$ A. On vérifie : $0{,}2+0{,}4=0{,}6$ A.

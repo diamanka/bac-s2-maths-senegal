@@ -1,0 +1,53 @@
+# Électrisation par frottement et courant électrique | ⚡
+= À retenir
+- Frotter deux corps fait passer des **électrons** de l’un à l’autre.
+- Deux charges de même signe se **repoussent** ; deux charges de signes contraires s’**attirent**.
+- Dans un métal, le courant est un déplacement d’**électrons** ; dans une solution, un déplacement d’**ions**.
+- Quantité d’électricité : $q=I\times t$.
+= 1. L’électrisation
+Un corps qui **gagne** des électrons devient négatif. Un corps qui en **perd** devient positif. Aucune charge n’est créée : elle change seulement de place.
+|Corps frotté|Charge obtenue|
+|Verre frotté avec de la laine ou de la soie|positive (+)|
+|Ébonite ou plastique frotté avec de la laine|négative (−)|
+La charge d’un électron est $-e$, avec $e=1{,}6\times10^{-19}$ C (coulomb).
+= 2. Conducteurs et isolants
+|Conducteurs|Isolants|
+|métaux, graphite, eau salée, corps humain|verre, plastique, bois sec, air sec, eau pure (presque)|
+= 3. Le courant électrique
+Le sens **conventionnel** du courant va de la borne + à la borne − du générateur, à l’extérieur de celui-ci. Les électrons se déplacent en sens **contraire**.
+|Grandeur|Formule|Unités|
+|Quantité d’électricité|$q=I\times t$|A, s → C|
+|Avec $n$ électrons|$q=n\times e$|C|
+|Autre unité|1 Ah = 3 600 C||
+= 4. Les lois des circuits
+svg:<svg viewBox="0 0 440 200" role="img" aria-label="Un nœud N : le courant I arrive et se partage en I1 et I2" font-family="sans-serif" font-size="17" fill="currentColor"><g stroke="currentColor" stroke-width="3" fill="none"><path d="M20 100H200M200 100L360 40M200 100L360 160"/></g><circle cx="200" cy="100" r="6" fill="#c0392b"/><path d="M100 92L120 100L100 108Z" fill="#1b5fc4"/><path d="M280 61L302 62L286 77Z" fill="#16a085"/><path d="M286 123L302 138L280 139Z" fill="#d68910"/><text x="100" y="84" fill="#1b5fc4">I</text><text x="270" y="50" fill="#16a085">I₁</text><text x="270" y="164" fill="#d68910">I₂</text><text x="192" y="86">N</text></svg>
+cap: Loi des nœuds : I = I₁ + I₂. Ce qui arrive est égal à ce qui repart.
+|Montage|Intensité|Tension|
+|En série|la même partout|les tensions s’additionnent|
+|En dérivation|les intensités s’additionnent|la même aux bornes de chaque branche|
+Un **ampèremètre** se branche en série, un **voltmètre** en dérivation.
+Le **fusible** fond et coupe le circuit quand l’intensité devient trop grande. On ne le remplace jamais par un fil métallique ordinaire.
+= 5. La foudre
+Un nuage d’orage porte des charges électriques. La foudre est une décharge entre le nuage et le sol. Le **paratonnerre** la conduit vers la terre sans danger pour le bâtiment. Pendant un orage, on s’éloigne des arbres isolés et on sort de l’eau.
+=ex Exemple · Compter les électrons
+Un courant de 0,32 A traverse une lampe pendant 5 minutes. $t=300$ s : $q=0{,}32\times300=96$ C.
+Nombre d’électrons : $n=\dfrac{96}{1{,}6\times10^{-19}}=6\times10^{20}$.
+=meth Méthode type au BFEM
+1. Pour une électrisation : dire qui gagne et qui perd des électrons.
+2. Pour un nœud : écrire « somme des courants qui arrivent = somme des courants qui repartent ».
+3. Convertir le temps en secondes avant d’utiliser $q=I\times t$.
+=piege Pièges à éviter
+- Dire que les charges positives se déplacent pendant un frottement : seuls les électrons passent.
+- Confondre le sens du courant et celui des électrons.
+- Brancher un ampèremètre en dérivation : on risque de le détruire.
+=exo
+E On frotte une règle en plastique avec un chiffon de laine. La règle devient négative. Quel est le signe de la charge du chiffon ? Expliquer.
+C Positif. La règle a gagné des électrons ; ce sont ceux que le chiffon a perdus.
+E Deux boules électrisées $A$ et $B$ s’attirent, $B$ et $C$ se repoussent. $A$ est positive. Donner le signe de $B$ et de $C$.
+C $B$ est négative, car elle attire $A$. $C$ est négative, car elle repousse $B$.
+E Dans un nœud arrive un courant de 0,75 A. Il repart par deux branches ; l’une est traversée par 0,3 A. Calculer l’intensité dans l’autre.
+C $0{,}75-0{,}3=0{,}45$ A.
+E Une batterie de téléphone porte l’indication 4 Ah. a) Calculer sa quantité d’électricité en coulombs. b) Combien de temps peut-elle fournir 0,5 A ?
+C a) $4\times3600=14400$ C. b) $\dfrac{4}{0{,}5}=8$ h.
+E [Type BFEM] Une lampe et un moteur sont montés en dérivation aux bornes d’un générateur de 12 V. L’intensité du courant principal est 1,1 A et celle de la lampe est 0,25 A. a) Quelle est la tension aux bornes de chaque appareil ? b) Calculer l’intensité dans le moteur. c) Calculer la quantité d’électricité qui traverse le moteur en 10 minutes.
+C a) 12 V : en dérivation, la tension est la même. // b) $1{,}1-0{,}25=0{,}85$ A. // c) $q=0{,}85\times600=510$ C.

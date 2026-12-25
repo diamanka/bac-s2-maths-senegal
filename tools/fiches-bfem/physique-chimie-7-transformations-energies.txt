@@ -1,0 +1,56 @@
+# Transformations d’énergies | 🔋
+= À retenir
+- L’énergie ne se crée pas et ne disparaît pas : elle **se transforme** ou se transmet.
+- Énergie électrique : $E=\mathcal P\times t=U\times I\times t$.
+- **Effet Joule** : tout conducteur traversé par un courant s’échauffe, $E=R\,I^2\,t$.
+- Le rendement compare l’énergie utile à l’énergie reçue : il est toujours inférieur à 1.
+= Formules à connaître
+|Grandeur|Formule|Unités|
+|Puissance électrique|$\mathcal P=U\times I$|V, A → W|
+|Énergie électrique|$E=\mathcal P\times t$|W, s → J ; kW, h → kWh|
+|Effet Joule|$\mathcal P=R\,I^2$ ; $E=R\,I^2\,t$|Ω, A, s → J|
+|Rendement|$r=\dfrac{E_{\text{utile}}}{E_{\text{reçue}}}$|sans unité, ou en %|
+|Conversion|1 kWh = 3 600 000 J|soit 3,6 MJ|
+= 1. Les formes d’énergie
+|Forme|Exemple|
+|Cinétique (due au mouvement)|une voiture qui roule|
+|Potentielle (due à la hauteur)|l’eau d’un barrage|
+|Mécanique|somme des deux précédentes|
+|Chimique|une pile, le bois, les aliments|
+|Électrique, thermique, rayonnante|une prise, un feu, le Soleil|
+L’énergie cinétique augmente avec la masse et surtout avec la **vitesse**. L’énergie potentielle augmente avec la masse et la **hauteur**.
+= 2. Les convertisseurs
+|Appareil|Reçoit|Donne|
+|Panneau solaire|rayonnante|électrique|
+|Moteur|électrique|mécanique (et thermique)|
+|Alternateur|mécanique|électrique|
+|Pile|chimique|électrique|
+|Fer à repasser|électrique|thermique|
+svg:<svg viewBox="0 0 460 170" role="img" aria-label="Un moteur reçoit 1000 joules, fournit 800 joules utiles et perd 200 joules en chaleur" font-family="sans-serif" font-size="15" fill="currentColor"><rect x="170" y="40" width="120" height="56" rx="10" fill="#1b5fc4" fill-opacity=".2" stroke="currentColor" stroke-width="2"/><text x="230" y="73" text-anchor="middle">moteur</text><g stroke-width="8"><path d="M20 68H150" stroke="#d68910"/><path d="M290 68H420" stroke="#16a085" stroke-width="6.500"/><path d="M230 96V136" stroke="#c0392b" stroke-width="3"/></g><path d="M146 56L168 68L146 80Z" fill="#d68910"/><path d="M416 57L438 68L416 79Z" fill="#16a085"/><path d="M222 132L230 148L238 132Z" fill="#c0392b"/><text x="22" y="50">reçue : 1 000 J</text><text x="304" y="50">utile : 800 J</text><text x="246" y="144" fill="#c0392b">chaleur perdue : 200 J</text></svg>
+cap: Rendement de ce moteur : 800 ÷ 1 000 = 0,8, soit 80 %.
+=ex Exemple 1 · Lire une facture d’électricité
+Une famille utilise un réfrigérateur de 150 W pendant 10 h par jour et 5 lampes de 12 W pendant 5 h par jour.
+Réfrigérateur : $0{,}150\times10=1{,}5$ kWh. Lampes : $5\times0{,}012\times5=0{,}3$ kWh. Total : 1,8 kWh par jour, soit 54 kWh pour 30 jours.
+Avec un prix supposé de 100 F le kWh, le coût est $54\times100=5400$ F.
+=ex Exemple 2 · Intensité maximale
+Un conducteur porte les indications 100 Ω et 4 W. De $\mathcal P=RI^2$ on tire $I_{max}=\sqrt{\dfrac{\mathcal P}{R}}=\sqrt{0{,}04}=0{,}2$ A. La tension maximale est $U_{max}=100\times0{,}2=20$ V.
+=meth Méthode type au BFEM
+1. Choisir le système d’unités : W et s pour des joules, kW et h pour des kWh.
+2. Calculer l’énergie de chaque appareil séparément, puis additionner.
+3. Pour un rendement, repérer ce qui est utile et ce qui est reçu.
+4. Vérifier que le rendement est inférieur à 1.
+=piege Pièges à éviter
+- Multiplier des watts par des heures et écrire des joules : on obtient des Wh.
+- Dire que l’effet Joule est toujours une perte : il est utile dans un fer à repasser ou un réchaud.
+- Écrire kW/h : l’unité est le **kWh**, un produit.
+=exo
+E Un ventilateur de 60 W fonctionne 8 h. Calculer l’énergie consommée en kWh, puis en joules.
+C $0{,}06\times8=0{,}48$ kWh. $0{,}48\times3{,}6\times10^6=1{,}728\times10^6$ J.
+E Nommer la transformation d’énergie : a) lampe ; b) éolienne ; c) réchaud à gaz.
+C a) Électrique en rayonnante et thermique. b) Mécanique en électrique. c) Chimique en thermique.
+E Un réchaud de résistance 40 Ω est traversé par 5 A pendant 10 minutes. Calculer l’énergie dégagée par effet Joule.
+C $E=40\times5^2\times600=600000$ J, soit 600 kJ.
+E On remplace une lampe de 75 W par une lampe de 15 W qui éclaire autant. Elle est allumée 4 h par jour. Quelle énergie économise-t-on en 30 jours ?
+C $75-15=60$ W, soit 0,06 kW. $0{,}06\times4\times30=7{,}2$ kWh.
+E [Type BFEM] Un moteur électrique fonctionne sous 220 V et reçoit un courant de 5 A. Il monte une charge de 400 kg à 11 m de hauteur en 50 s ($g=10$ N/kg). a) Calculer la puissance et l’énergie électriques reçues. b) Calculer le travail utile. c) Calculer le rendement. d) Que devient l’énergie manquante ?
+C a) $\mathcal P=220\times5=1100$ W ; $E=1100\times50=55000$ J. // b) $W=400\times10\times11=44000$ J. // c) $r=\dfrac{44000}{55000}=0{,}8$, soit 80 %. // d) Elle est transformée en chaleur, par effet Joule et par frottement.

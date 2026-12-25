@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Électrisation par frottement et courant électrique – Fiche BFEM Troisième · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚡</div><h1>Électrisation par frottement et courant électrique</h1><p>Fiche de révision · BFEM · Troisième · Physique-chimie · Chapitre 5 · 5 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/bfem/physique-chimie/">← Physique-chimie du BFEM</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Frotter deux corps fait passer des <b>électrons</b> de l’un à l’autre.</li>
+<li>Deux charges de même signe se <b>repoussent</b> ; deux charges de signes contraires s’<b>attirent</b>.</li>
+<li>Dans un métal, le courant est un déplacement d’<b>électrons</b> ; dans une solution, un déplacement d’<b>ions</b>.</li>
+<li>Quantité d’électricité : \(q=I\times t\).</li>
+</ul>
+</section>
+<section class="box"><h2>1. L’électrisation</h2>
+<p>Un corps qui <b>gagne</b> des électrons devient négatif. Un corps qui en <b>perd</b> devient positif. Aucune charge n’est créée : elle change seulement de place.</p>
+<div class="tbl"><table>
+<tr><th>Corps frotté</th><th>Charge obtenue</th></tr>
+<tr><td>Verre frotté avec de la laine ou de la soie</td><td>positive (+)</td></tr>
+<tr><td>Ébonite ou plastique frotté avec de la laine</td><td>négative (−)</td></tr>
+</table></div>
+<p>La charge d’un électron est \(-e\), avec \(e=1{,}6\times10^{-19}\) C (coulomb).</p>
+</section>
+<section class="box"><h2>2. Conducteurs et isolants</h2>
+<div class="tbl"><table>
+<tr><th>Conducteurs</th><th>Isolants</th></tr>
+<tr><td>métaux, graphite, eau salée, corps humain</td><td>verre, plastique, bois sec, air sec, eau pure (presque)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>3. Le courant électrique</h2>
+<p>Le sens <b>conventionnel</b> du courant va de la borne + à la borne − du générateur, à l’extérieur de celui-ci. Les électrons se déplacent en sens <b>contraire</b>.</p>
+<div class="tbl"><table>
+<tr><th>Grandeur</th><th>Formule</th><th>Unités</th></tr>
+<tr><td>Quantité d’électricité</td><td>\(q=I\times t\)</td><td>A, s → C</td></tr>
+<tr><td>Avec \(n\) électrons</td><td>\(q=n\times e\)</td><td>C</td></tr>
+<tr><td>Autre unité</td><td>1 Ah = 3 600 C</td><td></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>4. Les lois des circuits</h2>
+<div class="fig"><svg viewBox="0 0 440 200" role="img" aria-label="Un nœud N : le courant I arrive et se partage en I1 et I2" font-family="sans-serif" font-size="17" fill="currentColor"><g stroke="currentColor" stroke-width="3" fill="none"><path d="M20 100H200M200 100L360 40M200 100L360 160"/></g><circle cx="200" cy="100" r="6" fill="#c0392b"/><path d="M100 92L120 100L100 108Z" fill="#1b5fc4"/><path d="M280 61L302 62L286 77Z" fill="#16a085"/><path d="M286 123L302 138L280 139Z" fill="#d68910"/><text x="100" y="84" fill="#1b5fc4">I</text><text x="270" y="50" fill="#16a085">I₁</text><text x="270" y="164" fill="#d68910">I₂</text><text x="192" y="86">N</text></svg>
+<p class="cap">Loi des nœuds : I = I₁ + I₂. Ce qui arrive est égal à ce qui repart.</p></div>
+<div class="tbl"><table>
+<tr><th>Montage</th><th>Intensité</th><th>Tension</th></tr>
+<tr><td>En série</td><td>la même partout</td><td>les tensions s’additionnent</td></tr>
+<tr><td>En dérivation</td><td>les intensités s’additionnent</td><td>la même aux bornes de chaque branche</td></tr>
+</table></div>
+<p>Un <b>ampèremètre</b> se branche en série, un <b>voltmètre</b> en dérivation.</p>
+<p>Le <b>fusible</b> fond et coupe le circuit quand l’intensité devient trop grande. On ne le remplace jamais par un fil métallique ordinaire.</p>
+</section>
+<section class="box"><h2>5. La foudre</h2>
+<p>Un nuage d’orage porte des charges électriques. La foudre est une décharge entre le nuage et le sol. Le <b>paratonnerre</b> la conduit vers la terre sans danger pour le bâtiment. Pendant un orage, on s’éloigne des arbres isolés et on sort de l’eau.</p>
+</section>
+<section class="box ex"><h2>Exemple · Compter les électrons</h2>
+<p>Un courant de 0,32 A traverse une lampe pendant 5 minutes. \(t=300\) s : \(q=0{,}32\times300=96\) C.</p>
+<p>Nombre d’électrons : \(n=\dfrac{96}{1{,}6\times10^{-19}}=6\times10^{20}\).</p>
+</section>
+<section class="box meth"><h2>Méthode type au BFEM</h2>
+<ol>
+<li>Pour une électrisation : dire qui gagne et qui perd des électrons.</li>
+<li>Pour un nœud : écrire « somme des courants qui arrivent = somme des courants qui repartent ».</li>
+<li>Convertir le temps en secondes avant d’utiliser \(q=I\times t\).</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Dire que les charges positives se déplacent pendant un frottement : seuls les électrons passent.</li>
+<li>Confondre le sens du courant et celui des électrons.</li>
+<li>Brancher un ampèremètre en dérivation : on risque de le détruire.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>À vous de jouer</h2>
+<h3>Exercice 1</h3><p>On frotte une règle en plastique avec un chiffon de laine. La règle devient négative. Quel est le signe de la charge du chiffon ? Expliquer.</p>
+<details><summary>Voir le corrigé</summary><p>Positif. La règle a gagné des électrons ; ce sont ceux que le chiffon a perdus.</p></details>
+<h3>Exercice 2</h3><p>Deux boules électrisées \(A\) et \(B\) s’attirent, \(B\) et \(C\) se repoussent. \(A\) est positive. Donner le signe de \(B\) et de \(C\).</p>
+<details><summary>Voir le corrigé</summary><p>\(B\) est négative, car elle attire \(A\). \(C\) est négative, car elle repousse \(B\).</p></details>
+<h3>Exercice 3</h3><p>Dans un nœud arrive un courant de 0,75 A. Il repart par deux branches ; l’une est traversée par 0,3 A. Calculer l’intensité dans l’autre.</p>
+<details><summary>Voir le corrigé</summary><p>\(0{,}75-0{,}3=0{,}45\) A.</p></details>
+<h3>Exercice 4</h3><p>Une batterie de téléphone porte l’indication 4 Ah. a) Calculer sa quantité d’électricité en coulombs. b) Combien de temps peut-elle fournir 0,5 A ?</p>
+<details><summary>Voir le corrigé</summary><p>a) \(4\times3600=14400\) C. b) \(\dfrac{4}{0{,}5}=8\) h.</p></details>
+<h3>Exercice 5 · Type BFEM</h3><p>Une lampe et un moteur sont montés en dérivation aux bornes d’un générateur de 12 V. L’intensité du courant principal est 1,1 A et celle de la lampe est 0,25 A. a) Quelle est la tension aux bornes de chaque appareil ? b) Calculer l’intensité dans le moteur. c) Calculer la quantité d’électricité qui traverse le moteur en 10 minutes.</p>
+<details><summary>Voir le corrigé</summary><p>a) 12 V : en dérivation, la tension est la même.</p><p>b) \(1{,}1-0{,}25=0{,}85\) A.</p><p>c) \(q=0{,}85\times600=510\) C.</p></details>
+</section>
+<div><a class="back" href="travail-puissance.html">← Travail et puissance</a> <a class="back" href="resistance-electrique.html">Résistance électrique →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres dans l’ordre du fascicule de sciences physiques de 3e du ministère de l’Éducation nationale (projet ADEM-Dakar) : 7 de physique, puis 4 de chimie. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

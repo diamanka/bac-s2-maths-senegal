@@ -1,0 +1,43 @@
+# Travail et puissance | 🏋🏾
+= À retenir
+- Une force travaille quand son point d’application **se déplace** dans la direction de la force.
+- Travail : $W=F\times\ell$, en joules (J).
+- Puissance : $\mathcal P=\dfrac Wt$, en watts (W). C’est la rapidité avec laquelle le travail est fait.
+- Une force perpendiculaire au déplacement ne travaille pas.
+= Formules à connaître
+|Grandeur|Formule|Unités|
+|Travail d’une force parallèle au déplacement|$W=F\times\ell$|N, m → J|
+|Travail du poids|$W=P\times h=m\times g\times h$|kg, N/kg, m → J|
+|Puissance|$\mathcal P=\dfrac Wt$|J, s → W|
+|Puissance et vitesse|$\mathcal P=F\times v$|N, m/s → W|
+|Conversions|1 kW = 1 000 W ; 1 ch ≈ 736 W||
+= 1. Travail moteur ou résistant
+svg:<svg viewBox="0 0 460 170" role="img" aria-label="Un chariot tiré vers la droite : la force de traction est motrice, le frottement est résistant" font-family="sans-serif" font-size="15" fill="currentColor"><path d="M10 130H450" stroke="currentColor" stroke-width="3"/><rect x="160" y="64" width="120" height="46" rx="5" fill="#1b5fc4" fill-opacity=".22" stroke="currentColor" stroke-width="2"/><circle cx="185" cy="118" r="11" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="255" cy="118" r="11" fill="none" stroke="currentColor" stroke-width="3"/><path d="M280 86H376" stroke="#16a085" stroke-width="4"/><path d="M370 79L390 86L370 93Z" fill="#16a085"/><path d="M160 98H100" stroke="#c0392b" stroke-width="4"/><path d="M106 91L86 98L106 105Z" fill="#c0392b"/><text x="300" y="74" fill="#16a085">traction F</text><text x="66" y="84" fill="#c0392b">frottement</text><path d="M170 34H270" stroke="currentColor" stroke-width="2"/><path d="M264 28L280 34L264 40Z"/><text x="172" y="24">déplacement</text></svg>
+cap: La traction aide le mouvement : travail moteur. Le frottement s’y oppose : travail résistant.
+Quand un objet **descend**, le travail de son poids est moteur. Quand il **monte**, il est résistant. Sur un sol horizontal, le poids ne travaille pas : il est perpendiculaire au déplacement.
+=ex Exemple 1 · Monter un seau
+Awa remonte un seau de 10 kg d’un puits profond de 15 m, en 30 s, à vitesse constante ($g=10$ N/kg).
+$P=10\times10=100$ N. Travail de la force exercée : $W=100\times15=1500$ J.
+Puissance : $\mathcal P=\dfrac{1500}{30}=50$ W.
+=ex Exemple 2 · Puissance et vitesse
+Une charrette avance à 1,5 m/s, tirée par un cheval avec une force de 400 N. $\mathcal P=400\times1{,}5=600$ W.
+=meth Méthode type au BFEM
+1. Convertir : masse en kg, longueur en m, temps en s.
+2. Calculer l’intensité de la force, souvent le poids.
+3. Calculer le travail, puis la puissance.
+4. Donner les unités et préciser si le travail est moteur ou résistant.
+=piege Pièges à éviter
+- Laisser les minutes : 2 min = 120 s.
+- Diviser une vitesse en km/h par autre chose que 3,6 pour avoir des m/s.
+- Confondre travail (J) et puissance (W) : deux élèves qui montent la même charge font le même travail ; le plus rapide est le plus puissant.
+=exo
+E Une force de 80 N déplace une caisse de 5 m dans sa direction. Calculer son travail.
+C $W=80\times5=400$ J.
+E Un porteur marche sur un sol horizontal, un sac de 50 kg sur la tête. Quel est le travail du poids du sac ?
+C Zéro : le poids est vertical et le déplacement horizontal, donc perpendiculaires.
+E Un moteur fournit un travail de 90 kJ en 1 minute. Calculer sa puissance.
+C $W=90000$ J et $t=60$ s : $\mathcal P=1500$ W, soit 1,5 kW.
+E Une voiture roule à 72 km/h. Son moteur exerce une force de 600 N. Calculer sa puissance en kW.
+C $72\div3{,}6=20$ m/s. $\mathcal P=600\times20=12000$ W = 12 kW.
+E [Type BFEM] Une pompe remplit un réservoir de 6 m³ placé à 10 m au-dessus du niveau de l’eau, en 20 minutes. On donne $g=10$ N/kg et la masse d’un litre d’eau : 1 kg. a) Calculer le poids de l’eau montée. b) Calculer le travail nécessaire. c) Calculer la puissance utile de la pompe.
+C a) 6 m³ = 6 000 L, donc $m=6000$ kg et $P=60000$ N. // b) $W=60000\times10=600000$ J, soit 600 kJ. // c) $t=1200$ s : $\mathcal P=\dfrac{600000}{1200}=500$ W.
