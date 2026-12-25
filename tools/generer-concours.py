@@ -20,6 +20,8 @@ T_LSED = TR + "Tampon du ministère de l’Éducation nationale visible sur la p
 UCAD = "En-tête de l’UCAD et de la FASTEF visible sur la copie. Photo publiée par samabac.sn."
 CONCOURS = {
     "crem": ("CREM", "Concours de recrutement d’élèves-maîtres · sujets publics", [
+        ("Présélection 2026", [
+            ("2026", "Option français : épreuve mixte", "2026_preselection.pdf", TR + "Tampon du ministère de l’Éducation nationale visible sur la copie. Le texte de l’exercice 1 n’est pas repris.")]),
         ("Dictées", [
             ("2025", "Admissibilité", "2025_dictee.pdf", "En-tête non vérifié : seule la dictée est visible sur la photo publiée par concoursn.com."),
             ("2024", "Dictée", "2024_dictee.pdf", "En-tête non vérifié : seule la dictée est visible sur la photo publiée par concoursn.com."),
@@ -39,12 +41,14 @@ CONCOURS = {
         ("Dissertations de culture générale", [
             ("2017–2022", "Cinq sessions réunies", "dissertations_2017_2022.pdf", TR + "Tampon du ministère de l’Éducation nationale visible sur les copies."),
         ])],
-        "Depuis 2026, la présélection a changé de format : ces sujets sont ceux des sessions précédentes."),
+        "Depuis 2026, la présélection a changé de format : les dictées de présélection sont celles des sessions précédentes."),
     "fastef": ("FASTEF", "Concours d’entrée à la FASTEF (UCAD, Dakar) · sujets publics", [
         ("Histoire-géographie", [
             ("2024", "Niveau licence", "2024_hg_licence.pdf", UCAD), ("2024", "Niveau master", "2024_hg_master.pdf", UCAD),
             ("2023", "Niveau bac", "2023_hg_bac.pdf", UCAD)]),
-        ("Mathématiques", [("2024", "Niveau licence", "2024_maths_licence.pdf", UCAD)]),
+        ("Mathématiques", [("2024", "Niveau licence", "2024_maths_licence.pdf", UCAD),
+            ("2021", "Section F1A, niveau licence", "2021_maths_licence.pdf", TR + "En-tête de l’UCAD et de la FASTEF visible sur la copie."),
+            ("2020", "Section F1A, niveau licence", "2020_maths_licence.pdf", TR + "En-tête de l’UCAD et de la FASTEF visible sur la copie.")]),
         ("Physique", [("2024", "Niveau licence", "2024_physique_licence.pdf", UCAD), ("2024", "Niveau master", "2024_physique_master.pdf", UCAD)]),
         ("Chimie", [("2024", "Niveau licence", "2024_chimie_licence.pdf", UCAD), ("2024", "Niveau master", "2024_chimie_master.pdf", UCAD)]),
     ], ""),

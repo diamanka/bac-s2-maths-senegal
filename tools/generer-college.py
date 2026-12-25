@@ -323,6 +323,23 @@ _ajout("espagnol", "2023", "2", "Transcription · " + GR["2"], "Sujet", "2023_g2
 _ajout("espagnol", "2022", "2", "Transcription · " + GR["2"], "Sujet", "2022_g2_transcrit.pdf",
        N_VU + " Le texte à lire n’est pas repris.", _SC + "890648387/Espagnol-2023-Et-2022")
 
+SOURCES.setdefault("allemand", [])
+_N_REC = "Énoncé ressaisi d’après un recueil de professeur consultable sur Scribd. En-tête non vérifié : la copie d’origine n’a pas été vue. Transcription non officielle."
+for _y, _u in (("2024", "892916049/Bfem-Maths-Second-Tour-2024"), ("2023", "754305456/BFEM-2EME-GROUPE-2021-2023"),
+               ("2022", "754305456/BFEM-2EME-GROUPE-2021-2023"), ("2021", "754305456/BFEM-2EME-GROUPE-2021-2023")):
+    _ajout("mathematiques", _y, "2", "Transcription · " + GR["2"], "Sujet", _y + "_g2_transcrit.pdf", N_VU, _SC + _u)
+_ajout("physique-chimie", "2023", "2", "Transcription · " + GR["2"], "Sujet", "2023_g2_transcrit.pdf", N_VU, _SC + "892934497/BFEM-PC-2023-2er-tour")
+for _y in ("2022", "2021", "2020", "2019", "2018"):
+    _ajout("physique-chimie", _y, "2", "Transcription · " + GR["2"], "Sujet", _y + "_g2_transcrit.pdf",
+           _N_REC + (" La courbe de l’exercice 4 manque." if _y == "2020" else ""), _SC + "729966505/EPREUVE-2nd-GROUPE-PC-BFEM")
+_ajout("francais", "2023", "2", "Texte et questions · " + GR["2"], "Sujet", "2023_tsq_g2_transcrit.pdf",
+       N_VU + " Le texte à lire n’est pas repris.", _SC + "900533685/TSQ-BFEM-2023-2eme-Groupe")
+_ajout("francais", "2022", "2", "Texte et questions · " + GR["2"], "Sujet", "2022_tsq_g2_transcrit.pdf",
+       N_VU + " Le texte à lire n’est pas repris.", _SC + "900673508/TSQ-BFEM-2022-2eme-Groupe")
+_ajout("allemand", "2022", "1", "Transcription · " + GR["1"], "Sujet, page 1 sur 2", "2022_g1_page1_transcrit.pdf",
+       "Énoncé ressaisi d’après une photo tamponnée publiée sur gauthmath.com. La page 2 n’a pas été trouvée. Transcription non officielle.",
+       "https://www.gauthmath.com/solution/1803467194078213/BREVET-DE-FIN-D-TUDES-MOYENNES-B-F-E-M-SESSION-NORMALE-PREMIER-GROUPE-D-PREUVE-P")
+
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
     ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "8d7df0", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
@@ -509,6 +526,8 @@ def matiere_corps(slug, nom):
 
 
 LIENS_EXTERNES = [
+    ("https://www.gauthmath.com/solution/1805440397140997/BREVET-DE-FIN-D-TUDES-MOYENNES-B-F-E-M-SESSION-NORMALE-PREMIER-GROUPE-D-PREUVES-", "BFEM 2024, option franco-arabe, corrigé d’éducation religieuse, page 1 (gauthmath.com)",
+     "Photo peu nette d’un corrigé officiel en arabe. À transcrire par un relecteur arabophone. La page 2 manque."),
     ("https://allosujets.com/pays/senegal/bfem", "BFEM 2014 à 2026, 98 sujets en lecture libre (allosujets.com)",
      "Copies tamponnées, lisibles sans compte mais sans téléchargement. À exploiter : histoire-géographie 2022 et 2026, anglais 2026, texte suivi et dictée 2022 à 2026, langues. Non ressaisis ici : ils citent de longs textes d’auteurs."),
     ("https://www.fatelima.com/concours/bfem", "BFEM 2014 à 2026, sujets retapés (fatelima.com)",
@@ -523,14 +542,10 @@ LIENS_EXTERNES = [
      "Pages par matière, mais les images des sujets ne s’affichent plus (erreur 404). À retrouver ailleurs."),
     ("https://fr.scribd.com/document/613520394/BFEM-2022-EPREUVE-PHYSIQUE-CHIMIE-1ER-GROUPE-SENEGAL", "BFEM 2022, physique-chimie, 1er groupe (Scribd)",
      "Téléchargement réservé aux comptes Scribd."),
-    ("https://www.scribd.com/document/781640119/BFEM-2024-E-preuves-facultatives", "BFEM 2024, épreuves facultatives (Scribd)",
-     "Téléchargement réservé aux comptes Scribd."),
     ("https://www.niangprogrammeur.com/epreuves/examen/bfem", "BFEM 2014 à 2026, presque toutes les matières (niangprogrammeur.com)",
      "Sujets annoncés gratuits, mais le téléchargement demande un compte. À récupérer en priorité : 2026, 2024, 2023, 2022 et 2014."),
     ("https://fr.scribd.com/document/948937788/BFEM-2020-TOUTES-LES-MATIERES-Scannes-779717304", "BFEM 2020, matières restantes (Scribd)",
      "Mathématiques, SVT, physique-chimie et composition française sont déjà sur le site. Restent la dictée, les questions de texte, l’histoire-géographie, l’éducation civique et les langues : copies visibles, téléchargement réservé aux comptes Scribd."),
-    ("https://concoursn.com/bfem-2024-epreuves-des-mathematiques-2eme-groupe/", "BFEM 2024, mathématiques, 2e groupe (concoursn.com)",
-     "Seule la page 2 du sujet est en ligne : la page 1 manque, remplacée par erreur par le français."),
     ("https://sujetcorrige.com/sujets-bfem-senegal?start=50", "Sujets BFEM Sénégal, page 2 (sujetcorrige.com)",
      "Liste de sujets 2018 et 2019 (anglais, mathématiques, SVT, PC, composition, orthographe). Téléchargements protégés par un contrôle Cloudflare : rien n’a été récupéré."),
     ("https://epreuvesetcorriges.com/categories/senegal/examens/bfem", "Catégorie BFEM (epreuvesetcorriges.com)",
