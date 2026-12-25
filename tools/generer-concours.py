@@ -9,6 +9,8 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent.parent / "concours"
 TR = "Transcription non officielle : sujet ressaisi d’après une copie consultable en ligne. "
 T_EPT = "Énoncé ressaisi d’après une copie lisible en ligne, à l’en-tête de la République du Sénégal et de l’École polytechnique de Thiès. Transcription non officielle."
+T_CG = "Sujet officiel, avec l’en-tête du Concours général sénégalais et son code. Fichier repris de l’archive publique du site Terminales Examen."
+CG_F = " Attention : certaines formules sont effacées dans le fichier d’origine."
 T_SUNU = TR + "Énoncé retapé et publié par sunudaara.com. En-tête non vérifié : la copie d’origine n’a pas été vue."
 T_CREM = TR + "Tampon du ministère de l’Éducation nationale visible sur la copie. Le texte suivi de questions n’est pas repris."
 T_SANTE = TR + "En-tête du ministère de la Santé visible sur la photo."
@@ -44,6 +46,98 @@ CONCOURS = {
             ("2017–2022", "Cinq sessions réunies", "dissertations_2017_2022.pdf", TR + "Tampon du ministère de l’Éducation nationale visible sur les copies."),
         ])],
         "Depuis 2026, la présélection a changé de format : les dictées de présélection sont celles des sessions précédentes."),
+    # DEBUT concours general (bloc fabriqué par lots, ne pas éditer à la main)
+    "concours-general": ("Concours général", "Concours général sénégalais, classes de première et de terminale", [
+        ("Terminale · Mathématiques", [
+            ("2017", "Mathématiques", "t_2017_math.pdf", T_CG),
+            ("2015", "Mathématiques", "t_2015_math.pdf", T_CG),
+            ("2014", "Mathématiques", "t_2014_math.pdf", T_CG + CG_F),
+            ("2010", "Mathématiques", "t_2010_math.pdf", T_CG),
+            ("2009", "Mathématiques", "t_2009_math.pdf", T_CG),
+            ("2008", "Mathématiques", "t_2008_math.pdf", T_CG),
+            ("2007", "Mathématiques", "t_2007_math.pdf", T_CG),
+            ("2006", "Mathématiques", "t_2006_math.pdf", T_CG),
+            ("2005", "Mathématiques", "t_2005_math.pdf", T_CG),
+            ("2004", "Mathématiques", "t_2004_math.pdf", T_CG),
+        ]),
+        ("Terminale · Sciences physiques", [
+            ("2017", "Sciences physiques", "t_2017_phys.pdf", T_CG),
+            ("2015", "Sciences physiques", "t_2015_phys.pdf", T_CG),
+            ("2014", "Sciences physiques", "t_2014_phys.pdf", T_CG),
+            ("2010", "Sciences physiques", "t_2010_phys.pdf", T_CG),
+            ("2007", "Sciences physiques", "t_2007_phys.pdf", T_CG),
+            ("2006", "Sciences physiques", "t_2006_phys.pdf", T_CG),
+            ("2005", "Sciences physiques", "t_2005_phys.pdf", T_CG),
+        ]),
+        ("Terminale · SVT", [
+            ("2017", "SVT", "t_2017_svt.pdf", T_CG),
+            ("2015", "SVT", "t_2015_svt.pdf", T_CG),
+            ("2010", "SVT", "t_2010_svt.pdf", T_CG),
+            ("2006", "SVT", "t_2006_svt.pdf", T_CG),
+            ("2005", "SVT", "t_2005_svt.pdf", T_CG),
+            ("2004", "SVT", "t_2004_svt.pdf", T_CG),
+        ]),
+        ("Terminale · Philosophie", [
+            ("2017", "Philosophie", "t_2017_philo.pdf", T_CG),
+            ("2015", "Philosophie", "t_2015_philo.pdf", T_CG),
+            ("2014", "Philosophie", "t_2014_philo.pdf", T_CG),
+            ("2006", "Philosophie", "t_2006_philo.pdf", T_CG),
+            ("2005", "Philosophie", "t_2005_philo.pdf", T_CG),
+            ("2004", "Philosophie", "t_2004_philo.pdf", T_CG),
+        ]),
+        ("Terminale · Histoire", [
+            ("2017", "Histoire", "t_2017_hist.pdf", T_CG),
+            ("2015", "Histoire", "t_2015_hist.pdf", T_CG),
+            ("2005", "Histoire", "t_2005_hist.pdf", T_CG),
+            ("2004", "Histoire", "t_2004_hist.pdf", T_CG),
+        ]),
+        ("Terminale · Géographie", [
+            ("2017", "Géographie", "t_2017_geo.pdf", T_CG),
+            ("2015", "Géographie", "t_2015_geo.pdf", T_CG),
+            ("2006", "Géographie", "t_2006_geo.pdf", T_CG),
+            ("2005", "Géographie", "t_2005_geo.pdf", T_CG),
+            ("2004", "Géographie", "t_2004_geo.pdf", T_CG),
+        ]),
+        ("Terminale · Citoyenneté et droits de l’homme", [
+            ("2015", "Citoyenneté et droits de l’homme", "t_2015_citoyen.pdf", T_CG),
+            ("2009", "Citoyenneté et droits de l’homme", "t_2009_citoyen.pdf", T_CG),
+            ("2006", "Citoyenneté et droits de l’homme", "t_2006_citoyen.pdf", T_CG),
+            ("2004", "Citoyenneté et droits de l’homme", "t_2004_citoyen.pdf", T_CG),
+        ]),
+        ("Terminale · Sciences économiques et sociales", [
+            ("2017", "Sciences économiques et sociales", "t_2017_eco.pdf", T_CG),
+            ("2015", "Sciences économiques et sociales", "t_2015_eco.pdf", T_CG),
+            ("2007", "Sciences économiques et sociales", "t_2007_eco.pdf", T_CG),
+            ("2006", "Sciences économiques et sociales", "t_2006_eco.pdf", T_CG),
+            ("2005", "Sciences économiques et sociales", "t_2005_eco.pdf", T_CG),
+            ("2004", "Sciences économiques et sociales", "t_2004_eco.pdf", T_CG),
+        ]),
+        ("Première · Mathématiques", [
+            ("2017", "Mathématiques", "p_2017_math.pdf", T_CG),
+            ("2015", "Mathématiques", "p_2015_math.pdf", T_CG),
+            ("2014", "Mathématiques", "p_2014_math.pdf", T_CG + CG_F),
+            ("2010", "Mathématiques", "p_2010_math.pdf", T_CG),
+            ("2009", "Mathématiques", "p_2009_math.pdf", T_CG),
+            ("2008", "Mathématiques", "p_2008_math.pdf", T_CG),
+            ("2007", "Mathématiques", "p_2007_math.pdf", T_CG),
+            ("2006", "Mathématiques", "p_2006_math.pdf", T_CG),
+            ("2005", "Mathématiques", "p_2005_math.pdf", T_CG),
+            ("2004", "Mathématiques", "p_2004_math.pdf", T_CG),
+        ]),
+        ("Première · Français", [
+            ("2017", "Français", "p_2017_francais.pdf", T_CG),
+            ("2015", "Français", "p_2015_francais.pdf", T_CG),
+            ("2014", "Français", "p_2014_francais.pdf", T_CG),
+            ("2010", "Français", "p_2010_francais.pdf", T_CG),
+            ("2009", "Français", "p_2009_francais.pdf", T_CG),
+            ("2008", "Français", "p_2008_francais.pdf", T_CG),
+            ("2007", "Français", "p_2007_francais.pdf", T_CG),
+            ("2006", "Français", "p_2006_francais.pdf", T_CG),
+            ("2005", "Français", "p_2005_francais.pdf", T_CG),
+            ("2004", "Français", "p_2004_francais.pdf", T_CG),
+        ]),
+    ], ""),
+    # FIN concours general
     "fastef": ("FASTEF", "Concours d’entrée à la FASTEF (UCAD, Dakar) · sujets publics", [
         ("Histoire-géographie", [
             ("2024", "Niveau licence", "2024_hg_licence.pdf", UCAD), ("2024", "Niveau master", "2024_hg_master.pdf", UCAD),
