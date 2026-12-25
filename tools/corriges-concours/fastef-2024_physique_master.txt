@@ -1,0 +1,56 @@
+# FASTEF 2024 — Physique, niveau master | 🔭
+= Exercice 1 : mécanique quantique
+**1°) a)** Quatre caractéristiques de $\psi(\vec{r},t)$ :
+- elle est à valeurs **complexes** ;
+- elle est **de carré sommable**, et on la normalise : $\int \lvert\psi(\vec{r},t)\rvert^2 d^3r=1$ ;
+- elle est **définie partout de façon unique, bornée et continue** (sa dérivée aussi, sauf si le potentiel a un saut infini) ;
+- $\lvert\psi(\vec{r},t)\rvert^2$ est la **densité de probabilité** de présence de la particule en $\vec{r}$ à l’instant $t$.
+**b)** Deux caractéristiques de $L^2$ :
+- c’est un **espace vectoriel** sur $\mathbb{C}$ : toute combinaison linéaire d’états est un état (principe de superposition) ;
+- il est muni d’un **produit scalaire** $(\varphi,\psi)=\int\varphi^*(x)\psi(x)dx$ et il est complet : c’est un **espace de Hilbert**, de dimension infinie.
+**2°) a)** Orthonormalisation : $(u_i,u_j)=\int u_i^*(x)u_j(x)dx=\delta_{ij}$, qui vaut 1 si $i=j$ et 0 sinon.
+**b)** La base est complète si tout $\psi$ de $L^2$ s’écrit d’une seule façon :
+$\displaystyle \psi(x)=\sum_i c_i u_i(x)$
+On multiplie par $u_j^*(x)$ et on intègre : $(u_j,\psi)=\sum_i c_i\delta_{ji}=c_j$. Le projeté de $\psi$ sur $u_i$ est donc
+$\displaystyle c_i=(u_i,\psi)=\int u_i^*(x)\psi(x)dx$
+**c)** On remplace $c_i$ : $\psi(x)=\int\left[\sum_i u_i(x)u_i^*(x')\right]\psi(x')dx'$ pour tout $\psi$. D’où la relation de fermeture :
+$\displaystyle \sum_i u_i(x)u_i^*(x')=\delta(x-x')$
+**d)** $(\psi_1,\psi_2)=\int\sum_i a_i^*u_i^*(x)\sum_j b_j u_j(x)dx=\sum_{i,j}a_i^*b_j\delta_{ij}$, donc
+$\displaystyle (\psi_1,\psi_2)=\sum_i a_i^*b_i$
+**3°) a)** Pour une base continue, le symbole de Kronecker devient une distribution de Dirac :
+$\displaystyle \int v_\alpha^*(x)v_{\alpha'}(x)dx=\delta(\alpha-\alpha')$
+**b)** Tout $\psi$ de $L^2$ s’écrit $\psi(x)=\int c(\alpha)v_\alpha(x)d\alpha$. En projetant :
+$\displaystyle c(\alpha)=(v_\alpha,\psi)=\int v_\alpha^*(x)\psi(x)dx$
+**c)** Relation de fermeture :
+$\displaystyle \int v_\alpha(x)v_\alpha^*(x')d\alpha=\delta(x-x')$
+**d)** $(\psi_1,\psi_2)=\int\int a^*(\alpha)b(\beta)\left[\int v_\alpha^*(x)v_\beta(x)dx\right]d\alpha\,d\beta$. Le crochet vaut $\delta(\alpha-\beta)$ :
+$\displaystyle (\psi_1,\psi_2)=\int a^*(\alpha)b(\alpha)d\alpha$
+**e)** On utilise $\int_{-\infty}^{+\infty}e^{iku}du=2\pi\delta(k)$ et $\delta\left(\frac{y}{\hbar}\right)=\hbar\,\delta(y)$.
+Orthonormalisation : $\int v_p^*(x)v_{p'}(x)dx=\frac{1}{2\pi\hbar}\int e^{\frac{i(p'-p)x}{\hbar}}dx=\frac{1}{2\pi\hbar} \times 2\pi\hbar\,\delta(p'-p)=\delta(p-p')$.
+Fermeture : $\int v_p(x)v_p^*(x')dp=\frac{1}{2\pi\hbar}\int e^{\frac{ip(x-x')}{\hbar}}dp=\delta(x-x')$.
+=piege Une remarque qui rapporte
+Les ondes planes $v_p(x)$ ne sont pas elles-mêmes de carré sommable : elles n’appartiennent pas à $L^2$ au sens strict. Elles servent quand même de base pour développer les fonctions de $L^2$ : c’est la transformation de Fourier.
+= Exercice 2 : définitions
+**1°)** Les cinq définitions :
+- **Fluide** : milieu continu et déformable, sans forme propre, qui peut s’écouler (liquide ou gaz).
+- **Fluide réel** : fluide qui a une viscosité ; il y a des frottements internes pendant l’écoulement.
+- **Fluide parfait** : modèle sans viscosité ; l’écoulement se fait sans frottement.
+- **Fluide compressible** : sa masse volumique change nettement avec la pression (les gaz).
+- **Viscosité** : résistance du fluide à l’écoulement, due aux frottements entre couches voisines. La viscosité dynamique s’exprime en Pa·s.
+= Exercice 2 : la vidange du réservoir
+**2°) a)** Débit massique : masse qui traverse une section par unité de temps. En régime permanent, il se conserve : $q_m=\rho S_AV_A=\rho S_BV_B$, en kg/s.
+**b)** Débit volumique : volume qui traverse une section par unité de temps : $q_v=S_AV_A=S_BV_B$, en m³/s.
+**c)** $q_m=\rho\,q_v$.
+**d)** La première formule est l’**équation de continuité** (conservation du débit). La seconde est le **théorème de Bernoulli** (conservation de l’énergie).
+La troisième est le **théorème d’Euler** (quantité de mouvement) : $\sum\vec{F}_{ext}=q_m(\vec{V}_B-\vec{V}_A)$, pour le fluide compris entre les sections A et B.
+**e)** Orifice fermé, fluide au repos : $P_B=P_{atm}+\rho gH=10^5+817 \times 9,8 \times 2,5 \approx 1,20.10^5$ Pa, soit 1,2 bar.
+$S_B=\frac{\pi D_B^2}{4}=\frac{\pi \times 0,014^2}{4} \approx 1,54.10^{-4}$ m². Force du fioul sur le bouchon : $F_B=P_BS_B \approx 18,5$ N, dirigée vers le bas.
+L’air pousse dessous avec 15,4 N : la résultante des forces de pression n’est que d’environ 3,1 N.
+**f)** Orifice ouvert :
+- $S_AV_A=S_BV_B$, donc $V_A=\alpha V_B$.
+- Bernoulli avec $P_A=P_B$ : $V_B^2-V_A^2=2gH$, donc $V_B=\sqrt{\frac{2gH}{1-\alpha^2}}$.
+- $\alpha=\left(\frac{D_B}{D_A}\right)^2=\left(\frac{0,014}{2}\right)^2=4,9.10^{-5}$.
+- $\alpha^2$ est négligeable devant 1 : $V_B \approx \sqrt{2gH}=\sqrt{2 \times 9,8 \times 2,5}=7,0$ m/s (formule de Torricelli).
+- $q_v=S_BV_B=1,54.10^{-4} \times 7,0 \approx 1,08.10^{-3}$ m³/s, soit **1,08 L/s**.
+- Volume de fioul : $\frac{\pi D_A^2}{4}H=\pi \times 2,5 \approx 7,85$ m³. $T=\frac{7,85}{1,08.10^{-3}} \approx 7,3.10^3$ s, soit environ **2 h**.
+En réalité, le débit diminue quand le niveau baisse : la vidange complète dure deux fois plus longtemps, environ 4 h.

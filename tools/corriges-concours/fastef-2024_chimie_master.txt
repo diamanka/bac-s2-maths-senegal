@@ -1,0 +1,48 @@
+# FASTEF 2024 — Chimie, niveau master | ⚗️
+= A.1 : vrai ou faux
+**1. Faux.** Cela dépend de la molécule. Pour $O_2$ et $F_2$, l’orbitale liante σ issue des orbitales $2p_z$ est plus basse que les orbitales liantes π. L’ordre est inversé pour $B_2$, $C_2$ et $N_2$, à cause du mélange entre orbitales s et p.
+**2. Faux.** La réversibilité est un **modèle idéal** : une suite d’états d’équilibre, sans création d’entropie. Elle sert de référence, pour définir et calculer la variation d’entropie et pour connaître le travail maximal. Elle ne « réduit » pas les pertes d’une transformation réelle, et l’énergie se conserve toujours.
+= A.2 : questionnaire
+|N°|Réponse|Raison courte|
+|1|**b)** 4|une double liaison (E ou Z) et un carbone asymétrique (R ou S)|
+|2|**a)** C₃ᵥ|un axe d’ordre 3 et trois plans qui le contiennent|
+|3|**b)**|une liaison σ dans l’axe, puis des liaisons π latérales|
+|4|**d)**|la couleur n’intervient pas|
+|5|**b)**|2² = 4 : la vitesse quadruple|
+Pour la question 1 : chaque carbone de la double liaison porte deux groupes différents, et le carbone qui porte $NH_2$ est lié à H, $CH_3$, $NH_2$ et au groupe éthylénique. Cela donne $2 \times 2=4$ stéréoisomères : (E,R), (E,S), (Z,R) et (Z,S).
+= B, exercice 1 : entropie
+**1.1.** Les données permettent de calculer des **variations** d’entropie. Pour l’entropie molaire elle-même, il faut une valeur de départ, que l’énoncé ne donne pas. On prend celle des tables : $S°(H_2O,l,298\ K)=69,9$ J/(K·mol).
+Chemin suivi, sous 1 bar : eau de 298 à 373 K, vaporisation à 373 K, vapeur de 373 à 400 K.
+$S°_{400}=69,9+75,3\ln\frac{373}{298}+\frac{40700}{373}+33,6\ln\frac{400}{373}$
+$S°_{400}=69,9+16,9+109,1+2,3 \approx 198$ J/(K·mol)
+=piege Et sans la valeur de départ ?
+On ne peut pas partir de 0 K avec un $C_p$ constant pour la glace : $\ln\frac{273}{T}$ devient infini quand $T$ tend vers 0.
+Avec les seules données, on calcule la variation depuis la glace à 0 °C : $\frac{6020}{273}+75,3\ln\frac{373}{273}+\frac{40700}{373}+33,6\ln\frac{400}{373} \approx 157$ J/(K·mol). Précisez votre hypothèse sur la copie.
+= B, exercice 1 : mélange de pétrole
+**1.2.** Mélange sans échange avec l’extérieur. $T_1=349$ K et $T_2=286$ K.
+$600(T_f-349)+1260(T_f-286)=0$ donne $T_f \approx 306,3$ K, soit 33,3 °C.
+$\Delta S=600 \times 2,1\ln\frac{306,3}{349}+1260 \times 2,1\ln\frac{306,3}{286} \approx -164,4+181,6$
+$\Delta S \approx +17$ J/K. Elle est positive : le mélange est irréversible.
+= B, exercice 2 : RMN de C₄H₁₀O
+Pas d’insaturation : c’est un alcool ou un éther-oxyde. Le **singulet** (un H sans couplage visible) fait penser à un groupe OH.
+Le composé est le **butan-2-ol** : $CH_3-CH(OH)-CH_2-CH_3$.
+|Protons|Voisins|Signal|
+|CH₃ lié à CHOH|1 H|doublet|
+|CH (OH)|3 + 2 = 5 H|sextuplet|
+|OH|échange rapide|singulet|
+|CH₂|1 + 3 = 4 H|quintuplet|
+|CH₃ en bout de chaîne|2 H|triplet|
+Les autres alcools ne conviennent pas : le butan-1-ol donne deux triplets et aucun doublet ; le 2-méthylpropan-1-ol donne deux doublets ; le 2-méthylpropan-2-ol, deux singulets seulement.
+= B, exercice 3 : synthèse de D
+Le produit de départ est l’acide pyrrole-3-carboxylique, noté $R-COOH$.
+**3.1. Formation de A**, le chlorure d’acyle $R-COCl$ :
+1. Un oxygène de l’acide attaque le soufre de $SOCl_2$ ; un ion $Cl^-$ part, puis un proton est perdu (HCl). On obtient le chlorosulfite mixte $R-CO-O-SO-Cl$, qui a un très bon groupe partant.
+2. L’ion $Cl^-$ attaque le carbone du groupe C=O : il se forme un intermédiaire tétraédrique.
+3. La double liaison C=O se reforme et chasse le groupe partant, qui se décompose en $SO_2$ et $Cl^-$.
+Bilan : $R-COOH+SOCl_2 \rightarrow R-COCl+SO_2+HCl$. Les deux gaz s’échappent : la réaction est totale.
+**3.2. Structures**
+svg:<svg viewBox="0 0 420 275" role="img" font-family="sans-serif" font-size="14" fill="currentColor" aria-label="Structures des composés A, B, C et D : cycle pyrrole substitué en position 3"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M54.9 83.5L47.5 60.7"/><path d="M47.5 60.7L76.0 40.0"/><path d="M76.0 40.0L104.5 60.7"/><path d="M104.5 60.7L93.6 94.3"/><path d="M93.6 94.3L70.4 94.3"/><path d="M76.0 40.0L92.0 26.0"/><path d="M54.0 62.2L75.4 46.7"/><path d="M98.4 63.4L90.2 88.5"/></g><text x="54" y="103" text-anchor="middle">HN</text><text x="95" y="28">CO–Cl</text><text x="10" y="30" font-weight="700" fill="#c0392b">A</text><text x="104" y="130" text-anchor="middle" font-size="12.5">chlorure d’acyle</text><g fill="none" stroke="currentColor" stroke-width="2"><path d="M262.9 83.5L255.5 60.7"/><path d="M255.5 60.7L284.0 40.0"/><path d="M284.0 40.0L312.5 60.7"/><path d="M312.5 60.7L301.6 94.3"/><path d="M301.6 94.3L278.4 94.3"/><path d="M284.0 40.0L300.0 26.0"/><path d="M262.0 62.2L283.4 46.7"/><path d="M306.4 63.4L298.2 88.5"/></g><text x="262" y="103" text-anchor="middle">HN</text><text x="303" y="28">CO–O–C₂H₅</text><text x="218" y="30" font-weight="700" fill="#c0392b">B</text><text x="312" y="130" text-anchor="middle" font-size="12.5">ester éthylique</text><g fill="none" stroke="currentColor" stroke-width="2"><path d="M54.9 218.5L47.5 195.7"/><path d="M47.5 195.7L76.0 175.0"/><path d="M76.0 175.0L104.5 195.7"/><path d="M104.5 195.7L93.6 229.3"/><path d="M93.6 229.3L70.4 229.3"/><path d="M76.0 175.0L92.0 161.0"/><path d="M54.0 197.2L75.4 181.7"/><path d="M98.4 198.4L90.2 223.5"/></g><text x="54" y="238" text-anchor="middle">HN</text><text x="95" y="163">CH₂–OH</text><text x="10" y="165" font-weight="700" fill="#c0392b">C</text><text x="104" y="265" text-anchor="middle" font-size="12.5">alcool primaire</text><g fill="none" stroke="currentColor" stroke-width="2"><path d="M262.9 218.5L255.5 195.7"/><path d="M255.5 195.7L284.0 175.0"/><path d="M284.0 175.0L312.5 195.7"/><path d="M312.5 195.7L301.6 229.3"/><path d="M301.6 229.3L278.4 229.3"/><path d="M284.0 175.0L300.0 161.0"/><path d="M262.0 197.2L283.4 181.7"/><path d="M306.4 198.4L298.2 223.5"/></g><text x="262" y="238" text-anchor="middle">HN</text><text x="303" y="163">CH=O</text><text x="218" y="165" font-weight="700" fill="#c0392b">D</text><text x="312" y="265" text-anchor="middle" font-size="12.5">aldéhyde</text></svg>
+cap: Le cycle pyrrole ne change pas : seul le groupe en position 3 est transformé.
+- **B** : l’éthanolate remplace le chlore, on obtient l’ester **pyrrole-3-carboxylate d’éthyle**.
+- **C** : $LiAlH_4$ (puis hydrolyse) réduit l’ester en alcool primaire, le **(1H-pyrrol-3-yl)méthanol**.
+- **D** : $MnO_2$ oxyde doucement cet alcool, voisin d’un cycle aromatique, et s’arrête à l’aldéhyde : le **pyrrole-3-carbaldéhyde**.
