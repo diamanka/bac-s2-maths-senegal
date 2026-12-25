@@ -1,0 +1,57 @@
+# Concours général 2007, première — Mathématiques | 🏆
+= Partie A, questions 1 et 2
+**1) a)** Définie et dérivable sur $\mathbb{R}$ : $f'(x)=\sin^3x+3x\sin^2x\cos x$.
+**b)** Définie sur $\mathbb{R}$. Dérivable si $\cos x\neq-1$, soit $x\neq\pi+2k\pi$ : $f'(x)=\frac{-\sin x}{2\sqrt{1+\cos x}}$. En $\pi$, $f(x)=\sqrt{2}\left|\cos\frac{x}{2}\right|$ a deux demi-tangentes différentes.
+**2) a)**
+|Fonction|Une primitive|
+|$x-3\sin x$|$\frac{x^2}{2}+3\cos x$|
+|$\frac{3}{(x-1)^2}$|$-\frac{3}{x-1}$|
+|$\frac{1}{\sqrt{x}}$|$2\sqrt{x}$|
+**b) (i)** $\tan'(x)=1+\tan^2x>0$ : la fonction est continue, strictement croissante, de limites $-\infty$ et $+\infty$. C’est une bijection sur $J=\mathbb{R}$.
+**(ii)** $\tan'$ ne s’annule pas : arctan est dérivable et $\arctan'(x)=\frac{1}{1+\tan^2(\arctan x)}=\frac{1}{1+x^2}$. C’est donc une **primitive** de $\frac{1}{1+x^2}$.
+= Partie A, questions 3 à 5
+**3/ a) (i)** $\cos\in T$ ($a=1$, $b=0$). **(ii)** $\cos 3x=4\cos^3x-3\cos x$, donc $f(x)=3\cos x$. **(iii)** $f$ impaire donne $f(0)=a=0$ : ce sont les fonctions $b\sin x$.
+**b)** On additionne ou on multiplie les coefficients.
+**c)** $f'(x)=b\cos x-a\sin x$. Une primitive de $a\cos x+b\sin x$ est $a\sin x-b\cos x$, qui est aussi dans $T$.
+**4/ a)** $\frac{1}{2\pi}\sin(\pi x^2)$ **b)** $\frac{2}{3}(1+\sqrt{x})^3$
+**5/ a)** $(uv)'=u'v+uv'$. **b)** $uv'=(uv)'-u'v$ : on prend une primitive de chaque membre.
+**c)** $u=x$ et $v=-\cos x$ : $F(x)=-x\cos x+\sin x$.
+= Partie B
+**1/ a)** $h'=0$ sur un intervalle : $h$ est constante. **b)** $h(a)=0$, donc $f=g$.
+**2/ a)** $F'=G'=f$ : d’après 1, $F-G$ est constante. **b)** $G'=F'=f$.
+**3/ a)** Si $F$ est une primitive, $F+k$ aussi, pour tout réel $k$ : il y en a une infinité. **b)** $x\mapsto-\frac{3}{x}+k$, avec $k\in\mathbb{R}$.
+**4/** $F(x_0)+k=y_0$ donne une seule valeur de $k$.
+**5/** $F=G+k$ : $F(b)-F(a)=G(b)-G(a)$, les $k$ s’annulent.
+= Partie C, questions 1 et 2
+**1/** Ces fonctions sont continues sur les intervalles donnés.
+**a)** $A=2\sqrt{4}-2\sqrt{1}=\mathbf{2}$ **b)** $B=\tan\frac{\pi}{4}-\tan 0=\mathbf{1}$ **c)** $C=\left[\sin x-x\cos x\right]_0^{\pi/2}=\mathbf{1}$
+**2/ a)** Les quatre fonctions sont continues. $F+G$ est une primitive de $f+g$, et $\lambda F$ de $\lambda f$.
+**b) i.** $[F(b)-F(a)]+[F(c)-F(b)]=F(c)-F(a)$
+**ii.** $x^2-x-2=(x+1)(x-2)$ est positif sur $[-3\,;-1]$ et négatif sur $[-1\,;1]$. Avec $P(x)=\frac{x^3}{3}-\frac{x^2}{2}-2x$ :
+$I(f,-3,1)=[P(-1)-P(-3)]-[P(1)-P(-1)]=\frac{26}{3}+\frac{10}{3}=\mathbf{12}$
+= Partie C, questions 3 et 4
+**3/ a)** $\phi'(x)=f(x)+f(-x)=0$ : $\phi$ est constante. **b)** $\phi(0)=0$, donc $F(x)=F(-x)$ : $F$ est **paire**. **c)** $I(f,-a,a)=F(a)-F(-a)=0$.
+**4/ a) i.** $F'=f\ge 0$ : $F$ est croissante. **ii.** $F(b)\ge F(a)$.
+**b)** $g-f\ge 0$, donc $I(g,a,b)-I(f,a,b)\ge 0$.
+**c) i.** $2\cos^2x=1+\cos 2x$ et $1+x^2\ge 1$.
+**ii.** $I\left(1+\cos 2x,0,\frac{\pi}{2}\right)=\left[x+\frac{\sin 2x}{2}\right]_0^{\pi/2}=\frac{\pi}{2}$, et on applique b).
+= Partie D
+**1/** $u$ est continue sur $]0\,;+\infty[$. $L(1)=\mathbf{0}$.
+**2/ a)** $L$ est la primitive de $\frac{1}{t}$ nulle en 1 : elle est dérivable, donc continue, et $L'(x)=\frac{1}{x}>0$. $L$ croît de $-\infty$ à $+\infty$.
+**b)** C’est une bijection sur $J=\mathbb{R}$ : 1 a un unique antécédent $e$.
+**3/ a)** $f(1)=L(a)-L(a)-L(1)=0$. **b)** $f'(x)=\frac{a}{ax}-\frac{1}{x}=0$ : $f$ est constante. **c)** Donc $f=0$ : $L(ab)=L(a)+L(b)$.
+**d)** Récurrence pour $L(a^n)=nL(a)$. $L(a)+L\left(\frac{1}{a}\right)=L(1)=0$. $L\left(\frac{a}{b}\right)=L(a)+L\left(\frac{1}{b}\right)$. $2L(\sqrt{a})=L(a)$.
+**e)** $L\left(\frac{4e}{\sqrt{6}}\right)=2L(2)+1-\frac{L(2)+L(3)}{2}=\mathbf{1+\frac{3}{2}L(2)-\frac{1}{2}L(3)}$. $L$ est le **logarithme népérien**.
+= Partie E
+**1/** $2+\cos x\ge 1$ : $D_n=\mathbb{R}$. La suite $(f_n(x))$ est géométrique, de raison $x$ :
+|Valeur de $x$|Comportement|
+|$-1<x<1$|tend vers 0|
+|$x=1$|constante, $\frac{1}{2+\cos 1}$|
+|$x>1$|tend vers $+\infty$|
+|$x\le-1$|pas de limite|
+**2/** $f_n$ est continue sur $[0\,;1]$.
+**3/** $0\le x^n\le 1$ et $2+\cos x\ge 1$. D’après C 4. b, $0\le U_n\le 1$.
+**4/** $f_{n+1}(x)\le f_n(x)$ sur $[0\,;1]$ : la suite est **décroissante**.
+**5/** Décroissante et minorée par 0 : elle converge.
+**6/** $1\le 2+\cos x\le 3$ : on prend les inverses et on multiplie par $x^n\ge 0$.
+**7/** $I(x^n,0,1)=\frac{1}{n+1}$, donc $\frac{1}{3n+3}\le U_n\le\frac{1}{n+1}$. D’après le théorème des gendarmes, $\lim U_n=\mathbf{0}$.

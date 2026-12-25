@@ -1,0 +1,53 @@
+# Concours général 2007, terminale — Mathématiques | 🏆
+= Problème 1, questions 1 à 3
+**1/ a)** Si $f(M)=f(M')$, $d(M,M')\le 0$, donc $M=M'$.
+**b)** $d(M,M')\le d(g(M),g(M'))\le d(f(g(M)),f(g(M')))$
+**c)** Si $f^{-1}$ est aussi une expansion, on a les deux inégalités, donc l’égalité. La réciproque est immédiate.
+**2/ a)** $AB\le d(f(A),f(B))\le AB$, car $f(A)$ et $f(B)$ sont sur $[AB]$. L’égalité impose $\{f(A),f(B)\}=\mathbf{\{A,B\}}$.
+**b)** Si $f(A)=B$, on compose avec la symétrie par rapport au milieu de $[AB]$. Soit alors $M\in[AB]$ et $M'=f(M)$ : $AM\le AM'$ et $BM\le BM'$, et les deux sommes valent $AB$. Donc $AM=AM'$ et $M'=M$ : $f=Id$.
+**c)** $\mathscr{E}(\mathscr{A},d)=\{Id\,;s\}$, où $s$ est la symétrie par rapport au milieu.
+**3/** $UC\le d(U,f(C))$ : $U$ est dans le demi-plan fermé des points plus proches de $C$ que de $f(C)$. $V$ aussi. Un demi-plan est convexe : il contient $[UV]$.
+= Problème 1, question 4 : l’ellipse
+Un point $M$ est dans $\mathscr{A}$ si et seulement si $MF+MF'\le 2a$.
+**a)** $MM'\le MF+FM'$ et $MM'\le MF'+F'M'$. On additionne : $2MM'\le 4a$. Il y a égalité si $F$ et $F'$ sont sur $[MM']$ et si $M$, $M'$ sont sur l’ellipse : $\{M,M'\}=\{A,A'\}$ (avec $F\neq F'$).
+**b)** Soit $C'=f(C)$. D’après 3, $[AA']$, donc $F$ et $F'$, sont dans le demi-plan de $C$ : $FC\le FC'$ et $F'C\le F'C'$. Or $FC+F'C=2a\ge FC'+F'C'$. Il y a donc égalité partout : $F$ et $F'$ sont sur la médiatrice.
+**c)** Soit $C$ sur l’ellipse, différent de $A$ et $A'$, avec $f(C)\neq C$. D’après b), $f(C)$ est le symétrique de $C$ par rapport à $(AA')$. Or 3 dit que $B$ et $B'$ sont plus près de $C$ que de $f(C)$ : c’est faux pour l’un des deux. Donc $f(C)=C$.
+Soit $M$ intérieur, avec $f(M)\neq M$. D’après 3, toute l’ellipse serait dans le demi-plan de $M$, donc tout $\mathscr{A}$ aussi, y compris $f(M)$ : impossible. Donc $f=Id$.
+**d)** D’après a), $f$ conserve $\{A,A'\}$. D’après b), $f(B)$ et $f(B')$ sont $B$ ou $B'$. En composant avec les symétries de l’ellipse, on se ramène à c). L’ensemble a **quatre éléments** : $Id$, les symétries d’axes $(AA')$ et $(BB')$, et la symétrie de centre $O$.
+= Problème 1, questions 5 et 6
+**5/** Deux points à la distance $2R$ sont diamétralement opposés : $f$ conserve le cercle et les couples de points opposés. Soit $M,N$ sur le cercle et $N'$ l’opposé de $N$. $MN\le f(M)f(N)$ et $MN'\le f(M)f(N')$ ; or $MN^2+MN'^2=4R^2$ dans les deux cas : il y a égalité. $f$ est donc une isométrie sur le cercle. On compose avec une isométrie du disque pour fixer le cercle point par point, et on conclut comme en 4. c.
+$\mathscr{E}(\mathscr{A},d)$ est formé des **rotations de centre $O$** et des **symétries axiales dont l’axe passe par $O$**.
+**6/ a)** Dans $\Gamma$, $\delta(M,M')=2$ si et seulement si $M$ et $M'$ sont sur deux côtés opposés du carré. $g$ conserve cette distance, donc cette propriété.
+Pour un sommet, l’ensemble des points à la distance 2 est formé de deux côtés ; il contient trois points deux à deux à la distance 2 (les autres sommets). Pour un autre point du contour, c’est un seul côté : cela n’est pas possible. $g$ envoie donc les sommets sur les sommets.
+**b)** Si $g(A)=A$, $g$ conserve l’ensemble $[BC]\cup[CD]$ des points à la distance 2 de $A$. Dans cet ensemble, il y a **deux** points à la distance $\frac{1}{2}$ de $C$, mais un seul à la distance $\frac{1}{2}$ de $B$ ou de $D$. Donc $g(C)=C$.
+= Problème 2, partie 1
+**1/ a)** $\alpha U_{n+2}+\beta V_{n+2}=(\alpha U_{n+1}+\beta V_{n+1})+(\alpha U_n+\beta V_n)$
+**b)** Par récurrence, chaque terme est fixé par les deux précédents.
+**2/** Le système a pour déterminant $V_0W_1-V_1W_0$. S’il était nul, $(V_0\,;V_1)$ et $(W_0\,;W_1)$ seraient proportionnels, et les suites aussi (1. b). Il y a donc une solution unique. $(\alpha V_n+\beta W_n)$ et $(U_n)$ ont les mêmes deux premiers termes : elles sont égales.
+**3/ a)** $r^2=r+1$ : $r_1=\frac{1+\sqrt{5}}{2}$ et $r_2=\frac{1-\sqrt{5}}{2}$.
+**b)** Même premier terme et raisons différentes. **c)** $U_n=\alpha r_1^n+\beta r_2^n$.
+= Problème 2, partie 2
+Premiers termes : 1, 2, 4, 7, 12, 20, 33.
+**1/** Par récurrence, $U_n>0$, donc $U_{n+2}-U_{n+1}=U_n+1>0$.
+**2/** $V_{n+2}=U_{n+1}+U_n+2=V_{n+1}+V_n$, avec $V_1=2$ et $V_2=3$ :
+$\displaystyle V_n=\frac{1}{\sqrt{5}}\left(r_1^{n+2}-r_2^{n+2}\right)$
+**3/** On pose $D_k=V_k^2-V_{k-1}V_{k+1}$. $D_{k+1}=V_{k+1}^2-V_k(V_{k+1}+V_k)=V_{k+1}V_{k-1}-V_k^2=-D_k$. Or $D_2=9-10=-1$ : $D_{2n}=-1$ et $D_{2n+1}=1$.
+**4/** $U_{2n+1}-U_{2n-1}=V_{2n+1}-V_{2n-1}=V_{2n}$. D’après $(R_1)$, son carré vaut $(U_{2n-1}+1)(U_{2n+1}+1)-1$, qu’on développe.
+**5/** $(R_4)$ : on ajoute $4U_{2n-1}U_{2n+1}$. $(R_5)$ : si $s$ est la somme et $p$ le produit, $s^2=5p+s$, donc $5p=s(s-1)$.
+= Problème 2, partie 3
+On note $a=U_{2n-1}$ et $b=U_{2n+1}$.
+**6/** $a$ divise $5ab=(a+b)(a+b-1)$. S’il est premier, il divise $a+b$ ou $a+b-1$, donc $b$ ou $b-1$.
+**7/ a)** $b=qa$ avec $q>1$, car $b>a$. On reporte : $5qa^2=(1+q)a[(1+q)a-1]$, soit $(q^2-3q+1)a=1+q$.
+**b)** $q=2$ donne $a=-3$ : impossible. $q=3$ donne $a=4$ ; $q=4$ donne $a=1$ ; pour $q\ge 5$, $a<1$. Donc $q=\mathbf{3}$ ou $q=\mathbf{4}$, et $a$ n’est **pas premier**.
+**8/ a)** $b=q'a+1$ : on reporte et on trouve $(q'^2-3q'+1)a=4-q'$.
+**b)** $q'=2$ donne $a=-2$ ; $q'=3$ donne $a=1$ ; pour $q'\ge 4$, $a\le 0$. Donc $q'=\mathbf{3}$ et $a=1$, qui n’est **pas premier**.
+**9/** **Non**, jamais.
+= Problème 2, partie 4
+On note $a=U_{2n}$ et $b=U_{2n+2}$.
+**10/** $V_{2n+1}=V_{2n+2}-V_{2n}$. D’après $(R_2)$, $(V_{2n+2}-V_{2n})^2=V_{2n}V_{2n+2}+1$ ; on ajoute $4V_{2n}V_{2n+2}$ : c’est $(R_8)$. Avec $s=a+b$ et $p=ab$ : $(s+2)^2=5(p+s+1)+1$, donc $5p=s^2-s-2=(s-2)(s+1)$.
+**11/** Si $a$ est premier, il divise $a+b-2$ ou $a+b+1$, donc $b-2$ ou $b+1$.
+**12/ a)** $b=qa+2$ : on reporte, $(q^2-3q+1)a=7-3q$.
+**b)** $q=2$ donne $a=-1$ ; pour $q\ge 3$, le membre de gauche est positif et celui de droite négatif. **Aucune** valeur.
+**13/ a)** $b=q'a-1$ : $(q'^2-3q'+1)a=3q'-2$.
+**b)** $q'=2$ donne $a=-4$ ; $q'=3$ donne $a=7$ ; $q'=4$ donne $a=2$ ; $q'=5$ donne $\frac{13}{11}$ ; ensuite $a<1$. Donc $q'=\mathbf{3}$ ou $q'=\mathbf{4}$.
+**c)** Les seuls termes premiers sont $U_2=\mathbf{2}$ et $U_4=\mathbf{7}$.

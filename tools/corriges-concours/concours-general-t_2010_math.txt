@@ -1,0 +1,48 @@
+# Concours général 2010, terminale — Mathématiques | 🏆
+= Problème 1, préliminaires
+**1)** On décompose $\vec{x}=x_1\vec{u}+x_2\vec{v}$ et $\vec{y}=y_1\vec{u}+y_2\vec{v}$. On développe $\vec{x}\cdot\Psi(\vec{y})-\Psi(\vec{x})\cdot\vec{y}$ : les termes en $\vec{u}\cdot\Psi(\vec{u})$ et $\vec{v}\cdot\Psi(\vec{v})$ s’annulent, et il reste $(x_1y_2-x_2y_1)[\vec{u}\cdot\Psi(\vec{v})-\Psi(\vec{u})\cdot\vec{v}]=0$.
+**2)** Soit $\vec{x}=\Psi(\vec{a})$ et $\vec{y}=\Psi(\vec{b})$ : $\Psi^{-1}(\vec{x})\cdot\vec{y}=\vec{a}\cdot\Psi(\vec{b})=\Psi(\vec{a})\cdot\vec{b}=\vec{x}\cdot\Psi^{-1}(\vec{y})$.
+**3)** Si $\lambda+\mu+\nu=0$, on remplace $\nu$ : $\lambda\overrightarrow{CA}+\mu\overrightarrow{CB}=\vec{0}$. $A,B,C$ ne sont pas alignés : $\lambda=\mu=0$, puis $\nu=0$. C’est contraire à l’hypothèse.
+= Problème 1, partie 1, question 1
+$f(z)=(z-a)(z-b)(z-c)$, donc $f'(a)=(a-b)(a-c)$.
+$(\overrightarrow{AB},\overrightarrow{AM})=(\overrightarrow{AN},\overrightarrow{AC})$ s’écrit $\arg\frac{m-a}{b-a}=\arg\frac{c-a}{n-a}$, c’est-à-dire :
+$\displaystyle\arg\frac{(m-a)(n-a)}{(b-a)(c-a)}=\arg\frac{Q(a)}{f'(a)}=0$
+- à $\pi$ près : $\frac{Q(a)}{f'(a)}=\alpha$ est un réel, non nul car $M$ et $N$ sont distincts de $A$ ;
+- à $2\pi$ près : $\alpha$ est strictement positif.
+Même calcul en $B$ et en $C$.
+= Problème 1, partie 1, questions 2 et 3
+**2) a)** $Q$ est de degré 2 et $f$ a trois racines simples : la décomposition existe. On multiplie par $z-a$ et on prend $z=a$ : $a'=\frac{Q(a)}{f'(a)}=\alpha$. De même, $b'=\beta$ et $c'=\gamma$. On compare les termes en $z^2$ : $\alpha+\beta+\gamma=1$.
+**b)** $Q(m)=Q(n)=0$ et $f(m)\neq 0$, $f(n)\neq 0$ : $R(m)=R(n)=0$.
+**c)** On prend le conjugué de la première égalité, avec $\frac{1}{\overline{m-a}}=\frac{m-a}{MA^2}$ :
+$\displaystyle\frac{\alpha}{MA^2}\overrightarrow{MA}+\frac{\beta}{MB^2}\overrightarrow{MB}+\frac{\gamma}{MC^2}\overrightarrow{MC}=\vec{0}$
+D’après le préliminaire 3, la somme $\sigma$ des coefficients n’est pas nulle : les coordonnées barycentriques de $M$ sont $\frac{\alpha}{\sigma MA^2}$, $\frac{\beta}{\sigma MB^2}$, $\frac{\gamma}{\sigma MC^2}$. De même pour $N$.
+Aucune n’est nulle : $M$ et $N$ ne sont sur aucun des côtés prolongés. Si $\alpha,\beta,\gamma>0$, elles sont positives : $M$ et $N$ sont intérieurs. Réciproquement, si $M$ est intérieur, $\alpha,\beta,\gamma$ ont le même signe ; leur somme vaut 1 : ils sont positifs.
+**3)** Le coefficient de $z^2$ est $\alpha+\beta+\gamma=1$ : $Q(z)=(z-m)(z-n)$. $Q(a)=\alpha(a-b)(a-c)=\alpha f'(a)\neq 0$, et de même pour $b$ et $c$. La question 1 s’applique.
+= Problème 1, partie 2, question 1
+**a)** $\Phi(M)-\Phi(P)=\overrightarrow{PM}\cdot(\overrightarrow{B'C'}+\overrightarrow{C'A'}+\overrightarrow{A'B'})=0$
+**b)** On prend $M=A$ : $\Phi=\overrightarrow{BA}\cdot\Psi(\overrightarrow{CA})+\overrightarrow{CA}\cdot\Psi(\overrightarrow{AB})$. Or $\overrightarrow{AB}\cdot\Psi(\overrightarrow{CA})=\Psi^*(\overrightarrow{AB})\cdot\overrightarrow{CA}$ : $\Phi=\overrightarrow{CA}\cdot(\Psi-\Psi^*)(\overrightarrow{AB})$.
+**c)** $O\in\delta_A$ donne $\overrightarrow{AO}\cdot\overrightarrow{B'C'}=0$, et de même pour les autres : $\Phi(O)=0$. Donc $\overrightarrow{CA}\cdot\Psi(\overrightarrow{AB})=\Psi(\overrightarrow{CA})\cdot\overrightarrow{AB}$. $(\overrightarrow{CA},\overrightarrow{AB})$ est une base : d’après le préliminaire 1, $\Psi$ est symétrique.
+**d)** Si $\Psi=\Psi^*$, $\Phi$ est nulle partout. $\delta_A$ et $\delta_B$ se coupent en un point $O$, car $(B'C')$ et $(C'A')$ ne sont pas parallèles. $\Phi(O)=0$ se réduit à $\overrightarrow{CO}\cdot\overrightarrow{A'B'}=0$ : $O\in\delta_C$.
+= Problème 1, partie 2, questions 2 et 3
+**2)** L’application qui envoie $A'B'C'$ sur $ABC$ est $f^{-1}$, d’endomorphisme $\Psi^{-1}$, symétrique d’après le préliminaire 2 : la relation est symétrique.
+$\overrightarrow{A'f(O)}\cdot\overrightarrow{BC}=\Psi(\overrightarrow{AO})\cdot\overrightarrow{BC}=\overrightarrow{AO}\cdot\Psi(\overrightarrow{BC})=\overrightarrow{AO}\cdot\overrightarrow{B'C'}=0$ : $f(O)\in\delta_{A'}$. De même pour les autres droites : $\mathbf{O'=f(O)}$.
+**3)** (Il faut lire : $A'$ milieu de $[BC]$.) $(B'C')//(BC)$ : $\delta_A$, $\delta_B$, $\delta_C$ sont les **hauteurs** de $ABC$, concourantes en l’orthocentre $H$. $\delta_{A'}$, $\delta_{B'}$, $\delta_{C'}$ sont les **médiatrices**, concourantes au centre $\Omega$ du cercle circonscrit.
+$\overrightarrow{GA'}=-\frac{1}{2}\overrightarrow{GA}$ : $f$ est l’**homothétie de centre $G$** (centre de gravité) et de rapport $-\frac{1}{2}$. Elle envoie $H$ sur $\Omega$ : $H$, $G$, $\Omega$ sont alignés (droite d’Euler).
+= Problème 2, partie I, questions 1 à 6
+**1)** $f(x)=f\left(\frac{x}{2}\right)^2\ge 0$
+**2)** $f(x)=f(x+0)=f(x)f(0)=0$. **3)** $f(0)=f(0)^2$ et $f(0)\neq 0$ : $f(0)=\mathbf{1}$.
+**4)** Par récurrence, $f(nx)=f(x)^n$. On remplace $x$ par $\frac{x}{n}$ : $f\left(\frac{x}{n}\right)=f(x)^{1/n}$.
+**5)** $f(q\,rx)=f(rx)^q$ et $f(q\,rx)=f(px)=f(x)^p$ : $f(rx)=f(x)^{p/q}=f(x)^r$.
+**6) a)** $x_n=\frac{\alpha}{2^n}$ : $f(x_n)^{2^n}=f(\alpha)=0$.
+**b)** Soit $x>0$. On choisit $n$ tel que $x_n\le x$ : $f(x)=f(x_n)f(x-x_n)=0$.
+= Problème 2, partie I, questions 7 à 9
+**7)** On pose $a=\ln f(1)$. D’après 5), $f(r)=e^{ar}$ pour tout rationnel $r>0$. Soit $x>0$ et $(r_n)$ une suite de rationnels qui tend vers $x$ en restant plus grande que $x$. $f$ est continue à droite : $f(x)=\lim e^{ar_n}=e^{ax}$.
+**8)** $f(x+h)=f(x)f(h)\to f(x)f(0)=f(x)$ quand $h\to 0^+$. D’après 7), $f$ est une fonction $x\mapsto e^{ax}$.
+**9) a)** Soit $x\in[0\,;B-A]$. $A+x\in[A\,;B]$ : $f(A)f(x)\le M$. $B-x\in[A\,;B]$ : $f(B)=f(B-x)f(x)\le Mf(x)$. (Ici, $f>0$.)
+**b)** $nx\in[0\,;B-A]$ et $f(nx)=f(x)^n$ : on applique a), puis on prend la racine $n$-ième. Quand $n\to+\infty$, les deux bornes tendent vers 1 : pour $x$ assez proche de 0, $f(x)$ est aussi proche de 1 que l’on veut. $f$ est continue à droite en 0, donc exponentielle.
+= Problème 2, partie II
+**1) a)** $F_X(x)=1-e^{-\lambda x}$ si $x\ge 0$, et 0 sinon.
+**b)** $P(X>x)=e^{-\lambda x}$ :
+$\displaystyle P(X>s+t\,/\,X>t)=\frac{e^{-\lambda(s+t)}}{e^{-\lambda t}}=e^{-\lambda s}=P(X>s)$
+**2) a)** $G_T(x)=P(T>x)$. L’absence de mémoire s’écrit $P(T>s+t)=P(T>s)\,P(T>t)$, soit $G_T(s+t)=G_T(s)G_T(t)$.
+**b)** $G_T$ ne s’annule pas (la probabilité conditionnelle doit avoir un sens) et elle est majorée par 1. D’après I 9), $G_T(x)=e^{ax}$. $G_T(x)\to 0$ en $+\infty$, donc $a<0$. On pose $\lambda=-a$ : $F_T(x)=1-e^{-\lambda x}$ pour $x\ge 0$. $F_T(0)=0$, donc $F_T$ est nulle avant 0 : $T$ suit la **loi exponentielle** de paramètre $\lambda$.

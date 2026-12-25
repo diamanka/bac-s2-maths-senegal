@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2007, terminale — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2007, terminale — Mathématiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2007_math.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Problème 1, questions 1 à 3</h2>
+<p><b>1/ a)</b> Si \(f(M)=f(M')\), \(d(M,M')\le 0\), donc \(M=M'\).</p>
+<p><b>b)</b> \(d(M,M')\le d(g(M),g(M'))\le d(f(g(M)),f(g(M')))\)</p>
+<p><b>c)</b> Si \(f^{-1}\) est aussi une expansion, on a les deux inégalités, donc l’égalité. La réciproque est immédiate.</p>
+<p><b>2/ a)</b> \(AB\le d(f(A),f(B))\le AB\), car \(f(A)\) et \(f(B)\) sont sur \([AB]\). L’égalité impose \(\{f(A),f(B)\}=\mathbf{\{A,B\}}\).</p>
+<p><b>b)</b> Si \(f(A)=B\), on compose avec la symétrie par rapport au milieu de \([AB]\). Soit alors \(M\in[AB]\) et \(M'=f(M)\) : \(AM\le AM'\) et \(BM\le BM'\), et les deux sommes valent \(AB\). Donc \(AM=AM'\) et \(M'=M\) : \(f=Id\).</p>
+<p><b>c)</b> \(\mathscr{E}(\mathscr{A},d)=\{Id\,;s\}\), où \(s\) est la symétrie par rapport au milieu.</p>
+<p><b>3/</b> \(UC\le d(U,f(C))\) : \(U\) est dans le demi-plan fermé des points plus proches de \(C\) que de \(f(C)\). \(V\) aussi. Un demi-plan est convexe : il contient \([UV]\).</p>
+</section>
+<section class="box"><h2>Problème 1, question 4 : l’ellipse</h2>
+<p>Un point \(M\) est dans \(\mathscr{A}\) si et seulement si \(MF+MF'\le 2a\).</p>
+<p><b>a)</b> \(MM'\le MF+FM'\) et \(MM'\le MF'+F'M'\). On additionne : \(2MM'\le 4a\). Il y a égalité si \(F\) et \(F'\) sont sur \([MM']\) et si \(M\), \(M'\) sont sur l’ellipse : \(\{M,M'\}=\{A,A'\}\) (avec \(F\neq F'\)).</p>
+<p><b>b)</b> Soit \(C'=f(C)\). D’après 3, \([AA']\), donc \(F\) et \(F'\), sont dans le demi-plan de \(C\) : \(FC\le FC'\) et \(F'C\le F'C'\). Or \(FC+F'C=2a\ge FC'+F'C'\). Il y a donc égalité partout : \(F\) et \(F'\) sont sur la médiatrice.</p>
+<p><b>c)</b> Soit \(C\) sur l’ellipse, différent de \(A\) et \(A'\), avec \(f(C)\neq C\). D’après b), \(f(C)\) est le symétrique de \(C\) par rapport à \((AA')\). Or 3 dit que \(B\) et \(B'\) sont plus près de \(C\) que de \(f(C)\) : c’est faux pour l’un des deux. Donc \(f(C)=C\).</p>
+<p>Soit \(M\) intérieur, avec \(f(M)\neq M\). D’après 3, toute l’ellipse serait dans le demi-plan de \(M\), donc tout \(\mathscr{A}\) aussi, y compris \(f(M)\) : impossible. Donc \(f=Id\).</p>
+<p><b>d)</b> D’après a), \(f\) conserve \(\{A,A'\}\). D’après b), \(f(B)\) et \(f(B')\) sont \(B\) ou \(B'\). En composant avec les symétries de l’ellipse, on se ramène à c). L’ensemble a <b>quatre éléments</b> : \(Id\), les symétries d’axes \((AA')\) et \((BB')\), et la symétrie de centre \(O\).</p>
+</section>
+<section class="box"><h2>Problème 1, questions 5 et 6</h2>
+<p><b>5/</b> Deux points à la distance \(2R\) sont diamétralement opposés : \(f\) conserve le cercle et les couples de points opposés. Soit \(M,N\) sur le cercle et \(N'\) l’opposé de \(N\). \(MN\le f(M)f(N)\) et \(MN'\le f(M)f(N')\) ; or \(MN^2+MN'^2=4R^2\) dans les deux cas : il y a égalité. \(f\) est donc une isométrie sur le cercle. On compose avec une isométrie du disque pour fixer le cercle point par point, et on conclut comme en 4. c.</p>
+<p>\(\mathscr{E}(\mathscr{A},d)\) est formé des <b>rotations de centre \(O\)</b> et des <b>symétries axiales dont l’axe passe par \(O\)</b>.</p>
+<p><b>6/ a)</b> Dans \(\Gamma\), \(\delta(M,M')=2\) si et seulement si \(M\) et \(M'\) sont sur deux côtés opposés du carré. \(g\) conserve cette distance, donc cette propriété.</p>
+<p>Pour un sommet, l’ensemble des points à la distance 2 est formé de deux côtés ; il contient trois points deux à deux à la distance 2 (les autres sommets). Pour un autre point du contour, c’est un seul côté : cela n’est pas possible. \(g\) envoie donc les sommets sur les sommets.</p>
+<p><b>b)</b> Si \(g(A)=A\), \(g\) conserve l’ensemble \([BC]\cup[CD]\) des points à la distance 2 de \(A\). Dans cet ensemble, il y a <b>deux</b> points à la distance \(\frac{1}{2}\) de \(C\), mais un seul à la distance \(\frac{1}{2}\) de \(B\) ou de \(D\). Donc \(g(C)=C\).</p>
+</section>
+<section class="box"><h2>Problème 2, partie 1</h2>
+<p><b>1/ a)</b> \(\alpha U_{n+2}+\beta V_{n+2}=(\alpha U_{n+1}+\beta V_{n+1})+(\alpha U_n+\beta V_n)\)</p>
+<p><b>b)</b> Par récurrence, chaque terme est fixé par les deux précédents.</p>
+<p><b>2/</b> Le système a pour déterminant \(V_0W_1-V_1W_0\). S’il était nul, \((V_0\,;V_1)\) et \((W_0\,;W_1)\) seraient proportionnels, et les suites aussi (1. b). Il y a donc une solution unique. \((\alpha V_n+\beta W_n)\) et \((U_n)\) ont les mêmes deux premiers termes : elles sont égales.</p>
+<p><b>3/ a)</b> \(r^2=r+1\) : \(r_1=\frac{1+\sqrt{5}}{2}\) et \(r_2=\frac{1-\sqrt{5}}{2}\).</p>
+<p><b>b)</b> Même premier terme et raisons différentes. <b>c)</b> \(U_n=\alpha r_1^n+\beta r_2^n\).</p>
+</section>
+<section class="box"><h2>Problème 2, partie 2</h2>
+<p>Premiers termes : 1, 2, 4, 7, 12, 20, 33.</p>
+<p><b>1/</b> Par récurrence, \(U_n&gt;0\), donc \(U_{n+2}-U_{n+1}=U_n+1&gt;0\).</p>
+<p><b>2/</b> \(V_{n+2}=U_{n+1}+U_n+2=V_{n+1}+V_n\), avec \(V_1=2\) et \(V_2=3\) :</p>
+<p>\(\displaystyle V_n=\frac{1}{\sqrt{5}}\left(r_1^{n+2}-r_2^{n+2}\right)\)</p>
+<p><b>3/</b> On pose \(D_k=V_k^2-V_{k-1}V_{k+1}\). \(D_{k+1}=V_{k+1}^2-V_k(V_{k+1}+V_k)=V_{k+1}V_{k-1}-V_k^2=-D_k\). Or \(D_2=9-10=-1\) : \(D_{2n}=-1\) et \(D_{2n+1}=1\).</p>
+<p><b>4/</b> \(U_{2n+1}-U_{2n-1}=V_{2n+1}-V_{2n-1}=V_{2n}\). D’après \((R_1)\), son carré vaut \((U_{2n-1}+1)(U_{2n+1}+1)-1\), qu’on développe.</p>
+<p><b>5/</b> \((R_4)\) : on ajoute \(4U_{2n-1}U_{2n+1}\). \((R_5)\) : si \(s\) est la somme et \(p\) le produit, \(s^2=5p+s\), donc \(5p=s(s-1)\).</p>
+</section>
+<section class="box"><h2>Problème 2, partie 3</h2>
+<p>On note \(a=U_{2n-1}\) et \(b=U_{2n+1}\).</p>
+<p><b>6/</b> \(a\) divise \(5ab=(a+b)(a+b-1)\). S’il est premier, il divise \(a+b\) ou \(a+b-1\), donc \(b\) ou \(b-1\).</p>
+<p><b>7/ a)</b> \(b=qa\) avec \(q&gt;1\), car \(b&gt;a\). On reporte : \(5qa^2=(1+q)a[(1+q)a-1]\), soit \((q^2-3q+1)a=1+q\).</p>
+<p><b>b)</b> \(q=2\) donne \(a=-3\) : impossible. \(q=3\) donne \(a=4\) ; \(q=4\) donne \(a=1\) ; pour \(q\ge 5\), \(a&lt;1\). Donc \(q=\mathbf{3}\) ou \(q=\mathbf{4}\), et \(a\) n’est <b>pas premier</b>.</p>
+<p><b>8/ a)</b> \(b=q'a+1\) : on reporte et on trouve \((q'^2-3q'+1)a=4-q'\).</p>
+<p><b>b)</b> \(q'=2\) donne \(a=-2\) ; \(q'=3\) donne \(a=1\) ; pour \(q'\ge 4\), \(a\le 0\). Donc \(q'=\mathbf{3}\) et \(a=1\), qui n’est <b>pas premier</b>.</p>
+<p><b>9/</b> <b>Non</b>, jamais.</p>
+</section>
+<section class="box"><h2>Problème 2, partie 4</h2>
+<p>On note \(a=U_{2n}\) et \(b=U_{2n+2}\).</p>
+<p><b>10/</b> \(V_{2n+1}=V_{2n+2}-V_{2n}\). D’après \((R_2)\), \((V_{2n+2}-V_{2n})^2=V_{2n}V_{2n+2}+1\) ; on ajoute \(4V_{2n}V_{2n+2}\) : c’est \((R_8)\). Avec \(s=a+b\) et \(p=ab\) : \((s+2)^2=5(p+s+1)+1\), donc \(5p=s^2-s-2=(s-2)(s+1)\).</p>
+<p><b>11/</b> Si \(a\) est premier, il divise \(a+b-2\) ou \(a+b+1\), donc \(b-2\) ou \(b+1\).</p>
+<p><b>12/ a)</b> \(b=qa+2\) : on reporte, \((q^2-3q+1)a=7-3q\).</p>
+<p><b>b)</b> \(q=2\) donne \(a=-1\) ; pour \(q\ge 3\), le membre de gauche est positif et celui de droite négatif. <b>Aucune</b> valeur.</p>
+<p><b>13/ a)</b> \(b=q'a-1\) : \((q'^2-3q'+1)a=3q'-2\).</p>
+<p><b>b)</b> \(q'=2\) donne \(a=-4\) ; \(q'=3\) donne \(a=7\) ; \(q'=4\) donne \(a=2\) ; \(q'=5\) donne \(\frac{13}{11}\) ; ensuite \(a&lt;1\). Donc \(q'=\mathbf{3}\) ou \(q'=\mathbf{4}\).</p>
+<p><b>c)</b> Les seuls termes premiers sont \(U_2=\mathbf{2}\) et \(U_4=\mathbf{7}\).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

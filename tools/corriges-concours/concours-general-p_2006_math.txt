@@ -1,0 +1,40 @@
+# Concours général 2006, première — Mathématiques | 🏆
+=piege Pourquoi ce second corrigé ?
+Le corrigé officiel existe, mais son fichier a perdu des symboles, surtout la lettre $\mu$. Celui-ci est **rédigé pour ce site**, avec toutes les formules.
+= Exercice 1 : le polynôme
+**1)** Le terme dominant de $P(x)P(x+2)$ est $a_n^2x^{2n}$ ; celui de $P(x^2)$ est $a_nx^{2n}$. Leur somme, $a_n(a_n+1)x^{2n}$, est non nulle si $a_n\neq-1$.
+**2) a)** On prend $x=a$ : $P(a^2)=-P(a)P(a+2)=0$. On recommence avec $a^2$ : $P(a^4)=0$. Par récurrence, $a^{2^k}$ est racine pour tout $k$.
+**b)** $a\neq 0$, car $P(0)=a_0\neq 0$. Si $|a|\neq 1$, les nombres $a^{2^k}$ sont tous différents : une infinité de racines.
+**c)** Un polynôme non nul de degré $n$ a au plus $n$ racines : donc $|a|=1$.
+**d)** On prend $x=a-2$ : $P(a-2)P(a)+P((a-2)^2)=0$, donc $P((a-2)^2)=0$.
+**e)** D’après c), $|a|=1$ et $(a-2)^2=1$. $a=-1$ donnerait $9$ : il reste $a=\mathbf{1}$.
+= Exercice 2, question 1
+**a)** Les triangles $ARQ$ et $ABC$ ont l’angle $\widehat{A}$ en commun : $\frac{\text{Aire}(ARQ)}{\text{Aire}(ABC)}=\frac{AR\times AQ}{AB\times AC}=\mu_3\nu_2$
+**b)** De même : $\mu_1\nu_3$ pour $BPR$ et $\mu_2\nu_1$ pour $CQP$. On les retranche de 1 : $r=1-\mu_3\nu_2-\mu_1\nu_3-\mu_2\nu_1$.
+**c)** $\overrightarrow{BP}+\overrightarrow{PC}=\overrightarrow{BC}$, donc $\mu_1+\nu_1=1$. De même pour les autres.
+**d)** On remplace $\nu_i$ par $1-\mu_i$. Les deux expressions donnent :
+$r=1-(\mu_1+\mu_2+\mu_3)+(\mu_1\mu_2+\mu_2\mu_3+\mu_3\mu_1)=\mu_1\mu_2\mu_3+\nu_1\nu_2\nu_3$
+= Exercice 2, questions 2 et 3
+**2) a)** Deux triangles de même hauteur ont des aires proportionnelles à leurs bases.
+|Rapport|Valeur|
+|$\frac{ABP}{APC}$ et $\frac{MBP}{MPC}$|$\frac{BP}{PC}=\frac{\mu_1}{\nu_1}$|
+|$\frac{AMB}{AMC}$ (par différence)|$\frac{\mu_1}{\nu_1}$|
+|$\frac{AMC}{CMB}$|$\frac{AR}{RB}=\frac{\mu_3}{\nu_3}$|
+|$\frac{BMC}{BMA}$|$\frac{CQ}{QA}=\frac{\mu_2}{\nu_2}$|
+**b)** Le produit des trois derniers rapports vaut 1 : $\mu_1\mu_2\mu_3=\nu_1\nu_2\nu_3$. (C’est le théorème de Ceva.)
+**3) a)** $\text{Aire}(PQR)=r\times\text{Aire}(ABC)$, et $r=S=\mu_1\mu_2\mu_3+\nu_1\nu_2\nu_3$.
+**b)** Les deux produits sont égaux à $\frac{S}{2}$. On les multiplie :
+$\displaystyle\frac{S^2}{4}=\mu_1\nu_1\times\mu_2\nu_2\times\mu_3\nu_3\le\left(\frac{1}{4}\right)^3$, car $\mu_i(1-\mu_i)\le\frac{1}{4}$. Donc $S\le\frac{1}{4}$.
+**c)** Il y a égalité si $\mu_i=\nu_i=\frac{1}{2}$ : $P,Q,R$ sont les **milieux** des côtés. Ce triangle est cévien, car les médianes sont concourantes. Son aire est le quart de celle de $ABC$.
+= Exercice 3, questions 1 et 2
+**1)** $2k=2k^2$ : $f=\mathbf{0}$ ou $f=\mathbf{1}$.
+**2)** $y=0$ : $2f(x)=2f(x)f(0)$ pour tout $x$, et $f$ n’est pas nulle : $f(0)=\mathbf{1}$. $x=0$ : $f(y)+f(-y)=2f(y)$ : $f$ est **paire**.
+= Exercice 3, questions 3 à 5
+**3) a)** $y=\alpha$ : $f(x+\alpha)+f(x-\alpha)=0$, soit $f(\alpha+x)=-f(\alpha-x)$ par parité : $I(\alpha\,;0)$ est centre de symétrie.
+**b)** On remplace $x$ par $x+\alpha$ : $f(x+2\alpha)=-f(x)$, donc $f(x+4\alpha)=f(x)$.
+**c) et d)** $f(4\alpha)=f(0)=1$, et de même $f(b)=f(0)=1$.
+**e)** $x=y=\frac{b}{2}$ : $f(b)+f(0)=2f\left(\frac{b}{2}\right)^2$, donc $f\left(\frac{b}{2}\right)=\pm 1$.
+$y=\frac{b}{2}$ : $f\left(x+\frac{b}{2}\right)+f\left(x-\frac{b}{2}\right)=2f(x)f\left(\frac{b}{2}\right)$, et les deux premiers termes sont égaux (période $b$). Si $f\left(\frac{b}{2}\right)=1$, $\frac{b}{2}$ serait une période : exclu. Donc $f\left(\frac{b}{2}\right)=-1$.
+$x=y=\frac{b}{4}$ : $-1+1=2f\left(\frac{b}{4}\right)^2$, donc $f\left(\frac{b}{4}\right)=0$.
+**4)** $f(0)=1>0$ et $f$ ne s’annule pas sur $[0\,;a[$. Si elle y prenait une valeur négative, elle s’annulerait avant $a$ : impossible.
+**5)** $x\mapsto\cos x$ et $x\mapsto\frac{e^x+e^{-x}}{2}$. (En première, on peut donner $\cos x$ et $\cos 2x$.)

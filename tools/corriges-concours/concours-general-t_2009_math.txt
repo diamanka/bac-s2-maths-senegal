@@ -1,0 +1,63 @@
+# Concours général 2009, terminale — Mathématiques | 🏆
+= Problème 1, questions 1 et 2
+**1)** $i+j+k=6$ : les six permutations de $(1\,;2\,;3)$ et le triplet $(2\,;2\,;2)$. Il y a **7 plans** :
+$A_2B_2C_2$ ; $A_1B_2C_3$ ; $A_1B_3C_2$ ; $A_2B_1C_3$ ; $A_2B_3C_1$ ; $A_3B_1C_2$ ; $A_3B_2C_1$.
+**2)** On prend un repère d’origine $O$, d’axes $(D)$, $(D')$, $(D'')$. La condition dit que $\frac{1}{\overline{OA_1}}$, $\frac{1}{\overline{OA_2}}$, $\frac{1}{\overline{OA_3}}$ sont en progression arithmétique. On les note $a-r$, $a$, $a+r$ ; de même $b-s$, $b$, $b+s$ et $c-t$, $c$, $c+t$. Les points sont distincts : $r$, $s$, $t$ ne sont pas nuls.
+Le plan qui coupe les axes aux points d’abscisses $\frac{1}{p}$, $\frac{1}{q}$, $\frac{1}{w}$ a pour équation $px+qy+wz=1$. On pose $E=ax+by+cz-1$ :
+|Plan|Équation|
+|$A_2B_2C_2$|$E=0$|
+|$A_1B_2C_3$|$E-rx+tz=0$|
+|$A_3B_2C_1$|$E+rx-tz=0$|
+|$A_1B_3C_2$|$E-rx+sy=0$|
+|$A_3B_1C_2$|$E+rx-sy=0$|
+|$A_2B_1C_3$|$E-sy+tz=0$|
+|$A_2B_3C_1$|$E+sy-tz=0$|
+= Problème 1, question 3
+On pose $u=rx-sy$ et $v=sy-tz$. Les équations sont $E+w=0$, avec $w\in\{0\,;\pm u\,;\pm v\,;\pm(u+v)\}$.
+Si trois plans se coupent en un point $I$, on obtient par différence deux relations entre $u$ et $v$. Exemple avec $E+u=0$, $E+v=0$, $E+u+v=0$ : $v=0$, $u=0$, puis $E=0$. Le calcul est le même pour tous les choix où ces deux relations sont indépendantes. En $I$, on a donc $E=u=v=0$, et $I$ est sur les **sept plans**.
+=piege Une exception
+Les trois plans $E=0$, $E+w=0$ et $E-w=0$ (par exemple $A_2B_2C_2$, $A_1B_2C_3$, $A_3B_2C_1$) ont toujours en commun la droite $E=w=0$. Un point pris au hasard sur cette droite n’est pas sur les autres plans. Il faut donc comprendre : trois plans qui ont **un seul** point commun.
+= Problème 2, parties A et B
+**A. 1) a)** $M_1$ et $M_2$ sont dans $Ep(f)$, qui est convexe : $[M_1M_2]\subset Ep(f)$.
+**b)** $M(\lambda x_1+(1-\lambda)x_2\,;\lambda f(x_1)+(1-\lambda)f(x_2))$ est sur le segment, donc dans $Ep(f)$ : son ordonnée est au moins $f(\lambda x_1+(1-\lambda)x_2)$.
+**2)** Tout point $M$ de $[M_1M_2]$ est un tel barycentre. $y=\lambda y_1+(1-\lambda)y_2\ge\lambda f(x_1)+(1-\lambda)f(x_2)\ge f(x)$ : $M\in Ep(f)$, qui est donc convexe.
+**B. 1)** Si $x=\lambda a+(1-\lambda)b$, alors $d(x)=\lambda f(a)+(1-\lambda)f(b)$ : c’est la même inégalité. La courbe est **sous ses cordes**.
+**2)** Récurrence sur $n$. On pose $\Lambda=\lambda_1+\cdots+\lambda_n=1-\lambda_{n+1}$, supposé non nul :
+$\displaystyle f\left(\Lambda\sum_{i\le n}\frac{\lambda_i}{\Lambda}x_i+\lambda_{n+1}x_{n+1}\right)\le\Lambda f\left(\sum_{i\le n}\frac{\lambda_i}{\Lambda}x_i\right)+\lambda_{n+1}f(x_{n+1})$
+et on applique l’hypothèse aux coefficients $\frac{\lambda_i}{\Lambda}$, de somme 1. (Inégalité de Jensen.)
+= Problème 2, partie C
+**1) a)** $\lambda=\frac{x_2-x}{x_2-x_1}$, qui est entre 0 et 1 ; $1-\lambda=\frac{x-x_1}{x_2-x_1}$.
+**b)** $f(x)\le\lambda f(x_1)+(1-\lambda)f(x_2)$ s’écrit de deux façons :
+$f(x)-f(x_1)\le(1-\lambda)[f(x_2)-f(x_1)]$ : on divise par $x-x_1$, c’est (1).
+$f(x_2)-f(x)\ge\lambda[f(x_2)-f(x_1)]$ : on divise par $x_2-x$, c’est (2).
+**c)** On choisit bien les trois points :
+- $a<t<t'$ : (1) avec $x_1=a$, $x=t$, $x_2=t'$ ;
+- $t<t'<a$ : (2) avec $x_1=t$, $x=t'$, $x_2=a$ ;
+- $t<a<t'$ : (1) puis (2) avec $x=a$.
+Dans tous les cas, $p_a(t)\le p_a(t')$ : $p_a$ est **croissante**.
+**3)** $p_{x_1}(x)\le p_{x_1}(x_2)$ : on multiplie par $x-x_1>0$. C’est l’inégalité de la corde (B 1) : $f$ est convexe.
+= Problème 2, parties D et E
+**D. 1)** $p=p_1$, croissante d’après C. **2)** $f$ n’est pas constante : il existe $a$ avec $f(a)\neq f(1)$. $f$ est croissante : le quotient $p(a)$ est positif, et non nul.
+**3)** $p(x)\ge p(a)$ et $x-1>0$ : $f(x)\ge(x-1)p(a)+f(1)\to+\infty$.
+**E. 1)** $p_a$ est croissante et tend vers $f'(a)$ en $a$ : elle est inférieure à $f'(a)$ avant, supérieure après.
+**2) a)** $p_{x_1}(x_2)=p_{x_2}(x_1)$ (même quotient). D’après 1), $f'(x_1)\le p_{x_1}(x_2)=p_{x_2}(x_1)\le f'(x_2)$ : $f'$ est croissante.
+**b)** $x_1<x<x_2$. Le théorème des accroissements finis donne $c_1$ et $c_2$, avec $c_1<x<c_2$ ; $f'(c_1)\le f'(c_2)$. L’inégalité des taux obtenue s’écrit $f(x)\le\lambda f(x_1)+(1-\lambda)f(x_2)$ : $f$ est convexe.
+**3) a)** $f'$ est croissante si et seulement si $f''\ge 0$. **b)** On applique a) à $-f$.
+**4) a)** Si $x>a$, $p_a(x)\ge f'(a)$ ; si $x<a$, $p_a(x)\le f'(a)$. Dans les deux cas, $f(x)\ge f(a)+(x-a)f'(a)$.
+**b)** On écrit l’inégalité en $a$ et en $b$, puis on additionne : $(b-a)(f'(b)-f'(a))\ge 0$. $f'$ est croissante, donc $f$ est convexe.
+= Problème 2, partie F, questions 1 à 3
+**1)** Sur $\left[0\,;\frac{\pi}{2}\right]$, $\sin''=-\sin\le 0$ : le sinus est concave. Sa courbe est au-dessus de la corde $y=\frac{2x}{\pi}$ et sous sa tangente en 0, $y=x$.
+L’exponentielle est convexe : $e^{x/2}=e^{(x+0)/2}\le\frac{e^x+e^0}{2}$, donc $e^x\ge 2e^{x/2}-1$.
+**2)** La dérivée seconde, $n(n+1)x^{n-1}$, est positive. La courbe est au-dessus de sa tangente en 1 : $x^{n+1}\ge 1+(n+1)(x-1)$.
+**3) a)** $\ln''(x)=-\frac{1}{x^2}<0$ : $\ln$ est concave. Jensen, avec tous les coefficients égaux à $\frac{1}{n}$, donne l’inégalité, qui s’écrit $\ln g\le\ln a$ : $g\le a$. On l’applique aux nombres $\frac{1}{x_i}$ : $\frac{1}{g}\le\frac{1}{h}$, donc $h\le g$.
+**b)** $x^n-1=(x-1)(1+x+\cdots+x^{n-1})$. La moyenne arithmétique de ces $n$ termes dépasse leur moyenne géométrique, $x^{(n-1)/2}$ :
+$x^n-1\ge n(x-1)x^{\frac{n-1}{2}}=n\left(x^{\frac{n+1}{2}}-x^{\frac{n-1}{2}}\right)$
+= Problème 2, partie F, questions 4 à 7
+**4)** $g(f(\lambda x_1+\mu x_2))\le g(\lambda f(x_1)+\mu f(x_2))\le\lambda g(f(x_1))+\mu g(f(x_2))$ : on utilise d’abord que $g$ est croissante, puis convexe.
+**5)** $f=\exp\circ(\ln\circ f)$, et l’exponentielle est convexe et croissante.
+**6) a)** Soit $M$ un majorant. Pour $x>a$ : $p_a(x)\le\frac{M-f(a)}{x-a}\to 0$. Pour $t<a$ : $p_a(t)=\frac{f(a)-f(t)}{a-t}\ge\frac{f(a)-M}{a-t}\to 0$ quand $t\to-\infty$. $p_a$ est croissante, donc $p_a(x)\ge 0$ à la limite : les deux donnent $\lim_{+\infty}p_a=0$. $p_a$ est croissante et de limite nulle : $p_a(x)\le 0$, donc $f(x)\le f(a)$. $f$ est décroissante.
+**b)** $g$ est convexe et majorée : elle est décroissante, donc $f$ est croissante.
+**c)** $f$ est croissante et décroissante : elle est **constante**. Sur $]0\,;+\infty[$, $x\mapsto-\ln(1+x)$ est convexe et majorée par 0, mais n’est pas constante.
+**7) a)** $p_1$ est croissante : en $+\infty$, elle a une limite réelle ou tend vers $+\infty$. Comme $\frac{x-1}{x}\to 1$ et $\frac{f(1)}{x}\to 0$, $\frac{f(x)}{x}$ a la même limite.
+**b)** $\displaystyle p_x(t)=\frac{\frac{f(t)}{t}-\frac{f(x)}{t}}{1-\frac{x}{t}}\to\ell$
+$p_x$ est croissante : $p_x(y)\le\ell$, donc $f(y)-f(x)\le\ell(y-x)$, soit $h(y)\le h(x)$ : $h$ est **décroissante**.

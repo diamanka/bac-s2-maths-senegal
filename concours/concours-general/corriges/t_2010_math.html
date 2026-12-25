@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2010, terminale — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2010, terminale — Mathématiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2010_math.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Problème 1, préliminaires</h2>
+<p><b>1)</b> On décompose \(\vec{x}=x_1\vec{u}+x_2\vec{v}\) et \(\vec{y}=y_1\vec{u}+y_2\vec{v}\). On développe \(\vec{x}\cdot\Psi(\vec{y})-\Psi(\vec{x})\cdot\vec{y}\) : les termes en \(\vec{u}\cdot\Psi(\vec{u})\) et \(\vec{v}\cdot\Psi(\vec{v})\) s’annulent, et il reste \((x_1y_2-x_2y_1)[\vec{u}\cdot\Psi(\vec{v})-\Psi(\vec{u})\cdot\vec{v}]=0\).</p>
+<p><b>2)</b> Soit \(\vec{x}=\Psi(\vec{a})\) et \(\vec{y}=\Psi(\vec{b})\) : \(\Psi^{-1}(\vec{x})\cdot\vec{y}=\vec{a}\cdot\Psi(\vec{b})=\Psi(\vec{a})\cdot\vec{b}=\vec{x}\cdot\Psi^{-1}(\vec{y})\).</p>
+<p><b>3)</b> Si \(\lambda+\mu+\nu=0\), on remplace \(\nu\) : \(\lambda\overrightarrow{CA}+\mu\overrightarrow{CB}=\vec{0}\). \(A,B,C\) ne sont pas alignés : \(\lambda=\mu=0\), puis \(\nu=0\). C’est contraire à l’hypothèse.</p>
+</section>
+<section class="box"><h2>Problème 1, partie 1, question 1</h2>
+<p>\(f(z)=(z-a)(z-b)(z-c)\), donc \(f'(a)=(a-b)(a-c)\).</p>
+<p>\((\overrightarrow{AB},\overrightarrow{AM})=(\overrightarrow{AN},\overrightarrow{AC})\) s’écrit \(\arg\frac{m-a}{b-a}=\arg\frac{c-a}{n-a}\), c’est-à-dire :</p>
+<p>\(\displaystyle\arg\frac{(m-a)(n-a)}{(b-a)(c-a)}=\arg\frac{Q(a)}{f'(a)}=0\)</p>
+<ul>
+<li>à \(\pi\) près : \(\frac{Q(a)}{f'(a)}=\alpha\) est un réel, non nul car \(M\) et \(N\) sont distincts de \(A\) ;</li>
+<li>à \(2\pi\) près : \(\alpha\) est strictement positif.</li>
+</ul>
+<p>Même calcul en \(B\) et en \(C\).</p>
+</section>
+<section class="box"><h2>Problème 1, partie 1, questions 2 et 3</h2>
+<p><b>2) a)</b> \(Q\) est de degré 2 et \(f\) a trois racines simples : la décomposition existe. On multiplie par \(z-a\) et on prend \(z=a\) : \(a'=\frac{Q(a)}{f'(a)}=\alpha\). De même, \(b'=\beta\) et \(c'=\gamma\). On compare les termes en \(z^2\) : \(\alpha+\beta+\gamma=1\).</p>
+<p><b>b)</b> \(Q(m)=Q(n)=0\) et \(f(m)\neq 0\), \(f(n)\neq 0\) : \(R(m)=R(n)=0\).</p>
+<p><b>c)</b> On prend le conjugué de la première égalité, avec \(\frac{1}{\overline{m-a}}=\frac{m-a}{MA^2}\) :</p>
+<p>\(\displaystyle\frac{\alpha}{MA^2}\overrightarrow{MA}+\frac{\beta}{MB^2}\overrightarrow{MB}+\frac{\gamma}{MC^2}\overrightarrow{MC}=\vec{0}\)</p>
+<p>D’après le préliminaire 3, la somme \(\sigma\) des coefficients n’est pas nulle : les coordonnées barycentriques de \(M\) sont \(\frac{\alpha}{\sigma MA^2}\), \(\frac{\beta}{\sigma MB^2}\), \(\frac{\gamma}{\sigma MC^2}\). De même pour \(N\).</p>
+<p>Aucune n’est nulle : \(M\) et \(N\) ne sont sur aucun des côtés prolongés. Si \(\alpha,\beta,\gamma&gt;0\), elles sont positives : \(M\) et \(N\) sont intérieurs. Réciproquement, si \(M\) est intérieur, \(\alpha,\beta,\gamma\) ont le même signe ; leur somme vaut 1 : ils sont positifs.</p>
+<p><b>3)</b> Le coefficient de \(z^2\) est \(\alpha+\beta+\gamma=1\) : \(Q(z)=(z-m)(z-n)\). \(Q(a)=\alpha(a-b)(a-c)=\alpha f'(a)\neq 0\), et de même pour \(b\) et \(c\). La question 1 s’applique.</p>
+</section>
+<section class="box"><h2>Problème 1, partie 2, question 1</h2>
+<p><b>a)</b> \(\Phi(M)-\Phi(P)=\overrightarrow{PM}\cdot(\overrightarrow{B'C'}+\overrightarrow{C'A'}+\overrightarrow{A'B'})=0\)</p>
+<p><b>b)</b> On prend \(M=A\) : \(\Phi=\overrightarrow{BA}\cdot\Psi(\overrightarrow{CA})+\overrightarrow{CA}\cdot\Psi(\overrightarrow{AB})\). Or \(\overrightarrow{AB}\cdot\Psi(\overrightarrow{CA})=\Psi^*(\overrightarrow{AB})\cdot\overrightarrow{CA}\) : \(\Phi=\overrightarrow{CA}\cdot(\Psi-\Psi^*)(\overrightarrow{AB})\).</p>
+<p><b>c)</b> \(O\in\delta_A\) donne \(\overrightarrow{AO}\cdot\overrightarrow{B'C'}=0\), et de même pour les autres : \(\Phi(O)=0\). Donc \(\overrightarrow{CA}\cdot\Psi(\overrightarrow{AB})=\Psi(\overrightarrow{CA})\cdot\overrightarrow{AB}\). \((\overrightarrow{CA},\overrightarrow{AB})\) est une base : d’après le préliminaire 1, \(\Psi\) est symétrique.</p>
+<p><b>d)</b> Si \(\Psi=\Psi^*\), \(\Phi\) est nulle partout. \(\delta_A\) et \(\delta_B\) se coupent en un point \(O\), car \((B'C')\) et \((C'A')\) ne sont pas parallèles. \(\Phi(O)=0\) se réduit à \(\overrightarrow{CO}\cdot\overrightarrow{A'B'}=0\) : \(O\in\delta_C\).</p>
+</section>
+<section class="box"><h2>Problème 1, partie 2, questions 2 et 3</h2>
+<p><b>2)</b> L’application qui envoie \(A'B'C'\) sur \(ABC\) est \(f^{-1}\), d’endomorphisme \(\Psi^{-1}\), symétrique d’après le préliminaire 2 : la relation est symétrique.</p>
+<p>\(\overrightarrow{A'f(O)}\cdot\overrightarrow{BC}=\Psi(\overrightarrow{AO})\cdot\overrightarrow{BC}=\overrightarrow{AO}\cdot\Psi(\overrightarrow{BC})=\overrightarrow{AO}\cdot\overrightarrow{B'C'}=0\) : \(f(O)\in\delta_{A'}\). De même pour les autres droites : \(\mathbf{O'=f(O)}\).</p>
+<p><b>3)</b> (Il faut lire : \(A'\) milieu de \([BC]\).) \((B'C')//(BC)\) : \(\delta_A\), \(\delta_B\), \(\delta_C\) sont les <b>hauteurs</b> de \(ABC\), concourantes en l’orthocentre \(H\). \(\delta_{A'}\), \(\delta_{B'}\), \(\delta_{C'}\) sont les <b>médiatrices</b>, concourantes au centre \(\Omega\) du cercle circonscrit.</p>
+<p>\(\overrightarrow{GA'}=-\frac{1}{2}\overrightarrow{GA}\) : \(f\) est l’<b>homothétie de centre \(G\)</b> (centre de gravité) et de rapport \(-\frac{1}{2}\). Elle envoie \(H\) sur \(\Omega\) : \(H\), \(G\), \(\Omega\) sont alignés (droite d’Euler).</p>
+</section>
+<section class="box"><h2>Problème 2, partie I, questions 1 à 6</h2>
+<p><b>1)</b> \(f(x)=f\left(\frac{x}{2}\right)^2\ge 0\)</p>
+<p><b>2)</b> \(f(x)=f(x+0)=f(x)f(0)=0\). <b>3)</b> \(f(0)=f(0)^2\) et \(f(0)\neq 0\) : \(f(0)=\mathbf{1}\).</p>
+<p><b>4)</b> Par récurrence, \(f(nx)=f(x)^n\). On remplace \(x\) par \(\frac{x}{n}\) : \(f\left(\frac{x}{n}\right)=f(x)^{1/n}\).</p>
+<p><b>5)</b> \(f(q\,rx)=f(rx)^q\) et \(f(q\,rx)=f(px)=f(x)^p\) : \(f(rx)=f(x)^{p/q}=f(x)^r\).</p>
+<p><b>6) a)</b> \(x_n=\frac{\alpha}{2^n}\) : \(f(x_n)^{2^n}=f(\alpha)=0\).</p>
+<p><b>b)</b> Soit \(x&gt;0\). On choisit \(n\) tel que \(x_n\le x\) : \(f(x)=f(x_n)f(x-x_n)=0\).</p>
+</section>
+<section class="box"><h2>Problème 2, partie I, questions 7 à 9</h2>
+<p><b>7)</b> On pose \(a=\ln f(1)\). D’après 5), \(f(r)=e^{ar}\) pour tout rationnel \(r&gt;0\). Soit \(x&gt;0\) et \((r_n)\) une suite de rationnels qui tend vers \(x\) en restant plus grande que \(x\). \(f\) est continue à droite : \(f(x)=\lim e^{ar_n}=e^{ax}\).</p>
+<p><b>8)</b> \(f(x+h)=f(x)f(h)\to f(x)f(0)=f(x)\) quand \(h\to 0^+\). D’après 7), \(f\) est une fonction \(x\mapsto e^{ax}\).</p>
+<p><b>9) a)</b> Soit \(x\in[0\,;B-A]\). \(A+x\in[A\,;B]\) : \(f(A)f(x)\le M\). \(B-x\in[A\,;B]\) : \(f(B)=f(B-x)f(x)\le Mf(x)\). (Ici, \(f&gt;0\).)</p>
+<p><b>b)</b> \(nx\in[0\,;B-A]\) et \(f(nx)=f(x)^n\) : on applique a), puis on prend la racine \(n\)-ième. Quand \(n\to+\infty\), les deux bornes tendent vers 1 : pour \(x\) assez proche de 0, \(f(x)\) est aussi proche de 1 que l’on veut. \(f\) est continue à droite en 0, donc exponentielle.</p>
+</section>
+<section class="box"><h2>Problème 2, partie II</h2>
+<p><b>1) a)</b> \(F_X(x)=1-e^{-\lambda x}\) si \(x\ge 0\), et 0 sinon.</p>
+<p><b>b)</b> \(P(X&gt;x)=e^{-\lambda x}\) :</p>
+<p>\(\displaystyle P(X&gt;s+t\,/\,X&gt;t)=\frac{e^{-\lambda(s+t)}}{e^{-\lambda t}}=e^{-\lambda s}=P(X&gt;s)\)</p>
+<p><b>2) a)</b> \(G_T(x)=P(T&gt;x)\). L’absence de mémoire s’écrit \(P(T&gt;s+t)=P(T&gt;s)\,P(T&gt;t)\), soit \(G_T(s+t)=G_T(s)G_T(t)\).</p>
+<p><b>b)</b> \(G_T\) ne s’annule pas (la probabilité conditionnelle doit avoir un sens) et elle est majorée par 1. D’après I 9), \(G_T(x)=e^{ax}\). \(G_T(x)\to 0\) en \(+\infty\), donc \(a&lt;0\). On pose \(\lambda=-a\) : \(F_T(x)=1-e^{-\lambda x}\) pour \(x\ge 0\). \(F_T(0)=0\), donc \(F_T\) est nulle avant 0 : \(T\) suit la <b>loi exponentielle</b> de paramètre \(\lambda\).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
