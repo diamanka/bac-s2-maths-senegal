@@ -707,8 +707,8 @@ def panneaux_revision(slug):
     if not faits:
         return None
     # Même présentation que lycee/premiere/ : cartes colorées numérotées ; fins de dégradé plus foncées pour la lisibilité.
-    teintes = [('#1b5fc4', '#2f7fdc'), ('#1a7440', '#2a9256'), ('#0f7a66', '#1f9480'),
-               ('#7d3c98', '#a05cbb'), ('#b34700', '#cf6a12'), ('#5b3f9e', '#7f62c4')]
+    teintes = [('#1b5fc4', '#2367c3'), ('#1a7440', '#217945'), ('#0f7a66', '#137767'),
+               ('#7d3c98', '#8e4ba9'), ('#b34700', '#ad500a'), ('#5b3f9e', '#7658b7')]
 
     def cartes(ancre, texte):
         r = ''
@@ -720,7 +720,7 @@ def panneaux_revision(slug):
                 r += (f'<li><a class="fiche" href="../../../{c["href"]}{ancre}" style="--c1:{c1};--c2:{c2}">'
                       f'<span class="deco" aria-hidden="true">{c["icone"]}</span>{dedans}</a></li>')
             else:
-                r += f'<li><div class="fiche" style="--c1:#5b6785;--c2:#77829d">{dedans}</div></li>'
+                r += f'<li><div class="fiche" style="--c1:#5b6785;--c2:#5f6b85">{dedans}</div></li>'
         return f'<ul class="cards-fiches">{r}</ul>'
 
     def intro(badge, titre, texte):
