@@ -1,0 +1,92 @@
+# Concours général 2008, terminale — Sciences physiques | 🏆
+=piege Ce que le sujet a mal imprimé
+- Les exposants ont disparu : lire $\Psi''+k^2\Psi=0$, $E=n^2E_1$, $E_0=mc^2$.
+- **V-3-2-3** : il manque $E_c$ au dénominateur de $\lambda$ ; la bonne formule est donnée plus bas.
+- **II-2-3-4** : dans le tableau, $V_2<V_1$ : la charge est **négative**.
+= Partie I : le texte
+**I-1** Du pôle − vers le pôle + à l’extérieur du générateur : sens inverse du courant.
+**I-2** Préparer des corps (dichlore, soude, aluminium), recouvrir un objet d’un métal (nickelage, dorure), purifier le cuivre.
+**I-3** Elle ne se fait pas toute seule : c’est le sens inverse de la réaction spontanée. Le générateur fournit l’énergie nécessaire.
+**I-4** Il montre des détails bien plus fins (environ 2 nm au lieu de 0,2 µm), car la longueur d’onde des électrons est bien plus courte que celle de la lumière.
+= Partie II : Millikan, sans champ
+**II-1** Par **frottement** (dans la buse). Autres modes : par contact, par influence.
+**II-2-1** $\eta=\frac{F}{6\pi rV}$ : en Pa.s, ou kg.m$^{-1}$.s$^{-1}$. (C’est la viscosité de l’air.)
+**II-2-2-1** Poids et frottement : $\displaystyle m\frac{dV}{dt}=mg-6\pi\eta rV$
+**II-2-2-2** $\frac{dV}{dt}=\frac{V_1}{\tau}e^{-t/\tau}$. On reporte : l’équation est vérifiée si $6\pi\eta rV_1=mg$ et $\frac{mV_1}{\tau}=6\pi\eta rV_1$. Et $V(0)=0$.
+**II-2-2-3** $\tau=\frac{m}{6\pi\eta r}$ et $m=\frac{4}{3}\pi r^3\mu$ : $\tau=\frac{2\mu r^2}{9\eta}$. C’est la **constante de temps** : à $t=\tau$, la vitesse atteint 63 % de $V_1$ ; après $5\tau$, 99 %.
+**II-2-2-4** $\tau=\frac{2\times 890\times 10^{-12}}{9\times 1,8.10^{-5}}=1,1.10^{-5}$ s. $10^{-3}$ s représente $90\,\tau$ : la vitesse limite est atteinte depuis longtemps.
+= Partie II : Millikan, avec champ
+**II-2-3-1** Les mesures donnent $V_2<V_1$ : la force électrique retient la goutte, vers le haut, alors que $\vec{E}$ est vers le bas. $q$ est **négative**.
+**II-2-3-2** $m\frac{dV}{dt}=mg+qE-6\pi\eta rV$ ; à la limite : $V_2=\frac{mg+qE}{6\pi\eta r}$.
+**II-2-3-3** $V_2-V_1=\frac{qE}{6\pi\eta r}$, d’où $q=\frac{6\pi\eta r(V_2-V_1)}{E}$.
+**II-2-3-4** $\frac{6\pi\eta r}{E}=4,89.10^{-15}$ SI.
+|$V_2$ (m/s)|$q$ (C)|$q/e$|
+|$1,92.10^{-4}$|$-1,61.10^{-19}$|$-1$|
+|$1,59.10^{-4}$|$-3,22.10^{-19}$|$-2$|
+|$1,27.10^{-4}$|$-4,79.10^{-19}$|$-3$|
+|$0,94.10^{-4}$|$-6,40.10^{-19}$|$-4$|
+|$0,61.10^{-4}$|$-8,01.10^{-19}$|$-5$|
+|$0,29.10^{-4}$|$-9,58.10^{-19}$|$-6$|
+Toutes les charges sont des multiples entiers de $1,6.10^{-19}$ C : la charge électrique est **quantifiée**.
+= Partie III-1 : conduction dans un métal
+**III-1-1** $N=p\,l\,s$
+**III-1-2** Les électrons vont en sens **inverse** du courant.
+svg:<svg viewBox="0 0 360 170" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M60 40L60 130L300 130L300 40L60 40" stroke="currentColor" stroke-width="2" fill="none" /><rect x="140" y="26" width="80" height="28" fill="#1e8449" fill-opacity=".3" stroke="#1e8449"/><text x="150" y="45" fill="currentColor">métal</text><rect x="36" y="70" width="48" height="26" fill="none" stroke="currentColor" stroke-width="0"/><path d="M250 130L195 130" stroke="#c0392b" stroke-width="2" fill="none" /><path d="M190 130L198 126L198 134Z" fill="#c0392b"/><path d="M110 40L125 40" stroke="#c0392b" stroke-width="2" fill="none" /><path d="M130 40L122 44L122 36Z" fill="#c0392b"/><circle cx="160" cy="34" r="2.6" fill="#1b5fc1"/><circle cx="178" cy="50" r="2.6" fill="#1b5fc1"/><circle cx="196" cy="34" r="2.6" fill="#1b5fc1"/><circle cx="212" cy="48" r="2.6" fill="#1b5fc1"/><path d="M214 66L155 66" stroke="#1b5fc1" stroke-width="2" fill="none" /><path d="M150 66L158 62L158 70Z" fill="#1b5fc1"/><text x="222" y="70" fill="#1b5fc1">électrons</text><text x="100" y="30" fill="#c0392b">I</text><text x="200" y="122" fill="#c0392b">I</text><circle cx="60" cy="85" r="15" fill="#fff" stroke="currentColor" stroke-width="2"/><text x="55" y="90" fill="#111">G</text><text x="30" y="68" fill="currentColor">+</text><text x="30" y="110" fill="currentColor">−</text></svg>
+**III-1-3** $t=\frac{l}{V}$ **III-1-4** $q=Ne=pls\,e$ ; pour $l=1$ m, $q=p\,s\,e$ (en C).
+**III-1-5** $I=\frac{q}{t}=p\,s\,e\,V$ : $V=\frac{12}{6.10^{28}\times 10^{-6}\times 1,6.10^{-19}}=\mathbf{1,25.10^{-3}}$ m/s.
+**III-1-6** $\sigma=-pe$, donc $\vec{j}$ est opposé à $\vec{V}$, dans le sens du courant. Son flux à travers $s$ vaut $j\,s=peVs=I$.
+**III-1-7** Même intensité : $sV=s'V'$, donc $V'=\frac{0,5}{0,8}=\mathbf{0,625}$ mm/s.
+|Fil|m/s|km/h|
+|$s=1$ mm$^2$|$5,0.10^{-4}$|$1,8.10^{-3}$|
+|$s'=0,8$ mm$^2$|$6,25.10^{-4}$|$2,25.10^{-3}$|
+**III-1-8** Les porteurs sont déjà présents partout dans le circuit. À la fermeture, le champ électrique s’établit à une vitesse proche de celle de la lumière et les met en mouvement presque tous en même temps.
+= Partie III-2 : électrolytes
+**III-2-1** Une substance dont la solution (ou le liquide fondu) conduit le courant grâce à ses ions.
+**III-2-2-1 et III-2-2-3**
+svg:<svg viewBox="0 0 340 190" xmlns="http://www.w3.org/2000/svg" style="max-width:340px;width:100%;height:auto" font-size="13" fill="currentColor"><rect x="90" y="70" width="160" height="100" fill="#1b5fc1" fill-opacity=".12" stroke="#1b5fc1"/><path d="M125 30L125 150" stroke="currentColor" stroke-width="6" fill="none" /><path d="M215 30L215 150" stroke="currentColor" stroke-width="6" fill="none" /><path d="M125 30L60 30L60 14L280 14L280 30L215 30" stroke="currentColor" stroke-width="1.5" fill="none" /><circle cx="140" cy="14" r="10" fill="#fff" stroke="currentColor"/><text x="136" y="18" fill="#111" font-size="11">G</text><rect x="215" y="8" width="36" height="13" fill="#fff" stroke="currentColor"/><path d="M200 95L150 95" stroke="#1e8449" stroke-width="2" fill="none" /><path d="M145 95L153 91L153 99Z" fill="#1e8449"/><path d="M145 130L195 130" stroke="#c0392b" stroke-width="2" fill="none" /><path d="M200 130L192 134L192 126Z" fill="#c0392b"/><text x="158" y="88" fill="#1e8449">Cl⁻</text><text x="158" y="148" fill="#c0392b">Sn²⁺</text><text x="62" y="60" fill="currentColor">anode +</text><text x="228" y="60" fill="currentColor">cathode −</text><text x="258" y="18" fill="currentColor">R</text></svg>
+**III-2-2-2** Le résistor limite l’intensité : il protège le générateur et le circuit.
+**III-2-3** Les ions Cl$^-$ vont à l’anode et s’y oxydent : $2\,Cl^-\rightarrow Cl_2+2\,e^-$. Les ions Sn$^{2+}$ vont à la cathode et s’y réduisent : $Sn^{2+}+2\,e^-\rightarrow Sn$.
+**III-2-4** Anode : $2\,Cl^-\rightarrow Cl_2+2\,e^-$. Cathode : $2\,H_2O+2\,e^-\rightarrow H_2+2\,HO^-$. Les ions Na$^+$ traversent le diaphragme et forment la soude avec HO$^-$. Bilan : $2\,NaCl+2\,H_2O\rightarrow Cl_2+H_2+2\,NaOH$.
+= Partie III-3 : courant alternatif
+**III-3-1** $\displaystyle\ddot{x}+\omega_0^2x=-\frac{eE_0}{m}\cos\omega t$
+**III-3-2** En continu, les électrons avancent tous dans un même sens, à vitesse moyenne constante. Ici, ils **oscillent** autour de leur position d’équilibre, sans avancer. On reporte $x=x_0\cos\omega t$ :
+$\displaystyle x_0=\frac{-eE_0}{m(\omega_0^2-\omega^2)}$
+**III-3-3** $\displaystyle V=\dot{x}=\frac{eE_0\,\omega}{m(\omega_0^2-\omega^2)}\sin\omega t$
+= Partie IV-1 : déviation magnétique
+**IV.1.1** $\vec{F}=-e\vec{V}\wedge\vec{B}$ doit être suivant $+\vec{j}$. Or $\vec{i}\wedge\vec{k}=-\vec{j}$ : $\vec{B}$ est suivant $+\vec{k}$, vers le lecteur.
+**IV.1.2** Des plans perpendiculaires à $\vec{k}$, c’est-à-dire **parallèles au plan de la figure**, de part et d’autre du faisceau.
+**IV.1.3** $\vec{F}$ est perpendiculaire à $\vec{B}$ : pas d’accélération suivant $\vec{k}$, le mouvement reste dans le plan $(A,\vec{i},\vec{j})$. $\vec{F}$ est perpendiculaire à $\vec{V}$ : la valeur de $V$ est constante. Alors $\frac{mV^2}{R}=eVB$ donne un rayon constant : arc de cercle.
+**IV.1.4** $R=\frac{mV}{eB}$
+**IV.1.5** Le prolongement du trajet final passe à peu près par le centre de (R) : $Y=D\tan\alpha\approx D\alpha$, et $\alpha\approx\sin\alpha=\frac{L}{R}$ : $\displaystyle Y=\frac{eBLD}{mV}$
+**IV.1.6** $R=3,8$ cm : $Y=\mathbf{10,5}$ cm. (Ici $\frac{L}{R}=0,53$ : l’angle n’est pas vraiment petit, le résultat est approché.)
+**IV.1.7** $\mathbf{2.10^7}$ m/s : la force magnétique ne travaille pas.
+= Partie IV-2 : déviation électrique
+**IV.2.1** À la sortie : $\tan\alpha=\frac{eUL}{mdV^2}$ et $Y=D\tan\alpha$. On égale à $\frac{eBLD}{mV}$ : $U=BVd=\mathbf{1\,200}$ V.
+**IV.2.2** Le dispositif **1** (magnétique) : pas de haute tension, pas de plaques que le faisceau risque de toucher, et la vitesse des électrons ne change pas.
+= Partie IV-3 à IV-5 : le téléviseur
+**IV.3.1** Le champ dévie perpendiculairement à lui-même : $\vec{B}_1$ (déviation horizontale) est **vertical**, suivant $\vec{j}$ ; $\vec{B}_2$ (déviation verticale) est **horizontal**, suivant $\vec{k}$.
+**IV.3.2.1** 625 lignes, donc 624 intervalles : $\frac{420}{624}\approx\mathbf{0,67}$ mm.
+**IV.3.2.2** $\frac{1}{25\times 625}=\mathbf{6,4.10^{-5}}$ s.
+**IV.3.2.3** La déviation est proportionnelle au champ : $|X_0|=10,5\times\frac{9,95}{3}=35$ cm et $Y_0=10,5\times\frac{5,97}{3}=21$ cm. $\vec{B}_1$ étant suivant $-\vec{j}$, la force est suivant $+\vec{k}$, à gauche pour celui qui regarde l’écran :
+$\mathbf{X_0=-35}$ cm et $\mathbf{Y_0=+21}$ cm. C’est le coin **en haut à gauche**, début de la première ligne.
+**IV.4** $B_2$ est constant : le spot reste sur la première ligne ($Y=21$ cm). $B_1$ croît régulièrement : il va de gauche à droite à vitesse constante, 70 cm en 64 µs, soit $1,1.10^4$ m/s. À $t=T$, il revient d’un coup à gauche, et recommence.
+**IV.5** Il faut descendre de 0,67 mm : $Y=209,3$ mm. $B_2=5,97.10^{-3}\times\frac{209,3}{210}=\mathbf{5,95.10^{-3}}$ T.
+= Partie V-1 : électron dans un puits
+**V-1-1** $p=\frac{h}{\lambda}$ : $E=\frac{h^2}{2m\lambda^2}$
+**V-1-2** $\Psi''=-k^2(A\sin kx+B\cos kx)=-k^2\Psi$ : vérifié.
+**V-1-3** $\Psi(0)=B=0$ : $\Psi=A\sin\frac{2\pi x}{\lambda}$.
+**V-1-4** $\Psi(a)=0$ : $\frac{2\pi a}{\lambda}=n\pi$, donc $\lambda=\frac{2a}{n}$ et $E=\frac{n^2h^2}{8ma^2}$. Avec $h=2\pi\hbar$ : $E=n^2E_1$, $E_1=\frac{\pi^2\hbar^2}{2ma^2}$. $E_1=1,5.10^{-18}$ J $=\mathbf{9,4}$ eV.
+**V-1-5** $\Delta E=4E_1-E_1=3E_1=\mathbf{28}$ eV.
+= Partie V-2 : diffraction des électrons
+**V-2-1** Le trajet (II) est plus long de $KA_2+A_2K'$ ($A_2$ : atome du plan 2). Dans chaque triangle rectangle, d’hypoténuse $d$, ce côté vaut $d\sin\theta$ : $\delta=2d\sin\theta$.
+**V-2-2** $\lambda=2d\sin\theta=2\times 0,91\times\sin 76°=\mathbf{1,77}$ Å.
+**V-2-3-1** $p=\sqrt{2mE_c}=3,74.10^{-24}$ kg.m/s : $\lambda=\frac{h}{p}=\mathbf{1,77}$ Å.
+**V-2-3-2** Les deux valeurs sont égales : l’expérience **confirme** la relation de De Broglie. Les électrons se comportent aussi comme une onde.
+= Partie V-3 : microscope électronique
+**V-3-1** Longueur d’onde moyenne : $\mathbf{0,6}$ µm. **V-3-2-1** $E_c=eU=40$ keV.
+**V-3-2-2** $E_c=(\gamma-1)E_0$ donne $\gamma=1+\frac{E_c}{E_0}$. Et $\frac{v}{c}=\frac{\sqrt{\gamma^2-1}}{\gamma}=\frac{\sqrt{E_c^2+2E_cE_0}}{E_c+E_0}$.
+**V-3-2-3** $pc=\sqrt{E^2-E_0^2}=\sqrt{E_c^2+2E_cE_0}$ et $\lambda=\frac{hc}{pc}$ :
+$\displaystyle\lambda=\frac{hc}{E_c\sqrt{1+\frac{2E_0}{E_c}}}$
+$pc=2,06.10^5$ eV : $\lambda=\mathbf{6,0.10^{-12}}$ m.
+**V-3-3** $P_s=6.10^{-12}$ m, en théorie.
+**V-3-4** $\sin u\approx 10^{-3}$ : $P_s=\mathbf{6.10^{-9}}$ m, soit 6 nm. Gain : $\frac{0,6.10^{-6}}{6.10^{-9}}=\mathbf{100}$. Le microscope optique suffit pour les cellules ; le microscope électronique est nécessaire pour les virus et les détails des cellules.
