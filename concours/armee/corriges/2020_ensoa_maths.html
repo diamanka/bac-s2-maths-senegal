@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Armée, ENSOA 2020 — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🪖</div><h1>Armée, ENSOA 2020 — Mathématiques</h1><p>Corrigé rédigé, non officiel · Armée : sous-officiers</p></header>
+<main>
+<a class="back" href="../">← Armée : sous-officiers</a> <a class="back" href="../sujets/2020_ensoa_maths.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1</h2>
+<p><b>1-a)</b> \(f(2)=4a-24+b=1\) donne \(4a+b=25\). \(f(3)=9a-36+b=9\) donne \(9a+b=45\).</p>
+<p>Par différence : \(5a=20\), donc \(a=\mathbf{4}\) et \(b=25-16=\mathbf{9}\).</p>
+<p><b>b)</b> \(f(x)=4x^2-12x+9=(2x-3)^2\)</p>
+<p><b>2-a)</b> \(g(x)=\sqrt{(2x-3)^2}=|2x-3|\) :</p>
+<div class="tbl"><table>
+<tr><th>Intervalle</th><th>\(g(x)\)</th></tr>
+<tr><td>\(x\ge\frac{3}{2}\)</td><td>\(2x-3\)</td></tr>
+<tr><td>\(x\le\frac{3}{2}\)</td><td>\(-2x+3\)</td></tr>
+</table></div>
+<p>\(g\) est affine sur chaque intervalle : elle est <b>affine par intervalles</b>.</p>
+<p><b>b)</b> \(|2x-3|=5\) : \(2x-3=5\) ou \(2x-3=-5\). Les antécédents de 5 sont \(\mathbf{4}\) et \(\mathbf{-1}\).</p>
+<p><b>c)</b> \(g(0)=|-3|=\mathbf{3}\)</p>
+<p><b>d)</b></p>
+<div class="fig"><svg viewBox="0 0 312 318" xmlns="http://www.w3.org/2000/svg" style="max-width:312px;width:100%;height:auto" font-size="13" fill="currentColor"><g stroke="currentColor" stroke-opacity=".15"><path d="M30 303V15"/><path d="M66 303V15"/><path d="M102 303V15"/><path d="M138 303V15"/><path d="M174 303V15"/><path d="M210 303V15"/><path d="M246 303V15"/><path d="M282 303V15"/><path d="M30 303H282"/><path d="M30 267H282"/><path d="M30 231H282"/><path d="M30 195H282"/><path d="M30 159H282"/><path d="M30 123H282"/><path d="M30 87H282"/><path d="M30 51H282"/><path d="M30 15H282"/></g><g stroke="currentColor" stroke-width="1.6" fill="none"><path d="M30 267H282M102 303V15"/></g><text x="134" y="282">1</text><text x="90" y="235">1</text><text x="89" y="282">O</text><path d="M30.0 15.0L30.6 16.3L31.3 17.5L31.9 18.8L32.5 20.0L33.1 21.3L33.8 22.6L34.4 23.8L35.0 25.1L35.7 26.3L36.3 27.6L36.9 28.9L37.6 30.1L38.2 31.4L38.8 32.6L39.5 33.9L40.1 35.2L40.7 36.4L41.3 37.7L42.0 38.9L42.6 40.2L43.2 41.5L43.9 42.7L44.5 44.0L45.1 45.2L45.8 46.5L46.4 47.8L47.0 49.0L47.6 50.3L48.3 51.5L48.9 52.8L49.5 54.1L50.2 55.3L50.8 56.6L51.4 57.8L52.0 59.1L52.7 60.4L53.3 61.6L53.9 62.9L54.6 64.1L55.2 65.4L55.8 66.7L56.5 67.9L57.1 69.2L57.7 70.4L58.4 71.7L59.0 73.0L59.6 74.2L60.2 75.5L60.9 76.7L61.5 78.0L62.1 79.3L62.8 80.5L63.4 81.8L64.0 83.0L64.7 84.3L65.3 85.6L65.9 86.8L66.5 88.1L67.2 89.3L67.8 90.6L68.4 91.9L69.1 93.1L69.7 94.4L70.3 95.6L70.9 96.9L71.6 98.2L72.2 99.4L72.8 100.7L73.5 101.9L74.1 103.2L74.7 104.5L75.4 105.7L76.0 107.0L76.6 108.2L77.2 109.5L77.9 110.8L78.5 112.0L79.1 113.3L79.8 114.5L80.4 115.8L81.0 117.1L81.7 118.3L82.3 119.6L82.9 120.8L83.6 122.1L84.2 123.4L84.8 124.6L85.4 125.9L86.1 127.1L86.7 128.4L87.3 129.7L88.0 130.9L88.6 132.2L89.2 133.4L89.8 134.7L90.5 136.0L91.1 137.2L91.7 138.5L92.4 139.7L93.0 141.0L93.6 142.3L94.3 143.5L94.9 144.8L95.5 146.0L96.1 147.3L96.8 148.6L97.4 149.8L98.0 151.1L98.7 152.3L99.3 153.6L99.9 154.9L100.6 156.1L101.2 157.4L101.8 158.6L102.5 159.9L103.1 161.2L103.7 162.4L104.3 163.7L105.0 164.9L105.6 166.2L106.2 167.5L106.9 168.7L107.5 170.0L108.1 171.2L108.8 172.5L109.4 173.8L110.0 175.0L110.6 176.3L111.3 177.5L111.9 178.8L112.5 180.1L113.2 181.3L113.8 182.6L114.4 183.8L115.0 185.1L115.7 186.4L116.3 187.6L116.9 188.9L117.6 190.1L118.2 191.4L118.8 192.7L119.5 193.9L120.1 195.2L120.7 196.4L121.4 197.7L122.0 199.0L122.6 200.2L123.2 201.5L123.9 202.7L124.5 204.0L125.1 205.3L125.8 206.5L126.4 207.8L127.0 209.0L127.6 210.3L128.3 211.6L128.9 212.8L129.5 214.1L130.2 215.3L130.8 216.6L131.4 217.9L132.1 219.1L132.7 220.4L133.3 221.6L133.9 222.9L134.6 224.2L135.2 225.4L135.8 226.7L136.5 227.9L137.1 229.2L137.7 230.5L138.4 231.7L139.0 233.0L139.6 234.2L140.2 235.5L140.9 236.8L141.5 238.0L142.1 239.3L142.8 240.5L143.4 241.8L144.0 243.1L144.7 244.3L145.3 245.6L145.9 246.8L146.6 248.1L147.2 249.4L147.8 250.6L148.4 251.9L149.1 253.1L149.7 254.4L150.3 255.7L151.0 256.9L151.6 258.2L152.2 259.4L152.9 260.7L153.5 262.0L154.1 263.2L154.7 264.5L155.4 265.7L156.0 267.0L156.6 265.7L157.3 264.5L157.9 263.2L158.5 262.0L159.2 260.7L159.8 259.4L160.4 258.2L161.0 256.9L161.7 255.7L162.3 254.4L162.9 253.1L163.6 251.9L164.2 250.6L164.8 249.4L165.5 248.1L166.1 246.8L166.7 245.6L167.3 244.3L168.0 243.1L168.6 241.8L169.2 240.5L169.9 239.3L170.5 238.0L171.1 236.8L171.8 235.5L172.4 234.2L173.0 233.0L173.6 231.7L174.3 230.5L174.9 229.2L175.5 227.9L176.2 226.7L176.8 225.4L177.4 224.2L178.0 222.9L178.7 221.6L179.3 220.4L179.9 219.1L180.6 217.9L181.2 216.6L181.8 215.3L182.5 214.1L183.1 212.8L183.7 211.6L184.3 210.3L185.0 209.0L185.6 207.8L186.2 206.5L186.9 205.3L187.5 204.0L188.1 202.7L188.8 201.5L189.4 200.2L190.0 199.0L190.7 197.7L191.3 196.4L191.9 195.2L192.5 193.9L193.2 192.7L193.8 191.4L194.4 190.1L195.1 188.9L195.7 187.6L196.3 186.4L197.0 185.1L197.6 183.8L198.2 182.6L198.8 181.3L199.5 180.1L200.1 178.8L200.7 177.5L201.4 176.3L202.0 175.0L202.6 173.8L203.2 172.5L203.9 171.2L204.5 170.0L205.1 168.7L205.8 167.5L206.4 166.2L207.0 164.9L207.7 163.7L208.3 162.4L208.9 161.2L209.5 159.9L210.2 158.6L210.8 157.4L211.4 156.1L212.1 154.9L212.7 153.6L213.3 152.3L214.0 151.1L214.6 149.8L215.2 148.6L215.8 147.3L216.5 146.0L217.1 144.8L217.7 143.5L218.4 142.3L219.0 141.0L219.6 139.7L220.3 138.5L220.9 137.2L221.5 136.0L222.2 134.7L222.8 133.4L223.4 132.2L224.0 130.9L224.7 129.7L225.3 128.4L225.9 127.1L226.6 125.9L227.2 124.6L227.8 123.4L228.5 122.1L229.1 120.8L229.7 119.6L230.3 118.3L231.0 117.1L231.6 115.8L232.2 114.5L232.9 113.3L233.5 112.0L234.1 110.8L234.8 109.5L235.4 108.2L236.0 107.0L236.6 105.7L237.3 104.5L237.9 103.2L238.5 101.9L239.2 100.7L239.8 99.4L240.4 98.2L241.0 96.9L241.7 95.6L242.3 94.4L242.9 93.1L243.6 91.9L244.2 90.6L244.8 89.3L245.5 88.1L246.1 86.8L246.7 85.6L247.3 84.3L248.0 83.0L248.6 81.8L249.2 80.5L249.9 79.3L250.5 78.0L251.1 76.7L251.8 75.5L252.4 74.2L253.0 73.0L253.7 71.7L254.3 70.4L254.9 69.2L255.5 67.9L256.2 66.7L256.8 65.4L257.4 64.1L258.1 62.9L258.7 61.6L259.3 60.4L260.0 59.1L260.6 57.8L261.2 56.6L261.8 55.3L262.5 54.1L263.1 52.8L263.7 51.5L264.4 50.3L265.0 49.0L265.6 47.8L266.2 46.5L266.9 45.2L267.5 44.0L268.1 42.7L268.8 41.5L269.4 40.2L270.0 38.9L270.7 37.7L271.3 36.4L271.9 35.2L272.5 33.9L273.2 32.6L273.8 31.4L274.4 30.1L275.1 28.9L275.7 27.6L276.3 26.3L277.0 25.1L277.6 23.8L278.2 22.6L278.9 21.3L279.5 20.0L280.1 18.8L280.7 17.5L281.4 16.3L282.0 15.0" fill="none" stroke="#1b5fc1" stroke-width="2.4"/><path d="M66 267L66 87" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6 4" fill="none"/><path d="M246 267L246 87" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6 4" fill="none"/><path d="M66 87L246 87" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6 4" fill="none"/><text x="250" y="91" fill="#c0392b">5</text></svg>
+</div>
+</section>
+<section class="box"><h2>Exercice 2</h2>
+<p><b>1)</b> \(m+n=\frac{6}{2}=\mathbf{3}\) ; \(m\times n=\frac{9-5}{4}=\mathbf{1}\) ; \(\frac{1}{m}+\frac{1}{n}=\frac{m+n}{mn}=\mathbf{3}\).</p>
+<p><b>2-a)</b> \(p=9-6\sqrt{5}+5=14-6\sqrt{5}\)</p>
+<p><b>b)</b> \(\sqrt{14-6\sqrt{5}}=\sqrt{(3-\sqrt{5})^2}=|3-\sqrt{5}|=3-\sqrt{5}\), car \(3&gt;\sqrt{5}\).</p>
+<p>\(\displaystyle q=\frac{3-\sqrt{5}}{\sqrt{5}-3}=-1\), qui est bien un entier relatif.</p>
+</section>
+<section class="box"><h2>Exercice 3</h2>
+<p><b>1)</b> \(\cos 60°=\frac{BC}{AB}\), donc \(AB=\frac{3}{0{,}5}=\mathbf{6}\) cm.</p>
+<p>\(AC=\sqrt{36-9}=\sqrt{27}=3\sqrt{3}\approx\mathbf{5{,}2}\) cm.</p>
+<p><b>2)</b> \(AI=\frac{2}{5}\times 3\sqrt{3}=\frac{6\sqrt{3}}{5}\approx 2{,}1\) cm.</p>
+<div class="fig"><svg viewBox="0 0 400 275" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M88 240L360 240" stroke="currentColor" stroke-width="2"/><path d="M88 240L190 63" stroke="currentColor" stroke-width="2"/><path d="M190 63L190 240" stroke="currentColor" stroke-width="2"/><path d="M190 63L360 240" stroke="currentColor" stroke-width="2"/><path d="M190 134L149 134" stroke="currentColor" stroke-width="2"/><path d="M190 240L278 155" stroke="#1e8449" stroke-width="2"/><path d="M190 134L225 100" stroke="#1e8449" stroke-width="2"/><path d="M149 134L225 100" stroke="#c0392b" stroke-width="2"/><path d="M88 240L278 155" stroke="#c0392b" stroke-width="2"/><text x="186" y="56" fill="currentColor">A</text><text x="74" y="254" fill="currentColor">B</text><text x="186" y="258" fill="currentColor">C</text><text x="366" y="254" fill="currentColor">E</text><text x="195" y="148" fill="currentColor">I</text><text x="134" y="136" fill="currentColor">N</text><text x="285" y="153" fill="currentColor">H</text><text x="232" y="98" fill="currentColor">J</text></svg>
+</div>
+<p><b>3)</b> \((IN)\parallel(CB)\) : d’après Thalès, \(\frac{AI}{AC}=\frac{AN}{AB}=\frac{IN}{CB}=\frac{2}{5}\).</p>
+<p>\(IN=\frac{2}{5}\times 3=\mathbf{1{,}2}\) cm et \(AN=\frac{2}{5}\times 6=\mathbf{2{,}4}\) cm.</p>
+<p><b>4)</b> \(CE=8-3=5\) cm. Le triangle \(ACE\) est rectangle en \(C\) :</p>
+<p>\(AE=\sqrt{27+25}=\sqrt{52}=2\sqrt{13}\approx\mathbf{7{,}2}\) cm.</p>
+<p><b>5-a)</b> \((CH)\) et \((IJ)\) sont perpendiculaires à \((AE)\) : elles sont parallèles. Dans le triangle \(ACH\), Thalès donne \(\frac{AJ}{AH}=\frac{AI}{AC}=\frac{2}{5}\).</p>
+<p><b>b)</b> \(\frac{AN}{AB}=\frac{2}{5}=\frac{AJ}{AH}\), et les points sont dans le même ordre. D’après la réciproque de Thalès, \((NJ)\parallel(BH)\).</p>
+</section>
+<section class="box"><h2>Exercice 4</h2>
+<p><b>1)</b> \(\pi r^2=20{,}25\pi\), donc \(r=4{,}5\) cm. \(k=\frac{r}{R}=\frac{4{,}5}{6}=\frac{3}{4}\).</p>
+<p><b>2)</b> \(SO'=\frac{3}{4}SO\), donc \(OO'=SO-\frac{3}{4}SO=\frac{1}{4}SO\). \(SO=4\times 5{,}4=\mathbf{21{,}6}\) cm.</p>
+<p><b>3-a)</b> Cône initial : \(\frac{\pi\times 36\times 21{,}6}{3}=259{,}2\pi\approx\mathbf{814{,}3}\) cm³.</p>
+<p>Cône réduit : \(259{,}2\pi\times\left(\frac{3}{4}\right)^3=109{,}35\pi\approx\mathbf{343{,}5}\) cm³.</p>
+<p><b>b)</b> Tronc : \(259{,}2\pi-109{,}35\pi=149{,}85\pi\approx\mathbf{470{,}8}\) cm³.</p>
+</section>
+<section class="box piege"><h2>La racine d’un carré</h2>
+<p>\(\sqrt{a^2}=|a|\), et non \(a\). C’est ce qui fait apparaître la valeur absolue dans les exercices 1 et 2.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
