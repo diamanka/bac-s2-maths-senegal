@@ -2404,6 +2404,10 @@ def main():
         write(p, h.replace('</head>', tags + '</head>', 1))
     print(f'{len(sujets_transcrits)} transcriptions en format document (registre + découverte automatique).')
     # Même point d’installation et même nom, quelle que soit la page ouverte.
+    # Versionner les ressources partagées par empreinte de contenu : la PWA et
+    # le cache HTTP peuvent sinon servir une ancienne navigation ou un ancien CSS.
+    versions_nav = {a: a + "?v=" + hashlib.sha256(Path(a).read_bytes()).hexdigest()[:12]
+                    for a in ("site-nav.css", "site-nav.js", "mobile-fix.css")}
     for p in sorted(Path('.').glob('**/*.html')):
         if any(part.startswith('.') for part in p.parts): continue
         # Les fragments de cours BFEM alimentent le générateur ; seuls les documents
@@ -2412,6 +2416,13 @@ def main():
             continue
         h=read(p)
         if re.search(r'\bhttp-equiv=["\']refresh["\']',h,re.I): continue
+        ancien_h = h
+        entete, sep, corps = h.partition("</head>")
+        if sep:
+            for a, version in versions_nav.items():
+                motif = r'(\b(?:href|src)\s*=\s*["\'](?:(?:\.\.?/)*|/bac-s2-maths-senegal/))' + re.escape(a) + r'(?:\?v=[^"\'&#]*)?(?=["\'])'
+                entete = re.sub(motif, lambda m: m[1]+version, entete, flags=re.I)
+            h = entete + sep + corps
         tags=''
         if not re.search(r'<link\b[^>]*\brel=["\']manifest["\']',h,re.I):
             tags+=f'<link rel="manifest" href="{url(p,"manifest.json")}">'
@@ -2429,15 +2440,16 @@ def main():
                     desc = f'{titre}. Annales du bac sénégalais : sujets et corrigés en ligne, Annales Bac Sénégal.'
                     tags += f'<meta name="description" content="{escape(desc[:200], quote=True)}">'
         if 'mobile-fix.css' not in h and 'name="viewport"' in h and not re.search(r'name=["\']robots["\'][^>]*noindex',h,re.I):
-            tags+=f'<link rel="stylesheet" href="{url(p,"mobile-fix.css?v=2")}">'
+            tags+=f'<link rel="stylesheet" href="{url(p,versions_nav["mobile-fix.css"])}">'
         # Harmonisation avec la page d'accueil (Grok, 25/12/2026) : barre des niveaux commune
         # (site-nav.css / site-nav.js) sur les pages internes qui ne la chargent pas encore.
         # Le script complète ou insère la barre côté navigateur ; aucun contenu n'est réécrit ici.
         if 'site-nav.js' not in h and 'location.replace' not in h and '<html' in h.lower():
-            tags+=(f'<link rel="stylesheet" href="{url(p,"site-nav.css?v=877")}">' if 'site-nav.css' not in h else '')+f'<script defer src="{url(p,"site-nav.js?v=877")}"></script>'
+            tags+=(f'<link rel="stylesheet" href="{url(p,versions_nav["site-nav.css"])}">' if 'site-nav.css' not in h else '')+f'<script defer src="{url(p,versions_nav["site-nav.js"])}"></script>'
         if tags:
             h,n=re.subn(r'<meta\s+charset=[^>]+>',lambda m:m[0]+tags,h,count=1,flags=re.I)
             assert n, f'En-tête sans jeu de caractères : {p}'
+        if h != ancien_h:
             write(p,h)
     # Les sources archivées restent disponibles au générateur, sans être
     # exposées aux lecteurs. Les anciennes adresses continuent de fonctionner.
