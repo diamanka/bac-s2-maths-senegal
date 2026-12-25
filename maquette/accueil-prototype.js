@@ -405,4 +405,298 @@
   function renderAvenirFallback() {
     /* Le bloc statique déjà présent dans la page reste visible. */
   }
+
+  /* Statistiques : catalogues HTML régénérés à chaque déploiement Pages. */
+  function statsText(el) {
+    return (el && el.textContent ? el.textContent : "").replace(/\s+/g, " ").trim();
+  }
+  function statsFmt(n) {
+    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "\u202f");
+  }
+  function statsPct(part, whole) {
+    if (!whole) return "—";
+    return (Math.round((1000 * part) / whole) / 10).toFixed(1).replace(".", ",") + " %";
+  }
+  function statsSections(doc) {
+    return Array.prototype.slice.call(doc.querySelectorAll("section[id]"));
+  }
+  function statsSerieMatiere(id) {
+    var series = ["s4-s5", "t1-t2", "s1a", "s2a", "s1", "s2", "s3", "s4", "s5", "l1", "l2", "la", "lar", "steg", "stidd", "f6"];
+    for (var i = 0; i < series.length; i++) {
+      if (id.indexOf(series[i] + "-") === 0) return { serie: series[i], matiere: id.slice(series[i].length + 1) };
+    }
+    return { serie: "", matiere: id };
+  }
+  function statsCards(section) {
+    return Array.prototype.filter.call(section.querySelectorAll("details"), function (d) {
+      return /\bann-card\b/.test(d.className || "");
+    });
+  }
+  function statsLinks(card) {
+    return Array.prototype.map.call(card.querySelectorAll("a"), function (a) { return statsText(a).toLowerCase(); });
+  }
+  function statsStatus(card) {
+    var ok = card.querySelector(".ann-ok");
+    var summary = card.querySelector("summary");
+    return (statsText(ok) || statsText(summary)).toLowerCase();
+  }
+  function statsIsSubject(card) {
+    var status = statsStatus(card);
+    if (status.indexOf("pas de sujet") !== -1) return false;
+    var links = statsLinks(card);
+    var hasSujet = links.some(function (x) { return x.indexOf("sujet") === 0; });
+    return !!statsText(card.querySelector(".ann-ok")) || hasSujet || status.indexOf("sujet seul") !== -1 || status.indexOf("pdf à retrouver") !== -1;
+  }
+  function statsHasCorrection(card) {
+    if (card.querySelector(".ann-correction")) return true;
+    if (statsStatus(card).indexOf("corrigé") !== -1) return true;
+    return statsLinks(card).some(function (x) { return x.indexOf("corrigé") !== -1; });
+  }
+  function statsGroup(card) {
+    var g = card.getAttribute("data-g") || "";
+    var metas = Array.prototype.map.call(card.querySelectorAll(".ann-meta"), statsText).join(" | ").toLowerCase();
+    var remp = metas.indexOf("remplacement") !== -1 || g === "3" || g === "4";
+    if (remp) return "remp";
+    if (g === "1") return "g1";
+    return "autre";
+  }
+
+  function statsNormHref(href, year) {
+    try {
+      var abs = new URL(href, "https://diamanka.github.io/bac-s2-maths-senegal/annees/" + year + "/");
+      return abs.pathname + (abs.search || "");
+    } catch (e) {
+      return href || "";
+    }
+  }
+  function statsAnchors(card) {
+    return Array.prototype.map.call(card.querySelectorAll("a[href]"), function (a) {
+      return { label: statsText(a).toLowerCase(), href: a.getAttribute("href") || "" };
+    });
+  }
+  function statsSubjectId(card, year, matiere, group) {
+    var pdfs = [];
+    var readers = [];
+    statsAnchors(card).forEach(function (a) {
+      if (a.label.indexOf("sujet") !== 0) return;
+      var n = statsNormHref(a.href, year);
+      if (/\.pdf$/i.test(n.split("?")[0])) pdfs.push(n);
+      else readers.push(n);
+    });
+    if (pdfs.length) return "pdf:" + pdfs[0];
+    var corr = card.querySelector(".ann-correction");
+    var imgs = Array.prototype.filter.call(card.querySelectorAll("[data-images]"), function (el) {
+      return !corr || !corr.contains(el);
+    });
+    if (imgs.length) return "img:" + (imgs[0].getAttribute("data-images") || "");
+    if (readers.length) return "reader:" + readers[0];
+    return "nofile:" + year + ":" + matiere + ":" + group;
+  }
+  function statsCorrId(card, year, matiere, group) {
+    var pdfs = [];
+    var pages = [];
+    statsAnchors(card).forEach(function (a) {
+      if (a.label.indexOf("figure") !== -1) return;
+      var n = statsNormHref(a.href, year);
+      var corrLabel = a.label.indexOf("corrig") !== -1;
+      var corrPath = n.indexOf("/corrections/") !== -1 || /corrig/i.test(n);
+      if (!corrLabel && !corrPath) return;
+      if (/\.pdf$/i.test(n.split("?")[0])) pdfs.push(n);
+      else if (/\.html?/i.test(n.split("?")[0]) && n.indexOf("sujets.html") === -1) pages.push(n);
+    });
+    if (pdfs.length) return "pdf:" + pdfs[0];
+    if (pages.length) return "html:" + pages[0];
+    var corr = card.querySelector(".ann-correction");
+    if (corr) {
+      var img = corr.querySelector("[data-images]");
+      if (img) return "img:" + (img.getAttribute("data-images") || "");
+    }
+    return "nocorr:" + year + ":" + matiere + ":" + group;
+  }
+
+  function statsEmpty() {
+    return { sujets: 0, sujetsCorriges: 0, corriges: 0 };
+  }
+  function statsAdd(bucket, subject, correction) {
+    if (subject) bucket.sujets += 1;
+    if (correction) bucket.corriges += 1;
+    if (subject && correction) bucket.sujetsCorriges += 1;
+  }
+  function statsParseDoc(text) {
+    return new DOMParser().parseFromString(text, "text/html");
+  }
+  async function statsFetch(path) {
+    var res = await fetch(hrefFor(path), { credentials: "omit" });
+    if (!res.ok) throw new Error(path + " " + res.status);
+    return res.text();
+  }
+  function statsLinksFrom(doc, prefix) {
+    var seen = {};
+    var out = [];
+    Array.prototype.forEach.call(doc.querySelectorAll("a[href]"), function (a) {
+      var href = a.getAttribute("href") || "";
+      var abs;
+      try { abs = new URL(href, "https://diamanka.github.io/bac-s2-maths-senegal/" + prefix); } catch (e) { return; }
+      var path = abs.pathname.replace(/^\/bac-s2-maths-senegal\//, "");
+      if (path.indexOf(prefix) !== 0) return;
+      var rest = path.slice(prefix.length).replace(/\/$/, "");
+      if (!rest || rest.indexOf("/") !== -1) return;
+      if (/liens-externes/i.test(path)) return;
+      if (!/\/$/.test(path) && !/\.html?$/i.test(path)) path += "/";
+      if (seen[path]) return;
+      seen[path] = true;
+      out.push(path);
+    });
+    return out;
+  }
+  function statsSetRow(row, bucket) {
+    if (!row || !bucket) return;
+    var s = row.querySelector('[data-k="sujets"]');
+    var c = row.querySelector('[data-k="corriges"]');
+    if (s) s.textContent = statsFmt(bucket.sujets);
+    if (c) {
+      var key = row.getAttribute("data-row") || "";
+      var showPct = key === "bac" || key === "s1" || key === "s2" || key === "l1" || key === "l2";
+      c.textContent = "";
+      c.appendChild(document.createTextNode(statsFmt(bucket.corriges)));
+      if (showPct) {
+        c.appendChild(document.createTextNode(" "));
+        var pct = document.createElement("span");
+        pct.className = "ap-pct";
+        pct.textContent = "(" + statsPct(bucket.sujetsCorriges, bucket.sujets) + ")";
+        c.appendChild(pct);
+      }
+    }
+  }
+  function statsSetCov(row, covered, slots) {
+    if (!row) return;
+    var c = row.querySelector('[data-k="cov"]');
+    var p = row.querySelector('[data-k="pct"]');
+    if (c) c.textContent = statsFmt(covered) + " / " + statsFmt(slots);
+    if (p) p.textContent = statsPct(covered, slots);
+  }
+  async function refreshStats() {
+    var table = document.getElementById("ap-stats-table");
+    if (!table) return;
+    var years = [];
+    for (var y = 1997; y <= 2026; y++) years.push("annees/" + y + "/");
+    var yearHtml = await Promise.all(years.map(statsFetch));
+    var bac = statsEmpty();
+    var bacSujets = {};
+    var bacCorriges = {};
+    var bacSujetsCorriges = {};
+    var bySerie = { s1: statsEmpty(), s2: statsEmpty(), l1: statsEmpty(), l2: statsEmpty() };
+    var slots = {};
+    yearHtml.forEach(function (html, idx) {
+      var year = 1997 + idx;
+      var doc = statsParseDoc(html);
+      var secs = statsSections(doc).map(function (sec) {
+        var parsed = statsSerieMatiere(sec.id || "");
+        return { id: sec.id || "", serie: parsed.serie, matiere: parsed.matiere, el: sec };
+      });
+      var shared = {};
+      secs.forEach(function (s) {
+        if (s.serie === "s4-s5") shared[s.matiere] = true;
+      });
+      secs.forEach(function (s) {
+        if ((s.serie === "s4" || s.serie === "s5") && shared[s.matiere]) return;
+        statsCards(s.el).forEach(function (card) {
+          var subject = statsIsSubject(card);
+          var correction = statsHasCorrection(card);
+          var group = card.getAttribute("data-g") || "";
+          if (subject) {
+            var sid = statsSubjectId(card, year, s.matiere, group);
+            bacSujets[sid] = true;
+            if (correction) bacSujetsCorriges[sid] = true;
+          }
+          if (correction) bacCorriges[statsCorrId(card, year, s.matiere, group)] = true;
+          if (bySerie[s.serie]) statsAdd(bySerie[s.serie], subject, correction);
+          if (bySerie[s.serie]) {
+            var key = s.serie + "|" + s.matiere + "|" + year;
+            if (!slots[key]) slots[key] = { serie: s.serie, g1: false, remp: false };
+            if (subject) {
+              var grp = statsGroup(card);
+              if (grp === "g1") slots[key].g1 = true;
+              if (grp === "remp") slots[key].remp = true;
+            }
+          }
+        });
+        if (bySerie[s.serie]) {
+          var key2 = s.serie + "|" + s.matiere + "|" + year;
+          if (!slots[key2]) slots[key2] = { serie: s.serie, g1: false, remp: false };
+        }
+      });
+    });
+
+    bac.sujets = Object.keys(bacSujets).length;
+    bac.corriges = Object.keys(bacCorriges).length;
+    bac.sujetsCorriges = Object.keys(bacSujetsCorriges).length;
+
+    var bfem = statsEmpty();
+    var bfemIndex = statsParseDoc(await statsFetch("college/bfem/"));
+    var bfemPages = statsLinksFrom(bfemIndex, "college/bfem/");
+    var bfemHtml = await Promise.all(bfemPages.map(statsFetch));
+    bfemHtml.forEach(function (html) {
+      var doc = statsParseDoc(html);
+      Array.prototype.forEach.call(doc.querySelectorAll("details"), function (card) {
+        if (!/\bann-card\b/.test(card.className || "")) return;
+        var status = statsStatus(card);
+        var correction = statsHasCorrection(card);
+        var seul = status.indexOf("corrigé seul") !== -1;
+        var subject = seul ? false : statsIsSubject(card);
+        if (seul) {
+          bfem.corriges += 1;
+          return;
+        }
+        statsAdd(bfem, subject, correction);
+      });
+    });
+
+    var concours = statsEmpty();
+    var concIndex = statsParseDoc(await statsFetch("concours/"));
+    var concPages = statsLinksFrom(concIndex, "concours/");
+    var concHtml = await Promise.all(concPages.map(statsFetch));
+    var cfee = statsEmpty();
+    concPages.forEach(function (path, idx) {
+      var doc = statsParseDoc(concHtml[idx]);
+      var bucket = /(^|\/)cfee(\/|$)/i.test(path) ? cfee : concours;
+      Array.prototype.forEach.call(doc.querySelectorAll("details"), function (card) {
+        if (!/\bann-card\b/.test(card.className || "")) return;
+        statsAdd(bucket, statsIsSubject(card), statsHasCorrection(card));
+      });
+    });
+
+    var total = {
+      sujets: cfee.sujets + bac.sujets + bfem.sujets + concours.sujets,
+      corriges: cfee.corriges + bac.corriges + bfem.corriges + concours.corriges,
+      sujetsCorriges: cfee.sujetsCorriges + bac.sujetsCorriges + bfem.sujetsCorriges + concours.sujetsCorriges
+    };
+    statsSetRow(table.querySelector('[data-row="cfee"]'), cfee);
+    statsSetRow(table.querySelector('[data-row="bac"]'), bac);
+    ["s1", "s2", "l1", "l2"].forEach(function (s) {
+      statsSetRow(table.querySelector('[data-row="' + s + '"]'), bySerie[s]);
+    });
+    statsSetRow(table.querySelector('[data-row="bfem"]'), bfem);
+    statsSetRow(table.querySelector('[data-row="concours"]'), concours);
+    statsSetRow(table.querySelector('[data-row="total"]'), total);
+
+    var cov = { s1: { slots: 0, covered: 0 }, s2: { slots: 0, covered: 0 }, l1: { slots: 0, covered: 0 }, l2: { slots: 0, covered: 0 } };
+    Object.keys(slots).forEach(function (k) {
+      var st = slots[k];
+      cov[st.serie].slots += 1;
+      if (st.g1 || st.remp) cov[st.serie].covered += 1;
+    });
+    var allSlots = 0, allCov = 0;
+    ["s1", "s2", "l1", "l2"].forEach(function (s) {
+      statsSetCov(document.querySelector('[data-cov="' + s + '"]'), cov[s].covered, cov[s].slots);
+      allSlots += cov[s].slots;
+      allCov += cov[s].covered;
+    });
+    statsSetCov(document.querySelector('[data-cov="all"]'), allCov, allSlots);
+    table.setAttribute("data-live", "1");
+  }
+  refreshStats().catch(function () {
+    /* Les chiffres de repli déjà présents dans la page restent affichés. */
+  });
+
 })();

@@ -167,13 +167,47 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
   <p class="ap-result" id="ap-random-out" aria-live="polite"></p>
 </section>
 
-<section aria-labelledby="ap-chiffres-title">
-  <h2 id="ap-chiffres-title" class="ap-note" style="font-size:1.2rem;color:var(--ink)">Le site en chiffres</h2>
-  <div class="ap-chiffres">
-    <div><b>1997–2026</b><span>30 sessions d’annales</span></div>
-    <div><b>13</b><span>séries générales et techniques</span></div>
-    <div><b>20</b><span>matières couvertes</span></div>
+<section class="ap-stats" aria-labelledby="ap-chiffres-title">
+  <h2 id="ap-chiffres-title">Le site en chiffres</h2>
+  <p class="ap-stats-note">Mise à jour automatique à chaque ajout sur le site.</p>
+  <div class="ap-table-wrap">
+    <table class="ap-stats-table" id="ap-stats-table">
+      <caption class="ap-sr">Nombre de sujets et de corrigés par catégorie</caption>
+      <thead>
+        <tr><th scope="col">Catégorie</th><th scope="col">Sujets</th><th scope="col">Corrigés</th></tr>
+      </thead>
+      <tbody>
+        <tr data-row="cfee"><th scope="row">CFEE (entrée en 6e)</th><td data-k="sujets">76</td><td data-k="corriges">76</td></tr>
+        <tr data-row="bfem"><th scope="row">BFEM (Troisième)</th><td data-k="sujets">349</td><td data-k="corriges">31</td></tr>
+        <tr data-row="bac"><th scope="row">Baccalauréat</th><td data-k="sujets">1 305</td><td data-k="corriges">1 318 <span class="ap-pct">(98,9 %)</span></td></tr>
+        <tr class="ap-sub" data-row="s1"><th scope="row">S1</th><td data-k="sujets">268</td><td data-k="corriges">269 <span class="ap-pct">(98,9 %)</span></td></tr>
+        <tr class="ap-sub" data-row="s2"><th scope="row">S2</th><td data-k="sujets">288</td><td data-k="corriges">288 <span class="ap-pct">(99,3 %)</span></td></tr>
+        <tr class="ap-sub" data-row="l1"><th scope="row">L’1</th><td data-k="sujets">604</td><td data-k="corriges">623 <span class="ap-pct">(98,2 %)</span></td></tr>
+        <tr class="ap-sub" data-row="l2"><th scope="row">L2</th><td data-k="sujets">716</td><td data-k="corriges">708 <span class="ap-pct">(98,5 %)</span></td></tr>
+        <tr data-row="concours"><th scope="row">Concours</th><td data-k="sujets">424</td><td data-k="corriges">46</td></tr>
+        <tr class="ap-total" data-row="total"><th scope="row">Total</th><td data-k="sujets">2 154</td><td data-k="corriges">1 471</td></tr>
+      </tbody>
+    </table>
   </div>
+  <p class="ap-stats-note">Les totaux du baccalauréat et la ligne Total sont dédoublonnés : un même fichier de sujet ou de corrigé partagé entre plusieurs séries n’est compté qu’une fois. Dans le détail S1, S2, L’1 et L2, chaque série compte ses propres sujets, y compris ceux qu’elle partage. Pour le baccalauréat, le pourcentage entre parenthèses est la part des sujets qui ont un corrigé. Le CFEE, le BFEM et les concours n’ont pas de grille de référence dans le dépôt : seuls les effectifs sont affichés. Le nombre de corrigés peut dépasser le nombre de sujets quand un corrigé est publié sans le sujet. Les lignes de séries ne s’ajoutent pas au total. La ligne Concours ne comprend pas le CFEE.</p>
+  <details class="ap-couverture" id="ap-couverture">
+    <summary>Taux de couverture des séries S1, S2, L’1 et L2</summary>
+    <div class="ap-table-wrap">
+      <table class="ap-stats-table">
+        <thead>
+          <tr><th scope="col">Série</th><th scope="col">Créneaux couverts</th><th scope="col">Taux</th></tr>
+        </thead>
+        <tbody>
+          <tr data-cov="s1"><th scope="row">S1</th><td data-k="cov">144 / 148</td><td data-k="pct">97,3 %</td></tr>
+          <tr data-cov="s2"><th scope="row">S2</th><td data-k="cov">154 / 156</td><td data-k="pct">98,7 %</td></tr>
+          <tr data-cov="l1"><th scope="row">L’1</th><td data-k="cov">231 / 235</td><td data-k="pct">98,3 %</td></tr>
+          <tr data-cov="l2"><th scope="row">L2</th><td data-k="cov">282 / 289</td><td data-k="pct">97,6 %</td></tr>
+          <tr class="ap-total" data-cov="all"><th scope="row">Ensemble</th><td data-k="cov">811 / 828</td><td data-k="pct">97,9 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="ap-stats-note">Un créneau est une rubrique série × matière × année présente dans les annales du bac. Il est couvert si le sujet du premier groupe est présent ; si ce sujet manque, le sujet de remplacement compte en secours.</p>
+  </details>
 </section>
 
 <p class="soon">Les classes de sixième, cinquième et quatrième arriveront progressivement. Le Bac (toutes séries), les concours et les liens universités sont disponibles.</p>
