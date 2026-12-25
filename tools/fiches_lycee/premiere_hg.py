@@ -161,6 +161,9 @@ enrichir_geo_transports(GEO)
 from .premiere_hist_berlin_2026 import enrichir as enrichir_hist_berlin
 enrichir_hist_berlin(HIST)
 
+from .premiere_hist_economie_2026 import enrichir as enrichir_hist_economie
+enrichir_hist_economie(HIST)
+
 HG_L=deepcopy(HIST+GEO)
 HG_S=deepcopy(HIST+GEO)
 legacy={1:"hist-01",3:"hist-09",5:"hist-02",7:"hist-03",9:"hist-04",11:"hist-10",12:"hist-11",13:"hist-05",15:"hist-12",16:"hist-13",19:"hist-08",20:"hist-14"}
