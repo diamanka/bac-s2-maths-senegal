@@ -878,6 +878,32 @@ def main():
         if not any(d.get('href')==pt2015_doc['href'] for d in e.setdefault('documents',[])):
             e['documents'].append(dict(pt2015_doc))
 
+
+    # Russe LV2 2015 : le récit d'étude est résumé, les questions sont disponibles.
+    # Source utile mais épreuve non intégrale : ne pas la présenter comme un sujet complet.
+    ru2015_doc=dict(href='russe/l1/2015_g1_lv2_sujet.html', label='LV2 · Questions et récit résumé (texte original et PDF à retrouver)')
+    assert Path(ru2015_doc['href']).is_file()
+    assert '15 G 17 A 01' in read(ru2015_doc['href'])
+    for serie in ('l1','l2'):
+        entries=records[serie,'russe']
+        found=[e for e in entries if e['y']==2015 and e['g']==1 and (
+            ''.join(x for x in (e.get('code') or '').upper() if x.isalnum())=='15G17A01'
+            or e.get('s')==ru2015_doc['href'])]
+        if len(found)>1:
+            continue
+        if found:
+            e=found[0]
+        else:
+            e=dict(y=2015,g=1,seul=True,code='15 G 17 A 01')
+            entries.append(e)
+        if e.get('s')==ru2015_doc['href']:
+            e.pop('s')
+        if not (e.get('s') or e.get('scan')):
+            e['source_web_recue']=True
+            e['series_note']='LV2 · Code 15 G 17 A 01 · Récit résumé, original à retrouver'
+        if not any(d.get('href')==ru2015_doc['href'] for d in e.setdefault('documents',[])):
+            e['documents'].append(dict(ru2015_doc))
+
     # Afficher les sujets d’anglais sans la clé annexée. Le document complet
     # reste accessible, sans promouvoir sa clé comme corrigé autonome.
     for r in json.loads(read('tools/sujets-anglais-corriges-extraits.json')):
