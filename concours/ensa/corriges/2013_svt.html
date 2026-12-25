@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENSA 2013 — SVT – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🌱</div><h1>ENSA 2013 — SVT</h1><p>Corrigé rédigé, non officiel · ENSA Thiès</p></header>
+<main>
+<a class="back" href="../">← ENSA Thiès</a> <a class="back" href="../sujets/2013_svt.pdf">Voir le sujet (PDF)</a>
+<section class="box piege"><h2>Une ligne manque dans le sujet</h2>
+<p><b>Exercice 3</b> : la description de la race D est coupée, et la question 2 parle d’un croisement A × B. Avec B, les résultats de la question 3 sont impossibles. Il faut comprendre : la race D a des tiges velues et des fruits <b>sans</b> pédicelles, et la F1 de la question 3 vient du croisement <b>A × D</b>.</p>
+</section>
+<section class="box"><h2>Exercice 1 : QCM</h2>
+<div class="tbl"><table>
+<tr><th>N°</th><th>Réponse</th><th>Pourquoi</th></tr>
+<tr><td>1</td><td><b>a, b</b></td><td>elle réunit deux lots haploïdes, au hasard, et augmente la diversité</td></tr>
+<tr><td>2</td><td><b>b, d</b></td><td>en prophase de première division, entre chromatides <b>non sœurs</b></td></tr>
+<tr><td>3</td><td><b>b, c</b></td><td>le grain de pollen est le gamétophyte ; il <b>produit</b> les gamètes</td></tr>
+<tr><td>4</td><td><b>b</b></td><td>calice + corolle</td></tr>
+<tr><td>5</td><td><b>a, c, e</b></td><td>anticorps membranaires des lymphocytes B, ou anticorps libres du sang</td></tr>
+<tr><td>6</td><td><b>a, d, e</b></td><td>l’orthosympathique agit sur le cœur et fait sécréter la rénine par le rein</td></tr>
+<tr><td>7</td><td><b>b, d</b></td><td>il est lié à des mouvements d’<b>ions</b> ; son amplitude ne change pas</td></tr>
+</table></div>
+<p>Question 6 : ce sont des <b>barorécepteurs</b> qui détectent les variations de pression. L’aldostérone est commandée par la chaîne rénine-angiotensine, donc de façon indirecte.</p>
+</section>
+<section class="box"><h2>Exercice 2, question 1 : les taureaux</h2>
+<div class="tbl"><table>
+<tr><th>Observation</th><th>Interprétation</th></tr>
+<tr><td>Stérilité ; paroi des tubes sans spermatozoïdes</td><td>la spermatogenèse est arrêtée</td></tr>
+<tr><td>Cellules de Leydig en régression</td><td>elles ne sont plus stimulées</td></tr>
+<tr><td>Testostérone basse</td><td>elle est sécrétée par les cellules de Leydig</td></tr>
+<tr><td>Caractères sexuels secondaires en régression</td><td>ils dépendent de la testostérone</td></tr>
+</table></div>
+<p>L’hypophyse normale sécrète deux <b>gonadostimulines</b> :</p>
+<ul>
+<li>la <b>LH</b> stimule les cellules de Leydig, qui produisent la testostérone ;</li>
+<li>la <b>FSH</b> stimule les cellules de Sertoli, qui soutiennent la spermatogenèse, avec l’aide de la testostérone.</li>
+</ul>
+<p>L’hypophyse détruite ne produit plus ni LH ni FSH : d’où la baisse de testostérone, la régression des caractères secondaires et la stérilité.</p>
+</section>
+<section class="box"><h2>Exercice 2, question 2 : les traitements</h2>
+<p><b>Caractères sexuels secondaires seulement</b> : injections régulières de <b>testostérone</b>. L’hormone va par le sang jusqu’aux organes cibles et rétablit ces caractères. Mais sans FSH, et avec une testostérone trop faible dans les testicules, la spermatogenèse ne reprend pas : la stérilité demeure.</p>
+<p><b>Stérilité et caractères secondaires</b> : injections de <b>LH et de FSH</b>, ou d’extraits hypophysaires. La LH relance les cellules de Leydig, donc la testostérone ; la FSH relance les cellules de Sertoli, donc la spermatogenèse. Les deux troubles sont corrigés.</p>
+<p>La GnRH de l’hypothalamus serait sans effet, puisque l’hypophyse est détruite.</p>
+</section>
+<section class="box"><h2>Exercice 3 : les tomates</h2>
+<p><b>1-</b> On croise entre eux des plants de la même race (ou on les autoféconde) sur plusieurs générations. Si tous les descendants ressemblent toujours aux parents, la race est <b>pure</b>.</p>
+<p><b>2-</b> <b>Croisement A × B, comme il est écrit</b> : la F1 est velue, donc <b>velu (V) domine glabre (g)</b>. Les deux parents ont des pédicelles : on ne peut rien conclure sur ce caractère.</p>
+<p><b>Croisement A × D</b> : la F1 est velue avec pédicelles. <b>Velu</b> domine <b>glabre</b>, et <b>avec pédicelles (P)</b> domine <b>sans pédicelles (s)</b>.</p>
+<p><b>3-</b> La race C, glabre et sans pédicelles, est <b>double récessive</b> : c’est un <b>test-cross</b>. Les phénotypes montrent directement les gamètes de la F1.</p>
+<div class="tbl"><table>
+<tr><th>Phénotype</th><th>Nombre</th><th>Part</th><th>Type</th></tr>
+<tr><td>glabre, avec</td><td>1209</td><td>40,3 %</td><td>parental</td></tr>
+<tr><td>velu, sans</td><td>1191</td><td>39,7 %</td><td>parental</td></tr>
+<tr><td>velu, avec</td><td>292</td><td>9,7 %</td><td>recombiné</td></tr>
+<tr><td>glabre, sans</td><td>308</td><td>10,3 %</td><td>recombiné</td></tr>
+</table></div>
+<p>Il n’y a pas quatre fois 25 % : les deux gènes sont <b>liés</b>, avec <b>crossing-over</b>.</p>
+<div class="tbl"><table>
+<tr><th>Plant</th><th>Génotype</th></tr>
+<tr><td>A</td><td>gP//gP</td></tr>
+<tr><td>D</td><td>Vs//Vs</td></tr>
+<tr><td>F1</td><td>gP//Vs</td></tr>
+<tr><td>C</td><td>gs//gs</td></tr>
+</table></div>
+<p>Taux de recombinaison : \(\frac{292+308}{3000}=20\,\%\). Les deux gènes sont à <b>20 centimorgans</b> l’un de l’autre.</p>
+</section>
+<section class="box meth"><h2>Réussir un exercice de génétique</h2>
+<ul>
+<li>Première génération uniforme : les parents sont de races pures, et le caractère qui apparaît est <b>dominant</b>.</li>
+<li>3/4 – 1/4 : croisement de deux hybrides, un seul gène.</li>
+<li>9/16 – 3/16 – 3/16 – 1/16 : deux gènes <b>indépendants</b>.</li>
+<li>Test-cross : quatre fois 25 %, gènes indépendants ; deux grandes et deux petites classes, gènes <b>liés</b> avec crossing-over.</li>
+</ul>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

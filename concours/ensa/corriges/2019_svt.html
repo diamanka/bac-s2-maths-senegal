@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENSA 2019 — SVT – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🌱</div><h1>ENSA 2019 — SVT</h1><p>Corrigé rédigé, non officiel · ENSA Thiès</p></header>
+<main>
+<a class="back" href="../">← ENSA Thiès</a> <a class="back" href="../sujets/2019_svt.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 : deux propositions</h2>
+<div class="tbl"><table>
+<tr><th>Lettre</th><th>Chiffre</th><th>Pourquoi</th></tr>
+<tr><td>a</td><td><b>3</b></td><td>l’amplitude est constante (loi du tout ou rien) ; K⁺ sort bien pendant la repolarisation</td></tr>
+<tr><td>b</td><td><b>3</b></td><td>voir la remarque ci-dessous</td></tr>
+<tr><td>c</td><td><b>1</b></td><td>le tonus musculaire est dû à des influx nerveux permanents</td></tr>
+<tr><td>d</td><td><b>2</b></td><td>deux faits exacts, mais l’un n’explique pas l’autre</td></tr>
+<tr><td>e</td><td><b>2</b></td><td>c’est un rétrovirus à cause de son ARN et de la transcriptase inverse, pas de sa membrane</td></tr>
+<tr><td>f</td><td><b>3</b></td><td>le pollen est haploïde ; l’anthère jeune contient des cellules mères <b>diploïdes</b></td></tr>
+<tr><td>g</td><td><b>3</b></td><td>les règles disparaissent parce que l’<b>ovaire</b> s’épuise ; l’hypophyse sécrète au contraire davantage</td></tr>
+</table></div>
+<p><b>Remarque sur b.</b> Le nerf de Hering est <b>sensitif</b> : il va des barorécepteurs vers le bulbe rachidien. Son action ralentit le cœur, d’où le mot « cardiomodérateur ». Mais c’est la stimulation du bout <b>central</b> qui ralentit le cœur ; celle du bout périphérique n’a pas d’effet.</p>
+</section>
+<section class="box"><h2>Exercice 2, questions 1 et 2 : la fécondation</h2>
+<p><b>1)</b> Quand un spermatozoïde entre dans l’ovocyte, les <b>granules corticaux</b> libèrent leurs enzymes sous la zone pellucide. L’expérience montre que ces enzymes <b>modifient la zone pellucide</b> : les spermatozoïdes ne peuvent plus s’y fixer. Un seul spermatozoïde entre donc : les granules corticaux empêchent la <b>polyspermie</b>.</p>
+<p><b>2) a)</b> La radioactivité est sur la tête des spermatozoïdes : ZP3 s’y est <b>fixée</b>. La membrane du spermatozoïde porte donc des <b>récepteurs</b> de ZP3.</p>
+<p><b>Hypothèse</b> : ZP3 permet au spermatozoïde de <b>reconnaître</b> la zone pellucide et de s’y <b>fixer</b>, étape nécessaire à la fécondation.</p>
+<p><b>b)</b> Les enzymes des granules corticaux modifieraient ou détruiraient <b>ZP3</b>. Les spermatozoïdes ne la reconnaîtraient plus.</p>
+</section>
+<section class="box"><h2>Exercice 2, question 3</h2>
+<p><b>a) α et β.</b> Seule différence : dans β, les spermatozoïdes ont d’abord reçu des extraits de zone pellucide d’ovocyte <b>non fécondé</b>. La fécondation n’a plus lieu. Ces extraits contiennent donc une substance qui <b>bloque les spermatozoïdes</b>.</p>
+<p><b>β et γ.</b> Seule différence : dans γ, les extraits viennent d’un œuf <b>déjà fécondé</b>. La fécondation a lieu. Après la fécondation, cette substance a donc <b>disparu ou perdu son activité</b>.</p>
+<p><b>b) Oui.</b></p>
+<ul>
+<li>Dans β, la ZP3 des extraits occupe les récepteurs des spermatozoïdes : ils ne peuvent plus se fixer sur la ZP3 de l’ovocyte.</li>
+<li>Dans γ, la ZP3 a été modifiée par les granules corticaux : elle n’occupe plus les récepteurs, qui restent libres.</li>
+</ul>
+<p>Les résultats confirment aussi la réponse 2-b.</p>
+</section>
+<section class="box"><h2>Exercice 3, questions 1 et 2</h2>
+<p><b>1- a.</b> F2 : 543 fruits <b>ronds</b> pour 180 ovoïdes, et 543 inflorescences <b>simples</b> pour 180 composées, soit 3/4 et 1/4 chaque fois. <b>Rond (R)</b> domine <b>ovoïde (o)</b> ; <b>simple (S)</b> domine <b>composée (c)</b>.</p>
+<p><b>b.</b> On compare avec 9-3-3-1 :</p>
+<div class="tbl"><table>
+<tr><th>Phénotype</th><th>Observé</th><th>Attendu sur 723</th></tr>
+<tr><td>rond, simple</td><td>407</td><td>406,7</td></tr>
+<tr><td>rond, composée</td><td>135</td><td>135,6</td></tr>
+<tr><td>ovoïde, simple</td><td>136</td><td>135,6</td></tr>
+<tr><td>ovoïde, composée</td><td>45</td><td>45,2</td></tr>
+</table></div>
+<p>L’accord est excellent : les gènes sont <b>indépendants</b>.</p>
+<p><b>2-</b> <b>Premier croisement</b> : R//R , c//c × o//o , S//S. Gamètes « R c » et « o S ». Toute la F1 est R//o , S//c : fruits ronds, inflorescence simple.</p>
+<p><b>Second croisement</b> : F1 × F1. Chaque plante donne quatre gamètes à 25 %. Dans l’échiquier, RS signifie [rond, simple], et ainsi de suite :</p>
+<div class="tbl"><table>
+<tr><th>♂ / ♀</th><th>R S</th><th>R c</th><th>o S</th><th>o c</th></tr>
+<tr><td><b>R S</b></td><td>[RS]</td><td>[RS]</td><td>[RS]</td><td>[RS]</td></tr>
+<tr><td><b>R c</b></td><td>[RS]</td><td>[Rc]</td><td>[RS]</td><td>[Rc]</td></tr>
+<tr><td><b>o S</b></td><td>[RS]</td><td>[RS]</td><td>[oS]</td><td>[oS]</td></tr>
+<tr><td><b>o c</b></td><td>[RS]</td><td>[Rc]</td><td>[oS]</td><td>[oc]</td></tr>
+</table></div>
+<p>Total : 9 [RS], 3 [Rc], 3 [oS], 1 [oc].</p>
+</section>
+<section class="box"><h2>Exercice 3, question 3</h2>
+<p>On obtient quatre phénotypes en quantités presque égales : 25, 26, 24 et 27 sur 102, soit <b>1/4 chacun</b>.</p>
+<ul>
+<li>Le parent [rond, composée] est c//c. Il a des descendants ovoïdes, donc il porte o : <b>R//o , c//c</b>.</li>
+<li>Le parent [ovoïde, simple] est o//o. Il a des descendants à inflorescence composée, donc il porte c : <b>o//o , S//c</b>.</li>
+</ul>
+<div class="tbl"><table>
+<tr><th>Gamètes</th><th>o S</th><th>o c</th></tr>
+<tr><td><b>R c</b></td><td>R//o , S//c : rond, simple</td><td>R//o , c//c : rond, composée</td></tr>
+<tr><td><b>o c</b></td><td>o//o , S//c : ovoïde, simple</td><td>o//o , c//c : ovoïde, composée</td></tr>
+</table></div>
+<p>Chaque case vaut 25 %. Aucun des deux parents n’est de race pure.</p>
+</section>
+<section class="box meth"><h2>Réussir un exercice de génétique</h2>
+<ul>
+<li>Première génération uniforme : les parents sont de races pures, et le caractère qui apparaît est <b>dominant</b>.</li>
+<li>3/4 – 1/4 : croisement de deux hybrides, un seul gène.</li>
+<li>9/16 – 3/16 – 3/16 – 1/16 : deux gènes <b>indépendants</b>.</li>
+<li>Test-cross : quatre fois 25 %, gènes indépendants ; deux grandes et deux petites classes, gènes <b>liés</b> avec crossing-over.</li>
+</ul>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
