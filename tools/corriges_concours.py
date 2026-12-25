@@ -35,8 +35,8 @@ def generer(slug, nom):
         titre, icone, corps = convertir(p.read_text(encoding='utf-8'))
         # virgule décimale sans espace dans les formules
         corps = re.sub(r'\\\(.*?\\\)', lambda m: re.sub(r'(?<=\d),(?=\d)', '{,}', m[0]), corps, flags=re.S)
-        # milliers insécables, seulement dans le texte : jamais dans les balises, les figures ni les formules
-        corps = ''.join(m if m[:1] in '<\\' else re.sub(r'(?<=\d) (?=\d{3}(?!\d))', '\u00a0', m)
+        # milliers et guillemets insécables, seulement dans le texte : jamais dans les balises, les figures ni les formules
+        corps = ''.join(m if m[:1] in '<\\' else re.sub(r'(?<=\d) (?=\d{3}(?!\d))|(?<=«) | (?=»)', '\u00a0', m)
                         for m in re.split(r'(<svg.*?</svg>|<[^>]*>|\\\(.*?\\\))', corps, flags=re.S) if m)
         t = html.escape(titre)
         page = (prof(tete) + f'<title>{t} – Corrigé rédigé</title>' + prof(style) + f'<body>\n{prof(pilules)}\n'
