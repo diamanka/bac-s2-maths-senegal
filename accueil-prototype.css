@@ -210,3 +210,14 @@
 nav.lvl{position:fixed;top:0;left:0;right:0;z-index:60}
 nav.lvl::after{content:"";display:block;height:5px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
 [data-theme="dark"] nav.lvl::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+
+
+/* Accueil : filet gauche aux couleurs du Sénégal sur les trois grands blocs, pour les distinguer
+   (vert « Je suis en… », rouge « Actualités », jaune doré « Le site en chiffres »).
+   Les couleurs de catégorie des annonces du fil ne sont pas modifiées. Grok, 25/12/2026, demande d'Ousmane. */
+.ap-top>.ap-panel{border-left:5px solid #00853f}
+.ap-top>#ap-feed{border-left-color:#e31b23}
+.ap-stats{border-left:5px solid #8a7300;padding:.15rem 0 .15rem 1rem}
+[data-theme="dark"] .ap-top>.ap-panel{border-left-color:#35c66f}
+[data-theme="dark"] .ap-top>#ap-feed{border-left-color:#ff5560}
+[data-theme="dark"] .ap-stats{border-left-color:#fdef42}

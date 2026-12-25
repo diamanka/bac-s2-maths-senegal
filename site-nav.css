@@ -36,3 +36,7 @@ html.lvl-on :is(header,header.site){top:var(--lvl-h,0px)}
 html.lvl-on body::before,html.lvl-on header::after,html.lvl-on header.site::after{display:none}
 /* Bouton clair/sombre (en haut à droite) : placé sous le bandeau figé pour ne pas le recouvrir. */
 html.lvl-on .th-toggle{top:calc(var(--lvl-h,0px) + 10px)}
+
+/* Onglet actif et survol de la barre commune : texte jaune et soulignement jaune de 2 px.
+   Contraste du jaune #fdef42 : 9,4:1 sur le bleu #1b3a6b, 6,2:1 sur le fond de survol, 15,8:1 en sombre. Grok, 25/12/2026, demande d'Ousmane. */
+.lvl a.l:hover,.lvl li:focus-within>a.l,.lvl li:hover>a.l,.lvl a.l[aria-current="page"],.lvl button.l:hover{color:#fdef42;box-shadow:inset 0 -2px 0 #fdef42}
