@@ -53,6 +53,14 @@ jobs:
             --exclude .github \
             --exclude _site \
             ./ _site/
+      - name: Optimiser sans perte les aperçus JPEG (copie publiée uniquement)
+        continue-on-error: true
+        shell: bash
+        run: |
+          if ! command -v jpegtran >/dev/null; then
+            sudo apt-get install -y --no-install-recommends libjpeg-turbo-progs >/dev/null || true
+          fi
+          /usr/bin/python3 tools/optimiser-apercus-jpeg.py --root _site --apply --limit 250 --report "$RUNNER_TEMP/apercus-jpeg.json"
       - uses: actions/upload-pages-artifact@v3
         with:
           name: ${{ env.PAGES_ARTIFACT }}
