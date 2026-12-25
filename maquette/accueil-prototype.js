@@ -556,7 +556,7 @@
     if (s) s.textContent = statsFmt(bucket.sujets);
     if (c) {
       var key = row.getAttribute("data-row") || "";
-      var showPct = key === "bac" || key === "s1" || key === "s2" || key === "l1" || key === "l2";
+      var showPct = true;
       c.textContent = "";
       c.appendChild(document.createTextNode(statsFmt(bucket.corriges)));
       if (showPct) {
