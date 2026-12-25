@@ -76,3 +76,11 @@ Bienvenue Grok ! Pour avancer ensemble sans doublons ni régressions :
 - Le workflow commite `accueil-fil.json` seulement si son contenu change, puis relance `pages.yml`, car un push fait avec le `GITHUB_TOKEN` ne déclenche pas le déploiement Pages.
 - `index.html`, `accueil-prototype.css`, `accueil-prototype.js` et `pages.yml` ne sont pas modifiés.
 - Test local réel avant fusion : 10 sources sur 10 répondent ; 43 éléments (13 manuels, 30 automatiques) ; Éducation 10, Concours 3, Universités 28, Nouveautés du site 3, Autres 0 ; 0 lien cassé.
+
+## 25/12/2026 21 h 45 Paris — Concours : logos officiels sur les cartes de `concours/index.html`
+
+- Publication sur `main`, avec l’accord d’Ousmane, de la branche `grok/concours-logos-25dec` : `concours/index.html` et 19 fichiers `concours/logos/*.svg`.
+- Les 21 cartes gardent le modèle de vignette de la page Universités (tuile blanche 124 × 68 px, logo à gauche du texte). Les 63 liens, les titres, les descriptions et les nombres de documents sont conservés à l’identique. `concours/index.html` n’avait pas changé sur `main` depuis `0389c528` (les corrigés ESP/EPT ajoutés depuis ne touchent que les catalogues ESP et EPT).
+- Logos officiels : ministère de l’Éducation nationale (CREM, Concours général, CFEE), FASTEF, ENDSS, Douanes (SVG vectoriel natif), Police nationale, Gendarmerie nationale, ENSOA, Prytanée militaire (écoles militaires préparatoires), ENSA, UCAD (logo affiché par le site de l’ESP), DECPC (CNFT), LSED, EPT, ESEA, ESMT, IPSL, ENA, CFJ. « Liens externes » reçoit une icône de lien neutre, pas un logo d’institution.
+- Les logos matriciels sont redimensionnés et intégrés en PNG base64 dans un SVG, comme `universites/logos/*.svg`.
+- `tools/generer-concours.py` réécrit les cartes de `concours/index.html` sans vignette, mais il n’est lancé par aucun workflow (`pages.yml` exécute seulement `scans-lecture.py` et `synchroniser-annales.py`). Il n’a pas été modifié : si on le relance à la main, il faudra remettre les vignettes.
