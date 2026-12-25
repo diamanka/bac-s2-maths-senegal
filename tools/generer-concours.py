@@ -4,6 +4,7 @@ Lancer depuis la racine du dépôt : python3 tools/generer-concours.py
 Ajouter un sujet = déposer le PDF dans concours/<nom>/sujets/ et une ligne ci-dessous.
 """
 import re
+import runpy
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent / "concours"
@@ -624,9 +625,16 @@ LIENS_EXTERNES = [
 ]
 
 
-def carte(annee, titre, fichier, note):
-    return (f'<details class="ann-card"><summary><b>{annee}</b><small class="ann-ok">Sujet</small><small class="ann-meta">{titre}</small></summary>'
-            f'<div class="ann-docs"><div class="ann-reader" data-kind="pdf" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
+corriges = runpy.run_path(str(BASE.parent / "tools/corriges_concours.py"))["generer"]
+
+
+def carte(annee, titre, fichier, note, faits=()):
+    cle = fichier.rsplit(".", 1)[0]
+    ok = '<small class="ann-ok">Corrigé</small>' if cle in faits else ""
+    lien = (f'<p><a href="corriges/{cle}.html" style="display:inline-block;padding:11px 18px;border-radius:12px;background:#16a085;color:#fff;font-weight:700;text-decoration:none">'
+            'Voir le corrigé rédigé</a></p>') if cle in faits else ""
+    return (f'<details class="ann-card"><summary><b>{annee}</b><small class="ann-ok">Sujet</small>{ok}<small class="ann-meta">{titre}</small></summary>'
+            f'<div class="ann-docs">{lien}<div class="ann-reader" data-kind="pdf" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
             f'<p class="ann-note">{note}</p></div></details>')
 
 
@@ -645,13 +653,14 @@ def page(slug, nom):
 
 for slug, (nom, sous, groupes, avis) in CONCOURS.items():
     f, h = page(slug, nom)
+    faits = corriges(slug, nom)
     corps = '<link rel="stylesheet" href="../../annales-ui.css?v=1"><script defer src="../../annales-ui.js?v=1"></script>'
     corps += f'<h1>{nom}</h1><p>{sous}</p>' + (f'<p class="ann-note">{avis}</p>' if avis else "")
     for titre, sujets in groupes:
         for s in sujets:
             assert (BASE / slug / "sujets" / s[2]).exists(), s[2]
         corps += (f'<h2>{titre}</h2><div class="ann-ui ann-catalogue"><section class="ch ann-section"><div class="ann-grid">'
-                  + "".join(carte(*s) for s in sujets) + '</div></section></div>')
+                  + "".join(carte(*s, faits) for s in sujets) + '</div></section></div>')
     corps += '<p><a href="../../index.html">← Retour à l’accueil</a></p>'
     i, j = h.index('<main class="wrap">'), h.rindex("</main>")
     f.write_text(h[:i] + '<main class="wrap">' + corps + h[j:], encoding="utf-8")

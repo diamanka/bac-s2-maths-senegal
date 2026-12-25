@@ -1,0 +1,41 @@
+"""Corrigés rédigés des concours : tools/corriges-concours/<concours>-<fichier du sujet>.txt
+→ concours/<concours>/corriges/<fichier>.html (mini-format de fiches_bfem_texte.py).
+Appelé par generer-concours.py, qui ajoute le lien dans la carte du sujet."""
+import html
+import re
+import runpy
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+SRC = RACINE / 'tools' / 'corriges-concours'
+
+
+def generer(slug, nom):
+    """Écrit les pages et renvoie les noms de sujets (sans .pdf) qui ont un corrigé."""
+    faits = set()
+    sources = sorted(SRC.glob(f'{slug}-*.txt'))
+    if not sources:
+        return faits
+    convertir = runpy.run_path(str(RACINE / 'tools/fiches_bfem_texte.py'))['convertir']
+    modele = (RACINE / 'fiches/premiere-l1-maths/carre-racine-fonctions-reciproques.html').read_text(encoding='utf-8')
+    prof = lambda s: s.replace('="../../', '="../../../').replace("='../../", "='../../../")
+    tete, reste = modele.split('<title>', 1)
+    style = reste.split('</title>', 1)[1].split('<body>', 1)[0]
+    style = style.replace('</style>', '.box p,.box li{line-height:1.9}</style>', 1)
+    pied = '</main>' + modele.rsplit('</main>', 1)[1]
+    pilules = re.search(r'<span class="nav-pills">.*?</span>', modele, re.S)[0]
+    out = RACINE / 'concours' / slug / 'corriges'
+    out.mkdir(exist_ok=True)
+    for p in sources:
+        sujet = p.stem[len(slug) + 1:]
+        assert (RACINE / 'concours' / slug / 'sujets' / f'{sujet}.pdf').exists(), sujet
+        titre, icone, corps = convertir(p.read_text(encoding='utf-8'))
+        corps = re.sub(r'(?<=\d) (?=\d{3}(?!\d))', '\u00a0', corps)  # milliers insécables
+        t = html.escape(titre)
+        page = (prof(tete) + f'<title>{t} – Corrigé rédigé</title>' + prof(style) + f'<body>\n{prof(pilules)}\n'
+                f'<header class="hero"><div class="ico">{icone}</div><h1>{t}</h1><p>Corrigé rédigé, non officiel · {html.escape(nom)}</p></header>\n<main>\n'
+                f'<a class="back" href="../">← {html.escape(nom)}</a> <a class="back" href="../sujets/{sujet}.pdf">Voir le sujet (PDF)</a>\n{corps}\n'
+                '<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>\n' + prof(pied))
+        (out / f'{sujet}.html').write_text(page, encoding='utf-8')
+        faits.add(sujet)
+    return faits
