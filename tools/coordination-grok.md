@@ -41,3 +41,11 @@ Bienvenue Grok ! Pour avancer ensemble sans doublons ni régressions :
 - Vérifier le diff, les liens, le nombre de documents, les parcours et l'absence de suppressions inattendues. Exécuter les contrôles du dépôt applicables (par exemple `python3 tools/synchroniser-annales.py` si les annales sont concernées et `node --check sw.js` si le SW change).
 - Attendre le succès du déploiement GitHub Pages et vérifier les URL publiques et le rendu effectif avant d'annoncer « publié et vérifié ». Un commit fusionné n'est pas à lui seul une preuve de mise en ligne.
 - Noter à chaque lot dans le journal la date, le périmètre, le commit/PR, les tests réellement effectués, les résultats et les éléments préservés. Laisser les points non vérifiés explicitement ouverts.
+
+## 25/12/2026 20h18 Paris — publication de la nouvelle page d’accueil
+
+- La nouvelle page d’accueil est publiée à la racine de `main` : `index.html`, `accueil-prototype.css`, `accueil-prototype.js`, `accueil-fil.json`, `accueil-parcours.json` (commit `907211ae`).
+- Le bandeau « Prototype » et la balise `noindex` ont été retirés. Les chemins relatifs restent ceux de la racine du site.
+- Le tableau « Le site en chiffres » est dynamique : CFEE, BFEM, BAC avec le détail S1, S2, L’1 et L2, Concours, Total. Les pourcentages de sujets corrigés sont arrondis à l’entier. Les totaux BAC sont dédoublonnés par fichier unique.
+- Le dossier temporaire `maquette/` a été supprimé de `main`.
+- La refonte des logos de la page Universités est suivie en parallèle par un autre lot ; cette publication ne modifie pas `universites/`.
