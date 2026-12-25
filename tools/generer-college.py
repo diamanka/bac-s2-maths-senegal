@@ -540,23 +540,23 @@ for _y, _g_, _c, _f, _n in (
            N_VU + " Voyelles à vérifier sur la copie en cas de doute." + _n, _AR)
 
 MATIERES = [
-    ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
-    ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "8d7df0", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
-    ("svt", "SVT", "🧬", "1e8449", "58d68d", "🧬 🌿 ADN · ARN 🔬", "Corps humain, génétique, écologie et géologie."),
-    ("francais", "Français", "📖", "3949ab", "ec407a", "lecture · grammaire · dictée", "Lecture, grammaire, production écrite et dictée."),
+    ("mathematiques", "Mathématiques", "📐", "1b5fc4", "2367c3", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
+    ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "7658b7", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
+    ("svt", "SVT", "🧬", "217945", "2b773d", "🧬 🌿 ADN · ARN 🔬", "Corps humain, génétique, écologie et géologie."),
+    ("francais", "Français", "📖", "3949ab", "ae2857", "lecture · grammaire · dictée", "Lecture, grammaire, production écrite et dictée."),
     ("anglais", "Anglais", "🇬🇧", "1b2a49", "c0392b", "grammar · vocabulary", "Compréhension, expression écrite, grammaire et vocabulaire."),
-    ("histoire-geographie", "Histoire-Géographie", "🌍", "b9770e", "f5b041", "histoire · cartes · territoires", "Grandes périodes de l’histoire, cartes et territoires."),
-    ("education-civique", "Éducation civique", "🏛️", "2e7d32", "66bb6a", "citoyen · droits · devoirs", "Institutions, droits et devoirs du citoyen."),
-    ("arabe", "Arabe", "🕌", "6d4c41", "a1887f", "العربية · langue", "Langue arabe (LV2)."),
+    ("histoire-geographie", "Histoire-Géographie", "🌍", "8a5208", "ac5207", "histoire · cartes · territoires", "Grandes périodes de l’histoire, cartes et territoires."),
+    ("education-civique", "Éducation civique", "🏛️", "2e7d32", "2b773d", "citoyen · droits · devoirs", "Institutions, droits et devoirs du citoyen."),
+    ("arabe", "Arabe", "🕌", "6d4c41", "74564c", "العربية · langue", "Langue arabe (LV2)."),
     ("allemand", "Allemand", "🇩🇪", "212121", "b71c1c", "Deutsch · Sprache", "Deuxième langue vivante : allemand."),
-    ("espagnol", "Espagnol", "🇪🇸", "c0392b", "f4b400", "español · idioma", "Deuxième langue vivante : espagnol."),
-    ("italien", "Italien", "🇮🇹", "2e7d32", "e53935", "italiano · lingua", "Deuxième langue vivante : italien."),
-    ("portugais", "Portugais", "🇵🇹", "006d77", "ffb703", "português · língua", "Deuxième langue vivante : portugais."),
+    ("espagnol", "Espagnol", "🇪🇸", "c0392b", "975b05", "español · idioma", "Deuxième langue vivante : espagnol."),
+    ("italien", "Italien", "🇮🇹", "2e7d32", "ac2725", "italiano · lingua", "Deuxième langue vivante : italien."),
+    ("portugais", "Portugais", "🇵🇹", "006d77", "975b05", "português · língua", "Deuxième langue vivante : portugais."),
     ("russe", "Russe", "🇷🇺", "1f3a93", "c0392b", "русский · язык", "Deuxième langue vivante : russe."),
-    ("facultatives", "Épreuves facultatives", "🎨", "ad1457", "f48fb1", "dessin · musique", "Économie familiale, dessin et musique, au choix du candidat."),
-    ("latin", "Latin", "🏺", "6d4c41", "bcaaa4", "rosa · rosam", "Langue ancienne : latin."),
-    ("grec", "Grec", "🏛", "1565c0", "64b5f6", "α β γ δ", "Langue ancienne : grec."),
-    ("technologie", "Technologie", "⚙️", "455a64", "90a4ae", "plan · cotes", "Dessin technique et étude d’objets."),
+    ("facultatives", "Épreuves facultatives", "🎨", "ad1457", "a74368", "dessin · musique", "Économie familiale, dessin et musique, au choix du candidat."),
+    ("latin", "Latin", "🏺", "6d4c41", "795b50", "rosa · rosam", "Langue ancienne : latin."),
+    ("grec", "Grec", "🏛", "1565c0", "2367c3", "α β γ δ", "Langue ancienne : grec."),
+    ("technologie", "Technologie", "⚙️", "455a64", "526c7c", "plan · cotes", "Dessin technique et étude d’objets."),
 ]
 
 LANGUES = ["Allemand", "Espagnol", "Italien", "Portugais", "Russe"]
@@ -564,7 +564,7 @@ LANGUES = ["Allemand", "Espagnol", "Italien", "Portugais", "Russe"]
 EXTRA_CSS = (MARQUEUR +
              "header{background:rgba(220,235,247,.94);color:var(--ink);padding:18px 16px;border-bottom:1px solid var(--line);position:relative}"
              "header::after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}"
-             "header h1{font-size:1.5rem;margin:0}header p{margin:.2rem 0 0;color:var(--ink-2)}"
+             "header h1{font-size:1.5rem;margin:0}header p{margin:.2rem 0 0;color:var(--ink-2)}[data-theme=dark] header{background:#1b2b3d;}"
              ".back{display:inline-block;background:#1b5fc4;color:#fff;text-decoration:none;padding:10px 16px;border-radius:12px;font-weight:600;margin:12px 0}"
              ".serie{display:block;position:relative;overflow:hidden;border-radius:18px;padding:16px 18px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,60,.15)}"
              ".grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin:1rem 0}"
@@ -707,8 +707,8 @@ def panneaux_revision(slug):
     if not faits:
         return None
     # Même présentation que lycee/premiere/ : cartes colorées numérotées ; fins de dégradé plus foncées pour la lisibilité.
-    teintes = [('#1b5fc4', '#2f7fdc'), ('#1a7440', '#2a9256'), ('#0f7a66', '#1f9480'),
-               ('#7d3c98', '#a05cbb'), ('#b34700', '#cf6a12'), ('#5b3f9e', '#7f62c4')]
+    teintes = [('#1b5fc4', '#2367c3'), ('#1a7440', '#217945'), ('#0f7a66', '#137767'),
+               ('#7d3c98', '#8e4ba9'), ('#b34700', '#ad500a'), ('#5b3f9e', '#7658b7')]
 
     def cartes(ancre, texte):
         r = ''
@@ -720,7 +720,7 @@ def panneaux_revision(slug):
                 r += (f'<li><a class="fiche" href="../../../{c["href"]}{ancre}" style="--c1:{c1};--c2:{c2}">'
                       f'<span class="deco" aria-hidden="true">{c["icone"]}</span>{dedans}</a></li>')
             else:
-                r += f'<li><div class="fiche" style="--c1:#5b6785;--c2:#77829d">{dedans}</div></li>'
+                r += f'<li><div class="fiche" style="--c1:#5b6785;--c2:#5f6b85">{dedans}</div></li>'
         return f'<ul class="cards-fiches">{r}</ul>'
 
     def intro(badge, titre, texte):
