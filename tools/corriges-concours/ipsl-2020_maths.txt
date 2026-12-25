@@ -1,0 +1,50 @@
+# IPSL 2019-2020 — Mathématiques | 📐
+= Réponses en un coup d’œil
+|N°|Vrai|Faux|
+|1|**b**|a, c, d|
+|2|**a, b**|c, d|
+|3|**b, c**|a, d|
+|4|**a, b, c**|d|
+|5|**b**|a, c, d|
+|6|**d**|a, b, c|
+|7|**b, c**|a, d|
+|8|**b, c**|a, d|
+|9|**a, d**|b, c|
+|10|**c**|a, b, d|
+|11|**a, b, c, d**|—|
+|12|**b, c**|a, d|
+|13|**a, d**|b, c|
+|14|**c, d**|a, b|
+|15|**b, d**|a, c|
+|16|**c**|a, b, d|
+|17|**a, d**|b, c|
+|18|**b, c**|a, d|
+|19|**a, d**|b, c|
+|20|**a, c**|b, d|
+= Questions 1 à 5
+**1.** $u_n=\frac{1}{\sqrt{n+1}+\sqrt{n}}\to 0$ ; $\frac{n^2+1}{n^2-1}\pi\to\pi$, donc $v_n\to-1$ ; $|y_n|\le\frac{1}{2n+1}$, donc $y_n\to 0$ ; $z_n\to 1$.
+**2.** $2\le 3+\cos n\le 4$, donc $2^{1/n}\le u_n\le 4^{1/n}$ : la suite est bornée et tend vers 1. Elle n’est pas croissante.
+**3.** $u_{n+1}-a=\frac{(u_n-a)^2}{2u_n}\ge 0$. Pour $n\ge 1$, $u_n\ge a$, donc $u_{n+1}-u_n=\frac{a^2-u_n^2}{2u_n}\le 0$ et $u_{n+1}-a\le\frac{u_n-a}{2}$. La suite converge vers $a$.
+**4.** $|z|=\frac{\sqrt{2}}{2}=\frac{1}{\sqrt{2}}$ ; $z\bar{z}=|z|^2=\frac{1}{2}$ ; argument : $\frac{\pi}{4}+\frac{\pi}{3}=\frac{7\pi}{12}$. Le conjugué est $\frac{1-i}{1+i\sqrt{3}}$, pas $\frac{i-1}{1+i\sqrt{3}}$.
+**5.** $z=2\left(\frac{\sqrt{2}}{2}+i\frac{\sqrt{2}}{2}\right)=\sqrt{2}+i\sqrt{2}$
+= Questions 6 à 10
+**6.** $L_2-2L_1$ donne $y-2z=1$, mais $L_3-L_1$ donne $y-2z=0$ : c’est impossible. Le système proposé en a oublie la troisième équation.
+**7.** En $+\infty$, le numérateur est de l’ordre de $\sqrt{x}$ : 0. En 1, on multiplie par $\sqrt{x+1}+\sqrt{2x}$ : $f(x)=\frac{-1}{\sqrt{x+1}+\sqrt{2x}}\to-\frac{1}{2\sqrt{2}}$.
+**8.** $|f(x)|\le|\sin x|$, donc 0 en 0. $|f(x)|\le\left|\sin\frac{1}{x}\right|$, donc 0 en $+\infty$.
+**9.** $D_f=]1\,;+\infty[$ et $D_g=[-1\,;+\infty[$. $f\circ g$ demande $\sqrt{x+1}>1$, soit $x>0$. $g\circ f$ demande $\ln(x-1)\ge-1$, soit $x\ge 1+\frac{1}{e}$.
+**10.** $x\ln|x|\to 0$. Les autres : $\frac{1}{x}$ n’a pas de limite finie, $\frac{\sin x}{x}\to 1$, et $e^{1/x}\to+\infty$ à droite.
+= Questions 11 à 15
+**11.** Les quatre fonctions sont **continues** sur un intervalle : le théorème s’applique. Mais la d ne s’annule jamais ; elle prend ses valeurs entre 2 et $e+\frac{1}{e}$. (Si le jury pensait seulement à l’existence d’un zéro, d serait faux.)
+**12.** a demande $f(a)f(b)<0$. d est faux : $f$ peut sortir de l’intervalle $]f(a)\,;f(b)[$ entre $a$ et $b$.
+**13.** $f'(1)=-2$ : $y=-2(x-1)+2=-2x+4$. $g'(1)=1$ : $y=x+1$.
+**14.** À gauche de 1, $f(x)=1-x$, de dérivée $-1$ ; à droite, $x-1$, de dérivée 1. En 0, $f'(0)=-1$.
+**15.** $(2\sqrt{x+1})'=\frac{1}{\sqrt{x+1}}$. En 0 : $2+1-3=0$.
+= Questions 16 à 20
+**16.** a : $\frac{1}{2}$. b : $\ln 2$. c : $[2\sqrt{x+1}]_0^1=2(\sqrt{2}-1)$. d : $\frac{2}{3}(2\sqrt{2}-1)\approx 1,22$, et non 1,21. Une fonction positive ne peut pas avoir une intégrale négative.
+**17.** b : les bornes changent aussi, $\int_0^1t\,dt=\frac{1}{2}$. c : $\int_0^1e^t\,dt$, sans signe moins. d : $\int_2^4\frac{dt}{t}=\ln 2$.
+**18.** $y'=2y$ donne $ke^{2x}$. $y'=-2xy$ donne $ke^{-x^2}$.
+**19.** $(xe^x)'-xe^x=e^x$. Solutions : $(x+k)e^x$ ; $y(0)=1$ donne $k=1$. Pour c, on trouverait $(x-1)e^x$.
+**20.** $r^2-r-2=(r-2)(r+1)$, et $-1$ est solution particulière. $y''+y=0$ donne $k_1\cos x+k_2\sin x$, et $x$ est solution particulière. b et d ne donnent que **quelques** solutions.
+=meth Le barème
+Une réponse fausse coûte 0,25 point, « je ne sais pas » ne coûte rien. On ne coche que si on est sûr ou presque.
+Pour prouver qu’une affirmation est fausse, un seul contre-exemple suffit.

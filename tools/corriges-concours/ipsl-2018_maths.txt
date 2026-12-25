@@ -1,0 +1,33 @@
+# IPSL 2018 — Mathématiques | 📐
+= Exercice 1, questions 1 à 4
+**1.** $I_0(a)=[\ln(1+t)]_0^a=\ln(1+a)$
+**2.** Par parties, avec $u=t-a$ et $v'=\frac{1}{(1+t)^2}$ :
+$\displaystyle I_1(a)=\left[-\frac{t-a}{1+t}\right]_0^a+\int_0^a\frac{dt}{1+t}=\ln(1+a)-a$
+**3.** Avec $u=(t-a)^{k+1}$ et $v'=(1+t)^{-(k+2)}$, donc $v=-\frac{1}{(k+1)(1+t)^{k+1}}$ :
+$\displaystyle I_{k+1}(a)=\left[-\frac{(t-a)^{k+1}}{(k+1)(1+t)^{k+1}}\right]_0^a+\int_0^a\frac{(t-a)^k}{(1+t)^{k+1}}\,dt$
+Le crochet vaut $0+\frac{(-a)^{k+1}}{k+1}=\frac{(-1)^{k+1}a^{k+1}}{k+1}$ : c’est la formule demandée.
+**4.** On applique la formule :
+$I_2=I_1+\frac{a^2}{2}$ ; $I_3=I_2-\frac{a^3}{3}$ ; $I_4=I_3+\frac{a^4}{4}$ ; $I_5=I_4-\frac{a^5}{5}$
+$I_5(a)=\ln(1+a)-a+\frac{a^2}{2}-\frac{a^3}{3}+\frac{a^4}{4}-\frac{a^5}{5}=\ln(1+a)-P(a)$
+= Exercice 1, questions 5 à 8
+**5.** $J(a)=\left[\frac{(t-a)^6}{6}\right]_0^a=-\frac{a^6}{6}$
+**6. a.** Pour $0\le t\le a$ : $(t-a)^5\le 0$ et $(1+t)^6\ge 1$. Diviser un nombre négatif par un nombre plus grand que 1 le rapproche de 0 : il augmente.
+**b.** On intègre de 0 à $a$ : $J(a)\le I_5(a)$. De plus, la fonction intégrée dans $I_5$ est négative : $I_5(a)\le 0$.
+**7.** $|\ln(1+a)-P(a)|=|I_5(a)|\le|J(a)|=\frac{a^6}{6}$
+**8.** Il suffit que $\frac{a^6}{6}\le 10^{-3}$, donc $a\le(0,006)^{1/6}\approx 0,426$. L’intervalle $[0\,;0,42]$ convient.
+= Exercice 2 : équation différentielle
+**1. a.** $\displaystyle g'(x)=\frac{xf'(x)-f(x)}{x^2}=\frac{2xf(x)+8x^2}{x^2}=2g(x)+8$
+**b.** $f=xh$, donc $f'=h+xh'$ et :
+$xf'-(2x+1)f=xh+x^2h'-2x^2h-xh=x^2(h'-2h)=8x^2$
+**2.** Solutions de $(E')$ : $y=Ke^{2x}-4$. Donc celles de $(E)$ sont $f(x)=x(Ke^{2x}-4)$, avec $K$ réel.
+**3.** $f(\ln 2)=\ln 2\,(4K-4)=0$ donne $K=1$. **Oui**, une seule : $f(x)=x(e^{2x}-4)$.
+= Exercice 3 : un produit de sinus
+**1.** $(z+1)^n=e^{2ina}$ équivaut à $z+1=e^{2i\theta_k}$, avec $\theta_k=a+\frac{k\pi}{n}$ et $0\le k\le n-1$. Alors :
+$z=e^{2i\theta_k}-1=e^{i\theta_k}(e^{i\theta_k}-e^{-i\theta_k})=2i\sin\theta_k\,e^{i\theta_k}=2\sin\theta_k\,e^{i\left(\theta_k+\frac{\pi}{2}\right)}$
+**2.** Formule du binôme : $(z+1)^n=1+\sum_{k=1}^nC_n^kz^k$. L’équation devient $\sum_{k=1}^nC_n^kz^k+1-e^{2ian}=0$.
+**3.** Ici $a_n=1$ et $a_0=1-e^{2ian}=-2i\sin(na)\,e^{ina}$. Le produit des racines vaut donc $(-1)^n\times(-2i)\sin(na)\,e^{ina}$.
+D’un autre côté, il vaut $2^nP_n\,e^{i\sigma}$ avec :
+$\sigma=na+\frac{n\pi}{2}+\frac{\pi}{n}\times\frac{n(n-1)}{2}=na+n\pi-\frac{\pi}{2}$
+donc $e^{i\sigma}=(-1)^n(-i)\,e^{ina}$. On compare et on simplifie :
+$\displaystyle P_n=\frac{\sin(na)}{2^{n-1}}$
+Vérification avec $n=2$ : $\sin a\,\sin\left(a+\frac{\pi}{2}\right)=\sin a\cos a=\frac{\sin 2a}{2}$.
