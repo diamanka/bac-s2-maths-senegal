@@ -1,0 +1,95 @@
+# Concours général 2025, terminale — Mathématiques | 🏆
+=piege Une erreur à la fin du sujet
+Au problème 2, partie B, l’équation $(F')$ n’a **aucune solution** dans $[0\,;\pi]$. La valeur de $\mu$ ne peut donc pas venir de cette équation. On la retrouve autrement : une seule valeur permet de lire le message.
+= Problème 1, partie A, questions 1 et 2
+**1. a)** $x-\ln(1+x)$ a pour dérivée $\frac{x}{1+x}$ : minimum en 0, où elle est nulle.
+**b)** $a_{n+1}-a_n=\frac{1}{n+1}+\ln\left(1-\frac{1}{n+1}\right)\le 0$ : décroissante.
+$b_{n+1}-b_n=\frac{1}{n}-\ln\left(1+\frac{1}{n}\right)\ge 0$ : croissante. $a_n-b_n=\frac{1}{n}\to 0$ : adjacentes.
+**2. a)** $\frac{1}{n^x}=e^{-x\ln n}$ et $xa_n=\sum_{k=1}^{n}\frac{x}{k}-x\ln n$. Donc $\frac{1}{n^x}=e^{xa_n}\prod_{k=1}^{n}e^{-x/k}$, qu’on multiplie par $\prod\left(1+\frac{x}{k}\right)$.
+**b)** $\prod_{k=0}^{n}(x+k)=x\,n!\prod_{k=1}^{n}\left(1+\frac{x}{k}\right)$, donc :
+$\displaystyle\frac{1}{\Gamma(x)}=\lim_{n\to+\infty}\frac{x}{n^x}\prod_{k=1}^{n}\left(1+\frac{x}{k}\right)=x\,e^{\gamma x}\lim_{n\to+\infty}Q_n$
+= Problème 1, partie A, questions 3 à 6
+**3. a)** On prend le logarithme : $-\ln\Gamma(x)=\ln x+\gamma x+\sum\left[\ln\left(1+\frac{x}{k}\right)-\frac{x}{k}\right]$.
+**b)** La dérivée de $\ln\left(1+\frac{x}{k}\right)$ est $\frac{1}{k+x}$.
+**4. a)** On dérive 3. a : $-\frac{\Gamma'(x)}{\Gamma(x)}=\frac{1}{x}+\gamma+\psi'(x)$.
+**b)** $\Gamma(1)=\lim\frac{n!\,n}{(n+1)!}=\mathbf{1}$. Pour $x=1$, la somme $\sum\left(\frac{1}{k+1}-\frac{1}{k}\right)$ se simplifie de proche en proche et vaut $-1$ : $\Gamma'(1)=-1-\gamma+1=-\gamma$.
+**5. a)** $\varphi(x+1)-\varphi(x)=-\frac{1}{x+1}+\frac{1}{x}-\sum_{k\ge 1}\left(\frac{1}{k+1+x}-\frac{1}{k+x}\right)$, et cette somme vaut $-\frac{1}{x+1}$. Il reste $\frac{1}{x}$.
+**b)** On additionne de 1 à $n-1$, à partir de $\varphi(1)=-\gamma$.
+**6.** Le quotient est $\varphi(2024)-\varphi(2023)=\mathbf{\frac{1}{2023}}$.
+= Problème 1, partie B, préliminaire et I
+**Exemple.** $\sin x$ est déjà une série de Fourier : $b_1=1$, tous les autres coefficients sont nuls.
+**I. 1. a)** On pose $x=u+2\pi$ : $h(u+2\pi)=h(u)$, d’où la première égalité. Ensuite, par Chasles, $\int_a^{a+2\pi}=\int_a^0+\int_0^{2\pi}+\int_{2\pi}^{a+2\pi}$, et la dernière intégrale vaut $\int_0^ah$.
+**b)** On prend $a=-\pi$ ; $\varphi(x)\cos nx$ et $\varphi(x)\sin nx$ sont $2\pi$-périodiques.
+**2.** Sur $[-\pi\,;\pi]$, l’intégrale d’une fonction impaire est nulle. Si $\varphi$ est paire, $\varphi(x)\sin nx$ est impaire : $b_n=0$. Si $\varphi$ est impaire, $\varphi(x)\cos nx$ est impaire : $a_n=0$.
+= Problème 1, partie B, II, questions 1 et 2
+**1. a)** $a_0=\frac{2}{\pi}\int_0^\pi P(x)\,dx=\mathbf{0}$ et $b_n=\mathbf{0}$, car $\psi$ est paire.
+**b)** On intègre par parties quatre fois. $P'$ et $P'''$ sont nulles en 0, $P'(\pi)=0$ et $P'''(\pi)=1$ ; $P^{(4)}$ est constante et $\int_0^\pi\cos nx\,dx=0$ :
+$\displaystyle\int_0^\pi P\cos nx\,dx=-\frac{1}{n^2}\int_0^\pi P''\cos nx\,dx=\frac{1}{n^3}\int_0^\pi P'''\sin nx\,dx=\frac{(-1)^{n+1}}{n^4}$
+Donc $a_n=\frac{2}{\pi}\times\frac{(-1)^{n+1}}{n^4}$ et $\displaystyle[\psi]=\frac{2}{\pi}\sum_{n\ge 1}\frac{(-1)^{n+1}}{n^4}\cos nx$.
+**2. a)** $P(x)=ax^4+bx^2+c$. $P'''(\pi)=24a\pi=1$ ; $P'(\pi)=0$ donne $b=-2a\pi^2$ ; l’intégrale nulle donne $c=-\frac{a\pi^4}{5}-\frac{b\pi^2}{3}$ :
+$a=\frac{1}{24\pi}$, $b=-\frac{\pi}{12}$ et $c=\frac{7\pi^3}{360}$ : c’est la formule annoncée.
+**b)** $\psi$ est égale à sa série. On prend $x=0$, puis $x=\pi$ avec $\cos n\pi=(-1)^n$.
+**c)** $P(0)=\frac{7\pi^3}{360}=-\frac{2}{\pi}\sum\frac{(-1)^n}{n^4}$, donc $\sum\frac{(-1)^n}{n^4}=-\frac{7\pi^4}{720}$.
+$P(\pi)=-\frac{\pi^3}{45}=-\frac{2}{\pi}\sum\frac{1}{n^4}$, donc $\sum\frac{1}{n^4}=\frac{\pi^4}{90}$.
+= Problème 1, partie B, II, questions 3 et 4
+**3. a)** Ces suites sont croissantes et majorées par $\frac{\pi^4}{90}$.
+**b)** La somme des termes pairs vaut $\frac{1}{16}\times\frac{\pi^4}{90}=\frac{\pi^4}{1440}$ : $\alpha=\frac{16\pi^4}{1440}-\frac{\pi^4}{1440}=\frac{15\pi^4}{1440}=\frac{\pi^4}{96}$.
+**c)** $\frac{81}{\pi^2}+18\alpha-1\approx 8,21+18,26-1=25,47$ : $m=25$. D’après A 6 et $\Gamma'(1)=-\gamma$, le nombre sous la racine vaut $\frac{67\,880\,615\,936}{2023}=33\,554\,432=2^{25}$. Donc $\omega=4\times 2=\mathbf{8}$.
+**4.** $\psi$ est paire : le membre de gauche vaut $\frac{1}{\pi}\int_0^\pi P(x)^2dx$. On développe le carré :
+$\displaystyle\int_0^\pi\left(\frac{x^4}{4}-\frac{\pi^2x^2}{2}+\frac{7\pi^4}{60}\right)^2dx=\frac{4\pi^9}{525}$
+À gauche : $\frac{1}{\pi}\times\frac{1}{36\pi^2}\times\frac{4\pi^9}{525}=\frac{\pi^6}{4725}$. À droite : $\frac{1}{2}\times\frac{4}{\pi^2}\sum\frac{1}{n^8}=\frac{2\Omega}{\pi^2}$. Donc $\Omega=\mathbf{\frac{\pi^8}{9450}}$.
+= Problème 2, partie A
+**I.** $x-x=13\times 0$. Si $x-y=13k$, $y-x=13(-k)$. Si $x-y=13k$ et $y-z=13k'$, $x-z=13(k+k')$.
+**II. 1.** $(x+z)-(y+t)=(x-y)+(z-t)$ et $xz-yt=z(x-y)+y(z-t)$ : multiples de 13. Les deux lois ne dépendent donc pas des représentants choisis.
+**2.** Chaque propriété de $\mathbb{Z}$ passe aux classes. Exemple : $\bar{x}\oplus\bar{y}=\overline{x+y}=\overline{y+x}=\bar{y}\oplus\bar{x}$. Éléments neutres : $\bar{0}$ et $\bar{1}$ ; opposé de $\bar{x}$ : $\overline{-x}$.
+**3. a)** $0<r'-r\le 12$ : ce n’est pas un multiple de 13. **b)** $r$ est le reste de la division de $x$ par 13. **c)** Il y a exactement **13** éléments : $\bar{0},\bar{1},\dots,\overline{12}$.
+**4. a)** $\bar{x}$ est inversible s’il existe $u$ et $k$ tels que $xu-13k=1$ : d’après Bézout, cela équivaut à $x$ et 13 premiers entre eux.
+**b)** 13 est premier : tous les éléments sauf $\bar{0}$ sont inversibles. $\delta=\mathbf{12}$.
+**5.** Si 13 divise $xy$, il divise $x$ ou $y$, car il est premier.
+= Problème 2, partie B, I, questions 1 à 3
+$\rho=\frac{1+\sqrt{5}}{2}$ et $\rho^2=\rho+1$.
+**1.** Le plus grand côté est $AB=2\rho$, et $AC+BC=2\rho+1>2\rho$ : les points ne sont pas alignés.
+**2. a)** Dans le triangle $ADE$, $F$ est le milieu de $[ED]$ et $(FK)//(AE)$ : $K$ est le milieu de $[AD]$. $ADE$ et $ABD$ sont équilatéraux : $(EK)$ et $(BK)$ sont perpendiculaires à $(AD)$. Donc $(AD)\perp(EBK)$.
+**b)** $A$ est commun aux deux plans, et $F$ n’est pas dans $(BAD)$ : ils sont sécants. $(HF)//(BD)$ (droite des milieux). D’après le théorème du toit, l’intersection est la **parallèle à $(BD)$ passant par $A$**.
+**3.** Théorème de la médiane, deux fois. $BC^2=(\rho+1)^2=3\rho+2$ :
+$\displaystyle AI^2=\frac{2AB^2+2AC^2-BC^2}{4}=\frac{7\rho+8}{4}$
+$\displaystyle BJ^2=\frac{2BA^2+2BI^2-AI^2}{4}=\frac{31\rho+28}{16}$, donc $BJ=\frac{\sqrt{31\rho+28}}{4}\approx\mathbf{2,21}$.
+= Problème 2, partie B, I, questions 4 et 5
+**4. a)** $AG=\frac{2}{3}AI$ : $AG^2=\frac{4}{9}\times\frac{7\rho+8}{4}=\frac{7\rho+8}{9}$.
+**b)** $MA^2+MB^2+MC^2=3MG^2+GA^2+GB^2+GC^2$, et cette dernière somme vaut $\frac{AB^2+BC^2+CA^2}{3}=\frac{8\rho+7}{3}$.
+**5.** Les inégalités deviennent $\frac{8\rho+5}{9}\le MG^2\le\frac{21\rho+13}{9}$. Avec $\rho^2=\rho+1$, on trouve $\rho^6=8\rho+5$ et $\rho^8=21\rho+13$ : $\frac{\rho^3}{3}\le MG\le\frac{\rho^4}{3}$. $(S)$ est compris entre deux sphères de centre $G$ :
+$\displaystyle\beta=\frac{4\pi}{3}\times\frac{\rho^{12}-\rho^9}{27}=\frac{4\pi}{81}(110\rho+68)=\frac{8\pi}{81}(55\rho+34)$
+De plus, $\rho^{10}=55\rho+34$ et $(1+\sqrt{5})^{10}=2^{10}\rho^{10}$ : $\rho^{10}$ se simplifie. Il reste $\frac{82\,944\times 8\sqrt{2}}{81\times 64\times 1024\times 3^{144}}=\frac{\sqrt{2}}{8\times 3^{144}}$.
+= Problème 2, partie B, II, questions 1 et 2
+**1. a)** $(\bar{x}^4+\bar{x}^2+\bar{1})^2=\bar{x}^8+2\bar{x}^6+3\bar{x}^4+2\bar{x}^2+\bar{1}$. Il n’y a pas de diviseur de 0 : $(G)$ équivaut à $(H)$.
+**b)** $\overline{-1}=\overline{12}$, …, $\overline{-6}=\bar{7}$ : on retrouve les 13 classes.
+**c)** Les puissances sont paires : $\bar{x}$ et $\overline{-x}$ donnent le même résultat.
+|$\bar{x}$|$\bar{x}^2$|$\bar{x}^4$|Somme $+\bar{1}$|
+|$\bar{0}$|$\bar{0}$|$\bar{0}$|$\bar{1}$|
+|$\pm\bar{1}$|$\bar{1}$|$\bar{1}$|$\bar{3}$|
+|$\pm\bar{2}$|$\bar{4}$|$\bar{3}$|$\bar{8}$|
+|$\pm\bar{3}$|$\bar{9}$|$\bar{3}$|$\bar{0}$|
+|$\pm\bar{4}$|$\bar{3}$|$\bar{9}$|$\bar{0}$|
+|$\pm\bar{5}$|$\overline{12}$|$\bar{1}$|$\bar{1}$|
+|$\pm\bar{6}$|$\overline{10}$|$\bar{9}$|$\bar{7}$|
+Dans $[-8\,;8]$, les solutions sont $-4,-3,3,4$ : $\lambda=\mathbf{144}$.
+**2.** $\cos^3u=\frac{3\cos u+\cos 3u}{4}$ : c’est le cas $n=0$. Au rang $n+1$, on ajoute $\frac{(-1)^{n+1}}{3^{n+1}}\times\frac{3\cos(3^{n+1}t)+\cos(3^{n+2}t)}{4}$ : le premier terme annule $\frac{1}{4}\times\frac{(-1)^n}{3^n}\cos(3^{n+1}t)$, et il reste la formule au rang suivant.
+= Problème 2, partie B, II, questions 3 et 4
+**3. a)** $\frac{37\,800\,\Omega}{12\pi^8}=\frac{37\,800}{113\,400}=\frac{1}{3}$ : on pose $t=\frac{1}{3^{145}}\left(\frac{\pi}{4}-\frac{x}{3}\right)$. D’après la question 2 avec $n=144$, le membre de gauche vaut $\frac{1}{4\times 3^{144}}\cos(3^{145}t)$. On égale à $-\frac{\sqrt{2}}{2}\times\frac{1}{4\times 3^{144}}$ : c’est $(F')$.
+**b)** $\frac{\pi}{4}-\frac{x}{3}=\pm\frac{3\pi}{4}+2k\pi$. Dans $\mathbb{R}$ :
+$x=-\frac{3\pi}{2}+6k\pi$ ou $x=3\pi+6k\pi$, avec $k\in\mathbb{Z}$.
+Dans $[0\,;\pi]$ : **aucune solution** (les plus proches sont $-\frac{3\pi}{2}$ et $3\pi$). Il y a donc une erreur dans l’équation du sujet.
+**4.** $\frac{90}{12\,\Omega}\approx 7,47$ : la partie entière vaut **7**. Chaque rang doit être positif :
+- lettre D : $-5\mu+7\ge 1$, donc $\mu\le 1$ ;
+- lettre K : $10\mu-7\ge 1$, donc $\mu\ge 1$.
+La seule valeur possible est $\mu=\mathbf{1}$. On compte la lettre de départ comme la première :
+|Code|Rang, à partir de|Lettre|
+|C|13e, de C|**O**|
+|I|10e, de I|**R**|
+|D|2e, de D|**E**|
+|K|3e, de A|**C**|
+|Z|7e, de B|**H**|
+|E|10e, de E|**N**|
+|X|6e, de D|**I**|
+|Q|5e, de G|**K**|
+Le message est **ORECHNIK**.

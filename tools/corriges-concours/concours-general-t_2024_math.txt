@@ -1,0 +1,87 @@
+# Concours général 2024, terminale — Mathématiques | 🏆
+=piege Cinq erreurs dans ce sujet
+- **A 1. f** : $\delta=1$ est aussi solution ($1^{362}=1$). Le minimum 366 suppose donc $\delta\ge 2$.
+- **A 2. c** : $E(n\pi)=3n$ est faux dès $n=8$, car $E(8\pi)=25$. Donc $u_{n_0}$ ne vaut pas exactement $\pi$ : il est voisin de $\frac{\pi^2}{3}$.
+- **C 2. d** : avec le coefficient $\sqrt{\frac{2}{3\pi}}$, $\mathcal{N}(\psi_2)\neq 1$. Il faut $\sqrt{\frac{2\pi}{3\pi^2-16}}$.
+- **C 3. b et c** : les valeurs annoncées viennent de cette erreur. Les bonnes sont données plus bas.
+- **Problème 2, A II 3. c** : la somme doit commencer plus tôt pour donner $-e^{-1/3}$.
+On montre d’abord ce que le jury attendait, puis le résultat exact.
+= Problème 1, partie A, question 1
+**a)** $p-5=4k-2\ge 2$. Si $p$ divisait $\delta$, on aurait $\delta^{p-5}\equiv 0\ [p]$, et non 1. $p$ est premier et ne divise pas $\delta$ : ils sont premiers entre eux.
+**b)** C’est le petit théorème de Fermat.
+**c) i)** $2+(k-1)(4k+2)=4k^2-2k=k(4k-2)=k(p-5)$
+**ii)** $1\equiv(\delta^{p-5})^k=\delta^2\times(\delta^{p-1})^{k-1}\equiv\delta^2\ [p]$
+**d)** $p$ divise $(\delta-1)(\delta+1)$, donc l’un des deux (Gauss) : $\delta=pl+1$ ou $\delta=pl-1$. (Avec $l=0$, on trouve aussi $\delta=1$.)
+**e)** 367 est premier et $367=4\times 91+3$ ; $367-5=362$. Réciproquement, si $\delta\equiv\pm 1$, $\delta^{362}\equiv 1$, car 362 est pair. $\mathcal{H}$ est l’ensemble des entiers $367l\pm 1$, avec $l\ge 1$ (et 1).
+**f)** Le plus petit élément différent de 1 est $\mathbf{366}$.
+= Problème 1, partie A, questions 2 et 3
+**2. a)** Dans $y_n\left(x+\frac{1}{n}\right)$, la somme est décalée d’un rang : elle gagne $E(x+1)=E(x)+1$ et perd $E(x)$. De plus, $E(nx+1)=E(nx)+1$. Les deux variations se compensent.
+**b) i)** Si $0\le x<\frac{1}{n}$, tous les $x+\frac{k}{n}$ sont dans $[0\,;1[$ et $nx$ aussi : $y_n(x)=0$. Par périodicité, $y_n=0$ partout.
+**ii)** Pour $x=\pi$ : $\sum E\left(\pi+\frac{k}{n}\right)=E(n\pi)$.
+**c)** Pour $n\le 7$, $E(n\pi)=3n$ et $u_n=\frac{\pi}{14^{86}}\,n$ : suite arithmétique de raison $\frac{\pi}{14^{86}}$. Ce n’est plus vrai ensuite.
+**3. a)** $\overline{834E0}^{16}=8\times 16^4+3\times 16^3+4\times 16^2+14\times 16=537\,824=14^5$. Donc $n_0=14^{86}$.
+**b)** Avec $E(n_0\pi)=3n_0$, on obtient $u_{n_0}=\pi$ : c’est la réponse attendue. Dans la suite, on prend $\pi$ comme borne de l’intégrale.
+= Problème 1, partie B
+**1.** Ces propriétés viennent de celles des nombres réels, appliquées en chaque $x$. $O_E$ est la fonction nulle ; $-f$ est la fonction $x\mapsto-f(x)$, elle aussi continue.
+**2.** $Q_1$ à $Q_3$ : linéarité de l’intégrale. $Q_4$ : $f^2\ge 0$. $Q_5$ : $f^2$ est continue, positive et d’intégrale nulle, donc nulle partout.
+**3. a)** $P(\lambda)=\lambda^2\Psi(f,f)+2\lambda\Psi(f,g)+\Psi(g,g)\ge 0$ pour tout $\lambda$. Si $f\neq O_E$, son discriminant est négatif ou nul : $\Psi(f,g)^2\le\Psi(f,f)\Psi(g,g)$. Si $f=O_E$, c’est évident.
+**b)** $R_1$, $R_2$, $R_3$ : immédiat. $R_4$ :
+$\mathcal{N}(f\oplus g)^2=\mathcal{N}(f)^2+2\Psi(f,g)+\mathcal{N}(g)^2\le(\mathcal{N}(f)+\mathcal{N}(g))^2$
+= Problème 1, partie C, questions 1 et 2
+**1. a)** $\eta=\lambda=0$ donne la fonction nulle : $F\neq\varnothing$, et ses fonctions sont continues. Une combinaison de deux éléments a pour coefficients $\alpha\eta+\beta\eta'$ et $\alpha\lambda+\beta\lambda'$.
+**b)** $F$ est stable pour les deux lois et contient $O_E$ et les opposés ; les propriétés $P_1$ à $P_8$ sont vraies dans $E$, donc dans $F$.
+**2. a)** Existence : définition de $F$. Unicité : $\varphi(0)=2\beta$ et $\varphi\left(\frac{\pi}{2}\right)=\alpha+\beta$ déterminent $\beta$, puis $\alpha$.
+**b)** $\Psi(\varphi_1,\varphi_2)=\int_0^\pi(\sin x\cos x+\sin x)\,dx=\mathbf{2}\neq 0$ : **non**.
+**c)** $\mathcal{N}(\varphi_1)=\sqrt{\frac{\pi}{2}}$ ; $\mathcal{N}(\varphi_2)^2=\int_0^\pi(1+2\cos x+\cos^2x)\,dx=\frac{3\pi}{2}$, donc $\mathcal{N}(\varphi_2)=\sqrt{\frac{3\pi}{2}}$.
+**d) i)** $\varphi_1$ et $\varphi_2$ s’expriment, d’une seule façon, avec $\psi_1$ et $\psi_2$ : c’est une base.
+**ii)** $\Psi\left(\varphi_1,\varphi_2\ominus\frac{4}{\pi}\varphi_1\right)=2-\frac{4}{\pi}\times\frac{\pi}{2}=0$ : orthogonaux. $\mathcal{N}(\psi_1)^2=\frac{2}{\pi}\times\frac{\pi}{2}=1$. Mais :
+$\displaystyle\mathcal{N}\left(\varphi_2\ominus\tfrac{4}{\pi}\varphi_1\right)^2=\frac{3\pi}{2}-\frac{8}{\pi}=\frac{3\pi^2-16}{2\pi}$
+Avec le coefficient du sujet, $\mathcal{N}(\psi_2)^2=1-\frac{16}{3\pi^2}\approx 0,46$. Pour obtenir 1, il faut le coefficient $\sqrt{\frac{2\pi}{3\pi^2-16}}$.
+= Problème 1, partie C, question 3
+**a) i)** On met $e^\delta$ en facteur dans le crochet ; son carré sort de l’intégrale.
+**ii)** $\eta*\varphi_1\oplus\lambda*\varphi_2$ décrit $F$ : le minimum de la norme est atteint en $\bar{h}$.
+**b)** $\Psi(h,\varphi_1)=\int_0^\pi e^x\sin x\,dx=\frac{e^\pi+1}{2}$ et $\Psi(h,\varphi_2)=e^\pi-1-\frac{e^\pi+1}{2}=\frac{e^\pi-3}{2}$. En reportant dans la formule avec le $\psi_2$ du sujet, on retrouve l’expression annoncée.
+**Résultat exact.** $h\ominus\bar{h}$ doit être orthogonal à $\varphi_1$ et à $\varphi_2$ :
+$\displaystyle\frac{\pi}{2}\eta+2\lambda=\frac{e^\pi+1}{2}\qquad 2\eta+\frac{3\pi}{2}\lambda=\frac{e^\pi-3}{2}$
+$\displaystyle\eta=\frac{(3\pi-4)e^\pi+3\pi+12}{3\pi^2-16}\approx 10,80\qquad\lambda=\frac{(\pi-4)e^\pi-(3\pi+4)}{3\pi^2-16}\approx-2,45$
+**c)** $\delta$ doit être le plus petit possible : $\delta=366$, avec ces valeurs de $\eta$ et $\lambda$.
+**d)** $\bar{h}$ est orthogonal à $h\ominus\bar{h}$ :
+$\displaystyle\mathcal{N}(h\ominus\bar{h})^2=\frac{e^{2\pi}-1}{2}-\eta\,\frac{e^\pi+1}{2}-\lambda\,\frac{e^\pi-3}{2}\approx\mathbf{161,53}$
+Avec les valeurs du sujet, on trouverait environ $165,32$ : c’est plus grand, donc ce n’est pas le minimum.
+**e)** Valeur minimale : $161,53\times e^{732}$.
+= Problème 2, préliminaire et partie A, I
+**Exemple.** $\psi^{(n)}(0)=1$ pour tout $n$ : $\displaystyle e^x=\sum_{n=0}^{+\infty}\frac{x^n}{n!}$.
+**1.** Après $k$ boules blanches, l’urne contient $b+k$ blanches sur $b+r+k$ boules. On multiplie les probabilités conditionnelles.
+**2.** Après une première boule blanche, l’urne contient $(b+1\,;r)$ ; après une rouge, $(b\,;r+1)$. Il reste $n-1$ tirages avec cette nouvelle urne. Les probabilités totales donnent :
+- $n=2$ : $p_2(b,r)=\frac{b}{b+r}\times\frac{b+1}{b+r+1}+\frac{r}{b+r}\times\frac{b}{b+r+1}$, et ces fractions sont $p_1(b+1,r)$ et $p_1(b,r+1)$ ;
+- $n=3$ : même décomposition selon le premier tirage, avec $p_2$.
+**3. a)** $p_1(b,r)=\frac{b}{b+r}$. Si c’est vrai au rang $n-1$ :
+$\displaystyle p_n(b,r)=\frac{b(b+1)+rb}{(b+r)(b+r+1)}=\frac{b}{b+r}$
+**b)** $p_n(3,6)=\frac{1}{3}$, donc $\rho=\mathbf{3}$.
+= Problème 2, partie A, II
+**1. a)** $U_{2n+2}-U_{2n}=-\frac{1}{(2n+2)!\,3^{2n+2}}+\frac{1}{(2n+3)!\,3^{2n+3}}<0$
+**b)** $U_{2n+3}-U_{2n+1}=\frac{1}{(2n+3)!\,3^{2n+3}}-\frac{1}{(2n+4)!\,3^{2n+4}}>0$
+**c)** $V_n=-\frac{1}{(2n+2)!\,3^{2n+2}}\to 0$
+**2.** Récurrence : dériver multiplie par $-\frac{1}{3}$.
+**3. a)** $h^{(n)}(0)=\left(-\frac{1}{3}\right)^n$, qu’on divise par $n!$.
+**b)** On remplace $x$ par $x^2$, puis on multiplie par $x$.
+**c)** À gauche : $\int_0^1xe^{-x^2/3}dx=\frac{3}{2}(1-e^{-1/3})$. À droite, on intègre terme à terme :
+$\displaystyle\sum_{n=0}^{+\infty}\frac{(-1)^n}{3^n\,n!\,(2n+2)}=\frac{3}{2}\sum_{n=0}^{+\infty}\frac{(-1)^n}{(n+1)!\,3^{n+1}}$
+Donc $\sum_{n=0}^{+\infty}\frac{(-1)^n}{(n+1)!\,3^{n+1}}=1-e^{-1/3}$. En partant de $n=1$, comme dans le sujet, on retire $\frac{1}{3}$ : $\theta=\frac{2}{3}-e^{-1/3}\approx-0,05$.
+Le sujet attend $\theta=-e^{-1/3}$, qui donne bien $-2e^{1/3}\theta=2$ et l’équation $(E)$. On continue avec $(E)$.
+= Problème 2, partie B, questions 1 et 2
+**1. a)** Récurrence : $\cos u=\sin\left(u+\frac{\pi}{2}\right)$, et chaque dérivation multiplie par $\omega$.
+**b)** $\varphi^{(n)}(0)=\omega^n\sin\frac{n\pi}{2}$ : nul si $n$ est pair, et égal à $(-1)^m\omega^{2m+1}$ si $n=2m+1$.
+**2. a)** On reporte $f$, $f'$ et $f''$ dans $xf''+2f'+\omega^2xf=0$.
+**b)** On décale les indices : $n\to n+1$ dans la première somme, $n\to n-1$ dans la seconde.
+**c)** $n(n+1)+2(n+1)=(n+1)(n+2)$. Le terme constant est $2a_1$. Tous les coefficients sont nuls : $a_1=0$ et $a_{n+1}=\frac{-\omega^2}{(n+1)(n+2)}a_{n-1}$.
+**d) et e)** Récurrences :
+$\displaystyle a_{2n+3}=\frac{-\omega^2}{(2n+3)(2n+4)}\,a_{2n+1}\qquad a_{2n+2}=\frac{-\omega^2}{(2n+2)(2n+3)}\,a_{2n}$
+**f)** $a_1=0$ : les coefficients impairs sont nuls. Il reste $f(x)=a_0\sum\frac{(-1)^n(\omega x)^{2n}}{(2n+1)!}$.
+**g)** On multiplie et on divise par $\omega x$ : d’après 1. b, $f(x)=\lambda\frac{\sin\omega x}{\omega x}$, avec $\lambda=a_0$.
+**h)** $xg(x)=\frac{\sin\omega x}{\omega}$. On dérive deux fois : $xg''+2g'=-\omega\sin\omega x=-\omega^2xg$. (On pose $g(0)=1$.)
+= Problème 2, partie B, questions 3 et 4
+**3. a)** $k=Ag$ : $xk''+2k'+\omega^2xk=A''xg+2A'(xg'+g)+A(xg''+2g'+\omega^2xg)$. Le dernier terme est nul, $xg=\frac{\sin\omega x}{\omega}$ et $xg'+g=(xg)'=\cos\omega x$. D’où $(E')$.
+**b)** Sur $\left]0\,;\frac{\pi}{\omega}\right[$ (avec $\omega>0$), $\sin\omega x>0$ : on divise par $\frac{\sin\omega x}{\omega}$.
+**c)** Une primitive de $2\omega\frac{\cos\omega x}{\sin\omega x}$ est $2\ln(\sin\omega x)$ : $Z=\frac{C}{\sin^2\omega x}$. On intègre : $A=-\frac{C}{\omega}\times\frac{\cos\omega x}{\sin\omega x}+\mu$. On pose $\lambda=-C$.
+**4.** $\displaystyle k(x)=\frac{\lambda}{\omega}\times\frac{\cos\omega x}{\omega x}+\mu\,\frac{\sin\omega x}{\omega x}$, avec $\lambda$ et $\mu$ réels.

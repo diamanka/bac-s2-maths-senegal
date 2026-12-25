@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2025, terminale — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2025, terminale — Mathématiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2025_math.pdf">Voir le sujet (PDF)</a>
+<section class="box piege"><h2>Une erreur à la fin du sujet</h2>
+<p>Au problème 2, partie B, l’équation \((F')\) n’a <b>aucune solution</b> dans \([0\,;\pi]\). La valeur de \(\mu\) ne peut donc pas venir de cette équation. On la retrouve autrement : une seule valeur permet de lire le message.</p>
+</section>
+<section class="box"><h2>Problème 1, partie A, questions 1 et 2</h2>
+<p><b>1. a)</b> \(x-\ln(1+x)\) a pour dérivée \(\frac{x}{1+x}\) : minimum en 0, où elle est nulle.</p>
+<p><b>b)</b> \(a_{n+1}-a_n=\frac{1}{n+1}+\ln\left(1-\frac{1}{n+1}\right)\le 0\) : décroissante.</p>
+<p>\(b_{n+1}-b_n=\frac{1}{n}-\ln\left(1+\frac{1}{n}\right)\ge 0\) : croissante. \(a_n-b_n=\frac{1}{n}\to 0\) : adjacentes.</p>
+<p><b>2. a)</b> \(\frac{1}{n^x}=e^{-x\ln n}\) et \(xa_n=\sum_{k=1}^{n}\frac{x}{k}-x\ln n\). Donc \(\frac{1}{n^x}=e^{xa_n}\prod_{k=1}^{n}e^{-x/k}\), qu’on multiplie par \(\prod\left(1+\frac{x}{k}\right)\).</p>
+<p><b>b)</b> \(\prod_{k=0}^{n}(x+k)=x\,n!\prod_{k=1}^{n}\left(1+\frac{x}{k}\right)\), donc :</p>
+<p>\(\displaystyle\frac{1}{\Gamma(x)}=\lim_{n\to+\infty}\frac{x}{n^x}\prod_{k=1}^{n}\left(1+\frac{x}{k}\right)=x\,e^{\gamma x}\lim_{n\to+\infty}Q_n\)</p>
+</section>
+<section class="box"><h2>Problème 1, partie A, questions 3 à 6</h2>
+<p><b>3. a)</b> On prend le logarithme : \(-\ln\Gamma(x)=\ln x+\gamma x+\sum\left[\ln\left(1+\frac{x}{k}\right)-\frac{x}{k}\right]\).</p>
+<p><b>b)</b> La dérivée de \(\ln\left(1+\frac{x}{k}\right)\) est \(\frac{1}{k+x}\).</p>
+<p><b>4. a)</b> On dérive 3. a : \(-\frac{\Gamma'(x)}{\Gamma(x)}=\frac{1}{x}+\gamma+\psi'(x)\).</p>
+<p><b>b)</b> \(\Gamma(1)=\lim\frac{n!\,n}{(n+1)!}=\mathbf{1}\). Pour \(x=1\), la somme \(\sum\left(\frac{1}{k+1}-\frac{1}{k}\right)\) se simplifie de proche en proche et vaut \(-1\) : \(\Gamma'(1)=-1-\gamma+1=-\gamma\).</p>
+<p><b>5. a)</b> \(\varphi(x+1)-\varphi(x)=-\frac{1}{x+1}+\frac{1}{x}-\sum_{k\ge 1}\left(\frac{1}{k+1+x}-\frac{1}{k+x}\right)\), et cette somme vaut \(-\frac{1}{x+1}\). Il reste \(\frac{1}{x}\).</p>
+<p><b>b)</b> On additionne de 1 à \(n-1\), à partir de \(\varphi(1)=-\gamma\).</p>
+<p><b>6.</b> Le quotient est \(\varphi(2024)-\varphi(2023)=\mathbf{\frac{1}{2023}}\).</p>
+</section>
+<section class="box"><h2>Problème 1, partie B, préliminaire et I</h2>
+<p><b>Exemple.</b> \(\sin x\) est déjà une série de Fourier : \(b_1=1\), tous les autres coefficients sont nuls.</p>
+<p><b>I. 1. a)</b> On pose \(x=u+2\pi\) : \(h(u+2\pi)=h(u)\), d’où la première égalité. Ensuite, par Chasles, \(\int_a^{a+2\pi}=\int_a^0+\int_0^{2\pi}+\int_{2\pi}^{a+2\pi}\), et la dernière intégrale vaut \(\int_0^ah\).</p>
+<p><b>b)</b> On prend \(a=-\pi\) ; \(\varphi(x)\cos nx\) et \(\varphi(x)\sin nx\) sont \(2\pi\)-périodiques.</p>
+<p><b>2.</b> Sur \([-\pi\,;\pi]\), l’intégrale d’une fonction impaire est nulle. Si \(\varphi\) est paire, \(\varphi(x)\sin nx\) est impaire : \(b_n=0\). Si \(\varphi\) est impaire, \(\varphi(x)\cos nx\) est impaire : \(a_n=0\).</p>
+</section>
+<section class="box"><h2>Problème 1, partie B, II, questions 1 et 2</h2>
+<p><b>1. a)</b> \(a_0=\frac{2}{\pi}\int_0^\pi P(x)\,dx=\mathbf{0}\) et \(b_n=\mathbf{0}\), car \(\psi\) est paire.</p>
+<p><b>b)</b> On intègre par parties quatre fois. \(P'\) et \(P'''\) sont nulles en 0, \(P'(\pi)=0\) et \(P'''(\pi)=1\) ; \(P^{(4)}\) est constante et \(\int_0^\pi\cos nx\,dx=0\) :</p>
+<p>\(\displaystyle\int_0^\pi P\cos nx\,dx=-\frac{1}{n^2}\int_0^\pi P''\cos nx\,dx=\frac{1}{n^3}\int_0^\pi P'''\sin nx\,dx=\frac{(-1)^{n+1}}{n^4}\)</p>
+<p>Donc \(a_n=\frac{2}{\pi}\times\frac{(-1)^{n+1}}{n^4}\) et \(\displaystyle[\psi]=\frac{2}{\pi}\sum_{n\ge 1}\frac{(-1)^{n+1}}{n^4}\cos nx\).</p>
+<p><b>2. a)</b> \(P(x)=ax^4+bx^2+c\). \(P'''(\pi)=24a\pi=1\) ; \(P'(\pi)=0\) donne \(b=-2a\pi^2\) ; l’intégrale nulle donne \(c=-\frac{a\pi^4}{5}-\frac{b\pi^2}{3}\) :</p>
+<p>\(a=\frac{1}{24\pi}\), \(b=-\frac{\pi}{12}\) et \(c=\frac{7\pi^3}{360}\) : c’est la formule annoncée.</p>
+<p><b>b)</b> \(\psi\) est égale à sa série. On prend \(x=0\), puis \(x=\pi\) avec \(\cos n\pi=(-1)^n\).</p>
+<p><b>c)</b> \(P(0)=\frac{7\pi^3}{360}=-\frac{2}{\pi}\sum\frac{(-1)^n}{n^4}\), donc \(\sum\frac{(-1)^n}{n^4}=-\frac{7\pi^4}{720}\).</p>
+<p>\(P(\pi)=-\frac{\pi^3}{45}=-\frac{2}{\pi}\sum\frac{1}{n^4}\), donc \(\sum\frac{1}{n^4}=\frac{\pi^4}{90}\).</p>
+</section>
+<section class="box"><h2>Problème 1, partie B, II, questions 3 et 4</h2>
+<p><b>3. a)</b> Ces suites sont croissantes et majorées par \(\frac{\pi^4}{90}\).</p>
+<p><b>b)</b> La somme des termes pairs vaut \(\frac{1}{16}\times\frac{\pi^4}{90}=\frac{\pi^4}{1440}\) : \(\alpha=\frac{16\pi^4}{1440}-\frac{\pi^4}{1440}=\frac{15\pi^4}{1440}=\frac{\pi^4}{96}\).</p>
+<p><b>c)</b> \(\frac{81}{\pi^2}+18\alpha-1\approx 8{,}21+18{,}26-1=25{,}47\) : \(m=25\). D’après A 6 et \(\Gamma'(1)=-\gamma\), le nombre sous la racine vaut \(\frac{67\,880\,615\,936}{2023}=33\,554\,432=2^{25}\). Donc \(\omega=4\times 2=\mathbf{8}\).</p>
+<p><b>4.</b> \(\psi\) est paire : le membre de gauche vaut \(\frac{1}{\pi}\int_0^\pi P(x)^2dx\). On développe le carré :</p>
+<p>\(\displaystyle\int_0^\pi\left(\frac{x^4}{4}-\frac{\pi^2x^2}{2}+\frac{7\pi^4}{60}\right)^2dx=\frac{4\pi^9}{525}\)</p>
+<p>À gauche : \(\frac{1}{\pi}\times\frac{1}{36\pi^2}\times\frac{4\pi^9}{525}=\frac{\pi^6}{4725}\). À droite : \(\frac{1}{2}\times\frac{4}{\pi^2}\sum\frac{1}{n^8}=\frac{2\Omega}{\pi^2}\). Donc \(\Omega=\mathbf{\frac{\pi^8}{9450}}\).</p>
+</section>
+<section class="box"><h2>Problème 2, partie A</h2>
+<p><b>I.</b> \(x-x=13\times 0\). Si \(x-y=13k\), \(y-x=13(-k)\). Si \(x-y=13k\) et \(y-z=13k'\), \(x-z=13(k+k')\).</p>
+<p><b>II. 1.</b> \((x+z)-(y+t)=(x-y)+(z-t)\) et \(xz-yt=z(x-y)+y(z-t)\) : multiples de 13. Les deux lois ne dépendent donc pas des représentants choisis.</p>
+<p><b>2.</b> Chaque propriété de \(\mathbb{Z}\) passe aux classes. Exemple : \(\bar{x}\oplus\bar{y}=\overline{x+y}=\overline{y+x}=\bar{y}\oplus\bar{x}\). Éléments neutres : \(\bar{0}\) et \(\bar{1}\) ; opposé de \(\bar{x}\) : \(\overline{-x}\).</p>
+<p><b>3. a)</b> \(0&lt;r'-r\le 12\) : ce n’est pas un multiple de 13. <b>b)</b> \(r\) est le reste de la division de \(x\) par 13. <b>c)</b> Il y a exactement <b>13</b> éléments : \(\bar{0},\bar{1},\dots,\overline{12}\).</p>
+<p><b>4. a)</b> \(\bar{x}\) est inversible s’il existe \(u\) et \(k\) tels que \(xu-13k=1\) : d’après Bézout, cela équivaut à \(x\) et 13 premiers entre eux.</p>
+<p><b>b)</b> 13 est premier : tous les éléments sauf \(\bar{0}\) sont inversibles. \(\delta=\mathbf{12}\).</p>
+<p><b>5.</b> Si 13 divise \(xy\), il divise \(x\) ou \(y\), car il est premier.</p>
+</section>
+<section class="box"><h2>Problème 2, partie B, I, questions 1 à 3</h2>
+<p>\(\rho=\frac{1+\sqrt{5}}{2}\) et \(\rho^2=\rho+1\).</p>
+<p><b>1.</b> Le plus grand côté est \(AB=2\rho\), et \(AC+BC=2\rho+1&gt;2\rho\) : les points ne sont pas alignés.</p>
+<p><b>2. a)</b> Dans le triangle \(ADE\), \(F\) est le milieu de \([ED]\) et \((FK)//(AE)\) : \(K\) est le milieu de \([AD]\). \(ADE\) et \(ABD\) sont équilatéraux : \((EK)\) et \((BK)\) sont perpendiculaires à \((AD)\). Donc \((AD)\perp(EBK)\).</p>
+<p><b>b)</b> \(A\) est commun aux deux plans, et \(F\) n’est pas dans \((BAD)\) : ils sont sécants. \((HF)//(BD)\) (droite des milieux). D’après le théorème du toit, l’intersection est la <b>parallèle à \((BD)\) passant par \(A\)</b>.</p>
+<p><b>3.</b> Théorème de la médiane, deux fois. \(BC^2=(\rho+1)^2=3\rho+2\) :</p>
+<p>\(\displaystyle AI^2=\frac{2AB^2+2AC^2-BC^2}{4}=\frac{7\rho+8}{4}\)</p>
+<p>\(\displaystyle BJ^2=\frac{2BA^2+2BI^2-AI^2}{4}=\frac{31\rho+28}{16}\), donc \(BJ=\frac{\sqrt{31\rho+28}}{4}\approx\mathbf{2{,}21}\).</p>
+</section>
+<section class="box"><h2>Problème 2, partie B, I, questions 4 et 5</h2>
+<p><b>4. a)</b> \(AG=\frac{2}{3}AI\) : \(AG^2=\frac{4}{9}\times\frac{7\rho+8}{4}=\frac{7\rho+8}{9}\).</p>
+<p><b>b)</b> \(MA^2+MB^2+MC^2=3MG^2+GA^2+GB^2+GC^2\), et cette dernière somme vaut \(\frac{AB^2+BC^2+CA^2}{3}=\frac{8\rho+7}{3}\).</p>
+<p><b>5.</b> Les inégalités deviennent \(\frac{8\rho+5}{9}\le MG^2\le\frac{21\rho+13}{9}\). Avec \(\rho^2=\rho+1\), on trouve \(\rho^6=8\rho+5\) et \(\rho^8=21\rho+13\) : \(\frac{\rho^3}{3}\le MG\le\frac{\rho^4}{3}\). \((S)\) est compris entre deux sphères de centre \(G\) :</p>
+<p>\(\displaystyle\beta=\frac{4\pi}{3}\times\frac{\rho^{12}-\rho^9}{27}=\frac{4\pi}{81}(110\rho+68)=\frac{8\pi}{81}(55\rho+34)\)</p>
+<p>De plus, \(\rho^{10}=55\rho+34\) et \((1+\sqrt{5})^{10}=2^{10}\rho^{10}\) : \(\rho^{10}\) se simplifie. Il reste \(\frac{82\,944\times 8\sqrt{2}}{81\times 64\times 1024\times 3^{144}}=\frac{\sqrt{2}}{8\times 3^{144}}\).</p>
+</section>
+<section class="box"><h2>Problème 2, partie B, II, questions 1 et 2</h2>
+<p><b>1. a)</b> \((\bar{x}^4+\bar{x}^2+\bar{1})^2=\bar{x}^8+2\bar{x}^6+3\bar{x}^4+2\bar{x}^2+\bar{1}\). Il n’y a pas de diviseur de 0 : \((G)\) équivaut à \((H)\).</p>
+<p><b>b)</b> \(\overline{-1}=\overline{12}\), …, \(\overline{-6}=\bar{7}\) : on retrouve les 13 classes.</p>
+<p><b>c)</b> Les puissances sont paires : \(\bar{x}\) et \(\overline{-x}\) donnent le même résultat.</p>
+<div class="tbl"><table>
+<tr><th>\(\bar{x}\)</th><th>\(\bar{x}^2\)</th><th>\(\bar{x}^4\)</th><th>Somme \(+\bar{1}\)</th></tr>
+<tr><td>\(\bar{0}\)</td><td>\(\bar{0}\)</td><td>\(\bar{0}\)</td><td>\(\bar{1}\)</td></tr>
+<tr><td>\(\pm\bar{1}\)</td><td>\(\bar{1}\)</td><td>\(\bar{1}\)</td><td>\(\bar{3}\)</td></tr>
+<tr><td>\(\pm\bar{2}\)</td><td>\(\bar{4}\)</td><td>\(\bar{3}\)</td><td>\(\bar{8}\)</td></tr>
+<tr><td>\(\pm\bar{3}\)</td><td>\(\bar{9}\)</td><td>\(\bar{3}\)</td><td>\(\bar{0}\)</td></tr>
+<tr><td>\(\pm\bar{4}\)</td><td>\(\bar{3}\)</td><td>\(\bar{9}\)</td><td>\(\bar{0}\)</td></tr>
+<tr><td>\(\pm\bar{5}\)</td><td>\(\overline{12}\)</td><td>\(\bar{1}\)</td><td>\(\bar{1}\)</td></tr>
+<tr><td>\(\pm\bar{6}\)</td><td>\(\overline{10}\)</td><td>\(\bar{9}\)</td><td>\(\bar{7}\)</td></tr>
+</table></div>
+<p>Dans \([-8\,;8]\), les solutions sont \(-4,-3{,}3{,}4\) : \(\lambda=\mathbf{144}\).</p>
+<p><b>2.</b> \(\cos^3u=\frac{3\cos u+\cos 3u}{4}\) : c’est le cas \(n=0\). Au rang \(n+1\), on ajoute \(\frac{(-1)^{n+1}}{3^{n+1}}\times\frac{3\cos(3^{n+1}t)+\cos(3^{n+2}t)}{4}\) : le premier terme annule \(\frac{1}{4}\times\frac{(-1)^n}{3^n}\cos(3^{n+1}t)\), et il reste la formule au rang suivant.</p>
+</section>
+<section class="box"><h2>Problème 2, partie B, II, questions 3 et 4</h2>
+<p><b>3. a)</b> \(\frac{37\,800\,\Omega}{12\pi^8}=\frac{37\,800}{113\,400}=\frac{1}{3}\) : on pose \(t=\frac{1}{3^{145}}\left(\frac{\pi}{4}-\frac{x}{3}\right)\). D’après la question 2 avec \(n=144\), le membre de gauche vaut \(\frac{1}{4\times 3^{144}}\cos(3^{145}t)\). On égale à \(-\frac{\sqrt{2}}{2}\times\frac{1}{4\times 3^{144}}\) : c’est \((F')\).</p>
+<p><b>b)</b> \(\frac{\pi}{4}-\frac{x}{3}=\pm\frac{3\pi}{4}+2k\pi\). Dans \(\mathbb{R}\) :</p>
+<p>\(x=-\frac{3\pi}{2}+6k\pi\) ou \(x=3\pi+6k\pi\), avec \(k\in\mathbb{Z}\).</p>
+<p>Dans \([0\,;\pi]\) : <b>aucune solution</b> (les plus proches sont \(-\frac{3\pi}{2}\) et \(3\pi\)). Il y a donc une erreur dans l’équation du sujet.</p>
+<p><b>4.</b> \(\frac{90}{12\,\Omega}\approx 7{,}47\) : la partie entière vaut <b>7</b>. Chaque rang doit être positif :</p>
+<ul>
+<li>lettre D : \(-5\mu+7\ge 1\), donc \(\mu\le 1\) ;</li>
+<li>lettre K : \(10\mu-7\ge 1\), donc \(\mu\ge 1\).</li>
+</ul>
+<p>La seule valeur possible est \(\mu=\mathbf{1}\). On compte la lettre de départ comme la première :</p>
+<div class="tbl"><table>
+<tr><th>Code</th><th>Rang, à partir de</th><th>Lettre</th></tr>
+<tr><td>C</td><td>13e, de C</td><td><b>O</b></td></tr>
+<tr><td>I</td><td>10e, de I</td><td><b>R</b></td></tr>
+<tr><td>D</td><td>2e, de D</td><td><b>E</b></td></tr>
+<tr><td>K</td><td>3e, de A</td><td><b>C</b></td></tr>
+<tr><td>Z</td><td>7e, de B</td><td><b>H</b></td></tr>
+<tr><td>E</td><td>10e, de E</td><td><b>N</b></td></tr>
+<tr><td>X</td><td>6e, de D</td><td><b>I</b></td></tr>
+<tr><td>Q</td><td>5e, de G</td><td><b>K</b></td></tr>
+</table></div>
+<p>Le message est <b>ORECHNIK</b>.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

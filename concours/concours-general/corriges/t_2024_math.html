@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2024, terminale — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2024, terminale — Mathématiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2024_math.pdf">Voir le sujet (PDF)</a>
+<section class="box piege"><h2>Cinq erreurs dans ce sujet</h2>
+<ul>
+<li><b>A 1. f</b> : \(\delta=1\) est aussi solution (\(1^{362}=1\)). Le minimum 366 suppose donc \(\delta\ge 2\).</li>
+<li><b>A 2. c</b> : \(E(n\pi)=3n\) est faux dès \(n=8\), car \(E(8\pi)=25\). Donc \(u_{n_0}\) ne vaut pas exactement \(\pi\) : il est voisin de \(\frac{\pi^2}{3}\).</li>
+<li><b>C 2. d</b> : avec le coefficient \(\sqrt{\frac{2}{3\pi}}\), \(\mathcal{N}(\psi_2)\neq 1\). Il faut \(\sqrt{\frac{2\pi}{3\pi^2-16}}\).</li>
+<li><b>C 3. b et c</b> : les valeurs annoncées viennent de cette erreur. Les bonnes sont données plus bas.</li>
+<li><b>Problème 2, A II 3. c</b> : la somme doit commencer plus tôt pour donner \(-e^{-1/3}\).</li>
+</ul>
+<p>On montre d’abord ce que le jury attendait, puis le résultat exact.</p>
+</section>
+<section class="box"><h2>Problème 1, partie A, question 1</h2>
+<p><b>a)</b> \(p-5=4k-2\ge 2\). Si \(p\) divisait \(\delta\), on aurait \(\delta^{p-5}\equiv 0\ [p]\), et non 1. \(p\) est premier et ne divise pas \(\delta\) : ils sont premiers entre eux.</p>
+<p><b>b)</b> C’est le petit théorème de Fermat.</p>
+<p><b>c) i)</b> \(2+(k-1)(4k+2)=4k^2-2k=k(4k-2)=k(p-5)\)</p>
+<p><b>ii)</b> \(1\equiv(\delta^{p-5})^k=\delta^2\times(\delta^{p-1})^{k-1}\equiv\delta^2\ [p]\)</p>
+<p><b>d)</b> \(p\) divise \((\delta-1)(\delta+1)\), donc l’un des deux (Gauss) : \(\delta=pl+1\) ou \(\delta=pl-1\). (Avec \(l=0\), on trouve aussi \(\delta=1\).)</p>
+<p><b>e)</b> 367 est premier et \(367=4\times 91+3\) ; \(367-5=362\). Réciproquement, si \(\delta\equiv\pm 1\), \(\delta^{362}\equiv 1\), car 362 est pair. \(\mathcal{H}\) est l’ensemble des entiers \(367l\pm 1\), avec \(l\ge 1\) (et 1).</p>
+<p><b>f)</b> Le plus petit élément différent de 1 est \(\mathbf{366}\).</p>
+</section>
+<section class="box"><h2>Problème 1, partie A, questions 2 et 3</h2>
+<p><b>2. a)</b> Dans \(y_n\left(x+\frac{1}{n}\right)\), la somme est décalée d’un rang : elle gagne \(E(x+1)=E(x)+1\) et perd \(E(x)\). De plus, \(E(nx+1)=E(nx)+1\). Les deux variations se compensent.</p>
+<p><b>b) i)</b> Si \(0\le x&lt;\frac{1}{n}\), tous les \(x+\frac{k}{n}\) sont dans \([0\,;1[\) et \(nx\) aussi : \(y_n(x)=0\). Par périodicité, \(y_n=0\) partout.</p>
+<p><b>ii)</b> Pour \(x=\pi\) : \(\sum E\left(\pi+\frac{k}{n}\right)=E(n\pi)\).</p>
+<p><b>c)</b> Pour \(n\le 7\), \(E(n\pi)=3n\) et \(u_n=\frac{\pi}{14^{86}}\,n\) : suite arithmétique de raison \(\frac{\pi}{14^{86}}\). Ce n’est plus vrai ensuite.</p>
+<p><b>3. a)</b> \(\overline{834E0}^{16}=8\times 16^4+3\times 16^3+4\times 16^2+14\times 16=537\,824=14^5\). Donc \(n_0=14^{86}\).</p>
+<p><b>b)</b> Avec \(E(n_0\pi)=3n_0\), on obtient \(u_{n_0}=\pi\) : c’est la réponse attendue. Dans la suite, on prend \(\pi\) comme borne de l’intégrale.</p>
+</section>
+<section class="box"><h2>Problème 1, partie B</h2>
+<p><b>1.</b> Ces propriétés viennent de celles des nombres réels, appliquées en chaque \(x\). \(O_E\) est la fonction nulle ; \(-f\) est la fonction \(x\mapsto-f(x)\), elle aussi continue.</p>
+<p><b>2.</b> \(Q_1\) à \(Q_3\) : linéarité de l’intégrale. \(Q_4\) : \(f^2\ge 0\). \(Q_5\) : \(f^2\) est continue, positive et d’intégrale nulle, donc nulle partout.</p>
+<p><b>3. a)</b> \(P(\lambda)=\lambda^2\Psi(f,f)+2\lambda\Psi(f,g)+\Psi(g,g)\ge 0\) pour tout \(\lambda\). Si \(f\neq O_E\), son discriminant est négatif ou nul : \(\Psi(f,g)^2\le\Psi(f,f)\Psi(g,g)\). Si \(f=O_E\), c’est évident.</p>
+<p><b>b)</b> \(R_1\), \(R_2\), \(R_3\) : immédiat. \(R_4\) :</p>
+<p>\(\mathcal{N}(f\oplus g)^2=\mathcal{N}(f)^2+2\Psi(f,g)+\mathcal{N}(g)^2\le(\mathcal{N}(f)+\mathcal{N}(g))^2\)</p>
+</section>
+<section class="box"><h2>Problème 1, partie C, questions 1 et 2</h2>
+<p><b>1. a)</b> \(\eta=\lambda=0\) donne la fonction nulle : \(F\neq\varnothing\), et ses fonctions sont continues. Une combinaison de deux éléments a pour coefficients \(\alpha\eta+\beta\eta'\) et \(\alpha\lambda+\beta\lambda'\).</p>
+<p><b>b)</b> \(F\) est stable pour les deux lois et contient \(O_E\) et les opposés ; les propriétés \(P_1\) à \(P_8\) sont vraies dans \(E\), donc dans \(F\).</p>
+<p><b>2. a)</b> Existence : définition de \(F\). Unicité : \(\varphi(0)=2\beta\) et \(\varphi\left(\frac{\pi}{2}\right)=\alpha+\beta\) déterminent \(\beta\), puis \(\alpha\).</p>
+<p><b>b)</b> \(\Psi(\varphi_1,\varphi_2)=\int_0^\pi(\sin x\cos x+\sin x)\,dx=\mathbf{2}\neq 0\) : <b>non</b>.</p>
+<p><b>c)</b> \(\mathcal{N}(\varphi_1)=\sqrt{\frac{\pi}{2}}\) ; \(\mathcal{N}(\varphi_2)^2=\int_0^\pi(1+2\cos x+\cos^2x)\,dx=\frac{3\pi}{2}\), donc \(\mathcal{N}(\varphi_2)=\sqrt{\frac{3\pi}{2}}\).</p>
+<p><b>d) i)</b> \(\varphi_1\) et \(\varphi_2\) s’expriment, d’une seule façon, avec \(\psi_1\) et \(\psi_2\) : c’est une base.</p>
+<p><b>ii)</b> \(\Psi\left(\varphi_1,\varphi_2\ominus\frac{4}{\pi}\varphi_1\right)=2-\frac{4}{\pi}\times\frac{\pi}{2}=0\) : orthogonaux. \(\mathcal{N}(\psi_1)^2=\frac{2}{\pi}\times\frac{\pi}{2}=1\). Mais :</p>
+<p>\(\displaystyle\mathcal{N}\left(\varphi_2\ominus\tfrac{4}{\pi}\varphi_1\right)^2=\frac{3\pi}{2}-\frac{8}{\pi}=\frac{3\pi^2-16}{2\pi}\)</p>
+<p>Avec le coefficient du sujet, \(\mathcal{N}(\psi_2)^2=1-\frac{16}{3\pi^2}\approx 0{,}46\). Pour obtenir 1, il faut le coefficient \(\sqrt{\frac{2\pi}{3\pi^2-16}}\).</p>
+</section>
+<section class="box"><h2>Problème 1, partie C, question 3</h2>
+<p><b>a) i)</b> On met \(e^\delta\) en facteur dans le crochet ; son carré sort de l’intégrale.</p>
+<p><b>ii)</b> \(\eta*\varphi_1\oplus\lambda*\varphi_2\) décrit \(F\) : le minimum de la norme est atteint en \(\bar{h}\).</p>
+<p><b>b)</b> \(\Psi(h,\varphi_1)=\int_0^\pi e^x\sin x\,dx=\frac{e^\pi+1}{2}\) et \(\Psi(h,\varphi_2)=e^\pi-1-\frac{e^\pi+1}{2}=\frac{e^\pi-3}{2}\). En reportant dans la formule avec le \(\psi_2\) du sujet, on retrouve l’expression annoncée.</p>
+<p><b>Résultat exact.</b> \(h\ominus\bar{h}\) doit être orthogonal à \(\varphi_1\) et à \(\varphi_2\) :</p>
+<p>\(\displaystyle\frac{\pi}{2}\eta+2\lambda=\frac{e^\pi+1}{2}\qquad 2\eta+\frac{3\pi}{2}\lambda=\frac{e^\pi-3}{2}\)</p>
+<p>\(\displaystyle\eta=\frac{(3\pi-4)e^\pi+3\pi+12}{3\pi^2-16}\approx 10{,}80\qquad\lambda=\frac{(\pi-4)e^\pi-(3\pi+4)}{3\pi^2-16}\approx-2{,}45\)</p>
+<p><b>c)</b> \(\delta\) doit être le plus petit possible : \(\delta=366\), avec ces valeurs de \(\eta\) et \(\lambda\).</p>
+<p><b>d)</b> \(\bar{h}\) est orthogonal à \(h\ominus\bar{h}\) :</p>
+<p>\(\displaystyle\mathcal{N}(h\ominus\bar{h})^2=\frac{e^{2\pi}-1}{2}-\eta\,\frac{e^\pi+1}{2}-\lambda\,\frac{e^\pi-3}{2}\approx\mathbf{161{,}53}\)</p>
+<p>Avec les valeurs du sujet, on trouverait environ \(165{,}32\) : c’est plus grand, donc ce n’est pas le minimum.</p>
+<p><b>e)</b> Valeur minimale : \(161{,}53\times e^{732}\).</p>
+</section>
+<section class="box"><h2>Problème 2, préliminaire et partie A, I</h2>
+<p><b>Exemple.</b> \(\psi^{(n)}(0)=1\) pour tout \(n\) : \(\displaystyle e^x=\sum_{n=0}^{+\infty}\frac{x^n}{n!}\).</p>
+<p><b>1.</b> Après \(k\) boules blanches, l’urne contient \(b+k\) blanches sur \(b+r+k\) boules. On multiplie les probabilités conditionnelles.</p>
+<p><b>2.</b> Après une première boule blanche, l’urne contient \((b+1\,;r)\) ; après une rouge, \((b\,;r+1)\). Il reste \(n-1\) tirages avec cette nouvelle urne. Les probabilités totales donnent :</p>
+<ul>
+<li>\(n=2\) : \(p_2(b,r)=\frac{b}{b+r}\times\frac{b+1}{b+r+1}+\frac{r}{b+r}\times\frac{b}{b+r+1}\), et ces fractions sont \(p_1(b+1,r)\) et \(p_1(b,r+1)\) ;</li>
+<li>\(n=3\) : même décomposition selon le premier tirage, avec \(p_2\).</li>
+</ul>
+<p><b>3. a)</b> \(p_1(b,r)=\frac{b}{b+r}\). Si c’est vrai au rang \(n-1\) :</p>
+<p>\(\displaystyle p_n(b,r)=\frac{b(b+1)+rb}{(b+r)(b+r+1)}=\frac{b}{b+r}\)</p>
+<p><b>b)</b> \(p_n(3{,}6)=\frac{1}{3}\), donc \(\rho=\mathbf{3}\).</p>
+</section>
+<section class="box"><h2>Problème 2, partie A, II</h2>
+<p><b>1. a)</b> \(U_{2n+2}-U_{2n}=-\frac{1}{(2n+2)!\,3^{2n+2}}+\frac{1}{(2n+3)!\,3^{2n+3}}&lt;0\)</p>
+<p><b>b)</b> \(U_{2n+3}-U_{2n+1}=\frac{1}{(2n+3)!\,3^{2n+3}}-\frac{1}{(2n+4)!\,3^{2n+4}}&gt;0\)</p>
+<p><b>c)</b> \(V_n=-\frac{1}{(2n+2)!\,3^{2n+2}}\to 0\)</p>
+<p><b>2.</b> Récurrence : dériver multiplie par \(-\frac{1}{3}\).</p>
+<p><b>3. a)</b> \(h^{(n)}(0)=\left(-\frac{1}{3}\right)^n\), qu’on divise par \(n!\).</p>
+<p><b>b)</b> On remplace \(x\) par \(x^2\), puis on multiplie par \(x\).</p>
+<p><b>c)</b> À gauche : \(\int_0^1xe^{-x^2/3}dx=\frac{3}{2}(1-e^{-1/3})\). À droite, on intègre terme à terme :</p>
+<p>\(\displaystyle\sum_{n=0}^{+\infty}\frac{(-1)^n}{3^n\,n!\,(2n+2)}=\frac{3}{2}\sum_{n=0}^{+\infty}\frac{(-1)^n}{(n+1)!\,3^{n+1}}\)</p>
+<p>Donc \(\sum_{n=0}^{+\infty}\frac{(-1)^n}{(n+1)!\,3^{n+1}}=1-e^{-1/3}\). En partant de \(n=1\), comme dans le sujet, on retire \(\frac{1}{3}\) : \(\theta=\frac{2}{3}-e^{-1/3}\approx-0{,}05\).</p>
+<p>Le sujet attend \(\theta=-e^{-1/3}\), qui donne bien \(-2e^{1/3}\theta=2\) et l’équation \((E)\). On continue avec \((E)\).</p>
+</section>
+<section class="box"><h2>Problème 2, partie B, questions 1 et 2</h2>
+<p><b>1. a)</b> Récurrence : \(\cos u=\sin\left(u+\frac{\pi}{2}\right)\), et chaque dérivation multiplie par \(\omega\).</p>
+<p><b>b)</b> \(\varphi^{(n)}(0)=\omega^n\sin\frac{n\pi}{2}\) : nul si \(n\) est pair, et égal à \((-1)^m\omega^{2m+1}\) si \(n=2m+1\).</p>
+<p><b>2. a)</b> On reporte \(f\), \(f'\) et \(f''\) dans \(xf''+2f'+\omega^2xf=0\).</p>
+<p><b>b)</b> On décale les indices : \(n\to n+1\) dans la première somme, \(n\to n-1\) dans la seconde.</p>
+<p><b>c)</b> \(n(n+1)+2(n+1)=(n+1)(n+2)\). Le terme constant est \(2a_1\). Tous les coefficients sont nuls : \(a_1=0\) et \(a_{n+1}=\frac{-\omega^2}{(n+1)(n+2)}a_{n-1}\).</p>
+<p><b>d) et e)</b> Récurrences :</p>
+<p>\(\displaystyle a_{2n+3}=\frac{-\omega^2}{(2n+3)(2n+4)}\,a_{2n+1}\qquad a_{2n+2}=\frac{-\omega^2}{(2n+2)(2n+3)}\,a_{2n}\)</p>
+<p><b>f)</b> \(a_1=0\) : les coefficients impairs sont nuls. Il reste \(f(x)=a_0\sum\frac{(-1)^n(\omega x)^{2n}}{(2n+1)!}\).</p>
+<p><b>g)</b> On multiplie et on divise par \(\omega x\) : d’après 1. b, \(f(x)=\lambda\frac{\sin\omega x}{\omega x}\), avec \(\lambda=a_0\).</p>
+<p><b>h)</b> \(xg(x)=\frac{\sin\omega x}{\omega}\). On dérive deux fois : \(xg''+2g'=-\omega\sin\omega x=-\omega^2xg\). (On pose \(g(0)=1\).)</p>
+</section>
+<section class="box"><h2>Problème 2, partie B, questions 3 et 4</h2>
+<p><b>3. a)</b> \(k=Ag\) : \(xk''+2k'+\omega^2xk=A''xg+2A'(xg'+g)+A(xg''+2g'+\omega^2xg)\). Le dernier terme est nul, \(xg=\frac{\sin\omega x}{\omega}\) et \(xg'+g=(xg)'=\cos\omega x\). D’où \((E')\).</p>
+<p><b>b)</b> Sur \(\left]0\,;\frac{\pi}{\omega}\right[\) (avec \(\omega&gt;0\)), \(\sin\omega x&gt;0\) : on divise par \(\frac{\sin\omega x}{\omega}\).</p>
+<p><b>c)</b> Une primitive de \(2\omega\frac{\cos\omega x}{\sin\omega x}\) est \(2\ln(\sin\omega x)\) : \(Z=\frac{C}{\sin^2\omega x}\). On intègre : \(A=-\frac{C}{\omega}\times\frac{\cos\omega x}{\sin\omega x}+\mu\). On pose \(\lambda=-C\).</p>
+<p><b>4.</b> \(\displaystyle k(x)=\frac{\lambda}{\omega}\times\frac{\cos\omega x}{\omega x}+\mu\,\frac{\sin\omega x}{\omega x}\), avec \(\lambda\) et \(\mu\) réels.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
