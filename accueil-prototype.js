@@ -231,8 +231,8 @@
     setSeriesControl(randomSerie, null, "");
     updateGo();
   }).catch(function () {
-    status.textContent = "Le choix guidé est indisponible. Utilisez les cartes ou la recherche.";
-    randomOut.textContent = "Le tirage de sujet est indisponible. Les cartes ci-dessous restent accessibles.";
+    status.textContent = "Le choix guidé est indisponible. Utilisez le menu ou la recherche.";
+    randomOut.textContent = "Le tirage de sujet est indisponible. Le menu de navigation reste accessible.";
   });
 
   /* Fil d'actualité */
@@ -250,12 +250,27 @@
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var phone = window.matchMedia && matchMedia("(max-width: 860px)").matches;
 
+  function feedBadge(item) {
+    var cats = item.categories || [];
+    if (cats.indexOf("concours") !== -1) return { key: "concours", label: "Concours" };
+    if (cats.indexOf("universites") !== -1) return { key: "universites", label: "Universités" };
+    if (cats.indexOf("site") !== -1) return { key: "site", label: "Nouveauté du site" };
+    if (cats.indexOf("autres") !== -1) return { key: "autres", label: "Autres" };
+    return { key: "education", label: "Éducation" };
+  }
+
+  function badgeNode(item) {
+    var badge = feedBadge(item);
+    return el("span", { class: "ap-badge ap-badge-" + badge.key }, badge.label);
+  }
+
   function itemNode(item, clone) {
     var a = el("a", { class: "ap-item", href: hrefFor(item.url) });
     if (/^https?:/i.test(item.url)) { a.target = "_blank"; a.rel = "noopener"; }
     if (clone) a.setAttribute("tabindex", "-1");
+    a.appendChild(badgeNode(item));
     a.appendChild(el("b", null, item.titre));
-    a.appendChild(el("span", { class: "ap-meta" }, (item.date_libelle || item.date) + " · " + item.source));
+    a.appendChild(el("span", { class: "ap-meta" }, (item.date_libelle || item.date) + (item.source ? " · " + item.source : "")));
     return a;
   }
 
@@ -275,10 +290,11 @@
     if (pinned && (filter === "all" || (pinned.categories || []).indexOf(filter) !== -1)) {
       pinBox.hidden = false;
       pinBox.appendChild(el("div", { class: "ap-kicker" }, "À la une"));
+      pinBox.appendChild(badgeNode(pinned));
       var a = el("a", { href: hrefFor(pinned.url) }, pinned.titre);
       if (/^https?:/i.test(pinned.url)) { a.target = "_blank"; a.rel = "noopener"; }
       pinBox.appendChild(a);
-      pinBox.appendChild(el("span", { class: "ap-meta" }, (pinned.date_libelle || pinned.date) + " · " + pinned.source));
+      pinBox.appendChild(el("span", { class: "ap-meta" }, (pinned.date_libelle || pinned.date) + (pinned.source ? " · " + pinned.source : "")));
     } else {
       pinBox.hidden = true;
     }
@@ -323,8 +339,6 @@
     all.addEventListener("click", function () { filter = "all"; syncFilters(); renderFeed(); });
     filtersBox.appendChild(all);
     (feed.filtres || []).forEach(function (f) {
-      var has = feed.items.some(function (it) { return (it.categories || []).indexOf(f.id) !== -1; });
-      if (!has) return;
       var b = el("button", { type: "button", "aria-pressed": "false", "data-filter": f.id }, f.label);
       b.addEventListener("click", function () { filter = f.id; syncFilters(); renderFeed(); });
       filtersBox.appendChild(b);
@@ -338,6 +352,7 @@
   }
 
   function renderAvenir() {
+    if (!avenir || !avenirList) return;
     var list = (feed && feed.a_venir) || [];
     var today = new Date();
     today.setHours(0, 0, 0, 0);

@@ -109,3 +109,65 @@
 
 /* Sous-menus : le libellé long ne doit pas élargir la page. */
 .lvl .sub a{white-space:normal;overflow-wrap:anywhere}
+
+/* Lignes cliquables du tableau « Le site en chiffres ». */
+.ap-stats-table tbody tr.ap-linkrow{position:relative;cursor:pointer}
+.ap-stats-table tbody th a{color:var(--blue);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+.ap-stats-table tbody th a::after{content:"";position:absolute;inset:0}
+.ap-stats-table .ap-go{display:inline-block;margin-left:.2rem;font-weight:600;text-decoration:none;color:var(--blue)}
+.ap-stats-table .ap-main th{font-weight:700;padding-left:.85rem}
+.ap-stats-table .ap-main th,.ap-stats-table .ap-main td{transition:background-color .15s ease,filter .15s ease}
+.ap-stats-table .ap-main-cfee th,.ap-stats-table .ap-main-cfee td{background:#e5f4ec}
+.ap-stats-table .ap-main-bfem th,.ap-stats-table .ap-main-bfem td{background:#e3eefb}
+.ap-stats-table .ap-main-bac th,.ap-stats-table .ap-main-bac td{background:#fbf4d4}
+.ap-stats-table .ap-main-concours th,.ap-stats-table .ap-main-concours td{background:#f8e8e6}
+.ap-stats-table .ap-main-cfee th{box-shadow:inset 4px 0 0 #00853f}
+.ap-stats-table .ap-main-bfem th{box-shadow:inset 4px 0 0 #1b5fc4}
+.ap-stats-table .ap-main-bac th{box-shadow:inset 4px 0 0 #8a7300}
+.ap-stats-table .ap-main-concours th{box-shadow:inset 4px 0 0 #b23a32}
+.ap-stats-table .ap-main-cfee:hover th,.ap-stats-table .ap-main-cfee:hover td,.ap-stats-table .ap-main-cfee:focus-within th,.ap-stats-table .ap-main-cfee:focus-within td{background:#d3eddf}
+.ap-stats-table .ap-main-bfem:hover th,.ap-stats-table .ap-main-bfem:hover td,.ap-stats-table .ap-main-bfem:focus-within th,.ap-stats-table .ap-main-bfem:focus-within td{background:#d2e4f8}
+.ap-stats-table .ap-main-bac:hover th,.ap-stats-table .ap-main-bac:hover td,.ap-stats-table .ap-main-bac:focus-within th,.ap-stats-table .ap-main-bac:focus-within td{background:#f6ebbc}
+.ap-stats-table .ap-main-concours:hover th,.ap-stats-table .ap-main-concours:hover td,.ap-stats-table .ap-main-concours:focus-within th,.ap-stats-table .ap-main-concours:focus-within td{background:#f3d9d6}
+.ap-stats-table .ap-sub.ap-linkrow:hover th,.ap-stats-table .ap-sub.ap-linkrow:hover td,.ap-stats-table .ap-sub.ap-linkrow:focus-within th,.ap-stats-table .ap-sub.ap-linkrow:focus-within td{background:var(--blue-tint)}
+.ap-stats-table tbody th a:hover{text-decoration-thickness:2px}
+[data-theme="dark"] .ap-stats-table .ap-main-cfee th,[data-theme="dark"] .ap-stats-table .ap-main-cfee td{background:#143024}
+[data-theme="dark"] .ap-stats-table .ap-main-bfem th,[data-theme="dark"] .ap-stats-table .ap-main-bfem td{background:#16263c}
+[data-theme="dark"] .ap-stats-table .ap-main-bac th,[data-theme="dark"] .ap-stats-table .ap-main-bac td{background:#2c2816}
+[data-theme="dark"] .ap-stats-table .ap-main-concours th,[data-theme="dark"] .ap-stats-table .ap-main-concours td{background:#301c1e}
+[data-theme="dark"] .ap-stats-table .ap-main-cfee th{box-shadow:inset 4px 0 0 #3dbe78}
+[data-theme="dark"] .ap-stats-table .ap-main-bfem th{box-shadow:inset 4px 0 0 #8fb3ff}
+[data-theme="dark"] .ap-stats-table .ap-main-bac th{box-shadow:inset 4px 0 0 #e0c84a}
+[data-theme="dark"] .ap-stats-table .ap-main-concours th{box-shadow:inset 4px 0 0 #f0a0a0}
+[data-theme="dark"] .ap-stats-table .ap-main-cfee:hover th,[data-theme="dark"] .ap-stats-table .ap-main-cfee:hover td,[data-theme="dark"] .ap-stats-table .ap-main-cfee:focus-within th,[data-theme="dark"] .ap-stats-table .ap-main-cfee:focus-within td{background:#1b4030}
+[data-theme="dark"] .ap-stats-table .ap-main-bfem:hover th,[data-theme="dark"] .ap-stats-table .ap-main-bfem:hover td,[data-theme="dark"] .ap-stats-table .ap-main-bfem:focus-within th,[data-theme="dark"] .ap-stats-table .ap-main-bfem:focus-within td{background:#1d3350}
+[data-theme="dark"] .ap-stats-table .ap-main-bac:hover th,[data-theme="dark"] .ap-stats-table .ap-main-bac:hover td,[data-theme="dark"] .ap-stats-table .ap-main-bac:focus-within th,[data-theme="dark"] .ap-stats-table .ap-main-bac:focus-within td{background:#3a341c}
+[data-theme="dark"] .ap-stats-table .ap-main-concours:hover th,[data-theme="dark"] .ap-stats-table .ap-main-concours:hover td,[data-theme="dark"] .ap-stats-table .ap-main-concours:focus-within th,[data-theme="dark"] .ap-stats-table .ap-main-concours:focus-within td{background:#402628}
+@media (max-width:420px){
+  .ap-stats-table .ap-main th{padding-left:.65rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .ap-stats-table .ap-main th,.ap-stats-table .ap-main td{transition:none}
+}
+
+/* Fil d’actualités : badge de source, titre principal, date discrète. */
+.ap-badge{display:inline-block;margin:0 0 .28rem;padding:.08rem .45rem;border-radius:999px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;font-weight:600;letter-spacing:.02em;line-height:1.45;border:1px solid transparent}
+.ap-item b,.ap-pin a{color:var(--ink)}
+.ap-meta{color:var(--ink-2);font-size:.78rem;margin-top:.22rem}
+.ap-badge-mirador{background:#e5f4ec;color:#0b5a32;border-color:#b7dcc6}
+.ap-badge-bac{background:#1b3a6b;color:#fff;border-color:#1b3a6b}
+.ap-badge-concours{background:#f8e8e6;color:#8a2a24;border-color:#e4c4c0}
+.ap-badge-education{background:#e3eefb;color:#1b3a6b;border-color:#c5d7ee}
+.ap-badge-mesri{background:#efe8f8;color:#4c2d7a;border-color:#d5c6ea}
+.ap-badge-universites{background:#e7f3f1;color:#0d5c56;border-color:#b7d8d3}
+.ap-badge-site{background:#eef2f5;color:#243140;border-color:#d3dce3}
+[data-theme="dark"] .ap-badge-mirador{background:#143024;color:#b7ebc9;border-color:#2d5a40}
+[data-theme="dark"] .ap-badge-bac{background:#d6e4ff;color:#10203a;border-color:#d6e4ff}
+[data-theme="dark"] .ap-badge-concours{background:#3a2224;color:#ffd0cc;border-color:#6a3c3e}
+[data-theme="dark"] .ap-badge-education{background:#1a2c44;color:#d5e6ff;border-color:#34527a}
+[data-theme="dark"] .ap-badge-mesri{background:#2a2140;color:#e4d4ff;border-color:#534572}
+[data-theme="dark"] .ap-badge-universites{background:#14332f;color:#b7ebe4;border-color:#2d5c56}
+[data-theme="dark"] .ap-badge-site{background:#243140;color:#e8f0f7;border-color:#3c4d60}
+
+.ap-badge-autres{background:#f3efe6;color:#5c4a32;border-color:#ddd2bf}
+[data-theme="dark"] .ap-badge-autres{background:#2c2820;color:#ead9bc;border-color:#5a4e3a}
