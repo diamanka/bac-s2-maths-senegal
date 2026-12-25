@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2017, terminale — Sciences physiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2017, terminale — Sciences physiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2017_phys.pdf">Voir le sujet (PDF)</a>
+<section class="box piege"><h2>Erreurs dans les tableaux du sujet</h2>
+<ul>
+<li><b>F-2-5-3</b> : la période du césium 134 est de <b>2,1 ans</b>, et non 21 ans. Le nucléide écrit \(^{95}_{30}\)Zn est le <b>zirconium</b> \(^{95}_{40}\)Zr.</li>
+<li><b>D-3</b> : les masses données sont celles des atomes, électrons compris. On suit les données du sujet, et on signale l’écart.</li>
+</ul>
+</section>
+<section class="box"><h2>Partie A : le texte</h2>
+<p><b>A-1</b> La matière est faite de particules séparées par du vide ; elle n’est pas continue.</p>
+<p><b>A-2</b> L’atome : un noyau et des électrons. Le noyau : des protons et des neutrons (nucléons). <b>A-3</b> α, β et γ.</p>
+<p><b>A-4</b> 6 août 1945 (Hiroshima) et 9 août 1945 (Nagasaki). <b>A-5</b> Rutherford.</p>
+</section>
+<section class="box"><h2>Partie B : l’expérience de Rutherford</h2>
+<p><b>B-1</b> \(m_\alpha=2m_p+2m_n=\mathbf{6{,}694.10^{-27}}\) kg ; \(q=+2e=\mathbf{3{,}2.10^{-19}}\) C.</p>
+<p><b>B-2-1</b> \(\frac{m_\alpha}{m_\alpha+2m_e}=\mathbf{0{,}9997}\) : presque toute la masse de l’atome est dans le <b>noyau</b>.</p>
+<p><b>B-2-2</b> \(79m_p+118m_n=\mathbf{3{,}30.10^{-25}}\) kg.</p>
+<p><b>B-2-3</b> \(\frac{m_\alpha}{m_{Au}}=\mathbf{0{,}020}\) : le noyau d’or est 49 fois plus lourd. Il bouge à peine, comme un mur que frappe une balle.</p>
+<p><b>B-3-1</b> Sur les <b>noyaux</b> d’or.</p>
+<p><b>B-3-2</b> \(\frac{r_a}{r_n}\approx\mathbf{20\,000}\). Oui : si le noyau était une bille de 1 cm, l’atome aurait 200 m de rayon… presque vide.</p>
+<p><b>B-3-3</b> Elle est <b>repoussée</b>. Elle est positive : le noyau est donc chargé <b>positivement</b>.</p>
+<p><b>B-3-4</b> Elles arrivent presque de face sur un noyau : la répulsion les arrête, puis les renvoie.</p>
+</section>
+<section class="box"><h2>Partie C : au cœur de l’atome</h2>
+<p><b>C-1</b> \(r_n=1{,}25.10^{-15}\times\sqrt[3]{197}=\mathbf{7{,}3.10^{-15}}\) m, très proche des \(7.10^{-15}\) m de la partie B.</p>
+<p><b>C-2</b> <b>Non.</b> Les propriétés chimiques dépendent des électrons, donc de \(Z\). Des isobares ont des \(Z\) différents : ce sont des éléments différents.</p>
+<p><b>C-3</b> \(2q_u+q_d=e\) et \(q_u+2q_d=0\) : \(q_u=\mathbf{+\frac{2}{3}e}\) et \(q_d=\mathbf{-\frac{1}{3}e}\). Les quarks portent une fraction de la charge élémentaire, mais ils ne sont jamais observés seuls.</p>
+</section>
+<section class="box"><h2>Partie D : énergie de liaison</h2>
+<p><b>D-1</b> \(m=\frac{E_0}{c^2}\) : une énergie (J ou MeV) divisée par \(c^2\).</p>
+<p><b>D-2</b> \(\frac{1{,}66056.10^{-27}\times c^2}{e}\) : avec \(c=2{,}998.10^8\) m/s et \(e=1{,}602.10^{-19}\) C, on trouve 931,5 MeV. (Avec les valeurs arrondies du sujet, 934 MeV.)</p>
+<p><b>D-3-1</b> \(\Delta M=M-(Zm_p+Nm_n)\), négatif. Deutérium : \(\Delta M=\mathbf{-1{,}84.10^{-3}}\) u et \(\frac{|\Delta M|}{M}=\mathbf{9{,}1.10^{-4}}\). C’est 60 000 fois plus que la perte due aux forces électromagnétiques : l’interaction forte est bien plus intense.</p>
+<p><b>D-3-2-1</b></p>
+<div class="tbl"><table>
+<tr><th>Nucléide</th><th>\(E_l\) (eV)</th><th>\(E_l/A\) (MeV)</th></tr>
+<tr><td>\(^2\)H</td><td>\(-1{,}71.10^6\)</td><td>\(-0{,}86\)</td></tr>
+<tr><td>\(^{16}\)O</td><td>\(-1{,}24.10^8\)</td><td>\(-7{,}7\)</td></tr>
+<tr><td>\(^{235}\)U</td><td>\(-1{,}74.10^9\)</td><td>\(-7{,}4\)</td></tr>
+</table></div>
+<p>(En retirant la masse des électrons : \(-2{,}2\) MeV ; \(-128\) MeV ; \(-1\,784\) MeV, soit \(-1{,}1\) ; \(-8{,}0\) et \(-7{,}6\) MeV par nucléon, comme sur la courbe d’Aston.)</p>
+<p><b>D-3-2-2</b> \(E_l=\mathbf{-1\,744}\) MeV, à moins de 0,5 % des \(-1\,737\) MeV du tableau : la formule est bonne.</p>
+<p><b>D-3-2-3</b> \(\frac{1{,}71.10^6}{13{,}6}\approx\mathbf{126\,000}\) : le noyau est bien plus <b>stable</b> que l’atome. Quelques eV suffisent pour arracher l’électron ; il faut des MeV pour casser le noyau.</p>
+</section>
+<section class="box"><h2>Partie E-1 à E-3 : courbe d’Aston</h2>
+<p><b>E-1 a)</b> Minimum à \(\mathbf{-8{,}8}\) MeV par nucléon, pour \(A=56\) : le <b>fer</b>. C’est l’un des noyaux les plus stables. <b>b)</b> Entre \(-8{,}8\) et \(-8\) MeV par nucléon environ.</p>
+<p><b>E-2</b> Pour les trois, \(A=2Z\) : autant de protons que de neutrons, ils sont donc <b>stables</b>. Oui : ils sont nettement plus bas sur la courbe que leurs voisins (\(^2\)H, \(^3\)H, \(^6\)Li).</p>
+<p><b>E-3</b> Fusion : les noyaux <b>légers</b> (\(^2\)H, \(^3\)H, \(^6\)Li…). Fission : les noyaux <b>lourds</b> (\(^{235}\)U…). Dans les deux cas, les produits sont plus proches du fer, donc plus stables.</p>
+</section>
+<section class="box"><h2>Partie E-4 : force nucléaire</h2>
+<p><b>E-4-1</b> \(\displaystyle F(r)=-C\,e^{-r/r_0}\left(\frac{1}{r^2}+\frac{1}{r\,r_0}\right)\) : attractive.</p>
+<p><b>E-4-2</b> \(|F(r_0)|=\frac{2C}{e\,r_0^2}=\mathbf{5{,}1.10^3}\) N et \(|F(4r_0)|=\frac{5C}{16e^4r_0^2}=\mathbf{40}\) N : 130 fois moins. La portée est très courte.</p>
+<p><b>E-4-3-1</b> \(F=\frac{e^2}{4\pi\varepsilon_0r^2}=\mathbf{8{,}2.10^{-8}}\) N.</p>
+<p><b>E-4-3-2</b> Dans le noyau, la force nucléaire est environ \(6.10^{10}\) fois plus grande que celle qui retient l’électron. Même à distance égale (\(r_0\)), elle dépasse 32 fois la répulsion de deux protons (160 N). L’affirmation est <b>confirmée</b>, mais à courte distance seulement.</p>
+</section>
+<section class="box"><h2>Partie F-1-1 et F-1-2 : radioactivité</h2>
+<p><b>F-1-1</b> Conservation du nombre de nucléons \(A\), de la charge \(Z\), de l’énergie totale et de la quantité de mouvement.</p>
+<p><b>F-1-2-1 a)</b> Les α, positives, montent et tournent vers la droite : \(\vec{B}\) <b>sort de la feuille</b>. Les β tournent dans l’autre sens : leur charge est <b>négative</b>.</p>
+<p><b>b)</b> \(R=\frac{mv}{|q|B}\). L’électron est environ 7 300 fois plus léger qu’une particule α : son rayon est bien plus petit, il est plus dévié. Le rayonnement γ est fait de photons, sans charge : aucune force.</p>
+<p><b>F-1-2-2 a)</b> \(^A_ZX\rightarrow{}^{\ 0}_{-1}e+{}^{A'}_{Z'}Y\) : \(A'=A\) et \(Z'=Z+1\). <b>b)</b> \(^A_ZX\rightarrow{}^0_1e+{}^{A'}_{Z'}Y\) : \(A'=A\) et \(Z'=Z-1\). <b>c)</b> \(^A_ZX\rightarrow{}^4_2He+{}^{A'}_{Z'}Y\) : \(A'=A-4\) et \(Z'=Z-2\).</p>
+</section>
+<section class="box"><h2>Partie F-1-3 : bombe au cobalt</h2>
+<p><b>F-1-3-1</b> \(\gamma_1\) : \(2{,}5-1{,}33=\mathbf{1{,}17}\) MeV ; \(\gamma_2\) : \(\mathbf{1{,}33}\) MeV.</p>
+<p><b>F-1-3-2 a)</b> \(100\times 3.10^{-3}=\mathbf{0{,}3}\) J.</p>
+<p><b>b)</b> Chaque noyau donne \(1{,}17+1{,}33=2{,}5\) MeV \(=4.10^{-13}\) J : \(\frac{0{,}3}{4.10^{-13}}=\mathbf{7{,}5.10^{11}}\) désexcitations de chaque type.</p>
+<p><b>c)</b> \(30\times 2\) min \(=3\,600\) s : \(\mathbf{2{,}1.10^8}\) noyaux par seconde.</p>
+</section>
+<section class="box"><h2>Partie F-1-4 : loi de décroissance</h2>
+<p><b>F-1-4-1</b> \(\frac{N_0}{2}=N_0e^{-\lambda T}\) : \(T=\frac{\ln 2}{\lambda}\)</p>
+<p><b>F-1-4-2 a)</b> \(A=-\frac{dN}{dt}=\lambda N_0e^{-\lambda t}=\lambda N\), et \(\lambda=\frac{0{,}693}{T}\). <b>b)</b> \(A=A_0e^{-\lambda t}\)</p>
+<p><b>F-1-4-3 a)</b> \(^{14}_6C\rightarrow{}^{14}_7N+{}^{\ 0}_{-1}e\) <b>b)</b> \(t=\frac{T}{\ln 2}\ln\frac{A_0}{A}=\frac{5730}{0{,}693}\ln\frac{0{,}2}{0{,}03}\approx\mathbf{15\,700}\) ans.</p>
+</section>
+<section class="box"><h2>Partie F-2-1 et F-2-2 : fission et fusion</h2>
+<p><b>F-2-1 a)</b> \(x=236-94-140=\mathbf{2}\) et \(Z=92-39=\mathbf{53}\). \(\Delta m=0{,}1925\) u : \(\mathbf{179}\) MeV. Elle apparaît sous forme d’énergie <b>cinétique</b> des noyaux et des neutrons (donc de chaleur) et de rayonnement γ.</p>
+<p><b>b)</b> Une fission libère des neutrons, qui provoquent d’autres fissions, et ainsi de suite.</p>
+<p><b>c)</b> Bombe : tous les neutrons servent, le nombre de fissions grandit très vite, d’où l’explosion. Centrale : des barres absorbent les neutrons en trop ; en moyenne, un seul neutron par fission en provoque une autre, et la puissance reste constante.</p>
+<p><b>F-2-2</b> (A) : \(2\times 2{,}014102-3{,}01605-1{,}00785=0{,}00430\) u, soit \(\mathbf{4{,}0}\) MeV. (B) : \(0{,}00351\) u, soit \(\mathbf{3{,}3}\) MeV.</p>
+<p><b>a)</b> En moyenne 3,64 MeV pour deux noyaux, donc \(\mathbf{1{,}8}\) MeV par noyau de deutérium. <b>b)</b> Par nucléon : 0,9 MeV, contre \(\frac{179}{236}=0{,}76\) MeV pour la fission. <b>À masse égale, la fusion libère plus d’énergie</b>.</p>
+</section>
+<section class="box"><h2>Partie F-2-3 : bombes A et H</h2>
+<p><b>F-2-3-1</b> Hiroshima (14 kt) : \(\mathbf{5{,}9.10^{13}}\) J. Nagasaki (21 kt) : \(\mathbf{8{,}8.10^{13}}\) J, soit \(\mathbf{2{,}1.10^7}\) kg de TNT (21 000 tonnes).</p>
+<p><b>F-2-3-2</b> Le souffle, la chaleur et les incendies, l’irradiation immédiate, les retombées radioactives ; puis cancers, malformations, terres contaminées.</p>
+<p><b>F-2-3-3 a)</b> \(y\) : \(^1_1H\) (proton) ; \(x\) : \(^1_0n\) (neutron) ; \(w\), \(v\) et \(u\) : \(^4_2He\) (hélium 4).</p>
+<p><b>b)</b> La réaction <b>(5)</b> : 22,2 MeV. Par nucléon, c’est la réaction (3) : \(\frac{17{,}5}{5}=3{,}5\) MeV, contre \(\frac{22{,}2}{8}=2{,}8\) MeV.</p>
+</section>
+<section class="box"><h2>Partie F-2-4 : les dangers des rayonnements</h2>
+<p><b>F-2-4-1</b> Quand elle se trouve près d’une source : le rayonnement la traverse de l’<b>extérieur</b>.</p>
+<p><b>F-2-4-2</b> Quand des produits radioactifs se déposent sur la peau ou <b>entrent dans le corps</b> (air, eau, aliments).</p>
+<p><b>F-2-4-3</b> <b>Oui</b> : à dose absorbée égale, les α sont plus nocifs que les β.</p>
+<p><b>F-2-4-4</b> Combinaison, gants, masque, écrans de plomb ou de béton ; rester peu de temps et loin de la source ; dosimètre ; douche et contrôle à la sortie ; ne pas manger ni fumer sur place.</p>
+<p><b>F-2-4-5</b> Certains produits ont une longue période : ils restent des dizaines d’années dans le sol et les aliments. Et les rayonnements abîment les cellules, y compris les cellules reproductrices.</p>
+<p><b>F-2-4-6</b> Télévision : 10 µSv ; montre : 5 à 100 µSv. C’est bien moins que l’irradiation naturelle (940 µSv) et que les 0,05 Sv du second tableau. Mais les doses s’ajoutent : on évite les expositions inutiles, et on ne reste pas collé à l’écran. Le téléphone ne figure pas dans les tableaux : il émet des ondes radio, qui n’ionisent pas la matière ; par prudence, on limite les longs appels ou on utilise des écouteurs.</p>
+</section>
+<section class="box"><h2>Partie F-2-5 : Tchernobyl</h2>
+<p><b>F-2-5-1</b> Un réacteur instable à certains régimes, qui pouvait s’emballer ; et l’<b>absence d’enceinte de confinement</b>.</p>
+<p><b>F-2-5-2 a)</b> Prendre très vite des comprimés d’iode stable ; ne pas consommer le lait, l’eau et les légumes de la zone ; s’éloigner. <b>b)</b> 21 jours : \(2^{-21/8}=0{,}16\). Il en reste <b>16 %</b>.</p>
+<p><b>F-2-5-3 a)</b> \(\mathbf{735\,000}\) Bq. <b>b)</b> Celui de plus courte période : \(^{95}\)Zr (64 jours). <b>c)</b> \(A=A_0\times 2^{-t/T}\), avec \(t=2\) ans :</p>
+<div class="tbl"><table>
+<tr><th>Nucléide</th><th>\(A\) après 2 ans (Bq)</th></tr>
+<tr><td>\(^{137}\)Cs</td><td>52 500</td></tr>
+<tr><td>\(^{134}\)Cs (21 ans)</td><td>26 200</td></tr>
+<tr><td>\(^{106}\)Ru</td><td>19 000</td></tr>
+<tr><td>\(^{95}\)Zr</td><td>105</td></tr>
+<tr><td>\(^{144}\)Ce</td><td>51 300</td></tr>
+</table></div>
+<p>Total : \(\mathbf{149\,000}\) Bq, soit une baisse de \(\mathbf{80}\) %. (Avec la vraie période du césium 134 : 14 500 Bq, total 137 000 Bq, baisse de 81 %.)</p>
+</section>
+<section class="box"><h2>Partie F-2-6 : la centrale</h2>
+<p><b>F-2-6-1 a)</b> Dans le générateur de vapeur, l’eau du circuit primaire chauffe celle du secondaire, qui devient vapeur. La vapeur fait tourner la turbine, redevient liquide dans le condenseur, refroidi par le circuit tertiaire ; une pompe la renvoie au générateur de vapeur.</p>
+<p><b>b)</b> Thermique en mécanique : la <b>turbine</b>. Mécanique en électrique : l’<b>alternateur</b>. <b>c)</b> L’<b>induction électromagnétique</b>.</p>
+<p><b>F-2-6-2</b> \(0{,}193\times 931{,}5=180\) MeV par noyau. Par mole : \(\mathbf{1{,}08.10^{26}}\) MeV \(=\mathbf{1{,}73.10^{13}}\) J.</p>
+<p><b>F-2-6-3</b> Énergie électrique en un an : \(3{,}16.10^{16}\) J ; énergie nucléaire : \(\frac{3{,}16.10^{16}}{0{,}25}=1{,}26.10^{17}\) J, soit 7 290 mol : \(m\approx\mathbf{1\,700}\) kg.</p>
+<p><b>F-2-6-4</b> \(m'=\frac{1{,}26.10^{17}}{45.10^6}=\mathbf{2{,}8.10^9}\) kg, soit 2,8 millions de tonnes.</p>
+<p><b>F-2-6-5 a)</b> Un noyau de deutérium et un noyau de tritium s’unissent en un noyau d’hélium 4 et libèrent un neutron. Des fusions de ce genre ont lieu au cœur des <b>étoiles</b>, comme le Soleil.</p>
+<p><b>b)</b> \(\frac{1{,}26.10^{17}}{2{,}82.10^{-12}}=4{,}5.10^{28}\) réactions, de \(5{,}030\) u chacune : \(m''\approx\mathbf{374}\) kg. C’est 4,6 fois moins que l’uranium, et 7,5 millions de fois moins que le pétrole.</p>
+<p><b>c)</b> Beaucoup d’énergie pour peu de matière ; le deutérium est abondant dans l’eau de mer ; pas de CO\(_2\), peu de déchets radioactifs à longue vie, pas de risque d’emballement. Mais il faut atteindre et maintenir plus de 100 millions de degrés : ce n’est pas encore maîtrisé.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

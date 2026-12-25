@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2015, terminale — Sciences physiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2015, terminale — Sciences physiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2015_phys.pdf">Voir le sujet (PDF)</a>
+<section class="box piege"><h2>Il manque une page</h2>
+<p>Le <b>document annexe</b> (enregistrement des deux palets, partie B-1) n’est pas dans notre copie. On donne la méthode et les résultats que les mesures doivent montrer, sans valeurs numériques.</p>
+</section>
+<section class="box"><h2>Partie A : le texte</h2>
+<p><b>A-1</b> Un choc direct entre deux objets. <b>A-2</b> Les chocs continuels des molécules du gaz contre les parois.</p>
+<p><b>A-3</b> L’expérience de Rutherford et l’effet Compton (ou l’effet photoélectrique). <b>A-4</b> De 100 GeV à quelques TeV.</p>
+<p><b>A-5</b> Macroscopique : le choc de deux boules de billard ; le choc d’un objet avec le sol. Atomique : les chocs entre molécules dans une réaction chimique ; les chocs des électrons avec les défauts du réseau d’un métal.</p>
+</section>
+<section class="box"><h2>Partie B-1 : les deux palets</h2>
+<p><b>B-1-1</b> Avant et après le choc, les points sont alignés et régulièrement espacés : mouvements <b>rectilignes uniformes</b>. Au choc, la direction et la vitesse changent.</p>
+<p><b>B-1-2-1</b> \(m_A\overrightarrow{GG_A}+m_B\overrightarrow{GG_B}=\vec{0}\) donne \((m_A+m_B)\overrightarrow{G_AG}=m_B\overrightarrow{G_AG_B}\). Ici \(G_AG=\frac{2}{3}G_AG_B\).</p>
+<p><b>B-1-2-2</b> Pour chaque instant, on mesure \(G_AG_B\), on calcule les deux tiers et on place \(G\) à partir de \(G_A\). Exemple de figure :</p>
+<div class="fig"><svg viewBox="0 0 360 170" xmlns="http://www.w3.org/2000/svg" style="max-width:360px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M30 20L165 73" stroke="#1b5fc1" stroke-width="2" fill="none" /><path d="M170 75L161 75L164 69Z" fill="#1b5fc1"/><path d="M30 160L166 78" stroke="#1e8449" stroke-width="2" fill="none" /><path d="M170 75L165 82L161 76Z" fill="#1e8449"/><path d="M170 75L325 12" stroke="#1b5fc1" stroke-width="2" fill="none" /><path d="M330 10L324 16L321 10Z" fill="#1b5fc1"/><path d="M170 75L325 43" stroke="#1e8449" stroke-width="2" fill="none" /><path d="M330 42L323 47L321 40Z" fill="#1e8449"/><circle cx="210" cy="64" r="3.5" fill="#c0392b"/><circle cx="250" cy="53" r="3.5" fill="#c0392b"/><circle cx="290" cy="42" r="3.5" fill="#c0392b"/><circle cx="30" cy="20" r="3.5" fill="#1b5fc1"/><circle cx="30" cy="160" r="3.5" fill="#1e8449"/><circle cx="30" cy="113" r="3.5" fill="#c0392b"/><circle cx="65" cy="34" r="3.5" fill="#1b5fc1"/><circle cx="65" cy="139" r="3.5" fill="#1e8449"/><circle cx="65" cy="104" r="3.5" fill="#c0392b"/><circle cx="100" cy="48" r="3.5" fill="#1b5fc1"/><circle cx="100" cy="118" r="3.5" fill="#1e8449"/><circle cx="100" cy="94" r="3.5" fill="#c0392b"/><circle cx="135" cy="61" r="3.5" fill="#1b5fc1"/><circle cx="135" cy="96" r="3.5" fill="#1e8449"/><circle cx="135" cy="85" r="3.5" fill="#c0392b"/><text x="8" y="24" fill="#1b5fc1">A</text><text x="8" y="164" fill="#1e8449">B</text><text x="8" y="118" fill="#c0392b">G</text><text x="172" y="95" fill="currentColor">choc</text></svg>
+</div>
+<p><b>B-1-2-3</b> Le système est pseudo-isolé : \(G\) a un mouvement <b>rectiligne uniforme</b>, avec la même vitesse avant et après le choc. On la calcule sur plusieurs intervalles : \(V_G=\frac{G(t_0)G(t_3)}{3T}\), avec \(T=0{,}080\) s. La quantité de mouvement du système, \((m_A+m_B)\vec{V}_G\), <b>se conserve</b>.</p>
+<p><b>B-1-2-4-1</b> On encadre l’instant : \(V_A(t_3)=\frac{G_A(t_2)G_A(t_4)}{2T}\) et \(V_A(t_5)=\frac{G_A(t_4)G_A(t_6)}{2T}\). \(P_A=0{,}100\,V_A\) et \(P_B=0{,}200\,V_B\).</p>
+<p><b>B-1-2-4-2</b> On doit trouver \(\Delta\vec{P}_A=-\Delta\vec{P}_B\) : ce que perd un palet, l’autre le gagne.</p>
+<p><b>B-1-2-4-3</b> \(\vec{I}_A=\vec{F}_{B/A}\Delta t=\Delta\vec{P}_A\) et \(\vec{I}_B=\vec{F}_{A/B}\Delta t=\Delta\vec{P}_B\). Donc \(\vec{F}_{B/A}=\frac{\Delta\vec{P}_A}{\Delta t}\) et \(\vec{F}_{A/B}=\frac{\Delta\vec{P}_B}{\Delta t}\).</p>
+<p>Quand \(\Delta t\to 0\) : \(\vec{F}=\frac{d\vec{P}}{dt}\), la <b>deuxième loi de Newton</b>. Et \(\vec{F}_{A/B}=-\vec{F}_{B/A}\) : c’est le principe des <b>actions réciproques</b>.</p>
+</section>
+<section class="box"><h2>Partie B-2 : le véhicule</h2>
+<p><b>B-2-1</b> Mouvement uniforme : \(F_m=F_r+Mg\sin\alpha\), avec \(\tan\alpha=\frac{5}{100}\) (\(\alpha=2{,}9°\)) : \(F_m=900+636\approx\mathbf{1{,}54.10^3}\) N.</p>
+<p><b>B-2-2-1</b> \(D_R=v_0t_R\) ; et \(0-v_0^2=2a_fD_F\). Donc \(\displaystyle D_A=v_0t_R-\frac{v_0^2}{2a_f}\), avec \(a_f&lt;0\).</p>
+<p><b>B-2-2-2</b> \(Ma_f=-F_R=-fMg\) : \(a_f=-fg\). \(\displaystyle D_A=v_0t_R+\frac{v_0^2}{2fg}=25+39{,}9\approx\mathbf{65}\) m.</p>
+<p><b>B-2-3-1</b> \(\frac{1}{2}Mv_B^2=F_dd\) : \(F_d=\frac{Mv_B^2}{2d}=\mathbf{2{,}1.10^5}\) N.</p>
+<p><b>B-2-3-2</b> \(a_d=\frac{F_d}{M}=\mathbf{161}\) m/s\(^2\), soit 16 fois \(g\).</p>
+<p><b>B-2-4</b> 50 km/h \(&gt;\) 24 km/h et \(16\,g&gt;2{,}5\,g\) : <b>oui, il se déclenche</b>.</p>
+</section>
+<section class="box"><h2>Partie B-3 : chocs de sphères</h2>
+<p><b>B-3-1</b> On résout \(m_1\vec{v}_1+m_2\vec{v}_2=m_1\vec{v}'_1+m_2\vec{v}'_2\) avec \(\vec{v}'_1-\vec{v}'_2=-k(\vec{v}_1-\vec{v}_2)\) :</p>
+<p>\(\displaystyle\vec{v}'_1=\frac{(m_1-km_2)\vec{v}_1+(1+k)m_2\vec{v}_2}{m_1+m_2}\)</p>
+<p>\(\displaystyle\vec{v}'_2=\frac{(1+k)m_1\vec{v}_1+(m_2-km_1)\vec{v}_2}{m_1+m_2}\)</p>
+<p><b>B-3-2</b> \(k=1\) : \(\vec{v}'_1=\frac{(m_1-m_2)\vec{v}_1+2m_2\vec{v}_2}{m_1+m_2}\) et \(\vec{v}'_2=\frac{2m_1\vec{v}_1+(m_2-m_1)\vec{v}_2}{m_1+m_2}\).</p>
+<p>\(k=0\) : \(\vec{v}'_1=\vec{v}'_2=\frac{m_1\vec{v}_1+m_2\vec{v}_2}{m_1+m_2}\) : les sphères restent collées.</p>
+<p><b>B-3-3</b> \(m_1(v_1-v'_1)=m_2(v'_2-v_2)\) et, avec \(k=1\), \(v_1+v'_1=v_2+v'_2\). On multiplie membre à membre : \(m_1(v_1^2-v_1'^2)=m_2(v_2'^2-v_2^2)\). L’énergie cinétique totale se conserve.</p>
+<p><b>B-3-4-1</b> \(\vec{v}_2=\vec{0}\) et \(\frac{m_1}{m_2}\approx 0\) : \(\vec{v}'_1\approx-k\vec{v}_1\) et \(\vec{v}'_2\approx\vec{0}\).</p>
+<p><b>B-3-4-2-1</b> \(v=\sqrt{2gh}\), \(v'=kv\) et \(h'=\frac{v'^2}{2g}\) : \(\mathbf{h'=k^2h}\).</p>
+<p><b>B-3-4-2-2</b> Première chute : \(t_0=\sqrt{\frac{2h}{g}}\). Le \(n\)-ième rebond (montée et descente) dure \(2k^nt_0\). Total : \(t_0(1+2k+2k^2+\cdots)=t_0\left(1+\frac{2k}{1-k}\right)=\frac{1+k}{1-k}\sqrt{\frac{2h}{g}}\).</p>
+<p><b>B-3-4-2-3</b> La composante parallèle à la paroi ne change pas : \(v'\sin\beta=v\sin\alpha\) ; l’autre : \(v'\cos\beta=kv\cos\alpha\). Le quotient donne \(\tan\alpha=k\tan\beta\) ; la somme des carrés donne \(v'=v\sqrt{k^2\cos^2\alpha+\sin^2\alpha}\).</p>
+</section>
+<section class="box"><h2>Partie C-1 : pression d’un gaz</h2>
+<p><b>C-1-1</b> \(S=4\pi R^2=\pi D^2=0{,}155\) m\(^2\). \(P_1\) va de 1,7 à 2 bar, avec 1 bar pris égal à \(1{,}013.10^5\) Pa : \(\mathbf{2{,}7.10^4}\) N \(\le F\le\mathbf{3{,}1.10^4}\) N.</p>
+<p><b>C-1-2</b> \(m=\frac{0{,}029}{6{,}02.10^{23}}=4{,}8.10^{-26}\) kg. La force par unité de surface est la pression : \(N_c=\frac{P_1}{m\bar{v}}\approx\mathbf{6{,}5.10^{27}}\) chocs par m\(^2\) et par seconde.</p>
+<p><b>C-1-3</b> \(T=\frac{m\bar{v}^2}{3k}=291\) K, soit \(\mathbf{18}\) °C.</p>
+<p><b>C-1-4</b> Elle <b>augmente</b> (à volume constant) : les molécules vont plus vite, les chocs sont plus nombreux et plus forts.</p>
+</section>
+<section class="box"><h2>Partie C-2-1 : effet photoélectrique</h2>
+<p><b>C-2-1-1</b> Dans l’effet photoélectrique, le photon donne <b>toute</b> son énergie à un électron lié, et disparaît. Dans l’effet Compton, il n’en donne qu’une <b>partie</b> à un électron presque libre, et repart dans une autre direction. Les deux montrent le caractère <b>corpusculaire</b> du rayonnement. L’effet photoélectrique est une collision <b>inélastique</b> : le photon disparaît et l’atome perd un électron.</p>
+<p><b>C-2-1-2</b> C’est la plus grande longueur d’onde qui permet d’extraire un électron : \(\lambda_s=\frac{hc}{W_s}\).</p>
+<div class="tbl"><table>
+<tr><th>Métal</th><th>\(\lambda_s\) (Å)</th><th>\(E_c\) à 3 500 Å (eV)</th></tr>
+<tr><td>Césium</td><td>6 890</td><td>1,75</td></tr>
+<tr><td>Potassium</td><td>5 640</td><td>1,35</td></tr>
+<tr><td>Aluminium</td><td>4 140</td><td>0,55</td></tr>
+<tr><td>Cuivre</td><td>3 030</td><td>pas d’effet</td></tr>
+<tr><td>Tungstène</td><td>2 760</td><td>pas d’effet</td></tr>
+<tr><td>Nickel</td><td>2 480</td><td>pas d’effet</td></tr>
+<tr><td>Platine</td><td>2 300</td><td>pas d’effet</td></tr>
+</table></div>
+<p><b>C-2-1-3</b> Il faut \(\lambda&lt;\lambda_s\) : <b>césium, potassium, aluminium</b>.</p>
+<p><b>C-2-1-4</b> \(E_c=\frac{hc}{\lambda}-W_s=3{,}55-W_s\) (dernière colonne).</p>
+</section>
+<section class="box"><h2>Partie C-2-2 : effet Compton</h2>
+<p><b>C-2-2-1</b> \(\lambda=0{,}095+0{,}0242(1-\cos 37{,}5°)=\mathbf{0{,}100}\) Å et \(\nu=\mathbf{3{,}0.10^{19}}\) Hz.</p>
+<p><b>C-2-2-2</b></p>
+<div class="tbl"><table>
+<tr><th>Photon</th><th>\(E\) (J)</th><th>\(E\) (keV)</th><th>\(p\) (kg.m/s)</th></tr>
+<tr><td>incident</td><td>\(2{,}09.10^{-14}\)</td><td>131</td><td>\(6{,}97.10^{-23}\)</td></tr>
+<tr><td>diffusé</td><td>\(1{,}99.10^{-14}\)</td><td>124</td><td>\(6{,}63.10^{-23}\)</td></tr>
+</table></div>
+<p><b>C-2-2-3</b> L’électron reçoit la différence : \(E_c=\mathbf{1{,}05.10^{-15}}\) J, soit 6,5 keV. \(v=\sqrt{\frac{2E_c}{m}}\approx\mathbf{4{,}8.10^7}\) m/s.</p>
+</section>
+<section class="box"><h2>Partie C-3 : Rutherford</h2>
+<p><b>C-3-1</b> Les deux charges sont positives et se repoussent. En s’approchant, la particule est <b>ralentie</b> ; en s’éloignant, elle est <b>accélérée</b>.</p>
+<p><b>C-3-2-1</b> \(F=\frac{1}{4\pi\varepsilon_0}\times\frac{Z_\alpha Ze^2}{b^2}\) <b>C-3-2-2</b> \(\Delta P=F\,\Delta t\)</p>
+<p><b>C-3-3</b> \(\Delta t=\frac{b}{v}\), donc \(\Delta P=\frac{Z_\alpha Ze^2}{4\pi\varepsilon_0bv}\). Sur la figure : \(\Delta P=P\tan\theta\approx mv\theta\). On égale :</p>
+<p>\(\displaystyle b=\frac{Z_\alpha Ze^2}{4\pi\varepsilon_0mv^2\theta}\)</p>
+<p><b>C-3-4</b> \(R\approx\mathbf{8{,}7.10^{-15}}\) m. <b>C-3-5</b> \(1{,}5.10^{-15}\times\sqrt[3]{197}=\mathbf{8{,}7.10^{-15}}\) m : les deux valeurs sont en très bon accord.</p>
+</section>
+<section class="box"><h2>Partie D-I-1 : la particule α</h2>
+<p><b>D-I-1-1</b> \(\vec{F}=q\vec{v}\wedge\vec{B}\) est perpendiculaire à \(\vec{v}\) : \(v\) est constante. \(qvB=\frac{\gamma mv^2}{R}\) : \(R\) est constant, le mouvement est circulaire uniforme, et \(p=\gamma mv=\mathbf{qBR}\).</p>
+<p>\(pC\) : kg.m.s\(^{-1}\times\) m.s\(^{-1}\) = kg.m\(^2\).s\(^{-2}\) = J. C’est une énergie ; \(p\) peut donc s’écrire en MeV/C.</p>
+<p><b>D-I-1-2</b> \(pC=1{,}6.10^{-19}\times 3.10^8\,BR=4{,}8.10^{-11}BR\) (J). On divise par \(1{,}6.10^{-19}\) : \(3.10^8BR\) (eV) \(=300\,BR\) (MeV). \(300\times 1{,}2\times 3=\mathbf{1\,080}\) MeV/C.</p>
+<p><b>D-I-1-3</b> Charge double, rayon moitié : \(p_\alpha=\mathbf{2\,000}\) MeV/C.</p>
+<p><b>D-I-1-4</b> \(2\,{}^1_1p+2\,{}^1_0n\rightarrow{}^4_2He\). C’est une <b>fusion</b> : des particules légères forment un noyau plus lourd. Collision <b>inélastique</b> : le nombre et la nature des particules changent.</p>
+<p>\(E_0=2\times 938{,}2+2\times 939{,}5-28=\mathbf{3\,727}\) MeV.</p>
+<p><b>D-I-1-5</b> \(E=\sqrt{2000^2+3727^2}=4\,230\) MeV et \(\frac{v}{C}=\frac{pC}{E}=0{,}473\) : \(v=\mathbf{1{,}42.10^8}\) m/s.</p>
+</section>
+<section class="box"><h2>Partie D-I-2 : la fission</h2>
+<p><b>D-I-2-1-1</b> \(^{235}_{92}U+{}^1_0n\rightarrow{}^{141}_{56}Ba+{}^{92}_{36}Kr+3\,{}^1_0n\) : <b>3 neutrons</b>. Chacun peut provoquer une nouvelle fission, qui libère 3 neutrons, et ainsi de suite : 3, 9, 27… C’est une réaction en chaîne.</p>
+<p><b>D-I-2-1-2-1</b> Des noyaux légers, de masse proche de celle du neutron, et qui n’absorbent pas les neutrons.</p>
+<p><b>D-I-2-1-2-2</b> \(\varepsilon=0\) pour \(A=1\) : l’<b>hydrogène</b>. Inconvénient : il absorbe des neutrons (il devient du deutérium), ce qui peut arrêter la réaction en chaîne.</p>
+<p><b>D-I-2-1-3-1</b> \(\Delta m=235{,}0439-140{,}9141-91{,}9250-2\times 1{,}0087=0{,}1874\) u : \(\mathbf{175}\) MeV.</p>
+<p><b>D-I-2-1-3-2</b> 1 kg contient \(2{,}56.10^{24}\) noyaux : \(7{,}2.10^{13}\) J. Il faut \(\frac{7{,}2.10^{13}}{3{,}35.10^7}\approx\mathbf{2{,}1.10^6}\) kg de charbon, plus de 2 000 tonnes.</p>
+</section>
+<section class="box"><h2>Partie D-II : rayonnement cosmique</h2>
+<p><b>D-II-1</b> \(\frac{1}{2}m_pv^2=\mathbf{7{,}5.10^{-13}}\) J \(=\mathbf{4{,}7}\) MeV.</p>
+<p><b>D-II-2</b> 100 MeV dépasse de loin 4,7 MeV : la vitesse est supérieure à 10 % de \(C\). Avec \(\gamma=1+\frac{T}{938}\) : \(v\) va de \(0{,}43\,C\) à \(0{,}996\,C\).</p>
+<p><b>D-II-3</b> \(0{,}9997\,C\) est très supérieure à \(0{,}1\,C\) : \(\gamma\approx 41\), très différent de 1.</p>
+<p><b>D-II-4</b> \(\Delta t=40{,}8\times 2{,}2=\mathbf{90}\) µs. C’est plus que les 67 µs du trajet : beaucoup de muons <b>atteignent le sol</b> avant de se désintégrer.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
