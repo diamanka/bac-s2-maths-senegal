@@ -54,3 +54,9 @@
 .ann-pdf-entete-titre{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.35rem .65rem;padding:.45rem .55rem;border-top:1px solid #aeb8c9;text-align:center;background:#f4f6fb}
 .ann-pdf-entete-badge{padding:.1rem .42rem;border:1px solid #946316;border-radius:4px;color:#533800;background:#fff3d4;font-weight:750}
 .ann-pdf-entete .ann-pdf-entete-titre a{display:inline;color:#17447d;text-underline-offset:.14em}
+
+/* BFEM : trois onglets adaptés aux écrans étroits, sans masquer le contenu. */
+@media (max-width:390px){
+  main.wrap .tabs[role="tablist"]:has(>.tab[data-t="annales"]){flex-wrap:wrap;gap:6px;max-width:100%}
+  main.wrap .tabs[role="tablist"]:has(>.tab[data-t="annales"])>.tab{flex:1 1 4.25rem;min-width:0;padding:9px 4px;font-size:.88rem;line-height:1.35;overflow-wrap:anywhere;white-space:normal}
+}
