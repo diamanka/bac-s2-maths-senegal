@@ -1,0 +1,44 @@
+# EPT 2024 — Mathématiques | 📐
+=piege Questions à signaler
+Plusieurs questions ont plus d’une réponse juste.
+- **Question 1** : si $a<b$, b est vraie aussi. La c également, si $f$ et $g$ sont continues : $f-g$ garde alors un signe constant entre $a$ et $b$.
+- **Question 11** : la d est vraie sauf pour $a=0$, qui a deux antécédents, $0$ et $-1$. Il fallait écrire $]-1\,;0[$. Les autres réponses sont fausses.
+- **Question 13** : la c est fausse aussi ; il manque des parenthèses, $(x+1)e^{3x}$.
+- **Question 16** : la c est vraie aussi.
+- **Question 20** : b, c et d sont vraies. b et c disent la même chose, et les points invariants sont $1$ et $-1$.
+= Réponses en un coup d’œil
+|N°|Réponse|N°|Réponse|
+|1|**a**|**11**|**d**|
+|2|**a**|**12**|**c**|
+|3|**d**|**13**|**a**|
+|4|**b**|**14**|**a**|
+|5|**a**|**15**|**a**|
+|6|**c**|**16**|**b**|
+|7|**d**|**17**|**a**|
+|8|**d**|**18**|**b**|
+|9|**a**|**19**|**d**|
+|10|**c**|**20**|**b**|
+= Questions 1 à 10 expliquées
+**1. a.** L’aire est l’intégrale de la distance entre les courbes : $\int_a^b|f-g|$, avec $a<b$ (voir l’encadré).
+**2. a.** $f'(c)=2Ac+B$ et $\frac{f(b)-f(a)}{b-a}=A(a+b)+B$ : $c$ est le **milieu**.
+**3. d.** Une fonction positive qui tend vers 0 peut osciller, par exemple $\frac{1+\sin x}{x}$ sur $[1\,;+\infty[$.
+**4. b.** Les courbes se coupent en 0 et 1 : $\int_0^1(\sqrt{x}-x^3)\,dx=\frac{2}{3}-\frac{1}{4}=\frac{5}{12}$.
+**5. a.** $f(x)=2+\frac{4}{x-1}$ et la dérivée d’ordre $n$ de $\frac{1}{x-1}$ est $\frac{(-1)^nn!}{(x-1)^{n+1}}$.
+**6. c.** Distance au carré : $(x-1)^2+y^2=(x-1)^2+2x=x^2+1$, avec $x\ge 0$. Elle est minimale pour $x=0$.
+**7. d.** La suite $\frac{(-1)^n}{n}$ tend vers 0 et change sans cesse de signe.
+**8. d.** Si $G(x)=\int_0^xe^{-t^2}dt$, alors $f(x)=2G'(x)+xG''(x)$ et $f(0)=2G'(0)=2$.
+**9. a.** $0\le e^{-x^2}\le 1$, donc $0\le I(h)\le\frac{h^2}{h}=h\to 0$.
+**10. c.** $(3\,;-2)$ est à la distance 10 des trois points : $10$ ; $\sqrt{36+64}$ ; $10$.
+= Questions 11 à 20 expliquées
+**11. d.** Pour $x>0$, $f(x)\ge 4-\frac{1}{8}>0$. Pour $x\le 0$, $-x-x^2=a$ a une seule solution négative si $-1<a<0$ (voir l’encadré).
+**12. c.** $f(x)=\frac{1}{2}|\sin 2x|$. $\int_0^{\pi/4}f=\left[-\frac{\cos 2x}{4}\right]_0^{\pi/4}=\frac{1}{4}$, et non $\frac{1}{2}$. Les trois autres sont vraies.
+**13. a.** $f(0)=1$ par définition : a est fausse. La solution est $f(x)=(x+1)e^{3x}$ (voir l’encadré).
+**14. a.** $|e^z|=e^{Re(z)}$ : il vaut 1 si et seulement si $Re(z)=0$. La b est fausse, car $e^z$ ne vaut jamais 0.
+**15. a.** Les dérivées se répètent toutes les 4 : $35=4\times 8+3$, donc $f^{(35)}=\sin'''=-\cos$.
+**16. b.** Exemple : $f(x)=2x+\sqrt{x}$. On a $\frac{f(x)}{x}\to 2$, mais $f(x)-2x\to+\infty$ (voir l’encadré).
+**17. a.** On change l’ordre : chaque $j$ est compté $j$ fois, donc $S=\sum_{j=1}^nj\times\frac{1}{j}=n$.
+**18. b.** $\sum C_n^k=2^n$ et $\sum C_n^k(-1)^k=(1-1)^n=0$ : la somme vaut $2^n$.
+**19. d.** $(1-|x|)^2\ge 0$ donne $\left|\frac{2x}{1+x^2}\right|\le 1$ : arcsin est toujours défini.
+**20. b.** $\frac{1}{1/z}=z$ : $f$ est sa propre réciproque sur $\mathbb{C}^*$ (voir l’encadré).
+=meth Se préparer au concours de l’EPT
+Vingt questions à la suite : il faut aller vite. On commence par les questions que l’on sait faire, on élimine les réponses impossibles, puis on revient aux autres.

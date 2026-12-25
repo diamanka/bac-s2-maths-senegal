@@ -1,0 +1,40 @@
+# EPT 2010 — Mathématiques | 📐
+=piege Questions à signaler
+- **Question 8** : avec $\sqrt{2}$, on trouve $x=\frac{\pi}{2}+k\pi$ ou $x=-\arctan\frac{1}{\sqrt{2}}+k\pi$, qui n’est pas proposé. La réponse c correspond à $\sqrt{3}$ : il y a sans doute une erreur de copie.
+- **Question 9** : le sujet oublie de dire que $a$ et $b$ sont **positifs** et $n\ge 1$. La d est fausse pour $n=1$, où il y a égalité.
+= Réponses en un coup d’œil
+|N°|Réponse|N°|Réponse|
+|1|**c**|**11**|**d**|
+|2|**c**|**12**|**a**|
+|3|**c**|**13**|**b**|
+|4|**c**|**14**|**c**|
+|5|**a**|**15**|**d**|
+|6|**c**|**16**|**a**|
+|7|**d**|**17**|**d**|
+|8|**c**|**18**|**b**|
+|9|**b**|**19**|**d**|
+|10|**a**|**20**|**a**|
+= Questions 1 à 10 expliquées
+**1. c.** Formule du cours : $\tan(\alpha+\beta)=\frac{\tan\alpha+\tan\beta}{1-\tan\alpha\tan\beta}$.
+**2. c.** Un argument de $4+3i$ est $\arctan\frac{3}{4}$. La racine douzième le divise par 12.
+**3. c.** En 0, $\sqrt{1+x+x^2}-1\sim\frac{x}{2}$ et $\sin 2x\sim 2x$ : la limite est $\frac{1}{4}$.
+**4. c.** C’est le nombre dérivé de $\sqrt{x}$ en 4 : $\frac{1}{2\sqrt{4}}=\frac{1}{4}$.
+**5. a.** Somme de Riemann : $\frac{1}{n}\sum e^{k/n}\to\int_0^1e^x\,dx=e-1$.
+**6. c.** $\frac{1}{\sin x\cos x}=\frac{\cos x}{\sin x}+\frac{\sin x}{\cos x}$ : une primitive est $\ln|\sin x|-\ln|\cos x|=\ln|\tan x|$.
+**7. d.** $\sin x=2\sin\frac{x}{2}\cos\frac{x}{2}$. On utilise la question 6 avec $\frac{x}{2}$ : $\ln\left|\tan\frac{x}{2}\right|+c$.
+**8. c.** Avec $\sqrt{3}$ à la place de $\sqrt{2}$ (voir l’encadré) : $2\cos x(\cos x+\sqrt{3}\sin x)=0$, donc $\cos x=0$ ou $\tan x=-\frac{1}{\sqrt{3}}$.
+**9. b.** $b^n-a^n=(b-a)(b^{n-1}+b^{n-2}a+\dots+a^{n-1})$. Si $0\le a<b$, chacun des $n$ termes est au plus $b^{n-1}$.
+**10. a.** $S=(z-w)(\bar{z}-\bar{w})=|z-w|^2\ge 0$
+= Questions 11 à 20 expliquées
+**11. d.** On ajoute les coordonnées : $(1+2\,;0+3\,;-1+1)=(3\,;3\,;0)$.
+**12. a.** On multiplie par $\frac{1}{2}$ : $\left(1\,;\frac{1}{2}\,;\frac{3}{2}\right)$.
+**13. b.** Suite géométrique de raison $1+\frac{1}{50}=\frac{51}{50}$, de premier terme $P_1$ : $P_n=P_1\left(\frac{51}{50}\right)^{n-1}$.
+**14. c.** $S=\frac{192q-3}{q-1}=381$, donc $189q=378$ et $q=2$. Puis $3\times 2^{n-1}=192$ : $n=7$.
+**15. d.** Il faut $-2\le x\le 3$. Si $x<\frac{1}{2}$, c’est toujours vrai. Sinon, on élève au carré : $x^2-x-2<0$, donc $x<2$. Au total $[-2\,;2[$.
+**16. a.** C’est la dérivée de $e^{2x}$ en 0 : $2$.
+**17. d.** Croissances comparées : $x^2\ln x\to 0$ en $0^+$.
+**18. b.** $\frac{f(x)}{x}=\frac{e^{-1/x^2}}{x}\to 0$ : avec $t=\frac{1}{x}$, c’est $te^{-t^2}$, qui tend vers 0.
+**19. d.** $\frac{f(x)}{x}=x\sin\frac{1}{x}$, compris entre $-|x|$ et $|x|$ : la limite est 0.
+**20. a.** La suite est croissante et majorée par 2. La limite vérifie $\ell^2=1+\ell$ et $\ell>0$ : $\ell=\frac{1+\sqrt{5}}{2}$.
+=meth Se préparer au concours de l’EPT
+Vingt questions à la suite : il faut aller vite. On commence par les questions que l’on sait faire, on élimine les réponses impossibles, puis on revient aux autres.
