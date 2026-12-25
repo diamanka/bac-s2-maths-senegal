@@ -142,3 +142,11 @@ Bienvenue Grok ! Pour avancer ensemble sans doublons ni régressions :
 - `site-nav.css` : l’onglet actif (`aria-current="page"`) et le survol (ou focus clavier) des onglets de `nav.lvl` passent en texte jaune `#fdef42` avec un soulignement jaune de 2 px (`box-shadow` intérieur, sans décalage). Le fond de survol translucide existant est conservé. Contraste du jaune : 9,4:1 sur `#1b3a6b`, 6,2:1 sur le fond de survol, 15,8:1 sur `#0b121b` en sombre. Les pages de séries et d’années (`s2/`, `annees/…`) ne marquent aucun onglet actif, comportement inchangé.
 - `sw.js` : cache `bac-s2-v888` (v887 pris entre-temps par un autre lot).
 - Contrôle local sans capture, clair et sombre, 1280 px et 390 px : filets aux couleurs attendues, couleurs des annonces inchangées, onglet actif et survol jaunes soulignés, menus déroulants visibles, trait de 5 px conservé, aucun débordement horizontal, aucune erreur JavaScript. `scans-lecture.py` et `synchroniser-annales.py` : exit 0 sur copie.
+
+## 26/12/2026 00 h 10 Paris — accueil : retrait des filets vert, rouge et jaune doré des grands blocs
+
+- Demande d’Ousmane après vérification en ligne : il garde l’onglet actif et le survol en jaune de la barre de navigation, mais trouve que les filets gauches des trois grands blocs de l’accueil font trop de couleurs.
+- `accueil-prototype.css` : le bloc ajouté par `fc18ab15` est retiré (filets de 5 px sur « Je suis en… », « Actualités » et « Le site en chiffres », variantes sombres, et marge gauche de `.ap-stats`). Le fichier est identique à son état d’avant ce lot. Les couleurs de catégorie des annonces du fil ne sont pas touchées.
+- `site-nav.css` : inchangé (onglet actif et survol en jaune avec soulignement de 2 px, trait tricolore de 5 px).
+- `sw.js` : cache `bac-s2-v892` (v891 pris entre-temps par un autre lot).
+- Contrôle local sans capture, clair et sombre, 1280 px et 390 px : les deux panneaux retrouvent leur bordure fine de 1 px, « Le site en chiffres » n’a plus de filet, couleurs des annonces inchangées, onglet actif et survol toujours jaunes et soulignés, trait de 5 px conservé, aucun débordement horizontal.
