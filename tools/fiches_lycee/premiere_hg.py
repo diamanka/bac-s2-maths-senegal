@@ -138,6 +138,8 @@ from .premiere_hg_approfondir_types import enrichir as enrichir_hg_types_plus
 enrichir_hg_types_plus(HIST,GEO)
 from .premiere_hg_cinq_activites import enrichir as enrichir_hg_cinq
 enrichir_hg_cinq(HIST,GEO)
+from .premiere_geo_ansd import enrichir as enrichir_geo_ansd
+enrichir_geo_ansd(GEO)
 
 HG_L=deepcopy(HIST+GEO)
 HG_S=deepcopy(HIST+GEO)
