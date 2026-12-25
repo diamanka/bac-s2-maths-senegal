@@ -1742,6 +1742,48 @@ def main():
                     es[:] = [e for e in es if e != orphelin]
     retirer_carte_anglais_2021_redondante()
     runpy.run_path('tools/corriges_officiels_seuls.py')['appliquer'](records)
+    # Les anciens catalogues comptent certaines épreuves de remplacement 2021
+    # au premier groupe historique. Une mention visible évite de les confondre
+    # avec les sujets de session normale, sans modifier ce classement ni les
+    # compteurs historiques. Les codes sont ceux des épreuves vérifiées.
+    langues_2021={
+        'allemand': {'21G06NA013201':(1,'normale'),'21G06RA013201':(1,'de remplacement'),
+                     '21G11NA013701':(2,'normale'),'21G11RA013701':(2,'de remplacement')},
+        'anglais': {'21G12NA0138':(2,'normale')},
+        'arabe': {'21G08NA0134':(1,'normale'),'21G08RA0134':(1,'de remplacement'),'21G13RA0139':(2,'de remplacement')},
+        'espagnol': {'21G09NA0135':(1,'normale'),'21G09RA0135':(1,'de remplacement'),
+                     '21G14NA0140':(2,'normale'),'21G14RA0140':(2,'de remplacement')},
+        'italien': {'21G16RA014201':(2,'de remplacement'),'21G16NA0142':(2,'normale')},
+        'portugais': {'21G10N013601':(1,'normale'),'21G10R0136':(1,'de remplacement'),
+                      '21G16NA0141':(2,'normale'),'21G16RA0141':(2,'de remplacement')},
+        'russe': {'21G17RA0143':(2,'de remplacement'),'21G17NA0143':(2,'normale')},
+    }
+    # Deux épreuves ordinaires historiques sont dépourvues de code dans
+    # l'index, mais le PDF hébergé porte bien le code NA et les séries L'1/L2.
+    normales_2021={
+        'italien/l2/2021_g1_sujet.pdf':('21G16NA0142','0c8a37c6ffdcf4ea6df535dcd617dbd64cc69a99052f74c69fb2dad002524cf0'),
+        'russe/l2/2021_g1_sujet.pdf':('21G17NA0143','0e4e5aade4ca3511a58eafebaadd56e5aef727a62e9916f94204d93e7529f8fc'),
+    }
+    for (serie, matiere), entries in records.items():
+        if serie not in ('l1','l2') or matiere not in langues_2021:
+            continue
+        for e in entries:
+            if e.get('y') != 2021 or e.get('g') not in (1,3):
+                continue
+            code=re.sub(r'[^A-Z0-9]','',str(e.get('code') or '').upper())
+            if not code and e.get('s') in normales_2021:
+                code,sha=normales_2021[e['s']]
+                assert hashlib.sha256(Path(e['s']).read_bytes()).hexdigest()==sha,e['s']
+            if code not in langues_2021[matiere]:
+                continue
+            lv,session=langues_2021[matiere][code]
+            note=e.get('series_note') or ''
+            if re.search(r'session\s+(?:normale|ordinaire|de remplacement)',note,re.I):
+                continue
+            prefix=f'LV{lv} · Session {session}'
+            if not e.get('code'):
+                prefix+=f' · Code {code}'
+            e['series_note']=prefix+(' · '+note if note else '')
     # Séries non prioritaires : matières voisines regroupées dans un seul onglet.
     # Chaque document garde son étiquette d’origine (champ « edition »).
     for (s_src,m_src),(m_dst,lib_src,lib_dst) in FUSIONS.items():
