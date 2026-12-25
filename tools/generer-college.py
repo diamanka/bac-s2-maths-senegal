@@ -518,7 +518,7 @@ _ajout("education-civique", "2026", "1", "Transcription · " + GR["1"], "Sujet",
 _ajout("francais", "2021", "2", "Texte et questions · " + GR["2"], "Sujet", "2021_tsq_g2_transcrit.pdf",
        N_VU + " Le texte à lire est résumé.", _SC + "753864101/TSQ-2nd-Tour-BFEM-2021")
 _ajout("arabe", "2021", "1", "LV2 · Transcription · " + GR["1"], "Sujet", "2021_g1_transcrit.pdf",
-       "Énoncé ressaisi d’après deux photos d’une copie, tampon du ministère visible. Un verbe est incomplet sur la copie. Voyelles à vérifier en cas de doute. Transcription non officielle.",
+       "Énoncé ressaisi d’après deux photos d’une copie, tampon du ministère visible. Voyelles à vérifier en cas de doute. Transcription non officielle.",
        "https://www.facebook.com/mesenegal/posts/996816211082622/")
 _ajout("arabe", "2021", "2", "LV2 · Transcription · " + GR["2"], "Sujet", "2021_g2_transcrit.pdf",
        N_VU + " Voyelles à vérifier sur la copie en cas de doute.", _SC + "893314181/BFEM-2021-2nd-Tour")
@@ -528,6 +528,16 @@ _ajout("svt", "2024", "2", "Corrigé seul · " + GR["2"], "Corrigé", "2024_g2_c
 _ajout("physique-chimie", "2024", "2", "Transcription · " + GR["2"], "Énoncé et corrigé", "2024_g2_corrige_officiel_transcrit.pdf", _COFF + " Il reprend l’énoncé.", _FA24)
 _ajout("francais", "2024", "2", "Option franco-arabe · Corrigé seul · " + GR["2"], "Corrigé du texte suivi de questions", "2024_tsq_g2_franco_arabe_corrige_transcrit.pdf",
        _COFF + " Le texte est résumé. La feuille de questions n’a pas encore été retrouvée.", _FA24)
+
+_AR = _SC + "1058184403/LV2-Arabe-BFEM"
+for _y, _g_, _c, _f, _n in (
+    ("2018", "x", "Facultatif", "2018_facultatif", ""), ("2018", "1", "Sujet A", "2018_g1_a", " Deux sujets circulent pour ce groupe."), ("2018", "1", "Sujet B", "2018_g1_b", " Deux sujets circulent pour ce groupe."),
+    ("2018", "2", "", "2018_g2", ""), ("2019", "1", "", "2019_g1", ""), ("2020", "2", "", "2020_g2", ""),
+    ("2021", "2", "Remplacement, page 1 sur 2", "2021_remplacement_g2_page1", " La page 2 n’a pas encore été retrouvée."),
+    ("2022", "1", "", "2022_g1", ""), ("2022", "2", "", "2022_g2", ""), ("2023", "1", "", "2023_g1", " La copie ne précise pas le groupe."), ("2023", "2", "", "2023_g2", ""),
+):
+    _ajout("arabe", _y, _g_, " · ".join(x for x in ("LV2", _c, "Transcription", GR.get(_g_, "")) if x), "Sujet", _f + "_transcrit.pdf",
+           N_VU + " Voyelles à vérifier sur la copie en cas de doute." + _n, _AR)
 
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
