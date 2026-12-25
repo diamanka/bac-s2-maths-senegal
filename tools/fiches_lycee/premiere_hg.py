@@ -155,6 +155,9 @@ enrichir_geo_activites(GEO)
 from .premiere_geo_echanges_2026 import enrichir as enrichir_geo_echanges
 enrichir_geo_echanges(GEO)
 
+from .premiere_geo_transports_2026 import enrichir as enrichir_geo_transports
+enrichir_geo_transports(GEO)
+
 HG_L=deepcopy(HIST+GEO)
 HG_S=deepcopy(HIST+GEO)
 legacy={1:"hist-01",3:"hist-09",5:"hist-02",7:"hist-03",9:"hist-04",11:"hist-10",12:"hist-11",13:"hist-05",15:"hist-12",16:"hist-13",19:"hist-08",20:"hist-14"}
