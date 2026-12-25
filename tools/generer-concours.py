@@ -655,7 +655,8 @@ def page(slug, nom):
 for slug, (nom, sous, groupes, avis) in CONCOURS.items():
     f, h = page(slug, nom)
     faits = corriges(slug, nom)
-    corps = '<link rel="stylesheet" href="../../annales-ui.css?v=1"><script defer src="../../annales-ui.js?v=1"></script>'
+    ui_version = '2' if faits else '1'  # marge mobile des corrigés intégrés, cache navigateur
+    corps = f'<link rel="stylesheet" href="../../annales-ui.css?v={ui_version}"><script defer src="../../annales-ui.js?v=1"></script>'
     corps += f'<h1>{nom}</h1><p>{sous}</p>' + (f'<p class="ann-note">{avis}</p>' if avis else "")
     for titre, sujets in groupes:
         for s in sujets:
