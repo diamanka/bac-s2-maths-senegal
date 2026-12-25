@@ -577,7 +577,18 @@ EXTRA_CSS = (MARQUEUR +
              ".tab.t-ann{border-color:#1a7f4b}.tab.t-ann.on{background:#1a7f4b;border-color:#1a7f4b;color:#fff}"
              ".tab.t-fic{border-color:#8a5a00}.tab.t-fic.on{background:#8a5a00;border-color:#8a5a00;color:#fff}"
              ".tab.t-exo{border-color:#7d3c98}.tab.t-exo.on{background:#7d3c98;border-color:#7d3c98;color:#fff}"
-             ".panel[hidden]{display:none}.rev li{margin:.6em 0;line-height:1.5}"
+             ".panel[hidden]{display:none}"
+             ".cards-fiches{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:14px;list-style:none;padding:0;margin:0 0 1rem}"
+             ".cards-fiches li{display:flex;min-width:0}"
+             ".fiche{position:relative;flex:1;min-width:0;text-decoration:none;border-radius:16px;padding:16px;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15);overflow-wrap:break-word}"
+             "a.fiche:hover{filter:brightness(1.07)}a.fiche:focus-visible{outline:3px solid #e31b23;outline-offset:3px}"
+             ".fiche .ico{display:block;font:700 1.6rem/1.3 'IBM Plex Mono',monospace}.fiche b{display:block;font-size:1.05rem;line-height:1.35;margin-top:6px}"
+             ".fiche small{display:block;margin-top:4px;line-height:1.4}.fiche .deco{position:absolute;right:12px;top:12px;font-size:1.5rem;line-height:1.3}"
+             ".intro-box{padding:1rem 1.15rem;border:1px solid #e6d3a3;border-radius:1rem;background:#fbf3df;color:#16213a;margin-bottom:.85rem;--tx:#8a5a00}"
+             "[data-p=exercices] .intro-box{border-color:#d8c6ec;background:#f3ecfb;--tx:#593382}"
+             "[data-theme=dark] .intro-box{background:#33290f;border-color:#6d5722;color:#f3ead2;--tx:#f0c96b}[data-theme=dark] [data-p=exercices] .intro-box{background:#2e2140;border-color:#715594;color:#efe6fa;--tx:#e2c9ff}"
+             ".intro-box .badge{font:700 .73rem/1.3 system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--tx)}"
+             ".intro-box h2{margin:.15rem 0;color:var(--tx)}.intro-box p{margin:.35rem 0 0;line-height:1.5}"
              "h2{font-size:1.4rem;margin:1rem 0 .6rem}"
              ".ann-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 .6rem}"
              ".ann-tabs button{flex:1 1 auto;padding:9px 12px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}"
@@ -695,15 +706,30 @@ def panneaux_revision(slug):
     faits = {c['n']: c for c in runpy.run_path(str(dossier.parent / 'generer-fiches-bfem.py'))['chapitres'](slug)}
     if not faits:
         return None
-    def liste(ancre, texte):
+    # Même présentation que lycee/premiere/ : cartes colorées numérotées ; fins de dégradé plus foncées pour la lisibilité.
+    teintes = [('#1b5fc4', '#2f7fdc'), ('#1a7440', '#2a9256'), ('#0f7a66', '#1f9480'),
+               ('#7d3c98', '#a05cbb'), ('#b34700', '#cf6a12'), ('#5b3f9e', '#7f62c4')]
+
+    def cartes(ancre, texte):
         r = ''
         for i, titre in enumerate(prog['programme'], 1):
             c = faits.get(i)
-            r += (f'<li><a href="../../../{c["href"]}{ancre}"><strong>{titre}</strong></a> · {texte(c)}</li>' if c
-                  else f'<li>{titre} · <span class="ann-note">en préparation</span></li>')
-        return f'<ol class="rev">{r}</ol><p class="ann-note">{prog["source"]}</p>'
-    return ('<h2>Fiches de révision</h2>' + liste('', lambda c: 'leçon, méthode et exemples'),
-            '<h2>Exercices corrigés</h2>' + liste('#entrainement', lambda c: f'{c["exos"]} exercices corrigés'))
+            c1, c2 = teintes[(i - 1) % 6]
+            dedans = f'<span class="ico">{i}</span><b>{titre}</b><small>{texte(c) if c else "en préparation"}</small>'
+            if c:
+                r += (f'<li><a class="fiche" href="../../../{c["href"]}{ancre}" style="--c1:{c1};--c2:{c2}">'
+                      f'<span class="deco" aria-hidden="true">{c["icone"]}</span>{dedans}</a></li>')
+            else:
+                r += f'<li><div class="fiche" style="--c1:#5b6785;--c2:#77829d">{dedans}</div></li>'
+        return f'<ul class="cards-fiches">{r}</ul>'
+
+    def intro(badge, titre, texte):
+        return f'<div class="intro-box"><span class="badge">{badge}</span><h2>{titre}</h2><p>{texte}</p></div>'
+    total = sum(c['exos'] for c in faits.values())
+    return (intro('Révision', 'Fiches de révision', f'{len(faits)} fiches avec leçon, méthode et exemples. {prog["source"]}')
+            + cartes('', lambda c: 'Fiche leçon · Troisième'),
+            intro('Entraînement', 'Exercices corrigés', f'{total} exercices, dans le même ordre que les fiches : essayez d’abord, puis ouvrez le corrigé.')
+            + cartes('#entrainement', lambda c: f'{c["exos"]} exercices corrigés'))
 
 
 def onglets_sujet(annales, slug=''):
@@ -730,7 +756,9 @@ SCRIPT = ('<script>(function(){'
           'b.forEach(function(x){x.addEventListener("click",function(){'
           'b.forEach(function(y){var on=y===x;y.classList.toggle("on",on);y.setAttribute("aria-selected",on)});'
           'document.querySelectorAll(".panel").forEach(function(p){p.hidden=p.dataset.p!==x.dataset.t});'
+          'try{history.replaceState(null,"","#"+x.dataset.t)}catch(e){}'
           '})});'
+          'b.forEach(function(x){if(location.hash==="#"+x.dataset.t)x.click()});'
           'var l=document.querySelectorAll(".lang-tabs button");'
           'l.forEach(function(x){x.addEventListener("click",function(){'
           'l.forEach(function(y){y.setAttribute("aria-pressed",y===x)});'
@@ -747,7 +775,7 @@ def matiere_corps(slug, nom):
         if any("non vérifié" in e["note"] or "non officielle" in e["note"] for e in SOURCES.get(slug, [])):
             bas = ('<p class="ann-note"><strong>En-tête non vérifié, source non officielle.</strong> Certains sujets de cette page viennent de copies '
                    'publiées par l’AUF ou de transcriptions (RESAFAD – Sénégal, sunudaara.com). La note de chaque sujet indique sa source.</p>')
-        corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug), slug) + bas + '</main>')
+        corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug) + bas, slug) + '</main>')
     return ('<link rel="stylesheet" href="../../../annales-ui.css?v=1"><script defer src="../../../annales-ui.js?v=1"></script>'
             + entete_m + corps + SCRIPT)
 

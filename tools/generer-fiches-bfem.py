@@ -47,7 +47,7 @@ def main():
         for i, c in enumerate(L):
             assert c['titre'] == prog['programme'][c['n'] - 1], c['titre']
             t = html.escape(c['titre'])
-            retour = f'../../college/bfem/{matiere}/'
+            retour = f'../../college/bfem/{matiere}/#fiches'
             nav = ''.join(f'<a class="back" href="{v["slug"]}.html">{a}{html.escape(v["titre"])}{b}</a> '
                           for v, a, b in ((L[i-1] if i else None, '← ', ''), (L[i+1] if i + 1 < len(L) else None, '', ' →')) if v)
             page = (tete + f'<title>{t} – Fiche BFEM Troisième · {nom}</title>' + style + f'<body>\n{pilules}\n'
