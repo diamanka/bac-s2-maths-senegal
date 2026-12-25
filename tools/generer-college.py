@@ -277,6 +277,21 @@ for _a in "2009 2008 2007 2006 2004 2003 2002 2001 2000 1999 1998 1997 1996 1995
     _n += f' <a href="{_ESN}correctionbfem1990-2012.pdf" rel="noopener" target="_blank">Corrigés en ligne, non officiels</a>.'
     _ajout("mathematiques", _a, "1", "Juillet", "Sujet", f"{_a}_recueil.pdf", _n, _ESN + "epreuvebfem1990-2012.pdf")
 
+# Copies tamponnées lisibles en ligne sur allosujets.com (lecture seule, téléchargement non proposé) : ressaisies le 25/12/2026.
+N_ALLO = "Énoncé ressaisi d’après une copie lisible sur allosujets.com, où le tampon du ministère de l’Éducation nationale du Sénégal est visible. Transcription non officielle."
+_ALLO = "https://allosujets.com/sujet/"
+_ajout("mathematiques", "2026", "1", "Transcription · " + GR["1"], "Sujet", "2026_g1_transcrit.pdf",
+       "En-tête non vérifié : énoncé ressaisi d’après une transcription de fatelima.com, la copie d’origine n’a pas été vue. Transcription non officielle.", "https://www.fatelima.com/viewer/261/enonce")
+for _slug, _a, _g_, _c, _f, _u in [
+    ("physique-chimie", "2026", "1", "", "2026_g1", "8c993dd7-d4db-438a-b534-738ec814d6f7/sciences-physiques-bfem-2026-senegal"),
+    ("physique-chimie", "2025", "2", "", "2025_g2", "4b1964b2-b6bd-48cd-9108-f306936e834f/sciences-physiques-bfem-2025-senegal"),
+    ("svt", "2026", "1", "", "2026_g1", "2bfd6528-cd5c-4b09-805d-1736958da285/sciences-de-la-vie-et-de-la-terre-bfem-2026-senegal"),
+    ("francais", "2026", "1", "Composition · ", "2026_composition", "a2cc3d3e-fba4-451a-a9ae-c9f4d9de7ad0/francais-bfem-2026-senegal"),
+    ("francais", "2023", "1", "Composition · ", "2023_composition", "0dfe0dd9-cafd-43c7-be94-25100b8270fe/francais-bfem-2023-senegal"),
+    ("francais", "2022", "1", "Composition · ", "2022_composition", "c2c627c3-1edb-438d-9523-c3d94a0a4cd4/francais-bfem-2022-senegal"),
+]:
+    _ajout(_slug, _a, _g_, _c + "Transcription · " + GR[_g_], "Sujet", _f + "_transcrit.pdf", N_ALLO, _ALLO + _u)
+
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
     ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "8d7df0", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
@@ -462,6 +477,16 @@ def matiere_corps(slug, nom):
 
 
 LIENS_EXTERNES = [
+    ("https://allosujets.com/pays/senegal/bfem", "BFEM 2014 à 2026, 98 sujets en lecture libre (allosujets.com)",
+     "Copies tamponnées, lisibles sans compte mais sans téléchargement. À exploiter : histoire-géographie 2022, 2024, 2025 et 2026, anglais 2022, 2023 et 2026, texte suivi et dictée 2022 à 2026, langues. Non ressaisis ici : ils citent de longs textes d’auteurs."),
+    ("https://www.fatelima.com/concours/bfem", "BFEM 2014 à 2026, sujets retapés (fatelima.com)",
+     "Lecture libre. Attention : la « physique-chimie 2026 » est un BFEM blanc, pas le sujet officiel."),
+    ("https://www.scribd.com/document/781630915/BFEM-2024-E-ducation-civique", "BFEM 2024, éducation civique (Scribd)",
+     "Copie lisible, téléchargement réservé aux comptes Scribd."),
+    ("https://fr.scribd.com/document/605564368/rr", "BFEM 2006 à 2010, histoire-géographie (Scribd)",
+     "Recueil de sujets lisible en ligne, téléchargement réservé aux comptes Scribd."),
+    ("https://www.facebook.com/mesenegal", "Page Facebook du ministère : épreuves BFEM publiées chaque année",
+     "Éducation civique 2024, histoire-géographie 2022, mathématiques 2026, etc. Facebook refuse la lecture automatique : à ouvrir à la main."),
     ("https://www.scribd.com/document/781408702/Sujet-Du-1er-Groupe-Bfem-2024-Histoire-Geographie", "BFEM 2024, histoire-géographie, 1er groupe (Scribd)",
      "Copie tamponnée lisible en ligne, téléchargement réservé aux comptes Scribd. Non ressaisie : elle cite de longs textes d’auteurs."),
     ("https://samabac.sn/bfem-2023-toutes-les-epreuves-proposees-pour-le-1er-groupe", "BFEM 2023, toutes les épreuves du 1er groupe (samabac.sn)",
