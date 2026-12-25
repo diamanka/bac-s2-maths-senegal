@@ -295,6 +295,14 @@ for _slug, _a, _g_, _c, _f, _u in [
 _ajout("anglais", "2022", "1", "Transcription · " + GR["1"], "Sujet", "2022_g1_transcrit.pdf",
        N_VU + " Le texte à lire n’est pas repris : il se consulte sur la copie d’origine.", "https://www.scribd.com/document/608501065/Bfem-2022-Epreuve-d-Anglais-Lv1-Session-Normale-1er-Groupe-Senegal")
 
+_SC = "https://www.scribd.com/document/"
+_ajout("anglais", "2023", "1", "Transcription · " + GR["1"], "Sujet", "2023_g1_transcrit.pdf",
+       N_VU + " Le texte à lire n’est pas repris : il se consulte sur la copie d’origine.", _SC + "682121021/EPREUVE-BFEM-2023-ANGLAIS-LV1-SESSION-NORMALE-1ER-GROUPE-SENEGAL")
+_ajout("education-civique", "2024", "1", "Transcription · " + GR["1"], "Sujet", "2024_g1_transcrit.pdf",
+       N_VU + " Le document 2 du commentaire est résumé.", _SC + "781630915/BFEM-2024-E-ducation-civique")
+_ajout("histoire-geographie", "2024", "1", "Transcription · " + GR["1"], "Sujet", "2024_g1_transcrit.pdf",
+       N_VU + " Les longs textes d’auteurs sont résumés.", _SC + "781408702/Sujet-Du-1er-Groupe-Bfem-2024-Histoire-Geographie")
+
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
     ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "8d7df0", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
@@ -481,17 +489,13 @@ def matiere_corps(slug, nom):
 
 LIENS_EXTERNES = [
     ("https://allosujets.com/pays/senegal/bfem", "BFEM 2014 à 2026, 98 sujets en lecture libre (allosujets.com)",
-     "Copies tamponnées, lisibles sans compte mais sans téléchargement. À exploiter : histoire-géographie 2022, 2024, 2025 et 2026, anglais 2023 et 2026, texte suivi et dictée 2022 à 2026, langues. Non ressaisis ici : ils citent de longs textes d’auteurs."),
+     "Copies tamponnées, lisibles sans compte mais sans téléchargement. À exploiter : histoire-géographie 2022 et 2026, anglais 2026, texte suivi et dictée 2022 à 2026, langues. Non ressaisis ici : ils citent de longs textes d’auteurs."),
     ("https://www.fatelima.com/concours/bfem", "BFEM 2014 à 2026, sujets retapés (fatelima.com)",
      "Lecture libre. Attention : la « physique-chimie 2026 » est un BFEM blanc, pas le sujet officiel."),
-    ("https://www.scribd.com/document/781630915/BFEM-2024-E-ducation-civique", "BFEM 2024, éducation civique (Scribd)",
-     "Copie lisible, téléchargement réservé aux comptes Scribd."),
     ("https://fr.scribd.com/document/605564368/rr", "BFEM 2006 à 2010, histoire-géographie (Scribd)",
      "Recueil de sujets lisible en ligne, téléchargement réservé aux comptes Scribd."),
     ("https://www.facebook.com/mesenegal", "Page Facebook du ministère : épreuves BFEM publiées chaque année",
      "Éducation civique 2024, histoire-géographie 2022, mathématiques 2026, etc. Facebook refuse la lecture automatique : à ouvrir à la main."),
-    ("https://www.scribd.com/document/781408702/Sujet-Du-1er-Groupe-Bfem-2024-Histoire-Geographie", "BFEM 2024, histoire-géographie, 1er groupe (Scribd)",
-     "Copie tamponnée lisible en ligne, téléchargement réservé aux comptes Scribd. Non ressaisie : elle cite de longs textes d’auteurs."),
     ("https://samabac.sn/bfem-2023-toutes-les-epreuves-proposees-pour-le-1er-groupe", "BFEM 2023, toutes les épreuves du 1er groupe (samabac.sn)",
      "Les images des sujets ne s’affichent plus (erreur 404). À retrouver ailleurs."),
     ("https://samabac.sn/category/epreuves-bfem", "BFEM 2022 et 2024 (samabac.sn)",

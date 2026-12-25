@@ -2718,3 +2718,8 @@ Concours : nouvelles pages santé (ENDSS), douanes, gendarmerie, armée (ENSOA),
 Police : trois sujets de sous-officiers 2017 ajoutés (français, histoire-géographie, droit public). École des Douanes : fichiers refusés au téléchargement, laissés en lien externe.
 ESP Dakar : huit sujets du cycle ingénieur ajoutés (maths 2010 à 2014, physique 2011, 2013, 2014), PDF réunis dans l’ordre des pages.
 Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://fr.scribd.com/document/1065218609/l-math2012 ; même fichier que le nôtre, fractions de l’exercice 3 absentes aussi : la case reste ouverte. Le recueil Scribd 934776420 « philosophie 2021 à 2025 » est ivoirien, pas sénégalais. Le recueil ENDSS Scribd 949402244 ne contient que des sujets types, pas de vrais sujets.
+
+### 25/12/2026 — Claude, suite de la nuit : BFEM 2023-2024 et trois nouveaux onglets Concours
+BFEM : anglais 2023, éducation civique 2024 et histoire-géographie 2024 (transcriptions, longs textes d’auteurs résumés ou non repris). Manquent encore : anglais 2024 et 2026, éducation civique 2022, 2023 et 2026, histoire-géographie 2022 et 2026.
+Concours : CNFT eaux et forêts et agriculture (20 sujets, 1996 à 2013), lycée d’excellence de Diourbel 2018 (5), ENSETP (2).
+Écartés : Scribd 1068030401 (annale eaux et forêts vendue par samabac.sn, « revente interdite »), Scribd 1063763272 (« anglais BFEM 2026 », sans tampon, ne ressemble pas à une copie officielle), Scribd 713516708 (notice du Prytanée, pas un sujet).

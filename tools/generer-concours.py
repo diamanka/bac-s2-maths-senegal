@@ -14,6 +14,9 @@ T_DOUANE = TR + "En-tête non vérifié : le recueil lu est retapé, la copie d�
 ENSA = "En-tête de l’Université de Thiès et de l’ENSA visible. Document public de concoursensa.com."
 EMP = "En-tête « Concours d’entrée en 6e aux écoles militaires préparatoires » visible. Photo publiée par concoursn.com."
 BTS = "En-tête et tampon de la Direction des examens (ministère de la Formation professionnelle) visibles. Photos publiées par samabac.sn."
+CNFT = "En-tête officiel (République du Sénégal, ministère chargé de la Formation professionnelle) visible. Copie numérisée publiée par educationsn.com."
+SD = " L’année n’est pas écrite sur la copie."
+T_LSED = TR + "Tampon du ministère de l’Éducation nationale visible sur la photo."
 UCAD = "En-tête de l’UCAD et de la FASTEF visible sur la copie. Photo publiée par samabac.sn."
 CONCOURS = {
     "crem": ("CREM", "Concours de recrutement d’élèves-maîtres · sujets publics", [
@@ -91,6 +94,31 @@ CONCOURS = {
             ("Mathématiques", "maths", (("2014", "Concours 2014-2015"), ("2013", "Concours 2013-2014"), ("2012", "Concours 2012"), ("2011", "Concours 2011-2012"), ("2010", "Concours 2010-2011"))),
             ("Physique", "physique", (("2014", "Concours 2014"), ("2013", "Concours ingénieurs 2013"), ("2011", "Concours 2011-2012"))))],
         "Niveau bac + 2 : ces sujets portent sur le programme des deux premières années d’études supérieures, pas sur celui de terminale."),
+    "cnft": ("Eaux et forêts, agriculture (CNFT)", "Concours d’entrée en 1re année dans les Centres nationaux de formation des techniciens, spécialité développement rural (niveau BFEM)", [
+        ("Mathématiques", [
+            ("2013", "Mathématiques", "2013_maths.pdf", CNFT), ("2010", "Mathématiques", "2010_maths.pdf", CNFT), ("2005", "Mathématiques", "2005_maths.pdf", CNFT),
+            ("2001", "Mathématiques", "2001_maths.pdf", CNFT), ("1999", "Mathématiques", "1999_maths.pdf", CNFT), ("1998", "Mathématiques", "1998_maths.pdf", CNFT),
+            ("1997", "Mathématiques", "1997_maths.pdf", CNFT), ("Sans date", "Sujet 1", "sans_date_maths_1.pdf", CNFT + SD), ("Sans date", "Sujet 2", "sans_date_maths_2.pdf", CNFT + SD),
+        ]),
+        ("SVT", [
+            ("2013", "SVT", "2013_svt.pdf", CNFT + " La copie s’arrête à la page 2 sur 3."), ("2005", "SVT", "2005_svt.pdf", CNFT), ("2000", "SVT", "2000_svt.pdf", CNFT),
+            ("1996", "SVT", "1996_svt.pdf", CNFT), ("Sans date", "Sujet 1", "sans_date_svt_1.pdf", CNFT + SD), ("Sans date", "Sujet 2", "sans_date_svt_2.pdf", CNFT + SD + " Copie peu nette, pages 1 et 2 sur 4."),
+        ]),
+        ("Français", [
+            ("2013", "Rédaction", "2013_francais.pdf", CNFT), ("2012", "Coefficient 1", "2012_francais_1.pdf", CNFT), ("2012", "Coefficient 2", "2012_francais_2.pdf", CNFT),
+            ("2010", "Rédaction", "2010_francais.pdf", CNFT), ("1996", "Rédaction", "1996_francais.pdf", CNFT),
+        ])], "Ces centres forment entre autres les techniciens des eaux et forêts, de l’agriculture et de l’élevage. Le format du concours a pu changer depuis."),
+    "lsed": ("Lycée d’excellence de Diourbel", "Concours d’entrée en seconde au Lycée scientifique d’excellence de Diourbel (niveau troisième)", [
+        ("Session 2018", [
+            ("2018", "Mathématiques, épreuve 1", "2018_maths_1.pdf", T_LSED + " Figures redessinées."), ("2018", "Mathématiques, épreuve 2", "2018_maths_2.pdf", T_LSED),
+            ("2018", "Sciences physiques", "2018_pc.pdf", T_LSED + " Circuit redessiné."), ("2018", "SVT", "2018_svt.pdf", T_LSED + " Documents redessinés et simplifiés."),
+            ("2018", "Français : texte et rédaction", "2018_francais.pdf", T_LSED),
+        ])], "Ces épreuves suivent le programme de troisième : elles servent aussi pour préparer le BFEM."),
+    "ensetp": ("ENSETP", "Concours d’entrée en 1re année de licence à l’École normale supérieure d’enseignement technique et professionnel (UCAD, Dakar)", [
+        ("Français", [
+            ("2021", "Année 2021-2022", "2021_francais.pdf", TR + "En-tête de l’UCAD et de l’ENSETP visible sur la copie."),
+            ("Sans date", "Compréhension et langue", "sans_date_francais.pdf", TR + "En-tête de l’ENSETP visible sur la copie, année non écrite. Le texte d’étude n’est pas repris."),
+        ])], ""),
     "bts": ("BTS", "Concours d’entrée en BTS commerce international, gestion et transit", [
         ("Session 2024", [
             ("2024", "Mathématiques", "2024_maths.pdf", BTS), ("2024", "Français", "2024_francais.pdf", BTS),
@@ -101,6 +129,8 @@ CONCOURS = {
 }
 # Uniquement les liens que nous n'avons pas pu exploiter (à reprendre par une autre IA ou à la main).
 LIENS_EXTERNES = [
+    ("https://fr.scribd.com/document/852043782/Epreuves-Concours-d-Entree-Ept-2024", "École polytechnique de Thiès, 2024", "Douze pages de questions à choix multiples, lisibles en ligne. À ressaisir."),
+    ("https://fr.scribd.com/document/750490836/Epreuves-de-Francais-Concours-ENSETP-20240607-232627-0000", "ENSETP, français", "Le texte d’étude du sujet sans date se lit ici."),
     ("https://www.ecoledesdouanes.sn/", "École des Douanes", "Sujets de 2018 annoncés sur le site : le téléchargement des fichiers est refusé."),
     ("https://www.passkoncours.ai/nos-concours/endss", "ENDSS, 2011 à 2019", "Dix-huit épreuves annoncées, dont 2017, 2018 et 2019 : il faut un compte."),
     ("https://www.facebook.com/samabacsn/", "Page Facebook samabac.sn", "Annonce des annales de concours (eaux et forêts, ENDSS 2021). Facebook ne nous est pas lisible."),
