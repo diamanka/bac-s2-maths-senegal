@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FASTEF, année inconnue — Biologie végétale, niveau licence – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🌱</div><h1>FASTEF, année inconnue — Biologie végétale, niveau licence</h1><p>Corrigé rédigé, non officiel · FASTEF</p></header>
+<main>
+<a class="back" href="../">← FASTEF</a> <a class="back" href="../sujets/sans_date_biologie_vegetale_licence.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 : la matière sèche</h2>
+<p>Parties aériennes = feuilles et tige + grains. Parties souterraines = matière totale − parties aériennes.</p>
+<div class="tbl"><table>
+<tr><th>Temps (j)</th><th>Aériennes (g)</th><th>Souterraines (g)</th><th>Rapport</th></tr>
+<tr><td>30</td><td>10</td><td>5</td><td>2,0</td></tr>
+<tr><td>60</td><td>34</td><td>21</td><td>1,6</td></tr>
+<tr><td>90</td><td>130</td><td>80</td><td>1,6</td></tr>
+<tr><td>120</td><td>215</td><td>80</td><td>2,7</td></tr>
+<tr><td>150</td><td>235</td><td>80</td><td>2,9</td></tr>
+<tr><td>180</td><td>240</td><td>80</td><td>3,0</td></tr>
+</table></div>
+<p><b>1°)</b> Représentation graphique :</p>
+<div class="fig"><svg viewBox="0 0 420 255" role="img" font-family="sans-serif" font-size="13.5" fill="currentColor" aria-label="Matière sèche totale et matière des parties souterraines"><path d="M52 12V205H400" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M52.0 204.9L107.5 196.8L163.0 174.8L218.5 89.5L274.0 42.8L329.5 31.8L385.0 29.0" fill="none" stroke="#1a7f4b" stroke-width="2.5" /><circle cx="52.0" cy="204.9" r="3.5" fill="#1a7f4b"/><circle cx="107.5" cy="196.8" r="3.5" fill="#1a7f4b"/><circle cx="163.0" cy="174.8" r="3.5" fill="#1a7f4b"/><circle cx="218.5" cy="89.5" r="3.5" fill="#1a7f4b"/><circle cx="274.0" cy="42.8" r="3.5" fill="#1a7f4b"/><circle cx="329.5" cy="31.8" r="3.5" fill="#1a7f4b"/><circle cx="385.0" cy="29.0" r="3.5" fill="#1a7f4b"/><path d="M52.0 205.0L107.5 202.2L163.0 193.4L218.5 161.0L274.0 161.0L329.5 161.0L385.0 161.0" fill="none" stroke="#b34700" stroke-width="2.5" /><circle cx="52.0" cy="205.0" r="3.5" fill="#b34700"/><circle cx="107.5" cy="202.2" r="3.5" fill="#b34700"/><circle cx="163.0" cy="193.4" r="3.5" fill="#b34700"/><circle cx="218.5" cy="161.0" r="3.5" fill="#b34700"/><circle cx="274.0" cy="161.0" r="3.5" fill="#b34700"/><circle cx="329.5" cy="161.0" r="3.5" fill="#b34700"/><circle cx="385.0" cy="161.0" r="3.5" fill="#b34700"/><text x="44" y="210" text-anchor="end" >0</text><text x="44" y="155" text-anchor="end" >100</text><text x="44" y="100" text-anchor="end" >200</text><text x="44" y="45" text-anchor="end" >300</text><text x="52" y="222" text-anchor="middle" >0</text><text x="108" y="222" text-anchor="middle" >30</text><text x="163" y="222" text-anchor="middle" >60</text><text x="218" y="222" text-anchor="middle" >90</text><text x="274" y="222" text-anchor="middle" >120</text><text x="330" y="222" text-anchor="middle" >150</text><text x="385" y="222" text-anchor="middle" >180</text><text x="400" y="243" text-anchor="end" >temps (jours)</text><text x="60" y="18" text-anchor="start" >masse (g)</text><text x="300" y="62" text-anchor="middle" fill="#1a7f4b">totale</text><text x="330" y="152" text-anchor="middle" fill="#b34700">parties souterraines</text></svg>
+</div>
+<p><b>2°)</b> <b>Matière totale</b> : croissance lente jusqu’à 60 jours, très rapide de 60 à 120 jours (de 55 à 295 g), puis presque arrêtée. C’est une courbe en S.</p>
+<p><b>Parties souterraines</b> : elles augmentent surtout entre 60 et 90 jours, puis restent à 80 g. À partir de 90 jours, toute la matière nouvelle va vers les parties aériennes, et surtout vers les <b>grains</b> (de 10 à 130 g). Les feuilles et la tige perdent même un peu de masse : leurs réserves partent vers les grains.</p>
+<p><b>3°)</b> Le rapport est dans le tableau. À \(t=0\), il n’a pas de sens : il n’y a que la semence.</p>
+<p>Il <b>baisse</b> d’abord de 2 à 1,6 : jusqu’à 90 jours, la plante investit beaucoup dans ses racines. Il <b>remonte</b> ensuite jusqu’à 3 : les racines ne grossissent plus et les grains se remplissent.</p>
+<p><b>4°)</b> Oui, en partie. Un développement important et précoce des racines aide la plante à puiser l’eau en profondeur avant la période sèche ; ensuite, elle remplit vite ses grains. Ces deux traits conviennent à un milieu aride où la saison des pluies est courte.</p>
+<p>Mais ces mesures <b>ne suffisent pas à le prouver</b> : il faudrait comparer avec une plante bien arrosée ou avec une autre espèce, et connaître la profondeur des racines, la transpiration ou les stomates.</p>
+</section>
+<section class="box"><h2>Exercice 2 : les lentilles d’eau</h2>
+<p><b>1°)</b> On teste l’effet de la <b>lumière</b>.</p>
+<p><b>2°) Critiques possibles</b></p>
+<ul>
+<li>Près d’une fenêtre et dans un placard, la <b>température</b> et l’aération peuvent aussi différer : la lumière n’est pas le seul facteur qui change.</li>
+<li>L’éclairement n’est ni mesuré ni constant (jour, nuit, nuages).</li>
+<li>Une seule durée, une semaine : on ne voit pas l’évolution jour par jour.</li>
+<li>On compte les frondes, mais on ne mesure pas la masse ; une fronde jeune et une fronde morte se comptent différemment selon les élèves.</li>
+</ul>
+<p>Point positif : l’expérience est répétée par vingt élèves, ce qui réduit l’effet du hasard.</p>
+<p><b>3°)</b> Devant la fenêtre : de 140 à 350 frondes, soit une multiplication par <b>2,5</b>. Dans le placard : de 140 à 88, soit une perte de <b>37 %</b>.</p>
+<p>À la lumière, la plante fait la photosynthèse avec l’eau, les sels minéraux et le CO₂ de l’air : elle fabrique sa matière et bourgeonne. À l’obscurité, elle ne fait que respirer : elle épuise ses réserves et des frondes meurent. La lumière est donc <b>nécessaire</b> à la croissance des lentilles d’eau.</p>
+<p><b>4°)</b> Schéma du chloroplaste :</p>
+<div class="fig"><svg viewBox="0 0 420 250" role="img" font-family="sans-serif" font-size="13.5" fill="currentColor" aria-label="Ultrastructure du chloroplaste"><ellipse cx="205" cy="120" rx="150" ry="78" fill="#7fc97f" fill-opacity=".25" stroke="currentColor" stroke-width="2"/><ellipse cx="205" cy="120" rx="142" ry="70" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="110" y="95" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="110" y="104" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="110" y="113" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="110" y="122" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="110" y="131" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="185" y="85" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="185" y="94" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="185" y="103" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="185" y="112" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="185" y="121" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="185" y="130" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="260" y="98" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="260" y="107" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="260" y="116" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="260" y="125" width="46" height="7" rx="3.5" fill="#1a7f4b"/><rect x="260" y="134" width="46" height="7" rx="3.5" fill="#1a7f4b"/><path d="M156 108H185M231 112H260M156 126H185M231 130H260" stroke="#1a7f4b" stroke-width="3"/><ellipse cx="205" cy="165" rx="20" ry="8" fill="#fff" stroke="currentColor"/><path d="M80 40L103 66M320 32L292 62M133 218L133 142M245 222L245 112M205 238V172M345 212L318 150" stroke="currentColor"/><text x="70" y="34" text-anchor="middle" >membrane externe</text><text x="330" y="26" text-anchor="middle" >membrane interne</text><text x="120" y="232" text-anchor="middle" font-size="12.5">granum (thylakoïdes)</text><text x="246" y="235" text-anchor="middle" font-size="12.5">lamelle</text><text x="205" y="249" text-anchor="middle" >amidon</text><text x="350" y="227" text-anchor="middle" >stroma</text></svg>
+<p class="cap">Les thylakoïdes empilés forment les grana, reliés par des lamelles, dans le stroma.</p></div>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
