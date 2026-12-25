@@ -4,14 +4,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Annales Bac Sénégal — collège, lycée, concours, universités</title>
 <meta name="description" content="Sujets, corrigés, fiches, concours et liens vers les universités du Sénégal. Actualités utiles pour l’école sénégalaise.">
-<link rel="canonical" href="https://diamanka.github.io/bac-s2-maths-senegal/">
 <link rel="manifest" href="manifest.json"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
-<meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal">
-<meta name="theme-color" content="#f2f8fc" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101822" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site-nav.css"><script defer src="site-nav.js"></script>
+<link rel="stylesheet" href="accueil-prototype.css">
 <style>
+
 :root{--paper:#f2f8fc;--ink:#16212e;--ink-2:#54627a;--line:#d5e2ec;--accent:#fdef42;--signal:#e31b23;--green:#00853f;--blue:#1b5fc4;--blue-2:#1b3a6b;--blue-tint:#dcebf7;--grid-line:rgba(22,33,46,.055);--radius:7px}
 [data-theme="dark"]{--paper:#101822;--ink:#e8f0f7;--ink-2:#9db1c6;--line:#2a3a4d;--blue:#8fb3ff;--blue-2:#a8c6ff;--blue-tint:#182233;--grid-line:rgba(232,240,247,.05);color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -42,24 +41,88 @@ footer{border-top:1px solid var(--line);padding:1.2rem 0 2rem;color:var(--ink-2)
 footer a{color:var(--blue);text-decoration:none}
 footer a:hover{text-decoration:underline}
 footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5rem}
+
 </style></head><body>
 <nav class="lvl" aria-label="Niveaux"><ul><li><a class="l" href="index.html" aria-current="page">Accueil</a></li><li class="has"><a class="l" href="college/">Collège</a><div class="sub"><a href="college/bfem/">Troisième – BFEM</a></div></li><li class="has"><a class="l" href="lycee/">Lycée</a><div class="sub"><a href="lycee/seconde/">Seconde</a><a href="lycee/premiere/">Première</a><a href="bac.html">Terminale – BAC</a></div></li><li class="has"><a class="l" href="concours/">Concours</a><div class="sub"><a href="concours/crem/">CREM</a><a href="concours/concours-general/">Concours général</a><a href="concours/cfee/">CFEE, entrée en 6e</a><a href="concours/fastef/">FASTEF</a><a href="concours/sante/">Santé</a><a href="concours/douanes/">Douanes</a><a href="concours/police/">Police</a><a href="concours/gendarmerie/">Gendarmerie</a><a href="concours/armee/">Armée</a><a href="concours/ecoles-militaires/">Écoles militaires (6e)</a><a href="concours/ensa/">ENSA Thiès</a><a href="concours/esp/">ESP Dakar</a><a href="concours/cnft/">Eaux et forêts (CNFT)</a><a href="concours/lsed/">Lycée de Diourbel</a><a href="concours/ept/">EPT Thiès</a><a href="concours/esea/">ESEA (ex-ENEA)</a><a href="concours/esmt/">ESMT Dakar</a><a href="concours/ipsl/">IPSL Saint-Louis</a><a href="concours/ena/">ENA</a><a href="concours/greffe/">Greffe et magistrature</a><a href="concours/liens-externes/">Liens externes</a></div></li><li><a class="l" href="universites/">Universités</a></li></ul></nav>
 
-<div class="ticker" aria-label="Actualités de l’école sénégalaise">
-  <div class="ticker-inner">
-    <a href="https://www.education.sn/" target="_blank" rel="noopener">Vacances de Noël : du 23 décembre 2026 à 12 h au 4 janvier 2027 à 8 h (toutes les écoles) · Ministère de l’Éducation nationale</a>
-    <a href="https://mirador.education.gouv.sn/" target="_blank" rel="noopener">Mirador : déclarations des postes susceptibles d’être vacants ouvertes jusqu’au 21 janvier 2027</a>
-    <a href="https://www.ucad.sn/" target="_blank" rel="noopener">UCAD : pause pédagogique du 23 décembre au 4 janvier · Site officiel</a>
-    <a href="https://mesrisenegal.sn/" target="_blank" rel="noopener">Enseignement supérieur : 1 000 lits livrés à l’UASZ de Ziguinchor</a>
-    <a href="https://www.education.sn/" target="_blank" rel="noopener">PLANÈTE 3 : premiers bulletins du trimestre générés dans les écoles élémentaires (IEF Goudomp)</a>
-    <a href="universites/">Liens vers toutes les universités publiques du Sénégal →</a>
-    <a href="https://www.education.sn/" target="_blank" rel="noopener">Suivez le Ministère sur education.sn et ses réseaux pour les concours et infos officielles</a>
-  </div>
-</div>
-
 <main class="wrap">
 <h1>Réviser et s’entraîner, <em>du collège à l’université.</em></h1>
+
+<div class="ap-top">
+  <section class="ap-panel" aria-labelledby="ap-finder-title">
+    <h2 id="ap-finder-title">Je suis en…</h2>
+    <div class="ap-finder">
+      <div class="ap-field">
+        <label for="ap-niveau">Classe</label>
+        <select id="ap-niveau" disabled><option value="">Je suis en…</option></select>
+      </div>
+      <div class="ap-field">
+        <label for="ap-serie">Série</label>
+        <select id="ap-serie" disabled><option value="">Série</option></select>
+      </div>
+      <div class="ap-field">
+        <label for="ap-matiere">Matière</label>
+        <select id="ap-matiere" disabled><option value="">Matière</option></select>
+      </div>
+      <div class="ap-actions">
+        <a class="ap-btn" id="ap-go" aria-disabled="true">Voir les sujets</a>
+      </div>
+      <p class="ap-status" id="ap-status">Choisissez la classe, la série, puis la matière.</p>
+    </div>
+    <div class="ap-search">
+      <label for="ap-q">Recherche</label>
+      <form action="recherche/" method="get" role="search">
+        <input id="ap-q" name="q" type="search" placeholder="S2 physique 2024, dénombrement…" autocomplete="off">
+        <button class="ap-btn" type="submit">Chercher</button>
+      </form>
+      <p class="ap-chips" aria-label="Recherches rapides">
+        <a href="recherche/?q=S2%20maths">S2 maths</a>
+        <a href="recherche/?q=BFEM">BFEM</a>
+        <a href="recherche/?q=philosophie">Philosophie</a>
+        <a href="recherche/?q=concours">Concours</a>
+      </p>
+    </div>
+  </section>
+
+  <aside class="ap-panel" id="ap-feed" aria-labelledby="ap-feed-title">
+    <div class="ap-feed-head">
+      <h2 id="ap-feed-title">Actualités</h2>
+      <button class="ap-pause" id="ap-pause" type="button" aria-pressed="false">Pause</button>
+    </div>
+    <div class="ap-filters" id="ap-filters" role="group" aria-label="Filtrer les actualités">
+      <button type="button" aria-pressed="true">Tout</button>
+      <button type="button" aria-pressed="false" data-filter="bac">Bac</button>
+      <button type="button" aria-pressed="false" data-filter="concours">Concours</button>
+      <button type="button" aria-pressed="false" data-filter="education">Éducation</button>
+      <button type="button" aria-pressed="false" data-filter="site">Nouveautés du site</button>
+    </div>
+    <div class="ap-pin" id="ap-pin">
+      <div class="ap-kicker">À la une</div>
+      <a href="https://officedubac.sn/2026/06/30/epreuves-bac-gen-2026/" target="_blank" rel="noopener">Épreuves du baccalauréat général 2026 publiées par l’Office du bac</a>
+      <span class="ap-meta">30 juin 2026 · Office du baccalauréat</span>
+    </div>
+    <div class="ap-viewport is-static" id="ap-viewport">
+      <div class="ap-track" id="ap-track">
+        <a class="ap-item" href="https://mirador.education.gouv.sn/" target="_blank" rel="noopener"><b>Mirador : déclarations des postes susceptibles d’être vacants ouvertes jusqu’au 21 janvier 2027</b><span class="ap-meta">Depuis le 21 décembre 2026 · Mirador (MEN)</span></a>
+        <a class="ap-item" href="https://esp.sn/resultats-selection-esp-inpg-session-2026/" target="_blank" rel="noopener"><b>ESP : liste des candidats retenus après la sélection ESP-INPG, session 2026</b><span class="ap-meta">10 novembre 2026 · École supérieure polytechnique</span></a>
+        <a class="ap-item" href="https://www.seneweb.com/fr/news/Education/sante-education-bien-etre-des-tout-petits-thies-veut-faire-de-la-petite-enfance-une-priorite_n_999007232.html" target="_blank" rel="noopener"><b>Thiès : les acteurs de la petite enfance appellent à en faire une priorité</b><span class="ap-meta">23 décembre 2026 · Seneweb</span></a>
+        <a class="ap-item" href="universites/"><b>Annuaire des universités : UN-CHK, URDFS et référence officielle du MESRI</b><span class="ap-meta">25 décembre 2026 · Annales Bac Sénégal</span></a>
+      </div>
+    </div>
+  </aside>
+</div>
+
 <p class="lede">Sujets officiels, corrigés, fiches de révision, exercices, concours et liens vers les universités du Sénégal. Actualités utiles pour toute la communauté éducative.</p>
+
+<section class="ap-avenir" id="ap-avenir" aria-labelledby="ap-avenir-title">
+  <h2 id="ap-avenir-title">À venir</h2>
+  <ul id="ap-avenir-list">
+    <li>
+      <a href="https://mirador.education.gouv.sn/" target="_blank" rel="noopener">Enseignants : fin des déclarations des postes susceptibles d’être vacants</a>
+      <span class="ap-meta">Enseignants · 21 janvier 2027, 23 h 59 · Mirador (MEN)</span>
+    </li>
+  </ul>
+</section>
 
 <div class="cards">
   <a class="card" href="college/">
@@ -89,6 +152,44 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
   <a href="https://www.campusen.sn/" target="_blank" rel="noopener">Campusen</a>
 </p>
 
+<section class="ap-hasard" aria-labelledby="ap-hasard-title">
+  <h2 id="ap-hasard-title">Sujet au hasard</h2>
+  <p>Tire un sujet réel déjà présent sur le site, selon la classe et la série choisies.</p>
+  <div class="ap-actions">
+    <label for="ap-random-niveau">Classe</label>
+    <select id="ap-random-niveau" disabled><option value="">Classe</option></select>
+    <label for="ap-random-serie">Série</label>
+    <select id="ap-random-serie" disabled><option value="">Série</option></select>
+    <button class="ap-btn secondary" id="ap-random" type="button">Sujet au hasard</button>
+  </div>
+  <p class="ap-result" id="ap-random-out" aria-live="polite"></p>
+</section>
+
+<section class="ap-stats" aria-labelledby="ap-chiffres-title">
+  <h2 id="ap-chiffres-title">Le site en chiffres</h2>
+  <p class="ap-stats-note">Mise à jour automatique à chaque ajout sur le site.</p>
+  <div class="ap-table-wrap">
+    <table class="ap-stats-table" id="ap-stats-table">
+      <caption class="ap-sr">Nombre de sujets et de corrigés par catégorie</caption>
+      <thead>
+        <tr><th scope="col">Catégorie</th><th scope="col">Sujets</th><th scope="col">Corrigés</th></tr>
+      </thead>
+      <tbody>
+        <tr data-row="cfee"><th scope="row">CFEE (entrée en 6e)</th><td data-k="sujets">76</td><td data-k="corriges">76 <span class="ap-pct">(100 %)</span></td></tr>
+        <tr data-row="bfem"><th scope="row">BFEM (Troisième)</th><td data-k="sujets">349</td><td data-k="corriges">31 <span class="ap-pct">(9 %)</span></td></tr>
+        <tr data-row="bac"><th scope="row">BAC</th><td data-k="sujets">1 305</td><td data-k="corriges">1 318 <span class="ap-pct">(99 %)</span></td></tr>
+        <tr class="ap-sub" data-row="s1"><th scope="row">S1</th><td data-k="sujets">268</td><td data-k="corriges">269 <span class="ap-pct">(99 %)</span></td></tr>
+        <tr class="ap-sub" data-row="s2"><th scope="row">S2</th><td data-k="sujets">288</td><td data-k="corriges">288 <span class="ap-pct">(99 %)</span></td></tr>
+        <tr class="ap-sub" data-row="l1"><th scope="row">L’1</th><td data-k="sujets">604</td><td data-k="corriges">623 <span class="ap-pct">(98 %)</span></td></tr>
+        <tr class="ap-sub" data-row="l2"><th scope="row">L2</th><td data-k="sujets">716</td><td data-k="corriges">708 <span class="ap-pct">(98 %)</span></td></tr>
+        <tr data-row="concours"><th scope="row">Concours</th><td data-k="sujets">424</td><td data-k="corriges">59 <span class="ap-pct">(14 %)</span></td></tr>
+        <tr class="ap-total" data-row="total"><th scope="row">Total</th><td data-k="sujets">2 154</td><td data-k="corriges">1 484 <span class="ap-pct">(68 %)</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="ap-stats-note">Totaux dédoublonnés (fichiers uniques). Les lignes S1, S2, L’1 et L2 détaillent le baccalauréat et ne s’ajoutent pas au total. Concours hors CFEE. Le pourcentage indique la part des sujets corrigés.</p>
+</section>
+
 <p class="soon">Les classes de sixième, cinquième et quatrième arriveront progressivement. Le Bac (toutes séries), les concours et les liens universités sont disponibles.</p>
 </main>
 <footer>
@@ -103,4 +204,5 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
     </div>
   </div>
 </footer>
+<script defer src="accueil-prototype.js"></script>
 </body></html>
