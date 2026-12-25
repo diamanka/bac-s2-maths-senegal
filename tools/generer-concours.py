@@ -480,12 +480,16 @@ CONCOURS = {
         (nom_m, [(a, nom_m, f"{a}_{k}.pdf", ENSA) for a in ("2019", "2018", "2015", "2014", "2013", "2012", "2011")]
          + ([("2011", "Session de remplacement", "2011_pc_remplacement.pdf", ENSA)] if k == "pc" else []))
         for k, nom_m in (("maths", "Mathématiques"), ("pc", "Sciences physiques"), ("svt", "SVT"))], ""),
-    "esp": ("ESP Dakar", "Concours d’entrée à l’École supérieure polytechnique (UCAD), cycle ingénieur", [
-        (t, [(a, sess, f"{a[:4]}_{k}.pdf", "En-tête « École supérieure polytechnique » visible. Copie numérisée publiée par concoursn.com et samabac.sn.") for a, sess in l])
+    "esp": ("ESP Dakar", "École supérieure polytechnique (UCAD) : tests d’entrée après le bac et concours d’entrée en cycle ingénieur", [
+        (f"Tests d’entrée après le bac, {an}", [(an, t, f"tests_{an}_{k}.pdf", TR + "En-tête de l’ESP et mention « Tests " + an + " » visibles sur la copie. " + ("Les fautes des propositions sont voulues par l’épreuve." if k == "francais" else "")) for t, k in l])
+        for an, l in (("2017", (("Mathématiques", "maths"), ("Physique et électricité", "physique"), ("Français", "francais"), ("Anglais", "anglais"))),
+                      ("2016", (("Mathématiques", "maths"), ("Électricité et physique", "physique"), ("Français", "francais"), ("Anglais", "anglais"))),
+                      ("2015", (("Français", "francais"), ("Anglais", "anglais"))))] + [
+        (t + ", cycle ingénieur", [(a, sess, f"{a[:4]}_{k}.pdf", "En-tête « École supérieure polytechnique » visible. Copie numérisée publiée par concoursn.com et samabac.sn.") for a, sess in l])
         for t, k, l in (
             ("Mathématiques", "maths", (("2014", "Concours 2014-2015"), ("2013", "Concours 2013-2014"), ("2012", "Concours 2012"), ("2011", "Concours 2011-2012"), ("2010", "Concours 2010-2011"))),
             ("Physique", "physique", (("2014", "Concours 2014"), ("2013", "Concours ingénieurs 2013"), ("2011", "Concours 2011-2012"))))],
-        "Niveau bac + 2 : ces sujets portent sur le programme des deux premières années d’études supérieures, pas sur celui de terminale."),
+        "Les tests d’entrée sont de niveau terminale. Les sujets du cycle ingénieur sont de niveau bac + 2 : ils portent sur le programme des deux premières années d’études supérieures, pas sur celui de terminale."),
     "cnft": ("Eaux et forêts, agriculture (CNFT)", "Concours d’entrée en 1re année dans les Centres nationaux de formation des techniciens, spécialité développement rural (niveau BFEM)", [
         ("Mathématiques", [
             ("2013", "Mathématiques", "2013_maths.pdf", CNFT), ("2010", "Mathématiques", "2010_maths.pdf", CNFT), ("2005", "Mathématiques", "2005_maths.pdf", CNFT),
