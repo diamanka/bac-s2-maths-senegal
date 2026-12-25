@@ -29,6 +29,7 @@ UCAD = "En-tête de l’UCAD et de la FASTEF visible sur la copie. Photo publié
 IPSL = "En-tête de l’Université Gaston Berger visible sur la copie. "
 LSED21 = TR + "Tampon « Confidentiel » du ministère de l’Éducation nationale visible sur la copie. "
 ESEA = "En-tête de l’ESEA visible sur la copie. "
+ESMT = "En-tête de l’ESMT Dakar visible sur la copie. "
 CONCOURS = {
     "crem": ("CREM", "Concours de recrutement d’élèves-maîtres · sujets publics", [
         ("Présélection 2026", [
@@ -535,6 +536,11 @@ CONCOURS = {
         ("2022", [("2022", "Culture générale", "2022_culture_generale.pdf", TR + ESEA), ("2022", "Économie du développement", "2022_economie.pdf", TR + ESEA), ("2022", "Mathématiques, option PEGO", "2022_maths_pego.pdf", TR + ESEA)]),
         ("Mathématiques, options ATEGU et DECOF", [("2017", "Session 2017-2018", "2017_maths.pdf", TR + ESEA + "Photo peu nette."), ("2015", "Session 2015", "2015_maths.pdf", TR + ESEA + "Bord de la page coupé : quelques mots complétés entre crochets."), ("2014", "Session 2014", "2014_maths.pdf", TR + ESEA + "Photo peu nette : les nombres douteux sont signalés."), ("2013", "Session 2013-2014", "2013_maths.pdf", TR + ESEA + "Photo peu nette et bord coupé : les passages douteux sont signalés.")]),
         ("Culture générale, sessions plus anciennes", [("2010–2013", "Sessions 2010, 2011 et 2013", "2010_2013_culture_generale.pdf", T_SUNU + " Une longue citation est résumée.")])], ""),
+    "esmt": ("ESMT Dakar", "Concours d’entrée en cycle ingénieur de conception (INGC), École supérieure multinationale des télécommunications (niveau supérieur au bac)", [
+        ("2021", [("2021", "Mathématiques", "2021_maths.pdf", TR + ESMT), ("2021", "Physique", "2021_physique.pdf", TR + ESMT + "Figure redessinée.")]),
+        ("2019", [("2019", "Physique", "2019_physique.pdf", TR + ESMT + "Circuits redessinés.")]),
+        ("2018", [("2018", "Mathématiques", "2018_maths.pdf", TR + ESMT), ("2018", "Physique (concours interne)", "2018_physique.pdf", TR + ESMT + "Circuits et graphiques redessinés.")]),
+        ("Culture générale", [("2018–2021", "Tests 2018, 2019 et 2021", "culture_generale.pdf", TR + ESMT + "Une citation est résumée.")])], ""),
     "ipsl": ("IPSL Saint-Louis", "Concours d’entrée à l’Institut polytechnique de Saint-Louis, Université Gaston Berger (niveau bac)", [
         ("2019-2020", [("2020", "Mathématiques, 20 questions", "2020_maths.pdf", TR + IPSL), ("2020", "Physique, 40 questions", "2020_physique.pdf", TR + IPSL), ("2020", "Français, 40 questions", "2020_francais.pdf", TR + IPSL)]),
         ("2018-2019", [("2019", "Anglais, 40 questions", "2018_anglais.pdf", TR + IPSL + "Année 2018-2019 sur l’en-tête. Les textes de lecture sont résumés.")]),
