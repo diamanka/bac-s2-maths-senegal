@@ -906,6 +906,31 @@ def main():
         if not any(d.get('href')==ru2015_doc['href'] for d in e.setdefault('documents',[])):
             e['documents'].append(dict(ru2015_doc))
 
+    # Philosophie S 2021 : le canevas de correction ne reproduit que deux énoncés.
+    # Le troisième texte manque ; ne pas compter cette transcription comme un sujet intégral.
+    philo_s_2021='philosophie/s1/2021_g1_sujet.html'
+    philo_canevas_2021='documents-externes/philosophie-l-s-2021-g1-canevas-office.pdf'
+    assert Path(philo_s_2021).is_file() and Path(philo_canevas_2021).is_file()
+    for serie in ('s1','s2'):
+        entries=records[serie,'philosophie']
+        found=[e for e in entries if e['y']==2021 and e['g']==1 and e.get('s')==philo_s_2021]
+        assert len(found)<=1,(serie,found)
+        if not found:
+            continue
+        e=found[0]
+        e.pop('s')
+        if e.get('c')==philo_canevas_2021:
+            e.pop('c')
+        if not e.get('scan'):
+            e['source_web_recue']=True
+            e['series_note']='Deux dissertations attestées · Texte du sujet 3 et code à retrouver'
+        for doc in (
+            dict(href=philo_s_2021,label='Deux dissertations : transcription partielle (texte du sujet 3 absent)'),
+            dict(href=philo_canevas_2021,label='Canevas Office du Bac, copie web archivée (PDF, partie S pp. 5–8)'),
+        ):
+            if not any(d.get('href')==doc['href'] for d in e.setdefault('documents',[])):
+                e['documents'].append(doc)
+
     # Afficher les sujets d’anglais sans la clé annexée. Le document complet
     # reste accessible, sans promouvoir sa clé comme corrigé autonome.
     for r in json.loads(read('tools/sujets-anglais-corriges-extraits.json')):
@@ -1598,6 +1623,29 @@ def main():
         promotion = runpy.run_path('tools/pdf_officiels_rapatries.py')
         promotion['appliquer'](records, rapatries)
         retraits = promotion['retirer_transcriptions'](records, rapatries)
+    # Les cinq archives LV2 de russe/italien sont aussi utiles en L’1, où le
+    # sujet et la correction rédigée identiques étaient déjà présents. Garder
+    # la rédaction principale : le PDF de russe 2019 a un autre code et
+    # deux items de grammaire différents.
+    lv2_commun = {
+        'documents-externes/russe-lv2-2019-g1-corrige-office.pdf',
+        'documents-externes/russe-lv2-2020-g1-corrige-office.pdf',
+        'documents-externes/italien-lv2-2018-g1-corrige-office.pdf',
+        'documents-externes/italien-lv2-2019-g1-corrige-office.pdf',
+        'documents-externes/italien-lv2-2020-g1-corrige-office.pdf',
+    }
+    for r in rapatries:
+        if r['pdf'] not in lv2_commun:
+            continue
+        for e in records.get(('l1',r['matiere']),[]):
+            if (e.get('s'),e.get('y'),e.get('g'),e.get('code')) != (r['sujet'],r['annee'],r['groupe'],r['code']):
+                continue
+            if e.get('cl') != r.get('corrige_redige') or not e.get('cl'):
+                continue
+            libelle_doc = r.get('libelle') or r.get('aide_corrige') or 'Corrigé de référence (PDF, copie web archivée)'
+            doc = dict(href=r['pdf'],label=libelle_doc)
+            if not any(d.get('href')==doc['href'] for d in e.setdefault('documents',[])):
+                e['documents'].append(doc)
     assert not retraits.keys() & retraits_anglais.keys()
     for e in (fiche for fiches in records.values() for fiche in fiches):
         assert e.get('s') not in retraits_anglais, e
