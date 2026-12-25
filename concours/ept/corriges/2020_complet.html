@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EPT 2020 — Maths, physique, anglais, français – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🎓</div><h1>EPT 2020 — Maths, physique, anglais, français</h1><p>Corrigé rédigé, non officiel · EPT Thiès</p></header>
+<main>
+<a class="back" href="../">← EPT Thiès</a> <a class="back" href="../sujets/2020_complet.pdf">Voir le sujet (PDF)</a>
+<section class="box piege"><h2>Questions à signaler</h2>
+<ul>
+<li><b>Maths, question 5</b> : la c est vraie aussi ; elle ne fait que récrire la somme. La réponse utile est b.</li>
+<li><b>Physique, question 7</b> : le sujet donne \(\varepsilon_0\), qui ne sert pas. Il manque la résistivité de l’aluminium, d’environ 2,5 à \(2{,}8\cdot10^{-8}\) Ω·m. Seule la réponse d est réaliste.</li>
+<li><b>Physique, question 14</b> : la distance n’est pas donnée ; on reprend celle de la question 11.</li>
+<li><b>Anglais, question 8</b> : « unless you stop » et « if you don’t stop » conviennent toutes les deux.</li>
+<li><b>Anglais, question 10</b> : les réponses b et d sont identiques.</li>
+<li><b>Français, question 11</b> : le sujet pense au poète David <b>Diop</b> (1927-1960). Un autre David Diop, né en 1966, est romancier : il a écrit Frère d’âme.</li>
+<li><b>Français, question 16</b> : il manque le trait d’union dans toutes les réponses ; on écrit quatre-vingts.</li>
+</ul>
+</section>
+<section class="box"><h2>Maths : réponses en un coup d’œil</h2>
+<div class="tbl"><table>
+<tr><th>N°</th><th>Réponse</th><th>N°</th><th>Réponse</th></tr>
+<tr><td>1</td><td><b>a</b></td><td><b>11</b></td><td><b>c</b></td></tr>
+<tr><td>2</td><td><b>c</b></td><td><b>12</b></td><td><b>d</b></td></tr>
+<tr><td>3</td><td><b>b</b></td><td><b>13</b></td><td><b>a</b></td></tr>
+<tr><td>4</td><td><b>b</b></td><td><b>14</b></td><td><b>b</b></td></tr>
+<tr><td>5</td><td><b>b</b></td><td><b>15</b></td><td><b>c</b></td></tr>
+<tr><td>6</td><td><b>d</b></td><td><b>16</b></td><td><b>d</b></td></tr>
+<tr><td>7</td><td><b>c</b></td><td><b>17</b></td><td><b>a</b></td></tr>
+<tr><td>8</td><td><b>d</b></td><td><b>18</b></td><td><b>b</b></td></tr>
+<tr><td>9</td><td><b>b</b></td><td><b>19</b></td><td><b>c</b></td></tr>
+<tr><td>10</td><td><b>c</b></td><td><b>20</b></td><td><b>d</b></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Maths : questions 1 à 10</h2>
+<p><b>1. a.</b> \(f'(x)=(x-1)^2(x+1)^3(7x-1)\) s’annule en \(1\), \(-1\) et \(\frac{1}{7}\) : 3 points critiques.</p>
+<p><b>2. c.</b> \(\left[\frac{2^x}{\ln 2}-x\right]_0^1=\frac{1}{\ln 2}-1\approx 0{,}442\)</p>
+<p><b>3. b.</b> La courbe monte en 1, donc \(f'(1)&gt;0\), alors que \(f'(2)=0\) (sommet).</p>
+<p><b>4. b.</b> \(\int_1^2f=k-\int_1^2g=k-(-k)=2k\)</p>
+<p><b>5. b.</b> Série géométrique de premier terme \(x^2\) et de raison \(x\) : \(\frac{x^2}{1-x}\) (voir l’encadré).</p>
+<p><b>6. d.</b> \(\frac{f(2h)-f(0)}{h}-\frac{f(h)-f(0)}{h}\to 2f'(0)-f'(0)=f'(0)\)</p>
+<p><b>7. c.</b> Chaque jour on ajoute le même nombre : la croissance est <b>affine</b>.</p>
+<p><b>8. d.</b> Weierstrass a construit une fonction continue partout et dérivable nulle part. La fonction qui vaut 1 sur les rationnels et 0 ailleurs contredit a et b.</p>
+<p><b>9. b.</b> Pour les autres, \(D_f\) n’est pas un intervalle : \(f\) peut valoir 1 à gauche de 0 et 0 à droite.</p>
+<p><b>10. c.</b> \(f\) peut dépasser 1 ou descendre sous 0 entre les deux bornes. On sait seulement que \(f([0\,;1])\) contient \([0\,;1]\).</p>
+</section>
+<section class="box"><h2>Maths : questions 11 à 20</h2>
+<p><b>11. c.</b> Deux bases d’aire \(y^2\) et quatre faces d’aire \(xy\).</p>
+<p><b>12. d.</b> Deux disques d’aire \(\pi r^2\) et un rectangle enroulé de côtés \(2\pi r\) et \(h\).</p>
+<p><b>13. a.</b> La parabole coupe l’axe en 2 et 3. \(y'=-2x+5\) vaut \(1\) puis \(-1\).</p>
+<p><b>14. b.</b> \(\frac{dh}{dt}=\frac{8}{\pi\times 6^2}=\frac{2}{9\pi}\) m/min</p>
+<p><b>15. c.</b> \(f(1)=f(3)=0\) et \(f'(x)=2x-4\) s’annule en 2.</p>
+<p><b>16. d.</b> \(\cos x_0=0\) : \(x_0=\frac{\pi}{2}\).</p>
+<p><b>17. a.</b> \(6x_0+4=\frac{36-4}{2}=16\) : \(x_0=2\).</p>
+<p><b>18. b.</b> Dérivée de \(\frac{1}{x-2}\) : \(\frac{-1}{(x-2)^2}\).</p>
+<p><b>19. c.</b> Dérivée de \(\sqrt{x-4}\) : \(\frac{1}{2\sqrt{x-4}}\).</p>
+<p><b>20. d.</b> On garde les termes de plus haut degré : \(\frac{a_0}{b_0}x^{m-n}\to 0\), car \(m&lt;n\).</p>
+</section>
+<section class="box"><h2>Physique : réponses en un coup d’œil</h2>
+<div class="tbl"><table>
+<tr><th>N°</th><th>Réponse</th><th>N°</th><th>Réponse</th></tr>
+<tr><td>1</td><td><b>c</b></td><td><b>11</b></td><td><b>d</b></td></tr>
+<tr><td>2</td><td><b>b</b></td><td><b>12</b></td><td><b>a</b></td></tr>
+<tr><td>3</td><td><b>a</b></td><td><b>13</b></td><td><b>c</b></td></tr>
+<tr><td>4</td><td><b>c</b></td><td><b>14</b></td><td><b>a</b></td></tr>
+<tr><td>5</td><td><b>b</b></td><td><b>15</b></td><td><b>a</b></td></tr>
+<tr><td>6</td><td><b>a</b></td><td><b>16</b></td><td><b>c</b></td></tr>
+<tr><td>7</td><td><b>d</b></td><td><b>17</b></td><td><b>c</b></td></tr>
+<tr><td>8</td><td><b>c</b></td><td><b>18</b></td><td><b>a</b></td></tr>
+<tr><td>9</td><td><b>b</b></td><td><b>19</b></td><td><b>d</b></td></tr>
+<tr><td>10</td><td><b>c</b></td><td><b>20</b></td><td><b>a</b></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Physique : questions 1 à 10</h2>
+<p><b>1. c.</b> \(238=234+4\) et \(92=90+2\). La particule alpha est \(^4_2He\).</p>
+<p><b>2. b.</b> L’atome ne peut avoir que certaines énergies : elles sont <b>quantifiées</b>.</p>
+<p><b>3. a.</b> \(C=\frac{\varepsilon_0S}{e}=\frac{8{,}84\cdot10^{-12}\times 10^{-2}}{10^{-3}}\approx 88\cdot10^{-12}\) F, soit \(88\cdot10^{-6}\) µF.</p>
+<p><b>4. c.</b> La vitesse est constante sur une orbite circulaire.</p>
+<p><b>5. b.</b> Il tourne dans le même sens que la Terre : d’<b>Ouest en Est</b>.</p>
+<p><b>6. a.</b> \(\frac{1}{2}\times 4{,}0026\times 1{,}67\cdot10^{-27}\times(2\cdot10^7)^2\approx 1{,}33\cdot10^{-12}\) J, soit 8,3 MeV.</p>
+<p><b>7. d.</b> Avec \(\rho\approx 2{,}5\cdot10^{-8}\) Ω·m : \(S=\frac{\rho\ell}{R}=4{,}9\cdot10^{-6}\) m² et \(d=\sqrt{\frac{4S}{\pi}}\approx 2{,}5\) mm (voir l’encadré).</p>
+<p><b>8. c.</b> Loi de Faraday-Lenz : le signe moins dit que le courant induit s’oppose à sa cause.</p>
+<p><b>9. b.</b> \(E=\frac{hc}{\lambda}=\frac{6{,}62\cdot10^{-34}\times 3\cdot10^8}{450\cdot10^{-9}}\approx 4{,}4\cdot10^{-19}\) J</p>
+<p><b>10. c.</b> C’est la définition : la <b>moitié</b> des noyaux.</p>
+</section>
+<section class="box"><h2>Physique : questions 11 à 20</h2>
+<p><b>11. d.</b> \(F=\frac{9\cdot10^9\times(1{,}6\cdot10^{-19})^2}{(0{,}53\cdot10^{-10})^2}\approx 8{,}2\cdot10^{-8}\) N</p>
+<p><b>12. a.</b> \(B=4\pi\cdot10^{-7}\times 16\,000\times 10^3\approx 20\) T</p>
+<p><b>13. c.</b> Bobine pure et condensateur rendent l’énergie qu’ils reçoivent. Seule la résistance chauffe.</p>
+<p><b>14. a.</b> \(F=\frac{Gm_pm_e}{r_0^2}\approx 3{,}6\cdot10^{-47}\) N, avec le rayon de la question 11. La plus proche est a.</p>
+<p><b>15. a.</b> \(E=mgh=1\times 10\times 3=30\) J ; la vitesse est nulle.</p>
+<p><b>16. c.</b> Chute \(t\) puis son : \(t+\frac{5t^2}{340}=4{,}6\) donne \(t\approx 4{,}32\) s, et \(h=5t^2\approx 93{,}5\) m.</p>
+<p><b>17. c.</b> \(T=2\pi\sqrt{LC}=2\pi\sqrt{10^{-8}}\approx 6{,}3\cdot10^{-4}\) s</p>
+<p><b>18. a.</b> \(f=\frac{c}{\lambda}=\frac{3\cdot10^8}{0{,}5\cdot10^{-6}}=6\cdot10^{14}\) Hz</p>
+<p><b>19. d.</b> \(Z=\frac{U_m}{I_m}\), en ohms.</p>
+<p><b>20. a.</b> Masse par mètre : \(\mu=\frac{0{,}030}{0{,}60}=0{,}050\) kg/m. \(v=\sqrt{\frac{1{,}8}{0{,}050}}=6\) m/s.</p>
+</section>
+<section class="box"><h2>Anglais : réponses en un coup d’œil</h2>
+<div class="tbl"><table>
+<tr><th>N°</th><th>Réponse</th><th>N°</th><th>Réponse</th></tr>
+<tr><td>1</td><td><b>b</b></td><td><b>11</b></td><td><b>a</b></td></tr>
+<tr><td>2</td><td><b>c</b></td><td><b>12</b></td><td><b>a</b></td></tr>
+<tr><td>3</td><td><b>b</b></td><td><b>13</b></td><td><b>d</b></td></tr>
+<tr><td>4</td><td><b>a</b></td><td><b>14</b></td><td><b>b</b></td></tr>
+<tr><td>5</td><td><b>b</b></td><td><b>15</b></td><td><b>a</b></td></tr>
+<tr><td>6</td><td><b>a</b></td><td><b>16</b></td><td><b>b</b></td></tr>
+<tr><td>7</td><td><b>b</b></td><td><b>17</b></td><td><b>b</b></td></tr>
+<tr><td>8</td><td><b>b ou c</b></td><td><b>18</b></td><td><b>b</b></td></tr>
+<tr><td>9</td><td><b>b</b></td><td><b>19</b></td><td><b>d</b></td></tr>
+<tr><td>10</td><td><b>b ou d</b></td><td><b>20</b></td><td><b>a</b></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Anglais : questions 1 à 10</h2>
+<p><b>1. b.</b> <b>Still</b> : il y habite toujours, encore maintenant.</p>
+<p><b>2. c.</b> <b>Always</b> : habitude, au présent simple.</p>
+<p><b>3. b.</b> <b>Do you mind</b> + verbe en -ing.</p>
+<p><b>4. a.</b> Vérité scientifique : présent simple, avec « s ».</p>
+<p><b>5. b.</b> <b>Unless</b> : à moins que tu m’aides.</p>
+<p><b>6. a.</b> <b>If</b> : je ne veux pas sortir s’il pleut.</p>
+<p><b>7. b.</b> <b>If</b> + prétérit, puis <b>would</b> + verbe.</p>
+<p><b>8. b ou c.</b> Les deux ont le même sens (voir l’encadré).</p>
+<p><b>9. b.</b> <b>Can’t be</b> : c’est impossible, ce n’est sûrement pas vrai.</p>
+<p><b>10. b ou d.</b> <b>Could</b> : demande polie (voir l’encadré).</p>
+</section>
+<section class="box"><h2>Anglais : questions 11 à 20</h2>
+<p><b>11. a.</b> Époque terminée : prétérit. « Never » se place avant le verbe.</p>
+<p><b>12. a.</b> <b>For the last two weeks</b> : durée qui continue, donc present perfect.</p>
+<p><b>13. d.</b> Au discours indirect, le prétérit peut rester tel quel ou devenir <b>had done</b>.</p>
+<p><b>14. b.</b> <b>That</b> (ou who) : personne, sujet du verbe.</p>
+<p><b>15. a.</b> <b>Whose</b> : dont la voiture.</p>
+<p><b>16. b.</b> <b>Promoted to</b> : promu au poste de.</p>
+<p><b>17. b.</b> <b>Will</b> : proposition d’aide faite sur le moment.</p>
+<p><b>18. b.</b> <b>On</b> + jour.</p>
+<p><b>19. d.</b> Pas de préposition devant <b>next week</b>.</p>
+<p><b>20. a.</b> <b>Since</b> + moment précis dans le passé : depuis qu’il a perdu son travail.</p>
+</section>
+<section class="box"><h2>Français : réponses en un coup d’œil</h2>
+<div class="tbl"><table>
+<tr><th>N°</th><th>Réponse</th><th>N°</th><th>Réponse</th></tr>
+<tr><td>1</td><td><b>c</b></td><td><b>11</b></td><td><b>c</b></td></tr>
+<tr><td>2</td><td><b>b</b></td><td><b>12</b></td><td><b>a</b></td></tr>
+<tr><td>3</td><td><b>d</b></td><td><b>13</b></td><td><b>c</b></td></tr>
+<tr><td>4</td><td><b>a</b></td><td><b>14</b></td><td><b>a</b></td></tr>
+<tr><td>5</td><td><b>b</b></td><td><b>15</b></td><td><b>d</b></td></tr>
+<tr><td>6</td><td><b>b</b></td><td><b>16</b></td><td><b>b</b></td></tr>
+<tr><td>7</td><td><b>a</b></td><td><b>17</b></td><td><b>c</b></td></tr>
+<tr><td>8</td><td><b>c</b></td><td><b>18</b></td><td><b>a</b></td></tr>
+<tr><td>9</td><td><b>d</b></td><td><b>19</b></td><td><b>d</b></td></tr>
+<tr><td>10</td><td><b>d</b></td><td><b>20</b></td><td><b>b</b></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Français : questions 1 à 10</h2>
+<p><b>1. c.</b> Sentinelle est féminin. Elles se sont appel<b>ées</b> (l’une l’autre) ; elles se sont donn<b>é</b> des consignes (à elles-mêmes).</p>
+<p><b>2. b.</b> « Dangereuse » qualifie « la », COD, grâce au verbe « trouver ».</p>
+<p><b>3. d.</b> Se contenter d’un succès passé et ne plus faire d’effort.</p>
+<p><b>4. a.</b> <b>Quel que</b> en deux mots devant « être », accordé avec astuces : quelles que.</p>
+<p><b>5. b.</b> « Comme » = au moment où : temps.</p>
+<p><b>6. b.</b> « Fait » suivi d’un infinitif est invariable ; statues : inclin<b>ées</b>.</p>
+<p><b>7. a.</b> « Que » (les fêtes) : pass<b>ées</b>. « Les » (ils) : enrich<b>is</b>.</p>
+<p><b>8. c.</b> El / l’al / la / cri / er / fa / mine : <b>7 syllabes</b>.</p>
+<p><b>9. d.</b> Les poules picorent, et « les » est placé avant : aperç<b>ues</b> picorer.</p>
+<p><b>10. d.</b> Le son « s » se répète : une <b>allitération</b>, qui imite le sifflement. Le vers est de Racine.</p>
+</section>
+<section class="box"><h2>Français : questions 11 à 20</h2>
+<p><b>11. c.</b> Albert Camus, auteur de L’Étranger (voir l’encadré).</p>
+<p><b>12. a.</b> « Que » (les peines) : endur<b>ées</b> ; lourd<b>es</b>.</p>
+<p><b>13. c.</b> Star est féminin : congratul<b>ées</b>, étreint<b>es</b>.</p>
+<p><b>14. a.</b> « Que » (les corrections) : reç<b>ues</b>. « Les » (ils) : amend<b>és</b>.</p>
+<p><b>15. d.</b> Compr<b>ises</b> (l’une l’autre) ; adress<b>é</b> la parole (à elles-mêmes, COD placé après).</p>
+<p><b>16. b.</b> Quatre-<b>vingts</b> prend un « s » ; dinde est féminin : élev<b>ées</b>, dod<b>ues</b> (voir l’encadré).</p>
+<p><b>17. c.</b> Robes et pagnes ensemble : masculin pluriel, chois<b>is</b>. Couleur en deux mots : <b>vert clair</b>, invariable.</p>
+<p><b>18. a.</b> <b>Laissez-passer</b> : impératif + infinitif, invariable.</p>
+<p><b>19. d.</b> On plaît <b>à</b> quelqu’un : pl<b>u</b> est invariable. <b>Après que</b> + indicatif.</p>
+<p><b>20. b.</b> « Que » (les appréhensions) : e<b>ues</b> ; fond<b>ées</b>.</p>
+</section>
+<section class="box meth"><h2>Se préparer au concours de l’EPT</h2>
+<p>Chaque épreuve compte vingt questions : il faut aller vite. Répondre d’abord aux questions sûres, éliminer les réponses impossibles (signe, unité, ordre de grandeur), puis revenir aux autres.</p>
+<p>Beaucoup de questions reviennent d’une année à l’autre : refaire les anciens sujets est le meilleur entraînement.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
