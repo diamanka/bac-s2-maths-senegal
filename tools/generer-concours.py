@@ -85,6 +85,12 @@ CONCOURS = {
         (nom_m, [(a, nom_m, f"{a}_{k}.pdf", ENSA) for a in ("2019", "2018", "2015", "2014", "2013", "2012", "2011")]
          + ([("2011", "Session de remplacement", "2011_pc_remplacement.pdf", ENSA)] if k == "pc" else []))
         for k, nom_m in (("maths", "Mathématiques"), ("pc", "Sciences physiques"), ("svt", "SVT"))], ""),
+    "esp": ("ESP Dakar", "Concours d’entrée à l’École supérieure polytechnique (UCAD), cycle ingénieur", [
+        (t, [(a, sess, f"{a[:4]}_{k}.pdf", "En-tête « École supérieure polytechnique » visible. Copie numérisée publiée par concoursn.com et samabac.sn.") for a, sess in l])
+        for t, k, l in (
+            ("Mathématiques", "maths", (("2014", "Concours 2014-2015"), ("2013", "Concours 2013-2014"), ("2012", "Concours 2012"), ("2011", "Concours 2011-2012"), ("2010", "Concours 2010-2011"))),
+            ("Physique", "physique", (("2014", "Concours 2014"), ("2013", "Concours ingénieurs 2013"), ("2011", "Concours 2011-2012"))))],
+        "Niveau bac + 2 : ces sujets portent sur le programme des deux premières années d’études supérieures, pas sur celui de terminale."),
     "bts": ("BTS", "Concours d’entrée en BTS commerce international, gestion et transit", [
         ("Session 2024", [
             ("2024", "Mathématiques", "2024_maths.pdf", BTS), ("2024", "Français", "2024_francais.pdf", BTS),
@@ -96,9 +102,7 @@ CONCOURS = {
 # Uniquement les liens que nous n'avons pas pu exploiter (à reprendre par une autre IA ou à la main).
 LIENS_EXTERNES = [
     ("https://www.ecoledesdouanes.sn/", "École des Douanes", "Sujets de 2018 annoncés sur le site : le téléchargement des fichiers est refusé."),
-    ("https://drive.google.com/drive/folders/1qQMB7kFZOHaDCQjKqlm-X_vLwVm7SKpj", "ESP Dakar", "Dossier Google Drive partagé par samabac.sn (physique), pas encore ouvert."),
     ("https://www.passkoncours.ai/nos-concours/endss", "ENDSS, 2011 à 2019", "Dix-huit épreuves annoncées, dont 2017, 2018 et 2019 : il faut un compte."),
-    ("https://fr.scribd.com/document/949402244/Annales-ENDSS-SVT-Francais-Imprimable", "ENDSS, SVT et français", "Recueil d’annales et de révisions, pas encore exploité."),
     ("https://www.facebook.com/samabacsn/", "Page Facebook samabac.sn", "Annonce des annales de concours (eaux et forêts, ENDSS 2021). Facebook ne nous est pas lisible."),
     ("https://fr.scribd.com/document/804221176/", "CREM, admissibilité 2015 à 2022", "Lisible en ligne. Les textes suivis de questions et les dictées restent à voir sur place."),
     ("https://fr.scribd.com/document/696990710/", "Douanes, concours 2001 et 2002", "Lisible en ligne. Les dictées restent à voir sur place."),
