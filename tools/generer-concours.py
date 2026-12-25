@@ -628,13 +628,37 @@ LIENS_EXTERNES = [
 corriges = runpy.run_path(str(BASE.parent / "tools/corriges_concours.py"))["generer"]
 
 
+def statut_sujet(titre,note):
+    n=note.casefold()
+    if titre.startswith('Références des dictées'):
+        return 'Références'
+    incomplet=(
+        'le texte de l’exercice 1 n’est pas repris', 'le texte suivi de questions n’est pas repris',
+        'quelques nombres sont à vérifier', 'formules sont effacées', 'dernière page manque',
+        'pages 1 et 3 seulement', 'une seule page trouvée', 'pages 1 et 5 seulement',
+        'planches de dessins de biologie animale ne sont pas reprises', 'photographie de l’exercice 3 n’est pas reprise',
+        'document 2 de biologie végétale manque', 'dessin de plante n’est pas repris', 'trois pages seulement',
+        'les dictées ne sont pas reprises', 'deux croquis et trois fractions manquent',
+        'trois figures sont décrites, pas reproduites', 'résumés de texte et tests psychotechniques non repris',
+    )
+    if any(x in n for x in incomplet) or (titre=='Admissibilité' and 'seule la dictée est visible' in n):
+        return 'Sujet partiel'
+    adapte=('texte d’auteur est résumé','texte de presse est résumé','extraits d’ouvrages sont résumés',
+            'texte est résumé','citation est résumée','textes de lecture sont résumés','citations d’auteurs protégés sont résumées')
+    if any(x in n for x in adapte):
+        return 'Sujet adapté'
+    return 'Sujet'
+
 def carte(annee, titre, fichier, note, faits=()):
     cle = fichier.rsplit(".", 1)[0]
-    ok = '<small class="ann-ok">Corrigé</small>' if cle in faits else ""
+    statut = statut_sujet(titre, note)
+    sujet = '<small class="ann-ok">Sujet</small>' if statut == 'Sujet' else f'<small class="ann-limited"><strong>{statut}</strong></small>'
+    badge_corrige = '<small class="ann-limited"><strong>Corrigé d’extrait</strong></small>' if statut == 'Sujet partiel' else '<small class="ann-ok">Corrigé</small>'
+    ok = badge_corrige if cle in faits else ""
     # Même parcours qu'en terminale : le sujet, puis « Voir le corrigé » qui s'ouvre sur place, puis la note.
     corrige = ('<details class="ann-correction"><summary>Voir le corrigé</summary><div class="ann-reader" data-kind="html" data-auto>'
                f'<a href="corriges/{cle}.html">Corrigé rédigé (non officiel)</a><div class="ann-render"></div></div></details>') if cle in faits else ""
-    return (f'<details class="ann-card"><summary><b>{annee}</b><small class="ann-ok">Sujet</small>{ok}<small class="ann-meta">{titre}</small></summary>'
+    return (f'<details class="ann-card"><summary><b>{annee}</b>{sujet}{ok}<small class="ann-meta">{titre}</small></summary>'
             f'<div class="ann-docs"><div class="ann-reader" data-kind="pdf" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
             f'{corrige}<p class="ann-note">{note}</p></div></details>')
 
