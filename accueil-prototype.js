@@ -274,7 +274,7 @@
       var a = el("a", { href: hrefFor(x.url) }, x.titre);
       if (/^https?:/i.test(x.url)) { a.target = "_blank"; a.rel = "noopener"; }
       li.appendChild(a);
-      li.appendChild(el("span", { class: "ap-meta" }, x.date_libelle + " · " + x.source));
+      li.appendChild(el("span", { class: "ap-meta" }, (x.public ? x.public + " · " : "") + x.date_libelle + " · " + x.source));
       avenirList.appendChild(li);
     });
   }
@@ -312,7 +312,7 @@
           other.setAttribute("aria-pressed", other === b ? "true" : "false");
         });
         var pin = pinBox;
-        if (pin) pin.hidden = !(id === "all" || id === "education");
+        if (pin) pin.hidden = !(id === "all" || id === "bac");
         track.querySelectorAll(".ap-item").forEach(function (item) {
           var text = (item.textContent || "").toLowerCase();
           var show = id === "all"
