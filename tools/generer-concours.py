@@ -22,7 +22,6 @@ T_DOUANE = TR + "En-tête non vérifié : le recueil lu est retapé, la copie d�
 ENSA = "En-tête de l’Université de Thiès et de l’ENSA visible. Document public de concoursensa.com."
 EMP = "En-tête « Concours d’entrée en 6e aux écoles militaires préparatoires » visible. Photo publiée par concoursn.com."
 EMP5 = TR + "En-tête « Concours d’entrée en 6e aux écoles militaires préparatoires » visible sur la copie."
-BTS = "En-tête et tampon de la Direction des examens (ministère de la Formation professionnelle) visibles. Photos publiées par samabac.sn."
 CNFT = "En-tête officiel (République du Sénégal, ministère chargé de la Formation professionnelle) visible. Copie numérisée publiée par educationsn.com."
 SD = " L’année n’est pas écrite sur la copie."
 T_LSED = TR + "Tampon du ministère de l’Éducation nationale visible sur la photo."
@@ -543,17 +542,6 @@ CONCOURS = {
             ("2018", "Sciences physiques", "2018_pc.pdf", T_LSED + " Circuit redessiné."), ("2018", "SVT", "2018_svt.pdf", T_LSED + " Documents redessinés et simplifiés."),
             ("2018", "Français : texte et rédaction", "2018_francais.pdf", T_LSED),
         ])], "Ces épreuves suivent le programme de troisième : elles servent aussi pour préparer le BFEM."),
-    "ensetp": ("ENSETP", "Concours d’entrée en 1re année de licence à l’École normale supérieure d’enseignement technique et professionnel (UCAD, Dakar)", [
-        ("Français", [
-            ("2021", "Année 2021-2022", "2021_francais.pdf", TR + "En-tête de l’UCAD et de l’ENSETP visible sur la copie."),
-            ("Sans date", "Compréhension et langue", "sans_date_francais.pdf", TR + "En-tête de l’ENSETP visible sur la copie, année non écrite. Le texte d’étude n’est pas repris."),
-        ])], ""),
-    "bts": ("BTS", "Concours d’entrée en BTS (brevet de technicien supérieur)", [
-        ("Session 2024 : commerce international, gestion, transit", [
-            ("2024", "Mathématiques", "2024_maths.pdf", BTS), ("2024", "Français", "2024_francais.pdf", BTS),
-            ("2024", "Anglais", "2024_anglais.pdf", BTS + " Quelques mots sont floutés sur les photos."),
-        ]),
-        ("Session 2023", [("2023", "Mathématiques, géomatique", "2023_maths_geomatique.pdf", TR + "En-tête et tampon de la Direction des examens visibles sur la photo.")])], ""),
     "ept": ("EPT Thiès", "Concours d’entrée à l’École polytechnique de Thiès", [
         ("Mathématiques", [
             ("2024", "Session du 1<sup>er</sup> juin", "2024_maths.pdf", T_EPT),
@@ -568,8 +556,6 @@ CONCOURS = {
         ("2022", [("2022", "Culture générale", "2022_culture_generale.pdf", TR + ESEA), ("2022", "Économie du développement", "2022_economie.pdf", TR + ESEA), ("2022", "Mathématiques, option PEGO", "2022_maths_pego.pdf", TR + ESEA)]),
         ("Mathématiques, options ATEGU et DECOF", [("2017", "Session 2017-2018", "2017_maths.pdf", TR + ESEA + "Photo peu nette."), ("2015", "Session 2015", "2015_maths.pdf", TR + ESEA + "Bord de la page coupé : quelques mots complétés entre crochets."), ("2014", "Session 2014", "2014_maths.pdf", TR + ESEA + "Photo peu nette : les nombres douteux sont signalés."), ("2013", "Session 2013-2014", "2013_maths.pdf", TR + ESEA + "Photo peu nette et bord coupé : les passages douteux sont signalés.")]),
         ("Culture générale, sessions plus anciennes", [("2010–2013", "Sessions 2010, 2011 et 2013", "2010_2013_culture_generale.pdf", T_SUNU + " Une longue citation est résumée.")])], ""),
-    "ebad": ("EBAD Dakar", "Test d’entrée à l’École de bibliothécaires, archivistes et documentalistes, UCAD (niveau bac)", [
-        ("Tests d’entrée", [("2008–2015", "Français et culture générale, 2008 et 2015", "2008_2015.pdf", TR + "Énoncés recopiés par un tiers : en-tête non vérifié. Les citations d’auteurs sont résumées.")])], ""),
     "esmt": ("ESMT Dakar", "Concours d’entrée en cycle ingénieur de conception (INGC), École supérieure multinationale des télécommunications (niveau supérieur au bac)", [
         ("2021", [("2021", "Mathématiques", "2021_maths.pdf", TR + ESMT), ("2021", "Physique", "2021_physique.pdf", TR + ESMT + "Figure redessinée.")]),
         ("2019", [("2019", "Physique", "2019_physique.pdf", TR + ESMT + "Circuits redessinés.")]),
@@ -580,9 +566,6 @@ CONCOURS = {
         ("2018-2019", [("2019", "Anglais, 40 questions", "2018_anglais.pdf", TR + IPSL + "Année 2018-2019 sur l’en-tête. Les textes de lecture sont résumés.")]),
         ("2018", [("2018", "Mathématiques", "2018_maths.pdf", TR + IPSL), ("2018", "Physique, première page", "2018_physique.pdf", TR + IPSL + "La copie s’arrête à l’exercice 2 (12 points sur 20)."), ("2018", "Français", "2018_francais.pdf", TR + IPSL + "La citation est résumée.")]),
         ("2014", [("2014", "Mathématiques", "2014_maths.pdf", TR + IPSL), ("2014", "Physique", "2014_physique.pdf", TR + IPSL), ("2014", "Français", "2014_francais.pdf", TR + IPSL)])], ""),
-    "uam": ("UAM Diamniadio", "Concours d’entrée aux écoles supérieures de l’Université Amadou Mahtar Mbow (niveau bac)", [
-        ("2023, École supérieure des sciences et techniques de l’ingénieur", [("2023", m, f"2023_{f}.pdf", TR + "En-tête de l’Université Amadou Mahtar Mbow visible sur la copie. 40 questions à choix multiples, 45 min.") for m, f in (("Mathématiques", "maths"), ("Français", "francais"), ("Anglais", "anglais"), ("Culture générale", "culture_generale"))]),
-        ("2022", [("2022", "Français", "2022_francais.pdf", TR + "Logo de l’Université Amadou Mahtar Mbow visible sur les photos. 20 questions, pages 2 à 4 d’un livret de 14 pages : les autres épreuves restent à trouver.")])], ""),
     "ena": ("ENA", "Concours d’entrée à l’École nationale d’administration du Sénégal", [
         ("Sujets d’admissibilité", [
             ("1998–2018", "Cycle A : onze sessions réunies", "cycle_a_1998_2018.pdf", TR + "En-tête de l’École nationale d’administration visible sur les copies. Les longues citations d’auteurs sont abrégées."),
@@ -598,7 +581,6 @@ CONCOURS = {
 LIENS_EXTERNES = [
     ("https://physiquechimie.godaddysites.com/cgs", "Concours général : sciences physiques, 2004 à 2024", "Site de M. Wahab Diop : épreuves de première et de terminale S, dont 2012, 2013, 2016 et 2018 à 2024. À consulter sur place."),
     ("https://unapees.over-blog.com/2016/05/concours-general-2016-les-sujets.html", "Concours général 2016 : les sujets", "Blog de l’UNAPEES. La page demande de confirmer qu’on est humain : à ouvrir à la main."),
-    ("https://fr.scribd.com/document/750490836/Epreuves-de-Francais-Concours-ENSETP-20240607-232627-0000", "ENSETP, français", "Le texte d’étude du sujet sans date se lit ici."),
     ("https://fr.scribd.com/document/851428219/", "IPSL, maths et physique 2022", "Sujets remis en page par un centre de préparation : à consulter sur place."),
     ("https://fr.scribd.com/document/876972538/", "IPSL, maths et physique 2023", "Sujets remis en page par un centre de préparation : à consulter sur place."),
     ("https://www.ecoledesdouanes.sn/", "École des Douanes", "Sujets de 2018 annoncés sur le site : le téléchargement des fichiers est refusé."),
