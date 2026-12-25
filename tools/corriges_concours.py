@@ -21,7 +21,7 @@ def generer(slug, nom):
     prof = lambda s: s.replace('="../../', '="../../../').replace("='../../", "='../../../")
     tete, reste = modele.split('<title>', 1)
     style = reste.split('</title>', 1)[1].split('<body>', 1)[0]
-    style = style.replace('</style>', '.box p,.box li{line-height:1.9}</style>', 1)
+    style = style.replace('</style>', '.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}</style>', 1)
     pied = '</main>' + modele.rsplit('</main>', 1)[1]
     pilules = re.search(r'<span class="nav-pills">.*?</span>', modele, re.S)[0]
     out = RACINE / 'concours' / slug / 'corriges'
@@ -30,7 +30,11 @@ def generer(slug, nom):
         sujet = p.stem[len(slug) + 1:]
         assert (RACINE / 'concours' / slug / 'sujets' / f'{sujet}.pdf').exists(), sujet
         titre, icone, corps = convertir(p.read_text(encoding='utf-8'))
-        corps = re.sub(r'(?<=\d) (?=\d{3}(?!\d))', '\u00a0', corps)  # milliers insécables
+        # virgule décimale sans espace dans les formules
+        corps = re.sub(r'\\\(.*?\\\)', lambda m: re.sub(r'(?<=\d),(?=\d)', '{,}', m[0]), corps, flags=re.S)
+        # milliers insécables, seulement dans le texte : jamais dans les balises, les figures ni les formules
+        corps = ''.join(m if m[:1] in '<\\' else re.sub(r'(?<=\d) (?=\d{3}(?!\d))', '\u00a0', m)
+                        for m in re.split(r'(<svg.*?</svg>|<[^>]*>|\\\(.*?\\\))', corps, flags=re.S) if m)
         t = html.escape(titre)
         page = (prof(tete) + f'<title>{t} – Corrigé rédigé</title>' + prof(style) + f'<body>\n{prof(pilules)}\n'
                 f'<header class="hero"><div class="ico">{icone}</div><h1>{t}</h1><p>Corrigé rédigé, non officiel · {html.escape(nom)}</p></header>\n<main>\n'

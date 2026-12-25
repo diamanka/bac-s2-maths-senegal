@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FASTEF 2010 — Maths, CAE-CEM (pédagogie de la spécialité) – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}</style><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>FASTEF 2010 — Maths, CAE-CEM (pédagogie de la spécialité)</h1><p>Corrigé rédigé, non officiel · FASTEF</p></header>
+<main>
+<a class="back" href="../">← FASTEF</a> <a class="back" href="../sujets/2010_caecem_maths.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Partie 1 : la pyramide SABCD</h2>
+<div class="fig"><svg viewBox="0 0 420 260" role="img" font-family="sans-serif" font-size="14" fill="currentColor" aria-label="Pyramide SABCD, avec SA perpendiculaire à la base et la section carrée à mi-hauteur"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M130 30L50 220H250L330 160L130 30L250 220"/><path d="M130 30V160M130 160L50 220M130 160H330" stroke-dasharray="6 4"/></g><path d="M130 95L90 125H190L230 95Z" fill="#1f77b4" fill-opacity=".35" stroke="#1f77b4" stroke-width="2"/><g font-weight="700"><text x="126" y="22">S</text><text x="112" y="158">A</text><text x="34" y="230">B</text><text x="256" y="234">C</text><text x="338" y="162">D</text><text x="196" y="119">I</text></g></svg>
+<p class="cap">En bleu, la section de la pyramide par le plan P (question 4).</p></div>
+<p><b>1)</b> \((SA)\) est perpendiculaire au plan de la base, donc à \((AB)\), \((AD)\), \((BC)\) et \((CD)\).</p>
+<ul>
+<li>\(SAB\) et \(SAD\) sont donc rectangles en A.</li>
+<li>\((BC) \perp (AB)\) et \((BC) \perp (SA)\) : \((BC)\) est perpendiculaire au plan \((SAB)\), donc à \((SB)\). \(SBC\) est rectangle en B.</li>
+<li>De même, \((CD) \perp (AD)\) et \((CD) \perp (SA)\) : \(SCD\) est rectangle en D.</li>
+</ul>
+<p><b>2)</b> \(SAB\) et \(SAD\) : \(\frac{a \times a}{2}=\frac{a^2}{2}\) chacune.</p>
+<p>Dans \(SAB\), \(SB=\sqrt{a^2+a^2}=a\sqrt{2}\), et \(SD=a\sqrt{2}\). \(SBC\) et \(SCD\) : \(\frac{a\sqrt{2} \times a}{2}=\frac{a^2\sqrt{2}}{2}\) chacune.</p>
+<p><b>3)</b> \(SC^2=SB^2+BC^2=3a^2\), donc \(SC=a\sqrt{3}\).</p>
+<p>\(I\) est le milieu de l’hypoténuse des triangles rectangles \(SBC\) et \(SCD\) : \(IB=ID=\frac{SC}{2}=\frac{a\sqrt{3}}{2}\). De plus \(BD=a\sqrt{2}\).</p>
+<p><b>Construction en grandeur réelle.</b> \(IBD\) est isocèle en I. Soit O le milieu de \([BD]\) : \(IO\) relie les milieux de \([SC]\) et \([AC]\), donc \(IO=\frac{SA}{2}=\frac{a}{2}\).</p>
+<ol>
+<li>Tracer un carré de côté \(a\) : sa diagonale donne \(BD\).</li>
+<li>Tracer la médiatrice de \([BD]\) et placer I dessus, à la distance \(\frac{a}{2}\) de O.</li>
+<li>Joindre \(IB\) et \(ID\).</li>
+</ol>
+<p><b>4)</b> Le plan P passe par I et est parallèle à la base. Il coupe chaque face selon une parallèle au côté de la base. D’après le théorème des milieux, il passe par les milieux de \([SA]\), \([SB]\), \([SC]\) et \([SD]\).</p>
+<p>La section est un <b>carré</b>, réduction de \(ABCD\) de rapport \(\frac{1}{2}\).</p>
+<p><b>5)</b> Chaque côté mesure \(\frac{a}{2}\).</p>
+</section>
+<section class="box"><h2>Partie 2 : le théorème de Pythagore</h2>
+<p><b>1° a) Critique de l’activité</b></p>
+<ul>
+<li>La longueur BC = 5 cm est <b>donnée</b> : l’élève n’a rien à mesurer ni à découvrir.</li>
+<li>Le triangle a trop de données : l’angle droit et deux côtés suffisent pour le construire.</li>
+<li>Un seul exemple, avec des nombres entiers bien choisis, ne permet pas de faire une conjecture.</li>
+<li>La question « Conclus » est vague : l’élève peut croire que la relation ne vaut que pour 3, 4 et 5, ou pour tous les triangles.</li>
+<li>Point positif : les calculs demandés sont simples et vont vers la bonne relation.</li>
+</ul>
+<p><b>b) Une version améliorée</b></p>
+<ol>
+<li>Trace trois triangles rectangles en A, avec pour côtés de l’angle droit : 3 cm et 4 cm ; 6 cm et 8 cm ; 5 cm et 12 cm.</li>
+<li>Trace aussi un triangle ABC non rectangle, avec AB = 4 cm, AC = 5 cm et un angle en A de 60°.</li>
+<li>Mesure BC dans chaque triangle.</li>
+<li>Complète un tableau avec AB², AC², AB² + AC² et BC².</li>
+<li>Dans quels triangles les deux dernières colonnes sont-elles égales ? Écris une phrase commençant par « Il semble que… ».</li>
+</ol>
+<p><b>c) Objectif opérationnel.</b> Exemple : « Les longueurs de deux côtés d’un triangle rectangle étant données, l’élève calculera la longueur du troisième côté en utilisant le théorème de Pythagore, sans erreur dans au moins trois cas sur quatre. »</p>
+<p><b>2° a) Activité sur les aires</b></p>
+<p>Matériel : quatre triangles rectangles identiques en carton, de petits côtés \(b\) et \(c\) et d’hypoténuse \(a\), et deux cadres carrés de côté \(b+c\).</p>
+<ol>
+<li>Place les quatre triangles dans le premier cadre pour laisser vide un seul carré, de côté \(a\).</li>
+<li>Place les quatre mêmes triangles dans le second cadre pour laisser vides deux carrés, de côtés \(b\) et \(c\).</li>
+<li>Compare les aires laissées vides dans les deux cadres. Que peux-tu écrire ?</li>
+</ol>
+<div class="fig"><svg viewBox="0 0 420 215" role="img" font-family="sans-serif" font-size="14" fill="currentColor" aria-label="Deux carrés de même côté découpés en quatre triangles rectangles égaux et en carrés"><g stroke="currentColor" stroke-width="1.5"><rect x="15" y="15" width="175" height="175" fill="#d68910" fill-opacity=".35"/><path d="M90 15L190 90L115 190L15 115Z" fill="#1f77b4" fill-opacity=".6"/><rect x="230" y="15" width="175" height="175" fill="#d68910" fill-opacity=".35"/><rect x="230" y="15" width="75" height="75" fill="#16a085" fill-opacity=".6"/><rect x="305" y="90" width="100" height="100" fill="#16a085" fill-opacity=".6"/><path d="M305 90L405 15M230 190L305 90" fill="none"/></g><g text-anchor="middle" font-weight="700"><text x="102" y="107">a²</text><text x="267" y="58">b²</text><text x="355" y="145">c²</text></g></svg>
+<p class="cap">À gauche, il reste le carré d’aire a². À droite, il reste les carrés d’aires b² et c².</p></div>
+<p><b>b) Corrigé pour les élèves.</b> Les deux cadres ont la même aire. Dans chacun, on a posé les quatre mêmes triangles. Les parties vides ont donc la même aire : \(a^2=b^2+c^2\).</p>
+<p>Dans un triangle rectangle, le carré de l’hypoténuse est égal à la somme des carrés des deux autres côtés.</p>
+<p><b>c) Résultats utilisés et à admettre ou à faire constater</b></p>
+<ul>
+<li>La partie vide du premier cadre est bien un carré : ses côtés sont égaux et ses angles sont droits, car les deux angles aigus d’un triangle rectangle ont pour somme 90°.</li>
+<li>Deux figures superposables ont la même aire.</li>
+<li>L’aire d’une figure découpée est la somme des aires des morceaux.</li>
+</ul>
+<p>Vérifiez dans votre programme de quatrième lesquels de ces résultats y figurent.</p>
+</section>
+<section class="box"><h2>Partie 3 : les tangentes</h2>
+<p><b>1)</b> Tracer le cercle de diamètre \([OA]\) (son centre est le milieu de \([OA]\), obtenu avec la médiatrice). Il coupe \(C(O,R)\) en I et J. Les droites \((AI)\) et \((AJ)\) sont les tangentes.</p>
+<p>En effet, \(OIA\) est inscrit dans un demi-cercle : il est rectangle en I, donc \((AI) \perp (OI)\). De même en J.</p>
+<p><b>2) a)</b> Dans les triangles rectangles \(OIA\) et \(OJA\) : \(AI^2=OA^2-R^2=AJ^2\). Donc \(AI=AJ\) et \(AIJ\) est isocèle en A.</p>
+<p><b>b)</b> \(OI=OJ=R\) et \(AI=AJ\) : O et A sont à égale distance de I et de J. \((OA)\) est donc la médiatrice de \([IJ]\).</p>
+<p><b>c)</b> Dans le triangle \(OHI\) rectangle en H : \(\cos\widehat{IOH}=\frac{OH}{OI}=\frac{1}{2}\), donc \(\widehat{IOH}=60°\).</p>
+<p>Alors \(\widehat{IAO}=30°\) et, par symétrie, \(\widehat{IAJ}=60°\). \(AIJ\) est isocèle avec un angle de 60° : il est <b>équilatéral</b>.</p>
+<p><b>3)</b> Les axes \((OI)\) et \((AI)\) sont perpendiculaires en I. La composée des deux symétries orthogonales est la <b>symétrie centrale de centre I</b>.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

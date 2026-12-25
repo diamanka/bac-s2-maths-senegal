@@ -1,0 +1,55 @@
+# FASTEF 2010 — Maths, CAE-CEM (pédagogie de la spécialité) | 📐
+= Partie 1 : la pyramide SABCD
+svg:<svg viewBox="0 0 420 260" role="img" font-family="sans-serif" font-size="14" fill="currentColor" aria-label="Pyramide SABCD, avec SA perpendiculaire à la base et la section carrée à mi-hauteur"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M130 30L50 220H250L330 160L130 30L250 220"/><path d="M130 30V160M130 160L50 220M130 160H330" stroke-dasharray="6 4"/></g><path d="M130 95L90 125H190L230 95Z" fill="#1f77b4" fill-opacity=".35" stroke="#1f77b4" stroke-width="2"/><g font-weight="700"><text x="126" y="22">S</text><text x="112" y="158">A</text><text x="34" y="230">B</text><text x="256" y="234">C</text><text x="338" y="162">D</text><text x="196" y="119">I</text></g></svg>
+cap: En bleu, la section de la pyramide par le plan P (question 4).
+**1)** $(SA)$ est perpendiculaire au plan de la base, donc à $(AB)$, $(AD)$, $(BC)$ et $(CD)$.
+- $SAB$ et $SAD$ sont donc rectangles en A.
+- $(BC) \perp (AB)$ et $(BC) \perp (SA)$ : $(BC)$ est perpendiculaire au plan $(SAB)$, donc à $(SB)$. $SBC$ est rectangle en B.
+- De même, $(CD) \perp (AD)$ et $(CD) \perp (SA)$ : $SCD$ est rectangle en D.
+**2)** $SAB$ et $SAD$ : $\frac{a \times a}{2}=\frac{a^2}{2}$ chacune.
+Dans $SAB$, $SB=\sqrt{a^2+a^2}=a\sqrt{2}$, et $SD=a\sqrt{2}$. $SBC$ et $SCD$ : $\frac{a\sqrt{2} \times a}{2}=\frac{a^2\sqrt{2}}{2}$ chacune.
+**3)** $SC^2=SB^2+BC^2=3a^2$, donc $SC=a\sqrt{3}$.
+$I$ est le milieu de l’hypoténuse des triangles rectangles $SBC$ et $SCD$ : $IB=ID=\frac{SC}{2}=\frac{a\sqrt{3}}{2}$. De plus $BD=a\sqrt{2}$.
+**Construction en grandeur réelle.** $IBD$ est isocèle en I. Soit O le milieu de $[BD]$ : $IO$ relie les milieux de $[SC]$ et $[AC]$, donc $IO=\frac{SA}{2}=\frac{a}{2}$.
+1. Tracer un carré de côté $a$ : sa diagonale donne $BD$.
+2. Tracer la médiatrice de $[BD]$ et placer I dessus, à la distance $\frac{a}{2}$ de O.
+3. Joindre $IB$ et $ID$.
+**4)** Le plan P passe par I et est parallèle à la base. Il coupe chaque face selon une parallèle au côté de la base. D’après le théorème des milieux, il passe par les milieux de $[SA]$, $[SB]$, $[SC]$ et $[SD]$.
+La section est un **carré**, réduction de $ABCD$ de rapport $\frac{1}{2}$.
+**5)** Chaque côté mesure $\frac{a}{2}$.
+= Partie 2 : le théorème de Pythagore
+**1° a) Critique de l’activité**
+- La longueur BC = 5 cm est **donnée** : l’élève n’a rien à mesurer ni à découvrir.
+- Le triangle a trop de données : l’angle droit et deux côtés suffisent pour le construire.
+- Un seul exemple, avec des nombres entiers bien choisis, ne permet pas de faire une conjecture.
+- La question « Conclus » est vague : l’élève peut croire que la relation ne vaut que pour 3, 4 et 5, ou pour tous les triangles.
+- Point positif : les calculs demandés sont simples et vont vers la bonne relation.
+**b) Une version améliorée**
+1. Trace trois triangles rectangles en A, avec pour côtés de l’angle droit : 3 cm et 4 cm ; 6 cm et 8 cm ; 5 cm et 12 cm.
+2. Trace aussi un triangle ABC non rectangle, avec AB = 4 cm, AC = 5 cm et un angle en A de 60°.
+3. Mesure BC dans chaque triangle.
+4. Complète un tableau avec AB², AC², AB² + AC² et BC².
+5. Dans quels triangles les deux dernières colonnes sont-elles égales ? Écris une phrase commençant par « Il semble que… ».
+**c) Objectif opérationnel.** Exemple : « Les longueurs de deux côtés d’un triangle rectangle étant données, l’élève calculera la longueur du troisième côté en utilisant le théorème de Pythagore, sans erreur dans au moins trois cas sur quatre. »
+**2° a) Activité sur les aires**
+Matériel : quatre triangles rectangles identiques en carton, de petits côtés $b$ et $c$ et d’hypoténuse $a$, et deux cadres carrés de côté $b+c$.
+1. Place les quatre triangles dans le premier cadre pour laisser vide un seul carré, de côté $a$.
+2. Place les quatre mêmes triangles dans le second cadre pour laisser vides deux carrés, de côtés $b$ et $c$.
+3. Compare les aires laissées vides dans les deux cadres. Que peux-tu écrire ?
+svg:<svg viewBox="0 0 420 215" role="img" font-family="sans-serif" font-size="14" fill="currentColor" aria-label="Deux carrés de même côté découpés en quatre triangles rectangles égaux et en carrés"><g stroke="currentColor" stroke-width="1.5"><rect x="15" y="15" width="175" height="175" fill="#d68910" fill-opacity=".35"/><path d="M90 15L190 90L115 190L15 115Z" fill="#1f77b4" fill-opacity=".6"/><rect x="230" y="15" width="175" height="175" fill="#d68910" fill-opacity=".35"/><rect x="230" y="15" width="75" height="75" fill="#16a085" fill-opacity=".6"/><rect x="305" y="90" width="100" height="100" fill="#16a085" fill-opacity=".6"/><path d="M305 90L405 15M230 190L305 90" fill="none"/></g><g text-anchor="middle" font-weight="700"><text x="102" y="107">a²</text><text x="267" y="58">b²</text><text x="355" y="145">c²</text></g></svg>
+cap: À gauche, il reste le carré d’aire a². À droite, il reste les carrés d’aires b² et c².
+**b) Corrigé pour les élèves.** Les deux cadres ont la même aire. Dans chacun, on a posé les quatre mêmes triangles. Les parties vides ont donc la même aire : $a^2=b^2+c^2$.
+Dans un triangle rectangle, le carré de l’hypoténuse est égal à la somme des carrés des deux autres côtés.
+**c) Résultats utilisés et à admettre ou à faire constater**
+- La partie vide du premier cadre est bien un carré : ses côtés sont égaux et ses angles sont droits, car les deux angles aigus d’un triangle rectangle ont pour somme 90°.
+- Deux figures superposables ont la même aire.
+- L’aire d’une figure découpée est la somme des aires des morceaux.
+Vérifiez dans votre programme de quatrième lesquels de ces résultats y figurent.
+= Partie 3 : les tangentes
+**1)** Tracer le cercle de diamètre $[OA]$ (son centre est le milieu de $[OA]$, obtenu avec la médiatrice). Il coupe $C(O,R)$ en I et J. Les droites $(AI)$ et $(AJ)$ sont les tangentes.
+En effet, $OIA$ est inscrit dans un demi-cercle : il est rectangle en I, donc $(AI) \perp (OI)$. De même en J.
+**2) a)** Dans les triangles rectangles $OIA$ et $OJA$ : $AI^2=OA^2-R^2=AJ^2$. Donc $AI=AJ$ et $AIJ$ est isocèle en A.
+**b)** $OI=OJ=R$ et $AI=AJ$ : O et A sont à égale distance de I et de J. $(OA)$ est donc la médiatrice de $[IJ]$.
+**c)** Dans le triangle $OHI$ rectangle en H : $\cos\widehat{IOH}=\frac{OH}{OI}=\frac{1}{2}$, donc $\widehat{IOH}=60°$.
+Alors $\widehat{IAO}=30°$ et, par symétrie, $\widehat{IAJ}=60°$. $AIJ$ est isocèle avec un angle de 60° : il est **équilatéral**.
+**3)** Les axes $(OI)$ et $(AI)$ sont perpendiculaires en I. La composée des deux symétries orthogonales est la **symétrie centrale de centre I**.
