@@ -1,0 +1,53 @@
+# Concours général 2015, première — Mathématiques | 🏆
+= Exercice : le flocon
+**1.**
+|$n$|$x_n$|$l_n$|$P_n$|$A_n$|
+|1|12|$\frac{1}{3}$|4|$\frac{\sqrt{3}}{3}$|
+|2|48|$\frac{1}{9}$|$\frac{16}{3}$|$\frac{10\sqrt{3}}{27}$|
+**2. a.** Chaque côté en donne 4 : $x_{n+1}=4x_n$ et $x_n=3\times 4^n$.
+**b.** $l_{n+1}=\frac{l_n}{3}$ et $l_n=\frac{1}{3^n}$.
+**c.** $P_n=x_nl_n=3\left(\frac{4}{3}\right)^n\to+\infty$
+**3.** On ajoute $x_n$ triangles équilatéraux de côté $\frac{l_n}{3}$ :
+$\displaystyle A_{n+1}-A_n=3\times 4^n\times\frac{\sqrt{3}}{4}\times\frac{1}{9\times 9^n}=\frac{\sqrt{3}}{12}\left(\frac{4}{9}\right)^n$
+On additionne ; c’est une somme géométrique de raison $\frac{4}{9}$ :
+$\displaystyle A_n=\frac{\sqrt{3}}{4}+\frac{\sqrt{3}}{12}\times\frac{1-\left(\frac{4}{9}\right)^n}{1-\frac{4}{9}}=\frac{\sqrt{3}}{4}+\frac{3\sqrt{3}}{20}\left[1-\left(\frac{4}{9}\right)^n\right]$
+**4.** Quand $n\to+\infty$ : $A_n\to\frac{\sqrt{3}}{4}+\frac{3\sqrt{3}}{20}=\frac{2\sqrt{3}}{5}\approx\mathbf{0,69}$.
+**5.** **Oui.** L’aire reste inférieure à $0,7$, donc à 2, alors que le périmètre dépasse n’importe quel nombre dès que $n$ est assez grand.
+= Problème, partie A
+**1. a.** $2\overrightarrow{PI}=\overrightarrow{PM}+\overrightarrow{PN}$. On élève au carré : $4IP^2=MP^2+NP^2+2MP\times NP\cos\widehat{MPN}$.
+**b.** $\cos\widehat{MPN}\le 1$ : $4IP^2\le(MP+NP)^2$. (C’est vrai aussi si $P=M$ ou $P=N$.) Il y a égalité si $P$ est sur la droite $(MN)$, **hors de** $]MN[$.
+**c.** On applique b à $P=A$, $B$, $C$ et on additionne : $f(I)\le\frac{1}{2}(f(M)+f(N))$. L’égalité demanderait que $A$, $B$ et $C$ soient tous sur $(MN)$ : impossible, ils ne sont pas alignés. L’inégalité est stricte.
+**d.** Si le minimum était atteint en deux points $M\neq N$, on aurait $f(I)<f(M)$ : contradiction.
+= Problème, partie B, question 1
+**a.** $(MM_0)$ et $(AH)$ sont perpendiculaires en $M_0$ : la symétrie de centre $M_0$ est la composée des symétries d’axes $(AH)$ et $(MM_0)$. La première envoie $B$ sur $C$. Donc $B_0$ est le symétrique de $C$ par rapport à $(MM_0)$.
+**b.** $M_0C=M_0B$, donc $M_0B+M_0C=BB_0\le BM+MB_0=MB+MC$. De plus, $M_0A\le MA$, car $M_0$ est le projeté de $M$ sur une droite qui passe par $A$. On additionne : $f(M_0)\le f(M)$.
+**c.** Si $M_0\notin[AH)$, $A$ est entre $M_0$ et $H$ : $M_0H>AH$, donc $M_0B>AB$ et $M_0C>AC$. De plus, $M_0A>0$ : $f(M_0)>f(A)$.
+= Problème, partie B, question 2
+**a.** Quand $M$ décrit $[AH)$ à partir de $A$, l’angle $\varphi$ part de $\beta$ et diminue vers $-\frac{\pi}{2}$. $BH=\frac{a}{2}$ : $MB=MC=\frac{a}{2\cos\varphi}$ et $MA=h-\frac{a}{2}\tan\varphi$. D’où la formule.
+**b.** $\displaystyle g'(x)=\frac{a\,(2\sin x-1)}{2\cos^2x}$
+|$x$|$-\frac{\pi}{2}$ à $\frac{\pi}{6}$|$\frac{\pi}{6}$ à $\frac{\pi}{2}$|
+|signe de $g'$|−|+|
+|$g$|décroît depuis $+\infty$|croît vers $+\infty$|
+Minimum : $g\left(\frac{\pi}{6}\right)=h+\frac{a\sqrt{3}}{2}$.
+**c.** D’après la question 1, il suffit de chercher sur $[AH)$, avec $\varphi\le\beta$.
+- Si $\beta\le\frac{\pi}{6}$, $g$ décroît jusqu’à $\beta$ : le minimum est atteint en $T=A$.
+- Si $\beta>\frac{\pi}{6}$, il est atteint au point $T$ de $[AH]$ tel que $\widehat{CBT}=\frac{\pi}{6}$. On a alors $\widehat{BTC}=\frac{2\pi}{3}$.
+= Problème, partie C
+**1. a.** $\overrightarrow{MN}=\overrightarrow{MP}-\overrightarrow{NP}$ : $\overrightarrow{MN}\cdot\overrightarrow{NP}=\overrightarrow{MP}\cdot\overrightarrow{NP}-NP^2\le MP\times NP-NP^2$
+**b.** On prend $N=A$, puis $P=B$ et $P=C$ : $MB-AB\ge\frac{1}{AB}\overrightarrow{MA}\cdot\overrightarrow{AB}$ et $MC-AC\ge\frac{1}{AC}\overrightarrow{MA}\cdot\overrightarrow{AC}$. Soit $\vec{w}=\frac{\overrightarrow{AB}}{AB}+\frac{\overrightarrow{AC}}{AC}$ :
+$f(M)-f(A)\ge MA+\overrightarrow{MA}\cdot\vec{w}\ge MA-MA\,\|\vec{w}\|$
+**2.** $\|\vec{w}\|^2=2+2\cos\widehat{BAC}\le 2-1=1$, car $\cos\widehat{BAC}\le-\frac{1}{2}$.
+**3.** $f(M)\ge f(A)$ pour tout $M$ : le minimum est atteint en $A$, et seulement en $A$ (partie A).
+= Problème, partie D, questions 1 et 2
+svg:<svg viewBox="0 0 362 370" xmlns="http://www.w3.org/2000/svg" style="max-width:362px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M168.6 90.6L114.0 199.8L282.0 199.8Z" fill="none" stroke="#1b5fc1" stroke-width="2"/><path d="M114.0 199.8L198.0 345.3L282.0 199.8" fill="none" stroke="#999" stroke-width="2"/><path d="M282.0 199.8L319.9 47.0L168.6 90.6" fill="none" stroke="#999" stroke-width="2"/><path d="M168.6 90.6L46.7 97.9L114.0 199.8" fill="none" stroke="#999" stroke-width="2"/><path d="M168.6 90.6L198.0 345.3" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M114.0 199.8L319.9 47.0" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M282.0 199.8L46.7 97.9" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="169" cy="91" r="3.6" fill="#1b5fc1"/><text x="165" y="82" fill="#1b5fc1">A</text><circle cx="114" cy="200" r="3.6" fill="#1b5fc1"/><text x="102" y="216" fill="#1b5fc1">B</text><circle cx="282" cy="200" r="3.6" fill="#1b5fc1"/><text x="290" y="214" fill="#1b5fc1">C</text><circle cx="198" cy="345" r="3.6" fill="#1b5fc1"/><text x="205" y="338" fill="#1b5fc1">A’</text><circle cx="320" cy="47" r="3.6" fill="#1b5fc1"/><text x="327" y="40" fill="#1b5fc1">B’</text><circle cx="47" cy="98" r="3.6" fill="#1b5fc1"/><text x="41" y="89" fill="#1b5fc1">C’</text><circle cx="176" cy="154" r="3.6" fill="#1e8449"/><text x="186" y="148" fill="#1e8449">T</text></svg>
+**1. a.** $A$ et $A'$ sont de part et d’autre de $(BC)$. Les angles $\widehat{ABA'}=\widehat{B}+\frac{\pi}{3}$ et $\widehat{ACA'}=\widehat{C}+\frac{\pi}{3}$ sont plus petits que $\pi$ : le quadrilatère $ABA'C$ est convexe. $A'$ est donc dans le secteur $\widehat{BAC}$.
+**b.** $[AA')$ coupe $[BC]$ et $[BB')$ coupe $[AC]$. Ces deux segments, partis de $A$ et de $B$, se croisent à l’intérieur du triangle, en $T$.
+**2. a.** Le triangle $ABC$ est direct : $R(A)=B'$ et $R(A')=B$. Donc $(\overrightarrow{AA'},\overrightarrow{B'B})=-\frac{\pi}{3}$. $T$ est sur $[AA']$ et $[BB']$ : $\overrightarrow{TA}$ est de sens contraire à $\overrightarrow{AA'}$, et $\overrightarrow{TB}$ de même sens que $\overrightarrow{B'B}$. Donc $(\overrightarrow{TA},\overrightarrow{TB})=\pi-\frac{\pi}{3}=\frac{2\pi}{3}$.
+**b.** $T\in(AA')$, dont l’image est $(B'B)$ : $T'\in(BB')$. Le triangle $CTT'$ est équilatéral, et $(\overrightarrow{TT'},\overrightarrow{TC})=-\frac{\pi}{3}$. $T$ est à l’intérieur du triangle direct $ABC$ : $(\overrightarrow{TB},\overrightarrow{TC})$ est entre 0 et $\pi$. $T'$ est donc du côté opposé à $B$, et $(\overrightarrow{TB},\overrightarrow{TC})=\pi-\frac{\pi}{3}=\frac{2\pi}{3}$. La somme des trois angles est $2\pi$ : le dernier vaut aussi $\frac{2\pi}{3}$.
+**c.** Trois vecteurs unitaires, deux à deux à $\frac{2\pi}{3}$ : $\vec{u}\cdot\vec{u}=3+2\times 3\times\left(-\frac{1}{2}\right)=0$, donc $\vec{u}=\vec{0}$.
+= Problème, partie D, questions 3 et 4
+**3.** D’après C 1.a avec $N=T$ : $MA-TA\ge\frac{1}{TA}\overrightarrow{MT}\cdot\overrightarrow{TA}$, et de même pour $B$ et $C$. On additionne : $f(M)-f(T)\ge\overrightarrow{MT}\cdot\vec{u}=0$.
+**4.** Le même raisonnement montre que $(BB')$ et $(CC')$ se coupent en un point où $f$ est minimale. Ce point est unique : c’est $T$. Les trois droites sont **concourantes**.
+$TC=TT'$ (triangle équilatéral) et $TA=T'B'$ (rotation). Les points $B$, $T$, $T'$, $B'$ sont alignés dans cet ordre :
+$f(T)=TB+TT'+T'B'=\mathbf{BB'}$
+$T$ s’appelle le **point de Fermat** du triangle.

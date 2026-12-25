@@ -1,0 +1,37 @@
+# Concours général 2017, première — Mathématiques | 🏆
+= Problème 1, partie A
+**(1)** Translation : **aucun** point invariant, car $\overrightarrow{MM'}=\vec{u}\neq\vec{0}$. $\overrightarrow{M'N'}=\overrightarrow{MN}$, donc $M'N'=MN$.
+**(2)** Symétrie d’axe $\Delta$ : les points invariants sont ceux de $\Delta$. Dans un repère orthonormé où $\Delta$ est l’axe des abscisses, $(x\,;y)$ devient $(x\,;-y)$ : $M'N'^2=(x_N-x_M)^2+(y_N-y_M)^2=MN^2$.
+**(3)** Rotation : le seul point invariant est $\Omega$. $\Omega M'=\Omega M$, $\Omega N'=\Omega N$ et $(\overrightarrow{\Omega M'},\overrightarrow{\Omega N'})=(\overrightarrow{\Omega M},\overrightarrow{\Omega N})$ (Chasles). D’après le rappel (3), $M'N'=MN$. (Si $\Omega$, $M$, $N$ sont alignés, l’égalité est immédiate.)
+= Problème 1, parties B et C
+**B. (1) (a)** Si $f(M)=M$, alors $MK=f(M)f(K)=MK'$ : $M$ est sur la médiatrice de $[KK']$.
+**(b)** **Non.** Une rotation d’angle non nul n’a qu’un point invariant ; une translation n’en a aucun.
+**(2)** C’est l’**identité**. Sinon, ses trois points invariants seraient tous sur la droite $(d)$ : ils seraient alignés.
+**C. (1) (a)** Si $M$ était invariant, $f$ aurait trois points invariants non alignés, $I$, $J$, $M$ : ce serait l’identité.
+**(b)** Soit $M'=f(M)\neq M$. $IM'=IM$ et $JM'=JM$ : $(IJ)$ est la médiatrice de $[MM']$. $M$ et $M'$ sont symétriques par rapport à $(IJ)$.
+**(2)** $M'$ est sur le cercle de centre $I$ passant par $M$, et sur le cercle de centre $J$ passant par $M$. $M$ est sur la droite des centres : ces cercles sont tangents en $M$, leur seul point commun. Donc $M'=M$.
+**(3)** $f$ est la **symétrie orthogonale d’axe** $(IJ)$.
+= Problème 2, partie A
+**(1)** $M-s_1=sv+tw-sw-tv=(s-t)(v-w)\ge 0$
+**(2)** $s_1-m=r(u-w)+s(w-v)+t(v-u)$. Avec $w-v=(w-u)+(u-v)$ :
+$s_1-m=(r-s)(u-w)+(s-t)(u-v)\ge 0$
+**(3) (a)** Les six nombres sont compris entre $m$ et $M$ : leur moyenne aussi.
+**(b)** Chaque produit apparaît deux fois : la somme vaut $2(r+s+t)(u+v+w)$.
+**(c)** On divise par 6.
+= Partie B, applications 1 et 2
+**Application 1.** On prend $(r\,;s\,;t)=(4\,;3\,;2)$.
+- Si $x>1$ : $x^5>x^2>1$. $f(x)=M$, $h(x)=s_4$, $g(x)=m$ : $f(x)\ge h(x)\ge g(x)$.
+- Si $0<x<1$ : $1>x^2>x^5$. $g(x)=M$, $h(x)=s_1$, $f(x)=m$ : $g(x)\ge h(x)\ge f(x)$.
+Ces inégalités sont strictes, car les nombres sont tous différents.
+**Application 2. (1)** $a+b\ge a+c\ge b+c>0$ : les inverses sont rangés dans l’ordre contraire.
+**(2)** On regroupe par dénominateur : $\frac{b+c}{b+c}+\frac{c+a}{a+c}+\frac{a+b}{a+b}=\mathbf{3}$
+**(3)** On prend $(a\,;b\,;c)$ et $\left(\frac{1}{b+c}\,;\frac{1}{a+c}\,;\frac{1}{a+b}\right)$. La somme cherchée est $M$ ; les six termes de (2) forment $s_4+s_3$. Donc $2M\ge s_3+s_4=3$ et $M\ge\frac{3}{2}$. (C’est l’inégalité de Nesbitt.)
+= Partie B, applications 3 et 4
+**Application 3. (1)** $\frac{ab}{a+b}\ge\frac{ac}{a+c}$ équivaut à $b(a+c)\ge c(a+b)$, soit $ab\ge ac$ : vrai. $\frac{ac}{a+c}\ge\frac{bc}{b+c}$ équivaut à $a(b+c)\ge b(a+c)$, soit $ac\ge bc$ : vrai.
+**(2)** Tchebychev, avec $(a+b\,;a+c\,;b+c)$ et les trois quotients. $M=ab+ac+bc$ et la première somme vaut $2(a+b+c)$ :
+$\displaystyle ab+ac+bc\ge\frac{2(a+b+c)}{3}\left(\frac{ab}{a+b}+\frac{ac}{a+c}+\frac{bc}{b+c}\right)$
+**Application 4. (1)** Les angles sont aigus : $H$ est dans le triangle. On découpe $ABC$ en trois triangles de sommet $H$, puis de sommet $I$ (hauteurs égales à $r$). On égale les deux aires et on multiplie par 2.
+**(2) (a) (i)** $\cos\widehat{BAA'}=\frac{AA'}{AB}\le\frac{AA'}{AC}=\cos\widehat{CAA'}$. Le cosinus décroît sur les angles aigus : $\widehat{BAA'}\ge\widehat{CAA'}$.
+**(ii)** Dans les triangles $AC'H$ et $AB'H$, rectangles en $C'$ et $B'$ : $HC'=AH\sin\widehat{BAA'}$ et $HB'=AH\sin\widehat{CAA'}$. Donc $HC'\ge HB'$.
+**(b)** Tchebychev, avec $(AB\,;AC\,;BC)$ et $(HC'\,;HB'\,;HA')$. D’après (1), $M=r\,(AB+AC+BC)$ :
+$r(AB+AC+BC)\ge\frac{1}{3}(AB+AC+BC)(HC'+HB'+HA')$, donc $HC'+HB'+HA'\le 3r$.

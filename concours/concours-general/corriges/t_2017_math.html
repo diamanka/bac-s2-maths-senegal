@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2017, terminale — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2017, terminale — Mathématiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2017_math.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Problème 1, partie A</h2>
+<p><b>1. a.</b> \(z=x+iy\) : \(\text{Re}(z)=x\le|x|\le\sqrt{x^2+y^2}=|z|\). Égalité si et seulement si \(y=0\) et \(x\ge 0\) : \(z\) est un <b>réel positif</b>.</p>
+<p><b>b.</b> \(|z_1+z_2|^2=|z_1|^2+|z_2|^2+2\,\text{Re}(z_1\overline{z_2})\le(|z_1|+|z_2|)^2\)</p>
+<p><b>c.</b> Égalité si et seulement si \(z_1\overline{z_2}\) est un réel positif, soit \(\overline{z_1}z_2=\mu\ge 0\). On multiplie par \(z_1\) : \(z_2=\frac{\mu}{|z_1|^2}z_1\). La réciproque est immédiate. Autrement dit, \(z_1\) et \(z_2\) ont le <b>même argument</b>.</p>
+<p><b>2. a.</b> Récurrence sur \(n\), avec 1. b.</p>
+<p><b>b.</b> Si \(z_k=\lambda_kz_1\) avec \(\lambda_k\ge 0\), les deux membres valent \(|z_1|\sum\lambda_k\). Réciproquement, supposons l’égalité. Pour chaque \(k\ge 2\) :</p>
+<p>\(\displaystyle\left|\sum z_i\right|\le|z_1+z_k|+\sum_{i\neq 1,k}|z_i|\le\sum|z_i|\)</p>
+<p>Les deux extrêmes sont égaux, donc \(|z_1+z_k|=|z_1|+|z_k|\), et 1. c donne \(z_k=\lambda_kz_1\). Tous les \(z_k\) ont le même argument.</p>
+</section>
+<section class="box"><h2>Problème 1, partie B</h2>
+<p><b>1.</b> Les racines \(n\)-ièmes de l’unité, \(z_k=e^{2ik\pi/n}\) : leur somme est nulle, car \(n\ge 2\).</p>
+<p><b>2. a.</b> \(\overline{u_k}\,z_k=\frac{|z_k|^2}{|z_k|}=|z_k|\) et \(\sum\overline{u_k}=\overline{\sum u_k}=0\) :</p>
+<p>\(\sum\overline{u_k}(z-z_k)=z\times 0-\sum|z_k|\)</p>
+<p><b>b.</b> \(|\overline{u_k}|=1\) : \(\sum|z_k|=\left|\sum\overline{u_k}(z-z_k)\right|\le\sum|z-z_k|\)</p>
+<p><b>c.</b> On pose \(w_k=\overline{u_k}(z-z_k)\). Si les \(w_k\) sont tous des réels négatifs, l’égalité est claire. Réciproquement, s’il y a égalité, d’après A 2. b les \(w_k\) non nuls ont tous le même argument, qui est celui de leur somme \(-\sum|z_k|&lt;0\). Ce sont donc des réels négatifs. (Au plus un \(w_k\) est nul, car les \(z_k\) sont distincts.)</p>
+<p><b>d.</b> Si \(z=0\), \(w_k=-|z_k|\) : égalité. Réciproquement, s’il y a égalité, \(\overline{u_k}z=w_k+|z_k|\) est réel, donc \(z=r_ku_k\) avec \(r_k\) réel. Si \(z\neq 0\), tous les points \(A_k\) seraient sur la droite \((OM)\) : c’est contraire à (iii). Donc \(z=0\).</p>
+<p><b>e.</b> \(\sum MA_k\ge\sum OA_k\), avec égalité seulement en \(O\) : le minimum est atteint au seul point \(M=\mathbf{O}\).</p>
+</section>
+<section class="box"><h2>Problème 1, partie C</h2>
+<p><b>1.</b> Le triangle est direct, d’après les mesures données.</p>
+<div class="fig"><svg viewBox="0 0 362 370" xmlns="http://www.w3.org/2000/svg" style="max-width:362px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M168.6 90.6L114.0 199.8L282.0 199.8Z" fill="none" stroke="#1b5fc1" stroke-width="2"/><path d="M114.0 199.8L198.0 345.3L282.0 199.8" fill="none" stroke="#999" stroke-width="2"/><path d="M282.0 199.8L319.9 47.0L168.6 90.6" fill="none" stroke="#999" stroke-width="2"/><path d="M168.6 90.6L46.7 97.9L114.0 199.8" fill="none" stroke="#999" stroke-width="2"/><path d="M168.6 90.6L198.0 345.3" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M114.0 199.8L319.9 47.0" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M282.0 199.8L46.7 97.9" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="169" cy="91" r="3.6" fill="#1b5fc1"/><text x="165" y="82" fill="#1b5fc1">A</text><circle cx="114" cy="200" r="3.6" fill="#1b5fc1"/><text x="102" y="216" fill="#1b5fc1">B</text><circle cx="282" cy="200" r="3.6" fill="#1b5fc1"/><text x="290" y="214" fill="#1b5fc1">C</text><circle cx="198" cy="345" r="3.6" fill="#1b5fc1"/><text x="205" y="338" fill="#1b5fc1">A’</text><circle cx="320" cy="47" r="3.6" fill="#1b5fc1"/><text x="327" y="40" fill="#1b5fc1">B’</text><circle cx="47" cy="98" r="3.6" fill="#1b5fc1"/><text x="41" y="89" fill="#1b5fc1">C’</text><circle cx="176" cy="154" r="3.6" fill="#1e8449"/><text x="186" y="148" fill="#1e8449">Ω</text></svg>
+</div>
+<p><b>2.</b> La rotation de centre \(A\) et d’angle \(\frac{\pi}{3}\) envoie \(C\) sur \(B'\) et \(C'\) sur \(B\) :</p>
+<p>\(b'=a+e^{i\pi/3}(c-a)\) et \(b=a+e^{i\pi/3}(c'-a)\)</p>
+<p><b>3.</b> Par différence, \(b'-b=e^{i\pi/3}(c-c')\) : le quotient a pour module <b>1</b> et pour argument \(\frac{\pi}{3}\).</p>
+<p><b>4.</b> \((\overrightarrow{C'C},\overrightarrow{BB'})=\frac{\pi}{3}\). \(\Omega\) est sur les segments \([BB']\) et \([CC']\) : \(\overrightarrow{\Omega B}\) est de sens contraire à \(\overrightarrow{BB'}\), et \(\overrightarrow{\Omega C}\) de même sens que \(\overrightarrow{C'C}\). Donc \((\overrightarrow{\Omega B},\overrightarrow{\Omega C})=\pi-\frac{\pi}{3}=\frac{2\pi}{3}\). Par permutation, les trois angles valent \(\mathbf{\frac{2\pi}{3}}\).</p>
+<p><b>5.</b> Si \(e^{i\theta}\) est l’affixe du premier vecteur unitaire, les autres sont \(je^{i\theta}\) et \(j^2e^{i\theta}\) : la somme est \(e^{i\theta}(1+j+j^2)=0\).</p>
+<p><b>6.</b> On prend \(\Omega\) pour origine. \(A\), \(B\), \(C\) sont distincts, différents de \(\Omega\) et non alignés, et la question 5 donne (iv). D’après la partie B, \(MA+MB+MC\) est minimale au seul point \(\mathbf{\Omega}\), le point de Fermat.</p>
+</section>
+<section class="box"><h2>Problème 2, partie A</h2>
+<p><b>1.</b> \(A\cup B\) est la réunion disjointe de \(A\) et de \(B\setminus A\) ; \(B\) est celle de \(A\cap B\) et de \(B\setminus A\). Donc \(|A\cup B|=|A|+|B|-|A\cap B|\).</p>
+<p><b>2.</b> On applique 1 à \((A\cup B)\) et \(C\), avec \((A\cup B)\cap C=(A\cap C)\cup(B\cap C)\) :</p>
+<p>\(|A\cup B\cup C|=|A|+|B|+|C|-|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|\)</p>
+</section>
+<section class="box"><h2>Problème 2, partie B, questions 1 à 3</h2>
+<p><b>1.</b> Récurrence forte. 2 est premier. Si la propriété est vraie jusqu’à \(n\), soit \(n+1\) est premier, soit \(n+1=dq\) avec \(2\le d\le n\) : \(d\) a un facteur premier, qui divise \(n+1\).</p>
+<p><b>2.</b> Si \(p\le n\), \(p\) divise \(n!\) ; comme \(p\) divise \(n!+1\), il diviserait 1 : impossible. Donc \(p&gt;n\). Il y a ainsi un nombre premier plus grand que tout entier donné : \(\mathscr{P}\) est <b>infini</b>.</p>
+<p><b>3. a.</b> \(n=1\) : \(F_0=3=F_1-2\). Si c’est vrai au rang \(n\) :</p>
+<p>\(\displaystyle\prod_{k=0}^{n}F_k=(F_n-2)F_n=(2^{2^n}-1)(2^{2^n}+1)=2^{2^{n+1}}-1=F_{n+1}-2\)</p>
+<p><b>b.</b> Un diviseur commun de \(F_k\) et \(F_n\) (\(k&lt;n\)) divise \(F_n-\prod F_i=2\). Or les nombres de Fermat sont impairs : le pgcd est 1. Chaque \(F_n\) a un facteur premier, et ces facteurs sont tous différents : \(\mathscr{P}\) est infini.</p>
+</section>
+<section class="box"><h2>Problème 2, partie B, question 4</h2>
+<p>Dans la formule, il faut lire des indices <b>strictement</b> croissants : \(i_1&lt;i_2&lt;\cdots&lt;i_k\).</p>
+<p><b>a.</b> \(r=2\) : \(|U_1\cup U_2|=|U_1|+|U_2|-|U_1\cap U_2|\). \(r=3\) : c’est la formule de la partie A, question 2.</p>
+<p><b>b.</b> Il y a \(n^2\) couples. \(a\) et \(b\) ne sont pas premiers entre eux si et seulement s’ils ont un facteur premier commun, qui est au plus \(n\) : c’est l’un des \(p_i\). Ces couples forment \(\bigcup U_i\).</p>
+<p><b>c.</b> Si \(p\) et \(q\) sont premiers entre eux et divisent \(m\), alors \(m=pm'\) et \(q\) divise \(pm'\), donc \(q\) divise \(m'\) (Gauss) : \(pq\) divise \(m\). La réciproque est évidente. Par récurrence, \(a\) est divisible par \(p_{i_1},\dots,p_{i_k}\) si et seulement s’il l’est par leur produit. De même pour \(b\).</p>
+<p><b>d.</b> De 1 à \(n\), il y a \(E\left(\frac{n}{d}\right)\) multiples de \(d\). Donc \(|U_{i_1}\cap\cdots\cap U_{i_k}|=\left(E\left(\frac{n}{p_{i_1}\cdots p_{i_k}}\right)\right)^2\). \(P_n=1-\frac{1}{n^2}\left|\bigcup U_i\right|\) ; la formule du crible donne le résultat, car \(-(-1)^{k-1}=(-1)^k\).</p>
+<p>Exemple : pour \(n=3\), \(P_3=1-\frac{1}{9}-\frac{1}{9}=\frac{7}{9}\).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2014, première — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2014, première — Mathématiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/p_2014_math.pdf">Voir le sujet (PDF)</a>
+<section class="box piege"><h2>Des formules manquantes dans le sujet</h2>
+<p>Le fichier du sujet a perdu une partie de ses formules (racines, fractions, carrés). Elles sont <b>rétablies ici</b> d’après le raisonnement demandé et les symboles encore visibles.</p>
+</section>
+<section class="box"><h2>Problème 1, partie A</h2>
+<p>\(p(x)=ax^2+2bx+c\)</p>
+<p><b>1. a.</b> \(p'(x)=2(ax+b)\), nulle en \(-\frac{b}{a}\).</p>
+<div class="tbl"><table>
+<tr><th>Cas</th><th>Avant \(-\frac{b}{a}\)</th><th>Après \(-\frac{b}{a}\)</th></tr>
+<tr><td>\(a&gt;0\)</td><td>décroît</td><td>croît</td></tr>
+<tr><td>\(a&lt;0\)</td><td>croît</td><td>décroît</td></tr>
+</table></div>
+<p><b>b.</b> L’extrémum est \(p\left(-\frac{b}{a}\right)=\frac{ac-b^2}{a}\) : minimum si \(a&gt;0\), maximum si \(a&lt;0\).</p>
+<p><b>2.</b> Si \(a&gt;0\), \(p\) est de signe constant (positif) si et seulement si son minimum est positif : \(ac-b^2\ge 0\). Si \(a&lt;0\), il faut que le maximum \(\frac{ac-b^2}{a}\) soit négatif : même condition. Donc \(b^2-ac\le 0\).</p>
+</section>
+<section class="box"><h2>Problème 1, partie B</h2>
+<p><b>1.</b> \(f(x)=\sum(a_ix-b_i)^2=\left(\sum a_i^2\right)x^2-2\left(\sum a_ib_i\right)x+\sum b_i^2\). Cette somme de carrés est toujours positive. D’après A 2 :</p>
+<p>\(\displaystyle\left(\sum a_ib_i\right)^2\le\sum a_i^2\times\sum b_i^2\), soit \(\displaystyle\left|\sum a_ib_i\right|\le\sqrt{\sum a_i^2}\times\sqrt{\sum b_i^2}\quad(1)\)</p>
+<p><b>2.</b> \(\sum(a_i+b_i)^2=\sum a_i^2+2\sum a_ib_i+\sum b_i^2\le\left(\sqrt{\sum a_i^2}+\sqrt{\sum b_i^2}\right)^2\). On prend la racine :</p>
+<p>\(\displaystyle\sqrt{\sum(a_i+b_i)^2}\le\sqrt{\sum a_i^2}+\sqrt{\sum b_i^2}\quad(2)\)</p>
+<p><b>3. a.</b> \(\displaystyle\sum_{i=1}^{n}q^{i-1}=\frac{1-q^n}{1-q}\), donc \(q'=q^n\).</p>
+<p><b>b.</b> On applique (1) à \(a_i=\alpha^{i-1}\) et \(b_i=\beta^{i-1}\) :</p>
+<p>\(\displaystyle\frac{1-(\alpha\beta)^n}{1-\alpha\beta}\le\sqrt{\frac{1-\alpha^{2n}}{1-\alpha^2}}\times\sqrt{\frac{1-\beta^{2n}}{1-\beta^2}}\)</p>
+<p>Quand \(n\to+\infty\), les puissances tendent vers 0 : \(\displaystyle\frac{1}{1-\alpha\beta}\le\frac{1}{\sqrt{(1-\alpha^2)(1-\beta^2)}}\).</p>
+</section>
+<section class="box"><h2>Problème 1, partie C</h2>
+<p><b>a.</b> \(N_i(a_i\,;ta_i+s)\), donc \(\sum M_iN_i^2=\sum(s+ta_i-b_i)^2\) :</p>
+<p>\(f(s)=n\,s^2+2s\sum(ta_i-b_i)+\sum(ta_i-b_i)^2\)</p>
+<p><b>b.</b> Le minimum est atteint pour \(s=-\frac{1}{n}\sum(ta_i-b_i)=\bar{b}-t\bar{a}\), soit \(\bar{b}=t\bar{a}+s\) : la droite passe par le <b>point moyen</b> \(G\).</p>
+<p><b>Suite, a.</b> On remplace \(s\) par \(\bar{b}-t\bar{a}\) : \(g(t)=\sum\left[(a_i-\bar{a})t-(b_i-\bar{b})\right]^2\)</p>
+<p><b>b.</b> C’est l’inégalité (1) appliquée aux nombres \(a_i-\bar{a}\) et \(b_i-\bar{b}\) :</p>
+<p>\(\displaystyle\frac{\left[\sum(a_i-\bar{a})(b_i-\bar{b})\right]^2}{\sum(a_i-\bar{a})^2\times\sum(b_i-\bar{b})^2}\le 1\) (c’est le carré du coefficient de corrélation).</p>
+<p><b>c.</b> Le minimum de \(g\) est atteint pour \(\displaystyle t=\frac{\sum(a_i-\bar{a})(b_i-\bar{b})}{\sum(a_i-\bar{a})^2}\) : c’est la <b>droite des moindres carrés</b>.</p>
+</section>
+<section class="box"><h2>Problème 2, partie 1, questions 1 et 2</h2>
+<p><b>1.</b> La somme des angles vaut \(\pi\) : si deux angles sont égaux, le troisième aussi.</p>
+<p><b>2.1.1</b> \((IJ)//(BC)\). Thalès : \(\frac{AJ}{AC}=\frac{AI}{AB}=\frac{A'B'}{AB}=\frac{A'C'}{AC}\), donc \(AJ=A'C'\). Avec \(AI=A'B'\) et \(\widehat{A}=\widehat{A'}\) : triangles isométriques (cas a).</p>
+<p><b>2.1.2</b> \(\widehat{B'}=\widehat{AIJ}=\widehat{B}\) (angles correspondants) et \(\widehat{A'}=\widehat{A}\) : les triangles sont semblables.</p>
+<p><b>2.2</b> Les triangles sont semblables : \(\widehat{A}=\widehat{A'}\) et \(\widehat{AIJ}=\widehat{B}=\widehat{B'}\), avec \(AI=A'B'\). D’après le cas b, \(AIJ\) et \(A'B'C'\) sont isométriques, donc \(AJ=A'C'\). Thalès donne \(\frac{A'B'}{AB}=\frac{A'C'}{AC}\).</p>
+<p><b>2.3</b> Deux triangles sont semblables si et seulement s’ils ont <b>un angle égal compris entre deux côtés proportionnels</b>.</p>
+</section>
+<section class="box"><h2>Problème 2, partie 1, question 3</h2>
+<p><b>3.1</b> D’après 2.2, avec \(\widehat{A}\) puis avec \(\widehat{B}\) : \(\frac{AB}{A'B'}=\frac{AC}{A'C'}=\frac{BC}{B'C'}\).</p>
+<p><b>3.2.1</b> \(AI=\frac{1}{k}AB=A'B'\) et \(AJ=\frac{1}{k}AC=A'C'\). Par la réciproque de Thalès, \((IJ)//(BC)\) et \(IJ=\frac{1}{k}BC=B'C'\). Trois côtés égaux : isométriques (cas c).</p>
+<p><b>3.2.2</b> Les angles de \(A'B'C'\) sont ceux de \(AIJ\), donc ceux de \(ABC\) : semblables.</p>
+<p><b>3.2.3</b> Deux triangles sont semblables si et seulement si leurs <b>trois côtés sont proportionnels</b>.</p>
+</section>
+<section class="box"><h2>Problème 2, partie 2, questions 1 et 2</h2>
+<p>\(\frac{AB}{BC}=\varphi=\frac{1+\sqrt{5}}{2}\). On utilise \(\varphi^2=\varphi+1\), donc \(\frac{1}{\varphi}=\varphi-1\).</p>
+<div class="fig"><svg viewBox="0 0 369 213" xmlns="http://www.w3.org/2000/svg" style="max-width:369px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M266.2 26.7L213.8 188.2L318.8 188.2Z" fill="none" stroke="#1b5fc1" stroke-width="2"/><path d="M213.8 188.2L43.9 188.2L266.2 26.7" fill="none" stroke="#1b5fc1" stroke-width="2"/><path d="M318.8 188.2L233.8 126.5" fill="none" stroke="#999" stroke-width="2"/><path d="M233.8 126.5L266.2 188.2" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M213.8 188.2L292.5 107.5" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M318.8 188.2L155.1 107.5" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="266" cy="27" r="3.6" fill="#1b5fc1"/><text x="273" y="20" fill="#1b5fc1">A</text><circle cx="214" cy="188" r="3.6" fill="#1b5fc1"/><text x="210" y="204" fill="#1b5fc1">B</text><circle cx="319" cy="188" r="3.6" fill="#1b5fc1"/><text x="323" y="204" fill="#1b5fc1">C</text><circle cx="234" cy="127" r="3.6" fill="#1b5fc1"/><text x="218" y="123" fill="#1b5fc1">D</text><circle cx="44" cy="188" r="3.6" fill="#1b5fc1"/><text x="40" y="204" fill="#1b5fc1">E</text><circle cx="266" cy="188" r="3.6" fill="#c0392b"/><text x="262" y="204" fill="#c0392b">I</text><circle cx="292" cy="107" r="3.6" fill="#c0392b"/><text x="300" y="100" fill="#c0392b">J</text><circle cx="155" cy="107" r="3.6" fill="#c0392b"/><text x="139" y="101" fill="#c0392b">K</text><circle cx="248" cy="153" r="3.6" fill="#1e8449"/><text x="255" y="146" fill="#1e8449"></text></svg>
+</div>
+<p><b>1. a.</b> L’angle \(\widehat{B}\) est commun. \(\frac{BC}{BA}=\frac{1}{\varphi}\) et \(\frac{BD}{BC}=\frac{AB-BC}{BC}=\varphi-1=\frac{1}{\varphi}\). D’après 2.3, \(ABC\) et \(CDB\) sont semblables.</p>
+<p><b>b.</b> \(CDB\) est donc isocèle en \(C\) : \(CD=CB=AD\), et \(ADC\) est isocèle en \(D\). Soit \(\alpha=\widehat{BAC}\) : \(\widehat{DCA}=\alpha\) et \(\widehat{BCD}=\alpha\) (triangles semblables). Donc \(\widehat{C}=2\alpha=\widehat{B}\) et \(5\alpha=\pi\).</p>
+<div class="tbl"><table>
+<tr><th>Triangle</th><th>Angles</th></tr>
+<tr><td>\(ABC\)</td><td>\(\widehat{A}=\frac{\pi}{5}\) ; \(\widehat{B}=\widehat{C}=\frac{2\pi}{5}\)</td></tr>
+<tr><td>\(ADC\)</td><td>\(\widehat{A}=\widehat{C}=\frac{\pi}{5}\) ; \(\widehat{D}=\frac{3\pi}{5}\)</td></tr>
+</table></div>
+<p><b>2.</b> \(\widehat{ABE}=\pi-\frac{2\pi}{5}=\frac{3\pi}{5}\) et \(BE=BA\) : les autres angles de \(EBA\) valent \(\frac{\pi}{5}\). \(EBA\) et \(ADC\) sont semblables. \(ECA\) a pour angles \(\frac{\pi}{5}\) en \(E\) et \(\frac{2\pi}{5}\) en \(C\) : il est semblable à \(ABC\).</p>
+</section>
+<section class="box"><h2>Problème 2, partie 2, question 3</h2>
+<p>Repère \((B,C,A)\) : \(B(0\,;0)\), \(C(1\,;0)\), \(A(0\,;1)\).</p>
+<p><b>a.</b> \(\frac{BD}{BA}=1-\frac{BC}{BA}=1-\frac{1}{\varphi}\) : \(D\left(0\,;1-\frac{1}{\varphi}\right)\), soit \(D(0\,;2-\varphi)\).</p>
+<p><b>b.</b> \(BE=BA=\varphi\,BC\) : \(E(-\varphi\,;0)\). \(I\left(\frac{1}{2}\,;0\right)\), \(J\left(\frac{1}{2}\,;\frac{1}{2}\right)\), \(K\left(-\frac{\varphi}{2}\,;\frac{1}{2}\right)\).</p>
+<p><b>c.</b></p>
+<div class="tbl"><table>
+<tr><th>Droite</th><th>Équation</th></tr>
+<tr><td>\((DI)\)</td><td>\(y=-2(2-\varphi)x+2-\varphi\)</td></tr>
+<tr><td>\((BJ)\)</td><td>\(y=x\)</td></tr>
+<tr><td>\((CK)\)</td><td>\(y=-\frac{1}{\varphi+2}(x-1)\)</td></tr>
+</table></div>
+<p><b>d.</b> \((BJ)\) et \((CK)\) : \(x(\varphi+2)=1-x\), donc \(x=\frac{1}{\varphi+3}\). \((BJ)\) et \((DI)\) : \(x=\frac{2-\varphi}{5-2\varphi}\).</p>
+<p>Or \((2-\varphi)(\varphi+3)=6-\varphi-\varphi^2=5-2\varphi\) : c’est le même point. Les trois droites sont <b>concourantes</b> en \(\left(\frac{1}{\varphi+3}\,;\frac{1}{\varphi+3}\right)\).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

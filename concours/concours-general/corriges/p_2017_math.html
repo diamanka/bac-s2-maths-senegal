@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2017, première — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2017, première — Mathématiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/p_2017_math.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Problème 1, partie A</h2>
+<p><b>(1)</b> Translation : <b>aucun</b> point invariant, car \(\overrightarrow{MM'}=\vec{u}\neq\vec{0}\). \(\overrightarrow{M'N'}=\overrightarrow{MN}\), donc \(M'N'=MN\).</p>
+<p><b>(2)</b> Symétrie d’axe \(\Delta\) : les points invariants sont ceux de \(\Delta\). Dans un repère orthonormé où \(\Delta\) est l’axe des abscisses, \((x\,;y)\) devient \((x\,;-y)\) : \(M'N'^2=(x_N-x_M)^2+(y_N-y_M)^2=MN^2\).</p>
+<p><b>(3)</b> Rotation : le seul point invariant est \(\Omega\). \(\Omega M'=\Omega M\), \(\Omega N'=\Omega N\) et \((\overrightarrow{\Omega M'},\overrightarrow{\Omega N'})=(\overrightarrow{\Omega M},\overrightarrow{\Omega N})\) (Chasles). D’après le rappel (3), \(M'N'=MN\). (Si \(\Omega\), \(M\), \(N\) sont alignés, l’égalité est immédiate.)</p>
+</section>
+<section class="box"><h2>Problème 1, parties B et C</h2>
+<p><b>B. (1) (a)</b> Si \(f(M)=M\), alors \(MK=f(M)f(K)=MK'\) : \(M\) est sur la médiatrice de \([KK']\).</p>
+<p><b>(b)</b> <b>Non.</b> Une rotation d’angle non nul n’a qu’un point invariant ; une translation n’en a aucun.</p>
+<p><b>(2)</b> C’est l’<b>identité</b>. Sinon, ses trois points invariants seraient tous sur la droite \((d)\) : ils seraient alignés.</p>
+<p><b>C. (1) (a)</b> Si \(M\) était invariant, \(f\) aurait trois points invariants non alignés, \(I\), \(J\), \(M\) : ce serait l’identité.</p>
+<p><b>(b)</b> Soit \(M'=f(M)\neq M\). \(IM'=IM\) et \(JM'=JM\) : \((IJ)\) est la médiatrice de \([MM']\). \(M\) et \(M'\) sont symétriques par rapport à \((IJ)\).</p>
+<p><b>(2)</b> \(M'\) est sur le cercle de centre \(I\) passant par \(M\), et sur le cercle de centre \(J\) passant par \(M\). \(M\) est sur la droite des centres : ces cercles sont tangents en \(M\), leur seul point commun. Donc \(M'=M\).</p>
+<p><b>(3)</b> \(f\) est la <b>symétrie orthogonale d’axe</b> \((IJ)\).</p>
+</section>
+<section class="box"><h2>Problème 2, partie A</h2>
+<p><b>(1)</b> \(M-s_1=sv+tw-sw-tv=(s-t)(v-w)\ge 0\)</p>
+<p><b>(2)</b> \(s_1-m=r(u-w)+s(w-v)+t(v-u)\). Avec \(w-v=(w-u)+(u-v)\) :</p>
+<p>\(s_1-m=(r-s)(u-w)+(s-t)(u-v)\ge 0\)</p>
+<p><b>(3) (a)</b> Les six nombres sont compris entre \(m\) et \(M\) : leur moyenne aussi.</p>
+<p><b>(b)</b> Chaque produit apparaît deux fois : la somme vaut \(2(r+s+t)(u+v+w)\).</p>
+<p><b>(c)</b> On divise par 6.</p>
+</section>
+<section class="box"><h2>Partie B, applications 1 et 2</h2>
+<p><b>Application 1.</b> On prend \((r\,;s\,;t)=(4\,;3\,;2)\).</p>
+<ul>
+<li>Si \(x&gt;1\) : \(x^5&gt;x^2&gt;1\). \(f(x)=M\), \(h(x)=s_4\), \(g(x)=m\) : \(f(x)\ge h(x)\ge g(x)\).</li>
+<li>Si \(0&lt;x&lt;1\) : \(1&gt;x^2&gt;x^5\). \(g(x)=M\), \(h(x)=s_1\), \(f(x)=m\) : \(g(x)\ge h(x)\ge f(x)\).</li>
+</ul>
+<p>Ces inégalités sont strictes, car les nombres sont tous différents.</p>
+<p><b>Application 2. (1)</b> \(a+b\ge a+c\ge b+c&gt;0\) : les inverses sont rangés dans l’ordre contraire.</p>
+<p><b>(2)</b> On regroupe par dénominateur : \(\frac{b+c}{b+c}+\frac{c+a}{a+c}+\frac{a+b}{a+b}=\mathbf{3}\)</p>
+<p><b>(3)</b> On prend \((a\,;b\,;c)\) et \(\left(\frac{1}{b+c}\,;\frac{1}{a+c}\,;\frac{1}{a+b}\right)\). La somme cherchée est \(M\) ; les six termes de (2) forment \(s_4+s_3\). Donc \(2M\ge s_3+s_4=3\) et \(M\ge\frac{3}{2}\). (C’est l’inégalité de Nesbitt.)</p>
+</section>
+<section class="box"><h2>Partie B, applications 3 et 4</h2>
+<p><b>Application 3. (1)</b> \(\frac{ab}{a+b}\ge\frac{ac}{a+c}\) équivaut à \(b(a+c)\ge c(a+b)\), soit \(ab\ge ac\) : vrai. \(\frac{ac}{a+c}\ge\frac{bc}{b+c}\) équivaut à \(a(b+c)\ge b(a+c)\), soit \(ac\ge bc\) : vrai.</p>
+<p><b>(2)</b> Tchebychev, avec \((a+b\,;a+c\,;b+c)\) et les trois quotients. \(M=ab+ac+bc\) et la première somme vaut \(2(a+b+c)\) :</p>
+<p>\(\displaystyle ab+ac+bc\ge\frac{2(a+b+c)}{3}\left(\frac{ab}{a+b}+\frac{ac}{a+c}+\frac{bc}{b+c}\right)\)</p>
+<p><b>Application 4. (1)</b> Les angles sont aigus : \(H\) est dans le triangle. On découpe \(ABC\) en trois triangles de sommet \(H\), puis de sommet \(I\) (hauteurs égales à \(r\)). On égale les deux aires et on multiplie par 2.</p>
+<p><b>(2) (a) (i)</b> \(\cos\widehat{BAA'}=\frac{AA'}{AB}\le\frac{AA'}{AC}=\cos\widehat{CAA'}\). Le cosinus décroît sur les angles aigus : \(\widehat{BAA'}\ge\widehat{CAA'}\).</p>
+<p><b>(ii)</b> Dans les triangles \(AC'H\) et \(AB'H\), rectangles en \(C'\) et \(B'\) : \(HC'=AH\sin\widehat{BAA'}\) et \(HB'=AH\sin\widehat{CAA'}\). Donc \(HC'\ge HB'\).</p>
+<p><b>(b)</b> Tchebychev, avec \((AB\,;AC\,;BC)\) et \((HC'\,;HB'\,;HA')\). D’après (1), \(M=r\,(AB+AC+BC)\) :</p>
+<p>\(r(AB+AC+BC)\ge\frac{1}{3}(AB+AC+BC)(HC'+HB'+HA')\), donc \(HC'+HB'+HA'\le 3r\).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

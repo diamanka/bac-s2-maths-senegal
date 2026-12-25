@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2015, première — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2015, première — Mathématiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/p_2015_math.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice : le flocon</h2>
+<p><b>1.</b></p>
+<div class="tbl"><table>
+<tr><th>\(n\)</th><th>\(x_n\)</th><th>\(l_n\)</th><th>\(P_n\)</th><th>\(A_n\)</th></tr>
+<tr><td>1</td><td>12</td><td>\(\frac{1}{3}\)</td><td>4</td><td>\(\frac{\sqrt{3}}{3}\)</td></tr>
+<tr><td>2</td><td>48</td><td>\(\frac{1}{9}\)</td><td>\(\frac{16}{3}\)</td><td>\(\frac{10\sqrt{3}}{27}\)</td></tr>
+</table></div>
+<p><b>2. a.</b> Chaque côté en donne 4 : \(x_{n+1}=4x_n\) et \(x_n=3\times 4^n\).</p>
+<p><b>b.</b> \(l_{n+1}=\frac{l_n}{3}\) et \(l_n=\frac{1}{3^n}\).</p>
+<p><b>c.</b> \(P_n=x_nl_n=3\left(\frac{4}{3}\right)^n\to+\infty\)</p>
+<p><b>3.</b> On ajoute \(x_n\) triangles équilatéraux de côté \(\frac{l_n}{3}\) :</p>
+<p>\(\displaystyle A_{n+1}-A_n=3\times 4^n\times\frac{\sqrt{3}}{4}\times\frac{1}{9\times 9^n}=\frac{\sqrt{3}}{12}\left(\frac{4}{9}\right)^n\)</p>
+<p>On additionne ; c’est une somme géométrique de raison \(\frac{4}{9}\) :</p>
+<p>\(\displaystyle A_n=\frac{\sqrt{3}}{4}+\frac{\sqrt{3}}{12}\times\frac{1-\left(\frac{4}{9}\right)^n}{1-\frac{4}{9}}=\frac{\sqrt{3}}{4}+\frac{3\sqrt{3}}{20}\left[1-\left(\frac{4}{9}\right)^n\right]\)</p>
+<p><b>4.</b> Quand \(n\to+\infty\) : \(A_n\to\frac{\sqrt{3}}{4}+\frac{3\sqrt{3}}{20}=\frac{2\sqrt{3}}{5}\approx\mathbf{0{,}69}\).</p>
+<p><b>5.</b> <b>Oui.</b> L’aire reste inférieure à \(0{,}7\), donc à 2, alors que le périmètre dépasse n’importe quel nombre dès que \(n\) est assez grand.</p>
+</section>
+<section class="box"><h2>Problème, partie A</h2>
+<p><b>1. a.</b> \(2\overrightarrow{PI}=\overrightarrow{PM}+\overrightarrow{PN}\). On élève au carré : \(4IP^2=MP^2+NP^2+2MP\times NP\cos\widehat{MPN}\).</p>
+<p><b>b.</b> \(\cos\widehat{MPN}\le 1\) : \(4IP^2\le(MP+NP)^2\). (C’est vrai aussi si \(P=M\) ou \(P=N\).) Il y a égalité si \(P\) est sur la droite \((MN)\), <b>hors de</b> \(]MN[\).</p>
+<p><b>c.</b> On applique b à \(P=A\), \(B\), \(C\) et on additionne : \(f(I)\le\frac{1}{2}(f(M)+f(N))\). L’égalité demanderait que \(A\), \(B\) et \(C\) soient tous sur \((MN)\) : impossible, ils ne sont pas alignés. L’inégalité est stricte.</p>
+<p><b>d.</b> Si le minimum était atteint en deux points \(M\neq N\), on aurait \(f(I)&lt;f(M)\) : contradiction.</p>
+</section>
+<section class="box"><h2>Problème, partie B, question 1</h2>
+<p><b>a.</b> \((MM_0)\) et \((AH)\) sont perpendiculaires en \(M_0\) : la symétrie de centre \(M_0\) est la composée des symétries d’axes \((AH)\) et \((MM_0)\). La première envoie \(B\) sur \(C\). Donc \(B_0\) est le symétrique de \(C\) par rapport à \((MM_0)\).</p>
+<p><b>b.</b> \(M_0C=M_0B\), donc \(M_0B+M_0C=BB_0\le BM+MB_0=MB+MC\). De plus, \(M_0A\le MA\), car \(M_0\) est le projeté de \(M\) sur une droite qui passe par \(A\). On additionne : \(f(M_0)\le f(M)\).</p>
+<p><b>c.</b> Si \(M_0\notin[AH)\), \(A\) est entre \(M_0\) et \(H\) : \(M_0H&gt;AH\), donc \(M_0B&gt;AB\) et \(M_0C&gt;AC\). De plus, \(M_0A&gt;0\) : \(f(M_0)&gt;f(A)\).</p>
+</section>
+<section class="box"><h2>Problème, partie B, question 2</h2>
+<p><b>a.</b> Quand \(M\) décrit \([AH)\) à partir de \(A\), l’angle \(\varphi\) part de \(\beta\) et diminue vers \(-\frac{\pi}{2}\). \(BH=\frac{a}{2}\) : \(MB=MC=\frac{a}{2\cos\varphi}\) et \(MA=h-\frac{a}{2}\tan\varphi\). D’où la formule.</p>
+<p><b>b.</b> \(\displaystyle g'(x)=\frac{a\,(2\sin x-1)}{2\cos^2x}\)</p>
+<div class="tbl"><table>
+<tr><th>\(x\)</th><th>\(-\frac{\pi}{2}\) à \(\frac{\pi}{6}\)</th><th>\(\frac{\pi}{6}\) à \(\frac{\pi}{2}\)</th></tr>
+<tr><td>signe de \(g'\)</td><td>−</td><td>+</td></tr>
+<tr><td>\(g\)</td><td>décroît depuis \(+\infty\)</td><td>croît vers \(+\infty\)</td></tr>
+</table></div>
+<p>Minimum : \(g\left(\frac{\pi}{6}\right)=h+\frac{a\sqrt{3}}{2}\).</p>
+<p><b>c.</b> D’après la question 1, il suffit de chercher sur \([AH)\), avec \(\varphi\le\beta\).</p>
+<ul>
+<li>Si \(\beta\le\frac{\pi}{6}\), \(g\) décroît jusqu’à \(\beta\) : le minimum est atteint en \(T=A\).</li>
+<li>Si \(\beta&gt;\frac{\pi}{6}\), il est atteint au point \(T\) de \([AH]\) tel que \(\widehat{CBT}=\frac{\pi}{6}\). On a alors \(\widehat{BTC}=\frac{2\pi}{3}\).</li>
+</ul>
+</section>
+<section class="box"><h2>Problème, partie C</h2>
+<p><b>1. a.</b> \(\overrightarrow{MN}=\overrightarrow{MP}-\overrightarrow{NP}\) : \(\overrightarrow{MN}\cdot\overrightarrow{NP}=\overrightarrow{MP}\cdot\overrightarrow{NP}-NP^2\le MP\times NP-NP^2\)</p>
+<p><b>b.</b> On prend \(N=A\), puis \(P=B\) et \(P=C\) : \(MB-AB\ge\frac{1}{AB}\overrightarrow{MA}\cdot\overrightarrow{AB}\) et \(MC-AC\ge\frac{1}{AC}\overrightarrow{MA}\cdot\overrightarrow{AC}\). Soit \(\vec{w}=\frac{\overrightarrow{AB}}{AB}+\frac{\overrightarrow{AC}}{AC}\) :</p>
+<p>\(f(M)-f(A)\ge MA+\overrightarrow{MA}\cdot\vec{w}\ge MA-MA\,\|\vec{w}\|\)</p>
+<p><b>2.</b> \(\|\vec{w}\|^2=2+2\cos\widehat{BAC}\le 2-1=1\), car \(\cos\widehat{BAC}\le-\frac{1}{2}\).</p>
+<p><b>3.</b> \(f(M)\ge f(A)\) pour tout \(M\) : le minimum est atteint en \(A\), et seulement en \(A\) (partie A).</p>
+</section>
+<section class="box"><h2>Problème, partie D, questions 1 et 2</h2>
+<div class="fig"><svg viewBox="0 0 362 370" xmlns="http://www.w3.org/2000/svg" style="max-width:362px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M168.6 90.6L114.0 199.8L282.0 199.8Z" fill="none" stroke="#1b5fc1" stroke-width="2"/><path d="M114.0 199.8L198.0 345.3L282.0 199.8" fill="none" stroke="#999" stroke-width="2"/><path d="M282.0 199.8L319.9 47.0L168.6 90.6" fill="none" stroke="#999" stroke-width="2"/><path d="M168.6 90.6L46.7 97.9L114.0 199.8" fill="none" stroke="#999" stroke-width="2"/><path d="M168.6 90.6L198.0 345.3" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M114.0 199.8L319.9 47.0" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M282.0 199.8L46.7 97.9" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="169" cy="91" r="3.6" fill="#1b5fc1"/><text x="165" y="82" fill="#1b5fc1">A</text><circle cx="114" cy="200" r="3.6" fill="#1b5fc1"/><text x="102" y="216" fill="#1b5fc1">B</text><circle cx="282" cy="200" r="3.6" fill="#1b5fc1"/><text x="290" y="214" fill="#1b5fc1">C</text><circle cx="198" cy="345" r="3.6" fill="#1b5fc1"/><text x="205" y="338" fill="#1b5fc1">A’</text><circle cx="320" cy="47" r="3.6" fill="#1b5fc1"/><text x="327" y="40" fill="#1b5fc1">B’</text><circle cx="47" cy="98" r="3.6" fill="#1b5fc1"/><text x="41" y="89" fill="#1b5fc1">C’</text><circle cx="176" cy="154" r="3.6" fill="#1e8449"/><text x="186" y="148" fill="#1e8449">T</text></svg>
+</div>
+<p><b>1. a.</b> \(A\) et \(A'\) sont de part et d’autre de \((BC)\). Les angles \(\widehat{ABA'}=\widehat{B}+\frac{\pi}{3}\) et \(\widehat{ACA'}=\widehat{C}+\frac{\pi}{3}\) sont plus petits que \(\pi\) : le quadrilatère \(ABA'C\) est convexe. \(A'\) est donc dans le secteur \(\widehat{BAC}\).</p>
+<p><b>b.</b> \([AA')\) coupe \([BC]\) et \([BB')\) coupe \([AC]\). Ces deux segments, partis de \(A\) et de \(B\), se croisent à l’intérieur du triangle, en \(T\).</p>
+<p><b>2. a.</b> Le triangle \(ABC\) est direct : \(R(A)=B'\) et \(R(A')=B\). Donc \((\overrightarrow{AA'},\overrightarrow{B'B})=-\frac{\pi}{3}\). \(T\) est sur \([AA']\) et \([BB']\) : \(\overrightarrow{TA}\) est de sens contraire à \(\overrightarrow{AA'}\), et \(\overrightarrow{TB}\) de même sens que \(\overrightarrow{B'B}\). Donc \((\overrightarrow{TA},\overrightarrow{TB})=\pi-\frac{\pi}{3}=\frac{2\pi}{3}\).</p>
+<p><b>b.</b> \(T\in(AA')\), dont l’image est \((B'B)\) : \(T'\in(BB')\). Le triangle \(CTT'\) est équilatéral, et \((\overrightarrow{TT'},\overrightarrow{TC})=-\frac{\pi}{3}\). \(T\) est à l’intérieur du triangle direct \(ABC\) : \((\overrightarrow{TB},\overrightarrow{TC})\) est entre 0 et \(\pi\). \(T'\) est donc du côté opposé à \(B\), et \((\overrightarrow{TB},\overrightarrow{TC})=\pi-\frac{\pi}{3}=\frac{2\pi}{3}\). La somme des trois angles est \(2\pi\) : le dernier vaut aussi \(\frac{2\pi}{3}\).</p>
+<p><b>c.</b> Trois vecteurs unitaires, deux à deux à \(\frac{2\pi}{3}\) : \(\vec{u}\cdot\vec{u}=3+2\times 3\times\left(-\frac{1}{2}\right)=0\), donc \(\vec{u}=\vec{0}\).</p>
+</section>
+<section class="box"><h2>Problème, partie D, questions 3 et 4</h2>
+<p><b>3.</b> D’après C 1.a avec \(N=T\) : \(MA-TA\ge\frac{1}{TA}\overrightarrow{MT}\cdot\overrightarrow{TA}\), et de même pour \(B\) et \(C\). On additionne : \(f(M)-f(T)\ge\overrightarrow{MT}\cdot\vec{u}=0\).</p>
+<p><b>4.</b> Le même raisonnement montre que \((BB')\) et \((CC')\) se coupent en un point où \(f\) est minimale. Ce point est unique : c’est \(T\). Les trois droites sont <b>concourantes</b>.</p>
+<p>\(TC=TT'\) (triangle équilatéral) et \(TA=T'B'\) (rotation). Les points \(B\), \(T\), \(T'\), \(B'\) sont alignés dans cet ordre :</p>
+<p>\(f(T)=TB+TT'+T'B'=\mathbf{BB'}\)</p>
+<p>\(T\) s’appelle le <b>point de Fermat</b> du triangle.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

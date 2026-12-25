@@ -1,0 +1,59 @@
+# Concours général 2014, première — Mathématiques | 🏆
+=piege Des formules manquantes dans le sujet
+Le fichier du sujet a perdu une partie de ses formules (racines, fractions, carrés). Elles sont **rétablies ici** d’après le raisonnement demandé et les symboles encore visibles.
+= Problème 1, partie A
+$p(x)=ax^2+2bx+c$
+**1. a.** $p'(x)=2(ax+b)$, nulle en $-\frac{b}{a}$.
+|Cas|Avant $-\frac{b}{a}$|Après $-\frac{b}{a}$|
+|$a>0$|décroît|croît|
+|$a<0$|croît|décroît|
+**b.** L’extrémum est $p\left(-\frac{b}{a}\right)=\frac{ac-b^2}{a}$ : minimum si $a>0$, maximum si $a<0$.
+**2.** Si $a>0$, $p$ est de signe constant (positif) si et seulement si son minimum est positif : $ac-b^2\ge 0$. Si $a<0$, il faut que le maximum $\frac{ac-b^2}{a}$ soit négatif : même condition. Donc $b^2-ac\le 0$.
+= Problème 1, partie B
+**1.** $f(x)=\sum(a_ix-b_i)^2=\left(\sum a_i^2\right)x^2-2\left(\sum a_ib_i\right)x+\sum b_i^2$. Cette somme de carrés est toujours positive. D’après A 2 :
+$\displaystyle\left(\sum a_ib_i\right)^2\le\sum a_i^2\times\sum b_i^2$, soit $\displaystyle\left|\sum a_ib_i\right|\le\sqrt{\sum a_i^2}\times\sqrt{\sum b_i^2}\quad(1)$
+**2.** $\sum(a_i+b_i)^2=\sum a_i^2+2\sum a_ib_i+\sum b_i^2\le\left(\sqrt{\sum a_i^2}+\sqrt{\sum b_i^2}\right)^2$. On prend la racine :
+$\displaystyle\sqrt{\sum(a_i+b_i)^2}\le\sqrt{\sum a_i^2}+\sqrt{\sum b_i^2}\quad(2)$
+**3. a.** $\displaystyle\sum_{i=1}^{n}q^{i-1}=\frac{1-q^n}{1-q}$, donc $q'=q^n$.
+**b.** On applique (1) à $a_i=\alpha^{i-1}$ et $b_i=\beta^{i-1}$ :
+$\displaystyle\frac{1-(\alpha\beta)^n}{1-\alpha\beta}\le\sqrt{\frac{1-\alpha^{2n}}{1-\alpha^2}}\times\sqrt{\frac{1-\beta^{2n}}{1-\beta^2}}$
+Quand $n\to+\infty$, les puissances tendent vers 0 : $\displaystyle\frac{1}{1-\alpha\beta}\le\frac{1}{\sqrt{(1-\alpha^2)(1-\beta^2)}}$.
+= Problème 1, partie C
+**a.** $N_i(a_i\,;ta_i+s)$, donc $\sum M_iN_i^2=\sum(s+ta_i-b_i)^2$ :
+$f(s)=n\,s^2+2s\sum(ta_i-b_i)+\sum(ta_i-b_i)^2$
+**b.** Le minimum est atteint pour $s=-\frac{1}{n}\sum(ta_i-b_i)=\bar{b}-t\bar{a}$, soit $\bar{b}=t\bar{a}+s$ : la droite passe par le **point moyen** $G$.
+**Suite, a.** On remplace $s$ par $\bar{b}-t\bar{a}$ : $g(t)=\sum\left[(a_i-\bar{a})t-(b_i-\bar{b})\right]^2$
+**b.** C’est l’inégalité (1) appliquée aux nombres $a_i-\bar{a}$ et $b_i-\bar{b}$ :
+$\displaystyle\frac{\left[\sum(a_i-\bar{a})(b_i-\bar{b})\right]^2}{\sum(a_i-\bar{a})^2\times\sum(b_i-\bar{b})^2}\le 1$ (c’est le carré du coefficient de corrélation).
+**c.** Le minimum de $g$ est atteint pour $\displaystyle t=\frac{\sum(a_i-\bar{a})(b_i-\bar{b})}{\sum(a_i-\bar{a})^2}$ : c’est la **droite des moindres carrés**.
+= Problème 2, partie 1, questions 1 et 2
+**1.** La somme des angles vaut $\pi$ : si deux angles sont égaux, le troisième aussi.
+**2.1.1** $(IJ)//(BC)$. Thalès : $\frac{AJ}{AC}=\frac{AI}{AB}=\frac{A'B'}{AB}=\frac{A'C'}{AC}$, donc $AJ=A'C'$. Avec $AI=A'B'$ et $\widehat{A}=\widehat{A'}$ : triangles isométriques (cas a).
+**2.1.2** $\widehat{B'}=\widehat{AIJ}=\widehat{B}$ (angles correspondants) et $\widehat{A'}=\widehat{A}$ : les triangles sont semblables.
+**2.2** Les triangles sont semblables : $\widehat{A}=\widehat{A'}$ et $\widehat{AIJ}=\widehat{B}=\widehat{B'}$, avec $AI=A'B'$. D’après le cas b, $AIJ$ et $A'B'C'$ sont isométriques, donc $AJ=A'C'$. Thalès donne $\frac{A'B'}{AB}=\frac{A'C'}{AC}$.
+**2.3** Deux triangles sont semblables si et seulement s’ils ont **un angle égal compris entre deux côtés proportionnels**.
+= Problème 2, partie 1, question 3
+**3.1** D’après 2.2, avec $\widehat{A}$ puis avec $\widehat{B}$ : $\frac{AB}{A'B'}=\frac{AC}{A'C'}=\frac{BC}{B'C'}$.
+**3.2.1** $AI=\frac{1}{k}AB=A'B'$ et $AJ=\frac{1}{k}AC=A'C'$. Par la réciproque de Thalès, $(IJ)//(BC)$ et $IJ=\frac{1}{k}BC=B'C'$. Trois côtés égaux : isométriques (cas c).
+**3.2.2** Les angles de $A'B'C'$ sont ceux de $AIJ$, donc ceux de $ABC$ : semblables.
+**3.2.3** Deux triangles sont semblables si et seulement si leurs **trois côtés sont proportionnels**.
+= Problème 2, partie 2, questions 1 et 2
+$\frac{AB}{BC}=\varphi=\frac{1+\sqrt{5}}{2}$. On utilise $\varphi^2=\varphi+1$, donc $\frac{1}{\varphi}=\varphi-1$.
+svg:<svg viewBox="0 0 369 213" xmlns="http://www.w3.org/2000/svg" style="max-width:369px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M266.2 26.7L213.8 188.2L318.8 188.2Z" fill="none" stroke="#1b5fc1" stroke-width="2"/><path d="M213.8 188.2L43.9 188.2L266.2 26.7" fill="none" stroke="#1b5fc1" stroke-width="2"/><path d="M318.8 188.2L233.8 126.5" fill="none" stroke="#999" stroke-width="2"/><path d="M233.8 126.5L266.2 188.2" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M213.8 188.2L292.5 107.5" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M318.8 188.2L155.1 107.5" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="266" cy="27" r="3.6" fill="#1b5fc1"/><text x="273" y="20" fill="#1b5fc1">A</text><circle cx="214" cy="188" r="3.6" fill="#1b5fc1"/><text x="210" y="204" fill="#1b5fc1">B</text><circle cx="319" cy="188" r="3.6" fill="#1b5fc1"/><text x="323" y="204" fill="#1b5fc1">C</text><circle cx="234" cy="127" r="3.6" fill="#1b5fc1"/><text x="218" y="123" fill="#1b5fc1">D</text><circle cx="44" cy="188" r="3.6" fill="#1b5fc1"/><text x="40" y="204" fill="#1b5fc1">E</text><circle cx="266" cy="188" r="3.6" fill="#c0392b"/><text x="262" y="204" fill="#c0392b">I</text><circle cx="292" cy="107" r="3.6" fill="#c0392b"/><text x="300" y="100" fill="#c0392b">J</text><circle cx="155" cy="107" r="3.6" fill="#c0392b"/><text x="139" y="101" fill="#c0392b">K</text><circle cx="248" cy="153" r="3.6" fill="#1e8449"/><text x="255" y="146" fill="#1e8449"></text></svg>
+**1. a.** L’angle $\widehat{B}$ est commun. $\frac{BC}{BA}=\frac{1}{\varphi}$ et $\frac{BD}{BC}=\frac{AB-BC}{BC}=\varphi-1=\frac{1}{\varphi}$. D’après 2.3, $ABC$ et $CDB$ sont semblables.
+**b.** $CDB$ est donc isocèle en $C$ : $CD=CB=AD$, et $ADC$ est isocèle en $D$. Soit $\alpha=\widehat{BAC}$ : $\widehat{DCA}=\alpha$ et $\widehat{BCD}=\alpha$ (triangles semblables). Donc $\widehat{C}=2\alpha=\widehat{B}$ et $5\alpha=\pi$.
+|Triangle|Angles|
+|$ABC$|$\widehat{A}=\frac{\pi}{5}$ ; $\widehat{B}=\widehat{C}=\frac{2\pi}{5}$|
+|$ADC$|$\widehat{A}=\widehat{C}=\frac{\pi}{5}$ ; $\widehat{D}=\frac{3\pi}{5}$|
+**2.** $\widehat{ABE}=\pi-\frac{2\pi}{5}=\frac{3\pi}{5}$ et $BE=BA$ : les autres angles de $EBA$ valent $\frac{\pi}{5}$. $EBA$ et $ADC$ sont semblables. $ECA$ a pour angles $\frac{\pi}{5}$ en $E$ et $\frac{2\pi}{5}$ en $C$ : il est semblable à $ABC$.
+= Problème 2, partie 2, question 3
+Repère $(B,C,A)$ : $B(0\,;0)$, $C(1\,;0)$, $A(0\,;1)$.
+**a.** $\frac{BD}{BA}=1-\frac{BC}{BA}=1-\frac{1}{\varphi}$ : $D\left(0\,;1-\frac{1}{\varphi}\right)$, soit $D(0\,;2-\varphi)$.
+**b.** $BE=BA=\varphi\,BC$ : $E(-\varphi\,;0)$. $I\left(\frac{1}{2}\,;0\right)$, $J\left(\frac{1}{2}\,;\frac{1}{2}\right)$, $K\left(-\frac{\varphi}{2}\,;\frac{1}{2}\right)$.
+**c.**
+|Droite|Équation|
+|$(DI)$|$y=-2(2-\varphi)x+2-\varphi$|
+|$(BJ)$|$y=x$|
+|$(CK)$|$y=-\frac{1}{\varphi+2}(x-1)$|
+**d.** $(BJ)$ et $(CK)$ : $x(\varphi+2)=1-x$, donc $x=\frac{1}{\varphi+3}$. $(BJ)$ et $(DI)$ : $x=\frac{2-\varphi}{5-2\varphi}$.
+Or $(2-\varphi)(\varphi+3)=6-\varphi-\varphi^2=5-2\varphi$ : c’est le même point. Les trois droites sont **concourantes** en $\left(\frac{1}{\varphi+3}\,;\frac{1}{\varphi+3}\right)$.

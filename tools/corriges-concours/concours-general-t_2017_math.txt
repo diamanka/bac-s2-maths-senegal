@@ -1,0 +1,43 @@
+# Concours général 2017, terminale — Mathématiques | 🏆
+= Problème 1, partie A
+**1. a.** $z=x+iy$ : $\text{Re}(z)=x\le|x|\le\sqrt{x^2+y^2}=|z|$. Égalité si et seulement si $y=0$ et $x\ge 0$ : $z$ est un **réel positif**.
+**b.** $|z_1+z_2|^2=|z_1|^2+|z_2|^2+2\,\text{Re}(z_1\overline{z_2})\le(|z_1|+|z_2|)^2$
+**c.** Égalité si et seulement si $z_1\overline{z_2}$ est un réel positif, soit $\overline{z_1}z_2=\mu\ge 0$. On multiplie par $z_1$ : $z_2=\frac{\mu}{|z_1|^2}z_1$. La réciproque est immédiate. Autrement dit, $z_1$ et $z_2$ ont le **même argument**.
+**2. a.** Récurrence sur $n$, avec 1. b.
+**b.** Si $z_k=\lambda_kz_1$ avec $\lambda_k\ge 0$, les deux membres valent $|z_1|\sum\lambda_k$. Réciproquement, supposons l’égalité. Pour chaque $k\ge 2$ :
+$\displaystyle\left|\sum z_i\right|\le|z_1+z_k|+\sum_{i\neq 1,k}|z_i|\le\sum|z_i|$
+Les deux extrêmes sont égaux, donc $|z_1+z_k|=|z_1|+|z_k|$, et 1. c donne $z_k=\lambda_kz_1$. Tous les $z_k$ ont le même argument.
+= Problème 1, partie B
+**1.** Les racines $n$-ièmes de l’unité, $z_k=e^{2ik\pi/n}$ : leur somme est nulle, car $n\ge 2$.
+**2. a.** $\overline{u_k}\,z_k=\frac{|z_k|^2}{|z_k|}=|z_k|$ et $\sum\overline{u_k}=\overline{\sum u_k}=0$ :
+$\sum\overline{u_k}(z-z_k)=z\times 0-\sum|z_k|$
+**b.** $|\overline{u_k}|=1$ : $\sum|z_k|=\left|\sum\overline{u_k}(z-z_k)\right|\le\sum|z-z_k|$
+**c.** On pose $w_k=\overline{u_k}(z-z_k)$. Si les $w_k$ sont tous des réels négatifs, l’égalité est claire. Réciproquement, s’il y a égalité, d’après A 2. b les $w_k$ non nuls ont tous le même argument, qui est celui de leur somme $-\sum|z_k|<0$. Ce sont donc des réels négatifs. (Au plus un $w_k$ est nul, car les $z_k$ sont distincts.)
+**d.** Si $z=0$, $w_k=-|z_k|$ : égalité. Réciproquement, s’il y a égalité, $\overline{u_k}z=w_k+|z_k|$ est réel, donc $z=r_ku_k$ avec $r_k$ réel. Si $z\neq 0$, tous les points $A_k$ seraient sur la droite $(OM)$ : c’est contraire à (iii). Donc $z=0$.
+**e.** $\sum MA_k\ge\sum OA_k$, avec égalité seulement en $O$ : le minimum est atteint au seul point $M=\mathbf{O}$.
+= Problème 1, partie C
+**1.** Le triangle est direct, d’après les mesures données.
+svg:<svg viewBox="0 0 362 370" xmlns="http://www.w3.org/2000/svg" style="max-width:362px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M168.6 90.6L114.0 199.8L282.0 199.8Z" fill="none" stroke="#1b5fc1" stroke-width="2"/><path d="M114.0 199.8L198.0 345.3L282.0 199.8" fill="none" stroke="#999" stroke-width="2"/><path d="M282.0 199.8L319.9 47.0L168.6 90.6" fill="none" stroke="#999" stroke-width="2"/><path d="M168.6 90.6L46.7 97.9L114.0 199.8" fill="none" stroke="#999" stroke-width="2"/><path d="M168.6 90.6L198.0 345.3" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M114.0 199.8L319.9 47.0" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M282.0 199.8L46.7 97.9" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="169" cy="91" r="3.6" fill="#1b5fc1"/><text x="165" y="82" fill="#1b5fc1">A</text><circle cx="114" cy="200" r="3.6" fill="#1b5fc1"/><text x="102" y="216" fill="#1b5fc1">B</text><circle cx="282" cy="200" r="3.6" fill="#1b5fc1"/><text x="290" y="214" fill="#1b5fc1">C</text><circle cx="198" cy="345" r="3.6" fill="#1b5fc1"/><text x="205" y="338" fill="#1b5fc1">A’</text><circle cx="320" cy="47" r="3.6" fill="#1b5fc1"/><text x="327" y="40" fill="#1b5fc1">B’</text><circle cx="47" cy="98" r="3.6" fill="#1b5fc1"/><text x="41" y="89" fill="#1b5fc1">C’</text><circle cx="176" cy="154" r="3.6" fill="#1e8449"/><text x="186" y="148" fill="#1e8449">Ω</text></svg>
+**2.** La rotation de centre $A$ et d’angle $\frac{\pi}{3}$ envoie $C$ sur $B'$ et $C'$ sur $B$ :
+$b'=a+e^{i\pi/3}(c-a)$ et $b=a+e^{i\pi/3}(c'-a)$
+**3.** Par différence, $b'-b=e^{i\pi/3}(c-c')$ : le quotient a pour module **1** et pour argument $\frac{\pi}{3}$.
+**4.** $(\overrightarrow{C'C},\overrightarrow{BB'})=\frac{\pi}{3}$. $\Omega$ est sur les segments $[BB']$ et $[CC']$ : $\overrightarrow{\Omega B}$ est de sens contraire à $\overrightarrow{BB'}$, et $\overrightarrow{\Omega C}$ de même sens que $\overrightarrow{C'C}$. Donc $(\overrightarrow{\Omega B},\overrightarrow{\Omega C})=\pi-\frac{\pi}{3}=\frac{2\pi}{3}$. Par permutation, les trois angles valent $\mathbf{\frac{2\pi}{3}}$.
+**5.** Si $e^{i\theta}$ est l’affixe du premier vecteur unitaire, les autres sont $je^{i\theta}$ et $j^2e^{i\theta}$ : la somme est $e^{i\theta}(1+j+j^2)=0$.
+**6.** On prend $\Omega$ pour origine. $A$, $B$, $C$ sont distincts, différents de $\Omega$ et non alignés, et la question 5 donne (iv). D’après la partie B, $MA+MB+MC$ est minimale au seul point $\mathbf{\Omega}$, le point de Fermat.
+= Problème 2, partie A
+**1.** $A\cup B$ est la réunion disjointe de $A$ et de $B\setminus A$ ; $B$ est celle de $A\cap B$ et de $B\setminus A$. Donc $|A\cup B|=|A|+|B|-|A\cap B|$.
+**2.** On applique 1 à $(A\cup B)$ et $C$, avec $(A\cup B)\cap C=(A\cap C)\cup(B\cap C)$ :
+$|A\cup B\cup C|=|A|+|B|+|C|-|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|$
+= Problème 2, partie B, questions 1 à 3
+**1.** Récurrence forte. 2 est premier. Si la propriété est vraie jusqu’à $n$, soit $n+1$ est premier, soit $n+1=dq$ avec $2\le d\le n$ : $d$ a un facteur premier, qui divise $n+1$.
+**2.** Si $p\le n$, $p$ divise $n!$ ; comme $p$ divise $n!+1$, il diviserait 1 : impossible. Donc $p>n$. Il y a ainsi un nombre premier plus grand que tout entier donné : $\mathscr{P}$ est **infini**.
+**3. a.** $n=1$ : $F_0=3=F_1-2$. Si c’est vrai au rang $n$ :
+$\displaystyle\prod_{k=0}^{n}F_k=(F_n-2)F_n=(2^{2^n}-1)(2^{2^n}+1)=2^{2^{n+1}}-1=F_{n+1}-2$
+**b.** Un diviseur commun de $F_k$ et $F_n$ ($k<n$) divise $F_n-\prod F_i=2$. Or les nombres de Fermat sont impairs : le pgcd est 1. Chaque $F_n$ a un facteur premier, et ces facteurs sont tous différents : $\mathscr{P}$ est infini.
+= Problème 2, partie B, question 4
+Dans la formule, il faut lire des indices **strictement** croissants : $i_1<i_2<\cdots<i_k$.
+**a.** $r=2$ : $|U_1\cup U_2|=|U_1|+|U_2|-|U_1\cap U_2|$. $r=3$ : c’est la formule de la partie A, question 2.
+**b.** Il y a $n^2$ couples. $a$ et $b$ ne sont pas premiers entre eux si et seulement s’ils ont un facteur premier commun, qui est au plus $n$ : c’est l’un des $p_i$. Ces couples forment $\bigcup U_i$.
+**c.** Si $p$ et $q$ sont premiers entre eux et divisent $m$, alors $m=pm'$ et $q$ divise $pm'$, donc $q$ divise $m'$ (Gauss) : $pq$ divise $m$. La réciproque est évidente. Par récurrence, $a$ est divisible par $p_{i_1},\dots,p_{i_k}$ si et seulement s’il l’est par leur produit. De même pour $b$.
+**d.** De 1 à $n$, il y a $E\left(\frac{n}{d}\right)$ multiples de $d$. Donc $|U_{i_1}\cap\cdots\cap U_{i_k}|=\left(E\left(\frac{n}{p_{i_1}\cdots p_{i_k}}\right)\right)^2$. $P_n=1-\frac{1}{n^2}\left|\bigcup U_i\right|$ ; la formule du crible donne le résultat, car $-(-1)^{k-1}=(-1)^k$.
+Exemple : pour $n=3$, $P_3=1-\frac{1}{9}-\frac{1}{9}=\frac{7}{9}$.
