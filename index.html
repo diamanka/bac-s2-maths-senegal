@@ -20,11 +20,14 @@ a{color:inherit}:focus-visible{outline:2px solid var(--signal);outline-offset:3p
 .wrap{max-width:1120px;margin:0 auto;padding:0 1.1rem}
 h1{font-size:clamp(1.7rem,5vw,2.8rem);line-height:1.15;margin:1.2rem 0 .8rem}h1 em{color:var(--blue)}
 .lede{color:var(--ink-2);max-width:46rem;margin-bottom:1.4rem}
-.ticker{background:var(--blue-2);color:#fff;overflow:hidden;white-space:nowrap;padding:.55rem 0;margin:0 0 1.2rem;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.92rem;position:relative}
+.ticker{background:#1b3a6b;color:#fff;overflow:hidden;white-space:nowrap;padding:.55rem 0;margin:0 0 1.2rem;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.92rem;position:relative}
 .ticker-inner{display:inline-block;animation:ticker 55s linear infinite;padding-left:100%}
 .ticker a{color:#fff;text-decoration:none;margin-right:2.5rem}
 .ticker a:hover{text-decoration:underline}
 .ticker-inner:hover{animation-play-state:paused}
+.ticker:focus-within{overflow-x:auto}
+.ticker:focus-within .ticker-inner{animation:none;padding-left:0;transform:none}
+@media (hover:none),(prefers-reduced-motion:reduce){.ticker{overflow-x:auto}.ticker-inner{animation:none;padding-left:0;transform:none}}
 @keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.2rem 0 2rem}
 .card{display:block;text-decoration:none;background:var(--blue-tint);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:border-color .15s,box-shadow .15s}
