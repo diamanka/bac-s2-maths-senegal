@@ -37,72 +37,72 @@ body::before{content:"";display:block;height:3px;background:linear-gradient(90de
 <header class="hero"><div class="ico">🔭</div><h1>FASTEF 2024 — Physique, niveau master</h1><p>Corrigé rédigé, non officiel · FASTEF</p></header>
 <main>
 <a class="back" href="../">← FASTEF</a> <a class="back" href="../sujets/2024_physique_master.pdf">Voir le sujet (PDF)</a>
-<section class="box"><h2>Exercice 1 : mécanique quantique</h2>
-<p><b>1°) a)</b> Quatre caractéristiques de \(\psi(\vec{r},t)\) :</p>
+<section class="box"><h2>Exercice 1 : mécanique quantique</h2>
+<p><b>1°) a)</b> Quatre caractéristiques de \(\psi(\vec{r},t)\) :</p>
 <ul>
-<li>elle est à valeurs <b>complexes</b> ;</li>
-<li>elle est <b>de carré sommable</b>, et on la normalise : \(\int \lvert\psi(\vec{r},t)\rvert^2 d^3r=1\) ;</li>
-<li>elle est <b>définie partout de façon unique, bornée et continue</b> (sa dérivée aussi, sauf si le potentiel a un saut infini) ;</li>
+<li>elle est à valeurs <b>complexes</b> ;</li>
+<li>elle est <b>de carré sommable</b>, et on la normalise : \(\int \lvert\psi(\vec{r},t)\rvert^2 d^3r=1\) ;</li>
+<li>elle est <b>définie partout de façon unique, bornée et continue</b> (sa dérivée aussi, sauf si le potentiel a un saut infini) ;</li>
 <li>\(\lvert\psi(\vec{r},t)\rvert^2\) est la <b>densité de probabilité</b> de présence de la particule en \(\vec{r}\) à l’instant \(t\).</li>
 </ul>
-<p><b>b)</b> Deux caractéristiques de \(L^2\) :</p>
+<p><b>b)</b> Deux caractéristiques de \(L^2\) :</p>
 <ul>
-<li>c’est un <b>espace vectoriel</b> sur \(\mathbb{C}\) : toute combinaison linéaire d’états est un état (principe de superposition) ;</li>
-<li>il est muni d’un <b>produit scalaire</b> \((\varphi,\psi)=\int\varphi^*(x)\psi(x)dx\) et il est complet : c’est un <b>espace de Hilbert</b>, de dimension infinie.</li>
+<li>c’est un <b>espace vectoriel</b> sur \(\mathbb{C}\) : toute combinaison linéaire d’états est un état (principe de superposition) ;</li>
+<li>il est muni d’un <b>produit scalaire</b> \((\varphi,\psi)=\int\varphi^*(x)\psi(x)dx\) et il est complet : c’est un <b>espace de Hilbert</b>, de dimension infinie.</li>
 </ul>
-<p><b>2°) a)</b> Orthonormalisation : \((u_i,u_j)=\int u_i^*(x)u_j(x)dx=\delta_{ij}\), qui vaut 1 si \(i=j\) et 0 sinon.</p>
-<p><b>b)</b> La base est complète si tout \(\psi\) de \(L^2\) s’écrit d’une seule façon :</p>
+<p><b>2°) a)</b> Orthonormalisation : \((u_i,u_j)=\int u_i^*(x)u_j(x)dx=\delta_{ij}\), qui vaut 1 si \(i=j\) et 0 sinon.</p>
+<p><b>b)</b> La base est complète si tout \(\psi\) de \(L^2\) s’écrit d’une seule façon :</p>
 <p>\(\displaystyle \psi(x)=\sum_i c_i u_i(x)\)</p>
-<p>On multiplie par \(u_j^*(x)\) et on intègre : \((u_j,\psi)=\sum_i c_i\delta_{ji}=c_j\). Le projeté de \(\psi\) sur \(u_i\) est donc</p>
+<p>On multiplie par \(u_j^*(x)\) et on intègre : \((u_j,\psi)=\sum_i c_i\delta_{ji}=c_j\). Le projeté de \(\psi\) sur \(u_i\) est donc</p>
 <p>\(\displaystyle c_i=(u_i,\psi)=\int u_i^*(x)\psi(x)dx\)</p>
-<p><b>c)</b> On remplace \(c_i\) : \(\psi(x)=\int\left[\sum_i u_i(x)u_i^*(x')\right]\psi(x')dx'\) pour tout \(\psi\). D’où la relation de fermeture :</p>
+<p><b>c)</b> On remplace \(c_i\) : \(\psi(x)=\int\left[\sum_i u_i(x)u_i^*(x')\right]\psi(x')dx'\) pour tout \(\psi\). D’où la relation de fermeture :</p>
 <p>\(\displaystyle \sum_i u_i(x)u_i^*(x')=\delta(x-x')\)</p>
 <p><b>d)</b> \((\psi_1,\psi_2)=\int\sum_i a_i^*u_i^*(x)\sum_j b_j u_j(x)dx=\sum_{i,j}a_i^*b_j\delta_{ij}\), donc</p>
 <p>\(\displaystyle (\psi_1,\psi_2)=\sum_i a_i^*b_i\)</p>
-<p><b>3°) a)</b> Pour une base continue, le symbole de Kronecker devient une distribution de Dirac :</p>
+<p><b>3°) a)</b> Pour une base continue, le symbole de Kronecker devient une distribution de Dirac :</p>
 <p>\(\displaystyle \int v_\alpha^*(x)v_{\alpha'}(x)dx=\delta(\alpha-\alpha')\)</p>
-<p><b>b)</b> Tout \(\psi\) de \(L^2\) s’écrit \(\psi(x)=\int c(\alpha)v_\alpha(x)d\alpha\). En projetant :</p>
+<p><b>b)</b> Tout \(\psi\) de \(L^2\) s’écrit \(\psi(x)=\int c(\alpha)v_\alpha(x)d\alpha\). En projetant :</p>
 <p>\(\displaystyle c(\alpha)=(v_\alpha,\psi)=\int v_\alpha^*(x)\psi(x)dx\)</p>
-<p><b>c)</b> Relation de fermeture :</p>
+<p><b>c)</b> Relation de fermeture :</p>
 <p>\(\displaystyle \int v_\alpha(x)v_\alpha^*(x')d\alpha=\delta(x-x')\)</p>
-<p><b>d)</b> \((\psi_1,\psi_2)=\int\int a^*(\alpha)b(\beta)\left[\int v_\alpha^*(x)v_\beta(x)dx\right]d\alpha\,d\beta\). Le crochet vaut \(\delta(\alpha-\beta)\) :</p>
+<p><b>d)</b> \((\psi_1,\psi_2)=\int\int a^*(\alpha)b(\beta)\left[\int v_\alpha^*(x)v_\beta(x)dx\right]d\alpha\,d\beta\). Le crochet vaut \(\delta(\alpha-\beta)\) :</p>
 <p>\(\displaystyle (\psi_1,\psi_2)=\int a^*(\alpha)b(\alpha)d\alpha\)</p>
 <p><b>e)</b> On utilise \(\int_{-\infty}^{+\infty}e^{iku}du=2\pi\delta(k)\) et \(\delta\left(\frac{y}{\hbar}\right)=\hbar\,\delta(y)\).</p>
-<p>Orthonormalisation : \(\int v_p^*(x)v_{p'}(x)dx=\frac{1}{2\pi\hbar}\int e^{\frac{i(p'-p)x}{\hbar}}dx=\frac{1}{2\pi\hbar} \times 2\pi\hbar\,\delta(p'-p)=\delta(p-p')\).</p>
-<p>Fermeture : \(\int v_p(x)v_p^*(x')dp=\frac{1}{2\pi\hbar}\int e^{\frac{ip(x-x')}{\hbar}}dp=\delta(x-x')\).</p>
+<p>Orthonormalisation : \(\int v_p^*(x)v_{p'}(x)dx=\frac{1}{2\pi\hbar}\int e^{\frac{i(p'-p)x}{\hbar}}dx=\frac{1}{2\pi\hbar} \times 2\pi\hbar\,\delta(p'-p)=\delta(p-p')\).</p>
+<p>Fermeture : \(\int v_p(x)v_p^*(x')dp=\frac{1}{2\pi\hbar}\int e^{\frac{ip(x-x')}{\hbar}}dp=\delta(x-x')\).</p>
 </section>
 <section class="box piege"><h2>Une remarque qui rapporte</h2>
-<p>Les ondes planes \(v_p(x)\) ne sont pas elles-mêmes de carré sommable : elles n’appartiennent pas à \(L^2\) au sens strict. Elles servent quand même de base pour développer les fonctions de \(L^2\) : c’est la transformation de Fourier.</p>
+<p>Les ondes planes \(v_p(x)\) ne sont pas elles-mêmes de carré sommable : elles n’appartiennent pas à \(L^2\) au sens strict. Elles servent quand même de base pour développer les fonctions de \(L^2\) : c’est la transformation de Fourier.</p>
 </section>
-<section class="box"><h2>Exercice 2 : définitions</h2>
-<p><b>1°)</b> Les cinq définitions :</p>
+<section class="box"><h2>Exercice 2 : définitions</h2>
+<p><b>1°)</b> Les cinq définitions :</p>
 <ul>
-<li><b>Fluide</b> : milieu continu et déformable, sans forme propre, qui peut s’écouler (liquide ou gaz).</li>
-<li><b>Fluide réel</b> : fluide qui a une viscosité ; il y a des frottements internes pendant l’écoulement.</li>
-<li><b>Fluide parfait</b> : modèle sans viscosité ; l’écoulement se fait sans frottement.</li>
-<li><b>Fluide compressible</b> : sa masse volumique change nettement avec la pression (les gaz).</li>
-<li><b>Viscosité</b> : résistance du fluide à l’écoulement, due aux frottements entre couches voisines. La viscosité dynamique s’exprime en Pa·s.</li>
+<li><b>Fluide</b> : milieu continu et déformable, sans forme propre, qui peut s’écouler (liquide ou gaz).</li>
+<li><b>Fluide réel</b> : fluide qui a une viscosité ; il y a des frottements internes pendant l’écoulement.</li>
+<li><b>Fluide parfait</b> : modèle sans viscosité ; l’écoulement se fait sans frottement.</li>
+<li><b>Fluide compressible</b> : sa masse volumique change nettement avec la pression (les gaz).</li>
+<li><b>Viscosité</b> : résistance du fluide à l’écoulement, due aux frottements entre couches voisines. La viscosité dynamique s’exprime en Pa·s.</li>
 </ul>
 </section>
-<section class="box"><h2>Exercice 2 : la vidange du réservoir</h2>
-<p><b>2°) a)</b> Débit massique : masse qui traverse une section par unité de temps. En régime permanent, il se conserve : \(q_m=\rho S_AV_A=\rho S_BV_B\), en kg/s.</p>
-<p><b>b)</b> Débit volumique : volume qui traverse une section par unité de temps : \(q_v=S_AV_A=S_BV_B\), en m³/s.</p>
+<section class="box"><h2>Exercice 2 : la vidange du réservoir</h2>
+<p><b>2°) a)</b> Débit massique : masse qui traverse une section par unité de temps. En régime permanent, il se conserve : \(q_m=\rho S_AV_A=\rho S_BV_B\), en kg/s.</p>
+<p><b>b)</b> Débit volumique : volume qui traverse une section par unité de temps : \(q_v=S_AV_A=S_BV_B\), en m³/s.</p>
 <p><b>c)</b> \(q_m=\rho\,q_v\).</p>
 <p><b>d)</b> La première formule est l’<b>équation de continuité</b> (conservation du débit). La seconde est le <b>théorème de Bernoulli</b> (conservation de l’énergie).</p>
-<p>La troisième est le <b>théorème d’Euler</b> (quantité de mouvement) : \(\sum\vec{F}_{ext}=q_m(\vec{V}_B-\vec{V}_A)\), pour le fluide compris entre les sections A et B.</p>
-<p><b>e)</b> Orifice fermé, fluide au repos : \(P_B=P_{atm}+\rho gH=10^5+817 \times 9{,}8 \times 2{,}5 \approx 1{,}20.10^5\) Pa, soit 1,2 bar.</p>
-<p>\(S_B=\frac{\pi D_B^2}{4}=\frac{\pi \times 0{,}014^2}{4} \approx 1{,}54.10^{-4}\) m². Force du fioul sur le bouchon : \(F_B=P_BS_B \approx 18{,}5\) N, dirigée vers le bas.</p>
-<p>L’air pousse dessous avec 15,4 N : la résultante des forces de pression n’est que d’environ 3,1 N.</p>
-<p><b>f)</b> Orifice ouvert :</p>
+<p>La troisième est le <b>théorème d’Euler</b> (quantité de mouvement) : \(\sum\vec{F}_{ext}=q_m(\vec{V}_B-\vec{V}_A)\), pour le fluide compris entre les sections A et B.</p>
+<p><b>e)</b> Orifice fermé, fluide au repos : \(P_B=P_{atm}+\rho gH=10^5+817 \times 9{,}8 \times 2{,}5 \approx 1{,}20.10^5\) Pa, soit 1,2 bar.</p>
+<p>\(S_B=\frac{\pi D_B^2}{4}=\frac{\pi \times 0{,}014^2}{4} \approx 1{,}54.10^{-4}\) m². Force du fioul sur le bouchon : \(F_B=P_BS_B \approx 18{,}5\) N, dirigée vers le bas.</p>
+<p>L’air pousse dessous avec 15,4 N : la résultante des forces de pression n’est que d’environ 3,1 N.</p>
+<p><b>f)</b> Orifice ouvert :</p>
 <ul>
 <li>\(S_AV_A=S_BV_B\), donc \(V_A=\alpha V_B\).</li>
-<li>Bernoulli avec \(P_A=P_B\) : \(V_B^2-V_A^2=2gH\), donc \(V_B=\sqrt{\frac{2gH}{1-\alpha^2}}\).</li>
+<li>Bernoulli avec \(P_A=P_B\) : \(V_B^2-V_A^2=2gH\), donc \(V_B=\sqrt{\frac{2gH}{1-\alpha^2}}\).</li>
 <li>\(\alpha=\left(\frac{D_B}{D_A}\right)^2=\left(\frac{0{,}014}{2}\right)^2=4{,}9.10^{-5}\).</li>
-<li>\(\alpha^2\) est négligeable devant 1 : \(V_B \approx \sqrt{2gH}=\sqrt{2 \times 9{,}8 \times 2{,}5}=7{,}0\) m/s (formule de Torricelli).</li>
+<li>\(\alpha^2\) est négligeable devant 1 : \(V_B \approx \sqrt{2gH}=\sqrt{2 \times 9{,}8 \times 2{,}5}=7{,}0\) m/s (formule de Torricelli).</li>
 <li>\(q_v=S_BV_B=1{,}54.10^{-4} \times 7{,}0 \approx 1{,}08.10^{-3}\) m³/s, soit <b>1,08 L/s</b>.</li>
-<li>Volume de fioul : \(\frac{\pi D_A^2}{4}H=\pi \times 2{,}5 \approx 7{,}85\) m³. \(T=\frac{7{,}85}{1{,}08.10^{-3}} \approx 7{,}3.10^3\) s, soit environ <b>2 h</b>.</li>
+<li>Volume de fioul : \(\frac{\pi D_A^2}{4}H=\pi \times 2{,}5 \approx 7{,}85\) m³. \(T=\frac{7{,}85}{1{,}08.10^{-3}} \approx 7{,}3.10^3\) s, soit environ <b>2 h</b>.</li>
 </ul>
-<p>En réalité, le débit diminue quand le niveau baisse : la vidange complète dure deux fois plus longtemps, environ 4 h.</p>
+<p>En réalité, le débit diminue quand le niveau baisse : la vidange complète dure deux fois plus longtemps, environ 4 h.</p>
 </section>
 <p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
 </main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
