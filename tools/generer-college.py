@@ -577,7 +577,7 @@ EXTRA_CSS = (MARQUEUR +
              ".tab.t-ann{border-color:#1a7f4b}.tab.t-ann.on{background:#1a7f4b;border-color:#1a7f4b;color:#fff}"
              ".tab.t-fic{border-color:#8a5a00}.tab.t-fic.on{background:#8a5a00;border-color:#8a5a00;color:#fff}"
              ".tab.t-exo{border-color:#7d3c98}.tab.t-exo.on{background:#7d3c98;border-color:#7d3c98;color:#fff}"
-             ".panel[hidden]{display:none}"
+             ".panel[hidden]{display:none}.rev li{margin:.6em 0;line-height:1.5}"
              "h2{font-size:1.4rem;margin:1rem 0 .6rem}"
              ".ann-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 .6rem}"
              ".ann-tabs button{flex:1 1 auto;padding:9px 12px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}"
@@ -685,7 +685,28 @@ def annales_html(slug):
             '<section class="ch ann-section"><div class="ann-grid">' + "".join(carte_annee(s) for s in entrees) + '</div></section></div>')
 
 
-def onglets_sujet(annales):
+def panneaux_revision(slug):
+    """Fiches et exercices du BFEM, produits par tools/generer-fiches-bfem.py."""
+    import json, runpy
+    dossier = pathlib.Path(__file__).resolve().parent / 'fiches-bfem'
+    if not slug or not (dossier / f'{slug}.json').is_file():
+        return None
+    prog = json.loads((dossier / f'{slug}.json').read_text(encoding='utf-8'))
+    faits = {c['n']: c for c in runpy.run_path(str(dossier.parent / 'generer-fiches-bfem.py'))['chapitres'](slug)}
+    if not faits:
+        return None
+    def liste(ancre, texte):
+        r = ''
+        for i, titre in enumerate(prog['programme'], 1):
+            c = faits.get(i)
+            r += (f'<li><a href="../../../{c["href"]}{ancre}"><strong>{titre}</strong></a> · {texte(c)}</li>' if c
+                  else f'<li>{titre} · <span class="ann-note">en préparation</span></li>')
+        return f'<ol class="rev">{r}</ol><p class="ann-note">{prog["source"]}</p>'
+    return ('<h2>Fiches de révision</h2>' + liste('', lambda c: 'leçon, méthode et exemples'),
+            '<h2>Exercices corrigés</h2>' + liste('#entrainement', lambda c: f'{c["exos"]} exercices corrigés'))
+
+
+def onglets_sujet(annales, slug=''):
     onglets = ('<div class="tabs" role="tablist">'
                '<button class="tab t-ann on" role="tab" aria-selected="true" data-t="annales">📄 Annales du BFEM</button>'
                '<button class="tab t-fic" role="tab" aria-selected="false" data-t="fiches">📚 Fiches de révision</button>'
@@ -697,6 +718,10 @@ def onglets_sujet(annales):
         'Les fiches de révision de cette matière arrivent bientôt.</p></section>'
         '<section class="panel" data-p="exercices" hidden><p><strong>En préparation.</strong> '
         'Les exercices corrigés de cette matière arrivent bientôt.</p></section>')
+    if rev := panneaux_revision(slug):
+        panneaux = (f'<section class="panel" data-p="annales">{annales}</section>'
+                    f'<section class="panel" data-p="fiches" hidden>{rev[0]}</section>'
+                    f'<section class="panel" data-p="exercices" hidden>{rev[1]}</section>')
     return onglets + panneaux
 
 
@@ -722,7 +747,7 @@ def matiere_corps(slug, nom):
         if any("non vérifié" in e["note"] or "non officielle" in e["note"] for e in SOURCES.get(slug, [])):
             bas = ('<p class="ann-note"><strong>En-tête non vérifié, source non officielle.</strong> Certains sujets de cette page viennent de copies '
                    'publiées par l’AUF ou de transcriptions (RESAFAD – Sénégal, sunudaara.com). La note de chaque sujet indique sa source.</p>')
-        corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug)) + bas + '</main>')
+        corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug), slug) + bas + '</main>')
     return ('<link rel="stylesheet" href="../../../annales-ui.css?v=1"><script defer src="../../../annales-ui.js?v=1"></script>'
             + entete_m + corps + SCRIPT)
 
