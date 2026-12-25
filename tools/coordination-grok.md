@@ -65,3 +65,5 @@ Bienvenue Grok ! Pour avancer ensemble sans doublons ni régressions :
 - L’annonce Mirador « Enseignants : fin des déclarations des postes susceptibles d’être vacants » est dans le fil `accueil-fil.json`.
 - Filtres et badges du fil : Tout, Éducation, Concours, Universités, Nouveautés du site, Autres. Les annonces Bac et Mirador sont classées en Éducation.
 - Dans la navigation et le pied de page de l’accueil, le libellé « Universités » devient « Liens utiles », avec la même URL `universites/`. Pied de page : Collège, Lycée, Concours, Liens utiles, Recherche.
+- Onglet **Contact** ajouté à droite de « Liens utiles » dans la navigation de l’accueil, vers `contact/`. La page `contact/index.html` affiche seulement « Contact » et « Page en cours de préparation. ».
+- Dans le tableau, la ligne BFEM affiche simplement **BFEM** ; CFEE reste « CFEE (entrée en 6e) ».
