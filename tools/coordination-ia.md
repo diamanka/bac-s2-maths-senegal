@@ -2731,6 +2731,10 @@ Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://f
 ### Huitième vague (25/12/2026, Claude) : CFEE et entrée en sixième
 - Nouvelle page `concours/cfee/`  : 76 sujets, 1992 à 2012 (calcul, questions de cours, rédaction, dictée). Source : archive publique de `cm2.examen.sn`, mise en page RESAFAD. Calcul 1994 écarté : identique à 1993. À valider par Ousmane (niveau primaire, hors collège et lycée).
 
+### Site à ne pas exploiter : edux.sn (25/12/2026, Claude)
+- Ses conditions d’utilisation (20/12/2026) interdisent la collecte par une IA ou un robot et la republication des documents. Aucun document repris. À respecter par toutes les IA du projet ; seule voie possible : un accord écrit d’EDUX demandé par Ousmane.
+- Scribd 899751243 : maths terminale 2025 du Concours général, déjà transcrit.
+
 ### Septième vague (25/12/2026, Claude) : Concours général sénégalais
 - Nouvelle page `concours/concours-general/` : 211 sujets officiels et 7 transcriptions, première et terminale, 2004 à 2010, 2014, 2015 et 2017, toutes matières (langues, latin, grec, comptabilité, électrotechnique, études islamiques comprises). Source : archive publique de `terminales.examen.sn/tele/cg/`.
 - Dont 7 transcriptions : maths première 2022 et 2024, maths terminale 2025 et 2026 (2026 incomplète : introduction du problème 2 absente), histoire terminale 2021, histoire première 2014, anglais première 2025 (page 5 absente).
