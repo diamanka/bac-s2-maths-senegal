@@ -2,8 +2,8 @@
 <html lang="fr"><head><meta charset="utf-8">
 <script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Annales Bac Sénégal — collège, lycée, concours</title>
-<meta name="description" content="Sujets, corrigés et fiches de révision pour les élèves du Sénégal : BFEM, lycée (seconde, première, terminale – BAC) et concours.">
+<title>Annales Bac Sénégal — collège, lycée, concours, universités</title>
+<meta name="description" content="Sujets, corrigés, fiches, concours et liens vers les universités du Sénégal. Actualités utiles pour l’école sénégalaise.">
 <link rel="canonical" href="https://diamanka.github.io/bac-s2-maths-senegal/">
 <link rel="manifest" href="manifest.json"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal">
@@ -18,16 +18,19 @@
 body{font-family:"Spectral",Georgia,serif;font-size:17px;line-height:1.65;color:var(--ink);background:var(--paper);background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);background-size:24px 24px;min-height:100dvh}
 a{color:inherit}:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 1.1rem}
-h1{font-size:clamp(1.7rem,5vw,2.8rem);line-height:1.15;margin:2rem 0 .8rem}h1 em{color:var(--blue)}
-.lede{color:var(--ink-2);max-width:46rem;margin-bottom:1.6rem}
+h1{font-size:clamp(1.7rem,5vw,2.8rem);line-height:1.15;margin:1.2rem 0 .8rem}h1 em{color:var(--blue)}
+.lede{color:var(--ink-2);max-width:46rem;margin-bottom:1.4rem}
+.ticker{background:var(--blue-2);color:#fff;overflow:hidden;white-space:nowrap;padding:.55rem 0;margin:0 0 1.2rem;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.92rem;position:relative}
+.ticker-inner{display:inline-block;animation:ticker 55s linear infinite;padding-left:100%}
+.ticker a{color:#fff;text-decoration:none;margin-right:2.5rem}
+.ticker a:hover{text-decoration:underline}
+.ticker-inner:hover{animation-play-state:paused}
+@keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.2rem 0 2rem}
 .card{display:block;text-decoration:none;background:var(--blue-tint);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:border-color .15s,box-shadow .15s}
 .card:hover{border-color:var(--blue);box-shadow:0 4px 14px rgba(27,95,196,.12)}
 .card b{display:block;font-size:1.2rem;margin-bottom:.25rem}
 .card small{color:var(--ink-2);font-size:.92rem;line-height:1.45}
-.card.on{background:var(--accent);color:#16212e}
-.card.on small{color:#3a3a1a}
-.card.on:hover{border-color:#c9b800}
 .links-row{display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;margin:0 0 2rem;font-size:.95rem}
 .links-row a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
 .links-row a:hover{color:var(--blue-2)}
@@ -38,16 +41,28 @@ footer a:hover{text-decoration:underline}
 footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5rem}
 </style></head><body>
 <nav class="lvl" aria-label="Niveaux"><ul><li><a class="l" href="index.html" aria-current="page">Accueil</a></li><li class="has"><a class="l" href="college/">Collège</a><div class="sub"><a href="college/bfem/">Troisième – BFEM</a></div></li><li class="has"><a class="l" href="lycee/">Lycée</a><div class="sub"><a href="lycee/seconde/">Seconde</a><a href="lycee/premiere/">Première</a><a href="bac.html">Terminale – BAC</a></div></li><li class="has"><a class="l" href="concours/">Concours</a><div class="sub"><a href="concours/crem/">CREM</a><a href="concours/concours-general/">Concours général</a><a href="concours/cfee/">CFEE, entrée en 6e</a><a href="concours/fastef/">FASTEF</a><a href="concours/sante/">Santé</a><a href="concours/douanes/">Douanes</a><a href="concours/police/">Police</a><a href="concours/gendarmerie/">Gendarmerie</a><a href="concours/armee/">Armée</a><a href="concours/ecoles-militaires/">Écoles militaires (6e)</a><a href="concours/ensa/">ENSA Thiès</a><a href="concours/esp/">ESP Dakar</a><a href="concours/cnft/">Eaux et forêts (CNFT)</a><a href="concours/lsed/">Lycée de Diourbel</a><a href="concours/ept/">EPT Thiès</a><a href="concours/esea/">ESEA (ex-ENEA)</a><a href="concours/esmt/">ESMT Dakar</a><a href="concours/ipsl/">IPSL Saint-Louis</a><a href="concours/ena/">ENA</a><a href="concours/greffe/">Greffe et magistrature</a><a href="concours/liens-externes/">Liens externes</a></div></li></ul></nav>
+
+<div class="ticker" aria-label="Actualités de l’école sénégalaise">
+  <div class="ticker-inner">
+    <a href="https://www.education.sn/" target="_blank" rel="noopener">Vacances de Noël : du 23 décembre 2026 à 12 h au 4 janvier 2027 à 8 h (écoles et universités) · Ministère de l’Éducation nationale</a>
+    <a href="https://www.education.sn/" target="_blank" rel="noopener">Mirador : déclarations des postes susceptibles d’être vacants ouvertes jusqu’au 21 janvier 2027</a>
+    <a href="https://www.ucad.sn/" target="_blank" rel="noopener">UCAD : pause pédagogique du 23 décembre au 4 janvier · Site officiel</a>
+    <a href="https://mesrisenegal.sn/" target="_blank" rel="noopener">Enseignement supérieur : 1 000 lits livrés à l’UASZ de Ziguinchor</a>
+    <a href="universites/">Liens vers toutes les universités publiques du Sénégal →</a>
+    <a href="https://www.education.sn/" target="_blank" rel="noopener">Concours et recrutements : consulter le site du Ministère et Mirador</a>
+  </div>
+</div>
+
 <main class="wrap">
-<h1>Réviser et s’entraîner, <em>du collège aux concours.</em></h1>
-<p class="lede">Sujets officiels, corrigés, fiches de révision et exercices pour les élèves du Sénégal. Choisissez votre niveau ci-dessous ou dans le menu.</p>
+<h1>Réviser et s’entraîner, <em>du collège à l’université.</em></h1>
+<p class="lede">Sujets officiels, corrigés, fiches de révision, exercices, concours et liens vers les universités du Sénégal. Actualités utiles pour toute la communauté éducative.</p>
 
 <div class="cards">
   <a class="card" href="college/">
     <b>Collège</b>
     <small>Troisième – BFEM : matières, sujets publics et liens externes. Classes 6<sup>e</sup>–4<sup>e</sup> à venir.</small>
   </a>
-  <a class="card on" href="bac.html">
+  <a class="card" href="bac.html">
     <b>Lycée · Bac</b>
     <small>30 ans d’épreuves (1997–2026), 13 séries, corrigés, fiches et exercices. Toutes séries.</small>
   </a>
@@ -55,14 +70,20 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
     <b>Concours</b>
     <small>CREM, FASTEF, ESP, ENSA, Armée, Police, CFEE… Sujets publics rassemblés.</small>
   </a>
+  <a class="card" href="universites/">
+    <b>Universités</b>
+    <small>Liens officiels vers les universités publiques (UCAD, UGB, UASZ, UADB…) et écoles de formation.</small>
+  </a>
 </div>
 
 <p class="links-row">
   <a href="recherche/">Recherche (fiches, exercices, corrigés)</a>
   <a href="college/bfem/liens-externes/">Liens externes BFEM →</a>
+  <a href="https://www.education.sn/" target="_blank" rel="noopener">Ministère de l’Éducation nationale</a>
+  <a href="https://mesrisenegal.sn/" target="_blank" rel="noopener">MESRI (Enseignement supérieur)</a>
 </p>
 
-<p class="soon">Les classes de sixième, cinquième et quatrième arriveront progressivement. Le Bac (toutes séries) et les concours sont déjà disponibles.</p>
+<p class="soon">Les classes de sixième, cinquième et quatrième arriveront progressivement. Le Bac (toutes séries), les concours et les liens universités sont disponibles.</p>
 </main>
 <footer>
   <div class="wrap">
@@ -71,6 +92,7 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
       <a href="bac.html">Bac</a>
       <a href="college/">Collège</a>
       <a href="concours/">Concours</a>
+      <a href="universites/">Universités</a>
       <a href="recherche/">Recherche</a>
     </div>
   </div>
