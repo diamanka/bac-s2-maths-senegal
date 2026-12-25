@@ -860,6 +860,42 @@ def main():
             if not any(x.get('href') == d['href'] for x in e.setdefault('documents',[])):
                 e['documents'].append(dict(d))
 
+    # Portugais LV1 normal 2012 : les trois pages d'une copie web de l'Office
+    # (archive SenCampus) sont attestées. Deux pages d'énoncé et page de
+    # correction séparées sans modification du rendu ; le corrigé rédigé
+    # garde les modèles de rédaction et les corrections d'accord.
+    pt2012_fichiers={
+        'documents-externes/portugais-lv1-2012-g1-sujet.pdf':'0be83000b8c5dc283c6dd3ec4f09e7a3ff7173f54e75f4d2055c785f2735920a',
+        'documents-externes/portugais-lv1-2012-g1-bareme.pdf':'7e4bb6a4dfea6a6bb6bfca90eb831ff08135fa8e3f9c17742bc1a3bf88c30c43',
+        'documents-externes/portugais-lv1-2012-g1-archive-sujet-corrige.pdf':'c0cbb49c87d311fab9a8eafa400fbf34518b791a2c0a21be85456a44b301b845',
+    }
+    for p,sha in pt2012_fichiers.items():
+        assert hashlib.sha256(Path(p).read_bytes()).hexdigest()==sha,p
+    pt2012_sujet='documents-externes/portugais-lv1-2012-g1-sujet.pdf'
+    pt2012_corrige='corrections/portugais-l-2012-g1-lv1-redige.html'
+    assert Path(pt2012_corrige).is_file()
+    for serie in ('l1','l2'):
+        entries=records[serie,'portugais']
+        found=[e for e in entries if e.get('y')==2012 and e.get('g')==1 and (
+            re.sub(r'[^A-Z0-9]','',str(e.get('code') or '').upper())=='12G10A01' or e.get('s')==pt2012_sujet)]
+        assert len(found)<=1,(serie,found)
+        if found:
+            e=found[0]
+            assert e.get('s')==pt2012_sujet,(serie,e)
+        else:
+            e=dict(y=2012,g=1,s=pt2012_sujet,code='12 G 10 A 01',cl=pt2012_corrige,
+                   series_note='LV1 · Source web archivée vérifiée · Série L’1, L2, L1a, L1b')
+            entries.append(e)
+        if not e.get('c') and not e.get('cl'):
+            e['cl']=pt2012_corrige
+        for doc in (
+            dict(href='documents-externes/portugais-lv1-2012-g1-bareme.pdf',label='Barème de l’Office du Bac (PDF, copie web archivée ; expression libre)'),
+            dict(href='documents-externes/portugais-lv1-2012-g1-archive-sujet-corrige.pdf',label='Archive d’origine intégrale (PDF, sujet 2 pages + barème 1 page)'),
+        ):
+            if not any(d.get('href')==doc['href'] for d in e.setdefault('documents',[])):
+                e['documents'].append(doc)
+        entries.sort(key=lambda e:(-e['y'],e['g']))
+
     # Portugais LV2 2015 deuxième groupe : en-tête et deux pages d'une copie web recoupée.
     # Le PDF original n'est pas disponible ; ne pas fermer les lacunes du premier groupe.
     pt2015_doc=dict(href='portugais/l1/2015_g2_lv2_source-web.html', label='LV2 · Source web recoupée et entraînement corrigé (PDF original à retrouver)')
