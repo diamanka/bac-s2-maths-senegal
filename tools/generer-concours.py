@@ -1,4 +1,4 @@
-"""Génère concours/crem/ et concours/fastef/ : sujets publics rangés par matière.
+"""Génère les pages concours/<nom>/, concours/liens-externes/ et les cartes de concours/index.html.
 
 Lancer depuis la racine du dépôt : python3 tools/generer-concours.py
 Ajouter un sujet = déposer le PDF dans concours/<nom>/sujets/ et une ligne ci-dessous.
@@ -7,6 +7,13 @@ import re
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent / "concours"
+TR = "Transcription non officielle : sujet ressaisi d’après une copie consultable en ligne. "
+T_CREM = TR + "Tampon du ministère de l’Éducation nationale visible sur la copie. Le texte suivi de questions n’est pas repris."
+T_SANTE = TR + "En-tête du ministère de la Santé visible sur la photo."
+T_DOUANE = TR + "En-tête non vérifié : le recueil lu est retapé, la copie d’origine n’a pas été vue. Les dictées ne sont pas reprises."
+ENSA = "En-tête de l’Université de Thiès et de l’ENSA visible. Document public de concoursensa.com."
+EMP = "En-tête « Concours d’entrée en 6e aux écoles militaires préparatoires » visible. Photo publiée par concoursn.com."
+BTS = "En-tête et tampon de la Direction des examens (ministère de la Formation professionnelle) visibles. Photos publiées par samabac.sn."
 UCAD = "En-tête de l’UCAD et de la FASTEF visible sur la copie. Photo publiée par samabac.sn."
 CONCOURS = {
     "crem": ("CREM", "Concours de recrutement d’élèves-maîtres · sujets publics", [
@@ -17,6 +24,17 @@ CONCOURS = {
         ("Admission 2024", [
             ("2024", "Anglais", "2024_anglais.pdf", "En-tête officiel et tampon du ministère visibles sur la copie. Le bas de la page 2 est peu net. Photos publiées par samabac.sn."),
             ("2024", "Option français", "2024_cce_francais.pdf", "Contrôle de connaissances à enseigner : texte suivi de questions, mathématiques, sciences. Tampon du ministère visible. La photo de la page 2 est coupée à droite et porte une réponse manuscrite d’un candidat. Photos publiées par samabac.sn."),
+        ]),
+        ("Contrôle de connaissances : mathématiques et sciences", [
+            ("2021", "Maths, histoire, géographie, IST", "2021_cce.pdf", T_CREM),
+            ("2020 ?", "Maths, histoire, géographie, IST", "2020_cce.pdf", TR + "En-tête non vérifié : l’année n’est pas écrite sur la page lue, 2020 est une déduction."),
+            ("2019", "Maths, IST, géographie, histoire", "2019_cce.pdf", T_CREM),
+            ("2018", "Session 2017 – 2018", "2018_cce.pdf", T_CREM),
+            ("2017", "Session 2016 – 2017", "2017_cce.pdf", T_CREM),
+            ("2016", "Session 2015 – 2016", "2016_cce.pdf", TR + "En-tête non vérifié."),
+        ]),
+        ("Dissertations de culture générale", [
+            ("2017–2022", "Cinq sessions réunies", "dissertations_2017_2022.pdf", TR + "Tampon du ministère de l’Éducation nationale visible sur les copies."),
         ])],
         "Depuis 2026, la présélection a changé de format : ces sujets sont ceux des sessions précédentes."),
     "fastef": ("FASTEF", "Concours d’entrée à la FASTEF (UCAD, Dakar) · sujets publics", [
@@ -27,7 +45,56 @@ CONCOURS = {
         ("Physique", [("2024", "Niveau licence", "2024_physique_licence.pdf", UCAD), ("2024", "Niveau master", "2024_physique_master.pdf", UCAD)]),
         ("Chimie", [("2024", "Niveau licence", "2024_chimie_licence.pdf", UCAD), ("2024", "Niveau master", "2024_chimie_master.pdf", UCAD)]),
     ], ""),
+    "sante": ("Santé : infirmier et sage-femme", "Concours d’entrée à l’École nationale de Développement sanitaire et social (ENDSS) et dans les Centres régionaux de Formation en Santé", [
+        ("Infirmier d’État", [
+            ("2016", "Mathématiques", "2016_infirmier_maths.pdf", T_SANTE),
+            ("2016", "SVT", "2016_infirmier_svt.pdf", T_SANTE + " Schémas redessinés et simplifiés."),
+            ("2015 ?", "Mathématiques", "2015_infirmier_maths.pdf", T_SANTE + " Le dernier chiffre de l’année est coupé sur la photo."),
+            ("2014", "SVT", "2014_infirmier_svt.pdf", T_SANTE + " Tracés redessinés."),
+        ]),
+        ("Sage-femme d’État", [
+            ("2015", "SVT", "2015_sage_femme_svt.pdf", T_SANTE + " Graphique redessiné."),
+            ("2015", "Dissertation", "2015_sage_femme_dissertation.pdf", T_SANTE),
+            ("2014", "Mathématiques", "2014_sage_femme_maths.pdf", T_SANTE),
+            ("2014", "Dissertation", "2014_sage_femme_dissertation.pdf", T_SANTE),
+        ])], ""),
+    "douanes": ("Douanes", "Concours des agents brevetés et des agents de constatation des Douanes", [
+        ("Concours direct et professionnel", [
+            ("2002", "Géographie, français, service pratique, procès-verbal", "2002.pdf", T_DOUANE),
+            ("2001", "Géographie, français, maths, contentieux, procès-verbal", "2001.pdf", T_DOUANE),
+            ("Sans date", "Rédaction et géographie", "sans_date_agents_constatation.pdf", T_DOUANE),
+        ])], "Ces sujets sont anciens : le format du concours a pu changer depuis."),
+    "gendarmerie": ("Gendarmerie", "Concours direct de l’école des sous-officiers de la Gendarmerie nationale (ESOGN)", [
+        ("Mathématiques", [("2026", "Concours direct ESOGN", "2026_esogn_maths.pdf", TR + "En-tête non vérifié : seul le titre du concours est visible.")])], ""),
+    "armee": ("Armée : sous-officiers", "Concours direct de l’École nationale des sous-officiers d’active (ENSOA, Kaolack)", [
+        ("40e promotion", [
+            ("2020", "Mathématiques", "2020_ensoa_maths.pdf", TR + "En-tête non visible sur la photo de cette épreuve."),
+            ("2020", "Français, histoire et géographie", "2020_ensoa_francais_hg.pdf", TR + "En-tête de l’État-major général des armées visible sur la photo."),
+        ])], ""),
+    "ecoles-militaires": ("Écoles militaires préparatoires", "Concours d’entrée en 6e aux écoles militaires préparatoires", [
+        ("Session 2026", [
+            ("2026", "Mathématiques : opérations", "2026_operations.pdf", EMP), ("2026", "Dictée", "2026_dictee.pdf", EMP),
+            ("2026", "Texte suivi de questions", "2026_texte.pdf", EMP),
+        ])], ""),
+    "ensa": ("ENSA Thiès", "Concours d’entrée à l’École nationale supérieure d’Agriculture (Université de Thiès)", [
+        (nom_m, [(a, nom_m, f"{a}_{k}.pdf", ENSA) for a in ("2019", "2018", "2015", "2014", "2013", "2012", "2011")]
+         + ([("2011", "Session de remplacement", "2011_pc_remplacement.pdf", ENSA)] if k == "pc" else []))
+        for k, nom_m in (("maths", "Mathématiques"), ("pc", "Sciences physiques"), ("svt", "SVT"))], ""),
+    "bts": ("BTS", "Concours d’entrée en BTS commerce international, gestion et transit", [
+        ("Session 2024", [
+            ("2024", "Mathématiques", "2024_maths.pdf", BTS), ("2024", "Français", "2024_francais.pdf", BTS),
+            ("2024", "Anglais", "2024_anglais.pdf", BTS + " Quelques mots sont floutés sur les photos."),
+        ])], ""),
+    "greffe": ("Greffe", "Concours direct du Centre de formation judiciaire (CFJ), sous-section greffe", [
+        ("Admissibilité", [("2025", "Dissertation", "2025_dissertation.pdf", TR + "En-tête du ministère de la Justice visible sur la photo.")])], ""),
 }
+# Uniquement les liens que nous n'avons pas pu exploiter (à reprendre par une autre IA ou à la main).
+LIENS_EXTERNES = [
+    ("https://www.ecoledesdouanes.sn/", "École des Douanes", "Sujets de 2018 annoncés sur le site : le téléchargement des fichiers est refusé."),
+    ("https://drive.google.com/drive/folders/1qQMB7kFZOHaDCQjKqlm-X_vLwVm7SKpj", "ESP Dakar", "Dossier Google Drive partagé par samabac.sn (physique), pas encore ouvert."),
+    ("https://fr.scribd.com/document/804221176/", "CREM, admissibilité 2015 à 2022", "Lisible en ligne. Les textes suivis de questions et les dictées restent à voir sur place."),
+    ("https://fr.scribd.com/document/696990710/", "Douanes, concours 2001 et 2002", "Lisible en ligne. Les dictées restent à voir sur place."),
+]
 
 
 def carte(annee, titre, fichier, note):
@@ -36,9 +103,21 @@ def carte(annee, titre, fichier, note):
             f'<p class="ann-note">{note}</p></div></details>')
 
 
-for slug, (nom, sous, groupes, avis) in CONCOURS.items():
+def page(slug, nom):
+    """Page existante, ou nouvelle page copiée de crem/ (titre, description et adresse adaptés)."""
     f = BASE / slug / "index.html"
+    if not f.exists():
+        f.parent.mkdir(exist_ok=True)
+        h = (BASE / "crem/index.html").read_text(encoding="utf-8")
+        h = h.replace("<title>CREM", f"<title>{nom}").replace("concours/crem/index.html\">", f"concours/{slug}/index.html\">", 1)
+        f.write_text(h, encoding="utf-8")
     h = f.read_text(encoding="utf-8")
+    h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m[1] + f"{nom} : sujets de concours du Sénégal.", h, count=1)
+    return f, h
+
+
+for slug, (nom, sous, groupes, avis) in CONCOURS.items():
+    f, h = page(slug, nom)
     corps = '<link rel="stylesheet" href="../../annales-ui.css?v=1"><script defer src="../../annales-ui.js?v=1"></script>'
     corps += f'<h1>{nom}</h1><p>{sous}</p>' + (f'<p class="ann-note">{avis}</p>' if avis else "")
     for titre, sujets in groupes:
@@ -49,4 +128,20 @@ for slug, (nom, sous, groupes, avis) in CONCOURS.items():
     corps += '<p><a href="../../index.html">← Retour à l’accueil</a></p>'
     i, j = h.index('<main class="wrap">'), h.rindex("</main>")
     f.write_text(h[:i] + '<main class="wrap">' + corps + h[j:], encoding="utf-8")
+f, h = page("liens-externes", "Liens externes des concours")
+corps = ('<h1>Liens externes des concours</h1><p class="lede">Des sources repérées dont les sujets n’ont pas pu être déposés sur ce site.</p><div class="cards">'
+         + "".join(f'<a class="card" href="{u}" target="_blank" rel="noopener"><b>{t}</b><small>{d}</small></a>' for u, t, d in LIENS_EXTERNES)
+         + '</div><p><a href="../">← Retour aux concours</a></p>')
+i, j = h.index('<main class="wrap">'), h.rindex("</main>")
+f.write_text(h[:i] + '<main class="wrap">' + corps + h[j:], encoding="utf-8")
+
+f = BASE / "index.html"
+h = f.read_text(encoding="utf-8")
+corps = '<h1>Concours</h1><p class="lede">Sujets de concours du Sénégal rassemblés sur le Web. Chaque sujet indique si son en-tête a été vu ou non.</p><div class="cards">'
+for slug, (nom, sous, groupes, avis) in CONCOURS.items():
+    n = sum(len(g[1]) for g in groupes)
+    corps += f'<a class="card" href="{slug}/"><b>{nom}</b><small>{sous}. {n} document{"s" if n > 1 else ""}.</small></a>'
+corps += '<a class="card" href="liens-externes/"><b>Liens externes</b><small>Sources repérées, sujets à voir sur place.</small></a></div>'
+i, j = h.index('<main class="wrap">'), h.rindex("</main>")
+f.write_text(h[:i] + '<main class="wrap">' + corps + h[j:], encoding="utf-8")
 print("pages concours générées :", len(CONCOURS))
