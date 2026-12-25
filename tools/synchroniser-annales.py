@@ -1623,7 +1623,7 @@ def main():
         promotion = runpy.run_path('tools/pdf_officiels_rapatries.py')
         promotion['appliquer'](records, rapatries)
         retraits = promotion['retirer_transcriptions'](records, rapatries)
-    # Les cinq archives LV2 de russe/italien sont aussi utiles en L’1, où le
+    # Les archives LV2 de russe/italien sont aussi utiles en L’1, où le
     # sujet et la correction rédigée identiques étaient déjà présents. Garder
     # la rédaction principale : le PDF de russe 2019 a un autre code et
     # deux items de grammaire différents.
@@ -1633,6 +1633,11 @@ def main():
         'documents-externes/italien-lv2-2018-g1-corrige-office.pdf',
         'documents-externes/italien-lv2-2019-g1-corrige-office.pdf',
         'documents-externes/italien-lv2-2020-g1-corrige-office.pdf',
+        'documents-externes/russe-l-2017-g1-lv2-corrige-office.pdf',
+        'documents-externes/russe-l-2018-g1-lv2-corrige-office.pdf',
+        'documents-externes/russe-l-2021-g1-lv2-corrige-office.pdf',
+        'documents-externes/italien-l-2017-g1-lv2-corrige-office.pdf',
+        'documents-externes/italien-l-2021-g1-lv2-corrige-office.pdf',
     }
     for r in rapatries:
         if r['pdf'] not in lv2_commun:
@@ -1646,6 +1651,30 @@ def main():
             doc = dict(href=r['pdf'],label=libelle_doc)
             if not any(d.get('href')==doc['href'] for d in e.setdefault('documents',[])):
                 e['documents'].append(doc)
+    # Relier les nouveaux originaux de remplacement aux séries imprimées,
+    # lorsque les parcours correspondants existent déjà (pas de nouvelle matière).
+    # Fiche copiée à l’identique, sans changer l'épreuve ni son corrigé.
+    for src, dst, mat, group, code, name in (
+        ('l2','l1','italien',3,'2020 G 15 A R','italien-lv2-2020-remplacement-g1-sujet.pdf'),
+        ('l2','l1','russe',3,'2020 G 17 A R','russe-lv2-2020-remplacement-g1-sujet.pdf'),
+        ('l1','la','maths',3,'2020 G 22 AR','maths-l-2020-remplacement-g1-sujet.pdf'),
+        ('l1','la','maths',4,'2020 G 22 BR','maths-l-2020-remplacement-g2-sujet.pdf'),
+    ):
+        src_rows=records.get((src,mat),[])
+        dst_rows=records.get((dst,mat))
+        if dst_rows is None:
+            continue
+        path='documents-externes/'+name
+        matches=[e for e in src_rows if (e.get('y'),e.get('g'),e.get('code'),e.get('s'))==(2020,group,code,path)]
+        assert len(matches)==1,(src,mat,name,matches)
+        if not any((e.get('y'),e.get('g'),e.get('code'))==(2020,group,code) or e.get('s')==path for e in dst_rows):
+            dst_rows.append(json.loads(json.dumps(matches[0])))
+            dst_rows.sort(key=lambda e:(-e['y'],e['g']))
+    # PC S2 remplacement 2020 : p. 1 du corrigé imprime le code S1,
+    # les p. 2–5 et les cinq exercices correspondent bien au sujet S2.
+    for e in records.get(('s2','physique'),[]):
+        if (e.get('s'),e.get('c'))==('documents-externes/physique-s2-2020-remplacement-g1-sujet.pdf','documents-externes/physique-s2-2020-remplacement-g1-corrige.pdf'):
+            e['aide']='Corrigé officiel (PDF) · en-tête divergent p. 1 (18 au lieu de 27), contenu S2 concordant'
     assert not retraits.keys() & retraits_anglais.keys()
     for e in (fiche for fiches in records.values() for fiche in fiches):
         assert e.get('s') not in retraits_anglais, e
