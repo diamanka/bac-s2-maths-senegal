@@ -415,7 +415,7 @@
   }
   function statsPct(part, whole) {
     if (!whole) return "—";
-    return (Math.round((1000 * part) / whole) / 10).toFixed(1).replace(".", ",") + " %";
+    return Math.round((100 * part) / whole) + " %";
   }
   function statsSections(doc) {
     return Array.prototype.slice.call(doc.querySelectorAll("section[id]"));
