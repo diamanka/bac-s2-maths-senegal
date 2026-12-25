@@ -1,0 +1,33 @@
+# ESMT 2018 — Physique (INGC) | ⚡
+= I. Courant continu
+**1)** On cherche $V_B-V_A$ (théorème de Millman). $E_1$ pousse vers le haut ; $E_2$ est dirigée vers le bas, donc comptée négativement :
+$\displaystyle V_B-V_A=\frac{\frac{4}{16}-\frac{24}{4}}{\frac{1}{16}+\frac{1}{4}+\frac{1}{6}}=\frac{-5,75}{0,479}=-12\ \text{V}$
+$I=\frac{12}{6}=\mathbf{2}$ A, de **$A$ vers $B$**.
+**2)** **Premier circuit**, en partant de la droite : $2R//2R=R$ ; en série avec $R$ : $2R$ ; en parallèle avec $2R$ : $R$ ; en série avec $R$ : $2R=\mathbf{20}$ Ω.
+**Second circuit**, entre $C$ et $B$, trois branches en parallèle :
+- 12 Ω ;
+- $3//6=2$ Ω, en série avec 10 Ω : 12 Ω ;
+- $9//18=6$ Ω.
+$\frac{1}{12}+\frac{1}{12}+\frac{1}{6}=\frac{1}{3}$ : 3 Ω. Avec les 7 Ω : $R_{AB}=\mathbf{10}$ Ω.
+= II. 1. Valeurs moyenne et efficace
+**Signal 1** : $u^2=4$ à chaque instant, donc $U_{eff}=\sqrt{4}=\mathbf{2}$ V. Sa valeur moyenne est nulle.
+**Signal 2** : l’aire d’un triangle, divisée par la période : $I_{moy}=\frac{\frac{1}{2}\times 2\times 10}{2}=\mathbf{5}$ A.
+= QCM : réponses en un coup d’œil
+|N°|Réponse|N°|Réponse|
+|1|**C**|**6**|**B**|
+|2|**B**|**7**|**A**|
+|3|**B**|**8**|**D**|
+|4|**A**|**9**|**B**|
+|5|**C**|**10**|**D**|
+= QCM : questions 1 à 5
+**1. C.** $i$ est la somme du courant dans $R$ (en phase) et du courant dans $L$ (en retard de 90°).
+**2. B.** $I=\frac{U}{\sqrt{R^2+(L\omega)^2}}$ : si $\omega$ augmente, $I$ diminue.
+**3. B.** $u_R$ et $u_C$ sont en quadrature : $\sqrt{3^2+4^2}=5$ V.
+**4. A.** $u_L$ et $u_C$ sont égales et opposées : c’est la résonance. Il reste $u_R=1$ V.
+**5. C.** Le signal vaut 5 V pendant 1 division sur 5 : $\frac{5\times 1}{5}=1$ V.
+= QCM : questions 6 à 10
+**6. B.** Composante continue 1,5 V ; amplitude 2,8 V, soit 2 V efficaces : $\sqrt{1,5^2+2^2}=2,5$ V.
+**7. A.** À haute fréquence, le condensateur se comporte comme un fil : la sortie est nulle. $f_c=\frac{1}{2\pi RC}\approx 1,6$ kHz.
+**8. D.** La diode reliée au potentiel le plus haut conduit : $D_1$ est passante, $u=200$ V, et $D_2$ est bloquée.
+**9. B.** Les anodes sont reliées : la diode dont la cathode est au potentiel le plus bas conduit. $D_2$ (60 V) est passante ; l’anode est alors à 60 V, et $D_1$ (100 V) est bloquée.
+**10. D.** $u=200-60=140$ V

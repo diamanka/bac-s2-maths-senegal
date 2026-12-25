@@ -1,0 +1,45 @@
+# ESMT 2021 — Mathématiques (INGC) | 📐
+= Exercice 1 : l’avion
+Soit $x$ et $y$ les masses de A et de B, en **tonnes**. Un kilo rapporte 4 et 6 euros, donc une tonne rapporte 4000 et 6000 euros.
+On cherche à rendre maximal $G=4000x+6000y$, avec $x\ge 0$, $y\ge 0$ et :
+- masse : $x+y\le 50$ ;
+- volume : $30x+70y\le 2100$.
+svg:<svg viewBox="0 0 390 265" xmlns="http://www.w3.org/2000/svg" style="max-width:390px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M45.0 240L265.0 240L199.0 180L45.0 120Z" fill="#1b5fc1" fill-opacity=".18"/><path d="M45.0 20V240H375.0" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M45.0 40L265.0 240" stroke="#1b5fc1" stroke-width="2"/><path d="M45.0 120L353.0 240" stroke="#1e8449" stroke-width="2"/><path d="M78.0 106.68L298.0 240" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/><circle cx="199.0" cy="180" r="5" fill="#c0392b"/><text x="207" y="174" fill="#c0392b">(35 ; 15)</text><text x="71" y="56" fill="#1b5fc1">x + y = 50</text><text x="252" y="188" fill="#1e8449">30x + 70y = 2100</text><text x="362" y="256" fill="currentColor">x</text><text x="29" y="32" fill="currentColor">y</text><text x="256" y="256" fill="currentColor">50</text><text x="335" y="256" fill="currentColor">70</text><text x="25" y="124" fill="currentColor">30</text><text x="25" y="44" fill="currentColor">50</text></svg>
+cap: En bleu clair : les choix possibles. Tirets rouges : droite de gain maximal.
+Le maximum est atteint en un sommet de la zone :
+|Sommet|Gain (€)|
+|$(0\,;0)$|0|
+|$(50\,;0)$|200 000|
+|$(0\,;30)$|180 000|
+|$(35\,;15)$|**230 000**|
+Il faut charger **35 000 kg de A** et **15 000 kg de B**, pour un gain de **230 000 euros**. L’avion est alors plein, en masse comme en volume.
+= Exercice 2 : les machines
+**1/** Programme (P) : minimiser $25p_1+30p_2+35p_3$, avec $p_1,p_2,p_3\ge 0$ et :
+- pièce 1 : $3p_1+4p_2+4p_3\ge 10$ ;
+- pièce 2 : $4p_1+6p_2+5p_3\ge 15$.
+**2/** Dual (D) : maximiser $10x+15y$, avec $x,y\ge 0$ et :
+- $M_1$ : $3x+4y\le 25$ ;
+- $M_2$ : $4x+6y\le 30$ ;
+- $M_3$ : $4x+5y\le 35$.
+$x$ et $y$ sont les nombres de pièces 1 et 2 fabriquées.
+**3/** Dans (D), $10x+15y=2,5(4x+6y)\le 2,5\times 30=75$. Cette valeur est atteinte, par exemple pour $x=0$ et $y=5$ : $20\le 25$, $30\le 30$, $25\le 35$. Le maximum vaut donc **75**.
+En ce point, $M_1$ et $M_3$ ne sont pas saturées : par les écarts complémentaires, $p_1=p_3=0$. Puis $6p_2=15$ : $p_2=2,5$.
+On vérifie : $4\times 2,5=10\ge 10$ et $6\times 2,5=15\ge 15$. Coût : $30\times 2,5=75$ €, égal au maximum de (D).
+**Solution** : $p_1=0$, $p_2=\mathbf{2,5}$ €/h, $p_3=0$. Seule $M_2$ limite la production : elle seule a un prix.
+= Exercice 3, question 1.1
+Équilibre : $q_d=q_s$. On note $\eta$ le coefficient de l’offre.
+$\alpha-\beta p=-\gamma+\eta p$, donc :
+$\displaystyle p^*=\frac{\alpha+\gamma}{\beta+\eta}\qquad q^*=\alpha-\beta p^*=\frac{\alpha\eta-\beta\gamma}{\beta+\eta}$
+Cette quantité est positive si $\alpha\eta>\beta\gamma$.
+= Exercice 3, question 1.2
+**Équilibre** : si le prix ne change plus, $p_t=p_{t-1}$, et on retrouve $p^*$. Demande et offre valent alors $q^*$.
+**Évolution** : $\alpha-\beta p_t=-\gamma+\eta p_{t-1}$, donc :
+$\displaystyle p_t=-\frac{\eta}{\beta}\,p_{t-1}+\frac{\alpha+\gamma}{\beta}$
+On retranche $p^*$ : $p_t-p^*=-\frac{\eta}{\beta}(p_{t-1}-p^*)$. C’est une suite géométrique :
+$\displaystyle p_t=p^*+(p_0-p^*)\left(-\frac{\eta}{\beta}\right)^t$
+**Comportement** : le signe change à chaque période, donc le prix **oscille** autour de $p^*$.
+|Cas|Évolution (si $p_0\neq p^*$)|
+|$\eta<\beta$|oscillations de plus en plus petites : le prix **converge** vers $p^*$|
+|$\eta=\beta$|le prix alterne entre $p_0$ et $2p^*-p_0$|
+|$\eta>\beta$|oscillations de plus en plus grandes : le marché est **instable**|
+C’est le modèle dit « de la toile d’araignée ».

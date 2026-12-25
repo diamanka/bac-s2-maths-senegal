@@ -1,0 +1,44 @@
+# ESMT 2019 — Physique (INGC) | ⚡
+= QCM : réponses en un coup d’œil
+|N°|Réponse|N°|Réponse|
+|1|**A, B, C**|**9**|**A, C**|
+|2|**C**|**10**|**A**|
+|3|**C**|**11**|**B**|
+|4|**A**|**12**|**B**|
+|5|**B**|**13**|**B**|
+|6|**C**|**14**|**A**|
+|7|**A**|**15**|**C**|
+|8|**B**|||
+= QCM : questions 1 à 8
+**1. A, B, C.** Toutes les ondes peuvent être diffractées.
+**2. C.** C’est la définition de la diffraction.
+**3. C.** Même fréquence **et** déphasage constant : ondes cohérentes.
+**4. A.** La figure s’étale perpendiculairement au fil.
+**5. B.** $\theta=\frac{\lambda}{a}$
+**6. C.** L’écart est proportionnel à la longueur d’onde.
+**7. A.** Au centre, toutes les couleurs se superposent ; les bords sont irisés.
+**8. B.** Les deux vibrations s’ajoutent.
+= QCM : questions 9 à 15
+**9. A, C.** Un décalage de $(2k+1)\frac{\lambda}{2}$ correspond à l’opposition de phase.
+**10. A.** L’air vibre dans la direction où le son se propage.
+**11. B.** C’est l’**effet Doppler**. La vitesse dépend seulement du milieu.
+**12. B.** Les ondes se resserrent : le son paraît plus aigu.
+**13. B.** Toutes les franges ont la même largeur, $i=\frac{\lambda D}{a}$. Pour la diffraction, la tache centrale serait deux fois plus large.
+**14. A.** Les franges existent partout où les deux faisceaux se croisent.
+**15. C.** Deux lampes différentes ne sont jamais cohérentes, même sur le même générateur.
+= Exercice 1
+$R_1//R_2=\frac{60\times 40}{100}=24$ Ω, en série avec $R$ : $R_{eq}=36+24=\mathbf{60}$ Ω.
+$I=\frac{12}{60}=\mathbf{0,20}$ A
+Pont diviseur de courant : $I_1=0,20\times\frac{40}{100}=\mathbf{0,08}$ A et $I_2=0,20\times\frac{60}{100}=\mathbf{0,12}$ A. Vérification : $0,08+0,12=0,20$ A.
+= Exercice 2 : filtre
+**1)** Diviseur de tension : $\displaystyle\underline{G}=\frac{R}{R+\frac{1}{jC\omega}}=\frac{jRC\omega}{1+jRC\omega}$
+Module : $G=\frac{RC\omega}{\sqrt{1+(RC\omega)^2}}$
+**2)** $G\to 0$ à basse fréquence et $G\to 1$ à haute fréquence : filtre **passe-haut**, du **premier ordre**.
+**3)** $G=\frac{1}{\sqrt{2}}$ pour $RC\omega=1$ : $\displaystyle f_c=\frac{1}{2\pi RC}$
+**4)** $\displaystyle C=\frac{1}{2\pi Rf_c}=\frac{1}{2\pi\times 6800\times 627\cdot10^3}\approx 3,7\cdot10^{-11}$ F, soit **37 pF**.
+À la fréquence de coupure : $U_s=\frac{U_e}{\sqrt{2}}=\frac{2}{\sqrt{2}}\approx\mathbf{1,41}$ V.
+= Exercice 3 : amplificateur opérationnel
+**1)** L’amplificateur est idéal : $V_-=V_+=0$ et aucun courant n’entre par les bornes d’entrée. Le même courant traverse $R_1$ et $R_2$ : $\frac{u_e}{R_1}=-\frac{u_s}{R_2}$.
+$\displaystyle u_s(t)=-\frac{R_2}{R_1}u_e(t)=-2,2\times 8\sin 2000\pi t=-17,6\sin 2000\pi t$ (en volts)
+**2)** C’est un **amplificateur inverseur**, de gain $-2,2$.
+En pratique, avec une alimentation de ±15 V, la sortie serait **écrêtée**, car elle ne peut pas atteindre 17,6 V.

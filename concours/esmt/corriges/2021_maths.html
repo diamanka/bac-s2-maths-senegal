@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESMT 2021 — Mathématiques (INGC) – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>ESMT 2021 — Mathématiques (INGC)</h1><p>Corrigé rédigé, non officiel · ESMT Dakar</p></header>
+<main>
+<a class="back" href="../">← ESMT Dakar</a> <a class="back" href="../sujets/2021_maths.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 : l’avion</h2>
+<p>Soit \(x\) et \(y\) les masses de A et de B, en <b>tonnes</b>. Un kilo rapporte 4 et 6 euros, donc une tonne rapporte 4000 et 6000 euros.</p>
+<p>On cherche à rendre maximal \(G=4000x+6000y\), avec \(x\ge 0\), \(y\ge 0\) et :</p>
+<ul>
+<li>masse : \(x+y\le 50\) ;</li>
+<li>volume : \(30x+70y\le 2100\).</li>
+</ul>
+<div class="fig"><svg viewBox="0 0 390 265" xmlns="http://www.w3.org/2000/svg" style="max-width:390px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M45.0 240L265.0 240L199.0 180L45.0 120Z" fill="#1b5fc1" fill-opacity=".18"/><path d="M45.0 20V240H375.0" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M45.0 40L265.0 240" stroke="#1b5fc1" stroke-width="2"/><path d="M45.0 120L353.0 240" stroke="#1e8449" stroke-width="2"/><path d="M78.0 106.68L298.0 240" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/><circle cx="199.0" cy="180" r="5" fill="#c0392b"/><text x="207" y="174" fill="#c0392b">(35 ; 15)</text><text x="71" y="56" fill="#1b5fc1">x + y = 50</text><text x="252" y="188" fill="#1e8449">30x + 70y = 2100</text><text x="362" y="256" fill="currentColor">x</text><text x="29" y="32" fill="currentColor">y</text><text x="256" y="256" fill="currentColor">50</text><text x="335" y="256" fill="currentColor">70</text><text x="25" y="124" fill="currentColor">30</text><text x="25" y="44" fill="currentColor">50</text></svg>
+<p class="cap">En bleu clair : les choix possibles. Tirets rouges : droite de gain maximal.</p></div>
+<p>Le maximum est atteint en un sommet de la zone :</p>
+<div class="tbl"><table>
+<tr><th>Sommet</th><th>Gain (€)</th></tr>
+<tr><td>\((0\,;0)\)</td><td>0</td></tr>
+<tr><td>\((50\,;0)\)</td><td>200 000</td></tr>
+<tr><td>\((0\,;30)\)</td><td>180 000</td></tr>
+<tr><td>\((35\,;15)\)</td><td><b>230 000</b></td></tr>
+</table></div>
+<p>Il faut charger <b>35 000 kg de A</b> et <b>15 000 kg de B</b>, pour un gain de <b>230 000 euros</b>. L’avion est alors plein, en masse comme en volume.</p>
+</section>
+<section class="box"><h2>Exercice 2 : les machines</h2>
+<p><b>1/</b> Programme (P) : minimiser \(25p_1+30p_2+35p_3\), avec \(p_1,p_2,p_3\ge 0\) et :</p>
+<ul>
+<li>pièce 1 : \(3p_1+4p_2+4p_3\ge 10\) ;</li>
+<li>pièce 2 : \(4p_1+6p_2+5p_3\ge 15\).</li>
+</ul>
+<p><b>2/</b> Dual (D) : maximiser \(10x+15y\), avec \(x,y\ge 0\) et :</p>
+<ul>
+<li>\(M_1\) : \(3x+4y\le 25\) ;</li>
+<li>\(M_2\) : \(4x+6y\le 30\) ;</li>
+<li>\(M_3\) : \(4x+5y\le 35\).</li>
+</ul>
+<p>\(x\) et \(y\) sont les nombres de pièces 1 et 2 fabriquées.</p>
+<p><b>3/</b> Dans (D), \(10x+15y=2{,}5(4x+6y)\le 2{,}5\times 30=75\). Cette valeur est atteinte, par exemple pour \(x=0\) et \(y=5\) : \(20\le 25\), \(30\le 30\), \(25\le 35\). Le maximum vaut donc <b>75</b>.</p>
+<p>En ce point, \(M_1\) et \(M_3\) ne sont pas saturées : par les écarts complémentaires, \(p_1=p_3=0\). Puis \(6p_2=15\) : \(p_2=2{,}5\).</p>
+<p>On vérifie : \(4\times 2{,}5=10\ge 10\) et \(6\times 2{,}5=15\ge 15\). Coût : \(30\times 2{,}5=75\) €, égal au maximum de (D).</p>
+<p><b>Solution</b> : \(p_1=0\), \(p_2=\mathbf{2{,}5}\) €/h, \(p_3=0\). Seule \(M_2\) limite la production : elle seule a un prix.</p>
+</section>
+<section class="box"><h2>Exercice 3, question 1.1</h2>
+<p>Équilibre : \(q_d=q_s\). On note \(\eta\) le coefficient de l’offre.</p>
+<p>\(\alpha-\beta p=-\gamma+\eta p\), donc :</p>
+<p>\(\displaystyle p^*=\frac{\alpha+\gamma}{\beta+\eta}\qquad q^*=\alpha-\beta p^*=\frac{\alpha\eta-\beta\gamma}{\beta+\eta}\)</p>
+<p>Cette quantité est positive si \(\alpha\eta&gt;\beta\gamma\).</p>
+</section>
+<section class="box"><h2>Exercice 3, question 1.2</h2>
+<p><b>Équilibre</b> : si le prix ne change plus, \(p_t=p_{t-1}\), et on retrouve \(p^*\). Demande et offre valent alors \(q^*\).</p>
+<p><b>Évolution</b> : \(\alpha-\beta p_t=-\gamma+\eta p_{t-1}\), donc :</p>
+<p>\(\displaystyle p_t=-\frac{\eta}{\beta}\,p_{t-1}+\frac{\alpha+\gamma}{\beta}\)</p>
+<p>On retranche \(p^*\) : \(p_t-p^*=-\frac{\eta}{\beta}(p_{t-1}-p^*)\). C’est une suite géométrique :</p>
+<p>\(\displaystyle p_t=p^*+(p_0-p^*)\left(-\frac{\eta}{\beta}\right)^t\)</p>
+<p><b>Comportement</b> : le signe change à chaque période, donc le prix <b>oscille</b> autour de \(p^*\).</p>
+<div class="tbl"><table>
+<tr><th>Cas</th><th>Évolution (si \(p_0\neq p^*\))</th></tr>
+<tr><td>\(\eta&lt;\beta\)</td><td>oscillations de plus en plus petites : le prix <b>converge</b> vers \(p^*\)</td></tr>
+<tr><td>\(\eta=\beta\)</td><td>le prix alterne entre \(p_0\) et \(2p^*-p_0\)</td></tr>
+<tr><td>\(\eta&gt;\beta\)</td><td>oscillations de plus en plus grandes : le marché est <b>instable</b></td></tr>
+</table></div>
+<p>C’est le modèle dit « de la toile d’araignée ».</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
