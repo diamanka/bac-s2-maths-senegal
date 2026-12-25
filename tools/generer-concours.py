@@ -548,10 +548,21 @@ CONCOURS = {
             ("2018", "Français : texte et rédaction", "2018_francais.pdf", T_LSED),
         ])], "Ces épreuves suivent le programme de troisième : elles servent aussi pour préparer le BFEM."),
     "ept": ("EPT Thiès", "Concours d’entrée à l’École polytechnique de Thiès", [
+        ("Sessions complètes : mathématiques, physique, français, anglais", [
+            ("2021", "Session du 12 juin", "2021_complet.pdf", "En-tête de l’École polytechnique de Thiès visible. Copie publiée par reseauscolaire.com."),
+            ("2020", "Session du 8 août", "2020_complet.pdf", "En-tête de l’École polytechnique de Thiès visible. Copie publiée par reseauscolaire.com."),
+            ("2019", "Session du 15 juin", "2019_complet.pdf", "En-tête de l’École polytechnique de Thiès visible. Copie publiée par reseauscolaire.com."),
+            ("2018", "Session du 23 juin", "2018_complet.pdf", "En-tête de l’École polytechnique de Thiès visible. Copie publiée par reseauscolaire.com."),
+            ("2017", "Session du 10 juin", "2017_complet.pdf", "En-tête de l’École polytechnique de Thiès visible. Copie publiée par reseauscolaire.com."),
+            ("2016", "Session du 11 juin", "2016_complet.pdf", "En-tête de l’École polytechnique de Thiès visible. Copie publiée par reseauscolaire.com."),
+            ("2014", "Session du 14 juin", "2014_complet.pdf", "En-tête de l’École polytechnique de Thiès visible. Copie publiée par reseauscolaire.com."),
+            ("2012", "Session du 22 septembre", "2012_complet.pdf", "En-tête de l’École polytechnique de Thiès visible. Copie publiée par reseauscolaire.com."),
+            ("2011", "Session du 18 juin", "2011_complet.pdf", "En-tête de l’École polytechnique de Thiès visible. Copie publiée par reseauscolaire.com."),
+            ("2006", "Année 2006-2007, cycle DUT", "2006_complet.pdf", "En-tête de l’École polytechnique de Thiès visible. Copie publiée par reseauscolaire.com."),
+        ]),
         ("Mathématiques", [
             ("2024", "Session du 1<sup>er</sup> juin", "2024_maths.pdf", T_EPT),
             ("2013", "Questionnaire à choix multiples", "2013_maths.pdf", T_SUNU),
-            ("2012", "Questionnaire à choix multiples", "2012_maths.pdf", T_SUNU),
             ("2010", "Questionnaire à choix multiples", "2010_maths.pdf", T_SUNU),
         ]),
         ("Autres épreuves", [
