@@ -292,6 +292,9 @@ for _slug, _a, _g_, _c, _f, _u in [
 ]:
     _ajout(_slug, _a, _g_, _c + "Transcription · " + GR[_g_], "Sujet", _f + "_transcrit.pdf", N_ALLO, _ALLO + _u)
 
+_ajout("anglais", "2022", "1", "Transcription · " + GR["1"], "Sujet", "2022_g1_transcrit.pdf",
+       N_VU + " Le texte à lire n’est pas repris : il se consulte sur la copie d’origine.", "https://www.scribd.com/document/608501065/Bfem-2022-Epreuve-d-Anglais-Lv1-Session-Normale-1er-Groupe-Senegal")
+
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
     ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "8d7df0", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
@@ -478,7 +481,7 @@ def matiere_corps(slug, nom):
 
 LIENS_EXTERNES = [
     ("https://allosujets.com/pays/senegal/bfem", "BFEM 2014 à 2026, 98 sujets en lecture libre (allosujets.com)",
-     "Copies tamponnées, lisibles sans compte mais sans téléchargement. À exploiter : histoire-géographie 2022, 2024, 2025 et 2026, anglais 2022, 2023 et 2026, texte suivi et dictée 2022 à 2026, langues. Non ressaisis ici : ils citent de longs textes d’auteurs."),
+     "Copies tamponnées, lisibles sans compte mais sans téléchargement. À exploiter : histoire-géographie 2022, 2024, 2025 et 2026, anglais 2023 et 2026, texte suivi et dictée 2022 à 2026, langues. Non ressaisis ici : ils citent de longs textes d’auteurs."),
     ("https://www.fatelima.com/concours/bfem", "BFEM 2014 à 2026, sujets retapés (fatelima.com)",
      "Lecture libre. Attention : la « physique-chimie 2026 » est un BFEM blanc, pas le sujet officiel."),
     ("https://www.scribd.com/document/781630915/BFEM-2024-E-ducation-civique", "BFEM 2024, éducation civique (Scribd)",

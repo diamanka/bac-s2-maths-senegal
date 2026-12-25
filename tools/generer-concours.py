@@ -50,6 +50,7 @@ CONCOURS = {
             ("2016", "Mathématiques", "2016_infirmier_maths.pdf", T_SANTE),
             ("2016", "SVT", "2016_infirmier_svt.pdf", T_SANTE + " Schémas redessinés et simplifiés."),
             ("2015 ?", "Mathématiques", "2015_infirmier_maths.pdf", T_SANTE + " Le dernier chiffre de l’année est coupé sur la photo."),
+            ("2015–2016", "Dissertation", "2015_2016_infirmier_dissertation.pdf", T_SANTE + " Le sujet de 2016 est ajouté à la main sur la copie : origine non vérifiée."),
             ("2014", "SVT", "2014_infirmier_svt.pdf", T_SANTE + " Tracés redessinés."),
         ]),
         ("Sage-femme d’État", [
@@ -64,6 +65,10 @@ CONCOURS = {
             ("2001", "Géographie, français, maths, contentieux, procès-verbal", "2001.pdf", T_DOUANE),
             ("Sans date", "Rédaction et géographie", "sans_date_agents_constatation.pdf", T_DOUANE),
         ])], "Ces sujets sont anciens : le format du concours a pu changer depuis."),
+    "police": ("Police", "Concours direct des élèves sous-officiers de la Police nationale", [
+        ("Session 2017", [(
+            "2017", t, f"2017_{f}.pdf", "En-tête du ministère de l’Intérieur et de la Direction générale de la Police nationale, dans une version retapée publiée par fomesoutra.com. Copie d’origine non vue.")
+            for t, f in (("Français", "francais"), ("Histoire-géographie", "histoire_geographie"), ("Droit public", "droit_public"))])], ""),
     "gendarmerie": ("Gendarmerie", "Concours direct de l’école des sous-officiers de la Gendarmerie nationale (ESOGN)", [
         ("Mathématiques", [("2026", "Concours direct ESOGN", "2026_esogn_maths.pdf", TR + "En-tête non vérifié : seul le titre du concours est visible.")])], ""),
     "armee": ("Armée : sous-officiers", "Concours direct de l’École nationale des sous-officiers d’active (ENSOA, Kaolack)", [
@@ -92,6 +97,9 @@ CONCOURS = {
 LIENS_EXTERNES = [
     ("https://www.ecoledesdouanes.sn/", "École des Douanes", "Sujets de 2018 annoncés sur le site : le téléchargement des fichiers est refusé."),
     ("https://drive.google.com/drive/folders/1qQMB7kFZOHaDCQjKqlm-X_vLwVm7SKpj", "ESP Dakar", "Dossier Google Drive partagé par samabac.sn (physique), pas encore ouvert."),
+    ("https://www.passkoncours.ai/nos-concours/endss", "ENDSS, 2011 à 2019", "Dix-huit épreuves annoncées, dont 2017, 2018 et 2019 : il faut un compte."),
+    ("https://fr.scribd.com/document/949402244/Annales-ENDSS-SVT-Francais-Imprimable", "ENDSS, SVT et français", "Recueil d’annales et de révisions, pas encore exploité."),
+    ("https://www.facebook.com/samabacsn/", "Page Facebook samabac.sn", "Annonce des annales de concours (eaux et forêts, ENDSS 2021). Facebook ne nous est pas lisible."),
     ("https://fr.scribd.com/document/804221176/", "CREM, admissibilité 2015 à 2022", "Lisible en ligne. Les textes suivis de questions et les dictées restent à voir sur place."),
     ("https://fr.scribd.com/document/696990710/", "Douanes, concours 2001 et 2002", "Lisible en ligne. Les dictées restent à voir sur place."),
 ]

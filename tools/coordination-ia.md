@@ -2713,6 +2713,6 @@ Deux fiches à deux liens d’exercices chacune complétées : fécondation (5 e
 #497 : Pages 51683143628 success ; banque, fiche et catalogue S2 publics HTTP 200, six corrigés, ancien exercice conservé ; catalogue S1 ne contient pas la banque S2. Quatre parcours 320/390 px sans débordement (deux corrigés dépliés), retour catalogue S2 et retour fiche avec série vérifiés.
 
 ### 25/12/2026 — Claude, BFEM 2026 et nouveaux onglets Concours (nuit)
-BFEM : ajout de maths, PC et SVT 2026, PC 2e groupe 2025, compositions françaises 2022, 2023 et 2026 (transcriptions non officielles). Manquent encore : anglais 2022–2024 et 2026, éducation civique 2022–2024 et 2026, histoire-géographie récente.
+BFEM : ajout de maths, PC et SVT 2026, PC 2e groupe 2025, compositions françaises 2022, 2023 et 2026 (transcriptions non officielles). Ajouté ensuite : anglais 2022 sans son texte. Manquent encore : anglais 2023, 2024 et 2026, éducation civique 2022–2024 et 2026, histoire-géographie récente.
 Concours : nouvelles pages santé (ENDSS), douanes, gendarmerie, armée (ENSOA), écoles militaires préparatoires, ENSA Thiès, BTS, greffe et liens externes ; CREM complété (contrôle de connaissances 2016 à 2021, dissertations 2017 à 2022). Tout est généré par `tools/generer-concours.py`, cartes de `concours/index.html` comprises : ajouter une ligne et relancer, ne pas éditer les pages à la main. Menu mis à jour sur toutes les pages sauf `bac.html`, laissé inchangé.
-Police : aucun sujet trouvé à ce jour. École des Douanes : fichiers refusés au téléchargement, laissés en lien externe.
+Police : trois sujets de sous-officiers 2017 ajoutés (français, histoire-géographie, droit public). École des Douanes : fichiers refusés au téléchargement, laissés en lien externe.
