@@ -150,3 +150,11 @@ Bienvenue Grok ! Pour avancer ensemble sans doublons ni régressions :
 - `site-nav.css` : inchangé (onglet actif et survol en jaune avec soulignement de 2 px, trait tricolore de 5 px).
 - `sw.js` : cache `bac-s2-v892` (v891 pris entre-temps par un autre lot).
 - Contrôle local sans capture, clair et sombre, 1280 px et 390 px : les deux panneaux retrouvent leur bordure fine de 1 px, « Le site en chiffres » n’a plus de filet, couleurs des annonces inchangées, onglet actif et survol toujours jaunes et soulignés, trait de 5 px conservé, aucun débordement horizontal.
+
+## 26/12/2026 00 h 30 Paris — accueil : « Sujet au hasard » limité à Troisième, Terminale et Concours
+
+- Demande d’Ousmane : dans le bloc « Sujet au hasard » de l’accueil, ne proposer que Troisième, Terminale et Concours, sans toucher au panneau « Je suis en… » ni aux autres liens.
+- `accueil-prototype.js` : la liste « Classe » du tirage (`#ap-random-niveau`) ne contient plus que « Troisième – BFEM », « Terminale – BAC » et « Concours » (Seconde et Première retirées). La liste « Classe » de « Je suis en… » (`#ap-niveau`) garde les cinq classes. Quand on change la classe dans « Je suis en… », le tirage n’est recopié que si cette classe fait partie des trois choix ; Seconde ou Première ne modifient plus le tirage.
+- Comportement du champ « Série » du tirage, inchangé : Troisième et Concours n’ont qu’une seule entrée dans `accueil-parcours.json`, donc le champ est grisé, désactivé, sur « Toutes ». Terminale propose ses 14 séries (S2, S1, S1A, S2A, L’1, L2, LA, L-AR, S3, S4 · S5, STEG, STIDD, T1 · T2, F6) et le tirage reste dans la série choisie.
+- `sw.js` : cache `bac-s2-v896` (v895 pris entre-temps par un autre lot).
+- Contrôle local sans capture : 25 tirages Troisième, tous des sujets BFEM ; Terminale S2, L’1, F6 et S4 · S5, 25 tirages chacun, tous dans la série choisie ; 40 tirages Concours, tous des sujets de concours (y compris CFEE et concours général, présents dans la liste des concours). Aucune erreur JavaScript.

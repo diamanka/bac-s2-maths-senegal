@@ -125,6 +125,8 @@
     if (!data || !randomNiveau) return;
     var n = currentNiveau();
     if (!n) return;
+    /* Le tirage ne propose que Troisième, Terminale et Concours : les autres classes de « Je suis en… » ne le modifient pas. */
+    if (!Array.prototype.some.call(randomNiveau.options, function (o) { return o.value === n.id; })) return;
     randomNiveau.value = n.id;
     setSeriesControl(randomSerie, n, serie.value);
     clearDraw();
@@ -225,7 +227,9 @@
     data = d;
     fillSelect(niveau, d.niveaux.map(function (n) { return { id: n.id, label: n.label }; }), "Je suis en…");
     niveau.disabled = false;
-    fillSelect(randomNiveau, d.niveaux.map(function (n) { return { id: n.id, label: n.label }; }), "Classe");
+    /* Sujet au hasard : seulement Troisième (BFEM), Terminale et Concours (demande d'Ousmane, 26/12/2026). « Je suis en… » garde toutes les classes. */
+    var tirageIds = ["bfem", "terminale", "concours"];
+    fillSelect(randomNiveau, d.niveaux.filter(function (n) { return tirageIds.indexOf(n.id) !== -1; }).map(function (n) { return { id: n.id, label: n.label }; }), "Classe");
     randomNiveau.disabled = false;
     setSeriesControl(serie, null, "");
     setSeriesControl(randomSerie, null, "");
