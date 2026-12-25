@@ -21,7 +21,10 @@ def generer(slug, nom):
     prof = lambda s: s.replace('="../../', '="../../../').replace("='../../", "='../../../")
     tete, reste = modele.split('<title>', 1)
     style = reste.split('</title>', 1)[1].split('<body>', 1)[0]
-    style = style.replace('</style>', '.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}</style>', 1)
+    style = style.replace('</style>', '.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}'
+                          # ouvert sous le sujet (cadre de la page du concours) : ni bandeau ni boutons
+                          '.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style>'
+                          '<script>if(self!==top)document.documentElement.classList.add("cadre")</script>', 1)
     pied = '</main>' + modele.rsplit('</main>', 1)[1]
     pilules = re.search(r'<span class="nav-pills">.*?</span>', modele, re.S)[0]
     out = RACINE / 'concours' / slug / 'corriges'

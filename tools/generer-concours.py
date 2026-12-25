@@ -631,11 +631,12 @@ corriges = runpy.run_path(str(BASE.parent / "tools/corriges_concours.py"))["gene
 def carte(annee, titre, fichier, note, faits=()):
     cle = fichier.rsplit(".", 1)[0]
     ok = '<small class="ann-ok">Corrigé</small>' if cle in faits else ""
-    lien = (f'<p><a href="corriges/{cle}.html" style="display:inline-block;padding:11px 18px;border-radius:12px;background:#16a085;color:#fff;font-weight:700;text-decoration:none">'
-            'Voir le corrigé rédigé</a></p>') if cle in faits else ""
+    # Même parcours qu'en terminale : le sujet, puis « Voir le corrigé » qui s'ouvre sur place, puis la note.
+    corrige = ('<details class="ann-correction"><summary>Voir le corrigé</summary><div class="ann-reader" data-kind="html" data-auto>'
+               f'<a href="corriges/{cle}.html">Corrigé rédigé (non officiel)</a><div class="ann-render"></div></div></details>') if cle in faits else ""
     return (f'<details class="ann-card"><summary><b>{annee}</b><small class="ann-ok">Sujet</small>{ok}<small class="ann-meta">{titre}</small></summary>'
-            f'<div class="ann-docs">{lien}<div class="ann-reader" data-kind="pdf" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
-            f'<p class="ann-note">{note}</p></div></details>')
+            f'<div class="ann-docs"><div class="ann-reader" data-kind="pdf" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
+            f'{corrige}<p class="ann-note">{note}</p></div></details>')
 
 
 def page(slug, nom):
