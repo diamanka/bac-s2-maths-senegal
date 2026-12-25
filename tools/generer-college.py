@@ -303,6 +303,26 @@ _ajout("education-civique", "2024", "1", "Transcription · " + GR["1"], "Sujet",
 _ajout("histoire-geographie", "2024", "1", "Transcription · " + GR["1"], "Sujet", "2024_g1_transcrit.pdf",
        N_VU + " Les longs textes d’auteurs sont résumés.", _SC + "781408702/Sujet-Du-1er-Groupe-Bfem-2024-Histoire-Geographie")
 
+SOURCES.setdefault("facultatives", [])
+SOURCES.setdefault("arabe", [])
+_ajout("anglais", "2024", "1", "Transcription · " + GR["1"], "Sujet", "2024_g1_transcrit.pdf",
+       N_VU + " Le texte à lire n’est pas repris : il se consulte sur la copie d’origine.", _SC + "1051719032/BFEM-2024",
+       dict(fichier="college/bfem/sujets/anglais/2024_g1_corrige_officiel_transcrit.pdf",
+            note="Grille de correction de la Direction des examens et concours (« Answer key »), tampon visible sur la copie lue. Transcription non officielle."))
+_ajout("facultatives", "2024", "1", "Transcription · " + GR["1"], "Économie familiale, dessin, musique", "2024_g1_transcrit.pdf",
+       N_VU, _SC + "781640119/BFEM-2024-E-preuves-facultatives")
+_ajout("arabe", "2024", "1", "LV2 · Transcription · " + GR["1"], "Sujet", "2024_g1_transcrit.pdf",
+       N_VU + " Voyelles à vérifier sur la copie en cas de doute.", _SC + "1059793624/BFEM-Arabe-2024-LV2-1er-Groupe")
+for _k, _t in (("texte", "Texte et questions"), ("composition", "Composition"), ("religion", "Éducation religieuse")):
+    _ajout("arabe", "2024", "1", "Franco-arabe · " + _t, "Sujet", f"2024_franco_arabe_{_k}.pdf",
+           N_VU + " Option franco-arabe. Voyelles à vérifier sur la copie en cas de doute.", _SC + "759538886/Bfem-Efa-2024")
+_ajout("espagnol", "2023", "1", "Transcription · " + GR["1"], "Sujet", "2023_g1_transcrit.pdf",
+       N_VU + " Le texte à lire n’est pas repris.", _SC + "698277308/EPREUVE-BFEM-2023-ESPAGNOL-SENEGAL")
+_ajout("espagnol", "2023", "2", "Transcription · " + GR["2"], "Sujet", "2023_g2_transcrit.pdf",
+       "Énoncé ressaisi d’après une copie consultable sur Scribd, qui porte la mention « Direction des Examens et Concours BFEM 2023 ». Transcription non officielle. Le texte à lire n’est pas repris.", _SC + "890648387/Espagnol-2023-Et-2022")
+_ajout("espagnol", "2022", "2", "Transcription · " + GR["2"], "Sujet", "2022_g2_transcrit.pdf",
+       N_VU + " Le texte à lire n’est pas repris.", _SC + "890648387/Espagnol-2023-Et-2022")
+
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
     ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "8d7df0", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
@@ -317,6 +337,7 @@ MATIERES = [
     ("italien", "Italien", "🇮🇹", "2e7d32", "e53935", "italiano · lingua", "Deuxième langue vivante : italien."),
     ("portugais", "Portugais", "🇵🇹", "006d77", "ffb703", "português · língua", "Deuxième langue vivante : portugais."),
     ("russe", "Russe", "🇷🇺", "1f3a93", "c0392b", "русский · язык", "Deuxième langue vivante : russe."),
+    ("facultatives", "Épreuves facultatives", "🎨", "ad1457", "f48fb1", "dessin · musique · économie familiale", "Économie familiale, dessin et musique, au choix du candidat."),
 ]
 
 LANGUES = ["Allemand", "Espagnol", "Italien", "Portugais", "Russe"]

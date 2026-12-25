@@ -119,11 +119,12 @@ CONCOURS = {
             ("2021", "Année 2021-2022", "2021_francais.pdf", TR + "En-tête de l’UCAD et de l’ENSETP visible sur la copie."),
             ("Sans date", "Compréhension et langue", "sans_date_francais.pdf", TR + "En-tête de l’ENSETP visible sur la copie, année non écrite. Le texte d’étude n’est pas repris."),
         ])], ""),
-    "bts": ("BTS", "Concours d’entrée en BTS commerce international, gestion et transit", [
-        ("Session 2024", [
+    "bts": ("BTS", "Concours d’entrée en BTS (brevet de technicien supérieur)", [
+        ("Session 2024 : commerce international, gestion, transit", [
             ("2024", "Mathématiques", "2024_maths.pdf", BTS), ("2024", "Français", "2024_francais.pdf", BTS),
             ("2024", "Anglais", "2024_anglais.pdf", BTS + " Quelques mots sont floutés sur les photos."),
-        ])], ""),
+        ]),
+        ("Session 2023", [("2023", "Mathématiques, géomatique", "2023_maths_geomatique.pdf", TR + "En-tête et tampon de la Direction des examens visibles sur la photo.")])], ""),
     "greffe": ("Greffe", "Concours direct du Centre de formation judiciaire (CFJ), sous-section greffe", [
         ("Admissibilité", [("2025", "Dissertation", "2025_dissertation.pdf", TR + "En-tête du ministère de la Justice visible sur la photo.")])], ""),
 }
