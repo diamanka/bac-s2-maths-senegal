@@ -171,5 +171,38 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
     </div>
   </div>
 </footer>
+<script>
+/* Accueil mobile (téléphone, ≤ 860 px) : « Sujet au hasard » et « Le site en chiffres » passent
+   juste sous « Je suis en… », et le fil « Actualités » descend en bas de page, pour ne pas avoir
+   à faire défiler toute la liste d’actualités. Les blocs sont déplacés dans le DOM (et non par
+   « order » CSS) pour que l’ordre de lecture et de tabulation suive l’ordre affiché.
+   Au-dessus de 860 px, la structure d’origine est rétablie. Demande d’Ousmane, 26/12/2026. */
+(function(){
+  var main=document.querySelector("main.wrap");if(!main)return;
+  var top=main.querySelector(":scope > .ap-top");if(!top)return;
+  var finder=top.querySelector(":scope > section.ap-panel");
+  var feed=document.getElementById("ap-feed");
+  var hasard=main.querySelector(".ap-hasard"),stats=main.querySelector(".ap-stats");
+  if(!finder||!feed||!hasard||!stats)return;
+  var mq=window.matchMedia("(max-width:860px)");
+  function apply(){
+    var focus=document.activeElement;
+    if(mq.matches){
+      if(feed.parentNode===main&&hasard.previousElementSibling===top)return;
+      top.parentNode.insertBefore(hasard,top.nextSibling);
+      main.insertBefore(stats,hasard.nextSibling);
+      main.appendChild(feed);
+    }else{
+      if(feed.parentNode===top&&hasard.previousElementSibling!==stats)return;
+      top.appendChild(feed);
+      main.appendChild(hasard);
+      main.appendChild(stats);
+    }
+    if(focus&&focus!==document.body&&focus.focus&&(hasard.contains(focus)||stats.contains(focus)||feed.contains(focus))){try{focus.focus({preventScroll:true})}catch(e){}}
+  }
+  apply();
+  if(mq.addEventListener)mq.addEventListener("change",apply);else if(mq.addListener)mq.addListener(apply);
+})();
+</script>
 <script defer src="accueil-prototype.js"></script>
 </body></html>
