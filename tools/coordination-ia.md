@@ -2742,7 +2742,10 @@ Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://f
 - Maths 2025 2e groupe (publication Facebook 1059056903002808, tamponnée). Références des dictées 2019, 2023, 2024, 2025 et 2026 (copies tamponnées, allosujets.com et Facebook). Texte suivi 2025 1er groupe confirmé sur copie tamponnée (Scribd 895918599).
 - Facebook : une publication publique se lit dans un navigateur sans compte (fermer la fenêtre avec la croix) ; les pages `/photo/` demandent une connexion, ne pas insister. La page `mesenegal` n'est pas celle du ministère.
 - Technologie 2021 (cric motorisé) : photos complètes transmises par Ousmane le 25/12/2026, ressaisie ; lien externe retiré.
-- Manquent encore au BFEM : anglais 2005 et 2006 ; histoire-géographie 2007, 2013 et géographie 2020 ; éducation civique 2005 à 2009, 2011, 2022, 2023, 2026 ; composition 2009 ; références des dictées 2011, 2013 et 2022 ; SVT 2025 2e groupe (sujet) ; maths 2e groupe 2026 ; physique-chimie 2e groupe 2024 et 2026.
+- Éducation civique 2026 (Facebook, Écoles au Sénégal, tamponnée) ressaisie. Arabe 2021 repéré (Facebook, mesenegal 996816211082622), coupé à droite : demander les photos entières à Ousmane.
+- Allosujets, contrôle complet le 25/12/2026 : 98 BFEM et 307 sujets du bac listés (12 matières, 2017 à 2026). Rien qui comble un trou des séries prioritaires. « Économie BFEM 2023 » = facultatives 2023 ; un « sciences physiques 2026 » est un BFEM blanc (Kaolack) ; « Français L 2017 » est une version retapée.
+- Écartés : Scribd 1063603641 (« correction officielle » maths 2026 : ni tampon ni service connu, code visible dans le texte), 1061183342 (BFEM blanc). Déjà en ligne : Scribd 614795014, 614795047, 614795054, 614795056, 812887893, 834901705, 840124232.
+- Manquent encore au BFEM : anglais 2005 et 2006 ; histoire-géographie 2007, 2013 et géographie 2020 ; éducation civique 2005 à 2009, 2011, 2022, 2023 ; arabe 2021 (photos entières) ; composition 2009 ; références des dictées 2011, 2013 et 2022 ; SVT 2025 2e groupe (sujet) ; maths 2e groupe 2026 ; physique-chimie 2e groupe 2024 et 2026.
 - Le blog donne aussi des corrigés d’anglais 2003, 2010 et 2011 (tiers, non officiels) : non repris.
 
 ### Liens vers terminales.examen.sn retirés des pages élèves (25/12/2026, Claude)

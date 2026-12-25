@@ -509,6 +509,10 @@ _ajout("mathematiques", "2025", "2", "Transcription · " + GR["2"], "Sujet", "20
 _ajout("technologie", "2021", "x", "Éducation technologique · Transcription", "Sujet", "2021_transcrit.pdf", "Énoncé ressaisi d’après deux photos complètes, tampon du ministère visible. Transcription non officielle.",
        "https://www.facebook.com/mesenegal/posts/997049414392635/")
 
+_ajout("education-civique", "2026", "1", "Transcription · " + GR["1"], "Sujet", "2026_g1_transcrit.pdf",
+       "Énoncé ressaisi d’après une copie publiée sur Facebook, tampon du ministère visible. Les deux documents sont résumés. Transcription non officielle.",
+       "https://www.facebook.com/EcolesAuSenegal/posts/1754328563363093/")
+
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
     ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "8d7df0", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
@@ -698,6 +702,8 @@ def matiere_corps(slug, nom):
 
 
 LIENS_EXTERNES = [
+    ("https://www.facebook.com/mesenegal/posts/996816211082622/", "BFEM 2021, épreuve d’arabe LV (Facebook)",
+     "Copie tamponnée de deux pages. À l’écran, le bord droit est coupé : le début de chaque ligne manque. La photo entière demande un compte."),
     ("https://www.gauthmath.com/solution/1805440397140997/BREVET-DE-FIN-D-TUDES-MOYENNES-B-F-E-M-SESSION-NORMALE-PREMIER-GROUPE-D-PREUVES-", "BFEM 2024, option franco-arabe, corrigé d’éducation religieuse, page 1 (gauthmath.com)",
      "Photo peu nette d’un corrigé officiel en arabe. À transcrire par un relecteur arabophone. La page 2 manque."),
     ("https://allosujets.com/pays/senegal/bfem", "BFEM, dictées 2023 à 2026 (allosujets.com)",
