@@ -2719,6 +2719,15 @@ Police : trois sujets de sous-officiers 2017 ajoutés (français, histoire-géog
 ESP Dakar : huit sujets du cycle ingénieur ajoutés (maths 2010 à 2014, physique 2011, 2013, 2014), PDF réunis dans l’ordre des pages.
 Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://fr.scribd.com/document/1065218609/l-math2012 ; même fichier que le nôtre, fractions de l’exercice 3 absentes aussi : la case reste ouverte. Le recueil Scribd 934776420 « philosophie 2021 à 2025 » est ivoirien, pas sénégalais. Le recueil ENDSS Scribd 949402244 ne contient que des sujets types, pas de vrais sujets.
 
+### Sixième vague (25/12/2026, Claude) : fonds du RESAFAD retrouvé en archive
+- **Alerte** : `troisieme.examen.sn` est piraté (paris en ligne), et `terminales.examen.sn` contient des pages de boutique injectées ; ses PDF répondent encore. Ne jamais lier `troisieme.examen.sn`. L'adresse imprimée et les liens cliquables ont été retirés des PDF du RESAFAD hébergés ici.
+- Fichiers d'origine repris de `web.archive.org` (index : `/cdx/search/cdx?url=troisieme.examen.sn/bfem/*`), licence CC BY-SA : BFEM 2005 à 2019, anglais, histoire-géographie, éducation civique, français (composition, dictée, texte suivi), facultatives, SVT 2009, langues 2014, plus trois matières nouvelles : latin, grec, technologie.
+- Année à vérifier (titre imprimé différent du classement) : texte suivi 2005 et 2010, éducation civique 2010, anglais 2010, facultatives 2010. SVT « 2007 » écarté : c'est le sujet 2012.
+- Ressaisis depuis des copies tamponnées (allosujets.com) : histoire-géographie 2022 et 2026, anglais 2026, facultatives 2023, texte suivi 2022, 2023, 2025 (2e groupe) et 2026. EPT Thiès 2024 : quatre épreuves.
+- Manquent encore au BFEM : éducation civique 2005 à 2009, 2011, 2020, 2022, 2023, 2026 ; histoire-géographie 2005, 2007, 2013, 2020 ; anglais 2005 à 2008, 2020 ; dictées 2007, 2008, 2011, 2013, 2019 et 2022 à 2026.
+- Bac : maths L 2012 (12 G 22 A 01), la copie archivée a elle aussi ses formules effacées. Philosophie 2008 en archive : série G seulement.
+- Même archive, à exploiter ensuite : Concours général 2004 à 2017 (`terminales.examen.sn/tele/cg/`), CFEE et entrée en sixième 1992 à 2012 (`cm2.examen.sn`).
+
 ### 25/12/2026 — Claude, suite de la nuit : BFEM 2023-2024 et trois nouveaux onglets Concours
 BFEM : anglais 2023, éducation civique 2024 et histoire-géographie 2024 (transcriptions, longs textes d’auteurs résumés ou non repris). Manquent encore : anglais 2026, éducation civique 2022, 2023 et 2026, histoire-géographie 2022 et 2026.
 Concours : CNFT eaux et forêts et agriculture (20 sujets, 1996 à 2013), lycée d’excellence de Diourbel 2018 (5), ENSETP (2).

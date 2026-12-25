@@ -8,6 +8,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent / "concours"
 TR = "Transcription non officielle : sujet ressaisi d’après une copie consultable en ligne. "
+T_EPT = "Énoncé ressaisi d’après une copie lisible en ligne, à l’en-tête de la République du Sénégal et de l’École polytechnique de Thiès. Transcription non officielle."
 T_SUNU = TR + "Énoncé retapé et publié par sunudaara.com. En-tête non vérifié : la copie d’origine n’a pas été vue."
 T_CREM = TR + "Tampon du ministère de l’Éducation nationale visible sur la copie. Le texte suivi de questions n’est pas repris."
 T_SANTE = TR + "En-tête du ministère de la Santé visible sur la photo."
@@ -139,9 +140,13 @@ CONCOURS = {
         ("Session 2023", [("2023", "Mathématiques, géomatique", "2023_maths_geomatique.pdf", TR + "En-tête et tampon de la Direction des examens visibles sur la photo.")])], ""),
     "ept": ("EPT Thiès", "Concours d’entrée à l’École polytechnique de Thiès", [
         ("Mathématiques", [
+            ("2024", "Session du 1<sup>er</sup> juin", "2024_maths.pdf", T_EPT),
             ("2013", "Questionnaire à choix multiples", "2013_maths.pdf", T_SUNU),
             ("2012", "Questionnaire à choix multiples", "2012_maths.pdf", T_SUNU),
             ("2010", "Questionnaire à choix multiples", "2010_maths.pdf", T_SUNU),
+        ]),
+        ("Autres épreuves", [
+            ("2024", "Physique", "2024_physique.pdf", T_EPT), ("2024", "Français", "2024_francais.pdf", T_EPT), ("2024", "Anglais", "2024_anglais.pdf", T_EPT),
         ])], ""),
     "ena": ("ENA", "Concours d’entrée à l’École nationale d’administration du Sénégal", [
         ("Sujets d’admissibilité", [
@@ -155,7 +160,6 @@ CONCOURS = {
 }
 # Uniquement les liens que nous n'avons pas pu exploiter (à reprendre par une autre IA ou à la main).
 LIENS_EXTERNES = [
-    ("https://fr.scribd.com/document/852043782/Epreuves-Concours-d-Entree-Ept-2024", "École polytechnique de Thiès, 2024", "Douze pages de questions à choix multiples, lisibles en ligne. À ressaisir."),
     ("https://fr.scribd.com/document/750490836/Epreuves-de-Francais-Concours-ENSETP-20240607-232627-0000", "ENSETP, français", "Le texte d’étude du sujet sans date se lit ici."),
     ("https://www.ecoledesdouanes.sn/", "École des Douanes", "Sujets de 2018 annoncés sur le site : le téléchargement des fichiers est refusé."),
     ("https://www.passkoncours.ai/nos-concours/endss", "ENDSS, 2011 à 2019", "Dix-huit épreuves annoncées, dont 2017, 2018 et 2019 : il faut un compte."),
