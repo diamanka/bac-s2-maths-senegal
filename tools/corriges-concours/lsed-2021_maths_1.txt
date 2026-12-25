@@ -1,0 +1,36 @@
+# LSED 2021 — Mathématiques, épreuve 1 | 📐
+= Exercice 1 : une partie de disque
+**1.** La partie non hachurée est le secteur $BAC$ moins le triangle $BAC$.
+- Aire du secteur : $\frac{\pi r^2\alpha}{360}$, avec $\alpha$ en degrés.
+- $ABC$ est isocèle en $A$ : $(AH)$ partage l’angle en deux. $AH=r\cos\frac{\alpha}{2}$ et $BC=2r\sin\frac{\alpha}{2}$. Aire du triangle : $r^2\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}$.
+$\displaystyle\mathcal{A}=r^2\left(\frac{\pi\alpha}{360}-\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}\right)$
+**2.** Pour $\alpha=90°$ : $\sin 45°\cos 45°=\frac{1}{2}$, donc $\mathcal{A}=r^2\left(\frac{\pi}{4}-\frac{1}{2}\right)=\frac{r^2(\pi-2)}{4}$.
+$\frac{r^2(\pi-2)}{4}=8(\pi-2)$ donne $r^2=32$ : $r=4\sqrt{2}$ cm $\approx 5,7$ cm.
+= Exercice 2 : le jardin
+**1.** Le grillage couvre une largeur et deux longueurs : $x+2y=27$, donc $y=\frac{27-x}{2}$.
+**2.** $g(x)=-\frac{1}{2}x+\frac{27}{2}$ est de la forme $ax+b$ : $g$ est **affine**.
+**3.** $x=3$ : $y=12$ m. Aire : $3\times 12=\mathbf{36}$ m².
+**4.** $\mathcal{A}=xy=x\times\frac{27-x}{2}=\frac{1}{2}(27x-x^2)$
+**5.** $\frac{1}{2}(27x-x^2)=70$, donc $27x-x^2=140$, soit $x^2-27x+140=0$.
+**6. a)** $\left(x-\frac{27}{2}\right)^2-\frac{169}{4}=x^2-27x+\frac{729-169}{4}=x^2-27x+140$
+**b)** $\left(x-\frac{27}{2}\right)^2=\left(\frac{13}{2}\right)^2$ : $x-\frac{27}{2}=\frac{13}{2}$ ou $-\frac{13}{2}$. Donc $x=\mathbf{20}$ ou $x=\mathbf{7}$.
+**7.** Si $x=20$, $y=3,5$ : la largeur serait plus grande que la longueur, c’est impossible. Si $x=7$, $y=10$ : la largeur est **7 m**.
+= Problème, partie I
+**1.** $\cos 60°=\frac{AC}{BC}$ : $BC=\frac{6}{0,5}=\mathbf{12}$ cm. $AB=AC\tan 60°=6\sqrt{3}$ cm.
+**2. a)** $\widehat{MNA}=\widehat{NAO}=\widehat{AOM}=90°$ : un quadrilatère qui a trois angles droits est un **rectangle**.
+**b)** $CM=12+3=15$ cm. Dans $COM$ rectangle en $O$ : $CO=15\cos 60°=7,5$ cm et $MO=15\sin 60°=\frac{15\sqrt{3}}{2}$ cm. Donc $AO=7,5-6=1,5$ cm.
+$\displaystyle\mathcal{A}_1=AO\times MO=\frac{3}{2}\times\frac{15\sqrt{3}}{2}=\frac{45\sqrt{3}}{4}\approx 19,5\ \text{cm}^2$
+**c)** $(MN)//(AC)$, car elles sont perpendiculaires à $(AB)$. $BMN$ est donc une réduction de $BCA$, de rapport $\frac{BM}{BC}=\frac{3}{12}=\frac{1}{4}$. Les aires sont dans le rapport $\left(\frac{1}{4}\right)^2$ : $\mathcal{A}_3=\frac{1}{16}\mathcal{A}_2$.
+$\mathcal{A}_2=\frac{6\times 6\sqrt{3}}{2}=18\sqrt{3}$, donc $\mathcal{A}_3=\frac{9\sqrt{3}}{8}$ cm².
+$\displaystyle\text{Aire}(BMOA)=\mathcal{A}_1-\mathcal{A}_3=\frac{90\sqrt{3}}{8}-\frac{9\sqrt{3}}{8}=\frac{81\sqrt{3}}{8}\approx 17,5\ \text{cm}^2$
+= Problème, partie II
+**1.** $\displaystyle V(x)=\frac{1}{3}\times\frac{81\sqrt{3}}{8}\times x=\frac{27\sqrt{3}}{8}\,x$ : c’est de la forme $ax$, donc une application **linéaire**.
+**2.** $V(8)=27\sqrt{3}\approx\mathbf{46,8}$ cm³
+**3.** $42<\frac{27\sqrt{3}}{8}x<45$, donc $\frac{336}{27\sqrt{3}}<x<\frac{360}{27\sqrt{3}}$. Avec $1,732<\sqrt{3}<1,733$ :
+$\frac{336}{27\times 1,733}\approx 7,18$ et $\frac{360}{27\times 1,732}\approx 7,70$
+À l’unité près : $7<x<8$, en cm.
+= Problème, partie III
+Hauteur : $\frac{27\sqrt{3}}{8}x=513\sqrt{3}$, donc $SO=\frac{513\times 8}{27}=152$ cm.
+La petite pyramide, en haut, a pour volume $513\sqrt{3}-361\sqrt{3}=152\sqrt{3}$ cm³. C’est une réduction de rapport $k=\frac{SE}{SO}$ :
+$\displaystyle k^3=\frac{152}{513}=\frac{8}{27}\quad\text{donc}\quad k=\frac{2}{3}$
+$SE=\frac{2}{3}SO=\frac{304}{3}\approx\mathbf{101,3}$ cm : $E$ est aux **deux tiers** de $[SO]$ à partir de $S$.

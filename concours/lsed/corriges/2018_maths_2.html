@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LSED 2018 — Mathématiques, épreuve 2 – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>LSED 2018 — Mathématiques, épreuve 2</h1><p>Corrigé rédigé, non officiel · Lycée d’excellence de Diourbel</p></header>
+<main>
+<a class="back" href="../">← Lycée d’excellence de Diourbel</a> <a class="back" href="../sujets/2018_maths_2.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 : √2 est-il une fraction ?</h2>
+<p><b>1.</b> \(\frac{p}{q}=\sqrt{2}\) donne \(p^2=2q^2\) : \(p^2\) est pair. Le carré d’un nombre impair est impair, donc \(p\) est <b>pair</b> : \(p=2k\).</p>
+<p>Alors \(4k^2=2q^2\), donc \(q^2=2k^2\) : \(q^2\) est pair, et \(q\) aussi. <b>2 divise \(p\) et \(q\).</b></p>
+<p><b>2.</b> C’est <b>impossible</b>, car \(\frac{p}{q}\) est irréductible. L’hypothèse de départ est donc fausse : \(\sqrt{2}\) ne peut pas s’écrire comme une fraction. \(\sqrt{2}\) est <b>irrationnel</b>.</p>
+</section>
+<section class="box"><h2>Exercice 2 : racines carrées</h2>
+<p><b>1.</b> \(A\times B=8^2-(3\sqrt{7})^2=64-63=\mathbf{1}\)</p>
+<p>\(\displaystyle\frac{1}{A}+\frac{1}{B}=\frac{A+B}{AB}=\frac{16}{1}=\mathbf{16}\)</p>
+<p><b>2.</b> \(567=81\times 7\) ; \(343=49\times 7\) ; \(175=25\times 7\) :</p>
+<p>\(C=-9\sqrt{7}+7\sqrt{7}-5\sqrt{7}=-7\sqrt{7}\)</p>
+<p><b>3.</b> \(AB=1\) et \(A&gt;0\), donc \(B&gt;0\). Or \(C&lt;0\) : \(C&lt;B\).</p>
+</section>
+<section class="box"><h2>Exercice 3 : composées de symétries</h2>
+<p><b>1.</b> \((D_1)\) : \(y=2x+5\) et \((D_2)\) : \(y=2x\) ont le même coefficient directeur : elles sont <b>parallèles</b>. La composée de deux symétries d’axes parallèles est une <b>translation</b>, de vecteur \(2\overrightarrow{OH}\), où \(O\in(D_2)\) et \(H\) est le projeté de \(O\) sur \((D_1)\).</p>
+<p>La perpendiculaire à \((D_1)\) passant par \(O\) a pour équation \(y=-\frac{x}{2}\). Elle coupe \((D_1)\) en \(H(-2\,;1)\).</p>
+<p>C’est la translation de vecteur \(\vec{u}(-4\,;2)\).</p>
+<p><b>2.</b> \((D_3)\) : \(y=-\frac{1}{2}x-2\). \(2\times\left(-\frac{1}{2}\right)=-1\) : \((D_3)\) et \((D_1)\) sont <b>perpendiculaires</b>. La composée est la <b>symétrie centrale</b> dont le centre est leur point d’intersection.</p>
+<p>\(2x+5=-\frac{1}{2}x-2\) donne \(x=-\frac{14}{5}\), puis \(y=-\frac{3}{5}\) : centre \(\Omega\left(-\frac{14}{5}\,;-\frac{3}{5}\right)\).</p>
+</section>
+<section class="box"><h2>Exercice 4 : trigonométrie</h2>
+<p><b>1.</b> On part de \(\cos^2x+\sin^2x=1\). On divise par \(\cos^2x\), puis par \(\sin^2x\) :</p>
+<p>\(\displaystyle 1+\tan^2x=\frac{1}{\cos^2x}\qquad\frac{1}{\tan^2x}+1=\frac{1}{\sin^2x}\)</p>
+<p><b>2.</b> \(\tan^2 15°=(2-\sqrt{3})^2=7-4\sqrt{3}\), donc \(\frac{1}{\cos^2 15°}=8-4\sqrt{3}=4(2-\sqrt{3})\).</p>
+<p>\(\displaystyle\cos^2 15°=\frac{1}{4(2-\sqrt{3})}=\frac{2+\sqrt{3}}{4}\quad\text{donc}\quad\cos 15°=\frac{\sqrt{2+\sqrt{3}}}{2}\)</p>
+<p>\(\displaystyle\sin^2 15°=1-\frac{2+\sqrt{3}}{4}=\frac{2-\sqrt{3}}{4}\quad\text{donc}\quad\sin 15°=\frac{\sqrt{2-\sqrt{3}}}{2}\)</p>
+<p>On garde les racines positives, car 15° est aigu. Autre écriture : \(\cos 15°=\frac{\sqrt{6}+\sqrt{2}}{4}\) et \(\sin 15°=\frac{\sqrt{6}-\sqrt{2}}{4}\).</p>
+</section>
+<section class="box"><h2>Exercice 5 : vrai ou faux</h2>
+<p><b>1. Faux.</b> Pour la série 1 ; 2 ; 4 ; 5, la médiane est \(\frac{2+4}{2}=3\), qui n’est pas dans la série.</p>
+<p><b>2. Faux.</b> Le volume est multiplié par \(k^3\) et l’aire par \(k^2\).</p>
+<p><b>3. Faux</b> en général. \(ADB\) est rectangle en \(D\) : \(\widehat{DAB}+\widehat{DBA}=90°\). Par symétrie, \(\widehat{DAG}=2\widehat{DAB}\) et \(\widehat{DBG}=2\widehat{DBA}\). Leur somme vaut <b>180°</b> : ils sont supplémentaires. Ils ne sont égaux que s’ils sont droits.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

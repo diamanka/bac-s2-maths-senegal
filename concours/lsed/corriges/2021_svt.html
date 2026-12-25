@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LSED 2021 — SVT – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🌱</div><h1>LSED 2021 — SVT</h1><p>Corrigé rédigé, non officiel · Lycée d’excellence de Diourbel</p></header>
+<main>
+<a class="back" href="../">← Lycée d’excellence de Diourbel</a> <a class="back" href="../sujets/2021_svt.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1, partie A</h2>
+<p><b>A. 1.</b> L’<b>aire motrice</b> de l’hémisphère <b>gauche</b>, dans la zone qui commande les doigts. Les voies nerveuses se croisent : le côté gauche du cerveau commande le côté droit du corps.</p>
+<p><b>2.</b> L’<b>aire de la sensibilité générale</b> de l’hémisphère <b>droit</b>, dans la zone du membre inférieur.</p>
+<p><b>B. a.</b> Le planisphère n’est pas reproduit sur la transcription : on ne peut pas dire quel tracé porte quel numéro. Voici comment lire les symboles :</p>
+<div class="tbl"><table>
+<tr><th>Symbole habituel</th><th>Événement</th></tr>
+<tr><td>trait double ou en zigzag</td><td><b>divergence</b> : dorsale océanique</td></tr>
+<tr><td>trait avec petits triangles</td><td><b>convergence</b> : subduction (ou collision)</td></tr>
+<tr><td>trait simple avec deux flèches opposées</td><td><b>coulissage</b> : faille transformante</td></tr>
+</table></div>
+<p><b>b.</b> On dessine la disposition qui correspond : plaques qui s’écartent, plaque qui plonge sous l’autre, ou plaques qui glissent côte à côte. Les quatre schémas de la question 3 servent de modèles.</p>
+<p><b>3.</b></p>
+<div class="tbl"><table>
+<tr><th>Schéma</th><th>Événement</th></tr>
+<tr><td>1</td><td><b>subduction</b> : une plaque plonge sous l’autre</td></tr>
+<tr><td>2</td><td><b>collision</b> : les deux plaques se plissent et se soulèvent</td></tr>
+<tr><td>3</td><td><b>divergence</b> (accrétion, ouverture d’un océan)</td></tr>
+<tr><td>4</td><td><b>coulissage</b> (faille transformante)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Exercice 1, partie B</h2>
+<p>Les anticorps se fixent sur les <b>antigènes</b> pour faciliter leur élimination. Les cellules immunitaires sont produites par la <b>moelle rouge des os</b>, circulent dans le <b>sang</b> et la <b>lymphe</b>. Elles agissent dans les <b>ganglions lymphatiques</b> et la <b>rate</b>.</p>
+</section>
+<section class="box"><h2>Exercice 2, question 1 : deux doses de virus</h2>
+<p><b>Dose de 1 C (figure 2).</b> La virémie, faible, vers 30, tombe à 0 en une semaine. Il n’y a <b>pas d’anticorps</b>. <b>Explication</b> : le virus, peu nombreux, est éliminé par l’<b>immunité naturelle</b>, surtout la phagocytose. L’immunité spécifique n’a pas eu besoin d’agir.</p>
+<p><b>Dose de 1000 C (figure 3).</b> La virémie monte à 80 en une semaine, puis baisse et s’annule vers 5 à 6 semaines. Les anticorps apparaissent dès la première semaine, atteignent 70 vers 3 semaines et y restent. <b>Explication</b> : la dose est trop forte pour la phagocytose. Des lymphocytes B reconnaissent les antigènes, se multiplient et deviennent des <b>plasmocytes</b> producteurs d’<b>anticorps</b>. Ceux-ci neutralisent le virus : c’est la réponse à <b>médiation humorale</b>.</p>
+</section>
+<section class="box"><h2>Exercice 2, question 2 : trois antigènes</h2>
+<p><b>a.</b></p>
+<div class="tbl"><table>
+<tr><th>Anticorps</th><th>Production</th></tr>
+<tr><td>anti-HBc</td><td>précoce et forte, maximum vers 80 à 2 ou 3 semaines, puis forte baisse</td></tr>
+<tr><td>anti-HBs</td><td>tardive, à partir de 3 ou 4 semaines, puis forte (plus de 80) et <b>durable</b></td></tr>
+<tr><td>anti-HBe</td><td>très faible tout le temps</td></tr>
+</table></div>
+<p><b>b1. Vaccin : l’antigène HBs.</b> Un vaccin doit donner une protection <b>longue</b>. Les anticorps anti-HBs sont nombreux et durables. C’est bien cet antigène que contient le vrai vaccin contre l’hépatite B.</p>
+<p><b>b2. Sérum.</b> Un sérum doit apporter <b>tout de suite</b> beaucoup d’anticorps. D’après le graphique seul, on peut choisir <b>HBc</b>, qui fait produire vite beaucoup d’anticorps. Mais, en médecine, le sérum utilisé contient des anticorps <b>anti-HBs</b> : HBs est à la surface du virus, et ce sont ces anticorps qui l’empêchent d’entrer dans les cellules. On peut donc défendre HBs, si on l’explique.</p>
+</section>
+<section class="box"><h2>Exercice 2, question 3 : sans thymus</h2>
+<p><b>Analyse</b> : la virémie monte à 80 en une semaine et y <b>reste</b>. Il n’y a <b>aucun anticorps</b>.</p>
+<p><b>Explication</b> : le thymus est le lieu de maturation des <b>lymphocytes T</b>. Sans lui, il n’y a pas de LT4 pour stimuler les lymphocytes B, donc pas de plasmocytes ni d’anticorps. Il n’y a pas non plus de lymphocytes T tueurs pour détruire les cellules infectées. Le virus se multiplie librement. La réponse immunitaire demande une <b>coopération</b> entre LT et LB.</p>
+</section>
+<section class="box"><h2>Exercice 3 : les chaînes de collision</h2>
+<p><b>1.</b> Les figures 1 et 2 sont décrites, pas reproduites.</p>
+<p><b>Figure 1 : formation de la chaîne.</b> Deux plaques continentales entrent en collision. La croûte se <b>raccourcit</b> : des failles empilent ses écailles. Elle s’<b>épaissit</b> : relief en surface, et <b>racine</b> sous le Moho, qui était à 35 km. Des roches sont ainsi enfouies là où la température est plus élevée.</p>
+<p><b>Figure 2 : évolution.</b> Plus tard, l’<b>érosion</b> abaisse le relief. La croûte s’étire, s’amincit, et le manteau chaud <b>remonte</b> : les isothermes se déforment. Vers 35 km, des roches fondent en partie, ce qui donne des <b>migmatites</b>. Le liquide formé, plus léger, monte et refroidit en <b>granite</b> d’anatexie.</p>
+<p><b>2.</b> L’<b>anatexie</b> est la fusion partielle des roches de la croûte. Elle a lieu quand la courbe suivie par la roche coupe le <b>solidus</b>.</p>
+<ul>
+<li>Dans une croûte normale, le géotherme n’atteint pas le solidus avant environ 60 km : la croûte, épaisse de 35 km, ne fond pas.</li>
+<li><b>Étape 1</b> : la collision enfouit la roche. La pression augmente jusqu’à environ 1,1 GPa, soit vers 40 km. La roche se transforme en <b>gneiss</b>, encore solide.</li>
+<li><b>Étape 2</b> : la roche s’échauffe, puis remonte avec l’érosion et l’étirement. La pression baisse, mais la température reste élevée, entre 700 et 800 °C. Le trajet <b>coupe le solidus</b> : la fusion partielle donne la <b>migmatite</b>.</li>
+<li><b>Étape 3</b> : en remontant, le liquide refroidit et repasse le solidus : il cristallise en <b>granite</b>.</li>
+</ul>
+<p>Il faut donc trois conditions : l’<b>épaississement</b> de la croûte, l’<b>échauffement</b>, puis la <b>baisse de pression</b>.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
