@@ -2741,7 +2741,7 @@ Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://f
 - Ouverts sans rien de neuf : Scribd 769729844, 909547264, 968098799, 733622667 (corrigé d'un site tiers), 863168788, 543347979, 802317633, 802317634, 582084917, 860016698, 738754875, 690380471, 777138972, 925015815.
 - Maths 2025 2e groupe (publication Facebook 1059056903002808, tamponnée). Références des dictées 2019, 2023, 2024, 2025 et 2026 (copies tamponnées, allosujets.com et Facebook). Texte suivi 2025 1er groupe confirmé sur copie tamponnée (Scribd 895918599).
 - Facebook : une publication publique se lit dans un navigateur sans compte (fermer la fenêtre avec la croix) ; les pages `/photo/` demandent une connexion, ne pas insister. La page `mesenegal` n'est pas celle du ministère.
-- Manquent encore au BFEM : anglais 2005 et 2006 ; histoire-géographie 2007, 2013 et géographie 2020 ; éducation civique 2005 à 2009, 2011, 2022, 2023, 2026 ; composition 2009 ; texte des dictées 2011, 2013, 2019, 2022 à 2026.
+- Manquent encore au BFEM : anglais 2005 et 2006 ; histoire-géographie 2007, 2013 et géographie 2020 ; éducation civique 2005 à 2009, 2011, 2022, 2023, 2026 ; composition 2009 ; références des dictées 2011, 2013 et 2022 ; SVT 2025 2e groupe (sujet) ; maths 2e groupe 2026 ; physique-chimie 2e groupe 2024 et 2026.
 - Le blog donne aussi des corrigés d’anglais 2003, 2010 et 2011 (tiers, non officiels) : non repris.
 
 ### Liens vers terminales.examen.sn retirés des pages élèves (25/12/2026, Claude)
