@@ -1712,6 +1712,7 @@ def main():
                     orphelin = dict(y=r['annee'], g=r['groupe'], cl=r['corrige'], seul=True)
                     es[:] = [e for e in es if e != orphelin]
     retirer_carte_anglais_2021_redondante()
+    runpy.run_path('tools/corriges_officiels_seuls.py')['appliquer'](records)
     # Séries non prioritaires : matières voisines regroupées dans un seul onglet.
     # Chaque document garde son étiquette d’origine (champ « edition »).
     for (s_src,m_src),(m_dst,lib_src,lib_dst) in FUSIONS.items():
