@@ -2731,6 +2731,10 @@ Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://f
 ### Huitième vague (25/12/2026, Claude) : CFEE et entrée en sixième
 - Nouvelle page `concours/cfee/`  : 76 sujets, 1992 à 2012 (calcul, questions de cours, rédaction, dictée). Source : archive publique de `cm2.examen.sn`, mise en page RESAFAD. Calcul 1994 écarté : identique à 1993. À valider par Ousmane (niveau primaire, hors collège et lycée).
 
+### Liens vers terminales.examen.sn retirés des pages élèves (25/12/2026, Claude)
+- Le site est en partie piraté (page de paris). Les 25 PDF encore appelés depuis nos pages pointent maintenant vers nos copies, comparées à l’octet près. Trois copies ajoutées : corrigé anglais LV1 2017 2e groupe, arabe LV1 2017 original, SVT S1 2010 remplacement.
+- Dans `corrections/Index-liens-documents-externes.html`, ces adresses ne sont plus cliquables (`data-source`). Ne pas remettre de lien vers `*.examen.sn` ; les champs `source` des registres restent comme provenance.
+
 ### Site à ne pas exploiter : edux.sn (25/12/2026, Claude)
 - Ses conditions d’utilisation (20/12/2026) interdisent la collecte par une IA ou un robot et la republication des documents. Aucun document repris. À respecter par toutes les IA du projet ; seule voie possible : un accord écrit d’EDUX demandé par Ousmane.
 - Scribd 899751243 : maths terminale 2025 du Concours général, déjà transcrit.

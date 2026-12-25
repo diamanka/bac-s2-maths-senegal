@@ -32,7 +32,7 @@
     const total = new Set(), done = new Set();
     for (const row of rows) {
       const external = row.querySelector("td.url a");
-      const key = external.getAttribute("href");
+      const key = external.getAttribute("href") || external.dataset.source;
       const entry = states[key];
       const status = valid.has(entry?.etat) ? entry.etat : "";
       const badge = document.createElement("small");
