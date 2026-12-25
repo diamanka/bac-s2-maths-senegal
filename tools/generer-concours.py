@@ -56,6 +56,7 @@ CONCOURS = {
         ("Terminale · Mathématiques", [
             ("2026", "Mathématiques", "t_2026_math.pdf", TR + "En-tête non vérifié : version retapée trouvée en ligne, sans l’introduction du problème 2."),
             ("2025", "Mathématiques", "t_2025_math.pdf", CG_V),
+            ("2024", "Mathématiques", "t_2024_math.pdf", CG_V),
             ("2017", "Mathématiques", "t_2017_math.pdf", T_CG),
             ("2015", "Mathématiques", "t_2015_math.pdf", T_CG),
             ("2014", "Mathématiques", "t_2014_math.pdf", T_CG + CG_F),
@@ -174,6 +175,7 @@ CONCOURS = {
             ("2017", "Études islamiques", "t_2017_islam.pdf", T_CG),
         ]),
         ("Première · Mathématiques", [
+            ("2025", "Mathématiques", "p_2025_math.pdf", CG_V),
             ("2024", "Mathématiques", "p_2024_math.pdf", CG_V),
             ("2022", "Mathématiques", "p_2022_math.pdf", CG_V),
             ("2018", "Mathématiques", "p_2018_math.pdf", TR + "En-tête non vérifié : lue dans un recueil de préparation, la copie d’origine n’a pas été vue."),
@@ -521,10 +523,14 @@ CONCOURS = {
         ("Autres épreuves", [
             ("2024", "Physique", "2024_physique.pdf", T_EPT), ("2024", "Français", "2024_francais.pdf", T_EPT), ("2024", "Anglais", "2024_anglais.pdf", T_EPT),
         ])], ""),
+    "uam": ("UAM Diamniadio", "Concours d’entrée aux écoles supérieures de l’Université Amadou Mahtar Mbow (niveau bac)", [
+        ("2023, École supérieure des sciences et techniques de l’ingénieur", [("2023", m, f"2023_{f}.pdf", TR + "En-tête de l’Université Amadou Mahtar Mbow visible sur la copie. 40 questions à choix multiples, 45 min.") for m, f in (("Mathématiques", "maths"), ("Français", "francais"), ("Anglais", "anglais"), ("Culture générale", "culture_generale"))]),
+        ("2022", [("2022", "Français", "2022_francais.pdf", TR + "Logo de l’Université Amadou Mahtar Mbow visible sur les photos. 20 questions, pages 2 à 4 d’un livret de 14 pages : les autres épreuves restent à trouver.")])], ""),
     "ena": ("ENA", "Concours d’entrée à l’École nationale d’administration du Sénégal", [
         ("Sujets d’admissibilité", [
             ("1998–2018", "Cycle A : onze sessions réunies", "cycle_a_1998_2018.pdf", TR + "En-tête de l’École nationale d’administration visible sur les copies. Les longues citations d’auteurs sont abrégées."),
             ("1998–2018", "Cycle B : direct et professionnel", "cycle_b_1998_2018.pdf", TR + "En-tête de l’École nationale d’administration visible sur les copies. Résumés de texte et tests psychotechniques non repris."),
+            ("2000–2018", "Concours professionnels, cycles A et B", "professionnel_2000_2018.pdf", TR + "En-tête de l’École nationale d’administration visible sur les copies. Sessions 2000, 2002, 2006, 2013, 2015, 2016 et 2018. Les citations d’auteurs protégés sont résumées."),
         ])], ""),
     "greffe": ("Greffe et magistrature", "Concours du Centre de formation judiciaire (CFJ)", [
         ("Section magistrature", [("2000–2012", "Première épreuve, quatre sessions", "magistrature_2000_2012.pdf", TR + "En-tête du ministère de la Justice visible sur les copies.")]),
