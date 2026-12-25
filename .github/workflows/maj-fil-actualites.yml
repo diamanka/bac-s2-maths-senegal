@@ -1,0 +1,67 @@
+# Mise à jour quotidienne du fil d'actualités de l'accueil (accueil-fil.json).
+# 5 h UTC = 6 h heure de Paris en hiver (7 h en été).
+# Le script tools/maj-fil-actualites.py interroge les flux officiels, fusionne les
+# annonces manuelles de tools/accueil-fil-manuel.json et réécrit accueil-fil.json.
+# Si le contenu change, le fichier est commité sur main, puis le déploiement
+# GitHub Pages est relancé explicitement : un push fait avec le GITHUB_TOKEN ne
+# déclenche pas le workflow « Deploy Pages » (pages.yml).
+name: Mise à jour du fil d'actualités
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: maj-fil-actualites
+  cancel-in-progress: false
+jobs:
+  maj:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Mettre à jour le fil d'actualités
+        run: python3 tools/maj-fil-actualites.py --verifier
+      - name: Vérifier le JSON produit
+        run: |
+          python3 - <<'PY'
+          import json
+          d = json.load(open("accueil-fil.json", encoding="utf-8"))
+          assert isinstance(d.get("items"), list) and d["items"], "fil vide"
+          ids = {it["id"] for it in d["items"]}
+          assert d.get("epinglé") in ids, "élément épinglé absent"
+          print(len(d["items"]), "éléments")
+          PY
+      - name: Commiter si le fil a changé
+        id: commit
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- accueil-fil.json; then
+            echo "Aucun changement dans accueil-fil.json."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add accueil-fil.json
+          git commit -m "Fil d'actualités : mise à jour automatique"
+          for essai in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "Push refusé, nouvelle tentative après rebase ($essai)."
+            git pull --rebase origin main
+          done
+          echo "Impossible de pousser accueil-fil.json." >&2
+          exit 1
+      - name: Relancer le déploiement GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main

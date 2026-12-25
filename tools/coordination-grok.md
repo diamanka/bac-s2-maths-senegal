@@ -67,3 +67,12 @@ Bienvenue Grok ! Pour avancer ensemble sans doublons ni régressions :
 - Dans la navigation et le pied de page de l’accueil, le libellé « Universités » devient « Liens utiles », avec la même URL `universites/`. Pied de page : Collège, Lycée, Concours, Liens utiles, Recherche.
 - Onglet **Contact** ajouté à droite de « Liens utiles » dans la navigation de l’accueil, vers `contact/`. La page `contact/index.html` affiche seulement « Contact » et « Page en cours de préparation. ».
 - Dans le tableau, la ligne BFEM affiche simplement **BFEM** ; CFEE reste « CFEE (entrée en 6e) ».
+
+## 25/12/2026 21 h 30 Paris — fil d’actualités : mise à jour automatique quotidienne
+
+- Ajout de `tools/maj-fil-actualites.py` (Python, bibliothèque standard uniquement), de `tools/accueil-fil-manuel.json` (annonces manuelles prioritaires) et du workflow `.github/workflows/maj-fil-actualites.yml` (chaque jour à 5 h UTC, soit 6 h à Paris en hiver, + lancement manuel).
+- Le script interroge les flux officiels vérifiés : Office du bac, MESRI, Espace Universitaire du MESRI, APS Éducation (API WordPress), UAM, UASZ, USSEIN, UN-CHK, UCAD, ESP. Il fusionne les annonces manuelles, nettoie les paramètres `utm_*`, normalise les titres, dédoublonne par URL et titre proche, classe dans les 5 catégories `education`, `concours`, `universites`, `site`, `autres`, limite le nombre d’éléments par source et retire les éléments automatiques trop anciens. Les annonces manuelles et l’élément épinglé ne sont jamais retirés. Si toutes les sources échouent, `accueil-fil.json` est conservé.
+- `tools/accueil-fil-manuel.json` reprend les 13 annonces de l’`accueil-fil.json` de `main` (`102466dc`), à l’identique et dans le même ordre.
+- Le workflow commite `accueil-fil.json` seulement si son contenu change, puis relance `pages.yml`, car un push fait avec le `GITHUB_TOKEN` ne déclenche pas le déploiement Pages.
+- `index.html`, `accueil-prototype.css`, `accueil-prototype.js` et `pages.yml` ne sont pas modifiés.
+- Test local réel avant fusion : 10 sources sur 10 répondent ; 43 éléments (13 manuels, 30 automatiques) ; Éducation 10, Concours 3, Universités 28, Nouveautés du site 3, Autres 0 ; 0 lien cassé.
