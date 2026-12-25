@@ -204,3 +204,9 @@
 /* À la une : même traitement que les éléments du fil (pas de soulignement permanent). */
 #ap-feed .ap-pin a{text-decoration:none}
 #ap-feed .ap-pin a:hover,#ap-feed .ap-pin a:focus-visible{text-decoration:underline}
+
+/* Accueil : barre de navigation figée en haut, soulignée du trait tricolore du Sénégal
+   (mêmes couleurs que l'en-tête de bac.html). Grok, 25/12/2026, demande d'Ousmane. */
+nav.lvl{position:sticky;top:0;z-index:60}
+nav.lvl::after{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+[data-theme="dark"] nav.lvl::after{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
