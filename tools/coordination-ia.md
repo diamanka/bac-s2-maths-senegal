@@ -2728,6 +2728,12 @@ Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://f
 - Bac : maths L 2012 (12 G 22 A 01), la copie archivée a elle aussi ses formules effacées. Philosophie 2008 en archive : série G seulement.
 - Même archive, à exploiter ensuite : Concours général 2004 à 2017 (`terminales.examen.sn/tele/cg/`), CFEE et entrée en sixième 1992 à 2012 (`cm2.examen.sn`).
 
+### Septième vague (25/12/2026, Claude) : Concours général sénégalais
+- Nouvelle page `concours/concours-general/` : 159 sujets officiels, première et terminale, 2004 à 2010, 2014, 2015 et 2017, toutes matières (langues, latin, grec, comptabilité, électrotechnique, études islamiques comprises). Source : archive publique de `terminales.examen.sn/tele/cg/`.
+- Années 2011 à 2013, 2016 et après 2017 absentes de l’archive : à chercher ailleurs.
+- Fichiers non récupérés : terminale physique 2004, SVT 2009, citoyenneté 2005, histoire 2006 ; première anglais 2006. Le fichier « portugais 2005 » est en fait le sujet 2007 : écarté.
+- À vérifier : électrotechnique 2015 (en-tête « 2014 »), maths 2014 (formules effacées dans l’original).
+
 ### 25/12/2026 — Claude, suite de la nuit : BFEM 2023-2024 et trois nouveaux onglets Concours
 BFEM : anglais 2023, éducation civique 2024 et histoire-géographie 2024 (transcriptions, longs textes d’auteurs résumés ou non repris). Manquent encore : anglais 2026, éducation civique 2022, 2023 et 2026, histoire-géographie 2022 et 2026.
 Concours : CNFT eaux et forêts et agriculture (20 sujets, 1996 à 2013), lycée d’excellence de Diourbel 2018 (5), ENSETP (2).
