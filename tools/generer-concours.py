@@ -640,24 +640,31 @@ def statut_sujet(titre,note):
         'document 2 de biologie végétale manque', 'dessin de plante n’est pas repris', 'trois pages seulement',
         'les dictées ne sont pas reprises', 'deux croquis et trois fractions manquent',
         'trois figures sont décrites, pas reproduites', 'résumés de texte et tests psychotechniques non repris',
+        'la copie s’arrête à la page 2 sur 3', 'pages 1 et 2 sur 4',
+        'la copie s’arrête à l’exercice 2 (12 points sur 20)',
     )
     if any(x in n for x in incomplet) or (titre=='Admissibilité' and 'seule la dictée est visible' in n):
         return 'Sujet partiel'
     adapte=('texte d’auteur est résumé','texte de presse est résumé','extraits d’ouvrages sont résumés',
-            'texte est résumé','citation est résumée','textes de lecture sont résumés','citations d’auteurs protégés sont résumées')
+            'texte est résumé','citation est résumée','textes de lecture sont résumés','citations d’auteurs protégés sont résumées',
+            'longues citations d’auteurs sont abrégées')
     if any(x in n for x in adapte):
         return 'Sujet adapté'
     return 'Sujet'
 
-def carte(annee, titre, fichier, note, faits=()):
+def carte(annee, titre, fichier, note, faits=(), plans=False):
     cle = fichier.rsplit(".", 1)[0]
     statut = statut_sujet(titre, note)
     sujet = '<small class="ann-ok">Sujet</small>' if statut == 'Sujet' else f'<small class="ann-limited"><strong>{statut}</strong></small>'
     badge_corrige = '<small class="ann-limited"><strong>Corrigé d’extrait</strong></small>' if statut == 'Sujet partiel' else '<small class="ann-ok">Corrigé</small>'
+    if plans:
+        badge_corrige = '<small class="ann-limited"><strong>Plans</strong></small>'
     ok = badge_corrige if cle in faits else ""
     # Même parcours qu'en terminale : le sujet, puis « Voir le corrigé » qui s'ouvre sur place, puis la note.
-    corrige = ('<details class="ann-correction"><summary>Voir le corrigé</summary><div class="ann-reader" data-kind="html" data-auto>'
-               f'<a href="corriges/{cle}.html">Corrigé rédigé (non officiel)</a><div class="ann-render"></div></div></details>') if cle in faits else ""
+    action = 'Voir les plans' if plans else 'Voir le corrigé'
+    libelle = 'Corrigé rédigé : plans de dissertation (non officiel)' if plans else 'Corrigé rédigé (non officiel)'
+    corrige = (f'<details class="ann-correction"><summary>{action}</summary><div class="ann-reader" data-kind="html" data-auto>'
+               f'<a href="corriges/{cle}.html">{libelle}</a><div class="ann-render"></div></div></details>') if cle in faits else ""
     return (f'<details class="ann-card"><summary><b>{annee}</b>{sujet}{ok}<small class="ann-meta">{titre}</small></summary>'
             f'<div class="ann-docs"><div class="ann-reader" data-kind="pdf" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
             f'{corrige}<p class="ann-note">{note}</p></div></details>')
@@ -686,7 +693,7 @@ for slug, (nom, sous, groupes, avis) in CONCOURS.items():
         for s in sujets:
             assert (BASE / slug / "sujets" / s[2]).exists(), s[2]
         corps += (f'<h2>{titre}</h2><div class="ann-ui ann-catalogue"><section class="ch ann-section"><div class="ann-grid">'
-                  + "".join(carte(*s, faits) for s in sujets) + '</div></section></div>')
+                  + "".join(carte(*s, faits, plans=(slug == "ena")) for s in sujets) + '</div></section></div>')
     corps += '<p><a href="../../index.html">← Retour à l’accueil</a></p>'
     i, j = h.index('<main class="wrap">'), h.rindex("</main>")
     f.write_text(h[:i] + '<main class="wrap">' + corps + h[j:], encoding="utf-8")
