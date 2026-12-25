@@ -1,0 +1,45 @@
+# ENS 2000 — Sciences physiques, niveau licence (pages 1 et 5) | ⚗️
+Le document ne contient que les pages 1 et 5 sur 5. Seuls les exercices visibles sont corrigés.
+= Exercice I : cinétique
+**1)** Les concentrations initiales sont égales, $a=0,01$ mol/L. Soit $x$ la concentration d’alcool. Si la réaction est d’ordre 2, $\frac{dx}{dt}=k(a-x)^2$, donc $\frac{1}{a-x}-\frac{1}{a}=kt$.
+On vérifie que $k$ est bien constant :
+|t (s)|1/(a−x) − 1/a (L/mol)|k (L/(mol·s))|
+|180|35,1|0,195|
+|240|46,4|0,193|
+|300|57,7|0,192|
+|360|69,8|0,194|
+Les valeurs sont égales aux erreurs près : la réaction est **d’ordre global 2**. L’hypothèse la plus simple est l’ordre **1 par rapport à l’ester et 1 par rapport à la soude** : $v=k[ester][HO^-]$.
+**2)** $k \approx 0,194$ L·mol⁻¹·s⁻¹. Temps de demi-réaction : $t_{1/2}=\frac{1}{ka}=\frac{1}{0,194 \times 0,01} \approx 515$ s, soit environ 8 min 35 s.
+= Exercice II, question 1 : pH d’un mélange de phosphates
+On lit la formule du second sel $Na_3PO_4$ (indice peu net). Les pKa ne sont pas visibles : on prend 7,2 pour $H_2PO_4^-/HPO_4^{2-}$ et 12,3 pour $HPO_4^{2-}/PO_4^{3-}$.
+Quantités : $25 \times 0,12=3,0$ mmol de $H_2PO_4^-$ et $60 \times 0,10=6,0$ mmol de $PO_4^{3-}$.
+Réaction presque totale : $H_2PO_4^-+PO_4^{3-} \rightarrow 2\,HPO_4^{2-}$, de constante $10^{12,3-7,2}=10^{5,1}$.
+Il reste 3,0 mmol de $PO_4^{3-}$ et il s’est formé 6,0 mmol de $HPO_4^{2-}$ :
+$pH \approx 12,3+\log\frac{3,0}{6,0}=12,0$
+À ce pH, les ions $HO^-$ (0,01 mol/L) ne sont plus négligeables devant les phosphates (0,035 et 0,071 mol/L). Un calcul plus précis donne $pH \approx 11,9$.
+= Exercice de mécanique : le régulateur à boules
+Le début de l’énoncé et la figure manquent. On suppose le montage classique : un losange articulé $OBCB'$ de côté $l$, deux boules de masse $m$ en B et B′, un collier de masse $M$ en C qui glisse sur l’axe.
+**1)** Soit $\theta$ l’angle des tiges avec l’axe : $x=2l\cos\theta$. Soit $T_1$ la tension des tiges du haut et $T_2$ celle des tiges du bas.
+- Collier en équilibre : $2T_2\cos\theta=Mg$.
+- Boule, verticalement : $T_1\cos\theta=mg+T_2\cos\theta$.
+- Boule, vers l’axe : $(T_1+T_2)\sin\theta=m\omega^2l\sin\theta$.
+Si $\sin\theta \neq 0$ : $\frac{(m+M)g}{\cos\theta}=m\omega^2l$, d’où
+$\displaystyle \omega=\sqrt{\frac{2(m+M)g}{mx}}$
+**2)** Les boules s’écartent quand $x$ devient plus petit que $2l$ : $\omega_m=\sqrt{\frac{(m+M)g}{ml}}$.
+**3)** $x=\frac{2(m+M)g}{m\omega^2}$, donc $\frac{dx}{d\omega}=-\frac{2x}{\omega}$. La sensibilité est
+$\displaystyle \left\lvert\frac{dx}{d\omega}\right\rvert=\frac{2x}{\omega}=x\sqrt{\frac{2mx}{(m+M)g}}$
+**4)** À $\omega$ fixé, elle vaut $\frac{2x}{\omega}$ : elle est maximale quand $x$ est le plus grand possible, soit $x=2l$. Alors $\frac{(m+M)g}{m\omega^2}=l$ et
+$\displaystyle M=m\left(\frac{l\omega^2}{g}-1\right)$
+Avec $\omega=10$ rad/s et $g=9,8$ m/s² : $M \approx m(10,2\,l-1)$, avec $l$ en mètres. Les valeurs de $m$ et $l$ sont sur une page absente.
+= Exercice d’optique, question 1
+- **Stigmatique** : tout rayon issu d’un point A passe, après le système, par un même point A′. L’image d’un point est un point. Exemple : le miroir plan, pour tous les points.
+- **Aplanétique** : l’image d’un petit objet perpendiculaire à l’axe est nette, plane et perpendiculaire à l’axe. Exemple : une lentille mince dans les conditions de Gauss ; un objectif de microscope est corrigé pour cela.
+- **Achromatique** : la position et la taille de l’image ne dépendent pas de la couleur. Exemple : un miroir, ou un doublet de deux verres différents.
+= Exercice d’optique, question 2 : le dioptre sphérique
+Relation de conjugaison, avec $\overline{OC}=+20$ cm : $\frac{n_2}{\overline{OA'}}-\frac{n_1}{\overline{OA}}=\frac{n_2-n_1}{\overline{OC}}$. Grandissement : $\gamma=\frac{n_1\overline{OA'}}{n_2\overline{OA}}$.
+**a)** $\frac{n_2-n_1}{\overline{OC}}=\frac{0,5}{20}=\frac{1}{40}$ cm⁻¹. $\overline{OF'}=1,5 \times 40=+60$ cm et $\overline{OF}=-40$ cm.
+**b)** $\overline{OA}=-30$ cm : $\frac{1,5}{\overline{OA'}}=\frac{1}{40}-\frac{1}{30}=-\frac{1}{120}$, donc $\overline{OA'}=-180$ cm.
+$\gamma=\frac{-180}{1,5 \times (-30)}=+4$. L’image est **virtuelle, droite, 4 fois plus grande**, à 180 cm devant O.
+**c.1)** $\frac{\overline{OF'}}{\overline{OF}}=-\frac{n_2}{n'_1}=-\frac{3}{4}$, donc $n'_1=\frac{4}{3} \times 1,5=2$.
+**c.2)** $\frac{n_2-n'_1}{\overline{OC}}=-\frac{1}{40}$ : le dioptre devient divergent. $\frac{1,5}{\overline{OA'}}=-\frac{1}{40}-\frac{2}{30}$, donc $\overline{OA'} \approx -16,4$ cm.
+$\gamma=\frac{2 \times (-16,4)}{1,5 \times (-30)} \approx +0,73$. L’image est **virtuelle, droite et plus petite** que l’objet.

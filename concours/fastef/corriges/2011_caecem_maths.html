@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FASTEF 2011 — Maths, CAE-CEM (pédagogie de la spécialité) – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>FASTEF 2011 — Maths, CAE-CEM (pédagogie de la spécialité)</h1><p>Corrigé rédigé, non officiel · FASTEF</p></header>
+<main>
+<a class="back" href="../">← FASTEF</a> <a class="back" href="../sujets/2011_caecem_maths.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Partie 1 : questionnaire</h2>
+<div class="tbl"><table>
+<tr><th>N°</th><th>Réponse</th><th>Raison courte</th></tr>
+<tr><td>1</td><td><b>c</b></td><td>coplanaires et sans point commun ; « ne se coupent pas » ne suffit pas</td></tr>
+<tr><td>2</td><td><b>b</b></td><td>elle est parallèle à une direction de P, pas à toutes</td></tr>
+<tr><td>3</td><td><b>c</b></td><td>(d) est parallèle à une droite de ce plan</td></tr>
+<tr><td>4</td><td><b>b</b></td><td>théorème du toit</td></tr>
+</table></div>
+<p>Pour 3, si (d) coupe (d″), elle est contenue dans le plan : elle lui est encore parallèle au sens large.</p>
+</section>
+<section class="box"><h2>Partie 1 : la pyramide</h2>
+<p><b>1.</b> S est commun aux deux plans, et \((AB) \parallel (CD)\) car \(ABCD\) est un parallélogramme. D’après le théorème du toit, l’intersection est la droite \(\Delta\) <b>passant par S et parallèle à \((AB)\)</b>.</p>
+<p><b>2.</b> Si I, J et P étaient alignés, P serait sur \((IJ)\), donc dans le plan \((SAB)\). Comme P est aussi dans \((SCD)\), il serait sur \(\Delta\). Or \(\Delta\) ne rencontre le triangle \(SCD\) qu’en S, et P est strictement à l’intérieur : impossible. Les trois points définissent donc un plan.</p>
+<p><b>3.</b> \((IJ)\) n’est pas parallèle à \((AB)\), donc elle coupe \(\Delta\) en un point L. Ce point est dans \((IJP)\) et dans \((SCD)\).</p>
+<ol>
+<li>Tracer \(\Delta\), puis placer L, intersection de \((IJ)\) et \(\Delta\).</li>
+<li>Tracer \((LP)\) : c’est l’intersection de \((IJP)\) et de \((SCD)\).</li>
+<li>Placer M sur \([SC]\) et N sur \([SD]\), points de rencontre avec \((LP)\).</li>
+<li>Joindre I, J, M et N.</li>
+</ol>
+<div class="fig"><svg viewBox="20 0 435 310" role="img" font-family="sans-serif" font-size="14" font-weight="700" fill="currentColor" aria-label="Section IJMN de la pyramide par le plan IJP"><path d="M74 171L168 175L250 110L216 96Z" fill="#1f77b4" fill-opacity=".3" stroke="#1f77b4" stroke-width="2.5"/><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M190 40L35 215L150 285L370 250L190 40L150 285"/><path d="M35 215L255 180L370 250M190 40L255 180" stroke-dasharray="5 4"/></g><g fill="none" stroke-width="1.6"><path d="M152 17L444 195" stroke="#1a7f4b"/><path d="M168 175L427 184M427 184L250 110" stroke="#c0392b" stroke-dasharray="4 4"/></g><g fill="#c0392b"><circle cx="74" cy="171" r="3.5"/><circle cx="168" cy="175" r="3.5"/><circle cx="427" cy="184" r="3.5"/><circle cx="250" cy="110" r="3.5"/><circle cx="216" cy="96" r="3.5"/><circle cx="233" cy="103" r="3.5"/></g><text x="182" y="34" text-anchor="middle">S</text><text x="25" y="223" text-anchor="middle">A</text><text x="150" y="303" text-anchor="middle">B</text><text x="382" y="258" text-anchor="middle">C</text><text x="267" y="194" text-anchor="middle">D</text><text x="64" y="171" text-anchor="middle">I</text><text x="158" y="189" text-anchor="middle">J</text><text x="435" y="176" text-anchor="middle">L</text><text x="264" y="114" text-anchor="middle">M</text><text x="214" y="88" text-anchor="middle">N</text><text x="237" y="120" text-anchor="middle">P</text><text x="146" y="19" text-anchor="end" fill="#1a7f4b">Δ</text></svg>
+<p class="cap">En bleu la section, en vert la droite Δ.</p></div>
+<p>La section est le <b>quadrilatère IJMN</b> quand \((LP)\) coupe \([SC]\) et \([SD]\).</p>
+<p>Selon la position de P, \((LP)\) peut couper \([CD]\) au lieu d’une des deux arêtes. Le plan coupe alors aussi la base : on utilise le point K, intersection de \((IJ)\) et \((AB)\), et la section devient un <b>pentagone</b>.</p>
+</section>
+<section class="box"><h2>Partie 2 : fiche de leçon</h2>
+<p><b>Classe</b> : cinquième. <b>Leçon</b> : le parallélogramme. <b>Séquence</b> : propriété des diagonales. <b>Durée</b> : 55 min. Adaptez les rubriques au format vu en cours.</p>
+<p><b>Prérequis</b> : définition du parallélogramme, milieu d’un segment, symétrie centrale.</p>
+<p><b>Matériel</b> : règle, compas, papier quadrillé, calque.</p>
+<p><b>Objectifs spécifiques.</b> À la fin de la séance, l’élève sera capable de :</p>
+<ul>
+<li>énoncer la propriété des diagonales ;</li>
+<li>construire un parallélogramme à partir de ses diagonales ;</li>
+<li>justifier qu’un point est le milieu d’un segment.</li>
+</ul>
+<div class="tbl"><table>
+<tr><th>Étape</th><th>Professeur</th><th>Élèves</th></tr>
+<tr><td>Rappel (5 min)</td><td>interroge sur la définition et le milieu</td><td>répondent, corrigent</td></tr>
+<tr><td>Activité (15 min)</td><td>donne la consigne ci-dessous, circule</td><td>tracent, mesurent, comparent</td></tr>
+<tr><td>Mise en commun (10 min)</td><td>recueille les mesures, fait formuler</td><td>proposent une conjecture</td></tr>
+<tr><td>Trace écrite (10 min)</td><td>écrit la propriété et la figure</td><td>recopient</td></tr>
+<tr><td>Application (10 min)</td><td>donne deux exercices</td><td>cherchent, passent au tableau</td></tr>
+<tr><td>Bilan (5 min)</td><td>fait redire la propriété, donne le travail à faire</td><td>résument</td></tr>
+</table></div>
+<p><b>Activité.</b> Trace un parallélogramme \(ABCD\) de ton choix, puis ses diagonales. Elles se coupent en O. Mesure \(OA\), \(OC\), \(OB\) et \(OD\). Compare avec ton voisin. Que remarques-tu ? Vérifie avec le calque en faisant un demi-tour autour de O.</p>
+<p><b>Trace écrite.</b> « Si un quadrilatère est un parallélogramme, alors ses diagonales se coupent en leur milieu. »</p>
+<p><b>Réciproque</b>, à admettre ou à voir ensuite : « Si les diagonales d’un quadrilatère se coupent en leur milieu, alors c’est un parallélogramme. »</p>
+<p><b>Exercices.</b> 1) \(EFGH\) est un parallélogramme de centre O, \(EG=8\) cm et \(OF=3\) cm. Calcule \(OE\) et \(FH\) (réponses : 4 cm et 6 cm). 2) Construis un parallélogramme dont les diagonales mesurent 6 cm et 10 cm. Compare avec ton voisin : obtenez-vous la même figure ? (Non : l’angle entre les diagonales est libre.)</p>
+<p><b>Évaluation</b> : un exercice court au début de la séance suivante.</p>
+</section>
+<section class="box"><h2>Partie 3 : les tangentes</h2>
+<p><b>1)</b> Le cercle de diamètre \([OA]\) coupe \((C)\) en B et C. \(OBA\) est inscrit dans un demi-cercle : il est rectangle en B, donc \((AB)\) est tangente. De même pour \((AC)\).</p>
+<div class="fig"><svg viewBox="0 0 310 255" role="img" font-family="sans-serif" font-size="14" font-weight="700" fill="currentColor" aria-label="Cercle de centre O, tangentes AB et AC, points G et G prime, milieux I et J"><circle cx="95" cy="130" r="62" fill="none" stroke="currentColor" stroke-width="2"/><g fill="none" stroke-width="2"><path d="M281 130L116 72L116 188Z" stroke="#1f77b4"/><path d="M33 130L281 130" stroke="currentColor" stroke-dasharray="5 4"/><path d="M33 130L116 72M157 130L198 101" stroke="#c0392b"/><path d="M157 130L116 72" stroke="#1a7f4b"/></g><text x="293" y="135" text-anchor="middle">A</text><text x="118" y="64" text-anchor="middle">B</text><text x="118" y="208" text-anchor="middle">C</text><text x="93" y="148" text-anchor="middle">O</text><text x="169" y="123" text-anchor="middle">G</text><text x="19" y="135" text-anchor="middle">G′</text><text x="202" y="93" text-anchor="middle">I</text><text x="202" y="177" text-anchor="middle">J</text></svg>
+</div>
+<p><b>2)</b> Dans les triangles rectangles \(OBA\) et \(OCA\) : \(AB^2=OA^2-R^2=AC^2\). Donc \(AB=AC=2R\sqrt{2}\).</p>
+<p><b>3)</b> \(OB=OC\) et \(AB=AC\) : O et A sont à égale distance de B et C, donc \((OA)\) est la médiatrice de \([BC]\). Dans le triangle isocèle \(ABC\), la médiatrice de la base est aussi la <b>bissectrice</b> de l’angle A.</p>
+<p><b>4) a.</b> G est sur la bissectrice de \(\widehat{BAC}\). De plus, \(OBG\) est isocèle en O, donc \(\widehat{OBG}=\widehat{OGB}\). Soit H le milieu de \([BC]\) :</p>
+<ul>
+<li>\(\widehat{ABG}=90°-\widehat{OBG}\), car \((AB) \perp (OB)\) ;</li>
+<li>\(\widehat{GBH}=90°-\widehat{OGB}\), car \(BHG\) est rectangle en H.</li>
+</ul>
+<p>Ces deux angles sont égaux : \((BG)\) est la bissectrice de \(\widehat{ABC}\). G est donc le <b>centre du cercle inscrit</b> dans \(ABC\).</p>
+<p>\((OA)\) est un axe de symétrie du triangle : il échange B et C, donc aussi les milieux I et J. D’où \(CI=BJ\).</p>
+</section>
+<section class="box piege"><h2>G n’est pas le centre de gravité</h2>
+<p>On pourrait le croire, car on parle ensuite de médianes. Mais \(AG=OA-R=2R\), alors que \(AH=\frac{8R}{3}\) et que le centre de gravité est à \(\frac{2}{3}AH=\frac{16R}{9}\) de A. Les deux points seraient confondus si \(OA=2R\) (triangle équilatéral).</p>
+</section>
+<section class="box"><h2>Partie 3 : suite de la question 4</h2>
+<p><b>b.</b> \(AG=3R-R=2R\) et \(AG'=3R+R=4R\) : G est le milieu de \([AG']\). I est le milieu de \([AB]\). Dans le triangle \(AG'B\), la droite des milieux \((GI)\) est parallèle à \((BG')\).</p>
+<p><b>c.</b> \(OCG'\) est isocèle en O : \(\widehat{OCG'}=\widehat{OG'C}\). Par symétrie d’axe \((OA)\), \(\widehat{OG'C}=\widehat{OG'B}\). Comme \((GI) \parallel (G'B)\), les angles correspondants \(\widehat{AGI}\) et \(\widehat{AG'B}\) sont égaux. Donc \(\widehat{OCG'}=\widehat{AGI}\).</p>
+<p><b>d.</b> \([GG']\) est un diamètre et B est sur le cercle : \(BGG'\) est <b>rectangle en B</b>.</p>
+<p><b>e.</b> Les deux axes sont parallèles : la composée est une <b>translation</b>. \((BG)\) est perpendiculaire à \((BG')\), donc aussi à \((GI)\) : elle mesure l’écart entre les axes, de B vers G. Le vecteur de la translation est \(2\overrightarrow{BG}\).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

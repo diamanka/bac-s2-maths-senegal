@@ -1,0 +1,61 @@
+# ENS 2003 — Sciences physiques, niveau maîtrise (pages 1, 3 et 5) | ⚗️
+Le document ne contient que les pages 1, 3 et 5. Les questions dont l’énoncé manque ne sont pas corrigées.
+= Physique I-A : le cylindre flottant
+Soit $s$ le rapport entre la masse volumique du cylindre et celle du liquide. La hauteur immergée est $h=sH$, avec $0<s<1$.
+L’équilibre est stable si le métacentre est au-dessus du centre de gravité. Distance du centre de poussée au métacentre : $\frac{I}{V}=\frac{\pi R^4/4}{\pi R^2h}=\frac{R^2}{4h}$. Distance du centre de poussée au centre de gravité : $\frac{H-h}{2}$.
+Condition : $\frac{R^2}{4h}>\frac{H-h}{2}$, soit $R^2>2h(H-h)$.
+Il faut qu’elle soit vraie pour **tout** liquide, donc pour tout $h$. Le produit $h(H-h)$ est maximal pour $h=\frac{H}{2}$ et vaut $\frac{H^2}{4}$ : $R^2>\frac{H^2}{2}$.
+$\displaystyle H_{max}=R\sqrt{2}$
+= Physique I-B : le bateau demi-cylindrique
+**1)** Masse : $m=\frac{\rho\pi R^2L}{2}$. Comme pour un cylindre entier, chaque élément à la distance $r$ de $(XX')$ compte pour $r^2dm$, et l’intégrale donne
+$\displaystyle I=\frac{1}{2}mR^2=\frac{\rho\pi R^4L}{4}$
+**2)** La partie immergée a pour section un segment de cercle de hauteur $\frac{R}{2}$. Le demi-angle au centre vérifie $\cos\theta=\frac{R-R/2}{R}=\frac{1}{2}$, donc $\theta=\frac{\pi}{3}$.
+Aire : $R^2(\theta-\sin\theta\cos\theta)=R^2\left(\frac{\pi}{3}-\frac{\sqrt{3}}{4}\right)$.
+$\displaystyle V=LR^2\left(\frac{\pi}{3}-\frac{\sqrt{3}}{4}\right) \approx 0,61\,LR^2$
+**3-a)** Centre de gravité d’un demi-disque : $d_1=\frac{4R}{3\pi} \approx 0,42\,R$. (On le trouve avec le théorème de Guldin : le volume d’une sphère, $\frac{4}{3}\pi R^3$, est égal à $2\pi d_1 \times \frac{\pi R^2}{2}$.)
+= Physique : interférences (page 3)
+La liste des propositions est sur une page absente. Le raisonnement permet quand même de trouver la formule.
+**2)** L’interfrange $i$ :
+- diminue quand on passe du rouge au vert : il augmente avec la longueur d’onde $\lambda$ ;
+- augmente quand on éloigne l’écran : il augmente avec $D$ ;
+- ne dépend pas de la position de la source : la distance $d$ n’apparaît pas ;
+- augmente quand on rapproche les trous : il diminue quand $a$ augmente.
+Avec des longueurs seulement, la formule homogène qui convient est $i=\frac{\lambda D}{a}$, où $a$ est la distance entre les trous.
+**3)** Pour le laser He-Ne, $\lambda=633$ nm : $i=\frac{633.10^{-9} \times 4,0}{500.10^{-6}} \approx 5,1.10^{-3}$ m, soit **5,1 mm**.
+**4)** Les franges sombres sont en $y=\left(k+\frac{1}{2}\right)i$. Les deux premières, de part et d’autre du centre, sont en $y=\pm\frac{i}{2} \approx \pm2,5$ mm.
+Si, sur la figure absente, $a$ désignait la distance d’un trou à l’axe, il faudrait remplacer $a$ par $2a$ et diviser ces résultats par deux.
+= Physique : thermodynamique
+**1)** Pour une mole de gaz parfait, $dH=dU+d(PV)$ donne $C_pdT=C_vdT+RdT$, donc $C_p-C_v=R$ (relation de Mayer).
+**2-a)** Avec $f$ degrés de liberté, $C_v=\frac{f}{2}R$ et $C_p=\frac{f+2}{2}R$ : $\gamma=\frac{f+2}{f}$. Gaz monoatomique : $\frac{5}{3}$ ; diatomique : $\frac{7}{5}$.
+**2-b)** $\delta Q=0$ : $C_vdT+PdV=0$ avec $P=\frac{RT}{V}$ et $R=(\gamma-1)C_v$. On obtient $\frac{dT}{T}+(\gamma-1)\frac{dV}{V}=0$, donc $TV^{\gamma-1}=$ constante, puis $PV^\gamma=$ constante.
+**3-1)** L’énoncé imprime $(PV)^n$ ; la définition d’une transformation polytropique est $PV^n=$ constante. C’est elle qui rend la suite cohérente.
+|Transformation|Valeur de n|
+|Isobare|0|
+|Isotherme|1|
+|Adiabatique (réversible)|γ|
+|Isochore|infini|
+**3-1-b)** On remplace $P=\frac{RT}{V}$ dans $PV^n=$ constante : $RTV^{n-1}=$ constante, donc $TV^{n-1}=$ constante.
+= Chimie I : la pile plomb-fer
+Les concentrations initiales sont sur une page absente. On peut écrire :
+- Anode (pôle −) : $Pb \rightarrow Pb^{2+}+2e^-$ ; cathode (pôle +) : $Fe^{3+}+e^- \rightarrow Fe^{2+}$.
+- Bilan : $Pb+2Fe^{3+} \rightarrow Pb^{2+}+2Fe^{2+}$.
+- Force électromotrice standard : $E°=0,77-(-0,13)=0,90$ V.
+- Avec les concentrations : $E=0,90-0,03\log\frac{[Pb^{2+}][Fe^{2+}]^2}{[Fe^{3+}]^2}$, à 25 °C.
+= Chimie IV : extractions successives
+**1)** Après une extraction, il reste $m_1$ dans $S_1$ et $m_0-m_1$ est passé dans $S_2$. Avec $\rho=\frac{[A]_2}{[A]_1}$ : $\frac{m_0-m_1}{V_2}=\rho\frac{m_1}{V_1}$, donc
+$\displaystyle m_1=m_0\,\frac{V_1}{V_1+\rho V_2}$
+À chaque extraction, la masse est multipliée par le même facteur : $m_n=m_0\left(\frac{V_1}{V_1+\rho V_2}\right)^n$.
+=piege La formule imprimée
+L’énoncé écrit $\frac{\rho V_1}{V_2+\rho V_1}$. Cette formule correspond à la définition inverse, $\rho=\frac{[A]_1}{[A]_2}$. Les deux ne vont pas ensemble : signalez-le sur la copie, démontrez votre formule et gardez une seule définition.
+= Chimie IV : suite
+**2)** Prenons un volume total de solvant égal à $V_1$.
+- Une seule extraction : il reste $\frac{m_0}{1+\rho}$.
+- Deux extractions avec $\frac{V_1}{2}$ : il reste $\frac{m_0}{(1+\frac{\rho}{2})^2}=\frac{m_0}{1+\rho+\frac{\rho^2}{4}}$.
+Le second dénominateur est plus grand : il reste moins de A dans $S_1$. **Deux petites extractions valent mieux qu’une grande.**
+**3)** Avec un volume total $V_t$ partagé en $n$ parts : $m_n=\frac{m_0}{\left(1+\frac{\rho V_t}{nV_1}\right)^n}$. Quand $n$ tend vers l’infini, $m_n$ tend vers $m_0\,e^{-\frac{\rho V_t}{V_1}}$, qui n’est pas nul. **Non**, on ne peut pas tout extraire avec un volume limité de solvant.
+= Chimie V : le composé C₆H₆
+**1)** Nombre d’insaturations : $\frac{2 \times 6+2-6}{2}=4$. Le pic à 2 200 cm⁻¹ indique une **triple liaison C≡C** et celui à 1 650 cm⁻¹ une **double liaison C=C**. Une triple liaison (2 insaturations) et deux doubles liaisons (2) font bien 4.
+**2)** Deux types de protons seulement : la molécule est symétrique, avec la triple liaison au centre.
+C’est l’**hexa-1,5-dién-3-yne** : $CH_2=CH-C \equiv C-CH=CH_2$. Les deux types de protons sont ceux des groupes $=CH_2$ et ceux des groupes $=CH-$.
+Le benzène est exclu : un seul type de proton et pas de triple liaison. L’hexa-1,5-diyne a aussi deux types de protons, mais pas de double liaison.
+Avec un appareil très précis, les deux protons d’un même $=CH_2$ se distinguent aussi ; l’énoncé simplifie.

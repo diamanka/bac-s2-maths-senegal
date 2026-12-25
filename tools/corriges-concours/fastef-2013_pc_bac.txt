@@ -1,0 +1,49 @@
+# FASTEF 2013 — Physique-chimie, niveau baccalauréat (pages 1 et 3) | ⚗️
+La page 2 du sujet manque. Les questions du turbo-moteur et le début de la chimie ne peuvent donc pas être corrigés.
+= Physique, exercice 1 : le puits de potentiel
+**1°)** Dans la région I, $V=0$ : $-\frac{\hbar^2}{2m}\left(\frac{\partial^2\psi}{\partial x^2}+\frac{\partial^2\psi}{\partial y^2}\right)=E\psi$.
+Avec $\psi=X(x)Y(y)$, on divise par $XY$ : $\frac{X''}{X}+\frac{Y''}{Y}=-\frac{2mE}{\hbar^2}$. Chaque terme ne dépend que d’une variable, donc il est constant : $\frac{X''}{X}=-k_x^2$ et $\frac{Y''}{Y}=-k_y^2$.
+Solutions générales : $X=A\sin k_xx+B\cos k_xx$ et $Y=C\sin k_yy+D\cos k_yy$.
+**Solutions acceptables.** Le potentiel est infini dehors : $\psi$ est nulle sur les bords. En $x=0$, $B=0$ ; en $x=a$, $\sin k_xa=0$, donc $k_x=\frac{n_x\pi}{a}$. De même $k_y=\frac{n_y\pi}{b}$, avec $n_x$ et $n_y$ entiers au moins égaux à 1. Après normalisation :
+$\displaystyle \psi(x,y)=\frac{2}{\sqrt{ab}}\sin\frac{n_x\pi x}{a}\,\sin\frac{n_y\pi y}{b}$
+**2°)** $E=\frac{\hbar^2}{2m}(k_x^2+k_y^2)$, donc
+$\displaystyle E=\frac{\pi^2\hbar^2}{2m}\left(\frac{n_x^2}{a^2}+\frac{n_y^2}{b^2}\right)$
+L’énergie est quantifiée et dépend des deux entiers $n_x$ et $n_y$.
+**3°)** Si $a=b$ : $E=\frac{\pi^2\hbar^2}{2ma^2}(n_x^2+n_y^2)$. Échanger $n_x$ et $n_y$ ne change pas l’énergie : les niveaux où $n_x \neq n_y$ sont **dégénérés**.
+**4°)** $\frac{\pi^2\hbar^2}{2ma^2} \approx 2,41.10^{-17}$ J, soit environ 151 eV.
+- Premier niveau (1 ; 1) : $E=2 \times 151 \approx$ **301 eV**.
+- Deuxième niveau (1 ; 2) et (2 ; 1) : $E=5 \times 151 \approx$ **753 eV**.
+**5°)** La particule est confinée : l’incertitude sur $x$ est au plus de l’ordre de $a$. Pour $n_x=1$, la quantité de mouvement vaut $\pm\frac{\pi\hbar}{a}$, donc $\Delta p_x=\frac{\pi\hbar}{a}$. Le calcul exact donne $\Delta x \approx 0,18\,a$.
+$\Delta x\,\Delta p_x \approx 0,57\,\hbar$, qui est bien supérieur à $\frac{\hbar}{2}$. Il en est de même suivant $y$. Le principe d’incertitude est satisfait ; il explique aussi pourquoi l’énergie minimale n’est pas nulle.
+= Chimie, exercice II : combustion du propane
+Les questions 1 et 2 sont sur la page absente.
+**3)** $C_3H_8+5\,O_2 \rightarrow 3\,CO_2+4\,H_2O$ (tous gazeux).
+**Première méthode : énergies de liaison.** On rompt 2 C−C, 8 C−H et 5 O=O ; on forme 6 C=O et 8 O−H.
+$\Delta H=(2 \times 347+8 \times 414+5 \times 500)-(6 \times 800+8 \times 463)=6506-8504 \approx -2,00.10^3$ kJ/mol
+**Deuxième méthode : enthalpies de formation.** Pour le propane gazeux : $3 \times 720+4 \times 436-(2 \times 347+8 \times 414)=3904-4006=-102$ kJ/mol.
+$\Delta H=3 \times (-394)+4 \times (-242)-(-102)=-2048$ kJ/mol
+Les deux résultats diffèrent d’environ 2,5 % : les énergies de liaison sont des valeurs moyennes. On garde le second.
+**4)** « Conditions adiabatiques » : aucun échange de chaleur avec l’extérieur. Toute l’énergie libérée chauffe les gaz produits, soit 3 moles de $CO_2$ et 4 moles de $H_2O$ :
+$\displaystyle \Delta H_{298}+(3C_p(CO_2)+4C_p(H_2O))(T_f-298)=0$
+$T_f=298+\frac{2048000}{7 \times 30} \approx 10^4$ K.
+Cette valeur est très exagérée : la température réelle ne dépasse guère 3 000 K. En effet, les $C_p$ augmentent avec la température et les molécules se dissocient.
+= Chimie, exercice II : la pile à combustible
+**5) a)** $C_3H_8+6\,H_2O \rightarrow 3\,CO_2+20\,H^++20\,e^-$ : $x=6$, $y=3$, $z=20$, $t=20$.
+**b)** $O_2+4\,H^++4\,e^- \rightarrow 2\,H_2O$.
+**c)** Bilan : $C_3H_8+5\,O_2 \rightarrow 3\,CO_2+4\,H_2O$. Il échange 20 électrons :
+$\Delta G°=-nF\Delta E°=-20 \times 96500 \times 1 \approx -1930$ kJ/mol.
+**d)** Même bilan, mais l’eau est ici **liquide** : la pile fonctionne à 298 K en solution. La liquéfaction de 4 moles d’eau libère $4 \times 41=164$ kJ :
+$\Delta H°=-2048-164=-2212$ kJ/mol.
+**e)** $\Delta S°=\frac{\Delta H°-\Delta G°}{T}=\frac{-2212000+1930000}{300} \approx -940$ J/(K·mol).
+Elle est négative : on passe de 6 moles de gaz à 3 moles de gaz.
+= Chimie, exercice III : solubilité et pH
+**1.** Le précipité $M(OH)_2$ apparaît quand $[M^{2+}][HO^-]^2=K_s$. Les trois ions ont la même concentration : le plus petit $K_s$ précipite d’abord. Ordre : **nickel, magnésium, calcium**.
+**2.** $[HO^-]=\sqrt{\frac{K_s}{10^{-3}}}$ :
+|Ion|[HO⁻] (mol/L)|pH de début|
+|Ni²⁺|10⁻⁷|**7**|
+|Mg²⁺|10⁻⁴|**10**|
+|Ca²⁺|10⁻²|**12**|
+**3.** Le nickel est « entièrement » précipité si $[Ni^{2+}] \leq 10^{-5}$ mol/L : $[HO^-] \geq \sqrt{\frac{10^{-17}}{10^{-5}}}=10^{-6}$, donc pH ≥ 8. Le magnésium ne doit pas précipiter : pH < 10. Il faut donc **8 ≤ pH < 10**.
+**4.** Le pKa du couple $NH_4^+/NH_3$, 9,25, est dans cet intervalle. Le tampon le plus simple a un pH égal au pKa : $[NH_4^+]=[NH_3]$.
+Les deux solutions ont la même concentration : on mélange **50 cm³ de chlorure d’ammonium et 50 cm³ d’ammoniaque**. On obtient 100 cm³ de tampon à pH = 9,25.
+On néglige ici la formation d’ions complexes entre le nickel et l’ammoniac.
