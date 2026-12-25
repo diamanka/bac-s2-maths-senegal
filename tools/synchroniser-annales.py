@@ -1624,6 +1624,29 @@ def main():
                 if doc not in e.setdefault('documents', []): e['documents'].append(doc)
                 for k in ('c','cn','document_en_premier','aide'):
                     e.pop(k, None)
+    # Français L 2025 G2 : original officiel retrouvé sur le site de l'Office.
+    # Conserver la transcription de Claude et le corrigé rédigé, qui expliquent
+    # notamment le décalage imprimé entre les huit questions et les neuf réponses.
+    fr2025_corrige='documents-externes/francais-l-2025-g2-corrige-officiel.pdf'
+    fr2025_transcrit='francais/l1/2025_g2_corrige.pdf'
+    assert hashlib.sha256(Path(fr2025_corrige).read_bytes()).hexdigest() == '8fdaec87c383ba921adc88a33f2edd9fdbc1dfa39b1d45627a41a15ac396b68b'
+    assert hashlib.sha256(Path(fr2025_transcrit).read_bytes()).hexdigest() == '4164fd54641e8a82fcab260bc0f7d731df09b6b2beaa9d7ee978ac5d509276f2'
+    for serie in ('l1','l2'):
+        exact=[e for e in records[serie,'francais'] if (e['y'],e['g'],e.get('code'))==(2025,2,'2025GL01NB0106')]
+        assert len(exact)==1, (serie,'français L 2025 G2',exact)
+        e=exact[0]
+        assert e.get('s') and hashlib.sha256(Path(e['s']).read_bytes()).hexdigest() == '191789626ff5342a378ba3028c2cf03a3a79e64aa8ea163ded8be5b13977fb00', (serie,e)
+        if e.get('c') not in (None,fr2025_transcrit,fr2025_corrige):
+            # Une correction différente ne doit jamais être écrasée.
+            continue
+        e['c']=fr2025_corrige
+        e.pop('cn',None)
+        e.pop('document_en_premier',None)
+        e['aide']='Corrigé officiel Office du Bac (PDF, 2 pages ; numérotation décalée à partir de la question 5)'
+        doc=dict(href=fr2025_transcrit,label='Transcription du corrigé officiel avec repères de numérotation (conservée)')
+        if not any(d.get('href')==doc['href'] for d in e.setdefault('documents',[])):
+            e['documents'].append(doc)
+
     revision = runpy.run_path('tools/fiches-revision.py')
     fiches = revision['charger']()
     def retirer_carte_anglais_2021_redondante():
