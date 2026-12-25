@@ -252,6 +252,7 @@ _S20 = "https://fr.scribd.com/document/948937788/BFEM-2020-TOUTES-LES-MATIERES-S
 for _slug, _a, _c, _f, _u in [
     ("mathematiques", "2024", "", "2024_g1", "https://www.scribd.com/document/769729844/Epreuve-et-corrige-bfem-2024-mathematiques-1er-groupe"),
     ("mathematiques", "2020", "", "2020_g1", _S20),
+    ("physique-chimie", "2024", "", "2024_g1", "https://www.scribd.com/document/1006027683/Epreuve-Bfem-2024-Physique-Chimie-1er-Groupe-copie"),
     ("physique-chimie", "2023", "", "2023_g1", "https://www.scribd.com/document/679095218/EPREUVE-BFEM-2023-PHYSIQUE-CHIMIE-SESSION-NORMALE-1ER-GROUPE-SENEGAL"),
     ("physique-chimie", "2020", "", "2020", _S20),
     ("svt", "2024", "", "2024_g1", "https://www.scribd.com/document/781630943/Bfem-2024-Svt"),
@@ -263,6 +264,18 @@ for _slug, _a, _c, _f, _u in [
 # Énoncé de sunudaara daté 2020, différent de celui du 1er groupe (session normale) : session et groupe inconnus.
 _ajout("mathematiques", "2020", "x", "Transcription · session et groupe non précisés", "Sujet", "2020_transcrit.pdf",
        "Ce n’est pas le sujet du 1<sup>er</sup> groupe de la session normale : le site d’origine ne précise ni la session ni le groupe. " + N_TR, "https://www.sunudaara.com/")
+
+# Recueil public « Maths en herbe » 1990-2012 (esnmaths.wordpress.com), découpé par année.
+# Les pages finales y sont mélangées : 1994 = p5+11, 1996 = p7+10, 1997 = p8+9, 1998 = p12+15, 2002 = p17+22, 2003 = p18+21, 2009 = p30+32.
+_ESN = "https://esnmaths.wordpress.com/wp-content/uploads/2020/07/"
+for _a in "2009 2008 2007 2006 2004 2003 2002 2001 2000 1999 1998 1997 1996 1995 1994 1993 1992 1991 1990".split():
+    _n = "En-tête non vérifié : énoncé retapé dans le recueil « Maths en herbe », source non officielle."
+    if _a in ("2008", "2009"):
+        _n = "Énoncé retapé dans le recueil « Maths en herbe », source non officielle. Il concorde avec une photo de la copie d’examen, sans tampon visible."
+    if _a == "2007":
+        _n += " Le tableau des tailles, placé dans l’exercice 1, appartient à l’exercice 2."
+    _n += f' <a href="{_ESN}correctionbfem1990-2012.pdf" rel="noopener" target="_blank">Corrigés en ligne, non officiels</a>.'
+    _ajout("mathematiques", _a, "1", "Juillet", "Sujet", f"{_a}_recueil.pdf", _n, _ESN + "epreuvebfem1990-2012.pdf")
 
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
@@ -449,6 +462,8 @@ def matiere_corps(slug, nom):
 
 
 LIENS_EXTERNES = [
+    ("https://www.scribd.com/document/781408702/Sujet-Du-1er-Groupe-Bfem-2024-Histoire-Geographie", "BFEM 2024, histoire-géographie, 1er groupe (Scribd)",
+     "Copie tamponnée lisible en ligne, téléchargement réservé aux comptes Scribd. Non ressaisie : elle cite de longs textes d’auteurs."),
     ("https://samabac.sn/bfem-2023-toutes-les-epreuves-proposees-pour-le-1er-groupe", "BFEM 2023, toutes les épreuves du 1er groupe (samabac.sn)",
      "Les images des sujets ne s’affichent plus (erreur 404). À retrouver ailleurs."),
     ("https://samabac.sn/category/epreuves-bfem", "BFEM 2022 et 2024 (samabac.sn)",

@@ -2695,6 +2695,7 @@ Dernières leçons à quatre activités (H5 impérialisme, H17 crise et fascisme
 - Ressaisis d'après des copies tamponnées visibles sur Scribd : maths 2020 g1 et 2024 g1, PC 2020 et 2023 g1, SVT 2020, 2023 g1 et 2024 g1, composition 2020. Figures redessinées, aucun scan publié.
 - PC 2020 remplacé : l'ancienne transcription (sunudaara) donnait C = 2,90·10⁻¹ pour l'éosine, la copie porte 2,90·10⁻².
 - Maths 2020 de sunudaara : ce n'est pas le 1er groupe normal. Gardé avec « session et groupe non précisés » (groupe "x", visible sous « Tous les groupes »).
+- PC 2024 g1 ressaisi. Maths 1990 à 2009 (sauf 2005, déjà en ligne) : recueil public d'esnmaths.wordpress.com découpé par année ; ses pages finales étaient mélangées, correspondance notée dans `tools/generer-college.py`.
 - Non ressaisis (textes d'auteurs ou documents cités) : dictée, texte suivi, langues, HG et EC 2020. Lien dans « Liens externes ».
 
 ### 24/12/2026 — Claude, BFEM par groupe et concours CREM/FASTEF (23 h 55 Paris)
