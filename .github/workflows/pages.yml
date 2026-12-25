@@ -60,7 +60,7 @@ jobs:
           if ! command -v jpegtran >/dev/null; then
             sudo apt-get install -y --no-install-recommends libjpeg-turbo-progs >/dev/null || true
           fi
-          /usr/bin/python3 tools/optimiser-apercus-jpeg.py --root _site --apply --limit 250 --report "$RUNNER_TEMP/apercus-jpeg.json"
+          /usr/bin/python3 tools/optimiser-apercus-jpeg.py --root _site --apply --limit 2000 --report "$RUNNER_TEMP/apercus-jpeg.json"
       - uses: actions/upload-pages-artifact@v3
         with:
           name: ${{ env.PAGES_ARTIFACT }}
