@@ -536,6 +536,8 @@ CONCOURS = {
         ("2022", [("2022", "Culture générale", "2022_culture_generale.pdf", TR + ESEA), ("2022", "Économie du développement", "2022_economie.pdf", TR + ESEA), ("2022", "Mathématiques, option PEGO", "2022_maths_pego.pdf", TR + ESEA)]),
         ("Mathématiques, options ATEGU et DECOF", [("2017", "Session 2017-2018", "2017_maths.pdf", TR + ESEA + "Photo peu nette."), ("2015", "Session 2015", "2015_maths.pdf", TR + ESEA + "Bord de la page coupé : quelques mots complétés entre crochets."), ("2014", "Session 2014", "2014_maths.pdf", TR + ESEA + "Photo peu nette : les nombres douteux sont signalés."), ("2013", "Session 2013-2014", "2013_maths.pdf", TR + ESEA + "Photo peu nette et bord coupé : les passages douteux sont signalés.")]),
         ("Culture générale, sessions plus anciennes", [("2010–2013", "Sessions 2010, 2011 et 2013", "2010_2013_culture_generale.pdf", T_SUNU + " Une longue citation est résumée.")])], ""),
+    "ebad": ("EBAD Dakar", "Test d’entrée à l’École de bibliothécaires, archivistes et documentalistes, UCAD (niveau bac)", [
+        ("Tests d’entrée", [("2008–2015", "Français et culture générale, 2008 et 2015", "2008_2015.pdf", TR + "Énoncés recopiés par un tiers : en-tête non vérifié. Les citations d’auteurs sont résumées.")])], ""),
     "esmt": ("ESMT Dakar", "Concours d’entrée en cycle ingénieur de conception (INGC), École supérieure multinationale des télécommunications (niveau supérieur au bac)", [
         ("2021", [("2021", "Mathématiques", "2021_maths.pdf", TR + ESMT), ("2021", "Physique", "2021_physique.pdf", TR + ESMT + "Figure redessinée.")]),
         ("2019", [("2019", "Physique", "2019_physique.pdf", TR + ESMT + "Circuits redessinés.")]),

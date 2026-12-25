@@ -94,6 +94,8 @@ CODES_COURTS = {
     'philosophie/la/2021_g1_sujet.pdf': '21G02NA0128',
     'philosophie/l2/2021_g2_sujet.pdf': '21G02NB0112',
     'philosophie/l2/2022_g2_sujet.pdf': '22G02NB0112',
+    'physique/l2/2021_g3b_sujet.pdf': '21G24RB0134',
+    'svt/l2/2021_rempl_sujet.pdf': '21G35NB0135',
 }
 # Philosophie : exceptions contrôlées sur les en-têtes et le contenu,
 # indépendantes de l’ancienne présentation HTML.
