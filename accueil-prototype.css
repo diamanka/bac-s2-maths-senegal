@@ -81,3 +81,31 @@
 [data-theme="dark"] .ap-field select:disabled,[data-theme="dark"] .ap-hasard select:disabled{color:#9aabbd;background:#1a2533;border-color:#314256}
 .ap-hasard select{min-height:44px;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:.45rem .65rem;max-width:100%}
 .ap-hasard label{font-weight:600}
+
+
+.ap-stats{margin:1.2rem 0}
+.ap-stats h2{font-size:1.2rem;margin:0 0 .35rem}
+.ap-stats-note{color:var(--ink-2);font-size:.9rem;margin:.35rem 0 .7rem}
+.ap-table-wrap{max-width:100%;overflow-x:auto}
+.ap-stats-table{width:100%;border-collapse:collapse;background:var(--paper);font-size:.95rem}
+.ap-stats-table caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ap-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ap-stats-table th,.ap-stats-table td{border:1px solid var(--line);padding:.42rem .55rem;text-align:left;vertical-align:top}
+.ap-stats-table thead th{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78rem;letter-spacing:.03em;text-transform:uppercase;background:var(--blue-2);color:#fff}
+.ap-stats-table td{font-family:"IBM Plex Mono",ui-monospace,monospace;text-align:right;white-space:nowrap}
+.ap-stats-table tbody th{font-weight:600}
+.ap-stats-table .ap-sub th{font-weight:400;padding-left:1.3rem;color:var(--ink)}
+.ap-stats-table .ap-total th,.ap-stats-table .ap-total td{font-weight:700;background:var(--blue-tint)}
+.ap-pct{color:var(--ink-2);font-weight:400}
+.ap-couverture{margin-top:.7rem;border:1px solid var(--line);border-radius:var(--radius);padding:.35rem .7rem .55rem;background:var(--paper)}
+.ap-couverture summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+[data-theme="dark"] .ap-stats-table thead th{background:#1b3a6b;color:#fff}
+@media (max-width:420px){
+  .ap-stats-table{font-size:.86rem}
+  .ap-stats-table th,.ap-stats-table td{padding:.38rem .4rem}
+  .ap-stats-table .ap-sub th{padding-left:.7rem}
+}
+
+
+/* Sous-menus : le libellé long ne doit pas élargir la page. */
+.lvl .sub a{white-space:normal;overflow-wrap:anywhere}
