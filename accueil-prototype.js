@@ -41,6 +41,7 @@
   var status = document.getElementById("ap-status");
   var randomBtn = document.getElementById("ap-random");
   var randomOut = document.getElementById("ap-random-out");
+  var randomNiveau = document.getElementById("ap-random-niveau");
   var randomSerie = document.getElementById("ap-random-serie");
   var data = null;
 
@@ -53,10 +54,11 @@
     });
   }
 
-  function currentNiveau() {
-    if (!data) return null;
-    return data.niveaux.find(function (n) { return n.id === niveau.value; }) || null;
+  function niveauById(id) {
+    if (!data || !id) return null;
+    return data.niveaux.find(function (n) { return n.id === id; }) || null;
   }
+  function currentNiveau() { return niveauById(niveau.value); }
   function currentSerie() {
     var n = currentNiveau();
     if (!n) return null;
@@ -66,6 +68,27 @@
     var s = currentSerie();
     if (!s) return null;
     return s.matieres.find(function (m) { return m.u === matiere.value; }) || null;
+  }
+
+  function setSeriesControl(select, n, selectedId) {
+    if (!n) {
+      fillSelect(select, [], "Série");
+      select.disabled = true;
+      select.classList.remove("ap-greyed");
+      return;
+    }
+    if (n.series.length === 1) {
+      select.innerHTML = "";
+      select.appendChild(el("option", { value: n.series[0].id }, "Toutes"));
+      select.value = n.series[0].id;
+      select.disabled = true;
+      select.classList.add("ap-greyed");
+      return;
+    }
+    fillSelect(select, n.series.map(function (s) { return { id: s.id, label: s.label }; }), "Série");
+    select.disabled = false;
+    select.classList.remove("ap-greyed");
+    if (selectedId && n.series.some(function (s) { return s.id === selectedId; })) select.value = selectedId;
   }
 
   function updateGo() {
@@ -86,20 +109,7 @@
     }
   }
 
-  function onNiveau() {
-    var n = currentNiveau();
-    serie.disabled = !n;
-    matiere.disabled = true;
-    fillSelect(serie, n ? n.series : [], "Série");
-    fillSelect(matiere, [], "Matière");
-    if (n && n.series.length === 1) {
-      serie.value = n.series[0].id;
-      onSerie();
-      return;
-    }
-    updateGo();
-  }
-  function onSerie() {
+  function fillMatieres() {
     var s = currentSerie();
     matiere.disabled = !s;
     var mats = s ? s.matieres.map(function (m) { return { id: m.u, label: m.label }; }) : [];
@@ -107,39 +117,102 @@
     updateGo();
   }
 
-  function fillRandomSeries() {
-    if (!randomSerie || !data) return;
-    randomSerie.innerHTML = "";
-    var term = data.niveaux.find(function (n) { return n.id === "terminale"; });
-    (term ? term.series : []).forEach(function (s) {
-      if (data.sujets[s.id] && data.sujets[s.id].length) {
-        randomSerie.appendChild(el("option", { value: s.id }, s.label));
-      }
-    });
-    var chosen = currentSerie();
-    if (chosen && data.sujets[chosen.id]) randomSerie.value = chosen.id;
+  function clearDraw() {
+    if (randomOut) randomOut.innerHTML = "";
+  }
+
+  function syncRandomFromFinder() {
+    if (!data || !randomNiveau) return;
+    var n = currentNiveau();
+    if (!n) return;
+    randomNiveau.value = n.id;
+    setSeriesControl(randomSerie, n, serie.value);
+    clearDraw();
+  }
+
+  function onNiveau() {
+    var n = currentNiveau();
+    matiere.disabled = true;
+    fillSelect(matiere, [], "Matière");
+    setSeriesControl(serie, n, "");
+    if (n && n.series.length === 1) {
+      fillMatieres();
+    } else {
+      updateGo();
+    }
+    syncRandomFromFinder();
+  }
+  function onSerie() {
+    fillMatieres();
+    syncRandomFromFinder();
+  }
+
+  function pageForRandom() {
+    var n = niveauById(randomNiveau.value);
+    if (!n) return "";
+    var s = n.series.find(function (item) { return item.id === randomSerie.value; });
+    if (s && s.u) return s.u;
+    if (n.series.length === 1 && n.series[0].u) return n.series[0].u;
+    if (n.id === "bfem") return "college/bfem/";
+    if (n.id === "seconde") return "lycee/seconde/";
+    if (n.id === "premiere") return "lycee/premiere/";
+    if (n.id === "terminale") return "bac.html";
+    if (n.id === "concours") return "concours/";
+    return "";
+  }
+
+  function drawKey() {
+    if (!randomNiveau.value || !randomSerie.value) return "";
+    return randomNiveau.value + "/" + randomSerie.value;
   }
 
   niveau.addEventListener("change", onNiveau);
-  serie.addEventListener("change", function () { onSerie(); fillRandomSeries(); });
+  serie.addEventListener("change", onSerie);
   matiere.addEventListener("change", updateGo);
   go.addEventListener("click", function (e) {
     if (go.getAttribute("aria-disabled") === "true") e.preventDefault();
   });
+
+  randomNiveau.addEventListener("change", function () {
+    var n = niveauById(randomNiveau.value);
+    setSeriesControl(randomSerie, n, "");
+    clearDraw();
+  });
+  randomSerie.addEventListener("change", clearDraw);
 
   randomBtn.addEventListener("click", function () {
     if (!data) {
       randomOut.textContent = "La liste des sujets n’a pas pu être chargée.";
       return;
     }
-    var id = randomSerie.value;
-    var list = data.sujets[id] || [];
+    if (!randomNiveau.value) {
+      randomOut.textContent = "Choisissez une classe avant de tirer un sujet.";
+      return;
+    }
+    var n = niveauById(randomNiveau.value);
+    if (n && n.series.length === 1) randomSerie.value = n.series[0].id;
+    if (!randomSerie.value) {
+      randomOut.textContent = "Choisissez une série avant de tirer un sujet.";
+      return;
+    }
+    var key = drawKey();
+    var list = (data.sujets[key] || []).filter(function (item) {
+      return item.classe === randomNiveau.value && item.serie === randomSerie.value;
+    });
+    randomOut.innerHTML = "";
     if (!list.length) {
-      randomOut.textContent = "Aucun sujet tiré pour cette série.";
+      var label = n ? n.label : "cette classe";
+      var s = n && n.series.find(function (item) { return item.id === randomSerie.value; });
+      if (s && n.series.length > 1) label = s.label;
+      randomOut.appendChild(document.createTextNode("Aucun sujet d’examen n’est disponible pour " + label + ". "));
+      var page = pageForRandom();
+      if (page) {
+        randomOut.appendChild(el("a", { href: hrefFor(page) }, (n && n.series.length > 1 ? "Voir la page de cette série" : "Voir la page de cette classe")));
+        randomOut.appendChild(document.createTextNode("."));
+      }
       return;
     }
     var pick = list[Math.floor(Math.random() * list.length)];
-    randomOut.innerHTML = "";
     var a = el("a", { href: hrefFor(pick.u) }, pick.t);
     randomOut.appendChild(document.createTextNode("Sujet tiré : "));
     randomOut.appendChild(a);
@@ -152,7 +225,10 @@
     data = d;
     fillSelect(niveau, d.niveaux.map(function (n) { return { id: n.id, label: n.label }; }), "Je suis en…");
     niveau.disabled = false;
-    fillRandomSeries();
+    fillSelect(randomNiveau, d.niveaux.map(function (n) { return { id: n.id, label: n.label }; }), "Classe");
+    randomNiveau.disabled = false;
+    setSeriesControl(serie, null, "");
+    setSeriesControl(randomSerie, null, "");
     updateGo();
   }).catch(function () {
     status.textContent = "Le choix guidé est indisponible. Utilisez les cartes ou la recherche.";

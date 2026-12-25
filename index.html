@@ -48,7 +48,7 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
 
 <main class="wrap">
 <p class="ap-note" role="note">Prototype de la page d’accueil, non publié sur le site en ligne.</p>
-<h1>Réviser et s’entraîner, <em>du collège au bac.</em></h1>
+<h1>Réviser et s’entraîner, <em>du collège à l’université.</em></h1>
 
 <div class="ap-top">
   <section class="ap-panel" aria-labelledby="ap-finder-title">
@@ -156,10 +156,12 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
 
 <section class="ap-hasard" aria-labelledby="ap-hasard-title">
   <h2 id="ap-hasard-title">Sujet au hasard</h2>
-  <p>Tire un sujet réel déjà présent sur le site, pour une série du bac.</p>
+  <p>Tire un sujet réel déjà présent sur le site, selon la classe et la série choisies.</p>
   <div class="ap-actions">
+    <label for="ap-random-niveau">Classe</label>
+    <select id="ap-random-niveau" disabled><option value="">Classe</option></select>
     <label for="ap-random-serie">Série</label>
-    <select id="ap-random-serie"><option value="s2">S2</option></select>
+    <select id="ap-random-serie" disabled><option value="">Série</option></select>
     <button class="ap-btn secondary" id="ap-random" type="button">Sujet au hasard</button>
   </div>
   <p class="ap-result" id="ap-random-out" aria-live="polite"></p>

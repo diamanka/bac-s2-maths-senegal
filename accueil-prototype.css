@@ -76,3 +76,8 @@
   .ap-viewport .ap-track,.ap-viewport.is-playing .ap-track{animation:none!important}
   .ap-clone{display:none!important}
 }
+
+.ap-field select:disabled,.ap-hasard select:disabled{opacity:1;color:#5c6b7c;background:#e4ebf1;border-color:#c5d2de;cursor:not-allowed}
+[data-theme="dark"] .ap-field select:disabled,[data-theme="dark"] .ap-hasard select:disabled{color:#9aabbd;background:#1a2533;border-color:#314256}
+.ap-hasard select{min-height:44px;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:.45rem .65rem;max-width:100%}
+.ap-hasard label{font-weight:600}
