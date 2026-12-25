@@ -2318,6 +2318,10 @@ def main():
     # Même point d’installation et même nom, quelle que soit la page ouverte.
     for p in sorted(Path('.').glob('**/*.html')):
         if any(part.startswith('.') for part in p.parts): continue
+        # Les fragments de cours BFEM alimentent le générateur ; seuls les documents
+        # HTML complets doivent recevoir les balises d’en-tête du site.
+        if p.parts[:2] == ('tools', 'fiches-bfem'):
+            continue
         h=read(p)
         if re.search(r'\bhttp-equiv=["\']refresh["\']',h,re.I): continue
         tags=''
