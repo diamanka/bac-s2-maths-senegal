@@ -40,3 +40,17 @@ html.lvl-on .th-toggle{top:calc(var(--lvl-h,0px) + 10px)}
 /* Onglet actif et survol de la barre commune : texte jaune et soulignement jaune de 2 px.
    Contraste du jaune #fdef42 : 9,4:1 sur le bleu #1b3a6b, 6,2:1 sur le fond de survol, 15,8:1 en sombre. Grok, 25/12/2026, demande d'Ousmane. */
 .lvl a.l:hover,.lvl li:focus-within>a.l,.lvl li:hover>a.l,.lvl a.l[aria-current="page"],.lvl button.l:hover{color:#fdef42;box-shadow:inset 0 -2px 0 #fdef42}
+
+
+/* Bouton discret « Retour en haut » (Grok, 26/12/2026, demande d'Ousmane) : ajouté par site-nav.js sur toutes les pages,
+   visible après un défilement suffisant, en bas à droite, au-dessus des pastilles « ← Accueil » / « ⌕ Recherche » quand elles existent. */
+.lvl-top{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(var(--lvl-top-b,14px) + env(safe-area-inset-bottom,0px));z-index:58;width:46px;height:46px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;padding:0;margin:0;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:#1b3a6b;color:#fff;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.18);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .2s ease,transform .2s ease,visibility 0s linear .2s,background-color .15s ease,color .15s ease,bottom .15s ease}
+.lvl-top.is-visible{opacity:1;visibility:visible;transform:none;transition:opacity .2s ease,transform .2s ease,visibility 0s,background-color .15s ease,color .15s ease,bottom .15s ease}
+.lvl-top svg{display:block;width:22px;height:22px;pointer-events:none}
+.lvl-top:hover,.lvl-top:focus-visible{background:#fdef42;color:#16212e;border-color:#fdef42}
+.lvl-top:focus-visible{outline:2px solid #fdef42;outline-offset:3px}
+[data-theme="dark"] .lvl-top{background:#0b121b;color:#fff;border-color:rgba(232,240,247,.4)}
+[data-theme="dark"] .lvl-top:hover,[data-theme="dark"] .lvl-top:focus-visible{background:#fdef42;color:#16212e;border-color:#fdef42}
+@media (max-width:420px){.lvl-top{right:calc(8px + env(safe-area-inset-right,0px))}}
+@media (prefers-reduced-motion:reduce){.lvl-top,.lvl-top.is-visible{transition:none;transform:none}}
+@media print{.lvl-top{display:none!important}}

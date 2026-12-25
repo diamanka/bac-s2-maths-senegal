@@ -93,6 +93,52 @@ function bind(nav){
  });
  document.addEventListener("click",function(e){if(!nav.contains(e.target))closeAll()});
 }
+function backToTop(){
+ if(document.querySelector(".lvl-top"))return;
+ var btn=document.createElement("button");
+ btn.type="button";btn.className="lvl-top";
+ btn.setAttribute("aria-label","Retour en haut");btn.title="Retour en haut";
+ btn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+ document.body.appendChild(btn);
+ var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)");
+ var small=window.matchMedia&&matchMedia("(max-width:420px)");
+ function place(){
+  var base=small&&small.matches?8:14,b=base;
+  var pills=document.querySelectorAll(".nav-pills,.home-pill");
+  for(var i=0;i<pills.length;i++){
+   var e=pills[i];
+   if(e.classList.contains("home-pill")&&e.closest(".nav-pills"))continue;
+   var cs=getComputedStyle(e);
+   if(cs.position!=="fixed"||cs.display==="none"||cs.visibility==="hidden")continue;
+   var r=e.getBoundingClientRect();
+   if(r.width<=0||r.height<=0)continue;
+   // Seulement les éléments flottants du bas de l'écran, côté droit.
+   if(r.top<window.innerHeight*0.5||r.right<window.innerWidth*0.5)continue;
+   b=Math.max(b,Math.round(window.innerHeight-r.top)+10);
+  }
+  btn.style.setProperty("--lvl-top-b",b+"px");
+ }
+ function update(){
+  var show=window.scrollY>360;
+  if(show&&!btn.classList.contains("is-visible"))place();
+  btn.classList.toggle("is-visible",show);
+  if(show)btn.removeAttribute("tabindex");else{if(document.activeElement===btn)btn.blur();btn.setAttribute("tabindex","-1")}
+  btn.setAttribute("aria-hidden",show?"false":"true");
+ }
+ btn.addEventListener("click",function(){
+  var smooth=!(reduce&&reduce.matches);
+  try{window.scrollTo({top:0,left:0,behavior:smooth?"smooth":"instant"})}catch(e){var h=document.documentElement,pv=h.style.scrollBehavior;if(!smooth)h.style.scrollBehavior="auto";window.scrollTo(0,0);if(!smooth)h.style.scrollBehavior=pv}
+  var nav=document.querySelector("nav.lvl a.l");
+  if(nav){try{nav.focus({preventScroll:true})}catch(e){}}
+ });
+ var ticking=false;
+ window.addEventListener("scroll",function(){if(ticking)return;ticking=true;requestAnimationFrame(function(){ticking=false;update()})},{passive:true});
+ window.addEventListener("resize",function(){place();update()});
+ // Les pastilles « ← Accueil » peuvent être ajoutées après coup par d'autres scripts.
+ if(window.MutationObserver)new MutationObserver(function(){if(btn.classList.contains("is-visible"))place()}).observe(document.body,{childList:true,subtree:false});
+ setTimeout(place,800);
+ update();
+}
 function run(){
  if(framed||redir)return;
  var nav=document.querySelector("nav.lvl");
@@ -116,6 +162,7 @@ function run(){
  var setH=function(){var h=nav.offsetHeight;root.style.setProperty("--lvl-h",h+"px");spacer.style.height=h+"px"};
  setH();
  if(window.ResizeObserver)new ResizeObserver(setH).observe(nav);else window.addEventListener("resize",setH);
+ backToTop();
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
 })();
