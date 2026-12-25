@@ -2728,6 +2728,9 @@ Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://f
 - Bac : maths L 2012 (12 G 22 A 01), la copie archivée a elle aussi ses formules effacées. Philosophie 2008 en archive : série G seulement.
 - Même archive, à exploiter ensuite : Concours général 2004 à 2017 (`terminales.examen.sn/tele/cg/`), CFEE et entrée en sixième 1992 à 2012 (`cm2.examen.sn`).
 
+### Huitième vague (25/12/2026, Claude) : CFEE et entrée en sixième
+- Nouvelle page `concours/cfee/` : 47 sujets, 1992 à 2012 (calcul, questions de cours, rédaction, dictée). Source : archive publique de `cm2.examen.sn`, mise en page RESAFAD. Calcul 1994 écarté : identique à 1993. À valider par Ousmane (niveau primaire, hors collège et lycée).
+
 ### Septième vague (25/12/2026, Claude) : Concours général sénégalais
 - Nouvelle page `concours/concours-general/` : 159 sujets officiels et 8 transcriptions, première et terminale, 2004 à 2010, 2014, 2015 et 2017, toutes matières (langues, latin, grec, comptabilité, électrotechnique, études islamiques comprises). Source : archive publique de `terminales.examen.sn/tele/cg/`.
 - Ajout de 8 transcriptions : maths première 2022 et 2024, maths terminale 2025 et 2026 (2026 incomplète : introduction du problème 2 absente), histoire terminale 2021, histoire première 2014, géographie terminale 2014, anglais première 2025 (page 5 absente).

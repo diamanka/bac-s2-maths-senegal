@@ -10,6 +10,7 @@ BASE = Path(__file__).resolve().parent.parent / "concours"
 TR = "Transcription non officielle : sujet ressaisi d’après une copie consultable en ligne. "
 T_EPT = "Énoncé ressaisi d’après une copie lisible en ligne, à l’en-tête de la République du Sénégal et de l’École polytechnique de Thiès. Transcription non officielle."
 CG_V = TR + "En-tête du Concours général sénégalais visible sur la copie. "
+T_CFEE = "Sujet mis en page par le RESAFAD Sénégal avec le soutien de l’OIF. L’en-tête officiel de l’épreuve n’est pas visible. Fichier repris de l’archive publique du site CM2 Examen."
 T_CG = "Sujet officiel, avec l’en-tête du Concours général sénégalais et son code. Fichier repris de l’archive publique du site Terminales Examen."
 CG_Y = " Année à vérifier : le code est celui de 2015, mais l’en-tête porte 2014."
 CG_F = " Attention : certaines formules sont effacées dans le fichier d’origine."
@@ -269,6 +270,63 @@ CONCOURS = {
         ]),
     ], ""),
     # FIN concours general
+    "cfee": ("CFEE et entrée en sixième", "Certificat de fin d’études élémentaires, classe de CM2", [
+        ("Calcul", [
+            ("2012", "Calcul", "calcul_2012.pdf", T_CFEE),
+            ("2010", "Calcul", "calcul_2010.pdf", T_CFEE),
+            ("2009", "Calcul", "calcul_2009.pdf", T_CFEE),
+            ("2008", "Calcul", "calcul_2008.pdf", T_CFEE),
+            ("2007", "Calcul", "calcul_2007.pdf", T_CFEE),
+            ("2006", "Calcul", "calcul_2006.pdf", T_CFEE),
+            ("2005", "Calcul", "calcul_2005.pdf", T_CFEE),
+            ("2003", "Calcul", "calcul_2003.pdf", T_CFEE),
+            ("1993", "Calcul", "calcul_1993.pdf", T_CFEE + " Le même texte est aussi classé à l’année 1994 dans l’archive."),
+            ("1992", "Calcul", "calcul_1992.pdf", T_CFEE),
+        ]),
+        ("Questions de cours", [
+            ("2012", "Questions de cours", "cours_2012.pdf", T_CFEE),
+            ("2010", "Questions de cours", "cours_2010.pdf", T_CFEE),
+            ("2009", "Questions de cours", "cours_2009.pdf", T_CFEE),
+            ("2008", "Questions de cours", "cours_2008.pdf", T_CFEE),
+            ("2007", "Questions de cours", "cours_2007.pdf", T_CFEE),
+            ("2006", "Questions de cours", "cours_2006.pdf", T_CFEE),
+            ("2005", "Questions de cours", "cours_2005.pdf", T_CFEE),
+            ("2004", "Questions de cours", "cours_2004.pdf", T_CFEE),
+            ("2000", "Questions de cours", "cours_2000.pdf", T_CFEE),
+            ("1994", "Questions de cours", "cours_1994.pdf", T_CFEE),
+            ("1993", "Questions de cours", "cours_1993.pdf", T_CFEE),
+        ]),
+        ("Rédaction", [
+            ("2012", "Rédaction", "redaction_2012.pdf", T_CFEE),
+            ("2011", "Rédaction", "redaction_2011.pdf", T_CFEE),
+            ("2010", "Rédaction", "redaction_2010.pdf", T_CFEE),
+            ("2009", "Rédaction", "redaction_2009.pdf", T_CFEE),
+            ("2008", "Rédaction", "redaction_2008.pdf", T_CFEE),
+            ("2007", "Rédaction", "redaction_2007.pdf", T_CFEE),
+            ("2006", "Rédaction", "redaction_2006.pdf", T_CFEE),
+            ("2005", "Rédaction", "redaction_2005.pdf", T_CFEE),
+            ("2001", "Rédaction", "redaction_2001.pdf", T_CFEE),
+            ("1997", "Rédaction", "redaction_1997.pdf", T_CFEE),
+            ("1995", "Rédaction", "redaction_1995.pdf", T_CFEE),
+            ("1994", "Rédaction", "redaction_1994.pdf", T_CFEE),
+        ]),
+        ("Dictée et questions", [
+            ("2012", "Dictée et questions", "dictee_2012.pdf", T_CFEE),
+            ("2011", "Dictée et questions", "dictee_2011.pdf", T_CFEE),
+            ("2010", "Dictée et questions", "dictee_2010.pdf", T_CFEE),
+            ("2009", "Dictée et questions", "dictee_2009.pdf", T_CFEE),
+            ("2008", "Dictée et questions", "dictee_2008.pdf", T_CFEE),
+            ("2007", "Dictée et questions", "dictee_2007.pdf", T_CFEE),
+            ("2006", "Dictée et questions", "dictee_2006.pdf", T_CFEE),
+            ("2005", "Dictée et questions", "dictee_2005.pdf", T_CFEE),
+            ("2003", "Dictée et questions", "dictee_2003.pdf", T_CFEE),
+            ("2000", "Dictée et questions", "dictee_2000.pdf", T_CFEE),
+            ("1999", "Dictée et questions", "dictee_1999.pdf", T_CFEE),
+            ("1996", "Dictée et questions", "dictee_1996.pdf", T_CFEE),
+            ("1994", "Dictée et questions", "dictee_1994.pdf", T_CFEE),
+            ("1993", "Dictée et questions", "dictee_1993.pdf", T_CFEE),
+        ]),
+    ], ""),
     "fastef": ("FASTEF", "Concours d’entrée à la FASTEF (UCAD, Dakar) · sujets publics", [
         ("Histoire-géographie", [
             ("2024", "Niveau licence", "2024_hg_licence.pdf", UCAD), ("2024", "Niveau master", "2024_hg_master.pdf", UCAD),
