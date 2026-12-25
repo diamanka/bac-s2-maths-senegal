@@ -171,3 +171,36 @@
 
 .ap-badge-autres{background:#f3efe6;color:#5c4a32;border-color:#ddd2bf}
 [data-theme="dark"] .ap-badge-autres{background:#2c2820;color:#ead9bc;border-color:#5a4e3a}
+
+/* Fil d’actualités : sujet coloré avant les deux-points, phrase descriptive en couleur de texte,
+   date et source discrètes. Teintes par catégorie, contraste ≥ 4,5:1 en clair et en sombre. */
+#ap-feed{--feed-education:#1b3a6b;--feed-concours:#8a2a24;--feed-universites:#0d5c56;--feed-site:#4338ca;--feed-autres:#7a4a00}
+[data-theme="dark"] #ap-feed{--feed-education:#9cc0ff;--feed-concours:#ffb0a8;--feed-universites:#6fd6c8;--feed-site:#c3b8ff;--feed-autres:#f0c27a}
+#ap-feed .ap-feed-head{border-bottom:2px solid var(--ink);padding-bottom:.45rem;margin-bottom:.75rem}
+#ap-feed .ap-feed-head h2{font-size:1.35rem;letter-spacing:-.005em}
+#ap-feed .ap-item{position:relative;padding:.72rem .2rem .72rem .8rem;border-left:3px solid var(--line);transition:background-color .15s}
+#ap-feed .ap-item-education{border-left-color:var(--feed-education)}
+#ap-feed .ap-item-concours{border-left-color:var(--feed-concours)}
+#ap-feed .ap-item-universites{border-left-color:var(--feed-universites)}
+#ap-feed .ap-item-site{border-left-color:var(--feed-site)}
+#ap-feed .ap-item-autres{border-left-color:var(--feed-autres)}
+#ap-feed .ap-item:hover,#ap-feed .ap-item:focus-visible{background:var(--blue-tint)}
+#ap-feed .ap-item b.ap-title,#ap-feed .ap-pin a.ap-title{display:block;line-height:1.38;color:var(--ink)}
+#ap-feed .ap-title-split{font-weight:400}
+#ap-feed .ap-title-plain{font-weight:600}
+#ap-feed .ap-desc{font-weight:400;color:var(--ink)}
+#ap-feed .ap-subject{font-weight:600}
+#ap-feed .ap-subject-education{color:var(--feed-education)}
+#ap-feed .ap-subject-concours{color:var(--feed-concours)}
+#ap-feed .ap-subject-universites{color:var(--feed-universites)}
+#ap-feed .ap-subject-site{color:var(--feed-site)}
+#ap-feed .ap-subject-autres{color:var(--feed-autres)}
+#ap-feed .ap-pin{border-left-width:4px;padding:.7rem .85rem .75rem}
+#ap-feed .ap-pin .ap-kicker{font-weight:600;letter-spacing:.08em}
+#ap-feed .ap-meta{color:var(--ink-2);font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.74rem;line-height:1.45;margin-top:.28rem;letter-spacing:.005em}
+#ap-feed .ap-badge{margin-bottom:.3rem}
+@media (prefers-reduced-motion:reduce){#ap-feed .ap-item{transition:none}}
+
+/* À la une : même traitement que les éléments du fil (pas de soulignement permanent). */
+#ap-feed .ap-pin a{text-decoration:none}
+#ap-feed .ap-pin a:hover,#ap-feed .ap-pin a:focus-visible{text-decoration:underline}

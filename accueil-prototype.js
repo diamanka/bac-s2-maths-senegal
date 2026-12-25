@@ -264,12 +264,45 @@
     return el("span", { class: "ap-badge ap-badge-" + badge.key }, badge.label);
   }
 
+  /* Sujet avant les deux-points : « Mirador : … », « ESP : … ».
+     On ne colore le préfixe que s'il est un vrai sujet court (≤ 40 caractères,
+     au moins une lettre, pas une heure comme « 23 h 59 » ou « 12:30 »). */
+  function splitSubject(titre) {
+    var t = String(titre || "");
+    var i = t.indexOf(":");
+    if (i <= 0) return null;
+    var subject = t.slice(0, i).replace(/\s+$/, "");
+    var rest = t.slice(i + 1);
+    if (!subject || subject.length > 40) return null;
+    if (!/[A-Za-zÀ-ÖØ-öø-ÿ]/.test(subject)) return null;
+    if (!rest.trim()) return null;
+    if (/\d\s*h\s*$/i.test(subject) || /^\d{2}/.test(rest)) return null;
+    return { subject: subject, rest: rest.replace(/^\s+/, "") };
+  }
+
+  function fillTitle(node, item) {
+    var key = feedBadge(item).key;
+    var parts = splitSubject(item.titre);
+    node.classList.add("ap-title");
+    if (!parts) {
+      node.classList.add("ap-title-plain");
+      node.textContent = item.titre;
+      return node;
+    }
+    node.classList.add("ap-title-split");
+    node.appendChild(el("span", { class: "ap-subject ap-subject-" + key }, parts.subject + " :"));
+    node.appendChild(document.createTextNode(" "));
+    node.appendChild(el("span", { class: "ap-desc" }, parts.rest));
+    return node;
+  }
+
   function itemNode(item, clone) {
     var a = el("a", { class: "ap-item", href: hrefFor(item.url) });
     if (/^https?:/i.test(item.url)) { a.target = "_blank"; a.rel = "noopener"; }
     if (clone) a.setAttribute("tabindex", "-1");
+    a.classList.add("ap-item-" + feedBadge(item).key);
     a.appendChild(badgeNode(item));
-    a.appendChild(el("b", null, item.titre));
+    a.appendChild(fillTitle(el("b"), item));
     a.appendChild(el("span", { class: "ap-meta" }, (item.date_libelle || item.date) + (item.source ? " · " + item.source : "")));
     return a;
   }
@@ -291,7 +324,7 @@
       pinBox.hidden = false;
       pinBox.appendChild(el("div", { class: "ap-kicker" }, "À la une"));
       pinBox.appendChild(badgeNode(pinned));
-      var a = el("a", { href: hrefFor(pinned.url) }, pinned.titre);
+      var a = fillTitle(el("a", { href: hrefFor(pinned.url) }), pinned);
       if (/^https?:/i.test(pinned.url)) { a.target = "_blank"; a.rel = "noopener"; }
       pinBox.appendChild(a);
       pinBox.appendChild(el("span", { class: "ap-meta" }, (pinned.date_libelle || pinned.date) + (pinned.source ? " · " + pinned.source : "")));
