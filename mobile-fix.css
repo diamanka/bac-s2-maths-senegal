@@ -111,6 +111,12 @@ body > .nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;
   .exercices-ui ul>li a{min-height:44px}
 }
 
+/* Harmonisation des arrière-plans avec la page d'accueil (Grok, 25/12/2026) : fond bleu très clair quadrillé en mode clair, bleu nuit en mode sombre. Les pages de lecture de documents (body.doc-page, html.doc-lecture) gardent leur propre fond. */
+@media screen{
+html:not(.doc-lecture) body:not(.doc-page){background-color:#f2f8fc!important;background-image:linear-gradient(rgba(22,33,46,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(22,33,46,.055) 1px,transparent 1px)!important;background-size:24px 24px!important;background-attachment:scroll!important}
+html:not(.doc-lecture)[data-theme="dark"] body:not(.doc-page){background-color:#101822!important;background-image:linear-gradient(rgba(232,240,247,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(232,240,247,.05) 1px,transparent 1px)!important;background-size:24px 24px!important}
+}
+
 /* Cartes des matières (terminale) : couleur, icône et motif propres à chaque matière et série */
 a.ch[href^="maths/"],a.ch[href*="/maths/"]{position:relative;overflow:hidden;background:linear-gradient(135deg,#1b5fc4,#306ba8);border:0;border-radius:18px;padding:18px;color:#fff;box-shadow:0 2px 6px rgba(20,30,60,.15)}
 a.ch[href^="maths/"] b,a.ch[href*="/maths/"] b,a.ch[href^="maths/"] small,a.ch[href*="/maths/"] small{position:relative;z-index:1;color:#fff}a.ch[href^="maths/"] small,a.ch[href*="/maths/"] small{opacity:1}

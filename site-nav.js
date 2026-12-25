@@ -1,13 +1,113 @@
+/* Barre des niveaux commune : Accueil · Collège · Lycée · Concours · Liens utiles · Contact.
+   Harmonisation avec la page d'accueil (Grok, 25/12/2026).
+   - Complète une barre .lvl existante (ajoute Liens utiles et Contact, complète le sous-menu Concours sans rien retirer).
+   - Insère la barre en haut des pages qui n'en ont pas (pages chargées avec site-nav.js au déploiement).
+   - Harmonise le pied de page seulement s'il ne contient que la mention standard du site.
+   - Ne s'exécute pas dans un cadre intégré (lecteur de corrigés) ni sur une redirection. */
 (function(){
-var nav=document.querySelector(".lvl");if(!nav)return;
-var touch=window.matchMedia&&matchMedia("(hover:none)").matches;
-function closeAll(){nav.querySelectorAll("li.open").forEach(function(l){l.classList.remove("open")})}
-nav.querySelectorAll("li.has>a.l").forEach(function(a){
- a.addEventListener("click",function(e){
-  if(!touch)return;
-  var li=a.parentNode;
-  if(!li.classList.contains("open")){e.preventDefault();closeAll();li.classList.add("open")}
- })
-});
-document.addEventListener("click",function(e){if(!nav.contains(e.target))closeAll()});
+var self=document.currentScript;
+var src=self?self.getAttribute("src")||"":"";
+var prefix=src.replace(/site-nav\.js.*$/,"");
+if(!self){var all=document.querySelectorAll('script[src*="site-nav.js"]');if(all.length)prefix=(all[all.length-1].getAttribute("src")||"").replace(/site-nav\.js.*$/,"")}
+var framed=false;try{framed=window.self!==window.top}catch(e){framed=true}
+var redir=!!document.querySelector('meta[http-equiv="refresh" i]');
+var CONCOURS=[["crem/","CREM"],["concours-general/","Concours général"],["cfee/","CFEE, entrée en 6e"],["fastef/","FASTEF"],["sante/","Santé"],["douanes/","Douanes"],["police/","Police"],["gendarmerie/","Gendarmerie"],["armee/","Armée"],["ecoles-militaires/","Écoles militaires (6e)"],["ensa/","ENSA Thiès"],["esp/","ESP Dakar"],["cnft/","Eaux et forêts (CNFT)"],["lsed/","Lycée de Diourbel"],["ept/","EPT Thiès"],["esea/","ESEA (ex-ENEA)"],["esmt/","ESMT Dakar"],["ipsl/","IPSL Saint-Louis"],["ena/","ENA"],["greffe/","Greffe et magistrature"],["liens-externes/","Liens externes"]];
+function el(html){var d=document.createElement("div");d.innerHTML=html;return d.firstChild}
+function concoursSub(){return CONCOURS.map(function(c){return '<a href="'+prefix+'concours/'+c[0]+'">'+c[1]+'</a>'}).join("")}
+function buildNav(){
+ return el('<nav class="lvl" aria-label="Niveaux"><ul>'
+ +'<li><a class="l" href="'+prefix+'index.html">Accueil</a></li>'
+ +'<li class="has"><a class="l" href="'+prefix+'college/">Collège</a><div class="sub"><a href="'+prefix+'college/bfem/">Troisième – BFEM</a></div></li>'
+ +'<li class="has"><a class="l" href="'+prefix+'lycee/">Lycée</a><div class="sub"><a href="'+prefix+'lycee/seconde/">Seconde</a><a href="'+prefix+'lycee/premiere/">Première</a><a href="'+prefix+'bac.html">Terminale – BAC</a></div></li>'
+ +'<li class="has"><a class="l" href="'+prefix+'concours/">Concours</a><div class="sub">'+concoursSub()+'</div></li>'
+ +'<li><a class="l" href="'+prefix+'universites/">Liens utiles</a></li>'
+ +'<li><a class="l" href="'+prefix+'contact/">Contact</a></li>'
+ +'</ul></nav>');
+}
+function pathOf(a){try{return new URL(a.getAttribute("href"),location.href).pathname}catch(e){return ""}}
+function rootPath(){try{return new URL(prefix||"./",location.href).pathname}catch(e){return "/"}}
+function markCurrent(nav){
+ var root=rootPath(),here=location.pathname,rel=here.indexOf(root)===0?here.slice(root.length):here;
+ var top=null;
+ if(rel===""||rel==="index.html")top="index.html";
+ else if(/^(college)\//.test(rel))top="college/";
+ else if(/^(lycee)\//.test(rel)||rel==="bac.html")top="lycee/";
+ else if(/^concours\//.test(rel))top="concours/";
+ else if(/^universites\//.test(rel))top="universites/";
+ else if(/^contact\//.test(rel))top="contact/";
+ if(!top)return;
+ var links=nav.querySelectorAll("ul>li>a.l");
+ var already=nav.querySelector('ul>li>a.l[aria-current="page"]');
+ if(already)return;
+ for(var i=0;i<links.length;i++){
+  var p=pathOf(links[i]);
+  var r=p.indexOf(root)===0?p.slice(root.length):p;
+  if(r===top||(top==="index.html"&&r==="")){links[i].setAttribute("aria-current","page");break}
+ }
+}
+function complete(nav){
+ var ul=nav.querySelector("ul");if(!ul)return;
+ var tops=ul.querySelectorAll(":scope>li>a.l");
+ var hasLiens=false,hasContact=false,concoursLi=null;
+ for(var i=0;i<tops.length;i++){
+  var t=(tops[i].textContent||"").trim();
+  if(t==="Liens utiles"||t==="Universités")hasLiens=true;
+  if(t==="Contact")hasContact=true;
+  if(t==="Concours")concoursLi=tops[i].parentNode;
+ }
+ if(concoursLi){
+  var sub=concoursLi.querySelector(".sub");
+  if(sub){
+   var present={};
+   sub.querySelectorAll("a").forEach(function(a){var p=pathOf(a).replace(/index\.html$/,"");present[p]=true});
+   CONCOURS.forEach(function(c){
+    var target=prefix+"concours/"+c[0];
+    var p;try{p=new URL(target,location.href).pathname}catch(e){return}
+    if(!present[p]){var a=document.createElement("a");a.href=target;a.textContent=c[1];sub.appendChild(a)}
+   });
+  }
+ }
+ if(!hasLiens)ul.appendChild(el('<li><a class="l" href="'+prefix+'universites/">Liens utiles</a></li>'));
+ if(!hasContact)ul.appendChild(el('<li><a class="l" href="'+prefix+'contact/">Contact</a></li>'));
+}
+function footer(){
+ var f=document.querySelector("footer");if(!f||f.querySelector(".foot-links"))return;
+ var txt=(f.textContent||"").replace(/\s+/g," ").trim();
+ if(txt!=="Annales Bac Sénégal · sujets, corrigés et fiches pour les élèves du Sénégal.")return;
+ var d=document.createElement("div");d.className="foot-links";
+ [["college/","Collège"],["lycee/","Lycée"],["concours/","Concours"],["universites/","Liens utiles"],["recherche/","Recherche"]].forEach(function(x){
+  var a=document.createElement("a");a.href=prefix+x[0];a.textContent=x[1];d.appendChild(a)});
+ var host=f.querySelector(":scope>.wrap")||f;
+ host.appendChild(d);
+ f.classList.add("lvl-foot");
+}
+function bind(nav){
+ var touch=window.matchMedia&&matchMedia("(hover:none)").matches;
+ function closeAll(){nav.querySelectorAll("li.open").forEach(function(l){l.classList.remove("open")})}
+ nav.querySelectorAll("li.has>a.l").forEach(function(a){
+  a.addEventListener("click",function(e){
+   if(!touch)return;
+   var li=a.parentNode;
+   if(!li.classList.contains("open")){e.preventDefault();closeAll();li.classList.add("open")}
+  })
+ });
+ document.addEventListener("click",function(e){if(!nav.contains(e.target))closeAll()});
+}
+function run(){
+ if(framed||redir)return;
+ var nav=document.querySelector("nav.lvl");
+ if(!nav){
+  if(!document.body)return;
+  nav=buildNav();
+  nav.setAttribute("data-lvl-injected","");
+  document.body.insertBefore(nav,document.body.firstChild);
+  markCurrent(nav);
+ }else{
+  complete(nav);
+  markCurrent(nav);
+ }
+ bind(nav);
+ footer();
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
 })();

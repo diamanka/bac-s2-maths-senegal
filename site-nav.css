@@ -14,3 +14,10 @@
 /* Petits écrans : menu compact, jamais plus large que l'écran */
 .lvl{max-width:100vw;overflow-x:clip}.lvl a.l{white-space:nowrap}
 @media (max-width:420px){.lvl{font-size:13px}.lvl ul{padding:0 .3rem}.lvl a.l{padding:.6rem .5rem;letter-spacing:0}.lvl li.has>a.l::after{margin-left:.1em}}
+/* Harmonisation avec la page d'accueil (Grok, 25/12/2026) : pied de page complété par site-nav.js */
+footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5rem}
+footer .foot-links a{color:var(--blue,#1b5fc4);text-decoration:none}
+footer .foot-links a:hover{text-decoration:underline}
+footer.lvl-foot{border-top:1px solid var(--line,#d5e2ec);padding:1.2rem 1.1rem 2rem;color:var(--ink-2,var(--mut,#54627a));font-size:.9rem;margin-top:2rem;max-width:none;text-align:left}
+footer.lvl-foot>.wrap{max-width:1120px;margin:0 auto;padding:0}
+[data-theme="dark"] footer .foot-links a{color:var(--blue,#8fb3ff)}

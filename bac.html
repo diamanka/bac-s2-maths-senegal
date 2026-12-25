@@ -248,27 +248,7 @@ footer a:hover{text-decoration-color:var(--signal)}
     <p><a class="cta" href="corrections/Index-sujets-manquants.html">Sujets manquants 2006–2026 <span class="arr" aria-hidden="true">→</span></a></p>
     <p><a class="cta" href="corrections/Index-sujets-sans-corrige.html">Sujets sans corrigé <span class="arr" aria-hidden="true">→</span></a></p>
     <p><a class="cta" href="corrections/Index-liens-documents-externes.html">Liens des documents externes <span class="arr" aria-hidden="true">→</span></a></p>
-    <div class="search" id="recherche">
-      <form id="searchForm" role="search" aria-label="Rechercher une épreuve">
-        <span class="prompt" aria-hidden="true">&gt;</span>
-        <input id="q" type="search" autocomplete="off" spellcheck="false"
-               placeholder="S2 maths 2024, philo L2, physique…"
-               aria-label="Rechercher par série, matière ou année">
-        <button type="submit">Chercher</button>
-      </form>
-      <div class="tags" role="group" aria-label="Recherches rapides">
-        <button type="button" data-q="S2 maths">#S2 · Maths</button>
-        <button type="button" data-q="2026">#Session 2026</button>
-        <button type="button" data-q="L2 français">#L2 · Français</button>
-        <button type="button" data-q="STEG">#STEG</button>
-        <button type="button" data-q="philosophie">#Philosophie</button>
-      </div>
-      <div class="results" id="results" aria-live="polite">
-        <p class="count" id="resCount"></p>
-        <div id="resList"></div>
-        <p class="more"><a id="moreLink" href="recherche/">Recherche complète : fiches, exercices, corrigés <span aria-hidden="true">→</span></a></p>
-      </div>
-    </div>
+    <p class="more"><a id="moreLink" href="recherche/">Recherche complète : fiches, exercices, corrigés <span aria-hidden="true">→</span></a></p>
 
     <div class="stats" role="group" aria-label="Le site en chiffres">
       <div><b>1997–2026</b><span>30 sessions d'annales</span></div>
@@ -548,11 +528,13 @@ function run(){
   const terme=q.value.trim();
   moreLink.href="recherche/"+(terme?"?q="+encodeURIComponent(terme):"");
 }
+if(q&&document.getElementById("searchForm")){
 document.getElementById("searchForm").addEventListener("submit",ev=>{ev.preventDefault();run();resBox.scrollIntoView({behavior:"smooth",block:"nearest"});});
 q.addEventListener("input",()=>{ if(q.value.trim().length>1) run(); else resBox.classList.remove("open"); });
 document.querySelectorAll(".tags button").forEach(b=>b.addEventListener("click",()=>{
   q.value=b.dataset.q;run();q.focus();
 }));
+}
 /* ---------- Thème ---------- */
 const root=document.documentElement,tgl=document.getElementById("themeToggle"),tglL=document.getElementById("themeLabel");
 function setTheme(t){root.dataset.theme=t;try{localStorage.setItem("abs-theme",t)}catch(e){}tglL.textContent=t==="dark"?"Clair":"Sombre";}

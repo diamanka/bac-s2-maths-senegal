@@ -2430,6 +2430,11 @@ def main():
                     tags += f'<meta name="description" content="{escape(desc[:200], quote=True)}">'
         if 'mobile-fix.css' not in h and 'name="viewport"' in h and not re.search(r'name=["\']robots["\'][^>]*noindex',h,re.I):
             tags+=f'<link rel="stylesheet" href="{url(p,"mobile-fix.css?v=2")}">'
+        # Harmonisation avec la page d'accueil (Grok, 25/12/2026) : barre des niveaux commune
+        # (site-nav.css / site-nav.js) sur les pages internes qui ne la chargent pas encore.
+        # Le script complète ou insère la barre côté navigateur ; aucun contenu n'est réécrit ici.
+        if 'site-nav.js' not in h and 'location.replace' not in h and '<html' in h.lower():
+            tags+=(f'<link rel="stylesheet" href="{url(p,"site-nav.css?v=877")}">' if 'site-nav.css' not in h else '')+f'<script defer src="{url(p,"site-nav.js?v=877")}"></script>'
         if tags:
             h,n=re.subn(r'<meta\s+charset=[^>]+>',lambda m:m[0]+tags,h,count=1,flags=re.I)
             assert n, f'En-tête sans jeu de caractères : {p}'
