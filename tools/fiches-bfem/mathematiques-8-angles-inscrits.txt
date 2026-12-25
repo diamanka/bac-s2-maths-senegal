@@ -1,0 +1,42 @@
+# Angles inscrits | ⭕
+= À retenir
+- Un **angle inscrit** a son sommet **sur** le cercle ; un **angle au centre** a son sommet au centre.
+- Un angle inscrit mesure la **moitié** de l’angle au centre qui intercepte le même arc.
+- Deux angles inscrits qui interceptent le même arc sont **égaux**.
+- Un angle inscrit qui intercepte un demi-cercle est **droit**.
+= 1. Angle inscrit et angle au centre
+svg:<svg viewBox="0 0 330 270" role="img" aria-label="Cercle de centre O. L’angle AMB inscrit et l’angle AOB au centre interceptent le même petit arc AB" font-family="sans-serif" font-size="16" fill="currentColor"><circle cx="160" cy="130" r="100" fill="none" stroke="currentColor" stroke-width="2"/><path d="M66 164.200A100 100 0 0 0 254 164.200" fill="none" stroke="#d68910" stroke-width="5"/><path d="M66 164.200L177.400 31.500L254 164.200" fill="none" stroke="#1b5fc4" stroke-width="2.600"/><path d="M66 164.200L95.700 53.400L254 164.200" fill="none" stroke="#16a085" stroke-width="2.200" stroke-dasharray="6 4"/><path d="M66 164.200L160 130L254 164.200" fill="none" stroke="#c0392b" stroke-width="2.600"/><circle cx="160" cy="130" r="4" fill="#c0392b"/><text x="152" y="118">O</text><text x="44" y="178">A</text><text x="262" y="178">B</text><text x="176" y="22">M</text><text x="78" y="46">N</text><text x="138" y="254" fill="#d68910">arc AB</text></svg>
+cap: Les angles AMB (bleu), ANB (vert) et AOB (rouge) interceptent le même arc orange.
+$\widehat{AMB}=\dfrac12\,\widehat{AOB}$ et $\widehat{AMB}=\widehat{ANB}$.
+Sur la figure, $\widehat{AOB}=140°$, donc $\widehat{AMB}=\widehat{ANB}=70°$.
+= 2. Pourquoi la moitié ?
+Prenons le cas où $[MB]$ est un diamètre. Le triangle $OAM$ est isocèle en $O$, car $OA=OM$. Donc $\widehat{OAM}=\widehat{OMA}$.
+La somme des angles donne $\widehat{AOM}=180°-2\,\widehat{OMA}$. Comme $M$, $O$, $B$ sont alignés, $\widehat{AOB}=180°-\widehat{AOM}=2\,\widehat{OMA}=2\,\widehat{AMB}$.
+= 3. Le triangle inscrit dans un demi-cercle
+svg:<svg viewBox="0 0 330 200" role="img" aria-label="Triangle AMB inscrit dans un demi-cercle de diamètre AB, rectangle en M" font-family="sans-serif" font-size="16" fill="currentColor"><path d="M50 160A110 110 0 0 1 270 160Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M50 160L105 64.700L270 160" fill="#1b5fc4" fill-opacity=".12" stroke="#1b5fc4" stroke-width="2.600"/><path d="M99 75.100L109.400 81.100L115.400 70.700" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="160" cy="160" r="4" fill="#c0392b"/><text x="30" y="178">A</text><text x="276" y="178">B</text><text x="92" y="56">M</text><text x="154" y="182">O</text></svg>
+cap: [AB] est un diamètre : l’angle AMB est droit.
+L’angle au centre $\widehat{AOB}$ est plat : 180°. L’angle inscrit $\widehat{AMB}$ en vaut la moitié : 90°.
+=ex Exemple 1 · Calculer un angle
+$A$, $B$, $C$ sont sur un cercle de centre $O$ et $\widehat{ACB}=35°$. Calculer $\widehat{AOB}$ puis $\widehat{OAB}$.
+$\widehat{ACB}$ est inscrit et $\widehat{AOB}$ est l’angle au centre associé : $\widehat{AOB}=2\times35°=70°$.
+$OAB$ est isocèle en $O$ : $\widehat{OAB}=\dfrac{180°-70°}{2}=55°$.
+=meth Méthode type au BFEM
+1. Repérer l’arc intercepté : il est en face du sommet, entre les deux côtés de l’angle.
+2. Chercher les autres angles qui interceptent le **même** arc.
+3. Penser aux triangles isocèles formés par deux rayons.
+4. Si un côté est un diamètre, penser à l’angle droit.
+=piege Pièges à éviter
+- Utiliser la propriété pour un point qui n’est pas sur le cercle.
+- Prendre le petit angle au centre quand l’angle inscrit intercepte le **grand** arc.
+- Doubler au lieu de diviser, ou l’inverse : l’angle au centre est toujours le plus grand des deux.
+=exo
+E Un angle au centre mesure 96°. Combien mesure un angle inscrit qui intercepte le même arc ?
+C $96°\div2=48°$.
+E $[EF]$ est un diamètre d’un cercle et $G$ un point du cercle tel que $\widehat{GEF}=28°$. Calculer les angles du triangle $EFG$.
+C $\widehat{EGF}=90°$, car $[EF]$ est un diamètre. $\widehat{GFE}=90°-28°=62°$.
+E $ABC$ est un triangle équilatéral inscrit dans un cercle de centre $O$. Calculer $\widehat{AOB}$.
+C $\widehat{ACB}=60°$ est inscrit et intercepte l’arc $AB$. Donc $\widehat{AOB}=2\times60°=120°$.
+E $A$, $B$, $C$, $D$ sont dans cet ordre sur un cercle. $\widehat{ACB}=40°$ et $\widehat{BAC}=65°$. Calculer $\widehat{ADB}$ et $\widehat{BDC}$.
+C $\widehat{ADB}$ et $\widehat{ACB}$ interceptent le même arc $AB$ : $\widehat{ADB}=40°$. $\widehat{BDC}$ et $\widehat{BAC}$ interceptent le même arc $BC$ : $\widehat{BDC}=65°$.
+E [Type BFEM] Un cercle de centre $O$ a pour diamètre $[AB]$, avec $AB=10$ cm. $M$ est un point du cercle tel que $\widehat{MAB}=30°$. a) Quelle est la nature de $AMB$ ? b) Calculer $MB$ et $AM$. c) Calculer $\widehat{MOB}$ et la nature de $OMB$.
+C a) $[AB]$ est un diamètre, donc $AMB$ est rectangle en $M$. // b) $MB=AB\sin30°=5$ cm et $AM=AB\cos30°=5\sqrt3$ cm. // c) $\widehat{MOB}=2\,\widehat{MAB}=60°$. $OM=OB$ et l’angle entre ces côtés vaut 60° : $OMB$ est équilatéral.

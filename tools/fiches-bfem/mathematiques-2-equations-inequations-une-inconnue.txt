@@ -1,0 +1,54 @@
+# Équations et inéquations à une inconnue | ⚖️
+= À retenir
+- Un produit est nul si, et seulement si, l’un de ses facteurs est nul.
+- $|X|$ est la distance de $X$ à zéro : elle n’est jamais négative.
+- Diviser ou multiplier une inéquation par un nombre **négatif** change son sens.
+- Pour le signe d’un produit, on dresse un tableau de signes.
+= Formules à connaître
+|Équation|Solution|
+|$(ax+b)(cx+d)=0$|$ax+b=0$ ou $cx+d=0$|
+|$\lvert ax+b\rvert=c$ avec $c>0$|$ax+b=c$ ou $ax+b=-c$|
+|$\lvert ax+b\rvert=0$|$ax+b=0$|
+|$\lvert ax+b\rvert=c$ avec $c<0$|aucune solution|
+|$A^2-B^2$|$(A-B)(A+B)$|
+= 1. L’équation produit nul
+Pour résoudre une équation avec des carrés, on met tout du même côté, on **factorise**, puis on utilise le produit nul.
+Exemple : $(x-3)(2x+5)=0$. Soit $x-3=0$, donc $x=3$ ; soit $2x+5=0$, donc $x=-\dfrac52$. L’ensemble des solutions est $S=\left\{-\dfrac52\,;\,3\right\}$.
+= 2. L’équation avec valeur absolue
+$|2x-1|=7$ signifie que $2x-1$ est à la distance 7 de zéro. Donc $2x-1=7$ ou $2x-1=-7$, c’est-à-dire $x=4$ ou $x=-3$. $S=\{-3\,;\,4\}$.
+= 3. Le signe de $ax+b$
+Le nombre $ax+b$ s’annule en $-\dfrac ba$. À droite de cette valeur, il a **le signe de $a$** ; à gauche, le signe contraire.
+svg:<svg viewBox="0 0 420 92" role="img" aria-label="Signe de ax+b : signe contraire de a à gauche de moins b sur a, signe de a à droite" font-family="sans-serif" font-size="15" fill="currentColor"><path d="M20 50H400" stroke="currentColor" stroke-width="2"/><circle cx="210" cy="50" r="5" fill="#c0392b"/><text x="196" y="76">−b/a</text><text x="60" y="36" fill="#c0392b">signe contraire de a</text><text x="270" y="36" fill="#16a085">signe de a</text></svg>
+cap: Le changement de signe se fait en −b/a.
+=ex Exemple 1 · Factoriser puis résoudre
+Résoudre $(x+4)^2-9=0$.
+On reconnaît $A^2-B^2$ avec $A=x+4$ et $B=3$ : $(x+4-3)(x+4+3)=0$, soit $(x+1)(x+7)=0$. Donc $S=\{-7\,;\,-1\}$.
+=ex Exemple 2 · Résoudre une inéquation produit
+Résoudre $(x-2)(3-x)\geq0$.
+|$x$|$x<2$|2|$2<x<3$|3|$x>3$|
+|$x-2$|−|0|+|+|+|
+|$3-x$|+|+|+|0|−|
+|produit|−|0|+|0|−|
+On garde les colonnes où le produit est positif ou nul : $S=[2\,;\,3]$.
+=meth Méthode type au BFEM
+1. Mettre tous les termes dans le même membre et factoriser.
+2. Pour une équation : écrire « un produit est nul si l’un des facteurs est nul ».
+3. Pour une inéquation : chercher la valeur qui annule chaque facteur, dresser le tableau, lire le signe du produit.
+4. Fermer le crochet si l’inégalité est large ($\leq$ ou $\geq$), l’ouvrir sinon.
+=piege Pièges à éviter
+- Diviser les deux membres par $x$ : on perd la solution 0.
+- Écrire que $|x-5|=-2$ a deux solutions : il n’y en a aucune.
+- Oublier de changer le sens : $-2x<6$ donne $x>-3$.
+=exo
+E Résoudre dans $\mathbb R$ : a) $(4x-8)(x+1)=0$ ; b) $x^2-5x=0$.
+C a) $x=2$ ou $x=-1$ : $S=\{-1\,;\,2\}$. b) $x(x-5)=0$ : $S=\{0\,;\,5\}$.
+E Résoudre : a) $|x-5|=3$ ; b) $|3x+2|=0$ ; c) $|x+1|=-4$.
+C a) $x-5=3$ ou $x-5=-3$ : $S=\{2\,;\,8\}$. b) $S=\left\{-\dfrac23\right\}$. c) Une valeur absolue n’est pas négative : $S=\varnothing$.
+E Résoudre $(2x-1)^2=(x+3)^2$.
+C $(2x-1)^2-(x+3)^2=0$, soit $(2x-1-x-3)(2x-1+x+3)=0$, donc $(x-4)(3x+2)=0$. $S=\left\{-\dfrac23\,;\,4\right\}$.
+E Résoudre $5-3x\leq 11$ et représenter les solutions par un intervalle.
+C $-3x\leq6$. On divise par $-3$, le sens change : $x\geq-2$. $S=[-2\,;\,+\infty[$.
+E Résoudre $(x+1)(2x-6)<0$.
+C Les facteurs s’annulent en $-1$ et en $3$. Le produit est positif avant $-1$, négatif entre $-1$ et $3$, positif après $3$. $S=\,]-1\,;\,3[$.
+E [Type BFEM] On donne $f(x)=(3x-2)^2-(3x-2)(x+4)$. a) Factoriser $f(x)$. b) Résoudre $f(x)=0$. c) Résoudre $f(x)>0$.
+C a) $f(x)=(3x-2)(3x-2-x-4)=(3x-2)(2x-6)$. // b) $S=\left\{\dfrac23\,;\,3\right\}$. // c) Le produit est positif avant $\dfrac23$ et après 3 : $S=\left]-\infty\,;\,\dfrac23\right[\,\cup\,]3\,;\,+\infty[$.

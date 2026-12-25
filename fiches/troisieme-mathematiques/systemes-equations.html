@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Équations et systèmes d’équations à deux inconnues – Fiche BFEM Troisième · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">✖️</div><h1>Équations et systèmes d’équations à deux inconnues</h1><p>Fiche de révision · BFEM · Troisième · Mathématiques · Chapitre 3 · 6 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/bfem/mathematiques/">← Mathématiques du BFEM</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Une solution d’une équation à deux inconnues est un <b>couple</b> \((x\,;\,y)\) : l’ordre compte.</li>
+<li>Les solutions de \(ax+by+c=0\) forment une droite.</li>
+<li>Résoudre un système, c’est trouver le couple qui vérifie les deux équations <b>en même temps</b>.</li>
+<li>Sur un graphique, la solution est le point d’intersection des deux droites.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Trois façons de résoudre</h2>
+<div class="tbl"><table>
+<tr><th>Méthode</th><th>Principe</th><th>Quand l’utiliser</th></tr>
+<tr><td>Substitution</td><td>On exprime une inconnue, puis on la remplace dans l’autre équation.</td><td>Un coefficient vaut 1 ou −1.</td></tr>
+<tr><td>Combinaison</td><td>On multiplie, puis on additionne pour éliminer une inconnue.</td><td>Presque toujours.</td></tr>
+<tr><td>Graphique</td><td>On trace les deux droites et on lit leur intersection.</td><td>Quand l’énoncé le demande.</td></tr>
+</table></div>
+</section>
+<section class="box ex"><h2>Exemple 1 · Par substitution</h2>
+<p>\(\begin{cases}x+y=7\\2x-y=5\end{cases}\)</p>
+<p>La première équation donne \(y=7-x\). On remplace : \(2x-(7-x)=5\), donc \(3x=12\) et \(x=4\). Alors \(y=3\). \(S=\{(4\,;\,3)\}\).</p>
+</section>
+<section class="box ex"><h2>Exemple 2 · Par combinaison</h2>
+<p>\(\begin{cases}3x+2y=16\\5x-4y=12\end{cases}\)</p>
+<p>On multiplie la première équation par 2 : \(6x+4y=32\). On additionne avec la deuxième : \(11x=44\), donc \(x=4\). Dans la première : \(12+2y=16\), donc \(y=2\). \(S=\{(4\,;\,2)\}\).</p>
+<p>Vérification dans la deuxième équation : \(5\times4-4\times2=12\).</p>
+</section>
+<section class="box"><h2>2. Résolution graphique</h2>
+<p>On met chaque équation sous la forme \(y=ax+b\). Pour l’exemple 1 : \(y=-x+7\) et \(y=2x-5\).</p>
+<div class="fig"><svg viewBox="0 0 336 370" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M49 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M83 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M117 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M151 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M185 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M219 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M253 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M287 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M321 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 355H321" stroke="currentColor" stroke-opacity=".13"/><path d="M15 321H321" stroke="currentColor" stroke-opacity=".13"/><path d="M15 287H321" stroke="currentColor" stroke-opacity=".13"/><path d="M15 253H321" stroke="currentColor" stroke-opacity=".13"/><path d="M15 219H321" stroke="currentColor" stroke-opacity=".13"/><path d="M15 185H321" stroke="currentColor" stroke-opacity=".13"/><path d="M15 151H321" stroke="currentColor" stroke-opacity=".13"/><path d="M15 117H321" stroke="currentColor" stroke-opacity=".13"/><path d="M15 83H321" stroke="currentColor" stroke-opacity=".13"/><path d="M15 49H321" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H321" stroke="currentColor" stroke-opacity=".13"/><path d="M15 287H321M49 355V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="37" y="302">0</text><text x="79" y="303">1</text><text x="36" y="258">1</text></g><path d="M15 15L321 321" stroke="#1b5fc4" stroke-width="2.6"/><path d="M100 355L270 15" stroke="#c0392b" stroke-width="2.6"/><circle cx="185" cy="185" r="4" fill="#c0392b"/><text x="192" y="178" fill="currentColor" font-weight="700">(4 ; 3)</text><path d="M185 287L185 185" stroke="#16a085" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M49 185L185 185" stroke="#16a085" stroke-width="2.4" stroke-dasharray="6 4"/></svg>
+<p class="cap">La droite bleue y = −x + 7 et la droite rouge y = 2x − 5 se coupent au point (4 ; 3).</p></div>
+<p>Si les droites sont parallèles et distinctes, le système n’a <b>aucune</b> solution. Si elles sont confondues, il en a une <b>infinité</b>.</p>
+</section>
+<section class="box ex"><h2>Exemple 3 · Mettre un problème en équations</h2>
+<p>Au marché, 3 kg de mangues et 2 kg d’oranges coûtent 3 100 F. 1 kg de mangues et 4 kg d’oranges coûtent 3 700 F. Quel est le prix au kilo ?</p>
+<p>Soit \(x\) le prix du kilo de mangues et \(y\) celui des oranges : \(\begin{cases}3x+2y=3100\\x+4y=3700\end{cases}\)</p>
+<p>On multiplie la première par 2 : \(6x+4y=6200\). On soustrait la deuxième : \(5x=2500\), donc \(x=500\). Alors \(4y=3200\) et \(y=800\). Le kilo de mangues coûte 500 F et celui d’oranges 800 F.</p>
+</section>
+<section class="box meth"><h2>Méthode type pour un problème</h2>
+<ol>
+<li>Choisir les deux inconnues et écrire ce qu’elles représentent, avec l’unité.</li>
+<li>Traduire chaque phrase par une équation.</li>
+<li>Résoudre le système.</li>
+<li>Vérifier dans les <b>deux</b> équations et répondre par une phrase.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Écrire la solution \((y\,;\,x)\) au lieu de \((x\,;\,y)\).</li>
+<li>Oublier de multiplier <b>tous</b> les termes de l’équation, y compris le second membre.</li>
+<li>S’arrêter après avoir trouvé \(x\).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>À vous de jouer</h2>
+<h3>Exercice 1</h3><p>Le couple \((2\,;\,-1)\) est-il solution de \(\begin{cases}3x+y=5\\x-2y=3\end{cases}\) ?</p>
+<details><summary>Voir le corrigé</summary><p>\(3\times2+(-1)=5\) : la première équation est vérifiée. \(2-2\times(-1)=4\neq3\) : la deuxième ne l’est pas. Ce couple n’est pas solution.</p></details>
+<h3>Exercice 2</h3><p>Résoudre par substitution \(\begin{cases}y=2x-3\\3x+2y=8\end{cases}\).</p>
+<details><summary>Voir le corrigé</summary><p>\(3x+2(2x-3)=8\), donc \(7x=14\), \(x=2\) et \(y=1\). \(S=\{(2\,;\,1)\}\).</p></details>
+<h3>Exercice 3</h3><p>Résoudre par combinaison \(\begin{cases}2x+3y=1\\3x-2y=8\end{cases}\).</p>
+<details><summary>Voir le corrigé</summary><p>On multiplie la première par 2 et la deuxième par 3 : \(4x+6y=2\) et \(9x-6y=24\). On additionne : \(13x=26\), donc \(x=2\). Puis \(4+3y=1\) donne \(y=-1\). \(S=\{(2\,;\,-1)\}\).</p></details>
+<h3>Exercice 4</h3><p>Combien de solutions a le système \(\begin{cases}2x-y=1\\4x-2y=6\end{cases}\) ?</p>
+<details><summary>Voir le corrigé</summary><p>Les droites sont \(y=2x-1\) et \(y=2x-3\). Elles ont le même coefficient directeur et sont distinctes, donc parallèles : aucune solution.</p></details>
+<h3>Exercice 5 · La salle de spectacle</h3><p>Une salle vend 120 billets, à 1 000 F pour les enfants et 2 500 F pour les adultes. La recette est de 210 000 F. Combien de billets de chaque sorte ont été vendus ?</p>
+<details><summary>Voir le corrigé</summary><p>Soit \(x\) le nombre de billets enfants et \(y\) celui des billets adultes. \(x+y=120\) et \(1000x+2500y=210000\). On remplace \(x=120-y\) : \(120000+1500y=210000\), donc \(y=60\) et \(x=60\). On a vendu 60 billets de chaque sorte.</p></details>
+<h3>Exercice 6 · Type BFEM</h3><p>Une ferme compte des poules et des moutons : 50 têtes et 136 pattes. a) Écrire un système. b) Trouver le nombre de poules et de moutons.</p>
+<details><summary>Voir le corrigé</summary><p>a) \(x\) poules et \(y\) moutons : \(\begin{cases}x+y=50\\2x+4y=136\end{cases}\)</p><p>b) La deuxième équation donne \(x+2y=68\). En soustrayant la première : \(y=18\), donc \(x=32\). Il y a 32 poules et 18 moutons. Vérification : \(64+72=136\).</p></details>
+</section>
+<div><a class="back" href="equations-inequations-une-inconnue.html">← Équations et inéquations à une inconnue</a> <a class="back" href="systemes-inequations.html">Inéquations et systèmes d’inéquations à deux inconnues →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres dans l’ordre du fascicule de mathématiques de 3e du ministère de l’Éducation nationale (projet ADEM-Dakar). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

@@ -1,0 +1,49 @@
+# Équations et systèmes d’équations à deux inconnues | ✖️
+= À retenir
+- Une solution d’une équation à deux inconnues est un **couple** $(x\,;\,y)$ : l’ordre compte.
+- Les solutions de $ax+by+c=0$ forment une droite.
+- Résoudre un système, c’est trouver le couple qui vérifie les deux équations **en même temps**.
+- Sur un graphique, la solution est le point d’intersection des deux droites.
+= 1. Trois façons de résoudre
+|Méthode|Principe|Quand l’utiliser|
+|Substitution|On exprime une inconnue, puis on la remplace dans l’autre équation.|Un coefficient vaut 1 ou −1.|
+|Combinaison|On multiplie, puis on additionne pour éliminer une inconnue.|Presque toujours.|
+|Graphique|On trace les deux droites et on lit leur intersection.|Quand l’énoncé le demande.|
+=ex Exemple 1 · Par substitution
+$\begin{cases}x+y=7\\2x-y=5\end{cases}$
+La première équation donne $y=7-x$. On remplace : $2x-(7-x)=5$, donc $3x=12$ et $x=4$. Alors $y=3$. $S=\{(4\,;\,3)\}$.
+=ex Exemple 2 · Par combinaison
+$\begin{cases}3x+2y=16\\5x-4y=12\end{cases}$
+On multiplie la première équation par 2 : $6x+4y=32$. On additionne avec la deuxième : $11x=44$, donc $x=4$. Dans la première : $12+2y=16$, donc $y=2$. $S=\{(4\,;\,2)\}$.
+Vérification dans la deuxième équation : $5\times4-4\times2=12$.
+= 2. Résolution graphique
+On met chaque équation sous la forme $y=ax+b$. Pour l’exemple 1 : $y=-x+7$ et $y=2x-5$.
+repere: -1 8 -2 8 ; dte -1 7 b ; dte 2 -5 r ; pt 4 3 (4_;_3) ; seg 4 0 4 3 v ; seg 0 3 4 3 v
+cap: La droite bleue y = −x + 7 et la droite rouge y = 2x − 5 se coupent au point (4 ; 3).
+Si les droites sont parallèles et distinctes, le système n’a **aucune** solution. Si elles sont confondues, il en a une **infinité**.
+=ex Exemple 3 · Mettre un problème en équations
+Au marché, 3 kg de mangues et 2 kg d’oranges coûtent 3 100 F. 1 kg de mangues et 4 kg d’oranges coûtent 3 700 F. Quel est le prix au kilo ?
+Soit $x$ le prix du kilo de mangues et $y$ celui des oranges : $\begin{cases}3x+2y=3100\\x+4y=3700\end{cases}$
+On multiplie la première par 2 : $6x+4y=6200$. On soustrait la deuxième : $5x=2500$, donc $x=500$. Alors $4y=3200$ et $y=800$. Le kilo de mangues coûte 500 F et celui d’oranges 800 F.
+=meth Méthode type pour un problème
+1. Choisir les deux inconnues et écrire ce qu’elles représentent, avec l’unité.
+2. Traduire chaque phrase par une équation.
+3. Résoudre le système.
+4. Vérifier dans les **deux** équations et répondre par une phrase.
+=piege Pièges à éviter
+- Écrire la solution $(y\,;\,x)$ au lieu de $(x\,;\,y)$.
+- Oublier de multiplier **tous** les termes de l’équation, y compris le second membre.
+- S’arrêter après avoir trouvé $x$.
+=exo
+E Le couple $(2\,;\,-1)$ est-il solution de $\begin{cases}3x+y=5\\x-2y=3\end{cases}$ ?
+C $3\times2+(-1)=5$ : la première équation est vérifiée. $2-2\times(-1)=4\neq3$ : la deuxième ne l’est pas. Ce couple n’est pas solution.
+E Résoudre par substitution $\begin{cases}y=2x-3\\3x+2y=8\end{cases}$.
+C $3x+2(2x-3)=8$, donc $7x=14$, $x=2$ et $y=1$. $S=\{(2\,;\,1)\}$.
+E Résoudre par combinaison $\begin{cases}2x+3y=1\\3x-2y=8\end{cases}$.
+C On multiplie la première par 2 et la deuxième par 3 : $4x+6y=2$ et $9x-6y=24$. On additionne : $13x=26$, donc $x=2$. Puis $4+3y=1$ donne $y=-1$. $S=\{(2\,;\,-1)\}$.
+E Combien de solutions a le système $\begin{cases}2x-y=1\\4x-2y=6\end{cases}$ ?
+C Les droites sont $y=2x-1$ et $y=2x-3$. Elles ont le même coefficient directeur et sont distinctes, donc parallèles : aucune solution.
+E [La salle de spectacle] Une salle vend 120 billets, à 1 000 F pour les enfants et 2 500 F pour les adultes. La recette est de 210 000 F. Combien de billets de chaque sorte ont été vendus ?
+C Soit $x$ le nombre de billets enfants et $y$ celui des billets adultes. $x+y=120$ et $1000x+2500y=210000$. On remplace $x=120-y$ : $120000+1500y=210000$, donc $y=60$ et $x=60$. On a vendu 60 billets de chaque sorte.
+E [Type BFEM] Une ferme compte des poules et des moutons : 50 têtes et 136 pattes. a) Écrire un système. b) Trouver le nombre de poules et de moutons.
+C a) $x$ poules et $y$ moutons : $\begin{cases}x+y=50\\2x+4y=136\end{cases}$ // b) La deuxième équation donne $x+2y=68$. En soustrayant la première : $y=18$, donc $x=32$. Il y a 32 poules et 18 moutons. Vérification : $64+72=136$.

@@ -1,0 +1,54 @@
+# Repérage dans le plan | 🧭
+= À retenir
+- Les coordonnées de $\overrightarrow{AB}$ se calculent « arrivée moins départ ».
+- La formule de la distance n’est valable que dans un repère **orthonormé**.
+- Colinéaires : produits en croix égaux. Orthogonaux : $xx'+yy'=0$.
+- Une droite non verticale a une équation de la forme $y=ax+b$.
+= Formules à connaître
+|Objet|Formule|
+|Vecteur|$\overrightarrow{AB}\,(x_B-x_A\,;\,y_B-y_A)$|
+|Milieu de $[AB]$|$\left(\dfrac{x_A+x_B}{2}\,;\,\dfrac{y_A+y_B}{2}\right)$|
+|Distance|$AB=\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}$|
+|$\vec u(x;y)$ et $\vec v(x';y')$ colinéaires|$xy'-yx'=0$|
+|$\vec u$ et $\vec v$ orthogonaux|$xx'+yy'=0$|
+|Coefficient directeur de $(AB)$|$a=\dfrac{y_B-y_A}{x_B-x_A}$, si $x_A\neq x_B$|
+|Cercle de centre $I(a;b)$ et de rayon $r$|$(x-a)^2+(y-b)^2=r^2$|
+=ex Exemple 1 · Étudier un triangle
+Dans un repère orthonormé : $A(1\,;\,1)$, $B(5\,;\,3)$ et $C(-1\,;\,5)$.
+repere: -3 7 -1 6 ; poly b 1 1 5 3 -1 5 ; pt 1 1 A ; pt 5 3 B ; pt -1 5 C
+cap: Le triangle ABC.
+$\overrightarrow{AB}(4\,;\,2)$ et $\overrightarrow{AC}(-2\,;\,4)$. $4\times(-2)+2\times4=0$ : les vecteurs sont orthogonaux, donc $ABC$ est rectangle en $A$.
+$AB=\sqrt{16+4}=\sqrt{20}=2\sqrt5$ et $AC=\sqrt{4+16}=2\sqrt5$. $AB=AC$ : le triangle est aussi **isocèle** en $A$.
+=ex Exemple 2 · Équation d’une droite
+Trouver l’équation de $(AB)$, avec $A(1\,;\,1)$ et $B(5\,;\,3)$.
+$M(x\,;\,y)$ est sur $(AB)$ si $\overrightarrow{AM}(x-1\,;\,y-1)$ et $\overrightarrow{AB}(4\,;\,2)$ sont colinéaires : $2(x-1)-4(y-1)=0$, soit $2x-4y+2=0$.
+En divisant par 2 : $x-2y+1=0$ (équation générale), ou $y=\dfrac12x+\dfrac12$ (équation réduite).
+= Droites parallèles, droites perpendiculaires
+|Position|Équations réduites|Vecteurs directeurs|
+|parallèles|$a=a'$|colinéaires|
+|perpendiculaires|$a\times a'=-1$|orthogonaux|
+La droite $ax+by+c=0$ a pour vecteur directeur $\vec u(-b\,;\,a)$.
+=ex Exemple 3 · Une médiatrice
+La médiatrice de $[AB]$ passe par le milieu $K(3\,;\,2)$ et est perpendiculaire à $(AB)$. $M(x\,;\,y)$ lui appartient si $\overrightarrow{KM}(x-3\,;\,y-2)$ est orthogonal à $\overrightarrow{AB}(4\,;\,2)$ : $4(x-3)+2(y-2)=0$, soit $2x+y-8=0$.
+=meth Méthode type : quel quadrilatère ?
+1. $\overrightarrow{AB}=\overrightarrow{DC}$ : parallélogramme.
+2. Et un angle droit : rectangle.
+3. Ou deux côtés consécutifs égaux : losange.
+4. Les deux à la fois : carré.
+=piege Pièges à éviter
+- Calculer « départ moins arrivée ».
+- Oublier le signe : $5-(-1)=6$.
+- Confondre la condition de colinéarité (une différence) et celle d’orthogonalité (une somme).
+=exo
+E $A(-2\,;\,3)$ et $B(4\,;\,-5)$. Calculer les coordonnées de $\overrightarrow{AB}$, le milieu de $[AB]$ et la distance $AB$.
+C $\overrightarrow{AB}(6\,;\,-8)$. Milieu : $(1\,;\,-1)$. $AB=\sqrt{36+64}=10$.
+E Les points $A(0\,;\,1)$, $B(2\,;\,5)$ et $C(5\,;\,11)$ sont-ils alignés ?
+C $\overrightarrow{AB}(2\,;\,4)$ et $\overrightarrow{AC}(5\,;\,10)$. $2\times10-4\times5=0$ : ils sont colinéaires, donc les points sont alignés.
+E Trouver les coordonnées de $D$ pour que $ABCD$ soit un parallélogramme, avec $A(1\,;\,2)$, $B(4\,;\,3)$, $C(5\,;\,7)$.
+C $\overrightarrow{AB}=\overrightarrow{DC}$ : $(3\,;\,1)=(5-x\,;\,7-y)$. Donc $x=2$ et $y=6$ : $D(2\,;\,6)$.
+E Donner l’équation réduite de la droite qui passe par $E(2\,;\,-1)$ et qui est perpendiculaire à $y=\dfrac12x+3$.
+C $a\times\dfrac12=-1$, donc $a=-2$. $-1=-2\times2+b$, donc $b=3$. $y=-2x+3$.
+E Donner le centre et le rayon du cercle d’équation $(x-3)^2+(y+2)^2=25$. Le point $F(6\,;\,2)$ est-il sur ce cercle ?
+C Centre $(3\,;\,-2)$, rayon 5. $(6-3)^2+(2+2)^2=9+16=25$ : oui.
+E [Type BFEM] Dans un repère orthonormé : $A(-1\,;\,2)$, $B(3\,;\,4)$ et $C(5\,;\,0)$. a) Calculer $AB$, $BC$ et $AC$. b) En déduire la nature de $ABC$. c) Trouver $D$ tel que $ABCD$ soit un parallélogramme. Préciser sa nature. d) Donner l’équation du cercle circonscrit au triangle $ABC$.
+C a) $AB=\sqrt{16+4}=2\sqrt5$ ; $BC=\sqrt{4+16}=2\sqrt5$ ; $AC=\sqrt{36+4}=2\sqrt{10}$. // b) $AB=BC$ et $AB^2+BC^2=40=AC^2$ : $ABC$ est rectangle et isocèle en $B$. // c) $\overrightarrow{DC}=\overrightarrow{AB}(4\,;\,2)$, donc $D(1\,;\,-2)$. Un parallélogramme avec un angle droit et deux côtés consécutifs égaux est un **carré**. // d) L’hypoténuse $[AC]$ est un diamètre. Centre : $(2\,;\,1)$ ; rayon : $\sqrt{10}$. Équation : $(x-2)^2+(y-1)^2=10$.

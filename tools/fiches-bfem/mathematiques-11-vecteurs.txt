@@ -1,0 +1,52 @@
+# Vecteurs | ➡️
+= À retenir
+- Un vecteur a une **direction**, un **sens** et une **longueur**.
+- $\overrightarrow{AB}=\overrightarrow{DC}$ signifie que $ABCD$ est un parallélogramme (attention à l’ordre des lettres).
+- Relation de Chasles : $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$.
+- Deux vecteurs sont **colinéaires** si l’un est égal à l’autre multiplié par un réel.
+= Formules à connaître
+|Objet|Égalité|
+|Vecteur opposé|$\overrightarrow{BA}=-\overrightarrow{AB}$|
+|Vecteur nul|$\overrightarrow{AA}=\vec0$|
+|Milieu $I$ de $[AB]$|$\overrightarrow{AI}=\overrightarrow{IB}$ ; $\overrightarrow{AB}=2\,\overrightarrow{AI}$ ; $\overrightarrow{IA}+\overrightarrow{IB}=\vec0$|
+|Règle du parallélogramme $ABCD$|$\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}$|
+= 1. Additionner des vecteurs
+repere: -1 9 -1 6 ; vec 0 0 4 1 b u ; vec 4 1 6 5 r v ; vec 0 0 6 5 v u_+_v ; pt 0 0 A ; pt 4 1 B ; pt 6 5 C
+cap: Relation de Chasles : on met les vecteurs bout à bout. On va de A à C en passant par B.
+Avec la même **origine**, on complète le parallélogramme : la somme est la diagonale qui part de l’origine commune.
+Pour soustraire, on ajoute l’opposé : $\overrightarrow{AB}-\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{CA}=\overrightarrow{CB}$.
+= 2. Multiplier un vecteur par un réel
+$k\,\overrightarrow{AB}$ a la même direction que $\overrightarrow{AB}$. Il a le même sens si $k>0$, le sens contraire si $k<0$. Sa longueur est $|k|\times AB$.
+repere: -4 7 -2 4 ; vec 0 1 2 2 b u ; vec 0 2 4 4 v 2u ; vec 0 0 -3 -1.5 r
+cap: En bleu le vecteur u, en vert 2u ; en rouge un vecteur de sens contraire à u.
+= 3. Prouver avec des vecteurs
+|Pour montrer que…|On montre que…|
+|$ABCD$ est un parallélogramme|$\overrightarrow{AB}=\overrightarrow{DC}$|
+|$(AB)$ et $(CD)$ sont parallèles|$\overrightarrow{AB}$ et $\overrightarrow{CD}$ sont colinéaires|
+|$A$, $B$, $C$ sont alignés|$\overrightarrow{AB}$ et $\overrightarrow{AC}$ sont colinéaires|
+|$I$ est le milieu de $[AB]$|$\overrightarrow{AI}=\overrightarrow{IB}$|
+=ex Exemple 1 · Réduire une somme
+$\overrightarrow{AB}+\overrightarrow{CD}+\overrightarrow{BC}=\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}=\overrightarrow{AC}+\overrightarrow{CD}=\overrightarrow{AD}$.
+=ex Exemple 2 · Montrer un alignement
+$ABC$ est un triangle. $E$ et $F$ vérifient $\overrightarrow{AE}=\overrightarrow{AB}+\overrightarrow{AC}$ et $\overrightarrow{AF}=2\,\overrightarrow{AB}+2\,\overrightarrow{AC}$.
+$\overrightarrow{AF}=2(\overrightarrow{AB}+\overrightarrow{AC})=2\,\overrightarrow{AE}$. Les vecteurs $\overrightarrow{AF}$ et $\overrightarrow{AE}$ sont colinéaires et ont le point $A$ en commun : $A$, $E$, $F$ sont alignés.
+=meth Méthode type au BFEM
+1. Pour réduire une somme : ranger les vecteurs pour que la fin de l’un soit le début du suivant.
+2. Transformer les « moins » en vecteurs opposés.
+3. Pour introduire un point $M$ : écrire $\overrightarrow{AB}=\overrightarrow{AM}+\overrightarrow{MB}$.
+4. Conclure par une phrase : parallélogramme, milieu, alignement ou parallélisme.
+=piege Pièges à éviter
+- Écrire $\overrightarrow{AB}=\overrightarrow{CD}$ pour le parallélogramme $ABCD$ : c’est $\overrightarrow{AB}=\overrightarrow{DC}$.
+- Écrire $AB+BC=AC$ avec des longueurs : ce n’est vrai que si $B$ est sur $[AC]$.
+- Oublier la flèche : $AB$ est une longueur, $\overrightarrow{AB}$ un vecteur.
+=exo
+E Réduire : a) $\overrightarrow{MN}+\overrightarrow{NP}$ ; b) $\overrightarrow{AB}-\overrightarrow{CB}$ ; c) $\overrightarrow{EF}+\overrightarrow{GE}+\overrightarrow{FG}$.
+C a) $\overrightarrow{MP}$. b) $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$. c) $\overrightarrow{EF}+\overrightarrow{FG}+\overrightarrow{GE}=\overrightarrow{EE}=\vec0$.
+E $ABCD$ est un parallélogramme de centre $O$. Compléter : $\overrightarrow{AB}=\ldots$ ; $\overrightarrow{AB}+\overrightarrow{AD}=\ldots$ ; $\overrightarrow{OA}+\overrightarrow{OC}=\ldots$
+C $\overrightarrow{AB}=\overrightarrow{DC}$ ; $\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}$ ; $\overrightarrow{OA}+\overrightarrow{OC}=\vec0$, car $O$ est le milieu de $[AC]$.
+E $\overrightarrow{AM}=-\dfrac23\,\overrightarrow{AB}$ et $AB=9$ cm. Où se trouve $M$ ?
+C $M$ est sur la droite $(AB)$, du côté opposé à $B$ par rapport à $A$, avec $AM=\dfrac23\times9=6$ cm.
+E $ABC$ est un triangle, $I$ le milieu de $[AB]$ et $J$ celui de $[AC]$. Montrer que $\overrightarrow{BC}=2\,\overrightarrow{IJ}$.
+C $\overrightarrow{BC}=\overrightarrow{BA}+\overrightarrow{AC}=2\,\overrightarrow{IA}+2\,\overrightarrow{AJ}=2(\overrightarrow{IA}+\overrightarrow{AJ})=2\,\overrightarrow{IJ}$. On retrouve le théorème des milieux.
+E [Type BFEM] $ABC$ est un triangle. $D$ et $E$ vérifient $\overrightarrow{AD}=\overrightarrow{BC}$ et $\overrightarrow{CE}=\overrightarrow{AD}$. a) Quelle est la nature de $ADCB$ ? b) Montrer que $C$ est le milieu de $[BE]$.
+C a) $\overrightarrow{AD}=\overrightarrow{BC}$ : $ADCB$ est un parallélogramme. // b) $\overrightarrow{CE}=\overrightarrow{AD}=\overrightarrow{BC}$. L’égalité $\overrightarrow{BC}=\overrightarrow{CE}$ montre que $C$ est le milieu de $[BE]$.

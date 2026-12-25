@@ -1,0 +1,55 @@
+# Géométrie dans l’espace | 🔺
+= À retenir
+- Pyramide et cône : le volume est le **tiers** de l’aire de la base multipliée par la hauteur.
+- La section par un plan **parallèle à la base** est une réduction de la base.
+- Si les longueurs sont multipliées par $k$, les aires le sont par $k^2$ et les volumes par $k^3$.
+- Une longueur dans l’espace se calcule souvent avec Pythagore, dans un triangle rectangle bien choisi.
+= Formules à connaître
+|Solide|Volume|Aire latérale|
+|Pyramide|$\dfrac{B\times h}{3}$|somme des aires des triangles|
+|Cône de révolution|$\dfrac{\pi r^2h}{3}$|$\pi r g$|
+|Prisme droit, pavé|$B\times h$|périmètre de la base × hauteur|
+|Cylindre|$\pi r^2h$|$2\pi rh$|
+$B$ : aire de la base ; $h$ : hauteur ; $r$ : rayon ; $g$ : génératrice du cône, avec $g^2=r^2+h^2$.
+= 1. Pyramide régulière et cône
+svg:<svg viewBox="0 0 460 260" role="img" aria-label="À gauche, une pyramide régulière à base carrée SABCD avec sa hauteur SO. À droite, un cône de rayon r, hauteur h et génératrice g" font-family="sans-serif" font-size="16" fill="currentColor"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M30 210H150L200 160"/><path d="M115 25L30 210M115 25L150 210M115 25L200 160"/><g stroke-dasharray="5 4"><path d="M30 210L80 160H200M80 160L115 25M30 210L200 160M150 210L80 160"/></g><path d="M350 25L270 200M350 25L430 200M270 200A80 22 0 0 0 430 200"/><path d="M270 200A80 22 0 0 1 430 200" stroke-dasharray="5 4"/></g><g stroke="#c0392b" stroke-width="2.400" stroke-dasharray="6 4"><path d="M115 25V185"/><path d="M350 25V200"/></g><path d="M350 200H430" stroke="#1b5fc4" stroke-width="2.400"/><text x="110" y="18">S</text><text x="14" y="226">A</text><text x="150" y="228">B</text><text x="206" y="162">C</text><text x="62" y="156">D</text><text x="120" y="200">O</text><text x="345" y="18">S</text><text x="333" y="130" fill="#c0392b">h</text><text x="384" y="194" fill="#1b5fc4">r</text><text x="400" y="110">g</text></svg>
+cap: La hauteur (en rouge) est perpendiculaire à la base et tombe en son centre.
+=ex Exemple 1 · Pyramide régulière à base carrée
+$SABCD$ est régulière, $AB=6$ cm et $SO=4$ cm. Calculer son volume et la hauteur $SI$ d’une face, où $I$ est le milieu de $[AB]$.
+Volume : $\dfrac{6^2\times4}{3}=48$ cm³.
+$OI=\dfrac{AB}{2}=3$ cm. Dans $SOI$ rectangle en $O$ : $SI^2=4^2+3^2=25$, donc $SI=5$ cm.
+Aire latérale : $4\times\dfrac{6\times5}{2}=60$ cm². Aire totale : $60+36=96$ cm².
+= 2. Section, réduction et tronc
+svg:<svg viewBox="0 0 300 250" role="img" aria-label="Cône coupé par un plan parallèle à la base : petit cône en haut, tronc de cône en bas" font-family="sans-serif" font-size="15" fill="currentColor"><path d="M54 107.500A44 12 0 0 0 142 107.500L190 212A92 24 0 0 1 6 212Z" fill="#d68910" fill-opacity=".2"/><path d="M98 12L54 107.500A44 12 0 0 0 142 107.500Z" fill="#1b5fc4" fill-opacity=".2"/><g fill="none" stroke="currentColor" stroke-width="2"><path d="M98 12L6 212M98 12L190 212M6 212A92 24 0 0 0 190 212M54 107.500A44 12 0 0 0 142 107.500"/><path d="M6 212A92 24 0 0 1 190 212M54 107.500A44 12 0 0 1 142 107.500" stroke-dasharray="5 4"/></g><text x="160" y="70" fill="#1b5fc4">petit cône</text><text x="200" y="165" fill="#d68910">tronc de cône</text></svg>
+cap: Le plan parallèle à la base découpe un petit cône et un tronc.
+Le coefficient de réduction est $k=\dfrac{\text{hauteur du petit solide}}{\text{hauteur du grand solide}}$. On a $0<k<1$.
+Volume du petit solide : $V'=k^3V$. Volume du tronc : $V-V'$.
+=ex Exemple 2 · Tronc de cône
+Un cône a pour rayon 6 cm et pour hauteur 9 cm. On le coupe à 3 cm du sommet, parallèlement à la base.
+$V=\dfrac{\pi\times6^2\times9}{3}=108\pi$ cm³. $k=\dfrac39=\dfrac13$, donc $V'=\dfrac{108\pi}{27}=4\pi$ cm³.
+Volume du tronc : $108\pi-4\pi=104\pi\approx327$ cm³.
+= 3. Le patron du cône
+La surface latérale d’un cône est un **secteur de disque** de rayon $g$. Son angle vaut $\alpha=360°\times\dfrac rg$.
+=meth Méthode type au BFEM
+1. Faire un croquis et y reporter les longueurs connues.
+2. Trouver le triangle rectangle utile : hauteur, rayon et génératrice, ou hauteur, apothème et demi-côté.
+3. Calculer l’aire de la base, puis le volume.
+4. Pour un tronc : calculer $k$, puis $k^3$, puis faire la différence.
+=piege Pièges à éviter
+- Oublier de diviser par 3.
+- Prendre la génératrice pour la hauteur.
+- Multiplier le volume par $k$ au lieu de $k^3$.
+- Oublier que 1 dm³ = 1 litre et que 1 m³ = 1 000 litres.
+=exo
+E Calculer le volume d’une pyramide de hauteur 10 cm, dont la base est un rectangle de 6 cm sur 5 cm.
+C $\dfrac{6\times5\times10}{3}=100$ cm³.
+E Un cône a pour rayon 5 cm et pour hauteur 12 cm. Calculer sa génératrice et son aire latérale exacte.
+C $g=\sqrt{25+144}=13$ cm. Aire latérale : $\pi\times5\times13=65\pi$ cm².
+E Calculer l’angle du secteur du patron d’un cône de rayon 3 cm et de génératrice 9 cm.
+C $360°\times\dfrac39=120°$.
+E Une pyramide a un volume de 250 cm³. On la coupe à mi-hauteur, parallèlement à la base. Calculer le volume de la petite pyramide et celui du tronc.
+C $k=\dfrac12$, donc $V'=\dfrac{250}{8}=31{,}25$ cm³. Tronc : $250-31{,}25=218{,}75$ cm³.
+E [Le grenier à mil] Un grenier est formé d’un cylindre de rayon 1,5 m et de hauteur 2 m, surmonté d’un toit conique de même rayon et de hauteur 1 m. Calculer le volume total, arrondi au dixième.
+C Cylindre : $\pi\times2{,}25\times2=4{,}5\pi$. Cône : $\dfrac{\pi\times2{,}25\times1}{3}=0{,}75\pi$. Total : $5{,}25\pi\approx16{,}5$ m³.
+E [Type BFEM] $SABCD$ est une pyramide régulière à base carrée de côté 8 cm et de hauteur $SO=12$ cm. On la coupe par un plan parallèle à la base, à 3 cm de $S$. a) Calculer le volume de $SABCD$. b) Calculer le coefficient de réduction et le côté de la section. c) Calculer le volume du tronc de pyramide.
+C a) $\dfrac{64\times12}{3}=256$ cm³. // b) $k=\dfrac3{12}=\dfrac14$. Le côté de la section est $8\times\dfrac14=2$ cm. // c) Petite pyramide : $256\times\dfrac1{64}=4$ cm³. Tronc : $256-4=252$ cm³.

@@ -8,6 +8,7 @@ tools/generer-college.py, qui affiche les fiches et exercices dans leurs onglets
 import html
 import json
 import re
+import runpy
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -17,12 +18,17 @@ NOMS = {'mathematiques': 'Mathématiques'}
 
 def chapitres(matiere):
     r = []
-    for p in SRC.glob(f'{matiere}-*.html'):
+    for p in sorted([*SRC.glob(f'{matiere}-*.html'), *SRC.glob(f'{matiere}-*.txt')]):
         n, slug = re.fullmatch(rf'{matiere}-(\d+)-(.+)', p.stem).groups()
         t = p.read_text(encoding='utf-8')
-        titre, icone = re.match(r'<!-- titre: (.+?) \| icone: (.+?) -->', t).groups()
-        r.append(dict(n=int(n), slug=slug, titre=titre, icone=icone, corps=re.sub(r'\\\(.+?\\\)', lambda m: m[0].replace('<', '&lt;').replace('>', '&gt;'), t.split('-->', 1)[1].strip(), flags=re.S),
-                      exos=len(re.findall(r'<h3>Exercice', t)), href=f'fiches/troisieme-{matiere}/{slug}.html'))
+        if p.suffix == '.txt':
+            titre, icone, corps = runpy.run_path(str(SRC.parent / 'fiches_bfem_texte.py'))['convertir'](t)
+        else:
+            titre, icone = re.match(r'<!-- titre: (.+?) \| icone: (.+?) -->', t).groups()
+            corps = re.sub(r'\\\(.+?\\\)', lambda m: m[0].replace('<', '&lt;').replace('>', '&gt;'),
+                           t.split('-->', 1)[1].strip(), flags=re.S)
+        r.append(dict(n=int(n), slug=slug, titre=titre, icone=icone, corps=corps,
+                      exos=len(re.findall(r'<h3>Exercice', corps)), href=f'fiches/troisieme-{matiere}/{slug}.html'))
     return sorted(r, key=lambda c: c['n'])
 
 

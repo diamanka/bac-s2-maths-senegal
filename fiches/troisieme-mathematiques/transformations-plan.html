@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transformations du plan – Fiche BFEM Troisième · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔄</div><h1>Transformations du plan</h1><p>Fiche de révision · BFEM · Troisième · Mathématiques · Chapitre 13 · 5 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/bfem/mathematiques/">← Mathématiques du BFEM</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Translation, rotation et symétries conservent les <b>longueurs</b>, les <b>angles</b>, les <b>aires</b> et l’alignement.</li>
+<li>Pour construire l’image d’une figure, il suffit de construire les images de ses points importants.</li>
+<li>La composée de deux symétries est une translation, une rotation ou une symétrie centrale.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Les quatre transformations</h2>
+<div class="tbl"><table>
+<tr><th>Transformation</th><th>Définie par</th><th>\(M'\) est l’image de \(M\) si…</th></tr>
+<tr><td>Translation</td><td>un vecteur \(\vec u\)</td><td>\(\overrightarrow{MM'}=\vec u\)</td></tr>
+<tr><td>Symétrie centrale</td><td>un centre \(O\)</td><td>\(O\) est le milieu de \([MM']\)</td></tr>
+<tr><td>Symétrie orthogonale</td><td>un axe \((D)\)</td><td>\((D)\) est la médiatrice de \([MM']\)</td></tr>
+<tr><td>Rotation</td><td>un centre \(O\), un angle, un sens</td><td>\(OM=OM'\) et \(\widehat{MOM'}\) est l’angle donné</td></tr>
+</table></div>
+<div class="fig"><svg viewBox="0 0 430 330" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M48.3 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M81.7 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M115 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M148.3 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M181.7 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M215 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M248.3 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M281.7 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M315 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M348.3 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M381.7 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M415 315V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 315H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 281.7H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 248.3H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 215H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 181.7H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 148.3H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 115H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 81.7H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 48.3H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 181.7H415M181.7 315V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="169.7" y="196.7">0</text><text x="211" y="197.7">1</text><text x="168.7" y="153.3">1</text></g><path d="M215 148.3L281.7 148.3L215 48.3Z" fill="#1b5fc4" fill-opacity=".18" stroke="#1b5fc4" stroke-width="2.4"/><path d="M348.3 181.7L415 181.7L348.3 81.7Z" fill="#16a085" fill-opacity=".18" stroke="#16a085" stroke-width="2.4"/><path d="M148.3 148.3L81.7 148.3L148.3 48.3Z" fill="#c0392b" fill-opacity=".18" stroke="#c0392b" stroke-width="2.4"/><path d="M148.3 215L81.7 215L148.3 315Z" fill="#7d3c98" fill-opacity=".18" stroke="#7d3c98" stroke-width="2.4"/></svg>
+<p class="cap">Le triangle bleu et trois images : par la translation de vecteur (4 ; −1) en vert, par la symétrie d’axe vertical en rouge, par la symétrie de centre O (l’origine) en violet.</p></div>
+</section>
+<section class="box"><h2>2. La rotation</h2>
+<p>Le sens direct est le sens <b>contraire</b> des aiguilles d’une montre. Une rotation de 180° est une symétrie centrale.</p>
+<p>Dans un triangle équilatéral \(ABC\), la rotation de centre \(A\) et d’angle 60° amène \(B\) sur \(C\) (dans un des deux sens). Dans un carré \(ABCD\) de centre \(O\), la rotation de centre \(O\) et d’angle 90° amène \(A\) sur \(B\), \(B\) sur \(C\), \(C\) sur \(D\) et \(D\) sur \(A\) (dans un des deux sens).</p>
+</section>
+<section class="box"><h2>3. Composer deux symétries</h2>
+<div class="tbl"><table>
+<tr><th>On applique d’abord… puis…</th><th>Résultat</th></tr>
+<tr><td>symétrie de centre \(I\), puis de centre \(J\)</td><td>translation de vecteur \(2\,\overrightarrow{IJ}\)</td></tr>
+<tr><td>deux symétries d’axes parallèles \((D_1)\) puis \((D_2)\)</td><td>translation, perpendiculaire aux axes, de longueur double de leur distance</td></tr>
+<tr><td>deux symétries d’axes perpendiculaires en \(O\)</td><td>symétrie de centre \(O\)</td></tr>
+<tr><td>deux symétries d’axes sécants en \(O\)</td><td>rotation de centre \(O\), d’angle double de l’angle des axes</td></tr>
+</table></div>
+<div class="fig"><svg viewBox="0 0 430 230" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 215V15" stroke="currentColor" stroke-opacity=".13"/><path d="M55 215V15" stroke="currentColor" stroke-opacity=".13"/><path d="M95 215V15" stroke="currentColor" stroke-opacity=".13"/><path d="M135 215V15" stroke="currentColor" stroke-opacity=".13"/><path d="M175 215V15" stroke="currentColor" stroke-opacity=".13"/><path d="M215 215V15" stroke="currentColor" stroke-opacity=".13"/><path d="M255 215V15" stroke="currentColor" stroke-opacity=".13"/><path d="M295 215V15" stroke="currentColor" stroke-opacity=".13"/><path d="M335 215V15" stroke="currentColor" stroke-opacity=".13"/><path d="M375 215V15" stroke="currentColor" stroke-opacity=".13"/><path d="M415 215V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 215H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 175H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 135H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 95H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 55H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 215H415M55 215V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="43" y="230">0</text><text x="91" y="231">1</text><text x="42" y="180">1</text></g><path d="M135 215V15" stroke="#c0392b" stroke-width="2.6"/><text x="140" y="31" fill="#c0392b" font-weight="700">(D1)</text><path d="M235 215V15" stroke="#16a085" stroke-width="2.6"/><text x="240" y="31" fill="#16a085" font-weight="700">(D2)</text><path d="M55 175L95 175L55 95Z" fill="#1b5fc4" fill-opacity=".18" stroke="#1b5fc4" stroke-width="2.4"/><path d="M215 175L175 175L215 95Z" fill="#d68910" fill-opacity=".18" stroke="#d68910" stroke-width="2.4"/><path d="M255 175L295 175L255 95Z" fill="#7d3c98" fill-opacity=".18" stroke="#7d3c98" stroke-width="2.4"/></svg>
+<p class="cap">Axes parallèles à 2,5 unités l’un de l’autre : le triangle bleu passe par l’orange, puis arrive au violet. Il a glissé de 5 unités.</p></div>
+</section>
+<section class="box ex"><h2>Exemple · Reconnaître une composée</h2>
+<p>\(ABCD\) est un rectangle de centre \(O\). \((D_1)\) est la médiatrice de \([AB]\) et \((D_2)\) celle de \([BC]\). Quelle est la composée des deux symétries d’axes \((D_1)\) et \((D_2)\) ?</p>
+<p>Ces droites sont perpendiculaires et se coupent en \(O\). La composée est donc la symétrie de centre \(O\). Vérification : \(A\) va en \(B\), puis \(B\) va en \(C\) ; et \(C\) est bien le symétrique de \(A\) par rapport à \(O\).</p>
+</section>
+<section class="box meth"><h2>Méthode type au BFEM</h2>
+<ol>
+<li>Lire quels éléments définissent la transformation : vecteur, centre, axe ou angle.</li>
+<li>Construire l’image de chaque sommet au compas et à l’équerre.</li>
+<li>Relier les images dans le même ordre.</li>
+<li>Justifier avec les propriétés conservées : « la symétrie conserve les longueurs, donc… ».</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Confondre symétrie centrale (demi-tour) et symétrie orthogonale (pliage).</li>
+<li>Oublier l’ordre des deux transformations : \(2\,\overrightarrow{IJ}\) n’est pas \(2\,\overrightarrow{JI}\).</li>
+<li>Oublier le sens d’une rotation.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>À vous de jouer</h2>
+<h3>Exercice 1</h3><p>\(M(2\,;\,5)\). Donner les coordonnées de son image par : a) la translation de vecteur \(\vec u(3\,;\,-1)\) ; b) la symétrie de centre \(O\), l’origine ; c) la symétrie par rapport à l’axe des abscisses.</p>
+<details><summary>Voir le corrigé</summary><p>a) \((5\,;\,4)\). b) \((-2\,;\,-5)\). c) \((2\,;\,-5)\).</p></details>
+<h3>Exercice 2</h3><p>Un triangle a pour périmètre 24 cm et pour aire 24 cm². Quels sont le périmètre et l’aire de son image par une rotation ?</p>
+<details><summary>Voir le corrigé</summary><p>La rotation conserve les longueurs et les aires : 24 cm et 24 cm².</p></details>
+<h3>Exercice 3</h3><p>\(I\) et \(J\) sont deux points avec \(IJ=3\) cm. On applique la symétrie de centre \(I\), puis celle de centre \(J\). Quelle distance sépare un point \(M\) de son image finale ?</p>
+<details><summary>Voir le corrigé</summary><p>La composée est la translation de vecteur \(2\,\overrightarrow{IJ}\). La distance est \(2\times3=6\) cm.</p></details>
+<h3>Exercice 4</h3><p>\((D_1)\) et \((D_2)\) se coupent en \(O\) et forment un angle de 35°. Quelle est la composée des symétries d’axes \((D_1)\) puis \((D_2)\) ?</p>
+<details><summary>Voir le corrigé</summary><p>Une rotation de centre \(O\) et d’angle \(2\times35°=70°\), dans le sens qui va de \((D_1)\) vers \((D_2)\).</p></details>
+<h3>Exercice 5 · Type BFEM</h3><p>\(ABCD\) est un carré de centre \(O\). a) Quelle est l’image de \(A\) par la symétrie de centre \(O\) ? b) Quelle est l’image du segment \([AB]\) par la translation de vecteur \(\overrightarrow{AD}\) ? c) Citer une rotation qui amène \(A\) sur \(B\) et \(B\) sur \(C\). d) \(E\) est l’image de \(C\) par la translation de vecteur \(\overrightarrow{AB}\). Quelle est la nature de \(ABEC\) ?</p>
+<details><summary>Voir le corrigé</summary><p>a) \(C\).</p><p>b) Le segment \([DC]\).</p><p>c) La rotation de centre \(O\) et d’angle 90°, dans le sens qui va de \(A\) vers \(B\).</p><p>d) \(\overrightarrow{CE}=\overrightarrow{AB}\), donc \(ABEC\) est un parallélogramme.</p></details>
+</section>
+<div><a class="back" href="reperage-plan.html">← Repérage dans le plan</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres dans l’ordre du fascicule de mathématiques de 3e du ministère de l’Éducation nationale (projet ADEM-Dakar). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

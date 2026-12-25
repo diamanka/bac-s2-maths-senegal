@@ -1,0 +1,47 @@
+# Transformations du plan | 🔄
+= À retenir
+- Translation, rotation et symétries conservent les **longueurs**, les **angles**, les **aires** et l’alignement.
+- Pour construire l’image d’une figure, il suffit de construire les images de ses points importants.
+- La composée de deux symétries est une translation, une rotation ou une symétrie centrale.
+= 1. Les quatre transformations
+|Transformation|Définie par|$M'$ est l’image de $M$ si…|
+|Translation|un vecteur $\vec u$|$\overrightarrow{MM'}=\vec u$|
+|Symétrie centrale|un centre $O$|$O$ est le milieu de $[MM']$|
+|Symétrie orthogonale|un axe $(D)$|$(D)$ est la médiatrice de $[MM']$|
+|Rotation|un centre $O$, un angle, un sens|$OM=OM'$ et $\widehat{MOM'}$ est l’angle donné|
+repere: -5 7 -4 5 ; poly b 1 1 3 1 1 4 ; poly v 5 0 7 0 5 3 ; poly r -1 1 -3 1 -1 4 ; poly m -1 -1 -3 -1 -1 -4
+cap: Le triangle bleu et trois images : par la translation de vecteur (4 ; −1) en vert, par la symétrie d’axe vertical en rouge, par la symétrie de centre O (l’origine) en violet.
+= 2. La rotation
+Le sens direct est le sens **contraire** des aiguilles d’une montre. Une rotation de 180° est une symétrie centrale.
+Dans un triangle équilatéral $ABC$, la rotation de centre $A$ et d’angle 60° amène $B$ sur $C$ (dans un des deux sens). Dans un carré $ABCD$ de centre $O$, la rotation de centre $O$ et d’angle 90° amène $A$ sur $B$, $B$ sur $C$, $C$ sur $D$ et $D$ sur $A$ (dans un des deux sens).
+= 3. Composer deux symétries
+|On applique d’abord… puis…|Résultat|
+|symétrie de centre $I$, puis de centre $J$|translation de vecteur $2\,\overrightarrow{IJ}$|
+|deux symétries d’axes parallèles $(D_1)$ puis $(D_2)$|translation, perpendiculaire aux axes, de longueur double de leur distance|
+|deux symétries d’axes perpendiculaires en $O$|symétrie de centre $O$|
+|deux symétries d’axes sécants en $O$|rotation de centre $O$, d’angle double de l’angle des axes|
+repere: -1 9 0 5 ; vert 2 r (D1) ; vert 4.5 v (D2) ; poly b 0 1 1 1 0 3 ; poly o 4 1 3 1 4 3 ; poly m 5 1 6 1 5 3
+cap: Axes parallèles à 2,5 unités l’un de l’autre : le triangle bleu passe par l’orange, puis arrive au violet. Il a glissé de 5 unités.
+=ex Exemple · Reconnaître une composée
+$ABCD$ est un rectangle de centre $O$. $(D_1)$ est la médiatrice de $[AB]$ et $(D_2)$ celle de $[BC]$. Quelle est la composée des deux symétries d’axes $(D_1)$ et $(D_2)$ ?
+Ces droites sont perpendiculaires et se coupent en $O$. La composée est donc la symétrie de centre $O$. Vérification : $A$ va en $B$, puis $B$ va en $C$ ; et $C$ est bien le symétrique de $A$ par rapport à $O$.
+=meth Méthode type au BFEM
+1. Lire quels éléments définissent la transformation : vecteur, centre, axe ou angle.
+2. Construire l’image de chaque sommet au compas et à l’équerre.
+3. Relier les images dans le même ordre.
+4. Justifier avec les propriétés conservées : « la symétrie conserve les longueurs, donc… ».
+=piege Pièges à éviter
+- Confondre symétrie centrale (demi-tour) et symétrie orthogonale (pliage).
+- Oublier l’ordre des deux transformations : $2\,\overrightarrow{IJ}$ n’est pas $2\,\overrightarrow{JI}$.
+- Oublier le sens d’une rotation.
+=exo
+E $M(2\,;\,5)$. Donner les coordonnées de son image par : a) la translation de vecteur $\vec u(3\,;\,-1)$ ; b) la symétrie de centre $O$, l’origine ; c) la symétrie par rapport à l’axe des abscisses.
+C a) $(5\,;\,4)$. b) $(-2\,;\,-5)$. c) $(2\,;\,-5)$.
+E Un triangle a pour périmètre 24 cm et pour aire 24 cm². Quels sont le périmètre et l’aire de son image par une rotation ?
+C La rotation conserve les longueurs et les aires : 24 cm et 24 cm².
+E $I$ et $J$ sont deux points avec $IJ=3$ cm. On applique la symétrie de centre $I$, puis celle de centre $J$. Quelle distance sépare un point $M$ de son image finale ?
+C La composée est la translation de vecteur $2\,\overrightarrow{IJ}$. La distance est $2\times3=6$ cm.
+E $(D_1)$ et $(D_2)$ se coupent en $O$ et forment un angle de 35°. Quelle est la composée des symétries d’axes $(D_1)$ puis $(D_2)$ ?
+C Une rotation de centre $O$ et d’angle $2\times35°=70°$, dans le sens qui va de $(D_1)$ vers $(D_2)$.
+E [Type BFEM] $ABCD$ est un carré de centre $O$. a) Quelle est l’image de $A$ par la symétrie de centre $O$ ? b) Quelle est l’image du segment $[AB]$ par la translation de vecteur $\overrightarrow{AD}$ ? c) Citer une rotation qui amène $A$ sur $B$ et $B$ sur $C$. d) $E$ est l’image de $C$ par la translation de vecteur $\overrightarrow{AB}$. Quelle est la nature de $ABEC$ ?
+C a) $C$. // b) Le segment $[DC]$. // c) La rotation de centre $O$ et d’angle 90°, dans le sens qui va de $A$ vers $B$. // d) $\overrightarrow{CE}=\overrightarrow{AB}$, donc $ABEC$ est un parallélogramme.

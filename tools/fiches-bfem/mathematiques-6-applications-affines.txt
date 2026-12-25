@@ -1,0 +1,48 @@
+# Applications affines et affines par intervalles | 📉
+= À retenir
+- Une application affine s’écrit $f(x)=ax+b$. Le nombre $a$ est son **coefficient**.
+- Sa représentation graphique est une droite, de coefficient directeur $a$, qui passe par $(0\,;\,b)$.
+- Si $a>0$, $f$ est croissante ; si $a<0$, décroissante ; si $a=0$, constante.
+- Si $b=0$, l’application est **linéaire** : elle traduit une proportionnalité.
+= Formules à connaître
+|Objet|Formule|
+|Coefficient|$a=\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$|
+|Droites parallèles|$a=a'$|
+|Droites perpendiculaires|$a\times a'=-1$|
+= 1. Image et antécédent
+Avec $f(x)=2x-3$ :
+- l’**image** de 5 est $f(5)=2\times5-3=7$ ;
+- l’**antécédent** de 9 est la solution de $2x-3=9$, soit $x=6$.
+=ex Exemple 1 · Trouver une application affine
+$f$ est affine, avec $f(1)=5$ et $f(3)=1$.
+$a=\dfrac{1-5}{3-1}=-2$. Donc $f(x)=-2x+b$. Avec $f(1)=5$ : $-2+b=5$, donc $b=7$. $f(x)=-2x+7$. Vérification : $f(3)=-6+7=1$.
+= 2. Application affine par intervalles
+Elle a une expression différente selon l’intervalle où se trouve $x$. Le cas le plus courant vient d’une valeur absolue.
+=ex Exemple 2 · Enlever la valeur absolue
+$g(x)=|x-2|+1$.
+- Si $x\geq2$, alors $x-2\geq0$ et $g(x)=x-2+1=x-1$.
+- Si $x\leq2$, alors $|x-2|=-x+2$ et $g(x)=-x+3$.
+repere: -2 6 -1 6 ; brise b -2 5 2 1 6 5 ; pt 2 1 (2_;_1)
+cap: Représentation de g : deux demi-droites qui se rejoignent au point (2 ; 1).
+=meth Méthode type : comparer deux tarifs
+1. Écrire le prix à payer en fonction de $x$ pour chaque tarif.
+2. Tracer les deux droites dans le même repère, avec une échelle adaptée.
+3. Résoudre l’égalité des deux prix : c’est le point d’intersection.
+4. Conclure : le tarif le plus avantageux est celui dont la droite est **au-dessous**.
+=piege Pièges à éviter
+- Confondre image et antécédent.
+- Calculer $a$ avec les différences dans un ordre différent en haut et en bas.
+- Tracer la droite entière quand l’expression n’est valable que sur un intervalle.
+=exo
+E $f(x)=-3x+4$. Calculer $f(-2)$ et l’antécédent de $-8$. $f$ est-elle croissante ?
+C $f(-2)=6+4=10$. $-3x+4=-8$ donne $x=4$. $a=-3$ est négatif : $f$ est décroissante.
+E $f$ est affine, $f(0)=-1$ et $f(4)=7$. Déterminer $f(x)$.
+C $a=\dfrac{7-(-1)}{4-0}=2$ et $b=f(0)=-1$. $f(x)=2x-1$.
+E Les droites d’équations $y=\dfrac23x+1$ et $y=-\dfrac32x+4$ sont-elles perpendiculaires ?
+C $\dfrac23\times\left(-\dfrac32\right)=-1$ : oui.
+E Écrire $h(x)=|2x+6|$ sans valeur absolue.
+C $2x+6=0$ pour $x=-3$. Si $x\geq-3$, $h(x)=2x+6$. Si $x\leq-3$, $h(x)=-2x-6$.
+E Écrire $k(x)=|x-1|+x$ sans valeur absolue et décrire sa représentation.
+C Si $x\geq1$, $k(x)=2x-1$. Si $x\leq1$, $k(x)=1$. La représentation est une demi-droite horizontale jusqu’au point $(1\,;\,1)$, puis une demi-droite de coefficient directeur 2.
+E [Type BFEM] Une salle de sport propose deux tarifs. Tarif A : 1 000 F la séance. Tarif B : un abonnement de 6 000 F, puis 400 F la séance. a) Exprimer les prix $p_A(x)$ et $p_B(x)$ pour $x$ séances. b) Pour combien de séances les prix sont-ils égaux ? c) Quel tarif choisir pour 15 séances ?
+C a) $p_A(x)=1000x$ et $p_B(x)=400x+6000$. // b) $1000x=400x+6000$, donc $600x=6000$ et $x=10$ séances. // c) $p_A(15)=15000$ F et $p_B(15)=12000$ F : le tarif B est plus avantageux.
