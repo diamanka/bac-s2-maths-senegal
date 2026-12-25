@@ -1659,6 +1659,16 @@ def main():
         promotion = runpy.run_path('tools/pdf_officiels_rapatries.py')
         promotion['appliquer'](records, rapatries)
         retraits = promotion['retirer_transcriptions'](records, rapatries)
+    # Espagnol LV2 2012 : conserver également le PDF de trois pages intact.
+    es2012_archive='documents-externes/espagnol-lv2-2012-g1-archive-sujet-corrige.pdf'
+    assert hashlib.sha256(Path(es2012_archive).read_bytes()).hexdigest()=='9db8160d57dbd50916f51a04a757598764438b2cdf17e36b79c5e484c3eccb51'
+    for serie in ('l1','l2'):
+        exact=[e for e in records[serie,'espagnol'] if (e.get('s'),e.get('y'),e.get('g'),e.get('code'))==('espagnol/l1/2012_g1_lv2_sujet.html',2012,1,'12 G 14 A 01')]
+        assert len(exact)==1,(serie,exact)
+        e=exact[0]
+        doc=dict(href=es2012_archive,label='Archive d’origine intégrale (PDF, sujet 2 pages + barème 1 page)')
+        if not any(d.get('href')==doc['href'] for d in e.setdefault('documents',[])):
+            e['documents'].append(doc)
     # Les archives LV2 de russe/italien sont aussi utiles en L’1, où le
     # sujet et la correction rédigée identiques étaient déjà présents. Garder
     # la rédaction principale : le PDF de russe 2019 a un autre code et
