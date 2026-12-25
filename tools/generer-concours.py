@@ -26,6 +26,7 @@ CNFT = "En-tête officiel (République du Sénégal, ministère chargé de la Fo
 SD = " L’année n’est pas écrite sur la copie."
 T_LSED = TR + "Tampon du ministère de l’Éducation nationale visible sur la photo."
 UCAD = "En-tête de l’UCAD et de la FASTEF visible sur la copie. Photo publiée par samabac.sn."
+IPSL = "En-tête de l’Université Gaston Berger visible sur la copie. "
 CONCOURS = {
     "crem": ("CREM", "Concours de recrutement d’élèves-maîtres · sujets publics", [
         ("Présélection 2026", [
@@ -523,6 +524,9 @@ CONCOURS = {
         ("Autres épreuves", [
             ("2024", "Physique", "2024_physique.pdf", T_EPT), ("2024", "Français", "2024_francais.pdf", T_EPT), ("2024", "Anglais", "2024_anglais.pdf", T_EPT),
         ])], ""),
+    "ipsl": ("IPSL Saint-Louis", "Concours d’entrée à l’Institut polytechnique de Saint-Louis, Université Gaston Berger (niveau bac)", [
+        ("2018", [("2018", "Mathématiques", "2018_maths.pdf", TR + IPSL), ("2018", "Physique, première page", "2018_physique.pdf", TR + IPSL + "La copie s’arrête à l’exercice 2 (12 points sur 20)."), ("2018", "Français", "2018_francais.pdf", TR + IPSL + "La citation est résumée.")]),
+        ("2014", [("2014", "Mathématiques", "2014_maths.pdf", TR + IPSL), ("2014", "Physique", "2014_physique.pdf", TR + IPSL), ("2014", "Français", "2014_francais.pdf", TR + IPSL)])], ""),
     "uam": ("UAM Diamniadio", "Concours d’entrée aux écoles supérieures de l’Université Amadou Mahtar Mbow (niveau bac)", [
         ("2023, École supérieure des sciences et techniques de l’ingénieur", [("2023", m, f"2023_{f}.pdf", TR + "En-tête de l’Université Amadou Mahtar Mbow visible sur la copie. 40 questions à choix multiples, 45 min.") for m, f in (("Mathématiques", "maths"), ("Français", "francais"), ("Anglais", "anglais"), ("Culture générale", "culture_generale"))]),
         ("2022", [("2022", "Français", "2022_francais.pdf", TR + "Logo de l’Université Amadou Mahtar Mbow visible sur les photos. 20 questions, pages 2 à 4 d’un livret de 14 pages : les autres épreuves restent à trouver.")])], ""),
@@ -542,6 +546,8 @@ LIENS_EXTERNES = [
     ("https://physiquechimie.godaddysites.com/cgs", "Concours général : sciences physiques, 2004 à 2024", "Site de M. Wahab Diop : épreuves de première et de terminale S, dont 2012, 2013, 2016 et 2018 à 2024. À consulter sur place."),
     ("https://unapees.over-blog.com/2016/05/concours-general-2016-les-sujets.html", "Concours général 2016 : les sujets", "Blog de l’UNAPEES. La page demande de confirmer qu’on est humain : à ouvrir à la main."),
     ("https://fr.scribd.com/document/750490836/Epreuves-de-Francais-Concours-ENSETP-20240607-232627-0000", "ENSETP, français", "Le texte d’étude du sujet sans date se lit ici."),
+    ("https://fr.scribd.com/document/851428219/", "IPSL, maths et physique 2022", "Sujets remis en page par un centre de préparation : à consulter sur place."),
+    ("https://fr.scribd.com/document/876972538/", "IPSL, maths et physique 2023", "Sujets remis en page par un centre de préparation : à consulter sur place."),
     ("https://www.ecoledesdouanes.sn/", "École des Douanes", "Sujets de 2018 annoncés sur le site : le téléchargement des fichiers est refusé."),
     ("https://www.passkoncours.ai/nos-concours/endss", "ENDSS, 2011 à 2019", "Dix-huit épreuves annoncées, dont 2017, 2018 et 2019 : il faut un compte."),
     ("https://www.facebook.com/samabacsn/", "Page Facebook samabac.sn", "Annonce des annales de concours (eaux et forêts, ENDSS 2021). Facebook ne nous est pas lisible."),
