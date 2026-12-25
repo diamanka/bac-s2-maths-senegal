@@ -454,9 +454,9 @@ for _a in "2000 2001 2003 2004".split():
 for _a in "1992 1993".split():
     _ajout("francais", _a, "x", "Composition · Transcription · un seul sujet", "Sujet", f"{_a}_composition_transcrit.pdf",
            "Énoncé ressaisi d’après une liste de sujets de composition consultable sur Scribd. En-tête officiel non vérifié. Transcription non officielle.", _SC + "786500867/BFEM-sujets-de-DISSERTATIONS")
-for _a in "2000 2001 2003 2004 2007 2008 2020".split():
-    _ajout("francais", _a, "x", "Dictée · Références du texte", "Références", "2000_2020_dictees_references.pdf",
-           "Titre, auteur et livre des dictées de 2000 à 2008 et de 2020. Le texte n’est pas repris, car il est protégé par le droit d’auteur.", _THI if _a != "2020" else _S20)
+for _a in "2000 2001 2003 2004 2008 2019 2020 2023 2024 2025 2026".split():
+    _ajout("francais", _a, "x" if _a < "2019" or _a == "2020" else "1", "Dictée · Références du texte", "Références", "2000_2020_dictees_references.pdf",
+           "Titre, auteur et livre des dictées de 2000 à 2026. Le texte n’est pas repris, car il est protégé par le droit d’auteur.", _S20 if _a == "2020" else _THI if _a < "2019" else "https://allosujets.com/pays/senegal/bfem/dictee")
 for _s, _c, _f, _x in (
     ("histoire-geographie", "Transcription", "2020_transcrit.pdf", " Les extraits sont résumés. La partie géographie manque dans la copie lue."),
     ("education-civique", "Transcription", "2020_transcrit.pdf", " Le document du commentaire est résumé."),
@@ -483,7 +483,7 @@ _ajout("svt", "2022", "2", "Transcription · " + GR["2"], "Sujet", "2022_g2_tran
 _ajout("svt", "2025", "2", "Corrigé seul · " + GR["2"], "Corrigé", "2025_g2_corrige_transcrit.pdf",
        "Corrigé ressaisi d’après un document à l’en-tête du ministère. Le sujet n’a pas encore été retrouvé. Transcription non officielle.", "https://fr.scribd.com/document/895738941/Corrige-BFEM-Juillet-2025-2nd-Tour")
 _ajout("francais", "2025", "1", "Texte suivi · Transcription · " + GR["1"], "Sujet", "2025_tsq_g1_transcrit.pdf",
-       "Énoncé ressaisi d’après un document consultable sur Scribd. En-tête officiel non vérifié. Le texte d’auteur est résumé. Transcription non officielle.", _SC + "895741842/BFEM-2025-TSQ-Corrige-G1-Normale",
+       N_VU + " Le texte d’auteur est résumé.", _SC + "895918599/epreuves-BFEM-2025-texte-suivi-de-questions",
        dict(fichier="college/bfem/sujets/francais/2025_tsq_g1_corrige_transcrit.pdf", note="Corrigé ressaisi. En-tête officiel non vérifié."))
 _COFF = "Corrigé officiel ressaisi d’après une copie qui porte le tampon de la Direction des examens et concours. Transcription non officielle."
 for _s, _f, _k, _n in (
@@ -501,6 +501,10 @@ _E07 = "https://www.scribd.com/doc/3136076/EPREUVES-BFEM-2007"
 N_E07 = "Énoncé ressaisi d’après une copie scannée consultable sur Scribd, sans tampon visible. En-tête officiel non vérifié. Transcription non officielle."
 _ajout("anglais", "2007", "x", "LV1 · Transcription", "Sujet", "2007_transcrit.pdf", N_E07 + " Le texte à lire est résumé.", _E07)
 _ajout("svt", "2007", "x", "Juillet · Transcription", "Sujet", "2007_transcrit.pdf", N_E07 + " Schéma redessiné.", _E07)
+
+_ajout("mathematiques", "2025", "2", "Transcription · " + GR["2"], "Sujet", "2025_g2_transcrit.pdf",
+       "Énoncé ressaisi d’après une photo publiée sur Facebook, tampon du ministère visible. Une réponse coupée (question 6, réponse C). Transcription non officielle.",
+       "https://www.facebook.com/100066955256045/posts/1059056903002808/")
 
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
@@ -691,16 +695,18 @@ def matiere_corps(slug, nom):
 
 
 LIENS_EXTERNES = [
+    ("https://www.facebook.com/mesenegal/posts/997049414392635/", "BFEM 2021, épreuve de technologie (Facebook)",
+     "Copie tamponnée de deux pages, dont les bords sont coupés à l’écran. La photo entière demande un compte. À compléter avant de la retaper."),
     ("https://www.gauthmath.com/solution/1805440397140997/BREVET-DE-FIN-D-TUDES-MOYENNES-B-F-E-M-SESSION-NORMALE-PREMIER-GROUPE-D-PREUVES-", "BFEM 2024, option franco-arabe, corrigé d’éducation religieuse, page 1 (gauthmath.com)",
      "Photo peu nette d’un corrigé officiel en arabe. À transcrire par un relecteur arabophone. La page 2 manque."),
     ("https://allosujets.com/pays/senegal/bfem", "BFEM, dictées 2023 à 2026 (allosujets.com)",
-     "Copies tamponnées, lisibles sans compte mais sans téléchargement. Presque tout le reste est déjà sur le site. Dictées non ressaisies : ce sont des textes d’auteurs."),
+     "Copies tamponnées, lisibles sans compte mais sans téléchargement. Presque tout le reste est déjà sur le site. Dictées : seules les références sont reprises, car ce sont des textes d’auteurs."),
     ("https://www.fatelima.com/concours/bfem", "BFEM 2014 à 2026, sujets retapés (fatelima.com)",
      "Lecture libre. Attention : la « physique-chimie 2026 » est un BFEM blanc, pas le sujet officiel."),
     ("https://fr.scribd.com/document/605564368/rr", "BFEM 2007, histoire-géographie (Scribd)",
      "Les années 2006 et 2008 à 2010 sont déjà sur le site. Recueil de sujets lisible en ligne, téléchargement réservé aux comptes Scribd."),
-    ("https://www.facebook.com/mesenegal", "Page Facebook du ministère : épreuves BFEM publiées chaque année",
-     "Éducation civique 2024, histoire-géographie 2022, mathématiques 2026, etc. Facebook refuse la lecture automatique : à ouvrir à la main."),
+    ("https://www.facebook.com/mesenegal", "Page Facebook « Meilleure École du Sénégal » : épreuves BFEM publiées chaque année",
+     "Page privée, pas celle du ministère. Les publications se lisent sans compte, mais pas les photos en grand."),
     ("https://samabac.sn/bfem-2023-toutes-les-epreuves-proposees-pour-le-1er-groupe", "BFEM 2023, toutes les épreuves du 1er groupe (samabac.sn)",
      "Les images des sujets ne s’affichent plus (erreur 404). À retrouver ailleurs."),
     ("https://samabac.sn/category/epreuves-bfem", "BFEM 2022 et 2024 (samabac.sn)",

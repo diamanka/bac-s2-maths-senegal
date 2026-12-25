@@ -2739,6 +2739,8 @@ Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://f
 - Anglais et SVT 2007 (Scribd 3136076), dictée 2007 (archive du RESAFAD). Pièges de l'archive : `2007_anglais.pdf` contient le texte d'une autre année avec les questions de 2007 ; `2007_svt.pdf` est la SVT 2012 ; `2008_ortho.pdf` est la dictée 2007 ; `2007_IC.pdf` est indexé mais illisible.
 - Absents de l'archive (404) : instruction civique, anglais et facultatives 2005, 2006, 2008 ; histoire-géographie 2005 et 2007.
 - Ouverts sans rien de neuf : Scribd 769729844, 909547264, 968098799, 733622667 (corrigé d'un site tiers), 863168788, 543347979, 802317633, 802317634, 582084917, 860016698, 738754875, 690380471, 777138972, 925015815.
+- Maths 2025 2e groupe (publication Facebook 1059056903002808, tamponnée). Références des dictées 2019, 2023, 2024, 2025 et 2026 (copies tamponnées, allosujets.com et Facebook). Texte suivi 2025 1er groupe confirmé sur copie tamponnée (Scribd 895918599).
+- Facebook : une publication publique se lit dans un navigateur sans compte (fermer la fenêtre avec la croix) ; les pages `/photo/` demandent une connexion, ne pas insister. La page `mesenegal` n'est pas celle du ministère.
 - Manquent encore au BFEM : anglais 2005 et 2006 ; histoire-géographie 2007, 2013 et géographie 2020 ; éducation civique 2005 à 2009, 2011, 2022, 2023, 2026 ; composition 2009 ; texte des dictées 2011, 2013, 2019, 2022 à 2026.
 - Le blog donne aussi des corrigés d’anglais 2003, 2010 et 2011 (tiers, non officiels) : non repris.
 
