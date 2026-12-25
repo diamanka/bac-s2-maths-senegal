@@ -354,7 +354,7 @@ MATIERES = [
     ("italien", "Italien", "🇮🇹", "2e7d32", "e53935", "italiano · lingua", "Deuxième langue vivante : italien."),
     ("portugais", "Portugais", "🇵🇹", "006d77", "ffb703", "português · língua", "Deuxième langue vivante : portugais."),
     ("russe", "Russe", "🇷🇺", "1f3a93", "c0392b", "русский · язык", "Deuxième langue vivante : russe."),
-    ("facultatives", "Épreuves facultatives", "🎨", "ad1457", "f48fb1", "dessin · musique · économie familiale", "Économie familiale, dessin et musique, au choix du candidat."),
+    ("facultatives", "Épreuves facultatives", "🎨", "ad1457", "f48fb1", "dessin · musique", "Économie familiale, dessin et musique, au choix du candidat."),
 ]
 
 LANGUES = ["Allemand", "Espagnol", "Italien", "Portugais", "Russe"]

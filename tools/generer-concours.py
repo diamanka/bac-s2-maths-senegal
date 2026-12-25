@@ -8,6 +8,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent / "concours"
 TR = "Transcription non officielle : sujet ressaisi d’après une copie consultable en ligne. "
+T_SUNU = TR + "Énoncé retapé et publié par sunudaara.com. En-tête non vérifié : la copie d’origine n’a pas été vue."
 T_CREM = TR + "Tampon du ministère de l’Éducation nationale visible sur la copie. Le texte suivi de questions n’est pas repris."
 T_SANTE = TR + "En-tête du ministère de la Santé visible sur la photo."
 T_DOUANE = TR + "En-tête non vérifié : le recueil lu est retapé, la copie d’origine n’a pas été vue. Les dictées ne sont pas reprises."
@@ -48,6 +49,7 @@ CONCOURS = {
             ("2023", "Niveau bac", "2023_hg_bac.pdf", UCAD)]),
         ("Mathématiques", [("2024", "Niveau licence", "2024_maths_licence.pdf", UCAD),
             ("2021", "Section F1A, niveau licence", "2021_maths_licence.pdf", TR + "En-tête de l’UCAD et de la FASTEF visible sur la copie."),
+            ("2020", "Niveau bac", "2020_maths_bac.pdf", T_SUNU),
             ("2020", "Section F1A, niveau licence", "2020_maths_licence.pdf", TR + "En-tête de l’UCAD et de la FASTEF visible sur la copie.")]),
         ("Physique", [("2024", "Niveau licence", "2024_physique_licence.pdf", UCAD), ("2024", "Niveau master", "2024_physique_master.pdf", UCAD)]),
         ("Chimie", [("2024", "Niveau licence", "2024_chimie_licence.pdf", UCAD), ("2024", "Niveau master", "2024_chimie_master.pdf", UCAD)]),
@@ -66,12 +68,18 @@ CONCOURS = {
             ("2014", "Mathématiques", "2014_sage_femme_maths.pdf", T_SANTE),
             ("2014", "Dissertation", "2014_sage_femme_dissertation.pdf", T_SANTE),
         ])], ""),
-    "douanes": ("Douanes", "Concours des agents brevetés et des agents de constatation des Douanes", [
+    "douanes": ("Douanes", "Concours des contrôleurs, des agents de constatation et des agents brevetés des Douanes", [
+        ("Concours directs récents", [
+            ("2018", "Maths, contrôleurs et sous-officiers", "2018_maths_controleurs.pdf", TR + "En-tête de la Direction générale des Douanes visible sur le document lu."),
+            ("2018", "Maths, agents de constatation et brevetés", "2018_maths_agents.pdf", TR + "En-tête de la Direction générale des Douanes cité par le document lu."),
+            ("2018", "Culture générale", "2018_culture_generale.pdf", T_SUNU),
+            ("2013", "Mathématiques", "2013_maths.pdf", T_SUNU),
+        ]),
         ("Concours direct et professionnel", [
             ("2002", "Géographie, français, service pratique, procès-verbal", "2002.pdf", T_DOUANE),
             ("2001", "Géographie, français, maths, contentieux, procès-verbal", "2001.pdf", T_DOUANE),
             ("Sans date", "Rédaction et géographie", "sans_date_agents_constatation.pdf", T_DOUANE),
-        ])], "Ces sujets sont anciens : le format du concours a pu changer depuis."),
+        ])], "Les sujets de 2001 et 2002 sont anciens : le format du concours a pu changer depuis."),
     "police": ("Police", "Concours direct des élèves sous-officiers de la Police nationale", [
         ("Session 2017", [(
             "2017", t, f"2017_{f}.pdf", "En-tête du ministère de l’Intérieur et de la Direction générale de la Police nationale, dans une version retapée publiée par fomesoutra.com. Copie d’origine non vue.")
@@ -129,8 +137,21 @@ CONCOURS = {
             ("2024", "Anglais", "2024_anglais.pdf", BTS + " Quelques mots sont floutés sur les photos."),
         ]),
         ("Session 2023", [("2023", "Mathématiques, géomatique", "2023_maths_geomatique.pdf", TR + "En-tête et tampon de la Direction des examens visibles sur la photo.")])], ""),
-    "greffe": ("Greffe", "Concours direct du Centre de formation judiciaire (CFJ), sous-section greffe", [
-        ("Admissibilité", [("2025", "Dissertation", "2025_dissertation.pdf", TR + "En-tête du ministère de la Justice visible sur la photo.")])], ""),
+    "ept": ("EPT Thiès", "Concours d’entrée à l’École polytechnique de Thiès", [
+        ("Mathématiques", [
+            ("2013", "Questionnaire à choix multiples", "2013_maths.pdf", T_SUNU),
+            ("2012", "Questionnaire à choix multiples", "2012_maths.pdf", T_SUNU),
+            ("2010", "Questionnaire à choix multiples", "2010_maths.pdf", T_SUNU),
+        ])], ""),
+    "ena": ("ENA", "Concours d’entrée à l’École nationale d’administration du Sénégal", [
+        ("Sujets d’admissibilité", [
+            ("1998–2018", "Cycle A : onze sessions réunies", "cycle_a_1998_2018.pdf", TR + "En-tête de l’École nationale d’administration visible sur les copies. Les longues citations d’auteurs sont abrégées."),
+            ("1998–2018", "Cycle B : direct et professionnel", "cycle_b_1998_2018.pdf", TR + "En-tête de l’École nationale d’administration visible sur les copies. Résumés de texte et tests psychotechniques non repris."),
+        ])], ""),
+    "greffe": ("Greffe et magistrature", "Concours du Centre de formation judiciaire (CFJ)", [
+        ("Section magistrature", [("2000–2012", "Première épreuve, quatre sessions", "magistrature_2000_2012.pdf", TR + "En-tête du ministère de la Justice visible sur les copies.")]),
+        ("Sous-section greffe, 2016 et 2019", [("2016–2019", "Dissertations", "greffe_2016_2019.pdf", TR + "En-tête du ministère de la Justice visible sur les copies.")]),
+        ("Sous-section greffe, 2025", [("2025", "Dissertation", "2025_dissertation.pdf", TR + "En-tête du ministère de la Justice visible sur la photo.")])], ""),
 }
 # Uniquement les liens que nous n'avons pas pu exploiter (à reprendre par une autre IA ou à la main).
 LIENS_EXTERNES = [
