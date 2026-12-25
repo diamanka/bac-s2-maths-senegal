@@ -353,6 +353,7 @@ for _s, _a, _c, _f, _o in [
     ('francais', '2006', 'Dictée', '2006_orthographe_resafad.pdf', '2006_ortho'),
     ('francais', '2006', 'Texte suivi de questions', '2006_tsq_resafad.pdf', '2006_text_quest'),
     ('francais', '2007', 'Composition', '2007_composition_resafad.pdf', '2007_comp_franc'),
+    ('francais', '2007', 'Dictée', '2007_orthographe_resafad.pdf', '2007_ortho'),
     ('francais', '2008', 'Composition', '2008_composition_resafad.pdf', '2008_comp_franc'),
     ('histoire-geographie', '2008', 'Sujet retranscrit', '2008_resafad.pdf', '2008_hg'),
     ('francais', '2008', 'Texte suivi de questions', '2008_tsq_resafad.pdf', '2008_text_quest'),
@@ -495,6 +496,11 @@ for _s, _f, _k, _n in (
     assert len(_e) == 1 and not _e[0].get("corrige"), (_s, _f, len(_e))
     _e[0]["corrige"] = dict(fichier=f"college/bfem/sujets/{_s}/{_k}.pdf", note=_n)
 
+
+_E07 = "https://www.scribd.com/doc/3136076/EPREUVES-BFEM-2007"
+N_E07 = "Énoncé ressaisi d’après une copie scannée consultable sur Scribd, sans tampon visible. En-tête officiel non vérifié. Transcription non officielle."
+_ajout("anglais", "2007", "x", "LV1 · Transcription", "Sujet", "2007_transcrit.pdf", N_E07 + " Le texte à lire est résumé.", _E07)
+_ajout("svt", "2007", "x", "Juillet · Transcription", "Sujet", "2007_transcrit.pdf", N_E07 + " Schéma redessiné.", _E07)
 
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
