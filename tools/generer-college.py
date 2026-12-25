@@ -516,6 +516,9 @@ _ajout("education-civique", "2026", "1", "Transcription · " + GR["1"], "Sujet",
 
 _ajout("francais", "2021", "2", "Texte et questions · " + GR["2"], "Sujet", "2021_tsq_g2_transcrit.pdf",
        N_VU + " Le texte à lire est résumé.", _SC + "753864101/TSQ-2nd-Tour-BFEM-2021")
+_ajout("arabe", "2021", "1", "LV2 · Transcription · " + GR["1"], "Sujet", "2021_g1_transcrit.pdf",
+       "Énoncé ressaisi d’après deux photos d’une copie, tampon du ministère visible. Un verbe est incomplet sur la copie. Voyelles à vérifier en cas de doute. Transcription non officielle.",
+       "https://www.facebook.com/mesenegal/posts/996816211082622/")
 _ajout("arabe", "2021", "2", "LV2 · Transcription · " + GR["2"], "Sujet", "2021_g2_transcrit.pdf",
        N_VU + " Voyelles à vérifier sur la copie en cas de doute.", _SC + "893314181/BFEM-2021-2nd-Tour")
 
@@ -708,8 +711,6 @@ def matiere_corps(slug, nom):
 
 
 LIENS_EXTERNES = [
-    ("https://www.facebook.com/mesenegal/posts/996816211082622/", "BFEM 2021, épreuve d’arabe LV, 1er groupe (Facebook)",
-     "Copie tamponnée de deux pages. À l’écran, le bord droit est coupé : le début de chaque ligne manque. La photo entière demande un compte."),
     ("https://www.gauthmath.com/solution/1805440397140997/BREVET-DE-FIN-D-TUDES-MOYENNES-B-F-E-M-SESSION-NORMALE-PREMIER-GROUPE-D-PREUVES-", "BFEM 2024, option franco-arabe, corrigé d’éducation religieuse, page 1 (gauthmath.com)",
      "Photo peu nette d’un corrigé officiel en arabe. À transcrire par un relecteur arabophone. La page 2 manque."),
     ("https://allosujets.com/pays/senegal/bfem", "BFEM, dictées 2023 à 2026 (allosujets.com)",
