@@ -20,11 +20,18 @@ a{color:inherit}
 h1{font-size:clamp(1.7rem,5vw,2.6rem);margin:2rem 0 .8rem}
 .lede{color:var(--ink-2);max-width:48rem;margin-bottom:1.6rem}
 h2.sec{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.85rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2);margin:1.8rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin:0 0 1.4rem}
-.card{display:block;text-decoration:none;background:var(--blue-tint);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;transition:border-color .15s}
-.card:hover{border-color:var(--blue)}
-.card b{display:block;font-size:1.1rem;margin-bottom:.2rem}
-.card small{color:var(--ink-2);font-size:.9rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin:0 0 1.4rem}
+.card{display:flex;align-items:center;gap:.9rem;min-width:0;text-decoration:none;background:var(--blue-tint);border:1px solid var(--line);border-radius:var(--radius);padding:.8rem .95rem;transition:border-color .15s,box-shadow .15s,transform .15s}
+.card:hover{border-color:var(--blue);box-shadow:0 4px 14px rgba(22,33,46,.10);transform:translateY(-1px)}
+.card:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.logo{flex:0 0 124px;width:124px;height:68px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.logo img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.logo-odb{background:#1e73be;border-color:#1e73be}
+.txt{min-width:0}
+.card b{display:block;font-size:1.1rem;line-height:1.3;margin-bottom:.15rem;overflow-wrap:anywhere}
+.card small{display:block;color:var(--ink-2);font-size:.9rem;line-height:1.4;overflow-wrap:anywhere}
+@media (max-width:360px){.card{gap:.7rem;padding:.7rem .75rem}.logo{flex-basis:104px;width:104px;height:60px;padding:5px}}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 footer{border-top:1px solid var(--line);padding:1.2rem 0 2rem;color:var(--ink-2);font-size:.9rem;margin-top:2rem}
 footer a{color:var(--blue)}
 </style></head><body>
@@ -35,24 +42,25 @@ footer a{color:var(--blue)}
 
 <h2 class="sec">Universités publiques</h2>
 <div class="cards">
-  <a class="card" href="https://www.ucad.sn/" target="_blank" rel="noopener"><b>UCAD</b><small>Université Cheikh Anta Diop · Dakar</small></a>
-  <a class="card" href="https://www.ugb.sn/" target="_blank" rel="noopener"><b>UGB</b><small>Université Gaston Berger · Saint-Louis</small></a>
-  <a class="card" href="https://www.uasz.sn/" target="_blank" rel="noopener"><b>UASZ</b><small>Université Assane Seck · Ziguinchor</small></a>
-  <a class="card" href="https://www.uadb.edu.sn/" target="_blank" rel="noopener"><b>UADB</b><small>Université Alioune Diop · Bambey</small></a>
-  <a class="card" href="https://www.univ-thies.sn/" target="_blank" rel="noopener"><b>UIDT</b><small>Université Iba Der Thiam · Thiès</small></a>
-  <a class="card" href="https://www.unchk.sn/" target="_blank" rel="noopener"><b>UN-CHK (ex UVS)</b><small>Université numérique Cheikh Hamidou Kane</small></a>
-  <a class="card" href="https://www.ussein.sn/" target="_blank" rel="noopener"><b>USSEIN</b><small>Université du Sine Saloum El-Hadji Ibrahima Niass · Kaolack</small></a>
-  <a class="card" href="https://www.uam.sn/" target="_blank" rel="noopener"><b>UAM</b><small>Université Amadou Mahtar Mbow · Diamniadio</small></a>
-  <a class="card" href="https://espaceuniversitaire.mesrisenegal.sn/public/universites/universite-rose-dieng-france-senegal-ex-cfs" target="_blank" rel="noopener"><b>URDFS (ex CFS)</b><small>Université Rose Dieng France-Sénégal · Dakar</small></a>
+  <a class="card" href="https://www.ucad.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/ucad.png" alt="Logo UCAD" loading="eager" decoding="async"></span><span class="txt"><b>UCAD</b><small>Université Cheikh Anta Diop · Dakar</small></span></a>
+  <a class="card" href="https://www.ugb.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/ugb.png" alt="Logo UGB" loading="eager" decoding="async"></span><span class="txt"><b>UGB</b><small>Université Gaston Berger · Saint-Louis</small></span></a>
+  <a class="card" href="https://www.uasz.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/uasz.png" alt="Logo UASZ" loading="eager" decoding="async"></span><span class="txt"><b>UASZ</b><small>Université Assane Seck · Ziguinchor</small></span></a>
+  <a class="card" href="https://www.uadb.edu.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/uadb.png" alt="Logo UADB" loading="eager" decoding="async"></span><span class="txt"><b>UADB</b><small>Université Alioune Diop · Bambey</small></span></a>
+  <a class="card" href="https://www.univ-thies.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/uidt.svg" alt="Logo UIDT" loading="lazy" decoding="async"></span><span class="txt"><b>UIDT</b><small>Université Iba Der Thiam · Thiès</small></span></a>
+  <a class="card" href="https://www.unchk.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/unchk.png" alt="Logo UN-CHK" loading="lazy" decoding="async"></span><span class="txt"><b>UN-CHK (ex UVS)</b><small>Université numérique Cheikh Hamidou Kane</small></span></a>
+  <a class="card" href="https://www.ussein.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/ussein.png" alt="Logo USSEIN" loading="lazy" decoding="async"></span><span class="txt"><b>USSEIN</b><small>Université du Sine Saloum El-Hadji Ibrahima Niass · Kaolack</small></span></a>
+  <a class="card" href="https://www.uam.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/uam.png" alt="Logo UAM" loading="lazy" decoding="async"></span><span class="txt"><b>UAM</b><small>Université Amadou Mahtar Mbow · Diamniadio</small></span></a>
+  <a class="card" href="https://espaceuniversitaire.mesrisenegal.sn/public/universites/universite-rose-dieng-france-senegal-ex-cfs" target="_blank" rel="noopener"><span class="logo"><img src="logos/urdfs.png" alt="Logo URDFS" loading="lazy" decoding="async"></span><span class="txt"><b>URDFS (ex CFS)</b><small>Université Rose Dieng France-Sénégal · Dakar</small></span></a>
 </div>
 
 <h2 class="sec">Ministères et portails utiles</h2>
 <div class="cards">
-  <a class="card" href="https://www.education.sn/" target="_blank" rel="noopener"><b>Ministère de l’Éducation nationale</b><small>education.sn · écoles, collèges, lycées</small></a>
-  <a class="card" href="https://mesrisenegal.sn/" target="_blank" rel="noopener"><b>MESRI</b><small>Enseignement supérieur, Recherche et Innovation</small></a>
-  <a class="card" href="https://mirador.education.gouv.sn/" target="_blank" rel="noopener"><b>Mirador</b><small>Portail RH et mouvements du personnel</small></a>
-  <a class="card" href="https://www.campusen.sn/" target="_blank" rel="noopener"><b>Campusen</b><small>Orientation des nouveaux bacheliers</small></a>
-  <a class="card" href="https://espaceuniversitaire.mesrisenegal.sn/public/universites?statut=public" target="_blank" rel="noopener"><b>Annuaire des universités publiques</b><small>Liste de référence officielle du MESRI</small></a>
+  <a class="card" href="https://officedubac.sn/" target="_blank" rel="noopener"><span class="logo logo-odb"><img src="logos/office-du-bac.png" alt="Logo Office du Bac" loading="lazy" decoding="async"></span><span class="txt"><b>Office du Bac</b><small>officedubac.sn · épreuves et corrigés officiels du baccalauréat</small></span></a>
+  <a class="card" href="https://www.education.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/education.png" alt="Logo Ministère de l’Éducation nationale" loading="lazy" decoding="async"></span><span class="txt"><b>Ministère de l’Éducation nationale</b><small>education.sn · écoles, collèges, lycées</small></span></a>
+  <a class="card" href="https://mesrisenegal.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/mesri.png" alt="Logo MESRI" loading="lazy" decoding="async"></span><span class="txt"><b>MESRI</b><small>Enseignement supérieur, Recherche et Innovation</small></span></a>
+  <a class="card" href="https://mirador.education.gouv.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/mirador.png" alt="Logo Mirador" loading="lazy" decoding="async"></span><span class="txt"><b>Mirador</b><small>Portail RH et mouvements du personnel</small></span></a>
+  <a class="card" href="https://www.campusen.sn/" target="_blank" rel="noopener"><span class="logo"><img src="logos/campusen.svg" alt="Logo Campusen" loading="lazy" decoding="async"></span><span class="txt"><b>Campusen</b><small>Orientation des nouveaux bacheliers</small></span></a>
+  <a class="card" href="https://espaceuniversitaire.mesrisenegal.sn/public/universites?statut=public" target="_blank" rel="noopener"><span class="logo"><img src="logos/annuaire-mesri.png" alt="Logo MESRI, annuaire des universités publiques" loading="lazy" decoding="async"></span><span class="txt"><b>Annuaire des universités publiques</b><small>Liste de référence officielle du MESRI</small></span></a>
 </div>
 
 <p class="lede" style="margin-top:1.5rem;font-size:.95rem">Les sites des universités peuvent évoluer. Vérifiez toujours les adresses officielles. Pour les concours d’entrée aux grandes écoles (ESP, ENSA, EPT, FASTEF…), voir aussi la section <a href="../concours/">Concours</a>.</p>
