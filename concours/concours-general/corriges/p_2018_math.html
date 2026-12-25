@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2018, première — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2018, première — Mathématiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/p_2018_math.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Problème 1 : le tétraèdre</h2>
+<p><b>1) a)</b> \((SO)\) est perpendiculaire au plan \((ABC)\), donc orthogonale à toute droite de ce plan, dont \((BC)\).</p>
+<p><b>b)</b> \(SAB\) et \(SAC\) sont rectangles en \(S\) : \((SA)\) est perpendiculaire à \((SB)\) et à \((SC)\), sécantes. Elle est perpendiculaire au plan \((SBC)\), donc orthogonale à \((BC)\).</p>
+<p><b>c)</b> \((BC)\) est orthogonale à \((SO)\) et à \((SA)\), sécantes en \(S\). Elle est perpendiculaire au plan \((SAO)\), donc orthogonale à \((AO)\).</p>
+<p><b>d)</b> On échange les rôles de \(A\) et de \(B\) : \((SB)\) est perpendiculaire au plan \((SAC)\), donc \((AC)\) est orthogonale à \((SB)\) et à \((SO)\), puis à \((BO)\).</p>
+<p><b>e)</b> \((AO)\) et \((BO)\) sont deux hauteurs du triangle : \(O\) est l’<b>orthocentre</b> de \(ABC\). (Le triangle étant équilatéral, c’est aussi son centre.)</p>
+<p><b>2) a)</b> Base \(SBC\), d’aire \(\frac{x^2}{2}\), et hauteur \(SA=x\) : \(V=\frac{x^3}{6}\)</p>
+<p><b>b)</b> Les triangles sont isocèles en \(S\) : \(SA=SB=SC=x\). Pythagore : \(AB=BC=CA=x\sqrt{2}\), donc \(ABC\) est équilatéral.</p>
+<p><b>c)</b> \(\mathcal{A}=\frac{\sqrt{3}}{4}\left(x\sqrt{2}\right)^2=\frac{x^2\sqrt{3}}{2}\)</p>
+<p><b>3)</b> \(V=\frac{1}{3}\mathcal{A}\times OS\) : \(\displaystyle OS=\frac{3V}{\mathcal{A}}=\frac{x^3}{2}\times\frac{2}{x^2\sqrt{3}}=\frac{x\sqrt{3}}{3}\)</p>
+</section>
+<section class="box"><h2>Problème 2, première partie</h2>
+<p><b>1)</b> <b>Non.</b> Si \(P\) est un polynôme non nul de degré \(n\ge 1\), \(P'\) est de degré \(n-1\) : \(P'\neq P\). Si \(P\) est constant non nul, \(P'=0\neq P\).</p>
+<p><b>2)</b> \(h'(x)=\frac{ac-b}{(x+c)^2}\). \(h'=h\) donnerait \((ax+b)(x+c)=ac-b\) pour tout \(x\), donc \(a=0\), puis \(b(x+c)=-b\), donc \(b=0\). Alors \(h\) serait nulle : <b>non</b>.</p>
+<p><b>3)</b> \(r'(x)=\frac{a}{2\sqrt{ax+b}}\). \(r'=r\) donnerait \(a=2(ax+b)\) pour tout \(x\), donc \(a=0\) puis \(b=0\) : \(r\) serait nulle. <b>Non.</b></p>
+</section>
+<section class="box"><h2>Problème 2, deuxième partie</h2>
+<p><b>1)</b> \((f+g)'=f'+g'=f+g\). (Il faut que \(f+g\) ne soit pas la fonction nulle, ce qui exclut \(g=-f\).)</p>
+<p><b>2)</b> \((fg)'=f'g+fg'=2fg\). Ce n’est égal à \(fg\) que si \(fg=0\) : en général, <b>non</b>.</p>
+<p><b>3) a)</b> \(\displaystyle\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}=\frac{fg-fg}{g^2}=0\). Or \(\frac{f}{g}\) n’est pas nulle : elle n’est <b>pas</b> de type M.</p>
+<p><b>b)</b> Si \(E\) est un intervalle, \(\frac{f}{g}\), de dérivée nulle, est constante. Elle vaut 1 en \(x_0\), donc partout : \(f=g\). (L’énoncé oublie de dire que \(E\) est un intervalle ; c’est nécessaire.)</p>
+</section>
+<section class="box"><h2>Troisième partie, questions 1 à 3</h2>
+<p><b>1)</b> Récurrence sur \(n\). \(n=0\) : \(1\ge 1\). Si \((1+a)^n\ge 1+na\), on multiplie par \(1+a&gt;0\) :</p>
+<p>\((1+a)^{n+1}\ge(1+na)(1+a)=1+(n+1)a+na^2\ge 1+(n+1)a\)</p>
+<p><b>2) a)</b> On développe : \(1+\frac{x}{n}-\frac{x}{n(n+1)}=1+\frac{x(n+1-1)}{n(n+1)}=1+\frac{x}{n+1}\).</p>
+<p><b>b)</b> Posons \(\alpha=\frac{x}{n(n+1)(1+\frac{x}{n})}\). D’après a), \(1-\alpha=\frac{1+\frac{x}{n+1}}{1+\frac{x}{n}}\). Comme \(n&gt;-x\), les deux termes sont positifs : \(1-\alpha&gt;0\), donc \(-\alpha&gt;-1\).</p>
+<p><b>c)</b> \(u_{n+1}(x)=\left(1+\frac{x}{n}\right)^{n+1}(1-\alpha)^{n+1}\ge\left(1+\frac{x}{n}\right)^{n+1}[1-(n+1)\alpha]\)</p>
+<p>Or \((n+1)\alpha=\frac{x}{n+x}\), donc \(1-(n+1)\alpha=\frac{n}{n+x}=\frac{1}{1+\frac{x}{n}}\). Il reste \(u_{n+1}(x)\ge\left(1+\frac{x}{n}\right)^n=u_n(x)\).</p>
+<p><b>3)</b> \((u_n(-x))\) est croissante et positive à partir de \(n_0\) ; son inverse \((v_n(x))\) est donc <b>décroissante</b>.</p>
+</section>
+<section class="box"><h2>Troisième partie, questions 4 à 7</h2>
+<p><b>4)</b> \(\frac{u_n(x)}{v_n(x)}=u_n(x)\,u_n(-x)=\left(1-\frac{x^2}{n^2}\right)^n\le 1\). Comme \(-\frac{x^2}{n^2}&gt;-1\), Bernoulli donne \(\left(1-\frac{x^2}{n^2}\right)^n\ge 1-\frac{x^2}{n}\).</p>
+<p>\(v_n-u_n=v_n\left(1-\frac{u_n}{v_n}\right)\) et \(v_n&gt;0\) : \(0\le v_n-u_n\le\frac{x^2}{n}v_n\).</p>
+<p><b>5)</b> Elle est décroissante : \(v_n(x)\le v_{n_0}(x)\).</p>
+<p><b>6)</b> \(0\le v_n-u_n\le\frac{x^2\,v_{n_0}(x)}{n}\to 0\) : on conclut avec le théorème des gendarmes.</p>
+<p><b>7)</b> \(u\) est croissante, \(v\) décroissante et \(v-u\to 0\) : le résultat admis donne une même limite, \(f(x)\).</p>
+</section>
+<section class="box"><h2>Troisième partie, questions 8 et 9</h2>
+<p><b>8) a)</b> \(\left(1+\frac{x}{n}\right)\left(1+\frac{h}{n(1+\frac{x}{n})}\right)=1+\frac{x}{n}+\frac{h}{n}\) ; on élève à la puissance \(n\).</p>
+<p><b>b)</b> La quantité vaut \(\frac{h}{n+x}\). Comme \(n+x&gt;1&gt;|h|\), sa valeur absolue est plus petite que 1.</p>
+<p><b>c)</b> Bernoulli : \(u_n(x+h)\ge u_n(x)\left(1+\frac{nh}{n+x}\right)\). Quand \(n\to+\infty\) : \(f(x+h)\ge(1+h)f(x)\).</p>
+<p><b>d)</b> On applique c) au point \(x+h\) avec l’accroissement \(-h\) : \(f(x)\ge(1-h)f(x+h)\).</p>
+<p><b>e)</b> Soit \(h\in\,]-1\,;0[\). D’après c), \(f(x+h)-f(x)\ge hf(x)\) ; d’après d), \(f(x+h)-f(x)\le\frac{h}{1-h}f(x)\). On divise par \(h&lt;0\), ce qui change le sens :</p>
+<p>\(\displaystyle\frac{f(x)}{1-h}\le\frac{f(x+h)-f(x)}{h}\le f(x)\)</p>
+<p><b>f)</b> Pour \(h\to 0^-\), le quotient tend vers \(f(x)\). Pour \(0&lt;h&lt;1\), les mêmes inégalités, divisées par \(h&gt;0\), changent de sens et donnent la même limite. Donc \(f\) est dérivable et \(f'(x)=f(x)\).</p>
+<p><b>9)</b> \(u_n(0)=1\) pour tout \(n\), donc \(f(0)=1\).</p>
+</section>
+<section class="box"><h2>Quatrième et cinquième parties</h2>
+<p><b>IV. 1) a)</b> \(h'(x)=f'(x)f(-x)-f(x)f'(-x)=f(x)f(-x)-f(x)f(-x)=0\). \(h\) est constante et vaut \(h(0)=1\).</p>
+<p><b>b)</b> \(f(x)f(-x)=1\), donc \(f(x)\neq 0\) pour tout \(x\).</p>
+<p><b>2)</b> De même, \(g\) ne s’annule pas. \(f(0)=g(0)\) : d’après la deuxième partie, 3) b), \(g=f\).</p>
+<p><b>V. 1) a)</b> \(\varphi'(x)=\frac{f'(x+b)}{f(b)}=\varphi(x)\) et \(\varphi(0)=1\). D’après l’unicité, \(\varphi=f\).</p>
+<p><b>b)</b> \(\frac{f(a+b)}{f(b)}=f(a)\), donc \(f(a+b)=f(a)f(b)\).</p>
+<p>Cette fonction est l’<b>exponentielle</b>, étudiée en terminale : \(f(x)=e^x\).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

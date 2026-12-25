@@ -1,0 +1,53 @@
+# Concours général 2015, terminale — Mathématiques | 🏆
+= Problème 1, partie 1 : Apollonius
+**1)** $(AB)$ est tangente en $M_1$ : $\widehat{F_1M_1A}=\widehat{BM_1F_2}$. Par symétrie, $\widehat{H_1M_1A}=\widehat{F_1M_1A}$. Donc $\widehat{H_1M_1A}=\widehat{BM_1F_2}$. $F_1$ et $F_2$ sont du même côté de $(AB)$, donc $H_1$ et $F_2$ sont de part et d’autre : ces angles sont opposés par le sommet, et $M_1\in\,]H_1F_2[$. Même preuve pour $M_2$.
+**2)** $H_1F_2=H_1M_1+M_1F_2=F_1M_1+M_1F_2=2a$. De même, $H_2F_2=2a$.
+**3)** $AH_1=AF_1=AH_2$ par les symétries, et $F_2H_1=F_2H_2$. $A$ et $F_2$ sont à égale distance de $H_1$ et de $H_2$ : $(AF_2)$ est la médiatrice de $[H_1H_2]$.
+**4)** On travaille avec des angles de droites, à $\pi$ près. $S_{(AC)}\circ S_{(AB)}$ est la rotation de centre $A$ et d’angle $2(AB,AC)$ ; elle envoie $H_1$ sur $H_2$. Comme $(AF_2)$ est la bissectrice de $\widehat{H_1AH_2}$ : $(AH_1,AF_2)=(AB,AC)$. De plus, $(AH_1,AB)=(AB,AF_1)$. Par différence :
+$(AB,AF_2)=(AB,AC)-(AB,AF_1)=(AF_1,AC)$
+On retranche $(AF_1,AF_2)$ des deux côtés : $(AB,AF_1)=(AF_2,AC)$. $F_1$ et $F_2$ sont à l’intérieur de l’angle $\widehat{BAC}$ : on a donc l’égalité des angles géométriques $\widehat{M_1AF_1}=\widehat{F_2AM_2}$.
+= Problème 1, partie 2 : unicité
+**1)** Soit $M$ le point commun : $2a=MF_1+MF_2=2a'$. Mêmes foyers et même grand axe : mêmes ellipses.
+**2)** Soit $(AB)$ la tangente commune. Le point $H_1$ ne dépend que de $F_1$ et de $(AB)$. D’après la partie 1, $2a=H_1F_2=2a'$ : mêmes ellipses.
+= Problème 1, partie 3 : l’ellipse de Steiner
+**1)** **Existence** : le cercle inscrit d’un triangle équilatéral touche les côtés en leurs milieux ; un cercle est une ellipse dont les foyers sont confondus.
+**Unicité** : soit une ellipse tangente aux côtés en leurs milieux $A',B',C'$, de centre $\omega$. Elle est l’image d’un cercle par une application affine. Pour un cercle, la droite qui joint le centre au point de concours de deux tangentes passe par le milieu de la corde des contacts ; cette propriété se conserve. Donc $(A_0\omega)$ passe par le milieu de $[B'C']$ : c’est la médiane issue de $A_0$. De même pour les autres sommets : $\omega$ est le centre $O$ du triangle.
+On prend un repère orthonormé de centre $O$, tel que $A'$ soit sur l’axe des abscisses. L’ellipse a une équation $px^2+2sxy+ty^2=1$. Les points $A'(r\,;0)$ et $\left(-\frac{r}{2}\,;\pm\frac{r\sqrt{3}}{2}\right)$ la vérifient : $p=\frac{1}{r^2}$, puis $s=0$ et $t=\frac{1}{r^2}$. C’est le cercle inscrit.
+**2)** $(A,B,C)$ et $(A_0,B_0,C_0)$ sont deux repères affines du plan : il existe une unique application affine $g$ qui envoie l’un sur l’autre, et elle est bijective.
+**3)** Une transformation affine conserve les milieux, les contacts, et transforme une ellipse en ellipse. L’image par $g^{-1}$ du cercle inscrit de $A_0B_0C_0$ convient.
+**4)** Si $\mathcal{E}'$ convient aussi, $g(\mathcal{E}')$ est tangente aux côtés de $A_0B_0C_0$ en leurs milieux : c’est le cercle inscrit. Donc $\mathcal{E}'=\mathcal{E}$.
+= Problème 1, partie 4, questions 1 à 4
+**1)** $P'(x)=3x^2-2(a+b+c)x+(ab+bc+ca)=3(x-w_1)(x-w_2)$ :
+$3w_1w_2=ab+bc+ca$ et $3(w_1+w_2)=2(a+b+c)$
+**2)** $w_1=w_2$ équivaut à $(a+b+c)^2=3(ab+bc+ca)$, soit $a^2+b^2+c^2-ab-bc-ca=0$, qui se factorise en $(a+jb+j^2c)(a+j^2b+jc)=0$ : c’est la condition pour que $ABC$ soit équilatéral (direct ou indirect). Alors $w_1=\frac{a+b+c}{3}$ : $F_1$ est le centre.
+**3)** Soit $m=\frac{a+b}{2}$. $P'(x)=(x-a)(x-b)+(x-c)(2x-a-b)$, donc $P'(m)=(m-a)(m-b)=-\frac{(a-b)^2}{4}$. Or $P'(m)=3(m-w_1)(m-w_2)$ : on divise par 3.
+**4)** $a-m=\frac{a-b}{2}=-(b-m)$. La question 3 s’écrit :
+$\displaystyle\frac{w_1-m}{a-m}\times\frac{w_2-m}{b-m}=\frac{1}{3}$
+C’est un réel positif : $(\overrightarrow{C'A},\overrightarrow{C'F_1})=-(\overrightarrow{C'B},\overrightarrow{C'F_2})$. Les foyers sont du même côté de $(AB)$ et $\widehat{F_1C'A}=\widehat{BC'F_2}$. (Ils ne sont pas sur $(AB)$, sinon le centre de gravité, milieu de $[F_1F_2]$, y serait.) D’après le rappel 2, l’ellipse de foyers $F_1,F_2$ qui passe par $C'$ est tangente à $(AB)$ en $C'$. $\mathcal{E}$ a les mêmes foyers et la même tangente $(AB)$ : d’après la partie 2, c’est la même.
+= Problème 1, partie 4, questions 5 à 7
+**5)** $3(a-w_1)(a-w_2)=P'(a)=(a-b)(a-c)$, car les autres termes de $P'(a)$ sont nuls.
+**6)** $\frac{w_1-a}{b-a}\times\frac{w_2-a}{c-a}=\frac{1}{3}>0$ : $(\overrightarrow{AB},\overrightarrow{AF_1})=(\overrightarrow{AF_2},\overrightarrow{AC})$. Avec les symétriques $H_1$ et $H_2$ de $F_1$, le calcul de la partie 1 se remonte : $(AF_2)$ est la bissectrice de $\widehat{H_1AH_2}$, et $AH_1=AH_2$. Donc $H_2F_2=H_1F_2=2a$.
+Soit $N$ sur $(AC)$ : $NF_1+NF_2=NH_2+NF_2\ge H_2F_2=2a$, avec égalité en un seul point, sur $[H_2F_2]$. $(AC)$ touche donc $\mathcal{E}$ en un seul point : elle est **tangente**. La question 4, appliquée au côté $[AC]$, donne le contact au milieu $B'$.
+**7)** Même raisonnement pour $[BC]$. $\mathcal{E}$ touche les trois côtés en leurs milieux : par unicité, c’est l’**ellipse de Steiner**.
+= Problème 1, partie 5 : l’aire
+**1) Lemme.** Soit $s$ le demi-périmètre, $S$ l’aire du triangle, $\rho$ le rayon du cercle et $\omega$ son centre. Le cercle est dans le triangle : les distances de $\omega$ aux côtés sont au moins $\rho$. En découpant le triangle depuis $\omega$ : $S\ge\rho s$. Donc :
+$\displaystyle\frac{\pi\rho^2}{S}\le\frac{\pi S}{s^2}$
+Formule de Héron et inégalité des moyennes :
+$\displaystyle S^2=s(s-a)(s-b)(s-c)\le s\left(\frac{s}{3}\right)^3=\frac{s^4}{27}$, donc $\frac{S}{s^2}\le\frac{1}{3\sqrt{3}}$
+On obtient $\frac{\pi\rho^2}{S}\le\frac{\pi}{3\sqrt{3}}$. Il y a égalité si les trois côtés sont égaux et si $\rho=\frac{S}{s}$, c’est-à-dire pour le cercle inscrit d’un triangle équilatéral.
+**2)** L’énoncé écrit « théorème 2 » : il s’agit du **théorème 3**. Soit $\varphi$ une transformation affine qui change $\mathcal{E}$ en cercle. Elle conserve les rapports d’aires et l’inclusion : le lemme, appliqué à $\varphi(ABC)$, donne l’inégalité.
+Il y a égalité si et seulement si $\varphi(ABC)$ est équilatéral et $\varphi(\mathcal{E})$ son cercle inscrit, donc si $\mathcal{E}$ touche les côtés en leurs milieux : c’est l’ellipse de Steiner. Réciproquement, pour l’ellipse de Steiner, la partie 3 fournit une telle transformation.
+= Problème 2, questions 1 et 2
+**1)** $S_{n+1}-S_n>0$ : la suite est croissante. $a_k\ge a_0$ :
+$\displaystyle S_n\le\sum_{k=0}^{n}\frac{1}{a_0^{k+1}}<\frac{1}{a_0}\times\frac{1}{1-\frac{1}{a_0}}=\frac{1}{a_0-1}$
+Croissante et majorée, elle converge, et sa limite est au plus $\frac{1}{a_0-1}$.
+**2.1 et 2.2** On montre par récurrence que $0<x_n\le 1$. Dans ce cas, $a_n$ existe et $a_n-1\le\frac{1}{x_n}<a_n$. On multiplie par $x_n$ : $a_nx_n>1$, donc $x_{n+1}>0$ ; et $a_nx_n\le 1+x_n$, donc $x_{n+1}\le x_n\le 1$. Les suites sont bien définies et $(x_n)$ est **décroissante**.
+**2.3** $\frac{1}{x_{n+1}}\ge\frac{1}{x_n}$ et $E$ est croissante : $a_{n+1}\ge a_n$. Comme $\frac{1}{x}\ge 1$, $a_0\ge 2$.
+**2.4** $n=0$ : $x=\frac{1+x_1}{a_0}$, vrai. Pour passer au rang suivant, on remplace $x_{n+1}$ par $\frac{1+x_{n+2}}{a_{n+1}}$. Enfin $0<\frac{x_{n+1}}{a_0\cdots a_n}\le\frac{1}{2^{n+1}}\to 0$ : $S_n\to x$, donc $x=[a_0,\dots,a_n,\dots]$.
+= Problème 2, questions 3 et 4
+**3.1** Les termes d’indice inférieur à $n_0$ sont les mêmes. On les retranche, puis on multiplie par $a_0\cdots a_{n_0-1}$ : il reste $[a_{n_0},\dots]=[b_{n_0},\dots]$.
+**3.2** $\displaystyle\alpha_0x-1=\sum_{k\ge 1}\frac{1}{\alpha_1\cdots\alpha_k}\le\sum_{k\ge 1}\frac{1}{\alpha_0\cdots\alpha_{k-1}}=x$, car $(\alpha_n)$ est croissante. De plus, $\alpha_0x-1>0$. Donc $\alpha_0-1\le\frac{1}{x}<\alpha_0$, soit $\alpha_0=1+E\left(\frac{1}{x}\right)$.
+**3.3** Soit $y$ la valeur commune en 3.1. D’après 3.2, $a_{n_0}=1+E\left(\frac{1}{y}\right)=b_{n_0}$ : c’est contraire à la définition de $n_0$. Le développement est **unique**.
+**4.1** $\displaystyle x=\sum_{n\ge 0}\frac{1}{C^{n+1}}=\mathbf{\frac{1}{C-1}}$
+**4.2** $a_0\cdots a_n=2\times 3\times\cdots\times(n+2)=(n+2)!$ :
+$\displaystyle x=\sum_{k\ge 2}\frac{1}{k!}=e-1-1=\mathbf{e-2}$

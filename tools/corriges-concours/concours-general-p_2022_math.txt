@@ -1,0 +1,63 @@
+# Concours général 2022, première — Mathématiques | 🏆
+= Problème 1, préliminaire
+**1)** $C_n^0=1$ (la partie vide), $C_n^1=n$ et $C_n^n=1$ (l’ensemble $E$).
+**2)** L’application qui à une partie $X$ associe son complémentaire $E\setminus X$ va de $\mathcal{P}_r(E)$ vers $\mathcal{P}_{n-r}(E)$. Elle est bijective, car le complémentaire du complémentaire est $X$. Les deux ensembles ont le même cardinal.
+**3)** $F$ a $n+1$ éléments. Ses parties à $r$ éléments sont de deux sortes, sans élément commun :
+- celles qui ne contiennent pas $x$ : ce sont les parties à $r$ éléments de $E$, au nombre de $C_n^r$ ;
+- celles qui contiennent $x$ : on complète avec $r-1$ éléments de $E$, soit $C_n^{r-1}$ choix.
+Donc $C_{n+1}^r=C_n^r+C_n^{r-1}$.
+**4)** $n=p$ : $C_p^p=1=C_{p+1}^{p+1}$. Si la formule est vraie au rang $n$ :
+$\displaystyle\sum_{k=p}^{n+1}C_k^p=C_{n+1}^{p+1}+C_{n+1}^p=C_{n+2}^{p+1}$
+= Problème 1, partie A
+**1)** $n=1$ : $C_1^0=C_1^1=1$, vrai. On suppose la propriété vraie au rang $n$. Pour $1\le r\le n$ :
+$\displaystyle C_{n+1}^r=\frac{n!}{(n-r)!\,r!}+\frac{n!}{(n-r+1)!\,(r-1)!}=\frac{n!\,[(n-r+1)+r]}{(n+1-r)!\,r!}=\frac{(n+1)!}{(n+1-r)!\,r!}$
+Pour $r=0$ et $r=n+1$, les deux membres valent 1.
+**2)** $\displaystyle r\,C_n^r=\frac{n!}{(n-r)!\,(r-1)!}=n\times\frac{(n-1)!}{(n-r)!\,(r-1)!}=n\,C_{n-1}^{r-1}$
+= Problème 1, partie B
+**1)** $n=0$ : $1=1$. Si la formule est vraie au rang $n$, on multiplie par $a+b$ :
+$\displaystyle(a+b)^{n+1}=\sum_{r=0}^{n}C_n^ra^{r+1}b^{n-r}+\sum_{r=0}^{n}C_n^ra^rb^{n+1-r}$
+On décale l’indice de la première somme. Le coefficient de $a^rb^{n+1-r}$ est $C_n^{r-1}+C_n^r=C_{n+1}^r$ pour $1\le r\le n$ ; il vaut 1 pour $r=0$ et pour $r=n+1$.
+**2)** Avec $a=b=1$ : $\sum_{r=0}^{n}C_n^r=2^n$.
+**3)** Pour $n\ge 1$ : $\displaystyle\sum_{r=0}^{n}r\,C_n^r=n\sum_{r=1}^{n}C_{n-1}^{r-1}=n\,2^{n-1}$
+On pose ensuite $s=r-1$ :
+$\displaystyle\sum_{r=0}^{n}r^2C_n^r=n\sum_{s=0}^{n-1}(s+1)C_{n-1}^s=n\left[(n-1)2^{n-2}+2^{n-1}\right]=n(n+1)2^{n-2}$
+Vérification pour $n=2$ : $2+4=6$ et $2\times 3\times 1=6$.
+= Problème 1, partie C
+**1) et 2)** Récurrence. $n=1$ : $x_1=2$ et $y_1=1$. Si $(2+\sqrt{3})^n=x_n+\sqrt{3}\,y_n$ :
+$(2+\sqrt{3})^{n+1}=(x_n+\sqrt{3}\,y_n)(2+\sqrt{3})=(2x_n+3y_n)+\sqrt{3}\,(x_n+2y_n)$
+$x_{n+1}=2x_n+3y_n$ et $y_{n+1}=x_n+2y_n$ sont bien des entiers.
+**3)** Par récurrence, $x_n>0$ et $y_n>0$. $x_{n+1}-x_n=x_n+3y_n>0$ et $y_{n+1}-y_n=x_n+y_n>0$ : les deux suites sont strictement croissantes.
+**4)** $x_{n+1}^2-3y_{n+1}^2=(2x_n+3y_n)^2-3(x_n+2y_n)^2=x_n^2-3y_n^2$. Cette quantité est constante et vaut $x_1^2-3y_1^2=4-3=1$.
+= Problème 2, parties I et II
+On note 0 et 1 pour $0_A$ et $1_A$.
+**I. 1)** $x=x*1=x*(x+\bar{x})=(x*x)+(x*\bar{x})=(x*x)+0=x*x$
+**2)** $x=x+0=x+(x*\bar{x})=(x+x)*(x+\bar{x})=(x+x)*1=x+x$
+**II. 1)** D’abord $1+y=1$ : $1+y=(y+1)*(y+\bar{y})=y+(1*\bar{y})=y+\bar{y}=1$. Ensuite :
+$x+(x*y)=(x*1)+(x*y)=x*(1+y)=x*1=x$
+**2)** On remplace $x$ par 1 et $y$ par $x$ : $1+(1*x)=1$, soit $1+x=1$. On remplace $x$ par 0 et $y$ par $x$ : $0+(0*x)=0$, soit $0*x=0$.
+**3.1** Les trois derniers termes contiennent $a$ : absorption, $X=a$.
+**3.2** $a*b$ absorbe $a*b*\bar{c}$ ; $c*d$ absorbe $\bar{b}*c*d$ ; $a*c$ absorbe $a*\bar{b}*c*\bar{d}$. Il reste $Y=(a*b)+(a*c)+(c*d)$.
+= Problème 2, partie III
+**1) a)** $x*y$ absorbe $x*y*z$, et $\bar{x}*z$ absorbe $\bar{x}*y*z$.
+**b)** $y*z=(x+\bar{x})*y*z=(x*y*z)+(\bar{x}*y*z)$, puis on applique a).
+**2)** $(a*b)+(a*\bar{b})=a*(b+\bar{b})=a$. Il reste :
+$a+(\bar{a}*\bar{b})=(a+\bar{a})*(a+\bar{b})=a+\bar{b}$
+= Problème 2, partie IV
+**1) a)** $(x*y)*(\bar{x}+\bar{y})=(x*\bar{x}*y)+(x*y*\bar{y})=0+0=0$
+**b)** $(x*y)+\bar{x}=(x+\bar{x})*(y+\bar{x})=\bar{x}+y$. On ajoute $\bar{y}$ : $\bar{x}+y+\bar{y}$.
+**c)** $y+\bar{y}=1$ et $\bar{x}+1=1$ : la somme vaut 1.
+**d)** Le complément est unique : $\overline{x*y}=\bar{x}+\bar{y}$. De plus, $\overline{\bar{x}}=x$. On applique la formule à $\bar{x}$ et $\bar{y}$ : $\overline{\bar{x}*\bar{y}}=x+y$, donc $\overline{x+y}=\bar{x}*\bar{y}$.
+**2.1** $\overline{x*(\bar{y}+z)}=\bar{x}+(y*\bar{z})$
+**2.2** $\bar{y}*(y+\bar{z})=0+(\bar{y}*\bar{z})$, donc $F=x*\bar{y}*\bar{z}$ et $\overline{F}=\bar{x}+y+z$.
+= Problème 2, partie V
+On commence par la question 2, qui sert à la question 1.
+**2)** Si $u+v=0$, alors $u=u*(u+v)=u*0=0$ (la première égalité est l’absorption : $u*(u+v)=u+(u*v)=u$). De même, $v=0$. La réciproque est évidente. On prend $u=a*x$ et $v=b*\bar{x}$.
+**1)** Si $x$ est solution, $a*x=0$ et $b*\bar{x}=0$. Alors :
+$a*b=a*b*(x+\bar{x})=(a*x*b)+(a*b*\bar{x})=0$
+Par contraposée, si $a*b\neq 0$, il n’y a **aucune solution**.
+**3)** On suppose $a*b=0$. Voici des solutions :
+- $x=b$ : $a*b=0$ et $b*\bar{b}=0$ ;
+- $x=\bar{a}$ : $a*\bar{a}=0$ et $b*\overline{\bar{a}}=b*a=0$ ;
+- $x=b+(\bar{a}*t)$, pour tout $t$ de $A$ : $a*x=(a*b)+(a*\bar{a}*t)=0$ et $b*\bar{x}=b*\bar{b}*\overline{(\bar{a}*t)}=0$.
+=piege Trois solutions pas toujours différentes
+Ces solutions peuvent être égales. Si $A=\{0\,;1\}$, $a=1$ et $b=0$, l’équation devient $x=0$ : une seule solution. L’énoncé aurait dû le préciser.

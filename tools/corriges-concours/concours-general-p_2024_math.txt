@@ -1,0 +1,64 @@
+# Concours général 2024, première — Mathématiques | 🏆
+= Problème 1, préliminaire
+**1)** Relation de Chasles : $(\vec{u},\vec{v})=(\vec{u},\vec{i})+(\vec{i},\vec{v})=\beta-\alpha$, à $2\pi$ près.
+**2)** $\frac{\vec{u}}{\|\vec{u}\|}$ est unitaire et fait l’angle $\alpha$ avec $\vec{i}$ : ses coordonnées sont $(\cos\alpha\,;\sin\alpha)$. On multiplie par la norme. Même chose pour $\vec{v}$.
+**3)** $\det(\vec{u},\vec{v})=\|\vec{u}\|\|\vec{v}\|(\cos\alpha\sin\beta-\sin\alpha\cos\beta)=\|\vec{u}\|\|\vec{v}\|\sin(\beta-\alpha)=\|\vec{u}\|\|\vec{v}\|\sin\theta$
+= Problème 1, partie I
+**1)** Soit $X$ et $Y$ les différences de coordonnées de deux points $M$ et $N$ :
+$\displaystyle M'N'^2=\left(\tfrac{1}{2}X-\tfrac{\sqrt{3}}{2}Y\right)^2+\left(\tfrac{\sqrt{3}}{2}X+\tfrac{1}{2}Y\right)^2=X^2+Y^2=MN^2$
+$f$ conserve les distances. Pour $x=y=0$, $x'=y'=0$ : $O$ est invariant.
+**2)** $x=\frac{1}{2}x-\frac{\sqrt{3}}{2}y$ donne $x=-\sqrt{3}\,y$ ; la seconde équation donne $y=\sqrt{3}\,x$. Donc $x=-3x$ et $x=y=0$ : le seul point invariant est $O$.
+**3)** Soit $M\neq O$ ; $OM'=OM$.
+**a)** $\displaystyle\cos\theta=\frac{xx'+yy'}{OM^2}=\frac{\frac{1}{2}(x^2+y^2)}{x^2+y^2}=\frac{1}{2}$
+**b)** $\displaystyle\sin\theta=\frac{xy'-yx'}{OM^2}=\frac{\sqrt{3}}{2}$
+**c)** $\theta=\frac{\pi}{3}$ pour tout $M$ : $f$ est la **rotation** de centre $O$ et d’angle $\frac{\pi}{3}$.
+= Problème 1, partie II
+**1)** Une rotation conserve les distances et laisse son centre $\Omega$ invariant. Si un point $M\neq\Omega$ était invariant, l’angle $(\overrightarrow{\Omega M},\overrightarrow{\Omega M})=0$ serait l’angle de la rotation, qui serait l’identité.
+**2) a)** $\Omega$ est le seul point invariant, donc $B=f(A)\neq A$. $f$ est une isométrie : $\Omega B=f(\Omega)f(A)=\Omega A$. $\Omega$ est à égale distance de $A$ et de $B$ : il est sur $\Delta$.
+**b) i)** $g$ est la composée de deux isométries. $g(\Omega)=S_\Delta(\Omega)=\Omega$ et $g(A)=S_\Delta(B)=A$.
+**ii)** Si $g=id$, alors $f=S_\Delta$, et tous les points de $\Delta$ seraient invariants : c’est contraire à l’hypothèse.
+**iii)** $g$ est une isométrie, différente de l’identité, qui a deux points invariants : c’est la **symétrie d’axe** $(\Omega A)$.
+$f=S_\Delta\circ g=S_\Delta\circ S_{(\Omega A)}$. Ces axes passent par $\Omega$ et sont distincts, car $A\notin\Delta$. $f$ est donc une **rotation** de centre $\Omega$.
+= Problème 2, préliminaire et partie I
+**1)** Non : il contient un intervalle ouvert de centre 0, donc au moins le nombre 0.
+**2)** Si $V\subset W$ et $]-r\,;r[\,\subset V$, alors $]-r\,;r[\,\subset W$.
+**3)** Tout intervalle $]-r\,;r[$ contient des nombres négatifs, qui ne sont pas dans $[0\,;1[$.
+**4)** Si $]-r\,;r[\,\subset V$ et $]-s\,;s[\,\subset W$, l’intersection contient $]-t\,;t[$, où $t$ est le plus petit des nombres $r$ et $s$.
+**Partie I. 1)**
+|Fonction|Bafar ?|Pourquoi|
+|$c$|oui|$a=c$, $b=0$, $h=0$|
+|$x$|oui|$a=0$, $b=1$, $h=0$|
+|$x^2$|oui|$a=b=0$, $h(x)=x$|
+|$x^3$|oui|$a=b=0$, $h(x)=x^2$|
+|$\frac{1}{x}$|non|pas définie en 0|
+|$\sqrt{x}$|non|pas définie pour $x<0$|
+**2)** Si $|x|=a+bx+xh(x)$, on fait tendre $x$ vers 0 : $a=0$. On divise par $x$ : $\frac{|x|}{x}=b+h(x)\to b$. Or ce quotient vaut 1 à droite et $-1$ à gauche : **contradiction**.
+**3)** $(1-x)(1+x)+x^2=1$ : on divise par $1+x$. Donc $f(x)=1-x+x\,h(x)$ avec $h(x)=\frac{x}{1+x}\to 0$.
+**4) a)** $h(x)=\frac{\sin x}{x}-1\to 0$. **b)** $\sin x=0+1\times x+x\,h(x)$.
+= Problème 2, parties II et III
+**II. 1)** $f$ est continue en 0 : $f(0)=\lim_{x\to 0}(a+bx+xh(x))=a$.
+**2)** Si $bx+xh(x)=b_1x+xh_1(x)$, on divise par $x\neq 0$ : $b+h(x)=b_1+h_1(x)$. À la limite, $b=b_1$.
+**3)** $\mathscr{B}(x^3)=\mathbf{0}$ ; $\mathscr{B}\left(\frac{1}{1+x}\right)=\mathbf{-1}$ ; $\mathscr{B}(\sin)=\mathbf{1}$.
+**III.** On écrit $f(x)=f(0)+bx+xh(x)$ et $g(x)=g(0)+b'x+xk(x)$, sur l’intersection des deux voisinages.
+**1)** $f+g=[f(0)+g(0)]+(b+b')x+x[h(x)+k(x)]$, et $h+k\to 0$.
+**2)** On développe le produit :
+$fg=f(0)g(0)+[b\,g(0)+f(0)\,b']x+x\left[g(0)h+f(0)k+x(b+h)(b'+k)\right]$
+Le crochet tend vers 0. Le produit est continu en 0.
+**3) a)** Voir le tableau : $k=k+0x+0$ et $x=0+1x+0$.
+**b)** $n=0$ : fonction constante, bafar 0. $x^2=x\times x$ : $\mathscr{B}=1\times 0+0\times 1=0$. Si $\mathscr{B}(x^n)=0$ avec $n\ge 2$, alors $\mathscr{B}(x^{n+1})=0\times 0+0\times 1=0$. On multiplie par la constante $a$ : $\mathscr{B}(m)=0\times 0+a\times 0=0$.
+**c)** On additionne : seul le terme $a_1x$ a une bafar non nulle, $a_1$. Donc $\mathscr{B}(P)=a_1$.
+= Problème 2, partie IV
+Ici $a=f(0)\neq 0$.
+**1)** $f$ est continue en 0 et $f(0)\neq 0$ : elle ne s’annule pas sur un voisinage de 0, où $g$ est définie.
+**2)** $\displaystyle\frac{1}{f(x)}-\frac{1}{a}=\frac{a-f(x)}{a\,f(x)}=-x\,\frac{b+h(x)}{a\,f(x)}$
+Donc $h_1(x)=\frac{b}{a^2}-\frac{b+h(x)}{a\,f(x)}\to\frac{b}{a^2}-\frac{b}{a^2}=0$.
+**3)** $g$ est continue en 0 : c’est une bafar-fonction, et $\mathscr{B}(g)=-\frac{b}{a^2}=-\frac{\mathscr{B}(f)}{f(0)^2}$.
+**4)** $\frac{f}{g}=f\times\frac{1}{g}$ :
+$\displaystyle\mathscr{B}\left(\frac{f}{g}\right)=\mathscr{B}(f)\frac{1}{g(0)}-f(0)\frac{\mathscr{B}(g)}{g(0)^2}=\frac{\mathscr{B}(f)g(0)-f(0)\mathscr{B}(g)}{g(0)^2}$
+= Problème 2, partie V
+**1)** $f$ est dérivable en $x_0$ si $\frac{f(x_0+t)-f(x_0)}{t}$ a une limite finie quand $t\to 0$. Cette limite est $f'(x_0)$.
+**Idée utile** : si $F(t)=f(x_0+t)$ est une bafar-fonction, $\frac{F(t)-F(0)}{t}=\mathscr{B}(F)+h(t)\to\mathscr{B}(F)$. Donc $f'(x_0)=\mathscr{B}(F)$.
+**2) a)** $F(t)=a(x_0+t)^n$ est un polynôme en $t$. Son coefficient de $t$ est $n\,a\,x_0^{n-1}$ (formule du binôme) : $m'(x_0)=n\,a\,x_0^{n-1}$.
+**b)** $F(t)=\sin x_0\cos t+\cos x_0\sin t$. Or $\cos t=1-2\sin^2\frac{t}{2}$, et $\mathscr{B}\left(\sin^2\frac{t}{2}\right)=0$ (produit de deux fonctions nulles en 0). Donc $\mathscr{B}(\cos)=0$ et $\mathscr{B}(F)=\cos x_0$ : $\sin'=\cos$.
+**3)** On pose $h(x)=\frac{f(x)-f(0)}{x}-f'(0)$ : $h\to 0$ et $f(x)=f(0)+f'(0)x+xh(x)$. $f$ est dérivable, donc continue en 0. C’est une bafar-fonction, et $\mathscr{B}(f)=f'(0)$.
+« Bafar-fonction » veut donc dire : fonction définie autour de 0 et dérivable en 0.
