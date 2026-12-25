@@ -81,6 +81,8 @@ def appliquer(records, regles, racine=Path('.')):
             e['aide'] = f'Canevas officiel (PDF, {pages})' if pages else 'Corrigé officiel (PDF)'
             if r.get('grille_officielle') is True:
                 e['aide'] = 'Corrigé officiel : grille de correction (PDF)'
+            if r.get('aide_corrige'):
+                e['aide'] = r['aide_corrige']
             for champ in ('cl','cn','corrige_partiel'):
                 e.pop(champ, None)
             libelle = ('Autre proposition de corrigé (PDF, complément)' if r.get('autre_proposition_pdf')
