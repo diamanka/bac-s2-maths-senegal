@@ -37,19 +37,19 @@ body::before{content:"";display:block;height:3px;background:linear-gradient(90de
 <header class="hero"><div class="ico">🔭</div><h1>FASTEF 2011 — Physique, exercice 2 (page 2)</h1><p>Corrigé rédigé, non officiel · FASTEF</p></header>
 <main>
 <a class="back" href="../">← FASTEF</a> <a class="back" href="../sujets/2011_physique_page2.pdf">Voir le sujet (PDF)</a>
-<p>On ne dispose que de la page 2 du sujet : seul l’exercice 2 est corrigé.</p>
+<p>On ne dispose que de la page 2 du sujet : seul l’exercice 2 est corrigé.</p>
 <section class="box"><h2>1°) Trois détentes d’un gaz parfait</h2>
-<p>Le gaz passe de \(V_1\) à \(V_2\) et sa température finale est \(T_0\). L’entropie est une fonction d’état, donc dans les trois cas :</p>
+<p>Le gaz passe de \(V_1\) à \(V_2\) et sa température finale est \(T_0\). L’entropie est une fonction d’état, donc dans les trois cas :</p>
 <p>\(\displaystyle \Delta S=nR\ln\frac{V_2}{V_1}\)</p>
 <p>L’énergie interne ne change pas (\(\Delta U=0\)), donc \(Q=-W\). L’entropie échangée est \(S_e=\frac{Q}{T_0}\) et l’entropie créée est \(S_c=\Delta S-S_e\).</p>
 <p><b>a) Détente lente, réversible.</b> \(Q=nRT_0\ln\frac{V_2}{V_1}\), donc \(S_e=nR\ln\frac{V_2}{V_1}\) et \(S_c=0\).</p>
 <p><b>b) Détente brusque.</b> La pression extérieure devient tout de suite \(P_2=\frac{nRT_0}{V_2}\). \(Q=P_2(V_2-V_1)=nRT_0\left(1-\frac{V_1}{V_2}\right)\).</p>
 <p>\(S_e=nR\left(1-\frac{V_1}{V_2}\right)\) et \(S_c=nR\left(\ln\frac{V_2}{V_1}-1+\frac{V_1}{V_2}\right)\), qui est positive.</p>
-<p><b>c) Détente dans le vide</b> (Joule). Aucun travail, donc \(Q=0\) : \(S_e=0\) et \(S_c=nR\ln\frac{V_2}{V_1}\).</p>
+<p><b>c) Détente dans le vide</b> (Joule). Aucun travail, donc \(Q=0\) : \(S_e=0\) et \(S_c=nR\ln\frac{V_2}{V_1}\).</p>
 <p>Plus la détente est brutale, plus la création d’entropie est grande.</p>
 </section>
 <section class="box"><h2>2°) Un kilogramme de glace</h2>
-<p>Températures : 263 K, 273 K et 298 K.</p>
+<p>Températures : 263 K, 273 K et 298 K.</p>
 <p><b>a) L’eau</b></p>
 <div class="tbl"><table>
 <tr><th>Étape</th><th>Calcul</th><th>ΔS (J/K)</th></tr>
@@ -57,21 +57,21 @@ body::before{content:"";display:block;height:3px;background:linear-gradient(90de
 <tr><td>Fusion à 273 K</td><td>333 000 / 273</td><td>1 219,8</td></tr>
 <tr><td>Eau, 273 à 298 K</td><td>4180 × ln(298/273)</td><td>366,3</td></tr>
 </table></div>
-<p>Total : \(\Delta S_{eau} \approx +1664\) J/K.</p>
-<p><b>b) La source.</b> Chaleur reçue par l’eau : \(Q=2090 \times 10+333000+4180 \times 25=458400\) J. La source, à 298 K, la fournit : \(\Delta S_{source}=-\frac{458400}{298} \approx -1538\) J/K.</p>
-<p><b>c) L’univers</b> : \(1664-1538 \approx +126\) J/K. La valeur est positive : la transformation est irréversible.</p>
+<p>Total : \(\Delta S_{eau} \approx +1664\) J/K.</p>
+<p><b>b) La source.</b> Chaleur reçue par l’eau : \(Q=2090 \times 10+333000+4180 \times 25=458400\) J. La source, à 298 K, la fournit : \(\Delta S_{source}=-\frac{458400}{298} \approx -1538\) J/K.</p>
+<p><b>c) L’univers</b> : \(1664-1538 \approx +126\) J/K. La valeur est positive : la transformation est irréversible.</p>
 </section>
 <section class="box"><h2>2.3. Méthode variationnelle</h2>
-<p>On prend une fonction d’essai de même forme que la 1s, avec un paramètre \(k\) : \(\Psi=\sqrt{\frac{k^3}{\pi}}\,e^{-kr}\). Elle est normée. Posons \(K=\frac{1}{4\pi\varepsilon_0}\).</p>
-<p>Énergie cinétique moyenne : \(\frac{\hbar^2k^2}{2m}\). Énergie potentielle moyenne : \(-KZe^2k\), car la valeur moyenne de \(\frac{1}{r}\) est \(k\).</p>
+<p>On prend une fonction d’essai de même forme que la 1s, avec un paramètre \(k\) : \(\Psi=\sqrt{\frac{k^3}{\pi}}\,e^{-kr}\). Elle est normée. Posons \(K=\frac{1}{4\pi\varepsilon_0}\).</p>
+<p>Énergie cinétique moyenne : \(\frac{\hbar^2k^2}{2m}\). Énergie potentielle moyenne : \(-KZe^2k\), car la valeur moyenne de \(\frac{1}{r}\) est \(k\).</p>
 <p>\(\displaystyle E(k)=\frac{\hbar^2k^2}{2m}-KZe^2k\)</p>
-<p>On cherche le minimum : \(\frac{dE}{dk}=0\) donne \(k=\frac{KZme^2}{\hbar^2}=\frac{Z}{a_0}\), avec \(a_0=\frac{\hbar^2}{Kme^2}\) (rayon de Bohr). On retrouve la fonction de l’énoncé pour \(n=1\).</p>
+<p>On cherche le minimum : \(\frac{dE}{dk}=0\) donne \(k=\frac{KZme^2}{\hbar^2}=\frac{Z}{a_0}\), avec \(a_0=\frac{\hbar^2}{Kme^2}\) (rayon de Bohr). On retrouve la fonction de l’énoncé pour \(n=1\).</p>
 <p>\(\displaystyle E_1=-\frac{K^2Z^2me^4}{2\hbar^2}=-\frac{2\pi^2K^2Z^2me^4}{h^2}\)</p>
-<p>Cette méthode donne l’état fondamental. Pour les niveaux excités, le rayon de l’énoncé est \(a=n^2a_0\), et l’énergie vaut \(-\frac{KZ^2e^2}{2a}\) :</p>
+<p>Cette méthode donne l’état fondamental. Pour les niveaux excités, le rayon de l’énoncé est \(a=n^2a_0\), et l’énergie vaut \(-\frac{KZ^2e^2}{2a}\) :</p>
 <p>\(\displaystyle E_n=\frac{E_1}{n^2}=-\frac{2\pi^2K^2me^4}{h^2} \times \frac{Z^2}{n^2}\)</p>
 </section>
 <section class="box"><h2>2.4. Applications numériques</h2>
-<p>La masse de l’électron n’est pas donnée sur cette page : on prend \(m=9{,}1.10^{-31}\) kg. On trouve \(E_n \approx -13{,}6\,\frac{Z^2}{n^2}\) eV (13,5 avec les valeurs arrondies de l’énoncé).</p>
+<p>La masse de l’électron n’est pas donnée sur cette page : on prend \(m=9{,}1.10^{-31}\) kg. On trouve \(E_n \approx -13{,}6\,\frac{Z^2}{n^2}\) eV (13,5 avec les valeurs arrondies de l’énoncé).</p>
 <div class="tbl"><table>
 <tr><th>Niveau</th><th>H (Z = 1)</th><th>He⁺ (Z = 2)</th><th>Li²⁺ (Z = 3)</th></tr>
 <tr><td>n = 1</td><td>−13,6 eV</td><td>−54,4 eV</td><td>−122,4 eV</td></tr>
