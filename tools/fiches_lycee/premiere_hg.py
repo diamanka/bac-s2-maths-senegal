@@ -146,6 +146,8 @@ from .premiere_geo_migration_2026 import enrichir as enrichir_geo_migration
 enrichir_geo_migration(GEO)
 from .premiere_geo_age_2026 import enrichir as enrichir_geo_age
 enrichir_geo_age(GEO)
+from .premiere_geo_filieres_2026 import enrichir as enrichir_geo_filieres
+enrichir_geo_filieres(GEO)
 
 HG_L=deepcopy(HIST+GEO)
 HG_S=deepcopy(HIST+GEO)
