@@ -611,7 +611,7 @@ CONCOURS = {
 }
 # Uniquement les liens que nous n'avons pas pu exploiter (à reprendre par une autre IA ou à la main).
 LIENS_EXTERNES = [
-    ("https://web.archive.org/web/2022*/concoursn.com/wp-content/uploads/2022/12/EPREUVES-EMS*", "École militaire de santé : physique et chimie, 2003 à 2018", "Onze documents archivés, marqués du nom de M. Wahab Diop : nous ne les recopions pas. À consulter sur place."),
+    ("https://web.archive.org/web/2022*/concoursn.com/wp-content/uploads/2022/12/EPREUVES-EMS*", "École militaire de santé : épreuves de physique, 2003 à 2018", "Dix documents archivés, marqués du nom de M. Wahab Diop : nous ne les recopions pas. À consulter sur place."),
     ("https://physiquechimie.godaddysites.com/cgs", "Concours général : sciences physiques, 2004 à 2024", "Site de M. Wahab Diop : épreuves de première et de terminale S, dont 2012, 2013, 2016 et 2018 à 2024. À consulter sur place."),
     ("https://unapees.over-blog.com/2016/05/concours-general-2016-les-sujets.html", "Concours général 2016 : les sujets", "Blog de l’UNAPEES. La page demande de confirmer qu’on est humain : à ouvrir à la main."),
     ("https://fr.scribd.com/document/851428219/", "IPSL, maths et physique 2022", "Sujets remis en page par un centre de préparation : à consulter sur place."),
