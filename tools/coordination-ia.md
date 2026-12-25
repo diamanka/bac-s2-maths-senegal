@@ -2729,14 +2729,16 @@ Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://f
 - Même archive, à exploiter ensuite : Concours général 2004 à 2017 (`terminales.examen.sn/tele/cg/`), CFEE et entrée en sixième 1992 à 2012 (`cm2.examen.sn`).
 
 ### Huitième vague (25/12/2026, Claude) : CFEE et entrée en sixième
-- Nouvelle page `concours/cfee/` : 47 sujets, 1992 à 2012 (calcul, questions de cours, rédaction, dictée). Source : archive publique de `cm2.examen.sn`, mise en page RESAFAD. Calcul 1994 écarté : identique à 1993. À valider par Ousmane (niveau primaire, hors collège et lycée).
+- Nouvelle page `concours/cfee/`  : 76 sujets, 1992 à 2012 (calcul, questions de cours, rédaction, dictée). Source : archive publique de `cm2.examen.sn`, mise en page RESAFAD. Calcul 1994 écarté : identique à 1993. À valider par Ousmane (niveau primaire, hors collège et lycée).
 
 ### Septième vague (25/12/2026, Claude) : Concours général sénégalais
-- Nouvelle page `concours/concours-general/` : 159 sujets officiels et 8 transcriptions, première et terminale, 2004 à 2010, 2014, 2015 et 2017, toutes matières (langues, latin, grec, comptabilité, électrotechnique, études islamiques comprises). Source : archive publique de `terminales.examen.sn/tele/cg/`.
-- Ajout de 8 transcriptions : maths première 2022 et 2024, maths terminale 2025 et 2026 (2026 incomplète : introduction du problème 2 absente), histoire terminale 2021, histoire première 2014, géographie terminale 2014, anglais première 2025 (page 5 absente).
+- Nouvelle page `concours/concours-general/` : 211 sujets officiels et 7 transcriptions, première et terminale, 2004 à 2010, 2014, 2015 et 2017, toutes matières (langues, latin, grec, comptabilité, électrotechnique, études islamiques comprises). Source : archive publique de `terminales.examen.sn/tele/cg/`.
+- Dont 7 transcriptions : maths première 2022 et 2024, maths terminale 2025 et 2026 (2026 incomplète : introduction du problème 2 absente), histoire terminale 2021, histoire première 2014, anglais première 2025 (page 5 absente).
 - Manquent : 2011 à 2013, 2016, 2018 à 2020, 2023 et la plupart des matières après 2017. Physique 2004 à 2024 sur le site de M. Wahab Diop (référence seulement, lien externe).
 - Écarté : Scribd 733460780 (maths 2021, page d’un livre commercial « Axlou Toth »).
-- Fichiers non récupérés : terminale physique 2004, SVT 2009, citoyenneté 2005, histoire 2006 ; première anglais 2006. Le fichier « portugais 2005 » est en fait le sujet 2007 : écarté.
+- Le fichier « portugais 2005 » est en fait le sujet 2007 et « histoire 2006 » est le sujet de géographie 2006 : écartés.
+- Astuce : les serveurs `terminales.examen.sn` et `cm2.examen.sn` servent encore des PDF absents de web.archive.org ; deviner le nom du fichier (`/tele/cg/<année>/<terminal|premiere>/<matiere><année>.pdf`). Une réponse HTML veut dire « absent ».
+- Bac, essais sur ce serveur : portugais LV1 1er groupe 2012 présent mais fichier coupé (pages perdues), 2009 illisible, arabe LV2 2006 = 2e groupe déjà connu. Absents : philosophie L 2008, 2009 et 2016, histoire-géographie 2006, économie L 2007 et 2008, russe 2008, 2014 et 2016, maths L 2016.
 - À vérifier : électrotechnique 2015 (en-tête « 2014 »), maths 2014 (formules effacées dans l’original).
 
 ### 25/12/2026 — Claude, suite de la nuit : BFEM 2023-2024 et trois nouveaux onglets Concours
