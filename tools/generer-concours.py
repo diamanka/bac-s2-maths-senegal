@@ -15,6 +15,7 @@ T_CG = "Sujet officiel, avec l’en-tête du Concours général sénégalais et 
 CG_Y = " Année à vérifier : le code est celui de 2015, mais l’en-tête porte 2014."
 CG_F = " Attention : certaines formules sont effacées dans le fichier d’origine."
 T_SUNU = TR + "Énoncé retapé et publié par sunudaara.com. En-tête non vérifié : la copie d’origine n’a pas été vue."
+T_CREM2 = TR + "Tampon du ministère de l’Éducation nationale visible sur la copie. Le texte d’auteur est résumé, les questions sont complètes."
 T_CREM = TR + "Tampon du ministère de l’Éducation nationale visible sur la copie. Le texte suivi de questions n’est pas repris."
 T_SANTE = TR + "En-tête du ministère de la Santé visible sur la photo."
 T_DOUANE = TR + "En-tête non vérifié : le recueil lu est retapé, la copie d’origine n’a pas été vue. Les dictées ne sont pas reprises."
@@ -25,6 +26,9 @@ BTS = "En-tête et tampon de la Direction des examens (ministère de la Formatio
 CNFT = "En-tête officiel (République du Sénégal, ministère chargé de la Formation professionnelle) visible. Copie numérisée publiée par educationsn.com."
 SD = " L’année n’est pas écrite sur la copie."
 T_LSED = TR + "Tampon du ministère de l’Éducation nationale visible sur la photo."
+T_FASTEF = TR + "En-tête de l’UCAD et de la FASTEF visible sur la copie."
+ORIG = "Scan d’origine, publié par concoursn.com. "
+CAEC = "Document d’origine de la FASTEF, publié sur son site officiel. Ce n’est pas le concours d’entrée mais l’examen de fin de formation."
 UCAD = "En-tête de l’UCAD et de la FASTEF visible sur la copie. Photo publiée par samabac.sn."
 IPSL = "En-tête de l’Université Gaston Berger visible sur la copie. "
 LSED21 = TR + "Tampon « Confidentiel » du ministère de l’Éducation nationale visible sur la copie. "
@@ -43,16 +47,18 @@ CONCOURS = {
             ("2024", "Anglais", "2024_anglais.pdf", "En-tête officiel et tampon du ministère visibles sur la copie. Le bas de la page 2 est peu net. Photos publiées par samabac.sn."),
             ("2024", "Option français", "2024_cce_francais.pdf", "Contrôle de connaissances à enseigner : texte suivi de questions, mathématiques, sciences. Tampon du ministère visible. La photo de la page 2 est coupée à droite et porte une réponse manuscrite d’un candidat. Photos publiées par samabac.sn."),
         ]),
-        ("Contrôle de connaissances : mathématiques et sciences", [
+        ("Contrôle de connaissances à enseigner", [
             ("2021", "Maths, histoire, géographie, IST", "2021_cce.pdf", T_CREM),
             ("2020 ?", "Maths, histoire, géographie, IST", "2020_cce.pdf", TR + "En-tête non vérifié : l’année n’est pas écrite sur la page lue, 2020 est une déduction."),
-            ("2019", "Maths, IST, géographie, histoire", "2019_cce.pdf", T_CREM),
-            ("2018", "Session 2017 – 2018", "2018_cce.pdf", T_CREM),
-            ("2017", "Session 2016 – 2017", "2017_cce.pdf", T_CREM),
-            ("2016", "Session 2015 – 2016", "2016_cce.pdf", TR + "En-tête non vérifié."),
+            ("2019", "Session 2019 : maths, IST, géographie, histoire", "2019_cce.pdf", T_CREM),
+            ("2019", "Session 2018 – 2019 : français, maths, sciences", "2018_2019_cce.pdf", T_CREM2),
+            ("2018", "Session 2017 – 2018 : français, maths, sciences", "2018_cce.pdf", T_CREM2),
+            ("2017", "Session 2016 – 2017 : français, maths, sciences", "2017_cce.pdf", T_CREM2),
+            ("2016", "Session 2015 – 2016 : maths, sciences", "2016_cce.pdf", TR + "En-tête non vérifié."),
+            ("2015", "Session 2014 – 2015 : français, maths, sciences", "2015_cce.pdf", TR + "En-tête du concours visible, sans tampon. Le texte d’auteur est résumé. La deuxième page est pâle : quelques nombres sont à vérifier."),
         ]),
         ("Dissertations de culture générale", [
-            ("2017–2022", "Cinq sessions réunies", "dissertations_2017_2022.pdf", TR + "Tampon du ministère de l’Éducation nationale visible sur les copies."),
+            ("2017–2022", "Sept sessions réunies", "dissertations_2017_2022.pdf", TR + "Tampon du ministère de l’Éducation nationale visible sur les copies."),
         ])],
         "Depuis 2026, la présélection a changé de format : les dictées de présélection sont celles des sessions précédentes."),
     # DEBUT concours general (bloc fabriqué par lots, ne pas éditer à la main)
@@ -416,16 +422,38 @@ CONCOURS = {
             ("1992", "Dictée et questions", "dictee_1992.pdf", T_CFEE),
         ]),
     ], ""),
-    "fastef": ("FASTEF", "Concours d’entrée à la FASTEF (UCAD, Dakar) · sujets publics", [
-        ("Histoire-géographie", [
-            ("2024", "Niveau licence", "2024_hg_licence.pdf", UCAD), ("2024", "Niveau master", "2024_hg_master.pdf", UCAD),
-            ("2023", "Niveau bac", "2023_hg_bac.pdf", UCAD)]),
-        ("Mathématiques", [("2024", "Niveau licence", "2024_maths_licence.pdf", UCAD),
-            ("2021", "Section F1A, niveau licence", "2021_maths_licence.pdf", TR + "En-tête de l’UCAD et de la FASTEF visible sur la copie."),
-            ("2020", "Niveau bac", "2020_maths_bac.pdf", T_SUNU),
-            ("2020", "Section F1A, niveau licence", "2020_maths_licence.pdf", TR + "En-tête de l’UCAD et de la FASTEF visible sur la copie.")]),
-        ("Physique", [("2024", "Niveau licence", "2024_physique_licence.pdf", UCAD), ("2024", "Niveau master", "2024_physique_master.pdf", UCAD)]),
-        ("Chimie", [("2024", "Niveau licence", "2024_chimie_licence.pdf", UCAD), ("2024", "Niveau master", "2024_chimie_master.pdf", UCAD)]),
+    "fastef": ("FASTEF", "Concours d’entrée à la FASTEF, ex-École normale supérieure (UCAD, Dakar), et recrutement d’élèves-professeurs à l’UGB · sujets publics", [
+        ("Niveau bac", [
+            ("2024", "Lettres-Anglais", "2024_lettres_anglais_bac.pdf", T_FASTEF + " Le texte d’auteur est résumé."),
+            ("2023", "Histoire-géographie", "2023_hg_bac.pdf", UCAD),
+            ("2020", "Mathématiques", "2020_maths_bac.pdf", T_SUNU),
+            ("2018", "Physique-chimie", "2018_pc_bac.pdf", T_FASTEF + " Figures redessinées."),
+            ("2013", "Physique-chimie", "2013_pc_bac.pdf", ORIG + "Pages 1 et 3 seulement : la page 2 manque."),
+        ]),
+        ("Niveau licence · Mathématiques", [("2024", "Mathématiques", "2024_maths_licence.pdf", UCAD),
+            ("2021", "Section F1A", "2021_maths_licence.pdf", T_FASTEF),
+            ("2020", "Section F1A", "2020_maths_licence.pdf", T_FASTEF)]),
+        ("Niveau licence · Physique et chimie", [("2024", "Physique", "2024_physique_licence.pdf", UCAD), ("2024", "Chimie", "2024_chimie_licence.pdf", UCAD),
+            ("2011", "Physique, page 2 seulement", "2011_physique_page2.pdf", ORIG + "Une seule page trouvée, avec des notes manuscrites. L’année et le niveau ne sont pas écrits dessus : 2011 vient du nom du fichier."),
+            ("2000", "Sciences physiques (École normale supérieure)", "2000_ens_sciences_physiques_licence.pdf", ORIG + "Pages 1 et 5 seulement, sur 5.")]),
+        ("Niveau licence · SVT", [
+            ("2016", "Géologie", "2016_geologie_licence.pdf", T_FASTEF),
+            ("2015", "Biologie végétale et biologie animale (octobre)", "2015_biologie_licence.pdf", T_FASTEF + " Les planches de dessins de biologie animale ne sont pas reprises."),
+            ("2015 ?", "Géologie", "2015_geologie_licence.pdf", T_FASTEF + " Le dernier chiffre de l’année est coupé : 2015 ou 2016."),
+            ("2015", "Biologie animale et biologie végétale (janvier)", "2015_janvier_biologie_licence.pdf", T_FASTEF),
+            ("2011", "Biologie végétale et géologie", "2011_svt_licence.pdf", T_FASTEF + " Le document 2 de biologie végétale manque."),
+        ]),
+        ("Niveau licence · Histoire-géographie et anglais", [("2024", "Histoire-géographie", "2024_hg_licence.pdf", UCAD),
+            ("2023", "Anglais", "2023_anglais_licence.pdf", T_FASTEF + " Les extraits d’ouvrages sont résumés.")]),
+        ("Niveau master ou maîtrise", [("2024", "Histoire-géographie", "2024_hg_master.pdf", UCAD),
+            ("2024", "Physique", "2024_physique_master.pdf", UCAD), ("2024", "Chimie", "2024_chimie_master.pdf", UCAD),
+            ("2003", "Sciences physiques (École normale supérieure)", "2003_ens_sciences_physiques_maitrise.pdf", ORIG + "Trois pages seulement (dont la première et la dernière) : le sujet est incomplet.")]),
+        ("Élèves-professeurs, Université Gaston Berger (Saint-Louis)", [
+            ("2025", "Physique-chimie, niveau bac", "2025_ugb_pc_bac.pdf", TR + "En-tête de l’Université Gaston Berger visible sur la copie. Figures redessinées.")]),
+        ("Examen du CAE-CEM (fin de formation)", [
+            ("2011", "Mathématiques, pédagogie", "2011_caecem_maths.pdf", CAEC), ("2011", "Lettres", "2011_caecem_lettres.pdf", CAEC),
+            ("2010", "Mathématiques, pédagogie", "2010_caecem_maths.pdf", CAEC), ("2010", "Lettres", "2010_caecem_lettres.pdf", CAEC),
+            ("2010", "Histoire-géographie", "2010_caecem_hg.pdf", CAEC)]),
     ], ""),
     "sante": ("Santé : infirmier et sage-femme", "Concours d’entrée à l’École nationale de Développement sanitaire et social (ENDSS) et dans les Centres régionaux de Formation en Santé", [
         ("Infirmier d’État", [
