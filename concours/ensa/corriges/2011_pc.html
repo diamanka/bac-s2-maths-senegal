@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENSA 2011 — Sciences physiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚗️</div><h1>ENSA 2011 — Sciences physiques</h1><p>Corrigé rédigé, non officiel · ENSA Thiès</p></header>
+<main>
+<a class="back" href="../">← ENSA Thiès</a> <a class="back" href="../sujets/2011_pc.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 : cinétique</h2>
+<p><b>1)</b> On combine les deux demi-équations :</p>
+<div class="tbl"><table>
+<tr><th>Demi-équation</th><th>Coefficient</th></tr>
+<tr><td>MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O</td><td>× 2</td></tr>
+<tr><td>H₂C₂O₄ → 2 CO₂ + 2 H⁺ + 2 e⁻</td><td>× 5</td></tr>
+</table></div>
+<p>2 MnO₄⁻ + 5 H₂C₂O₄ + 6 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O</p>
+<p><b>2)</b> Pour 1 Mn²⁺ formé, il se forme 5 CO₂ :</p>
+<p>\(v(CO_2)=5v_1=5\times 7{,}5\cdot10^{-6}=\mathbf{3{,}75\cdot10^{-5}}\) mol/L/s</p>
+<p>Quand le système n’évolue plus, la vitesse est <b>nulle</b>.</p>
+<p><b>3) a) Confirmé.</b> La vitesse augmente alors que les réactifs diminuent : un produit, Mn²⁺, accélère la réaction. C’est l’<b>autocatalyse</b>.</p>
+<p><b>b) Réfuté.</b> MnO₄⁻ est un réactif : il est consommé. De plus, il est le plus concentré au départ ; la vitesse serait alors maximale à \(t=0\).</p>
+<p><b>c) Réfuté.</b> Sans catalyseur, la vitesse <b>diminue</b> au cours du temps, car les réactifs s’épuisent.</p>
+</section>
+<section class="box"><h2>Exercice 2 : acides aminés</h2>
+<p><b>1)</b> Glycine : acide <b>2-aminoéthanoïque</b>. Leucine : acide <b>2-amino-4-méthylpentanoïque</b>.</p>
+<p>La glycine n’est <b>pas chirale</b> : son carbone 2 porte deux atomes H. La leucine est <b>chirale</b> : son carbone 2 porte quatre groupes différents (H, NH₂, COOH et l’isobutyle) ; c’est un carbone asymétrique.</p>
+<p><b>2)</b> On note R = CH₂–CH(CH₃)₂. Trois enchaînements :</p>
+<div class="tbl"><table>
+<tr><th>Nom</th><th>Formule</th></tr>
+<tr><td>Gly-Gly-Leu</td><td>H₂N–CH₂–CO–NH–CH₂–CO–NH–CHR–COOH</td></tr>
+<tr><td>Gly-Leu-Gly</td><td>H₂N–CH₂–CO–NH–CHR–CO–NH–CH₂–COOH</td></tr>
+<tr><td>Leu-Gly-Gly</td><td>H₂N–CHR–CO–NH–CH₂–CO–NH–CH₂–COOH</td></tr>
+</table></div>
+<p><b>3)</b> Le groupe NH₂ est à gauche pour la configuration L, à droite pour la D :</p>
+<div class="fig"><svg viewBox="0 0 380 158" xmlns="http://www.w3.org/2000/svg" style="max-width:380px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M95 32V108M57 70H133" stroke="currentColor" stroke-width="1.8"/><text text-anchor="middle" x="95" y="25">COOH</text><text text-anchor="middle" x="95" y="124">CH₂–CH(CH₃)₂</text><text text-anchor="end" x="53" y="75">H₂N</text><text x="137" y="75">H</text><text text-anchor="middle" x="95" y="150" fill="#1b5fc1">L-leucine</text><path d="M285 32V108M247 70H323" stroke="currentColor" stroke-width="1.8"/><text text-anchor="middle" x="285" y="25">COOH</text><text text-anchor="middle" x="285" y="124">CH₂–CH(CH₃)₂</text><text text-anchor="end" x="243" y="75">H</text><text x="327" y="75">NH₂</text><text text-anchor="middle" x="285" y="150" fill="#1b5fc1">D-leucine</text></svg>
+</div>
+<p><b>4)</b> H₂N–CH₂–COOH → CH₃–NH₂ + CO₂. On obtient la <b>méthanamine</b> (ou méthylamine).</p>
+</section>
+<section class="box"><h2>Exercice 3 : radioactivité</h2>
+<p><b>1)</b> Conservation du nombre de masse : \(139=Y+0\), donc \(Y=139\). Conservation de la charge : \(55=X-1\), donc \(X=56\).</p>
+<p>\(^{139}_{55}Cs\to{}^{139}_{56}Ba+{}^{0}_{-1}e\) (avec un antineutrino)</p>
+<p><b>2)</b> \(T=420\) s : \(\lambda=\frac{\ln 2}{T}\approx\mathbf{1{,}65\cdot10^{-3}}\) s⁻¹.</p>
+<p><b>3)</b> Il reste 1 % des noyaux : \(e^{-\lambda t}=0{,}01\).</p>
+<p>\(\displaystyle t=\frac{\ln 100}{\lambda}\approx 2790\) s, soit environ <b>46,5 min</b>. Le nombre \(N_0\) n’intervient pas.</p>
+</section>
+<section class="box"><h2>Exercice 4 : canon à électrons</h2>
+<p><b>A-</b> Théorème de l’énergie cinétique : \(\frac{1}{2}mV^2=eU\).</p>
+<p>\(\displaystyle U=\frac{mV^2}{2e}=\frac{9{,}1\cdot10^{-31}\times(1{,}6\cdot10^7)^2}{2\times 1{,}6\cdot10^{-19}}\approx\mathbf{728}\ \text{V}\)</p>
+<p><b>B- 1-</b> Le poids est négligeable. La force \(\vec{F}=-e\vec{E}\) est dirigée vers la plaque positive \(P_1\), de valeur \(\frac{eU_1}{d}\).</p>
+<p>\(x=Vt\) et \(y=\frac{1}{2}\frac{eU_1}{md}t^2\), donc :</p>
+<p>\(\displaystyle y=\frac{eU_1}{2mdV^2}\,x^2\) : une <b>parabole</b>.</p>
+<p><b>2-</b> À la sortie (\(x=L\)), il faut \(y&lt;\frac{d}{2}\) :</p>
+<p>\(\displaystyle U_1&lt;\frac{md^2V^2}{eL^2}\)</p>
+<p><b>3-</b> Après le condensateur, le mouvement est rectiligne. La tangente à la sortie passe par le milieu du condensateur, avec la pente \(\tan\alpha=\frac{eU_1L}{mdV^2}\) :</p>
+<p>\(\displaystyle Y=D\tan\alpha=\frac{eLD}{mdV^2}\,U_1\)</p>
+<p>\(Y\) est bien <b>proportionnelle</b> à \(U_1\).</p>
+<p><b>4-</b> \(s=\frac{U_1}{Y}=\frac{mdV^2}{eLD}\), avec \(s=10\) V/cm \(=1000\) V/m :</p>
+<p>\(\displaystyle D=\frac{mdV^2}{eLs}=\frac{9{,}1\cdot10^{-31}\times 0{,}02\times 2{,}56\cdot10^{14}}{1{,}6\cdot10^{-19}\times 0{,}08\times 1000}\approx 0{,}36\) m, soit <b>36 cm</b>.</p>
+<p>Données utilisées, absentes du sujet : \(m=9{,}1\cdot10^{-31}\) kg et \(e=1{,}6\cdot10^{-19}\) C.</p>
+</section>
+<section class="box"><h2>Exercice 5 : satellite, questions 1 et 2</h2>
+<p><b>1.</b> \(G=\frac{KM_T}{(R_T+h)^2}\) et \(G_0=\frac{KM_T}{R_T^2}\) : \(G=G_0\left(\frac{R_T}{R_T+h}\right)^2\).</p>
+<p><b>2. a)</b> La force de gravitation est centripète : \(m_SG=\frac{m_Sv^2}{R_T+h}\).</p>
+<p>\(\displaystyle v=R_T\sqrt{\frac{G_0}{R_T+h}}\qquad T=\frac{2\pi}{R_T}\sqrt{\frac{(R_T+h)^3}{G_0}}\qquad E_C=\frac{m_SG_0R_T^2}{2(R_T+h)}\)</p>
+<p><b>b)</b> On lit \(m_S=1020\) <b>kg</b> (le sujet écrit « km ») :</p>
+<p>\(v\approx 7{,}69\cdot10^3\) m/s ; \(T\approx 5560\) s, soit 1 h 33 min ; \(E_C\approx 3{,}01\cdot10^{10}\) J.</p>
+</section>
+<section class="box"><h2>Exercice 5, questions 3 et 4</h2>
+<p><b>3.</b> \(KM_T=G_0R_T^2\), donc \(E_P=-\frac{m_SG_0R_T^2}{R_T+h}\). On compare :</p>
+<p>\(E_P=-2E_C\), puis \(E=E_C+E_P=-E_C=-\frac{m_SG_0R_T^2}{2(R_T+h)}\)</p>
+<p><b>4.</b> \(E=-3{,}014\cdot10^{10}+0{,}050\cdot10^{10}=-2{,}964\cdot10^{10}\) J.</p>
+<p><b>a.</b> \(E_C=-E\approx\mathbf{2{,}96\cdot10^{10}}\) J et \(v=\sqrt{\frac{2E_C}{m_S}}\approx\mathbf{7{,}62\cdot10^3}\) m/s.</p>
+<p><b>b.</b> \(E_P=2E\approx\mathbf{-5{,}93\cdot10^{10}}\) J. \(R_T+h'=-\frac{m_SG_0R_T^2}{E_P}\approx 6{,}915\cdot10^6\) m, donc \(h'\approx\mathbf{515}\) km.</p>
+<p>Le satellite est monté, et il va <b>moins vite</b> : l’énergie fournie est passée en énergie potentielle.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

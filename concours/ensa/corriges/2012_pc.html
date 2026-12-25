@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENSA 2012 — Sciences physiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚗️</div><h1>ENSA 2012 — Sciences physiques</h1><p>Corrigé rédigé, non officiel · ENSA Thiès</p></header>
+<main>
+<a class="back" href="../">← ENSA Thiès</a> <a class="back" href="../sujets/2012_pc.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 : acide méthanoïque</h2>
+<p><b>1- a.</b> HCOOH + H₂O ⇌ HCOO⁻ + H₃O⁺</p>
+<div class="tbl"><table>
+<tr><th>Espèce</th><th>Concentration (mol/L)</th></tr>
+<tr><td>H₃O⁺</td><td>\(10^{-2{,}4}=4{,}0\cdot10^{-3}\)</td></tr>
+<tr><td>OH⁻</td><td>\(2{,}5\cdot10^{-12}\)</td></tr>
+<tr><td>HCOO⁻</td><td>\(4{,}0\cdot10^{-3}\)</td></tr>
+<tr><td>HCOOH</td><td>\(0{,}1-0{,}004=9{,}6\cdot10^{-2}\)</td></tr>
+</table></div>
+<p><b>b.</b> \(pK_a=pH-\log\frac{[HCOO^-]}{[HCOOH]}=2{,}4+1{,}4=\mathbf{3{,}8}\)</p>
+<p><b>2- a.</b> \(pH=pK_a\) : il faut autant de base que d’acide. Les concentrations sont égales : \(V=\mathbf{10}\) cm³.</p>
+<p><b>b.</b> C’est une <b>solution tampon</b> : son pH varie très peu si on ajoute un peu d’acide, un peu de base, ou si on la dilue modérément.</p>
+<p><b>3-</b> <b>Solution A</b> (\(pH=4{,}2\)) : on utilise l’acide éthanoïque et l’hydroxyde de sodium. OH⁻ transforme une partie de l’acide en ions éthanoate.</p>
+<p>\(\displaystyle\frac{[CH_3COO^-]}{[CH_3COOH]}=10^{4{,}2-4{,}75}=0{,}28=\frac{V_b}{V_a-V_b}\)</p>
+<p>Donc \(V_b=0{,}22V_a\). Avec \(V_a+V_b=150\) : <b>123 cm³</b> d’acide éthanoïque et <b>27 cm³</b> de soude.</p>
+<p><b>Solution B</b> (\(pH=9{,}2=pK_a\)) : chlorure d’ammonium et soude, à la <b>demi-équivalence</b> : \(V_b=\frac{V_a}{2}\). Il faut <b>50 cm³</b> de chlorure d’ammonium et <b>25 cm³</b> de soude.</p>
+</section>
+<section class="box"><h2>Exercice 2 : acides aminés</h2>
+<p><b>1)</b> Glycine : acide <b>2-aminoéthanoïque</b>. Leucine : acide <b>2-amino-4-méthylpentanoïque</b>.</p>
+<p>La glycine n’est <b>pas chirale</b> : son carbone 2 porte deux atomes H. La leucine est <b>chirale</b> : son carbone 2 porte quatre groupes différents (H, NH₂, COOH et l’isobutyle) ; c’est un carbone asymétrique.</p>
+<p><b>2)</b> On note R = CH₂–CH(CH₃)₂. Trois enchaînements :</p>
+<div class="tbl"><table>
+<tr><th>Nom</th><th>Formule</th></tr>
+<tr><td>Gly-Gly-Leu</td><td>H₂N–CH₂–CO–NH–CH₂–CO–NH–CHR–COOH</td></tr>
+<tr><td>Gly-Leu-Gly</td><td>H₂N–CH₂–CO–NH–CHR–CO–NH–CH₂–COOH</td></tr>
+<tr><td>Leu-Gly-Gly</td><td>H₂N–CHR–CO–NH–CH₂–CO–NH–CH₂–COOH</td></tr>
+</table></div>
+<p><b>3)</b> Le groupe NH₂ est à gauche pour la configuration L, à droite pour la D :</p>
+<div class="fig"><svg viewBox="0 0 380 158" xmlns="http://www.w3.org/2000/svg" style="max-width:380px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M95 32V108M57 70H133" stroke="currentColor" stroke-width="1.8"/><text text-anchor="middle" x="95" y="25">COOH</text><text text-anchor="middle" x="95" y="124">CH₂–CH(CH₃)₂</text><text text-anchor="end" x="53" y="75">H₂N</text><text x="137" y="75">H</text><text text-anchor="middle" x="95" y="150" fill="#1b5fc1">L-leucine</text><path d="M285 32V108M247 70H323" stroke="currentColor" stroke-width="1.8"/><text text-anchor="middle" x="285" y="25">COOH</text><text text-anchor="middle" x="285" y="124">CH₂–CH(CH₃)₂</text><text text-anchor="end" x="243" y="75">H</text><text x="327" y="75">NH₂</text><text text-anchor="middle" x="285" y="150" fill="#1b5fc1">D-leucine</text></svg>
+</div>
+<p><b>4)</b> H₂N–CH₂–COOH → CH₃–NH₂ + CO₂. On obtient la <b>méthanamine</b> (ou méthylamine).</p>
+</section>
+<section class="box"><h2>Exercice 3 : canon à électrons</h2>
+<p><b>A-</b> Théorème de l’énergie cinétique : \(\frac{1}{2}mV^2=eU\).</p>
+<p>\(\displaystyle U=\frac{mV^2}{2e}=\frac{9{,}1\cdot10^{-31}\times(1{,}6\cdot10^7)^2}{2\times 1{,}6\cdot10^{-19}}\approx\mathbf{728}\ \text{V}\)</p>
+<p><b>B- 1-</b> Le poids est négligeable. La force \(\vec{F}=-e\vec{E}\) est dirigée vers la plaque positive \(P_1\), de valeur \(\frac{eU_1}{d}\).</p>
+<p>\(x=Vt\) et \(y=\frac{1}{2}\frac{eU_1}{md}t^2\), donc :</p>
+<p>\(\displaystyle y=\frac{eU_1}{2mdV^2}\,x^2\) : une <b>parabole</b>.</p>
+<p><b>2-</b> À la sortie (\(x=L\)), il faut \(y&lt;\frac{d}{2}\) :</p>
+<p>\(\displaystyle U_1&lt;\frac{md^2V^2}{eL^2}\)</p>
+<p><b>3-</b> Après le condensateur, le mouvement est rectiligne. La tangente à la sortie passe par le milieu du condensateur, avec la pente \(\tan\alpha=\frac{eU_1L}{mdV^2}\) :</p>
+<p>\(\displaystyle Y=D\tan\alpha=\frac{eLD}{mdV^2}\,U_1\)</p>
+<p>\(Y\) est bien <b>proportionnelle</b> à \(U_1\).</p>
+<p><b>4-</b> \(s=\frac{U_1}{Y}=\frac{mdV^2}{eLD}\), avec \(s=10\) V/cm \(=1000\) V/m :</p>
+<p>\(\displaystyle D=\frac{mdV^2}{eLs}=\frac{9{,}1\cdot10^{-31}\times 0{,}02\times 2{,}56\cdot10^{14}}{1{,}6\cdot10^{-19}\times 0{,}08\times 1000}\approx 0{,}36\) m, soit <b>36 cm</b>.</p>
+<p>Données utilisées, absentes du sujet : \(m=9{,}1\cdot10^{-31}\) kg et \(e=1{,}6\cdot10^{-19}\) C.</p>
+</section>
+<section class="box"><h2>Exercice 4 : le gravier</h2>
+<p><b>3.1-</b> Seul le poids agit : \(\vec{a}=\vec{g}\).</p>
+<p>\(x_G=v_0\cos\alpha\,t=9{,}58t\) et \(y_G=-\frac{1}{2}gt^2+v_0\sin\alpha\,t=-4{,}9t^2+7{,}22t\)</p>
+<p>\(\displaystyle y=-\frac{g}{2v_0^2\cos^2\alpha}x^2+x\tan\alpha=-0{,}053x^2+0{,}754x\)</p>
+<p>C’est une parabole, tournée vers le bas.</p>
+<p><b>3.2-</b> \(v=90\) km/h \(=25\) m/s. La voiture avance vers le camion, donc dans le sens des \(x\) décroissants : \(x_M=44-25t\) et \(y_M=h_i\), constante.</p>
+<p><b>3.3-</b> Impact : \(x_G=x_M\), donc \(9{,}58t=44-25t\).</p>
+<p>\(\displaystyle t_i=\frac{44}{34{,}58}\approx\mathbf{1{,}27}\ \text{s}\)</p>
+<p>\(h_i=-4{,}9\times 1{,}27^2+7{,}22\times 1{,}27\approx\mathbf{1{,}26}\) m</p>
+<p><b>3.4- a)</b> Conservation de l’énergie mécanique : \(v^2=v_0^2-2gh\), donc \(v=\sqrt{v_0^2-2gh}\).</p>
+<p><b>b)</b> La vitesse horizontale est constante : \(v\cos\beta=v_0\cos\alpha\).</p>
+<p><b>c)</b> \(v=\frac{v_0\cos\alpha}{\cos\beta}\), et \(h=\frac{v_0^2-v^2}{2g}\) :</p>
+<p>\(\displaystyle h=\frac{v_0^2}{2g}\left(1-\frac{\cos^2\alpha}{\cos^2\beta}\right)\)</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

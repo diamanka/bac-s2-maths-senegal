@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENSA 2014 — Sciences physiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚗️</div><h1>ENSA 2014 — Sciences physiques</h1><p>Corrigé rédigé, non officiel · ENSA Thiès</p></header>
+<main>
+<a class="back" href="../">← ENSA Thiès</a> <a class="back" href="../sujets/2014_pc.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 : vrai ou faux</h2>
+<div class="tbl"><table>
+<tr><th>Question</th><th>Réponse</th><th>Raison</th></tr>
+<tr><td>1</td><td><b>Faux</b></td><td>NH₂ est sur le carbone 3 : acide β-aminé</td></tr>
+<tr><td>2 a</td><td><b>Vrai</b></td><td>H₃O⁺ réagit avec OH⁻</td></tr>
+<tr><td>2 b</td><td><b>Vrai</b></td><td>l’eau capte un proton</td></tr>
+<tr><td>2 c</td><td><b>Faux</b></td><td>simple dissolution : pas d’échange de proton</td></tr>
+<tr><td>2 d</td><td><b>Vrai</b></td><td>l’éthanoate capte un proton</td></tr>
+<tr><td>2 e</td><td><b>Vrai</b></td><td>HCl cède un proton à l’eau</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Exercice 2, questions 1 et 2</h2>
+<p><b>1- a-</b> Leurs molécules ont la même structure : un cycle benzénique et un groupe COOH voisin d’un oxygène. De plus, dans le corps, l’aspirine se transforme en acide salicylique.</p>
+<p><b>b-</b> Acide salicylique : <b>acide carboxylique</b> et <b>phénol</b>. Acide acétylsalicylique : <b>acide carboxylique</b> et <b>ester</b>.</p>
+<p><b>c-</b> HO–C₆H₄–COOH + (CH₃CO)₂O → CH₃–CO–O–C₆H₄–COOH + CH₃COOH</p>
+<p><b>2- a-</b> On note l’aspirine AH : AH + H₂O ⇌ A⁻ + H₃O⁺. La base conjuguée A⁻ est l’ion <b>acétylsalicylate</b>.</p>
+<p>\(K_R=\frac{K_A}{1}=10^{-3{,}48}\approx\mathbf{3{,}3\cdot10^{-4}}\). \(K_R\) est petite : la réaction est <b>limitée</b>, l’acide est faible.</p>
+<p><b>b-</b> Estomac : \(pH=1&lt;pK_A\), la forme <b>acide AH</b> prédomine. Intestin : \(pH=8&gt;pK_A\), c’est la forme <b>basique A⁻</b>.</p>
+</section>
+<section class="box"><h2>Exercice 2, question 3</h2>
+<p><b>a-</b> À chaud, la soude attaquerait aussi le groupe <b>ester</b> (saponification). Elle serait consommée deux fois, et le dosage serait faux.</p>
+<p><b>b-</b> AH + OH⁻ → A⁻ + H₂O. \(K_R=\frac{10^{-3{,}48}}{10^{-14}}\approx\mathbf{3{,}3\cdot10^{10}}\) : la réaction est <b>totale</b>, donc utilisable pour un dosage.</p>
+<p><b>c-</b> \(n=C_bV_b=0{,}15\times 15{,}6\cdot10^{-3}=2{,}34\cdot10^{-3}\) mol. \(M=180\) g/mol : \(m\approx\mathbf{0{,}42}\) g.</p>
+</section>
+<section class="box"><h2>Exercice 3 : la bille dans la gouttière</h2>
+<p><b>1.</b> \(\vec{R}\) est dirigée vers le centre \(O\). On projette \(\vec{P}+\vec{R}=m\vec{a}\) sur la direction de \(\vec{R}\) :</p>
+<p>\(\displaystyle R+mg\cos\alpha=\frac{mv^2}{r}\quad\text{donc}\quad R=m\left(\frac{v^2}{r}-g\cos\alpha\right)\)</p>
+<p><b>2.</b> La bille est à la hauteur \(r\cos\alpha\) au-dessus de \(A\) (vérification : \(-r\) en \(B\), où \(\alpha=\pi\) ; \(+r\) en \(D\), où \(\alpha=0\)). Conservation de l’énergie :</p>
+<p>\(\displaystyle v=\sqrt{v_A^2-2gr\cos\alpha}\qquad R=m\left(\frac{v_A^2}{r}-3g\cos\alpha\right)\)</p>
+<p><b>3.</b> La bille ne décolle pas si \(R\ge 0\), donc si \(v_A^2\ge 3gr\cos\alpha\).</p>
+<p><b>a.</b> En \(E\), \(\alpha=45°\) : \(v_A\ge\sqrt{3gr\cos 45°}\approx\mathbf{3{,}23}\) m/s.</p>
+<p><b>b.</b> En \(D\), \(\alpha=0\) : \(v_A\ge\sqrt{3gr}\approx\mathbf{3{,}84}\) m/s.</p>
+<p><b>Point F.</b> Avec cette vitesse, \(v_D^2=v_A^2-2gr=gr\). La bille quitte \(D\) horizontalement, vers les \(x\) positifs. L’axe \(Oy\) est vers le bas :</p>
+<p>\(x=v_Dt\) et \(y=-r+\frac{1}{2}gt^2\), donc \(y=-r+\frac{x^2}{2r}\).</p>
+<p>Sur le plan \(OK\) : \(y=-x\tan 30°\). On obtient \(x^2+2r\tan 30°\,x-2r^2=0\), soit \(x^2+0{,}577x-0{,}5=0\).</p>
+<p>\(x_F\approx\mathbf{0{,}475}\) m et \(y_F\approx\mathbf{-0{,}274}\) m.</p>
+<div class="fig"><svg viewBox="0 0 320 225" xmlns="http://www.w3.org/2000/svg" style="max-width:320px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M240.0 110A90 90 0 1 1 150 20.0" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M150 110L285.0 32" stroke="#1e8449" stroke-width="2"/><path d="M42.0 110H294.0M150 9.199999999999989V214.39999999999998" stroke="currentColor" stroke-dasharray="3 4"/><path d="M150.0 20.0L152.1 20.0L154.3 20.1L156.4 20.2L158.6 20.4L160.7 20.6L162.8 20.9L165.0 21.2L167.1 21.6L169.2 22.1L171.4 22.5L173.5 23.1L175.7 23.7L177.8 24.3L179.9 25.0L182.1 25.7L184.2 26.5L186.3 27.3L188.5 28.2L190.6 29.2L192.8 30.2L194.9 31.2L197.0 32.3L199.2 33.4L201.3 34.6L203.4 35.9L205.6 37.2L207.7 38.5L209.9 39.9L212.0 41.4L214.1 42.9L216.3 44.4L218.4 46.0L220.6 47.7L222.7 49.4L224.8 51.1L227.0 52.9L229.1 54.8L231.2 56.7L233.4 58.6L235.5 60.6" fill="none" stroke="#c0392b" stroke-width="2.2"/><circle cx="236" cy="61" r="4" fill="#c0392b"/><text x="245" y="125" fill="currentColor">A</text><text x="155" y="216" fill="currentColor">B</text><text x="46" y="105" fill="currentColor">C</text><text x="136" y="15" fill="currentColor">D</text><text x="70" y="43" fill="currentColor">E</text><text x="243" y="75" fill="#c0392b">F</text><text x="276" y="29" fill="#1e8449">K</text><text x="136" y="124" fill="currentColor">O</text></svg>
+</div>
+</section>
+<section class="box"><h2>Exercice 4 : condensateur et bobine</h2>
+<p><b>A.</b> \(Q_0=CU=\mathbf{3{,}3\cdot10^{-4}}\) C et \(E=\frac{1}{2}CU^2=\mathbf{1{,}65\cdot10^{-3}}\) J.</p>
+<p><b>B.</b> On branche l’oscilloscope aux bornes du condensateur (voie et masse). On suit la <b>tension</b> \(u(t)\), proportionnelle à la charge. Comme \(r=0\), on voit une <b>sinusoïde</b> d’amplitude constante, 10 V.</p>
+<div class="fig"><svg viewBox="0 0 330 150" xmlns="http://www.w3.org/2000/svg" style="max-width:330px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M60 75V30H230V60M230 90V130H60V85M45 75H75M45 85H75" stroke="currentColor" stroke-width="2" fill="none"/><path d="M230 60q14 5 0 10q14 5 0 10q14 5 0 10" stroke="currentColor" stroke-width="2" fill="none"/><path d="M60 30H20M60 130H20" stroke="#c0392b" stroke-width="2"/><text x="82" y="84" fill="currentColor">C</text><text x="250" y="80" fill="currentColor">L</text><text x="2" y="24" fill="#c0392b">voie Y</text><text x="2" y="147" fill="#c0392b">masse</text></svg>
+</div>
+<p><b>C.</b> L’énergie passe sans cesse du condensateur (énergie <b>électrique</b>) à la bobine (énergie <b>magnétique</b>), et inversement. Il n’y a pas de résistance : l’énergie totale reste constante.</p>
+<p><b>D.</b> \(u+L\frac{di}{dt}=0\), avec \(i=C\frac{du}{dt}\) :</p>
+<p>\(\displaystyle\frac{d^2u}{dt^2}+\frac{1}{LC}u=0\)</p>
+<p><b>E. 1.</b> \(T_0=2\pi\sqrt{LC}=2\pi\sqrt{0{,}12\times 33\cdot10^{-6}}\approx\mathbf{12{,}5}\) ms.</p>
+<p><b>2.</b> À \(t=0\), \(Q=Q_0\) et \(i=0\) : \(Q(t)=Q_0\cos(\omega_0t)=3{,}3\cdot10^{-4}\cos(503t)\).</p>
+<p><b>3.</b> \(I_m=Q_0\omega_0\approx\mathbf{0{,}17}\) A</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

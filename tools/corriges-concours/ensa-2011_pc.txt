@@ -1,0 +1,57 @@
+# ENSA 2011 — Sciences physiques | ⚗️
+= Exercice 1 : cinétique
+**1)** On combine les deux demi-équations :
+|Demi-équation|Coefficient|
+|MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O|× 2|
+|H₂C₂O₄ → 2 CO₂ + 2 H⁺ + 2 e⁻|× 5|
+2 MnO₄⁻ + 5 H₂C₂O₄ + 6 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O
+**2)** Pour 1 Mn²⁺ formé, il se forme 5 CO₂ :
+$v(CO_2)=5v_1=5\times 7,5\cdot10^{-6}=\mathbf{3,75\cdot10^{-5}}$ mol/L/s
+Quand le système n’évolue plus, la vitesse est **nulle**.
+**3) a) Confirmé.** La vitesse augmente alors que les réactifs diminuent : un produit, Mn²⁺, accélère la réaction. C’est l’**autocatalyse**.
+**b) Réfuté.** MnO₄⁻ est un réactif : il est consommé. De plus, il est le plus concentré au départ ; la vitesse serait alors maximale à $t=0$.
+**c) Réfuté.** Sans catalyseur, la vitesse **diminue** au cours du temps, car les réactifs s’épuisent.
+= Exercice 2 : acides aminés
+**1)** Glycine : acide **2-aminoéthanoïque**. Leucine : acide **2-amino-4-méthylpentanoïque**.
+La glycine n’est **pas chirale** : son carbone 2 porte deux atomes H. La leucine est **chirale** : son carbone 2 porte quatre groupes différents (H, NH₂, COOH et l’isobutyle) ; c’est un carbone asymétrique.
+**2)** On note R = CH₂–CH(CH₃)₂. Trois enchaînements :
+|Nom|Formule|
+|Gly-Gly-Leu|H₂N–CH₂–CO–NH–CH₂–CO–NH–CHR–COOH|
+|Gly-Leu-Gly|H₂N–CH₂–CO–NH–CHR–CO–NH–CH₂–COOH|
+|Leu-Gly-Gly|H₂N–CHR–CO–NH–CH₂–CO–NH–CH₂–COOH|
+**3)** Le groupe NH₂ est à gauche pour la configuration L, à droite pour la D :
+svg:<svg viewBox="0 0 380 158" xmlns="http://www.w3.org/2000/svg" style="max-width:380px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M95 32V108M57 70H133" stroke="currentColor" stroke-width="1.8"/><text text-anchor="middle" x="95" y="25">COOH</text><text text-anchor="middle" x="95" y="124">CH₂–CH(CH₃)₂</text><text text-anchor="end" x="53" y="75">H₂N</text><text x="137" y="75">H</text><text text-anchor="middle" x="95" y="150" fill="#1b5fc1">L-leucine</text><path d="M285 32V108M247 70H323" stroke="currentColor" stroke-width="1.8"/><text text-anchor="middle" x="285" y="25">COOH</text><text text-anchor="middle" x="285" y="124">CH₂–CH(CH₃)₂</text><text text-anchor="end" x="243" y="75">H</text><text x="327" y="75">NH₂</text><text text-anchor="middle" x="285" y="150" fill="#1b5fc1">D-leucine</text></svg>
+**4)** H₂N–CH₂–COOH → CH₃–NH₂ + CO₂. On obtient la **méthanamine** (ou méthylamine).
+= Exercice 3 : radioactivité
+**1)** Conservation du nombre de masse : $139=Y+0$, donc $Y=139$. Conservation de la charge : $55=X-1$, donc $X=56$.
+$^{139}_{55}Cs\to{}^{139}_{56}Ba+{}^{0}_{-1}e$ (avec un antineutrino)
+**2)** $T=420$ s : $\lambda=\frac{\ln 2}{T}\approx\mathbf{1,65\cdot10^{-3}}$ s⁻¹.
+**3)** Il reste 1 % des noyaux : $e^{-\lambda t}=0,01$.
+$\displaystyle t=\frac{\ln 100}{\lambda}\approx 2790$ s, soit environ **46,5 min**. Le nombre $N_0$ n’intervient pas.
+= Exercice 4 : canon à électrons
+**A-** Théorème de l’énergie cinétique : $\frac{1}{2}mV^2=eU$.
+$\displaystyle U=\frac{mV^2}{2e}=\frac{9,1\cdot10^{-31}\times(1,6\cdot10^7)^2}{2\times 1,6\cdot10^{-19}}\approx\mathbf{728}\ \text{V}$
+**B- 1-** Le poids est négligeable. La force $\vec{F}=-e\vec{E}$ est dirigée vers la plaque positive $P_1$, de valeur $\frac{eU_1}{d}$.
+$x=Vt$ et $y=\frac{1}{2}\frac{eU_1}{md}t^2$, donc :
+$\displaystyle y=\frac{eU_1}{2mdV^2}\,x^2$ : une **parabole**.
+**2-** À la sortie ($x=L$), il faut $y<\frac{d}{2}$ :
+$\displaystyle U_1<\frac{md^2V^2}{eL^2}$
+**3-** Après le condensateur, le mouvement est rectiligne. La tangente à la sortie passe par le milieu du condensateur, avec la pente $\tan\alpha=\frac{eU_1L}{mdV^2}$ :
+$\displaystyle Y=D\tan\alpha=\frac{eLD}{mdV^2}\,U_1$
+$Y$ est bien **proportionnelle** à $U_1$.
+**4-** $s=\frac{U_1}{Y}=\frac{mdV^2}{eLD}$, avec $s=10$ V/cm $=1000$ V/m :
+$\displaystyle D=\frac{mdV^2}{eLs}=\frac{9,1\cdot10^{-31}\times 0,02\times 2,56\cdot10^{14}}{1,6\cdot10^{-19}\times 0,08\times 1000}\approx 0,36$ m, soit **36 cm**.
+Données utilisées, absentes du sujet : $m=9,1\cdot10^{-31}$ kg et $e=1,6\cdot10^{-19}$ C.
+= Exercice 5 : satellite, questions 1 et 2
+**1.** $G=\frac{KM_T}{(R_T+h)^2}$ et $G_0=\frac{KM_T}{R_T^2}$ : $G=G_0\left(\frac{R_T}{R_T+h}\right)^2$.
+**2. a)** La force de gravitation est centripète : $m_SG=\frac{m_Sv^2}{R_T+h}$.
+$\displaystyle v=R_T\sqrt{\frac{G_0}{R_T+h}}\qquad T=\frac{2\pi}{R_T}\sqrt{\frac{(R_T+h)^3}{G_0}}\qquad E_C=\frac{m_SG_0R_T^2}{2(R_T+h)}$
+**b)** On lit $m_S=1020$ **kg** (le sujet écrit « km ») :
+$v\approx 7,69\cdot10^3$ m/s ; $T\approx 5560$ s, soit 1 h 33 min ; $E_C\approx 3,01\cdot10^{10}$ J.
+= Exercice 5, questions 3 et 4
+**3.** $KM_T=G_0R_T^2$, donc $E_P=-\frac{m_SG_0R_T^2}{R_T+h}$. On compare :
+$E_P=-2E_C$, puis $E=E_C+E_P=-E_C=-\frac{m_SG_0R_T^2}{2(R_T+h)}$
+**4.** $E=-3,014\cdot10^{10}+0,050\cdot10^{10}=-2,964\cdot10^{10}$ J.
+**a.** $E_C=-E\approx\mathbf{2,96\cdot10^{10}}$ J et $v=\sqrt{\frac{2E_C}{m_S}}\approx\mathbf{7,62\cdot10^3}$ m/s.
+**b.** $E_P=2E\approx\mathbf{-5,93\cdot10^{10}}$ J. $R_T+h'=-\frac{m_SG_0R_T^2}{E_P}\approx 6,915\cdot10^6$ m, donc $h'\approx\mathbf{515}$ km.
+Le satellite est monté, et il va **moins vite** : l’énergie fournie est passée en énergie potentielle.

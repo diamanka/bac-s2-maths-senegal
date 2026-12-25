@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENSA 2013 — Sciences physiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚗️</div><h1>ENSA 2013 — Sciences physiques</h1><p>Corrigé rédigé, non officiel · ENSA Thiès</p></header>
+<main>
+<a class="back" href="../">← ENSA Thiès</a> <a class="back" href="../sujets/2013_pc.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 : l’aspirine</h2>
+<p><b>1-</b> Un groupe <b>acide carboxylique</b>, –COOH, et un groupe <b>ester</b>, –O–CO–CH₃.</p>
+<p><b>2-</b></p>
+<div class="tbl"><table>
+<tr><th>Réaction</th><th>Fonction concernée</th><th>Vitesse</th></tr>
+<tr><td>Acide-base</td><td>acide carboxylique</td><td>rapide, presque instantanée</td></tr>
+<tr><td>Saponification (hydrolyse basique)</td><td>ester</td><td>lente, d’où le chauffage ; totale</td></tr>
+</table></div>
+<p><b>3- a-</b> L’aspirine consomme <b>deux</b> ions OH⁻ :</p>
+<p>HOOC–C₆H₄–O–CO–CH₃ + 2 OH⁻ → ⁻OOC–C₆H₄–OH + CH₃COO⁻ + H₂O</p>
+<p><b>b-</b> \(n_0=1\times 10\cdot10^{-3}=\mathbf{1{,}0\cdot10^{-2}}\) mol</p>
+<p><b>c-</b> H₃O⁺ + OH⁻ → 2 H₂O. À l’équivalence : \(n=0{,}02\times 10\cdot10^{-3}=\mathbf{2{,}0\cdot10^{-4}}\) mol dans 10 mL.</p>
+<p><b>d-</b> Dans 200 mL : \(20\times 2{,}0\cdot10^{-4}=4{,}0\cdot10^{-3}\) mol en excès. OH⁻ consommés : \(1{,}0\cdot10^{-2}-4{,}0\cdot10^{-3}=\mathbf{6{,}0\cdot10^{-3}}\) mol. Aspirine : la moitié, \(\mathbf{3{,}0\cdot10^{-3}}\) mol.</p>
+<p><b>e-</b> \(m=3{,}0\cdot10^{-3}\times 180=\mathbf{0{,}54}\) g, soit 540 mg. L’écart avec 500 mg est de 8 % : l’indication n’est <b>pas exacte</b> d’après ce dosage. Mais le volume équivalent est donné avec peu de précision ; l’ordre de grandeur est bon.</p>
+</section>
+<section class="box"><h2>Exercice 2 : le coup franc</h2>
+<p>\(v_0=57{,}6\) km/h \(=16\) m/s.</p>
+<p><b>1-</b> \(x=v_0\cos\alpha\,t=13{,}86t\) et \(y=-\frac{1}{2}gt^2+v_0\sin\alpha\,t=-4{,}9t^2+8t\)</p>
+<p>\(y=-0{,}0255x^2+0{,}577x\)</p>
+<p><b>2-</b> À \(x=9{,}15\) m : \(y\approx\mathbf{3{,}15}\) m \(&gt;1{,}80\) m. La balle passe <b>au-dessus du mur</b>.</p>
+<p><b>3-</b> À \(x=18{,}5\) m : \(y\approx\mathbf{1{,}95}\) m, entre 0 et 2,44 m : le <b>but est marqué</b>.</p>
+<p><b>4-</b> \(\displaystyle h_{max}=\frac{v_0^2\sin^2\alpha}{2g}=\frac{64}{19{,}6}\approx\mathbf{3{,}27}\ \text{m}\)</p>
+<p><b>5-</b> \(\displaystyle x=\frac{v_0^2\sin 2\alpha}{g}\approx\mathbf{22{,}6}\ \text{m}\). Elle touche le sol à la même hauteur qu’au départ, donc avec la même vitesse : <b>16 m/s</b>.</p>
+<p><b>Barre transversale</b> : on cherche \(\alpha\) tel que \(y=2{,}44\) à \(x=18{,}5\). Avec \(T=\tan\alpha\) et \(\frac{1}{\cos^2\alpha}=1+T^2\) :</p>
+<p>\(6{,}55T^2-18{,}5T+8{,}99=0\), donc \(T=0{,}624\) ou \(T=2{,}20\).</p>
+<p>Deux angles : environ <b>32°</b> et <b>65,6°</b>.</p>
+</section>
+<section class="box"><h2>Exercice 3 : protons dans un champ électrique</h2>
+<p><b>1°)</b> Le champ est vers le bas, donc la force \(\vec{F}=q\vec{E}\) aussi. L’angle avec l’horizontale est \(\alpha=135°-90°=45°\).</p>
+<p>\(a=\frac{qE}{m}=\frac{1{,}6\cdot10^{-19}\times 10^4}{1{,}6\cdot10^{-27}}=10^{12}\) m/s²</p>
+<p>\(x=V_0\cos\alpha\,t\) et \(y=-\frac{1}{2}at^2+V_0\sin\alpha\,t\) :</p>
+<p>\(\displaystyle y=-\frac{qE}{2mV_0^2\cos^2\alpha}x^2+x\tan\alpha=-25x^2+x\quad\text{(en m)}\)</p>
+<p><b>2°)</b> \(\displaystyle y_{max}=\frac{V_0^2\sin^2\alpha}{2a}=\frac{2\cdot10^{10}}{2\cdot10^{12}}=0{,}01\) m, soit <b>1 cm</b>.</p>
+<p><b>3°)</b> \(x_S=5\) cm et \(y_S=-25\times 0{,}05^2+0{,}05=-0{,}0125\) m : \(S(5\ \text{cm}\,;-1{,}25\ \text{cm})\). On suppose que les plaques sont assez écartées.</p>
+<p><b>4°)</b> \(t=\frac{0{,}05}{2\cdot10^5\cos 45°}\approx\mathbf{3{,}5\cdot10^{-7}}\) s</p>
+<p><b>5°)</b> \(V_x=1{,}41\cdot10^5\) m/s et \(V_y=1{,}41\cdot10^5-10^{12}\times 3{,}54\cdot10^{-7}=-2{,}12\cdot10^5\) m/s.</p>
+<p>\(V_S=\sqrt{V_x^2+V_y^2}\approx\mathbf{2{,}55\cdot10^5}\) m/s</p>
+<p>\(\tan\beta=\frac{V_y}{V_x}=-1{,}5\) : la vitesse fait 56,3° sous l’horizontale. Déviation totale : \(45+56{,}3\approx\mathbf{101°}\).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
