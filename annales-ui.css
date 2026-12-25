@@ -60,3 +60,9 @@
   main.wrap .tabs[role="tablist"]:has(>.tab[data-t="annales"]){flex-wrap:wrap;gap:6px;max-width:100%}
   main.wrap .tabs[role="tablist"]:has(>.tab[data-t="annales"])>.tab{flex:1 1 4.25rem;min-width:0;padding:9px 4px;font-size:.88rem;line-height:1.35;overflow-wrap:anywhere;white-space:normal}
 }
+
+/* Concours : rendre de la largeur au document intégré, sans réduire la police. */
+@media (max-width:520px){
+  .ann-ui.ann-catalogue .ann-card[open]>.ann-docs:has(> .ann-correction a[href^="corriges/"]){padding-inline:6px}
+  .ann-ui.ann-catalogue .ann-card[open]>.ann-docs>.ann-correction:has(a[href^="corriges/"]){padding-inline:4px}
+}
