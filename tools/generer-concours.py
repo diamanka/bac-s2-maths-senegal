@@ -20,6 +20,7 @@ T_SANTE = TR + "En-tête du ministère de la Santé visible sur la photo."
 T_DOUANE = TR + "En-tête non vérifié : le recueil lu est retapé, la copie d’origine n’a pas été vue. Les dictées ne sont pas reprises."
 ENSA = "En-tête de l’Université de Thiès et de l’ENSA visible. Document public de concoursensa.com."
 EMP = "En-tête « Concours d’entrée en 6e aux écoles militaires préparatoires » visible. Photo publiée par concoursn.com."
+EMP5 = TR + "En-tête « Concours d’entrée en 6e aux écoles militaires préparatoires » visible sur la copie."
 BTS = "En-tête et tampon de la Direction des examens (ministère de la Formation professionnelle) visibles. Photos publiées par samabac.sn."
 CNFT = "En-tête officiel (République du Sénégal, ministère chargé de la Formation professionnelle) visible. Copie numérisée publiée par educationsn.com."
 SD = " L’année n’est pas écrite sur la copie."
@@ -31,6 +32,7 @@ CONCOURS = {
             ("2026", "Option français : épreuve mixte", "2026_preselection.pdf", TR + "Tampon du ministère de l’Éducation nationale visible sur la copie. Le texte de l’exercice 1 n’est pas repris.")]),
         ("Dictées", [
             ("2025", "Admissibilité", "2025_dictee.pdf", "En-tête non vérifié : seule la dictée est visible sur la photo publiée par concoursn.com."),
+            ("2015–2021", "Références des dictées de présélection", "dictees_2015_2021.pdf", TR + "Tampon du ministère visible sur les photos, sauf en 2017 – 2018. Seule la dictée de 2018 – 2019 (Maupassant, domaine public) est reprise en entier."),
             ("2024", "Dictée", "2024_dictee.pdf", "En-tête non vérifié : seule la dictée est visible sur la photo publiée par concoursn.com."),
         ]),
         ("Admission 2024", [
@@ -174,6 +176,7 @@ CONCOURS = {
         ("Première · Mathématiques", [
             ("2024", "Mathématiques", "p_2024_math.pdf", CG_V),
             ("2022", "Mathématiques", "p_2022_math.pdf", CG_V),
+            ("2018", "Mathématiques", "p_2018_math.pdf", TR + "En-tête non vérifié : lue dans un recueil de préparation, la copie d’origine n’a pas été vue."),
             ("2017", "Mathématiques", "p_2017_math.pdf", T_CG),
             ("2015", "Mathématiques", "p_2015_math.pdf", T_CG),
             ("2014", "Mathématiques", "p_2014_math.pdf", T_CG + CG_F),
@@ -431,6 +434,9 @@ CONCOURS = {
             ("2015", "Dissertation", "2015_sage_femme_dissertation.pdf", T_SANTE),
             ("2014", "Mathématiques", "2014_sage_femme_maths.pdf", T_SANTE),
             ("2014", "Dissertation", "2014_sage_femme_dissertation.pdf", T_SANTE),
+        ]),
+        ("Diplôme d’État d’infirmier (examen de fin d’études)", [
+            ("2025", "Épreuve écrite, première session", "2025_infirmier_diplome.pdf", TR + "En-tête du ministère de la Santé et de l’Hygiène publique visible sur la copie. Ce n’est pas un concours d’entrée."),
         ])], ""),
     "douanes": ("Douanes", "Concours des contrôleurs, des agents de constatation et des agents brevetés des Douanes", [
         ("Concours directs récents", [
@@ -459,6 +465,10 @@ CONCOURS = {
         ("Session 2026", [
             ("2026", "Mathématiques : opérations", "2026_operations.pdf", EMP), ("2026", "Dictée", "2026_dictee.pdf", EMP),
             ("2026", "Texte suivi de questions", "2026_texte.pdf", EMP),
+        ]),
+        ("Session 2025", [
+            ("2025", "Mathématiques : opérations", "2025_operations.pdf", EMP5), ("2025", "Mathématiques : problème", "2025_probleme.pdf", EMP5),
+            ("2025", "Rédaction", "2025_redaction.pdf", EMP5), ("2025", "Texte suivi de questions", "2025_texte.pdf", EMP5 + " Le texte d’auteur est résumé."),
         ])], ""),
     "ensa": ("ENSA Thiès", "Concours d’entrée à l’École nationale supérieure d’Agriculture (Université de Thiès)", [
         (nom_m, [(a, nom_m, f"{a}_{k}.pdf", ENSA) for a in ("2019", "2018", "2015", "2014", "2013", "2012", "2011")]
