@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2004, première — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2004, première — Mathématiques</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/p_2004_math.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 : la suite</h2>
+<p><b>1)</b> \(U_0=1\), \(U_1=\frac{3}{2}\), \(U_2=\frac{5}{4}\), \(U_3=\frac{4}{3}\). On écrit \(U_{n+1}=1+\frac{1}{4U_n-2}\). Si \(U_n\ge 1\), alors \(4U_n-2\ge 2\) : \(U_{n+1}\) existe et \(U_{n+1}&gt;1\). Par récurrence, la suite est bien définie.</p>
+<p><b>2) a)</b> \(4U_{n+1}-1=\frac{12U_n-2}{4U_n-2}\) et \(4U_{n+1}-2=\frac{8U_n}{4U_n-2}\) :</p>
+<p>\(\displaystyle U_{n+2}=\frac{12U_n-2}{8U_n}=\frac{3}{2}-\frac{1}{4U_n}\)</p>
+<p><b>b)</b> Si \(V_p=U_{2p}\) : \(V_{p+1}=\frac{3}{2}-\frac{1}{4V_p}\), avec \(V_0=1\).</p>
+<p><b>c)</b> \(g(x)=\frac{3}{2}-\frac{1}{4x}\) est croissante sur \(]0\,;+\infty[\). \(g(x)=x\) donne \(4x^2-6x+1=0\) ; la racine plus grande que 1 est \(\ell=\frac{3+\sqrt{5}}{4}\approx 1{,}309\).</p>
+<p>\(V_0&lt;V_1\) et \(V_0&lt;\ell\). En appliquant \(g\), par récurrence : \(V_p&lt;V_{p+1}&lt;\ell\). La suite est croissante et majorée : elle converge vers \(\ell\).</p>
+<p><b>d)</b> Si \(W_p=U_{2p+1}\), \(W_0=\frac{3}{2}&gt;W_1=\frac{4}{3}&gt;\ell\) : de même, la suite est décroissante, minorée par \(\ell\), et converge vers \(\ell\).</p>
+<p><b>3)</b> Les termes pairs et les termes impairs ont la même limite : \((U_n)\) <b>converge vers</b> \(\frac{3+\sqrt{5}}{4}\).</p>
+</section>
+<section class="box"><h2>Exercice 2, partie A</h2>
+<div class="fig"><svg viewBox="0 0 380 223" xmlns="http://www.w3.org/2000/svg" style="max-width:380px;width:100%;height:auto" font-size="13" fill="currentColor"><svg x="0" y="0" width="380" height="223" overflow="hidden"><path d="M181.0 33.4L112.0 189.8L323.6 189.8Z" fill="none" stroke="#1b5fc1" stroke-width="2"/><path d="M65.5 138.8L336.7 47.8" fill="none" stroke="#1e8449" stroke-width="2"/><path d="M181.0 189.8L227.5 84.4L146.5 111.7Z" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="181" cy="33" r="3.6" fill="#1b5fc1"/><text x="177" y="26" fill="#1b5fc1">A</text><circle cx="112" cy="190" r="3.6" fill="#1b5fc1"/><text x="98" y="194" fill="#1b5fc1">B</text><circle cx="324" cy="190" r="3.6" fill="#1b5fc1"/><text x="332" y="195" fill="#1b5fc1">C</text><circle cx="181" cy="190" r="3.6" fill="#c0392b"/><text x="177" y="207" fill="#c0392b">A’</text><circle cx="228" cy="84" r="3.6" fill="#c0392b"/><text x="236" y="81" fill="#c0392b">B’</text><circle cx="146" cy="112" r="3.6" fill="#c0392b"/><text x="126" y="108" fill="#c0392b">C’</text><circle cx="65" cy="139" r="3.6" fill="#1e8449"/><text x="59" y="156" fill="#1e8449">P’</text><circle cx="337" cy="48" r="3.6" fill="#1e8449"/><text x="343" y="42" fill="#1e8449">P’’</text></svg></svg>
+</div>
+<p><b>1)</b> Soit \(H\) l’orthocentre. \(B'\) et \(A'\) sont sur le cercle de diamètre \([HC]\) : \(\widehat{HA'B'}=\widehat{HCB'}=90°-\widehat{A}\). \(C'\) et \(A'\) sont sur le cercle de diamètre \([HB]\) : \(\widehat{HA'C'}=\widehat{HBC'}=90°-\widehat{A}\). \((AA')\) est donc bissectrice de \(\widehat{B'A'C'}\). De même pour les autres.</p>
+<p><b>2) a)</b> \(P''=S_{(AC)}\circ S_{(AB)}(P')\) : <b>rotation de centre \(A\) et d’angle \(2\alpha\)</b>.</p>
+<p><b>b)</b> \(AP'=AP''=AP\) et \(\widehat{P'AP''}=2\alpha\) : \(P'P''=2AP\sin\alpha\).</p>
+<p><b>c)</b> \(AP\) doit être minimal : \(P=\mathbf{A'}\), pied de la hauteur.</p>
+<p><b>3)</b> \(PR=P'R\) et \(PQ=P''Q\) : \(p=P'R+RQ+QP''\ge P'P''\).</p>
+<p><b>4)</b> Pour tout triangle \(PQR\), \(p\ge 2AP\sin\alpha\ge 2AA'\sin\alpha\). On montre que cette valeur est atteinte. \((CC')\) est bissectrice de \(\widehat{A'C'B'}\) et \((AB)\) lui est perpendiculaire en \(C'\) : la symétrie d’axe \((AB)\) envoie \((C'A')\) sur \((C'B')\). Le symétrique \(P'\) de \(A'\) est donc sur \((B'C')\). De même pour \(P''\). \(P',C',B',P''\) sont alignés : le périmètre de \(A'B'C'\) est égal à \(P'P''\). C’est le <b>minimum</b>.</p>
+</section>
+<section class="box"><h2>Exercice 2, partie B</h2>
+<p>On note \(a,b,c\) les côtés \(BC\), \(CA\), \(AB\), et \(x,y,z\) les distances \(PH_A\), \(PH_B\), \(PH_C\). En découpant le triangle : \(ax+by+cz=2S\), constante.</p>
+<p>\(\displaystyle(ax+by+cz)\left(\frac{a}{x}+\frac{b}{y}+\frac{c}{z}\right)=a^2+b^2+c^2+ab\left(\frac{x}{y}+\frac{y}{x}\right)+bc\left(\frac{y}{z}+\frac{z}{y}\right)+ca\left(\frac{z}{x}+\frac{x}{z}\right)\)</p>
+<p>\(\frac{u^2+1}{u}=u+\frac{1}{u}\ge 2\), avec égalité seulement si \(u=1\). Le produit est donc au moins \((a+b+c)^2\), avec égalité si \(x=y=z\). La somme est minimale en un seul point : le <b>centre du cercle inscrit</b>. Le minimum vaut \(\frac{(a+b+c)^2}{2S}\).</p>
+</section>
+<section class="box"><h2>Problème, questions 1 à 4</h2>
+<p><b>1)</b> \(x=nq+r\) et \(y=nq'+r'\). \(x-y\) est multiple de \(n\), donc \(r-r'\) aussi ; or \(|r-r'|&lt;n\) : \(r=r'\).</p>
+<p><b>2)</b> \(x-x=0\) ; \(y-x=-(x-y)\) ; \(x-z=(x-y)+(y-z)\) : tous multiples de \(n\).</p>
+<p><b>3) a)</b> Si un entier \(z\) était dans les deux classes, \(x\equiv z\) et \(z\equiv y\) donneraient \(x\equiv y\). Les classes n’ont donc aucun élément commun : elles sont différentes.</p>
+<p><b>b)</b> Chaque entier \(x\) est dans sa classe \(\dot{x}\). <b>c)</b> \(x-r=nq\), donc \(x\equiv r\) et \(\dot{x}=\dot{r}\).</p>
+<p><b>4)</b> D’après 3. c, toute classe est l’une de \(\dot{0},\dots,\overset{\cdot}{\overline{n-1}}\). Elles sont toutes différentes, car la différence de deux de ces nombres n’est pas multiple de \(n\).</p>
+</section>
+<section class="box"><h2>Problème, question 5</h2>
+<p><b>a)</b> \((x+x')-(y+y')=(x-y)+(x'-y')\) et \(xx'-yy'=x'(x-y)+y(x'-y')\).</p>
+<p><b>b)</b> Tables de \(\mathbb{Z}/4\mathbb{Z}\) :</p>
+<div class="tbl"><table>
+<tr><th>\(+\)</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>2</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>2</td><td>3</td><td>0</td></tr>
+<tr><td>2</td><td>2</td><td>3</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>3</td><td>0</td><td>1</td><td>2</td></tr>
+</table></div>
+<p>Multiplication :</p>
+<div class="tbl"><table>
+<tr><th>\(\times\)</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>2</td><td>3</td></tr>
+<tr><td>2</td><td>0</td><td>2</td><td>0</td><td>2</td></tr>
+<tr><td>3</td><td>0</td><td>3</td><td>2</td><td>1</td></tr>
+</table></div>
+<p>Tables de \(\mathbb{Z}/5\mathbb{Z}\) :</p>
+<div class="tbl"><table>
+<tr><th>\(+\)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>2</td><td>3</td><td>4</td><td>0</td></tr>
+<tr><td>2</td><td>2</td><td>3</td><td>4</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>3</td><td>4</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>4</td><td>4</td><td>0</td><td>1</td><td>2</td><td>3</td></tr>
+</table></div>
+<p>Multiplication :</p>
+<div class="tbl"><table>
+<tr><th>\(\times\)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+<tr><td>2</td><td>0</td><td>2</td><td>4</td><td>1</td><td>3</td></tr>
+<tr><td>3</td><td>0</td><td>3</td><td>1</td><td>4</td><td>2</td></tr>
+<tr><td>4</td><td>0</td><td>4</td><td>3</td><td>2</td><td>1</td></tr>
+</table></div>
+<p><b>c)</b> D’après a), les résultats ne dépendent pas des représentants choisis, et ce sont des classes. Chaque propriété vient de celle des entiers. Exemple : \(\dot{x}\dot{+}\dot{y}=\overset{\cdot}{\overline{x+y}}=\overset{\cdot}{\overline{y+x}}=\dot{y}\dot{+}\dot{x}\). Neutres : \(\dot{0}\) et \(\dot{1}\). Symétrique de \(\dot{x}\) : \(\overset{\cdot}{\overline{-x}}\).</p>
+</section>
+<section class="box"><h2>Problème, question 6</h2>
+<p><b>a)</b> On soustrait : \(2y=0\), donc \(y=0\) ou \(y=2\). Si \(y=0\), \(2x=2\) : \(x=1\) ou 3. Si \(y=2\), \(2x=0\) : \(x=0\) ou 2.</p>
+<p>\(S=\{(\dot{1}\,;\dot{0}),(\dot{3}\,;\dot{0}),(\dot{0}\,;\dot{2}),(\dot{2}\,;\dot{2})\}\)</p>
+<p><b>b)</b> \(14\equiv 2\ [3]\) : \(2xy=2\). On multiplie par 2 : \(xy=1\). \(S=\{(\dot{1}\,;\dot{1}),(\dot{2}\,;\dot{2})\}\)</p>
+<p><b>c)</b> \(x^2-2x+1=(x-1)^2\). \(x^2-2x-7=(x-1)^2-8\).</p>
+<div class="tbl"><table>
+<tr><th>Équation</th><th>\(\mathbb{Z}/3\mathbb{Z}\)</th><th>\(\mathbb{Z}/5\mathbb{Z}\)</th></tr>
+<tr><td>\((x-1)^2=0\)</td><td>\(x=\dot{1}\)</td><td>\(x=\dot{1}\)</td></tr>
+<tr><td>\((x-1)^2=8\)</td><td>aucune solution</td><td>aucune solution</td></tr>
+</table></div>
+<p>En effet, \(8\equiv 2\ [3]\) et les carrés sont 0 et 1 ; \(8\equiv 3\ [5]\) et les carrés sont 0, 1 et 4.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

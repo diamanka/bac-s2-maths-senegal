@@ -1,0 +1,66 @@
+# Concours général 2004, première — Mathématiques | 🏆
+= Exercice 1 : la suite
+**1)** $U_0=1$, $U_1=\frac{3}{2}$, $U_2=\frac{5}{4}$, $U_3=\frac{4}{3}$. On écrit $U_{n+1}=1+\frac{1}{4U_n-2}$. Si $U_n\ge 1$, alors $4U_n-2\ge 2$ : $U_{n+1}$ existe et $U_{n+1}>1$. Par récurrence, la suite est bien définie.
+**2) a)** $4U_{n+1}-1=\frac{12U_n-2}{4U_n-2}$ et $4U_{n+1}-2=\frac{8U_n}{4U_n-2}$ :
+$\displaystyle U_{n+2}=\frac{12U_n-2}{8U_n}=\frac{3}{2}-\frac{1}{4U_n}$
+**b)** Si $V_p=U_{2p}$ : $V_{p+1}=\frac{3}{2}-\frac{1}{4V_p}$, avec $V_0=1$.
+**c)** $g(x)=\frac{3}{2}-\frac{1}{4x}$ est croissante sur $]0\,;+\infty[$. $g(x)=x$ donne $4x^2-6x+1=0$ ; la racine plus grande que 1 est $\ell=\frac{3+\sqrt{5}}{4}\approx 1,309$.
+$V_0<V_1$ et $V_0<\ell$. En appliquant $g$, par récurrence : $V_p<V_{p+1}<\ell$. La suite est croissante et majorée : elle converge vers $\ell$.
+**d)** Si $W_p=U_{2p+1}$, $W_0=\frac{3}{2}>W_1=\frac{4}{3}>\ell$ : de même, la suite est décroissante, minorée par $\ell$, et converge vers $\ell$.
+**3)** Les termes pairs et les termes impairs ont la même limite : $(U_n)$ **converge vers** $\frac{3+\sqrt{5}}{4}$.
+= Exercice 2, partie A
+svg:<svg viewBox="0 0 380 223" xmlns="http://www.w3.org/2000/svg" style="max-width:380px;width:100%;height:auto" font-size="13" fill="currentColor"><svg x="0" y="0" width="380" height="223" overflow="hidden"><path d="M181.0 33.4L112.0 189.8L323.6 189.8Z" fill="none" stroke="#1b5fc1" stroke-width="2"/><path d="M65.5 138.8L336.7 47.8" fill="none" stroke="#1e8449" stroke-width="2"/><path d="M181.0 189.8L227.5 84.4L146.5 111.7Z" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="181" cy="33" r="3.6" fill="#1b5fc1"/><text x="177" y="26" fill="#1b5fc1">A</text><circle cx="112" cy="190" r="3.6" fill="#1b5fc1"/><text x="98" y="194" fill="#1b5fc1">B</text><circle cx="324" cy="190" r="3.6" fill="#1b5fc1"/><text x="332" y="195" fill="#1b5fc1">C</text><circle cx="181" cy="190" r="3.6" fill="#c0392b"/><text x="177" y="207" fill="#c0392b">A’</text><circle cx="228" cy="84" r="3.6" fill="#c0392b"/><text x="236" y="81" fill="#c0392b">B’</text><circle cx="146" cy="112" r="3.6" fill="#c0392b"/><text x="126" y="108" fill="#c0392b">C’</text><circle cx="65" cy="139" r="3.6" fill="#1e8449"/><text x="59" y="156" fill="#1e8449">P’</text><circle cx="337" cy="48" r="3.6" fill="#1e8449"/><text x="343" y="42" fill="#1e8449">P’’</text></svg></svg>
+**1)** Soit $H$ l’orthocentre. $B'$ et $A'$ sont sur le cercle de diamètre $[HC]$ : $\widehat{HA'B'}=\widehat{HCB'}=90°-\widehat{A}$. $C'$ et $A'$ sont sur le cercle de diamètre $[HB]$ : $\widehat{HA'C'}=\widehat{HBC'}=90°-\widehat{A}$. $(AA')$ est donc bissectrice de $\widehat{B'A'C'}$. De même pour les autres.
+**2) a)** $P''=S_{(AC)}\circ S_{(AB)}(P')$ : **rotation de centre $A$ et d’angle $2\alpha$**.
+**b)** $AP'=AP''=AP$ et $\widehat{P'AP''}=2\alpha$ : $P'P''=2AP\sin\alpha$.
+**c)** $AP$ doit être minimal : $P=\mathbf{A'}$, pied de la hauteur.
+**3)** $PR=P'R$ et $PQ=P''Q$ : $p=P'R+RQ+QP''\ge P'P''$.
+**4)** Pour tout triangle $PQR$, $p\ge 2AP\sin\alpha\ge 2AA'\sin\alpha$. On montre que cette valeur est atteinte. $(CC')$ est bissectrice de $\widehat{A'C'B'}$ et $(AB)$ lui est perpendiculaire en $C'$ : la symétrie d’axe $(AB)$ envoie $(C'A')$ sur $(C'B')$. Le symétrique $P'$ de $A'$ est donc sur $(B'C')$. De même pour $P''$. $P',C',B',P''$ sont alignés : le périmètre de $A'B'C'$ est égal à $P'P''$. C’est le **minimum**.
+= Exercice 2, partie B
+On note $a,b,c$ les côtés $BC$, $CA$, $AB$, et $x,y,z$ les distances $PH_A$, $PH_B$, $PH_C$. En découpant le triangle : $ax+by+cz=2S$, constante.
+$\displaystyle(ax+by+cz)\left(\frac{a}{x}+\frac{b}{y}+\frac{c}{z}\right)=a^2+b^2+c^2+ab\left(\frac{x}{y}+\frac{y}{x}\right)+bc\left(\frac{y}{z}+\frac{z}{y}\right)+ca\left(\frac{z}{x}+\frac{x}{z}\right)$
+$\frac{u^2+1}{u}=u+\frac{1}{u}\ge 2$, avec égalité seulement si $u=1$. Le produit est donc au moins $(a+b+c)^2$, avec égalité si $x=y=z$. La somme est minimale en un seul point : le **centre du cercle inscrit**. Le minimum vaut $\frac{(a+b+c)^2}{2S}$.
+= Problème, questions 1 à 4
+**1)** $x=nq+r$ et $y=nq'+r'$. $x-y$ est multiple de $n$, donc $r-r'$ aussi ; or $|r-r'|<n$ : $r=r'$.
+**2)** $x-x=0$ ; $y-x=-(x-y)$ ; $x-z=(x-y)+(y-z)$ : tous multiples de $n$.
+**3) a)** Si un entier $z$ était dans les deux classes, $x\equiv z$ et $z\equiv y$ donneraient $x\equiv y$. Les classes n’ont donc aucun élément commun : elles sont différentes.
+**b)** Chaque entier $x$ est dans sa classe $\dot{x}$. **c)** $x-r=nq$, donc $x\equiv r$ et $\dot{x}=\dot{r}$.
+**4)** D’après 3. c, toute classe est l’une de $\dot{0},\dots,\overset{\cdot}{\overline{n-1}}$. Elles sont toutes différentes, car la différence de deux de ces nombres n’est pas multiple de $n$.
+= Problème, question 5
+**a)** $(x+x')-(y+y')=(x-y)+(x'-y')$ et $xx'-yy'=x'(x-y)+y(x'-y')$.
+**b)** Tables de $\mathbb{Z}/4\mathbb{Z}$ :
+|$+$|0|1|2|3|
+|0|0|1|2|3|
+|1|1|2|3|0|
+|2|2|3|0|1|
+|3|3|0|1|2|
+Multiplication :
+|$\times$|0|1|2|3|
+|0|0|0|0|0|
+|1|0|1|2|3|
+|2|0|2|0|2|
+|3|0|3|2|1|
+Tables de $\mathbb{Z}/5\mathbb{Z}$ :
+|$+$|0|1|2|3|4|
+|0|0|1|2|3|4|
+|1|1|2|3|4|0|
+|2|2|3|4|0|1|
+|3|3|4|0|1|2|
+|4|4|0|1|2|3|
+Multiplication :
+|$\times$|0|1|2|3|4|
+|0|0|0|0|0|0|
+|1|0|1|2|3|4|
+|2|0|2|4|1|3|
+|3|0|3|1|4|2|
+|4|0|4|3|2|1|
+**c)** D’après a), les résultats ne dépendent pas des représentants choisis, et ce sont des classes. Chaque propriété vient de celle des entiers. Exemple : $\dot{x}\dot{+}\dot{y}=\overset{\cdot}{\overline{x+y}}=\overset{\cdot}{\overline{y+x}}=\dot{y}\dot{+}\dot{x}$. Neutres : $\dot{0}$ et $\dot{1}$. Symétrique de $\dot{x}$ : $\overset{\cdot}{\overline{-x}}$.
+= Problème, question 6
+**a)** On soustrait : $2y=0$, donc $y=0$ ou $y=2$. Si $y=0$, $2x=2$ : $x=1$ ou 3. Si $y=2$, $2x=0$ : $x=0$ ou 2.
+$S=\{(\dot{1}\,;\dot{0}),(\dot{3}\,;\dot{0}),(\dot{0}\,;\dot{2}),(\dot{2}\,;\dot{2})\}$
+**b)** $14\equiv 2\ [3]$ : $2xy=2$. On multiplie par 2 : $xy=1$. $S=\{(\dot{1}\,;\dot{1}),(\dot{2}\,;\dot{2})\}$
+**c)** $x^2-2x+1=(x-1)^2$. $x^2-2x-7=(x-1)^2-8$.
+|Équation|$\mathbb{Z}/3\mathbb{Z}$|$\mathbb{Z}/5\mathbb{Z}$|
+|$(x-1)^2=0$|$x=\dot{1}$|$x=\dot{1}$|
+|$(x-1)^2=8$|aucune solution|aucune solution|
+En effet, $8\equiv 2\ [3]$ et les carrés sont 0 et 1 ; $8\equiv 3\ [5]$ et les carrés sont 0, 1 et 4.
