@@ -2734,6 +2734,8 @@ Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://f
 ### Neuvième vague (25/12/2026, Claude) : BFEM 1992 à 2008 et 2020
 - Anglais 2000, 2003, 2004, 2008 (blog mrdiop.blogspot.com) et 2020 ; histoire-géographie 2002 à 2005 et 2020 ; texte suivi 2001 à 2004, 2007 et 2020 ; composition 1992, 1993, 2000, 2001, 2003, 2004 ; éducation civique, espagnol, arabe, franco-arabe et anglais facultatif 2020 ; références des dictées. Sources : Scribd 50152334 (recueil de M. A. K. Diop, police codée : caractères décalés de U+F0000), 948937788 (BFEM 2020 tamponné), 831391613, 786500867.
 - Scribd 605564368 (218 pages) : copie du fonds RESAFAD, rien de nouveau.
+- Physique-chimie 1997, 2000, 2002, 2003, 2004 et 2010 2e groupe (Scribd 762227155 et 503409872) ; SVT 2022 2e groupe (893330635) ; texte suivi 2025 1er groupe. Corrigés rattachés : maths 2022 (658104429), SVT 2021 (659256478), PC 2024 (1064489212), SVT 2025 1er et 2e groupes (893314653, 895738941), texte suivi 2025 (895741842).
+- Écartés : Scribd 1007954057 (corrigé d’anglais 2025 vendu, redistribution interdite), 890648865 (correction reprise de concoursn.com).
 - Manquent encore au BFEM : anglais 2005 à 2007 ; histoire-géographie 2007, 2013 et géographie 2020 ; éducation civique 2005 à 2009, 2011, 2022, 2023, 2026 ; composition 2009 ; texte des dictées 2011, 2013, 2019, 2022 à 2026.
 - Le blog donne aussi des corrigés d’anglais 2003, 2010 et 2011 (tiers, non officiels) : non repris.
 

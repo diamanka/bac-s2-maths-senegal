@@ -470,6 +470,32 @@ for _s, _c, _f, _x in (
     _ajout(_s, "2020", "1", _c, "Sujet", _f, N_VU + _x, _S20)
 
 
+# Suite du 25/12/2026 : physique-chimie 1997 à 2004, SVT et corrigés officiels.
+_CIS = _SC + "762227155/recueil-de-bfem-2000-a-2010"
+N_CIS = "Énoncé ressaisi d’après un recueil du site cissdoro.e-monsite.com. En-tête officiel non vérifié. Transcription non officielle."
+for _a in "2000 2002 2003 2004".split():
+    _ajout("physique-chimie", _a, "x", "Transcription · groupe non précisé", "Sujet", f"{_a}_transcrit.pdf", N_CIS, _CIS)
+_ajout("physique-chimie", "2010", "2", "Transcription · " + GR["2"], "Sujet", "2010_g2_transcrit.pdf", N_CIS, _CIS)
+_ajout("physique-chimie", "1997", "x", "Transcription · groupe non précisé", "Sujet", "1997_transcrit.pdf",
+       "Énoncé ressaisi d’après une fiche de M. P. I. Thiam, formateur au CRFPE de Tambacounda. En-tête officiel non vérifié. Transcription non officielle.", "https://fr.scribd.com/document/503409872/bfem-1997-1")
+_ajout("svt", "2022", "2", "Transcription · " + GR["2"], "Sujet", "2022_g2_transcrit.pdf", N_VU, _SC + "893330635/Bfem-Svt-2022-Deuxieme-Groupe")
+_ajout("svt", "2025", "2", "Corrigé seul · " + GR["2"], "Corrigé", "2025_g2_corrige_transcrit.pdf",
+       "Corrigé ressaisi d’après un document à l’en-tête du ministère. Le sujet n’a pas encore été retrouvé. Transcription non officielle.", "https://fr.scribd.com/document/895738941/Corrige-BFEM-Juillet-2025-2nd-Tour")
+_ajout("francais", "2025", "1", "Texte suivi · Transcription · " + GR["1"], "Sujet", "2025_tsq_g1_transcrit.pdf",
+       "Énoncé ressaisi d’après un document consultable sur Scribd. En-tête officiel non vérifié. Le texte d’auteur est résumé. Transcription non officielle.", _SC + "895741842/BFEM-2025-TSQ-Corrige-G1-Normale",
+       dict(fichier="college/bfem/sujets/francais/2025_tsq_g1_corrige_transcrit.pdf", note="Corrigé ressaisi. En-tête officiel non vérifié."))
+_COFF = "Corrigé officiel ressaisi d’après une copie qui porte le tampon de la Direction des examens et concours. Transcription non officielle."
+for _s, _f, _k, _n in (
+    ("mathematiques", "2022_transcrit", "2022_g1_corrige_officiel_transcrit", _COFF),
+    ("svt", "2021_normale_g1", "2021_g1_corrige_officiel_transcrit", _COFF),
+    ("physique-chimie", "2024_g1_transcrit", "2024_g1_corrige_officiel_transcrit", _COFF),
+    ("svt", "2025_normale_g1_sujet", "2025_g1_corrige_transcrit", "Corrigé ressaisi d’après un document à l’en-tête du ministère, sans tampon visible. Transcription non officielle."),
+):
+    _e = [e for e in SOURCES[_s] if e["fichier"].endswith("/" + _f + ".pdf")]
+    assert len(_e) == 1 and not _e[0].get("corrige"), (_s, _f, len(_e))
+    _e[0]["corrige"] = dict(fichier=f"college/bfem/sujets/{_s}/{_k}.pdf", note=_n)
+
+
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
     ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "8d7df0", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
