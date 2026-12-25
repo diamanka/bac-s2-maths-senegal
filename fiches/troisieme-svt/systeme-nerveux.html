@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le fonctionnement du système nerveux – Fiche BFEM Troisième · SVT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🧠</div><h1>Le fonctionnement du système nerveux</h1><p>Fiche de révision · BFEM · Troisième · SVT · Chapitre 1 · 5 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/bfem/svt/">← SVT du BFEM</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un <b>réflexe</b> est une réaction automatique, rapide et involontaire. Un mouvement <b>volontaire</b> est décidé par le cerveau.</li>
+<li>Le message nerveux s’appelle l’<b>influx nerveux</b>.</li>
+<li>Le centre d’un réflexe comme le retrait de la main est la <b>moelle épinière</b>. Celui d’un mouvement volontaire est l’<b>écorce cérébrale</b> (cortex).</li>
+<li>L’hémisphère gauche commande le côté droit du corps, et inversement.</li>
+</ul>
+</section>
+<section class="box"><h2>1. L’arc réflexe</h2>
+<div class="fig"><svg viewBox="0 0 480 250" role="img" aria-label="Arc réflexe : peau, nerf sensitif, moelle épinière, nerf moteur, muscle" font-family="sans-serif" font-size="15" fill="currentColor"><g fill-opacity=".2" stroke="currentColor" stroke-width="2"><rect x="16" y="30" width="96" height="46" rx="8" fill="#d68910"/><rect x="16" y="172" width="96" height="46" rx="8" fill="#c0392b"/><ellipse cx="390" cy="124" rx="76" ry="58" fill="#1b5fc4"/></g><path d="M390 92C378 98 372 104 364 104C368 116 368 132 364 146C374 144 382 142 390 136C398 142 406 144 416 146C412 132 412 116 416 104C408 104 402 98 390 92Z" fill="#7d3c98" fill-opacity=".45" stroke="currentColor"/><g fill="none" stroke-width="3.500"><path d="M112 53H250C300 53 320 80 372 108" stroke="#16a085"/><path d="M372 142C320 170 300 195 250 195H124" stroke="#c0392b"/></g><path d="M200 46L216 53L200 60Z" fill="#16a085"/><path d="M130 187L112 195L130 203Z" fill="#c0392b"/><circle cx="292" cy="62" r="8" fill="#16a085"/><g text-anchor="middle"><text x="64" y="58">peau</text><text x="64" y="200">muscle</text><text x="200" y="36" fill="#16a085">nerf sensitif</text><text x="206" y="222" fill="#c0392b">nerf moteur</text><text x="390" y="204">moelle épinière</text><text x="312" y="44" font-size="13">ganglion</text></g></svg>
+<p class="cap">L’influx entre dans la moelle par la racine dorsale et en sort par la racine ventrale.</p></div>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>Rôle</th></tr>
+<tr><td>Récepteur (peau)</td><td>reçoit l’excitation et fait naître l’influx</td></tr>
+<tr><td>Conducteur sensitif</td><td>conduit l’influx vers le centre nerveux</td></tr>
+<tr><td>Centre nerveux (moelle)</td><td>transforme l’influx sensitif en influx moteur</td></tr>
+<tr><td>Conducteur moteur</td><td>conduit l’influx vers l’organe</td></tr>
+<tr><td>Effecteur (muscle)</td><td>se contracte : c’est la réponse</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>2. Réflexe ou mouvement volontaire ?</h2>
+<div class="tbl"><table>
+<tr><th>Réflexe</th><th>Mouvement volontaire</th></tr>
+<tr><td>automatique, toujours la même réponse</td><td>décidé, on peut choisir ou s’arrêter</td></tr>
+<tr><td>très rapide</td><td>plus lent</td></tr>
+<tr><td>centre : moelle épinière (ou bulbe)</td><td>centre : cortex cérébral</td></tr>
+<tr><td>exemple : retirer la main d’un objet brûlant</td><td>exemple : lever la main pour répondre</td></tr>
+</table></div>
+<p>Pour un mouvement volontaire : <b>aire motrice</b> du cortex → moelle épinière → nerf moteur → muscle. Pour une sensation consciente : récepteur → nerf sensitif → moelle → <b>aire sensitive</b> du cortex.</p>
+</section>
+<section class="box"><h2>3. Comment le prouve-t-on ?</h2>
+<p>Sur un animal dont on coupe une racine d’un nerf rachidien :</p>
+<ul>
+<li>racine <b>dorsale</b> coupée : la région perd sa sensibilité, mais peut encore bouger ;</li>
+<li>racine <b>ventrale</b> coupée : la région est paralysée, mais reste sensible.</li>
+</ul>
+<p>La racine dorsale est donc <b>sensitive</b> et la racine ventrale <b>motrice</b>. Le nerf rachidien, qui réunit les deux, est <b>mixte</b>.</p>
+</section>
+<section class="box"><h2>4. L’hygiène du système nerveux</h2>
+<p>Dormir assez, éviter le bruit et le surmenage, refuser l’alcool, le tabac et les autres drogues. L’alcool ralentit les réflexes : il est très dangereux au volant.</p>
+</section>
+<section class="box meth"><h2>Méthode type : analyser une expérience de section</h2>
+<ol>
+<li>Dire ce qui est coupé.</li>
+<li>Comparer avec l’animal normal : sensibilité, mouvement.</li>
+<li>Conclure sur le rôle de l’organe coupé.</li>
+<li>Rédiger : « La section de… supprime…, donc … sert à… ».</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Dire que le cerveau commande tous les mouvements : beaucoup de réflexes passent par la moelle.</li>
+<li>Confondre racine dorsale (sensitive, avec un ganglion) et racine ventrale (motrice).</li>
+<li>Oublier que la douleur n’est ressentie que lorsque l’influx arrive au cerveau, souvent après le retrait.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>À vous de jouer</h2>
+<h3>Exercice 1</h3><p>Classer en réflexe ou mouvement volontaire : cligner des yeux quand un moustique s’approche ; écrire ; tousser quand on avale de travers ; taper dans un ballon.</p>
+<details><summary>Voir le corrigé</summary><p>Réflexes : cligner des yeux, tousser. Volontaires : écrire, taper dans un ballon.</p></details>
+<h3>Exercice 2</h3><p>Remettre dans l’ordre : nerf moteur, peau, moelle épinière, muscle, nerf sensitif.</p>
+<details><summary>Voir le corrigé</summary><p>Peau → nerf sensitif → moelle épinière → nerf moteur → muscle.</p></details>
+<h3>Exercice 3</h3><p>Après un accident, une personne ne sent plus sa jambe gauche mais peut la bouger. Qu’est-ce qui peut être atteint ?</p>
+<details><summary>Voir le corrigé</summary><p>Les voies sensitives de cette jambe, par exemple les racines dorsales. Les voies motrices fonctionnent encore.</p></details>
+<h3>Exercice 4</h3><p>Un influx parcourt 1,2 m en 0,02 s. Calculer sa vitesse.</p>
+<details><summary>Voir le corrigé</summary><p>\(v=\dfrac{1{,}2}{0{,}02}=60\) m/s.</p></details>
+<h3>Exercice 5 · Type BFEM</h3><p>Un élève touche une marmite brûlante. Il retire la main, puis crie. a) Nommer la première réaction. b) Citer les cinq éléments qui y participent. c) Pourquoi ressent-il la douleur après avoir retiré la main ? d) Une lésion de l’aire motrice gauche paralyserait quel côté ?</p>
+<details><summary>Voir le corrigé</summary><p>a) Un réflexe.</p><p>b) La peau, le nerf sensitif, la moelle épinière, le nerf moteur, les muscles du bras.</p><p>c) Le trajet par la moelle est court. L’influx doit encore monter jusqu’au cerveau pour que la douleur devienne consciente.</p><p>d) Le côté droit.</p></details>
+</section>
+<div><a class="back" href="vision.html">La vision →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Leçons dans l’ordre du fascicule de SVT de 3e du ministère de l’Éducation nationale (projet ADEM-Dakar). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>
