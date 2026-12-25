@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FASTEF 2021 — Mathématiques, niveau licence – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>FASTEF 2021 — Mathématiques, niveau licence</h1><p>Corrigé rédigé, non officiel · FASTEF</p></header>
+<main>
+<a class="back" href="../">← FASTEF</a> <a class="back" href="../sujets/2021_maths_licence.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Partie I : analyse</h2>
+<p><b>1. a)</b> Un espace métrique est un ensemble \(E\) muni d’une application \(d\) de \(E \times E\) dans \([0\,;+\infty[\) telle que, pour tous \(x\), \(y\), \(z\) :</p>
+<ul>
+<li>\(d(x,y)=0\) si et seulement si \(x=y\) ;</li>
+<li>\(d(x,y)=d(y,x)\) ;</li>
+<li>\(d(x,z) \leq d(x,y)+d(y,z)\).</li>
+</ul>
+<p><b>b)</b> \((u_n)\) est de Cauchy si, pour tout \(\varepsilon&gt;0\), il existe \(N\) tel que, pour tous \(p \geq N\) et \(q \geq N\), \(d(u_p,u_q)&lt;\varepsilon\).</p>
+<p><b>2. a)</b> \(A=E \cap ]\frac{3}{2}\,;5[\) : \(A\) est la trace d’un ouvert de \(\mathbb{R}\), donc un <b>ouvert</b> de \(E\). \(A=E \cap [2\,;5]\) : c’est aussi la trace d’un fermé, donc un <b>fermé</b> de \(E\).</p>
+<p><b>b)</b> \(B\) est le complémentaire de \(A\) dans \(E\). \(A\) est ouvert, donc \(B\) est fermé ; \(A\) est fermé, donc \(B\) est ouvert.</p>
+<p><b>c)</b> \(0&lt;3^{-n} \leq 1\), donc \(3 \leq u_n&lt;4\) : la suite est bien dans \(E\). Si \(p \geq N\) et \(q \geq N\), \(\lvert u_p-u_q \rvert=\lvert 3^{-q}-3^{-p} \rvert \leq 3^{-N}\), qui tend vers 0 : la suite est de Cauchy.</p>
+<p><b>d)</b> Dans \(\mathbb{R}\), elle tend vers 4. Comme \(4 \notin E\) et que la limite est unique, elle <b>ne converge pas</b> dans \(E\) (\(E\) n’est pas complet).</p>
+<p><b>3. a)</b> Notons \(\lVert x \rVert=\delta(x,0)\). On a toujours \(\delta(x,y) \leq \delta'(x,y)\), car \(\delta(x,y) \leq \lVert x \rVert+\lVert y \rVert\).</p>
+<p><b>Séparation et symétrie.</b> Si \(\delta'(x,y)=0\), alors \(\delta(x,y)=0\) et \(x=y\). La réciproque et la symétrie sont immédiates.</p>
+<p><b>Inégalité triangulaire.</b></p>
+<ul>
+<li>Si \(x\) et \(z\) sont colinéaires : \(\delta'(x,z)=\delta(x,z) \leq \delta(x,y)+\delta(y,z) \leq \delta'(x,y)+\delta'(y,z)\).</li>
+<li>Sinon \(\delta'(x,z)=\lVert x \rVert+\lVert z \rVert\). Si \(y=0\), il y a égalité.</li>
+<li>Si \(y \neq 0\) est colinéaire à \(x\), il ne l’est pas à \(z\) : \(\delta'(x,y)+\delta'(y,z)=\delta(x,y)+\lVert y \rVert+\lVert z \rVert \geq \lVert x \rVert+\lVert z \rVert\). Même calcul si \(y\) est colinéaire à \(z\).</li>
+<li>Si \(y\) n’est colinéaire à aucun des deux, la somme vaut \(\lVert x \rVert+2\lVert y \rVert+\lVert z \rVert\), qui est plus grande.</li>
+</ul>
+<p><b>b)</b> <b>Non.</b> Soit \(a=(1,\ 0)\) et \(x_n=(1,\frac{1}{n})\). \(\delta(x_n,a)=\frac{1}{n}\) tend vers 0. Mais \(x_n\) et \(a\) ne sont pas colinéaires : \(\delta'(x_n,a)=\sqrt{1+\frac{1}{n^2}}+1\) tend vers 2.</p>
+<p>La suite converge pour \(\delta\) et pas pour \(\delta'\) : les deux distances ne sont pas équivalentes.</p>
+</section>
+<section class="box"><h2>Partie II, exercice 1 : les deux carrés</h2>
+<p><b>1)</b> Le sommet commun est A.</p>
+<div class="fig"><svg viewBox="0 0 415 300" role="img" font-family="sans-serif" font-size="15" font-weight="700" fill="currentColor" aria-label="Deux carrés ABCD et AEFG de sommet commun A et le carré PQRS des milieux"><g fill="none" stroke-width="2"><polygon points="171,221 326,270 375,115 220,66" stroke="#1f77b4"/><polygon points="171,221 138,128 45,161 78,254" stroke="#16a085"/><polygon points="326,270 220,66 138,128 78,254" stroke="currentColor" stroke-dasharray="5 4" stroke-width="1.2"/></g><polygon points="273,168 179,97 108,191 202,262" fill="#c0392b" fill-opacity=".18" stroke="#c0392b" stroke-width="2.5"/><text x="175" y="241">A</text><text x="334" y="286">B</text><text x="383" y="115">C</text><text x="224" y="58">D</text><text x="134" y="120">E</text><text x="62" y="270">G</text><text x="27" y="159">F</text><circle cx="273" cy="168" r="4" fill="#c0392b"/><text x="280" y="162" fill="#c0392b">P</text><circle cx="179" cy="97" r="4" fill="#c0392b"/><text x="186" y="91" fill="#c0392b">Q</text><circle cx="108" cy="191" r="4" fill="#c0392b"/><text x="115" y="185" fill="#c0392b">R</text><circle cx="202" cy="262" r="4" fill="#c0392b"/><text x="209" y="256" fill="#c0392b">S</text></svg>
+<p class="cap">En bleu ABCD, en vert AEFG, en rouge PQRS.</p></div>
+<p><b>2)</b> On prend A pour origine du plan complexe. Les carrés sont de sens direct (sinon, on remplace \(i\) par \(-i\)) : \(d=ib\) et \(g=ie\).</p>
+<p>\(p=\frac{b+ib}{2}\) ; \(q=\frac{ib+e}{2}\) ; \(r=\frac{e+ie}{2}\) ; \(s=\frac{ie+b}{2}\)</p>
+<ul>
+<li>\(q-p=\frac{e-b}{2}\) et \(r-s=\frac{e-b}{2}\) : \(\overrightarrow{PQ}=\overrightarrow{SR}\), donc \(PQRS\) est un parallélogramme.</li>
+<li>\(s-p=\frac{ie-ib}{2}=i(q-p)\) : \(PS=PQ\) et l’angle en P est droit.</li>
+</ul>
+<p>\(PQRS\) est donc un <b>carré</b> (si \(E \neq B\), sinon il est réduit à un point).</p>
+</section>
+<section class="box"><h2>Partie II, exercice 2 : le cube</h2>
+<p><b>3)</b> \(\overrightarrow{EM}=t\overrightarrow{EB}\) s’écrit \((1-t)\overrightarrow{ME}+t\overrightarrow{MB}=\vec{0}\) : M est le barycentre de \((E,1-t)\) et \((B,t)\).</p>
+<p>De même, N est le barycentre de \((G,1-t)\) et \((D,t)\), et P celui de \((M,1-t)\) et \((N,t)\).</p>
+<p><b>4)</b> Par associativité, P est le barycentre de \((E,(1-t)^2)\), \((B,t(1-t))\), \((G,t(1-t))\) et \((D,t^2)\). La somme des coefficients est \(((1-t)+t)^2=1\).</p>
+<p><b>5)</b> Pour \(t=\frac{1}{2}\), les quatre coefficients valent \(\frac{1}{4}\) : P est l’isobarycentre de E, B, G, D. Ses coordonnées dans le repère de la question 6 sont \(\left(\frac{1}{2},\frac{1}{2},\frac{1}{2}\right)\) : c’est le centre O du cube.</p>
+<p><b>6)</b> \(E(0,\ 0,\ 1)\), \(B(1,\ 0,\ 0)\), \(G(1,\ 1,\ 1)\) et \(D(0,\ 1,\ 0)\) donnent :</p>
+<ul>
+<li>\(x=t(1-t)+t(1-t)=2t(1-t)\)</li>
+<li>\(y=t(1-t)+t^2=t\)</li>
+<li>\(z=(1-t)^2+t(1-t)=1-t\)</li>
+</ul>
+<p><b>7)</b> \(y+z=1\) pour tout \(t\) : P reste dans le plan d’équation \(y+z=1\), qui contient \(C(1,\ 1,\ 0)\), \(D\), \(E\) et \(F(1,\ 0,\ 1)\). C’est le plan <b>(CDEF)</b>. P y décrit un arc de parabole allant de E à D.</p>
+</section>
+<section class="box"><h2>Partie III, exercice 1</h2>
+<div class="tbl"><table>
+<tr><th>N°</th><th>Réponse</th><th>Raison courte</th></tr>
+<tr><td>1</td><td><b>Aucune</b></td><td>il y en a d’autres : ℤ√2, ℚ, 2ℤ…</td></tr>
+<tr><td>2</td><td><b>A</b></td><td>faux pour y = −1 ; la racine n’existe pas si x < 0</td></tr>
+<tr><td>3</td><td><b>A, B, C, D</b></td><td>ℝ est un corps, donc aussi un espace vectoriel sur lui-même</td></tr>
+<tr><td>4</td><td><b>D</b></td><td>aucun x ne convient pour y = −1</td></tr>
+<tr><td>5</td><td><b>A, B, D</b></td><td>c’est un plan passant par l’origine</td></tr>
+<tr><td>6</td><td><b>C</b></td><td>tous les nℤ, n premier ou non</td></tr>
+<tr><td>7</td><td><b>D</b></td><td>prendre y = √x</td></tr>
+<tr><td>8</td><td><b>Aucune</b></td><td>voir ci-dessous</td></tr>
+<tr><td>9</td><td><b>Aucune</b></td><td>(0, 0, 0) n’y est pas : ln 0 n’existe pas</td></tr>
+<tr><td>10</td><td><b>D</b></td><td>faux pour x = 1/4, car 1/2 > 1/4</td></tr>
+</table></div>
+<p>Item 8 : la bonne négation est « il existe \(n \in \mathbb{N}\) tel que \(n^2\) est pair et \(n\) est impair ». La réponse B est la contraposée, qui dit la même chose que la phrase de départ.</p>
+</section>
+<section class="box"><h2>Partie III, exercice 2</h2>
+<p><b>1)</b> \(E_1\), \(E_2\) et \(E_3\) sont les noyaux de formes linéaires : ce sont des <b>sous-espaces vectoriels</b> de \(\mathbb{R}^3\). \(E_1 \cap E_2\) aussi, comme intersection de deux sous-espaces.</p>
+<p>\((E_1 \cap E_2) \cup E_3\) <b>n’en est pas un</b> : \(u=(1,\ -1,\ 1) \in E_1 \cap E_2\) et \(v=(1,\ 1,\ 0) \in E_3\), mais \(u+v=(2,\ 0,\ 1)\) n’est ni dans \(E_1\) (\(2 \times 2+0-1=3\)) ni dans \(E_3\) (\(2-0+1=3\)).</p>
+<p><b>2)</b> Familles libres et génératrices :</p>
+<div class="tbl"><table>
+<tr><th>Sous-espace</th><th>Une base</th></tr>
+<tr><td>E₁</td><td>(1, 0, 2) et (0, 1, 1)</td></tr>
+<tr><td>E₂</td><td>(1, 0, −1) et (0, 1, −2)</td></tr>
+<tr><td>E₃</td><td>(1, 0, −1) et (0, 1, 1)</td></tr>
+<tr><td>E₁ ∩ E₂</td><td>(1, −1, 1)</td></tr>
+</table></div>
+<p><b>3) a.</b> En ajoutant les deux équations : \(x+y=\frac{4}{3}\), puis \(z=x-\frac{2}{3}\). \(P_1 \cap P_2\) est la <b>droite</b> passant par \(\left(\frac{2}{3},\frac{2}{3},0\right)\) et dirigée par \(\vec{u}(1,\ -1,\ 1)\).</p>
+<p><b>b.</b> \(\vec{u}(1,\ -1,\ 1)\) est un vecteur normal à \(P_3\) : la droite est <b>perpendiculaire</b> à \(P_3\).</p>
+<p><b>c.</b> Un point de la droite s’écrit \(\left(\frac{2}{3}+s,\frac{2}{3}-s,s\right)\). Dans l’équation de \(P_3\) : \(3s=0\). L’intersection est le point \(\left(\frac{2}{3},\frac{2}{3},0\right)\), c’est-à-dire A.</p>
+<p><b>4) a.</b> A correspond à \(s=0\) et D à \(s=1\) : ils sont sur \(P_1 \cap P_2\). Dans \(P_3\) : A : \(\frac{2}{3}-\frac{2}{3}+0=0\) ; B : \(\frac{5}{3}-\frac{5}{3}+0=0\) ; C : \(\frac{2}{3}-\frac{5}{3}+1=0\).</p>
+<p><b>b.</b> \(\overrightarrow{AB}(1,\ 1,\ 0)\), \(\overrightarrow{AC}(0,\ 1,\ 1)\), \(\overrightarrow{AD}(1,\ -1,\ 1)\). Le déterminant vaut \(1 \times (1+1)-1 \times (0-1)+0=3\).</p>
+<p><b>c.</b> \((AD)\) est perpendiculaire au plan \((ABC)\), qui est \(P_3\). Le déterminant est le volume du parallélépipède construit sur les trois vecteurs ; le prisme à base triangulaire en est la moitié : \(\frac{3}{2}\) unités de volume.</p>
+</section>
+<section class="box"><h2>Partie IV : probabilités</h2>
+<p><b>1)</b> \(V(X)=E\left((X-E(X))^2\right)=E(X^2)-E(X)^2\).</p>
+<p><b>2)</b> \(X=qK+r\), où \(K\) est uniforme sur \(\{1,\dots,n\}\). Donc \(V(X)=q^2V(K)\).</p>
+<p>\(E(K)=\frac{n+1}{2}\) et \(E(K^2)=\frac{(n+1)(2n+1)}{6}\), d’où \(V(K)=\frac{(n+1)(2n+1)}{6}-\frac{(n+1)^2}{4}=\frac{n^2-1}{12}\).</p>
+<p>\(V(X)=\frac{q^2(n^2-1)}{12}\) (le nombre \(r\) n’intervient pas).</p>
+<p><b>3)</b> \(g(t)=E(X^2)-2tE(X)+t^2=V(X)+(t-E(X))^2\). Le minimum vaut \(V(X)\) ; il est atteint en \(t=E(X)\) seulement.</p>
+<p><b>4) a)</b> \(X\) a la même loi que \(X_1+\dots+X_n\), où les \(X_i\) sont indépendantes et valent 1 avec la probabilité \(p\), 0 sinon.</p>
+<p>\(X_i^2=X_i\), donc \(V(X_i)=p-p^2=p(1-p)\). Les variances de variables indépendantes s’ajoutent : \(V(X)=np(1-p)\).</p>
+<p><b>b)</b> Fonction de répartition \(F(x)=P(X \leq x)\) :</p>
+<ul>
+<li>si \(x&lt;0\), \(F(x)=0\) ;</li>
+<li>si \(0 \leq x&lt;n\), \(F(x)=\sum_{k=0}^{E(x)}C_n^k\,p^k(1-p)^{n-k}\), où \(E(x)\) est ici la partie entière de \(x\) ;</li>
+<li>si \(x \geq n\), \(F(x)=1\).</li>
+</ul>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

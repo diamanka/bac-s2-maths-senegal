@@ -1,0 +1,78 @@
+# FASTEF 2020 — Mathématiques, niveau licence | 📐
+= Partie I : analyse
+**1) a)** Un espace topologique est un couple $(E,\mathcal{T})$ où $\mathcal{T}$ est une famille de parties de $E$, appelées ouverts, telle que :
+- $\emptyset$ et $E$ sont dans $\mathcal{T}$ ;
+- toute réunion d’ouverts est un ouvert ;
+- toute intersection d’un nombre fini d’ouverts est un ouvert.
+**b)** i. $\mathcal{T}$ est **discrète** si toutes les parties de $E$ sont des ouverts. ii. $\mathcal{T}$ est **grossière** si ses seuls ouverts sont $\emptyset$ et $E$.
+**c)** $\mathcal{T}'$ est plus fine que $\mathcal{T}$ si $\mathcal{T} \subset \mathcal{T}'$ : tout ouvert de $\mathcal{T}$ est un ouvert de $\mathcal{T}'$.
+**2)** Il suffit de vérifier deux points.
+- $\mathcal{B}$ recouvre $\mathbb{R}$ : tout réel $x$ est dans $[x\,;x+1[$.
+- L’intersection de deux éléments de $\mathcal{B}$ est dans $\mathcal{B}$ : $[a\,;b[ \cap [c\,;d[$ est vide (c’est $[a\,;a[$) ou égale à $[\max(a,c)\,;\min(b,d)[$.
+Les réunions d’éléments de $\mathcal{B}$ forment donc une topologie, dont $\mathcal{B}$ est une base.
+**3)** Tout intervalle ouvert est un ouvert de $\mathcal{S}$ : pour $a<b$, $]a\,;b[=\bigcup_{x \in ]a\,;b[}[x\,;b[$.
+Tout ouvert usuel est une réunion d’intervalles ouverts, donc un ouvert de $\mathcal{S}$. $\mathcal{S}$ est plus fine, et même strictement : $[0\,;1[$ n’est pas un ouvert usuel.
+**4)** Montrons que le complémentaire de $\mathcal{D}$ est ouvert. Soit $(x,y)$ avec $x+y \neq 0$.
+- Si $x+y>0$, l’ouvert $[x\,;x+1[ \times [y\,;y+1[$ contient $(x,y)$. Ses points $(s,t)$ vérifient $s+t \geq x+y>0$ : il ne rencontre pas $\mathcal{D}$.
+- Si $x+y<0$, on pose $\varepsilon=-\frac{x+y}{2}>0$. Les points $(s,t)$ de $[x\,;x+\varepsilon[ \times [y\,;y+\varepsilon[$ vérifient $s+t<x+y+2\varepsilon=0$ : il ne rencontre pas $\mathcal{D}$.
+Le complémentaire est voisinage de chacun de ses points : il est ouvert et $\mathcal{D}$ est **fermé**.
+**5)** Soit $(x,-x) \in \mathcal{D}$ et $U=[x\,;x+1[ \times [-x\,;-x+1[$, qui est ouvert. Si $(t,-t) \in U$, alors $t \geq x$ et $-t \geq -x$, donc $t=x$.
+Ainsi $U \cap \mathcal{D}=\{(x,-x)\}$ : chaque point est ouvert dans $\mathcal{D}$. Toute partie de $\mathcal{D}$, réunion de ses points, est ouverte : la topologie induite est **discrète**.
+= Partie II : géométrie
+**1)** $G$ est au tiers de chaque médiane à partir du côté : $\overrightarrow{GA'}=-\frac{1}{2}\overrightarrow{GA}$, et de même pour $B'$ et $C'$. L’homothétie de centre $G$ et de rapport $-\frac{1}{2}$ convient.
+**2)** $\overrightarrow{A'P}=k\overrightarrow{A'M}$ donne $\overrightarrow{MP}=\overrightarrow{MA'}+\overrightarrow{A'P}=(1-k)\overrightarrow{MA'}$, donc $\overrightarrow{MA'}=\frac{1}{1-k}\overrightarrow{MP}$.
+Les images de $P$, $Q$ et $R$ sont **$A'$, $B'$ et $C'$**.
+**3)** On applique d’abord l’homothétie de centre $M$ et de rapport $\frac{1}{1-k}$ (P devient A′), puis l’homothétie de centre $G$ et de rapport $-2$, réciproque de celle du 1 (A′ devient A).
+La composée envoie $P$ sur $A$, $Q$ sur $B$ et $R$ sur $C$. Son rapport est $\frac{-2}{1-k}=\frac{2}{k-1}$.
+- Si $k \neq 3$, le rapport est différent de 1 : c’est une **homothétie**.
+- Si $k=3$, le rapport vaut 1 : c’est une **translation**.
+**4)** Si c’est une homothétie de centre $\Omega$, un point, son image et $\Omega$ sont alignés : $(AP)$, $(BQ)$ et $(CR)$ passent par $\Omega$, elles sont **concourantes**.
+Si c’est une translation de vecteur $\vec{u}$, elles sont toutes dirigées par $\vec{u}$ : elles sont **parallèles**. (On suppose que ces droites existent, c’est-à-dire $A \neq P$, $B \neq Q$ et $C \neq R$.)
+= Partie 3 : probabilités et statistique
+**Exercice 1.** On suppose que les deux coupures sont choisies au hasard, uniformément et indépendamment. Soient $x<y$ leurs positions : les morceaux mesurent $x$, $y-x$ et $1-y$.
+On peut former un triangle si chaque morceau est plus court que la somme des deux autres, donc plus court que $\frac{1}{2}$ : $x<\frac{1}{2}$, $y>\frac{1}{2}$ et $y-x<\frac{1}{2}$.
+svg:<svg viewBox="0 0 300 260" role="img" font-family="sans-serif" font-size="15" font-weight="700" fill="currentColor" aria-label="Triangle des couples (x, y) avec x inférieur à y ; le triangle central, un quart de l’aire, est colorié"><path d="M50 20V220H270" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M50 220L50 30L240 30Z" fill="#1f77b4" fill-opacity=".15" stroke="#1f77b4" stroke-width="2"/><path d="M50 125L145 125L145 30Z" fill="#c0392b" fill-opacity=".45" stroke="#c0392b" stroke-width="2"/><text x="40" y="36" text-anchor="end">1</text><text x="42" y="130" text-anchor="end">1/2</text><text x="145" y="240" text-anchor="middle">1/2</text><text x="240" y="240" text-anchor="middle">1</text><text x="275" y="224">x</text><text x="46" y="14">y</text><path d="M145 125V220" stroke="currentColor" stroke-dasharray="4 4"/></svg>
+cap: En bleu, tous les cas possibles ; en rouge, les cas favorables : un quart de l’aire.
+La probabilité est $\frac{1}{4}$.
+**Exercice 2.** L’équation a des solutions réelles si $a^2-4b \geq 0$, c’est-à-dire $b \leq \frac{a^2}{4}$. On suppose $a$ uniforme sur $[-10\,;10]$ et $b$ uniforme sur $[-25\,;25]$, indépendants.
+Pour $a$ fixé, $\frac{a^2}{4} \leq 25$, donc la longueur favorable pour $b$ est $\frac{a^2}{4}+25$.
+$p=\frac{1}{20 \times 50}\int_{-10}^{10}\left(\frac{a^2}{4}+25\right)da=\frac{1}{1000}\left(\frac{500}{3}+500\right)=\frac{2}{3}$
+Sur 30 équations, on en attend environ $30 \times \frac{2}{3}=20$.
+**Exercice 3.** Un inscrit se présente avec la probabilité $p=\frac{57}{60}=0,95$. Si les présences sont indépendantes, $X$ suit la loi binomiale de paramètres 327 et 0,95.
+Loi normale approchée : moyenne $\mu=327 \times 0,95=310,65$ ; variance $327 \times 0,95 \times 0,05 \approx 15,53$ ; écart type $\sigma \approx 3,94$.
+Le risque est d’avoir plus de 320 présents. Avec la correction de continuité :
+$P(X>320) \approx P\left(Z>\frac{320,5-310,65}{3,94}\right)=P(Z>2,50) \approx 0,006$
+Sans cette correction, on trouve $P(Z>2,37) \approx 0,009$. Dans les deux cas, le risque est **inférieur à 1 %**.
+= Partie 4, exercice 1
+**Question 1 : 2, 4, 5, 6, 7, 11 et 13.**
+- 1 et 3 : faux, car les opposés manquent (nombres positifs seulement).
+- 8 et 9 : faux, 0 n’a pas d’inverse.
+- 10 : faux à cause de $(\mathbb{N},+)$. 11 : vrai, les trois sont des groupes.
+- 12 : faux, aucun des trois n’est un groupe ; par exemple 3 n’a pas d’inverse décimal.
+- 14 et 15 : faux, 3 n’a pas d’inverse dans $\mathbb{Z}$ ni dans $\mathbb{D}$. 16 : faux, 0 manque.
+**Question 2 : 1, 4, 6, 7, 9 et 10.**
+- 2 et 3 : dans l’espace, ce sont des équations de plans.
+- 5 : faux, un parallélogramme est plan. 8 : faux, $ABCD$ est un tétraèdre.
+- 6 et 7 : vrais si quadrilatère et polygone désignent, comme d’habitude, des figures planes. Certains livres parlent aussi de « quadrilatère gauche ».
+- 10 : la négation de « P implique Q » est « P et non Q ». 11 : faux, il ne suffit pas de prendre A = B.
+- 12 : faux, quatre points distincts peuvent être coplanaires.
+**Question 3 : 1, 2, 3, 5, 6, 8 et 11.**
+- 4 : faux, $\mathbb{Z}$ n’est pas un corps.
+- 5 : $\vec{x}=\frac{1}{a}(\vec{v}-\vec{u})$.
+- 6 et 8 : le déterminant $a^2+1$ n’est jamais nul, il y a une solution et une seule. 7 est donc faux.
+- 9, 10 et 12 : le déterminant est $a^2-b^2$. Si $a \neq \pm b$, il y a toujours une solution : 9 et 12 sont faux. Si $a=b=0$ et $\vec{u} \neq \vec{0}$, il n’y en a pas : 10 est faux.
+- 11 : vrai, prendre $\vec{u}=\vec{v}=\vec{0}$ ; la solution $(\vec{0},\vec{0})$ convient.
+= Partie 4, exercice 2
+**1)** Oui, la composition des applications est toujours associative.
+**2)** La composée des translations de vecteurs $\vec{u}$ et $\vec{v}$ est la translation de vecteur $\vec{u}+\vec{v}$.
+**3)** $h_{O,k} \circ h_{O,k'}=h_{O,kk'}$, et $kk' \neq 0$ : c’est une homothétie de centre O.
+**4)** $t_0$ est l’identité, translation de vecteur nul (et homothétie de rapport 1).
+**5)** Non. Soit $t$ la translation de vecteur $\vec{u} \neq \vec{0}$ et $h$ l’homothétie de centre O et de rapport 2. $t \circ h$ envoie O sur $O+\vec{u}$, et $h \circ t$ envoie O sur $O+2\vec{u}$.
+**6)** La translation de vecteur $-\vec{u}$ est la réciproque de celle de vecteur $\vec{u}$ ; $h_{O,\frac{1}{k}}$ est la réciproque de $h_{O,k}$ ($k \neq 0$).
+**7)** Une application $f$ est dans $E$ si et seulement s’il existe $k \neq 0$ tel que $\overrightarrow{f(M)f(N)}=k\overrightarrow{MN}$ pour tous $M$ et $N$ : si $k=1$, c’est une translation ; sinon $f$ a un point fixe et c’est une homothétie.
+Si $t_1$ et $t_2$ ont pour rapports $k_1$ et $k_2$, la composée vérifie cette relation avec le rapport $k_1k_2 \neq 0$ : elle est dans $E$.
+**8)** Loi interne (7), associative (1), élément neutre (4), inverses (6) : $(E,\circ)$ est un **groupe**. Il n’est **pas abélien** (5).
+**9)** a) **Vrai** : $f=(t \circ h)^{-1}$ est dans $E$ et $f(B)=A$.
+b) **Vrai** : la translation de vecteur $\overrightarrow{BA}$ convient.
+c) **Vrai** : si $A=B$, une homothétie de centre A ; sinon, l’homothétie de rapport 2 dont le centre $\Omega$ est le symétrique de A par rapport à B, car $\overrightarrow{\Omega A}=2\overrightarrow{\Omega B}$.
+d) **Faux** : si $f=g$ est une symétrie orthogonale d’axe donné, $f \circ g$ est l’identité, qui est dans $E$, mais $f$ n’y est pas.

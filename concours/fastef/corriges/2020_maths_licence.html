@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FASTEF 2020 — Mathématiques, niveau licence – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>FASTEF 2020 — Mathématiques, niveau licence</h1><p>Corrigé rédigé, non officiel · FASTEF</p></header>
+<main>
+<a class="back" href="../">← FASTEF</a> <a class="back" href="../sujets/2020_maths_licence.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Partie I : analyse</h2>
+<p><b>1) a)</b> Un espace topologique est un couple \((E,\mathcal{T})\) où \(\mathcal{T}\) est une famille de parties de \(E\), appelées ouverts, telle que :</p>
+<ul>
+<li>\(\emptyset\) et \(E\) sont dans \(\mathcal{T}\) ;</li>
+<li>toute réunion d’ouverts est un ouvert ;</li>
+<li>toute intersection d’un nombre fini d’ouverts est un ouvert.</li>
+</ul>
+<p><b>b)</b> i. \(\mathcal{T}\) est <b>discrète</b> si toutes les parties de \(E\) sont des ouverts. ii. \(\mathcal{T}\) est <b>grossière</b> si ses seuls ouverts sont \(\emptyset\) et \(E\).</p>
+<p><b>c)</b> \(\mathcal{T}'\) est plus fine que \(\mathcal{T}\) si \(\mathcal{T} \subset \mathcal{T}'\) : tout ouvert de \(\mathcal{T}\) est un ouvert de \(\mathcal{T}'\).</p>
+<p><b>2)</b> Il suffit de vérifier deux points.</p>
+<ul>
+<li>\(\mathcal{B}\) recouvre \(\mathbb{R}\) : tout réel \(x\) est dans \([x\,;x+1[\).</li>
+<li>L’intersection de deux éléments de \(\mathcal{B}\) est dans \(\mathcal{B}\) : \([a\,;b[ \cap [c\,;d[\) est vide (c’est \([a\,;a[\)) ou égale à \([\max(a,c)\,;\min(b,d)[\).</li>
+</ul>
+<p>Les réunions d’éléments de \(\mathcal{B}\) forment donc une topologie, dont \(\mathcal{B}\) est une base.</p>
+<p><b>3)</b> Tout intervalle ouvert est un ouvert de \(\mathcal{S}\) : pour \(a&lt;b\), \(]a\,;b[=\bigcup_{x \in ]a\,;b[}[x\,;b[\).</p>
+<p>Tout ouvert usuel est une réunion d’intervalles ouverts, donc un ouvert de \(\mathcal{S}\). \(\mathcal{S}\) est plus fine, et même strictement : \([0\,;1[\) n’est pas un ouvert usuel.</p>
+<p><b>4)</b> Montrons que le complémentaire de \(\mathcal{D}\) est ouvert. Soit \((x,y)\) avec \(x+y \neq 0\).</p>
+<ul>
+<li>Si \(x+y&gt;0\), l’ouvert \([x\,;x+1[ \times [y\,;y+1[\) contient \((x,y)\). Ses points \((s,t)\) vérifient \(s+t \geq x+y&gt;0\) : il ne rencontre pas \(\mathcal{D}\).</li>
+<li>Si \(x+y&lt;0\), on pose \(\varepsilon=-\frac{x+y}{2}&gt;0\). Les points \((s,t)\) de \([x\,;x+\varepsilon[ \times [y\,;y+\varepsilon[\) vérifient \(s+t&lt;x+y+2\varepsilon=0\) : il ne rencontre pas \(\mathcal{D}\).</li>
+</ul>
+<p>Le complémentaire est voisinage de chacun de ses points : il est ouvert et \(\mathcal{D}\) est <b>fermé</b>.</p>
+<p><b>5)</b> Soit \((x,-x) \in \mathcal{D}\) et \(U=[x\,;x+1[ \times [-x\,;-x+1[\), qui est ouvert. Si \((t,-t) \in U\), alors \(t \geq x\) et \(-t \geq -x\), donc \(t=x\).</p>
+<p>Ainsi \(U \cap \mathcal{D}=\{(x,-x)\}\) : chaque point est ouvert dans \(\mathcal{D}\). Toute partie de \(\mathcal{D}\), réunion de ses points, est ouverte : la topologie induite est <b>discrète</b>.</p>
+</section>
+<section class="box"><h2>Partie II : géométrie</h2>
+<p><b>1)</b> \(G\) est au tiers de chaque médiane à partir du côté : \(\overrightarrow{GA'}=-\frac{1}{2}\overrightarrow{GA}\), et de même pour \(B'\) et \(C'\). L’homothétie de centre \(G\) et de rapport \(-\frac{1}{2}\) convient.</p>
+<p><b>2)</b> \(\overrightarrow{A'P}=k\overrightarrow{A'M}\) donne \(\overrightarrow{MP}=\overrightarrow{MA'}+\overrightarrow{A'P}=(1-k)\overrightarrow{MA'}\), donc \(\overrightarrow{MA'}=\frac{1}{1-k}\overrightarrow{MP}\).</p>
+<p>Les images de \(P\), \(Q\) et \(R\) sont <b>\(A'\), \(B'\) et \(C'\)</b>.</p>
+<p><b>3)</b> On applique d’abord l’homothétie de centre \(M\) et de rapport \(\frac{1}{1-k}\) (P devient A′), puis l’homothétie de centre \(G\) et de rapport \(-2\), réciproque de celle du 1 (A′ devient A).</p>
+<p>La composée envoie \(P\) sur \(A\), \(Q\) sur \(B\) et \(R\) sur \(C\). Son rapport est \(\frac{-2}{1-k}=\frac{2}{k-1}\).</p>
+<ul>
+<li>Si \(k \neq 3\), le rapport est différent de 1 : c’est une <b>homothétie</b>.</li>
+<li>Si \(k=3\), le rapport vaut 1 : c’est une <b>translation</b>.</li>
+</ul>
+<p><b>4)</b> Si c’est une homothétie de centre \(\Omega\), un point, son image et \(\Omega\) sont alignés : \((AP)\), \((BQ)\) et \((CR)\) passent par \(\Omega\), elles sont <b>concourantes</b>.</p>
+<p>Si c’est une translation de vecteur \(\vec{u}\), elles sont toutes dirigées par \(\vec{u}\) : elles sont <b>parallèles</b>. (On suppose que ces droites existent, c’est-à-dire \(A \neq P\), \(B \neq Q\) et \(C \neq R\).)</p>
+</section>
+<section class="box"><h2>Partie 3 : probabilités et statistique</h2>
+<p><b>Exercice 1.</b> On suppose que les deux coupures sont choisies au hasard, uniformément et indépendamment. Soient \(x&lt;y\) leurs positions : les morceaux mesurent \(x\), \(y-x\) et \(1-y\).</p>
+<p>On peut former un triangle si chaque morceau est plus court que la somme des deux autres, donc plus court que \(\frac{1}{2}\) : \(x&lt;\frac{1}{2}\), \(y&gt;\frac{1}{2}\) et \(y-x&lt;\frac{1}{2}\).</p>
+<div class="fig"><svg viewBox="0 0 300 260" role="img" font-family="sans-serif" font-size="15" font-weight="700" fill="currentColor" aria-label="Triangle des couples (x, y) avec x inférieur à y ; le triangle central, un quart de l’aire, est colorié"><path d="M50 20V220H270" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M50 220L50 30L240 30Z" fill="#1f77b4" fill-opacity=".15" stroke="#1f77b4" stroke-width="2"/><path d="M50 125L145 125L145 30Z" fill="#c0392b" fill-opacity=".45" stroke="#c0392b" stroke-width="2"/><text x="40" y="36" text-anchor="end">1</text><text x="42" y="130" text-anchor="end">1/2</text><text x="145" y="240" text-anchor="middle">1/2</text><text x="240" y="240" text-anchor="middle">1</text><text x="275" y="224">x</text><text x="46" y="14">y</text><path d="M145 125V220" stroke="currentColor" stroke-dasharray="4 4"/></svg>
+<p class="cap">En bleu, tous les cas possibles ; en rouge, les cas favorables : un quart de l’aire.</p></div>
+<p>La probabilité est \(\frac{1}{4}\).</p>
+<p><b>Exercice 2.</b> L’équation a des solutions réelles si \(a^2-4b \geq 0\), c’est-à-dire \(b \leq \frac{a^2}{4}\). On suppose \(a\) uniforme sur \([-10\,;10]\) et \(b\) uniforme sur \([-25\,;25]\), indépendants.</p>
+<p>Pour \(a\) fixé, \(\frac{a^2}{4} \leq 25\), donc la longueur favorable pour \(b\) est \(\frac{a^2}{4}+25\).</p>
+<p>\(p=\frac{1}{20 \times 50}\int_{-10}^{10}\left(\frac{a^2}{4}+25\right)da=\frac{1}{1000}\left(\frac{500}{3}+500\right)=\frac{2}{3}\)</p>
+<p>Sur 30 équations, on en attend environ \(30 \times \frac{2}{3}=20\).</p>
+<p><b>Exercice 3.</b> Un inscrit se présente avec la probabilité \(p=\frac{57}{60}=0{,}95\). Si les présences sont indépendantes, \(X\) suit la loi binomiale de paramètres 327 et 0,95.</p>
+<p>Loi normale approchée : moyenne \(\mu=327 \times 0{,}95=310{,}65\) ; variance \(327 \times 0{,}95 \times 0{,}05 \approx 15{,}53\) ; écart type \(\sigma \approx 3{,}94\).</p>
+<p>Le risque est d’avoir plus de 320 présents. Avec la correction de continuité :</p>
+<p>\(P(X&gt;320) \approx P\left(Z&gt;\frac{320{,}5-310{,}65}{3{,}94}\right)=P(Z&gt;2{,}50) \approx 0{,}006\)</p>
+<p>Sans cette correction, on trouve \(P(Z&gt;2{,}37) \approx 0{,}009\). Dans les deux cas, le risque est <b>inférieur à 1 %</b>.</p>
+</section>
+<section class="box"><h2>Partie 4, exercice 1</h2>
+<p><b>Question 1 : 2, 4, 5, 6, 7, 11 et 13.</b></p>
+<ul>
+<li>1 et 3 : faux, car les opposés manquent (nombres positifs seulement).</li>
+<li>8 et 9 : faux, 0 n’a pas d’inverse.</li>
+<li>10 : faux à cause de \((\mathbb{N},+)\). 11 : vrai, les trois sont des groupes.</li>
+<li>12 : faux, aucun des trois n’est un groupe ; par exemple 3 n’a pas d’inverse décimal.</li>
+<li>14 et 15 : faux, 3 n’a pas d’inverse dans \(\mathbb{Z}\) ni dans \(\mathbb{D}\). 16 : faux, 0 manque.</li>
+</ul>
+<p><b>Question 2 : 1, 4, 6, 7, 9 et 10.</b></p>
+<ul>
+<li>2 et 3 : dans l’espace, ce sont des équations de plans.</li>
+<li>5 : faux, un parallélogramme est plan. 8 : faux, \(ABCD\) est un tétraèdre.</li>
+<li>6 et 7 : vrais si quadrilatère et polygone désignent, comme d’habitude, des figures planes. Certains livres parlent aussi de « quadrilatère gauche ».</li>
+<li>10 : la négation de « P implique Q » est « P et non Q ». 11 : faux, il ne suffit pas de prendre A = B.</li>
+<li>12 : faux, quatre points distincts peuvent être coplanaires.</li>
+</ul>
+<p><b>Question 3 : 1, 2, 3, 5, 6, 8 et 11.</b></p>
+<ul>
+<li>4 : faux, \(\mathbb{Z}\) n’est pas un corps.</li>
+<li>5 : \(\vec{x}=\frac{1}{a}(\vec{v}-\vec{u})\).</li>
+<li>6 et 8 : le déterminant \(a^2+1\) n’est jamais nul, il y a une solution et une seule. 7 est donc faux.</li>
+<li>9, 10 et 12 : le déterminant est \(a^2-b^2\). Si \(a \neq \pm b\), il y a toujours une solution : 9 et 12 sont faux. Si \(a=b=0\) et \(\vec{u} \neq \vec{0}\), il n’y en a pas : 10 est faux.</li>
+<li>11 : vrai, prendre \(\vec{u}=\vec{v}=\vec{0}\) ; la solution \((\vec{0},\vec{0})\) convient.</li>
+</ul>
+</section>
+<section class="box"><h2>Partie 4, exercice 2</h2>
+<p><b>1)</b> Oui, la composition des applications est toujours associative.</p>
+<p><b>2)</b> La composée des translations de vecteurs \(\vec{u}\) et \(\vec{v}\) est la translation de vecteur \(\vec{u}+\vec{v}\).</p>
+<p><b>3)</b> \(h_{O,k} \circ h_{O,k'}=h_{O,kk'}\), et \(kk' \neq 0\) : c’est une homothétie de centre O.</p>
+<p><b>4)</b> \(t_0\) est l’identité, translation de vecteur nul (et homothétie de rapport 1).</p>
+<p><b>5)</b> Non. Soit \(t\) la translation de vecteur \(\vec{u} \neq \vec{0}\) et \(h\) l’homothétie de centre O et de rapport 2. \(t \circ h\) envoie O sur \(O+\vec{u}\), et \(h \circ t\) envoie O sur \(O+2\vec{u}\).</p>
+<p><b>6)</b> La translation de vecteur \(-\vec{u}\) est la réciproque de celle de vecteur \(\vec{u}\) ; \(h_{O,\frac{1}{k}}\) est la réciproque de \(h_{O,k}\) (\(k \neq 0\)).</p>
+<p><b>7)</b> Une application \(f\) est dans \(E\) si et seulement s’il existe \(k \neq 0\) tel que \(\overrightarrow{f(M)f(N)}=k\overrightarrow{MN}\) pour tous \(M\) et \(N\) : si \(k=1\), c’est une translation ; sinon \(f\) a un point fixe et c’est une homothétie.</p>
+<p>Si \(t_1\) et \(t_2\) ont pour rapports \(k_1\) et \(k_2\), la composée vérifie cette relation avec le rapport \(k_1k_2 \neq 0\) : elle est dans \(E\).</p>
+<p><b>8)</b> Loi interne (7), associative (1), élément neutre (4), inverses (6) : \((E,\circ)\) est un <b>groupe</b>. Il n’est <b>pas abélien</b> (5).</p>
+<p><b>9)</b> a) <b>Vrai</b> : \(f=(t \circ h)^{-1}\) est dans \(E\) et \(f(B)=A\).</p>
+<p>b) <b>Vrai</b> : la translation de vecteur \(\overrightarrow{BA}\) convient.</p>
+<p>c) <b>Vrai</b> : si \(A=B\), une homothétie de centre A ; sinon, l’homothétie de rapport 2 dont le centre \(\Omega\) est le symétrique de A par rapport à B, car \(\overrightarrow{\Omega A}=2\overrightarrow{\Omega B}\).</p>
+<p>d) <b>Faux</b> : si \(f=g\) est une symétrie orthogonale d’axe donné, \(f \circ g\) est l’identité, qui est dans \(E\), mais \(f\) n’y est pas.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
