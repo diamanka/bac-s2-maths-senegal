@@ -18,7 +18,7 @@ import sys
 
 from PIL import Image
 
-SERIES={'s1','s2','l1','l2'}
+SERIES={'s1','s2','l1','l2','lar','la','s1a-s2a','s3','s4','s4s5','s5','steg','stidd','f6','t1t2'}
 EXCLUDED={'sujets','sujets-lecture','college','concours','fiches','exercices','tools','.git','.github'}
 KEYS=('icc_profile','exif','comment','dpi','jfif','jfif_version','jfif_unit','jfif_density','adobe','adobe_transform')
 

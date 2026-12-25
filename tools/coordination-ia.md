@@ -2789,3 +2789,9 @@ Le paquet Pages publié 51734240892 pèse 1 483 894 017 octets et le site foncti
 
 ### 25/12/2026 — Dot, compression sans perte : étendre le pilote validé (07 h 16 Paris)
 Reprise de la procédure #501 sans changer ses règles ni son code : passer la limite de 250 à 2 000, couvrant les 1 385 aperçus admissibles des quatre séries au dernier contrôle. Le tri, les exclusions, le contrôle APP/COM, pixels et métadonnées et le maintien de la source initiale en cas de différence restent identiques. Aucun PDF ni image source du dépôt touché, aucun lien ou catalogue modifié. Vérifier le gain du log, le poids du paquet public, les échantillons de la seconde tranche et mobile. Pas de suppression ni migration des doublons PDF.
+
+
+#502 vérifiée : Pages 51738181679 success. 1 385 aperçus prioritaires optimisés, 226 858 444 → 195 944 154 octets (30,91 Mo bruts), paquet 1 463 866 540 octets (20,03 Mo nets gagnés depuis le départ). 23 JPEG publics exacts pixel/métadonnées et 4 PDF associés identiques au SHA source, six parcours à 320/390 px. Aucun document retiré.
+
+### 25/12/2026 — Dot, compression sans perte : étendre aux autres séries du Bac (08 h Paris)
+Périmètre strict : les 481 aperçus JPEG supplémentaires ayant un PDF frère, dans les répertoires des séries LA, L-AR, S1A-S2A, S3, S4/S5, STEG, STIDD, F6, T1/T2 ; mêmes exclusions et vérification exacte des pixels et métadonnées que #502. Pilote stratifié sur 20 dossiers, 20/20 aperçus source Git vérifiés et réduits de 2 982 102 à 2 550 824 octets (14,46 %). Le test du sélecteur exclut les fiches et ne modifie aucun fichier. Extension de la seule liste des séries dans le script, plafond 2 000 maintenu. Aucun changement dans le contenu, PDF, URL, source, collège ou concours. Après fusion vérifier Pages, taille, échantillons publics et navigation. Ne pas supprimer de PDF ni lancer de migration.
