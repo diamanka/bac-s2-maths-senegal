@@ -1,0 +1,47 @@
+# ESP, cycle ingénieur 2014-2015 — Mathématiques | 📐
+= Exercice 1
+**1.** Sur $\left[0\,;\frac{\pi}{2}\right]$, $0\le\sin x\le 1$ : $\sin^nx\ge 0$ et $\sin^{n+1}x\le\sin^nx$. Donc $A_n\ge 0$ et $A_{n+1}\le A_n$.
+**2.** Par parties, avec $\sin^{n+2}x=\sin x\,\sin^{n+1}x$ :
+$A_{n+2}=(n+1)\int\cos^2x\sin^nx\,dx=(n+1)(A_n-A_{n+2})$, donc $A_{n+2}=\frac{n+1}{n+2}A_n$.
+$A_0=\frac{\pi}{2}$ et $A_1=1$ :
+$\displaystyle A_{2p}=\frac{(2p)!}{2^{2p}(p!)^2}\cdot\frac{\pi}{2}\qquad A_{2p+1}=\frac{2^{2p}(p!)^2}{(2p+1)!}$
+Avec $x=\cos u$ : $x^2-1=-\sin^2u$, donc
+$\displaystyle\int_{-1}^1(x^2-1)^ndx=(-1)^n\int_0^{\pi}\sin^{2n+1}u\,du=2(-1)^nA_{2n+1}=(-1)^n\frac{2^{2n+1}(n!)^2}{(2n+1)!}$
+**3.** $A_{n+2}\le A_{n+1}\le A_n$, donc $\frac{n+1}{n+2}\le\frac{A_{n+1}}{A_n}\le 1$ : le rapport tend vers 1.
+**4.** $(n+2)A_{n+2}A_{n+1}=(n+1)A_nA_{n+1}$ : cette quantité est constante, égale à $A_0A_1=\frac{\pi}{2}$. Avec $A_{n+1}\sim A_n$, on a $nA_n^2\sim\frac{\pi}{2}$, donc $A_n\sim\sqrt{\frac{\pi}{2n}}$.
+**5.** $\displaystyle\frac{1\cdot 3\cdots(2n+1)}{2\cdot 4\cdots(2n)}=\frac{1}{A_{2n+1}}\sim\sqrt{\frac{2(2n+1)}{\pi}}\sim 2\sqrt{\frac{n}{\pi}}$
+= Exercice 2
+**1.** Avec $x=R\sin u$ : $\int_{-R}^R\sqrt{R^2-x^2}\,dx=R^2\int_{-\pi/2}^{\pi/2}\cos^2u\,du=\frac{\pi R^2}{2}$. C’est un demi-disque : l’aire du disque est $\pi R^2$.
+**2.** $\ln u_n=\frac{1}{n}\sum_{k=1}^n\ln\left(1+\frac{k^2}{n^2}\right)$ est une somme de Riemann :
+$\displaystyle\ln u_n\to\int_0^1\ln(1+x^2)\,dx=\Big[x\ln(1+x^2)-2x+2\arctan x\Big]_0^1=\ln 2-2+\frac{\pi}{2}$
+$u_n\to 2e^{\frac{\pi}{2}-2}\approx\mathbf{1,30}$
+**3.** On pose $f(x,y)=F(s,t)$ : $\frac{\partial f}{\partial x}=F_s+F_t$ et $\frac{\partial f}{\partial y}=F_s+2F_t$.
+L’équation devient $-F_t=x+3y$. Or $x=2s-t$ et $y=t-s$, donc $x+3y=2t-s$ et $F_t=s-2t$.
+$F(s,t)=st-t^2+g(s)$, avec $t(s-t)=-(x+2y)y$ :
+$\displaystyle f(x,y)=-xy-2y^2+g(x+y)$
+où $g$ est une fonction quelconque de classe $C^1$. Vérification : $(-y+g')-(-x-4y+g')=x+3y$.
+= Énoncé 1 : la conique
+Soit $P(x)=ax^3+bx^2+cx+d$, avec $a\neq 0$ :
+$P(x)-P(y)=(x-y)\left[a(x^2+xy+y^2)+b(x+y)+c\right]$
+On obtient la droite $y=x$ et une autre courbe. On tourne le repère de 45° : $u=\frac{x+y}{\sqrt{2}}$, $v=\frac{y-x}{\sqrt{2}}$. Alors $x^2+xy+y^2=\frac{3u^2+v^2}{2}$ et la courbe devient :
+$\displaystyle\frac{3}{2}\left(u+\frac{b\sqrt{2}}{3a}\right)^2+\frac{v^2}{2}=K\quad\text{avec}\quad K=\frac{b^2-3ac}{3a^2}$
+|Signe de $b^2-3ac$|Seconde courbe|
+|positif|une **ellipse**|
+|nul|un point de la droite|
+|négatif|vide|
+Pour l’ellipse, les demi-axes sont $\sqrt{2K}$ (selon $v$) et $\sqrt{\frac{2K}{3}}$ (selon $u$) :
+$\displaystyle e=\sqrt{1-\frac{1}{3}}=\sqrt{\frac{2}{3}}\approx 0,82$
+L’excentricité ne dépend pas de $P$.
+= Énoncé 2 : les polynômes de Tchebychev
+**1. (a)** Pour $\theta\in[0\,;\pi]$, $\arccos(\cos\theta)=\theta$, donc $T_n(\cos\theta)=\cos(n\theta)$.
+**(b)** $T_0(x)=1$ et $T_1(x)=x$.
+**(c)** $\cos((n+2)\theta)+\cos(n\theta)=2\cos\theta\cos((n+1)\theta)$. Avec $x=\cos\theta$ : $T_{n+2}(x)=2xT_{n+1}(x)-T_n(x)$.
+**(d)** $T_0$ et $T_1$ sont des polynômes de degré 0 et 1. Si $T_n$ et $T_{n+1}$ sont de degré $n$ et $n+1$, alors $2xT_{n+1}$ est de degré $n+2$, et $T_{n+2}$ aussi. Le coefficient dominant est $2^{n-1}$ pour $n\ge 1$.
+**2.** Les pôles sont simples : $\frac{1}{P(X)}=\sum\frac{c_k}{X-a_k}$. On multiplie par $X-a_k$ et on fait tendre $X$ vers $a_k$ :
+$\displaystyle c_k=\lim_{X\to a_k}\frac{X-a_k}{P(X)-P(a_k)}=\frac{1}{P'(a_k)}$
+**3.** Pour $n\ge 1$, $\cos(n\theta)=0$ donne les $n$ racines distinctes $x_k=\cos\theta_k$, avec $\theta_k=\frac{(2k-1)\pi}{2n}$, $1\le k\le n$.
+En dérivant $T_n(\cos\theta)=\cos(n\theta)$ : $T_n'(\cos\theta)=\frac{n\sin(n\theta)}{\sin\theta}$. Or $\sin(n\theta_k)=(-1)^{k-1}$ :
+$\displaystyle\frac{1}{T_n(X)}=\frac{1}{n}\sum_{k=1}^n\frac{(-1)^{k-1}\sin\theta_k}{X-\cos\theta_k}$
+Vérification avec $n=1$ : $\theta_1=\frac{\pi}{2}$ et $\frac{1}{T_1}=\frac{1}{X}$.
+=meth Le niveau de ce sujet
+Cette épreuve ouvre l’entrée en **cycle ingénieur** : elle porte sur les **deux premières années** d’études supérieures, pas sur le programme de terminale.

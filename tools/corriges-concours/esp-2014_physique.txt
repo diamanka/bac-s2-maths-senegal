@@ -1,0 +1,36 @@
+# ESP, cycle ingénieur 2014 — Physique | ⚡
+= Problème 1 : fil et ligne bifilaire
+**1°)** Théorème de Gauss sur un cylindre de rayon $r>a$ et de hauteur $h$ : $2\pi rhE=\frac{\lambda h}{\varepsilon_0}$, donc $E=\frac{\lambda}{2\pi\varepsilon_0r}$. Comme $E=-\frac{dV}{dr}$ :
+$\displaystyle V(r)=-\frac{\lambda}{2\pi\varepsilon_0}\ln r+C$
+On ne peut pas prendre $V=0$ à l’infini : le fil est infiniment long.
+**2°)** Un point à la distance $r_1$ du fil $+\lambda$ et $r_2$ du fil $-\lambda$ a pour potentiel $V=\frac{\lambda}{2\pi\varepsilon_0}\ln\frac{r_2}{r_1}$.
+Sur le fil $+\lambda$ : $r_1=a$, $r_2\approx d$. Sur l’autre, c’est l’inverse. La différence de potentiel vaut $\frac{\lambda}{\pi\varepsilon_0}\ln\frac{d}{a}$ :
+$\displaystyle C=\frac{\pi\varepsilon_0}{\ln\frac{d}{a}}=\frac{2,78\cdot10^{-11}}{\ln 66,7}\approx 6,6\cdot10^{-12}\ \text{F/m}$, soit **6,6 pF/m**.
+**3°)** On suppose les deux fils à la **même hauteur** $h$. Le sol au potentiel nul est remplacé par deux fils **images** de charges opposées, à la profondeur $h$.
+Sur le fil $+\lambda$, les images ajoutent : $-\lambda$ à la distance $2h$ et $+\lambda$ à la distance $\sqrt{4h^2+d^2}$.
+$\displaystyle V_+=\frac{\lambda}{2\pi\varepsilon_0}\ln\left(\frac{d}{a}\cdot\frac{2h}{\sqrt{4h^2+d^2}}\right)\quad\text{et}\quad V_-=-V_+$
+$\displaystyle C'=\frac{\pi\varepsilon_0}{\ln\left(\frac{d}{a}\cdot\frac{2h}{\sqrt{4h^2+d^2}}\right)}$
+Pour $h=1$ m et $d=2$ m, $\frac{2h}{\sqrt{4h^2+d^2}}=\frac{1}{\sqrt{2}}$ : $C'=\frac{2,78\cdot10^{-11}}{\ln 47,1}\approx$ **7,2 pF/m**.
+Le sol **augmente** la capacité, d’environ 9 %.
+= Problème 2 : équation d’état d’un gaz
+**1°)** À $P$ constante, $\left(\frac{\partial T}{\partial V}\right)_P=\frac{1}{\alpha V}$. À $V$ constant, $\left(\frac{\partial T}{\partial P}\right)_V=\frac{1}{\beta P}$ :
+$\displaystyle dT=\frac{aT+bP}{aV}\,dV+\frac{T}{P}\,dP$
+**2°)** $Z=\frac{P}{T}$, donc $\frac{dZ}{Z}=\frac{dP}{P}-\frac{dT}{T}$. Or $\frac{dT}{T}=\frac{aT+bP}{aTV}dV+\frac{dP}{P}$ :
+$\displaystyle\frac{dZ}{Z}=-\frac{aT+bP}{aTV}\,dV=-\frac{a+bZ}{aV}\,dV$
+**3°)** On sépare les variables :
+$\displaystyle\frac{a\,dZ}{Z(a+bZ)}=\left(\frac{1}{Z}-\frac{b}{a+bZ}\right)dZ=-\frac{dV}{V}$
+On intègre : $\ln\frac{Z}{a+bZ}=-\ln V+\text{cste}$, donc $\frac{ZV}{a+bZ}=k$. On pose $K=ka$ :
+$ZV=K+K\frac{b}{a}Z$, soit $Z\left(V-K\frac{b}{a}\right)=K$. Avec $Z=\frac{P}{T}$ :
+$\displaystyle P\left(V-K\frac{b}{a}\right)=KT$
+Pour $n$ moles, $K=nR$ : c’est un gaz parfait dont on retire le **volume propre** des molécules (covolume).
+= Problème 3 : vitesse de libération
+**1°)** Énergie potentielle : $E_p=-\frac{mg_0R^2}{r}$. L’énergie mécanique se conserve et la vitesse est nulle au sommet :
+$\displaystyle\frac{1}{2}v_0^2-g_0R=-\frac{g_0R^2}{R+h}\quad\text{donc}\quad h=\frac{v_0^2R}{2g_0R-v_0^2}$
+Application : $h=\frac{4\cdot10^6\times 6,4\cdot10^6}{1,28\cdot10^8-4\cdot10^6}\approx 2,06\cdot10^5$ m, soit environ **206 km**.
+**2°)** Le mobile se libère si $h$ devient infini : le dénominateur s’annule.
+$\displaystyle v_1=\sqrt{2g_0R}=\sqrt{1,28\cdot10^8}\approx 1,13\cdot10^4\ \text{m/s}$, soit **11,3 km/s**.
+**3°)** En champ uniforme, $h_0=\frac{v_0^2}{2g_0}$ (ici 200 km). On divise en haut et en bas par $2g_0$ :
+$\displaystyle h=\frac{h_0R}{R-h_0}$
+$h$ devient infini quand $h_0=R$, donc $\frac{v_1^2}{2g_0}=R$ : on retrouve $v_1=\sqrt{2g_0R}$.
+=meth Le niveau de ce sujet
+Cette épreuve ouvre l’entrée en **cycle ingénieur** : elle porte sur les **deux premières années** d’études supérieures, pas sur le programme de terminale.

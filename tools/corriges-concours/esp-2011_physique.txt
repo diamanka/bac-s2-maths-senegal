@@ -1,0 +1,49 @@
+# ESP, cycle ingénieur 2011-2012 — Physique | ⚡
+= Problème 1, question 1
+**a)** La force centrale dérive de $E_p(r)$ : elle est conservative et $E$ est **constante**. Son moment en $O$ est nul : $\frac{d\vec{L}}{dt}=\vec{0}$ et $\vec{L}$ est **constant**.
+$\vec{L}=\vec{r}\wedge m\vec{v}$, donc $\vec{r}$ reste perpendiculaire à une direction fixe : le mouvement est **plan**.
+**b)** $L=mr^2\dot{\theta}$, donc $\dot{\theta}=\frac{Lu^2}{m}$. De plus $\dot{r}=\frac{dr}{d\theta}\dot{\theta}=-\frac{L}{m}\frac{du}{d\theta}$.
+$\displaystyle E_c=\frac{m}{2}\left(\dot{r}^2+r^2\dot{\theta}^2\right)=\frac{L^2}{2m}\left[\left(\frac{du}{d\theta}\right)^2+u^2\right]$
+= Problème 1, question 2
+**a)** $E_p=-\frac{K}{r}=-Ku$. La conservation de l’énergie donne :
+$\displaystyle\left(\frac{du}{d\theta}\right)^2+u^2-\frac{2mK}{L^2}u=\frac{2mE}{L^2}$
+On complète le carré :
+$\displaystyle\left(\frac{du}{d\theta}\right)^2+(u-\beta)^2=\beta^2\gamma\quad\text{avec}\quad\beta=\frac{mK}{L^2}\,,\ \gamma=1+\frac{2EL^2}{mK^2}$
+**b)** Pour un oscillateur, $\dot{x}^2+\omega^2x^2$ est constant. Ici $u-\beta$ joue le rôle de $x$, $\theta$ celui du temps, avec $\omega=1$. Donc $u-\beta=\beta\sqrt{\gamma}\cos(\theta-\theta_0)$ :
+$\displaystyle r=\frac{p}{1+e\cos(\theta-\theta_0)}\quad p=\frac{1}{\beta}=\frac{L^2}{mK}\,,\quad e=\sqrt{\gamma}=\sqrt{1+\frac{2EL^2}{mK^2}}$
+C’est une **conique** : ellipse si $E<0$, parabole si $E=0$, hyperbole si $E>0$.
+**c)** Orbite circulaire : $e=0$, donc $r_c=\frac{1}{\beta}$. Alors $\gamma=0$ et $E=-\frac{mK^2}{2L^2}$ :
+$\displaystyle E=-\frac{K}{2r_c}$
+= Problème 2, partie I
+**1a)** Le fil crée à la distance $z$ le champ $B=\frac{\mu_0I}{2\pi z}$. Le courant va de $A$ vers $B$, dans le sens du fil : $[AB]$ est **attiré**. $[CD]$ est parcouru en sens inverse : il est **repoussé**. Les forces sur $[BC]$ et $[DA]$ se compensent.
+$\displaystyle F_z=-\frac{\mu_0I^2a}{2\pi}\left(\frac{1}{z-\frac{a}{2}}-\frac{1}{z+\frac{a}{2}}\right)=-\frac{\mu_0I^2a^2}{2\pi\left(z^2-\frac{a^2}{4}\right)}$
+La force est dirigée vers le **haut**, car l’axe $Oz$ descend.
+**1b)** Le rapport de l’expression simplifiée à l’expression exacte est $1-\frac{a^2}{4z^2}$. Erreur relative :
+$\displaystyle\frac{a^2}{4z_0^2}=\frac{(5\cdot10^{-3})^2}{4\times(5\cdot10^{-2})^2}=2,5\cdot10^{-3}$, soit **0,25 %**.
+**2a)** À l’équilibre, $Mg=\frac{\mu_0a^2I_0^2}{2\pi z_0^2}$ :
+$\displaystyle M=\frac{2\cdot10^{-7}\times 25\cdot10^{-6}\times 100}{9,81\times 25\cdot10^{-4}}\approx 2,0\cdot10^{-8}\ \text{kg}$
+Soit environ **20 microgrammes** : c’est infime.
+**2b)** Prendre un cadre de $N$ spires (force multipliée par $N$), un cadre plus grand, plusieurs fils, une distance $z_0$ plus petite, ou un courant bien plus fort dans des fils supraconducteurs.
+= Problème 2, partie II
+**1)** Si le cadre descend, $z$ augmente, la force magnétique diminue : le poids l’emporte et il **tombe**. S’il monte, la force augmente : il est **attiré** vers le fil. L’équilibre est **instable**.
+Conclusion : il faut un **asservissement** qui règle le courant selon la position.
+**2)** $F_z=-\frac{dE_1}{dz}$ avec $E_1(\infty)=0$ :
+$\displaystyle E_1=-\frac{\mu_0a^2I^2}{2\pi z}\qquad E_2=-M_cgz$
+Énergie totale : $E=E_1+E_2$. $\frac{dE}{dz}=\frac{\mu_0a^2I^2}{2\pi z^2}-M_cg$ s’annule en $z_0$, et
+$\displaystyle\frac{d^2E}{dz^2}=-\frac{\mu_0a^2I^2}{\pi z_0^3}<0$
+L’énergie est **maximale** en $z_0$ : l’équilibre est bien instable.
+= Problème 3
+**1)** À l’intérieur, chaque réflexion multiplie l’amplitude par $r_{21}=-r_{12}$ : deux réflexions donnent $r_{21}^2=R$.
+Deux transmissions inverses : $t_{12}t_{21}=\frac{4n_1n_2}{(n_1+n_2)^2}=\frac{n_2}{n_1}t_{12}^2=T$.
+Amplitudes transmises successives : $A_0T$, $A_0TRe^{-i\varphi}$, $A_0TR^2e^{-2i\varphi}$, …
+Ces ondes sont cohérentes : elles interfèrent. Si $R$ est petit, seule la première compte et le contraste est faible. Si $R$ est proche de 1, beaucoup d’ondes ont des amplitudes voisines : les interférences sont très nettes.
+**2)** Somme géométrique de raison $Re^{-i\varphi}$ : $A=\frac{A_0T}{1-Re^{-i\varphi}}$. Avec $T=1-R$ :
+$\displaystyle I(\varphi)=I_0\frac{(1-R)^2}{1+R^2-2R\cos\varphi}=\frac{I_0}{1+m\sin^2\frac{\varphi}{2}}\quad m=\frac{4R}{(1-R)^2}$
+**3)**
+|Dispositif|$R$|$m$|$I_{min}$|
+|Lame de verre|$\left(\frac{0,5}{2,5}\right)^2=0,04$|$0,17$|$0,85\,I_0$|
+|Fabry-Perot|$0,9$|$360$|$\frac{I_0}{361}\approx 0,003\,I_0$|
+Dans les deux cas $I_{max}=I_0$, pour $\varphi=2k\pi$.
+**Intérêt du Fabry-Perot** : des franges brillantes très **fines** sur fond noir. On peut séparer des longueurs d’onde très proches ; on l’utilise en spectroscopie et dans les lasers.
+=meth Le niveau de ce sujet
+Cette épreuve ouvre l’entrée en **cycle ingénieur** : elle porte sur les **deux premières années** d’études supérieures, pas sur le programme de terminale.

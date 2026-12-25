@@ -1,0 +1,58 @@
+# ESP, cycle ingénieur 2011-2012 — Mathématiques | 📐
+= Énoncé 1
+**a)** Si $(x,y)$ est dans $C$, alors $(-x,-y)$ aussi, car $xy$ ne change pas : $O$ est centre de symétrie. De plus, l’exponentielle est positive, donc $x$ et $y$ ont le même signe. On étudie $x\ge 0$, $y\ge 0$.
+**b)** $xy\ge 0$, donc $0<\frac{16}{3+2xy}\le\frac{16}{3}$ et, pour $x\neq 0$ : $1<\frac{y}{x}\le e^{16/3}$.
+**c)** $0\le\varphi(x)\le e^{16/3}x$, donc $\varphi(x)\to 0$. Alors $xy\to 0$ et $\frac{\varphi(x)}{x}\to k=e^{16/3}$ : $\varphi$ est dérivable en $0$ et $\varphi'(0)=k\approx 207$.
+Plus précisément, $\frac{16}{3+2xy}=\frac{16}{3}-\frac{32}{9}xy+o(xy)$ avec $xy\sim kx^2$ :
+$\displaystyle\varphi(x)=kx-\frac{32}{9}k^2x^3+o(x^3)$
+La courbe est sous sa tangente $y=kx$ pour $x>0$, et au-dessus pour $x<0$ : $O$ est un point d’inflexion.
+**d)** $\varphi(x)>x$, donc $\varphi(x)\to+\infty$. Alors $xy\to+\infty$ et $\frac{y}{x}\to 1$. Ensuite :
+$\displaystyle y-x=x\left(e^{\frac{16}{3+2xy}}-1\right)\sim x\times\frac{16}{2xy}=\frac{8}{y}\to 0$
+La droite $y=x$ est asymptote, et la courbe est au-dessus.
+= Énoncé 2
+**1. a)** Par parties : $I_n=2n\int_0^1 t^2(1-t^2)^{n-1}dt=2n(I_{n-1}-I_n)$, donc $I_n=\frac{2n}{2n+1}I_{n-1}$.
+De même $J_n=(2n-1)(J_{n-1}-J_n)$, donc $J_n=\frac{2n-1}{2n}J_{n-1}$.
+**b)** $I_0=1$ et $J_0=\frac{\pi}{2}$. En multipliant les relations :
+$\displaystyle I_n=\frac{2\cdot 4\cdots 2n}{3\cdot 5\cdots(2n+1)}=\frac{2^{2n}(n!)^2}{(2n+1)!}$
+$\displaystyle J_n=\frac{(2n)!}{2^{2n}(n!)^2}\cdot\frac{\pi}{2}=\frac{\pi(2n-1)!}{2^{2n}\,n!\,(n-1)!}$
+**2.** Avec $t=\sin x$ : $I_n=\int_0^{\pi/2}\cos^{2n+1}x\,dx$. Comme $0\le\cos x\le 1$, on a $\cos^{2n+2}x\le\cos^{2n+1}x\le\cos^{2n}x$, d’où $J_{n+1}\le I_n\le J_n$.
+**3.** $\frac{J_{n+1}}{J_n}=\frac{2n+1}{2n+2}\to 1$, donc $I_n\sim J_n$. Or $I_nJ_n=\frac{\pi}{2(2n+1)}$ :
+$\displaystyle I_n^2\sim\frac{\pi}{4n}\quad\text{donc}\quad I_n\sim\frac{1}{2}\sqrt{\frac{\pi}{n}}$
+**4.** On pose $x=a(1-t)$ : $x\left(2-\frac{x}{a}\right)=a(1-t^2)$.
+$\displaystyle K_n(a)=a^{n+1}I_n=a^{n+1}\,\frac{2^{2n}(n!)^2}{(2n+1)!}$
+= Énoncé 3, A
+On pose $u=x+1$ : $I=\int_1^2\frac{u+2}{u^7(u^2+1)}\,du$. On utilise $\frac{1}{1+u^2}=1-u^2+u^4-u^6+\frac{u^8}{1+u^2}$ :
+$\displaystyle\frac{2}{u^7}+\frac{1}{u^6}-\frac{2}{u^5}-\frac{1}{u^4}+\frac{2}{u^3}+\frac{1}{u^2}-\frac{2}{u}+\frac{2u-1}{1+u^2}$
+On intègre chaque terme de $1$ à $2$ :
+$\displaystyle I=\frac{971}{960}-2\ln 2+\ln\frac{5}{2}-\arctan 2+\frac{\pi}{4}\approx 0,2197$
+= Énoncé 3, B
+$x^2+px+q=(x-\alpha)(x-\beta)$, avec $\alpha\neq\beta$. Les primitives sont rationnelles si la décomposition n’a **aucun terme** en $\frac{1}{x-\alpha}$ ni en $\frac{1}{x-\beta}$.
+Avec $N(x)=x^2+ax+b$, le coefficient de $\frac{1}{x-\alpha}$ est la dérivée de $\frac{N(x)}{(x-\beta)^2}$ en $\alpha$. Il est nul si $N'(\alpha)(\alpha-\beta)=2N(\alpha)$ :
+$2\alpha\beta+a(\alpha+\beta)+2b=0$
+La condition est symétrique en $\alpha$ et $\beta$. Avec $\alpha+\beta=-p$ et $\alpha\beta=q$ :
+$\displaystyle ap=2(b+q)\quad\text{avec}\quad p^2>4q$
+Exemple : $a=0$ et $b=-q$ donnent la primitive $\frac{-x}{x^2+px+q}$. Si $\alpha=\beta$, les primitives sont toujours rationnelles.
+= Énoncé 3, C
+$A$ est l’inverse de $\begin{pmatrix}2&3\\0&1\end{pmatrix}$ :
+$\displaystyle A=\begin{pmatrix}\frac{1}{2}&-\frac{3}{2}\\0&1\end{pmatrix}$
+Donc $z-y=\frac{1}{2}$, $x+y=3$ et $z-2x=1$. On remplace : $z=1+2x$, $y=\frac{1}{2}+2x$, puis $3x=\frac{5}{2}$.
+$x=\frac{5}{6}$, $y=\frac{13}{6}$, $z=\frac{8}{3}$
+= Énoncé 3, D
+$L_3+2L_2$ : $3ax+(a^2-4)z=4a^2-1$. $aL_1+L_2$ : $2ax+(a-2)z=2a^2+a$.
+On élimine $x$ : $(a-2)(2a+1)\,z=(a-2)(2a+1)$.
+|Cas|Solutions|
+|$a\neq 0$, $a\neq 2$, $a\neq-\frac{1}{2}$|$x=\frac{a^2+1}{a}$, $y=\frac{a^2-1}{a}$, $z=1$|
+|$a=0$|aucune : la 3e équation donne $0=-1$|
+|$a=2$|$x=\frac{5}{2}$, $y=\frac{5}{2}-z$, $z$ quelconque|
+|$a=-\frac{1}{2}$|$x=-\frac{5}{2}z$, $y=\frac{3}{2}z$, $z$ quelconque|
+= Problème : les vagues
+**I.1** $x(t)=-\frac{U}{\omega}\cos(\omega t)+x_0$, où $x_0$ est une constante.
+**I.2** $z(t)=\frac{2\pi HU}{\lambda\omega}\sin(\omega t)+c$. La moyenne du sinus sur une période est nulle, donc $c=0$. Avec $\omega=\frac{2\pi}{T}$ :
+$\displaystyle z(t)=\frac{HUT}{\lambda}\sin(\omega t)$
+**I.3** La moyenne de $\sin^2$ sur une période vaut $\frac{1}{2}$ : $\bar{E}_{cin}=\frac{1}{2}\rho U^2\times\frac{1}{2}=\frac{\rho U^2}{4}$.
+**II.** $u^2=U_1^2\sin^2(\omega t)+U_2^2\sin^2(4\omega t)+2U_1U_2\sin(\omega t)\sin(4\omega t)$.
+Le dernier terme vaut $U_1U_2[\cos(3\omega t)-\cos(5\omega t)]$ : sa moyenne sur $T$ est nulle.
+$\displaystyle\bar{E}_{cin}=\frac{\rho U_1^2}{4}+\frac{\rho U_2^2}{4}$
+C’est bien la **somme** des deux énergies moyennes.
+=meth Le niveau de ce sujet
+Cette épreuve ouvre l’entrée en **cycle ingénieur** : elle porte sur les **deux premières années** d’études supérieures, pas sur le programme de terminale.

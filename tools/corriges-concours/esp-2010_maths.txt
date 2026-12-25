@@ -1,0 +1,35 @@
+# ESP, cycle ingénieur 2010-2011 — Mathématiques | 📐
+= Énoncé 1
+**a)** Le polynôme $P(X)-X$ est unitaire, de degré 3, et s’annule en $0$, $1$ et $2$ :
+$P(X)=X+X(X-1)(X-2)=X^3-3X^2+3X$
+**b)** On remarque que $P(X)-1=(X-1)^3$. Donc $U_{n+1}-1=(U_n-1)^3$ et, par récurrence :
+$\displaystyle U_n=1+(\alpha-1)^{3^n}$
+|Valeur de $\alpha$|Comportement de $(U_n)$|
+|$\alpha<0$|décroît vers $-\infty$|
+|$\alpha=0$, $\alpha=1$ ou $\alpha=2$|constante|
+|$0<\alpha<2$|converge vers $1$|
+|$\alpha>2$|croît vers $+\infty$|
+Pour $0<\alpha<1$, la suite est croissante ; pour $1<\alpha<2$, elle est décroissante.
+= Énoncé 2
+**i)** Pour $n\ge 1$ : $1-w_n=\frac{S_n-U_n}{S_n}=\frac{S_{n-1}}{S_n}$.
+**ii)** $\displaystyle\sum_{k=1}^{n}\ln\frac{S_{k-1}}{S_k}=\ln S_0-\ln S_n$. La série $\sum U_n$ diverge et ses termes sont positifs, donc $S_n\to+\infty$ : cette somme tend vers $-\infty$.
+Or $U_n\to 0$ et $S_n\to+\infty$, donc $w_n\to 0$ et $-\ln(1-w_n)\sim w_n$. Les termes sont positifs : les deux séries ont la même nature. $\sum w_n$ **diverge**.
+**iii)** $S_n\le S_{n+1}$, donc $t_n=\frac{U_{n+1}}{S_n}\ge\frac{U_{n+1}}{S_{n+1}}=w_{n+1}$. Par comparaison, $\sum t_n$ **diverge**.
+= Énoncé 3
+Les bornes, peu lisibles sur la copie, sont $x$ et $x^2$.
+**1)** Si $x>1$, l’intervalle $[x\,;x^2]$ est dans $]1\,;+\infty[$ ; si $0<x<1$, $[x^2\,;x]$ est dans $]0\,;1[$. Sur chacun, $t\mapsto\frac{1}{t\ln t}$ est continue : $A(x)$ existe.
+$\displaystyle A(x)=\Big[\ln|\ln t|\Big]_x^{x^2}=\ln|2\ln x|-\ln|\ln x|=\ln 2$
+**2)** La fonction est continue sur les mêmes intervalles. On pose $u=\ln|\ln t|$, $du=\frac{dt}{t\ln t}$. Avec $c=\ln|\ln x|$, $u$ va de $c$ à $c+\ln 2$ :
+$\displaystyle B(x)=\int_c^{c+\ln 2}\cos\frac{2\pi u}{\ln 2}\,du=0$
+On intègre un cosinus de période $\ln 2$ sur une période entière.
+**3)** $w$ est bornée et continue (à gauche de $1$ comme en $0$, elle vaut $0,5$), donc $C(x)$ existe. On pose $v=\frac{u}{\ln 2}$ :
+$\displaystyle C(x)=\ln 2\int_{c'}^{c'+1}w(v)\,dv$
+$w$ a pour période 1. Sur une période : $\int_0^1|v-0,5|\,dv=\frac{1}{4}$. Donc $C(x)=\frac{\ln 2}{4}$.
+= Énoncé 4
+**a)** $\displaystyle\int_0^1 t^p(1-t)\,dt=\frac{1}{p+1}-\frac{1}{p+2}=\frac{1}{(p+1)(p+2)}$
+**b)** Donc $u_p=\int_0^1(1-t)(-t)^p\,dt$. On additionne une suite géométrique de raison $-t\neq 1$ :
+$\displaystyle S_n=\int_0^1(1-t)\sum_{p=0}^{n}(-t)^p\,dt=\int_0^1\frac{(1-t)\left[1-(-t)^{n+1}\right]}{1+t}\,dt$
+**c)** $\displaystyle|S_n-I|\le\int_0^1\frac{1-t}{1+t}\,t^{n+1}\,dt\le\int_0^1 t^{n+1}\,dt=\frac{1}{n+2}\to 0$
+$\displaystyle I=\int_0^1\left(\frac{2}{1+t}-1\right)dt=2\ln 2-1\approx 0,386$
+=meth Le niveau de ce sujet
+Cette épreuve ouvre l’entrée en **cycle ingénieur** : elle porte sur les **deux premières années** d’études supérieures, pas sur le programme de terminale.

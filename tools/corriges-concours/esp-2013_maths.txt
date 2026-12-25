@@ -1,0 +1,55 @@
+# ESP, cycle ingénieur 2013-2014 — Mathématiques | 📐
+= Problème, question 1
+$\displaystyle B=\begin{pmatrix}0&0&-1\\1&0&0\\0&1&0\end{pmatrix}\quad B^2=\begin{pmatrix}0&-1&0\\0&0&-1\\1&0&0\end{pmatrix}\quad B^3=-I$
+$I$ et $B$ commutent : $A^3=I+3B+3B^2+B^3=3B+3B^2$.
+$3A^2-3A=3A(A-I)=3(I+B)B=3B+3B^2$. Donc $A^3=3A^2-3A$.
+= Problème, question 2
+**Existence.** $A=0\times A^2-(-1)A$. Si $A^n=\lambda_nA^2-\mu_nA$, alors :
+$A^{n+1}=\lambda_nA^3-\mu_nA^2=(3\lambda_n-\mu_n)A^2-3\lambda_nA$
+**Unicité.** $A$ et $A^2=I+2B+B^2$ ne sont pas proportionnelles : les coefficients sont uniques.
+$\lambda_{n+1}=3\lambda_n-\mu_n$ et $\mu_{n+1}=3\lambda_n$
+|$n$|$\lambda_n$|$\mu_n$|
+|1|0|−1|
+|2|1|0|
+|3|3|3|
+|4|6|9|
+|5|9|18|
+|6|9|27|
+|7|0|27|
+|8|−27|0|
+= Problème, question 3
+$\lambda_{n+2}=3\lambda_{n+1}-\mu_{n+1}=3\lambda_{n+1}-3\lambda_n$ : $(\lambda_n)$ vérifie $(E)$.
+$\mu_{n+2}=3\lambda_{n+1}=9\lambda_n-3\mu_n$ et $3\mu_{n+1}-3\mu_n=9\lambda_n-3\mu_n$ : $(\mu_n)$ aussi.
+D’après le tableau, $A^7=-27A$. En multipliant par $A^{n-1}$ : $A^{n+6}=-27A^n$ pour $n\ge 1$.
+On écrit $n=6q+r$ avec $1\le r\le 6$ : $A^n=(-27)^qA^r$. Il suffit de connaître $A$ à $A^6$.
+=piege On ne simplifie pas par A
+De $A^7=-27A$, on ne peut pas tirer $A^6=-27I$ : $\det A=0$, donc $A$ n’est pas inversible. En fait, $A^6=9A^2-27A$.
+= Problème, questions 4 et 5
+**4)** $A^{n+2}-3A^{n+1}+3A^n=A^{n-1}(A^3-3A^2+3A)=0$. L’égalité est vraie colonne par colonne : $(X_n)$, $(Y_n)$ et $(Z_n)$ vérifient $(E')$.
+**5)** Soit $e_1,e_2,e_3$ la base canonique : $X_n=A^ne_1$, $Y_n=A^ne_2$, $Z_n=A^ne_3$.
+$Ae_1=e_1+e_2$, donc $e_2=Ae_1-e_1$ et $Y_n=X_{n+1}-X_n$. Par $(E')$ : $X_{n+2}=3(X_{n+1}-X_n)=3Y_n$.
+De même $Ae_2=e_2+e_3$ : $Z_n=Y_{n+1}-Y_n=\frac{1}{3}Y_{n+2}=\frac{1}{9}X_{n+4}$.
+Les trois colonnes de $A^n$ sont donc, dans l’ordre, $X_n$, $\frac{1}{3}X_{n+2}$ et $\frac{1}{9}X_{n+4}$ :
+$\displaystyle A^n=\frac{1}{9}\begin{pmatrix}9\alpha_n&3\alpha_{n+2}&\alpha_{n+4}\\9\beta_n&3\beta_{n+2}&\beta_{n+4}\\9\gamma_n&3\gamma_{n+2}&\gamma_{n+4}\end{pmatrix}$
+= Énoncé 1
+**i)** $F_0(t)=1-e^{-t}$ et $I_0=1$.
+**ii)** Par parties : $F_n(t)=-t^ne^{-t}+nF_{n-1}(t)$.
+**iii)** $I_0$ existe. Si $I_{n-1}$ existe, comme $t^ne^{-t}\to 0$ en $+\infty$, $F_n(t)$ a pour limite $I_n=nI_{n-1}$.
+**iv)** $I_n=n!$, donc $I_6=\mathbf{720}$.
+= Énoncé 2
+**1)**
+$\displaystyle\begin{pmatrix}1&a&a^2&a^3\\1&b&b^2&b^3\\0&1&2a&3a^2\\0&1&2b&3b^2\end{pmatrix}\begin{pmatrix}x\\y\\z\\t\end{pmatrix}=\begin{pmatrix}-a^4\\-b^4\\-4a^3\\-4b^3\end{pmatrix}$
+**2)** On pose $Q(X)=X^4+tX^3+zX^2+yX+x$. Le système dit : $Q(a)=Q(b)=0$ et $Q'(a)=Q'(b)=0$.
+**Si $a\neq b$** : $a$ et $b$ sont racines doubles, donc $Q=(X-a)^2(X-b)^2$. Solution unique :
+$x=a^2b^2$ ; $y=-2ab(a+b)$ ; $z=a^2+4ab+b^2$ ; $t=-2(a+b)$
+**Si $a=b$** : $Q=(X-a)^2(X^2+pX+q)$, avec $p$ et $q$ quelconques :
+$x=a^2q$ ; $y=a^2p-2aq$ ; $z=a^2-2ap+q$ ; $t=p-2a$
+**3)** Si $a\neq b$ : $r=4$ et $d=0$. Si $a=b$ : $r=2$ et $d=2$.
+**4)** Si $a\neq b$ : seulement $\{0\}$. Si $a=b$ : le plan engendré par $(a^2\,;-2a\,;1\,;0)$ et $(0\,;a^2\,;-2a\,;1)$, qui correspondent à $(X-a)^2$ et $X(X-a)^2$.
+= Énoncé 3
+**a)** Degré **6**, coefficient dominant 7.
+**b)** $P(0)=P(-1)=0$ ; $P'(X)=7(X+1)^6-7X^6$ vaut $7$ en $0$ et $-7$ en $-1$ : racines **simples**.
+**c)** Avec $s=X^2+X$ : $\frac{1}{s(s+1)^2}=\frac{1}{s}-\frac{1}{s+1}-\frac{1}{(s+1)^2}$, donc
+$\displaystyle R(X)=\frac{1}{X}-\frac{1}{X+1}-\frac{1}{X^2+X+1}-\frac{1}{(X^2+X+1)^2}$
+=meth Le niveau de ce sujet
+Cette épreuve ouvre l’entrée en **cycle ingénieur** : elle porte sur les **deux premières années** d’études supérieures, pas sur le programme de terminale.

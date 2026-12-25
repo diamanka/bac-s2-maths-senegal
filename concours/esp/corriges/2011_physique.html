@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESP, cycle ingénieur 2011-2012 — Physique – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚡</div><h1>ESP, cycle ingénieur 2011-2012 — Physique</h1><p>Corrigé rédigé, non officiel · ESP Dakar</p></header>
+<main>
+<a class="back" href="../">← ESP Dakar</a> <a class="back" href="../sujets/2011_physique.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Problème 1, question 1</h2>
+<p><b>a)</b> La force centrale dérive de \(E_p(r)\) : elle est conservative et \(E\) est <b>constante</b>. Son moment en \(O\) est nul : \(\frac{d\vec{L}}{dt}=\vec{0}\) et \(\vec{L}\) est <b>constant</b>.</p>
+<p>\(\vec{L}=\vec{r}\wedge m\vec{v}\), donc \(\vec{r}\) reste perpendiculaire à une direction fixe : le mouvement est <b>plan</b>.</p>
+<p><b>b)</b> \(L=mr^2\dot{\theta}\), donc \(\dot{\theta}=\frac{Lu^2}{m}\). De plus \(\dot{r}=\frac{dr}{d\theta}\dot{\theta}=-\frac{L}{m}\frac{du}{d\theta}\).</p>
+<p>\(\displaystyle E_c=\frac{m}{2}\left(\dot{r}^2+r^2\dot{\theta}^2\right)=\frac{L^2}{2m}\left[\left(\frac{du}{d\theta}\right)^2+u^2\right]\)</p>
+</section>
+<section class="box"><h2>Problème 1, question 2</h2>
+<p><b>a)</b> \(E_p=-\frac{K}{r}=-Ku\). La conservation de l’énergie donne :</p>
+<p>\(\displaystyle\left(\frac{du}{d\theta}\right)^2+u^2-\frac{2mK}{L^2}u=\frac{2mE}{L^2}\)</p>
+<p>On complète le carré :</p>
+<p>\(\displaystyle\left(\frac{du}{d\theta}\right)^2+(u-\beta)^2=\beta^2\gamma\quad\text{avec}\quad\beta=\frac{mK}{L^2}\,,\ \gamma=1+\frac{2EL^2}{mK^2}\)</p>
+<p><b>b)</b> Pour un oscillateur, \(\dot{x}^2+\omega^2x^2\) est constant. Ici \(u-\beta\) joue le rôle de \(x\), \(\theta\) celui du temps, avec \(\omega=1\). Donc \(u-\beta=\beta\sqrt{\gamma}\cos(\theta-\theta_0)\) :</p>
+<p>\(\displaystyle r=\frac{p}{1+e\cos(\theta-\theta_0)}\quad p=\frac{1}{\beta}=\frac{L^2}{mK}\,,\quad e=\sqrt{\gamma}=\sqrt{1+\frac{2EL^2}{mK^2}}\)</p>
+<p>C’est une <b>conique</b> : ellipse si \(E&lt;0\), parabole si \(E=0\), hyperbole si \(E&gt;0\).</p>
+<p><b>c)</b> Orbite circulaire : \(e=0\), donc \(r_c=\frac{1}{\beta}\). Alors \(\gamma=0\) et \(E=-\frac{mK^2}{2L^2}\) :</p>
+<p>\(\displaystyle E=-\frac{K}{2r_c}\)</p>
+</section>
+<section class="box"><h2>Problème 2, partie I</h2>
+<p><b>1a)</b> Le fil crée à la distance \(z\) le champ \(B=\frac{\mu_0I}{2\pi z}\). Le courant va de \(A\) vers \(B\), dans le sens du fil : \([AB]\) est <b>attiré</b>. \([CD]\) est parcouru en sens inverse : il est <b>repoussé</b>. Les forces sur \([BC]\) et \([DA]\) se compensent.</p>
+<p>\(\displaystyle F_z=-\frac{\mu_0I^2a}{2\pi}\left(\frac{1}{z-\frac{a}{2}}-\frac{1}{z+\frac{a}{2}}\right)=-\frac{\mu_0I^2a^2}{2\pi\left(z^2-\frac{a^2}{4}\right)}\)</p>
+<p>La force est dirigée vers le <b>haut</b>, car l’axe \(Oz\) descend.</p>
+<p><b>1b)</b> Le rapport de l’expression simplifiée à l’expression exacte est \(1-\frac{a^2}{4z^2}\). Erreur relative :</p>
+<p>\(\displaystyle\frac{a^2}{4z_0^2}=\frac{(5\cdot10^{-3})^2}{4\times(5\cdot10^{-2})^2}=2{,}5\cdot10^{-3}\), soit <b>0,25 %</b>.</p>
+<p><b>2a)</b> À l’équilibre, \(Mg=\frac{\mu_0a^2I_0^2}{2\pi z_0^2}\) :</p>
+<p>\(\displaystyle M=\frac{2\cdot10^{-7}\times 25\cdot10^{-6}\times 100}{9{,}81\times 25\cdot10^{-4}}\approx 2{,}0\cdot10^{-8}\ \text{kg}\)</p>
+<p>Soit environ <b>20 microgrammes</b> : c’est infime.</p>
+<p><b>2b)</b> Prendre un cadre de \(N\) spires (force multipliée par \(N\)), un cadre plus grand, plusieurs fils, une distance \(z_0\) plus petite, ou un courant bien plus fort dans des fils supraconducteurs.</p>
+</section>
+<section class="box"><h2>Problème 2, partie II</h2>
+<p><b>1)</b> Si le cadre descend, \(z\) augmente, la force magnétique diminue : le poids l’emporte et il <b>tombe</b>. S’il monte, la force augmente : il est <b>attiré</b> vers le fil. L’équilibre est <b>instable</b>.</p>
+<p>Conclusion : il faut un <b>asservissement</b> qui règle le courant selon la position.</p>
+<p><b>2)</b> \(F_z=-\frac{dE_1}{dz}\) avec \(E_1(\infty)=0\) :</p>
+<p>\(\displaystyle E_1=-\frac{\mu_0a^2I^2}{2\pi z}\qquad E_2=-M_cgz\)</p>
+<p>Énergie totale : \(E=E_1+E_2\). \(\frac{dE}{dz}=\frac{\mu_0a^2I^2}{2\pi z^2}-M_cg\) s’annule en \(z_0\), et</p>
+<p>\(\displaystyle\frac{d^2E}{dz^2}=-\frac{\mu_0a^2I^2}{\pi z_0^3}&lt;0\)</p>
+<p>L’énergie est <b>maximale</b> en \(z_0\) : l’équilibre est bien instable.</p>
+</section>
+<section class="box"><h2>Problème 3</h2>
+<p><b>1)</b> À l’intérieur, chaque réflexion multiplie l’amplitude par \(r_{21}=-r_{12}\) : deux réflexions donnent \(r_{21}^2=R\).</p>
+<p>Deux transmissions inverses : \(t_{12}t_{21}=\frac{4n_1n_2}{(n_1+n_2)^2}=\frac{n_2}{n_1}t_{12}^2=T\).</p>
+<p>Amplitudes transmises successives : \(A_0T\), \(A_0TRe^{-i\varphi}\), \(A_0TR^2e^{-2i\varphi}\), …</p>
+<p>Ces ondes sont cohérentes : elles interfèrent. Si \(R\) est petit, seule la première compte et le contraste est faible. Si \(R\) est proche de 1, beaucoup d’ondes ont des amplitudes voisines : les interférences sont très nettes.</p>
+<p><b>2)</b> Somme géométrique de raison \(Re^{-i\varphi}\) : \(A=\frac{A_0T}{1-Re^{-i\varphi}}\). Avec \(T=1-R\) :</p>
+<p>\(\displaystyle I(\varphi)=I_0\frac{(1-R)^2}{1+R^2-2R\cos\varphi}=\frac{I_0}{1+m\sin^2\frac{\varphi}{2}}\quad m=\frac{4R}{(1-R)^2}\)</p>
+<p><b>3)</b></p>
+<div class="tbl"><table>
+<tr><th>Dispositif</th><th>\(R\)</th><th>\(m\)</th><th>\(I_{min}\)</th></tr>
+<tr><td>Lame de verre</td><td>\(\left(\frac{0{,}5}{2{,}5}\right)^2=0{,}04\)</td><td>\(0{,}17\)</td><td>\(0{,}85\,I_0\)</td></tr>
+<tr><td>Fabry-Perot</td><td>\(0{,}9\)</td><td>\(360\)</td><td>\(\frac{I_0}{361}\approx 0{,}003\,I_0\)</td></tr>
+</table></div>
+<p>Dans les deux cas \(I_{max}=I_0\), pour \(\varphi=2k\pi\).</p>
+<p><b>Intérêt du Fabry-Perot</b> : des franges brillantes très <b>fines</b> sur fond noir. On peut séparer des longueurs d’onde très proches ; on l’utilise en spectroscopie et dans les lasers.</p>
+</section>
+<section class="box meth"><h2>Le niveau de ce sujet</h2>
+<p>Cette épreuve ouvre l’entrée en <b>cycle ingénieur</b> : elle porte sur les <b>deux premières années</b> d’études supérieures, pas sur le programme de terminale.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

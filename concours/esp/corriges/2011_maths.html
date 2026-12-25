@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESP, cycle ingénieur 2011-2012 — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>ESP, cycle ingénieur 2011-2012 — Mathématiques</h1><p>Corrigé rédigé, non officiel · ESP Dakar</p></header>
+<main>
+<a class="back" href="../">← ESP Dakar</a> <a class="back" href="../sujets/2011_maths.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Énoncé 1</h2>
+<p><b>a)</b> Si \((x,y)\) est dans \(C\), alors \((-x,-y)\) aussi, car \(xy\) ne change pas : \(O\) est centre de symétrie. De plus, l’exponentielle est positive, donc \(x\) et \(y\) ont le même signe. On étudie \(x\ge 0\), \(y\ge 0\).</p>
+<p><b>b)</b> \(xy\ge 0\), donc \(0&lt;\frac{16}{3+2xy}\le\frac{16}{3}\) et, pour \(x\neq 0\) : \(1&lt;\frac{y}{x}\le e^{16/3}\).</p>
+<p><b>c)</b> \(0\le\varphi(x)\le e^{16/3}x\), donc \(\varphi(x)\to 0\). Alors \(xy\to 0\) et \(\frac{\varphi(x)}{x}\to k=e^{16/3}\) : \(\varphi\) est dérivable en \(0\) et \(\varphi'(0)=k\approx 207\).</p>
+<p>Plus précisément, \(\frac{16}{3+2xy}=\frac{16}{3}-\frac{32}{9}xy+o(xy)\) avec \(xy\sim kx^2\) :</p>
+<p>\(\displaystyle\varphi(x)=kx-\frac{32}{9}k^2x^3+o(x^3)\)</p>
+<p>La courbe est sous sa tangente \(y=kx\) pour \(x&gt;0\), et au-dessus pour \(x&lt;0\) : \(O\) est un point d’inflexion.</p>
+<p><b>d)</b> \(\varphi(x)&gt;x\), donc \(\varphi(x)\to+\infty\). Alors \(xy\to+\infty\) et \(\frac{y}{x}\to 1\). Ensuite :</p>
+<p>\(\displaystyle y-x=x\left(e^{\frac{16}{3+2xy}}-1\right)\sim x\times\frac{16}{2xy}=\frac{8}{y}\to 0\)</p>
+<p>La droite \(y=x\) est asymptote, et la courbe est au-dessus.</p>
+</section>
+<section class="box"><h2>Énoncé 2</h2>
+<p><b>1. a)</b> Par parties : \(I_n=2n\int_0^1 t^2(1-t^2)^{n-1}dt=2n(I_{n-1}-I_n)\), donc \(I_n=\frac{2n}{2n+1}I_{n-1}\).</p>
+<p>De même \(J_n=(2n-1)(J_{n-1}-J_n)\), donc \(J_n=\frac{2n-1}{2n}J_{n-1}\).</p>
+<p><b>b)</b> \(I_0=1\) et \(J_0=\frac{\pi}{2}\). En multipliant les relations :</p>
+<p>\(\displaystyle I_n=\frac{2\cdot 4\cdots 2n}{3\cdot 5\cdots(2n+1)}=\frac{2^{2n}(n!)^2}{(2n+1)!}\)</p>
+<p>\(\displaystyle J_n=\frac{(2n)!}{2^{2n}(n!)^2}\cdot\frac{\pi}{2}=\frac{\pi(2n-1)!}{2^{2n}\,n!\,(n-1)!}\)</p>
+<p><b>2.</b> Avec \(t=\sin x\) : \(I_n=\int_0^{\pi/2}\cos^{2n+1}x\,dx\). Comme \(0\le\cos x\le 1\), on a \(\cos^{2n+2}x\le\cos^{2n+1}x\le\cos^{2n}x\), d’où \(J_{n+1}\le I_n\le J_n\).</p>
+<p><b>3.</b> \(\frac{J_{n+1}}{J_n}=\frac{2n+1}{2n+2}\to 1\), donc \(I_n\sim J_n\). Or \(I_nJ_n=\frac{\pi}{2(2n+1)}\) :</p>
+<p>\(\displaystyle I_n^2\sim\frac{\pi}{4n}\quad\text{donc}\quad I_n\sim\frac{1}{2}\sqrt{\frac{\pi}{n}}\)</p>
+<p><b>4.</b> On pose \(x=a(1-t)\) : \(x\left(2-\frac{x}{a}\right)=a(1-t^2)\).</p>
+<p>\(\displaystyle K_n(a)=a^{n+1}I_n=a^{n+1}\,\frac{2^{2n}(n!)^2}{(2n+1)!}\)</p>
+</section>
+<section class="box"><h2>Énoncé 3, A</h2>
+<p>On pose \(u=x+1\) : \(I=\int_1^2\frac{u+2}{u^7(u^2+1)}\,du\). On utilise \(\frac{1}{1+u^2}=1-u^2+u^4-u^6+\frac{u^8}{1+u^2}\) :</p>
+<p>\(\displaystyle\frac{2}{u^7}+\frac{1}{u^6}-\frac{2}{u^5}-\frac{1}{u^4}+\frac{2}{u^3}+\frac{1}{u^2}-\frac{2}{u}+\frac{2u-1}{1+u^2}\)</p>
+<p>On intègre chaque terme de \(1\) à \(2\) :</p>
+<p>\(\displaystyle I=\frac{971}{960}-2\ln 2+\ln\frac{5}{2}-\arctan 2+\frac{\pi}{4}\approx 0{,}2197\)</p>
+</section>
+<section class="box"><h2>Énoncé 3, B</h2>
+<p>\(x^2+px+q=(x-\alpha)(x-\beta)\), avec \(\alpha\neq\beta\). Les primitives sont rationnelles si la décomposition n’a <b>aucun terme</b> en \(\frac{1}{x-\alpha}\) ni en \(\frac{1}{x-\beta}\).</p>
+<p>Avec \(N(x)=x^2+ax+b\), le coefficient de \(\frac{1}{x-\alpha}\) est la dérivée de \(\frac{N(x)}{(x-\beta)^2}\) en \(\alpha\). Il est nul si \(N'(\alpha)(\alpha-\beta)=2N(\alpha)\) :</p>
+<p>\(2\alpha\beta+a(\alpha+\beta)+2b=0\)</p>
+<p>La condition est symétrique en \(\alpha\) et \(\beta\). Avec \(\alpha+\beta=-p\) et \(\alpha\beta=q\) :</p>
+<p>\(\displaystyle ap=2(b+q)\quad\text{avec}\quad p^2&gt;4q\)</p>
+<p>Exemple : \(a=0\) et \(b=-q\) donnent la primitive \(\frac{-x}{x^2+px+q}\). Si \(\alpha=\beta\), les primitives sont toujours rationnelles.</p>
+</section>
+<section class="box"><h2>Énoncé 3, C</h2>
+<p>\(A\) est l’inverse de \(\begin{pmatrix}2&amp;3\\0&amp;1\end{pmatrix}\) :</p>
+<p>\(\displaystyle A=\begin{pmatrix}\frac{1}{2}&amp;-\frac{3}{2}\\0&amp;1\end{pmatrix}\)</p>
+<p>Donc \(z-y=\frac{1}{2}\), \(x+y=3\) et \(z-2x=1\). On remplace : \(z=1+2x\), \(y=\frac{1}{2}+2x\), puis \(3x=\frac{5}{2}\).</p>
+<p>\(x=\frac{5}{6}\), \(y=\frac{13}{6}\), \(z=\frac{8}{3}\)</p>
+</section>
+<section class="box"><h2>Énoncé 3, D</h2>
+<p>\(L_3+2L_2\) : \(3ax+(a^2-4)z=4a^2-1\). \(aL_1+L_2\) : \(2ax+(a-2)z=2a^2+a\).</p>
+<p>On élimine \(x\) : \((a-2)(2a+1)\,z=(a-2)(2a+1)\).</p>
+<div class="tbl"><table>
+<tr><th>Cas</th><th>Solutions</th></tr>
+<tr><td>\(a\neq 0\), \(a\neq 2\), \(a\neq-\frac{1}{2}\)</td><td>\(x=\frac{a^2+1}{a}\), \(y=\frac{a^2-1}{a}\), \(z=1\)</td></tr>
+<tr><td>\(a=0\)</td><td>aucune : la 3e équation donne \(0=-1\)</td></tr>
+<tr><td>\(a=2\)</td><td>\(x=\frac{5}{2}\), \(y=\frac{5}{2}-z\), \(z\) quelconque</td></tr>
+<tr><td>\(a=-\frac{1}{2}\)</td><td>\(x=-\frac{5}{2}z\), \(y=\frac{3}{2}z\), \(z\) quelconque</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Problème : les vagues</h2>
+<p><b>I.1</b> \(x(t)=-\frac{U}{\omega}\cos(\omega t)+x_0\), où \(x_0\) est une constante.</p>
+<p><b>I.2</b> \(z(t)=\frac{2\pi HU}{\lambda\omega}\sin(\omega t)+c\). La moyenne du sinus sur une période est nulle, donc \(c=0\). Avec \(\omega=\frac{2\pi}{T}\) :</p>
+<p>\(\displaystyle z(t)=\frac{HUT}{\lambda}\sin(\omega t)\)</p>
+<p><b>I.3</b> La moyenne de \(\sin^2\) sur une période vaut \(\frac{1}{2}\) : \(\bar{E}_{cin}=\frac{1}{2}\rho U^2\times\frac{1}{2}=\frac{\rho U^2}{4}\).</p>
+<p><b>II.</b> \(u^2=U_1^2\sin^2(\omega t)+U_2^2\sin^2(4\omega t)+2U_1U_2\sin(\omega t)\sin(4\omega t)\).</p>
+<p>Le dernier terme vaut \(U_1U_2[\cos(3\omega t)-\cos(5\omega t)]\) : sa moyenne sur \(T\) est nulle.</p>
+<p>\(\displaystyle\bar{E}_{cin}=\frac{\rho U_1^2}{4}+\frac{\rho U_2^2}{4}\)</p>
+<p>C’est bien la <b>somme</b> des deux énergies moyennes.</p>
+</section>
+<section class="box meth"><h2>Le niveau de ce sujet</h2>
+<p>Cette épreuve ouvre l’entrée en <b>cycle ingénieur</b> : elle porte sur les <b>deux premières années</b> d’études supérieures, pas sur le programme de terminale.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESP, cycle ingénieur 2012 — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>ESP, cycle ingénieur 2012 — Mathématiques</h1><p>Corrigé rédigé, non officiel · ESP Dakar</p></header>
+<main>
+<a class="back" href="../">← ESP Dakar</a> <a class="back" href="../sujets/2012_maths.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Énoncé 1</h2>
+<p><b>1)</b> Les termes en \(X^7\) s’annulent, et le terme suivant est \(7X^6\) : \(P\) est de degré <b>6</b>.</p>
+<p><b>2)</b> \(P(0)=1-0-1=0\) et \(P(-1)=0+1-1=0\). \(P'(X)=7(X+1)^6-7X^6\) : \(P'(0)=7\) et \(P'(-1)=-7\). Les deux racines sont <b>simples</b>.</p>
+<p><b>3)</b> \(1+j+j^2=0\) et \(j^3=1\). \((j+1)^7=(-j^2)^7=-j^{14}=-j^2\) et \(j^7=j\) :</p>
+<p>\(P(j)=-j^2-j-1=0\), donc \(X-j\) divise \(P\).</p>
+<p><b>4)</b> \(P'(j)=7(j^{12}-j^6)=7(1-1)=0\) : \(j\) est racine <b>double</b>. \(P\) est réel, donc \(\bar{j}\) aussi. Avec \(0\) et \(-1\), on a les six racines :</p>
+<p>\(P(X)=7X(X+1)(X-j)^2(X-\bar{j})^2\) dans \(\mathbb{C}[X]\)</p>
+<p>\(P(X)=7X(X+1)(X^2+X+1)^2\) dans \(\mathbb{R}[X]\)</p>
+<p><b>5)</b> Avec \(s=X^2+X\) : \(\frac{1}{s(s+1)^2}=\frac{1}{s}-\frac{1}{s+1}-\frac{1}{(s+1)^2}\) et \(\frac{1}{s}=\frac{1}{X}-\frac{1}{X+1}\).</p>
+<p>\(\displaystyle R(X)=\frac{1}{X}-\frac{1}{X+1}-\frac{1}{X^2+X+1}-\frac{1}{(X^2+X+1)^2}\)</p>
+</section>
+<section class="box"><h2>Énoncé 2, A</h2>
+<p>\(L_3-L_2\) : \((2a-1)(y+2z)=1\). \(L_1\) : \(2ax+(2a+1)(y+az)=-3a^2\).</p>
+<p><b>Si \(a\neq\frac{1}{2}\)</b> : \(y+2z=\frac{1}{2a-1}\) et \(x=1-a(y+2z)=\frac{a-1}{2a-1}\).</p>
+<p><b>Si de plus \(a\neq-\frac{1}{2}\)</b> : \(y+az=\frac{-a(3a-2)}{2a-1}\). Par différence, \((a-2)z=-\frac{3a^2-2a+1}{2a-1}\).</p>
+<div class="tbl"><table>
+<tr><th>Cas</th><th>Solutions</th></tr>
+<tr><td>\(a\neq\pm\frac{1}{2}\), \(a\neq 2\)</td><td>\(x=\frac{a-1}{2a-1}\), \(y=\frac{3a}{a-2}\), \(z=-\frac{3a^2-2a+1}{(a-2)(2a-1)}\)</td></tr>
+<tr><td>\(a=\frac{1}{2}\)</td><td>aucune (\(0=1\))</td></tr>
+<tr><td>\(a=2\)</td><td>aucune (\(0=-3\))</td></tr>
+<tr><td>\(a=-\frac{1}{2}\)</td><td>\(x=\frac{3}{4}\), \(y=-\frac{1}{2}-2z\), \(z\) quelconque</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Énoncé 2, B</h2>
+<p><b>1.</b> On pose \(u=e^x\), puis on intègre par parties :</p>
+<p>\(\displaystyle I_1=18\int_1^2u^2\ln(1+u)\,du=\Big[6u^3\ln(1+u)\Big]_1^2-6\int_1^2\frac{u^3}{1+u}\,du\)</p>
+<p>\(\frac{u^3}{1+u}=u^2-u+1-\frac{1}{1+u}\) a pour intégrale \(\frac{11}{6}-\ln\frac{3}{2}\). Donc :</p>
+<p>\(I_1=48\ln 3-6\ln 2-11+6\ln\frac{3}{2}=54\ln 3-12\ln 2-11\approx 40{,}01\)</p>
+<p><b>2.</b> \(\frac{5t^2}{(1+t)(4+t^2)}=\frac{1}{1+t}+\frac{4t-4}{4+t^2}\)</p>
+<p>\(\displaystyle I_2=\ln 3+\Big[2\ln(4+t^2)-2\arctan\frac{t}{2}\Big]_0^2=\ln 3+2\ln 2-\frac{\pi}{2}\approx 0{,}914\)</p>
+</section>
+<section class="box"><h2>Énoncé 3</h2>
+<p><b>1)</b> Par récurrence. Les formules sont vraies pour \(n=1\). Si elles sont vraies au rang \(n\) :</p>
+<p>\(\frac{n(n+1)}{2}+(n+1)=\frac{(n+1)(n+2)}{2}\)</p>
+<p>\(\frac{n(n+1)(2n+1)}{6}+(n+1)^2=\frac{(n+1)(2n^2+7n+6)}{6}=\frac{(n+1)(n+2)(2n+3)}{6}\)</p>
+<p>Ce sont les formules au rang \(n+1\).</p>
+<p><b>2)</b> Les termes sont \(j(n-m+j)\), pour \(j\) de \(1\) à \(m\) :</p>
+<p>\(\displaystyle(n-m)\frac{m(m+1)}{2}+\frac{m(m+1)(2m+1)}{6}=\frac{m(m+1)(3n-m+1)}{6}\)</p>
+<p><b>3)</b> Pour \(m=7\) et \(n=10\) : \(\frac{7\times 8\times 24}{6}=\mathbf{224}\).</p>
+<p>Vérification : \(70+54+40+28+18+10+4=224\).</p>
+</section>
+<section class="box"><h2>Problème</h2>
+<p><b>i.</b> Par parties :</p>
+<p>\(\displaystyle I_2=\left[(x-t)\frac{e^{at}}{a}\right]_0^x+\frac{1}{a}\int_0^xe^{at}dt=-\frac{x}{a}+\frac{e^{ax}-1}{a^2}\)</p>
+<p>Donc \(e^{ax}=1+ax+a^2I_2\) : \(\alpha_0=1\), \(\alpha_1=a\), \(\alpha_2=a^2\).</p>
+<p><b>ii.</b> Par parties, \(I_3=-\frac{x^2}{a}+\frac{2}{a}I_2\), donc \(I_2=\frac{a}{2}I_3+\frac{x^2}{2}\) :</p>
+<p>\(\displaystyle e^{ax}=1+ax+\frac{a^2}{2}x^2+\frac{a^3}{2}I_3\)</p>
+<p>\(\beta_0=1\), \(\beta_1=a\), \(\beta_2=\frac{a^2}{2}\), \(\beta_3=\frac{a^3}{2}\).</p>
+<p><b>iii.</b> Si \(f\) est de classe \(C^2\) :</p>
+<p>\(\displaystyle I_2=\Big[(x-t)f'(t)\Big]_0^x+\int_0^xf'(t)\,dt=-xf'(0)+f(x)-f(0)\)</p>
+<p>Donc \(f(x)=f(0)+f'(0)\,x+I_2\) : \(\gamma_0=f(0)\), \(\gamma_1=f'(0)\), \(\gamma_2=1\). C’est la <b>formule de Taylor avec reste intégral</b>.</p>
+</section>
+<section class="box meth"><h2>Le niveau de ce sujet</h2>
+<p>Cette épreuve ouvre l’entrée en <b>cycle ingénieur</b> : elle porte sur les <b>deux premières années</b> d’études supérieures, pas sur le programme de terminale.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

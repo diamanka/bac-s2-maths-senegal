@@ -1,0 +1,48 @@
+# ESP, cycle ingénieur 2012 — Mathématiques | 📐
+= Énoncé 1
+**1)** Les termes en $X^7$ s’annulent, et le terme suivant est $7X^6$ : $P$ est de degré **6**.
+**2)** $P(0)=1-0-1=0$ et $P(-1)=0+1-1=0$. $P'(X)=7(X+1)^6-7X^6$ : $P'(0)=7$ et $P'(-1)=-7$. Les deux racines sont **simples**.
+**3)** $1+j+j^2=0$ et $j^3=1$. $(j+1)^7=(-j^2)^7=-j^{14}=-j^2$ et $j^7=j$ :
+$P(j)=-j^2-j-1=0$, donc $X-j$ divise $P$.
+**4)** $P'(j)=7(j^{12}-j^6)=7(1-1)=0$ : $j$ est racine **double**. $P$ est réel, donc $\bar{j}$ aussi. Avec $0$ et $-1$, on a les six racines :
+$P(X)=7X(X+1)(X-j)^2(X-\bar{j})^2$ dans $\mathbb{C}[X]$
+$P(X)=7X(X+1)(X^2+X+1)^2$ dans $\mathbb{R}[X]$
+**5)** Avec $s=X^2+X$ : $\frac{1}{s(s+1)^2}=\frac{1}{s}-\frac{1}{s+1}-\frac{1}{(s+1)^2}$ et $\frac{1}{s}=\frac{1}{X}-\frac{1}{X+1}$.
+$\displaystyle R(X)=\frac{1}{X}-\frac{1}{X+1}-\frac{1}{X^2+X+1}-\frac{1}{(X^2+X+1)^2}$
+= Énoncé 2, A
+$L_3-L_2$ : $(2a-1)(y+2z)=1$. $L_1$ : $2ax+(2a+1)(y+az)=-3a^2$.
+**Si $a\neq\frac{1}{2}$** : $y+2z=\frac{1}{2a-1}$ et $x=1-a(y+2z)=\frac{a-1}{2a-1}$.
+**Si de plus $a\neq-\frac{1}{2}$** : $y+az=\frac{-a(3a-2)}{2a-1}$. Par différence, $(a-2)z=-\frac{3a^2-2a+1}{2a-1}$.
+|Cas|Solutions|
+|$a\neq\pm\frac{1}{2}$, $a\neq 2$|$x=\frac{a-1}{2a-1}$, $y=\frac{3a}{a-2}$, $z=-\frac{3a^2-2a+1}{(a-2)(2a-1)}$|
+|$a=\frac{1}{2}$|aucune ($0=1$)|
+|$a=2$|aucune ($0=-3$)|
+|$a=-\frac{1}{2}$|$x=\frac{3}{4}$, $y=-\frac{1}{2}-2z$, $z$ quelconque|
+= Énoncé 2, B
+**1.** On pose $u=e^x$, puis on intègre par parties :
+$\displaystyle I_1=18\int_1^2u^2\ln(1+u)\,du=\Big[6u^3\ln(1+u)\Big]_1^2-6\int_1^2\frac{u^3}{1+u}\,du$
+$\frac{u^3}{1+u}=u^2-u+1-\frac{1}{1+u}$ a pour intégrale $\frac{11}{6}-\ln\frac{3}{2}$. Donc :
+$I_1=48\ln 3-6\ln 2-11+6\ln\frac{3}{2}=54\ln 3-12\ln 2-11\approx 40,01$
+**2.** $\frac{5t^2}{(1+t)(4+t^2)}=\frac{1}{1+t}+\frac{4t-4}{4+t^2}$
+$\displaystyle I_2=\ln 3+\Big[2\ln(4+t^2)-2\arctan\frac{t}{2}\Big]_0^2=\ln 3+2\ln 2-\frac{\pi}{2}\approx 0,914$
+= Énoncé 3
+**1)** Par récurrence. Les formules sont vraies pour $n=1$. Si elles sont vraies au rang $n$ :
+$\frac{n(n+1)}{2}+(n+1)=\frac{(n+1)(n+2)}{2}$
+$\frac{n(n+1)(2n+1)}{6}+(n+1)^2=\frac{(n+1)(2n^2+7n+6)}{6}=\frac{(n+1)(n+2)(2n+3)}{6}$
+Ce sont les formules au rang $n+1$.
+**2)** Les termes sont $j(n-m+j)$, pour $j$ de $1$ à $m$ :
+$\displaystyle(n-m)\frac{m(m+1)}{2}+\frac{m(m+1)(2m+1)}{6}=\frac{m(m+1)(3n-m+1)}{6}$
+**3)** Pour $m=7$ et $n=10$ : $\frac{7\times 8\times 24}{6}=\mathbf{224}$.
+Vérification : $70+54+40+28+18+10+4=224$.
+= Problème
+**i.** Par parties :
+$\displaystyle I_2=\left[(x-t)\frac{e^{at}}{a}\right]_0^x+\frac{1}{a}\int_0^xe^{at}dt=-\frac{x}{a}+\frac{e^{ax}-1}{a^2}$
+Donc $e^{ax}=1+ax+a^2I_2$ : $\alpha_0=1$, $\alpha_1=a$, $\alpha_2=a^2$.
+**ii.** Par parties, $I_3=-\frac{x^2}{a}+\frac{2}{a}I_2$, donc $I_2=\frac{a}{2}I_3+\frac{x^2}{2}$ :
+$\displaystyle e^{ax}=1+ax+\frac{a^2}{2}x^2+\frac{a^3}{2}I_3$
+$\beta_0=1$, $\beta_1=a$, $\beta_2=\frac{a^2}{2}$, $\beta_3=\frac{a^3}{2}$.
+**iii.** Si $f$ est de classe $C^2$ :
+$\displaystyle I_2=\Big[(x-t)f'(t)\Big]_0^x+\int_0^xf'(t)\,dt=-xf'(0)+f(x)-f(0)$
+Donc $f(x)=f(0)+f'(0)\,x+I_2$ : $\gamma_0=f(0)$, $\gamma_1=f'(0)$, $\gamma_2=1$. C’est la **formule de Taylor avec reste intégral**.
+=meth Le niveau de ce sujet
+Cette épreuve ouvre l’entrée en **cycle ingénieur** : elle porte sur les **deux premières années** d’études supérieures, pas sur le programme de terminale.
