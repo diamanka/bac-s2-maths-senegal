@@ -435,6 +435,41 @@ for _s, _a, _g_, _c, _f, _x, _u in [
     _ajout(_s, _a, _g_, _c + "Transcription · " + GR[_g_], "Sujet", _f + "_transcrit.pdf", N_ALLO + _x, _ALLO + _u)
 
 
+# Lot du 25/12/2026 : recueil de M. A. K. Diop (Thiès), blog de M. Diop (Linguère), BFEM 2020 tamponné, liste de compositions.
+_THI = "https://fr.scribd.com/doc/50152334/Quelques-epreuves-du-BFEM-de-2000-a-2010"
+N_THI = "Énoncé ressaisi d’après un recueil d’épreuves de M. A. K. Diop, professeur au CEM de FAHU (Thiès). En-tête officiel non vérifié. Transcription non officielle."
+N_BLG = "Énoncé ressaisi d’après le blog d’un professeur d’anglais du lycée Alboury Ndiaye (Linguère). En-tête officiel non vérifié. Le texte à lire est résumé. Transcription non officielle."
+_BLG = "http://mrdiop.blogspot.com/2009/"
+for _a, _u in (("2000", "06/epreuve-bfem-2000.html"), ("2003", "05/epreuve-et-corrige-du-bfem-2003.html"), ("2004", "05/epreuve-du-bfem-2004.html"), ("2008", "06/epreuve-bfem-2008.html")):
+    _ajout("anglais", _a, "x", "Transcription · groupe non précisé", "Sujet", f"{_a}_transcrit.pdf", N_BLG, _BLG + _u)
+_ajout("anglais", "2020", "1", "Transcription", "Sujet", "2020_transcrit.pdf", N_VU + " Le texte à lire est résumé.", _SC + "831391613/Anglais-BFEM-2020")
+for _a in "2002 2003 2004 2005".split():
+    _ajout("histoire-geographie", _a, "x", "Transcription · groupe non précisé", "Sujet", f"{_a}_transcrit.pdf",
+           N_THI + " Les extraits de documents sont résumés." + (" Le commentaire d’histoire manque dans le recueil." if _a == "2005" else ""), _THI)
+for _a in "2001 2002 2003 2004 2007".split():
+    _ajout("francais", _a, "x", "Texte suivi · Transcription", "Sujet", f"{_a}_tsq_transcrit.pdf", N_THI + " Le texte d’auteur est résumé.", _THI)
+for _a in "2000 2001 2003 2004".split():
+    _ajout("francais", _a, "x", "Composition · Transcription", "Sujet", f"{_a}_composition_transcrit.pdf", N_THI, _THI)
+for _a in "1992 1993".split():
+    _ajout("francais", _a, "x", "Composition · Transcription · un seul sujet", "Sujet", f"{_a}_composition_transcrit.pdf",
+           "Énoncé ressaisi d’après une liste de sujets de composition consultable sur Scribd. En-tête officiel non vérifié. Transcription non officielle.", _SC + "786500867/BFEM-sujets-de-DISSERTATIONS")
+for _a in "2000 2001 2003 2004 2007 2008 2020".split():
+    _ajout("francais", _a, "x", "Dictée · Références du texte", "Références", "2000_2020_dictees_references.pdf",
+           "Titre, auteur et livre des dictées de 2000 à 2008 et de 2020. Le texte n’est pas repris, car il est protégé par le droit d’auteur.", _THI if _a != "2020" else _S20)
+for _s, _c, _f, _x in (
+    ("histoire-geographie", "Transcription", "2020_transcrit.pdf", " Les extraits sont résumés. La partie géographie manque dans la copie lue."),
+    ("education-civique", "Transcription", "2020_transcrit.pdf", " Le document du commentaire est résumé."),
+    ("education-civique", "Option franco-arabe · Transcription", "2020_franco_arabe_transcrit.pdf", " Épreuve facultative de l’option franco-arabe."),
+    ("francais", "Texte suivi · Transcription", "2020_tsq_transcrit.pdf", " Le texte d’auteur est résumé."),
+    ("espagnol", "Transcription", "2020_transcrit.pdf", " Le texte à lire est résumé."),
+    ("arabe", "LV2 · Transcription", "2020_transcrit.pdf", " Voyelles à vérifier sur la copie en cas de doute."),
+    ("arabe", "Franco-arabe · Composition", "2020_franco_arabe_composition.pdf", " Voyelles à vérifier sur la copie en cas de doute."),
+    ("arabe", "Franco-arabe · Éducation religieuse", "2020_franco_arabe_religion.pdf", " Voyelles et verset à vérifier."),
+    ("anglais", "Épreuve facultative · Transcription", "2020_facultatif_transcrit.pdf", " La page 3 (rédaction) manque dans la copie lue."),
+):
+    _ajout(_s, "2020", "1", _c, "Sujet", _f, N_VU + _x, _S20)
+
+
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "4aa3ff", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
     ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "8d7df0", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),
@@ -642,8 +677,8 @@ LIENS_EXTERNES = [
      "Téléchargement réservé aux comptes Scribd."),
     ("https://www.niangprogrammeur.com/epreuves/examen/bfem", "BFEM 2014 à 2026, presque toutes les matières (niangprogrammeur.com)",
      "Sujets annoncés gratuits, mais le téléchargement demande un compte. À récupérer en priorité : 2026, 2024, 2023, 2022 et 2014."),
-    ("https://fr.scribd.com/document/948937788/BFEM-2020-TOUTES-LES-MATIERES-Scannes-779717304", "BFEM 2020, matières restantes (Scribd)",
-     "Mathématiques, SVT, physique-chimie et composition française sont déjà sur le site. Restent la dictée, les questions de texte, l’histoire-géographie, l’éducation civique et les langues : copies visibles, téléchargement réservé aux comptes Scribd."),
+    ("https://fr.scribd.com/document/948937788/BFEM-2020-TOUTES-LES-MATIERES-Scannes-779717304", "BFEM 2020, pages manquantes (Scribd)",
+     "Toutes les épreuves lisibles de ce recueil sont déjà sur le site. Il manque la page de géographie et la page 3 de l’anglais facultatif : à retrouver ailleurs."),
     ("https://sujetcorrige.com/sujets-bfem-senegal?start=50", "Sujets BFEM Sénégal, page 2 (sujetcorrige.com)",
      "Liste de sujets 2018 et 2019 (anglais, mathématiques, SVT, PC, composition, orthographe). Téléchargements protégés par un contrôle Cloudflare : rien n’a été récupéré."),
     ("https://epreuvesetcorriges.com/categories/senegal/examens/bfem", "Catégorie BFEM (epreuvesetcorriges.com)",

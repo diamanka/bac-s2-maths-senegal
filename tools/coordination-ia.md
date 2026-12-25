@@ -2729,7 +2729,13 @@ Terminale, vérifié cette nuit : maths L 2012 (12 G 22 A 01) relu sur https://f
 - Même archive, à exploiter ensuite : Concours général 2004 à 2017 (`terminales.examen.sn/tele/cg/`), CFEE et entrée en sixième 1992 à 2012 (`cm2.examen.sn`).
 
 ### Huitième vague (25/12/2026, Claude) : CFEE et entrée en sixième
-- Nouvelle page `concours/cfee/`  : 76 sujets, 1992 à 2012 (calcul, questions de cours, rédaction, dictée). Source : archive publique de `cm2.examen.sn`, mise en page RESAFAD. Calcul 1994 écarté : identique à 1993. À valider par Ousmane (niveau primaire, hors collège et lycée).
+- Nouvelle page `concours/cfee/`  : 76 sujets, 1992 à 2012 (calcul, questions de cours, rédaction, dictée). Source : archive publique de `cm2.examen.sn`, mise en page RESAFAD. Calcul 1994 écarté : identique à 1993. Onglet gardé, validé par Ousmane le 25/12/2026.
+
+### Neuvième vague (25/12/2026, Claude) : BFEM 1992 à 2008 et 2020
+- Anglais 2000, 2003, 2004, 2008 (blog mrdiop.blogspot.com) et 2020 ; histoire-géographie 2002 à 2005 et 2020 ; texte suivi 2001 à 2004, 2007 et 2020 ; composition 1992, 1993, 2000, 2001, 2003, 2004 ; éducation civique, espagnol, arabe, franco-arabe et anglais facultatif 2020 ; références des dictées. Sources : Scribd 50152334 (recueil de M. A. K. Diop, police codée : caractères décalés de U+F0000), 948937788 (BFEM 2020 tamponné), 831391613, 786500867.
+- Scribd 605564368 (218 pages) : copie du fonds RESAFAD, rien de nouveau.
+- Manquent encore au BFEM : anglais 2005 à 2007 ; histoire-géographie 2007, 2013 et géographie 2020 ; éducation civique 2005 à 2009, 2011, 2022, 2023, 2026 ; composition 2009 ; texte des dictées 2011, 2013, 2019, 2022 à 2026.
+- Le blog donne aussi des corrigés d’anglais 2003, 2010 et 2011 (tiers, non officiels) : non repris.
 
 ### Liens vers terminales.examen.sn retirés des pages élèves (25/12/2026, Claude)
 - Le site est en partie piraté (page de paris). Les 25 PDF encore appelés depuis nos pages pointent maintenant vers nos copies, comparées à l’octet près. Trois copies ajoutées : corrigé anglais LV1 2017 2e groupe, arabe LV1 2017 original, SVT S1 2010 remplacement.
