@@ -1,0 +1,58 @@
+# FASTEF 2024 — Physique, niveau licence | 🔭
+= Exercice 1 : questionnaire
+|N°|Réponse|Raison courte|
+|1.1|**c**|un photon est un quantum d’énergie électromagnétique|
+|1.2|**b**|longueur d’onde plus courte, fréquence plus élevée|
+|1.3|**b**|l’énergie h × ν ne dépend que de la fréquence|
+|1.4|**c**|plus de lumière, donc plus de photons|
+|1.5|**a, c et d**|même couleur : seul le nombre change|
+|1.6|**c et d**|voir ci-dessous|
+|1.7|**a**|voir ci-dessous|
+|1.8|**aucune, telles qu’écrites**|voir ci-dessous|
+**1.6.** Les deux postulats de la relativité restreinte sont : les lois de la physique sont les mêmes dans tous les référentiels galiléens (il n’y a pas de mouvement absolu) ; la vitesse de la lumière dans le vide est la même pour tous.
+**1.7.** Un électron est arraché avec de l’énergie cinétique si $h\nu>W$. Si $h\nu=W$ (réponse c), on est juste au seuil : l’électron sort sans vitesse.
+=piege Le cuivre et la lumière visible
+Le seuil du cuivre est $\lambda_0=\frac{hc}{W}=\frac{1240}{4,4} \approx 282$ nm : c’est de l’ultraviolet. Les photons visibles ont au plus environ 3,1 eV. En réalité, la lumière visible n’arrache donc aucun électron au cuivre.
+= Exercice 1, question 1.8 : la lentille
+Relation de conjugaison avec $\overline{OA}=-10$ cm et $f'=+15$ cm :
+$\frac{1}{\overline{OA'}}=\frac{1}{f'}+\frac{1}{\overline{OA}}=\frac{1}{15}-\frac{1}{10}=-\frac{1}{30}$, donc $\overline{OA'}=-30$ cm.
+Grandissement : $\gamma=\frac{\overline{OA'}}{\overline{OA}}=\frac{-30}{-10}=+3$.
+L’image est **virtuelle, droite, trois fois plus grande et à 30 cm devant la lentille**, du même côté que l’objet : c’est l’effet de loupe.
+Aucune réponse ne dit exactement cela. La réponse d est la plus proche (−30 cm et +3), mais elle écrit « derrière » au lieu de « devant ». Sur la copie, donnez le calcul et signalez-le.
+= Exercice 2 : masse et ressort
+**2.1.** Un point libre a 3 coordonnées. Ici, il reste sur le plan ($z$ constant) et sur une droite ($y$ constant) : il y a deux liaisons, donc $3-2=1$ **degré de liberté**. On choisit $x$, l’allongement du ressort.
+**2.2.** Schéma :
+svg:<svg viewBox="0 0 420 200" role="img" font-family="sans-serif" font-size="14" fill="currentColor" aria-label="Masse M reliée à un support fixe par un ressort, avec le poids, la réaction et la force de rappel"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M30 60V140H400M30 115H55l8-12 12 24 12-24 12 24 12-24 12 24 12-24 8 12H190"/><rect x="190" y="90" width="60" height="50"/></g><g fill="none" stroke="#c0392b" stroke-width="3"><path d="M220 115V185M220 185l-5-9M220 185l5-9M220 115V30M220 30l-5 9M220 30l5 9M220 115H130M130 115l9-5M130 115l9 5"/></g><g fill="#c0392b"><text x="228" y="184">P (poids)</text><text x="228" y="40">R (réaction du plan)</text><text x="78" y="86">F = −k x</text></g><text x="258" y="112">M</text><path d="M290 160H390M390 160l-9-5M390 160l-9 5" fill="none" stroke="currentColor" stroke-width="2"/><text x="384" y="180">x</text></svg>
+- **Force de rappel** $\vec{F}=-kx\,\vec{i}$ : elle dérive du potentiel $\frac{1}{2}kx^2$.
+- **Poids** : il dérive aussi d’un potentiel, $Mgz$, qui est constant ici. Il est perpendiculaire au mouvement : il ne travaille pas.
+- **Réaction du plan** : sans frottement, elle est perpendiculaire au plan. Elle ne travaille pas.
+**2.3.** $E_c=\frac{1}{2}M\dot{x}^2$ et $E_p=\frac{1}{2}kx^2$ (le poids donne une constante, prise nulle).
+Lagrangien : $L=E_c-E_p=\frac{1}{2}M\dot{x}^2-\frac{1}{2}kx^2$.
+$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot{x}}\right)-\frac{\partial L}{\partial x}=0$ avec $\frac{\partial L}{\partial\dot{x}}=M\dot{x}$ et $\frac{\partial L}{\partial x}=-kx$ :
+$\displaystyle M\ddot{x}+kx=0$
+C’est un oscillateur harmonique de pulsation $\omega_0=\sqrt{\frac{k}{M}}$.
+**2.4.** $\vec{P}+\vec{R}+\vec{F}=M\vec{a}$. En projection sur l’axe des $x$ : $-kx=M\ddot{x}$, donc $M\ddot{x}+kx=0$. On retrouve la même équation.
+= Exercice 3 : l’électrolyseur
+**3.1.** Symboles (un multimètre se dessine comme un voltmètre ou un ampèremètre, selon son emploi ; les fils sont des traits) :
+svg:<svg viewBox="0 0 420 420" role="img" font-family="sans-serif" font-size="14" fill="currentColor" aria-label="Symboles normalisés des dipôles de la liste"><g transform="translate(10 8)"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 28H50a10 10 0 0 1 20 0a10 10 0 0 1 20 0a10 10 0 0 1 20 0a10 10 0 0 1 20 0H170"/><path d="M58 46L126 6M126 6l-9 2M126 6l-3 9"/></g><text x="95" y="66" text-anchor="middle" font-size="13">Bobine à inductance variable</text></g><g transform="translate(215 8)"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 28H60M130 28H170"/><rect x="60" y="18" width="70" height="20"/></g><text x="95" y="66" text-anchor="middle" font-size="13">Résistor</text></g><g transform="translate(10 90)"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 28H60M130 28H170"/><rect x="60" y="18" width="70" height="20"/><path d="M68 48L124 6M124 6l-9 2M124 6l-3 9"/></g><text x="95" y="66" text-anchor="middle" font-size="13">Rhéostat</text></g><g transform="translate(215 90)"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 28H170"/><circle cx="95" cy="28" r="17"/></g><text x="66" y="16">+</text><text x="118" y="16">−</text><text x="95" y="66" text-anchor="middle" font-size="13">Générateur de tension continue</text></g><g transform="translate(10 172)"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 28H170"/><circle cx="95" cy="28" r="17"/><path d="M72 50L120 5M120 5l-9 2M120 5l-3 9"/></g><text x="58" y="20">+</text><text x="128" y="20">−</text><text x="95" y="66" text-anchor="middle" font-size="13">Générateur de tension variable</text></g><g transform="translate(215 172)"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 28H85M105 28H170M85 14V42M105 14V42M70 8V48H120V8"/></g><text x="95" y="66" text-anchor="middle" font-size="13">Électrolyseur</text></g><g transform="translate(10 254)"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 28H79M111 28H170M84 17L106 39M106 17L84 39"/><circle cx="95" cy="28" r="16"/></g><text x="95" y="66" text-anchor="middle" font-size="13">Lampe (témoin, L₁, L₂)</text></g><g transform="translate(215 254)"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 28H79M111 28H170"/><circle cx="95" cy="28" r="16"/></g><text x="95" y="33" text-anchor="middle" font-weight="700">V</text><text x="95" y="66" text-anchor="middle" font-size="13">Voltmètre</text></g><g transform="translate(10 336)"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 28H79M111 28H170"/><circle cx="95" cy="28" r="16"/></g><text x="95" y="33" text-anchor="middle" font-weight="700">A</text><text x="95" y="66" text-anchor="middle" font-size="13">Ampèremètre</text></g><g transform="translate(215 336)"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 28H70L122 14M125 12H170M125 44H170"/><circle cx="70" cy="28" r="3"/><circle cx="125" cy="12" r="3"/><circle cx="125" cy="44" r="3"/></g><text x="95" y="66" text-anchor="middle" font-size="13">Interrupteur inverseur</text></g></svg>
+**3.2.** Matériel choisi :
+- l’électrolyseur ;
+- le générateur de tension variable (0 à 12 V), pour changer le point de mesure ;
+- deux multimètres : l’un en ampèremètre, l’autre en voltmètre ;
+- l’interrupteur et les fils de connexion.
+Un résistor en série peut protéger l’électrolyseur. La bobine et les lampes ne servent pas. Les générateurs de 15 V et 24 V ne sont pas réglables : il faudrait leur ajouter le rhéostat.
+**3.3.** L’ampèremètre est en série, le voltmètre aux bornes de l’électrolyseur :
+svg:<svg viewBox="0 0 420 280" role="img" font-family="sans-serif" font-size="14" fill="currentColor" aria-label="Montage : générateur variable, interrupteur, ampèremètre et électrolyseur en série, voltmètre aux bornes de l’électrolyseur"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M50 122V50H105M108 48L145 32M150 50H232M268 50H350V122M350 142V210H50V158M330 122H370M330 142H370M322 112V160H378V112"/><circle cx="50" cy="140" r="18"/><circle cx="106" cy="50" r="3"/><circle cx="148" cy="50" r="3"/><circle cx="250" cy="50" r="18"/><path d="M28 162L74 116M74 116l-10 2M74 116l-2 10"/><path d="M350 85H250V117M250 153V185H350"/><circle cx="250" cy="135" r="18"/></g><g fill="currentColor"><circle cx="350" cy="85" r="4"/><circle cx="350" cy="185" r="4"/></g><g text-anchor="middle" font-weight="700"><text x="250" y="55">A</text><text x="250" y="140">V</text></g><text x="28" y="122">+</text><text x="30" y="176">−</text><text x="128" y="74" text-anchor="middle">K</text><text x="80" y="146">0 à 12 V</text><text x="350" y="236" text-anchor="middle">électrolyseur</text></svg>
+**3.4.** C’est un récepteur : il transforme l’énergie électrique en **énergie chimique** (et une partie en chaleur). Le courant y force une réaction d’oxydoréduction qui ne se ferait pas seule.
+**3.5. Protocole**
+1. Réaliser le montage, interrupteur ouvert, générateur à 0 V, appareils sur le plus grand calibre en continu.
+2. Fermer l’interrupteur et choisir ensuite le calibre le mieux adapté.
+3. Augmenter la tension volt par volt. À chaque fois, attendre que les mesures soient stables, puis noter U et I.
+4. Resserrer les mesures près de la tension où le courant apparaît. Ne pas dépasser l’intensité maximale de l’appareil.
+5. Remettre à 0 V, ouvrir le circuit, puis tracer la courbe de U en fonction de I.
+**3.6.** Tant que U est trop faible, le courant est presque nul. Ensuite, la courbe est à peu près une droite qui ne passe pas par l’origine :
+svg:<svg viewBox="0 0 420 270" role="img" font-family="sans-serif" font-size="14" fill="currentColor" aria-label="Tension aux bornes de l’électrolyseur en fonction de l’intensité : montée jusqu’à E prime puis droite"><path d="M55 15V225H400" fill="none" stroke="currentColor" stroke-width="2"/><path d="M55 225C56 165 62 148 95 141L370 62" fill="none" stroke="#1f77b4" stroke-width="3"/><path d="M55 152.500L95 141" stroke="#d68910" stroke-width="2.500" stroke-dasharray="5 4"/><path d="M175 118H320V76" fill="none" stroke="#c0392b" stroke-width="2"/><g fill="#c0392b"><text x="247" y="137" text-anchor="middle">ΔI</text><text x="328" y="104">ΔU</text></g><text x="46" y="157" text-anchor="end">E′</text><text x="46" y="24" text-anchor="end">U</text><text x="398" y="246" text-anchor="end">I</text><text x="46" y="238" text-anchor="end">O</text></svg>
+cap: En bleu, la courbe mesurée ; en orange, la droite prolongée jusqu’à l’axe des tensions.
+**3.7.** Dans la partie droite, $U=E'+r'I$.
+- **Force contre-électromotrice** $E'$ : on prolonge la droite jusqu’à $I=0$ et on lit la tension, en volts.
+- **Résistance interne** $r'$ : c’est la pente, $r'=\frac{\Delta U}{\Delta I}$, en ohms, calculée avec deux points éloignés de la droite.
