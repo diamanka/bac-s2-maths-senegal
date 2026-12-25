@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2015, terminale G — Technique comptable – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2015, terminale G — Technique comptable</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2015_compt.pdf">Voir le sujet (PDF)</a>
+<section class="box meth"><h2>Le sujet</h2>
+<p>Quatre dossiers : seuil de rentabilité, coûts préétablis, vie d’une société anonyme (création, répartition, augmentation), créances douteuses et titres.</p>
+</section>
+<section class="box"><h2>Dossier 1, I — 1. Tableau différentiel</h2>
+<p>Prix HT : 8 850 ÷ 1,18 = 7 500 F. L’indice de sécurité donne \(\frac{CA-12}{CA}=0{,}2\), donc <b>CA = 15 000 000 F</b>, soit 2 000 produits.</p>
+<ul>
+<li>Taux de marge \(t\) : \(t\times(15-12)=1\), donc \(t=\frac13\). Marge : 5 000 000. <b>Charges fixes : 4 000 000.</b></li>
+<li>Coût variable : 10 000 000, dont ventes 6 % × 15 000 000 = 900 000. Coût d’achat des ventes : 9 100 000.</li>
+<li>Stock moyen : 9 100 000 ÷ 5 = 1 820 000 = (initial + ¾ initial) ÷ 2. <b>Stock initial 2 080 000, final 1 560 000.</b></li>
+<li>Achats : 1,04 A + 2 080 000 − 1 560 000 = 9 100 000. <b>A = 8 250 000</b>, frais 330 000.</li>
+</ul>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>Montant</th><th>%</th></tr>
+<tr><td>Chiffre d’affaires (CA)</td><td>15 000 000</td><td>100</td></tr>
+<tr><td>Achats</td><td>8 250 000</td><td></td></tr>
+<tr><td>+ frais variables d’achat</td><td>330 000</td><td></td></tr>
+<tr><td>+ stock initial − stock final</td><td>520 000</td><td></td></tr>
+<tr><td>CAMV</td><td>9 100 000</td><td>60,67</td></tr>
+<tr><td>CVD</td><td>900 000</td><td>6</td></tr>
+<tr><td><b>CVG</b></td><td><b>10 000 000</b></td><td><b>66,67</b></td></tr>
+<tr><td><b>MCVG</b></td><td><b>5 000 000</b></td><td><b>33,33</b></td></tr>
+<tr><td>CF</td><td>4 000 000</td><td></td></tr>
+<tr><td><b>R</b></td><td><b>1 000 000</b></td><td></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 1, I — 2 à 4</h2>
+<p><b>2.</b> 12 000 000 ÷ 7 500 = <b>1 600 articles</b>. Date : 1 600 ÷ 2 000 × 12 = 9,6 mois, soit le <b>18 octobre 2014</b>. C’est le <b>seuil de rentabilité</b> : en dessous l’entreprise perd, au-dessus elle gagne.</p>
+<p><b>3.</b> Il faut 80 % des ventes. Fin juin : 55 %. Il manque 25 % sur les 35 % du 3e trimestre : 25 ÷ 35 × 90 = 64 jours. <b>Vers le 4 septembre 2014.</b></p>
+<p><b>4.</b> \(CA=\frac{4\,000\,000+8\,000\,000}{1/3}=\) <b>36 000 000 F</b>.</p>
+</section>
+<section class="box"><h2>Dossier 1, II — Prévisions 2015</h2>
+<p><b>1.</b> CA au-dessous de 25 millions : 3 500 000 ÷ 0,35 = <b>10 000 000 F</b>. CA de 25 millions ou plus : 10 500 000 ÷ 0,35 = <b>30 000 000 F</b>.</p>
+<div class="fig"><svg viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M52 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="52" y="222" text-anchor="middle" font-size="11">0</text><path d="M129 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="129" y="222" text-anchor="middle" font-size="11">10</text><path d="M207 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="207" y="222" text-anchor="middle" font-size="11">20</text><path d="M245 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="245" y="222" text-anchor="middle" font-size="11">25</text><path d="M284 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="284" y="222" text-anchor="middle" font-size="11">30</text><path d="M361 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="361" y="222" text-anchor="middle" font-size="11">40</text><path d="M52 206H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="210" text-anchor="end" font-size="11">0</text><path d="M52 166H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="170" text-anchor="end" font-size="11">3,5</text><path d="M52 126H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="130" text-anchor="end" font-size="11">7</text><path d="M52 87H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="91" text-anchor="end" font-size="11">10,5</text><path d="M52 47H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="51" text-anchor="end" font-size="11">14</text><path d="M52 206L52 24" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 206L400 206" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 206L400 27" stroke="#1b5fc1" stroke-width="2.2" fill="none" /><path d="M52 166L245 166" stroke="#c0392b" stroke-width="2.2" fill="none" /><path d="M245 87L400 87" stroke="#c0392b" stroke-width="2.2" fill="none" /><circle cx="129" cy="166" r="3.2" fill="#1e8449"/><circle cx="284" cy="87" r="3.2" fill="#1e8449"/><text x="416" y="236" text-anchor="end" font-size="12">chiffre d’affaires (millions)</text><text x="6" y="14" font-size="12">millions de F</text><path d="M245 166L245 87" stroke="#c0392b" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><path d="M129 166L129 206" stroke="#1e8449" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><path d="M284 87L284 206" stroke="#1e8449" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><text x="153" y="182" fill="#c0392b">charges fixes</text><text x="145" y="126" fill="#1b5fc1">marge</text></svg>
+<p class="cap">Deux seuils : 10 et 30 millions. Entre 25 et 30 millions, l’entreprise perd de nouveau de l’argent.</p></div>
+<p><b>2.</b> 45 000 000 ÷ 11 mois = 4 090 909 F par mois. 30 000 000 ÷ 4 090 909 = 7,33 mois actifs : de janvier à juillet (7 mois), rien en août, puis 10 jours. <b>Le 10 septembre 2015.</b></p>
+</section>
+<section class="box"><h2>Dossier 2 — 1 et 2. Budget flexible et fiche standard</h2>
+<p>Le sujet parle tantôt de tables, tantôt de chaises : c’est le même produit. Production prévue : 1 000 h ÷ 0,25 = <b>4 000 unités</b>.</p>
+<p>Atelier montage : 800 × 4 500 = 3 600 000, dont 900 000 de variable (1 125 F l’heure) et <b>2 700 000 de fixe</b>.</p>
+<div class="tbl"><table>
+<tr><th>Montage</th><th>400 HM</th><th>600 HM</th><th>850 HM</th></tr>
+<tr><td>Variable</td><td>450 000</td><td>675 000</td><td>956 250</td></tr>
+<tr><td>Fixe</td><td>2 700 000</td><td>2 700 000</td><td>2 970 000</td></tr>
+<tr><td><b>Total</b></td><td><b>3 150 000</b></td><td><b>3 375 000</b></td><td><b>3 926 250</b></td></tr>
+<tr><td>Coût de l’heure</td><td>7 875</td><td>5 625</td><td>4 619,12</td></tr>
+</table></div>
+<p><b>Fiche de coût standard</b></p>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>Calcul</th><th>Montant</th></tr>
+<tr><td>Bois</td><td>0,5 m³ × 6 100</td><td>3 050</td></tr>
+<tr><td>Fer</td><td>1,5 kg × 2 800</td><td>4 200</td></tr>
+<tr><td>Main-d’œuvre</td><td>0,25 h × 2 400</td><td>600</td></tr>
+<tr><td>Montage</td><td>0,2 HM × 4 500</td><td>900</td></tr>
+<tr><td>Finition</td><td>0,25 h × 3 000</td><td>750</td></tr>
+<tr><td><b>Total</b></td><td></td><td><b>9 500</b></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 2 — 3. Écarts</h2>
+<p>Production équivalente : matières 4 000 + 140 = <b>4 140</b> ; travail et charges indirectes 4 000 + 70 = <b>4 070</b>.</p>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>Coût réel</th><th>Coût préétabli</th><th>Écart</th></tr>
+<tr><td>Bois</td><td>12 600 000</td><td>4 140 × 3 050 = 12 627 000</td><td>−27 000</td></tr>
+<tr><td>Fer</td><td>17 554 500</td><td>4 140 × 4 200 = 17 388 000</td><td>+166 500</td></tr>
+<tr><td>Main-d’œuvre</td><td>2 355 750</td><td>4 070 × 600 = 2 442 000</td><td>−86 250</td></tr>
+<tr><td>Montage</td><td>3 681 800</td><td>4 070 × 900 = 3 663 000</td><td>+18 800</td></tr>
+<tr><td>Finition</td><td>3 137 500</td><td>4 070 × 750 = 3 052 500</td><td>+85 000</td></tr>
+<tr><td><b>Total</b></td><td><b>39 329 550</b></td><td><b>39 172 500</b></td><td><b>+157 050</b></td></tr>
+</table></div>
+<p>Écart total défavorable, mais faible : 0,4 %.</p>
+</section>
+<section class="box"><h2>Dossier 2 — 4 et 5. Analyse</h2>
+<ul>
+<li><b>Fer</b> : quantité (6 225 − 6 210) × 2 800 = +42 000 ; prix (2 820 − 2 800) × 6 225 = +124 500. Total +166 500.</li>
+<li><b>Main-d’œuvre</b> : temps (1 250 − 1 017,5) × 2 400 = <b>+558 000</b> (travail trop lent) ; taux 2 355 750 − 1 250 × 2 400 = <b>−644 250</b>. Total −86 250. Le taux de base réel est 2 355 750 ÷ (1 218 + 32 × 1,2) = 1 875 F ; les heures supplémentaires coûtent 32 × 375 = 12 000 F de plus.</li>
+<li><b>Finition</b> : budget pour 1 250 h : 1 800 000 + 1 250 × 1 200 = 3 300 000.</li>
+</ul>
+<div class="tbl"><table>
+<tr><th>Écart sur finition</th><th>Calcul</th><th>Montant</th></tr>
+<tr><td>Sur budget</td><td>3 137 500 − 3 300 000</td><td>−162 500</td></tr>
+<tr><td>Sur activité</td><td>3 300 000 − 1 250 × 3 000</td><td>−450 000</td></tr>
+<tr><td>Sur rendement</td><td>(1 250 − 1 017,5) × 3 000</td><td>+697 500</td></tr>
+<tr><td><b>Total</b></td><td></td><td><b>+85 000</b></td></tr>
+</table></div>
+<p><b>5. Montage</b> : pour 820 HM, au-delà de la normale, budget = 2 970 000 + 820 × 1 125 = 3 892 500. Écart sur budget : 3 681 800 − 3 892 500 = −210 700. Il vient des <b>charges fixes</b> (2 510 000 − 2 970 000 = −460 000, économie) et des <b>charges variables</b> (1 171 800 − 922 500 = +249 300, dépassement).</p>
+</section>
+<section class="box"><h2>Dossier 3 — 1. Valeur nominale et actions</h2>
+<p>Les numéraires versés sont le <b>quart</b> légal.</p>
+<ul>
+<li>Awa : 10 + 6 + 4 × 6 = 40 millions = 1/5 du capital : <b>capital 200 000 000 F</b>.</li>
+<li>Autres : 35 + 21 + 12 − 4 + 4 × 15 = 124 millions.</li>
+<li>Baba : 200 − 40 − 124 = 36 millions pour 1 800 actions : <b>valeur nominale 20 000 F</b>.</li>
+</ul>
+<div class="tbl"><table>
+<tr><th>Actionnaire</th><th>Nature</th><th>Numéraire</th></tr>
+<tr><td>Awa</td><td>800</td><td>1 200</td></tr>
+<tr><td>Baba</td><td>0</td><td>1 800</td></tr>
+<tr><td>Autres</td><td>3 200</td><td>3 000</td></tr>
+<tr><td><b>Total</b></td><td><b>4 000</b></td><td><b>6 000</b></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 3 — 2. Constitution</h2>
+<p><b>13/1/2012 : souscription</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4611 Associés, apports en nature</td><td>80 000 000</td><td></td></tr>
+<tr><td>4612 Associés, apports en numéraire</td><td>30 000 000</td><td></td></tr>
+<tr><td>109 Actionnaires, capital non appelé</td><td>90 000 000</td><td></td></tr>
+<tr><td>1011 Capital souscrit, non appelé</td><td></td><td>90 000 000</td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td></td><td>110 000 000</td></tr>
+</table></div>
+<p><b>Apports en nature</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>31 Marchandises</td><td>10 000 000</td><td></td></tr>
+<tr><td>411 Clients</td><td>7 100 000</td><td></td></tr>
+<tr><td>23 Bâtiments</td><td>35 000 000</td><td></td></tr>
+<tr><td>241 Matériel industriel</td><td>21 000 000</td><td></td></tr>
+<tr><td>245 Matériel de transport</td><td>12 000 000</td><td></td></tr>
+<tr><td>401 Fournisseurs</td><td></td><td>4 000 000</td></tr>
+<tr><td>491 Dépréciation des clients</td><td></td><td>1 100 000</td></tr>
+<tr><td>4611 Associés, apports en nature</td><td></td><td>80 000 000</td></tr>
+</table></div>
+<p><b>24/1/2012 : fonds chez le notaire (6 + 15 + 36 millions)</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4711 Notaire, débiteur</td><td>57 000 000</td><td></td></tr>
+<tr><td>4612 Associés, apports en numéraire</td><td></td><td>30 000 000</td></tr>
+<tr><td>4616 Associés, versements anticipés (Baba)</td><td></td><td>27 000 000</td></tr>
+</table></div>
+<p><b>Capital versé</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>1012 Capital appelé, non versé</td><td>110 000 000</td><td></td></tr>
+<tr><td>1013 Capital appelé, versé</td><td></td><td>110 000 000</td></tr>
+</table></div>
+<p><b>Frais et virement à la BRS</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>2011 Frais de constitution</td><td>3 500 000</td><td></td></tr>
+<tr><td>445 État, TVA récupérable</td><td>270 000</td><td></td></tr>
+<tr><td>521 Banque BRS</td><td>53 230 000</td><td></td></tr>
+<tr><td>4711 Notaire, débiteur</td><td></td><td>57 000 000</td></tr>
+</table></div>
+<p>Frais : publicité 500 000 + honoraires 1 000 000 + enregistrement 2 000 000. TVA : 90 000 + 180 000.</p>
+<p><b>8/2/2012 : clients d’Awa</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>521 Banque</td><td>6 800 000</td><td></td></tr>
+<tr><td>651 Pertes sur créances clients</td><td>300 000</td><td></td></tr>
+<tr><td>411 Clients</td><td></td><td>7 100 000</td></tr>
+<tr><td>491 Dépréciation des clients</td><td>1 100 000</td><td></td></tr>
+<tr><td>7594 Reprises sur créances</td><td></td><td>1 100 000</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 3 — 3. Perte 2012 et appel de deux quarts</h2>
+<p><b>25/2/2013</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>129 Report à nouveau débiteur</td><td>1 000 000</td><td></td></tr>
+<tr><td>139 Résultat net : perte</td><td></td><td>1 000 000</td></tr>
+</table></div>
+<p><b>1/3/2013 : appel</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4613 Actionnaires, capital appelé non versé</td><td>60 000 000</td><td></td></tr>
+<tr><td>109 Actionnaires, capital non appelé</td><td></td><td>60 000 000</td></tr>
+<tr><td>1011 Capital souscrit, non appelé</td><td>60 000 000</td><td></td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td></td><td>60 000 000</td></tr>
+</table></div>
+<p>Banque : 60 000 000 − 18 000 000 (Baba) + 250 × 5 000 (Fatma) = 43 250 000.</p>
+<p><b>31/3/2013 : libération</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>521 Banque</td><td>43 250 000</td><td></td></tr>
+<tr><td>4616 Associés, versements anticipés (Baba)</td><td>18 000 000</td><td></td></tr>
+<tr><td>4613 Actionnaires, capital appelé non versé</td><td></td><td>60 000 000</td></tr>
+<tr><td>4616 Associés, versements anticipés (Fatma)</td><td></td><td>1 250 000</td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td>60 000 000</td><td></td></tr>
+<tr><td>1013 Capital appelé, versé</td><td></td><td>60 000 000</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 3 — 4. Bénéfice 2013</h2>
+<p>Réserve légale : 2 000 000 = 10 % de (bénéfice − 1 000 000). <b>Bénéfice : 21 000 000 F.</b></p>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>Montant</th></tr>
+<tr><td>Bénéfice</td><td>21 000 000</td></tr>
+<tr><td>− report débiteur</td><td>−1 000 000</td></tr>
+<tr><td>− réserve légale</td><td>−2 000 000</td></tr>
+<tr><td>− réserve statutaire</td><td>−1 500 000</td></tr>
+<tr><td>− intérêt statutaire (par différence)</td><td>−8 724 375</td></tr>
+<tr><td>− superdividende : 10 000 × 500</td><td>−5 000 000</td></tr>
+<tr><td>− réserve facultative</td><td>−2 284 000</td></tr>
+<tr><td><b>Report à nouveau</b></td><td><b>491 625</b></td></tr>
+</table></div>
+</section>
+<section class="box piege"><h2>Le taux T</h2>
+<p>Avec une jouissance au 31 mars (9 mois), le capital pondéré est 80 + 30 + 27 + 42 × 9/12 + 1,25 × 9/12 = 169 437 500 F et T = 5,149 %, ce qui n’est pas rond. Avec <b>6 mois</b>, il est de 158 625 000 F et <b>T = 5,5 % exactement</b>. L’auteur a donc sans doute pensé à une jouissance au 30 juin. Nous gardons 5,5 % pour la suite.</p>
+<p><b>23/4/2014</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>131 Résultat net : bénéfice</td><td>21 000 000</td><td></td></tr>
+<tr><td>129 Report à nouveau débiteur</td><td></td><td>1 000 000</td></tr>
+<tr><td>111 Réserve légale</td><td></td><td>2 000 000</td></tr>
+<tr><td>112 Réserve statutaire</td><td></td><td>1 500 000</td></tr>
+<tr><td>118 Réserve facultative</td><td></td><td>2 284 000</td></tr>
+<tr><td>465 Associés, dividendes à payer</td><td></td><td>13 724 375</td></tr>
+<tr><td>121 Report à nouveau créditeur</td><td></td><td>491 625</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 3 — 5 à 7</h2>
+<p><b>5.</b> Pour une action entièrement libérée : 200 000 000 + 5 784 000 (réserves) + 491 625 + 2 489 750 = 208 765 375 F. <b>VMI ex-coupon : 20 876,54 F.</b> Il faudrait retirer les frais de constitution non amortis, dont le sujet ne donne pas le montant restant.</p>
+<p><b>6.</b> Action d’apport : dividende 20 000 × 5,5 % + 500 = 1 600 F. <b>Valeur financière : 16 000 F.</b> Réserves par action : 5 784 000 ÷ 10 000 = 578,40 F. <b>Valeur de rendement : 2 178,40 ÷ 0,1 = 21 784 F.</b></p>
+<p><b>7.</b></p>
+<p><b>1/11/2014 : appel du dernier quart</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4613 Actionnaires, capital appelé non versé</td><td>30 000 000</td><td></td></tr>
+<tr><td>109 Actionnaires, capital non appelé</td><td></td><td>30 000 000</td></tr>
+<tr><td>1011 Capital souscrit, non appelé</td><td>30 000 000</td><td></td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td></td><td>30 000 000</td></tr>
+</table></div>
+<p><b>30/11/2014 : libération</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>521 Banque BRS</td><td>19 750 000</td><td></td></tr>
+<tr><td>4616 Associés, versements anticipés</td><td>10 250 000</td><td></td></tr>
+<tr><td>4613 Actionnaires, capital appelé non versé</td><td></td><td>30 000 000</td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td>30 000 000</td><td></td></tr>
+<tr><td>1013 Capital appelé, versé</td><td></td><td>30 000 000</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 3 — Augmentation de capital</h2>
+<p><b>1.</b> 100 000 000 ÷ 20 000 = <b>5 000 actions</b>.</p>
+<p><b>2.</b> \(V'=\frac{10\,000\times24\,000+5\,000\times21\,750}{15\,000}=23\,250\) F.</p>
+<ul>
+<li>Ancien actionnaire : perte de 24 000 − 23 250 = <b>750 F</b>.</li>
+<li>Nouvel actionnaire : il lui faut 2 droits : (23 250 − 21 750) ÷ 2 = <b>750 F</b>.</li>
+</ul>
+<p><b>3.</b> Le DS est maximal si l’on émet <b>au pair : 20 000 F</b>. \(V'\) vaut alors 22 666,67 F et le DS 1 333,33 F.</p>
+<p><b>4.</b> Le point 4 demande une libération de moitié, contrairement à l’énoncé B. Versement : 5 000 × (10 000 + 1 750).</p>
+<p><b>10/5/2015 : versements</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>521 Banque</td><td>58 750 000</td><td></td></tr>
+<tr><td>4615 Associés, versements reçus</td><td></td><td>58 750 000</td></tr>
+</table></div>
+<p><b>Réalisation</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4615 Associés, versements reçus</td><td>58 750 000</td><td></td></tr>
+<tr><td>109 Actionnaires, capital non appelé</td><td>50 000 000</td><td></td></tr>
+<tr><td>1011 Capital souscrit, non appelé</td><td></td><td>50 000 000</td></tr>
+<tr><td>1013 Capital appelé, versé</td><td></td><td>50 000 000</td></tr>
+<tr><td>1051 Prime d’émission</td><td></td><td>8 750 000</td></tr>
+</table></div>
+<p><b>5. a)</b> 1 800 ÷ 2 = <b>900 actions</b>. <b>b)</b> 20 % de 15 000 = 3 000 actions : il lui en faut 1 200 nouvelles, donc 300 de plus : <b>600 droits à acheter</b>.</p>
+</section>
+<section class="box"><h2>Dossier 4 — 1. Éléments manquants</h2>
+<ul>
+<li><b>Ouleye</b> : provision de Dabo = 560 500 ÷ 1,18 × 30 % = 142 500 ; reste 292 500 − 142 500 = <b>150 000 F</b> (50 % de 300 000 HT).</li>
+<li><b>EF, cours d’achat</b> : (1 060 000 − 70 × 8 000) ÷ 50 = <b>10 000 F</b>.</li>
+<li><b>TL, cours 2013</b> : provision EF 50 × 500 = 25 000 ; TL : 70 000 ÷ 70 = 1 000 F par titre. Cours : <b>7 000 F</b>.</li>
+<li><b>Compte 411</b> : le sujet ne permet pas de trouver son solde ; il contient au moins les 472 000 F de Hamath.</li>
+</ul>
+</section>
+<section class="box"><h2>Dossier 4 — 2. Écritures : créances</h2>
+<p>Dabo : perte 442 500 TTC, soit 375 000 HT et 67 500 de TVA.</p>
+<p><b>Dabo</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>651 Pertes sur créances clients</td><td>375 000</td><td></td></tr>
+<tr><td>443 État, TVA facturée</td><td>67 500</td><td></td></tr>
+<tr><td>4162 Créances douteuses</td><td></td><td>442 500</td></tr>
+<tr><td>491 Dépréciation des clients</td><td>142 500</td><td></td></tr>
+<tr><td>7594 Reprises sur créances</td><td></td><td>142 500</td></tr>
+</table></div>
+<p><b>Hamath devient douteux</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4162 Créances douteuses</td><td>472 000</td><td></td></tr>
+<tr><td>411 Clients</td><td></td><td>472 000</td></tr>
+</table></div>
+<p>Ouleye : 300 000 × 75 % = 225 000, ajout 75 000. Hamath : 400 000 × 35 % = 140 000.</p>
+<p><b>Dépréciations</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>6594 Charges provisionnées sur créances</td><td>215 000</td><td></td></tr>
+<tr><td>491 Dépréciation des clients</td><td></td><td>215 000</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 4 — 2. Écritures : titres</h2>
+<p><b>Cession de 30 titres TL</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>521 Banque</td><td>247 500</td><td></td></tr>
+<tr><td>50 Titres de placement</td><td></td><td>240 000</td></tr>
+<tr><td>777 Gains sur cessions de titres de placement</td><td></td><td>7 500</td></tr>
+</table></div>
+<p><b>Provisions sur titres</b></p>
+<div class="tbl"><table>
+<tr><th>Titre</th><th>Provision 2013</th><th>Provision 2014</th><th>Mouvement</th></tr>
+<tr><td>EF (50)</td><td>25 000</td><td>50 × 1 000 = 50 000</td><td>+25 000</td></tr>
+<tr><td>TL (70, puis 40)</td><td>70 000</td><td>0 (cours 8 500)</td><td>−70 000</td></tr>
+</table></div>
+<p><b>31/12/2014</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>6795 Charges provisionnées financières</td><td>25 000</td><td></td></tr>
+<tr><td>590 Dépréciation des titres de placement</td><td></td><td>25 000</td></tr>
+</table></div>
+<p><b>Reprise sur TL</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>590 Dépréciation des titres de placement</td><td>70 000</td><td></td></tr>
+<tr><td>7795 Reprises de charges financières</td><td></td><td>70 000</td></tr>
+</table></div>
+</section>
+<section class="box piege"><h2>À savoir</h2>
+<p>Les numéros de comptes suivent le SYSCOA, en vigueur à la date du sujet. Les montants sont en francs CFA ; les coûts unitaires affichés sont arrondis, mais les totaux sont calculés sans arrondi.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

@@ -1,0 +1,417 @@
+# Concours général 2008, terminale G — Technique comptable | 🏆
+=meth Le sujet
+Trois gros dossiers : coûts complets avec sous-produit, coûts variables de deux produits, vie d’une société anonyme de sa création à l’augmentation de capital. Stocks au coût moyen pondéré.
+= Dossier 1 — Les quantités
+1. **Atelier 1** : 12 500 kg dans la proportion 1 pour 1,5 : 5 000 kg de A, 7 500 kg de B, donc **5 000 PSO** de 2 kg. Déchets : 12 500 − 10 000 = 2 500 kg.
+2. **V** : 3 000 kg à raison de 3 kg par pièce : **1 000 V** (1 000 kg de C, 1 000 PSO).
+3. **W** : 10 000 kg à raison de 4 kg : **2 500 W et 2 500 kg de SPB** (5 000 kg de C, 2 500 PSO).
+4. **SPT** : 2 500 kg.
+=piege Deux anomalies du sujet
+- **Emballages inversés** : le texte met V en caisse et W en carton. Mais il n’y a que 1 260 cartons pour 2 500 W. Les stocks ne tombent juste que si **V (1 000) est en carton et W (2 500) en caisse**. Nous suivons les stocks.
+- **Stock de C** : 33 kg au lieu de 430 attendus. C’est sans doute une faute de frappe pour 433. Nous gardons la donnée écrite, ce qui crée un gros mali.
+= Dossier 1 — Charges indirectes (milliers de F)
+$\displaystyle E=10\,560+0{,}08\,T\qquad T=16\,800+0{,}1\,E$
+**Énergie : E = 12 000. Entretien : T = 18 000.**
+
+|Centre|Total|Unités d’œuvre|Coût de l’UO (F)|
+|Achats|30 103,5|1 830 (10 kg)|16 450|
+|Atelier 1|15 524,8|1 240 h|12 520|
+|Atelier 2|27 500|3 500 pièces|7 857,14|
+|Atelier 3|43 152|750 h|57 536|
+|Atelier 4|12 310|240 h|51 291,67|
+|Distribution|10 604|212 080|50|
+
+= Dossier 1 — Matières
+
+|Élément|A|B|C|
+|Coût d’achat du kg|2 624 + 1 645 = 4 269|4 675 + 1 645 = 6 320|6 500 + 1 645 = 8 145|
+|Achats|22 839 150|45 377 600|46 996 650|
+|Stock initial|795 850|2 502 400|7 015 350|
+|**CUMP**|**4 297,27**|**6 300**|**8 400**|
+|Sorties|5 000 kg|7 500 kg|6 000 kg|
+|Stock théorique et réel|500 et 495|100 et 98|430 et 33|
+
+= Dossier 1 — Atelier 1
+
+**Produit semi-ouvré**
+
+|Élément|Calcul|Montant|
+|Matière A|5 000 × 4 297,27|21 486 364|
+|Matière B|7 500 × 6 300|47 250 000|
+|Main-d’œuvre|1 240 × 7 850|9 734 000|
+|Charges indirectes|1 240 × 12 520|15 524 800|
+|Destruction des déchets|2 500 ÷ 50 × 2 424|121 200|
+|En-cours initial||170 000|
+|En-cours final|à déduire|−440 000|
+|**Total**|**5 000 PSO à 18 769,27**|**93 846 364**|
+
+Avec le stock initial : 116 111 364 ÷ 6 250 = **18 577,82 F** le PSO. Stock théorique 2 750, réel 2 500 : mali de 250.
+= Dossier 1 — Atelier 2
+**SPB à rebours** : 2 500 × 7 500 × 0,8 = 15 000 000 ; moins atelier 4 (1 080 000 + 12 310 000) : **1 610 000 F**, à retirer de W.
+
+|Élément|V (1 000)|W (2 500)|
+|Matière C|8 400 000|42 000 000|
+|PSO|18 577 818|46 444 545|
+|Main-d’œuvre|480 h : 7 200 000|1 260 h : 18 900 000|
+|Charges indirectes|7 857 143|19 642 857|
+|En-cours initial|45 000|817 500|
+|En-cours final|−12 800|−171 500|
+|SPB||−1 610 000|
+|**Total**|42 067 161|126 023 403|
+
+= Dossier 1 — Atelier 3 et stocks
+Carton : (381 500 + 1 225 000) ÷ 1 260 = 1 275 F. Caisse : 10 400 000 ÷ 2 600 = 4 000 F.
+
+|Élément|V (1 000)|W (2 500)|
+|Sortie de l’atelier 2|42 067 161|126 023 403|
+|Main-d’œuvre|240 h : 720 000|510 h : 1 530 000|
+|Charges indirectes|13 808 640|29 343 360|
+|Emballages|1 275 000|10 000 000|
+|**Coût de production**|57 870 801|166 896 763|
+|+ stock initial|15 608 000|16 011 000|
+|**CUMP**|56 522,15 (1 300)|66 511,91 (2 750)|
+|Stock théorique et réel|50 et 59|600 et 602|
+
+= Dossier 1 — Résultats
+
+|Élément|V|W|SPT|
+|Production vendue|70 652 693|143 000 614|14 400 000|
+|Distribution|1 500 000|8 600 000|504 000|
+|**Coût de revient**|72 152 693|151 600 614|14 904 000|
+|Ventes|30 000 000|172 000 000|10 080 000|
+|**Résultat**|**−42 152 693**|**20 399 386**|**−4 824 000**|
+
+V est vendu à 24 000 F alors qu’il coûte 56 522 F : la pièce perd beaucoup. Le SPT est vendu 4 200 F, bien au-dessous des 7 500 F du marché.
+= Dossier 1 — 2. Concordance
+
+|Élément|Montant|
+|Résultats analytiques|−26 577 308|
+|− mali sur A|−21 486|
+|− mali sur B|−12 600|
+|− mali sur C|−3 334 800|
+|− mali sur PSO|−4 644 455|
+|− mali sur Cartons|−12 750|
+|+ boni sur V|508 699|
+|+ boni sur W|133 024|
+|+ produits divers|500 000|
+|− charges exceptionnelles|−800 000|
+|+ dépréciation : 1 601 000 − 1 000 000|601 000|
+|**Résultat général**|**−33 660 675**|
+
+Avec 433 kg de C en stock au lieu de 33, le résultat gagne 400 × 8 400 = 3 360 000 F.
+= Dossier 1 — 3. Compte de résultat
+
+|Charges|Montant|
+|Achats|96 334 900|
+|Variation des stocks achetés|7 354 600|
+|Main-d’œuvre directe|39 164 000|
+|Charges indirectes : 139 194 300 − 601 000|138 593 300|
+|Destruction des déchets|121 200|
+|Charges exceptionnelles|800 000|
+|**Total**|**282 368 000**|
+
+**Produits**
+
+|Produits|Montant|
+|Ventes|212 080 000|
+|Variation des produits et en-cours|36 127 325|
+|Produits divers|500 000|
+|**Total**|**248 707 325**|
+
+Résultat : **−33 660 675 F**, comme dans la concordance.
+= Dossier 2 — Coûts variables
+**1.** Marge : 25 000 000 − 10 000 000 = 15 000 000, soit 60 %. **Seuil : 9 000 000 ÷ 0,6 = 15 000 000 F.**
+**2. a.** Soit $x$ chemises et $y$ pantalons :
+$\displaystyle 4\,500x+3\,700y=25\,000\,000\qquad 1\,500x+1\,900y=10\,000\,000$
+**x = 3 500 chemises, y = 2 500 pantalons.**
+**b.** Marge moyenne : 15 000 000 ÷ 6 000 = 2 500 F. **Seuil : 9 000 000 ÷ 2 500 = 3 600 articles**, dans les mêmes proportions : **2 100 chemises et 1 500 pantalons**.
+**c.** 3 500 × 3 000 + 2 500 × 1 800 = 10 500 000 + 4 500 000 = 15 000 000. Moins 9 000 000 : **résultat 6 000 000 F**.
+**3.** Ventes cumulées : 7,5 millions fin mars, 12 fin juin, 21 fin septembre. Il manque 3 millions sur les 9 du 3e trimestre, soit un mois. **Point mort : fin juillet 2006.**
+svg:<svg viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M52 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="52" y="222" text-anchor="middle" font-size="11">0</text><path d="M139 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="139" y="222" text-anchor="middle" font-size="11">3</text><path d="M226 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="226" y="222" text-anchor="middle" font-size="11">6</text><path d="M255 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="255" y="222" text-anchor="middle" font-size="11">7</text><path d="M313 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="313" y="222" text-anchor="middle" font-size="11">9</text><path d="M400 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="400" y="222" text-anchor="middle" font-size="11">12</text><path d="M52 206H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="210" text-anchor="end" font-size="11">0</text><path d="M52 171H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="175" text-anchor="end" font-size="11">5</text><path d="M52 136H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="140" text-anchor="end" font-size="11">10</text><path d="M52 101H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="105" text-anchor="end" font-size="11">15</text><path d="M52 66H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="70" text-anchor="end" font-size="11">20</text><path d="M52 31H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="35" text-anchor="end" font-size="11">25</text><path d="M52 206L52 24" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 206L400 206" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 206L139 154L226 122L313 59L400 31" stroke="#1b5fc1" stroke-width="2.2" fill="none" /><circle cx="52" cy="206" r="3.2" fill="#1b5fc1"/><circle cx="139" cy="154" r="3.2" fill="#1b5fc1"/><circle cx="226" cy="122" r="3.2" fill="#1b5fc1"/><circle cx="313" cy="59" r="3.2" fill="#1b5fc1"/><circle cx="400" cy="31" r="3.2" fill="#1b5fc1"/><path d="M52 101L400 101" stroke="#c0392b" stroke-width="2.2" fill="none" /><circle cx="255" cy="101" r="3.2" fill="#1e8449"/><text x="416" y="236" text-anchor="end" font-size="12">mois</text><text x="6" y="14" font-size="12">millions de F</text><path d="M255 101L255 206" stroke="#1e8449" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><text x="64" y="95" fill="#c0392b">seuil : 15 millions</text></svg>
+cap: Les ventes cumulées atteignent le seuil au bout de 7 mois.
+= Dossier 3 — Premier travail
+**1.** Capital non appelé au 1/1/2006 : 150 millions = la moitié. **Capital : 300 millions, 15 000 actions.** Niang a versé d’avance 10 millions, soit 10 000 F par action : **1 000 actions**.
+**2.** Versements : 15 000 × 5 000 + 1 000 × 15 000 = 90 000 000 F.
+
+**15/3/2004 : souscription**
+
+|Compte|Débit|Crédit|
+|4612 Associés, apports en numéraire|75 000 000||
+|109 Actionnaires, capital non appelé|225 000 000||
+|1011 Capital souscrit, non appelé||225 000 000|
+|1012 Capital appelé, non versé||75 000 000|
+
+
+**15/3/2004 : libération**
+
+|Compte|Débit|Crédit|
+|521 Banque|90 000 000||
+|4612 Associés, apports en numéraire||75 000 000|
+|4616 Associés, versements anticipés||15 000 000|
+|1012 Capital appelé, non versé|75 000 000||
+|1013 Capital appelé, versé||75 000 000|
+
+**3.** Vente : 8 000 000 = dette + intérêts + 75 000 + 5 400 000. Donc dette × 1,01 = 2 525 000 (1 % pour un mois) : dette 2 500 000, soit **500 actions**.
+**4.** Le 2e quart (1/4 et 30/4/2005) :
+
+**Appel du 2e quart**
+
+|Compte|Débit|Crédit|
+|4613 Actionnaires, capital appelé non versé|75 000 000||
+|109 Actionnaires, capital non appelé||75 000 000|
+|1011 Capital souscrit, non appelé|75 000 000||
+|1012 Capital appelé, non versé||75 000 000|
+
+
+**Libération du 2e quart**
+
+|Compte|Débit|Crédit|
+|521 Banque|70 000 000||
+|4616 Associés, versements anticipés|5 000 000||
+|4613 Actionnaires, capital appelé non versé||75 000 000|
+|1012 Capital appelé, non versé|75 000 000||
+|1013 Capital appelé, versé||75 000 000|
+
+Le 20/6/2006, l’appel du 3e quart s’écrit comme celui du 2e.
+
+**20/7/2006 : libération, sauf Fall**
+
+|Compte|Débit|Crédit|
+|521 Banque|67 500 000||
+|4616 Associés, versements anticipés|5 000 000||
+|4617 Actionnaire défaillant|2 500 000||
+|4613 Actionnaires, capital appelé non versé||75 000 000|
+|1012 Capital appelé, non versé|72 500 000||
+|1013 Capital appelé, versé||72 500 000|
+
+
+**20/8/2006 : vente**
+
+|Compte|Débit|Crédit|
+|521 Banque|8 000 000||
+|4617 Actionnaire défaillant||8 000 000|
+|1012 Capital appelé, non versé|2 500 000||
+|1013 Capital appelé, versé||2 500 000|
+
+
+**20/8/2006 : frais et intérêts**
+
+|Compte|Débit|Crédit|
+|4617 Actionnaire défaillant|100 000||
+|521 Banque (frais)||75 000|
+|771 Intérêts reçus||25 000|
+
+
+**25/8/2006 : solde**
+
+|Compte|Débit|Crédit|
+|4617 Actionnaire défaillant|5 400 000||
+|521 Banque||5 400 000|
+
+Fall avait versé 500 × 10 000 = 5 000 000 F et reçoit 5 400 000 : **gain de 400 000 F**.
+= Dossier 3 — Deuxième travail
+Réserve légale : 9 000 000 − 5 800 000 = 3 200 000 = 10 % du bénéfice : **bénéfice 2005 = 32 000 000 F**.
+**Intérêt à 6 %** :
+- action ordinaire : 5 000 × 6 % + 5 000 × 6 % × 8/12 = 300 + 200 = 500 F ;
+- action anticipée : 20 000 × 6 % = 1 200 F.
+Total : 14 000 × 500 + 1 000 × 1 200 = 8 200 000 F.
+
+|Répartition 2005|Montant|
+|Bénéfice|32 000 000|
+|− réserve légale|−3 200 000|
+|− réserve statutaire|−2 250 000|
+|− intérêt statutaire|−8 200 000|
+|+ report à nouveau|500 000|
+|− réserve facultative|−12 000 000|
+|− superdividende (336,67 F par action)|−5 050 000|
+|**Report à nouveau**|**1 800 000**|
+
+
+**25/6/2006**
+
+|Compte|Débit|Crédit|
+|131 Résultat net : bénéfice|32 000 000||
+|121 Report à nouveau (ancien)|500 000||
+|111 Réserve légale||3 200 000|
+|112 Réserve statutaire||2 250 000|
+|1181 Réserve facultative||12 000 000|
+|465 Associés, dividendes à payer||13 250 000|
+|121 Report à nouveau (nouveau)||1 800 000|
+
+**2 et 3.** Part de réserves par action : 17 450 000 ÷ 15 000 = 1 163,33 F.
+
+|Valeur à 10 %|Anticipée|Non anticipée|
+|Dividende|1 536,67|836,67|
+|**Valeur financière** (dividende ÷ 0,1)|**15 366,67**|**8 366,67**|
+|Dividende + réserves|2 700|2 000|
+|**Valeur de rendement**|**27 000**|**20 000**|
+
+= Dossier 3 — Troisième travail : annuités 2006
+- **Immeuble ancien** : 40 000 000 ÷ 40 = 1 000 000.
+- **Nouvel immeuble** : 11 500 000 = 10 000 000 + 15 % de droits. Immeuble : 10 000 000 ÷ 20 × 6/12 = 250 000. Droits : 1 500 000 ÷ 3 = 500 000.
+- **Hangar** : 15 000 000 ÷ 25 × 2/12 = 100 000.
+- **M1** (24 000 000 F) : économique : 3 000 000 par an depuis le 1/7/2004. Fiscal dégressif : 12,5 % × 2,5 = 31,25 %, depuis mars 2004 :
+
+|Année|Dégressif|Linéaire|Dérogatoire|
+|2004 (10 et 6 mois)|6 250 000|1 500 000|4 750 000|
+|2005|5 546 875|3 000 000|2 546 875|
+|2006 (6 mois)|1 906 738|1 500 000|406 738|
+
+- **M2** : économique : 6 000 000 ÷ 6 × 3/12 = 250 000 ; accéléré : le double, 500 000 ; dérogatoire 250 000.
+= Dossier 3 — Troisième travail : écritures
+
+**Hangar achevé**
+
+|Compte|Débit|Crédit|
+|231 Bâtiments|15 000 000||
+|4451 État, TVA récupérable|2 700 000||
+|239 Bâtiments en cours||12 000 000|
+|481 Fournisseurs d’investissements||5 700 000|
+
+
+**Droits de mutation**
+
+|Compte|Débit|Crédit|
+|202 Charges à répartir|1 500 000||
+|231 Bâtiments||1 500 000|
+
+
+**Dotations économiques**
+
+|Compte|Débit|Crédit|
+|6811 Dotations, charges immobilisées|500 000||
+|6813 Dotations, immobilisations corporelles|3 100 000||
+|202 Charges à répartir||500 000|
+|2831 Amortissement des bâtiments||1 350 000|
+|2841 Amortissement du matériel||1 750 000|
+
+
+**Amortissements dérogatoires (M1 et M2)**
+
+|Compte|Débit|Crédit|
+|851 Dotations aux provisions réglementées|656 738||
+|151 Amortissements dérogatoires||656 738|
+
+**Cession de M1** : valeur comptable 24 000 000 − 6 000 000 = 18 000 000. TVA à rendre : 2/5 de 4 320 000 = 1 728 000 (trois années entamées sur cinq).
+
+**Prix de cession**
+
+|Compte|Débit|Crédit|
+|241 Matériel et outillage|20 000 000||
+|822 Produits des cessions||20 000 000|
+
+
+**Sortie de M1**
+
+|Compte|Débit|Crédit|
+|2841 Amortissement du matériel|6 000 000||
+|812 Valeur comptable des cessions|18 000 000||
+|241 Matériel et outillage||24 000 000|
+
+
+**TVA à reverser**
+
+|Compte|Débit|Crédit|
+|812 Valeur comptable des cessions|1 728 000||
+|4441 État, TVA due||1 728 000|
+
+
+**Reprise du dérogatoire de M1**
+
+|Compte|Débit|Crédit|
+|151 Amortissements dérogatoires|7 703 613||
+|861 Reprises de provisions réglementées||7 703 613|
+
+Frais de cession : 15 % × 20 000 000 = 3 000 000, dont 1 000 000 déjà passé en frais bancaires. On lit que le reste est dû.
+
+**Frais de cession**
+
+|Compte|Débit|Crédit|
+|831 Charges HAO|3 000 000||
+|631 Frais bancaires||1 000 000|
+|471 Créditeurs divers||2 000 000|
+
+Résultat de cession : 20 000 000 − 18 000 000 − 1 728 000 − 3 000 000 = **perte de 2 728 000 F**, hors reprise du dérogatoire.
+
+**Matières premières**
+
+|Compte|Débit|Crédit|
+|6032 Variation des stocks de matières|25 000 000||
+|32 Matières premières (initial)||25 000 000|
+|32 Matières premières (final)|27 500 000||
+|6032 Variation des stocks de matières||27 500 000|
+
+
+**Produits finis**
+
+|Compte|Débit|Crédit|
+|736 Variation des produits finis|45 000 000||
+|36 Produits finis (initial)||45 000 000|
+|36 Produits finis (final)|42 500 000||
+|736 Variation des produits finis||42 500 000|
+
+**Dépréciations** : matières : 27 500 000 − 23 000 000 × 1,15 = **1 050 000**. Produits finis : 3 000 000 − 2 000 000 × 0,96 = **1 080 000**.
+
+**Anciennes dépréciations reprises**
+
+|Compte|Débit|Crédit|
+|392 Dépréciation des matières|800 000||
+|396 Dépréciation des produits finis|1 500 000||
+|7593 Reprises sur dépréciation des stocks||2 300 000|
+
+
+**Nouvelles dépréciations**
+
+|Compte|Débit|Crédit|
+|6593 Charges provisionnées sur stocks|2 130 000||
+|392 Dépréciation des matières||1 050 000|
+|396 Dépréciation des produits finis||1 080 000|
+
+= Dossier 3 — Quatrième travail
+**1.** La loi OHADA interdit d’émettre de nouvelles actions de numéraire tant que les anciennes ne sont pas **entièrement libérées**.
+**2.**
+
+**1/10/2007 : appel du dernier quart**
+
+|Compte|Débit|Crédit|
+|4613 Actionnaires, capital appelé non versé|75 000 000||
+|109 Actionnaires, capital non appelé||75 000 000|
+|1011 Capital souscrit, non appelé|75 000 000||
+|1012 Capital appelé, non versé||75 000 000|
+
+
+**Libération**
+
+|Compte|Débit|Crédit|
+|521 Banque|70 000 000||
+|4616 Associés, versements anticipés|5 000 000||
+|4613 Actionnaires, capital appelé non versé||75 000 000|
+|1012 Capital appelé, non versé|75 000 000||
+|1013 Capital appelé, versé||75 000 000|
+
+**3.** 200 000 000 ÷ 20 000 = 10 000 actions nouvelles, dont 2 000 pour Seck et **8 000 pour les anciens**.
+$\displaystyle V'=\frac{15\,000\times30\,000+10\,000\times25\,000}{25\,000}=28\,000$
+L’action ancienne perd 2 000 F. Le droit : 15 000 droits pour 8 000 actions, soit $ds=\frac{8}{15}(28\,000-25\,000)=$ **1 600 F**.
+**4.** Coût de la renonciation : 2 000 − 1 600 = 400 F par action, soit 400 × 15 000 = **6 000 000 F**. C’est l’avantage de Seck : 2 000 × 3 000.
+**5.** Versements : 10 000 × (10 000 + 5 000) + 2 000 × 10 000 = 170 000 000 F.
+
+**15/10/2007 : versements**
+
+|Compte|Débit|Crédit|
+|521 Banque|170 000 000||
+|4615 Associés, versements reçus||150 000 000|
+|4616 Associés, versements anticipés||20 000 000|
+
+
+**Réalisation**
+
+|Compte|Débit|Crédit|
+|4615 Associés, versements reçus|150 000 000||
+|109 Actionnaires, capital non appelé|100 000 000||
+|1011 Capital souscrit, non appelé||100 000 000|
+|1013 Capital appelé, versé||100 000 000|
+|1051 Prime d’émission||50 000 000|
+
+**6.** Samba avait 70 % × 15 000 = 10 500 actions, donc 70 % des voix, plus que les 2/3. Avec 5 250 droits, il souscrit 5 250 × 8/15 = 2 800 actions. Il en a 13 300 sur 25 000, soit **53,2 %** : il garde la majorité simple, mais **ne décide plus seul** aux 2/3 des voix (article 36).
+=piege À savoir
+Les numéros de comptes suivent le SYSCOA, en vigueur à la date du sujet. Les montants sont en francs CFA ; les coûts unitaires affichés sont arrondis, mais les totaux sont calculés sans arrondi.

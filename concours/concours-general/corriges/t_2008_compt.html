@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours général 2008, terminale G — Technique comptable – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏆</div><h1>Concours général 2008, terminale G — Technique comptable</h1><p>Corrigé rédigé, non officiel · Concours général</p></header>
+<main>
+<a class="back" href="../">← Concours général</a> <a class="back" href="../sujets/t_2008_compt.pdf">Voir le sujet (PDF)</a>
+<section class="box meth"><h2>Le sujet</h2>
+<p>Trois gros dossiers : coûts complets avec sous-produit, coûts variables de deux produits, vie d’une société anonyme de sa création à l’augmentation de capital. Stocks au coût moyen pondéré.</p>
+</section>
+<section class="box"><h2>Dossier 1 — Les quantités</h2>
+<ol>
+<li><b>Atelier 1</b> : 12 500 kg dans la proportion 1 pour 1,5 : 5 000 kg de A, 7 500 kg de B, donc <b>5 000 PSO</b> de 2 kg. Déchets : 12 500 − 10 000 = 2 500 kg.</li>
+<li><b>V</b> : 3 000 kg à raison de 3 kg par pièce : <b>1 000 V</b> (1 000 kg de C, 1 000 PSO).</li>
+<li><b>W</b> : 10 000 kg à raison de 4 kg : <b>2 500 W et 2 500 kg de SPB</b> (5 000 kg de C, 2 500 PSO).</li>
+<li><b>SPT</b> : 2 500 kg.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Deux anomalies du sujet</h2>
+<ul>
+<li><b>Emballages inversés</b> : le texte met V en caisse et W en carton. Mais il n’y a que 1 260 cartons pour 2 500 W. Les stocks ne tombent juste que si <b>V (1 000) est en carton et W (2 500) en caisse</b>. Nous suivons les stocks.</li>
+<li><b>Stock de C</b> : 33 kg au lieu de 430 attendus. C’est sans doute une faute de frappe pour 433. Nous gardons la donnée écrite, ce qui crée un gros mali.</li>
+</ul>
+</section>
+<section class="box"><h2>Dossier 1 — Charges indirectes (milliers de F)</h2>
+<p>\(\displaystyle E=10\,560+0{,}08\,T\qquad T=16\,800+0{,}1\,E\)</p>
+<p><b>Énergie : E = 12 000. Entretien : T = 18 000.</b></p>
+<div class="tbl"><table>
+<tr><th>Centre</th><th>Total</th><th>Unités d’œuvre</th><th>Coût de l’UO (F)</th></tr>
+<tr><td>Achats</td><td>30 103,5</td><td>1 830 (10 kg)</td><td>16 450</td></tr>
+<tr><td>Atelier 1</td><td>15 524,8</td><td>1 240 h</td><td>12 520</td></tr>
+<tr><td>Atelier 2</td><td>27 500</td><td>3 500 pièces</td><td>7 857,14</td></tr>
+<tr><td>Atelier 3</td><td>43 152</td><td>750 h</td><td>57 536</td></tr>
+<tr><td>Atelier 4</td><td>12 310</td><td>240 h</td><td>51 291,67</td></tr>
+<tr><td>Distribution</td><td>10 604</td><td>212 080</td><td>50</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 1 — Matières</h2>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>A</th><th>B</th><th>C</th></tr>
+<tr><td>Coût d’achat du kg</td><td>2 624 + 1 645 = 4 269</td><td>4 675 + 1 645 = 6 320</td><td>6 500 + 1 645 = 8 145</td></tr>
+<tr><td>Achats</td><td>22 839 150</td><td>45 377 600</td><td>46 996 650</td></tr>
+<tr><td>Stock initial</td><td>795 850</td><td>2 502 400</td><td>7 015 350</td></tr>
+<tr><td><b>CUMP</b></td><td><b>4 297,27</b></td><td><b>6 300</b></td><td><b>8 400</b></td></tr>
+<tr><td>Sorties</td><td>5 000 kg</td><td>7 500 kg</td><td>6 000 kg</td></tr>
+<tr><td>Stock théorique et réel</td><td>500 et 495</td><td>100 et 98</td><td>430 et 33</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 1 — Atelier 1</h2>
+<p><b>Produit semi-ouvré</b></p>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>Calcul</th><th>Montant</th></tr>
+<tr><td>Matière A</td><td>5 000 × 4 297,27</td><td>21 486 364</td></tr>
+<tr><td>Matière B</td><td>7 500 × 6 300</td><td>47 250 000</td></tr>
+<tr><td>Main-d’œuvre</td><td>1 240 × 7 850</td><td>9 734 000</td></tr>
+<tr><td>Charges indirectes</td><td>1 240 × 12 520</td><td>15 524 800</td></tr>
+<tr><td>Destruction des déchets</td><td>2 500 ÷ 50 × 2 424</td><td>121 200</td></tr>
+<tr><td>En-cours initial</td><td></td><td>170 000</td></tr>
+<tr><td>En-cours final</td><td>à déduire</td><td>−440 000</td></tr>
+<tr><td><b>Total</b></td><td><b>5 000 PSO à 18 769,27</b></td><td><b>93 846 364</b></td></tr>
+</table></div>
+<p>Avec le stock initial : 116 111 364 ÷ 6 250 = <b>18 577,82 F</b> le PSO. Stock théorique 2 750, réel 2 500 : mali de 250.</p>
+</section>
+<section class="box"><h2>Dossier 1 — Atelier 2</h2>
+<p><b>SPB à rebours</b> : 2 500 × 7 500 × 0,8 = 15 000 000 ; moins atelier 4 (1 080 000 + 12 310 000) : <b>1 610 000 F</b>, à retirer de W.</p>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>V (1 000)</th><th>W (2 500)</th></tr>
+<tr><td>Matière C</td><td>8 400 000</td><td>42 000 000</td></tr>
+<tr><td>PSO</td><td>18 577 818</td><td>46 444 545</td></tr>
+<tr><td>Main-d’œuvre</td><td>480 h : 7 200 000</td><td>1 260 h : 18 900 000</td></tr>
+<tr><td>Charges indirectes</td><td>7 857 143</td><td>19 642 857</td></tr>
+<tr><td>En-cours initial</td><td>45 000</td><td>817 500</td></tr>
+<tr><td>En-cours final</td><td>−12 800</td><td>−171 500</td></tr>
+<tr><td>SPB</td><td></td><td>−1 610 000</td></tr>
+<tr><td><b>Total</b></td><td>42 067 161</td><td>126 023 403</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 1 — Atelier 3 et stocks</h2>
+<p>Carton : (381 500 + 1 225 000) ÷ 1 260 = 1 275 F. Caisse : 10 400 000 ÷ 2 600 = 4 000 F.</p>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>V (1 000)</th><th>W (2 500)</th></tr>
+<tr><td>Sortie de l’atelier 2</td><td>42 067 161</td><td>126 023 403</td></tr>
+<tr><td>Main-d’œuvre</td><td>240 h : 720 000</td><td>510 h : 1 530 000</td></tr>
+<tr><td>Charges indirectes</td><td>13 808 640</td><td>29 343 360</td></tr>
+<tr><td>Emballages</td><td>1 275 000</td><td>10 000 000</td></tr>
+<tr><td><b>Coût de production</b></td><td>57 870 801</td><td>166 896 763</td></tr>
+<tr><td>+ stock initial</td><td>15 608 000</td><td>16 011 000</td></tr>
+<tr><td><b>CUMP</b></td><td>56 522,15 (1 300)</td><td>66 511,91 (2 750)</td></tr>
+<tr><td>Stock théorique et réel</td><td>50 et 59</td><td>600 et 602</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 1 — Résultats</h2>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>V</th><th>W</th><th>SPT</th></tr>
+<tr><td>Production vendue</td><td>70 652 693</td><td>143 000 614</td><td>14 400 000</td></tr>
+<tr><td>Distribution</td><td>1 500 000</td><td>8 600 000</td><td>504 000</td></tr>
+<tr><td><b>Coût de revient</b></td><td>72 152 693</td><td>151 600 614</td><td>14 904 000</td></tr>
+<tr><td>Ventes</td><td>30 000 000</td><td>172 000 000</td><td>10 080 000</td></tr>
+<tr><td><b>Résultat</b></td><td><b>−42 152 693</b></td><td><b>20 399 386</b></td><td><b>−4 824 000</b></td></tr>
+</table></div>
+<p>V est vendu à 24 000 F alors qu’il coûte 56 522 F : la pièce perd beaucoup. Le SPT est vendu 4 200 F, bien au-dessous des 7 500 F du marché.</p>
+</section>
+<section class="box"><h2>Dossier 1 — 2. Concordance</h2>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>Montant</th></tr>
+<tr><td>Résultats analytiques</td><td>−26 577 308</td></tr>
+<tr><td>− mali sur A</td><td>−21 486</td></tr>
+<tr><td>− mali sur B</td><td>−12 600</td></tr>
+<tr><td>− mali sur C</td><td>−3 334 800</td></tr>
+<tr><td>− mali sur PSO</td><td>−4 644 455</td></tr>
+<tr><td>− mali sur Cartons</td><td>−12 750</td></tr>
+<tr><td>+ boni sur V</td><td>508 699</td></tr>
+<tr><td>+ boni sur W</td><td>133 024</td></tr>
+<tr><td>+ produits divers</td><td>500 000</td></tr>
+<tr><td>− charges exceptionnelles</td><td>−800 000</td></tr>
+<tr><td>+ dépréciation : 1 601 000 − 1 000 000</td><td>601 000</td></tr>
+<tr><td><b>Résultat général</b></td><td><b>−33 660 675</b></td></tr>
+</table></div>
+<p>Avec 433 kg de C en stock au lieu de 33, le résultat gagne 400 × 8 400 = 3 360 000 F.</p>
+</section>
+<section class="box"><h2>Dossier 1 — 3. Compte de résultat</h2>
+<div class="tbl"><table>
+<tr><th>Charges</th><th>Montant</th></tr>
+<tr><td>Achats</td><td>96 334 900</td></tr>
+<tr><td>Variation des stocks achetés</td><td>7 354 600</td></tr>
+<tr><td>Main-d’œuvre directe</td><td>39 164 000</td></tr>
+<tr><td>Charges indirectes : 139 194 300 − 601 000</td><td>138 593 300</td></tr>
+<tr><td>Destruction des déchets</td><td>121 200</td></tr>
+<tr><td>Charges exceptionnelles</td><td>800 000</td></tr>
+<tr><td><b>Total</b></td><td><b>282 368 000</b></td></tr>
+</table></div>
+<p><b>Produits</b></p>
+<div class="tbl"><table>
+<tr><th>Produits</th><th>Montant</th></tr>
+<tr><td>Ventes</td><td>212 080 000</td></tr>
+<tr><td>Variation des produits et en-cours</td><td>36 127 325</td></tr>
+<tr><td>Produits divers</td><td>500 000</td></tr>
+<tr><td><b>Total</b></td><td><b>248 707 325</b></td></tr>
+</table></div>
+<p>Résultat : <b>−33 660 675 F</b>, comme dans la concordance.</p>
+</section>
+<section class="box"><h2>Dossier 2 — Coûts variables</h2>
+<p><b>1.</b> Marge : 25 000 000 − 10 000 000 = 15 000 000, soit 60 %. <b>Seuil : 9 000 000 ÷ 0,6 = 15 000 000 F.</b></p>
+<p><b>2. a.</b> Soit \(x\) chemises et \(y\) pantalons :</p>
+<p>\(\displaystyle 4\,500x+3\,700y=25\,000\,000\qquad 1\,500x+1\,900y=10\,000\,000\)</p>
+<p><b>x = 3 500 chemises, y = 2 500 pantalons.</b></p>
+<p><b>b.</b> Marge moyenne : 15 000 000 ÷ 6 000 = 2 500 F. <b>Seuil : 9 000 000 ÷ 2 500 = 3 600 articles</b>, dans les mêmes proportions : <b>2 100 chemises et 1 500 pantalons</b>.</p>
+<p><b>c.</b> 3 500 × 3 000 + 2 500 × 1 800 = 10 500 000 + 4 500 000 = 15 000 000. Moins 9 000 000 : <b>résultat 6 000 000 F</b>.</p>
+<p><b>3.</b> Ventes cumulées : 7,5 millions fin mars, 12 fin juin, 21 fin septembre. Il manque 3 millions sur les 9 du 3e trimestre, soit un mois. <b>Point mort : fin juillet 2006.</b></p>
+<div class="fig"><svg viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;width:100%;height:auto" font-size="13" fill="currentColor"><path d="M52 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="52" y="222" text-anchor="middle" font-size="11">0</text><path d="M139 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="139" y="222" text-anchor="middle" font-size="11">3</text><path d="M226 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="226" y="222" text-anchor="middle" font-size="11">6</text><path d="M255 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="255" y="222" text-anchor="middle" font-size="11">7</text><path d="M313 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="313" y="222" text-anchor="middle" font-size="11">9</text><path d="M400 206V24" stroke="currentColor" stroke-opacity=".15"/><text x="400" y="222" text-anchor="middle" font-size="11">12</text><path d="M52 206H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="210" text-anchor="end" font-size="11">0</text><path d="M52 171H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="175" text-anchor="end" font-size="11">5</text><path d="M52 136H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="140" text-anchor="end" font-size="11">10</text><path d="M52 101H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="105" text-anchor="end" font-size="11">15</text><path d="M52 66H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="70" text-anchor="end" font-size="11">20</text><path d="M52 31H400" stroke="currentColor" stroke-opacity=".15"/><text x="46" y="35" text-anchor="end" font-size="11">25</text><path d="M52 206L52 24" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 206L400 206" stroke="currentColor" stroke-width="1.5" fill="none" /><path d="M52 206L139 154L226 122L313 59L400 31" stroke="#1b5fc1" stroke-width="2.2" fill="none" /><circle cx="52" cy="206" r="3.2" fill="#1b5fc1"/><circle cx="139" cy="154" r="3.2" fill="#1b5fc1"/><circle cx="226" cy="122" r="3.2" fill="#1b5fc1"/><circle cx="313" cy="59" r="3.2" fill="#1b5fc1"/><circle cx="400" cy="31" r="3.2" fill="#1b5fc1"/><path d="M52 101L400 101" stroke="#c0392b" stroke-width="2.2" fill="none" /><circle cx="255" cy="101" r="3.2" fill="#1e8449"/><text x="416" y="236" text-anchor="end" font-size="12">mois</text><text x="6" y="14" font-size="12">millions de F</text><path d="M255 101L255 206" stroke="#1e8449" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><text x="64" y="95" fill="#c0392b">seuil : 15 millions</text></svg>
+<p class="cap">Les ventes cumulées atteignent le seuil au bout de 7 mois.</p></div>
+</section>
+<section class="box"><h2>Dossier 3 — Premier travail</h2>
+<p><b>1.</b> Capital non appelé au 1/1/2006 : 150 millions = la moitié. <b>Capital : 300 millions, 15 000 actions.</b> Niang a versé d’avance 10 millions, soit 10 000 F par action : <b>1 000 actions</b>.</p>
+<p><b>2.</b> Versements : 15 000 × 5 000 + 1 000 × 15 000 = 90 000 000 F.</p>
+<p><b>15/3/2004 : souscription</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4612 Associés, apports en numéraire</td><td>75 000 000</td><td></td></tr>
+<tr><td>109 Actionnaires, capital non appelé</td><td>225 000 000</td><td></td></tr>
+<tr><td>1011 Capital souscrit, non appelé</td><td></td><td>225 000 000</td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td></td><td>75 000 000</td></tr>
+</table></div>
+<p><b>15/3/2004 : libération</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>521 Banque</td><td>90 000 000</td><td></td></tr>
+<tr><td>4612 Associés, apports en numéraire</td><td></td><td>75 000 000</td></tr>
+<tr><td>4616 Associés, versements anticipés</td><td></td><td>15 000 000</td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td>75 000 000</td><td></td></tr>
+<tr><td>1013 Capital appelé, versé</td><td></td><td>75 000 000</td></tr>
+</table></div>
+<p><b>3.</b> Vente : 8 000 000 = dette + intérêts + 75 000 + 5 400 000. Donc dette × 1,01 = 2 525 000 (1 % pour un mois) : dette 2 500 000, soit <b>500 actions</b>.</p>
+<p><b>4.</b> Le 2e quart (1/4 et 30/4/2005) :</p>
+<p><b>Appel du 2e quart</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4613 Actionnaires, capital appelé non versé</td><td>75 000 000</td><td></td></tr>
+<tr><td>109 Actionnaires, capital non appelé</td><td></td><td>75 000 000</td></tr>
+<tr><td>1011 Capital souscrit, non appelé</td><td>75 000 000</td><td></td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td></td><td>75 000 000</td></tr>
+</table></div>
+<p><b>Libération du 2e quart</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>521 Banque</td><td>70 000 000</td><td></td></tr>
+<tr><td>4616 Associés, versements anticipés</td><td>5 000 000</td><td></td></tr>
+<tr><td>4613 Actionnaires, capital appelé non versé</td><td></td><td>75 000 000</td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td>75 000 000</td><td></td></tr>
+<tr><td>1013 Capital appelé, versé</td><td></td><td>75 000 000</td></tr>
+</table></div>
+<p>Le 20/6/2006, l’appel du 3e quart s’écrit comme celui du 2e.</p>
+<p><b>20/7/2006 : libération, sauf Fall</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>521 Banque</td><td>67 500 000</td><td></td></tr>
+<tr><td>4616 Associés, versements anticipés</td><td>5 000 000</td><td></td></tr>
+<tr><td>4617 Actionnaire défaillant</td><td>2 500 000</td><td></td></tr>
+<tr><td>4613 Actionnaires, capital appelé non versé</td><td></td><td>75 000 000</td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td>72 500 000</td><td></td></tr>
+<tr><td>1013 Capital appelé, versé</td><td></td><td>72 500 000</td></tr>
+</table></div>
+<p><b>20/8/2006 : vente</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>521 Banque</td><td>8 000 000</td><td></td></tr>
+<tr><td>4617 Actionnaire défaillant</td><td></td><td>8 000 000</td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td>2 500 000</td><td></td></tr>
+<tr><td>1013 Capital appelé, versé</td><td></td><td>2 500 000</td></tr>
+</table></div>
+<p><b>20/8/2006 : frais et intérêts</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4617 Actionnaire défaillant</td><td>100 000</td><td></td></tr>
+<tr><td>521 Banque (frais)</td><td></td><td>75 000</td></tr>
+<tr><td>771 Intérêts reçus</td><td></td><td>25 000</td></tr>
+</table></div>
+<p><b>25/8/2006 : solde</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4617 Actionnaire défaillant</td><td>5 400 000</td><td></td></tr>
+<tr><td>521 Banque</td><td></td><td>5 400 000</td></tr>
+</table></div>
+<p>Fall avait versé 500 × 10 000 = 5 000 000 F et reçoit 5 400 000 : <b>gain de 400 000 F</b>.</p>
+</section>
+<section class="box"><h2>Dossier 3 — Deuxième travail</h2>
+<p>Réserve légale : 9 000 000 − 5 800 000 = 3 200 000 = 10 % du bénéfice : <b>bénéfice 2005 = 32 000 000 F</b>.</p>
+<p><b>Intérêt à 6 %</b> :</p>
+<ul>
+<li>action ordinaire : 5 000 × 6 % + 5 000 × 6 % × 8/12 = 300 + 200 = 500 F ;</li>
+<li>action anticipée : 20 000 × 6 % = 1 200 F.</li>
+</ul>
+<p>Total : 14 000 × 500 + 1 000 × 1 200 = 8 200 000 F.</p>
+<div class="tbl"><table>
+<tr><th>Répartition 2005</th><th>Montant</th></tr>
+<tr><td>Bénéfice</td><td>32 000 000</td></tr>
+<tr><td>− réserve légale</td><td>−3 200 000</td></tr>
+<tr><td>− réserve statutaire</td><td>−2 250 000</td></tr>
+<tr><td>− intérêt statutaire</td><td>−8 200 000</td></tr>
+<tr><td>+ report à nouveau</td><td>500 000</td></tr>
+<tr><td>− réserve facultative</td><td>−12 000 000</td></tr>
+<tr><td>− superdividende (336,67 F par action)</td><td>−5 050 000</td></tr>
+<tr><td><b>Report à nouveau</b></td><td><b>1 800 000</b></td></tr>
+</table></div>
+<p><b>25/6/2006</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>131 Résultat net : bénéfice</td><td>32 000 000</td><td></td></tr>
+<tr><td>121 Report à nouveau (ancien)</td><td>500 000</td><td></td></tr>
+<tr><td>111 Réserve légale</td><td></td><td>3 200 000</td></tr>
+<tr><td>112 Réserve statutaire</td><td></td><td>2 250 000</td></tr>
+<tr><td>1181 Réserve facultative</td><td></td><td>12 000 000</td></tr>
+<tr><td>465 Associés, dividendes à payer</td><td></td><td>13 250 000</td></tr>
+<tr><td>121 Report à nouveau (nouveau)</td><td></td><td>1 800 000</td></tr>
+</table></div>
+<p><b>2 et 3.</b> Part de réserves par action : 17 450 000 ÷ 15 000 = 1 163,33 F.</p>
+<div class="tbl"><table>
+<tr><th>Valeur à 10 %</th><th>Anticipée</th><th>Non anticipée</th></tr>
+<tr><td>Dividende</td><td>1 536,67</td><td>836,67</td></tr>
+<tr><td><b>Valeur financière</b> (dividende ÷ 0,1)</td><td><b>15 366,67</b></td><td><b>8 366,67</b></td></tr>
+<tr><td>Dividende + réserves</td><td>2 700</td><td>2 000</td></tr>
+<tr><td><b>Valeur de rendement</b></td><td><b>27 000</b></td><td><b>20 000</b></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 3 — Troisième travail : annuités 2006</h2>
+<ul>
+<li><b>Immeuble ancien</b> : 40 000 000 ÷ 40 = 1 000 000.</li>
+<li><b>Nouvel immeuble</b> : 11 500 000 = 10 000 000 + 15 % de droits. Immeuble : 10 000 000 ÷ 20 × 6/12 = 250 000. Droits : 1 500 000 ÷ 3 = 500 000.</li>
+<li><b>Hangar</b> : 15 000 000 ÷ 25 × 2/12 = 100 000.</li>
+<li><b>M1</b> (24 000 000 F) : économique : 3 000 000 par an depuis le 1/7/2004. Fiscal dégressif : 12,5 % × 2,5 = 31,25 %, depuis mars 2004 :</li>
+</ul>
+<div class="tbl"><table>
+<tr><th>Année</th><th>Dégressif</th><th>Linéaire</th><th>Dérogatoire</th></tr>
+<tr><td>2004 (10 et 6 mois)</td><td>6 250 000</td><td>1 500 000</td><td>4 750 000</td></tr>
+<tr><td>2005</td><td>5 546 875</td><td>3 000 000</td><td>2 546 875</td></tr>
+<tr><td>2006 (6 mois)</td><td>1 906 738</td><td>1 500 000</td><td>406 738</td></tr>
+</table></div>
+<ul>
+<li><b>M2</b> : économique : 6 000 000 ÷ 6 × 3/12 = 250 000 ; accéléré : le double, 500 000 ; dérogatoire 250 000.</li>
+</ul>
+</section>
+<section class="box"><h2>Dossier 3 — Troisième travail : écritures</h2>
+<p><b>Hangar achevé</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>231 Bâtiments</td><td>15 000 000</td><td></td></tr>
+<tr><td>4451 État, TVA récupérable</td><td>2 700 000</td><td></td></tr>
+<tr><td>239 Bâtiments en cours</td><td></td><td>12 000 000</td></tr>
+<tr><td>481 Fournisseurs d’investissements</td><td></td><td>5 700 000</td></tr>
+</table></div>
+<p><b>Droits de mutation</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>202 Charges à répartir</td><td>1 500 000</td><td></td></tr>
+<tr><td>231 Bâtiments</td><td></td><td>1 500 000</td></tr>
+</table></div>
+<p><b>Dotations économiques</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>6811 Dotations, charges immobilisées</td><td>500 000</td><td></td></tr>
+<tr><td>6813 Dotations, immobilisations corporelles</td><td>3 100 000</td><td></td></tr>
+<tr><td>202 Charges à répartir</td><td></td><td>500 000</td></tr>
+<tr><td>2831 Amortissement des bâtiments</td><td></td><td>1 350 000</td></tr>
+<tr><td>2841 Amortissement du matériel</td><td></td><td>1 750 000</td></tr>
+</table></div>
+<p><b>Amortissements dérogatoires (M1 et M2)</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>851 Dotations aux provisions réglementées</td><td>656 738</td><td></td></tr>
+<tr><td>151 Amortissements dérogatoires</td><td></td><td>656 738</td></tr>
+</table></div>
+<p><b>Cession de M1</b> : valeur comptable 24 000 000 − 6 000 000 = 18 000 000. TVA à rendre : 2/5 de 4 320 000 = 1 728 000 (trois années entamées sur cinq).</p>
+<p><b>Prix de cession</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>241 Matériel et outillage</td><td>20 000 000</td><td></td></tr>
+<tr><td>822 Produits des cessions</td><td></td><td>20 000 000</td></tr>
+</table></div>
+<p><b>Sortie de M1</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>2841 Amortissement du matériel</td><td>6 000 000</td><td></td></tr>
+<tr><td>812 Valeur comptable des cessions</td><td>18 000 000</td><td></td></tr>
+<tr><td>241 Matériel et outillage</td><td></td><td>24 000 000</td></tr>
+</table></div>
+<p><b>TVA à reverser</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>812 Valeur comptable des cessions</td><td>1 728 000</td><td></td></tr>
+<tr><td>4441 État, TVA due</td><td></td><td>1 728 000</td></tr>
+</table></div>
+<p><b>Reprise du dérogatoire de M1</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>151 Amortissements dérogatoires</td><td>7 703 613</td><td></td></tr>
+<tr><td>861 Reprises de provisions réglementées</td><td></td><td>7 703 613</td></tr>
+</table></div>
+<p>Frais de cession : 15 % × 20 000 000 = 3 000 000, dont 1 000 000 déjà passé en frais bancaires. On lit que le reste est dû.</p>
+<p><b>Frais de cession</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>831 Charges HAO</td><td>3 000 000</td><td></td></tr>
+<tr><td>631 Frais bancaires</td><td></td><td>1 000 000</td></tr>
+<tr><td>471 Créditeurs divers</td><td></td><td>2 000 000</td></tr>
+</table></div>
+<p>Résultat de cession : 20 000 000 − 18 000 000 − 1 728 000 − 3 000 000 = <b>perte de 2 728 000 F</b>, hors reprise du dérogatoire.</p>
+<p><b>Matières premières</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>6032 Variation des stocks de matières</td><td>25 000 000</td><td></td></tr>
+<tr><td>32 Matières premières (initial)</td><td></td><td>25 000 000</td></tr>
+<tr><td>32 Matières premières (final)</td><td>27 500 000</td><td></td></tr>
+<tr><td>6032 Variation des stocks de matières</td><td></td><td>27 500 000</td></tr>
+</table></div>
+<p><b>Produits finis</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>736 Variation des produits finis</td><td>45 000 000</td><td></td></tr>
+<tr><td>36 Produits finis (initial)</td><td></td><td>45 000 000</td></tr>
+<tr><td>36 Produits finis (final)</td><td>42 500 000</td><td></td></tr>
+<tr><td>736 Variation des produits finis</td><td></td><td>42 500 000</td></tr>
+</table></div>
+<p><b>Dépréciations</b> : matières : 27 500 000 − 23 000 000 × 1,15 = <b>1 050 000</b>. Produits finis : 3 000 000 − 2 000 000 × 0,96 = <b>1 080 000</b>.</p>
+<p><b>Anciennes dépréciations reprises</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>392 Dépréciation des matières</td><td>800 000</td><td></td></tr>
+<tr><td>396 Dépréciation des produits finis</td><td>1 500 000</td><td></td></tr>
+<tr><td>7593 Reprises sur dépréciation des stocks</td><td></td><td>2 300 000</td></tr>
+</table></div>
+<p><b>Nouvelles dépréciations</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>6593 Charges provisionnées sur stocks</td><td>2 130 000</td><td></td></tr>
+<tr><td>392 Dépréciation des matières</td><td></td><td>1 050 000</td></tr>
+<tr><td>396 Dépréciation des produits finis</td><td></td><td>1 080 000</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Dossier 3 — Quatrième travail</h2>
+<p><b>1.</b> La loi OHADA interdit d’émettre de nouvelles actions de numéraire tant que les anciennes ne sont pas <b>entièrement libérées</b>.</p>
+<p><b>2.</b></p>
+<p><b>1/10/2007 : appel du dernier quart</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4613 Actionnaires, capital appelé non versé</td><td>75 000 000</td><td></td></tr>
+<tr><td>109 Actionnaires, capital non appelé</td><td></td><td>75 000 000</td></tr>
+<tr><td>1011 Capital souscrit, non appelé</td><td>75 000 000</td><td></td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td></td><td>75 000 000</td></tr>
+</table></div>
+<p><b>Libération</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>521 Banque</td><td>70 000 000</td><td></td></tr>
+<tr><td>4616 Associés, versements anticipés</td><td>5 000 000</td><td></td></tr>
+<tr><td>4613 Actionnaires, capital appelé non versé</td><td></td><td>75 000 000</td></tr>
+<tr><td>1012 Capital appelé, non versé</td><td>75 000 000</td><td></td></tr>
+<tr><td>1013 Capital appelé, versé</td><td></td><td>75 000 000</td></tr>
+</table></div>
+<p><b>3.</b> 200 000 000 ÷ 20 000 = 10 000 actions nouvelles, dont 2 000 pour Seck et <b>8 000 pour les anciens</b>.</p>
+<p>\(\displaystyle V'=\frac{15\,000\times30\,000+10\,000\times25\,000}{25\,000}=28\,000\)</p>
+<p>L’action ancienne perd 2 000 F. Le droit : 15 000 droits pour 8 000 actions, soit \(ds=\frac{8}{15}(28\,000-25\,000)=\) <b>1 600 F</b>.</p>
+<p><b>4.</b> Coût de la renonciation : 2 000 − 1 600 = 400 F par action, soit 400 × 15 000 = <b>6 000 000 F</b>. C’est l’avantage de Seck : 2 000 × 3 000.</p>
+<p><b>5.</b> Versements : 10 000 × (10 000 + 5 000) + 2 000 × 10 000 = 170 000 000 F.</p>
+<p><b>15/10/2007 : versements</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>521 Banque</td><td>170 000 000</td><td></td></tr>
+<tr><td>4615 Associés, versements reçus</td><td></td><td>150 000 000</td></tr>
+<tr><td>4616 Associés, versements anticipés</td><td></td><td>20 000 000</td></tr>
+</table></div>
+<p><b>Réalisation</b></p>
+<div class="tbl"><table>
+<tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr>
+<tr><td>4615 Associés, versements reçus</td><td>150 000 000</td><td></td></tr>
+<tr><td>109 Actionnaires, capital non appelé</td><td>100 000 000</td><td></td></tr>
+<tr><td>1011 Capital souscrit, non appelé</td><td></td><td>100 000 000</td></tr>
+<tr><td>1013 Capital appelé, versé</td><td></td><td>100 000 000</td></tr>
+<tr><td>1051 Prime d’émission</td><td></td><td>50 000 000</td></tr>
+</table></div>
+<p><b>6.</b> Samba avait 70 % × 15 000 = 10 500 actions, donc 70 % des voix, plus que les 2/3. Avec 5 250 droits, il souscrit 5 250 × 8/15 = 2 800 actions. Il en a 13 300 sur 25 000, soit <b>53,2 %</b> : il garde la majorité simple, mais <b>ne décide plus seul</b> aux 2/3 des voix (article 36).</p>
+</section>
+<section class="box piege"><h2>À savoir</h2>
+<p>Les numéros de comptes suivent le SYSCOA, en vigueur à la date du sujet. Les montants sont en francs CFA ; les coûts unitaires affichés sont arrondis, mais les totaux sont calculés sans arrondi.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
