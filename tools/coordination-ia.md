@@ -3258,3 +3258,7 @@ Deux sujets ajoutés avec corrigé : maths 2013 (ressources et compétence) et m
 ### 2026-12-26 — Dot — Lecteur CFEE à 320 px : largeur des documents
 - QA réelle du nouveau sujet français 2013 : catalogue à 305/305 px, mais documents intégrés étroits (sujet 192/231 px, corrigé 168/179 px). Les règles de récupération d'espace visaient seulement les liens locaux corriges/ ; après déplacement dans Collège, les liens CFEE sont ../../../concours/cfee/corriges/. Extension ciblée des règles CSS à ces parcours ; cache du lecteur CFEE versionné par rattacher-cfee-college.py. Aucun changement de styles des autres examens.
 - Nouveau sujet et corrigé 2013 : protection des mots longs et retrait de trois marqueurs de titre superflus, source TXT et générateur synchronisés. Aucun changement des énoncés, réponses, PDF, nombre de cartes ou liens. Cache v1020. Vérification du rendu intégré à 320/390 px après Pages.
+
+
+### 2026-12-26 — Dot — Dernier contrôle CFEE mobile, anciennes transcriptions
+- Après #606, sujet et corrigé 2013 à 320 px : 208/208 et 204/204 ; à 390 px : 293/293 et 274/274. Catalogue 305/305 et 375/375. Le contrôle complémentaire EDD 2022 a identifié le titre ancien à 208/225, corrigé 204/204. Correction d'affichage limitée aux HTML des sujets/corrigés CFEE de même origine : le lecteur ajoute une règle média de retour à la ligne pour les titres et mots longs dans les documents de moins de 300 px, sans modifier leurs fichiers ; les PDF et autres examens sont inchangés. Version JS du CFEE v2, cache v1021. Contrôles après Pages.

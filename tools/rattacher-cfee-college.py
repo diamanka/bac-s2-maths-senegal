@@ -66,6 +66,7 @@ def relocate_catalog(s):
     s = re.sub(r'\b(href|src)="((?:sujets|corriges)/[^"]+)"', r'\1="../../../concours/cfee/\2"', s)
     # Version du lecteur étroit propre au CFEE, sans modifier les liens documentaires.
     s = re.sub(r'annales-ui\.css(?:\?v=\d+)?', 'annales-ui.css?v=3', s)
+    s = re.sub(r'annales-ui\.js(?:\?v=\d+)?', 'annales-ui.js?v=2', s)
     return s
 
 def decouper(catalog):
@@ -138,7 +139,7 @@ def pages_matieres(root, catalog):
         d = root / NEW / slug
         d.mkdir(parents=True, exist_ok=True)
         # la feuille annales-ui.css est appelée au début du contenu de la page modèle, avant l'en-tête
-        (d / "index.html").write_text(re.sub(r'annales-ui\.css(?:\?v=\d+)?', 'annales-ui.css?v=3', nav(corps(s, page), "../../../")), encoding="utf-8")
+        (d / "index.html").write_text(re.sub(r'annales-ui\.js(?:\?v=\d+)?', 'annales-ui.js?v=2', re.sub(r'annales-ui\.css(?:\?v=\d+)?', 'annales-ui.css?v=3', nav(corps(s, page), "../../../"))), encoding="utf-8")
         blocs += (f'<a class="serie mat" href="{slug}/" style="--c1:{c1};--c2:{c2}"><span class="deco" aria-hidden="true">{deco}</span><span class="lt">{icone}</span><b>{nom}</b>'
                   f'<small>{desc}</small><small>{len(L)} sujet{"s" if len(L) > 1 else ""} · {P["fiches"]} fiches · {P["exercices"]} exercices corrigés</small></a>')
     assert sum(map(len, rangees.values())) == len(cartes) == len(random_subjects(catalog)), "Des sujets CFEE ont été perdus au classement"

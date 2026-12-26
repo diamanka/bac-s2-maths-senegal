@@ -143,6 +143,13 @@
       frame.addEventListener('load', () => {
         try {
           const doc = frame.contentDocument; if (!doc) return;
+          // Les anciennes transcriptions CFEE peuvent avoir un titre trop long pour le lecteur mobile imbriqué.
+          // La feuille demeure intacte : la protection est uniquement visuelle, sur les HTML de même origine.
+          if (/\/concours\/cfee\/(?:sujets|corriges)\/[^/]+\.html$/i.test(new URL(frame.src).pathname)) {
+            const style = doc.createElement('style');
+            style.textContent = '@media(max-width:300px){html,body,h1,h2,h3,.box,.box li{overflow-wrap:anywhere;hyphens:auto}h1{font-size:clamp(1.35rem,6vw,2rem)}}';
+            doc.head.append(style);
+          }
           if(doc.querySelector('meta[name=annales-sujet-transcrit]'))frame.classList.add('ann-frame-document');
           const main = doc.querySelector('main');
           const fit = () => {
