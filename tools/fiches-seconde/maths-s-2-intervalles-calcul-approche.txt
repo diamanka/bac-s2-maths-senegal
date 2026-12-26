@@ -1,0 +1,75 @@
+# Intervalles et calcul approché | 📏
+= À retenir
+- Un **intervalle** est l'ensemble de tous les réels compris entre deux bornes, ou situés d'un même côté d'une borne.
+- L'intervalle borné $[a;b]$ a pour **centre** $c=\dfrac{a+b}{2}$ et pour **rayon** $r=\dfrac{b-a}{2}$.
+- $x\in[a;b]$ équivaut à $\lvert x-c\rvert\leq r$. Avec des bornes exclues, on met $<$.
+- **Encadrer une différence** : on ne soustrait jamais deux encadrements ; on ajoute l'encadrement de l'opposé.
+- La **partie entière** $E(x)$ est le plus grand entier **inférieur ou égal** à $x$.
+= Formules à connaître
+|Écriture|Inégalité|Nature|
+|$[a;b]$|$a\leq x\leq b$|fermé, borné|
+|$]a;b[$|$a<x<b$|ouvert, borné|
+|$[a;b[$|$a\leq x<b$|semi-ouvert|
+|$[a;+\infty[$|$x\geq a$|non borné|
+|$]-\infty;b[$|$x<b$|non borné|
+Si $a\leq x\leq b$ et $c\leq y\leq d$ :
+|Opération|Encadrement|Condition|
+|Somme|$a+c\leq x+y\leq b+d$|toujours|
+|Opposé|$-d\leq-y\leq-c$|toujours|
+|Différence|$a-d\leq x-y\leq b-c$|toujours|
+|Produit|$ac\leq xy\leq bd$|bornes **positives**|
+|Inverse|$\dfrac1d\leq\dfrac1y\leq\dfrac1c$|$c>0$|
+|Carré|$a^2\leq x^2\leq b^2$|$a\geq0$|
+= Vocabulaire clé
+- **Intersection** $I\cap J$ : réels qui sont dans $I$ **et** dans $J$. **Réunion** $I\cup J$ : dans $I$ **ou** dans $J$ (ou les deux).
+- **Amplitude** de $[a;b]$ : $b-a$, le double du rayon.
+- **Valeur approchée** de $x$ à $\varepsilon$ près : tout réel $a$ tel que $\lvert x-a\rvert\leq\varepsilon$.
+- **Approximation décimale d'ordre $n$ par défaut** : le décimal à $n$ chiffres après la virgule obtenu en coupant, pour un réel positif ; **par excès** : le suivant.
+- **Arrondi d'ordre $n$** : le décimal à $n$ chiffres après la virgule le plus proche de $x$.
+= 1. Représenter les intervalles
+svg:<svg viewBox="0 0 420 150" role="img" aria-label="Deux intervalles et leur intersection" font-family="system-ui,sans-serif" font-size="14"><g stroke="currentColor" stroke-width="1.6"><path d="M15 40H405M15 85H405M15 130H405"/></g><path d="M80 40H260" stroke="#1b5fc4" stroke-width="7"/><path d="M200 85H350" stroke="#1e8449" stroke-width="7"/><path d="M200 130H260" stroke="#c0392b" stroke-width="7"/><g fill="none" stroke-width="3"><path d="M88 28H80V52H88M252 28H260V52H252" stroke="#1b5fc4"/><path d="M192 73H200V97H192M342 73H350V97H342" stroke="#1e8449"/><path d="M192 118H200V142H192M252 118H260V142H252" stroke="#c0392b"/></g><g font-weight="700" text-anchor="middle"><text x="170" y="24" fill="#1b5fc4">I = [−2 ; 4]</text><text x="290" y="68" fill="#1e8449">J = ]2 ; 7]</text><text x="320" y="122" fill="#c0392b">I ∩ J = ]2 ; 4]</text></g></svg>
+cap:Le crochet tourné vers l'intérieur prend la borne ; tourné vers l'extérieur, il l'exclut.
+Ici $I\cup J=[-2;7]$. Les infinis ont **toujours** un crochet tourné vers l'extérieur.
+= 2. Quatre écritures pour un même intervalle
+|Intervalle|Inégalités|Valeur absolue|Distance|
+|$[1;7]$|$1\leq x\leq7$|$\lvert x-4\rvert\leq3$|$x$ est à 3 au plus de 4|
+On passe de la première à la troisième en calculant le **centre** ($4$) puis le **rayon** ($3$).
+= 3. Encadrer et arrondir
+Avec $\sqrt2=1{,}414\,213\ldots$ :
+- encadrement d'ordre 2 : $1{,}41<\sqrt2<1{,}42$ ;
+- approximation d'ordre 2 par défaut : $1{,}41$ ; par excès : $1{,}42$ ;
+- arrondi d'ordre 3 : $1{,}414$, car le chiffre suivant est 2 (inférieur à 5).
+**Partie entière** : $E(3{,}8)=3$ ; $E(5)=5$ ; mais $E(-2{,}3)=-3$, car $-3\leq-2{,}3<-2$.
+**Ordre de grandeur** : on arrondit chaque facteur à un chiffre. $398\times0{,}0521\approx400\times0{,}05=20$ (valeur exacte : $20{,}7358$).
+= 4. L'incertitude dans la vie courante
+Aucune mesure n'est exacte. Écrire « longueur $=12{,}4$ cm à $0{,}1$ cm près », c'est dire que $12{,}3\leq\ell\leq12{,}5$. L'**incertitude absolue** est $0{,}1$ cm ; l'**incertitude relative** est $\dfrac{0{,}1}{12{,}4}\approx0{,}8\,\%$.
+=ex Exemple résolu : encadrer l'aire d'un champ
+Un champ rectangulaire mesure $80$ m sur $45$ m, chaque dimension étant connue à $0{,}5$ m près.
+$79{,}5\leq L\leq80{,}5$ et $44{,}5\leq\ell\leq45{,}5$. Tout est positif, on multiplie : $3\,537{,}75\leq\mathcal A\leq3\,662{,}75$.
+Périmètre : $L+\ell$ est entre $124$ et $126$, donc $248\leq\mathcal P\leq252$ (en mètres).
+=meth Méthode type
+1. Pour $x-y$ : écrire l'encadrement de $-y$ (l'ordre change), puis **ajouter**.
+2. Pour $\dfrac xy$ : encadrer $\dfrac1y$, puis multiplier par $x$ (tout doit être positif).
+3. Si une borne est négative, ne pas multiplier directement : passer par les opposés.
+4. Pour $I\cap J$ : dessiner les deux intervalles l'un sous l'autre et garder la partie commune.
+=piege Pièges à éviter
+- $E(-2{,}3)=-3$, pas $-2$.
+- De $-3\leq x\leq2$, on ne tire **pas** $9\leq x^2\leq4$. La bonne réponse est $0\leq x^2\leq9$.
+- Arrondir à chaque étape : les erreurs s'accumulent. On arrondit seulement à la fin.
+=exo Série d'exercices
+E [Traduire] Écrire avec des intervalles : a) $-1<x\leq5$ ; b) $x\geq3$ ; c) $x<-2$ ou $x>4$.
+C a) $]-1;5]$. // b) $[3;+\infty[$. // c) $]-\infty;-2[\,\cup\,]4;+\infty[$.
+E [Intersection, réunion] Déterminer $I\cap J$ et $I\cup J$ : a) $I=[-3;2]$, $J=[0;6[$ ; b) $I=]-\infty;1]$, $J=]1;5]$.
+C a) $I\cap J=[0;2]$ et $I\cup J=[-3;6[$. // b) $1$ est dans $I$ mais pas dans $J$ : $I\cap J=\varnothing$ ; $I\cup J=]-\infty;5]$.
+E [Centre et rayon] Donner le centre et le rayon de $[-4;10]$, puis écrire $x\in[-4;10]$ avec une valeur absolue.
+C $c=\dfrac{-4+10}2=3$ et $r=\dfrac{10-(-4)}2=7$. // $x\in[-4;10]\iff\lvert x-3\rvert\leq7$.
+E [Valeur absolue vers intervalle] Traduire par un intervalle ou une réunion : a) $\lvert x+2\rvert<5$ ; b) $\lvert x-1\rvert\geq3$.
+C a) Centre $-2$, rayon $5$ : $]-7;3[$. // b) $]-\infty;-2]\cup[4;+\infty[$.
+E [Encadrements] On donne $2\leq x\leq3$ et $4\leq y\leq5$. Encadrer $x+y$, $x-y$, $xy$ et $\dfrac xy$.
+C $6\leq x+y\leq8$. // $-5\leq-y\leq-4$ donc $-3\leq x-y\leq-1$. // $8\leq xy\leq15$. // $\dfrac15\leq\dfrac1y\leq\dfrac14$ donc $\dfrac25\leq\dfrac xy\leq\dfrac34$.
+E [Bornes négatives] On donne $-3\leq a\leq-1$ et $2\leq b\leq4$. Encadrer $ab$ et $a^2$.
+C $1\leq-a\leq3$, donc $2\leq-ab\leq12$ et $\mathbf{-12\leq ab\leq-2}$. // $a^2=(-a)^2$, donc $\mathbf{1\leq a^2\leq9}$.
+E [Calculatrice] On donne $\sqrt{11}=3{,}316\,62\ldots$ Donner la partie entière, l'approximation d'ordre 2 par défaut et par excès, l'arrondi d'ordre 3 de $\sqrt{11}$, puis la partie entière de $-\sqrt{11}$.
+C $E(\sqrt{11})=3$ ; par défaut $3{,}31$ ; par excès $3{,}32$ ; arrondi d'ordre 3 : $3{,}317$. // $-4\leq-3{,}31\ldots<-3$, donc $E(-\sqrt{11})=\mathbf{-4}$.
+E [Problème] Un disque a un rayon $R$ tel que $4{,}9\leq R\leq5{,}1$ (en cm). Avec $3{,}14<\pi<3{,}15$, encadrer son aire et son périmètre.
+C $24{,}01\leq R^2\leq26{,}01$, donc $75{,}3914<\pi R^2<81{,}9315$ : l'aire est entre $75{,}3$ et $82\ \text{cm}^2$. // $9{,}8\leq2R\leq10{,}2$, donc $30{,}772<2\pi R<32{,}13$ : le périmètre est entre $30{,}7$ et $32{,}2$ cm.

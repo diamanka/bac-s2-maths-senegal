@@ -1,0 +1,77 @@
+# Polynômes et fractions rationnelles | ✂️
+= À retenir
+- Un **polynôme** est une somme de termes $a_kx^k$ ($k$ entier naturel). Son **degré** est le plus grand exposant dont le coefficient n'est pas nul.
+- Deux polynômes sont égaux $\iff$ ils ont le même degré et les **mêmes coefficients**.
+- $\alpha$ est un **zéro** (ou racine) de $P$ lorsque $P(\alpha)=0$.
+- **Théorème clé** : $P(\alpha)=0\iff P(x)$ se factorise par $(x-\alpha)$.
+- Une **fraction rationnelle** $\dfrac{P(x)}{Q(x)}$ existe seulement si $Q(x)\neq0$.
+= Formules à connaître
+|Identité|Développement ou factorisation|
+|Cube d'une somme|$(a+b)^3=a^3+3a^2b+3ab^2+b^3$|
+|Cube d'une différence|$(a-b)^3=a^3-3a^2b+3ab^2-b^3$|
+|Différence de cubes|$a^3-b^3=(a-b)(a^2+ab+b^2)$|
+|Somme de cubes|$a^3+b^3=(a+b)(a^2-ab+b^2)$|
+|Degré d'un produit|$\deg(PQ)=\deg P+\deg Q$|
+|Division euclidienne|$P(x)=(x-\alpha)Q(x)+P(\alpha)$|
+= Vocabulaire clé
+- **Monôme** : un seul terme, comme $-5x^3$ (coefficient $-5$, degré $3$).
+- **Quotient** $Q(x)$ et **reste** de la division de $P(x)$ par $x-\alpha$. Le reste est le nombre $P(\alpha)$.
+- **Schéma de Hörner** : tableau rapide pour calculer $P(\alpha)$ et les coefficients du quotient.
+- **Condition d'existence** : ensemble des $x$ pour lesquels le dénominateur n'est pas nul.
+= 1. Factoriser par x − α : trois méthodes
+Exemple : $P(x)=x^3-4x^2+x+6$. On remarque $P(2)=8-16+2+6=0$ : on peut factoriser par $x-2$.
+**Méthode 1, Hörner** : on descend le premier coefficient, puis on multiplie par $2$ et on ajoute.
+|$\alpha=2$|$1$|$-4$|$1$|$6$|
+|× 2| |$2$|$-4$|$-6$|
+|résultat|$1$|$-2$|$-3$|$\mathbf0$ (reste)|
+Donc $P(x)=(x-2)(x^2-2x-3)$.
+**Méthode 2, identification** : $P(x)=(x-2)(ax^2+bx+c)=ax^3+(b-2a)x^2+(c-2b)x-2c$. On compare : $a=1$, $b=-2$, $c=-3$.
+**Méthode 3, division euclidienne** : on pose la division comme avec des nombres.
+Enfin $x^2-2x-3=(x+1)(x-3)$, donc $P(x)=(x-2)(x+1)(x-3)$ : trois zéros, $-1$, $2$ et $3$.
+repere: -3 5 -7 7 ; crb b - x**3-4*x*x+x+6 ; pt -1 0 −1 ; pt 2 0 2 ; pt 3 0 3
+cap:Les zéros du polynôme sont les abscisses des points où la courbe coupe l'axe horizontal.
+= 2. Trouver une racine évidente
+On essaie $0$, $1$, $-1$, $2$, $-2$, $3$, $-3$. Si les coefficients sont entiers, une racine entière **divise toujours** le terme constant : pour $x^3-4x^2+x+6$, il suffit d'essayer les diviseurs de $6$.
+= 3. Étudier le signe d'un polynôme factorisé
+|$x$|$-\infty$ à $-1$|$-1$ à $2$|$2$ à $3$|$3$ à $+\infty$|
+|$x+1$|$-$|$+$|$+$|$+$|
+|$x-2$|$-$|$-$|$+$|$+$|
+|$x-3$|$-$|$-$|$-$|$+$|
+|$P(x)$|$\mathbf-$|$\mathbf+$|$\mathbf-$|$\mathbf+$|
+= 4. Fractions rationnelles
+**Existence** : $F(x)=\dfrac{x^2-4}{x^2-5x+6}$ existe si $x^2-5x+6\neq0$, donc $x\neq2$ et $x\neq3$.
+**Simplifier** : $F(x)=\dfrac{(x-2)(x+2)}{(x-2)(x-3)}=\dfrac{x+2}{x-3}$, valable seulement pour $x\neq2$ et $x\neq3$.
+**Zéros** : ceux du numérateur **qui sont permis**. Ici $-2$ seulement ($2$ est interdit).
+**Décomposer** : $\dfrac{x+2}{x-3}=\dfrac{(x-3)+5}{x-3}=1+\dfrac5{x-3}$.
+=ex Exemple résolu : une inéquation
+Résoudre $\dfrac{x+2}{x-3}\leq0$. Le quotient a le signe du produit $(x+2)(x-3)$ : négatif entre $-2$ et $3$. $-2$ convient (quotient nul), $3$ est interdit : $S=[-2;3[$.
+=meth Méthode type
+1. Chercher une racine $\alpha$, calculer $P(\alpha)$ et écrire « $P(\alpha)=0$, donc $P$ se factorise par $x-\alpha$ ».
+2. Trouver le quotient avec Hörner, puis factoriser le trinôme obtenu.
+3. Pour une fraction : **toujours** commencer par les valeurs interdites.
+4. Pour une inéquation : tout dans un membre, même dénominateur, tableau de signes.
+=piege Pièges à éviter
+- Oublier un coefficient $0$ dans Hörner : $x^3-7x+6$ s'écrit $1,\ 0,\ -7,\ 6$.
+- Simplifier des termes d'une somme : dans $\dfrac{x+2}{x+3}$, rien ne se simplifie.
+- « Produit en croix » dans une inéquation : on ne connaît pas le signe du dénominateur.
+=exo Série d'exercices
+E [Vocabulaire] Donner le degré et le coefficient de $x^2$ de $A(x)=(2x-1)(x^2+3x-4)$.
+C $A(x)=2x^3+6x^2-8x-x^2-3x+4=2x^3+5x^2-11x+4$. // **Degré 3, coefficient de $x^2$ : 5.**
+E [Égalité] Trouver $a$, $b$, $c$ tels que $x^3-2x^2-x+2=(x-1)(ax^2+bx+c)$ pour tout $x$.
+C Développement : $ax^3+(b-a)x^2+(c-b)x-c$. // $a=1$, $b-a=-2$ donc $b=-1$, $c=-2$ ; contrôle : $c-b=-1$. // $\mathbf{a=1,\ b=-1,\ c=-2}$.
+E [Hörner] On pose $P(x)=x^3-7x+6$. Calculer $P(1)$, puis factoriser $P(x)$ complètement.
+C $P(1)=1-7+6=0$. Hörner avec $1,0,-7,6$ : quotient $x^2+x-6=(x-2)(x+3)$. // $P(x)=\mathbf{(x-1)(x-2)(x+3)}$.
+E [Reste] Quel est le reste de la division de $2x^3-x^2+4x-5$ par $x+1$ ? Donner le quotient.
+C Reste : $P(-1)=-2-1-4-5=\mathbf{-12}$. // Hörner avec $\alpha=-1$ : $2,\ -3,\ 7,\ -12$. Quotient $\mathbf{2x^2-3x+7}$.
+E [Équation] Résoudre $2x^3+3x^2-11x-6=0$.
+C $P(2)=16+12-22-6=0$. Hörner : $2,\ 7,\ 3$, donc $(x-2)(2x^2+7x+3)$. // $\Delta=49-24=25$ : $x=-3$ ou $x=-\dfrac12$. // $\mathbf{S=\left\{-3;-\dfrac12;2\right\}}$.
+E [Cubes] Factoriser $8x^3-27$ et $x^3+1$ ; en déduire les solutions réelles de $x^3+1=0$.
+C $8x^3-27=(2x-3)(4x^2+6x+9)$ ; $x^3+1=(x+1)(x^2-x+1)$. // $x^2-x+1$ a $\Delta=-3<0$ : la seule solution est $\mathbf{-1}$.
+E [Fraction] $F(x)=\dfrac{x^2+x-6}{x^2-4}$. Condition d'existence, simplification, zéros.
+C $x\neq2$ et $x\neq-2$. // $F(x)=\dfrac{(x-2)(x+3)}{(x-2)(x+2)}=\dfrac{x+3}{x+2}$. // Un seul zéro : $\mathbf{-3}$.
+E [Décomposer] Trouver $a$, $b$, $c$ tels que $\dfrac{x^2-x+3}{x-2}=ax+b+\dfrac{c}{x-2}$ pour $x\neq2$.
+C Division par $x-2$, Hörner avec $1,-1,3$ : $1,\ 1,\ 5$. // $\mathbf{x+1+\dfrac5{x-2}}$ : $a=1$, $b=1$, $c=5$.
+E [Inéquation] Résoudre $\dfrac{2x-1}{x+3}\geq1$.
+C $\dfrac{2x-1-(x+3)}{x+3}=\dfrac{x-4}{x+3}\geq0$, avec $x\neq-3$. // $\mathbf{S=]-\infty;-3[\,\cup\,[4;+\infty[}$.
+E [Synthèse] Étudier le signe de $P(x)=(x-1)(x-2)(x+3)$ et résoudre $P(x)<0$.
+C Signes sur $]-\infty;-3[$, $]-3;1[$, $]1;2[$, $]2;+\infty[$ : $-,+,-,+$. // $\mathbf{S=]-\infty;-3[\,\cup\,]1;2[}$.

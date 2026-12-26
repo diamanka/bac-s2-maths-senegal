@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repérage cartésien et équations de droites – Fiche leçon Seconde S · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📍</div><h1>Repérage cartésien et équations de droites</h1><p>Fiche leçon · Seconde S · Mathématiques · Chapitre 5 · 10 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/maths/#fiches">← Mathématiques, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un <b>repère cartésien</b> \((O;\vec\imath,\vec\jmath)\) : un point \(O\) et deux vecteurs <b>non colinéaires</b>. \(M(x;y)\) signifie \(\vec{OM}=x\vec\imath+y\vec\jmath\).</li>
+<li>\(\vec{AB}\,(x_B-x_A\,;\,y_B-y_A)\) : « arrivée moins départ ».</li>
+<li>\(\vec u(x;y)\) et \(\vec v(x';y')\) sont <b>colinéaires</b> \(\iff\) leur <b>déterminant</b> \(xy'-yx'\) est <b>nul</b>.</li>
+<li>Toute droite a une équation \(ax+by+c=0\) avec \((a;b)\neq(0;0)\) ; un vecteur directeur est \(\vec u(-b;a)\).</li>
+<li>Équation réduite \(y=mx+p\) : <b>coefficient directeur</b> \(m\), vecteur directeur \(\vec u(1;m)\).</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Objet</th><th>Formule</th></tr>
+<tr><td>Mesure algébrique</td><td>\(\overline{AB}=x_B-x_A\) (droite graduée)</td></tr>
+<tr><td>Milieu de \([AB]\)</td><td>\(\left(\dfrac{x_A+x_B}2;\dfrac{y_A+y_B}2\right)\)</td></tr>
+<tr><td>Barycentre de \((A,a)\), \((B,b)\)</td><td>\(x_G=\dfrac{ax_A+bx_B}{a+b}\)</td></tr>
+<tr><td>Déterminant</td><td>\(\det(\vec u,\vec v)=xy'-yx'\)</td></tr>
+<tr><td>Changement d'origine en \(\Omega(\alpha;\beta)\)</td><td>\(x=X+\alpha\) ; \(y=Y+\beta\)</td></tr>
+<tr><td>Coefficient directeur</td><td>\(m=\dfrac{y_B-y_A}{x_B-x_A}\) si \(x_A\neq x_B\)</td></tr>
+<tr><td>Équations paramétriques</td><td>\(x=x_A+\alpha t\) ; \(y=y_A+\beta t\), \(t\in\mathbb R\)</td></tr>
+<tr><td>Droites parallèles</td><td>même coefficient directeur \(m=m'\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Vecteur directeur</b> d'une droite : tout vecteur non nul ayant la direction de la droite.</li>
+<li><b>Mesure algébrique</b> \(\overline{AB}\) : distance affectée d'un signe ; \(\overline{BA}=-\overline{AB}\) et \(\overline{AB}+\overline{BC}=\overline{AC}\).</li>
+<li><b>Paramètre</b> : le réel \(t\) qui, en variant, fait décrire toute la droite au point \(M\).</li>
+<li><b>Thalès, version algébrique</b> : si des parallèles coupent deux droites en \(A,B,C\) et \(A',B',C'\), alors \(\dfrac{\overline{AB}}{\overline{AC}}=\dfrac{\overline{A'B'}}{\overline{A'C'}}\).</li>
+</ul>
+</section>
+<section class="box"><h2>1. Coordonnées d'un point et d'un vecteur</h2>
+<div class="fig"><svg viewBox="0 0 382 294" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M59 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M103 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M147 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M235 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M279 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M323 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M367 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H367M59 279V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="47" y="250">0</text><text x="99" y="251">1</text><text x="46" y="196">1</text></g><path d="M103 191L271.8 64.4" stroke="#c0392b" stroke-width="2.8"/><path d="M279 59L266.4 62.2L272.4 70.2Z" fill="#c0392b"/><text x="198.4" y="117.8" fill="#c0392b" font-weight="700">AB</text><circle cx="103" cy="191" r="4" fill="#c0392b"/><text x="110" y="184" fill="currentColor" font-weight="700">A</text><circle cx="279" cy="59" r="4" fill="#c0392b"/><text x="286" y="52" fill="currentColor" font-weight="700">B</text><path d="M103 191L279 191" stroke="#1b5fc4" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M279 191L279 59" stroke="#16a085" stroke-width="2.4" stroke-dasharray="6 4"/><circle cx="191" cy="125" r="4" fill="#c0392b"/><text x="198" y="118" fill="currentColor" font-weight="700">I</text></svg>
+<p class="cap">A(1 ; 1) et B(5 ; 4) : le vecteur AB a pour coordonnées (4 ; 3) et le milieu est I(3 ; 2,5).</p></div>
+</section>
+<section class="box"><h2>2. Le déterminant, outil de colinéarité</h2>
+<p>\(\vec u(6;-4)\) et \(\vec v(-9;6)\) : \(6\times6-(-4)\times(-9)=36-36=0\), donc colinéaires (\(\vec v=-\dfrac32\vec u\)).</p>
+<p>Pour prouver que \(A\), \(B\), \(C\) sont alignés, on calcule \(\det(\vec{AB},\vec{AC})\).</p>
+</section>
+<section class="box"><h2>3. Trouver l'équation d'une droite</h2>
+<p>\(M(x;y)\) est sur la droite passant par \(A\) et dirigée par \(\vec u\) lorsque \(\det(\vec{AM},\vec u)=0\).</p>
+<p>Avec \(A(1;2)\) et \(\vec u(3;-1)\) : \((x-1)\times(-1)-(y-2)\times3=0\), soit \(-x-3y+7=0\), ou \(x+3y-7=0\).</p>
+<div class="fig"><svg viewBox="0 0 426 250" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M59 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M103 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M147 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M235 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M279 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M323 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M367 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M411 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H411" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H411" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H411" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H411" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H411" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H411" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H411M59 235V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="47" y="206">0</text><text x="99" y="207">1</text><text x="46" y="152">1</text></g><path d="M15 73.7L411 205.7" stroke="#1b5fc4" stroke-width="2.6"/><text x="392" y="185.7" fill="#1b5fc4" font-weight="700">D</text><circle cx="103" cy="103" r="4" fill="#c0392b"/><text x="110" y="96" fill="currentColor" font-weight="700">A</text><path d="M103 103L226.5 144.2" stroke="#c0392b" stroke-width="2.8"/><path d="M235 147L225.2 138.5L222 147.9Z" fill="#c0392b"/><text x="173.8" y="116.5" fill="#c0392b" font-weight="700">u</text><circle cx="367" cy="191" r="4" fill="#c0392b"/><text x="374" y="184" fill="currentColor" font-weight="700">E</text></svg>
+<p class="cap">La droite x + 3y − 7 = 0 passe par A(1 ; 2) et E(7 ; 0) ; u(3 ; −1) la dirige.</p></div>
+<div class="tbl"><table>
+<tr><th>Droite</th><th>Équation</th><th>Vecteur directeur</th></tr>
+<tr><td>horizontale</td><td>\(y=k\)</td><td>\((1;0)\)</td></tr>
+<tr><td>verticale (pas d'équation réduite)</td><td>\(x=k\)</td><td>\((0;1)\)</td></tr>
+<tr><td>passe par l'origine</td><td>\(ax+by=0\)</td><td>\((-b;a)\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>4. Équations paramétriques</h2>
+<p>\(x=1+3t\) ; \(y=2-t\) représente la même droite : pour \(t=0\) on est en \(A\), pour \(t=1\) en \((4;1)\), pour \(t=2\) en \((7;0)\).</p>
+<p><b>Vers une équation cartésienne</b> : éliminer \(t\). Ici \(t=2-y\), donc \(x=1+3(2-y)\), soit \(x+3y-7=0\).</p>
+<p><b>Dans l'autre sens</b> : lire un point et un vecteur directeur \((-b;a)\).</p>
+</section>
+<section class="box"><h2>5. Changer d'origine</h2>
+<p>Si la nouvelle origine est \(\Omega(\alpha;\beta)\), un point \(M\) a pour nouvelles coordonnées \(X=x-\alpha\), \(Y=y-\beta\). Les coordonnées des <b>vecteurs</b> ne changent pas. Cela sert à étudier des courbes comme \(y=(x-2)^2+1\) : dans le repère d'origine \(\Omega(2;1)\), elle devient \(Y=X^2\).</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : droites parallèles et intersection</h2>
+<p>\((D):2x-y+1=0\) et \((D'):x+y-4=0\). Vecteurs directeurs \(\vec u(1;2)\) et \(\vec{u'}(-1;1)\) : déterminant \(1\times1-2\times(-1)=3\neq0\), les droites sont <b>sécantes</b>.</p>
+<p>En ajoutant les équations : \(3x-3=0\), \(x=1\), puis \(y=3\). Elles se coupent en \((1;3)\).</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Droite par deux points : calculer \(\vec{AB}\), puis écrire \(\det(\vec{AM},\vec{AB})=0\).</li>
+<li><b>Vérifier</b> l'équation avec les coordonnées des deux points.</li>
+<li>Parallèle à \(ax+by+c=0\) passant par \(A\) : garder \(ax+by\) et calculer la nouvelle constante.</li>
+<li>Système paramétrique : reconnaître le point (\(t=0\)) et le vecteur (coefficients de \(t\)).</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Le vecteur directeur de \(ax+by+c=0\) est \((-b;a)\), pas \((a;b)\).</li>
+<li>Une droite verticale n'a <b>pas</b> de coefficient directeur.</li>
+<li>Une même droite a une infinité d'équations et de représentations paramétriques.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Vecteurs et milieu</h3><p>\(A(-2;3)\), \(B(4;1)\), \(C(1;5)\). Calculer les coordonnées de \(\vec{AB}\), du milieu de \([AB]\) et du point \(D\) tel que \(ABCD\) soit un parallélogramme.</p>
+<details><summary>Voir le corrigé</summary><p>\(\vec{AB}(6;-2)\) ; milieu \((1;2)\).</p><p>\(\vec{AB}=\vec{DC}\) : \(1-x_D=6\) et \(5-y_D=-2\), donc \(\mathbf{D(-5;7)}\).</p></details>
+<h3>Exercice 2 · Alignement</h3><p>Les points \(A(1;-2)\), \(B(3;1)\), \(C(7;7)\) sont-ils alignés ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\vec{AB}(2;3)\) et \(\vec{AC}(6;9)\) : \(2\times9-3\times6=0\).</p><p><b>Oui</b>, ils sont alignés (\(\vec{AC}=3\vec{AB}\)).</p></details>
+<h3>Exercice 3 · Paramètre</h3><p>Déterminer \(m\) pour que \(\vec u(m;2)\) et \(\vec v(8;m)\) soient colinéaires.</p>
+<details><summary>Voir le corrigé</summary><p>\(m\times m-2\times8=0\), soit \(m^2=16\).</p><p>\(\mathbf{m=4}\) ou \(\mathbf{m=-4}\).</p></details>
+<h3>Exercice 4 · Équation de droite</h3><p>Donner une équation cartésienne, puis l'équation réduite, de la droite \((AB)\) avec \(A(2;1)\) et \(B(-1;7)\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\vec{AB}(-3;6)\), colinéaire à \((-1;2)\). \(\det(\vec{AM},(-1;2))=2(x-2)+(y-1)=0\).</p><p>\(\mathbf{2x+y-5=0}\), soit \(\mathbf{y=-2x+5}\). Contrôle avec \(B\) : \(-2+7-5=0\).</p></details>
+<h3>Exercice 5 · Parallèle</h3><p>Trouver l'équation de la parallèle à \((D):3x-2y+4=0\) passant par \(A(2;-1)\).</p>
+<details><summary>Voir le corrigé</summary><p>Elle s'écrit \(3x-2y+c=0\). Avec \(A\) : \(6+2+c=0\), donc \(c=-8\).</p><p>\(\mathbf{3x-2y-8=0}\).</p></details>
+<h3>Exercice 6 · Paramétrique vers cartésienne</h3><p>La droite \((\Delta)\) a pour système \(x=2-t\) ; \(y=-3+4t\). Donner un point, un vecteur directeur et une équation cartésienne. Le point \(E(0;5)\) appartient-il à \((\Delta)\) ?</p>
+<details><summary>Voir le corrigé</summary><p>Point \((2;-3)\), vecteur \((-1;4)\). \(t=2-x\) donc \(y=-3+8-4x\) : \(\mathbf{4x+y-5=0}\).</p><p>Pour \(E\) : \(0+5-5=0\), <b>oui</b> (\(t=2\)).</p></details>
+<h3>Exercice 7 · Cartésienne vers paramétrique</h3><p>Donner un système d'équations paramétriques de \((D):2x+5y-10=0\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\vec u(-5;2)\) dirige \((D)\) et \(A(5;0)\) y appartient.</p><p>\(\mathbf{x=5-5t}\) ; \(\mathbf{y=2t}\), \(t\in\mathbb R\).</p></details>
+<h3>Exercice 8 · Intersection</h3><p>Étudier la position relative de \((D):x-3y+5=0\) et \((D'):2x+y-4=0\) et trouver leur point commun.</p>
+<details><summary>Voir le corrigé</summary><p>Vecteurs \((3;1)\) et \((-1;2)\) : déterminant \(6+1=7\neq0\), sécantes.</p><p>\(y=4-2x\) : \(x-12+6x+5=0\), \(x=1\), \(y=2\). <b>Point (1 ; 2)</b>.</p></details>
+<h3>Exercice 9 · Mesure algébrique</h3><p>Sur une droite graduée, \(A(-3)\), \(B(5)\), \(C(1)\). Calculer \(\overline{AB}\), \(\overline{BC}\), \(\overline{CA}\) et vérifier que leur somme est nulle.</p>
+<details><summary>Voir le corrigé</summary><p>\(\overline{AB}=8\), \(\overline{BC}=-4\), \(\overline{CA}=-4\).</p><p>\(8-4-4=\mathbf0\) : c'est la relation de Chasles.</p></details>
+<h3>Exercice 10 · Changement d'origine</h3><p>Dans \((O;\vec\imath,\vec\jmath)\), on considère \((C):y=x^2-6x+11\) et \(\Omega(3;2)\). Trouver l'équation de \((C)\) dans le repère d'origine \(\Omega\).</p>
+<details><summary>Voir le corrigé</summary><p>\(x=X+3\), \(y=Y+2\) : \(Y+2=(X+3)^2-6(X+3)+11=X^2+6X+9-6X-18+11=X^2+2\).</p><p>Donc \(\mathbf{Y=X^2}\).</p></details>
+</section>
+<div><a class="back" href="barycentre.html">← Barycentre de deux et trois points</a> <a class="back" href="second-degre.html">Équations et inéquations du second degré →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres d’après le programme national de mathématiques de Seconde S (octobre 2006) et la progression harmonisée de l’IA de Thiès (octobre 2024). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

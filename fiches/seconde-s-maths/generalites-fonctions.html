@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Généralités sur les fonctions – Fiche leçon Seconde S · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📈</div><h1>Généralités sur les fonctions</h1><p>Fiche leçon · Seconde S · Mathématiques · Chapitre 9 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/maths/#fiches">← Mathématiques, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Une <b>fonction</b> \(f\) associe à chaque réel \(x\) de son ensemble de définition \(D_f\) <b>un seul</b> réel, noté \(f(x)\) : son <b>image</b>.</li>
+<li>Un <b>antécédent</b> de \(k\) est un \(x\) tel que \(f(x)=k\) ; il peut y en avoir zéro, un ou plusieurs.</li>
+<li>\(f\) est <b>croissante</b> sur \(I\) si elle conserve l'ordre, <b>décroissante</b> si elle l'inverse.</li>
+<li>\(f\) est <b>paire</b> si \(f(-x)=f(x)\) (symétrie par rapport à l'axe des ordonnées), <b>impaire</b> si \(f(-x)=-f(x)\) (symétrie par rapport à l'origine), sur un ensemble centré en \(0\).</li>
+<li>Résoudre \(f(x)=k\) graphiquement, c'est lire les <b>abscisses</b> des points de la courbe d'ordonnée \(k\).</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Notion</th><th>Écriture</th></tr>
+<tr><td>Taux de variation entre \(a\) et \(b\)</td><td>\(T=\dfrac{f(b)-f(a)}{b-a}\) (\(a\neq b\))</td></tr>
+<tr><td>Croissante sur \(I\)</td><td>\(T\geq0\) pour tous \(a\neq b\) de \(I\)</td></tr>
+<tr><td>Décroissante sur \(I\)</td><td>\(T\leq0\) pour tous \(a\neq b\) de \(I\)</td></tr>
+<tr><td>Maximum \(M\) en \(x_0\)</td><td>\(f(x)\leq f(x_0)=M\) pour tout \(x\) de \(I\)</td></tr>
+<tr><td>Minimum \(m\) en \(x_0\)</td><td>\(f(x)\geq f(x_0)=m\) pour tout \(x\) de \(I\)</td></tr>
+<tr><td>Composée</td><td>\((g\circ f)(x)=g(f(x))\) : \(f\) d'abord, \(g\) ensuite</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Courbe représentative</b> \(\mathcal C_f\) : ensemble des points \(M(x;f(x))\) pour \(x\in D_f\).</li>
+<li><b>Restriction</b> de \(f\) à \(I\) : la même formule, mais étudiée seulement sur \(I\).</li>
+<li><b>Extremum</b> : maximum ou minimum. <b>Monotone</b> : seulement croissante ou seulement décroissante.</li>
+<li><b>Tableau de variation</b> : résumé des sens de variation par des flèches.</li>
+</ul>
+</section>
+<section class="box"><h2>1. L'ensemble de définition</h2>
+<div class="tbl"><table>
+<tr><th>Forme de \(f(x)\)</th><th>Condition</th><th>Exemple</th></tr>
+<tr><td>polynôme</td><td>aucune</td><td>\(D=\mathbb R\)</td></tr>
+<tr><td>\(\dfrac{A(x)}{B(x)}\)</td><td>\(B(x)\neq0\)</td><td>\(\dfrac{1}{x-3}\) : \(D=\mathbb R\setminus\{3\}\)</td></tr>
+<tr><td>\(\sqrt{A(x)}\)</td><td>\(A(x)\geq0\)</td><td>\(\sqrt{x+2}\) : \(D=[-2;+\infty[\)</td></tr>
+<tr><td>\(\dfrac{A(x)}{\sqrt{B(x)}}\)</td><td>\(B(x)&gt;0\)</td><td>\(\dfrac1{\sqrt{x-1}}\) : \(D=]1;+\infty[\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>2. Lire une courbe</h2>
+<div class="fig"><svg viewBox="0 0 370 370" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M57.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M100 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M142.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M185 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M227.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M270 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M312.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M355 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 355H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 312.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 270H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 227.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 185H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 142.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 100H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 57.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 227.5H355M142.5 355V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="130.5" y="242.5">0</text><text x="181" y="243.5">1</text><text x="129.5" y="190">1</text></g><path d="M32 336.5L32.8 330.6L33.6 324.7L34.4 319L35.2 313.3L36 307.7L36.8 302.2L37.6 296.8L38.4 291.4L39.2 286.1L40 280.9L40.8 275.8L41.6 270.7L42.4 265.7L43.2 260.8L44 256L44.7 251.3L45.5 246.6L46.3 242L47.1 237.5L47.9 233L48.7 228.6L49.5 224.3L50.3 220L51.1 215.9L51.9 211.8L52.7 207.7L53.5 203.8L54.3 199.9L55.1 196.1L55.9 192.3L56.7 188.6L57.5 185L58.3 181.4L59.1 178L59.9 174.5L60.7 171.2L61.5 167.9L62.3 164.7L63.1 161.5L63.9 158.4L64.7 155.4L65.5 152.4L66.3 149.5L67.1 146.7L67.9 143.9L68.7 141.2L69.5 138.5L70.2 135.9L71 133.4L71.8 130.9L72.6 128.5L73.4 126.2L74.2 123.9L75 121.6L75.8 119.5L76.6 117.3L77.4 115.3L78.2 113.3L79 111.3L79.8 109.4L80.6 107.6L81.4 105.8L82.2 104.1L83 102.4L83.8 100.8L84.6 99.2L85.4 97.7L86.2 96.2L87 94.8L87.8 93.4L88.6 92.1L89.4 90.9L90.2 89.7L91 88.5L91.8 87.4L92.6 86.3L93.4 85.3L94.2 84.4L95 83.5L95.8 82.6L96.5 81.8L97.3 81L98.1 80.3L98.9 79.6L99.7 79L100.5 78.4L101.3 77.8L102.1 77.3L102.9 76.9L103.7 76.4L104.5 76.1L105.3 75.7L106.1 75.5L106.9 75.2L107.7 75L108.5 74.8L109.3 74.7L110.1 74.6L110.9 74.6L111.7 74.6L112.5 74.6L113.3 74.7L114.1 74.8L114.9 74.9L115.7 75.1L116.5 75.4L117.3 75.6L118.1 75.9L118.9 76.2L119.7 76.6L120.5 77L121.2 77.4L122 77.9L122.8 78.4L123.6 78.9L124.4 79.5L125.2 80.1L126 80.7L126.8 81.4L127.6 82L128.4 82.8L129.2 83.5L130 84.3L130.8 85.1L131.6 85.9L132.4 86.8L133.2 87.7L134 88.6L134.8 89.6L135.6 90.5L136.4 91.5L137.2 92.6L138 93.6L138.8 94.7L139.6 95.8L140.4 96.9L141.2 98L142 99.2L142.8 100.4L143.6 101.6L144.4 102.8L145.2 104.1L146 105.4L146.8 106.7L147.5 108L148.3 109.3L149.1 110.7L149.9 112.1L150.7 113.5L151.5 114.9L152.3 116.3L153.1 117.8L153.9 119.2L154.7 120.7L155.5 122.2L156.3 123.7L157.1 125.2L157.9 126.8L158.7 128.3L159.5 129.9L160.3 131.5L161.1 133.1L161.9 134.7L162.7 136.3L163.5 138L164.3 139.6L165.1 141.3L165.9 142.9L166.7 144.6L167.5 146.3L168.3 148L169.1 149.7L169.9 151.4L170.7 153.1L171.5 154.9L172.2 156.6L173 158.3L173.8 160.1L174.6 161.8L175.4 163.6L176.2 165.4L177 167.1L177.8 168.9L178.6 170.7L179.4 172.5L180.2 174.3L181 176L181.8 177.8L182.6 179.6L183.4 181.4L184.2 183.2L185 185L185.8 186.8L186.6 188.6L187.4 190.4L188.2 192.2L189 194L189.8 195.7L190.6 197.5L191.4 199.3L192.2 201.1L193 202.9L193.8 204.6L194.6 206.4L195.4 208.2L196.2 209.9L197 211.7L197.8 213.4L198.5 215.1L199.3 216.9L200.1 218.6L200.9 220.3L201.7 222L202.5 223.7L203.3 225.4L204.1 227.1L204.9 228.7L205.7 230.4L206.5 232L207.3 233.7L208.1 235.3L208.9 236.9L209.7 238.5L210.5 240.1L211.3 241.7L212.1 243.2L212.9 244.8L213.7 246.3L214.5 247.8L215.3 249.3L216.1 250.8L216.9 252.2L217.7 253.7L218.5 255.1L219.3 256.5L220.1 257.9L220.9 259.3L221.7 260.7L222.5 262L223.3 263.3L224 264.6L224.8 265.9L225.6 267.2L226.4 268.4L227.2 269.6L228 270.8L228.8 272L229.6 273.1L230.4 274.2L231.2 275.3L232 276.4L232.8 277.4L233.6 278.5L234.4 279.5L235.2 280.4L236 281.4L236.8 282.3L237.6 283.2L238.4 284.1L239.2 284.9L240 285.7L240.8 286.5L241.6 287.2L242.4 288L243.2 288.6L244 289.3L244.8 289.9L245.6 290.5L246.4 291.1L247.2 291.6L248 292.1L248.8 292.6L249.5 293L250.3 293.4L251.1 293.8L251.9 294.1L252.7 294.4L253.5 294.6L254.3 294.9L255.1 295.1L255.9 295.2L256.7 295.3L257.5 295.4L258.3 295.4L259.1 295.4L259.9 295.4L260.7 295.3L261.5 295.2L262.3 295L263.1 294.8L263.9 294.5L264.7 294.3L265.5 293.9L266.3 293.6L267.1 293.1L267.9 292.7L268.7 292.2L269.5 291.6L270.3 291L271.1 290.4L271.9 289.7L272.7 289L273.5 288.2L274.2 287.4L275 286.5L275.8 285.6L276.6 284.7L277.4 283.7L278.2 282.6L279 281.5L279.8 280.3L280.6 279.1L281.4 277.9L282.2 276.6L283 275.2L283.8 273.8L284.6 272.3L285.4 270.8L286.2 269.2L287 267.6L287.8 265.9L288.6 264.2L289.4 262.4L290.2 260.6L291 258.7L291.8 256.7L292.6 254.7L293.4 252.7L294.2 250.5L295 248.4L295.8 246.1L296.6 243.8L297.4 241.5L298.2 239.1L299 236.6L299.7 234.1L300.5 231.5L301.3 228.8L302.1 226.1L302.9 223.3L303.7 220.5L304.5 217.6L305.3 214.6L306.1 211.6L306.9 208.5L307.7 205.3L308.5 202.1L309.3 198.8L310.1 195.5L310.9 192L311.7 188.6L312.5 185L313.3 181.4L314.1 177.7L314.9 173.9L315.7 170.1L316.5 166.2L317.3 162.3L318.1 158.2L318.9 154.1L319.7 150L320.5 145.7L321.3 141.4L322.1 137L322.9 132.5L323.7 128L324.5 123.4L325.3 118.7L326 114L326.8 109.2L327.6 104.3L328.4 99.3L329.2 94.2L330 89.1L330.8 83.9L331.6 78.6L332.4 73.2L333.2 67.8L334 62.3L334.8 56.7L335.6 51L336.4 45.3L337.2 39.4L338 33.5L338.8 27.5L339.6 21.5L340.4 15.3" fill="none" stroke="#1b5fc4" stroke-width="2.6"/><circle cx="57.5" cy="185" r="4" fill="#c0392b"/><text x="64.5" y="178" fill="currentColor" font-weight="700">A</text><circle cx="185" cy="185" r="4" fill="#c0392b"/><text x="192" y="178" fill="currentColor" font-weight="700">B</text><circle cx="312.5" cy="185" r="4" fill="#c0392b"/><text x="319.5" y="178" fill="currentColor" font-weight="700">C</text><path d="M15 185L355 185" stroke="#c0392b" stroke-width="2.6"/></svg>
+<p class="cap">La droite y = 1 coupe la courbe en A, B et C : le nombre 1 a trois antécédents, −2, 1 et 4.</p></div>
+<ul>
+<li><b>Image</b> de \(a\) : partir de \(a\) sur l'axe horizontal, rejoindre la courbe, lire l'ordonnée.</li>
+<li><b>Antécédents</b> de \(k\) : tracer l'horizontale \(y=k\), lire les abscisses des intersections.</li>
+<li>\(f(x)\geq k\) : garder les \(x\) dont les points sont <b>au-dessus</b> de l'horizontale.</li>
+</ul>
+</section>
+<section class="box"><h2>3. Démontrer un sens de variation</h2>
+<p>Exemple : \(f(x)=x^2-2x\) sur \([1;+\infty[\). Pour \(a\neq b\) :</p>
+<p>\(T=\dfrac{(b^2-2b)-(a^2-2a)}{b-a}=\dfrac{(b-a)(b+a)-2(b-a)}{b-a}=a+b-2\).</p>
+<p>Si \(a\geq1\) et \(b\geq1\) avec \(a\neq b\), alors \(a+b&gt;2\), donc \(T&gt;0\) : \(f\) est <b>croissante</b> sur \([1;+\infty[\).</p>
+<p>De même \(T&lt;0\) sur \(]-\infty;1]\) : \(f\) y est <b>décroissante</b>. Son <b>minimum</b> est \(f(1)=-1\).</p>
+<div class="tbl"><table>
+<tr><th>\(x\)</th><th>\(-\infty\)</th><th></th><th>\(1\)</th><th></th><th>\(+\infty\)</th></tr>
+<tr><td>\(f\)</td><td></td><td>↘</td><td>\(-1\)</td><td>↗</td><td></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>4. Parité</h2>
+<p>On vérifie d'abord que \(D_f\) est <b>centré en 0</b> (si \(x\in D_f\), alors \(-x\in D_f\)).</p>
+<ul>
+<li>\(f(x)=x^4-3x^2+1\) : \(f(-x)=f(x)\), <b>paire</b>.</li>
+<li>\(g(x)=x^3+\dfrac1x\) : \(g(-x)=-g(x)\), <b>impaire</b>.</li>
+<li>\(h(x)=x^2+x\) : \(h(1)=2\), \(h(-1)=0\) : <b>ni paire ni impaire</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>5. Composer deux fonctions</h2>
+<p>Avec \(f(x)=2x-1\) et \(g(x)=x^2\) : \((g\circ f)(x)=(2x-1)^2\), mais \((f\circ g)(x)=2x^2-1\). L'ordre compte.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : une fonction affine par intervalles</h2>
+<p>\(f(x)=\lvert x-2\rvert+1\). Si \(x\geq2\), \(f(x)=x-1\) (croissante) ; si \(x\leq2\), \(f(x)=3-x\) (décroissante). Minimum : \(1\), atteint en \(2\).</p>
+<div class="fig"><svg viewBox="0 0 382 338" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M59 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M103 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M147 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M235 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M279 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M323 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M367 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 323H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H367M103 323V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="91" y="294">0</text><text x="143" y="295">1</text><text x="90" y="240">1</text></g><path d="M15 59L191 235L367 59" fill="none" fill-opacity=".18" stroke="#1b5fc4" stroke-width="2.4"/><circle cx="191" cy="235" r="4" fill="#c0392b"/><text x="198" y="228" fill="currentColor" font-weight="700">S</text></svg>
+<p class="cap">La courbe est formée de deux demi-droites ; S(2 ; 1) est le minimum.</p></div>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Écrire \(D_f\) en premier, avec la condition utilisée.</li>
+<li>Étudier la parité : on peut alors se limiter à \(x\geq0\).</li>
+<li>Calculer le taux \(T\), le <b>factoriser</b>, étudier son signe sur chaque intervalle.</li>
+<li>Dresser le tableau de variation, puis tracer.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Confondre \(f\) (la fonction), \(f(x)\) (un nombre) et \(\mathcal C_f\) (une courbe).</li>
+<li>Dire « \(f\) est impaire car elle n'est pas paire ».</li>
+<li>Lire \(f(x)=3\) comme « l'image de 3 » : on cherche au contraire les antécédents de 3.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Définition</h3><p>Déterminer l'ensemble de définition de \(f(x)=\dfrac{x+1}{x^2-9}\), \(g(x)=\sqrt{6-2x}\) et \(h(x)=\dfrac{\sqrt{x+4}}{x-1}\).</p>
+<details><summary>Voir le corrigé</summary><p>\(D_f=\mathbb R\setminus\{-3;3\}\).</p><p>\(6-2x\geq0\) : \(D_g=]-\infty;3]\).</p><p>\(x\geq-4\) et \(x\neq1\) : \(D_h=[-4;1[\cup]1;+\infty[\).</p></details>
+<h3>Exercice 2 · Image, antécédent</h3><p>\(f(x)=x^2-4x+1\). Calculer l'image de \(-1\) et de \(2+\sqrt3\), puis les antécédents de \(1\).</p>
+<details><summary>Voir le corrigé</summary><p>\(f(-1)=1+4+1=6\). \(f(x)=(x-2)^2-3\), donc \(f(2+\sqrt3)=3-3=0\).</p><p>\(x^2-4x=0\) : <b>0 et 4</b>.</p></details>
+<h3>Exercice 3 · Parité</h3><p>Étudier la parité de \(f(x)=\dfrac{x^2}{x^2+1}\), \(g(x)=x^3-2x\), \(h(x)=\dfrac{1}{x-1}\).</p>
+<details><summary>Voir le corrigé</summary><p>\(f\) est <b>paire</b>, \(g\) est <b>impaire</b>.</p><p>\(D_h=\mathbb R\setminus\{1\}\) n'est pas centré en 0 : \(h\) n'est <b>ni paire ni impaire</b>.</p></details>
+<h3>Exercice 4 · Variation</h3><p>Avec le taux de variation, étudier le sens de variation de \(f(x)=-3x+5\), puis de \(g(x)=x^2+4x\).</p>
+<details><summary>Voir le corrigé</summary><p>\(T_f=-3&lt;0\) : \(f\) décroissante sur ℝ.</p><p>\(T_g=a+b+4\) : décroissante sur \(]-\infty;-2]\), croissante sur \([-2;+\infty[\) ; minimum \(g(-2)=-4\).</p></details>
+<h3>Exercice 5 · Tableau</h3><p>\(f\) est définie sur \([-4;5]\), croissante de \(-4\) à \(-1\), décroissante de \(-1\) à \(3\), puis croissante de \(3\) à \(5\). \(f(-4)=-2\), \(f(-1)=4\), \(f(3)=-3\), \(f(5)=1\). Donner le maximum, le minimum et comparer \(f(0)\) et \(f(2)\).</p>
+<details><summary>Voir le corrigé</summary><p>Maximum <b>4</b> en \(-1\) ; minimum <b>−3</b> en \(3\).</p><p>\(0\) et \(2\) sont dans \([-1;3]\) où \(f\) est décroissante : \(\mathbf{f(0)&gt;f(2)}\) (au sens large \(\geq\) si \(f\) est constante par endroits).</p></details>
+<h3>Exercice 6 · Composée</h3><p>\(f(x)=x+3\) et \(g(x)=\dfrac1x\). Calculer \(g\circ f\) et \(f\circ g\) et leurs ensembles de définition.</p>
+<details><summary>Voir le corrigé</summary><p>\((g\circ f)(x)=\dfrac1{x+3}\), \(x\neq-3\).</p><p>\((f\circ g)(x)=\dfrac1x+3\), \(x\neq0\).</p></details>
+<h3>Exercice 7 · Affine par intervalles</h3><p>Écrire \(f(x)=\lvert x+1\rvert+\lvert x-2\rvert\) sans valeur absolue et donner son minimum.</p>
+<details><summary>Voir le corrigé</summary><p>\(x\leq-1\) : \(-2x+1\). \(-1\leq x\leq2\) : \(3\). \(x\geq2\) : \(2x-1\).</p><p><b>Minimum 3</b>, atteint en tout point de \([-1;2]\).</p></details>
+<h3>Exercice 8 · Problème</h3><p>Avec \(20\) m de grillage, on clôture un enclos rectangulaire de largeur \(x\). Exprimer l'aire \(A(x)\), montrer que \(A(x)=25-(x-5)^2\) et conclure.</p>
+<details><summary>Voir le corrigé</summary><p>Longueur \(10-x\) : \(A(x)=x(10-x)=10x-x^2\), avec \(0\leq x\leq10\).</p><p>\(25-(x-5)^2=25-x^2+10x-25=A(x)\).</p><p>\(A(x)\leq25\), avec égalité pour \(x=5\) : <b>aire maximale 25 m²</b>, l'enclos est un carré.</p></details>
+</section>
+<div><a class="back" href="polynomes-fractions.html">← Polynômes et fractions rationnelles</a> <a class="back" href="fonctions-reference.html">Étude des fonctions usuelles →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres d’après le programme national de mathématiques de Seconde S (octobre 2006) et la progression harmonisée de l’IA de Thiès (octobre 2024). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

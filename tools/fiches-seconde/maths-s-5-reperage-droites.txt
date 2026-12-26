@@ -1,0 +1,76 @@
+# Repérage cartésien et équations de droites | 📍
+= À retenir
+- Un **repère cartésien** $(O;\vec\imath,\vec\jmath)$ : un point $O$ et deux vecteurs **non colinéaires**. $M(x;y)$ signifie $\vec{OM}=x\vec\imath+y\vec\jmath$.
+- $\vec{AB}\,(x_B-x_A\,;\,y_B-y_A)$ : « arrivée moins départ ».
+- $\vec u(x;y)$ et $\vec v(x';y')$ sont **colinéaires** $\iff$ leur **déterminant** $xy'-yx'$ est **nul**.
+- Toute droite a une équation $ax+by+c=0$ avec $(a;b)\neq(0;0)$ ; un vecteur directeur est $\vec u(-b;a)$.
+- Équation réduite $y=mx+p$ : **coefficient directeur** $m$, vecteur directeur $\vec u(1;m)$.
+= Formules à connaître
+|Objet|Formule|
+|Mesure algébrique|$\overline{AB}=x_B-x_A$ (droite graduée)|
+|Milieu de $[AB]$|$\left(\dfrac{x_A+x_B}2;\dfrac{y_A+y_B}2\right)$|
+|Barycentre de $(A,a)$, $(B,b)$|$x_G=\dfrac{ax_A+bx_B}{a+b}$|
+|Déterminant|$\det(\vec u,\vec v)=xy'-yx'$|
+|Changement d'origine en $\Omega(\alpha;\beta)$|$x=X+\alpha$ ; $y=Y+\beta$|
+|Coefficient directeur|$m=\dfrac{y_B-y_A}{x_B-x_A}$ si $x_A\neq x_B$|
+|Équations paramétriques|$x=x_A+\alpha t$ ; $y=y_A+\beta t$, $t\in\mathbb R$|
+|Droites parallèles|même coefficient directeur $m=m'$|
+= Vocabulaire clé
+- **Vecteur directeur** d'une droite : tout vecteur non nul ayant la direction de la droite.
+- **Mesure algébrique** $\overline{AB}$ : distance affectée d'un signe ; $\overline{BA}=-\overline{AB}$ et $\overline{AB}+\overline{BC}=\overline{AC}$.
+- **Paramètre** : le réel $t$ qui, en variant, fait décrire toute la droite au point $M$.
+- **Thalès, version algébrique** : si des parallèles coupent deux droites en $A,B,C$ et $A',B',C'$, alors $\dfrac{\overline{AB}}{\overline{AC}}=\dfrac{\overline{A'B'}}{\overline{A'C'}}$.
+= 1. Coordonnées d'un point et d'un vecteur
+repere: -1 7 -1 5 ; vec 1 1 5 4 r AB ; pt 1 1 A ; pt 5 4 B ; seg 1 1 5 1 b ; seg 5 1 5 4 v ; pt 3 2.5 I
+cap:A(1 ; 1) et B(5 ; 4) : le vecteur AB a pour coordonnées (4 ; 3) et le milieu est I(3 ; 2,5).
+= 2. Le déterminant, outil de colinéarité
+$\vec u(6;-4)$ et $\vec v(-9;6)$ : $6\times6-(-4)\times(-9)=36-36=0$, donc colinéaires ($\vec v=-\dfrac32\vec u$).
+Pour prouver que $A$, $B$, $C$ sont alignés, on calcule $\det(\vec{AB},\vec{AC})$.
+= 3. Trouver l'équation d'une droite
+$M(x;y)$ est sur la droite passant par $A$ et dirigée par $\vec u$ lorsque $\det(\vec{AM},\vec u)=0$.
+Avec $A(1;2)$ et $\vec u(3;-1)$ : $(x-1)\times(-1)-(y-2)\times3=0$, soit $-x-3y+7=0$, ou $x+3y-7=0$.
+repere: -1 8 -1 4 ; dte -0.333333 2.333333 b D ; pt 1 2 A ; vec 1 2 4 1 r u ; pt 7 0 E
+cap:La droite x + 3y − 7 = 0 passe par A(1 ; 2) et E(7 ; 0) ; u(3 ; −1) la dirige.
+|Droite|Équation|Vecteur directeur|
+|horizontale|$y=k$|$(1;0)$|
+|verticale (pas d'équation réduite)|$x=k$|$(0;1)$|
+|passe par l'origine|$ax+by=0$|$(-b;a)$|
+= 4. Équations paramétriques
+$x=1+3t$ ; $y=2-t$ représente la même droite : pour $t=0$ on est en $A$, pour $t=1$ en $(4;1)$, pour $t=2$ en $(7;0)$.
+**Vers une équation cartésienne** : éliminer $t$. Ici $t=2-y$, donc $x=1+3(2-y)$, soit $x+3y-7=0$.
+**Dans l'autre sens** : lire un point et un vecteur directeur $(-b;a)$.
+= 5. Changer d'origine
+Si la nouvelle origine est $\Omega(\alpha;\beta)$, un point $M$ a pour nouvelles coordonnées $X=x-\alpha$, $Y=y-\beta$. Les coordonnées des **vecteurs** ne changent pas. Cela sert à étudier des courbes comme $y=(x-2)^2+1$ : dans le repère d'origine $\Omega(2;1)$, elle devient $Y=X^2$.
+=ex Exemple résolu : droites parallèles et intersection
+$(D):2x-y+1=0$ et $(D'):x+y-4=0$. Vecteurs directeurs $\vec u(1;2)$ et $\vec{u'}(-1;1)$ : déterminant $1\times1-2\times(-1)=3\neq0$, les droites sont **sécantes**.
+En ajoutant les équations : $3x-3=0$, $x=1$, puis $y=3$. Elles se coupent en $(1;3)$.
+=meth Méthode type
+1. Droite par deux points : calculer $\vec{AB}$, puis écrire $\det(\vec{AM},\vec{AB})=0$.
+2. **Vérifier** l'équation avec les coordonnées des deux points.
+3. Parallèle à $ax+by+c=0$ passant par $A$ : garder $ax+by$ et calculer la nouvelle constante.
+4. Système paramétrique : reconnaître le point ($t=0$) et le vecteur (coefficients de $t$).
+=piege Pièges à éviter
+- Le vecteur directeur de $ax+by+c=0$ est $(-b;a)$, pas $(a;b)$.
+- Une droite verticale n'a **pas** de coefficient directeur.
+- Une même droite a une infinité d'équations et de représentations paramétriques.
+=exo Série d'exercices
+E [Vecteurs et milieu] $A(-2;3)$, $B(4;1)$, $C(1;5)$. Calculer les coordonnées de $\vec{AB}$, du milieu de $[AB]$ et du point $D$ tel que $ABCD$ soit un parallélogramme.
+C $\vec{AB}(6;-2)$ ; milieu $(1;2)$. // $\vec{AB}=\vec{DC}$ : $1-x_D=6$ et $5-y_D=-2$, donc $\mathbf{D(-5;7)}$.
+E [Alignement] Les points $A(1;-2)$, $B(3;1)$, $C(7;7)$ sont-ils alignés ?
+C $\vec{AB}(2;3)$ et $\vec{AC}(6;9)$ : $2\times9-3\times6=0$. // **Oui**, ils sont alignés ($\vec{AC}=3\vec{AB}$).
+E [Paramètre] Déterminer $m$ pour que $\vec u(m;2)$ et $\vec v(8;m)$ soient colinéaires.
+C $m\times m-2\times8=0$, soit $m^2=16$. // $\mathbf{m=4}$ ou $\mathbf{m=-4}$.
+E [Équation de droite] Donner une équation cartésienne, puis l'équation réduite, de la droite $(AB)$ avec $A(2;1)$ et $B(-1;7)$.
+C $\vec{AB}(-3;6)$, colinéaire à $(-1;2)$. $\det(\vec{AM},(-1;2))=2(x-2)+(y-1)=0$. // $\mathbf{2x+y-5=0}$, soit $\mathbf{y=-2x+5}$. Contrôle avec $B$ : $-2+7-5=0$.
+E [Parallèle] Trouver l'équation de la parallèle à $(D):3x-2y+4=0$ passant par $A(2;-1)$.
+C Elle s'écrit $3x-2y+c=0$. Avec $A$ : $6+2+c=0$, donc $c=-8$. // $\mathbf{3x-2y-8=0}$.
+E [Paramétrique vers cartésienne] La droite $(\Delta)$ a pour système $x=2-t$ ; $y=-3+4t$. Donner un point, un vecteur directeur et une équation cartésienne. Le point $E(0;5)$ appartient-il à $(\Delta)$ ?
+C Point $(2;-3)$, vecteur $(-1;4)$. $t=2-x$ donc $y=-3+8-4x$ : $\mathbf{4x+y-5=0}$. // Pour $E$ : $0+5-5=0$, **oui** ($t=2$).
+E [Cartésienne vers paramétrique] Donner un système d'équations paramétriques de $(D):2x+5y-10=0$.
+C $\vec u(-5;2)$ dirige $(D)$ et $A(5;0)$ y appartient. // $\mathbf{x=5-5t}$ ; $\mathbf{y=2t}$, $t\in\mathbb R$.
+E [Intersection] Étudier la position relative de $(D):x-3y+5=0$ et $(D'):2x+y-4=0$ et trouver leur point commun.
+C Vecteurs $(3;1)$ et $(-1;2)$ : déterminant $6+1=7\neq0$, sécantes. // $y=4-2x$ : $x-12+6x+5=0$, $x=1$, $y=2$. **Point (1 ; 2)**.
+E [Mesure algébrique] Sur une droite graduée, $A(-3)$, $B(5)$, $C(1)$. Calculer $\overline{AB}$, $\overline{BC}$, $\overline{CA}$ et vérifier que leur somme est nulle.
+C $\overline{AB}=8$, $\overline{BC}=-4$, $\overline{CA}=-4$. // $8-4-4=\mathbf0$ : c'est la relation de Chasles.
+E [Changement d'origine] Dans $(O;\vec\imath,\vec\jmath)$, on considère $(C):y=x^2-6x+11$ et $\Omega(3;2)$. Trouver l'équation de $(C)$ dans le repère d'origine $\Omega$.
+C $x=X+3$, $y=Y+2$ : $Y+2=(X+3)^2-6(X+3)+11=X^2+6X+9-6X-18+11=X^2+2$. // Donc $\mathbf{Y=X^2}$.

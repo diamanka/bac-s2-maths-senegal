@@ -1,0 +1,69 @@
+# Calcul vectoriel | ➡️
+= À retenir
+- Un **vecteur** non nul est défini par sa **direction**, son **sens** et sa **longueur** (norme).
+- $\vec{AB}=\vec{CD}$ équivaut à : $ABDC$ est un **parallélogramme** (attention à l'ordre des lettres).
+- **Relation de Chasles** : $\vec{AB}+\vec{BC}=\vec{AC}$ pour tous points $A$, $B$, $C$.
+- $\vec u$ et $\vec v$ sont **colinéaires** lorsqu'il existe un réel $k$ tel que $\vec u=k\vec v$ (ou $\vec v=k\vec u$).
+- **Alignement** : $A,B,C$ alignés $\iff$ $\vec{AB}$ et $\vec{AC}$ colinéaires. **Parallélisme** : $(AB)\parallel(CD)\iff\vec{AB}$ et $\vec{CD}$ colinéaires.
+= Formules à connaître
+|Objet|Formule|
+|Vecteur opposé|$\vec{BA}=-\vec{AB}$|
+|Différence|$\vec{AB}=\vec{OB}-\vec{OA}$|
+|Parallélogramme $ABCD$|$\vec{AB}+\vec{AD}=\vec{AC}$|
+|Milieu $I$ de $[AB]$|$\vec{IA}+\vec{IB}=\vec0$ ; $\vec{AI}=\dfrac12\vec{AB}$|
+|Milieu et point quelconque $M$|$\vec{MA}+\vec{MB}=2\vec{MI}$|
+|Centre de gravité $G$ de $ABC$|$\vec{GA}+\vec{GB}+\vec{GC}=\vec0$ ; $\vec{AG}=\dfrac23\vec{AA'}$|
+|Norme|$\lVert k\vec u\rVert=\lvert k\rvert\times\lVert\vec u\rVert$|
+|Règles|$k(\vec u+\vec v)=k\vec u+k\vec v$ ; $(k+k')\vec u=k\vec u+k'\vec u$ ; $k(k'\vec u)=(kk')\vec u$|
+= Vocabulaire clé
+- **Combinaison linéaire** de $\vec u$ et $\vec v$ : tout vecteur $a\vec u+b\vec v$, avec $a$ et $b$ réels.
+- **Vecteur nul** $\vec0=\vec{AA}$ : colinéaire à tous les vecteurs.
+- **Médiane** d'un triangle : droite passant par un sommet et le milieu du côté opposé. Les trois médianes se coupent au **centre de gravité**.
+= 1. Additionner deux vecteurs
+repere: -1 7 -1 5 ; vec 0 0 4 1 b u ; vec 4 1 5 4 v v ; vec 0 0 5 4 r u+v ; vec 0 0 1 3 v v ; seg 1 3 5 4 b
+cap:Bout à bout (Chasles) ou avec le parallélogramme : la même somme, en rouge.
+Pour **construire** $a\vec u+b\vec v$ à partir d'un point $A$ : placer $B$ tel que $\vec{AB}=a\vec u$, puis $C$ tel que $\vec{BC}=b\vec v$. Alors $\vec{AC}=a\vec u+b\vec v$.
+= 2. Multiplier un vecteur par un réel
+$k\vec u$ a la même direction que $\vec u$, le même sens si $k>0$, le sens contraire si $k<0$, et une longueur multipliée par $\lvert k\rvert$.
+$k\vec u=\vec0\iff k=0$ ou $\vec u=\vec0$.
+= 3. Décomposer un vecteur
+On fait apparaître les vecteurs voulus en **insérant un point** avec Chasles.
+Dans un triangle $ABC$, soit $M$ tel que $\vec{BM}=\dfrac13\vec{BC}$. Alors $\vec{AM}=\vec{AB}+\dfrac13\vec{BC}=\vec{AB}+\dfrac13(\vec{AC}-\vec{AB})=\dfrac23\vec{AB}+\dfrac13\vec{AC}$.
+= 4. Démontrer avec les vecteurs
+|Pour prouver que…|on montre que…|
+|$I$ est le milieu de $[AB]$|$\vec{AI}=\vec{IB}$|
+|$ABCD$ est un parallélogramme|$\vec{AB}=\vec{DC}$|
+|$A$, $B$, $C$ sont alignés|$\vec{AC}=k\vec{AB}$|
+|$(AB)\parallel(CD)$|$\vec{CD}=k\vec{AB}$|
+|deux points $M$ et $N$ sont confondus|$\vec{MN}=\vec0$|
+**Droite des milieux** : si $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$, alors $\vec{IJ}=\vec{IA}+\vec{AJ}=\dfrac12\vec{BA}+\dfrac12\vec{AC}=\dfrac12\vec{BC}$.
+=ex Exemple résolu : trois points alignés
+$ABC$ est un triangle, $\vec{AE}=\dfrac23\vec{AB}$ et $F$ vérifie $\vec{AF}=2\vec{AC}$. Soit $K$ tel que $\vec{EK}=\dfrac14\vec{EF}$.
+$\vec{EF}=\vec{AF}-\vec{AE}=2\vec{AC}-\dfrac23\vec{AB}$, donc $\vec{AK}=\vec{AE}+\dfrac14\vec{EF}=\dfrac23\vec{AB}-\dfrac16\vec{AB}+\dfrac12\vec{AC}=\dfrac12\vec{AB}+\dfrac12\vec{AC}$.
+$K$ est donc le **milieu** de $[BC]$ : ainsi $E$, $F$ et le milieu de $[BC]$ sont alignés.
+=meth Méthode type
+1. Choisir deux vecteurs de base non colinéaires, par exemple $\vec{AB}$ et $\vec{AC}$.
+2. Écrire tous les autres vecteurs en fonction d'eux avec la relation de Chasles.
+3. Comparer : si l'un est $k$ fois l'autre, ils sont colinéaires.
+4. **Conclure en français** : « donc les points sont alignés » ou « donc les droites sont parallèles ».
+=piege Pièges à éviter
+- $\vec{AB}=\vec{CD}$ donne le parallélogramme $ABDC$, et non $ABCD$.
+- $\lVert\vec u+\vec v\rVert$ n'est pas $\lVert\vec u\rVert+\lVert\vec v\rVert$ en général.
+- Ne pas confondre la distance $AB$ (un nombre) et le vecteur $\vec{AB}$.
+=exo Série d'exercices
+E [Chasles] Simplifier $\vec u=\vec{AB}-\vec{CB}+\vec{CD}$ et $\vec v=\vec{MA}+\vec{BM}-\vec{BC}$.
+C $\vec u=\vec{AB}+\vec{BC}+\vec{CD}=\mathbf{\vec{AD}}$. // $\vec v=\vec{BM}+\vec{MA}+\vec{CB}=\vec{BA}+\vec{CB}=\vec{CB}+\vec{BA}=\mathbf{\vec{CA}}$.
+E [Construire] $A$ et $B$ sont deux points tels que $AB=6$ cm. Placer $M$ tel que $\vec{AM}=\dfrac32\vec{AB}$ et $N$ tel que $\vec{NA}=\dfrac13\vec{AB}$. Exprimer $\vec{NM}$ en fonction de $\vec{AB}$ et calculer $NM$.
+C $M$ est sur la demi-droite $[AB)$ à 9 cm de $A$ ; $\vec{AN}=-\dfrac13\vec{AB}$, donc $N$ est à 2 cm de $A$, de l'autre côté. // $\vec{NM}=\vec{NA}+\vec{AM}=\dfrac13\vec{AB}+\dfrac32\vec{AB}=\dfrac{11}6\vec{AB}$ et $NM=\mathbf{11}$ cm.
+E [Point défini par une égalité] Déterminer $M$ sachant que $3\vec{MA}+2\vec{MB}=\vec0$.
+C $3\vec{MA}+2(\vec{MA}+\vec{AB})=\vec0$, donc $5\vec{MA}=-2\vec{AB}$. // $\mathbf{\vec{AM}=\dfrac25\vec{AB}}$ : $M$ est sur $[AB]$, aux deux cinquièmes en partant de $A$.
+E [Parallélogramme] $ABCD$ est un parallélogramme. $E$ et $F$ vérifient $\vec{BE}=\vec{AB}$ et $\vec{DF}=-\vec{AB}$. Montrer que $\vec{AE}=2\vec{AB}$ et $\vec{FC}=2\vec{AB}$, puis donner la nature de $AECF$.
+C $\vec{AE}=\vec{AB}+\vec{BE}=2\vec{AB}$. // $\vec{FC}=\vec{FD}+\vec{DC}=\vec{AB}+\vec{AB}=2\vec{AB}$. // $\vec{AE}=\vec{FC}$, donc $AECF$ est un **parallélogramme**.
+E [Alignement] $ABC$ est un triangle. $\vec{AD}=\dfrac13\vec{AB}+\dfrac13\vec{AC}$ et $I$ est le milieu de $[BC]$. Montrer que $A$, $D$, $I$ sont alignés. Quel est le rôle de $D$ ?
+C $\vec{AI}=\dfrac12(\vec{AB}+\vec{AC})$ et $\vec{AD}=\dfrac13(\vec{AB}+\vec{AC})=\dfrac23\vec{AI}$. // Les vecteurs sont colinéaires : **A, D, I sont alignés**. $D$ est aux deux tiers de la médiane : c'est le **centre de gravité** de $ABC$.
+E [Parallélisme] $ABC$ est un triangle, $\vec{AM}=\dfrac35\vec{AB}$ et $\vec{AN}=\dfrac35\vec{AC}$. Montrer que $(MN)\parallel(BC)$ et calculer $MN$ si $BC=10$ cm.
+C $\vec{MN}=\vec{AN}-\vec{AM}=\dfrac35(\vec{AC}-\vec{AB})=\dfrac35\vec{BC}$ : les droites sont **parallèles**. // $MN=\dfrac35\times10=\mathbf6$ cm. On retrouve le théorème de Thalès.
+E [Somme et milieu] $I$ et $J$ sont les milieux de $[AB]$ et $[CD]$. Démontrer que $\vec{AC}+\vec{BD}=2\vec{IJ}$.
+C $\vec{AC}=\vec{AI}+\vec{IJ}+\vec{JC}$ et $\vec{BD}=\vec{BI}+\vec{IJ}+\vec{JD}$. // En ajoutant : $\vec{AI}+\vec{BI}=\vec0$ et $\vec{JC}+\vec{JD}=\vec0$. Il reste $\mathbf{2\vec{IJ}}$.
+E [Approfondissement] $ABC$ est un triangle ; $\vec{BP}=2\vec{BC}$, $\vec{AQ}=\dfrac23\vec{AC}$ et $R$ est le milieu de $[AB]$. Montrer que $P$, $Q$, $R$ sont alignés.
+C Avec $\vec{AB}$ et $\vec{AC}$ : $\vec{AP}=\vec{AB}+2(\vec{AC}-\vec{AB})=-\vec{AB}+2\vec{AC}$ ; $\vec{AR}=\dfrac12\vec{AB}$. // $\vec{RQ}=\dfrac23\vec{AC}-\dfrac12\vec{AB}$ et $\vec{RP}=2\vec{AC}-\dfrac32\vec{AB}=3\vec{RQ}$. // Les vecteurs sont colinéaires : **P, Q et R sont alignés**.

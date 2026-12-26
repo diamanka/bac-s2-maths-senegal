@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statistique – Fiche leçon Seconde S · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📊</div><h1>Statistique</h1><p>Fiche leçon · Seconde S · Mathématiques · Chapitre 15 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/maths/#fiches">← Mathématiques, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li><b>Fréquence</b> \(f_i=\dfrac{n_i}N\) : effectif divisé par l'effectif total. La somme des fréquences vaut \(1\) (ou \(100\,\%\)).</li>
+<li><b>Paramètres de position</b> : mode, moyenne, médiane, quartiles. Ils disent « où » se trouvent les données.</li>
+<li><b>Paramètres de dispersion</b> : étendue, écart moyen, variance, écart type. Ils disent si les données sont <b>groupées ou étalées</b>.</li>
+<li><b>Médiane</b> : la moitié des valeurs est en dessous, l'autre moitié au-dessus.</li>
+<li>Plus l'<b>écart type</b> est petit, plus la série est <b>régulière</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Paramètre</th><th>Formule</th></tr>
+<tr><td>Moyenne</td><td>\(\bar x=\dfrac{n_1x_1+n_2x_2+\cdots+n_px_p}{N}\)</td></tr>
+<tr><td>Écart moyen</td><td>\(e=\dfrac{\sum n_i\lvert x_i-\bar x\rvert}{N}\)</td></tr>
+<tr><td>Variance</td><td>\(V=\dfrac{\sum n_i(x_i-\bar x)^2}{N}=\dfrac{\sum n_ix_i^2}{N}-\bar x^2\)</td></tr>
+<tr><td>Écart type</td><td>\(\sigma=\sqrt V\)</td></tr>
+<tr><td>Étendue</td><td>plus grande valeur − plus petite valeur</td></tr>
+<tr><td>Centre de la classe \([a;b[\)</td><td>\(\dfrac{a+b}2\)</td></tr>
+<tr><td>Angle d'un secteur</td><td>\(360°\times f_i\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Population</b>, <b>individu</b>, <b>caractère</b> (ce qu'on étudie) : <b>qualitatif</b> (couleur, sport) ou <b>quantitatif</b> (note, taille), discret ou continu.</li>
+<li><b>Mode</b> : valeur du plus grand effectif. <b>Classe modale</b> : classe du plus grand effectif (à amplitudes égales).</li>
+<li><b>Effectif cumulé croissant</b> (ECC) : nombre d'individus dont la valeur est inférieure ou égale à une valeur donnée.</li>
+<li><b>Quartiles</b> \(Q_1\) et \(Q_3\) : au moins \(25\,\%\) et \(75\,\%\) des valeurs leur sont inférieures ou égales. \(Q_3-Q_1\) est l'<b>écart interquartile</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Organiser les données</h2>
+<p>Notes de \(20\) élèves à un devoir :</p>
+<div class="tbl"><table>
+<tr><th>Note \(x_i\)</th><th>\(6\)</th><th>\(8\)</th><th>\(10\)</th><th>\(12\)</th><th>\(15\)</th><th>Total</th></tr>
+<tr><td>Effectif \(n_i\)</td><td>\(2\)</td><td>\(4\)</td><td>\(7\)</td><td>\(5\)</td><td>\(2\)</td><td>\(20\)</td></tr>
+<tr><td>Fréquence</td><td>\(0{,}10\)</td><td>\(0{,}20\)</td><td>\(0{,}35\)</td><td>\(0{,}25\)</td><td>\(0{,}10\)</td><td>\(1\)</td></tr>
+<tr><td>ECC</td><td>\(2\)</td><td>\(6\)</td><td>\(13\)</td><td>\(18\)</td><td>\(20\)</td><td></td></tr>
+</table></div>
+<div class="fig"><svg viewBox="0 0 420 248" role="img" aria-label="Diagramme des effectifs (20 élèves)" font-family="system-ui,sans-serif"><text x="20" y="23" text-anchor="start" fill="currentColor" font-size="13">note 6</text><rect x="20" y="28" width="83" height="18" rx="4" fill="#1b5fc4"/><text x="111" y="42" text-anchor="start" fill="currentColor" font-size="13" font-weight="700">2</text><text x="20" y="71" text-anchor="start" fill="currentColor" font-size="13">note 8</text><rect x="20" y="76" width="166" height="18" rx="4" fill="#1e8449"/><text x="194" y="90" text-anchor="start" fill="currentColor" font-size="13" font-weight="700">4</text><text x="20" y="119" text-anchor="start" fill="currentColor" font-size="13">note 10</text><rect x="20" y="124" width="290" height="18" rx="4" fill="#b9770e"/><text x="318" y="138" text-anchor="start" fill="currentColor" font-size="13" font-weight="700">7</text><text x="20" y="167" text-anchor="start" fill="currentColor" font-size="13">note 12</text><rect x="20" y="172" width="207" height="18" rx="4" fill="#7d3c98"/><text x="235" y="186" text-anchor="start" fill="currentColor" font-size="13" font-weight="700">5</text><text x="20" y="215" text-anchor="start" fill="currentColor" font-size="13">note 15</text><rect x="20" y="220" width="83" height="18" rx="4" fill="#c0392b"/><text x="111" y="234" text-anchor="start" fill="currentColor" font-size="13" font-weight="700">2</text></svg>
+<p class="cap">Diagramme des effectifs (20 élèves)</p></div>
+<div class="tbl"><table>
+<tr><th>Type de caractère</th><th>Diagramme adapté</th></tr>
+<tr><td>qualitatif</td><td>à bandes, circulaire</td></tr>
+<tr><td>quantitatif discret</td><td>en bâtons</td></tr>
+<tr><td>quantitatif continu (classes)</td><td>histogramme, polygone des ECC</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>2. Calculer les paramètres de position</h2>
+<ul>
+<li><b>Mode</b> : \(10\).</li>
+<li><b>Moyenne</b> : \(\bar x=\dfrac{12+32+70+60+30}{20}=\dfrac{204}{20}=10{,}2\).</li>
+<li><b>Médiane</b> : \(N=20\) est pair, on prend la moyenne des 10e et 11e valeurs. L'ECC montre qu'elles valent toutes deux \(10\) : \(M_e=10\).</li>
+<li><b>Quartiles</b> : \(Q_1\) est la 5e valeur, \(8\) ; \(Q_3\) la 15e, \(12\).</li>
+</ul>
+<p>Si \(N\) est <b>impair</b>, la médiane est la valeur de rang \(\dfrac{N+1}2\).</p>
+</section>
+<section class="box"><h2>3. Mesurer la dispersion</h2>
+<p>\(\dfrac{\sum n_ix_i^2}N=\dfrac{72+256+700+720+450}{20}=\dfrac{2198}{20}=109{,}9\). Donc \(V=109{,}9-10{,}2^2=109{,}9-104{,}04=5{,}86\) et \(\sigma=\sqrt{5{,}86}\approx2{,}42\).</p>
+<p><b>Interpréter</b> : deux classes ont la même moyenne \(10\). Dans l'une \(\sigma=1{,}5\) (niveau homogène), dans l'autre \(\sigma=5\) (élèves très forts et très faibles).</p>
+</section>
+<section class="box"><h2>4. Séries regroupées en classes</h2>
+<p>Tailles de \(40\) plants de mil :</p>
+<div class="tbl"><table>
+<tr><th>Taille (cm)</th><th>\([0;20[\)</th><th>\([20;40[\)</th><th>\([40;60[\)</th><th>\([60;80[\)</th></tr>
+<tr><td>Effectif</td><td>\(4\)</td><td>\(10\)</td><td>\(18\)</td><td>\(8\)</td></tr>
+<tr><td>ECC</td><td>\(4\)</td><td>\(14\)</td><td>\(32\)</td><td>\(40\)</td></tr>
+</table></div>
+<p>On remplace chaque classe par son <b>centre</b> : \(\bar x=\dfrac{4\times10+10\times30+18\times50+8\times70}{40}=\dfrac{1800}{40}=45\) cm.</p>
+<p><b>Médiane par interpolation</b> : \(N/2=20\), atteint dans \([40;60[\) où l'ECC passe de \(14\) à \(32\). \(M_e=40+20\times\dfrac{20-14}{18}\approx46{,}7\) cm.</p>
+<div class="fig"><svg viewBox="0 0 272 272" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M37 257V15" stroke="currentColor" stroke-opacity=".13"/><path d="M81 257V15" stroke="currentColor" stroke-opacity=".13"/><path d="M125 257V15" stroke="currentColor" stroke-opacity=".13"/><path d="M169 257V15" stroke="currentColor" stroke-opacity=".13"/><path d="M213 257V15" stroke="currentColor" stroke-opacity=".13"/><path d="M257 257V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H257M37 257V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="25" y="250">0</text><text x="77" y="251">1</text><text x="24" y="196">1</text></g><path d="M37 235L81 213L125 158L169 59L213 15" fill="none" fill-opacity=".18" stroke="#1b5fc4" stroke-width="2.4"/><path d="M37 125L139.7 125" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M139.7 125L139.7 235" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="6 4"/><circle cx="139.7" cy="125" r="4" fill="#c0392b"/><text x="146.7" y="118" fill="currentColor" font-weight="700">Me</text></svg>
+<p class="cap">Polygone des ECC (1 carreau = 20 cm en abscisse et 8 plants en ordonnée) : la médiane se lit à la moitié de l'effectif.</p></div>
+</section>
+<section class="box ex"><h2>Exemple résolu : comparer deux joueurs</h2>
+<p>Points marqués en 5 matchs. Awa : 10, 11, 12, 13, 14. Fatou : 4, 8, 12, 16, 20. Moyennes égales : \(12\).</p>
+<p>Awa : \(V=\dfrac{4+1+0+1+4}5=2\), \(\sigma\approx1{,}41\). Fatou : \(V=\dfrac{64+16+0+16+64}5=32\), \(\sigma\approx5{,}66\). <b>Awa est plus régulière.</b></p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Ordonner la série ou dresser le tableau avec les ECC.</li>
+<li>Ajouter les lignes \(n_ix_i\) et \(n_ix_i^2\), faire les totaux.</li>
+<li>Calculer \(\bar x\), puis \(V\) avec la <b>deuxième</b> formule (plus rapide).</li>
+<li>Conclure avec une phrase : comparer d'abord les moyennes, ensuite les écarts types.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Chercher la médiane sans <b>ordonner</b> la série.</li>
+<li>Oublier les effectifs dans la moyenne.</li>
+<li>Une variance n'est <b>jamais négative</b> : si c'est le cas, il y a une erreur de calcul.</li>
+<li>Faire la moyenne de deux moyennes sans tenir compte des effectifs.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Vocabulaire</h3><p>On relève le moyen de transport de \(50\) élèves : \(20\) à pied, \(15\) en car, \(10\) en moto-taxi, \(5\) en voiture. Donner la population, le caractère et sa nature, les fréquences et les angles du diagramme circulaire.</p>
+<details><summary>Voir le corrigé</summary><p>Population : les 50 élèves ; caractère : le moyen de transport, <b>qualitatif</b>.</p><p>Fréquences : \(40\,\%\), \(30\,\%\), \(20\,\%\), \(10\,\%\). Angles : \(144°\), \(108°\), \(72°\), \(36°\) (total \(360°\)).</p></details>
+<h3>Exercice 2 · Série simple</h3><p>Série : 7, 12, 9, 15, 9, 11, 14. Calculer la moyenne, la médiane, le mode et l'étendue.</p>
+<details><summary>Voir le corrigé</summary><p>Ordonnée : 7, 9, 9, 11, 12, 14, 15. Moyenne \(\dfrac{77}7=\mathbf{11}\) ; médiane (4e) <b>11</b> ; mode <b>9</b> ; étendue <b>8</b>.</p></details>
+<h3>Exercice 3 · Tableau</h3><p>Nombre d'enfants de \(25\) familles : 1 (3 familles), 2 (6), 3 (8), 4 (5), 5 (3). Calculer la moyenne, la médiane, \(Q_1\) et \(Q_3\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\bar x=\dfrac{3+12+24+20+15}{25}=\dfrac{74}{25}=\mathbf{2{,}96}\).</p><p>ECC : 3, 9, 17, 22, 25. Médiane (13e) <b>3</b> ; \(Q_1\) (7e) <b>2</b> ; \(Q_3\) (19e) <b>4</b>.</p></details>
+<h3>Exercice 4 · Écart type</h3><p>Calculer la variance et l'écart type de la série 2, 4, 4, 5, 10.</p>
+<details><summary>Voir le corrigé</summary><p>\(\bar x=5\). \(V=\dfrac{9+1+1+0+25}5=\dfrac{36}5=\mathbf{7{,}2}\).</p><p>\(\sigma\approx\mathbf{2{,}68}\).</p></details>
+<h3>Exercice 5 · Classes</h3><p>Temps de trajet de \(50\) élèves (min) : \([0;10[\) : 12 ; \([10;20[\) : 20 ; \([20;30[\) : 10 ; \([30;40[\) : 8. Classe modale, moyenne, médiane.</p>
+<details><summary>Voir le corrigé</summary><p>Classe modale \([10;20[\).</p><p>\(\bar x=\dfrac{60+300+250+280}{50}=\dfrac{890}{50}=\mathbf{17{,}8}\) min.</p><p>\(25\) est atteint dans \([10;20[\) : \(M_e=10+10\times\dfrac{25-12}{20}=\mathbf{16{,}5}\) min.</p></details>
+<h3>Exercice 6 · Moyenne manquante</h3><p>Après 4 devoirs, Moussa a \(11\) de moyenne. Quelle note lui faut-il au cinquième devoir (même coefficient) pour avoir \(12\) ?</p>
+<details><summary>Voir le corrigé</summary><p>Total actuel \(44\), total voulu \(60\) : il lui faut \(\mathbf{16}\).</p></details>
+<h3>Exercice 7 · Deux groupes</h3><p>Une classe compte \(24\) filles (moyenne \(12{,}5\)) et \(16\) garçons (moyenne \(11\)). Quelle est la moyenne de la classe ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac{24\times12{,}5+16\times11}{40}=\dfrac{300+176}{40}=\mathbf{11{,}9}\), et non \(11{,}75\).</p></details>
+<h3>Exercice 8 · Comparer</h3><p>Pluies de juillet à septembre dans deux villages (mm). A : 150, 200, 190. B : 90, 330, 120. Calculer moyenne et écart type, puis conclure pour le cultivateur.</p>
+<details><summary>Voir le corrigé</summary><p>Moyennes : A \(180\), B \(180\).</p><p>\(V_A=\dfrac{900+400+100}3\approx466{,}7\), \(\sigma_A\approx21{,}6\) ; \(V_B=\dfrac{8100+22500+3600}3=11\,400\), \(\sigma_B\approx106{,}8\).</p><p>Même total, mais les pluies de <b>A sont bien plus régulières</b>, donc plus sûres.</p></details>
+</section>
+<div><a class="back" href="geometrie-espace.html">← Géométrie dans l&#x27;espace</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres d’après le programme national de mathématiques de Seconde S (octobre 2006) et la progression harmonisée de l’IA de Thiès (octobre 2024). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

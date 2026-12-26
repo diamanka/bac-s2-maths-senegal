@@ -1,0 +1,80 @@
+# Angles et trigonométrie | 🧭
+= À retenir
+- **Radian** : angle au centre qui intercepte un arc de longueur égale au rayon. $180°=\pi$ rad.
+- Longueur d'un arc de rayon $R$ et d'angle $\alpha$ **en radians** : $\ell=R\alpha$.
+- La **mesure principale** d'un angle orienté est celle qui appartient à $]-\pi;\pi]$.
+- Sur le **cercle trigonométrique** (rayon 1, sens direct), le point $M$ associé à $\alpha$ a pour coordonnées $(\cos\alpha;\sin\alpha)$.
+- **Relation fondamentale** : $\cos^2\alpha+\sin^2\alpha=1$, et $-1\leq\cos\alpha\leq1$, $-1\leq\sin\alpha\leq1$.
+= Formules à connaître
+|$\alpha$|$0$|$\dfrac\pi6$|$\dfrac\pi4$|$\dfrac\pi3$|$\dfrac\pi2$|
+|degrés|$0°$|$30°$|$45°$|$60°$|$90°$|
+|$\sin\alpha$|$0$|$\dfrac12$|$\dfrac{\sqrt2}2$|$\dfrac{\sqrt3}2$|$1$|
+|$\cos\alpha$|$1$|$\dfrac{\sqrt3}2$|$\dfrac{\sqrt2}2$|$\dfrac12$|$0$|
+|$\tan\alpha$|$0$|$\dfrac{\sqrt3}3$|$1$|$\sqrt3$|n'existe pas|
+Angles associés :
+|Angle|$\cos$|$\sin$|
+|$-\alpha$ (opposé)|$\cos\alpha$|$-\sin\alpha$|
+|$\pi-\alpha$ (supplémentaire)|$-\cos\alpha$|$\sin\alpha$|
+|$\pi+\alpha$|$-\cos\alpha$|$-\sin\alpha$|
+|$\dfrac\pi2-\alpha$ (complémentaire)|$\sin\alpha$|$\cos\alpha$|
+|$\dfrac\pi2+\alpha$|$-\sin\alpha$|$\cos\alpha$|
+Et aussi $\tan\alpha=\dfrac{\sin\alpha}{\cos\alpha}$ et $1+\tan^2\alpha=\dfrac1{\cos^2\alpha}$, si $\cos\alpha\neq0$.
+= Vocabulaire clé
+- **Sens direct** (ou positif) : contraire à celui des aiguilles d'une montre.
+- **Angle inscrit** : son sommet est sur le cercle ; **angle au centre** : son sommet est le centre.
+- **Quadrilatère inscriptible** : ses quatre sommets sont sur un même cercle.
+- **Angle orienté** $(\vec u,\vec v)$ : angle de $\vec u$ **vers** $\vec v$ ; $(\vec v,\vec u)=-(\vec u,\vec v)$.
+= 1. Angles inscrits et angles au centre
+svg:<svg viewBox="0 0 420 270" role="img" aria-label="Angle inscrit et angle au centre interceptant le même arc" font-family="system-ui,sans-serif" font-size="15"><circle cx="210" cy="135" r="110" fill="none" stroke="currentColor" stroke-width="2"/><path d="M132 213L210 135L288 213" fill="none" stroke="#c0392b" stroke-width="2.6"/><path d="M132 213L176 30L288 213" fill="none" stroke="#1b5fc4" stroke-width="2.6"/><path d="M132 213A110 110 0 0 0 288 213" fill="none" stroke="#1e8449" stroke-width="5"/><g fill="currentColor" font-weight="700"><text x="112" y="230">A</text><text x="296" y="230">B</text><text x="166" y="22">M</text><text x="206" y="124">O</text></g><text x="198" y="172" fill="#c0392b" font-weight="700">90°</text><text x="172" y="66" fill="#1b5fc4" font-weight="700">45°</text></svg>
+cap:L'angle au centre AOB (90°) est le double de l'angle inscrit AMB (45°) qui intercepte le même arc.
+- Deux angles inscrits qui interceptent le **même arc** sont égaux.
+- Un angle inscrit dans un demi-cercle est **droit**.
+- Un quadrilatère **convexe** est inscriptible $\iff$ deux angles opposés sont **supplémentaires** (somme $180°$).
+= 2. Le radian
+Proportionnalité : $\dfrac{\text{degrés}}{180}=\dfrac{\text{radians}}{\pi}$. Donc $75°=\dfrac{75\pi}{180}=\dfrac{5\pi}{12}$ et $\dfrac{2\pi}5=\dfrac{2\times180}5=72°$. Un radian vaut environ $57{,}3°$.
+Aire d'un secteur d'angle $\alpha$ radians : $\mathcal A=\dfrac12R^2\alpha$.
+= 3. Mesure principale d'un angle orienté
+Toutes les mesures d'un même angle diffèrent d'un multiple de $2\pi$. Pour trouver la mesure principale, on **retire ou ajoute** $2\pi$ jusqu'à tomber dans $]-\pi;\pi]$.
+$\dfrac{17\pi}6=\dfrac{12\pi+5\pi}6=2\pi+\dfrac{5\pi}6$ : mesure principale $\dfrac{5\pi}6$.
+$\dfrac{7\pi}4-2\pi=-\dfrac\pi4$ : mesure principale $-\dfrac\pi4$.
+= 4. Le cercle trigonométrique
+svg:<svg viewBox="0 0 420 330" role="img" aria-label="Cercle trigonométrique avec un point M" font-family="system-ui,sans-serif" font-size="15"><circle cx="200" cy="165" r="125" fill="none" stroke="currentColor" stroke-width="2"/><path d="M40 165H380M200 315V12" stroke="currentColor" stroke-width="1.6"/><path d="M200 165L298 87" stroke="#1b5fc4" stroke-width="3"/><path d="M298 87V165" stroke="#c0392b" stroke-width="3" stroke-dasharray="6 4"/><path d="M298 87H200" stroke="#1e8449" stroke-width="3" stroke-dasharray="6 4"/><path d="M200 165H298" stroke="#1e8449" stroke-width="5"/><path d="M200 165V87" stroke="#c0392b" stroke-width="5"/><path d="M240 165A40 40 0 0 0 231 140" fill="none" stroke="#7d3c98" stroke-width="3"/><circle cx="298" cy="87" r="5" fill="#1b5fc4"/><g font-weight="700"><text x="306" y="82" fill="#1b5fc4">M</text><text x="246" y="152" fill="#7d3c98">α</text><text x="230" y="186" fill="#1e8449">cos α</text><text x="146" y="128" fill="#c0392b">sin α</text></g><g fill="currentColor"><text x="330" y="184">0</text><text x="206" y="32">π/2</text><text x="52" y="156">π</text><text x="206" y="308">−π/2</text></g></svg>
+cap:Le cosinus se lit sur l'axe horizontal, le sinus sur l'axe vertical.
+|Quart de cercle|Signe de $\cos$|Signe de $\sin$|
+|$\left]0;\dfrac\pi2\right[$|$+$|$+$|
+|$\left]\dfrac\pi2;\pi\right[$|$-$|$+$|
+|$\left]-\pi;-\dfrac\pi2\right[$|$-$|$-$|
+|$\left]-\dfrac\pi2;0\right[$|$+$|$-$|
+= 5. Utiliser les angles associés
+$\cos\dfrac{5\pi}6=\cos\left(\pi-\dfrac\pi6\right)=-\cos\dfrac\pi6=-\dfrac{\sqrt3}2$.
+$\sin\left(-\dfrac{3\pi}4\right)=-\sin\dfrac{3\pi}4=-\sin\dfrac\pi4=-\dfrac{\sqrt2}2$.
+=ex Exemple résolu : de sin α à cos α
+On sait que $\sin\alpha=\dfrac35$ et $\dfrac\pi2<\alpha<\pi$. $\cos^2\alpha=1-\dfrac9{25}=\dfrac{16}{25}$, donc $\cos\alpha=\pm\dfrac45$. Dans ce quart de cercle le cosinus est négatif : $\cos\alpha=-\dfrac45$ et $\tan\alpha=-\dfrac34$.
+=meth Méthode type
+1. Ramener l'angle à sa mesure principale.
+2. Le placer sur le cercle : cela donne le **signe** du cosinus et du sinus.
+3. Trouver l'angle remarquable du premier quart de cercle qui lui est associé.
+4. Contrôler que $\cos^2+\sin^2=1$.
+=piege Pièges à éviter
+- Employer $\ell=R\alpha$ avec un angle en **degrés**.
+- Laisser la calculatrice en mode degrés pour un angle en radians.
+- Oublier de choisir le signe après $\cos^2\alpha=\ldots$
+=exo Série d'exercices
+E [Conversions] Convertir en radians $15°$, $120°$, $210°$ et en degrés $\dfrac{3\pi}4$, $\dfrac{\pi}{10}$.
+C $\dfrac\pi{12}$, $\dfrac{2\pi}3$, $\dfrac{7\pi}6$. // $135°$ et $18°$.
+E [Arc] Une roue de vélo a $35$ cm de rayon. Quelle distance parcourt un point de la jante quand elle tourne de $\dfrac{2\pi}3$ rad ? Et pour 10 tours complets ?
+C $\ell=35\times\dfrac{2\pi}3\approx\mathbf{73{,}3}$ cm. // $10\times2\pi\times35=700\pi\approx2199$ cm, soit environ **22 m**.
+E [Mesure principale] Donner la mesure principale de $\dfrac{9\pi}4$, $\dfrac{11\pi}3$, $-\dfrac{7\pi}2$ et $\dfrac{29\pi}6$.
+C $\dfrac{9\pi}4-2\pi=\dfrac\pi4$. // $\dfrac{11\pi}3-4\pi=-\dfrac\pi3$. // $-\dfrac{7\pi}2+4\pi=\dfrac\pi2$. // $\dfrac{29\pi}6-4\pi=\dfrac{5\pi}6$.
+E [Valeurs exactes] Calculer $\cos\dfrac{2\pi}3$, $\sin\dfrac{7\pi}6$, $\tan\left(-\dfrac\pi4\right)$, $\cos\dfrac{7\pi}4$.
+C $-\dfrac12$ ; $\sin\left(\pi+\dfrac\pi6\right)=-\dfrac12$ ; $-1$ ; $\cos\left(-\dfrac\pi4\right)=\dfrac{\sqrt2}2$.
+E [Relation fondamentale] $\cos\alpha=-\dfrac5{13}$ et $-\pi<\alpha<-\dfrac\pi2$. Calculer $\sin\alpha$ et $\tan\alpha$.
+C $\sin^2\alpha=1-\dfrac{25}{169}=\dfrac{144}{169}$ ; le sinus est négatif ici : $\mathbf{-\dfrac{12}{13}}$. // $\tan\alpha=\mathbf{\dfrac{12}5}$.
+E [Simplifier] Simplifier $A=\cos(\pi-x)+\sin\left(\dfrac\pi2+x\right)+\sin(-x)+\sin(\pi+x)$.
+C $A=-\cos x+\cos x-\sin x-\sin x=\mathbf{-2\sin x}$.
+E [Démontrer] Montrer que $(\cos x+\sin x)^2+(\cos x-\sin x)^2=2$ et que $\cos^4x-\sin^4x=\cos^2x-\sin^2x$.
+C Les doubles produits $\pm2\cos x\sin x$ s'annulent ; il reste $2(\cos^2x+\sin^2x)=2$. // $\cos^4x-\sin^4x=(\cos^2x-\sin^2x)(\cos^2x+\sin^2x)=\cos^2x-\sin^2x$.
+E [Cercle] $A$, $B$, $C$ sont sur un cercle de centre $O$ et $\widehat{BAC}=50°$ ($O$ et $A$ du même côté de $(BC)$). Calculer $\widehat{BOC}$ et $\widehat{OBC}$.
+C $\widehat{BOC}=2\times50=\mathbf{100°}$. // $OBC$ est isocèle en $O$ : $\widehat{OBC}=\dfrac{180-100}2=\mathbf{40°}$.
+E [Inscriptible] Dans un triangle $ABC$ aux angles aigus, $H$ est le pied de la hauteur issue de $B$ et $K$ celui de la hauteur issue de $C$. Montrer que $B$, $C$, $H$, $K$ sont sur un même cercle.
+C $\widehat{BHC}=90°$ : $H$ est sur le cercle de diamètre $[BC]$. $\widehat{BKC}=90°$ : $K$ aussi. // **Les quatre points sont sur le cercle de diamètre $[BC]$.**

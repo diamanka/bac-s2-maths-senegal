@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intervalles et calcul approché – Fiche leçon Seconde S · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📏</div><h1>Intervalles et calcul approché</h1><p>Fiche leçon · Seconde S · Mathématiques · Chapitre 2 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/maths/#fiches">← Mathématiques, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un <b>intervalle</b> est l'ensemble de tous les réels compris entre deux bornes, ou situés d'un même côté d'une borne.</li>
+<li>L'intervalle borné \([a;b]\) a pour <b>centre</b> \(c=\dfrac{a+b}{2}\) et pour <b>rayon</b> \(r=\dfrac{b-a}{2}\).</li>
+<li>\(x\in[a;b]\) équivaut à \(\lvert x-c\rvert\leq r\). Avec des bornes exclues, on met \(&lt;\).</li>
+<li><b>Encadrer une différence</b> : on ne soustrait jamais deux encadrements ; on ajoute l'encadrement de l'opposé.</li>
+<li>La <b>partie entière</b> \(E(x)\) est le plus grand entier <b>inférieur ou égal</b> à \(x\).</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Écriture</th><th>Inégalité</th><th>Nature</th></tr>
+<tr><td>\([a;b]\)</td><td>\(a\leq x\leq b\)</td><td>fermé, borné</td></tr>
+<tr><td>\(]a;b[\)</td><td>\(a&lt;x&lt;b\)</td><td>ouvert, borné</td></tr>
+<tr><td>\([a;b[\)</td><td>\(a\leq x&lt;b\)</td><td>semi-ouvert</td></tr>
+<tr><td>\([a;+\infty[\)</td><td>\(x\geq a\)</td><td>non borné</td></tr>
+<tr><td>\(]-\infty;b[\)</td><td>\(x&lt;b\)</td><td>non borné</td></tr>
+</table></div>
+<p>Si \(a\leq x\leq b\) et \(c\leq y\leq d\) :</p>
+<div class="tbl"><table>
+<tr><th>Opération</th><th>Encadrement</th><th>Condition</th></tr>
+<tr><td>Somme</td><td>\(a+c\leq x+y\leq b+d\)</td><td>toujours</td></tr>
+<tr><td>Opposé</td><td>\(-d\leq-y\leq-c\)</td><td>toujours</td></tr>
+<tr><td>Différence</td><td>\(a-d\leq x-y\leq b-c\)</td><td>toujours</td></tr>
+<tr><td>Produit</td><td>\(ac\leq xy\leq bd\)</td><td>bornes <b>positives</b></td></tr>
+<tr><td>Inverse</td><td>\(\dfrac1d\leq\dfrac1y\leq\dfrac1c\)</td><td>\(c&gt;0\)</td></tr>
+<tr><td>Carré</td><td>\(a^2\leq x^2\leq b^2\)</td><td>\(a\geq0\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Intersection</b> \(I\cap J\) : réels qui sont dans \(I\) <b>et</b> dans \(J\). <b>Réunion</b> \(I\cup J\) : dans \(I\) <b>ou</b> dans \(J\) (ou les deux).</li>
+<li><b>Amplitude</b> de \([a;b]\) : \(b-a\), le double du rayon.</li>
+<li><b>Valeur approchée</b> de \(x\) à \(\varepsilon\) près : tout réel \(a\) tel que \(\lvert x-a\rvert\leq\varepsilon\).</li>
+<li><b>Approximation décimale d'ordre \(n\) par défaut</b> : le décimal à \(n\) chiffres après la virgule obtenu en coupant, pour un réel positif ; <b>par excès</b> : le suivant.</li>
+<li><b>Arrondi d'ordre \(n\)</b> : le décimal à \(n\) chiffres après la virgule le plus proche de \(x\).</li>
+</ul>
+</section>
+<section class="box"><h2>1. Représenter les intervalles</h2>
+<div class="fig"><svg viewBox="0 0 420 150" role="img" aria-label="Deux intervalles et leur intersection" font-family="system-ui,sans-serif" font-size="14"><g stroke="currentColor" stroke-width="1.6"><path d="M15 40H405M15 85H405M15 130H405"/></g><path d="M80 40H260" stroke="#1b5fc4" stroke-width="7"/><path d="M200 85H350" stroke="#1e8449" stroke-width="7"/><path d="M200 130H260" stroke="#c0392b" stroke-width="7"/><g fill="none" stroke-width="3"><path d="M88 28H80V52H88M252 28H260V52H252" stroke="#1b5fc4"/><path d="M192 73H200V97H192M342 73H350V97H342" stroke="#1e8449"/><path d="M192 118H200V142H192M252 118H260V142H252" stroke="#c0392b"/></g><g font-weight="700" text-anchor="middle"><text x="170" y="24" fill="#1b5fc4">I = [−2 ; 4]</text><text x="290" y="68" fill="#1e8449">J = ]2 ; 7]</text><text x="320" y="122" fill="#c0392b">I ∩ J = ]2 ; 4]</text></g></svg>
+<p class="cap">Le crochet tourné vers l'intérieur prend la borne ; tourné vers l'extérieur, il l'exclut.</p></div>
+<p>Ici \(I\cup J=[-2;7]\). Les infinis ont <b>toujours</b> un crochet tourné vers l'extérieur.</p>
+</section>
+<section class="box"><h2>2. Quatre écritures pour un même intervalle</h2>
+<div class="tbl"><table>
+<tr><th>Intervalle</th><th>Inégalités</th><th>Valeur absolue</th><th>Distance</th></tr>
+<tr><td>\([1;7]\)</td><td>\(1\leq x\leq7\)</td><td>\(\lvert x-4\rvert\leq3\)</td><td>\(x\) est à 3 au plus de 4</td></tr>
+</table></div>
+<p>On passe de la première à la troisième en calculant le <b>centre</b> (\(4\)) puis le <b>rayon</b> (\(3\)).</p>
+</section>
+<section class="box"><h2>3. Encadrer et arrondir</h2>
+<p>Avec \(\sqrt2=1{,}414\,213\ldots\) :</p>
+<ul>
+<li>encadrement d'ordre 2 : \(1{,}41&lt;\sqrt2&lt;1{,}42\) ;</li>
+<li>approximation d'ordre 2 par défaut : \(1{,}41\) ; par excès : \(1{,}42\) ;</li>
+<li>arrondi d'ordre 3 : \(1{,}414\), car le chiffre suivant est 2 (inférieur à 5).</li>
+</ul>
+<p><b>Partie entière</b> : \(E(3{,}8)=3\) ; \(E(5)=5\) ; mais \(E(-2{,}3)=-3\), car \(-3\leq-2{,}3&lt;-2\).</p>
+<p><b>Ordre de grandeur</b> : on arrondit chaque facteur à un chiffre. \(398\times0{,}0521\approx400\times0{,}05=20\) (valeur exacte : \(20{,}7358\)).</p>
+</section>
+<section class="box"><h2>4. L'incertitude dans la vie courante</h2>
+<p>Aucune mesure n'est exacte. Écrire « longueur \(=12{,}4\) cm à \(0{,}1\) cm près », c'est dire que \(12{,}3\leq\ell\leq12{,}5\). L'<b>incertitude absolue</b> est \(0{,}1\) cm ; l'<b>incertitude relative</b> est \(\dfrac{0{,}1}{12{,}4}\approx0{,}8\,\%\).</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : encadrer l'aire d'un champ</h2>
+<p>Un champ rectangulaire mesure \(80\) m sur \(45\) m, chaque dimension étant connue à \(0{,}5\) m près.</p>
+<p>\(79{,}5\leq L\leq80{,}5\) et \(44{,}5\leq\ell\leq45{,}5\). Tout est positif, on multiplie : \(3\,537{,}75\leq\mathcal A\leq3\,662{,}75\).</p>
+<p>Périmètre : \(L+\ell\) est entre \(124\) et \(126\), donc \(248\leq\mathcal P\leq252\) (en mètres).</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Pour \(x-y\) : écrire l'encadrement de \(-y\) (l'ordre change), puis <b>ajouter</b>.</li>
+<li>Pour \(\dfrac xy\) : encadrer \(\dfrac1y\), puis multiplier par \(x\) (tout doit être positif).</li>
+<li>Si une borne est négative, ne pas multiplier directement : passer par les opposés.</li>
+<li>Pour \(I\cap J\) : dessiner les deux intervalles l'un sous l'autre et garder la partie commune.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>\(E(-2{,}3)=-3\), pas \(-2\).</li>
+<li>De \(-3\leq x\leq2\), on ne tire <b>pas</b> \(9\leq x^2\leq4\). La bonne réponse est \(0\leq x^2\leq9\).</li>
+<li>Arrondir à chaque étape : les erreurs s'accumulent. On arrondit seulement à la fin.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Traduire</h3><p>Écrire avec des intervalles : a) \(-1&lt;x\leq5\) ; b) \(x\geq3\) ; c) \(x&lt;-2\) ou \(x&gt;4\).</p>
+<details><summary>Voir le corrigé</summary><p>a) \(]-1;5]\).</p><p>b) \([3;+\infty[\).</p><p>c) \(]-\infty;-2[\,\cup\,]4;+\infty[\).</p></details>
+<h3>Exercice 2 · Intersection, réunion</h3><p>Déterminer \(I\cap J\) et \(I\cup J\) : a) \(I=[-3;2]\), \(J=[0;6[\) ; b) \(I=]-\infty;1]\), \(J=]1;5]\).</p>
+<details><summary>Voir le corrigé</summary><p>a) \(I\cap J=[0;2]\) et \(I\cup J=[-3;6[\).</p><p>b) \(1\) est dans \(I\) mais pas dans \(J\) : \(I\cap J=\varnothing\) ; \(I\cup J=]-\infty;5]\).</p></details>
+<h3>Exercice 3 · Centre et rayon</h3><p>Donner le centre et le rayon de \([-4;10]\), puis écrire \(x\in[-4;10]\) avec une valeur absolue.</p>
+<details><summary>Voir le corrigé</summary><p>\(c=\dfrac{-4+10}2=3\) et \(r=\dfrac{10-(-4)}2=7\).</p><p>\(x\in[-4;10]\iff\lvert x-3\rvert\leq7\).</p></details>
+<h3>Exercice 4 · Valeur absolue vers intervalle</h3><p>Traduire par un intervalle ou une réunion : a) \(\lvert x+2\rvert&lt;5\) ; b) \(\lvert x-1\rvert\geq3\).</p>
+<details><summary>Voir le corrigé</summary><p>a) Centre \(-2\), rayon \(5\) : \(]-7;3[\).</p><p>b) \(]-\infty;-2]\cup[4;+\infty[\).</p></details>
+<h3>Exercice 5 · Encadrements</h3><p>On donne \(2\leq x\leq3\) et \(4\leq y\leq5\). Encadrer \(x+y\), \(x-y\), \(xy\) et \(\dfrac xy\).</p>
+<details><summary>Voir le corrigé</summary><p>\(6\leq x+y\leq8\).</p><p>\(-5\leq-y\leq-4\) donc \(-3\leq x-y\leq-1\).</p><p>\(8\leq xy\leq15\).</p><p>\(\dfrac15\leq\dfrac1y\leq\dfrac14\) donc \(\dfrac25\leq\dfrac xy\leq\dfrac34\).</p></details>
+<h3>Exercice 6 · Bornes négatives</h3><p>On donne \(-3\leq a\leq-1\) et \(2\leq b\leq4\). Encadrer \(ab\) et \(a^2\).</p>
+<details><summary>Voir le corrigé</summary><p>\(1\leq-a\leq3\), donc \(2\leq-ab\leq12\) et \(\mathbf{-12\leq ab\leq-2}\).</p><p>\(a^2=(-a)^2\), donc \(\mathbf{1\leq a^2\leq9}\).</p></details>
+<h3>Exercice 7 · Calculatrice</h3><p>On donne \(\sqrt{11}=3{,}316\,62\ldots\) Donner la partie entière, l'approximation d'ordre 2 par défaut et par excès, l'arrondi d'ordre 3 de \(\sqrt{11}\), puis la partie entière de \(-\sqrt{11}\).</p>
+<details><summary>Voir le corrigé</summary><p>\(E(\sqrt{11})=3\) ; par défaut \(3{,}31\) ; par excès \(3{,}32\) ; arrondi d'ordre 3 : \(3{,}317\).</p><p>\(-4\leq-3{,}31\ldots&lt;-3\), donc \(E(-\sqrt{11})=\mathbf{-4}\).</p></details>
+<h3>Exercice 8 · Problème</h3><p>Un disque a un rayon \(R\) tel que \(4{,}9\leq R\leq5{,}1\) (en cm). Avec \(3{,}14&lt;\pi&lt;3{,}15\), encadrer son aire et son périmètre.</p>
+<details><summary>Voir le corrigé</summary><p>\(24{,}01\leq R^2\leq26{,}01\), donc \(75{,}3914&lt;\pi R^2&lt;81{,}9315\) : l'aire est entre \(75{,}3\) et \(82\ \text{cm}^2\).</p><p>\(9{,}8\leq2R\leq10{,}2\), donc \(30{,}772&lt;2\pi R&lt;32{,}13\) : le périmètre est entre \(30{,}7\) et \(32{,}2\) cm.</p></details>
+</section>
+<div><a class="back" href="calcul-dans-r.html">← Calcul dans ℝ</a> <a class="back" href="calcul-vectoriel.html">Calcul vectoriel →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres d’après le programme national de mathématiques de Seconde S (octobre 2006) et la progression harmonisée de l’IA de Thiès (octobre 2024). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

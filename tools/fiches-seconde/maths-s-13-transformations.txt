@@ -1,0 +1,69 @@
+# Transformations du plan | 🔄
+= À retenir
+- Une **transformation** associe à tout point du plan un point unique, et tout point du plan a **un seul antécédent**.
+- **Translation** de vecteur $\vec u$ : $\vec{MM'}=\vec u$.
+- **Homothétie** de centre $\Omega$ et de rapport $k\neq0$ : $\vec{\Omega M'}=k\vec{\Omega M}$.
+- **Rotation** de centre $\Omega$ et d'angle $\theta$ : $\Omega M'=\Omega M$ et $(\vec{\Omega M},\vec{\Omega M'})=\theta$.
+- Translations, symétries et rotations sont des **isométries** : elles conservent les distances. L'homothétie multiplie les distances par $\lvert k\rvert$ et les aires par $k^2$.
+= Formules à connaître
+|Transformation|Points fixes|Image d'une droite|Distances|
+|Translation ($\vec u\neq\vec0$)|aucun|droite **parallèle**|conservées|
+|Symétrie de centre $\Omega$|$\Omega$|droite parallèle|conservées|
+|Symétrie d'axe $(\Delta)$|tous ceux de $(\Delta)$|droite (sécante sur l'axe ou parallèle)|conservées|
+|Homothétie ($k\neq1$)|$\Omega$|droite **parallèle**|multipliées par $\lvert k\rvert$|
+|Rotation (angle non nul)|$\Omega$|droite qui fait l'angle $\theta$|conservées|
+= Vocabulaire clé
+- **Point fixe (invariant)** : point confondu avec son image.
+- **Bijection réciproque** : transformation qui ramène $M'$ en $M$. Pour $h(\Omega,k)$ c'est $h\left(\Omega,\dfrac1k\right)$ ; pour une rotation, c'est la rotation de même centre et d'angle $-\theta$.
+- **Composée** $g\circ f$ : on applique $f$, puis $g$.
+- **Lieu géométrique** : ensemble des positions d'un point qui vérifie une condition.
+La projection orthogonale sur une droite n'est **pas** une transformation : tous les points d'une même perpendiculaire ont la même image.
+= 1. L'homothétie
+svg:<svg viewBox="0 0 420 230" role="img" aria-label="Homothétie de rapport 2 : un triangle et son image" font-family="system-ui,sans-serif" font-size="15"><g stroke="currentColor" stroke-dasharray="5 5" stroke-opacity=".6"><path d="M30 200L390 170M30 200L330 20M30 200L270 180"/></g><path d="M210 185L180 110L120 192Z" fill="#1b5fc4" fill-opacity=".25" stroke="#1b5fc4" stroke-width="2.6"/><path d="M390 170L330 20L210 184Z" fill="#c0392b" fill-opacity=".14" stroke="#c0392b" stroke-width="2.6"/><circle cx="30" cy="200" r="5" fill="currentColor"/><g font-weight="700"><text x="16" y="222" fill="currentColor">Ω</text><text x="172" y="100" fill="#1b5fc4">A</text><text x="216" y="204" fill="#1b5fc4">B</text><text x="106" y="210" fill="#1b5fc4">C</text><text x="338" y="22" fill="#c0392b">A'</text><text x="394" y="186" fill="#c0392b">B'</text></g></svg>
+cap:Homothétie de centre Ω et de rapport 2 : les longueurs doublent, les côtés restent parallèles.
+**Propriété fondamentale** : $\vec{M'N'}=k\vec{MN}$. Conséquences : l'alignement, le parallélisme, les milieux, les barycentres et les angles sont conservés ; un cercle de rayon $R$ devient un cercle de rayon $\lvert k\rvert R$.
+**Lien avec Thalès** : si $M\in(AB)$, $N\in(AC)$ et $(MN)\parallel(BC)$, l'homothétie de centre $A$ qui envoie $B$ sur $M$ envoie $C$ sur $N$.
+- $k=1$ : identité. $k=-1$ : **symétrie centrale**. $0<k<1$ : réduction. $\lvert k\rvert>1$ : agrandissement.
+= 2. La rotation
+svg:<svg viewBox="0 0 420 210" role="img" aria-label="Rotation d'un point autour de Omega d'un angle de 60 degrés" font-family="system-ui,sans-serif" font-size="15"><path d="M120 180H300" stroke="#1b5fc4" stroke-width="3"/><path d="M120 180L210 24" stroke="#c0392b" stroke-width="3"/><path d="M300 180A180 180 0 0 0 210 24" fill="none" stroke="currentColor" stroke-dasharray="5 5"/><path d="M170 180A50 50 0 0 0 145 137" fill="none" stroke="#7d3c98" stroke-width="3"/><path d="M140 132L156 132L149 146Z" fill="#7d3c98"/><g fill="currentColor"><circle cx="120" cy="180" r="5"/><circle cx="300" cy="180" r="5"/><circle cx="210" cy="24" r="5"/></g><g font-weight="700"><text x="100" y="196" fill="currentColor">Ω</text><text x="308" y="196" fill="#1b5fc4">M</text><text x="188" y="22" fill="#c0392b">M'</text><text x="172" y="150" fill="#7d3c98">+60°</text></g></svg>
+cap:Rotation de centre Ω et d'angle +60° : le triangle ΩMM' est équilatéral.
+La rotation conserve les distances, les angles **orientés**, l'alignement et les aires. Une rotation d'angle $\pi$ est une symétrie centrale.
+= 3. Composer des transformations
+|On compose…|Résultat|
+|translations de vecteurs $\vec u$ puis $\vec v$|translation de vecteur $\vec u+\vec v$|
+|homothéties de **même centre**, rapports $k$ puis $k'$|homothétie de même centre, rapport $kk'$|
+|symétries centrales $S_A$ puis $S_B$|translation de vecteur $2\vec{AB}$|
+|symétries d'axes **parallèles** $(\Delta)$ puis $(\Delta')$|translation perpendiculaire aux axes, de longueur double de leur distance|
+|symétries d'axes **sécants** en $\Omega$|rotation de centre $\Omega$, d'angle double de l'angle des axes|
+|homothétie ($k\neq1$) et translation|homothétie de rapport $k$ (autre centre)|
+= 4. Expressions analytiques simples
+- Translation de vecteur $\vec u(a;b)$ : $x'=x+a$, $y'=y+b$.
+- Homothétie de centre $\Omega(a;b)$ et de rapport $k$ : $x'=k(x-a)+a$, $y'=k(y-b)+b$.
+=ex Exemple résolu : un lieu géométrique
+$A$ est un point fixe, $M$ décrit un cercle $(C)$ de centre $O$ et de rayon $4$. Quel est le lieu du milieu $I$ de $[AM]$ ?
+$\vec{AI}=\dfrac12\vec{AM}$ : $I$ est l'image de $M$ par l'homothétie de centre $A$ et de rapport $\dfrac12$. Quand $M$ décrit $(C)$, $I$ décrit **l'image de $(C)$** : le cercle de rayon $2$ dont le centre est le milieu de $[AO]$.
+=meth Méthode type
+1. Chercher ce qui relie $M$ et $M'$ : un vecteur constant (translation), un point fixe et un rapport (homothétie), un point fixe et un angle (rotation).
+2. Pour deux longueurs égales et un angle connu (carré, triangle équilatéral), penser **rotation**.
+3. Pour un lieu : trouver la transformation, puis prendre l'image de la figure décrite par $M$.
+=piege Pièges à éviter
+- Pour $k<0$, $M$ et $M'$ sont de part et d'autre de $\Omega$.
+- $g\circ f$ et $f\circ g$ sont en général différentes.
+- Une aire est multipliée par $k^2$, pas par $k$.
+=exo Série d'exercices
+E [Reconnaître] $\vec{IB}=-3\vec{IA}$. Par quelle homothétie de centre $I$ passe-t-on de $A$ à $B$ ? Et de $B$ à $A$ ?
+C Rapport $\mathbf{-3}$. // La réciproque a pour rapport $\mathbf{-\dfrac13}$.
+E [Trouver le centre] $A$ et $B$ sont deux points tels que $AB=6$ cm. Trouver le centre $\Omega$ de l'homothétie de rapport $\dfrac14$ qui transforme $A$ en $B$.
+C $\vec{\Omega B}=\dfrac14\vec{\Omega A}$ : $4\vec{\Omega B}-\vec{\Omega A}=\vec0$. $\Omega$ est le barycentre de $(A,-1)$, $(B,4)$. // $\vec{A\Omega}=\dfrac43\vec{AB}$ : $\Omega$ est à **8 cm** de $A$, au-delà de $B$.
+E [Longueurs et aires] Un triangle a pour côtés $6$, $8$, $10$ cm. Calculer le périmètre et l'aire de son image par une homothétie de rapport $-\dfrac32$.
+C Périmètre $24\times\dfrac32=\mathbf{36}$ cm. // Le triangle est rectangle ($36+64=100$), aire $24\ \text{cm}^2$ ; image : $24\times\dfrac94=\mathbf{54\ \text{cm}^2}$.
+E [Coordonnées] $h$ est l'homothétie de centre $\Omega(1;-2)$ et de rapport $3$. Calculer l'image de $A(3;0)$ et l'antécédent de $B(-5;4)$.
+C $x'=3x-2$, $y'=3y+4$ : $\mathbf{A'(7;4)}$. // $3x-2=-5$, $x=-1$ ; $3y+4=4$, $y=0$ : **(−1 ; 0)**.
+E [Rotation] $ABCD$ est un carré de sens direct et de centre $O$. Donner l'image de $A$, de $[AB]$ et du triangle $OAB$ par la rotation de centre $O$ et d'angle $\dfrac\pi2$.
+C $A\mapsto B$ ; $[AB]\mapsto[BC]$ ; $OAB\mapsto OBC$.
+E [Démonstration] $ABC$ est un triangle. À l'extérieur, on construit les triangles équilatéraux $ABD$ et $ACE$. Montrer que $DC=BE$.
+C Une rotation $r$ de centre $A$ et d'angle $60°$ (dans le sens convenable) transforme $D$ en $B$ et $C$ en $E$. // Une rotation conserve les distances : $\mathbf{DC=BE}$. De plus, les droites $(DC)$ et $(BE)$ font un angle de $60°$.
+E [Composition] $S_A$ et $S_B$ sont les symétries de centres $A$ et $B$. Montrer que $S_B\circ S_A$ est la translation de vecteur $2\vec{AB}$.
+C $M_1=S_A(M)$ : $A$ est le milieu de $[MM_1]$. $M'=S_B(M_1)$ : $B$ est le milieu de $[M_1M']$. // Droite des milieux dans $M_1MM'$ : $\vec{MM'}=2\vec{AB}$, vecteur constant.
+E [Lieu] $B$ et $C$ sont fixes, $A$ décrit un cercle $(\Gamma)$ ne passant ni par $B$ ni par $C$. Quel est le lieu du centre de gravité $G$ de $ABC$ ?
+C $I$, milieu de $[BC]$, est fixe et $\vec{IG}=\dfrac13\vec{IA}$. // $G$ décrit **l'image de $(\Gamma)$ par l'homothétie de centre $I$ et de rapport $\dfrac13$** (privée des positions où $ABC$ est aplati).

@@ -1,0 +1,76 @@
+# Généralités sur les fonctions | 📈
+= À retenir
+- Une **fonction** $f$ associe à chaque réel $x$ de son ensemble de définition $D_f$ **un seul** réel, noté $f(x)$ : son **image**.
+- Un **antécédent** de $k$ est un $x$ tel que $f(x)=k$ ; il peut y en avoir zéro, un ou plusieurs.
+- $f$ est **croissante** sur $I$ si elle conserve l'ordre, **décroissante** si elle l'inverse.
+- $f$ est **paire** si $f(-x)=f(x)$ (symétrie par rapport à l'axe des ordonnées), **impaire** si $f(-x)=-f(x)$ (symétrie par rapport à l'origine), sur un ensemble centré en $0$.
+- Résoudre $f(x)=k$ graphiquement, c'est lire les **abscisses** des points de la courbe d'ordonnée $k$.
+= Formules à connaître
+|Notion|Écriture|
+|Taux de variation entre $a$ et $b$|$T=\dfrac{f(b)-f(a)}{b-a}$ ($a\neq b$)|
+|Croissante sur $I$|$T\geq0$ pour tous $a\neq b$ de $I$|
+|Décroissante sur $I$|$T\leq0$ pour tous $a\neq b$ de $I$|
+|Maximum $M$ en $x_0$|$f(x)\leq f(x_0)=M$ pour tout $x$ de $I$|
+|Minimum $m$ en $x_0$|$f(x)\geq f(x_0)=m$ pour tout $x$ de $I$|
+|Composée|$(g\circ f)(x)=g(f(x))$ : $f$ d'abord, $g$ ensuite|
+= Vocabulaire clé
+- **Courbe représentative** $\mathcal C_f$ : ensemble des points $M(x;f(x))$ pour $x\in D_f$.
+- **Restriction** de $f$ à $I$ : la même formule, mais étudiée seulement sur $I$.
+- **Extremum** : maximum ou minimum. **Monotone** : seulement croissante ou seulement décroissante.
+- **Tableau de variation** : résumé des sens de variation par des flèches.
+= 1. L'ensemble de définition
+|Forme de $f(x)$|Condition|Exemple|
+|polynôme|aucune|$D=\mathbb R$|
+|$\dfrac{A(x)}{B(x)}$|$B(x)\neq0$|$\dfrac{1}{x-3}$ : $D=\mathbb R\setminus\{3\}$|
+|$\sqrt{A(x)}$|$A(x)\geq0$|$\sqrt{x+2}$ : $D=[-2;+\infty[$|
+|$\dfrac{A(x)}{\sqrt{B(x)}}$|$B(x)>0$|$\dfrac1{\sqrt{x-1}}$ : $D=]1;+\infty[$|
+= 2. Lire une courbe
+repere: -3 5 -3 5 ; crb b - (x+2)*(x-1)*(x-4)*0.25+1 -2.6 4.9 ; pt -2 1 A ; pt 1 1 B ; pt 4 1 C ; dte 0 1 r -
+cap:La droite y = 1 coupe la courbe en A, B et C : le nombre 1 a trois antécédents, −2, 1 et 4.
+- **Image** de $a$ : partir de $a$ sur l'axe horizontal, rejoindre la courbe, lire l'ordonnée.
+- **Antécédents** de $k$ : tracer l'horizontale $y=k$, lire les abscisses des intersections.
+- $f(x)\geq k$ : garder les $x$ dont les points sont **au-dessus** de l'horizontale.
+= 3. Démontrer un sens de variation
+Exemple : $f(x)=x^2-2x$ sur $[1;+\infty[$. Pour $a\neq b$ :
+$T=\dfrac{(b^2-2b)-(a^2-2a)}{b-a}=\dfrac{(b-a)(b+a)-2(b-a)}{b-a}=a+b-2$.
+Si $a\geq1$ et $b\geq1$ avec $a\neq b$, alors $a+b>2$, donc $T>0$ : $f$ est **croissante** sur $[1;+\infty[$.
+De même $T<0$ sur $]-\infty;1]$ : $f$ y est **décroissante**. Son **minimum** est $f(1)=-1$.
+|$x$|$-\infty$| |$1$| |$+\infty$|
+|$f$| |↘|$-1$|↗| |
+= 4. Parité
+On vérifie d'abord que $D_f$ est **centré en 0** (si $x\in D_f$, alors $-x\in D_f$).
+- $f(x)=x^4-3x^2+1$ : $f(-x)=f(x)$, **paire**.
+- $g(x)=x^3+\dfrac1x$ : $g(-x)=-g(x)$, **impaire**.
+- $h(x)=x^2+x$ : $h(1)=2$, $h(-1)=0$ : **ni paire ni impaire**.
+= 5. Composer deux fonctions
+Avec $f(x)=2x-1$ et $g(x)=x^2$ : $(g\circ f)(x)=(2x-1)^2$, mais $(f\circ g)(x)=2x^2-1$. L'ordre compte.
+=ex Exemple résolu : une fonction affine par intervalles
+$f(x)=\lvert x-2\rvert+1$. Si $x\geq2$, $f(x)=x-1$ (croissante) ; si $x\leq2$, $f(x)=3-x$ (décroissante). Minimum : $1$, atteint en $2$.
+repere: -2 6 -1 6 ; brise b -2 5 2 1 6 5 ; pt 2 1 S
+cap:La courbe est formée de deux demi-droites ; S(2 ; 1) est le minimum.
+=meth Méthode type
+1. Écrire $D_f$ en premier, avec la condition utilisée.
+2. Étudier la parité : on peut alors se limiter à $x\geq0$.
+3. Calculer le taux $T$, le **factoriser**, étudier son signe sur chaque intervalle.
+4. Dresser le tableau de variation, puis tracer.
+=piege Pièges à éviter
+- Confondre $f$ (la fonction), $f(x)$ (un nombre) et $\mathcal C_f$ (une courbe).
+- Dire « $f$ est impaire car elle n'est pas paire ».
+- Lire $f(x)=3$ comme « l'image de 3 » : on cherche au contraire les antécédents de 3.
+=exo Série d'exercices
+E [Définition] Déterminer l'ensemble de définition de $f(x)=\dfrac{x+1}{x^2-9}$, $g(x)=\sqrt{6-2x}$ et $h(x)=\dfrac{\sqrt{x+4}}{x-1}$.
+C $D_f=\mathbb R\setminus\{-3;3\}$. // $6-2x\geq0$ : $D_g=]-\infty;3]$. // $x\geq-4$ et $x\neq1$ : $D_h=[-4;1[\cup]1;+\infty[$.
+E [Image, antécédent] $f(x)=x^2-4x+1$. Calculer l'image de $-1$ et de $2+\sqrt3$, puis les antécédents de $1$.
+C $f(-1)=1+4+1=6$. $f(x)=(x-2)^2-3$, donc $f(2+\sqrt3)=3-3=0$. // $x^2-4x=0$ : **0 et 4**.
+E [Parité] Étudier la parité de $f(x)=\dfrac{x^2}{x^2+1}$, $g(x)=x^3-2x$, $h(x)=\dfrac{1}{x-1}$.
+C $f$ est **paire**, $g$ est **impaire**. // $D_h=\mathbb R\setminus\{1\}$ n'est pas centré en 0 : $h$ n'est **ni paire ni impaire**.
+E [Variation] Avec le taux de variation, étudier le sens de variation de $f(x)=-3x+5$, puis de $g(x)=x^2+4x$.
+C $T_f=-3<0$ : $f$ décroissante sur ℝ. // $T_g=a+b+4$ : décroissante sur $]-\infty;-2]$, croissante sur $[-2;+\infty[$ ; minimum $g(-2)=-4$.
+E [Tableau] $f$ est définie sur $[-4;5]$, croissante de $-4$ à $-1$, décroissante de $-1$ à $3$, puis croissante de $3$ à $5$. $f(-4)=-2$, $f(-1)=4$, $f(3)=-3$, $f(5)=1$. Donner le maximum, le minimum et comparer $f(0)$ et $f(2)$.
+C Maximum **4** en $-1$ ; minimum **−3** en $3$. // $0$ et $2$ sont dans $[-1;3]$ où $f$ est décroissante : $\mathbf{f(0)>f(2)}$ (au sens large $\geq$ si $f$ est constante par endroits).
+E [Composée] $f(x)=x+3$ et $g(x)=\dfrac1x$. Calculer $g\circ f$ et $f\circ g$ et leurs ensembles de définition.
+C $(g\circ f)(x)=\dfrac1{x+3}$, $x\neq-3$. // $(f\circ g)(x)=\dfrac1x+3$, $x\neq0$.
+E [Affine par intervalles] Écrire $f(x)=\lvert x+1\rvert+\lvert x-2\rvert$ sans valeur absolue et donner son minimum.
+C $x\leq-1$ : $-2x+1$. $-1\leq x\leq2$ : $3$. $x\geq2$ : $2x-1$. // **Minimum 3**, atteint en tout point de $[-1;2]$.
+E [Problème] Avec $20$ m de grillage, on clôture un enclos rectangulaire de largeur $x$. Exprimer l'aire $A(x)$, montrer que $A(x)=25-(x-5)^2$ et conclure.
+C Longueur $10-x$ : $A(x)=x(10-x)=10x-x^2$, avec $0\leq x\leq10$. // $25-(x-5)^2=25-x^2+10x-25=A(x)$. // $A(x)\leq25$, avec égalité pour $x=5$ : **aire maximale 25 m²**, l'enclos est un carré.

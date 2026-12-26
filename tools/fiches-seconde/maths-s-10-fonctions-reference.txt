@@ -1,0 +1,71 @@
+# Étude des fonctions usuelles | 📉
+= À retenir
+- **Carré** $x\mapsto x^2$ : paire, minimum en $0$ ; sa courbe est une **parabole**.
+- **Cube** $x\mapsto x^3$ : impaire, croissante sur ℝ.
+- **Inverse** $x\mapsto\dfrac1x$ : impaire, définie sur $\mathbb R^*$, décroissante sur **chacun** des intervalles $]-\infty;0[$ et $]0;+\infty[$ ; sa courbe est une **hyperbole**.
+- **Racine carrée** $x\mapsto\sqrt x$ : définie et croissante sur $[0;+\infty[$.
+- **Partie entière** $x\mapsto E(x)$ : constante sur chaque $[n;n+1[$ ; courbe **en escalier**.
+= Formules à connaître
+|Fonction|Sommet ou centre|Sens de variation|
+|$ax^2$, $a>0$|sommet $O$|décroissante puis croissante|
+|$ax^2$, $a<0$|sommet $O$|croissante puis décroissante|
+|$ax^2+bx+c$|sommet $S\left(-\dfrac b{2a};f\left(-\dfrac b{2a}\right)\right)$|comme $ax^2$, changement en $-\dfrac b{2a}$|
+|$\dfrac kx$, $k>0$|centre $O$|décroissante sur chaque intervalle|
+|$\dfrac kx$, $k<0$|centre $O$|croissante sur chaque intervalle|
+|$\dfrac{ax+b}{cx+d}$|centre $\Omega\left(-\dfrac dc;\dfrac ac\right)$|comme $\dfrac kx$|
+|$f(x-\alpha)+\beta$|courbe de $f$ translatée|vecteur $\vec u(\alpha;\beta)$|
+= Vocabulaire clé
+- **Axe de symétrie** de la parabole : la droite $x=-\dfrac b{2a}$.
+- **Asymptotes** de $y=\dfrac{ax+b}{cx+d}$ : les droites $x=-\dfrac dc$ et $y=\dfrac ac$, dont la courbe s'approche sans les toucher.
+- **Fonction homographique** : fonction de la forme $\dfrac{ax+b}{cx+d}$ avec $c\neq0$ et $ad-bc\neq0$.
+= 1. La fonction carré et les paraboles
+repere: -4 4 -4 5 ; crb b x² x*x ; crb v - 0.5*x*x ; crb r −x² -x*x
+cap:x² (bleu), ½x² plus ouverte (vert), −x² tournée vers le bas (rouge).
+Pour $f(x)=2x^2-8x+5$ : $-\dfrac b{2a}=2$ et $f(2)=-3$. Forme canonique : $f(x)=2(x-2)^2-3$. La courbe est celle de $2x^2$ **translatée** de $\vec u(2;-3)$ ; sommet $S(2;-3)$.
+= 2. La fonction inverse et les hyperboles
+repere: -5 5 -5 5 ; crb b - 1/x ; crb r - -2/x
+cap:Courbes de 1/x (bleu) et de −2/x (rouge) : deux branches, symétriques par rapport à O.
+Pour $f(x)=\dfrac{2x+1}{x-1}$ : on écrit $2x+1=2(x-1)+3$, donc $f(x)=2+\dfrac3{x-1}$. La courbe est celle de $\dfrac3x$ translatée de $\vec u(1;2)$ ; **centre** $\Omega(1;2)$, décroissante sur $]-\infty;1[$ et sur $]1;+\infty[$.
+= 3. Cube et racine carrée
+repere: -3 5 -4 5 ; crb v x³ x**3 ; crb o √x sqrt(x) ; crb b - x
+cap:Le cube (vert) et la racine carrée (orange), avec la droite y = x (bleu).
+**Comparaison utile** : si $0<x<1$, alors $x^3<x^2<x<\sqrt x$ ; si $x>1$, c'est l'ordre inverse.
+= 4. La partie entière
+|$x$ dans|$[-2;-1[$|$[-1;0[$|$[0;1[$|$[1;2[$|$[2;3[$|
+|$E(x)$|$-2$|$-1$|$0$|$1$|$2$|
+repere: -3 4 -3 4 ; seg -2 -2 -1 -2 b ; seg -1 -1 0 -1 b ; seg 0 0 1 0 b ; seg 1 1 2 1 b ; seg 2 2 3 2 b ; pt -2 -2 . ; pt -1 -1 . ; pt 0 0 . ; pt 1 1 . ; pt 2 2 .
+cap:La courbe est en escalier : chaque marche contient son extrémité gauche, pas la droite.
+= 5. Se servir des courbes
+Pour comparer $x^2$ et $x+2$ : on trace la parabole et la droite ; elles se coupent en $x=-1$ et $x=2$. Donc $x^2<x+2$ sur $]-1;2[$.
+=ex Exemple résolu : étudier f(x) = −x² + 6x − 5
+$-\dfrac b{2a}=3$ et $f(3)=4$ ; $a=-1<0$ : $f$ croît sur $]-\infty;3]$, décroît sur $[3;+\infty[$ ; maximum $4$.
+$f(x)=0$ : $x=1$ ou $x=5$. Forme canonique : $f(x)=-(x-3)^2+4$.
+repere: -1 7 -4 5 ; crb b - -x*x+6*x-5 ; pt 3 4 S ; pt 1 0 1 ; pt 5 0 5 ; vert 3 r
+cap:Parabole de sommet S(3 ; 4) et d'axe x = 3.
+=meth Méthode type
+1. Trinôme : calculer $-\dfrac b{2a}$, puis le sommet, puis les zéros.
+2. Homographique : valeur interdite, écriture $\beta+\dfrac{k}{x-\alpha}$, centre, signe de $k$.
+3. Tableau de variation, quelques points bien choisis, puis tracé **soigné et régulier** (pas de segments).
+=piege Pièges à éviter
+- Dire que $\dfrac1x$ est décroissante sur $\mathbb R^*$ : faux, car $-1<1$ et pourtant $\dfrac1{-1}<\dfrac11$.
+- $f(x-2)$ déplace la courbe vers la **droite** ($+2$), pas vers la gauche.
+- Relier les deux branches d'une hyperbole.
+=exo Série d'exercices
+E [Images et ordre] Sans calculatrice, comparer : a) $(-2{,}3)^2$ et $(-2{,}1)^2$ ; b) $\dfrac1{0{,}7}$ et $\dfrac1{0{,}8}$ ; c) $(-1{,}5)^3$ et $(-1{,}4)^3$.
+C a) Le carré décroît sur $]-\infty;0]$ : $(-2{,}3)^2>(-2{,}1)^2$. // b) L'inverse décroît sur $]0;+\infty[$ : $\dfrac1{0{,}7}>\dfrac1{0{,}8}$. // c) Le cube croît : $(-1{,}5)^3<(-1{,}4)^3$.
+E [Encadrer] Encadrer $x^2$ si : a) $2\leq x\leq5$ ; b) $-4\leq x\leq-1$ ; c) $-2\leq x\leq3$.
+C a) $4\leq x^2\leq25$. // b) $1\leq x^2\leq16$. // c) $0\leq x^2\leq9$.
+E [Sommet] Pour $f(x)=x^2-4x+7$ et $g(x)=-2x^2+4x+1$, donner le sommet, la forme canonique et l'extremum.
+C $f$ : $S(2;3)$, $(x-2)^2+3$, **minimum 3**. // $g$ : $S(1;3)$, $-2(x-1)^2+3$, **maximum 3**.
+E [Étude complète] Étudier $f(x)=x^2-2x-3$ : variations, zéros, intersection avec l'axe des ordonnées. Résoudre $f(x)>0$.
+C Sommet $(1;-4)$ ; décroissante puis croissante. Zéros : $-1$ et $3$ ; $f(0)=-3$. // $f(x)>0$ sur $]-\infty;-1[\cup]3;+\infty[$.
+E [Homographique] $f(x)=\dfrac{3x-4}{x-2}$. Montrer que $f(x)=3+\dfrac2{x-2}$ et en déduire le centre de symétrie et les variations.
+C $3+\dfrac2{x-2}=\dfrac{3x-6+2}{x-2}=f(x)$. // Centre $\Omega(2;3)$ ; $k=2>0$ : **décroissante** sur $]-\infty;2[$ et sur $]2;+\infty[$.
+E [Translation] Par quelle translation passe-t-on de la courbe de $x\mapsto x^2$ à celle de $x\mapsto(x+3)^2-1$ ? De $\sqrt x$ à $\sqrt{x-2}$ ?
+C Vecteur $\mathbf{(-3;-1)}$. // Vecteur $\mathbf{(2;0)}$ ; la seconde fonction est définie sur $[2;+\infty[$.
+E [Partie entière] Résoudre $E(x)=3$, puis $E(2x)=5$.
+C $E(x)=3\iff3\leq x<4$ : $\mathbf{[3;4[}$. // $5\leq2x<6$ : $\mathbf{[2{,}5;3[}$.
+E [Résolution graphique] Résoudre graphiquement puis par le calcul $\dfrac2x=x+1$.
+C On trace l'hyperbole $y=\dfrac2x$ et la droite $y=x+1$ : points d'abscisses $-2$ et $1$. // $x^2+x-2=0$, $\Delta=9$ : $\mathbf{x=-2}$ ou $\mathbf{x=1}$.
+E [Problème] La hauteur (en mètres) d'un ballon au bout de $t$ secondes est $h(t)=-5t^2+20t+1$. Hauteur maximale ? À quel instant ? Durant combien de temps le ballon est-il au-dessus de $16$ m ?
+C Sommet : $t=\dfrac{20}{10}=2$ s, $h(2)=-20+40+1=\mathbf{21}$ m. // $-5t^2+20t-15>0\iff t^2-4t+3<0\iff1<t<3$ : **2 secondes**.

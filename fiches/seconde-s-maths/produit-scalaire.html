@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Produit scalaire – Fiche leçon Seconde S · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">✖️</div><h1>Produit scalaire</h1><p>Fiche leçon · Seconde S · Mathématiques · Chapitre 12 · 10 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/maths/#fiches">← Mathématiques, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Le produit scalaire de deux vecteurs est un <b>nombre réel</b>, pas un vecteur.</li>
+<li>\(\vec{AB}\cdot\vec{AC}=\overline{AB}\times\overline{AH}\), où \(H\) est le <b>projeté orthogonal</b> de \(C\) sur \((AB)\).</li>
+<li>\(\vec u\cdot\vec v=\lVert\vec u\rVert\times\lVert\vec v\rVert\times\cos(\vec u,\vec v)\).</li>
+<li>\(\vec u\perp\vec v\iff\vec u\cdot\vec v=0\) : c'est l'outil des <b>angles droits</b>.</li>
+<li>Dans un repère <b>orthonormé</b> : \(\vec u\cdot\vec v=xx'+yy'\).</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Objet</th><th>Formule</th></tr>
+<tr><td>Carré scalaire</td><td>\(\vec u\cdot\vec u=\vec u^2=\lVert\vec u\rVert^2\)</td></tr>
+<tr><td>Identité 1</td><td>\((\vec u+\vec v)^2=\vec u^2+2\vec u\cdot\vec v+\vec v^2\)</td></tr>
+<tr><td>Identité 2</td><td>\((\vec u-\vec v)^2=\vec u^2-2\vec u\cdot\vec v+\vec v^2\)</td></tr>
+<tr><td>Identité 3</td><td>\((\vec u+\vec v)\cdot(\vec u-\vec v)=\vec u^2-\vec v^2\)</td></tr>
+<tr><td>Norme</td><td>\(\lVert\vec u\rVert=\sqrt{x^2+y^2}\)</td></tr>
+<tr><td>Distance</td><td>\(AB=\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}\)</td></tr>
+<tr><td>Droite de vecteur normal \(\vec n(a;b)\)</td><td>\(ax+by+c=0\)</td></tr>
+<tr><td>Cercle de centre \(\Omega(a;b)\), rayon \(R\)</td><td>\((x-a)^2+(y-b)^2=R^2\)</td></tr>
+<tr><td>Distance de \(A(\alpha;\beta)\) à \((D)\)</td><td>\(d=\dfrac{\lvert a\alpha+b\beta+c\rvert}{\sqrt{a^2+b^2}}\)</td></tr>
+<tr><td>Al-Kashi</td><td>\(BC^2=AB^2+AC^2-2AB\times AC\times\cos\widehat A\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Projeté orthogonal</b> de \(C\) sur \((AB)\) : pied de la perpendiculaire à \((AB)\) passant par \(C\).</li>
+<li><b>Vecteur normal</b> à une droite : vecteur non nul orthogonal à cette droite.</li>
+<li><b>Tangente</b> à un cercle en \(T\) : droite perpendiculaire au rayon \([\Omega T]\).</li>
+</ul>
+</section>
+<section class="box"><h2>1. Comprendre la définition</h2>
+<div class="fig"><svg viewBox="0 0 420 210" role="img" aria-label="Projeté orthogonal H de C sur la droite AB" font-family="system-ui,sans-serif" font-size="15"><path d="M20 165H400" stroke="currentColor" stroke-width="1.6"/><path d="M50 165H330" stroke="#1b5fc4" stroke-width="3.4"/><path d="M318 158L332 165L318 172Z" fill="#1b5fc4"/><path d="M50 165L212 48" stroke="#c0392b" stroke-width="3.4"/><path d="M219 43L203 47L211 58Z" fill="#c0392b"/><path d="M216 45V165" stroke="currentColor" stroke-dasharray="6 5"/><path d="M216 152H203V165" fill="none" stroke="currentColor"/><path d="M50 182H216" stroke="#1e8449" stroke-width="5"/><g fill="currentColor" font-weight="700"><text x="34" y="156">A</text><text x="336" y="154">B</text><text x="224" y="40">C</text><text x="222" y="184">H</text></g><text x="118" y="202" fill="#1e8449" font-weight="700">AH</text></svg>
+<p class="cap">Le produit scalaire de AB et AC vaut AB × AH quand H est du même côté que B.</p></div>
+<ul>
+<li>Angle <b>aigu</b> : produit scalaire <b>positif</b>. Angle <b>obtus</b> : <b>négatif</b> (\(H\) passe de l'autre côté de \(A\)). Angle <b>droit</b> : <b>nul</b>.</li>
+<li>Règles : \(\vec u\cdot\vec v=\vec v\cdot\vec u\) ; \(\vec u\cdot(\vec v+\vec w)=\vec u\cdot\vec v+\vec u\cdot\vec w\) ; \((\lambda\vec u)\cdot\vec v=\lambda(\vec u\cdot\vec v)\).</li>
+</ul>
+</section>
+<section class="box"><h2>2. Trois façons de calculer</h2>
+<div class="tbl"><table>
+<tr><th>On connaît…</th><th>On utilise…</th></tr>
+<tr><td>les longueurs et l'angle</td><td>\(\lVert\vec u\rVert\lVert\vec v\rVert\cos\)</td></tr>
+<tr><td>un angle droit sur la figure</td><td>la projection</td></tr>
+<tr><td>les coordonnées</td><td>\(xx'+yy'\)</td></tr>
+<tr><td>les trois côtés du triangle</td><td>\(\vec{AB}\cdot\vec{AC}=\dfrac12(AB^2+AC^2-BC^2)\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>3. Relations métriques dans le triangle rectangle</h2>
+<p>\(ABC\) est rectangle en \(A\) et \(H\) est le pied de la hauteur issue de \(A\) :</p>
+<ul>
+<li>\(AB^2+AC^2=BC^2\) (Pythagore) ;</li>
+<li>\(AB^2=BH\times BC\) et \(AC^2=CH\times CB\) ;</li>
+<li>\(AH^2=HB\times HC\) et \(AB\times AC=BC\times AH\).</li>
+</ul>
+</section>
+<section class="box"><h2>4. Droites et cercles dans un repère orthonormé</h2>
+<p><b>Droite</b> passant par \(A(1;3)\) et de vecteur normal \(\vec n(2;-1)\) : \(\vec{AM}\cdot\vec n=0\) donne \(2(x-1)-(y-3)=0\), soit \(2x-y+1=0\).</p>
+<p><b>Cercle</b> de centre \(\Omega(2;1)\) et de rayon \(3\) : \((x-2)^2+(y-1)^2=9\).</p>
+<div class="fig"><svg viewBox="0 0 370 370" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M57.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M100 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M142.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M185 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M227.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M270 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M312.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M355 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 355H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 312.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 270H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 227.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 185H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 142.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 100H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 57.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 227.5H355M100 355V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="88" y="242.5">0</text><text x="138.5" y="243.5">1</text><text x="87" y="190">1</text></g><circle cx="185" cy="185" r="127.5" fill="none" stroke="#1b5fc4" stroke-width="2.4"/><circle cx="185" cy="185" r="4" fill="#c0392b"/><text x="192" y="178" fill="currentColor" font-weight="700">Ω</text><path d="M185 185L312.5 185" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M312.5 355V15" stroke="#16a085" stroke-width="2.6"/><text x="317.5" y="31" fill="#16a085" font-weight="700">T</text></svg>
+<p class="cap">Cercle de centre Ω(2 ; 1) et de rayon 3 ; sa tangente en (5 ; 1) est perpendiculaire au rayon.</p></div>
+<p><b>Cercle de diamètre \([AB]\)</b> : c'est l'ensemble des points \(M\) tels que \(\vec{MA}\cdot\vec{MB}=0\).</p>
+<p><b>Reconnaître un cercle</b> : \(x^2+y^2-4x+6y-3=0\) s'écrit \((x-2)^2-4+(y+3)^2-9-3=0\), soit \((x-2)^2+(y+3)^2=16\) : centre \((2;-3)\), rayon \(4\).</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : un angle avec des coordonnées</h2>
+<p>\(A(1;1)\), \(B(4;2)\), \(C(2;4)\). \(\vec{AB}(3;1)\), \(\vec{AC}(1;3)\) : \(\vec{AB}\cdot\vec{AC}=3+3=6\) ; \(AB=AC=\sqrt{10}\).</p>
+<p>\(\cos\widehat{BAC}=\dfrac6{10}=0{,}6\), donc \(\widehat{BAC}\approx53°\). Le triangle est isocèle en \(A\).</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Droites perpendiculaires : montrer que le produit scalaire des vecteurs directeurs est nul.</li>
+<li>Calculer un angle : isoler \(\cos\) dans \(\vec u\cdot\vec v=\lVert\vec u\rVert\lVert\vec v\rVert\cos\).</li>
+<li>Équation \(x^2+y^2+\ldots=0\) : compléter les carrés ; un second membre <b>positif</b> donne un cercle.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>\(\vec u\cdot\vec v=\vec u\cdot\vec w\) ne donne <b>pas</b> \(\vec v=\vec w\).</li>
+<li>La formule \(xx'+yy'\) exige un repère <b>orthonormé</b>.</li>
+<li>Dans \((x+3)^2+(y-1)^2=5\), le centre est \((-3;1)\) et le rayon \(\sqrt5\).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Calcul direct</h3><p>\(AB=5\), \(AC=4\) et \(\widehat{BAC}=60°\). Calculer \(\vec{AB}\cdot\vec{AC}\), puis \(BC\).</p>
+<details><summary>Voir le corrigé</summary><p>\(5\times4\times\dfrac12=\mathbf{10}\).</p><p>\(BC^2=25+16-20=21\), \(BC=\mathbf{\sqrt{21}}\approx4{,}6\).</p></details>
+<h3>Exercice 2 · Projection</h3><p>\(ABCD\) est un carré de côté \(6\) et de centre \(O\). Calculer \(\vec{AB}\cdot\vec{AC}\), \(\vec{AB}\cdot\vec{AD}\), \(\vec{AB}\cdot\vec{AO}\) et \(\vec{AB}\cdot\vec{CD}\).</p>
+<details><summary>Voir le corrigé</summary><p>\(C\) se projette en \(B\) : \(\mathbf{36}\).</p><p>Angle droit : \(\mathbf0\).</p><p>\(O\) se projette au milieu de \([AB]\) : \(6\times3=\mathbf{18}\).</p><p>Sens contraires : \(\mathbf{-36}\).</p></details>
+<h3>Exercice 3 · Trois côtés</h3><p>\(AB=7\), \(AC=5\), \(BC=8\). Calculer \(\vec{AB}\cdot\vec{AC}\) et \(\cos\widehat A\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac12(49+25-64)=\mathbf5\).</p><p>\(\cos\widehat A=\dfrac5{35}=\mathbf{\dfrac17}\), \(\widehat A\approx82°\).</p></details>
+<h3>Exercice 4 · Orthogonalité</h3><p>\(\vec u(3;m)\) et \(\vec v(m-1;2)\). Trouver \(m\) pour que les vecteurs soient orthogonaux.</p>
+<details><summary>Voir le corrigé</summary><p>\(3(m-1)+2m=0\), soit \(5m=3\) : \(\mathbf{m=\dfrac35}\).</p></details>
+<h3>Exercice 5 · Triangle</h3><p>\(A(-1;2)\), \(B(3;4)\), \(C(1;-2)\). Montrer que \(ABC\) est rectangle et isocèle, puis calculer son aire.</p>
+<details><summary>Voir le corrigé</summary><p>\(\vec{AB}(4;2)\), \(\vec{AC}(2;-4)\) : produit \(8-8=0\), rectangle en \(A\). \(AB=AC=\sqrt{20}\) : isocèle.</p><p>Aire \(=\dfrac{20}2=\mathbf{10}\).</p></details>
+<h3>Exercice 6 · Médiatrice</h3><p>Donner l'équation de la médiatrice de \([AB]\) avec \(A(1;5)\) et \(B(3;-1)\).</p>
+<details><summary>Voir le corrigé</summary><p>Milieu \((2;2)\), vecteur normal \(\vec{AB}(2;-6)\) ou \((1;-3)\).</p><p>\((x-2)-3(y-2)=0\), soit \(\mathbf{x-3y+4=0}\).</p></details>
+<h3>Exercice 7 · Cercle</h3><p>Déterminer la nature de l'ensemble \(x^2+y^2+2x-8y+8=0\), puis de \(x^2+y^2-2x+5=0\).</p>
+<details><summary>Voir le corrigé</summary><p>\((x+1)^2+(y-4)^2=1+16-8=9\) : <b>cercle de centre (−1 ; 4), rayon 3</b>.</p><p>\((x-1)^2+y^2=-4\) : <b>ensemble vide</b>.</p></details>
+<h3>Exercice 8 · Distance et tangente</h3><p>\((D):3x-4y+5=0\) et \(\Omega(2;-1)\). Calculer la distance de \(\Omega\) à \((D)\). En déduire l'équation du cercle de centre \(\Omega\) tangent à \((D)\).</p>
+<details><summary>Voir le corrigé</summary><p>\(d=\dfrac{\lvert6+4+5\rvert}{\sqrt{9+16}}=\dfrac{15}5=\mathbf3\).</p><p>\(\mathbf{(x-2)^2+(y+1)^2=9}\).</p></details>
+<h3>Exercice 9 · Triangle rectangle</h3><p>\(ABC\) est rectangle en \(A\), \(AB=6\), \(AC=8\), \(H\) est le pied de la hauteur issue de \(A\). Calculer \(BC\), \(BH\), \(CH\) et \(AH\).</p>
+<details><summary>Voir le corrigé</summary><p>\(BC=10\). \(BH=\dfrac{36}{10}=\mathbf{3{,}6}\) ; \(CH=\dfrac{64}{10}=\mathbf{6{,}4}\) ; \(AH=\dfrac{6\times8}{10}=\mathbf{4{,}8}\).</p><p>Contrôle : \(3{,}6\times6{,}4=23{,}04=4{,}8^2\).</p></details>
+<h3>Exercice 10 · Démonstration</h3><p>\(ABCD\) est un parallélogramme. Montrer que \(AC^2+BD^2=2(AB^2+AD^2)\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\vec{AC}=\vec{AB}+\vec{AD}\) et \(\vec{BD}=\vec{AD}-\vec{AB}\).</p><p>En élevant au carré et en ajoutant, les doubles produits s'annulent : \(AC^2+BD^2=\mathbf{2AB^2+2AD^2}\).</p></details>
+</section>
+<div><a class="back" href="angles-trigonometrie.html">← Angles et trigonométrie</a> <a class="back" href="transformations.html">Transformations du plan →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres d’après le programme national de mathématiques de Seconde S (octobre 2006) et la progression harmonisée de l’IA de Thiès (octobre 2024). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

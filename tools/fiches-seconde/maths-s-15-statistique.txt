@@ -1,0 +1,80 @@
+# Statistique | 📊
+= À retenir
+- **Fréquence** $f_i=\dfrac{n_i}N$ : effectif divisé par l'effectif total. La somme des fréquences vaut $1$ (ou $100\,\%$).
+- **Paramètres de position** : mode, moyenne, médiane, quartiles. Ils disent « où » se trouvent les données.
+- **Paramètres de dispersion** : étendue, écart moyen, variance, écart type. Ils disent si les données sont **groupées ou étalées**.
+- **Médiane** : la moitié des valeurs est en dessous, l'autre moitié au-dessus.
+- Plus l'**écart type** est petit, plus la série est **régulière**.
+= Formules à connaître
+|Paramètre|Formule|
+|Moyenne|$\bar x=\dfrac{n_1x_1+n_2x_2+\cdots+n_px_p}{N}$|
+|Écart moyen|$e=\dfrac{\sum n_i\lvert x_i-\bar x\rvert}{N}$|
+|Variance|$V=\dfrac{\sum n_i(x_i-\bar x)^2}{N}=\dfrac{\sum n_ix_i^2}{N}-\bar x^2$|
+|Écart type|$\sigma=\sqrt V$|
+|Étendue|plus grande valeur − plus petite valeur|
+|Centre de la classe $[a;b[$|$\dfrac{a+b}2$|
+|Angle d'un secteur|$360°\times f_i$|
+= Vocabulaire clé
+- **Population**, **individu**, **caractère** (ce qu'on étudie) : **qualitatif** (couleur, sport) ou **quantitatif** (note, taille), discret ou continu.
+- **Mode** : valeur du plus grand effectif. **Classe modale** : classe du plus grand effectif (à amplitudes égales).
+- **Effectif cumulé croissant** (ECC) : nombre d'individus dont la valeur est inférieure ou égale à une valeur donnée.
+- **Quartiles** $Q_1$ et $Q_3$ : au moins $25\,\%$ et $75\,\%$ des valeurs leur sont inférieures ou égales. $Q_3-Q_1$ est l'**écart interquartile**.
+= 1. Organiser les données
+Notes de $20$ élèves à un devoir :
+|Note $x_i$|$6$|$8$|$10$|$12$|$15$|Total|
+|Effectif $n_i$|$2$|$4$|$7$|$5$|$2$|$20$|
+|Fréquence|$0{,}10$|$0{,}20$|$0{,}35$|$0{,}25$|$0{,}10$|$1$|
+|ECC|$2$|$6$|$13$|$18$|$20$| |
+barres: Diagramme des effectifs (20 élèves) | note 6 = 2 | note 8 = 4 | note 10 = 7 | note 12 = 5 | note 15 = 2
+|Type de caractère|Diagramme adapté|
+|qualitatif|à bandes, circulaire|
+|quantitatif discret|en bâtons|
+|quantitatif continu (classes)|histogramme, polygone des ECC|
+= 2. Calculer les paramètres de position
+- **Mode** : $10$.
+- **Moyenne** : $\bar x=\dfrac{12+32+70+60+30}{20}=\dfrac{204}{20}=10{,}2$.
+- **Médiane** : $N=20$ est pair, on prend la moyenne des 10e et 11e valeurs. L'ECC montre qu'elles valent toutes deux $10$ : $M_e=10$.
+- **Quartiles** : $Q_1$ est la 5e valeur, $8$ ; $Q_3$ la 15e, $12$.
+Si $N$ est **impair**, la médiane est la valeur de rang $\dfrac{N+1}2$.
+= 3. Mesurer la dispersion
+$\dfrac{\sum n_ix_i^2}N=\dfrac{72+256+700+720+450}{20}=\dfrac{2198}{20}=109{,}9$. Donc $V=109{,}9-10{,}2^2=109{,}9-104{,}04=5{,}86$ et $\sigma=\sqrt{5{,}86}\approx2{,}42$.
+**Interpréter** : deux classes ont la même moyenne $10$. Dans l'une $\sigma=1{,}5$ (niveau homogène), dans l'autre $\sigma=5$ (élèves très forts et très faibles).
+= 4. Séries regroupées en classes
+Tailles de $40$ plants de mil :
+|Taille (cm)|$[0;20[$|$[20;40[$|$[40;60[$|$[60;80[$|
+|Effectif|$4$|$10$|$18$|$8$|
+|ECC|$4$|$14$|$32$|$40$|
+On remplace chaque classe par son **centre** : $\bar x=\dfrac{4\times10+10\times30+18\times50+8\times70}{40}=\dfrac{1800}{40}=45$ cm.
+**Médiane par interpolation** : $N/2=20$, atteint dans $[40;60[$ où l'ECC passe de $14$ à $32$. $M_e=40+20\times\dfrac{20-14}{18}\approx46{,}7$ cm.
+repere: -0.5 5 -0.5 5 ; brise b 0 0 1 0.5 2 1.75 3 4 4 5 ; seg 0 2.5 2.333 2.5 r ; seg 2.333 2.5 2.333 0 r ; pt 2.333 2.5 Me
+cap:Polygone des ECC (1 carreau = 20 cm en abscisse et 8 plants en ordonnée) : la médiane se lit à la moitié de l'effectif.
+=ex Exemple résolu : comparer deux joueurs
+Points marqués en 5 matchs. Awa : 10, 11, 12, 13, 14. Fatou : 4, 8, 12, 16, 20. Moyennes égales : $12$.
+Awa : $V=\dfrac{4+1+0+1+4}5=2$, $\sigma\approx1{,}41$. Fatou : $V=\dfrac{64+16+0+16+64}5=32$, $\sigma\approx5{,}66$. **Awa est plus régulière.**
+=meth Méthode type
+1. Ordonner la série ou dresser le tableau avec les ECC.
+2. Ajouter les lignes $n_ix_i$ et $n_ix_i^2$, faire les totaux.
+3. Calculer $\bar x$, puis $V$ avec la **deuxième** formule (plus rapide).
+4. Conclure avec une phrase : comparer d'abord les moyennes, ensuite les écarts types.
+=piege Pièges à éviter
+- Chercher la médiane sans **ordonner** la série.
+- Oublier les effectifs dans la moyenne.
+- Une variance n'est **jamais négative** : si c'est le cas, il y a une erreur de calcul.
+- Faire la moyenne de deux moyennes sans tenir compte des effectifs.
+=exo Série d'exercices
+E [Vocabulaire] On relève le moyen de transport de $50$ élèves : $20$ à pied, $15$ en car, $10$ en moto-taxi, $5$ en voiture. Donner la population, le caractère et sa nature, les fréquences et les angles du diagramme circulaire.
+C Population : les 50 élèves ; caractère : le moyen de transport, **qualitatif**. // Fréquences : $40\,\%$, $30\,\%$, $20\,\%$, $10\,\%$. Angles : $144°$, $108°$, $72°$, $36°$ (total $360°$).
+E [Série simple] Série : 7, 12, 9, 15, 9, 11, 14. Calculer la moyenne, la médiane, le mode et l'étendue.
+C Ordonnée : 7, 9, 9, 11, 12, 14, 15. Moyenne $\dfrac{77}7=\mathbf{11}$ ; médiane (4e) **11** ; mode **9** ; étendue **8**.
+E [Tableau] Nombre d'enfants de $25$ familles : 1 (3 familles), 2 (6), 3 (8), 4 (5), 5 (3). Calculer la moyenne, la médiane, $Q_1$ et $Q_3$.
+C $\bar x=\dfrac{3+12+24+20+15}{25}=\dfrac{74}{25}=\mathbf{2{,}96}$. // ECC : 3, 9, 17, 22, 25. Médiane (13e) **3** ; $Q_1$ (7e) **2** ; $Q_3$ (19e) **4**.
+E [Écart type] Calculer la variance et l'écart type de la série 2, 4, 4, 5, 10.
+C $\bar x=5$. $V=\dfrac{9+1+1+0+25}5=\dfrac{36}5=\mathbf{7{,}2}$. // $\sigma\approx\mathbf{2{,}68}$.
+E [Classes] Temps de trajet de $50$ élèves (min) : $[0;10[$ : 12 ; $[10;20[$ : 20 ; $[20;30[$ : 10 ; $[30;40[$ : 8. Classe modale, moyenne, médiane.
+C Classe modale $[10;20[$. // $\bar x=\dfrac{60+300+250+280}{50}=\dfrac{890}{50}=\mathbf{17{,}8}$ min. // $25$ est atteint dans $[10;20[$ : $M_e=10+10\times\dfrac{25-12}{20}=\mathbf{16{,}5}$ min.
+E [Moyenne manquante] Après 4 devoirs, Moussa a $11$ de moyenne. Quelle note lui faut-il au cinquième devoir (même coefficient) pour avoir $12$ ?
+C Total actuel $44$, total voulu $60$ : il lui faut $\mathbf{16}$.
+E [Deux groupes] Une classe compte $24$ filles (moyenne $12{,}5$) et $16$ garçons (moyenne $11$). Quelle est la moyenne de la classe ?
+C $\dfrac{24\times12{,}5+16\times11}{40}=\dfrac{300+176}{40}=\mathbf{11{,}9}$, et non $11{,}75$.
+E [Comparer] Pluies de juillet à septembre dans deux villages (mm). A : 150, 200, 190. B : 90, 330, 120. Calculer moyenne et écart type, puis conclure pour le cultivateur.
+C Moyennes : A $180$, B $180$. // $V_A=\dfrac{900+400+100}3\approx466{,}7$, $\sigma_A\approx21{,}6$ ; $V_B=\dfrac{8100+22500+3600}3=11\,400$, $\sigma_B\approx106{,}8$. // Même total, mais les pluies de **A sont bien plus régulières**, donc plus sûres.

@@ -1,0 +1,70 @@
+# Systèmes d'équations et d'inéquations | 🔗
+= À retenir
+- Résoudre un **système**, c'est trouver tous les couples $(x;y)$ qui vérifient **toutes** les conditions en même temps.
+- Chaque équation $ax+by=c$ est celle d'une **droite** : résoudre un système, c'est chercher des **points communs**.
+- Pour deux équations, le **déterminant** $D=ab'-a'b$ décide : $D\neq0$ donne une solution **unique**.
+- Une droite partage le plan en **deux demi-plans** : c'est le régionnement, outil des inéquations.
+- **Un seul point test** suffit pour savoir quel demi-plan convient.
+= Formules à connaître
+Pour le système $ax+by=c$ et $a'x+b'y=c'$ (méthode de **Cramer**) :
+|Déterminant|Calcul|
+|$D$|$ab'-a'b$|
+|$D_x$|$cb'-c'b$|
+|$D_y$|$ac'-a'c$|
+|Solution si $D\neq0$|$x=\dfrac{D_x}{D}$ et $y=\dfrac{D_y}{D}$|
+|Situation|Droites|Solutions|
+|$D\neq0$|sécantes|un seul couple|
+|$D=0$ et $D_x\neq0$ (ou $D_y\neq0$)|parallèles distinctes|aucune|
+|$D=D_x=D_y=0$|confondues|une infinité|
+= Vocabulaire clé
+- **Substitution** : exprimer une inconnue avec l'autre et remplacer.
+- **Combinaison** (addition) : multiplier les équations pour faire disparaître une inconnue.
+- **Programmation linéaire** : chercher le meilleur choix (gain maximal, coût minimal) parmi les points d'une région.
+- **Polygone des contraintes** : région du plan où toutes les inéquations sont vraies.
+= 1. Deux équations, deux inconnues
+$2x+3y=8$ et $x-y=-1$.
+- **Substitution** : $x=y-1$, donc $2y-2+3y=8$, $y=2$, $x=1$.
+- **Combinaison** : on multiplie la seconde par $3$ et on ajoute : $5x=5$.
+- **Cramer** : $D=2\times(-1)-1\times3=-5$ ; $D_x=8\times(-1)-(-1)\times3=-5$ ; $D_y=2\times(-1)-1\times8=-10$ ; $x=1$, $y=2$.
+repere: -2 5 -1 5 ; dte -0.666667 2.666667 b - ; dte 1 1 r - ; pt 1 2 (1;2)
+cap:La solution (1 ; 2) est le point commun aux deux droites.
+= 2. Trois équations, deux inconnues
+On résout deux équations, puis on **teste** le couple trouvé dans la troisième. S'il convient, les trois droites sont **concourantes** ; sinon le système n'a pas de solution.
+= 3. Inéquations : le régionnement du plan
+Pour $x+y\leq4$ : tracer la droite $x+y=4$, tester $O(0;0)$ : $0\leq4$ est vrai, donc on garde le demi-plan qui **contient** $O$ et on hachure l'autre.
+repere: -1 6 -1 6 ; poly v 0 0 4 0 2 2 0 3 ; dte -1 4 b - ; dte -0.5 3 r - ; pt 2 2 (2;2) ; pt 4 0 (4;0) ; pt 0 3 (0;3)
+cap:Région (en vert) définie par x ≥ 0, y ≥ 0, x + y ≤ 4 et x + 2y ≤ 6.
+La droite est **comprise** avec $\leq$ ou $\geq$, **exclue** avec $<$ ou $>$ (on la trace alors en pointillés).
+= 4. Programmation linéaire
+La quantité à optimiser, par exemple $B=3x+4y$, atteint son maximum en un **sommet** du polygone des contraintes. On calcule donc $B$ à chaque sommet.
+Avec la région ci-dessus : $B(0;0)=0$, $B(4;0)=12$, $B(2;2)=14$, $B(0;3)=12$. Le maximum est **14**, pour $x=2$ et $y=2$.
+=ex Exemple résolu : un problème concret
+Au marché, 3 kg de riz et 2 kg d'oignons coûtent $2\,300$ F ; 2 kg de riz et 5 kg d'oignons coûtent $3\,000$ F.
+$3x+2y=2300$ et $2x+5y=3000$ : $D=15-4=11$ ; $D_x=11500-6000=5500$ ; $D_y=9000-4600=4400$. Donc $x=500$ et $y=400$.
+**Le riz coûte 500 F le kilo et les oignons 400 F.** Contrôle : $1500+800=2300$.
+=meth Méthode type
+1. Problème : écrire en toutes lettres ce que représentent $x$ et $y$, avec leur **unité**.
+2. Traduire chaque phrase par une équation ou une inéquation.
+3. Résoudre (algébriquement ou graphiquement).
+4. Vérifier dans **l'énoncé**, puis répondre par une phrase.
+=piege Pièges à éviter
+- Changer le sens de l'inégalité quand on multiplie par un nombre **négatif**.
+- Croire qu'un système à deux équations a toujours une solution.
+- Oublier les contraintes naturelles $x\geq0$, $y\geq0$, ou « $x$ et $y$ entiers ».
+=exo Série d'exercices
+E [Résoudre] Résoudre : a) $x+2y=7$ et $3x-y=0$ ; b) $5x-3y=1$ et $2x+4y=16$.
+C a) $y=3x$ : $7x=7$, $\mathbf{(1;3)}$. // b) $D=20+6=26$ ; $D_x=4+48=52$ ; $D_y=80-2=78$ : $\mathbf{(2;3)}$.
+E [Nombre de solutions] Sans résoudre, donner le nombre de solutions : a) $2x-4y=6$ et $x-2y=3$ ; b) $2x-4y=6$ et $x-2y=1$ ; c) $2x-4y=6$ et $x+2y=1$.
+C a) La première est le double de la seconde : **une infinité**. // b) $D=0$ mais les constantes ne suivent pas : **aucune**. // c) $D=4+4=8\neq0$ : **une seule**.
+E [Trois équations] Le système $x+y=5$, $2x-y=1$, $3x+4y=18$ a-t-il une solution ?
+C Les deux premières donnent $3x=6$, $x=2$, $y=3$. // $3\times2+4\times3=18$ : **oui, (2 ; 3)** ; les trois droites sont concourantes.
+E [Paramètre] Pour quelle valeur de $m$ le système $mx+2y=4$ et $3x+y=5$ n'a-t-il pas une solution unique ? Que se passe-t-il alors ?
+C $D=m-6$ : $\mathbf{m=6}$. // Le système devient $6x+2y=4$ et $6x+2y=10$ : impossible, **aucune solution** (droites parallèles).
+E [Changement d'inconnues] Résoudre $\dfrac1x+\dfrac1y=5$ et $\dfrac2x-\dfrac1y=1$ (avec $x\neq0$, $y\neq0$).
+C On pose $X=\dfrac1x$, $Y=\dfrac1y$ : $X+Y=5$, $2X-Y=1$, donc $X=2$, $Y=3$. // $\mathbf{x=\dfrac12}$, $\mathbf{y=\dfrac13}$.
+E [Régionnement] Résoudre graphiquement $x\geq0$, $y\geq0$, $2x+y\leq6$. Quelle est la nature et l'aire de la région obtenue ?
+C C'est le triangle de sommets $(0;0)$, $(3;0)$, $(0;6)$, bords compris. // Il est rectangle ; aire $=\dfrac{3\times6}2=\mathbf9$ unités d'aire.
+E [Âges] Un père a $30$ ans de plus que son fils. Dans $6$ ans, il aura le triple de l'âge de son fils. Quels sont leurs âges ?
+C $p=f+30$ et $p+6=3(f+6)$. $f+36=3f+18$, $f=9$. // **Le fils a 9 ans et le père 39 ans** (dans 6 ans : 15 et 45).
+E [Programmation linéaire] Un menuisier fabrique des tables (4 h de travail, 1 planche) et des bancs (2 h, 1 planche). Il dispose de 40 h et de 14 planches. Une table rapporte $6\,000$ F, un banc $4\,000$ F. Combien doit-il en fabriquer pour gagner le plus possible ?
+C $x$ tables, $y$ bancs : $x,y\geq0$, $4x+2y\leq40$, soit $2x+y\leq20$, et $x+y\leq14$. Sommets : $(0;0)$, $(10;0)$, $(6;8)$, $(0;14)$. // Gains : $0$ ; $60\,000$ ; $36\,000+32\,000=68\,000$ ; $56\,000$. // **6 tables et 8 bancs : 68 000 F.**

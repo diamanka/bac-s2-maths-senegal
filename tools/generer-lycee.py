@@ -229,7 +229,7 @@ PALETTE = [("#1b5fc4", "#4aa3ff"), ("#1e8449", "#58d68d"), ("#16a085", "#48c9b0"
            ("#8e44ad", "#c39bd3"), ("#d35400", "#f5b041"), ("#7d3c98", "#d7bde2")]
 
 
-import json as _json, pathlib as _pl
+import json as _json, pathlib as _pl, re as _re
 _ip = _pl.Path(__file__).parent / "fiches-lycee-index.json"
 PRETES = _json.loads(_ip.read_text(encoding="utf-8")) if _ip.exists() else {}
 _sp = _ip.with_name("fiches-lycee-supplements.json")
@@ -238,6 +238,13 @@ SUPPLEMENTS = _json.loads(_sp.read_text(encoding="utf-8")) if _sp.exists() else 
 for _s, _m in (("s1","maths"),("s2","maths"),("s1","svt"),("s2","svt"),("s1","histoire-geographie"),("s2","histoire-geographie"),("l1","histoire-geographie"),("l2","histoire-geographie"),("l1","espagnol"),("l2","espagnol"),("s2","espagnol"),("l2","economie"),("l1","maths"),("l2","maths"),("l2","physique"),("s2","italien"),("l1","italien"),("l2","italien"),("l1","arabe"),("l2","arabe"),("l1","latin"),("l1","grec"),("l2","svt"),("s2","allemand"),("l1","allemand"),("l2","allemand"),("s2","portugais"),("l1","portugais"),("l2","portugais"),("s2","russe"),("l1","russe"),("l2","russe"),("l1","philosophie"),("l2","philosophie")):
     _p=PRETES.get(f"premiere/{_s}/{_m}", {})
     if _p: CHAPITRES[("premiere",_s,_m)] = list(_p)
+
+# Seconde : programmes, introductions et fiches prêtes (generer-fiches-seconde.py).
+_is = _ip.with_name("fiches-seconde-index.json")
+SECONDE = _json.loads(_is.read_text(encoding="utf-8")) if _is.exists() else {}
+for _k, _v in SECONDE.items():
+    CHAPITRES[("seconde", *_k.split("/"))] = _v["chapitres"]
+    PRETES[f"seconde/{_k}"] = {a: b[0] for a, b in _v["pretes"].items()}
 
 TABS_JS = """<script>(function(){document.documentElement.className+=" js";var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));function show(n){tabs.forEach(function(b){var on=b.id==="t-"+n;b.setAttribute("aria-selected",on);document.getElementById(b.getAttribute("aria-controls")).hidden=!on});}tabs.forEach(function(b){b.addEventListener("click",function(){var n=b.id.slice(2);show(n);try{history.replaceState(null,"","#"+n)}catch(e){}})});show(location.hash==="#exercices"?"exercices":"fiches");})();</script>"""
 
@@ -275,6 +282,9 @@ def page(rel, titre, desc, r, h1, sous, corps):
 """
     p = ROOT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
+    if p.exists():  # garder les balises de partage déjà posées dans la page
+        og = _re.search(r'<meta property="og:type".*?<meta name="twitter:image:alt"[^>]*>\n', p.read_text(encoding="utf-8"), _re.S)
+        if og: h = h.replace('<link rel="manifest"', og[0] + '<link rel="manifest"', 1)
     p.write_text(h, encoding="utf-8")
 
 
@@ -354,6 +364,7 @@ def main():
                 r = "../../../../"
                 chs = CHAPITRES.get((nk, sk, mk), [])
                 if chs:
+                    _sec = SECONDE.get(f"{sk}/{mk}") if nk == "seconde" else None
                     _fr_prem = nk == "premiere" and mk == "francais"
                     _en_prem = nk == "premiere" and mk == "anglais"
                     _hg_l_prem = nk == "premiere" and sk in ("s1","s2","l1","l2") and mk == "histoire-geographie"
@@ -393,6 +404,7 @@ def main():
                               else '<p>Russe LV2 choisi en L’1/L2 : ressources de transition fondées sur des repères historiques et linguistiques. Programme détaillé actuel de Première non retrouvé. <a href="https://www.vie-publique.sn/docs/64dfdb51-9b8e-44c3-9d09-d7ca491634af/JO-4274-du-01-fevrier-1973.pdf#page=68">Décret de 1972 (historique, non confirmé en vigueur)</a>.</p>' if _ru_prem
                               else '<p><strong>Initiation FACULTATIVE à la philosophie</strong>, en préparation de la Terminale ; aucune matière nationale obligatoire de Première ainsi attestée. Voir <a href="https://lesoleil.sn/opinions/tribune-dexpert/lepreuve-de-philosophie-au-dela-des-polemiques-par-bado-ndoye/">l’explication de Bado Ndoye, inspecteur général de philosophie (21 juillet 2026)</a>. Dossiers méthodologiques originaux, non programme officiel.</p>' if _ph_init
                               else '<p>Une fiche par chapitre du programme : l’essentiel du cours, les formules et une méthode.</p>')
+                    if _sec: _intro = f'<p>{_sec["intro"]}</p>'
                     fiches = ('<div class="intro-box"><span class="badge">Révision</span><h2>Fiches de révision</h2>'
                               + _intro + '</div><ul class="cards-fiches">') + "".join(
                         (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
@@ -405,8 +417,8 @@ def main():
                             '<p>Dans le même ordre que les fiches : essayez d’abord, puis ouvrez le corrigé.</p></div>'
                             '<ul class="cards-fiches">' + "".join(
                         (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}#entrainement" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>{"Exercices et sujets types corrigés" if (_hg_l_prem or _fr_prem) else "10 exercices corrigés" if (_en_prem or _eco_prem) else "9 exercices corrigés" if (_de_prem or _pt_prem or _esp_prem or _math_l_prem or _pc_l_prem or _ita_prem or _svt_l_prem or _ar_prem or _ph_init or _anc_prem or (_ru_prem and not _ru_s_prem)) else "7 à 8 exercices corrigés" if _pc_s_prem else ("8 à 10 exercices corrigés" if sk=="s1" else "6 à 8 exercices corrigés") if _math_s_prem else "8 exercices corrigés" if _ru_s_prem else "5 à 10 exercices corrigés" if _svt_s_prem else "5 exercices corrigés"} · {T} {sl}</small></a></li>'
-                         if (_fr_prem or _en_prem or _hg_l_prem or _esp_prem or _eco_prem or _math_l_prem or _math_s_prem or _pc_l_prem or _pc_s_prem or _ita_prem or _ar_prem or _anc_prem or _svt_l_prem or _svt_s_prem or _de_prem or _pt_prem or _ru_prem or _ph_init or (nk == "premiere" and sk in ("s1", "s2") and mk == "svt" and c == "Biologie · Organisation structurale et ultrastructurale de la cellule")) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
+                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>{_sec["pretes"][c][1] if _sec else "Exercices et sujets types corrigés" if (_hg_l_prem or _fr_prem) else "10 exercices corrigés" if (_en_prem or _eco_prem) else "9 exercices corrigés" if (_de_prem or _pt_prem or _esp_prem or _math_l_prem or _pc_l_prem or _ita_prem or _svt_l_prem or _ar_prem or _ph_init or _anc_prem or (_ru_prem and not _ru_s_prem)) else "7 à 8 exercices corrigés" if _pc_s_prem else ("8 à 10 exercices corrigés" if sk=="s1" else "6 à 8 exercices corrigés") if _math_s_prem else "8 exercices corrigés" if _ru_s_prem else "5 à 10 exercices corrigés" if _svt_s_prem else "5 exercices corrigés"} · {T} {sl}</small></a></li>'
+                         if (_sec or _fr_prem or _en_prem or _hg_l_prem or _esp_prem or _eco_prem or _math_l_prem or _math_s_prem or _pc_l_prem or _pc_s_prem or _ita_prem or _ar_prem or _anc_prem or _svt_l_prem or _svt_s_prem or _de_prem or _pt_prem or _ru_prem or _ph_init or (nk == "premiere" and sk in ("s1", "s2") and mk == "svt" and c == "Biologie · Organisation structurale et ultrastructurale de la cellule")) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
                          f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
                          f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>')
                         for i, c in enumerate(chs)) + '</ul>')
@@ -455,7 +467,7 @@ def main():
                          f'<section class="panel exos" id="exercices" role="tabpanel" aria-labelledby="t-exercices">{exos}</section>'
                          f'<a class="back" href="../">← {T} {sl}</a>' + TABS_JS)
                 page(f"lycee/{nk}/{sk}/{mk}/index.html", f"{ml} — {T} {sl}",
-                     (f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices." if nk=="premiere" and chs and all(c in PRETES.get(f"{nk}/{sk}/{mk}",{}) for c in chs) else f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices (en préparation)."), r,
+                     (f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices." if chs and all(c in PRETES.get(f"{nk}/{sk}/{mk}",{}) for c in chs) else f"{ml} en {T} {sl} au Sénégal : fiches de cours et séries d’exercices (en préparation)."), r,
                      f"{escape(ml)} · {T} {sl}",
                      ("Fiches pédagogiques et exercices corrigés d’après le référentiel national de mathématiques de 2006, propre à la série."
                       if (nk == "premiere" and sk in ("s1","s2") and mk == "maths") else

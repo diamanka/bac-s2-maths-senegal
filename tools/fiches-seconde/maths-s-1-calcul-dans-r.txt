@@ -1,0 +1,80 @@
+# Calcul dans ℝ | 🧮
+= À retenir
+- **Puissances** : $a^n\times a^p=a^{n+p}$, $\dfrac{a^n}{a^p}=a^{n-p}$, $(a^n)^p=a^{np}$, $a^{-n}=\dfrac1{a^n}$ (avec $a\neq0$).
+- **Racine carrée** : pour $a\geq0$, $\sqrt a$ est le réel **positif** dont le carré est $a$.
+- Pour **tout** réel $a$ : $\sqrt{a^2}=\lvert a\rvert$ (et non $a$).
+- **Valeur absolue** : $\lvert x\rvert=x$ si $x\geq0$ et $\lvert x\rvert=-x$ si $x\leq0$. Elle n'est **jamais négative**.
+- **Distance** entre deux réels sur la droite : $d(a;b)=\lvert a-b\rvert$.
+= Formules à connaître
+|Objet|Formule|Condition|
+|Produit de racines|$\sqrt a\times\sqrt b=\sqrt{ab}$|$a\geq0$, $b\geq0$|
+|Quotient de racines|$\dfrac{\sqrt a}{\sqrt b}=\sqrt{\dfrac ab}$|$a\geq0$, $b>0$|
+|Sortir un carré|$\sqrt{a^2b}=\lvert a\rvert\sqrt b$|$b\geq0$|
+|Carré d'une somme|$(a+b)^2=a^2+2ab+b^2$|toujours|
+|Carré d'une différence|$(a-b)^2=a^2-2ab+b^2$|toujours|
+|Différence de carrés|$a^2-b^2=(a-b)(a+b)$|toujours|
+|Valeur absolue et produit|$\lvert ab\rvert=\lvert a\rvert\times\lvert b\rvert$|toujours|
+|Inégalité triangulaire|$\lvert a+b\rvert\leq\lvert a\rvert+\lvert b\rvert$|toujours|
+= Vocabulaire clé
+- **Radical** : le symbole $\sqrt{\ }$ ; le nombre écrit dessous est le **radicande**.
+- **Expression conjuguée** de $\sqrt a+\sqrt b$ : $\sqrt a-\sqrt b$. Leur produit $a-b$ n'a plus de radical.
+- **Ensembles de nombres** : $\mathbb N\subset\mathbb Z\subset\mathbb D\subset\mathbb Q\subset\mathbb R$. Les réels qui ne sont pas des fractions, comme $\sqrt2$ et $\pi$, sont **irrationnels**.
+= 1. Les ensembles de nombres
+arbre: Les ensembles de nombres, du plus petit au plus grand | ℕ, entiers naturels = 0, 1, 2, 3… | ℤ, entiers relatifs = …, −2, −1, 0, 1, 2… | 𝔻, décimaux = 0,5 ; −3,27 ; tout nombre à virgule finie | ℚ, rationnels = 1/3 ; −22/7 ; toutes les fractions | ℝ, réels = √2 ; π ; et tous les précédents
+Un réel est **rationnel** exactement lorsque son écriture décimale est finie ou devient périodique : $\dfrac13=0{,}333\ldots$ ; $\dfrac{3}{11}=0{,}2727\ldots$
+= 2. Puissances d'un réel
+Pour $n$ entier naturel non nul, $a^n$ est le produit de $n$ facteurs égaux à $a$. Par convention $a^0=1$ pour $a\neq0$.
+**Notation scientifique** : tout décimal non nul s'écrit $\pm a\times10^n$ avec $1\leq a<10$. Exemple : $0{,}00045=4{,}5\times10^{-4}$.
+**Signe** : si $a<0$, $a^n$ est positif quand $n$ est pair et négatif quand $n$ est impair. Attention : $(-3)^2=9$, mais $-3^2=-9$.
+= 3. Calculer avec les radicaux
+**Simplifier** : chercher le plus grand carré parfait qui divise le radicande. $\sqrt{72}=\sqrt{36\times2}=6\sqrt2$.
+**Réduire** : on ajoute seulement les radicaux semblables. $5\sqrt3-2\sqrt3=3\sqrt3$, mais $\sqrt2+\sqrt3$ ne se simplifie pas.
+**Rendre rationnel un dénominateur** : multiplier haut et bas par l'expression conjuguée.
+$\dfrac{1}{\sqrt5-\sqrt3}=\dfrac{\sqrt5+\sqrt3}{(\sqrt5)^2-(\sqrt3)^2}=\dfrac{\sqrt5+\sqrt3}{2}$.
+**Comparer** deux réels **positifs** : ils sont rangés dans le même ordre que leurs carrés. $3\sqrt2$ et $2\sqrt5$ : carrés $18$ et $20$, donc $3\sqrt2<2\sqrt5$.
+= 4. La valeur absolue et la distance
+$\lvert x\rvert$ est la distance entre $x$ et $0$ ; $\lvert x-a\rvert$ est la distance entre $x$ et $a$.
+svg:<svg viewBox="0 0 420 120" role="img" aria-label="Distance entre deux points d'une droite graduée" font-family="system-ui,sans-serif" font-size="14"><path d="M15 70H405M398 64L407 70L398 76" stroke="currentColor" stroke-width="2" fill="none"/><g stroke="currentColor"><path d="M60 64V76M110 64V76M160 64V76M210 64V76M260 64V76M310 64V76M360 64V76"/></g><g fill="currentColor" text-anchor="middle"><text x="60" y="96">−2</text><text x="110" y="96">−1</text><text x="160" y="96">0</text><text x="210" y="96">1</text><text x="260" y="96">2</text><text x="310" y="96">3</text><text x="360" y="96">4</text></g><path d="M60 42H310" stroke="#c0392b" stroke-width="2.6"/><path d="M60 36V48M310 36V48" stroke="#c0392b" stroke-width="2.6"/><circle cx="60" cy="70" r="6" fill="#1b5fc4"/><circle cx="310" cy="70" r="6" fill="#1b5fc4"/><text x="185" y="30" text-anchor="middle" fill="#c0392b" font-weight="700">distance = |3 − (−2)| = 5</text></svg>
+cap:La distance entre −2 et 3 est |3 − (−2)| = 5.
+|Équation ou inéquation|Se traduit par (si $r>0$)|
+|$\lvert x-a\rvert=r$|$x=a-r$ ou $x=a+r$|
+|$\lvert x-a\rvert\leq r$|$a-r\leq x\leq a+r$|
+|$\lvert x-a\rvert\geq r$|$x\leq a-r$ ou $x\geq a+r$|
+|$\lvert A\rvert=\lvert B\rvert$|$A=B$ ou $A=-B$|
+Si $r<0$, l'équation $\lvert x-a\rvert=r$ et l'inéquation $\lvert x-a\rvert\leq r$ n'ont **aucune solution**.
+=ex Exemple résolu 1 : simplifier une expression
+$A=\sqrt{50}-3\sqrt8+\sqrt{18}=5\sqrt2-6\sqrt2+3\sqrt2=2\sqrt2$.
+$B=\sqrt{(2-\sqrt7)^2}=\lvert2-\sqrt7\rvert$. Comme $\sqrt7>2$, $2-\sqrt7<0$, donc $B=\sqrt7-2$.
+=ex Exemple résolu 2 : une équation avec valeur absolue
+Résoudre $\lvert2x-1\rvert=x+4$. Le premier membre est positif, il faut donc $x+4\geq0$, soit $x\geq-4$.
+Alors $2x-1=x+4$ donne $x=5$ ; $2x-1=-x-4$ donne $x=-1$. Les deux valeurs sont supérieures à $-4$ : **S = {−1 ; 5}**.
+=meth Méthode type
+1. Repérer les carrés parfaits (4, 9, 16, 25, 36, 49…) dans les radicaux.
+2. Pour $\sqrt{A^2}$, écrire d'abord $\lvert A\rvert$, puis chercher le signe de $A$.
+3. Pour $\lvert A\rvert=B$, poser la condition $B\geq0$, résoudre $A=B$ et $A=-B$, puis vérifier la condition.
+4. Pour $\lvert x-a\rvert\leq r$, penser « distance à $a$ » et dessiner la droite.
+=piege Pièges à éviter
+- $\sqrt{a+b}$ n'est **pas** $\sqrt a+\sqrt b$ : $\sqrt{9+16}=5$ alors que $3+4=7$.
+- $\sqrt{(-5)^2}=5$ et non $-5$.
+- Oublier la condition $B\geq0$ dans $\lvert A\rvert=B$ : on garde alors de fausses solutions.
+=exo Série d'exercices
+E [Puissances] Calculer $A=\dfrac{2^5\times3^{-2}\times2^{-3}}{3^{-4}}$ et écrire $B=\dfrac{4{,}5\times10^{-3}\times2\times10^{7}}{3\times10^2}$ en notation scientifique.
+C $A=2^{5-3}\times3^{-2+4}=4\times9=\mathbf{36}$. // $B=\dfrac{9\times10^4}{3\times10^2}=\mathbf{3\times10^2}$.
+E [Radicaux] Simplifier $C=2\sqrt{27}-\sqrt{75}+4\sqrt{12}$ et $D=(\sqrt6-\sqrt2)^2$.
+C $C=6\sqrt3-5\sqrt3+8\sqrt3=\mathbf{9\sqrt3}$. // $D=6-2\sqrt{12}+2=8-2\times2\sqrt3=\mathbf{8-4\sqrt3}$.
+E [Conjugué] Écrire sans radical au dénominateur : $E=\dfrac{6}{\sqrt3}$ et $F=\dfrac{4}{3-\sqrt5}$.
+C $E=\dfrac{6\sqrt3}{3}=\mathbf{2\sqrt3}$. // $F=\dfrac{4(3+\sqrt5)}{9-5}=\mathbf{3+\sqrt5}$.
+E [Comparer] Ranger dans l'ordre croissant $4\sqrt3$, $7$ et $5\sqrt2$.
+C Ces nombres sont positifs. Leurs carrés sont $48$, $49$ et $50$. // Donc $\mathbf{4\sqrt3<7<5\sqrt2}$.
+E [Valeur absolue] Écrire sans valeur absolue : $\lvert3-\pi\rvert$, $\lvert\sqrt5-2\rvert$ et $\lvert1-\sqrt2\rvert+\lvert\sqrt2-3\rvert$.
+C $\pi>3$ donc $\lvert3-\pi\rvert=\pi-3$ ; $\sqrt5>2$ donc $\lvert\sqrt5-2\rvert=\sqrt5-2$. // $1<\sqrt2<3$, donc la somme vaut $(\sqrt2-1)+(3-\sqrt2)=\mathbf2$.
+E [Équations] Résoudre dans ℝ : a) $\lvert x-3\rvert=5$ ; b) $\lvert2x+1\rvert=\lvert x-4\rvert$ ; c) $\lvert3x+2\rvert=-1$.
+C a) $x=-2$ ou $x=8$. // b) $2x+1=x-4$ donne $x=-5$ ; $2x+1=-x+4$ donne $x=1$. **S = {−5 ; 1}**. // c) Une valeur absolue n'est jamais négative : **aucune solution**.
+E [Inéquations] Résoudre : a) $\lvert x-2\rvert\leq3$ ; b) $\lvert x+1\rvert>4$ ; c) $\lvert2x-3\rvert<7$.
+C a) $2-3\leq x\leq2+3$, soit $\mathbf{-1\leq x\leq5}$. // b) $x+1<-4$ ou $x+1>4$, soit $\mathbf{x<-5}$ ou $\mathbf{x>3}$. // c) $-7<2x-3<7$, donc $-4<2x<10$ et $\mathbf{-2<x<5}$.
+E [Condition] Résoudre $\lvert x+3\rvert=2x$.
+C Il faut $2x\geq0$, soit $x\geq0$. // Alors $x+3$ est positif et l'équation devient $x+3=2x$, d'où $\mathbf{x=3}$, qui convient. // L'autre cas, $x+3=-2x$, donnerait $x=-1$ : refusé car négatif.
+E [Problème] Un terrain carré a une aire de $1\,250\ \text{m}^2$. Donner la valeur exacte simplifiée de son côté, puis de sa diagonale.
+C Côté : $\sqrt{1250}=\sqrt{625\times2}=\mathbf{25\sqrt2}$ m, environ $35{,}4$ m. // Diagonale : côté $\times\sqrt2=25\times2=\mathbf{50}$ m.
+E [Approfondissement] On pose $a=\sqrt{7+4\sqrt3}$ et $b=\sqrt{7-4\sqrt3}$. Calculer $(2+\sqrt3)^2$, puis simplifier $a$, $b$, $a+b$ et $ab$.
+C $(2+\sqrt3)^2=4+4\sqrt3+3=7+4\sqrt3$, donc $a=2+\sqrt3$. // De même $7-4\sqrt3=(2-\sqrt3)^2$ et $b=\lvert2-\sqrt3\rvert=2-\sqrt3$. // $a+b=\mathbf4$ et $ab=4-3=\mathbf1$.

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Équations et inéquations du second degré – Fiche leçon Seconde S · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🎯</div><h1>Équations et inéquations du second degré</h1><p>Fiche leçon · Seconde S · Mathématiques · Chapitre 6 · 10 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/maths/#fiches">← Mathématiques, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un <b>trinôme du second degré</b> s'écrit \(ax^2+bx+c\) avec \(a\neq0\).</li>
+<li>Son <b>discriminant</b> est \(\Delta=b^2-4ac\) : c'est lui qui donne le nombre de solutions de \(ax^2+bx+c=0\).</li>
+<li><b>Signe</b> : le trinôme a le signe de \(a\) <b>partout, sauf entre ses racines</b> (quand elles existent).</li>
+<li>Si \(x_1\) et \(x_2\) sont les racines : somme \(S=-\dfrac ba\) et produit \(P=\dfrac ca\).</li>
+<li>Deux nombres de somme \(S\) et de produit \(P\) sont les solutions de \(X^2-SX+P=0\).</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Discriminant</th><th>Solutions de \(ax^2+bx+c=0\)</th><th>Factorisation</th></tr>
+<tr><td>\(\Delta&gt;0\)</td><td>\(x_1=\dfrac{-b-\sqrt\Delta}{2a}\) et \(x_2=\dfrac{-b+\sqrt\Delta}{2a}\)</td><td>\(a(x-x_1)(x-x_2)\)</td></tr>
+<tr><td>\(\Delta=0\)</td><td>une solution double \(x_0=-\dfrac{b}{2a}\)</td><td>\(a(x-x_0)^2\)</td></tr>
+<tr><td>\(\Delta&lt;0\)</td><td>aucune solution réelle</td><td>impossible dans ℝ</td></tr>
+</table></div>
+<p><b>Forme canonique</b> : \(ax^2+bx+c=a\left[\left(x+\dfrac{b}{2a}\right)^2-\dfrac{\Delta}{4a^2}\right]\).</p>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Racine</b> (ou zéro) d'un trinôme : valeur de \(x\) qui l'annule.</li>
+<li><b>Forme canonique</b> : écriture où \(x\) n'apparaît qu'une seule fois, dans un carré.</li>
+<li><b>Équation bicarrée</b> : \(ax^4+bx^2+c=0\) ; on pose \(X=x^2\) avec \(X\geq0\).</li>
+</ul>
+</section>
+<section class="box"><h2>1. D'où vient le discriminant ?</h2>
+<p>Exemple : \(x^2-6x+5=0\). On complète le carré : \(x^2-6x=(x-3)^2-9\), donc \((x-3)^2-9+5=0\), soit \((x-3)^2=4\).</p>
+<p>D'où \(x-3=2\) ou \(x-3=-2\) : \(x=5\) ou \(x=1\). La même démarche avec des lettres conduit à \(\left(x+\dfrac b{2a}\right)^2=\dfrac{\Delta}{4a^2}\), qui n'a de solution que si \(\Delta\geq0\).</p>
+</section>
+<section class="box"><h2>2. Résoudre avec le discriminant</h2>
+<div class="fig"><svg viewBox="0 0 420 246" role="img" aria-label="Résoudre ax² + bx + c = 0" font-family="system-ui,sans-serif"><rect x="20" y="8" width="380" height="38" rx="10" fill="#1b5fc4"/><text x="210" y="32" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Écrire a, b, c avec leurs signes</text><path d="M210 46V60M203 56L210 64L217 56" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="66" width="380" height="38" rx="10" fill="#1e8449"/><text x="210" y="90" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Calculer Δ = b² − 4ac</text><path d="M210 104V118M203 114L210 122L217 114" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="124" width="380" height="56" rx="10" fill="#b9770e"/><text x="210" y="148" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Δ positif : deux solutions ; Δ nul : une ; Δ</text><text x="210" y="166" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">négatif : aucune</text><path d="M210 180V194M203 190L210 198L217 190" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="200" width="380" height="38" rx="10" fill="#7d3c98"/><text x="210" y="224" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Vérifier avec la somme −b/a et le produit c/a</text></svg>
+<p class="cap">Résoudre ax² + bx + c = 0</p></div>
+<p><b>Cas à ne pas compliquer</b> : si \(b=0\) ou \(c=0\), on factorise directement. \(3x^2-12=0\) donne \(x^2=4\) ; \(2x^2-5x=0\) donne \(x(2x-5)=0\).</p>
+<p><b>Racine évidente</b> : si \(a+b+c=0\), alors \(1\) est racine et l'autre est \(\dfrac ca\). Si \(a-b+c=0\), alors \(-1\) est racine et l'autre est \(-\dfrac ca\).</p>
+</section>
+<section class="box"><h2>3. Le signe du trinôme</h2>
+<div class="fig"><svg viewBox="0 0 302 370" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M49 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M83 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M117 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M151 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M185 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M219 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M253 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M287 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 355H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 321H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 287H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 253H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 219H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 185H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 151H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 117H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 83H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 49H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 185H287M83 355V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="71" y="200">0</text><text x="113" y="201">1</text><text x="70" y="156">1</text></g><path d="M68 16.6L68.7 19.9L69.4 23.2L70.1 26.4L70.8 29.6L71.4 32.8L72.1 36L72.8 39.1L73.5 42.3L74.2 45.3L74.8 48.4L75.5 51.4L76.2 54.4L76.9 57.4L77.6 60.4L78.2 63.3L78.9 66.2L79.6 69.1L80.3 71.9L81 74.7L81.6 77.5L82.3 80.3L83 83L83.7 85.7L84.4 88.4L85 91L85.7 93.7L86.4 96.3L87.1 98.8L87.8 101.4L88.4 103.9L89.1 106.4L89.8 108.8L90.5 111.3L91.2 113.7L91.8 116.1L92.5 118.4L93.2 120.7L93.9 123L94.6 125.3L95.2 127.6L95.9 129.8L96.6 132L97.3 134.1L98 136.3L98.6 138.4L99.3 140.4L100 142.5L100.7 144.5L101.4 146.5L102 148.5L102.7 150.4L103.4 152.4L104.1 154.3L104.8 156.1L105.4 157.9L106.1 159.8L106.8 161.5L107.5 163.3L108.2 165L108.8 166.7L109.5 168.4L110.2 170L110.9 171.7L111.6 173.2L112.2 174.8L112.9 176.4L113.6 177.9L114.3 179.3L115 180.8L115.6 182.2L116.3 183.6L117 185L117.7 186.3L118.4 187.7L119 189L119.7 190.2L120.4 191.5L121.1 192.7L121.8 193.9L122.4 195L123.1 196.1L123.8 197.2L124.5 198.3L125.2 199.4L125.8 200.4L126.5 201.4L127.2 202.3L127.9 203.3L128.6 204.2L129.2 205.1L129.9 205.9L130.6 206.8L131.3 207.6L132 208.3L132.6 209.1L133.3 209.8L134 210.5L134.7 211.2L135.4 211.8L136 212.4L136.7 213L137.4 213.6L138.1 214.1L138.8 214.6L139.4 215.1L140.1 215.5L140.8 215.9L141.5 216.3L142.2 216.7L142.8 217L143.5 217.4L144.2 217.6L144.9 217.9L145.6 218.1L146.2 218.3L146.9 218.5L147.6 218.7L148.3 218.8L149 218.9L149.6 218.9L150.3 219L151 219L151.7 219L152.4 218.9L153 218.9L153.7 218.8L154.4 218.7L155.1 218.5L155.8 218.3L156.4 218.1L157.1 217.9L157.8 217.6L158.5 217.4L159.2 217L159.8 216.7L160.5 216.3L161.2 215.9L161.9 215.5L162.6 215.1L163.2 214.6L163.9 214.1L164.6 213.6L165.3 213L166 212.4L166.6 211.8L167.3 211.2L168 210.5L168.7 209.8L169.4 209.1L170 208.3L170.7 207.6L171.4 206.8L172.1 205.9L172.8 205.1L173.4 204.2L174.1 203.3L174.8 202.3L175.5 201.4L176.2 200.4L176.8 199.4L177.5 198.3L178.2 197.2L178.9 196.1L179.6 195L180.2 193.9L180.9 192.7L181.6 191.5L182.3 190.2L183 189L183.6 187.7L184.3 186.3L185 185L185.7 183.6L186.4 182.2L187 180.8L187.7 179.3L188.4 177.9L189.1 176.4L189.8 174.8L190.4 173.2L191.1 171.7L191.8 170L192.5 168.4L193.2 166.7L193.8 165L194.5 163.3L195.2 161.5L195.9 159.8L196.6 157.9L197.2 156.1L197.9 154.3L198.6 152.4L199.3 150.4L200 148.5L200.6 146.5L201.3 144.5L202 142.5L202.7 140.4L203.4 138.4L204 136.3L204.7 134.1L205.4 132L206.1 129.8L206.8 127.6L207.4 125.3L208.1 123L208.8 120.7L209.5 118.4L210.2 116.1L210.8 113.7L211.5 111.3L212.2 108.8L212.9 106.4L213.6 103.9L214.2 101.4L214.9 98.8L215.6 96.3L216.3 93.7L217 91L217.6 88.4L218.3 85.7L219 83L219.7 80.3L220.4 77.5L221 74.7L221.7 71.9L222.4 69.1L223.1 66.2L223.8 63.3L224.4 60.4L225.1 57.4L225.8 54.4L226.5 51.4L227.2 48.4L227.8 45.3L228.5 42.3L229.2 39.1L229.9 36L230.6 32.8L231.2 29.6L231.9 26.4L232.6 23.2L233.3 19.9L234 16.6" fill="none" stroke="#1b5fc4" stroke-width="2.6"/><circle cx="117" cy="185" r="4" fill="#c0392b"/><text x="124" y="178" fill="currentColor" font-weight="700">1</text><circle cx="185" cy="185" r="4" fill="#c0392b"/><text x="192" y="178" fill="currentColor" font-weight="700">3</text><circle cx="151" cy="219" r="4" fill="#c0392b"/><text x="158" y="212" fill="currentColor" font-weight="700">S</text></svg>
+<p class="cap">y = x² − 4x + 3 : la courbe est sous l'axe entre 1 et 3 (trinôme négatif), au-dessus ailleurs.</p></div>
+<div class="tbl"><table>
+<tr><th>\(x\)</th><th>\(-\infty\)</th><th>\(x_1\)</th><th>entre</th><th>\(x_2\)</th><th>\(+\infty\)</th></tr>
+<tr><td>signe de \(ax^2+bx+c\) (\(\Delta&gt;0\))</td><td>signe de \(a\)</td><td>\(0\)</td><td><b>signe de \(-a\)</b></td><td>\(0\)</td><td>signe de \(a\)</td></tr>
+</table></div>
+<p>Si \(\Delta&lt;0\), le trinôme a toujours le signe de \(a\). Si \(\Delta=0\), il a le signe de \(a\) et s'annule en \(x_0\).</p>
+</section>
+<section class="box"><h2>4. Équations qui s'y ramènent</h2>
+<ul>
+<li><b>Bicarrée</b> : \(x^4-5x^2+4=0\). \(X^2-5X+4=0\) donne \(X=1\) ou \(X=4\), puis \(x\in\{-2;-1;1;2\}\).</li>
+<li><b>Avec un dénominateur</b> : chercher d'abord les valeurs interdites.</li>
+<li><b>Avec un radical</b> : \(\sqrt A=B\) équivaut à \(A=B^2\) <b>et</b> \(B\geq0\).</li>
+</ul>
+</section>
+<section class="box ex"><h2>Exemple résolu 1 : équation et inéquation</h2>
+<p>\(2x^2-3x-5=0\) : \(\Delta=9+40=49=7^2\). \(x_1=\dfrac{3-7}4=-1\) et \(x_2=\dfrac{3+7}4=\dfrac52\).</p>
+<p>\(2x^2-3x-5\leq0\) : \(a=2&gt;0\), le trinôme est négatif entre les racines : \(S=\left[-1;\dfrac52\right]\).</p>
+</section>
+<section class="box ex"><h2>Exemple résolu 2 : un problème de jardin</h2>
+<p>Un jardin rectangulaire a \(54\ \text{m}^2\) d'aire et \(30\) m de périmètre. Longueur + largeur \(=15\), produit \(=54\) : \(X^2-15X+54=0\), \(\Delta=225-216=9\), \(X=6\) ou \(X=9\). Il mesure <b>9 m sur 6 m</b>.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Tout ramener dans un seul membre : \(\ldots=0\) ou \(\ldots\leq0\).</li>
+<li>Chercher une factorisation simple ou une racine évidente ; sinon, calculer \(\Delta\).</li>
+<li>Pour une inéquation : dresser le <b>tableau de signes</b>, puis lire l'intervalle.</li>
+<li>Pour un problème : choisir l'inconnue, écrire l'équation, résoudre, <b>rejeter</b> les valeurs impossibles.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>\(\Delta=b^2-4ac\) : si \(c\) est négatif, \(-4ac\) devient positif.</li>
+<li>Diviser les deux membres par \(x\) fait perdre la solution \(0\).</li>
+<li>\(x^2\geq4\) ne donne pas \(x\geq2\) mais \(x\leq-2\) ou \(x\geq2\).</li>
+<li>Le dénominateur est \(2a\), pas \(2\).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Équations</h3><p>Résoudre dans ℝ : a) \(x^2-7x+12=0\) ; b) \(4x^2-12x+9=0\) ; c) \(x^2+x+1=0\).</p>
+<details><summary>Voir le corrigé</summary><p>a) \(\Delta=49-48=1\) : \(x=3\) ou \(x=4\).</p><p>b) \(\Delta=144-144=0\) : \(x=\dfrac{12}8=\dfrac32\).</p><p>c) \(\Delta=1-4=-3&lt;0\) : <b>aucune solution</b>.</p></details>
+<h3>Exercice 2 · Sans discriminant</h3><p>Résoudre : a) \(5x^2-20=0\) ; b) \(3x^2+7x=0\) ; c) \(x^2+9=0\) ; d) \(4x^2+x-5=0\).</p>
+<details><summary>Voir le corrigé</summary><p>a) \(x=\pm2\).</p><p>b) \(x(3x+7)=0\) : \(x=0\) ou \(x=-\dfrac73\).</p><p>c) Un carré n'est jamais égal à \(-9\) : aucune solution.</p><p>d) \(4+1-5=0\), donc \(1\) est racine ; l'autre est \(\dfrac ca=-\dfrac54\).</p></details>
+<h3>Exercice 3 · Factoriser</h3><p>Factoriser \(A=2x^2+5x-3\) et \(B=-x^2+4x-4\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\Delta_A=25+24=49\) : racines \(-3\) et \(\dfrac12\), donc \(A=2(x+3)\left(x-\dfrac12\right)=\mathbf{(x+3)(2x-1)}\).</p><p>\(B=-(x^2-4x+4)=\mathbf{-(x-2)^2}\).</p></details>
+<h3>Exercice 4 · Inéquations</h3><p>Résoudre : a) \(x^2-x-6&gt;0\) ; b) \(-x^2+2x+8\geq0\) ; c) \(x^2+2x+5&lt;0\).</p>
+<details><summary>Voir le corrigé</summary><p>a) Racines \(-2\) et \(3\), \(a&gt;0\) : \(]-\infty;-2[\cup]3;+\infty[\).</p><p>b) Racines \(-2\) et \(4\), \(a&lt;0\) : positif entre les racines, \([-2;4]\).</p><p>c) \(\Delta=-16&lt;0\), toujours strictement positif : \(\varnothing\).</p></details>
+<h3>Exercice 5 · Somme et produit</h3><p>Trouver deux nombres dont la somme est \(5\) et le produit \(-24\). Existe-t-il deux réels de somme \(4\) et de produit \(5\) ?</p>
+<details><summary>Voir le corrigé</summary><p>\(X^2-5X-24=0\), \(\Delta=25+96=121\) : \(X=8\) ou \(X=-3\). <b>Ce sont 8 et −3</b>.</p><p>\(X^2-4X+5=0\), \(\Delta=-4&lt;0\) : <b>non</b>.</p></details>
+<h3>Exercice 6 · Bicarrée</h3><p>Résoudre \(x^4-3x^2-4=0\).</p>
+<details><summary>Voir le corrigé</summary><p>\(X^2-3X-4=0\) : \(X=-1\) ou \(X=4\).</p><p>\(x^2=-1\) est impossible ; \(x^2=4\) donne \(\mathbf{x=-2}\) ou \(\mathbf{x=2}\).</p></details>
+<h3>Exercice 7 · Quotient</h3><p>Résoudre \(\dfrac{6}{x}=x-1\).</p>
+<details><summary>Voir le corrigé</summary><p>Valeur interdite : \(0\). \(6=x^2-x\), soit \(x^2-x-6=0\) : \(\mathbf{x=-2}\) ou \(\mathbf{x=3}\).</p></details>
+<h3>Exercice 8 · Radical</h3><p>Résoudre \(\sqrt{x+7}=x+1\).</p>
+<details><summary>Voir le corrigé</summary><p>Condition \(x\geq-1\). \(x+7=x^2+2x+1\), soit \(x^2+x-6=0\) : \(x=2\) ou \(x=-3\).</p><p>\(-3\) est rejeté : \(\mathbf{S=\{2\}}\). Contrôle : \(\sqrt9=3=2+1\).</p></details>
+<h3>Exercice 9 · Problème</h3><p>Une commerçante achète des pagnes pour \(60\,000\) F. Si chaque pagne coûtait \(500\) F de moins, elle en aurait \(4\) de plus pour la même somme. Combien en a-t-elle acheté ?</p>
+<details><summary>Voir le corrigé</summary><p>Soit \(n\) ce nombre : \(\left(\dfrac{60\,000}n-500\right)(n+4)=60\,000\). En développant : \(\dfrac{240\,000}n-500n-2\,000=0\), soit \(n^2+4n-480=0\).</p><p>\(\Delta=16+1920=1936=44^2\) : \(n=20\) ou \(n=-24\) (rejeté). <b>Elle a acheté 20 pagnes à 3 000 F.</b></p></details>
+<h3>Exercice 10 · Paramètre</h3><p>Pour quelles valeurs de \(m\) l'équation \(x^2-2mx+m+6=0\) a-t-elle une solution double ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\Delta=4m^2-4(m+6)=4(m^2-m-6)=4(m-3)(m+2)\).</p><p>\(\Delta=0\) pour \(\mathbf{m=3}\) (solution \(3\)) ou \(\mathbf{m=-2}\) (solution \(-2\)).</p></details>
+</section>
+<div><a class="back" href="reperage-droites.html">← Repérage cartésien et équations de droites</a> <a class="back" href="systemes.html">Systèmes d&#x27;équations et d&#x27;inéquations →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres d’après le programme national de mathématiques de Seconde S (octobre 2006) et la progression harmonisée de l’IA de Thiès (octobre 2024). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

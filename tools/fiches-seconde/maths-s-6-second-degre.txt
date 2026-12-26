@@ -1,0 +1,70 @@
+# Équations et inéquations du second degré | 🎯
+= À retenir
+- Un **trinôme du second degré** s'écrit $ax^2+bx+c$ avec $a\neq0$.
+- Son **discriminant** est $\Delta=b^2-4ac$ : c'est lui qui donne le nombre de solutions de $ax^2+bx+c=0$.
+- **Signe** : le trinôme a le signe de $a$ **partout, sauf entre ses racines** (quand elles existent).
+- Si $x_1$ et $x_2$ sont les racines : somme $S=-\dfrac ba$ et produit $P=\dfrac ca$.
+- Deux nombres de somme $S$ et de produit $P$ sont les solutions de $X^2-SX+P=0$.
+= Formules à connaître
+|Discriminant|Solutions de $ax^2+bx+c=0$|Factorisation|
+|$\Delta>0$|$x_1=\dfrac{-b-\sqrt\Delta}{2a}$ et $x_2=\dfrac{-b+\sqrt\Delta}{2a}$|$a(x-x_1)(x-x_2)$|
+|$\Delta=0$|une solution double $x_0=-\dfrac{b}{2a}$|$a(x-x_0)^2$|
+|$\Delta<0$|aucune solution réelle|impossible dans ℝ|
+**Forme canonique** : $ax^2+bx+c=a\left[\left(x+\dfrac{b}{2a}\right)^2-\dfrac{\Delta}{4a^2}\right]$.
+= Vocabulaire clé
+- **Racine** (ou zéro) d'un trinôme : valeur de $x$ qui l'annule.
+- **Forme canonique** : écriture où $x$ n'apparaît qu'une seule fois, dans un carré.
+- **Équation bicarrée** : $ax^4+bx^2+c=0$ ; on pose $X=x^2$ avec $X\geq0$.
+= 1. D'où vient le discriminant ?
+Exemple : $x^2-6x+5=0$. On complète le carré : $x^2-6x=(x-3)^2-9$, donc $(x-3)^2-9+5=0$, soit $(x-3)^2=4$.
+D'où $x-3=2$ ou $x-3=-2$ : $x=5$ ou $x=1$. La même démarche avec des lettres conduit à $\left(x+\dfrac b{2a}\right)^2=\dfrac{\Delta}{4a^2}$, qui n'a de solution que si $\Delta\geq0$.
+= 2. Résoudre avec le discriminant
+chaine: Résoudre ax² + bx + c = 0 | Écrire a, b, c avec leurs signes | Calculer Δ = b² − 4ac | Δ positif : deux solutions ; Δ nul : une ; Δ négatif : aucune | Vérifier avec la somme −b/a et le produit c/a
+**Cas à ne pas compliquer** : si $b=0$ ou $c=0$, on factorise directement. $3x^2-12=0$ donne $x^2=4$ ; $2x^2-5x=0$ donne $x(2x-5)=0$.
+**Racine évidente** : si $a+b+c=0$, alors $1$ est racine et l'autre est $\dfrac ca$. Si $a-b+c=0$, alors $-1$ est racine et l'autre est $-\dfrac ca$.
+= 3. Le signe du trinôme
+repere: -2 6 -5 5 ; crb b - x*x-4*x+3 ; pt 1 0 1 ; pt 3 0 3 ; pt 2 -1 S
+cap:y = x² − 4x + 3 : la courbe est sous l'axe entre 1 et 3 (trinôme négatif), au-dessus ailleurs.
+|$x$|$-\infty$|$x_1$|entre|$x_2$|$+\infty$|
+|signe de $ax^2+bx+c$ ($\Delta>0$)|signe de $a$|$0$|**signe de $-a$**|$0$|signe de $a$|
+Si $\Delta<0$, le trinôme a toujours le signe de $a$. Si $\Delta=0$, il a le signe de $a$ et s'annule en $x_0$.
+= 4. Équations qui s'y ramènent
+- **Bicarrée** : $x^4-5x^2+4=0$. $X^2-5X+4=0$ donne $X=1$ ou $X=4$, puis $x\in\{-2;-1;1;2\}$.
+- **Avec un dénominateur** : chercher d'abord les valeurs interdites.
+- **Avec un radical** : $\sqrt A=B$ équivaut à $A=B^2$ **et** $B\geq0$.
+=ex Exemple résolu 1 : équation et inéquation
+$2x^2-3x-5=0$ : $\Delta=9+40=49=7^2$. $x_1=\dfrac{3-7}4=-1$ et $x_2=\dfrac{3+7}4=\dfrac52$.
+$2x^2-3x-5\leq0$ : $a=2>0$, le trinôme est négatif entre les racines : $S=\left[-1;\dfrac52\right]$.
+=ex Exemple résolu 2 : un problème de jardin
+Un jardin rectangulaire a $54\ \text{m}^2$ d'aire et $30$ m de périmètre. Longueur + largeur $=15$, produit $=54$ : $X^2-15X+54=0$, $\Delta=225-216=9$, $X=6$ ou $X=9$. Il mesure **9 m sur 6 m**.
+=meth Méthode type
+1. Tout ramener dans un seul membre : $\ldots=0$ ou $\ldots\leq0$.
+2. Chercher une factorisation simple ou une racine évidente ; sinon, calculer $\Delta$.
+3. Pour une inéquation : dresser le **tableau de signes**, puis lire l'intervalle.
+4. Pour un problème : choisir l'inconnue, écrire l'équation, résoudre, **rejeter** les valeurs impossibles.
+=piege Pièges à éviter
+- $\Delta=b^2-4ac$ : si $c$ est négatif, $-4ac$ devient positif.
+- Diviser les deux membres par $x$ fait perdre la solution $0$.
+- $x^2\geq4$ ne donne pas $x\geq2$ mais $x\leq-2$ ou $x\geq2$.
+- Le dénominateur est $2a$, pas $2$.
+=exo Série d'exercices
+E [Équations] Résoudre dans ℝ : a) $x^2-7x+12=0$ ; b) $4x^2-12x+9=0$ ; c) $x^2+x+1=0$.
+C a) $\Delta=49-48=1$ : $x=3$ ou $x=4$. // b) $\Delta=144-144=0$ : $x=\dfrac{12}8=\dfrac32$. // c) $\Delta=1-4=-3<0$ : **aucune solution**.
+E [Sans discriminant] Résoudre : a) $5x^2-20=0$ ; b) $3x^2+7x=0$ ; c) $x^2+9=0$ ; d) $4x^2+x-5=0$.
+C a) $x=\pm2$. // b) $x(3x+7)=0$ : $x=0$ ou $x=-\dfrac73$. // c) Un carré n'est jamais égal à $-9$ : aucune solution. // d) $4+1-5=0$, donc $1$ est racine ; l'autre est $\dfrac ca=-\dfrac54$.
+E [Factoriser] Factoriser $A=2x^2+5x-3$ et $B=-x^2+4x-4$.
+C $\Delta_A=25+24=49$ : racines $-3$ et $\dfrac12$, donc $A=2(x+3)\left(x-\dfrac12\right)=\mathbf{(x+3)(2x-1)}$. // $B=-(x^2-4x+4)=\mathbf{-(x-2)^2}$.
+E [Inéquations] Résoudre : a) $x^2-x-6>0$ ; b) $-x^2+2x+8\geq0$ ; c) $x^2+2x+5<0$.
+C a) Racines $-2$ et $3$, $a>0$ : $]-\infty;-2[\cup]3;+\infty[$. // b) Racines $-2$ et $4$, $a<0$ : positif entre les racines, $[-2;4]$. // c) $\Delta=-16<0$, toujours strictement positif : $\varnothing$.
+E [Somme et produit] Trouver deux nombres dont la somme est $5$ et le produit $-24$. Existe-t-il deux réels de somme $4$ et de produit $5$ ?
+C $X^2-5X-24=0$, $\Delta=25+96=121$ : $X=8$ ou $X=-3$. **Ce sont 8 et −3**. // $X^2-4X+5=0$, $\Delta=-4<0$ : **non**.
+E [Bicarrée] Résoudre $x^4-3x^2-4=0$.
+C $X^2-3X-4=0$ : $X=-1$ ou $X=4$. // $x^2=-1$ est impossible ; $x^2=4$ donne $\mathbf{x=-2}$ ou $\mathbf{x=2}$.
+E [Quotient] Résoudre $\dfrac{6}{x}=x-1$.
+C Valeur interdite : $0$. $6=x^2-x$, soit $x^2-x-6=0$ : $\mathbf{x=-2}$ ou $\mathbf{x=3}$.
+E [Radical] Résoudre $\sqrt{x+7}=x+1$.
+C Condition $x\geq-1$. $x+7=x^2+2x+1$, soit $x^2+x-6=0$ : $x=2$ ou $x=-3$. // $-3$ est rejeté : $\mathbf{S=\{2\}}$. Contrôle : $\sqrt9=3=2+1$.
+E [Problème] Une commerçante achète des pagnes pour $60\,000$ F. Si chaque pagne coûtait $500$ F de moins, elle en aurait $4$ de plus pour la même somme. Combien en a-t-elle acheté ?
+C Soit $n$ ce nombre : $\left(\dfrac{60\,000}n-500\right)(n+4)=60\,000$. En développant : $\dfrac{240\,000}n-500n-2\,000=0$, soit $n^2+4n-480=0$. // $\Delta=16+1920=1936=44^2$ : $n=20$ ou $n=-24$ (rejeté). **Elle a acheté 20 pagnes à 3 000 F.**
+E [Paramètre] Pour quelles valeurs de $m$ l'équation $x^2-2mx+m+6=0$ a-t-elle une solution double ?
+C $\Delta=4m^2-4(m+6)=4(m^2-m-6)=4(m-3)(m+2)$. // $\Delta=0$ pour $\mathbf{m=3}$ (solution $3$) ou $\mathbf{m=-2}$ (solution $-2$).

@@ -1,0 +1,69 @@
+# Géométrie dans l'espace | 🧊
+= À retenir
+- Un **plan** est déterminé par : trois points non alignés ; une droite et un point extérieur ; deux droites sécantes ; deux droites parallèles distinctes.
+- Deux droites de l'espace peuvent être sécantes, parallèles ou **non coplanaires** (ni sécantes ni parallèles).
+- Une droite est **parallèle à un plan** si elle est parallèle à **une** droite de ce plan.
+- Une droite est **perpendiculaire à un plan** si elle est orthogonale à **deux droites sécantes** de ce plan ; elle est alors orthogonale à **toutes** les droites du plan.
+- Deux plans sont **perpendiculaires** si l'un contient une droite perpendiculaire à l'autre.
+= Formules à connaître
+|Solide|Volume|Aire latérale|
+|Prisme droit, cylindre|$V=\mathcal B\times h$|périmètre de base $\times\ h$|
+|Pyramide|$V=\dfrac13\mathcal B\times h$|somme des triangles|
+|Cône de révolution|$V=\dfrac13\pi R^2h$|$\pi R\times$ génératrice|
+|Sphère, boule|$V=\dfrac43\pi R^3$|$4\pi R^2$|
+|Diagonale d'un cube d'arête $a$|$a\sqrt3$| |
+|Section d'une pyramide, rapport $k$|volume multiplié par $k^3$|aires multipliées par $k^2$|
+= Vocabulaire clé
+- **Coplanaires** : situés dans un même plan.
+- **Droites orthogonales** : leurs parallèles passant par un même point sont perpendiculaires. Elles peuvent ne pas se couper.
+- **Perspective cavalière** : dessin où les faces de face gardent leur forme, les arêtes cachées sont en **pointillés**, les parallèles restent parallèles.
+- **Section** d'un solide par un plan : figure commune au solide et au plan.
+= 1. Représenter l'espace
+svg:<svg viewBox="0 0 420 290" role="img" aria-label="Cube ABCDEFGH en perspective cavalière" font-family="system-ui,sans-serif" font-size="16"><path d="M90 260H260V90H90ZM260 260L340 200V30L260 90M340 30H170L90 90" fill="none" stroke="#1b5fc4" stroke-width="2.8"/><path d="M90 260L170 200H340M170 200V30" fill="none" stroke="#1b5fc4" stroke-width="2.2" stroke-dasharray="7 6"/><path d="M90 260L340 30" stroke="#c0392b" stroke-width="2.6"/><g fill="currentColor" font-weight="700"><text x="72" y="276">A</text><text x="264" y="278">B</text><text x="348" y="208">C</text><text x="176" y="192">D</text><text x="70" y="88">E</text><text x="246" y="82">F</text><text x="348" y="30">G</text><text x="154" y="28">H</text></g></svg>
+cap:Cube ABCDEFGH : (AB) et (CG) sont non coplanaires et orthogonales ; la diagonale [AG] est en rouge.
+= 2. Positions relatives
+arbre: Droites et plans dans l'espace | Deux droites = sécantes ; parallèles ; ou non coplanaires | Droite et plan = sécants en un point ; parallèles ; ou droite contenue dans le plan | Deux plans = sécants suivant une droite ; ou parallèles
+Dans le cube : $(AB)\parallel(HG)$ ; $(EF)\parallel(ABC)$ ; $(ABC)\parallel(EFG)$ ; $(ABF)$ et $(BCG)$ se coupent suivant $(BF)$.
+= 3. Les théorèmes du parallélisme
+- **Plans parallèles** : si deux droites sécantes d'un plan $(P)$ sont parallèles à $(Q)$, alors $(P)\parallel(Q)$.
+- Un plan qui coupe deux **plans parallèles** les coupe suivant deux **droites parallèles**.
+- **Théorème du toit** : si $(d)\parallel(d')$, avec $(d)\subset(P)$, $(d')\subset(Q)$ et $(P)$, $(Q)$ sécants, alors leur intersection est parallèle à $(d)$ et à $(d')$.
+= 4. Orthogonalité
+Pour prouver $(d)\perp(d')$ dans l'espace, le chemin habituel est : montrer que $(d)$ est perpendiculaire à un **plan** qui contient $(d')$.
+Dans le cube : $(AE)\perp(AB)$ et $(AE)\perp(AD)$, donc $(AE)\perp(ABC)$, donc $(AE)\perp(BD)$.
+**Plan médiateur** de $[AB]$ : plan perpendiculaire à $(AB)$ en son milieu ; c'est l'ensemble des points **équidistants** de $A$ et $B$.
+= 5. Sections planes
+svg:<svg viewBox="0 0 420 270" role="img" aria-label="Section d'une pyramide par un plan parallèle à la base" font-family="system-ui,sans-serif" font-size="15"><path d="M60 240H270L360 180L200 20ZM270 240L200 20" fill="none" stroke="#1b5fc4" stroke-width="2.8"/><path d="M60 240L150 180H360M150 180L200 20" fill="none" stroke="#1b5fc4" stroke-dasharray="7 6" stroke-width="2"/><path d="M130 130H235L280 100H175Z" fill="#c0392b" fill-opacity=".3" stroke="#c0392b" stroke-width="2.6"/><g fill="currentColor" font-weight="700"><text x="194" y="14">S</text><text x="42" y="256">A</text><text x="274" y="258">B</text><text x="366" y="186">C</text><text x="156" y="172">D</text></g></svg>
+cap:Un plan parallèle à la base coupe la pyramide suivant une réduction de la base (ici de rapport 1/2).
+Pour construire une section : chercher, **face par face**, la droite commune au plan et à la face, en utilisant les points déjà connus et le parallélisme.
+=ex Exemple résolu : la diagonale du cube
+Cube d'arête $a$. $(BD)\perp(AC)$ (diagonales du carré) et $(BD)\perp(CG)$ car $(CG)\perp(ABC)$. $(AC)$ et $(CG)$ sont sécantes dans le plan $(ACG)$, donc $(BD)\perp(ACG)$, donc $(BD)\perp(AG)$.
+Longueur : $AC=a\sqrt2$ et $ACG$ est rectangle en $C$ : $AG^2=2a^2+a^2$, $AG=a\sqrt3$.
+=meth Méthode type
+1. Refaire une grande figure en perspective, pointillés pour les arêtes cachées.
+2. Pour calculer une longueur, **extraire** un triangle et le redessiner en vraie grandeur.
+3. Pour une intersection de deux plans : trouver **deux points communs**, ou un point et une direction.
+4. Nommer le théorème employé et vérifier chaque condition.
+=piege Pièges à éviter
+- Deux droites qui se croisent **sur le dessin** ne sont pas forcément sécantes dans l'espace.
+- Deux droites perpendiculaires à une même troisième ne sont pas forcément parallèles dans l'espace.
+- Une seule droite orthogonale ne suffit pas pour conclure « perpendiculaire au plan ».
+=exo Série d'exercices
+E [Observer] Dans le cube $ABCDEFGH$, donner la position relative de : a) $(AB)$ et $(EF)$ ; b) $(AB)$ et $(CG)$ ; c) $(AC)$ et $(BD)$ ; d) $(EG)$ et $(BD)$.
+C a) parallèles. // b) non coplanaires. // c) sécantes au centre de $ABCD$. // d) non coplanaires, et orthogonales car $(EG)\parallel(AC)$.
+E [Vrai ou faux] a) Deux droites parallèles à un même plan sont parallèles. b) Deux plans perpendiculaires à une même droite sont parallèles. c) Si $(d)\parallel(P)$, $(d)$ est parallèle à toutes les droites de $(P)$.
+C a) **Faux** : $(EF)$ et $(EH)$ sont parallèles à $(ABC)$ et sécantes. // b) **Vrai**. // c) **Faux** : seulement à certaines.
+E [Intersection] $SABCD$ est une pyramide dont la base $ABCD$ est un trapèze, $(AB)\parallel(CD)$ et $AB>CD$. Trouver l'intersection des plans $(SAD)$ et $(SBC)$, puis celle de $(SAB)$ et $(SCD)$.
+C $(AD)$ et $(BC)$ se coupent en $I$ : l'intersection est la droite $\mathbf{(SI)}$. // Théorème du toit : c'est la **parallèle à $(AB)$ passant par $S$**.
+E [Parallélisme] $ABCD$ est un tétraèdre, $I$, $J$, $K$ les milieux de $[AB]$, $[AC]$, $[AD]$. Montrer que $(IJK)\parallel(BCD)$ et comparer les aires de $IJK$ et $BCD$.
+C Droite des milieux : $(IJ)\parallel(BC)$ et $(IK)\parallel(BD)$, donc $(IJ)$ et $(IK)$ sont parallèles à $(BCD)$ et sécantes : les plans sont **parallèles**. // Rapport $\dfrac12$, donc l'aire est divisée par **4**.
+E [Longueurs] Un pavé droit mesure $3$ cm, $4$ cm et $12$ cm. Calculer sa grande diagonale.
+C $\sqrt{9+16+144}=\sqrt{169}=\mathbf{13}$ cm.
+E [Orthogonalité] $SABC$ est un tétraèdre avec $(SA)\perp(ABC)$ et $ABC$ rectangle en $B$. Montrer que $(BC)\perp(SAB)$, puis que $SBC$ est rectangle.
+C $(BC)\perp(AB)$ et $(BC)\perp(SA)$, droites sécantes de $(SAB)$ : $(BC)\perp(SAB)$. // $(SB)\subset(SAB)$ donc $(BC)\perp(SB)$ : **$SBC$ est rectangle en $B$**.
+E [Volume] Une pyramide régulière à base carrée de côté $6$ m a des arêtes latérales de $\sqrt{34}$ m. Calculer sa hauteur et son volume.
+C Demi-diagonale de la base : $3\sqrt2$. $h^2=34-18=16$, $h=\mathbf4$ m. // $V=\dfrac13\times36\times4=\mathbf{48\ \text{m}^3}$.
+E [Réduction] On coupe un cône de hauteur $12$ cm et de rayon $5$ cm par un plan parallèle à la base, à $4$ cm du sommet. Calculer le rayon de la section et le volume du petit cône.
+C $k=\dfrac4{12}=\dfrac13$ : rayon $\dfrac53$ cm. // $V=\dfrac13\pi\times25\times12=100\pi$ ; petit cône : $\dfrac{100\pi}{27}\approx\mathbf{11{,}6\ \text{cm}^3}$.
+E [Section] $I$ est le milieu de $[EF]$ dans le cube d'arête $4$ cm. Quelle est la section du cube par le plan passant par $I$ et parallèle à $(BCG)$ ? Calculer son aire.
+C Le plan coupe quatre arêtes parallèles à $(AB)$ en leurs milieux : la section est un **carré** de côté $4$ cm, d'aire $\mathbf{16\ \text{cm}^2}$.

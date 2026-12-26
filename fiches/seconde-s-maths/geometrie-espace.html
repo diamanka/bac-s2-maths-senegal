@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Géométrie dans l&#x27;espace – Fiche leçon Seconde S · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🧊</div><h1>Géométrie dans l&#x27;espace</h1><p>Fiche leçon · Seconde S · Mathématiques · Chapitre 14 · 9 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/maths/#fiches">← Mathématiques, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un <b>plan</b> est déterminé par : trois points non alignés ; une droite et un point extérieur ; deux droites sécantes ; deux droites parallèles distinctes.</li>
+<li>Deux droites de l'espace peuvent être sécantes, parallèles ou <b>non coplanaires</b> (ni sécantes ni parallèles).</li>
+<li>Une droite est <b>parallèle à un plan</b> si elle est parallèle à <b>une</b> droite de ce plan.</li>
+<li>Une droite est <b>perpendiculaire à un plan</b> si elle est orthogonale à <b>deux droites sécantes</b> de ce plan ; elle est alors orthogonale à <b>toutes</b> les droites du plan.</li>
+<li>Deux plans sont <b>perpendiculaires</b> si l'un contient une droite perpendiculaire à l'autre.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Solide</th><th>Volume</th><th>Aire latérale</th></tr>
+<tr><td>Prisme droit, cylindre</td><td>\(V=\mathcal B\times h\)</td><td>périmètre de base \(\times\ h\)</td></tr>
+<tr><td>Pyramide</td><td>\(V=\dfrac13\mathcal B\times h\)</td><td>somme des triangles</td></tr>
+<tr><td>Cône de révolution</td><td>\(V=\dfrac13\pi R^2h\)</td><td>\(\pi R\times\) génératrice</td></tr>
+<tr><td>Sphère, boule</td><td>\(V=\dfrac43\pi R^3\)</td><td>\(4\pi R^2\)</td></tr>
+<tr><td>Diagonale d'un cube d'arête \(a\)</td><td>\(a\sqrt3\)</td><td></td></tr>
+<tr><td>Section d'une pyramide, rapport \(k\)</td><td>volume multiplié par \(k^3\)</td><td>aires multipliées par \(k^2\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Coplanaires</b> : situés dans un même plan.</li>
+<li><b>Droites orthogonales</b> : leurs parallèles passant par un même point sont perpendiculaires. Elles peuvent ne pas se couper.</li>
+<li><b>Perspective cavalière</b> : dessin où les faces de face gardent leur forme, les arêtes cachées sont en <b>pointillés</b>, les parallèles restent parallèles.</li>
+<li><b>Section</b> d'un solide par un plan : figure commune au solide et au plan.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Représenter l'espace</h2>
+<div class="fig"><svg viewBox="0 0 420 290" role="img" aria-label="Cube ABCDEFGH en perspective cavalière" font-family="system-ui,sans-serif" font-size="16"><path d="M90 260H260V90H90ZM260 260L340 200V30L260 90M340 30H170L90 90" fill="none" stroke="#1b5fc4" stroke-width="2.8"/><path d="M90 260L170 200H340M170 200V30" fill="none" stroke="#1b5fc4" stroke-width="2.2" stroke-dasharray="7 6"/><path d="M90 260L340 30" stroke="#c0392b" stroke-width="2.6"/><g fill="currentColor" font-weight="700"><text x="72" y="276">A</text><text x="264" y="278">B</text><text x="348" y="208">C</text><text x="176" y="192">D</text><text x="70" y="88">E</text><text x="246" y="82">F</text><text x="348" y="30">G</text><text x="154" y="28">H</text></g></svg>
+<p class="cap">Cube ABCDEFGH : (AB) et (CG) sont non coplanaires et orthogonales ; la diagonale [AG] est en rouge.</p></div>
+</section>
+<section class="box"><h2>2. Positions relatives</h2>
+<div class="fig"><svg viewBox="0 0 420 243" role="img" aria-label="Droites et plans dans l&#x27;espace" font-family="system-ui,sans-serif"><path d="M100 40V48H20V209" stroke="currentColor" stroke-width="2" fill="none"/><rect x="60" y="6" width="300" height="34" rx="10" fill="#1d2540"/><text x="210" y="28" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Droites et plans dans l&#x27;espace</text><path d="M20 80H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="56" width="150" height="48" rx="8" fill="#1b5fc4"/><text x="115" y="85" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Deux droites</text><rect x="196" y="56" width="216" height="48" rx="8" fill="#1b5fc4" fill-opacity=".14" stroke="#1b5fc4"/><text x="204" y="76" text-anchor="start" fill="currentColor" font-size="13">sécantes ; parallèles ; ou</text><text x="204" y="93" text-anchor="start" fill="currentColor" font-size="13">non coplanaires</text><path d="M20 144H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="112" width="150" height="65" rx="8" fill="#1e8449"/><text x="115" y="149" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Droite et plan</text><rect x="196" y="112" width="216" height="65" rx="8" fill="#1e8449" fill-opacity=".14" stroke="#1e8449"/><text x="204" y="133" text-anchor="start" fill="currentColor" font-size="13">sécants en un point ;</text><text x="204" y="149" text-anchor="start" fill="currentColor" font-size="13">parallèles ; ou droite</text><text x="204" y="165" text-anchor="start" fill="currentColor" font-size="13">contenue dans le plan</text><path d="M20 209H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="185" width="150" height="48" rx="8" fill="#b9770e"/><text x="115" y="214" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Deux plans</text><rect x="196" y="185" width="216" height="48" rx="8" fill="#b9770e" fill-opacity=".14" stroke="#b9770e"/><text x="204" y="205" text-anchor="start" fill="currentColor" font-size="13">sécants suivant une droite</text><text x="204" y="222" text-anchor="start" fill="currentColor" font-size="13">; ou parallèles</text></svg>
+<p class="cap">Droites et plans dans l'espace</p></div>
+<p>Dans le cube : \((AB)\parallel(HG)\) ; \((EF)\parallel(ABC)\) ; \((ABC)\parallel(EFG)\) ; \((ABF)\) et \((BCG)\) se coupent suivant \((BF)\).</p>
+</section>
+<section class="box"><h2>3. Les théorèmes du parallélisme</h2>
+<ul>
+<li><b>Plans parallèles</b> : si deux droites sécantes d'un plan \((P)\) sont parallèles à \((Q)\), alors \((P)\parallel(Q)\).</li>
+<li>Un plan qui coupe deux <b>plans parallèles</b> les coupe suivant deux <b>droites parallèles</b>.</li>
+<li><b>Théorème du toit</b> : si \((d)\parallel(d')\), avec \((d)\subset(P)\), \((d')\subset(Q)\) et \((P)\), \((Q)\) sécants, alors leur intersection est parallèle à \((d)\) et à \((d')\).</li>
+</ul>
+</section>
+<section class="box"><h2>4. Orthogonalité</h2>
+<p>Pour prouver \((d)\perp(d')\) dans l'espace, le chemin habituel est : montrer que \((d)\) est perpendiculaire à un <b>plan</b> qui contient \((d')\).</p>
+<p>Dans le cube : \((AE)\perp(AB)\) et \((AE)\perp(AD)\), donc \((AE)\perp(ABC)\), donc \((AE)\perp(BD)\).</p>
+<p><b>Plan médiateur</b> de \([AB]\) : plan perpendiculaire à \((AB)\) en son milieu ; c'est l'ensemble des points <b>équidistants</b> de \(A\) et \(B\).</p>
+</section>
+<section class="box"><h2>5. Sections planes</h2>
+<div class="fig"><svg viewBox="0 0 420 270" role="img" aria-label="Section d'une pyramide par un plan parallèle à la base" font-family="system-ui,sans-serif" font-size="15"><path d="M60 240H270L360 180L200 20ZM270 240L200 20" fill="none" stroke="#1b5fc4" stroke-width="2.8"/><path d="M60 240L150 180H360M150 180L200 20" fill="none" stroke="#1b5fc4" stroke-dasharray="7 6" stroke-width="2"/><path d="M130 130H235L280 100H175Z" fill="#c0392b" fill-opacity=".3" stroke="#c0392b" stroke-width="2.6"/><g fill="currentColor" font-weight="700"><text x="194" y="14">S</text><text x="42" y="256">A</text><text x="274" y="258">B</text><text x="366" y="186">C</text><text x="156" y="172">D</text></g></svg>
+<p class="cap">Un plan parallèle à la base coupe la pyramide suivant une réduction de la base (ici de rapport 1/2).</p></div>
+<p>Pour construire une section : chercher, <b>face par face</b>, la droite commune au plan et à la face, en utilisant les points déjà connus et le parallélisme.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : la diagonale du cube</h2>
+<p>Cube d'arête \(a\). \((BD)\perp(AC)\) (diagonales du carré) et \((BD)\perp(CG)\) car \((CG)\perp(ABC)\). \((AC)\) et \((CG)\) sont sécantes dans le plan \((ACG)\), donc \((BD)\perp(ACG)\), donc \((BD)\perp(AG)\).</p>
+<p>Longueur : \(AC=a\sqrt2\) et \(ACG\) est rectangle en \(C\) : \(AG^2=2a^2+a^2\), \(AG=a\sqrt3\).</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Refaire une grande figure en perspective, pointillés pour les arêtes cachées.</li>
+<li>Pour calculer une longueur, <b>extraire</b> un triangle et le redessiner en vraie grandeur.</li>
+<li>Pour une intersection de deux plans : trouver <b>deux points communs</b>, ou un point et une direction.</li>
+<li>Nommer le théorème employé et vérifier chaque condition.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Deux droites qui se croisent <b>sur le dessin</b> ne sont pas forcément sécantes dans l'espace.</li>
+<li>Deux droites perpendiculaires à une même troisième ne sont pas forcément parallèles dans l'espace.</li>
+<li>Une seule droite orthogonale ne suffit pas pour conclure « perpendiculaire au plan ».</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Observer</h3><p>Dans le cube \(ABCDEFGH\), donner la position relative de : a) \((AB)\) et \((EF)\) ; b) \((AB)\) et \((CG)\) ; c) \((AC)\) et \((BD)\) ; d) \((EG)\) et \((BD)\).</p>
+<details><summary>Voir le corrigé</summary><p>a) parallèles.</p><p>b) non coplanaires.</p><p>c) sécantes au centre de \(ABCD\).</p><p>d) non coplanaires, et orthogonales car \((EG)\parallel(AC)\).</p></details>
+<h3>Exercice 2 · Vrai ou faux</h3><p>a) Deux droites parallèles à un même plan sont parallèles. b) Deux plans perpendiculaires à une même droite sont parallèles. c) Si \((d)\parallel(P)\), \((d)\) est parallèle à toutes les droites de \((P)\).</p>
+<details><summary>Voir le corrigé</summary><p>a) <b>Faux</b> : \((EF)\) et \((EH)\) sont parallèles à \((ABC)\) et sécantes.</p><p>b) <b>Vrai</b>.</p><p>c) <b>Faux</b> : seulement à certaines.</p></details>
+<h3>Exercice 3 · Intersection</h3><p>\(SABCD\) est une pyramide dont la base \(ABCD\) est un trapèze, \((AB)\parallel(CD)\) et \(AB&gt;CD\). Trouver l'intersection des plans \((SAD)\) et \((SBC)\), puis celle de \((SAB)\) et \((SCD)\).</p>
+<details><summary>Voir le corrigé</summary><p>\((AD)\) et \((BC)\) se coupent en \(I\) : l'intersection est la droite \(\mathbf{(SI)}\).</p><p>Théorème du toit : c'est la <b>parallèle à \((AB)\) passant par \(S\)</b>.</p></details>
+<h3>Exercice 4 · Parallélisme</h3><p>\(ABCD\) est un tétraèdre, \(I\), \(J\), \(K\) les milieux de \([AB]\), \([AC]\), \([AD]\). Montrer que \((IJK)\parallel(BCD)\) et comparer les aires de \(IJK\) et \(BCD\).</p>
+<details><summary>Voir le corrigé</summary><p>Droite des milieux : \((IJ)\parallel(BC)\) et \((IK)\parallel(BD)\), donc \((IJ)\) et \((IK)\) sont parallèles à \((BCD)\) et sécantes : les plans sont <b>parallèles</b>.</p><p>Rapport \(\dfrac12\), donc l'aire est divisée par <b>4</b>.</p></details>
+<h3>Exercice 5 · Longueurs</h3><p>Un pavé droit mesure \(3\) cm, \(4\) cm et \(12\) cm. Calculer sa grande diagonale.</p>
+<details><summary>Voir le corrigé</summary><p>\(\sqrt{9+16+144}=\sqrt{169}=\mathbf{13}\) cm.</p></details>
+<h3>Exercice 6 · Orthogonalité</h3><p>\(SABC\) est un tétraèdre avec \((SA)\perp(ABC)\) et \(ABC\) rectangle en \(B\). Montrer que \((BC)\perp(SAB)\), puis que \(SBC\) est rectangle.</p>
+<details><summary>Voir le corrigé</summary><p>\((BC)\perp(AB)\) et \((BC)\perp(SA)\), droites sécantes de \((SAB)\) : \((BC)\perp(SAB)\).</p><p>\((SB)\subset(SAB)\) donc \((BC)\perp(SB)\) : <b>\(SBC\) est rectangle en \(B\)</b>.</p></details>
+<h3>Exercice 7 · Volume</h3><p>Une pyramide régulière à base carrée de côté \(6\) m a des arêtes latérales de \(\sqrt{34}\) m. Calculer sa hauteur et son volume.</p>
+<details><summary>Voir le corrigé</summary><p>Demi-diagonale de la base : \(3\sqrt2\). \(h^2=34-18=16\), \(h=\mathbf4\) m.</p><p>\(V=\dfrac13\times36\times4=\mathbf{48\ \text{m}^3}\).</p></details>
+<h3>Exercice 8 · Réduction</h3><p>On coupe un cône de hauteur \(12\) cm et de rayon \(5\) cm par un plan parallèle à la base, à \(4\) cm du sommet. Calculer le rayon de la section et le volume du petit cône.</p>
+<details><summary>Voir le corrigé</summary><p>\(k=\dfrac4{12}=\dfrac13\) : rayon \(\dfrac53\) cm.</p><p>\(V=\dfrac13\pi\times25\times12=100\pi\) ; petit cône : \(\dfrac{100\pi}{27}\approx\mathbf{11{,}6\ \text{cm}^3}\).</p></details>
+<h3>Exercice 9 · Section</h3><p>\(I\) est le milieu de \([EF]\) dans le cube d'arête \(4\) cm. Quelle est la section du cube par le plan passant par \(I\) et parallèle à \((BCG)\) ? Calculer son aire.</p>
+<details><summary>Voir le corrigé</summary><p>Le plan coupe quatre arêtes parallèles à \((AB)\) en leurs milieux : la section est un <b>carré</b> de côté \(4\) cm, d'aire \(\mathbf{16\ \text{cm}^2}\).</p></details>
+</section>
+<div><a class="back" href="transformations.html">← Transformations du plan</a> <a class="back" href="statistique.html">Statistique →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres d’après le programme national de mathématiques de Seconde S (octobre 2006) et la progression harmonisée de l’IA de Thiès (octobre 2024). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

@@ -4,7 +4,7 @@
 - liste    1. liste numérotée    |a|b| tableau (1re ligne = en-têtes)    **gras**    $math$
 E titre / C corrigé (exercices)    svg: code brut    cap: légende
 repere: xmin xmax ymin ymax ; dte a b couleur nom ; vert x couleur nom ; pt x y nom ; seg x1 y1 x2 y2 couleur ;
-        vec x1 y1 x2 y2 couleur nom ; poly couleur x y x y … ; cercle x y r couleur ; brise couleur x y x y …
+        crb couleur nom expr [a b] ; arc x y r a1 a2 couleur nom ; vec x1 y1 x2 y2 couleur nom ; poly couleur x y x y … ; cercle x y r couleur ; brise couleur x y x y …
 """
 import html
 import re
@@ -51,7 +51,7 @@ def repere(spec):
             if m: pts += [((y - b) / m, y) for y in (y0, y1) if x0 <= (y - b) / m <= x1]
             pts = sorted(set((round(x, 4), round(y, 4)) for x, y in pts)); (xa, ya), (xb, yb) = pts[0], pts[-1]
             s.append(f'<path d="M{f(X(xa))} {f(Y(ya))}L{f(X(xb))} {f(Y(yb))}" stroke="{c}" stroke-width="2.6"/>')
-            if len(a) > 3: s.append(txt(min(X(xb) - (38 if m > 0 else 14), W - 34), Y(yb) + (18 if m > 0 else -20), a[3], c))
+            if len(a) > 3 and a[3] != '-': s.append(txt(min(X(xb) - (38 if m > 0 else 14), W - 34), Y(yb) + (18 if m > 0 else -20), a[3], c))
         elif k == 'vert':
             s.append(f'<path d="M{f(X(a[0]))} {f(Y(y0))}V{f(Y(y1))}" stroke="{C[a[1]]}" stroke-width="2.6"/>')
             if len(a) > 2: s.append(txt(X(a[0]) + 5, Y(y1) + 16, a[2], C[a[1]]))
@@ -66,6 +66,26 @@ def repere(spec):
         elif k in ('poly', 'brise'):
             pts = 'L'.join(f'{f(X(a[i]))} {f(Y(a[i+1]))}' for i in range(1, len(a), 2))
             s.append(f'<path d="M{pts}' + ('Z' if k == 'poly' else '') + f'" fill="{C[a[0]] if k == "poly" else "none"}" fill-opacity=".18" stroke="{C[a[0]]}" stroke-width="2.4"/>')
+        elif k == 'crb':  # crb couleur nom expression_en_x (sans espace) [a b]
+            import math
+            env = {'__builtins__': {}, 'sqrt': math.sqrt, 'cos': math.cos, 'sin': math.sin, 'pi': math.pi, 'abs': abs, 'floor': math.floor}
+            xa, xb = (float(a[3]), float(a[4])) if len(a) > 4 else (x0, x1)
+            d, lv, prec = '', False, None
+            for i in range(401):
+                x = xa + (xb - xa) * i / 400
+                try: y = eval(a[2], env, {'x': x})
+                except (ZeroDivisionError, ValueError): lv = False; continue
+                if not (y0 <= y <= y1) or (prec is not None and abs(y - prec) > (y1 - y0) / 3): lv = False
+                prec = y
+                if y0 <= y <= y1: d += f'{"L" if lv else "M"}{f(X(x))} {f(Y(y))}'; lv = True; dernier = (x, y)
+            s.append(f'<path d="{d}" fill="none" stroke="{C[a[0]]}" stroke-width="2.6"/>')
+            if a[1] != '-': s.append(txt(min(X(dernier[0]) + 4, W - 34), max(14, Y(dernier[1]) + 16), a[1], C[a[0]]))
+        elif k == 'arc':  # arc x y rayon angle1 angle2 couleur nom (degrés)
+            import math
+            cx, cy, ra, d1, d2 = map(float, a[:5]); p = lambda d, q=ra: (X(cx + q*math.cos(math.radians(d))), Y(cy + q*math.sin(math.radians(d))))
+            (xa, ya), (xb, yb) = p(d1), p(d2)
+            s.append(f'<path d="M{f(xa)} {f(ya)}A{f(ra*u)} {f(ra*u)} 0 {int(abs(d2-d1) > 180)} {int(d2 < d1)} {f(xb)} {f(yb)}" fill="none" stroke="{C[a[5]]}" stroke-width="2.6"/>')
+            if len(a) > 6: q = p((d1+d2)/2, ra*1.25); s.append(txt(q[0], q[1] + 5, a[6], C[a[5]]))
         elif k == 'cercle':
             s.append(f'<circle cx="{f(X(a[0]))}" cy="{f(Y(a[1]))}" r="{f(float(a[2])*u)}" fill="none" stroke="{C[a[3]]}" stroke-width="2.4"/>')
         else:

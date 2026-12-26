@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calcul vectoriel – Fiche leçon Seconde S · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">➡️</div><h1>Calcul vectoriel</h1><p>Fiche leçon · Seconde S · Mathématiques · Chapitre 3 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/maths/#fiches">← Mathématiques, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un <b>vecteur</b> non nul est défini par sa <b>direction</b>, son <b>sens</b> et sa <b>longueur</b> (norme).</li>
+<li>\(\vec{AB}=\vec{CD}\) équivaut à : \(ABDC\) est un <b>parallélogramme</b> (attention à l'ordre des lettres).</li>
+<li><b>Relation de Chasles</b> : \(\vec{AB}+\vec{BC}=\vec{AC}\) pour tous points \(A\), \(B\), \(C\).</li>
+<li>\(\vec u\) et \(\vec v\) sont <b>colinéaires</b> lorsqu'il existe un réel \(k\) tel que \(\vec u=k\vec v\) (ou \(\vec v=k\vec u\)).</li>
+<li><b>Alignement</b> : \(A,B,C\) alignés \(\iff\) \(\vec{AB}\) et \(\vec{AC}\) colinéaires. <b>Parallélisme</b> : \((AB)\parallel(CD)\iff\vec{AB}\) et \(\vec{CD}\) colinéaires.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Objet</th><th>Formule</th></tr>
+<tr><td>Vecteur opposé</td><td>\(\vec{BA}=-\vec{AB}\)</td></tr>
+<tr><td>Différence</td><td>\(\vec{AB}=\vec{OB}-\vec{OA}\)</td></tr>
+<tr><td>Parallélogramme \(ABCD\)</td><td>\(\vec{AB}+\vec{AD}=\vec{AC}\)</td></tr>
+<tr><td>Milieu \(I\) de \([AB]\)</td><td>\(\vec{IA}+\vec{IB}=\vec0\) ; \(\vec{AI}=\dfrac12\vec{AB}\)</td></tr>
+<tr><td>Milieu et point quelconque \(M\)</td><td>\(\vec{MA}+\vec{MB}=2\vec{MI}\)</td></tr>
+<tr><td>Centre de gravité \(G\) de \(ABC\)</td><td>\(\vec{GA}+\vec{GB}+\vec{GC}=\vec0\) ; \(\vec{AG}=\dfrac23\vec{AA'}\)</td></tr>
+<tr><td>Norme</td><td>\(\lVert k\vec u\rVert=\lvert k\rvert\times\lVert\vec u\rVert\)</td></tr>
+<tr><td>Règles</td><td>\(k(\vec u+\vec v)=k\vec u+k\vec v\) ; \((k+k')\vec u=k\vec u+k'\vec u\) ; \(k(k'\vec u)=(kk')\vec u\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Combinaison linéaire</b> de \(\vec u\) et \(\vec v\) : tout vecteur \(a\vec u+b\vec v\), avec \(a\) et \(b\) réels.</li>
+<li><b>Vecteur nul</b> \(\vec0=\vec{AA}\) : colinéaire à tous les vecteurs.</li>
+<li><b>Médiane</b> d'un triangle : droite passant par un sommet et le milieu du côté opposé. Les trois médianes se coupent au <b>centre de gravité</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Additionner deux vecteurs</h2>
+<div class="fig"><svg viewBox="0 0 382 294" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M59 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M103 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M147 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M235 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M279 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M323 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M367 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H367M59 279V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="47" y="250">0</text><text x="99" y="251">1</text><text x="46" y="196">1</text></g><path d="M59 235L226.3 193.2" stroke="#1b5fc4" stroke-width="2.8"/><path d="M235 191L222.1 189.1L224.6 198.8Z" fill="#1b5fc4"/><text x="151.2" y="204.3" fill="#1b5fc4" font-weight="700">u</text><path d="M235 191L276.2 67.5" stroke="#16a085" stroke-width="2.8"/><path d="M279 59L270.5 68.8L279.9 72Z" fill="#16a085"/><text x="267.5" y="122.2" fill="#16a085" font-weight="700">v</text><path d="M59 235L272 64.6" stroke="#c0392b" stroke-width="2.8"/><path d="M279 59L266.5 62.6L272.8 70.4Z" fill="#c0392b"/><text x="176.6" y="140" fill="#c0392b" font-weight="700">u+v</text><path d="M59 235L100.2 111.5" stroke="#16a085" stroke-width="2.8"/><path d="M103 103L94.5 112.8L103.9 116Z" fill="#16a085"/><text x="91.5" y="166.2" fill="#16a085" font-weight="700">v</text><path d="M103 103L279 59" stroke="#1b5fc4" stroke-width="2.4" stroke-dasharray="6 4"/></svg>
+<p class="cap">Bout à bout (Chasles) ou avec le parallélogramme : la même somme, en rouge.</p></div>
+<p>Pour <b>construire</b> \(a\vec u+b\vec v\) à partir d'un point \(A\) : placer \(B\) tel que \(\vec{AB}=a\vec u\), puis \(C\) tel que \(\vec{BC}=b\vec v\). Alors \(\vec{AC}=a\vec u+b\vec v\).</p>
+</section>
+<section class="box"><h2>2. Multiplier un vecteur par un réel</h2>
+<p>\(k\vec u\) a la même direction que \(\vec u\), le même sens si \(k&gt;0\), le sens contraire si \(k&lt;0\), et une longueur multipliée par \(\lvert k\rvert\).</p>
+<p>\(k\vec u=\vec0\iff k=0\) ou \(\vec u=\vec0\).</p>
+</section>
+<section class="box"><h2>3. Décomposer un vecteur</h2>
+<p>On fait apparaître les vecteurs voulus en <b>insérant un point</b> avec Chasles.</p>
+<p>Dans un triangle \(ABC\), soit \(M\) tel que \(\vec{BM}=\dfrac13\vec{BC}\). Alors \(\vec{AM}=\vec{AB}+\dfrac13\vec{BC}=\vec{AB}+\dfrac13(\vec{AC}-\vec{AB})=\dfrac23\vec{AB}+\dfrac13\vec{AC}\).</p>
+</section>
+<section class="box"><h2>4. Démontrer avec les vecteurs</h2>
+<div class="tbl"><table>
+<tr><th>Pour prouver que…</th><th>on montre que…</th></tr>
+<tr><td>\(I\) est le milieu de \([AB]\)</td><td>\(\vec{AI}=\vec{IB}\)</td></tr>
+<tr><td>\(ABCD\) est un parallélogramme</td><td>\(\vec{AB}=\vec{DC}\)</td></tr>
+<tr><td>\(A\), \(B\), \(C\) sont alignés</td><td>\(\vec{AC}=k\vec{AB}\)</td></tr>
+<tr><td>\((AB)\parallel(CD)\)</td><td>\(\vec{CD}=k\vec{AB}\)</td></tr>
+<tr><td>deux points \(M\) et \(N\) sont confondus</td><td>\(\vec{MN}=\vec0\)</td></tr>
+</table></div>
+<p><b>Droite des milieux</b> : si \(I\) et \(J\) sont les milieux de \([AB]\) et \([AC]\), alors \(\vec{IJ}=\vec{IA}+\vec{AJ}=\dfrac12\vec{BA}+\dfrac12\vec{AC}=\dfrac12\vec{BC}\).</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : trois points alignés</h2>
+<p>\(ABC\) est un triangle, \(\vec{AE}=\dfrac23\vec{AB}\) et \(F\) vérifie \(\vec{AF}=2\vec{AC}\). Soit \(K\) tel que \(\vec{EK}=\dfrac14\vec{EF}\).</p>
+<p>\(\vec{EF}=\vec{AF}-\vec{AE}=2\vec{AC}-\dfrac23\vec{AB}\), donc \(\vec{AK}=\vec{AE}+\dfrac14\vec{EF}=\dfrac23\vec{AB}-\dfrac16\vec{AB}+\dfrac12\vec{AC}=\dfrac12\vec{AB}+\dfrac12\vec{AC}\).</p>
+<p>\(K\) est donc le <b>milieu</b> de \([BC]\) : ainsi \(E\), \(F\) et le milieu de \([BC]\) sont alignés.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Choisir deux vecteurs de base non colinéaires, par exemple \(\vec{AB}\) et \(\vec{AC}\).</li>
+<li>Écrire tous les autres vecteurs en fonction d'eux avec la relation de Chasles.</li>
+<li>Comparer : si l'un est \(k\) fois l'autre, ils sont colinéaires.</li>
+<li><b>Conclure en français</b> : « donc les points sont alignés » ou « donc les droites sont parallèles ».</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>\(\vec{AB}=\vec{CD}\) donne le parallélogramme \(ABDC\), et non \(ABCD\).</li>
+<li>\(\lVert\vec u+\vec v\rVert\) n'est pas \(\lVert\vec u\rVert+\lVert\vec v\rVert\) en général.</li>
+<li>Ne pas confondre la distance \(AB\) (un nombre) et le vecteur \(\vec{AB}\).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Chasles</h3><p>Simplifier \(\vec u=\vec{AB}-\vec{CB}+\vec{CD}\) et \(\vec v=\vec{MA}+\vec{BM}-\vec{BC}\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\vec u=\vec{AB}+\vec{BC}+\vec{CD}=\mathbf{\vec{AD}}\).</p><p>\(\vec v=\vec{BM}+\vec{MA}+\vec{CB}=\vec{BA}+\vec{CB}=\vec{CB}+\vec{BA}=\mathbf{\vec{CA}}\).</p></details>
+<h3>Exercice 2 · Construire</h3><p>\(A\) et \(B\) sont deux points tels que \(AB=6\) cm. Placer \(M\) tel que \(\vec{AM}=\dfrac32\vec{AB}\) et \(N\) tel que \(\vec{NA}=\dfrac13\vec{AB}\). Exprimer \(\vec{NM}\) en fonction de \(\vec{AB}\) et calculer \(NM\).</p>
+<details><summary>Voir le corrigé</summary><p>\(M\) est sur la demi-droite \([AB)\) à 9 cm de \(A\) ; \(\vec{AN}=-\dfrac13\vec{AB}\), donc \(N\) est à 2 cm de \(A\), de l'autre côté.</p><p>\(\vec{NM}=\vec{NA}+\vec{AM}=\dfrac13\vec{AB}+\dfrac32\vec{AB}=\dfrac{11}6\vec{AB}\) et \(NM=\mathbf{11}\) cm.</p></details>
+<h3>Exercice 3 · Point défini par une égalité</h3><p>Déterminer \(M\) sachant que \(3\vec{MA}+2\vec{MB}=\vec0\).</p>
+<details><summary>Voir le corrigé</summary><p>\(3\vec{MA}+2(\vec{MA}+\vec{AB})=\vec0\), donc \(5\vec{MA}=-2\vec{AB}\).</p><p>\(\mathbf{\vec{AM}=\dfrac25\vec{AB}}\) : \(M\) est sur \([AB]\), aux deux cinquièmes en partant de \(A\).</p></details>
+<h3>Exercice 4 · Parallélogramme</h3><p>\(ABCD\) est un parallélogramme. \(E\) et \(F\) vérifient \(\vec{BE}=\vec{AB}\) et \(\vec{DF}=-\vec{AB}\). Montrer que \(\vec{AE}=2\vec{AB}\) et \(\vec{FC}=2\vec{AB}\), puis donner la nature de \(AECF\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\vec{AE}=\vec{AB}+\vec{BE}=2\vec{AB}\).</p><p>\(\vec{FC}=\vec{FD}+\vec{DC}=\vec{AB}+\vec{AB}=2\vec{AB}\).</p><p>\(\vec{AE}=\vec{FC}\), donc \(AECF\) est un <b>parallélogramme</b>.</p></details>
+<h3>Exercice 5 · Alignement</h3><p>\(ABC\) est un triangle. \(\vec{AD}=\dfrac13\vec{AB}+\dfrac13\vec{AC}\) et \(I\) est le milieu de \([BC]\). Montrer que \(A\), \(D\), \(I\) sont alignés. Quel est le rôle de \(D\) ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\vec{AI}=\dfrac12(\vec{AB}+\vec{AC})\) et \(\vec{AD}=\dfrac13(\vec{AB}+\vec{AC})=\dfrac23\vec{AI}\).</p><p>Les vecteurs sont colinéaires : <b>A, D, I sont alignés</b>. \(D\) est aux deux tiers de la médiane : c'est le <b>centre de gravité</b> de \(ABC\).</p></details>
+<h3>Exercice 6 · Parallélisme</h3><p>\(ABC\) est un triangle, \(\vec{AM}=\dfrac35\vec{AB}\) et \(\vec{AN}=\dfrac35\vec{AC}\). Montrer que \((MN)\parallel(BC)\) et calculer \(MN\) si \(BC=10\) cm.</p>
+<details><summary>Voir le corrigé</summary><p>\(\vec{MN}=\vec{AN}-\vec{AM}=\dfrac35(\vec{AC}-\vec{AB})=\dfrac35\vec{BC}\) : les droites sont <b>parallèles</b>.</p><p>\(MN=\dfrac35\times10=\mathbf6\) cm. On retrouve le théorème de Thalès.</p></details>
+<h3>Exercice 7 · Somme et milieu</h3><p>\(I\) et \(J\) sont les milieux de \([AB]\) et \([CD]\). Démontrer que \(\vec{AC}+\vec{BD}=2\vec{IJ}\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\vec{AC}=\vec{AI}+\vec{IJ}+\vec{JC}\) et \(\vec{BD}=\vec{BI}+\vec{IJ}+\vec{JD}\).</p><p>En ajoutant : \(\vec{AI}+\vec{BI}=\vec0\) et \(\vec{JC}+\vec{JD}=\vec0\). Il reste \(\mathbf{2\vec{IJ}}\).</p></details>
+<h3>Exercice 8 · Approfondissement</h3><p>\(ABC\) est un triangle ; \(\vec{BP}=2\vec{BC}\), \(\vec{AQ}=\dfrac23\vec{AC}\) et \(R\) est le milieu de \([AB]\). Montrer que \(P\), \(Q\), \(R\) sont alignés.</p>
+<details><summary>Voir le corrigé</summary><p>Avec \(\vec{AB}\) et \(\vec{AC}\) : \(\vec{AP}=\vec{AB}+2(\vec{AC}-\vec{AB})=-\vec{AB}+2\vec{AC}\) ; \(\vec{AR}=\dfrac12\vec{AB}\).</p><p>\(\vec{RQ}=\dfrac23\vec{AC}-\dfrac12\vec{AB}\) et \(\vec{RP}=2\vec{AC}-\dfrac32\vec{AB}=3\vec{RQ}\).</p><p>Les vecteurs sont colinéaires : <b>P, Q et R sont alignés</b>.</p></details>
+</section>
+<div><a class="back" href="intervalles-calcul-approche.html">← Intervalles et calcul approché</a> <a class="back" href="barycentre.html">Barycentre de deux et trois points →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres d’après le programme national de mathématiques de Seconde S (octobre 2006) et la progression harmonisée de l’IA de Thiès (octobre 2024). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

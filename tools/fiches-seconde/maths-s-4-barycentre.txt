@@ -1,0 +1,66 @@
+# Barycentre de deux et trois points | ⚖️
+= À retenir
+- Un **point pondéré** $(A,a)$ est un point $A$ muni d'un coefficient réel $a$ (son « poids »).
+- Si $a+b\neq0$, le **barycentre** $G$ de $(A,a)$ et $(B,b)$ est l'unique point tel que $a\vec{GA}+b\vec{GB}=\vec0$.
+- Si $a+b=0$, **il n'y a pas de barycentre**.
+- $G$ est toujours sur la droite $(AB)$ ; il est entre $A$ et $B$ si les coefficients ont le **même signe**, et du côté du plus grand poids (en valeur absolue).
+- Avec des coefficients **égaux**, on obtient le **milieu** (2 points) ou le **centre de gravité** (3 points).
+= Formules à connaître
+|Objet|Formule|
+|Définition (2 points)|$a\vec{GA}+b\vec{GB}=\vec0$|
+|Construction (2 points)|$\vec{AG}=\dfrac{b}{a+b}\vec{AB}$|
+|Définition (3 points)|$a\vec{GA}+b\vec{GB}+c\vec{GC}=\vec0$|
+|Construction (3 points)|$\vec{AG}=\dfrac{b}{a+b+c}\vec{AB}+\dfrac{c}{a+b+c}\vec{AC}$|
+|Réduction, pour tout $M$|$a\vec{MA}+b\vec{MB}=(a+b)\vec{MG}$|
+|Coordonnées|$x_G=\dfrac{ax_A+bx_B+cx_C}{a+b+c}$, même formule pour $y_G$|
+= Vocabulaire clé
+- **Homogénéité** : multiplier tous les coefficients par un même réel non nul ne change pas le barycentre.
+- **Commutativité** : l'ordre des points n'a pas d'importance.
+- **Associativité (barycentre partiel)** : on peut remplacer deux points par leur barycentre affecté de la **somme** de leurs coefficients, si elle n'est pas nulle.
+- **Isobarycentre** : barycentre avec des coefficients égaux.
+= 1. L'idée : une balance en équilibre
+svg:<svg viewBox="0 0 420 170" role="img" aria-label="Une barre en équilibre avec deux masses" font-family="system-ui,sans-serif" font-size="14"><path d="M50 80H370" stroke="#8d6e63" stroke-width="8"/><path d="M130 84L108 124H152Z" fill="#455a64"/><rect x="34" y="28" width="46" height="46" fill="#c0392b"/><rect x="354" y="52" width="24" height="22" fill="#1b5fc4"/><g fill="#fff" font-weight="700" text-anchor="middle"><text x="57" y="56">3 kg</text></g><g fill="currentColor" font-weight="700" text-anchor="middle"><text x="366" y="44">1 kg</text><text x="50" y="106">A</text><text x="370" y="106">B</text><text x="130" y="144">G</text></g><path d="M50 158H130M130 158H370" stroke="currentColor" stroke-dasharray="4 4"/><g fill="currentColor" text-anchor="middle"><text x="90" y="153">1 part</text><text x="250" y="153">3 parts</text></g></svg>
+cap:Avec 3 kg en A et 1 kg en B, l'équilibre se fait en G, trois fois plus près de A.
+Le barycentre de $(A,3)$ et $(B,1)$ vérifie $\vec{AG}=\dfrac14\vec{AB}$. En physique, c'est le **centre d'inertie** des deux masses.
+= 2. Barycentre de deux points
+**Existence** : $a\vec{GA}+b(\vec{GA}+\vec{AB})=\vec0$ donne $(a+b)\vec{AG}=b\vec{AB}$. Si $a+b\neq0$, on trouve un seul point $G$.
+**Position** : pour $(A,-1)$ et $(B,3)$, $\vec{AG}=\dfrac32\vec{AB}$ : $G$ est sur la droite, **à l'extérieur** du segment, du côté de $B$.
+= 3. Barycentre de trois points
+Pour construire $G$, barycentre de $(A,a)$, $(B,b)$, $(C,c)$ :
+chaine: Construire le barycentre de trois points | Vérifier que a + b + c est différent de 0 | Choisir deux points dont la somme des poids n'est pas nulle, par exemple B et C | Placer H, barycentre de (B, b) et (C, c) | G est le barycentre de (A, a) et (H, b + c)
+On en déduit que $A$, $H$ et $G$ sont **alignés** : c'est l'outil idéal pour prouver un alignement ou que trois droites sont **concourantes**.
+= 4. Réduire une somme de vecteurs
+Si $a+b+c\neq0$ : $a\vec{MA}+b\vec{MB}+c\vec{MC}=(a+b+c)\vec{MG}$.
+Si la somme des coefficients est **nulle**, le vecteur ne dépend pas de $M$ : par exemple $2\vec{MA}-3\vec{MB}+\vec{MC}=2\vec{BA}+\vec{BC}$ (on remplace $M$ par $B$).
+=ex Exemple résolu : ensemble de points
+$AB=6$ cm. Trouver les points $M$ tels que $\lVert2\vec{MA}+\vec{MB}\rVert=9$.
+Soit $G$ le barycentre de $(A,2)$, $(B,1)$ : $\vec{AG}=\dfrac13\vec{AB}$, donc $AG=2$ cm. La somme se réduit à $3\vec{MG}$, et $3MG=9$ donne $MG=3$.
+L'ensemble cherché est le **cercle de centre $G$ et de rayon 3 cm**.
+=meth Méthode type
+1. Calculer la **somme des coefficients** en premier.
+2. Pour placer $G$ : formule $\vec{AG}=\dfrac{b}{a+b}\vec{AB}$, ou barycentre partiel avec trois points.
+3. Pour un alignement : écrire l'un des points comme barycentre des deux autres.
+4. Pour un ensemble de points : réduire chaque somme de vecteurs avec un barycentre.
+=piege Pièges à éviter
+- Dans $\vec{AG}=\dfrac{b}{a+b}\vec{AB}$, le numérateur est le poids de $B$, pas celui de $A$.
+- Oublier de donner au barycentre partiel la **somme** des deux coefficients.
+- Réduire avec un barycentre alors que la somme des coefficients est nulle.
+=exo Série d'exercices
+E [Construire] $AB=8$ cm. Placer le barycentre $G$ de $(A,1)$ et $(B,3)$, puis le barycentre $K$ de $(A,3)$ et $(B,-1)$.
+C $\vec{AG}=\dfrac34\vec{AB}$ : $G$ est sur $[AB]$ à **6 cm** de $A$. // $\vec{AK}=\dfrac{-1}{2}\vec{AB}$ : $K$ est à **4 cm** de $A$, de l'autre côté de $B$.
+E [Retrouver les poids] $G$ vérifie $\vec{AG}=\dfrac25\vec{AB}$. Trouver $a$ et $b$ entiers tels que $G$ soit le barycentre de $(A,a)$, $(B,b)$.
+C $\dfrac{b}{a+b}=\dfrac25$ : on prend $b=2$ et $a+b=5$, donc $a=3$. // $G$ est le barycentre de $\mathbf{(A,3)}$ et $\mathbf{(B,2)}$.
+E [Existence] Pour quelles valeurs de $m$ le barycentre de $(A,m-1)$ et $(B,2m+4)$ existe-t-il ? Le placer pour $m=0$.
+C La somme $3m+3$ doit être non nulle : $\mathbf{m\neq-1}$. // Pour $m=0$ : poids $-1$ et $4$, $\vec{AG}=\dfrac43\vec{AB}$.
+E [Coordonnées] $A(1;2)$, $B(5;-1)$, $C(0;4)$. Calculer les coordonnées du barycentre de $(A,2)$, $(B,1)$, $(C,1)$.
+C Somme : $4$. $x_G=\dfrac{2\times1+5+0}4=\dfrac74$ et $y_G=\dfrac{2\times2-1+4}4=\dfrac74$. // $\mathbf{G\left(\dfrac74;\dfrac74\right)}$.
+E [Trois points] $ABC$ est un triangle, $G$ le barycentre de $(A,1)$, $(B,2)$, $(C,3)$. Construire $G$ à l'aide du barycentre $H$ de $(B,2)$ et $(C,3)$.
+C $\vec{BH}=\dfrac35\vec{BC}$. // $G$ est le barycentre de $(A,1)$ et $(H,5)$ : $\vec{AG}=\dfrac56\vec{AH}$. On place $H$ sur $[BC]$, puis $G$ sur $[AH]$.
+E [Alignement] $ABC$ est un triangle ; $I$ est le barycentre de $(A,2)$, $(B,1)$ ; $J$ celui de $(B,1)$, $(C,3)$ ; $G$ celui de $(A,2)$, $(B,1)$, $(C,3)$. Montrer que $G$ est le point d'intersection de $(CI)$ et $(AJ)$.
+C Avec le barycentre partiel $I$ (poids $3$) : $G$ est le barycentre de $(I,3)$, $(C,3)$, donc $G\in(CI)$ ; c'est même le milieu de $[CI]$. // Avec $J$ (poids $4$) : $G$ est le barycentre de $(A,2)$, $(J,4)$, donc $G\in(AJ)$. // $G$ est donc **commun aux deux droites**.
+E [Réduire] Simplifier $\vec u=3\vec{MA}+2\vec{MB}$ et $\vec v=\vec{MA}+\vec{MB}-2\vec{MC}$.
+C $\vec u=5\vec{MG}$, où $G$ est le barycentre de $(A,3)$, $(B,2)$. // La somme $1+1-2$ est nulle : $\vec v$ est constant ; avec $M=C$, $\vec v=\mathbf{\vec{CA}+\vec{CB}}=2\vec{CI}$, $I$ milieu de $[AB]$.
+E [Ensemble de points] $ABC$ est un triangle. Trouver les points $M$ tels que $\lVert\vec{MA}+\vec{MB}+\vec{MC}\rVert=\dfrac32\lVert\vec{MA}+\vec{MB}\rVert$.
+C Soit $G$ le centre de gravité et $I$ le milieu de $[AB]$. L'égalité devient $3MG=\dfrac32\times2MI$, soit $MG=MI$. // L'ensemble est la **médiatrice du segment $[GI]$**.
+E [Physique] Deux masses de $400$ g et $600$ g sont fixées aux extrémités $A$ et $B$ d'une tige légère de $50$ cm. Où faut-il poser la tige pour qu'elle soit en équilibre ?
+C Au barycentre de $(A,400)$, $(B,600)$, c'est-à-dire de $(A,2)$, $(B,3)$. // $AG=\dfrac35\times50=\mathbf{30}$ cm de $A$, soit 20 cm de $B$ : plus près de la masse la plus lourde.
