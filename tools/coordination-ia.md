@@ -3253,3 +3253,8 @@ Deux sujets ajoutés avec corrigé : maths 2013 (ressources et compétence) et m
 ### 2026-12-26 — Dot — QA compteurs publics collège et fil d’actualités
 - Les cartes des matières indiquent bien 136 fiches/697 exercices en Sixième, 147/836 en Cinquième et 255/1460 en Quatrième ; les descriptions Google/OG/Twitter étaient encore à 135, 144, 253. Les trois descriptions de chaque niveau ont été alignées sur la somme des cartes. Les deux titres périmés du fil (source manuelle et JSON public) ont également été mis à jour.
 - Synchronisation automatique : générateur collège recalcule les descriptions après génération des cartes ; actualisation du fil lit les cartes des trois niveaux pour les seules annonces correspondantes. Aucun changement de programme, de contenu pédagogique, d’autres actualités, de liens ni de PDF. Cache v1019 ; contrôle public après Pages.
+
+
+### 2026-12-26 — Dot — Lecteur CFEE à 320 px : largeur des documents
+- QA réelle du nouveau sujet français 2013 : catalogue à 305/305 px, mais documents intégrés étroits (sujet 192/231 px, corrigé 168/179 px). Les règles de récupération d'espace visaient seulement les liens locaux corriges/ ; après déplacement dans Collège, les liens CFEE sont ../../../concours/cfee/corriges/. Extension ciblée des règles CSS à ces parcours ; cache du lecteur CFEE versionné par rattacher-cfee-college.py. Aucun changement de styles des autres examens.
+- Nouveau sujet et corrigé 2013 : protection des mots longs et retrait de trois marqueurs de titre superflus, source TXT et générateur synchronisés. Aucun changement des énoncés, réponses, PDF, nombre de cartes ou liens. Cache v1020. Vérification du rendu intégré à 320/390 px après Pages.

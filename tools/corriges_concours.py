@@ -66,6 +66,8 @@ def generer(slug, nom, bfem=False):
                 '<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>\n' + prof(pied))
         if slug == 'cfee' and (sujet.endswith(('_2023', 'durable_2021')) or sujet in ('developpement-durable_2022', 'langue-communication-competence_2022')):  # un guide de correction existe en ligne ou est indexé
             page = page.replace(' Le corrigé du jury n’a pas été publié.', '')
+        if slug == 'cfee' and sujet == 'langue-communication_2013':
+            page = page.replace('</style>', '@media(max-width:300px){html,body,.box,.box li,.box h2,.box h3{overflow-wrap:anywhere}.box ul,.box ol{padding-inline-start:1.1rem; margin-inline-start:0}}</style>', 1)
         (out / f'{sujet}.html').write_text(page, encoding='utf-8')
         faits.add(sujet)
     return faits

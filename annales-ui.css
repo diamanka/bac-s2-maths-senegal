@@ -66,3 +66,9 @@
   .ann-ui.ann-catalogue .ann-card[open]>.ann-docs:has(> .ann-correction a[href^="corriges/"]){padding-inline:6px}
   .ann-ui.ann-catalogue .ann-card[open]>.ann-docs>.ann-correction:has(a[href^="corriges/"]){padding-inline:4px}
 }
+
+/* CFEE déplacé dans Collège : les liens de lecture sont désormais relatifs à la nouvelle rubrique. */
+@media (max-width:520px){
+  .ann-ui.ann-catalogue .ann-card[open]>.ann-docs:has(> .ann-correction a[href*="concours/cfee/corriges/"]){padding-inline:4px}
+  .ann-ui.ann-catalogue .ann-card[open]>.ann-docs>.ann-correction:has(a[href*="concours/cfee/corriges/"]){padding-inline:2px}
+}
