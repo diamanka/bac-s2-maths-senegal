@@ -108,6 +108,12 @@ def main():
         if niv == 'cfee':
             (src / 'panneaux.json').write_text(json.dumps(panneaux, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
             continue
+        # Les descriptions Google/partage doivent refléter les cartes réellement publiées.
+        compteurs = re.findall(r'<a class="card" href="[^"]+/"><b>[^<]+</b><small>(\d+) fiches et (\d+) exercices corrigés', h)
+        if compteurs:
+            nb_fiches = sum(int(c[0]) for c in compteurs)
+            nb_matieres = len(compteurs)
+            h = re.sub(r'(\d+) matières, (\d+) fiches leçons avec exercices corrigés\.', lambda m: f'{nb_matieres} matières, {nb_fiches} fiches leçons avec exercices corrigés.', h)
         hub.write_text(h, encoding='utf-8')
 
 

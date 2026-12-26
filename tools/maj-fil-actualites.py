@@ -383,6 +383,23 @@ def verifier_liens(fil: dict) -> list[tuple[str, str]]:
     return casses
 
 
+def synchroniser_compteurs_college(manuels: list[dict]) -> None:
+    """Actualiser les annonces de fiches du collège sans toucher aux autres actualités."""
+    for it in manuels:
+        niveau = {"site-sixieme": "sixieme", "site-cinquieme": "cinquieme",
+                  "site-quatrieme": "quatrieme"}.get(it.get("id"))
+        if niveau is None:
+            continue
+        try:
+            with open(os.path.join(RACINE, "college", niveau, "index.html"), encoding="utf-8") as f:
+                cartes = re.findall(r'<a class="card" href="[^"]+/"><b>[^<]+</b><small>(\d+) fiches et (\d+) exercices corrigés', f.read())
+        except OSError:
+            continue
+        if cartes:
+            total = sum(int(c[0]) for c in cartes)
+            it["titre"] = re.sub(r'\b\d+(?= fiches leçons)', str(total), it["titre"], count=1)
+
+
 def construire(manuel: dict, existant: dict | None, aujourdhui: dt.date) -> tuple[dict | None, dict]:
     with ThreadPoolExecutor(len(SOURCES)) as ex:
         resultats = list(ex.map(lambda s: charger_source(s, aujourdhui), SOURCES))
@@ -397,6 +414,7 @@ def construire(manuel: dict, existant: dict | None, aujourdhui: dt.date) -> tupl
         return None, rapport
 
     manuels = [dict(it) for it in manuel.get("items", [])]
+    synchroniser_compteurs_college(manuels)
     epingle = manuel.get("epinglé") or (existant or {}).get("epinglé")
 
     vus_url = {cle_url(it["url"]) for it in manuels}
