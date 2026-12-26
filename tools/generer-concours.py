@@ -377,14 +377,14 @@ CONCOURS = {
         ("Sessions récentes (transcriptions)", [
             ("2022", "Mathématiques", "mathematiques_2022.html", T_CFEE_RECENT),
             ("2022", "Découverte du monde", "decouverte-du-monde_2022.html", T_CFEE_RECENT),
-            ("2022", "Éducation au développement durable", "developpement-durable_2022.html", T_CFEE_RECENT),
+            ("2022", "Éducation au développement durable", "developpement-durable_2022.html", T_CFEE_RECENT + " Énoncé partiel : les explications à apparier de l’exercice 3a sont absentes de la transcription ; aucun choix inventé."),
             ("2021", "Mathématiques", "mathematiques_2021.html", T_CFEE_2020),
             ("2021", "Langue et communication · français", "langue-communication_2021.html", T_CFEE_2020),
             ("2021", "Découverte du monde", "decouverte-du-monde_2021.html", T_CFEE_2020),
             ("2021", "Éducation au développement durable", "developpement-durable_2021.html", T_CFEE_2020),
             ("2021", "Éducation artistique", "education-artistique_2021.html", T_CFEE_2020),
-            ("2020", "Mathématiques", "mathematiques_2020.html", T_CFEE_2020),
-            ("2020", "Langue et communication · français", "langue-communication_2020.html", T_CFEE_2020 + " Le texte d’auteur est résumé : le lire dans le livre ou sur la copie en ligne."),
+            ("2020", "Mathématiques", "mathematiques_2020.html", T_CFEE_2020 + " Énoncé partiel : le coloriage de l’exercice 2 est illisible sur la copie ; fraction coloriée non déterminable, aucun coloriage inventé."),
+            ("2020", "Langue et communication · français", "langue-communication_2020.html", T_CFEE_2020 + " Sujet adapté : le texte d’auteur est résumé, les questions sont présentes mais certaines nécessitent le texte original. Contrôle de la compétence complet."),
             ("2020", "Découverte du monde", "decouverte-du-monde_2020.html", T_CFEE_2020),
             ("2020", "Éducation au développement durable", "developpement-durable_2020.html", T_CFEE_2020),
             ("2020", "Éducation artistique", "education-artistique_2020.html", T_CFEE_2020),
@@ -720,6 +720,7 @@ def statut_sujet(titre,note):
     if titre.startswith('Références des dictées'):
         return 'Références'
     incomplet=(
+        'le coloriage de l’exercice 2 est illisible sur la copie', 'les explications à apparier de l’exercice 3a sont absentes de la transcription',
         'le texte de l’exercice 1 n’est pas repris', 'le texte suivi de questions n’est pas repris',
         'quelques nombres sont à vérifier', 'formules sont effacées', 'dernière page manque',
         'pages 1 et 3 seulement', 'une seule page trouvée', 'pages 1 et 5 seulement',
@@ -764,7 +765,7 @@ CFEE_GUIDES_2026 = [
 ]
 
 CFEE_CORRIGES_WEB = {
-    "developpement-durable_2021": ("edd_2021-reference-dexco.pdf", "Correction web 2021 · pied DEXCO", "Copie web, diffusion officielle non vérifiée. La césarienne et l’allaitement artificiel ne sont pas des règles pour toutes les mères : suivre l’équipe de soins (OMS).", False),
+    "developpement-durable_2021": ("edd_2021-reference-dexco.pdf", "Correction web 2021 · pied DEXCO", "Copie web, diffusion officielle non vérifiée. La césarienne et l’allaitement artificiel ne sont pas des règles pour toutes les mères : suivre l’équipe de soins (OMS). Repère de session : le poste de Premier ministre était supprimé lors du CFEE 2021, puis rétabli en décembre (lois constitutionnelles n° 2019-10 et n° 2021-41, détail dans le corrigé rédigé).", False),
     "mathematiques_2019-resafad": ("mathematiques_2019-resafad-corrige.pdf", "Corrigé web RESAFAD · ressources et compétence", "Copie web retapée, non authentifiée comme corrigé officiel ; commentaires et interface non reproduits.", False),
     "langue-communication_2019-resafad": ("langue-communication_2019-resafad-corrige.pdf", "Corrigé web RESAFAD · ressources seulement", "Copie web retapée, non authentifiée comme corrigé officiel. Le corrigé du contrôle de la compétence n’a pas été retrouvé.", True),
     "decouverte-du-monde_2019-resafad": ("decouverte-du-monde_2019-resafad-corrige.pdf", "Corrigé web RESAFAD · ressources et compétence", "Copie web retapée, non authentifiée comme corrigé officiel. Précision pédagogique : le sang se charge en oxygène au niveau des poumons, puis en cède aux tissus. Il est rouge vif lorsqu’il est riche en oxygène et rouge plus foncé lorsqu’il en contient moins. Il n’est pas bleu ; une artère quitte le cœur, une veine y revient.", False),
