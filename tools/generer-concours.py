@@ -368,6 +368,24 @@ CONCOURS = {
             ("2022", "Découverte du monde", "decouverte-du-monde_2022.html", T_CFEE_RECENT),
             ("2022", "Éducation au développement durable", "developpement-durable_2022.html", T_CFEE_RECENT),
         ]),
+        ("Session 2017 – fac-similés DEXCO (AUF)", [
+            ("2017", "Mathématiques · ressources et compétence", "cfee-2017-maths-sujet-auf.pdf", "Fac-similé DEXCO, session 2017 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 2/2."),
+            ("2017", "Langue et communication · français", "cfee-2017-langue-sujet-auf.pdf", "Fac-similé DEXCO, session 2017 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 3/3 et de la compétence 2/2."),
+            ("2017", "Découverte du monde · ressources et compétence", "cfee-2017-dm-sujet-auf.pdf", "Fac-similé DEXCO, session 2017 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 1/1. Les titres du portail comportent une inversion. Pour la sécurité, les appareils à gaz ne doivent être manipulés que par un adulte compétent. Assemblage de pages originales sans modification des pixels."),
+            ("2017", "Éducation au développement durable · ressources et compétence", "cfee-2017-edd-sujet-auf.pdf", "Fac-similé DEXCO, session 2017 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 1/1. Les institutions, règles et données historiques sont à replacer en 2017. Assemblage de pages originales sans modification des pixels."),
+        ]),
+        ("Session 2016 – fac-similés DEXCO (AUF)", [
+            ("2016", "Mathématiques · ressources et compétence", "cfee-2016-maths-sujet-auf.pdf", "Fac-similé DEXCO, session 2016 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 2/2."),
+            ("2016", "Langue et communication · français (copie partielle)", "cfee-2016-langue-sujet-auf.pdf", "Fac-similé DEXCO, session 2016 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Copie AUF partielle. Contrôle des ressources complet (3/3) et compétence : énoncé p. 1/2 ; p. 2/2 non retrouvée. Le texte est reproduit tel qu’il est attribué dans le document historique."),
+            ("2016", "Découverte du monde · ressources seulement", "cfee-2016-dm-sujet-auf.pdf", "Fac-similé DEXCO, session 2016 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Copie AUF partielle. Contrôle des ressources 2/2 ; contrôle de la compétence non retrouvé. Le titre du portail AUF est erroné, le document imprimé fait foi."),
+            ("2016", "Éducation au développement durable · ressources et compétence", "cfee-2016-edd-sujet-auf.pdf", "Fac-similé DEXCO, session 2016 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 2/2. Les données de santé historiques ne remplacent pas un avis médical. Assemblage de pages originales sans modification des pixels."),
+        ]),
+        ("Session 2015 – fac-similés DEXCO (AUF)", [
+            ("2015", "Mathématiques · ressources et compétence", "cfee-2015-maths-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 2/2 ; seule la compétence porte la mention « session normale ». Le fichier AUF intitulé Français contient aussi les deux pages de ressources mathématiques. Assemblage de pages originales sans modification des pixels."),
+            ("2015", "Langue et communication · français", "cfee-2015-langue-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 4/4 et de la compétence 1 page avec énoncé et lignes de réponse. Assemblage de pages originales sans modification des pixels."),
+            ("2015", "Découverte du monde · compétence seulement", "cfee-2015-dm-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Copie AUF partielle. Contrôle de la compétence 1/1 ; contrôle des ressources non retrouvé."),
+            ("2015", "Éducation au développement durable · ressources et compétence", "cfee-2015-edd-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 1/1. Les symptômes d’un enfant ne suffisent pas à diagnostiquer une maladie : en cas de fièvre, consulter rapidement un professionnel de santé. Assemblage de pages originales sans modification des pixels."),
+        ]),
         ("Calcul", [
             ("2012", "Calcul", "calcul_2012.pdf", T_CFEE),
             ("2010", "Calcul", "calcul_2010.pdf", T_CFEE),
@@ -669,7 +687,7 @@ def statut_sujet(titre,note):
         'les dictées ne sont pas reprises', 'deux croquis et trois fractions manquent',
         'trois figures sont décrites, pas reproduites', 'résumés de texte et tests psychotechniques non repris',
         'la copie s’arrête à la page 2 sur 3', 'pages 1 et 2 sur 4',
-        'la copie s’arrête à l’exercice 2 (12 points sur 20)', 'sans l’introduction du problème 2',
+        'la copie s’arrête à l’exercice 2 (12 points sur 20)', 'sans l’introduction du problème 2', 'copie auf partielle',
     )
     if any(x in n for x in incomplet) or (titre=='Admissibilité' and 'seule la dictée est visible' in n):
         return 'Sujet partiel'
