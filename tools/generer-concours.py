@@ -420,7 +420,7 @@ CONCOURS = {
         ("Session 2015 – fac-similés DEXCO (AUF)", [
             ("2015", "Mathématiques · ressources et compétence", "cfee-2015-maths-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 2/2 ; seule la compétence porte la mention « session normale ». Le fichier AUF intitulé Français contient aussi les deux pages de ressources mathématiques. Assemblage de pages originales sans modification des pixels."),
             ("2015", "Langue et communication · français", "cfee-2015-langue-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 4/4 et de la compétence 1 page avec énoncé et lignes de réponse. Assemblage de pages originales sans modification des pixels."),
-            ("2015", "Découverte du monde · compétence seulement", "cfee-2015-dm-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Copie AUF partielle. Contrôle de la compétence 1/1 ; contrôle des ressources non retrouvé."),
+            ("2015", "Découverte du monde · compétence (PDF) et ressources adaptées", "cfee-2015-dm-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Copie AUF partielle. Contrôle de la compétence 1/1 ; fac-similé des ressources non retrouvé. Les dix exercices sont reformulés d’après le fascicule Réseau scolaire et une copie de corrigé de la session 2015, avec un corrigé rédigé non officiel séparé."),
             ("2015", "Éducation au développement durable · ressources et compétence", "cfee-2015-edd-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 1/1. Les symptômes d’un enfant ne suffisent pas à diagnostiquer une maladie : en cas de fièvre, consulter rapidement un professionnel de santé. Assemblage de pages originales sans modification des pixels."),
         ]),
         ("Sessions 2013 et 2014 – copies web et source universitaire", [
@@ -824,6 +824,8 @@ def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False, no
         corrige = f'<details class="ann-correction"><summary>{action}</summary>{lecteur}{redige}</details>'
     avis_html = f'<p class="ann-note"><strong>À retenir :</strong> {avis_sujet}</p>' if avis_sujet else ""
     complement = ''
+    if cle == 'cfee-2015-dm-sujet-auf':
+        complement = '<div class="ann-reader" data-kind="html" data-auto><a href="sujets/cfee-2015-dm-ressources-adapte.html">Sujet adapté · ressources (complément)</a><div class="ann-render"></div></div>'
     if cle == 'cfee-2016-dm-sujet-auf':
         complement = '<div class="ann-reader" data-kind="html" data-auto><a href="sujets/cfee-2016-dm-competence-adapte.html">Sujet adapté · compétence (complément)</a><div class="ann-render"></div></div>'
     return (f'<details class="ann-card"><summary><b>{annee}</b>{sujet}{ok}<small class="ann-meta">{titre}</small></summary>'
