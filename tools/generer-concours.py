@@ -427,6 +427,8 @@ CONCOURS = {
             ("2014", "Mathématiques · ressources seulement", "mathematiques_2014.html", T_CFEE_1314 + " Contrôle de la compétence non retrouvé."),
             ("2013", "Mathématiques · ressources et compétence", "mathematiques_2013.html", T_CFEE_1314 + " Contrôle des ressources (40 points) et de la compétence (60 points)."),
             ("2013", "Langue et communication · français", "langue-communication_2013.html", "Sujet adapté, source universitaire vérifiée : session 2013 imprimée, trois pages CR (pied DEXCO 1/3 à 3/3) et feuille CC (60 points). Le texte d’auteur est résumé au minimum et les questions sont reformulées. Photographies originales consultables dans la thèse de Sakho (2017), annexe I, pp. 233–236 ; non republiées ici."),
+            ("2013", "Découverte du monde", "decouverte-du-monde_2013.html", "Sujet partiel, source web recoupée : version reformulée de la compilation CFEE 2013 et de la copie RESAFAD datée du 5 juillet 2013 pour la compétence ; corrigé IEF Sangalcam utilisé comme recoupement, en-tête DEXCO non vérifié. Ressources : choix des exercices 3, 4 et 7 non retrouvés ; compétence consultable. Aucun fac-similé hébergé."),
+            ("2013", "Éducation au développement durable", "developpement-durable_2013.html", "Sujet adapté, source web recoupée : questions reformulées à partir de la compilation CFEE 2013, contrôlées avec les copies RESAFAD et IEF Sangalcam. Ressources et compétence ; en-tête DEXCO non vérifié, aucun fac-similé hébergé."),
         ]),
         ("Calcul", [
             ("2012", "Calcul", "calcul_2012.pdf", T_CFEE),
@@ -718,6 +720,10 @@ corriges = runpy.run_path(str(BASE.parent / "tools/corriges_concours.py"))["gene
 
 def statut_sujet(titre,note):
     n=note.casefold()
+    if n.startswith('sujet partiel, source web recoupée :'):
+        return 'Sujet partiel'
+    if n.startswith('sujet adapté, source web recoupée :'):
+        return 'Sujet adapté'
     if n.startswith('copie web du sujet, pied et code à retrouver.'):
         return 'Copie web · pied à retrouver'
     if n.startswith('énoncé reconstitué partiel d’après le guide officiel de correction dexco 2026'):
