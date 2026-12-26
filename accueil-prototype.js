@@ -118,6 +118,7 @@
     matiere.disabled = !s;
     var mats = s ? s.matieres.map(function (m) { return { id: m.u, label: m.label }; }) : [];
     fillSelect(matiere, mats, "Matière");
+    if (currentNiveau() && currentNiveau().id === "cfee" && mats.length === 1) matiere.value = mats[0].id;
     updateGo();
   }
 
@@ -129,7 +130,7 @@
     if (!data || !randomNiveau) return;
     var n = currentNiveau();
     if (!n) return;
-    /* Le tirage ne propose que Troisième, Terminale et Concours : les autres classes de « Je suis en… » ne le modifient pas. */
+    /* Le tirage propose le CM2–CFEE, Troisième, Terminale et Concours : les autres classes de « Je suis en… » ne le modifient pas. */
     if (!Array.prototype.some.call(randomNiveau.options, function (o) { return o.value === n.id; })) return;
     randomNiveau.value = n.id;
     setSeriesControl(randomSerie, n, serie.value);
@@ -159,6 +160,7 @@
     var s = n.series.find(function (item) { return item.id === randomSerie.value; });
     if (s && s.u) return s.u;
     if (n.series.length === 1 && n.series[0].u) return n.series[0].u;
+    if (n.id === "cfee") return "college/cfee/";
     if (n.id === "bfem") return "college/bfem/";
     if (n.id === "seconde") return "lycee/seconde/";
     if (n.id === "premiere") return "lycee/premiere/";
@@ -231,8 +233,8 @@
     data = d;
     fillSelect(niveau, d.niveaux.map(function (n) { return { id: n.id, label: n.label }; }), "Je suis en…");
     niveau.disabled = false;
-    /* Sujet au hasard : seulement Troisième (BFEM), Terminale et Concours (demande d'Ousmane, 26/12/2026). « Je suis en… » garde toutes les classes. */
-    var tirageIds = ["bfem", "terminale", "concours"];
+    /* Sujet au hasard : CM2 (CFEE), Troisième (BFEM), Terminale et Concours (demande d'Ousmane, 26/12/2026). « Je suis en… » garde toutes les classes. */
+    var tirageIds = ["cfee", "bfem", "terminale", "concours"];
     fillSelect(randomNiveau, d.niveaux.filter(function (n) { return tirageIds.indexOf(n.id) !== -1; }).map(function (n) { return { id: n.id, label: n.label }; }), "Classe");
     randomNiveau.disabled = false;
     setSeriesControl(serie, null, "");
@@ -493,12 +495,16 @@
 
     var concours = statsEmpty();
     var concIndex = statsParseDoc(await statsFetch("concours/"));
-    var concPages = statsLinksFrom(concIndex, "concours/");
+    var concPages = statsLinksFrom(concIndex, "concours/").filter(function (p) { return !/(^|\/)cfee(\/|$)/i.test(p); });
     var concHtml = await Promise.all(concPages.map(statsFetch));
     var cfee = statsEmpty();
+    var cfeeDoc = statsParseDoc(await statsFetch("college/cfee/"));
+    Array.prototype.forEach.call(cfeeDoc.querySelectorAll("details.ann-card"), function (card) {
+      statsAdd(cfee, statsIsSubject(card), statsHasCorrection(card));
+    });
     concPages.forEach(function (path, idx) {
       var doc = statsParseDoc(concHtml[idx]);
-      var bucket = /(^|\/)cfee(\/|$)/i.test(path) ? cfee : concours;
+      var bucket = concours;
       Array.prototype.forEach.call(doc.querySelectorAll("details"), function (card) {
         if (!/\bann-card\b/.test(card.className || "")) return;
         statsAdd(bucket, statsIsSubject(card), statsHasCorrection(card));

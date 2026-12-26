@@ -12,6 +12,7 @@ from urllib.parse import urlsplit, unquote
 
 VOID = set("area base br col embed hr img input link meta param source track wbr".split())
 ALIASES = {
+    "cfee": "cm2 cfee entrée en sixième 6e certificat de fin d’études élémentaires primaire collège",
     "sixieme": "sixième 6e 6eme collège",
     "cinquieme": "cinquième 5e 5eme collège",
     "quatrieme": "quatrième 4e 4eme collège",
@@ -120,7 +121,7 @@ def indexer_portail(root, existing, exists=None):
     p=root/"accueil-parcours.json"
     if not p.is_file():return []
     data=json.loads(p.read_text(encoding="utf-8"))
-    add("Collège — Tous les niveaux","college/","collège sixième cinquième quatrième troisième bfem 6e 5e 4e 3e","Niveau")
+    add("Collège — Tous les niveaux","college/","collège cm2 cfee entrée en sixième sixième cinquième quatrième troisième bfem 6e 5e 4e 3e","Niveau")
     add("Lycée — Tous les niveaux","lycee/","lycée seconde première terminale bac","Niveau")
     for n in data.get("niveaux",[]):
         nid=n["id"]
@@ -128,6 +129,7 @@ def indexer_portail(root, existing, exists=None):
         aliases=ALIASES.get(nid,nid)
         for s in n.get("series",[]):
             level=s["label"]
+            if nid=="cfee":level="CM2 – CFEE – Entrée en 6e"
             if nid=="bfem":level="Troisième – BFEM"
             if nid=="concours":level="Concours"
             terms=f"{aliases} {level}"
