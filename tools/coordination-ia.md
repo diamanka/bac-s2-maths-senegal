@@ -3271,3 +3271,7 @@ Deux sujets ajoutés avec corrigé : maths 2013 (ressources et compétence) et m
 
 ### 2026-12-26 — Dot — CFEE 2013 : découverte du monde et développement durable
 - Compilation retapée ESSAI-2013 (Scribd 915615095), corroborée par copie RESAFAD DM compétence du 5 juillet 2013 (710930484), EDD ressources (959576048), et document IEF Sangalcam (921560856). Pas d’en-tête DEXCO vérifié, ni PDF réhébergé. DM ressources 3/4/7 choix absents (8 pts), mention Sujet partiel/Corrigé d’extrait ; compétence 16 pts recoupée. EDD 24+16 pts, deux parties reformulées, Sujet adapté ; corrections originales, sources historiques et loi 2013-10 (communalisation 2014). Éducation artistique : modèle bouquet absent, non ajouté. La copie ESVS 965739857 est un sujet divergent, non ajouté. Aucun PDF ni ancienne carte modifié ; 140 cartes/118 accès aux corrigés attendus, 138 cartes anciennes strictement conservées. Générateur exécuté en mémoire (E/S simulées, vraies fonctions) ; cache v1023.
+
+
+### 2026-12-26 — Dot — Accès de contrôle direct aux catalogues CFEE
+L'outil de QA mobile offre quatre options supplémentaires (annales, LC, DM, EDD) pour charger avec son paramètre de mesure neuf, au lieu de réutiliser une navigation iframe mise en cache. Aucun changement de catalogue, de document, de contenu pédagogique ou d'autres options ; cache v1024.
