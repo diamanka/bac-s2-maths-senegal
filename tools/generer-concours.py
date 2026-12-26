@@ -368,6 +368,20 @@ CONCOURS = {
             ("2022", "Découverte du monde", "decouverte-du-monde_2022.html", T_CFEE_RECENT),
             ("2022", "Éducation au développement durable", "developpement-durable_2022.html", T_CFEE_RECENT),
         ]),
+        ("Session 2019 – copies web RESAFAD", [
+            ("2019", "Mathématiques", "mathematiques_2019-resafad.pdf", "Extrait d’une copie web retapée par le RESAFAD Sénégal (portail CM2 Examen, MEN ; Yaye Sadio). Commentaires et interface non reproduits. Ce n’est pas un fac-similé DEXCO. Texte, figures et tableaux de l’énoncé conservés. Contrôle des ressources et de la compétence."),
+            ("2019", "Langue et communication · français", "langue-communication_2019-resafad.pdf", "Extrait d’une copie web retapée par le RESAFAD Sénégal (portail CM2 Examen, MEN ; Yaye Sadio). Commentaires et interface non reproduits. Ce n’est pas un fac-similé DEXCO. Texte, figures et tableaux de l’énoncé conservés. Contrôle des ressources et de la compétence."),
+            ("2019", "Découverte du monde", "decouverte-du-monde_2019-resafad.pdf", "Extrait d’une copie web retapée par le RESAFAD Sénégal (portail CM2 Examen, MEN ; Yaye Sadio). Commentaires et interface non reproduits. Ce n’est pas un fac-similé DEXCO. Texte, figures et tableaux de l’énoncé conservés. Contrôle des ressources et de la compétence."),
+            ("2019", "Éducation au développement durable", "developpement-durable_2019-resafad.pdf", "Extrait d’une copie web retapée par le RESAFAD Sénégal (portail CM2 Examen, MEN ; Yaye Sadio). Commentaires et interface non reproduits. Ce n’est pas un fac-similé DEXCO. Texte, figures et tableaux de l’énoncé conservés. Contrôle des ressources et de la compétence."),
+            ("2019", "Éducation artistique", "education-artistique_2019-resafad.pdf", "Extrait d’une copie web retapée par le RESAFAD Sénégal (portail CM2 Examen, MEN ; Yaye Sadio). Commentaires et interface non reproduits. Ce n’est pas un fac-similé DEXCO. Texte, figures et tableaux de l’énoncé conservés. Contrôle de la compétence."),
+        ]),
+        ("Session 2018 – copies web RESAFAD", [
+            ("2018", "Mathématiques", "mathematiques_2018-resafad.pdf", "Extrait d’une copie web retapée par le RESAFAD Sénégal (portail CM2 Examen, MEN ; Yaye Sadio). Commentaires et interface non reproduits. Ce n’est pas un fac-similé DEXCO. Texte, figures et tableaux de l’énoncé conservés. Contrôle des ressources et de la compétence."),
+            ("2018", "Langue et communication · français", "langue-communication_2018-resafad.pdf", "Extrait d’une copie web retapée par le RESAFAD Sénégal (portail CM2 Examen, MEN ; Yaye Sadio). Commentaires et interface non reproduits. Ce n’est pas un fac-similé DEXCO. Texte, figures et tableaux de l’énoncé conservés. Contrôle des ressources et de la compétence."),
+            ("2018", "Découverte du monde", "decouverte-du-monde_2018-resafad.pdf", "Extrait d’une copie web retapée par le RESAFAD Sénégal (portail CM2 Examen, MEN ; Yaye Sadio). Commentaires et interface non reproduits. Ce n’est pas un fac-similé DEXCO. Texte, figures et tableaux de l’énoncé conservés. Contrôle des ressources et de la compétence."),
+            ("2018", "Éducation au développement durable", "developpement-durable_2018-resafad.pdf", "Extrait d’une copie web retapée par le RESAFAD Sénégal (portail CM2 Examen, MEN ; Yaye Sadio). Commentaires et interface non reproduits. Ce n’est pas un fac-similé DEXCO. Texte, figures et tableaux de l’énoncé conservés. Contrôle des ressources et de la compétence."),
+            ("2018", "Éducation artistique", "education-artistique_2018-resafad.pdf", "Extrait d’une copie web retapée par le RESAFAD Sénégal (portail CM2 Examen, MEN ; Yaye Sadio). Commentaires et interface non reproduits. Ce n’est pas un fac-similé DEXCO. Texte, figures et tableaux de l’énoncé conservés. Contrôle de la compétence."),
+        ]),
         ("Session 2017 – fac-similés DEXCO (AUF)", [
             ("2017", "Mathématiques · ressources et compétence", "cfee-2017-maths-sujet-auf.pdf", "Fac-similé DEXCO, session 2017 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 2/2."),
             ("2017", "Langue et communication · français", "cfee-2017-langue-sujet-auf.pdf", "Fac-similé DEXCO, session 2017 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 3/3 et de la compétence 2/2."),
@@ -715,7 +729,19 @@ CFEE_GUIDES_2026 = [
     ("Arabe · option", "guide-arabe_2026.pdf"),
 ]
 
-def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False, notice=""):
+CFEE_CORRIGES_WEB = {
+    "mathematiques_2019-resafad": ("mathematiques_2019-resafad-corrige.pdf", "Corrigé web RESAFAD · ressources et compétence", "Copie web retapée, non authentifiée comme corrigé officiel ; commentaires et interface non reproduits.", False),
+    "langue-communication_2019-resafad": ("langue-communication_2019-resafad-corrige.pdf", "Corrigé web RESAFAD · ressources seulement", "Copie web retapée, non authentifiée comme corrigé officiel. Le corrigé du contrôle de la compétence n’a pas été retrouvé.", True),
+    "decouverte-du-monde_2019-resafad": ("decouverte-du-monde_2019-resafad-corrige.pdf", "Corrigé web RESAFAD · ressources et compétence", "Copie web retapée, non authentifiée comme corrigé officiel. Précision pédagogique : le sang se charge en oxygène au niveau des poumons, puis en cède aux tissus. Il est rouge vif lorsqu’il est riche en oxygène et rouge plus foncé lorsqu’il en contient moins. Il n’est pas bleu ; une artère quitte le cœur, une veine y revient.", False),
+    "developpement-durable_2019-resafad": ("developpement-durable_2019-resafad-corrige.pdf", "Corrigé web RESAFAD · ressources et compétence", "Extrait du corrigé web RESAFAD (non authentifié comme corrigé officiel). Consignes historiques : ne pas appliquer un dosage universel de javel et ne pas brûler ni enfouir seul des déchets ; utiliser les services de collecte, de tri et les consignes sanitaires locales (OMS).", False),
+}
+CFEE_AVIS_SUJETS = {
+    "developpement-durable_2018-resafad": "Repère sanitaire actuel (OMS) : le VIH est le virus qui se transmet, pas le sida en tant que tel, et il ne se transmet pas lors d’une salutation. Le paludisme vient des piqûres de moustiques infectés, pas du soleil. Pour l’eau potable, ne pas improviser de traitement chimique : demander à un adulte de suivre les consignes sanitaires locales et celles du produit adapté.",
+    "developpement-durable_2019-resafad": "Repère sanitaire : cette épreuve historique conserve une recette de javellisation. Ne pas l’appliquer comme un dosage universel ; elle dépend notamment du produit et de la qualité de l’eau. Demander à un adulte de suivre les consignes des autorités sanitaires locales et du fabricant. Les symptômes cités ne suffisent pas à diagnostiquer une tuberculose : consulter un agent de santé si nécessaire (OMS).",
+}
+CFEE_REFERENCE_2021 = "<h2>Session 2021 – correction de référence (source web)</h2><p class=\"ann-note\">Copie web de correction portant le pied DEXCO, session 2021 imprimée ; trois pages, diffusion officielle non vérifiée. Le sujet original n’est pas disponible ici. Le barème est de 24 + 16 = 40 points malgré le titre 60. Repère sanitaire (OMS) : la prévention de la transmission du VIH de la mère à l’enfant repose sur le suivi médical et le traitement antirétroviral. La césarienne et le choix d’allaitement ne sont pas des décisions universelles : demander conseil à l’équipe de soins, suivre les recommandations sanitaires nationales.</p><div class=\"cards\"><a class=\"card\" href=\"corriges/edd_2021-reference-dexco.pdf\"><b>Éducation au développement durable</b><small>Correction seule · copie web, pied DEXCO · sujet non retrouvé</small></a></div>"
+
+def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False, notice="", corrige_web=None, avis_sujet=""):
     cle = fichier.rsplit(".", 1)[0]
     statut = statut_sujet(titre, note)
     sujet = '<small class="ann-ok">Sujet</small>' if statut == 'Sujet' else f'<small class="ann-limited"><strong>{statut}</strong></small>'
@@ -739,8 +765,15 @@ def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False, no
             lecteur = f'<p class="ann-note"><strong>À retenir :</strong> {notice}</p>' + lecteur
         redige = (f'<div class="ann-reader" data-kind="html" data-auto><a href="corriges/{cle}.html">{libelle}</a><div class="ann-render"></div></div>') if cle in faits else ""
         corrige = f'<details class="ann-correction"><summary>{action}</summary>{lecteur}{redige}</details>'
+    elif corrige_web:
+        nom_web, libelle_web, note_web, partiel_web = corrige_web
+        ok = '<small class="ann-limited"><strong>Corrigé web · CR seul</strong></small>' if partiel_web else '<small class="ann-ok">Corrigé web</small>'
+        lecteur = f'<p class="ann-note"><strong>À retenir :</strong> {note_web}</p><div class="ann-reader" data-kind="pdf" data-auto><a href="corriges/{nom_web}">{libelle_web}</a><div class="ann-render"></div></div>'
+        redige = (f'<div class="ann-reader" data-kind="html" data-auto><a href="corriges/{cle}.html">{libelle}</a><div class="ann-render"></div></div>') if cle in faits else ""
+        corrige = f'<details class="ann-correction"><summary>{action}</summary>{lecteur}{redige}</details>'
+    avis_html = f'<p class="ann-note"><strong>À retenir :</strong> {avis_sujet}</p>' if avis_sujet else ""
     return (f'<details class="ann-card"><summary><b>{annee}</b>{sujet}{ok}<small class="ann-meta">{titre}</small></summary>'
-            f'<div class="ann-docs"><div class="ann-reader" data-kind="{"html" if fichier.endswith(".html") else "pdf"}" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
+            f'<div class="ann-docs">{avis_html}<div class="ann-reader" data-kind="{"html" if fichier.endswith(".html") else "pdf"}" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
             f'{corrige}<p class="ann-note">{note}</p></div></details>')
 
 
@@ -769,8 +802,14 @@ for slug, (nom, sous, groupes, avis) in CONCOURS.items():
         corps += (f'<h2>{titre}</h2><div class="ann-ui ann-catalogue"><section class="ch ann-section"><div class="ann-grid">'
                   + "".join(carte(*s, faits, plans=(slug == "ena"),
                       officiel=(CFEE_CORRIGES_ALIAS.get(s[2].rsplit(".", 1)[0]) if slug == "cfee" and s[2].rsplit(".", 1)[0] in CFEE_CORRIGES_ALIAS else (BASE / slug / "corriges" / (s[2].rsplit(".", 1)[0] + ".pdf")).exists()),
-                      notice=CFEE_NOTICES.get(s[2].rsplit(".", 1)[0], "") if slug == "cfee" else "") for s in sujets) + '</div></section></div>')
+                      notice=CFEE_NOTICES.get(s[2].rsplit(".", 1)[0], "") if slug == "cfee" else "",
+                      corrige_web=CFEE_CORRIGES_WEB.get(s[2].rsplit(".", 1)[0]) if slug == "cfee" else None,
+                      avis_sujet=CFEE_AVIS_SUJETS.get(s[2].rsplit(".", 1)[0], "") if slug == "cfee" else "") for s in sujets) + '</div></section></div>')
     if slug == "cfee":
+        for fichier_web, _, _, _ in CFEE_CORRIGES_WEB.values():
+            assert (BASE / slug / "corriges" / fichier_web).is_file(), fichier_web
+        assert (BASE / slug / "corriges" / "edd_2021-reference-dexco.pdf").is_file()
+        corps += CFEE_REFERENCE_2021
         for nom_guide in CFEE_CORRIGES_ALIAS.values():
             assert (BASE / slug / "corriges" / nom_guide).is_file(), nom_guide
         corps += '<h2>Session 2026 – guides officiels de correction</h2><p class="ann-note">Extraits du guide DEXCO 2026, copies web vérifiées. Les sujets originaux de cette session restent à retrouver ; ces guides sont des références, et ne sont pas comptés comme sujets.</p><div class="cards">'
