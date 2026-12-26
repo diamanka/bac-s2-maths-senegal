@@ -173,3 +173,6 @@ expand("methodologie-question-analyse","Approfondissement : argumenter et appré
 
 from .premiere_eco_pc_visuels import economie as visuels_economie
 visuels_economie(ECO_L2)
+
+from .premiere_economie_dossiers_sn import enrich as enrich_dossiers_sn
+enrich_dossiers_sn(ECO_L2)
