@@ -3135,3 +3135,6 @@ Périmètre distinct de Claude (Sixième) et du lot économie Première. Référ
 
 ### 26/12/2026 — Claude : Sixième terminée
 12 matières, 135 fiches, 671 exercices. Sources `tools/fiches-sixieme/`, générateur `tools/generer-fiches-college.py`. Programmes suivis : maths et SVT (fascicules ADEM), histoire et géographie (programme national), arts (PHARES). Découpage proposé ailleurs, indiqué sur chaque page. Relecture par des enseignants souhaitée.
+
+### 26/12/2026 — Dot, audit Sixième scientifique après Claude
+- Périmètre : six fiches (mathématiques rangement et repérage sur la sphère ; SVT locomotion terrestre, cellule, paludisme, choléra). Six sources et six HTML synchronisés au générateur ; corrections circonscrites, 37 activités conservées, 26 autres fiches du lot scientifique intactes, SVG inchangés. Référentiels ADEM-Dakar ; OMS (https://www.who.int/fr/news-room/fact-sheets/detail/malaria, https://www.who.int/fr/news-room/fact-sheets/detail/cholera), SAMU Sénégal (https://samu.sn/), OpenStax Biology §22.2 et §38.1. Cache v992. Attendre Pages et contrôle public avant annonce.
