@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les triangles – Fiche leçon Cinquième · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔺</div><h1>Les triangles</h1><p>Fiche leçon · Cinquième · Mathématiques · Chapitre 10 · 7 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/cinquieme/mathematiques/#fiches">← Mathématiques, Cinquième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li><b>Somme des angles</b> : \(180^\circ\).</li>
+<li><b>Inégalité triangulaire</b> : le plus grand côté est plus <b>petit</b> que la somme des deux autres.</li>
+<li><b>Aire</b> : \(A=\dfrac{b\times h}{2}\).</li>
+<li><b>Médiatrices</b> : concourantes au centre du cercle <b>circonscrit</b> ; <b>bissectrices</b> : au centre du cercle <b>inscrit</b> ; <b>médianes</b> : au <b>centre de gravité</b> ; <b>hauteurs</b> : à l'<b>orthocentre</b>.</li>
+<li><b>Isocèle</b> : deux côtés égaux, deux angles à la base égaux ; <b>équilatéral</b> : trois angles de \(60^\circ\) ; <b>rectangle</b> : un angle droit.</li>
+</ul>
+</section>
+<section class="box"><h2>Les droites remarquables</h2>
+<div class="tbl"><table>
+<tr><th>Droite</th><th>Définition</th></tr>
+<tr><td>médiatrice</td><td>perpendiculaire à un côté en son <b>milieu</b></td></tr>
+<tr><td>hauteur</td><td>passe par un sommet, <b>perpendiculaire</b> au côté opposé</td></tr>
+<tr><td>médiane</td><td>passe par un sommet et le <b>milieu</b> du côté opposé</td></tr>
+<tr><td>bissectrice</td><td>partage un <b>angle</b> en deux</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>1. Hauteur, médiane, bissectrice</h2>
+<div class="fig"><svg viewBox="0 0 420 230" role="img" aria-label="Triangle avec hauteur, bissectrice et médiane issues de A" font-family="system-ui,sans-serif" font-size="14"><path d="M40 180H380L140 30Z" fill="#1b5fc4" fill-opacity=".12" stroke="currentColor" stroke-width="2.4"/><path d="M140 30V180M140 168H152V180" fill="none" stroke="#c0392b" stroke-width="2.4"/><path d="M140 30L172 180" stroke="#1e8449" stroke-width="2.4"/><path d="M140 30L210 180" stroke="#7d3c98" stroke-width="2.4"/><g fill="currentColor" font-weight="700"><text x="134" y="22">A</text><text x="22" y="194">B</text><text x="386" y="194">C</text><text x="130" y="198" fill="#c0392b">H</text><text x="166" y="198" fill="#1e8449">D</text><text x="205" y="198" fill="#7d3c98">M</text></g><g font-weight="700"><text x="30" y="222" fill="#c0392b">[AH] hauteur</text><text x="140" y="222" fill="#1e8449">[AD] bissectrice</text><text x="272" y="222" fill="#7d3c98">[AM] médiane</text></g></svg>
+<p class="cap">Dans un triangle isocèle en A, ces trois droites sont confondues avec la médiatrice de [BC].</p></div>
+</section>
+<section class="box"><h2>2. Construire un triangle</h2>
+<div class="tbl"><table>
+<tr><th>On connaît</th><th>Construction</th></tr>
+<tr><td>3 côtés</td><td>compas : deux arcs</td></tr>
+<tr><td>2 côtés et l'angle entre eux</td><td>rapporteur, puis longueurs</td></tr>
+<tr><td>1 côté et ses 2 angles</td><td>deux demi-droites</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>3. Calculer</h2>
+</section>
+<section class="box ex"><h2>Exemples résolus</h2>
+<p>\(\widehat A=48^\circ\), \(\widehat B=67^\circ\) : \(\widehat C=180-115=\mathbf{65^\circ}\). Isocèle en \(A\) avec \(\widehat A=40^\circ\) : \(\widehat B=\widehat C=\dfrac{180-40}2=\mathbf{70^\circ}\). Base 9 cm, hauteur 6 cm : \(A=\mathbf{27}\) cm².</p>
+</section>
+<section class="box"><h2>4. Le cercle circonscrit</h2>
+<p>Il passe par les <b>trois sommets</b> : tracer deux médiatrices ; leur intersection \(O\) vérifie \(OA=OB=OC\).</p>
+<p>Dans un triangle <b>rectangle</b>, les deux angles aigus sont <b>complémentaires</b> et \(A=\dfrac{\text{produit des côtés de l'angle droit}}2\).</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>La hauteur peut être <b>à l'extérieur</b> d'un triangle obtus.</li>
+<li>Oublier de diviser par 2 dans l'aire.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Peut-on construire un triangle de côtés : a) 4, 5, 8 cm ; b) 3, 4, 9 cm ; c) 2, 5, 7 cm ?</p>
+<details><summary>Voir le corrigé</summary><p>a) Oui (\(8&lt;9\)). b) Non (\(9&gt;7\)). c) Non : points <b>alignés</b> (\(7=7\)).</p></details>
+<h3>Exercice 2</h3><p>Calculer l'angle manquant : a) \(35^\circ\) et \(90^\circ\) ; b) isocèle, angle à la base \(52^\circ\).</p>
+<details><summary>Voir le corrigé</summary><p>a) \(55^\circ\) ; b) angle au sommet : \(180-104=\mathbf{76^\circ}\).</p></details>
+<h3>Exercice 3</h3><p>Aire d'un triangle rectangle dont les côtés de l'angle droit mesurent 6 et 11 cm ?</p>
+<details><summary>Voir le corrigé</summary><p><b>33 cm²</b>.</p></details>
+<h3>Exercice 4</h3><p>Le triangle \(ABC\) a \(\widehat A=60^\circ\) et \(\widehat B=60^\circ\). Nature ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\widehat C=60^\circ\) : <b>équilatéral</b>.</p></details>
+<h3>Exercice 5</h3><p>Trois villages A, B, C veulent un puits à égale distance. Où le placer ?</p>
+<details><summary>Voir le corrigé</summary><p>Au centre du cercle <b>circonscrit</b> : intersection des médiatrices.</p></details>
+<h3>Exercice 6</h3><p>L'aire d'un triangle est 42 cm² et sa base 12 cm. Hauteur ?</p>
+<details><summary>Voir le corrigé</summary><p>\(h=\dfrac{2\times42}{12}=\mathbf7\) cm.</p></details>
+<h3>Exercice 7</h3><p>Dans \(ABC\), \(\widehat B=2\widehat A\) et \(\widehat C=3\widehat A\). Calculer les angles et la nature du triangle.</p>
+<details><summary>Voir le corrigé</summary><p>\(6\widehat A=180\) : \(30^\circ\), \(60^\circ\), \(90^\circ\) : <b>rectangle en C</b>.</p></details>
+</section>
+<div><a class="back" href="parallelogramme.html">← Le parallélogramme</a> <a class="back" href="trapeze.html">Le trapèze →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres du fascicule de mathématiques de 5e (projet ADEM-Dakar, ministère de l’Éducation nationale). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

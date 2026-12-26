@@ -1,0 +1,45 @@
+# Les triangles | 🔺
+= À retenir
+- **Somme des angles** : $180^\circ$.
+- **Inégalité triangulaire** : le plus grand côté est plus **petit** que la somme des deux autres.
+- **Aire** : $A=\dfrac{b\times h}{2}$.
+- **Médiatrices** : concourantes au centre du cercle **circonscrit** ; **bissectrices** : au centre du cercle **inscrit** ; **médianes** : au **centre de gravité** ; **hauteurs** : à l'**orthocentre**.
+- **Isocèle** : deux côtés égaux, deux angles à la base égaux ; **équilatéral** : trois angles de $60^\circ$ ; **rectangle** : un angle droit.
+= Les droites remarquables
+|Droite|Définition|
+|médiatrice|perpendiculaire à un côté en son **milieu**|
+|hauteur|passe par un sommet, **perpendiculaire** au côté opposé|
+|médiane|passe par un sommet et le **milieu** du côté opposé|
+|bissectrice|partage un **angle** en deux|
+= 1. Hauteur, médiane, bissectrice
+svg:<svg viewBox="0 0 420 230" role="img" aria-label="Triangle avec hauteur, bissectrice et médiane issues de A" font-family="system-ui,sans-serif" font-size="14"><path d="M40 180H380L140 30Z" fill="#1b5fc4" fill-opacity=".12" stroke="currentColor" stroke-width="2.4"/><path d="M140 30V180M140 168H152V180" fill="none" stroke="#c0392b" stroke-width="2.4"/><path d="M140 30L172 180" stroke="#1e8449" stroke-width="2.4"/><path d="M140 30L210 180" stroke="#7d3c98" stroke-width="2.4"/><g fill="currentColor" font-weight="700"><text x="134" y="22">A</text><text x="22" y="194">B</text><text x="386" y="194">C</text><text x="130" y="198" fill="#c0392b">H</text><text x="166" y="198" fill="#1e8449">D</text><text x="205" y="198" fill="#7d3c98">M</text></g><g font-weight="700"><text x="30" y="222" fill="#c0392b">[AH] hauteur</text><text x="140" y="222" fill="#1e8449">[AD] bissectrice</text><text x="272" y="222" fill="#7d3c98">[AM] médiane</text></g></svg>
+cap:Dans un triangle isocèle en A, ces trois droites sont confondues avec la médiatrice de [BC].
+= 2. Construire un triangle
+|On connaît|Construction|
+|3 côtés|compas : deux arcs|
+|2 côtés et l'angle entre eux|rapporteur, puis longueurs|
+|1 côté et ses 2 angles|deux demi-droites|
+= 3. Calculer
+=ex Exemples résolus
+$\widehat A=48^\circ$, $\widehat B=67^\circ$ : $\widehat C=180-115=\mathbf{65^\circ}$. Isocèle en $A$ avec $\widehat A=40^\circ$ : $\widehat B=\widehat C=\dfrac{180-40}2=\mathbf{70^\circ}$. Base 9 cm, hauteur 6 cm : $A=\mathbf{27}$ cm².
+= 4. Le cercle circonscrit
+Il passe par les **trois sommets** : tracer deux médiatrices ; leur intersection $O$ vérifie $OA=OB=OC$.
+Dans un triangle **rectangle**, les deux angles aigus sont **complémentaires** et $A=\dfrac{\text{produit des côtés de l'angle droit}}2$.
+=piege Pièges à éviter
+- La hauteur peut être **à l'extérieur** d'un triangle obtus.
+- Oublier de diviser par 2 dans l'aire.
+=exo Exercices corrigés
+E Peut-on construire un triangle de côtés : a) 4, 5, 8 cm ; b) 3, 4, 9 cm ; c) 2, 5, 7 cm ?
+C a) Oui ($8<9$). b) Non ($9>7$). c) Non : points **alignés** ($7=7$).
+E Calculer l'angle manquant : a) $35^\circ$ et $90^\circ$ ; b) isocèle, angle à la base $52^\circ$.
+C a) $55^\circ$ ; b) angle au sommet : $180-104=\mathbf{76^\circ}$.
+E Aire d'un triangle rectangle dont les côtés de l'angle droit mesurent 6 et 11 cm ?
+C **33 cm²**.
+E Le triangle $ABC$ a $\widehat A=60^\circ$ et $\widehat B=60^\circ$. Nature ?
+C $\widehat C=60^\circ$ : **équilatéral**.
+E Trois villages A, B, C veulent un puits à égale distance. Où le placer ?
+C Au centre du cercle **circonscrit** : intersection des médiatrices.
+E L'aire d'un triangle est 42 cm² et sa base 12 cm. Hauteur ?
+C $h=\dfrac{2\times42}{12}=\mathbf7$ cm.
+E Dans $ABC$, $\widehat B=2\widehat A$ et $\widehat C=3\widehat A$. Calculer les angles et la nature du triangle.
+C $6\widehat A=180$ : $30^\circ$, $60^\circ$, $90^\circ$ : **rectangle en C**.

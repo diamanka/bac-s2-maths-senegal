@@ -1,0 +1,40 @@
+# Le parallélogramme | ▱
+= À retenir
+- **Définition** : quadrilatère dont les côtés opposés sont **parallèles** deux à deux.
+- **Propriétés** : côtés opposés de même longueur ; diagonales de même **milieu** ; angles opposés égaux ; angles consécutifs supplémentaires.
+- Le point d'intersection des diagonales est son **centre de symétrie**.
+- **Aire** : $A=b\times h$ (base × hauteur).
+- **Périmètre** : $P=2\times(a+b)$.
+= La figure
+svg:<svg viewBox="0 0 420 210" role="img" aria-label="Parallélogramme ABCD, diagonales et hauteur" font-family="system-ui,sans-serif" font-size="15"><path d="M50 160H290L370 40H130Z" fill="#1b5fc4" fill-opacity=".18" stroke="currentColor" stroke-width="2.4"/><g stroke="#7a8496" stroke-width="1.8" stroke-dasharray="6 4"><path d="M50 160L370 40M290 160L130 40"/></g><path d="M130 40V160M130 148H142V160" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="210" cy="100" r="4" fill="currentColor"/><g fill="currentColor" font-weight="700"><text x="32" y="172">A</text><text x="294" y="176">B</text><text x="376" y="38">C</text><text x="116" y="34">D</text><text x="204" y="90">O</text><text x="112" y="124" fill="#c0392b">h</text><text x="200" y="182" fill="#1b5fc4">b</text></g></svg>
+cap:AB = DC, AD = BC, OA = OC, OB = OD. La hauteur h est perpendiculaire à la base b.
+= 1. Reconnaître un parallélogramme
+|Si un quadrilatère (non croisé) a…|alors c'est un parallélogramme|
+|ses côtés opposés parallèles|✔|
+|ses diagonales de même milieu|✔|
+|ses côtés opposés de même longueur|✔|
+|deux côtés opposés parallèles **et** de même longueur|✔|
+= 2. Construire
+=meth Trois sommets A, B, C connus : trouver D
+**Compas** : arc de centre $A$, rayon $BC$ ; arc de centre $C$, rayon $AB$ ; leur intersection est $D$. **Milieu** : $O$ milieu de $[AC]$, puis $D$ symétrique de $B$ par rapport à $O$.
+= 3. Calculer
+=ex Exemple résolu
+$ABCD$ : $AB=8$ cm, $BC=5$ cm, hauteur relative à $[AB]$ : 4 cm, $\widehat A=53^\circ$. $P=2(8+5)=26$ cm ; $A=8\times4=32$ cm² ; $\widehat C=53^\circ$ ; $\widehat B=\widehat D=127^\circ$.
+=piege Pièges à éviter
+- L'aire n'est pas le produit des deux **côtés** : il faut la hauteur.
+- Écrire les sommets dans le désordre : $ABCD$ se lit en tournant.
+=exo Exercices corrigés
+E $EFGH$ est un parallélogramme : $EF=7$, $FG=4{,}5$, $\widehat{E}=110^\circ$. Donner $GH$, $EH$, $\widehat F$, $\widehat G$.
+C 7 ; 4,5 ; $70^\circ$ ; $110^\circ$.
+E Ses diagonales se coupent en $O$ avec $EO=5$ cm. Calculer $EG$.
+C $EG=\mathbf{10}$ cm.
+E Aire d'un parallélogramme de base 12,5 m et de hauteur 6 m ? Hauteur si l'aire est 48 m² et la base 8 m ?
+C **75 m²** ; **6 m**.
+E $[AC]$ et $[BD]$ ont le même milieu $I$. Que peut-on dire de $(AB)$ et $(CD)$ ?
+C $ABCD$ est un parallélogramme : $(AB)\parallel(CD)$ et $AB=CD$.
+E Le périmètre d'un parallélogramme est 34 cm ; un côté mesure 9 cm. L'autre ?
+C $34\div2-9=\mathbf8$ cm.
+E $ABCD$ et $ABEF$ sont deux parallélogrammes. Montrer que $DCEF$ est un parallélogramme (points non alignés).
+C $(DC)\parallel(AB)$, $DC=AB$ ; $(FE)\parallel(AB)$, $FE=AB$. Donc $(DC)\parallel(FE)$ et $DC=FE$ : c'est un parallélogramme.
+E Un champ en forme de parallélogramme : base 150 m, hauteur 80 m. Aire en hectares ? Récolte à 900 kg/ha ?
+C 12 000 m² = **1,2 ha** ; **1 080 kg**.

@@ -1,0 +1,49 @@
+# Multiples et diviseurs | ➗
+= À retenir
+- $b$ est un **diviseur** de $a$ si la division de $a$ par $b$ tombe juste ; alors $a$ est un **multiple** de $b$.
+- **Nombre premier** : il a exactement deux diviseurs, 1 et lui-même : 2, 3, 5, 7, 11, 13, 17, 19, 23…
+- **PPCM** : plus petit multiple commun non nul ; **PGCD** : plus grand diviseur commun.
+- Critères de divisibilité par 2, 3, 4, 5, 9, 10, 25.
+- **Décomposer** : $60=2^2\times3\times5$.
+= Critères de divisibilité
+|Par|Condition|Exemple|
+|2|se termine par 0, 2, 4, 6, 8|734|
+|5|se termine par 0 ou 5|1 215|
+|10|se termine par 0|460|
+|3|somme des chiffres multiple de 3|471 : 12|
+|9|somme des chiffres multiple de 9|738 : 18|
+|4|deux derniers chiffres : multiple de 4|1 316|
+|25|se termine par 00, 25, 50, 75|3 475|
+= 1. Trouver les diviseurs
+On cherche les produits : $24=1\times24=2\times12=3\times8=4\times6$. Diviseurs de 24 : **1, 2, 3, 4, 6, 8, 12, 24**.
+= 2. Décomposer en facteurs premiers
+=ex Exemple résolu : 360 et 84
+$360\div2=180$ ; $\div2=90$ ; $\div2=45$ ; $\div3=15$ ; $\div3=5$ ; $\div5=1$ : $360=2^3\times3^2\times5$. De même : $84=2^2\times3\times7$.
+**PGCD** : facteurs **communs** avec le plus **petit** exposant : $2^2\times3=\mathbf{12}$.
+**PPCM** : **tous** les facteurs avec le plus **grand** exposant : $2^3\times3^2\times5\times7=\mathbf{2\,520}$.
+= 3. À quoi cela sert-il ?
+|Problème|Outil|
+|partager en paquets identiques les plus grands|PGCD|
+|se retrouver au même moment|PPCM|
+|simplifier une fraction|PGCD|
+|réduire au même dénominateur|PPCM|
+=ex Exemple résolu
+Un car part toutes les 12 min, un autre toutes les 18 min. Ils partent ensemble à 7 h. $\text{PPCM}(12;18)=36$ : prochain départ commun à **7 h 36**.
+=piege Pièges à éviter
+- 1 n'est **pas** premier : il n'a qu'un diviseur. 2 est le seul premier **pair**.
+- Un nombre terminé par 3 n'est pas toujours multiple de 3 : 13.
+=exo Exercices corrigés
+E Parmi 135, 252, 410, 1 125, lesquels sont divisibles par 2 ? par 3 ? par 5 ? par 9 ?
+C Par 2 : 252, 410. // Par 3 : 135, 252, 1 125. // Par 5 : 135, 410, 1 125. // Par 9 : 135, 252, 1 125.
+E Écrire tous les diviseurs de 36 et de 48, puis leur PGCD.
+C 36 : 1, 2, 3, 4, 6, 9, 12, 18, 36. // 48 : 1, 2, 3, 4, 6, 8, 12, 16, 24, 48. // PGCD : **12**.
+E Premiers ou non ? 29, 51, 57, 61, 91.
+C Premiers : 29, 61. // $51=3\times17$ ; $57=3\times19$ ; $91=7\times13$.
+E Décomposer 126 et 180, puis calculer PGCD et PPCM.
+C $126=2\times3^2\times7$ ; $180=2^2\times3^2\times5$ ; PGCD = 18 ; PPCM = 1 260.
+E Trouver le chiffre manquant pour que 4▢7 soit divisible par 9.
+C $4+7=11$ ; il faut 18 : **7**, soit 477.
+E Une vendeuse a 84 mangues et 60 oranges. Combien de paniers identiques au maximum, sans reste ? Contenu ?
+C PGCD(84 ; 60) = **12** paniers : 7 mangues et 5 oranges.
+E Deux phares s'allument toutes les 20 s et toutes les 25 s. Ils s'allument ensemble à 20 h. Quand se rallument-ils ensemble ?
+C PPCM = 100 s : à **20 h 1 min 40 s**.

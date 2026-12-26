@@ -1,0 +1,42 @@
+# Géométrie dans l’espace : prismes et cylindres | 🧊
+= À retenir
+- **Prisme droit** : deux bases superposables et parallèles ; faces latérales **rectangulaires**.
+- **Cylindre de révolution** : deux disques de base et une surface latérale qui se déroule en **rectangle**.
+- **Volume** (les deux) : $V=\text{aire de la base}\times h$ ; cylindre : $V=\pi r^2h$.
+- **Aire latérale** : $\text{périmètre de la base}\times h$ ; cylindre : $2\pi rh$.
+- 1 dm³ = **1 litre** ; 1 m³ = 1 000 L.
+= Vocabulaire clé
+- **Arête** : segment commun à deux faces. **Sommet**. **Patron** : figure plane que l'on plie pour obtenir le solide. **Perspective cavalière** : les arêtes cachées sont en pointillés. **Génératrice** : hauteur du cylindre.
+= 1. Les deux solides
+svg:<svg viewBox="0 0 420 220" role="img" aria-label="Prisme droit à base triangulaire et cylindre" font-family="system-ui,sans-serif" font-size="14"><g stroke="currentColor" stroke-width="2.2"><path d="M40 60L150 60L110 30Z" fill="#1b5fc4" fill-opacity=".35"/><path d="M40 60V170H150V60Z" fill="#1b5fc4" fill-opacity=".15"/><path d="M40 170L110 140L150 170M110 30V140" fill="none" stroke-dasharray="5 4"/></g><g stroke="currentColor" stroke-width="2.2"><path d="M240 50V160A60 18 0 0 0 360 160V50" fill="#b9770e" fill-opacity=".2"/><ellipse cx="300" cy="50" rx="60" ry="18" fill="#b9770e" fill-opacity=".4"/><path d="M240 160A60 18 0 0 1 360 160" fill="none" stroke-dasharray="5 4"/></g><path d="M300 50H360" stroke="#c0392b" stroke-width="2.4"/><path d="M382 50V160M377 56L382 48L387 56M377 154L382 162L387 154" fill="none" stroke="#1b5fc4" stroke-width="1.8"/><g fill="currentColor" font-weight="700"><text x="326" y="46" fill="#c0392b">r</text><text x="392" y="110" fill="#1b5fc4">h</text><text x="50" y="206">prisme droit</text><text x="268" y="206">cylindre</text></g></svg>
+cap:Le prisme à base triangulaire a 5 faces, 9 arêtes, 6 sommets. Le pavé droit et le cube sont aussi des prismes droits.
+= 2. Compter
+|Base|Faces|Arêtes|Sommets|
+|triangle|5|9|6|
+|quadrilatère|6|12|8|
+|hexagone|8|18|12|
+|$n$ côtés|$n+2$|$3n$|$2n$|
+= 3. Calculer
+=ex Exemples résolus
+**Prisme** : base triangle rectangle de côtés 3, 4, 5 cm, hauteur 10 cm. Base : 6 cm² ; $V=60$ cm³ ; aire latérale : $(3+4+5)\times10=120$ cm² ; aire totale : $120+2\times6=132$ cm².
+**Cylindre** : $r=5$ cm, $h=12$ cm, $\pi\approx3{,}14$ : $V\approx3{,}14\times25\times12=942$ cm³ ; aire latérale $\approx2\times3{,}14\times5\times12=376{,}8$ cm².
+= 4. Le patron du cylindre
+Un rectangle de dimensions $2\pi r$ et $h$, et deux disques de rayon $r$.
+=piege Pièges à éviter
+- Confondre **rayon** et diamètre.
+- Mélanger les unités : tout convertir d'abord.
+=exo Exercices corrigés
+E Un prisme a une base à 5 côtés. Nombre de faces, d'arêtes, de sommets ?
+C 7 ; 15 ; 10.
+E Volume d'un prisme de base 24 cm² et de hauteur 7,5 cm ?
+C **180 cm³**.
+E Volume d'un cylindre de rayon 10 cm et de hauteur 30 cm, en litres ($\pi\approx3{,}14$) ?
+C 9 420 cm³ = **9,42 L**.
+E Un réservoir en pavé droit mesure 2 m, 1,5 m et 1 m. Capacité en litres ? Combien de seaux de 15 L ?
+C 3 m³ = 3 000 L ; **200 seaux**.
+E Dimensions du rectangle dans le patron d'un cylindre de rayon 3 cm et de hauteur 8 cm ?
+C $2\times3{,}14\times3\approx\mathbf{18{,}8}$ cm sur 8 cm.
+E Un puits cylindrique a 1,2 m de diamètre et 15 m de profondeur. Volume de terre enlevé ?
+C $3{,}14\times0{,}36\times15\approx\mathbf{17}$ m³ (16,96).
+E Une tente en forme de prisme : base triangle de base 2 m et de hauteur 1,5 m, longueur 3 m. Volume ?
+C $\dfrac{2\times1{,}5}2\times3=\mathbf{4{,}5}$ m³.
