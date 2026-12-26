@@ -21,15 +21,20 @@ def arabe(corps):
     return corps
 
 
-def generer(slug, nom):
-    """Écrit les pages et renvoie les noms de sujets (sans .pdf) qui ont un corrigé."""
+def generer(slug, nom, bfem=False):
+    """Écrit les pages et renvoie les noms de sujets (sans .pdf) qui ont un corrigé.
+    bfem=True : tools/corriges-bfem/<matière>-<sujet>.txt → college/bfem/corriges/<matière>/<sujet>.html"""
     faits = set()
-    sources = sorted(SRC.glob(f'{slug}-*.txt'))
+    src = RACINE / 'tools/corriges-bfem' if bfem else SRC
+    dossier = RACINE / ('college/bfem/sujets' if bfem else 'concours') / slug
+    pdfs = dossier if bfem else dossier / 'sujets'
+    sources = sorted(src.glob(f'{slug}-*.txt'))
     if not sources:
         return faits
     convertir = runpy.run_path(str(RACINE / 'tools/fiches_bfem_texte.py'))['convertir']
     modele = (RACINE / 'fiches/premiere-l1-maths/carre-racine-fonctions-reciproques.html').read_text(encoding='utf-8')
-    prof = lambda s: s.replace('="../../', '="../../../').replace("='../../", "='../../../")
+    haut = '../../../../' if bfem else '../../../'
+    prof = lambda s: s.replace('="../../', '="' + haut).replace("='../../", "='" + haut)
     tete, reste = modele.split('<title>', 1)
     style = reste.split('</title>', 1)[1].split('<body>', 1)[0]
     style = style.replace('</style>', '.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}'
@@ -38,11 +43,12 @@ def generer(slug, nom):
                           '<script>if(self!==top)document.documentElement.classList.add("cadre")</script>', 1)
     pied = '</main>' + modele.rsplit('</main>', 1)[1]
     pilules = re.search(r'<span class="nav-pills">.*?</span>', modele, re.S)[0]
-    out = RACINE / 'concours' / slug / 'corriges'
-    out.mkdir(exist_ok=True)
+    out = RACINE / 'college/bfem/corriges' / slug if bfem else dossier / 'corriges'
+    out.mkdir(parents=True, exist_ok=True)
+    retour, pdf = (f'../../{slug}/', f'../../sujets/{slug}') if bfem else ('../', '../sujets')
     for p in sources:
         sujet = p.stem[len(slug) + 1:]
-        assert (RACINE / 'concours' / slug / 'sujets' / f'{sujet}.pdf').exists(), sujet
+        assert (pdfs / f'{sujet}.pdf').exists(), sujet
         titre, icone, corps = convertir(p.read_text(encoding='utf-8'))
         # virgule décimale sans espace dans les formules
         corps = re.sub(r'\\\(.*?\\\)', lambda m: re.sub(r'(?<=\d),(?=\d)', '{,}', m[0]), corps, flags=re.S)
@@ -54,7 +60,7 @@ def generer(slug, nom):
         t = html.escape(titre)
         page = (prof(tete) + f'<title>{t} – Corrigé rédigé</title>' + prof(style) + f'<body>\n{prof(pilules)}\n'
                 f'<header class="hero"><div class="ico">{icone}</div><h1>{t}</h1><p>Corrigé rédigé, non officiel · {html.escape(nom)}</p></header>\n<main>\n'
-                f'<a class="back" href="../">← {html.escape(nom)}</a> <a class="back" href="../sujets/{sujet}.pdf">Voir le sujet (PDF)</a>\n{corps}\n'
+                f'<a class="back" href="{retour}">← {html.escape(nom)}</a> <a class="back" href="{pdf}/{sujet}.pdf">Voir le sujet (PDF)</a>\n{corps}\n'
                 '<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>\n' + prof(pied))
         (out / f'{sujet}.html').write_text(page, encoding='utf-8')
         faits.add(sujet)

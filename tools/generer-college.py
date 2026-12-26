@@ -5,7 +5,7 @@ Troisième BFEM → liste des matières (même affichage que la seconde / la ter
 → matière → trois onglets : « Annales du BFEM », « Fiches de révision », « Exercices ».
 Les sujets sont des liens vers les PDF d'origine, jamais recopiés.
 """
-import pathlib, re
+import pathlib, re, runpy
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 BASE = RACINE / "college" / "bfem"
@@ -657,7 +657,7 @@ def accueil_corps():
             '<p><a class="cta" href="liens-externes/">Liens externes BFEM →</a></p></main>')
 
 
-def carte_annee(s):
+def carte_annee(s, redige=None):
     classe = {"2": " g-2", "r": " g-r"}.get(s["groupe"].split()[0], "")
     est_corrige = s["titre"].lower().startswith("correction")
     ok = "Corrigé" if est_corrige else "Sujet"
@@ -677,13 +677,22 @@ def carte_annee(s):
                      f'<p class="ann-note">{c["note"]}</p>'
                      f'<div class="ann-reader" data-kind="pdf" data-auto><a href="../sujets/{c["fichier"].split("/sujets/")[1]}">Corrigé</a>'
                      f'<div class="ann-render"></div></div></details>')
+        elif redige:  # tools/corriges-bfem/, même présentation que les concours
+            docs = (f'{lecteur}<details class="ann-correction"><summary>Voir le corrigé</summary>'
+                    f'<div class="ann-reader" data-kind="html" data-auto><a href="../corriges/{redige}.html">Corrigé rédigé (non officiel)</a>'
+                    f'<div class="ann-render"></div></div></details>{note}')
+    badge = '<small class="ann-ok">Corrigé</small>' if not est_corrige and (s.get("corrige") or redige) else ''
     return (f'<details class="ann-card{classe}" data-g="{s["groupe"]}">'
-            f'<summary><b>{s["annee"]}</b><small class="ann-ok">{ok}</small>'
+            f'<summary><b>{s["annee"]}</b><small class="ann-ok">{ok}</small>{badge}'
             f'<small class="ann-meta">{s["session_court"]}</small></summary>'
             f'<div class="ann-docs">{docs}</div></details>')
 
 
-def annales_html(slug):
+def annales_html(slug, nom=""):
+    faits = runpy.run_path(str(RACINE / "tools/corriges_concours.py"))["generer"](slug, f"BFEM · {nom}", bfem=True)
+    def redige(s):
+        cle = pathlib.Path(s.get("fichier") or "-").stem
+        return f"{slug}/{cle}" if cle in faits else None
     entrees = sorted(SOURCES.get(slug, []), key=lambda s: s["annee"], reverse=True)
     if not entrees:
         return '<p>Les sujets publics de cette matière ne sont pas encore rassemblés ici.</p>'
@@ -693,7 +702,7 @@ def annales_html(slug):
                '<button type="button" class="p-2" data-g="2" aria-pressed="false">2e groupe</button>'
                '<button type="button" class="p-r" data-g="r" aria-pressed="false">Remplacement</button></div>')
     return (f'<h2>Sujets et corrigés</h2><div class="ann-ui ann-catalogue">{filtres}<p class="hint">Choisissez une année.</p>'
-            '<section class="ch ann-section"><div class="ann-grid">' + "".join(carte_annee(s) for s in entrees) + '</div></section></div>')
+            '<section class="ch ann-section"><div class="ann-grid">' + "".join(carte_annee(s, redige(s)) for s in entrees) + '</div></section></div>')
 
 
 def panneaux_revision(slug):
@@ -775,7 +784,7 @@ def matiere_corps(slug, nom):
         if any("non vérifié" in e["note"] or "non officielle" in e["note"] for e in SOURCES.get(slug, [])):
             bas = ('<p class="ann-note"><strong>En-tête non vérifié, source non officielle.</strong> Certains sujets de cette page viennent de copies '
                    'publiées par l’AUF ou de transcriptions (RESAFAD – Sénégal, sunudaara.com). La note de chaque sujet indique sa source.</p>')
-        corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug) + bas, slug) + '</main>')
+        corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug, nom) + bas, slug) + '</main>')
     return ('<link rel="stylesheet" href="../../../annales-ui.css?v=1"><script defer src="../../../annales-ui.js?v=1"></script>'
             + entete_m + corps + SCRIPT)
 
