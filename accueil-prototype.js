@@ -94,10 +94,14 @@
   function updateGo() {
     var m = currentMatiere();
     var s = currentSerie();
+    var n = currentNiveau();
+    var premiere = n && n.id === "premiere";
+    var seconde = n && n.id === "seconde";
+    go.textContent = premiere ? "Voir les fiches et exercices" : seconde ? "Voir la page" : "Voir les sujets";
     if (m) {
       go.href = hrefFor(m.u);
       go.setAttribute("aria-disabled", "false");
-      status.textContent = "Ouvre les sujets de " + m.label + ".";
+      status.textContent = premiere ? "Ouvre les fiches et exercices de " + m.label + "." : seconde ? "Ouvre la page de " + m.label + "." : "Ouvre les sujets de " + m.label + ".";
     } else if (s && matiere.options.length <= 1) {
       go.href = hrefFor(s.u);
       go.setAttribute("aria-disabled", "false");
@@ -529,9 +533,12 @@
     });
     statsSetCov(document.querySelector('[data-cov="all"]'), allCov, allSlots);
     table.setAttribute("data-live", "1");
+    var statsState = document.getElementById("ap-stats-state");
+    if (statsState) statsState.textContent = "Chiffres calculés à partir des catalogues.";
   }
   refreshStats().catch(function () {
-    /* Les chiffres de repli déjà présents dans la page restent affichés. */
+    var statsState = document.getElementById("ap-stats-state");
+    if (statsState) statsState.textContent = "Calcul temporairement indisponible. Les catalogues restent accessibles.";
   });
 
 })();

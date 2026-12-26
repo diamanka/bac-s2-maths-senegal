@@ -142,7 +142,7 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
 
 <section class="ap-stats" aria-labelledby="ap-chiffres-title">
   <h2 id="ap-chiffres-title">Le site en chiffres</h2>
-  <p class="ap-stats-note">Mise à jour automatique à chaque ajout sur le site.</p>
+  <p class="ap-stats-note" id="ap-stats-state" aria-live="polite">Calcul des chiffres à partir des catalogues…</p><noscript><p class="ap-stats-note">Activez JavaScript pour afficher les chiffres.</p></noscript>
   <div class="ap-table-wrap">
     <table class="ap-stats-table" id="ap-stats-table">
       <caption class="ap-sr">Nombre de sujets et de corrigés par catégorie</caption>
@@ -150,19 +150,19 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
         <tr><th scope="col">Catégorie</th><th scope="col">Sujets</th><th scope="col">Corrigés</th></tr>
       </thead>
       <tbody>
-        <tr class="ap-linkrow ap-main ap-main-cfee" data-row="cfee"><th scope="row"><a href="concours/cfee/">CFEE (entrée en 6e) <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">76</td><td data-k="corriges">76 <span class="ap-pct">(100 %)</span></td></tr>
-        <tr class="ap-linkrow ap-main ap-main-bfem" data-row="bfem"><th scope="row"><a href="college/bfem/">BFEM <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">349</td><td data-k="corriges">31 <span class="ap-pct">(9 %)</span></td></tr>
-        <tr class="ap-linkrow ap-main ap-main-bac" data-row="bac"><th scope="row"><a href="bac.html">BAC <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">1 305</td><td data-k="corriges">1 318 <span class="ap-pct">(99 %)</span></td></tr>
-        <tr class="ap-sub ap-linkrow" data-row="s1"><th scope="row"><a href="s1/">S1 <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">268</td><td data-k="corriges">269 <span class="ap-pct">(99 %)</span></td></tr>
-        <tr class="ap-sub ap-linkrow" data-row="s2"><th scope="row"><a href="s2/">S2 <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">288</td><td data-k="corriges">288 <span class="ap-pct">(99 %)</span></td></tr>
-        <tr class="ap-sub ap-linkrow" data-row="l1"><th scope="row"><a href="l1/">L’1 <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">604</td><td data-k="corriges">623 <span class="ap-pct">(98 %)</span></td></tr>
-        <tr class="ap-sub ap-linkrow" data-row="l2"><th scope="row"><a href="l2/">L2 <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">716</td><td data-k="corriges">708 <span class="ap-pct">(98 %)</span></td></tr>
-        <tr class="ap-linkrow ap-main ap-main-concours" data-row="concours"><th scope="row"><a href="concours/">Concours <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">424</td><td data-k="corriges">59 <span class="ap-pct">(14 %)</span></td></tr>
-        <tr class="ap-total" data-row="total"><th scope="row">Total</th><td data-k="sujets">2 154</td><td data-k="corriges">1 484 <span class="ap-pct">(68 %)</span></td></tr>
+        <tr class="ap-linkrow ap-main ap-main-cfee" data-row="cfee"><th scope="row"><a href="concours/cfee/">CFEE (entrée en 6e) <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">—</td><td data-k="corriges">—</td></tr>
+        <tr class="ap-linkrow ap-main ap-main-bfem" data-row="bfem"><th scope="row"><a href="college/bfem/">BFEM <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">—</td><td data-k="corriges">—</td></tr>
+        <tr class="ap-linkrow ap-main ap-main-bac" data-row="bac"><th scope="row"><a href="bac.html">BAC <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">—</td><td data-k="corriges">—</td></tr>
+        <tr class="ap-sub ap-linkrow" data-row="s1"><th scope="row"><a href="s1/">S1 <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">—</td><td data-k="corriges">—</td></tr>
+        <tr class="ap-sub ap-linkrow" data-row="s2"><th scope="row"><a href="s2/">S2 <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">—</td><td data-k="corriges">—</td></tr>
+        <tr class="ap-sub ap-linkrow" data-row="l1"><th scope="row"><a href="l1/">L’1 <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">—</td><td data-k="corriges">—</td></tr>
+        <tr class="ap-sub ap-linkrow" data-row="l2"><th scope="row"><a href="l2/">L2 <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">—</td><td data-k="corriges">—</td></tr>
+        <tr class="ap-linkrow ap-main ap-main-concours" data-row="concours"><th scope="row"><a href="concours/">Concours <span class="ap-go" aria-hidden="true">›</span></a></th><td data-k="sujets">—</td><td data-k="corriges">—</td></tr>
+        <tr class="ap-total" data-row="total"><th scope="row">Total</th><td data-k="sujets">—</td><td data-k="corriges">—</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="ap-stats-note">Totaux dédoublonnés (fichiers uniques). Les lignes S1, S2, L’1 et L2 détaillent le baccalauréat et ne s’ajoutent pas au total. Concours hors CFEE. Le pourcentage indique la part des sujets corrigés.</p>
+  <p class="ap-stats-note">Bac : sujets et corrigés dédoublonnés ; autres rubriques : entrées des catalogues. S1, S2, L’1 et L2 détaillent le Bac sans s’ajouter au total. Concours hors CFEE. Plusieurs corrigés peuvent correspondre à un sujet ; le pourcentage indique la part des sujets ayant un corrigé.</p>
 </section>
 
 </main>
