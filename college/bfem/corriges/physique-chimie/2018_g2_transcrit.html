@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../../manifest.json"><link rel="apple-touch-icon" href="../../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BFEM 2018, 2e groupe — Physique-chimie – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🧪</div><h1>BFEM 2018, 2e groupe — Physique-chimie</h1><p>Corrigé rédigé, non officiel · BFEM · Physique-Chimie</p></header>
+<main>
+<a class="back" href="../../physique-chimie/">← BFEM · Physique-Chimie</a> <a class="back" href="../../sujets/physique-chimie/2018_g2_transcrit.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1</h2>
+<p><b>1.1.1</b> <b>c</b> (\(R=\frac UI\)). <b>1.1.2</b> \(0{,}45\times10\times20=90\) J : <b>c</b>.</p>
+<p><b>1.2</b></p>
+<ul>
+<li>1.2.1 : <b>en avant de</b> la rétine ; lentille <b>divergente</b>.</li>
+<li>1.2.2 : <b>vergence</b> ; la <b>dioptrie</b>.</li>
+<li>1.2.3 : l’<b>intensité</b> ; sa <b>résistance</b>.</li>
+<li>1.2.4 : en <b>newtons</b> ; d’un <b>dynamomètre</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>Exercice 2</h2>
+<p><b>2.1</b> Le <b>circuit A</b> : tout est en série, une coupure en R₃ arrête le courant partout.</p>
+<p><b>2.2</b> Circuit A : \(R=5+4+9=\) <b>18 Ω</b>. Circuit B : \(\displaystyle\frac1R=\frac15+\frac14+\frac19=\frac{101}{180}\), donc \(R\approx\) <b>1,8 Ω</b>.</p>
+<p><b>2.3</b> Circuit A : \(\displaystyle I=\frac{9}{18}=\) <b>0,5 A</b>. Circuit B : R₃ est soumis à 9 V, \(\displaystyle I_3=\frac99=\) <b>1 A</b>.</p>
+</section>
+<section class="box"><h2>Exercice 3</h2>
+<p><b>3.1</b> 3.1.1 <b>Vrai</b> ; 3.1.2 <b>Faux</b> (il dégage du dihydrogène) ; 3.1.3 <b>Vrai</b> ; 3.1.4 <b>Vrai</b>.</p>
+<p><b>3.2</b> Matériel : burette graduée et son support, bécher, pipette, agitateur, BBT, les deux solutions.</p>
+<p><svg viewBox="0 0 280 300" style="max-width:320px;width:100%" role="img" aria-label="Montage du dosage"><rect x="130" y="10" width="16" height="130" fill="none" stroke="currentColor" stroke-width="1.7"/><line x1="130.0" y1="45.0" x2="146.0" y2="45.0" stroke="#1f6fb5" stroke-width="2"/><rect x="131" y="46" width="14" height="93" fill="#bcd9f5"/><line x1="126.0" y1="148.0" x2="150.0" y2="148.0" stroke="currentColor" stroke-width="3"/><line x1="138.0" y1="140.0" x2="138.0" y2="172.0" stroke="currentColor" stroke-width="2"/><path d="M100 185V255H176V185" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="101" y="215" width="74" height="39" fill="#f6e58d"/><rect x="80" y="262" width="116" height="18" fill="none" stroke="currentColor" stroke-width="1.7"/><line x1="60.0" y1="8.0" x2="60.0" y2="280.0" stroke="currentColor" stroke-width="3"/><line x1="60.0" y1="60.0" x2="130.0" y2="60.0" stroke="currentColor" stroke-width="2"/><text x="155" y="70" font-size="12" text-anchor="start" fill="currentColor">burette : soude</text><text x="155" y="86" font-size="12" text-anchor="start" fill="currentColor">(Na⁺ + OH⁻)</text><text x="184" y="225" font-size="12" text-anchor="start" fill="currentColor">bécher : acide</text><text x="184" y="241" font-size="12" text-anchor="start" fill="currentColor">sulfurique + BBT</text><text x="138" y="276" font-size="11" text-anchor="middle" fill="currentColor">agitateur</text></svg></p>
+<p class="cap">On verse la soude goutte à goutte jusqu’à ce que le BBT devienne vert.</p></div>
+</section>
+<section class="box"><h2>Exercice 4</h2>
+<p><b>4.1</b> Corps dont la molécule ne contient que du carbone et de l’hydrogène.</p>
+<p><b>4.2</b> <b>2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O</b></p>
+<p><b>4.3.1</b> \(Q=2700\times50=\) <b>135 000 kJ</b> (1,35·10⁸ J).</p>
+<p><b>4.3.2</b> \(\displaystyle n(C_4H_{10})=\frac{2700}{58}\approx46{,}55\) mol ; \(n(O_2)=6{,}5\times46{,}55\approx302{,}6\) mol ; \(V=302{,}6\times24\approx\) <b>7 262 L</b>, soit environ 7,3 m³.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../../fiches-math.js?v=3"></script></body></html>

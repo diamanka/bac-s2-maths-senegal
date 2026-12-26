@@ -539,6 +539,26 @@ for _y, _g_, _c, _f, _n in (
     _ajout("arabe", _y, _g_, " · ".join(x for x in ("LV2", _c, "Transcription", GR.get(_g_, "")) if x), "Sujet", _f + "_transcrit.pdf",
            N_VU + " Voyelles à vérifier sur la copie en cas de doute." + _n, _AR)
 
+# Lot du 25 décembre 2026 (archives de reseauscolaire.com) : à garder ici, sinon la page l'oublie à la génération suivante.
+_RSC = "https://reseauscolaire.com/"
+_OFF = "En-tête officiel visible sur la copie : République du Sénégal, ministère de l’Éducation nationale."
+for _s, _y, _f, _t in (("mathematiques", "2021", "2021_normale_g2", "2021_g2_transcrit"), ("mathematiques", "2022", "2022_normale_g2", "2022_g2_transcrit"),
+                       ("mathematiques", "2023", "2023_normale_g2", "2023_g2_transcrit"), ("svt", "2022", "2022_normale_g2", "2022_g2_transcrit"),
+                       ("francais", "2021", "2021_tsq_g2", "2021_tsq_g2_transcrit")):
+    SOURCES[_s] = [e for e in SOURCES[_s] if not (e.get("fichier") or "").endswith(f"/{_s}/{_t}.pdf")]
+    _ajout(_s, _y, "2", ("Texte et questions · " if _s == "francais" else "Normale · ") + GR["2"], "Sujet", _f + ".pdf",
+           _OFF + f' <a href="../sujets/{_s}/{_t}.pdf">Version retapée (PDF)</a>', _RSC)
+for _y in ("2018", "2019"):
+    _ajout("svt", _y, "2", "Juillet · " + GR["2"], "Sujet", _y + "_juillet_g2.pdf", _OFF, _RSC)
+_ajout("espagnol", "2017", "2", "Juillet · " + GR["2"], "Sujet", "2017_juillet_g2.pdf", "Tampon « Direction des examens et concours, Sénégal » visible sur la copie.", _RSC)
+_MB = "Énoncé ressaisi d’après un recueil de M. Saliou Mbodji, professeur au CEM Mourath Ndaw. En-tête officiel non vérifié. Transcription non officielle."
+for _y in "2014 2013 2011 2009 2008 2007 2006 2005".split():
+    _ajout("physique-chimie", _y, "2", "Transcription · " + GR["2"], "Sujet", _y + "_g2_transcrit.pdf", _MB, _RSC)
+for _g_, _m in (("2", "Juillet"), ("1", "Octobre"), ("2", "Octobre")):
+    _ajout("physique-chimie", "2012", _g_, f"{_m} · Transcription · " + GR[_g_], "Sujet", f"2012_{_m.lower()}_g{_g_}_transcrit.pdf", _MB, _RSC)
+for _y in "2001 1999 1998 1996 1995".split():
+    _ajout("physique-chimie", _y, "x", "Transcription · groupe non précisé", "Sujet", _y + "_transcrit.pdf", _MB, _RSC)
+
 MATIERES = [
     ("mathematiques", "Mathématiques", "📐", "1b5fc4", "2367c3", "∑ π ∞ ∫ √x dx x² + y²", "Algèbre, géométrie, statistiques et proportionnalité."),
     ("physique-chimie", "Physique-Chimie", "⚗️", "4a3fb5", "7658b7", "F = m·a E = mc² ⚛ λ Ω", "Électricité, mécanique, chimie et lois de la matière. Parcours sans deuxième langue."),

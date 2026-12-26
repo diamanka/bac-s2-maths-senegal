@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../../manifest.json"><link rel="apple-touch-icon" href="../../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BFEM 2015 juillet, 1er groupe — Physique-chimie – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🧪</div><h1>BFEM 2015 juillet, 1er groupe — Physique-chimie</h1><p>Corrigé rédigé, non officiel · BFEM · Physique-Chimie</p></header>
+<main>
+<a class="back" href="../../physique-chimie/">← BFEM · Physique-Chimie</a> <a class="back" href="../../sujets/physique-chimie/2015_juillet_g1.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1</h2>
+<p><b>1.1</b> \(M=6\times12+8\times1+6\times16=\) <b>176 g/mol</b>.</p>
+<p><b>1.2.1</b> \(\displaystyle n=\frac{0{,}500}{176}\approx\) <b>2,84·10⁻³ mol</b>.</p>
+<p><b>1.2.2</b> \(\displaystyle C=\frac{2{,}84\cdot10^{-3}}{0{,}250}\approx\) <b>1,14·10⁻² mol/L</b> ; \(\displaystyle C_m=\frac{0{,}500}{0{,}250}=\) <b>2 g/L</b>.</p>
+</section>
+<section class="box"><h2>Exercice 2</h2>
+<p><b>2.1</b> \(2n+2=6\), donc \(n=2\) : <b>C₂H₆</b>, l’<b>éthane</b>.</p>
+<p><b>2.2.1</b> <b>2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O</b></p>
+<p><b>2.2.2</b> \(\displaystyle n(O_2)=\frac{2{,}5}{25}=0{,}1\) mol ; \(n(C_2H_6)=\frac{2\times0{,}1}{7}\approx0{,}0286\) mol ; \(m=0{,}0286\times30\approx\) <b>0,86 g</b>.</p>
+<p><b>2.2.3</b> \(n(CO_2)=\frac{4\times0{,}1}{7}\approx0{,}0571\) mol ; \(V=0{,}0571\times25\approx\) <b>1,43 L</b>.</p>
+</section>
+<section class="box"><h2>Exercice 3 — 3.1 L’œil</h2>
+<p><b>3.1.1</b> La <b>presbytie</b> : elle vient avec l’âge.</p>
+<p><b>3.1.2</b></p>
+<p><svg viewBox="0 0 290 145" style="max-width:340px;width:100%" role="img" aria-label="Œil et rayons lumineux"><circle cx="150" cy="75" r="60" fill="none" stroke="currentColor" stroke-width="1.8"/><line x1="20.0" y1="75.0" x2="270.0" y2="75.0" stroke="currentColor" stroke-width="1"/><line x1="108.0" y1="40.0" x2="108.0" y2="110.0" stroke="currentColor" stroke-width="2"/><line x1="20.0" y1="53.0" x2="108.0" y2="53.0" stroke="#c0392b" stroke-width="1.8"/><polygon points="69.0,53.0 60.8,56.7 60.8,49.3" fill="#c0392b"/><line x1="108.0" y1="53.0" x2="245.0" y2="75.0" stroke="#c0392b" stroke-width="1.5"/><line x1="20.0" y1="97.0" x2="108.0" y2="97.0" stroke="#c0392b" stroke-width="1.8"/><polygon points="69.0,97.0 60.8,100.7 60.8,93.3" fill="#c0392b"/><line x1="108.0" y1="97.0" x2="245.0" y2="75.0" stroke="#c0392b" stroke-width="1.5"/><circle cx="245" cy="75" r="3" fill="currentColor"/><text x="249" y="95" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">F′</text><text x="196" y="28" font-size="12" text-anchor="start" fill="currentColor">rétine</text></svg></p>
+<p class="cap">Les rayons convergent en un point F′ situé derrière la rétine.</p></div>
+<p><b>3.1.3</b> Des lentilles <b>convergentes</b>.</p>
+</section>
+<section class="box"><h2>Exercice 3 — 3.2 La lentille</h2>
+<p><b>3.2.1</b> \(\displaystyle f=\frac{1}{10}=0{,}10\) m \(=\) <b>10 cm</b>.</p>
+<p><b>3.2.2</b> À l’échelle 1/5 : \(f\) = 2 cm, \(OA\) = 1 cm, \(AB\) = 1 cm.</p>
+<p><svg viewBox="0 0 364 279" style="max-width:440px;width:100%" role="img" aria-label="Construction de l’image"><defs><clipPath id="lz61846"><rect width="364" height="279"/></clipPath></defs><g clip-path="url(#lz61846)"><line x1="12.0" y1="174.5" x2="352.0" y2="174.5" stroke="currentColor" stroke-width="1"/><line x1="175.0" y1="14.0" x2="175.0" y2="254.8" stroke="currentColor" stroke-width="2"/><path d="M169.0 20.0L175.0 14.0L181.0 20.0" fill="none" stroke="currentColor" stroke-width="2"/><path d="M169.0 248.8L175.0 254.8L181.0 248.8" fill="none" stroke="currentColor" stroke-width="2"/><line x1="105.2" y1="104.7" x2="175.0" y2="104.7" stroke="#c0392b" stroke-width="1.4"/><line x1="175.0" y1="104.7" x2="352.0" y2="193.2" stroke="#c0392b" stroke-width="1.4"/><line x1="105.2" y1="104.7" x2="352.0" y2="351.5" stroke="#2e7d32" stroke-width="1.4"/><line x1="35.4" y1="34.9" x2="175.0" y2="104.7" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="35.4" y1="34.9" x2="105.2" y2="104.7" stroke="#2e7d32" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="105.2" y1="174.5" x2="105.2" y2="104.7" stroke="#1f6fb5" stroke-width="2.6"/><line x1="35.4" y1="174.5" x2="35.4" y2="34.9" stroke="#1f6fb5" stroke-width="2.6" stroke-dasharray="5 4"/><circle cx="35.4" cy="174.5" r="2.8" fill="currentColor"/><text x="49.4" y="190.5" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">F</text><circle cx="314.6" cy="174.5" r="2.8" fill="currentColor"/><text x="314.6" y="190.5" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">F′</text><text x="105.2" y="190.5" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">A</text><text x="105.2" y="99.7" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">B</text><text x="185.0" y="190.5" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">O</text><text x="35.4" y="190.5" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">A′</text><text x="35.4" y="29.9" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">B′</text></g></svg></p>
+<p class="cap">L’objet est entre le foyer et la lentille.</p></div>
+<p>Image <b>virtuelle</b>, <b>droite</b>, deux fois plus grande que l’objet : 10 cm de haut, à 10 cm de la lentille, du côté de l’objet.</p>
+</section>
+<section class="box"><h2>Exercice 4</h2>
+<p><b>4.1</b> 12 Ω est plus petit que \(R_1=30\) Ω : montage <b>en dérivation</b>.</p>
+<p><b>4.2</b> \(\displaystyle\frac{1}{R_2}=\frac{1}{12}-\frac{1}{30}=\frac{1}{20}\) : <b>\(R_2=20\) Ω</b>.</p>
+<p><b>4.3</b></p>
+<p><svg viewBox="0 0 320 150" style="max-width:340px;width:100%" role="img" aria-label="Circuit en dérivation"><path d="M20 25H150M160 25H300V125H20V25M20 75H300" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="150.0" y1="11.0" x2="150.0" y2="39.0" stroke="currentColor" stroke-width="2.2"/><line x1="160.0" y1="17.0" x2="160.0" y2="33.0" stroke="currentColor" stroke-width="2.2"/><rect x="138" y="67" width="44" height="16" fill="var(--card,#fff)" stroke="currentColor" stroke-width="1.7"/><text x="160" y="62" font-size="12" text-anchor="middle" fill="currentColor">R₁</text><rect x="138" y="117" width="44" height="16" fill="var(--card,#fff)" stroke="currentColor" stroke-width="1.7"/><text x="160" y="112" font-size="12" text-anchor="middle" fill="currentColor">R₂</text></svg></p>
+<p class="cap">Les deux résistors sont en dérivation aux bornes du générateur.</p></div>
+<p><b>4.4.1</b> \(U=12\times0{,}5=\) <b>6 V</b>.</p>
+<p><b>4.4.2</b> \(\displaystyle I_1=\frac{6}{30}=\) <b>0,2 A</b> ; \(\displaystyle I_2=\frac{6}{20}=\) <b>0,3 A</b> (somme : 0,5 A).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../../fiches-math.js?v=3"></script></body></html>

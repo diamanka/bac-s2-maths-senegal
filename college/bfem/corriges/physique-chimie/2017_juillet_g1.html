@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../../manifest.json"><link rel="apple-touch-icon" href="../../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BFEM 2017 juillet, 1er groupe — Physique-chimie – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🧪</div><h1>BFEM 2017 juillet, 1er groupe — Physique-chimie</h1><p>Corrigé rédigé, non officiel · BFEM · Physique-Chimie</p></header>
+<main>
+<a class="back" href="../../physique-chimie/">← BFEM · Physique-Chimie</a> <a class="back" href="../../sujets/physique-chimie/2017_juillet_g1.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 — Le Destop</h2>
+<p><b>1.1</b> Densité 1,2 : un litre a une masse de \(1{,}2\times1000=\) <b>1 200 g</b>.</p>
+<p><b>1.2</b> \(\displaystyle\frac{20}{100}\times1200=\) <b>240 g</b> d’hydroxyde de sodium.</p>
+<p><b>1.3</b> \(C_m=\) <b>240 g/L</b> ; \(M(NaOH)=40\) g/mol ; \(\displaystyle C_b=\frac{240}{40}=\) <b>6 mol/L</b>.</p>
+<p><b>1.4</b> Solution diluée 10 fois : \(\frac{6}{10}=0{,}6\) mol/L. \(\displaystyle C_a=\frac{0{,}6\times10}{20}=\) <b>0,3 mol/L</b>.</p>
+</section>
+<section class="box"><h2>Exercice 2 — Le GPL</h2>
+<p><b>2.1</b></p>
+<ul>
+<li><b>2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O</b></li>
+<li><b>C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O</b></li>
+</ul>
+<p><b>2.2</b> Le GPL brûle complètement : il ne rejette pas de particules et il émet moins de dioxyde de carbone que l’essence ou le diesel. Il pollue moins l’air et participe moins à l’effet de serre.</p>
+<p><b>2.3.1</b> \(m=0{,}56\times15=\) <b>8,4 kg</b>. <b>2.3.2</b> \(E=8{,}4\times46\cdot10^6\approx\) <b>3,86·10⁸ J</b>.</p>
+</section>
+<section class="box"><h2>Exercice 3 — Les lentilles</h2>
+<p><b>3.1</b> <b>distance focale</b> ; <b>foyer image</b> ; <b>centre optique</b>.</p>
+<p><b>3.2</b></p>
+<p><svg viewBox="0 0 320 160" style="max-width:360px;width:100%" role="img" aria-label="Marche des rayons lumineux"><line x1="10.0" y1="80.0" x2="310.0" y2="80.0" stroke="currentColor" stroke-width="1"/><line x1="160.0" y1="12.0" x2="160.0" y2="148.0" stroke="currentColor" stroke-width="2"/><path d="M154 18L160 12L166 18" fill="none" stroke="currentColor" stroke-width="2"/><path d="M154 142L160 148L166 142" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="90" cy="80" r="3" fill="currentColor"/><text x="90" y="97" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">F</text><circle cx="230" cy="80" r="3" fill="currentColor"/><text x="230" y="97" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">F′</text><text x="170" y="96" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">O</text><line x1="20.0" y1="46.0" x2="160.0" y2="46.0" stroke="#c0392b" stroke-width="1.8"/><polygon points="95.0,46.0 86.8,49.7 86.8,42.3" fill="#c0392b"/><line x1="160.0" y1="46.0" x2="290.0" y2="109.1" stroke="#c0392b" stroke-width="1.8"/><polygon points="229.5,79.8 220.5,79.5 223.7,72.9" fill="#c0392b"/><line x1="40.0" y1="130.0" x2="160.0" y2="80.0" stroke="#2e7d32" stroke-width="1.8"/><polygon points="104.6,103.1 98.4,109.6 95.6,102.9" fill="#2e7d32"/><line x1="160.0" y1="80.0" x2="280.0" y2="30.0" stroke="#2e7d32" stroke-width="1.8"/><polygon points="224.6,53.1 218.4,59.6 215.6,52.9" fill="#2e7d32"/></svg></p>
+<p class="cap">Schéma 1, lentille convergente : le rayon parallèle à l’axe sort par F′ ; le rayon qui passe par O n’est pas dévié.</p></div>
+<p><svg viewBox="0 0 320 160" style="max-width:360px;width:100%" role="img" aria-label="Marche des rayons lumineux"><line x1="10.0" y1="80.0" x2="310.0" y2="80.0" stroke="currentColor" stroke-width="1"/><line x1="160.0" y1="12.0" x2="160.0" y2="148.0" stroke="currentColor" stroke-width="2"/><path d="M154 6L160 12L166 6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M154 154L160 148L166 154" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="230" cy="80" r="3" fill="currentColor"/><text x="230" y="97" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">F</text><circle cx="90" cy="80" r="3" fill="currentColor"/><text x="90" y="97" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">F′</text><text x="170" y="96" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">O</text><line x1="40.0" y1="-12.3" x2="160.0" y2="46.0" stroke="#c0392b" stroke-width="1.8"/><polygon points="104.5,19.0 95.5,18.8 98.7,12.2" fill="#c0392b"/><line x1="160.0" y1="46.0" x2="300.0" y2="46.0" stroke="#c0392b" stroke-width="1.8"/><polygon points="235.0,46.0 226.8,49.7 226.8,42.3" fill="#c0392b"/><line x1="160.0" y1="46.0" x2="230.0" y2="80.0" stroke="#c0392b" stroke-width="1.1" stroke-dasharray="5 4"/><line x1="40.0" y1="140.0" x2="160.0" y2="80.0" stroke="#2e7d32" stroke-width="1.8"/><polygon points="104.5,107.8 98.8,114.7 95.5,108.2" fill="#2e7d32"/><line x1="160.0" y1="80.0" x2="280.0" y2="20.0" stroke="#2e7d32" stroke-width="1.8"/><polygon points="224.5,47.8 218.8,54.7 215.5,48.2" fill="#2e7d32"/></svg></p>
+<p class="cap">Schéma 2, lentille divergente : le rayon qui se dirige vers F sort parallèle à l’axe ; celui qui passe par O n’est pas dévié.</p></div>
+</section>
+<section class="box"><h2>Exercice 4 — La loi d’Ohm</h2>
+<p><b>4.1</b> C’est un <b>ampèremètre</b> (calibre en mA). \(\displaystyle I=\frac{C\times n}{N}=\frac{50\times60}{100}=\) <b>30 mA</b>.</p>
+<p><b>4.2</b></p>
+<p><svg viewBox="0 0 320 148" style="max-width:380px;width:100%" role="img" aria-label="Schéma du circuit"><path d="M30 30H130M150 30H290V130H200M140 130H30V95M30 65V30" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M130 14V46M150 22V38" stroke="currentColor" stroke-width="2.4"/><text x="140" y="10" font-size="12" text-anchor="middle" fill="currentColor">G</text><path d="M30 95L46 70" stroke="currentColor" stroke-width="1.8"/><text x="54" y="84" font-size="12" fill="currentColor">K</text><rect x="140" y="121" width="60" height="18" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="170" y="115" font-size="12" text-anchor="middle" fill="currentColor">R</text><circle cx="290" cy="80" r="13" fill="#e8f1fb" stroke="currentColor" stroke-width="1.6"/><text x="290" y="85" font-size="13" text-anchor="middle" font-weight="700" fill="#1f2937">A</text></svg></p>
+<p class="cap">Générateur, résistor et ampèremètre en série.</p></div>
+<p><b>4.3</b> \(R\times I=200\times0{,}030=6\) V : c’est la tension mesurée, <b>la loi d’Ohm est vérifiée</b>.</p>
+<p><b>4.4</b> \(Q=I\times t=0{,}030\times300=\) <b>9 C</b>.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../../fiches-math.js?v=3"></script></body></html>
