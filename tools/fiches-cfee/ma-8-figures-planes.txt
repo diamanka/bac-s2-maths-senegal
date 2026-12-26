@@ -1,0 +1,36 @@
+# Géométrie : figures planes et constructions | 📐
+= À retenir
+- Droites **parallèles** : jamais sécantes ; **perpendiculaires** : angle droit.
+- Angles : **aigu** (< 90°), **droit** (90°), **obtus** (> 90°).
+- Quadrilatères : **trapèze, parallélogramme, rectangle, losange, carré**.
+- Triangles : **isocèle, équilatéral, rectangle, quelconque**.
+- **Hexagone** régulier : 6 côtés égaux ; **octogone** : 8.
+= 1. Reconnaître
+|Figure|Côtés|Angles|Diagonales|
+|carré|4 égaux|4 droits|égales, perpendiculaires, même milieu|
+|rectangle|opposés égaux|4 droits|égales, même milieu|
+|losange|4 égaux|opposés égaux|perpendiculaires, même milieu|
+|parallélogramme|opposés égaux et parallèles|opposés égaux|même milieu|
+= 2. Construire un hexagone
+svg:<svg viewBox="0 0 400 190" role="img" aria-label="Hexagone régulier dans un cercle et triangle équilatéral" font-family="system-ui,sans-serif" font-size="13"><circle cx="110" cy="92" r="78" fill="none" stroke="currentColor" stroke-dasharray="5 4"/><path d="M188 92L149 159.5L71 159.5L32 92L71 24.5L149 24.5Z" fill="#1b5fc4" fill-opacity=".25" stroke="#1b5fc4" stroke-width="2.6"/><path d="M110 92L188 92" stroke="#c0392b" stroke-width="2.6"/><circle cx="110" cy="92" r="3.5" fill="currentColor"/><g fill="currentColor"><text x="96" y="86">O</text><text x="136" y="110" fill="#c0392b">rayon</text><text x="210" y="60">1. Tracer un cercle.</text><text x="210" y="88">2. Garder le même écart</text><text x="226" y="106">de compas.</text><text x="210" y="134">3. Reporter 6 fois sur</text><text x="226" y="152">le cercle, puis relier.</text></g></svg>
+cap:Dans l'hexagone régulier, le côté est égal au rayon.
+= 3. Symétrie, agrandissement
+**Axe de symétrie** : pliage. Carré : 4 axes ; rectangle : 2 ; losange : 2 ; cercle : une infinité. **Translation** : glisser sans tourner. **Agrandir 2 fois** : doubler toutes les longueurs ; l'aire est multipliée par **4**.
+= 4. Rédiger un programme de construction
+« Trace un segment AB de 6 cm. À l'équerre, trace la perpendiculaire en A… »
+=piege Pièges à éviter
+- La diagonale du rectangle n'est pas un axe de symétrie.
+- Un losange a rarement des angles droits.
+=exo Exercices corrigés
+E Quelle figure a quatre côtés égaux mais pas d'angle droit ?
+C Le **losange**.
+E Tracer un carré de 5 cm de côté et ses axes de symétrie. Combien ?
+C **4**.
+E Combien de côtés : pentagone, hexagone, octogone ?
+C 5 ; 6 ; 8.
+E Construire un triangle de côtés 5, 6 et 7 cm. Quels instruments ?
+C Règle et **compas**.
+E Un rectangle de 4 sur 3 cm est agrandi 3 fois. Dimensions et aire ?
+C 12 sur 9 cm ; 108 cm² (9 fois plus).
+E Compter les axes de symétrie d'un triangle équilatéral.
+C **3**.

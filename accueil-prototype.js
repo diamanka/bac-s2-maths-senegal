@@ -498,7 +498,7 @@
     var concPages = statsLinksFrom(concIndex, "concours/").filter(function (p) { return !/(^|\/)cfee(\/|$)/i.test(p); });
     var concHtml = await Promise.all(concPages.map(statsFetch));
     var cfee = statsEmpty();
-    var cfeeDoc = statsParseDoc(await statsFetch("college/cfee/"));
+    var cfeeDoc = statsParseDoc(await statsFetch("college/cfee/annales/"));
     Array.prototype.forEach.call(cfeeDoc.querySelectorAll("details.ann-card"), function (card) {
       statsAdd(cfee, statsIsSubject(card), statsHasCorrection(card));
     });

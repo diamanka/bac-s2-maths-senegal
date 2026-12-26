@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les solides : cube, pavé, cylindre, prisme – Fiche leçon CM2 – CFEE · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📦</div><h1>Les solides : cube, pavé, cylindre, prisme</h1><p>Fiche leçon · CM2 – CFEE · Mathématiques · Fiche 9 · 5 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/cfee/mathematiques/#fiches">← Mathématiques, CM2 – CFEE</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li><b>Face</b>, <b>arête</b>, <b>sommet</b> : trois mots à connaître.</li>
+<li>Cube et pavé droit : <b>6 faces, 12 arêtes, 8 sommets</b>.</li>
+<li><b>Prisme droit</b> : deux bases identiques, faces latérales rectangulaires.</li>
+<li><b>Cylindre</b> : deux disques et un rectangle enroulé.</li>
+<li><b>Développement (patron)</b> : solide déplié à plat.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Les solides</h2>
+<div class="fig"><svg viewBox="0 0 430 160" role="img" aria-label="Cube, pavé, prisme et cylindre" font-family="system-ui,sans-serif" font-size="13"><g fill="#1b5fc4" fill-opacity=".22" stroke="currentColor" stroke-width="2"><path d="M14 50H74V110H14ZM14 50L36 30H96L74 50ZM74 50L96 30V90L74 110Z"/><path d="M118 66H208V110H118ZM118 66L138 46H228L208 66ZM208 66L228 46V90L208 110Z"/><path d="M250 110L276 50L302 110ZM276 50L318 34L344 94L302 110Z"/><path d="M362 40V104C362 116 418 116 418 104V40"/><ellipse cx="390" cy="40" rx="28" ry="10"/></g><g fill="currentColor" text-anchor="middle" font-weight="700"><text x="54" y="142">cube</text><text x="172" y="142">pavé droit</text><text x="296" y="142">prisme</text><text x="390" y="142">cylindre</text></g></svg>
+<p class="cap">Une brique est un pavé ; une boîte de lait, un cylindre.</p></div>
+</section>
+<section class="box"><h2>2. Faces et arêtes</h2>
+<div class="tbl"><table>
+<tr><th>Solide</th><th>Faces</th><th>Arêtes</th><th>Sommets</th></tr>
+<tr><td>cube, pavé</td><td>6</td><td>12</td><td>8</td></tr>
+<tr><td>prisme à base triangulaire</td><td>5</td><td>9</td><td>6</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>3. Aires et volumes</h2>
+<p>Cube : aire totale \(=6\times a\times a\). Pavé : aire latérale \(=(L+l)\times2\times h\). Cylindre : aire latérale \(=d\times3{,}14\times h\).</p>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>Boîte cubique de 10 cm d'arête : aire totale \(6\times100=600\) cm² ; volume 1 000 cm³ = <b>1 L</b>.</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Confondre côté (figure plane) et <b>arête</b> (solide).</li>
+<li>Peindre une pièce : ôter portes et fenêtres, et souvent le sol.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Combien d'arêtes a une boîte d'allumettes ? de faces ?</p>
+<details><summary>Voir le corrigé</summary><p>12 ; 6.</p></details>
+<h3>Exercice 2</h3><p>Aire totale d'un cube de 4 cm d'arête ? Volume ?</p>
+<details><summary>Voir le corrigé</summary><p>96 cm² ; 64 cm³.</p></details>
+<h3>Exercice 3</h3><p>Longueur de fil pour faire un cube en fil de fer de 7 cm d'arête ?</p>
+<details><summary>Voir le corrigé</summary><p>\(12\times7=\mathbf{84}\) cm.</p></details>
+<h3>Exercice 4</h3><p>Peindre les 4 murs d'une classe de 8 m × 6 m × 3 m, avec 14 m² d'ouvertures. Surface ?</p>
+<details><summary>Voir le corrigé</summary><p>\((8+6)\times2\times3-14=\mathbf{70}\) m².</p></details>
+<h3>Exercice 5</h3><p>Dessiner un patron de pavé de 3 × 2 × 1 cm.</p>
+<details><summary>Voir le corrigé</summary><p>Six rectangles : deux de 3 × 2, deux de 3 × 1, deux de 2 × 1.</p></details>
+</section>
+<div><a class="back" href="figures-planes.html">← Géométrie : figures planes et constructions</a> <a class="back" href="problemes.html">Résoudre un problème au CFEE →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Repères du guide pédagogique officiel de l’étape 3 (CM1-CM2, curriculum de l’éducation de base). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>
