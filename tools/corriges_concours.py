@@ -10,6 +10,17 @@ RACINE = Path(__file__).resolve().parent.parent
 SRC = RACINE / 'tools' / 'corriges-concours'
 
 
+def arabe(corps):
+    """Paragraphes, listes, cellules et titres dont la première lettre est arabe : de droite à gauche."""
+    def sens(m):
+        lettre = re.search(r'[A-Za-zÀ-ÿ\u0600-\u06ff]', re.sub(r'<[^>]*>', '', m[3]))
+        ar = lettre and lettre[0] >= '\u0600'
+        return f'<{m[1]}{m[2]} dir="rtl" lang="ar">{m[3]}</{m[1]}>' if ar else m[0]
+    for b in ('ul', 'ol', 'table', 'p', 'h2', 'h3'):
+        corps = re.sub(rf'<({b})((?: [^>]*)?)>(.*?)</{b}>', sens, corps, flags=re.S)
+    return corps
+
+
 def generer(slug, nom):
     """Écrit les pages et renvoie les noms de sujets (sans .pdf) qui ont un corrigé."""
     faits = set()
@@ -21,7 +32,7 @@ def generer(slug, nom):
     prof = lambda s: s.replace('="../../', '="../../../').replace("='../../", "='../../../")
     tete, reste = modele.split('<title>', 1)
     style = reste.split('</title>', 1)[1].split('<body>', 1)[0]
-    style = style.replace('</style>', '.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box .katex .base{margin-top:.22em;margin-bottom:.22em}'
+    style = style.replace('</style>', '.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}'
                           # ouvert sous le sujet (cadre de la page du concours) : ni bandeau ni boutons
                           '.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style>'
                           '<script>if(self!==top)document.documentElement.classList.add("cadre")</script>', 1)
@@ -38,6 +49,8 @@ def generer(slug, nom):
         # milliers, guillemets, ponctuation double et unités insécables, seulement dans le texte : jamais dans les balises, les figures ni les formules
         corps = ''.join(m if m[:1] in '<\\' else re.sub(r'(?<=\d) (?=\d{3}(?!\d))|(?<=«) | (?=»)| (?=[;:!?](?:\s|$))|(?<=\d) (?=(?:F|%|°C|cm|kg|km|m|ha|min)(?![\w]))', '\u00a0', m)
                         for m in re.split(r'(<svg.*?</svg>|<[^>]*>|\\\(.*?\\\))', corps, flags=re.S) if m)
+        if re.search('[\u0600-\u06ff]', corps):
+            corps = arabe(corps)
         t = html.escape(titre)
         page = (prof(tete) + f'<title>{t} – Corrigé rédigé</title>' + prof(style) + f'<body>\n{prof(pilules)}\n'
                 f'<header class="hero"><div class="ico">{icone}</div><h1>{t}</h1><p>Corrigé rédigé, non officiel · {html.escape(nom)}</p></header>\n<main>\n'
