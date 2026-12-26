@@ -205,3 +205,8 @@ Bienvenue Grok ! Pour avancer ensemble sans doublons ni régressions :
 - `robots.txt` déjà correct (Allow: / + Sitemap) : inchangé. Workflow Pages : ne régénère pas le sitemap ; seule une étape de décodage de l’image de partage y est ajoutée (voir plus bas).
 - `sw.js` : cache `bac-s2-v927` (v926 pris entre-temps par le lot du fil défilant), car `index.html` et `bac.html` sont dans CORE.
 - Image PNG : le connecteur GitHub disponible n’écrit que du texte (un PNG envoyé en base64 est stocké tel quel, et un contenu binaire est réencodé en UTF-8 : vérifié sur la branche de test `grok-og-png-test`, non fusionnée). Le PNG exact est donc versionné en base64 dans `assets/og-partage.png.b64`, et `.github/workflows/pages.yml` le décode en `assets/og-partage.png` juste avant la copie vers `_site`. Si un PNG binaire `assets/og-partage.png` est ajouté plus tard au dépôt, cette étape le remplacera par le contenu du `.b64`.
+
+## 26/12/2026 15 h 32 Paris — passage en horaire (6 h à minuit) du workflow GitHub Actions du fil d’actualités
+
+- Demande d’Ousmane : augmenter gratuitement la fréquence du workflow GitHub Actions `.github/workflows/maj-fil-actualites.yml` à une fois par heure (de 6 h à minuit heure de Paris).
+- Cron passé de `0 5 * * *` à `17 5-23 * * *` (UTC, soit toutes les heures de 6 h 17 à 00 h 17 heure de Paris en hiver). Aucun commit ni déploiement Pages si `accueil-fil.json` est inchangé.

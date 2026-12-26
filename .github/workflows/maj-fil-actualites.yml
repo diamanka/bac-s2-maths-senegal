@@ -1,5 +1,5 @@
-# Mise à jour quotidienne du fil d'actualités de l'accueil (accueil-fil.json).
-# 5 h UTC = 6 h heure de Paris en hiver (7 h en été).
+# Mise à jour horaire (6 h à minuit heure de Paris) du fil d'actualités de l'accueil (accueil-fil.json).
+# 5-23 h UTC = 6 h 17 à 00 h 17 heure de Paris en hiver (7 h 17 à 01 h 17 en été).
 # Le script tools/maj-fil-actualites.py interroge les flux officiels, fusionne les
 # annonces manuelles de tools/accueil-fil-manuel.json et réécrit accueil-fil.json.
 # Si le contenu change, le fichier est commité sur main, puis le déploiement
@@ -8,7 +8,7 @@
 name: Mise à jour du fil d'actualités
 on:
   schedule:
-    - cron: "0 5 * * *"
+    - cron: "17 5-23 * * *"
   workflow_dispatch:
 permissions:
   contents: write
