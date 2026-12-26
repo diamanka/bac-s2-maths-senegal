@@ -43,11 +43,13 @@ def main():
             out = RACINE / f"fiches/seconde-{s}-{p['matiere']}"
             out.mkdir(exist_ok=True)
             e = index.setdefault(cle, dict(intro=p['intro'], chapitres=[], pretes={}))
-            e['chapitres'] += p['programme']
-            for i, c in enumerate(L):
+            garde = lambda n: s in p.get('seuls', {}).get(str(n), p['series'])  # leçons réservées à une série
+            e['chapitres'] += [x for n, x in enumerate(p['programme'], 1) if garde(n)]
+            LS = [c for c in L if garde(c['n'])]
+            for i, c in enumerate(LS):
                 t = html.escape(c['titre'])
                 nav = ''.join(f'<a class="back" href="{v["slug"]}.html">{a}{html.escape(v["titre"])}{b}</a> '
-                              for v, a, b in ((L[i-1] if i else None, '← ', ''), (L[i+1] if i + 1 < len(L) else None, '', ' →')) if v)
+                              for v, a, b in ((LS[i-1] if i else None, '← ', ''), (LS[i+1] if i + 1 < len(LS) else None, '', ' →')) if v)
                 corps = c['corps']
                 if p.get('rtl'):
                     corps = re.sub(r'<(p|td|th|b|li)>([^<]*[\u0600-\u06ff][^<]*)</\1>', lambda m: m[0] if re.search('[A-Za-zÀ-ÿ]', m[2])

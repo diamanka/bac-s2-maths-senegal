@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le fonctionnement et l’évolution de l’écosystème – Fiche leçon Seconde L · SVT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔁</div><h1>Le fonctionnement et l’évolution de l’écosystème</h1><p>Fiche leçon · Seconde L · SVT · Leçon 2 · 9 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/l/svt/#fiches">← SVT, Seconde L</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Les <b>facteurs écologiques</b> agissent sur la répartition des êtres vivants : facteurs <b>climatiques</b>, <b>édaphiques</b> (du sol) et <b>biotiques</b> (dus aux êtres vivants).</li>
+<li>La matière et l'énergie passent des <b>producteurs</b> aux <b>consommateurs</b>, puis aux <b>décomposeurs</b>.</li>
+<li>La <b>matière</b> circule en <b>cycle</b> ; l'<b>énergie</b> traverse l'écosystème en <b>flux</b> et se perd en partie sous forme de chaleur à chaque niveau.</li>
+<li><b>Productivité primaire nette = productivité brute − respiration.</b></li>
+<li>Un écosystème <b>évolue</b> : évolution <b>progressive</b> vers le <b>climax</b>, ou <b>régressive</b> quand il se dégrade.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules et repères</h2>
+<div class="tbl"><table>
+<tr><th>Objet</th><th>Formule</th></tr>
+<tr><td>Indice d'aridité de De Martonne</td><td>\(I=\dfrac{P}{T+10}\) (\(P\) : pluie annuelle en mm, \(T\) : température moyenne en °C)</td></tr>
+<tr><td>Mois sec (Gaussen)</td><td>\(P\leq2T\)</td></tr>
+<tr><td>Productivité primaire nette</td><td>\(PPN=PPB-R\)</td></tr>
+<tr><td>Rendement écologique</td><td>\(\dfrac{\text{production du niveau}}{\text{production du niveau précédent}}\times100\), souvent proche de \(10\,\%\)</td></tr>
+<tr><td>Indice \(I\)</td><td>Climat</td></tr>
+<tr><td>moins de 5</td><td>désertique</td></tr>
+<tr><td>5 à 10</td><td>aride (steppe)</td></tr>
+<tr><td>10 à 20</td><td>semi-aride</td></tr>
+<tr><td>20 à 30</td><td>semi-humide</td></tr>
+<tr><td>plus de 30</td><td>humide</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Biomasse</b> : masse de matière vivante par unité de surface (g/m², t/ha).</li>
+<li><b>Productivité</b> : biomasse produite par unité de surface <b>et de temps</b> (t/ha/an).</li>
+<li><b>Autotrophe</b> : fabrique sa matière organique à partir de matière minérale (plantes vertes). <b>Hétérotrophe</b> : se nourrit de matière organique.</li>
+<li><b>Chaîne alimentaire</b> : suite d'êtres vivants dont chacun mange le précédent. <b>Réseau</b> : ensemble de chaînes.</li>
+<li><b>Série</b> : succession des stades de végétation. <b>Climax</b> : stade final, stable, en équilibre avec le climat et le sol.</li>
+</ul>
+</section>
+<section class="box"><h2>1. L'influence des facteurs climatiques</h2>
+<p><b>Le diagramme ombrothermique</b> porte en abscisse les mois, en ordonnée les températures et les pluies, avec l'échelle \(P=2T\). Quand la courbe des pluies passe <b>sous</b> celle des températures, la saison est <b>sèche</b>.</p>
+<p>Exemple d'une station sahélienne :</p>
+<div class="tbl"><table>
+<tr><th>Mois</th><th>J</th><th>F</th><th>M</th><th>A</th><th>M</th><th>J</th><th>J</th><th>A</th><th>S</th><th>O</th><th>N</th><th>D</th></tr>
+<tr><td>P (mm)</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>25</td><td>110</td><td>190</td><td>130</td><td>25</td><td>1</td><td>0</td></tr>
+<tr><td>T (°C)</td><td>24</td><td>26</td><td>29</td><td>31</td><td>33</td><td>33</td><td>30</td><td>29</td><td>29</td><td>30</td><td>28</td><td>25</td></tr>
+</table></div>
+<div class="fig"><svg viewBox="0 0 430 366" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M31 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M63 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M95 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M127 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M159 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M223 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M255 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M287 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M319 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M351 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M383 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M415 351V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 335H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 303H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 271H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 239H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 207H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 175H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 143H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 111H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 79H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 47H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H415" stroke="currentColor" stroke-opacity=".13"/><path d="M15 335H415M31 351V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="19" y="350">0</text><text x="59" y="351">1</text><text x="18" y="308">1</text></g><path d="M31 335L63 335L95 335L127 335L159 331.8L191 295L223 159L255 31L287 127L319 295L351 335L383 335" fill="none" fill-opacity=".18" stroke="#1b5fc4" stroke-width="2.4"/><path d="M31 258.2L63 251.8L95 242.2L127 235.8L159 229.4L191 229.4L223 239L255 242.2L287 242.2L319 239L351 245.4L383 255" fill="none" fill-opacity=".18" stroke="#c0392b" stroke-width="2.4"/></svg>
+<p class="cap">Mois de janvier (0) à décembre (11). Bleu : pluies (1 carreau = 20 mm). Rouge : températures (1 carreau = 10 °C). Saison des pluies : juillet à septembre.</p></div>
+<p>Total : 483 mm ; température moyenne : environ 29 °C. \(I=\dfrac{483}{39}\approx12{,}4\) : climat <b>semi-aride</b>.</p>
+<p><b>Adaptations à la sécheresse</b> : feuilles réduites en épines, racines profondes (jusqu'à plusieurs dizaines de mètres pour certains acacias), chute des feuilles en saison sèche, tronc qui stocke l'eau (baobab). Chez les animaux : vie nocturne, terriers, urine très concentrée.</p>
+</section>
+<section class="box"><h2>2. L'influence des facteurs édaphiques</h2>
+<div class="tbl"><table>
+<tr><th>Propriété du sol</th><th>Effet</th></tr>
+<tr><td>texture sableuse (<b>dior</b>)</td><td>l'eau s'infiltre vite : arachide, mil, niébé</td></tr>
+<tr><td>texture argileuse (<b>deck</b>, sols de vallée)</td><td>retient l'eau : sorgho, riz</td></tr>
+<tr><td>salinité (<b>tannes</b>)</td><td>seules survivent des plantes résistantes au sel, comme les tamaris</td></tr>
+<tr><td>richesse en humus</td><td>végétation dense</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>3. L'influence des facteurs biotiques</h2>
+<p><b>Relations entre êtres vivants</b> :</p>
+<div class="tbl"><table>
+<tr><th>Relation</th><th>Bénéfice</th><th>Exemple</th></tr>
+<tr><td><b>symbiose</b></td><td>les deux, association durable et nécessaire</td><td>bactéries Rhizobium et racines de l'arachide ou du niébé</td></tr>
+<tr><td><b>mutualisme</b> (coopération)</td><td>les deux, non obligatoire</td><td>pique-bœuf et bétail</td></tr>
+<tr><td><b>commensalisme</b></td><td>l'un seul, sans nuire à l'autre</td><td>orchidée fixée sur un arbre</td></tr>
+<tr><td><b>prédation</b></td><td>l'un mange l'autre</td><td>chat sauvage et rongeur</td></tr>
+<tr><td><b>parasitisme</b></td><td>l'un vit aux dépens de l'autre</td><td>striga sur le mil, ténia, tique</td></tr>
+<tr><td><b>compétition</b></td><td>aucun</td><td>mauvaises herbes et cultures</td></tr>
+</table></div>
+<p>Les êtres vivants <b>modifient</b> aussi le milieu : vers de terre et termites aèrent le sol, l'homme défriche ou reboise.</p>
+</section>
+<section class="box"><h2>4. Production et pyramides</h2>
+<div class="fig"><svg viewBox="0 0 420 246" role="img" aria-label="Une chaîne alimentaire de savane" font-family="system-ui,sans-serif"><rect x="20" y="8" width="380" height="38" rx="10" fill="#1b5fc4"/><text x="210" y="32" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Herbe : producteur primaire</text><path d="M210 46V60M203 56L210 64L217 56" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="66" width="380" height="56" rx="10" fill="#1e8449"/><text x="210" y="90" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Criquet : consommateur de 1er ordre</text><text x="210" y="108" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">(producteur secondaire)</text><path d="M210 122V136M203 132L210 140L217 132" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="142" width="380" height="38" rx="10" fill="#b9770e"/><text x="210" y="166" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Lézard : consommateur de 2e ordre</text><path d="M210 180V194M203 190L210 198L217 190" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="200" width="380" height="38" rx="10" fill="#7d3c98"/><text x="210" y="224" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Faucon : consommateur de 3e ordre</text></svg>
+<p class="cap">Une chaîne alimentaire de savane</p></div>
+<div class="fig"><svg viewBox="0 0 420 168" role="img" aria-label="Pyramide des biomasses (en kg par hectare)" font-family="system-ui,sans-serif"><rect x="125" y="8" width="170" height="35" rx="5" fill="#1b5fc4"/><text x="210" y="30" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Faucon : 0,1</text><rect x="87" y="47" width="247" height="35" rx="5" fill="#1e8449"/><text x="210" y="69" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Lézards : 4</text><rect x="48" y="86" width="323" height="35" rx="5" fill="#b9770e"/><text x="210" y="108" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Criquets : 60</text><rect x="10" y="125" width="400" height="35" rx="5" fill="#7d3c98"/><text x="210" y="147" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Herbe : 1 500</text></svg>
+<p class="cap">Pyramide des biomasses (en kg par hectare)</p></div>
+<p><b>Pourquoi rétrécit-elle ?</b> À chaque niveau, une partie de la matière est perdue : non consommée, rejetée dans les excréments, ou « brûlée » par la <b>respiration</b>. C'est pourquoi les chaînes dépassent rarement cinq maillons.</p>
+<p><b>Facteurs de la production primaire</b> : lumière, eau, dioxyde de carbone, température, sels minéraux. Au Sahel, le facteur limitant est l'<b>eau</b>.</p>
+</section>
+<section class="box"><h2>5. Le cycle de la matière : l'exemple du carbone</h2>
+<div class="fig"><svg viewBox="0 0 420 356" role="img" aria-label="Le cycle du carbone" font-family="system-ui,sans-serif"><circle cx="210" cy="178" r="138" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="2.6"/><path d="M280 66L296 70L287 56Z" fill="currentColor"/><path d="M338 210L339 226L350 214Z" fill="currentColor"/><path d="M219 310L204 316L219 322Z" fill="currentColor"/><path d="M87 227L77 215L76 231Z" fill="currentColor"/><path d="M125 76L134 63L118 67Z" fill="currentColor"/><rect x="148" y="9" width="124" height="62" rx="12" fill="#1b5fc4"/><text x="210" y="29" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">CO₂ de l&#x27;air</text><text x="210" y="44" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">(ou dissous</text><text x="210" y="60" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">dans l&#x27;eau)</text><rect x="279" y="104" width="124" height="62" rx="12" fill="#1e8449"/><text x="341" y="124" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Plantes vertes</text><text x="341" y="140" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">(photo-</text><text x="341" y="155" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">synthèse)</text><rect x="229" y="259" width="124" height="62" rx="12" fill="#b9770e"/><text x="291" y="278" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Matière</text><text x="291" y="294" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">organique des</text><text x="291" y="310" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">animaux</text><rect x="67" y="259" width="124" height="62" rx="12" fill="#7d3c98"/><text x="129" y="278" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Micro-</text><text x="129" y="294" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">organismes du</text><text x="129" y="310" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">sol</text><rect x="17" y="112" width="124" height="46" rx="12" fill="#c0392b"/><text x="79" y="132" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Respiration et</text><text x="79" y="148" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">combustion</text></svg>
+<p class="cap">Le cycle du carbone</p></div>
+<ul>
+<li>La <b>photosynthèse</b> prend du \(\text{CO}_2\) ; la <b>respiration</b>, la <b>fermentation</b> et la <b>combustion</b> en rejettent.</li>
+<li>Une partie du carbone est stockée longtemps : pétrole, charbon, gaz, calcaire.</li>
+<li>En brûlant ces combustibles et les forêts, l'homme augmente le \(\text{CO}_2\) de l'air : il renforce l'<b>effet de serre</b>.</li>
+</ul>
+<p>Sans <b>décomposeurs</b>, la matière organique s'accumulerait et les sels minéraux ne retourneraient pas au sol.</p>
+</section>
+<section class="box"><h2>6. L'évolution des écosystèmes</h2>
+<div class="fig"><svg viewBox="0 0 420 304" role="img" aria-label="Évolution progressive d&#x27;un champ abandonné (jachère)" font-family="system-ui,sans-serif"><rect x="20" y="8" width="380" height="38" rx="10" fill="#1b5fc4"/><text x="210" y="32" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Sol nu</text><path d="M210 46V60M203 56L210 64L217 56" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="66" width="380" height="38" rx="10" fill="#1e8449"/><text x="210" y="90" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Herbes annuelles</text><path d="M210 104V118M203 114L210 122L217 114" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="124" width="380" height="38" rx="10" fill="#b9770e"/><text x="210" y="148" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Herbes vivaces et petits arbustes</text><path d="M210 162V176M203 172L210 180L217 172" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="182" width="380" height="38" rx="10" fill="#7d3c98"/><text x="210" y="206" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Savane arbustive puis arborée</text><path d="M210 220V234M203 230L210 238L217 230" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="240" width="380" height="56" rx="10" fill="#c0392b"/><text x="210" y="264" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Climax : végétation stable, en équilibre avec</text><text x="210" y="282" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">le climat</text></svg>
+<p class="cap">Évolution progressive d'un champ abandonné (jachère)</p></div>
+<ul>
+<li><b>Progressive</b> : la biomasse et la diversité augmentent, le sol s'enrichit.</li>
+<li><b>Régressive</b> : surpâturage, feux répétés, coupe de bois ou sécheresse ramènent l'écosystème à un stade plus pauvre, jusqu'au sol nu.</li>
+</ul>
+<p><b>Protéger les écosystèmes</b> : parcs nationaux et réserves, mise en défens (interdire temporairement le pâturage et la coupe), reboisement, foyers améliorés, lutte contre les feux de brousse.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : productivité</h2>
+<p>Une prairie a une productivité brute de \(20\) t/ha/an ; la respiration en consomme \(12\). \(PPN=20-12=8\) t/ha/an. Si les herbivores produisent \(0{,}8\) t/ha/an, le rendement est \(\dfrac{0{,}8}8=10\,\%\).</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Diagramme ombrothermique : repérer les mois où \(P&gt;2T\) ; nommer les saisons ; calculer \(I\).</li>
+<li>Chaîne alimentaire : la flèche signifie « <b>est mangé par</b> » ; commencer toujours par un végétal vert.</li>
+<li>Pour une évolution : citer les stades, la cause, puis dire si elle est progressive ou régressive.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Tracer les flèches d'une chaîne alimentaire à l'envers.</li>
+<li>Dire que les plantes respirent seulement la nuit : elles respirent <b>jour et nuit</b>.</li>
+<li>Parler du « cycle de l'énergie » : l'énergie ne revient pas, elle se dissipe.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Relations</h3><p>Nommer la relation : a) tique sur une vache ; b) lion et antilope ; c) Rhizobium et niébé ; d) deux espèces d'herbes sur le même sol pauvre ; e) striga et mil.</p>
+<details><summary>Voir le corrigé</summary><p>a) parasitisme ; b) prédation ; c) symbiose ; d) compétition ; e) parasitisme.</p></details>
+<h3>Exercice 2 · Chaînes</h3><p>Avec : herbe, sauterelle, grenouille, serpent, aigle, rat, écrire deux chaînes alimentaires et montrer qu'elles forment un réseau.</p>
+<details><summary>Voir le corrigé</summary><p>herbe → sauterelle → grenouille → serpent → aigle ; herbe → rat → serpent → aigle.</p><p>Elles ont en commun l'herbe, le serpent et l'aigle : c'est un <b>réseau trophique</b>.</p></details>
+<h3>Exercice 3 · Indice d'aridité</h3><p>Station A : P = 1 200 mm, T = 27 °C. Station B : P = 250 mm, T = 29 °C. Calculer les indices et conclure.</p>
+<details><summary>Voir le corrigé</summary><p>A : \(\dfrac{1200}{37}\approx\mathbf{32}\), <b>humide</b> (sud du pays).</p><p>B : \(\dfrac{250}{39}\approx\mathbf{6{,}4}\), <b>aride</b> (nord).</p></details>
+<h3>Exercice 4 · Diagramme</h3><p>D'après le tableau de la fiche, quels mois sont humides ? Pourquoi le mil est-il semé en juin et récolté vers octobre ?</p>
+<details><summary>Voir le corrigé</summary><p>\(P&gt;2T\) : <b>juillet, août, septembre</b> (\(110&gt;60\) ; \(190&gt;58\) ; \(130&gt;58\)).</p><p>La plante a besoin d'eau pendant sa croissance et de temps sec pour la maturation et la récolte.</p></details>
+<h3>Exercice 5 · Productivité</h3><p>Un champ reçoit de quoi produire \(15\) t/ha/an de matière brute ; la respiration en utilise \(45\,\%\). Calculer la PPN, puis la masse de criquets possible avec un rendement de \(10\,\%\).</p>
+<details><summary>Voir le corrigé</summary><p>\(R=6{,}75\) ; \(PPN=\mathbf{8{,}25}\) t/ha/an.</p><p>\(\mathbf{0{,}825}\) t/ha/an.</p></details>
+<h3>Exercice 6 · Pyramide</h3><p>Dans un étang : algues 800 kg, petits animaux 90 kg, petits poissons 12 kg, gros poissons 1,5 kg. Calculer les rendements d'un niveau à l'autre. Pourquoi est-il plus avantageux, pour nourrir beaucoup de monde, de manger des végétaux ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\approx11\,\%\) ; \(\approx13\,\%\) ; \(12{,}5\,\%\).</p><p>À chaque maillon, environ 90 % de la matière est perdue : une chaîne <b>courte</b> nourrit plus de personnes.</p></details>
+<h3>Exercice 7 · Carbone</h3><p>Quelles sont les conséquences d'un feu de brousse sur le cycle du carbone et sur le sol ?</p>
+<details><summary>Voir le corrigé</summary><p>Le carbone des plantes retourne brutalement dans l'air (\(\text{CO}_2\)) ; il y a moins de photosynthèse ensuite.</p><p>L'humus et les décomposeurs sont détruits, le sol nu est exposé à l'érosion.</p></details>
+<h3>Exercice 8 · Évolution</h3><p>Une forêt claire est coupée pour le charbon, puis pâturée chaque année. Dix ans après, il reste des herbes rares et un sol dur. Nommer cette évolution, donner ses causes et deux solutions.</p>
+<details><summary>Voir le corrigé</summary><p>Évolution <b>régressive</b>, due à la coupe et au surpâturage.</p><p>Mise en défens, reboisement, foyers améliorés ou gaz pour réduire la demande de charbon, rotation des pâturages.</p></details>
+<h3>Exercice 9 · Synthèse</h3><p>« La matière circule, l'énergie s'écoule. » Expliquer en quelques lignes.</p>
+<details><summary>Voir le corrigé</summary><p>Les atomes de carbone, d'azote… passent des minéraux aux êtres vivants, puis reviennent au sol et à l'air grâce aux décomposeurs : c'est un <b>cycle</b>.</p><p>L'énergie vient du Soleil, passe par la photosynthèse, puis se perd en chaleur à chaque niveau : elle doit être apportée <b>sans cesse</b>.</p></details>
+</section>
+<div><a class="back" href="structure-ecosysteme.html">← La structure d’un écosystème</a> <a class="back" href="ecosystemes-senegal.html">La diversité et la répartition des écosystèmes au Sénégal →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Leçons du programme national de SVT du second cycle (classe de Seconde). Valeurs chiffrées arrondies, à titre de repères. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

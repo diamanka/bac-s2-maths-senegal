@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La structure d’un écosystème – Fiche leçon Seconde L · SVT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🌿</div><h1>La structure d’un écosystème</h1><p>Fiche leçon · Seconde L · SVT · Leçon 1 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/l/svt/#fiches">← SVT, Seconde L</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li><b>Écosystème = biotope + biocénose</b> : un milieu de vie et l'ensemble des êtres vivants qui l'occupent, en relation entre eux et avec ce milieu.</li>
+<li>Le <b>peuplement végétal</b> s'organise <b>verticalement</b> en <b>strates</b> et <b>horizontalement</b> en <b>groupements</b>.</li>
+<li>L'<b>aire minimale</b> est la plus petite surface qui contient presque toutes les espèces d'un groupement homogène.</li>
+<li><b>Abondance</b>, <b>dominance</b>, <b>fréquence</b> et <b>densité</b> permettent de décrire un peuplement avec des nombres.</li>
+<li>La <b>niche écologique</b> d'une espèce, c'est son « adresse » et son « métier » : où elle vit, ce qu'elle mange, quand elle est active.</li>
+</ul>
+</section>
+<section class="box"><h2>Repères à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Paramètre</th><th>Calcul</th><th>Ce qu'il mesure</th></tr>
+<tr><td>Densité</td><td>nombre d'individus ÷ surface</td><td>combien par m² ou par hectare</td></tr>
+<tr><td>Fréquence d'une espèce</td><td>(relevés où elle est présente ÷ nombre total de relevés) × 100</td><td>sa régularité</td></tr>
+<tr><td>Abondance relative</td><td>(individus de l'espèce ÷ total des individus) × 100</td><td>sa part dans le peuplement</td></tr>
+<tr><td>Dominance (recouvrement)</td><td>surface couverte par l'espèce ÷ surface étudiée × 100</td><td>la place qu'elle occupe</td></tr>
+<tr><td>Fréquence</td><td>Classe</td><td>Espèce dite</td></tr>
+<tr><td>plus de 75 %</td><td>4 et 5</td><td><b>constante</b></td></tr>
+<tr><td>50 à 75 %</td><td>3</td><td>accessoire fréquente</td></tr>
+<tr><td>25 à 50 %</td><td>2</td><td>accessoire</td></tr>
+<tr><td>moins de 25 %</td><td>1</td><td>accidentelle</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Biotope</b> : milieu physique (sol, eau, lumière, température). <b>Biocénose</b> : tous les êtres vivants du milieu.</li>
+<li><b>Population</b> : individus d'une <b>même espèce</b> vivant au même endroit. <b>Peuplement</b> : ensemble de populations.</li>
+<li><b>Strate</b> : étage de végétation ou de faune. <b>Groupement homogène</b> : végétation d'aspect et de composition réguliers. <b>Groupement hétérogène</b> : mosaïque de végétations différentes.</li>
+<li><b>Microclimat</b> : conditions particulières (ombre, humidité) d'un petit endroit, par exemple sous un arbre.</li>
+<li><b>Quadrat</b> : carré de surface connue où l'on fait les relevés.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Biotope et biocénose</h2>
+<div class="fig"><svg viewBox="0 0 420 265" role="img" aria-label="L&#x27;écosystème « mare temporaire »" font-family="system-ui,sans-serif"><path d="M100 40V48H20V231" stroke="currentColor" stroke-width="2" fill="none"/><rect x="60" y="6" width="300" height="34" rx="10" fill="#1d2540"/><text x="210" y="28" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">L&#x27;écosystème « mare temporaire »</text><path d="M20 80H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="56" width="150" height="48" rx="8" fill="#1b5fc4"/><text x="115" y="85" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Biotope</text><rect x="196" y="56" width="216" height="48" rx="8" fill="#1b5fc4" fill-opacity=".14" stroke="#1b5fc4"/><text x="204" y="76" text-anchor="start" fill="currentColor" font-size="13">eau, vase, lumière,</text><text x="204" y="93" text-anchor="start" fill="currentColor" font-size="13">température, sels dissous</text><path d="M20 128H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="112" width="150" height="31" rx="8" fill="#1e8449"/><text x="115" y="132" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Producteurs</text><rect x="196" y="112" width="216" height="31" rx="8" fill="#1e8449" fill-opacity=".14" stroke="#1e8449"/><text x="204" y="132" text-anchor="start" fill="currentColor" font-size="13">nénuphars, algues, roseaux</text><path d="M20 175H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="151" width="150" height="48" rx="8" fill="#b9770e"/><text x="115" y="180" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Consommateurs</text><rect x="196" y="151" width="216" height="48" rx="8" fill="#b9770e" fill-opacity=".14" stroke="#b9770e"/><text x="204" y="171" text-anchor="start" fill="currentColor" font-size="13">têtards, poissons, hérons,</text><text x="204" y="188" text-anchor="start" fill="currentColor" font-size="13">insectes</text><path d="M20 231H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="207" width="150" height="48" rx="8" fill="#7d3c98"/><text x="115" y="236" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Décomposeurs</text><rect x="196" y="207" width="216" height="48" rx="8" fill="#7d3c98" fill-opacity=".14" stroke="#7d3c98"/><text x="204" y="227" text-anchor="start" fill="currentColor" font-size="13">bactéries et champignons de</text><text x="204" y="244" text-anchor="start" fill="currentColor" font-size="13">la vase</text></svg>
+<p class="cap">L'écosystème « mare temporaire »</p></div>
+<p>Un écosystème peut être très grand (forêt, océan) ou très petit (un tronc mort, un aquarium). La <b>biosphère</b> est l'ensemble de tous les écosystèmes de la planète.</p>
+</section>
+<section class="box"><h2>2. L'organisation verticale des végétaux</h2>
+<div class="fig"><svg viewBox="0 0 420 260" role="img" aria-label="Les strates de végétation" font-family="system-ui,sans-serif" font-size="13"><rect x="0" y="215" width="420" height="40" fill="#8d6e63" fill-opacity=".5"/><g stroke="currentColor" stroke-opacity=".3" stroke-dasharray="5 5"><path d="M0 110H420M0 165H420M0 205H420"/></g><g><rect x="78" y="80" width="14" height="136" fill="#795548"/><ellipse cx="85" cy="58" rx="56" ry="40" fill="#1e8449"/><path d="M196 216V160M196 190L180 170M196 184L214 164" stroke="#795548" stroke-width="5"/><ellipse cx="196" cy="150" rx="32" ry="20" fill="#43a047"/><path d="M262 216Q258 196 252 188M266 216V184M270 216Q276 196 284 190M296 216Q292 198 288 192M300 216V188" stroke="#7cb342" stroke-width="4" fill="none"/><path d="M30 215Q36 206 42 215M118 215Q124 206 130 215M146 215Q152 207 158 215" stroke="#33691e" stroke-width="5"/></g><path d="M85 216V246M85 222L62 240M85 222L110 240M196 216V234M266 216V226" stroke="#5d4037" stroke-width="3"/><g fill="currentColor"><text x="306" y="66">arborescente</text><text x="306" y="84">(plus de 7 m)</text><text x="306" y="132">arbustive</text><text x="306" y="150">(1 à 7 m)</text><text x="306" y="186">herbacée</text><text x="312" y="210" font-size="11">muscinale (mousses)</text><text x="306" y="242">souterraine</text></g></svg>
+<p class="cap">Cinq strates, du sol à la cime des grands arbres. Les limites de hauteur varient un peu selon les auteurs.</p></div>
+<p><b>Pourquoi cette organisation ?</b> Les plantes se partagent la <b>lumière</b>. En haut, elle est forte ; au sol, seules poussent les espèces qui supportent l'ombre. Sous terre, les racines se partagent l'eau à des profondeurs différentes.</p>
+</section>
+<section class="box"><h2>3. L'organisation horizontale : l'aire minimale</h2>
+<p>On délimite un carré de 1 m² et on compte les espèces. On <b>double</b> la surface (2, 4, 8, 16, 32 m²…) et on ajoute les espèces nouvelles.</p>
+<div class="tbl"><table>
+<tr><th>Surface (m²)</th><th>1</th><th>2</th><th>4</th><th>8</th><th>16</th><th>32</th><th>64</th></tr>
+<tr><td>Nombre d'espèces</td><td>5</td><td>8</td><td>12</td><td>16</td><td>18</td><td>19</td><td>19</td></tr>
+</table></div>
+<div class="fig"><svg viewBox="0 0 360 338" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M37 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M81 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M125 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M169 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M213 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M257 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M301 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M345 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 323H345" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H345" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H345" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H345" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H345" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H345" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H345" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H345" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H345M37 323V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="25" y="294">0</text><text x="77" y="295">1</text><text x="24" y="240">1</text></g><path d="M37 224L81 191L125 147L169 103L213 81L257 70L301 70" fill="none" fill-opacity=".18" stroke="#16a085" stroke-width="2.4"/><path d="M213 279L213 81" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="6 4"/><circle cx="213" cy="81" r="4" fill="#c0392b"/><text x="220" y="74" fill="currentColor" font-weight="700">A</text></svg>
+<p class="cap">Nombre d'espèces (1 carreau = 4 espèces) en fonction de la surface (1 carreau = 1 doublement). À partir de A (16 m²), la courbe s'aplatit : c'est l'aire minimale.</p></div>
+<p>Au-delà, chercher sur une plus grande surface n'apporte presque plus d'espèces nouvelles. L'aire minimale vaut quelques m² pour une prairie, plusieurs centaines pour une forêt.</p>
+</section>
+<section class="box"><h2>4. Le peuplement animal</h2>
+<p>Les animaux aussi occupent des <b>étages</b> : rapaces et singes dans la cime, oiseaux nichant dans les arbustes, criquets et rongeurs dans l'herbe, termites et vers dans le sol. Certains changent d'étage entre le jour et la nuit.</p>
+<p><b>Techniques d'étude</b> : filet à papillons, pièges à fosse pour les insectes marcheurs, observation à la jumelle, relevé des traces et des nids. On relâche les animaux après les avoir comptés.</p>
+<p><b>Capture–recapture</b> : on capture \(M\) individus, on les marque et on les relâche. Plus tard, on en capture \(n\), dont \(m\) sont marqués. La population est estimée à \(N=\dfrac{M\times n}{m}\).</p>
+</section>
+<section class="box"><h2>5. Peuplement et conditions du milieu</h2>
+<p>Sous un grand baobab, l'ombre abaisse la température et garde l'humidité : on y trouve d'autres herbes qu'en plein soleil. Les feuilles mortes enrichissent le sol. Chaque <b>microclimat</b> abrite donc une petite communauté particulière.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : fréquence et densité</h2>
+<p>Dans 20 quadrats de 1 m², l'herbe « cram-cram » est présente dans 16 et on a compté 240 pieds. Fréquence : \(\dfrac{16}{20}\times100=80\,\%\), espèce <b>constante</b>. Densité : \(\dfrac{240}{20}=12\) pieds par m².</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Lire le <b>titre</b> et les <b>axes</b> du graphique ou du tableau.</li>
+<li>Décrire : augmentation, diminution, palier, avec des <b>valeurs</b>.</li>
+<li>Expliquer en reliant au milieu (lumière, eau, sol).</li>
+<li>Conclure en répondant à la question posée.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Confondre <b>population</b> (une seule espèce) et <b>peuplement</b> (plusieurs).</li>
+<li>Confondre <b>niche</b> et habitat : l'habitat est seulement l'adresse.</li>
+<li>Fréquence et densité ne disent pas la même chose : une espèce rare peut former une seule grande touffe.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Définitions</h3><p>Définir : biotope, biocénose, écosystème, strate, population.</p>
+<details><summary>Voir le corrigé</summary><p>Biotope : milieu physique et chimique. Biocénose : ensemble des êtres vivants du milieu. Écosystème : biotope et biocénose avec leurs relations.</p><p>Strate : étage de végétation. Population : individus d'une même espèce vivant au même endroit.</p></details>
+<h3>Exercice 2 · Classer</h3><p>Classer en éléments du biotope ou de la biocénose : température, criquet, sable, acacia, salinité de l'eau, bactéries, vent, crabe.</p>
+<details><summary>Voir le corrigé</summary><p>Biotope : température, sable, salinité, vent.</p><p>Biocénose : criquet, acacia, bactéries, crabe.</p></details>
+<h3>Exercice 3 · Strates</h3><p>À quelle strate appartiennent : un rônier de 15 m, une touffe de mil sauvage, un jeune arbuste de 2 m, une mousse sur une pierre, un tubercule ?</p>
+<details><summary>Voir le corrigé</summary><p>Arborescente ; herbacée ; arbustive ; muscinale ; souterraine.</p></details>
+<h3>Exercice 4 · Aire minimale</h3><p>Un élève trouve : 1 m² : 4 espèces ; 2 : 7 ; 4 : 11 ; 8 : 13 ; 16 : 13 ; 32 : 14. Tracer la courbe et donner l'aire minimale. À quoi sert-elle ?</p>
+<details><summary>Voir le corrigé</summary><p>La courbe monte vite puis s'aplatit vers <b>8 m²</b>.</p><p>Elle donne la surface de quadrat suffisante pour représenter tout le groupement, sans perdre de temps.</p></details>
+<h3>Exercice 5 · Fréquence</h3><p>Une espèce est présente dans 9 relevés sur 30. Calculer sa fréquence et la classer. Une autre a une fréquence de 90 % : dans combien de relevés est-elle présente ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac9{30}\times100=\mathbf{30\,\%}\) : espèce <b>accessoire</b>.</p><p>\(\mathbf{27}\) relevés.</p></details>
+<h3>Exercice 6 · Densité et abondance</h3><p>Sur 100 m² de savane, on compte 6 acacias, 10 nger (Guiera senegalensis) et 4 baobabs. Calculer la densité des acacias à l'hectare et l'abondance relative de chaque espèce.</p>
+<details><summary>Voir le corrigé</summary><p>\(6\) pour 100 m², soit \(\mathbf{600}\) par hectare.</p><p>Total 20 : acacias <b>30 %</b>, nger <b>50 %</b>, baobabs <b>20 %</b>.</p></details>
+<h3>Exercice 7 · Capture–recapture</h3><p>On marque 40 criquets et on les relâche. Le lendemain, sur 50 criquets capturés, 8 sont marqués. Estimer la population. Quelle condition faut-il respecter ?</p>
+<details><summary>Voir le corrigé</summary><p>\(N=\dfrac{40\times50}8=\mathbf{250}\) criquets.</p><p>Il faut que les individus marqués se mélangent bien aux autres, sans entrées ni sorties importantes, et que la marque ne les gêne pas.</p></details>
+<h3>Exercice 8 · Expliquer</h3><p>Sous un manguier très touffu, l'herbe est rare ; à quelques mètres, elle est abondante. Proposer une explication et une expérience pour la vérifier.</p>
+<details><summary>Voir le corrigé</summary><p>Le feuillage arrête la <b>lumière</b> (et les racines prennent l'eau).</p><p>Mesurer l'éclairement aux deux endroits, ou élaguer une partie de l'arbre et comparer la repousse avec un témoin non élagué, arrosé de la même façon.</p></details>
+</section>
+<div><a class="back" href="fonctionnement-evolution-ecosysteme.html">Le fonctionnement et l’évolution de l’écosystème →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Leçons du programme national de SVT du second cycle (classe de Seconde). Valeurs chiffrées arrondies, à titre de repères. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

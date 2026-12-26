@@ -1,0 +1,77 @@
+# L’espèce et la variation | 🦓
+= À retenir
+- Une **espèce** est un ensemble d'individus qui se ressemblent, peuvent se reproduire entre eux **dans la nature** et donner une descendance **fertile**.
+- Les individus d'une même espèce ne sont pas identiques : c'est la **variation**.
+- **Somation** : variation due au **milieu**, **non héréditaire**. **Mutation** : variation brusque du matériel génétique, **héréditaire** si elle touche les cellules reproductrices.
+- Un caractère **quantitatif** se mesure (taille, masse) ; un caractère **qualitatif** se décrit (couleur, groupe sanguin).
+- La **biométrie** étudie les variations avec des nombres : distribution de fréquences, moyenne, variance, **écart type**.
+= Formules à connaître
+|Paramètre|Formule|
+|Moyenne|$\bar x=\dfrac{\sum n_ix_i}{N}$|
+|Variance|$V=\dfrac{\sum n_i(x_i-\bar x)^2}N=\dfrac{\sum n_ix_i^2}N-\bar x^2$|
+|Écart type|$\sigma=\sqrt V$|
+|Mode|classe ou valeur la plus fréquente|
+|Loi normale|environ $68\,\%$ des individus entre $\bar x-\sigma$ et $\bar x+\sigma$ ; $95\,\%$ entre $\bar x-2\sigma$ et $\bar x+2\sigma$|
+= Vocabulaire clé
+- **Variation continue** : toutes les valeurs intermédiaires existent (taille). **Discontinue** : valeurs séparées (nombre de pétales, groupe sanguin).
+- **Hybride** : descendant de deux espèces ou variétés différentes.
+- **Lignée pure** : ensemble d'individus de même patrimoine génétique pour le caractère étudié, qui le transmettent sans changement ; chez les plantes, elle s'obtient par autofécondations répétées.
+- **Polygone de fréquences** : ligne qui joint les milieux des sommets de l'histogramme.
+- **Biométrie** : application des statistiques aux êtres vivants.
+= 1. La notion d'espèce
+|Critère|Exemple|Limite|
+|ressemblance (morphologie)|deux moutons se ressemblent|un chihuahua et un berger allemand sont de la même espèce|
+|interfécondité|deux chiens de races différentes ont des chiots fertiles|ne s'applique pas aux fossiles ni aux bactéries|
+|descendance fertile|âne × jument → **mulet**, presque toujours stérile : l'âne et le cheval sont deux espèces| |
+|génétique|même nombre de chromosomes, ADN très proche|demande un laboratoire|
+**Nommer une espèce** : deux mots latins (Linné) : genre avec majuscule, espèce avec minuscule. Homo sapiens (l'homme), Arachis hypogaea (l'arachide), Adansonia digitata (le baobab).
+Hiérarchie : règne, embranchement, classe, ordre, famille, genre, **espèce**. En dessous : races, variétés.
+= 2. Deux types de variations
+arbre: Les variations | Somations = causées par le milieu ; non transmises ; exemples : peau bronzée, muscles d'un sportif, arbre penché par le vent | Mutations = changement de l'ADN ou des chromosomes ; transmissibles ; exemples : albinisme, mouton à pattes courtes, résistance d'un insecte
+**Comment les distinguer ?** On cultive les descendants dans le **même milieu**. Expérience : un pissenlit de montagne est petit ; on le coupe en deux, on plante une moitié en plaine : elle devient grande. La petite taille était une **somation**.
+L'**albinisme** est une mutation : la peau produit peu ou pas de mélanine. Ce n'est ni une maladie contagieuse ni une malédiction. Les personnes atteintes d'albinisme doivent se protéger du soleil et ont droit au même respect que tous.
+= 3. Représenter une distribution
+Longueur de $100$ gousses d'arachide d'un même champ :
+|Longueur (mm)|20–24|24–28|28–32|32–36|36–40|40–44|
+|Effectif|6|16|30|28|14|6|
+|Centre $x_i$|22|26|30|34|38|42|
+svg:<svg viewBox="0 0 420 240" role="img" aria-label="Histogramme et polygone de fréquences des longueurs de gousses" font-family="system-ui,sans-serif" font-size="13"><path d="M40 10V205H410" fill="none" stroke="currentColor" stroke-width="2"/><g fill="#1e8449" fill-opacity=".55" stroke="#1e8449" stroke-width="1.5"><rect x="70" y="169" width="50" height="36"/><rect x="120" y="109" width="50" height="96"/><rect x="170" y="25" width="50" height="180"/><rect x="220" y="37" width="50" height="168"/><rect x="270" y="121" width="50" height="84"/><rect x="320" y="169" width="50" height="36"/></g><path d="M45 205L95 169L145 109L195 25L245 37L295 121L345 169L395 205" fill="none" stroke="#c0392b" stroke-width="3"/><g fill="currentColor" text-anchor="middle"><text x="70" y="222">20</text><text x="120" y="222">24</text><text x="170" y="222">28</text><text x="220" y="222">32</text><text x="270" y="222">36</text><text x="320" y="222">40</text><text x="370" y="222">44</text><text x="26" y="88">20</text><text x="26" y="30">30</text><text x="26" y="150">10</text><text x="330" y="60" fill="#c0392b" font-weight="700">polygone</text><text x="380" y="238" font-size="11">mm</text></g></svg>
+cap:Histogramme (vert) et polygone de fréquences (rouge) : une courbe « en cloche », avec un seul mode.
+**Lecture** : une courbe à **un seul sommet** (unimodale) indique en général une population **homogène**. **Deux sommets** (bimodale) : la population est **hétérogène**, c'est sans doute un mélange de deux races ou variétés.
+= 4. Calculer les paramètres
+$\sum n_ix_i=132+416+900+952+532+252=3\,184$, donc $\bar x=31{,}84$ mm.
+$\sum n_ix_i^2=2\,904+10\,816+27\,000+32\,368+20\,216+10\,584=103\,888$.
+$V=1\,038{,}88-31{,}84^2=1\,038{,}88-1\,013{,}79\approx25{,}1$ ; $\sigma\approx5$ mm.
+Environ $68\,\%$ des gousses mesurent donc entre $26{,}8$ et $36{,}8$ mm.
+= 5. Applications : la sélection
+chaine: Obtenir une lignée pure d'arachide à longues gousses | Population hétérogène : on mesure toutes les gousses | On garde les plants qui donnent les plus longues | Autofécondation, semis séparé de la descendance de chaque plant | On recommence : l'écart type diminue | Lignée pure : la moyenne ne change plus, même si l'on choisit les plus longues
+Dans une **lignée pure**, les différences qui restent sont des **somations** : sélectionner n'a plus d'effet (expériences de Johannsen sur le haricot).
+Au Sénégal, l'**ISRA** sélectionne des variétés d'arachide, de mil et de niébé précoces ou résistantes à la sécheresse. On croise aussi des races de vaches locales et étrangères pour améliorer la production de lait.
+=ex Exemple résolu : comparer deux lots
+Lot A : $\bar x=32$ mm, $\sigma=2$. Lot B : $\bar x=32$ mm, $\sigma=7$. Même moyenne, mais A est beaucoup plus **homogène** : il est proche d'une lignée pure, B est un mélange. Un agriculteur qui veut des gousses régulières choisit A ; un sélectionneur préfère B, où il pourra trier.
+=meth Méthode type
+1. Regrouper les données en classes, calculer les centres.
+2. Tracer l'histogramme, puis joindre les milieux des sommets (et fermer sur l'axe).
+3. Compter les modes : homogène ou hétérogène ?
+4. Calculer $\bar x$ et $\sigma$, puis **interpréter**.
+=piege Pièges à éviter
+- « Un bodybuilder aura des enfants musclés » : faux, c'est une somation.
+- Croire que toutes les mutations sont nuisibles : certaines sont neutres ou utiles.
+- Parler de « races humaines » : les différences génétiques entre groupes humains sont très faibles ; il n'y a qu'**une seule** espèce, Homo sapiens, sans races biologiques.
+=exo Série d'exercices
+E [Espèce] Le croisement d'un lion et d'une tigresse en captivité donne un « ligre », dont les mâles sont stériles. Le lion et le tigre sont-ils de la même espèce ?
+C **Non** : ils ne se croisent pas dans la nature et la descendance n'est pas pleinement fertile.
+E [Classer] Somation ou mutation : a) cals aux mains d'un menuisier ; b) six doigts à la main dans une famille ; c) mil resté petit sur un sol pauvre ; d) drépanocytose ; e) cicatrice.
+C Somations : a, c, e. // Mutations : b, d (transmises).
+E [Caractères] Quantitatif ou qualitatif, continu ou discontinu : taille, couleur des yeux, masse, groupe sanguin, nombre de graines par gousse.
+C Quantitatifs continus : taille, masse. Quantitatif discontinu : nombre de graines. // Qualitatifs : couleur des yeux, groupe sanguin.
+E [Calcul] Nombre de graines par gousse de niébé (50 gousses) : 8 (5 gousses), 9 (10), 10 (20), 11 (10), 12 (5). Calculer la moyenne et l'écart type.
+C $\bar x=\mathbf{10}$. // $V=\dfrac{5\times4+10\times1+0+10\times1+5\times4}{50}=1{,}2$ ; $\sigma\approx\mathbf{1{,}1}$.
+E [Deux modes] La masse des poules d'un marché donne un polygone à deux sommets, à 1,2 kg et 2,1 kg. Interpréter et dire comment vérifier.
+C Population **hétérogène** : deux races (poulet du pays et poulet de chair) ou mâles et femelles. // Séparer les deux groupes et refaire les polygones : chacun doit avoir un seul sommet.
+E [Loi normale] Des élèves ont une taille moyenne de 168 cm avec un écart type de 7 cm. Quel intervalle contient environ 95 % d'entre eux ? Un élève de 190 cm est-il exceptionnel ?
+C $168\pm14$ : de **154 à 182 cm**. // Oui, plus de 3 écarts types au-dessus de la moyenne : très rare.
+E [Expérience] Comment prouver que la petite taille d'une variété de mil est héréditaire ?
+C Semer ses graines et celles d'une grande variété dans **le même champ**, avec les mêmes soins. Si les plants restent petits sur plusieurs générations, le caractère est **héréditaire**.
+E [Sélection] Un éleveur choisit toujours, dans une lignée pure, les plus gros poussins, sans succès. Expliquer.
+C Dans une lignée pure, tous ont le **même patrimoine génétique** ; les différences viennent du milieu (nourriture) et ne se transmettent pas. // Il doit croiser avec une autre race pour créer de nouvelles variations.
