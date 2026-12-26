@@ -64,7 +64,7 @@ def generer(slug, nom, bfem=False):
                 f'<header class="hero"><div class="ico">{icone}</div><h1>{t}</h1><p>Corrigé rédigé, non officiel · {html.escape(nom)}</p></header>\n<main>\n'
                 f'<a class="back" href="{retour}">← {html.escape(nom)}</a> <a class="back" href="{pdf}/{sujet}.{ext}">Voir le sujet{" (PDF)" if ext == "pdf" else ""}</a>\n{corps}\n'
                 '<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>\n' + prof(pied))
-        if slug == 'cfee' and sujet.endswith(('_2023', 'durable_2021')):  # un guide de correction existe en ligne
+        if slug == 'cfee' and (sujet.endswith(('_2023', 'durable_2021')) or sujet in ('developpement-durable_2022', 'langue-communication-competence_2022')):  # un guide de correction existe en ligne ou est indexé
             page = page.replace(' Le corrigé du jury n’a pas été publié.', '')
         (out / f'{sujet}.html').write_text(page, encoding='utf-8')
         faits.add(sujet)

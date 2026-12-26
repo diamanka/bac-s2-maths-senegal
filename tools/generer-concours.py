@@ -378,7 +378,8 @@ CONCOURS = {
         ("Sessions récentes (transcriptions)", [
             ("2022", "Mathématiques", "mathematiques_2022.html", T_CFEE_RECENT),
             ("2022", "Découverte du monde", "decouverte-du-monde_2022.html", T_CFEE_RECENT),
-            ("2022", "Éducation au développement durable", "developpement-durable_2022.html", T_CFEE_RECENT + " Énoncé partiel : les explications à apparier de l’exercice 3a sont absentes de la transcription ; aucun choix inventé."),
+            ("2022", "Éducation au développement durable", "developpement-durable_2022.html", T_CFEE_RECENT + " Énoncé partiel : quatre explications de l’exercice 3a recoupées dans le scan DEXCO indexé et le guide du correcteur 2022, puis reformulées ; cinq notions dont une sans choix. Disposition originale à vérifier."),
+            ("2022", "Langue et communication · français · compétence (extrait, source web)", "langue-communication-competence_2022.html", "Extrait non officiel, source web : contrôle de la compétence (60 points), consigne reformulée fidèlement et recoupée par la presse du 23 juin 2022, un scan DEXCO indexé (page 1/1) et le guide du correcteur 2022 (p. 12/23). Le contrôle des ressources n’est pas repris ; fac-similé original à retrouver."),
             ("2021", "Mathématiques", "mathematiques_2021.html", T_CFEE_2020),
             ("2021", "Langue et communication · français", "langue-communication_2021.html", T_CFEE_2020),
             ("2021", "Découverte du monde", "decouverte-du-monde_2021.html", T_CFEE_2020),
@@ -725,7 +726,7 @@ def statut_sujet(titre,note):
     if titre.startswith('Références des dictées'):
         return 'Références'
     incomplet=(
-        'le coloriage de l’exercice 2 est illisible sur la copie', 'les explications à apparier de l’exercice 3a sont absentes de la transcription',
+        'le coloriage de l’exercice 2 est illisible sur la copie', 'quatre explications de l’exercice 3a recoupées', 'le contrôle des ressources n’est pas repris',
         'le texte de l’exercice 1 n’est pas repris', 'le texte suivi de questions n’est pas repris',
         'quelques nombres sont à vérifier', 'formules sont effacées', 'dernière page manque',
         'pages 1 et 3 seulement', 'une seule page trouvée', 'pages 1 et 5 seulement',
