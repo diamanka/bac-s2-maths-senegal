@@ -179,3 +179,6 @@ enrich_dossiers_sn(ECO_L2)
 
 from .premiere_economie_dossiers_sn2 import enrich_dossiers_sn2
 enrich_dossiers_sn2(ECO_L2)
+
+from .premiere_economie_dossiers_sn3 import enrich_dossiers_sn3
+enrich_dossiers_sn3(ECO_L2)
