@@ -346,6 +346,9 @@ CONCOURS = {
             ("2026", "Mathématiques · ressources et compétence", "mathematiques_2026-reconstitue.html", "Énoncé reconstitué d’après le guide officiel de correction DEXCO 2026 (pages imprimées 21–22 sur 25), pas un fac-similé. CR : cinq exercices, 40 points ; CC annoncé à 60 points. Le barème détaillé du CC totalise 59 points ; écart non corrigé dans le guide original. Fac-similé du sujet à retrouver."),
             ("2026", "Éducation au développement durable", "developpement-durable_2026-reconstitue.html", "Énoncé reconstitué d’après le guide officiel de correction DEXCO 2026 (pages imprimées 19–20 sur 25), pas un fac-similé. CR : six exercices, 24 points ; CC : 16 points, tableau sans réponses. Fac-similé du sujet à retrouver."),
             ("2026", "Éducation artistique", "education-artistique_2026-reconstitue.html", "Énoncé reconstitué d’après le guide officiel de correction DEXCO 2026 (page imprimée 23 sur 25), pas un fac-similé. Contrôle de la compétence : 10 points ; aucun dessin modèle imposé dans le guide. Fac-similé du sujet à retrouver."),
+            ('2026', 'Découverte du monde · ressources et compétence', 'decouverte-du-monde_2026-reconstitue.html', 'Énoncé reconstitué d’après le guide officiel de correction DEXCO 2026 (pages imprimées 16–18 sur 25), pas un fac-similé. CR : 24 points, CC : 16 points. Quatre cellules à compléter dans le tableau des empires sont déduites des indications typographiques et du barème du guide ; disposition originale à vérifier.'),
+            ('2026', 'Arabe · épreuve optionnelle (école classique)', 'arabe_2026-reconstitue.html', 'Énoncé reconstitué d’après le guide officiel de correction DEXCO 2026 (pages imprimées 24–25 sur 25), pas un fac-similé. Épreuve optionnelle d’arabe de l’école classique, 13 questions, 10 points. Texte ressaisi en Unicode, ordre des choix et colonnes conservé sans flèches ni réponses. Original à retrouver.'),
+            ('2026', 'Langue et communication · français · compétence seule (partiel)', 'langue-communication_2026-reconstitue.html', 'Énoncé reconstitué partiel d’après le guide officiel de correction DEXCO 2026 (pages imprimées 13–15 sur 25), pas un fac-similé. CC seul intégral : 60 points. CR non reconstitué : choix Q2/Q3 absents et mots fautifs Q9 déjà corrigés ; titre CR 15 points mais total détaillé 40. Original à retrouver.'),
         ]),
         ("Session 2025 – sujets originaux", [
             ("2025", "Mathématiques · ressources et compétence", "mathematiques_2025.pdf", T_CFEE_2025),
@@ -695,6 +698,8 @@ corriges = runpy.run_path(str(BASE.parent / "tools/corriges_concours.py"))["gene
 
 def statut_sujet(titre,note):
     n=note.casefold()
+    if n.startswith('énoncé reconstitué partiel d’après le guide officiel de correction dexco 2026'):
+        return 'Énoncé reconstitué partiel'
     if n.startswith('énoncé reconstitué d’après le guide officiel de correction dexco 2026'):
         return 'Énoncé reconstitué'
     if titre.startswith('Références des dictées'):
@@ -720,6 +725,9 @@ def statut_sujet(titre,note):
     return 'Sujet'
 
 CFEE_CORRIGES_ALIAS = {
+    'langue-communication_2026-reconstitue': 'guide-langue-communication_2026.pdf',
+    'arabe_2026-reconstitue': 'guide-arabe_2026.pdf',
+    'decouverte-du-monde_2026-reconstitue': 'guide-decouverte-du-monde_2026.pdf',
     "mathematiques_2026-reconstitue": "guide-mathematiques_2026.pdf",
     "developpement-durable_2026-reconstitue": "guide-developpement-durable_2026.pdf",
     "education-artistique_2026-reconstitue": "guide-education-artistique_2026.pdf",
@@ -769,7 +777,7 @@ def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False, no
                f'<a href="corriges/{cle}.html">{libelle}</a><div class="ann-render"></div></div></details>') if cle in faits else ""
     # Corrigé officiel du jury, quand il existe : corriges/<cle>.pdf (placé avant le corrigé rédigé, s'il y en a un).
     if officiel:
-        guide = statut == 'Énoncé reconstitué'
+        guide = statut.startswith('Énoncé reconstitué')
         ok = '<small class="ann-ok">Guide officiel</small>' if guide else '<small class="ann-ok">Corrigé officiel</small>'
         nom_officiel = officiel if isinstance(officiel, str) else cle + ".pdf"
         libelle_officiel = 'Guide officiel de correction (PDF)' if guide else 'Corrigé officiel'
@@ -825,10 +833,10 @@ for slug, (nom, sous, groupes, avis) in CONCOURS.items():
         corps += CFEE_REFERENCE_2021
         for nom_guide in CFEE_CORRIGES_ALIAS.values():
             assert (BASE / slug / "corriges" / nom_guide).is_file(), nom_guide
-        corps += '<h2>Session 2026 – guides officiels de correction</h2><p class="ann-note">Les six guides DEXCO 2026, copies web vérifiées, restent disponibles ici. Aucun fac-similé des épreuves 2026 n’a été retrouvé. Les trois énoncés reconstitués ci-dessus renvoient à trois de ces guides déjà présents ; les guides de référence ne sont pas comptés comme des sujets supplémentaires.</p><div class="cards">'
+        corps += '<h2>Session 2026 – guides officiels de correction</h2><p class="ann-note">Les guides DEXCO 2026, copies web vérifiées, restent disponibles ici. Aucun fac-similé des épreuves 2026 n’a été retrouvé. Cinq énoncés reconstitués et un énoncé partiel (français, compétence seule) ci-dessus renvoient à ces six guides déjà présents ; les guides de référence ne sont pas comptés comme des sujets supplémentaires.</p><div class="cards">'
         for label, fichier_guide in CFEE_GUIDES_2026:
             assert (BASE / slug / "corriges" / fichier_guide).is_file(), fichier_guide
-            corps += f'<a class="card" href="corriges/{fichier_guide}"><b>{label}</b><small>Guide DEXCO 2026 (PDF) · {"énoncé reconstitué ci-dessus, original à retrouver" if fichier_guide in CFEE_CORRIGES_ALIAS.values() else "sujet non retrouvé"}</small></a>'
+            corps += f'<a class="card" href="corriges/{fichier_guide}"><b>{label}</b><small>Guide DEXCO 2026 (PDF) · {"énoncé partiel ci-dessus (compétence seule), original à retrouver" if fichier_guide == "guide-langue-communication_2026.pdf" and fichier_guide in CFEE_CORRIGES_ALIAS.values() else "énoncé reconstitué ci-dessus, original à retrouver" if fichier_guide in CFEE_CORRIGES_ALIAS.values() else "sujet non retrouvé"}</small></a>'
         corps += '</div>'
         corps += '<p><a href="../../college/cfee/liens-externes/">Liens externes CFEE — documents à télécharger par l’équipe</a></p>'
     corps += '<p><a href="../../index.html">← Retour à l’accueil</a></p>'
