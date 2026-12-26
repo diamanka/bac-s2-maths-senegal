@@ -113,6 +113,13 @@ def main(root=ROOT):
     assert len(links) >= count, "Des accès aux sujets CFEE ont été perdus"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(catalog, encoding="utf-8")
+    # Les seuls anciens sujets promus vers les fac-similés exacts : conserver
+    # les transcriptions dans Git et rediriger uniquement la copie publique.
+    for stem in ("mathematiques_2025", "developpement-durable_2025"):
+        old = root / OLD / "sujets" / (stem + ".html")
+        pdf = old.with_suffix(".pdf")
+        if old.is_file() and pdf.is_file() and ("sujets/" + pdf.name) in catalog:
+            old.write_text('<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CFEE 2025 – PDF original</title><meta http-equiv="refresh" content="0;url=' + pdf.name + '"></head><body><p>Le sujet original est désormais disponible : <a href="' + pdf.name + '">ouvrir le PDF</a>.</p></body></html>', encoding="utf-8")
     source.write_text(legacy_redirect(), encoding="utf-8")
     for p, fn in [("index.html", home), ("college/index.html", lambda s: portal_college(s, count)), ("concours/index.html", portal_concours)]:
         f = root / p
