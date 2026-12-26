@@ -11,6 +11,7 @@ BASE = Path(__file__).resolve().parent.parent / "concours"
 TR = "Transcription non officielle : sujet ressaisi d’après une copie consultable en ligne. "
 T_EPT = "Énoncé ressaisi d’après une copie lisible en ligne, à l’en-tête de la République du Sénégal et de l’École polytechnique de Thiès. Transcription non officielle."
 CG_V = TR + "En-tête du Concours général sénégalais visible sur la copie. "
+T_CFEE_RECENT = "Transcription non officielle : sujet ressaisi d’après une copie consultable en ligne. Source : web. Le PDF original reste à déposer par Dot."
 T_CFEE = "Sujet mis en page par le RESAFAD Sénégal avec le soutien de l’OIF. L’en-tête officiel de l’épreuve n’est pas visible. Fichier repris de l’archive publique du site CM2 Examen."
 T_CG = "Sujet officiel, avec l’en-tête du Concours général sénégalais et son code. Fichier repris de l’archive publique du site Terminales Examen."
 CG_Y = " Année à vérifier : le code est celui de 2015, mais l’en-tête porte 2014."
@@ -340,6 +341,16 @@ CONCOURS = {
     ], ""),
     # FIN concours general
     "cfee": ("CFEE et entrée en sixième", "Certificat de fin d’études élémentaires, classe de CM2", [
+        ("Sessions récentes (transcriptions)", [
+            ("2025", "Mathématiques", "mathematiques_2025.html", T_CFEE_RECENT),
+            ("2025", "Éducation au développement durable", "developpement-durable_2025.html", T_CFEE_RECENT),
+            ("2024", "Mathématiques", "mathematiques_2024.html", T_CFEE_RECENT),
+            ("2024", "Découverte du monde", "decouverte-du-monde_2024.html", T_CFEE_RECENT),
+            ("2023", "Mathématiques", "mathematiques_2023.html", T_CFEE_RECENT),
+            ("2022", "Mathématiques", "mathematiques_2022.html", T_CFEE_RECENT),
+            ("2022", "Découverte du monde", "decouverte-du-monde_2022.html", T_CFEE_RECENT),
+            ("2022", "Éducation au développement durable", "developpement-durable_2022.html", T_CFEE_RECENT),
+        ]),
         ("Calcul", [
             ("2012", "Calcul", "calcul_2012.pdf", T_CFEE),
             ("2010", "Calcul", "calcul_2010.pdf", T_CFEE),
@@ -674,7 +685,7 @@ def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False):
         redige = (f'<div class="ann-reader" data-kind="html" data-auto><a href="corriges/{cle}.html">{libelle}</a><div class="ann-render"></div></div>') if cle in faits else ""
         corrige = f'<details class="ann-correction"><summary>{action}</summary>{lecteur}{redige}</details>'
     return (f'<details class="ann-card"><summary><b>{annee}</b>{sujet}{ok}<small class="ann-meta">{titre}</small></summary>'
-            f'<div class="ann-docs"><div class="ann-reader" data-kind="pdf" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
+            f'<div class="ann-docs"><div class="ann-reader" data-kind="{"html" if fichier.endswith(".html") else "pdf"}" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
             f'{corrige}<p class="ann-note">{note}</p></div></details>')
 
 
