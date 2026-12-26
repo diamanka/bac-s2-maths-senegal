@@ -54,6 +54,10 @@ def main():
             if matiere == 'arabe':  # texte tout en arabe : lecture de droite à gauche
                 corps = re.sub(r'<(p|td|th|b)>([^<]*[\u0600-\u06ff][^<]*)</\1>', lambda m: m[0] if re.search('[A-Za-zÀ-ÿ]', m[2])
                                else f'<p dir="rtl">{m[2]}</p>' if m[1] == 'p' else f'<{m[1]}><bdi dir="rtl">{m[2]}</bdi></{m[1]}>', corps)
+                # Paragraphe arabe avec du gras : de droite à gauche aussi.
+                corps = re.sub(r'<p>((?:[^<]|</?(?:b|strong)>)*[\u0600-\u06ff](?:[^<]|</?(?:b|strong)>)*)</p>', lambda m: m[0] if re.search('[A-Za-zÀ-ÿ]', re.sub('<[^>]+>', '', m[1])) else f'<p dir="rtl">{m[1]}</p>', corps)
+                # Flèches et séparateurs entre deux mots arabes : garder le sens de lecture français.
+                corps = re.sub(r' ([→;+=:]) ', ' \u200e\\1\u200e ', corps)
             page = (tete + f'<title>{t} – Fiche BFEM Troisième · {nom}</title>' + style + f'<body>\n{pilules}\n'
                     f'<header class="hero"><div class="ico">{c["icone"]}</div><h1>{t}</h1><p>Fiche de révision · BFEM · Troisième · {nom} · '
                     f'Chapitre {c["n"]} · {c["exos"]} exercices corrigés</p></header>\n<main>\n'
