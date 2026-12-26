@@ -94,6 +94,8 @@ def arbre(racine, *br):
 
 
 def developper(texte):
+    # « 1. … 2. … 3. … » sur une seule ligne : une étape par ligne.
+    texte = re.sub(r'^1\. .* 2\. .*$', lambda m: re.sub(r' (?=\d\. )', '\n', m[0]), texte, flags=re.M)
     F = dict(chaine=chaine, frise=frise, cycle=cycle, barres=barres, pyramide=pyramide, arbre=arbre)
     return re.sub(r'^(chaine|frise|cycle|barres|pyramide|arbre): ?(.+)$',
                   lambda m: F[m[1]](*[x.strip() for x in m[2].split(' | ')]), texte, flags=re.M)
