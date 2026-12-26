@@ -342,6 +342,11 @@ CONCOURS = {
     ], ""),
     # FIN concours general
     "cfee": ("CFEE et entrée en sixième", "Certificat de fin d’études élémentaires, classe de CM2", [
+        ("Session 2026 – énoncés reconstitués d’après les guides de correction", [
+            ("2026", "Mathématiques · ressources et compétence", "mathematiques_2026-reconstitue.html", "Énoncé reconstitué d’après le guide officiel de correction DEXCO 2026 (pages imprimées 21–22 sur 25), pas un fac-similé. CR : cinq exercices, 40 points ; CC annoncé à 60 points. Le barème détaillé du CC totalise 59 points ; écart non corrigé dans le guide original. Fac-similé du sujet à retrouver."),
+            ("2026", "Éducation au développement durable", "developpement-durable_2026-reconstitue.html", "Énoncé reconstitué d’après le guide officiel de correction DEXCO 2026 (pages imprimées 19–20 sur 25), pas un fac-similé. CR : six exercices, 24 points ; CC : 16 points, tableau sans réponses. Fac-similé du sujet à retrouver."),
+            ("2026", "Éducation artistique", "education-artistique_2026-reconstitue.html", "Énoncé reconstitué d’après le guide officiel de correction DEXCO 2026 (page imprimée 23 sur 25), pas un fac-similé. Contrôle de la compétence : 10 points ; aucun dessin modèle imposé dans le guide. Fac-similé du sujet à retrouver."),
+        ]),
         ("Session 2025 – sujets originaux", [
             ("2025", "Mathématiques · ressources et compétence", "mathematiques_2025.pdf", T_CFEE_2025),
             ("2025", "Langue et communication · français", "langue-communication_2025.pdf", T_CFEE_2025),
@@ -690,6 +695,8 @@ corriges = runpy.run_path(str(BASE.parent / "tools/corriges_concours.py"))["gene
 
 def statut_sujet(titre,note):
     n=note.casefold()
+    if n.startswith('énoncé reconstitué d’après le guide officiel de correction dexco 2026'):
+        return 'Énoncé reconstitué'
     if titre.startswith('Références des dictées'):
         return 'Références'
     incomplet=(
@@ -713,10 +720,14 @@ def statut_sujet(titre,note):
     return 'Sujet'
 
 CFEE_CORRIGES_ALIAS = {
+    "mathematiques_2026-reconstitue": "guide-mathematiques_2026.pdf",
+    "developpement-durable_2026-reconstitue": "guide-developpement-durable_2026.pdf",
+    "education-artistique_2026-reconstitue": "guide-education-artistique_2026.pdf",
     "decouverte-du-monde_2025": "esvs_2025.pdf",
     "developpement-durable_2025": "esvs_2025.pdf",
 }
 CFEE_NOTICES = {
+    "mathematiques_2026-reconstitue": "Le guide annonce 60 points pour la compétence ; les étapes détaillées totalisent 59. Le taux du placement est exactement 6⅔ %, le guide indique 6,6 %. Le fichier d’origine est inchangé.",
     "developpement-durable_2025": "Précision pédagogique sur le guide conservé : les membres de l’OMVG sont la Gambie, la Guinée, la Guinée-Bissau et le Sénégal (OMVG). Le VIH ne se transmet pas lors de contacts ordinaires ni par le partage de linge ou de serviettes ; suivre les recommandations de l’OMS, notamment le dépistage et le traitement antirétroviral.",
     "decouverte-du-monde_2025": "Sécurité : les manipulations d’un réchaud à gaz doivent être effectuées par un adulte, selon les consignes du fabricant."
 }
@@ -758,9 +769,11 @@ def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False, no
                f'<a href="corriges/{cle}.html">{libelle}</a><div class="ann-render"></div></div></details>') if cle in faits else ""
     # Corrigé officiel du jury, quand il existe : corriges/<cle>.pdf (placé avant le corrigé rédigé, s'il y en a un).
     if officiel:
-        ok = '<small class="ann-ok">Corrigé officiel</small>'
+        guide = statut == 'Énoncé reconstitué'
+        ok = '<small class="ann-ok">Guide officiel</small>' if guide else '<small class="ann-ok">Corrigé officiel</small>'
         nom_officiel = officiel if isinstance(officiel, str) else cle + ".pdf"
-        lecteur = (f'<div class="ann-reader" data-kind="pdf" data-auto><a href="corriges/{nom_officiel}">Corrigé officiel</a><div class="ann-render"></div></div>')
+        libelle_officiel = 'Guide officiel de correction (PDF)' if guide else 'Corrigé officiel'
+        lecteur = (f'<div class="ann-reader" data-kind="pdf" data-auto><a href="corriges/{nom_officiel}">{libelle_officiel}</a><div class="ann-render"></div></div>')
         if notice:
             lecteur = f'<p class="ann-note"><strong>À retenir :</strong> {notice}</p>' + lecteur
         redige = (f'<div class="ann-reader" data-kind="html" data-auto><a href="corriges/{cle}.html">{libelle}</a><div class="ann-render"></div></div>') if cle in faits else ""
@@ -812,10 +825,10 @@ for slug, (nom, sous, groupes, avis) in CONCOURS.items():
         corps += CFEE_REFERENCE_2021
         for nom_guide in CFEE_CORRIGES_ALIAS.values():
             assert (BASE / slug / "corriges" / nom_guide).is_file(), nom_guide
-        corps += '<h2>Session 2026 – guides officiels de correction</h2><p class="ann-note">Extraits du guide DEXCO 2026, copies web vérifiées. Les sujets originaux de cette session restent à retrouver ; ces guides sont des références, et ne sont pas comptés comme sujets.</p><div class="cards">'
+        corps += '<h2>Session 2026 – guides officiels de correction</h2><p class="ann-note">Les six guides DEXCO 2026, copies web vérifiées, restent disponibles ici. Aucun fac-similé des épreuves 2026 n’a été retrouvé. Les trois énoncés reconstitués ci-dessus renvoient à trois de ces guides déjà présents ; les guides de référence ne sont pas comptés comme des sujets supplémentaires.</p><div class="cards">'
         for label, fichier_guide in CFEE_GUIDES_2026:
             assert (BASE / slug / "corriges" / fichier_guide).is_file(), fichier_guide
-            corps += f'<a class="card" href="corriges/{fichier_guide}"><b>{label}</b><small>Guide DEXCO 2026 (PDF) · sujet non retrouvé</small></a>'
+            corps += f'<a class="card" href="corriges/{fichier_guide}"><b>{label}</b><small>Guide DEXCO 2026 (PDF) · {"énoncé reconstitué ci-dessus, original à retrouver" if fichier_guide in CFEE_CORRIGES_ALIAS.values() else "sujet non retrouvé"}</small></a>'
         corps += '</div>'
         corps += '<p><a href="../../college/cfee/liens-externes/">Liens externes CFEE — documents à télécharger par l’équipe</a></p>'
     corps += '<p><a href="../../index.html">← Retour à l’accueil</a></p>'
