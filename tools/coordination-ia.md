@@ -3275,3 +3275,6 @@ Deux sujets ajoutés avec corrigé : maths 2013 (ressources et compétence) et m
 
 ### 2026-12-26 — Dot — Accès de contrôle direct aux catalogues CFEE
 L'outil de QA mobile offre quatre options supplémentaires (annales, LC, DM, EDD) pour charger avec son paramètre de mesure neuf, au lieu de réutiliser une navigation iframe mise en cache. Aucun changement de catalogue, de document, de contenu pédagogique ou d'autres options ; cache v1024.
+
+### 2026-12-26 — Dot — CFEE 2014 : pistes documentaires, aucune nouvelle épreuve
+- Recueil Scribd 831972257 : indexation LC ressources 40 points, texte du marché hebdomadaire, mais accès direct bloqué, pagination/code non vérifiés ; texte réutilisé en exercices et dans l’examen blanc 2021 781789447, donc pas de session confirmée indépendamment. Catalogue Banque des épreuves et SujetCorrigé annoncent LC, maths CC, DM et EDD 2014, accès soumis à connexion ; aucun contournement. Samabac répertorie neuf épreuves, ses liens n’ont pas été ouverts. Compilation maths CR 498170320 déjà publiée ; sujet d’embouche bovine blanc 2014 écarté. Page de suivi équipe seule actualisée : 140 cartes/118 corrigés inchangés, aucune œuvre ou correction copiée. Cache v1025.
