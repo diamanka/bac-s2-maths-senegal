@@ -830,6 +830,7 @@ for slug, (nom, sous, groupes, avis) in CONCOURS.items():
             assert (BASE / slug / "corriges" / fichier_guide).is_file(), fichier_guide
             corps += f'<a class="card" href="corriges/{fichier_guide}"><b>{label}</b><small>Guide DEXCO 2026 (PDF) · {"énoncé reconstitué ci-dessus, original à retrouver" if fichier_guide in CFEE_CORRIGES_ALIAS.values() else "sujet non retrouvé"}</small></a>'
         corps += '</div>'
+        corps += '<p><a href="../../college/cfee/liens-externes/">Liens externes CFEE — documents à télécharger par l’équipe</a></p>'
     corps += '<p><a href="../../index.html">← Retour à l’accueil</a></p>'
     i, j = h.index('<main class="wrap">'), h.rindex("</main>")
     f.write_text(h[:i] + '<main class="wrap">' + corps + h[j:], encoding="utf-8")
