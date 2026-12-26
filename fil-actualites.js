@@ -1,6 +1,6 @@
 /* Fil d'actualités partagé par l'accueil et actualites/ (données : accueil-fil.json).
-   Accueil : dates limites, 3 nouveautés du site, 5 actualités. Page : tout le fil.
-   Demande d'Ousmane, 26/12/2026 : ne pas revenir au fil unique défilant. */
+   Accueil : dates limites, 3 nouveautés du site, actualités qui défilent (bouton Pause). Page : tout le fil, fixe.
+   Demande d'Ousmane, 26/12/2026 : garder les trois blocs ; seul « Actualités » défile. */
 (function () {
   "use strict";
   var racine = document.currentScript.getAttribute("data-racine") || "";
@@ -128,14 +128,38 @@
     if (!complet) nouvelles.sort(function (a, b) { return rang(b) - rang(a); });
     function rang(it) { return jour(it.date) + (it.choisi ? 5 * 864e5 : 0); }
     var liste = actu.querySelector(".fa-liste"), barre = actu.querySelector(".fa-filtres"), choix = "tout";
+    /* Défilement vertical continu : la liste est doublée pour boucler sans saut.
+       Pause : bouton, doigt posé, souris ou clavier dessus. Arrêté au départ si le téléphone demande moins d'animations. */
+    var bouton = document.getElementById("fa-pause"), fenetre = actu.querySelector(".fa-fenetre"), calme = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var arret = !!calme;
+    function defiler() {
+      liste.querySelectorAll(".fa-copie").forEach(function (c) { c.remove(); });
+      liste.classList.remove("fa-roule"); fenetre.classList.remove("fa-cadre");
+      var h = liste.scrollHeight, assez = liste.children.length > 2 && h > 420;
+      bouton.hidden = !assez;
+      bouton.textContent = arret ? "▶ Faire défiler" : "❚❚ Pause";
+      if (!assez || arret) return;
+      Array.prototype.slice.call(liste.children).forEach(function (n) {
+        var c = n.cloneNode(true); c.classList.add("fa-copie"); c.setAttribute("aria-hidden", "true"); c.tabIndex = -1; liste.appendChild(c);
+      });
+      fenetre.classList.add("fa-cadre"); fenetre.scrollTop = 0;
+      liste.style.setProperty("--fa-duree", Math.round(h / 26) + "s");
+      liste.classList.add("fa-roule");
+    }
+    if (bouton) {
+      bouton.addEventListener("click", function () { arret = !arret; defiler(); });
+      fenetre.addEventListener("touchstart", function () { fenetre.classList.add("fa-doigt"); }, { passive: true });
+      ["touchend", "touchcancel"].forEach(function (e) { fenetre.addEventListener(e, function () { setTimeout(function () { fenetre.classList.remove("fa-doigt"); }, 2500); }, { passive: true }); });
+    }
     function montrer() {
       liste.textContent = "";
       var l = nouvelles.filter(function (it) { return choix === "tout" || cle(it) === choix; });
       if (choix === "tout" && !complet) {
-        /* Deux par catégorie au plus : sinon une seule source occupe tout l'accueil. */
-        var n = {}; l = l.filter(function (it) { var k = cle(it); n[k] = (n[k] || 0) + 1; return n[k] <= 2; });
+        /* Quatre par catégorie au plus : sinon une seule source occupe tout l'accueil. */
+        var n = {}; l = l.filter(function (it) { var k = cle(it); n[k] = (n[k] || 0) + 1; return n[k] <= 4; });
       }
-      (complet ? l : l.slice(0, 5)).forEach(function (it) { liste.appendChild(carte(it)); });
+      (complet ? l : l.slice(0, 10)).forEach(function (it) { liste.appendChild(carte(it)); });
+      if (!complet) defiler();
       if (!l.length) liste.appendChild(el("p", "fa-vide", "Rien de nouveau pour le moment."));
       barre.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.k === choix)); });
     }
