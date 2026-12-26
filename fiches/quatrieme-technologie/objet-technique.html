@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L’objet technique et le cahier des charges – Fiche leçon Quatrième · Technologie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🧰</div><h1>L’objet technique et le cahier des charges</h1><p>Fiche leçon · Quatrième · Technologie · Chapitre 1 · 6 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/quatrieme/technologie/#fiches">← Technologie, Quatrième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un <b>objet technique</b> est fabriqué par l'homme pour répondre à un <b>besoin</b> ; une pierre est un objet <b>naturel</b>.</li>
+<li><b>Fonction d'usage</b> : à quoi il sert ; <b>fonction d'estime</b> : pourquoi il plaît.</li>
+<li>Une <b>fonction technique</b> est réalisée par une <b>solution technique</b> : freiner → patins ou disques.</li>
+<li>Le <b>cahier des charges</b> décrit ce que l'objet doit faire et les <b>contraintes</b> à respecter.</li>
+<li>Les objets <b>évoluent</b> avec les besoins, les matériaux et les énergies.</li>
+</ul>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Besoin</b> : ce qui manque à l'utilisateur. <b>Contrainte</b> : limite imposée : coût, sécurité, dimensions, environnement. <b>Critère</b> : ce que l'on mesure. <b>Niveau</b> : valeur attendue. <b>Prototype</b> : premier modèle d'essai.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Du besoin à l’objet</h2>
+<div class="fig"><svg viewBox="0 0 420 420" role="img" aria-label="La démarche de projet" font-family="system-ui,sans-serif"><rect x="20" y="8" width="380" height="56" rx="10" fill="#1b5fc4"/><text x="210" y="32" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Besoin : « garder l&#x27;eau fraîche sans</text><text x="210" y="50" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">électricité »</text><path d="M210 64V78M203 74L210 82L217 74" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="84" width="380" height="38" rx="10" fill="#1e8449"/><text x="210" y="108" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Cahier des charges</text><path d="M210 122V136M203 132L210 140L217 132" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="142" width="380" height="38" rx="10" fill="#b9770e"/><text x="210" y="166" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Recherche d&#x27;idées, croquis</text><path d="M210 180V194M203 190L210 198L217 190" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="200" width="380" height="38" rx="10" fill="#7d3c98"/><text x="210" y="224" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Choix d&#x27;une solution</text><path d="M210 238V252M203 248L210 256L217 248" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="258" width="380" height="38" rx="10" fill="#c0392b"/><text x="210" y="282" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Prototype et essais</text><path d="M210 296V310M203 306L210 314L217 306" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="316" width="380" height="38" rx="10" fill="#0e6655"/><text x="210" y="340" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Fabrication</text><path d="M210 354V368M203 364L210 372L217 364" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="374" width="380" height="38" rx="10" fill="#455a64"/><text x="210" y="398" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Utilisation, entretien, recyclage</text></svg>
+<p class="cap">La démarche de projet</p></div>
+</section>
+<section class="box"><h2>2. Trois questions pour exprimer un besoin</h2>
+<p>À <b>qui</b> l'objet rend-il service ? <b>Sur quoi</b> agit-il ? <b>Dans quel but</b> ? Exemple : le foyer amélioré rend service à la cuisinière, agit sur la marmite, pour cuire avec moins de bois.</p>
+</section>
+<section class="box"><h2>3. Un cahier des charges</h2>
+<div class="tbl"><table>
+<tr><th>Fonction</th><th>Critère</th><th>Niveau</th></tr>
+<tr><td>garder l'eau fraîche</td><td>température</td><td>10 °C de moins que l'air</td></tr>
+<tr><td>être transportable</td><td>masse à vide</td><td>moins de 6 kg</td></tr>
+<tr><td>être solide</td><td>chute</td><td>résiste à 50 cm</td></tr>
+<tr><td>être abordable</td><td>prix</td><td>moins de 5 000 F</td></tr>
+<tr><td>respecter l'environnement</td><td>matériau</td><td>recyclable ou local</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>4. Fonctions et solutions : le vélo</h2>
+<div class="tbl"><table>
+<tr><th>Fonction technique</th><th>Solution</th></tr>
+<tr><td>se diriger</td><td>guidon et fourche</td></tr>
+<tr><td>avancer</td><td>pédales, chaîne, roue arrière</td></tr>
+<tr><td>freiner</td><td>patins, disques</td></tr>
+<tr><td>supporter</td><td>cadre, roues</td></tr>
+<tr><td>être vu</td><td>feux, catadioptres</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>5. L’évolution d’un objet</h2>
+<div class="fig"><svg viewBox="0 0 420 244" role="img" aria-label="L&#x27;éclairage" font-family="system-ui,sans-serif"><path d="M128 6V238" stroke="currentColor" stroke-opacity=".45" stroke-width="3"/><circle cx="128" cy="27" r="7" fill="#1b5fc4"/><text x="112" y="32" text-anchor="end" fill="#1b5fc4" font-size="13" font-weight="700">Antiquité</text><text x="146" y="32" text-anchor="start" fill="currentColor" font-size="14">lampe à huile</text><circle cx="128" cy="65" r="7" fill="#1e8449"/><text x="112" y="70" text-anchor="end" fill="#1e8449" font-size="13" font-weight="700">XIXe siècle</text><text x="146" y="70" text-anchor="start" fill="currentColor" font-size="14">lampe à pétrole, bec de gaz</text><circle cx="128" cy="103" r="7" fill="#b9770e"/><text x="112" y="108" text-anchor="end" fill="#b9770e" font-size="13" font-weight="700">1879</text><text x="146" y="108" text-anchor="start" fill="currentColor" font-size="14">ampoule à filament</text><circle cx="128" cy="141" r="7" fill="#7d3c98"/><text x="112" y="146" text-anchor="end" fill="#7d3c98" font-size="13" font-weight="700">XXe siècle</text><text x="146" y="146" text-anchor="start" fill="currentColor" font-size="14">tube fluorescent</text><circle cx="128" cy="179" r="7" fill="#c0392b"/><text x="112" y="184" text-anchor="end" fill="#c0392b" font-size="13" font-weight="700">années 2000</text><text x="146" y="184" text-anchor="start" fill="currentColor" font-size="14">DEL (LED), peu gourmande</text><circle cx="128" cy="217" r="7" fill="#0e6655"/><text x="112" y="222" text-anchor="end" fill="#0e6655" font-size="13" font-weight="700">aujourd&#x27;hui</text><text x="146" y="222" text-anchor="start" fill="currentColor" font-size="14">lampadaire solaire autonome</text></svg>
+<p class="cap">L'éclairage</p></div>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Confondre <b>besoin</b> (se déplacer) et <b>objet</b> (une moto).</li>
+<li>Écrire « pas cher » : il faut un <b>niveau</b> chiffré.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Naturel ou technique ? calebasse sur la plante, calebasse creusée en récipient, sable, brique, rivière, barrage.</p>
+<details><summary>Voir le corrigé</summary><p>Naturels : calebasse sur la plante, sable, rivière.</p><p>Techniques : récipient, brique, barrage.</p></details>
+<h3>Exercice 2</h3><p>Donner la fonction d'usage : pilon, thermomètre, pirogue, moustiquaire.</p>
+<details><summary>Voir le corrigé</summary><p>Écraser les grains ; mesurer la température ; se déplacer sur l'eau ; protéger des moustiques.</p></details>
+<h3>Exercice 3</h3><p>Répondre aux trois questions pour un cartable.</p>
+<details><summary>Voir le corrigé</summary><p>À qui : l'élève ; sur quoi : livres et cahiers ; but : les <b>transporter et protéger</b>.</p></details>
+<h3>Exercice 4</h3><p>Compléter un cahier des charges pour une table-banc : trois fonctions, critères et niveaux.</p>
+<details><summary>Voir le corrigé</summary><p>Supporter deux élèves (masse : 120 kg) ; permettre d'écrire (hauteur : 70 cm environ) ; durer (au moins 5 ans).</p></details>
+<h3>Exercice 5</h3><p>Trouver deux solutions techniques pour « fermer une porte » et « puiser l'eau ».</p>
+<details><summary>Voir le corrigé</summary><p>Loquet, serrure.</p><p>Poulie et seau, pompe.</p></details>
+<h3>Exercice 6</h3><p>Pourquoi le téléphone à touches a-t-il été remplacé par l'écran tactile ?</p>
+<details><summary>Voir le corrigé</summary><p>Nouveaux <b>besoins</b> (photo, Internet), progrès des écrans et des composants, gain de place.</p></details>
+</section>
+<div><a class="back" href="dessin-technique.html">Le dessin technique : projections, cotation, échelle →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Aucun programme sénégalais de technologie de 4e n’a été trouvé en ligne : parcours non officiel. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

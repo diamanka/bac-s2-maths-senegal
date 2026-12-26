@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les mécanismes : leviers, poulies, engrenages – Fiche leçon Quatrième · Technologie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚙️</div><h1>Les mécanismes : leviers, poulies, engrenages</h1><p>Fiche leçon · Quatrième · Technologie · Chapitre 5 · 6 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/quatrieme/technologie/#fiches">← Technologie, Quatrième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un mécanisme <b>transmet</b> ou <b>transforme</b> un mouvement : <b>rotation</b> ou <b>translation</b>.</li>
+<li><b>Levier</b> : \(F_1\times d_1=F_2\times d_2\) ; plus le bras est long, plus l'effort est petit.</li>
+<li><b>Poulie fixe</b> : change la direction de l'effort ; <b>palan</b> : le divise.</li>
+<li><b>Engrenages</b> : deux roues dentées en contact tournent en <b>sens contraires</b> ; \(N_1Z_1=N_2Z_2\).</li>
+<li><b>Transformation</b> : bielle-manivelle, vis-écrou, pignon-crémaillère.</li>
+</ul>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Roue menante</b> (motrice), <b>menée</b> (réceptrice). \(Z\) : nombre de dents ; \(N\) : vitesse en tours par minute. <b>Point d'appui</b> ; <b>bras de levier</b> ; <b>charge</b> ; <b>effort</b>. <b>Lubrifier</b> : graisser.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Le levier</h2>
+<div class="fig"><svg viewBox="0 0 420 170" role="img" aria-label="Levier avec charge, appui et effort" font-family="system-ui,sans-serif" font-size="14"><path d="M40 100H390" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><path d="M130 104L112 136H148Z" fill="#b9770e" stroke="currentColor" stroke-width="1.8"/><rect x="42" y="56" width="42" height="40" fill="#5f7282" stroke="currentColor" stroke-width="1.8"/><path d="M370 34V88M361 76L370 90L379 76" fill="none" stroke="#c0392b" stroke-width="4"/><path d="M62 152H130M130 152H370" stroke="#1b5fc4" stroke-width="1.8"/><path d="M62 146V158M130 146V158M370 146V158" stroke="#1b5fc4" stroke-width="1.8"/><g fill="currentColor"><text x="38" y="44">charge F₂</text><text x="298" y="44" fill="#c0392b">effort F₁</text><text x="86" y="145" fill="#1b5fc4">d₂</text><text x="240" y="145" fill="#1b5fc4">d₁</text></g></svg>
+<p class="cap">Avec d₁ quatre fois plus grand que d₂, l'effort est quatre fois plus petit que la charge.</p></div>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>Charge 600 N à 0,2 m de l'appui ; effort à 1,2 m : \(F_1=\dfrac{600\times0{,}2}{1{,}2}=\mathbf{100}\) <b>N</b>.</p>
+<p><b>Exemples</b> : ciseaux, brouette, pied-de-biche, balance romaine, casse-noix.</p>
+</section>
+<section class="box"><h2>2. Engrenages et poulies</h2>
+<p>Roue menante de 40 dents, menée de 20 : la seconde tourne <b>deux fois plus vite</b>. Vélo : grand plateau et petit pignon = vitesse ; petit plateau et grand pignon = <b>force</b> en côte.</p>
+<div class="tbl"><table>
+<tr><th>Système</th><th>Sens de rotation</th><th>Exemple</th></tr>
+<tr><td>engrenage</td><td>contraire</td><td>montre, moulin</td></tr>
+<tr><td>chaîne et pignons</td><td>même sens</td><td>vélo, moto</td></tr>
+<tr><td>poulies et courroie</td><td>même sens (croisée : contraire)</td><td>machine à coudre, moulin à mil</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>3. Transformer un mouvement</h2>
+<div class="tbl"><table>
+<tr><th>Mécanisme</th><th>Transformation</th><th>Exemple</th></tr>
+<tr><td>bielle-manivelle</td><td>rotation ↔ va-et-vient</td><td>moteur, machine à coudre</td></tr>
+<tr><td>vis-écrou</td><td>rotation → translation</td><td>étau, cric, robinet</td></tr>
+<tr><td>pignon-crémaillère</td><td>rotation ↔ translation</td><td>direction de voiture, portail</td></tr>
+<tr><td>came</td><td>rotation → va-et-vient</td><td>moteur, jouet</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>4. Entretenir</h2>
+<p>Graisser la chaîne, tendre la courroie, resserrer les boulons, remplacer les pièces usées : moins de <b>frottement</b>, plus longue vie.</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>On gagne en force ce que l'on perd en <b>distance</b>.</li>
+<li>Mesurer les bras à partir du point d'<b>appui</b>.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Un levier porte 450 N à 0,3 m de l'appui. Quel effort à 0,9 m ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac{450\times0{,}3}{0{,}9}=\mathbf{150}\) N.</p></details>
+<h3>Exercice 2</h3><p>Une roue de 60 dents tourne à 100 tr/min et entraîne une roue de 20 dents. Vitesse et sens ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac{100\times60}{20}=\mathbf{300}\) tr/min, sens contraire.</p></details>
+<h3>Exercice 3</h3><p>Sur un vélo, plateau de 48 dents, pignon de 16. Combien de tours fait la roue arrière pour un tour de pédale ? Distance si la roue a 2,1 m de tour ?</p>
+<details><summary>Voir le corrigé</summary><p><b>3 tours</b> ; <b>6,3 m</b>.</p></details>
+<h3>Exercice 4</h3><p>Nommer la transformation : a) robinet ; b) piston d'un moteur ; c) portail coulissant motorisé.</p>
+<details><summary>Voir le corrigé</summary><p>a) vis-écrou ; b) bielle-manivelle ; c) pignon-crémaillère.</p></details>
+<h3>Exercice 5</h3><p>Trois roues dentées se suivent. La première tourne à droite. Et la troisième ?</p>
+<details><summary>Voir le corrigé</summary><p>À <b>droite</b> : la deuxième tourne à gauche.</p></details>
+<h3>Exercice 6</h3><p>Pourquoi met-on une poulie au-dessus d'un puits ?</p>
+<details><summary>Voir le corrigé</summary><p>Elle permet de tirer <b>vers le bas</b>, plus commode, avec le poids du corps, et réduit le frottement de la corde.</p></details>
+</section>
+<div><a class="back" href="outils-fabrication.html">← Mesurer, tracer, façonner, assembler en sécurité</a> <a class="back" href="energie-electricite.html">Énergie et installation électrique de la maison →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Aucun programme sénégalais de technologie de 4e n’a été trouvé en ligne : parcours non officiel. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mesurer, tracer, façonner, assembler en sécurité – Fiche leçon Quatrième · Technologie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔨</div><h1>Mesurer, tracer, façonner, assembler en sécurité</h1><p>Fiche leçon · Quatrième · Technologie · Chapitre 4 · 6 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/quatrieme/technologie/#fiches">← Technologie, Quatrième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Ordre de travail : <b>mesurer → tracer → couper → façonner → assembler → finir → contrôler</b>.</li>
+<li>Chaque opération a son <b>outil</b> ; un outil mal choisi abîme la pièce et blesse.</li>
+<li><b>Assemblage démontable</b> : vis, boulon ; <b>permanent</b> : soudure, colle, rivet, clou.</li>
+<li><b>Sécurité</b> : lunettes, gants adaptés, cheveux attachés, plan de travail propre, outils rangés.</li>
+<li>La <b>gamme de fabrication</b> décrit les étapes, les outils, le temps.</li>
+</ul>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Gabarit</b> : modèle qui sert à tracer plusieurs pièces. <b>Ébavurer</b> : enlever les bavures. <b>Tolérance</b> : écart accepté. <b>Tenon et mortaise</b> : assemblage du bois. <b>EPI</b> : équipement de protection individuelle.</li>
+</ul>
+</section>
+<section class="box"><h2>1. L’outillage</h2>
+<div class="tbl"><table>
+<tr><th>Opération</th><th>Bois</th><th>Métal</th></tr>
+<tr><td>mesurer</td><td>mètre, réglet</td><td>réglet, pied à coulisse</td></tr>
+<tr><td>tracer</td><td>crayon, équerre</td><td>pointe à tracer, pointeau</td></tr>
+<tr><td>couper</td><td>scie égoïne</td><td>scie à métaux, cisaille</td></tr>
+<tr><td>façonner</td><td>rabot, ciseau, râpe</td><td>lime</td></tr>
+<tr><td>percer</td><td>perceuse, mèche</td><td>perceuse, foret</td></tr>
+<tr><td>assembler</td><td>marteau, tournevis</td><td>clé, riveteuse, soudure</td></tr>
+<tr><td>finir</td><td>papier de verre, vernis</td><td>toile émeri, peinture</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>2. Le pied à coulisse</h2>
+<p>Règle au millimètre + <b>vernier</b> au 1/10 : on lit les millimètres entiers avant le zéro du vernier, puis la graduation du vernier qui <b>coïncide</b>. Zéro après 23 et 6e trait aligné : <b>23,6 mm</b>.</p>
+</section>
+<section class="box"><h2>3. Les assemblages</h2>
+<div class="fig"><svg viewBox="0 0 440 170" role="img" aria-label="Assemblages par boulon, tenon-mortaise et rivet" font-family="system-ui,sans-serif" font-size="13"><g stroke="currentColor" stroke-width="2"><rect x="20" y="60" width="110" height="20" fill="#9fb4cc"/><rect x="20" y="80" width="110" height="20" fill="#c9d4e2"/><rect x="66" y="44" width="18" height="78" fill="#6d7a8a"/><rect x="54" y="38" width="42" height="14" fill="#6d7a8a"/><rect x="56" y="106" width="38" height="14" fill="#6d7a8a"/></g><g stroke="currentColor" stroke-width="2"><path d="M160 60H215V72H245V88H215V100H160Z" fill="#d6a66b"/><path d="M225 40H285V120H225V92H249V68H225Z" fill="#b98448"/></g><g stroke="currentColor" stroke-width="2"><rect x="316" y="62" width="110" height="18" fill="#9fb4cc"/><rect x="316" y="80" width="110" height="18" fill="#c9d4e2"/><path d="M364 62H378V98H364ZM356 62A15 13 0 0 1 386 62ZM356 98A15 13 0 0 0 386 98Z" fill="#6d7a8a"/></g><g fill="currentColor" text-anchor="middle"><text x="75" y="148" font-weight="700">boulon et écrou</text><text x="222" y="148" font-weight="700">tenon et mortaise</text><text x="371" y="148" font-weight="700">rivet</text></g></svg>
+<p class="cap">Le boulon se démonte. Le tenon entre dans la mortaise. Le rivet, écrasé aux deux bouts, est permanent.</p></div>
+</section>
+<section class="box"><h2>4. Un projet : la boîte à outils en bois</h2>
+<div class="tbl"><table>
+<tr><th>Étape</th><th>Travail</th><th>Outils</th><th>Contrôle</th></tr>
+<tr><td>1</td><td>tracer les 5 pièces</td><td>mètre, équerre</td><td>cotes à 1 mm près</td></tr>
+<tr><td>2</td><td>scier</td><td>scie, serre-joint</td><td>traits droits</td></tr>
+<tr><td>3</td><td>poncer</td><td>papier de verre</td><td>pas d'échardes</td></tr>
+<tr><td>4</td><td>coller et clouer</td><td>marteau, colle</td><td>angles à 90°</td></tr>
+<tr><td>5</td><td>vernir</td><td>pinceau</td><td>surface sèche</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>5. La sécurité</h2>
+<p>Fixer la pièce avant de percer ; ne pas porter de gants près d'une perceuse (ils s'accrochent) ; débrancher avant de changer un foret ; signaler tout accident au professeur ; trousse de secours à portée.</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Couper <b>sur</b> le trait : couper à côté, puis poncer.</li>
+<li>Utiliser un tournevis comme burin.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Associer : lime, équerre, rabot, clé plate, scie à métaux — serrer un écrou, ajuster du métal, tracer un angle droit, couper un tube, aplanir du bois.</p>
+<details><summary>Voir le corrigé</summary><p>Lime : métal ; équerre : angle ; rabot : bois ; clé : écrou ; scie : tube.</p></details>
+<h3>Exercice 2</h3><p>Démontable ou permanent ? soudure, vis, colle, boulon, rivet, couture.</p>
+<details><summary>Voir le corrigé</summary><p>Démontables : vis, boulon.</p><p>Permanents : soudure, colle, rivet, couture.</p></details>
+<h3>Exercice 3</h3><p>Lire : zéro du vernier entre 41 et 42, 3e trait aligné.</p>
+<details><summary>Voir le corrigé</summary><p><b>41,3 mm</b>.</p></details>
+<h3>Exercice 4</h3><p>Remettre en ordre : vernir, scier, mesurer, clouer, tracer, poncer.</p>
+<details><summary>Voir le corrigé</summary><p>Mesurer, tracer, scier, poncer, clouer, vernir.</p></details>
+<h3>Exercice 5</h3><p>Dans une planche de 2 m, combien de pièces de 35 cm peut-on couper, avec 3 mm perdus par trait de scie ?</p>
+<details><summary>Voir le corrigé</summary><p>\(5\times35+4\times0{,}3=176{,}2\) cm : <b>5 pièces</b> (6 exigeraient plus de 2 m).</p></details>
+<h3>Exercice 6</h3><p>Citer quatre règles de sécurité pour percer.</p>
+<details><summary>Voir le corrigé</summary><p>Lunettes, pièce fixée, cheveux et manches attachés, pas de gants ni d'écharpe, machine débranchée pour changer le foret.</p></details>
+</section>
+<div><a class="back" href="materiaux.html">← Les matériaux et leurs propriétés</a> <a class="back" href="mecanismes.html">Les mécanismes : leviers, poulies, engrenages →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Aucun programme sénégalais de technologie de 4e n’a été trouvé en ligne : parcours non officiel. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

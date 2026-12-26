@@ -102,6 +102,7 @@ def convertir(texte):
         nonlocal mode
         if mode != m: ferme(); out.append({'ul': '<ul>', 'ol': '<ol>', 't': '<div class="tbl"><table>'}[m]); mode = m; return True
     ouvert = fig = False
+    colonnes = 0
     titre, icone = re.match(r'# (.+?) \| (.+)', texte).groups()
     for l in texte.split('\n')[1:]:
         l = l.strip()
@@ -119,7 +120,11 @@ def convertir(texte):
             ferme(); out.append('<details><summary>Voir le corrigé</summary>' + ''.join(f'<p>{inline(p)}</p>' for p in l[2:].split(' // ')) + '</details>')
         elif l.startswith('- '): ouvre('ul'); out.append(f'<li>{inline(l[2:])}</li>')
         elif m := re.match(r'\d\. (.*)', l): ouvre('ol'); out.append(f'<li>{inline(m[1])}</li>')
+        elif l.strip() == '---': ferme()  # sépare deux tableaux qui se suivent
         elif l.startswith('|'):
+            n = len(l[1:-1].split('|'))
+            if colonnes and n != colonnes: ferme()  # autre nombre de colonnes : nouveau tableau
+            colonnes = n
             tag = 'th' if ouvre('t') else 'td'
             # les barres de valeur absolue s'écrivent \lvert \rvert dans un tableau
             out.append('<tr>' + ''.join(f'<{tag}>{inline(c.strip())}</{tag}>' for c in l[1:-1].split('|')) + '</tr>')

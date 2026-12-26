@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lire les notes : portée, clé, altérations – Fiche leçon Quatrième · Éducation musicale</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🎼</div><h1>Lire les notes : portée, clé, altérations</h1><p>Fiche leçon · Quatrième · Éducation musicale · Chapitre 2 · 5 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/quatrieme/education-musicale/#fiches">← Éducation musicale, Quatrième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>La <b>portée</b> a <b>5 lignes</b> et <b>4 interlignes</b>, comptés de bas en haut.</li>
+<li>La <b>clé de sol</b> place le <b>sol</b> sur la <b>2e ligne</b>.</li>
+<li>Sept notes : <b>do, ré, mi, fa, sol, la, si</b> (puis do).</li>
+<li>Notes sur les lignes : <b>mi, sol, si, ré, fa</b> ; dans les interlignes : <b>fa, la, do, mi</b>.</li>
+<li><b>Dièse ♯</b> : monte d'un demi-ton ; <b>bémol ♭</b> : baisse ; <b>bécarre ♮</b> : annule.</li>
+</ul>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Ligne supplémentaire</b> : petit trait ajouté (do grave). <b>Octave</b> : distance de do à do. <b>Ton</b>, <b>demi-ton</b> : écarts entre notes. <b>Armure</b> : altérations placées au début de la portée.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Les notes en clé de sol</h2>
+<div class="fig"><svg viewBox="0 0 440 170" role="img" aria-label="Notes de do à do en clé de sol" font-family="system-ui,sans-serif" font-size="13"><g stroke="currentColor" stroke-width="1.6"><path d="M20 40H430M20 56H430M20 72H430M20 88H430M20 104H430"/><path d="M78 120H106"/></g><path d="M46 90C40 86 42 77 50 77C60 77 63 92 54 99C44 106 27 100 28 84C29 66 55 56 54 36C53 22 44 26 44 42C45 66 52 96 54 118C55 130 42 131 41 122" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><circle cx="43" cy="122" r="3.6" fill="currentColor"/><g fill="#1b5fc4"><ellipse cx="92" cy="120" rx="10" ry="7"/><ellipse cx="136" cy="112" rx="10" ry="7"/><ellipse cx="180" cy="104" rx="10" ry="7"/><ellipse cx="224" cy="96" rx="10" ry="7"/><ellipse cx="312" cy="80" rx="10" ry="7"/><ellipse cx="356" cy="72" rx="10" ry="7"/><ellipse cx="400" cy="64" rx="10" ry="7"/></g><ellipse cx="268" cy="88" rx="10" ry="7" fill="#c0392b"/><g fill="currentColor" text-anchor="middle" font-weight="700"><text x="92" y="150">do</text><text x="136" y="150">ré</text><text x="180" y="150">mi</text><text x="224" y="150">fa</text><text x="268" y="150" fill="#c0392b">sol</text><text x="312" y="150">la</text><text x="356" y="150">si</text><text x="400" y="150">do</text></g></svg>
+<p class="cap">Le sol (rouge) est sur la 2e ligne. On avance d'une position (ligne, interligne) à chaque note.</p></div>
+</section>
+<section class="box"><h2>2. Tons et demi-tons</h2>
+<div class="tbl"><table>
+<tr><th>do–ré</th><th>ré–mi</th><th>mi–fa</th><th>fa–sol</th><th>sol–la</th><th>la–si</th><th>si–do</th></tr>
+<tr><td>1 ton</td><td>1 ton</td><td><b>½ ton</b></td><td>1 ton</td><td>1 ton</td><td>1 ton</td><td><b>½ ton</b></td></tr>
+</table></div>
+<p>C'est la <b>gamme majeure de do</b> : deux tons, un demi-ton, trois tons, un demi-ton. Sur un piano, les demi-tons mi–fa et si–do n'ont pas de touche noire entre eux.</p>
+</section>
+<section class="box"><h2>3. Les altérations</h2>
+<p>Fa <b>♯</b> : un demi-ton plus haut que fa ; si <b>♭</b> : un demi-ton plus bas que si. Fa♯ et sol♭ : même touche du piano (<b>enharmonie</b>).</p>
+</section>
+<section class="box"><h2>4. Notation anglo-saxonne</h2>
+<div class="tbl"><table>
+<tr><th>la</th><th>si</th><th>do</th><th>ré</th><th>mi</th><th>fa</th><th>sol</th></tr>
+<tr><td>A</td><td>B</td><td>C</td><td>D</td><td>E</td><td>F</td><td>G</td></tr>
+</table></div>
+<p>Utile pour les accords de guitare : <b>C</b> = do majeur ; <b>Am</b> = la mineur.</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Compter les lignes de haut en bas.</li>
+<li>Confondre note <b>sur</b> une ligne et <b>dans</b> un interligne.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Quelle note ? a) 1re ligne ; b) 3e ligne ; c) 2e interligne ; d) 5e ligne ; e) ligne supplémentaire du dessous.</p>
+<details><summary>Voir le corrigé</summary><p>mi ; si ; la ; fa ; do.</p></details>
+<h3>Exercice 2</h3><p>Combien de tons entre : do et mi ? mi et sol ? sol et do (aigu) ?</p>
+<details><summary>Voir le corrigé</summary><p>2 ; 1½ ; 2½.</p></details>
+<h3>Exercice 3</h3><p>Écrire les notes de « do » à « do » en descendant.</p>
+<details><summary>Voir le corrigé</summary><p>do, si, la, sol, fa, mi, ré, do.</p></details>
+<h3>Exercice 4</h3><p>Que devient un ré ♯ après un bécarre ?</p>
+<details><summary>Voir le corrigé</summary><p>Un <b>ré</b> naturel.</p></details>
+<h3>Exercice 5</h3><p>Traduire en notes : C, E, G, A, F.</p>
+<details><summary>Voir le corrigé</summary><p>do, mi, sol, la, fa.</p></details>
+</section>
+<div><a class="back" href="son.html">← Le son et ses qualités</a> <a class="back" href="rythme.html">Le rythme : figures, silences, mesures →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Le programme d’éducation musicale n’a pas pu être consulté : parcours non officiel. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

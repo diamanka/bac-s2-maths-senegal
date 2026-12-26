@@ -1,0 +1,43 @@
+# Le dessin technique : projections, cotation, échelle | 📐
+= À retenir
+- Le dessin technique est un **langage universel** : il décrit la forme et les dimensions d'un objet.
+- **Projection orthogonale** : on dessine la vue de **face**, puis de **dessus** (placée **en dessous**) et de **gauche** (placée **à droite**).
+- **Traits** : continu fort (arêtes vues), interrompu (arêtes cachées), mixte fin (axes).
+- **Cotation** : cotes en **millimètres**, sans écrire l'unité.
+- **Échelle** = dimension dessinée ÷ dimension réelle.
+= Vocabulaire clé
+- **Croquis** : dessin à main levée. **Perspective cavalière** : une face en vraie grandeur, les fuyantes à 45° réduites de moitié. **Cartouche** : cadre avec titre, échelle, auteur, date. **Cote** : dimension écrite. **Coupe** : vue de l'intérieur. **Nomenclature** : liste des pièces.
+= 1. Les trois vues
+svg:<svg viewBox="0 0 420 330" role="img" aria-label="Vues de face, de gauche et de dessus d'une pièce en L" font-family="system-ui,sans-serif" font-size="13"><g fill="none" stroke="currentColor" stroke-width="2.6"><path d="M60 40H100V100H180V140H60Z"/><path d="M250 40H310V140H250ZM250 100H310"/><path d="M60 200H180V260H60ZM100 200V260"/></g><g stroke="#7a8496" stroke-width="1" stroke-dasharray="4 4"><path d="M180 40H250M180 140H250M60 140V200M180 140V200"/></g><g fill="currentColor" text-anchor="middle" font-weight="700"><text x="120" y="28">vue de face</text><text x="280" y="28">vue de gauche</text><text x="120" y="286">vue de dessus</text></g><g stroke="#c0392b" stroke-width="1.4" fill="none"><path d="M60 304H180M66 300L60 304L66 308M174 300L180 304L174 308M36 40V140M32 46L36 40L40 46M32 134L36 140L40 134"/></g><g fill="#c0392b" text-anchor="middle"><text x="120" y="322">60</text><text x="20" y="94">50</text></g></svg>
+cap:Une équerre en L. Les vues sont alignées : même hauteur pour face et gauche, même largeur pour face et dessus.
+= 2. Les traits
+|Trait|Nom|Emploi|
+|━━━━|continu fort|contours et arêtes vus|
+|╌╌╌╌|interrompu fin|arêtes cachées|
+|─·─·─|mixte fin|axes, centres|
+|────|continu fin|cotes, hachures|
+= 3. Les règles de cotation
+Une cote = ligne d'attache + ligne de cote fléchée + valeur **au-dessus**. Diamètre : **⌀ 20** ; rayon : **R 10**. Chaque dimension n'est écrite **qu'une fois**. Pas de cote sur les traits cachés.
+= 4. L’échelle
+|Échelle|Sens|Exemple|
+|1:1|vraie grandeur|une clé|
+|1:10|réduction|une table de 1 200 mm → 120 mm|
+|2:1|agrandissement|une vis de 15 mm → 30 mm|
+=ex Exemple résolu
+Une porte de 2 000 mm dessinée à l'échelle 1:20 mesure $2\,000\div20=\mathbf{100}$ **mm** sur le papier.
+=piege Pièges à éviter
+- Placer la vue de gauche à gauche : en Europe et au Sénégal, elle se place à **droite**.
+- Écrire sur le dessin la dimension réduite : on écrit toujours la cote **réelle**.
+=exo Exercices corrigés
+E Nommer le trait pour : un trou caché, l'axe d'un cylindre, le bord d'une pièce, une ligne de cote.
+C Interrompu ; mixte fin ; continu fort ; continu fin.
+E Une boîte mesure 200 × 100 × 60 mm (longueur, largeur, hauteur). Dimensions des trois vues, la longueur étant de face ?
+C Face : 200 × 60 ; dessus : 200 × 100 ; gauche : 100 × 60.
+E Quelle longueur dessiner à l'échelle 1:5 pour 450 mm ? à 2:1 pour 12 mm ?
+C **90 mm** ; **24 mm**.
+E Sur un plan à 1:50, une chambre mesure 7 cm sur 6 cm. Dimensions réelles ?
+C $7\times50=350$ cm et $300$ cm : **3,50 m × 3 m**.
+E Dessiner à main levée les trois vues d'un cube percé d'un trou vertical.
+C Dessus : carré avec un **cercle** et deux axes ; face et gauche : carré avec deux traits **interrompus** et un axe.
+E Que contient le cartouche ?
+C Titre, échelle, nom, date, établissement, numéro, symbole de projection.
