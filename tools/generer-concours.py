@@ -370,6 +370,8 @@ CONCOURS = {
             ("2023", "Éducation au développement durable", "developpement-durable_2023.pdf", "Fac-similés DEXCO, session 2023 imprimée : contrôle des ressources (page 1/2) et contrôle de la compétence (page 2/2). Copie réunie à partir de deux PDF web, rendu des pages identique aux sources."),
             ("2023", "Langue et communication · français", "langue-communication_2023.pdf", "Fac-similés DEXCO, session 2023 imprimée : contrôle des ressources (2/2) et contrôle de la compétence (1/1). Copie réunie à partir de deux PDF web, rendu des pages identique aux sources."),
             ("2023", "Mathématiques", "mathematiques_2023.html", "Transcription non officielle vérifiée sur les fac-similés DEXCO 2023. <a href=\"sujets/mathematiques-ressources_2023.pdf\">PDF ressources (2/2)</a> · <a href=\"sujets/mathematiques-competence_2023-partiel.pdf\">PDF compétence (1/2, énoncé lisible ; seconde feuille manquante)</a>."),
+            ("2023", "Éducation artistique", "education-artistique_2023.pdf", "Fac-similé DEXCO complet, session 2023 imprimée, EPSA–EA page 1/1 ; copie web Le Petit Koldois (22 juin 2023, recueil PDF p.6/7). Consigne bilingue et dessin de maison intégraux. Page extraite sans retouche, pixels identiques au PDF source."),
+            ("2023", "Arabe · épreuve optionnelle (école classique)", "arabe_2023-copie-web.pdf", "Copie web du sujet, pied et code à retrouver. Session 2023 imprimée, tampon MEN/DEXCO visible ; copie Le Petit Koldois (22 juin 2023, recueil PDF p.7/7). Les 14 questions (10 points) sont lisibles et complètes dans cette copie ; pied et pagination non visibles. Page extraite sans retouche, pixels identiques au PDF source. Fac-similé intégral à retrouver."),
         ]),
         ("Sessions récentes (transcriptions)", [
             ("2022", "Mathématiques", "mathematiques_2022.html", T_CFEE_RECENT),
@@ -698,6 +700,8 @@ corriges = runpy.run_path(str(BASE.parent / "tools/corriges_concours.py"))["gene
 
 def statut_sujet(titre,note):
     n=note.casefold()
+    if n.startswith('copie web du sujet, pied et code à retrouver.'):
+        return 'Copie web · pied à retrouver'
     if n.startswith('énoncé reconstitué partiel d’après le guide officiel de correction dexco 2026'):
         return 'Énoncé reconstitué partiel'
     if n.startswith('énoncé reconstitué d’après le guide officiel de correction dexco 2026'):
