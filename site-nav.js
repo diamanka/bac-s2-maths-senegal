@@ -73,7 +73,7 @@ function complete(nav){
 function footer(){
  var f=document.querySelector("footer");if(!f||f.querySelector(".foot-links"))return;
  var txt=(f.textContent||"").replace(/\s+/g," ").trim();
- if(txt!=="Annales Bac Sénégal · sujets, corrigés et fiches pour les élèves du Sénégal.")return;
+ if(txt!=="Annales du Sénégal · CFEE, BFEM, bac et concours : sujets, corrigés, fiches et exercices.")return;
  var d=document.createElement("div");d.className="foot-links";
  [["college/","Collège"],["lycee/","Lycée"],["concours/","Concours"],["universites/","Liens utiles"],["recherche/","Recherche"]].forEach(function(x){
   var a=document.createElement("a");a.href=prefix+x[0];a.textContent=x[1];d.appendChild(a)});

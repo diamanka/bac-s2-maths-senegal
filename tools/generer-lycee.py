@@ -271,7 +271,7 @@ def page(rel, titre, desc, r, h1, sous, corps):
 <link rel="stylesheet" href="{r}site-nav.css"><script defer src="{r}site-nav.js"></script>
 <style>
 {CSS}</style></head><body>
-{nav(r)}<header><h1>{h1}</h1><p>{sous}</p></header><main>{corps}</main><footer>Annales Bac Sénégal · sujets, corrigés et fiches pour les élèves du Sénégal.</footer></body></html>
+{nav(r)}<header><h1>{h1}</h1><p>{sous}</p></header><main>{corps}</main><footer>Annales du Sénégal · CFEE, BFEM, bac et concours : sujets, corrigés, fiches et exercices.</footer></body></html>
 """
     p = ROOT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
