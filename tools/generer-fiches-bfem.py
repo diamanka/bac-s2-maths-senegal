@@ -13,7 +13,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 SRC = RACINE / 'tools' / 'fiches-bfem'
-NOMS = {'mathematiques': 'Mathématiques', 'physique-chimie': 'Physique-chimie', 'svt': 'SVT', 'histoire-geographie': 'Histoire-géographie', 'francais': 'Français', 'education-civique': 'Éducation civique', 'anglais': 'Anglais'}
+NOMS = {'mathematiques': 'Mathématiques', 'physique-chimie': 'Physique-chimie', 'svt': 'SVT', 'histoire-geographie': 'Histoire-géographie', 'francais': 'Français', 'education-civique': 'Éducation civique', 'anglais': 'Anglais', 'espagnol': 'Espagnol', 'arabe': 'Arabe'}
 
 
 def chapitres(matiere):
@@ -50,10 +50,14 @@ def main():
             retour = f'../../college/bfem/{matiere}/#fiches'
             nav = ''.join(f'<a class="back" href="{v["slug"]}.html">{a}{html.escape(v["titre"])}{b}</a> '
                           for v, a, b in ((L[i-1] if i else None, '← ', ''), (L[i+1] if i + 1 < len(L) else None, '', ' →')) if v)
+            corps = c['corps']
+            if matiere == 'arabe':  # texte tout en arabe : lecture de droite à gauche
+                corps = re.sub(r'<(p|td|th|b)>([^<]*[\u0600-\u06ff][^<]*)</\1>', lambda m: m[0] if re.search('[A-Za-zÀ-ÿ]', m[2])
+                               else f'<p dir="rtl">{m[2]}</p>' if m[1] == 'p' else f'<{m[1]}><bdi dir="rtl">{m[2]}</bdi></{m[1]}>', corps)
             page = (tete + f'<title>{t} – Fiche BFEM Troisième · {nom}</title>' + style + f'<body>\n{pilules}\n'
                     f'<header class="hero"><div class="ico">{c["icone"]}</div><h1>{t}</h1><p>Fiche de révision · BFEM · Troisième · {nom} · '
                     f'Chapitre {c["n"]} · {c["exos"]} exercices corrigés</p></header>\n<main>\n'
-                    f'<a class="back" href="{retour}">← {nom} du BFEM</a>\n{c["corps"]}\n<div>{nav}</div>\n'
+                    f'<a class="back" href="{retour}">← {nom} du BFEM</a>\n{corps}\n<div>{nav}</div>\n'
                     f'<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. {html.escape(prog["source"])} '
                     'Exercices originaux ; les situations sont fictives.</p>\n' + pied)
             (out / f'{c["slug"]}.html').write_text(page, encoding='utf-8')
