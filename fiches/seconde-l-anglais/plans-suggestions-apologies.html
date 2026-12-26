@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Functions 2 – Projets, suggestions, demandes, excuses – Fiche leçon Seconde L · Anglais</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🗓️</div><h1>Functions 2 – Projets, suggestions, demandes, excuses</h1><p>Fiche leçon · Seconde L · Anglais · Leçon 7 · 5 exercices et sujets types</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/l/anglais/#fiches">← Anglais, Seconde L</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li><b>Plans</b> : « be going to » (intention), present continuous (rendez-vous fixé), « will » (décision immédiate, prévision).</li>
+<li><b>Suggestions</b> : « Let's + V ; Shall we + V? ; Why don't we + V? ; How about + V-ing? ; We could + V ».</li>
+<li><b>Requests</b> : « Can / Could you…? ; Would you mind + V-ing? »</li>
+<li><b>Apologies</b> : « I'm sorry for + V-ing ; I apologise for… ; It won't happen again. »</li>
+<li>Une réponse polie ne dit pas « no » tout court : <b>refus + raison</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Talking about the future</h2>
+<div class="tbl"><table>
+<tr><th>Form</th><th>Use</th><th>Example</th></tr>
+<tr><td>be going to + V</td><td>intention, signe évident</td><td>I'm going to study law. Look at the clouds: it's going to rain.</td></tr>
+<tr><td>present continuous</td><td>programme fixé</td><td>We're leaving on Friday.</td></tr>
+<tr><td>will + V</td><td>décision prise en parlant, promesse, prévision</td><td>I'll help you. It will be difficult.</td></tr>
+<tr><td>present simple</td><td>horaires</td><td>The train leaves at 7.</td></tr>
+</table></div>
+<p>Après <b>when, as soon as, if</b> : pas de « will » : I'll call you <b>when I arrive</b>.</p>
+</section>
+<section class="box"><h2>2. Suggestions</h2>
+<div class="tbl"><table>
+<tr><th>Making</th><th>Accepting</th><th>Refusing</th></tr>
+<tr><td>Let's go to the beach.</td><td>Good idea! / I'd love to.</td><td>I'd love to, but I'm busy.</td></tr>
+<tr><td>Shall we meet at six?</td><td>That sounds great.</td><td>I'm afraid I can't.</td></tr>
+<tr><td>How about playing chess?</td><td>Why not?</td><td>I'd rather stay in.</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>3. Requests, offers, permission</h2>
+<div class="tbl"><table>
+<tr><th>Function</th><th>Formal</th><th>Informal</th></tr>
+<tr><td>demander un service</td><td>Could you help me, please? Would you mind closing the door?</td><td>Can you help me?</td></tr>
+<tr><td>offrir</td><td>Would you like some tea?</td><td>Want some tea?</td></tr>
+<tr><td>proposer son aide</td><td>Shall I carry your bag?</td><td>I'll give you a hand.</td></tr>
+<tr><td>permission</td><td>May I use your phone?</td><td>Can I use your phone?</td></tr>
+</table></div>
+<p>Réponse à « Would you mind…? » : <b>Not at all</b> = « non, cela ne me dérange pas » (donc oui !).</p>
+</section>
+<section class="box"><h2>4. Apologising and thanking</h2>
+<p>I'm so sorry <b>I'm late</b> / <b>for being late</b>. — That's all right. Never mind. Don't worry about it.</p>
+<p>Thank you very much <b>for helping</b> me. — You're welcome. Don't mention it.</p>
+</section>
+<section class="box ex"><h2>Model message</h2>
+<p>“Hi Binta, I'm really sorry I missed your party last night. My little brother was ill and I had to take him to the health centre. I hope you had a great time. How about having a juice together on Saturday? I'll bring your present! Love, Aïda.”</p>
+</section>
+<section class="box meth"><h2>Method: a message of apology</h2>
+<p>Apologise → explain briefly → say sorry again or promise → suggest something to make up for it.</p>
+</section>
+<section class="box piege"><h2>Common mistakes</h2>
+<ul>
+<li>« Let's to go » → <b>Let's go</b>. « How about go » → <b>How about going</b>.</li>
+<li>« When I will arrive » → <b>When I arrive</b>. « I'm sorry to be late yesterday » → <b>I'm sorry I was late yesterday</b>.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercises and exam-style tasks</h2>
+<h3>Exercice 1 · Future</h3><p>Choose will, going to or present continuous: a) — The phone is ringing. — I (answer) it. b) We (visit) Gorée next Sunday: the tickets are booked. c) I (be) a doctor; I have already chosen my school. d) Careful! That child (fall).</p>
+<details><summary>Voir le corrigé</summary><p>I<b>'ll answer</b> ; <b>are visiting</b> ; <b>am going to be</b> ; <b>is going to fall</b>.</p></details>
+<h3>Exercice 2 · Rephrase</h3><p>Suggest going to the cinema in four different ways.</p>
+<details><summary>Voir le corrigé</summary><p>Let's go to the cinema. / Shall we go…? / Why don't we go…? / How about going…?</p></details>
+<h3>Exercice 3 · Situations</h3><p>What do you say? a) You stepped on someone's foot. b) You want a stranger to open the window. c) A friend invites you but you have an exam. d) Someone thanks you.</p>
+<details><summary>Voir le corrigé</summary><p>I'm so sorry!</p><p>Would you mind opening the window, please?</p><p>I'd love to, but I have an exam tomorrow.</p><p>You're welcome.</p></details>
+<h3>Exercice 4 · Error correction</h3><p>a) I will call you when I will get home. b) Would you mind to wait? c) Thank you for help me. d) Let's meeting at five.</p>
+<details><summary>Voir le corrigé</summary><p>when I <b>get</b> ; mind <b>waiting</b> ; for <b>helping</b> ; Let's <b>meet</b>.</p></details>
+<h3>Exercice 5 · Writing</h3><p>You cannot take part in the English Club trip. Write an email to Mr Diop, the teacher (80–100 words).</p>
+<details><summary>Voir le corrigé</summary><p>Dear Mr Diop,</p><p>apology: « I am writing to apologise because I will not be able to… »</p><p>reason</p><p>offer: « Could I help to prepare the wall newspaper instead? »</p><p>Yours sincerely, + name.</p></details>
+</section>
+<div><a class="back" href="opinions-agreeing.html">← Functions 1 – Donner son avis, approuver, comparer</a> <a class="back" href="tenses.html">Grammar 1 – Les temps du verbe →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Thèmes et fonctions du programme national d’anglais (National Syllabus, 2017), classe de Seconde. Textes et exercices originaux. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>
