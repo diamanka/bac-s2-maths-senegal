@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Amplificateur opérationnel : amplification d’une tension – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🎚️</div><h1>Physique · Amplificateur opérationnel : amplification d’une tension</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 7 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>L'<b>amplificateur opérationnel</b> (A.O.) est un circuit intégré qui, monté avec des résistors, peut <b>amplifier une tension</b>.</li>
+<li>Il a deux entrées : <b>inverseuse</b> \(E^-\) et <b>non inverseuse</b> \(E^+\), et une sortie \(S\). Il doit être <b>alimenté</b> par une tension symétrique (\(+15\) V ; \(-15\) V).</li>
+<li>A.O. <b>idéal en régime linéaire</b> : courants d'entrée <b>nuls</b> (\(i^+=i^-=0\)) et tension d'entrée nulle (\(V_{E^+}=V_{E^-}\)).</li>
+<li>Le régime est linéaire s'il existe une liaison (souvent un résistor) entre la sortie et l'entrée <b>inverseuse</b>.</li>
+<li>La tension de sortie ne peut pas dépasser la tension de <b>saturation</b> (environ \(\pm13\) à \(15\) V).</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Montage</th><th>Tension de sortie</th><th>Gain \(G=\dfrac{U_S}{U_E}\)</th></tr>
+<tr><td>Suiveur</td><td>\(U_S=U_E\)</td><td>\(1\)</td></tr>
+<tr><td>Amplificateur <b>inverseur</b></td><td>\(U_S=-\dfrac{R_2}{R_1}U_E\)</td><td>\(-\dfrac{R_2}{R_1}\)</td></tr>
+<tr><td>Amplificateur <b>non inverseur</b></td><td>\(U_S=\left(1+\dfrac{R_2}{R_1}\right)U_E\)</td><td>\(1+\dfrac{R_2}{R_1}\)</td></tr>
+<tr><td>Régime linéaire</td><td>\(-U_{sat}\leq U_S\leq+U_{sat}\)</td><td></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Amplifier</b> : obtenir une tension de sortie plus grande que la tension d'entrée. L'énergie vient de l'<b>alimentation</b>, pas du signal d'entrée.</li>
+<li><b>Gain</b> (amplification) : rapport \(\dfrac{U_S}{U_E}\), sans unité.</li>
+<li><b>Saturation</b> : la sortie reste bloquée à sa valeur maximale.</li>
+<li><b>Caractéristique de transfert</b> : courbe \(U_S=f(U_E)\).</li>
+</ul>
+</section>
+<section class="box"><h2>1. À quoi sert un amplificateur ?</h2>
+<p>Un microphone délivre quelques millivolts, un haut-parleur a besoin de plusieurs volts. Entre les deux, il faut un amplificateur. On en trouve dans les radios, les téléphones, les appareils auditifs, les capteurs de température.</p>
+<div class="fig"><svg viewBox="0 0 420 188" role="img" aria-label="Une chaîne d&#x27;amplification" font-family="system-ui,sans-serif"><rect x="20" y="8" width="380" height="38" rx="10" fill="#1b5fc4"/><text x="210" y="32" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Capteur (microphone) : tension très faible</text><path d="M210 46V60M203 56L210 64L217 56" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="66" width="380" height="56" rx="10" fill="#1e8449"/><text x="210" y="90" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Amplificateur alimenté par une pile ou le</text><text x="210" y="108" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">secteur</text><path d="M210 122V136M203 132L210 140L217 132" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="142" width="380" height="38" rx="10" fill="#b9770e"/><text x="210" y="166" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Récepteur (haut-parleur) : tension élevée</text></svg>
+<p class="cap">Une chaîne d'amplification</p></div>
+</section>
+<section class="box"><h2>2. Le montage inverseur</h2>
+<div class="fig"><svg viewBox="0 0 420 250" role="img" aria-label="Montage amplificateur inverseur" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.3"><path d="M20 110H70M130 110H210M170 110V40H225M285 40H350V135H310"/><rect x="70" y="97" width="60" height="26"/><rect x="225" y="27" width="60" height="26"/><path d="M210 80V190L310 135Z"/><path d="M210 162H170V215M150 215H190M156 222H184M162 229H178M350 135H400"/></g><g fill="currentColor"><circle cx="170" cy="110" r="4"/><circle cx="350" cy="135" r="4"/><text x="90" y="115">R₁</text><text x="245" y="45">R₂</text><text x="217" y="116">−</text><text x="217" y="168">+</text><text x="14" y="98">E</text><text x="392" y="125">S</text><text x="160" y="100">A</text></g><text x="20" y="140" fill="#1b5fc4" font-weight="700">U E</text><text x="372" y="160" fill="#c0392b" font-weight="700">U S</text></svg>
+<p class="cap">Montage inverseur : la sortie est reliée à l'entrée « − » par R₂ ; l'entrée « + » est à la masse.</p></div>
+<p><b>Démonstration.</b> \(V_{E^+}=0\) (masse) donc \(V_A=V_{E^-}=0\). Le courant \(I\) qui traverse \(R_1\) traverse aussi \(R_2\), car \(i^-=0\) (loi des nœuds en \(A\)).</p>
+<p>\(U_E=R_1I\) et \(U_S=-R_2I\), d'où \(\dfrac{U_S}{U_E}=-\dfrac{R_2}{R_1}\).</p>
+<p>Le signe \(-\) veut dire que la sortie est positive quand l'entrée est négative, et inversement.</p>
+</section>
+<section class="box"><h2>3. La caractéristique de transfert</h2>
+<div class="fig"><svg viewBox="0 0 370 370" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M57.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M100 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M142.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M185 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M227.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M270 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M312.5 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M355 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 355H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 312.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 270H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 227.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 185H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 142.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 100H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 57.5H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H355" stroke="currentColor" stroke-opacity=".13"/><path d="M15 185H355M185 355V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="173" y="200">0</text><text x="223.5" y="201">1</text><text x="172" y="147.5">1</text></g><path d="M15 57.5L121.2 57.5L248.8 312.5L355 312.5" fill="none" fill-opacity=".18" stroke="#c0392b" stroke-width="2.4"/><circle cx="121.2" cy="57.5" r="4" fill="#c0392b"/><text x="128.2" y="50.5" fill="currentColor" font-weight="700">A</text><circle cx="248.8" cy="312.5" r="4" fill="#c0392b"/><text x="255.8" y="305.5" fill="currentColor" font-weight="700">B</text></svg>
+<p class="cap">Montage inverseur de gain −2 (1 carreau = 5 V sur l'axe vertical, 5 V sur l'axe horizontal) : entre A et B, régime linéaire ; au-delà, saturation.</p></div>
+<p>Tant que \(\lvert G\,U_E\rvert&lt;U_{sat}\), la sortie suit l'entrée. Au-delà, elle reste constante : le signal est <b>écrêté</b> (le son est déformé).</p>
+</section>
+<section class="box"><h2>4. Le montage non inverseur et le suiveur</h2>
+<p>Dans le montage <b>non inverseur</b>, le signal est appliqué sur l'entrée \(E^+\). Le gain est toujours positif et supérieur à 1.</p>
+<p>Le <b>suiveur</b> (\(S\) reliée directement à \(E^-\)) ne change pas la tension, mais ne demande <b>aucun courant</b> à la source : il permet de mesurer sans perturber.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : amplifier un signal</h2>
+<p>\(R_1=1\) kΩ, \(R_2=10\) kΩ, \(U_{sat}=14\) V, montage inverseur. \(G=-10\). Pour \(U_E=0{,}5\) V : \(U_S=-5\) V. Pour \(U_E=2\) V, le calcul donne \(-20\) V : impossible, \(U_S=-14\) V (saturation). Le régime est linéaire pour \(\lvert U_E\rvert&lt;1{,}4\) V.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Reconnaître le montage : sur quelle entrée le signal arrive-t-il ?</li>
+<li>Écrire les deux hypothèses : \(i^+=i^-=0\) et \(V_{E^+}=V_{E^-}\).</li>
+<li>Appliquer la loi d'Ohm dans chaque résistor et la loi des nœuds.</li>
+<li><b>Comparer</b> le résultat à \(U_{sat}\) avant de conclure.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Oublier que l'A.O. doit être alimenté.</li>
+<li>Donner une tension de sortie supérieure à \(U_{sat}\).</li>
+<li>Inverser \(R_1\) et \(R_2\) : \(R_2\) est celle qui relie la <b>sortie</b> à l'entrée.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Questions de cours</h3><p>a) Citer les deux propriétés de l'A.O. idéal en régime linéaire. b) D'où vient l'énergie du signal amplifié ? c) Que veut dire « saturé » ?</p>
+<details><summary>Voir le corrigé</summary><p>a) Courants d'entrée nuls ; tension nulle entre les deux entrées.</p><p>b) De l'<b>alimentation</b>.</p><p>c) La sortie est bloquée à \(+U_{sat}\) ou \(-U_{sat}\).</p></details>
+<h3>Exercice 2 · Gain</h3><p>Montage inverseur : \(R_1=2{,}2\) kΩ, \(R_2=33\) kΩ. Calculer le gain, puis \(U_S\) pour \(U_E=0{,}2\) V.</p>
+<details><summary>Voir le corrigé</summary><p>\(G=-\dfrac{33}{2{,}2}=\mathbf{-15}\).</p><p>\(U_S=\mathbf{-3}\) V.</p></details>
+<h3>Exercice 3 · Choisir</h3><p>On veut un gain de \(-50\) avec \(R_1=1\) kΩ. Quelle valeur donner à \(R_2\) ? Quel est le plus grand \(U_E\) amplifié sans saturation si \(U_{sat}=13\) V ?</p>
+<details><summary>Voir le corrigé</summary><p>\(R_2=\mathbf{50}\) kΩ.</p><p>\(U_E=\dfrac{13}{50}=\mathbf{0{,}26}\) V.</p></details>
+<h3>Exercice 4 · Saturation</h3><p>Avec \(G=-8\) et \(U_{sat}=15\) V, donner \(U_S\) pour \(U_E=1\) V, \(-1{,}5\) V, \(3\) V et \(-4\) V.</p>
+<details><summary>Voir le corrigé</summary><p>\(\mathbf{-8}\) V ; \(\mathbf{+12}\) V ; \(-24\) impossible donc \(\mathbf{-15}\) V ; \(+32\) impossible donc \(\mathbf{+15}\) V.</p></details>
+<h3>Exercice 5 · Non inverseur</h3><p>\(R_1=1\) kΩ, \(R_2=9\) kΩ. Calculer le gain et \(U_S\) pour \(U_E=0{,}6\) V.</p>
+<details><summary>Voir le corrigé</summary><p>\(G=1+9=\mathbf{10}\).</p><p>\(U_S=\mathbf6\) V.</p></details>
+<h3>Exercice 6 · Courants</h3><p>Dans un montage inverseur, \(R_1=5\) kΩ, \(R_2=20\) kΩ, \(U_E=2\) V. Calculer le courant dans \(R_1\), dans \(R_2\), puis \(U_S\).</p>
+<details><summary>Voir le corrigé</summary><p>\(I=\dfrac2{5000}=\mathbf{0{,}4}\) mA dans les deux résistors.</p><p>\(U_S=-20\,000\times0{,}0004=\mathbf{-8}\) V.</p></details>
+<h3>Exercice 7 · Mesures</h3><p>On relève \(U_E\) (V) : \(-3\) ; \(-2\) ; \(-1\) ; \(0\) ; \(1\) ; \(2\) ; \(3\) et \(U_S\) (V) : \(14\) ; \(12\) ; \(6\) ; \(0\) ; \(-6\) ; \(-12\) ; \(-14\). Quel est le montage ? Son gain ? La tension de saturation ?</p>
+<details><summary>Voir le corrigé</summary><p>La sortie change de signe : <b>inverseur</b>. \(G=\dfrac{-6}1=\mathbf{-6}\).</p><p>\(U_{sat}=\mathbf{14}\) V.</p></details>
+<h3>Exercice 8 · Suiveur</h3><p>Un capteur de tension \(0{,}8\) V ne supporte pas de débiter du courant. Pourquoi intercaler un montage suiveur avant le voltmètre ?</p>
+<details><summary>Voir le corrigé</summary><p>Le suiveur ne prélève <b>aucun courant</b> (courant d'entrée nul) et donne en sortie la <b>même tension</b>, \(0{,}8\) V : la mesure n'est pas faussée.</p></details>
+</section>
+<div><a class="back" href="dipoles-actifs.html">← Physique · Dipôles actifs</a> <a class="back" href="mouvement.html">Physique · Généralités sur le mouvement →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

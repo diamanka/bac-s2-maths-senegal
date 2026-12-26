@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Intensité du courant électrique – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔋</div><h1>Physique · Intensité du courant électrique</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 3 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>L'<b>intensité</b> \(I\) mesure la quantité d'électricité qui traverse une section du conducteur <b>par seconde</b> : \(I=\dfrac{Q}{\Delta t}\).</li>
+<li>Unité : l'<b>ampère</b> (A). \(1\ \text{A}=1\) coulomb par seconde.</li>
+<li>Elle se mesure avec un <b>ampèremètre</b> branché <b>en série</b>.</li>
+<li><b>En série</b>, l'intensité est <b>la même partout</b>.</li>
+<li><b>Loi des nœuds</b> : la somme des intensités qui <b>arrivent</b> à un nœud égale la somme de celles qui en <b>partent</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Relation</th><th>Signification</th><th>Unités</th></tr>
+<tr><td>\(Q=I\times\Delta t\)</td><td>quantité d'électricité</td><td>C, A, s</td></tr>
+<tr><td>\(Q=n\times e\)</td><td>\(n\) électrons ont traversé la section</td><td>\(e=1{,}6\times10^{-19}\) C</td></tr>
+<tr><td>\(1\ \text{Ah}=3600\ \text{C}\)</td><td>capacité des batteries</td><td></td></tr>
+<tr><td>\(1\ \text{mA}=10^{-3}\ \text{A}\) ; \(1\ \mu\text{A}=10^{-6}\ \text{A}\)</td><td>sous-multiples</td><td></td></tr>
+<tr><td>\(I=\dfrac{\text{lecture}\times\text{calibre}}{\text{nombre de divisions}}\)</td><td>appareil à aiguille</td><td></td></tr>
+<tr><td>\(\Delta I=\dfrac{\text{classe}\times\text{calibre}}{100}\)</td><td>incertitude de l'appareil</td><td>A</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Nœud</b> : point où se rejoignent <b>au moins trois</b> fils.</li>
+<li><b>Branche</b> : portion de circuit entre deux nœuds.</li>
+<li><b>Calibre</b> : plus grande intensité mesurable avec le réglage choisi.</li>
+<li><b>Courant continu</b> : sens et valeur constants.</li>
+<li><b>Classe</b> d'un appareil : indice de précision, en pourcentage du calibre.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Définir l'intensité</h2>
+<p>Imaginer un robinet : le débit est le nombre de litres par seconde. L'intensité est le <b>débit de charges</b>.</p>
+<p>Ordres de grandeur :</p>
+<div class="tbl"><table>
+<tr><th>Appareil</th><th>Intensité</th></tr>
+<tr><td>montre à quartz</td><td>quelques \(\mu\)A</td></tr>
+<tr><td>DEL</td><td>\(10\) à \(20\) mA</td></tr>
+<tr><td>lampe de poche</td><td>\(0{,}2\) à \(0{,}5\) A</td></tr>
+<tr><td>fer à repasser</td><td>\(5\) A environ</td></tr>
+<tr><td>démarreur de voiture</td><td>\(100\) A et plus</td></tr>
+<tr><td>éclair</td><td>\(10\,000\) à \(30\,000\) A</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>2. Mesurer l'intensité</h2>
+<div class="fig"><svg viewBox="0 0 420 190" role="img" aria-label="Ampèremètre en série avec une lampe" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M200 36H60V154H130M174 154H250M290 154H360V36H214M200 18V54M214 27V45"/><circle cx="152" cy="154" r="22"/><circle cx="270" cy="154" r="20"/><path d="M256 140L284 168M284 140L256 168"/></g><g fill="currentColor" text-anchor="middle"><text x="152" y="160" font-size="18" font-weight="700">A</text><text x="122" y="146">+</text><text x="184" y="146">−</text><text x="186" y="16">+</text><text x="224" y="20">−</text></g><path d="M118 36H102M112 30L100 36L112 42" stroke="#c0392b" stroke-width="3" fill="none"/><text x="110" y="24" fill="#c0392b" font-weight="700" text-anchor="middle">I</text></svg>
+<p class="cap">L'ampèremètre se place en série ; le courant entre par sa borne + (ou « A ») et sort par la borne − (ou « COM »).</p></div>
+<p><b>Choisir le calibre</b> : commencer par le <b>plus grand</b>, puis descendre jusqu'au plus petit calibre <b>supérieur</b> à l'intensité. L'aiguille est alors le plus loin possible, la mesure est plus précise.</p>
+<p><b>Exemple</b> : calibre \(500\) mA, cadran de \(100\) divisions, lecture \(64\) : \(I=\dfrac{64\times500}{100}=320\) mA. Avec la classe \(1{,}5\) : \(\Delta I=\dfrac{1{,}5\times500}{100}=7{,}5\) mA, donc \(I=(320\pm8)\) mA.</p>
+</section>
+<section class="box"><h2>3. Les lois de l'intensité</h2>
+<div class="fig"><svg viewBox="0 0 420 170" role="img" aria-label="Loi des nœuds" font-family="system-ui,sans-serif" font-size="15"><g fill="none" stroke-width="3"><path d="M20 85H200" stroke="#c0392b"/><path d="M200 85L380 30" stroke="#1b5fc4"/><path d="M200 85L380 140" stroke="#1e8449"/></g><path d="M112 78L126 85L112 92Z" fill="#c0392b"/><path d="M288 51L304 53L292 64Z" fill="#1b5fc4"/><path d="M292 106L304 117L288 119Z" fill="#1e8449"/><circle cx="200" cy="85" r="7" fill="currentColor"/><g font-weight="700"><text x="90" y="70" fill="#c0392b">I = 0,8 A</text><text x="236" y="38" fill="#1b5fc4">I₁ = 0,5 A</text><text x="236" y="146" fill="#1e8449">I₂ = 0,3 A</text><text x="194" y="114" fill="currentColor">N</text></g></svg>
+<p class="cap">Au nœud N : I = I₁ + I₂, soit 0,8 = 0,5 + 0,3.</p></div>
+<p>La loi des nœuds traduit la <b>conservation de la charge</b> : les électrons ne s'accumulent pas et ne disparaissent pas.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : une batterie de téléphone</h2>
+<p>Une batterie porte l'indication \(4\,000\) mAh. Elle peut débiter \(4\) A pendant 1 h, donc \(Q=4\times3600=14\,400\) C. Si le téléphone consomme en moyenne \(250\) mA : \(t=\dfrac{4000}{250}=16\) h.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Convertir : intensité en <b>ampères</b>, durée en <b>secondes</b> (ou garder Ah avec des heures).</li>
+<li>Pour un circuit : repérer les nœuds, flécher les courants, écrire une équation par nœud.</li>
+<li>Une intensité calculée <b>négative</b> signifie que le sens réel est l'inverse du sens choisi.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Brancher un ampèremètre <b>en dérivation</b> : c'est un court-circuit, l'appareil est détruit.</li>
+<li>Oublier de convertir les minutes en secondes.</li>
+<li>Croire que l'intensité diminue après une lampe en série.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Conversions</h3><p>Convertir en ampères : \(250\) mA ; \(75\ \mu\)A ; \(0{,}04\) kA. Convertir \(0{,}035\) A en mA.</p>
+<details><summary>Voir le corrigé</summary><p>\(0{,}25\) A ; \(7{,}5\times10^{-5}\) A ; \(40\) A.</p><p>\(35\) mA.</p></details>
+<h3>Exercice 2 · Quantité d'électricité</h3><p>Une lampe est traversée par \(0{,}5\) A pendant \(4\) min. Calculer la quantité d'électricité et le nombre d'électrons.</p>
+<details><summary>Voir le corrigé</summary><p>\(Q=0{,}5\times240=\mathbf{120}\) C.</p><p>\(n=\dfrac{120}{1{,}6\times10^{-19}}=\mathbf{7{,}5\times10^{20}}\) électrons.</p></details>
+<h3>Exercice 3 · Intensité</h3><p>\(3\times10^{18}\) électrons traversent une section d'un fil en \(2\) s. Calculer l'intensité.</p>
+<details><summary>Voir le corrigé</summary><p>\(Q=3\times10^{18}\times1{,}6\times10^{-19}=0{,}48\) C.</p><p>\(I=\dfrac{0{,}48}2=\mathbf{0{,}24}\) A.</p></details>
+<h3>Exercice 4 · Lecture</h3><p>Ampèremètre : calibre \(3\) A, \(150\) divisions, l'aiguille indique \(90\). Quelle est l'intensité ? Le calibre \(1\) A conviendrait-il ? Et sur le calibre \(5\) A ?</p>
+<details><summary>Voir le corrigé</summary><p>\(I=\dfrac{90\times3}{150}=\mathbf{1{,}8}\) A.</p><p>Le calibre 1 A <b>non</b> : trop petit. Le calibre 5 A serait possible mais <b>moins précis</b> (54 divisions).</p></details>
+<h3>Exercice 5 · Incertitude</h3><p>L'appareil de l'exercice précédent est de classe \(2\). Donner l'incertitude, puis un encadrement de \(I\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\Delta I=\dfrac{2\times3}{100}=0{,}06\) A.</p><p>\(\mathbf{1{,}74\ A\leq I\leq1{,}86\ A}\).</p></details>
+<h3>Exercice 6 · Nœud</h3><p>À un nœud arrivent \(I_1=1{,}2\) A et \(I_2=0{,}7\) A ; il en part \(I_3=1{,}5\) A et \(I_4\). Calculer \(I_4\) et son sens.</p>
+<details><summary>Voir le corrigé</summary><p>\(I_4=1{,}2+0{,}7-1{,}5=\mathbf{0{,}4}\) A, positif : il <b>part</b> bien du nœud.</p></details>
+<h3>Exercice 7 · Circuit</h3><p>Un générateur débite \(0{,}9\) A dans trois branches en dérivation. \(L_1\) et \(L_2\) sont identiques et sont traversées par la même intensité ; \(L_3\) est traversée par \(0{,}3\) A. Trouver \(I_1\) et \(I_2\).</p>
+<details><summary>Voir le corrigé</summary><p>\(I_1+I_2=0{,}9-0{,}3=0{,}6\) A, donc \(\mathbf{I_1=I_2=0{,}3}\) A.</p></details>
+<h3>Exercice 8 · Batterie solaire</h3><p>Une batterie de \(100\) Ah alimente la nuit un réfrigérateur (\(4\) A) et trois lampes (\(0{,}5\) A chacune). Quelle est l'intensité totale ? Pendant combien de temps peut-elle fonctionner si on n'utilise que la moitié de sa charge ?</p>
+<details><summary>Voir le corrigé</summary><p>En dérivation : \(4+3\times0{,}5=\mathbf{5{,}5}\) A.</p><p>\(50\) Ah disponibles : \(t=\dfrac{50}{5{,}5}\approx\mathbf{9{,}1}\) h.</p></details>
+</section>
+<div><a class="back" href="courant-electrique.html">← Physique · Généralités sur le courant électrique</a> <a class="back" href="tension.html">Physique · Tension électrique →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

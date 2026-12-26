@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chimie · Réactions chimiques. Équation-bilan – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔥</div><h1>Chimie · Réactions chimiques. Équation-bilan</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 20 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Au cours d'une <b>réaction chimique</b>, des corps (<b>réactifs</b>) disparaissent et de nouveaux corps (<b>produits</b>) apparaissent.</li>
+<li><b>Loi de Lavoisier</b> : la masse se conserve ; la masse des réactifs consommés est égale à celle des produits formés.</li>
+<li>Les <b>éléments</b> et la <b>charge électrique</b> se conservent : il faut <b>équilibrer</b> l'équation-bilan avec des coefficients.</li>
+<li>Les coefficients donnent les proportions en <b>moles</b>.</li>
+<li>Le réactif <b>limitant</b> (en défaut) est celui qui disparaît complètement ; c'est lui qui fixe la quantité de produit.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Pour \(a\,\text A+b\,\text B\to c\,\text C+d\,\text D\)</th><th>Relation</th></tr>
+<tr><td>Bilan molaire</td><td>\(\dfrac{n_A}a=\dfrac{n_B}b=\dfrac{n_C}c=\dfrac{n_D}d\)</td></tr>
+<tr><td>Réactif limitant</td><td>celui dont le rapport \(\dfrac na\) initial est le plus petit</td></tr>
+<tr><td>Rendement</td><td>\(\rho=\dfrac{\text{quantité obtenue}}{\text{quantité théorique}}\times100\)</td></tr>
+<tr><td>Masse</td><td>\(m_A+m_B=m_C+m_D\) (quantités qui ont réagi)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Transformation physique</b> : changement d'état, dissolution ; la matière reste la même. <b>Transformation chimique</b> : de nouveaux corps se forment.</li>
+<li><b>Exothermique</b> : dégage de la chaleur (combustion). <b>Endothermique</b> : en absorbe. <b>Athermique</b> : ni l'un ni l'autre.</li>
+<li><b>Proportions stœchiométriques</b> : les réactifs sont dans les proportions exactes de l'équation ; tout est consommé.</li>
+<li><b>Combustion complète</b> : assez de dioxygène, flamme bleue. <b>Incomplète</b> : flamme jaune, dépôt de carbone et <b>monoxyde de carbone</b> \(\text{CO}\), gaz mortel et sans odeur.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Reconnaître une réaction chimique</h2>
+<p>Signes possibles : dégagement gazeux, changement de couleur, précipité, dégagement de chaleur ou de lumière. Exemples : rouille du fer, combustion du gaz, cuisson du pain. En revanche, faire fondre de la glace est une transformation <b>physique</b>.</p>
+</section>
+<section class="box"><h2>2. Équilibrer une équation-bilan</h2>
+<p>Exemple : combustion du butane, \(\text C_4\text H_{10}+\text O_2\to\text{CO}_2+\text H_2\text O\).</p>
+<div class="fig"><svg viewBox="0 0 420 246" role="img" aria-label="Équilibrer dans le bon ordre" font-family="system-ui,sans-serif"><rect x="20" y="8" width="380" height="38" rx="10" fill="#1b5fc4"/><text x="210" y="32" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Carbone : 4 CO₂</text><path d="M210 46V60M203 56L210 64L217 56" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="66" width="380" height="38" rx="10" fill="#1e8449"/><text x="210" y="90" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Hydrogène : 10 H, donc 5 H₂O</text><path d="M210 104V118M203 114L210 122L217 114" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="124" width="380" height="38" rx="10" fill="#b9770e"/><text x="210" y="148" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Oxygène : 8 + 5 = 13 atomes, donc 13/2 O₂</text><path d="M210 162V176M203 172L210 180L217 172" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="182" width="380" height="56" rx="10" fill="#7d3c98"/><text x="210" y="206" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Multiplier par 2 : 2 C₄H₁₀ + 13 O₂ → 8 CO₂ +</text><text x="210" y="224" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">10 H₂O</text></svg>
+<p class="cap">Équilibrer dans le bon ordre</p></div>
+<p>On ne modifie <b>jamais</b> les indices dans les formules, seulement les <b>coefficients</b> placés devant.</p>
+<div class="tbl"><table>
+<tr><th>Réaction</th><th>Équation-bilan</th></tr>
+<tr><td>fer et soufre</td><td>\(\text{Fe}+\text S\to\text{FeS}\)</td></tr>
+<tr><td>aluminium et dioxygène</td><td>\(4\,\text{Al}+3\,\text O_2\to2\,\text{Al}_2\text O_3\)</td></tr>
+<tr><td>oxyde de cuivre et carbone</td><td>\(2\,\text{CuO}+\text C\to2\,\text{Cu}+\text{CO}_2\)</td></tr>
+<tr><td>méthane</td><td>\(\text{CH}_4+2\,\text O_2\to\text{CO}_2+2\,\text H_2\text O\)</td></tr>
+<tr><td>synthèse de l'eau</td><td>\(2\,\text H_2+\text O_2\to2\,\text H_2\text O\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>3. Le bilan molaire</h2>
+<p>\(4\,\text{Al}+3\,\text O_2\to2\,\text{Al}_2\text O_3\) se lit : « 4 moles d'aluminium réagissent avec 3 moles de dioxygène et donnent 2 moles d'alumine ».</p>
+<p>Pour \(5{,}4\) g d'aluminium : \(n(\text{Al})=\dfrac{5{,}4}{27}=0{,}2\) mol ; \(n(\text O_2)=\dfrac34\times0{,}2=0{,}15\) mol, soit \(0{,}15\times22{,}4=3{,}36\) L (C.N.T.P.) ; \(n(\text{Al}_2\text O_3)=0{,}1\) mol, soit \(10{,}2\) g. Contrôle : \(5{,}4+0{,}15\times32=10{,}2\) g.</p>
+</section>
+<section class="box"><h2>4. Le réactif limitant</h2>
+<p>On fait réagir \(5{,}6\) g de fer et \(4\) g de soufre : \(\text{Fe}+\text S\to\text{FeS}\). \(n(\text{Fe})=0{,}1\) mol, \(n(\text S)=0{,}125\) mol. Les coefficients étant égaux, le <b>fer</b> est limitant. Il se forme \(0{,}1\) mol de \(\text{FeS}\), soit \(8{,}8\) g ; il reste \(0{,}025\) mol de soufre, soit \(0{,}8\) g. Contrôle : \(5{,}6+4=8{,}8+0{,}8\).</p>
+</section>
+<section class="box"><h2>5. Danger du charbon de bois</h2>
+<p>Un fourneau allumé dans une pièce fermée manque de dioxygène : il produit du <b>monoxyde de carbone</b>, qui prend la place du dioxygène dans le sang. Maux de tête et vertiges : sortir la personne à l'air libre et appeler les secours. Un fourneau doit toujours être utilisé <b>dehors</b> ou dans une pièce bien aérée.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : combustion et volume d'air</h2>
+<p>Quel volume d'air faut-il pour brûler \(1\) L de méthane ? \(\text{CH}_4+2\,\text O_2\to\ldots\) : il faut \(2\) L de dioxygène. L'air en contient \(\dfrac15\) : \(2\times5=10\) L d'air.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Écrire et équilibrer l'équation-bilan.</li>
+<li>Convertir les données en <b>moles</b>.</li>
+<li>Comparer les rapports \(\dfrac na\) pour trouver le réactif limitant.</li>
+<li>Calculer les quantités demandées, puis revenir aux masses ou volumes.</li>
+<li>Contrôler avec la conservation de la masse.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Raisonner directement avec les <b>masses</b> : les coefficients s'appliquent aux moles.</li>
+<li>Écrire \(\text O\) au lieu de \(\text O_2\) pour le dioxygène.</li>
+<li>Prendre le réactif en excès pour calculer la quantité de produit.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Physique ou chimique</h3><p>Classer : évaporation de l'eau, rouille d'une tôle, dissolution du sucre, combustion du bois, fusion du beurre, digestion.</p>
+<details><summary>Voir le corrigé</summary><p>Physiques : évaporation, dissolution, fusion.</p><p>Chimiques : rouille, combustion, digestion.</p></details>
+<h3>Exercice 2 · Équilibrer</h3><p>Équilibrer : a) \(\text{Na}+\text{Cl}_2\to\text{NaCl}\) ; b) \(\text{Fe}+\text O_2\to\text{Fe}_3\text O_4\) ; c) \(\text C_3\text H_8+\text O_2\to\text{CO}_2+\text H_2\text O\) ; d) \(\text{Fe}_2\text O_3+\text{Al}\to\text{Al}_2\text O_3+\text{Fe}\) ; e) \(\text{NH}_3+\text O_2\to\text{NO}+\text H_2\text O\).</p>
+<details><summary>Voir le corrigé</summary><p>a) \(2,1,2\).</p><p>b) \(3,2,1\).</p><p>c) \(1,5,3,4\).</p><p>d) \(1,2,1,2\).</p><p>e) \(4,5,4,6\).</p></details>
+<h3>Exercice 3 · Conservation de la masse</h3><p>On chauffe \(12{,}5\) g de carbonate de cuivre ; il reste \(8\) g d'oxyde de cuivre et il se dégage du dioxyde de carbone. Quelle masse de gaz s'est formée ? Quel volume (C.N.T.P.) ?</p>
+<details><summary>Voir le corrigé</summary><p>\(12{,}5-8=\mathbf{4{,}5}\) g.</p><p>\(n=\dfrac{4{,}5}{44}\approx0{,}102\) mol, \(V\approx\mathbf{2{,}3}\) L.</p></details>
+<h3>Exercice 4 · Bilan</h3><p>On brûle \(4{,}8\) g de magnésium : \(2\,\text{Mg}+\text O_2\to2\,\text{MgO}\). Calculer la masse d'oxyde et le volume de dioxygène (C.N.T.P.).</p>
+<details><summary>Voir le corrigé</summary><p>\(n(\text{Mg})=0{,}2\) mol ; \(n(\text{MgO})=0{,}2\) mol : \(\mathbf8\) g.</p><p>\(n(\text O_2)=0{,}1\) mol : \(\mathbf{2{,}24}\) L.</p></details>
+<h3>Exercice 5 · Limitant</h3><p>On mélange \(16\) g d'oxyde de cuivre \(\text{CuO}\) et \(1{,}8\) g de carbone. Quel est le réactif limitant ? Quelle masse de cuivre obtient-on ? (\(M(\text{CuO})=79{,}5\).)</p>
+<details><summary>Voir le corrigé</summary><p>\(n(\text{CuO})\approx0{,}201\) mol, rapport \(\dfrac{0{,}201}2\approx0{,}10\) ; \(n(\text C)=0{,}15\) mol, rapport \(0{,}15\). <b>CuO est limitant.</b></p><p>\(n(\text{Cu})=0{,}201\) mol : \(\approx\mathbf{12{,}8}\) g.</p></details>
+<h3>Exercice 6 · Bouteille de gaz</h3><p>Une bouteille contient \(6\) kg de butane. Calculer le volume de dioxygène nécessaire à sa combustion complète (\(V_m=24\) L/mol), puis le volume d'air.</p>
+<details><summary>Voir le corrigé</summary><p>\(n=\dfrac{6000}{58}\approx103{,}4\) mol ; \(n(\text O_2)=\dfrac{13}2\times103{,}4\approx672\) mol, soit environ \(\mathbf{16\,100}\) L.</p><p>Air : environ \(\mathbf{80\,700}\) L, soit \(81\ \text{m}^3\).</p></details>
+<h3>Exercice 7 · Rendement</h3><p>\(\text N_2+3\,\text H_2\to2\,\text{NH}_3\). Avec \(10\) mol de diazote et \(30\) mol de dihydrogène, on obtient \(5\) mol d'ammoniac. Quel est le rendement ?</p>
+<details><summary>Voir le corrigé</summary><p>Théorie : \(20\) mol. \(\rho=\dfrac5{20}=\mathbf{25\,\%}\).</p></details>
+<h3>Exercice 8 · Aluminothermie</h3><p>\(\text{Fe}_2\text O_3+2\,\text{Al}\to\text{Al}_2\text O_3+2\,\text{Fe}\) sert à souder les rails. Quelle masse d'aluminium et d'oxyde faut-il pour obtenir \(1{,}12\) kg de fer ?</p>
+<details><summary>Voir le corrigé</summary><p>\(n(\text{Fe})=\dfrac{1120}{56}=20\) mol ; \(n(\text{Al})=20\) mol : \(\mathbf{540}\) g.</p><p>\(n(\text{Fe}_2\text O_3)=10\) mol, \(M=160\) : \(\mathbf{1{,}6}\) kg.</p></details>
+</section>
+<div><a class="back" href="mole.html">← Chimie · Mole, grandeurs molaires</a> <a class="back" href="solutions-aqueuses.html">Chimie · Généralités sur les solutions aqueuses →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

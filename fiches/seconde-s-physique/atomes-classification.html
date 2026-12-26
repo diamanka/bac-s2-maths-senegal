@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chimie · Éléments, atomes, classification périodique des éléments – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚛️</div><h1>Chimie · Éléments, atomes, classification périodique des éléments</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 17 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>L'<b>atome</b> est formé d'un <b>noyau</b> (protons positifs et neutrons neutres) entouré d'<b>électrons</b> négatifs. Il est électriquement <b>neutre</b>.</li>
+<li>Un noyau se note \(^A_Z\text{X}\) : \(Z\) est le <b>numéro atomique</b> (nombre de protons), \(A\) le <b>nombre de masse</b> (protons + neutrons).</li>
+<li>Un <b>élément chimique</b> est caractérisé par son numéro atomique \(Z\) ; il se <b>conserve</b> dans les réactions chimiques.</li>
+<li><b>Isotopes</b> : même \(Z\), nombres de neutrons différents.</li>
+<li>Dans la <b>classification périodique</b>, les éléments sont rangés par \(Z\) croissant ; ceux d'une même <b>colonne</b> ont le même nombre d'électrons externes et des propriétés voisines.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Relation</th><th>Signification</th></tr>
+<tr><td>\(N=A-Z\)</td><td>nombre de neutrons</td></tr>
+<tr><td>nombre d'électrons d'un atome \(=Z\)</td><td>atome neutre</td></tr>
+<tr><td>\(q_{noyau}=+Ze\) ; \(q_{\text{électrons}}=-Ze\)</td><td>\(e=1{,}6\times10^{-19}\) C</td></tr>
+<tr><td>\(m_{atome}\approx A\times m_p\)</td><td>\(m_p=1{,}67\times10^{-27}\) kg ; les électrons sont négligeables</td></tr>
+<tr><td>Couche \(n\) : \(2n^2\) électrons au plus</td><td>K : 2 ; L : 8 ; M : 18</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Nucléons</b> : protons et neutrons. <b>Nucléide</b> : ensemble des atomes de mêmes \(A\) et \(Z\).</li>
+<li><b>Formule électronique</b> : répartition des électrons par couche, par exemple \(\text{K}^2\text{L}^8\text{M}^1\) pour le sodium.</li>
+<li><b>Schéma de Lewis</b> d'un atome : symbole entouré des électrons <b>externes</b> (points pour les célibataires, tirets pour les doublets).</li>
+<li><b>Ion monoatomique</b> : atome qui a perdu (cation) ou gagné (anion) un ou plusieurs électrons.</li>
+</ul>
+</section>
+<section class="box"><h2>1. La structure de l'atome</h2>
+<div class="fig"><svg viewBox="0 0 420 230" role="img" aria-label="Modèle de l'atome de sodium : 2, 8 et 1 électrons" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.6"><circle cx="140" cy="115" r="42"/><circle cx="140" cy="115" r="72"/><circle cx="140" cy="115" r="102"/></g><circle cx="140" cy="115" r="22" fill="#c0392b"/><text x="140" y="120" fill="#fff" text-anchor="middle" font-weight="700">+11</text><g fill="#1b5fc4"><circle cx="140" cy="73" r="6"/><circle cx="140" cy="157" r="6"/><circle cx="140" cy="43" r="6"/><circle cx="140" cy="187" r="6"/><circle cx="68" cy="115" r="6"/><circle cx="212" cy="115" r="6"/><circle cx="89" cy="64" r="6"/><circle cx="191" cy="64" r="6"/><circle cx="89" cy="166" r="6"/><circle cx="191" cy="166" r="6"/><circle cx="140" cy="13" r="6"/></g><g fill="currentColor"><text x="262" y="60">noyau : 11 protons</text><text x="262" y="80">et 12 neutrons</text><text x="262" y="112">couche K : 2 électrons</text><text x="262" y="134">couche L : 8 électrons</text><text x="262" y="156">couche M : 1 électron</text></g></svg>
+<p class="cap">Atome de sodium Na (Z = 11, A = 23) : modèle en couches. En réalité, le noyau est environ 100 000 fois plus petit que l'atome.</p></div>
+<div class="tbl"><table>
+<tr><th>Particule</th><th>Charge</th><th>Masse (kg)</th></tr>
+<tr><td>proton</td><td>\(+1{,}6\times10^{-19}\) C</td><td>\(1{,}673\times10^{-27}\)</td></tr>
+<tr><td>neutron</td><td>\(0\)</td><td>\(1{,}675\times10^{-27}\)</td></tr>
+<tr><td>électron</td><td>\(-1{,}6\times10^{-19}\) C</td><td>\(9{,}1\times10^{-31}\) (environ 1 840 fois moins)</td></tr>
+</table></div>
+<p>L'atome a une <b>structure lacunaire</b> : il est presque entièrement vide.</p>
+</section>
+<section class="box"><h2>2. L'élément chimique</h2>
+<p>Le cuivre métallique \(\text{Cu}\), l'oxyde de cuivre \(\text{CuO}\) (noir) et les ions \(\text{Cu}^{2+}\) (bleus) contiennent tous l'<b>élément cuivre</b> : même noyau, \(Z=29\). On passe de l'un à l'autre sans perdre l'élément.</p>
+<p><b>Isotopes du carbone</b> : \(^{12}_{6}\text{C}\) (le plus abondant), \(^{13}_{6}\text{C}\), \(^{14}_{6}\text{C}\) (radioactif, sert à dater les objets anciens).</p>
+</section>
+<section class="box"><h2>3. La répartition des électrons</h2>
+<p>Règle : remplir d'abord K (2), puis L (8), puis M (jusqu'à 8 pour commencer).</p>
+<div class="tbl"><table>
+<tr><th>Atome</th><th>\(Z\)</th><th>Formule électronique</th><th>Électrons externes</th></tr>
+<tr><td>H</td><td>1</td><td>\(\text K^1\)</td><td>1</td></tr>
+<tr><td>C</td><td>6</td><td>\(\text K^2\text L^4\)</td><td>4</td></tr>
+<tr><td>N</td><td>7</td><td>\(\text K^2\text L^5\)</td><td>5</td></tr>
+<tr><td>O</td><td>8</td><td>\(\text K^2\text L^6\)</td><td>6</td></tr>
+<tr><td>Na</td><td>11</td><td>\(\text K^2\text L^8\text M^1\)</td><td>1</td></tr>
+<tr><td>Cl</td><td>17</td><td>\(\text K^2\text L^8\text M^7\)</td><td>7</td></tr>
+<tr><td>Ar</td><td>18</td><td>\(\text K^2\text L^8\text M^8\)</td><td>8</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>4. La classification périodique</h2>
+<p>Tableau simplifié (\(Z\leq20\)) :</p>
+<div class="tbl"><table>
+<tr><th>I</th><th>II</th><th>III</th><th>IV</th><th>V</th><th>VI</th><th>VII</th><th>VIII</th></tr>
+<tr><td>H (1)</td><td></td><td></td><td></td><td></td><td></td><td></td><td>He (2)</td></tr>
+<tr><td>Li (3)</td><td>Be (4)</td><td>B (5)</td><td>C (6)</td><td>N (7)</td><td>O (8)</td><td>F (9)</td><td>Ne (10)</td></tr>
+<tr><td>Na (11)</td><td>Mg (12)</td><td>Al (13)</td><td>Si (14)</td><td>P (15)</td><td>S (16)</td><td>Cl (17)</td><td>Ar (18)</td></tr>
+<tr><td>K (19)</td><td>Ca (20)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+<ul>
+<li><b>Ligne (période)</b> : même nombre de couches occupées.</li>
+<li><b>Colonne (groupe)</b> : même nombre d'électrons externes.</li>
+</ul>
+<div class="tbl"><table>
+<tr><th>Famille</th><th>Colonne</th><th>Propriétés</th></tr>
+<tr><td><b>alcalins</b> (Li, Na, K)</td><td>I</td><td>métaux mous, réagissent vivement avec l'eau, donnent des ions \(\text X^+\)</td></tr>
+<tr><td><b>alcalino-terreux</b> (Mg, Ca)</td><td>II</td><td>ions \(\text X^{2+}\)</td></tr>
+<tr><td><b>halogènes</b> (F, Cl, Br, I)</td><td>VII</td><td>molécules \(\text X_2\), ions \(\text X^-\)</td></tr>
+<tr><td><b>gaz rares</b> (He, Ne, Ar)</td><td>VIII</td><td>presque inertes : couche externe complète</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>5. La règle de l'octet et les ions</h2>
+<p>Les atomes ont tendance à acquérir la structure électronique du <b>gaz rare le plus proche</b> : 8 électrons externes (octet), ou 2 (duet) près de l'hélium.</p>
+<p>\(\text{Na}\to\text{Na}^++e^-\) ; \(\text{Cl}+e^-\to\text{Cl}^-\) ; \(\text{Mg}\to\text{Mg}^{2+}+2e^-\) ; \(\text{O}+2e^-\to\text{O}^{2-}\).</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : le noyau d'aluminium</h2>
+<p>\(^{27}_{13}\text{Al}\) : 13 protons, 13 électrons, \(27-13=14\) neutrons. Formule électronique \(\text K^2\text L^8\text M^3\) : 3e ligne, colonne III. Il perd 3 électrons : ion \(\text{Al}^{3+}\). Charge du noyau : \(13\times1{,}6\times10^{-19}=2{,}08\times10^{-18}\) C.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Lire \(A\) (en haut) et \(Z\) (en bas) ; calculer \(N=A-Z\).</li>
+<li>Écrire la formule électronique ; le nombre de couches donne la <b>ligne</b>, le nombre d'électrons externes la <b>colonne</b>.</li>
+<li>Pour l'ion : 1, 2 ou 3 électrons externes, l'atome les perd ; 5, 6 ou 7, il en gagne pour arriver à 8.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Un ion \(\text{Na}^+\) a perdu un <b>électron</b>, pas gagné un proton.</li>
+<li>Les isotopes ont le même nombre de protons, pas de neutrons.</li>
+<li>Confondre élément (défini par \(Z\)) et corps simple (matière que l'on peut toucher).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Composition</h3><p>Donner la composition des atomes \(^{16}_{8}\text O\), \(^{56}_{26}\text{Fe}\), \(^{235}_{92}\text U\).</p>
+<details><summary>Voir le corrigé</summary><p>O : 8 p, 8 n, 8 e.</p><p>Fe : 26 p, 30 n, 26 e.</p><p>U : 92 p, 143 n, 92 e.</p></details>
+<h3>Exercice 2 · Isotopes</h3><p>Parmi \(^{35}_{17}\text X\), \(^{37}_{18}\text X\), \(^{37}_{17}\text X\), \(^{40}_{18}\text X\), quels sont les isotopes d'un même élément ?</p>
+<details><summary>Voir le corrigé</summary><p>\(Z=17\) : \(^{35}\) et \(^{37}\) (chlore).</p><p>\(Z=18\) : \(^{37}\) et \(^{40}\) (argon).</p></details>
+<h3>Exercice 3 · Classification</h3><p>Un atome a la formule \(\text K^2\text L^8\text M^6\). Trouver \(Z\), sa place, son nom et l'ion qu'il donne.</p>
+<details><summary>Voir le corrigé</summary><p>\(Z=\mathbf{16}\), 3e ligne, colonne VI : <b>soufre</b>.</p><p>Ion \(\mathbf{S^{2-}}\).</p></details>
+<h3>Exercice 4 · Du tableau à l'atome</h3><p>Un élément est à la 2e ligne et dans la colonne V. Donner sa formule électronique, son nom, son schéma de Lewis.</p>
+<details><summary>Voir le corrigé</summary><p>\(\text K^2\text L^5\), \(Z=7\), <b>azote</b>.</p><p>Cinq électrons externes : un doublet et trois électrons célibataires.</p></details>
+<h3>Exercice 5 · Ions</h3><p>Combien d'électrons possèdent \(\text{Ca}^{2+}\) (\(Z=20\)), \(\text F^-\) (\(Z=9\)), \(\text{Al}^{3+}\) (\(Z=13\)) ? À quel gaz rare ressemblent-ils ?</p>
+<details><summary>Voir le corrigé</summary><p>\(18\) (argon) ; \(10\) (néon) ; \(10\) (néon).</p></details>
+<h3>Exercice 6 · Charge</h3><p>Le noyau d'un atome porte la charge \(+4{,}64\times10^{-18}\) C. Quel est cet élément ? Il possède 34 neutrons : écrire le symbole du noyau.</p>
+<details><summary>Voir le corrigé</summary><p>\(Z=\dfrac{4{,}64\times10^{-18}}{1{,}6\times10^{-19}}=29\) : <b>cuivre</b>.</p><p>\(A=63\) : \(\mathbf{^{63}_{29}Cu}\).</p></details>
+<h3>Exercice 7 · Masse</h3><p>Calculer la masse approchée d'un atome de fer 56, puis le nombre d'atomes dans un clou de \(5{,}6\) g.</p>
+<details><summary>Voir le corrigé</summary><p>\(m\approx56\times1{,}67\times10^{-27}=\mathbf{9{,}35\times10^{-26}}\) kg.</p><p>\(\dfrac{5{,}6\times10^{-3}}{9{,}35\times10^{-26}}\approx\mathbf{6{,}0\times10^{22}}\) atomes.</p></details>
+<h3>Exercice 8 · Conservation</h3><p>On chauffe du cuivre à l'air : il noircit (\(\text{CuO}\)). On attaque ce solide par un acide : solution bleue (\(\text{Cu}^{2+}\)). On y plonge un clou de fer : dépôt rouge. Que montre cette suite ?</p>
+<details><summary>Voir le corrigé</summary><p>L'élément <b>cuivre</b> passe par \(\text{Cu}\to\text{CuO}\to\text{Cu}^{2+}\to\text{Cu}\) : il se <b>conserve</b>, seule sa forme change.</p></details>
+</section>
+<div><a class="back" href="melanges-corps-purs.html">← Chimie · Mélanges et corps purs</a> <a class="back" href="liaisons-chimiques.html">Chimie · Liaisons chimiques →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

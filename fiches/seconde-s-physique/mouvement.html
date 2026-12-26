@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Généralités sur le mouvement – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏃</div><h1>Physique · Généralités sur le mouvement</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 8 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Le <b>mouvement est relatif</b> : on le décrit toujours par rapport à un corps de référence, le <b>référentiel</b>.</li>
+<li>La <b>trajectoire</b> est l'ensemble des positions successives d'un point ; elle dépend du référentiel.</li>
+<li><b>Vitesse moyenne</b> : \(v_m=\dfrac{d}{\Delta t}\). <b>Vitesse instantanée</b> : vitesse à un instant précis.</li>
+<li>Le <b>vecteur vitesse</b> \(\vec v\) est <b>tangent</b> à la trajectoire, dans le sens du mouvement.</li>
+<li><b>Mouvement rectiligne uniforme</b> (M.R.U.) : vecteur vitesse constant, \(x=vt+x_0\).</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Relation</th><th>Signification</th><th>Unités</th></tr>
+<tr><td>\(v_m=\dfrac{d}{\Delta t}\)</td><td>vitesse moyenne</td><td>m/s, m, s</td></tr>
+<tr><td>\(1\ \text{m/s}=3{,}6\ \text{km/h}\)</td><td>conversion</td><td></td></tr>
+<tr><td>\(v_i\approx\dfrac{M_{i-1}M_{i+1}}{2\tau}\)</td><td>vitesse au point \(M_i\) d'un enregistrement</td><td>\(\tau\) : intervalle entre deux points</td></tr>
+<tr><td>\(x=vt+x_0\)</td><td>équation horaire du M.R.U.</td><td>m</td></tr>
+<tr><td>\(\omega=\dfrac{\theta}{\Delta t}\) ; \(v=R\omega\)</td><td>mouvement circulaire uniforme</td><td>rad/s</td></tr>
+<tr><td>\(T=\dfrac{2\pi}\omega\) ; \(f=\dfrac1T\)</td><td>période, fréquence</td><td>s, Hz</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Mobile</b> : corps en mouvement. <b>Point matériel</b> : mobile réduit à un point.</li>
+<li><b>Référentiel terrestre</b> : lié au sol. <b>Géocentrique</b> : lié au centre de la Terre.</li>
+<li><b>Translation</b> : tout segment du solide reste parallèle à lui-même. <b>Rotation</b> : tous les points décrivent des cercles autour d'un axe.</li>
+<li><b>Uniforme</b> : la valeur de la vitesse est constante. <b>Accéléré</b>, <b>ralenti</b> (retardé) : elle augmente, elle diminue.</li>
+</ul>
+</section>
+<section class="box"><h2>1. La relativité du mouvement</h2>
+<p>Un passager assis dans un car est <b>immobile</b> par rapport au car, mais <b>en mouvement</b> par rapport à la route. La valve d'une roue de vélo décrit un cercle par rapport au cadre, mais une suite d'arches (cycloïde) par rapport au sol.</p>
+<div class="tbl"><table>
+<tr><th>Trajectoire</th><th>Mouvement</th></tr>
+<tr><td>droite</td><td>rectiligne</td></tr>
+<tr><td>cercle</td><td>circulaire</td></tr>
+<tr><td>courbe quelconque</td><td>curviligne</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>2. Exploiter un enregistrement</h2>
+<div class="fig"><svg viewBox="0 0 420 190" role="img" aria-label="Trois enregistrements de mouvements" font-family="system-ui,sans-serif" font-size="13"><g fill="#1b5fc4"><circle cx="30" cy="30" r="5"/><circle cx="90" cy="30" r="5"/><circle cx="150" cy="30" r="5"/><circle cx="210" cy="30" r="5"/><circle cx="270" cy="30" r="5"/><circle cx="330" cy="30" r="5"/></g><g fill="#1e8449"><circle cx="30" cy="90" r="5"/><circle cx="45" cy="90" r="5"/><circle cx="80" cy="90" r="5"/><circle cx="135" cy="90" r="5"/><circle cx="210" cy="90" r="5"/><circle cx="305" cy="90" r="5"/></g><g fill="#c0392b"><circle cx="30" cy="150" r="5"/><circle cx="125" cy="150" r="5"/><circle cx="200" cy="150" r="5"/><circle cx="255" cy="150" r="5"/><circle cx="290" cy="150" r="5"/><circle cx="305" cy="150" r="5"/></g><g fill="currentColor"><text x="24" y="56">points à égale distance : uniforme</text><text x="24" y="116">points de plus en plus espacés : accéléré</text><text x="24" y="176">points de plus en plus serrés : ralenti</text></g></svg>
+<p class="cap">Les points sont marqués à intervalles de temps égaux : leur espacement montre la vitesse.</p></div>
+<p><b>Vitesse en \(M_3\)</b> : mesurer \(M_2M_4\) sur le document, revenir à la longueur réelle, diviser par \(2\tau\).</p>
+</section>
+<section class="box"><h2>3. Le vecteur vitesse</h2>
+<div class="tbl"><table>
+<tr><th>Caractéristique</th><th>Valeur</th></tr>
+<tr><td>origine</td><td>la position du mobile</td></tr>
+<tr><td>direction</td><td>la tangente à la trajectoire</td></tr>
+<tr><td>sens</td><td>celui du mouvement</td></tr>
+<tr><td>longueur</td><td>proportionnelle à la vitesse (échelle à préciser)</td></tr>
+</table></div>
+<p>Dans un mouvement circulaire <b>uniforme</b>, la valeur de \(v\) est constante mais \(\vec v\) <b>change de direction</b> : le vecteur vitesse n'est pas constant.</p>
+</section>
+<section class="box"><h2>4. Le mouvement rectiligne uniforme</h2>
+<div class="fig"><svg viewBox="0 0 338 338" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M59 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M103 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M147 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M235 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M279 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M323 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 323H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H323M59 323V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="47" y="294">0</text><text x="99" y="295">1</text><text x="46" y="240">1</text></g><path d="M15 279L279 15" stroke="#1b5fc4" stroke-width="2.6"/><text x="241" y="33" fill="#1b5fc4" font-weight="700">A</text><path d="M15 15L323 323" stroke="#c0392b" stroke-width="2.6"/><text x="304" y="303" fill="#c0392b" font-weight="700">B</text><circle cx="147" cy="147" r="4" fill="#c0392b"/><text x="154" y="140" fill="currentColor" font-weight="700">R</text></svg>
+<p class="cap">Position x (km) en fonction du temps t (h) pour deux marcheurs A et B : ils se croisent en R (t = 2 h, x = 3 km).</p></div>
+<p>La pente de la droite est la vitesse. Une pente <b>négative</b> signifie que le mobile va dans le sens contraire de l'axe.</p>
+</section>
+<section class="box"><h2>5. Le mouvement circulaire uniforme</h2>
+<p>Une aiguille des secondes fait un tour en \(T=60\) s : \(\omega=\dfrac{2\pi}{60}\approx0{,}105\) rad/s. Si elle mesure \(10\) cm, sa pointe va à \(v=0{,}10\times0{,}105\approx0{,}0105\) m/s, soit environ \(1\) cm/s.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : deux véhicules se croisent</h2>
+<p>Un car part de Dakar à \(60\) km/h vers Saint-Louis, distante de \(270\) km ; au même instant une voiture part de Saint-Louis à \(75\) km/h en sens inverse. Axe orienté de Dakar vers Saint-Louis : \(x_1=60t\) et \(x_2=270-75t\). Croisement : \(60t=270-75t\), \(t=\dfrac{270}{135}=2\) h, à \(120\) km de Dakar.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Choisir le référentiel, l'axe, l'origine des positions et l'origine des dates.</li>
+<li>Écrire l'équation horaire de chaque mobile, avec \(x_0\) et le <b>signe</b> de \(v\).</li>
+<li>Rencontre : \(x_1=x_2\). Contrôler que \(t\) est positif.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>La vitesse moyenne d'un aller-retour n'est pas la moyenne des deux vitesses.</li>
+<li>Diviser au lieu de multiplier : de m/s vers km/h, on <b>multiplie</b> par \(3{,}6\).</li>
+<li>Oublier l'échelle du document ou écrire \(\tau\) au lieu de \(2\tau\).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Relativité</h3><p>Une fille marche vers l'avant dans une pirogue à \(1\) m/s ; la pirogue avance à \(3\) m/s par rapport à la rive. Quelle est sa vitesse par rapport à la rive ? Et si elle marche vers l'arrière ?</p>
+<details><summary>Voir le corrigé</summary><p>\(3+1=\mathbf4\) m/s.</p><p>\(3-1=\mathbf2\) m/s, toujours vers l'avant.</p></details>
+<h3>Exercice 2 · Conversions</h3><p>Convertir \(90\) km/h et \(5\) km/h en m/s ; \(15\) m/s et \(340\) m/s en km/h.</p>
+<details><summary>Voir le corrigé</summary><p>\(\mathbf{25}\) m/s ; \(\approx\mathbf{1{,}39}\) m/s.</p><p>\(\mathbf{54}\) km/h ; \(\mathbf{1\,224}\) km/h.</p></details>
+<h3>Exercice 3 · Vitesse moyenne</h3><p>Un car roule \(1\) h à \(80\) km/h, s'arrête \(30\) min, puis roule \(1\) h \(30\) à \(60\) km/h. Calculer sa vitesse moyenne sur tout le trajet.</p>
+<details><summary>Voir le corrigé</summary><p>Distance : \(80+90=170\) km ; durée : \(3\) h.</p><p>\(v_m\approx\mathbf{56{,}7}\) km/h.</p></details>
+<h3>Exercice 4 · Aller-retour</h3><p>On fait l'aller à \(60\) km/h et le retour à \(40\) km/h sur une route de \(120\) km. Vitesse moyenne ?</p>
+<details><summary>Voir le corrigé</summary><p>Durées \(2\) h et \(3\) h. \(v_m=\dfrac{240}5=\mathbf{48}\) km/h, et non 50.</p></details>
+<h3>Exercice 5 · Enregistrement</h3><p>Les positions d'un mobile autoporteur sont marquées toutes les \(40\) ms. \(M_1M_2=1{,}2\) cm, \(M_2M_3=1{,}6\) cm, \(M_3M_4=2{,}0\) cm (échelle réelle), points alignés. Calculer les vitesses en \(M_2\) et \(M_3\). Nature du mouvement ?</p>
+<details><summary>Voir le corrigé</summary><p>\(v_2=\dfrac{0{,}028}{0{,}080}=\mathbf{0{,}35}\) m/s ; \(v_3=\dfrac{0{,}036}{0{,}080}=\mathbf{0{,}45}\) m/s.</p><p><b>Rectiligne accéléré.</b></p></details>
+<h3>Exercice 6 · Équation horaire</h3><p>Un mobile a pour équation \(x=-4t+20\) (en m et s). Donner sa position initiale, sa vitesse, son sens, et la date où il passe à l'origine.</p>
+<details><summary>Voir le corrigé</summary><p>\(x_0=20\) m ; \(v=4\) m/s, dans le sens <b>contraire</b> de l'axe.</p><p>\(-4t+20=0\) : \(t=\mathbf5\) s.</p></details>
+<h3>Exercice 7 · Poursuite</h3><p>Un cycliste part à \(8\) h à \(15\) km/h. Une moto part du même endroit à \(9\) h à \(45\) km/h sur la même route. À quelle heure et où le rattrape-t-elle ?</p>
+<details><summary>Voir le corrigé</summary><p>Origine des dates à 9 h : \(x_1=15t+15\), \(x_2=45t\). \(30t=15\), \(t=0{,}5\) h.</p><p>À <b>9 h 30</b>, à <b>22,5 km</b> du départ.</p></details>
+<h3>Exercice 8 · Rotation</h3><p>Un ventilateur tourne à \(300\) tours par minute ; ses pales mesurent \(60\) cm. Calculer la fréquence, la période, la vitesse angulaire et la vitesse du bout d'une pale.</p>
+<details><summary>Voir le corrigé</summary><p>\(f=\dfrac{300}{60}=5\) Hz ; \(T=0{,}2\) s ; \(\omega=10\pi\approx31{,}4\) rad/s.</p><p>\(v=0{,}60\times31{,}4\approx\mathbf{18{,}8}\) m/s, soit environ 68 km/h.</p></details>
+</section>
+<div><a class="back" href="amplificateur-operationnel.html">← Physique · Amplificateur opérationnel : amplification d’une tension</a> <a class="back" href="forces.html">Physique · Généralités sur les forces →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

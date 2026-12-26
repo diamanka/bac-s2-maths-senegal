@@ -1,0 +1,62 @@
+# Physique · Dipôles actifs | 🔋
+= À retenir
+- Un dipôle est **actif** si une tension existe entre ses bornes **même sans courant** : pile, batterie, dynamo, photopile (et moteur ou électrolyseur pour les récepteurs actifs).
+- Un générateur linéaire est décrit par deux nombres : sa **force électromotrice** (f.é.m.) $E$, en volts, et sa **résistance interne** $r$, en ohms.
+- **Loi d'Ohm pour un générateur** : $U_{PN}=E-rI$.
+- **Point de fonctionnement** : intersection des caractéristiques du générateur et du récepteur.
+- **Loi de Pouillet** (circuit série) : $I=\dfrac{E}{R+r}$ s'il n'y a qu'un générateur et des conducteurs ohmiques.
+= Formules à connaître
+|Relation|Signification|
+|$U_{PN}=E-rI$|générateur en fonctionnement|
+|$I=0\Rightarrow U_{PN}=E$|circuit ouvert : on lit la f.é.m.|
+|$I_{cc}=\dfrac Er$|courant de court-circuit ($U_{PN}=0$)|
+|$U=E'+r'I$|récepteur actif (moteur, électrolyseur)|
+|$I=\dfrac{\sum E-\sum E'}{\sum R}$|loi de Pouillet généralisée|
+|Série : $E=E_1+E_2$, $r=r_1+r_2$|piles en série (même sens)|
+|$n$ piles identiques en dérivation : $E$, $\dfrac rn$|même f.é.m., résistance divisée|
+= Vocabulaire clé
+- **Force électromotrice** : tension du générateur quand il ne débite pas.
+- **Générateur idéal de tension** : $r=0$, tension constante.
+- **Force contre-électromotrice** $E'$ : propre aux récepteurs actifs.
+- **Accumulateur** : générateur rechargeable ; une **pile** ordinaire ne l'est pas.
+= 1. La caractéristique d'une pile
+repere: -1 6 -1 5 ; dte -0.5 4.5 r U ; dte 0.7 0 b R ; pt 3.75 2.625 F ; pt 0 4.5 E
+cap:U en volts, I en ampères. Rouge : pile (E = 4,5 V ; r = 0,5 Ω). Bleu : résistor de 0,7 Ω. F est le point de fonctionnement.
+La droite descend : plus la pile débite, plus sa tension baisse. L'**ordonnée à l'origine** est $E$ ; la **pente** vaut $-r$.
+Détermination : $r=\left\lvert\dfrac{\Delta U}{\Delta I}\right\rvert$ entre deux points éloignés de la droite.
+= 2. Le point de fonctionnement
+Le générateur et le récepteur sont reliés borne à borne : ils ont la **même tension** et la **même intensité**.
+**Par le calcul** (figure ci-dessus) : $4{,}5-0{,}5I=0{,}7I$, donc $I=\dfrac{4{,}5}{1{,}2}=3{,}75$ A et $U=0{,}7\times3{,}75\approx2{,}6$ V.
+= 3. Associer des générateurs
+svg:<svg viewBox="0 0 420 110" role="img" aria-label="Trois piles en série" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 50H90M106 50H200M216 50H310M326 50H400M90 26V74M106 37V63M200 26V74M216 37V63M310 26V74M326 37V63"/></g><g fill="currentColor" text-anchor="middle"><text x="80" y="20">+</text><text x="118" y="28">−</text><text x="190" y="20">+</text><text x="228" y="28">−</text><text x="300" y="20">+</text><text x="338" y="28">−</text><text x="98" y="96">1,5 V</text><text x="208" y="96">1,5 V</text><text x="318" y="96">1,5 V</text></g></svg>
+cap:Trois piles de 1,5 V en série, la borne − de l'une reliée à la borne + de la suivante : 4,5 V.
+En **opposition** (borne + contre borne +), les f.é.m. se **retranchent**. En **dérivation**, on n'associe que des générateurs **identiques** ; la batterie dure plus longtemps.
+= 4. Récepteurs actifs
+Un moteur transforme l'énergie électrique en énergie mécanique : $U=E'+r'I$. Un moteur **bloqué** ne tourne plus : $E'=0$, l'intensité devient très grande et le moteur chauffe. Il faut couper tout de suite.
+=ex Exemple résolu : trouver E et r
+Une pile donne $U=4{,}2$ V pour $I=0{,}2$ A, et $U=3{,}6$ V pour $I=0{,}6$ A. $r=\dfrac{4{,}2-3{,}6}{0{,}6-0{,}2}=1{,}5$ Ω. $E=U+rI=4{,}2+0{,}3=4{,}5$ V. Court-circuit : $I_{cc}=\dfrac{4{,}5}{1{,}5}=3$ A.
+=meth Méthode type
+1. Remplacer les conducteurs ohmiques par leur résistance équivalente.
+2. Appliquer la loi de Pouillet pour trouver $I$.
+3. Calculer la tension du générateur par $U=E-rI$ et vérifier avec $U=RI$.
+=piege Pièges à éviter
+- Confondre $E$ (constante) et $U_{PN}$ (dépend de $I$).
+- Court-circuiter une batterie de voiture : plusieurs centaines d'ampères, risque de brûlure et d'explosion.
+- Mettre en dérivation des piles différentes ou déchargées.
+=exo Série d'exercices
+E [Reconnaître] Classer en actifs ou passifs : pile, lampe, photopile, résistor, moteur, diode, batterie.
+C Actifs : pile, photopile, moteur, batterie. // Passifs : lampe, résistor, diode.
+E [Loi d'Ohm] Une batterie a $E=12$ V et $r=0{,}02$ Ω. Quelle est sa tension quand elle débite $5$ A ? Et $80$ A au démarrage de la voiture ?
+C $12-0{,}02\times5=\mathbf{11{,}9}$ V. // $12-0{,}02\times80=\mathbf{10{,}4}$ V : c'est pourquoi les phares faiblissent au démarrage.
+E [Pouillet] Une pile ($E=9$ V ; $r=1$ Ω) alimente un résistor de $17$ Ω. Calculer $I$ et la tension aux bornes du résistor.
+C $I=\dfrac9{18}=\mathbf{0{,}5}$ A. // $U=17\times0{,}5=\mathbf{8{,}5}$ V ; contrôle : $9-1\times0{,}5=8{,}5$ V.
+E [Mesures] $I$ (A) : 0 ; 0,5 ; 1 ; 1,5 et $U$ (V) : 6 ; 5,6 ; 5,2 ; 4,8. Trouver $E$, $r$ et l'intensité de court-circuit.
+C $E=\mathbf6$ V ; $r=\dfrac{0{,}4}{0{,}5}=\mathbf{0{,}8}$ Ω. // $I_{cc}=\dfrac6{0{,}8}=\mathbf{7{,}5}$ A.
+E [Piles en série] Une lampe torche contient quatre piles ($1{,}5$ V ; $0{,}25$ Ω) en série et une lampe assimilée à un résistor de $11$ Ω. Calculer l'intensité. Et si une pile est montée à l'envers ?
+C $E=6$ V, $r=1$ Ω : $I=\dfrac6{12}=\mathbf{0{,}5}$ A. // $E=4{,}5-1{,}5=3$ V : $I=\dfrac3{12}=\mathbf{0{,}25}$ A, la lampe éclaire beaucoup moins.
+E [Dérivation] Trois piles identiques ($E=1{,}5$ V ; $r=0{,}6$ Ω) sont en dérivation et alimentent $R=1$ Ω. Calculer $I$ et le courant fourni par chaque pile.
+C $r_{eq}=0{,}2$ Ω ; $I=\dfrac{1{,}5}{1{,}2}=\mathbf{1{,}25}$ A. // Chaque pile fournit $\dfrac{1{,}25}3\approx\mathbf{0{,}42}$ A.
+E [Moteur] Un générateur ($12$ V ; $0{,}5$ Ω) alimente un moteur ($E'=9$ V ; $r'=1$ Ω). Calculer l'intensité, puis l'intensité si le moteur est bloqué.
+C $I=\dfrac{12-9}{1{,}5}=\mathbf2$ A. // Bloqué : $I=\dfrac{12}{1{,}5}=\mathbf8$ A : danger d'échauffement.
+E [Graphique] La caractéristique d'une pile passe par $(0\ ;\ 4{,}5\ \text{V})$ et $(3\ \text{A}\ ;\ 3\ \text{V})$. Trouver graphiquement, puis par le calcul, le point de fonctionnement avec un résistor de $4$ Ω.
+C $E=4{,}5$ V, $r=\dfrac{1{,}5}3=0{,}5$ Ω. // $4I=4{,}5-0{,}5I$ : $I=\mathbf1$ A et $U=\mathbf4$ V.

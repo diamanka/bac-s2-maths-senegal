@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chimie · Liaisons chimiques – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔗</div><h1>Chimie · Liaisons chimiques</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 18 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Les atomes s'unissent pour obtenir une couche externe <b>complète</b> (règle de l'<b>octet</b> ; <b>duet</b> pour l'hydrogène).</li>
+<li><b>Liaison covalente</b> : mise en commun d'un <b>doublet</b> d'électrons par deux atomes ; elle forme des <b>molécules</b>.</li>
+<li>La liaison peut être <b>simple</b> (un doublet), <b>double</b> (deux) ou <b>triple</b> (trois).</li>
+<li><b>Liaison ionique</b> : attraction entre ions de signes contraires, dans un cristal comme \(\text{NaCl}\).</li>
+<li><b>Liaison métallique</b> : des ions positifs rangés, liés par des électrons libres : d'où la conduction des métaux.</li>
+</ul>
+</section>
+<section class="box"><h2>Repères à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Atome</th><th>Électrons externes</th><th>Liaisons formées</th><th>Doublets non liants</th></tr>
+<tr><td>H</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>C</td><td>4</td><td>4</td><td>0</td></tr>
+<tr><td>N</td><td>5</td><td>3</td><td>1</td></tr>
+<tr><td>O</td><td>6</td><td>2</td><td>2</td></tr>
+<tr><td>Cl (F, Br, I)</td><td>7</td><td>1</td><td>3</td></tr>
+<tr><td>Ion</td><td>Formule</td><td>Ion</td><td>Formule</td></tr>
+<tr><td>sodium</td><td>\(\text{Na}^+\)</td><td>chlorure</td><td>\(\text{Cl}^-\)</td></tr>
+<tr><td>potassium</td><td>\(\text K^+\)</td><td>hydroxyde</td><td>\(\text{HO}^-\)</td></tr>
+<tr><td>calcium</td><td>\(\text{Ca}^{2+}\)</td><td>nitrate</td><td>\(\text{NO}_3^-\)</td></tr>
+<tr><td>fer II, fer III</td><td>\(\text{Fe}^{2+}\), \(\text{Fe}^{3+}\)</td><td>sulfate</td><td>\(\text{SO}_4^{2-}\)</td></tr>
+<tr><td>cuivre II</td><td>\(\text{Cu}^{2+}\)</td><td>carbonate</td><td>\(\text{CO}_3^{2-}\)</td></tr>
+<tr><td>aluminium</td><td>\(\text{Al}^{3+}\)</td><td>phosphate</td><td>\(\text{PO}_4^{3-}\)</td></tr>
+<tr><td>ammonium</td><td>\(\text{NH}_4^+\)</td><td>oxyde</td><td>\(\text O^{2-}\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Molécule</b> : assemblage neutre d'atomes liés par covalence.</li>
+<li><b>Valence</b> : nombre de liaisons covalentes qu'un atome peut former.</li>
+<li><b>Schéma de Lewis</b> : dessin qui montre tous les doublets, liants (entre les atomes) et non liants.</li>
+<li><b>Formule brute</b>, par exemple \(\text C_2\text H_6\text O\) ; <b>formule développée</b> : toutes les liaisons sont dessinées.</li>
+<li><b>Isomères</b> : même formule brute, formules développées différentes.</li>
+<li><b>Électronégativité</b> : tendance d'un atome à attirer le doublet ; elle rend la liaison <b>polarisée</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>1. La liaison covalente</h2>
+<div class="fig"><svg viewBox="0 0 420 190" role="img" aria-label="Modèles des molécules d'eau, de dioxyde de carbone et de méthane" font-family="system-ui,sans-serif" font-size="15"><g stroke="currentColor" stroke-width="3"><path d="M70 60L40 100M70 60L100 100M180 66H270M180 76H270M357 80V45M357 80V118M357 80H319M357 80H395"/></g><g><circle cx="70" cy="58" r="20" fill="#c0392b"/><circle cx="38" cy="104" r="14" fill="#90a4ae"/><circle cx="102" cy="104" r="14" fill="#90a4ae"/><circle cx="175" cy="71" r="18" fill="#c0392b"/><circle cx="225" cy="71" r="18" fill="#37474f"/><circle cx="275" cy="71" r="18" fill="#c0392b"/><circle cx="357" cy="80" r="18" fill="#37474f"/><circle cx="357" cy="38" r="12" fill="#90a4ae"/><circle cx="357" cy="124" r="12" fill="#90a4ae"/><circle cx="317" cy="80" r="12" fill="#90a4ae"/><circle cx="397" cy="80" r="12" fill="#90a4ae"/></g><g fill="#fff" font-weight="700" text-anchor="middle"><text x="70" y="64">O</text><text x="38" y="109">H</text><text x="102" y="109">H</text><text x="175" y="76">O</text><text x="225" y="76">C</text><text x="275" y="76">O</text><text x="357" y="85">C</text><text x="357" y="43">H</text><text x="357" y="129">H</text><text x="317" y="85">H</text><text x="397" y="85">H</text></g><g fill="currentColor" text-anchor="middle"><text x="70" y="150">eau H₂O</text><text x="225" y="150">dioxyde de carbone CO₂</text><text x="355" y="172">méthane CH₄</text></g></svg>
+<p class="cap">Liaisons simples dans l'eau et le méthane, doubles dans le dioxyde de carbone.</p></div>
+<div class="tbl"><table>
+<tr><th>Molécule</th><th>Liaisons</th><th>Forme</th></tr>
+<tr><td>\(\text H_2\), \(\text{Cl}_2\), \(\text{HCl}\)</td><td>une simple</td><td>droite</td></tr>
+<tr><td>\(\text O_2\)</td><td>une double</td><td>droite</td></tr>
+<tr><td>\(\text N_2\)</td><td>une triple</td><td>droite</td></tr>
+<tr><td>\(\text H_2\text O\)</td><td>deux simples</td><td>coudée (\(105°\) environ)</td></tr>
+<tr><td>\(\text{NH}_3\)</td><td>trois simples</td><td>pyramide</td></tr>
+<tr><td>\(\text{CH}_4\)</td><td>quatre simples</td><td>tétraèdre (\(109°\))</td></tr>
+<tr><td>\(\text{CO}_2\)</td><td>deux doubles</td><td>droite</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>2. Écrire un schéma de Lewis</h2>
+<p>Exemple : \(\text{NH}_3\). Électrons externes : \(5+3\times1=8\), soit \(4\) doublets : 3 liaisons N–H et 1 doublet non liant sur l'azote. L'azote est entouré de 4 doublets (octet), chaque hydrogène d'un doublet (duet).</p>
+</section>
+<section class="box"><h2>3. La liaison ionique</h2>
+<p>Le sodium cède un électron au chlore : \(\text{Na}^+\) et \(\text{Cl}^-\) s'attirent. Dans le cristal, chaque ion est entouré de <b>6</b> ions de signe contraire. Il n'y a <b>pas de molécule</b> de \(\text{NaCl}\) : la formule donne la <b>proportion</b> des ions.</p>
+<p><b>Écrire la formule d'un composé ionique</b> : il doit être <b>neutre</b>.</p>
+<div class="tbl"><table>
+<tr><th>Ions</th><th>Formule</th><th>Nom</th></tr>
+<tr><td>\(\text{Ca}^{2+}\) et \(\text{Cl}^-\)</td><td>\(\text{CaCl}_2\)</td><td>chlorure de calcium</td></tr>
+<tr><td>\(\text{Al}^{3+}\) et \(\text O^{2-}\)</td><td>\(\text{Al}_2\text O_3\)</td><td>oxyde d'aluminium</td></tr>
+<tr><td>\(\text{Na}^+\) et \(\text{SO}_4^{2-}\)</td><td>\(\text{Na}_2\text{SO}_4\)</td><td>sulfate de sodium</td></tr>
+<tr><td>\(\text{Ca}^{2+}\) et \(\text{PO}_4^{3-}\)</td><td>\(\text{Ca}_3(\text{PO}_4)_2\)</td><td>phosphate de calcium</td></tr>
+</table></div>
+<p>Le phosphate de calcium est la matière première des mines de <b>Taïba</b>, au Sénégal : il sert à fabriquer des engrais.</p>
+</section>
+<section class="box"><h2>4. Comparer les types de corps</h2>
+<div class="tbl"><table>
+<tr><th></th><th>Moléculaire</th><th>Ionique</th><th>Métallique</th></tr>
+<tr><td>Exemple</td><td>eau, sucre</td><td>sel de cuisine</td><td>fer, cuivre</td></tr>
+<tr><td>Fusion</td><td>basse</td><td>élevée</td><td>souvent élevée</td></tr>
+<tr><td>Conduit le courant ?</td><td>non</td><td><b>fondu ou dissous</b> seulement</td><td>oui</td></tr>
+</table></div>
+</section>
+<section class="box ex"><h2>Exemple résolu : l'isomérie</h2>
+<p>\(\text C_2\text H_6\text O\) : le carbone fait 4 liaisons, l'oxygène 2, l'hydrogène 1. Deux solutions : \(\text{CH}_3-\text{CH}_2-\text{OH}\) (éthanol) et \(\text{CH}_3-\text O-\text{CH}_3\) (méthoxyméthane). Ce sont deux <b>isomères</b>.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Compter les électrons externes de tous les atomes ; diviser par 2 : c'est le nombre de doublets.</li>
+<li>Relier les atomes ; compléter les octets avec les doublets restants.</li>
+<li>S'il en manque, former des liaisons doubles ou triples.</li>
+<li>Contrôler : C 4, N 3, O 2, H 1 liaisons.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Dire « molécule de chlorure de sodium ».</li>
+<li>Donner plus d'une liaison à l'hydrogène.</li>
+<li>Oublier les parenthèses : \(\text{Ca(OH)}_2\), et non \(\text{CaOH}_2\).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Lewis</h3><p>Écrire (décrire) les schémas de Lewis de \(\text{HCl}\), \(\text H_2\text O\), \(\text N_2\), \(\text{CO}_2\) en donnant le nombre de doublets liants et non liants.</p>
+<details><summary>Voir le corrigé</summary><p>\(\text{HCl}\) : 1 liant, 3 non liants. \(\text H_2\text O\) : 2 et 2.</p><p>\(\text N_2\) : 3 liants (triple), 2 non liants. \(\text{CO}_2\) : 4 liants (deux doubles), 4 non liants.</p></details>
+<h3>Exercice 2 · Liaisons</h3><p>Combien de liaisons covalentes y a-t-il dans l'éthane \(\text C_2\text H_6\), l'éthylène \(\text C_2\text H_4\) et l'acétylène \(\text C_2\text H_2\) ? Préciser la liaison entre les carbones.</p>
+<details><summary>Voir le corrigé</summary><p>Éthane : 7 simples, C–C <b>simple</b>.</p><p>Éthylène : C=C <b>double</b> et 4 C–H.</p><p>Acétylène : C≡C <b>triple</b> et 2 C–H.</p></details>
+<h3>Exercice 3 · Isomères</h3><p>Trouver les deux isomères de \(\text C_4\text H_{10}\) et les deux isomères de \(\text C_3\text H_7\text{Cl}\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\text{CH}_3-\text{CH}_2-\text{CH}_2-\text{CH}_3\) et \(\text{CH}_3-\text{CH}(\text{CH}_3)-\text{CH}_3\).</p><p>Le chlore est sur un carbone du bout, ou sur celui du milieu.</p></details>
+<h3>Exercice 4 · Formules ioniques</h3><p>Écrire les formules de : nitrate d'argent (\(\text{Ag}^+\)), hydroxyde de fer III, carbonate de sodium, sulfate d'aluminium, chlorure d'ammonium.</p>
+<details><summary>Voir le corrigé</summary><p>\(\text{AgNO}_3\) ; \(\text{Fe(OH)}_3\) ; \(\text{Na}_2\text{CO}_3\) ; \(\text{Al}_2(\text{SO}_4)_3\) ; \(\text{NH}_4\text{Cl}\).</p></details>
+<h3>Exercice 5 · Noms</h3><p>Nommer \(\text{CuSO}_4\), \(\text{KNO}_3\), \(\text{MgO}\), \(\text{FeCl}_2\), \(\text{Ca(OH)}_2\), et donner les ions présents.</p>
+<details><summary>Voir le corrigé</summary><p>Sulfate de cuivre II (\(\text{Cu}^{2+}\), \(\text{SO}_4^{2-}\)) ; nitrate de potassium (\(\text K^+\), \(\text{NO}_3^-\)) ; oxyde de magnésium (\(\text{Mg}^{2+}\), \(\text O^{2-}\)) ; chlorure de fer II (\(\text{Fe}^{2+}\), \(\text{Cl}^-\)) ; hydroxyde de calcium (\(\text{Ca}^{2+}\), \(\text{HO}^-\)).</p></details>
+<h3>Exercice 6 · Prévoir</h3><p>Quel composé forment l'aluminium (\(Z=13\)) et le fluor (\(Z=9\)) ? Et le carbone (\(Z=6\)) avec le chlore (\(Z=17\)) ?</p>
+<details><summary>Voir le corrigé</summary><p>Al perd 3 électrons, F en gagne 1 : composé <b>ionique</b> \(\mathbf{AlF_3}\).</p><p>Mise en commun : molécule \(\mathbf{CCl_4}\), quatre liaisons covalentes.</p></details>
+<h3>Exercice 7 · Conduction</h3><p>Expliquer pourquoi le sel solide ne conduit pas le courant, alors que l'eau salée le conduit.</p>
+<details><summary>Voir le corrigé</summary><p>Dans le solide, les ions sont <b>fixes</b>.</p><p>Dans l'eau, ils sont <b>libres</b> de se déplacer.</p></details>
+<h3>Exercice 8 · Ion ammonium</h3><p>Montrer que l'ion \(\text{NH}_4^+\) respecte la règle de l'octet.</p>
+<details><summary>Voir le corrigé</summary><p>Électrons externes : \(5+4-1=8\), soit 4 doublets, qui forment quatre liaisons N–H.</p><p>N a <b>8</b> électrons autour de lui, chaque H en a 2.</p></details>
+</section>
+<div><a class="back" href="atomes-classification.html">← Chimie · Éléments, atomes, classification périodique des éléments</a> <a class="back" href="mole.html">Chimie · Mole, grandeurs molaires →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

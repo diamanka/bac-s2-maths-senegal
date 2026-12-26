@@ -1,0 +1,67 @@
+# Physique · Intensité du courant électrique | 🔋
+= À retenir
+- L'**intensité** $I$ mesure la quantité d'électricité qui traverse une section du conducteur **par seconde** : $I=\dfrac{Q}{\Delta t}$.
+- Unité : l'**ampère** (A). $1\ \text{A}=1$ coulomb par seconde.
+- Elle se mesure avec un **ampèremètre** branché **en série**.
+- **En série**, l'intensité est **la même partout**.
+- **Loi des nœuds** : la somme des intensités qui **arrivent** à un nœud égale la somme de celles qui en **partent**.
+= Formules à connaître
+|Relation|Signification|Unités|
+|$Q=I\times\Delta t$|quantité d'électricité|C, A, s|
+|$Q=n\times e$|$n$ électrons ont traversé la section|$e=1{,}6\times10^{-19}$ C|
+|$1\ \text{Ah}=3600\ \text{C}$|capacité des batteries| |
+|$1\ \text{mA}=10^{-3}\ \text{A}$ ; $1\ \mu\text{A}=10^{-6}\ \text{A}$|sous-multiples| |
+|$I=\dfrac{\text{lecture}\times\text{calibre}}{\text{nombre de divisions}}$|appareil à aiguille| |
+|$\Delta I=\dfrac{\text{classe}\times\text{calibre}}{100}$|incertitude de l'appareil|A|
+= Vocabulaire clé
+- **Nœud** : point où se rejoignent **au moins trois** fils.
+- **Branche** : portion de circuit entre deux nœuds.
+- **Calibre** : plus grande intensité mesurable avec le réglage choisi.
+- **Courant continu** : sens et valeur constants.
+- **Classe** d'un appareil : indice de précision, en pourcentage du calibre.
+= 1. Définir l'intensité
+Imaginer un robinet : le débit est le nombre de litres par seconde. L'intensité est le **débit de charges**.
+Ordres de grandeur :
+|Appareil|Intensité|
+|montre à quartz|quelques $\mu$A|
+|DEL|$10$ à $20$ mA|
+|lampe de poche|$0{,}2$ à $0{,}5$ A|
+|fer à repasser|$5$ A environ|
+|démarreur de voiture|$100$ A et plus|
+|éclair|$10\,000$ à $30\,000$ A|
+= 2. Mesurer l'intensité
+svg:<svg viewBox="0 0 420 190" role="img" aria-label="Ampèremètre en série avec une lampe" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M200 36H60V154H130M174 154H250M290 154H360V36H214M200 18V54M214 27V45"/><circle cx="152" cy="154" r="22"/><circle cx="270" cy="154" r="20"/><path d="M256 140L284 168M284 140L256 168"/></g><g fill="currentColor" text-anchor="middle"><text x="152" y="160" font-size="18" font-weight="700">A</text><text x="122" y="146">+</text><text x="184" y="146">−</text><text x="186" y="16">+</text><text x="224" y="20">−</text></g><path d="M118 36H102M112 30L100 36L112 42" stroke="#c0392b" stroke-width="3" fill="none"/><text x="110" y="24" fill="#c0392b" font-weight="700" text-anchor="middle">I</text></svg>
+cap:L'ampèremètre se place en série ; le courant entre par sa borne + (ou « A ») et sort par la borne − (ou « COM »).
+**Choisir le calibre** : commencer par le **plus grand**, puis descendre jusqu'au plus petit calibre **supérieur** à l'intensité. L'aiguille est alors le plus loin possible, la mesure est plus précise.
+**Exemple** : calibre $500$ mA, cadran de $100$ divisions, lecture $64$ : $I=\dfrac{64\times500}{100}=320$ mA. Avec la classe $1{,}5$ : $\Delta I=\dfrac{1{,}5\times500}{100}=7{,}5$ mA, donc $I=(320\pm8)$ mA.
+= 3. Les lois de l'intensité
+svg:<svg viewBox="0 0 420 170" role="img" aria-label="Loi des nœuds" font-family="system-ui,sans-serif" font-size="15"><g fill="none" stroke-width="3"><path d="M20 85H200" stroke="#c0392b"/><path d="M200 85L380 30" stroke="#1b5fc4"/><path d="M200 85L380 140" stroke="#1e8449"/></g><path d="M112 78L126 85L112 92Z" fill="#c0392b"/><path d="M288 51L304 53L292 64Z" fill="#1b5fc4"/><path d="M292 106L304 117L288 119Z" fill="#1e8449"/><circle cx="200" cy="85" r="7" fill="currentColor"/><g font-weight="700"><text x="90" y="70" fill="#c0392b">I = 0,8 A</text><text x="236" y="38" fill="#1b5fc4">I₁ = 0,5 A</text><text x="236" y="146" fill="#1e8449">I₂ = 0,3 A</text><text x="194" y="114" fill="currentColor">N</text></g></svg>
+cap:Au nœud N : I = I₁ + I₂, soit 0,8 = 0,5 + 0,3.
+La loi des nœuds traduit la **conservation de la charge** : les électrons ne s'accumulent pas et ne disparaissent pas.
+=ex Exemple résolu : une batterie de téléphone
+Une batterie porte l'indication $4\,000$ mAh. Elle peut débiter $4$ A pendant 1 h, donc $Q=4\times3600=14\,400$ C. Si le téléphone consomme en moyenne $250$ mA : $t=\dfrac{4000}{250}=16$ h.
+=meth Méthode type
+1. Convertir : intensité en **ampères**, durée en **secondes** (ou garder Ah avec des heures).
+2. Pour un circuit : repérer les nœuds, flécher les courants, écrire une équation par nœud.
+3. Une intensité calculée **négative** signifie que le sens réel est l'inverse du sens choisi.
+=piege Pièges à éviter
+- Brancher un ampèremètre **en dérivation** : c'est un court-circuit, l'appareil est détruit.
+- Oublier de convertir les minutes en secondes.
+- Croire que l'intensité diminue après une lampe en série.
+=exo Série d'exercices
+E [Conversions] Convertir en ampères : $250$ mA ; $75\ \mu$A ; $0{,}04$ kA. Convertir $0{,}035$ A en mA.
+C $0{,}25$ A ; $7{,}5\times10^{-5}$ A ; $40$ A. // $35$ mA.
+E [Quantité d'électricité] Une lampe est traversée par $0{,}5$ A pendant $4$ min. Calculer la quantité d'électricité et le nombre d'électrons.
+C $Q=0{,}5\times240=\mathbf{120}$ C. // $n=\dfrac{120}{1{,}6\times10^{-19}}=\mathbf{7{,}5\times10^{20}}$ électrons.
+E [Intensité] $3\times10^{18}$ électrons traversent une section d'un fil en $2$ s. Calculer l'intensité.
+C $Q=3\times10^{18}\times1{,}6\times10^{-19}=0{,}48$ C. // $I=\dfrac{0{,}48}2=\mathbf{0{,}24}$ A.
+E [Lecture] Ampèremètre : calibre $3$ A, $150$ divisions, l'aiguille indique $90$. Quelle est l'intensité ? Le calibre $1$ A conviendrait-il ? Et sur le calibre $5$ A ?
+C $I=\dfrac{90\times3}{150}=\mathbf{1{,}8}$ A. // Le calibre 1 A **non** : trop petit. Le calibre 5 A serait possible mais **moins précis** (54 divisions).
+E [Incertitude] L'appareil de l'exercice précédent est de classe $2$. Donner l'incertitude, puis un encadrement de $I$.
+C $\Delta I=\dfrac{2\times3}{100}=0{,}06$ A. // $\mathbf{1{,}74\ A\leq I\leq1{,}86\ A}$.
+E [Nœud] À un nœud arrivent $I_1=1{,}2$ A et $I_2=0{,}7$ A ; il en part $I_3=1{,}5$ A et $I_4$. Calculer $I_4$ et son sens.
+C $I_4=1{,}2+0{,}7-1{,}5=\mathbf{0{,}4}$ A, positif : il **part** bien du nœud.
+E [Circuit] Un générateur débite $0{,}9$ A dans trois branches en dérivation. $L_1$ et $L_2$ sont identiques et sont traversées par la même intensité ; $L_3$ est traversée par $0{,}3$ A. Trouver $I_1$ et $I_2$.
+C $I_1+I_2=0{,}9-0{,}3=0{,}6$ A, donc $\mathbf{I_1=I_2=0{,}3}$ A.
+E [Batterie solaire] Une batterie de $100$ Ah alimente la nuit un réfrigérateur ($4$ A) et trois lampes ($0{,}5$ A chacune). Quelle est l'intensité totale ? Pendant combien de temps peut-elle fonctionner si on n'utilise que la moitié de sa charge ?
+C En dérivation : $4+3\times0{,}5=\mathbf{5{,}5}$ A. // $50$ Ah disponibles : $t=\dfrac{50}{5{,}5}\approx\mathbf{9{,}1}$ h.

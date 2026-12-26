@@ -1,0 +1,68 @@
+# Physique · Généralités sur le courant électrique | 🔌
+= À retenir
+- Un **courant électrique** est un déplacement **ordonné** de porteurs de charge.
+- Dans un **métal**, les porteurs sont les **électrons libres** ; dans une **solution**, ce sont les **ions** positifs et négatifs.
+- **Sens conventionnel** du courant : à l'extérieur du générateur, de la borne **+** vers la borne **−**. Les électrons vont en sens **inverse**.
+- Le courant ne circule que dans un circuit **fermé**, formé de conducteurs et comprenant un générateur.
+- Le courant a trois grands effets : **thermique**, **chimique** et **magnétique** (et aussi lumineux).
+= Repères à connaître
+|Appareil|Rôle|Symbole normalisé|
+|pile, accumulateur|générateur|un trait long (+) et un trait court (−)|
+|lampe|récepteur|cercle barré d'une croix|
+|interrupteur|ouvre ou ferme le circuit|trait incliné entre deux points|
+|résistor (conducteur ohmique)|récepteur|rectangle|
+|diode|laisse passer dans un seul sens|triangle contre une barre|
+|moteur|récepteur|cercle avec la lettre M|
+= Vocabulaire clé
+- **Circuit série** : dipôles les uns à la suite des autres, une seule boucle. **Dérivation** : dipôles branchés entre les mêmes bornes.
+- **Électrolyte** : solution (ou liquide) qui conduit grâce à ses ions.
+- **Électrodes** : **anode** (reliée au +) et **cathode** (reliée au −) dans une cuve à électrolyse.
+- **Cation** : ion positif, va vers la cathode. **Anion** : ion négatif, va vers l'anode.
+- **Court-circuit** : liaison directe des deux bornes d'un dipôle par un conducteur.
+= 1. Un circuit simple et son schéma
+svg:<svg viewBox="0 0 420 220" role="img" aria-label="Schéma d'un circuit avec pile, interrupteur et lampe" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M200 40H70V180H180M228 180H350V40H214M200 22V58M214 31V49"/><circle cx="350" cy="110" r="20" fill="var(--card,#fff)"/><path d="M336 96L364 124M364 96L336 124"/><path d="M180 180L222 162"/></g><circle cx="180" cy="180" r="4" fill="currentColor"/><circle cx="228" cy="180" r="4" fill="currentColor"/><path d="M130 40H112M122 34L110 40L122 46" stroke="#c0392b" stroke-width="3" fill="none"/><g fill="currentColor"><text x="186" y="18">+</text><text x="218" y="24">−</text><text x="378" y="114">L</text><text x="196" y="204">interrupteur (ouvert)</text></g><text x="104" y="28" fill="#c0392b" font-weight="700">I</text><text x="78" y="112" fill="#1b5fc4" font-size="13">électrons : sens contraire de I</text></svg>
+cap:Le courant I sort par la borne + ; ici l'interrupteur est ouvert, la lampe est éteinte.
+= 2. La nature du courant
+- **Métaux** : sans générateur, les électrons libres s'agitent en désordre. Avec un générateur, ils glissent tous dans le même sens, très lentement (moins d'un millimètre par seconde). La lampe s'allume pourtant aussitôt, car **tous** les électrons du circuit se mettent en mouvement ensemble.
+- **Électrolytes** : double déplacement ; les cations vont vers la cathode, les anions vers l'anode. L'eau pure conduit très mal, l'eau salée conduit bien.
+- **Gaz** : isolants dans les conditions ordinaires ; ils conduisent quand ils sont ionisés (éclair, tube fluorescent).
+= 3. Les effets du courant
+arbre: Les effets du courant électrique | Thermique = le conducteur s'échauffe : fer à repasser, réchaud, fusible | Chimique = électrolyse, recharge d'une batterie, dépôt de métal | Magnétique = l'aiguille d'une boussole dévie : électroaimant, moteur | Lumineux = lampe, diode électroluminescente (DEL)
+L'effet thermique ne dépend pas du sens du courant ; les effets **chimique** et **magnétique** en dépendent.
+= 4. Montages en série et en dérivation
+|Montage|Si une lampe grille|Éclat|Usage|
+|série|toutes s'éteignent|plus faible quand on ajoute des lampes|guirlandes simples|
+|dérivation|les autres restent allumées|inchangé|installation de la maison|
+= 5. La sécurité
+Le corps humain est conducteur, surtout quand la peau est mouillée. La tension du secteur au Sénégal est de **230 V, 50 Hz** : elle peut tuer.
+- Ne jamais toucher un fil dénudé ni une prise avec les mains mouillées.
+- Couper le **disjoncteur** avant toute réparation, même pour changer une lampe.
+- **Victime en contact avec le courant** : ne pas la toucher ; couper d'abord le courant, puis appeler les secours (sapeurs-pompiers : 18).
+- **Fusible** et **disjoncteur** coupent le circuit si le courant est trop fort ; ne jamais remplacer un fusible par un fil de cuivre.
+=ex Exemple résolu : analyser un circuit
+Une pile alimente deux lampes $L_1$ et $L_2$ en dérivation. On dévisse $L_1$ : $L_2$ reste allumée, car elle forme toujours une boucle fermée avec la pile. Si les lampes étaient en série, $L_2$ s'éteindrait.
+=meth Méthode type
+1. Dessiner le circuit en rectangle, avec les symboles normalisés et des fils droits.
+2. Partir de la borne + et suivre le courant jusqu'à la borne −.
+3. À chaque **nœud**, le courant se partage : c'est une dérivation.
+=piege Pièges à éviter
+- Confondre le sens du courant et celui des électrons dans un métal.
+- Dire que le courant est « usé » par la lampe : il est le même avant et après.
+- Penser que l'eau est toujours bonne conductrice : ce sont les **ions dissous** qui conduisent.
+=exo Série d'exercices
+E [Vrai ou faux] a) Dans un métal, les ions se déplacent. b) Hors du générateur, le courant va du + au −. c) Un circuit ouvert laisse passer un courant faible. d) L'effet thermique dépend du sens du courant.
+C a) **Faux**, ce sont les électrons libres. b) **Vrai**. c) **Faux**, aucun courant. d) **Faux**.
+E [Porteurs] Dans une solution contenant des ions $\text{Cu}^{2+}$ et $\text{SO}_4^{2-}$, vers quelle électrode chaque ion se dirige-t-il ? Quel est le sens du courant dans la solution ?
+C $\text{Cu}^{2+}$ (cation) va vers la **cathode**, $\text{SO}_4^{2-}$ vers l'**anode**. // Le courant va de l'anode vers la cathode, comme les cations.
+E [Effets] Quel effet du courant utilise-t-on principalement dans : un fer à repasser, une grue électromagnétique de ferraille, le chromage d'un pare-chocs, une DEL ?
+C Thermique ; magnétique ; chimique ; lumineux.
+E [Schéma] Faire le schéma d'un circuit avec une pile, un interrupteur qui commande tout, et deux lampes en dérivation. Que se passe-t-il si une lampe grille ?
+C L'interrupteur est placé sur la branche de la pile, **avant** le nœud ; les deux lampes sont entre les mêmes nœuds. // L'autre lampe **continue de briller**.
+E [Diode] Une diode est montée en série avec une pile et une lampe. La lampe est éteinte ; quand on retourne la pile, elle s'allume. Expliquer.
+C La diode ne laisse passer le courant que dans un sens (**sens passant**). D'abord en sens bloqué, elle devient passante quand on inverse la pile.
+E [Sécurité] Un élève remplace un fusible qui fond souvent par un fil de cuivre épais. Pourquoi est-ce dangereux ?
+C Le fil ne fondra plus : en cas de surintensité ou de court-circuit, les fils de l'installation chauffent et peuvent provoquer un **incendie**. Il faut chercher la cause et remettre un fusible du bon calibre.
+E [Court-circuit] Dans un circuit série pile, $L_1$, $L_2$, on relie par un fil les deux bornes de $L_1$. Que deviennent $L_1$ et $L_2$ ?
+C $L_1$ est court-circuitée : elle **s'éteint**. // $L_2$ reçoit un courant plus fort : elle **brille davantage** (et peut griller).
+E [Raisonner] Les électrons avancent dans un fil à environ $0{,}1$ mm/s. Combien de temps un électron met-il pour parcourir $2$ m ? Pourquoi la lampe s'allume-t-elle tout de suite ?
+C $t=\dfrac{2000}{0{,}1}=20\,000$ s, soit environ **5 h 33 min**. // Les électrons sont déjà présents partout dans le circuit et se mettent en mouvement presque **en même temps**.

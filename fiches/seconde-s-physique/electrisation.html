@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Phénomènes d’électrisation – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚡</div><h1>Physique · Phénomènes d’électrisation</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 1 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>On peut <b>électriser</b> un corps par <b>frottement</b>, par <b>contact</b> ou par <b>influence</b>.</li>
+<li>Il existe <b>deux espèces d'électricité</b> : positive (verre frotté avec de la laine ou de la soie) et négative (ébonite ou plastique frotté).</li>
+<li>Deux charges de <b>même signe se repoussent</b> ; deux charges de <b>signes contraires s'attirent</b>.</li>
+<li>Seuls les <b>électrons</b> se déplacent d'un corps à l'autre : un corps qui en gagne devient <b>négatif</b>, un corps qui en perd devient <b>positif</b>.</li>
+<li>La charge totale se <b>conserve</b> : ce que l'un perd, l'autre le gagne.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Grandeur</th><th>Relation</th><th>Unité</th></tr>
+<tr><td>Charge élémentaire</td><td>\(e=1{,}6\times10^{-19}\)</td><td>coulomb (C)</td></tr>
+<tr><td>Charge d'un électron</td><td>\(q=-e\)</td><td>C</td></tr>
+<tr><td>Charge d'un proton</td><td>\(q=+e\)</td><td>C</td></tr>
+<tr><td>Charge d'un corps</td><td>\(\lvert q\rvert=n\times e\), \(n\) entier</td><td>C</td></tr>
+<tr><td>Conservation</td><td>\(q_A+q_B=\) constante (système isolé)</td><td>C</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Conducteur</b> : corps où des charges peuvent circuler (métaux, eau salée, corps humain, sol).</li>
+<li><b>Isolant</b> (diélectrique) : corps où les charges restent là où elles sont apparues (verre, plastique, bois sec, air sec).</li>
+<li><b>Électroscope</b>, <b>pendule électrostatique</b> : appareils qui montrent si un corps est chargé.</li>
+<li><b>Quantifiée</b> : la charge ne prend que des valeurs multiples de \(e\).</li>
+</ul>
+</section>
+<section class="box"><h2>1. Les trois façons d'électriser</h2>
+<div class="fig"><svg viewBox="0 0 420 277" role="img" aria-label="Électriser un corps" font-family="system-ui,sans-serif"><path d="M100 40V48H20V234" stroke="currentColor" stroke-width="2" fill="none"/><rect x="60" y="6" width="300" height="34" rx="10" fill="#1d2540"/><text x="210" y="28" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Électriser un corps</text><path d="M20 88H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="56" width="150" height="65" rx="8" fill="#1b5fc4"/><text x="115" y="93" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Frottement</text><rect x="196" y="56" width="216" height="65" rx="8" fill="#1b5fc4" fill-opacity=".14" stroke="#1b5fc4"/><text x="204" y="77" text-anchor="start" fill="currentColor" font-size="13">on frotte deux corps ; des</text><text x="204" y="93" text-anchor="start" fill="currentColor" font-size="13">électrons passent de l&#x27;un à</text><text x="204" y="109" text-anchor="start" fill="currentColor" font-size="13">l&#x27;autre ; charges opposées</text><path d="M20 162H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="129" width="150" height="65" rx="8" fill="#1e8449"/><text x="115" y="166" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Contact</text><rect x="196" y="129" width="216" height="65" rx="8" fill="#1e8449" fill-opacity=".14" stroke="#1e8449"/><text x="204" y="150" text-anchor="start" fill="currentColor" font-size="13">un corps chargé touche un</text><text x="204" y="166" text-anchor="start" fill="currentColor" font-size="13">autre ; ils portent des</text><text x="204" y="182" text-anchor="start" fill="currentColor" font-size="13">charges de même signe</text><path d="M20 234H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="202" width="150" height="65" rx="8" fill="#b9770e"/><text x="115" y="239" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Influence</text><rect x="196" y="202" width="216" height="65" rx="8" fill="#b9770e" fill-opacity=".14" stroke="#b9770e"/><text x="204" y="223" text-anchor="start" fill="currentColor" font-size="13">un corps chargé approche</text><text x="204" y="239" text-anchor="start" fill="currentColor" font-size="13">sans toucher ; les charges</text><text x="204" y="255" text-anchor="start" fill="currentColor" font-size="13">du conducteur se séparent</text></svg>
+<p class="cap">Électriser un corps</p></div>
+<p>Exemple : une règle en plastique frottée sur un pull attire de petits morceaux de papier.</p>
+</section>
+<section class="box"><h2>2. Deux espèces de charges</h2>
+<div class="fig"><svg viewBox="0 0 420 190" role="img" aria-label="Répulsion et attraction de pendules chargés" font-family="system-ui,sans-serif" font-size="14"><path d="M20 20H190M230 20H400" stroke="currentColor" stroke-width="3"/><path d="M105 20L55 120M105 20L155 120M285 20L300 120M345 20L330 120" stroke="currentColor" stroke-width="1.6"/><g fill="#c0392b"><circle cx="53" cy="128" r="16"/><circle cx="157" cy="128" r="16"/><circle cx="296" cy="128" r="16"/></g><circle cx="334" cy="128" r="16" fill="#1b5fc4"/><g fill="#fff" font-size="20" font-weight="700" text-anchor="middle"><text x="53" y="135">+</text><text x="157" y="135">+</text><text x="296" y="135">+</text><text x="334" y="134">−</text></g><g fill="currentColor" text-anchor="middle" font-weight="700"><text x="105" y="176">même signe : répulsion</text><text x="315" y="176">signes contraires : attraction</text></g></svg>
+<p class="cap">Deux boules de même signe s'écartent ; deux boules de signes contraires se rapprochent.</p></div>
+<div class="tbl"><table>
+<tr><th>Bâton frotté</th><th>Avec</th><th>Charge du bâton</th><th>Charge du chiffon</th></tr>
+<tr><td>verre</td><td>soie ou laine</td><td>\(+\)</td><td>\(-\)</td></tr>
+<tr><td>ébonite, plastique</td><td>laine, fourrure</td><td>\(-\)</td><td>\(+\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>3. Interprétation : l'atome et les électrons</h2>
+<p>Un atome est <b>neutre</b> : le noyau contient autant de charges positives (protons) qu'il y a d'électrons autour. Les électrons les plus éloignés du noyau sont faciles à arracher.</p>
+<p>En frottant l'ébonite avec la fourrure, des électrons quittent la <b>fourrure</b> pour l'<b>ébonite</b> : l'ébonite devient négative, la fourrure positive. Le noyau, lui, ne bouge pas.</p>
+</section>
+<section class="box"><h2>4. Conducteurs et isolants</h2>
+<ul>
+<li>Dans un <b>métal</b>, certains électrons sont <b>libres</b> : une charge apportée se répartit sur toute la surface.</li>
+<li>Dans un <b>isolant</b>, il n'y a pas de charges libres : la charge reste <b>localisée</b>.</li>
+<li>Relier un conducteur chargé au <b>sol</b> le décharge : c'est la <b>mise à la terre</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>5. L'influence et ses applications</h2>
+<p>Un bâton négatif approché d'un conducteur neutre repousse ses électrons : le côté proche devient positif, l'autre négatif. Le conducteur reste neutre <b>au total</b>, mais il est attiré, car les charges positives sont plus proches.</p>
+<p><b>La foudre</b> : les nuages d'orage se chargent par frottement des gouttes et des cristaux de glace. La décharge se produit entre un nuage et le sol, ou entre deux nuages. Le <b>paratonnerre</b> conduit la charge vers la terre.</p>
+<p><b>Pendant l'orage</b> : ne pas s'abriter sous un arbre isolé, sortir de l'eau, s'éloigner des objets métalliques hauts et des poteaux, se réfugier dans un bâtiment ou une voiture fermée.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : compter les électrons</h2>
+<p>Une règle frottée porte la charge \(q=-3{,}2\times10^{-9}\) C. Elle est négative : elle a <b>gagné</b> des électrons. \(n=\dfrac{3{,}2\times10^{-9}}{1{,}6\times10^{-19}}=2\times10^{10}\) électrons. Le chiffon porte \(+3{,}2\times10^{-9}\) C.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Trouver le signe : même signe si répulsion, signe contraire si attraction (ou corps neutre !).</li>
+<li>Négatif : électrons gagnés ; positif : électrons perdus.</li>
+<li>Calculer \(n=\dfrac{\lvert q\rvert}e\) ; le résultat est un nombre entier d'électrons.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Dire qu'un corps positif a « gagné des protons » : il a <b>perdu des électrons</b>.</li>
+<li>Conclure d'une <b>attraction</b> que les deux corps sont chargés : un corps neutre est aussi attiré. Seule la <b>répulsion</b> prouve que les deux sont chargés.</li>
+<li>Oublier que la charge de l'électron est négative.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Vocabulaire</h3><p>Compléter : Un corps qui perd des électrons devient … ; deux corps négatifs se … ; un corps où les charges circulent est un ….</p>
+<details><summary>Voir le corrigé</summary><p>positif ; repoussent ; <b>conducteur</b>.</p></details>
+<h3>Exercice 2 · Classer</h3><p>Classer en conducteurs et isolants : cuivre, verre, eau salée, plastique, fer, bois sec, corps humain, caoutchouc.</p>
+<details><summary>Voir le corrigé</summary><p>Conducteurs : cuivre, eau salée, fer, corps humain.</p><p>Isolants : verre, plastique, bois sec, caoutchouc.</p></details>
+<h3>Exercice 3 · Signes</h3><p>Quatre boules A, B, C, D sont chargées. A repousse B ; A attire C ; C repousse D. D est positive. Trouver le signe de chacune.</p>
+<details><summary>Voir le corrigé</summary><p>C repousse D : C est <b>positive</b>. A attire C : A est <b>négative</b>. A repousse B : B est <b>négative</b>.</p></details>
+<h3>Exercice 4 · Nombre d'électrons</h3><p>Un bâton de verre frotté porte \(q=+8\times10^{-9}\) C. A-t-il gagné ou perdu des électrons ? Combien ? Quelle est la charge du chiffon ?</p>
+<details><summary>Voir le corrigé</summary><p>Charge positive : il en a <b>perdu</b> \(n=\dfrac{8\times10^{-9}}{1{,}6\times10^{-19}}=\mathbf{5\times10^{10}}\).</p><p>Le chiffon porte \(\mathbf{-8\times10^{-9}}\) C.</p></details>
+<h3>Exercice 5 · Quantification</h3><p>Les charges \(4{,}8\times10^{-19}\) C et \(2{,}4\times10^{-19}\) C peuvent-elles exister sur un corps isolé ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac{4{,}8}{1{,}6}=3\), entier : <b>oui</b>.</p><p>\(\dfrac{2{,}4}{1{,}6}=1{,}5\), pas entier : <b>non</b>.</p></details>
+<h3>Exercice 6 · Contact</h3><p>Deux sphères métalliques identiques portent \(q_A=+6\times10^{-9}\) C et \(q_B=-2\times10^{-9}\) C. On les met en contact, puis on les sépare. Quelle est la charge de chacune ? Combien d'électrons ont été transférés, et dans quel sens ?</p>
+<details><summary>Voir le corrigé</summary><p>Charge totale : \(+4\times10^{-9}\) C, partagée également : \(\mathbf{+2\times10^{-9}}\) C chacune.</p><p>B passe de \(-2\) à \(+2\) : elle a perdu \(\dfrac{4\times10^{-9}}{1{,}6\times10^{-19}}=\mathbf{2{,}5\times10^{10}}\) électrons, qui sont allés de <b>B vers A</b>.</p></details>
+<h3>Exercice 7 · Expliquer</h3><p>Pourquoi un camion-citerne d'essence doit-il être relié à la terre avant d'être vidé ?</p>
+<details><summary>Voir le corrigé</summary><p>Les frottements (air, liquide dans les tuyaux) le chargent. Une étincelle enflammerait les vapeurs.</p><p>Le fil de terre <b>évacue les charges</b> sans étincelle.</p></details>
+<h3>Exercice 8 · Pendule</h3><p>Une boule légère, neutre et recouverte de métal est attirée par une règle négative, la touche, puis s'en éloigne brusquement. Expliquer les trois étapes.</p>
+<details><summary>Voir le corrigé</summary><p>1) <b>Influence</b> : charges séparées, le côté proche est positif, attraction.</p><p>2) <b>Contact</b> : des électrons passent sur la boule, qui devient négative.</p><p>3) Les deux sont négatives : <b>répulsion</b>.</p></details>
+</section>
+<div><a class="back" href="courant-electrique.html">Physique · Généralités sur le courant électrique →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

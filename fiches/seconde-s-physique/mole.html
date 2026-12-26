@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chimie · Mole, grandeurs molaires – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔢</div><h1>Chimie · Mole, grandeurs molaires</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 19 · 9 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>La <b>mole</b> est l'unité de <b>quantité de matière</b> : une mole contient \(6{,}02\times10^{23}\) entités (atomes, molécules, ions).</li>
+<li>\(N_A=6{,}02\times10^{23}\ \text{mol}^{-1}\) est la <b>constante d'Avogadro</b>.</li>
+<li>La <b>masse molaire</b> \(M\) est la masse d'une mole, en g/mol. Celle d'une molécule est la <b>somme</b> des masses molaires de ses atomes.</li>
+<li>Le <b>volume molaire</b> \(V_m\) des gaz est le même pour tous les gaz, dans les mêmes conditions de température et de pression : \(22{,}4\) L/mol à \(0\) °C et \(1{,}013\times10^5\) Pa (<b>C.N.T.P.</b>).</li>
+<li>La relation centrale : \(n=\dfrac mM\).</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Relation</th><th>Signification</th><th>Unités</th></tr>
+<tr><td>\(n=\dfrac{N}{N_A}\)</td><td>à partir du nombre d'entités</td><td>mol</td></tr>
+<tr><td>\(n=\dfrac mM\)</td><td>à partir de la masse</td><td>g, g/mol</td></tr>
+<tr><td>\(n=\dfrac V{V_m}\)</td><td>pour un <b>gaz</b></td><td>L, L/mol</td></tr>
+<tr><td>\(PV=nRT\)</td><td>gaz parfait, \(R=8{,}31\) ; \(T(\text K)=t(°\text C)+273\)</td><td>Pa, m³, mol, K</td></tr>
+<tr><td>\(d=\dfrac M{29}\)</td><td>densité d'un gaz par rapport à l'air</td><td>sans unité</td></tr>
+<tr><td>\(\%\,\text X=\dfrac{\text{masse de X dans une mole}}{M}\times100\)</td><td>pourcentage en masse</td><td>%</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Loi d'Avogadro-Ampère</b> : des volumes égaux de gaz différents, pris dans les mêmes conditions, contiennent le même nombre de molécules.</li>
+<li><b>C.N.T.P.</b> : conditions normales de température et de pression.</li>
+<li><b>Formule centésimale</b> : composition en pourcentages de masse.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Pourquoi la mole ?</h2>
+<p>Un gramme d'eau contient environ \(3{,}3\times10^{22}\) molécules : on ne peut pas les compter une à une. Comme on compte les œufs par plateaux de 30, le chimiste compte les molécules par <b>paquets</b> de \(6{,}02\times10^{23}\).</p>
+<div class="tbl"><table>
+<tr><th>Une mole de…</th><th>Masse</th></tr>
+<tr><td>carbone C</td><td>\(12\) g</td></tr>
+<tr><td>eau \(\text H_2\text O\)</td><td>\(18\) g</td></tr>
+<tr><td>sel \(\text{NaCl}\)</td><td>\(58{,}5\) g</td></tr>
+<tr><td>sucre \(\text C_{12}\text H_{22}\text O_{11}\)</td><td>\(342\) g</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>2. Calculer une masse molaire</h2>
+<p>Masses molaires atomiques (g/mol) : H 1 ; C 12 ; N 14 ; O 16 ; Na 23 ; Mg 24 ; Al 27 ; P 31 ; S 32 ; Cl 35,5 ; K 39 ; Ca 40 ; Fe 56 ; Cu 63,5 ; Zn 65,4.</p>
+<p>\(M(\text{CO}_2)=12+2\times16=44\) g/mol. \(M(\text{Ca(OH)}_2)=40+2\times(16+1)=74\) g/mol. \(M(\text{CuSO}_4,5\,\text H_2\text O)=63{,}5+32+64+5\times18=249{,}5\) g/mol.</p>
+</section>
+<section class="box"><h2>3. Passer d'une grandeur à l'autre</h2>
+<div class="fig"><svg viewBox="0 0 420 230" role="img" aria-label="La quantité de matière au centre des conversions" font-family="system-ui,sans-serif" font-size="14"><g stroke="currentColor" stroke-width="2.4"><path d="M210 92V60M160 130L112 168M260 130L308 168"/></g><rect x="130" y="92" width="160" height="42" rx="12" fill="#1b5fc4"/><rect x="125" y="14" width="170" height="46" rx="10" fill="#1e8449"/><rect x="10" y="168" width="170" height="46" rx="10" fill="#b9770e"/><rect x="240" y="168" width="170" height="46" rx="10" fill="#7d3c98"/><g fill="#fff" font-weight="700" text-anchor="middle"><text x="210" y="118">n en moles</text><text x="210" y="34">masse m</text><text x="210" y="52">n = m / M</text><text x="95" y="188">nombre d'entités N</text><text x="95" y="206">n = N / 6,02·10²³</text><text x="325" y="188">volume de gaz V</text><text x="325" y="206">n = V / Vm</text></g></svg>
+<p class="cap">On passe toujours par la quantité de matière n.</p></div>
+</section>
+<section class="box"><h2>4. Les gaz</h2>
+<p>À \(0\) °C et sous la pression normale, \(V_m=22{,}4\) L/mol ; à \(20\) °C, environ \(24\) L/mol.</p>
+<p><b>Densité</b> : \(d(\text{CO}_2)=\dfrac{44}{29}\approx1{,}5\) : le dioxyde de carbone est plus lourd que l'air et s'accumule en bas (puits, caves). \(d(\text H_2)=\dfrac2{29}\approx0{,}07\) : il monte.</p>
+<p><b>Gaz butane</b> \(\text C_4\text H_{10}\) : \(d=2\) ; en cas de fuite, il s'étale sur le sol. Il faut ouvrir portes et fenêtres, ne toucher à aucun interrupteur et n'allumer aucune flamme.</p>
+</section>
+<section class="box"><h2>5. Composition centésimale et formule</h2>
+<p>\(\text H_2\text O\) : \(\%\text H=\dfrac2{18}\times100\approx11{,}1\,\%\) et \(\%\text O\approx88{,}9\,\%\).</p>
+<p><b>Dans l'autre sens</b> : pour \(\text C_x\text H_y\text O_z\), \(\dfrac{12x}{\%\text C}=\dfrac{y}{\%\text H}=\dfrac{16z}{\%\text O}=\dfrac M{100}\).</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : trouver une formule</h2>
+<p>Un hydrocarbure gazeux \(\text C_x\text H_y\) a pour densité \(1{,}517\) et contient \(81{,}8\,\%\) de carbone. \(M=29\times1{,}517=44\) g/mol. \(12x=0{,}818\times44=36\), \(x=3\) ; \(y=44-36=8\). C'est le <b>propane</b> \(\text C_3\text H_8\).</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Écrire la formule du corps et calculer \(M\).</li>
+<li>Convertir la donnée en <b>moles</b>.</li>
+<li>Calculer la grandeur demandée à partir de \(n\).</li>
+<li>Vérifier les unités : g avec g/mol, L avec L/mol.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Utiliser \(V_m=22{,}4\) L/mol pour un <b>liquide</b> ou un solide.</li>
+<li>Une mole de dioxygène \(\text O_2\) a une masse de \(32\) g, pas \(16\) g.</li>
+<li>Oublier de convertir les mL en L et les °C en K dans \(PV=nRT\).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Masses molaires</h3><p>Calculer \(M\) pour \(\text H_2\text{SO}_4\), \(\text{NaOH}\), \(\text C_6\text H_{12}\text O_6\), \(\text{Al}_2(\text{SO}_4)_3\), urée \(\text{CO(NH}_2)_2\).</p>
+<details><summary>Voir le corrigé</summary><p>\(98\) ; \(40\) ; \(180\) ; \(342\) ; \(60\) g/mol.</p></details>
+<h3>Exercice 2 · Masse vers moles</h3><p>Quelle quantité de matière y a-t-il dans \(9\) g d'eau ? \(5{,}85\) g de \(\text{NaCl}\) ? \(1\) kg de fer ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\mathbf{0{,}5}\) mol ; \(\mathbf{0{,}1}\) mol ; \(\dfrac{1000}{56}\approx\mathbf{17{,}9}\) mol.</p></details>
+<h3>Exercice 3 · Moles vers masse</h3><p>Calculer la masse de \(0{,}2\) mol de \(\text{CaCO}_3\) et de \(3\) mol de \(\text O_2\).</p>
+<details><summary>Voir le corrigé</summary><p>\(0{,}2\times100=\mathbf{20}\) g ; \(3\times32=\mathbf{96}\) g.</p></details>
+<h3>Exercice 4 · Gaz</h3><p>Calculer, dans les C.N.T.P., le volume de \(11\) g de \(\text{CO}_2\) et la masse de \(5{,}6\) L de diazote.</p>
+<details><summary>Voir le corrigé</summary><p>\(n=0{,}25\) mol, \(V=\mathbf{5{,}6}\) L.</p><p>\(n=0{,}25\) mol, \(m=0{,}25\times28=\mathbf7\) g.</p></details>
+<h3>Exercice 5 · Nombre de molécules</h3><p>Combien de molécules d'eau y a-t-il dans un verre de \(180\) mL ? Combien d'atomes en tout ?</p>
+<details><summary>Voir le corrigé</summary><p>\(180\) g, soit \(10\) mol : \(\mathbf{6{,}02\times10^{24}}\) molécules.</p><p>Trois atomes par molécule : \(\approx\mathbf{1{,}8\times10^{25}}\) atomes.</p></details>
+<h3>Exercice 6 · Engrais</h3><p>Un sac de \(50\) kg d'urée \(\text{CO(NH}_2)_2\) : quel est le pourcentage d'azote ? Quelle masse d'azote apporte-t-il au champ ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\%\text N=\dfrac{28}{60}\times100\approx\mathbf{46{,}7\,\%}\).</p><p>\(\approx\mathbf{23{,}3}\) kg.</p></details>
+<h3>Exercice 7 · Densité</h3><p>Calculer la densité par rapport à l'air de \(\text{NH}_3\), \(\text{Cl}_2\) et \(\text{CH}_4\). Lesquels montent dans l'air ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac{17}{29}\approx0{,}59\) ; \(\dfrac{71}{29}\approx2{,}45\) ; \(\dfrac{16}{29}\approx0{,}55\).</p><p>\(\mathbf{NH_3}\) et \(\mathbf{CH_4}\) montent.</p></details>
+<h3>Exercice 8 · Formule</h3><p>Un composé contient en masse \(40\,\%\) de C, \(6{,}7\,\%\) de H et \(53{,}3\,\%\) de O ; sa masse molaire est \(60\) g/mol. Trouver sa formule brute.</p>
+<details><summary>Voir le corrigé</summary><p>\(x=\dfrac{0{,}40\times60}{12}=2\) ; \(y=0{,}067\times60\approx4\) ; \(z=\dfrac{0{,}533\times60}{16}\approx2\).</p><p>\(\mathbf{C_2H_4O_2}\).</p></details>
+<h3>Exercice 9 · Gaz parfait</h3><p>Une bouteille de \(10\) L contient du dioxygène à \(27\) °C sous \(1{,}5\times10^7\) Pa. Calculer la quantité de matière et la masse.</p>
+<details><summary>Voir le corrigé</summary><p>\(n=\dfrac{1{,}5\times10^7\times10\times10^{-3}}{8{,}31\times300}\approx\mathbf{60}\) mol.</p><p>\(m\approx60\times32\approx\mathbf{1{,}9}\) kg.</p></details>
+</section>
+<div><a class="back" href="liaisons-chimiques.html">← Chimie · Liaisons chimiques</a> <a class="back" href="reactions-chimiques.html">Chimie · Réactions chimiques. Équation-bilan →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

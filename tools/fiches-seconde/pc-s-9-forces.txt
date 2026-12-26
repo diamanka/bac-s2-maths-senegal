@@ -1,0 +1,67 @@
+# Physique · Généralités sur les forces | 💪
+= À retenir
+- Une **force** est une action mécanique capable de **mettre en mouvement**, de **modifier un mouvement**, de **déformer** un corps ou de le maintenir **en équilibre**.
+- Une force se représente par un **vecteur** : point d'application, droite d'action (direction), sens, intensité.
+- L'intensité se mesure au **dynamomètre**, en **newtons** (N).
+- **Principe des interactions** : si A exerce sur B la force $\vec F_{A/B}$, B exerce sur A la force $\vec F_{B/A}=-\vec F_{A/B}$.
+- **Loi de Hooke** : la tension d'un ressort est proportionnelle à son allongement, $T=k\,\Delta\ell$.
+= Formules à connaître
+|Relation|Signification|Unités|
+|$\vec F_{A/B}=-\vec F_{B/A}$|actions réciproques|N|
+|$T=k(\ell-\ell_0)$|tension d'un ressort|$k$ en N/m, longueurs en m|
+|$F=\sqrt{F_1^2+F_2^2}$|résultante de deux forces perpendiculaires|N|
+|$F^2=F_1^2+F_2^2+2F_1F_2\cos\alpha$|forces faisant l'angle $\alpha$|N|
+|$p=\dfrac FS$|pression : force par unité de surface|Pa, N, m²|
+= Vocabulaire clé
+- **Force de contact** : tension d'un fil, réaction d'un support, frottement, poussée de l'eau, action du vent.
+- **Force à distance** : poids, force magnétique, force électrostatique.
+- **Force localisée** (appliquée en un point) ou **répartie** (sur une surface ou un volume).
+- **Système** : le corps que l'on étudie. **Force extérieure** : exercée par un corps hors du système ; **intérieure** : entre deux parties du système.
+- **Résultante** : force unique qui a le même effet que plusieurs forces.
+= 1. Reconnaître les forces
+arbre: Les forces qui agissent sur un corps | Le poids = à distance ; vertical, vers le bas | Réaction du support = de contact ; perpendiculaire au support s'il n'y a pas de frottement | Tension d'un fil = de contact ; le long du fil, vers le fil | Frottements = de contact ; opposés au glissement
+= 2. Représenter une force
+svg:<svg viewBox="0 0 420 220" role="img" aria-label="Forces sur une caisse tirée par une corde" font-family="system-ui,sans-serif" font-size="15"><path d="M20 160H400" stroke="currentColor" stroke-width="2.4"/><rect x="130" y="100" width="100" height="60" fill="#8d6e63" fill-opacity=".45" stroke="#8d6e63" stroke-width="2"/><g stroke-width="3.4" fill="none"><path d="M180 130V205" stroke="#1b5fc4"/><path d="M180 160V62" stroke="#1e8449"/><path d="M230 120L330 72" stroke="#c0392b"/><path d="M130 160H78" stroke="#d68910"/></g><path d="M173 197L180 211L187 197Z" fill="#1b5fc4"/><path d="M173 68L180 54L187 68Z" fill="#1e8449"/><path d="M324 67L342 66L331 80Z" fill="#c0392b"/><path d="M84 153L70 160L84 167Z" fill="#d68910"/><g font-weight="700"><text x="192" y="204" fill="#1b5fc4">P (poids)</text><text x="112" y="58" fill="#1e8449">R (sol)</text><text x="300" y="60" fill="#c0392b">T (corde)</text><text x="30" y="148" fill="#d68910">f</text></g></svg>
+cap:Une caisse tirée vers la droite : poids P, réaction R du sol, tension T de la corde, frottement f.
+|Caractéristique|Exemple : tension de $30$ N|
+|point d'application|point d'attache de la corde|
+|direction|celle de la corde|
+|sens|de la caisse vers la corde|
+|intensité|$30$ N ; à l'échelle $1$ cm pour $10$ N : flèche de $3$ cm|
+= 3. Actions réciproques
+Un nageur pousse l'eau vers l'arrière, l'eau pousse le nageur vers l'avant. Un livre appuie sur la table, la table le soutient. Les deux forces ont même droite d'action, même intensité, des sens contraires, mais elles s'exercent sur des **corps différents** : elles ne se compensent donc pas.
+= 4. Le ressort et la loi de Hooke
+repere: -1 7 -1 6 ; dte 0.75 0 b T ; pt 2 1.5 . ; pt 4 3 M ; seg 4 3 4 0 r ; seg 4 3 0 3 r
+cap:Tension T (en N) en fonction de l'allongement (en cm) : une droite passant par l'origine. Ici 3 N pour 4 cm.
+$k=\dfrac{T}{\Delta\ell}=\dfrac3{0{,}04}=75$ N/m. Plus $k$ est grand, plus le ressort est **raide**. Au-delà de la **limite d'élasticité**, le ressort reste déformé et la loi ne s'applique plus.
+= 5. Additionner et décomposer des forces
+**Additionner** : règle du parallélogramme. Deux forces perpendiculaires de $3$ N et $4$ N ont une résultante de $5$ N.
+**Décomposer** une force $\vec F$ qui fait l'angle $\alpha$ avec l'axe $x$ : $F_x=F\cos\alpha$ et $F_y=F\sin\alpha$.
+=ex Exemple résolu : étalonner un ressort
+Un ressort a une longueur à vide $\ell_0=12$ cm. Avec une force de $2$ N, il mesure $17$ cm. $k=\dfrac{2}{0{,}17-0{,}12}=40$ N/m. Quelle longueur pour $3$ N ? $\Delta\ell=\dfrac3{40}=0{,}075$ m, donc $\ell=19{,}5$ cm.
+=meth Méthode type
+1. Choisir le **système** et l'écrire.
+2. Faire le tour du système : à chaque contact, une force ; ajouter les forces à distance.
+3. Pour chaque force, compléter le tableau des quatre caractéristiques.
+4. Dessiner à une échelle indiquée.
+=piege Pièges à éviter
+- Utiliser la **longueur** $\ell$ du ressort au lieu de l'**allongement** $\ell-\ell_0$.
+- Ajouter les intensités de forces qui n'ont pas la même direction.
+- Croire que l'action et la réaction s'annulent : elles n'agissent pas sur le même corps.
+=exo Série d'exercices
+E [Classer] Forces de contact ou à distance ? a) vent sur une voile ; b) attraction de la Terre sur la Lune ; c) aimant sur un clou à $2$ cm ; d) main qui pousse une porte ; e) eau sur une pirogue.
+C Contact : a, d, e. À distance : b, c.
+E [Effets] Donner un exemple de force qui : met en mouvement ; arrête ; dévie ; déforme.
+C Le pied sur un ballon immobile ; les mains du gardien ; un coup de tête sur un ballon en vol ; les doigts sur la pâte à modeler.
+E [Bilan] Une lampe est suspendue au plafond par un fil. Faire le bilan des forces exercées sur la lampe et donner leurs caractéristiques.
+C **Poids** : centre de gravité, vertical, vers le bas. // **Tension du fil** : point d'attache, vertical, vers le haut. À l'équilibre, elles ont la même intensité.
+E [Interactions] Un élève de $600$ N est assis sur un banc. Quelles sont les deux forces d'interaction entre l'élève et le banc ?
+C L'élève exerce sur le banc une force de $\mathbf{600}$ N **vers le bas** ; le banc exerce sur l'élève $\mathbf{600}$ N **vers le haut**.
+E [Ressort] Un ressort de raideur $k=50$ N/m et de longueur à vide $20$ cm mesure $26$ cm. Calculer la tension. Quelle force lui donnerait $30$ cm ?
+C $T=50\times0{,}06=\mathbf3$ N. // $50\times0{,}10=\mathbf5$ N.
+E [Mesures] $T$ (N) : 0 ; 1 ; 2 ; 3 ; 4 et $\ell$ (cm) : 15 ; 17 ; 19 ; 21 ; 23. Donner $\ell_0$, $k$, puis la force pour $\ell=20$ cm.
+C $\ell_0=\mathbf{15}$ cm ; $k=\dfrac1{0{,}02}=\mathbf{50}$ N/m. // $50\times0{,}05=\mathbf{2{,}5}$ N.
+E [Résultante] Deux ânes tirent une charrette avec des forces de $300$ N et $400$ N faisant un angle droit. Calculer la résultante. Même question si elles ont même sens, puis si l'angle est $60°$.
+C $\sqrt{300^2+400^2}=\mathbf{500}$ N. // $\mathbf{700}$ N. // $\sqrt{90\,000+160\,000+2\times300\times400\times0{,}5}=\sqrt{370\,000}\approx\mathbf{608}$ N.
+E [Décomposer] Une corde inclinée de $30°$ au-dessus de l'horizontale tire une caisse avec $200$ N. Calculer la composante horizontale (qui fait avancer) et la composante verticale.
+C $200\cos30°\approx\mathbf{173}$ N ; $200\sin30°=\mathbf{100}$ N.

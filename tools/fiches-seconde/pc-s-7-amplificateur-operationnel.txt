@@ -1,0 +1,62 @@
+# Physique · Amplificateur opérationnel : amplification d’une tension | 🎚️
+= À retenir
+- L'**amplificateur opérationnel** (A.O.) est un circuit intégré qui, monté avec des résistors, peut **amplifier une tension**.
+- Il a deux entrées : **inverseuse** $E^-$ et **non inverseuse** $E^+$, et une sortie $S$. Il doit être **alimenté** par une tension symétrique ($+15$ V ; $-15$ V).
+- A.O. **idéal en régime linéaire** : courants d'entrée **nuls** ($i^+=i^-=0$) et tension d'entrée nulle ($V_{E^+}=V_{E^-}$).
+- Le régime est linéaire s'il existe une liaison (souvent un résistor) entre la sortie et l'entrée **inverseuse**.
+- La tension de sortie ne peut pas dépasser la tension de **saturation** (environ $\pm13$ à $15$ V).
+= Formules à connaître
+|Montage|Tension de sortie|Gain $G=\dfrac{U_S}{U_E}$|
+|Suiveur|$U_S=U_E$|$1$|
+|Amplificateur **inverseur**|$U_S=-\dfrac{R_2}{R_1}U_E$|$-\dfrac{R_2}{R_1}$|
+|Amplificateur **non inverseur**|$U_S=\left(1+\dfrac{R_2}{R_1}\right)U_E$|$1+\dfrac{R_2}{R_1}$|
+|Régime linéaire|$-U_{sat}\leq U_S\leq+U_{sat}$| |
+= Vocabulaire clé
+- **Amplifier** : obtenir une tension de sortie plus grande que la tension d'entrée. L'énergie vient de l'**alimentation**, pas du signal d'entrée.
+- **Gain** (amplification) : rapport $\dfrac{U_S}{U_E}$, sans unité.
+- **Saturation** : la sortie reste bloquée à sa valeur maximale.
+- **Caractéristique de transfert** : courbe $U_S=f(U_E)$.
+= 1. À quoi sert un amplificateur ?
+Un microphone délivre quelques millivolts, un haut-parleur a besoin de plusieurs volts. Entre les deux, il faut un amplificateur. On en trouve dans les radios, les téléphones, les appareils auditifs, les capteurs de température.
+chaine: Une chaîne d'amplification | Capteur (microphone) : tension très faible | Amplificateur alimenté par une pile ou le secteur | Récepteur (haut-parleur) : tension élevée
+= 2. Le montage inverseur
+svg:<svg viewBox="0 0 420 250" role="img" aria-label="Montage amplificateur inverseur" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.3"><path d="M20 110H70M130 110H210M170 110V40H225M285 40H350V135H310"/><rect x="70" y="97" width="60" height="26"/><rect x="225" y="27" width="60" height="26"/><path d="M210 80V190L310 135Z"/><path d="M210 162H170V215M150 215H190M156 222H184M162 229H178M350 135H400"/></g><g fill="currentColor"><circle cx="170" cy="110" r="4"/><circle cx="350" cy="135" r="4"/><text x="90" y="115">R₁</text><text x="245" y="45">R₂</text><text x="217" y="116">−</text><text x="217" y="168">+</text><text x="14" y="98">E</text><text x="392" y="125">S</text><text x="160" y="100">A</text></g><text x="20" y="140" fill="#1b5fc4" font-weight="700">U E</text><text x="372" y="160" fill="#c0392b" font-weight="700">U S</text></svg>
+cap:Montage inverseur : la sortie est reliée à l'entrée « − » par R₂ ; l'entrée « + » est à la masse.
+**Démonstration.** $V_{E^+}=0$ (masse) donc $V_A=V_{E^-}=0$. Le courant $I$ qui traverse $R_1$ traverse aussi $R_2$, car $i^-=0$ (loi des nœuds en $A$).
+$U_E=R_1I$ et $U_S=-R_2I$, d'où $\dfrac{U_S}{U_E}=-\dfrac{R_2}{R_1}$.
+Le signe $-$ veut dire que la sortie est positive quand l'entrée est négative, et inversement.
+= 3. La caractéristique de transfert
+repere: -4 4 -4 4 ; brise r -4 3 -1.5 3 1.5 -3 4 -3 ; pt -1.5 3 A ; pt 1.5 -3 B
+cap:Montage inverseur de gain −2 (1 carreau = 5 V sur l'axe vertical, 5 V sur l'axe horizontal) : entre A et B, régime linéaire ; au-delà, saturation.
+Tant que $\lvert G\,U_E\rvert<U_{sat}$, la sortie suit l'entrée. Au-delà, elle reste constante : le signal est **écrêté** (le son est déformé).
+= 4. Le montage non inverseur et le suiveur
+Dans le montage **non inverseur**, le signal est appliqué sur l'entrée $E^+$. Le gain est toujours positif et supérieur à 1.
+Le **suiveur** ($S$ reliée directement à $E^-$) ne change pas la tension, mais ne demande **aucun courant** à la source : il permet de mesurer sans perturber.
+=ex Exemple résolu : amplifier un signal
+$R_1=1$ kΩ, $R_2=10$ kΩ, $U_{sat}=14$ V, montage inverseur. $G=-10$. Pour $U_E=0{,}5$ V : $U_S=-5$ V. Pour $U_E=2$ V, le calcul donne $-20$ V : impossible, $U_S=-14$ V (saturation). Le régime est linéaire pour $\lvert U_E\rvert<1{,}4$ V.
+=meth Méthode type
+1. Reconnaître le montage : sur quelle entrée le signal arrive-t-il ?
+2. Écrire les deux hypothèses : $i^+=i^-=0$ et $V_{E^+}=V_{E^-}$.
+3. Appliquer la loi d'Ohm dans chaque résistor et la loi des nœuds.
+4. **Comparer** le résultat à $U_{sat}$ avant de conclure.
+=piege Pièges à éviter
+- Oublier que l'A.O. doit être alimenté.
+- Donner une tension de sortie supérieure à $U_{sat}$.
+- Inverser $R_1$ et $R_2$ : $R_2$ est celle qui relie la **sortie** à l'entrée.
+=exo Série d'exercices
+E [Questions de cours] a) Citer les deux propriétés de l'A.O. idéal en régime linéaire. b) D'où vient l'énergie du signal amplifié ? c) Que veut dire « saturé » ?
+C a) Courants d'entrée nuls ; tension nulle entre les deux entrées. // b) De l'**alimentation**. // c) La sortie est bloquée à $+U_{sat}$ ou $-U_{sat}$.
+E [Gain] Montage inverseur : $R_1=2{,}2$ kΩ, $R_2=33$ kΩ. Calculer le gain, puis $U_S$ pour $U_E=0{,}2$ V.
+C $G=-\dfrac{33}{2{,}2}=\mathbf{-15}$. // $U_S=\mathbf{-3}$ V.
+E [Choisir] On veut un gain de $-50$ avec $R_1=1$ kΩ. Quelle valeur donner à $R_2$ ? Quel est le plus grand $U_E$ amplifié sans saturation si $U_{sat}=13$ V ?
+C $R_2=\mathbf{50}$ kΩ. // $U_E=\dfrac{13}{50}=\mathbf{0{,}26}$ V.
+E [Saturation] Avec $G=-8$ et $U_{sat}=15$ V, donner $U_S$ pour $U_E=1$ V, $-1{,}5$ V, $3$ V et $-4$ V.
+C $\mathbf{-8}$ V ; $\mathbf{+12}$ V ; $-24$ impossible donc $\mathbf{-15}$ V ; $+32$ impossible donc $\mathbf{+15}$ V.
+E [Non inverseur] $R_1=1$ kΩ, $R_2=9$ kΩ. Calculer le gain et $U_S$ pour $U_E=0{,}6$ V.
+C $G=1+9=\mathbf{10}$. // $U_S=\mathbf6$ V.
+E [Courants] Dans un montage inverseur, $R_1=5$ kΩ, $R_2=20$ kΩ, $U_E=2$ V. Calculer le courant dans $R_1$, dans $R_2$, puis $U_S$.
+C $I=\dfrac2{5000}=\mathbf{0{,}4}$ mA dans les deux résistors. // $U_S=-20\,000\times0{,}0004=\mathbf{-8}$ V.
+E [Mesures] On relève $U_E$ (V) : $-3$ ; $-2$ ; $-1$ ; $0$ ; $1$ ; $2$ ; $3$ et $U_S$ (V) : $14$ ; $12$ ; $6$ ; $0$ ; $-6$ ; $-12$ ; $-14$. Quel est le montage ? Son gain ? La tension de saturation ?
+C La sortie change de signe : **inverseur**. $G=\dfrac{-6}1=\mathbf{-6}$. // $U_{sat}=\mathbf{14}$ V.
+E [Suiveur] Un capteur de tension $0{,}8$ V ne supporte pas de débiter du courant. Pourquoi intercaler un montage suiveur avant le voltmètre ?
+C Le suiveur ne prélève **aucun courant** (courant d'entrée nul) et donne en sortie la **même tension**, $0{,}8$ V : la mesure n'est pas faussée.

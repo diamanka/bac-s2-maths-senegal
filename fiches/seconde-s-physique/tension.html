@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Tension électrique – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📶</div><h1>Physique · Tension électrique</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 4 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>La <b>tension</b> \(U_{AB}\) entre deux points est la <b>différence de potentiel</b> : \(U_{AB}=V_A-V_B\).</li>
+<li>Unité : le <b>volt</b> (V). Elle se mesure avec un <b>voltmètre</b> branché <b>en dérivation</b>.</li>
+<li>\(U_{BA}=-U_{AB}\) : la tension est une grandeur <b>algébrique</b>, représentée par une flèche.</li>
+<li><b>En dérivation</b>, la tension est <b>la même</b> aux bornes de chaque branche.</li>
+<li><b>En série</b>, les tensions <b>s'ajoutent</b> (loi d'additivité, ou loi des mailles).</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Relation</th><th>Quand ?</th></tr>
+<tr><td>\(U_{AB}=V_A-V_B\)</td><td>définition</td></tr>
+<tr><td>\(U_{AC}=U_{AB}+U_{BC}\)</td><td>additivité</td></tr>
+<tr><td>Somme algébrique des tensions d'une maille \(=0\)</td><td>loi des mailles</td></tr>
+<tr><td>\(U_m\) : valeur maximale ; \(T\) : période (s)</td><td>tension périodique</td></tr>
+<tr><td>\(f=\dfrac1T\)</td><td>fréquence en hertz (Hz)</td></tr>
+<tr><td>\(U_{eff}=\dfrac{U_m}{\sqrt2}\)</td><td>tension <b>sinusoïdale</b> : valeur lue au voltmètre</td></tr>
+<tr><td>\(U=\) sensibilité verticale \(\times\) nombre de divisions</td><td>oscilloscope</td></tr>
+<tr><td>\(T=\) base de temps \(\times\) nombre de divisions</td><td>oscilloscope</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Potentiel</b> \(V\) : « niveau électrique » d'un point ; seules les différences se mesurent. La <b>masse</b> est le point choisi comme \(V=0\).</li>
+<li><b>Maille</b> : chemin fermé dans un circuit.</li>
+<li><b>Tension continue</b> : constante. <b>Tension alternative</b> : prend des valeurs positives puis négatives.</li>
+<li><b>Oscilloscope</b> : appareil qui dessine la tension en fonction du temps.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Une image : la hauteur d'eau</h2>
+<p>L'eau coule du point haut vers le point bas ; le courant va, hors du générateur, du potentiel le plus élevé vers le plus bas. La tension est la « différence de hauteur ». Il peut y avoir une tension <b>sans courant</b> : aux bornes d'une pile non branchée ou d'un interrupteur ouvert.</p>
+<div class="tbl"><table>
+<tr><th>Source</th><th>Tension</th></tr>
+<tr><td>pile ronde</td><td>\(1{,}5\) V</td></tr>
+<tr><td>téléphone (chargeur USB)</td><td>\(5\) V</td></tr>
+<tr><td>batterie de voiture</td><td>\(12\) V</td></tr>
+<tr><td>secteur au Sénégal</td><td>\(230\) V</td></tr>
+<tr><td>lignes à haute tension</td><td>\(90\) à \(225\) kV</td></tr>
+</table></div>
+<p>Une tension supérieure à environ \(50\) V en alternatif est <b>dangereuse</b> (moins encore en milieu humide).</p>
+</section>
+<section class="box"><h2>2. Mesurer une tension</h2>
+<div class="fig"><svg viewBox="0 0 420 220" role="img" aria-label="Voltmètre en dérivation aux bornes d'une lampe" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M200 34H60V120H190M230 120H360V34H214M200 16V52M214 25V43M130 120V186H188M232 186H290V120"/><circle cx="210" cy="120" r="20"/><path d="M196 106L224 134M224 106L196 134"/><circle cx="210" cy="186" r="22"/></g><g fill="currentColor"><circle cx="130" cy="120" r="4"/><circle cx="290" cy="120" r="4"/><text x="203" y="192" font-size="18" font-weight="700">V</text><text x="122" y="110">A</text><text x="286" y="110">B</text></g><path d="M282 82H140M150 76L138 82L150 88" stroke="#c0392b" stroke-width="2.6" fill="none"/><text x="194" y="74" fill="#c0392b" font-weight="700">U AB</text></svg>
+<p class="cap">Le voltmètre est en dérivation ; la flèche de la tension U_AB pointe vers A.</p></div>
+<p>Mêmes règles que pour l'ampèremètre : calibre le plus grand d'abord, borne + du côté du potentiel le plus élevé, lecture \(\times\dfrac{\text{calibre}}{\text{divisions}}\).</p>
+</section>
+<section class="box"><h2>3. Les lois des tensions</h2>
+<ul>
+<li><b>Série</b> : \(U_{pile}=U_{L_1}+U_{L_2}\). Avec \(U_{pile}=9\) V et \(U_{L_1}=5{,}5\) V, \(U_{L_2}=3{,}5\) V.</li>
+<li><b>Dérivation</b> : \(U_{pile}=U_{L_1}=U_{L_2}\).</li>
+<li><b>Loi des mailles</b> : on choisit un sens de parcours ; une flèche tension rencontrée par sa pointe compte \(+\), par son talon \(-\) (ou l'inverse, mais toujours la même règle).</li>
+<li>Aux bornes d'un <b>fil</b> ou d'un interrupteur fermé : \(U=0\). Aux bornes d'un interrupteur <b>ouvert</b> : toute la tension du générateur.</li>
+</ul>
+</section>
+<section class="box"><h2>4. Les tensions variables</h2>
+<div class="fig"><svg viewBox="0 0 420 210" role="img" aria-label="Tension sinusoïdale sur l'écran d'un oscilloscope" font-family="system-ui,sans-serif" font-size="13"><rect x="10" y="10" width="400" height="160" fill="#0f2d1c"/><path d="M50 10V170M90 10V170M130 10V170M170 10V170M210 10V170M250 10V170M290 10V170M330 10V170M370 10V170M10 50H410M10 90H410M10 130H410" stroke="#7fd6a2" stroke-opacity=".35"/><path d="M10 90Q50 -30 90 90T170 90T250 90T330 90T410 90" fill="none" stroke="#fdef42" stroke-width="3"/><path d="M90 158H250M100 153L90 158L100 163M240 153L250 158L240 163" stroke="#fff" fill="none"/><text x="150" y="152" fill="#fff">T = 4 divisions</text><path d="M50 90V30M45 40L50 30L55 40" stroke="#fff" fill="none"/><text x="56" y="28" fill="#fff">Um = 1,5 division</text><text x="10" y="194" fill="currentColor">5 V par division ; 5 ms par division</text></svg>
+<p class="cap">Écran d'oscilloscope : Um = 1,5 × 5 = 7,5 V ; T = 4 × 5 = 20 ms ; f = 50 Hz.</p></div>
+<p>\(U_{eff}=\dfrac{7{,}5}{\sqrt2}\approx5{,}3\) V. Pour le secteur : \(U_{eff}=230\) V, donc \(U_m=230\sqrt2\approx325\) V et \(f=50\) Hz.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : les potentiels d'un circuit</h2>
+<p>Une pile de \(9\) V a sa borne − à la masse. En série : lampe entre \(P\) et \(M\) (\(U_{PM}=6\) V), résistor entre \(M\) et \(N\). \(V_N=0\), \(V_P=9\) V, \(V_M=V_P-U_{PM}=3\) V, et \(U_{MN}=V_M-V_N=3\) V. Contrôle : \(6+3=9\).</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Flécher chaque tension : \(U_{AB}\) a sa pointe en \(A\).</li>
+<li>Écrire la loi des mailles, puis remplacer par les valeurs avec leur signe.</li>
+<li>Oscilloscope : compter les divisions, multiplier par la sensibilité, puis calculer \(f\).</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Confondre \(U_{AB}\) et \(U_{BA}\).</li>
+<li>Brancher un voltmètre en série : le courant devient presque nul, le circuit ne fonctionne plus.</li>
+<li>Oublier de convertir les millisecondes en secondes pour calculer \(f\).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Potentiels</h3><p>\(V_A=12\) V, \(V_B=5\) V, \(V_C=-3\) V. Calculer \(U_{AB}\), \(U_{BC}\), \(U_{CA}\) et vérifier la loi des mailles.</p>
+<details><summary>Voir le corrigé</summary><p>\(U_{AB}=7\) V ; \(U_{BC}=8\) V ; \(U_{CA}=-15\) V.</p><p>\(7+8-15=\mathbf0\).</p></details>
+<h3>Exercice 2 · Série</h3><p>Trois lampes identiques sont en série avec un générateur de \(12\) V. Quelle est la tension aux bornes de chacune ? L'une est court-circuitée : que deviennent les tensions ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac{12}3=\mathbf4\) V.</p><p>Lampe court-circuitée : \(0\) V ; les deux autres : \(\mathbf6\) V chacune.</p></details>
+<h3>Exercice 3 · Dérivation</h3><p>Dans une maison, un ventilateur et un téléviseur sont branchés sur deux prises. Quelle tension reçoivent-ils ? Pourquoi ce montage ?</p>
+<details><summary>Voir le corrigé</summary><p>\(230\) V chacun (dérivation).</p><p>Chaque appareil reçoit sa tension normale et fonctionne <b>indépendamment</b> des autres.</p></details>
+<h3>Exercice 4 · Lecture</h3><p>Un voltmètre a les calibres \(3\) V, \(10\) V, \(30\) V et \(100\) divisions. On mesure environ \(7\) V. Quel calibre choisir ? L'aiguille indique \(72\) : quelle est la tension ?</p>
+<details><summary>Voir le corrigé</summary><p>Calibre <b>10 V</b>.</p><p>\(U=\dfrac{72\times10}{100}=\mathbf{7{,}2}\) V.</p></details>
+<h3>Exercice 5 · Maille</h3><p>Dans une maille \(ABCDA\), \(U_{AB}=4\) V, \(U_{BC}=-2\) V, \(U_{CD}=5\) V. Calculer \(U_{DA}\), puis \(U_{AC}\).</p>
+<details><summary>Voir le corrigé</summary><p>\(U_{AB}+U_{BC}+U_{CD}+U_{DA}=0\) : \(U_{DA}=\mathbf{-7}\) V.</p><p>\(U_{AC}=4-2=\mathbf2\) V.</p></details>
+<h3>Exercice 6 · Oscilloscope</h3><p>Sensibilité \(2\) V/div, base de temps \(1\) ms/div. Le signal sinusoïdal a une hauteur totale (crête à crête) de \(6\) divisions et une période de \(5\) divisions. Calculer \(U_m\), \(U_{eff}\), \(T\) et \(f\).</p>
+<details><summary>Voir le corrigé</summary><p>\(U_m=3\times2=\mathbf6\) V ; \(U_{eff}=\dfrac6{\sqrt2}\approx\mathbf{4{,}2}\) V.</p><p>\(T=\mathbf5\) ms ; \(f=\dfrac1{0{,}005}=\mathbf{200}\) Hz.</p></details>
+<h3>Exercice 7 · Interrupteur</h3><p>Un circuit série comprend une pile de \(4{,}5\) V, une lampe et un interrupteur ouvert. Quelle tension lit-on aux bornes de la lampe ? De l'interrupteur ? Et quand il est fermé (fils parfaits) ?</p>
+<details><summary>Voir le corrigé</summary><p>Ouvert : lampe \(0\) V (pas de courant), interrupteur \(\mathbf{4{,}5}\) V.</p><p>Fermé : lampe \(\mathbf{4{,}5}\) V environ, interrupteur \(0\) V.</p></details>
+<h3>Exercice 8 · Circuit mixte</h3><p>Un générateur de \(15\) V alimente un résistor \(R\) en série avec deux lampes identiques en dérivation. La tension de \(R\) est \(9\) V. Quelle est la tension de chaque lampe ? Si le courant dans \(R\) est \(0{,}6\) A, quelle est l'intensité dans chaque lampe ?</p>
+<details><summary>Voir le corrigé</summary><p>\(15-9=\mathbf6\) V pour chacune.</p><p>Loi des nœuds : \(\mathbf{0{,}3}\) A chacune.</p></details>
+</section>
+<div><a class="back" href="intensite.html">← Physique · Intensité du courant électrique</a> <a class="back" href="dipoles-passifs.html">Physique · Dipôles passifs →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

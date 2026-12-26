@@ -1,0 +1,59 @@
+# Physique · Équilibre d’un solide soumis à des forces non parallèles | 🪢
+= À retenir
+- Un solide en **équilibre** est immobile dans le référentiel terrestre.
+- **Deux forces** : le solide est en équilibre si elles ont **même droite d'action**, **même intensité** et des **sens contraires** ($\vec F_1+\vec F_2=\vec0$).
+- **Trois forces non parallèles** : leurs droites d'action sont **coplanaires et concourantes**, et leur somme vectorielle est nulle : $\vec F_1+\vec F_2+\vec F_3=\vec0$.
+- Le **dynamique** (dessin bout à bout) de trois forces à l'équilibre est un **triangle fermé**.
+- La réaction $\vec R$ d'un support est **perpendiculaire** au support s'il n'y a pas de frottement, **inclinée** s'il y en a.
+= Formules à connaître
+|Situation|Résultat|
+|Condition vectorielle|$\sum\vec F=\vec0$|
+|Projection sur deux axes|$\sum F_x=0$ et $\sum F_y=0$|
+|Plan incliné sans frottement, fil parallèle au plan|$T=P\sin\alpha$ et $R=P\cos\alpha$|
+|Plan incliné avec frottement seul|$f=P\sin\alpha$ et $R_n=P\cos\alpha$|
+|Objet suspendu à deux fils symétriques, angle $\alpha$ avec la verticale|$T=\dfrac{P}{2\cos\alpha}$|
+= Vocabulaire clé
+- **Droites concourantes** : elles passent par un même point. **Coplanaires** : dans un même plan.
+- **Composante normale** $\vec R_n$ (perpendiculaire au support) et **composante tangentielle** $\vec f$ (frottement).
+- **Plan incliné** d'angle $\alpha$ : plan qui fait l'angle $\alpha$ avec l'horizontale.
+= 1. Équilibre sous l'action de deux forces
+Un cadre pendu à un fil : son poids $\vec P$ et la tension $\vec T$ sont opposés, donc le fil est **vertical** et passe par le centre de gravité. Un livre sur une table : $\vec R=-\vec P$.
+= 2. Équilibre sous l'action de trois forces
+svg:<svg viewBox="0 0 420 240" role="img" aria-label="Objet suspendu à deux fils et triangle des forces" font-family="system-ui,sans-serif" font-size="14"><path d="M20 20H230" stroke="currentColor" stroke-width="4"/><path d="M30 20L130 120L220 20" stroke="currentColor" stroke-width="1.6" fill="none"/><g stroke-width="3.6"><path d="M130 120V196" stroke="#1b5fc4"/><path d="M130 120L88 78" stroke="#c0392b"/><path d="M130 120L164 82" stroke="#1e8449"/></g><path d="M123 190L130 204L137 190Z" fill="#1b5fc4"/><path d="M96 78L80 70L88 86Z" fill="#c0392b"/><path d="M156 82L172 73L166 91Z" fill="#1e8449"/><circle cx="130" cy="120" r="5" fill="currentColor"/><g font-weight="700"><text x="140" y="196" fill="#1b5fc4">P</text><text x="66" y="102" fill="#c0392b">T₁</text><text x="172" y="102" fill="#1e8449">T₂</text></g><g stroke-width="3.6" fill="none"><path d="M330 40V200" stroke="#1b5fc4"/><path d="M330 200L245 115" stroke="#c0392b"/><path d="M245 115L330 40" stroke="#1e8449"/></g><g font-weight="700"><text x="338" y="124" fill="#1b5fc4">P</text><text x="262" y="180" fill="#c0392b">T₁</text><text x="262" y="78" fill="#1e8449">T₂</text></g><g fill="currentColor"><text x="60" y="228">les 3 forces sur la figure</text><text x="258" y="228">triangle fermé</text></g></svg>
+cap:À gauche, les droites d'action se coupent au même point ; à droite, les trois vecteurs mis bout à bout forment un triangle fermé.
+= 3. Deux méthodes de résolution
+**Méthode graphique** : tracer la force connue à l'échelle, puis, à ses deux extrémités, les directions des deux autres ; le triangle se ferme, on mesure les côtés.
+**Méthode des projections** : choisir un repère adapté, écrire $\sum F_x=0$ et $\sum F_y=0$.
+= 4. Le plan incliné
+svg:<svg viewBox="0 0 420 240" role="img" aria-label="Solide retenu par un fil sur un plan incliné" font-family="system-ui,sans-serif" font-size="14"><path d="M30 210H390L390 30Z" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-width="2"/><g transform="rotate(-26.6 220 115)"><rect x="185" y="67" width="70" height="46" fill="#8d6e63" fill-opacity=".5" stroke="#8d6e63" stroke-width="2"/><path d="M255 90H345" stroke="currentColor" stroke-width="1.6"/><path d="M220 90V22" stroke="#1e8449" stroke-width="3.6"/><path d="M213 28L220 14L227 28Z" fill="#1e8449"/><path d="M255 90H292" stroke="#c0392b" stroke-width="4"/><path d="M286 83L300 90L286 97Z" fill="#c0392b"/></g><path d="M209 93V180" stroke="#1b5fc4" stroke-width="3.6"/><path d="M202 174L209 188L216 174Z" fill="#1b5fc4"/><path d="M90 210A60 60 0 0 0 83 183" fill="none" stroke="#7d3c98" stroke-width="2.6"/><g font-weight="700"><text x="98" y="200" fill="#7d3c98">α</text><text x="218" y="186" fill="#1b5fc4">P</text><text x="160" y="32" fill="#1e8449">R</text><text x="288" y="52" fill="#c0392b">T</text></g></svg>
+cap:Le solide est retenu par un fil parallèle au plan : trois forces, P, R et T.
+On prend un axe $x$ parallèle au plan et un axe $y$ perpendiculaire. Projections : $T-P\sin\alpha=0$ et $R-P\cos\alpha=0$.
+Sans le fil et sans frottement, le solide **glisse** : les deux forces restantes ne peuvent pas être opposées. Avec frottement, il reste en équilibre si la réaction inclinée $\vec R$ équilibre le poids ($R=P$).
+=ex Exemple résolu : une lampe et deux fils
+Une lampe de poids $40$ N est suspendue par deux fils faisant chacun $60°$ avec la verticale. Par symétrie $T_1=T_2=T$. Sur l'axe vertical : $2T\cos60°-40=0$, donc $T=40$ N. Avec des fils à $30°$ : $T=\dfrac{40}{2\times0{,}866}\approx23$ N. **Plus les fils sont écartés, plus ils sont tendus.**
+=meth Méthode type
+1. **Système**, puis **bilan** des forces extérieures.
+2. **Condition d'équilibre** : $\sum\vec F=\vec0$.
+3. Choisir les axes (parallèle et perpendiculaire au plan incliné), projeter.
+4. Résoudre et vérifier l'ordre de grandeur.
+=piege Pièges à éviter
+- Intervertir sinus et cosinus : pour un plan presque horizontal, $\alpha\approx0$ et $T$ doit être presque nulle, donc c'est bien $P\sin\alpha$.
+- Écrire $R=P$ sur un plan incliné sans frottement.
+- Additionner les intensités au lieu des vecteurs.
+=exo Série d'exercices
+E [Deux forces] Un seau de $8$ kg est suspendu à une corde immobile. Donner les caractéristiques de la tension de la corde ($g=9{,}8$ N/kg).
+C Verticale, vers le haut, point d'attache, $T=P=8\times9{,}8=\mathbf{78{,}4}$ N.
+E [Plan incliné] Une caisse de $100$ N est retenue par un fil parallèle à un plan incliné de $30°$ sans frottement. Calculer $T$ et $R$.
+C $T=100\sin30°=\mathbf{50}$ N. // $R=100\cos30°\approx\mathbf{86{,}6}$ N.
+E [Frottement] La même caisse tient sans fil sur un plan rugueux incliné de $20°$. Calculer la force de frottement et la composante normale. Quelle est l'intensité de la réaction totale ?
+C $f=100\sin20°\approx\mathbf{34{,}2}$ N ; $R_n\approx\mathbf{94}$ N. // $R=\sqrt{34{,}2^2+94^2}=\mathbf{100}$ N $=P$.
+E [Pendule écarté] Une boule de $5$ N, accrochée à un fil, est écartée par une force horizontale $\vec F$ ; le fil fait $30°$ avec la verticale. Calculer $F$ et $T$.
+C Verticale : $T\cos30°=5$, $T\approx\mathbf{5{,}8}$ N. // Horizontale : $F=T\sin30°\approx\mathbf{2{,}9}$ N.
+E [Trois forces ?] Trois forces de $3$ N, $4$ N et $8$ N peuvent-elles maintenir un solide en équilibre ? Et $6$ N, $8$ N, $10$ N ?
+C $3+4<8$ : le triangle ne peut pas se fermer, **non**. // **Oui** ; comme $6^2+8^2=10^2$, les deux premières doivent être perpendiculaires.
+E [Ressort sur plan incliné] Un solide de $2$ kg est retenu sur un plan incliné de $30°$ sans frottement par un ressort de raideur $k=100$ N/m parallèle au plan. Calculer l'allongement ($g=10$ N/kg).
+C $T=20\sin30°=10$ N ; $\Delta\ell=\dfrac{10}{100}=0{,}1$ m $=\mathbf{10}$ cm.
+E [Bille contre un mur] Une sphère de $20$ N est accrochée à un mur vertical lisse par un fil faisant $30°$ avec le mur. Calculer la tension du fil et la réaction du mur.
+C Verticale : $T\cos30°=20$, $T\approx\mathbf{23{,}1}$ N. // Horizontale : $R=T\sin30°\approx\mathbf{11{,}5}$ N, perpendiculaire au mur.
+E [Corde à linge] Un drap mouillé de $30$ N est accroché au milieu d'une corde. Chaque moitié fait $5°$ avec l'horizontale. Calculer la tension. Pourquoi ne faut-il pas trop tendre une corde à linge ?
+C $2T\sin5°=30$, $T=\dfrac{15}{0{,}0872}\approx\mathbf{172}$ N, près de six fois le poids. // Plus la corde est horizontale, plus la tension devient **énorme** : elle peut casser.

@@ -1,0 +1,68 @@
+# Physique · Dipôles passifs | 🎛️
+= À retenir
+- Un **dipôle** est un appareil à **deux bornes**. Il est **passif** si la tension entre ses bornes est nulle quand aucun courant ne le traverse.
+- La **caractéristique** est la courbe $U=f(I)$ (ou $I=f(U)$). Celle d'un dipôle passif **passe par l'origine**.
+- **Loi d'Ohm** pour un conducteur ohmique : $U_{AB}=R\times I$, avec $I$ dirigé de $A$ vers $B$.
+- Résistances **en série** : elles s'ajoutent. **En dérivation** : ce sont leurs inverses qui s'ajoutent.
+- Une **diode** ne conduit que dans le **sens passant** et au-delà d'une tension de seuil.
+= Formules à connaître
+|Relation|Signification|
+|$U=RI$|loi d'Ohm ; $R$ en ohms (Ω)|
+|$G=\dfrac1R$ ; $I=GU$|conductance, en siemens (S)|
+|$R_{eq}=R_1+R_2+\cdots$|association en série|
+|$\dfrac1{R_{eq}}=\dfrac1{R_1}+\dfrac1{R_2}$, soit $R_{eq}=\dfrac{R_1R_2}{R_1+R_2}$|deux résistances en dérivation|
+|$R=\rho\dfrac{L}{S}$|fil de longueur $L$ (m), section $S$ (m²), résistivité $\rho$ (Ω·m)|
+= Vocabulaire clé
+- **Conducteur ohmique (résistor)** : dipôle dont la tension est proportionnelle à l'intensité.
+- **Dipôle linéaire** : caractéristique droite. **Symétrique** : comportement identique quand on inverse le courant.
+- **Résistivité** : aptitude d'un matériau à s'opposer au courant (cuivre $1{,}7\times10^{-8}$ Ω·m, faible ; nichrome, environ 60 fois plus).
+- **Rhéostat, potentiomètre** : résistances réglables.
+= 1. Tracer une caractéristique
+On fait varier la tension avec un générateur réglable ; l'**ampèremètre** est en série, le **voltmètre** en dérivation sur le dipôle.
+repere: -4 4 -3 3 ; dte 0.6 0 b R ; crb r L 0.09*x**3+0.1*x ; seg 2 0 2 1.2 v
+cap:Tension en fonction de l'intensité. Bleu : conducteur ohmique (droite). Rouge : lampe (courbe, car elle s'échauffe).
+|Dipôle|Linéaire ?|Symétrique ?|
+|conducteur ohmique|oui|oui|
+|lampe à filament|non|oui|
+|diode|non|**non**|
+|varistance (VDR)|non|oui|
+= 2. La loi d'Ohm
+$R$ est la **pente** de la droite $U=f(I)$. Exemple : si $U=6$ V pour $I=0{,}12$ A, $R=\dfrac6{0{,}12}=50$ Ω.
+**Code des couleurs** (chiffres) : noir 0, marron 1, rouge 2, orange 3, jaune 4, vert 5, bleu 6, violet 7, gris 8, blanc 9. Les deux premiers anneaux donnent les chiffres, le troisième le nombre de zéros, le quatrième la précision (or $5\,\%$, argent $10\,\%$).
+Exemple : jaune, violet, rouge, or : $47\times10^2=4\,700$ Ω à $5\,\%$ près.
+= 3. Associer des conducteurs ohmiques
+svg:<svg viewBox="0 0 420 200" role="img" aria-label="Résistances en série et en dérivation" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10 50H50M130 50H170M250 50H290"/><rect x="50" y="36" width="80" height="28"/><rect x="170" y="36" width="80" height="28"/><path d="M10 145H50V115H100M180 115H230V145H290M50 145V175H100M180 175H230V145"/><rect x="100" y="101" width="80" height="28"/><rect x="100" y="161" width="80" height="28"/></g><g fill="currentColor" text-anchor="middle"><text x="90" y="55">R₁</text><text x="210" y="55">R₂</text><text x="140" y="120">R₁</text><text x="140" y="180">R₂</text></g><g font-weight="700"><text x="300" y="46" fill="#c0392b">série :</text><text x="300" y="66" fill="#c0392b">R = R₁ + R₂</text><text x="300" y="140" fill="#1b5fc4">dérivation :</text><text x="300" y="160" fill="#1b5fc4">plus petite</text><text x="300" y="178" fill="#1b5fc4">que chacune</text></g></svg>
+cap:En série, la résistance augmente ; en dérivation, elle est plus petite que la plus petite des deux.
+$n$ résistances égales à $R$ : en série $nR$, en dérivation $\dfrac Rn$.
+**Diviseur de tension** : pour $R_1$ et $R_2$ en série sous la tension $U$, $U_2=U\times\dfrac{R_2}{R_1+R_2}$.
+= 4. La diode
+repere: -4 4 -1 4 ; brise r -4 0 0.7 0 1.2 3.8 ; pt 0.7 0 S
+cap:Intensité en fonction de la tension pour une diode au silicium : rien avant le seuil (environ 0,7 V), puis montée rapide.
+Elle sert à **redresser** le courant alternatif (chargeurs). La **DEL** est une diode qui émet de la lumière ; on la protège toujours par un résistor en série. La **diode Zener** laisse aussi passer le courant en sens inverse au-delà d'une tension fixée : elle stabilise les tensions.
+=ex Exemple résolu : protéger une DEL
+Une DEL fonctionne sous $2$ V avec $20$ mA. On la branche sur une pile de $9$ V. Le résistor doit prendre $9-2=7$ V : $R=\dfrac7{0{,}020}=350$ Ω. On choisit une valeur courante juste supérieure, par exemple $390$ Ω.
+=meth Méthode type
+1. Convertir les mA en A et les kΩ en Ω.
+2. Remplacer pas à pas les groupes de résistances par leur résistance équivalente.
+3. Calculer l'intensité totale, puis revenir en arrière : tensions, puis intensités de branches.
+=piege Pièges à éviter
+- Appliquer $U=RI$ à une lampe ou à une diode comme si $R$ était constante.
+- Oublier d'inverser à la fin : $\dfrac1{R_{eq}}=0{,}05$ donne $R_{eq}=20$ Ω.
+- Prendre $S$ en mm² : $1\ \text{mm}^2=10^{-6}\ \text{m}^2$.
+=exo Série d'exercices
+E [Loi d'Ohm] Un résistor de $220$ Ω est soumis à $11$ V. Calculer l'intensité. Quelle tension faut-il pour obtenir $80$ mA ?
+C $I=\dfrac{11}{220}=0{,}05$ A $=\mathbf{50}$ mA. // $U=220\times0{,}08=\mathbf{17{,}6}$ V.
+E [Caractéristique] Mesures : $I$ (mA) : 0 ; 20 ; 40 ; 60 ; 80 et $U$ (V) : 0 ; 3 ; 6 ; 9 ; 12. Nature du dipôle ? Résistance ?
+C $\dfrac UI=150$ V/A à chaque fois : **conducteur ohmique** de $R=\mathbf{150}$ Ω.
+E [Associations] Calculer la résistance équivalente de $60$ Ω et $30$ Ω : a) en série ; b) en dérivation. c) Même question pour quatre résistances de $100$ Ω en dérivation.
+C a) $\mathbf{90}$ Ω. // b) $\dfrac{60\times30}{90}=\mathbf{20}$ Ω. // c) $\mathbf{25}$ Ω.
+E [Circuit mixte] $R_1=10$ Ω est en série avec l'ensemble $R_2=60$ Ω et $R_3=30$ Ω en dérivation. Le tout est sous $12$ V. Calculer l'intensité principale et celles dans $R_2$ et $R_3$.
+C $R_{23}=20$ Ω ; $R_{eq}=30$ Ω ; $I=\dfrac{12}{30}=\mathbf{0{,}4}$ A. // $U_{23}=20\times0{,}4=8$ V ; $I_2=\dfrac8{60}\approx\mathbf{0{,}13}$ A ; $I_3=\dfrac8{30}\approx\mathbf{0{,}27}$ A. Somme : $0{,}4$ A.
+E [Couleurs] Donner la valeur d'un résistor marqué : marron, noir, orange, or ; puis les couleurs d'un résistor de $560$ Ω.
+C $10\times10^3=\mathbf{10\,000}$ Ω à $5\,\%$ près. // **Vert, bleu, marron.**
+E [Résistivité] Un fil de cuivre ($\rho=1{,}7\times10^{-8}$ Ω·m) mesure $50$ m et a une section de $1{,}5\ \text{mm}^2$. Calculer sa résistance.
+C $R=\dfrac{1{,}7\times10^{-8}\times50}{1{,}5\times10^{-6}}\approx\mathbf{0{,}57}$ Ω.
+E [DEL] Une DEL ($1{,}8$ V ; $15$ mA) doit fonctionner sur une batterie de $12$ V. Calculer la résistance de protection.
+C $R=\dfrac{12-1{,}8}{0{,}015}=\mathbf{680}$ Ω.
+E [Diviseur de tension] $R_1=2$ kΩ et $R_2=1$ kΩ sont en série sous $15$ V. Calculer la tension aux bornes de $R_2$.
+C $U_2=15\times\dfrac1{2+1}=\mathbf5$ V.

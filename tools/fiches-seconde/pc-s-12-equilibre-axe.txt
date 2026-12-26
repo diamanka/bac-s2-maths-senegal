@@ -1,0 +1,66 @@
+# Physique · Équilibre d’un solide mobile autour d’un axe | 🎡
+= À retenir
+- Une force fait **tourner** un solide autour d'un axe si sa droite d'action ne coupe pas l'axe et ne lui est pas parallèle.
+- Le **moment** mesure cet effet de rotation : $\mathcal M_\Delta(\vec F)=F\times d$, où $d$ (le **bras de levier**) est la distance entre l'axe et la **droite d'action**.
+- Le moment est compté **positif** dans le sens choisi, **négatif** dans l'autre. Unité : N·m.
+- **Théorème des moments** : à l'équilibre, la **somme algébrique des moments est nulle**.
+- **Couple** : deux forces parallèles, de sens contraires et de même intensité ; son moment est $F\times D$.
+= Formules à connaître
+|Relation|Signification|
+|$\mathcal M_\Delta(\vec F)=\pm F\,d$|moment d'une force ; $d$ en mètres|
+|$\sum\mathcal M_\Delta(\vec F)=0$|condition d'équilibre de rotation|
+|$F_1d_1=F_2d_2$|levier en équilibre|
+|$\mathcal M=F\times D$|couple ; $D$ : distance des deux droites d'action|
+|$F=P$|poulie fixe (change seulement la direction)|
+|$F=\dfrac P2$|poulie mobile (brins parallèles)|
+|$F\times R=P\times r$|treuil : rayon $R$ de la manivelle, $r$ du tambour|
+= Vocabulaire clé
+- **Axe de rotation** $(\Delta)$ : droite autour de laquelle tourne le solide (gonds, clou, pivot).
+- **Levier** : barre mobile autour d'un axe ; **force motrice** (l'utilisateur) et **force résistante** (la charge).
+- **Bras de levier** : distance **perpendiculaire** entre l'axe et la droite d'action.
+= 1. L'effet de rotation
+Pour ouvrir une porte, il est plus facile de pousser **loin des gonds**, et **perpendiculairement** à la porte. Une force dirigée vers les gonds, ou parallèle à l'axe, ne fait pas tourner la porte : son moment est nul.
+= 2. Le théorème des moments
+svg:<svg viewBox="0 0 420 210" role="img" aria-label="Levier en équilibre" font-family="system-ui,sans-serif" font-size="14"><path d="M30 90H390" stroke="#8d6e63" stroke-width="9"/><path d="M280 95L262 130H298Z" fill="#455a64"/><g stroke-width="3.6"><path d="M40 92V142" stroke="#1b5fc4"/><path d="M380 92V190" stroke="#c0392b"/></g><path d="M33 136L40 150L47 136Z" fill="#1b5fc4"/><path d="M373 184L380 198L387 184Z" fill="#c0392b"/><path d="M40 60H280M50 55L40 60L50 65M270 55L280 60L270 65" stroke="#1b5fc4" fill="none"/><path d="M280 60H380M290 55L280 60L290 65M370 55L380 60L370 65" stroke="#c0392b" fill="none"/><g font-weight="700"><text x="138" y="50" fill="#1b5fc4">d₁ = 1,2 m</text><text x="294" y="50" fill="#c0392b">d₂ = 0,5 m</text><text x="54" y="146" fill="#1b5fc4">F₁ = 200 N</text><text x="292" y="190" fill="#c0392b">F₂ = 480 N</text><text x="274" y="150" fill="currentColor">Δ</text></g></svg>
+cap:F₁ × d₁ = 200 × 1,2 = 240 N·m et F₂ × d₂ = 480 × 0,5 = 240 N·m : le levier est en équilibre.
+Avec un petit effort loin de l'axe, on soulève une grande charge proche de l'axe. Mais on ne gagne pas de travail : la main se déplace davantage que la charge.
+= 3. Les trois genres de leviers
+|Genre|Au milieu|Exemples|
+|1er|l'**axe**|balance, ciseaux, pied-de-biche|
+|2e|la **charge**|brouette, décapsuleur, casse-noix|
+|3e|la **force motrice**|pince à épiler, avant-bras, balai|
+= 4. Équilibre général d'un solide
+Un solide est en équilibre complet si **deux** conditions sont vraies :
+1. $\sum\vec F=\vec0$ (il ne se déplace pas) ;
+2. $\sum\mathcal M_\Delta(\vec F)=0$ (il ne tourne pas).
+La **réaction de l'axe** passe par l'axe : son moment est nul. On la trouve avec la première condition.
+= 5. Poulies et treuils
+Une poulie fixe change la **direction** de l'effort (puits). Une poulie mobile **divise l'effort par deux**, mais il faut tirer deux fois plus de corde. Le treuil d'un puits : $F=P\times\dfrac rR$.
+=ex Exemple résolu : la brouette
+Une brouette chargée pèse $600$ N ; son centre de gravité est à $0{,}5$ m de l'axe de la roue, les poignées à $1{,}5$ m. $F\times1{,}5=600\times0{,}5$ : $F=200$ N. La roue supporte le reste : $R=600-200=400$ N.
+=meth Méthode type
+1. Bilan des forces ; repérer l'axe et choisir un sens positif.
+2. Pour chaque force : tracer la **droite d'action**, puis la perpendiculaire issue de l'axe ; calculer le moment avec son signe.
+3. Écrire que la somme est nulle ; résoudre.
+4. Réaction de l'axe : $\sum\vec F=\vec0$.
+=piege Pièges à éviter
+- Prendre la distance de l'axe au **point d'application** au lieu de la distance à la droite d'action.
+- Oublier le **poids de la barre**, appliqué en son milieu si elle est homogène.
+- Garder les distances en centimètres quand le moment est demandé en N·m.
+=exo Série d'exercices
+E [Moment] On pousse une porte à $80$ cm des gonds avec une force de $25$ N perpendiculaire. Calculer le moment. Quelle force faut-il à $20$ cm des gonds pour le même effet ?
+C $25\times0{,}8=\mathbf{20}$ N·m. // $\dfrac{20}{0{,}2}=\mathbf{100}$ N.
+E [Balançoire] Awa ($300$ N) est assise à $2$ m de l'axe d'une planche. Où doit s'asseoir son frère ($400$ N) pour l'équilibre ?
+C $300\times2=400\times d$ : $d=\mathbf{1{,}5}$ m, de l'autre côté.
+E [Direction oblique] Une force de $40$ N est appliquée à l'extrémité d'une clé de $30$ cm en faisant un angle de $30°$ avec la clé. Calculer le moment.
+C $d=0{,}30\times\sin30°=0{,}15$ m. $\mathcal M=40\times0{,}15=\mathbf6$ N·m.
+E [Barre homogène] Une barre de $4$ m et de poids $80$ N repose sur un pivot placé à $1$ m de son extrémité $A$. Quelle charge faut-il accrocher en $A$ pour qu'elle soit horizontale ? Quelle est alors la réaction du pivot ?
+C Le poids s'applique au milieu, à $1$ m du pivot : $P_A\times1=80\times1$, $P_A=\mathbf{80}$ N. // $R=80+80=\mathbf{160}$ N.
+E [Treuil] Un treuil de puits a un tambour de rayon $10$ cm et une manivelle de $40$ cm. Quel effort pour monter un seau de $15$ kg ($g=9{,}8$) ?
+C $F=147\times\dfrac{10}{40}\approx\mathbf{36{,}8}$ N.
+E [Couple] Un conducteur exerce sur un volant de $40$ cm de diamètre deux forces opposées de $15$ N, tangentes au volant. Calculer le moment du couple.
+C $15\times0{,}40=\mathbf6$ N·m.
+E [Poulies] Un maçon monte un sac de $50$ kg ($g=10$). Quel effort avec une poulie fixe ? Avec une poulie mobile ? Quelle longueur de corde tire-t-il dans chaque cas pour monter le sac de $3$ m ?
+C $\mathbf{500}$ N et $3$ m. // $\mathbf{250}$ N et $6$ m.
+E [Portique] Une barre horizontale de $2$ m, de poids $60$ N, est articulée en $O$ contre un mur ; son autre extrémité $A$ est tenue par un fil qui fait $30°$ avec la barre. Calculer la tension du fil.
+C Bras de levier du fil : $2\sin30°=1$ m. // $T\times1=60\times1$ : $T=\mathbf{60}$ N.

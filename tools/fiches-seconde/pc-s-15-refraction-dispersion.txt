@@ -1,0 +1,62 @@
+# Physique · Réfraction – dispersion de la lumière | 🌈
+= À retenir
+- La **réfraction** est le changement de direction de la lumière quand elle passe d'un milieu transparent à un autre.
+- **Lois de Descartes** : le rayon réfracté est dans le plan d'incidence, et $n_1\sin i_1=n_2\sin i_2$.
+- En passant dans un milieu **plus réfringent** (indice plus grand), le rayon **se rapproche** de la normale ; dans le cas contraire, il **s'en écarte**.
+- **Réflexion totale** : possible seulement du milieu le plus réfringent vers le moins réfringent, quand $i_1$ dépasse l'**angle limite** $\lambda$ tel que $\sin\lambda=\dfrac{n_2}{n_1}$.
+- La lumière blanche est un **mélange** de lumières colorées ; un prisme la **disperse** en un spectre : rouge, orangé, jaune, vert, bleu, indigo, violet.
+= Formules à connaître
+|Relation|Signification|
+|$n=\dfrac cv$|indice de réfraction (sans unité, $\geq1$)|
+|$n_1\sin i_1=n_2\sin i_2$|loi de la réfraction|
+|$\sin\lambda=\dfrac{n_2}{n_1}$ avec $n_1>n_2$|angle limite|
+|Vide $1$ ; air $\approx1$ ; eau $1{,}33$ ; verre $\approx1{,}5$ ; diamant $2{,}42$|indices usuels|
+= Vocabulaire clé
+- **Dioptre** : surface qui sépare deux milieux transparents. **Dioptre plan** : surface de l'eau calme.
+- **Réfringent** : un milieu est plus réfringent qu'un autre si son indice est plus grand.
+- **Prisme** : bloc transparent limité par deux faces planes non parallèles.
+- **Lumière monochromatique** : d'une seule couleur, non dispersée par un prisme (laser). **Spectre** : ensemble des couleurs obtenues.
+= 1. La réfraction
+svg:<svg viewBox="0 0 420 240" role="img" aria-label="Réfraction d'un rayon de l'air vers l'eau" font-family="system-ui,sans-serif" font-size="15"><rect x="10" y="120" width="400" height="112" fill="#1b5fc4" fill-opacity=".16"/><path d="M10 120H410" stroke="#1b5fc4" stroke-width="3"/><path d="M210 10V232" stroke="currentColor" stroke-dasharray="6 5"/><path d="M100 10L210 120" stroke="#c0392b" stroke-width="3"/><path d="M210 120L279 230" stroke="#1e8449" stroke-width="3"/><path d="M210 120L320 10" stroke="#d68910" stroke-width="1.8"/><path d="M182 92A40 40 0 0 1 210 80" stroke="#7d3c98" stroke-width="2.6" fill="none"/><path d="M210 170A50 50 0 0 0 237 162" stroke="#7d3c98" stroke-width="2.6" fill="none"/><g font-weight="700"><text x="180" y="76" fill="#7d3c98">i₁</text><text x="218" y="192" fill="#7d3c98">i₂</text><text x="20" y="104" fill="currentColor">air (n₁ = 1)</text><text x="20" y="150" fill="currentColor">eau (n₂ = 1,33)</text><text x="300" y="54" fill="#d68910">réfléchi</text><text x="286" y="216" fill="#1e8449">réfracté</text><text x="40" y="34" fill="#c0392b">incident</text></g></svg>
+cap:De l'air vers l'eau : i₂ < i₁, le rayon se rapproche de la normale ; une petite partie de la lumière est réfléchie.
+Un rayon qui arrive **perpendiculairement** à la surface ($i_1=0$) n'est pas dévié.
+**Conséquences** : un bâton plongé dans l'eau paraît brisé ; une piscine paraît moins profonde ; le pêcheur doit viser **en dessous** du poisson qu'il voit.
+= 2. La réflexion totale
+De l'eau vers l'air : $\sin\lambda=\dfrac1{1{,}33}=0{,}752$, donc $\lambda\approx48{,}8°$. Du verre vers l'air : $\sin\lambda=\dfrac1{1{,}5}$, $\lambda\approx41{,}8°$.
+Si l'angle d'incidence dépasse $\lambda$, **aucune lumière ne sort** : tout est réfléchi.
+**Applications** : fibres optiques (Internet, endoscopie), prismes des jumelles, éclat du diamant. Le **mirage** des routes chaudes vient de la même façon de l'air chaud, moins réfringent, près du sol.
+= 3. Le prisme et la dispersion
+svg:<svg viewBox="0 0 420 220" role="img" aria-label="Dispersion de la lumière blanche par un prisme" font-family="system-ui,sans-serif" font-size="14"><path d="M190 30L280 190H100Z" fill="currentColor" fill-opacity=".10" stroke="currentColor" stroke-width="2.4"/><path d="M20 145L145 110" stroke="currentColor" stroke-width="4"/><g stroke-width="3" fill="none"><path d="M145 110L232 104L395 130" stroke="#e02020"/><path d="M145 110L233 107L393 142" stroke="#f39c12"/><path d="M145 110L235 110L391 154" stroke="#d4c100"/><path d="M145 110L237 113L388 167" stroke="#1e9e4a"/><path d="M145 110L239 116L384 180" stroke="#1b5fc4"/><path d="M145 110L241 120L379 194" stroke="#7d3c98"/></g><g fill="currentColor"><text x="10" y="208">lumière blanche (à gauche)</text></g><text x="360" y="120" fill="#e02020" font-weight="700">rouge</text><text x="330" y="212" fill="#7d3c98" font-weight="700">violet</text></svg>
+cap:Le violet est le plus dévié, le rouge le moins dévié ; tous les rayons sont rabattus vers la base du prisme.
+**Pourquoi ?** L'indice du verre dépend de la couleur : il est un peu plus grand pour le violet que pour le rouge.
+**Synthèse** : en faisant tourner vite un **disque de Newton** (secteurs colorés), l'œil voit du blanc.
+**L'arc-en-ciel** : les gouttes de pluie dispersent la lumière du Soleil. On le voit en tournant le dos au Soleil.
+= 4. La couleur des objets
+Un objet éclairé en lumière blanche **absorbe** certaines couleurs et **diffuse** les autres. Une feuille verte diffuse surtout le vert. Un objet **blanc** les diffuse toutes, un objet **noir** les absorbe presque toutes (il chauffe davantage au soleil). En lumière rouge, un objet vert paraît **noir**.
+=ex Exemple résolu : de l'air vers le verre
+$i_1=45°$, $n_2=1{,}5$. $\sin i_2=\dfrac{\sin45°}{1{,}5}=\dfrac{0{,}707}{1{,}5}=0{,}471$, donc $i_2\approx28{,}1°$. Déviation : $45-28{,}1=16{,}9°$.
+=meth Méthode type
+1. Repérer le milieu 1 (d'où vient la lumière) et le milieu 2, avec leurs indices.
+2. Tracer la normale, mesurer les angles **par rapport à elle**.
+3. Calculer $\sin i_2=\dfrac{n_1\sin i_1}{n_2}$. S'il dépasse $1$ : **réflexion totale**.
+=piege Pièges à éviter
+- Écrire $n_1i_1=n_2i_2$ sans les sinus (vrai seulement pour de très petits angles).
+- Parler de réflexion totale de l'air vers l'eau : elle est impossible.
+- Laisser la calculatrice en radians.
+=exo Série d'exercices
+E [Indice] La lumière se propage à $2\times10^8$ m/s dans un verre. Calculer son indice. Quelle est sa vitesse dans le diamant ($n=2{,}42$) ?
+C $n=\dfrac{3\times10^8}{2\times10^8}=\mathbf{1{,}5}$. // $v=\dfrac{3\times10^8}{2{,}42}\approx\mathbf{1{,}24\times10^8}$ m/s.
+E [Air vers eau] Un rayon arrive sur l'eau ($n=1{,}33$) avec $i_1=60°$. Calculer l'angle de réfraction et l'angle de réflexion.
+C $\sin i_2=\dfrac{0{,}866}{1{,}33}=0{,}651$, $i_2\approx\mathbf{40{,}6°}$. // Réflexion : $\mathbf{60°}$.
+E [Eau vers air] Même question de l'eau vers l'air avec $i_1=30°$, puis $i_1=60°$.
+C $\sin i_2=1{,}33\times0{,}5=0{,}665$, $i_2\approx\mathbf{41{,}7°}$. // $1{,}33\times0{,}866=1{,}15>1$ : **réflexion totale**, le rayon repart dans l'eau à $60°$.
+E [Trouver l'indice] Un rayon passe de l'air dans un liquide : $i_1=50°$, $i_2=34°$. Calculer l'indice du liquide.
+C $n=\dfrac{\sin50°}{\sin34°}=\dfrac{0{,}766}{0{,}559}\approx\mathbf{1{,}37}$.
+E [Fibre] Le cœur d'une fibre a l'indice $1{,}50$, la gaine $1{,}45$. Calculer l'angle limite. Un rayon arrivant sur la gaine avec $80°$ reste-t-il dans le cœur ?
+C $\sin\lambda=\dfrac{1{,}45}{1{,}50}=0{,}967$, $\lambda\approx\mathbf{75{,}2°}$. // $80°>75{,}2°$ : réflexion totale, **oui**.
+E [Lame à faces parallèles] Un rayon traverse une vitre avec une incidence de $40°$ ($n=1{,}5$). Calculer l'angle dans le verre, puis l'angle de sortie. Que remarque-t-on ?
+C $\sin i_2=\dfrac{0{,}643}{1{,}5}=0{,}429$, $i_2\approx25{,}4°$. À la sortie : $1{,}5\sin25{,}4°=0{,}643$, soit $\mathbf{40°}$. // Le rayon sort **parallèle** à lui-même, seulement décalé.
+E [Couleurs] On éclaire une tomate et une feuille avec une lumière rouge. De quelles couleurs paraissent-elles ? Et avec une lumière verte ?
+C En rouge : tomate **rouge**, feuille **noire**. // En vert : tomate **noire**, feuille **verte**.
+E [Arc-en-ciel] Un élève voit un arc-en-ciel à 17 h en regardant vers l'est. Où est le Soleil ? Quelle couleur est à l'extérieur de l'arc principal ?
+C Le Soleil est **à l'ouest**, dans son dos. // Le **rouge** est à l'extérieur, le violet à l'intérieur.

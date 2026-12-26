@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chimie · Caractérisation de quelques ions – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔍</div><h1>Chimie · Caractérisation de quelques ions</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 25 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un <b>réactif</b> permet de reconnaître un ion par un <b>précipité</b>, une <b>couleur</b> ou un <b>gaz</b>.</li>
+<li><b>Cations métalliques</b> : on utilise surtout la <b>soude</b>. <b>Anions</b> : nitrate d'argent, chlorure de baryum, acide.</li>
+<li>\(\text{Cl}^-\) + nitrate d'argent : précipité <b>blanc</b> qui noircit à la lumière.</li>
+<li>\(\text{SO}_4^{2-}\) + chlorure de baryum : précipité <b>blanc</b> insoluble dans l'acide.</li>
+<li>\(\text{CO}_3^{2-}\) + acide : dégagement de \(\text{CO}_2\), qui trouble l'eau de chaux.</li>
+</ul>
+</section>
+<section class="box"><h2>Tests à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Ion</th><th>Réactif</th><th>Observation</th><th>Équation</th></tr>
+<tr><td>\(\text{Cu}^{2+}\)</td><td>soude</td><td>précipité <b>bleu</b></td><td>\(\text{Cu}^{2+}+2\,\text{HO}^-\to\text{Cu(OH)}_2\)</td></tr>
+<tr><td>\(\text{Fe}^{2+}\)</td><td>soude</td><td>précipité <b>vert</b></td><td>\(\text{Fe}^{2+}+2\,\text{HO}^-\to\text{Fe(OH)}_2\)</td></tr>
+<tr><td>\(\text{Fe}^{3+}\)</td><td>soude</td><td>précipité <b>rouille</b></td><td>\(\text{Fe}^{3+}+3\,\text{HO}^-\to\text{Fe(OH)}_3\)</td></tr>
+<tr><td>\(\text{Zn}^{2+}\)</td><td>soude, puis ammoniaque</td><td>blanc, <b>soluble</b> dans l'excès des deux</td><td>\(\text{Zn}^{2+}+2\,\text{HO}^-\to\text{Zn(OH)}_2\)</td></tr>
+<tr><td>\(\text{Al}^{3+}\)</td><td>soude, puis ammoniaque</td><td>blanc, soluble dans la soude, <b>pas</b> dans l'ammoniaque</td><td>\(\text{Al}^{3+}+3\,\text{HO}^-\to\text{Al(OH)}_3\)</td></tr>
+<tr><td>\(\text{Ca}^{2+}\)</td><td>oxalate d'ammonium</td><td>précipité blanc</td><td>\(\text{Ca}^{2+}+\text C_2\text O_4^{2-}\to\text{CaC}_2\text O_4\)</td></tr>
+<tr><td>\(\text{NH}_4^+\)</td><td>soude, en chauffant</td><td>gaz à odeur piquante, bleuit le papier pH</td><td>\(\text{NH}_4^++\text{HO}^-\to\text{NH}_3+\text H_2\text O\)</td></tr>
+<tr><td>\(\text{Cl}^-\)</td><td>nitrate d'argent</td><td>blanc, noircit à la lumière</td><td>\(\text{Ag}^++\text{Cl}^-\to\text{AgCl}\)</td></tr>
+<tr><td>\(\text{SO}_4^{2-}\)</td><td>chlorure de baryum</td><td>blanc</td><td>\(\text{Ba}^{2+}+\text{SO}_4^{2-}\to\text{BaSO}_4\)</td></tr>
+<tr><td>\(\text{CO}_3^{2-}\)</td><td>acide</td><td>gaz qui trouble l'eau de chaux</td><td>\(\text{CO}_3^{2-}+2\,\text H_3\text O^+\to\text{CO}_2+3\,\text H_2\text O\)</td></tr>
+</table></div>
+<p><b>Tests à la flamme</b> : \(\text{Na}^+\) jaune vif ; \(\text K^+\) violet pâle ; \(\text{Ca}^{2+}\) rouge orangé ; \(\text{Cu}^{2+}\) vert.</p>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Caractériser</b> un ion : prouver sa présence par un test <b>spécifique</b>.</li>
+<li><b>Témoin</b> : tube sans l'ion, qui sert de comparaison.</li>
+<li><b>Réactif sélectif</b> : qui ne réagit qu'avec certains ions.</li>
+<li><b>Filtrat</b> : liquide qui a traversé le filtre.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Pourquoi un précipité se forme-t-il ?</h2>
+<p>Quand on met en présence deux ions qui forment un solide <b>très peu soluble</b>, ils s'associent aussitôt. Les autres ions restent en solution : ce sont des <b>spectateurs</b>. L'équation ne montre que les ions qui réagissent.</p>
+</section>
+<section class="box"><h2>2. La démarche d'identification</h2>
+<div class="fig"><svg viewBox="0 0 420 376" role="img" aria-label="Identifier un sel inconnu" font-family="system-ui,sans-serif"><rect x="20" y="8" width="380" height="74" rx="10" fill="#1b5fc4"/><text x="210" y="32" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Observer : couleur de la solution (bleue :</text><text x="210" y="50" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">cuivre II ; vert pâle : fer II ; jaune-orangé</text><text x="210" y="67" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">: fer III)</text><path d="M210 82V96M203 92L210 100L217 92" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="102" width="380" height="56" rx="10" fill="#1e8449"/><text x="210" y="126" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Prélever de petites quantités dans plusieurs</text><text x="210" y="144" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">tubes à essais</text><path d="M210 158V172M203 168L210 176L217 168" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="178" width="380" height="56" rx="10" fill="#b9770e"/><text x="210" y="202" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Tester le cation avec la soude, goutte à</text><text x="210" y="220" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">goutte puis en excès</text><path d="M210 234V248M203 244L210 252L217 244" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="254" width="380" height="56" rx="10" fill="#7d3c98"/><text x="210" y="278" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Tester l&#x27;anion avec le nitrate d&#x27;argent, le</text><text x="210" y="296" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">chlorure de baryum, un acide</text><path d="M210 310V324M203 320L210 328L217 320" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="330" width="380" height="38" rx="10" fill="#c0392b"/><text x="210" y="354" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Conclure : nom et formule du sel</text></svg>
+<p class="cap">Identifier un sel inconnu</p></div>
+<p><b>Ordre des tests sur les anions</b> : commencer par l'acide (carbonate), puis le chlorure de baryum en milieu acide (sulfate), enfin le nitrate d'argent en milieu nitrique (chlorure). Sinon les précipités de carbonate ou de sulfate peuvent tromper.</p>
+</section>
+<section class="box"><h2>3. Séparer les ions d'un mélange</h2>
+<p>Une solution contient \(\text{Cu}^{2+}\) et \(\text{Al}^{3+}\). On ajoute un <b>excès de soude</b> : l'hydroxyde de cuivre reste solide, celui d'aluminium se redissout. On <b>filtre</b> : le cuivre est sur le filtre, l'aluminium dans le filtrat.</p>
+</section>
+<section class="box"><h2>4. Applications</h2>
+<ul>
+<li>Contrôle de la <b>qualité de l'eau</b> : chlorures (eau saumâtre dans le bassin arachidier), nitrates, fer.</li>
+<li><b>Dureté</b> d'une eau : due aux ions \(\text{Ca}^{2+}\) et \(\text{Mg}^{2+}\) ; elle empêche le savon de mousser et entartre les bouilloires.</li>
+<li><b>Sécurité</b> : le nitrate d'argent tache la peau en noir ; les sels de baryum solubles sont <b>toxiques</b>. Porter des gants, ne rien porter à la bouche.</li>
+</ul>
+</section>
+<section class="box ex"><h2>Exemple résolu : un sel mystérieux</h2>
+<p>Une solution bleue donne un précipité bleu avec la soude, rien avec le nitrate d'argent, et un précipité blanc avec le chlorure de baryum. Cation : \(\text{Cu}^{2+}\) ; anion : \(\text{SO}_4^{2-}\). C'est le <b>sulfate de cuivre II</b>, \(\text{CuSO}_4\).</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Lire chaque test : réactif, couleur, solubilité dans l'excès.</li>
+<li>Associer l'ion ; écrire l'équation-bilan équilibrée en atomes <b>et</b> en charges.</li>
+<li>Assembler cation et anion en une formule <b>neutre</b>.</li>
+<li>Pour un calcul : \(n(\text{ion})=n(\text{précipité})\times\) le coefficient convenable.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Conclure « aluminium » dès qu'un précipité est blanc : penser au zinc, au calcium, au magnésium.</li>
+<li>Oublier que \(\text{AgCl}\) <b>noircit</b> à la lumière : c'est ce qui le distingue.</li>
+<li>Écrire les ions spectateurs dans l'équation.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Reconnaître</h3><p>Quel ion est mis en évidence ? a) précipité vert avec la soude ; b) gaz qui trouble l'eau de chaux avec un acide ; c) flamme jaune vif ; d) gaz à odeur piquante avec la soude chaude.</p>
+<details><summary>Voir le corrigé</summary><p>a) \(\text{Fe}^{2+}\) ; b) \(\text{CO}_3^{2-}\) ; c) \(\text{Na}^+\) ; d) \(\text{NH}_4^+\).</p></details>
+<h3>Exercice 2 · Équations</h3><p>Écrire les équations de précipitation de \(\text{Al(OH)}_3\), \(\text{BaSO}_4\) et \(\text{Ag}_2\text{CO}_3\).</p>
+<details><summary>Voir le corrigé</summary><p>\(\text{Al}^{3+}+3\,\text{HO}^-\to\text{Al(OH)}_3\) ; \(\text{Ba}^{2+}+\text{SO}_4^{2-}\to\text{BaSO}_4\) ; \(2\,\text{Ag}^++\text{CO}_3^{2-}\to\text{Ag}_2\text{CO}_3\).</p></details>
+<h3>Exercice 3 · Trois flacons</h3><p>Trois flacons sans étiquette contiennent du chlorure de sodium, du sulfate de sodium et du carbonate de sodium. Comment les reconnaître ?</p>
+<details><summary>Voir le corrigé</summary><p>Acide sur un prélèvement de chacun : celui qui mousse est le <b>carbonate</b>.</p><p>Chlorure de baryum sur les deux autres : précipité blanc pour le <b>sulfate</b>.</p><p>Nitrate d'argent sur le dernier : précipité blanc qui noircit, <b>chlorure</b>.</p></details>
+<h3>Exercice 4 · Zinc ou aluminium</h3><p>Une solution donne un précipité blanc avec la soude, soluble dans l'excès. Comment savoir si c'est du zinc ou de l'aluminium ?</p>
+<details><summary>Voir le corrigé</summary><p>Ajouter de l'<b>ammoniaque</b> en excès : le précipité se redissout pour le <b>zinc</b>, pas pour l'<b>aluminium</b>.</p></details>
+<h3>Exercice 5 · Eau de puits</h3><p>\(100\) mL d'une eau de puits donnent, avec un excès de nitrate d'argent, \(0{,}574\) g de chlorure d'argent (\(M=143{,}5\)). Calculer la concentration en ions chlorure, en mol/L et en g/L. L'eau a-t-elle un goût salé (seuil : \(0{,}25\) g/L) ?</p>
+<details><summary>Voir le corrigé</summary><p>\(n=\dfrac{0{,}574}{143{,}5}=4\times10^{-3}\) mol ; \([\text{Cl}^-]=\mathbf{0{,}04}\) mol/L, soit \(\mathbf{1{,}42}\) g/L.</p><p><b>Oui</b>, bien au-dessus du seuil.</p></details>
+<h3>Exercice 6 · Précipité de fer</h3><p>On ajoute de la soude en excès à \(20\) mL de chlorure de fer III à \(0{,}5\) mol/L. Calculer la quantité de soude nécessaire et la masse de précipité (\(M=107\)).</p>
+<details><summary>Voir le corrigé</summary><p>\(n(\text{Fe}^{3+})=0{,}01\) mol ; soude : \(\mathbf{0{,}03}\) mol ; \(m=\mathbf{1{,}07}\) g.</p></details>
+<h3>Exercice 7 · Séparer</h3><p>Une solution contient des ions \(\text{Ag}^+\), \(\text{Cu}^{2+}\) et \(\text{Zn}^{2+}\). Proposer une méthode pour les séparer.</p>
+<details><summary>Voir le corrigé</summary><p>Ajouter de l'acide chlorhydrique : \(\text{AgCl}\) précipite ; filtrer.</p><p>Ajouter au filtrat un <b>excès de soude</b> : \(\text{Cu(OH)}_2\) reste solide ; filtrer. Le zinc reste dans le dernier filtrat.</p></details>
+<h3>Exercice 8 · Engrais</h3><p>Un engrais dissous donne un gaz piquant avec la soude chaude et un précipité blanc avec le chlorure de baryum. Donner son nom et sa formule.</p>
+<details><summary>Voir le corrigé</summary><p>\(\text{NH}_4^+\) et \(\text{SO}_4^{2-}\) : <b>sulfate d'ammonium</b> \(\mathbf{(NH_4)_2SO_4}\).</p></details>
+</section>
+<div><a class="back" href="ph-indicateurs.html">← Chimie · Notion de pH – Indicateurs colorés</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

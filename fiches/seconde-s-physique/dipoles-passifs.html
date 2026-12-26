@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Dipôles passifs – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🎛️</div><h1>Physique · Dipôles passifs</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 5 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un <b>dipôle</b> est un appareil à <b>deux bornes</b>. Il est <b>passif</b> si la tension entre ses bornes est nulle quand aucun courant ne le traverse.</li>
+<li>La <b>caractéristique</b> est la courbe \(U=f(I)\) (ou \(I=f(U)\)). Celle d'un dipôle passif <b>passe par l'origine</b>.</li>
+<li><b>Loi d'Ohm</b> pour un conducteur ohmique : \(U_{AB}=R\times I\), avec \(I\) dirigé de \(A\) vers \(B\).</li>
+<li>Résistances <b>en série</b> : elles s'ajoutent. <b>En dérivation</b> : ce sont leurs inverses qui s'ajoutent.</li>
+<li>Une <b>diode</b> ne conduit que dans le <b>sens passant</b> et au-delà d'une tension de seuil.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Relation</th><th>Signification</th></tr>
+<tr><td>\(U=RI\)</td><td>loi d'Ohm ; \(R\) en ohms (Ω)</td></tr>
+<tr><td>\(G=\dfrac1R\) ; \(I=GU\)</td><td>conductance, en siemens (S)</td></tr>
+<tr><td>\(R_{eq}=R_1+R_2+\cdots\)</td><td>association en série</td></tr>
+<tr><td>\(\dfrac1{R_{eq}}=\dfrac1{R_1}+\dfrac1{R_2}\), soit \(R_{eq}=\dfrac{R_1R_2}{R_1+R_2}\)</td><td>deux résistances en dérivation</td></tr>
+<tr><td>\(R=\rho\dfrac{L}{S}\)</td><td>fil de longueur \(L\) (m), section \(S\) (m²), résistivité \(\rho\) (Ω·m)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Conducteur ohmique (résistor)</b> : dipôle dont la tension est proportionnelle à l'intensité.</li>
+<li><b>Dipôle linéaire</b> : caractéristique droite. <b>Symétrique</b> : comportement identique quand on inverse le courant.</li>
+<li><b>Résistivité</b> : aptitude d'un matériau à s'opposer au courant (cuivre \(1{,}7\times10^{-8}\) Ω·m, faible ; nichrome, environ 60 fois plus).</li>
+<li><b>Rhéostat, potentiomètre</b> : résistances réglables.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Tracer une caractéristique</h2>
+<p>On fait varier la tension avec un générateur réglable ; l'<b>ampèremètre</b> est en série, le <b>voltmètre</b> en dérivation sur le dipôle.</p>
+<div class="fig"><svg viewBox="0 0 382 294" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M59 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M103 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M147 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M235 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M279 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M323 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M367 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H367M191 279V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="179" y="162">0</text><text x="231" y="163">1</text><text x="178" y="108">1</text></g><path d="M15 252.6L367 41.4" stroke="#1b5fc4" stroke-width="2.6"/><text x="329" y="59.4" fill="#1b5fc4" font-weight="700">R</text><path d="M54.6 278.6L55.5 276.3L56.4 273.9L57.2 271.6L58.1 269.4L59 267.1L59.9 264.9L60.8 262.7L61.6 260.6L62.5 258.4L63.4 256.3L64.3 254.3L65.2 252.2L66 250.2L66.9 248.2L67.8 246.2L68.7 244.3L69.6 242.4L70.4 240.5L71.3 238.7L72.2 236.8L73.1 235L74 233.2L74.8 231.5L75.7 229.7L76.6 228L77.5 226.4L78.4 224.7L79.2 223.1L80.1 221.5L81 219.9L81.9 218.3L82.8 216.8L83.6 215.3L84.5 213.8L85.4 212.3L86.3 210.9L87.2 209.4L88 208L88.9 206.7L89.8 205.3L90.7 204L91.6 202.7L92.4 201.4L93.3 200.1L94.2 198.8L95.1 197.6L96 196.4L96.8 195.2L97.7 194.1L98.6 192.9L99.5 191.8L100.4 190.7L101.2 189.6L102.1 188.5L103 187.5L103.9 186.5L104.8 185.4L105.6 184.4L106.5 183.5L107.4 182.5L108.3 181.6L109.2 180.7L110 179.8L110.9 178.9L111.8 178L112.7 177.2L113.6 176.3L114.4 175.5L115.3 174.7L116.2 173.9L117.1 173.2L118 172.4L118.8 171.7L119.7 171L120.6 170.3L121.5 169.6L122.4 168.9L123.2 168.2L124.1 167.6L125 167L125.9 166.3L126.8 165.7L127.6 165.2L128.5 164.6L129.4 164L130.3 163.5L131.2 162.9L132 162.4L132.9 161.9L133.8 161.4L134.7 160.9L135.6 160.5L136.4 160L137.3 159.6L138.2 159.1L139.1 158.7L140 158.3L140.8 157.9L141.7 157.5L142.6 157.1L143.5 156.7L144.4 156.4L145.2 156L146.1 155.7L147 155.4L147.9 155L148.8 154.7L149.6 154.4L150.5 154.1L151.4 153.8L152.3 153.6L153.2 153.3L154 153L154.9 152.8L155.8 152.5L156.7 152.3L157.6 152.1L158.4 151.9L159.3 151.6L160.2 151.4L161.1 151.2L162 151L162.8 150.9L163.7 150.7L164.6 150.5L165.5 150.3L166.4 150.2L167.2 150L168.1 149.8L169 149.7L169.9 149.5L170.8 149.4L171.6 149.3L172.5 149.1L173.4 149L174.3 148.9L175.2 148.8L176 148.7L176.9 148.5L177.8 148.4L178.7 148.3L179.6 148.2L180.4 148.1L181.3 148L182.2 147.9L183.1 147.8L184 147.7L184.8 147.6L185.7 147.5L186.6 147.4L187.5 147.4L188.4 147.3L189.2 147.2L190.1 147.1L191 147L191.9 146.9L192.8 146.8L193.6 146.7L194.5 146.6L195.4 146.6L196.3 146.5L197.2 146.4L198 146.3L198.9 146.2L199.8 146.1L200.7 146L201.6 145.9L202.4 145.8L203.3 145.7L204.2 145.6L205.1 145.5L206 145.3L206.8 145.2L207.7 145.1L208.6 145L209.5 144.9L210.4 144.7L211.2 144.6L212.1 144.5L213 144.3L213.9 144.2L214.8 144L215.6 143.8L216.5 143.7L217.4 143.5L218.3 143.3L219.2 143.1L220 143L220.9 142.8L221.8 142.6L222.7 142.4L223.6 142.1L224.4 141.9L225.3 141.7L226.2 141.5L227.1 141.2L228 141L228.8 140.7L229.7 140.4L230.6 140.2L231.5 139.9L232.4 139.6L233.2 139.3L234.1 139L235 138.6L235.9 138.3L236.8 138L237.6 137.6L238.5 137.3L239.4 136.9L240.3 136.5L241.2 136.1L242 135.7L242.9 135.3L243.8 134.9L244.7 134.4L245.6 134L246.4 133.5L247.3 133.1L248.2 132.6L249.1 132.1L250 131.6L250.8 131.1L251.7 130.5L252.6 130L253.5 129.4L254.4 128.8L255.2 128.3L256.1 127.7L257 127L257.9 126.4L258.8 125.8L259.6 125.1L260.5 124.4L261.4 123.7L262.3 123L263.2 122.3L264 121.6L264.9 120.8L265.8 120.1L266.7 119.3L267.6 118.5L268.4 117.7L269.3 116.8L270.2 116L271.1 115.1L272 114.2L272.8 113.3L273.7 112.4L274.6 111.5L275.5 110.5L276.4 109.6L277.2 108.6L278.1 107.5L279 106.5L279.9 105.5L280.8 104.4L281.6 103.3L282.5 102.2L283.4 101.1L284.3 99.9L285.2 98.8L286 97.6L286.9 96.4L287.8 95.2L288.7 93.9L289.6 92.6L290.4 91.3L291.3 90L292.2 88.7L293.1 87.3L294 86L294.8 84.6L295.7 83.1L296.6 81.7L297.5 80.2L298.4 78.7L299.2 77.2L300.1 75.7L301 74.1L301.9 72.5L302.8 70.9L303.6 69.3L304.5 67.6L305.4 66L306.3 64.3L307.2 62.5L308 60.8L308.9 59L309.8 57.2L310.7 55.3L311.6 53.5L312.4 51.6L313.3 49.7L314.2 47.8L315.1 45.8L316 43.8L316.8 41.8L317.7 39.7L318.6 37.7L319.5 35.6L320.4 33.4L321.2 31.3L322.1 29.1L323 26.9L323.9 24.6L324.8 22.4L325.6 20.1L326.5 17.7L327.4 15.4" fill="none" stroke="#c0392b" stroke-width="2.6"/><text x="331.4" y="31.4" fill="#c0392b" font-weight="700">L</text><path d="M279 147L279 94.2" stroke="#16a085" stroke-width="2.4" stroke-dasharray="6 4"/></svg>
+<p class="cap">Tension en fonction de l'intensité. Bleu : conducteur ohmique (droite). Rouge : lampe (courbe, car elle s'échauffe).</p></div>
+<div class="tbl"><table>
+<tr><th>Dipôle</th><th>Linéaire ?</th><th>Symétrique ?</th></tr>
+<tr><td>conducteur ohmique</td><td>oui</td><td>oui</td></tr>
+<tr><td>lampe à filament</td><td>non</td><td>oui</td></tr>
+<tr><td>diode</td><td>non</td><td><b>non</b></td></tr>
+<tr><td>varistance (VDR)</td><td>non</td><td>oui</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>2. La loi d'Ohm</h2>
+<p>\(R\) est la <b>pente</b> de la droite \(U=f(I)\). Exemple : si \(U=6\) V pour \(I=0{,}12\) A, \(R=\dfrac6{0{,}12}=50\) Ω.</p>
+<p><b>Code des couleurs</b> (chiffres) : noir 0, marron 1, rouge 2, orange 3, jaune 4, vert 5, bleu 6, violet 7, gris 8, blanc 9. Les deux premiers anneaux donnent les chiffres, le troisième le nombre de zéros, le quatrième la précision (or \(5\,\%\), argent \(10\,\%\)).</p>
+<p>Exemple : jaune, violet, rouge, or : \(47\times10^2=4\,700\) Ω à \(5\,\%\) près.</p>
+</section>
+<section class="box"><h2>3. Associer des conducteurs ohmiques</h2>
+<div class="fig"><svg viewBox="0 0 420 200" role="img" aria-label="Résistances en série et en dérivation" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10 50H50M130 50H170M250 50H290"/><rect x="50" y="36" width="80" height="28"/><rect x="170" y="36" width="80" height="28"/><path d="M10 145H50V115H100M180 115H230V145H290M50 145V175H100M180 175H230V145"/><rect x="100" y="101" width="80" height="28"/><rect x="100" y="161" width="80" height="28"/></g><g fill="currentColor" text-anchor="middle"><text x="90" y="55">R₁</text><text x="210" y="55">R₂</text><text x="140" y="120">R₁</text><text x="140" y="180">R₂</text></g><g font-weight="700"><text x="300" y="46" fill="#c0392b">série :</text><text x="300" y="66" fill="#c0392b">R = R₁ + R₂</text><text x="300" y="140" fill="#1b5fc4">dérivation :</text><text x="300" y="160" fill="#1b5fc4">plus petite</text><text x="300" y="178" fill="#1b5fc4">que chacune</text></g></svg>
+<p class="cap">En série, la résistance augmente ; en dérivation, elle est plus petite que la plus petite des deux.</p></div>
+<p>\(n\) résistances égales à \(R\) : en série \(nR\), en dérivation \(\dfrac Rn\).</p>
+<p><b>Diviseur de tension</b> : pour \(R_1\) et \(R_2\) en série sous la tension \(U\), \(U_2=U\times\dfrac{R_2}{R_1+R_2}\).</p>
+</section>
+<section class="box"><h2>4. La diode</h2>
+<div class="fig"><svg viewBox="0 0 382 250" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M59 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M103 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M147 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M235 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M279 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M323 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M367 235V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H367M191 235V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="179" y="206">0</text><text x="231" y="207">1</text><text x="178" y="152">1</text></g><path d="M15 191L221.8 191L243.8 23.8" fill="none" fill-opacity=".18" stroke="#c0392b" stroke-width="2.4"/><circle cx="221.8" cy="191" r="4" fill="#c0392b"/><text x="228.8" y="184" fill="currentColor" font-weight="700">S</text></svg>
+<p class="cap">Intensité en fonction de la tension pour une diode au silicium : rien avant le seuil (environ 0,7 V), puis montée rapide.</p></div>
+<p>Elle sert à <b>redresser</b> le courant alternatif (chargeurs). La <b>DEL</b> est une diode qui émet de la lumière ; on la protège toujours par un résistor en série. La <b>diode Zener</b> laisse aussi passer le courant en sens inverse au-delà d'une tension fixée : elle stabilise les tensions.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : protéger une DEL</h2>
+<p>Une DEL fonctionne sous \(2\) V avec \(20\) mA. On la branche sur une pile de \(9\) V. Le résistor doit prendre \(9-2=7\) V : \(R=\dfrac7{0{,}020}=350\) Ω. On choisit une valeur courante juste supérieure, par exemple \(390\) Ω.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Convertir les mA en A et les kΩ en Ω.</li>
+<li>Remplacer pas à pas les groupes de résistances par leur résistance équivalente.</li>
+<li>Calculer l'intensité totale, puis revenir en arrière : tensions, puis intensités de branches.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Appliquer \(U=RI\) à une lampe ou à une diode comme si \(R\) était constante.</li>
+<li>Oublier d'inverser à la fin : \(\dfrac1{R_{eq}}=0{,}05\) donne \(R_{eq}=20\) Ω.</li>
+<li>Prendre \(S\) en mm² : \(1\ \text{mm}^2=10^{-6}\ \text{m}^2\).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Loi d'Ohm</h3><p>Un résistor de \(220\) Ω est soumis à \(11\) V. Calculer l'intensité. Quelle tension faut-il pour obtenir \(80\) mA ?</p>
+<details><summary>Voir le corrigé</summary><p>\(I=\dfrac{11}{220}=0{,}05\) A \(=\mathbf{50}\) mA.</p><p>\(U=220\times0{,}08=\mathbf{17{,}6}\) V.</p></details>
+<h3>Exercice 2 · Caractéristique</h3><p>Mesures : \(I\) (mA) : 0 ; 20 ; 40 ; 60 ; 80 et \(U\) (V) : 0 ; 3 ; 6 ; 9 ; 12. Nature du dipôle ? Résistance ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac UI=150\) V/A à chaque fois : <b>conducteur ohmique</b> de \(R=\mathbf{150}\) Ω.</p></details>
+<h3>Exercice 3 · Associations</h3><p>Calculer la résistance équivalente de \(60\) Ω et \(30\) Ω : a) en série ; b) en dérivation. c) Même question pour quatre résistances de \(100\) Ω en dérivation.</p>
+<details><summary>Voir le corrigé</summary><p>a) \(\mathbf{90}\) Ω.</p><p>b) \(\dfrac{60\times30}{90}=\mathbf{20}\) Ω.</p><p>c) \(\mathbf{25}\) Ω.</p></details>
+<h3>Exercice 4 · Circuit mixte</h3><p>\(R_1=10\) Ω est en série avec l'ensemble \(R_2=60\) Ω et \(R_3=30\) Ω en dérivation. Le tout est sous \(12\) V. Calculer l'intensité principale et celles dans \(R_2\) et \(R_3\).</p>
+<details><summary>Voir le corrigé</summary><p>\(R_{23}=20\) Ω ; \(R_{eq}=30\) Ω ; \(I=\dfrac{12}{30}=\mathbf{0{,}4}\) A.</p><p>\(U_{23}=20\times0{,}4=8\) V ; \(I_2=\dfrac8{60}\approx\mathbf{0{,}13}\) A ; \(I_3=\dfrac8{30}\approx\mathbf{0{,}27}\) A. Somme : \(0{,}4\) A.</p></details>
+<h3>Exercice 5 · Couleurs</h3><p>Donner la valeur d'un résistor marqué : marron, noir, orange, or ; puis les couleurs d'un résistor de \(560\) Ω.</p>
+<details><summary>Voir le corrigé</summary><p>\(10\times10^3=\mathbf{10\,000}\) Ω à \(5\,\%\) près.</p><p><b>Vert, bleu, marron.</b></p></details>
+<h3>Exercice 6 · Résistivité</h3><p>Un fil de cuivre (\(\rho=1{,}7\times10^{-8}\) Ω·m) mesure \(50\) m et a une section de \(1{,}5\ \text{mm}^2\). Calculer sa résistance.</p>
+<details><summary>Voir le corrigé</summary><p>\(R=\dfrac{1{,}7\times10^{-8}\times50}{1{,}5\times10^{-6}}\approx\mathbf{0{,}57}\) Ω.</p></details>
+<h3>Exercice 7 · DEL</h3><p>Une DEL (\(1{,}8\) V ; \(15\) mA) doit fonctionner sur une batterie de \(12\) V. Calculer la résistance de protection.</p>
+<details><summary>Voir le corrigé</summary><p>\(R=\dfrac{12-1{,}8}{0{,}015}=\mathbf{680}\) Ω.</p></details>
+<h3>Exercice 8 · Diviseur de tension</h3><p>\(R_1=2\) kΩ et \(R_2=1\) kΩ sont en série sous \(15\) V. Calculer la tension aux bornes de \(R_2\).</p>
+<details><summary>Voir le corrigé</summary><p>\(U_2=15\times\dfrac1{2+1}=\mathbf5\) V.</p></details>
+</section>
+<div><a class="back" href="tension.html">← Physique · Tension électrique</a> <a class="back" href="dipoles-actifs.html">Physique · Dipôles actifs →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

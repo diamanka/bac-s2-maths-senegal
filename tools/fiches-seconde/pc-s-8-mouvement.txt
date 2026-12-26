@@ -1,0 +1,70 @@
+# Physique · Généralités sur le mouvement | 🏃
+= À retenir
+- Le **mouvement est relatif** : on le décrit toujours par rapport à un corps de référence, le **référentiel**.
+- La **trajectoire** est l'ensemble des positions successives d'un point ; elle dépend du référentiel.
+- **Vitesse moyenne** : $v_m=\dfrac{d}{\Delta t}$. **Vitesse instantanée** : vitesse à un instant précis.
+- Le **vecteur vitesse** $\vec v$ est **tangent** à la trajectoire, dans le sens du mouvement.
+- **Mouvement rectiligne uniforme** (M.R.U.) : vecteur vitesse constant, $x=vt+x_0$.
+= Formules à connaître
+|Relation|Signification|Unités|
+|$v_m=\dfrac{d}{\Delta t}$|vitesse moyenne|m/s, m, s|
+|$1\ \text{m/s}=3{,}6\ \text{km/h}$|conversion| |
+|$v_i\approx\dfrac{M_{i-1}M_{i+1}}{2\tau}$|vitesse au point $M_i$ d'un enregistrement|$\tau$ : intervalle entre deux points|
+|$x=vt+x_0$|équation horaire du M.R.U.|m|
+|$\omega=\dfrac{\theta}{\Delta t}$ ; $v=R\omega$|mouvement circulaire uniforme|rad/s|
+|$T=\dfrac{2\pi}\omega$ ; $f=\dfrac1T$|période, fréquence|s, Hz|
+= Vocabulaire clé
+- **Mobile** : corps en mouvement. **Point matériel** : mobile réduit à un point.
+- **Référentiel terrestre** : lié au sol. **Géocentrique** : lié au centre de la Terre.
+- **Translation** : tout segment du solide reste parallèle à lui-même. **Rotation** : tous les points décrivent des cercles autour d'un axe.
+- **Uniforme** : la valeur de la vitesse est constante. **Accéléré**, **ralenti** (retardé) : elle augmente, elle diminue.
+= 1. La relativité du mouvement
+Un passager assis dans un car est **immobile** par rapport au car, mais **en mouvement** par rapport à la route. La valve d'une roue de vélo décrit un cercle par rapport au cadre, mais une suite d'arches (cycloïde) par rapport au sol.
+|Trajectoire|Mouvement|
+|droite|rectiligne|
+|cercle|circulaire|
+|courbe quelconque|curviligne|
+= 2. Exploiter un enregistrement
+svg:<svg viewBox="0 0 420 190" role="img" aria-label="Trois enregistrements de mouvements" font-family="system-ui,sans-serif" font-size="13"><g fill="#1b5fc4"><circle cx="30" cy="30" r="5"/><circle cx="90" cy="30" r="5"/><circle cx="150" cy="30" r="5"/><circle cx="210" cy="30" r="5"/><circle cx="270" cy="30" r="5"/><circle cx="330" cy="30" r="5"/></g><g fill="#1e8449"><circle cx="30" cy="90" r="5"/><circle cx="45" cy="90" r="5"/><circle cx="80" cy="90" r="5"/><circle cx="135" cy="90" r="5"/><circle cx="210" cy="90" r="5"/><circle cx="305" cy="90" r="5"/></g><g fill="#c0392b"><circle cx="30" cy="150" r="5"/><circle cx="125" cy="150" r="5"/><circle cx="200" cy="150" r="5"/><circle cx="255" cy="150" r="5"/><circle cx="290" cy="150" r="5"/><circle cx="305" cy="150" r="5"/></g><g fill="currentColor"><text x="24" y="56">points à égale distance : uniforme</text><text x="24" y="116">points de plus en plus espacés : accéléré</text><text x="24" y="176">points de plus en plus serrés : ralenti</text></g></svg>
+cap:Les points sont marqués à intervalles de temps égaux : leur espacement montre la vitesse.
+**Vitesse en $M_3$** : mesurer $M_2M_4$ sur le document, revenir à la longueur réelle, diviser par $2\tau$.
+= 3. Le vecteur vitesse
+|Caractéristique|Valeur|
+|origine|la position du mobile|
+|direction|la tangente à la trajectoire|
+|sens|celui du mouvement|
+|longueur|proportionnelle à la vitesse (échelle à préciser)|
+Dans un mouvement circulaire **uniforme**, la valeur de $v$ est constante mais $\vec v$ **change de direction** : le vecteur vitesse n'est pas constant.
+= 4. Le mouvement rectiligne uniforme
+repere: -1 6 -1 6 ; dte 1 1 b A ; dte -1 5 r B ; pt 2 3 R
+cap:Position x (km) en fonction du temps t (h) pour deux marcheurs A et B : ils se croisent en R (t = 2 h, x = 3 km).
+La pente de la droite est la vitesse. Une pente **négative** signifie que le mobile va dans le sens contraire de l'axe.
+= 5. Le mouvement circulaire uniforme
+Une aiguille des secondes fait un tour en $T=60$ s : $\omega=\dfrac{2\pi}{60}\approx0{,}105$ rad/s. Si elle mesure $10$ cm, sa pointe va à $v=0{,}10\times0{,}105\approx0{,}0105$ m/s, soit environ $1$ cm/s.
+=ex Exemple résolu : deux véhicules se croisent
+Un car part de Dakar à $60$ km/h vers Saint-Louis, distante de $270$ km ; au même instant une voiture part de Saint-Louis à $75$ km/h en sens inverse. Axe orienté de Dakar vers Saint-Louis : $x_1=60t$ et $x_2=270-75t$. Croisement : $60t=270-75t$, $t=\dfrac{270}{135}=2$ h, à $120$ km de Dakar.
+=meth Méthode type
+1. Choisir le référentiel, l'axe, l'origine des positions et l'origine des dates.
+2. Écrire l'équation horaire de chaque mobile, avec $x_0$ et le **signe** de $v$.
+3. Rencontre : $x_1=x_2$. Contrôler que $t$ est positif.
+=piege Pièges à éviter
+- La vitesse moyenne d'un aller-retour n'est pas la moyenne des deux vitesses.
+- Diviser au lieu de multiplier : de m/s vers km/h, on **multiplie** par $3{,}6$.
+- Oublier l'échelle du document ou écrire $\tau$ au lieu de $2\tau$.
+=exo Série d'exercices
+E [Relativité] Une fille marche vers l'avant dans une pirogue à $1$ m/s ; la pirogue avance à $3$ m/s par rapport à la rive. Quelle est sa vitesse par rapport à la rive ? Et si elle marche vers l'arrière ?
+C $3+1=\mathbf4$ m/s. // $3-1=\mathbf2$ m/s, toujours vers l'avant.
+E [Conversions] Convertir $90$ km/h et $5$ km/h en m/s ; $15$ m/s et $340$ m/s en km/h.
+C $\mathbf{25}$ m/s ; $\approx\mathbf{1{,}39}$ m/s. // $\mathbf{54}$ km/h ; $\mathbf{1\,224}$ km/h.
+E [Vitesse moyenne] Un car roule $1$ h à $80$ km/h, s'arrête $30$ min, puis roule $1$ h $30$ à $60$ km/h. Calculer sa vitesse moyenne sur tout le trajet.
+C Distance : $80+90=170$ km ; durée : $3$ h. // $v_m\approx\mathbf{56{,}7}$ km/h.
+E [Aller-retour] On fait l'aller à $60$ km/h et le retour à $40$ km/h sur une route de $120$ km. Vitesse moyenne ?
+C Durées $2$ h et $3$ h. $v_m=\dfrac{240}5=\mathbf{48}$ km/h, et non 50.
+E [Enregistrement] Les positions d'un mobile autoporteur sont marquées toutes les $40$ ms. $M_1M_2=1{,}2$ cm, $M_2M_3=1{,}6$ cm, $M_3M_4=2{,}0$ cm (échelle réelle), points alignés. Calculer les vitesses en $M_2$ et $M_3$. Nature du mouvement ?
+C $v_2=\dfrac{0{,}028}{0{,}080}=\mathbf{0{,}35}$ m/s ; $v_3=\dfrac{0{,}036}{0{,}080}=\mathbf{0{,}45}$ m/s. // **Rectiligne accéléré.**
+E [Équation horaire] Un mobile a pour équation $x=-4t+20$ (en m et s). Donner sa position initiale, sa vitesse, son sens, et la date où il passe à l'origine.
+C $x_0=20$ m ; $v=4$ m/s, dans le sens **contraire** de l'axe. // $-4t+20=0$ : $t=\mathbf5$ s.
+E [Poursuite] Un cycliste part à $8$ h à $15$ km/h. Une moto part du même endroit à $9$ h à $45$ km/h sur la même route. À quelle heure et où le rattrape-t-elle ?
+C Origine des dates à 9 h : $x_1=15t+15$, $x_2=45t$. $30t=15$, $t=0{,}5$ h. // À **9 h 30**, à **22,5 km** du départ.
+E [Rotation] Un ventilateur tourne à $300$ tours par minute ; ses pales mesurent $60$ cm. Calculer la fréquence, la période, la vitesse angulaire et la vitesse du bout d'une pale.
+C $f=\dfrac{300}{60}=5$ Hz ; $T=0{,}2$ s ; $\omega=10\pi\approx31{,}4$ rad/s. // $v=0{,}60\times31{,}4\approx\mathbf{18{,}8}$ m/s, soit environ 68 km/h.

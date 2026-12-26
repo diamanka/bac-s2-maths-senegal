@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Dipôles actifs – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔋</div><h1>Physique · Dipôles actifs</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 6 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un dipôle est <b>actif</b> si une tension existe entre ses bornes <b>même sans courant</b> : pile, batterie, dynamo, photopile (et moteur ou électrolyseur pour les récepteurs actifs).</li>
+<li>Un générateur linéaire est décrit par deux nombres : sa <b>force électromotrice</b> (f.é.m.) \(E\), en volts, et sa <b>résistance interne</b> \(r\), en ohms.</li>
+<li><b>Loi d'Ohm pour un générateur</b> : \(U_{PN}=E-rI\).</li>
+<li><b>Point de fonctionnement</b> : intersection des caractéristiques du générateur et du récepteur.</li>
+<li><b>Loi de Pouillet</b> (circuit série) : \(I=\dfrac{E}{R+r}\) s'il n'y a qu'un générateur et des conducteurs ohmiques.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Relation</th><th>Signification</th></tr>
+<tr><td>\(U_{PN}=E-rI\)</td><td>générateur en fonctionnement</td></tr>
+<tr><td>\(I=0\Rightarrow U_{PN}=E\)</td><td>circuit ouvert : on lit la f.é.m.</td></tr>
+<tr><td>\(I_{cc}=\dfrac Er\)</td><td>courant de court-circuit (\(U_{PN}=0\))</td></tr>
+<tr><td>\(U=E'+r'I\)</td><td>récepteur actif (moteur, électrolyseur)</td></tr>
+<tr><td>\(I=\dfrac{\sum E-\sum E'}{\sum R}\)</td><td>loi de Pouillet généralisée</td></tr>
+<tr><td>Série : \(E=E_1+E_2\), \(r=r_1+r_2\)</td><td>piles en série (même sens)</td></tr>
+<tr><td>\(n\) piles identiques en dérivation : \(E\), \(\dfrac rn\)</td><td>même f.é.m., résistance divisée</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Force électromotrice</b> : tension du générateur quand il ne débite pas.</li>
+<li><b>Générateur idéal de tension</b> : \(r=0\), tension constante.</li>
+<li><b>Force contre-électromotrice</b> \(E'\) : propre aux récepteurs actifs.</li>
+<li><b>Accumulateur</b> : générateur rechargeable ; une <b>pile</b> ordinaire ne l'est pas.</li>
+</ul>
+</section>
+<section class="box"><h2>1. La caractéristique d'une pile</h2>
+<div class="fig"><svg viewBox="0 0 338 294" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M59 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M103 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M147 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M235 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M279 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M323 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H323M59 279V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="47" y="250">0</text><text x="99" y="251">1</text><text x="46" y="196">1</text></g><path d="M15 15L323 169" stroke="#c0392b" stroke-width="2.6"/><text x="304" y="149" fill="#c0392b" font-weight="700">U</text><path d="M15 265.8L323 50.2" stroke="#1b5fc4" stroke-width="2.6"/><text x="285" y="68.2" fill="#1b5fc4" font-weight="700">R</text><circle cx="224" cy="119.5" r="4" fill="#c0392b"/><text x="231" y="112.5" fill="currentColor" font-weight="700">F</text><circle cx="59" cy="37" r="4" fill="#c0392b"/><text x="66" y="30" fill="currentColor" font-weight="700">E</text></svg>
+<p class="cap">U en volts, I en ampères. Rouge : pile (E = 4,5 V ; r = 0,5 Ω). Bleu : résistor de 0,7 Ω. F est le point de fonctionnement.</p></div>
+<p>La droite descend : plus la pile débite, plus sa tension baisse. L'<b>ordonnée à l'origine</b> est \(E\) ; la <b>pente</b> vaut \(-r\).</p>
+<p>Détermination : \(r=\left\lvert\dfrac{\Delta U}{\Delta I}\right\rvert\) entre deux points éloignés de la droite.</p>
+</section>
+<section class="box"><h2>2. Le point de fonctionnement</h2>
+<p>Le générateur et le récepteur sont reliés borne à borne : ils ont la <b>même tension</b> et la <b>même intensité</b>.</p>
+<p><b>Par le calcul</b> (figure ci-dessus) : \(4{,}5-0{,}5I=0{,}7I\), donc \(I=\dfrac{4{,}5}{1{,}2}=3{,}75\) A et \(U=0{,}7\times3{,}75\approx2{,}6\) V.</p>
+</section>
+<section class="box"><h2>3. Associer des générateurs</h2>
+<div class="fig"><svg viewBox="0 0 420 110" role="img" aria-label="Trois piles en série" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 50H90M106 50H200M216 50H310M326 50H400M90 26V74M106 37V63M200 26V74M216 37V63M310 26V74M326 37V63"/></g><g fill="currentColor" text-anchor="middle"><text x="80" y="20">+</text><text x="118" y="28">−</text><text x="190" y="20">+</text><text x="228" y="28">−</text><text x="300" y="20">+</text><text x="338" y="28">−</text><text x="98" y="96">1,5 V</text><text x="208" y="96">1,5 V</text><text x="318" y="96">1,5 V</text></g></svg>
+<p class="cap">Trois piles de 1,5 V en série, la borne − de l'une reliée à la borne + de la suivante : 4,5 V.</p></div>
+<p>En <b>opposition</b> (borne + contre borne +), les f.é.m. se <b>retranchent</b>. En <b>dérivation</b>, on n'associe que des générateurs <b>identiques</b> ; la batterie dure plus longtemps.</p>
+</section>
+<section class="box"><h2>4. Récepteurs actifs</h2>
+<p>Un moteur transforme l'énergie électrique en énergie mécanique : \(U=E'+r'I\). Un moteur <b>bloqué</b> ne tourne plus : \(E'=0\), l'intensité devient très grande et le moteur chauffe. Il faut couper tout de suite.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : trouver E et r</h2>
+<p>Une pile donne \(U=4{,}2\) V pour \(I=0{,}2\) A, et \(U=3{,}6\) V pour \(I=0{,}6\) A. \(r=\dfrac{4{,}2-3{,}6}{0{,}6-0{,}2}=1{,}5\) Ω. \(E=U+rI=4{,}2+0{,}3=4{,}5\) V. Court-circuit : \(I_{cc}=\dfrac{4{,}5}{1{,}5}=3\) A.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Remplacer les conducteurs ohmiques par leur résistance équivalente.</li>
+<li>Appliquer la loi de Pouillet pour trouver \(I\).</li>
+<li>Calculer la tension du générateur par \(U=E-rI\) et vérifier avec \(U=RI\).</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Confondre \(E\) (constante) et \(U_{PN}\) (dépend de \(I\)).</li>
+<li>Court-circuiter une batterie de voiture : plusieurs centaines d'ampères, risque de brûlure et d'explosion.</li>
+<li>Mettre en dérivation des piles différentes ou déchargées.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Reconnaître</h3><p>Classer en actifs ou passifs : pile, lampe, photopile, résistor, moteur, diode, batterie.</p>
+<details><summary>Voir le corrigé</summary><p>Actifs : pile, photopile, moteur, batterie.</p><p>Passifs : lampe, résistor, diode.</p></details>
+<h3>Exercice 2 · Loi d'Ohm</h3><p>Une batterie a \(E=12\) V et \(r=0{,}02\) Ω. Quelle est sa tension quand elle débite \(5\) A ? Et \(80\) A au démarrage de la voiture ?</p>
+<details><summary>Voir le corrigé</summary><p>\(12-0{,}02\times5=\mathbf{11{,}9}\) V.</p><p>\(12-0{,}02\times80=\mathbf{10{,}4}\) V : c'est pourquoi les phares faiblissent au démarrage.</p></details>
+<h3>Exercice 3 · Pouillet</h3><p>Une pile (\(E=9\) V ; \(r=1\) Ω) alimente un résistor de \(17\) Ω. Calculer \(I\) et la tension aux bornes du résistor.</p>
+<details><summary>Voir le corrigé</summary><p>\(I=\dfrac9{18}=\mathbf{0{,}5}\) A.</p><p>\(U=17\times0{,}5=\mathbf{8{,}5}\) V ; contrôle : \(9-1\times0{,}5=8{,}5\) V.</p></details>
+<h3>Exercice 4 · Mesures</h3><p>\(I\) (A) : 0 ; 0,5 ; 1 ; 1,5 et \(U\) (V) : 6 ; 5,6 ; 5,2 ; 4,8. Trouver \(E\), \(r\) et l'intensité de court-circuit.</p>
+<details><summary>Voir le corrigé</summary><p>\(E=\mathbf6\) V ; \(r=\dfrac{0{,}4}{0{,}5}=\mathbf{0{,}8}\) Ω.</p><p>\(I_{cc}=\dfrac6{0{,}8}=\mathbf{7{,}5}\) A.</p></details>
+<h3>Exercice 5 · Piles en série</h3><p>Une lampe torche contient quatre piles (\(1{,}5\) V ; \(0{,}25\) Ω) en série et une lampe assimilée à un résistor de \(11\) Ω. Calculer l'intensité. Et si une pile est montée à l'envers ?</p>
+<details><summary>Voir le corrigé</summary><p>\(E=6\) V, \(r=1\) Ω : \(I=\dfrac6{12}=\mathbf{0{,}5}\) A.</p><p>\(E=4{,}5-1{,}5=3\) V : \(I=\dfrac3{12}=\mathbf{0{,}25}\) A, la lampe éclaire beaucoup moins.</p></details>
+<h3>Exercice 6 · Dérivation</h3><p>Trois piles identiques (\(E=1{,}5\) V ; \(r=0{,}6\) Ω) sont en dérivation et alimentent \(R=1\) Ω. Calculer \(I\) et le courant fourni par chaque pile.</p>
+<details><summary>Voir le corrigé</summary><p>\(r_{eq}=0{,}2\) Ω ; \(I=\dfrac{1{,}5}{1{,}2}=\mathbf{1{,}25}\) A.</p><p>Chaque pile fournit \(\dfrac{1{,}25}3\approx\mathbf{0{,}42}\) A.</p></details>
+<h3>Exercice 7 · Moteur</h3><p>Un générateur (\(12\) V ; \(0{,}5\) Ω) alimente un moteur (\(E'=9\) V ; \(r'=1\) Ω). Calculer l'intensité, puis l'intensité si le moteur est bloqué.</p>
+<details><summary>Voir le corrigé</summary><p>\(I=\dfrac{12-9}{1{,}5}=\mathbf2\) A.</p><p>Bloqué : \(I=\dfrac{12}{1{,}5}=\mathbf8\) A : danger d'échauffement.</p></details>
+<h3>Exercice 8 · Graphique</h3><p>La caractéristique d'une pile passe par \((0\ ;\ 4{,}5\ \text{V})\) et \((3\ \text{A}\ ;\ 3\ \text{V})\). Trouver graphiquement, puis par le calcul, le point de fonctionnement avec un résistor de \(4\) Ω.</p>
+<details><summary>Voir le corrigé</summary><p>\(E=4{,}5\) V, \(r=\dfrac{1{,}5}3=0{,}5\) Ω.</p><p>\(4I=4{,}5-0{,}5I\) : \(I=\mathbf1\) A et \(U=\mathbf4\) V.</p></details>
+</section>
+<div><a class="back" href="dipoles-passifs.html">← Physique · Dipôles passifs</a> <a class="back" href="amplificateur-operationnel.html">Physique · Amplificateur opérationnel : amplification d’une tension →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

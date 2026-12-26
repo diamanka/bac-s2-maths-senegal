@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Généralités sur le courant électrique – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔌</div><h1>Physique · Généralités sur le courant électrique</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 2 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un <b>courant électrique</b> est un déplacement <b>ordonné</b> de porteurs de charge.</li>
+<li>Dans un <b>métal</b>, les porteurs sont les <b>électrons libres</b> ; dans une <b>solution</b>, ce sont les <b>ions</b> positifs et négatifs.</li>
+<li><b>Sens conventionnel</b> du courant : à l'extérieur du générateur, de la borne <b>+</b> vers la borne <b>−</b>. Les électrons vont en sens <b>inverse</b>.</li>
+<li>Le courant ne circule que dans un circuit <b>fermé</b>, formé de conducteurs et comprenant un générateur.</li>
+<li>Le courant a trois grands effets : <b>thermique</b>, <b>chimique</b> et <b>magnétique</b> (et aussi lumineux).</li>
+</ul>
+</section>
+<section class="box"><h2>Repères à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Appareil</th><th>Rôle</th><th>Symbole normalisé</th></tr>
+<tr><td>pile, accumulateur</td><td>générateur</td><td>un trait long (+) et un trait court (−)</td></tr>
+<tr><td>lampe</td><td>récepteur</td><td>cercle barré d'une croix</td></tr>
+<tr><td>interrupteur</td><td>ouvre ou ferme le circuit</td><td>trait incliné entre deux points</td></tr>
+<tr><td>résistor (conducteur ohmique)</td><td>récepteur</td><td>rectangle</td></tr>
+<tr><td>diode</td><td>laisse passer dans un seul sens</td><td>triangle contre une barre</td></tr>
+<tr><td>moteur</td><td>récepteur</td><td>cercle avec la lettre M</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Circuit série</b> : dipôles les uns à la suite des autres, une seule boucle. <b>Dérivation</b> : dipôles branchés entre les mêmes bornes.</li>
+<li><b>Électrolyte</b> : solution (ou liquide) qui conduit grâce à ses ions.</li>
+<li><b>Électrodes</b> : <b>anode</b> (reliée au +) et <b>cathode</b> (reliée au −) dans une cuve à électrolyse.</li>
+<li><b>Cation</b> : ion positif, va vers la cathode. <b>Anion</b> : ion négatif, va vers l'anode.</li>
+<li><b>Court-circuit</b> : liaison directe des deux bornes d'un dipôle par un conducteur.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Un circuit simple et son schéma</h2>
+<div class="fig"><svg viewBox="0 0 420 220" role="img" aria-label="Schéma d'un circuit avec pile, interrupteur et lampe" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M200 40H70V180H180M228 180H350V40H214M200 22V58M214 31V49"/><circle cx="350" cy="110" r="20" fill="var(--card,#fff)"/><path d="M336 96L364 124M364 96L336 124"/><path d="M180 180L222 162"/></g><circle cx="180" cy="180" r="4" fill="currentColor"/><circle cx="228" cy="180" r="4" fill="currentColor"/><path d="M130 40H112M122 34L110 40L122 46" stroke="#c0392b" stroke-width="3" fill="none"/><g fill="currentColor"><text x="186" y="18">+</text><text x="218" y="24">−</text><text x="378" y="114">L</text><text x="196" y="204">interrupteur (ouvert)</text></g><text x="104" y="28" fill="#c0392b" font-weight="700">I</text><text x="78" y="112" fill="#1b5fc4" font-size="13">électrons : sens contraire de I</text></svg>
+<p class="cap">Le courant I sort par la borne + ; ici l'interrupteur est ouvert, la lampe est éteinte.</p></div>
+</section>
+<section class="box"><h2>2. La nature du courant</h2>
+<ul>
+<li><b>Métaux</b> : sans générateur, les électrons libres s'agitent en désordre. Avec un générateur, ils glissent tous dans le même sens, très lentement (moins d'un millimètre par seconde). La lampe s'allume pourtant aussitôt, car <b>tous</b> les électrons du circuit se mettent en mouvement ensemble.</li>
+<li><b>Électrolytes</b> : double déplacement ; les cations vont vers la cathode, les anions vers l'anode. L'eau pure conduit très mal, l'eau salée conduit bien.</li>
+<li><b>Gaz</b> : isolants dans les conditions ordinaires ; ils conduisent quand ils sont ionisés (éclair, tube fluorescent).</li>
+</ul>
+</section>
+<section class="box"><h2>3. Les effets du courant</h2>
+<div class="fig"><svg viewBox="0 0 420 316" role="img" aria-label="Les effets du courant électrique" font-family="system-ui,sans-serif"><path d="M100 40V48H20V282" stroke="currentColor" stroke-width="2" fill="none"/><rect x="60" y="6" width="300" height="34" rx="10" fill="#1d2540"/><text x="210" y="28" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Les effets du courant électrique</text><path d="M20 88H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="56" width="150" height="65" rx="8" fill="#1b5fc4"/><text x="115" y="93" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Thermique</text><rect x="196" y="56" width="216" height="65" rx="8" fill="#1b5fc4" fill-opacity=".14" stroke="#1b5fc4"/><text x="204" y="77" text-anchor="start" fill="currentColor" font-size="13">le conducteur s&#x27;échauffe :</text><text x="204" y="93" text-anchor="start" fill="currentColor" font-size="13">fer à repasser, réchaud,</text><text x="204" y="109" text-anchor="start" fill="currentColor" font-size="13">fusible</text><path d="M20 153H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="129" width="150" height="48" rx="8" fill="#1e8449"/><text x="115" y="158" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Chimique</text><rect x="196" y="129" width="216" height="48" rx="8" fill="#1e8449" fill-opacity=".14" stroke="#1e8449"/><text x="204" y="149" text-anchor="start" fill="currentColor" font-size="13">électrolyse, recharge d&#x27;une</text><text x="204" y="166" text-anchor="start" fill="currentColor" font-size="13">batterie, dépôt de métal</text><path d="M20 218H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="185" width="150" height="65" rx="8" fill="#b9770e"/><text x="115" y="222" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Magnétique</text><rect x="196" y="185" width="216" height="65" rx="8" fill="#b9770e" fill-opacity=".14" stroke="#b9770e"/><text x="204" y="206" text-anchor="start" fill="currentColor" font-size="13">l&#x27;aiguille d&#x27;une boussole</text><text x="204" y="222" text-anchor="start" fill="currentColor" font-size="13">dévie : électroaimant,</text><text x="204" y="238" text-anchor="start" fill="currentColor" font-size="13">moteur</text><path d="M20 282H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="258" width="150" height="48" rx="8" fill="#7d3c98"/><text x="115" y="287" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Lumineux</text><rect x="196" y="258" width="216" height="48" rx="8" fill="#7d3c98" fill-opacity=".14" stroke="#7d3c98"/><text x="204" y="278" text-anchor="start" fill="currentColor" font-size="13">lampe, diode</text><text x="204" y="295" text-anchor="start" fill="currentColor" font-size="13">électroluminescente (DEL)</text></svg>
+<p class="cap">Les effets du courant électrique</p></div>
+<p>L'effet thermique ne dépend pas du sens du courant ; les effets <b>chimique</b> et <b>magnétique</b> en dépendent.</p>
+</section>
+<section class="box"><h2>4. Montages en série et en dérivation</h2>
+<div class="tbl"><table>
+<tr><th>Montage</th><th>Si une lampe grille</th><th>Éclat</th><th>Usage</th></tr>
+<tr><td>série</td><td>toutes s'éteignent</td><td>plus faible quand on ajoute des lampes</td><td>guirlandes simples</td></tr>
+<tr><td>dérivation</td><td>les autres restent allumées</td><td>inchangé</td><td>installation de la maison</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>5. La sécurité</h2>
+<p>Le corps humain est conducteur, surtout quand la peau est mouillée. La tension du secteur au Sénégal est de <b>230 V, 50 Hz</b> : elle peut tuer.</p>
+<ul>
+<li>Ne jamais toucher un fil dénudé ni une prise avec les mains mouillées.</li>
+<li>Couper le <b>disjoncteur</b> avant toute réparation, même pour changer une lampe.</li>
+<li><b>Victime en contact avec le courant</b> : ne pas la toucher ; couper d'abord le courant, puis appeler les secours (sapeurs-pompiers : 18).</li>
+<li><b>Fusible</b> et <b>disjoncteur</b> coupent le circuit si le courant est trop fort ; ne jamais remplacer un fusible par un fil de cuivre.</li>
+</ul>
+</section>
+<section class="box ex"><h2>Exemple résolu : analyser un circuit</h2>
+<p>Une pile alimente deux lampes \(L_1\) et \(L_2\) en dérivation. On dévisse \(L_1\) : \(L_2\) reste allumée, car elle forme toujours une boucle fermée avec la pile. Si les lampes étaient en série, \(L_2\) s'éteindrait.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Dessiner le circuit en rectangle, avec les symboles normalisés et des fils droits.</li>
+<li>Partir de la borne + et suivre le courant jusqu'à la borne −.</li>
+<li>À chaque <b>nœud</b>, le courant se partage : c'est une dérivation.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Confondre le sens du courant et celui des électrons dans un métal.</li>
+<li>Dire que le courant est « usé » par la lampe : il est le même avant et après.</li>
+<li>Penser que l'eau est toujours bonne conductrice : ce sont les <b>ions dissous</b> qui conduisent.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Vrai ou faux</h3><p>a) Dans un métal, les ions se déplacent. b) Hors du générateur, le courant va du + au −. c) Un circuit ouvert laisse passer un courant faible. d) L'effet thermique dépend du sens du courant.</p>
+<details><summary>Voir le corrigé</summary><p>a) <b>Faux</b>, ce sont les électrons libres. b) <b>Vrai</b>. c) <b>Faux</b>, aucun courant. d) <b>Faux</b>.</p></details>
+<h3>Exercice 2 · Porteurs</h3><p>Dans une solution contenant des ions \(\text{Cu}^{2+}\) et \(\text{SO}_4^{2-}\), vers quelle électrode chaque ion se dirige-t-il ? Quel est le sens du courant dans la solution ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\text{Cu}^{2+}\) (cation) va vers la <b>cathode</b>, \(\text{SO}_4^{2-}\) vers l'<b>anode</b>.</p><p>Le courant va de l'anode vers la cathode, comme les cations.</p></details>
+<h3>Exercice 3 · Effets</h3><p>Quel effet du courant utilise-t-on principalement dans : un fer à repasser, une grue électromagnétique de ferraille, le chromage d'un pare-chocs, une DEL ?</p>
+<details><summary>Voir le corrigé</summary><p>Thermique ; magnétique ; chimique ; lumineux.</p></details>
+<h3>Exercice 4 · Schéma</h3><p>Faire le schéma d'un circuit avec une pile, un interrupteur qui commande tout, et deux lampes en dérivation. Que se passe-t-il si une lampe grille ?</p>
+<details><summary>Voir le corrigé</summary><p>L'interrupteur est placé sur la branche de la pile, <b>avant</b> le nœud ; les deux lampes sont entre les mêmes nœuds.</p><p>L'autre lampe <b>continue de briller</b>.</p></details>
+<h3>Exercice 5 · Diode</h3><p>Une diode est montée en série avec une pile et une lampe. La lampe est éteinte ; quand on retourne la pile, elle s'allume. Expliquer.</p>
+<details><summary>Voir le corrigé</summary><p>La diode ne laisse passer le courant que dans un sens (<b>sens passant</b>). D'abord en sens bloqué, elle devient passante quand on inverse la pile.</p></details>
+<h3>Exercice 6 · Sécurité</h3><p>Un élève remplace un fusible qui fond souvent par un fil de cuivre épais. Pourquoi est-ce dangereux ?</p>
+<details><summary>Voir le corrigé</summary><p>Le fil ne fondra plus : en cas de surintensité ou de court-circuit, les fils de l'installation chauffent et peuvent provoquer un <b>incendie</b>. Il faut chercher la cause et remettre un fusible du bon calibre.</p></details>
+<h3>Exercice 7 · Court-circuit</h3><p>Dans un circuit série pile, \(L_1\), \(L_2\), on relie par un fil les deux bornes de \(L_1\). Que deviennent \(L_1\) et \(L_2\) ?</p>
+<details><summary>Voir le corrigé</summary><p>\(L_1\) est court-circuitée : elle <b>s'éteint</b>.</p><p>\(L_2\) reçoit un courant plus fort : elle <b>brille davantage</b> (et peut griller).</p></details>
+<h3>Exercice 8 · Raisonner</h3><p>Les électrons avancent dans un fil à environ \(0{,}1\) mm/s. Combien de temps un électron met-il pour parcourir \(2\) m ? Pourquoi la lampe s'allume-t-elle tout de suite ?</p>
+<details><summary>Voir le corrigé</summary><p>\(t=\dfrac{2000}{0{,}1}=20\,000\) s, soit environ <b>5 h 33 min</b>.</p><p>Les électrons sont déjà présents partout dans le circuit et se mettent en mouvement presque <b>en même temps</b>.</p></details>
+</section>
+<div><a class="back" href="electrisation.html">← Physique · Phénomènes d’électrisation</a> <a class="back" href="intensite.html">Physique · Intensité du courant électrique →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

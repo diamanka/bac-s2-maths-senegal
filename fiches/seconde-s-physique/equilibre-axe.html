@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Équilibre d’un solide mobile autour d’un axe – Fiche leçon Seconde S · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🎡</div><h1>Physique · Équilibre d’un solide mobile autour d’un axe</h1><p>Fiche leçon · Seconde S · Physique-chimie · Leçon 12 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/s/physique/#fiches">← Physique-chimie, Seconde S</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Une force fait <b>tourner</b> un solide autour d'un axe si sa droite d'action ne coupe pas l'axe et ne lui est pas parallèle.</li>
+<li>Le <b>moment</b> mesure cet effet de rotation : \(\mathcal M_\Delta(\vec F)=F\times d\), où \(d\) (le <b>bras de levier</b>) est la distance entre l'axe et la <b>droite d'action</b>.</li>
+<li>Le moment est compté <b>positif</b> dans le sens choisi, <b>négatif</b> dans l'autre. Unité : N·m.</li>
+<li><b>Théorème des moments</b> : à l'équilibre, la <b>somme algébrique des moments est nulle</b>.</li>
+<li><b>Couple</b> : deux forces parallèles, de sens contraires et de même intensité ; son moment est \(F\times D\).</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Relation</th><th>Signification</th></tr>
+<tr><td>\(\mathcal M_\Delta(\vec F)=\pm F\,d\)</td><td>moment d'une force ; \(d\) en mètres</td></tr>
+<tr><td>\(\sum\mathcal M_\Delta(\vec F)=0\)</td><td>condition d'équilibre de rotation</td></tr>
+<tr><td>\(F_1d_1=F_2d_2\)</td><td>levier en équilibre</td></tr>
+<tr><td>\(\mathcal M=F\times D\)</td><td>couple ; \(D\) : distance des deux droites d'action</td></tr>
+<tr><td>\(F=P\)</td><td>poulie fixe (change seulement la direction)</td></tr>
+<tr><td>\(F=\dfrac P2\)</td><td>poulie mobile (brins parallèles)</td></tr>
+<tr><td>\(F\times R=P\times r\)</td><td>treuil : rayon \(R\) de la manivelle, \(r\) du tambour</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Axe de rotation</b> \((\Delta)\) : droite autour de laquelle tourne le solide (gonds, clou, pivot).</li>
+<li><b>Levier</b> : barre mobile autour d'un axe ; <b>force motrice</b> (l'utilisateur) et <b>force résistante</b> (la charge).</li>
+<li><b>Bras de levier</b> : distance <b>perpendiculaire</b> entre l'axe et la droite d'action.</li>
+</ul>
+</section>
+<section class="box"><h2>1. L'effet de rotation</h2>
+<p>Pour ouvrir une porte, il est plus facile de pousser <b>loin des gonds</b>, et <b>perpendiculairement</b> à la porte. Une force dirigée vers les gonds, ou parallèle à l'axe, ne fait pas tourner la porte : son moment est nul.</p>
+</section>
+<section class="box"><h2>2. Le théorème des moments</h2>
+<div class="fig"><svg viewBox="0 0 420 210" role="img" aria-label="Levier en équilibre" font-family="system-ui,sans-serif" font-size="14"><path d="M30 90H390" stroke="#8d6e63" stroke-width="9"/><path d="M280 95L262 130H298Z" fill="#455a64"/><g stroke-width="3.6"><path d="M40 92V142" stroke="#1b5fc4"/><path d="M380 92V190" stroke="#c0392b"/></g><path d="M33 136L40 150L47 136Z" fill="#1b5fc4"/><path d="M373 184L380 198L387 184Z" fill="#c0392b"/><path d="M40 60H280M50 55L40 60L50 65M270 55L280 60L270 65" stroke="#1b5fc4" fill="none"/><path d="M280 60H380M290 55L280 60L290 65M370 55L380 60L370 65" stroke="#c0392b" fill="none"/><g font-weight="700"><text x="138" y="50" fill="#1b5fc4">d₁ = 1,2 m</text><text x="294" y="50" fill="#c0392b">d₂ = 0,5 m</text><text x="54" y="146" fill="#1b5fc4">F₁ = 200 N</text><text x="292" y="190" fill="#c0392b">F₂ = 480 N</text><text x="274" y="150" fill="currentColor">Δ</text></g></svg>
+<p class="cap">F₁ × d₁ = 200 × 1,2 = 240 N·m et F₂ × d₂ = 480 × 0,5 = 240 N·m : le levier est en équilibre.</p></div>
+<p>Avec un petit effort loin de l'axe, on soulève une grande charge proche de l'axe. Mais on ne gagne pas de travail : la main se déplace davantage que la charge.</p>
+</section>
+<section class="box"><h2>3. Les trois genres de leviers</h2>
+<div class="tbl"><table>
+<tr><th>Genre</th><th>Au milieu</th><th>Exemples</th></tr>
+<tr><td>1er</td><td>l'<b>axe</b></td><td>balance, ciseaux, pied-de-biche</td></tr>
+<tr><td>2e</td><td>la <b>charge</b></td><td>brouette, décapsuleur, casse-noix</td></tr>
+<tr><td>3e</td><td>la <b>force motrice</b></td><td>pince à épiler, avant-bras, balai</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>4. Équilibre général d'un solide</h2>
+<p>Un solide est en équilibre complet si <b>deux</b> conditions sont vraies :</p>
+<ol>
+<li>\(\sum\vec F=\vec0\) (il ne se déplace pas) ;</li>
+<li>\(\sum\mathcal M_\Delta(\vec F)=0\) (il ne tourne pas).</li>
+</ol>
+<p>La <b>réaction de l'axe</b> passe par l'axe : son moment est nul. On la trouve avec la première condition.</p>
+</section>
+<section class="box"><h2>5. Poulies et treuils</h2>
+<p>Une poulie fixe change la <b>direction</b> de l'effort (puits). Une poulie mobile <b>divise l'effort par deux</b>, mais il faut tirer deux fois plus de corde. Le treuil d'un puits : \(F=P\times\dfrac rR\).</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : la brouette</h2>
+<p>Une brouette chargée pèse \(600\) N ; son centre de gravité est à \(0{,}5\) m de l'axe de la roue, les poignées à \(1{,}5\) m. \(F\times1{,}5=600\times0{,}5\) : \(F=200\) N. La roue supporte le reste : \(R=600-200=400\) N.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<ol>
+<li>Bilan des forces ; repérer l'axe et choisir un sens positif.</li>
+<li>Pour chaque force : tracer la <b>droite d'action</b>, puis la perpendiculaire issue de l'axe ; calculer le moment avec son signe.</li>
+<li>Écrire que la somme est nulle ; résoudre.</li>
+<li>Réaction de l'axe : \(\sum\vec F=\vec0\).</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Prendre la distance de l'axe au <b>point d'application</b> au lieu de la distance à la droite d'action.</li>
+<li>Oublier le <b>poids de la barre</b>, appliqué en son milieu si elle est homogène.</li>
+<li>Garder les distances en centimètres quand le moment est demandé en N·m.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Série d'exercices</h2>
+<h3>Exercice 1 · Moment</h3><p>On pousse une porte à \(80\) cm des gonds avec une force de \(25\) N perpendiculaire. Calculer le moment. Quelle force faut-il à \(20\) cm des gonds pour le même effet ?</p>
+<details><summary>Voir le corrigé</summary><p>\(25\times0{,}8=\mathbf{20}\) N·m.</p><p>\(\dfrac{20}{0{,}2}=\mathbf{100}\) N.</p></details>
+<h3>Exercice 2 · Balançoire</h3><p>Awa (\(300\) N) est assise à \(2\) m de l'axe d'une planche. Où doit s'asseoir son frère (\(400\) N) pour l'équilibre ?</p>
+<details><summary>Voir le corrigé</summary><p>\(300\times2=400\times d\) : \(d=\mathbf{1{,}5}\) m, de l'autre côté.</p></details>
+<h3>Exercice 3 · Direction oblique</h3><p>Une force de \(40\) N est appliquée à l'extrémité d'une clé de \(30\) cm en faisant un angle de \(30°\) avec la clé. Calculer le moment.</p>
+<details><summary>Voir le corrigé</summary><p>\(d=0{,}30\times\sin30°=0{,}15\) m. \(\mathcal M=40\times0{,}15=\mathbf6\) N·m.</p></details>
+<h3>Exercice 4 · Barre homogène</h3><p>Une barre de \(4\) m et de poids \(80\) N repose sur un pivot placé à \(1\) m de son extrémité \(A\). Quelle charge faut-il accrocher en \(A\) pour qu'elle soit horizontale ? Quelle est alors la réaction du pivot ?</p>
+<details><summary>Voir le corrigé</summary><p>Le poids s'applique au milieu, à \(1\) m du pivot : \(P_A\times1=80\times1\), \(P_A=\mathbf{80}\) N.</p><p>\(R=80+80=\mathbf{160}\) N.</p></details>
+<h3>Exercice 5 · Treuil</h3><p>Un treuil de puits a un tambour de rayon \(10\) cm et une manivelle de \(40\) cm. Quel effort pour monter un seau de \(15\) kg (\(g=9{,}8\)) ?</p>
+<details><summary>Voir le corrigé</summary><p>\(F=147\times\dfrac{10}{40}\approx\mathbf{36{,}8}\) N.</p></details>
+<h3>Exercice 6 · Couple</h3><p>Un conducteur exerce sur un volant de \(40\) cm de diamètre deux forces opposées de \(15\) N, tangentes au volant. Calculer le moment du couple.</p>
+<details><summary>Voir le corrigé</summary><p>\(15\times0{,}40=\mathbf6\) N·m.</p></details>
+<h3>Exercice 7 · Poulies</h3><p>Un maçon monte un sac de \(50\) kg (\(g=10\)). Quel effort avec une poulie fixe ? Avec une poulie mobile ? Quelle longueur de corde tire-t-il dans chaque cas pour monter le sac de \(3\) m ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\mathbf{500}\) N et \(3\) m.</p><p>\(\mathbf{250}\) N et \(6\) m.</p></details>
+<h3>Exercice 8 · Portique</h3><p>Une barre horizontale de \(2\) m, de poids \(60\) N, est articulée en \(O\) contre un mur ; son autre extrémité \(A\) est tenue par un fil qui fait \(30°\) avec la barre. Calculer la tension du fil.</p>
+<details><summary>Voir le corrigé</summary><p>Bras de levier du fil : \(2\sin30°=1\) m.</p><p>\(T\times1=60\times1\) : \(T=\mathbf{60}\) N.</p></details>
+</section>
+<div><a class="back" href="equilibre-trois-forces.html">← Physique · Équilibre d’un solide soumis à des forces non parallèles</a> <a class="back" href="propagation-lumiere.html">Physique · Propagation rectiligne de la lumière →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Liste des leçons du programme national de sciences physiques de Seconde S (telle que la diffusent les professeurs, dont le site physiquechimie.godaddysites.com). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

@@ -1,0 +1,61 @@
+# Physique · Réflexion de la lumière | 🪞
+= À retenir
+- La **réflexion** est le renvoi de la lumière dans une direction **bien déterminée** par une surface polie (miroir, eau calme). La **diffusion** la renvoie dans toutes les directions.
+- **1re loi de Descartes** : le rayon réfléchi est dans le **plan d'incidence** (formé par le rayon incident et la normale).
+- **2e loi** : l'angle de réflexion est **égal** à l'angle d'incidence, $r=i$.
+- Un **miroir plan** donne d'un objet réel une image **virtuelle**, **symétrique** de l'objet par rapport au miroir et de **même taille**.
+- **Retour inverse** : la lumière suit le même chemin dans les deux sens.
+= Formules à connaître
+|Relation|Signification|
+|$i=r$|angles mesurés **avec la normale**|
+|$HA'=HA$|image et objet à la même distance du miroir|
+|$D=180°-2i$|déviation du rayon|
+|miroir qui tourne de $\alpha$|le rayon réfléchi tourne de $2\alpha$|
+|miroir reculé de $d$|l'image recule de $2d$|
+|deux miroirs perpendiculaires|$3$ images d'un objet|
+= Vocabulaire clé
+- **Point d'incidence** $I$ : point où le rayon touche le miroir.
+- **Normale** : droite perpendiculaire au miroir en $I$.
+- **Image virtuelle** : on la voit dans le miroir, mais on ne peut pas la recevoir sur un écran.
+- **Champ d'un miroir** : région de l'espace visible dans le miroir pour une position de l'œil.
+= 1. Les lois de la réflexion
+svg:<svg viewBox="0 0 420 200" role="img" aria-label="Lois de la réflexion sur un miroir plan" font-family="system-ui,sans-serif" font-size="15"><path d="M40 160H380" stroke="#1b5fc4" stroke-width="4"/><g stroke="#1b5fc4"><path d="M60 162L50 174M100 162L90 174M140 162L130 174M180 162L170 174M220 162L210 174M260 162L250 174M300 162L290 174M340 162L330 174"/></g><path d="M210 160V20" stroke="currentColor" stroke-dasharray="6 5"/><path d="M90 40L210 160" stroke="#c0392b" stroke-width="3"/><path d="M210 160L330 40" stroke="#1e8449" stroke-width="3"/><path d="M144 104L160 110L150 94Z" fill="#c0392b"/><path d="M279 91L274 107L263 96Z" fill="#1e8449"/><path d="M182 132A40 40 0 0 1 210 120M210 120A40 40 0 0 1 238 132" fill="none" stroke="#7d3c98" stroke-width="2.6"/><g font-weight="700"><text x="188" y="112" fill="#7d3c98">i</text><text x="224" y="112" fill="#7d3c98">r</text><text x="40" y="34" fill="#c0392b">rayon incident</text><text x="300" y="30" fill="#1e8449">rayon réfléchi</text><text x="216" y="186" fill="currentColor">I</text><text x="152" y="18" fill="currentColor">normale</text></g></svg>
+cap:Les angles i et r se mesurent entre le rayon et la normale : i = r.
+= 2. L'image donnée par un miroir plan
+svg:<svg viewBox="0 0 420 220" role="img" aria-label="Construction de l'image A' de A dans un miroir plan" font-family="system-ui,sans-serif" font-size="15"><path d="M220 15V205" stroke="#1b5fc4" stroke-width="4"/><circle cx="100" cy="60" r="5" fill="#c0392b"/><circle cx="340" cy="60" r="5" fill="#c0392b" fill-opacity=".5"/><path d="M100 60H340" stroke="currentColor" stroke-dasharray="4 4"/><path d="M100 60L220 118L110 172" stroke="#d68910" stroke-width="2.8" fill="none"/><path d="M220 118L340 60" stroke="#d68910" stroke-width="2" stroke-dasharray="6 5"/><path d="M170 94L154 92L159 82ZM160 147L176 145L171 135Z" fill="#d68910"/><path d="M80 176Q95 160 112 172Q97 192 80 176Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="102" cy="174" r="4" fill="currentColor"/><g fill="currentColor" font-weight="700"><text x="82" y="50">A</text><text x="350" y="56">A'</text><text x="226" y="52">H</text><text x="228" y="138">I</text><text x="60" y="206">œil</text></g></svg>
+cap:Pour l'œil, le rayon réfléchi semble venir de A', symétrique de A par rapport au miroir.
+**Construire un rayon qui va de $A$ à l'œil** : placer $A'$, joindre $A'$ à l'œil ; cette droite coupe le miroir en $I$ ; tracer $A\to I\to$ œil.
+L'image d'un objet étendu est inversée **gauche-droite** : c'est pourquoi le mot AMBULANCE est écrit à l'envers sur certains véhicules.
+= 3. Le champ d'un miroir
+C'est la région limitée par les droites issues de $O'$ (symétrique de l'œil) et passant par les bords du miroir. Il est plus grand si on s'approche ou si le miroir est plus grand. Un miroir **bombé** (rétroviseur extérieur) donne un champ plus large, mais fait paraître les objets **plus loin**.
+= 4. Applications
+- Rétroviseurs, périscope (deux miroirs parallèles inclinés à 45°), miroirs de coiffeur.
+- **Catadioptres** des vélos : deux ou trois miroirs perpendiculaires renvoient la lumière vers sa source.
+- **Fours solaires** : miroirs courbes qui concentrent la lumière du Soleil.
+=ex Exemple résolu : se voir en entier
+Un élève de $1{,}70$ m, dont les yeux sont à $1{,}60$ m du sol, se place devant un miroir vertical. Pour voir ses pieds, le bas du miroir doit être au plus à $\dfrac{1{,}60}2=0{,}80$ m ; pour voir le haut de sa tête, le haut du miroir doit être au moins à $\dfrac{1{,}60+1{,}70}2=1{,}65$ m. Hauteur minimale : $0{,}85$ m, la **moitié de sa taille**, quelle que soit la distance.
+=meth Méthode type
+1. Tracer la normale en $I$ avant de mesurer les angles.
+2. Pour une image : construire le **symétrique** point par point.
+3. Pour un trajet : passer par l'image, tracer en trait plein devant le miroir et en **pointillés** derrière.
+=piege Pièges à éviter
+- Mesurer l'angle entre le rayon et le **miroir** au lieu de la normale.
+- Placer l'image « sur » le miroir : elle est **derrière**, à la même distance que l'objet.
+- Tracer en trait plein les rayons derrière le miroir.
+=exo Série d'exercices
+E [Angles] Un rayon fait un angle de $35°$ avec la **surface** d'un miroir. Donner $i$, $r$ et l'angle entre les rayons incident et réfléchi.
+C $i=90-35=\mathbf{55°}$ ; $r=\mathbf{55°}$ ; angle $=\mathbf{110°}$.
+E [Image] Une bougie de $12$ cm est placée à $30$ cm d'un miroir plan vertical. Donner la position, la taille et la nature de l'image. On recule la bougie de $20$ cm : de combien l'image s'éloigne-t-elle de la bougie ?
+C À $30$ cm derrière le miroir, $12$ cm, **virtuelle**. // Distance objet–image : $60$ puis $100$ cm : elle augmente de $\mathbf{40}$ cm.
+E [Rotation] Un rayon arrive sous une incidence de $20°$. On tourne le miroir de $10°$ de façon à augmenter l'incidence. De quel angle tourne le rayon réfléchi ?
+C Avant : angle entre rayons $40°$ ; après : $i=30°$, $60°$. // Il tourne de $\mathbf{20°}$, le double.
+E [Construction] $A$ est à $4$ cm d'un miroir et $B$ à $2$ cm, du même côté ; leurs projections $H$ et $K$ sur le miroir sont distantes de $9$ cm. À quelle distance de $H$ se trouve le point d'incidence du rayon qui va de $A$ à $B$ ?
+C Triangles semblables : $\dfrac{HI}{IK}=\dfrac42=2$ et $HI+IK=9$. // $HI=\mathbf6$ cm.
+E [Plus court chemin] Avec les données précédentes, calculer la longueur du trajet $A\to I\to B$ et la comparer à $A'B$.
+C $AI=\sqrt{16+36}=\sqrt{52}$, $IB=\sqrt{4+9}=\sqrt{13}$ : total $3\sqrt{13}\approx10{,}8$ cm. // $A'B=\sqrt{9^2+6^2}=\sqrt{117}=3\sqrt{13}$ : **égal**. C'est le plus court chemin passant par le miroir.
+E [Diffusion] Pourquoi voit-on une feuille blanche de toutes les places de la classe, alors qu'on ne voit le reflet du Soleil dans une vitre que d'un seul endroit ?
+C La feuille est rugueuse : elle **diffuse** la lumière dans toutes les directions. // La vitre, polie, la **réfléchit** dans une seule direction.
+E [Deux miroirs] Un rayon arrive sur un miroir $M_1$ avec $i=30°$, puis sur un miroir $M_2$ perpendiculaire à $M_1$. Quel est l'angle d'incidence sur $M_2$ ? Quelle est la direction du rayon final ?
+C $90-30=\mathbf{60°}$. // Le rayon final est **parallèle** au rayon initial et de sens contraire : c'est le principe du catadioptre.
+E [Recul] Une fille marche vers un miroir à $1$ m/s. À quelle vitesse s'approche-t-elle de son image ?
+C L'image avance aussi vers le miroir à $1$ m/s : la distance diminue de $\mathbf2$ m par seconde.

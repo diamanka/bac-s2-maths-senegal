@@ -1,0 +1,71 @@
+# Physique · Tension électrique | 📶
+= À retenir
+- La **tension** $U_{AB}$ entre deux points est la **différence de potentiel** : $U_{AB}=V_A-V_B$.
+- Unité : le **volt** (V). Elle se mesure avec un **voltmètre** branché **en dérivation**.
+- $U_{BA}=-U_{AB}$ : la tension est une grandeur **algébrique**, représentée par une flèche.
+- **En dérivation**, la tension est **la même** aux bornes de chaque branche.
+- **En série**, les tensions **s'ajoutent** (loi d'additivité, ou loi des mailles).
+= Formules à connaître
+|Relation|Quand ?|
+|$U_{AB}=V_A-V_B$|définition|
+|$U_{AC}=U_{AB}+U_{BC}$|additivité|
+|Somme algébrique des tensions d'une maille $=0$|loi des mailles|
+|$U_m$ : valeur maximale ; $T$ : période (s)|tension périodique|
+|$f=\dfrac1T$|fréquence en hertz (Hz)|
+|$U_{eff}=\dfrac{U_m}{\sqrt2}$|tension **sinusoïdale** : valeur lue au voltmètre|
+|$U=$ sensibilité verticale $\times$ nombre de divisions|oscilloscope|
+|$T=$ base de temps $\times$ nombre de divisions|oscilloscope|
+= Vocabulaire clé
+- **Potentiel** $V$ : « niveau électrique » d'un point ; seules les différences se mesurent. La **masse** est le point choisi comme $V=0$.
+- **Maille** : chemin fermé dans un circuit.
+- **Tension continue** : constante. **Tension alternative** : prend des valeurs positives puis négatives.
+- **Oscilloscope** : appareil qui dessine la tension en fonction du temps.
+= 1. Une image : la hauteur d'eau
+L'eau coule du point haut vers le point bas ; le courant va, hors du générateur, du potentiel le plus élevé vers le plus bas. La tension est la « différence de hauteur ». Il peut y avoir une tension **sans courant** : aux bornes d'une pile non branchée ou d'un interrupteur ouvert.
+|Source|Tension|
+|pile ronde|$1{,}5$ V|
+|téléphone (chargeur USB)|$5$ V|
+|batterie de voiture|$12$ V|
+|secteur au Sénégal|$230$ V|
+|lignes à haute tension|$90$ à $225$ kV|
+Une tension supérieure à environ $50$ V en alternatif est **dangereuse** (moins encore en milieu humide).
+= 2. Mesurer une tension
+svg:<svg viewBox="0 0 420 220" role="img" aria-label="Voltmètre en dérivation aux bornes d'une lampe" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M200 34H60V120H190M230 120H360V34H214M200 16V52M214 25V43M130 120V186H188M232 186H290V120"/><circle cx="210" cy="120" r="20"/><path d="M196 106L224 134M224 106L196 134"/><circle cx="210" cy="186" r="22"/></g><g fill="currentColor"><circle cx="130" cy="120" r="4"/><circle cx="290" cy="120" r="4"/><text x="203" y="192" font-size="18" font-weight="700">V</text><text x="122" y="110">A</text><text x="286" y="110">B</text></g><path d="M282 82H140M150 76L138 82L150 88" stroke="#c0392b" stroke-width="2.6" fill="none"/><text x="194" y="74" fill="#c0392b" font-weight="700">U AB</text></svg>
+cap:Le voltmètre est en dérivation ; la flèche de la tension U_AB pointe vers A.
+Mêmes règles que pour l'ampèremètre : calibre le plus grand d'abord, borne + du côté du potentiel le plus élevé, lecture $\times\dfrac{\text{calibre}}{\text{divisions}}$.
+= 3. Les lois des tensions
+- **Série** : $U_{pile}=U_{L_1}+U_{L_2}$. Avec $U_{pile}=9$ V et $U_{L_1}=5{,}5$ V, $U_{L_2}=3{,}5$ V.
+- **Dérivation** : $U_{pile}=U_{L_1}=U_{L_2}$.
+- **Loi des mailles** : on choisit un sens de parcours ; une flèche tension rencontrée par sa pointe compte $+$, par son talon $-$ (ou l'inverse, mais toujours la même règle).
+- Aux bornes d'un **fil** ou d'un interrupteur fermé : $U=0$. Aux bornes d'un interrupteur **ouvert** : toute la tension du générateur.
+= 4. Les tensions variables
+svg:<svg viewBox="0 0 420 210" role="img" aria-label="Tension sinusoïdale sur l'écran d'un oscilloscope" font-family="system-ui,sans-serif" font-size="13"><rect x="10" y="10" width="400" height="160" fill="#0f2d1c"/><path d="M50 10V170M90 10V170M130 10V170M170 10V170M210 10V170M250 10V170M290 10V170M330 10V170M370 10V170M10 50H410M10 90H410M10 130H410" stroke="#7fd6a2" stroke-opacity=".35"/><path d="M10 90Q50 -30 90 90T170 90T250 90T330 90T410 90" fill="none" stroke="#fdef42" stroke-width="3"/><path d="M90 158H250M100 153L90 158L100 163M240 153L250 158L240 163" stroke="#fff" fill="none"/><text x="150" y="152" fill="#fff">T = 4 divisions</text><path d="M50 90V30M45 40L50 30L55 40" stroke="#fff" fill="none"/><text x="56" y="28" fill="#fff">Um = 1,5 division</text><text x="10" y="194" fill="currentColor">5 V par division ; 5 ms par division</text></svg>
+cap:Écran d'oscilloscope : Um = 1,5 × 5 = 7,5 V ; T = 4 × 5 = 20 ms ; f = 50 Hz.
+$U_{eff}=\dfrac{7{,}5}{\sqrt2}\approx5{,}3$ V. Pour le secteur : $U_{eff}=230$ V, donc $U_m=230\sqrt2\approx325$ V et $f=50$ Hz.
+=ex Exemple résolu : les potentiels d'un circuit
+Une pile de $9$ V a sa borne − à la masse. En série : lampe entre $P$ et $M$ ($U_{PM}=6$ V), résistor entre $M$ et $N$. $V_N=0$, $V_P=9$ V, $V_M=V_P-U_{PM}=3$ V, et $U_{MN}=V_M-V_N=3$ V. Contrôle : $6+3=9$.
+=meth Méthode type
+1. Flécher chaque tension : $U_{AB}$ a sa pointe en $A$.
+2. Écrire la loi des mailles, puis remplacer par les valeurs avec leur signe.
+3. Oscilloscope : compter les divisions, multiplier par la sensibilité, puis calculer $f$.
+=piege Pièges à éviter
+- Confondre $U_{AB}$ et $U_{BA}$.
+- Brancher un voltmètre en série : le courant devient presque nul, le circuit ne fonctionne plus.
+- Oublier de convertir les millisecondes en secondes pour calculer $f$.
+=exo Série d'exercices
+E [Potentiels] $V_A=12$ V, $V_B=5$ V, $V_C=-3$ V. Calculer $U_{AB}$, $U_{BC}$, $U_{CA}$ et vérifier la loi des mailles.
+C $U_{AB}=7$ V ; $U_{BC}=8$ V ; $U_{CA}=-15$ V. // $7+8-15=\mathbf0$.
+E [Série] Trois lampes identiques sont en série avec un générateur de $12$ V. Quelle est la tension aux bornes de chacune ? L'une est court-circuitée : que deviennent les tensions ?
+C $\dfrac{12}3=\mathbf4$ V. // Lampe court-circuitée : $0$ V ; les deux autres : $\mathbf6$ V chacune.
+E [Dérivation] Dans une maison, un ventilateur et un téléviseur sont branchés sur deux prises. Quelle tension reçoivent-ils ? Pourquoi ce montage ?
+C $230$ V chacun (dérivation). // Chaque appareil reçoit sa tension normale et fonctionne **indépendamment** des autres.
+E [Lecture] Un voltmètre a les calibres $3$ V, $10$ V, $30$ V et $100$ divisions. On mesure environ $7$ V. Quel calibre choisir ? L'aiguille indique $72$ : quelle est la tension ?
+C Calibre **10 V**. // $U=\dfrac{72\times10}{100}=\mathbf{7{,}2}$ V.
+E [Maille] Dans une maille $ABCDA$, $U_{AB}=4$ V, $U_{BC}=-2$ V, $U_{CD}=5$ V. Calculer $U_{DA}$, puis $U_{AC}$.
+C $U_{AB}+U_{BC}+U_{CD}+U_{DA}=0$ : $U_{DA}=\mathbf{-7}$ V. // $U_{AC}=4-2=\mathbf2$ V.
+E [Oscilloscope] Sensibilité $2$ V/div, base de temps $1$ ms/div. Le signal sinusoïdal a une hauteur totale (crête à crête) de $6$ divisions et une période de $5$ divisions. Calculer $U_m$, $U_{eff}$, $T$ et $f$.
+C $U_m=3\times2=\mathbf6$ V ; $U_{eff}=\dfrac6{\sqrt2}\approx\mathbf{4{,}2}$ V. // $T=\mathbf5$ ms ; $f=\dfrac1{0{,}005}=\mathbf{200}$ Hz.
+E [Interrupteur] Un circuit série comprend une pile de $4{,}5$ V, une lampe et un interrupteur ouvert. Quelle tension lit-on aux bornes de la lampe ? De l'interrupteur ? Et quand il est fermé (fils parfaits) ?
+C Ouvert : lampe $0$ V (pas de courant), interrupteur $\mathbf{4{,}5}$ V. // Fermé : lampe $\mathbf{4{,}5}$ V environ, interrupteur $0$ V.
+E [Circuit mixte] Un générateur de $15$ V alimente un résistor $R$ en série avec deux lampes identiques en dérivation. La tension de $R$ est $9$ V. Quelle est la tension de chaque lampe ? Si le courant dans $R$ est $0{,}6$ A, quelle est l'intensité dans chaque lampe ?
+C $15-9=\mathbf6$ V pour chacune. // Loi des nœuds : $\mathbf{0{,}3}$ A chacune.
