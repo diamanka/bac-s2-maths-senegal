@@ -2972,3 +2972,11 @@ Approfondissement de la leçon 12 (programme CNHG 2004) dans S1, S2, L’1 et L2
 
 ### 26/12/2026 — Dot, 11 h 35 Paris : Première G7, répartition de la population mondiale
 Données réelles ONU WPP 2024, Population and Vital Statistics Report 2026 tableau 1 p.4 (PDF p.7) : six grandes régions disjointes, effectifs milieu 2023 et 2024 en milliers. Monde 8 161 973 milliers en 2024, Asie 58,89 %, Afrique 18,56 %, cumul sur effectifs 77,46 %, distinction effectif/part/densité, taux/points ; exemple d’une part asiatique qui baisse malgré l’augmentation nette de population. Ne pas extrapoler les causes ou les projections à partir de deux observations. Deux commentaires originaux corrigés, tableau et SVG autonome inspecté à 360 px, étiquette des données fictives précisée pour conserver les sources réelles ANSD antérieures. Quatre fiches S1/S2/L’1/L2, sept activités et cinq anciens corrigés byte-identiques par fiche ; génération 667/667 et deux index identiques avant, uniquement quatre pages modifiées après, H12 préservé. Cache v923. Aucun PDF Bac, corrigé historique, cours BFEM/concours ou accueil modifié. Attendre la vérification publique du lot H12, puis vérifier Pages et parcours mobiles G7 avant annonce.
+
+
+### 26/12/2026 — Claude, 12 h Paris : nouveau fil d'actualités de l'accueil (validé par Ousmane)
+Ousmane a validé la maquette puis la mise en place. **Ne pas revenir au fil unique ni au défilement automatique.** Code : `fil-actualites.js` et `fil-actualites.css`, partagés par `index.html` et la page `actualites/`. L'ancien code du fil est retiré de `accueil-prototype.js/.css`.
+- Trois blocs : « À ne pas manquer » (`a_venir`, date limite, disparaît seul), « Nouveau sur le site » (3 derniers `categories: ["site"]`), « Actualités » (5, puis bouton vers `actualites/`).
+- Ajouter une annonce : `tools/accueil-fil-manuel.json` (`choisi: true` = 5 jours d'avance sur les flux automatiques). Le flux quotidien `maj-fil-actualites.py` est inchangé.
+- Un style par élément : pastille pleine (catégorie), gras coloré (sujet avant « : »), texte normal (explication), italique (source), chasse fixe (date).
+- Téléphone : dates limites sous la recherche ; ordinateur : « Sujet au hasard » et « Le site en chiffres » dans la colonne de gauche.

@@ -9,6 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site-nav.css"><script defer src="site-nav.js"></script>
 <link rel="stylesheet" href="accueil-prototype.css">
+<link rel="stylesheet" href="fil-actualites.css"><script defer src="fil-actualites.js"></script>
 <style>
 
 :root{--paper:#f2f8fc;--ink:#16212e;--ink-2:#54627a;--line:#d5e2ec;--accent:#fdef42;--signal:#e31b23;--green:#00853f;--blue:#1b5fc4;--blue-2:#1b3a6b;--blue-tint:#dcebf7;--grid-line:rgba(22,33,46,.055);--radius:7px}
@@ -49,6 +50,7 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
 <h1>Réviser et s’entraîner, <em>du collège à l’université.</em></h1>
 
 <div class="ap-top">
+  <div class="ap-gauche">
   <section class="ap-panel" aria-labelledby="ap-finder-title">
     <h2 id="ap-finder-title">Je suis en…</h2>
     <div class="ap-finder">
@@ -83,34 +85,23 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
       </p>
     </div>
   </section>
+  </div>
 
-  <aside class="ap-panel" id="ap-feed" aria-labelledby="ap-feed-title">
-    <div class="ap-feed-head">
-      <h2 id="ap-feed-title">Actualités</h2>
-      <button class="ap-pause" id="ap-pause" type="button" aria-pressed="false">Pause</button>
-    </div>
-    <div class="ap-filters" id="ap-filters" role="group" aria-label="Filtrer les actualités">
-      <button type="button" aria-pressed="true">Tout</button>
-      <button type="button" aria-pressed="false" data-filter="education">Éducation</button>
-      <button type="button" aria-pressed="false" data-filter="concours">Concours</button>
-      <button type="button" aria-pressed="false" data-filter="universites">Universités</button>
-      <button type="button" aria-pressed="false" data-filter="site">Nouveautés du site</button>
-      <button type="button" aria-pressed="false" data-filter="autres">Autres</button>
-    </div>
-    <div class="ap-pin" id="ap-pin">
-      <div class="ap-kicker">À la une</div>
-      <span class="ap-badge ap-badge-education">Éducation</span>
-      <a class="ap-title ap-title-plain" href="https://officedubac.sn/2026/06/30/epreuves-bac-gen-2026/" target="_blank" rel="noopener">Épreuves du baccalauréat général 2026 publiées par l’Office du bac</a>
-      <span class="ap-meta">30 juin 2026 · Office du baccalauréat</span>
-    </div>
-    <div class="ap-viewport is-static" id="ap-viewport">
-      <div class="ap-track" id="ap-track">
-        <a class="ap-item ap-item-education" href="https://mirador.education.gouv.sn/" target="_blank" rel="noopener"><span class="ap-badge ap-badge-education">Éducation</span><b class="ap-title ap-title-split"><span class="ap-subject ap-subject-education">Mirador :</span> <span class="ap-desc">déclarations des postes susceptibles d’être vacants ouvertes jusqu’au 21 janvier 2027</span></b><span class="ap-meta">Depuis le 21 décembre 2026 · Mirador (MEN)</span></a>
-        <a class="ap-item ap-item-concours" href="https://esp.sn/resultats-selection-esp-inpg-session-2026/" target="_blank" rel="noopener"><span class="ap-badge ap-badge-concours">Concours</span><b class="ap-title ap-title-split"><span class="ap-subject ap-subject-concours">ESP :</span> <span class="ap-desc">liste des candidats retenus après la sélection ESP-INPG, session 2026</span></b><span class="ap-meta">10 novembre 2026 · École supérieure polytechnique</span></a>
-        <a class="ap-item ap-item-education" href="https://www.seneweb.com/fr/news/Education/sante-education-bien-etre-des-tout-petits-thies-veut-faire-de-la-petite-enfance-une-priorite_n_999007232.html" target="_blank" rel="noopener"><span class="ap-badge ap-badge-education">Éducation</span><b class="ap-title ap-title-split"><span class="ap-subject ap-subject-education">Thiès :</span> <span class="ap-desc">les acteurs de la petite enfance appellent à en faire une priorité</span></b><span class="ap-meta">23 décembre 2026 · Seneweb</span></a>
-        <a class="ap-item ap-item-universites" href="universites/"><span class="ap-badge ap-badge-universites">Universités</span><b class="ap-title ap-title-split"><span class="ap-subject ap-subject-universites">Annuaire des universités :</span> <span class="ap-desc">UN-CHK, URDFS et référence officielle du MESRI</span></b><span class="ap-meta">25 décembre 2026 · Annales Bac Sénégal</span></a>
-      </div>
-    </div>
+  <aside id="ap-feed" aria-label="Actualités">
+    <section class="fa fa-bloc fa-urgent" id="fa-urgent" aria-labelledby="fa-urgent-t" hidden>
+      <h2 id="fa-urgent-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M12 7v5l3 3"/></svg>À ne pas manquer</h2>
+      <div class="fa-liste"></div>
+    </section>
+    <section class="fa fa-bloc fa-nouveau" id="fa-nouveau" aria-labelledby="fa-nouveau-t" hidden>
+      <h2 id="fa-nouveau-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3-5.5-3-5.5 3 1-6.3L3 9.7l6.2-.9z"/></svg>Nouveau sur le site</h2>
+      <div class="fa-liste"></div>
+    </section>
+    <section class="fa fa-bloc" id="fa-actu" aria-labelledby="fa-actu-t">
+      <h2 id="fa-actu-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/></svg>Actualités</h2>
+      <div class="fa-filtres" role="group" aria-label="Filtrer les actualités" hidden><button type="button" data-k="tout" aria-pressed="true">Tout</button><button type="button" data-k="education" class="fa-education" aria-pressed="false">École</button><button type="button" data-k="concours" class="fa-concours" aria-pressed="false">Concours</button><button type="button" data-k="universites" class="fa-universites" aria-pressed="false">Université</button></div>
+      <div class="fa-liste"></div>
+      <a class="fa-tout" href="actualites/">Voir toutes les actualités</a>
+    </section>
   </aside>
 </div>
 
@@ -176,27 +167,31 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
    juste sous « Je suis en… », et le fil « Actualités » descend en bas de page, pour ne pas avoir
    à faire défiler toute la liste d’actualités. Les blocs sont déplacés dans le DOM (et non par
    « order » CSS) pour que l’ordre de lecture et de tabulation suive l’ordre affiché.
-   Au-dessus de 860 px, la structure d’origine est rétablie. Demande d’Ousmane, 26/12/2026. */
+   « À ne pas manquer » (dates limites) reste juste sous la recherche.
+   Au-dessus de 860 px, « Sujet au hasard » et « Le site en chiffres » remplissent la colonne de gauche, sous la recherche. Demande d’Ousmane, 26/12/2026. */
 (function(){
   var main=document.querySelector("main.wrap");if(!main)return;
   var top=main.querySelector(":scope > .ap-top");if(!top)return;
-  var finder=top.querySelector(":scope > section.ap-panel");
+  var finder=top.querySelector(":scope > .ap-gauche");
   var feed=document.getElementById("ap-feed");
+  var urgent=document.getElementById("fa-urgent");
   var hasard=main.querySelector(".ap-hasard"),stats=main.querySelector(".ap-stats");
-  if(!finder||!feed||!hasard||!stats)return;
+  if(!finder||!feed||!urgent||!hasard||!stats)return;
   var mq=window.matchMedia("(max-width:860px)");
   function apply(){
     var focus=document.activeElement;
     if(mq.matches){
-      if(feed.parentNode===main&&hasard.previousElementSibling===top)return;
-      top.parentNode.insertBefore(hasard,top.nextSibling);
+      if(feed.parentNode===main&&urgent.previousElementSibling===top)return;
+      main.insertBefore(urgent,top.nextSibling);
+      main.insertBefore(hasard,urgent.nextSibling);
       main.insertBefore(stats,hasard.nextSibling);
       main.appendChild(feed);
     }else{
-      if(feed.parentNode===top&&hasard.previousElementSibling!==stats)return;
+      if(feed.parentNode===top&&hasard.parentNode===finder)return;
       top.appendChild(feed);
-      main.appendChild(hasard);
-      main.appendChild(stats);
+      feed.insertBefore(urgent,feed.firstChild);
+      finder.appendChild(hasard);
+      finder.appendChild(stats);
     }
     if(focus&&focus!==document.body&&focus.focus&&(hasard.contains(focus)||stats.contains(focus)||feed.contains(focus))){try{focus.focus({preventScroll:true})}catch(e){}}
   }

@@ -1,5 +1,5 @@
 {
-  "note": "Annonces manuelles prioritaires du fil d'actualités de l'accueil. Elles passent avant les flux automatiques, ne sont jamais retirées pour ancienneté et gardent leur ordre. « epinglé » désigne l'élément « À la une ».",
+  "note": "Annonces manuelles prioritaires du fil d'actualités de l'accueil. Elles passent avant les flux automatiques, ne sont jamais retirées pour ancienneté et gardent leur ordre. « epinglé » désigne l'élément « À la une ». « a_venir » alimente le bloc « À ne pas manquer » : « date » est la date limite, l’annonce disparaît toute seule ensuite.",
   "epinglé": "mirador-postes-2026",
   "filtres": [
     {
@@ -33,18 +33,8 @@
       "date": "2026-12-21",
       "date_libelle": "Depuis le 21 décembre 2026",
       "source": "Mirador (MEN)",
-      "url": "https://mirador.education.gouv.sn/"
-    },
-    {
-      "id": "mirador-fin-postes-2027",
-      "categories": [
-        "education"
-      ],
-      "titre": "Enseignants : fin des déclarations des postes susceptibles d’être vacants",
-      "date": "2027-01-21",
-      "date_libelle": "21 janvier 2027, 23 h 59",
-      "source": "Mirador (MEN)",
-      "url": "https://mirador.education.gouv.sn/"
+      "url": "https://mirador.education.gouv.sn/",
+      "choisi": true
     },
     {
       "id": "esogn-2027",
@@ -55,7 +45,8 @@
       "date": "2026-12-24",
       "date_libelle": "24 décembre 2026",
       "source": "Gendarmerie nationale",
-      "url": "https://esogn.gendarmerie.sn/"
+      "url": "https://esogn.gendarmerie.sn/",
+      "choisi": true
     },
     {
       "id": "ugb-recteur-2026",
@@ -66,18 +57,20 @@
       "date": "2026-12-22",
       "date_libelle": "22 décembre 2026",
       "source": "MESRI",
-      "url": "https://mesrisenegal.sn/article/appel-public-a-candidatures-pour-le-poste-de-recteur-de-l-ugb"
+      "url": "https://mesrisenegal.sn/article/appel-public-a-candidatures-pour-le-poste-de-recteur-de-l-ugb",
+      "choisi": true
     },
     {
       "id": "fsjp-rentree-l1-2027",
       "categories": [
         "universites"
       ],
-      "titre": "UCAD – FSJP : les nouveaux bacheliers de Licence 1 démarrent les cours le lundi 11 janvier 2027",
+      "titre": "UCAD, droit : les nouveaux bacheliers de Licence 1 démarrent les cours le lundi 11 janvier 2027",
       "date": "2026-12-21",
       "date_libelle": "21 décembre 2026",
       "source": "FSJP (UCAD)",
-      "url": "https://fsjp.ucad.sn/sites/default/files/FMPO_documentsTelecharges/NOTE%20D%27INFORMATION%20CONCERNANT%20LES%20NOUVEAUX%20BACHELIERS.pdf"
+      "url": "https://fsjp.ucad.sn/sites/default/files/FMPO_documentsTelecharges/NOTE%20D%27INFORMATION%20CONCERNANT%20LES%20NOUVEAUX%20BACHELIERS.pdf",
+      "choisi": true
     },
     {
       "id": "decpc-session-2027",
@@ -88,7 +81,8 @@
       "date": "2026-12-21",
       "date_libelle": "Depuis le 21 décembre 2026",
       "source": "DECPC",
-      "url": "https://decpc.net/"
+      "url": "https://decpc.net/",
+      "choisi": true
     },
     {
       "id": "bourses-reclamations-2025-2026",
@@ -99,7 +93,8 @@
       "date": "2026-12-16",
       "date_libelle": "16 décembre 2026",
       "source": "MESRI – Direction des Bourses",
-      "url": "https://mesrisenegal.sn/article/communique-paiement-des-reclamations-d-octobre-2025-a-septembre-2026"
+      "url": "https://mesrisenegal.sn/article/communique-paiement-des-reclamations-d-octobre-2025-a-septembre-2026",
+      "choisi": true
     },
     {
       "id": "esp-inpg-2026",
@@ -110,7 +105,8 @@
       "date": "2026-11-10",
       "date_libelle": "10 novembre 2026",
       "source": "École supérieure polytechnique",
-      "url": "https://esp.sn/resultats-selection-esp-inpg-session-2026/"
+      "url": "https://esp.sn/resultats-selection-esp-inpg-session-2026/",
+      "choisi": true
     },
     {
       "id": "concours-physique-2026",
@@ -121,7 +117,8 @@
       "date": "2026-12-20",
       "date_libelle": "20 décembre 2026",
       "source": "Seneweb",
-      "url": "https://www.seneweb.com/fr/news/Education/concours-national-de-physique-miser-sur-les-meilleurs-eleves-pour-promouvoir-les-sciences_n_999006939.html"
+      "url": "https://www.seneweb.com/fr/news/Education/concours-national-de-physique-miser-sur-les-meilleurs-eleves-pour-promouvoir-les-sciences_n_999006939.html",
+      "choisi": true
     },
     {
       "id": "petite-enfance-thies",
@@ -132,7 +129,8 @@
       "date": "2026-12-23",
       "date_libelle": "23 décembre 2026",
       "source": "Seneweb",
-      "url": "https://www.seneweb.com/fr/news/Education/sante-education-bien-etre-des-tout-petits-thies-veut-faire-de-la-petite-enfance-une-priorite_n_999007232.html"
+      "url": "https://www.seneweb.com/fr/news/Education/sante-education-bien-etre-des-tout-petits-thies-veut-faire-de-la-petite-enfance-une-priorite_n_999007232.html",
+      "choisi": true
     },
     {
       "id": "uasz-1000-lits",
@@ -143,7 +141,8 @@
       "date": "2026-12-21",
       "date_libelle": "21 décembre 2026",
       "source": "APS",
-      "url": "https://aps.sn/ziguinchor-luniversite-assane-seck-receptionne-un-pavillon-de-1000-lits-et-un-complexe-medico-social/"
+      "url": "https://aps.sn/ziguinchor-luniversite-assane-seck-receptionne-un-pavillon-de-1000-lits-et-un-complexe-medico-social/",
+      "choisi": true
     },
     {
       "id": "kaolack-scientifiques",
@@ -154,7 +153,8 @@
       "date": "2026-12-16",
       "date_libelle": "16 décembre 2026",
       "source": "APS",
-      "url": "https://aps.sn/kaolack-44-des-eleves-sortant-des-colleges-orientes-vers-les-series-scientifiques-inspecteur-dacademie/"
+      "url": "https://aps.sn/kaolack-44-des-eleves-sortant-des-colleges-orientes-vers-les-series-scientifiques-inspecteur-dacademie/",
+      "choisi": true
     },
     {
       "id": "site-geo-echanges",
@@ -165,7 +165,8 @@
       "date": "2026-12-25",
       "date_libelle": "25 décembre 2026",
       "source": "Annales Bac Sénégal",
-      "url": "fiches/premiere-s2-histoire-geographie/geo-21.html"
+      "url": "fiches/premiere-s2-histoire-geographie/geo-21.html",
+      "choisi": true
     },
     {
       "id": "site-universites",
@@ -176,7 +177,8 @@
       "date": "2026-12-25",
       "date_libelle": "25 décembre 2026",
       "source": "Annales Bac Sénégal",
-      "url": "universites/"
+      "url": "universites/",
+      "choisi": true
     },
     {
       "id": "site-geo-industrie",
@@ -187,7 +189,8 @@
       "date": "2026-12-25",
       "date_libelle": "25 décembre 2026",
       "source": "Annales Bac Sénégal",
-      "url": "fiches/premiere-s2-histoire-geographie/geo-17.html"
+      "url": "fiches/premiere-s2-histoire-geographie/geo-17.html",
+      "choisi": true
     },
     {
       "id": "site-fastef-2024",
@@ -199,17 +202,68 @@
       "date": "2026-12-25",
       "date_libelle": "25 décembre 2026",
       "source": "Annales Bac Sénégal",
-      "url": "concours/fastef/"
+      "url": "concours/fastef/",
+      "choisi": true
+    },
+    {
+      "id": "bfem-francais-corriges-2026",
+      "categories": [
+        "site"
+      ],
+      "titre": "BFEM, français : les textes suivis de questions sont corrigés",
+      "date": "2026-12-26",
+      "date_libelle": "26 décembre 2026",
+      "source": "Annales Bac Sénégal",
+      "url": "college/bfem/francais/",
+      "choisi": true
+    },
+    {
+      "id": "bfem-fiches-espagnol-arabe-2026",
+      "categories": [
+        "site"
+      ],
+      "titre": "BFEM, espagnol et arabe : 26 fiches et 104 exercices corrigés",
+      "date": "2026-12-26",
+      "date_libelle": "26 décembre 2026",
+      "source": "Annales Bac Sénégal",
+      "url": "college/bfem/",
+      "choisi": true
+    },
+    {
+      "id": "concours-corriges-2026",
+      "categories": [
+        "site"
+      ],
+      "titre": "Concours : les corrigés rédigés sont en ligne",
+      "date": "2026-12-26",
+      "date_libelle": "26 décembre 2026",
+      "source": "Annales Bac Sénégal",
+      "url": "concours/",
+      "choisi": true
     }
   ],
   "a_venir": [
     {
-      "titre": "Enseignants : fin des déclarations des postes susceptibles d’être vacants",
+      "titre": "Mirador : déclaration des postes susceptibles d’être vacants (enseignants)",
       "date": "2027-01-21",
       "date_libelle": "21 janvier 2027, 23 h 59",
+      "categories": [
+        "education"
+      ],
       "source": "Mirador (MEN)",
       "url": "https://mirador.education.gouv.sn/",
       "public": "Enseignants"
+    },
+    {
+      "titre": "Gendarmerie : concours d’entrée à l’École des sous-officiers (ESOGN 2027)",
+      "date": "2027-01-31",
+      "date_libelle": "31 janvier 2027",
+      "categories": [
+        "concours"
+      ],
+      "source": "Gendarmerie nationale",
+      "url": "https://esogn.gendarmerie.sn/",
+      "public": "Candidats"
     }
   ]
 }

@@ -1,0 +1,36 @@
+/* Fil d'actualités : accueil (3 blocs) et page actualites/. Demande d'Ousmane, 26/12/2026.
+   Un style par élément : catégorie = pastille pleine, sujet = gras coloré, explication = texte normal,
+   source = italique, date = chasse fixe. */
+.fa{--fa-education:#1b3a6b;--fa-concours:#9a2a22;--fa-universites:#0b5f57;--fa-site:#4b2f9e;--fa-autres:#7a4a00;--fa-on:#fff;--fa-carte:var(--paper)}
+[data-theme="dark"] .fa{--fa-education:#9cc0ff;--fa-concours:#ffb0a8;--fa-universites:#6fd6c8;--fa-site:#c3b8ff;--fa-autres:#f0c27a;--fa-on:#101822}
+.fa-education{--c:var(--fa-education)}.fa-concours{--c:var(--fa-concours)}.fa-universites{--c:var(--fa-universites)}.fa-site{--c:var(--fa-site)}.fa-autres{--c:var(--fa-autres)}
+.fa-bloc{background:var(--fa-carte);border:1px solid var(--line);border-radius:12px;padding:.95rem 1rem;margin:0 0 1rem}
+.fa-bloc[hidden]{display:none}
+.fa-bloc h2{display:flex;align-items:center;gap:.5rem;font-size:1.3rem;line-height:1.25;margin:0 0 .55rem}
+.fa-bloc h2 svg{flex:none;width:1.35rem;height:1.35rem}
+.fa-urgent{border:2px solid #d98a00}
+.fa-urgent h2 svg{color:#a45f00}.fa-nouveau h2 svg{color:var(--fa-site)}
+[data-theme="dark"] .fa-urgent{border-color:#c98a1c}[data-theme="dark"] .fa-urgent h2 svg{color:#ffce73}
+.fa-filtres{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .5rem}
+.fa-filtres button{min-height:44px;padding:.3rem .8rem;border-radius:999px;border:1.5px solid var(--c,var(--blue));background:transparent;color:var(--c,var(--blue));font:inherit;font-weight:600;cursor:pointer}
+.fa-filtres button[aria-pressed="true"]{background:var(--c,var(--blue));color:var(--fa-on)}
+.fa-item{display:block;padding:.75rem .1rem .75rem .8rem;border-top:1px solid var(--line);box-shadow:inset 4px 0 0 var(--c);text-decoration:none;color:var(--ink)}
+.fa-urgent .fa-item{display:flex;gap:.8rem;align-items:center;box-shadow:none;padding-left:0}
+.fa-item:hover,.fa-item:focus-visible{background:var(--blue-tint)}
+.fa-corps{display:block;min-width:0;overflow-wrap:anywhere}
+.fa-cat{display:inline-block;padding:.1rem .55rem;border-radius:999px;background:var(--c);color:var(--fa-on);font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;font-weight:600;line-height:1.5;margin:0 0 .3rem}
+.fa-titre{display:block;line-height:1.4}
+.fa-sujet{font-weight:600;color:var(--c);font-size:1.06em}
+.fa-expl{font-weight:400;color:var(--ink)}
+.fa-bas{display:flex;flex-wrap:wrap;gap:.15rem .9rem;margin-top:.35rem;line-height:1.45}
+.fa-source,.fa-date{display:inline-flex;align-items:baseline;gap:.35rem;color:var(--ink-2)}
+.fa-source{font-style:italic;font-size:.92rem}
+.fa-date{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78rem}
+.fa-source svg,.fa-date svg{flex:none;width:.9rem;height:.9rem;align-self:center}
+.fa-jours{flex:0 0 4.3rem;text-align:center;border-radius:10px;padding:.4rem .2rem;background:#ffecc4;color:#6b3d00;font-size:.78rem;line-height:1.25}
+.fa-jours b{display:block;font-size:1.45rem;line-height:1.15}
+.fa-jours.fa-proche{background:#fbd9d5;color:#8a1a12}
+[data-theme="dark"] .fa-jours{background:#40300f;color:#ffdc9a}[data-theme="dark"] .fa-jours.fa-proche{background:#4a1f1c;color:#ffc9c3}
+.fa-tout{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:.7rem;border-radius:var(--radius,7px);background:var(--blue);color:#fff;font-weight:600;text-decoration:none}
+[data-theme="dark"] .fa-tout{color:#101822}
+.fa-vide{color:var(--ink-2);padding:.8rem 0}
