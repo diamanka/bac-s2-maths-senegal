@@ -82,16 +82,35 @@ function footer(){
  f.classList.add("lvl-foot");
 }
 function bind(nav){
- var touch=window.matchMedia&&matchMedia("(hover:none)").matches;
- function closeAll(){nav.querySelectorAll("li.open").forEach(function(l){l.classList.remove("open")})}
+ /* Tactile : le premier tap sur Collège, Lycée ou Concours ouvre le sous-menu (li.open) sans naviguer ;
+    le second tap sur le même onglet, ou un tap sur un lien du sous-menu, navigue normalement.
+    Détection à chaque tap : pointerType "touch"/"pen", ou écran sans survol / pointeur grossier.
+    On ne dépend plus seulement de (hover:none) lu une fois au chargement, ni de :hover (peu fiable sur iOS). */
+ function coarse(){return !!(window.matchMedia&&matchMedia("(hover:none), (pointer:coarse)").matches)}
+ function isTouchTap(e){
+  var pt=e&&e.pointerType;
+  if(pt==="touch"||pt==="pen")return true;
+  return coarse();
+ }
+ function setOpen(li,on){
+  li.classList.toggle("open",on);
+  var a=li.querySelector(":scope>a.l");
+  if(a)a.setAttribute("aria-expanded",on?"true":"false");
+ }
+ function closeAll(except){nav.querySelectorAll("li.has").forEach(function(l){if(l!==except)setOpen(l,false)})}
  nav.querySelectorAll("li.has>a.l").forEach(function(a){
+  a.setAttribute("aria-haspopup","true");
+  a.setAttribute("aria-expanded","false");
   a.addEventListener("click",function(e){
-   if(!touch)return;
+   if(!isTouchTap(e))return;
    var li=a.parentNode;
-   if(!li.classList.contains("open")){e.preventDefault();closeAll();li.classList.add("open")}
+   if(!li.classList.contains("open")){e.preventDefault();closeAll(li);setOpen(li,true)}
   })
  });
  document.addEventListener("click",function(e){if(!nav.contains(e.target))closeAll()});
+ // iOS Safari n'émet pas toujours de « click » sur un élément non interactif : fermer aussi au pointerdown extérieur.
+ document.addEventListener("pointerdown",function(e){if(!nav.contains(e.target))closeAll()},true);
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")closeAll()});
 }
 function backToTop(){
  if(document.querySelector(".lvl-top"))return;
