@@ -117,3 +117,29 @@ carte('asie', (25, 150, -12, 72), "Carte de l'Asie par régions", AZ,
 carte('oceanie', (108, 208, -50, 22), "Carte de l'Océanie", {'b': ['Australia'], 'v': ['New Zealand'], 'o': ['Papua New Guinea', 'Solomon Is.', 'Vanuatu', 'Fiji', 'New Caledonia', 'Samoa', 'Tonga', 'Micronesia', 'Palau', 'Kiribati', 'Marshall Is.', 'Fr. Polynesia', 'Nauru']},
       [(134, -24, 'AUSTRALIE'), (164, -40, 'NOUVELLE-/ZÉLANDE'), (143, 2, 'PAPOUASIE-/N.-GUINÉE'), (166, -6, 'MÉLANÉSIE'), (158, 12, 'MICRONÉSIE'), (193, -8, 'POLYNÉSIE'), (190, -28, 'OCÉAN PACIFIQUE', 'mer'), (117, -42, 'OCÉAN/INDIEN', 'mer')],
       [(151.2, -33.9, 'Sydney'), (149.1, -35.3, 'Canberra', 'end'), (174.8, -41.3, 'Wellington'), (178.4, -18.1, 'Suva (Fidji)'), (166.4, -22.3, 'Nouméa')], C50, decal=-0.01)
+# Cinquième : Sénégal (contours à 1/10 000 000) et Afrique de l'Ouest médiévale
+C10 = charge('countries-10m.json')
+SN = (-17.9, -11.2, 12.2, 16.9)
+FLEUVES = [([(-12.24, 14.76), (-12.6, 15.0), (-13.3, 15.6), (-14.3, 16.55), (-15.1, 16.65), (-15.8, 16.5), (-16.3, 16.3), (-16.45, 16.0)], '#1b5fc4', 2.4),
+           ([(-11.4, 12.4), (-11.4, 13.2), (-12.1, 14.2), (-12.24, 14.76)], '#1b5fc4', 1.8),
+           ([(-12.3, 12.3), (-12.9, 13.0), (-13.8, 13.5), (-14.8, 13.4), (-15.6, 13.45), (-16.6, 13.4)], '#1b5fc4', 2),
+           ([(-14.6, 12.95), (-15.3, 12.75), (-16.2, 12.55), (-16.75, 12.55)], '#1b5fc4', 2),
+           ([(-15.9, 14.15), (-16.3, 14.0), (-16.75, 13.8)], '#1b5fc4', 2)]
+carte('senegal', SN, 'Carte du Sénégal', {'b': ['Senegal']},
+      [(-13.6, 16.45, 'MAURITANIE'), (-11.75, 15.2, 'MALI'), (-15, 12.42, 'GUINÉE-BISSAU'), (-13.2, 12.36, 'GUINÉE'), (-14.55, 14.75, 'SÉNÉGAL'), (-17.35, 16.2, 'OCÉAN/ATLANTIQUE', 'mer'), (-15.65, 13.6, 'Gambie')],
+      [(-17.45, 14.7, 'Dakar'), (-16.93, 14.88, 'Thiès'), (-16.23, 14.66, 'Diourbel'), (-16.41, 14.34, 'Fatick'), (-16.07, 14.15, 'Kaolack', 'end'), (-15.55, 14.1, 'Kaffrine'), (-16.5, 16.02, 'Saint-Louis'), (-16.22, 15.62, 'Louga'), (-13.25, 15.66, 'Matam', 'end'), (-13.67, 13.77, 'Tambacounda'), (-12.18, 12.56, 'Kédougou', 'end'), (-14.95, 12.89, 'Kolda'), (-15.55, 12.71, 'Sédhiou'), (-16.27, 12.58, 'Ziguinchor', 'end')], C10, L=460)
+carte('senegal-relief', SN, "Relief et cours d'eau du Sénégal", {'v': ['Senegal']},
+      [(-14.6, 15.3, 'FERLO (plateau bas)'), (-15.2, 14.35, 'bassin arachidier'), (-12.25, 12.75, 'Fouta-Djalon/(contreforts) 581 m', 'relief'), (-16.35, 14.75, 'Ndiass 105 m', 'relief'), (-17.2, 14.95, 'Mamelles/105 m', 'relief'), (-14.4, 16.72, 'fleuve Sénégal', 'mer'), (-14.2, 13.7, 'Gambie', 'mer'), (-15.5, 12.95, 'Casamance', 'mer'), (-16.9, 13.98, 'Saloum', 'mer'), (-11.75, 13.6, 'Falémé', 'mer'), (-17.35, 16.2, 'OCÉAN/ATLANTIQUE', 'mer')],
+      [(-15.85, 16.25, 'lac de Guiers')], C10, L=460, lignes=FLEUVES)
+carte('senegal-climat', SN, 'Domaines climatiques du Sénégal', {'o': ['Senegal']},
+      [(-14.7, 16.1, 'SAHÉLIEN/moins de 500 mm'), (-14.6, 14.6, 'SOUDANIEN/500 à 1 000 mm'), (-13.4, 13.2, 'SOUDANO-GUINÉEN/plus de 1 000 mm'), (-17.35, 16.2, 'OCÉAN/ATLANTIQUE', 'mer')],
+      [(-17.45, 14.7, 'Dakar'), (-16.5, 16.02, 'Saint-Louis'), (-16.27, 12.58, 'Ziguinchor', 'end'), (-14.95, 16.65, 'Podor'), (-12.18, 12.56, 'Kédougou', 'end')], C10, L=460,
+      lignes=[([(-16.6, 15.25), (-15, 15.2), (-13.5, 15.1), (-12.2, 14.95)], '#c0392b', 2), ([(-16.7, 13.6), (-15, 13.65), (-13.4, 13.55), (-11.7, 13.5)], '#c0392b', 2)])
+carte('empires-ouest', (-19, 12, 3.5, 26), "Empires et cités de l'Afrique de l'Ouest du VIIe au XVIe siècle", {},
+      [(-7.4, 20, 'GHANA/VIIIe–XIe s.'), (-5.3, 10.6, 'MALI/XIIIe–XVe s.'), (1.2, 18.6, 'SONGHAÏ/XVe–XVIe s.'), (-14.6, 17.9, 'TÉKROUR'), (-15.3, 15.3, 'JOLOF'), (-14.8, 11.9, 'GAABU'), (4.3, 8.9, 'YORUBA'), (0, 23.6, 'S A H A R A'), (-16, 7, 'OCÉAN/ATLANTIQUE', 'mer'), (1.5, 4.2, 'golfe de Guinée', 'mer')],
+      [(-7.97, 15.77, 'Koumbi Saleh'), (-10.4, 17.6, 'Aoudaghost'), (-3, 16.77, 'Tombouctou', 'end'), (-0.04, 16.27, 'Gao'), (-4.55, 13.9, 'Djenné'), (-8.4, 11.4, 'Niani', 'end'), (4.55, 7.5, 'Ifé'), (5.6, 6.33, 'Bénin'), (-5, 23.6, 'Teghaza', 'end')], C50, L=460,
+      lignes=[([(-16.4, 16), (-14.8, 16.6), (-12.5, 14.9), (-10.8, 13.8), (-12, 11)], '#1b5fc4', 2), ([(-10.5, 9.3), (-8, 12.6), (-4, 14.5), (-3, 16.7), (0, 17), (2.1, 13.5), (4, 11), (6.5, 7.8), (6.3, 4.6)], '#1b5fc4', 2.2)])
+carte('expansion-islam', (-17, 73, 10, 49), "L'expansion musulmane de 632 à 750", {'v': ['Saudi Arabia', 'Yemen', 'Oman', 'United Arab Emirates', 'Qatar', 'Kuwait'],
+      'o': ['Iraq', 'Syria', 'Jordan', 'Palestine', 'Israel', 'Lebanon', 'Egypt', 'Iran', 'Armenia', 'Azerbaijan'], 'r': ['Libya', 'Tunisia', 'Algeria', 'Morocco', 'Spain', 'Portugal', 'Turkmenistan', 'Uzbekistan', 'Pakistan', 'Afghanistan']},
+      [(45, 21, 'ARABIE'), (58, 34, 'PERSE'), (28.5, 26, 'ÉGYPTE'), (3, 31, 'MAGHREB'), (-4.5, 41.3, 'ESPAGNE'), (31, 39.5, 'EMPIRE/BYZANTIN'), (24, 34.2, 'Méditerranée', 'mer')],
+      [(39.8, 21.4, 'La Mecque', 'end'), (39.6, 24.5, 'Médine', 'end'), (36.3, 33.5, 'Damas'), (44.4, 33.3, 'Bagdad'), (35.2, 31.8, 'Jérusalem', 'end'), (10.1, 35.7, 'Kairouan'), (0.3, 46.4, 'Poitiers'), (-4.8, 37.9, 'Cordoue')], L=460)
