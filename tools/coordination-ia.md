@@ -3026,6 +3026,10 @@ Sixième, Cinquième et Quatrième ajoutées avant Troisième–BFEM au menu, po
 ### 26/12/2026 — Dot, 14 h 26 Paris : retrait de la section franco-arabe (demande d’Oscar)
 Suppression du bloc Section franco-arabe et de ses deux rubriques (arabe de section et éducation religieuse) dans les trois nouveaux niveaux du collège, y compris le parcours guidé et le référentiel. 45 rubriques restent (12 en 6e, 12 en 5e et 21 en 4e) ; l’arabe LV2 de quatrième et l’option classique existante sont conservés. Les six anciennes pages vides redirigent vers leur classe pour éviter les liens cassés. Aucun changement BFEM, Seconde, Première, Terminale ou concours. Cache v943.
 
+
+### 26/12/2026 — Claude, classe de Seconde complète (S et L)
+Sources `tools/fiches-seconde/*.txt` + `programmes.json` → `tools/generer-fiches-seconde.py` puis `tools/generer-lycee.py`. Ne pas modifier les HTML `fiches/seconde-*` à la main. Lots : maths S 15 ; PC S 25 ; SVT 10 S / 8 L ; histoire 25 + géographie 16 ; français 22 ; anglais 11 ; maths L 6 ; PC L 10 ; espagnol 7 (programme 2006, unesdoc pf0000191117) ; allemand 8 (programme 2005, ibe.unesco.org sg_sc_ger_2005_fre.pdf) ; portugais 5 (2004, sg_sc_por_2004_fre.pdf) ; italien 6 et russe 5 (programme non retrouvé, dit sur la page) ; arabe L 9 ; philosophie L 4 (initiation facultative, pas de programme de Seconde trouvé). Scientifiques 6–10 exercices, littéraires 4–5. Arabe : marques LRM autour des flèches, aussi en Troisième.
+
 ### 26/12/2026 — Muse, 14 h 55 Paris : CFEE récents et Facebook BFEM
 - Périmètre demandé par Ousmane après la première passe BFEM : sujets CFEE/entrée en sixième récents (le catalogue ne montait qu'à 2012, 76 documents), sources Facebook comprises, validation stricte en-tête/année/matière/Sénégal.
 - Ajoutées 8 transcriptions non officielles complètes, provenance « web », aucun site tiers nommé, aucun lien document externe : mathématiques 2025, 2024, 2023, 2022 ; développement durable 2025 et 2022 ; découverte du monde 2024 et 2022. Compteur CFEE 76 → 84. `tools/generer-concours.py` accepte désormais un sujet `.html` en plus des PDF.
