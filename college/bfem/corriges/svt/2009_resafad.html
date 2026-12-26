@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../../manifest.json"><link rel="apple-touch-icon" href="../../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BFEM 2009 — SVT – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🧬</div><h1>BFEM 2009 — SVT</h1><p>Corrigé rédigé, non officiel · BFEM · SVT</p></header>
+<main>
+<a class="back" href="../../svt/">← BFEM · SVT</a> <a class="back" href="../../sujets/svt/2009_resafad.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Maîtrise — Exercice 1</h2>
+<p><b>1)</b> Réponse <b>c</b>, dans les hématies.</p>
+<p><b>2)</b> Elle <b>transporte le dioxygène</b> des poumons aux organes (et une partie du dioxyde de carbone des organes aux poumons).</p>
+<p><b>3)</b></p>
+<ul>
+<li><b>Carence en fer</b> : le fer entre dans la composition de l’hémoglobine ; s’il manque, l’organisme n’en fabrique pas assez.</li>
+<li><b>Paludisme</b> : le parasite se multiplie dans les hématies et les fait éclater ; l’hémoglobine est perdue.</li>
+</ul>
+</section>
+<section class="box"><h2>Maîtrise — Exercice 2</h2>
+<p>Proposition <b>3</b> : c – a – b – d.</p>
+</section>
+<section class="box"><h2>Exercice 1 — Les marathoniens</h2>
+<p><b>1)</b> L’homme a un VO₂ max plus élevé (80 contre 70 ml/min/kg) et plus d’hémoglobine (15,8 contre 13,9 g pour 100 ml).</p>
+<p><b>2)</b> Moins d’hémoglobine, c’est moins de dioxygène transporté vers les muscles à chaque minute. Les muscles produisent alors moins d’énergie : la performance moyenne est plus faible.</p>
+<p><b>3)</b> L’EPO augmente le nombre de globules rouges, donc la quantité d’hémoglobine. Le sang apporte plus de dioxygène aux muscles, qui produisent plus d’énergie et résistent plus longtemps.</p>
+</section>
+<section class="box piege"><h2>Un dopage dangereux</h2>
+<p>L’EPO est <b>interdite</b> dans le sport : elle épaissit le sang et peut provoquer des caillots mortels.</p>
+</section>
+<section class="box"><h2>Exercice 2 — 1) La courbe</h2>
+<p><svg viewBox="0 0 330 240" style="max-width:430px;width:100%" role="img" aria-label="Représentation graphique"><path d="M75.1 206.0V18" stroke="#d3d8e2" stroke-width=".7"/><text x="75.1" y="220.0" font-size="10.5" text-anchor="middle" fill="currentColor">1</text><path d="M100.3 206.0V18" stroke="#d3d8e2" stroke-width=".7"/><text x="100.3" y="220.0" font-size="10.5" text-anchor="middle" fill="currentColor">2</text><path d="M125.4 206.0V18" stroke="#d3d8e2" stroke-width=".7"/><text x="125.4" y="220.0" font-size="10.5" text-anchor="middle" fill="currentColor">3</text><path d="M150.6 206.0V18" stroke="#d3d8e2" stroke-width=".7"/><text x="150.6" y="220.0" font-size="10.5" text-anchor="middle" fill="currentColor">4</text><path d="M175.7 206.0V18" stroke="#d3d8e2" stroke-width=".7"/><text x="175.7" y="220.0" font-size="10.5" text-anchor="middle" fill="currentColor">5</text><path d="M200.9 206.0V18" stroke="#d3d8e2" stroke-width=".7"/><text x="200.9" y="220.0" font-size="10.5" text-anchor="middle" fill="currentColor">6</text><path d="M226.0 206.0V18" stroke="#d3d8e2" stroke-width=".7"/><text x="226.0" y="220.0" font-size="10.5" text-anchor="middle" fill="currentColor">7</text><path d="M251.1 206.0V18" stroke="#d3d8e2" stroke-width=".7"/><text x="251.1" y="220.0" font-size="10.5" text-anchor="middle" fill="currentColor">8</text><path d="M276.3 206.0V18" stroke="#d3d8e2" stroke-width=".7"/><text x="276.3" y="220.0" font-size="10.5" text-anchor="middle" fill="currentColor">9</text><path d="M301.4 206.0V18" stroke="#d3d8e2" stroke-width=".7"/><text x="301.4" y="220.0" font-size="10.5" text-anchor="middle" fill="currentColor">10</text><path d="M50 190.3H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="194.3" font-size="10.5" text-anchor="end" fill="currentColor">5</text><path d="M50 174.7H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="178.7" font-size="10.5" text-anchor="end" fill="currentColor">10</text><path d="M50 159.0H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="163.0" font-size="10.5" text-anchor="end" fill="currentColor">15</text><path d="M50 143.3H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="147.3" font-size="10.5" text-anchor="end" fill="currentColor">20</text><path d="M50 127.7H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="131.7" font-size="10.5" text-anchor="end" fill="currentColor">25</text><path d="M50 112.0H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="116.0" font-size="10.5" text-anchor="end" fill="currentColor">30</text><path d="M50 96.3H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="100.3" font-size="10.5" text-anchor="end" fill="currentColor">35</text><path d="M50 80.7H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="84.7" font-size="10.5" text-anchor="end" fill="currentColor">40</text><path d="M50 65.0H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="69.0" font-size="10.5" text-anchor="end" fill="currentColor">45</text><path d="M50 49.3H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="53.3" font-size="10.5" text-anchor="end" fill="currentColor">50</text><path d="M50 33.7H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="37.7" font-size="10.5" text-anchor="end" fill="currentColor">55</text><path d="M50 18.0H314" stroke="#d3d8e2" stroke-width=".7"/><text x="45" y="22.0" font-size="10.5" text-anchor="end" fill="currentColor">60</text><path d="M50 12V206H324" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="324" y="237" font-size="11" text-anchor="end" fill="currentColor">Temps (jours)</text><text x="4" y="10" font-size="11" fill="currentColor">Nombre de colonies</text><polyline points="50.0,206.0 75.1,159.0 100.3,118.3 125.4,80.7 150.6,80.7 175.7,80.7 200.9,65.0 226.0,33.7 251.1,127.7 276.3,190.3 301.4,206.0" fill="none" stroke="#1f6fb5" stroke-width="2.2"/><circle cx="50.0" cy="206.0" r="3.2" fill="#c0392b"/><circle cx="75.1" cy="159.0" r="3.2" fill="#c0392b"/><circle cx="100.3" cy="118.3" r="3.2" fill="#c0392b"/><circle cx="125.4" cy="80.7" r="3.2" fill="#c0392b"/><circle cx="150.6" cy="80.7" r="3.2" fill="#c0392b"/><circle cx="175.7" cy="80.7" r="3.2" fill="#c0392b"/><circle cx="200.9" cy="65.0" r="3.2" fill="#c0392b"/><circle cx="226.0" cy="33.7" r="3.2" fill="#c0392b"/><circle cx="251.1" cy="127.7" r="3.2" fill="#c0392b"/><circle cx="276.3" cy="190.3" r="3.2" fill="#c0392b"/><circle cx="301.4" cy="206.0" r="3.2" fill="#c0392b"/></svg></p>
+<p class="cap">Nombre de colonies en fonction du temps.</p></div>
+</section>
+<section class="box"><h2>Exercice 2 — 2) à 4)</h2>
+<p><b>2)</b></p>
+<ul>
+<li><b>37 °C</b> (jours 0 à 3) : le nombre <b>augmente</b> vite, de 0 à 40.</li>
+<li><b>0 °C</b> (jours 3 à 5) : il <b>reste constant</b>, à 40.</li>
+<li><b>40 °C</b> (jours 5 à 7) : il <b>augmente</b> de nouveau, jusqu’à 55.</li>
+<li><b>95 °C</b> (jours 7 à 10) : il <b>diminue</b> jusqu’à 0.</li>
+</ul>
+<p><b>3)</b> <b>37 °C et 40 °C</b>.</p>
+<p><b>4-1)</b> Au 10e jour, il n’y a plus de colonies visibles, et pourtant l’extrait tue le mouton, dont le sang contient des bactéries. La bactérie a donc survécu à 95 °C sous une <b>forme de résistance</b> : la spore.</p>
+<p><b>4-2)</b> Il doit prélever un peu du milieu du 10e jour, l’ensemencer sur un milieu nutritif neuf et le placer à <b>37 °C</b>. Si des colonies apparaissent, le milieu contenait bien des spores. Un milieu neuf non ensemencé sert de témoin.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../../fiches-math.js?v=3"></script></body></html>
