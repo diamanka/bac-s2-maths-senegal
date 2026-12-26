@@ -47,7 +47,7 @@ def main():
             for f in src.glob(f'{ens}-*.txt'):
                 m = re.fullmatch(rf'{re.escape(ens)}-(\d+)-(.+)', f.stem)
                 if not m: continue
-                titre, icone, corps = convertir(developper(f.read_text(encoding='utf-8')))
+                titre, icone, corps = convertir(developper(re.sub(r'^@carte (\S+)$', lambda c: 'svg:' + (RACINE / f'tools/cartes/{c[1]}.svg').read_text(encoding='utf-8'), f.read_text(encoding='utf-8'), flags=re.M)))
                 assert titre == p['programme'][int(m[1]) - 1], (f.name, titre, p['programme'][int(m[1]) - 1])
                 assert '**' not in corps, f.name
                 L.append(dict(n=int(m[1]), slug=m[2], titre=titre, icone=icone, corps=arabe(corps) if p.get('rtl') else corps,
