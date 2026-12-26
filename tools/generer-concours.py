@@ -12,6 +12,7 @@ TR = "Transcription non officielle : sujet ressaisi d’après une copie consult
 T_EPT = "Énoncé ressaisi d’après une copie lisible en ligne, à l’en-tête de la République du Sénégal et de l’École polytechnique de Thiès. Transcription non officielle."
 CG_V = TR + "En-tête du Concours général sénégalais visible sur la copie. "
 T_CFEE_RECENT = "Transcription non officielle : sujet ressaisi d’après une copie consultable en ligne. Source : web. Le PDF original reste à déposer par Dot."
+T_CFEE_2025 = "Fac-similé DEXCO, session 2025 imprimée, copie web vérifiée page par page. PDF source conservé sans modification."
 T_CFEE = "Sujet mis en page par le RESAFAD Sénégal avec le soutien de l’OIF. L’en-tête officiel de l’épreuve n’est pas visible. Fichier repris de l’archive publique du site CM2 Examen."
 T_CG = "Sujet officiel, avec l’en-tête du Concours général sénégalais et son code. Fichier repris de l’archive publique du site Terminales Examen."
 CG_Y = " Année à vérifier : le code est celui de 2015, mais l’en-tête porte 2014."
@@ -341,9 +342,15 @@ CONCOURS = {
     ], ""),
     # FIN concours general
     "cfee": ("CFEE et entrée en sixième", "Certificat de fin d’études élémentaires, classe de CM2", [
+        ("Session 2025 – sujets originaux", [
+            ("2025", "Mathématiques · ressources et compétence", "mathematiques_2025.pdf", T_CFEE_2025),
+            ("2025", "Langue et communication · français", "langue-communication_2025.pdf", T_CFEE_2025),
+            ("2025", "Découverte du monde", "decouverte-du-monde_2025.pdf", T_CFEE_2025),
+            ("2025", "Éducation au développement durable", "developpement-durable_2025.pdf", T_CFEE_2025),
+            ("2025", "Éducation artistique", "education-artistique_2025.pdf", T_CFEE_2025),
+            ("2025", "Arabe · épreuve optionnelle", "arabe_2025.pdf", T_CFEE_2025),
+        ]),
         ("Sessions récentes (transcriptions)", [
-            ("2025", "Mathématiques", "mathematiques_2025.html", T_CFEE_RECENT),
-            ("2025", "Éducation au développement durable", "developpement-durable_2025.html", T_CFEE_RECENT),
             ("2024", "Mathématiques", "mathematiques_2024.html", T_CFEE_RECENT),
             ("2024", "Découverte du monde", "decouverte-du-monde_2024.html", T_CFEE_RECENT),
             ("2023", "Mathématiques", "mathematiques_2023.html", T_CFEE_RECENT),
@@ -663,7 +670,24 @@ def statut_sujet(titre,note):
         return 'Sujet adapté'
     return 'Sujet'
 
-def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False):
+CFEE_CORRIGES_ALIAS = {
+    "decouverte-du-monde_2025": "esvs_2025.pdf",
+    "developpement-durable_2025": "esvs_2025.pdf",
+}
+CFEE_NOTICES = {
+    "developpement-durable_2025": "Précision pédagogique sur le guide conservé : les membres de l’OMVG sont la Gambie, la Guinée, la Guinée-Bissau et le Sénégal (OMVG). Le VIH ne se transmet pas lors de contacts ordinaires ni par le partage de linge ou de serviettes ; suivre les recommandations de l’OMS, notamment le dépistage et le traitement antirétroviral.",
+    "decouverte-du-monde_2025": "Sécurité : les manipulations d’un réchaud à gaz doivent être effectuées par un adulte, selon les consignes du fabricant."
+}
+CFEE_GUIDES_2026 = [
+    ("Mathématiques", "guide-mathematiques_2026.pdf"),
+    ("Langue et communication · français", "guide-langue-communication_2026.pdf"),
+    ("Découverte du monde", "guide-decouverte-du-monde_2026.pdf"),
+    ("Développement durable", "guide-developpement-durable_2026.pdf"),
+    ("Éducation artistique", "guide-education-artistique_2026.pdf"),
+    ("Arabe · option", "guide-arabe_2026.pdf"),
+]
+
+def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False, notice=""):
     cle = fichier.rsplit(".", 1)[0]
     statut = statut_sujet(titre, note)
     sujet = '<small class="ann-ok">Sujet</small>' if statut == 'Sujet' else f'<small class="ann-limited"><strong>{statut}</strong></small>'
@@ -681,7 +705,10 @@ def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False):
     # Corrigé officiel du jury, quand il existe : corriges/<cle>.pdf (placé avant le corrigé rédigé, s'il y en a un).
     if officiel:
         ok = '<small class="ann-ok">Corrigé officiel</small>'
-        lecteur = (f'<div class="ann-reader" data-kind="pdf" data-auto><a href="corriges/{cle}.pdf">Corrigé officiel</a><div class="ann-render"></div></div>')
+        nom_officiel = officiel if isinstance(officiel, str) else cle + ".pdf"
+        lecteur = (f'<div class="ann-reader" data-kind="pdf" data-auto><a href="corriges/{nom_officiel}">Corrigé officiel</a><div class="ann-render"></div></div>')
+        if notice:
+            lecteur = f'<p class="ann-note"><strong>À retenir :</strong> {notice}</p>' + lecteur
         redige = (f'<div class="ann-reader" data-kind="html" data-auto><a href="corriges/{cle}.html">{libelle}</a><div class="ann-render"></div></div>') if cle in faits else ""
         corrige = f'<details class="ann-correction"><summary>{action}</summary>{lecteur}{redige}</details>'
     return (f'<details class="ann-card"><summary><b>{annee}</b>{sujet}{ok}<small class="ann-meta">{titre}</small></summary>'
@@ -712,7 +739,23 @@ for slug, (nom, sous, groupes, avis) in CONCOURS.items():
         for s in sujets:
             assert (BASE / slug / "sujets" / s[2]).exists(), s[2]
         corps += (f'<h2>{titre}</h2><div class="ann-ui ann-catalogue"><section class="ch ann-section"><div class="ann-grid">'
-                  + "".join(carte(*s, faits, plans=(slug == "ena"), officiel=(BASE / slug / "corriges" / (s[2].rsplit(".", 1)[0] + ".pdf")).exists()) for s in sujets) + '</div></section></div>')
+                  + "".join(carte(*s, faits, plans=(slug == "ena"),
+                      officiel=(CFEE_CORRIGES_ALIAS.get(s[2].rsplit(".", 1)[0]) if slug == "cfee" and s[2].rsplit(".", 1)[0] in CFEE_CORRIGES_ALIAS else (BASE / slug / "corriges" / (s[2].rsplit(".", 1)[0] + ".pdf")).exists()),
+                      notice=CFEE_NOTICES.get(s[2].rsplit(".", 1)[0], "") if slug == "cfee" else "") for s in sujets) + '</div></section></div>')
+    if slug == "cfee":
+        for nom_guide in CFEE_CORRIGES_ALIAS.values():
+            assert (BASE / slug / "corriges" / nom_guide).is_file(), nom_guide
+        corps += '<h2>Session 2026 – guides officiels de correction</h2><p class="ann-note">Extraits du guide DEXCO 2026, copies web vérifiées. Les sujets originaux de cette session restent à retrouver ; ces guides sont des références, et ne sont pas comptés comme sujets.</p><div class="cards">'
+        for label, fichier_guide in CFEE_GUIDES_2026:
+            assert (BASE / slug / "corriges" / fichier_guide).is_file(), fichier_guide
+            corps += f'<a class="card" href="corriges/{fichier_guide}"><b>{label}</b><small>Guide DEXCO 2026 (PDF) · sujet non retrouvé</small></a>'
+        corps += '</div>'
+        # Les transcriptions exactes de Muse restent dans Git ; les anciennes
+        # adresses de lecture pointent désormais vers les originaux complets.
+        for cle in ("mathematiques_2025", "developpement-durable_2025"):
+            ancien = BASE / slug / "sujets" / (cle + ".html")
+            assert ancien.is_file() and (ancien.parent / (cle + ".pdf")).is_file(), cle
+            ancien.write_text('<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CFEE 2025 – PDF original</title><meta http-equiv="refresh" content="0;url=' + cle + '.pdf"></head><body><p>Le sujet original est désormais disponible : <a href="' + cle + '.pdf">ouvrir le PDF</a>.</p></body></html>', encoding="utf-8")
     corps += '<p><a href="../../index.html">← Retour à l’accueil</a></p>'
     i, j = h.index('<main class="wrap">'), h.rindex("</main>")
     f.write_text(h[:i] + '<main class="wrap">' + corps + h[j:], encoding="utf-8")
