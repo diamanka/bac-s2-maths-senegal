@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les composantes de l’environnement – Fiche leçon Sixième · SVT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🌿</div><h1>Les composantes de l’environnement</h1><p>Fiche leçon · Sixième · SVT · Chapitre 1 · 6 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/sixieme/svt/#fiches">← SVT, Sixième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li><b>Environnement</b> : tout ce qui entoure un être vivant.</li>
+<li>Composantes : <b>êtres vivants</b>, <b>éléments non vivants</b> (air, eau, sol, roches, lumière), <b>traces de l'homme</b>.</li>
+<li>Un être vivant <b>naît, se nourrit, respire, grandit, se reproduit, meurt</b>.</li>
+<li>Les conditions (température, humidité, lumière) varient d'un milieu à l'autre.</li>
+<li>On étudie un milieu lors d'une <b>sortie</b>, avec méthode.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Classer</h2>
+<div class="fig"><svg viewBox="0 0 420 209" role="img" aria-label="Un coin de cour d&#x27;école" font-family="system-ui,sans-serif"><path d="M100 40V48H20V184" stroke="currentColor" stroke-width="2" fill="none"/><rect x="60" y="6" width="300" height="34" rx="10" fill="#1d2540"/><text x="210" y="28" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Un coin de cour d&#x27;école</text><path d="M20 80H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="56" width="150" height="48" rx="8" fill="#1b5fc4"/><text x="115" y="85" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Vivants</text><rect x="196" y="56" width="216" height="48" rx="8" fill="#1b5fc4" fill-opacity=".14" stroke="#1b5fc4"/><text x="204" y="76" text-anchor="start" fill="currentColor" font-size="13">neem, herbe, fourmis,</text><text x="204" y="93" text-anchor="start" fill="currentColor" font-size="13">margouillat, élèves</text><path d="M20 136H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="112" width="150" height="48" rx="8" fill="#1e8449"/><text x="115" y="141" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Non vivants</text><rect x="196" y="112" width="216" height="48" rx="8" fill="#1e8449" fill-opacity=".14" stroke="#1e8449"/><text x="204" y="132" text-anchor="start" fill="currentColor" font-size="13">sable, air, eau, cailloux,</text><text x="204" y="149" text-anchor="start" fill="currentColor" font-size="13">lumière</text><path d="M20 184H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="168" width="150" height="31" rx="8" fill="#b9770e"/><text x="115" y="188" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Traces de l&#x27;homme</text><rect x="196" y="168" width="216" height="31" rx="8" fill="#b9770e" fill-opacity=".14" stroke="#b9770e"/><text x="204" y="188" text-anchor="start" fill="currentColor" font-size="13">mur, banc, sachet</text></svg>
+<p class="cap">Un coin de cour d'école</p></div>
+</section>
+<section class="box"><h2>2. Vivant ou non ?</h2>
+<div class="tbl"><table>
+<tr><th>Critère</th><th>Plante</th><th>Poule</th><th>Pierre</th><th>Voiture</th></tr>
+<tr><td>se nourrit</td><td>oui</td><td>oui</td><td>non</td><td>non (carburant)</td></tr>
+<tr><td>respire</td><td>oui</td><td>oui</td><td>non</td><td>non</td></tr>
+<tr><td>grandit</td><td>oui</td><td>oui</td><td>non</td><td>non</td></tr>
+<tr><td>se reproduit</td><td>oui</td><td>oui</td><td>non</td><td>non</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>3. Mesurer</h2>
+<div class="tbl"><table>
+<tr><th>Facteur</th><th>Instrument</th><th>Unité</th></tr>
+<tr><td>température</td><td><b>thermomètre</b></td><td>°C</td></tr>
+<tr><td>humidité de l'air</td><td><b>hygromètre</b></td><td>%</td></tr>
+<tr><td>lumière</td><td><b>luxmètre</b></td><td>lux</td></tr>
+<tr><td>pluie</td><td><b>pluviomètre</b></td><td>mm</td></tr>
+<tr><td>vent</td><td>girouette, anémomètre</td><td>direction, km/h</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>4. Réussir une sortie</h2>
+<div class="fig"><svg viewBox="0 0 420 344" role="img" aria-label="Du terrain au compte rendu" font-family="system-ui,sans-serif"><rect x="20" y="8" width="380" height="38" rx="10" fill="#1b5fc4"/><text x="210" y="32" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Matériel : carnet, loupe, thermomètre, boîte</text><path d="M210 46V60M203 56L210 64L217 56" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="66" width="380" height="38" rx="10" fill="#1e8449"/><text x="210" y="90" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Observer sans détruire</text><path d="M210 104V118M203 114L210 122L217 114" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="124" width="380" height="38" rx="10" fill="#b9770e"/><text x="210" y="148" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Dessiner et noter</text><path d="M210 162V176M203 172L210 180L217 172" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="182" width="380" height="38" rx="10" fill="#7d3c98"/><text x="210" y="206" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Mesurer à l&#x27;ombre et au soleil</text><path d="M210 220V234M203 230L210 238L217 230" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="240" width="380" height="38" rx="10" fill="#c0392b"/><text x="210" y="264" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Classer en classe</text><path d="M210 278V292M203 288L210 296L217 288" stroke="currentColor" stroke-width="2.4" fill="none"/><rect x="20" y="298" width="380" height="38" rx="10" fill="#0e6655"/><text x="210" y="322" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Rédiger le compte rendu</text></svg>
+<p class="cap">Du terrain au compte rendu</p></div>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Une graine sèche est <b>vivante</b> : sa vie est ralentie.</li>
+<li>Un feu bouge et « grandit » mais n'est pas vivant.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Classer : baobab, vent, chat, brique, champignon, sable, moustique.</p>
+<details><summary>Voir le corrigé</summary><p>Vivants : baobab, chat, champignon, moustique.</p><p>Non vivants : vent, sable.</p><p>Homme : brique.</p></details>
+<h3>Exercice 2</h3><p>Température : 41 °C au soleil, 33 °C sous le neem. Différence ? Expliquer.</p>
+<details><summary>Voir le corrigé</summary><p><b>8 °C</b> ; l'arbre fait de l'ombre et rejette de la vapeur d'eau.</p></details>
+<h3>Exercice 3</h3><p>Quel instrument ? pluie, température, lumière.</p>
+<details><summary>Voir le corrigé</summary><p>Pluviomètre ; thermomètre ; luxmètre.</p></details>
+<h3>Exercice 4</h3><p>Pourquoi trouve-t-on des cloportes sous les pierres ?</p>
+<details><summary>Voir le corrigé</summary><p>Ils cherchent un milieu <b>humide et sombre</b>.</p></details>
+<h3>Exercice 5</h3><p>Un robot marche et parle. Est-il vivant ?</p>
+<details><summary>Voir le corrigé</summary><p><b>Non</b> : il ne grandit pas, ne se nourrit pas, ne se reproduit pas.</p></details>
+<h3>Exercice 6</h3><p>Dessiner et légender un milieu proche de chez toi.</p>
+<details><summary>Voir le corrigé</summary><p>Titre, légende, trois vivants, trois non vivants, une trace humaine.</p></details>
+</section>
+<div><a class="back" href="classification-repartition.html">Classer les êtres vivants et comprendre leur répartition →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Leçons du fascicule de SVT de 6e (projet ADEM-Dakar, ministère de l’Éducation nationale). Informations scolaires : elles ne remplacent pas l’avis d’un professionnel de santé. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>
