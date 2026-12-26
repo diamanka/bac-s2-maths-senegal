@@ -1,6 +1,6 @@
 /* Barre des niveaux commune : Accueil · Collège · Lycée · Concours · Liens utiles · Contact.
    Harmonisation avec la page d'accueil (Grok, 25/12/2026).
-   - Complète une barre .lvl existante (ajoute Liens utiles et Contact, complète le sous-menu Concours sans rien retirer).
+   - Complète une barre .lvl existante (ajoute Liens utiles et Contact, complète le sous-menu Concours et rattache le CFEE au Collège).
    - Insère la barre en haut des pages qui n'en ont pas (pages chargées avec site-nav.js au déploiement).
    - Ajoute le pied de page commun (texte et liens) sur toutes les pages.
    - Ne s'exécute pas dans un cadre intégré (lecteur de corrigés) ni sur une redirection. */
@@ -11,9 +11,9 @@ var prefix=src.replace(/site-nav\.js.*$/,"");
 if(!self){var all=document.querySelectorAll('script[src*="site-nav.js"]');if(all.length)prefix=(all[all.length-1].getAttribute("src")||"").replace(/site-nav\.js.*$/,"")}
 var framed=false;try{framed=window.self!==window.top}catch(e){framed=true}
 var redir=!!document.querySelector('meta[http-equiv="refresh" i]');
-var CONCOURS=[["crem/","CREM"],["concours-general/","Concours général"],["cfee/","CFEE, entrée en 6e"],["fastef/","FASTEF"],["sante/","Santé"],["douanes/","Douanes"],["police/","Police"],["gendarmerie/","Gendarmerie"],["armee/","Armée"],["ecoles-militaires/","Écoles militaires (6e)"],["ensa/","ENSA Thiès"],["esp/","ESP Dakar"],["cnft/","Eaux et forêts (CNFT)"],["lsed/","Lycée de Diourbel"],["ept/","EPT Thiès"],["esea/","ESEA (ex-ENEA)"],["esmt/","ESMT Dakar"],["ipsl/","IPSL Saint-Louis"],["ena/","ENA"],["greffe/","Greffe et magistrature"],["liens-externes/","Liens externes"]];
+var CONCOURS=[["crem/","CREM"],["concours-general/","Concours général"],["fastef/","FASTEF"],["sante/","Santé"],["douanes/","Douanes"],["police/","Police"],["gendarmerie/","Gendarmerie"],["armee/","Armée"],["ecoles-militaires/","Écoles militaires (6e)"],["ensa/","ENSA Thiès"],["esp/","ESP Dakar"],["cnft/","Eaux et forêts (CNFT)"],["lsed/","Lycée de Diourbel"],["ept/","EPT Thiès"],["esea/","ESEA (ex-ENEA)"],["esmt/","ESMT Dakar"],["ipsl/","IPSL Saint-Louis"],["ena/","ENA"],["greffe/","Greffe et magistrature"],["liens-externes/","Liens externes"]];
 function el(html){var d=document.createElement("div");d.innerHTML=html;return d.firstChild}
-var COLLEGE=[["sixieme/","Sixième"],["cinquieme/","Cinquième"],["quatrieme/","Quatrième"],["bfem/","Troisième – BFEM"]];
+var COLLEGE=[["cfee/","CM2 – CFEE – Entrée en 6e"],["sixieme/","Sixième"],["cinquieme/","Cinquième"],["quatrieme/","Quatrième"],["bfem/","Troisième – BFEM"]];
 function collegeSub(){return COLLEGE.map(function(c){return '<a href="'+prefix+'college/'+c[0]+'">'+c[1]+'</a>'}).join("")}
 function concoursSub(){return CONCOURS.map(function(c){return '<a href="'+prefix+'concours/'+c[0]+'">'+c[1]+'</a>'}).join("")}
 function buildNav(){
@@ -30,9 +30,9 @@ function pathOf(a){try{return new URL(a.getAttribute("href"),location.href).path
 function rootPath(){try{return new URL(prefix||"./",location.href).pathname}catch(e){return "/"}}
 function markCurrent(nav){
  var root=rootPath(),here=location.pathname,rel=here.indexOf(root)===0?here.slice(root.length):here;
- var top=null;
+ var top=null,cf=/^(college|concours)\/cfee\//.test(rel);
  if(rel===""||rel==="index.html")top="index.html";
- else if(/^(college)\//.test(rel))top="college/";
+ else if(cf||/^(college)\//.test(rel))top="college/";
  else if(/^(lycee)\//.test(rel)||rel==="bac.html")top="lycee/";
  else if(/^concours\//.test(rel))top="concours/";
  else if(/^universites\//.test(rel))top="universites/";
@@ -40,7 +40,7 @@ function markCurrent(nav){
  if(!top)return;
  var links=nav.querySelectorAll("ul>li>a.l");
  var already=nav.querySelector('ul>li>a.l[aria-current="page"]');
- if(already)return;
+ if(already){if(cf&&(already.textContent||"").trim()!=="Collège")already.removeAttribute("aria-current");else return;}
  for(var i=0;i<links.length;i++){
   var p=pathOf(links[i]);
   var r=p.indexOf(root)===0?p.slice(root.length):p;
@@ -60,11 +60,13 @@ function complete(nav){
  }
  if(collegeLi){
   var csub=collegeLi.querySelector(".sub");
-  if(csub){COLLEGE.forEach(function(c){var target=prefix+"college/"+c[0],p=new URL(target,location.href).pathname;var existing=Array.from(csub.querySelectorAll("a")).find(function(a){return pathOf(a).replace(/index\.html$/,"")===p});if(!existing){existing=document.createElement("a");existing.href=target;existing.textContent=c[1]}csub.appendChild(existing)})}
+  if(csub){COLLEGE.forEach(function(c){var target=prefix+"college/"+c[0],p=new URL(target,location.href).pathname;var existing=Array.from(csub.querySelectorAll("a")).find(function(a){return pathOf(a).replace(/index\.html$/,"")===p});if(!existing){existing=document.createElement("a");existing.href=target}existing.textContent=c[1];csub.appendChild(existing)})}
  }
  if(concoursLi){
   var sub=concoursLi.querySelector(".sub");
   if(sub){
+   // Le CFEE est désormais rattaché au Collège ; retirer le lien historique des menus préexistants.
+   Array.from(sub.querySelectorAll("a")).forEach(function(a){var p=pathOf(a).replace(/index\.html$/,"");if(/\/(?:concours|college)\/cfee\/$/.test(p))a.remove()});
    var present={};
    sub.querySelectorAll("a").forEach(function(a){var p=pathOf(a).replace(/index\.html$/,"");present[p]=true});
    CONCOURS.forEach(function(c){
