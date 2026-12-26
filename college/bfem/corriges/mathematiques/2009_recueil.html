@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../../manifest.json"><link rel="apple-touch-icon" href="../../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BFEM 2009 — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>BFEM 2009 — Mathématiques</h1><p>Corrigé rédigé, non officiel · BFEM · Mathématiques</p></header>
+<main>
+<a class="back" href="../../mathematiques/">← BFEM · Mathématiques</a> <a class="back" href="../../sujets/mathematiques/2009_recueil.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1</h2>
+<p><b>1) a)</b> Coefficient de réduction : \(\displaystyle k=\frac{80}{240}=\frac13\). Si \(H\) est la hauteur de \(SABCD\), celle de la réduction est \(\frac H3\), et \(H-\frac H3=30\) donne \(H=45\) cm. La pyramide réduite mesure \(\frac{45}{3}=15\) cm.</p>
+<p><b>b)</b> \(\displaystyle V=\frac13\times240^2\times45=864\,000\) cm³ ; petite pyramide : \(\frac{864\,000}{27}=32\,000\) cm³. Récipient : <b>832 000 cm³</b>, soit 832 litres.</p>
+<p><b>2) a)</b> Hauteur d’une face de \(SABCD\) : \(\sqrt{45^2+120^2}=\sqrt{16\,425}=15\sqrt{73}\) cm. Le trapèze en garde les \(\frac23\) : \(10\sqrt{73}\) cm.</p>
+<p><b>b)</b> \(\displaystyle4\times\frac{(240+80)\times10\sqrt{73}}{2}=6400\sqrt{73}\approx\) <b>54 682 cm²</b>.</p>
+</section>
+<section class="box"><h2>Exercice 2 — 1re partie</h2>
+<ul>
+<li><b>a)</b> 3 élèves ont eu la note 6.</li>
+<li><b>b)</b> 15 élèves ont eu une note inférieure ou égale à 8.</li>
+<li><b>c)</b> 46 élèves ont eu une note supérieure ou égale à 5.</li>
+<li><b>d)</b> 98 % des élèves ont eu une note inférieure ou égale à 16.</li>
+</ul>
+<p><b>2)</b> Moins de 14, c’est au plus 13 : <b>84 %</b>.</p>
+</section>
+<section class="box"><h2>Exercice 2 — 2e partie</h2>
+<div class="tbl"><table>
+<tr><th>Notes</th><th>Effectif</th><th>ECC</th></tr>
+<tr><td>[0 ; 4[</td><td>3</td><td>3</td></tr>
+<tr><td>[4 ; 8[</td><td>8</td><td>11</td></tr>
+<tr><td>[8 ; 12[</td><td>23</td><td>34</td></tr>
+<tr><td>[12 ; 16[</td><td>13</td><td>47</td></tr>
+<tr><td>[16 ; 20[</td><td>3</td><td>50</td></tr>
+</table></div>
+<p><svg viewBox="0 0 286 210" style="max-width:430px;width:100%" role="img" aria-label="Histogramme"><path d="M36 12V185H282" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="2" y="10" font-size="11" fill="currentColor">ECC</text><rect x="44" y="175.4" width="48" height="9.6" fill="#1f6fb5"/><text x="59" y="170.4" font-size="11" text-anchor="middle" fill="currentColor">3</text><text x="59" y="200" font-size="10.5" text-anchor="middle" fill="currentColor">[0;4[</text><rect x="92" y="149.8" width="48" height="35.2" fill="#1f6fb5"/><text x="107" y="144.8" font-size="11" text-anchor="middle" fill="currentColor">11</text><text x="107" y="200" font-size="10.5" text-anchor="middle" fill="currentColor">[4;8[</text><rect x="140" y="76.2" width="48" height="108.8" fill="#1f6fb5"/><text x="155" y="71.2" font-size="11" text-anchor="middle" fill="currentColor">34</text><text x="155" y="200" font-size="10.5" text-anchor="middle" fill="currentColor">[8;12[</text><rect x="188" y="34.6" width="48" height="150.4" fill="#1f6fb5"/><text x="203" y="29.6" font-size="11" text-anchor="middle" fill="currentColor">47</text><text x="203" y="200" font-size="10.5" text-anchor="middle" fill="currentColor">[12;16[</text><rect x="236" y="25.0" width="48" height="160.0" fill="#1f6fb5"/><text x="251" y="20.0" font-size="11" text-anchor="middle" fill="currentColor">50</text><text x="251" y="200" font-size="10.5" text-anchor="middle" fill="currentColor">[16;20[</text></svg></p>
+<p class="cap">Histogramme des effectifs cumulés croissants.</p></div>
+<p><b>3)</b> Avec les centres 2, 6, 10, 14 et 18 : \(\displaystyle\frac{6+48+230+182+54}{50}=\frac{520}{50}=\) <b>10,4</b>. (Avec les notes du premier tableau, la moyenne exacte est 9,92.)</p>
+</section>
+<section class="box"><h2>Exercice 3</h2>
+<p><b>1)</b> \(\displaystyle b=\frac{3\sqrt2-4}{18-16}=\frac{3\sqrt2}{2}-2=-a\).</p>
+<p><b>2)</b> \(1&lt;2\sqrt2\) : \(A=2\sqrt2-1+2-4\sqrt2+4-3\sqrt2=5-5\sqrt2\).</p>
+<p>\(7{,}07&lt;5\sqrt2&lt;7{,}075\), donc \(-2{,}075&lt;A&lt;-2{,}07\). À \(10^{-2}\) près : <b>\(-2{,}08&lt;A&lt;-2{,}07\)</b>.</p>
+<p><b>3) a)</b> \(f(x)=5(x-2)(x+2)-3(x-2)(4x+3)=(x-2)(5x+10-12x-9)=(x-2)(1-7x)\).</p>
+<p><b>b)</b> Racines \(\frac17\) et 2 ; le produit est négatif à l’extérieur : \(\displaystyle S=\left]-\infty\,;\frac17\right]\cup[2\,;+\infty[\).</p>
+</section>
+<section class="box"><h2>Exercice 4</h2>
+<p><svg viewBox="0 0 314 175" style="max-width:377px;width:100%" role="img" aria-label="Figure dans le repère"><defs><clipPath id="cl53924"><rect x="10" y="14" width="294" height="147"/></clipPath></defs><path d="M10 161V14M31 161V14M52 161V14M73 161V14M94 161V14M115 161V14M136 161V14M157 161V14M178 161V14M199 161V14M220 161V14M241 161V14M262 161V14M283 161V14M304 161V14M10 161H304M10 140H304M10 119H304M10 98H304M10 77H304M10 56H304M10 35H304M10 14H304" stroke="#d3d8e2" stroke-width=".7" fill="none"/><path d="M10 140H304M31 161V14" stroke="currentColor" stroke-width="1.3"/><text x="20" y="153" font-size="11" fill="currentColor">O</text><text x="49" y="153" font-size="10" fill="currentColor">1</text><text x="22" y="123" font-size="10" fill="currentColor">1</text><line x1="136.0" y1="140.0" x2="73.0" y2="56.0" stroke="currentColor" stroke-width="1.5"/><line x1="73.0" y1="56.0" x2="178.0" y2="56.0" stroke="currentColor" stroke-width="1.5"/><line x1="178.0" y1="56.0" x2="241.0" y2="140.0" stroke="currentColor" stroke-width="1.5"/><line x1="241.0" y1="140.0" x2="136.0" y2="140.0" stroke="currentColor" stroke-width="1.5"/><line x1="73.0" y1="56.0" x2="241.0" y2="140.0" stroke="currentColor" stroke-width="1.5"/><line x1="136.0" y1="140.0" x2="178.0" y2="56.0" stroke="currentColor" stroke-width="1.5"/><circle cx="136.0" cy="140.0" r="3" fill="#c0392b"/><text x="132.0" y="157.0" font-size="13" font-weight="700" fill="currentColor">A</text><circle cx="157.0" cy="98.0" r="3" fill="#c0392b"/><text x="163.0" y="92.0" font-size="13" font-weight="700" fill="currentColor">B</text><circle cx="73.0" cy="56.0" r="3" fill="#c0392b"/><text x="79.0" y="50.0" font-size="13" font-weight="700" fill="currentColor">C</text><circle cx="178.0" cy="56.0" r="3" fill="#c0392b"/><text x="184.0" y="50.0" font-size="13" font-weight="700" fill="currentColor">D</text><circle cx="241.0" cy="140.0" r="3" fill="#c0392b"/><text x="237.0" y="157.0" font-size="13" font-weight="700" fill="currentColor">E</text><circle cx="283.0" cy="56.0" r="3" fill="#c0392b"/><text x="289.0" y="50.0" font-size="13" font-weight="700" fill="currentColor">F</text></svg></p>
+<p class="cap">Le losange ACDE de centre B et le point F.</p></div>
+<p><b>1)</b> \(\overrightarrow{BA}(-1\,;-2)\) et \(\overrightarrow{BC}(-4\,;2)\) : \(4-4=0\).</p>
+<p><b>2)</b> \(D(6+1\,;2+2)\) : <b>\(D(7\,;4)\)</b>. <b>3)</b> \(E(12-2\,;4-4)\) : <b>\(E(10\,;0)\)</b>.</p>
+<p><b>4)</b> \(B\) est le milieu de \([AD]\) et de \([CE]\), et \((AD)\perp(CE)\) : les diagonales se coupent en leur milieu à angle droit, \(ACDE\) est un <b>losange</b>.</p>
+<p><b>5)</b> \(\overrightarrow{AD}(2\,;4)\) et \(\overrightarrow{EF}(2\,;4)\) sont égaux : \(F\) est l’image de \(E\).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../../fiches-math.js?v=3"></script></body></html>

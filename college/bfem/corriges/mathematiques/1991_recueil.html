@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../../manifest.json"><link rel="apple-touch-icon" href="../../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BFEM 1991 — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>BFEM 1991 — Mathématiques</h1><p>Corrigé rédigé, non officiel · BFEM · Mathématiques</p></header>
+<main>
+<a class="back" href="../../mathematiques/">← BFEM · Mathématiques</a> <a class="back" href="../../sujets/mathematiques/1991_recueil.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Numérique — Exercice 1</h2>
+<p><b>1)</b> \(A=\) <b>\(11-6\sqrt2\)</b> ; \(\displaystyle B=(5\sqrt2-1)(\sqrt2-1)=10-5\sqrt2-\sqrt2+1=\) <b>\(11-6\sqrt2\)</b>.</p>
+<p><b>2)</b> \(B=A=(\sqrt2-3)^2\) : \(\sqrt B=\) <b>\(3-\sqrt2\)</b>.</p>
+<p><b>3)</b> \(\displaystyle x^2=\frac{5\sqrt2-1}{\sqrt2+1}=B\) : <b>\(S=\{\sqrt2-3\,;3-\sqrt2\}\)</b>.</p>
+</section>
+<section class="box"><h2>Numérique — Exercice 2</h2>
+<p><b>1)</b> \(f(x)=\) <b>\(4x^2-16x+7\)</b> ; \(g(x)=9x^2-18x+9-x^2-8x-16=\) <b>\(8x^2-26x-7\)</b>.</p>
+<p><b>2)</b> \(f(0)=7\) ; \(f(2+\sqrt3)=4(7+4\sqrt3)-32-16\sqrt3+7=3\) ; \(g(-2)=32+52-7=77\).</p>
+<p><b>3)</b> \(f(x)=(2x-7)[(3-4x)+2(3x-2)]=\) <b>\((2x-7)(2x-1)\)</b>.</p>
+<p>\(g(x)=[3(-x+1)-(x+4)][3(-x+1)+(x+4)]=(-4x-1)(-2x+7)=\) <b>\((4x+1)(2x-7)\)</b>.</p>
+<p>\(f(x)=0\) : \(\displaystyle S=\left\{\frac12\,;\frac72\right\}\) ; \(g(x)=0\) : \(\displaystyle S=\left\{-\frac14\,;\frac72\right\}\).</p>
+</section>
+<section class="box"><h2>Géométrie — Exercice 1</h2>
+<p><svg viewBox="0 0 289 214" style="max-width:333px;width:100%" role="img" aria-label="Figure de géométrie"><line x1="265.3" y1="190.0" x2="24.0" y2="190.0" stroke="#1f6fb5" stroke-width="1.8"/><line x1="24.0" y1="190.0" x2="24.0" y2="22.0" stroke="#1f6fb5" stroke-width="1.8"/><line x1="24.0" y1="22.0" x2="265.3" y2="190.0" stroke="#1f6fb5" stroke-width="1.8"/><line x1="24.0" y1="106.0" x2="144.6" y2="106.0" stroke="#1f6fb5" stroke-width="1.8"/><circle cx="24.0" cy="190.0" r="2.6" fill="#c0392b"/><text x="10.0" y="204.0" font-size="14" font-weight="700" fill="currentColor">B</text><circle cx="265.3" cy="190.0" r="2.6" fill="#c0392b"/><text x="271.3" y="204.0" font-size="14" font-weight="700" fill="currentColor">A</text><circle cx="24.0" cy="22.0" r="2.6" fill="#c0392b"/><text x="10.0" y="20.0" font-size="14" font-weight="700" fill="currentColor">C</text><circle cx="24.0" cy="106.0" r="2.6" fill="#c0392b"/><text x="10.0" y="110.0" font-size="14" font-weight="700" fill="currentColor">I</text><circle cx="144.6" cy="106.0" r="2.6" fill="#c0392b"/><text x="148.6" y="99.0" font-size="14" font-weight="700" fill="currentColor">M</text></svg></p>
+<p class="cap">Le triangle ABC et la droite des milieux (IM).</p></div>
+<p><b>1) b)</b> \(AB=\sqrt{49-16}=\) <b>\(\sqrt{33}\) cm</b>, environ 5,74. <b>c)</b> \(\displaystyle\sin\widehat{BAC}=\frac{BC}{AC}=\frac47\approx\) <b>0,571</b>.</p>
+<p><b>2) a)</b> \((IM)\) joint les milieux de deux côtés du triangle : \((IM)\parallel(AB)\).</p>
+<p><b>b)</b> \((AB)\perp(BC)\), donc \((IM)\perp(BC)\) ; elle passe par le milieu \(I\) de \([BC]\) : c’est la médiatrice de \([BC]\).</p>
+</section>
+<section class="box"><h2>Géométrie — Exercice 2</h2>
+<p><b>1)</b> \(\overrightarrow{AB}=6\vec i+4\vec j\) ; \(\overrightarrow{BC}=-3\vec i-2\vec j\).</p>
+<p><b>2)</b> \(\overrightarrow{AB}=-2\overrightarrow{BC}\) : les points sont alignés (\(C\) est le milieu de \([AB]\)).</p>
+<p><b>3)</b> \(\overrightarrow{DO}=\overrightarrow{BC}\) : <b>\(D(3\,;2)\)</b>. Le centre est le milieu de \([BO]\) : <b>\(I(2\,;3{,}5)\)</b>.</p>
+<p><b>4)</b> \(\overrightarrow{BD}(-1\,;-5)\), pente 5 : <b>\(y=5x-13\)</b>.</p>
+<p><b>5)</b> \(E(6-1\,;4-5)\) : <b>\(E(5\,;-1)\)</b>. <b>6)</b> \(\overrightarrow{BF}=\overrightarrow{DC}(-2\,;3)\) : <b>\(F(2\,;10)\)</b>.</p>
+<p><svg viewBox="0 0 220 288" style="max-width:264px;width:100%" role="img" aria-label="Figure dans le repère"><defs><clipPath id="cl23347"><rect x="10" y="14" width="200" height="260"/></clipPath></defs><path d="M10 274V14M30 274V14M50 274V14M70 274V14M90 274V14M110 274V14M130 274V14M150 274V14M170 274V14M190 274V14M210 274V14M10 274H210M10 254H210M10 234H210M10 214H210M10 194H210M10 174H210M10 154H210M10 134H210M10 114H210M10 94H210M10 74H210M10 54H210M10 34H210M10 14H210" stroke="#d3d8e2" stroke-width=".7" fill="none"/><path d="M10 234H210M70 274V14" stroke="currentColor" stroke-width="1.3"/><text x="59" y="247" font-size="11" fill="currentColor">O</text><text x="87" y="247" font-size="10" fill="currentColor">1</text><text x="61" y="218" font-size="10" fill="currentColor">1</text><line x1="30.0" y1="174.0" x2="150.0" y2="94.0" stroke="currentColor" stroke-width="1.5"/><line x1="150.0" y1="94.0" x2="130.0" y2="194.0" stroke="currentColor" stroke-width="1.5"/><line x1="130.0" y1="194.0" x2="70.0" y2="234.0" stroke="currentColor" stroke-width="1.5"/><line x1="70.0" y1="234.0" x2="90.0" y2="134.0" stroke="currentColor" stroke-width="1.5"/><line x1="90.0" y1="134.0" x2="170.0" y2="254.0" stroke="currentColor" stroke-width="1.5"/><line x1="150.0" y1="94.0" x2="110.0" y2="34.0" stroke="currentColor" stroke-width="1.5"/><circle cx="30.0" cy="174.0" r="3" fill="#c0392b"/><text x="15.0" y="174.0" font-size="13" font-weight="700" fill="currentColor">A</text><circle cx="150.0" cy="94.0" r="3" fill="#c0392b"/><text x="156.0" y="88.0" font-size="13" font-weight="700" fill="currentColor">B</text><circle cx="90.0" cy="134.0" r="3" fill="#c0392b"/><text x="76.0" y="130.0" font-size="13" font-weight="700" fill="currentColor">C</text><circle cx="130.0" cy="194.0" r="3" fill="#c0392b"/><text x="136.0" y="188.0" font-size="13" font-weight="700" fill="currentColor">D</text><circle cx="170.0" cy="254.0" r="3" fill="#c0392b"/><text x="176.0" y="248.0" font-size="13" font-weight="700" fill="currentColor">E</text><circle cx="110.0" cy="34.0" r="3" fill="#c0392b"/><text x="116.0" y="28.0" font-size="13" font-weight="700" fill="currentColor">F</text><circle cx="110.0" cy="164.0" r="3" fill="#c0392b"/><text x="116.0" y="158.0" font-size="13" font-weight="700" fill="currentColor">I</text></svg></p>
+<p class="cap">Les points de l’exercice et le parallélogramme BCOD.</p></div>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../../fiches-math.js?v=3"></script></body></html>

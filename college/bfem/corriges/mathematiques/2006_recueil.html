@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../../manifest.json"><link rel="apple-touch-icon" href="../../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BFEM 2006 — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>BFEM 2006 — Mathématiques</h1><p>Corrigé rédigé, non officiel · BFEM · Mathématiques</p></header>
+<main>
+<a class="back" href="../../mathematiques/">← BFEM · Mathématiques</a> <a class="back" href="../../sujets/mathematiques/2006_recueil.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 — 1 à 3</h2>
+<p><b>1)</b> \(f(x)=9x^2-6x+1+3x^2-19x+6=\) <b>\(12x^2-25x+7\)</b>.</p>
+<p>\(g(x)=27x^2-3+3x^2-4x+1-2x+6x^2=\) <b>\(36x^2-6x-2\)</b>.</p>
+<p><b>2)</b> \(f(x)=(3x-1)^2+(3x-1)(x-6)=\) <b>\((3x-1)(4x-7)\)</b>.</p>
+<p>\(g(x)=(3x-1)[3(3x+1)+(x-1)+2x]=(3x-1)(12x+2)=\) <b>\(2(3x-1)(6x+1)\)</b>.</p>
+<p><b>3)</b> \(g(\sqrt3)=108-6\sqrt3-2=\) <b>\(106-6\sqrt3\)</b>. \(10{,}392&lt;6\sqrt3&lt;10{,}398\), donc \(95{,}602&lt;g(\sqrt3)&lt;95{,}608\) : <b>\(95{,}60&lt;g(\sqrt3)&lt;95{,}61\)</b>.</p>
+</section>
+<section class="box"><h2>Exercice 1 — 4 et 5</h2>
+<p><b>4)</b> \(h(x)=12x^2-25x+7-12x^2+27x-4=2x+3\) : application affine <b>croissante</b>, car \(2&gt;0\).</p>
+<p><b>5)</b> \(q(x)=2x+3\) si \(x\geq-1{,}5\) ; \(q(x)=-2x-3\) si \(x\leq-1{,}5\).</p>
+<p><svg viewBox="0 0 212 196" style="max-width:254px;width:100%" role="img" aria-label="Figure dans le repère"><defs><clipPath id="cl15359"><rect x="10" y="14" width="192" height="168"/></clipPath></defs><path d="M10 182V14M34 182V14M58 182V14M82 182V14M106 182V14M130 182V14M154 182V14M178 182V14M202 182V14M10 182H202M10 158H202M10 134H202M10 110H202M10 86H202M10 62H202M10 38H202M10 14H202" stroke="#d3d8e2" stroke-width=".7" fill="none"/><path d="M10 158H202M130 182V14" stroke="currentColor" stroke-width="1.3"/><text x="119" y="171" font-size="11" fill="currentColor">O</text><text x="151" y="171" font-size="10" fill="currentColor">1</text><text x="121" y="138" font-size="10" fill="currentColor">1</text><line x1="22.0" y1="14.0" x2="94.0" y2="158.0" stroke="currentColor" stroke-width="1.5"/><line x1="94.0" y1="158.0" x2="166.0" y2="14.0" stroke="currentColor" stroke-width="1.5"/><circle cx="94.0" cy="158.0" r="3" fill="#c0392b"/><text x="100.0" y="152.0" font-size="13" font-weight="700" fill="currentColor"></text></svg></p>
+<p class="cap">Représentation graphique de q.</p></div>
+</section>
+<section class="box"><h2>Exercice 2</h2>
+<p><b>1) et 2)</b></p>
+<div class="tbl"><table>
+<tr><th>Classe</th><th>Effectif</th><th>ECC</th><th>Angle</th></tr>
+<tr><td>[50 ; 54[</td><td>4</td><td>4</td><td>48°</td></tr>
+<tr><td>[54 ; 58[</td><td>8</td><td>12</td><td>96°</td></tr>
+<tr><td>[58 ; 62[</td><td>12</td><td>24</td><td>144°</td></tr>
+<tr><td>[62 ; 66[</td><td>6</td><td>30</td><td>72°</td></tr>
+</table></div>
+<p>La moitié de l’effectif est 15 : la classe médiane est <b>[58 ; 62[</b>.</p>
+<p><b>3)</b></p>
+<p><svg viewBox="0 0 330 210" style="max-width:420px;width:100%" role="img" aria-label="Diagramme circulaire"><path d="M110 105L110.0 15.0A90 90 0 0 1 176.9 44.8Z" fill="#1f6fb5" stroke="#fff" stroke-width="1.5"/><text x="132.4" y="58.8" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">48°</text><rect x="215" y="30" width="13" height="13" fill="#1f6fb5"/><text x="234" y="41" font-size="13" fill="currentColor">4e choix : 4</text><path d="M110 105L176.9 44.8A90 90 0 0 1 162.9 177.8Z" fill="#c0392b" stroke="#fff" stroke-width="1.5"/><text x="164.7" y="114.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">96°</text><rect x="215" y="54" width="13" height="13" fill="#c0392b"/><text x="234" y="65" font-size="13" fill="currentColor">3e choix : 8</text><path d="M110 105L162.9 177.8A90 90 0 0 1 24.4 77.2Z" fill="#2e7d32" stroke="#fff" stroke-width="1.5"/><text x="77.7" y="153.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">144°</text><rect x="215" y="78" width="13" height="13" fill="#2e7d32"/><text x="234" y="89" font-size="13" fill="currentColor">2e choix : 12</text><path d="M110 105L24.4 77.2A90 90 0 0 1 110.0 15.0Z" fill="#e0a100" stroke="#fff" stroke-width="1.5"/><text x="77.7" y="64.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">72°</text><rect x="215" y="102" width="13" height="13" fill="#e0a100"/><text x="234" y="113" font-size="13" fill="currentColor">1er choix : 6</text></svg></p>
+<p class="cap">Un mouton correspond à 12°.</p></div>
+<p><b>4)</b> Recette totale : \(30\times62\,000=1\,860\,000\) F. Sans le 3e choix : \(420\,000+780\,000+210\,000=1\,410\,000\) F. Il reste \(450\,000\) F pour 8 moutons : <b>56 250 F</b>.</p>
+</section>
+<section class="box"><h2>Exercice 3</h2>
+<p><b>1)</b> \(AC=\sqrt{9+36}=3\sqrt5\) et \(BC=\sqrt{9+36}=3\sqrt5\) : \(C\) est à égale distance de \(A\) et \(B\), donc \(C\in(\Delta)\).</p>
+<p><b>2)</b> \((AB)\) est horizontale : \((\Delta)\) est verticale et passe par \(C\). <b>\(x=1\)</b>.</p>
+<p><b>3)</b> \(x_E=1\) et \(x_F=1\) : tous les points de \((\Delta)\) ont la même abscisse.</p>
+<p><b>4) a)</b> <b>\(G(1\,;1)\)</b>. <b>b)</b> \(G\) est aussi le milieu de \([CE]\) : \(\frac{7-5}{2}=1\). Les diagonales se coupent en leur milieu et sont perpendiculaires : \(ACBE\) est un <b>losange</b>.</p>
+<p><b>5)</b> Dans \(ACG\) : \(\displaystyle\tan\widehat{ACE}=\frac{AG}{CG}=\frac36=0{,}5\), donc \(\widehat{ACE}\approx\) <b>26,5°</b> par défaut.</p>
+<p><svg viewBox="0 0 190 266" style="max-width:228px;width:100%" role="img" aria-label="Figure dans le repère"><defs><clipPath id="cl86407"><rect x="10" y="14" width="170" height="238"/></clipPath></defs><path d="M10 252V14M27 252V14M44 252V14M61 252V14M78 252V14M95 252V14M112 252V14M129 252V14M146 252V14M163 252V14M180 252V14M10 252H180M10 235H180M10 218H180M10 201H180M10 184H180M10 167H180M10 150H180M10 133H180M10 116H180M10 99H180M10 82H180M10 65H180M10 48H180M10 31H180M10 14H180" stroke="#d3d8e2" stroke-width=".7" fill="none"/><path d="M10 150H180M78 252V14" stroke="currentColor" stroke-width="1.3"/><text x="67" y="163" font-size="11" fill="currentColor">O</text><text x="92" y="163" font-size="10" fill="currentColor">1</text><text x="69" y="137" font-size="10" fill="currentColor">1</text><line x1="44.0" y1="133.0" x2="95.0" y2="31.0" stroke="currentColor" stroke-width="1.5"/><line x1="95.0" y1="31.0" x2="146.0" y2="133.0" stroke="currentColor" stroke-width="1.5"/><line x1="146.0" y1="133.0" x2="95.0" y2="235.0" stroke="currentColor" stroke-width="1.5"/><line x1="95.0" y1="235.0" x2="44.0" y2="133.0" stroke="currentColor" stroke-width="1.5"/><line x1="44.0" y1="133.0" x2="146.0" y2="133.0" stroke="currentColor" stroke-width="1.5"/><line x1="95.0" y1="31.0" x2="95.0" y2="235.0" stroke="currentColor" stroke-width="1.5"/><circle cx="44.0" cy="133.0" r="3" fill="#c0392b"/><text x="29.0" y="133.0" font-size="13" font-weight="700" fill="currentColor">A</text><circle cx="146.0" cy="133.0" r="3" fill="#c0392b"/><text x="152.0" y="127.0" font-size="13" font-weight="700" fill="currentColor">B</text><circle cx="95.0" cy="31.0" r="3" fill="#c0392b"/><text x="101.0" y="25.0" font-size="13" font-weight="700" fill="currentColor">C</text><circle cx="95.0" cy="235.0" r="3" fill="#c0392b"/><text x="101.0" y="229.0" font-size="13" font-weight="700" fill="currentColor">E</text><circle cx="95.0" cy="133.0" r="3" fill="#c0392b"/><text x="101.0" y="127.0" font-size="13" font-weight="700" fill="currentColor">G</text></svg></p>
+<p class="cap">Le losange ACBE.</p></div>
+</section>
+<section class="box"><h2>Exercice 4</h2>
+<p><b>2) a)</b> \(SA=\sqrt{8^2+6^2}=\) <b>10 cm</b>. \(BC=\sqrt{3^2+6^2}=3\sqrt5\) cm, donc \(SC=\sqrt{64+45}=\sqrt{109}\approx\) <b>10,44 cm</b>.</p>
+<p><b>b)</b> \(\displaystyle\frac{AB\times\frac{CE}{2}}{2}=\frac{6\times6}{2}=18\) cm².</p>
+<p><b>c)</b> \(\displaystyle V=\frac13\times18\times8=\) <b>48 cm³</b>.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../../fiches-math.js?v=3"></script></body></html>
