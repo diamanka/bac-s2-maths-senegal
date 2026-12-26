@@ -96,7 +96,7 @@
     var s = currentSerie();
     var n = currentNiveau();
     var premiere = n && n.id === "premiere";
-    var seconde = n && n.id === "seconde";
+    var seconde = n && ["seconde","sixieme","cinquieme","quatrieme"].indexOf(n.id) !== -1;
     go.textContent = premiere ? "Voir les fiches et exercices" : seconde ? "Voir la page" : "Voir les sujets";
     if (m) {
       go.href = hrefFor(m.u);
