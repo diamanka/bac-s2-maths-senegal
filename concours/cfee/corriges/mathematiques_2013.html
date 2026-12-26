@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CFEE 2013 — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🧮</div><h1>CFEE 2013 — Mathématiques</h1><p>Corrigé rédigé, non officiel · CFEE et entrée en sixième</p></header>
+<main>
+<a class="back" href="../">← CFEE et entrée en sixième</a> <a class="back" href="../sujets/mathematiques_2013.html">Voir le sujet</a>
+<section class="box"><h2>Activités numériques</h2>
+<div class="tbl"><table>
+<tr><th>Membre</th><th>Gain en lettres</th><th>Gain en chiffres</th></tr>
+<tr><td>Père</td><td>deux millions huit cent mille cinq cents</td><td><b>2 800 500 F</b></td></tr>
+<tr><td>Mère</td><td>un million trois cents</td><td><b>1 000 300 F</b></td></tr>
+<tr><td>Fils</td><td>sept cent mille cent quatre-vingt-dix</td><td><b>700 190 F</b></td></tr>
+</table></div>
+<p><b>2)</b> Différence : 2 800 500 − 1 000 300 = <b>1 800 200 F</b>.</p>
+</section>
+<section class="box piege"><h2>Les zéros</h2>
+<p>« Un million trois cents » n’a pas de mille : on écrit trois zéros dans la classe des mille. 1 000 300, et non 1 300 000.</p>
+</section>
+<section class="box"><h2>Activités de mesure – Exercice 1</h2>
+<p>Un hectare vaut un hectomètre carré, et un centiare vaut un mètre carré. Il faut deux chiffres par colonne.</p>
+<div class="tbl"><table>
+<tr><th>Mesure</th><th>hm² (ha)</th><th>dam² (a)</th><th>m² (ca)</th><th>En m²</th></tr>
+<tr><td>135 ha 409 ca</td><td>135</td><td>04</td><td>09</td><td>1 350 409</td></tr>
+<tr><td>85 hm² 97 dam²</td><td>85</td><td>97</td><td>00</td><td>859 700</td></tr>
+</table></div>
+<p>1 350 409 − 859 700 = <b>490 709 m²</b>, soit 49 ha 7 a 9 ca.</p>
+</section>
+<section class="box"><h2>Activités de mesure – Exercice 2</h2>
+<p>9 h 30 min + 4 h 15 min = 13 h 45 min.</p>
+<p>Le car arrive à Touba à <b>13 h 45 min</b>.</p>
+</section>
+<section class="box"><h2>Activités géométriques</h2>
+<p>Le terrain a la forme d’un carré de 30 m de côté.</p>
+<p><b>1)</b> 30 m = 3 000 cm. À l’échelle 1/1000 : 3 000 : 1 000 = <b>3 cm</b> de côté.</p>
+<p><b>2)</b> Trace un carré de 3 cm de côté, avec quatre angles droits.</p>
+<div class="fig"><svg viewBox="0 0 300 180" role="img" aria-label="Plan du terrain : carré de 3 cm de côté" font-family="sans-serif" font-size="15"><rect x="90" y="20" width="120" height="120" fill="#1b5fc4" fill-opacity=".12" stroke="#1b5fc4" stroke-width="2.4"/><path d="M90 128H102V140M210 128H198V140M90 32H102V20M210 32H198V20" fill="none" stroke="#c0392b"/><g fill="currentColor" font-weight="700"><text x="133" y="164">3 cm</text><text x="218" y="86">3 cm</text></g></svg>
+</div>
+<p>Figure agrandie à l’écran : sur ta feuille, mesure bien 3 cm.</p>
+</section>
+<section class="box"><h2>Résolution de problèmes – La facture</h2>
+<p>187 × 1 000 = 187 000 F : cette ligne est juste.</p>
+<p>75 × 1 500 = 112 500 F, et non 115 200 F.</p>
+<p><b>L’erreur est dans le prix total des livres « Maths CE1 »</b> : il faut écrire <b>112 500 F</b>. Deux chiffres ont été échangés de place ; l’écart est de 2 700 F.</p>
+</section>
+<section class="box"><h2>Compétence – 1) Les dépenses</h2>
+<p>Longueur de la route : 42 − 35 = <b>7 km</b>.</p>
+<div class="tbl"><table>
+<tr><th>Dépense</th><th>Calcul</th><th>Montant</th></tr>
+<tr><td>Béton</td><td>4 × 16 = 64 m³ ; 64 × 16 000</td><td>1 024 000 F</td></tr>
+<tr><td>Goudron</td><td>270 × 7 = 1 890 hL ; 1 890 × 45 000</td><td>85 050 000 F</td></tr>
+<tr><td>Eau</td><td>45 × 20 000</td><td>900 000 F</td></tr>
+<tr><td>Ouvriers</td><td>32 × 3 500 × 45</td><td>5 040 000 F</td></tr>
+<tr><td>Techniciens</td><td>8 × 12 000 × 45</td><td>4 320 000 F</td></tr>
+<tr><td><b>Total</b></td><td></td><td><b>96 334 000 F</b></td></tr>
+</table></div>
+</section>
+<section class="box piege"><h2>Deux oublis fréquents</h2>
+<p>Le goudron est donné <b>par kilomètre</b> : il faut multiplier par 7. Les salaires sont donnés <b>par jour</b> : il faut multiplier par 45.</p>
+</section>
+<section class="box"><h2>Compétence – 2) Bénéfice ou perte</h2>
+<p>98 000 000 F est plus grand que 96 334 000 F : l’entrepreneur fait un bénéfice.</p>
+<p>98 000 000 − 96 334 000 = <b>1 666 000 F de bénéfice</b>.</p>
+</section>
+<section class="box"><h2>Compétence – 3) Le plan de la route</h2>
+<p>7 km = 700 000 cm. À l’échelle 1/100 000 : 700 000 : 100 000 = <b>7 cm</b>.</p>
+<p>On trace une bande de <b>7 cm de long et 1 cm de large</b>.</p>
+<div class="fig"><svg viewBox="0 0 340 110" role="img" aria-label="Plan de la route : bande de 7 cm sur 1 cm" font-family="sans-serif" font-size="15"><rect x="20" y="25" width="259" height="37" fill="#1b5fc4" fill-opacity=".12" stroke="#1b5fc4" stroke-width="2.4"/><g fill="currentColor" font-weight="700"><text x="130" y="86">7 cm</text><text x="288" y="49">1 cm</text></g></svg>
+</div>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>

@@ -12,6 +12,7 @@ TR = "Transcription non officielle : sujet ressaisi d’après une copie consult
 T_EPT = "Énoncé ressaisi d’après une copie lisible en ligne, à l’en-tête de la République du Sénégal et de l’École polytechnique de Thiès. Transcription non officielle."
 CG_V = TR + "En-tête du Concours général sénégalais visible sur la copie. "
 T_CFEE_RECENT = "Transcription non officielle : sujet ressaisi d’après une copie consultable en ligne. Source : web. Le PDF original reste à déposer par Dot."
+T_CFEE_1314 = "Transcription non officielle d’une version retapée trouvée en ligne ; en-tête non vérifié, ni tampon ni pied DEXCO."
 T_CFEE_2020 = "Transcription non officielle, relue page par page sur une copie web : session imprimée, pied DEXCO et tampon du ministère de l’Éducation nationale visibles. PDF original à déposer."
 T_CFEE_2025 = "Fac-similé DEXCO, session 2025 imprimée, copie web vérifiée page par page. PDF source conservé sans modification."
 T_CFEE = "Sujet mis en page par le RESAFAD Sénégal avec le soutien de l’OIF. L’en-tête officiel de l’épreuve n’est pas visible. Fichier repris de l’archive publique du site CM2 Examen."
@@ -421,6 +422,10 @@ CONCOURS = {
             ("2015", "Découverte du monde · compétence seulement", "cfee-2015-dm-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Copie AUF partielle. Contrôle de la compétence 1/1 ; contrôle des ressources non retrouvé."),
             ("2015", "Éducation au développement durable · ressources et compétence", "cfee-2015-edd-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 1/1. Les symptômes d’un enfant ne suffisent pas à diagnostiquer une maladie : en cas de fièvre, consulter rapidement un professionnel de santé. Assemblage de pages originales sans modification des pixels."),
         ]),
+        ("Sessions 2013 et 2014 – copies web retapées", [
+            ("2014", "Mathématiques · ressources seulement", "mathematiques_2014.html", T_CFEE_1314 + " Contrôle de la compétence non retrouvé."),
+            ("2013", "Mathématiques · ressources et compétence", "mathematiques_2013.html", T_CFEE_1314 + " Contrôle des ressources (40 points) et de la compétence (60 points)."),
+        ]),
         ("Calcul", [
             ("2012", "Calcul", "calcul_2012.pdf", T_CFEE),
             ("2010", "Calcul", "calcul_2010.pdf", T_CFEE),
@@ -729,7 +734,7 @@ def statut_sujet(titre,note):
         'les dictées ne sont pas reprises', 'deux croquis et trois fractions manquent',
         'trois figures sont décrites, pas reproduites', 'résumés de texte et tests psychotechniques non repris',
         'la copie s’arrête à la page 2 sur 3', 'pages 1 et 2 sur 4',
-        'la copie s’arrête à l’exercice 2 (12 points sur 20)', 'sans l’introduction du problème 2', 'copie auf partielle',
+        'la copie s’arrête à l’exercice 2 (12 points sur 20)', 'sans l’introduction du problème 2', 'copie auf partielle', 'contrôle de la compétence non retrouvé',
     )
     if any(x in n for x in incomplet) or (titre=='Admissibilité' and 'seule la dictée est visible' in n):
         return 'Sujet partiel'
