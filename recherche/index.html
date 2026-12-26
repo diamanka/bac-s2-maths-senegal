@@ -86,10 +86,11 @@ h1{font-family:"Spectral",Georgia,serif;font-size:clamp(1.8rem,4.5vw,2.6rem);lin
 .rrow{display:flex;align-items:baseline;gap:10px;padding:11px 10px;border-radius:var(--radius);color:var(--ink);transition:background .15s ease}
 .rrow:hover{background:var(--accent);color:#16212e}
 .rrow:hover .rt::before{content:"> ";color:var(--signal);font-family:ui-monospace,monospace}
-.rt{font-weight:600}
-.dots{flex:1;border-bottom:1px dotted var(--ink-2);transform:translateY(-5px);min-width:16px}
+.rt{font-weight:600;min-width:0;overflow-wrap:anywhere}
+.dots{flex:1;border-bottom:1px dotted var(--ink-2);transform:translateY(-5px);min-width:8px}
 .rk{font:.78rem ui-monospace,monospace;color:var(--ink-2);white-space:nowrap}
 .rrow:hover .rk{color:#16212e}
+@media(max-width:420px){.rrow{gap:6px;padding:10px 4px}.rk{font-size:.68rem}.dots{min-width:4px}}
 .empty{padding:14px 2px;color:var(--ink-2);font-style:italic}
 .results{padding-bottom:80px}
 mark{background:var(--accent);color:#16212e;border-radius:2px;padding:0 1px}
@@ -105,13 +106,13 @@ mark{background:var(--accent);color:#16212e;border-radius:2px;padding:0 1px}
   <div class="hero">
     <p class="kicker">Recherche globale</p>
     <h1>Retrouvez une épreuve, une fiche ou un corrigé.</h1>
-    <p class="lede">Parcourez les 1 974 documents du site : annales par série et par année, fiches de révision, exercices corrigés et corrigés rédigés.</p>
+    <p class="lede">Parcourez les 1 974 documents du site : collège, BFEM, lycée, bac et concours : matières, sujets, fiches et exercices corrigés.</p>
     <div class="search">
       <form id="f" role="search" aria-label="Rechercher dans tout le site">
         <span class="prompt" aria-hidden="true">&gt;</span>
         <input id="q" type="search" autocomplete="off" spellcheck="false" autofocus
-               placeholder="S2 physique 2024, dénombrement, SVT immunologie…"
-               aria-label="Rechercher par série, matière, chapitre ou année">
+               placeholder="BFEM maths 2025, Première, CREM…"
+               aria-label="Rechercher par classe, série, matière, chapitre, concours ou année">
       </form>
     </div>
   </div>
@@ -125,7 +126,7 @@ mark{background:var(--accent);color:#16212e;border-radius:2px;padding:0 1px}
 
 <script>
 const NORM=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/['’]/g,"");
-const ALIAS={maths:"mathematiques",math:"mathematiques",philo:"philosophie",eco:"economie",pc:"physique",physiques:"physique",sp:"physique",hg:"histoire",geo:"geographie",esp:"espagnol",all:"allemand",ang:"anglais",fr:"francais",civ:"civilisation",islam:"islamiques",lar:"la l-ar",fiche:"fiches"};
+const ALIAS={maths:"mathematiques",math:"mathematiques",philo:"philosophie",eco:"economie",pc:"physique",physiques:"physique",sp:"physique",hg:"histoire",geo:"geographie",esp:"espagnol",all:"allemand",ang:"anglais",fr:"francais",civ:"civilisation",islam:"islamiques",lar:"la l-ar",fiche:"fiche",fiches:"fiche",exercices:"exercice"};
 const EXPAND=t=>ALIAS[t]||t;
 const q=document.getElementById("q"),c=document.getElementById("c"),l=document.getElementById("l");
 const termeInitial=new URLSearchParams(location.search).get("q");
@@ -147,12 +148,13 @@ function run(){
   if(!tokens.length){c.textContent=INDEX.length+" documents — tapez un mot-clé";l.innerHTML="";return;}
   const hits=INDEX.filter(e=>{
     const hay=NORM(e.t+" "+e.k);
-    return tokens.every(t=>hay.includes(t));
+    const mots=hay.split(/[^a-z0-9]+/);
+    return tokens.every(t=>/^[slgt]$/.test(t)?mots.includes(t):hay.includes(t));
   }).slice(0,60);
   c.textContent=hits.length?hits.length+(hits.length>=60?" résultats (max 60)":" résultat"+(hits.length>1?"s":"")):"Aucun résultat";
   l.innerHTML=hits.length
-    ?hits.map(e=>`<a class="rrow" href="../${e.u}"><span class="rt">${hl(e.t,tokens)}</span><span class="dots"></span><span class="rk">${esc(e.u.split("/")[0])}</span></a>`).join("")
-    :`<p class="empty">Essayez d'autres mots — par exemple « nombres complexes », « L2 économie » ou « 2019 ».</p>`;
+    ?hits.map(e=>`<a class="rrow" href="../${e.u}"><span class="rt">${hl(e.t,tokens)}</span><span class="dots"></span><span class="rk">${esc(e.kind||e.u.split("/")[0])}</span></a>`).join("")
+    :`<p class="empty">Essayez d'autres mots — par exemple « BFEM maths 2025 », « Première SVT » ou « CREM 2024 ».</p>`;
 }
 document.getElementById("f").addEventListener("submit",e=>e.preventDefault());
 q.addEventListener("input",run);

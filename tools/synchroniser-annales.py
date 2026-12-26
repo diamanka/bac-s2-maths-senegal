@@ -2317,6 +2317,7 @@ def main():
         other=[]
         dedicated_search={p.removesuffix('index.html') for p in pages_matiere.values()}
         for item in json.loads(read(search_index)):
+            if item.get('scope')=='portail':continue # index recalculé au déploiement
             address=item.get('u','')
             if address.removesuffix('index.html') in dedicated_search and ' — Annales ' in item.get('t',''):continue
             if re.fullmatch(r'annales-par-serie/[^/]+/(?:index\.html)?#[^#]+',address):continue
@@ -2338,7 +2339,8 @@ def main():
                 if series=='l1':slug+=' l1 l1a l1b'
                 results.append(dict(t=f'{matlabel(matter)} · {label(series)} — Bac {y}',
                                     u=f'annees/{y}/#{series}-{matter}',k=f'{slug} {y} bac sujets corrigés annales'))
-        payload=json.dumps(results+other,ensure_ascii=False,separators=(',',':'))+'\n'
+        portail = runpy.run_path(str(ROOT / 'tools/indexer-portail.py'))['indexer_portail'](ROOT, results+other)
+        payload=json.dumps(results+other+portail,ensure_ascii=False,separators=(',',':'))+'\n'
         write(search_index,payload)
         rev=hashlib.sha256(payload.encode('utf-8')).hexdigest()[:12]
         p=Path('recherche/index.html')
@@ -2347,7 +2349,7 @@ def main():
             h=re.sub(r'fetch\("search-index\.json(?:\?v=[0-9a-f]+)?"\)',
                      lambda _: f'fetch("search-index.json?v={rev}")',h,count=1)
             h=re.sub(r'Parcourez les [0-9 \u202f]+ documents du site',
-                     f'Parcourez les {len(results)+len(other):,} documents du site'.replace(',', ' '), h, count=1)
+                     f'Parcourez les {len(results)+len(other)+len(portail):,} documents du site'.replace(',', ' '), h, count=1)
             write(p,h)
     for p,prefix in [('index.html','annees/'),('annees/index.html','')]:
         grid='<div class="ygrid2">'+''.join(f'<a href="{prefix}{y}/">{y}<small>{n} doc'+('s' if n!=1 else '')+'</small></a>' for y,n in ycards)+'</div>'
