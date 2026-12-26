@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../../manifest.json"><link rel="apple-touch-icon" href="../../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BFEM 2016 (octobre), 1er groupe — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>BFEM 2016 (octobre), 1er groupe — Mathématiques</h1><p>Corrigé rédigé, non officiel · BFEM · Mathématiques</p></header>
+<main>
+<a class="back" href="../../mathematiques/">← BFEM · Mathématiques</a> <a class="back" href="../../sujets/mathematiques/2016_octobre_g1.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1</h2>
+<p><b>1. a.</b> \(a^2=\frac12\) : \(\displaystyle S=\left\{-\frac{\sqrt2}{2}\,;\frac{\sqrt2}{2}\right\}\).</p>
+<p><b>b.</b> Le produit est positif à l’extérieur des racines : \(\displaystyle S=\left]-\infty\,;-\frac{\sqrt2}{2}\right[\cup\left]\frac{\sqrt2}{2}\,;+\infty\right[\).</p>
+<p><b>2.</b> \(x=3y\), puis \(6y-y=1\) : \(y=\frac15\) et \(x=\frac35\). \(\displaystyle S=\left\{\left(\frac35\,;\frac15\right)\right\}\).</p>
+</section>
+<section class="box"><h2>Exercice 2</h2>
+<p><b>1.</b> \(f(x)=(x-3)^2\). <b>2. a.</b> \(h(x)=|x-3|\).</p>
+<p><b>b.</b> \(h(-1)=4\) ; \(h(3)=0\) ; \(h(4)=1\).</p>
+<p><b>3. a.</b> \(x-3=4\) ou \(x-3=-4\) : les antécédents de 4 sont <b>7 et \(-1\)</b>.</p>
+<p><b>b.</b> \(g(x)=x-3\) si \(x\geq3\) ; \(g(x)=-x+3\) si \(x\leq3\).</p>
+<p><svg viewBox="0 0 272 175" style="max-width:326px;width:100%" role="img" aria-label="Figure dans le repère"><defs><clipPath id="cl55904"><rect x="10" y="14" width="252" height="147"/></clipPath></defs><path d="M10 161V14M31 161V14M52 161V14M73 161V14M94 161V14M115 161V14M136 161V14M157 161V14M178 161V14M199 161V14M220 161V14M241 161V14M262 161V14M10 161H262M10 140H262M10 119H262M10 98H262M10 77H262M10 56H262M10 35H262M10 14H262" stroke="#d3d8e2" stroke-width=".7" fill="none"/><path d="M10 140H262M73 161V14" stroke="currentColor" stroke-width="1.3"/><text x="62" y="153" font-size="11" fill="currentColor">O</text><text x="91" y="153" font-size="10" fill="currentColor">1</text><text x="64" y="123" font-size="10" fill="currentColor">1</text><line x1="10.0" y1="14.0" x2="136.0" y2="140.0" stroke="currentColor" stroke-width="1.5"/><line x1="136.0" y1="140.0" x2="262.0" y2="14.0" stroke="currentColor" stroke-width="1.5"/><circle cx="52.0" cy="56.0" r="3" fill="#c0392b"/><text x="58.0" y="50.0" font-size="13" font-weight="700" fill="currentColor"></text><circle cx="220.0" cy="56.0" r="3" fill="#c0392b"/><text x="226.0" y="50.0" font-size="13" font-weight="700" fill="currentColor"></text></svg></p>
+<p class="cap">Représentation graphique de g.</p></div>
+</section>
+<section class="box"><h2>Exercice 3 — figure, 2 a à c</h2>
+<p><svg viewBox="0 0 228 292" style="max-width:262px;width:100%" role="img" aria-label="Figure de géométrie"><circle cx="114.0" cy="112.0" r="90.0" fill="none" stroke="#8e44ad" stroke-width="1.5"/><line x1="114.0" y1="112.0" x2="24.0" y2="267.9" stroke="#1f6fb5" stroke-width="1.8"/><line x1="24.0" y1="267.9" x2="204.0" y2="267.9" stroke="#1f6fb5" stroke-width="1.8"/><line x1="114.0" y1="112.0" x2="204.0" y2="267.9" stroke="#1f6fb5" stroke-width="1.8"/><line x1="114.0" y1="112.0" x2="159.0" y2="34.1" stroke="#1f6fb5" stroke-width="1.8"/><line x1="159.0" y1="34.1" x2="159.0" y2="267.9" stroke="#1f6fb5" stroke-width="1.8"/><line x1="69.0" y1="189.9" x2="159.0" y2="189.9" stroke="#1f6fb5" stroke-width="1.8"/><circle cx="24.0" cy="267.9" r="2.6" fill="#c0392b"/><text x="10.0" y="281.9" font-size="14" font-weight="700" fill="currentColor">B</text><circle cx="204.0" cy="267.9" r="2.6" fill="#c0392b"/><text x="210.0" y="281.9" font-size="14" font-weight="700" fill="currentColor">C</text><circle cx="114.0" cy="112.0" r="2.6" fill="#c0392b"/><text x="124.0" y="114.0" font-size="14" font-weight="700" fill="currentColor">A</text><circle cx="69.0" cy="189.9" r="2.6" fill="#c0392b"/><text x="55.0" y="187.9" font-size="14" font-weight="700" fill="currentColor">I</text><circle cx="159.0" cy="189.9" r="2.6" fill="#c0392b"/><text x="167.0" y="191.9" font-size="14" font-weight="700" fill="currentColor">J</text><circle cx="159.0" cy="34.1" r="2.6" fill="#c0392b"/><text x="167.0" y="32.1" font-size="14" font-weight="700" fill="currentColor">E</text><circle cx="159.0" cy="267.9" r="2.6" fill="#c0392b"/><text x="155.0" y="284.9" font-size="14" font-weight="700" fill="currentColor">F</text></svg></p>
+<p class="cap">Le triangle équilatéral, le cercle de centre A et les points E et F.</p></div>
+<p><b>a.</b> \((IJ)\) joint les milieux de deux côtés : \((IJ)\parallel(BC)\) et \(IJ=\frac52=\) <b>2,5 cm</b>.</p>
+<p><b>c.</b> \(AI=\frac{AB}{2}=2{,}5=r\) : \(I\) est sur le cercle. \(AE=AI\) par symétrie : \(E\) aussi.</p>
+</section>
+<section class="box"><h2>Exercice 3 — 2 d à f</h2>
+<p><b>d.</b> \(AJ=2{,}5\) : \(J\) est aussi sur le cercle. L’angle inscrit \(\widehat{IEJ}\) et l’angle au centre \(\widehat{IAJ}=60°\) interceptent le même arc : \(\widehat{BEF}=\widehat{IEJ}=30°\).</p>
+<p><b>e.</b> \([EI]\) est un diamètre du cercle et \(J\) est sur le cercle : \(EJI\) est rectangle en \(J\).</p>
+<p><b>f.</b> \(EJ^2=5^2-2{,}5^2=18{,}75\), donc \(\displaystyle EJ=\frac{5\sqrt3}{2}\approx\) <b>4,33 cm</b>.</p>
+<p>\((IJ)\parallel(BC)\) et \((EF)\perp(IJ)\), donc \((EF)\perp(BC)\). Dans \(JFC\) : \(\displaystyle JF=JC\sin60°=\frac{5\sqrt3}{4}\approx\) <b>2,17 cm</b>.</p>
+</section>
+<section class="box"><h2>Exercice 3 — 3</h2>
+<p>\((IJ)\parallel(BC)\) : \(IJCB\) est un trapèze de bases 2,5 et 5 et de hauteur \(JF\).</p>
+<p>\(\displaystyle\mathcal A=\frac{(2{,}5+5)}{2}\times\frac{5\sqrt3}{4}=\frac{75\sqrt3}{16}\approx\) <b>8,12 cm²</b>.</p>
+</section>
+<section class="box"><h2>Exercice 4</h2>
+<p><b>1.</b> Pyramide \(SABCD\) : \(\displaystyle\frac13\times144\times8=384\) cm³. La petite est une réduction de coefficient \(\frac12\) : \(\frac{384}{8}=48\) cm³. Solide : \(384-48=\) <b>336 cm³</b>.</p>
+<p><b>2. a.</b> \(OH=6\) cm : \(SH=\sqrt{8^2+6^2}=10\) cm. La face est coupée à mi-hauteur : la hauteur du trapèze est \(\frac{10}{2}=5\) cm.</p>
+<p><b>b.</b> \(SA'B'C'D'\) a une base de côté 6 cm et des faces de hauteur 5 cm :</p>
+<p>\(\displaystyle6^2+4\times\frac{6\times5}{2}=36+60=\) <b>96 cm²</b>.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../../fiches-math.js?v=3"></script></body></html>
