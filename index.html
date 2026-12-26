@@ -108,15 +108,15 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
       <h2 id="fa-urgent-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M12 7v5l3 3"/></svg>À ne pas manquer</h2>
       <div class="fa-liste"></div>
     </section>
-    <section class="fa fa-bloc fa-nouveau" id="fa-nouveau" aria-labelledby="fa-nouveau-t" hidden>
-      <h2 id="fa-nouveau-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3-5.5-3-5.5 3 1-6.3L3 9.7l6.2-.9z"/></svg>Nouveau sur le site</h2>
-      <div class="fa-liste"></div>
-    </section>
     <section class="fa fa-bloc" id="fa-actu" aria-labelledby="fa-actu-t">
       <h2 id="fa-actu-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/></svg>Actualités<button type="button" id="fa-pause" class="fa-pause" hidden>❚❚ Pause</button></h2>
       <div class="fa-filtres" role="group" aria-label="Filtrer les actualités" hidden><button type="button" data-k="tout" aria-pressed="true">Tout</button><button type="button" data-k="education" class="fa-education" aria-pressed="false">École</button><button type="button" data-k="concours" class="fa-concours" aria-pressed="false">Concours</button><button type="button" data-k="universites" class="fa-universites" aria-pressed="false">Université</button></div>
       <div class="fa-fenetre"><div class="fa-liste"></div></div>
       <a class="fa-tout" href="actualites/">Voir toutes les actualités</a>
+    </section>
+    <section class="fa fa-bloc fa-nouveau" id="fa-nouveau" aria-labelledby="fa-nouveau-t" hidden>
+      <h2 id="fa-nouveau-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3-5.5-3-5.5 3 1-6.3L3 9.7l6.2-.9z"/></svg>Nouveau sur le site</h2>
+      <div class="fa-liste"></div>
     </section>
   </aside>
 </div>
@@ -183,29 +183,26 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5re
    juste sous « Je suis en… », et le fil « Actualités » descend en bas de page, pour ne pas avoir
    à faire défiler toute la liste d’actualités. Les blocs sont déplacés dans le DOM (et non par
    « order » CSS) pour que l’ordre de lecture et de tabulation suive l’ordre affiché.
-   « À ne pas manquer » (dates limites) reste juste sous la recherche.
+   « À ne pas manquer » est collé au-dessus du fil « Actualités » (Ousmane, 12 h 14).
    Au-dessus de 860 px, « Sujet au hasard » et « Le site en chiffres » remplissent la colonne de gauche, sous la recherche. Demande d’Ousmane, 26/12/2026. */
 (function(){
   var main=document.querySelector("main.wrap");if(!main)return;
   var top=main.querySelector(":scope > .ap-top");if(!top)return;
   var finder=top.querySelector(":scope > .ap-gauche");
   var feed=document.getElementById("ap-feed");
-  var urgent=document.getElementById("fa-urgent");
   var hasard=main.querySelector(".ap-hasard"),stats=main.querySelector(".ap-stats");
-  if(!finder||!feed||!urgent||!hasard||!stats)return;
+  if(!finder||!feed||!hasard||!stats)return;
   var mq=window.matchMedia("(max-width:860px)");
   function apply(){
     var focus=document.activeElement;
     if(mq.matches){
-      if(feed.parentNode===main&&urgent.previousElementSibling===top)return;
-      main.insertBefore(urgent,top.nextSibling);
-      main.insertBefore(hasard,urgent.nextSibling);
+      if(feed.parentNode===main&&hasard.previousElementSibling===top)return;
+      main.insertBefore(hasard,top.nextSibling);
       main.insertBefore(stats,hasard.nextSibling);
       main.appendChild(feed);
     }else{
       if(feed.parentNode===top&&hasard.parentNode===finder)return;
       top.appendChild(feed);
-      feed.insertBefore(urgent,feed.firstChild);
       finder.appendChild(hasard);
       finder.appendChild(stats);
     }

@@ -2979,7 +2979,7 @@ Ousmane a validé la maquette puis la mise en place. **Ne pas revenir au fil uni
 - Trois blocs : « À ne pas manquer » (`a_venir`, date limite, disparaît seul), « Nouveau sur le site » (3 derniers `categories: ["site"]`), « Actualités » (10 au plus, qui défilent, puis bouton vers `actualites/`).
 - Ajouter une annonce : `tools/accueil-fil-manuel.json` (`choisi: true` = 5 jours d'avance sur les flux automatiques). Le flux quotidien `maj-fil-actualites.py` est inchangé.
 - Un style par élément : pastille pleine (catégorie), gras coloré (sujet avant « : »), texte normal (explication), italique (source), chasse fixe (date).
-- Téléphone : dates limites sous la recherche ; ordinateur : « Sujet au hasard » et « Le site en chiffres » dans la colonne de gauche.
+- Téléphone : recherche, « Sujet au hasard », « Le site en chiffres », puis « À ne pas manquer » collé au fil « Actualités » et enfin « Nouveau sur le site » (demande d'Ousmane, 12 h 14) ; ordinateur : « Sujet au hasard » et « Le site en chiffres » dans la colonne de gauche.
 
 
 ### 26/12/2026 — Claude, 12 h 15 Paris : fiches BFEM arabe alignées sur le programme officiel
