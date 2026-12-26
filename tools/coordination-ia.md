@@ -3227,3 +3227,7 @@ Deux sujets ajoutés avec corrigé : maths 2013 (ressources et compétence) et m
 ### 2026-12-26 — Dot — Première L2 économie, derniers ateliers
 - Méthodologies calculs/graphiques et question d’analyse : 4 activités corrigées originales, 84 au total sur 7 fiches, 80 historiques conservées. ANSD ENES T4 2025 graphique 5 p. 6 : structure sectorielle des actifs occupés ; diagramme SVG local. Cas d’achat et paiement échelonné explicitement fictif.
 - Générateur : 667 fiches, 665 identiques, 2 HTML enrichis, catalogue 2 compteurs actualisés, indices inchangés. Aucun PDF ni autre niveau modifié.
+
+### 2026-12-26 — Dot — Mise à jour du suivi des archives CFEE (page Muse)
+- Statuts 2013–2026 harmonisés avec le catalogue réel (136 accès sujets, 114 corrigés au moment du contrôle) : six reconstitutions 2026, fac-similés 2025 et lots 2024/23, transcriptions 2020/21 et 2013/14, copies RESAFAD 2018/19, archives AUF 2015–17 et lacunes distinctes. Les réserves maths CC 2023/24, EDD 2022, arabe 2023/24 et maths CC 2014 sont explicites ; aucun nouveau document ni compteur modifié.
+- Six sources externes déjà présentes et liens historiques conservés. Une piste 2022 indexée sur Scribd, téléchargement non acquis et droits/accès à respecter ; aucune ouverture du domaine examen.sn. Les six liens PDF locaux vérifiés dans l’arbre Git ; accès élèves indépendant des sites externes. Page de suivi uniquement, cache v1015 ; contrôle Pages à suivre.
