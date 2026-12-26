@@ -173,6 +173,9 @@ enrichir_geo_repartition_monde(GEO)
 from .premiere_geo_riz_2026 import enrichir as enrichir_geo_riz
 enrichir_geo_riz(GEO)
 
+from .premiere_hist_sdn_2026 import enrichir as enrichir_hist_sdn
+enrichir_hist_sdn(HIST)
+
 HG_L=deepcopy(HIST+GEO)
 HG_S=deepcopy(HIST+GEO)
 legacy={1:"hist-01",3:"hist-09",5:"hist-02",7:"hist-03",9:"hist-04",11:"hist-10",12:"hist-11",13:"hist-05",15:"hist-12",16:"hist-13",19:"hist-08",20:"hist-14"}
