@@ -27,6 +27,12 @@ chaine: La démarche de projet | Besoin : « garder l'eau fraîche sans électri
 |être vu|feux, catadioptres|
 = 5. L’évolution d’un objet
 frise: L'éclairage | Antiquité = lampe à huile | XIXe siècle = lampe à pétrole, bec de gaz | 1879 = ampoule à filament | XXe siècle = tube fluorescent | années 2000 = DEL (LED), peu gourmande | aujourd'hui = lampadaire solaire autonome
+= Complément : le diagramme des fonctions
+Un **diagramme pieuvre** place le produit au centre et les éléments du milieu autour. La fonction de service principale décrit le service rendu entre des éléments externes ; les fonctions contraintes traduisent les exigences des différents éléments.
+svg:<svg viewBox="0 0 360 238" role="img" aria-label="Diagramme pieuvre du porte-cahiers" font-family="system-ui,sans-serif"><g fill="#dcefff" stroke="#2364a4" stroke-width="2"><rect x="99" y="91" width="162" height="50" rx="12"/><rect x="9" y="10" width="112" height="42" rx="8"/><rect x="239" y="10" width="112" height="42" rx="8"/><rect x="9" y="186" width="112" height="42" rx="8"/><rect x="239" y="186" width="112" height="42" rx="8"/></g><g stroke="#145b85" stroke-width="3" fill="none"><path d="M65 52 Q65 116 99 116 M261 116 Q295 116 295 52"/><path d="M65 186 L139 141 M295 186 L221 141" stroke-dasharray="6 4"/></g><g fill="#17324a" text-anchor="middle" font-size="16" font-weight="bold"><text x="180" y="121">Porte-cahiers</text><text x="65" y="36">Élève</text><text x="295" y="36">Cahiers</text><text x="65" y="212">Pluie</text><text x="295" y="212">Budget</text></g><g font-size="15" font-weight="bold" fill="#145b85"><text x="66" y="84">FP</text><text x="76" y="165">FC1</text><text x="253" y="165">FC2</text></g></svg>
+cap:FP : service de transport ; FC1 : protéger de la pluie ; FC2 : respecter le budget.
+= Complément : contraintes et normalisation
+Une norme est une référence commune établie pour harmoniser certaines caractéristiques. Elle facilite la compatibilité ou la sécurité sans constituer forcément une obligation juridique. Les prescriptions réglementaires obligatoires sont distinctes.
 =piege Pièges à éviter
 - Confondre **besoin** (se déplacer) et **objet** (une moto).
 - Écrire « pas cher » : il faut un **niveau** chiffré.
@@ -43,3 +49,7 @@ E Trouver deux solutions techniques pour « fermer une porte » et « puiser l'e
 C Loquet, serrure. // Poulie et seau, pompe.
 E Pourquoi le téléphone à touches a-t-il été remplacé par l'écran tactile ?
 C Nouveaux **besoins** (photo, Internet), progrès des écrans et des composants, gain de place.
+E Un cartable transporte les cahiers : indique la fonction principale et deux contraintes.
+C FP : transporter les cahiers ; FC : limiter leur exposition à la pluie, respecter le budget. Par exemple, la fonction de service est reliée aux éléments utilisateur et cahiers sur le diagramme pieuvre.
+E Pourquoi des formats communs de feuilles et classeurs facilitent-ils le rangement ?
+C Leurs dimensions compatibles évitent des ajustements propres à chaque fournisseur.

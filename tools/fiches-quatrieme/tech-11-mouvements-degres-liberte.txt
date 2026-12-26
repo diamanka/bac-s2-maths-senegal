@@ -1,0 +1,31 @@
+# Mouvements et degrés de liberté | ⚙️
+= À retenir
+- **Translation** : orientation conservée ; rotation : mouvement autour d’un axe.
+- Trois translations et trois rotations possibles pour un solide libre.
+- Préciser le référentiel.
+= 1. Référentiel et mouvement
+Pour décrire le mouvement d’une pièce, indiquer **par rapport à quelle autre pièce** on l’observe. Une translation conserve l’orientation ; tous ses points ont le même déplacement à un instant donné. Une rotation autour d’un axe conserve la distance des points à cet axe.
+= 2. Six libertés élémentaires
+Dans l’espace, un solide libre peut effectuer trois translations selon x, y, z et trois rotations autour de ces axes. On les note Tx, Ty, Tz, Rx, Ry, Rz. Une liaison limite certaines possibilités.
+svg:<svg viewBox="0 0 360 245" role="img" aria-label="Trois directions et trois rotations d'un solide" font-family="system-ui,sans-serif"><g stroke="#245b93" stroke-width="3" fill="none"><path d="M172 124 L294 124 l-13 -6 M294 124 l-13 6 M172 124 L172 19 l-6 13 M172 19 l6 13 M172 124 L66 192 l11 -16 M66 192 l18 -4"/><path d="M245 100 Q280 91 276 115 Q270 139 244 140 l9 -9 M244 140 l13 2" stroke="#b55616"/><path d="M135 54 Q172 32 203 54 Q214 67 193 75 l9 -10 M193 75 l14 0" stroke="#b55616"/><path d="M96 148 Q73 131 68 157 Q66 176 89 181 l-10 -10 M89 181 l-14 3" stroke="#b55616"/></g><g font-size="17" font-weight="bold" fill="#245b93"><text x="304" y="129">x</text><text x="161" y="15">z</text><text x="44" y="206">y</text><text x="260" y="160">Tx</text><text x="191" y="32">Tz</text><text x="97" y="204">Ty</text></g><g font-size="17" font-weight="bold" fill="#a74710"><text x="247" y="88">Rx</text><text x="110" y="50">Rz</text><text x="37" y="137">Ry</text></g><circle cx="172" cy="124" r="7" fill="#263c54"/><text x="180" y="233" text-anchor="middle" font-size="15" fill="#425367">Bleu : translation · orange : rotation</text></svg>
+= 3. Identifier un mouvement
+Une porte usuelle tourne par rapport au bâti. Un tiroir guidé se déplace en translation. Une toupie peut tourner autour d’un axe et déplacer cet axe : on ne décrit pas le mouvement global par le seul mot rotation sans préciser le modèle.
+= 4. Amplitude et trajectoire
+Une translation rectiligne suit une direction droite. En rotation fixe, un point hors de l’axe suit un cercle. Une ouverture de 90° représente un quart de tour.
+=meth Méthode
+Identifier la pièce de référence, observer orientation et trajectoire, exprimer le mouvement.
+=piege Piège à éviter
+Une pièce peut combiner translation et rotation.
+=exo Exercices et corrigés
+E [Définition] Combien de degrés possède un solide libre ?
+C Six : trois translations et trois rotations.
+E [Analyse] Un tiroir idéal par rapport au meuble : quel mouvement ?
+C Translation rectiligne sur son guide.
+E [Analyse] Une porte à charnières idéales : quel mouvement ?
+C Rotation autour de l’axe des charnières.
+E [Calcul] Convertis un demi-tour en degrés.
+C 180°.
+E [Calcul] Un coulisseau avance de 12 mm puis recule de 5 mm. Déplacement final ?
+C 7 mm dans le sens initial.
+E [Raisonnement] Pourquoi préciser le référentiel d’un passager assis dans un bus roulant ?
+C Il est immobile par rapport au bus, mais se déplace par rapport à la route.

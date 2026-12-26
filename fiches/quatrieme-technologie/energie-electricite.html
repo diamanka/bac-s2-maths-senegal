@@ -40,15 +40,15 @@ body::before{content:"";display:block;height:3px;background:linear-gradient(90de
 <section class="box"><h2>À retenir</h2>
 <ul>
 <li>Une <b>chaîne d'énergie</b> : alimenter → distribuer → convertir → transmettre.</li>
-<li><b>Puissance</b> (watt) : \(P=U\times I\) ; <b>énergie</b> : \(E=P\times t\) (en <b>kWh</b>).</li>
+<li><b>Puissance</b> (watt) : \(P=U\times I\) dans le modèle à courant continu ou une charge résistive idéale ; <b>énergie</b> : \(E=P\times t\) (kWh si P est en kW et t en heures).</li>
 <li>Une installation : compteur, <b>disjoncteur</b>, lignes protégées, prises, lampes, <b>terre</b>.</li>
-<li>Fils : <b>bleu</b> = neutre ; <b>vert-jaune</b> = terre ; autre couleur (rouge, brun, noir) = <b>phase</b>.</li>
+<li>Dans une installation réelle, <b>ne jamais se fier à la couleur d'un conducteur pour conclure qu'il est sans danger</b>. Toute intervention est du ressort d’un professionnel qualifié.</li>
 <li>Énergies <b>renouvelables</b> : solaire, éolienne, hydraulique, biomasse.</li>
 </ul>
 </section>
 <section class="box"><h2>Vocabulaire clé</h2>
 <ul>
-<li><b>Phase</b> : fil dangereux. <b>Disjoncteur différentiel</b> : coupe le courant en cas de fuite vers la terre. <b>Surcharge</b> : trop d'appareils sur une ligne. <b>Va-et-vient</b> : une lampe commandée de deux endroits. <b>Rendement</b> : énergie utile ÷ énergie reçue.</li>
+<li><b>Phase et neutre</b> : conducteurs actifs, à ne jamais toucher. <b>Dispositif différentiel</b> : détecte un déséquilibre de courant pouvant signaler une fuite ; les protections réduisent les risques sans les supprimer. <b>Disjoncteur ou fusible</b> : protège contre les surintensités selon la conception. <b>Surcharge</b> : courant excessif par rapport aux caractéristiques d'un circuit. <b>Va-et-vient</b> : une lampe commandée de deux endroits. <b>Rendement</b> : énergie utile ÷ énergie reçue.</li>
 </ul>
 </section>
 <section class="box"><h2>1. Chaîne d’énergie d’un kit solaire</h2>
@@ -68,14 +68,14 @@ body::before{content:"";display:block;height:3px;background:linear-gradient(90de
 <section class="box"><h2>3. Les montages</h2>
 <div class="tbl"><table>
 <tr><th>Montage</th><th>Usage</th></tr>
-<tr><td>simple allumage</td><td>une lampe, un interrupteur <b>sur la phase</b></td></tr>
+<tr><td>simple allumage</td><td>une lampe commandée d’un seul endroit</td></tr>
 <tr><td>double allumage</td><td>deux lampes commandées séparément</td></tr>
 <tr><td>va-et-vient</td><td>couloir, escalier</td></tr>
-<tr><td>prises en dérivation</td><td>chaque appareil reçoit 230 V</td></tr>
+<tr><td>prises en dérivation</td><td>chaque appareil a une branche de distribution dans le modèle</td></tr>
 </table></div>
 </section>
 <section class="box"><h2>4. Sécurité</h2>
-<p>Ne jamais ouvrir une prise ou un tableau <b>sous tension</b> : c'est le travail d'un <b>électricien</b> ; pas d'appareil près de l'eau ; pas de prises multiples en cascade ; remplacer un fil dénudé ; ne pas grimper sur un poteau. En cas d'électrisation : couper le courant, ne pas toucher la personne, appeler le <b>1515</b> ou le <b>18</b>.</p>
+<p>Ne jamais ouvrir une prise ou un tableau, même si on pense l’installation arrêtée : c’est le travail d’un <b>électricien qualifié</b>. Pas d’appareil près de l’eau, ni de prises multiples en cascade. En cas de fil dénudé, étincelles, odeur de brûlé : ne pas toucher, s’éloigner et prévenir un adulte responsable. Ne jamais toucher une personne encore en contact avec la source de courant ; faire appeler immédiatement les secours depuis un lieu sûr (SAMU Sénégal : 1515, d’après <a href="https://www.sante.gouv.sn/sites/default/files/MSAS%20Infos%20%20Le%20Magazine%20du%20Minist%C3%A8re%20de%20la%20Sant%C3%A9%20et%20de%20l%E2%80%99Action%20sociale%20%20Edition%20Sp%C3%A9ciale%20Covid-19.pdf#page=12" rel="noopener noreferrer">le Ministère de la Santé</a>). L’élève n’essaie pas de réparer ni d’intervenir.</p>
 </section>
 <section class="box"><h2>5. Économiser</h2>
 <p>DEL au lieu d'ampoules à filament ; éteindre les veilles ; dégivrer le réfrigérateur ; aérer plutôt que climatiser.</p>
@@ -83,23 +83,23 @@ body::before{content:"";display:block;height:3px;background:linear-gradient(90de
 <section class="box piege"><h2>Pièges à éviter</h2>
 <ul>
 <li><b>kW</b> (puissance) ≠ <b>kWh</b> (énergie).</li>
-<li>Placer l'interrupteur sur le neutre : la lampe reste sous tension.</li>
+<li>Une commande arrêtée ou un appareil protégé ne garantit pas la sécurité d’une intervention. Aucune mesure, aucun câblage et aucun branchement au secteur ne sont proposés dans cette fiche.</li>
 </ul>
 </section>
 <section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
-<h3>Exercice 1</h3><p>Un fer de 1 200 W est branché sur 230 V. Intensité ?</p>
+<h3>Exercice 1</h3><p>Dans un exercice idéal, un fer résistif est caractérisé par 1 200 W et 230 V. Calcule l’intensité du modèle.</p>
 <details><summary>Voir le corrigé</summary><p>\(I=\dfrac{1\,200}{230}\approx\mathbf{5{,}2}\) A.</p></details>
 <h3>Exercice 2</h3><p>Énergie consommée par une lampe de 60 W et une DEL de 9 W en 1 000 h ? Économie ?</p>
 <details><summary>Voir le corrigé</summary><p>60 kWh et 9 kWh : <b>51 kWh</b> économisés.</p></details>
-<h3>Exercice 3</h3><p>Une ligne est protégée par un disjoncteur de 16 A sous 230 V. Peut-on y brancher ensemble un four de 2 000 W et une bouilloire de 2 000 W ?</p>
-<details><summary>Voir le corrigé</summary><p>\(4\,000\div230\approx17{,}4\) A > 16 A : <b>non</b>, il coupe.</p></details>
-<h3>Exercice 4</h3><p>Associer couleur et fil : bleu, vert-jaune, rouge.</p>
-<details><summary>Voir le corrigé</summary><p>Neutre ; terre ; phase.</p></details>
+<h3>Exercice 3</h3><p>Dans un calcul scolaire fictif, deux consommations de 2 000 W chacune sont comparées à une limite de 3 680 W. Calcule la différence, puis indique le comportement sûr attendu.</p>
+<details><summary>Voir le corrigé</summary><p>Puissance totale = 4 000 W, soit 320 W au-dessus de la limite. Aucun branchement réel ne doit être tenté ; un professionnel apprécie les protections et l’installation.</p></details>
+<h3>Exercice 4</h3><p>On observe une isolation de conducteur abîmée. Que doit faire un élève ?</p>
+<details><summary>Voir le corrigé</summary><p>Ne pas toucher, s’éloigner, avertir un adulte responsable. Le professionnel est seul habilité à examiner l’installation.</p></details>
 <h3>Exercice 5</h3><p>Un panneau de 100 W reçoit l'équivalent de 5 h de plein soleil. Énergie produite ? Suffit-elle pour 5 lampes de 6 W pendant 6 h ?</p>
-<details><summary>Voir le corrigé</summary><p>0,5 kWh ; besoin : 0,18 kWh : <b>oui</b>.</p></details>
+<details><summary>Voir le corrigé</summary><p>0,5 kWh ; besoin : 0,18 kWh : <b>oui sur le seul bilan énergétique idéal</b> ; les pertes, la capacité et les conditions réelles ne sont pas prises en compte.</p></details>
 <h3>Exercice 6</h3><p>Expliquer le rôle de la prise de terre.</p>
-<details><summary>Voir le corrigé</summary><p>Elle conduit une fuite de courant vers le sol et fait <b>déclencher</b> le disjoncteur différentiel, ce qui protège l'utilisateur.</p></details>
+<details><summary>Voir le corrigé</summary><p>La mise à la terre fait partie d’un système de protection ; elle contribue à limiter le risque et, avec les dispositifs adaptés, à permettre une coupure automatique selon la conception. Elle ne rend jamais un contact sûr.</p></details>
 </section>
 <div><a class="back" href="mecanismes.html">← Les mécanismes : leviers, poulies, engrenages</a> <a class="back" href="informatique.html">L’informatique : ordinateur, fichiers, Internet →</a> </div>
-<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Aucun programme sénégalais de technologie de 4e n’a été trouvé en ligne : parcours non officiel. Exercices originaux ; les situations sont fictives.</p>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Progression harmonisée d’Éducation technologique, MEN/DEMSG Sénégal, 2025–2026 (copie consultable, classe de Quatrième) ; PAPSE. Les mécanismes de transmission et le projet restent des compléments de consolidation, avec exercices originaux. Exercices originaux ; les situations sont fictives.</p>
 </main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>
