@@ -750,12 +750,6 @@ for slug, (nom, sous, groupes, avis) in CONCOURS.items():
             assert (BASE / slug / "corriges" / fichier_guide).is_file(), fichier_guide
             corps += f'<a class="card" href="corriges/{fichier_guide}"><b>{label}</b><small>Guide DEXCO 2026 (PDF) · sujet non retrouvé</small></a>'
         corps += '</div>'
-        # Les transcriptions exactes de Muse restent dans Git ; les anciennes
-        # adresses de lecture pointent désormais vers les originaux complets.
-        for cle in ("mathematiques_2025", "developpement-durable_2025"):
-            ancien = BASE / slug / "sujets" / (cle + ".html")
-            assert ancien.is_file() and (ancien.parent / (cle + ".pdf")).is_file(), cle
-            ancien.write_text('<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CFEE 2025 – PDF original</title><meta http-equiv="refresh" content="0;url=' + cle + '.pdf"></head><body><p>Le sujet original est désormais disponible : <a href="' + cle + '.pdf">ouvrir le PDF</a>.</p></body></html>', encoding="utf-8")
     corps += '<p><a href="../../index.html">← Retour à l’accueil</a></p>'
     i, j = h.index('<main class="wrap">'), h.rindex("</main>")
     f.write_text(h[:i] + '<main class="wrap">' + corps + h[j:], encoding="utf-8")
