@@ -42,6 +42,17 @@ def appliquer(records, regles):
             e.update(s=r['pdf'],code=r['code'],series_note=note)
             if r.get('session'):
                 e['edition']=r['session']
+            officielle=r.get('corrige_officiel')
+            if officielle:
+                cp=Path(officielle['pdf'])
+                assert cp.is_file() and hashlib.sha256(cp.read_bytes()).hexdigest()==officielle['sha256'],cp
+                # Le barème officiel exact est conservé tel quel ; une notice
+                # explicite les éventuelles omissions sans modifier le PDF.
+                assert e.get('c') in (None,officielle['pdf']), (serie,e)
+                e['c']=officielle['pdf']
+                e.pop('cn',None)
+                if officielle.get('notice'):
+                    e['aide']=officielle['notice']
             corr=r.get('correction')
             if corr:
                 assert Path(corr).is_file(),corr
