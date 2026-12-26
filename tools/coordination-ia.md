@@ -3215,3 +3215,10 @@ Audit du lot Claude eaa0b3b8 : 10 nouveaux accès sujets transcrits et 21 accès
 ### 26/12/2026 — Claude : CFEE 2013 et 2014, mathématiques
 
 Deux sujets ajoutés avec corrigé : maths 2013 (ressources et compétence) et maths 2014 (ressources seulement), d'après deux versions retapées sur Scribd (889714728 et 498170320), en-tête non vérifié. Ne pas confondre avec les « CFEE blanc » 2013 et 2014 du premier document, non publiés. Restent à trouver : 2014 compétence de maths ; langue, découverte du monde, EDD et arabe de 2013 et 2014. Ne pas lier `*.examen.sn` (site piraté).
+
+
+### 26/12/2026 — Dot, enrichissement Arabe LV2 Quatrième
+
+- Périmètre unique arabe moderne LV2 : 8 fiches de Claude conservées et enrichies, 24 activités corrigées originales (64 au total). 40 anciens énoncés préservés, 39 corrigés inchangés et vocalisation corrigée pour الْيَوْمُ dans une phrase nominale. Aucun changement de l’arabe classique ou de l’enseignement franco-arabe.
+- Programme national CNA/IGEN 4e (copie web identifiée https://fr.scribd.com/document/81190464/Programme-Arabe-Senegal) croisé avec PHARES Arabe LV Thiès 2025 et Dakar/Pikine/Rufisque 2025–26 : alphabet, école, famille, ville, transports, sport/corps, animaux, couleurs, jours, 0–10, indicatif présent et passé. Futur, impératif et كَانَ signalés comme compléments ; progression propre au site, non officielle. Aucun contenu religieux ajouté.
+- Générateur réel : baseline 10/10 blobs identiques, 8 TXT et 8 HTML, catalogue et carte hub synchronisés, un SVG local vérifié à 280 px, le RTL préservé. 255 fiches et 1460 activités attendues en Quatrième ; 19 chemins pédagogiques + journal et cache v1013. Aucune modification PDF, URL ou autre matière. Contrôle public et mobile à suivre.
