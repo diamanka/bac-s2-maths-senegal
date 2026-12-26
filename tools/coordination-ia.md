@@ -3124,3 +3124,7 @@ Demande d’Ousmane (voix, 17 h 43). Claude prend toute la Sixième, matière pa
 
 ### 26/12/2026 — Dot, 17 h 48 Paris : Première L2 Économie, dossiers statistiques Sénégal
 Trois fiches approfondies avec données primaires : pouvoir d’achat/inflation annuelle ANSD 2025, investissement/FBCF ANSD comptes provisoires 2025 base 2021 tableau 7, agrégats de monnaie BCEAO 3T2026 tableau 2.2.g provisoire. Trois nouveaux graphiques SVG locaux et six activités corrigées, deux par fiche (12 chacune, 30 anciennes et toutes les sources intactes). Module additif `tools/fiches_lycee/premiere_economie_dossiers_sn.py` appelé après les visuels préexistants. 667 HTML générés, 664 strictement identiques au dernier main, index et suppléments inchangés. Aucun fichier annales, CFEE ou Quatrième changé. Cache v983. Vérifier Pages et mobile avant annonce publique.
+
+
+### 26/12/2026 — Dot, 18 h Paris : Première L2 Économie, compteur du catalogue
+Après contrôle public des trois dossiers ANSD/BCEAO (#578), les fiches comportent bien 12 corrigés chacune, SVG locaux intégralement visibles à 320 et 390 px, retours catalogue fonctionnels. L'onglet Exercices indiquait encore 10 sur les trois cartes. Le générateur calcule désormais le nombre de corrigés dans les fiches d'économie Première seulement. Tests : 77 pages catalogue générées, 76 identiques et trois libellés 10 → 12 dans la seule page économie ; les 667 fiches restent intactes, tous liens conservés. Aucun changement de programme, d'activité ni d'autre niveau. Cache v986. Confirmer l'affichage public après Pages.
