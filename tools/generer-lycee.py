@@ -486,7 +486,7 @@ def main():
                       "Russe LV2 : ressources de transition non officielles, option L’1/L2." if nk=="premiere" and sk in ("l1","l2") and mk=="russe" else
                       "Option russe LV2 attestée à Dakar en 2025 ; dossiers de transition non officiels." if nk=="premiere" and sk=="s2" and mk=="russe" else
                       "Initiation philosophique facultative pour préparer la Terminale ; non programme officiel de Première." if nk=="premiere" and sk in ("l1","l2") and mk=="philosophie" else
-                      "Fiches de révision et exercices corrigés, selon le programme officiel."), corps)
+                      ("Fiches de révision et exercices corrigés, parcours non officiel." if nk == "seconde" and mk in ("italien", "russe", "philosophie") else "Fiches de révision et exercices corrigés, selon le programme officiel.")), corps)
     r = "../"
     corps = ('<div class="grid">'
              + carte("seconde/", "Seconde", "Séries S et L.")
