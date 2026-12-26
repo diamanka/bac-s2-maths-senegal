@@ -58,7 +58,7 @@ FILTRES_DEFAUT = [
 # Flux officiels vérifiés le 25 décembre 2026.
 SOURCES = [
     {"id": "odb", "nom": "Office du baccalauréat", "format": "rss",
-     "url": "https://officedubac.sn/feed/", "defaut": "education", "max": 3, "jours": 240},
+     "url": "https://officedubac.sn/feed/", "defaut": "education", "max": 3, "jours": 45},
     {"id": "mesri", "nom": "MESRI", "format": "rss",
      "url": "https://mesrisenegal.sn/feed", "defaut": "universites", "max": 4, "jours": 60},
     {"id": "eu", "nom": "Espace Universitaire (MESRI)", "format": "rss",
@@ -78,9 +78,9 @@ SOURCES = [
     {"id": "unchk", "nom": "Université numérique Cheikh Hamidou Kane", "format": "rss",
      "url": "https://www.unchk.sn/feed/", "defaut": "universites", "max": 3, "jours": 60},
     {"id": "ucad", "nom": "Université Cheikh Anta Diop de Dakar", "format": "rss",
-     "url": "https://www.ucad.sn/rss.xml", "defaut": "universites", "max": 3, "jours": 90},
+     "url": "https://www.ucad.sn/rss.xml", "defaut": "universites", "max": 3, "jours": 60},
     {"id": "esp", "nom": "École supérieure polytechnique", "format": "rss",
-     "url": "https://esp.sn/feed/", "defaut": "universites", "max": 3, "jours": 90},
+     "url": "https://esp.sn/feed/", "defaut": "universites", "max": 3, "jours": 60},
 ]
 
 SITE_EN_LIGNE = "https://diamanka.github.io/bac-s2-maths-senegal/"
