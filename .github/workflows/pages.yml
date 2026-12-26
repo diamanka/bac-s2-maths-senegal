@@ -44,6 +44,9 @@ jobs:
           sudo apt-get install -y --no-install-recommends poppler-utils python3-numpy python3-pil >/dev/null
           /usr/bin/python3 tools/scans-lecture.py
           python3 tools/synchroniser-annales.py
+      - name: Reconstituer l’image de partage PNG (assets/og-partage.png)
+        # Le PNG est versionné en base64 (assets/og-partage.png.b64) ; il est décodé ici pour la publication.
+        run: base64 -d assets/og-partage.png.b64 > assets/og-partage.png
       - name: Copier le site (fichiers statiques purs, sans rendu Jekyll)
         run: |
           mkdir -p _site
