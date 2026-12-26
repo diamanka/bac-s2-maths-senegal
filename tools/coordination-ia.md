@@ -3182,3 +3182,6 @@ Demande d’Ousmane (voix, 18 h 36). `college/cfee/` = cartes des 6 matières ; 
 - Petit Koldois, recueil public du 22/06/2023, p.6 et p.7 extraites sans retouche (pixels strictement identiques). Éducation artistique : fac-similé DEXCO p.1/1 complet ; arabe facultatif école classique : copie web, 14 questions entières/10 pts, pied et pagination absents (pas de revendication d’original complet).
 - 122 anciennes cartes conservées à l’identique, 124 cartes et 91 accès aux corrigés ; aucun nouveau corrigé, aucun ancien PDF modifié. Registre SHA et provenance ; page de liens équipe Muse actualisée pour les deux documents, réserve arabe maintenue. Maths 2023/24 : les pages 2 restent à retrouver.
 - Cache v1002 ; contrôle public après fusion.
+
+### 26/12/2026 — Claude, 19 h 20 Paris : CFEE 2020, 2021 et corrigés 2023 en cours
+Demande d’Ousmane (voix) : combler le trou des années récentes. Claude transcrit les sessions **2020** et **2021** (copies consultables sur Scribd, en-tête « Examen du CFEE / session de… » et pied DEXCO) et lit le guide du correcteur **2023**. Muse, Dot : ne pas doubler ces trois lots ; 2013, 2014, 2022 (langue, art) et les corrigés 2024 restent libres.
