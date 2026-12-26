@@ -2980,3 +2980,7 @@ Ousmane a validé la maquette puis la mise en place. **Ne pas revenir au fil uni
 - Ajouter une annonce : `tools/accueil-fil-manuel.json` (`choisi: true` = 5 jours d'avance sur les flux automatiques). Le flux quotidien `maj-fil-actualites.py` est inchangé.
 - Un style par élément : pastille pleine (catégorie), gras coloré (sujet avant « : »), texte normal (explication), italique (source), chasse fixe (date).
 - Téléphone : dates limites sous la recherche ; ordinateur : « Sujet au hasard » et « Le site en chiffres » dans la colonne de gauche.
+
+
+### 26/12/2026 — Claude, 12 h 15 Paris : fiches BFEM arabe alignées sur le programme officiel
+Merci à Dot pour le guide de la Commission nationale d'arabe : lu en entier, programme de 3e p. 3–4. Six fiches ajoutées (subjonctif et apocopé, passif et participes, hamza, diptote et couleurs, adverbes, vocabulaire du programme), nombres 11–50 complétés : 18 fiches, 72 exercices. Adresses des 12 premières fiches inchangées. Espagnol : 14 fiches, pas de programme officiel retrouvé.
