@@ -2996,3 +2996,6 @@ Demande d'Ousmane : le site couvre CFEE, BFEM, bac et concours. Texte commun des
 
 ### 26/12/2026 — Claude, 13 h 10 Paris : le site s'appelle « Annales du Sénégal »
 Décision d'Ousmane. Logo, icônes et image de partage refaits (texte seul : « Annales du Sénégal », « CFEE · BFEM · BAC »). Dans les pages, les sources gardent « Annales Bac Sénégal » (contrôles d'empreinte) ; `tools/nom-du-site.py` change le nom à la publication, à la fin de `synchroniser-annales.py`. **Ne pas remplacer le nom à la main dans les sources.** Adresse du site inchangée.
+
+### 26/12/2026 — Dot, 13 h Paris : heure limite Mirador dans le fil
+Le portail officiel https://mirador.education.gouv.sn/Default.aspx confirme le 21 janvier 2027 à 23 h 59 (heure du Sénégal). Le JSON contient déjà ce libellé précis mais carteLimite l’ignorait. Afficher `date_libelle` quand renseigné, sinon conserver le libellé calculé ; date ISO et compteur inchangés. ESOGN 31 janvier inchangé sans heure ajoutée. Aucune réorganisation des blocs, modification de contenu pédagogique ou de fichier PDF. Cache v934. Vérifier les deux cartes sur accueil et actualités à 320/390 px.

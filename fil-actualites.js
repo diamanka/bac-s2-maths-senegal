@@ -96,7 +96,7 @@
     else j.appendChild(el("strong", "", "Dernier jour"));
     c.appendChild(el("span", "fa-cat", CAT[cle(x)]));
     c.appendChild(titre(x.titre));
-    c.appendChild(bas(x.source, "Jusqu’au " + dateFr(x.date, true)));
+    c.appendChild(bas(x.source, "Jusqu’au " + (x.date_libelle || dateFr(x.date, true))));
     a.appendChild(j); a.appendChild(c);
     return a;
   }
