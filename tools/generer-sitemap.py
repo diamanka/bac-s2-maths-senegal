@@ -4,7 +4,8 @@
 Sont publiées : toutes les pages index.html (hubs de série, matières, années,
 fiches de révision, recherche…) sauf les redirections et l'ancien dossier
 techniques/, plus les contenus non-index (fiches, exercices, corrigés rédigés,
-visionneuses sujet.html / sujets.html).
+visionneuses sujet.html / sujets.html, et la page
+Terminale – BAC bac.html).
 
 Usage : py tools/generer-sitemap.py
 """
@@ -17,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # Anciens hubs remplacés par /steg/, /stidd/, /s3/, /s4-s5/, /t1-t2/, /f6/.
 DOSSIERS_EXCLUS = {"techniques"}
 CONTENUS_NON_INDEX = {"fiches", "exercices", "corrections"}
-FICHIERS_RACINE = {"sujet.html", "sujets.html"}
+FICHIERS_RACINE = {"sujet.html", "sujets.html", "bac.html"}
 
 REFRESH = re.compile(r'http-equiv=["\']refresh["\']', re.I)
 NOINDEX = re.compile(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', re.I)
