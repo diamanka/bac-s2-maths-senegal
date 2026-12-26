@@ -1,0 +1,56 @@
+# Géographie · Répartition des climats et construction de diagrammes | 📊
+= À retenir
+- Travail pratique : reconnaître et cartographier les grands climats, puis construire un **diagramme ombrothermique**.
+- Zones climatiques : **chaude** (équatorial, tropical, désertique chaud), **tempérée** (océanique, méditerranéen, continental, chinois), **froide** (polaire, subpolaire), plus la **montagne**.
+- Diagramme : 12 mois en abscisse ; à gauche les pluies en **barres** (mm), à droite la température en **courbe** (°C), avec l'échelle $P=2T$.
+- Barre au-dessus de la courbe : mois **humide** ; au-dessous : mois **sec**.
+- Au Sénégal : climats **sahélien** (nord), **soudanien** (centre et sud), **sub-guinéen** (Casamance), variante littorale fraîche.
+= Vocabulaire clé
+- **Diagramme ombrothermique** : graphique des pluies (« ombros », pluie) et des températures. **Climogramme** : autre nom courant.
+- **Zone climatique** : bande suivant les latitudes. **Domaine** : partie de zone.
+- **Azonal** : qui ne dépend pas d'abord de la latitude, comme le climat de montagne.
+= 1. Les grands climats
+|Climat|Température|Pluies|Où ?|Végétation|
+|**équatorial**|25–27 °C, amplitude < 5 °C|plus de 1 500 mm, toute l'année|Congo, Amazonie, Indonésie|forêt dense|
+|**tropical**|plus de 20 °C, amplitude moyenne|une saison des pluies, une sèche|Afrique de l'Ouest, Brésil, Inde|savane, forêt claire|
+|**désertique chaud**|très chaud, grands écarts jour–nuit|moins de 150–200 mm|Sahara, Arabie, Australie|rare|
+|**méditerranéen**|été chaud et sec, hiver doux|hiver, automne|Maghreb, Europe du Sud, Le Cap|maquis, chêne-liège|
+|**océanique**|doux, amplitude faible|toute l'année|Europe de l'Ouest|feuillus, prairie|
+|**continental**|hiver très froid, été chaud|surtout en été|Russie, Canada|taïga, steppe|
+|**polaire**|moins de 10 °C en été|très faibles, neige|Arctique, Antarctique|toundra ou glace|
+|**montagne**|baisse avec l'altitude|plus fortes|Himalaya, Andes, Alpes|étages|
+= 2. La répartition
+svg:<svg viewBox="0 0 420 240" role="img" aria-label="Zones climatiques d'un hémisphère à l'autre" font-family="system-ui,sans-serif" font-size="13"><g fill-opacity=".45"><rect x="60" y="6" width="150" height="26" fill="#7fb3d5"/><rect x="60" y="32" width="150" height="50" fill="#1e8449"/><rect x="60" y="82" width="150" height="18" fill="#f4b400"/><rect x="60" y="100" width="150" height="12" fill="#b9770e"/><rect x="60" y="112" width="150" height="16" fill="#0b5a2a"/><rect x="60" y="128" width="150" height="12" fill="#b9770e"/><rect x="60" y="140" width="150" height="18" fill="#f4b400"/><rect x="60" y="158" width="150" height="50" fill="#1e8449"/><rect x="60" y="208" width="150" height="26" fill="#7fb3d5"/></g><path d="M60 120H210" stroke="#c0392b" stroke-width="2"/><g fill="currentColor"><text x="222" y="24">climats froids</text><text x="222" y="62">climats tempérés</text><text x="222" y="95">déserts chauds</text><text x="222" y="111">climats tropicaux</text><text x="222" y="127" font-weight="700">climat équatorial</text><text x="222" y="190">climats tempérés</text><text x="222" y="226">climats froids</text><text x="20" y="36">66°</text><text x="20" y="104">23°</text><text x="28" y="124">0°</text><text x="20" y="144">23°</text><text x="20" y="212">66°</text></g></svg>
+cap:Disposition théorique, symétrique de part et d'autre de l'équateur. Océans, courants et relief la perturbent.
+En Afrique, cette symétrie est très nette : méditerranéen, désert, tropical, équatorial, puis de nouveau tropical, désert (Namib, Kalahari), méditerranéen (Le Cap).
+= 3. Construire un diagramme ombrothermique
+1. Tracer un axe horizontal de 12 cm : 1 cm par mois, avec J F M A M J J A S O N D.
+2. À droite, températures : 1 cm pour 10 °C. À gauche, pluies : 1 cm pour **20 mm** (car $P=2T$).
+3. Tracer les **barres** bleues des pluies.
+4. Placer les températures au **milieu** de chaque mois ; relier en rouge.
+5. Écrire le titre (station, latitude, altitude), $T$ moyenne et $P$ totale.
+**Données d'exercice** (station de type soudanien) :
+|J|F|M|A|M|J|J|A|S|O|N|D|
+|0|0|0|2|20|110|190|260|200|60|2|0|
+|25|28|31|33|33|30|28|27|27|29|27|25|
+svg:<svg viewBox="0 0 420 260" role="img" aria-label="Diagramme ombrothermique d'une station soudanienne" font-family="system-ui,sans-serif" font-size="12"><path d="M50 14V220H362V14" fill="none" stroke="currentColor" stroke-width="1.8"/><g fill="#1b5fc4" fill-opacity=".75"><rect x="133" y="218.6" width="20" height="1.4"/><rect x="159" y="206" width="20" height="14"/><rect x="185" y="143" width="20" height="77"/><rect x="211" y="87" width="20" height="133"/><rect x="237" y="38" width="20" height="182"/><rect x="263" y="80" width="20" height="140"/><rect x="289" y="178" width="20" height="42"/><rect x="315" y="218.6" width="20" height="1.4"/></g><polyline points="65,185 91,180.8 117,176.6 143,173.8 169,173.8 195,178 221,180.8 247,182.2 273,182.2 299,179.4 325,182.2 351,185" fill="none" stroke="#c0392b" stroke-width="3"/><g fill="currentColor" text-anchor="middle"><text x="65" y="236">J</text><text x="91" y="236">F</text><text x="117" y="236">M</text><text x="143" y="236">A</text><text x="169" y="236">M</text><text x="195" y="236">J</text><text x="221" y="236">J</text><text x="247" y="236">A</text><text x="273" y="236">S</text><text x="299" y="236">O</text><text x="325" y="236">N</text><text x="351" y="236">D</text></g><g fill="#1b5fc4" text-anchor="end"><text x="44" y="224">0</text><text x="44" y="154">100</text><text x="44" y="84">200</text><text x="44" y="14">mm</text></g><g fill="#c0392b"><text x="368" y="224">0</text><text x="368" y="154">50</text><text x="368" y="14">°C</text></g><g stroke="#7a8496" stroke-width=".8" stroke-dasharray="4 4"><path d="M50 150H362M50 80H362"/></g><text x="206" y="254" text-anchor="middle" fill="currentColor">Barres : pluies ; courbe : températures (P = 2T)</text></svg>
+cap:Les barres dépassent la courbe de juin à octobre : cinq mois humides, sept mois secs.
+= 4. Commenter un diagramme
+1. Présenter : station, situation, source.
+2. **Température** : moyenne, maximum, minimum, amplitude.
+3. **Pluies** : total, mois le plus arrosé, nombre de mois secs.
+4. **Conclure** : zone, climat, hémisphère (mois chauds en juin–août : Nord ; en décembre–février : Sud).
+5. **Expliquer** par les facteurs ; relier à la végétation et aux activités.
+=piege Pièges à éviter
+- Utiliser une échelle différente de $P=2T$ et compter les mois secs.
+- Relier les pluies par une courbe.
+- Oublier que juillet est en **hiver** dans l'hémisphère Sud.
+=exo Exercices et sujets types
+E [Calcul] Avec le tableau ci-dessus, calculer le total des pluies, la température moyenne, l'amplitude.
+C Total : **844 mm**. Moyenne : $343\div12\approx\mathbf{28,6}$ °C. Amplitude : $33-25=\mathbf{8}$ °C.
+E [Reconnaître] Trois stations : A : 26 °C, amplitude 1,5 °C, 1 900 mm ; B : 18 °C, amplitude 14 °C, 550 mm surtout en hiver ; C : −10 °C, amplitude 40 °C, 250 mm. Identifier.
+C A : **équatorial** ; B : **méditerranéen** ; C : **continental** très marqué (Sibérie).
+E [Croquis] Faire un croquis de l'Afrique avec quatre couleurs pour les climats équatorial, tropical, désertique, méditerranéen.
+C Équatorial : bassin du Congo et golfe de Guinée ; tropical : deux bandes autour ; désertique : Sahara, Corne, Namib–Kalahari ; méditerranéen : Maghreb et Le Cap. // Titre, légende, équateur et tropiques.
+E [Commentaire] Rédiger le commentaire de la station soudanienne.
+C Station chaude toute l'année (28,6 °C, amplitude 8 °C), 844 mm concentrés de juin à octobre, sept mois secs : climat **tropical soudanien** de l'hémisphère Nord. // Cause : **mousson** en été, harmattan en hiver. Végétation : savane ; culture : mil, arachide, coton.
