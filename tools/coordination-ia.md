@@ -3120,3 +3120,7 @@ Suite de la recherche CFEE demandée par Oscar et menée en parallèle de Muse. 
 
 ### 26/12/2026 — Claude, 17 h 45 Paris : Sixième commencée
 Demande d’Ousmane (voix, 17 h 43). Claude prend toute la Sixième, matière par matière. Sources `tools/fiches-sixieme/`. Dot : ne pas doubler.
+
+
+### 26/12/2026 — Dot, 17 h 48 Paris : Première L2 Économie, dossiers statistiques Sénégal
+Trois fiches approfondies avec données primaires : pouvoir d’achat/inflation annuelle ANSD 2025, investissement/FBCF ANSD comptes provisoires 2025 base 2021 tableau 7, agrégats de monnaie BCEAO 3T2026 tableau 2.2.g provisoire. Trois nouveaux graphiques SVG locaux et six activités corrigées, deux par fiche (12 chacune, 30 anciennes et toutes les sources intactes). Module additif `tools/fiches_lycee/premiere_economie_dossiers_sn.py` appelé après les visuels préexistants. 667 HTML générés, 664 strictement identiques au dernier main, index et suppléments inchangés. Aucun fichier annales, CFEE ou Quatrième changé. Cache v983. Vérifier Pages et mobile avant annonce publique.
