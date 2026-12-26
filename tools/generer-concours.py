@@ -413,8 +413,8 @@ CONCOURS = {
         ]),
         ("Session 2016 – fac-similés DEXCO (AUF)", [
             ("2016", "Mathématiques · ressources et compétence", "cfee-2016-maths-sujet-auf.pdf", "Fac-similé DEXCO, session 2016 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 2/2."),
-            ("2016", "Langue et communication · français (copie partielle)", "cfee-2016-langue-sujet-auf.pdf", "Fac-similé DEXCO, session 2016 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Copie AUF partielle. Contrôle des ressources complet (3/3) et compétence : énoncé p. 1/2 ; p. 2/2 non retrouvée. Le texte est reproduit tel qu’il est attribué dans le document historique."),
-            ("2016", "Découverte du monde · ressources seulement", "cfee-2016-dm-sujet-auf.pdf", "Fac-similé DEXCO, session 2016 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Copie AUF partielle. Contrôle des ressources 2/2 ; contrôle de la compétence non retrouvé. Le titre du portail AUF est erroné, le document imprimé fait foi."),
+            ("2016", "Langue et communication · français (copie partielle)", "cfee-2016-langue-sujet-auf.pdf", "Fac-similé DEXCO, session 2016 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Copie AUF partielle. Contrôle des ressources complet (3/3) et compétence : énoncé p. 1/2 ; p. 2/2 non retrouvée. Proposition de rédaction originale non officielle disponible, sans prétendre compléter le scan. Le texte est reproduit tel qu’il est attribué dans le document historique."),
+            ("2016", "Découverte du monde · ressources (PDF) et compétence adaptée", "cfee-2016-dm-sujet-auf.pdf", "Fac-similé DEXCO, session 2016 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Copie AUF partielle. Contrôle des ressources 2/2 ; fac-similé de la compétence non retrouvé. Un complément adapté, recoupé entre la compilation CFEE 2016 et le fascicule Réseau scolaire, ainsi que son corrigé original non officiel, sont disponibles séparément. Le titre du portail AUF est erroné, le document imprimé fait foi."),
             ("2016", "Éducation au développement durable · ressources et compétence", "cfee-2016-edd-sujet-auf.pdf", "Fac-similé DEXCO, session 2016 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 2/2. Les données de santé historiques ne remplacent pas un avis médical. Assemblage de pages originales sans modification des pixels."),
         ]),
         ("Session 2015 – fac-similés DEXCO (AUF)", [
@@ -823,9 +823,12 @@ def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False, no
         redige = (f'<div class="ann-reader" data-kind="html" data-auto><a href="corriges/{cle}.html">{libelle}</a><div class="ann-render"></div></div>') if cle in faits else ""
         corrige = f'<details class="ann-correction"><summary>{action}</summary>{lecteur}{redige}</details>'
     avis_html = f'<p class="ann-note"><strong>À retenir :</strong> {avis_sujet}</p>' if avis_sujet else ""
+    complement = ''
+    if cle == 'cfee-2016-dm-sujet-auf':
+        complement = '<div class="ann-reader" data-kind="html" data-auto><a href="sujets/cfee-2016-dm-competence-adapte.html">Sujet adapté · compétence (complément)</a><div class="ann-render"></div></div>'
     return (f'<details class="ann-card"><summary><b>{annee}</b>{sujet}{ok}<small class="ann-meta">{titre}</small></summary>'
             f'<div class="ann-docs">{avis_html}<div class="ann-reader" data-kind="{"html" if fichier.endswith(".html") else "pdf"}" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
-            f'{corrige}<p class="ann-note">{note}</p></div></details>')
+            f'{complement}{corrige}<p class="ann-note">{note}</p></div></details>')
 
 
 def page(slug, nom):
