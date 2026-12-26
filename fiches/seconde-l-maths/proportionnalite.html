@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proportionnalité – Fiche leçon Seconde L · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚖️</div><h1>Proportionnalité</h1><p>Fiche leçon · Seconde L · Mathématiques · Chapitre 2 · 9 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/l/maths/#fiches">← Mathématiques, Seconde L</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Deux grandeurs sont <b>proportionnelles</b> si l'on passe de l'une à l'autre en multipliant toujours par le même nombre \(k\) : \(y=kx\).</li>
+<li><b>Quatrième proportionnelle</b> : si \(\dfrac ab=\dfrac cx\), alors \(x=\dfrac{bc}a\) (produit en croix).</li>
+<li>Augmenter de \(t\,\%\) : multiplier par \(1+\dfrac t{100}\). Diminuer de \(t\,\%\) : par \(1-\dfrac t{100}\).</li>
+<li><b>Échelle</b> \(=\dfrac{\text{distance sur le plan}}{\text{distance réelle}}\), dans la <b>même unité</b>.</li>
+<li>Mouvement uniforme : \(d=v\times t\). La <b>fonction linéaire</b> \(x\mapsto kx\) a pour courbe une droite passant par l'<b>origine</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Situation</th><th>Formule</th></tr>
+<tr><td>\(t\,\%\) de \(A\)</td><td>\(\dfrac t{100}\times A\)</td></tr>
+<tr><td>pourcentage d'une part</td><td>\(\dfrac{\text{part}}{\text{total}}\times100\)</td></tr>
+<tr><td>taux d'évolution</td><td>\(\dfrac{V_{final}-V_{initial}}{V_{initial}}\times100\)</td></tr>
+<tr><td>évolutions successives</td><td>on <b>multiplie</b> les coefficients</td></tr>
+<tr><td>intérêt simple</td><td>\(I=\dfrac{C\times t\times n}{100}\) (\(n\) années)</td></tr>
+<tr><td>partage proportionnel à \(a,b,c\)</td><td>part \(=\dfrac{a}{a+b+c}\times S\)</td></tr>
+<tr><td>km/h \(\leftrightarrow\) m/s</td><td>\(1\) m/s \(=3{,}6\) km/h</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Coefficient de proportionnalité</b> \(k\). <b>Pourcentage</b> : rapport ramené à 100. <b>Indice</b> : valeur comparée à une base 100.</li>
+<li><b>Remise</b>, <b>majoration</b>, <b>TVA</b> (18 % au Sénégal, taux normal), prix <b>hors taxes</b> et <b>toutes taxes comprises</b>.</li>
+<li><b>Vitesse moyenne</b> : distance totale divisée par durée totale.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Reconnaître la proportionnalité</h2>
+<div class="tbl"><table>
+<tr><th>kg de riz</th><th>2</th><th>5</th><th>8</th></tr>
+<tr><td>prix (F)</td><td>900</td><td>2 250</td><td>3 600</td></tr>
+</table></div>
+<p>\(\dfrac{900}2=\dfrac{2\,250}5=\dfrac{3\,600}8=450\) : proportionnel, \(k=450\) F/kg.</p>
+<p>Graphiquement : les points sont <b>alignés avec l'origine</b>.</p>
+<div class="fig"><svg viewBox="0 0 382 294" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M59 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M103 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M147 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M235 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M279 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M323 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M367 279V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H367M59 279V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="47" y="250">0</text><text x="99" y="251">1</text><text x="46" y="196">1</text></g><path d="M15 261.4L367 50.2" stroke="#1b5fc4" stroke-width="2.6"/><text x="329" y="68.2" fill="#1b5fc4" font-weight="700">f</text><path d="M15 195.4L315.7 15" stroke="#c0392b" stroke-width="2.6"/><text x="277.7" y="33" fill="#c0392b" font-weight="700">g</text></svg>
+<p class="cap">f(x) = 0,6x est linéaire : proportionnalité. g(x) = 0,6x + 1,5 ne passe pas par l'origine : pas de proportionnalité.</p></div>
+</section>
+<section class="box"><h2>2. Pourcentages</h2>
+</section>
+<section class="box ex"><h2>Exemple résolu : deux évolutions</h2>
+<p>Un sac coûte 20 000 F ; il augmente de 20 %, puis baisse de 20 %. \(20\,000\times1{,}2\times0{,}8=\mathbf{19\,200}\) <b>F</b>. Le prix ne revient pas au départ : coefficient \(0{,}96\), soit une baisse de 4 %.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu : retrouver le prix de départ</h2>
+<p>Après une remise de 15 %, un livre coûte 5 100 F. \(x\times0{,}85=5\,100\) : \(x=\mathbf{6\,000}\) <b>F</b>.</p>
+</section>
+<section class="box"><h2>3. Échelles</h2>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>Au \(1/25\,000\), 6 cm représentent \(6\times25\,000=150\,000\) cm \(=\mathbf{1{,}5}\) <b>km</b>. Une aire est multipliée par \(k^2\), un volume par \(k^3\).</p>
+</section>
+<section class="box"><h2>4. Mouvement uniforme</h2>
+<p>\(v=\dfrac dt\), \(t=\dfrac dv\). Convertir la durée en <b>heures décimales</b> : 2 h 15 min \(=2{,}25\) h.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>Un car quitte Dakar à 8 h à 60 km/h ; une voiture part à 9 h sur la même route à 90 km/h. Rencontre : \(60t=90(t-1)\), \(t=3\) h : à <b>11 h</b>, à <b>180 km</b>.</p>
+</section>
+<section class="box meth"><h2>Méthode type</h2>
+<p>Faire un tableau, vérifier que la situation est <b>vraiment</b> proportionnelle, puis produit en croix.</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Additionner des pourcentages successifs.</li>
+<li>Faire la moyenne des vitesses : aller à 60 km/h et retour à 40 km/h donne <b>48 km/h</b>, pas 50.</li>
+<li>Croire que tout est proportionnel : l'âge et la taille ne le sont pas.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Compléter le tableau de proportionnalité : 3 → 7,5 ; 8 → ? ; ? → 40.</p>
+<details><summary>Voir le corrigé</summary><p>\(k=2{,}5\) : \(\mathbf{20}\) ; \(\mathbf{16}\).</p></details>
+<h3>Exercice 2</h3><p>Une classe de 48 élèves compte 30 filles. Pourcentage de filles ? De garçons ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac{30}{48}\times100=\mathbf{62{,}5\,\%}\) ; <b>37,5 %</b>.</p></details>
+<h3>Exercice 3</h3><p>Un téléphone coûte 85 000 F hors taxes ; TVA 18 %. Prix TTC ? Un autre coûte 59 000 F TTC : prix HT ?</p>
+<details><summary>Voir le corrigé</summary><p>\(85\,000\times1{,}18=\mathbf{100\,300}\) F.</p><p>\(59\,000\div1{,}18=\mathbf{50\,000}\) F.</p></details>
+<h3>Exercice 4</h3><p>La population d'une commune passe de 12 000 à 13 500 habitants. Taux d'évolution ? Si elle augmente encore de 10 %, quel est le taux global ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac{1\,500}{12\,000}=\mathbf{12{,}5\,\%}\).</p><p>\(1{,}125\times1{,}10=1{,}2375\) : <b>+23,75 %</b>.</p></details>
+<h3>Exercice 5</h3><p>Trois associés apportent 200 000 F, 300 000 F et 500 000 F. Partager 240 000 F de bénéfice proportionnellement.</p>
+<details><summary>Voir le corrigé</summary><p>Total 1 000 000 : \(\mathbf{48\,000}\) F, \(\mathbf{72\,000}\) F, \(\mathbf{120\,000}\) F.</p></details>
+<h3>Exercice 6</h3><p>Sur une carte, Thiès–Mbour (environ 50 km) mesure 2,5 cm. Échelle ? Quelle longueur pour 120 km ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac{2{,}5}{5\,000\,000}=\mathbf{\dfrac1{2\,000\,000}}\).</p><p>\(120\) km \(=12\,000\,000\) cm : <b>6 cm</b>.</p></details>
+<h3>Exercice 7</h3><p>Convertir 72 km/h en m/s et 15 m/s en km/h. Combien de temps pour parcourir 210 km à 84 km/h ?</p>
+<details><summary>Voir le corrigé</summary><p><b>20 m/s</b> ; <b>54 km/h</b>.</p><p>\(\dfrac{210}{84}=2{,}5\) h : <b>2 h 30 min</b>.</p></details>
+<h3>Exercice 8</h3><p>On place 400 000 F à intérêt simple de 6 % par an pendant 9 mois. Intérêt ? Valeur finale ?</p>
+<details><summary>Voir le corrigé</summary><p>\(400\,000\times0{,}06\times0{,}75=\mathbf{18\,000}\) F ; <b>418 000 F</b>.</p></details>
+<h3>Exercice 9</h3><p>\(f\) est linéaire et \(f(4)=-6\). Donner \(f(x)\), \(f(10)\), et l'antécédent de \(9\).</p>
+<details><summary>Voir le corrigé</summary><p>\(f(x)=\mathbf{-1{,}5x}\) ; \(-15\) ; \(-1{,}5x=9\) : \(x=\mathbf{-6}\).</p></details>
+</section>
+<div><a class="back" href="calcul-r.html">← Calcul dans ℝ</a> <a class="back" href="fonction-affine.html">Fonctions affines →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Programme de mathématiques des séries littéraires (2006), classe de Seconde L. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

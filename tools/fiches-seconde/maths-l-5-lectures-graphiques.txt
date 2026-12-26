@@ -1,0 +1,52 @@
+# Lectures graphiques et interpolation linéaire | 📉
+= À retenir
+- **Image** : partir de $x$ sur l'axe horizontal, monter à la courbe, lire $y$. **Antécédents** : partir de $y$, aller à la courbe, lire $x$.
+- $f(x)=k$ : abscisses des points d'ordonnée $k$. $f(x)>k$ : abscisses des points **au-dessus** de la droite $y=k$.
+- $f(x)=g(x)$ : abscisses des **points d'intersection**.
+- Une lecture graphique est **approchée** : donner la précision.
+- **Interpolation linéaire** : entre deux valeurs connues, on remplace la courbe par un **segment** : $f(x)\approx f(a)+\dfrac{f(b)-f(a)}{b-a}(x-a)$.
+= Vocabulaire clé
+- **Ensemble de définition** : valeurs de $x$ pour lesquelles la courbe existe.
+- **Tableau de variation** : résumé avec flèches. **Maximum**, **minimum**.
+- **Interpoler** : estimer **entre** deux données ; **extrapoler** : au-delà (plus risqué).
+= 1. Lire une courbe
+repere: -4 5 -3 5 ; crb b f 0.125*x*x*x-1.5*x+2 -3.8 4.2 ; seg -4 3.5 5 3.5 r ; pt -2 4 A ; pt 2 0 B ; pt 0 2 C
+cap:Courbe de f sur [−3,8 ; 4,2]. Point haut A(−2 ; 4), point bas B(2 ; 0). La droite rouge est y = 3,5.
+Lectures : $f(0)=2$ ; $f(-2)=4$ ; $f(x)=0$ pour $x=2$ (et vers $-4$, hors de la figure) ; $f$ croît jusqu'à $-2$, décroît de $-2$ à $2$, puis croît.
+|$x$|$-3{,}8$|$-2$|$2$|$4{,}2$|
+|variations de $f$|monte ↗|$4$|descend ↘ jusqu'à $0$|monte ↗|
+= 2. Comparer deux courbes
+Résoudre $f(x)\ge g(x)$, c'est chercher où la courbe de $f$ est **au-dessus** de celle de $g$.
+= 3. L'interpolation linéaire
+=ex Exemple résolu
+Un enfant mesure 86 cm à 2 ans et 95 cm à 3 ans. Taille à 2 ans et 4 mois ($x=2+\dfrac13$) : $86+\dfrac{95-86}{3-2}\times\dfrac13=86+3=\mathbf{89}$ **cm** environ.
+repere: -1 6 -1 6 ; crb b C sqrt(4.8*x) 0 5.5 ; seg 1 2.19 4 4.38 r ; pt 1 2.19 A ; pt 4 4.38 B ; vert 2.5 v
+cap:Le segment [AB] (rouge) remplace la courbe entre A et B : à x = 2,5, l'erreur est l'écart entre les deux.
+Plus les deux points connus sont **proches**, meilleure est l'approximation.
+= 4. Interpoler dans l'autre sens
+On connaît $y$ et l'on cherche $x$ : $x\approx a+\dfrac{y-f(a)}{f(b)-f(a)}(b-a)$.
+=ex Exemple résolu
+Une commune compte 40 000 habitants en 2013 et 52 000 en 2023. Quand a-t-elle atteint 46 000 ? $2013+\dfrac{6\,000}{12\,000}\times10=\mathbf{2018}$.
+=meth Méthode type
+1. Lire les unités des deux axes. 2. Tracer les pointillés. 3. Répondre avec « environ ». 4. Pour l'interpolation, encadrer d'abord $x$ par les deux valeurs du tableau.
+=piege Pièges à éviter
+- Confondre image et antécédent.
+- Donner des ordonnées comme solutions d'une équation : ce sont des **abscisses**.
+- Croire que l'interpolation donne une valeur exacte.
+=exo Exercices corrigés
+E Avec la courbe de la fiche, donner $f(2)$, $f(0)$, le maximum sur $[-3\,;3]$ et le nombre de solutions de $f(x)=3{,}5$ visibles.
+C $0$ ; $2$ ; $4$, atteint en $-2$ ; la droite rouge coupe la courbe **trois** fois (vers $-2{,}8$, $-1{,}1$ et $3{,}9$).
+E Avec la même courbe, résoudre $f(x)\ge2$ sur $[-3{,}4\,;4]$ sachant que $f(x)=2$ pour $x\approx-3{,}5$, $0$ et $3{,}5$.
+C $S\approx[-3{,}4\,;0]\cup[3{,}5\,;4]$.
+E Températures relevées : 6 h : 22 °C ; 10 h : 30 °C. Estimer la température à 7 h 30 et l'heure où il a fait 27 °C.
+C $22+\dfrac84\times1{,}5=\mathbf{25}$ °C. // $6+\dfrac58\times4=8{,}5$ : **8 h 30**.
+E $\sqrt{25}=5$ et $\sqrt{36}=6$. Estimer $\sqrt{30}$ par interpolation et comparer à la calculatrice.
+C $5+\dfrac{5}{11}\approx\mathbf{5{,}45}$ ; valeur réelle $\approx5{,}48$ : erreur d'environ $0{,}02$, par défaut.
+E Un graphique montre deux forfaits : $f(x)=2\,000+20x$ et $g(x)=50x$ ($x$ en minutes). Lire et calculer le point de rencontre. Interpréter.
+C $30x=2\,000$ : $x\approx66{,}7$ min, environ $3\,333$ F. // Moins de 67 min : $g$ ; au-delà : $f$.
+E Production d'arachide d'un village (t) : 2019 : 120 ; 2021 : 150 ; 2024 : 132. Estimer 2020 et 2022. Peut-on estimer 2030 ?
+C 2020 : **135** t ; 2022 : $150-\dfrac{18}3=\mathbf{144}$ t. // 2030 : ce serait une **extrapolation**, très peu fiable (pluies, prix).
+E Dresser le tableau de variation d'une fonction définie sur $[0\,;8]$ avec $f(0)=3$, maximum $6$ en $2$, minimum $-1$ en $6$, $f(8)=2$. Nombre de solutions de $f(x)=0$ ?
+C ↗ de 3 à 6, ↘ de 6 à −1, ↗ de −1 à 2. // **Deux** : une entre 2 et 6, une entre 6 et 8.
+E Une bougie mesure 24 cm ; elle perd 1,5 cm par quart d'heure. Exprimer sa hauteur en fonction du temps en heures et lire quand elle mesure 9 cm.
+C $h(t)=24-6t$ ; $24-6t=9$ : $t=2{,}5$ h : **2 h 30**.

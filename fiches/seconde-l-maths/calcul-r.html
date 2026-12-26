@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calcul dans ℝ – Fiche leçon Seconde L · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔢</div><h1>Calcul dans ℝ</h1><p>Fiche leçon · Seconde L · Mathématiques · Chapitre 1 · 9 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/l/maths/#fiches">← Mathématiques, Seconde L</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>\(\mathbb N\subset\mathbb Z\subset\mathbb D\subset\mathbb Q\subset\mathbb R\) : entiers, relatifs, décimaux, rationnels, réels. \(\sqrt2\) et \(\pi\) sont <b>irrationnels</b>.</li>
+<li>Fractions : même dénominateur pour additionner ; on multiplie en ligne ; <b>diviser, c'est multiplier par l'inverse</b>.</li>
+<li>\(\sqrt{ab}=\sqrt a\sqrt b\), mais \(\sqrt{a+b}\ne\sqrt a+\sqrt b\).</li>
+<li>\(\lvert x\rvert\) est la <b>distance</b> de \(x\) à \(0\) ; \(\lvert x-a\rvert\), la distance de \(x\) à \(a\).</li>
+<li>Inéquation : on <b>change le sens</b> quand on multiplie ou divise par un nombre <b>négatif</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>Développer</th><th>Factorisé</th></tr>
+<tr><td>\(a^2+2ab+b^2\)</td><td>\((a+b)^2\)</td></tr>
+<tr><td>\(a^2-2ab+b^2\)</td><td>\((a-b)^2\)</td></tr>
+<tr><td>\(a^2-b^2\)</td><td>\((a-b)(a+b)\)</td></tr>
+<tr><td>\(a^3+3a^2b+3ab^2+b^3\)</td><td>\((a+b)^3\)</td></tr>
+<tr><td>\(a^3-3a^2b+3ab^2-b^3\)</td><td>\((a-b)^3\)</td></tr>
+<tr><td>\(a^3+b^3\)</td><td>\((a+b)(a^2-ab+b^2)\)</td></tr>
+<tr><td>\(a^3-b^3\)</td><td>\((a-b)(a^2+ab+b^2)\)</td></tr>
+<tr><td>Puissances</td><td>Racines (\(a\ge0\), \(b&gt;0\))</td></tr>
+<tr><td>\(a^m\times a^n=a^{m+n}\)</td><td>\((\sqrt a)^2=a\)</td></tr>
+<tr><td>\(\dfrac{a^m}{a^n}=a^{m-n}\)</td><td>\(\sqrt{a^2}=\lvert a\rvert\)</td></tr>
+<tr><td>\((a^m)^n=a^{mn}\) ; \(a^{-n}=\dfrac1{a^n}\)</td><td>\(\sqrt{\dfrac ab}=\dfrac{\sqrt a}{\sqrt b}\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Développer</b> : transformer un produit en somme. <b>Factoriser</b> : l'inverse.</li>
+<li><b>Expression conjuguée</b> de \(a+\sqrt b\) : \(a-\sqrt b\). <b>Notation scientifique</b> : \(a\times10^n\) avec \(1\le a&lt;10\).</li>
+<li><b>Intervalle</b> : ensemble des réels compris entre deux bornes. <b>Encadrement</b>, <b>valeur approchée</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Fractions et puissances</h2>
+<p>\(\dfrac ab+\dfrac cd=\dfrac{ad+bc}{bd}\) ; \(\dfrac ab\times\dfrac cd=\dfrac{ac}{bd}\) ; \(\dfrac ab\div\dfrac cd=\dfrac ab\times\dfrac dc\).</p>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>\(A=\dfrac34-\dfrac23\div\dfrac49=\dfrac34-\dfrac23\times\dfrac94=\dfrac34-\dfrac32=\dfrac34-\dfrac64=\mathbf{-\dfrac34}\).</p>
+</section>
+<section class="box"><h2>2. Racines carrées</h2>
+<p>Simplifier : \(\sqrt{72}=\sqrt{36\times2}=6\sqrt2\). Rendre un dénominateur rationnel : \(\dfrac1{\sqrt3}=\dfrac{\sqrt3}3\) ; \(\dfrac{2}{3-\sqrt5}=\dfrac{2(3+\sqrt5)}{9-5}=\dfrac{3+\sqrt5}2\).</p>
+</section>
+<section class="box"><h2>3. Développer et factoriser</h2>
+<p>Pour factoriser : 1. chercher un <b>facteur commun</b> ; 2. reconnaître une <b>identité</b>.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>\((2x-1)^2-9=(2x-1-3)(2x-1+3)=(2x-4)(2x+2)=\mathbf{4(x-2)(x+1)}\). \((x+2)^3=x^3+6x^2+12x+8\). \(x^3-27=(x-3)(x^2+3x+9)\).</p>
+</section>
+<section class="box"><h2>4. Intervalles et valeur absolue</h2>
+<div class="tbl"><table>
+<tr><th>Inégalité</th><th>Intervalle</th></tr>
+<tr><td>\(a\le x\le b\)</td><td>\([a\,;b]\)</td></tr>
+<tr><td>\(a&lt;x&lt;b\)</td><td>\(]a\,;b[\)</td></tr>
+<tr><td>\(x\ge a\)</td><td>\([a\,;+\infty[\)</td></tr>
+<tr><td>\(x&lt;b\)</td><td>\(]-\infty\,;b[\)</td></tr>
+<tr><td>\(\lvert x-a\rvert\le r\)</td><td>\([a-r\,;a+r]\)</td></tr>
+</table></div>
+<div class="fig"><svg viewBox="0 0 420 130" role="img" aria-label="Intervalle et valeur absolue sur une droite graduée" font-family="system-ui,sans-serif" font-size="14"><path d="M20 70H400M390 63L402 70L390 77" fill="none" stroke="currentColor" stroke-width="2"/><path d="M100 70H300" stroke="#c0392b" stroke-width="7"/><g stroke="currentColor" stroke-width="2"><path d="M60 64V76M100 64V76M140 64V76M180 64V76M200 64V76M220 64V76M260 64V76M300 64V76M340 64V76" stroke-opacity="0"/><path d="M50 64V76M100 64V76M150 64V76M200 64V76M250 64V76M300 64V76M350 64V76"/></g><path d="M106 40H194M206 40H294" stroke="#1b5fc4" stroke-width="2"/><path d="M100 30V50M200 30V50M300 30V50" stroke="#1b5fc4" stroke-width="1.6"/><g fill="currentColor" text-anchor="middle"><text x="50" y="98">0</text><text x="100" y="98">1</text><text x="150" y="98">2</text><text x="200" y="98" font-weight="700">3</text><text x="250" y="98">4</text><text x="300" y="98">5</text><text x="350" y="98">6</text><text x="150" y="32">2</text><text x="250" y="32">2</text></g></svg>
+<p class="cap">|x − 3| ≤ 2 signifie : x est à une distance au plus 2 de 3, donc x appartient à [1 ; 5].</p></div>
+<p><b>Intersection</b> \(\cap\) : éléments communs ; <b>réunion</b> \(\cup\) : éléments de l'un ou de l'autre. Exemple : \([-1\,;4]\cap[2\,;7]=[2\,;4]\) ; \([-1\,;4]\cup[2\,;7]=[-1\,;7]\).</p>
+</section>
+<section class="box"><h2>5. Équations et inéquations du premier degré</h2>
+<div class="tbl"><table>
+<tr><th>Forme</th><th>Solution</th></tr>
+<tr><td>\(ax+b=0\) (\(a\ne0\))</td><td>\(x=-\dfrac ba\)</td></tr>
+<tr><td>\(A\times B=0\)</td><td>\(A=0\) ou \(B=0\)</td></tr>
+<tr><td>\(\lvert x-a\rvert=r\) (\(r\ge0\))</td><td>\(x=a-r\) ou \(x=a+r\)</td></tr>
+</table></div>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>\(5-3x\ge11\Leftrightarrow-3x\ge6\Leftrightarrow x\le-2\) : \(S=]-\infty\,;-2]\) (division par \(-3\) : le sens change).</p>
+</section>
+<section class="box meth"><h2>Méthode : résoudre un problème</h2>
+<ol>
+<li>Choisir l'inconnue. 2. Mettre en équation. 3. Résoudre. 4. Vérifier et conclure par une phrase.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>\((a+b)^2\ne a^2+b^2\). \(-3^2=-9\) mais \((-3)^2=9\).</li>
+<li>Oublier de changer le sens d'une inégalité.</li>
+<li>\(\sqrt{(-5)^2}=5\), pas \(-5\).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Calculer : \(A=\dfrac56-\dfrac14\) ; \(B=\dfrac{2+\frac13}{1-\frac16}\) ; \(C=\dfrac{10^5\times3\times10^{-2}}{6\times10^4}\).</p>
+<details><summary>Voir le corrigé</summary><p>\(A=\dfrac{10-3}{12}=\mathbf{\dfrac7{12}}\) ; \(B=\dfrac73\times\dfrac65=\mathbf{\dfrac{14}5}\) ; \(C=\dfrac{3\times10^3}{6\times10^4}=\mathbf{5\times10^{-2}}\).</p></details>
+<h3>Exercice 2</h3><p>Simplifier : \(\sqrt{50}-3\sqrt8+\sqrt{18}\) ; \((\sqrt5-1)(\sqrt5+1)\) ; \(\dfrac6{\sqrt2}\) ; \(\dfrac1{2+\sqrt3}\).</p>
+<details><summary>Voir le corrigé</summary><p>\(5\sqrt2-6\sqrt2+3\sqrt2=\mathbf{2\sqrt2}\) ; \(\mathbf4\) ; \(\mathbf{3\sqrt2}\) ; \(\mathbf{2-\sqrt3}\).</p></details>
+<h3>Exercice 3</h3><p>Développer : \((3x-2)^2\) ; \((x-1)^3\) ; \((2x+1)^3\).</p>
+<details><summary>Voir le corrigé</summary><p>\(9x^2-12x+4\) ; \(x^3-3x^2+3x-1\) ; \(8x^3+12x^2+6x+1\).</p></details>
+<h3>Exercice 4</h3><p>Factoriser : \(25x^2-16\) ; \(x^2-10x+25\) ; \(x^3+8\) ; \((x+1)(2x-3)-(x+1)(x+4)\).</p>
+<details><summary>Voir le corrigé</summary><p>\((5x-4)(5x+4)\) ; \((x-5)^2\) ; \((x+2)(x^2-2x+4)\) ; \((x+1)(x-7)\).</p></details>
+<h3>Exercice 5</h3><p>Écrire sous forme d'intervalle : \(-2\le x&lt;5\) ; \(x&gt;3\) ; \(\lvert x+1\rvert\le4\). Déterminer \(]-3\,;2]\cap[0\,;6]\) et \(]-3\,;2]\cup[0\,;6]\).</p>
+<details><summary>Voir le corrigé</summary><p>\([-2\,;5[\) ; \(]3\,;+\infty[\) ; \([-5\,;3]\).</p><p>\([0\,;2]\) ; \(]-3\,;6]\).</p></details>
+<h3>Exercice 6</h3><p>Résoudre : \(\dfrac{x-1}2=\dfrac{2x+3}5\) ; \((2x-1)(x+4)=0\) ; \(\lvert x-2\rvert=5\).</p>
+<details><summary>Voir le corrigé</summary><p>\(5x-5=4x+6\) : \(x=\mathbf{11}\) ; \(\left\{-4\,;\dfrac12\right\}\) ; \(\{-3\,;7\}\).</p></details>
+<h3>Exercice 7</h3><p>Résoudre : \(3x-7&lt;5x+1\) ; \(\dfrac{x}3-\dfrac{x-1}2\ge1\).</p>
+<details><summary>Voir le corrigé</summary><p>\(-2x&lt;8\) : \(x&gt;-4\), \(S=]-4\,;+\infty[\).</p><p>\(2x-3x+3\ge6\) : \(x\le-3\), \(S=]-\infty\,;-3]\).</p></details>
+<h3>Exercice 8 · Problème</h3><p>Fatou a le triple de l'âge de sa fille. Dans 12 ans, elle aura le double. Quels sont leurs âges ?</p>
+<details><summary>Voir le corrigé</summary><p>\(x\) : âge de la fille. \(3x+12=2(x+12)\) : \(x=12\).</p><p>La fille a <b>12 ans</b>, Fatou <b>36 ans</b>. Vérification : \(48=2\times24\).</p></details>
+<h3>Exercice 9 · Problème</h3><p>Un taxi facture 1 000 F de prise en charge et 250 F par km. Ndèye a 5 000 F. Quelle distance peut-elle parcourir au maximum ?</p>
+<details><summary>Voir le corrigé</summary><p>\(1\,000+250x\le5\,000\) : \(x\le16\).</p><p>Au plus <b>16 km</b>.</p></details>
+</section>
+<div><a class="back" href="proportionnalite.html">Proportionnalité →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Programme de mathématiques des séries littéraires (2006), classe de Seconde L. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

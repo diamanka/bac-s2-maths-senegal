@@ -1,0 +1,55 @@
+# Droites du plan | 📏
+= À retenir
+- Dans un repère, tout point a une **abscisse** et une **ordonnée** $(x\,;y)$.
+- Droite non verticale : $y=ax+b$ (**équation réduite**). Droite verticale : $x=k$. Horizontale : $y=k$.
+- **Parallèles** : $a=a'$. **Perpendiculaires** (repère orthonormé) : $a\times a'=-1$.
+- Milieu : $\left(\dfrac{x_A+x_B}2\,;\dfrac{y_A+y_B}2\right)$. Distance (repère orthonormé) : $AB=\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}$.
+- Intersection de deux droites : résoudre le **système** de leurs équations.
+= Formules à connaître
+|Objet|Formule|
+|coefficient directeur de $(AB)$|$a=\dfrac{y_B-y_A}{x_B-x_A}$ ($x_A\ne x_B$)|
+|ordonnée à l'origine|$b=y_A-ax_A$|
+|forme générale|$ux+vy+w=0$|
+|appartenance|$M\in(D)$ si ses coordonnées **vérifient** l'équation|
+= Vocabulaire clé
+- **Repère orthogonal** : axes perpendiculaires ; **orthonormé** (ou orthonormal) : de plus, même unité.
+- **Points alignés** : même coefficient directeur entre deux paires de points.
+- **Concourantes** : droites qui passent par un même point.
+= 1. Équation d'une droite
+=ex Exemple résolu
+$A(1\,;2)$, $B(3\,;6)$. $a=\dfrac{6-2}{3-1}=2$ ; $b=2-2\times1=0$ : $y=\mathbf{2x}$. $C(-2\,;-4)$ : $2\times(-2)=-4$, donc $C\in(AB)$.
+repere: -4 6 -3 6 ; dte 0.5 1 b D ; dte 0.5 -2 v D' ; dte -2 6 r Δ ; pt 2 2 I
+cap:D : y = 0,5x + 1 et D′ : y = 0,5x − 2 sont parallèles ; Δ : y = −2x + 6 leur est perpendiculaire.
+= 2. Parallèles et perpendiculaires
+=ex Exemple résolu
+Droite passant par $E(4\,;1)$ et perpendiculaire à $y=2x-3$ : $a'=-\dfrac12$ ; $1=-\dfrac12\times4+b$ : $b=3$ ; $y=\mathbf{-\dfrac12x+3}$.
+= 3. Intersection
+=ex Exemple résolu
+$y=x+1$ et $y=-2x+7$ : $x+1=-2x+7$, $3x=6$, $x=2$, $y=3$. Point $I\mathbf{(2\,;3)}$.
+= 4. Distances et figures
+Avec les longueurs : isocèle, équilatéral, **rectangle** (Pythagore). Avec les milieux : **parallélogramme** (diagonales de même milieu).
+=ex Exemple résolu
+$A(0\,;0)$, $B(4\,;0)$, $C(4\,;3)$ : $AB=4$, $BC=3$, $AC=\sqrt{16+9}=5$. $4^2+3^2=5^2$ : triangle **rectangle en $B$**.
+=meth Méthode : montrer que trois points sont alignés
+Calculer le coefficient directeur de $(AB)$ et de $(AC)$ ; s'ils sont égaux, $A$, $B$, $C$ sont alignés.
+=piege Pièges à éviter
+- Soustraire dans un ordre différent en haut et en bas.
+- Chercher $a$ pour une droite **verticale** : il n'existe pas.
+- Utiliser la formule de distance dans un repère non orthonormé.
+=exo Exercices corrigés
+E Donner l'équation réduite de la droite passant par $A(-1\,;4)$ et $B(3\,;-4)$.
+C $a=\dfrac{-8}4=-2$ ; $b=4-2=2$ : $y=\mathbf{-2x+2}$.
+E Le point $M(5\,;-8)$ est-il sur cette droite ? Et $N(0\,;1)$ ?
+C $-10+2=-8$ : **oui**. $2\ne1$ : **non**.
+E Mettre sous forme réduite : $3x-2y+6=0$ ; $x+4y=8$. Sont-elles parallèles ? perpendiculaires ?
+C $y=\dfrac32x+3$ ; $y=-\dfrac14x+2$. // $\dfrac32\ne-\dfrac14$ et produit $-\dfrac38\ne-1$ : **ni l'un ni l'autre**.
+E Droite parallèle à $y=3x-1$ passant par $P(2\,;4)$.
+C $y=3x+b$ ; $4=6+b$ : $y=\mathbf{3x-2}$.
+E Déterminer l'intersection de $y=2x-5$ et $x+y=4$.
+C $x+2x-5=4$ : $x=3$, $y=1$ : $\mathbf{(3\,;1)}$.
+E $A(1\,;1)$, $B(5\,;3)$, $C(4\,;5)$, $D(0\,;3)$. Montrer que $ABCD$ est un parallélogramme, puis un rectangle.
+C Milieu de $[AC]$ : $(2{,}5\,;3)$ ; de $[BD]$ : $(2{,}5\,;3)$ : parallélogramme. // $a_{AB}=\dfrac12$, $a_{BC}=-2$ : produit $-1$, angle droit en $B$ : **rectangle**.
+E Montrer que $E(-2\,;-3)$, $F(1\,;3)$, $G(3\,;7)$ sont alignés.
+C $a_{EF}=\dfrac63=2$ ; $a_{EG}=\dfrac{10}5=2$ : **alignés**.
+E [Problème] 3 cahiers et 2 stylos coûtent 1 700 F ; 1 cahier et 4 stylos coûtent 1 400 F. Prix de chacun ?
+C $3x+2y=1\,700$ ; $x+4y=1\,400$. $x=1\,400-4y$ : $4\,200-10y=1\,700$, $y=250$, $x=400$. // Cahier **400 F**, stylo **250 F**.

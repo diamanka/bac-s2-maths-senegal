@@ -1,0 +1,76 @@
+# Calcul dans ℝ | 🔢
+= À retenir
+- $\mathbb N\subset\mathbb Z\subset\mathbb D\subset\mathbb Q\subset\mathbb R$ : entiers, relatifs, décimaux, rationnels, réels. $\sqrt2$ et $\pi$ sont **irrationnels**.
+- Fractions : même dénominateur pour additionner ; on multiplie en ligne ; **diviser, c'est multiplier par l'inverse**.
+- $\sqrt{ab}=\sqrt a\sqrt b$, mais $\sqrt{a+b}\ne\sqrt a+\sqrt b$.
+- $\lvert x\rvert$ est la **distance** de $x$ à $0$ ; $\lvert x-a\rvert$, la distance de $x$ à $a$.
+- Inéquation : on **change le sens** quand on multiplie ou divise par un nombre **négatif**.
+= Formules à connaître
+|Développer|Factorisé|
+|$a^2+2ab+b^2$|$(a+b)^2$|
+|$a^2-2ab+b^2$|$(a-b)^2$|
+|$a^2-b^2$|$(a-b)(a+b)$|
+|$a^3+3a^2b+3ab^2+b^3$|$(a+b)^3$|
+|$a^3-3a^2b+3ab^2-b^3$|$(a-b)^3$|
+|$a^3+b^3$|$(a+b)(a^2-ab+b^2)$|
+|$a^3-b^3$|$(a-b)(a^2+ab+b^2)$|
+|Puissances|Racines ($a\ge0$, $b>0$)|
+|$a^m\times a^n=a^{m+n}$|$(\sqrt a)^2=a$|
+|$\dfrac{a^m}{a^n}=a^{m-n}$|$\sqrt{a^2}=\lvert a\rvert$|
+|$(a^m)^n=a^{mn}$ ; $a^{-n}=\dfrac1{a^n}$|$\sqrt{\dfrac ab}=\dfrac{\sqrt a}{\sqrt b}$|
+= Vocabulaire clé
+- **Développer** : transformer un produit en somme. **Factoriser** : l'inverse.
+- **Expression conjuguée** de $a+\sqrt b$ : $a-\sqrt b$. **Notation scientifique** : $a\times10^n$ avec $1\le a<10$.
+- **Intervalle** : ensemble des réels compris entre deux bornes. **Encadrement**, **valeur approchée**.
+= 1. Fractions et puissances
+$\dfrac ab+\dfrac cd=\dfrac{ad+bc}{bd}$ ; $\dfrac ab\times\dfrac cd=\dfrac{ac}{bd}$ ; $\dfrac ab\div\dfrac cd=\dfrac ab\times\dfrac dc$.
+=ex Exemple résolu
+$A=\dfrac34-\dfrac23\div\dfrac49=\dfrac34-\dfrac23\times\dfrac94=\dfrac34-\dfrac32=\dfrac34-\dfrac64=\mathbf{-\dfrac34}$.
+= 2. Racines carrées
+Simplifier : $\sqrt{72}=\sqrt{36\times2}=6\sqrt2$. Rendre un dénominateur rationnel : $\dfrac1{\sqrt3}=\dfrac{\sqrt3}3$ ; $\dfrac{2}{3-\sqrt5}=\dfrac{2(3+\sqrt5)}{9-5}=\dfrac{3+\sqrt5}2$.
+= 3. Développer et factoriser
+Pour factoriser : 1. chercher un **facteur commun** ; 2. reconnaître une **identité**.
+=ex Exemple résolu
+$(2x-1)^2-9=(2x-1-3)(2x-1+3)=(2x-4)(2x+2)=\mathbf{4(x-2)(x+1)}$. $(x+2)^3=x^3+6x^2+12x+8$. $x^3-27=(x-3)(x^2+3x+9)$.
+= 4. Intervalles et valeur absolue
+|Inégalité|Intervalle|
+|$a\le x\le b$|$[a\,;b]$|
+|$a<x<b$|$]a\,;b[$|
+|$x\ge a$|$[a\,;+\infty[$|
+|$x<b$|$]-\infty\,;b[$|
+|$\lvert x-a\rvert\le r$|$[a-r\,;a+r]$|
+svg:<svg viewBox="0 0 420 130" role="img" aria-label="Intervalle et valeur absolue sur une droite graduée" font-family="system-ui,sans-serif" font-size="14"><path d="M20 70H400M390 63L402 70L390 77" fill="none" stroke="currentColor" stroke-width="2"/><path d="M100 70H300" stroke="#c0392b" stroke-width="7"/><g stroke="currentColor" stroke-width="2"><path d="M60 64V76M100 64V76M140 64V76M180 64V76M200 64V76M220 64V76M260 64V76M300 64V76M340 64V76" stroke-opacity="0"/><path d="M50 64V76M100 64V76M150 64V76M200 64V76M250 64V76M300 64V76M350 64V76"/></g><path d="M106 40H194M206 40H294" stroke="#1b5fc4" stroke-width="2"/><path d="M100 30V50M200 30V50M300 30V50" stroke="#1b5fc4" stroke-width="1.6"/><g fill="currentColor" text-anchor="middle"><text x="50" y="98">0</text><text x="100" y="98">1</text><text x="150" y="98">2</text><text x="200" y="98" font-weight="700">3</text><text x="250" y="98">4</text><text x="300" y="98">5</text><text x="350" y="98">6</text><text x="150" y="32">2</text><text x="250" y="32">2</text></g></svg>
+cap:|x − 3| ≤ 2 signifie : x est à une distance au plus 2 de 3, donc x appartient à [1 ; 5].
+**Intersection** $\cap$ : éléments communs ; **réunion** $\cup$ : éléments de l'un ou de l'autre. Exemple : $[-1\,;4]\cap[2\,;7]=[2\,;4]$ ; $[-1\,;4]\cup[2\,;7]=[-1\,;7]$.
+= 5. Équations et inéquations du premier degré
+|Forme|Solution|
+|$ax+b=0$ ($a\ne0$)|$x=-\dfrac ba$|
+|$A\times B=0$|$A=0$ ou $B=0$|
+|$\lvert x-a\rvert=r$ ($r\ge0$)|$x=a-r$ ou $x=a+r$|
+=ex Exemple résolu
+$5-3x\ge11\Leftrightarrow-3x\ge6\Leftrightarrow x\le-2$ : $S=]-\infty\,;-2]$ (division par $-3$ : le sens change).
+=meth Méthode : résoudre un problème
+1. Choisir l'inconnue. 2. Mettre en équation. 3. Résoudre. 4. Vérifier et conclure par une phrase.
+=piege Pièges à éviter
+- $(a+b)^2\ne a^2+b^2$. $-3^2=-9$ mais $(-3)^2=9$.
+- Oublier de changer le sens d'une inégalité.
+- $\sqrt{(-5)^2}=5$, pas $-5$.
+=exo Exercices corrigés
+E Calculer : $A=\dfrac56-\dfrac14$ ; $B=\dfrac{2+\frac13}{1-\frac16}$ ; $C=\dfrac{10^5\times3\times10^{-2}}{6\times10^4}$.
+C $A=\dfrac{10-3}{12}=\mathbf{\dfrac7{12}}$ ; $B=\dfrac73\times\dfrac65=\mathbf{\dfrac{14}5}$ ; $C=\dfrac{3\times10^3}{6\times10^4}=\mathbf{5\times10^{-2}}$.
+E Simplifier : $\sqrt{50}-3\sqrt8+\sqrt{18}$ ; $(\sqrt5-1)(\sqrt5+1)$ ; $\dfrac6{\sqrt2}$ ; $\dfrac1{2+\sqrt3}$.
+C $5\sqrt2-6\sqrt2+3\sqrt2=\mathbf{2\sqrt2}$ ; $\mathbf4$ ; $\mathbf{3\sqrt2}$ ; $\mathbf{2-\sqrt3}$.
+E Développer : $(3x-2)^2$ ; $(x-1)^3$ ; $(2x+1)^3$.
+C $9x^2-12x+4$ ; $x^3-3x^2+3x-1$ ; $8x^3+12x^2+6x+1$.
+E Factoriser : $25x^2-16$ ; $x^2-10x+25$ ; $x^3+8$ ; $(x+1)(2x-3)-(x+1)(x+4)$.
+C $(5x-4)(5x+4)$ ; $(x-5)^2$ ; $(x+2)(x^2-2x+4)$ ; $(x+1)(x-7)$.
+E Écrire sous forme d'intervalle : $-2\le x<5$ ; $x>3$ ; $\lvert x+1\rvert\le4$. Déterminer $]-3\,;2]\cap[0\,;6]$ et $]-3\,;2]\cup[0\,;6]$.
+C $[-2\,;5[$ ; $]3\,;+\infty[$ ; $[-5\,;3]$. // $[0\,;2]$ ; $]-3\,;6]$.
+E Résoudre : $\dfrac{x-1}2=\dfrac{2x+3}5$ ; $(2x-1)(x+4)=0$ ; $\lvert x-2\rvert=5$.
+C $5x-5=4x+6$ : $x=\mathbf{11}$ ; $\left\{-4\,;\dfrac12\right\}$ ; $\{-3\,;7\}$.
+E Résoudre : $3x-7<5x+1$ ; $\dfrac{x}3-\dfrac{x-1}2\ge1$.
+C $-2x<8$ : $x>-4$, $S=]-4\,;+\infty[$. // $2x-3x+3\ge6$ : $x\le-3$, $S=]-\infty\,;-3]$.
+E [Problème] Fatou a le triple de l'âge de sa fille. Dans 12 ans, elle aura le double. Quels sont leurs âges ?
+C $x$ : âge de la fille. $3x+12=2(x+12)$ : $x=12$. // La fille a **12 ans**, Fatou **36 ans**. Vérification : $48=2\times24$.
+E [Problème] Un taxi facture 1 000 F de prise en charge et 250 F par km. Ndèye a 5 000 F. Quelle distance peut-elle parcourir au maximum ?
+C $1\,000+250x\le5\,000$ : $x\le16$. // Au plus **16 km**.

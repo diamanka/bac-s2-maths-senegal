@@ -1,0 +1,65 @@
+# Physique · Notion d’intensité et de tension | 🔌
+= À retenir
+- L'**intensité** $I$ mesure le débit de charges ; unité : **ampère** (A) ; appareil : **ampèremètre**, branché en **série**.
+- La **tension** $U$ existe entre deux points ; unité : **volt** (V) ; appareil : **voltmètre**, branché en **dérivation**.
+- En série : $I$ est **la même** partout, les tensions s'**additionnent**.
+- En dérivation : les tensions sont **égales**, les intensités s'**additionnent** (**loi des nœuds**).
+- $Q=I\times t$ : $Q$ en coulombs, $t$ en secondes.
+= Formules à connaître
+|Montage|Intensités|Tensions|
+|série|$I=I_1=I_2$|$U=U_1+U_2$|
+|dérivation|$I=I_1+I_2$|$U=U_1=U_2$|
+|Grandeur|Relation|
+|charge|$Q=I\times t$|
+|intensité|$I=\dfrac Qt$|
+|$1$ A $=1\,000$ mA|$1$ kV $=1\,000$ V|
+= Vocabulaire clé
+- **Calibre** : plus grande valeur mesurable sur une position. **Graduation**, **multimètre**.
+- **Tension nominale** : tension pour laquelle un appareil fonctionne normalement. **Surtension**, **sous-tension**.
+- **Tension continue** (pile) ; **tension alternative** (secteur) : elle change de sens régulièrement.
+= 1. Mesurer une intensité
+svg:<svg viewBox="0 0 420 190" role="img" aria-label="Ampèremètre en série avec une lampe" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M200 36H60V154H130M174 154H250M290 154H360V36H214M200 18V54M214 27V45"/><circle cx="152" cy="154" r="22"/><circle cx="270" cy="154" r="20"/><path d="M256 140L284 168M284 140L256 168"/></g><g fill="currentColor" text-anchor="middle"><text x="152" y="160" font-size="18" font-weight="700">A</text><text x="122" y="146">+</text><text x="184" y="146">−</text><text x="186" y="16">+</text><text x="224" y="20">−</text></g><path d="M118 36H102M112 30L100 36L112 42" stroke="#c0392b" stroke-width="3" fill="none"/><text x="110" y="24" fill="#c0392b" font-weight="700" text-anchor="middle">I</text></svg>
+cap:L'ampèremètre se place en série ; le courant entre par sa borne + (ou « A ») et sort par la borne − (ou « COM »).
+svg:<svg viewBox="0 0 420 170" role="img" aria-label="Loi des nœuds" font-family="system-ui,sans-serif" font-size="15"><g fill="none" stroke-width="3"><path d="M20 85H200" stroke="#c0392b"/><path d="M200 85L380 30" stroke="#1b5fc4"/><path d="M200 85L380 140" stroke="#1e8449"/></g><path d="M112 78L126 85L112 92Z" fill="#c0392b"/><path d="M288 51L304 53L292 64Z" fill="#1b5fc4"/><path d="M292 106L304 117L288 119Z" fill="#1e8449"/><circle cx="200" cy="85" r="7" fill="currentColor"/><g font-weight="700"><text x="90" y="70" fill="#c0392b">I = 0,8 A</text><text x="236" y="38" fill="#1b5fc4">I₁ = 0,5 A</text><text x="236" y="146" fill="#1e8449">I₂ = 0,3 A</text><text x="194" y="114" fill="currentColor">N</text></g></svg>
+cap:Au nœud N : I = I₁ + I₂, soit 0,8 = 0,5 + 0,3.
+Choisir d'abord le **plus grand calibre**, puis descendre. Lecture à aiguille : $\text{valeur}=\dfrac{\text{calibre}\times\text{lecture}}{\text{nombre de graduations}}$.
+= 2. Mesurer une tension
+svg:<svg viewBox="0 0 420 220" role="img" aria-label="Voltmètre en dérivation aux bornes d'une lampe" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M200 34H60V120H190M230 120H360V34H214M200 16V52M214 25V43M130 120V186H188M232 186H290V120"/><circle cx="210" cy="120" r="20"/><path d="M196 106L224 134M224 106L196 134"/><circle cx="210" cy="186" r="22"/></g><g fill="currentColor"><circle cx="130" cy="120" r="4"/><circle cx="290" cy="120" r="4"/><text x="203" y="192" font-size="18" font-weight="700">V</text><text x="122" y="110">A</text><text x="286" y="110">B</text></g><path d="M282 82H140M150 76L138 82L150 88" stroke="#c0392b" stroke-width="2.6" fill="none"/><text x="194" y="74" fill="#c0392b" font-weight="700">U AB</text></svg>
+cap:Le voltmètre est en dérivation ; la flèche de la tension U_AB pointe vers A.
+|Source|Tension|
+|pile ronde|1,5 V|
+|chargeur USB|5 V|
+|batterie de voiture|12 V|
+|secteur au Sénégal|230 V|
+|ligne à haute tension|jusqu'à 225 000 V|
+**Analogie de l'eau** : la tension ressemble à la **différence de hauteur** entre deux réservoirs ; l'intensité, au **débit**.
+= 3. Adapter une lampe
+|Tension reçue|Effet sur une lampe « 6 V »|
+|3 V|brille faiblement : sous-tension|
+|6 V|normal|
+|12 V|brille trop, grille : surtension|
+= 4. Tension alternative
+svg:<svg viewBox="0 0 420 210" role="img" aria-label="Tension sinusoïdale sur l'écran d'un oscilloscope" font-family="system-ui,sans-serif" font-size="13"><rect x="10" y="10" width="400" height="160" fill="#0f2d1c"/><path d="M50 10V170M90 10V170M130 10V170M170 10V170M210 10V170M250 10V170M290 10V170M330 10V170M370 10V170M10 50H410M10 90H410M10 130H410" stroke="#7fd6a2" stroke-opacity=".35"/><path d="M10 90Q50 -30 90 90T170 90T250 90T330 90T410 90" fill="none" stroke="#fdef42" stroke-width="3"/><path d="M90 158H250M100 153L90 158L100 163M240 153L250 158L240 163" stroke="#fff" fill="none"/><text x="150" y="152" fill="#fff">T = 4 divisions</text><path d="M50 90V30M45 40L50 30L55 40" stroke="#fff" fill="none"/><text x="56" y="28" fill="#fff">Um = 1,5 division</text><text x="10" y="194" fill="currentColor">5 V par division ; 5 ms par division</text></svg>
+cap:Écran d'oscilloscope : Um = 1,5 × 5 = 7,5 V ; T = 4 × 5 = 20 ms ; f = 50 Hz.
+Le secteur : 230 V (valeur **efficace**), fréquence **50 Hz** : 50 périodes par seconde.
+=ex Exemple résolu
+Un circuit en dérivation alimente deux lampes : $I_1=0{,}3$ A, $I_2=450$ mA. $I=0{,}3+0{,}45=\mathbf{0{,}75}$ **A**. En une heure : $Q=0{,}75\times3\,600=\mathbf{2\,700}$ **C**.
+=piege Pièges à éviter
+- Brancher un ampèremètre en dérivation : il peut être détruit.
+- Mélanger mA et A.
+- Dire « la tension **traverse** la lampe » : c'est l'intensité qui traverse ; la tension est **entre** les bornes.
+=exo Exercices corrigés
+E Convertir : 250 mA en A ; 0,045 A en mA ; 30 kV en V ; 1 500 mV en V.
+C 0,25 A ; 45 mA ; 30 000 V ; 1,5 V.
+E Trois lampes en série sous 12 V : $U_1=5$ V, $U_2=4$ V. Trouver $U_3$. L'intensité dans la première est 0,2 A : et dans la troisième ?
+C $U_3=\mathbf3$ V ; **0,2 A**.
+E Au nœud A arrivent 1,2 A ; il en part 0,5 A et 0,4 A dans deux branches. Intensité dans la troisième ?
+C $1{,}2-0{,}9=\mathbf{0{,}3}$ A.
+E Un ampèremètre de 100 graduations, calibre 500 mA, indique 64. Quelle est l'intensité ? Peut-on utiliser le calibre 200 mA ?
+C $\dfrac{500\times64}{100}=\mathbf{320}$ mA. // Non : $320>200$.
+E Une lampe est traversée par 0,25 A pendant 4 minutes. Calculer $Q$ et le nombre d'électrons.
+C $Q=0{,}25\times240=\mathbf{60}$ C ; $\dfrac{60}{1{,}6\times10^{-19}}\approx\mathbf{3{,}75\times10^{20}}$.
+E On dispose de piles de 1,5 V. Combien en faut-il en série pour alimenter une radio de 9 V ?
+C $9\div1{,}5=\mathbf6$ piles, dans le même sens.
+E Deux lampes identiques « 12 V » sont branchées sur une batterie de 12 V, en série puis en dérivation. Comparer leur éclat.
+C Série : 6 V chacune, **faible** éclat. Dérivation : 12 V chacune, éclat **normal** ; la batterie se vide plus vite.

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fonctions affines – Fiche leçon Seconde L · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📈</div><h1>Fonctions affines</h1><p>Fiche leçon · Seconde L · Mathématiques · Chapitre 3 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/l/maths/#fiches">← Mathématiques, Seconde L</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Fonction <b>affine</b> : \(f(x)=ax+b\). \(a\) : <b>coefficient directeur</b> (taux d'accroissement) ; \(b=f(0)\) : <b>ordonnée à l'origine</b>.</li>
+<li>Sa courbe est une <b>droite</b>. \(b=0\) : linéaire ; \(a=0\) : constante.</li>
+<li>\(a&gt;0\) : \(f\) <b>croissante</b> ; \(a&lt;0\) : <b>décroissante</b>.</li>
+<li>Pour \(x_1\ne x_2\) : \(a=\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\).</li>
+<li><b>Affine par morceaux</b> : une expression affine différente selon l'intervalle, comme les tarifs par tranches.</li>
+</ul>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Image</b> de \(x\) : \(f(x)\). <b>Antécédent</b> de \(y\) : \(x\) tel que \(f(x)=y\).</li>
+<li><b>Représentation graphique</b> : ensemble des points \((x\,;f(x))\).</li>
+<li><b>Coût fixe</b> (\(b\)) et <b>coût variable</b> (\(ax\)) en économie.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Représenter</h2>
+<p>Deux points suffisent. Exemple : \(f(x)=2x-1\) : \(f(0)=-1\), \(f(2)=3\).</p>
+<div class="fig"><svg viewBox="0 0 302 370" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M49 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M83 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M117 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M151 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M185 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M219 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M253 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M287 355V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 355H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 321H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 287H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 253H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 219H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 185H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 151H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 117H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 83H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 49H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H287" stroke="currentColor" stroke-opacity=".13"/><path d="M15 219H287M117 355V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="105" y="234">0</text><text x="147" y="235">1</text><text x="104" y="190">1</text></g><path d="M66 355L236 15" stroke="#1b5fc4" stroke-width="2.6"/><text x="198" y="33" fill="#1b5fc4" font-weight="700">f</text><path d="M15 100L287 236" stroke="#c0392b" stroke-width="2.6"/><text x="268" y="216" fill="#c0392b" font-weight="700">g</text><circle cx="117" cy="253" r="4" fill="#c0392b"/><text x="124" y="246" fill="currentColor" font-weight="700">A</text><circle cx="185" cy="117" r="4" fill="#c0392b"/><text x="192" y="110" fill="currentColor" font-weight="700">B</text></svg>
+<p class="cap">f(x) = 2x − 1 est croissante ; g(x) = −0,5x + 2 est décroissante.</p></div>
+<p><b>Lire \(a\) sur le graphique</b> : quand \(x\) augmente de \(1\), \(y\) varie de \(a\).</p>
+</section>
+<section class="box"><h2>2. Déterminer une fonction affine</h2>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>\(f(1)=5\) et \(f(4)=-1\). \(a=\dfrac{-1-5}{4-1}=-2\). \(f(1)=-2+b=5\) : \(b=7\). Donc \(f(x)=\mathbf{-2x+7}\). Vérification : \(f(4)=-8+7=-1\).</p>
+</section>
+<section class="box"><h2>3. Signe et variations</h2>
+<p>\(ax+b\) s'annule en \(x_0=-\dfrac ba\) ; il a le <b>signe de \(a\)</b> à droite de \(x_0\) et le signe contraire à gauche.</p>
+<div class="tbl"><table>
+<tr><th>\(x\)</th><th>\(-\infty\)</th><th>\(x_0\)</th><th>\(+\infty\)</th></tr>
+<tr><td>signe de \(ax+b\)</td><td>signe de \(-a\)</td><td>\(0\)</td><td>signe de \(a\)</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>4. Fonction affine par morceaux</h2>
+</section>
+<section class="box ex"><h2>Exemple résolu : facture d'eau (tarif fictif)</h2>
+<p>De 0 à 20 m³ : 200 F le m³ ; au-delà de 20 m³ : 700 F pour chaque m³ supplémentaire.</p>
+<p>\(f(x)=200x\) si \(0\le x\le20\) ; \(f(x)=4\,000+700(x-20)=700x-10\,000\) si \(x&gt;20\).</p>
+<p>\(f(15)=3\,000\) F ; \(f(30)=11\,000\) F.</p>
+<div class="fig"><svg viewBox="0 0 272 316" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M37 301V15" stroke="currentColor" stroke-opacity=".13"/><path d="M81 301V15" stroke="currentColor" stroke-opacity=".13"/><path d="M125 301V15" stroke="currentColor" stroke-opacity=".13"/><path d="M169 301V15" stroke="currentColor" stroke-opacity=".13"/><path d="M213 301V15" stroke="currentColor" stroke-opacity=".13"/><path d="M257 301V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H257" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H257M37 301V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="25" y="294">0</text><text x="77" y="295">1</text><text x="24" y="240">1</text></g><path d="M37 279L125 191L169 37" fill="none" fill-opacity=".18" stroke="#1b5fc4" stroke-width="2.4"/><path d="M125 279L125 191" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="6 4"/><circle cx="125" cy="191" r="4" fill="#c0392b"/><text x="132" y="184" fill="currentColor" font-weight="700">A</text></svg>
+<p class="cap">Facture (1 carreau = 2 000 F) selon le volume (1 carreau = 10 m³) : la pente augmente à partir de 20 m³.</p></div>
+</section>
+<section class="box meth"><h2>Méthode : comparer deux tarifs</h2>
+<p>Écrire les deux fonctions, résoudre \(f(x)=g(x)\), puis dire laquelle est la plus petite avant et après.</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Inverser numérateur et dénominateur de \(a\).</li>
+<li>Relier deux points sans prolonger la droite… ou la prolonger alors que \(x\ge0\) dans le problème.</li>
+<li>Oublier de préciser l'intervalle dans une fonction par morceaux.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>\(f(x)=-3x+4\). Calculer \(f(0)\), \(f(2)\), \(f(-1)\), l'antécédent de \(10\). Sens de variation ?</p>
+<details><summary>Voir le corrigé</summary><p>\(4\) ; \(-2\) ; \(7\) ; \(-3x=6\) : \(x=\mathbf{-2}\).</p><p>\(a=-3&lt;0\) : <b>décroissante</b>.</p></details>
+<h3>Exercice 2</h3><p>Déterminer \(f\) affine telle que \(f(2)=1\) et \(f(6)=9\).</p>
+<details><summary>Voir le corrigé</summary><p>\(a=\dfrac84=2\) ; \(1=4+b\) : \(b=-3\) ; \(f(x)=\mathbf{2x-3}\).</p></details>
+<h3>Exercice 3</h3><p>Les valeurs suivantes viennent-elles d'une fonction affine ? \(f(0)=3\), \(f(2)=7\), \(f(5)=13\), \(f(6)=16\).</p>
+<details><summary>Voir le corrigé</summary><p>Taux : \(2\) ; \(2\) ; \(3\). <b>Non</b> : le taux n'est pas constant.</p></details>
+<h3>Exercice 4</h3><p>Étudier le signe de \(f(x)=2x-5\) et de \(g(x)=-x+3\).</p>
+<details><summary>Voir le corrigé</summary><p>\(f\) : négatif avant \(2{,}5\), positif après.</p><p>\(g\) : positif avant \(3\), négatif après.</p></details>
+<h3>Exercice 5</h3><p>Taxi A : 1 000 F + 300 F/km. Taxi B : 500 F + 400 F/km. Quel est le moins cher ?</p>
+<details><summary>Voir le corrigé</summary><p>\(1\,000+300x=500+400x\) : \(x=5\).</p><p>Moins de 5 km : <b>B</b> ; plus de 5 km : <b>A</b> ; à 5 km : 2 500 F tous deux.</p></details>
+<h3>Exercice 6</h3><p>Une couturière a 45 000 F de charges fixes et dépense 2 500 F de tissu par robe, vendue 7 000 F. À partir de combien de robes gagne-t-elle de l'argent ? Bénéfice pour 25 robes ?</p>
+<details><summary>Voir le corrigé</summary><p>\(7\,000x&gt;45\,000+2\,500x\) : \(x&gt;10\). À partir de <b>11</b> robes.</p><p>\(25\times4\,500-45\,000=\mathbf{67\,500}\) F.</p></details>
+<h3>Exercice 7</h3><p>Avec le tarif d'eau de la fiche, une famille paie 18 000 F. Quel volume a-t-elle consommé ?</p>
+<details><summary>Voir le corrigé</summary><p>\(18\,000&gt;4\,000\) : \(700x-10\,000=18\,000\), \(x=\mathbf{40}\) <b>m³</b>.</p></details>
+<h3>Exercice 8</h3><p>\(f(x)=\lvert x-2\rvert\). L'écrire sans valeur absolue et la représenter.</p>
+<details><summary>Voir le corrigé</summary><p>\(f(x)=-x+2\) si \(x\le2\) ; \(f(x)=x-2\) si \(x\ge2\).</p><p>Deux demi-droites formant un <b>V</b> de sommet \((2\,;0)\).</p></details>
+</section>
+<div><a class="back" href="proportionnalite.html">← Proportionnalité</a> <a class="back" href="droites-plan.html">Droites du plan →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Programme de mathématiques des séries littéraires (2006), classe de Seconde L. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

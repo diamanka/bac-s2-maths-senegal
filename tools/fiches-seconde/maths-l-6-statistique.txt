@@ -1,0 +1,61 @@
+# Statistique | 📊
+= À retenir
+- **Effectif** $n_i$ : nombre d'individus ; **fréquence** $f_i=\dfrac{n_i}N$ (en % : $\times100$).
+- **Position** : **mode**, **médiane**, **moyenne** $\bar x=\dfrac{\sum n_ix_i}N$.
+- **Dispersion** : **étendue**, **écart moyen**, **variance** $V=\dfrac{\sum n_ix_i^2}N-\bar x^2$, **écart-type** $\sigma=\sqrt V$.
+- Classes : on calcule avec les **centres**. Les **effectifs cumulés** servent à trouver la médiane.
+- Diagrammes : bâtons (discret), **histogramme** (classes), circulaire ($360°\times f$), polygone des ECC.
+= Vocabulaire clé
+- **Population**, **individu**, **caractère** (qualitatif ou quantitatif ; discret ou continu), **modalité**.
+- **Classe** $[a\,;b[$ : centre $\dfrac{a+b}2$, amplitude $b-a$. **ECC** : effectifs cumulés croissants ; **ECD** : décroissants.
+- **Classe modale** : classe de plus grand effectif (à amplitudes égales).
+= 1. Série discrète
+Notes de 20 élèves :
+|Note $x_i$|8|10|12|14|16|Total|
+|Effectif $n_i$|3|5|6|4|2|20|
+|ECC|3|8|14|18|20||
+|Fréquence (%)|15|25|30|20|10|100|
+barres: Notes de 20 élèves (effectifs) | 8 = 3 | 10 = 5 | 12 = 6 | 14 = 4 | 16 = 2
+=ex Exemple résolu
+**Mode** : 12. **Médiane** : $N=20$, moyenne des 10e et 11e valeurs : **12**. **Moyenne** : $\dfrac{24+50+72+56+32}{20}=\dfrac{234}{20}=\mathbf{11{,}7}$.
+**Variance** : $\dfrac{3\times64+5\times100+6\times144+4\times196+2\times256}{20}-11{,}7^2=\dfrac{2\,852}{20}-136{,}89=142{,}6-136{,}89=5{,}71$ ; $\sigma\approx\mathbf{2{,}39}$.
+= 2. Série groupée en classes
+Durée de trajet (min) de 40 élèves :
+|Classe|[0 ; 10[|[10 ; 20[|[20 ; 30[|[30 ; 40[|
+|Effectif|8|14|12|6|
+|Centre|5|15|25|35|
+|ECC|8|22|34|40|
+=ex Exemple résolu
+$\bar x=\dfrac{40+210+300+210}{40}=\dfrac{760}{40}=\mathbf{19}$ **min**. **Médiane** par interpolation : $\dfrac N2=20$ est dans $[10\,;20[$ : $M_e=10+\dfrac{20-8}{22-8}\times10\approx\mathbf{18{,}6}$ **min**.
+repere: -0.5 5 -0.5 6 ; brise b 0 0 1 1 2 2.75 3 4.25 4 5 ; seg 0 2.5 1.857 2.5 r ; seg 1.857 2.5 1.857 0 r ; pt 1.857 2.5 Me
+cap:Polygone des ECC (1 carreau = 10 min et 8 élèves) : la médiane correspond à 20 élèves.
+= 3. Choisir et interpréter
+|Paramètre|Avantage|Limite|
+|moyenne|utilise toutes les valeurs|sensible aux valeurs extrêmes|
+|médiane|partage la population en deux|ignore les écarts|
+|mode|facile, valable pour un caractère qualitatif|peut ne pas être unique|
+|écart-type|mesure la dispersion autour de la moyenne|calcul plus long|
+Deux classes de même moyenne : celle qui a le **plus petit** écart-type est la plus **homogène**.
+=meth Méthode : diagramme circulaire
+Angle $=360°\times\dfrac{n_i}N$. Pour 30 % : $108°$. Vérifier que la somme fait $360°$.
+=piege Pièges à éviter
+- Diviser par le nombre de lignes au lieu de $N$.
+- Prendre la médiane sans **ranger** les valeurs.
+- Confondre variance et écart-type ; oublier le carré de la moyenne.
+=exo Exercices corrigés
+E Donner population, caractère et nature : on demande à 60 élèves leur langue maternelle ; leur nombre de frères ; leur taille.
+C 60 élèves. Qualitatif ; quantitatif **discret** ; quantitatif **continu**.
+E Série : 7, 12, 9, 15, 9, 11, 14. Mode, médiane, moyenne, étendue.
+C Rangée : 7, 9, 9, 11, 12, 14, 15. Mode 9 ; médiane **11** ; moyenne $77\div7=\mathbf{11}$ ; étendue 8.
+E Calculer la variance et l'écart-type de cette série.
+C $\sum x^2=49+81+81+121+144+196+225=897$ ; $V=\dfrac{897}7-121\approx7{,}14$ ; $\sigma\approx\mathbf{2{,}67}$.
+E Nombre d'enfants de 25 familles : 1 (4), 2 (6), 3 (8), 4 (5), 5 (2). Moyenne, médiane, fréquence des familles ayant au moins 4 enfants.
+C $\dfrac{4+12+24+20+10}{25}=\dfrac{70}{25}=\mathbf{2{,}8}$ ; 13e valeur : **3** ; $\dfrac7{25}=\mathbf{28\,\%}$.
+E Ventes d'une boutique : riz 45 %, huile 25 %, sucre 20 %, savon 10 %. Angles du diagramme circulaire ?
+C **162°, 90°, 72°, 36°** ; total 360°.
+E Salaires (milliers de F) de 50 employés : [60 ; 100[ : 20 ; [100 ; 140[ : 15 ; [140 ; 180[ : 10 ; [180 ; 220[ : 5. Moyenne, classe modale, médiane.
+C Centres 80, 120, 160, 200 : $\dfrac{1\,600+1\,800+1\,600+1\,000}{50}=\mathbf{120}$. // [60 ; 100[. // $25$ : $100+\dfrac{25-20}{15}\times40\approx\mathbf{113{,}3}$ (milliers de F).
+E Classe A : moyenne 11, $\sigma=1{,}5$. Classe B : moyenne 11, $\sigma=4$. Comparer.
+C Même niveau moyen ; A est **homogène**, B très **dispersée** : élèves très forts et très faibles.
+E La moyenne de 5 devoirs est 12. Au sixième, Omar a 15. Nouvelle moyenne ? Quelle note au sixième donnerait 13 ?
+C $\dfrac{60+15}6=\mathbf{12{,}5}$ ; $13\times6-60=\mathbf{18}$.

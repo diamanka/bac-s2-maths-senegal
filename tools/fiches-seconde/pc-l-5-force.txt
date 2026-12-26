@@ -1,0 +1,50 @@
+# Physique · Interaction entre objets : la force | 🏹
+= À retenir
+- Une **action mécanique** peut **mettre en mouvement**, **modifier** un mouvement, **déformer** un objet ou le **maintenir** en équilibre.
+- Elle est de **contact** (corde, main, vent) ou **à distance** (poids, aimant, charges électriques).
+- On la représente par une **force**, vecteur défini par : **point d'application, direction, sens, intensité** (en newtons, N).
+- On la mesure avec un **dynamomètre**.
+- **Interaction** : si A agit sur B, B agit sur A avec une force **opposée**, de même intensité.
+= Vocabulaire clé
+- **Acteur** / **receveur** : qui exerce, qui subit. **Force localisée** (en un point), **répartie** (sur une surface).
+- **Droite d'action** : direction de la force. **Tension** d'un fil, **réaction** d'un support, **frottement**, **poussée**.
+- **Équilibre** : l'objet reste au repos.
+= 1. Les effets d'une force
+arbre: Que peut faire une force ? | Mettre en mouvement = shooter dans un ballon | Modifier un mouvement = freiner, dévier un ballon de la tête | Déformer = étirer un élastique, écraser l'argile | Équilibrer = tenir un seau, poser un livre
+= 2. Classer et représenter
+svg:<svg viewBox="0 0 420 220" role="img" aria-label="Forces sur une caisse tirée par une corde" font-family="system-ui,sans-serif" font-size="15"><path d="M20 160H400" stroke="currentColor" stroke-width="2.4"/><rect x="130" y="100" width="100" height="60" fill="#8d6e63" fill-opacity=".45" stroke="#8d6e63" stroke-width="2"/><g stroke-width="3.4" fill="none"><path d="M180 130V205" stroke="#1b5fc4"/><path d="M180 160V62" stroke="#1e8449"/><path d="M230 120L330 72" stroke="#c0392b"/><path d="M130 160H78" stroke="#d68910"/></g><path d="M173 197L180 211L187 197Z" fill="#1b5fc4"/><path d="M173 68L180 54L187 68Z" fill="#1e8449"/><path d="M324 67L342 66L331 80Z" fill="#c0392b"/><path d="M84 153L70 160L84 167Z" fill="#d68910"/><g font-weight="700"><text x="192" y="204" fill="#1b5fc4">P (poids)</text><text x="112" y="58" fill="#1e8449">R (sol)</text><text x="300" y="60" fill="#c0392b">T (corde)</text><text x="30" y="148" fill="#d68910">f</text></g></svg>
+cap:Une caisse tirée vers la droite : poids P, réaction R du sol, tension T de la corde, frottement f.
+|Force|Point d'application|Direction|Sens|
+|poids|centre de gravité|verticale|vers le bas|
+|réaction d'un sol horizontal|contact|verticale (sans frottement)|vers le haut|
+|tension d'un fil|point d'attache|celle du fil|vers le fil|
+|frottement|contact|celle du mouvement|contraire au mouvement|
+**Échelle** : si 1 cm représente 20 N, une force de 70 N mesure 3,5 cm.
+= 3. Mesurer
+Le dynamomètre contient un **ressort** : son allongement est proportionnel à la force.
+repere: -1 7 -1 6 ; dte 0.75 0 b T ; pt 2 1.5 . ; pt 4 3 M ; seg 4 3 4 0 r ; seg 4 3 0 3 r
+cap:Tension T (en N) en fonction de l'allongement (en cm) : une droite passant par l'origine. Ici 3 N pour 4 cm.
+= 4. Équilibre sous deux forces
+Un objet soumis à deux forces est en équilibre si elles ont **même droite d'action, même intensité, sens contraires** : $\vec F_1+\vec F_2=\vec0$.
+Exemple : une lampe suspendue ; le poids est équilibré par la tension du fil.
+= 5. L'interaction
+$\vec F_{A/B}=-\vec F_{B/A}$ : quand on pousse un mur, il pousse aussi ; la pirogue avance parce que la pagaie pousse l'eau vers l'arrière et que l'eau pousse la pagaie vers l'avant.
+=meth Méthode : faire le bilan des forces
+1. Choisir l'objet étudié. 2. Citer le **poids**. 3. Chercher tout ce qui **touche** l'objet. 4. Chercher les actions à distance. 5. Représenter à l'échelle.
+=piege Pièges à éviter
+- Oublier le poids.
+- Confondre **direction** (verticale) et **sens** (vers le bas).
+- Croire qu'il faut toujours une force pour garder un mouvement : ce sont les frottements qui arrêtent les objets.
+=exo Exercices corrigés
+E Contact ou à distance ? a) un aimant attire un clou ; b) le vent gonfle une voile ; c) la Terre attire une mangue ; d) une corde tire une pirogue.
+C a) à distance ; b) contact, répartie ; c) à distance ; d) contact, localisée.
+E Quel effet ? a) un gardien arrête le ballon ; b) un potier modèle l'argile ; c) une étagère porte un livre ; d) un archer tend son arc.
+C Modifier (arrêter) ; déformer ; équilibrer ; déformer.
+E Donner les caractéristiques de la force exercée par un fil vertical sur un seau de 60 N immobile. La représenter (1 cm pour 20 N).
+C Point d'attache ; verticale ; vers le **haut** ; **60 N** : flèche de **3 cm**.
+E Un ressort s'allonge de 2 cm sous 5 N. Quel allongement sous 12,5 N ? Quelle force pour 7 cm ?
+C Proportionnalité, 2,5 N/cm : **5 cm** ; **17,5 N**.
+E Faire le bilan des forces sur un livre posé sur une table, puis sur une mangue qui tombe (sans air).
+C Livre : poids et réaction, opposés. // Mangue : seulement son **poids**.
+E Deux équipes tirent une corde immobile avec 1 200 N chacune. Résultat ? Que se passe-t-il si l'une passe à 1 350 N ?
+C Forces opposées : équilibre. // La corde part du côté de la plus forte (excès de **150 N**).

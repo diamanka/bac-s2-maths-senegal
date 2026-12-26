@@ -1,0 +1,57 @@
+# Physique · Le circuit électrique | 💡
+= À retenir
+- Un **circuit** comprend au moins un **générateur**, un **récepteur** et des **fils** ; le courant ne circule que si le circuit est **fermé**.
+- **Sens conventionnel** du courant : à l'extérieur du générateur, de la borne **+** vers la borne **−**. Les électrons vont en sens **inverse**.
+- Montage en **série** : une seule boucle ; en **dérivation** : plusieurs branches.
+- En série, si une lampe grille, tout s'éteint ; en dérivation, les autres continuent de briller : c'est le montage de la maison.
+- **Court-circuit** : les bornes d'un dipôle sont reliées par un fil ; danger d'incendie avec un générateur.
+= Vocabulaire clé
+- **Dipôle** : appareil à deux bornes. **Nœud** : point où se rejoignent au moins trois fils. **Branche** : portion entre deux nœuds. **Maille** : boucle fermée.
+- **Interrupteur** ouvert : le courant ne passe pas ; fermé : il passe.
+- **Fusible**, **disjoncteur** : coupent le circuit si le courant est trop fort.
+= 1. Les symboles
+|Dipôle|Symbole|Rôle|
+|pile|deux traits parallèles, le grand est le **+**|fournit l'énergie|
+|lampe|cercle barré d'une croix|lumière, chaleur|
+|moteur|cercle avec M|mouvement|
+|conducteur ohmique (résistance)|rectangle|chauffe, limite le courant|
+|diode|triangle et barre|ne laisse passer que dans un sens|
+|interrupteur|trait levé (ouvert) ou couché (fermé)|commande|
+svg:<svg viewBox="0 0 420 220" role="img" aria-label="Schéma d'un circuit avec pile, interrupteur et lampe" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M200 40H70V180H180M228 180H350V40H214M200 22V58M214 31V49"/><circle cx="350" cy="110" r="20" fill="var(--card,#fff)"/><path d="M336 96L364 124M364 96L336 124"/><path d="M180 180L222 162"/></g><circle cx="180" cy="180" r="4" fill="currentColor"/><circle cx="228" cy="180" r="4" fill="currentColor"/><path d="M130 40H112M122 34L110 40L122 46" stroke="#c0392b" stroke-width="3" fill="none"/><g fill="currentColor"><text x="186" y="18">+</text><text x="218" y="24">−</text><text x="378" y="114">L</text><text x="196" y="204">interrupteur (ouvert)</text></g><text x="104" y="28" fill="#c0392b" font-weight="700">I</text><text x="78" y="112" fill="#1b5fc4" font-size="13">électrons : sens contraire de I</text></svg>
+cap:Le courant I sort par la borne + ; ici l'interrupteur est ouvert, la lampe est éteinte.
+= 2. Série et dérivation
+svg:<svg viewBox="0 0 440 220" role="img" aria-label="Montage en série et montage en dérivation" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M88 40H30V160H180V40H102"/><path d="M88 28V52" stroke-width="3"/><path d="M102 33V47" stroke-width="6"/><path d="M308 40H250V160H410V40H322M330 40V160" /><path d="M308 28V52" stroke-width="3"/><path d="M322 33V47" stroke-width="6"/></g><g fill="#ffe08a" stroke="currentColor" stroke-width="2.2"><circle cx="70" cy="160" r="15"/><circle cx="140" cy="160" r="15"/><circle cx="330" cy="104" r="15"/><circle cx="410" cy="104" r="15"/></g><g stroke="#1c2430" stroke-width="2"><path d="M60 150L80 170M80 150L60 170M130 150L150 170M150 150L130 170M320 94L340 114M340 94L320 114M400 94L420 114M420 94L400 114"/></g><g fill="#c0392b"><circle cx="330" cy="40" r="4.5"/><circle cx="330" cy="160" r="4.5"/></g><g fill="currentColor" text-anchor="middle"><text x="78" y="26">+</text><text x="114" y="26">−</text><text x="298" y="26">+</text><text x="342" y="28" fill="#c0392b">nœud</text><text x="105" y="205" font-weight="700">série</text><text x="330" y="205" font-weight="700">dérivation</text></g></svg>
+cap:À gauche, les deux lampes sont sur la même boucle ; à droite, chacune a sa propre branche.
+|Critère|Série|Dérivation|
+|chemins du courant|un seul|plusieurs|
+|une lampe dévissée|tout s'éteint|les autres brillent|
+|éclat avec plus de lampes|diminue|ne change presque pas|
+|usage|guirlandes anciennes, interrupteur et fusible|installation de la **maison**|
+= 3. L'installation domestique
+La tension du secteur au Sénégal est de **230 V**, en courant **alternatif**. Fils : **phase** (dangereux), **neutre**, **terre** (vert et jaune). L'interrupteur se place sur la **phase**. Le disjoncteur coupe en cas de surcharge ou de court-circuit.
+= 4. Les effets du courant
+|Effet|Application|
+|thermique|fer à repasser, bouilloire|
+|lumineux|lampe, DEL|
+|magnétique|moteur, électroaimant, haut-parleur|
+|chimique|batterie, électrolyse|
+|physiologique|électrocution ; soin (défibrillateur)|
+=meth Méthode : réaliser un montage
+Dessiner le schéma ; partir de la borne + ; brancher dipôle après dipôle ; laisser l'interrupteur **ouvert** ; vérifier ; fermer.
+=piege Pièges à éviter
+- Dire « l'interrupteur est ouvert, donc le courant passe » : c'est le contraire.
+- Relier directement les deux bornes d'une pile.
+- Dessiner un schéma avec des fils obliques ou interrompus.
+=exo Exercices corrigés
+E Schématiser un circuit : pile, interrupteur fermé, lampe et moteur en série. Indiquer le sens du courant.
+C Une seule boucle rectangulaire avec les quatre symboles ; flèche sortant de la borne **+**.
+E Dans une guirlande de 10 lampes en série, une lampe grille. Que se passe-t-il ? Comment l'éviter ?
+C Le circuit est ouvert : tout s'éteint. Montage en **dérivation** (ou lampes avec pont intégré).
+E Vrai ou faux : a) les électrons vont du + au − dans le circuit ; b) une diode laisse passer le courant dans les deux sens ; c) le fil vert et jaune est la terre ; d) un isolant ferme un circuit.
+C Faux ; faux ; **vrai** ; faux.
+E Trois lampes L1, L2, L3. L1 est en série avec l'ensemble (L2 et L3 en dérivation). Que se passe-t-il si L2 grille ? si L1 grille ?
+C L2 : L1 et L3 restent allumées (éclat modifié). // L1 : **tout** s'éteint.
+E Une multiprise alimente un fer, une plaque chauffante et un climatiseur. Quel est le danger ? Quel appareil protège ?
+C **Surcharge** : les fils chauffent, risque d'incendie. Disjoncteur ou fusible.
+E Associer un effet à : fer à repasser, électroaimant, recharge de batterie, lampe DEL.
+C Thermique ; magnétique ; chimique ; lumineux.

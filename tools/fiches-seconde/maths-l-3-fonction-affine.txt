@@ -1,0 +1,53 @@
+# Fonctions affines | 📈
+= À retenir
+- Fonction **affine** : $f(x)=ax+b$. $a$ : **coefficient directeur** (taux d'accroissement) ; $b=f(0)$ : **ordonnée à l'origine**.
+- Sa courbe est une **droite**. $b=0$ : linéaire ; $a=0$ : constante.
+- $a>0$ : $f$ **croissante** ; $a<0$ : **décroissante**.
+- Pour $x_1\ne x_2$ : $a=\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$.
+- **Affine par morceaux** : une expression affine différente selon l'intervalle, comme les tarifs par tranches.
+= Vocabulaire clé
+- **Image** de $x$ : $f(x)$. **Antécédent** de $y$ : $x$ tel que $f(x)=y$.
+- **Représentation graphique** : ensemble des points $(x\,;f(x))$.
+- **Coût fixe** ($b$) et **coût variable** ($ax$) en économie.
+= 1. Représenter
+Deux points suffisent. Exemple : $f(x)=2x-1$ : $f(0)=-1$, $f(2)=3$.
+repere: -3 5 -4 6 ; dte 2 -1 b f ; dte -0.5 2 r g ; pt 0 -1 A ; pt 2 3 B
+cap:f(x) = 2x − 1 est croissante ; g(x) = −0,5x + 2 est décroissante.
+**Lire $a$ sur le graphique** : quand $x$ augmente de $1$, $y$ varie de $a$.
+= 2. Déterminer une fonction affine
+=ex Exemple résolu
+$f(1)=5$ et $f(4)=-1$. $a=\dfrac{-1-5}{4-1}=-2$. $f(1)=-2+b=5$ : $b=7$. Donc $f(x)=\mathbf{-2x+7}$. Vérification : $f(4)=-8+7=-1$.
+= 3. Signe et variations
+$ax+b$ s'annule en $x_0=-\dfrac ba$ ; il a le **signe de $a$** à droite de $x_0$ et le signe contraire à gauche.
+|$x$|$-\infty$|$x_0$|$+\infty$|
+|signe de $ax+b$|signe de $-a$|$0$|signe de $a$|
+= 4. Fonction affine par morceaux
+=ex Exemple résolu : facture d'eau (tarif fictif)
+De 0 à 20 m³ : 200 F le m³ ; au-delà de 20 m³ : 700 F pour chaque m³ supplémentaire.
+$f(x)=200x$ si $0\le x\le20$ ; $f(x)=4\,000+700(x-20)=700x-10\,000$ si $x>20$.
+$f(15)=3\,000$ F ; $f(30)=11\,000$ F.
+repere: -0.5 5 -0.5 6 ; brise b 0 0 2 2 3 5.5 ; seg 2 0 2 2 r ; pt 2 2 A
+cap:Facture (1 carreau = 2 000 F) selon le volume (1 carreau = 10 m³) : la pente augmente à partir de 20 m³.
+=meth Méthode : comparer deux tarifs
+Écrire les deux fonctions, résoudre $f(x)=g(x)$, puis dire laquelle est la plus petite avant et après.
+=piege Pièges à éviter
+- Inverser numérateur et dénominateur de $a$.
+- Relier deux points sans prolonger la droite… ou la prolonger alors que $x\ge0$ dans le problème.
+- Oublier de préciser l'intervalle dans une fonction par morceaux.
+=exo Exercices corrigés
+E $f(x)=-3x+4$. Calculer $f(0)$, $f(2)$, $f(-1)$, l'antécédent de $10$. Sens de variation ?
+C $4$ ; $-2$ ; $7$ ; $-3x=6$ : $x=\mathbf{-2}$. // $a=-3<0$ : **décroissante**.
+E Déterminer $f$ affine telle que $f(2)=1$ et $f(6)=9$.
+C $a=\dfrac84=2$ ; $1=4+b$ : $b=-3$ ; $f(x)=\mathbf{2x-3}$.
+E Les valeurs suivantes viennent-elles d'une fonction affine ? $f(0)=3$, $f(2)=7$, $f(5)=13$, $f(6)=16$.
+C Taux : $2$ ; $2$ ; $3$. **Non** : le taux n'est pas constant.
+E Étudier le signe de $f(x)=2x-5$ et de $g(x)=-x+3$.
+C $f$ : négatif avant $2{,}5$, positif après. // $g$ : positif avant $3$, négatif après.
+E Taxi A : 1 000 F + 300 F/km. Taxi B : 500 F + 400 F/km. Quel est le moins cher ?
+C $1\,000+300x=500+400x$ : $x=5$. // Moins de 5 km : **B** ; plus de 5 km : **A** ; à 5 km : 2 500 F tous deux.
+E Une couturière a 45 000 F de charges fixes et dépense 2 500 F de tissu par robe, vendue 7 000 F. À partir de combien de robes gagne-t-elle de l'argent ? Bénéfice pour 25 robes ?
+C $7\,000x>45\,000+2\,500x$ : $x>10$. À partir de **11** robes. // $25\times4\,500-45\,000=\mathbf{67\,500}$ F.
+E Avec le tarif d'eau de la fiche, une famille paie 18 000 F. Quel volume a-t-elle consommé ?
+C $18\,000>4\,000$ : $700x-10\,000=18\,000$, $x=\mathbf{40}$ **m³**.
+E $f(x)=\lvert x-2\rvert$. L'écrire sans valeur absolue et la représenter.
+C $f(x)=-x+2$ si $x\le2$ ; $f(x)=x-2$ si $x\ge2$. // Deux demi-droites formant un **V** de sommet $(2\,;0)$.

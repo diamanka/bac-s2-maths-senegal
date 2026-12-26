@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Interaction entre objets : la force – Fiche leçon Seconde L · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🏹</div><h1>Physique · Interaction entre objets : la force</h1><p>Fiche leçon · Seconde L · Physique-chimie · Chapitre 5 · 6 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/l/physique/#fiches">← Physique-chimie, Seconde L</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Une <b>action mécanique</b> peut <b>mettre en mouvement</b>, <b>modifier</b> un mouvement, <b>déformer</b> un objet ou le <b>maintenir</b> en équilibre.</li>
+<li>Elle est de <b>contact</b> (corde, main, vent) ou <b>à distance</b> (poids, aimant, charges électriques).</li>
+<li>On la représente par une <b>force</b>, vecteur défini par : <b>point d'application, direction, sens, intensité</b> (en newtons, N).</li>
+<li>On la mesure avec un <b>dynamomètre</b>.</li>
+<li><b>Interaction</b> : si A agit sur B, B agit sur A avec une force <b>opposée</b>, de même intensité.</li>
+</ul>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Acteur</b> / <b>receveur</b> : qui exerce, qui subit. <b>Force localisée</b> (en un point), <b>répartie</b> (sur une surface).</li>
+<li><b>Droite d'action</b> : direction de la force. <b>Tension</b> d'un fil, <b>réaction</b> d'un support, <b>frottement</b>, <b>poussée</b>.</li>
+<li><b>Équilibre</b> : l'objet reste au repos.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Les effets d'une force</h2>
+<div class="fig"><svg viewBox="0 0 420 282" role="img" aria-label="Que peut faire une force ?" font-family="system-ui,sans-serif"><path d="M100 40V48H20V248" stroke="currentColor" stroke-width="2" fill="none"/><rect x="60" y="6" width="300" height="34" rx="10" fill="#1d2540"/><text x="210" y="28" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Que peut faire une force ?</text><path d="M20 80H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="56" width="150" height="48" rx="8" fill="#1b5fc4"/><text x="115" y="76" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Mettre en</text><text x="115" y="93" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">mouvement</text><rect x="196" y="56" width="216" height="48" rx="8" fill="#1b5fc4" fill-opacity=".14" stroke="#1b5fc4"/><text x="204" y="85" text-anchor="start" fill="currentColor" font-size="13">shooter dans un ballon</text><path d="M20 136H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="112" width="150" height="48" rx="8" fill="#1e8449"/><text x="115" y="132" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Modifier un</text><text x="115" y="149" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">mouvement</text><rect x="196" y="112" width="216" height="48" rx="8" fill="#1e8449" fill-opacity=".14" stroke="#1e8449"/><text x="204" y="132" text-anchor="start" fill="currentColor" font-size="13">freiner, dévier un ballon</text><text x="204" y="149" text-anchor="start" fill="currentColor" font-size="13">de la tête</text><path d="M20 192H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="168" width="150" height="48" rx="8" fill="#b9770e"/><text x="115" y="197" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Déformer</text><rect x="196" y="168" width="216" height="48" rx="8" fill="#b9770e" fill-opacity=".14" stroke="#b9770e"/><text x="204" y="188" text-anchor="start" fill="currentColor" font-size="13">étirer un élastique,</text><text x="204" y="205" text-anchor="start" fill="currentColor" font-size="13">écraser l&#x27;argile</text><path d="M20 248H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="224" width="150" height="48" rx="8" fill="#7d3c98"/><text x="115" y="253" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Équilibrer</text><rect x="196" y="224" width="216" height="48" rx="8" fill="#7d3c98" fill-opacity=".14" stroke="#7d3c98"/><text x="204" y="244" text-anchor="start" fill="currentColor" font-size="13">tenir un seau, poser un</text><text x="204" y="261" text-anchor="start" fill="currentColor" font-size="13">livre</text></svg>
+<p class="cap">Que peut faire une force ?</p></div>
+</section>
+<section class="box"><h2>2. Classer et représenter</h2>
+<div class="fig"><svg viewBox="0 0 420 220" role="img" aria-label="Forces sur une caisse tirée par une corde" font-family="system-ui,sans-serif" font-size="15"><path d="M20 160H400" stroke="currentColor" stroke-width="2.4"/><rect x="130" y="100" width="100" height="60" fill="#8d6e63" fill-opacity=".45" stroke="#8d6e63" stroke-width="2"/><g stroke-width="3.4" fill="none"><path d="M180 130V205" stroke="#1b5fc4"/><path d="M180 160V62" stroke="#1e8449"/><path d="M230 120L330 72" stroke="#c0392b"/><path d="M130 160H78" stroke="#d68910"/></g><path d="M173 197L180 211L187 197Z" fill="#1b5fc4"/><path d="M173 68L180 54L187 68Z" fill="#1e8449"/><path d="M324 67L342 66L331 80Z" fill="#c0392b"/><path d="M84 153L70 160L84 167Z" fill="#d68910"/><g font-weight="700"><text x="192" y="204" fill="#1b5fc4">P (poids)</text><text x="112" y="58" fill="#1e8449">R (sol)</text><text x="300" y="60" fill="#c0392b">T (corde)</text><text x="30" y="148" fill="#d68910">f</text></g></svg>
+<p class="cap">Une caisse tirée vers la droite : poids P, réaction R du sol, tension T de la corde, frottement f.</p></div>
+<div class="tbl"><table>
+<tr><th>Force</th><th>Point d'application</th><th>Direction</th><th>Sens</th></tr>
+<tr><td>poids</td><td>centre de gravité</td><td>verticale</td><td>vers le bas</td></tr>
+<tr><td>réaction d'un sol horizontal</td><td>contact</td><td>verticale (sans frottement)</td><td>vers le haut</td></tr>
+<tr><td>tension d'un fil</td><td>point d'attache</td><td>celle du fil</td><td>vers le fil</td></tr>
+<tr><td>frottement</td><td>contact</td><td>celle du mouvement</td><td>contraire au mouvement</td></tr>
+</table></div>
+<p><b>Échelle</b> : si 1 cm représente 20 N, une force de 70 N mesure 3,5 cm.</p>
+</section>
+<section class="box"><h2>3. Mesurer</h2>
+<p>Le dynamomètre contient un <b>ressort</b> : son allongement est proportionnel à la force.</p>
+<div class="fig"><svg viewBox="0 0 382 338" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M59 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M103 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M147 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M235 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M279 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M323 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M367 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 323H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H367" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H367M59 323V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="47" y="294">0</text><text x="99" y="295">1</text><text x="46" y="240">1</text></g><path d="M15 312L367 48" stroke="#1b5fc4" stroke-width="2.6"/><text x="329" y="66" fill="#1b5fc4" font-weight="700">T</text><circle cx="147" cy="213" r="4" fill="#c0392b"/><text x="154" y="206" fill="currentColor" font-weight="700">.</text><circle cx="235" cy="147" r="4" fill="#c0392b"/><text x="242" y="140" fill="currentColor" font-weight="700">M</text><path d="M235 147L235 279" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M235 147L59 147" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="6 4"/></svg>
+<p class="cap">Tension T (en N) en fonction de l'allongement (en cm) : une droite passant par l'origine. Ici 3 N pour 4 cm.</p></div>
+</section>
+<section class="box"><h2>4. Équilibre sous deux forces</h2>
+<p>Un objet soumis à deux forces est en équilibre si elles ont <b>même droite d'action, même intensité, sens contraires</b> : \(\vec F_1+\vec F_2=\vec0\).</p>
+<p>Exemple : une lampe suspendue ; le poids est équilibré par la tension du fil.</p>
+</section>
+<section class="box"><h2>5. L'interaction</h2>
+<p>\(\vec F_{A/B}=-\vec F_{B/A}\) : quand on pousse un mur, il pousse aussi ; la pirogue avance parce que la pagaie pousse l'eau vers l'arrière et que l'eau pousse la pagaie vers l'avant.</p>
+</section>
+<section class="box meth"><h2>Méthode : faire le bilan des forces</h2>
+<ol>
+<li>Choisir l'objet étudié. 2. Citer le <b>poids</b>. 3. Chercher tout ce qui <b>touche</b> l'objet. 4. Chercher les actions à distance. 5. Représenter à l'échelle.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Oublier le poids.</li>
+<li>Confondre <b>direction</b> (verticale) et <b>sens</b> (vers le bas).</li>
+<li>Croire qu'il faut toujours une force pour garder un mouvement : ce sont les frottements qui arrêtent les objets.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Contact ou à distance ? a) un aimant attire un clou ; b) le vent gonfle une voile ; c) la Terre attire une mangue ; d) une corde tire une pirogue.</p>
+<details><summary>Voir le corrigé</summary><p>a) à distance ; b) contact, répartie ; c) à distance ; d) contact, localisée.</p></details>
+<h3>Exercice 2</h3><p>Quel effet ? a) un gardien arrête le ballon ; b) un potier modèle l'argile ; c) une étagère porte un livre ; d) un archer tend son arc.</p>
+<details><summary>Voir le corrigé</summary><p>Modifier (arrêter) ; déformer ; équilibrer ; déformer.</p></details>
+<h3>Exercice 3</h3><p>Donner les caractéristiques de la force exercée par un fil vertical sur un seau de 60 N immobile. La représenter (1 cm pour 20 N).</p>
+<details><summary>Voir le corrigé</summary><p>Point d'attache ; verticale ; vers le <b>haut</b> ; <b>60 N</b> : flèche de <b>3 cm</b>.</p></details>
+<h3>Exercice 4</h3><p>Un ressort s'allonge de 2 cm sous 5 N. Quel allongement sous 12,5 N ? Quelle force pour 7 cm ?</p>
+<details><summary>Voir le corrigé</summary><p>Proportionnalité, 2,5 N/cm : <b>5 cm</b> ; <b>17,5 N</b>.</p></details>
+<h3>Exercice 5</h3><p>Faire le bilan des forces sur un livre posé sur une table, puis sur une mangue qui tombe (sans air).</p>
+<details><summary>Voir le corrigé</summary><p>Livre : poids et réaction, opposés.</p><p>Mangue : seulement son <b>poids</b>.</p></details>
+<h3>Exercice 6</h3><p>Deux équipes tirent une corde immobile avec 1 200 N chacune. Résultat ? Que se passe-t-il si l'une passe à 1 350 N ?</p>
+<details><summary>Voir le corrigé</summary><p>Forces opposées : équilibre.</p><p>La corde part du côté de la plus forte (excès de <b>150 N</b>).</p></details>
+</section>
+<div><a class="back" href="mouvement-vitesse.html">← Physique · Mouvements – Vitesse</a> <a class="back" href="poids-masse.html">Physique · Poids, masse d’un corps, relation poids-masse →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres du programme de sciences physiques de la classe de Seconde L. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

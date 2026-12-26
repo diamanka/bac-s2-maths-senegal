@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · L’électricité dans notre environnement – Fiche leçon Seconde L · Physique-chimie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚡</div><h1>Physique · L’électricité dans notre environnement</h1><p>Fiche leçon · Seconde L · Physique-chimie · Chapitre 1 · 7 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../lycee/seconde/l/physique/#fiches">← Physique-chimie, Seconde L</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>L'électricité est partout : éclairage, téléphone, moteurs, mais aussi dans la nature (<b>foudre</b>, système nerveux).</li>
+<li>Un corps peut s'électriser par <b>frottement</b>, <b>contact</b> ou <b>influence</b>. Il existe deux sortes de charges : <b>positive</b> et <b>négative</b> ; de même signe, elles se <b>repoussent</b>, de signes contraires, elles s'<b>attirent</b>.</li>
+<li>La matière contient des <b>électrons</b> (charge négative) ; électriser, c'est <b>déplacer</b> des électrons.</li>
+<li><b>Conducteur</b> : laisse passer les charges (métaux, corps humain, eau salée). <b>Isolant</b> : les retient (plastique, verre, bois sec).</li>
+<li>L'électricité peut <b>tuer</b> : des règles de sécurité sont indispensables.</li>
+</ul>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Charge électrique</b> \(q\), en <b>coulombs</b> (C). Charge élémentaire : \(e=1{,}6\times10^{-19}\) C.</li>
+<li><b>Électron libre</b> : électron qui se déplace dans un métal. <b>Éclair</b> : décharge ; <b>tonnerre</b> : bruit de la décharge.</li>
+<li><b>Paratonnerre</b>, <b>prise de terre</b>, <b>disjoncteur</b>, <b>fusible</b> : protections. <b>Électrisation</b> : passage du courant dans le corps ; <b>électrocution</b> : électrisation mortelle.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Les phénomènes d'électrisation</h2>
+<div class="fig"><svg viewBox="0 0 420 226" role="img" aria-label="Trois façons d&#x27;électriser" font-family="system-ui,sans-serif"><path d="M100 40V48H20V192" stroke="currentColor" stroke-width="2" fill="none"/><rect x="60" y="6" width="300" height="34" rx="10" fill="#1d2540"/><text x="210" y="28" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Trois façons d&#x27;électriser</text><path d="M20 80H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="56" width="150" height="48" rx="8" fill="#1b5fc4"/><text x="115" y="85" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Frottement</text><rect x="196" y="56" width="216" height="48" rx="8" fill="#1b5fc4" fill-opacity=".14" stroke="#1b5fc4"/><text x="204" y="76" text-anchor="start" fill="currentColor" font-size="13">règle frottée sur un tissu</text><text x="204" y="93" text-anchor="start" fill="currentColor" font-size="13">: elle attire des papiers</text><path d="M20 136H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="112" width="150" height="48" rx="8" fill="#1e8449"/><text x="115" y="141" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Contact</text><rect x="196" y="112" width="216" height="48" rx="8" fill="#1e8449" fill-opacity=".14" stroke="#1e8449"/><text x="204" y="132" text-anchor="start" fill="currentColor" font-size="13">un corps chargé en touche</text><text x="204" y="149" text-anchor="start" fill="currentColor" font-size="13">un autre</text><path d="M20 192H40" stroke="currentColor" stroke-width="2"/><rect x="40" y="168" width="150" height="48" rx="8" fill="#b9770e"/><text x="115" y="197" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Influence</text><rect x="196" y="168" width="216" height="48" rx="8" fill="#b9770e" fill-opacity=".14" stroke="#b9770e"/><text x="204" y="188" text-anchor="start" fill="currentColor" font-size="13">un corps chargé approché</text><text x="204" y="205" text-anchor="start" fill="currentColor" font-size="13">déplace les charges</text></svg>
+<p class="cap">Trois façons d'électriser</p></div>
+<div class="fig"><svg viewBox="0 0 420 190" role="img" aria-label="Répulsion et attraction de pendules chargés" font-family="system-ui,sans-serif" font-size="14"><path d="M20 20H190M230 20H400" stroke="currentColor" stroke-width="3"/><path d="M105 20L55 120M105 20L155 120M285 20L300 120M345 20L330 120" stroke="currentColor" stroke-width="1.6"/><g fill="#c0392b"><circle cx="53" cy="128" r="16"/><circle cx="157" cy="128" r="16"/><circle cx="296" cy="128" r="16"/></g><circle cx="334" cy="128" r="16" fill="#1b5fc4"/><g fill="#fff" font-size="20" font-weight="700" text-anchor="middle"><text x="53" y="135">+</text><text x="157" y="135">+</text><text x="296" y="135">+</text><text x="334" y="134">−</text></g><g fill="currentColor" text-anchor="middle" font-weight="700"><text x="105" y="176">même signe : répulsion</text><text x="315" y="176">signes contraires : attraction</text></g></svg>
+<p class="cap">Deux boules de même signe s'écartent ; deux boules de signes contraires se rapprochent.</p></div>
+<p>Le corps qui <b>perd</b> des électrons devient <b>positif</b>, celui qui en <b>gagne</b> devient <b>négatif</b>.</p>
+</section>
+<section class="box"><h2>2. La foudre</h2>
+<p>Dans un nuage d'orage, les cristaux de glace et les gouttes se frottent : le bas du nuage devient négatif, le sol positif par influence. Quand l'écart est trop grand, une <b>décharge</b> jaillit : l'éclair.</p>
+<p><b>Distance de l'orage</b> : le son parcourt environ 340 m par seconde ; compter les secondes entre l'éclair et le tonnerre et diviser par <b>3</b> donne la distance en kilomètres.</p>
+<p><b>Pendant l'orage</b> : ne pas s'abriter sous un arbre isolé, sortir de l'eau, s'éloigner des objets métalliques, débrancher les appareils.</p>
+</section>
+<section class="box"><h2>3. Les sources d'électricité</h2>
+<div class="tbl"><table>
+<tr><th>Source</th><th>Principe</th><th>Au Sénégal</th></tr>
+<tr><td>pile, batterie</td><td>réaction chimique</td><td>radios, voitures</td></tr>
+<tr><td>centrale thermique</td><td>combustible → vapeur ou moteur → alternateur</td><td>Cap des Biches, Bargny</td></tr>
+<tr><td>barrage</td><td>chute d'eau → turbine → alternateur</td><td>Manantali, Félou, Gouina (OMVS)</td></tr>
+<tr><td>panneau solaire</td><td>lumière → électricité</td><td>Bokhol, Malicounda, Kahone</td></tr>
+<tr><td>éolienne</td><td>vent → alternateur</td><td><b>Taïba Ndiaye</b></td></tr>
+</table></div>
+</section>
+<section class="box"><h2>4. Le courant et le corps humain</h2>
+<div class="tbl"><table>
+<tr><th>Intensité</th><th>Effet approximatif</th></tr>
+<tr><td>0,5 à 1 mA</td><td>picotement</td></tr>
+<tr><td>10 mA</td><td>contraction des muscles, on ne peut plus lâcher</td></tr>
+<tr><td>30 mA</td><td>paralysie respiratoire possible</td></tr>
+<tr><td>75 mA et plus</td><td>fibrillation du cœur</td></tr>
+</table></div>
+<p>Le corps <b>mouillé</b> conduit mieux : le danger augmente.</p>
+<p><b>En cas d'accident</b> : ne pas toucher la victime, <b>couper le courant</b> au disjoncteur, puis appeler les secours : <b>15</b> (SAMU), <b>18</b> (sapeurs-pompiers).</p>
+</section>
+<section class="box meth"><h2>Méthode : expliquer une expérience</h2>
+<p>Dire ce qu'on <b>fait</b>, ce qu'on <b>observe</b>, ce qu'on <b>conclut</b>. Exemple : une règle frottée attire du papier → elle s'est chargée → il y a eu transfert d'électrons.</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Dire que l'on « crée » des charges : elles sont seulement <b>déplacées</b>.</li>
+<li>Toucher une prise avec les mains mouillées.</li>
+<li>Croire que l'eau du robinet est isolante.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Compléter : deux corps chargés de même signe se … ; un corps qui a gagné des électrons est chargé … ; le cuivre est un … ; le caoutchouc est un ….</p>
+<details><summary>Voir le corrigé</summary><p>Repoussent ; négativement ; conducteur ; isolant.</p></details>
+<h3>Exercice 2</h3><p>Classer : fer, verre, eau salée, plastique, graphite, bois sec, corps humain, air sec.</p>
+<details><summary>Voir le corrigé</summary><p>Conducteurs : fer, eau salée, graphite, corps humain.</p><p>Isolants : verre, plastique, bois sec, air sec.</p></details>
+<h3>Exercice 3</h3><p>Une règle porte \(q=-3{,}2\times10^{-9}\) C. A-t-elle gagné ou perdu des électrons ? Combien ?</p>
+<details><summary>Voir le corrigé</summary><p>Charge négative : elle en a <b>gagné</b>.</p><p>\(\dfrac{3{,}2\times10^{-9}}{1{,}6\times10^{-19}}=\mathbf{2\times10^{10}}\) électrons.</p></details>
+<h3>Exercice 4</h3><p>On voit un éclair, puis on entend le tonnerre 6 s après. À quelle distance est l'orage ?</p>
+<details><summary>Voir le corrigé</summary><p>\(340\times6=2\,040\) m : environ <b>2 km</b>.</p></details>
+<h3>Exercice 5</h3><p>A attire B, B repousse C, C est chargé positivement. Signes de B et de A (chargé) ?</p>
+<details><summary>Voir le corrigé</summary><p>B <b>positif</b> ; A <b>négatif</b>.</p></details>
+<h3>Exercice 6</h3><p>Pourquoi un camion-citerne d'essence est-il relié à la terre avant le remplissage ?</p>
+<details><summary>Voir le corrigé</summary><p>Le frottement du liquide et de l'air le charge ; une <b>étincelle</b> pourrait enflammer les vapeurs ; le fil évacue les charges.</p></details>
+<h3>Exercice 7</h3><p>Citer quatre règles de sécurité électrique à la maison.</p>
+<details><summary>Voir le corrigé</summary><p>Couper le courant avant de réparer ; ne pas surcharger une prise ; pas d'appareil près de l'eau ; remplacer les fils abîmés ; prise de terre et disjoncteur différentiel.</p></details>
+</section>
+<div><a class="back" href="circuit-electrique.html">Physique · Le circuit électrique →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres du programme de sciences physiques de la classe de Seconde L. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>
