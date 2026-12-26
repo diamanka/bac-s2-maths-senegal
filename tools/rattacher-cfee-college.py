@@ -7,6 +7,7 @@ Le catalogue de concours/cfee est la seule source ; le nouvel index public
 est reconstruit à chaque déploiement, et l'ancien index public redirige.
 """
 import json
+from hashlib import sha256
 import re
 from html import unescape
 from pathlib import Path
@@ -118,8 +119,25 @@ def main(root=ROOT):
         f.write_text(fn(f.read_text(encoding="utf-8")), encoding="utf-8")
     parcours = root / "accueil-parcours.json"
     d = relocate_parcours(json.loads(parcours.read_text(encoding="utf-8")), catalog)
-    parcours.write_text(json.dumps(d, ensure_ascii=False, separators=(",",":")) + "\n", encoding="utf-8")
-    print(f"CFEE placé dans Collège : {count} sujets, adresses des documents inchangées")
+    payload = json.dumps(d, ensure_ascii=False, separators=(",",":")) + "\n"
+    parcours.write_text(payload, encoding="utf-8")
+    # L'accueil peut sinon relire un ancien JSON via le cache HTTP/service worker.
+    # Versionner le JSON ET le script qui l'appelle à partir de leur contenu réel.
+    rev = sha256(payload.encode("utf-8")).hexdigest()[:12]
+    js = root / "accueil-prototype.js"
+    script, matches = re.subn(r'fetch\("accueil-parcours\.json(?:\?v=[0-9a-f]+)?"\)',
+                              'fetch("accueil-parcours.json?v=' + rev + '")',
+                              js.read_text(encoding="utf-8"), count=1)
+    assert matches == 1, "Accès au parcours d'accueil introuvable"
+    js.write_text(script, encoding="utf-8")
+    script_rev = sha256(script.encode("utf-8")).hexdigest()[:12]
+    index = root / "index.html"
+    accueil, matches = re.subn(r'src="accueil-prototype\.js(?:\?v=[0-9a-f]+)?"',
+                               'src="accueil-prototype.js?v=' + script_rev + '"',
+                               index.read_text(encoding="utf-8"), count=1)
+    assert matches == 1, "Script d'accueil introuvable"
+    index.write_text(accueil, encoding="utf-8")
+    print(f"CFEE placé dans Collège : {count} sujets, adresses des documents inchangées ; parcours {rev}")
 
 if __name__ == "__main__":
     main()
