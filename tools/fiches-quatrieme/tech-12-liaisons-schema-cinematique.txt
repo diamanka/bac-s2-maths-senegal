@@ -1,0 +1,38 @@
+# Liaisons mécaniques et schémas cinématiques | 🔧
+= À retenir
+- Une **liaison** limite les mouvements relatifs.
+- Pivot : 1 rotation ; glissière : 1 translation ; rotule : 3 rotations.
+- Le schéma minimal regroupe les pièces solidaires.
+= 1. Modèles de liaisons
+Une **liaison** modélise les mouvements autorisés entre deux solides. Elle est étudiée sans tenir compte, dans un premier modèle, des jeux et déformations.
+|Liaison idéale|Libertés|Exemple usuel|
+|Encastrement|0|Deux pièces définitivement solidaires|
+|Pivot|1 rotation|Porte et bâti|
+|Glissière|1 translation|Tiroir guidé|
+|Pivot glissant|1 rotation et 1 translation sur même axe|Tige cylindrique libre dans guide|
+|Rotule|3 rotations|Articulation sphérique|
+= 2. Visualisation
+svg:<svg viewBox="0 0 360 264" role="img" aria-label="Modèles de pivot glissière et pivot glissant" font-family="system-ui,sans-serif"><g fill="#dcefff" stroke="#2364a4" stroke-width="2"><rect x="12" y="27" width="124" height="42" rx="8"/><rect x="12" y="106" width="124" height="42" rx="8"/><rect x="12" y="185" width="124" height="42" rx="8"/></g><g stroke="#245b93" stroke-width="6"><line x1="30" y1="48" x2="118" y2="48"/><line x1="30" y1="127" x2="118" y2="127"/><line x1="30" y1="206" x2="118" y2="206"/></g><g fill="none" stroke="#b55616" stroke-width="2.5"><path d="M58 31 Q88 11 92 44 Q88 74 61 62 l9 -8 M61 62 l12 3"/><path d="M30 118 H118 l-10 -6 M118 118 l-10 6 M30 118 l10 -6 M30 118 l10 6"/><path d="M54 186 Q88 168 90 200 Q84 230 54 219 l9 -7 M54 219 l12 3 M30 197 H118 l-10 -6 M118 197 l-10 6"/></g><g font-size="17" font-weight="bold" fill="#17324a"><text x="157" y="44">Pivot</text><text x="157" y="123">Glissière</text><text x="157" y="202">Pivot glissant</text></g><g font-size="15" fill="#425367"><text x="157" y="63">1 rotation</text><text x="157" y="142">1 translation</text><text x="157" y="221">Rotation + translation</text></g></svg>
+cap:Représentation explicative des mouvements, non symboles normalisés.
+= 3. Classes d’équivalence
+Dans un mécanisme, les pièces qui restent fixes les unes par rapport aux autres lors du fonctionnement appartiennent à une même classe d’équivalence cinématique. On représente une classe par un solide. Un schéma cinématique minimal garde les solides utiles et les liaisons, avec une indication d’axe quand nécessaire.
+= 4. Exemple simple
+Une porte, ses vis et les parties de charnières solidaires forment un groupe A ; le bâti et les parties de charnières fixées au bâti forment B. A et B sont liés par un pivot, dans le modèle idéal.
+chaine: Graphe de liaisons | Solide B : bâti | Pivot : axe vertical | Solide A : porte
+=meth Méthode
+Identifier les deux classes, noter les mouvements autorisés puis nommer la liaison.
+=piege Piège à éviter
+Une liaison idéale modélise des mouvements, pas une forme de pièce.
+=exo Exercices et corrigés
+E [Reconnaissance] Quel modèle lie deux pièces qui ne bougent jamais l’une par rapport à l’autre ?
+C Encastrement.
+E [Reconnaissance] Quel modèle admet trois rotations indépendantes ?
+C Rotule.
+E [Application] Une tige peut coulisser et tourner librement dans un guide de même axe. Quelle liaison ?
+C Pivot glissant.
+E [Raisonnement] Une glissière idéale autorise-t-elle une rotation libre ?
+C Non, elle n’autorise qu’une translation de direction fixée.
+E [Classement] Une poignée vissée sur une porte, sans mouvement relatif : même classe ou autre ?
+C Même classe d’équivalence que la porte.
+E [Schématisation] Décris le schéma minimal d’un tiroir et de son meuble.
+C Deux solides, meuble et tiroir, reliés par une glissière d’axe horizontal selon les rails.

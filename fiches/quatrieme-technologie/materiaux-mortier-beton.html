@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matériaux : mortier, béton et béton armé – Fiche leçon Quatrième · Technologie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🧱</div><h1>Matériaux : mortier, béton et béton armé</h1><p>Fiche leçon · Quatrième · Technologie · Chapitre 10 · 6 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/quatrieme/technologie/#fiches">← Technologie, Quatrième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Mortier : liant et sable ; béton : liant et granulats.</li>
+<li>Le <b>béton armé</b> associe béton et armatures d’acier.</li>
+<li>Aucun dosage ni dimensionnement réel ne s’improvise.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Nature et propriétés</h2>
+<p>Un matériau est choisi selon ses propriétés : résistance, masse, durabilité, conductivité thermique, disponibilité et coût. Le bois, les métaux, le verre, la terre et les composites répondent à des fonctions différentes.</p>
+</section>
+<section class="box"><h2>2. Différencier les mélanges</h2>
+<p>Le ciment est un liant hydraulique. Le <b>mortier</b> associe un liant, du sable et de l’eau ; le <b>béton</b> comprend habituellement ciment, eau, sable et granulats plus gros. Le <b>béton armé</b> associe béton et armatures d’acier selon un calcul de structure réalisé par un professionnel.</p>
+<div class="fig"><svg viewBox="0 0 360 236" role="img" aria-label="Composition schématique mortier béton béton armé" font-family="system-ui,sans-serif"><g fill="#cfc6b4" stroke="#575149" stroke-width="2"><rect x="13" y="16" width="92" height="104"/><rect x="134" y="16" width="92" height="104"/><rect x="255" y="16" width="92" height="104"/></g><g fill="#796b57"><circle cx="30" cy="37" r="3"/><circle cx="58" cy="55" r="3"/><circle cx="77" cy="28" r="3"/><circle cx="50" cy="95" r="3"/><circle cx="87" cy="84" r="3"/><circle cx="25" cy="72" r="3"/><circle cx="150" cy="37" r="7"/><circle cx="188" cy="50" r="10"/><circle cx="163" cy="97" r="8"/><circle cx="214" cy="86" r="7"/><circle cx="269" cy="38" r="8"/><circle cx="311" cy="54" r="10"/><circle cx="337" cy="97" r="7"/></g><g stroke="#284f78" stroke-width="6"><path d="M262 23 V113 M340 23 V113"/><path d="M260 47 H342 M260 89 H342"/></g><g font-size="16" fill="#20334a" font-weight="bold" text-anchor="middle"><text x="59" y="145">Mortier</text><text x="180" y="145">Béton</text><text x="301" y="145">Béton</text><text x="301" y="163">armé</text></g><g font-size="14" fill="#364152" text-anchor="middle"><text x="59" y="185">Sable fin</text><text x="180" y="185">Granulats</text><text x="301" y="185">Acier inclus</text></g><text x="180" y="220" fill="#425367" font-size="14" text-anchor="middle">Schéma de constitution, pas dosage de chantier.</text></svg>
+</div>
+</section>
+<section class="box"><h2>3. Comportement mécanique</h2>
+<p>Dans le modèle scolaire, le béton résiste bien à la compression mais moins bien à la traction ; l’acier des armatures peut reprendre les efforts de traction. La qualité dépend de nombreux paramètres, dont la formulation, la mise en œuvre, le temps de durcissement et l’environnement. Ce cours ne donne aucun dosage ni dimensionnement de construction.</p>
+</section>
+<section class="box"><h2>4. Protection et entretien</h2>
+<p>Les matériaux sont affectés par l’eau, la corrosion ou l’usure. On observe à distance les désordres ; une fissure préoccupante ou un ouvrage endommagé doit être signalé à un responsable et examiné par un professionnel.</p>
+</section>
+<section class="box meth"><h2>Méthode</h2>
+<p>Repérer le matériau, sa composition et sa fonction ; ne pas déduire une formulation réelle des exemples scolaires.</p>
+</section>
+<section class="box piege"><h2>Piège à éviter</h2>
+<p>Ne pas confondre ciment, mortier et béton ; aucun dosage réel n’est recommandé.</p>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices et corrigés</h2>
+<h3>Exercice 1 · Définition</h3><p>Le ciment et le béton sont-ils synonymes ?</p>
+<details><summary>Voir le corrigé</summary><p>Non, le ciment est un liant ; le béton est un composite contenant notamment ce liant.</p></details>
+<h3>Exercice 2 · Comparaison</h3><p>Quel constituant distingue généralement le béton du mortier ?</p>
+<details><summary>Voir le corrigé</summary><p>Des granulats plus grossiers.</p></details>
+<h3>Exercice 3 · Justification</h3><p>Pourquoi associer l’acier au béton dans un ouvrage conçu par un professionnel ?</p>
+<details><summary>Voir le corrigé</summary><p>Le béton et l’acier peuvent reprendre des efforts complémentaires, notamment compression et traction.</p></details>
+<h3>Exercice 4 · Classement</h3><p>Indique deux critères de choix d’un matériau de fenêtre.</p>
+<details><summary>Voir le corrigé</summary><p>Transparence, résistance, isolation, masse ou prix.</p></details>
+<h3>Exercice 5 · Vrai/faux</h3><p>Le béton qui a durci à l’extérieur est nécessairement prêt à supporter toutes les charges.</p>
+<details><summary>Voir le corrigé</summary><p>Faux, la résistance dépend du temps et des conditions ; elle doit être vérifiée par des professionnels.</p></details>
+<h3>Exercice 6 · Situation</h3><p>Une fissure apparaît dans un mur de l’école. Que fait l’élève ?</p>
+<details><summary>Voir le corrigé</summary><p>Il signale l’observation à l’adulte responsable, sans toucher ni tenter de réparer.</p></details>
+</section>
+<div><a class="back" href="habitat-ouvrages-construction.html">← L’habitat, les ouvrages et les étapes de construction</a> <a class="back" href="mouvements-degres-liberte.html">Mouvements et degrés de liberté →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Progression harmonisée d’Éducation technologique, MEN/DEMSG Sénégal, 2025–2026 (copie consultable, classe de Quatrième) ; PAPSE. Les mécanismes de transmission et le projet restent des compléments de consolidation, avec exercices originaux. Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

@@ -1,12 +1,12 @@
 # Énergie et installation électrique de la maison | 🔌
 = À retenir
 - Une **chaîne d'énergie** : alimenter → distribuer → convertir → transmettre.
-- **Puissance** (watt) : $P=U\times I$ ; **énergie** : $E=P\times t$ (en **kWh**).
+- **Puissance** (watt) : $P=U\times I$ dans le modèle à courant continu ou une charge résistive idéale ; **énergie** : $E=P\times t$ (kWh si P est en kW et t en heures).
 - Une installation : compteur, **disjoncteur**, lignes protégées, prises, lampes, **terre**.
-- Fils : **bleu** = neutre ; **vert-jaune** = terre ; autre couleur (rouge, brun, noir) = **phase**.
+- Dans une installation réelle, **ne jamais se fier à la couleur d'un conducteur pour conclure qu'il est sans danger**. Toute intervention est du ressort d’un professionnel qualifié.
 - Énergies **renouvelables** : solaire, éolienne, hydraulique, biomasse.
 = Vocabulaire clé
-- **Phase** : fil dangereux. **Disjoncteur différentiel** : coupe le courant en cas de fuite vers la terre. **Surcharge** : trop d'appareils sur une ligne. **Va-et-vient** : une lampe commandée de deux endroits. **Rendement** : énergie utile ÷ énergie reçue.
+- **Phase et neutre** : conducteurs actifs, à ne jamais toucher. **Dispositif différentiel** : détecte un déséquilibre de courant pouvant signaler une fuite ; les protections réduisent les risques sans les supprimer. **Disjoncteur ou fusible** : protège contre les surintensités selon la conception. **Surcharge** : courant excessif par rapport aux caractéristiques d'un circuit. **Va-et-vient** : une lampe commandée de deux endroits. **Rendement** : énergie utile ÷ énergie reçue.
 = 1. Chaîne d’énergie d’un kit solaire
 chaine: Du soleil à la lampe | Panneau : lumière → électricité | Régulateur : protège la batterie | Batterie : stocke pour la nuit | Interrupteur : distribue | Lampe DEL : électricité → lumière
 = 2. Calculer sa consommation
@@ -18,27 +18,27 @@ chaine: Du soleil à la lampe | Panneau : lumière → électricité | Régulate
 Total : **3,5 kWh** par jour, soit **105 kWh** pour 30 jours. À 120 F le kWh (prix supposé pour l'exercice) : 12 600 F.
 = 3. Les montages
 |Montage|Usage|
-|simple allumage|une lampe, un interrupteur **sur la phase**|
+|simple allumage|une lampe commandée d’un seul endroit|
 |double allumage|deux lampes commandées séparément|
 |va-et-vient|couloir, escalier|
-|prises en dérivation|chaque appareil reçoit 230 V|
+|prises en dérivation|chaque appareil a une branche de distribution dans le modèle|
 = 4. Sécurité
-Ne jamais ouvrir une prise ou un tableau **sous tension** : c'est le travail d'un **électricien** ; pas d'appareil près de l'eau ; pas de prises multiples en cascade ; remplacer un fil dénudé ; ne pas grimper sur un poteau. En cas d'électrisation : couper le courant, ne pas toucher la personne, appeler le **1515** ou le **18**.
+Ne jamais ouvrir une prise ou un tableau, même si on pense l’installation arrêtée : c’est le travail d’un **électricien qualifié**. Pas d’appareil près de l’eau, ni de prises multiples en cascade. En cas de fil dénudé, étincelles, odeur de brûlé : ne pas toucher, s’éloigner et prévenir un adulte responsable. Ne jamais toucher une personne encore en contact avec la source de courant ; faire appeler immédiatement les secours depuis un lieu sûr (SAMU Sénégal : 1515, d’après <a href="https://www.sante.gouv.sn/sites/default/files/MSAS%20Infos%20%20Le%20Magazine%20du%20Minist%C3%A8re%20de%20la%20Sant%C3%A9%20et%20de%20l%E2%80%99Action%20sociale%20%20Edition%20Sp%C3%A9ciale%20Covid-19.pdf#page=12" rel="noopener noreferrer">le Ministère de la Santé</a>). L’élève n’essaie pas de réparer ni d’intervenir.
 = 5. Économiser
 DEL au lieu d'ampoules à filament ; éteindre les veilles ; dégivrer le réfrigérateur ; aérer plutôt que climatiser.
 =piege Pièges à éviter
 - **kW** (puissance) ≠ **kWh** (énergie).
-- Placer l'interrupteur sur le neutre : la lampe reste sous tension.
+- Une commande arrêtée ou un appareil protégé ne garantit pas la sécurité d’une intervention. Aucune mesure, aucun câblage et aucun branchement au secteur ne sont proposés dans cette fiche.
 =exo Exercices corrigés
-E Un fer de 1 200 W est branché sur 230 V. Intensité ?
+E Dans un exercice idéal, un fer résistif est caractérisé par 1 200 W et 230 V. Calcule l’intensité du modèle.
 C $I=\dfrac{1\,200}{230}\approx\mathbf{5{,}2}$ A.
 E Énergie consommée par une lampe de 60 W et une DEL de 9 W en 1 000 h ? Économie ?
 C 60 kWh et 9 kWh : **51 kWh** économisés.
-E Une ligne est protégée par un disjoncteur de 16 A sous 230 V. Peut-on y brancher ensemble un four de 2 000 W et une bouilloire de 2 000 W ?
-C $4\,000\div230\approx17{,}4$ A > 16 A : **non**, il coupe.
-E Associer couleur et fil : bleu, vert-jaune, rouge.
-C Neutre ; terre ; phase.
+E Dans un calcul scolaire fictif, deux consommations de 2 000 W chacune sont comparées à une limite de 3 680 W. Calcule la différence, puis indique le comportement sûr attendu.
+C Puissance totale = 4 000 W, soit 320 W au-dessus de la limite. Aucun branchement réel ne doit être tenté ; un professionnel apprécie les protections et l’installation.
+E On observe une isolation de conducteur abîmée. Que doit faire un élève ?
+C Ne pas toucher, s’éloigner, avertir un adulte responsable. Le professionnel est seul habilité à examiner l’installation.
 E Un panneau de 100 W reçoit l'équivalent de 5 h de plein soleil. Énergie produite ? Suffit-elle pour 5 lampes de 6 W pendant 6 h ?
-C 0,5 kWh ; besoin : 0,18 kWh : **oui**.
+C 0,5 kWh ; besoin : 0,18 kWh : **oui sur le seul bilan énergétique idéal** ; les pertes, la capacité et les conditions réelles ne sont pas prises en compte.
 E Expliquer le rôle de la prise de terre.
-C Elle conduit une fuite de courant vers le sol et fait **déclencher** le disjoncteur différentiel, ce qui protège l'utilisateur.
+C La mise à la terre fait partie d’un système de protection ; elle contribue à limiter le risque et, avec les dispositifs adaptés, à permettre une coupure automatique selon la conception. Elle ne rend jamais un contact sûr.

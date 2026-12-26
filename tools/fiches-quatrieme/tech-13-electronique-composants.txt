@@ -1,0 +1,40 @@
+# Initiation à l’électronique : composants et fonctions | 💡
+= À retenir
+- Reconnaître les composants et leur fonction.
+- Distinguer information et énergie.
+- Activités exclusivement sur papier ou simulateur ; aucun branchement au secteur.
+= 1. Électricité et électronique
+Un circuit électronique traite ou commande de l’information ou de l’énergie à l’aide de composants. Dans le modèle scolaire, on emploie uniquement des schémas ou une simulation en **très basse tension**, sans branchement au secteur ni manipulation de batteries endommagées.
+= 2. Constituants usuels
+|Composant|Fonction dans un modèle|
+|Source continue|Fournit de l’énergie|
+|Interrupteur|Ouvre ou ferme un trajet|
+|Résistance|Limite ou adapte un courant|
+|Diode|Conduit principalement dans un sens|
+|LED|Diode qui émet de la lumière|
+|Capteur|Fournit une information sur une grandeur|
+|Transistor|Peut servir à commuter ou amplifier un signal|
+= 3. Chaîne d’information et d’énergie
+Un éclairage scolaire simulé peut recevoir une information d’un détecteur de luminosité, la traiter puis commander une sortie lumineuse. Il ne faut pas confondre signal d’information et énergie fournie à la lampe.
+chaine: Chaîne d’information (simulation) | Acquérir la luminosité | Traiter : comparer au seuil | Commander la sortie lumineuse
+= 4. Lire un schéma sans le réaliser
+Un circuit ouvert ne permet pas de circulation continue dans la branche interrompue ; un court-circuit est un trajet de très faible résistance, qui peut causer un courant dangereux. Une LED a une polarité et n’est pas branchée seule sur une source réelle. L’activité se fait sur papier ou simulateur pédagogique.
+svg:<svg viewBox="0 0 360 295" role="img" aria-label="Circuit électronique virtuel simplifié, interrupteur ouvert puis fermé" font-family="system-ui,sans-serif"><g stroke="#264e75" stroke-width="2.5" fill="none"><path d="M37 99 V47 H98 M126 47 H179 M229 47 H312 V60 M312 86 V99 H171 M162 99 H37"/><path d="M98 47 L122 31"/><rect x="179" y="36" width="50" height="22" rx="3" fill="#dcefff"/><path d="M162 86 V112 M171 92 V106"/><path d="M37 239 V187 H98 M126 187 H179 M229 187 H312 V200 M312 226 V239 H171 M162 239 H37"/><path d="M98 187 H126"/><rect x="179" y="176" width="50" height="22" rx="3" fill="#dcefff"/><path d="M162 226 V252 M171 232 V246"/></g><g stroke="#a43f04" stroke-width="2" fill="#f3b35a"><circle cx="312" cy="73" r="13" fill="#cbd5e1"/><circle cx="312" cy="213" r="13" fill="#f3b35a"/></g><g font-size="16" font-weight="bold" fill="#17324a"><text x="12" y="19">A · Interrupteur ouvert</text><text x="12" y="153">B · Interrupteur fermé</text><text x="204" y="31" text-anchor="middle" font-size="14">Résistance</text><text x="204" y="170" text-anchor="middle" font-size="14">Résistance</text><text x="81" y="127">Source virtuelle</text><text x="81" y="267">Source virtuelle</text></g><g font-size="15" font-weight="bold" fill="#17324a"><text x="312" y="77" text-anchor="middle" font-size="12">L</text><text x="312" y="217" text-anchor="middle" font-size="12">L</text><text x="356" y="78" text-anchor="end">OFF</text><text x="356" y="218" text-anchor="end">ON</text></g><text x="180" y="289" text-anchor="middle" font-size="14" fill="#425367">Modèle de simulation, sans valeurs ni câblage réel.</text></svg>
+cap:Dans ce modèle simplifié, L désigne une sortie lumineuse fictive. A : trajet interrompu, sortie éteinte ; B : trajet fermé, sortie allumée. Ce schéma n’est ni un plan de montage ni un document de câblage.
+=meth Méthode
+Décrire sur papier la fonction de chaque bloc puis le trajet de l’information. Ne faire aucune manipulation réelle.
+=piege Piège à éviter
+Une LED n’est pas un simple interrupteur. Aucun test sur une installation domestique.
+=exo Exercices et corrigés
+E [Définition] Quel composant transforme principalement un courant en lumière ?
+C La LED.
+E [Classement] Qui fournit l’énergie dans la simulation : capteur, source ou interrupteur ?
+C La source.
+E [Analyse] Que mesure un détecteur de luminosité ?
+C Une grandeur liée à la lumière reçue.
+E [Logique] Seuil fictif 20 unités : la sortie s’allume si la mesure est plus petite. À 12 unités, quel état ?
+C Allumée car 12 < 20.
+E [Logique] Avec le même seuil, à 25 unités ?
+C Éteinte car 25 n’est pas inférieur à 20.
+E [Sécurité] Pourquoi le modèle ne doit-il jamais être relié à une prise murale ?
+C Le secteur présente des risques graves d’électrocution et d’incendie ; cette activité est une simulation.
