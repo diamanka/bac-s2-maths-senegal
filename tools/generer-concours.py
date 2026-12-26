@@ -357,8 +357,13 @@ CONCOURS = {
             ("2024", "Langue et communication · français", "langue-communication_2024.pdf", "Fac-similés DEXCO, session 2024 imprimée : contrôle des ressources (2/2) et contrôle de la compétence (1/1). Copie réunie à partir de deux PDF web, rendu des pages identique aux sources."),
             ("2024", "Mathématiques", "mathematiques_2024.html", "Transcription non officielle vérifiée sur les fac-similés DEXCO 2024. <a href=\"sujets/mathematiques-ressources_2024.pdf\">PDF ressources (2/2)</a> · <a href=\"sujets/mathematiques-competence_2024-partiel.pdf\">PDF compétence (1/2, énoncé lisible ; seconde feuille manquante)</a>."),
         ]),
+        ("Session 2023 – sujets et scans vérifiés", [
+            ("2023", "Découverte du monde", "decouverte-du-monde_2023.pdf", "Fac-similé DEXCO, session 2023 imprimée, copie web (Epreuvesetcorriges) vérifiée page par page. PDF source conservé sans modification."),
+            ("2023", "Éducation au développement durable", "developpement-durable_2023.pdf", "Fac-similés DEXCO, session 2023 imprimée : contrôle des ressources (page 1/2) et contrôle de la compétence (page 2/2). Copie réunie à partir de deux PDF web, rendu des pages identique aux sources."),
+            ("2023", "Langue et communication · français", "langue-communication_2023.pdf", "Fac-similés DEXCO, session 2023 imprimée : contrôle des ressources (2/2) et contrôle de la compétence (1/1). Copie réunie à partir de deux PDF web, rendu des pages identique aux sources."),
+            ("2023", "Mathématiques", "mathematiques_2023.html", "Transcription non officielle vérifiée sur les fac-similés DEXCO 2023. <a href=\"sujets/mathematiques-ressources_2023.pdf\">PDF ressources (2/2)</a> · <a href=\"sujets/mathematiques-competence_2023-partiel.pdf\">PDF compétence (1/2, énoncé lisible ; seconde feuille manquante)</a>."),
+        ]),
         ("Sessions récentes (transcriptions)", [
-            ("2023", "Mathématiques", "mathematiques_2023.html", T_CFEE_RECENT),
             ("2022", "Mathématiques", "mathematiques_2022.html", T_CFEE_RECENT),
             ("2022", "Découverte du monde", "decouverte-du-monde_2022.html", T_CFEE_RECENT),
             ("2022", "Éducation au développement durable", "developpement-durable_2022.html", T_CFEE_RECENT),
