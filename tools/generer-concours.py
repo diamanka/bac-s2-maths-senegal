@@ -423,9 +423,10 @@ CONCOURS = {
             ("2015", "Découverte du monde · compétence seulement", "cfee-2015-dm-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Copie AUF partielle. Contrôle de la compétence 1/1 ; contrôle des ressources non retrouvé."),
             ("2015", "Éducation au développement durable · ressources et compétence", "cfee-2015-edd-sujet-auf.pdf", "Fac-similé DEXCO, session 2015 imprimée ; source : programme APPRENDRE (AUF), document vérifié page par page. Contrôle des ressources 2/2 et de la compétence 1/1. Les symptômes d’un enfant ne suffisent pas à diagnostiquer une maladie : en cas de fièvre, consulter rapidement un professionnel de santé. Assemblage de pages originales sans modification des pixels."),
         ]),
-        ("Sessions 2013 et 2014 – copies web retapées", [
+        ("Sessions 2013 et 2014 – copies web et source universitaire", [
             ("2014", "Mathématiques · ressources seulement", "mathematiques_2014.html", T_CFEE_1314 + " Contrôle de la compétence non retrouvé."),
             ("2013", "Mathématiques · ressources et compétence", "mathematiques_2013.html", T_CFEE_1314 + " Contrôle des ressources (40 points) et de la compétence (60 points)."),
+            ("2013", "Langue et communication · français", "langue-communication_2013.html", "Sujet adapté, source universitaire vérifiée : session 2013 imprimée, trois pages CR (pied DEXCO 1/3 à 3/3) et feuille CC (60 points). Le texte d’auteur est résumé au minimum et les questions sont reformulées. Photographies originales consultables dans la thèse de Sakho (2017), annexe I, pp. 233–236 ; non republiées ici."),
         ]),
         ("Calcul", [
             ("2012", "Calcul", "calcul_2012.pdf", T_CFEE),
