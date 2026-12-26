@@ -2,7 +2,7 @@
    Harmonisation avec la page d'accueil (Grok, 25/12/2026).
    - Complète une barre .lvl existante (ajoute Liens utiles et Contact, complète le sous-menu Concours sans rien retirer).
    - Insère la barre en haut des pages qui n'en ont pas (pages chargées avec site-nav.js au déploiement).
-   - Harmonise le pied de page seulement s'il ne contient que la mention standard du site.
+   - Ajoute le pied de page commun (texte et liens) sur toutes les pages.
    - Ne s'exécute pas dans un cadre intégré (lecteur de corrigés) ni sur une redirection. */
 (function(){
 var self=document.currentScript;
@@ -70,14 +70,18 @@ function complete(nav){
  if(!hasLiens)ul.appendChild(el('<li><a class="l" href="'+prefix+'universites/">Liens utiles</a></li>'));
  if(!hasContact)ul.appendChild(el('<li><a class="l" href="'+prefix+'contact/">Contact</a></li>'));
 }
+var PIED="Annales du Sénégal · CFEE, BFEM, bac et concours : sujets, corrigés, fiches et exercices.";
 function footer(){
- var f=document.querySelector("footer");if(!f||f.querySelector(".foot-links"))return;
- var txt=(f.textContent||"").replace(/\s+/g," ").trim();
- if(txt!=="Annales du Sénégal · CFEE, BFEM, bac et concours : sujets, corrigés, fiches et exercices.")return;
- var d=document.createElement("div");d.className="foot-links";
- [["college/","Collège"],["lycee/","Lycée"],["concours/","Concours"],["universites/","Liens utiles"],["recherche/","Recherche"]].forEach(function(x){
-  var a=document.createElement("a");a.href=prefix+x[0];a.textContent=x[1];d.appendChild(a)});
+ /* Pied commun sur toutes les pages (demande d'Ousmane, 26/12/2026) : ajouté sous les mentions propres à la page, jamais à leur place. */
+ var tous=document.querySelectorAll("footer"),f=tous[tous.length-1],texte=f?(f.textContent||"").replace(/\s+/g," "):"";
+ if(f&&f.querySelector(".foot-links"))return;
+ var commun=f&&texte.indexOf("Annales du Sénégal ·")!==-1;
+ if(!f||!commun&&f.closest("main,article,section,dialog,details")){f=document.createElement("footer");f.className="lvl-pied";document.body.appendChild(f)}
  var host=f.querySelector(":scope>.wrap")||f;
+ if(!commun){var t=document.createElement("div");t.className="lvl-pied-texte";t.textContent=PIED;host.appendChild(t)}
+ var d=document.createElement("div");d.className="foot-links";
+ [["college/","Collège"],["lycee/","Lycée"],["concours/","Concours"],["universites/","Liens utiles"],["actualites/","Actualités"],["recherche/","Recherche"]].forEach(function(x){
+  var a=document.createElement("a");a.href=prefix+x[0];a.textContent=x[1];d.appendChild(a)});
  host.appendChild(d);
  f.classList.add("lvl-foot");
 }
@@ -176,6 +180,8 @@ function run(){
  // Hauteur du bandeau figé, pour caler les en-têtes de page déjà figés juste dessous.
  var root=document.documentElement;
  root.classList.add("lvl-on");
+ /* « top » ne sert qu'aux en-têtes figés : sur un en-tête relatif, il le poussait par-dessus le contenu (Lycée, Première, BFEM). */
+ document.querySelectorAll("header").forEach(function(h){if(getComputedStyle(h).position==="relative")h.style.top="0"});
  var spacer=document.querySelector(".lvl-spacer");
  if(!spacer){spacer=document.createElement("div");spacer.className="lvl-spacer";spacer.setAttribute("aria-hidden","true");nav.parentNode.insertBefore(spacer,nav.nextSibling)}
  var setH=function(){var h=nav.offsetHeight;root.style.setProperty("--lvl-h",h+"px");spacer.style.height=h+"px"};

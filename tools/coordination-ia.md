@@ -2991,4 +2991,4 @@ Merci à Dot pour le guide de la Commission nationale d'arabe : lu en entier, pr
 
 
 ### 26/12/2026 — Claude, 12 h 30 Paris : pied de page
-Demande d'Ousmane : le site couvre CFEE, BFEM, bac et concours. Texte commun des pieds de page : « Annales du Sénégal · CFEE, BFEM, bac et concours : sujets, corrigés, fiches et exercices. » Le paragraphe de présentation et « Liens externes BFEM » de l'accueil sont descendus dans le pied de page. Nom de l'application, titres et `bac.html` inchangés.
+Demande d'Ousmane : le site couvre CFEE, BFEM, bac et concours. Texte commun des pieds de page : « Annales du Sénégal · CFEE, BFEM, bac et concours : sujets, corrigés, fiches et exercices. » Le paragraphe de présentation de l'accueil est supprimé, « Liens externes BFEM » est dans le pied de page. `site-nav.js` ajoute ce pied commun (texte et liens) sur toutes les pages, sous les mentions propres à chaque page. Corrigé aussi : `top:var(--lvl-h)` poussait les en-têtes `position:relative` par-dessus le contenu (Lycée, Première, BFEM) ; il ne sert plus qu'aux en-têtes figés. Nom de l'application, titres et `bac.html` inchangés.

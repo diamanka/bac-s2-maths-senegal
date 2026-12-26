@@ -65,3 +65,9 @@ html.lvl-on .th-toggle{top:calc(var(--lvl-h,0px) + 10px)}
 @media (max-width:420px){.lvl-top{right:calc(8px + env(safe-area-inset-right,0px))}}
 @media (prefers-reduced-motion:reduce){.lvl-top,.lvl-top.is-visible{transition:none;transform:none}}
 @media print{.lvl-top{display:none!important}}
+
+/* Pied commun ajouté par site-nav.js (26/12/2026). */
+.lvl-pied{max-width:none;margin:2rem 0 0;padding:1.1rem 1.1rem 2rem;border-top:1px solid var(--line,#d5e2ec);text-align:left;font-family:"Spectral",Georgia,serif;font-size:.92rem;line-height:1.5}
+.lvl-pied-texte{margin-top:.6rem}
+@media print{.lvl-pied{display:none}}
+body:has(.nav-pills,.home-pill) footer.lvl-foot{padding-bottom:9.5rem} /* place pour les boutons flottants Accueil, Recherche et Retour en haut */
