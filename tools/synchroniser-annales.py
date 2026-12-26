@@ -1770,6 +1770,14 @@ def main():
         if not any(d.get('href')==doc['href'] for d in e.setdefault('documents',[])):
             e['documents'].append(doc)
 
+    # Les originaux des captures CDX de l’Office du Bac sont ajoutés
+    # seulement après les règles historiques de promotion, sans confondre
+    # niveaux de langue, sessions ni corrigés antérieurs.
+    archives_office = runpy.run_path('tools/archives-office-cdx.py')
+    retraits_cdx = archives_office['appliquer'](records, archives_office['charger']())
+    assert not retraits.keys() & retraits_cdx.keys()
+    retraits.update(retraits_cdx)
+
     revision = runpy.run_path('tools/fiches-revision.py')
     fiches = revision['charger']()
     def retirer_carte_anglais_2021_redondante():
