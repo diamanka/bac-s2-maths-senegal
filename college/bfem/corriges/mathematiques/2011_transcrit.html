@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../../manifest.json"><link rel="apple-touch-icon" href="../../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BFEM 2011 — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📐</div><h1>BFEM 2011 — Mathématiques</h1><p>Corrigé rédigé, non officiel · BFEM · Mathématiques</p></header>
+<main>
+<a class="back" href="../../mathematiques/">← BFEM · Mathématiques</a> <a class="back" href="../../sujets/mathematiques/2011_transcrit.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1</h2>
+<p><b>1)</b> \((2\sqrt3)^2=12&gt;1\) : \(2\sqrt3&gt;1\), donc \(m&lt;0\).</p>
+<p><b>2)</b> \(m^2=1-4\sqrt3+12=13-4\sqrt3\). Donc \(p=\sqrt{m^2}=|m|=-m\) : \(p\) et \(m\) sont opposés.</p>
+<p><b>3)</b> \(3{,}464&lt;2\sqrt3&lt;3{,}466\), donc \(-2{,}466&lt;m&lt;-2{,}464\). À \(10^{-2}\) près : <b>\(-2{,}47&lt;m&lt;-2{,}46\)</b>.</p>
+<p><b>4)</b> \(pq=\sqrt{(13-4\sqrt3)(13+4\sqrt3)}=\sqrt{169-48}=\sqrt{121}=11\).</p>
+</section>
+<section class="box"><h2>Exercice 2</h2>
+<p><b>1)</b> \(\displaystyle N=\frac{6\times100}{12}=50\). <b>2)</b> \(\displaystyle\frac{36}{360}\times50=5\). <b>3)</b> \(0{,}3\times50=15\).</p>
+<p><b>4)</b> Il reste \(50-6-5-15=24\) lutteurs. Si \(x\) est l’effectif de [140 ; 155[, alors \(x+3x=24\) : \(x=6\) (et 18 dans [80 ; 95[).</p>
+<p><b>5)</b></p>
+<div class="tbl"><table>
+<tr><th>Poids (kg)</th><th>Effectif</th><th>ECC</th></tr>
+<tr><td>[80 ; 95[</td><td>18</td><td>18</td></tr>
+<tr><td>[95 ; 110[</td><td>6</td><td>24</td></tr>
+<tr><td>[110 ; 125[</td><td>5</td><td>29</td></tr>
+<tr><td>[125 ; 140[</td><td>15</td><td>44</td></tr>
+<tr><td>[140 ; 155[</td><td>6</td><td>50</td></tr>
+</table></div>
+<p>La moitié de l’effectif est 25 : la classe médiane est <b>[110 ; 125[</b>.</p>
+</section>
+<section class="box"><h2>Exercice 3 — 1 et 2 a à d</h2>
+<p><b>1)</b> Coefficients directeurs : \(-1\) et 1 ; leur produit est \(-1\) : les droites sont perpendiculaires.</p>
+<p><b>2) a)</b></p>
+<p><svg viewBox="0 0 212 196" style="max-width:254px;width:100%" role="img" aria-label="Figure dans le repère"><defs><clipPath id="cl3393"><rect x="10" y="14" width="192" height="168"/></clipPath></defs><path d="M10 182V14M34 182V14M58 182V14M82 182V14M106 182V14M130 182V14M154 182V14M178 182V14M202 182V14M10 182H202M10 158H202M10 134H202M10 110H202M10 86H202M10 62H202M10 38H202M10 14H202" stroke="#d3d8e2" stroke-width=".7" fill="none"/><path d="M10 134H202M106 182V14" stroke="currentColor" stroke-width="1.3"/><text x="95" y="147" font-size="11" fill="currentColor">O</text><text x="127" y="147" font-size="10" fill="currentColor">1</text><text x="97" y="114" font-size="10" fill="currentColor">1</text><line clip-path="url(#cl3393)" x1="10.0" y1="14.0" x2="202.0" y2="206.0" stroke="#1f6fb5" stroke-width="1.9"/><text x="160.0" y="152.0" font-size="12" font-weight="700" fill="#1f6fb5">(D₁)</text><line clip-path="url(#cl3393)" x1="10.0" y1="158.0" x2="202.0" y2="-34.0" stroke="#c0392b" stroke-width="1.9"/><text x="136.0" y="32.0" font-size="12" font-weight="700" fill="#c0392b">(D₂)</text><line clip-path="url(#cl3393)" x1="10.0" y1="206.0" x2="202.0" y2="14.0" stroke="#2e7d32" stroke-width="1.9"/><text x="184.0" y="32.0" font-size="12" font-weight="700" fill="#2e7d32">(D₃)</text><circle cx="106.0" cy="110.0" r="3" fill="#c0392b"/><text x="114.0" y="114.0" font-size="13" font-weight="700" fill="currentColor">J</text><circle cx="82.0" cy="86.0" r="3" fill="#c0392b"/><text x="66.0" y="90.0" font-size="13" font-weight="700" fill="currentColor">E</text></svg></p>
+<p class="cap">Les droites (D₁), (D₂) et (D₃).</p></div>
+<p><b>b)</b> \(J(0\,;1)\) : \(-0+1=1\), donc \(J\in(D_1)\).</p>
+<p><b>c)</b> \(-(-1)+1=2\) et \(-1-2+3=0\) : \(E(-1\,;2)\) est sur les deux droites.</p>
+<p><b>d)</b> \(EJ=\sqrt{1+1}=\) <b>\(\sqrt2\)</b>.</p>
+</section>
+<section class="box"><h2>Exercice 3 — 2 e et f</h2>
+<p><b>e)</b> Même coefficient directeur que \((D_2)\) et ordonnée à l’origine 1 : <b>\((D_3):y=x+1\)</b>.</p>
+<p><b>f)</b> \((D_3)\parallel(D_2)\) et \((D_2)\perp(D_1)\) : <b>\((D_3)\perp(D_1)\)</b>.</p>
+</section>
+<section class="box"><h2>Exercice 4 — 1 à 3</h2>
+<p><b>1)</b> \([MN]\) est un diamètre et \(R\) est sur le cercle : \(NRM\) est rectangle en \(R\).</p>
+<p><b>2)</b> \(MN=\sqrt{8^2+6^2}=\) <b>10 cm</b>. <b>3)</b> \(\displaystyle\tan\widehat{RMN}=\frac{NR}{MR}=\frac68=\) <b>0,75</b>.</p>
+</section>
+<section class="box piege"><h2>Une donnée manque sur la figure recopiée</h2>
+<p>Un seul angle est marqué, en \(M\). Pour répondre aux questions 4 à 6, il faut que l’angle en \(P\) lui soit égal, c’est-à-dire que <b>\((PQ)\parallel(MR)\)</b>. Nous l’admettons ; si vous avez la feuille d’origine, vérifiez ce codage.</p>
+</section>
+<section class="box"><h2>Exercice 4 — 4 à 6</h2>
+<p><b>4)</b> Dans le triangle \(SMR\), \(Q\) est le milieu de \([SR]\) et \((QI)\parallel(RM)\) : \((QI)\) coupe \([MS]\) en son milieu. \(I\) est le milieu de \([MS]\).</p>
+<p><b>5)</b> \(PM=MO=ON=5\) cm, donc \(NP=15\) cm. D’après Thalès : \(\displaystyle\frac{NR}{NQ}=\frac{NM}{NP}=\frac{10}{15}=\frac23\), donc \(NQ=6\times\frac32=9\) cm.</p>
+<p><b>6)</b> \(RQ=9-6=3\) cm et \(SR=2RQ=6\) cm \(=NR\) : \(R\) est le milieu de \([NS]\). \(O\) est le milieu de \([MN]\). Dans le triangle \(NMS\), la droite des milieux \((OR)\) est parallèle à \((MS)\).</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../../fiches-math.js?v=3"></script></body></html>
