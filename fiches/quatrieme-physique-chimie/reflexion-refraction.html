@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Réflexion et réfraction de la lumière – Fiche leçon Quatrième · Sciences physiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🪞</div><h1>Physique · Réflexion et réfraction de la lumière</h1><p>Fiche leçon · Quatrième · Sciences physiques · Chapitre 8 · 7 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/quatrieme/physique-chimie/#fiches">← Sciences physiques, Quatrième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li><b>Réflexion</b> : une surface <b>polie</b> (miroir) renvoie la lumière dans une direction précise. <b>Diffusion</b> : une surface mate la renvoie partout.</li>
+<li><b>Lois de la réflexion</b> : 1. le rayon réfléchi est dans le <b>plan d'incidence</b> ; 2. l'angle de réflexion est <b>égal</b> à l'angle d'incidence : \(r=i\).</li>
+<li><b>Image</b> donnée par un miroir plan : <b>virtuelle</b>, <b>droite</b>, de même taille, <b>symétrique</b> de l'objet par rapport au miroir.</li>
+<li><b>Réfraction</b> : changement de direction de la lumière quand elle passe d'un milieu transparent à un autre.</li>
+<li>De l'air vers l'eau, le rayon se <b>rapproche</b> de la normale ; de l'eau vers l'air, il s'en <b>éloigne</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Rayon incident</b> (qui arrive), <b>réfléchi</b>, <b>réfracté</b>. <b>Point d'incidence</b> \(I\). <b>Normale</b> : perpendiculaire à la surface en \(I\). <b>Angle d'incidence</b> : entre le rayon incident et la <b>normale</b>.</li>
+<li><b>Champ d'un miroir</b> : région visible dans le miroir. <b>Dioptre</b> : surface entre deux milieux transparents.</li>
+</ul>
+</section>
+<section class="box"><h2>1. La réflexion</h2>
+<div class="fig"><svg viewBox="0 0 420 200" role="img" aria-label="Lois de la réflexion sur un miroir plan" font-family="system-ui,sans-serif" font-size="15"><path d="M40 160H380" stroke="#1b5fc4" stroke-width="4"/><g stroke="#1b5fc4"><path d="M60 162L50 174M100 162L90 174M140 162L130 174M180 162L170 174M220 162L210 174M260 162L250 174M300 162L290 174M340 162L330 174"/></g><path d="M210 160V20" stroke="currentColor" stroke-dasharray="6 5"/><path d="M90 40L210 160" stroke="#c0392b" stroke-width="3"/><path d="M210 160L330 40" stroke="#1e8449" stroke-width="3"/><path d="M144 104L160 110L150 94Z" fill="#c0392b"/><path d="M279 91L274 107L263 96Z" fill="#1e8449"/><path d="M182 132A40 40 0 0 1 210 120M210 120A40 40 0 0 1 238 132" fill="none" stroke="#7d3c98" stroke-width="2.6"/><g font-weight="700"><text x="188" y="112" fill="#7d3c98">i</text><text x="224" y="112" fill="#7d3c98">r</text><text x="40" y="34" fill="#c0392b">rayon incident</text><text x="300" y="30" fill="#1e8449">rayon réfléchi</text><text x="216" y="186" fill="currentColor">I</text><text x="152" y="18" fill="currentColor">normale</text></g></svg>
+<p class="cap">Les angles i et r se mesurent entre le rayon et la normale : i = r.</p></div>
+</section>
+<section class="box"><h2>2. Construire l’image d’un point</h2>
+<div class="fig"><svg viewBox="0 0 420 220" role="img" aria-label="Image d'un point dans un miroir plan" font-family="system-ui,sans-serif" font-size="14"><path d="M210 16V204" stroke="currentColor" stroke-width="4"/><g stroke="#7a8496" stroke-width="1.6"><path d="M214 26L224 16M214 50L224 40M214 74L224 64M214 146L224 136M214 170L224 160M214 194L224 184"/></g><path d="M90 60H330" stroke="#1e8449" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M330 60L210 110" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="5 4"/><path d="M90 60L210 110L90 160M144 74L156 87.5L138 88M150 126L138 140L156 141" fill="none" stroke="#c0392b" stroke-width="2.4"/><g fill="#1b5fc4"><circle cx="90" cy="60" r="5"/><circle cx="330" cy="60" r="5"/></g><g fill="currentColor" font-weight="700"><text x="72" y="54">A</text><text x="338" y="54">A'</text><text x="60" y="180">œil</text><text x="192" y="104">I</text></g></svg>
+<p class="cap">A' est le symétrique de A par rapport au miroir. Le rayon réfléchi semble venir de A'.</p></div>
+<ol>
+<li>Tracer le symétrique \(A'\).</li>
+<li>Relier l'œil à \(A'\) : on obtient \(I\) sur le miroir.</li>
+<li>Tracer \(AI\) puis \(I\)–œil.</li>
+</ol>
+</section>
+<section class="box"><h2>3. La réfraction</h2>
+<div class="fig"><svg viewBox="0 0 420 240" role="img" aria-label="Réfraction d'un rayon de l'air vers l'eau" font-family="system-ui,sans-serif" font-size="15"><rect x="10" y="120" width="400" height="112" fill="#1b5fc4" fill-opacity=".16"/><path d="M10 120H410" stroke="#1b5fc4" stroke-width="3"/><path d="M210 10V232" stroke="currentColor" stroke-dasharray="6 5"/><path d="M100 10L210 120" stroke="#c0392b" stroke-width="3"/><path d="M210 120L279 230" stroke="#1e8449" stroke-width="3"/><path d="M210 120L320 10" stroke="#d68910" stroke-width="1.8"/><path d="M182 92A40 40 0 0 1 210 80" stroke="#7d3c98" stroke-width="2.6" fill="none"/><path d="M210 170A50 50 0 0 0 237 162" stroke="#7d3c98" stroke-width="2.6" fill="none"/><g font-weight="700"><text x="180" y="76" fill="#7d3c98">i₁</text><text x="218" y="192" fill="#7d3c98">i₂</text><text x="20" y="104" fill="currentColor">air (n₁ = 1)</text><text x="20" y="150" fill="currentColor">eau (n₂ = 1,33)</text><text x="300" y="54" fill="#d68910">réfléchi</text><text x="286" y="216" fill="#1e8449">réfracté</text><text x="40" y="34" fill="#c0392b">incident</text></g></svg>
+<p class="cap">De l'air vers l'eau : i₂ < i₁, le rayon se rapproche de la normale ; une petite partie de la lumière est réfléchie.</p></div>
+<p><b>Conséquences</b> : un bâton plongé dans l'eau paraît <b>brisé</b> ; une piscine semble moins profonde ; le pêcheur au harpon doit viser <b>sous</b> le poisson qu'il voit.</p>
+</section>
+<section class="box"><h2>4. Applications</h2>
+<div class="tbl"><table>
+<tr><th>Réflexion</th><th>Réfraction</th></tr>
+<tr><td>rétroviseur, périscope, catadioptre</td><td>loupe, lunettes, appareil photo</td></tr>
+<tr><td>fours et centrales solaires</td><td>œil, microscope</td></tr>
+<tr><td>fibre optique (réflexion totale)</td><td>arc-en-ciel (avec dispersion)</td></tr>
+</table></div>
+</section>
+<section class="box meth"><h2>Méthode : tracer un rayon réfléchi</h2>
+<p>Tracer la <b>normale</b> en \(I\) ; mesurer \(i\) au rapporteur à partir d'elle ; reporter le même angle de l'autre côté.</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Mesurer l'angle entre le rayon et le <b>miroir</b> au lieu de la normale.</li>
+<li>Croire que l'image se forme <b>sur</b> le miroir : elle est derrière, à la même distance.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Un rayon fait un angle de 35° avec la normale d'un miroir. Angle de réflexion ? Angle entre le rayon incident et le rayon réfléchi ?</p>
+<details><summary>Voir le corrigé</summary><p><b>35°</b> ; <b>70°</b>.</p></details>
+<h3>Exercice 2</h3><p>Un rayon fait un angle de 25° avec la surface du miroir. Calculer \(i\) et \(r\).</p>
+<details><summary>Voir le corrigé</summary><p>\(i=90-25=\mathbf{65°}=r\).</p></details>
+<h3>Exercice 3</h3><p>Un enfant est à 1,5 m d'un miroir. À quelle distance est-il de son image ? Il recule de 0,5 m : nouvelle distance ?</p>
+<details><summary>Voir le corrigé</summary><p><b>3 m</b> ; \(2\times2=\mathbf4\) <b>m</b>.</p></details>
+<h3>Exercice 4</h3><p>Pourquoi le mot AMBULANCE est-il écrit à l'envers à l'avant du véhicule ?</p>
+<details><summary>Voir le corrigé</summary><p>Dans le rétroviseur, l'image est <b>symétrique</b> : le conducteur le lit à l'endroit.</p></details>
+<h3>Exercice 5</h3><p>Un rayon passe de l'air dans l'eau avec un angle d'incidence de 40°. L'angle de réfraction est-il plus grand ou plus petit ? Et si le rayon arrive selon la normale ?</p>
+<details><summary>Voir le corrigé</summary><p><b>Plus petit</b> (environ 29°).</p><p>Il n'est <b>pas dévié</b>.</p></details>
+<h3>Exercice 6</h3><p>Un miroir et une feuille blanche renvoient la lumière. Pourquoi ne se voit-on pas dans la feuille ?</p>
+<details><summary>Voir le corrigé</summary><p>Sa surface irrégulière <b>diffuse</b> la lumière dans toutes les directions ; pas d'image.</p></details>
+<h3>Exercice 7</h3><p>Un rayon arrive sur un premier miroir avec \(i=30°\), puis frappe un second miroir perpendiculaire au premier. Que vaut l'angle d'incidence sur le second ? Que dire du rayon final ?</p>
+<details><summary>Voir le corrigé</summary><p>\(90-30=\mathbf{60°}\) ; il repart <b>parallèle</b> au rayon initial, en sens inverse.</p></details>
+</section>
+<div><a class="back" href="propagation-rectiligne.html">← Physique · Propagation rectiligne de la lumière</a> <a class="back" href="melanges-corps-purs.html">Chimie · Mélanges et corps purs →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres du fascicule de sciences physiques de 4e (projet ADEM-Dakar, ministère de l’Éducation nationale, 2017). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

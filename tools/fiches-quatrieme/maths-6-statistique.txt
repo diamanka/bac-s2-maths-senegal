@@ -1,0 +1,48 @@
+# Statistique | 📊
+= À retenir
+- **Effectif** : nombre de fois qu'une valeur apparaît. **Effectif total** $N$. **Fréquence** : $f=\dfrac{\text{effectif}}N$ (en % : $\times100$).
+- **Effectif cumulé croissant** : somme des effectifs jusqu'à cette valeur.
+- **Mode** : valeur la plus fréquente. **Moyenne** : somme des produits valeur × effectif, divisée par $N$.
+- On représente par un **diagramme en bâtons**, en bandes, **circulaire**, ou un **histogramme** (classes).
+- La somme des fréquences vaut $1$, soit $100\,\%$.
+= Vocabulaire clé
+- **Population** : ensemble étudié. **Individu**. **Échantillon** : partie étudiée. **Caractère** : ce que l'on observe : **qualitatif** (langue, couleur) ou **quantitatif** (âge, taille).
+- **Modalité** : valeur possible du caractère. **Classe** : intervalle, $[10\,;15[$ ; **amplitude** : $15-10=5$ ; **centre** : $12{,}5$.
+= Formules à connaître
+|Grandeur|Formule|
+|fréquence|$f_i=\dfrac{n_i}N$|
+|moyenne|$m=\dfrac{n_1x_1+n_2x_2+\cdots}N$|
+|angle du diagramme circulaire|$360°\times f_i$|
+= 1. Un exemple complet
+Nombre de frères et sœurs de 25 élèves :
+|Valeur|1|2|3|4|5|Total|
+|Effectif|3|6|8|5|3|25|
+|Effectif cumulé croissant|3|9|17|22|25||
+|Fréquence (%)|12|24|32|20|12|100|
+|Angle (degrés)|43,2|86,4|115,2|72|43,2|360|
+barres: Frères et sœurs de 25 élèves (effectifs) | 1 = 3 | 2 = 6 | 3 = 8 | 4 = 5 | 5 = 3
+**Mode** : 3. **Moyenne** : $\dfrac{3+12+24+20+15}{25}=\dfrac{74}{25}=\mathbf{2{,}96}$. **17 élèves** ont au plus 3 frères et sœurs.
+= 2. Regrouper en classes
+Tailles (cm) de 30 élèves : $[140\,;150[$ : 6 ; $[150\,;160[$ : 14 ; $[160\,;170[$ : 10. **Classe modale** : $[150\,;160[$. Moyenne avec les centres : $\dfrac{6\times145+14\times155+10\times165}{30}=\dfrac{4\,690}{30}\approx\mathbf{156{,}3}$ **cm**.
+Dans un **histogramme** à classes égales, la hauteur des rectangles, collés, est proportionnelle à l'effectif.
+=meth Méthode : construire un tableau
+1. Lister les valeurs dans l'ordre. 2. Compter avec des bâtonnets. 3. Vérifier que le total fait $N$. 4. Calculer fréquences et angles.
+=piege Pièges à éviter
+- Diviser par le nombre de valeurs au lieu de l'effectif total.
+- Confondre le **mode** (une valeur) et son **effectif**.
+- Laisser des espaces entre les rectangles d'un histogramme.
+=exo Exercices corrigés
+E Qualitatif ou quantitatif ? Région d'origine ; masse ; nombre de livres lus ; moyen de transport.
+C Qualitatif ; quantitatif ; quantitatif ; qualitatif.
+E Notes : 8, 12, 10, 12, 14, 8, 12, 15, 10, 12. Faire le tableau des effectifs, donner le mode et la moyenne.
+C 8 : 2 ; 10 : 2 ; 12 : 4 ; 14 : 1 ; 15 : 1. // Mode **12** ; moyenne $\dfrac{113}{10}=\mathbf{11{,}3}$.
+E Sur 60 élèves, 24 viennent à pied, 21 en car, 9 à vélo, 6 en voiture. Calculer les fréquences et les angles.
+C 40 %, 35 %, 15 %, 10 % ; 144°, 126°, 54°, 36°.
+E Dans une série de 40 valeurs, une modalité a une fréquence de 0,35. Quel est son effectif ?
+C $0{,}35\times40=\mathbf{14}$.
+E Ages de 20 joueurs : 14 (4), 15 (7), 16 (6), 17 (3). Effectifs cumulés croissants ; combien ont au plus 15 ans ? au moins 16 ans ?
+C 4, 11, 17, 20. // **11** ; **9**.
+E Temps de trajet (min) de 50 élèves : [0 ; 10[ : 12 ; [10 ; 20[ : 20 ; [20 ; 30[ : 13 ; [30 ; 40[ : 5. Classe modale et moyenne.
+C [10 ; 20[. // $\dfrac{60+300+325+175}{50}=\dfrac{860}{50}=\mathbf{17{,}2}$ min.
+E La moyenne de 4 notes est 11. Après une cinquième note, elle est 12. Quelle est cette note ?
+C $5\times12-4\times11=\mathbf{16}$.

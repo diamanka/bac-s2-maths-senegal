@@ -1,0 +1,44 @@
+# Distance | 📏
+= À retenir
+- **Inégalité triangulaire** : pour trois points $A,B,C$ : $AB\le AC+CB$ ; il y a égalité si et seulement si $C\in[AB]$.
+- On peut construire un triangle si la plus grande longueur est **inférieure** à la somme des deux autres.
+- **Distance d'un point à une droite** : longueur $AH$ du segment **perpendiculaire** ; c'est la plus courte.
+- **Bissectrice** d'un angle : ensemble des points de l'angle situés à **égale distance** des deux côtés.
+- Droite et cercle de centre $O$, de rayon $r$, à la distance $d$ : **sécants** si $d<r$, **tangents** si $d=r$, **disjoints** si $d>r$.
+= Vocabulaire clé
+- **Pied de la perpendiculaire** (projeté) : point $H$. **Tangente** : droite qui touche le cercle en un seul point ; elle est **perpendiculaire** au rayon en ce point.
+- **Médiatrice** de $[AB]$ : points à égale distance de $A$ et de $B$. **Équidistant** : à même distance.
+= 1. Distance d’un point à une droite
+svg:<svg viewBox="0 0 420 190" role="img" aria-label="La perpendiculaire est le plus court chemin" font-family="system-ui,sans-serif" font-size="15"><path d="M20 150H400" stroke="currentColor" stroke-width="2.4"/><path d="M190 40V150" stroke="#c0392b" stroke-width="3"/><path d="M190 40L90 150M190 40L320 150" stroke="#7a8496" stroke-width="2"/><path d="M190 136H204V150" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="190" cy="40" r="4.5" fill="#1b5fc4"/><g fill="currentColor" font-weight="700"><text x="196" y="32">A</text><text x="184" y="174">H</text><text x="82" y="174">M</text><text x="314" y="174">N</text><text x="384" y="142">(D)</text></g></svg>
+cap:AH est plus court que AM et AN : c'est la distance du point A à la droite (D).
+= 2. Droite et cercle
+svg:<svg viewBox="0 0 450 190" role="img" aria-label="Droite sécante, tangente, extérieure à un cercle" font-family="system-ui,sans-serif" font-size="13"><g fill="#1b5fc4" fill-opacity=".12" stroke="#1b5fc4" stroke-width="2.4"><circle cx="75" cy="80" r="48"/><circle cx="225" cy="80" r="48"/><circle cx="375" cy="80" r="48"/></g><g stroke="#c0392b" stroke-width="2.6"><path d="M10 104H140M160 128H290M310 148H440"/></g><g stroke="currentColor" stroke-width="1.8" stroke-dasharray="4 3"><path d="M75 80V104M225 80V128M375 80V148"/></g><g fill="currentColor" text-anchor="middle"><text x="66" y="76">O</text><text x="216" y="76">O</text><text x="366" y="76">O</text><text x="75" y="172" font-weight="700">sécante : d &lt; r</text><text x="225" y="172" font-weight="700">tangente : d = r</text><text x="375" y="172" font-weight="700">extérieure : d &gt; r</text></g></svg>
+cap:On compare la distance d du centre à la droite avec le rayon r.
+= 3. Deux cercles
+$O$ et $O'$ centres, rayons $r\ge r'$, $d=OO'$ :
+|Condition|Position|
+|$d>r+r'$|extérieurs|
+|$d=r+r'$|tangents extérieurement|
+|$r-r'<d<r+r'$|**sécants** (deux points)|
+|$d=r-r'$|tangents intérieurement|
+|$d<r-r'$|l'un à l'intérieur de l'autre|
+=meth Méthode : construire la tangente en M
+1. Tracer le rayon $[OM]$. 2. Tracer la perpendiculaire à $(OM)$ passant par $M$ : c'est la tangente.
+=piege Pièges à éviter
+- Mesurer la distance en biais : il faut l'angle **droit**.
+- Comparer $d$ au diamètre au lieu du rayon.
+=exo Exercices corrigés
+E Peut-on construire un triangle de côtés : a) 4, 5, 8 ; b) 3, 4, 9 ; c) 2,5, 3,5, 6 (cm) ?
+C a) $8<9$ : oui. b) $9>7$ : non. c) $6=6$ : non, les points sont **alignés**.
+E $AB=7$, $AC=3$, $BC=4$. Que dire de $C$ ?
+C $AC+CB=7=AB$ : $C$ est sur le segment $[AB]$.
+E Un cercle a un rayon de 5 cm. Une droite est à 3 cm, une autre à 5 cm, une troisième à 6,2 cm du centre. Positions ?
+C Sécante ; tangente ; extérieure.
+E Rayons 4 cm et 2,5 cm. Position des cercles si $OO'=7$ ; $6{,}5$ ; $5$ ; $1{,}5$ ; $1$ (cm) ?
+C Extérieurs ; tangents extérieurement ; sécants ; tangents intérieurement ; intérieur.
+E Deux côtés d'un triangle mesurent 6 cm et 10 cm. Entre quelles valeurs se trouve le troisième côté $x$ ?
+C $10-6<x<10+6$ : $\mathbf{4<x<16}$.
+E $M$ est un point de la bissectrice de l'angle $\widehat{xOy}$ ; sa distance à $[Ox)$ est 3 cm. Distance à $[Oy)$ ? Que dire du cercle de centre $M$ et de rayon 3 cm ?
+C **3 cm** aussi. // Il est **tangent** aux deux côtés de l'angle.
+E [Problème] Trois villages $A$, $B$, $C$ : $AB=12$ km, $BC=9$ km. Quelle est la plus petite et la plus grande distance possible entre $A$ et $C$ ?
+C Entre $12-9=\mathbf3$ **km** ($C$ sur $[AB]$) et $\mathbf{21}$ **km** ($B$ entre $A$ et $C$).

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Droites des milieux – Fiche leçon Quatrième · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔺</div><h1>Droites des milieux</h1><p>Fiche leçon · Quatrième · Mathématiques · Chapitre 8 · 7 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/quatrieme/mathematiques/#fiches">← Mathématiques, Quatrième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li><b>Théorème 1</b> : dans un triangle, la droite qui passe par les <b>milieux de deux côtés</b> est <b>parallèle</b> au troisième côté.</li>
+<li><b>Théorème 2</b> : le segment qui joint ces milieux mesure la <b>moitié</b> du troisième côté.</li>
+<li><b>Réciproque</b> : la droite qui passe par le milieu d'un côté et qui est <b>parallèle</b> à un deuxième côté coupe le troisième en son <b>milieu</b>.</li>
+<li>Ces résultats servent à prouver qu'une droite est parallèle, qu'un point est un milieu, ou à calculer une longueur.</li>
+</ul>
+<div class="fig"><svg viewBox="0 0 420 200" role="img" aria-label="Triangle ABC avec les milieux I et J" font-family="system-ui,sans-serif" font-size="16"><path d="M160 24L50 170H370Z" fill="#1b5fc4" fill-opacity=".12" stroke="currentColor" stroke-width="2.4"/><path d="M105 97H265" stroke="#c0392b" stroke-width="3.4"/><g stroke="#1e8449" stroke-width="2.6"><path d="M126 54L138 63M71 127L83 136M205 64L215 53M312 137L322 126M209 66L219 55M316 139L326 128"/></g><g fill="#c0392b"><circle cx="105" cy="97" r="4.5"/><circle cx="265" cy="97" r="4.5"/></g><g fill="currentColor" font-weight="700"><text x="154" y="18">A</text><text x="32" y="184">B</text><text x="376" y="184">C</text><text x="84" y="96" fill="#c0392b">I</text><text x="274" y="92" fill="#c0392b">J</text></g></svg>
+<p class="cap">I milieu de [AB], J milieu de [AC] : (IJ) est parallèle à (BC) et IJ = BC ÷ 2.</p></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Hypothèse</b> : ce que l'on sait. <b>Conclusion</b> : ce que l'on veut prouver. <b>Réciproque</b> : énoncé où l'on échange les deux.</li>
+<li><b>Démontrer</b> : justifier par des propriétés, sans mesurer sur la figure.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Utiliser le théorème</h2>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>\(ABC\) est un triangle, \(BC=9\) cm ; \(I\) et \(J\) sont les milieux de \([AB]\) et \([AC]\). D'après le théorème des milieux, \((IJ)\parallel(BC)\) et \(IJ=\dfrac{BC}2=\mathbf{4{,}5}\) <b>cm</b>.</p>
+</section>
+<section class="box"><h2>2. Utiliser la réciproque</h2>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>\(I\) milieu de \([AB]\) ; la parallèle à \((BC)\) passant par \(I\) coupe \([AC]\) en \(J\). D'après la réciproque, \(J\) est le <b>milieu</b> de \([AC]\).</p>
+</section>
+<section class="box"><h2>3. Application aux quadrilatères</h2>
+<p><b>Théorème de Varignon</b> : les milieux des quatre côtés d'un quadrilatère forment un <b>parallélogramme</b>, car deux côtés opposés sont parallèles à une même diagonale et valent sa moitié.</p>
+</section>
+<section class="box meth"><h2>Méthode : rédiger une démonstration</h2>
+<p>« Dans le triangle …, on sait que … (hypothèses). <b>Or</b>, d'après le théorème …, … <b>Donc</b> … (conclusion). »</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Appliquer le théorème sans dire dans <b>quel triangle</b>.</li>
+<li>Confondre théorème (deux milieux → parallèle) et réciproque (milieu + parallèle → milieu).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Dans un triangle \(MNP\), \(E\) et \(F\) sont les milieux de \([MN]\) et \([MP]\) ; \(EF=3{,}2\) cm. Calculer \(NP\).</p>
+<details><summary>Voir le corrigé</summary><p>\(NP=2EF=\mathbf{6{,}4}\) cm.</p></details>
+<h3>Exercice 2</h3><p>\(ABC\) a pour côtés 6, 8 et 10 cm. \(I,J,K\) sont les milieux des côtés. Périmètre de \(IJK\) ?</p>
+<details><summary>Voir le corrigé</summary><p>\(3+4+5=\mathbf{12}\) cm : la moitié de 24 cm.</p></details>
+<h3>Exercice 3</h3><p>\(ABCD\) est un parallélogramme de centre \(O\) ; \(I\) est le milieu de \([AB]\). Démontrer que \((OI)\parallel(BC)\).</p>
+<details><summary>Voir le corrigé</summary><p>\(O\) est le milieu de \([AC]\), \(I\) celui de \([AB]\). Dans le triangle \(ABC\), la droite des milieux \((OI)\) est parallèle à \((BC)\).</p></details>
+<h3>Exercice 4</h3><p>Dans un triangle \(ABC\), \(I\) est le milieu de \([AB]\). La parallèle à \((AC)\) passant par \(I\) coupe \((BC)\) en \(K\). Que dire de \(K\) ? Calculer \(IK\) si \(AC=7\) cm.</p>
+<details><summary>Voir le corrigé</summary><p>\(K\) est le milieu de \([BC]\) (réciproque).</p><p>\(IK=\mathbf{3{,}5}\) cm.</p></details>
+<h3>Exercice 5</h3><p>Soit \(A'\) le symétrique de \(B\) par rapport à \(A\) et \(C'\) celui de \(B\) par rapport à \(C\). Comparer \((AC)\) et \((A'C')\), \(AC\) et \(A'C'\).</p>
+<details><summary>Voir le corrigé</summary><p>\(A\) et \(C\) sont les milieux de \([BA']\) et \([BC']\) : \((AC)\parallel(A'C')\) et \(A'C'=2AC\).</p></details>
+<h3>Exercice 6</h3><p>\(ABCD\) est un quadrilatère avec \(AC=8\) cm et \(BD=6\) cm. \(M,N,P,Q\) sont les milieux de \([AB],[BC],[CD],[DA]\). Nature et périmètre de \(MNPQ\) ?</p>
+<details><summary>Voir le corrigé</summary><p>\(MN\) et \(PQ\) sont parallèles à \((AC)\) et mesurent 4 cm ; \(NP=QM=3\) cm : <b>parallélogramme</b>, périmètre <b>14 cm</b>.</p></details>
+<h3>Exercice 7 · Problème</h3><p>Pour mesurer la largeur \(BC\) d'une mare, on choisit un point \(A\), puis on marque les milieux de \([AB]\) et \([AC]\), distants de 23 m. Largeur de la mare ?</p>
+<details><summary>Voir le corrigé</summary><p>\(BC=2\times23=\mathbf{46}\) m.</p></details>
+</section>
+<div><a class="back" href="distance.html">← Distance</a> <a class="back" href="droites-remarquables.html">Droites remarquables dans un triangle →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Leçons du livret de mathématiques de 4e du ministère de l’Éducation nationale (DEMSG, 2023). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

@@ -1,0 +1,49 @@
+# Triangle rectangle | 📐
+= À retenir
+- Un triangle rectangle a un angle **droit** ; le côté opposé, le plus long, est l'**hypoténuse**.
+- **Pythagore** : si $ABC$ est rectangle en $A$, alors $BC^2=AB^2+AC^2$.
+- **Réciproque** : si $BC^2=AB^2+AC^2$, alors $ABC$ est rectangle en $A$.
+- La **médiane** issue de l'angle droit mesure la **moitié** de l'hypoténuse ; le milieu de l'hypoténuse est le centre du cercle circonscrit.
+- Si $M$ est sur le cercle de diamètre $[BC]$ (autre que $B$ et $C$), alors $BMC$ est **rectangle en $M$**.
+= Formules à connaître
+|On cherche|Formule (rectangle en $A$)|
+|hypoténuse|$BC^2=AB^2+AC^2$|
+|côté de l'angle droit|$AB^2=BC^2-AC^2$|
+|aire|$\dfrac{AB\times AC}2=\dfrac{BC\times AH}2$|
+|hauteur|$AH=\dfrac{AB\times AC}{BC}$|
+|médiane|$AI=\dfrac{BC}2$|
+= 1. Le théorème de Pythagore
+svg:<svg viewBox="0 0 420 300" role="img" aria-label="Carrés construits sur les côtés d'un triangle rectangle 3-4-5" font-family="system-ui,sans-serif" font-size="15"><g stroke="currentColor" stroke-width="2"><rect x="150" y="190" width="96" height="96" fill="#1b5fc4" fill-opacity=".35"/><rect x="78" y="118" width="72" height="72" fill="#1e8449" fill-opacity=".35"/><path d="M150 118L246 190L318 94L222 22Z" fill="#c0392b" fill-opacity=".3"/><path d="M150 118V190H246Z" fill="#f4b400" fill-opacity=".6"/></g><path d="M150 178H162V190" fill="none" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor" text-anchor="middle" font-weight="700"><text x="198" y="244">16</text><text x="114" y="160">9</text><text x="234" y="112">25</text></g></svg>
+cap:Triangle de côtés 3, 4, 5 : l'aire du grand carré est la somme des aires des deux autres : 9 + 16 = 25.
+=ex Exemple résolu
+$AB=6$ cm, $AC=8$ cm, rectangle en $A$ : $BC^2=36+64=100$, $BC=\mathbf{10}$ **cm** (longueur positive dont le carré est 100).
+=ex Côté de l'angle droit
+$BC=13$, $AB=5$ : $AC^2=169-25=144$ ; $AC=\mathbf{12}$.
+= 2. Prouver qu’un triangle est rectangle
+=ex Réciproque
+Côtés 7, 24, 25 : $25^2=625$ ; $7^2+24^2=49+576=625$ : **rectangle**. Côtés 5, 6, 8 : $64\ne61$ : **non** rectangle.
+= 3. Triangle rectangle et cercle
+svg:<svg viewBox="0 0 420 200" role="img" aria-label="Triangle inscrit dans un demi-cercle" font-family="system-ui,sans-serif" font-size="15"><circle cx="210" cy="106" r="84" fill="none" stroke="#1b5fc4" stroke-width="2.4"/><path d="M126 106H294L252 33.3Z" fill="#f4b400" fill-opacity=".3" stroke="currentColor" stroke-width="2.4"/><path d="M210 106L252 33.3" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M241.6 39.3L247.6 49.7L258 43.7" fill="none" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor" font-weight="700"><text x="106" y="112">B</text><text x="302" y="112">C</text><text x="256" y="26">M</text><text x="204" y="126">O</text></g></svg>
+cap:M est sur le cercle de diamètre [BC] : l'angle en M est droit, et OM = OB = OC.
+=meth Méthode
+Pour **calculer** une longueur : théorème direct. Pour **prouver** un angle droit : réciproque, ou cercle de diamètre l'un des côtés. Toujours repérer le **plus grand** côté.
+=piege Pièges à éviter
+- Additionner les carrés pour trouver un côté de l'angle droit : il faut **soustraire**.
+- Oublier de prendre la longueur dont le carré est le nombre trouvé : $BC^2=100$ ne donne pas $BC=100$.
+=exo Exercices corrigés
+E $ABC$ rectangle en $A$ : a) $AB=9$, $AC=12$ : calculer $BC$ ; b) $BC=17$, $AB=8$ : calculer $AC$.
+C a) $81+144=225$ : $\mathbf{15}$. b) $289-64=225$ : $\mathbf{15}$.
+E Ces triangles sont-ils rectangles ? a) 10, 24, 26 ; b) 4, 7, 9 ; c) 1,5, 2, 2,5.
+C a) $676=100+576$ : oui. b) $81\ne65$ : non. c) $6{,}25=2{,}25+4$ : oui.
+E L'hypoténuse d'un triangle rectangle mesure 11 cm. Longueur de la médiane issue de l'angle droit ?
+C $\mathbf{5{,}5}$ cm.
+E Un triangle rectangle a des côtés de l'angle droit de 6 et 8 cm. Calculer son aire, puis la hauteur relative à l'hypoténuse.
+C Aire $\mathbf{24}$ cm² ; hypoténuse 10 ; $AH=\dfrac{48}{10}=\mathbf{4{,}8}$ cm.
+E $[BC]$ est un diamètre d'un cercle ; $M$ est sur le cercle, $BC=20$, $BM=12$. Nature de $BMC$ ? Calculer $MC$.
+C Rectangle en $M$ ; $MC^2=400-144=256$ : $MC=\mathbf{16}$.
+E [Problème] Une échelle de 5 m est appuyée contre un mur ; son pied est à 1,4 m du mur. À quelle hauteur arrive-t-elle ?
+C $25-1{,}96=23{,}04$ : $\mathbf{4{,}8}$ m ($4{,}8^2=23{,}04$).
+E [Problème] Un maçon marque 3 m sur un mur, 4 m sur l'autre et mesure 5,1 m entre les deux repères. L'angle est-il droit ?
+C $9+16=25$ mais $5{,}1^2=26{,}01$ : **non**, l'angle est légèrement supérieur à 90°.
+E Un écran a 48 cm de large et 36 cm de haut. Longueur de sa diagonale ?
+C $2\,304+1\,296=3\,600$ : $\mathbf{60}$ cm.

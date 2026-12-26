@@ -1,0 +1,46 @@
+# Physique · Réflexion et réfraction de la lumière | 🪞
+= À retenir
+- **Réflexion** : une surface **polie** (miroir) renvoie la lumière dans une direction précise. **Diffusion** : une surface mate la renvoie partout.
+- **Lois de la réflexion** : 1. le rayon réfléchi est dans le **plan d'incidence** ; 2. l'angle de réflexion est **égal** à l'angle d'incidence : $r=i$.
+- **Image** donnée par un miroir plan : **virtuelle**, **droite**, de même taille, **symétrique** de l'objet par rapport au miroir.
+- **Réfraction** : changement de direction de la lumière quand elle passe d'un milieu transparent à un autre.
+- De l'air vers l'eau, le rayon se **rapproche** de la normale ; de l'eau vers l'air, il s'en **éloigne**.
+= Vocabulaire clé
+- **Rayon incident** (qui arrive), **réfléchi**, **réfracté**. **Point d'incidence** $I$. **Normale** : perpendiculaire à la surface en $I$. **Angle d'incidence** : entre le rayon incident et la **normale**.
+- **Champ d'un miroir** : région visible dans le miroir. **Dioptre** : surface entre deux milieux transparents.
+= 1. La réflexion
+svg:<svg viewBox="0 0 420 200" role="img" aria-label="Lois de la réflexion sur un miroir plan" font-family="system-ui,sans-serif" font-size="15"><path d="M40 160H380" stroke="#1b5fc4" stroke-width="4"/><g stroke="#1b5fc4"><path d="M60 162L50 174M100 162L90 174M140 162L130 174M180 162L170 174M220 162L210 174M260 162L250 174M300 162L290 174M340 162L330 174"/></g><path d="M210 160V20" stroke="currentColor" stroke-dasharray="6 5"/><path d="M90 40L210 160" stroke="#c0392b" stroke-width="3"/><path d="M210 160L330 40" stroke="#1e8449" stroke-width="3"/><path d="M144 104L160 110L150 94Z" fill="#c0392b"/><path d="M279 91L274 107L263 96Z" fill="#1e8449"/><path d="M182 132A40 40 0 0 1 210 120M210 120A40 40 0 0 1 238 132" fill="none" stroke="#7d3c98" stroke-width="2.6"/><g font-weight="700"><text x="188" y="112" fill="#7d3c98">i</text><text x="224" y="112" fill="#7d3c98">r</text><text x="40" y="34" fill="#c0392b">rayon incident</text><text x="300" y="30" fill="#1e8449">rayon réfléchi</text><text x="216" y="186" fill="currentColor">I</text><text x="152" y="18" fill="currentColor">normale</text></g></svg>
+cap:Les angles i et r se mesurent entre le rayon et la normale : i = r.
+= 2. Construire l’image d’un point
+svg:<svg viewBox="0 0 420 220" role="img" aria-label="Image d'un point dans un miroir plan" font-family="system-ui,sans-serif" font-size="14"><path d="M210 16V204" stroke="currentColor" stroke-width="4"/><g stroke="#7a8496" stroke-width="1.6"><path d="M214 26L224 16M214 50L224 40M214 74L224 64M214 146L224 136M214 170L224 160M214 194L224 184"/></g><path d="M90 60H330" stroke="#1e8449" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M330 60L210 110" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="5 4"/><path d="M90 60L210 110L90 160M144 74L156 87.5L138 88M150 126L138 140L156 141" fill="none" stroke="#c0392b" stroke-width="2.4"/><g fill="#1b5fc4"><circle cx="90" cy="60" r="5"/><circle cx="330" cy="60" r="5"/></g><g fill="currentColor" font-weight="700"><text x="72" y="54">A</text><text x="338" y="54">A'</text><text x="60" y="180">œil</text><text x="192" y="104">I</text></g></svg>
+cap:A' est le symétrique de A par rapport au miroir. Le rayon réfléchi semble venir de A'.
+1. Tracer le symétrique $A'$. 2. Relier l'œil à $A'$ : on obtient $I$ sur le miroir. 3. Tracer $AI$ puis $I$–œil.
+= 3. La réfraction
+svg:<svg viewBox="0 0 420 240" role="img" aria-label="Réfraction d'un rayon de l'air vers l'eau" font-family="system-ui,sans-serif" font-size="15"><rect x="10" y="120" width="400" height="112" fill="#1b5fc4" fill-opacity=".16"/><path d="M10 120H410" stroke="#1b5fc4" stroke-width="3"/><path d="M210 10V232" stroke="currentColor" stroke-dasharray="6 5"/><path d="M100 10L210 120" stroke="#c0392b" stroke-width="3"/><path d="M210 120L279 230" stroke="#1e8449" stroke-width="3"/><path d="M210 120L320 10" stroke="#d68910" stroke-width="1.8"/><path d="M182 92A40 40 0 0 1 210 80" stroke="#7d3c98" stroke-width="2.6" fill="none"/><path d="M210 170A50 50 0 0 0 237 162" stroke="#7d3c98" stroke-width="2.6" fill="none"/><g font-weight="700"><text x="180" y="76" fill="#7d3c98">i₁</text><text x="218" y="192" fill="#7d3c98">i₂</text><text x="20" y="104" fill="currentColor">air (n₁ = 1)</text><text x="20" y="150" fill="currentColor">eau (n₂ = 1,33)</text><text x="300" y="54" fill="#d68910">réfléchi</text><text x="286" y="216" fill="#1e8449">réfracté</text><text x="40" y="34" fill="#c0392b">incident</text></g></svg>
+cap:De l'air vers l'eau : i₂ < i₁, le rayon se rapproche de la normale ; une petite partie de la lumière est réfléchie.
+**Conséquences** : un bâton plongé dans l'eau paraît **brisé** ; une piscine semble moins profonde ; le pêcheur au harpon doit viser **sous** le poisson qu'il voit.
+= 4. Applications
+|Réflexion|Réfraction|
+|rétroviseur, périscope, catadioptre|loupe, lunettes, appareil photo|
+|fours et centrales solaires|œil, microscope|
+|fibre optique (réflexion totale)|arc-en-ciel (avec dispersion)|
+=meth Méthode : tracer un rayon réfléchi
+Tracer la **normale** en $I$ ; mesurer $i$ au rapporteur à partir d'elle ; reporter le même angle de l'autre côté.
+=piege Pièges à éviter
+- Mesurer l'angle entre le rayon et le **miroir** au lieu de la normale.
+- Croire que l'image se forme **sur** le miroir : elle est derrière, à la même distance.
+=exo Exercices corrigés
+E Un rayon fait un angle de 35° avec la normale d'un miroir. Angle de réflexion ? Angle entre le rayon incident et le rayon réfléchi ?
+C **35°** ; **70°**.
+E Un rayon fait un angle de 25° avec la surface du miroir. Calculer $i$ et $r$.
+C $i=90-25=\mathbf{65°}=r$.
+E Un enfant est à 1,5 m d'un miroir. À quelle distance est-il de son image ? Il recule de 0,5 m : nouvelle distance ?
+C **3 m** ; $2\times2=\mathbf4$ **m**.
+E Pourquoi le mot AMBULANCE est-il écrit à l'envers à l'avant du véhicule ?
+C Dans le rétroviseur, l'image est **symétrique** : le conducteur le lit à l'endroit.
+E Un rayon passe de l'air dans l'eau avec un angle d'incidence de 40°. L'angle de réfraction est-il plus grand ou plus petit ? Et si le rayon arrive selon la normale ?
+C **Plus petit** (environ 29°). // Il n'est **pas dévié**.
+E Un miroir et une feuille blanche renvoient la lumière. Pourquoi ne se voit-on pas dans la feuille ?
+C Sa surface irrégulière **diffuse** la lumière dans toutes les directions ; pas d'image.
+E Un rayon arrive sur un premier miroir avec $i=30°$, puis frappe un second miroir perpendiculaire au premier. Que vaut l'angle d'incidence sur le second ? Que dire du rayon final ?
+C $90-30=\mathbf{60°}$ ; il repart **parallèle** au rayon initial, en sens inverse.

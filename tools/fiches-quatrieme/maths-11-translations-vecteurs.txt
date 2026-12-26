@@ -1,0 +1,44 @@
+# Translations et vecteurs | ➡️
+= À retenir
+- Un **vecteur** $\overrightarrow{AB}$ est défini par une **direction** (celle de $(AB)$), un **sens** (de $A$ vers $B$) et une **longueur** $AB$.
+- $\overrightarrow{AB}=\overrightarrow{CD}$ équivaut à : $ABDC$ est un **parallélogramme** (attention à l'ordre des lettres).
+- La **translation** de vecteur $\overrightarrow{AB}$ fait glisser chaque point $M$ en $M'$ tel que $\overrightarrow{MM'}=\overrightarrow{AB}$.
+- Elle **conserve** les longueurs, les angles, les aires, le parallélisme et l'alignement ; l'image d'une droite est une droite **parallèle**.
+- **Relation de Chasles** : $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$.
+= Vocabulaire clé
+- **Vecteur nul** $\vec0=\overrightarrow{AA}$. **Vecteur opposé** : $-\overrightarrow{AB}=\overrightarrow{BA}$. **Origine**, **extrémité**.
+- **Image** d'un point : le point obtenu.
+= 1. Image d’une figure
+repere: -1 10 -1 7 ; poly b 0 0 3 0 1 2 ; poly r 5 3 8 3 6 5 ; vec 0 0 5 3 v u ; vec 3 0 8 3 v - ; vec 1 2 6 5 v -
+cap:Le triangle rouge est l'image du bleu par la translation de vecteur u : tous les points glissent de la même façon.
+**Construire l'image $M'$** : tracer le parallélogramme $ABM'M$ (au compas : reporter $AB$ à partir de $M$ et $AM$ à partir de $B$).
+= 2. Égalité de vecteurs et milieu
+$I$ milieu de $[AB]$ équivaut à $\overrightarrow{AI}=\overrightarrow{IB}$, ou à $\overrightarrow{IA}+\overrightarrow{IB}=\vec0$.
+$ABCD$ parallélogramme équivaut à $\overrightarrow{AB}=\overrightarrow{DC}$.
+= 3. Somme de vecteurs
+- **Bout à bout** (Chasles) : $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$.
+- **Même origine** : $\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}$, où $ABCD$ est un parallélogramme.
+repere: -1 7 -1 5 ; vec 0 0 4 1 b AB ; vec 4 1 5 4 v BC ; vec 0 0 5 4 r AC
+cap:Bout à bout : aller de A à B, puis de B à C, revient à aller de A à C.
+=ex Exemple résolu
+$\overrightarrow{MN}+\overrightarrow{PQ}+\overrightarrow{NP}=\overrightarrow{MN}+\overrightarrow{NP}+\overrightarrow{PQ}=\mathbf{\overrightarrow{MQ}}$.
+=meth Méthode : montrer un parallélogramme
+Prouver l'égalité de deux vecteurs portés par des côtés opposés : $\overrightarrow{AB}=\overrightarrow{DC}$.
+=piege Pièges à éviter
+- $\overrightarrow{AB}=\overrightarrow{CD}$ donne le parallélogramme $AB\mathbf{DC}$, pas $ABCD$.
+- $AB+BC=AC$ en **longueurs** est faux si les points ne sont pas alignés dans cet ordre.
+=exo Exercices corrigés
+E $ABCD$ est un parallélogramme de centre $O$. Citer un vecteur égal à $\overrightarrow{AB}$, à $\overrightarrow{AD}$, à $\overrightarrow{AO}$, et l'opposé de $\overrightarrow{BC}$.
+C $\overrightarrow{DC}$ ; $\overrightarrow{BC}$ ; $\overrightarrow{OC}$ ; $\overrightarrow{CB}$ (ou $\overrightarrow{DA}$).
+E Simplifier : $\overrightarrow{AC}+\overrightarrow{CD}$ ; $\overrightarrow{EF}+\overrightarrow{FE}$ ; $\overrightarrow{AB}-\overrightarrow{CB}$ ; $\overrightarrow{BC}+\overrightarrow{AB}$.
+C $\overrightarrow{AD}$ ; $\vec0$ ; $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$ ; $\overrightarrow{AC}$.
+E La translation de vecteur $\overrightarrow{AB}$ transforme $C$ en $D$ et $E$ en $F$. Montrer que $CDFE$ est un parallélogramme.
+C $\overrightarrow{CD}=\overrightarrow{AB}$ et $\overrightarrow{EF}=\overrightarrow{AB}$, donc $\overrightarrow{CD}=\overrightarrow{EF}$ : $CDFE$ est un parallélogramme.
+E Un cercle de centre $O$ et de rayon 3 cm est transformé par une translation. Nature, centre et rayon de l'image ?
+C Un cercle de rayon **3 cm**, de centre $O'$, image de $O$.
+E $ABC$ est un triangle. Construire $D$ tel que $\overrightarrow{AD}=\overrightarrow{AB}+\overrightarrow{AC}$. Nature de $ABDC$ ?
+C On construit le parallélogramme de côtés $[AB]$ et $[AC]$ : $ABDC$ est un **parallélogramme**.
+E Les droites $(d)$ et $(d')$ sont perpendiculaires. Que dire de leurs images par une translation ?
+C Elles sont **perpendiculaires** : la translation conserve les angles.
+E [Problème] Une pirogue va de $A$ à $B$, puis de $B$ à $C$, puis revient de $C$ à $A$. Écrire la somme des déplacements. Que signifie-t-elle ?
+C $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CA}=\overrightarrow{AA}=\vec0$ : la pirogue est **revenue** à son point de départ.

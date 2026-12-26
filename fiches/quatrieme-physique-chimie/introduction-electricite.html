@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Introduction à l’électricité – Fiche leçon Quatrième · Sciences physiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">💡</div><h1>Physique · Introduction à l’électricité</h1><p>Fiche leçon · Quatrième · Sciences physiques · Chapitre 5 · 6 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/quatrieme/physique-chimie/#fiches">← Sciences physiques, Quatrième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Un <b>circuit électrique</b> simple comprend un <b>générateur</b> (pile), un <b>récepteur</b> (lampe), un <b>interrupteur</b> et des <b>fils</b>.</li>
+<li>Le courant passe seulement si le circuit est <b>fermé</b>.</li>
+<li>Sens <b>conventionnel</b> du courant : hors du générateur, de la borne <b>+</b> vers la borne <b>−</b>.</li>
+<li><b>Conducteurs</b> (métaux, graphite, eau salée) et <b>isolants</b> (plastique, verre, bois sec, air).</li>
+<li>L'<b>intensité</b> se mesure en <b>ampères</b> avec un ampèremètre en <b>série</b> ; la <b>tension</b> en <b>volts</b> avec un voltmètre en <b>dérivation</b>.</li>
+</ul>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Dipôle</b> : appareil à deux bornes. <b>Court-circuit</b> : fil reliant directement les deux bornes d'un générateur : danger.</li>
+<li><b>Électrolyte</b> : solution conductrice. <b>Fusible</b>, <b>disjoncteur</b> : protections.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Schématiser un circuit</h2>
+<div class="tbl"><table>
+<tr><th>Élément</th><th>Symbole</th></tr>
+<tr><td>pile</td><td>un grand trait (+) et un petit trait épais (−)</td></tr>
+<tr><td>lampe</td><td>cercle avec une croix</td></tr>
+<tr><td>interrupteur</td><td>trait couché (fermé) ou levé (ouvert)</td></tr>
+<tr><td>moteur</td><td>cercle avec M</td></tr>
+<tr><td>résistance</td><td>rectangle</td></tr>
+</table></div>
+<div class="fig"><svg viewBox="0 0 420 220" role="img" aria-label="Schéma d'un circuit avec pile, interrupteur et lampe" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M200 40H70V180H180M228 180H350V40H214M200 22V58M214 31V49"/><circle cx="350" cy="110" r="20" fill="var(--card,#fff)"/><path d="M336 96L364 124M364 96L336 124"/><path d="M180 180L222 162"/></g><circle cx="180" cy="180" r="4" fill="currentColor"/><circle cx="228" cy="180" r="4" fill="currentColor"/><path d="M130 40H112M122 34L110 40L122 46" stroke="#c0392b" stroke-width="3" fill="none"/><g fill="currentColor"><text x="186" y="18">+</text><text x="218" y="24">−</text><text x="378" y="114">L</text><text x="196" y="204">interrupteur (ouvert)</text></g><text x="104" y="28" fill="#c0392b" font-weight="700">I</text><text x="78" y="112" fill="#1b5fc4" font-size="13">électrons : sens contraire de I</text></svg>
+<p class="cap">Le courant I sort par la borne + ; ici l'interrupteur est ouvert, la lampe est éteinte.</p></div>
+</section>
+<section class="box"><h2>2. Série et dérivation</h2>
+<div class="fig"><svg viewBox="0 0 440 220" role="img" aria-label="Montage en série et montage en dérivation" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M88 40H30V160H180V40H102"/><path d="M88 28V52" stroke-width="3"/><path d="M102 33V47" stroke-width="6"/><path d="M308 40H250V160H410V40H322M330 40V160" /><path d="M308 28V52" stroke-width="3"/><path d="M322 33V47" stroke-width="6"/></g><g fill="#ffe08a" stroke="currentColor" stroke-width="2.2"><circle cx="70" cy="160" r="15"/><circle cx="140" cy="160" r="15"/><circle cx="330" cy="104" r="15"/><circle cx="410" cy="104" r="15"/></g><g stroke="#1c2430" stroke-width="2"><path d="M60 150L80 170M80 150L60 170M130 150L150 170M150 150L130 170M320 94L340 114M340 94L320 114M400 94L420 114M420 94L400 114"/></g><g fill="#c0392b"><circle cx="330" cy="40" r="4.5"/><circle cx="330" cy="160" r="4.5"/></g><g fill="currentColor" text-anchor="middle"><text x="78" y="26">+</text><text x="114" y="26">−</text><text x="298" y="26">+</text><text x="342" y="28" fill="#c0392b">nœud</text><text x="105" y="205" font-weight="700">série</text><text x="330" y="205" font-weight="700">dérivation</text></g></svg>
+<p class="cap">À gauche, les deux lampes sont sur la même boucle ; à droite, chacune a sa propre branche.</p></div>
+<p>En <b>série</b>, une lampe grillée éteint tout ; en <b>dérivation</b> (la maison), les autres restent allumées.</p>
+</section>
+<section class="box"><h2>3. Les effets du courant</h2>
+<div class="tbl"><table>
+<tr><th>Effet</th><th>Exemple</th></tr>
+<tr><td>calorifique</td><td>fer à repasser</td></tr>
+<tr><td>lumineux</td><td>lampe</td></tr>
+<tr><td>magnétique</td><td>boussole déviée, moteur</td></tr>
+<tr><td>chimique</td><td>recharge de batterie</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>4. Mesurer</h2>
+<div class="fig"><svg viewBox="0 0 420 190" role="img" aria-label="Ampèremètre en série avec une lampe" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.4"><path d="M200 36H60V154H130M174 154H250M290 154H360V36H214M200 18V54M214 27V45"/><circle cx="152" cy="154" r="22"/><circle cx="270" cy="154" r="20"/><path d="M256 140L284 168M284 140L256 168"/></g><g fill="currentColor" text-anchor="middle"><text x="152" y="160" font-size="18" font-weight="700">A</text><text x="122" y="146">+</text><text x="184" y="146">−</text><text x="186" y="16">+</text><text x="224" y="20">−</text></g><path d="M118 36H102M112 30L100 36L112 42" stroke="#c0392b" stroke-width="3" fill="none"/><text x="110" y="24" fill="#c0392b" font-weight="700" text-anchor="middle">I</text></svg>
+<p class="cap">L'ampèremètre se place en série ; le courant entre par sa borne + (ou « A ») et sort par la borne − (ou « COM »).</p></div>
+<p>En <b>série</b>, l'intensité est la même partout. Aux bornes d'une pile neuve : 1,5 V ; prise de la maison au Sénégal : <b>230 V</b>.</p>
+</section>
+<section class="box"><h2>5. Sécurité</h2>
+<p>Ne jamais toucher un appareil avec les mains mouillées ; ne pas introduire d'objet dans une prise ; couper le disjoncteur avant de changer une ampoule ; ne pas surcharger une multiprise ; ne pas s'approcher d'un fil tombé à terre. En cas d'accident : <b>couper le courant</b> avant de toucher la victime, puis appeler les secours (15 ou 18).</p>
+</section>
+<section class="box meth"><h2>Méthode : trouver une panne</h2>
+<p>Vérifier dans l'ordre : pile usée ? lampe grillée ? mauvais contact ? fil coupé ? interrupteur ouvert ? Remplacer un seul élément à la fois.</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Interrupteur <b>ouvert</b> = courant <b>arrêté</b>.</li>
+<li>Croire qu'il suffit d'un seul fil : il faut une boucle.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Schématiser un circuit avec une pile, un interrupteur fermé et deux lampes en série. Flécher le courant.</p>
+<details><summary>Voir le corrigé</summary><p>Une seule boucle ; flèche sortant de la borne <b>+</b>.</p></details>
+<h3>Exercice 2</h3><p>Conducteurs ou isolants ? clé en fer, règle en plastique, mine de crayon, verre, pièce de monnaie, coton sec.</p>
+<details><summary>Voir le corrigé</summary><p>Conducteurs : clé, mine, pièce. Isolants : règle, verre, coton sec.</p></details>
+<h3>Exercice 3</h3><p>Une lampe ne s'allume pas. Citer quatre causes possibles.</p>
+<details><summary>Voir le corrigé</summary><p>Pile usée ; lampe grillée ; interrupteur ouvert ; fil coupé ou mauvais contact.</p></details>
+<h3>Exercice 4</h3><p>Deux lampes sont en dérivation. On dévisse l'une. Que fait l'autre ? Et si elles étaient en série ?</p>
+<details><summary>Voir le corrigé</summary><p>Elle <b>reste allumée</b> ; en série, elle s'<b>éteint</b>.</p></details>
+<h3>Exercice 5</h3><p>Convertir : 0,25 A en mA ; 1 200 mV en V. Dans un circuit série, l'ampèremètre indique 0,25 A avant la lampe. Et après ?</p>
+<details><summary>Voir le corrigé</summary><p>250 mA ; 1,2 V.</p><p><b>0,25 A</b> aussi.</p></details>
+<h3>Exercice 6</h3><p>Pourquoi un électricien porte-t-il des chaussures à semelle de caoutchouc et utilise-t-il des outils à manche en plastique ?</p>
+<details><summary>Voir le corrigé</summary><p>Ce sont des <b>isolants</b> : ils empêchent le courant de traverser son corps.</p></details>
+</section>
+<div><a class="back" href="poids-masse.html">← Physique · Poids, relation entre poids et masse</a> <a class="back" href="sources-recepteurs-lumiere.html">Physique · Sources et récepteurs de lumière →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres du fascicule de sciences physiques de 4e (projet ADEM-Dakar, ministère de l’Éducation nationale, 2017). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

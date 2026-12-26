@@ -140,7 +140,7 @@ def indexer_portail(root, existing, exists=None):
                 matter=PureName(m["u"])
                 mterms=f"{terms} {label} {MATIERE_ALIASES.get(matter,matter.replace('-',' '))}"
                 context=f"{level} · {label}"
-                if nid in ("sixieme","cinquieme","quatrieme"):
+                if nid in ("sixieme","cinquieme","quatrieme") and "/fiches/" not in source.read_text(encoding="utf-8"):
                     add(f"{context} — Fiches et exercices en préparation",m["u"],mterms+" fiches exercices préparation","Matière")
                 else:
                     add(f"{context} — Catalogue",m["u"],mterms+" catalogue fiches exercices" if nid in ("bfem","seconde","premiere") else mterms+" sujets corrigés annales catalogue","Matière")

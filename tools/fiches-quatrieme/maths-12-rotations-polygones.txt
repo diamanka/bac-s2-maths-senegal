@@ -1,0 +1,43 @@
+# Rotations et polygones réguliers | 🔄
+= À retenir
+- Une **rotation** est définie par un **centre** $O$, un **angle** $\alpha$ et un **sens** (direct : contraire des aiguilles d'une montre, ou indirect).
+- $M'$ est l'image de $M$ : $OM'=OM$ et $\widehat{MOM'}=\alpha$. Le centre est **invariant**.
+- Elle conserve longueurs, angles, aires, alignement, parallélisme. Rotation de 180° = **symétrie centrale**.
+- Un **polygone régulier** a tous ses côtés égaux et tous ses angles égaux ; il est **inscrit** dans un cercle.
+- Angle au centre : $\dfrac{360°}n$ ; angle intérieur : $180°-\dfrac{360°}n$.
+= Formules à connaître
+|Polygone régulier|$n$|Angle au centre|Angle intérieur|
+|triangle équilatéral|3|120°|60°|
+|carré|4|90°|90°|
+|pentagone|5|72°|108°|
+|hexagone|6|60°|120°|
+|octogone|8|45°|135°|
+Périmètre : $n\times c$. Somme des angles d'un polygone à $n$ côtés : $(n-2)\times180°$.
+= 1. Construire l’image d’un point
+1. Tracer la demi-droite $[OM)$. 2. Construire l'angle $\alpha$ dans le bon sens avec le rapporteur. 3. Reporter $OM$ au compas sur la nouvelle demi-droite.
+svg:<svg viewBox="0 0 420 220" role="img" aria-label="Rotation de centre O et d'angle 60 degrés" font-family="system-ui,sans-serif" font-size="15"><path d="M110 180H290M110 180L200 24.1" stroke="currentColor" stroke-width="2"/><path d="M290 180A180 180 0 0 0 200 24.1" fill="none" stroke="#1b5fc4" stroke-width="2" stroke-dasharray="6 4"/><path d="M160 180A50 50 0 0 0 135 136.7" fill="none" stroke="#c0392b" stroke-width="2.6"/><path d="M149 134L134 136L138 151" fill="none" stroke="#c0392b" stroke-width="2.6"/><g fill="#c0392b"><circle cx="110" cy="180" r="4.5"/><circle cx="290" cy="180" r="4.5"/><circle cx="200" cy="24.1" r="4.5"/></g><g fill="currentColor" font-weight="700"><text x="92" y="196">O</text><text x="296" y="196">M</text><text x="208" y="22">M'</text><text x="166" y="154" fill="#c0392b">60°</text></g></svg>
+cap:Rotation de centre O, d'angle 60°, dans le sens direct : OM' = OM.
+= 2. Construire un hexagone régulier
+Tracer un cercle de rayon $r$ ; reporter $r$ **six fois** au compas sur le cercle : le côté de l'hexagone est égal au rayon.
+svg:<svg viewBox="0 0 420 200" role="img" aria-label="Hexagone régulier inscrit dans un cercle" font-family="system-ui,sans-serif" font-size="14"><circle cx="210" cy="100" r="86" fill="none" stroke="#1b5fc4" stroke-width="2"/><path d="M296 100L253 25.5L167 25.5L124 100L167 174.5L253 174.5Z" fill="#f4b400" fill-opacity=".3" stroke="currentColor" stroke-width="2.4"/><path d="M210 100H296M210 100L253 25.5" stroke="#c0392b" stroke-width="2.4"/><g fill="currentColor"><text x="222" y="92" fill="#c0392b" font-weight="700">60°</text><text x="246" y="118">r</text><text x="284" y="58">r</text><text x="198" y="116" font-weight="700">O</text></g></svg>
+cap:Chaque triangle formé par O et deux sommets voisins est équilatéral.
+=meth Méthode : construire un polygone régulier à n côtés
+Cercle ; angle au centre $\dfrac{360}n$ répété $n$ fois au rapporteur ; relier les points.
+=piege Pièges à éviter
+- Oublier le **sens** de la rotation.
+- Croire qu'un losange est régulier : ses angles peuvent être différents.
+=exo Exercices corrigés
+E $OM=4$ cm. $M'$ est l'image de $M$ par la rotation de centre $O$ et d'angle 90°. Donner $OM'$, la nature de $OMM'$ et ses angles.
+C $4$ cm ; rectangle **isocèle** en $O$ ; 90°, 45°, 45°.
+E Angle au centre et angle intérieur d'un polygone régulier à 9 côtés, puis à 12 côtés.
+C 40° et **140°** ; 30° et **150°**.
+E Un polygone régulier a un angle au centre de 24°. Combien a-t-il de côtés ?
+C $360\div24=\mathbf{15}$.
+E $ABCD$ est un carré de centre $O$ (sens direct). Quelle est l'image de $A$, de $[AB]$ et du carré par la rotation de centre $O$, d'angle 90°, sens direct ?
+C $B$ ; $[BC]$ ; le carré **lui-même**.
+E Par une rotation, le segment $[AB]$ de 5 cm a pour image $[A'B']$. Que vaut $A'B'$ ? Les droites $(AB)$ et $(A'B')$ sont-elles toujours parallèles ?
+C **5 cm** ; **non** (seulement pour un angle de 180°, ou si l'on ne tourne pas).
+E Un hexagone régulier est inscrit dans un cercle de rayon 7 cm. Périmètre de l'hexagone ? Longueur du cercle ($\pi\approx3{,}14$) ?
+C $6\times7=\mathbf{42}$ cm ; $2\times3{,}14\times7\approx\mathbf{44}$ cm.
+E [Problème] La grande aiguille d'une montre tourne autour du centre. De quel angle en 20 minutes ? Et la petite aiguille en 2 heures ?
+C $360\times\dfrac{20}{60}=\mathbf{120°}$ ; $360\times\dfrac2{12}=\mathbf{60°}$, dans le sens **indirect**.

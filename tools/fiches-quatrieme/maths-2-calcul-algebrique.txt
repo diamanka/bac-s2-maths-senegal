@@ -1,0 +1,53 @@
+# Calcul algébrique | 🔤
+= À retenir
+- **Expression littérale** : calcul où des lettres remplacent des nombres.
+- **Réduire** : regrouper les termes de même partie littérale : $3x+5x=8x$, mais $3x+5$ ne se réduit pas.
+- **Développer** : transformer un produit en somme ; **factoriser** : transformer une somme en produit.
+- Trois **égalités remarquables** : $(a+b)^2$, $(a-b)^2$, $(a+b)(a-b)$.
+- Un signe « − » devant une parenthèse change **tous** les signes à l'intérieur.
+= Formules à connaître
+|Développer →|Forme développée|
+|$k(a+b)$|$ka+kb$|
+|$(a+b)(c+d)$|$ac+ad+bc+bd$|
+|$(a+b)^2$|$a^2+2ab+b^2$|
+|$(a-b)^2$|$a^2-2ab+b^2$|
+|$(a+b)(a-b)$|$a^2-b^2$|
+On lit ces lignes de gauche à droite pour développer, de droite à gauche pour factoriser.
+= Vocabulaire clé
+- **Monôme** : $-3x^2$ ; **coefficient** : $-3$ ; **degré** : $2$. **Polynôme** : somme de monômes.
+- **Facteur commun** : facteur présent dans chaque terme. **Valeur numérique** : résultat quand on remplace la lettre.
+= 1. L'égalité (a + b)² avec des aires
+svg:<svg viewBox="0 0 420 230" role="img" aria-label="Carré de côté a plus b découpé" font-family="system-ui,sans-serif" font-size="16"><g stroke="currentColor" stroke-width="2"><rect x="110" y="24" width="120" height="120" fill="#1b5fc4" fill-opacity=".35"/><rect x="230" y="24" width="60" height="120" fill="#b9770e" fill-opacity=".35"/><rect x="110" y="144" width="120" height="60" fill="#b9770e" fill-opacity=".35"/><rect x="230" y="144" width="60" height="60" fill="#1e8449" fill-opacity=".35"/></g><g fill="currentColor" text-anchor="middle" font-weight="700"><text x="170" y="90">a²</text><text x="260" y="90">ab</text><text x="170" y="180">ab</text><text x="260" y="180">b²</text></g><g fill="currentColor" text-anchor="middle"><text x="170" y="17">a</text><text x="260" y="17">b</text><text x="96" y="90">a</text><text x="96" y="180">b</text></g></svg>
+cap:Le grand carré de côté a + b contient a², b² et deux rectangles d'aire ab.
+= 2. Développer et réduire
+=ex Exemple résolu
+$A=3(2x-1)-(x-4)=6x-3-x+4=\mathbf{5x+1}$. $B=(x+3)(2x-5)=2x^2-5x+6x-15=\mathbf{2x^2+x-15}$. $C=(3x-2)^2=\mathbf{9x^2-12x+4}$.
+= 3. Factoriser
+1. Chercher un **facteur commun**. 2. Sinon, reconnaître une **égalité remarquable**.
+=ex Exemple résolu
+$6x^2-9x=\mathbf{3x(2x-3)}$. $(x+1)(x-2)+3(x+1)=(x+1)(x-2+3)=\mathbf{(x+1)^2}$. $x^2-49=\mathbf{(x-7)(x+7)}$. $4x^2+20x+25=\mathbf{(2x+5)^2}$.
+= 4. Calcul mental
+$101^2=(100+1)^2=10\,201$ ; $99\times101=100^2-1=9\,999$ ; $98^2=(100-2)^2=9\,604$.
+=meth Méthode : vérifier un calcul littéral
+Remplacer la lettre par une petite valeur ($x=1$ ou $2$) dans l'expression de départ et dans le résultat : on doit trouver le même nombre.
+=piege Pièges à éviter
+- $(a+b)^2\ne a^2+b^2$. $-(x-4)=-x+4$, pas $-x-4$.
+- $x\times x=x^2$ et $x+x=2x$.
+- $3x^2$ : seul $x$ est au carré ; $(3x)^2=9x^2$.
+=exo Exercices corrigés
+E Réduire : $5x-3+2x+7$ ; $4a^2-a+3a^2+6a$ ; $-(2x-5)+3x$.
+C $7x+4$ ; $7a^2+5a$ ; $x+5$.
+E Développer et réduire : $2(3x-4)+5$ ; $(x-2)(x+6)$ ; $(2x+1)(3x-4)$.
+C $6x-3$ ; $x^2+4x-12$ ; $6x^2-5x-4$.
+E Développer : $(x+5)^2$ ; $(4x-1)^2$ ; $(2x+3)(2x-3)$ ; $\left(x-\dfrac12\right)^2$.
+C $x^2+10x+25$ ; $16x^2-8x+1$ ; $4x^2-9$ ; $x^2-x+\dfrac14$.
+E Factoriser : $7x+21$ ; $5x^2-15x$ ; $(x-3)(x+2)-(x-3)(4-x)$.
+C $7(x+3)$ ; $5x(x-3)$ ; $(x-3)(x+2-4+x)=(x-3)(2x-2)=\mathbf{2(x-3)(x-1)}$.
+E Factoriser : $x^2-64$ ; $9x^2+6x+1$ ; $25-10x+x^2$ ; $(x+1)^2-16$.
+C $(x-8)(x+8)$ ; $(3x+1)^2$ ; $(5-x)^2$ ; $(x+1-4)(x+1+4)=(x-3)(x+5)$.
+E Soit $F=(x+4)^2-(x+4)(2x-1)$. Développer, factoriser, puis calculer $F$ pour $x=5$.
+C $F=x^2+8x+16-2x^2-7x+4=\mathbf{-x^2+x+20}$. // $F=(x+4)(x+4-2x+1)=\mathbf{(x+4)(5-x)}$. // Pour $x=5$ : $\mathbf0$.
+E Calculer sans machine : $103^2$ ; $97\times103$ ; $57^2-43^2$.
+C $10\,609$ ; $9\,991$ ; $(57-43)(57+43)=14\times100=\mathbf{1\,400}$.
+E [Problème] Un champ carré de côté $x$ mètres est agrandi de 10 m en longueur et réduit de 10 m en largeur. Son aire change-t-elle ?
+C Nouvelle aire : $(x+10)(x-10)=x^2-100$ : elle **diminue de 100 m²**, quel que soit $x$ (avec $x>10$).

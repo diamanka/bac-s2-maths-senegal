@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physique · Masse, masse volumique et densité – Fiche leçon Quatrième · Sciences physiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">⚖️</div><h1>Physique · Masse, masse volumique et densité</h1><p>Fiche leçon · Quatrième · Sciences physiques · Chapitre 3 · 6 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/quatrieme/physique-chimie/#fiches">← Sciences physiques, Quatrième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>La <b>masse</b> \(m\) mesure la quantité de matière ; unité : <b>kg</b> ; instrument : <b>balance</b>. Elle ne dépend pas du lieu.</li>
+<li><b>Masse volumique</b> : \(\rho=\dfrac mV\) ; unités : kg/m³ ou g/cm³. Elle <b>caractérise</b> un corps pur.</li>
+<li><b>Densité</b> d'un solide ou liquide : \(d=\dfrac{\rho}{\rho_{eau}}\), <b>sans unité</b>. \(\rho_{eau}=1\) g/cm³ \(=1\,000\) kg/m³.</li>
+<li>\(d&lt;1\) : le corps <b>flotte</b> sur l'eau ; \(d&gt;1\) : il <b>coule</b>.</li>
+<li>Dans un mélange de liquides non miscibles, le <b>moins dense</b> est au-dessus.</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>On cherche</th><th>Formule</th></tr>
+<tr><td>masse volumique</td><td>\(\rho=\dfrac mV\)</td></tr>
+<tr><td>masse</td><td>\(m=\rho\times V\)</td></tr>
+<tr><td>volume</td><td>\(V=\dfrac m\rho\)</td></tr>
+<tr><td>densité</td><td>\(d=\dfrac{\rho}{\rho_{eau}}\)</td></tr>
+<tr><td>conversion</td><td>\(1\) g/cm³ \(=1\) kg/L \(=1\,000\) kg/m³</td></tr>
+</table></div>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Homogène</b> : même matière partout. <b>Tare</b> : masse du récipient vide. <b>Miscible</b> : qui se mélange.</li>
+<li><b>Balance</b> de Roberval (deux plateaux et masses marquées), électronique, romaine.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Mesurer une masse</h2>
+<p><b>Double pesée</b> ou balance électronique. Pour un liquide : peser le récipient vide \(m_1\), puis plein \(m_2\) ; \(m=m_2-m_1\).</p>
+</section>
+<section class="box"><h2>2. Masse volumique</h2>
+<div class="tbl"><table>
+<tr><th>Corps</th><th>\(\rho\) (g/cm³)</th><th>Corps</th><th>\(\rho\) (g/cm³)</th></tr>
+<tr><td>liège</td><td>0,24</td><td>aluminium</td><td>2,7</td></tr>
+<tr><td>huile d'arachide</td><td>0,92</td><td>fer</td><td>7,8</td></tr>
+<tr><td>glace</td><td>0,92</td><td>cuivre</td><td>8,9</td></tr>
+<tr><td>eau</td><td>1</td><td>plomb</td><td>11,3</td></tr>
+<tr><td>eau de mer</td><td>1,03</td><td>or</td><td>19,3</td></tr>
+</table></div>
+<div class="fig"><svg viewBox="0 0 338 338" role="img" aria-label="Figure dans un repère orthonormé" font-family="sans-serif" font-size="14"><path d="M15 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M59 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M103 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M147 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M191 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M235 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M279 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M323 323V15" stroke="currentColor" stroke-opacity=".13"/><path d="M15 323H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 235H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 191H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 147H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 103H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 59H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 15H323" stroke="currentColor" stroke-opacity=".13"/><path d="M15 279H323M59 323V15" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><text x="47" y="294">0</text><text x="99" y="295">1</text><text x="46" y="240">1</text></g><path d="M42.7 323L156.8 15" stroke="#1b5fc4" stroke-width="2.6"/><text x="118.8" y="33" fill="#1b5fc4" font-weight="700">Al</text><path d="M15 319.5L323 36.1" stroke="#c0392b" stroke-width="2.6"/><text x="285" y="54.1" fill="#c0392b" font-weight="700">H</text></svg>
+<p class="cap">Masse (1 carreau = 1 g) selon le volume (1 carreau = 1 cm³) : aluminium (Al) et huile (H). La pente est la masse volumique.</p></div>
+</section>
+<section class="box ex"><h2>Exemple résolu : une bague en or ?</h2>
+<p>\(m=23{,}4\) g ; volume par déplacement d'eau : 3 cm³. \(\rho=\dfrac{23{,}4}3=7{,}8\) g/cm³ : c'est du <b>fer</b> (ou un alliage voisin), pas de l'or.</p>
+</section>
+<section class="box"><h2>3. Flotter ou couler</h2>
+<div class="fig"><svg viewBox="0 0 420 200" role="img" aria-label="Liquides superposés selon leur densité" font-family="system-ui,sans-serif" font-size="13"><path d="M120 20V180H230V20" fill="none" stroke="currentColor" stroke-width="2.6"/><rect x="122" y="50" width="106" height="60" fill="#f4b400" fill-opacity=".55"/><rect x="122" y="110" width="106" height="68" fill="#1b5fc4" fill-opacity=".4"/><rect x="140" y="32" width="26" height="24" fill="#b9770e" stroke="currentColor"/><rect x="185" y="154" width="24" height="24" fill="#5f7282" stroke="currentColor"/><g fill="currentColor"><text x="246" y="48">liège : 0,24</text><text x="246" y="84">huile : 0,92</text><text x="246" y="140">eau : 1</text><text x="246" y="174">fer : 7,8</text></g><g stroke="currentColor" stroke-width="1.1"><path d="M242 44L168 44M242 80H222M242 136H222M242 170H211"/></g></svg>
+<p class="cap">Du moins dense (en haut) au plus dense (en bas).</p></div>
+<p><b>Densité d'un gaz</b> : on compare à l'<b>air</b> (\(\rho_{air}\approx1{,}3\) g/L). Le butane, de densité 2 environ, s'accumule au <b>sol</b> : danger en cas de fuite.</p>
+</section>
+<section class="box meth"><h2>Méthode : identifier un corps</h2>
+<ol>
+<li>Mesurer \(m\).</li>
+<li>Mesurer \(V\).</li>
+<li>Calculer \(\rho\).</li>
+<li>Comparer au tableau.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>« Le fer est plus lourd que le bois » : il faut comparer à <b>volume égal</b>.</li>
+<li>Mélanger kg et cm³.</li>
+<li>Donner une unité à la densité.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Un cube de 5 cm d'arête a une masse de 337,5 g. Masse volumique ? Métal ?</p>
+<details><summary>Voir le corrigé</summary><p>\(V=125\) cm³ ; \(\rho=\mathbf{2{,}7}\) g/cm³ : <b>aluminium</b>.</p></details>
+<h3>Exercice 2</h3><p>Masse de 20 L d'huile d'arachide (\(\rho=0{,}92\) kg/L) ? Volume de 460 g de cette huile ?</p>
+<details><summary>Voir le corrigé</summary><p><b>18,4 kg</b> ; \(\dfrac{460}{0{,}92}=\mathbf{500}\) cm³.</p></details>
+<h3>Exercice 3</h3><p>Convertir : 7,8 g/cm³ en kg/m³ ; 920 kg/m³ en g/cm³. Densités correspondantes ?</p>
+<details><summary>Voir le corrigé</summary><p>7 800 ; 0,92. Densités : <b>7,8</b> et <b>0,92</b>.</p></details>
+<h3>Exercice 4</h3><p>Une bouteille vide pèse 350 g ; pleine d'eau, 1 850 g ; pleine d'un liquide, 1 535 g. Volume de la bouteille et densité du liquide ?</p>
+<details><summary>Voir le corrigé</summary><p>Eau : 1 500 g, donc <b>1 500 cm³</b> ; liquide : 1 185 g ; \(d=\mathbf{0{,}79}\) (alcool).</p></details>
+<h3>Exercice 5</h3><p>On verse dans un verre de l'eau, de l'huile et du mercure (\(d=13{,}6\)). Dans quel ordre se placent-ils ? Où se place une bille de fer ?</p>
+<details><summary>Voir le corrigé</summary><p>De haut en bas : huile, eau, mercure. La bille de fer (7,8) <b>flotte sur le mercure</b>, sous l'eau.</p></details>
+<h3>Exercice 6</h3><p>La glace flotte sur l'eau. Que peut-on dire de sa densité ? Quel volume occupent 460 g de glace ?</p>
+<details><summary>Voir le corrigé</summary><p>Elle est inférieure à 1 ; \(\dfrac{460}{0{,}92}=\mathbf{500}\) cm³, alors que 460 g d'eau occupent 460 cm³.</p></details>
+</section>
+<div><a class="back" href="grandeurs-mesures.html">← Physique · Grandeurs physiques et mesures</a> <a class="back" href="poids-masse.html">Physique · Poids, relation entre poids et masse →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres du fascicule de sciences physiques de 4e (projet ADEM-Dakar, ministère de l’Éducation nationale, 2017). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

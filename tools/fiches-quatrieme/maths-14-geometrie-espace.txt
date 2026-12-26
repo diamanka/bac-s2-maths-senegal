@@ -1,0 +1,52 @@
+# Géométrie dans l’espace | 🔺
+= À retenir
+- Solides de 4e : **pyramide** et **cône de révolution** ; rappel : cube, pavé, prisme, cylindre.
+- **Volume** d'une pyramide ou d'un cône : $\dfrac13\times\text{aire de la base}\times\text{hauteur}$.
+- **Aire latérale** du cône : $\pi\times r\times a$ ($a$ : **apothème** ou génératrice).
+- Deux droites de l'espace peuvent être sécantes, parallèles ou **non coplanaires**.
+- Une droite **perpendiculaire** à un plan est perpendiculaire à toutes les droites de ce plan passant par son pied.
+= Formules à connaître
+|Solide|Volume|Aire latérale|
+|pavé droit|$L\times l\times h$|périmètre de base × $h$|
+|prisme droit|base × $h$|périmètre de base × $h$|
+|cylindre|$\pi r^2h$|$2\pi rh$|
+|**pyramide**|$\dfrac13B\times h$|somme des aires des faces ; régulière : $\dfrac{\text{périmètre}\times\text{apothème}}2$|
+|**cône**|$\dfrac13\pi r^2h$|$\pi ra$, avec $a^2=r^2+h^2$|
+= Vocabulaire clé
+- **Sommet**, **base**, **hauteur**, **arête latérale**, **face latérale**. **Pyramide régulière** : base régulière et hauteur passant par le centre.
+- **Tétraèdre** : pyramide à base triangulaire. **Patron** : figure plane qui, pliée, donne le solide. **Perspective cavalière** : les arêtes cachées sont en pointillés.
+= 1. Les solides
+svg:<svg viewBox="0 0 440 230" role="img" aria-label="Pyramide à base carrée et cône" font-family="system-ui,sans-serif" font-size="14"><g fill="none" stroke="currentColor" stroke-width="2.3"><path d="M40 180H150L200 140L120 24Z M150 180L120 24"/><path d="M40 180L90 140H200M90 140L120 24" stroke-dasharray="6 4" stroke-width="1.6"/><path d="M330 28L262 176M330 28L398 176M262 176A68 20 0 0 0 398 176"/><path d="M262 176A68 20 0 0 1 398 176" stroke-dasharray="6 4" stroke-width="1.6"/></g><g stroke="#c0392b" stroke-width="2.4"><path d="M120 24V160M330 28V176"/><path d="M330 176H398" stroke="#1b5fc4"/></g><g fill="currentColor"><text x="104" y="22" font-weight="700">S</text><text x="314" y="24" font-weight="700">S</text><text x="126" y="110" fill="#c0392b" font-weight="700">h</text><text x="314" y="120" fill="#c0392b" font-weight="700">h</text><text x="354" y="170" fill="#1b5fc4" font-weight="700">r</text><text x="372" y="100" font-weight="700">a</text><text x="60" y="218">pyramide à base carrée</text><text x="276" y="218">cône de révolution</text></g></svg>
+cap:La hauteur h (rouge) est perpendiculaire à la base. Dans le cône : a² = r² + h².
+= 2. Calculs
+=ex Pyramide
+Base carrée de côté 6 cm, hauteur 10 cm : $V=\dfrac13\times36\times10=\mathbf{120}$ **cm³**.
+=ex Cône
+$r=3$ cm, $h=4$ cm : $a^2=9+16=25$, $a=5$ cm ; $V=\dfrac13\pi\times9\times4=12\pi\approx\mathbf{37{,}7}$ **cm³** ; aire latérale $=15\pi\approx\mathbf{47{,}1}$ **cm²**.
+= 3. Patron du cône
+C'est un **secteur circulaire** de rayon $a$, dont l'arc mesure $2\pi r$, et un disque de rayon $r$. Angle du secteur : $360°\times\dfrac ra$. Pour $r=3$, $a=5$ : $216°$.
+= 4. Droites et plans
+Dans un cube $ABCDEFGH$ : deux arêtes qui ne se coupent pas et ne sont pas parallèles sont **non coplanaires**. Une droite est parallèle à un plan si elle est parallèle à une droite de ce plan.
+=meth Méthode : unités
+1 dm³ = 1 L ; 1 m³ = 1 000 L ; 1 cm³ = 1 mL. Convertir **avant** de calculer.
+=piege Pièges à éviter
+- Oublier le $\dfrac13$ pour pyramide et cône.
+- Confondre hauteur $h$ et apothème $a$.
+- Croire qu'un angle droit de l'espace se voit toujours droit sur le dessin.
+=exo Exercices corrigés
+E Volume d'une pyramide de hauteur 9 cm dont la base est un rectangle de 5 cm sur 4 cm.
+C $\dfrac13\times20\times9=\mathbf{60}$ cm³.
+E Un cône a un rayon de 6 cm et une hauteur de 8 cm. Calculer l'apothème, l'aire latérale et le volume en fonction de $\pi$.
+C $a=\mathbf{10}$ cm ; $\mathbf{60\pi}$ cm² ; $\mathbf{96\pi}$ cm³.
+E Combien de faces, d'arêtes et de sommets a une pyramide à base hexagonale ?
+C **7** faces, **12** arêtes, **7** sommets.
+E Une pyramide a un volume de 80 cm³ et une base de 24 cm². Hauteur ?
+C $h=\dfrac{3\times80}{24}=\mathbf{10}$ cm.
+E Une pyramide régulière à base carrée a un côté de 10 cm et une hauteur de 12 cm. Calculer l'apothème des faces, l'aire latérale et l'aire totale.
+C $a^2=12^2+5^2=169$ : **13 cm** ; $\dfrac{40\times13}2=\mathbf{260}$ cm² ; $260+100=\mathbf{360}$ cm².
+E Quel est l'angle du patron d'un cône de rayon 4 cm et d'apothème 12 cm ?
+C $360\times\dfrac4{12}=\mathbf{120°}$.
+E [Problème] Un tas de mil a la forme d'un cône de 2 m de diamètre et 0,9 m de haut. Volume ($\pi\approx3{,}14$) ? Combien de sacs de 100 L peut-on remplir ?
+C $\dfrac13\times3{,}14\times1\times0{,}9=\mathbf{0{,}942}$ m³ $=942$ L : **9 sacs pleins**, et il reste 42 L.
+E Un cylindre et un cône ont même base et même hauteur. Combien de cônes d'eau faut-il pour remplir le cylindre ?
+C **3**, car le volume du cône est le tiers de celui du cylindre.

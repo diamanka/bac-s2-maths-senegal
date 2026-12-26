@@ -1,0 +1,44 @@
+# Droites remarquables dans un triangle | 🎯
+= À retenir
+- Les trois **médiatrices** se coupent au centre du **cercle circonscrit** (qui passe par les sommets).
+- Les trois **bissectrices** se coupent au centre du **cercle inscrit** (tangent aux trois côtés).
+- Les trois **hauteurs** se coupent à l'**orthocentre** $H$.
+- Les trois **médianes** se coupent au **centre de gravité** $G$, situé aux $\dfrac23$ de chaque médiane à partir du sommet : $AG=\dfrac23AI$.
+- Triangle **isocèle** en $A$ : hauteur, médiane, bissectrice issues de $A$ et médiatrice de $[BC]$ sont **confondues**. Triangle **équilatéral** : les quatre points sont confondus.
+= Définitions
+|Droite|Elle passe par|Propriété|
+|**médiatrice** d'un côté|le milieu du côté|perpendiculaire à ce côté ; points équidistants des extrémités|
+|**bissectrice** d'un angle|le sommet|partage l'angle en deux angles égaux|
+|**hauteur**|un sommet|perpendiculaire au côté opposé|
+|**médiane**|un sommet|passe par le milieu du côté opposé|
+= 1. Les figures
+svg:<svg viewBox="0 0 440 380" role="img" aria-label="Médiatrices, bissectrices, hauteurs et médianes" font-family="system-ui,sans-serif" font-size="13"><g fill="#1b5fc4" fill-opacity=".10" stroke="currentColor" stroke-width="2.2"><path d="M80 30L30 150H190Z"/><path d="M300 30L250 150H410Z"/><path d="M80 210L30 330H190Z"/><path d="M300 210L250 330H410Z"/></g><circle cx="110" cy="113.7" r="88" fill="none" stroke="#1b5fc4" stroke-width="1.8"/><g stroke="#c0392b" stroke-width="2"><path d="M110 60V168M40 84.6L125 120M104 118.5L160 67"/></g><circle cx="110" cy="113.7" r="4" fill="#c0392b"/><g stroke="#1e8449" stroke-width="2"><path d="M300 30L317 150M250 150L349 83.5M410 150L272.3 96.5"/></g><circle cx="311.6" cy="110.6" r="4" fill="#1e8449"/><circle cx="311.6" cy="110.6" r="39" fill="none" stroke="#1b5fc4" stroke-width="1.8"/><g stroke="#7d3c98" stroke-width="2"><path d="M80 210V330M30 330L122.5 256.4M190 330L53.4 273.5" /></g><circle cx="80" cy="284.2" r="4" fill="#7d3c98"/><g stroke="#b9770e" stroke-width="2"><path d="M300 210L330 330M250 330L355 270M410 330L275 270"/></g><circle cx="320" cy="290" r="4" fill="#b9770e"/><g fill="currentColor" text-anchor="middle" font-weight="700"><text x="110" y="222" fill-opacity="0">.</text><text x="110" y="16">médiatrices</text><text x="330" y="16">bissectrices</text><text x="110" y="356">hauteurs : H</text><text x="330" y="356">médianes : G</text></g></svg>
+cap:Les trois droites d'une même famille sont concourantes : elles se coupent en un seul point.
+= 2. Position des points
+- Orthocentre et centre du cercle circonscrit : à l'**intérieur** si les trois angles sont aigus, à l'**extérieur** si un angle est obtus.
+- Triangle **rectangle** : orthocentre = sommet de l'angle droit ; centre du cercle circonscrit = **milieu de l'hypoténuse**.
+- Centre de gravité et centre du cercle inscrit : **toujours** à l'intérieur.
+= 3. Le centre de gravité
+$I$ milieu de $[BC]$ : $AG=\dfrac23AI$, $GI=\dfrac13AI$, $AG=2GI$. Une plaque triangulaire tient en équilibre sur une pointe placée en $G$.
+=ex Exemple résolu
+$AI=9$ cm : $AG=\mathbf6$ **cm** et $GI=\mathbf3$ **cm**.
+=meth Méthode : prouver une perpendicularité
+Si une droite passe par un sommet et par l'orthocentre, c'est la troisième **hauteur** : elle est perpendiculaire au côté opposé.
+=piege Pièges à éviter
+- Confondre médiane et médiatrice : la médiane passe par un **sommet**.
+- Chercher la hauteur seulement à l'intérieur : dans un triangle obtusangle, elle tombe dehors.
+=exo Exercices corrigés
+E Compléter : la droite passant par $A$ et perpendiculaire à $(BC)$ est …; celle passant par $A$ et le milieu de $[BC]$ est … ; le centre du cercle inscrit est le point de rencontre des ….
+C La **hauteur** issue de $A$ ; la **médiane** issue de $A$ ; **bissectrices**.
+E $G$ est le centre de gravité de $ABC$, $J$ milieu de $[AC]$, $BG=5$ cm. Calculer $GJ$ et $BJ$.
+C $GJ=\mathbf{2{,}5}$ cm ; $BJ=\mathbf{7{,}5}$ cm.
+E Construire un triangle de côtés 6, 7 et 8 cm et son cercle circonscrit. Étapes ?
+C Tracer deux **médiatrices** ; leur point commun $O$ est le centre ; ouvrir le compas de $O$ à un sommet.
+E Dans un triangle $ABC$, les hauteurs issues de $B$ et de $C$ se coupent en $H$. Que dire de $(AH)$ ?
+C $H$ est l'orthocentre : $(AH)$ est la troisième hauteur, donc $(AH)\perp(BC)$.
+E $ABC$ est isocèle en $A$ et $I$ est le milieu de $[BC]$. Que peut-on dire de $(AI)$ ?
+C C'est à la fois médiane, **hauteur**, **bissectrice** de $\hat A$ et médiatrice de $[BC]$.
+E Un angle d'un triangle mesure 50°, un autre 70°. $I$ est le centre du cercle inscrit. Calculer l'angle $\widehat{BIC}$ si $\hat B=50°$ et $\hat C=70°$.
+C $\widehat{IBC}=25°$, $\widehat{ICB}=35°$ : $\widehat{BIC}=180-60=\mathbf{120°}$.
+E [Problème] Trois villages non alignés veulent un puits à égale distance de chacun. Où le creuser ? Et s'il doit être à égale distance des trois **routes** qui les relient ?
+C Au centre du cercle **circonscrit** (médiatrices). // Au centre du cercle **inscrit** (bissectrices).

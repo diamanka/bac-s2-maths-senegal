@@ -1,0 +1,45 @@
+# Inéquations et systèmes d’inéquations à une inconnue | 📉
+= À retenir
+- Une **inéquation** compare deux expressions avec $<$, $>$, $\le$ ou $\ge$ ; elle a en général une **infinité** de solutions.
+- On peut ajouter ou retrancher un même nombre, multiplier ou diviser par un même nombre **positif** sans changer le sens.
+- Si l'on multiplie ou divise par un nombre **négatif**, on **change le sens** de l'inégalité.
+- Résoudre un **système**, c'est trouver les nombres qui vérifient **toutes** les inéquations à la fois.
+- On représente les solutions sur une droite graduée.
+= Vocabulaire clé
+- **Strict** : $<$, $>$ ; **large** : $\le$, $\ge$. **Demi-droite** de solutions.
+- **Encadrement** : $2<x<5$ signifie $x>2$ et $x<5$.
+- Crochet tourné **vers** les solutions : la borne est comprise ; tourné vers l'**extérieur** : elle est exclue.
+= 1. Résoudre une inéquation
+=ex Exemple résolu
+$3x-5<7$ : $3x<12$, $x<\mathbf4$. $-2x+1\le9$ : $-2x\le8$ ; on divise par $-2$ : $x\ge\mathbf{-4}$.
+svg:<svg viewBox="0 0 420 170" role="img" aria-label="Solutions de deux inéquations sur des droites graduées" font-family="system-ui,sans-serif" font-size="14"><g stroke="currentColor" stroke-width="2" fill="none"><path d="M20 50H400M390 43L402 50L390 57M20 120H400M390 113L402 120L390 127"/><path d="M210 44V56M210 114V126" stroke-width="1.6"/></g><path d="M20 50H290" stroke="#c0392b" stroke-width="6"/><path d="M130 120H392" stroke="#1b5fc4" stroke-width="6"/><path d="M298 36H290V64H298" fill="none" stroke="#c0392b" stroke-width="3"/><path d="M138 106H130V134H138" fill="none" stroke="#1b5fc4" stroke-width="3"/><g fill="currentColor" text-anchor="middle"><text x="210" y="78">0</text><text x="290" y="84">4</text><text x="210" y="148">0</text><text x="130" y="154">−4</text></g><g font-weight="700"><text x="24" y="28" fill="#c0392b">x &lt; 4 (4 exclu)</text><text x="24" y="100" fill="#1b5fc4">x ≥ −4</text></g></svg>
+cap:En rouge x < 4 : le crochet tourne le dos aux solutions. En bleu x ≥ −4 : la borne est comprise.
+= 2. Systèmes d’inéquations
+=ex Exemple résolu
+$\begin{cases}2x-1>3\\x+4\le11\end{cases}$ donne $x>2$ et $x\le7$ : solutions $\mathbf{2<x\le7}$.
+S'il n'y a aucune partie commune, le système n'a **pas de solution** : $x>5$ et $x<1$.
+= 3. Encadrer une expression
+Si $2<x<5$, alors $6<3x<15$ et $7<3x+1<16$. Avec $-x$ : $-5<-x<-2$ (l'ordre s'inverse).
+=meth Méthode : problème avec « au moins », « au plus »
+**Au moins** 10 : $\ge10$. **Au plus** 10 : $\le10$. **Dépasse** : $>$. Traduire, résoudre, puis tenir compte du contexte (nombre entier, positif).
+=piege Pièges à éviter
+- Oublier de changer le sens en divisant par un négatif.
+- Changer le sens quand on **transpose** : non, seul le signe du terme change.
+- Écrire $S=\{4\}$ pour $x<4$.
+=exo Exercices corrigés
+E Le nombre $-3$ est-il solution de : a) $2x+1<0$ ; b) $5-x\le7$ ; c) $4x>-12$ ?
+C a) $-5<0$ : oui. b) $8\le7$ : non. c) $-12>-12$ : non.
+E Résoudre et représenter : $x+6>2$ ; $5x\le-15$ ; $-4x<12$.
+C $x>-4$ ; $x\le-3$ ; $x>-3$.
+E Résoudre : $7x-3\ge4x+9$ ; $2(1-3x)>8$ ; $\dfrac{x}2-1<\dfrac{x}3$.
+C $x\ge4$ ; $-6x>6$ : $x<-1$ ; $3x-6<2x$ : $x<6$.
+E Résoudre les systèmes : a) $x-2>0$ et $3x<18$ ; b) $2x+5\ge1$ et $4-x>1$.
+C a) $2<x<6$. b) $x\ge-2$ et $x<3$ : $-2\le x<3$.
+E Résoudre : $x+1>5$ et $2x<6$. Que remarque-t-on ?
+C $x>4$ et $x<3$ : aucun nombre ne convient, **pas de solution**.
+E On sait que $1{,}5<x<2$. Encadrer $4x$, $x+3$, $-2x$ et $5-x$.
+C $6<4x<8$ ; $4{,}5<x+3<5$ ; $-4<-2x<-3$ ; $3<5-x<3{,}5$.
+E [Problème] Une association a 60 000 F. Le car coûte 25 000 F et l'entrée 1 500 F par personne. Combien de personnes au maximum ?
+C $25\,000+1\,500x\le60\,000$ : $x\le23{,}33\ldots$ // Au plus **23 personnes**.
+E [Problème] Cheikh a eu 9, 13 et 11. Quelle note minimale lui faut-il au quatrième devoir pour avoir au moins 12 de moyenne ?
+C $\dfrac{33+x}4\ge12$ : $x\ge\mathbf{15}$.

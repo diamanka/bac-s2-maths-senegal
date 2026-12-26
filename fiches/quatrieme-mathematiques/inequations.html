@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inéquations et systèmes d’inéquations à une inconnue – Fiche leçon Quatrième · Mathématiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">📉</div><h1>Inéquations et systèmes d’inéquations à une inconnue</h1><p>Fiche leçon · Quatrième · Mathématiques · Chapitre 4 · 8 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/quatrieme/mathematiques/#fiches">← Mathématiques, Quatrième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>Une <b>inéquation</b> compare deux expressions avec \(&lt;\), \(&gt;\), \(\le\) ou \(\ge\) ; elle a en général une <b>infinité</b> de solutions.</li>
+<li>On peut ajouter ou retrancher un même nombre, multiplier ou diviser par un même nombre <b>positif</b> sans changer le sens.</li>
+<li>Si l'on multiplie ou divise par un nombre <b>négatif</b>, on <b>change le sens</b> de l'inégalité.</li>
+<li>Résoudre un <b>système</b>, c'est trouver les nombres qui vérifient <b>toutes</b> les inéquations à la fois.</li>
+<li>On représente les solutions sur une droite graduée.</li>
+</ul>
+</section>
+<section class="box"><h2>Vocabulaire clé</h2>
+<ul>
+<li><b>Strict</b> : \(&lt;\), \(&gt;\) ; <b>large</b> : \(\le\), \(\ge\). <b>Demi-droite</b> de solutions.</li>
+<li><b>Encadrement</b> : \(2&lt;x&lt;5\) signifie \(x&gt;2\) et \(x&lt;5\).</li>
+<li>Crochet tourné <b>vers</b> les solutions : la borne est comprise ; tourné vers l'<b>extérieur</b> : elle est exclue.</li>
+</ul>
+</section>
+<section class="box"><h2>1. Résoudre une inéquation</h2>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>\(3x-5&lt;7\) : \(3x&lt;12\), \(x&lt;\mathbf4\). \(-2x+1\le9\) : \(-2x\le8\) ; on divise par \(-2\) : \(x\ge\mathbf{-4}\).</p>
+<div class="fig"><svg viewBox="0 0 420 170" role="img" aria-label="Solutions de deux inéquations sur des droites graduées" font-family="system-ui,sans-serif" font-size="14"><g stroke="currentColor" stroke-width="2" fill="none"><path d="M20 50H400M390 43L402 50L390 57M20 120H400M390 113L402 120L390 127"/><path d="M210 44V56M210 114V126" stroke-width="1.6"/></g><path d="M20 50H290" stroke="#c0392b" stroke-width="6"/><path d="M130 120H392" stroke="#1b5fc4" stroke-width="6"/><path d="M298 36H290V64H298" fill="none" stroke="#c0392b" stroke-width="3"/><path d="M138 106H130V134H138" fill="none" stroke="#1b5fc4" stroke-width="3"/><g fill="currentColor" text-anchor="middle"><text x="210" y="78">0</text><text x="290" y="84">4</text><text x="210" y="148">0</text><text x="130" y="154">−4</text></g><g font-weight="700"><text x="24" y="28" fill="#c0392b">x &lt; 4 (4 exclu)</text><text x="24" y="100" fill="#1b5fc4">x ≥ −4</text></g></svg>
+<p class="cap">En rouge x < 4 : le crochet tourne le dos aux solutions. En bleu x ≥ −4 : la borne est comprise.</p></div>
+</section>
+<section class="box"><h2>2. Systèmes d’inéquations</h2>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>\(\begin{cases}2x-1&gt;3\\x+4\le11\end{cases}\) donne \(x&gt;2\) et \(x\le7\) : solutions \(\mathbf{2&lt;x\le7}\).</p>
+<p>S'il n'y a aucune partie commune, le système n'a <b>pas de solution</b> : \(x&gt;5\) et \(x&lt;1\).</p>
+</section>
+<section class="box"><h2>3. Encadrer une expression</h2>
+<p>Si \(2&lt;x&lt;5\), alors \(6&lt;3x&lt;15\) et \(7&lt;3x+1&lt;16\). Avec \(-x\) : \(-5&lt;-x&lt;-2\) (l'ordre s'inverse).</p>
+</section>
+<section class="box meth"><h2>Méthode : problème avec « au moins », « au plus »</h2>
+<p><b>Au moins</b> 10 : \(\ge10\). <b>Au plus</b> 10 : \(\le10\). <b>Dépasse</b> : \(&gt;\). Traduire, résoudre, puis tenir compte du contexte (nombre entier, positif).</p>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Oublier de changer le sens en divisant par un négatif.</li>
+<li>Changer le sens quand on <b>transpose</b> : non, seul le signe du terme change.</li>
+<li>Écrire \(S=\{4\}\) pour \(x&lt;4\).</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Le nombre \(-3\) est-il solution de : a) \(2x+1&lt;0\) ; b) \(5-x\le7\) ; c) \(4x&gt;-12\) ?</p>
+<details><summary>Voir le corrigé</summary><p>a) \(-5&lt;0\) : oui. b) \(8\le7\) : non. c) \(-12&gt;-12\) : non.</p></details>
+<h3>Exercice 2</h3><p>Résoudre et représenter : \(x+6&gt;2\) ; \(5x\le-15\) ; \(-4x&lt;12\).</p>
+<details><summary>Voir le corrigé</summary><p>\(x&gt;-4\) ; \(x\le-3\) ; \(x&gt;-3\).</p></details>
+<h3>Exercice 3</h3><p>Résoudre : \(7x-3\ge4x+9\) ; \(2(1-3x)&gt;8\) ; \(\dfrac{x}2-1&lt;\dfrac{x}3\).</p>
+<details><summary>Voir le corrigé</summary><p>\(x\ge4\) ; \(-6x&gt;6\) : \(x&lt;-1\) ; \(3x-6&lt;2x\) : \(x&lt;6\).</p></details>
+<h3>Exercice 4</h3><p>Résoudre les systèmes : a) \(x-2&gt;0\) et \(3x&lt;18\) ; b) \(2x+5\ge1\) et \(4-x&gt;1\).</p>
+<details><summary>Voir le corrigé</summary><p>a) \(2&lt;x&lt;6\). b) \(x\ge-2\) et \(x&lt;3\) : \(-2\le x&lt;3\).</p></details>
+<h3>Exercice 5</h3><p>Résoudre : \(x+1&gt;5\) et \(2x&lt;6\). Que remarque-t-on ?</p>
+<details><summary>Voir le corrigé</summary><p>\(x&gt;4\) et \(x&lt;3\) : aucun nombre ne convient, <b>pas de solution</b>.</p></details>
+<h3>Exercice 6</h3><p>On sait que \(1{,}5&lt;x&lt;2\). Encadrer \(4x\), \(x+3\), \(-2x\) et \(5-x\).</p>
+<details><summary>Voir le corrigé</summary><p>\(6&lt;4x&lt;8\) ; \(4{,}5&lt;x+3&lt;5\) ; \(-4&lt;-2x&lt;-3\) ; \(3&lt;5-x&lt;3{,}5\).</p></details>
+<h3>Exercice 7 · Problème</h3><p>Une association a 60 000 F. Le car coûte 25 000 F et l'entrée 1 500 F par personne. Combien de personnes au maximum ?</p>
+<details><summary>Voir le corrigé</summary><p>\(25\,000+1\,500x\le60\,000\) : \(x\le23{,}33\ldots\)</p><p>Au plus <b>23 personnes</b>.</p></details>
+<h3>Exercice 8 · Problème</h3><p>Cheikh a eu 9, 13 et 11. Quelle note minimale lui faut-il au quatrième devoir pour avoir au moins 12 de moyenne ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac{33+x}4\ge12\) : \(x\ge\mathbf{15}\).</p></details>
+</section>
+<div><a class="back" href="equations.html">← Équations à une inconnue</a> <a class="back" href="applications-lineaires.html">Applications linéaires →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Leçons du livret de mathématiques de 4e du ministère de l’Éducation nationale (DEMSG, 2023). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

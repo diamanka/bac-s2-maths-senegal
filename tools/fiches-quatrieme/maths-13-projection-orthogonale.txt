@@ -1,0 +1,44 @@
+# Projection orthogonale dans le plan | 🔦
+= À retenir
+- Le **projeté orthogonal** de $M$ sur la droite $(D)$ est le point $H$ de $(D)$ tel que $(MH)\perp(D)$.
+- Si $M\in(D)$, son projeté est **lui-même**.
+- La projection conserve l'**alignement** et le **milieu** : le projeté du milieu de $[AB]$ est le milieu de $[A'B']$.
+- Elle **ne conserve pas** les longueurs en général : $A'B'\le AB$.
+- Un segment **parallèle** à $(D)$ se projette en un segment de **même longueur** ; un segment **perpendiculaire** à $(D)$ se projette en un **point**.
+svg:<svg viewBox="0 0 420 200" role="img" aria-label="Projection orthogonale d'un segment et de son milieu" font-family="system-ui,sans-serif" font-size="15"><path d="M20 160H400" stroke="currentColor" stroke-width="2.4"/><path d="M80 110L320 40" stroke="#1b5fc4" stroke-width="3"/><path d="M80 160H320" stroke="#c0392b" stroke-width="5"/><g stroke="#7a8496" stroke-width="1.8" stroke-dasharray="5 4"><path d="M80 110V160M200 75V160M320 40V160"/></g><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M80 150H90V160M200 150H210V160M320 150H330V160"/></g><g fill="currentColor" font-weight="700"><text x="62" y="106">A</text><text x="194" y="66">I</text><text x="326" y="36">B</text><text x="72" y="182">A'</text><text x="194" y="182">I'</text><text x="314" y="182">B'</text><text x="376" y="152">(D)</text></g></svg>
+cap:A', B' et I' sont les projetés de A, B et du milieu I. I' est le milieu de [A'B'].
+= Vocabulaire clé
+- **Projeter** : associer à chaque point son projeté. **Direction** de la projection : ici, perpendiculaire à $(D)$.
+- **Coordonnées** : dans un repère orthogonal, l'abscisse et l'ordonnée d'un point correspondent à ses projetés sur les axes.
+- **Cosinus** (vers la 3e) : rapport de projection $\dfrac{A'B'}{AB}$.
+= 1. Construire un projeté
+Poser l'équerre : un côté sur $(D)$, l'autre passant par $M$ ; ou, au compas : arc de centre $M$ coupant $(D)$ en deux points, puis médiatrice.
+= 2. Cas utiles
+|Segment|Projeté sur $(D)$|
+|parallèle à $(D)$|segment de même longueur|
+|oblique|segment **plus court**|
+|perpendiculaire à $(D)$|un point|
+=ex Exemple résolu
+$ABC$ est isocèle en $A$. Le projeté de $A$ sur $(BC)$ est le pied de la hauteur, donc le **milieu** de $[BC]$.
+=ex Avec Pythagore
+$A$ et $B$ sont à 2 cm et 5 cm de $(D)$, du même côté ; $A'B'=4$ cm. Dans le triangle rectangle de côtés 4 et $5-2=3$ : $AB=\mathbf5$ **cm**.
+=meth Méthode : prouver qu'un point est un milieu
+Montrer qu'il est le projeté du milieu d'un segment dont les extrémités se projettent aux extrémités voulues.
+=piege Pièges à éviter
+- Projeter « tout droit vers le bas » : la direction dépend de $(D)$.
+- Écrire $A'B'=AB$ pour un segment oblique.
+=exo Exercices corrigés
+E Dans un triangle $ABC$ rectangle en $A$, donner le projeté orthogonal de $B$ sur $(AC)$, de $C$ sur $(AB)$, de $A$ sur $(AB)$.
+C $A$ ; $A$ ; $A$.
+E $ABCD$ est un rectangle, $AB=6$ cm, $BC=4$ cm. Projeté de $[AC]$ sur $(AB)$ ? Longueur ? Projeté de $[BC]$ sur $(AB)$ ?
+C $[AB]$, **6 cm** ; le point $B$.
+E $I$ est le milieu de $[AB]$ ; $A'$, $B'$, $I'$ sont leurs projetés sur $(D)$. $A'B'=7$ cm. Calculer $A'I'$.
+C $I'$ est le milieu de $[A'B']$ : $\mathbf{3{,}5}$ cm.
+E Dans un repère orthonormé, $M(3\,;5)$. Coordonnées de ses projetés sur l'axe des abscisses et sur celui des ordonnées ?
+C $(3\,;0)$ et $(0\,;5)$.
+E $A$ et $B$ sont à 1 cm et 7 cm de $(D)$, du même côté ; $A'B'=8$ cm. Calculer $AB$.
+C $8^2+6^2=100$ : $AB=\mathbf{10}$ cm.
+E Un segment de 13 cm se projette en un segment de 12 cm. Son extrémité $A$ est sur $(D)$. À quelle distance de $(D)$ est $B$ ?
+C $169-144=25$ : $\mathbf5$ **cm**.
+E [Problème] À midi, le Soleil étant à la verticale, quelle est la longueur de l'ombre au sol d'une perche de 5 m inclinée dont le haut est à 3 m du sol ?
+C L'ombre est le projeté : $25-9=16$ : $\mathbf4$ **m**.

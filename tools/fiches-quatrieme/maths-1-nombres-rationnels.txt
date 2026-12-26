@@ -1,0 +1,55 @@
+# Nombres rationnels | ➗
+= À retenir
+- Un nombre **rationnel** s'écrit $\dfrac ab$, avec $a$ et $b$ entiers relatifs et $b\ne0$. L'ensemble des rationnels se note $\mathbb Q$ : $\mathbb N\subset\mathbb Z\subset\mathbb D\subset\mathbb Q$.
+- On ne change pas un rationnel en multipliant ou divisant ses deux termes par un même nombre non nul.
+- **Additionner** : même dénominateur. **Multiplier** : numérateurs entre eux, dénominateurs entre eux. **Diviser** : multiplier par l'**inverse**.
+- $\lvert x\rvert$ (**valeur absolue**) : distance de $x$ à $0$ ; $\lvert-3\rvert=3$.
+- **Puissances** : $a^n=a\times a\times\cdots\times a$ ($n$ facteurs) ; $a^0=1$ ; $a^{-n}=\dfrac1{a^n}$ ($a\ne0$).
+= Formules à connaître
+|Opération|Formule|
+|somme|$\dfrac ab+\dfrac cb=\dfrac{a+c}b$ ; $\dfrac ab+\dfrac cd=\dfrac{ad+bc}{bd}$|
+|produit|$\dfrac ab\times\dfrac cd=\dfrac{ac}{bd}$|
+|quotient|$\dfrac ab\div\dfrac cd=\dfrac ab\times\dfrac dc$|
+|puissances|$a^m\times a^n=a^{m+n}$ ; $\dfrac{a^m}{a^n}=a^{m-n}$ ; $(a^m)^n=a^{mn}$|
+|puissance d'un quotient|$\left(\dfrac ab\right)^n=\dfrac{a^n}{b^n}$|
+|comparer|$\dfrac ab<\dfrac cb$ si $a<c$ (avec $b>0$)|
+= Vocabulaire clé
+- **Numérateur**, **dénominateur**. **Fraction irréductible** : on ne peut plus la simplifier.
+- **Opposé** de $\dfrac ab$ : $-\dfrac ab$. **Inverse** de $\dfrac ab$ : $\dfrac ba$.
+- **Encadrer** : placer entre deux nombres. **Valeur approchée** par défaut (plus petite) ou par excès (plus grande).
+- **Notation scientifique** : $a\times10^n$ avec un seul chiffre non nul avant la virgule.
+= 1. Simplifier et comparer
+=ex Exemple résolu
+$\dfrac{84}{126}=\dfrac{84\div42}{126\div42}=\mathbf{\dfrac23}$ ($42$ est le PGDC). Comparer $\dfrac56$ et $\dfrac79$ : $\dfrac{15}{18}$ et $\dfrac{14}{18}$, donc $\dfrac56>\dfrac79$.
+Un nombre négatif est plus petit que tout nombre positif ; de deux négatifs, le plus petit est celui qui a la plus **grande** valeur absolue : $-\dfrac52<-\dfrac12$.
+svg:<svg viewBox="0 0 420 100" role="img" aria-label="Rationnels sur une droite graduée" font-family="system-ui,sans-serif" font-size="14"><path d="M20 50H400M390 43L402 50L390 57" fill="none" stroke="currentColor" stroke-width="2"/><g stroke="currentColor" stroke-width="2"><path d="M50 43V57M130 43V57M210 43V57M290 43V57M370 43V57"/></g><g fill="#c0392b"><circle cx="90" cy="50" r="6"/><circle cx="263.3" cy="50" r="6"/><circle cx="330" cy="50" r="6"/></g><g fill="currentColor" text-anchor="middle"><text x="50" y="80">−2</text><text x="130" y="80">−1</text><text x="210" y="80">0</text><text x="290" y="80">1</text><text x="370" y="80">2</text></g><g fill="#c0392b" text-anchor="middle" font-weight="700"><text x="90" y="32">−3/2</text><text x="263" y="32">2/3</text><text x="330" y="32">3/2</text></g></svg>
+cap:−3/2 et 3/2 sont opposés : ils sont à la même distance de 0.
+= 2. Calculer
+Priorités : parenthèses, puissances, multiplications et divisions, puis additions et soustractions.
+=ex Exemple résolu
+$A=\dfrac12-\dfrac34\times\dfrac23=\dfrac12-\dfrac12=\mathbf0$. $B=\left(-\dfrac23\right)^3=\mathbf{-\dfrac8{27}}$. $C=\dfrac54\div\left(-\dfrac{15}8\right)=\dfrac54\times\left(-\dfrac8{15}\right)=\mathbf{-\dfrac23}$.
+= 3. Encadrement et valeur approchée
+$\dfrac{22}7=3{,}142857\ldots$ : à $0{,}01$ près, $3{,}14<\dfrac{22}7<3{,}15$. Valeur approchée par défaut : $3{,}14$ ; par excès : $3{,}15$ ; **arrondi** : $3{,}14$.
+=meth Méthode : additionner deux fractions
+1. Simplifier si possible. 2. Chercher le plus petit dénominateur commun (PPMC). 3. Transformer. 4. Additionner les numérateurs. 5. Simplifier.
+=piege Pièges à éviter
+- $\dfrac12+\dfrac13\ne\dfrac25$ : il faut le même dénominateur.
+- $-2^2=-4$ mais $(-2)^2=4$.
+- $2^3$ vaut $8$, pas $6$.
+=exo Exercices corrigés
+E Rendre irréductibles : $\dfrac{45}{60}$ ; $\dfrac{-72}{108}$ ; $\dfrac{121}{-33}$.
+C $\dfrac34$ ; $-\dfrac23$ ; $-\dfrac{11}3$.
+E Calculer : $\dfrac38+\dfrac5{12}$ ; $\dfrac76-2$ ; $-\dfrac49\times\dfrac{15}8$ ; $\dfrac{14}5\div\dfrac7{10}$.
+C $\dfrac{19}{24}$ ; $-\dfrac56$ ; $-\dfrac56$ ; $4$.
+E Ranger dans l'ordre croissant : $\dfrac23$ ; $-\dfrac54$ ; $\dfrac58$ ; $-\dfrac32$ ; $0$.
+C $-\dfrac32<-\dfrac54<0<\dfrac58<\dfrac23$ ($\dfrac{15}{24}<\dfrac{16}{24}$).
+E Écrire sous forme d'une seule puissance : $2^5\times2^3$ ; $\dfrac{3^7}{3^4}$ ; $(5^2)^3$ ; $10^4\times10^{-6}$.
+C $2^8$ ; $3^3$ ; $5^6$ ; $10^{-2}$.
+E Calculer : $D=\dfrac{1-\frac23}{1+\frac23}$ ; $E=\left(\dfrac12+\dfrac13\right)\times\dfrac65-1$.
+C $D=\dfrac13\div\dfrac53=\mathbf{\dfrac15}$ ; $E=\dfrac56\times\dfrac65-1=\mathbf0$.
+E Écrire en notation scientifique : $45\,000$ ; $0{,}0032$ ; $196\,700$ (superficie du Sénégal en km²).
+C $4{,}5\times10^4$ ; $3{,}2\times10^{-3}$ ; $1{,}967\times10^5$.
+E [Problème] Mbaye dépense $\dfrac25$ de son argent en livres, puis $\dfrac13$ du **reste** en transport. Il lui reste 6 000 F. Combien avait-il ?
+C Reste après les livres : $\dfrac35$ ; transport : $\dfrac13\times\dfrac35=\dfrac15$ ; il reste $\dfrac35-\dfrac15=\dfrac25$. // $\dfrac25\to6\,000$ F : il avait **15 000 F**.
+E Encadrer $\dfrac{17}6$ à $0{,}1$ près, puis donner son arrondi au centième.
+C $2{,}8<\dfrac{17}6<2{,}9$ ; $\dfrac{17}6=2{,}8333\ldots\approx\mathbf{2{,}83}$.

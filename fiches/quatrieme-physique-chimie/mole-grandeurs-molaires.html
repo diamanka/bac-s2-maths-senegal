@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../manifest.json"><link rel="apple-touch-icon" href="../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chimie · Moles et grandeurs molaires – Fiche leçon Quatrième · Sciences physiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:1.9}.box .cap{line-height:1.5}.box .katex .base{margin-top:.2em;margin-bottom:.2em}.box:first-of-type{background:linear-gradient(180deg,rgba(27,95,196,.10),transparent 70%),var(--card)}.box b{color:var(--c1)}:root[data-theme="dark"] .box b,:root[data-theme="dark"] .box h2{color:#8fb3ff}</style><link rel="stylesheet" href="../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🧮</div><h1>Chimie · Moles et grandeurs molaires</h1><p>Fiche leçon · Quatrième · Sciences physiques · Chapitre 11 · 7 exercices corrigés</p></header>
+<main>
+<a class="back" href="../../college/quatrieme/physique-chimie/#fiches">← Sciences physiques, Quatrième</a>
+<section class="box"><h2>À retenir</h2>
+<ul>
+<li>La <b>mole</b> (mol) est l'unité de <b>quantité de matière</b> : un « paquet » de \(6{,}02\times10^{23}\) particules (nombre d'<b>Avogadro</b>).</li>
+<li><b>Masse molaire</b> \(M\) : masse d'une mole, en g/mol.</li>
+<li>\(n=\dfrac mM\) ; pour un gaz : \(n=\dfrac V{V_m}\).</li>
+<li><b>Volume molaire</b> : \(V_m=22{,}4\) L/mol dans les conditions normales (0 °C, pression normale), pour <b>tous les gaz</b>.</li>
+<li>Densité d'un gaz par rapport à l'air : \(d=\dfrac M{29}\).</li>
+</ul>
+</section>
+<section class="box"><h2>Formules à connaître</h2>
+<div class="tbl"><table>
+<tr><th>On cherche</th><th>Formule</th><th>Unités</th></tr>
+<tr><td>quantité de matière</td><td>\(n=\dfrac mM\) ; \(n=\dfrac V{V_m}\)</td><td>mol</td></tr>
+<tr><td>masse</td><td>\(m=n\times M\)</td><td>g</td></tr>
+<tr><td>volume de gaz</td><td>\(V=n\times V_m\)</td><td>L</td></tr>
+<tr><td>nombre de particules</td><td>\(N=n\times6{,}02\times10^{23}\)</td><td></td></tr>
+<tr><td>densité d'un gaz</td><td>\(d=\dfrac M{29}\)</td><td>sans unité</td></tr>
+</table></div>
+<p><b>Données</b> (g/mol) : H = 1 ; C = 12 ; N = 14 ; O = 16 ; Na = 23 ; Al = 27 ; S = 32 ; Cl = 35,5 ; Ca = 40 ; Fe = 56 ; Cu = 63,5.</p>
+</section>
+<section class="box"><h2>1. Pourquoi la mole ?</h2>
+<p>Un gramme de fer contient environ \(10^{22}\) atomes : impossible de les compter un à un. On compte par paquets, comme le riz au sac.</p>
+<div class="fig"><svg viewBox="0 0 420 230" role="img" aria-label="La quantité de matière au centre des conversions" font-family="system-ui,sans-serif" font-size="14"><g stroke="currentColor" stroke-width="2.4"><path d="M210 92V60M160 130L112 168M260 130L308 168"/></g><rect x="130" y="92" width="160" height="42" rx="12" fill="#1b5fc4"/><rect x="125" y="14" width="170" height="46" rx="10" fill="#1e8449"/><rect x="10" y="168" width="170" height="46" rx="10" fill="#b9770e"/><rect x="240" y="168" width="170" height="46" rx="10" fill="#7d3c98"/><g fill="#fff" font-weight="700" text-anchor="middle"><text x="210" y="118">n en moles</text><text x="210" y="34">masse m</text><text x="210" y="52">n = m / M</text><text x="95" y="188">nombre d'entités N</text><text x="95" y="206">n = N / 6,02·10²³</text><text x="325" y="188">volume de gaz V</text><text x="325" y="206">n = V / Vm</text></g></svg>
+<p class="cap">On passe toujours par la quantité de matière n.</p></div>
+</section>
+<section class="box"><h2>2. Masse molaire</h2>
+<p>On additionne les masses molaires des atomes en tenant compte des <b>indices</b>.</p>
+</section>
+<section class="box ex"><h2>Exemple résolu</h2>
+<p>\(M(H_2O)=2\times1+16=\mathbf{18}\) g/mol. \(M(CO_2)=12+2\times16=\mathbf{44}\) g/mol. \(M(CaCO_3)=40+12+48=\mathbf{100}\) g/mol.</p>
+<p>Une formule a <b>deux sens</b> : \(H_2O\) désigne une molécule d'eau (échelle microscopique) et une mole d'eau, 18 g (échelle macroscopique).</p>
+</section>
+<section class="box"><h2>3. Calculs</h2>
+</section>
+<section class="box ex"><h2>Avec une masse</h2>
+<p>8 g de dioxygène (\(M=32\)) : \(n=\dfrac8{32}=\mathbf{0{,}25}\) <b>mol</b> ; volume : \(0{,}25\times22{,}4=\mathbf{5{,}6}\) <b>L</b>.</p>
+</section>
+<section class="box ex"><h2>Densité</h2>
+<p>Butane \(C_4H_{10}\) : \(M=58\) ; \(d=\dfrac{58}{29}=\mathbf2\) : deux fois plus dense que l'air, il reste <b>au ras du sol</b>.</p>
+</section>
+<section class="box meth"><h2>Méthode</h2>
+<ol>
+<li>Formule du corps.</li>
+<li>Calculer \(M\).</li>
+<li>Choisir \(n=\dfrac mM\) ou \(n=\dfrac V{V_m}\) (gaz seulement).</li>
+<li>Vérifier les unités.</li>
+</ol>
+</section>
+<section class="box piege"><h2>Pièges à éviter</h2>
+<ul>
+<li>Utiliser \(V_m\) pour un liquide ou un solide.</li>
+<li>Oublier l'indice : \(M(O_2)=32\), pas 16.</li>
+<li>Exprimer \(m\) en kg avec \(M\) en g/mol.</li>
+</ul>
+</section>
+<section id="entrainement" class="box exo"><h2>Exercices corrigés</h2>
+<h3>Exercice 1</h3><p>Calculer les masses molaires : \(N_2\) ; \(CH_4\) ; \(NaCl\) ; \(H_2SO_4\).</p>
+<details><summary>Voir le corrigé</summary><p><b>28</b> ; <b>16</b> ; <b>58,5</b> ; <b>98</b> g/mol.</p></details>
+<h3>Exercice 2</h3><p>Quantité de matière : 54 g d'eau ; 11 g de \(CO_2\) ; 5,4 g d'aluminium.</p>
+<details><summary>Voir le corrigé</summary><p><b>3 mol</b> ; <b>0,25 mol</b> ; <b>0,2 mol</b>.</p></details>
+<h3>Exercice 3</h3><p>Masse de 0,5 mol de \(CaCO_3\) et de 2 mol de \(O_2\) ?</p>
+<details><summary>Voir le corrigé</summary><p><b>50 g</b> ; <b>64 g</b>.</p></details>
+<h3>Exercice 4</h3><p>Volume (conditions normales) de 0,1 mol de \(H_2\) et de 22 g de \(CO_2\) ?</p>
+<details><summary>Voir le corrigé</summary><p><b>2,24 L</b> ; \(0{,}5\times22{,}4=\mathbf{11{,}2}\) L.</p></details>
+<h3>Exercice 5</h3><p>Combien d'atomes de fer dans un clou de 5,6 g ?</p>
+<details><summary>Voir le corrigé</summary><p>\(n=0{,}1\) mol : \(\mathbf{6{,}02\times10^{22}}\) atomes.</p></details>
+<h3>Exercice 6</h3><p>Calculer la densité de : \(H_2\), \(CO_2\), \(CH_4\). Lesquels montent dans l'air ?</p>
+<details><summary>Voir le corrigé</summary><p>\(0{,}07\) ; \(1{,}52\) ; \(0{,}55\).</p><p>\(H_2\) et \(CH_4\) (densité < 1).</p></details>
+<h3>Exercice 7 · Problème</h3><p>Une bouteille contient 2,9 kg de butane. Quelle quantité de matière, et quel volume de gaz dans les conditions normales ?</p>
+<details><summary>Voir le corrigé</summary><p>\(\dfrac{2\,900}{58}=\mathbf{50}\) mol ; \(50\times22{,}4=\mathbf{1\,120}\) L.</p></details>
+</section>
+<div><a class="back" href="structure-matiere.html">← Chimie · Structure de la matière</a> <a class="back" href="reaction-chimique.html">Chimie · Réaction chimique →</a> </div>
+<p class="foot">Support pédagogique original, non officiel, à faire relire par un professeur. Chapitres du fascicule de sciences physiques de 4e (projet ADEM-Dakar, ministère de l’Éducation nationale, 2017). Exercices originaux ; les situations sont fictives.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../fiches-math.js?v=3"></script></body></html>

@@ -1,0 +1,47 @@
+# Applications linéaires | 📈
+= À retenir
+- Une **application linéaire** associe à chaque nombre $x$ le nombre $ax$, où $a$ est fixé : $f(x)=ax$.
+- $a$ est le **coefficient**. Une application linéaire traduit une situation de **proportionnalité**.
+- $f(x)$ est l'**image** de $x$ ; $x$ est l'**antécédent** de $f(x)$.
+- Sa représentation graphique est une **droite passant par l'origine** $O$ et par le point $(1\,;a)$.
+- Propriétés : $f(x+y)=f(x)+f(y)$ et $f(kx)=k\,f(x)$.
+= Formules à connaître
+|On cherche|Calcul|
+|image de $x$|$f(x)=ax$|
+|antécédent de $y$|$x=\dfrac ya$ ($a\ne0$)|
+|coefficient|$a=\dfrac{f(x)}x$ ($x\ne0$)|
+|augmentation de $t\,\%$|coefficient $1+\dfrac t{100}$|
+|diminution de $t\,\%$|coefficient $1-\dfrac t{100}$|
+= 1. Reconnaître
+|Masse (kg)|1|2|5|
+|Prix (F)|600|1 200|3 000|
+Le prix est l'image de la masse par $f(x)=600x$ ; coefficient : $600$.
+$g(x)=2x+3$ n'est **pas** linéaire, car $g(0)=3\ne0$.
+= 2. Représenter
+Un seul point autre que $O$ suffit, mais un second sert de contrôle.
+repere: -4 5 -4 5 ; dte 1.5 0 b f ; dte -0.5 0 r g ; pt 2 3 A ; pt 2 -1 B
+cap:f(x) = 1,5x passe par A(2 ; 3) et monte ; g(x) = −0,5x passe par B(2 ; −1) et descend.
+$a>0$ : la droite **monte** ; $a<0$ : elle **descend**. Plus $\lvert a\rvert$ est grand, plus la droite est raide.
+= 3. Pourcentages
+=ex Exemple résolu
+Un article de 8 000 F est soldé à $-25\,\%$ : $f(x)=0{,}75x$, $f(8\,000)=\mathbf{6\,000}$ **F**. Un autre coûte 4 500 F après la remise : $x=\dfrac{4\,500}{0{,}75}=\mathbf{6\,000}$ **F**.
+=meth Méthode : lire le coefficient sur un graphique
+Choisir un point de la droite à coordonnées simples, puis calculer $a=\dfrac{\text{ordonnée}}{\text{abscisse}}$.
+=piege Pièges à éviter
+- Confondre image et antécédent.
+- Croire que toute droite représente une application linéaire : elle doit passer par **O**.
+=exo Exercices corrigés
+E $f(x)=-4x$. Calculer $f(3)$, $f(-2)$, $f\left(\dfrac14\right)$ et l'antécédent de $20$.
+C $-12$ ; $8$ ; $-1$ ; $-5$.
+E Déterminer l'application linéaire telle que $f(6)=9$. Calculer $f(10)$.
+C $a=\dfrac96=1{,}5$ : $f(x)=1{,}5x$ ; $f(10)=\mathbf{15}$.
+E Lesquelles sont linéaires ? $f(x)=\dfrac x3$ ; $g(x)=x-2$ ; $h(x)=x^2$ ; $k(x)=-x$.
+C $f$ ($a=\dfrac13$) et $k$ ($a=-1$).
+E Représenter $f(x)=2x$ et $g(x)=-x$. Le point $M(-1{,}5\,;-3)$ est-il sur l'une des droites ?
+C $f(-1{,}5)=-3$ : $M$ est sur la droite de **$f$**. $g(-1{,}5)=1{,}5$ : pas sur $g$.
+E On sait que $f$ est linéaire, $f(2)=5$ et $f(3)=7{,}5$. Calculer $f(5)$, $f(20)$ et $f(-2)$ sans chercher $a$.
+C $f(5)=f(2)+f(3)=\mathbf{12{,}5}$ ; $f(20)=10f(2)=\mathbf{50}$ ; $f(-2)=\mathbf{-5}$.
+E Traduire par une application linéaire : a) augmenter de 10 % ; b) baisser de 30 % ; c) prendre 45 %.
+C a) $1{,}1x$ ; b) $0{,}7x$ ; c) $0{,}45x$.
+E [Problème] Un robinet débite 12 L par minute. Exprimer le volume en fonction du temps, puis trouver le temps pour remplir un fût de 210 L.
+C $V(t)=12t$ ; $t=\dfrac{210}{12}=17{,}5$ : **17 min 30 s**.
