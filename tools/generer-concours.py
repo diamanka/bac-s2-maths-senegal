@@ -12,6 +12,7 @@ TR = "Transcription non officielle : sujet ressaisi d’après une copie consult
 T_EPT = "Énoncé ressaisi d’après une copie lisible en ligne, à l’en-tête de la République du Sénégal et de l’École polytechnique de Thiès. Transcription non officielle."
 CG_V = TR + "En-tête du Concours général sénégalais visible sur la copie. "
 T_CFEE_RECENT = "Transcription non officielle : sujet ressaisi d’après une copie consultable en ligne. Source : web. Le PDF original reste à déposer par Dot."
+T_CFEE_2020 = "Transcription non officielle, relue page par page sur une copie web : session imprimée, pied DEXCO et tampon du ministère de l’Éducation nationale visibles. PDF original à déposer."
 T_CFEE_2025 = "Fac-similé DEXCO, session 2025 imprimée, copie web vérifiée page par page. PDF source conservé sans modification."
 T_CFEE = "Sujet mis en page par le RESAFAD Sénégal avec le soutien de l’OIF. L’en-tête officiel de l’épreuve n’est pas visible. Fichier repris de l’archive publique du site CM2 Examen."
 T_CG = "Sujet officiel, avec l’en-tête du Concours général sénégalais et son code. Fichier repris de l’archive publique du site Terminales Examen."
@@ -377,6 +378,16 @@ CONCOURS = {
             ("2022", "Mathématiques", "mathematiques_2022.html", T_CFEE_RECENT),
             ("2022", "Découverte du monde", "decouverte-du-monde_2022.html", T_CFEE_RECENT),
             ("2022", "Éducation au développement durable", "developpement-durable_2022.html", T_CFEE_RECENT),
+            ("2021", "Mathématiques", "mathematiques_2021.html", T_CFEE_2020),
+            ("2021", "Langue et communication · français", "langue-communication_2021.html", T_CFEE_2020),
+            ("2021", "Découverte du monde", "decouverte-du-monde_2021.html", T_CFEE_2020),
+            ("2021", "Éducation au développement durable", "developpement-durable_2021.html", T_CFEE_2020),
+            ("2021", "Éducation artistique", "education-artistique_2021.html", T_CFEE_2020),
+            ("2020", "Mathématiques", "mathematiques_2020.html", T_CFEE_2020),
+            ("2020", "Langue et communication · français", "langue-communication_2020.html", T_CFEE_2020),
+            ("2020", "Découverte du monde", "decouverte-du-monde_2020.html", T_CFEE_2020),
+            ("2020", "Éducation au développement durable", "developpement-durable_2020.html", T_CFEE_2020),
+            ("2020", "Éducation artistique", "education-artistique_2020.html", T_CFEE_2020),
         ]),
         ("Session 2019 – copies web RESAFAD", [
             ("2019", "Mathématiques", "mathematiques_2019-resafad.pdf", "Extrait d’une copie web retapée par le RESAFAD Sénégal (portail CM2 Examen, MEN ; Yaye Sadio). Commentaires et interface non reproduits. Ce n’est pas un fac-similé DEXCO. Texte, figures et tableaux de l’énoncé conservés. Contrôle des ressources et de la compétence."),
@@ -753,6 +764,7 @@ CFEE_GUIDES_2026 = [
 ]
 
 CFEE_CORRIGES_WEB = {
+    "developpement-durable_2021": ("edd_2021-reference-dexco.pdf", "Correction web 2021 · pied DEXCO", "Copie web, diffusion officielle non vérifiée. La césarienne et l’allaitement artificiel ne sont pas des règles pour toutes les mères : suivre l’équipe de soins (OMS).", False),
     "mathematiques_2019-resafad": ("mathematiques_2019-resafad-corrige.pdf", "Corrigé web RESAFAD · ressources et compétence", "Copie web retapée, non authentifiée comme corrigé officiel ; commentaires et interface non reproduits.", False),
     "langue-communication_2019-resafad": ("langue-communication_2019-resafad-corrige.pdf", "Corrigé web RESAFAD · ressources seulement", "Copie web retapée, non authentifiée comme corrigé officiel. Le corrigé du contrôle de la compétence n’a pas été retrouvé.", True),
     "decouverte-du-monde_2019-resafad": ("decouverte-du-monde_2019-resafad-corrige.pdf", "Corrigé web RESAFAD · ressources et compétence", "Copie web retapée, non authentifiée comme corrigé officiel. Précision pédagogique : le sang se charge en oxygène au niveau des poumons, puis en cède aux tissus. Il est rouge vif lorsqu’il est riche en oxygène et rouge plus foncé lorsqu’il en contient moins. Il n’est pas bleu ; une artère quitte le cœur, une veine y revient.", False),
@@ -762,7 +774,7 @@ CFEE_AVIS_SUJETS = {
     "developpement-durable_2018-resafad": "Repère sanitaire actuel (OMS) : le VIH est le virus qui se transmet, pas le sida en tant que tel, et il ne se transmet pas lors d’une salutation. Le paludisme vient des piqûres de moustiques infectés, pas du soleil. Pour l’eau potable, ne pas improviser de traitement chimique : demander à un adulte de suivre les consignes sanitaires locales et celles du produit adapté.",
     "developpement-durable_2019-resafad": "Repère sanitaire : cette épreuve historique conserve une recette de javellisation. Ne pas l’appliquer comme un dosage universel ; elle dépend notamment du produit et de la qualité de l’eau. Demander à un adulte de suivre les consignes des autorités sanitaires locales et du fabricant. Les symptômes cités ne suffisent pas à diagnostiquer une tuberculose : consulter un agent de santé si nécessaire (OMS).",
 }
-CFEE_REFERENCE_2021 = "<h2>Session 2021 – correction de référence (source web)</h2><p class=\"ann-note\">Copie web de correction portant le pied DEXCO, session 2021 imprimée ; trois pages, diffusion officielle non vérifiée. Le sujet original n’est pas disponible ici. Le barème est de 24 + 16 = 40 points malgré le titre 60. Repère sanitaire (OMS) : la prévention de la transmission du VIH de la mère à l’enfant repose sur le suivi médical et le traitement antirétroviral. La césarienne et le choix d’allaitement ne sont pas des décisions universelles : demander conseil à l’équipe de soins, suivre les recommandations sanitaires nationales.</p><div class=\"cards\"><a class=\"card\" href=\"corriges/edd_2021-reference-dexco.pdf\"><b>Éducation au développement durable</b><small>Correction seule · copie web, pied DEXCO · sujet non retrouvé</small></a></div>"
+CFEE_REFERENCE_2021 = "<h2>Session 2021 – correction de référence (source web)</h2><p class=\"ann-note\">Copie web de correction portant le pied DEXCO, session 2021 imprimée ; trois pages, diffusion officielle non vérifiée. Le sujet transcrit est dans la liste ci-dessus. Le barème est de 24 + 16 = 40 points malgré le titre 60. Repère sanitaire (OMS) : la prévention de la transmission du VIH de la mère à l’enfant repose sur le suivi médical et le traitement antirétroviral. La césarienne et le choix d’allaitement ne sont pas des décisions universelles : demander conseil à l’équipe de soins, suivre les recommandations sanitaires nationales.</p><div class=\"cards\"><a class=\"card\" href=\"corriges/edd_2021-reference-dexco.pdf\"><b>Éducation au développement durable</b><small>Correction · copie web, pied DEXCO</small></a></div>"
 
 def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False, notice="", corrige_web=None, avis_sujet=""):
     cle = fichier.rsplit(".", 1)[0]

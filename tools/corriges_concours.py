@@ -48,7 +48,9 @@ def generer(slug, nom, bfem=False):
     retour, pdf = (f'../../{slug}/', f'../../sujets/{slug}') if bfem else ('../', '../sujets')
     for p in sources:
         sujet = p.stem[len(slug) + 1:]
-        assert (pdfs / f'{sujet}.pdf').exists(), sujet
+        # Le sujet est un PDF ou une transcription HTML (la page est préférée quand elle existe seule).
+        ext = 'pdf' if (pdfs / f'{sujet}.pdf').exists() else 'html'
+        assert (pdfs / f'{sujet}.{ext}').exists(), sujet
         titre, icone, corps = convertir(p.read_text(encoding='utf-8'))
         # virgule décimale sans espace dans les formules
         corps = re.sub(r'\\\(.*?\\\)', lambda m: re.sub(r'(?<=\d),(?=\d)', '{,}', m[0]), corps, flags=re.S)
@@ -60,8 +62,10 @@ def generer(slug, nom, bfem=False):
         t = html.escape(titre)
         page = (prof(tete) + f'<title>{t} – Corrigé rédigé</title>' + prof(style) + f'<body>\n{prof(pilules)}\n'
                 f'<header class="hero"><div class="ico">{icone}</div><h1>{t}</h1><p>Corrigé rédigé, non officiel · {html.escape(nom)}</p></header>\n<main>\n'
-                f'<a class="back" href="{retour}">← {html.escape(nom)}</a> <a class="back" href="{pdf}/{sujet}.pdf">Voir le sujet (PDF)</a>\n{corps}\n'
+                f'<a class="back" href="{retour}">← {html.escape(nom)}</a> <a class="back" href="{pdf}/{sujet}.{ext}">Voir le sujet{" (PDF)" if ext == "pdf" else ""}</a>\n{corps}\n'
                 '<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>\n' + prof(pied))
+        if slug == 'cfee' and sujet.endswith(('_2023', 'durable_2021')):  # un guide de correction existe en ligne
+            page = page.replace(' Le corrigé du jury n’a pas été publié.', '')
         (out / f'{sujet}.html').write_text(page, encoding='utf-8')
         faits.add(sujet)
     return faits
