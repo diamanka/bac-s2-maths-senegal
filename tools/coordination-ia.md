@@ -3262,3 +3262,8 @@ Deux sujets ajoutés avec corrigé : maths 2013 (ressources et compétence) et m
 
 ### 2026-12-26 — Dot — Dernier contrôle CFEE mobile, anciennes transcriptions
 - Après #606, sujet et corrigé 2013 à 320 px : 208/208 et 204/204 ; à 390 px : 293/293 et 274/274. Catalogue 305/305 et 375/375. Le contrôle complémentaire EDD 2022 a identifié le titre ancien à 208/225, corrigé 204/204. Correction d'affichage limitée aux HTML des sujets/corrigés CFEE de même origine : le lecteur ajoute une règle média de retour à la ligne pour les titres et mots longs dans les documents de moins de 300 px, sans modifier leurs fichiers ; les PDF et autres examens sont inchangés. Version JS du CFEE v2, cache v1021. Contrôles après Pages.
+
+
+### 2026-12-26 — Dot — Première français : les deux intégrales du roman réaliste
+- Chapitre 02 pour S1/S2/L’1/L2 : deux dossiers sur l’excipit du Père Goriot (Balzac, Calmann-Lévy 1910, feuilles numériques 350–351) et les comices de Madame Bovary (Flaubert, Louis Conard 1910, II VIII), textes primaires vérifiés, extraits courts, analyses originales. Deux commentaires guidés corrigés, un SVG original de 1407 octets, 8 anciens corrigés strictement préservés, 10 par fiche. Les œuvres intégrales au choix sont attestées dans le référentiel CNF.
+- Vrai générateur 641 entrées principales + 26 compléments, 663/667 HTML identiques ; seuls les quatre chapitre 02 sont enrichis, indices inchangés. Aucun PDF ni autre niveau modifié. Cache v1022 ; contrôle Pages et mobile après fusion.

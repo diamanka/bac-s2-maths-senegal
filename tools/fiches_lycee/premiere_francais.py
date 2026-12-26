@@ -428,3 +428,31 @@ _add(F10,[
 # Références bibliographiques complémentaires (pas d'extraits modernes reproduits).
 F5['source']+=' '+_source('https://catalogue.bnf.fr/ark:/12148/cb12204657c.public','BnF, Bakary Diallo, Force-Bonté (1926)')+'.'
 F6['source']+=' '+_source('https://catalogue.bnf.fr/ark:/12148/cb33162692t','BnF, Nini, mulâtresse du Sénégal')+'.'
+
+# Première : retour aux scènes décisives des deux intégrales CNF p. 19.
+# Références de l'édition de 1910 ; de courts fragments sont cités, analyses et exercices originaux.
+F2["sections"].extend([
+    ("Lire l’excipit du Père Goriot : du deuil au défi social",
+     _p("<b>Situation.</b> Après l’enterrement de Goriot au Père-Lachaise, les voitures des familles Restaud et Nucingen sont présentes, mais vides ; le jeune Rastignac doit même emprunter de quoi donner un pourboire aux fossoyeurs. Resté seul, il observe la ville et le monde élégant auquel il aspire.")+
+     _q("deux voitures armoriées, mais vides","Balzac, Le Père Goriot, Calmann-Lévy, 1910, feuille numérisée 350")+
+     _p("Les armoiries signalent le rang ; l’absence des propriétaires dénonce indirectement le décalage entre prestige et affection. Le détail matériel de l'argent révèle les hiérarchies jusque dans le rituel funéraire.")+
+     _q("À nous deux maintenant !","Balzac, même édition, feuille numérisée 351")+
+     _p("L’apostrophe vise la société parisienne. Le passage construit un <b>tournant</b> : l’étudiant endeuillé se projette désormais dans le combat pour réussir. Le dernier acte, aller dîner chez Mme de Nucingen, rattache le défi symbolique aux réseaux de relations. Le lecteur peut questionner moralement cette décision sans la confondre avec l’opinion de l’auteur.")+
+     fig(_schema([["Cimetière","Deuil et pauvreté"],["Paris aperçu","Ambition et hiérarchie"],["Dîner annoncé","Entrée dans le monde"]]),"Schéma narratif original : mouvement de l’excipit (sans carte géographique).")),
+    ("Les comices agricoles : ironie et montage dans Madame Bovary",
+     _p("<b>Situation.</b> Deuxième partie, chapitre VIII. À Yonville, les autorités célèbrent l’agriculture et distribuent des récompenses ; à proximité, Rodolphe entreprend de séduire Emma. L’alternance entre promesses amoureuses et annonces agricoles crée un contraste.")+
+     _q("— Savais-je que je vous accompagnerais ?\n« Soixante et dix francs ! »","Flaubert, Madame Bovary, Louis Conard, 1910, II, VIII")+
+     _p("Le <b>montage alterné</b> rapproche deux discours dont les personnages ne maîtrisent pas ensemble les effets : une déclaration intime se retrouve interrompue par un prix en argent. Le narrateur organise les voix de manière à rendre perceptible leur caractère convenu, sans avoir à énoncer un jugement frontal.")+
+     _p("Dans la même scène, une ouvrière agricole, Catherine Leroux, reçoit une médaille de vingt-cinq francs pour cinquante-quatre ans de service. Le détail chiffré, le portrait de ses mains usées et le retour final aux rapports de domination éclairent une <b>critique sociale</b>. Ne pas confondre description, parole d'un personnage et interprétation du lecteur.")+
+     table(["Procédé","Effet à expliquer"],[
+         ["Alternance des discours","Le registre amoureux est mis en contraste avec la cérémonie matérielle."],
+         ["Détail chiffré","La modestie de la récompense contraste avec la longue durée du travail."],
+         ["Portrait physique","Les traces du travail rendent visible une condition sociale."]]))
+])
+F2["exercices"].extend([
+    ("<strong>Commentaire guidé : Le Père Goriot.</strong> Dans le passage de l’excipit étudié ci-dessus, explique en quoi les voitures et le dîner final permettent de construire deux axes cohérents, puis rédige une phrase de transition.",
+     _p("<strong>I. Une dénonciation indirecte de la pauvreté et de l’absence familiale.</strong> Les armoiries des voitures contrastent avec leur vacuité ; l’emprunt de Rastignac souligne sa situation matérielle. <strong>II. Un apprentissage social ambigu.</strong> Le défi de Rastignac à Paris et le dîner chez Mme de Nucingen montrent sa détermination à intégrer ce milieu. <strong>Transition possible :</strong> le deuil révèle le décalage entre prestige et solidarité ; cette désillusion n’empêche pas le personnage de vouloir entrer dans la société qui vient de l’éprouver.")),
+    ("<strong>Commentaire guidé : Madame Bovary.</strong> Aux comices, la question de Rodolphe est suivie d’une annonce de soixante-dix francs. Puis une médaille de vingt-cinq francs récompense cinquante-quatre ans de travail. Distingue deux effets de l’argent dans le montage ; propose un paragraphe argumenté.",
+     _p("Dans le dialogue amoureux, l’annonce d’argent surgit de la cérémonie et crée un effet comique ou ironique : la juxtaposition affaiblit la solennité de la déclaration. Dans le portrait de Catherine Leroux, le chiffre relie une valeur monétaire modeste à une durée de service considérable et ouvre sur une critique sociale. <strong>Paragraphe modèle :</strong> Flaubert donne à l’argent deux fonctions distinctes dans la scène des comices : il introduit un contraste dans la séduction et rend sensible la disproportion entre les honneurs publics et la réalité du travail. Le montage et le détail chiffré invitent donc à lire au-delà de la cérémonie officielle."))
+])
+F2["source"] += " Lectures des scènes : "+_source("https://fr.wikisource.org/wiki/Page:Balzac_Le_P%C3%A8re_Goriot_1910.djvu/350","Balzac, feuille 350")+", "+_source("https://fr.wikisource.org/wiki/Page:Balzac_Le_P%C3%A8re_Goriot_1910.djvu/351","feuille 351")+", "+_source("https://fr.wikisource.org/wiki/Madame_Bovary/Deuxi%C3%A8me_partie/08","Flaubert, II, VIII, pp. 183–214, éd. 1910")+". Les extraits sont très courts et les analyses originales ; les liens sont des références facultatives."
