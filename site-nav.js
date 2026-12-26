@@ -13,11 +13,13 @@ var framed=false;try{framed=window.self!==window.top}catch(e){framed=true}
 var redir=!!document.querySelector('meta[http-equiv="refresh" i]');
 var CONCOURS=[["crem/","CREM"],["concours-general/","Concours général"],["cfee/","CFEE, entrée en 6e"],["fastef/","FASTEF"],["sante/","Santé"],["douanes/","Douanes"],["police/","Police"],["gendarmerie/","Gendarmerie"],["armee/","Armée"],["ecoles-militaires/","Écoles militaires (6e)"],["ensa/","ENSA Thiès"],["esp/","ESP Dakar"],["cnft/","Eaux et forêts (CNFT)"],["lsed/","Lycée de Diourbel"],["ept/","EPT Thiès"],["esea/","ESEA (ex-ENEA)"],["esmt/","ESMT Dakar"],["ipsl/","IPSL Saint-Louis"],["ena/","ENA"],["greffe/","Greffe et magistrature"],["liens-externes/","Liens externes"]];
 function el(html){var d=document.createElement("div");d.innerHTML=html;return d.firstChild}
+var COLLEGE=[["sixieme/","Sixième"],["cinquieme/","Cinquième"],["quatrieme/","Quatrième"],["bfem/","Troisième – BFEM"]];
+function collegeSub(){return COLLEGE.map(function(c){return '<a href="'+prefix+'college/'+c[0]+'">'+c[1]+'</a>'}).join("")}
 function concoursSub(){return CONCOURS.map(function(c){return '<a href="'+prefix+'concours/'+c[0]+'">'+c[1]+'</a>'}).join("")}
 function buildNav(){
  return el('<nav class="lvl" aria-label="Niveaux"><ul>'
  +'<li><a class="l" href="'+prefix+'index.html">Accueil</a></li>'
- +'<li class="has"><a class="l" href="'+prefix+'college/">Collège</a><div class="sub"><a href="'+prefix+'college/bfem/">Troisième – BFEM</a></div></li>'
+ +'<li class="has"><a class="l" href="'+prefix+'college/">Collège</a><div class="sub">'+collegeSub()+'</div></li>'
  +'<li class="has"><a class="l" href="'+prefix+'lycee/">Lycée</a><div class="sub"><a href="'+prefix+'lycee/seconde/">Seconde</a><a href="'+prefix+'lycee/premiere/">Première</a><a href="'+prefix+'bac.html">Terminale – BAC</a></div></li>'
  +'<li class="has"><a class="l" href="'+prefix+'concours/">Concours</a><div class="sub">'+concoursSub()+'</div></li>'
  +'<li><a class="l" href="'+prefix+'universites/">Liens utiles</a></li>'
@@ -48,12 +50,17 @@ function markCurrent(nav){
 function complete(nav){
  var ul=nav.querySelector("ul");if(!ul)return;
  var tops=ul.querySelectorAll(":scope>li>a.l");
- var hasLiens=false,hasContact=false,concoursLi=null;
+ var hasLiens=false,hasContact=false,concoursLi=null,collegeLi=null;
  for(var i=0;i<tops.length;i++){
   var t=(tops[i].textContent||"").trim();
   if(t==="Liens utiles"||t==="Universités")hasLiens=true;
   if(t==="Contact")hasContact=true;
   if(t==="Concours")concoursLi=tops[i].parentNode;
+  if(t==="Collège")collegeLi=tops[i].parentNode;
+ }
+ if(collegeLi){
+  var csub=collegeLi.querySelector(".sub");
+  if(csub){COLLEGE.forEach(function(c){var target=prefix+"college/"+c[0],p=new URL(target,location.href).pathname;var existing=Array.from(csub.querySelectorAll("a")).find(function(a){return pathOf(a).replace(/index\.html$/,"")===p});if(!existing){existing=document.createElement("a");existing.href=target;existing.textContent=c[1]}csub.appendChild(existing)})}
  }
  if(concoursLi){
   var sub=concoursLi.querySelector(".sub");
@@ -98,11 +105,15 @@ function bind(nav){
  }
  function setOpen(li,on){
   li.classList.toggle("open",on);
-  var a=li.querySelector(":scope>a.l");
+  var a=li.querySelector(":scope>.college-toggle")||li.querySelector(":scope>a.l");
   if(a)a.setAttribute("aria-expanded",on?"true":"false");
  }
  function closeAll(except){nav.querySelectorAll("li.has").forEach(function(l){if(l!==except)setOpen(l,false)})}
  nav.querySelectorAll("li.has>a.l").forEach(function(a){
+  if((a.textContent||"").trim()==="Collège"){
+   var li=a.parentNode,sub=li.querySelector(".sub");
+   if(sub){li.classList.add("college-split");sub.id="lvl-college-classes";var btn=document.createElement("button");btn.type="button";btn.className="college-toggle";btn.textContent="▾";btn.setAttribute("aria-label","Afficher les classes du collège");btn.setAttribute("aria-controls",sub.id);btn.setAttribute("aria-expanded","false");a.after(btn);btn.addEventListener("click",function(){var on=!li.classList.contains("open");closeAll(li);setOpen(li,on)});return;}
+  }
   a.setAttribute("aria-haspopup","true");
   a.setAttribute("aria-expanded","false");
   a.addEventListener("click",function(e){

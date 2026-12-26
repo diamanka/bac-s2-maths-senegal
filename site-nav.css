@@ -71,3 +71,14 @@ html.lvl-on .th-toggle{top:calc(var(--lvl-h,0px) + 10px)}
 .lvl-pied-texte{margin-top:.6rem}
 @media print{.lvl-pied{display:none}}
 body:has(.nav-pills,.home-pill) footer.lvl-foot{padding-bottom:9.5rem} /* place pour les boutons flottants Accueil, Recherche et Retour en haut */
+
+/* Collège : le libellé ouvre directement la page ; la flèche ouvre ses quatre classes. */
+.lvl li.college-split{display:flex;align-items:stretch}
+.lvl li.college-split>a.l{padding-right:.15rem}
+.lvl li.college-split>a.l::after{content:none}
+.lvl .college-toggle{background:transparent;color:#fff;border:0;padding:0 .65rem 0 .35rem;font:inherit;cursor:pointer;min-width:32px}
+.lvl .college-toggle:focus-visible,.lvl .college-toggle:hover{color:#fdef42;outline:2px solid #fdef42;outline-offset:-3px}
+.lvl li.college-split>.sub{display:none}
+.lvl li.college-split.open>.sub{display:block}
+@media (hover:hover) and (pointer:fine){.lvl li.college-split:hover>.sub{display:block}}
+@media(max-width:420px){.lvl .college-toggle{padding:0 .35rem;min-width:25px}}
