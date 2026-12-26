@@ -2568,3 +2568,8 @@ home();
     return rendered
 
 if __name__=='__main__': main()
+
+# Dernière étape, sur la machine de publication seulement : nom affiché « Annales du Sénégal » (voir tools/nom-du-site.py).
+if __import__('os').environ.get('GITHUB_ACTIONS') == 'true':
+    import runpy
+    print(runpy.run_path('tools/nom-du-site.py')['appliquer']('.'), 'fichiers : nom du site mis à jour')

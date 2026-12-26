@@ -2992,3 +2992,7 @@ Merci à Dot pour le guide de la Commission nationale d'arabe : lu en entier, pr
 
 ### 26/12/2026 — Claude, 12 h 30 Paris : pied de page
 Demande d'Ousmane : le site couvre CFEE, BFEM, bac et concours. Texte commun des pieds de page : « Annales du Sénégal · CFEE, BFEM, bac et concours : sujets, corrigés, fiches et exercices. » Le paragraphe de présentation de l'accueil est supprimé, « Liens externes BFEM » est dans le pied de page. `site-nav.js` ajoute ce pied commun (texte et liens) sur toutes les pages, sous les mentions propres à chaque page. Corrigé aussi : `top:var(--lvl-h)` poussait les en-têtes `position:relative` par-dessus le contenu (Lycée, Première, BFEM) ; il ne sert plus qu'aux en-têtes figés. Nom de l'application, titres et `bac.html` inchangés.
+
+
+### 26/12/2026 — Claude, 13 h 10 Paris : le site s'appelle « Annales du Sénégal »
+Décision d'Ousmane. Logo, icônes et image de partage refaits (texte seul : « Annales du Sénégal », « CFEE · BFEM · BAC »). Dans les pages, les sources gardent « Annales Bac Sénégal » (contrôles d'empreinte) ; `tools/nom-du-site.py` change le nom à la publication, à la fin de `synchroniser-annales.py`. **Ne pas remplacer le nom à la main dans les sources.** Adresse du site inchangée.

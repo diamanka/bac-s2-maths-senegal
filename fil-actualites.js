@@ -54,7 +54,7 @@
   }
   function cle(it) {
     var c = it.categories || [];
-    if (it.source === "Annales Bac Sénégal") return "site";
+    if (/^Annales (Bac|du) /.test(it.source)) return "site";
     return ["site", "concours", "universites", "autres"].filter(function (k) { return c.indexOf(k) >= 0; })[0] || "education";
   }
   function limite(t) {
