@@ -683,8 +683,12 @@ def accueil_corps():
 
 def carte_annee(s, redige=None):
     classe = {"2": " g-2", "r": " g-r"}.get(s["groupe"].split()[0], "")
-    est_corrige = s["titre"].lower().startswith("correction")
-    ok = "Corrigé" if est_corrige else "Sujet"
+    # Un corrigé sans énoncé ne doit pas compter comme sujet ; le document combiné,
+    # qui contient déjà les bonnes réponses, doit être annoncé comme tel.
+    corrige_seul = "corrigé seul" in s["session_court"].lower()
+    est_corrige = corrige_seul or s["titre"].lower().startswith("correction")
+    combine = s["titre"].lower() == "énoncé et corrigé"
+    ok = "Corrigé seul" if corrige_seul else ("Corrigé" if est_corrige else ("Sujet + corrigé" if combine else "Sujet"))
     if s.get("fichier"):
         lecteur = (f'<div class="ann-reader" data-kind="pdf" data-auto><a href="../sujets/{s["fichier"].split("/sujets/")[1]}">{ok}</a>'
                    f'<div class="ann-render"></div></div>')
