@@ -3420,3 +3420,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - sw.js : les pages visitées n'étaient en réalité jamais mises en cache (clone après envoi) : corrigé. Ajout de horsLigne() pour les adresses sans « .html » de Cloudflare. Ne pas revenir à l'ancien code.
 - pages.yml + tools/canonique-officiel.py : la copie GitHub Pages déclare canonical/og:url sur annalesdusenegal.com. Les sources ne changent pas (build-cloudflare.sh attend l'ancienne adresse).
 - Reste pour Dot : www.annalesdusenegal.com ne répond pas (à ajouter dans Cloudflare, avec renvoi vers l'adresse sans www).
+
+### 2026-12-27 — Dot — Contact et installation mobile
+- Page Contact auparavant vide : liens vers les deux réseaux officiels fournis par Oscar (Facebook/TikTok), conseils pour signaler une erreur, sans divulguer d’adresse mail privée ni demander de données personnelles. Menu collège remis à jour, CFEE rattaché à Collège. Section installation de l’application web gratuite sur Android Chrome et iPhone Safari, instructions officielles Google/Apple, accès web normal et connexion parfois requise. Deux liens de pied de page accueil Contact et Installer l’application. Aucun compte de boutique ouvert, aucun paiement ; ne touche ni au SW hors ligne de Claude ni au script canonique. Tester sur .com après déploiement.
