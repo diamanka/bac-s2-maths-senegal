@@ -3359,3 +3359,8 @@ L'outil de QA mobile offre quatre options supplémentaires (annales, LC, DM, EDD
 ### 27/12/2026 — Claude : arabe CFEE 2024 trouvé
 
 Arabe optionnel 2024 transcrit avec corrigé, d'après la page 6 du scan Scribd 786418984 (12 pages, lisible en page publique, tampon et pied DEXCO 1/1). Dans ce scan, la compétence de maths 2024 tient en entier sur la page 1/2, suivie de lignes de réponse : la page 2/2 est très probablement une page de réponse, pas un énoncé manquant. Restent : arabe 2013, 2014, 2020, 2021 ; éducation artistique 2013 et 2014.
+
+
+### 2026-12-27 — Dot — Revue mobile : éducation civique Quatrième
+- À 320 px, quatre fiches HG/EC mesurées (305/305, sans débordement ; 390 px 375/375) ; dans deux fiches EC, les légendes étaient réduites à environ 7–10 px selon le SVG. Trois figures redessinées sur une largeur logique 320, légendes 16,5–22 unités, fond clair autonome et contraste lisible indépendamment du thème. Les quatre groupes de droits de l’enfant, les cinq facteurs d’unité et les six valeurs ANSD RGPH-5 sont conservés ; barres sur 0–100 %. Rendu local 235 px vérifié. Les dix exercices, légendes, textes, anciens liens et autres fiches restent identiques. Les TXT et HTML ont été synchronisés via le convertisseur exact ; comparaison hors SVG strictement identique. Cache v1044. Vérifier Pages et les deux fiches après fusion.
+- Recherche CFEE : ACAGES CM2 2020–2021 (p. 2) est un examen blanc de juin 2021 et ACAGES 2019–2020 (p. 2) un essai départemental IEF Dagana, juillet 2020. Ni l’un ni l’autre n’est l’épreuve nationale d’arabe optionnel du CFEE ; aucun ajout. Téléchargement soumis à connexion ; aucun contournement. Bac 938/987 inchangé ; le nouvel ajout arabe 2024 de Claude est à vérifier séparément.
