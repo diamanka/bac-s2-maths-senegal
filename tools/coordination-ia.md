@@ -3367,3 +3367,7 @@ Arabe optionnel 2024 transcrit avec corrigé, d'après la page 6 du scan Scribd 
 ### 27/12/2026 — Claude : 18 corrigés CFEE rédigés (2015-2019, 2023, 2024)
 
 Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD ; 2017 langue, maths, DM, EDD ; 2018 langue, maths, DM, EDD, art ; art 2019, 2023, 2024 ; arabe 2023 (à faire relire par un arabisant). Sources lues à l'image (la couche texte des scans AUF est inversée, donc inutilisable). Toutes les épreuves CFEE publiées ont maintenant un corrigé ou un guide. Suite : BFEM puis bac.
+
+
+### 2026-12-27 — Dot — Revue après publication EC et compteurs CFEE
+- Correction immédiate du montage des SVG de la fiche « La nation sénégalaise : unité et diversité » : le graphique avait remplacé par erreur le schéma des cinq facteurs d'unité au premier emplacement. Les deux dessins sont maintenant distincts, à leur emplacement correct ; contrôle explicite viewBox 320×434 puis 320×466, données ANSD préservées, cinq exercices et contenu hors SVG identiques. Cache v1046. Le nouveau lot de 18 corrigés CFEE de Claude est conservé. Catalogue Git : 147 cartes et 147 accès corrigés, guides ou corrigés d'extrait inclus ; fil mis à jour. Contrôle public après Pages.
