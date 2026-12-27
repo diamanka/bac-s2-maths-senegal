@@ -268,7 +268,7 @@ def _add(c, sections, ex, cites=(), new_exemples=()):
     c['plain_text']=True
     c['extra_css']+=_STYLE
     c['sections'].extend(sections)
-    c['exercices'].extend((q.replace('<p><strong>', '<span><strong>').replace('</strong></p>', '</strong></span>').replace('<blockquote class="fr-passage">', '<span class="fr-passage">').replace('</blockquote>', '</span>'), a) for q,a in ex)
+    c['exercices'].extend((q.replace('<p><strong>', '<span><strong>').replace('</strong></p>', '</strong></span> ').replace('<blockquote class="fr-passage">', '<span class="fr-passage">').replace('</blockquote>', '</span>'), a) for q,a in ex)
     c['exemples'].extend(new_exemples)
     c['source'] += ' Référentiel CNF : '+', '.join(_source(_CNF+'#page='+str(n),'p. '+str(n)) for n in (16,19,20,23,24,25))+'. La version institutionnelle est indexée mais le téléchargement direct n’a pas été confirmé ; '+_source(_CNF_COPIE,'copie web consultable')+'. Progression locale : '+_source(_PHARES,'PHARES 2025–2026 (copie web)')+'.'
     if cites: c['source'] += ' Textes primaires / références : '+' ; '.join(_source(u,l) for u,l in cites)+'.'
@@ -357,7 +357,7 @@ _add(F6,[
  ('Fiche de lecture de Une vie de boy',_p('Choisir Une vie de boy si c’est l’intégrale retenue. Toundi, narrateur du journal, observe les contradictions de l’ordre colonial ; l’encadrement narratif permet la découverte de son témoignage. Relever les décalages entre les propos valorisants du pouvoir et les comportements, sans inventer des paroles exactes.')+
   fig(_schema([('Récit d’encadrement','Découverte du journal'),('Journal de Toundi','Regard du personnage'),('Lecture','Écart entre paroles et actes')]),'Schéma original du dispositif narratif de Une vie de boy.'))
 ],[
- ('<strong>TSQ : ironie.</strong>'+_q('Le responsable déclara que le règlement était identique pour tous. Pourtant, il fit entrer son invité sans lui demander le billet qu’il venait d’exiger des autres. Le narrateur nota qu’une règle aussi souple ne pouvait certainement gêner personne.')+'<br>1. Relève le décalage. 2. Quelle phrase a une valeur ironique ? 3. Quelle critique est suggérée ?',
+ ('<strong>TSQ : ironie.</strong> '+_q('Le responsable déclara que le règlement était identique pour tous. Pourtant, il fit entrer son invité sans lui demander le billet qu’il venait d’exiger des autres. Le narrateur nota qu’une règle aussi souple ne pouvait certainement gêner personne.')+'<br>1. Relève le décalage. 2. Quelle phrase a une valeur ironique ? 3. Quelle critique est suggérée ?',
   _p('Le responsable prétend appliquer une règle commune, mais l’invité en est exempté. La dernière phrase semble approuver la règle « souple » : sa valeur ironique apparaît par opposition au comportement arbitraire. Le passage critique l’inégalité de traitement.')),
  ('<strong>Œuvre intégrale — compte rendu de lecture.</strong> Pour Nini OU Une vie de boy, présente le protagoniste, la forme narrative, deux rapports sociaux et deux scènes précises étudiées en classe.',
   _p('Pour Nini, centrer la réponse sur la protagoniste, les aspirations et préjugés du milieu colonial ; pour Une vie de boy, Toundi et son journal, les rapports hiérarchiques et les contradictions du discours du pouvoir. L’enseignant évaluera la précision des scènes réellement lues, leur ordre et la justification. Une réponse valable ne se limite pas à raconter le sujet général.')),
