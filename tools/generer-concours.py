@@ -831,6 +831,14 @@ def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False, no
         lecteur = f'<p class="ann-note"><strong>À retenir :</strong> {note_web}</p><div class="ann-reader" data-kind="pdf" data-auto><a href="corriges/{nom_web}">{libelle_web}</a><div class="ann-render"></div></div>'
         redige = (f'<div class="ann-reader" data-kind="html" data-auto><a href="corriges/{cle}.html">{libelle}</a><div class="ann-render"></div></div>') if cle in faits else ""
         corrige = f'<details class="ann-correction"><summary>{action}</summary>{lecteur}{redige}</details>'
+    # Une dictée déjà lisible est son propre texte de référence, pas un corrigé distinct.
+    etiquette_sujet = "Sujet"
+    if cle in ("2024_dictee", "2025_dictee"):
+        etiquette_sujet = "Sujet : texte de dictée"
+        avis_sujet = "Autocorrection : faites dicter le texte par une autre personne, sans regarder la photo. Comparez ensuite votre copie au texte affiché, en vérifiant les accords, les temps du récit, les accents et la ponctuation. Aucun corrigé ni barème officiel distinct retrouvé."
+    elif cle == "dictees_2015_2021":
+        etiquette_sujet = "Sujet 2018–2019 et références"
+        avis_sujet = "Seul le texte de 2018–2019 est reproduit intégralement : il sert de modèle après la dictée. Les quatre autres sessions sont des références bibliographiques, non des sujets complets. Aucun corrigé distinct."
     avis_html = f'<p class="ann-note"><strong>À retenir :</strong> {avis_sujet}</p>' if avis_sujet else ""
     complement = ''
     if cle == 'cfee-2015-dm-sujet-auf':
@@ -838,7 +846,7 @@ def carte(annee, titre, fichier, note, faits=(), plans=False, officiel=False, no
     if cle == 'cfee-2016-dm-sujet-auf':
         complement = '<div class="ann-reader" data-kind="html" data-auto><a href="sujets/cfee-2016-dm-competence-adapte.html">Sujet adapté · compétence (complément)</a><div class="ann-render"></div></div>'
     return (f'<details class="ann-card"><summary><b>{annee}</b>{sujet}{ok}<small class="ann-meta">{titre}</small></summary>'
-            f'<div class="ann-docs">{avis_html}<div class="ann-reader" data-kind="{"html" if fichier.endswith(".html") else "pdf"}" data-auto><a href="sujets/{fichier}">Sujet</a><div class="ann-render"></div></div>'
+            f'<div class="ann-docs">{avis_html}<div class="ann-reader" data-kind="{"html" if fichier.endswith(".html") else "pdf"}" data-auto><a href="sujets/{fichier}">{etiquette_sujet}</a><div class="ann-render"></div></div>'
             f'{complement}{corrige}<p class="ann-note">{note}</p></div></details>')
 
 
