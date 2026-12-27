@@ -3299,3 +3299,8 @@ L'outil de QA mobile offre quatre options supplémentaires (annales, LC, DM, EDD
 - Retraits du manuel : ESP-INPG (liste du 10/11, périmée), concours national de physique et petite enfance Thiès (relais presse Seneweb), pavillon UASZ et orientation Kaolack (relais APS, doublon MESRI pour l'UASZ), appel recteur UGB (hors public élèves/étudiants/candidats).
 - Non retenu faute d'avis officiel daté vérifié : calendrier/inscriptions bac 2027 (rien de national publié sur officedubac.sn au 27/12), dates limites régionales DECPC 2027 (relais presse seul, l'item DECPC existant sans date limite est conservé), rentrée FST UCAD le 14 janvier 2027 (relais presse seul).
 - Contrôle en ligne après fusion à suivre ; le mécanisme automatique quotidien (`tools/maj-fil-actualites.py`) est inchangé.
+
+
+### 27 décembre 2026 — Première, français, chapitre 06 (Dot)
+- Approfondissement autonome des deux œuvres intégrales au choix du programme CNF, p. 19 : Nini, mulâtresse du Sénégal (Abdoulaye Sadji) et Une vie de boy (Ferdinand Oyono). Repères historiques, dispositifs narratifs, tableaux d’analyse et trois sujets types originaux corrigés, sans extrait protégé, sans image distante ni fausse citation. Un schéma SVG original de Nini (aperçu local 280 px vérifié).
+- Quatre séries S1, S2, L’1, L2 : 8 activités historiques inchangées, 11 au total par fiche ; 2 SVG historiques + 1 nouveau. Générateur exécuté : sur 667 HTML, seulement les quatre fiches concernées changent, index inchangés. Sources : Commission nationale de français, Présence Africaine, Institut français du Sénégal, BnF et WorldCat. Cache v1031. Aucun PDF ni annale modifié. Contrôle public mobile après déploiement.
