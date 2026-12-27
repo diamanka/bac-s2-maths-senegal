@@ -57,6 +57,8 @@ jobs:
             --exclude .github \
             --exclude _site \
             ./ _site/
+      - name: Déclarer annalesdusenegal.com comme adresse officielle (copie publiée uniquement)
+        run: python3 tools/canonique-officiel.py --root _site
       - name: Optimiser sans perte les aperçus JPEG (copie publiée uniquement)
         continue-on-error: true
         shell: bash

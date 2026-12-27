@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Copie GitHub Pages uniquement : déclarer annalesdusenegal.com comme adresse officielle.
+
+Les fichiers du dépôt ne changent pas (build-cloudflare.sh attend l'ancienne adresse
+dans les sources). Usage : python3 tools/canonique-officiel.py --root _site
+"""
+import argparse, re
+from pathlib import Path
+from urllib.parse import quote
+
+ANCIEN = 'https://diamanka.github.io/bac-s2-maths-senegal/'
+OFFICIEL = 'https://annalesdusenegal.com/'
+
+
+def adresse(chemin):
+    """Même forme d'adresse que sur Cloudflare (sans .html ni index.html)."""
+    if chemin == 'index.html' or chemin.endswith('/index.html'):
+        chemin = chemin[:-len('index.html')]
+    elif chemin.endswith('.html'):
+        chemin = chemin[:-5]
+    return OFFICIEL + chemin
+
+
+def remplacer(url):
+    if not url.startswith(ANCIEN):
+        return url
+    chemin, sep, suite = url[len(ANCIEN):].partition('?')
+    return adresse(chemin) + sep + suite
+
+
+BALISE = re.compile(r'<(?:link|meta)\b[^>]*>', re.I)
+CIBLE = re.compile(r'\brel\s*=\s*["\']canonical["\']|\bproperty\s*=\s*["\']og:url["\']', re.I)
+
+
+def adapter(html, chemin):
+    canonique = False
+
+    def balise(m):
+        nonlocal canonique
+        tag = m.group(0)
+        if not CIBLE.search(tag):
+            return tag
+        if 'canonical' in tag.lower():
+            canonique = True
+        return re.sub(re.escape(ANCIEN) + r'[^"\'<>\s]*', lambda u: remplacer(u.group(0)), tag)
+
+    html = BALISE.sub(balise, html)
+    if not canonique and not re.search(r'<meta[^>]+noindex', html, re.I):
+        lien = f'<link rel="canonical" href="{adresse(quote(chemin))}">\n'
+        html = re.sub(r'</head>', lambda m: lien + m.group(0), html, count=1, flags=re.I)
+    return html
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--root', required=True)
+    racine = Path(ap.parse_args().root)
+    modifiees = 0
+    for page in racine.rglob('*.html'):
+        chemin = page.relative_to(racine).as_posix()
+        if chemin == '404.html':
+            continue
+        try:
+            avant = page.read_text(encoding='utf-8')
+        except UnicodeDecodeError:
+            continue
+        apres = adapter(avant, chemin)
+        if apres != avant:
+            page.write_text(apres, encoding='utf-8')
+            modifiees += 1
+    print(f'Adresse officielle déclarée : {modifiees} pages')
+
+
+if __name__ == '__main__':
+    main()
