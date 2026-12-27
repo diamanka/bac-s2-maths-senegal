@@ -366,6 +366,7 @@ CONCOURS = {
             ("2024", "Éducation artistique", "education-artistique_2024.pdf", "Fac-similé DEXCO, session 2024 imprimée, copie web (Epreuvesetcorriges) vérifiée page par page. PDF source conservé sans modification."),
             ("2024", "Langue et communication · français", "langue-communication_2024.pdf", "Fac-similés DEXCO, session 2024 imprimée : contrôle des ressources (2/2) et contrôle de la compétence (1/1). Copie réunie à partir de deux PDF web, rendu des pages identique aux sources."),
             ("2024", "Mathématiques", "mathematiques_2024.html", "Transcription non officielle vérifiée sur les fac-similés DEXCO 2024. <a href=\"sujets/mathematiques-ressources_2024.pdf\">PDF ressources (2/2)</a> · <a href=\"sujets/mathematiques-competence_2024-partiel.pdf\">PDF compétence (1/2, énoncé lisible ; seconde feuille manquante)</a>."),
+            ("2024", "Arabe · épreuve optionnelle", "arabe_2024.html", T_CFEE_2020),
         ]),
         ("Session 2023 – sujets et scans vérifiés", [
             ("2023", "Découverte du monde", "decouverte-du-monde_2023.pdf", "Fac-similé DEXCO, session 2023 imprimée, copie web (Epreuvesetcorriges) vérifiée page par page. PDF source conservé sans modification."),
