@@ -969,7 +969,10 @@ def main():
 
     # Sujets partiels retrouvés le 27/12/2026 : consultables, mais jamais comptés comme sujets intégraux.
     for partiel in json.loads(read('tools/sujets-partiels-web.json')):
-        assert Path(partiel['sujet']).is_file() and Path(partiel['corrige']).is_file(), partiel['sujet']
+        absents = [p for p in (partiel['sujet'], partiel['corrige']) if not Path(p).is_file()]
+        if absents:
+            print('Partiel en attente : documents non déposés, lien non émis :', ', '.join(absents))
+            continue
         for serie in partiel['series']:
             entries=records[serie,partiel['matiere']]
             entries[:]=[e for e in entries if e.get('s')!=partiel['sujet']]
