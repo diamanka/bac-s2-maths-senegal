@@ -46,10 +46,55 @@ js.write_text(c,encoding='utf-8')
 # Faux chemins : ne pas servir l’accueil à la place d'un PDF manquant.
 if not (out/'404.html').exists():
     (out/'404.html').write_text('<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page non trouvée</title><h1>Page non trouvée</h1><p><a href="/">Retour à Annales du Sénégal</a></p></html>',encoding='utf-8')
-# La copie de test ne doit pas être référencée. Relier le domaine seulement après QA.
+# URL publique et métadonnées uniquement dans la copie Cloudflare.
+# Le dépôt, les fichiers de référence et le site GitHub Pages restent intacts.
+import re
+legacy = 'https://diamanka.github.io/bac-s2-maths-senegal/'
+public = 'https://annalesdusenegal.com/'
+url_re = re.compile(re.escape(legacy) + r'[^"\'<>\s]*')
+def public_url(match):
+    tail = match.group(0)[len(legacy):]
+    path, sep, suffix = tail.partition('?')
+    if not sep:
+        path, sep, suffix = path.partition('#')
+    if path == 'index.html':
+        path = ''
+    elif path.endswith('/index.html'):
+        path = path[:-len('index.html')]
+    elif path.endswith('.html'):
+        path = path[:-5]
+    return public + path + sep + suffix
+
+def metadata_tag(match):
+    tag = match.group(0)
+    if re.search(r'\brel\s*=\s*["\']canonical["\']|\b(?:property|name)\s*=\s*["\'](?:og:|twitter:)', tag, re.I):
+        return url_re.sub(public_url, tag)
+    # Les liens propres au site restent sur l'hôte courant, y compris en aperçu.
+    return re.sub(r'(\b(?:href|src)\s*=\s*["\'])' + re.escape(legacy), r'\1/', tag, flags=re.I)
+
+patched = 0
+for page in out.rglob('*.html'):
+    try:
+        before = page.read_text(encoding='utf-8')
+    except UnicodeDecodeError:
+        continue
+    if legacy not in before:
+        continue
+    after = re.sub(r'<(?:link|meta|a|img|script|iframe|source)\b[^>]*>', metadata_tag, before, flags=re.I)
+    after = re.sub(r'<script\b[^>]*\btype\s*=\s*["\']application/ld\+json["\'][^>]*>.*?</script>', lambda m: url_re.sub(public_url,m.group(0)), after, flags=re.I|re.S)
+    if after != before:
+        page.write_text(after,encoding='utf-8')
+        patched += 1
+for name in ('robots.txt', 'sitemap.xml'):
+    path = out/name
+    if path.is_file():
+        path.write_text(url_re.sub(public_url,path.read_text(encoding='utf-8')),encoding='utf-8')
+print(f'Métadonnées et liens internes adaptés : {patched} pages')
+# Les hébergements de prévisualisation ne doivent pas apparaître dans les moteurs.
+# Le domaine officiel, en revanche, doit rester indexable.
 headers=out/'_headers'
 existing=headers.read_text(encoding='utf-8') if headers.exists() else ''
-headers.write_text(existing.rstrip()+'\n/*\n  X-Robots-Tag: noindex, nofollow\n',encoding='utf-8')
+headers.write_text(existing.rstrip()+'\nhttps://:project.pages.dev/*\n  X-Robots-Tag: noindex, nofollow\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex, nofollow\n',encoding='utf-8')
 files=[p for p in out.rglob('*') if p.is_file()]
 big=[str(p.relative_to(out)) for p in files if p.stat().st_size>25*1024*1024]
 print(f"Paquet Pages : {len(files)} fichiers ; {sum(p.stat().st_size for p in files):,} octets")
