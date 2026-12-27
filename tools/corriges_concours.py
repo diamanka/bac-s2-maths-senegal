@@ -64,9 +64,9 @@ def generer(slug, nom, bfem=False):
                 f'<header class="hero"><div class="ico">{icone}</div><h1>{t}</h1><p>Corrigé rédigé, non officiel · {html.escape(nom)}</p></header>\n<main>\n'
                 f'<a class="back" href="{retour}">← {html.escape(nom)}</a> <a class="back" href="{pdf}/{sujet}.{ext}">Voir le sujet{" (PDF)" if ext == "pdf" else ""}</a>\n{corps}\n'
                 '<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>\n' + prof(pied))
-        if slug == 'cfee' and (sujet.endswith(('_2023', 'durable_2021')) or sujet in ('developpement-durable_2022', 'langue-communication-competence_2022', 'langue-communication_2022', 'education-artistique_2022', 'arabe_2022', 'arabe_2024', 'arabe_2025')):  # un guide de correction existe en ligne ou est indexé
+        if slug == 'cfee' and (sujet.endswith(('_2023', 'durable_2021')) or sujet in ('developpement-durable_2022', 'langue-communication-competence_2022', 'langue-communication_2022', 'education-artistique_2022', 'arabe_2022', 'arabe_2023-copie-web', 'education-artistique_2024', 'arabe_2024', 'arabe_2025')):  # un guide de correction existe en ligne ou est indexé
             page = page.replace(' Le corrigé du jury n’a pas été publié.', '')
-        if slug == 'cfee' and sujet in ('cfee-2016-dm-sujet-auf', 'cfee-2016-langue-sujet-auf', 'cfee-2015-dm-sujet-auf'):
+        if slug == 'cfee' and sujet.endswith(('-sujet-auf', '-resafad')):
             page = page.replace(' Le corrigé du jury n’a pas été publié.', ' Le corrigé du jury n’a pas été retrouvé.')
             if sujet == 'cfee-2016-dm-sujet-auf':
                 page = page.replace('>Voir le sujet (PDF)</a>', '>Ressources (PDF)</a> <a class="back" href="../sujets/cfee-2016-dm-competence-adapte.html">Compétence (adaptation)</a>', 1)

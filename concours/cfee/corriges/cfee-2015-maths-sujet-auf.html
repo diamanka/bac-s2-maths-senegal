@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><link rel="manifest" href="../../../manifest.json"><link rel="apple-touch-icon" href="../../../icon-192.png"><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CFEE 2015 — Mathématiques – Corrigé rédigé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c1:#614486;--c2:#b8a2dc;--soft:#f3f0fa}
+:root{--ink:#1d2540;--mut:#5b6785;--bg:#fbfbff;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Spectral",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;padding:26px 18px 22px}
+.hero .ico{font-size:2.2rem}.hero h1{margin:6px 0 4px;font-size:1.5rem}.hero p{margin:0;opacity:.95}
+main{max-width:820px;margin:0 auto;padding:14px 16px 30px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0;border-left:6px solid var(--c1);box-shadow:0 1px 4px rgba(20,30,60,.08)}
+.box h2{margin:0 0 6px;font-size:1.08rem;color:var(--c1)}.box h3{margin:.8em 0 .2em;font-size:1rem;color:var(--c1)}.box p{margin:.4em 0}.box ul,.box ol{margin:.3em 0 .2em 1.1em;padding:0}.box li{margin:.3em 0}
+.piege{border-left-color:#c0392b}.piege h2{color:#c0392b}.ex{border-left-color:#16a085}.ex h2{color:#16a085}.meth{border-left-color:#7d3c98}.meth h2{color:#7d3c98}.exo{border-left-color:#d68910}.exo h2{color:#d68910}
+.foot{color:var(--mut);font-size:.85rem;margin-top:18px}
+@media print{.back{display:none}body{background:#fff}.box{box-shadow:none}}
+.tbl{overflow-x:auto}.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}.tbl th,.tbl td{border:1px solid #d5daea;padding:6px 8px;text-align:left;vertical-align:top}.tbl th{background:#f1f4fb;color:#1d2540}
+.hl{color:var(--c1);font-weight:700}.dt{color:#1b5fc4;font-weight:700}
+.fig svg{width:100%;height:auto;max-width:640px;display:block;margin:6px auto}.cap{font-size:.9rem;color:#5b6785;text-align:center;margin:6px 0 0}
+details{margin:.5em 0;border:1px solid #d5daea;border-radius:10px;padding:6px 10px;background:#fafbff}summary{cursor:pointer;font-weight:700;color:#16a085}
+body::before{content:"";display:block;height:3px;background:linear-gradient(90deg,#00853f 0 33.33%,#fdef42 33.33% 66.66%,#e31b23 66.66% 100%)}
+:root[data-theme="dark"] body::before{background:linear-gradient(90deg,#35c66f 0 33.33%,#fdef42 33.33% 66.66%,#ff5560 66.66% 100%)}
+.nav-pills{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.home-pill{display:inline-flex;align-items:center;gap:6px;background:#1b5fc4;color:#fff;text-decoration:none;font:600 .85rem "Spectral",system-ui,sans-serif;padding:9px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.home-pill.search-pill{background:#00853f}
+.back{display:inline-flex;align-items:center;gap:8px;margin:8px 0 16px;padding:11px 18px;border-radius:12px;background:#1b5fc4;color:#fff;border:0;font-weight:700;font-size:1.05rem;text-decoration:none}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e6eaf6;--mut:#9aa6c4;--bg:#10141f;--card:#182033}
+:root[data-theme="dark"] .tbl th{background:#222c45;color:#e6eaf6}:root[data-theme="dark"] .tbl th,:root[data-theme="dark"] .tbl td{border-color:#33405e}:root[data-theme="dark"] details{background:#1b2540;border-color:#33405e}
+:root[data-theme="dark"] .home-pill{background:#8fb3ff;color:#101822}:root[data-theme="dark"] .home-pill.search-pill{background:#35c66f;color:#101822}
+.katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+.th-toggle{position:fixed;top:14px;right:14px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid #dbe1ee;background:#fff;color:#1d2540;box-shadow:0 2px 8px rgba(20,30,60,.16);font-size:1rem;cursor:pointer}
+.box p,.box li{line-height:2}.box .cap{line-height:1.5}.box [lang=ar]{font-size:1.15em;text-align:right}.box ul[lang=ar],.box ol[lang=ar]{padding:0 1.3em 0 0;margin-left:0}.box [lang=ar] td,.box [lang=ar] th{text-align:right}.box .katex .base{margin-top:.22em;margin-bottom:.22em}.cadre .hero,.cadre .nav-pills,.cadre .th-toggle,.cadre a.back{display:none!important}.cadre main{padding:4px 2px 0!important}</style><script>if(self!==top)document.documentElement.classList.add("cadre")</script><link rel="stylesheet" href="../../../assets/fiches-relief.css"></head>
+<body>
+<span class="nav-pills"><a class="home-pill" href="../../../" aria-label="Retour à l’accueil">← Accueil</a><a class="home-pill search-pill" href="../../../recherche/" aria-label="Recherche globale">⌕ Recherche</a></span>
+<header class="hero"><div class="ico">🔢</div><h1>CFEE 2015 — Mathématiques</h1><p>Corrigé rédigé, non officiel · CFEE et entrée en sixième</p></header>
+<main>
+<a class="back" href="../">← CFEE et entrée en sixième</a> <a class="back" href="../sujets/cfee-2015-maths-sujet-auf.pdf">Voir le sujet (PDF)</a>
+<section class="box"><h2>Exercice 1 – Écrire en chiffres (12 points)</h2>
+<div class="tbl"><table>
+<tr><th>Année</th><th>En lettres</th><th>En chiffres</th></tr>
+<tr><td>2005</td><td>Deux milliards cent mille francs</td><td><b>2 000 100 000 F</b></td></tr>
+<tr><td>2006</td><td>Deux milliards cent francs</td><td><b>2 000 000 100 F</b></td></tr>
+<tr><td>2007</td><td>Deux milliards cent millions de francs</td><td><b>2 100 000 000 F</b></td></tr>
+</table></div>
+</section>
+<section class="box meth"><h2>Quatre classes</h2>
+<p>Un nombre en milliards a quatre classes : milliards, millions, mille, unités. Une classe dont on ne parle pas s’écrit <b>000</b>.</p>
+</section>
+<section class="box"><h2>Exercice 2 – Le multiplicateur manquant (4 points)</h2>
+<p>On connaît le produit et un facteur : on divise.</p>
+<p>709,5 : 8,25 = 70 950 : 825 = <b>86</b>.</p>
+<p>Vérification : 8,25 × 86 = 709,5.</p>
+</section>
+<section class="box"><h2>Exercice 3 – La dépense journalière (12 points)</h2>
+<p>25 % est le quart de 100 %. Salaire : 62 500 × 4 = <b>250 000 F</b>.</p>
+<p>Dépenses du mois : 250 000 − 62 500 = <b>187 500 F</b>.</p>
+<p>Avril a 30 jours : 187 500 : 30 = <b>6 250 F par jour</b>.</p>
+</section>
+<section class="box piege"><h2>Ne pas diviser 62 500 par 30</h2>
+<p>62 500 F, c’est ce que ton père a <b>économisé</b>, pas ce qu’il a dépensé.</p>
+</section>
+<section class="box"><h2>Exercice 4 – La figure (8 points)</h2>
+<p>Deux bases parallèles de 8 cm et 6 cm : la figure est un <b>trapèze</b>.</p>
+<ol>
+<li>Trace la grande base de 8 cm.</li>
+<li>Trace une perpendiculaire à cette base et place un point à 4 cm : c’est la hauteur.</li>
+<li>Par ce point, trace une parallèle à la grande base.</li>
+<li>Marque dessus la petite base de 6 cm.</li>
+<li>Joins les extrémités.</li>
+</ol>
+<div class="fig"><svg viewBox="0 0 320 180" role="img" aria-label="Trapèze : grande base 8 cm, petite base 6 cm, hauteur 4 cm" font-family="sans-serif" font-size="15"><path d="M40 145H280L250 25H70Z" fill="#1b5fc4" fill-opacity=".12" stroke="#1b5fc4" stroke-width="2.4"/><path d="M110 25V145" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 5"/><path d="M110 133H122V145" fill="none" stroke="#c0392b"/><g fill="currentColor" font-weight="700"><text x="142" y="167">8 cm</text><text x="142" y="18">6 cm</text><text x="118" y="90">4 cm</text></g></svg>
+</div>
+</section>
+<section class="box"><h2>Exercice 5 – Corriger le graphique (4 points)</h2>
+<p>La part de Madou représente les 3/4 de celle d’Astou. Si Astou a <b>4</b> segments, Madou en a <b>3</b>. Dans le graphique du sujet, Madou n’en a que 2 : c’est l’erreur.</p>
+<div class="fig"><svg viewBox="0 0 330 120" role="img" aria-label="Madou : 3 segments, Astou : 4 segments, total 350 F" font-family="sans-serif" font-size="15"><g stroke="#1b5fc4" stroke-width="3" fill="none"><path d="M80 35H200M80 28V42M120 28V42M160 28V42M200 28V42"/><path d="M80 85H240M80 78V92M120 78V92M160 78V92M200 78V92M240 78V92"/></g><path d="M250 25Q262 25 262 45T272 60Q262 60 262 78T250 95" fill="none" stroke="#c0392b" stroke-width="2"/><g fill="currentColor" font-weight="700"><text x="8" y="40">Madou</text><text x="8" y="90">Astou</text><text x="278" y="65">350 F</text></g></svg>
+</div>
+<p><b>Pour aller plus loin</b> (non demandé) : 7 segments valent 350 F, un segment vaut 50 F. Madou reçoit 150 F et Astou 200 F.</p>
+</section>
+<section class="box"><h2>Compétence – 1) Le bénéfice de la kermesse</h2>
+<div class="tbl"><table>
+<tr><th>Recettes</th><th>Calcul</th><th>Montant</th></tr>
+<tr><td>Billets enfants</td><td>650 × 200</td><td>130 000 F</td></tr>
+<tr><td>Billets adultes</td><td>1 250 − 650 = 600 ; 600 × 500</td><td>300 000 F</td></tr>
+<tr><td>Cartes de soutien</td><td></td><td>170 000 F</td></tr>
+<tr><td><b>Total</b></td><td></td><td><b>600 000 F</b></td></tr>
+<tr><td>Dépenses</td><td>Calcul</td><td>Montant</td></tr>
+<tr><td>Location de bâches</td><td></td><td>25 000 F</td></tr>
+<tr><td>Sonorisation</td><td></td><td>18 000 F</td></tr>
+<tr><td>Achat de lots</td><td>25 000 × 3</td><td>75 000 F</td></tr>
+<tr><td><b>Total</b></td><td></td><td><b>118 000 F</b></td></tr>
+</table></div>
+<p>Bénéfice : 600 000 − 118 000 = <b>482 000 F</b>.</p>
+</section>
+<section class="box"><h2>Compétence – 1) L’eau réservée à l’arrosage</h2>
+<p>Volume du bassin : 0,2 m³ = 200 dm³ = <b>200 litres</b>.</p>
+<p>Eau utilisée par les classes : 12 × 10 = 120 litres par jour.</p>
+<p>Eau pour l’arrosage : 200 − 120 = <b>80 litres par jour</b>.</p>
+</section>
+<section class="box"><h2>Compétence – 2) Le croquis du bassin</h2>
+<p>Le bassin est cubique : toutes les arêtes sont égales. Pour le croquis, tu choisis la mesure, par exemple 3 cm.</p>
+<div class="fig"><svg viewBox="0 0 240 190" role="img" aria-label="Croquis d’un cube" font-family="sans-serif" font-size="15"><g fill="#1b5fc4" fill-opacity=".1" stroke="#1b5fc4" stroke-width="2.4" stroke-linejoin="round"><path d="M40 60H140V160H40Z"/><path d="M40 60L80 25H180L140 60Z"/><path d="M140 60L180 25V125L140 160Z"/></g><path d="M80 25V125H180M80 125L40 160" fill="none" stroke="#1b5fc4" stroke-dasharray="5 5"/><g fill="currentColor" font-weight="700"><text x="75" y="180">3 cm</text></g></svg>
+</div>
+<p>Les arêtes cachées se tracent en pointillés.</p>
+</section>
+<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été retrouvé.</p>
+</main><button class="th-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Basculer clair / sombre">◐</button><script src="../../../fiches-math.js?v=3"></script></body></html>
