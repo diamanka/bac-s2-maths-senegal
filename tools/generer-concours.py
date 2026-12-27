@@ -726,6 +726,8 @@ corriges = runpy.run_path(str(BASE.parent / "tools/corriges_concours.py"))["gene
 
 def statut_sujet(titre,note):
     n=note.casefold()
+    if titre.endswith(' · entraînement complémentaire') and n.startswith('entraînement rédigé pour le site'):
+        return 'Entraînement'
     if n.startswith('sujet partiel, source web recoupée :'):
         return 'Sujet partiel'
     if n.startswith('sujet adapté, source web recoupée :'):
@@ -754,7 +756,7 @@ def statut_sujet(titre,note):
         return 'Sujet partiel'
     adapte=('texte d’auteur est résumé','texte de presse est résumé','extraits d’ouvrages sont résumés',
             'texte est résumé','citation est résumée','textes de lecture sont résumés','citations d’auteurs protégés sont résumées',
-            'longues citations d’auteurs sont abrégées')
+            'longues citations d’auteurs sont abrégées','dessin refait pour le site')
     if any(x in n for x in adapte):
         return 'Sujet adapté'
     return 'Sujet'
