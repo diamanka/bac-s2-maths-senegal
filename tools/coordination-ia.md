@@ -3315,3 +3315,6 @@ L'outil de QA mobile offre quatre options supplémentaires (annales, LC, DM, EDD
 
 ### 2026-12-27 — Muse — Première français chapitre 06 : espaces manquantes
 - Correction typographique demandée par Ousmane, sans changement de contenu : espace après l’amorce en gras « TSQ : ironie. » avant « Texte original d’entraînement », et espace entre ce libellé et le passage, dans les quatre copies S1, S2, L’1, L2 de `francais-06.html` et dans la source `tools/fiches_lycee/premiere_francais.py` (concaténation et conversion `_add`). Cache v1034. Vérification en ligne après fusion.
+
+### 2026-12-27 — Dot — Sixième mathématiques : schéma du repérage sur la sphère
+- Contrôle visuel à 320 px : légendes du globe d’origine à environ 7 px, difficiles à lire malgré l’absence de débordement. Schéma SVG local redessiné sur 320 × 326, légendes a 16,5–18 unités (≈12–13 px dans l’aperçu à 235 px), contraste sur fond clair autonome et code couleur rouge/vert/bleu, Dakar, pôles, équateur, Greenwich, parallèle 30° N. Rendu local à 235 px vérifié. Source TXT et HTML synchronisés avec le convertisseur ; six exercices, tableaux, texte, anciens liens, autres fiches et PDF intacts. Cache v1035. Contrôle public après Pages.
