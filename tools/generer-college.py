@@ -443,6 +443,7 @@ N_BLG = "Énoncé ressaisi d’après le blog d’un professeur d’anglais du l
 _BLG = "http://mrdiop.blogspot.com/2009/"
 for _a, _u in (("2000", "06/epreuve-bfem-2000.html"), ("2003", "05/epreuve-et-corrige-du-bfem-2003.html"), ("2004", "05/epreuve-du-bfem-2004.html"), ("2008", "06/epreuve-bfem-2008.html")):
     _ajout("anglais", _a, "x", "Transcription · groupe non précisé", "Sujet", f"{_a}_transcrit.pdf", N_BLG, _BLG + _u)
+_ajout("anglais", "2006", "x", "Transcription · groupe non précisé", "Sujet", "2006_transcrit.pdf", N_BLG, "http://mrdiop.blogspot.com/2010/03/epreuve-bfem-2006.html")
 _ajout("anglais", "2020", "1", "Transcription", "Sujet", "2020_transcrit.pdf", N_VU + " Le texte à lire est résumé.", _SC + "831391613/Anglais-BFEM-2020")
 for _a in "2002 2003 2004 2005".split():
     _ajout("histoire-geographie", _a, "x", "Transcription · groupe non précisé", "Sujet", f"{_a}_transcrit.pdf",
@@ -654,6 +655,9 @@ def page(prefixe, slug_chemin, titre, desc, corps, head, tail):
     h = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{desc}">', h, count=1)
     h = re.sub(r'<link rel="canonical" href="[^"]*">',
                f'<link rel="canonical" href="https://diamanka.github.io/bac-s2-maths-senegal/{slug_chemin}">', h, count=1)
+    # Les métadonnées de partage de la page BFEM ne valent que pour elle.
+    if not slug_chemin.endswith("college/bfem/index.html"):
+        h = re.sub(r'<meta (?:property="og:|name="twitter:)[^>]*>\n?', "", h)
     if prefixe != "../../":
         h = h.replace("../../", prefixe)
         tail = tail.replace("../../", prefixe)

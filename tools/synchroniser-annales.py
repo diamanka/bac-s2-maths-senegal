@@ -967,6 +967,22 @@ def main():
             if not any(d.get('href')==doc['href'] for d in e.setdefault('documents',[])):
                 e['documents'].append(doc)
 
+    # Sujets partiels retrouvés le 27/12/2026 : consultables, mais jamais comptés comme sujets intégraux.
+    for partiel in json.loads(read('tools/sujets-partiels-web.json')):
+        assert Path(partiel['sujet']).is_file() and Path(partiel['corrige']).is_file(), partiel['sujet']
+        for serie in partiel['series']:
+            entries=records[serie,partiel['matiere']]
+            entries[:]=[e for e in entries if e.get('s')!=partiel['sujet']]
+            found=[e for e in entries if e['y']==partiel['annee'] and e['g']==partiel['groupe']]
+            if any(e.get('s') for e in found): continue
+            e=found[0] if found else dict(y=partiel['annee'],g=partiel['groupe'])
+            if not found: entries.append(e)
+            e['source_web_recue']=True
+            e['series_note']=partiel['note']
+            for href_doc,libelle_doc in ((partiel['sujet'],partiel['libelle']),(partiel['corrige'],'Corrigé rédigé (non officiel)')):
+                if not any(d.get('href')==href_doc for d in e.setdefault('documents',[])):
+                    e['documents'].append(dict(href=href_doc,label=libelle_doc))
+
     # Afficher les sujets d’anglais sans la clé annexée. Le document complet
     # reste accessible, sans promouvoir sa clé comme corrigé autonome.
     for r in json.loads(read('tools/sujets-anglais-corriges-extraits.json')):

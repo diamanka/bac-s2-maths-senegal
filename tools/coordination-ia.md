@@ -3371,3 +3371,9 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-27 — Dot — Revue après publication EC et compteurs CFEE
 - Correction immédiate du montage des SVG de la fiche « La nation sénégalaise : unité et diversité » : le graphique avait remplacé par erreur le schéma des cinq facteurs d'unité au premier emplacement. Les deux dessins sont maintenant distincts, à leur emplacement correct ; contrôle explicite viewBox 320×434 puis 320×466, données ANSD préservées, cinq exercices et contenu hors SVG identiques. Cache v1046. Le nouveau lot de 18 corrigés CFEE de Claude est conservé. Catalogue Git : 147 cartes et 147 accès corrigés, guides ou corrigés d'extrait inclus ; fil mis à jour. Contrôle public après Pages.
+
+### 27/12/2026 — Claude : BFEM et bac, état des lieux et trois ajouts
+
+- **Corrigés** : contrôle carte par carte, les 295 cartes BFEM ont un corrigé ; `sujets-sans-corrige.json` est vide pour le bac. Il ne manque plus que des sujets.
+- **Ajouts** : BFEM anglais 2006 (blog mrdiop, texte résumé, corrigé) ; philosophie L 2009 G1, deux dissertations (PressAfrik 11/06/2009) ; HG L/S 2006, deux sujets sur quatre (recueil Fomesoutra 16528, dont les entrées 2007-2009 recoupent nos G1 vérifiés ; groupe non prouvé). Sujets partiels : registre `tools/sujets-partiels-web.json`, lus par `synchroniser-annales.py`, **non comptés** (938/987 inchangé).
+- **Pistes sans résultat** : HG BFEM 2007 et 2013 figurent dans le PDF « ANNALE-HG-3eme » de M. Coly (topeducationsn.com), lien 404 puis page de vérification : ne pas contourner ; les extraits indexés mélangent les années (un exercice 2012 y est noté 2013), donc rien publié. Scribd 605564368 : HG 2006-2019 sans 2007 ni 2013. Texte de Hegel L 2009, philosophie 2008, éducation civique 2011/2022/2023 : non trouvés.
