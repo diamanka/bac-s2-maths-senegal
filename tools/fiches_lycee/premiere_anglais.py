@@ -1176,6 +1176,60 @@ def _economy_dossier(page):
     return page
 
 
+def _waste_chart():
+    # ANSD, RGPH-5 2023, chapitre VIII.9.3.5, graphique 11 ; deux modes sélectionnés.
+    groups=(("Urban",61.7,9.3),("Rural",3.9,58.0),("Senegal",40.3,27.3))
+    parts=[]
+    x0=29
+    scale=3.45
+    for i,(label,truck,dump) in enumerate(groups):
+        y=119+i*76
+        parts.append(f'<text x="12" y="{y-7}" font-size="16" font-weight="700" fill="#163655">{label}</text>')
+        for v,dy,color in ((truck,0,"#126c87"),(dump,24,"#a34c29")):
+            parts.append(f'<rect x="{x0}" y="{y+dy}" width="{v*scale:.2f}" height="19" rx="3" fill="{color}"/>'
+                         f'<text x="{x0+v*scale+6:.2f}" y="{y+dy+14}" font-size="14" font-weight="700" fill="#163655">{v:.1f}%</text>')
+    ticks=''.join(f'<line x1="{x0+scale*n:.2f}" x2="{x0+scale*n:.2f}" y1="110" y2="318" stroke="#bfd3df" stroke-dasharray="3 3"/>'
+                  f'<text x="{x0+scale*n:.2f}" y="336" text-anchor="middle" fill="#163655" font-size="13">{n}</text>' for n in (0,20,40,60))
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 369" role="img" aria-label="Main household waste disposal methods in Senegal, 2023: truck collection urban 61.7 percent, rural 3.9, national 40.3; uncontrolled dumping urban 9.3, rural 58.0, national 27.3" style="max-width:100%;height:auto">'
+            '<rect x="1" y="1" width="318" height="367" rx="12" fill="#f3f8fc" stroke="#86a8bd"/>'
+            '<g font-family="Arial,sans-serif"><text x="160" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#163655">Household waste in Senegal</text>'
+            '<text x="160" y="46" text-anchor="middle" font-size="14" fill="#163655">Main disposal method · 2023</text>'
+            '<rect x="16" y="59" width="13" height="13" rx="2" fill="#126c87"/><text x="35" y="70" font-size="13" fill="#163655">Truck collection (first bar)</text>'
+            '<rect x="16" y="77" width="13" height="13" rx="2" fill="#a34c29"/><text x="35" y="88" font-size="13" fill="#163655">Uncontrolled dumping (second)</text>'
+            +ticks+''.join(parts)+
+            '<text x="160" y="357" text-anchor="middle" font-size="13" fill="#163655">Share of households (%) · ANSD</text></g></svg>')
+
+
+def _environment_dossier(page):
+    section='''<div class="practice-extension">
+<p><strong class="hl" lang="en">Household waste</strong> : ordures ménagères ; <strong class="hl" lang="en">waste collection</strong> : collecte des déchets ; <strong class="hl" lang="en">uncontrolled dumping</strong> : dépôt sauvage ; <strong class="hl" lang="en">litter</strong> : déchets abandonnés ; <strong class="hl" lang="en">public services</strong> : services publics ; <strong class="hl" lang="en">raise awareness</strong> : sensibiliser.</p>
+<p lang="en"><b>Reading real data:</b> the 2023 population and housing census in Senegal (RGPH-5) recorded the main way households disposed of their waste. Truck collection was the main method for 61.7% of urban households, compared with 3.9% of rural households. Uncontrolled dumping accounted for 9.3% in urban areas and 58.0% in rural areas. The census also recorded other methods, including carts and authorised disposal sites.</p>'''
+    section += fig(_waste_chart(), "Données réelles : ANSD, RGPH-5, 2023, rapport provisoire de juillet 2024, chapitre VIII.9.3.5, graphique 11, p. 37 du chapitre Habitat. Deux modes principaux sélectionnés ; les chiffres représentent des parts de ménages, pas des masses de déchets.")
+    section += '''<table class="table"><thead><tr><th>Area</th><th>Truck collection</th><th>Uncontrolled dumping</th></tr></thead><tbody><tr><th scope="row">Urban</th><td>61.7%</td><td>9.3%</td></tr><tr><th scope="row">Rural</th><td>3.9%</td><td>58.0%</td></tr><tr><th scope="row">Senegal</th><td>40.3%</td><td>27.3%</td></tr></tbody></table>
+<p><strong class="hl">Lire les bons dénominateurs.</strong> 61.7% correspond à la part des ménages urbains dont le camion est le mode principal d’évacuation. Le graphique ne mesure ni le tonnage des déchets, ni la qualité du service, ni la fréquence des collectes. Les deux modes ne totalisent pas 100% : il existe d'autres modes. La situation nationale n'est pas forcément la moyenne simple des pourcentages rural et urbain.</p>
+<p><b>Worked comparison:</b> nationally, truck collection was more common than uncontrolled dumping (40.3% versus 27.3%). The difference was <strong>13.0 percentage points</strong>. Do not write <em>13% more households</em> when you mean a difference of 13 points.</p>
+<p lang="en"><b>Model interpretation:</b> The two areas differ substantially in their main waste disposal methods. More information is needed about available services, distances and local conditions before explaining the gap. These data describe households in 2023, not every neighbourhood today.</p></div>'''
+    page["sections"].append(("Reading real data: household waste and the environment",section))
+    page["sections"].append(("A school campaign: evidence, inclusive language and evaluation",'''<div class="practice-extension">
+<p><b>Fictional situation:</b> a school council in Senegal wants to reduce litter in the playground. It works with staff to place clearly labelled bins and share short, accessible notices. Before launching the campaign, students count visible wrappers in two marked areas after lunch, without touching dangerous waste. One week later they repeat the count at the same time and under comparable conditions.</p>
+<table class="table"><thead><tr><th>Expression</th><th>Function</th><th>Example</th></tr></thead><tbody><tr><th scope="row">Should / could</th><td>Advice / possibility</td><td>We could improve the signs.</td></tr><tr><th scope="row">Must not</th><td>Prohibition</td><td>Pupils must not touch hazardous objects.</td></tr><tr><th scope="row">Do not have to</th><td>Absence of necessity</td><td>Volunteers do not have to share private health information.</td></tr><tr><th scope="row">Will be + past participle</th><td>Future passive</td><td>The signs will be checked by staff.</td></tr><tr><th scope="row">Although / however</th><td>Concession / contrast</td><td>Although litter decreased, more observations are needed.</td></tr></tbody></table>
+<p><strong class="hl">Mesurer avant de conclure.</strong> Exemple fictif : 40 emballages avant la campagne, 30 après ; la diminution est de 10 emballages, soit 25% de la valeur initiale. Il faut répéter la mesure pour tenir compte de la fréquentation, de la météo et du nettoyage. Une baisse observée ne prouve pas à elle seule que les affiches en sont la cause.</p>
+<div class="practice-card" lang="en"><b>A short public notice (fictional)</b><p>Please use the labelled bins. Report broken glass or other hazardous waste to a responsible adult; do not touch it. Staff will check whether the signs are clear and accessible. The council welcomes suggestions from all pupils. We will compare our observations over several weeks to see whether the plan needs to be improved.</p></div>
+<p><b>Method:</b> describe the evidence and its limits, suggest realistic action using modals, and state how you would assess progress. Keep your report respectful: do not blame a group or assume a disability or health condition.</p></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Reading real data (6 marks).</b> Use the chart. (a) Identify the country, year and population measured (2). (b) Calculate the difference between the urban and rural truck collection shares in percentage points (2). (c) Explain whether we can use this chart to calculate the number of tonnes of waste collected (2).</span>',
+       '<p lang="en"><b>(a)</b> Senegal, 2023, households classified by their main waste disposal method. <b>(b)</b> 61.7 − 3.9 = <strong>57.8 percentage points</strong>. <b>(c)</b> No. These percentages refer to households, not to the weight or quantity of waste.</p>'),
+      ('<span lang="en"><b>Part II — Language and evaluation (6 marks).</b> In a new fictional observation, the council counts 54 wrappers before a campaign and 33 after it. (a) Calculate the decrease in wrappers (2). (b) Rewrite in the future passive: Staff will check the bins (2). (c) Complete with “must not” or “do not have to”: Pupils … touch hazardous objects; volunteers … disclose private medical information (2).</span>',
+       '<p lang="en"><b>(a)</b> 54 − 33 = <strong>21 wrappers</strong>. <b>(b)</b> The bins will be checked by staff. <b>(c)</b> must not; do not have to. The first is a prohibition; the second means disclosure is not necessary.</p>'),
+      ('<span lang="en"><b>Part III — Writing (8 marks).</b> Write 90–120 words to a fictional school council. Describe one accurately labelled 2023 ANSD statistic and its limits. Suggest two safe, inclusive measures to reduce litter and explain how you would evaluate one of them. Use a modal verb and a contrast connector. Do not invent personal or medical details.</span>',
+       '<p lang="en"><b>One possible answer:</b> A cleaner school is a shared responsibility. According to ANSD, in 2023 uncontrolled dumping was the main waste disposal method for 27.3% of households in Senegal. However, this national figure does not describe our school or the amount of waste produced. We could place labelled bins near the playground and ask pupils whether the signs are easy to understand. Staff should deal with dangerous objects. The council could count visible wrappers in the same areas after lunch each week and compare the results. Although a decrease would be encouraging, further observations would help us judge whether the campaign is working.</p><p><b>Barème indicatif :</b> donnée datée et limite (2), deux propositions adaptées (2), évaluation concrète (2), langue et cohésion (2).</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Références facultatives : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=5">Programme national CNA, mars 2017, Première p. 21 (Health, Welfare &amp; Environment, S et L)</a> ; <a href="https://www.ansd.sn/sites/default/files/recensements/rapport/Chapitre%208-%20HABITAT-Rapport-Provisoire-RGPH5_juillet2024.pdf#page=37">ANSD, RGPH-5 2023, rapport provisoire, chapitre Habitat, p. 37, graphique 11</a>. Graphique et exercices autonomes, campagne fictive.'
+    return page
+
+
 _make_enriched = make
 def make(d):
     page = _make_enriched(d)
@@ -1185,6 +1239,8 @@ def make(d):
         _jobs_dossier(page)
     elif d["id"] == "economy":
         _economy_dossier(page)
+    elif d["id"] == "health-environment":
+        _environment_dossier(page)
     return page
 
 
