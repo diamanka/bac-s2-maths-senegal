@@ -3476,3 +3476,4 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
   - copyright : « © 2026 Annales du Sénégal ».
 - Pages liées : `mentions-legales/index.html` et `confidentialite/index.html`, ajoutées au sitemap par `tools/generer-sitemap.py` (4 467 → 4 469 URL). JSON-LD `sameAs` : YouTube via `tools/injecter-jsonld.py`.
 - Prochaine action attendue : ouvrir la PR, sans fusion de ma part. Contrôle en ligne après déploiement.
+- Mise à jour 28/12/2026 : relecture des pages légales. L’introduction interne de `mentions-legales/` est retirée. L’introduction de `confidentialite/` devient « Cette page explique quelles données sont utilisées lorsque vous consultez Annales du Sénégal. » Le nom interne de clé de stockage local n’est plus affiché. Les descriptions meta restent alignées. PR #650, non fusionnée.
