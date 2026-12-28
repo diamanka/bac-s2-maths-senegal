@@ -1026,5 +1026,60 @@ def make(d):
         page["source"] += ' Références historiques facultatives (le passage et les exercices sont complets ci-dessus) : <a href="https://treaties.un.org/doc/Publication/UNTS/Volume%20376/v376.pdf#page=95">UN Treaty Series, vol. 376, p. 81</a> ; <a href="https://digitallibrary.un.org/record/206140?ln=en">résolution du 28 septembre 1960</a>.'
     return page
 
+def _internet_access():
+    # Valeurs vérifiées : ANSD, SESN 2024, pp. 60–61, ENTICS 2024.
+    # Les taux ont des dénominateurs différents ; ils ne sont pas des parts à additionner.
+    rows = (("Urban", 79.4, 83), ("Rural", 41.3, 125), ("National", 62.3, 167))
+    bars = ''.join(f'<text x="12" y="{y+17}" font-size="15" font-weight="700" fill="#163655">{label}</text>'
+                   f'<rect x="91" y="{y}" width="{1.72*value:.3f}" height="23" rx="4" fill="#126c87"/>'
+                   f'<text x="{97+1.72*value:.3f}" y="{y+17}" font-size="15" font-weight="700" fill="#163655">{value:.1f}%</text>'
+                   for label,value,y in rows)
+    ticks = ''.join(f'<line x1="{91+1.72*n:.1f}" x2="{91+1.72*n:.1f}" y1="70" y2="200" stroke="#bfd3df" stroke-dasharray="3 3"/>'
+                    f'<text x="{91+1.72*n:.1f}" y="218" text-anchor="middle" fill="#163655" font-size="13">{n}</text>'
+                    for n in (0,25,50,75,100))
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 252" role="img" aria-label="Internet access in Senegal in 2024: urban 79.4 percent, rural 41.3 percent, national 62.3 percent" style="max-width:100%;height:auto">'
+            '<rect x="1" y="1" width="318" height="250" rx="12" fill="#f3f8fc" stroke="#86a8bd"/>'
+            '<g font-family="Arial,sans-serif"><text x="160" y="25" text-anchor="middle" font-size="17" font-weight="700" fill="#163655">Internet access in Senegal</text>'
+            '<text x="160" y="47" text-anchor="middle" font-size="14" fill="#163655">2024 · People aged 10 and over</text>'
+            +ticks+bars+
+            '<text x="177" y="241" text-anchor="middle" font-size="14" fill="#163655">Access rate (%) · Source: ANSD</text></g></svg>')
+
+
+def _communication_dossier(page):
+    # Le programme CNA, p. 22 (S et L), demande notamment de transmettre et comparer des informations.
+    section = '''<div class="practice-extension">
+<p><strong class="hl" lang="en">Digital divide</strong> : inégalité d’accès aux outils numériques. <strong class="hl" lang="en">Data</strong> : données ; <strong class="hl" lang="en">evidence</strong> : éléments qui permettent d'étayer une affirmation ; <strong class="hl" lang="en">reliable source</strong> : source fiable ; <strong class="hl" lang="en">claim</strong> : affirmation ; <strong class="hl" lang="en">rumour</strong> : rumeur ; <strong class="hl" lang="en">percentage point</strong> : point de pourcentage.</p>
+<p lang="en"><b>Reading real data:</b> the national statistics agency's 2024 survey measured Internet access among people aged ten or over in Senegal. The national access rate was 62.3%. The rate was 79.4% in urban areas but 41.3% in rural areas. These are rates within each group, not percentages of all Internet users. The chart tells us who had access, not why a particular individual did or did not use the Internet.</p>'''
+    section += fig(_internet_access(), "Données réelles : ANSD, Situation économique et sociale du Sénégal, édition 2024, pp. 60–61, enquête ENTICS 2024 et graphique VI.4. Les barres ont la même échelle (0 à 100 %).")
+    section += '''<p><b>Commenter sans extrapoler.</b> <span lang="en">The chart shows…; according to the survey…; whereas…; the urban rate is higher than the rural rate.</span> Pour exprimer un écart, utilise <span lang="en">percentage points</span> (79.4 − 41.3 = 38.1 points) et non « 38.1% higher ». <span lang="en">Nearly twice as high</span> décrit ici un rapport approximatif, pas une égalité exacte. Pour une cause non établie : <span lang="en">The difference may be linked to…; the chart does not establish the cause.</span></p>
+<div class="practice-card" lang="en"><b>Model: a short report</b><p>According to Senegal's national statistics agency, 62.3% of people aged ten or over could access the Internet in 2024. The urban rate reached 79.4%, whereas the rural rate was 41.3%. This gap of 38.1 percentage points suggests that access differs substantially by place of residence. However, the chart does not tell us whether cost, infrastructure or other factors explain the difference. A school could provide lightweight materials and printed copies so that learners can choose the most accessible format. Further information would be needed to evaluate which measure works best.</p></div></div>'''
+    page["sections"].append(("Reading a chart: Internet access and the digital divide",section))
+    page["sections"].append(("Information ethics: fact, opinion and verification", '''<div class="practice-extension">
+<p lang="en">A fictional message circulates in a school group: “All classes will be cancelled tomorrow. Share this immediately!” A dated announcement from the head teacher states that only the sports practice is postponed; lessons continue as usual. Another message says, “I think the announcement was confusing.”</p>
+<p><b>Distingue trois choses :</b> un fait vérifiable (<span lang="en">the notice is dated</span>), une opinion (<span lang="en">I think…</span>) et une affirmation sans preuve suffisante. La répétition d’un message ou le grand nombre de partages n’est pas une preuve. Avant de transmettre, vérifie la source primaire, la date, le contenu exact et le contexte. Évite de diffuser des données personnelles inutiles ; le droit de s'informer ne rend pas toute information privée publiable.</p>
+<p><b>Reporting accurately:</b> <span lang="en">The message claimed that classes would be cancelled. The head teacher confirmed that sports practice, not lessons, had been postponed. She said that lessons would continue as usual.</span> Choisis le verbe de discours selon le statut de l’information : <span lang="en">claim</span> (affirmer sans valider), <span lang="en">state</span> (déclarer), <span lang="en">confirm</span> (confirmer), <span lang="en">suggest</span> (suggérer).</p>
+<p><b>Polite clarification:</b> <span lang="en">Could you confirm whether the notice applies to all classes? Could you tell me when the practice will take place?</span> Dans une question indirecte, le sujet précède le verbe : <span lang="en">when the practice will take place</span>, pas <span lang="en">when will the practice take place</span>.</p></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Reading and data (6 marks).</b> Use the chart. (a) Identify the population, country and year (2). (b) Find the rural and urban rates and calculate the gap in percentage points (2). (c) Explain why “79.4% of all Internet users live in urban areas” cannot be concluded from this chart (2).</span>',
+       '<p lang="en"><b>(a)</b> People aged ten or over in Senegal in 2024. <b>(b)</b> Rural: 41.3%; urban: 79.4%; 79.4 − 41.3 = <strong>38.1 percentage points</strong>. <b>(c)</b> 79.4% is the share of urban residents aged ten and over who had access, not the share of all Internet users living in urban areas. The denominators differ.</p>'),
+      ('<span lang="en"><b>Part II — Language in context (6 marks).</b> A pupil said on Monday, “Our school will post a notice tomorrow.” (a) Report this statement on Wednesday, using the past reporting verb said (2). (b) Complete the indirect question: Could you tell me where … (the announcement / be / posted)? Use the future passive (2). (c) Rewrite without changing the meaning: The rural access rate was lower than the urban rate. Begin with “The urban rate…” (2).</span>',
+       '<p lang="en"><b>(a)</b> The pupil said on Monday that their school would post a notice the following day (Tuesday). “Our” changes to a pronoun matching the reported speaker; may also use “his/her school” if specified. <b>(b)</b> Could you tell me where the announcement will be posted? <b>(c)</b> The urban rate was higher than the rural rate. Notice the normal subject–verb order in the indirect question.</p>'),
+      ('<span lang="en"><b>Part III — Writing (8 marks).</b> Write 90–120 words to your fictional school newsletter explaining why access to reliable educational information matters. Use one statistic from the chart, distinguish a fact from an opinion, propose two practical ways to reach students with different Internet access, and end with a recommendation. Do not invent a statistic or use real personal details.</span>',
+       '<p lang="en"><b>One possible answer:</b> Reliable educational information helps students plan their work and avoid rumours. In Senegal, the rural Internet access rate among people aged ten and over was 41.3% in 2024, according to ANSD. In my view, every learner should have a fair chance to receive school notices, but that is an opinion rather than a statistic. Schools could share short, low-data files and also display printed notices in a central place. Before sharing an announcement, students should check its date and confirm it with the school. I recommend using both digital and printed channels so that more learners can stay informed.</p><p><b>Barème indicatif :</b> contenu et statistique exacte (3), deux propositions et recommandation (2), distinction fait/opinion et cohésion (1), grammaire et vocabulaire (2).</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Références facultatives : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=6">Programme national CNA, mars 2017, p. 22</a> ; <a href="https://www.ansd.sn/sites/default/files/2026-02/SESN%202024.pdf">ANSD, Situation économique et sociale du Sénégal, édition 2024, pp. 60–61, graphique VI.4 (ENTICS 2024)</a>. Les données, le graphique, les supports et les réponses sont autonomes dans la fiche.'
+    return page
+
+
+_make_enriched = make
+def make(d):
+    page = _make_enriched(d)
+    if d["id"] == "communication":
+        _communication_dossier(page)
+    return page
+
+
 ANG_L = [make(d) for d in DATA if "L" in d["stream"]]
 ANG_S = [make(d) for d in DATA if "S" in d["stream"]]
