@@ -86,7 +86,7 @@ var COPYRIGHT="© 2026 Annales du Sénégal";
 var NOTICE="Site indépendant, non affilié au ministère de l'Éducation nationale.";
 /* Numéro WhatsApp international, chiffres uniquement, indicatif pays inclus, sans + ni espaces.
    Laisser vide pour masquer le lien WhatsApp du pied de page. */
-var WHATSAPP_NUMERO="33602197367";
+var WHATSAPP_NUMERO="";
 /* Adresse e-mail publique du site. Laisser vide pour masquer l'icône Gmail. */
 var CONTACT_EMAIL="annalessenegal@gmail.com";
 var ICONES={
