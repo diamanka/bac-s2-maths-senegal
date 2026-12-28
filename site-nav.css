@@ -26,9 +26,6 @@ nav.lvl,.lvl{max-width:100%;box-sizing:border-box;overflow:visible}
 .lvl a.l{white-space:nowrap}
 @media (max-width:420px){.lvl{font-size:13px}.lvl ul{padding:0 .3rem}.lvl a.l{padding:.6rem .5rem;letter-spacing:0}.lvl li.has>a.l::after{margin-left:.1em}}
 /* Harmonisation avec la page d'accueil (Grok, 25/12/2026) : pied de page complété par site-nav.js */
-footer .foot-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.5rem}
-footer .foot-links a{color:var(--blue,#1b5fc4);text-decoration:none}
-footer .foot-links a:hover{text-decoration:underline}
 footer .foot-credit{margin-top:.45rem}
 footer .foot-social{display:flex;flex-direction:column;gap:.85rem;margin-top:.85rem}
 footer .foot-social-titre{margin:0 0 .4rem;color:var(--ink,#16212e);font-size:.92rem;line-height:1.4}
@@ -41,11 +38,11 @@ footer .foot-social svg{display:block;width:1.35rem;height:1.35rem;flex:0 0 auto
 [data-theme="dark"] footer .foot-social svg path[fill="#111111"]{fill:#f2f8fc}
 footer .foot-note{margin:.55rem 0 0;font-size:.85rem;line-height:1.4}
 footer .foot-extra{display:flex;flex-wrap:wrap;gap:.35rem .85rem;align-items:center;margin-top:.45rem}
-footer .foot-share,footer .foot-top,footer .foot-extra .foot-legal,footer .foot-extra .foot-privacy,footer .foot-legal a{color:var(--blue,#1b5fc4);text-decoration:none;background:none;border:0;padding:0;font:inherit;cursor:pointer;min-height:44px;display:inline-flex;align-items:center}
-footer .foot-share:hover,footer .foot-top:hover,footer .foot-extra .foot-legal:hover,footer .foot-extra .foot-privacy:hover,footer .foot-legal a:hover{text-decoration:underline}
+footer .foot-share,footer .foot-install,footer .foot-extra .foot-legal,footer .foot-extra .foot-privacy,footer .foot-legal a{color:var(--blue,#1b5fc4);text-decoration:none;background:none;border:0;padding:0;font:inherit;cursor:pointer;min-height:44px;display:inline-flex;align-items:center}
+footer .foot-share:hover,footer .foot-install:hover,footer .foot-extra .foot-legal:hover,footer .foot-extra .foot-privacy:hover,footer .foot-legal a:hover{text-decoration:underline}
 footer .foot-legal,footer .foot-copy{margin-top:.45rem}
 footer .foot-legal a+a{margin-left:.85rem}
-[data-theme="dark"] footer .foot-share,[data-theme="dark"] footer .foot-top,[data-theme="dark"] footer .foot-extra .foot-legal,[data-theme="dark"] footer .foot-extra .foot-privacy,[data-theme="dark"] footer .foot-legal a{color:var(--blue,#8fb3ff)}
+[data-theme="dark"] footer .foot-share,[data-theme="dark"] footer .foot-install,[data-theme="dark"] footer .foot-extra .foot-legal,[data-theme="dark"] footer .foot-extra .foot-privacy,[data-theme="dark"] footer .foot-legal a{color:var(--blue,#8fb3ff)}
 @media (max-width:420px){
  footer .foot-social{gap:.65rem;margin-top:.65rem}
  footer .foot-social a{min-height:40px;padding:.25rem .45rem}
@@ -53,7 +50,6 @@ footer .foot-legal a+a{margin-left:.85rem}
 }
 footer.lvl-foot{border-top:1px solid var(--line,#d5e2ec);padding:1.2rem 1.1rem 2rem;color:var(--ink-2,var(--mut,#54627a));font-size:.9rem;margin-top:2rem;max-width:none;text-align:left}
 footer.lvl-foot>.wrap{max-width:1120px;margin:0 auto;padding:0}
-[data-theme="dark"] footer .foot-links a{color:var(--blue,#8fb3ff)}
 
 /* Bandeau commun figé en haut avec le trait tricolore du Sénégal (5 px), sur toutes les pages (Grok, 25/12/2026, demande d'Ousmane). */
 /* position:fixed plutôt que sticky : sur les pages de lecture des corrigés, html/body ont overflow-x:hidden, ce qui empêche sticky de fonctionner. La cale .lvl-spacer garde la place du bandeau. */

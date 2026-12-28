@@ -3486,3 +3486,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-28 — Dot — Première français : le romantisme, approfondissement
 - Chapitre 01 des séries S1, S2, L’1 et L2 : trois dossiers de lecture comparés (Musset, La Nuit de mai ; Vigny, La Mort du loup ; Hugo, Melancholia), conformes aux auteurs du référentiel CNF 2008-2009 p. 20. Citations brèves vérifiées dans les éditions historiques, analyse originale, tableau et schéma SVG local de synthèse inspecté à 280 px. Trois nouveaux sujets types avec corrigés développés par fiche, 8 activités antérieures préservées à l’identique, 11 au total par fiche ; 12 accès supplémentaires. Générateur 641 fiches principales + 26 suppléments, quatre pages modifiées uniquement, index inchangés. Cache v1059, pas de modification des PDF, des pages légales, du pied de page ni des données structurées de Grok. Contrôle public après déploiement.
+
+### 2026-12-28 — Claude — Pied de page allégé (demande d'Ousmane)
+- Liens du menu retirés du pied sur toutes les pages (Collège, Lycée, Concours, Liens utiles, Liens externes BFEM, Actualités, Recherche, Contact et réseaux). Ne pas les remettre.
+- « Installer l’application » placé à côté de « Partager le site ». « Haut de page » retiré : la flèche flottante suffit (site-nav.js, ajouterMentions).

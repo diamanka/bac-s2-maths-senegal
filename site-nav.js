@@ -134,8 +134,7 @@ function ajouterCredit(host,f){
  var desc=noeudDescription(host);
  if(desc&&desc.parentNode===host)host.insertBefore(cred,desc.nextSibling);
  else{
-  var liens=host.querySelector(":scope > .foot-links");
-  if(liens)host.insertBefore(cred,liens);else host.appendChild(cred);
+  host.appendChild(cred);
  }
 }
 function lienPied(x){
@@ -220,16 +219,12 @@ function ajouterMentions(host,f){
    share.addEventListener("click",function(){partagerSite(share)});
    extra.appendChild(share);
   }
-  if(texte.indexOf("Haut de page")===-1){
-   var haut=document.createElement("a");
-   haut.className="foot-top";
-   haut.href="#";
-   haut.textContent="Haut de page";
-   haut.addEventListener("click",function(e){
-    e.preventDefault();
-    try{window.scrollTo({top:0,left:0,behavior:"smooth"})}catch(err){window.scrollTo(0,0)}
-   });
-   extra.appendChild(haut);
+  if(texte.indexOf("Installer l’application")===-1){
+   var inst=document.createElement("a");
+   inst.className="foot-install";
+   inst.href=prefix+"contact/#installation";
+   inst.textContent="Installer l’application";
+   extra.appendChild(inst);
   }
   if(texte.indexOf("Mentions légales")===-1){
    var legal=document.createElement("a");
@@ -267,13 +262,9 @@ function footer(){
  texte=(f.textContent||"").replace(/\s+/g," ");
  commun=texte.indexOf("Annales du Sénégal ·")!==-1;
  if(!commun){var t=document.createElement("div");t.className="lvl-pied-texte";t.textContent=PIED;host.appendChild(t)}
+ /* Pas de rappel du menu dans le pied (demande d'Ousmane, 28/12/2026) : le menu du haut suffit. */
+ f.querySelectorAll(".foot-links").forEach(function(x){x.remove()});
  ajouterCredit(host,f);
- if(!f.querySelector(".foot-links")){
-  var d=document.createElement("div");d.className="foot-links";
-  [["college/","Collège"],["lycee/","Lycée"],["concours/","Concours"],["universites/","Liens utiles"],["actualites/","Actualités"],["recherche/","Recherche"]].forEach(function(x){
-   var a=document.createElement("a");a.href=prefix+x[0];a.textContent=x[1];d.appendChild(a)});
-  host.appendChild(d);
- }
  ajouterReseaux(host);
  ajouterMentions(host,f);
  f.classList.add("lvl-foot");
