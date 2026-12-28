@@ -114,6 +114,18 @@ def appliquer(racine='.'):
         code = f'<!-- Début dépôts --><template id="depots-source">{"".join(cartes)}</template><script defer src="{p}depots-ui.js?v={v}"></script><!-- Fin dépôts -->'
         i = s.rfind('</body>')
         f.write_text(s[:i] + code + s[i:], encoding='utf-8')
+    # Bouton « Signaler une erreur » sur toutes les pages qui affichent des sujets.
+    v = hashlib.md5((racine / 'signaler.js').read_bytes()).hexdigest()[:8]
+    for f in racine.glob('**/index.html'):
+        page = f.relative_to(racine).as_posix()
+        if page.startswith(('tools/', 'administration/', '_site/', '.')):
+            continue
+        s = f.read_text(encoding='utf-8')
+        if 'annales-ui.js' not in s or '</body>' not in s or re.search(r'http-equiv="?refresh', s, re.I):
+            continue
+        s = re.sub(r'<script defer src="[./]*signaler\.js[^"]*"></script>', '', s)
+        i = s.rfind('</body>')
+        f.write_text(s[:i] + f'<script defer src="{"../" * page.count("/")}signaler.js?v={v}"></script>' + s[i:], encoding='utf-8')
     # Adresse des fichiers de l'administration : nouvelle version dès qu'ils changent.
     a = racine / 'administration/index.html'
     s = a.read_text(encoding='utf-8')

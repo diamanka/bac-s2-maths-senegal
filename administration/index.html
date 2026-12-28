@@ -42,7 +42,7 @@
 </section>
 
 <div id="bureau" hidden>
-<nav aria-label="Choisir"><button type="button" id="o-ajout" aria-pressed="true">Ajouter</button><button type="button" id="o-liste" aria-pressed="false">Mes dépôts</button><button type="button" id="fermer">Fermer</button></nav>
+<nav aria-label="Choisir"><button type="button" id="o-ajout" aria-pressed="true">Ajouter</button><button type="button" id="o-liste" aria-pressed="false">Mes dépôts</button><button type="button" id="o-ia" aria-pressed="false">Message aux IA</button><button type="button" id="fermer">Fermer</button></nav>
 
 <form id="f-ajout" class="boite">
 <h2>Ajouter un sujet</h2>
@@ -60,7 +60,13 @@
 <button id="publier">Publier sur le site</button>
 </form>
 
-<section id="liste" class="boite" hidden><h2>Mes dépôts</h2><p class="note">Les sujets ajoutés depuis cette page. Les anciens sujets du site n’y sont pas.</p><ul id="depots"></ul></section>
+<section id="liste" class="boite" hidden><h2>Mes dépôts</h2><p class="note">Les sujets ajoutés depuis cette page. Les anciens sujets du site n’y sont pas.</p><ul id="depots" class="liste"></ul></section>
+
+<section id="ia" class="boite" hidden><h2>Message aux IA</h2>
+<p class="note">Écrivez une demande, ou collez un signalement reçu d’un élève. Chaque IA doit lire cette liste avant de travailler. Ces messages sont publics sur GitHub : jamais de mot de passe, de nom d’élève ni de numéro de téléphone.</p>
+<form id="f-ia"><label>Votre message<textarea id="ia-texte" rows="5" maxlength="2000" required></textarea></label>
+<label class="case"><input id="ia-signal" type="checkbox"> C’est le signalement d’un élève ou d’un professeur</label>
+<button id="ia-envoyer">Envoyer aux IA</button></form><ul id="ia-liste" class="liste"></ul></section>
 </div>
 </main>
 <dialog id="confirmer"><h2 id="c-titre"></h2><p id="c-texte"></p><div class="rang"><button type="button" id="c-non">Annuler</button><button type="button" id="c-oui"></button></div></dialog>

@@ -2,7 +2,7 @@
    rien n'est secret dans ce fichier, et sans clé valable aucune modification n'est possible. */
 (function(){
 'use strict';
-var DEPOT='diamanka/bac-s2-maths-senegal',BRANCHE='main',LISTE='depots/depots.json',COFFRE='abs-admin-coffre',MAX=20*1024*1024,PAUSE=15*60*1000;
+var DEPOT='diamanka/bac-s2-maths-senegal',BRANCHE='main',LISTE='depots/depots.json',MESSAGES='depots/messages-ia.json',COFFRE='abs-admin-coffre',MAX=20*1024*1024,PAUSE=15*60*1000;
 var API='https://api.github.com/repos/'+DEPOT,cle=null,pages=[],minuteur,occupe=false;
 var $=function(i){return document.getElementById(i)};
 if(window.top!==window.self){document.body.textContent='';return}
@@ -42,17 +42,19 @@ function expliquer(e){
   if(e instanceof TypeError)return 'Pas de connexion. Rien n’a été modifié ; réessayez.';
   return e.message||'Une erreur est survenue. Rien n’a été modifié.';
 }
-async function etat(){
+async function etat(chemin){
+  chemin=chemin||LISTE;
   var ref=await gh('/git/ref/heads/'+BRANCHE),sha=ref.object.sha,com=await gh('/git/commits/'+sha);
-  var f=await gh('/contents/'+LISTE+'?ref='+sha),d=JSON.parse(new TextDecoder().decode(deb64(f.content.replace(/\s/g,''))));
-  if(!d||!Array.isArray(d.depots))throw new Error('La liste des dépôts est illisible. Rien n’a été modifié.');
+  var f=await gh('/contents/'+chemin+'?ref='+sha),d=JSON.parse(new TextDecoder().decode(deb64(f.content.replace(/\s/g,''))));
+  if(!d||!Array.isArray(chemin===LISTE?d.depots:d.messages))throw new Error('La liste est illisible. Rien n’a été modifié.');
   return {sha:sha,arbre:com.tree.sha,liste:d};
 }
 /* Une seule modification pour le fichier et la liste ; jamais de passage en force. */
-async function enregistrer(message,preparer){
+async function enregistrer(message,preparer,chemin){
+  chemin=chemin||LISTE;
   for(var essai=0;;essai++){
-    var s=await etat(),entrees=preparer(s.liste);
-    entrees.push({path:LISTE,mode:'100644',type:'blob',content:JSON.stringify(s.liste,null,1)+'\n'});
+    var s=await etat(chemin),entrees=preparer(s.liste);
+    entrees.push({path:chemin,mode:'100644',type:'blob',content:JSON.stringify(s.liste,null,1)+'\n'});
     var a=await gh('/git/trees','POST',{base_tree:s.arbre,tree:entrees});
     var c=await gh('/git/commits','POST',{message:message,tree:a.sha,parents:[s.sha]});
     try{await gh('/git/refs/heads/'+BRANCHE,'PATCH',{sha:c.sha,force:false});return s.liste}
@@ -187,20 +189,49 @@ async function lister(){
     li.append(b,t,document.createElement('br'),x);u.append(li);
   });
 }
-function onglet(liste){$('f-ajout').hidden=liste;$('liste').hidden=!liste;$('o-ajout').setAttribute('aria-pressed',String(!liste));$('o-liste').setAttribute('aria-pressed',String(liste))}
-$('o-ajout').onclick=function(){onglet(false)};
-$('o-liste').onclick=function(){onglet(true);travailler(this,lister)};
+/* --- Message aux IA (liste publique : depots/messages-ia.json) --- */
+async function messages(){
+  var l=(await etat(MESSAGES)).liste.messages.slice().reverse(),u=$('ia-liste');u.replaceChildren();
+  if(!l.length){var v=document.createElement('li');v.textContent='Aucun message pour le moment.';u.append(v)}
+  l.forEach(function(m){
+    var li=document.createElement('li'),b=document.createElement('b'),t=document.createElement('span'),x=document.createElement('button');
+    b.textContent=(m.etat==='fait'?'Fait':m.etat==='en-cours'?'En cours':'À faire')+(m.type==='signalement'?' · signalement':'')+' · '+String(m.date||'').split('-').reverse().join('/');
+    t.textContent=String(m.texte||'')+(m.reponse?'\n\nRéponse : '+m.reponse:'');
+    x.type='button';x.className='supprimer';x.textContent='Supprimer';
+    x.onclick=function(){travailler(x,async function(){
+      if(!await demander('Supprimer ce message ?','Les IA ne le verront plus dans la liste.','Supprimer',true))return;
+      await enregistrer('Message aux IA retiré',function(d){d.messages=d.messages.filter(function(y){return y.id!==m.id});return []},MESSAGES);
+      li.remove();dire('Message supprimé.','bien');
+    })};
+    li.append(b,t,document.createElement('br'),x);u.append(li);
+  });
+}
+$('f-ia').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  travailler($('ia-envoyer'),async function(){
+    var t=$('ia-texte').value.trim();if(!t)throw new Error('Écrivez votre message.');
+    if(/github_pat_|gh[pousr]_\w{20}|sk-[\w-]{20}/.test(t))throw new Error('Votre message contient une clé secrète. Retirez-la : cette liste est publique.');
+    var m={id:Date.now().toString(36),date:new Date().toISOString().slice(0,10),type:$('ia-signal').checked?'signalement':'demande',etat:'a-faire',texte:t,reponse:''};
+    dire('Envoi en cours…');
+    await enregistrer('Message aux IA',function(d){d.messages.push(m);return []},MESSAGES);
+    $('ia-texte').value='';$('ia-signal').checked=false;dire('C’est envoyé. Les IA le liront à leur prochain travail sur le site.','bien');await messages();
+  });
+});
+function onglet(n){[['ajout','f-ajout'],['liste','liste'],['ia','ia']].forEach(function(x){$(x[1]).hidden=x[0]!==n;$('o-'+x[0]).setAttribute('aria-pressed',String(x[0]===n))})}
+$('o-ajout').onclick=function(){onglet('ajout')};
+$('o-liste').onclick=function(){onglet('liste');travailler(this,lister)};
+$('o-ia').onclick=function(){onglet('ia');travailler(this,messages)};
 $('famille').onchange=matieres;$('page').onchange=series;
 
 /* --- Entrée et sortie --- */
-function verrouiller(t){cle=null;clearTimeout(minuteur);['mdp','cle','mdp1','mdp2'].forEach(function(x){$(x).value=''});$('depots').replaceChildren();montrer(coffre()?'ouvrir':'installer');dire(t||'')}
+function verrouiller(t){cle=null;clearTimeout(minuteur);['mdp','cle','mdp1','mdp2'].forEach(function(x){$(x).value=''});$('depots').replaceChildren();$('ia-liste').replaceChildren();montrer(coffre()?'ouvrir':'installer');dire(t||'')}
 function veiller(){if(!cle)return;clearTimeout(minuteur);minuteur=setTimeout(function(){occupe?veiller():verrouiller('Page fermée après 15 minutes sans activité.')},PAUSE)}
 ['click','keydown','input'].forEach(function(e){document.addEventListener(e,veiller)});
 $('fermer').onclick=function(){if(!occupe)verrouiller()};
 async function entrer(){
   var r=await gh('');
   if(!r.permissions||!r.permissions.push){var e=new Error();e.code=403;throw e}
-  pages=await(await fetch('pages.json',{cache:'no-store'})).json();familles();onglet(false);montrer('bureau');dire('');veiller();
+  pages=await(await fetch('pages.json',{cache:'no-store'})).json();familles();onglet('ajout');montrer('bureau');dire('');veiller();
 }
 $('f-cle').addEventListener('submit',function(ev){
   ev.preventDefault();
