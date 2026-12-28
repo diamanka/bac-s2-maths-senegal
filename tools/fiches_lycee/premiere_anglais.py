@@ -1125,6 +1125,57 @@ def _jobs_dossier(page):
     return page
 
 
+def _prices_chart():
+    # ANSD IHPC, novembre 2026, p. 6, tableau 1 : variations /12 mois.
+    values=(("All items",1.6),("Food & drink",2.1),("Clothing",1.3),("Transport",0.7),("Education",2.5))
+    bars=[]
+    for i,(label,v) in enumerate(values):
+        y=82+i*42
+        color="#8a621d" if i==0 else "#126c87"
+        bars.append(f'<text x="10" y="{y+17}" font-size="15" font-weight="700" fill="#163655">{label.replace("&","&amp;")}</text>'
+                    f'<rect x="121" y="{y}" width="{48*v:.1f}" height="22" rx="4" fill="{color}"/>'
+                    f'<text x="{127+48*v:.1f}" y="{y+17}" font-size="15" font-weight="700" fill="#163655">+{v:.1f}%</text>')
+    ticks=''.join(f'<line x1="{121+48*n}" x2="{121+48*n}" y1="68" y2="285" stroke="#bfd3df" stroke-dasharray="3 3"/>'
+                   f'<text x="{121+48*n}" y="302" text-anchor="middle" fill="#163655" font-size="13">{n}</text>' for n in (0,1,2,3))
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 338" role="img" aria-label="Annual consumer price changes in Senegal, November 2026 compared with November 2025: all items 1.6 percent, food and non-alcoholic drinks 2.1, clothing and footwear 1.3, transport 0.7, education services 2.5" style="max-width:100%;height:auto">'
+            '<rect x="1" y="1" width="318" height="336" rx="12" fill="#f3f8fc" stroke="#86a8bd"/>'
+            '<g font-family="Arial,sans-serif"><text x="160" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#163655">Consumer prices in Senegal</text>'
+            '<text x="160" y="46" text-anchor="middle" font-size="14" fill="#163655">November 2026 vs November 2025</text>'
+            '<text x="160" y="64" text-anchor="middle" font-size="13" fill="#163655">Selected categories · annual variation (%)</text>'
+            +ticks+''.join(bars)+
+            '<text x="160" y="326" text-anchor="middle" font-size="13" fill="#163655">Year-on-year change (%) · ANSD</text></g></svg>')
+
+
+def _economy_dossier(page):
+    section='''<div class="practice-extension">
+<p><strong class="hl" lang="en">Consumer price index (CPI)</strong> : indice des prix à la consommation ; <strong class="hl" lang="en">inflation</strong> : hausse générale des prix ; <strong class="hl" lang="en">basket of goods and services</strong> : panier de biens et services ; <strong class="hl" lang="en">year-on-year</strong> : sur un an ; <strong class="hl" lang="en">month-on-month</strong> : par rapport au mois précédent ; <strong class="hl" lang="en">purchasing power</strong> : pouvoir d’achat.</p>
+<p lang="en"><b>Reading real data:</b> Senegal's national statistics agency, ANSD, reported that consumer prices in November 2026 were 1.6% higher than in November 2025. Food and non-alcoholic drinks rose by 2.1%, education services by 2.5%, clothing and footwear by 1.3%, and transport by 0.7%. These are changes in price indices, not prices in CFA francs. The overall index combines categories using weights that reflect household expenditure.</p>'''
+    section += fig(_prices_chart(), "Données réelles : ANSD, IHPC (base 100 en 2023), note mensuelle de novembre 2026, pp. 2 et 6, tableau 1. « Food & drink » = produits alimentaires et boissons non alcoolisées ; « Clothing » = vêtements et chaussures. Échelle commune de 0 à 3 %.")
+    section += '''<table class="table"><thead><tr><th>Selected category</th><th>Monthly change (Oct.–Nov. 2026)</th><th>Annual change (Nov. 2025–Nov. 2026)</th></tr></thead><tbody><tr><th scope="row">All items</th><td>−0.2%</td><td>+1.6%</td></tr><tr><th scope="row">Food &amp; non-alcoholic drinks</th><td>−0.4%</td><td>+2.1%</td></tr><tr><th scope="row">Clothing &amp; footwear</th><td>−0.2%</td><td>+1.3%</td></tr><tr><th scope="row">Transport</th><td>−0.2%</td><td>+0.7%</td></tr><tr><th scope="row">Education services</th><td>0.0%</td><td>+2.5%</td></tr></tbody></table>
+<p><strong class="hl">Deux périodes, deux comparaisons.</strong> Une baisse de 0,2 % entre octobre et novembre 2026 et une hausse de 1,6 % depuis novembre 2025 ne sont pas contradictoires. <span lang="en">Prices fell during the month but were higher than a year earlier.</span> « Rose by 2.1% » exprime la variation du niveau des prix ; « 2.5% − 2.1% = 0.4 percentage points » compare deux taux. Le chiffre global n'est pas la moyenne simple des quatre catégories sélectionnées.</p>
+<p><b>Interpreting the index:</b> le panier statistique décrit une évolution moyenne pondérée. Il ne donne pas le prix de chaque produit, ni les dépenses d'un ménage particulier. Si le revenu nominal reste fixe, une hausse de prix peut réduire ce que le ménage peut acheter, mais la situation dépend de ses achats et de son revenu.</p>
+<div class="practice-card" lang="en"><b>Model: a short report</b><p>According to ANSD, consumer prices in Senegal were 1.6% higher in November 2026 than one year earlier, although they fell by 0.2% compared with October 2026. Education services rose faster than transport over the year. However, the index is a weighted average, so it does not mean that every product became more expensive. A household may compare prices, quantities and transport costs before making a decision.</p></div></div>'''
+    page["sections"].append(("Reading real data: inflation and consumer prices",section))
+    page["sections"].append(("Shopping decisions: unit prices and a limited budget",'''<div class="practice-extension">
+<p><b>Situation fictive (les prix ci-dessous ne sont pas des prix observés).</b> Une famille compare les offres pour quatre kilos de riz, un litre d’huile et un panier de légumes. Elle dispose de 5,000 CFA francs. Les montants de transport représentent un aller-retour.</p>
+<table class="table"><thead><tr><th>Item</th><th>Shop A</th><th>Shop B</th></tr></thead><tbody><tr><th scope="row">Rice (per kg)</th><td>550 F</td><td>500 F</td></tr><tr><th scope="row">Oil (per litre)</th><td>1,300 F</td><td>1,450 F</td></tr><tr><th scope="row">Vegetables (one basket)</th><td>900 F</td><td>950 F</td></tr><tr><th scope="row">Return transport</th><td>250 F</td><td>450 F</td></tr></tbody></table>
+<p><b>Compare like with like:</b> <span lang="en">How much rice do we need? How many baskets of vegetables? How much does a litre of oil cost?</span> <strong class="hl">Rice, oil, money</strong> sont indénombrables ; <span lang="en">kilos, litres, baskets, coins</span> sont dénombrables. Pour un choix raisonné, utilise <span lang="en">per kilogram, per litre, total cost, change, cheaper, less expensive, within budget, afford</span>.</p>
+<p><b>Worked example:</b> Shop A: 4 × 550 + 1,300 + 900 + 250 = <strong>4,650 F</strong>. Shop B: 4 × 500 + 1,450 + 950 + 450 = <strong>4,850 F</strong>. Both are within the 5,000 F budget; although rice costs less at B, the total is 200 F higher. A leaves 350 F; B leaves 150 F.</p>
+<p lang="en"><b>Polite request:</b> Could you tell me how much the oil costs per litre? <b>Decision:</b> I would choose shop A if the quantities and quality were comparable, because the total cost is lower. <b>Limit:</b> If product quality or availability differs, price alone is not enough.</p></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Reading real data (6 marks).</b> Use the chart and the monthly table. (a) Give the country, year and the period compared by the annual rates (2). (b) Calculate the difference between the annual rates for education and transport (2). (c) Explain how the overall price index could fall during November 2026 while increasing over the year (2).</span>',
+       '<p lang="en"><b>(a)</b> Senegal, November 2026 compared with November 2025. <b>(b)</b> 2.5 − 0.7 = <strong>1.8 percentage points</strong>. <b>(c)</b> The monthly comparison uses October 2026; the annual comparison uses November 2025. An index can fall compared with the previous month and still be above its level a year earlier.</p>'),
+      ('<span lang="en"><b>Part II — Language and shopping (6 marks).</b> Use the same fictional shop prices, but a different basket: two kilos of rice, two litres of oil and one basket of vegetables, plus return transport. (a) Calculate the total at each shop (2). (b) Complete: How … oil do we need? How … kilos of rice? (2). (c) Compare the two totals in English using “by … francs” and “cheaper” (2).</span>',
+       '<p lang="en"><b>(a)</b> A: 2 × 550 + 2 × 1,300 + 900 + 250 = <strong>4,850 F</strong>. B: 2 × 500 + 2 × 1,450 + 950 + 450 = <strong>5,300 F</strong>. <b>(b)</b> much; many. <b>(c)</b> Shop A is cheaper by 450 CFA francs for this basket (5,300 − 4,850).</p>'),
+      ('<span lang="en"><b>Part III — Writing (8 marks).</b> Write 90–120 words to a fictional school consumer club. Explain one accurately labelled ANSD statistic, distinguish a monthly change from an annual change, propose two practical ways to compare shopping offers and end with a cautious recommendation. Do not treat the fictional prices as actual market data.</span>',
+       '<p lang="en"><b>One possible answer:</b> Consumer prices can affect what families are able to buy. According to ANSD, food and non-alcoholic drinks in Senegal were 2.1% more expensive in November 2026 than a year earlier, even though their price index fell by 0.4% from October. These figures describe average price movements, not the cost of each food item. Shoppers could compare the price per kilogram at different stalls and add the cost of transport before choosing a shop. I would recommend preparing a simple budget and comparing products of similar quality. A lower price is useful only if the product meets our needs.</p><p><b>Barème indicatif :</b> statistique datée et exacte (2), distinction des périodes (2), deux conseils et recommandation (2), langue et cohésion (2).</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Références facultatives : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=4">Programme CNA, mars 2017, Première p. 20 (Economy, S et L)</a> ; <a href="https://www.ansd.sn/sites/default/files/2026-12/IHPC_base2023_Novembre_26.pdf#page=2">ANSD, IHPC, novembre 2026, pp. 2 et 6, tableau 1</a>. Supports, graphique et réponses autonomes ; exemple d’achat fictif.'
+    return page
+
+
 _make_enriched = make
 def make(d):
     page = _make_enriched(d)
@@ -1132,6 +1183,8 @@ def make(d):
         _communication_dossier(page)
     elif d["id"] == "jobs":
         _jobs_dossier(page)
+    elif d["id"] == "economy":
+        _economy_dossier(page)
     return page
 
 
