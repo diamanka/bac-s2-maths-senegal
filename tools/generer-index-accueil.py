@@ -90,6 +90,10 @@ def construire():
 
 
 def main():
+    html = ACCUEIL.read_text(encoding="utf-8")
+    if not MOTIF_INDEX.search(html):
+        print("bac.html n’a plus d’index de recherche local ; rien à écrire.")
+        return
     html, entrees = construire()
     lignes = []
     for i, e in enumerate(entrees):
