@@ -1,26 +1,26 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><meta name="application-name" content="Annales Bac Sénégal"><meta name="apple-mobile-web-app-title" content="Annales Bac Sénégal">
+<meta charset="utf-8"><script>(function(){var r=document.documentElement;try{r.dataset.theme=localStorage.getItem("abs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){r.dataset.theme="light"}document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".th-toggle");if(!b)return;var n=r.dataset.theme==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("abs-theme",n)}catch(e){}})})()</script><meta name="application-name" content="Annales du Sénégal"><meta name="apple-mobile-web-app-title" content="Annales du Sénégal">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Recherche globale · Annales du Bac Sénégal</title>
-<meta name="description" content="Recherche globale du site Annales Bac Sénégal : retrouvez une épreuve, une fiche de révision, un exercice ou un corrigé rédigé.">
+<title>Recherche globale · Annales du Sénégal</title>
+<meta name="description" content="Recherche globale du site Annales du Sénégal : retrouvez une épreuve, une fiche de révision, un exercice ou un corrigé rédigé.">
 <link rel="canonical" href="https://diamanka.github.io/bac-s2-maths-senegal/recherche/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_SN">
-<meta property="og:site_name" content="Annales Bac Sénégal">
-<meta property="og:title" content="Recherche globale · Annales du Bac Sénégal">
-<meta property="og:description" content="Recherche globale du site Annales Bac Sénégal : retrouvez une épreuve, une fiche de révision, un exercice ou un corrigé rédigé.">
+<meta property="og:site_name" content="Annales du Sénégal">
+<meta property="og:title" content="Recherche globale · Annales du Sénégal">
+<meta property="og:description" content="Recherche globale du site Annales du Sénégal : retrouvez une épreuve, une fiche de révision, un exercice ou un corrigé rédigé.">
 <meta property="og:url" content="https://diamanka.github.io/bac-s2-maths-senegal/recherche/">
 <meta property="og:image" content="https://diamanka.github.io/bac-s2-maths-senegal/assets/og-partage.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Annales Bac Sénégal — Réviser et s’entraîner, du collège à l’université">
+<meta property="og:image:alt" content="Annales du Sénégal — Réviser et s’entraîner, du collège à l’université">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Recherche globale · Annales du Bac Sénégal">
-<meta name="twitter:description" content="Recherche globale du site Annales Bac Sénégal : retrouvez une épreuve, une fiche de révision, un exercice ou un corrigé rédigé.">
+<meta name="twitter:title" content="Recherche globale · Annales du Sénégal">
+<meta name="twitter:description" content="Recherche globale du site Annales du Sénégal : retrouvez une épreuve, une fiche de révision, un exercice ou un corrigé rédigé.">
 <meta name="twitter:image" content="https://diamanka.github.io/bac-s2-maths-senegal/assets/og-partage.png">
-<meta name="twitter:image:alt" content="Annales Bac Sénégal — Réviser et s’entraîner, du collège à l’université">
+<meta name="twitter:image:alt" content="Annales du Sénégal — Réviser et s’entraîner, du collège à l’université">
 <link rel="manifest" href="../manifest.json">
 <link rel="icon" type="image/png" href="../icon-192.png">
 <link rel="apple-touch-icon" href="../icon-192.png">
@@ -99,14 +99,14 @@ mark{background:var(--accent);color:#16212e;border-radius:2px;padding:0 1px}
 <body>
 
 <header class="site"><div class="wrap bar">
-  <a class="brand" href="../"><img src="../logo-96.webp" alt="" width="30" height="30">Annales · Bac Sénégal</a>
+  <a class="brand" href="../"><img src="../logo-96.webp" alt="" width="30" height="30">Annales du Sénégal</a>
 </div></header>
 
 <main class="wrap">
   <div class="hero">
     <p class="kicker">Recherche globale</p>
     <h1>Retrouvez une épreuve, une fiche ou un corrigé.</h1>
-    <p class="lede">Parcourez les 1 974 documents du site : collège, BFEM, lycée, bac et concours : matières, sujets, fiches et exercices corrigés.</p>
+    <p class="lede">Parcourez les <span id="search-total"></span>ressources du site : collège, BFEM, lycée, bac et concours : matières, sujets, fiches et exercices corrigés.</p>
     <div class="search">
       <form id="f" role="search" aria-label="Rechercher dans tout le site">
         <span class="prompt" aria-hidden="true">&gt;</span>
@@ -132,7 +132,8 @@ const q=document.getElementById("q"),c=document.getElementById("c"),l=document.g
 const termeInitial=new URLSearchParams(location.search).get("q");
 if(termeInitial)q.value=termeInitial;
 let INDEX=[];
-fetch("search-index.json?v=15c8c9eb15cc").then(r=>r.json()).then(d=>{INDEX=d;run();}).catch(()=>{c.textContent="Index de recherche indisponible";});
+let TOTAL=0;
+fetch("search-index.json?v=15c8c9eb15cc").then(r=>r.json()).then(d=>{INDEX=d;TOTAL=new Set(INDEX.map(e=>e.u)).size;document.getElementById("search-total").textContent=TOTAL.toLocaleString("fr-FR")+" ";run();}).catch(()=>{c.textContent="Index de recherche indisponible";});
 function esc(s){const d=document.createElement("div");d.textContent=s;return d.innerHTML;}
 function hl(t,tokens){
   let out=esc(t);
@@ -145,11 +146,16 @@ function hl(t,tokens){
 }
 function run(){
   const tokens=NORM(q.value).split(/\s+/).filter(Boolean).map(EXPAND);
-  if(!tokens.length){c.textContent=INDEX.length+" documents — tapez un mot-clé";l.innerHTML="";return;}
+  if(!tokens.length){c.textContent=TOTAL.toLocaleString("fr-FR")+" ressources — tapez un mot-clé";l.innerHTML="";return;}
+  // Filtrer avant de dédupliquer : les libellés des autres catalogues restent recherchables.
+  const seen=new Set();
   const hits=INDEX.filter(e=>{
     const hay=NORM(e.t+" "+e.k);
     const mots=hay.split(/[^a-z0-9]+/);
-    return tokens.every(t=>/^[slgt]$/.test(t)?mots.includes(t):hay.includes(t));
+    if(!tokens.every(t=>/^[slgt]$/.test(t)?mots.includes(t):hay.includes(t)))return false;
+    if(seen.has(e.u))return false;
+    seen.add(e.u);
+    return true;
   }).slice(0,60);
   c.textContent=hits.length?hits.length+(hits.length>=60?" résultats (max 60)":" résultat"+(hits.length>1?"s":"")):"Aucun résultat";
   l.innerHTML=hits.length
