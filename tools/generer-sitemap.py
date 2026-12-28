@@ -7,6 +7,13 @@ techniques/, plus les contenus non-index (fiches, exercices, corrigés rédigés
 visionneuses sujet.html / sujets.html, et la page
 Terminale – BAC bac.html).
 
+Les corrigés HTML hors du dossier racine corrections/ sont inclus aussi :
+dossiers corriges/ (BFEM, CFEE, concours) et pages de série dont le nom
+commence par corrige. Les PDF, les redirections et les pages noindex restent
+hors sitemap. Les URL sources gardent l'adresse GitHub Pages, comme le
+reste du fichier : tools/build-cloudflare.sh les réécrit ensuite vers
+https://annalesdusenegal.com/ sans .html.
+
 Usage : py tools/generer-sitemap.py
 """
 from pathlib import Path
@@ -18,10 +25,19 @@ ROOT = Path(__file__).resolve().parent.parent
 # Anciens hubs remplacés par /steg/, /stidd/, /s3/, /s4-s5/, /t1-t2/, /f6/.
 DOSSIERS_EXCLUS = {"techniques"}
 CONTENUS_NON_INDEX = {"fiches", "exercices", "corrections"}
+DOSSIERS_CORRIGES = {"corriges", "corrections"}
 FICHIERS_RACINE = {"sujet.html", "sujets.html", "bac.html"}
 
 REFRESH = re.compile(r'http-equiv=["\']refresh["\']', re.I)
 NOINDEX = re.compile(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', re.I)
+
+
+def est_page_corrige(parties):
+    """Pages HTML de corrigé, y compris hors du dossier racine corrections/."""
+    if any(p in DOSSIERS_CORRIGES for p in parties[:-1]):
+        return True
+    nom = parties[-1].lower()
+    return nom.startswith("corrige")
 
 
 def est_publiee(p: Path):
@@ -32,7 +48,12 @@ def est_publiee(p: Path):
     if parties[0] in DOSSIERS_EXCLUS or rel == "404.html":
         return None
     index = rel.endswith("index.html")
-    if not index and parties[0] not in CONTENUS_NON_INDEX and rel not in FICHIERS_RACINE:
+    if (
+        not index
+        and parties[0] not in CONTENUS_NON_INDEX
+        and rel not in FICHIERS_RACINE
+        and not est_page_corrige(parties)
+    ):
         return None
     with p.open(encoding="utf-8", errors="ignore") as f:
         tete = f.read(8192)
