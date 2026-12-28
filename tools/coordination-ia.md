@@ -3507,3 +3507,11 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
   4. Toujours garder la mention « tendances, pas une prédiction ». Ne jamais annoncer un sujet « qui va tomber ».
   5. Vérifier à 390 px et 320 px : quatre onglets sur une ligne, pas de débordement de la page.
 - Suite prévue : S1 maths, puis les autres matières. Une seule IA par matière ; l'annoncer ici avant de commencer.
+
+## Onglet « Statistiques » : toutes les matières de S2 et séries communes (28/12/2026)
+- Données : `tools/statistiques/*.txt` (un sujet par ligne, classé en lisant le sujet). Chemins depuis la racine du site.
+- Les 44 pages `@cible` sont complétées à la publication par `appliquer()` de `tools/generer-statistiques.py`, appelée à la fin de `tools/synchroniser-annales.py`. Ne pas copier l'onglet à la main. Affichage : `statistiques-ui.js` et `statistiques-ui.css`. S2 maths garde son bloc dans la page (lancer le script puis publier).
+- Séries d'après les en-têtes officiels : maths, physique, SVT = S2 S2A S4 S5 ; histoire-géographie = L1 L2 LA S1 S2 S2A S4 S5 (S1A n'y figure plus depuis 2021) ; anglais = S1 S1A S2 S2A S4 S5 ; français = S1 S2 S3 S4 S5 (pas S1A ni S2A) ; philosophie = S1 S1A S2 S2A S3 S4 S5.
+- Nouveau sujet publié : ajouter sa ligne dans le bon fichier. Garder la mention « tendances, pas une prédiction ».
+- Non classés faute de sujet complet : français 2024 1er groupe, philosophie 2021 1er groupe, histoire-géographie 2006 1er groupe.
+- Reste à faire : maths, physique et SVT de S1.

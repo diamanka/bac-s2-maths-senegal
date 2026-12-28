@@ -2611,3 +2611,8 @@ if __name__ == '__main__' and __import__('os').environ.get('GITHUB_ACTIONS') == 
 if __name__ == '__main__':
     import runpy
     print(runpy.run_path('tools/injecter-jsonld.py')['appliquer']('.'), 'pages : JSON-LD à jour')
+
+# Onglet « Statistiques » des pages de matière (données : tools/statistiques/).
+if __name__ == '__main__':
+    import runpy
+    print(runpy.run_path('tools/generer-statistiques.py')['appliquer']('.'), 'pages : onglet Statistiques posé')
