@@ -18,6 +18,7 @@ python -m pip install --disable-pip-version-check numpy pillow
 python tools/scans-lecture.py
 python tools/rattacher-cfee-college.py
 python tools/synchroniser-annales.py
+python tools/injecter-jsonld.py
 base64 -d assets/og-partage.png.b64 > assets/og-partage.png
 python - <<'PY'
 from pathlib import Path

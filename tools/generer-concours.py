@@ -946,3 +946,4 @@ corps += carte_rubrique("liens-externes", "Liens externes", "Sources repérées,
 i, j = h.index('<main class="wrap">'), h.rindex("</main>")
 f.write_text(h[:i] + '<main class="wrap">' + corps + h[j:], encoding="utf-8")
 print("pages concours générées :", len(CONCOURS))
+print(runpy.run_path(str(BASE.parent / "tools/injecter-jsonld.py"))["appliquer"](BASE.parent), "pages : JSON-LD à jour")

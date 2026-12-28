@@ -18,6 +18,7 @@ Un nouveau sujet ajouté à concours/cfee se range seul dans sa matière (voir M
 import json
 from hashlib import sha256
 import re
+import runpy
 from html import unescape
 from pathlib import Path
 
@@ -248,6 +249,7 @@ def main(root=ROOT):
     assert matches == 1, "Script d'accueil introuvable"
     index.write_text(accueil, encoding="utf-8")
     print(f"CFEE placé dans Collège : {count} sujets, adresses des documents inchangées ; parcours {rev}")
+    print(runpy.run_path(str(root / "tools/injecter-jsonld.py"))["appliquer"](root), "pages : JSON-LD à jour")
 
 if __name__ == "__main__":
     main()

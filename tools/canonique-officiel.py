@@ -30,6 +30,11 @@ def remplacer(url):
 
 BALISE = re.compile(r'<(?:link|meta)\b[^>]*>', re.I)
 CIBLE = re.compile(r'\brel\s*=\s*["\']canonical["\']|\bproperty\s*=\s*["\']og:url["\']', re.I)
+JSONLD = re.compile(
+    r'<script\b[^>]*\btype\s*=\s*["\']application/ld\+json["\'][^>]*>.*?</script>',
+    re.I | re.S,
+)
+URL_ANCIENNE = re.compile(re.escape(ANCIEN) + r'[^"\'<>\s]*')
 
 
 def adapter(html, chemin):
@@ -42,9 +47,10 @@ def adapter(html, chemin):
             return tag
         if 'canonical' in tag.lower():
             canonique = True
-        return re.sub(re.escape(ANCIEN) + r'[^"\'<>\s]*', lambda u: remplacer(u.group(0)), tag)
+        return URL_ANCIENNE.sub(lambda u: remplacer(u.group(0)), tag)
 
     html = BALISE.sub(balise, html)
+    html = JSONLD.sub(lambda m: URL_ANCIENNE.sub(lambda u: remplacer(u.group(0)), m.group(0)), html)
     if not canonique and not re.search(r'<meta[^>]+noindex', html, re.I):
         lien = f'<link rel="canonical" href="{adresse(quote(chemin))}">\n'
         html = re.sub(r'</head>', lambda m: lien + m.group(0), html, count=1, flags=re.I)
