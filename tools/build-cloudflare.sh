@@ -104,3 +104,6 @@ assert not big, f'Fichiers supérieurs à 25 Mio : {big}'
 assert (out/'college/cfee/annales/index.html').is_file(), 'Catalogue CFEE généré absent'
 assert (out/'index.html').is_file()
 PY
+# Compléter les canoniques absentes sur les URL indexables du sitemap .com.
+# Les transcriptions, PDF, redirections et fichiers de vérification restent intacts.
+python3 tools/canonique-officiel.py --root _site --sitemap-only

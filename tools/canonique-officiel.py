@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Copie GitHub Pages uniquement : déclarer annalesdusenegal.com comme adresse officielle.
+"""Déclarer annalesdusenegal.com comme adresse officielle sur les copies publiées.
 
 Les fichiers du dépôt ne changent pas (build-cloudflare.sh attend l'ancienne adresse
 dans les sources). Usage : python3 tools/canonique-officiel.py --root _site
 """
 import argparse, re
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
+from xml.etree import ElementTree
 
 ANCIEN = 'https://diamanka.github.io/bac-s2-maths-senegal/'
 OFFICIEL = 'https://annalesdusenegal.com/'
@@ -60,15 +61,25 @@ def adapter(html, chemin):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--root', required=True)
-    racine = Path(ap.parse_args().root)
+    ap.add_argument('--sitemap-only', action='store_true',
+                    help='Limiter la copie Cloudflare aux URL de son sitemap publié')
+    args = ap.parse_args()
+    racine = Path(args.root)
+    selection = None
+    if args.sitemap_only:
+        selection = {unquote(loc.text) for loc in ElementTree.parse(racine / 'sitemap.xml').iter()
+                     if loc.tag.rsplit('}', 1)[-1] == 'loc' and loc.text}
     modifiees = 0
     for page in racine.rglob('*.html'):
         chemin = page.relative_to(racine).as_posix()
-        if chemin == '404.html':
+        if chemin == '404.html' or (selection is not None and adresse(chemin) not in selection):
             continue
         try:
             avant = page.read_text(encoding='utf-8')
         except UnicodeDecodeError:
+            continue
+        # Un sitemap obsolète ne doit jamais rendre canonique une redirection.
+        if args.sitemap_only and re.search(r'<meta\b[^>]*\bhttp-equiv\s*=\s*["\']refresh["\']', avant, re.I):
             continue
         apres = adapter(avant, chemin)
         if apres != avant:
