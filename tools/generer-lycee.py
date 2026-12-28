@@ -509,3 +509,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    import runpy
+    print(runpy.run_path(str(ROOT / "tools/injecter-jsonld.py"))["appliquer"](ROOT), "pages : JSON-LD à jour")

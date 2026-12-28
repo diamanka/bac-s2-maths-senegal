@@ -882,6 +882,7 @@ def main():
                  f"Troisième – BFEM · {nom} : annales du BFEM, fiches et exercices.",
                  matiere_corps(slug, nom), head, tail), encoding="utf-8")
     print("pages BFEM générées :", 2 + len(MATIERES))
+    print(runpy.run_path(str(RACINE / "tools/injecter-jsonld.py"))["appliquer"](RACINE), "pages : JSON-LD à jour")
 
 
 if __name__ == "__main__":

@@ -45,6 +45,7 @@ jobs:
           /usr/bin/python3 tools/scans-lecture.py
           python3 tools/rattacher-cfee-college.py
           python3 tools/synchroniser-annales.py
+          python3 tools/injecter-jsonld.py
       - name: Reconstituer l’image de partage PNG (assets/og-partage.png)
         # Le PNG est versionné en base64 (assets/og-partage.png.b64) ; il est décodé ici pour la publication.
         run: base64 -d assets/og-partage.png.b64 > assets/og-partage.png

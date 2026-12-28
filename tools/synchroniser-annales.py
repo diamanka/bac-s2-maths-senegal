@@ -2606,3 +2606,8 @@ if __name__=='__main__': main()
 if __name__ == '__main__' and __import__('os').environ.get('GITHUB_ACTIONS') == 'true':
     import runpy
     print(runpy.run_path('tools/nom-du-site.py')['appliquer']('.'), 'fichiers : nom du site mis à jour')
+
+# JSON-LD après toute régénération, y compris le renommage éventuel du site.
+if __name__ == '__main__':
+    import runpy
+    print(runpy.run_path('tools/injecter-jsonld.py')['appliquer']('.'), 'pages : JSON-LD à jour')
