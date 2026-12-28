@@ -489,7 +489,9 @@ def unifier_tete(h,p,serie,url,label):
     fin='<!-- Fin en-tête matière commun -->'
     h=re.sub(re.escape(debut)+r'.*?'+re.escape(fin),'',h,flags=re.S)
     h=re.sub(r'<body(?: class="matiere-modele")?>','<body class="matiere-modele">',h,count=1)
-    style=f'<link rel="stylesheet" href="{escape(url(p,"annales-matiere-ui.css?v=1"))}">'
+    # Les catalogues dont l'onglet Fiches est un lien reçoivent le correctif mobile sans attendre le cache HTTP.
+    style_version = 2 if re.search(r'<a\b[^>]*\bid="pt-fic"', h) else 1
+    style=f'<link rel="stylesheet" href="{escape(url(p,f"annales-matiere-ui.css?v={style_version}"))}">'
     # Conserver les liens spécialisés un peu plus bas, après le contenu.
     # Écarter seulement le retour redondant de l'ancien bandeau.
     legacy=r'<p class="lien-index"[^>]*>.*?</p>'
