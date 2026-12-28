@@ -233,8 +233,8 @@ import json as _json, pathlib as _pl, re as _re
 _ip = _pl.Path(__file__).parent / "fiches-lycee-index.json"
 PRETES = _json.loads(_ip.read_text(encoding="utf-8")) if _ip.exists() else {}
 
-def _eco_activites(rel):
-    """Nombre de corrigés générés dans la fiche d’économie Première, sans compteur statique."""
+def _fiche_activites(rel):
+    """Nombre de corrigés générés dans une fiche de Première, sans compteur statique."""
     f = ROOT / rel
     if f.is_file():
         n = len(_re.findall(r"<h3>Exercice \d+</h3>", f.read_text(encoding="utf-8")))
@@ -427,7 +427,7 @@ def main():
                             '<p>Dans le même ordre que les fiches : essayez d’abord, puis ouvrez le corrigé.</p></div>'
                             '<ul class="cards-fiches">' + "".join(
                         (f'<li><a class="fiche" href="{r}{PRETES[f"{nk}/{sk}/{mk}"][c]}#entrainement" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
-                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>{_sec["pretes"][c][1] if _sec else "Exercices et sujets types corrigés" if (_hg_l_prem or _fr_prem) else _eco_activites(PRETES[f"{nk}/{sk}/{mk}"][c]) if _eco_prem else "10 exercices corrigés" if _en_prem else "9 exercices corrigés" if (_de_prem or _pt_prem or _esp_prem or _math_l_prem or _pc_l_prem or _ita_prem or _svt_l_prem or _ar_prem or _ph_init or _anc_prem or (_ru_prem and not _ru_s_prem)) else "7 à 8 exercices corrigés" if _pc_s_prem else ("8 à 10 exercices corrigés" if sk=="s1" else "6 à 8 exercices corrigés") if _math_s_prem else "8 exercices corrigés" if _ru_s_prem else "5 à 10 exercices corrigés" if _svt_s_prem else "5 exercices corrigés"} · {T} {sl}</small></a></li>'
+                         f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>{_sec["pretes"][c][1] if _sec else "Exercices et sujets types corrigés" if (_hg_l_prem or _fr_prem) else _fiche_activites(PRETES[f"{nk}/{sk}/{mk}"][c]) if (_eco_prem or _en_prem) else "9 exercices corrigés" if (_de_prem or _pt_prem or _esp_prem or _math_l_prem or _pc_l_prem or _ita_prem or _svt_l_prem or _ar_prem or _ph_init or _anc_prem or (_ru_prem and not _ru_s_prem)) else "7 à 8 exercices corrigés" if _pc_s_prem else ("8 à 10 exercices corrigés" if sk=="s1" else "6 à 8 exercices corrigés") if _math_s_prem else "8 exercices corrigés" if _ru_s_prem else "5 à 10 exercices corrigés" if _svt_s_prem else "5 exercices corrigés"} · {T} {sl}</small></a></li>'
                          if (_sec or _fr_prem or _en_prem or _hg_l_prem or _esp_prem or _eco_prem or _math_l_prem or _math_s_prem or _pc_l_prem or _pc_s_prem or _ita_prem or _ar_prem or _anc_prem or _svt_l_prem or _svt_s_prem or _de_prem or _pt_prem or _ru_prem or _ph_init or (nk == "premiere" and sk in ("s1", "s2") and mk == "svt" and c == "Biologie · Organisation structurale et ultrastructurale de la cellule")) and c in PRETES.get(f"{nk}/{sk}/{mk}", {}) else
                          f'<li><span class="fiche" style="--c1:{PALETTE[i % 6][0]};--c2:{PALETTE[i % 6][1]}">'
                          f'<span class="ico">{i - 5 if _de_prem and i >= 6 else i - 4 if _pt_prem and i >= 5 else i + 1}</span><b>{escape(c)}</b><small>Exercices · {T} {sl} · bientôt</small></span></li>')
