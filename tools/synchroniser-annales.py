@@ -2438,6 +2438,7 @@ def main():
     versions_nav = {a: a + "?v=" + hashlib.sha256(Path(a).read_bytes()).hexdigest()[:12]
                     for a in ("site-nav.css", "site-nav.js", "mobile-fix.css")}
     for p in sorted(Path('.').glob('**/*.html')):
+        if p.parts[0]=='administration': continue  # page privée : ni menu, ni script du site
         if any(part.startswith('.') for part in p.parts): continue
         # Les fragments de cours BFEM alimentent le générateur ; seuls les documents
         # HTML complets doivent recevoir les balises d’en-tête du site.
@@ -2616,3 +2617,5 @@ if __name__ == '__main__':
 if __name__ == '__main__':
     import runpy
     print(runpy.run_path('tools/generer-statistiques.py')['appliquer']('.'), 'pages : onglet Statistiques posé')
+    # Sujets déposés depuis administration/ (liste : depots/depots.json).
+    print(runpy.run_path('tools/poser-depots.py')['appliquer']('.'), 'dépôts de l’administrateur posés')

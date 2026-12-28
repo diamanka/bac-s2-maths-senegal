@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Administration – Annales du Sénégal</title>
+<link rel="icon" type="image/png" href="../icon-192.png">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header><h1>Administration</h1><p>Annales du Sénégal</p></header>
+<main>
+<noscript><p class="boite">Cette page a besoin de JavaScript.</p></noscript>
+<p id="message" role="status" aria-live="polite" hidden></p>
+
+<section id="installer" class="boite" hidden>
+<h2>Première utilisation</h2>
+<p>Il faut une clé GitHub, faite par vous, une seule fois sur ce téléphone. Sans elle, personne ne peut rien modifier ici.</p>
+<ol>
+<li>Ouvrez <a id="creer" target="_blank" rel="noopener noreferrer" href="https://github.com/settings/personal-access-tokens/new">la page des clés GitHub</a> et connectez-vous.</li>
+<li>Nom : <b>Administration du site</b>. Expiration : <b>90 jours</b>.</li>
+<li>« Repository access » : <b>Only select repositories</b>, puis <b>bac-s2-maths-senegal</b>.</li>
+<li>« Permissions », « Repository permissions » : <b>Contents</b> sur <b>Read and write</b>. Rien d’autre.</li>
+<li>« Generate token », puis copiez la clé et collez-la ci-dessous.</li>
+</ol>
+<form id="f-cle" autocomplete="off">
+<label>Clé GitHub (elle commence par github_pat_)<input id="cle" type="password" autocomplete="off" spellcheck="false" required></label>
+<label>Choisissez un mot de passe pour cette page (12 caractères ou plus)<input id="mdp1" type="password" autocomplete="new-password" minlength="12" required></label>
+<label>Répétez le mot de passe<input id="mdp2" type="password" autocomplete="new-password" minlength="12" required></label>
+<button>Enregistrer sur cet appareil</button>
+</form>
+<p class="note">La clé reste sur cet appareil, chiffrée avec votre mot de passe. Ne l’envoyez à personne, ni dans une discussion.</p>
+</section>
+
+<section id="ouvrir" class="boite" hidden>
+<h2>Se connecter</h2>
+<form id="f-ouvrir"><label>Mot de passe<input id="mdp" type="password" autocomplete="current-password" required></label><button>Ouvrir</button></form>
+<button type="button" class="lien" id="oublier">Mot de passe oublié ou nouvelle clé</button>
+</section>
+
+<div id="bureau" hidden>
+<nav aria-label="Choisir"><button type="button" id="o-ajout" aria-pressed="true">Ajouter</button><button type="button" id="o-liste" aria-pressed="false">Mes dépôts</button><button type="button" id="fermer">Fermer</button></nav>
+
+<form id="f-ajout" class="boite">
+<h2>Ajouter un sujet</h2>
+<label>Examen<select id="famille" required></select></label>
+<label id="l-page">Matière<select id="page" required></select></label>
+<fieldset id="aussi" hidden><legend>Même sujet pour d’autres séries ?</legend><div id="aussi-liste"></div></fieldset>
+<label>Année<input id="annee" type="number" inputmode="numeric" min="1960" max="2100" required></label>
+<label id="l-groupe">Groupe<select id="groupe"><option value="1">1er groupe</option><option value="2">2e groupe</option><option value="3">Remplacement, 1er groupe</option><option value="4">Remplacement, 2e groupe</option></select></label>
+<label>Précision (facultatif)<input id="titre" maxlength="80" placeholder="Exemple : épreuve de composition"></label>
+<label>Sujet : un PDF, ou une ou plusieurs photos<input id="sujet" type="file" accept="application/pdf,image/*" multiple></label>
+<label class="case"><input id="entete" type="checkbox"> L’en-tête officiel ou le tampon est visible</label>
+<label>Corrigé (facultatif) : un PDF ou des photos<input id="corrige" type="file" accept="application/pdf,image/*" multiple></label>
+<label class="case"><input id="corrige-officiel" type="checkbox"> Ce corrigé est officiel</label>
+<label>Note affichée aux élèves (facultatif)<input id="note" maxlength="300"></label>
+<button id="publier">Publier sur le site</button>
+</form>
+
+<section id="liste" class="boite" hidden><h2>Mes dépôts</h2><p class="note">Les sujets ajoutés depuis cette page. Les anciens sujets du site n’y sont pas.</p><ul id="depots"></ul></section>
+</div>
+</main>
+<dialog id="confirmer"><h2 id="c-titre"></h2><p id="c-texte"></p><div class="rang"><button type="button" id="c-non">Annuler</button><button type="button" id="c-oui"></button></div></dialog>
+<script src="admin.js"></script>
+</body>
+</html>

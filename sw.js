@@ -18,6 +18,8 @@ function horsLigne(req){
 }
 self.addEventListener("fetch",function(e){
  if(new URL(e.request.url).searchParams.has("qa-responsive"))return;
+ // Administration et GitHub : jamais de copie gardée sur l’appareil.
+ if(e.request.cache==="no-store"||/\/administration\//.test(new URL(e.request.url).pathname)||new URL(e.request.url).hostname==="api.github.com")return;
  if(e.request.method!=="GET"||e.request.headers.has("range"))return;
  if(e.request.mode==="navigate"){
   e.respondWith(fetch(e.request).then(function(res){
