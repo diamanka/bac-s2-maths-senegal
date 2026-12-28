@@ -3516,6 +3516,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Non classés faute de sujet complet : français 2024 1er groupe, philosophie 2021 1er groupe, histoire-géographie 2006 1er groupe.
 - Fait aussi : S1 (maths, physique, SVT), L1/L2 (français, philosophie, anglais, maths) et L2 (SVT, physique, économie). Pages LA et S1A/S3 comprises quand l'en-tête les cite. Matière d'une seule série : pas de ligne `@entete`.
 - Non classés en L : français 2025 1er groupe et philosophie 2009 1er groupe (sujets absents), anglais LV1 2006 2e groupe (expression écrite illisible).
+- BFEM : maths faites (`bfem-mathematiques.txt`, 55 sujets de 1990 à 2026). Lignes `@examen BFEM` et `@remplacement Octobre et secours` ; groupe 5 = groupe non précisé (compté seulement dans « Tous les sujets »).
 - Langues L1/L2 faites aussi, par thème (texte + sujets d'expression) : espagnol, arabe, allemand, portugais, italien, russe. Portugais 2015 2e groupe non classé (pas de fichier).
 
 

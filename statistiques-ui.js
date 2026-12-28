@@ -2,7 +2,7 @@
 (function(){
   var src=document.getElementById('st-source'),main=document.querySelector('main');
   if(!src||!main)return;
-  if(!main.querySelector('#bt-ann,#pt-ann,.revision-tabs,.secs,.tabs>[data-t="ann"]')&&document.querySelector('.revision-tabs'))main=document.body;
+  if(!main.querySelector('#bt-ann,#pt-ann,.revision-tabs,.secs,.tabs>[data-t^="ann"]')&&document.querySelector('.revision-tabs'))main=document.body;
   var actif=false,panneau=document.createElement('section');
   panneau.className='st-panneau';panneau.setAttribute('aria-label','Statistiques');
   panneau.appendChild(src.content.cloneNode(true));
@@ -12,7 +12,7 @@
     panneau.querySelectorAll('[data-st]').forEach(function(x){x.hidden=x.dataset.st!==b.dataset.stf});
   });
   function barre(){
-    var b=document.getElementById('bt-ann')||document.getElementById('pt-ann')||main.querySelector('.tabs>[data-t="ann"]');
+    var b=document.getElementById('bt-ann')||document.getElementById('pt-ann')||main.querySelector('.tabs>[data-t^="ann"]');
     return b?b.parentNode:main.querySelector('.revision-tabs,.secs');
   }
   function quitter(){

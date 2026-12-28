@@ -14,8 +14,8 @@ from html import escape
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
-GROUPES = [('1', '1er groupe', '1'), ('2', '2e groupe', '2'), ('r', 'Remplacement', '34'), ('all', 'Tous les sujets', '1234')]
-SUFFIXE = {'1': '', '2': ' · 2e', '3': ' · R', '4': ' · R2'}
+GROUPES = [('1', '1er groupe', '1'), ('2', '2e groupe', '2'), ('r', 'Remplacement', '34'), ('all', 'Tous les sujets', '12345')]
+SUFFIXE = {'1': '', '2': ' · 2e', '3': ' · R', '4': ' · R2', '5': ''}
 
 
 def lire(fichier):
@@ -28,7 +28,7 @@ def lire(fichier):
             cle, reste = ligne[1:].split(' ', 1)
             if cle == 'section':  # titre | libellé de la 1re colonne | groupes concernés | principal
                 x = [v.strip() for v in reste.split('|')] + ['', '']
-                d['sections'].append(dict(titre=x[0], col=x[1], groupes=x[2].replace(' ', '') or '1234', principal=x[3] == 'principal', lignes=[]))
+                d['sections'].append(dict(titre=x[0], col=x[1], groupes=x[2].replace(' ', '') or '12345', principal=x[3] == 'principal', lignes=[]))
             elif cle == 'chapitre':  # CODE | nom | abrégé | fiche
                 d['sections'][-1]['lignes'].append(([x.strip() for x in reste.split('|')] + ['', ''])[:4])
             elif cle == 'lien':
@@ -89,7 +89,7 @@ def tableau(sec, sujets):
     return h + '</tbody></table></div>'
 
 
-def grille(sec, sujets, groupe, plusieurs):
+def grille(sec, sujets, groupe, plusieurs, remplacement='remplacement'):
     legende = ('<b>●</b> exercice ou problème sur ce chapitre · <b>○</b> seulement quelques questions.' if sec['principal'] else '<b>●</b> présent dans le sujet.')
     nom = 'Voir le détail année par année' + (' : ' + escape(sec['titre'].split(' : ')[0].replace('Les chapitres de ', '').replace(' qui tombent le plus', '')) if plusieurs else '')
     h = (f'<details class="st-d"><summary>{nom}</summary><p class="hint">{legende} Touchez une année pour ouvrir le sujet.</p>'
@@ -104,7 +104,7 @@ def grille(sec, sujets, groupe, plusieurs):
         h += '</tr>'
     h += '</tbody></table></div>'
     if groupe in ('r', 'all'):
-        h += '<p class="hint">2e : 2e groupe · R : remplacement, 1er groupe · R2 : remplacement, 2e groupe.</p>'
+        h += f'<p class="hint">2e : 2e groupe · R : {remplacement}, 1er groupe · R2 : {remplacement}, 2e groupe.</p>'
     return h + '</details>'
 
 
@@ -120,27 +120,27 @@ def panneau(d, cle, codes, visible):
             if sec['lignes'][0][2]:
                 faits.append((sec, ici))
     for sec, ici in faits:
-        detail += grille(sec, ici, cle, len(faits) > 1)
+        detail += grille(sec, ici, cle, len(faits) > 1, d.get('remplacement', 'remplacement').lower())
     return h + detail + '</div>'
 
 
 def bloc(d, prefixe):
     n, mot = len(d['sujets']), d['mot']
     un = mot[:-1]
-    h = (f'<div class="st"><h2>Statistiques des sujets</h2><p>Quels {mot} reviennent le plus souvent au bac ? '
+    h = (f'<div class="st"><h2>Statistiques des sujets</h2><p>Quels {mot} reviennent le plus souvent au {d.get("examen", "bac")} ? '
          f'Les {n} sujets {escape(d["titre"])} publiés sur ce site ont été classés un par un.'
          f'</p>' + (f'<p class="hint">Cette épreuve est la même pour les séries {escape(d["entete"])}.</p>' if d.get('entete') else ''))
     if d.get('remarque'):
         h += f'<p class="hint">{escape(d["remarque"])}</p>'
     # Moins de 4 sujets : des pourcentages n'auraient pas de sens, ils restent comptés dans « Tous les sujets ».
-    groupes = [x for x in GROUPES if sum(s['g'] in x[2] for s in d['sujets']) >= 4]
+    groupes = [(x[0], d.get('remplacement', x[1]) if x[0] == 'r' else x[1], x[2]) for x in GROUPES if sum(s['g'] in x[2] for s in d['sujets']) >= 4]
     h += '<div class="st-f" role="group" aria-label="Choisir les sujets">'
     for i, (cle, nom, _) in enumerate(groupes):
         h += f'<button type="button" data-stf="{cle}" aria-pressed="{"false" if i else "true"}">{nom}</button>'
     h += '</div>' + ''.join(panneau(d, cle, codes, not i) for i, (cle, _, codes) in enumerate(groupes))
     h += (f'<div class="st-n"><b>Comment lire ces tableaux ?</b><p>Un {un} est compté dès qu’au moins une question du sujet porte dessus. '
           f'Un sujet contient souvent plusieurs {mot} : le total peut donc dépasser 100 %. « Dernier » donne la dernière année où il est tombé.</p>'
-          f'<p><b>Ce sont des tendances, pas une prédiction.</b> L’Office du Bac peut toujours surprendre : un {un} rare peut tomber cette année. '
+          f'<p><b>Ce sont des tendances, pas une prédiction.</b> {"L’épreuve" if d.get("examen") else "L’Office du Bac"} peut toujours surprendre : un {un} rare peut tomber cette année. '
           'Utilisez ces chiffres pour organiser vos révisions, mais travaillez tout le programme.</p>'
           '<p>Classement réalisé avec l’aide de l’IA. Une erreur ? Signalez-la depuis la page Contact.</p></div></div>')
     return h.replace('§', prefixe)
