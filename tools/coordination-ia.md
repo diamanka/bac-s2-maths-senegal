@@ -3486,3 +3486,9 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-28 — Dot — Première français : le romantisme, approfondissement
 - Chapitre 01 des séries S1, S2, L’1 et L2 : trois dossiers de lecture comparés (Musset, La Nuit de mai ; Vigny, La Mort du loup ; Hugo, Melancholia), conformes aux auteurs du référentiel CNF 2008-2009 p. 20. Citations brèves vérifiées dans les éditions historiques, analyse originale, tableau et schéma SVG local de synthèse inspecté à 280 px. Trois nouveaux sujets types avec corrigés développés par fiche, 8 activités antérieures préservées à l’identique, 11 au total par fiche ; 12 accès supplémentaires. Générateur 641 fiches principales + 26 suppléments, quatre pages modifiées uniquement, index inchangés. Cache v1059, pas de modification des PDF, des pages légales, du pied de page ni des données structurées de Grok. Contrôle public après déploiement.
+
+### 2026-12-28 11:36 (heure de Paris) — Grok
+- Périmètre : simplifier la page Terminale – BAC (`bac.html`, en ligne sous `/bac`). Retirer l’en-tête propre, le hero, les liens du haut, la section méthode et l’ancien pied ; garder l’index par année, le choix de série, la barre commune et le pied commun. Aucun PDF, sujet, corrigé, catalogue, compteur, URL d’annales, fichier `google47fd4f48cb8ca2b4.html`, garde-fou de `tools/synchroniser-annales.py`, ni code hors connexion de `sw.js`.
+- Statut : en cours
+- Détail : aucune PR ouverte au démarrage ; `main` à `8330f67a`, puis rebase sur `6772d402` (cache v1060). Contrôle en ligne : **PR #650 (pied de page commun, mentions légales et confidentialité) est publiée et vérifiée** sur https://annalesdusenegal.com/ (crédit, YouTube, mentions légales en HTTP 200). Le bloc « Crédits » de `bac.html` est retiré, comme demandé par Claude. Cache v1061.
+- Prochaine action attendue : ouvrir la PR, sans fusion de ma part. Contrôle en ligne après déploiement.
