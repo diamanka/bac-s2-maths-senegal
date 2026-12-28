@@ -288,7 +288,7 @@ def page(rel, titre, desc, r, h1, sous, corps):
 <link rel="stylesheet" href="{r}site-nav.css"><script defer src="{r}site-nav.js"></script>
 <style>
 {CSS}</style></head><body>
-{nav(r)}<header><h1>{h1}</h1><p>{sous}</p></header><main>{corps}</main><footer>Annales du Sénégal · CFEE, BFEM, bac et concours : sujets, corrigés, fiches et exercices.</footer></body></html>
+{nav(r)}<header><h1>{h1}</h1><p>{sous}</p></header><main>{corps}</main><footer>Annales du Sénégal · CFEE, BFEM, BAC et Concours : sujets, corrigés, fiches et exercices.<div class="foot-credit">Créé par Ousmane Diamanka, Ingénieur en Data Science et Robotique</div></footer></body></html>
 """
     p = ROOT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
