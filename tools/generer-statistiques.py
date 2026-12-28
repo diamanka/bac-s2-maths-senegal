@@ -15,7 +15,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 GROUPES = [('1', '1er groupe', '1'), ('2', '2e groupe', '2'), ('r', 'Remplacement', '34'), ('all', 'Tous les sujets', '12345')]
-SUFFIXE = {'1': '', '2': ' · 2e', '3': ' · R', '4': ' · R2', '5': ''}
+SUFFIXE = {'1': '', '2': ' · 2e', '3': ' · R', '4': ' · R2', '5': ' · NP'}
 
 
 def lire(fichier):
@@ -104,7 +104,8 @@ def grille(sec, sujets, groupe, plusieurs, remplacement='remplacement'):
         h += '</tr>'
     h += '</tbody></table></div>'
     if groupe in ('r', 'all'):
-        h += f'<p class="hint">2e : 2e groupe · R : {remplacement}, 1er groupe · R2 : {remplacement}, 2e groupe.</p>'
+        non_precise = ' · NP : groupe non précisé' if any(s['g'] == '5' for s in sujets) else ''
+        h += f'<p class="hint">2e : 2e groupe · R : {remplacement}, 1er groupe · R2 : {remplacement}, 2e groupe{non_precise}.</p>'
     return h + '</details>'
 
 
