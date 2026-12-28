@@ -129,7 +129,7 @@ def bloc(d, prefixe):
     un = mot[:-1]
     h = (f'<div class="st"><h2>Statistiques des sujets</h2><p>Quels {mot} reviennent le plus souvent au bac ? '
          f'Les {n} sujets {escape(d["titre"])} publiés sur ce site ont été classés un par un.'
-         f'</p><p class="hint">Cette épreuve est la même pour les séries {escape(d["entete"])}.</p>')
+         f'</p>' + (f'<p class="hint">Cette épreuve est la même pour les séries {escape(d["entete"])}.</p>' if d.get('entete') else ''))
     if d.get('remarque'):
         h += f'<p class="hint">{escape(d["remarque"])}</p>'
     # Moins de 4 sujets : des pourcentages n'auraient pas de sens, ils restent comptés dans « Tous les sujets ».

@@ -3514,7 +3514,9 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Séries d'après les en-têtes officiels : maths, physique, SVT = S2 S2A S4 S5 ; histoire-géographie = L1 L2 LA S1 S2 S2A S4 S5 (S1A n'y figure plus depuis 2021) ; anglais = S1 S1A S2 S2A S4 S5 ; français = S1 S2 S3 S4 S5 (pas S1A ni S2A) ; philosophie = S1 S1A S2 S2A S3 S4 S5.
 - Nouveau sujet publié : ajouter sa ligne dans le bon fichier. Garder la mention « tendances, pas une prédiction ».
 - Non classés faute de sujet complet : français 2024 1er groupe, philosophie 2021 1er groupe, histoire-géographie 2006 1er groupe.
-- Reste à faire : maths, physique et SVT de S1.
+- Fait aussi : S1 (maths, physique, SVT), L1/L2 (français, philosophie, anglais, maths) et L2 (SVT, physique, économie). Pages LA et S1A/S3 comprises quand l'en-tête les cite. Matière d'une seule série : pas de ligne `@entete`.
+- Non classés en L : français 2025 1er groupe et philosophie 2009 1er groupe (sujets absents), anglais LV1 2006 2e groupe (expression écrite illisible).
+- Reste à faire si possible : espagnol, arabe, allemand et autres langues.
 
 
 ### 2026-12-28 — Dot — Canoniques Cloudflare et revue du Bac
