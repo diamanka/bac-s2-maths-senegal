@@ -2444,6 +2444,10 @@ def main():
         if p.parts[:2] == ('tools', 'fiches-bfem'):
             continue
         h=read(p)
+        # Le fichier de contrôle Google n’est pas une page HTML : garder son contenu exact.
+        if p.parent == Path('.') and re.fullmatch(r'google[0-9a-f]{16}\.html', p.name):
+            if h.strip() == f'google-site-verification: {p.name}':
+                continue
         if re.search(r'\bhttp-equiv=["\']refresh["\']',h,re.I): continue
         ancien_h = h
         entete, sep, corps = h.partition("</head>")
