@@ -89,21 +89,21 @@ def tableau(sec, sujets):
     return h + '</tbody></table></div>'
 
 
-def grille(sec, sujets, groupe, plusieurs, remplacement='remplacement'):
+def grille(sec, sujets, groupe, plusieurs, remplacement='remplacement', suffixe=True):
     legende = ('<b>●</b> exercice ou problème sur ce chapitre · <b>○</b> seulement quelques questions.' if sec['principal'] else '<b>●</b> présent dans le sujet.')
     nom = 'Voir le détail année par année' + (' : ' + escape(sec['titre'].split(' : ')[0].replace('Les chapitres de ', '').replace(' qui tombent le plus', '')) if plusieurs else '')
     h = (f'<details class="st-d"><summary>{nom}</summary><p class="hint">{legende} Touchez une année pour ouvrir le sujet.</p>'
          '<div class="st-cadre" tabindex="0"><table class="st-g"><thead><tr><th scope="col">Année</th>'
          + ''.join(f'<th scope="col"><abbr title="{escape(c[1])}">{escape(c[2])}</abbr></th>' for c in sec['lignes']) + '</tr></thead><tbody>')
     for s in sorted(sujets, key=lambda s: (-s['y'], s['g'], s['v'])):
-        an = str(s['y']) + (SUFFIXE[s['g']] if groupe in ('r', 'all') else '') + (' bis' if s['v'].strip('t') else '')
+        an = str(s['y']) + (SUFFIXE[s['g']] if groupe in ('r', 'all') and suffixe else '') + (' bis' if s['v'].strip('t') else '')
         h += f'<tr><th scope="row"><a href="§{escape(s["u"])}">{an}</a></th>'
         for c in sec['lignes']:
             m, t = ('', 'absent') if c[0] not in s['t'] else ('●', 'présent') if not sec['principal'] or c[0] in s['p'] else ('○', 'quelques questions')
             h += f'<td aria-label="{t}">{m}</td>'
         h += '</tr>'
     h += '</tbody></table></div>'
-    if groupe in ('r', 'all'):
+    if groupe in ('r', 'all') and suffixe:
         non_precise = ' · NP : groupe non précisé' if any(s['g'] == '5' for s in sujets) else ''
         h += f'<p class="hint">2e : 2e groupe · R : {remplacement}, 1er groupe · R2 : {remplacement}, 2e groupe{non_precise}.</p>'
     return h + '</details>'
@@ -123,7 +123,7 @@ def panneau(d, cle, codes, visible):
             if sec['lignes'][0][2]:
                 faits.append((sec, ici))
     for sec, ici in faits:
-        detail += grille(sec, ici, cle, len(faits) > 1, d.get('remplacement', 'remplacement').lower())
+        detail += grille(sec, ici, cle, len(faits) > 1, d.get('remplacement', 'remplacement').lower(), 'groupes' not in d)
     return h + detail + '</div>'
 
 
@@ -136,8 +136,12 @@ def bloc(d, prefixe):
     if d.get('remarque'):
         h += f'<p class="hint">{escape(d["remarque"])}</p>'
     # Moins de 4 sujets : des pourcentages n'auraient pas de sens, ils restent comptés dans « Tous les sujets ».
-    groupes = [(x[0], d.get('remplacement', x[1]) if x[0] == 'r' else x[1], x[2]) for x in GROUPES if sum(s['g'] in x[2] for s in d['sujets']) >= 4]
-    h += '<div class="st-f" role="group" aria-label="Choisir les sujets">'
+    # @groupes 1=Depuis 2013;2=1992 à 2012 : noms des filtres 1er et 2e groupe quand l'examen n'a pas de groupes (CFEE).
+    noms = dict(x.split('=') for x in d.get('groupes', '').split(';') if x)
+    groupes = [(x[0], noms.get(x[0]) or (d.get('remplacement', x[1]) if x[0] == 'r' else x[1]), x[2]) for x in GROUPES if sum(s['g'] in x[2] for s in d['sujets']) >= 4]
+    if len(groupes) > 1 and sum(s['g'] in groupes[0][2] for s in d['sujets']) == n:  # un seul groupe : « Tous les sujets » serait identique
+        groupes = groupes[:1]
+    h += '<div class="st-f" role="group" aria-label="Choisir les sujets"' + (' hidden' if len(groupes) == 1 else '') + '>'
     for i, (cle, nom, _) in enumerate(groupes):
         h += f'<button type="button" data-stf="{cle}" aria-pressed="{"false" if i else "true"}">{nom}</button>'
     h += '</div>' + ''.join(panneau(d, cle, codes, not i) for i, (cle, _, codes) in enumerate(groupes))
