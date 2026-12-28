@@ -13,3 +13,7 @@ body.matiere-modele{margin:0;font:17px/1.5 "Spectral",system-ui,-apple-system,"S
 .matiere-modele>.revision-panel.fiche-navigation{max-width:760px;margin:14px auto;padding-inline:16px}
 .matiere-modele .ann-ui .ann-tabs{margin-top:0}
 .matiere-modele .ann-ui .ann-grid{grid-auto-rows:minmax(0,auto)}
+
+/* Le lien Fiches doit occuper la même largeur que les deux boutons voisins. */
+.matiere-modele .secs:has(>a#pt-fic)>a#pt-fic{flex:1 1 0;min-width:0;padding:12px 8px;white-space:normal;overflow-wrap:anywhere;font-weight:600}
+@media(max-width:420px){.matiere-modele .secs:has(>a#pt-fic)>a#pt-fic{font-size:.77rem;padding-inline:5px}}
