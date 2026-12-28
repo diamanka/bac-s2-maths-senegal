@@ -210,3 +210,9 @@ Bienvenue Grok ! Pour avancer ensemble sans doublons ni régressions :
 
 - Demande d’Ousmane : augmenter gratuitement la fréquence du workflow GitHub Actions `.github/workflows/maj-fil-actualites.yml` à une fois par heure (de 6 h à minuit heure de Paris).
 - Cron passé de `0 5 * * *` à `17 5-23 * * *` (UTC, soit toutes les heures de 6 h 17 à 00 h 17 heure de Paris en hiver). Aucun commit ni déploiement Pages si `accueil-fil.json` est inchangé.
+
+## 28/12/2026 20 h 10 Paris — fil d’actualités : veille du soir (2 annonces)
+
+- Ajout dans `tools/accueil-fil-manuel.json` (`choisi: true`) : « BFEM : académisation effective à partir de 2027 » (communiqué MEN–SAEMSS du 28/12/2026, relayé par SeneNews) et « Bourses France-Sénégal 2027 » (Ambassade de France, appel lancé le 15/12/2026, clôture le 29/01/2027 à 12 h GMT, site officiel bourses.franceausenegal.com).
+- `a_venir` : échéance du 29 janvier 2027 pour les bourses France-Sénégal.
+- Aucun retrait : pas d’annonce périmée de plusieurs mois dans le fil. `accueil-fil.json` régénéré par le workflow « Mise à jour du fil d’actualités » (`tools/maj-fil-actualites.py`) lancé manuellement.
