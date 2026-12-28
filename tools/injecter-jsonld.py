@@ -42,6 +42,8 @@ PRINCIPALES = {
     "universites/index.html",
     "actualites/index.html",
     "contact/index.html",
+    "mentions-legales/index.html",
+    "confidentialite/index.html",
 }
 SERIES = {
     "s1", "s2", "s1a", "s2a", "s1a-s2a", "l1", "l2", "la", "lar",
@@ -61,6 +63,8 @@ LIBELLES = {
     "universites": "Liens utiles",
     "actualites": "Actualités",
     "contact": "Contact",
+    "mentions-legales": "Mentions légales",
+    "confidentialite": "Confidentialité",
     "techniques": "Séries techniques",
     "annales-par-serie": "Annales par série",
     "s1": "Série S1",
@@ -189,13 +193,15 @@ def nom_site(racine: Path) -> str:
 
 def reseaux(racine: Path) -> list[str]:
     contact = racine / "contact" / "index.html"
-    if not contact.is_file():
-        return []
-    html = contact.read_text(encoding="utf-8")
     liens = []
-    for href in re.findall(r'href="(https://(?:www\.)?(?:facebook|tiktok)\.com/[^"]+)"', html):
-        if href not in liens:
-            liens.append(href)
+    if contact.is_file():
+        html = contact.read_text(encoding="utf-8")
+        for href in re.findall(r'href="(https://(?:www\.)?(?:facebook|tiktok)\.com/[^"]+)"', html):
+            if href not in liens:
+                liens.append(href)
+    youtube = "https://www.youtube.com/@annalesdusenegal"
+    if youtube not in liens:
+        liens.append(youtube)
     return liens
 
 
@@ -342,7 +348,12 @@ def graphe(rel: str, html: str, racine: Path, site: str, sociaux: list[str]) -> 
             page["description"] = desc
         return {"@context": "https://schema.org", "@graph": [site_web, organisation, page]}
 
-    type_page = "ContactPage" if rel == "contact/index.html" else "CollectionPage"
+    if rel == "contact/index.html":
+        type_page = "ContactPage"
+    elif rel in {"mentions-legales/index.html", "confidentialite/index.html"}:
+        type_page = "WebPage"
+    else:
+        type_page = "CollectionPage"
     page = {
         "@type": type_page,
         "@id": page_url + "#webpage",

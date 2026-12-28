@@ -2,7 +2,7 @@
    Harmonisation avec la page d'accueil (Grok, 25/12/2026).
    - Complète une barre .lvl existante (ajoute Liens utiles et Contact, complète le sous-menu Concours et rattache le CFEE au Collège).
    - Insère la barre en haut des pages qui n'en ont pas (pages chargées avec site-nav.js au déploiement).
-   - Ajoute le pied de page commun (texte et liens) sur toutes les pages.
+   - Ajoute le pied de page commun (texte, crédit, liens et réseaux) sur toutes les pages.
    - Ne s'exécute pas dans un cadre intégré (lecteur de corrigés) ni sur une redirection. */
 (function(){
 var self=document.currentScript;
@@ -79,19 +79,203 @@ function complete(nav){
  if(!hasLiens)ul.appendChild(el('<li><a class="l" href="'+prefix+'universites/">Liens utiles</a></li>'));
  if(!hasContact)ul.appendChild(el('<li><a class="l" href="'+prefix+'contact/">Contact</a></li>'));
 }
-var PIED="Annales du Sénégal · CFEE, BFEM, bac et concours : sujets, corrigés, fiches et exercices.";
+var PIED="Annales du Sénégal · CFEE, BFEM, BAC et Concours : sujets, corrigés, fiches et exercices.";
+var PIED_ANCIEN="Annales du Sénégal · CFEE, BFEM, bac et concours : sujets, corrigés, fiches et exercices.";
+var CREDIT="Créé par Ousmane Diamanka, Ingénieur en Data Science et Robotique";
+var COPYRIGHT="© 2026 Annales du Sénégal";
+var NOTICE="Site indépendant, non affilié au ministère de l'Éducation nationale.";
+/* Numéro WhatsApp international, chiffres uniquement, indicatif pays inclus, sans + ni espaces.
+   Laisser vide pour masquer le lien WhatsApp du pied de page. */
+var WHATSAPP_NUMERO="33602197367";
+/* Adresse e-mail publique du site. Laisser vide pour masquer l'icône Gmail. */
+var CONTACT_EMAIL="annalessenegal@gmail.com";
+var ICONES={
+ facebook:'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1877F2" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.89v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07z"/></svg>',
+ youtube:'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#FF0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8z"/><path fill="#fff" d="M9.6 15.6V8.4L15.8 12z"/></svg>',
+ tiktok:'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#25F4EE" d="M14.2 3.1h2.3c.3 1.8 1.4 3.3 3.1 4.1v2.4a6.7 6.7 0 0 1-3-.9v6.3A5.9 5.9 0 1 1 8.8 9.2v2.5a3.4 3.4 0 1 0 2.4 3.3V3.1z"/><path fill="#FE2C55" d="M15.1 2.4h2.3c.3 1.8 1.4 3.3 3.1 4.1v2.4a6.7 6.7 0 0 1-3-.9v6.3A5.9 5.9 0 1 1 9.7 8.5V11a3.4 3.4 0 1 0 2.4 3.3V2.4z"/><path fill="#111111" d="M14.6 2.7h2.3c.3 1.8 1.4 3.3 3.1 4.1v2.4a6.7 6.7 0 0 1-3-.9v6.3A5.9 5.9 0 1 1 9.2 8.8v2.5a3.4 3.4 0 1 0 2.4 3.3V2.7z"/></svg>',
+ whatsapp:'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#25D366" d="M12 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.2-1.4A9.9 9.9 0 1 0 12 2z"/><path fill="#fff" d="M17.5 14.4c-.3-.1-1.8-.9-2-.1s-.5.1-.7.1-.4-.1-.7-.3a8.2 8.2 0 0 1-2.4-1.5 8.8 8.8 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5s0-.4 0-.5-.7-1.6-.9-2.2-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3 .2.3 2 3.1a11 11 0 0 0 4.4 3.3c.6.2 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.8-.7 2-1.4s.2-1.3.2-1.4-.3-.2-.6-.4z"/></svg>',
+ gmail:'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M1.6 6.4v11.2c0 1 .8 1.8 1.8 1.8H6V10.2L1.6 6.4z"/><path fill="#34A853" d="M22.4 6.4v11.2c0 1-.8 1.8-1.8 1.8H18V10.2l4.4-3.8z"/><path fill="#FBBC04" d="M6 19.4h12V10.8L12 15.1 6 10.8v8.6z"/><path fill="#EA4335" d="M22.4 6.4 12 13.7 1.6 6.4 3.4 4.6h17.2l1.8 1.8z"/><path fill="#C5221F" d="M1.6 6.4 12 13.7l1.7-1.2L3.4 4.6 1.6 6.4z"/></svg>'
+};
+function reseauxSuivre(){
+ return [
+  ["Facebook","https://www.facebook.com/profile.php?id=61598052574688","Annales du Sénégal sur Facebook",ICONES.facebook,true],
+  ["YouTube","https://www.youtube.com/@annalesdusenegal","Annales du Sénégal sur YouTube",ICONES.youtube,true],
+  ["TikTok","https://www.tiktok.com/@annalesdusenegal","Annales du Sénégal sur TikTok",ICONES.tiktok,true]
+ ];
+}
+function reseauxContact(){
+ var liens=[];
+ var mail=String(CONTACT_EMAIL||"").trim();
+ if(mail)liens.push(["Gmail","mailto:"+mail,"Écrire à Annales du Sénégal par Gmail",ICONES.gmail,false]);
+ var tel=String(WHATSAPP_NUMERO||"").replace(/\D/g,"");
+ if(tel)liens.push(["WhatsApp","https://wa.me/"+tel,"Écrire à Annales du Sénégal sur WhatsApp",ICONES.whatsapp,true]);
+ return liens;
+}
+function majLibellePied(racine){
+ var marche=document.createTreeWalker(racine,NodeFilter.SHOW_TEXT,null),n;
+ while((n=marche.nextNode())){
+  if(n.nodeValue&&n.nodeValue.indexOf(PIED_ANCIEN)!==-1)n.nodeValue=n.nodeValue.split(PIED_ANCIEN).join(PIED);
+ }
+}
+function noeudDescription(host){
+ var enfants=host.childNodes,i,n,txt;
+ for(i=0;i<enfants.length;i++){
+  n=enfants[i];
+  txt=(n.textContent||"").replace(/\s+/g," ");
+  if(txt.indexOf("Annales du Sénégal ·")!==-1)return n;
+ }
+ return null;
+}
+function ajouterCredit(host,f){
+ if((f.textContent||"").indexOf(CREDIT)!==-1)return;
+ var cred=document.createElement("div");
+ cred.className="foot-credit";
+ cred.textContent=CREDIT;
+ var desc=noeudDescription(host);
+ if(desc&&desc.parentNode===host)host.insertBefore(cred,desc.nextSibling);
+ else{
+  var liens=host.querySelector(":scope > .foot-links");
+  if(liens)host.insertBefore(cred,liens);else host.appendChild(cred);
+ }
+}
+function lienPied(x){
+ var a=document.createElement("a");
+ a.href=x[1];
+ if(x[4]){a.target="_blank";a.rel="noopener"}
+ a.setAttribute("aria-label",x[2]);
+ a.innerHTML=x[3]+'<span>'+x[0]+"</span>";
+ return a;
+}
+function groupePied(titre,liens){
+ if(!liens.length)return null;
+ var box=document.createElement("div");
+ box.className="foot-social-groupe";
+ var p=document.createElement("p");
+ p.className="foot-social-titre";
+ p.id="foot-social-"+titre.replace(/[^a-z0-9]+/gi,"-").toLowerCase();
+ p.textContent=titre;
+ var nav=document.createElement("nav");
+ nav.setAttribute("aria-labelledby",p.id);
+ liens.forEach(function(x){nav.appendChild(lienPied(x))});
+ box.appendChild(p);box.appendChild(nav);
+ return box;
+}
+function ajouterReseaux(host){
+ if(host.querySelector(".foot-social")||document.querySelector("footer .foot-social"))return;
+ var wrap=document.createElement("div");
+ wrap.className="foot-social";
+ var suivre=groupePied("Nous suivre sur les réseaux sociaux",reseauxSuivre());
+ var contact=groupePied("Nous contacter pour toute suggestion, amélioration ou erreur",reseauxContact());
+ if(suivre)wrap.appendChild(suivre);
+ if(contact)wrap.appendChild(contact);
+ if(wrap.childNodes.length){
+  var avant=host.querySelector(":scope > .foot-legal, :scope > .foot-copy, :scope > .foot-note, :scope > .foot-extra");
+  if(avant)host.insertBefore(wrap,avant);else host.appendChild(wrap);
+ }
+}
+function urlSite(){
+ try{return new URL(prefix||"./",location.href).href}catch(e){return location.origin+"/"}
+}
+function confirmerCopie(btn,ok){
+ var avant=btn.getAttribute("data-label")||btn.textContent;
+ btn.setAttribute("data-label",avant);
+ btn.textContent=ok?"Lien copié":"Copie impossible";
+ setTimeout(function(){btn.textContent=avant},2200);
+}
+function partagerSite(btn){
+ var url=urlSite();
+ if(navigator.share){
+  navigator.share({title:"Annales du Sénégal",url:url}).catch(function(){});
+  return;
+ }
+ if(navigator.clipboard&&navigator.clipboard.writeText){
+  navigator.clipboard.writeText(url).then(function(){confirmerCopie(btn,true)},function(){confirmerCopie(btn,false)});
+  return;
+ }
+ try{
+  var champ=document.createElement("textarea");
+  champ.value=url;champ.setAttribute("readonly","");champ.style.position="fixed";champ.style.left="-9999px";
+  document.body.appendChild(champ);champ.select();
+  confirmerCopie(btn,document.execCommand("copy"));
+  document.body.removeChild(champ);
+ }catch(e){confirmerCopie(btn,false)}
+}
+function ajouterMentions(host,f){
+ var texte=f.textContent||"";
+ if(texte.indexOf(NOTICE)===-1){
+  var note=document.createElement("p");
+  note.className="foot-note";
+  note.textContent=NOTICE;
+  var avantNote=host.querySelector(":scope > .foot-legal, :scope > .foot-copy");
+  if(avantNote)host.insertBefore(note,avantNote);else host.appendChild(note);
+ }
+ if(!f.querySelector(".foot-extra")){
+  var extra=document.createElement("div");
+  extra.className="foot-extra";
+  if(texte.indexOf("Partager le site")===-1){
+   var share=document.createElement("button");
+   share.type="button";
+   share.className="foot-share";
+   share.textContent="Partager le site";
+   share.addEventListener("click",function(){partagerSite(share)});
+   extra.appendChild(share);
+  }
+  if(texte.indexOf("Haut de page")===-1){
+   var haut=document.createElement("a");
+   haut.className="foot-top";
+   haut.href="#";
+   haut.textContent="Haut de page";
+   haut.addEventListener("click",function(e){
+    e.preventDefault();
+    try{window.scrollTo({top:0,left:0,behavior:"smooth"})}catch(err){window.scrollTo(0,0)}
+   });
+   extra.appendChild(haut);
+  }
+  if(texte.indexOf("Mentions légales")===-1){
+   var legal=document.createElement("a");
+   legal.className="foot-legal";
+   legal.href=prefix+"mentions-legales/";
+   legal.textContent="Mentions légales";
+   extra.appendChild(legal);
+  }
+  if(texte.indexOf("Confidentialité")===-1){
+   var priv=document.createElement("a");
+   priv.className="foot-privacy";
+   priv.href=prefix+"confidentialite/";
+   priv.textContent="Confidentialité";
+   extra.appendChild(priv);
+  }
+  if(extra.childNodes.length){
+   var avantExtra=host.querySelector(":scope > .foot-legal, :scope > .foot-copy");
+   if(avantExtra)host.insertBefore(extra,avantExtra);else host.appendChild(extra);
+  }
+ }
+ if(texte.indexOf(COPYRIGHT)===-1){
+  var c=document.createElement("div");
+  c.className="foot-copy";
+  c.textContent=COPYRIGHT;
+  host.appendChild(c);
+ }
+}
 function footer(){
  /* Pied commun sur toutes les pages (demande d'Ousmane, 26/12/2026) : ajouté sous les mentions propres à la page, jamais à leur place. */
  var tous=document.querySelectorAll("footer"),f=tous[tous.length-1],texte=f?(f.textContent||"").replace(/\s+/g," "):"";
- if(f&&f.querySelector(".foot-links"))return;
  var commun=f&&texte.indexOf("Annales du Sénégal ·")!==-1;
  if(!f||!commun&&f.closest("main,article,section,dialog,details")){f=document.createElement("footer");f.className="lvl-pied";document.body.appendChild(f)}
  var host=f.querySelector(":scope>.wrap")||f;
+ majLibellePied(f);
+ texte=(f.textContent||"").replace(/\s+/g," ");
+ commun=texte.indexOf("Annales du Sénégal ·")!==-1;
  if(!commun){var t=document.createElement("div");t.className="lvl-pied-texte";t.textContent=PIED;host.appendChild(t)}
- var d=document.createElement("div");d.className="foot-links";
- [["college/","Collège"],["lycee/","Lycée"],["concours/","Concours"],["universites/","Liens utiles"],["actualites/","Actualités"],["recherche/","Recherche"]].forEach(function(x){
-  var a=document.createElement("a");a.href=prefix+x[0];a.textContent=x[1];d.appendChild(a)});
- host.appendChild(d);
+ ajouterCredit(host,f);
+ if(!f.querySelector(".foot-links")){
+  var d=document.createElement("div");d.className="foot-links";
+  [["college/","Collège"],["lycee/","Lycée"],["concours/","Concours"],["universites/","Liens utiles"],["actualites/","Actualités"],["recherche/","Recherche"]].forEach(function(x){
+   var a=document.createElement("a");a.href=prefix+x[0];a.textContent=x[1];d.appendChild(a)});
+  host.appendChild(d);
+ }
+ ajouterReseaux(host);
+ ajouterMentions(host,f);
  f.classList.add("lvl-foot");
 }
 function bind(nav){

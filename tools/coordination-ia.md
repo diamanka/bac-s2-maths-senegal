@@ -3457,3 +3457,22 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Détail : `tools/generer-sitemap.py` n’incluait les corrigés non-index que dans le dossier racine `corrections/`. Les dossiers `corriges/` (BFEM, CFEE, concours) et les pages de série `corrige*.html` / `corriges*.html` sont désormais inclus, toujours hors redirections et `noindex`. Sitemap régénéré : 3 562 → 4 467 URL (+905 : BFEM 343, CFEE 132, concours 421, autres séries 9). Les 3 562 URL existantes sont conservées. URL sources toujours sur l’adresse GitHub Pages ; le build Cloudflare les réécrit vers `https://annalesdusenegal.com/` sans `.html`. Laissés de côté : 9 pages de redirection/`noindex`, les PDF, les 39 transcriptions HTML de sujets CFEE, le fichier Google, et les catalogues CFEE générés seulement à la publication. Builds Cloudflare et GitHub Pages contrôlés sur copies isolées : chaque nouvelle URL correspond à un fichier HTML réel. Empreinte `portugais/l1/2023_g1_lv1_sujet.html` non touchée.
 - Prochaine action attendue : relecture de la PR, sans fusion de ma part. Contrôle en ligne après déploiement. Ne pas resoumettre le sitemap à Search Console sans raison.
 - Pull request : #649, ouverte, non fusionnée
+
+### 2026-12-28 10:52 (heure de Paris) — Grok
+- Périmètre : pied de page commun du site, pages `mentions-legales/` et `confidentialite/`, sitemap et JSON-LD associés. Contenu principal de la page Contact inchangé. Aucun PDF, sujet, corrigé, catalogue, compteur, URL d’annales, fichier `google47fd4f48cb8ca2b4.html`, garde-fou de `tools/synchroniser-annales.py`, ni code hors connexion de `sw.js`.
+- Statut : en cours
+- Détail : aucune PR ouverte au démarrage ; `main` à `977e7dee`. Contrôle en ligne : PR #648 (JSON-LD) et PR #649 (sitemap, 4 467 URL) sont publiées et vérifiées sur https://annalesdusenegal.com/ et la copie GitHub Pages.
+- Pied commun à préserver : il est défini dans `site-nav.js` (fonction `footer` et réglages `WHATSAPP_NUMERO`, `CONTACT_EMAIL`) et mis en forme dans `site-nav.css`. `tools/synchroniser-annales.py` charge `site-nav.js` sur les pages publiées, y compris celles générées au build. L’accueil, Contact et les pages légales ont aussi un pied statique ; le script le complète sans doublon. `tools/generer-lycee.py` écrit le texte de pied des pages lycée.
+- Changements du pied dans ce lot, à conserver :
+  - description : « Annales du Sénégal · CFEE, BFEM, BAC et Concours : sujets, corrigés, fiches et exercices. » ;
+  - crédit : « Créé par Ousmane Diamanka, Ingénieur en Data Science et Robotique » ;
+  - groupe « Nous suivre sur les réseaux sociaux » : Facebook, YouTube, TikTok ;
+  - groupe « Nous contacter pour toute suggestion, amélioration ou erreur » : Gmail et WhatsApp ;
+  - chaîne YouTube confirmée : https://www.youtube.com/@annalesdusenegal ;
+  - lien WhatsApp configuré ; lien Gmail vers l’adresse publique du site ;
+  - mention : « Site indépendant, non affilié au ministère de l'Éducation nationale. » ;
+  - bouton « Partager le site » ; lien « Haut de page » ;
+  - liens « Mentions légales » et « Confidentialité » ;
+  - copyright : « © 2026 Annales du Sénégal ».
+- Pages liées : `mentions-legales/index.html` et `confidentialite/index.html`, ajoutées au sitemap par `tools/generer-sitemap.py` (4 467 → 4 469 URL). JSON-LD `sameAs` : YouTube via `tools/injecter-jsonld.py`.
+- Prochaine action attendue : ouvrir la PR, sans fusion de ma part. Contrôle en ligne après déploiement.
