@@ -1073,11 +1073,65 @@ def _communication_dossier(page):
     return page
 
 
+def _neet_chart():
+    # ENES T2 2026, p. 7–8 imprimées, graphique 7 (source ANSD).
+    rows=(("Urban",27.5),("Rural",46.3),("Men",29.4),("Women",40.4),("National",35.3))
+    bars=[]
+    for i,(label,value) in enumerate(rows):
+        y=82+37*i
+        color="#126c87" if i<2 else "#8a507d" if i<4 else "#8a621d"
+        bars.append(f'<text x="12" y="{y+17}" font-size="15" font-weight="700" fill="#163655">{label}</text>'
+                    f'<rect x="88" y="{y}" width="{1.72*value:.3f}" height="22" rx="4" fill="{color}"/>'
+                    f'<text x="{94+1.72*value:.3f}" y="{y+17}" font-size="15" font-weight="700" fill="#163655">{value:.1f}%</text>')
+    ticks=''.join(f'<line x1="{88+1.72*n:.1f}" x2="{88+1.72*n:.1f}" y1="70" y2="264" stroke="#bfd3df" stroke-dasharray="3 3"/>'
+                   f'<text x="{88+1.72*n:.1f}" y="281" text-anchor="middle" fill="#163655" font-size="13">{n}</text>'
+                   for n in (0,25,50,75,100))
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 318" role="img" aria-label="NEET rates in Senegal, ages 15 to 24, second quarter 2026: urban 27.5 percent, rural 46.3, men 29.4, women 40.4, national 35.3" style="max-width:100%;height:auto">'
+            '<rect x="1" y="1" width="318" height="316" rx="12" fill="#f3f8fc" stroke="#86a8bd"/>'
+            '<g font-family="Arial,sans-serif"><text x="160" y="25" text-anchor="middle" font-size="17" font-weight="700" fill="#163655">Young people and training</text>'
+            '<text x="160" y="46" text-anchor="middle" font-size="14" fill="#163655">Senegal · Q2 2026 · ages 15–24</text>'
+            '<text x="160" y="64" text-anchor="middle" font-size="13" fill="#163655">Neither in work, study nor training</text>'
+            +ticks+''.join(bars)+
+            '<text x="170" y="305" text-anchor="middle" font-size="14" fill="#163655">NEET rate (%) · Source: ANSD</text></g></svg>')
+
+
+def _jobs_dossier(page):
+    section='''<div class="practice-extension">
+<p><strong class="hl" lang="en">Employment</strong> : emploi ; <strong class="hl" lang="en">job seeker</strong> : demandeur d’emploi ; <strong class="hl" lang="en">qualification</strong> : qualification ; <strong class="hl" lang="en">apprenticeship</strong> : apprentissage ; <strong class="hl" lang="en">training opportunity</strong> : possibilité de formation ; <strong class="hl" lang="en">career guidance</strong> : orientation professionnelle.</p>
+<p lang="en"><b>Reading real data:</b> ANSD's employment survey for the second quarter of 2026 estimated that 35.3% of Senegal's population aged 15–24 was neither working nor taking part in education or training (NEET). The rate was 46.3% in rural areas, compared with 27.5% in urban areas. Among women of that age it was 40.4%, compared with 29.4% among men.</p>'''
+    section += fig(_neet_chart(), "Données réelles : ANSD, Enquête nationale sur l’emploi au Sénégal, 2e trimestre 2026, pp. 7–8 (rapport PDF pp. 8–9), graphique 7. Axe commun 0–100 % ; catégories de résidence et de sexe qui se recoupent.")
+    section += '''<p><b>Comprendre l’indicateur.</b> <span lang="en">NEET</span> signifie <span lang="en">not in employment, education or training</span>. Ce taux porte sur toutes les personnes âgées de 15 à 24 ans du groupe étudié. Il ne faut pas le confondre avec le taux de chômage, calculé sur la population active selon une définition statistique. Une personne sans travail qui poursuit des études n’est pas NEET. Les cinq taux du graphique ne s’additionnent pas.</p>
+<table class="table"><thead><tr><th>Expression</th><th>Usage</th></tr></thead><tbody><tr><th scope="row">A higher rate than</th><td>Comparer deux taux : <span lang="en">The rural rate was higher than the urban rate.</span></td></tr><tr><th scope="row">By … percentage points</th><td>Écart arithmétique : 46.3 − 27.5 = 18.8 points de pourcentage.</td></tr><tr><th scope="row">May help</th><td>Proposition prudente : <span lang="en">Accessible training may help.</span></td></tr><tr><th scope="row">Does not establish</th><td>Limite : <span lang="en">These data do not establish the causes of the gap.</span></td></tr></tbody></table>
+<p lang="en"><b>Model interpretation:</b> The survey shows an 18.8-percentage-point gap between rural and urban young people aged 15–24. Rural training centres and affordable transport might widen access to opportunities, but we would need more evidence before deciding which measures work best.</p></div>'''
+    page["sections"].append(("Careers and training: reading real employment data",section))
+    page["sections"].append(("Job advertisements and interviews: ask, answer, follow up",'''<div class="practice-extension">
+<p><b>Annonce fictive, distincte du CV précédent :</b></p>
+<div class="practice-card" lang="en"><b>Library assistant trainee</b><p>A fictional community library in Louga is looking for a trainee for a four-week placement. Duties include organising returned books, welcoming visitors and updating borrowing records. Applicants should be punctual and able to communicate politely. Previous paid work is not required. The placement takes place on weekday afternoons. Training and supervision are provided. The advertisement does not state whether transport costs are covered.</p></div>
+<p><strong class="hl">Lire l’offre avant de répondre.</strong> Repère les tâches (<span lang="en">duties</span>), compétences (<span lang="en">skills</span>), exigences (<span lang="en">requirements</span>) et renseignements manquants. Distingue <span lang="en">must</span> (obligation), <span lang="en">should</span> (attente ou conseil) et <span lang="en">do not have to</span> (absence d’obligation).</p>
+<p><b>Relier temps et intentions :</b> <span lang="en">I helped at a school library last year</span> (événement daté : past simple) ; <span lang="en">I have learnt to keep records</span> (expérience utile aujourd’hui : present perfect) ; <span lang="en">I would like to develop my communication skills</span> (motivation).</p>
+<div class="practice-card" lang="en"><b>Short interview model</b><p><b>Interviewer:</b> Why are you interested in this placement?<br><b>Applicant:</b> I enjoy reading and helping other learners. I organised books at my fictional school library last year, and I would like to improve my communication skills.<br><b>Interviewer:</b> Are you available every weekday afternoon?<br><b>Applicant:</b> Yes, if the placement does not conflict with my lessons. Could you tell me what time the training starts?<br><b>Interviewer:</b> We will confirm the timetable before you accept the placement.</p></div>
+<p>Ne présente jamais une activité fictive comme une expérience réelle. Si une information manque, pose une question polie : <span lang="en">Could you tell me whether transport costs are covered?</span> ; l’ordre dans la question indirecte est sujet puis verbe.</p></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Reading real data (6 marks).</b> Use the chart. (a) Identify the age range, period and country (2). (b) Calculate the gap between the rates for women and men, in percentage points (2). (c) Explain whether a 19-year-old student who is not employed must be classified as NEET (2).</span>',
+       '<p lang="en"><b>(a)</b> People aged 15–24 in Senegal, second quarter of 2026. <b>(b)</b> 40.4 − 29.4 = <strong>11.0 percentage points</strong>. <b>(c)</b> No. The person is in education, so not being employed is insufficient to classify them as NEET.</p>'),
+      ('<span lang="en"><b>Part II — Language in context (6 marks).</b> Read the fictional advertisement. (a) State one listed duty and one expected personal quality (2). (b) Complete with the correct tense: In 2025, I … (help) at a library; since then, I … (learn) to organise records (2). (c) Ask politely whether the library pays for transport, beginning with “Could you tell me…” (2).</span>',
+       '<p lang="en"><b>(a)</b> For example, organising returned books; punctuality. Welcoming visitors or updating records are other listed duties; polite communication is another expected quality. <b>(b)</b> helped; have learnt / have learned. <b>(c)</b> Could you tell me whether the library pays for transport? The indirect question keeps the subject before the verb; “if” is also accepted.</p>'),
+      ('<span lang="en"><b>Part III — Writing (8 marks).</b> Write 90–120 words to a fictional school careers club. Explain why access to education and training matters, quote one accurately labelled statistic from the chart, suggest two practical initiatives and explain how you would check whether one initiative works. Use cautious language and avoid real personal details.</span>',
+       '<p lang="en"><b>One possible answer:</b> Careers guidance can help young people understand the options available to them. According to ANSD, in the second quarter of 2026 the national NEET rate for people aged 15 to 24 in Senegal was 35.3%. This figure does not explain why individuals were outside work, education or training. Our fictional careers club could organise information sessions with local training centres and hold free workshops on applications. These initiatives might help students discover new opportunities. To evaluate the workshops, the club could ask participants whether they understood the application process before and after each session. I recommend testing the activities before expanding them.</p><p><b>Barème indicatif :</b> statistique datée et exacte (2), deux initiatives cohérentes (2), évaluation concrète (2), langue et cohésion (2).</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Références facultatives : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=6">Programme national CNA, mars 2017, Première, p. 22 (Trade Professions and Occupations, L et S)</a> ; <a href="https://www.ansd.sn/sites/default/files/2026-09/Rapport_ENES_T2_2026_version-ok-dssscv.pdf#page=8">ANSD, ENES T2 2026, pp. 7–8, graphique 7</a>. Supports et corrigés autonomes, annonce et entretien fictifs.'
+    return page
+
+
 _make_enriched = make
 def make(d):
     page = _make_enriched(d)
     if d["id"] == "communication":
         _communication_dossier(page)
+    elif d["id"] == "jobs":
+        _jobs_dossier(page)
     return page
 
 
