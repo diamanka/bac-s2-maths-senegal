@@ -96,7 +96,7 @@ def grille(sec, sujets, groupe, plusieurs, remplacement='remplacement'):
          '<div class="st-cadre" tabindex="0"><table class="st-g"><thead><tr><th scope="col">Année</th>'
          + ''.join(f'<th scope="col"><abbr title="{escape(c[1])}">{escape(c[2])}</abbr></th>' for c in sec['lignes']) + '</tr></thead><tbody>')
     for s in sorted(sujets, key=lambda s: (-s['y'], s['g'], s['v'])):
-        an = str(s['y']) + (SUFFIXE[s['g']] if groupe in ('r', 'all') else '') + (' bis' if s['v'] else '')
+        an = str(s['y']) + (SUFFIXE[s['g']] if groupe in ('r', 'all') else '') + (' bis' if s['v'].strip('t') else '')
         h += f'<tr><th scope="row"><a href="§{escape(s["u"])}">{an}</a></th>'
         for c in sec['lignes']:
             m, t = ('', 'absent') if c[0] not in s['t'] else ('●', 'présent') if not sec['principal'] or c[0] in s['p'] else ('○', 'quelques questions')
@@ -116,6 +116,8 @@ def panneau(d, cle, codes, visible):
     detail, faits = '', []
     for sec in d['sections']:
         ici = [s for s in sujets if s['g'] in sec['groupes']]
+        if d.get('separe'):  # @separe oui : deux épreuves dans un même fichier, chaque section ne compte que ses sujets
+            ici = [s for s in ici if s['t'] & {c[0] for c in sec['lignes']}]
         if ici:
             h += tableau(sec, ici)
             if sec['lignes'][0][2]:
