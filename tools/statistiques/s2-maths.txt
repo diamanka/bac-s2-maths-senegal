@@ -1,0 +1,81 @@
+# Statistiques des chapitres – Mathématiques S2. Classement fait en lisant chaque sujet (pas les titres).
+# Une ligne par sujet : année groupe | exercice ; exercice ; ...
+# Groupe : 1 = 1er groupe, 2 = 2e groupe, 3 = remplacement 1er groupe, 4 = remplacement 2e groupe.
+# Exercice : CHAPITRES PRINCIPAUX (séparés par +) : chapitres ou notions aussi présents.
+# Un QCM qui mélange les chapitres s'écrit « : CO SU PR » (aucun chapitre principal).
+@page s2/maths/index.html
+@titre Mathématiques S2
+@sujets ../../sujets.html?ser=s2&g={g}&y={y}
+@lien 2024 4 ../../maths/s1a-s2a/2024_g1_sujet.pdf
+@chapitre FO | Étude de fonctions | Fonct. | ../../fiches/s2/fonctions.html
+@chapitre CO | Nombres complexes | Compl. | ../../fiches/s2/complexes.html
+@chapitre IN | Primitives, intégrales et aires | Intég. | ../../fiches/s2/integrales.html
+@chapitre PR | Probabilités | Proba. | ../../fiches/s2/probas.html
+@chapitre SU | Suites numériques | Suites | ../../fiches/s2/suites.html
+@chapitre ED | Équations différentielles | Éq. dif. | ../../fiches/s2/equations-diff.html
+@chapitre ST | Statistiques | Stat. | ../../fiches/s2/statistiques.html
+@notion LN | Fonction logarithme (ln)
+@notion EX | Fonction exponentielle
+@notion BI | Bijection et fonction réciproque
+@notion SI | Rotation, homothétie, similitude (complexes)
+@notion VA | Variable aléatoire, loi binomiale, épreuves répétées
+@notion PC | Probabilités conditionnelles et totales
+2026 1 | CO ; PR: PC ; FO: LN EX BI
+2026 2 | : CO SU PR IN ED EX ; SU ; CO: SI
+2025 1 | CO: SI ; PR: VA ; FO: LN EX BI IN
+2025 2 | FO: BI ; SU ; CO
+2025 3 | CO: SI ; PR: VA ; FO: LN EX BI IN ED
+2024 1 | CO: SI ; PR: PC ; FO: LN EX BI IN
+2024 2 | ST ; PR: VA ; ED: EX
+2024 3 | SU ; PR: VA ; FO: LN EX IN
+2024 4 | : FO IN CO PR LN EX ; PR: PC ; CO
+2023 1 | : FO IN LN EX ; CO ; SU ; FO+ED: LN EX IN
+2023 2 | : CO IN ED SU EX ; ST ; SU+IN: EX ; PR: PC
+2022 1 | CO ; PR: VA ; FO: LN IN SU
+2022 2 | PR ; CO ; FO: LN
+2021 1 | PR: VA PC ; CO ; FO: LN EX IN
+2021 2 | : FO PR CO IN LN PC ; FO
+2020 1 | CO: SI ; PR ; FO: LN EX BI IN
+2020 2 | : FO SU PR CO IN LN VA ; FO: LN
+2019 1 | PR+SU: PC ; CO: SI ; FO: EX IN
+2019 2 | ST ; FO ; ED ; SU+IN: EX
+2018 1 | PR: VA ; CO: SI ; FO+ED: LN EX
+2018 2 | : CO IN LN ; PR ; SU: LN EX ; IN
+2017 1 | : FO IN ED LN EX ; CO+PR: VA ; FO: LN EX BI IN
+2017 2 | CO ; SU: LN ; ED: IN EX ; ST
+2016 1 | CO: SI ; PR: VA PC ; FO: LN EX BI IN
+2015 1 | PR: VA PC CO ; CO: SI ; ST ; FO: LN EX IN ED
+2014 1 | CO: SI ; PR: VA SU ; FO: LN EX IN
+2013 1 | ST ; CO: SI SU ; FO: LN EX BI IN
+2012 1 | PR: VA PC ; FO: LN ; CO: SI ; ED: IN EX
+2012 2 | SU ; FO: LN ; CO: SI ; PR
+2011 1 | CO: SI ; PR+SU: PC ; FO: LN BI
+2011 2 | CO ; IN: LN ; SU ; PR: PC
+2010 1 | ST ; CO: SI ; PR: VA ; FO: LN EX IN
+2010 2 | PR: PC ; CO ; FO: IN
+2009 1 | ST ; PR: VA ; ED: FO EX ; FO+SU: LN BI
+2009 2 | PR: VA SU ; SU: LN ; IN ; FO
+2008 1 | CO: SI ; ED: FO EX IN ; PR: VA PC ; ST
+2008 2 | IN: LN ; CO ; ED+SU: IN EX ; PR: PC ; FO: LN EX
+2007 1 | CO: SI ; PR: VA PC ; FO: LN IN
+2007 2 | PR: PC ; SU ; ED ; FO: BI
+2006 1 | CO: ED PR ; ST ; FO: EX BI IN
+2006 2 | FO: LN ; IN: LN ; PR: PC ; ED
+2005 1 | CO ; ST ; FO: LN EX BI IN
+2005 2 | IN: EX ; CO+SU ; PR: PC ; ED
+2004 1 | CO+SU: SI ; PR: VA ; FO: EX IN
+2004 2 | SU: LN EX ; IN: LN EX ; PR: VA ; CO: SI
+2004 3 | CO: SI ; ST ; FO: EX BI IN ED
+2003 1 | PR: PC ; CO: SI ; FO: LN IN
+2002 1 | CO ; ST ; FO: LN IN
+2002 2 | IN ; CO ; PR ; FO: LN EX BI
+2001 1 | CO ; PR: VA ; FO: LN BI IN
+2001 2 | ED ; CO: SI ; ST ; FO: LN EX
+2000 1 | CO: SI ; PR: VA ; FO: LN EX BI IN
+2000 3 | CO ; PR: VA PC ; FO: LN EX BI IN
+1999 1 | ST ; CO: SI ; FO: LN EX BI IN
+1999 2 | CO: SI ; PR: PC ; SU: EX LN ; FO: EX BI
+1999 3 | CO: SI ; ST ; FO: LN EX BI IN
+1998 1 | CO ; PR: VA PC ; FO: LN EX IN
+1998 3 | CO: SI ; FO+IN: LN ; SU ; ST
+1997 1 | CO ; PR: VA ; FO: LN EX BI IN ED
