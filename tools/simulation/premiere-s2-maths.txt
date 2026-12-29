@@ -1,0 +1,824 @@
+# Dénombrement et dérivée : corriger dans premiere-l-maths.txt.
+# Quiz de la page simulation/ – Première S, maths (chapitres repris en S1). Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-s2-maths
+@classe Première
+@series S2
+@matiere Maths
+@reprendre premiere-l-maths : denombrement derivee
+
+@chapitre polynomes | Polynômes, équations et systèmes | fiches/premiere-s2/polynomes-equations-inequations-systemes.html | fiches/premiere-s2/polynomes-equations-inequations-systemes.html#entrainement | 
+@notion racines | Racines et factorisation | 1. Polynômes : racines et factorisation
+@notion trinome | Le trinôme | 2. Le trinôme du second degré
+@notion ramenees | Équations et inéquations | 3. Équations et inéquations ramenées au second degré
+@notion systemes | Les systèmes | 4. Systèmes d’équations
+
+? 1 trinome | Calculez le discriminant de \(2x^2-3x-2\).
+N 25
+= \(9-4\times2\times(-2)=25\).
+
+? 1 trinome | Quelle est la somme des racines de \(ax^2+bx+c\), quand elles existent ?
++ \(-\frac{b}{a}\)
+- \(\frac{b}{a}\) | Il manque le signe moins.
+- \(\frac{c}{a}\) | C’est le produit.
+- \(-\frac{b}{2a}\) | C’est l’abscisse du sommet.
+= Somme \(-\frac{b}{a}\), produit \(\frac{c}{a}\).
+
+? 1 racines | \(P(3)=0\). Alors \(P(x)\) est divisible par :
++ \(x-3\)
+- \(x+3\) | Il s’annule en −3.
+- \(3x\) | Il s’annule en 0.
+- \(x^3\) | Il s’annule en 0.
+= Si \(a\) est racine, \(x-a\) est un facteur.
+
+? 1 trinome | \(\Delta=0\). L’équation a :
++ une solution double
+- aucune solution | C’est le cas \(\Delta<0\).
+- deux solutions différentes | C’est le cas \(\Delta>0\).
+- toujours 0 pour solution | Elle vaut \(-\frac{b}{2a}\).
+= La parabole touche l’axe en un seul point.
+
+? 2 trinome | Une racine de \(x^2-7x+10\) est 2. Quelle est l’autre ?
+N 5
+= Leur produit vaut 10.
+
+? 2 ramenees | Combien de solutions réelles a \(x^4-5x^2+4=0\) ?
+N 4
+= Avec \(X=x^2\) : \(X=1\) ou \(X=4\), donc ±1 et ±2.
+
+? 2 ramenees | Quelles sont les solutions de \(x^2-x-6>0\) ?
++ \(]-\infty\,;-2[\cup]3\,;+\infty[\)
+- \(]-2\,;3[\) | Le trinôme y est négatif.
+- \([-2\,;3]\) | Le trinôme y est négatif ou nul.
+- \(\mathbb{R}\) | Il change de signe.
+= Racines −2 et 3 ; signe de \(a\) à l’extérieur.
+
+? 2 systemes | Deux nombres ont pour somme 9 et pour produit 20. Quel est le plus grand ?
+N 5
+= Ils sont solutions de \(X^2-9X+20=0\) : 4 et 5.
+
+? 2 systemes | \(x+y+z=6\), \(y+z=5\), \(z=3\). Combien vaut \(x\) ?
+N 1
+= \(y=2\), puis \(x=1\).
+
+? 2 ramenees | Résolvez \(\sqrt{2x+3}=5\).
+N 11
+= \(2x+3=25\).
+
+? 3 trinome | Pour quelle valeur de \(m\) l’équation \(x^2-6x+m=0\) a-t-elle une solution double ?
+N 9
+= \(\Delta=36-4m=0\).
+
+? 3 racines | \(P(x)=x^3-2x^2-5x+6\). Quelles sont ses racines ?
++ 1, 3 et −2
+- 1, 2 et 3 | Leur produit doit être −6.
+- −1, −3 et 2 | Leur somme doit être 2.
+- 1 seulement | \(P(x)=(x-1)(x^2-x-6)\).
+= On trouve 1, puis on factorise.
+
+@chapitre generalites | Fonctions : généralités | fiches/premiere-s2/fonctions-generalites.html | fiches/premiere-s2/fonctions-generalites.html#entrainement | 
+@notion ensemble | Ensemble de définition | 1. Ensemble de définition
+@notion parite | Parité et périodicité | 2. Parité, périodicité et symétries
+@notion sens | Sens de variation | 3. Sens de variation
+@notion composition | Composition et extremums | 4. Composition et extremums
+
+? 1 ensemble | Quelle condition faut-il pour que \(\sqrt{u(x)}\) existe ?
++ \(u(x)\ge 0\)
+- \(u(x)\ne 0\) | C’est la condition d’un dénominateur.
+- \(u(x)\le 0\) | C’est le contraire.
+- \(x\ge 0\) | C’est \(u(x)\) qui compte.
+= Sous une racine : positif ou nul.
+
+? 1 parite | \(f(-x)=f(x)\) pour tout \(x\) du domaine symétrique. \(f\) est :
++ paire
+- impaire | Il faudrait \(f(-x)=-f(x)\).
+- périodique | Il faudrait \(f(x+T)=f(x)\).
+- croissante | La parité ne donne pas le sens de variation.
+= Exemples : \(x^2\), \(\cos x\), \(|x|\).
+
+? 1 sens | \(f\) est croissante et \(a<b\). Alors :
++ \(f(a)\le f(b)\)
+- \(f(a)\ge f(b)\) | C’est le cas décroissant.
+- \(f(a)=a\) | Ce n’est pas une règle.
+- \(f(a)=0\) | Ce n’est pas une règle.
+= Une fonction croissante conserve l’ordre.
+
+? 1 composition | \(f(x)=x+1\) et \(g(x)=x^2\). Combien vaut \((g\circ f)(2)\) ?
+N 9
+= On fait d’abord \(f\) : \(f(2)=3\), puis \(3^2=9\).
+
+? 1 parite | Quelle est la période de la fonction \(\sin\) ?
++ \(2\pi\)
+- \(\pi\) | C’est la période de \(\tan\).
+- 1 | Un tour vaut \(2\pi\).
+- 360 | En radians, un tour vaut \(2\pi\).
+= \(\sin(x+2\pi)=\sin x\).
+
+? 2 ensemble | Quel est le domaine de \(\frac{1}{\sqrt{x-1}}\) ?
++ \(]1\,;+\infty[\)
+- \([1\,;+\infty[\) | En 1, on diviserait par 0.
+- \(\mathbb{R}\) sauf 1 | En 0, on aurait \(\sqrt{-1}\).
+- \([0\,;+\infty[\) | En 0, on aurait \(\sqrt{-1}\).
+= Il faut \(x-1>0\).
+
+? 2 composition | Que vaut \((f\circ g)(x)\) avec \(f(x)=x+1\) et \(g(x)=x^2\) ?
++ \(x^2+1\)
+- \((x+1)^2\) | C’est \((g\circ f)(x)\).
+- \(x^2(x+1)\) | C’est le produit.
+- \(x^2+x+1\) | C’est la somme.
+= L’ordre compte : on applique \(g\) d’abord.
+
+? 2 composition | Quel est le minimum de \(f(x)=(x-3)^2+7\) ?
+N 7
+= Un carré est au moins égal à 0, atteint en \(x=3\).
+
+? 2 parite | \(f(x)=x^3+x\) est :
++ impaire
+- paire | \(f(-1)=-2\) et \(f(1)=2\).
+- ni l’un ni l’autre | \(f(-x)=-f(x)\).
+- périodique | Elle grandit sans cesse.
+= Tous les exposants sont impairs.
+
+? 2 sens | \(f\) et \(g\) sont décroissantes. Alors \(g\circ f\) est :
++ croissante
+- décroissante | Deux inversions s’annulent.
+- constante | Ce n’est pas le cas en général.
+- non définie | Elle est définie si les domaines conviennent.
+= Comme « moins par moins donne plus ».
+
+? 3 ensemble | Quel est le domaine de \(\sqrt{4-x^2}\) ?
++ \([-2\,;2]\)
+- \([2\,;+\infty[\) | En 3, on aurait \(\sqrt{-5}\).
+- \(\mathbb{R}\) | En 3, on aurait \(\sqrt{-5}\).
+- \(]-2\,;2[\) | En 2, on a \(\sqrt{0}=0\).
+= \(4-x^2\ge 0\) entre les racines.
+
+? 3 parite | \(f(4+x)=f(4-x)\) pour tout \(x\). La courbe a pour axe de symétrie :
++ la droite \(x=4\)
+- la droite \(y=4\) | L’axe est vertical.
+- le point \((4\,;0)\) | Ce serait un centre.
+- la droite \(y=x\) | Ce n’est pas ce que dit l’égalité.
+= On regarde à égale distance de 4, des deux côtés.
+
+@chapitre applications | Applications | fiches/premiere-s2/applications.html | fiches/premiere-s2/applications.html#entrainement | 
+@notion def | Définition | 1. Définition et vocabulaire
+@notion inj | Injection, surjection, bijection | 2. Injection, surjection, bijection
+@notion comp | Composition | 3. Composition d’applications
+@notion reciproque | Bijection réciproque | 4. Bijection réciproque
+
+? 1 def | Dans une application, chaque élément de départ a :
++ une image et une seule
+- au moins deux images | Il en a exactement une.
+- zéro ou une image | C’est le cas d’une fonction.
+- un antécédent | On part des antécédents.
+= C’est la définition.
+
+? 1 inj | \(f\) est injective si chaque élément d’arrivée a :
++ au plus un antécédent
+- au moins un antécédent | C’est la surjection.
+- exactement deux antécédents | Elle ne serait pas injective.
+- aucun antécédent | Il peut en avoir un.
+= Deux éléments différents ont deux images différentes.
+
+? 1 inj | \(f\) est surjective si chaque élément d’arrivée a :
++ au moins un antécédent
+- au plus un antécédent | C’est l’injection.
+- une image | On parle de l’ensemble d’arrivée.
+- aucun antécédent | C’est le contraire.
+= Personne n’est oublié à l’arrivée.
+
+? 1 inj | Une application injective et surjective est :
++ bijective
+- constante | Elle enverrait tout sur un seul élément.
+- nulle | Elle enverrait tout sur 0.
+- paire | Une fonction paire n’est en général pas injective.
+= Chaque élément d’arrivée a exactement un antécédent.
+
+? 1 comp | Dans \(g\circ f\), quelle application s’applique d’abord ?
++ \(f\)
+- \(g\) | On calcule \(g(f(x))\).
+- Les deux en même temps | Il y a un ordre.
+- La plus simple | Ce n’est pas un choix.
+= \((g\circ f)(x)=g(f(x))\).
+
+? 2 inj | \(f:\mathbb{R}\to\mathbb{R}\), \(f(x)=x^2\). Elle est :
++ ni injective ni surjective
+- injective | \(f(2)=f(-2)\).
+- surjective | −1 n’a pas d’antécédent.
+- bijective | Elle n’est ni l’un ni l’autre.
+= Les ensembles de départ et d’arrivée comptent.
+
+? 2 reciproque | \(f(x)=3x-6\). Combien vaut \(f^{-1}(0)\) ?
+N 2
+= On résout \(3x-6=0\).
+
+? 2 reciproque | \(f(x)=2x+5\). Quelle est \(f^{-1}(x)\) ?
++ \(\frac{x-5}{2}\)
+- \(\frac{1}{2x+5}\) | C’est l’inverse, pas la réciproque.
+- \(2x-5\) | Il faut aussi diviser par 2.
+- \(\frac{x}{2}-5\) | On enlève 5 avant de diviser.
+= On isole \(x\) dans \(y=2x+5\).
+
+? 2 comp | Si \(f\) est bijective, \(f^{-1}\circ f\) est :
++ l’identité
+- la fonction nulle | On revient au point de départ.
+- \(f^2\) | On revient au point de départ.
+- \(\frac{1}{f}\) | Réciproque et inverse sont différents.
+= \(f^{-1}(f(x))=x\).
+
+? 2 def | \(E\) a 3 éléments et \(F\) en a 2. Une application de \(E\) dans \(F\) peut-elle être injective ?
++ Non
+- Oui, toujours | Trois images différentes ne tiennent pas dans 2 places.
+- Oui, si elle est constante | Elle ne serait pas injective.
+- On ne peut pas savoir | Le nombre d’éléments suffit.
+= C’est le principe des tiroirs.
+
+? 3 reciproque | \(f:[0\,;+\infty[\,\to[1\,;+\infty[\), \(f(x)=x^2+1\). Combien vaut \(f^{-1}(10)\) ?
+N 3
+= \(x^2+1=10\) et \(x\ge 0\).
+
+? 3 inj | Comment prouver que \(f\) n’est pas injective ?
++ En trouvant deux nombres différents de même image
+- En trouvant un nombre sans image | Ce ne serait pas une application.
+- En montrant que \(f(0)=0\) | Cela ne prouve rien.
+- En traçant une droite au hasard | Il faut un contre-exemple précis.
+= Un seul contre-exemple suffit.
+
+@chapitre trigonometrie | Angles orientés et trigonométrie | fiches/premiere-s2/angles-orientes-trigonometrie.html | fiches/premiere-s2/angles-orientes-trigonometrie.html#entrainement | 
+@notion radian | Radian et cercle | 1. Radian, cercle trigonométrique et mesure principale
+@notion formules | Les formules | 2. Formules usuelles
+@notion equations | Les équations | 3. Équations trigonométriques
+
+? 1 radian | Combien de degrés vaut \(\pi\) radians ?
+N 180
+= Un demi-tour.
+
+? 1 radian | 60° en radians, c’est :
++ \(\frac{\pi}{3}\)
+- \(\frac{\pi}{6}\) | C’est 30°.
+- \(\frac{\pi}{4}\) | C’est 45°.
+- \(\frac{\pi}{2}\) | C’est 90°.
+= \(\frac{180}{3}=60\).
+
+? 1 formules | \(\cos^2x+\sin^2x\) vaut :
+N 1
+= C’est le théorème de Pythagore dans le cercle de rayon 1.
+
+? 1 formules | Combien vaut \(\sin\frac{\pi}{2}\) ?
+N 1
+= Le point est tout en haut du cercle.
+
+? 1 formules | Combien vaut \(\cos\frac{\pi}{3}\) ?
+N 0,5
+= \(\cos 60°=\frac{1}{2}\).
+
+? 2 radian | Dans quel intervalle se trouve la mesure principale d’un angle orienté ?
++ \(]-\pi\,;\pi]\)
+- \([0\,;\pi]\) | Elle peut être négative.
+- \(]-2\pi\,;2\pi]\) | Cet intervalle fait deux tours.
+- \([0\,;360]\) | On mesure en radians.
+= Un seul tour, centré sur 0.
+
+? 2 radian | Quelle est la mesure principale de \(\frac{13\pi}{6}\) ?
++ \(\frac{\pi}{6}\)
+- \(-\frac{\pi}{6}\) | \(\frac{13\pi}{6}-2\pi=\frac{\pi}{6}\).
+- \(\frac{7\pi}{6}\) | On enlève un tour entier, \(2\pi\).
+- \(\frac{13\pi}{6}\) | Elle dépasse \(\pi\).
+= On enlève \(2\pi=\frac{12\pi}{6}\).
+
+? 2 formules | \(\cos(-x)\) est égal à :
++ \(\cos x\)
+- \(-\cos x\) | Le cosinus est une fonction paire.
+- \(\sin x\) | C’est \(\cos\left(\frac{\pi}{2}-x\right)\).
+- \(-\sin x\) | C’est \(\sin(-x)\).
+= Le cosinus est pair, le sinus est impair.
+
+? 2 formules | \(\sin(2x)\) est égal à :
++ \(2\sin x\cos x\)
+- \(2\sin x\) | Essayez \(x=\frac{\pi}{2}\) : \(\sin\pi=0\), pas 2.
+- \(\sin^2x\) | Le double n’est pas le carré.
+- \(\cos^2x-\sin^2x\) | C’est \(\cos(2x)\).
+= Formule de duplication.
+
+? 2 equations | Combien de solutions l’équation \(\cos x=\frac{1}{2}\) a-t-elle dans \(]-\pi\,;\pi]\) ?
+N 2
+= \(\frac{\pi}{3}\) et \(-\frac{\pi}{3}\).
+
+? 3 equations | \(\sin x=\sin a\) équivaut à :
++ \(x=a+2k\pi\) ou \(x=\pi-a+2k\pi\)
+- \(x=a+2k\pi\) seulement | On oublie le point symétrique.
+- \(x=a+2k\pi\) ou \(x=-a+2k\pi\) | C’est pour le cosinus.
+- \(x=a+k\pi\) | C’est pour la tangente.
+= Deux points du cercle ont la même hauteur.
+
+? 3 formules | \(\cos x=0{,}6\) et \(x\) est dans \([0\,;\frac{\pi}{2}]\). Combien vaut \(\sin x\) ?
+N 0,8
+= \(\sin^2x=1-0{,}36=0{,}64\), et le sinus est positif.
+
+@chapitre vecteurs | Barycentres et produit scalaire | fiches/premiere-s2/calcul-vectoriel.html | fiches/premiere-s2/calcul-vectoriel.html#entrainement | 
+@notion barycentre | Le barycentre | 1. Barycentre de deux ou trois points
+@notion scalaire | Le produit scalaire | 2. Produit scalaire et applications
+@notion lieux | Les lieux géométriques | 3. Lieux géométriques
+
+? 1 scalaire | \(\vec u(2\,;3)\) et \(\vec v(4\,;1)\). Combien vaut \(\vec u\cdot\vec v\) ?
+N 11
+= \(2\times4+3\times1=11\).
+
+? 1 scalaire | \(\vec u\cdot\vec v=0\) (vecteurs non nuls). Les vecteurs sont :
++ orthogonaux
+- colinéaires | Il faudrait \(xy'-x'y=0\).
+- égaux | On aurait \(\vec u\cdot\vec u>0\).
+- opposés | On aurait un nombre négatif.
+= C’est le test de l’angle droit.
+
+? 1 barycentre | Le barycentre de \((A\,;1)\) et \((B\,;1)\) est :
++ le milieu de \([AB]\)
+- le point \(A\) | Il faudrait un coefficient nul en \(B\).
+- le point \(B\) | Il faudrait un coefficient nul en \(A\).
+- hors de la droite \((AB)\) | Il est toujours sur \((AB)\).
+= Même poids : on est au milieu.
+
+? 1 barycentre | Quelle condition faut-il pour que le barycentre existe ?
++ La somme des coefficients n’est pas nulle
+- Les coefficients sont positifs | Ils peuvent être négatifs.
+- Les coefficients sont entiers | Ils peuvent être décimaux.
+- Les points sont alignés | Ce n’est pas nécessaire.
+= Sinon on diviserait par 0.
+
+? 1 scalaire | \(\vec u(3\,;4)\). Quelle est sa norme ?
+N 5
+= \(\sqrt{9+16}=5\).
+
+? 2 scalaire | \(\|\vec u\|=4\), \(\|\vec v\|=5\), angle de 60°. Combien vaut \(\vec u\cdot\vec v\) ?
+N 10
+= \(4\times5\times\cos60°=10\).
+
+? 2 barycentre | \(G\) barycentre de \((A\,;1)\) et \((B\,;3)\). Alors \(\vec{AG}=\) :
++ \(\frac{3}{4}\vec{AB}\)
+- \(\frac{1}{4}\vec{AB}\) | \(G\) est plus près de \(B\), le plus lourd.
+- \(3\vec{AB}\) | On divise par la somme \(1+3\).
+- \(\frac{1}{3}\vec{AB}\) | On divise par la somme \(1+3\).
+= \(\vec{AG}=\frac{b}{a+b}\vec{AB}\).
+
+? 2 barycentre | \(A\) a pour abscisse 2 et \(B\) 10. Quelle est l’abscisse du barycentre de \((A\,;1)\), \((B\,;3)\) ?
+N 8
+= \(\frac{1\times2+3\times10}{4}=8\).
+
+? 2 lieux | L’ensemble des points \(M\) tels que \(MA=MB\) est :
++ la médiatrice de \([AB]\)
+- le cercle de diamètre \([AB]\) | On aurait un angle droit en \(M\).
+- la droite \((AB)\) | Seul le milieu convient sur cette droite.
+- le point milieu seul | D’autres points conviennent.
+= Tous ces points sont à égale distance de \(A\) et de \(B\).
+
+? 2 lieux | L’ensemble des points \(M\) tels que \(\vec{MA}\cdot\vec{MB}=0\) est :
++ le cercle de diamètre \([AB]\)
+- la médiatrice de \([AB]\) | C’est \(MA=MB\).
+- la droite \((AB)\) | L’angle n’y est pas droit.
+- vide | Il y a beaucoup de points.
+= L’angle \(\widehat{AMB}\) est droit.
+
+? 3 scalaire | Triangle : \(b=3\), \(c=4\), \(\hat A=60°\). Combien vaut \(a^2\) ?
+N 13
+= Al-Kashi : \(9+16-2\times3\times4\times\frac{1}{2}=13\).
+
+? 3 barycentre | \(G\) est le centre de gravité de \(ABC\). \(\vec{GA}+\vec{GB}+\vec{GC}=\) :
++ \(\vec 0\)
+- \(\vec{AB}\) | Les trois vecteurs s’équilibrent.
+- \(3\vec{GA}\) | Les trois vecteurs sont différents.
+- \(\vec{AC}\) | Les trois vecteurs s’équilibrent.
+= C’est l’isobarycentre des trois sommets.
+
+@chapitre transformations | Transformations et isométries | fiches/premiere-s2/transformations-isometries.html | fiches/premiere-s2/transformations-isometries.html#entrainement | 
+@notion usuelles | Les transformations | 1. Les transformations usuelles
+@notion proprietes | Les propriétés | 2. Propriétés des isométries
+@notion composition | Composition | 3. Composition
+
+? 1 proprietes | Que conserve une isométrie ?
++ Les distances
+- Seulement les couleurs | On parle de géométrie.
+- Rien | Elle conserve beaucoup de choses.
+- Seulement les aires, pas les longueurs | Elle conserve les deux.
+= Le mot vient du grec : « même mesure ».
+
+? 1 usuelles | Laquelle n’est pas une isométrie ?
++ Une homothétie de rapport 3
+- Une translation | Elle conserve les distances.
+- Une rotation | Elle conserve les distances.
+- Une réflexion | Elle conserve les distances.
+= Elle multiplie les longueurs par 3.
+
+? 1 usuelles | Image de \(M(2\,;5)\) par la translation de vecteur \((1\,;-3)\) ?
++ \((3\,;2)\)
+- \((1\,;8)\) | On ajoute les coordonnées du vecteur.
+- \((2\,;-15)\) | On ajoute, on ne multiplie pas.
+- \((3\,;8)\) | \(5+(-3)=2\).
+= \(2+1=3\) et \(5-3=2\).
+
+? 1 usuelles | Une symétrie centrale est une rotation d’angle :
++ 180°
+- 90° | C’est un quart de tour.
+- 360° | On revient au départ.
+- 45° | C’est un huitième de tour.
+= Un demi-tour autour du centre.
+
+? 1 usuelles | Image de \(M(4\,;3)\) par la réflexion d’axe des abscisses ?
++ \((4\,;-3)\)
+- \((-4\,;3)\) | C’est la réflexion d’axe des ordonnées.
+- \((-4\,;-3)\) | C’est la symétrie de centre \(O\).
+- \((3\,;4)\) | C’est la réflexion d’axe \(y=x\).
+= L’abscisse ne change pas.
+
+? 2 usuelles | Homothétie de centre \(O\) et de rapport 2 : quelle est l’abscisse de l’image de \(M(3\,;-1)\) ?
+N 6
+= On multiplie les coordonnées par 2 : \((6\,;-2)\).
+
+? 2 proprietes | Une homothétie de rapport 3 multiplie les aires par :
+N 9
+= \(3^2=9\).
+
+? 2 composition | La composée de deux translations est :
++ une translation
+- une rotation | On ajoute deux vecteurs.
+- une homothétie de rapport 2 | Les longueurs ne changent pas.
+- une réflexion | On ajoute deux vecteurs.
+= Son vecteur est la somme des deux vecteurs.
+
+? 2 composition | La composée de deux réflexions d’axes parallèles est :
++ une translation
+- une réflexion | Deux retournements s’annulent.
+- une rotation | Il faudrait des axes sécants.
+- une homothétie de rapport 2 | Les longueurs ne changent pas.
+= Le déplacement vaut deux fois la distance des axes.
+
+? 2 proprietes | L’image d’un cercle de rayon 4 par une rotation est :
++ un cercle de rayon 4
+- un cercle de rayon 8 | Une rotation conserve les distances.
+- une droite | Une rotation conserve la forme.
+- un point | Une rotation conserve la forme.
+= Il suffit de placer l’image du centre.
+
+? 3 composition | La composée de deux réflexions d’axes sécants faisant un angle de 40° est une rotation d’angle (en degrés) :
+N 80
+= L’angle est le double de celui des axes.
+
+? 3 usuelles | Quel point reste fixe dans une rotation d’angle 90° ?
++ Le centre seulement
+- Tous les points | Ce serait l’identité.
+- Aucun | Le centre ne bouge pas.
+- Les points d’une droite | C’est le cas d’une réflexion.
+= Une translation, elle, n’a aucun point fixe (vecteur non nul).
+
+@chapitre limites | Limites et continuité | fiches/premiere-s2/limites-continuite.html | fiches/premiere-s2/limites-continuite.html#entrainement | 
+@notion calculer | Calculer une limite | 1. Calculer une limite
+@notion asymptotes | Les asymptotes | 2. Asymptotes
+@notion tvi | Continuité et valeurs intermédiaires | 3. Continuité et théorème des valeurs intermédiaires
+
+? 1 calculer | Limite de \(3x^2-x\) quand \(x\) tend vers 2 ?
+N 10
+= \(12-2=10\).
+
+? 1 calculer | Laquelle est une forme indéterminée ?
++ \(\infty-\infty\)
+- \(\infty+\infty\) | Elle donne \(+\infty\).
+- \(\frac{1}{\infty}\) | Elle donne 0.
+- \(2\times\infty\) | Elle donne \(+\infty\).
+= Avec \(\frac{0}{0}\), \(\frac{\infty}{\infty}\) et \(0\times\infty\), ce sont les quatre à connaître.
+
+? 1 asymptotes | \(f(x)\) tend vers l’infini quand \(x\) tend vers 3. La courbe a pour asymptote :
++ la droite \(x=3\)
+- la droite \(y=3\) | C’est le cas d’une limite 3 à l’infini.
+- la droite \(y=x\) | Il faudrait étudier \(f(x)-x\).
+- aucune | Il y a une asymptote verticale.
+= Asymptote verticale.
+
+? 1 calculer | Limite de \(\frac{5}{x^2}\) quand \(x\) tend vers \(-\infty\) ?
+N 0
+= Le dénominateur devient immense.
+
+? 1 tvi | Que faut-il d’abord pour utiliser le théorème des valeurs intermédiaires ?
++ Que \(f\) soit continue sur l’intervalle
+- Que \(f\) soit paire | Ce n’est pas demandé.
+- Que \(f(0)=0\) | Ce n’est pas demandé.
+- Que \(f\) soit un polynôme | D’autres fonctions conviennent.
+= Sinon la courbe pourrait « sauter » par-dessus la valeur.
+
+? 2 calculer | Limite de \(\frac{4x^2+1}{2x^2-3}\) en \(+\infty\) ?
+N 2
+= \(\frac{4x^2}{2x^2}=2\).
+
+? 2 calculer | Limite de \(\frac{\sqrt{x}-3}{x-9}\) quand \(x\) tend vers 9 ?
++ \(\frac{1}{6}\)
+- 0 | C’est une forme \(\frac{0}{0}\) à lever.
+- \(\frac{1}{3}\) | Le dénominateur devient \(\sqrt9+3=6\).
+- \(+\infty\) | Le facteur nul se simplifie.
+= \(x-9=(\sqrt{x}-3)(\sqrt{x}+3)\).
+
+? 2 asymptotes | \(f(x)=2x+1+\frac{3}{x}\). Quelle est l’asymptote oblique ?
++ \(y=2x+1\)
+- \(y=2x\) | On garde aussi le \(+1\).
+- \(y=3x\) | Le terme \(\frac{3}{x}\) tend vers 0.
+- \(y=1\) | La pente vaut 2.
+= \(f(x)-(2x+1)=\frac{3}{x}\) tend vers 0.
+
+? 2 tvi | \(f\) est continue, \(f(1)=-2\) et \(f(4)=5\). Que peut-on affirmer ?
++ \(f\) s’annule au moins une fois entre 1 et 4
+- \(f\) s’annule exactement une fois | Il faudrait \(f\) strictement monotone.
+- \(f\) ne s’annule pas | Elle passe du négatif au positif.
+- \(f(2)=0\) | On ne connaît pas l’endroit exact.
+= 0 est compris entre −2 et 5.
+
+? 2 calculer | Limite de \(\frac{x^2-x-2}{x-2}\) quand \(x\) tend vers 2 ?
+N 3
+= \(\frac{(x-2)(x+1)}{x-2}=x+1\).
+
+? 3 tvi | Que faut-il ajouter pour avoir une solution unique ?
++ \(f\) strictement monotone
+- \(f\) paire | Elle aurait souvent deux solutions.
+- \(f\) positive | Elle ne s’annulerait peut-être pas.
+- \(f\) périodique | Elle aurait souvent plusieurs solutions.
+= Une fonction qui monte sans cesse ne repasse pas par la même valeur.
+
+? 3 calculer | Limite de \(\sqrt{x+1}-\sqrt{x}\) en \(+\infty\) ?
+N 0
+= Avec la quantité conjuguée : \(\frac{1}{\sqrt{x+1}+\sqrt{x}}\).
+
+@chapitre etude | Étude de fonctions | fiches/premiere-s2/derivation.html | fiches/premiere-s2/derivation.html#entrainement | 
+@notion nombre | Nombre dérivé et tangente | 1. Nombre dérivé et tangente
+@notion calcul | Calcul des dérivées | 2. Calcul des dérivées
+@notion variations | Variations et extremums | 3. Variations et extremums
+
+? 1 calcul | Quelle est la dérivée de \(\sin x\) ?
++ \(\cos x\)
+- \(-\cos x\) | Le signe moins est pour la dérivée du cosinus.
+- \(-\sin x\) | C’est la dérivée du cosinus.
+- \(\tan x\) | Ce n’est pas la dérivée du sinus.
+= Et \((\cos x)'=-\sin x\).
+
+? 1 calcul | \(f(x)=x^4\). Combien vaut \(f'(1)\) ?
+N 4
+= \(f'(x)=4x^3\).
+
+? 1 variations | \(f'(x)\) est positive sur \([0\,;5]\). Alors :
++ \(f(0)\le f(5)\)
+- \(f(0)\ge f(5)\) | \(f\) est croissante.
+- \(f(0)=0\) | On ne connaît pas les valeurs.
+- \(f\) est positive | On ne connaît que son sens de variation.
+= \(f\) est croissante.
+
+? 1 nombre | \(f(2)=3\) et \(f'(2)=0\). Quelle est la tangente en 2 ?
++ \(y=3\)
+- \(x=2\) | Elle est horizontale.
+- \(y=0\) | Elle passe par le point \((2\,;3)\).
+- \(y=2x\) | Sa pente est 0.
+= Pente nulle : tangente horizontale.
+
+? 1 calcul | Quelle est la dérivée de \(\sqrt{x}\) pour \(x>0\) ?
++ \(\frac{1}{2\sqrt{x}}\)
+- \(2\sqrt{x}\) | On divise par \(2\sqrt{x}\).
+- \(\frac{1}{\sqrt{x}}\) | Il manque le 2.
+- \(-\frac{1}{x^2}\) | C’est la dérivée de \(\frac{1}{x}\).
+= Elle n’est pas dérivable en 0.
+
+? 2 calcul | \(f(x)=(2x+1)^3\). Quelle est \(f'(x)\) ?
++ \(6(2x+1)^2\)
+- \(3(2x+1)^2\) | On multiplie aussi par la dérivée de \(2x+1\).
+- \(6x^2\) | On garde la parenthèse.
+- \((2x+1)^2\) | On oublie l’exposant et la dérivée intérieure.
+= \((u^n)'=nu'u^{n-1}\).
+
+? 2 variations | \(f(x)=x^3-12x\). Pour quelle valeur positive de \(x\) a-t-on un minimum local ?
+N 2
+= \(f'(x)=3x^2-12\) s’annule en −2 et 2, et passe de − à + en 2.
+
+? 2 variations | \(f(x)=x+\frac{4}{x}\) pour \(x>0\). Quel est son minimum ?
+N 4
+= \(f'(x)=1-\frac{4}{x^2}=0\) en \(x=2\), et \(f(2)=4\).
+
+? 2 nombre | Un mobile a pour position \(d(t)=5t^2\) (en m). Quelle est sa vitesse à \(t=3\) s, en m/s ?
+N 30
+= \(d'(t)=10t\).
+
+? 2 calcul | \(f(x)=\frac{x^2}{x+1}\). Combien vaut \(f'(1)\) ?
+N 0,75
+= \(f'(x)=\frac{x^2+2x}{(x+1)^2}\), soit \(\frac{3}{4}\).
+
+? 3 nombre | \(f(x)=|x|\) est-elle dérivable en 0 ?
++ Non, les pentes à gauche et à droite sont différentes
+- Oui, car elle est continue | Continue ne veut pas dire dérivable.
+- Oui, et \(f'(0)=0\) | La courbe a un angle en 0.
+- Non, car elle n’est pas définie en 0 | \(f(0)=0\).
+= −1 à gauche, 1 à droite : un point anguleux.
+
+? 3 variations | Un rectangle a un périmètre de 40 m. Quelle est son aire maximale, en m² ?
+N 100
+= Aire \(x(20-x)\), maximale pour \(x=10\) : un carré.
+
+@chapitre suites | Suites numériques | fiches/premiere-s2/suites-numeriques.html | fiches/premiere-s2/suites-numeriques.html#entrainement | 
+@notion types | Arithmétiques et géométriques | 1. Suites arithmétiques et géométriques
+@notion monotonie | Monotonie et récurrence | 2. Monotonie, suites bornées et récurrence
+@notion convergence | La convergence | 3. Convergence
+
+? 1 types | Suite arithmétique : \(u_0=5\), \(r=-2\). Combien vaut \(u_6\) ?
+N -7
+= \(5+6\times(-2)=-7\).
+
+? 1 types | Suite géométrique : \(u_0=2\), \(q=5\). Combien vaut \(u_2\) ?
+N 50
+= \(2\times25=50\).
+
+? 1 monotonie | \(u_{n+1}-u_n>0\) pour tout \(n\). La suite est :
++ croissante
+- décroissante | La différence serait négative.
+- constante | La différence serait nulle.
+- bornée | On ne peut pas le dire.
+= Chaque terme est plus grand que le précédent.
+
+? 1 convergence | Vers quoi tend \(\left(\frac{1}{2}\right)^n\) ?
+N 0
+= On divise par 2 à chaque pas.
+
+? 1 monotonie | \(u_0=1\) et \(u_{n+1}=2u_n+3\). Combien vaut \(u_2\) ?
+N 13
+= \(u_1=5\), puis \(u_2=13\).
+
+? 2 types | Somme des \(n\) premiers termes d’une suite géométrique de premier terme \(a\), \(q\ne1\) :
++ \(a\,\frac{1-q^n}{1-q}\)
+- \(a\,\frac{1-q}{1-q^n}\) | La fraction est à l’envers.
+- \(n\,\frac{a+q}{2}\) | Cela ressemble à la formule arithmétique.
+- \(a\,q^n\) | C’est un seul terme.
+= \(n\) est le nombre de termes.
+
+? 2 convergence | Vers quoi tend \(u_n=\frac{3n+1}{n+2}\) ?
+N 3
+= \(\frac{3n}{n}=3\).
+
+? 2 convergence | Une suite géométrique de raison 2 et de premier terme 1 :
++ tend vers \(+\infty\)
+- converge vers 2 | Elle double à chaque fois.
+- converge vers 0 | Il faudrait \(-1<q<1\).
+- est constante | Elle double à chaque fois.
+= 1, 2, 4, 8, 16…
+
+? 2 monotonie | \(0\le u_n\le 5\) pour tout \(n\). La suite est :
++ bornée
+- croissante | On ne connaît pas son sens.
+- convergente à coup sûr | Elle peut osciller.
+- constante | Elle peut varier.
+= Elle est minorée par 0 et majorée par 5.
+
+? 2 convergence | \(u_n=(-1)^n\). La suite :
++ n’a pas de limite
+- tend vers 0 | Elle vaut 1 ou −1.
+- tend vers 1 | Elle vaut −1 une fois sur deux.
+- tend vers \(+\infty\) | Elle est bornée.
+= Bornée ne veut pas dire convergente.
+
+? 3 convergence | \(u_{n+1}=\frac{1}{2}u_n+3\) converge. Quelle est sa limite ?
+N 6
+= \(\ell=\frac{1}{2}\ell+3\) donne \(\ell=6\).
+
+? 3 monotonie | \(u_{n+1}=2u_n+1\). On pose \(v_n=u_n+1\). La suite \((v_n)\) est géométrique de raison :
+N 2
+= \(v_{n+1}=2u_n+2=2v_n\).
+
+@chapitre espace | Géométrie dans l’espace | fiches/premiere-s2/geometrie-espace.html | fiches/premiere-s2/geometrie-espace.html#entrainement | 
+@notion positions | Positions relatives | 1. Positions relatives
+@notion coordonnees | Coordonnées et produit scalaire | 2. Coordonnées, vecteurs et produit scalaire
+@notion plans | Plans, sphères et volumes | 3. Droites, plans, sphères et volumes
+
+? 1 positions | Deux droites de l’espace qui ne se coupent pas et ne sont pas parallèles sont :
++ non coplanaires
+- confondues | Elles seraient la même droite.
+- perpendiculaires | Des perpendiculaires se coupent.
+- sécantes | Elles ne se coupent pas.
+= Cela n’existe pas dans le plan.
+
+? 1 coordonnees | \(\vec u(1\,;2\,;3)\) et \(\vec v(4\,;0\,;-1)\). Combien vaut \(\vec u\cdot\vec v\) ?
+N 1
+= \(4+0-3=1\).
+
+? 1 plans | Quel vecteur est normal au plan \(2x-y+3z+5=0\) ?
++ \((2\,;-1\,;3)\)
+- \((2\,;1\,;3)\) | Le coefficient de \(y\) est −1.
+- \((2\,;-1\,;5)\) | 5 est la constante.
+- \((x\,;y\,;z)\) | On prend les coefficients.
+= Dans \(ax+by+cz+d=0\), c’est \((a\,;b\,;c)\).
+
+? 1 positions | Combien de points non alignés faut-il pour définir un plan ?
+N 3
+= C’est pourquoi un tabouret à trois pieds ne boite pas.
+
+? 1 coordonnees | \(A(0\,;0\,;0)\) et \(B(2\,;3\,;6)\). Combien vaut \(AB\) ?
+N 7
+= \(\sqrt{4+9+36}=7\).
+
+? 2 plans | Volume d’une pyramide d’aire de base 12 cm² et de hauteur 5 cm, en cm³ ?
+N 20
+= \(\frac{1}{3}\times12\times5=20\).
+
+? 2 positions | Une droite est orthogonale à un plan si elle est orthogonale à :
++ deux droites sécantes de ce plan
+- une seule droite du plan | Ce n’est pas suffisant.
+- deux droites parallèles du plan | Elles donnent une seule direction.
+- un point du plan | Cela n’a pas de sens.
+= Elle est alors orthogonale à toutes les droites du plan.
+
+? 2 plans | Le point \((1\,;1\,;d)\) est dans le plan \(x+y+z=5\). Combien vaut \(d\) ?
+N 3
+= \(1+1+d=5\).
+
+? 2 plans | \((x-1)^2+(y+2)^2+z^2=9\). Quel est le rayon de cette sphère ?
+N 3
+= \(R^2=9\).
+
+? 2 plans | Quel est le centre de la sphère \((x-1)^2+(y+2)^2+z^2=9\) ?
++ \((1\,;-2\,;0)\)
+- \((-1\,;2\,;0)\) | Les signes sont inversés.
+- \((1\,;2\,;0)\) | \(y+2=y-(-2)\).
+- \((1\,;-2\,;9)\) | 9 est le carré du rayon.
+= On lit \((x-a)^2+(y-b)^2+(z-c)^2\).
+
+? 3 plans | Quelle est la distance de l’origine au plan \(2x+2y+z-9=0\) ?
+N 3
+= \(\frac{|-9|}{\sqrt{4+4+1}}=\frac{9}{3}=3\).
+
+? 3 positions | Une sphère de rayon 5 est coupée par un plan à 3 du centre. Quel est le rayon du cercle obtenu ?
+N 4
+= Pythagore : \(\sqrt{25-9}=4\).
+
+@chapitre statistique | Statistique | fiches/premiere-s2/statistique.html | fiches/premiere-s2/statistique.html#entrainement | 
+@notion series | Séries à une variable | 1. Séries statistiques à une variable
+@notion moyenne | Moyenne, variance, écart type | 2. Moyenne, variance et écart type
+@notion classes | Séries en classes | 3. Séries regroupées en classes
+
+? 1 series | Quelle est la médiane de 3, 5, 8, 12, 20 ?
+N 8
+= La valeur du milieu, une fois la série rangée.
+
+? 1 series | Dans 4, 7, 7, 7, 9, quel est le mode ?
+N 7
+= La valeur la plus fréquente.
+
+? 1 moyenne | Que mesure l’écart type ?
++ La dispersion autour de la moyenne
+- La valeur la plus fréquente | C’est le mode.
+- La valeur du milieu | C’est la médiane.
+- Le nombre de valeurs | C’est l’effectif.
+= Petit écart type : valeurs regroupées.
+
+? 1 classes | Quel est le centre de la classe \([10\,;20[\) ?
+N 15
+= \(\frac{10+20}{2}=15\).
+
+? 1 series | 12 élèves sur 40 sont absents. Quelle est la fréquence, en % ?
+N 30
+= \(\frac{12}{40}\times100=30\).
+
+? 2 moyenne | La variance vaut 16. Combien vaut l’écart type ?
+N 4
+= C’est la racine carrée de la variance.
+
+? 2 moyenne | Notes 10 (coefficient 3) et 14 (coefficient 1). Quelle est la moyenne ?
+N 11
+= \(\frac{30+14}{4}=11\).
+
+? 2 series | Quelle est la médiane de 2, 4, 6, 10 ?
+N 5
+= Effectif pair : la moyenne des deux valeurs du milieu, 4 et 6.
+
+? 2 moyenne | On ajoute 2 points à toutes les notes. L’écart type :
++ ne change pas
+- augmente de 2 | Les écarts entre notes restent les mêmes.
+- double | Il faudrait doubler les notes.
+- devient nul | Les notes restent différentes.
+= La moyenne, elle, augmente de 2.
+
+? 2 classes | Dans un histogramme, l’effectif est proportionnel à :
++ l’aire du rectangle
+- la couleur du rectangle | Elle n’a pas de sens ici.
+- la hauteur, même si les largeurs diffèrent | Il faut tenir compte de la largeur.
+- la position du rectangle | Elle indique la classe.
+= Avec des classes de même largeur, la hauteur suffit.
+
+? 3 moyenne | Quelle est la variance de 1, 3, 5 ?
++ \(\frac{8}{3}\)
+- 3 | C’est la moyenne.
+- 8 | Il faut diviser par l’effectif 3.
+- 2 | C’est l’écart entre deux valeurs voisines.
+= Moyenne 3 ; \(\frac{4+0+4}{3}\).
+
+? 3 series | Un salaire énorme s’ajoute à une liste de petits salaires. Que change-t-il le plus ?
++ La moyenne
+- La médiane | Elle bouge peu.
+- Le mode | Il ne change pas.
+- Rien | La moyenne monte beaucoup.
+= La médiane décrit mieux une série avec une valeur extrême.

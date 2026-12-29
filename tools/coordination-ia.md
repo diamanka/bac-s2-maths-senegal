@@ -3724,3 +3724,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - `premiere-francais.txt` : 10 chapitres, 120 questions, un seul jeu pour les quatre séries.
 - `premiere-l-anglais.txt` : 12 chapitres, 144 questions. `premiere-s-anglais.txt` en reprend 8 et ajoute « Science and technology » : 9 chapitres, 108 questions. Corriger les chapitres repris dans le fichier L.
 - Suite prévue par Claude : maths, sciences physiques et SVT de Première.
+
+### 2026-12-29 — Claude — Simulation : maths de Première
+- `premiere-l-maths.txt` (11 chapitres, 132 questions) ; `premiere-s2-maths.txt` (13, dont dénombrement et dérivée repris de L) ; `premiere-s1-maths.txt` (14 : ceux de S2, plus les primitives). Corriger chaque chapitre dans son fichier d’origine.
+- Suite prévue par Claude : sciences physiques, SVT, économie et philosophie de Première.

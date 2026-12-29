@@ -1,0 +1,830 @@
+# Quiz de la page simulation/ – Première L, maths (dénombrement et dérivée repris en S). Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-l-maths
+@classe Première
+@series L1 L2
+@matiere Maths
+
+@chapitre fonction | Notion de fonction | fiches/premiere-l1-maths/notion-fonction.html | fiches/premiere-l1-maths/notion-fonction.html#entrainement | 
+@notion lire | Lire une courbe | 1. Lire et construire une courbe
+@notion domaine | Le domaine de définition | 2. Déterminer le domaine
+@notion parite | Parité et symétrie | 3. Parité et symétrie
+
+? 1 lire | \(f(x)=2x+3\). Combien vaut \(f(4)\) ?
+N 11
+= \(2\times4+3=11\).
+
+? 1 lire | \(f(2)=5\). Comment appelle-t-on 5 ?
++ L’image de 2
+- L’antécédent de 2 | L’antécédent, c’est 2.
+- Le domaine | Le domaine est l’ensemble des \(x\) permis.
+- La pente | Rien ne parle de pente ici.
+= 5 est l’image de 2, et 2 est un antécédent de 5.
+
+? 1 domaine | Pour quelle valeur de \(x\) la fonction \(f(x)=\frac{1}{x-3}\) n’est-elle pas définie ?
+N 3
+= On ne divise pas par 0 : \(x-3=0\) donne \(x=3\).
+
+? 1 domaine | Sur quel ensemble \(f(x)=\sqrt{x}\) est-elle définie ?
++ \([0\,;+\infty[\)
+- \(\mathbb{R}\) | Un nombre négatif n’a pas de racine carrée réelle.
+- \(]-\infty\,;0]\) | C’est le contraire.
+- \(\mathbb{R}\) sauf 0 | \(\sqrt{0}=0\) existe.
+= Ce qui est sous la racine doit être positif ou nul.
+
+? 1 lire | Où lit-on les images sur un graphique ?
++ Sur l’axe vertical (ordonnées)
+- Sur l’axe horizontal (abscisses) | On y lit les antécédents.
+- Au milieu de la page | Il faut lire un axe.
+- Dans le titre | Il faut lire un axe.
+= On part de \(x\) en bas, on rejoint la courbe, puis on lit à gauche.
+
+? 2 parite | La fonction \(f(x)=x^2\) est :
++ paire
+- impaire | \(f(-x)=x^2=f(x)\), et non \(-f(x)\).
+- ni paire ni impaire | \(f(-x)=f(x)\) pour tout \(x\).
+- non définie en 0 | \(f(0)=0\).
+= Sa courbe est symétrique par rapport à l’axe des ordonnées.
+
+? 2 parite | La courbe d’une fonction impaire est symétrique par rapport :
++ à l’origine du repère
+- à l’axe des ordonnées | C’est le cas des fonctions paires.
+- à l’axe des abscisses | Un \(x\) aurait alors deux images.
+- à rien | Il y a bien une symétrie.
+= Exemple : \(f(x)=x^3\).
+
+? 2 domaine | Quel est le domaine de \(f(x)=\sqrt{x-5}\) ?
++ \([5\,;+\infty[\)
+- \([-5\,;+\infty[\) | On résout \(x-5\ge 0\).
+- \(]-\infty\,;5]\) | Pour \(x=0\), on aurait \(\sqrt{-5}\).
+- \(\mathbb{R}\) sauf 5 | Pour \(x=5\), on a \(\sqrt{0}=0\).
+= \(x-5\ge 0\) donne \(x\ge 5\).
+
+? 2 lire | \(f(x)=x^2\). Quels sont les antécédents de 9 ?
++ 3 et −3
+- 3 seulement | \((-3)^2=9\) aussi.
+- 81 | C’est l’image de 9.
+- 4,5 | On cherche \(x^2=9\).
+= Un nombre peut avoir plusieurs antécédents.
+
+? 2 domaine | Combien de valeurs sont interdites pour \(f(x)=\frac{1}{x^2-4}\) ?
+N 2
+= \(x^2-4=0\) donne \(x=2\) et \(x=-2\).
+
+? 3 parite | \(f(x)=x^2+x\). Que peut-on dire ?
++ Elle n’est ni paire ni impaire
+- Elle est paire | \(f(1)=2\) et \(f(-1)=0\).
+- Elle est impaire | \(f(1)=2\) et \(f(-1)=0\), pas −2.
+- Elle est paire et impaire | Seule la fonction nulle l’est.
+= Un seul contre-exemple suffit.
+
+? 3 parite | Avant de tester \(f(-x)\), que faut-il vérifier ?
++ Que le domaine est symétrique par rapport à 0
+- Que \(f(0)=1\) | Ce n’est pas une condition.
+- Que \(f\) est croissante | Ce n’est pas une condition.
+- Que \(x\) est entier | Ce n’est pas une condition.
+= Si \(x\) est dans le domaine, \(-x\) doit y être aussi.
+
+@chapitre polynomes | Polynômes et signe | fiches/premiere-l1-maths/polynomes.html | fiches/premiere-l1-maths/polynomes.html#entrainement | 
+@notion racines | Racines et factorisation | 1. Racines et factorisation
+@notion division | Trouver le quotient | 2. Identification ou division euclidienne
+@notion signes | Le tableau de signes | 3. Tableau de signes et inéquations
+
+? 1 racines | Quel est le degré de \(P(x)=5x^3-2x+1\) ?
+N 3
+= C’est le plus grand exposant de \(x\).
+
+? 1 racines | Quelle est la formule du discriminant de \(ax^2+bx+c\) ?
++ \(b^2-4ac\)
+- \(b^2+4ac\) | Le signe est moins.
+- \(b-4ac\) | \(b\) est au carré.
+- \(2a-b\) | Ce n’est pas la formule.
+= On le note \(\Delta\).
+
+? 1 racines | Calculez le discriminant de \(x^2-5x+6\).
+N 1
+= \(25-4\times6=1\).
+
+? 1 racines | Si \(\Delta<0\), l’équation du second degré :
++ n’a pas de solution réelle
+- a deux solutions | C’est le cas \(\Delta>0\).
+- a une solution | C’est le cas \(\Delta=0\).
+- a toujours 0 pour solution | Ce n’est pas une règle.
+= Un carré ne peut pas être négatif.
+
+? 1 racines | Que veut dire « 2 est racine de \(P\) » ?
++ \(P(2)=0\)
+- \(P(0)=2\) | On remplace \(x\) par 2.
+- \(P(2)=2\) | Le résultat doit être 0.
+- \(P\) a 2 termes | Ce n’est pas le sens.
+= Alors \(x-2\) est un facteur de \(P(x)\).
+
+? 2 racines | Quelles sont les solutions de \(x^2-5x+6=0\) ?
++ 2 et 3
+- −2 et −3 | Leur somme serait −5, il faut 5.
+- 1 et 6 | Leur somme serait 7.
+- 5 et 6 | Ce sont les coefficients, pas les racines.
+= Somme 5, produit 6.
+
+? 2 signes | Quand \(\Delta>0\) et \(a>0\), le trinôme est négatif :
++ entre les racines
+- à l’extérieur des racines | Il y a le signe de \(a\), donc positif.
+- partout | Il change de signe.
+- nulle part | Il change de signe.
+= « Signe de \(a\) à l’extérieur des racines ».
+
+? 2 signes | Quel est l’ensemble des solutions de \((x-1)(x-4)\le 0\) ?
++ \([1\,;4]\)
+- \(]-\infty\,;1]\cup[4\,;+\infty[\) | Le produit y est positif.
+- \(]1\,;4[\) | Les bornes conviennent : le produit y vaut 0.
+- \(\{1\,;4\}\) | Il y a aussi les nombres entre 1 et 4.
+= Avec \(a>0\), le trinôme est négatif entre ses racines.
+
+? 2 division | \(P(x)=x^3-1\) est divisible par :
++ \(x-1\)
+- \(x+1\) | \(P(-1)=-2\), pas 0.
+- \(x-3\) | \(P(3)=26\), pas 0.
+- \(x\) | \(P(0)=-1\), pas 0.
+= \(P(1)=0\).
+
+? 2 division | On divise un polynôme de degré 3 par \(x-2\). Quel est le degré du quotient ?
+N 2
+= \(3-1=2\).
+
+? 3 division | \(x^3-6x^2+11x-6=(x-1)(x^2+bx+6)\). Combien vaut \(b\) ?
+N -5
+= Coefficient de \(x^2\) : \(b-1=-6\), donc \(b=-5\).
+
+? 3 signes | Pour résoudre \(\frac{x-1}{x+2}\ge 0\), que devient \(x=-2\) ?
++ On l’exclut toujours
+- On le garde, car il annule | Il annule le dénominateur.
+- On le garde si le signe est \(\ge\) | La fraction n’existe pas en −2.
+- On le remplace par 2 | Ce n’est pas permis.
+= Double barre dans le tableau de signes.
+
+@chapitre systemes | Systèmes et optimisation | fiches/premiere-l1-maths/systemes-equations-inequations.html | fiches/premiere-l1-maths/systemes-equations-inequations.html#entrainement | 
+@notion resoudre | Résoudre un système | 1. Résoudre un système de trois ou quatre inconnues
+@notion contraintes | Tracer les contraintes | 2. Tracer les contraintes
+@notion optimiser | Optimiser | 3. Optimiser sur une région fermée
+
+? 1 resoudre | \(x+y=10\) et \(x-y=4\). Combien vaut \(x\) ?
+N 7
+= On additionne : \(2x=14\).
+
+? 1 resoudre | Comment vérifier une solution d’un système ?
++ En la remplaçant dans toutes les équations
+- Dans la première seulement | Elle peut échouer dans une autre.
+- En changeant les nombres | On ne change pas le système.
+- En regardant si elle est entière | Une solution peut être décimale.
+= Chaque équation doit être vraie.
+
+? 1 resoudre | Que cherche la méthode de Gauss ?
++ À éliminer des inconnues pour obtenir un système en escalier
+- À deviner les solutions | C’est une méthode de calcul.
+- À supprimer des équations au hasard | On les combine.
+- À tracer une courbe | C’est une méthode de calcul.
+= On finit par une équation à une seule inconnue, puis on remonte.
+
+? 1 contraintes | Dans le plan, \(x+y\le 5\) représente :
++ un demi-plan
+- un point | Beaucoup de couples conviennent.
+- un cercle | La frontière est une droite.
+- un segment | La région est illimitée.
+= Sa frontière est la droite \(x+y=5\).
+
+? 1 contraintes | Le point \((1\,;2)\) vérifie-t-il \(x+y\le 5\) ?
++ Oui, car \(3\le 5\)
+- Non, car \(3\le 5\) est faux | \(3\) est bien plus petit que 5.
+- Non, car il n’est pas sur la droite | Il suffit d’être du bon côté.
+- On ne peut pas savoir | On remplace \(x\) et \(y\).
+= Tester un point permet de choisir le bon côté.
+
+? 2 resoudre | \(z=2\), \(y+z=5\), \(x+y+z=6\). Combien vaut \(x\) ?
+N 1
+= \(y=3\), puis \(x=6-3-2=1\).
+
+? 2 resoudre | 3 stylos et 2 cahiers coûtent 1 200 F ; 1 stylo et 2 cahiers coûtent 800 F. Quel est le prix d’un stylo, en F ?
+N 200
+= Par soustraction : 2 stylos coûtent 400 F.
+
+? 2 optimiser | Où se trouve le meilleur résultat dans un problème à contraintes linéaires (région fermée) ?
++ Sur un sommet de la région
+- Toujours au centre | Le centre n’est pas l’extrême.
+- Toujours en \((0\,;0)\) | Ce sommet donne souvent un bénéfice nul.
+- En dehors de la région | Les contraintes ne seraient pas respectées.
+= On calcule donc la valeur en chaque sommet.
+
+? 2 optimiser | Bénéfice \(B=300x+200y\). Combien vaut-il en \((2\,;5)\) ?
+N 1600 ou 1 600
+= \(600+1\,000=1\,600\).
+
+? 2 contraintes | « Au plus 40 heures de travail » s’écrit :
++ \(h\le 40\)
+- \(h\ge 40\) | C’est « au moins 40 ».
+- \(h=40\) | On peut travailler moins.
+- \(h>40\) | On dépasserait 40.
+= « Au plus » : inférieur ou égal.
+
+? 3 resoudre | En résolvant, on arrive à \(0=3\). Que faut-il conclure ?
++ Le système n’a pas de solution
+- La solution est 3 | Il n’y a plus d’inconnue.
+- Il y a une infinité de solutions | Ce serait le cas avec \(0=0\).
+- La solution est 0 | L’égalité est fausse.
+= Une égalité impossible : \(S=\emptyset\).
+
+? 3 contraintes | Pourquoi ajoute-t-on \(x\ge 0\) et \(y\ge 0\) dans un problème de production ?
++ On ne fabrique pas une quantité négative
+- Pour faire joli | Elles ont un sens.
+- Parce que 0 est interdit | 0 est permis.
+- Parce que \(x\) est un prix | Ici, c’est une quantité.
+= Les contraintes traduisent la réalité.
+
+@chapitre denombrement | Dénombrement | fiches/premiere-l1-maths/denombrement.html | fiches/premiere-l1-maths/denombrement.html#entrainement | 
+@notion arbres | Arbres et tableaux | 1. Utiliser arbres et tableaux
+@notion ordre | Ordre et répétition | 2. Avec ou sans ordre et répétition
+@notion binome | Pascal et binôme | 3. Triangle de Pascal et binôme
+
+? 1 arbres | 3 chemises et 4 pantalons : combien de tenues différentes ?
+N 12
+= \(3\times4=12\).
+
+? 1 ordre | Combien vaut \(4!\) ?
+N 24
+= \(4\times3\times2\times1=24\).
+
+? 1 ordre | Dans une combinaison, l’ordre :
++ ne compte pas
+- compte toujours | C’est le cas d’un arrangement.
+- compte une fois sur deux | Il ne compte jamais.
+- dépend de la couleur | Ce n’est pas la règle.
+= Choisir Awa et Omar, ou Omar et Awa : même équipe.
+
+? 1 ordre | De combien de façons 3 élèves peuvent-ils se mettre en rang ?
+N 6
+= \(3!=6\).
+
+? 1 arbres | On lance une pièce 3 fois. Combien y a-t-il de résultats possibles ?
+N 8
+= \(2\times2\times2=8\).
+
+? 2 ordre | Un code a 4 chiffres, de 0 à 9, avec répétition possible. Combien de codes y a-t-il ?
+N 10000 ou 10 000
+= \(10^4=10\,000\).
+
+? 2 ordre | On choisit 2 délégués parmi 5 élèves, sans rôle différent. Combien de choix ?
+N 10
+= \(C_5^2=\frac{5\times4}{2}=10\).
+
+? 2 ordre | 8 coureurs. Combien de podiums (1er, 2e, 3e) sont possibles ?
+N 336
+= \(8\times7\times6=336\) : l’ordre compte, sans répétition.
+
+? 2 binome | Combien vaut \((a+b)^2\) ?
++ \(a^2+2ab+b^2\)
+- \(a^2+b^2\) | On oublie le double produit.
+- \(2a+2b\) | C’est un carré, pas un double.
+- \(a^2+ab+b^2\) | Le terme \(ab\) apparaît deux fois.
+= La ligne du triangle de Pascal est 1, 2, 1.
+
+? 2 binome | Dans le triangle de Pascal, la ligne 1, 3, 3, 1 est suivie de :
++ 1, 4, 6, 4, 1
+- 1, 4, 4, 1 | Il manque un nombre.
+- 1, 5, 5, 1 | On additionne deux voisins : \(1+3=4\).
+- 2, 6, 6, 2 | On ne double pas la ligne.
+= \(1+3=4\), \(3+3=6\), \(3+1=4\).
+
+? 3 ordre | 12 élèves, dont 5 filles. On en choisit 2. Combien de choix ont au moins une fille ?
+N 45
+= Tous les choix, moins ceux sans fille : \(66-21=45\).
+
+? 3 arbres | Dans une classe de 40, 25 aiment le football, 18 la lutte et 10 les deux. Combien n’aiment aucun des deux ?
+N 7
+= \(25+18-10=33\), puis \(40-33=7\).
+
+@chapitre limites | Limites et continuité | fiches/premiere-l1-maths/limites-continuite.html | fiches/premiere-l1-maths/limites-continuite.html#entrainement | 
+@notion lire | Lire une limite | 1. Lire des limites
+@notion calculs | Calculs simples | 2. Calculs simples
+@notion infini | Limites à l’infini | 3. Limites à l’infini
+@notion continuite | La continuité | 4. Continuité et prolongement
+
+? 1 calculs | Quelle est la limite de \(x^2+1\) quand \(x\) tend vers 3 ?
+N 10
+= Pour un polynôme, on remplace : \(9+1=10\).
+
+? 1 infini | Vers quoi tend \(\frac{1}{x}\) quand \(x\) tend vers \(+\infty\) ?
+N 0
+= On divise 1 par un nombre de plus en plus grand.
+
+? 1 infini | Quelle est la limite de \(x^2\) quand \(x\) tend vers \(-\infty\) ?
++ \(+\infty\)
+- \(-\infty\) | Un carré est positif.
+- 0 | Le carré devient très grand.
+- 1 | Le carré devient très grand.
+= \((-1000)^2=1\,000\,000\).
+
+? 1 continuite | Une fonction continue sur un intervalle a une courbe que l’on trace :
++ sans lever le crayon
+- toujours en ligne droite | Elle peut être courbe.
+- avec des trous | Un trou est une rupture.
+- en pointillés | Ce n’est pas le sens.
+= C’est l’image simple de la continuité.
+
+? 1 lire | \(\frac{0}{0}\) est :
++ une forme indéterminée
+- égal à 0 | On ne peut pas conclure directement.
+- égal à 1 | On ne peut pas conclure directement.
+- égal à \(+\infty\) | On ne peut pas conclure directement.
+= Il faut transformer l’écriture, souvent en factorisant.
+
+? 2 calculs | Limite de \(\frac{x^2-4}{x-2}\) quand \(x\) tend vers 2 ?
+N 4
+= \(\frac{(x-2)(x+2)}{x-2}=x+2\), qui tend vers 4.
+
+? 2 infini | Limite de \(\frac{6x+1}{2x-5}\) quand \(x\) tend vers \(+\infty\) ?
+N 3
+= On garde les termes de plus haut degré : \(\frac{6x}{2x}=3\).
+
+? 2 infini | Limite de \(-2x^3+5x\) quand \(x\) tend vers \(+\infty\) ?
++ \(-\infty\)
+- \(+\infty\) | Le terme \(-2x^3\) l’emporte.
+- 3 | On n’additionne pas les coefficients.
+- 0 | Le terme \(-2x^3\) devient très grand en valeur absolue.
+= Un polynôme se comporte comme son terme de plus haut degré.
+
+? 2 lire | La droite \(y=3\) est asymptote quand :
++ \(f(x)\) tend vers 3 lorsque \(x\) tend vers l’infini
+- \(f(3)=0\) | C’est un zéro de la fonction.
+- \(f(x)\) tend vers l’infini en 3 | C’est une asymptote verticale.
+- \(f(0)=3\) | C’est un point de la courbe.
+= Asymptote horizontale.
+
+? 2 lire | Vers quoi tend \(\frac{1}{x}\) quand \(x\) tend vers 0 par valeurs positives ?
++ \(+\infty\)
+- \(-\infty\) | C’est par valeurs négatives.
+- 0 | C’est la limite à l’infini.
+- 1 | Essayez \(x=0{,}001\).
+= \(\frac{1}{0{,}001}=1000\).
+
+? 3 continuite | La limite à gauche de 1 vaut 2, la limite à droite vaut 5. Que peut-on dire ?
++ \(f\) n’est pas continue en 1
+- \(f\) est continue en 1 | La courbe fait un saut.
+- La limite en 1 vaut 3,5 | On ne fait pas la moyenne.
+- \(f(1)=7\) | On n’en sait rien.
+= Il faut des limites égales, et égales à \(f(1)\).
+
+? 3 continuite | \(f(x)=\frac{x^2-9}{x-3}\) pour \(x\ne 3\). Quelle valeur donner à \(f(3)\) pour qu’elle soit continue ?
+N 6
+= \(f(x)=x+3\), qui tend vers 6.
+
+@chapitre derivee | Nombre dérivé et tangente | fiches/premiere-l1-maths/derivabilite.html | fiches/premiere-l1-maths/derivabilite.html#entrainement | 
+@notion taux | Du taux à la tangente | 1. Du taux d’accroissement à la tangente
+@notion calculer | Calculer une dérivée | 2. Calculer une dérivée
+@notion tangente | L’équation de la tangente | 3. Trouver l’équation d’une tangente
+
+? 1 calculer | Quelle est la dérivée de \(x^2\) ?
++ \(2x\)
+- \(x\) | On multiplie par l’exposant 2.
+- \(x^3\) | L’exposant diminue de 1.
+- 2 | C’est la dérivée de \(2x\).
+= \((x^n)'=nx^{n-1}\).
+
+? 1 calculer | Quelle est la dérivée d’un nombre constant, comme 7 ?
+N 0
+= Une constante ne varie pas.
+
+? 1 calculer | Quelle est la dérivée de \(5x-3\) ?
+N 5
+= C’est la pente de la droite.
+
+? 1 taux | Que représente \(f'(a)\) ?
++ La pente de la tangente au point d’abscisse \(a\)
+- L’image de \(a\) | C’est \(f(a)\).
+- L’aire sous la courbe | Ce n’est pas la dérivée.
+- La longueur de la courbe | Ce n’est pas la dérivée.
+= Si \(f'(a)=0\), la tangente est horizontale.
+
+? 1 tangente | Quelle est l’équation de la tangente en \(a\) ?
++ \(y=f'(a)(x-a)+f(a)\)
+- \(y=f(a)(x-a)+f'(a)\) | La pente est \(f'(a)\).
+- \(y=f'(a)x+f(a)\) | On oublie le « \(-a\) ».
+- \(y=f'(x)+f(x)\) | Ce n’est pas une droite en général.
+= Elle passe par le point \((a\,;f(a))\).
+
+? 2 calculer | \(f(x)=x^3-4x\). Combien vaut \(f'(2)\) ?
+N 8
+= \(f'(x)=3x^2-4\), et \(12-4=8\).
+
+? 2 calculer | Quelle est la dérivée de \(\frac{1}{x}\) ?
++ \(-\frac{1}{x^2}\)
+- \(\frac{1}{x^2}\) | Il manque le signe moins.
+- 1 | C’est la dérivée de \(x\).
+- \(-\frac{1}{x}\) | Le dénominateur est \(x^2\).
+= La fonction inverse décroît sur chaque intervalle.
+
+? 2 taux | \(f(x)=x^2\). Quel est le taux d’accroissement entre 1 et 3 ?
+N 4
+= \(\frac{9-1}{3-1}=4\).
+
+? 2 tangente | \(f(x)=x^2\). Quelle est la tangente en 1 ?
++ \(y=2x-1\)
+- \(y=2x+1\) | En \(x=1\), on doit trouver 1.
+- \(y=x\) | La pente vaut 2.
+- \(y=2x\) | En \(x=1\), on doit trouver 1.
+= \(y=2(x-1)+1=2x-1\).
+
+? 2 calculer | La dérivée du produit \(uv\) est :
++ \(u'v+uv'\)
+- \(u'v'\) | C’est l’erreur la plus fréquente.
+- \(u'v-uv'\) | C’est le haut de la formule du quotient.
+- \(u'+v'\) | C’est la dérivée d’une somme.
+= Test : \(x\times x\) donne \(x+x=2x\).
+
+? 3 calculer | \(f(x)=\frac{x}{x+1}\). Quelle est sa dérivée ?
++ \(\frac{1}{(x+1)^2}\)
+- 1 | On ne dérive pas haut et bas séparément.
+- \(\frac{2x+1}{(x+1)^2}\) | Le signe de la formule est moins : \(u'v-uv'\).
+- \(-\frac{1}{(x+1)^2}\) | \((x+1)-x=1\), positif.
+= \(\frac{1\times(x+1)-x\times1}{(x+1)^2}\).
+
+? 3 tangente | \(f(x)=x^2-6x\). Pour quelle valeur de \(x\) la tangente est-elle horizontale ?
+N 3
+= \(f'(x)=2x-6=0\) donne \(x=3\).
+
+@chapitre variations | Variations des fonctions polynômes | fiches/premiere-l1-maths/variations-etude-polynomes.html | fiches/premiere-l1-maths/variations-etude-polynomes.html#entrainement | 
+@notion deduire | Déduire les variations | 1. Déduire les variations
+@notion organiser | Organiser l’étude | 2. Organisation d’une étude
+@notion second | Second et quatrième degré | 3. Polynômes du second et du quatrième degré
+
+? 1 deduire | Si \(f'(x)>0\) sur un intervalle, \(f\) est :
++ croissante
+- décroissante | C’est le cas \(f'(x)<0\).
+- constante | C’est le cas \(f'(x)=0\) partout.
+- positive | Le signe de \(f'\) ne donne pas celui de \(f\).
+= Pente positive : la courbe monte.
+
+? 1 deduire | Si \(f'(x)<0\) sur un intervalle, \(f\) est :
++ décroissante
+- croissante | C’est le cas \(f'(x)>0\).
+- négative | Le signe de \(f'\) ne donne pas celui de \(f\).
+- nulle | Ce n’est pas ce que dit la dérivée.
+= Pente négative : la courbe descend.
+
+? 1 organiser | Par quoi commence l’étude d’une fonction ?
++ L’ensemble de définition
+- Le dessin de la courbe | Il vient à la fin.
+- La conclusion | Il faut d’abord étudier.
+- Le tableau de variation | Il faut d’abord la dérivée.
+= Domaine, limites, dérivée, variations, points utiles, courbe.
+
+? 1 second | La courbe de \(f(x)=ax^2+bx+c\) (\(a\ne0\)) s’appelle :
++ une parabole
+- une droite | C’est le cas des fonctions affines.
+- une hyperbole | C’est le cas de \(\frac{1}{x}\).
+- un cercle | Ce n’est pas la courbe d’une fonction.
+= Elle a un sommet et un axe de symétrie.
+
+? 1 second | Si \(a<0\), la parabole est tournée :
++ vers le bas
+- vers le haut | C’est le cas \(a>0\).
+- vers la droite | L’axe est vertical.
+- vers la gauche | L’axe est vertical.
+= Elle a alors un maximum.
+
+? 2 second | \(f(x)=x^2-4x+1\). Quelle est l’abscisse du sommet ?
+N 2
+= \(-\frac{b}{2a}=\frac{4}{2}=2\).
+
+? 2 second | \(f(x)=x^2-4x+1\). Quel est le minimum de \(f\) ?
+N -3
+= \(f(2)=4-8+1=-3\).
+
+? 2 deduire | \(f(x)=x^3-3x\). Pour quelles valeurs de \(x\) a-t-on \(f'(x)=0\) ?
++ −1 et 1
+- 0 et 3 | Ce sont des zéros mal calculés de \(f\).
+- 3 seulement | \(3x^2-3=0\) donne \(x^2=1\).
+- 1 seulement | \(x=-1\) convient aussi.
+= \(f'(x)=3x^2-3=3(x-1)(x+1)\).
+
+? 2 deduire | \(f'\) passe de positif à négatif en 2. En 2, \(f\) a :
++ un maximum local
+- un minimum local | \(f\) monte puis descend.
+- une asymptote | \(f\) est définie en 2.
+- un zéro | On ne sait pas si \(f(2)=0\).
+= Elle monte, puis elle descend.
+
+? 2 organiser | Où la courbe de \(f(x)=x^2-9\) coupe-t-elle l’axe des ordonnées ?
++ En \(y=-9\)
+- En \(y=9\) | On calcule \(f(0)\).
+- En \(y=3\) | 3 est un zéro, sur l’axe des abscisses.
+- Jamais | \(f(0)\) existe.
+= On calcule \(f(0)=-9\).
+
+? 3 deduire | \(f'(a)=0\) suffit-il pour avoir un extremum en \(a\) ?
++ Non, il faut que \(f'\) change de signe
+- Oui, toujours | \(x^3\) a une dérivée nulle en 0 sans extremum.
+- Oui, si \(a>0\) | Le signe de \(a\) ne compte pas.
+- Non, il faut \(f(a)=0\) | Ce n’est pas nécessaire.
+= Exemple : \(f(x)=x^3\) est croissante partout.
+
+? 3 second | \(f(x)=x^4-2x^2\). Combien \(f'\) a-t-elle de racines ?
+N 3
+= \(f'(x)=4x^3-4x=4x(x-1)(x+1)\) : 0, 1 et −1.
+
+@chapitre homographique | Fonctions inverses et homographiques | fiches/premiere-l1-maths/fonctions-homographiques.html | fiches/premiere-l1-maths/fonctions-homographiques.html#entrainement | 
+@notion inverse | La fonction inverse | 1. Inverse et multiple de l’inverse
+@notion transformer | Transformer l’écriture | 2. Transformer une fonction homographique
+@notion branches | Les deux branches | 3. Étudier les deux branches
+
+? 1 inverse | Pour quelle valeur \(\frac{1}{x}\) n’existe-t-elle pas ?
+N 0
+= On ne divise pas par 0.
+
+? 1 inverse | Comment s’appelle la courbe de \(\frac{1}{x}\) ?
++ Une hyperbole
+- Une parabole | C’est la courbe de \(x^2\).
+- Une droite | C’est la courbe d’une fonction affine.
+- Un cercle | Ce n’est pas la courbe d’une fonction.
+= Elle a deux branches.
+
+? 1 inverse | Sur \(]0\,;+\infty[\), la fonction \(\frac{1}{x}\) est :
++ décroissante
+- croissante | \(\frac{1}{2}>\frac{1}{3}\).
+- constante | Elle change de valeur.
+- nulle | Elle n’est jamais nulle.
+= Plus \(x\) grandit, plus \(\frac{1}{x}\) diminue.
+
+? 1 branches | \(f(x)=\frac{2x+1}{x-4}\). Quelle valeur de \(x\) est interdite ?
+N 4
+= \(x-4=0\).
+
+? 1 inverse | \(f(x)=\frac{6}{x}\). Combien vaut \(f(-2)\) ?
+N -3
+= \(\frac{6}{-2}=-3\).
+
+? 2 branches | \(f(x)=\frac{2x+1}{x-4}\). Quelle est l’asymptote horizontale ?
++ \(y=2\)
+- \(y=4\) | \(x=4\) est l’asymptote verticale.
+- \(y=1\) | On prend le quotient des coefficients de \(x\).
+- \(y=0\) | Le numérateur contient aussi \(x\).
+= \(\frac{2x}{x}=2\).
+
+? 2 branches | L’asymptote verticale de \(\frac{3x}{x+5}\) est :
++ \(x=-5\)
+- \(x=5\) | \(x+5=0\) donne −5.
+- \(y=3\) | C’est l’asymptote horizontale.
+- \(x=3\) | Le dénominateur ne s’annule pas en 3.
+= On annule le dénominateur.
+
+? 2 transformer | \(\frac{x+3}{x+1}=1+\frac{k}{x+1}\). Combien vaut \(k\) ?
+N 2
+= \(x+3=(x+1)+2\).
+
+? 2 branches | Où est le centre de symétrie de la courbe de \(\frac{2x+1}{x-4}\) ?
++ Au point \((4\,;2)\)
+- Au point \((2\,;4)\) | L’abscisse vient de l’asymptote verticale.
+- À l’origine | C’est le cas de \(\frac{1}{x}\).
+- Au point \((1\,;4)\) | On croise les deux asymptotes.
+= C’est le point où les asymptotes se coupent.
+
+? 2 transformer | Où la courbe de \(\frac{x-6}{x+2}\) coupe-t-elle l’axe des abscisses ?
++ En \(x=6\)
+- En \(x=-2\) | La fonction n’y est pas définie.
+- En \(x=-3\) | C’est \(f(0)\), sur l’autre axe.
+- Nulle part | Le numérateur s’annule en 6.
+= Une fraction est nulle quand son numérateur est nul.
+
+? 3 branches | La dérivée de \(\frac{ax+b}{cx+d}\) a le signe de :
++ \(ad-bc\)
+- \(ab-cd\) | Refaites \(u'v-uv'\).
+- \(a+b\) | Refaites \(u'v-uv'\).
+- \(cx+d\) | Ce terme est au carré, au dénominateur.
+= \(f'(x)=\frac{ad-bc}{(cx+d)^2}\).
+
+? 3 inverse | Peut-on dire que \(\frac{1}{x}\) est décroissante sur tout son domaine ?
++ Non : \(-1<1\), mais \(f(-1)<f(1)\)
+- Oui, sans réserve | On compare −1 et 1 : elle passe de −1 à 1.
+- Non, elle est croissante | Elle décroît sur chaque intervalle.
+- Oui, car elle est définie en 0 | Elle ne l’est pas.
+= On dit : décroissante sur chacun des deux intervalles.
+
+@chapitre racine | Carré et racine carrée | fiches/premiere-l1-maths/carre-racine-fonctions-reciproques.html | fiches/premiere-l1-maths/carre-racine-fonctions-reciproques.html#entrainement | 
+@notion carre | Le carré | 1. Le carré sur les réels positifs
+@notion racine | La racine carrée | 2. La racine carrée
+@notion symetrie | Des courbes symétriques | 3. Symétrie des représentations
+
+? 1 racine | Combien vaut \(\sqrt{49}\) ?
+N 7
+= \(7^2=49\), et une racine carrée est positive.
+
+? 1 racine | Quel nombre a une racine carrée égale à 5 ?
+N 25
+= \(5^2=25\).
+
+? 1 carre | Sur \([0\,;+\infty[\), la fonction carré est :
++ croissante
+- décroissante | C’est le cas sur \(]-\infty\,;0]\).
+- constante | Elle change de valeur.
+- négative | Un carré n’est jamais négatif.
+= \(2<3\) donne \(4<9\).
+
+? 1 racine | \(\sqrt{-4}\) :
++ n’existe pas dans les réels
+- vaut −2 | \((-2)^2=4\), pas −4.
+- vaut 2 | \(2^2=4\), pas −4.
+- vaut −16 | On ne prend pas le carré.
+= Aucun carré de réel n’est négatif.
+
+? 1 symetrie | Les courbes de deux fonctions réciproques sont symétriques par rapport à :
++ la droite \(y=x\)
+- l’axe des abscisses | On échange \(x\) et \(y\).
+- l’axe des ordonnées | On échange \(x\) et \(y\).
+- l’origine | On échange \(x\) et \(y\).
+= Le point \((2\,;4)\) devient \((4\,;2)\).
+
+? 2 racine | Résolvez \(\sqrt{x}=6\).
+N 36
+= On élève au carré : \(x=36\).
+
+? 2 racine | \(\sqrt{(-3)^2}\) vaut :
+N 3
+= \(\sqrt{9}=3\) : \(\sqrt{x^2}=|x|\).
+
+? 2 carre | Pourquoi se limite-t-on à \([0\,;+\infty[\) pour inverser le carré ?
++ Sinon 4 aurait deux antécédents, 2 et −2
+- Parce que les négatifs n’ont pas de carré | \((-2)^2=4\).
+- Parce que 0 est interdit | \(0^2=0\).
+- Par habitude | Il y a une vraie raison.
+= Une fonction réciproque donne une seule réponse.
+
+? 2 racine | \(\sqrt{9+16}\) vaut :
+N 5
+= \(\sqrt{25}=5\), et non \(3+4=7\).
+
+? 2 racine | \(\sqrt{x}<3\) équivaut à :
++ \(0\le x<9\)
+- \(x<9\) | Il faut aussi \(x\ge 0\).
+- \(x<3\) | On élève au carré.
+- \(x>9\) | La fonction racine est croissante.
+= On n’oublie pas le domaine.
+
+? 3 racine | Pour \(\sqrt{x+2}=x\), on trouve 2 et −1. Que faut-il garder ?
++ 2 seulement
+- Les deux | \(\sqrt{-1+2}=1\), et non −1.
+- −1 seulement | Une racine carrée n’est pas négative.
+- Aucune | \(\sqrt{4}=2\) convient.
+= Après avoir élevé au carré, on vérifie toujours.
+
+? 3 symetrie | \(f(x)=x^2+1\) sur \([0\,;+\infty[\). Quelle est sa réciproque ?
++ \(\sqrt{x-1}\)
+- \(\sqrt{x}-1\) | On enlève 1 avant de prendre la racine.
+- \(\sqrt{x+1}\) | On enlève 1, on ne l’ajoute pas.
+- \(\frac{1}{x^2+1}\) | Réciproque ne veut pas dire inverse.
+= \(y=x^2+1\) donne \(x=\sqrt{y-1}\).
+
+@chapitre suites | Suites arithmétiques et géométriques | fiches/premiere-l1-maths/suites-arithmetiques-geometriques.html | fiches/premiere-l1-maths/suites-arithmetiques-geometriques.html#entrainement | 
+@notion modele | Reconnaître le modèle | 1. Reconnaître le modèle
+@notion terme | Calculer un terme | 2. Calculer un terme de rang donné
+@notion somme | Calculer une somme | 3. Sommer des termes
+
+? 1 modele | 3, 7, 11, 15… est une suite :
++ arithmétique de raison 4
+- géométrique de raison 4 | On ajoute 4, on ne multiplie pas.
+- arithmétique de raison 3 | 3 est le premier terme.
+- constante | Les termes changent.
+= On ajoute toujours le même nombre.
+
+? 1 modele | 5, 10, 20, 40… Quelle est la raison de cette suite géométrique ?
+N 2
+= Chaque terme est le double du précédent.
+
+? 1 terme | Suite arithmétique : \(u_0=2\), \(r=3\). Combien vaut \(u_4\) ?
+N 14
+= \(u_4=2+4\times3=14\).
+
+? 1 terme | Suite géométrique : \(u_0=1\), \(q=3\). Combien vaut \(u_3\) ?
+N 27
+= \(u_3=1\times3^3=27\).
+
+? 1 modele | On ajoute 500 F chaque mois dans une tirelire. Le contenu suit une suite :
++ arithmétique
+- géométrique | Il faudrait multiplier par un nombre fixe.
+- décroissante | L’argent augmente.
+- sans règle | La règle est +500.
+= Ajout constant : arithmétique.
+
+? 2 terme | Quelle est la formule si \(u_1\) est le premier terme d’une suite arithmétique ?
++ \(u_n=u_1+(n-1)r\)
+- \(u_n=u_1+nr\) | De 1 à \(n\), il y a \(n-1\) pas.
+- \(u_n=u_1r^n\) | C’est une forme géométrique.
+- \(u_n=nr\) | On oublie le premier terme.
+= On compte les pas, pas les termes.
+
+? 2 somme | Combien vaut \(1+2+3+\dots+20\) ?
+N 210
+= \(\frac{20\times21}{2}=210\).
+
+? 2 modele | Un prix augmente de 10 % chaque année. Par combien le multiplie-t-on ?
+N 1,1
+= \(1+\frac{10}{100}=1{,}1\) : suite géométrique.
+
+? 2 somme | Combien de termes y a-t-il de \(u_0\) à \(u_{10}\) ?
+N 11
+= \(10-0+1=11\).
+
+? 2 somme | Une suite arithmétique a 10 termes ; le premier vaut 4, le dernier 40. Quelle est leur somme ?
+N 220
+= \(10\times\frac{4+40}{2}=220\).
+
+? 3 somme | Combien vaut \(1+2+4+8+16+32\) ?
+N 63
+= \(\frac{2^6-1}{2-1}=63\).
+
+? 3 terme | Suite arithmétique : \(u_3=10\) et \(u_7=30\). Quelle est la raison ?
+N 5
+= \(\frac{30-10}{7-3}=5\).
+
+@chapitre statistiques | Statistiques à deux variables | fiches/premiere-l1-maths/statistiques-deux-variables.html | fiches/premiere-l1-maths/statistiques-deux-variables.html#entrainement | 
+@notion nuage | Le nuage de points | 1. Représenter un nuage de points
+@notion tendance | Tracer une tendance | 2. Tracer une tendance à main levée
+@notion mayer | La droite de Mayer | 3. Construire la droite de Mayer
+@notion estimer | Interpréter et estimer | 4. Interpréter et estimer
+
+? 1 nuage | Dans un nuage de points, que représente chaque point ?
++ Un couple de valeurs \((x\,;y)\)
+- Une moyenne | C’est le rôle du point moyen.
+- Un pourcentage | Ce n’est pas le sens.
+- Une droite | Un point n’est pas une droite.
+= Exemple : l’âge et la taille d’un enfant.
+
+? 1 nuage | Quelles sont les coordonnées du point moyen ?
++ La moyenne des \(x\) et la moyenne des \(y\)
+- Le plus grand \(x\) et le plus grand \(y\) | Ce sont des maximums.
+- Le premier point | Il n’est pas forcément au milieu.
+- \((0\,;0)\) | C’est l’origine.
+= On le note \(G(\bar x\,;\bar y)\).
+
+? 1 nuage | Quelle est la moyenne de 2, 4, 6 et 8 ?
+N 5
+= \(\frac{20}{4}=5\).
+
+? 1 mayer | Pour la méthode de Mayer, on partage le nuage en :
++ deux groupes
+- dix groupes | Deux points suffisent pour une droite.
+- un seul groupe | Il faut deux points moyens.
+- groupes de couleurs | Ce n’est pas le critère.
+= On calcule un point moyen dans chaque groupe.
+
+? 1 tendance | Les points montent de gauche à droite. Que peut-on dire ?
++ Quand \(x\) augmente, \(y\) a tendance à augmenter
+- Quand \(x\) augmente, \(y\) diminue | Le nuage descendrait.
+- Il n’y a aucun lien | La tendance est visible.
+- \(y\) est constant | Le nuage serait horizontal.
+= Corrélation positive.
+
+? 2 mayer | \(G_1(2\,;5)\) et \(G_2(6\,;13)\). Quelle est la pente de la droite de Mayer ?
+N 2
+= \(\frac{13-5}{6-2}=2\).
+
+? 2 mayer | La droite \(y=2x+b\) passe par \((2\,;5)\). Combien vaut \(b\) ?
+N 1
+= \(5=4+b\).
+
+? 2 estimer | Avec \(y=2x+1\), quelle est l’estimation pour \(x=10\) ?
+N 21
+= \(2\times10+1=21\).
+
+? 2 mayer | La droite de Mayer passe toujours par :
++ le point moyen du nuage (groupes de même taille)
+- tous les points du nuage | Elle passe au milieu, pas partout.
+- l’origine | Ce n’est pas obligatoire.
+- le premier point | Ce n’est pas obligatoire.
+= C’est une bonne façon de vérifier ses calculs.
+
+? 2 mayer | Avant de former les deux groupes, il faut :
++ ranger les points par \(x\) croissant
+- supprimer les petites valeurs | On garde tous les points.
+- choisir au hasard | Le résultat changerait.
+- ranger par couleur | Ce n’est pas un critère.
+= La première moitié, puis la seconde.
+
+? 3 estimer | Les données vont de 2015 à 2025. Une prévision pour 2100 est :
++ peu fiable
+- certaine | La tendance peut changer.
+- obligatoire | Rien ne l’impose.
+- toujours nulle | Le calcul donne un nombre.
+= Plus on s’éloigne des données, plus on risque de se tromper.
+
+? 3 estimer | Les ventes de glaces et les coups de soleil augmentent ensemble. Pourquoi ?
++ Une cause commune : la chaleur et le soleil
+- Les glaces brûlent la peau | Un lien n’est pas une cause.
+- Les coups de soleil fabriquent des glaces | Cela n’a pas de sens.
+- C’est impossible | On peut l’observer.
+= Corrélation ne veut pas dire causalité.
