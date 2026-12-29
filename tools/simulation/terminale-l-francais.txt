@@ -1,0 +1,1545 @@
+# Quiz de la page simulation/ – Terminale S2, français. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id terminale-l-francais
+@classe Terminale
+@series L1 L2
+@matiere Français
+@stats l-francais
+
+@chapitre types-textes | Types de textes, genres et registres | fiches/l2-francais/types-textes.html |  | TY LX
+@notion tableau | Les six types | Tableau récapitulatif
+@notion notions | Les notions clés | Notions clés
+@notion narratif | Le texte narratif | 1. Le texte narratif
+@notion descriptif | Le texte descriptif | 2. Le texte descriptif
+@notion argumentatif | Argumenter et expliquer | 3. Les textes argumentatif et explicatif
+@notion injonctif | Injonctif, dialogue, textes mixtes | 4. Le texte injonctif, le dialogue et les textes mixtes
+
+? 1 tableau | Un texte qui raconte une suite d’événements est un texte :
++ narratif
+- descriptif | Il fait voir un lieu, un être ou un objet.
+- injonctif | Il donne des ordres ou des conseils.
+- explicatif | Il fait comprendre un phénomène.
+= Ses indices : verbes d’action, repères de temps, passé simple.
+
+? 1 tableau | Une recette de cuisine est un texte :
++ injonctif
+- narratif | Une recette ne raconte pas une histoire.
+- argumentatif | Elle ne défend pas une opinion.
+- descriptif | Elle dit surtout ce qu’il faut faire.
+= On y trouve des impératifs ou des infinitifs : « ajoutez », « ajouter ».
+
+? 1 argumentatif | Que cherche un texte argumentatif ?
++ À convaincre ou à persuader
+- À raconter une histoire | C’est le texte narratif.
+- À donner une notice | C’est le texte injonctif.
+- À faire voir un paysage | C’est le texte descriptif.
+= Il défend une thèse avec des arguments et des exemples.
+
+? 1 narratif | Dans un récit au passé, quel temps fait avancer l’action ?
++ Le passé simple
+- L’imparfait | Il sert au décor et aux habitudes.
+- Le futur | Il annonce ce qui viendra.
+- Le conditionnel | Il exprime surtout une hypothèse.
+= « Il ouvrit la porte et entra » : deux actions qui se suivent.
+
+? 1 notions | Lequel de ces mots est un genre littéraire ?
++ Le roman
+- Le lyrique | C’est un registre.
+- L’argumentatif | C’est un type de texte.
+- Le comique | C’est un registre.
+= Roman, théâtre, poésie et essai sont des genres.
+
+? 2 notions | « Hélas, il faut bien partir. » Quel mot exprime le jugement de celui qui parle ?
++ Hélas
+- Partir | C’est l’action elle-même.
+- Bien | Il renforce seulement « il faut ».
+- Il | C’est un pronom impersonnel ici.
+= « Hélas » est un modalisateur : il montre un regret.
+
+? 2 argumentatif | Quelle est la différence entre convaincre et persuader ?
++ Convaincre s’adresse à la raison, persuader aux émotions
+- Convaincre s’adresse aux émotions, persuader à la raison | C’est l’inverse.
+- Il n’y en a aucune | Le cours les distingue.
+- Persuader veut dire obliger | On ne force personne.
+= La plupart des textes utilisent les deux.
+
+? 2 descriptif | « Au fond, une case ; à gauche, un grand manguier. » Quels indices montrent une description ?
++ Les repères de lieu
+- Les verbes d’action au passé simple | Il n’y en a pas dans cette phrase.
+- Les ordres | Il n’y a pas d’impératif.
+- Les tirets de dialogue | Personne ne parle.
+= « Au fond » et « à gauche » organisent le regard.
+
+? 2 injonctif | Comment répondre si un texte mélange récit et description ?
++ Donner le type dominant et le justifier par des indices
+- Refuser de répondre | La consigne attend un choix.
+- Citer tous les types possibles | On n’aurait rien démontré.
+- Choisir au hasard | Il faut une preuve tirée du texte.
+= On choisit le type dont les indices sont les plus nombreux.
+
+? 2 notions | Quel registre exprime des sentiments personnels ?
++ Lyrique
+- Satirique | Il critique en se moquant.
+- Polémique | Il attaque une opinion.
+- Épique | Il célèbre des exploits.
+= Tristesse, amour, nostalgie : on y trouve souvent « je ».
+
+? 3 narratif | Un narrateur qui connaît les pensées de tous les personnages est :
++ omniscient
+- externe | Il ne voit que l’extérieur, comme une caméra.
+- interne | Il ne connaît que les pensées d’un personnage.
+- absent | Il y a toujours une voix qui raconte.
+= Le mot veut dire « qui sait tout ».
+
+? 3 descriptif | Quand dit-on qu’une description est subjective ?
++ Quand elle laisse voir une émotion ou un jugement
+- Quand elle donne seulement des mesures | Elle serait objective.
+- Quand elle est au présent | Le temps ne suffit pas à le dire.
+- Quand elle est très courte | La longueur n’y change rien.
+= « Une rue sinistre » juge ; « une rue de dix mètres » informe.
+
+@chapitre figures | Les figures de style | fiches/l2-francais/figures-style.html |  | FI
+@notion principales | Les principales figures | Principales figures
+@notion notions | Les notions clés | Notions clés
+@notion analogie | L’analogie | 1. Les figures d'analogie
+@notion opposition | Opposition et insistance | 2. Les figures d'opposition et d'insistance
+@notion attenuation | Atténuation et substitution | 3. Les figures d'atténuation et de substitution
+@notion analyser | Analyser une figure | 4. Comment analyser une figure
+
+? 1 analogie | « Il court comme une gazelle. » Quelle est la figure ?
++ Une comparaison
+- Une métaphore | Elle n’a pas d’outil comme « comme ».
+- Une hyperbole | Il s’agit ici d’un rapprochement.
+- Une antithèse | Il n’y a pas d’opposition.
+= Le mot « comme » est l’outil de comparaison.
+
+? 1 analogie | « Cet enfant est un soleil. » Quelle est la figure ?
++ Une métaphore
+- Une comparaison | Il manque un outil comme « comme » ou « tel ».
+- Une anaphore | Aucun mot n’est répété en tête.
+- Un euphémisme | On n’adoucit pas une réalité dure.
+= On rapproche l’enfant et le soleil directement.
+
+? 1 analogie | « Le vent chante dans les filaos. » Quelle est la figure ?
++ Une personnification
+- Une litote | On ne dit pas moins pour suggérer plus.
+- Une périphrase | On ne remplace pas un mot par une expression.
+- Un oxymore | Les mots ne se contredisent pas.
+= Le vent fait une action humaine : chanter.
+
+? 1 opposition | « J’ai mille choses à te dire. » Quelle est la figure ?
++ Une hyperbole
+- Un euphémisme | Il adoucit, il n’exagère pas.
+- Une métonymie | On ne remplace pas une chose par une autre.
+- Une comparaison | Il n’y a pas de rapprochement.
+= On exagère pour insister.
+
+? 1 attenuation | « Son grand-père nous a quittés. » Quelle est la figure ?
++ Un euphémisme
+- Une hyperbole | Elle exagère, ici on adoucit.
+- Une anaphore | Aucun mot n’est répété.
+- Une gradation | Il n’y a pas de suite de termes.
+= On évite le mot « mort » pour ménager celui qui écoute.
+
+? 2 opposition | « Un silence assourdissant. » Quelle est la figure ?
++ Un oxymore
+- Une antithèse | Ses termes s’opposent, mais sans être collés dans un même groupe.
+- Une litote | On ne dit pas moins pour suggérer plus.
+- Une métonymie | On ne remplace pas une chose par une autre.
+= Deux mots contradictoires sont placés côte à côte.
+
+? 2 opposition | « Il murmure, il parle, il crie. » Quelle est la figure ?
++ Une gradation
+- Une anaphore seulement | « Il » se répète, mais les verbes deviennent de plus en plus forts.
+- Un oxymore | Les mots ne se contredisent pas.
+- Un euphémisme | On n’adoucit rien.
+= Les verbes sont rangés du plus faible au plus fort.
+
+? 2 attenuation | « Ce n’est pas bête du tout ! », pour dire que c’est très intelligent. Quelle est la figure ?
++ Une litote
+- Une hyperbole | Elle exagère, ici on dit moins.
+- Une périphrase | On ne remplace pas un nom par une expression.
+- Une métaphore | Il n’y a pas d’image.
+= On dit moins pour faire comprendre plus.
+
+? 2 attenuation | « Tout le quartier dansait », pour parler des habitants. Quelle est la figure ?
++ Une métonymie
+- Une comparaison | Il n’y a pas d’outil de comparaison.
+- Une antithèse | Il n’y a pas d’opposition.
+- Une litote | On ne dit pas moins pour suggérer plus.
+= Le lieu désigne ceux qui y vivent.
+
+? 1 principales | « Le pays de la Teranga » pour parler du Sénégal est :
++ une périphrase
+- une anaphore | Aucun mot n’est répété en tête.
+- une gradation | Il n’y a pas de suite de termes.
+- une antithèse | Il n’y a pas d’opposition.
+= On remplace un mot par une expression plus longue.
+
+? 2 analyser | Le correcteur demande d’étudier une figure. Que faut-il faire ?
++ La nommer, la citer et expliquer son effet
+- La nommer seulement | On n’a pas montré à quoi elle sert.
+- Recopier tout le texte | Une citation courte suffit.
+- Réciter la définition | Elle ne dit rien du texte étudié.
+= Nommer, citer, interpréter : c’est la règle des trois temps.
+
+? 3 notions | « Bravo, quelle ponctualité ! », dit-on à un élève en retard d’une heure. Quel est le procédé ?
++ L’ironie, par antiphrase
+- L’euphémisme | On n’adoucit pas, on critique.
+- La personnification | On parle déjà d’un être humain.
+- La comparaison | Il n’y a pas de rapprochement.
+= On dit le contraire de ce qu’on pense pour critiquer.
+
+@chapitre analyse-logique | L’analyse logique | fiches/l2-francais/analyse-logique.html |  | AL NF TR
+@notion tableau | Les subordonnées | Tableau récapitulatif
+@notion notions | Les notions clés | Notions clés
+@notion reperer | Repérer les propositions | 1. Repérer les propositions
+@notion relations | Les relations | 2. Les relations : juxtaposition, coordination, subordination
+@notion nature | Nature et fonction | 3. Nature et fonction des subordonnées
+@notion presenter | Présenter l’analyse | 4. Présenter l'analyse
+
+? 1 reperer | Comment compter les propositions d’une phrase ?
++ En comptant les verbes conjugués
+- En comptant les virgules | Une proposition n’a pas toujours de virgule.
+- En comptant les noms | Ils n’indiquent pas les propositions.
+- En comptant les mots | Leur nombre ne dit rien.
+= Un verbe conjugué = une proposition.
+
+? 1 reperer | « Je crois que Fatou viendra quand elle aura fini. » Combien y a-t-il de propositions ?
+N 3
+= Trois verbes conjugués : crois, viendra, aura fini.
+
+? 1 relations | « Il pleut, les rues sont vides. » Les deux propositions sont :
++ juxtaposées
+- coordonnées | Il faudrait « et », « donc »…
+- subordonnées | Aucun mot ne rend l’une dépendante de l’autre.
+- relatives | Il n’y a pas de pronom relatif.
+= Une simple virgule les sépare.
+
+? 1 relations | « Il pleut, donc nous restons. » Les deux propositions sont :
++ coordonnées
+- juxtaposées | Il y a le mot « donc » entre les deux.
+- subordonnées | « Donc » est une conjonction de coordination.
+- relatives | Il n’y a pas de pronom relatif.
+= Les conjonctions de coordination : mais, ou, et, donc, or, ni, car.
+
+? 1 tableau | « Le livre que tu lis est passionnant. » Quelle est la nature de « que tu lis » ?
++ Une subordonnée relative
+- Une complétive | Elle complète un verbe, pas un nom.
+- Une proposition principale | La principale est « le livre est passionnant ».
+- Une circonstancielle | Elle ne dit ni le temps ni la cause.
+= « Que » remplace le nom « livre », son antécédent.
+
+? 2 nature | « Je pense que tu as raison. » Quelle est la fonction de « que tu as raison » ?
++ Complément d’objet direct de « pense »
+- Sujet de « pense » | Le sujet est « je ».
+- Complément de l’antécédent | Il n’y a pas de nom avant « que ».
+- Complément circonstanciel de cause | Elle dit ce que je pense, pas pourquoi.
+= Je pense quoi ? Que tu as raison.
+
+? 2 tableau | « Il reste chez lui parce qu’il est malade. » Que marque la subordonnée ?
++ La cause
+- Le but | On aurait « pour que » ou « afin que ».
+- La conséquence | On aurait « si bien que ».
+- L’opposition | On aurait « bien que ».
+= Elle répond à la question « pourquoi ? ».
+
+? 2 tableau | « Bien qu’il soit fatigué, il travaille. » Que marque la subordonnée ?
++ L’opposition
+- La cause | La fatigue n’explique pas qu’il travaille.
+- Le temps | Elle ne répond pas à « quand ? ».
+- La condition | On aurait « si ».
+= Le fait attendu serait qu’il se repose.
+
+? 2 presenter | Quel mode faut-il après « pour que » ?
++ Le subjonctif
+- L’indicatif | On le trouve après « parce que ».
+- L’impératif | Il ne s’emploie pas dans une subordonnée.
+- L’infinitif | On l’emploie après « pour », sans « que ».
+= Je parle fort pour que tu m’entendes, pour qu’il comprenne.
+
+? 2 notions | « La maison où je suis né est à Kolda. » Quel est l’antécédent de « où » ?
++ La maison
+- Kolda | Ce nom vient après.
+- Je | C’est le sujet de la subordonnée.
+- Né | C’est un participe passé.
+= L’antécédent est le nom placé avant, que le pronom relatif remplace.
+
+? 3 nature | « Je me demande s’il viendra. » Quelle est la nature de « s’il viendra » ?
++ Une interrogative indirecte
+- Une circonstancielle de condition | On ne pose pas une condition, on pose une question.
+- Une relative | Il n’y a pas d’antécédent.
+- Une principale | La principale est « je me demande ».
+= La question directe serait : « Viendra-t-il ? »
+
+? 3 tableau | « Il a tellement plu que la route est coupée. » Que marque la subordonnée ?
++ La conséquence
+- La cause | La cause est la pluie, dans la principale.
+- Le but | Personne n’a voulu couper la route.
+- Le temps | Elle ne répond pas à « quand ? ».
+= « Tellement… que » annonce le résultat.
+
+@chapitre paragraphe | Le paragraphe argumentatif | fiches/l2-francais/paragraphe-argumentatif.html |  | PE
+@notion connecteurs | Les connecteurs | Connecteurs utiles
+@notion notions | Les notions clés | Notions clés
+@notion structure | La structure | 1. La structure du paragraphe
+@notion argument | Argument et exemple | 2. Argument, exemple et analyse
+@notion logiques | Bien relier | 3. Les connecteurs logiques
+@notion nuancer | Réfuter et nuancer | 4. Réfuter et nuancer
+
+? 1 structure | Par quoi commence un bon paragraphe argumentatif ?
++ Par l’idée directrice
+- Par un exemple | Il vient après l’argument.
+- Par la conclusion du devoir | Elle vient à la fin du devoir.
+- Par une citation obligatoire | Elle n’est pas obligatoire.
+= Le lecteur doit savoir tout de suite ce que vous défendez.
+
+? 1 structure | Combien d’idées principales met-on dans un paragraphe ?
+N 1
+= Si l’idée change, on va à la ligne et on commence un autre paragraphe.
+
+? 1 notions | Qu’est-ce qu’un argument ?
++ Une raison qui soutient la thèse
+- Un fait précis qui illustre | C’est l’exemple.
+- L’opinion défendue | C’est la thèse.
+- Une phrase de liaison | C’est la transition.
+= Il répond à la question « pourquoi ? ».
+
+? 1 connecteurs | Quel mot annonce une conséquence ?
++ Donc
+- Cependant | Il annonce une opposition.
+- Car | Il annonce une cause.
+- De plus | Il ajoute une idée.
+= On peut dire aussi « ainsi » ou « par conséquent ».
+
+? 1 connecteurs | Quel mot annonce une opposition ?
++ Pourtant
+- En effet | Il explique.
+- Par exemple | Il illustre.
+- Enfin | Il termine une liste.
+= On peut dire aussi « cependant », « toutefois », « en revanche ».
+
+? 2 argument | « Le sport est bon pour la santé : l’OMS conseille de bouger chaque semaine. » Que joue la seconde partie ?
++ Le rôle de l’exemple ou de la preuve
+- Le rôle de la thèse | La thèse est dans la première partie.
+- Le rôle de la conclusion | Rien n’est conclu.
+- Le rôle de la question | Il n’y a pas de question.
+= Un fait vérifiable appuie l’idée.
+
+? 2 nuancer | « Certes, le téléphone est utile, mais il distrait. » Comment s’appelle ce procédé ?
++ Une concession
+- Une réfutation totale | On accepte d’abord une partie de l’idée adverse.
+- Une répétition | Les deux idées sont différentes.
+- Un résumé | On ne résume pas de texte.
+= On reconnaît un point à l’adversaire, puis on le dépasse.
+
+? 2 argument | Quel exemple est le plus solide dans une copie ?
++ Un fait précis, avec un nom ou une date
+- « Tout le monde le sait » | Ce n’est pas une preuve.
+- « Beaucoup de gens pensent cela » | C’est trop vague.
+- « C’est évident » | C’est une affirmation sans preuve.
+= Un personnage de roman ou un événement daté convient très bien.
+
+? 2 logiques | Que faut-il éviter ?
++ Répéter « et puis » à chaque phrase
+- Varier les connecteurs | C’est conseillé.
+- Employer « en effet » pour expliquer | C’est un bon usage.
+- Finir par une phrase de bilan | C’est conseillé.
+= Des connecteurs variés montrent un raisonnement.
+
+? 2 structure | Quel est le bon ordre ?
++ Idée, argument, exemple, analyse
+- Exemple, conclusion, idée, argument | Le lecteur ne saurait pas ce que l’on veut prouver.
+- Analyse, idée, exemple, argument | On ne peut pas analyser avant d’avoir donné l’exemple.
+- Argument, analyse, idée, exemple | L’idée doit ouvrir le paragraphe.
+= Chaque phrase s’appuie sur la précédente.
+
+? 3 argument | Votre exemple est donné. Que faut-il encore écrire ?
++ Ce qu’il prouve par rapport à l’idée
+- Un deuxième sujet | On sortirait du paragraphe.
+- Le même exemple avec d’autres mots | On n’avance pas.
+- Rien, l’exemple parle seul | Le correcteur attend l’explication.
+= Une phrase comme « Cela montre que… » suffit souvent.
+
+? 3 notions | Qu’est-ce que réfuter une thèse ?
++ Montrer qu’elle est fausse ou insuffisante
+- La répéter plus fort | Ce serait la défendre.
+- La résumer sans avis | C’est le travail du résumé.
+- L’illustrer par un exemple | Ce serait encore l’appuyer.
+= On attaque l’argument, jamais la personne.
+
+@chapitre dissertation | La dissertation et la discussion | fiches/l2-francais/dissertation.html |  | DL DR DP DT DS DG DM
+@notion etapes | Les étapes | Étapes de la dissertation
+@notion notions | Les notions clés | Notions clés
+@notion analyser | Analyser le sujet | 1. Analyser le sujet
+@notion problematiser | Problème et plan | 2. Problématiser et construire un plan
+@notion developper | Le développement | 3. Rédiger le développement
+@notion introduire | Introduction et conclusion | 4. Introduction et conclusion
+
+? 1 analyser | Que fait-on en premier devant un sujet de dissertation ?
++ On souligne et on définit les mots importants
+- On écrit la conclusion | Elle vient à la fin.
+- On recopie un cours | On risque le hors-sujet.
+- On compte les lignes | Ce n’est pas la première étape.
+= Un mot mal compris peut mener au hors-sujet.
+
+? 1 notions | Qu’est-ce que la problématique ?
++ La question centrale à laquelle le devoir répond
+- Le titre du devoir | Une dissertation n’a pas de titre.
+- La liste des exemples | Elle se fait au brouillon.
+- La dernière phrase | C’est l’ouverture.
+= Elle montre la difficulté cachée dans le sujet.
+
+? 1 notions | Que fait-on dans l’antithèse ?
++ On examine les limites ou l’avis contraire
+- On répète la thèse | Le devoir n’avancerait pas.
+- On raconte un roman | Ce serait un résumé d’œuvre.
+- On présente le sujet | C’est le rôle de l’introduction.
+= Le plan dialectique oppose, puis dépasse.
+
+? 1 introduire | Que contient l’introduction ?
++ L’accroche, le sujet, la problématique et l’annonce du plan
+- Tous les arguments | Ils sont dans le développement.
+- La réponse définitive | Elle est dans la conclusion.
+- Seulement une citation | Il manque le sujet et le plan.
+= Quatre éléments, dans cet ordre.
+
+? 1 introduire | Que doit faire la conclusion ?
++ Répondre à la problématique
+- Ajouter un nouvel argument | Il fallait le mettre dans le développement.
+- Poser le sujet | C’est le rôle de l’introduction.
+- S’excuser auprès du correcteur | Ce n’est jamais utile.
+= Elle fait le bilan, puis peut ouvrir vers une autre question.
+
+? 2 problematiser | Sujet : « Le roman doit-il montrer la réalité ? » Quelle problématique convient ?
++ Le roman est-il un miroir du monde ou une création libre de l’écrivain ?
+- Qui a écrit le premier roman ? | C’est une question d’histoire littéraire.
+- Aimez-vous lire ? | On sort du sujet.
+- Combien de pages a un roman ? | Cela ne fait pas réfléchir.
+= Elle met en tension les deux réponses possibles.
+
+? 2 developper | À quoi sert une transition ?
++ À passer d’une partie à l’autre en montrant le lien
+- À remplir la page | Elle a un rôle logique.
+- À citer un auteur | Ce n’est pas son but.
+- À donner le plan détaillé | C’est l’annonce du plan.
+= Elle rappelle ce qui est acquis et annonce la suite.
+
+? 2 etapes | La consigne dit « Discutez cette affirmation ». Que faut-il faire ?
++ Examiner le pour et le contre avant de prendre position
+- Écrire un dialogue | « Discuter » veut dire ici examiner.
+- Dire seulement qu’on est d’accord | On oublierait la moitié du travail.
+- Résumer le texte | C’est un autre exercice.
+= C’est la consigne la plus courante après un résumé.
+
+? 2 developper | Quel exemple appuie l’idée « la littérature peut dénoncer une injustice » ?
++ « Les Bouts de bois de Dieu », qui raconte la grève des cheminots
+- Un match de football | Ce n’est pas une œuvre littéraire.
+- Un dictionnaire | Il ne dénonce rien.
+- Une recette | Elle ne dénonce rien.
+= Sembène Ousmane y montre la lutte des ouvriers du Dakar-Niger.
+
+? 2 problematiser | Qu’est-ce qu’un plan équilibré ?
++ Des parties de longueur voisine, avec des idées différentes
+- Une partie très longue et deux de deux lignes | Le devoir penche.
+- Des parties qui redisent la même idée | Il n’y a pas de progression.
+- Un seul grand paragraphe | Il n’y a pas de plan visible.
+= Deux ou trois arguments par partie suffisent.
+
+? 3 notions | Dans un plan dialectique, à quoi sert la troisième partie ?
++ À dépasser l’opposition en proposant une réponse plus fine
+- À dire que tout le monde a raison | Ce n’est pas une réponse.
+- À recopier la première partie | On n’avance pas.
+- À parler d’un autre sujet | C’est du hors-sujet.
+= Elle change souvent le point de vue : à quelle condition, pour qui, dans quel cas ?
+
+? 3 analyser | Dans « La poésie n’est-elle qu’un jeu de mots ? », quel petit mot est essentiel ?
++ « ne… que », qui veut dire « seulement »
+- « La » | Cet article n’oriente pas la réflexion.
+- « un » | Il a peu d’importance ici.
+- « de » | C’est une simple préposition.
+= Le sujet demande si la poésie est plus que cela.
+
+@chapitre resume | Le résumé de texte | fiches/l2-francais/resume.html |  | RL RN LA PS TH SO SE EV NU SA LS
+@notion retenir | L’essentiel | À retenir
+@notion reperes | Repères pratiques | Repères pratiques
+@notion comprendre | Comprendre le texte | 1. Comprendre le texte
+@notion selectionner | Garder l’essentiel | 2. Sélectionner l'essentiel
+@notion reformuler | Reformuler | 3. Reformuler et rédiger
+@notion verifier | Vérifier | 4. Vérifier la longueur et la clarté
+
+? 1 retenir | Dans un résumé, donne-t-on son avis ?
++ Non, jamais
+- Oui, à la fin | L’avis se donne dans la discussion.
+- Oui, dans chaque phrase | On trahirait le texte.
+- Oui, si le texte est mauvais | On ne juge pas.
+= Le résumé dit ce que dit le texte, rien de plus.
+
+? 1 selectionner | Que supprime-t-on en premier ?
++ Les exemples et les détails
+- La thèse | C’est l’idée la plus importante.
+- Les arguments principaux | Le texte n’aurait plus de sens.
+- La conclusion de l’auteur | Elle fait partie de l’essentiel.
+= On garde les idées, on enlève les illustrations.
+
+? 1 reformuler | Peut-on recopier des phrases du texte ?
++ Non, il faut utiliser ses propres mots
+- Oui, entre guillemets | Le résumé ne contient pas de citations.
+- Oui, les plus belles | C’est du recopiage.
+- Oui, la première et la dernière | C’est du recopiage.
+= Les mots-clés qu’on ne peut pas remplacer sont permis.
+
+? 1 retenir | Dans quel ordre donne-t-on les idées ?
++ Dans l’ordre du texte
+- Du plus facile au plus difficile | On changerait le raisonnement.
+- Par ordre alphabétique | Cela n’a pas de sens.
+- En commençant par la fin | On changerait le raisonnement.
+= On garde la progression logique de l’auteur.
+
+? 1 verifier | Qu’écrit-on à la fin du résumé ?
++ Le nombre de mots
+- Son nom | La copie doit rester anonyme.
+- La note souhaitée | Ce n’est pas demandé.
+- Une citation | Le résumé n’en contient pas.
+= La consigne le demande presque toujours.
+
+? 2 verifier | Résumé demandé : 100 mots, avec une marge de 10 % en plus ou en moins. Quel est le maximum ?
+N 110
+= 10 % de 100 font 10 : on peut aller de 90 à 110 mots.
+
+? 2 verifier | Un texte de 800 mots est à résumer au quart. Combien de mots faut-il environ ?
+N 200
+= 800 ÷ 4 = 200.
+
+? 2 reformuler | L’auteur écrit « Je pense que l’école doit changer ». Quelle phrase convient au résumé ?
++ L’école doit évoluer.
+- L’auteur dit que l’école doit changer. | On garde le point de vue du texte, sans « l’auteur dit que ».
+- Je ne suis pas d’accord, l’école va bien. | C’est un avis personnel.
+- L’école est vieille et grise. | On change le sens.
+= On parle à la place de l’auteur, avec d’autres mots.
+
+? 2 reformuler | « Ils ont décidé de partir, ce qui a surpris tout le monde. » Quelle version est la plus courte et fidèle ?
++ Leur décision de partir a surpris.
+- Ils ont décidé de partir et tout le monde a été très surpris. | Elle est presque aussi longue.
+- Ils sont restés. | Le sens est faux.
+- Leur départ a réjoui. | Surprendre n’est pas réjouir.
+= On a changé le verbe « décider » en nom : c’est une nominalisation.
+
+? 2 selectionner | « Pommes, mangues et bananes » peut se résumer par :
++ des fruits
+- des pommes | On perd les autres.
+- des légumes | Ce mot est faux ici.
+- rien du tout | L’idée peut être nécessaire.
+= On remplace une liste par un mot général.
+
+? 3 comprendre | Pourquoi repérer « mais », « donc » et « car » dans le texte ?
++ Ils montrent les liens entre les idées
+- Ils donnent le nombre de mots | Ils n’ont pas ce rôle.
+- Ils indiquent les exemples | C’est plutôt « par exemple ».
+- Ils sont à supprimer | Il faut au contraire garder la logique.
+= Un bon résumé conserve l’opposition, la cause et la conséquence.
+
+? 3 reperes | Après le résumé, on demande souvent une discussion. Quelle est la différence ?
++ Le résumé est fidèle à l’auteur, la discussion donne votre réflexion
+- Il n’y en a pas | Ce sont deux exercices différents.
+- Le résumé est plus long | Il est en général plus court.
+- La discussion reprend le texte mot à mot | Elle demande des arguments personnels.
+= Ne mélangez pas les deux : deux exercices, deux règles.
+
+@chapitre commentaire-compose | Le commentaire composé | fiches/l2-francais/commentaire-compose.html |  | KP KR KT PO RO
+@notion notions | Les notions clés | Notions clés
+@notion lire | Lire et préparer | 1. Lire et préparer
+@notion axes | Construire les axes | 2. Construire les axes
+@notion rediger | Rédiger | 3. Rédiger l'introduction et les paragraphes
+@notion conclure | Conclure | 4. Conclure
+
+? 1 axes | Comment un commentaire composé est-il organisé ?
++ Par axes, c’est-à-dire par grandes idées
+- Ligne par ligne | C’est le commentaire suivi.
+- Par ordre alphabétique | Cela n’a pas de sens.
+- Par numéro de vers | C’est le commentaire suivi.
+= Chaque axe regroupe des observations prises dans tout le texte.
+
+? 1 notions | Qu’est-ce qu’un champ lexical ?
++ Un ensemble de mots sur un même thème
+- Une liste de rimes | Elles concernent les sons.
+- Une suite de verbes au futur | Le temps ne fait pas le champ lexical.
+- Le titre du texte | Un titre n’est pas un ensemble de mots.
+= Mer, vague, pirogue et filet : le champ lexical de la pêche.
+
+? 1 rediger | Que doit contenir chaque paragraphe ?
++ Une idée, une citation, un procédé et son effet
+- Une citation toute seule | Il faut l’expliquer.
+- Le résumé du texte | C’est de la paraphrase.
+- La vie de l’auteur | Elle n’explique pas le passage.
+= Dire, prouver, nommer, interpréter.
+
+? 1 notions | Qu’est-ce que la paraphrase ?
++ Redire le texte avec d’autres mots, sans l’analyser
+- Citer une expression du texte | C’est au contraire nécessaire.
+- Donner le nom d’une figure | C’est une partie de l’analyse.
+- Annoncer le plan | C’est le rôle de l’introduction.
+= C’est l’erreur la plus fréquente en commentaire.
+
+? 1 lire | Que faut-il faire avant d’écrire ?
++ Lire le texte plusieurs fois et l’annoter
+- Écrire la conclusion | On ne sait pas encore ce qu’on a trouvé.
+- Chercher le nombre de mots | Ce n’est pas utile ici.
+- Apprendre le texte par cœur | On l’a sous les yeux.
+= On souligne les champs lexicaux, les figures et les changements de ton.
+
+? 2 axes | Pour un poème sur la pluie attendue puis fêtée, quel plan par axes convient ?
++ I. Une nature vivante. II. La joie d’un peuple
+- I. Vers 1 à 5. II. Vers 6 à 10 | C’est l’ordre du texte, pas des idées.
+- I. Les noms. II. Les verbes | On sépare la forme et le sens.
+- I. Résumé. II. Mon avis | Ce n’est pas un commentaire.
+= Chaque titre donne une idée sur le sens.
+
+? 2 rediger | Quelle phrase analyse vraiment ?
++ La répétition de « jamais » souligne le désespoir du personnage.
+- Le personnage dit « jamais ». | On constate sans interpréter.
+- Il y a une répétition. | On nomme sans dire l’effet.
+- L’auteur a bien écrit ce texte. | C’est un jugement vague.
+= On trouve le procédé, la citation et l’effet.
+
+? 2 rediger | Que met-on dans l’introduction d’un commentaire ?
++ L’auteur, l’œuvre, le thème, la problématique et le plan
+- La liste complète des figures | Elles viennent dans le développement.
+- Son opinion sur l’auteur | On étudie un texte, on ne note pas l’auteur.
+- La conclusion | Elle vient à la fin.
+= On présente le texte avant de l’étudier.
+
+? 2 lire | Des vers courts et beaucoup de points d’exclamation donnent souvent une impression :
++ de vivacité ou d’émotion forte
+- de lenteur et de calme | C’est plutôt l’effet de phrases longues.
+- d’explication scientifique | Ce ton est neutre.
+- d’ennui | Rien ne va dans ce sens.
+= La ponctuation et le rythme sont aussi des procédés.
+
+? 2 conclure | Que fait la conclusion d’un commentaire ?
++ Elle rappelle les axes et répond à la problématique
+- Elle ajoute un nouvel axe | Il fallait le mettre dans le développement.
+- Elle recopie l’introduction | Elle doit montrer ce qu’on a trouvé.
+- Elle raconte la suite de l’histoire | On reste sur le passage.
+= On peut ouvrir vers un autre texte ou un mouvement littéraire.
+
+? 3 axes | Pourquoi ne pas séparer « le fond » et « la forme » en deux parties ?
++ Parce que la forme sert à créer le sens
+- Parce que la forme ne compte pas | Elle est essentielle.
+- Parce que c’est trop long | Ce n’est pas la raison.
+- Parce que le texte n’a pas de forme | Tout texte en a une.
+= Dans chaque paragraphe, on relie un procédé à une idée.
+
+? 3 rediger | Quelle citation est la mieux insérée ?
++ Le poète évoque une nuit « sans étoile », image du désespoir.
+- « sans étoile » est dans le texte. | On n’explique rien.
+- Il fait nuit. | Le texte n’est pas cité.
+- Le poète dit : (tout le poème recopié). | C’est trop long.
+= La citation courte se glisse dans une phrase qui l’interprète.
+
+@chapitre commentaire-suivi | Le commentaire suivi | fiches/l2-francais/commentaire-suivi.html |  | VI
+@notion decouper | Découper en mouvements | 1. Découper en mouvements
+@notion etudier | Étudier un mouvement | 2. Étudier chaque mouvement
+@notion paraphrase | Éviter la paraphrase | 3. Éviter la paraphrase
+@notion conclure | Conclure | 4. Conclure
+
+? 1 decouper | Quel ordre suit un commentaire suivi ?
++ L’ordre du texte
+- L’ordre des idées, par axes | C’est le commentaire composé.
+- L’ordre alphabétique | Cela n’a pas de sens.
+- L’ordre inverse du texte | On perdrait la progression.
+= On avance du premier au dernier mouvement.
+
+? 1 decouper | Qu’est-ce qu’un mouvement ?
++ Une partie du texte qui forme un tout
+- Un geste de l’auteur | Le mot a ici un autre sens.
+- Une seule phrase, toujours | Un mouvement compte souvent plusieurs phrases.
+- Une figure de style | C’est un procédé.
+= Même idée, même ton ou même scène.
+
+? 1 decouper | Quel mot annonce souvent un nouveau mouvement ?
++ Soudain
+- Le | Cet article n’annonce rien.
+- Très | Il renforce un adjectif.
+- Avec | C’est une préposition.
+= Il marque une rupture dans l’action.
+
+? 1 paraphrase | Quel verbe montre qu’on analyse ?
++ Souligner
+- Raconter | On risque de redire l’histoire.
+- Recopier | On n’explique rien.
+- Aimer | C’est un avis, pas une analyse.
+= On peut aussi écrire : suggérer, opposer, accentuer.
+
+? 1 etudier | Pour chaque mouvement, que faut-il citer ?
++ Quelques mots précis du texte
+- Tout le passage | C’est trop long.
+- Aucun mot | L’idée n’est pas prouvée.
+- Un autre livre | On étudie ce texte-ci.
+= Une citation courte suffit, si on l’explique.
+
+? 2 decouper | Combien de mouvements trouve-t-on le plus souvent dans un passage court ?
++ Deux ou trois
+- Dix | Le devoir serait haché.
+- Zéro | Un texte progresse toujours un peu.
+- Un par ligne | On ne verrait plus l’ensemble.
+= Il faut un vrai changement pour ouvrir un nouveau mouvement.
+
+? 2 decouper | « Le marché riait. Tout à coup, le feu. Le soir, il ne restait que des cendres. » Quels sont les mouvements ?
++ La joie, la catastrophe, la désolation
+- Le matin, le matin, le matin | Le temps avance dans le texte.
+- Le feu, la joie, la pluie | L’ordre et les faits sont faux.
+- Un seul mouvement joyeux | La fin n’est pas joyeuse.
+= Le ton change trois fois.
+
+? 2 etudier | Que doit montrer le passage d’un mouvement à l’autre ?
++ La progression du texte
+- La fin du devoir | Il reste des mouvements à étudier.
+- Le nombre de lignes | Ce n’est pas une analyse.
+- La vie de l’auteur | Ce n’est pas le sujet.
+= On écrit par exemple : « À ce calme succède la peur. »
+
+? 2 conclure | Qu’est-ce qu’une chute ?
++ Une fin marquante ou surprenante
+- Une faute d’orthographe | Le mot a ici un sens littéraire.
+- Un début lent | La chute est à la fin.
+- Un mot oublié | Le mot a ici un sens littéraire.
+= Elle éclaire souvent tout le texte d’une autre lumière.
+
+? 2 paraphrase | Quelle phrase est une paraphrase ?
++ Le poète dit que la nuit tombe et qu’il est triste.
+- L’adjectif « noire » suggère l’angoisse du poète. | On interprète un mot.
+- L’anaphore de « nuit » crée une obsession. | On nomme un procédé et son effet.
+- Le contraste entre nuit et feu oppose peur et espoir. | On analyse une opposition.
+= Elle redit le texte sans rien expliquer.
+
+? 3 etudier | Le texte passe de l’imparfait au passé simple. Que peut-on en dire ?
++ On quitte le décor pour un événement
+- L’auteur s’est trompé | Ce changement a un sens.
+- Le texte devient un poème | Le temps ne change pas le genre.
+- Rien d’intéressant | C’est souvent un signe de rupture.
+= L’imparfait installe, le passé simple fait surgir l’action.
+
+? 3 conclure | Que répond la conclusion d’un commentaire suivi ?
++ Au projet de lecture posé dans l’introduction
+- À une nouvelle question | On ne lance pas un autre devoir.
+- À la consigne d’un autre exercice | On reste dans le sujet.
+- À rien, elle s’arrête | Il faut un bilan.
+= Elle résume le chemin du texte, du début à la fin.
+
+@chapitre versification | Poésie : la versification | fiches/l2-francais/poesie.html |  | VS KP PO
+@notion notions | Les notions clés | Notions clés
+@notion versification | La versification | 1. La versification
+@notion etudier | Étudier un poème | 4. Étudier un poème
+
+? 1 notions | Combien de syllabes un alexandrin compte-t-il ?
+N 12
+= C’est le grand vers du théâtre classique.
+
+? 1 notions | Combien de vers un sonnet compte-t-il ?
+N 14
+= Deux quatrains et deux tercets.
+
+? 1 versification | Comment appelle-t-on une strophe de quatre vers ?
++ Un quatrain
+- Un tercet | Il a trois vers.
+- Un sizain | Il a six vers.
+- Un distique | Il a deux vers.
+= On y entend le mot « quatre ».
+
+? 1 versification | Des rimes ABAB sont :
++ croisées
+- plates | C’est AABB.
+- embrassées | C’est ABBA.
+- absentes | On voit bien A et B revenir.
+= Elles se croisent une fois sur deux.
+
+? 1 versification | Des rimes ABBA sont :
++ embrassées
+- croisées | C’est ABAB.
+- plates | C’est AABB.
+- riches | Ce mot parle du nombre de sons communs.
+= A « embrasse » les deux B.
+
+? 2 versification | Comment appelle-t-on un vers de huit syllabes ?
++ Un octosyllabe
+- Un décasyllabe | Il en a dix.
+- Un alexandrin | Il en a douze.
+- Un heptasyllabe | Il en a sept.
+= « Octo » veut dire huit.
+
+? 2 versification | « Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine). Quel procédé entend-on ?
++ Une allitération en « s »
+- Une assonance en « a » | Le son qui revient est une consonne.
+- Une rime | Une rime est en fin de vers.
+- Un rejet | La phrase tient dans le vers.
+= Le son imite le sifflement des serpents.
+
+? 2 notions | Qu’est-ce qu’un enjambement ?
++ Une phrase qui se continue sur le vers suivant
+- Une rime oubliée | Cela n’a pas de rapport.
+- Un vers trop court | Le nombre de syllabes ne change pas.
+- Un mot inventé | C’est un néologisme.
+= Il crée un effet d’élan ou de souffle.
+
+? 2 versification | Quelle différence y a-t-il entre allitération et assonance ?
++ L’allitération répète des consonnes, l’assonance des voyelles
+- L’allitération répète des voyelles, l’assonance des consonnes | C’est l’inverse.
+- C’est la même chose | Les sons répétés sont différents.
+- L’une est en prose, l’autre en vers | On trouve les deux partout.
+= Toutes deux créent une musique.
+
+? 2 notions | Qu’est-ce qu’un vers libre ?
++ Un vers sans mètre régulier ni rime obligatoire
+- Un vers de douze syllabes | C’est l’alexandrin.
+- Un vers sans mots | Cela n’existe pas.
+- Un vers sur la liberté | Le mot parle de la forme.
+= Senghor et Césaire l’ont beaucoup utilisé.
+
+? 3 versification | Quand le « e » final d’un mot se compte-t-il à l’intérieur d’un vers ?
++ Quand le mot suivant commence par une consonne
+- Quand le mot suivant commence par une voyelle | Il ne se prononce pas alors.
+- Toujours | Il y a une exception devant une voyelle et en fin de vers.
+- Jamais | On le compte devant une consonne.
+= « Une belle nuit » compte cinq syllabes : u-ne-bel-le-nuit.
+
+? 3 etudier | Des vers réguliers se brisent soudain. Que faut-il écrire ?
++ Que cette rupture traduit un trouble ou une émotion
+- Que le poète ne sait pas compter | On cherche l’effet voulu.
+- Que le poème est fini | Il peut continuer.
+- Rien, seul le sens compte | En poésie, la forme fait le sens.
+= On relie toujours le rythme à ce que dit le poème.
+
+@chapitre poetes | Poésie : poètes et mouvements | fiches/l2-francais/poesie.html |  | PS DP PT
+@notion retenir | L’essentiel | À retenir
+@notion reperes | Poètes et œuvres | Repères : poètes et œuvres
+@notion mouvements | Registres et mouvements | 3. Les registres et les mouvements
+
+? 1 reperes | Qui a écrit « Les Fleurs du mal » ?
++ Baudelaire
+- Victor Hugo | Il a écrit « Les Contemplations ».
+- La Fontaine | Il a écrit des fables.
+- Senghor | Il a écrit « Chants d’ombre ».
+= Le recueil paraît en 1857 et fait scandale.
+
+? 1 reperes | Qui a écrit « Chants d’ombre » ?
++ Léopold Sédar Senghor
+- Birago Diop | Il a écrit « Leurres et lueurs ».
+- David Diop | Il a écrit « Coups de pilon ».
+- Aimé Césaire | Il a écrit le « Cahier d’un retour au pays natal ».
+= Paru en 1945, il chante l’Afrique et l’enfance au pays sérère.
+
+? 1 reperes | Qui a écrit le « Cahier d’un retour au pays natal » ?
++ Aimé Césaire
+- Senghor | Il est son ami, mais ce livre n’est pas de lui.
+- Léon-Gontran Damas | Il a écrit « Pigments ».
+- Apollinaire | Il a écrit « Alcools ».
+= Le poète martiniquais y dit la révolte et la fierté noires.
+
+? 1 mouvements | Qui a fondé la Négritude avec Senghor et Césaire ?
++ Léon-Gontran Damas
+- Victor Hugo | Il est mort en 1885.
+- Boileau | Il vit au XVIIe siècle.
+- André Breton | Il est le chef du surréalisme.
+= Ils se rencontrent à Paris dans les années 1930.
+
+? 1 retenir | Quel registre exprime la tristesse et le regret ?
++ Élégiaque
+- Comique | Il fait rire.
+- Épique | Il célèbre des héros.
+- Satirique | Il se moque pour critiquer.
+= Une élégie est un poème de plainte.
+
+? 2 reperes | Dans quel recueil Hugo pleure-t-il sa fille Léopoldine ?
++ Les Contemplations
+- Les Châtiments | Ce recueil attaque Napoléon III.
+- Alcools | C’est un recueil d’Apollinaire.
+- Les Fleurs du mal | C’est un recueil de Baudelaire.
+= Elle s’est noyée en 1843. Le recueil paraît en 1856.
+
+? 2 mouvements | À quel mouvement Victor Hugo appartient-il ?
++ Le romantisme
+- Le classicisme | C’est surtout le XVIIe siècle.
+- Le surréalisme | Il naît en 1924.
+- La Négritude | Elle naît dans les années 1930.
+= Le « moi », la nature et la passion y tiennent une grande place.
+
+? 2 mouvements | Quel mouvement défend l’ordre, la clarté et la raison au XVIIe siècle ?
++ Le classicisme
+- Le romantisme | Il met en avant les sentiments, au XIXe siècle.
+- Le surréalisme | Il rejette le contrôle de la raison.
+- Le symbolisme | Il cherche la suggestion, à la fin du XIXe siècle.
+= Boileau en donne les règles dans « L’Art poétique ».
+
+? 2 reperes | Quel poète sénégalais a écrit le poème « Souffles », sur les morts qui ne sont pas partis ?
++ Birago Diop
+- Senghor | Il a écrit « Femme noire ».
+- Cheik Aliou Ndao | Il est surtout connu ici pour son théâtre.
+- Ousmane Sembène | Il est romancier et cinéaste.
+= Le poème se trouve dans le recueil « Leurres et lueurs ».
+
+? 2 reperes | Quelle particularité le recueil « Alcools » présente-t-il ?
++ Il n’a pas de ponctuation
+- Il n’a pas de titre | Son titre est « Alcools ».
+- Il est écrit en latin | Il est en français.
+- Il ne contient que des fables | Ce sont celles de La Fontaine.
+= Apollinaire l’a supprimée en 1913 : le rythme des vers suffit.
+
+? 3 mouvements | Que veut faire la Négritude ?
++ Affirmer les valeurs et la dignité du monde noir
+- Imiter les poètes classiques | Elle cherche sa propre voix.
+- Rejeter toute poésie | Ses fondateurs sont poètes.
+- Défendre la colonisation | Elle la combat.
+= Le mot apparaît sous la plume de Césaire dans les années 1930.
+
+? 3 reperes | Pourquoi les fables de La Fontaine sont-elles aussi des textes argumentatifs ?
++ Un récit amusant y sert à faire passer une leçon
+- Elles sont en prose | Elles sont en vers.
+- Elles n’ont pas de personnages | Elles en ont, souvent des animaux.
+- Elles donnent des chiffres | Elles racontent une histoire.
+= Le récit plaît, la morale instruit.
+
+@chapitre recit | Le roman : lire et analyser un récit | fiches/l2-francais/roman.html |  | KR RO DG
+@notion notions | Les notions clés | Notions clés
+@notion narrateur | Narrateur et point de vue | 1. Le narrateur et le point de vue
+@notion intrigue | L’intrigue | 2. L'intrigue et la structure
+@notion personnages | Personnages et cadre | 3. Les personnages et le cadre
+
+? 1 narrateur | Quelle est la différence entre l’auteur et le narrateur ?
++ L’auteur est une personne réelle, le narrateur est la voix du récit
+- C’est toujours la même personne | Dans un roman, il faut les distinguer.
+- L’auteur est un personnage | Il écrit, il n’est pas forcément dans l’histoire.
+- Le narrateur est l’éditeur | L’éditeur publie le livre.
+= Mariama Bâ est l’auteur, Ramatoulaye est la narratrice.
+
+? 1 narrateur | « Je poussai la porte et je vis mon père. » Le récit est :
++ à la première personne
+- à la troisième personne | On aurait « il » ou « elle ».
+- à la deuxième personne | On aurait « tu » ou « vous ».
+- sans narrateur | Quelqu’un raconte.
+= Le narrateur est aussi un personnage.
+
+? 1 intrigue | Quel élément lance l’histoire ?
++ L’élément déclencheur
+- La situation finale | Elle termine l’histoire.
+- Le dénouement | Il résout le problème.
+- Le titre | Il annonce, mais ne déclenche pas l’action.
+= Il vient rompre l’équilibre du début.
+
+? 1 intrigue | Dans quel ordre vient le schéma narratif ?
++ Situation initiale, élément déclencheur, péripéties, dénouement, situation finale
+- Dénouement, péripéties, situation initiale, élément déclencheur, situation finale | Le dénouement vient presque à la fin.
+- Péripéties, situation finale, élément déclencheur, dénouement, situation initiale | On commence par la situation initiale.
+- Situation finale, dénouement, péripéties, élément déclencheur, situation initiale | C’est l’ordre inverse.
+= C’est aussi le schéma de beaucoup de contes.
+
+? 1 personnages | Que désigne le cadre d’un roman ?
++ Le lieu et l’époque de l’histoire
+- La couverture du livre | Le mot parle ici du récit.
+- Le nombre de chapitres | C’est la composition.
+- Le nom de l’éditeur | Il ne fait pas partie de l’histoire.
+= Il peut aussi montrer une société.
+
+? 2 narrateur | Un récit montre seulement ce que fait et dit le personnage, comme une caméra. Quel est le point de vue ?
++ Externe
+- Interne | On connaîtrait les pensées d’un personnage.
+- Omniscient | On connaîtrait les pensées de tous.
+- Aucun | Il y a toujours un point de vue.
+= Le lecteur doit deviner les sentiments.
+
+? 2 intrigue | « Dix ans plus tard… » Comment appelle-t-on ce saut dans le temps ?
++ Une ellipse
+- Une pause | Le récit s’arrête pour décrire.
+- Une scène | Le récit suit l’action en détail.
+- Un retour en arrière | On irait vers le passé.
+= On passe sous silence dix années.
+
+? 2 intrigue | Comment appelle-t-on un passage qui revient sur des faits passés ?
++ Un retour en arrière
+- Une anticipation | Elle annonce l’avenir.
+- Une ellipse | Elle saute un moment.
+- Une chute | C’est une fin marquante.
+= On dit aussi « flash-back » ou « analepse ».
+
+? 2 notions | Qu’est-ce qu’un roman d’apprentissage ?
++ Le récit de la formation d’un jeune héros
+- Un manuel scolaire | C’est un livre de cours.
+- Un livre pour apprendre à lire | Le mot parle du héros.
+- Un roman sans personnage | Le héros y est central.
+= Il découvre le monde, se trompe et grandit.
+
+? 2 personnages | Qu’est-ce qu’un antihéros ?
++ Un personnage principal sans les qualités du héros habituel
+- L’ennemi du héros | C’est l’adversaire.
+- Un personnage qui n’apparaît pas | Il est au centre du récit.
+- Un héros de guerre | C’est plutôt l’inverse.
+= Il peut être faible, ordinaire ou maladroit.
+
+? 3 personnages | « Elle serrait son vieux sac contre elle et regardait la porte. » Que suggère ce portrait en action ?
++ L’inquiétude du personnage
+- La richesse du personnage | Le sac est vieux.
+- La colère du personnage | Aucun geste violent n’est montré.
+- Le sommeil du personnage | Elle regarde la porte.
+= Un geste révèle un sentiment sans le nommer.
+
+? 3 narrateur | Quel est l’effet d’un point de vue interne ?
++ Le lecteur partage les émotions du personnage, mais aussi ses limites
+- Le lecteur sait tout | C’est le point de vue omniscient.
+- Le lecteur ne sait rien du personnage | C’est plutôt le point de vue externe.
+- L’histoire devient vraie | Un roman reste une fiction.
+= On peut se tromper avec lui.
+
+@chapitre romans | Romans et romanciers à connaître | fiches/l2-francais/roman.html |  | RN LA
+@notion reperes | Romans et romanciers | Repères : romans et romanciers
+@notion africain | Le roman africain | 4. Le roman africain francophone
+@notion notions | Les notions clés | Notions clés
+
+? 1 reperes | Qui a écrit « L’Aventure ambiguë » ?
++ Cheikh Hamidou Kane
+- Ousmane Sembène | Il a écrit « Les Bouts de bois de Dieu ».
+- Ahmadou Kourouma | Il a écrit « Les Soleils des indépendances ».
+- Camara Laye | Il a écrit « L’Enfant noir ».
+= Samba Diallo y est partagé entre l’école coranique et l’école française.
+
+? 1 reperes | Que raconte « Les Bouts de bois de Dieu » ?
++ La grève des cheminots du Dakar-Niger
+- La vie d’un roi | Les héros sont des ouvriers et leurs familles.
+- Un voyage en mer | L’histoire suit le chemin de fer.
+- Une enquête policière | C’est un roman engagé.
+= La grève a eu lieu en 1947-1948.
+
+? 1 reperes | Quel auteur a écrit « Une si longue lettre » ?
++ Mariama Bâ
+- Aminata Sow Fall | Elle a écrit « La Grève des bàttu ».
+- Ken Bugul | Elle a écrit « Le Baobab fou ».
+- Fatou Diome | Elle a écrit « Le Ventre de l’Atlantique ».
+= Ramatoulaye y écrit à son amie Aïssatou.
+
+? 1 africain | Quel thème revient souvent dans le roman africain francophone ?
++ Le choc entre tradition et modernité
+- La conquête de l’espace | Ce n’est pas un thème courant.
+- La vie à la cour de Versailles | C’est un thème français du XVIIe siècle.
+- La chasse à la baleine | Ce n’est pas un thème courant.
+= On y trouve aussi la colonisation et la place des femmes.
+
+? 1 reperes | Que critique « Les Soleils des indépendances » ?
++ Les espoirs déçus après l’indépendance
+- L’arrivée du chemin de fer | C’est un autre roman.
+- La vie des marins | Ce n’est pas le sujet.
+- La Révolution française | Ce n’est pas le sujet.
+= Fama, prince déchu, ne trouve plus sa place.
+
+? 2 reperes | Quel roman de Camus met en scène Meursault, un homme qui semble indifférent à tout ?
++ L’Étranger
+- La Peste | Elle raconte une épidémie à Oran.
+- Le Père Goriot | C’est un roman de Balzac.
+- Manon Lescaut | C’est un roman de Prévost.
+= Paru en 1942, il est lié à l’idée d’absurde.
+
+? 2 reperes | À quel courant Balzac appartient-il, avec « Le Père Goriot » ?
++ Le réalisme
+- Le surréalisme | Il naît en 1924.
+- Le classicisme | C’est surtout le XVIIe siècle.
+- La Négritude | Elle naît dans les années 1930.
+= Il peint avec précision la société parisienne de son temps.
+
+? 2 africain | D’où viennent les proverbes et les contes présents dans ces romans ?
++ De la littérature orale
+- Des journaux | Ce n’est pas leur origine.
+- Des lois | Ce n’est pas leur origine.
+- Du cinéma | Ce n’est pas leur origine.
+= Les griots et les anciens les transmettaient par la parole.
+
+? 2 notions | Qu’est-ce qu’un roman engagé ?
++ Un roman qui défend une cause
+- Un roman écrit à plusieurs | Ce n’est pas le sens du mot.
+- Un roman très long | La longueur ne compte pas.
+- Un roman payé d’avance | Ce n’est pas le sens du mot.
+= Sembène Ousmane en est un bon exemple.
+
+? 2 africain | Que condamne surtout Mariama Bâ dans son roman ?
++ Les souffrances causées aux femmes par la polygamie et les inégalités
+- L’école des filles | Elle la défend au contraire.
+- L’amitié entre femmes | Elle la célèbre.
+- La lecture | Elle ne la condamne pas.
+= L’amitié et l’instruction y sont présentées comme des forces.
+
+? 3 reperes | Dans « L’Aventure ambiguë », que craint-on en envoyant les enfants à l’école étrangère ?
++ Qu’ils oublient ce qu’ils sont
+- Qu’ils tombent malades | Ce n’est pas la question du roman.
+- Qu’ils deviennent rois | Ce n’est pas la question du roman.
+- Qu’ils apprennent à compter | Ce n’est pas cela qui fait peur.
+= La Grande Royale accepte ce risque pour que son peuple survive.
+
+? 3 reperes | « L’Étrange Destin de Wangrin » raconte la vie :
++ d’un interprète rusé à l’époque coloniale
+- d’un pêcheur de Saint-Louis | Ce n’est pas le personnage.
+- d’un roi du Mali ancien | L’histoire se passe à l’époque coloniale.
+- d’un joueur de football | Ce n’est pas le personnage.
+= Amadou Hampâté Bâ y mêle humour, histoire et oralité.
+
+@chapitre theatre | Le théâtre | fiches/l2-francais/theatre.html |  | TH KT DT
+@notion reperes | Pièces et auteurs | Repères : pièces et dramaturges
+@notion notions | Les notions clés | Notions clés
+@notion texte | Texte et représentation | 1. Texte et représentation
+@notion genres | Les genres | 2. Les genres théâtraux
+@notion societe | Théâtre et société | 4. Théâtre et société
+
+? 1 notions | Qu’est-ce qu’une didascalie ?
++ Une indication de jeu ou de décor
+- Une réplique très longue | C’est une tirade.
+- Un malentendu | C’est un quiproquo.
+- Un spectateur | Il regarde la pièce.
+= Elle est souvent écrite en italique ou entre parenthèses.
+
+? 1 notions | Qu’est-ce qu’un monologue ?
++ Un personnage qui parle seul sur scène
+- Deux personnages qui se disputent | C’est un dialogue.
+- Une phrase dite tout bas au public | C’est un aparté.
+- Un changement de décor | Ce n’est pas une parole.
+= Il fait connaître ses pensées au public.
+
+? 1 genres | Quel genre veut corriger les défauts des hommes par le rire ?
++ La comédie
+- La tragédie | Elle montre des héros écrasés par le destin.
+- Le drame romantique | Il mêle le grave et le comique.
+- L’épopée | C’est un long récit d’exploits.
+= Molière en est le grand maître.
+
+? 1 genres | Comment une tragédie se termine-t-elle le plus souvent ?
++ Par un malheur ou une mort
+- Par un mariage heureux | C’est plutôt la comédie.
+- Par une devinette | Ce n’est pas une règle.
+- Par une chanson | Ce n’est pas une règle.
+= Le héros ne peut pas échapper à son destin.
+
+? 1 reperes | Qui a écrit « L’Exil d’Albouri » ?
++ Cheik Aliou Ndao
+- Aimé Césaire | Il a écrit « La Tragédie du roi Christophe ».
+- Molière | Il vit au XVIIe siècle.
+- Birago Diop | Il est connu pour ses contes et ses poèmes.
+= La pièce met en scène Albouri Ndiaye, bourba du Djolof, face à la conquête.
+
+? 2 notions | À quoi sert la scène d’exposition ?
++ À présenter les personnages et la situation
+- À résoudre le conflit | C’est le dénouement.
+- À vendre des tableaux | Le mot a ici un autre sens.
+- À saluer le public | Ce n’est pas son rôle.
+= Elle ouvre la pièce.
+
+? 2 notions | Quelles sont les trois unités du théâtre classique ?
++ Le temps, le lieu et l’action
+- Le rire, les larmes et la peur | Ce sont des émotions.
+- L’acte, la scène et la réplique | Ce sont les parties du texte.
+- Le roi, la reine et le valet | Ce sont des personnages.
+= Une seule action, en un jour, dans un seul lieu.
+
+? 2 texte | Qu’est-ce que la double énonciation ?
++ Un personnage parle à un autre, et l’auteur parle au public
+- Deux personnages parlent en même temps | Ce n’est pas le sens.
+- Une pièce est jouée deux fois | Ce n’est pas le sens.
+- Un acteur joue deux rôles | Ce n’est pas le sens.
+= Le public sait parfois plus que les personnages.
+
+? 2 reperes | Quel auteur a écrit la tragédie « Phèdre » ?
++ Racine
+- Corneille | Il a écrit « Horace » et « Le Cid ».
+- Molière | Il écrit surtout des comédies.
+- Hugo | Il a écrit « Hernani ».
+= Phèdre aime Hippolyte, le fils de son mari.
+
+? 2 genres | Que montre « En attendant Godot » de Beckett ?
++ Un monde où l’on attend sans trouver de sens
+- Une victoire militaire | Il ne se passe presque rien.
+- Un mariage arrangé | Ce n’est pas le sujet.
+- Une révolte d’esclaves | Ce n’est pas le sujet.
+= C’est une pièce du théâtre de l’absurde.
+
+? 3 societe | Qu’est-ce que la catharsis ?
++ La purification des passions par le spectacle
+- Un costume de scène | Ce n’est pas un objet.
+- Une dispute entre acteurs | Ce n’est pas le sens.
+- La fin d’un acte | Ce n’est pas le sens.
+= En éprouvant peur et pitié, le spectateur se libère : l’idée vient d’Aristote.
+
+? 3 genres | Pourquoi « Hernani » de Hugo a-t-il provoqué une bataille en 1830 ?
++ Il ne respectait pas les règles du théâtre classique
+- Il était écrit en anglais | Il est en français.
+- Il n’avait pas d’acteurs | Il a été joué.
+- Il copiait Racine | Il rompait avec ce modèle.
+= Classiques et romantiques se sont affrontés dans la salle.
+
+@chapitre surrealisme | Le surréalisme | fiches/l2-francais/surrealisme.html |  | 
+@notion reperes | Dates et auteurs | Repères chronologiques et auteurs
+@notion notions | Les notions clés | Notions clés
+@notion naissance | La naissance | 1. Naissance du mouvement
+@notion principes | Les principes | 2. Principes et procédés
+@notion engagement | L’engagement | 3. Surréalisme et engagement
+@notion negritude | Surréalisme et Négritude | 4. Surréalisme et Négritude
+
+? 1 reperes | Qui est le chef du surréalisme ?
++ André Breton
+- Victor Hugo | Il est romantique.
+- Boileau | Il est classique.
+- Balzac | Il est réaliste.
+= Il publie le « Manifeste du surréalisme » en 1924.
+
+? 1 naissance | Après quelle guerre le surréalisme naît-il ?
++ La Première Guerre mondiale
+- La Seconde Guerre mondiale | Il existe déjà avant elle.
+- La guerre d’Algérie | Elle est plus tardive.
+- La guerre de Cent Ans | Elle est bien plus ancienne.
+= Ces jeunes écrivains rejettent un monde qui a permis le massacre.
+
+? 1 notions | Qu’est-ce que l’écriture automatique ?
++ Écrire sans contrôle de la raison
+- Écrire avec une machine | Le mot parle de l’esprit.
+- Recopier un texte | On invente au contraire.
+- Écrire en alexandrins | On refuse les règles.
+= On laisse venir les mots comme dans un rêve.
+
+? 1 principes | Que veulent libérer les surréalistes ?
++ L’imagination et l’inconscient
+- Le commerce | Ce n’est pas leur but.
+- La grammaire latine | Ce n’est pas leur but.
+- Le théâtre classique | Ils rejettent ses règles.
+= Ils refusent que la raison commande tout.
+
+? 1 reperes | Quel poète a écrit « Liberté » en 1942 ?
++ Paul Éluard
+- Baudelaire | Il est mort en 1867.
+- Racine | Il vit au XVIIe siècle.
+- Senghor | Il a écrit d’autres poèmes.
+= Le poème circule pendant l’Occupation et devient un symbole.
+
+? 2 naissance | Quel savant a influencé les surréalistes par ses travaux sur le rêve ?
++ Freud
+- Pasteur | Il a travaillé sur les microbes.
+- Newton | Il a travaillé sur la gravitation.
+- Darwin | Il a travaillé sur l’évolution.
+= Il a fondé la psychanalyse.
+
+? 2 naissance | Quel mouvement de révolte a précédé le surréalisme ?
++ Le dadaïsme
+- Le classicisme | Il est du XVIIe siècle.
+- La Pléiade | Elle est du XVIe siècle.
+- Le nouveau roman | Il vient après.
+= Dada naît à Zurich en 1916, autour de Tristan Tzara.
+
+? 2 notions | Quelle expression ressemble à une image surréaliste ?
++ Un escalier de pluie
+- Un escalier en bois | C’est une description ordinaire.
+- Une pluie forte | C’est une expression courante.
+- Un ciel bleu | C’est une expression courante.
+= Elle rapproche deux réalités qui n’ont rien à voir.
+
+? 2 reperes | Lequel de ces peintres est surréaliste ?
++ Salvador Dalí
+- Léonard de Vinci | Il est de la Renaissance.
+- Claude Monet | Il est impressionniste.
+- Eugène Delacroix | Il est romantique.
+= Magritte, Ernst et Miró sont aussi liés au mouvement.
+
+? 2 principes | Qu’est-ce qu’un « cadavre exquis » ?
++ Un jeu où chacun écrit un mot sans voir ceux des autres
+- Un roman policier | C’est un jeu d’écriture.
+- Un poème classique | On n’y suit pas les règles.
+- Un tableau de guerre | C’est un jeu collectif.
+= Le hasard crée des phrases étranges et drôles.
+
+? 3 negritude | Quel poète de la Négritude est le plus proche du surréalisme ?
++ Aimé Césaire
+- Birago Diop | Il s’inspire surtout des contes et de la tradition orale.
+- Boileau | Il vit au XVIIe siècle.
+- La Fontaine | Il vit au XVIIe siècle.
+= Il y trouve une arme pour dire la révolte.
+
+? 3 engagement | Que font Éluard et Aragon pendant la Seconde Guerre mondiale ?
++ Ils écrivent des poèmes pour la Résistance
+- Ils cessent d’écrire | Ils publient en secret.
+- Ils défendent l’occupant | C’est l’inverse.
+- Ils partent sur la Lune | Ce n’est pas sérieux.
+= Le rêve n’empêche pas l’engagement.
+
+@chapitre synthese | La synthèse de documents | fiches/l2-francais/synthese-documents.html |  | 
+@notion notions | Les notions clés | Notions clés
+@notion lire | Lire les documents | 1. Lire et analyser les documents
+@notion plan | Construire le plan | 2. Construire le plan
+@notion rediger | Rédiger | 3. Rédiger la synthèse
+@notion conclure | Conclure | 4. Conclure
+
+? 1 notions | Qu’est-ce qu’un corpus ?
++ L’ensemble des documents à étudier
+- Le corps humain | Le mot a ici un autre sens.
+- La conclusion | C’est une partie du devoir.
+- Un seul article | Il en faut plusieurs.
+= Il peut réunir un article, un graphique, une image…
+
+? 1 plan | Comment organise-t-on une synthèse ?
++ Par thèmes, en mêlant les documents
+- Un paragraphe par document | On n’a pas croisé les informations.
+- Par date de parution seulement | On perd les idées communes.
+- Par longueur de document | Cela n’a pas de sens.
+= Chaque partie réunit plusieurs documents.
+
+? 1 conclure | Donne-t-on son opinion dans une synthèse ?
++ Non, on reste objectif
+- Oui, dès l’introduction | On doit rester neutre.
+- Oui, après chaque document | On doit rester neutre.
+- Oui, pour finir | Même la conclusion reste neutre.
+= Sauf si la consigne le demande clairement.
+
+? 1 rediger | Comment indiquer d’où vient une information ?
++ En écrivant par exemple (doc. 2)
+- En recopiant toute la page | Il faut reformuler.
+- En disant « on m’a dit » | Ce n’est pas une source.
+- En ne disant rien | Le lecteur doit pouvoir vérifier.
+= On renvoie au numéro du document.
+
+? 1 lire | Que note-t-on pour chaque document ?
++ Sa nature, sa date et son idée principale
+- Sa couleur | Elle n’aide pas, sauf pour une image.
+- Son prix | Il n’est pas utile.
+- Le nombre de virgules | Il n’est pas utile.
+= Un tableau avec une colonne par document aide beaucoup.
+
+? 2 notions | Le doc. 1 dit que le téléphone aide à apprendre, le doc. 2 qu’il distrait. C’est :
++ une divergence
+- une convergence | Les documents ne sont pas d’accord.
+- une répétition | Ils disent deux choses différentes.
+- une source | C’est l’origine d’un document.
+= Une synthèse montre les accords et les désaccords.
+
+? 2 rediger | Quelle phrase croise deux documents ?
++ L’article (doc. 1) et le graphique (doc. 3) montrent tous deux une hausse.
+- Le document 1 parle d’eau. Le document 2 parle d’eau. | On les met côte à côte sans lien.
+- Le document 1 est très intéressant. | C’est un avis.
+- Je préfère le document 2. | C’est un avis.
+= « Tous deux », « en revanche », « de même » servent à croiser.
+
+? 2 plan | Quel titre de partie est le plus clair ?
++ Les causes du manque d’eau
+- Première partie | On ne sait pas de quoi elle parle.
+- Document 1 | On retombe dans l’ordre des documents.
+- Divers | On ne sait pas de quoi elle parle.
+= Un bon titre donne déjà une idée.
+
+? 2 lire | Un graphique est dans le corpus. Que faut-il faire ?
++ En tirer l’idée principale avec un ou deux chiffres
+- L’ignorer | Tous les documents comptent.
+- Recopier tous les chiffres | On garde l’essentiel.
+- Le redessiner | Il faut l’expliquer.
+= On dit la tendance : hausse, baisse, écart.
+
+? 2 rediger | Que contient l’introduction d’une synthèse ?
++ Le thème, les documents, la problématique et le plan
+- Une anecdote personnelle | On reste objectif.
+- Seulement les noms des auteurs | Il manque le thème et la question.
+- La réponse complète | Elle vient ensuite.
+= On présente les documents en quelques mots.
+
+? 3 notions | Quelle est la différence entre un résumé et une synthèse ?
++ Le résumé réduit un texte, la synthèse confronte plusieurs documents
+- La synthèse est toujours plus courte | Ce n’est pas la différence.
+- Le résumé donne un avis | Il n’en donne pas.
+- Il n’y en a pas | Ce sont deux exercices.
+= Dans les deux cas, on reste fidèle et neutre.
+
+? 3 plan | Un document n’entre dans aucune partie. Que faire ?
++ Revoir son plan pour lui trouver une place
+- L’oublier | Chaque document doit être utilisé.
+- Lui faire une partie à lui seul | On ne croise plus.
+- Dire qu’il est mauvais | On ne juge pas.
+= Souvent, il apporte une nuance ou un exemple.
+
+@chapitre compte-rendu | Le compte rendu et le rapport | fiches/l2-francais/compte-rendu-rapport.html |  | 
+@notion structure | La structure | Structure d'un rapport
+@notion notions | Les notions clés | Notions clés
+@notion compte | Le compte rendu | 1. Le compte rendu
+@notion rapport | Le rapport | 2. Le rapport
+@notion style | Style et présentation | 3. Le style et la présentation
+@notion faits | Faits et opinions | 4. Distinguer faits et opinions
+
+? 1 compte | À quoi sert un compte rendu ?
++ À rapporter fidèlement un événement
+- À donner son avis | Il doit rester neutre.
+- À inventer une histoire | Les faits doivent être vrais.
+- À vendre un produit | C’est une publicité.
+= Réunion, visite, conférence ou match.
+
+? 1 rapport | Que contient un rapport, mais pas un simple compte rendu ?
++ Des recommandations
+- Une date | Les deux en ont une.
+- Des faits | Les deux en contiennent.
+- Un titre | Les deux en ont un.
+= Le rapport analyse, puis propose.
+
+? 1 faits | Laquelle de ces phrases est un fait ?
++ La réunion a duré deux heures.
+- La réunion était ennuyeuse. | C’est un jugement.
+- La salle était trop laide. | C’est un jugement.
+- Le directeur a bien parlé. | C’est un jugement.
+= Un fait peut se vérifier.
+
+? 1 compte | Dans quel ordre raconte-t-on la réunion ?
++ L’ordre chronologique
+- Du plus drôle au moins drôle | Ce n’est pas un récit amusant.
+- Par ordre alphabétique | Cela n’a pas de sens.
+- Au hasard | Le lecteur serait perdu.
+= Du début à la fin, avec « d’abord », « ensuite », « enfin ».
+
+? 1 notions | Comment appelle-t-on le compte rendu officiel d’une réunion ?
++ Un procès-verbal
+- Un roman | C’est une fiction.
+- Un éditorial | C’est un article d’opinion.
+- Un poème | Ce n’est pas un écrit administratif.
+= On l’abrège souvent « PV ».
+
+? 2 style | Quelle phrase convient à un compte rendu ?
++ Douze élèves ont participé à la visite.
+- On s’est trop éclatés pendant la visite ! | Le langage est familier.
+- À mon avis, la visite était nulle. | C’est une opinion.
+- Quelle visite, mes amis ! | Le ton est trop personnel.
+= Phrase simple, ton neutre, information précise.
+
+? 2 structure | Quel élément doit figurer au début d’un rapport ?
++ L’objet, la date, l’auteur et le destinataire
+- Les solutions | Elles viennent à la fin.
+- La signature | Elle vient à la fin.
+- Les remerciements à la famille | Ce n’est pas leur place.
+= Le lecteur sait tout de suite de quoi il s’agit.
+
+? 2 notions | Qu’est-ce qu’un constat ?
++ Une observation précise de la situation
+- Un conseil | C’est une recommandation.
+- Une formule de politesse | Elle est dans une lettre.
+- Une supposition | Un constat s’appuie sur ce qu’on a vu.
+= Exemple : « Trois robinets sur cinq ne fonctionnent pas. »
+
+? 2 rapport | Quelle recommandation est la plus utile ?
++ Réparer les trois robinets avant la rentrée
+- Améliorer les choses | C’est trop vague.
+- Faire un effort | C’est trop vague.
+- Trouver une solution un jour | Il n’y a ni action ni délai.
+= Une bonne recommandation est précise et réalisable.
+
+? 2 compte | Quelles questions aident à ne rien oublier ?
++ Qui ? Quoi ? Où ? Quand ? Comment ? Pourquoi ?
+- Combien ça coûte ? Qui a gagné ? | Elles ne couvrent pas tout.
+- Est-ce beau ? Est-ce triste ? | Elles demandent un avis.
+- Vrai ou faux ? | Elle ne suffit pas.
+= Les journalistes utilisent les mêmes.
+
+? 3 rapport | Dans quel ordre écrit-on un rapport ?
++ Objet, constats, analyse des causes, recommandations
+- Recommandations, causes, constats, objet | On propose avant d’avoir montré le problème.
+- Causes, objet, recommandations, constats | Le lecteur ne suit pas.
+- Constats, recommandations, objet, causes | L’objet doit ouvrir le rapport.
+= On observe, on comprend, puis on propose.
+
+? 3 faits | Comment rapporter l’avis d’un participant en restant neutre ?
++ M. Diallo a jugé le projet trop coûteux.
+- Le projet est trop coûteux. | On prend l’avis à son compte.
+- M. Diallo a eu raison de critiquer. | On donne son avis.
+- M. Diallo n’a rien compris. | On juge la personne.
+= Dire qui pense quoi est un fait.
+
+@chapitre lettre | La lettre et le courriel | fiches/l2-francais/correspondance.html |  | 
+@notion structure | La structure | Structure d'une lettre
+@notion notions | Les notions clés | Notions clés
+@notion formelles | Les lettres formelles | 1. Les lettres formelles
+@notion personnelles | Les lettres personnelles | 2. Les lettres personnelles et amicales
+@notion corps | Le corps de la lettre | 3. Rédiger le corps de la lettre
+@notion courriel | Le courriel | 4. Le courriel et les formules
+
+? 1 notions | Qui est le destinataire d’une lettre ?
++ Celui qui la reçoit
+- Celui qui l’écrit | C’est l’expéditeur.
+- Le facteur | Il la transporte.
+- Celui dont on parle | Ce n’est pas forcément lui.
+= On choisit son ton en pensant à lui.
+
+? 1 structure | À quoi sert l’objet d’une lettre ?
++ À dire en quelques mots le motif
+- À décorer la page | Il informe le lecteur.
+- À remercier | C’est le rôle de la fin.
+- À donner son adresse | Elle est dans l’en-tête.
+= Exemple : « Objet : demande de bourse ».
+
+? 1 formelles | Quelle formule d’appel convient pour un proviseur ?
++ Monsieur le Proviseur,
+- Salut ! | C’est familier.
+- Mon cher ami, | On ne s’adresse pas à un proche.
+- Hé, Monsieur ! | C’est impoli.
+= On reprend la même formule dans la politesse finale.
+
+? 1 personnelles | Quelle lettre accepte un ton libre et des sentiments ?
++ Une lettre à un ami
+- Une candidature | Elle demande un ton soutenu.
+- Une réclamation | Elle reste polie et précise.
+- Une demande de bourse | Elle est administrative.
+= Elle reste quand même claire et bien écrite.
+
+? 1 structure | Que met-on à la toute fin d’une lettre ?
++ La signature
+- L’objet | Il est avant la formule d’appel.
+- La date | Elle est en haut.
+- La formule d’appel | Elle ouvre la lettre.
+= Le jour de l’examen, ne signez jamais de votre vrai nom : la copie est anonyme.
+
+? 2 formelles | Quelle formule finale convient à une lettre administrative ?
++ Veuillez agréer, Madame, l’expression de mes salutations distinguées.
+- Gros bisous. | C’est pour les proches.
+- À plus ! | C’est familier.
+- Amitiés. | C’est pour un ami.
+= Elle est longue, mais toujours à peu près la même : apprenez-la.
+
+? 2 corps | Par quoi commence le corps d’une lettre de demande ?
++ Par le motif : « Je vous écris pour… »
+- Par la signature | Elle vient à la fin.
+- Par une plaisanterie | Le ton ne convient pas.
+- Par les remerciements seuls | Ils viennent plutôt à la fin.
+= Le lecteur sait tout de suite ce que l’on demande.
+
+? 2 corps | Quelle phrase termine bien une demande ?
++ Dans l’attente de votre réponse, je vous remercie de votre attention.
+- Répondez vite ! | C’est un ordre.
+- Voilà, c’est tout. | C’est familier.
+- Je ne sais plus quoi dire. | Ce n’est pas sérieux.
+= Elle est polie et rappelle qu’on attend une réponse.
+
+? 2 courriel | Que ne faut-il pas oublier dans un courriel professionnel ?
++ Un objet clair
+- Des émojis | Ils sont trop familiers.
+- Des mots tout en majuscules | On a l’impression de crier.
+- Des abréviations de SMS | Elles sont trop familières.
+= Sans objet, il risque de ne pas être lu.
+
+? 2 notions | « Je sollicite un rendez-vous » appartient au registre :
++ soutenu
+- familier | On dirait « Je veux te voir ».
+- vulgaire | Le mot est poli.
+- comique | Il n’y a rien de drôle.
+= « Demander » serait courant, « solliciter » est soutenu.
+
+? 3 formelles | Comment réclamer poliment mais fermement ?
++ Rappeler les faits, puis demander une solution précise
+- Insulter le vendeur | On perd toute chance d’être aidé.
+- Se plaindre sans dire pourquoi | Le lecteur ne peut rien faire.
+- S’excuser d’écrire | Ce n’est pas nécessaire.
+= Date d’achat, problème constaté, demande : remplacement ou remboursement.
+
+? 3 corps | Quel est le bon plan d’une lettre de motivation ?
++ Pourquoi j’écris, ce que je sais faire, ce que je propose
+- Ma vie depuis l’enfance, puis mon adresse | C’est trop long et hors sujet.
+- Le salaire voulu, puis au revoir | On ne parle pas de ses qualités.
+- Les défauts de l’entreprise | On ne donne pas envie.
+= On finit par une demande d’entretien.
