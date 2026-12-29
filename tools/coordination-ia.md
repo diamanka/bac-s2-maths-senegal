@@ -3643,3 +3643,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Générateur complet 641 fiches + 26 compléments : deux seuls HTML cibles modifiés, index inchangés, badges 13 dans deux catalogues ciblés, cache v1097. Aucun changement de PDF, des autres niveaux ou de la Simulation. Vérifier la mise en ligne .com et parcours 320/390 avant comptabilisation.
 
 - Contrôle .com 13 h 36 : 13 activités et dernier corrigé vérifiés S1/S2, aucun débordement à 320/390 px. Le graphique était trop étroit à cause des marges horizontales natives de la figure (155/225 px). Ajustement ciblé de cette marge pour utiliser toute la largeur utile, sans modifier données ou exercices ; cache v1099, retester avant annonce.
+
+### 2026-12-29 — Claude — Simulation : éducation civique du BFEM
+- `tools/simulation/bfem-education-civique.txt` : 10 chapitres, 120 questions. Suite en cours par Claude : anglais, puis français du BFEM.
