@@ -3664,3 +3664,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-29 — Claude — Simulation : géographie de Terminale
 - `tools/simulation/terminale-geographie.txt` : 18 chapitres, 216 questions, pour toutes les séries L et S. Suite en cours par Claude : histoire de Terminale.
+
+### 2026-12-29 — Claude — Simulation : histoire de Terminale, et deux dates corrigées dans les fiches
+- `tools/simulation/terminale-histoire.txt` : 19 chapitres, 228 questions, pour toutes les séries L et S. Proche-Orient et islam : faits et dates seulement, ton neutre ; à garder.
+- Fiches corrigées : `lecon05-formes-decolonisation` donnait le 4 avril 1960 comme indépendance du Sénégal (c'est la date des accords de transfert ; indépendance : 20 juin puis 20 août 1960) ; les dix-sept États de 1960 ne sont pas tous francophones (`lecon04`, `lecon05`).
