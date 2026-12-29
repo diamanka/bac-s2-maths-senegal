@@ -1,0 +1,93 @@
+# Dix chapitres repris de premiere-s-physique.txt : les corriger là-bas.
+# Quiz de la page simulation/ – Première L2, sciences physiques. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-l2-physique
+@classe Première
+@series L2
+@matiere Sciences physiques
+@reprendre premiere-s-physique : travail-puissance energie-cinetique energie-potentielle-mecanique lentilles-minces chimie-organique-generalites alcanes alcenes-alcynes composes-oxygenes couple-oxydant-reducteur classification-quantitative-oxydoreduction
+
+@chapitre chute-libre | Physique · La chute libre | fiches/premiere-l2-physique/chute-libre.html | fiches/premiere-l2-physique/chute-libre.html#entrainement | 
+@notion lire | Lire un enregistrement | 1. Lire un enregistrement
+@notion g | La valeur de g | 2. Établir la valeur de g
+@notion chrono | La chronophotographie | 3. Chronophotographie et analyse de données
+
+? 1 lire | Un corps est en chute libre quand il est soumis :
++ à son poids seulement
+- à son poids et au moteur | Il n’y a pas d’autre force.
+- à aucune force | Son poids le fait tomber.
+- aux frottements seulement | On les néglige.
+= On néglige l’action de l’air.
+
+? 1 g | Quelle est la valeur approchée de \(g\) à la surface de la Terre ?
++ 9,8 m/s²
+- 98 m/s² | C’est dix fois trop.
+- 0,98 m/s² | C’est dix fois trop peu.
+- 340 m/s² | 340 m/s est la vitesse du son.
+= On prend souvent 10 pour simplifier.
+
+? 1 lire | Pendant la chute, la vitesse d’un corps lâché :
++ augmente
+- diminue | Le poids l’accélère.
+- reste constante | Le poids l’accélère.
+- est nulle | Elle n’est nulle qu’au départ.
+= Elle augmente d’environ 10 m/s à chaque seconde.
+
+? 1 g | Avec \(g=10\) m/s², quelle est la vitesse après 2 s de chute, en m/s ?
+N 20
+= \(v=gt\).
+
+? 1 chrono | Une chronophotographie montre :
++ les positions de l’objet à intervalles de temps égaux
+- la couleur de l’objet | Ce n’est pas son but.
+- la masse de l’objet | On ne la voit pas.
+- le son de la chute | C’est une photo.
+= On photographie avec des éclairs réguliers.
+
+? 2 chrono | Sur la photo d’une chute, les positions sont :
++ de plus en plus écartées
+- de plus en plus serrées | L’objet ralentirait.
+- à égale distance | La vitesse serait constante.
+- toutes au même endroit | L’objet serait immobile.
+= Il parcourt plus de distance à chaque intervalle.
+
+? 2 g | Avec \(g=10\) m/s², de quelle hauteur tombe un corps en 3 s, en m ?
+N 45
+= \(h=\frac{1}{2}gt^2=5\times9\).
+
+? 2 lire | Dans le vide, une plume et une bille lâchées ensemble :
++ arrivent en même temps
+- la bille arrive la première | C’est le cas dans l’air, à cause des frottements.
+- la plume arrive la première | Rien ne l’accélère davantage.
+- ne tombent pas | Leur poids agit toujours.
+= La masse n’intervient pas dans la chute libre.
+
+? 2 lire | Le mouvement de chute libre sans vitesse initiale est :
++ rectiligne et uniformément accéléré
+- rectiligne et uniforme | La vitesse augmente.
+- circulaire | La trajectoire est une droite verticale.
+- retardé | La vitesse augmente.
+= L’accélération est \(g\).
+
+? 2 g | Un objet tombe de 20 m (\(g=10\)). Combien de temps met-il, en s ?
+N 2
+= \(t=\sqrt{\frac{2h}{g}}=\sqrt{4}\).
+
+? 3 g | On trace \(h\) en fonction de \(t^2\) et on trouve une droite de pente 4,9. Combien vaut \(g\), en m/s² ?
+N 9,8
+= La pente vaut \(\frac{g}{2}\).
+
+? 3 g | Sur la Lune, \(g\) est environ six fois plus petit. Un objet y tombe :
++ plus lentement
+- plus vite | L’accélération est plus faible.
+- exactement pareil | L’accélération est différente.
+- vers le haut | Il tombe vers la Lune.
+= Pour la même hauteur, la durée est plus longue.

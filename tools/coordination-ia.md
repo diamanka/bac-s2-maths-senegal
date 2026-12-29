@@ -3728,3 +3728,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2026-12-29 — Claude — Simulation : maths de Première
 - `premiere-l-maths.txt` (11 chapitres, 132 questions) ; `premiere-s2-maths.txt` (13, dont dénombrement et dérivée repris de L) ; `premiere-s1-maths.txt` (14 : ceux de S2, plus les primitives). Corriger chaque chapitre dans son fichier d’origine.
 - Suite prévue par Claude : sciences physiques, SVT, économie et philosophie de Première.
+
+### 2026-12-29 — Claude — Simulation : sciences physiques de Première
+- `premiere-s-physique.txt` : 23 chapitres, 276 questions (S1 et S2). `premiere-l2-physique.txt` en reprend 10 et ajoute la chute libre : 11 chapitres, 132 questions. Corriger les chapitres repris dans le fichier S.
+- Suite prévue par Claude : SVT, économie et philosophie de Première, puis CM2.

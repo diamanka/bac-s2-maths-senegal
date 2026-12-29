@@ -1,0 +1,1815 @@
+# Quiz de la page simulation/ – Première S, sciences physiques (dix chapitres repris en L2). Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-s-physique
+@classe Première
+@series S1 S2
+@matiere Sciences physiques
+
+@chapitre travail-puissance | Physique · Travail et puissance | fiches/premiere-s2-physique/travail-puissance.html | fiches/premiere-s2-physique/travail-puissance.html#entrainement | 
+@notion travail | Le travail d’une force | 1. Calcul du travail d’une force constante
+@notion puissance | La puissance | 2. Puissance
+@notion poids | Le travail du poids | 3. Travail du poids et d’un moment constant
+
+? 1 travail | Quelle est l’unité du travail ?
++ Le joule
+- Le newton | C’est l’unité de la force.
+- Le watt | C’est l’unité de la puissance.
+- Le mètre | C’est l’unité de la distance.
+= Symbole J : 1 J = 1 N × 1 m.
+
+? 1 travail | On tire avec 50 N sur 4 m, dans le sens du mouvement. Quel est le travail, en J ?
+N 200
+= \(W=F\times d=50\times4=200\).
+
+? 1 puissance | Quelle est l’unité de la puissance ?
++ Le watt
+- Le joule | C’est l’unité de l’énergie.
+- Le volt | C’est l’unité de la tension.
+- Le kilogramme | C’est l’unité de la masse.
+= 1 W = 1 J par seconde.
+
+? 1 puissance | Un moteur fournit 600 J en 3 s. Quelle est sa puissance, en W ?
+N 200
+= \(P=\frac{W}{t}=\frac{600}{3}\).
+
+? 1 travail | Une force perpendiculaire au déplacement a un travail :
++ nul
+- maximal | C’est le cas d’une force dans le sens du mouvement.
+- négatif | C’est le cas d’un frottement.
+- infini | Ce n’est pas possible ici.
+= \(\cos 90°=0\).
+
+? 2 poids | Une masse de 2 kg tombe de 5 m. Quel est le travail du poids, en J (\(g=10\) N/kg) ?
+N 100
+= \(W=mgh=2\times10\times5\).
+
+? 2 poids | Quand un objet monte, le travail de son poids est :
++ négatif
+- positif | C’est le cas de la descente.
+- nul | C’est le cas d’un trajet horizontal.
+- égal à sa masse | Ce ne sont pas les mêmes grandeurs.
+= Le poids s’oppose à la montée : il est résistant.
+
+? 2 poids | Le travail du poids dépend :
++ de la différence de hauteur seulement (pour une masse donnée)
+- de la longueur du chemin | Un chemin plus long, même hauteur : même travail.
+- de la vitesse | Elle n’entre pas dans \(mgh\).
+- de la couleur | Elle ne compte pas.
+= Escalier ou ascenseur : même travail du poids.
+
+? 2 travail | Une force de 100 N fait un angle de 60° avec le déplacement de 10 m. Quel est son travail, en J ?
+N 500
+= \(100\times10\times\cos60°=500\).
+
+? 2 travail | Le travail des frottements est en général :
++ résistant (négatif)
+- moteur (positif) | Ils freinent le mouvement.
+- nul | Ils s’opposent au mouvement.
+- égal au poids | Ce ne sont pas les mêmes forces.
+= Ils sont opposés au déplacement.
+
+? 3 puissance | Une voiture roule à 20 m/s avec une force motrice de 500 N. Quelle est la puissance, en W ?
+N 10000 ou 10 000
+= \(P=F\times v=500\times20\).
+
+? 3 puissance | Deux élèves de même masse montent le même escalier. Awa va plus vite. Que peut-on dire ?
++ Même travail, mais Awa a une plus grande puissance
+- Awa fournit plus de travail | La hauteur et la masse sont les mêmes.
+- Leur puissance est la même | Le temps n’est pas le même.
+- Awa a une plus petite puissance | Moins de temps : plus de puissance.
+= La puissance, c’est le travail divisé par le temps.
+
+@chapitre energie-cinetique | Physique · Énergie cinétique | fiches/premiere-s2-physique/energie-cinetique.html | fiches/premiere-s2-physique/energie-cinetique.html#entrainement | 
+@notion def | Définition et unités | 1. Définition et unités
+@notion theoreme | Le théorème | 2. Théorème de l’énergie cinétique
+@notion rotation | Un solide en rotation | 3. Énergie d’un solide en rotation
+
+? 1 def | L’énergie cinétique est l’énergie due :
++ au mouvement
+- à la hauteur | C’est l’énergie potentielle.
+- à la couleur | Elle ne compte pas.
+- à la chaleur | C’est une autre forme d’énergie.
+= Un objet immobile n’en a pas.
+
+? 1 def | Quelle est la formule pour un solide en translation ?
++ \(\frac{1}{2}mv^2\)
+- \(mv\) | Il manque le carré et \(\frac{1}{2}\).
+- \(mgh\) | C’est l’énergie potentielle de pesanteur.
+- \(\frac{1}{2}mv\) | La vitesse est au carré.
+= \(m\) en kg, \(v\) en m/s.
+
+? 1 def | Une bille de 2 kg roule à 3 m/s. Quelle est son énergie cinétique de translation, en J ?
+N 9
+= \(\frac{1}{2}\times2\times9=9\).
+
+? 1 def | 36 km/h, c’est combien en m/s ?
+N 10
+= On divise par 3,6.
+
+? 1 def | Un objet est immobile. Combien vaut son énergie cinétique, en J ?
+N 0
+= \(v=0\).
+
+? 2 def | On double la vitesse d’une voiture. Son énergie cinétique est multipliée par :
+N 4
+= Elle dépend de \(v^2\), et \(2^2=4\).
+
+? 2 theoreme | La variation d’énergie cinétique est égale à :
++ la somme des travaux de toutes les forces
+- la somme des forces | On parle de travaux.
+- la masse fois la hauteur | Ce n’est pas le théorème.
+- la vitesse finale | Ce n’est pas une énergie.
+= \(E_{c2}-E_{c1}=\sum W\).
+
+? 2 theoreme | Une voiture a 80 000 J et freine jusqu’à l’arrêt sur 40 m. Quelle est la force de freinage, en N ?
+N 2000 ou 2 000
+= \(F=\frac{80\,000}{40}\).
+
+? 2 rotation | Pour un solide en rotation, l’énergie cinétique vaut :
++ \(\frac{1}{2}J\omega^2\)
+- \(\frac{1}{2}m\omega^2\) | On remplace la masse par le moment d’inertie.
+- \(J\omega\) | Il manque \(\frac{1}{2}\) et le carré.
+- \(mgh\) | C’est l’énergie potentielle.
+= \(J\) : moment d’inertie ; \(\omega\) : vitesse angulaire en rad/s.
+
+? 2 theoreme | La somme des travaux est nulle. La vitesse de l’objet en translation :
++ a la même valeur au début et à la fin
+- augmente | Il faudrait un travail total positif.
+- diminue | Il faudrait un travail total négatif.
+- est forcément nulle | Il peut avancer à vitesse constante.
+= L’énergie cinétique n’a pas varié.
+
+? 3 theoreme | Un objet tombe sans vitesse initiale de 5 m (\(g=10\)). Quelle est sa vitesse à l’arrivée, en m/s, sans frottement ?
+N 10
+= \(\frac{1}{2}mv^2=mgh\), donc \(v=\sqrt{2gh}=\sqrt{100}\).
+
+? 3 theoreme | Pourquoi rouler deux fois plus vite est-il bien plus dangereux ?
++ L’énergie à dissiper, donc la distance de freinage, est 4 fois plus grande
+- La voiture devient plus lourde | La masse ne change pas.
+- Les freins disparaissent | Ils ont plus d’énergie à absorber.
+- Le poids double | Le poids ne change pas.
+= C’est le \(v^2\) de la formule.
+
+@chapitre energie-potentielle-mecanique | Physique · Énergie potentielle et mécanique | fiches/premiere-s2-physique/energie-potentielle-mecanique.html | fiches/premiere-s2-physique/energie-potentielle-mecanique.html#entrainement | 
+@notion pesanteur | L’énergie de pesanteur | 1. Énergie potentielle de pesanteur
+@notion conservation | La conservation | 2. Conservation de l’énergie mécanique
+@notion ressort | Ressort et torsion | 3. Énergie élastique et de torsion
+
+? 1 pesanteur | Quelle est la formule de l’énergie potentielle de pesanteur (référence au sol) ?
++ \(mgh\)
+- \(\frac{1}{2}mv^2\) | C’est l’énergie cinétique.
+- \(\frac{1}{2}kx^2\) | C’est l’énergie d’un ressort.
+- \(mg\) | C’est le poids.
+= Elle dépend de la hauteur.
+
+? 1 pesanteur | Une masse de 3 kg est à 2 m du sol (\(g=10\)). Quelle est son énergie potentielle, en J ?
+N 60
+= \(3\times10\times2\).
+
+? 1 conservation | L’énergie mécanique est la somme :
++ de l’énergie cinétique et de l’énergie potentielle
+- de la masse et du poids | Ce ne sont pas des énergies.
+- de la force et de la distance | On les multiplie pour un travail.
+- de la chaleur et du son | Ce n’est pas la définition.
+= \(E_m=E_c+E_p\).
+
+? 1 conservation | Sans frottement, l’énergie mécanique d’un objet qui tombe :
++ reste constante
+- augmente | L’une des énergies monte, l’autre descend.
+- diminue | C’est le cas avec frottements.
+- devient nulle | Elle se conserve.
+= L’énergie potentielle se transforme en énergie cinétique.
+
+? 1 ressort | Un ressort comprimé possède de l’énergie :
++ potentielle élastique
+- nucléaire | Elle vient du noyau des atomes.
+- lumineuse | Il ne brille pas.
+- chimique | Elle est dans les piles ou les aliments.
+= Elle est rendue quand on le relâche.
+
+? 2 conservation | Un objet a 100 J d’énergie mécanique et 30 J d’énergie potentielle. Quelle est son énergie cinétique, en J ?
+N 70
+= \(100-30\).
+
+? 2 ressort | Un ressort de raideur \(k=200\) N/m est allongé de 0,1 m. Quelle est son énergie, en J ?
+N 1
+= \(\frac{1}{2}\times200\times0{,}01=1\).
+
+? 2 conservation | Avec des frottements, l’énergie mécanique perdue devient surtout :
++ de la chaleur
+- de la masse | La masse ne change pas.
+- de l’électricité | Pas dans un simple frottement.
+- rien, elle disparaît | L’énergie ne disparaît pas.
+= Frottez vos mains : elles chauffent.
+
+? 2 conservation | Où un pendule va-t-il le plus vite ?
++ Au point le plus bas
+- Aux deux extrémités | Il s’y arrête un instant.
+- Au milieu de la montée | Il a déjà ralenti.
+- Partout pareil | Sa vitesse change.
+= L’énergie potentielle y est la plus faible.
+
+? 2 pesanteur | Pourquoi faut-il choisir une hauteur de référence ?
++ L’énergie potentielle se mesure à partir d’un niveau zéro choisi
+- Parce que la Terre tourne | Ce n’est pas la raison.
+- Pour changer la masse | La masse ne change pas.
+- Pour annuler le poids | Le poids reste.
+= Seules les différences d’énergie potentielle comptent.
+
+? 3 ressort | On double l’allongement d’un ressort. Son énergie est multipliée par :
+N 4
+= Elle dépend de \(x^2\).
+
+? 3 conservation | Une balle lâchée de 2 m rebondit à 1,5 m. Quelle part de l’énergie est perdue, en % ?
+N 25
+= \(\frac{2-1{,}5}{2}\times100=25\).
+
+@chapitre calorimetrie | Physique · Calorimétrie | fiches/premiere-s2-physique/calorimetrie.html | fiches/premiere-s2-physique/calorimetrie.html#entrainement | 
+@notion chauffer | Chauffer sans changer d’état | 1. Échauffement sans changement d’état
+@notion bilan | Le bilan | 2. Bilan calorimétrique
+@notion etats | Les changements d’état | 4. Calorimètre et changements d’état
+
+? 1 chauffer | Quelle est la formule de la chaleur reçue sans changement d’état ?
++ \(Q=mc\,\Delta\theta\)
+- \(Q=mL\) | C’est pour un changement d’état.
+- \(Q=mgh\) | C’est l’énergie de pesanteur.
+- \(Q=UI\) | C’est une puissance électrique.
+= \(c\) est la chaleur massique.
+
+? 1 bilan | Quel appareil sert à mesurer des échanges de chaleur ?
++ Le calorimètre
+- Le baromètre | Il mesure la pression.
+- L’ampèremètre | Il mesure l’intensité.
+- Le chronomètre | Il mesure le temps.
+= Il est bien isolé, comme un thermos.
+
+? 1 bilan | Entre un corps chaud et un corps froid, la chaleur va :
++ du chaud vers le froid
+- du froid vers le chaud | Cela ne se fait pas tout seul.
+- vers le haut seulement | Elle suit les températures.
+- nulle part | Il y a un échange.
+= Jusqu’à la même température : l’équilibre thermique.
+
+? 1 etats | La glace fond à quelle température, en °C (pression normale) ?
+N 0
+= Tant qu’il reste de la glace, on reste à 0 °C.
+
+? 1 etats | Le passage de liquide à gaz s’appelle :
++ la vaporisation
+- la fusion | C’est de solide à liquide.
+- la solidification | C’est de liquide à solide.
+- la liquéfaction | C’est de gaz à liquide.
+= L’eau bout à 100 °C sous la pression normale.
+
+? 2 chauffer | On chauffe 1 kg d’eau de 20 °C à 30 °C (\(c=4\,200\) J/kg/°C). Quelle chaleur faut-il, en J ?
+N 42000 ou 42 000
+= \(1\times4\,200\times10\).
+
+? 2 bilan | On mélange 1 L d’eau à 20 °C et 1 L à 60 °C, sans perte. Quelle est la température finale, en °C ?
+N 40
+= Mêmes masses : on prend la moyenne.
+
+? 2 etats | Fondre 2 kg de glace (\(L=334\,000\) J/kg) demande combien de kJ ?
+N 668
+= \(Q=mL=2\times334\).
+
+? 2 etats | Pendant la fusion d’un corps pur, la température :
++ ne change pas
+- augmente | La chaleur sert à changer d’état.
+- diminue | On apporte de la chaleur.
+- double | La chaleur sert à changer d’état.
+= C’est un palier.
+
+? 2 bilan | Dans un calorimètre isolé, la somme des chaleurs échangées est :
++ nulle
+- toujours positive | Ce que l’un gagne, l’autre le perd.
+- toujours négative | Ce que l’un gagne, l’autre le perd.
+- infinie | L’énergie se conserve.
+= Chaleur reçue + chaleur cédée = 0.
+
+? 3 bilan | Que veut dire « capacité thermique du calorimètre » ?
++ La chaleur qu’il absorbe lui-même par degré
+- La quantité d’eau qu’il contient | C’est son volume.
+- Sa masse | Ce n’est pas une masse.
+- Son prix | Ce n’est pas une grandeur physique.
+= On l’ajoute au bilan : le vase aussi se réchauffe.
+
+? 3 chauffer | Pourquoi le bord de mer est-il souvent plus frais que l’intérieur le jour ?
++ L’eau demande beaucoup de chaleur pour se réchauffer
+- La mer est toujours glacée | Elle se réchauffe lentement.
+- Le soleil n’y brille pas | Il y brille aussi.
+- Le sable produit du froid | Il s’échauffe vite.
+= La chaleur massique de l’eau est très grande.
+
+@chapitre force-champ-electrostatiques | Physique · Force et champ électrostatiques | fiches/premiere-s2-physique/force-champ-electrostatiques.html | fiches/premiere-s2-physique/force-champ-electrostatiques.html#entrainement | 
+@notion force | La force | 1. Force entre deux charges ponctuelles
+@notion champ | Le champ | 2. Champ électrostatique
+@notion lignes | Les lignes de champ | 3. Champ résultant et lignes de champ
+
+? 1 force | Deux charges de même signe :
++ se repoussent
+- s’attirent | C’est le cas de signes contraires.
+- ne font rien | Il y a une force.
+- fusionnent | Ce n’est pas le cas.
+= Plus et plus, ou moins et moins.
+
+? 1 force | Quelle est l’unité de la charge électrique ?
++ Le coulomb
+- Le volt | C’est l’unité de la tension.
+- L’ampère | C’est l’unité de l’intensité.
+- Le newton | C’est l’unité de la force.
+= Symbole C.
+
+? 1 champ | Quelle relation lie la force et le champ ?
++ \(\vec F=q\vec E\)
+- \(\vec F=m\vec E\) | On utilise la charge.
+- \(\vec E=q\vec F\) | On divise la force par la charge.
+- \(\vec F=\vec E\) | Il faut tenir compte de la charge.
+= Comme \(\vec P=m\vec g\) pour le poids.
+
+? 1 champ | Un champ de 1 000 V/m agit sur une charge de 0,002 C. Quelle est la force, en N ?
+N 2
+= \(F=qE=0{,}002\times1\,000\).
+
+? 1 lignes | Entre deux plaques parallèles chargées, le champ est :
++ uniforme
+- nul | Il y a un champ de l’une vers l’autre.
+- tournant | Il garde la même direction.
+- au hasard | Il est régulier.
+= Même direction, même sens, même valeur partout, loin des bords.
+
+? 2 force | On double la distance entre deux charges. La force est divisée par :
+N 4
+= Elle varie comme \(\frac{1}{r^2}\).
+
+? 2 champ | Pour une charge négative, la force est :
++ de sens opposé au champ
+- de même sens que le champ | C’est le cas d’une charge positive.
+- perpendiculaire au champ | Elle a la même direction.
+- nulle | Il y a une force.
+= \(q<0\) change le sens.
+
+? 2 lignes | Autour d’une charge positive isolée, les lignes de champ :
++ partent de la charge
+- arrivent sur la charge | C’est le cas d’une charge négative.
+- tournent autour | Elles sont droites.
+- n’existent pas | Toute charge crée un champ.
+= Elles vont du plus vers le moins.
+
+? 2 force | Une règle frottée attire des bouts de papier. Pourquoi ?
++ Le frottement l’a chargée en électricité
+- Elle est devenue un aimant | Le papier n’est pas magnétique.
+- Le papier est mouillé | Ce n’est pas la raison.
+- Il y a du vent | Ce n’est pas la raison.
+= Des électrons sont passés d’un corps à l’autre.
+
+? 2 lignes | Deux champs de 3 V/m et 4 V/m sont perpendiculaires. Quelle est la valeur du champ total, en V/m ?
+N 5
+= On ajoute les vecteurs : \(\sqrt{9+16}=5\).
+
+? 3 lignes | Pourquoi deux lignes de champ ne se coupent-elles jamais ?
++ En un point, le champ n’a qu’une seule direction
+- Elles sont trop loin | Ce n’est pas la raison.
+- Elles sont en verre | Ce sont des lignes dessinées.
+- Elles se repoussent comme des aimants | Ce n’est pas la raison.
+= Un croisement donnerait deux directions à la fois.
+
+? 3 force | On double les deux charges, sans changer la distance. La force est multipliée par :
+N 4
+= Elle dépend du produit \(q_1q_2\).
+
+@chapitre travail-energie-potentielle-electrostatique | Physique · Travail et énergie électrostatiques | fiches/premiere-s2-physique/travail-energie-potentielle-electrostatique.html | fiches/premiere-s2-physique/travail-energie-potentielle-electrostatique.html#entrainement | 
+@notion travail | Travail et tension | 1. Travail et tension
+@notion energie | L’énergie potentielle | 2. Énergie potentielle
+@notion champ | Potentiel et champ | 3. Potentiel, tension et champ
+@notion ev | L’électronvolt | 4. Énergie et électronvolt
+
+? 1 travail | Quelle est l’unité de la tension ?
++ Le volt
+- Le joule | C’est l’unité de l’énergie.
+- L’ohm | C’est l’unité de la résistance.
+- Le watt | C’est l’unité de la puissance.
+= \(U_{AB}=V_A-V_B\).
+
+? 1 travail | Le travail de la force électrique de A à B vaut :
++ \(qU_{AB}\)
+- \(\frac{q}{U_{AB}}\) | On multiplie.
+- \(mgU_{AB}\) | La masse n’intervient pas.
+- \(U_{AB}\) | Il faut aussi la charge.
+= \(W=q(V_A-V_B)\).
+
+? 1 travail | \(q=2\) C et \(U_{AB}=6\) V. Quel est le travail, en J ?
+N 12
+= \(2\times6\).
+
+? 1 ev | L’électronvolt est une unité :
++ d’énergie
+- de tension | C’est le volt.
+- de charge | C’est le coulomb.
+- de temps | C’est la seconde.
+= 1 eV = \(1{,}6\times10^{-19}\) J.
+
+? 1 travail | \(V_A=10\) V et \(V_B=4\) V. Combien vaut \(U_{AB}\), en V ?
+N 6
+= \(V_A-V_B\).
+
+? 2 champ | Entre deux plaques écartées de \(d\), le champ vaut :
++ \(\frac{U}{d}\)
+- \(U\times d\) | On divise : le champ est en V/m.
+- \(\frac{d}{U}\) | La fraction est à l’envers.
+- \(U+d\) | On ne peut pas additionner des volts et des mètres.
+= L’unité V/m le rappelle.
+
+? 2 champ | 100 V entre deux plaques distantes de 0,05 m. Quel est le champ, en V/m ?
+N 2000 ou 2 000
+= \(\frac{100}{0{,}05}\).
+
+? 2 champ | Le champ électrique est dirigé :
++ vers les potentiels décroissants
+- vers les potentiels croissants | C’est l’inverse.
+- au hasard | Il a un sens précis.
+- toujours vers le haut | Cela dépend des plaques.
+= De la plaque + vers la plaque −.
+
+? 2 ev | Un électron est accéléré sous 500 V, sans vitesse au départ. Quelle énergie gagne-t-il, en eV ?
+N 500
+= Une charge élémentaire sous 1 V gagne 1 eV.
+
+? 2 energie | L’énergie potentielle d’une charge \(q\) au potentiel \(V\) est :
++ \(qV\)
+- \(mV\) | La charge remplace la masse.
+- \(\frac{V}{q}\) | On multiplie.
+- \(\frac{1}{2}qV^2\) | Ce n’est pas la formule.
+= À une constante près.
+
+? 3 travail | Une charge fait un trajet et revient à son point de départ. Le travail total de la force électrostatique est, en J :
+N 0
+= Il ne dépend que du départ et de l’arrivée.
+
+? 3 energie | Une charge positive lâchée sans vitesse va spontanément vers :
++ les potentiels plus bas
+- les potentiels plus hauts | C’est le cas d’une charge négative.
+- nulle part | La force la met en mouvement.
+- le potentiel le plus haut puis revient | Elle va dans le sens du champ.
+= Elle perd de l’énergie potentielle et gagne de la vitesse.
+
+@chapitre energie-electrique-circuit | Physique · Énergie dans un circuit | fiches/premiere-s2-physique/energie-electrique-circuit.html | fiches/premiere-s2-physique/energie-electrique-circuit.html#entrainement | 
+@notion puissance | Puissance et énergie | 1. Puissance et énergie électrique
+@notion joule | L’effet Joule | 2. Effet Joule
+@notion generateur | Le générateur | 4. Générateur et circuit complet
+
+? 1 puissance | Quelle est la formule de la puissance électrique reçue ?
++ \(P=U\times I\)
+- \(P=\frac{U}{I}\) | C’est une résistance.
+- \(P=U+I\) | On ne peut pas additionner volts et ampères.
+- \(P=\frac{I}{U}\) | On multiplie.
+= Volts × ampères = watts.
+
+? 1 puissance | Une lampe sous 220 V est traversée par 0,5 A. Quelle est sa puissance, en W ?
+N 110
+= \(220\times0{,}5\).
+
+? 1 joule | L’effet Joule, c’est la production :
++ de chaleur par le courant
+- de lumière par le Soleil | Ce n’est pas électrique.
+- de son par un tambour | Ce n’est pas électrique.
+- de courant par le vent | C’est une éolienne.
+= Fer à repasser, bouilloire, fil qui chauffe.
+
+? 1 puissance | Une télévision de 100 W fonctionne 5 h. Quelle énergie utilise-t-elle, en Wh ?
+N 500
+= \(100\times5\), soit 0,5 kWh.
+
+? 1 puissance | Sur la facture d’électricité, l’énergie est comptée en :
++ kilowattheures
+- volts | C’est l’unité de la tension.
+- ampères | C’est l’unité de l’intensité.
+- ohms | C’est l’unité de la résistance.
+= 1 kWh = 3 600 000 J.
+
+? 2 joule | Quelle est la puissance dissipée dans une résistance \(R\) ?
++ \(RI^2\)
+- \(RI\) | C’est la tension.
+- \(R^2I\) | C’est l’intensité qui est au carré.
+- \(\frac{R}{I}\) | On multiplie par \(I^2\).
+= \(P=UI\) avec \(U=RI\).
+
+? 2 joule | \(R=10\) Ω et \(I=3\) A. Quelle est la puissance dissipée, en W ?
+N 90
+= \(10\times9\).
+
+? 2 generateur | La tension aux bornes d’un générateur qui débite est :
++ \(U=E-rI\)
+- \(U=E+rI\) | C’est la formule d’un récepteur actif.
+- \(U=rI\) | On oublie la force électromotrice.
+- \(U=E\) toujours | Ce n’est vrai qu’à courant nul.
+= Une partie est perdue dans la résistance interne \(r\).
+
+? 2 generateur | \(E=12\) V, \(r=1\) Ω, \(I=2\) A. Quelle est la tension, en V ?
+N 10
+= \(12-1\times2\).
+
+? 2 generateur | Un appareil reçoit 200 J et en rend 150 J utiles. Quel est son rendement, en % ?
+N 75
+= \(\frac{150}{200}\times100\).
+
+? 3 generateur | \(E=12\) V, \(r=1\) Ω, relié à une résistance de 5 Ω. Quelle est l’intensité, en A ?
+N 2
+= \(I=\frac{E}{R+r}=\frac{12}{6}\).
+
+? 3 joule | Pourquoi transporte-t-on l’électricité sous une très haute tension ?
++ L’intensité est plus faible, donc on perd moins de chaleur dans les câbles
+- Pour aller plus vite | La vitesse n’est pas la raison.
+- Pour éloigner les oiseaux | Ce n’est pas la raison.
+- Parce que les câbles sont fins comme des cheveux | Ce n’est pas la raison.
+= Les pertes dépendent de \(I^2\).
+
+@chapitre condensateurs | Physique · Les condensateurs | fiches/premiere-s2-physique/condensateurs.html | fiches/premiere-s2-physique/condensateurs.html#entrainement | 
+@notion capacite | Capacité et charge | 1. Capacité et charge
+@notion energie | L’énergie stockée | 2. Énergie stockée
+@notion armatures | Les armatures | 3. Armatures, charge et tension
+
+? 1 capacite | Quelle est la relation entre charge, capacité et tension ?
++ \(q=CU\)
+- \(q=\frac{C}{U}\) | On multiplie.
+- \(q=C+U\) | On multiplie.
+- \(q=RI\) | C’est la loi d’Ohm, pour une tension.
+= Plus la tension est grande, plus il se charge.
+
+? 1 capacite | Quelle est l’unité de la capacité ?
++ Le farad
+- Le coulomb | C’est l’unité de la charge.
+- Le volt | C’est l’unité de la tension.
+- Le henry | C’est l’unité de l’inductance.
+= On utilise surtout le microfarad (µF).
+
+? 1 armatures | De quoi est fait un condensateur ?
++ Deux conducteurs séparés par un isolant
+- Deux isolants collés | Il faut des conducteurs pour porter les charges.
+- Un seul fil | Il faut deux armatures.
+- Un aimant et une bobine | Ce n’est pas un condensateur.
+= L’isolant s’appelle le diélectrique.
+
+? 1 armatures | Une armature porte +5 µC. Que porte l’autre, en µC ?
+N -5
+= Les deux charges sont opposées.
+
+? 1 capacite | \(C=10\) µF et \(U=6\) V. Quelle est la charge, en µC ?
+N 60
+= \(10\times6\).
+
+? 2 energie | Quelle est l’énergie stockée ?
++ \(\frac{1}{2}CU^2\)
+- \(CU^2\) | Il manque \(\frac{1}{2}\).
+- \(CU\) | C’est la charge.
+- \(\frac{1}{2}CU\) | La tension est au carré.
+= Comme \(\frac{1}{2}mv^2\) et \(\frac{1}{2}kx^2\).
+
+? 2 energie | \(C=0{,}02\) F et \(U=10\) V. Quelle est l’énergie, en J ?
+N 1
+= \(\frac{1}{2}\times0{,}02\times100\).
+
+? 2 energie | À quoi sert un condensateur dans un flash d’appareil photo ?
++ À libérer son énergie très vite
+- À prendre la photo | C’est le capteur.
+- À agrandir l’image | C’est l’objectif.
+- À refroidir l’appareil | Ce n’est pas son rôle.
+= Il se charge lentement et se décharge en un éclair.
+
+? 2 armatures | Pour augmenter la capacité, on peut :
++ agrandir les armatures ou les rapprocher
+- les éloigner | La capacité diminue.
+- les rapetisser | La capacité diminue.
+- les peindre en bleu | La couleur ne change rien.
+= \(C=\varepsilon\frac{S}{d}\).
+
+? 2 capacite | \(q=30\) µC sous 6 V. Quelle est la capacité, en µF ?
+N 5
+= \(C=\frac{q}{U}\).
+
+? 3 energie | On double la tension aux bornes. L’énergie est multipliée par :
+N 4
+= Elle dépend de \(U^2\).
+
+? 3 armatures | Pourquoi faut-il se méfier d’un appareil ouvert, même débranché ?
++ Un condensateur peut rester chargé et donner un choc
+- Il devient radioactif | Ce n’est pas le danger.
+- Il se met à fondre | Ce n’est pas le danger.
+- Il attire la foudre | Ce n’est pas le danger.
+= N’ouvrez jamais vous-même une télévision ou un micro-ondes.
+
+@chapitre amplificateur-operationnel | Physique · L’amplificateur opérationnel | fiches/premiere-s2-physique/amplificateur-operationnel.html | fiches/premiere-s2-physique/amplificateur-operationnel.html#entrainement | 
+@notion ideal | L’AO idéal | 1. Principe de l’AO idéal
+@notion montages | Dérivateur et intégrateur | 2. Dérivateur et intégrateur
+@notion derivateur | Le dérivateur | 3. Montage dérivateur
+@notion integrateur | L’intégrateur | 4. Montage intégrateur
+
+? 1 ideal | Pour un AO idéal, les courants d’entrée sont :
++ nuls
+- très grands | On les considère nuls.
+- égaux au courant de sortie | On les considère nuls.
+- alternatifs | On les considère nuls.
+= \(i_+=i_-=0\).
+
+? 1 ideal | En régime linéaire, la tension entre les deux entrées d’un AO idéal vaut, en V :
+N 0
+= \(V_+=V_-\).
+
+? 1 ideal | Combien d’entrées de signal un AO a-t-il ?
+N 2
+= L’entrée inverseuse (−) et l’entrée non inverseuse (+).
+
+? 1 montages | Un montage dérivateur donne une sortie proportionnelle :
++ à la dérivée de la tension d’entrée
+- à l’intégrale de l’entrée | C’est l’intégrateur.
+- au carré de l’entrée | Ce n’est pas ce montage.
+- à la masse de l’AO | Cela n’a pas de sens.
+= Son nom le dit.
+
+? 1 ideal | De quoi un AO a-t-il besoin pour fonctionner ?
++ D’une alimentation électrique
+- D’eau | C’est un composant électronique.
+- D’un aimant | Ce n’est pas nécessaire.
+- De lumière | Ce n’est pas nécessaire.
+= Souvent +15 V et −15 V.
+
+? 2 derivateur | Si l’entrée d’un dérivateur est constante, sa sortie vaut, en V :
+N 0
+= La dérivée d’une constante est nulle.
+
+? 2 integrateur | Si l’entrée d’un intégrateur est constante et non nulle, la sortie est :
++ une droite inclinée
+- constante | L’intégrale d’une constante varie avec le temps.
+- nulle | L’entrée n’est pas nulle.
+- un cercle | Ce n’est pas une fonction du temps.
+= Une primitive de \(k\) est \(kt\).
+
+? 2 derivateur | Une tension triangulaire entre dans un dérivateur. On obtient :
++ une tension en créneaux
+- une tension triangulaire | On dérive des segments de droite.
+- rien | La pente n’est pas nulle.
+- une tension sinusoïdale | On dérive des segments de droite.
+= La pente est constante sur chaque segment.
+
+? 2 montages | Quel composant trouve-t-on dans les deux montages, avec une résistance ?
++ Un condensateur
+- Une lampe | Ce n’est pas le composant utile.
+- Une pile de montre | Ce n’est pas le composant utile.
+- Un haut-parleur | Ce n’est pas le composant utile.
+= On échange les places de R et C.
+
+? 2 ideal | Que veut dire « saturation » ?
++ La sortie atteint sa valeur limite et ne monte plus
+- L’AO est mouillé | Ce n’est pas le sens.
+- L’AO est débranché | Il est alimenté.
+- La sortie est nulle | Elle est au maximum ou au minimum.
+= Elle ne peut pas dépasser la tension d’alimentation.
+
+? 3 integrateur | Des créneaux entrent dans un intégrateur. On obtient :
++ un signal triangulaire
+- des créneaux | Chaque palier donne une droite.
+- un signal nul | Les paliers ne sont pas nuls.
+- un point | Le signal varie.
+= C’est l’opération inverse du dérivateur.
+
+? 3 derivateur | Dans \(u_s=-RC\frac{du_e}{dt}\), que signifie le signe moins ?
++ La sortie est inversée par rapport à la dérivée
+- La résistance est négative | \(R\) est positive.
+- Le temps recule | Le temps avance.
+- Il ne sert à rien | Il donne le signe de la sortie.
+= L’entrée se fait sur la borne inverseuse.
+
+@chapitre lentilles-minces | Physique · Les lentilles minces | fiches/premiere-s2-physique/lentilles-minces.html | fiches/premiere-s2-physique/lentilles-minces.html#entrainement | 
+@notion construire | Construire une image | 1. Construction et propriétés
+@notion mesures | Mesurer | 2. Mesures expérimentales
+@notion divergente | Lentille divergente | 3. Lentille divergente, foyers et plans
+@notion instruments | Les instruments | 4. Association simple et instruments
+
+? 1 construire | Une lentille convergente a des bords :
++ minces
+- épais | C’est une lentille divergente.
+- carrés | La forme du contour ne compte pas.
+- noirs | La couleur ne compte pas.
+= Elle est plus épaisse au centre.
+
+? 1 construire | Un rayon qui passe par le centre optique :
++ n’est pas dévié
+- revient en arrière | C’est le cas d’un miroir.
+- passe par le foyer | C’est le cas d’un rayon parallèle à l’axe.
+- s’arrête | Il traverse la lentille.
+= Il continue tout droit.
+
+? 1 construire | Un rayon parallèle à l’axe, après une lentille convergente, passe par :
++ le foyer image
+- le centre optique | Il est passé plus haut ou plus bas.
+- l’objet | Il va de l’autre côté.
+- nulle part | Il est dévié vers l’axe.
+= On le note \(F'\).
+
+? 1 mesures | Quelle est l’unité de la vergence ?
++ La dioptrie
+- Le mètre | C’est l’unité de la distance focale.
+- Le watt | C’est l’unité de la puissance.
+- Le degré | C’est une unité d’angle.
+= \(C=\frac{1}{f'}\), avec \(f'\) en mètres.
+
+? 1 mesures | Une lentille a une distance focale de 0,5 m. Quelle est sa vergence, en dioptries ?
+N 2
+= \(\frac{1}{0{,}5}\).
+
+? 2 mesures | Une lentille de vergence 5 δ a une distance focale de combien de cm ?
+N 20
+= \(\frac{1}{5}=0{,}2\) m.
+
+? 2 divergente | L’image d’un objet réel par une lentille divergente est :
++ droite, virtuelle et plus petite
+- renversée et plus grande | Ce n’est pas possible avec elle.
+- réelle | On ne peut pas la recueillir sur un écran.
+- absente | On la voit à travers la lentille.
+= Elle corrige la myopie.
+
+? 2 instruments | La loupe est une lentille :
++ convergente
+- divergente | Elle rapetisse les objets.
+- plate | Elle ne grossirait pas.
+- opaque | On ne verrait rien.
+= L’objet est placé entre la lentille et son foyer.
+
+? 2 construire | Une image réelle est une image :
++ que l’on peut recueillir sur un écran
+- que l’on voit seulement dans la lentille | C’est une image virtuelle.
+- toujours droite | Avec une seule lentille, elle est renversée.
+- en couleurs seulement | La couleur ne compte pas.
+= Exemple : le cinéma.
+
+? 2 mesures | Le grandissement vaut −2. L’image est :
++ renversée et deux fois plus grande
+- droite et deux fois plus grande | Le signe moins indique le renversement.
+- renversée et deux fois plus petite | Il faudrait −0,5.
+- identique à l’objet | Il faudrait 1.
+= Signe : sens ; valeur : taille.
+
+? 3 mesures | Objet à 30 cm d’une lentille convergente de focale 10 cm. À quelle distance se forme l’image, en cm ?
+N 15
+= \(\frac{1}{OA'}=\frac{1}{10}-\frac{1}{30}=\frac{2}{30}\).
+
+? 3 instruments | On accole deux lentilles de 3 δ et 2 δ. Quelle est la vergence de l’ensemble, en δ ?
+N 5
+= Les vergences s’ajoutent.
+
+@chapitre ondes-progressives-interferences | Physique · Ondes et interférences | fiches/premiere-s2-physique/ondes-progressives-interferences.html | fiches/premiere-s2-physique/ondes-progressives-interferences.html#entrainement | 
+@notion onde | L’onde progressive | 1. Onde progressive
+@notion interferences | Les interférences | 2. Interférences
+@notion signal | Signal et propagation | 3. Signal et propagation
+
+? 1 signal | Que transporte une onde mécanique ?
++ De l’énergie, sans transport de matière
+- De la matière | L’eau monte et descend sur place.
+- Des objets lourds | Un bouchon ne suit pas l’onde.
+- Rien | Elle transporte de l’énergie.
+= Un bouchon sur l’eau danse sur place.
+
+? 1 onde | Quelle relation lie longueur d’onde, célérité et période ?
++ \(\lambda=cT\)
+- \(\lambda=\frac{T}{c}\) | On multiplie.
+- \(\lambda=c+T\) | On multiplie.
+- \(\lambda=\frac{c}{T}\) | C’est \(\frac{c}{f}\), avec la fréquence.
+= C’est la distance parcourue en une période.
+
+? 1 onde | Quelle est l’unité de la fréquence ?
++ Le hertz
+- La seconde | C’est l’unité de la période.
+- Le mètre | C’est l’unité de la longueur d’onde.
+- Le décibel | C’est l’unité du niveau sonore.
+= Nombre de vibrations par seconde.
+
+? 1 onde | La période vaut 0,02 s. Quelle est la fréquence, en Hz ?
+N 50
+= \(f=\frac{1}{T}\).
+
+? 1 signal | Un son parcourt 680 m en 2 s. Quelle est sa célérité, en m/s ?
+N 340
+= \(\frac{680}{2}\).
+
+? 2 onde | \(c=340\) m/s et \(f=170\) Hz. Quelle est la longueur d’onde, en m ?
+N 2
+= \(\lambda=\frac{c}{f}\).
+
+? 2 interferences | Deux ondes arrivent en phase. L’amplitude est :
++ maximale
+- nulle | C’est le cas de l’opposition de phase, à amplitudes égales.
+- toujours la même que celle d’une seule | Elles s’ajoutent.
+- négative | Une amplitude est positive.
+= Interférence constructive.
+
+? 2 interferences | Interférence destructive quand la différence de marche vaut :
++ un nombre demi-entier de longueurs d’onde
+- un nombre entier de longueurs d’onde | Elle est alors constructive.
+- toujours 0 | Elle est alors constructive.
+- 1 mètre | Cela dépend de la longueur d’onde.
+= \(\delta=\left(k+\frac{1}{2}\right)\lambda\), pour des sources en phase.
+
+? 2 signal | Une onde sur une corde est :
++ transversale
+- longitudinale | C’est le cas du son dans l’air.
+- immobile | Elle avance le long de la corde.
+- lumineuse | C’est une onde mécanique.
+= La corde bouge perpendiculairement au trajet de l’onde.
+
+? 2 signal | On voit l’éclair, et on entend le tonnerre 3 s après. À quelle distance, en m, est l’orage (\(c=340\) m/s) ?
+N 1020 ou 1 020
+= \(340\times3\) : la lumière arrive presque aussitôt.
+
+? 3 interferences | Quelle condition faut-il pour observer des interférences stables ?
++ Deux sources de même fréquence, au déphasage constant
+- Deux sources de fréquences différentes | L’image changerait sans cesse.
+- Une seule source éteinte | Il n’y aurait pas d’onde.
+- Du vent | Il gênerait l’observation.
+= On les dit cohérentes, ou synchrones.
+
+? 3 onde | L’onde passe dans un milieu où elle va deux fois moins vite. Sa longueur d’onde :
++ est divisée par 2
+- double | \(\lambda=cT\), et \(c\) diminue.
+- ne change pas | C’est la fréquence qui ne change pas.
+- devient nulle | L’onde continue.
+= La fréquence est imposée par la source.
+
+@chapitre chimie-organique-generalites | Chimie · Généralités de chimie organique | fiches/premiere-s2-physique/chimie-organique-generalites.html | fiches/premiere-s2-physique/chimie-organique-generalites.html#entrainement | 
+@notion molecule | Représenter une molécule | 1. Représenter une molécule
+@notion isomerie | L’isomérie | 2. Isomérie
+@notion analyse | L’analyse | 3. Analyse qualitative et quantitative
+
+? 1 molecule | La chimie organique étudie les composés :
++ du carbone
+- du fer | Elle est centrée sur le carbone.
+- de l’or | Elle est centrée sur le carbone.
+- du sel de cuisine | Il ne contient pas de carbone.
+= Quelques-uns, comme le CO₂, sont exclus.
+
+? 1 molecule | Combien de liaisons l’atome de carbone forme-t-il ?
+N 4
+= On dit qu’il est tétravalent.
+
+? 1 molecule | Combien de liaisons l’atome d’hydrogène forme-t-il ?
++ Une seule liaison
+- Deux liaisons | C’est l’oxygène.
+- Trois liaisons | C’est l’azote.
+- Quatre liaisons | C’est le carbone.
+= H est monovalent : pour l’hydrogène, une seule liaison.
+
+? 1 isomerie | Deux isomères ont :
++ la même formule brute, mais des structures différentes
+- la même structure, mais des formules brutes différentes | C’est l’inverse.
+- le même nom | Ils ont des noms différents.
+- toujours les mêmes propriétés | Leurs propriétés diffèrent souvent.
+= Exemple : le butane et le 2-méthylpropane.
+
+? 1 molecule | Masse molaire de \(\text{CH}_4\), en g/mol (C = 12, H = 1) ?
+N 16
+= \(12+4\).
+
+? 2 analyse | On brûle un composé : l’eau de chaux se trouble. Il contient :
++ du carbone
+- du fer | Le trouble montre du CO₂.
+- de l’or | Le trouble montre du CO₂.
+- du sodium | Le trouble montre du CO₂.
+= La combustion a produit du dioxyde de carbone.
+
+? 2 analyse | Pourcentage en masse de carbone dans \(\text{CH}_4\), en % ?
+N 75
+= \(\frac{12}{16}\times100\).
+
+? 2 isomerie | Combien d’isomères de chaîne la formule \(\text{C}_4\text{H}_{10}\) a-t-elle ?
+N 2
+= Butane (chaîne droite) et 2-méthylpropane (chaîne ramifiée).
+
+? 2 molecule | La densité d’un gaz par rapport à l’air est 2. Quelle est sa masse molaire, en g/mol ?
+N 58
+= \(M=29\times d\).
+
+? 2 molecule | Quelle formule montre l’enchaînement des atomes ?
++ La formule semi-développée
+- La formule brute | Elle donne seulement le nombre d’atomes.
+- Le nom commercial | Ce n’est pas une formule.
+- La masse molaire | C’est un nombre.
+= \(\text{CH}_3-\text{CH}_2-\text{OH}\) plutôt que \(\text{C}_2\text{H}_6\text{O}\).
+
+? 3 analyse | Un hydrocarbure contient 80 % de carbone et 20 % d’hydrogène. Quelle est sa formule la plus simple ?
++ \(\text{CH}_3\)
+- \(\text{CH}_4\) | Il contient 75 % de carbone.
+- \(\text{C}_4\text{H}\) | On divise d’abord par les masses atomiques.
+- \(\text{CH}_2\) | Il contient environ 86 % de carbone.
+= \(\frac{80}{12}\approx6{,}7\) et \(\frac{20}{1}=20\) : rapport 3.
+
+? 3 isomerie | L’éthanol et le méthoxyméthane ont la formule \(\text{C}_2\text{H}_6\text{O}\). Ils sont isomères de :
++ fonction
+- chaîne | Leur différence est le groupe fonctionnel.
+- position | Leur différence est le groupe fonctionnel.
+- rien | Ils ont la même formule brute.
+= Un alcool et un éther-oxyde.
+
+@chapitre alcanes | Chimie · Les alcanes | fiches/premiere-s2-physique/alcanes.html | fiches/premiere-s2-physique/alcanes.html#entrainement | 
+@notion formules | Noms et formules | 1. Nomenclature et formules
+@notion reactions | Les réactions | 2. Réactions caractéristiques
+@notion ramifies | Chaînes ramifiées et cycles | 4. Nomenclature des chaînes ramifiées et cycliques
+
+? 1 formules | Quelle est la formule générale des alcanes non cycliques ?
++ \(\text{C}_n\text{H}_{2n+2}\)
+- \(\text{C}_n\text{H}_{2n}\) | Ce sont les alcènes (ou les cyclanes).
+- \(\text{C}_n\text{H}_{2n-2}\) | Ce sont les alcynes.
+- \(\text{C}_n\text{H}_n\) | Le benzène a autant de C que de H.
+= Le méthane : \(n=1\), donc \(\text{CH}_4\).
+
+? 1 formules | Combien d’atomes de carbone le propane a-t-il ?
+N 3
+= Méthane 1, éthane 2, propane 3, butane 4.
+
+? 1 formules | Combien d’atomes d’hydrogène le butane \(\text{C}_4\text{H}_?\) a-t-il ?
+N 10
+= \(2\times4+2\).
+
+? 1 reactions | La combustion complète d’un alcane donne :
++ du dioxyde de carbone et de l’eau
+- du carbone et du fer | Il n’y a pas de fer.
+- du sel et de l’eau | Il n’y a pas de sel.
+- du dioxygène | Il est consommé.
+= Avec beaucoup de dioxygène, la flamme est bleue.
+
+? 1 formules | Les alcanes ne contiennent que :
++ des liaisons simples
+- des doubles liaisons | Ce sont les alcènes.
+- des triples liaisons | Ce sont les alcynes.
+- de l’oxygène | Ce sont des hydrocarbures : C et H.
+= On les dit saturés.
+
+? 2 reactions | Dans \(\text{CH}_4+a\,\text{O}_2\rightarrow\text{CO}_2+2\,\text{H}_2\text{O}\), combien vaut \(a\) ?
+N 2
+= À droite : \(2+2=4\) atomes d’oxygène.
+
+? 2 reactions | Le dichlore réagit avec le méthane à la lumière. C’est une réaction de :
++ substitution
+- addition | Il n’y a pas de liaison double.
+- polymérisation | Il n’y a pas de liaison double.
+- fusion | Ce n’est pas un changement d’état.
+= Un H est remplacé par un Cl.
+
+? 2 reactions | La combustion incomplète est dangereuse, car elle produit :
++ du monoxyde de carbone
+- du dioxygène | On le respire sans danger.
+- du diazote | Il est déjà dans l’air.
+- de l’eau pure | Elle n’est pas dangereuse.
+= Ce gaz tue sans odeur : il ne faut jamais brûler du charbon dans une chambre fermée.
+
+? 2 ramifies | Comment choisit-on la chaîne principale ?
++ La plus longue chaîne de carbones
+- La plus courte | C’est l’inverse.
+- La première dessinée | Le dessin peut tromper.
+- Celle qui a le plus de chlore | Ce n’est pas la règle.
+= Elle donne la base du nom.
+
+? 2 ramifies | Le 2-méthylbutane contient combien d’atomes de carbone ?
+N 5
+= 4 (butane) + 1 (méthyle).
+
+? 3 reactions | On brûle 1 mol de propane \(\text{C}_3\text{H}_8\) complètement. Combien de moles de CO₂ obtient-on ?
+N 3
+= Chaque carbone donne un CO₂.
+
+? 3 ramifies | Quelle est la formule du cyclohexane ?
++ \(\text{C}_6\text{H}_{12}\)
+- \(\text{C}_6\text{H}_{14}\) | C’est l’hexane, sans cycle.
+- \(\text{C}_6\text{H}_6\) | C’est le benzène.
+- \(\text{C}_6\text{H}_{10}\) | Il aurait une insaturation de plus.
+= Fermer le cycle enlève deux H.
+
+@chapitre alcenes-alcynes | Chimie · Alcènes et alcynes | fiches/premiere-s2-physique/alcenes-alcynes.html | fiches/premiere-s2-physique/alcenes-alcynes.html#entrainement | 
+@notion structure | La structure | 1. Structure
+@notion additions | Les additions | 2. Additions
+@notion stereo | Les isomères Z et E | 3. Géométrie et stéréoisomérie
+@notion polymeres | Noms et polymères | 4. Noms, tautomérie et polymères
+
+? 1 structure | Un alcène contient :
++ une double liaison carbone-carbone
+- une triple liaison | C’est un alcyne.
+- seulement des liaisons simples | C’est un alcane.
+- un atome de fer | C’est un hydrocarbure.
+= Exemple : l’éthylène \(\text{C}_2\text{H}_4\).
+
+? 1 structure | Un alcyne contient :
++ une triple liaison carbone-carbone
+- une double liaison | C’est un alcène.
+- un cycle obligatoire | Ce n’est pas la définition.
+- de l’oxygène | C’est un hydrocarbure.
+= Exemple : l’acétylène \(\text{C}_2\text{H}_2\).
+
+? 1 structure | Quelle est la formule du propène ?
++ \(\text{C}_3\text{H}_6\)
+- \(\text{C}_3\text{H}_8\) | C’est le propane.
+- \(\text{C}_3\text{H}_4\) | C’est le propyne.
+- \(\text{C}_2\text{H}_6\) | C’est l’éthane.
+= \(\text{C}_n\text{H}_{2n}\) avec \(n=3\).
+
+? 1 additions | Que devient l’eau de brome en présence d’un alcène ?
++ Elle se décolore
+- Elle devient noire | Sa couleur orangée disparaît.
+- Elle gèle | Ce n’est pas un changement d’état.
+- Rien | Le brome réagit avec la double liaison.
+= C’est un test des doubles liaisons.
+
+? 1 polymeres | Quel plastique fabrique-t-on à partir de l’éthylène ?
++ Le polyéthylène
+- Le PVC | Il vient du chlorure de vinyle.
+- Le verre | Ce n’est pas un plastique.
+- Le caoutchouc naturel | Il vient de l’hévéa.
+= Sachets, bidons, tuyaux.
+
+? 2 additions | Éthylène + dihydrogène (avec un catalyseur) donne :
++ de l’éthane
+- de l’acétylène | On enlèverait des H.
+- de l’éthanol | Il faudrait ajouter de l’eau.
+- du méthane | Le nombre de carbones ne change pas.
+= Hydrogénation : la double liaison devient simple.
+
+? 2 additions | Éthylène + eau donne :
++ de l’éthanol
+- de l’éthane | Il faudrait ajouter du dihydrogène.
+- du méthanol | Il n’a qu’un carbone.
+- de l’acide | C’est un alcool.
+= Hydratation d’un alcène.
+
+? 2 stereo | Dans l’isomère Z, les groupes prioritaires (ou les deux chaînes) sont :
++ du même côté de la double liaison
+- de part et d’autre | C’est l’isomère E.
+- absents | Ils sont nécessaires.
+- sur le même carbone | Chacun est sur un carbone de la double liaison.
+= Z vient de l’allemand « zusammen », ensemble.
+
+? 2 polymeres | Un polymère est :
++ une très longue molécule faite d’un motif répété
+- un petit gaz | C’est plutôt le monomère.
+- un métal | Il est souvent fait de carbone.
+- un mélange de sable et d’eau | Ce n’est pas une molécule.
+= Le petit motif de départ s’appelle le monomère.
+
+? 2 structure | La combustion de l’acétylène sert à :
++ souder et couper les métaux
+- faire de la glace | Elle dégage beaucoup de chaleur.
+- laver le linge | Ce n’est pas son usage.
+- nourrir les plantes | Ce n’est pas son usage.
+= Le chalumeau oxyacétylénique dépasse 3 000 °C.
+
+? 3 additions | HCl s’ajoute sur le propène. Selon Markovnikov, le produit principal est :
++ le 2-chloropropane
+- le 1-chloropropane | H se fixe sur le carbone le plus hydrogéné.
+- le propane | Il n’y aurait pas de chlore.
+- le chlorométhane | Le nombre de carbones ne change pas.
+= L’hydrogène va au carbone qui a déjà le plus d’hydrogènes.
+
+? 3 stereo | Pourquoi le propène n’a-t-il pas d’isomères Z et E ?
++ Un carbone de la double liaison porte deux H identiques
+- Il n’a pas de double liaison | Il en a une.
+- Il est trop petit | Le but-2-ène, à peine plus grand, en a.
+- C’est un gaz | L’état ne compte pas.
+= Il faut deux groupes différents sur chacun des deux carbones.
+
+@chapitre benzene | Chimie · Le benzène | fiches/premiere-s2-physique/benzene.html | fiches/premiere-s2-physique/benzene.html#entrainement | 
+@notion structure | La structure | 1. Structure
+@notion reactions | Les réactions | 2. Réactions
+@notion derives | Cycle et dérivés | 3. Cycle aromatique et dérivés
+
+? 1 structure | Quelle est la formule du benzène ?
++ \(\text{C}_6\text{H}_6\)
+- \(\text{C}_6\text{H}_{12}\) | C’est le cyclohexane.
+- \(\text{C}_6\text{H}_{14}\) | C’est l’hexane.
+- \(\text{CH}_4\) | C’est le méthane.
+= Six carbones, six hydrogènes.
+
+? 1 structure | Quelle est la forme de la molécule de benzène ?
++ Un hexagone régulier et plat
+- Une ligne droite | C’est un cycle.
+- Un cube | C’est un cycle plat.
+- Un triangle | Il a six côtés.
+= Tous les atomes sont dans le même plan.
+
+? 1 structure | Les six liaisons carbone-carbone du benzène sont :
++ toutes de même longueur
+- trois longues et trois courtes | Les mesures montrent six longueurs égales.
+- toutes différentes | Elles sont égales.
+- absentes | Elles forment le cycle.
+= Les électrons sont partagés sur tout le cycle.
+
+? 1 reactions | La réaction typique du benzène est :
++ la substitution
+- l’addition facile | Le cycle résiste à l’addition.
+- la congélation | Ce n’est pas une réaction chimique.
+- la dissolution dans l’eau | Il y est très peu soluble.
+= Un H est remplacé, et le cycle est conservé.
+
+? 1 derives | Le benzène est :
++ toxique et cancérogène
+- bon à boire | Il est très dangereux.
+- un aliment | Il est très dangereux.
+- sans aucun danger | Il est très dangereux.
+= On ne le manipule pas au lycée.
+
+? 2 derives | Comment s’appelle le benzène avec un groupe \(\text{CH}_3\) ?
++ Le toluène
+- Le phénol | Il porte un groupe OH.
+- L’aniline | Elle porte un groupe NH₂.
+- Le cyclohexane | Il n’est pas aromatique.
+= Ou méthylbenzène.
+
+? 2 derives | Quel groupe porte le phénol ?
++ OH
+- \(\text{CH}_3\) | C’est le toluène.
+- Cl | C’est le chlorobenzène.
+- \(\text{NO}_2\) | C’est le nitrobenzène.
+= Directement lié au cycle.
+
+? 2 reactions | Le benzène et l’acide nitrique (avec acide sulfurique) donnent :
++ le nitrobenzène
+- le toluène | Il faudrait ajouter un groupe méthyle.
+- le cyclohexane | Il faudrait ajouter du dihydrogène.
+- le chlorobenzène | Il faudrait du dichlore.
+= C’est une nitration.
+
+? 2 reactions | 1 mol de benzène s’hydrogène totalement avec combien de moles de H₂ ?
+N 3
+= \(\text{C}_6\text{H}_6+3\,\text{H}_2\rightarrow\text{C}_6\text{H}_{12}\).
+
+? 2 derives | Masse molaire du benzène, en g/mol (C = 12, H = 1) ?
+N 78
+= \(6\times12+6\).
+
+? 3 derives | Combien d’isomères le dichlorobenzène a-t-il ?
+N 3
+= Positions ortho (1,2), méta (1,3) et para (1,4).
+
+? 3 structure | Pourquoi le benzène ne décolore-t-il pas l’eau de brome à froid ?
++ Il n’a pas de vraies doubles liaisons localisées
+- Il n’a pas de carbone | Il en a six.
+- Il est trop lourd | La masse ne compte pas.
+- Le brome est trop froid | La raison est dans la structure.
+= Ce test le distingue d’un alcène.
+
+@chapitre composes-oxygenes | Chimie · Les composés oxygénés | fiches/premiere-s2-physique/composes-oxygenes.html | fiches/premiere-s2-physique/composes-oxygenes.html#entrainement | 
+@notion familles | Les familles | 1. Familles et classification
+@notion six | Six familles à reconnaître | 3. Les six familles oxygénées
+@notion tests | Les tests | 4. Analyser les résultats de tests
+
+? 1 familles | Quel groupe caractérise un alcool ?
++ OH lié à un carbone saturé
+- COOH | C’est un acide carboxylique.
+- CHO | C’est un aldéhyde.
+- \(\text{NH}_2\) | C’est une amine.
+= Exemple : l’éthanol.
+
+? 1 six | Quel groupe caractérise un acide carboxylique ?
++ COOH
+- OH seul | C’est un alcool.
+- CO entre deux carbones | C’est une cétone.
+- CHO | C’est un aldéhyde.
+= Exemple : l’acide du vinaigre.
+
+? 1 six | L’acide éthanoïque se trouve dans :
++ le vinaigre
+- le sel | C’est du chlorure de sodium.
+- le sucre | Ce n’est pas un acide.
+- l’huile | Elle est faite surtout d’esters.
+= Formule : \(\text{CH}_3\text{COOH}\).
+
+? 1 tests | La liqueur de Fehling donne un précipité rouge brique avec :
++ un aldéhyde
+- une cétone | Elle ne réagit pas.
+- un alcane | Il ne réagit pas.
+- de l’eau pure | Elle ne réagit pas.
+= À chaud.
+
+? 1 familles | Combien d’atomes de carbone l’éthanol a-t-il ?
+N 2
+= Éth- veut dire 2.
+
+? 2 tests | Un composé réagit avec la DNPH, mais pas avec la liqueur de Fehling. C’est :
++ une cétone
+- un aldéhyde | Il réagirait avec les deux.
+- un alcool | Il ne réagit pas avec la DNPH.
+- un acide | Il ne réagit pas avec la DNPH.
+= La DNPH reconnaît le groupe C=O des aldéhydes et des cétones.
+
+? 2 familles | Un alcool est primaire quand le carbone qui porte OH est lié à :
++ un seul carbone, ou aucun
+- deux carbones | Il est secondaire.
+- trois carbones | Il est tertiaire.
+- quatre carbones | Il ne pourrait plus porter OH.
+= L’éthanol est un alcool primaire.
+
+? 2 familles | Le propan-2-ol est un alcool :
++ secondaire
+- primaire | Le carbone porteur est lié à deux autres.
+- tertiaire | Il faudrait trois carbones voisins.
+- cyclique | La chaîne est ouverte.
+= OH est au milieu de la chaîne.
+
+? 2 six | Quelle famille donne souvent des odeurs de fruits ?
++ Les esters
+- Les alcanes | Ce sont des carburants.
+- Les acides forts | Leur odeur est piquante ou absente.
+- Les métaux | Ce ne sont pas des composés organiques.
+= On les utilise en parfumerie.
+
+? 2 six | Quel est le nom de \(\text{CH}_3-\text{CO}-\text{CH}_3\) ?
++ La propanone (acétone)
+- Le propanal | Le groupe CO serait au bout.
+- Le propanol | Il porte un groupe OH.
+- L’acide propanoïque | Il porte un groupe COOH.
+= C’est la plus simple des cétones.
+
+? 3 tests | Une solution fait virer le papier pH au rouge. Quelle famille est la plus probable ?
++ Un acide carboxylique
+- Un alcool | Ses solutions sont neutres.
+- Une cétone | Ses solutions sont neutres.
+- Un alcane | Il ne se dissout pas dans l’eau.
+= Il libère des ions \(\text{H}_3\text{O}^+\).
+
+? 3 six | Le propanal et la propanone ont la même formule \(\text{C}_3\text{H}_6\text{O}\). Ils sont :
++ isomères de fonction
+- identiques | Leurs groupes sont placés autrement.
+- isomères de chaîne | Leur famille est différente.
+- sans aucun lien | Ils ont la même formule brute.
+= Un aldéhyde et une cétone.
+
+@chapitre couple-oxydant-reducteur | Chimie · Le couple oxydant-réducteur | fiches/premiere-s2-physique/couple-oxydant-reducteur.html | fiches/premiere-s2-physique/couple-oxydant-reducteur.html#entrainement | 
+@notion demi | Les demi-équations | 1. Demi-équations
+@notion couples | Les couples | 2. Couples de référence
+@notion metaux | Ions et métaux | 3. Ions, métaux et demi-équations
+
+? 1 demi | Un oxydant est une espèce qui :
++ gagne des électrons
+- perd des électrons | C’est un réducteur.
+- gagne des protons | C’est une base.
+- ne réagit jamais | Il réagit avec un réducteur.
+= Un réducteur, lui, en cède.
+
+? 1 demi | Une oxydation est :
++ une perte d’électrons
+- un gain d’électrons | C’est une réduction.
+- une perte de protons | C’est une réaction acide-base.
+- un changement d’état | C’est une réaction chimique.
+= Exemple : \(\text{Fe}\rightarrow\text{Fe}^{2+}+2e^-\).
+
+? 1 couples | Comment écrit-on un couple ?
++ Oxydant / réducteur
+- Réducteur / oxydant | L’oxydant est toujours à gauche.
+- Acide + base | C’est une autre notion.
+- Métal / gaz | Ce n’est pas la règle.
+= Exemple : \(\text{Cu}^{2+}/\text{Cu}\).
+
+? 1 couples | Dans \(\text{Zn}^{2+}/\text{Zn}\), quel est le réducteur ?
++ Zn
+- \(\text{Zn}^{2+}\) | C’est l’oxydant.
+- Les deux | Chacun a son rôle.
+- Aucun | L’un des deux l’est.
+= Le métal cède des électrons.
+
+? 1 demi | \(\text{Cu}^{2+}+n\,e^-\rightarrow\text{Cu}\). Combien vaut \(n\) ?
+N 2
+= Il faut annuler deux charges plus.
+
+? 2 metaux | Un clou de fer plongé dans une solution bleue de sulfate de cuivre se couvre :
++ d’un dépôt rouge de cuivre
+- d’or | Il n’y en a pas dans la solution.
+- de sel blanc | Le dépôt est métallique et rouge.
+- de rien | Une réaction a lieu.
+= Le fer cède des électrons aux ions cuivre.
+
+? 2 metaux | Quelle équation traduit la réaction du fer avec les ions cuivre ?
++ \(\text{Fe}+\text{Cu}^{2+}\rightarrow\text{Fe}^{2+}+\text{Cu}\)
+- \(\text{Fe}^{2+}+\text{Cu}\rightarrow\text{Fe}+\text{Cu}^{2+}\) | C’est le sens inverse.
+- \(\text{Fe}+\text{Cu}\rightarrow\text{FeCu}\) | Il n’y a pas d’alliage ici.
+- \(\text{Fe}\rightarrow\text{Cu}\) | Un élément ne se change pas en un autre.
+= Le fer est oxydé, l’ion cuivre est réduit.
+
+? 2 demi | Dans une réaction d’oxydoréduction, le nombre d’électrons cédés est :
++ égal au nombre d’électrons captés
+- plus grand | Aucun électron ne se perd.
+- plus petit | Aucun électron n’apparaît.
+- toujours 1 | Il varie selon les couples.
+= Ils n’apparaissent pas dans l’équation finale.
+
+? 2 metaux | \(\text{Al}\rightarrow\text{Al}^{3+}+n\,e^-\). Combien vaut \(n\) ?
+N 3
+= L’ion porte trois charges plus.
+
+? 2 couples | Dans le couple \(\text{H}^+/\text{H}_2\), que devient l’oxydant ?
++ Il forme du dihydrogène en captant des électrons
+- Il forme de l’eau seule | Le couple parle de H₂.
+- Il devient un métal | H₂ est un gaz.
+- Il disparaît | Il se transforme.
+= \(2\text{H}^++2e^-\rightarrow\text{H}_2\).
+
+? 3 metaux | \(\text{Cu}+2\text{Ag}^+\rightarrow\text{Cu}^{2+}+2\text{Ag}\). Pourquoi un 2 devant \(\text{Ag}^+\) ?
++ Le cuivre cède 2 électrons, et chaque ion argent en prend 1
+- L’argent est deux fois plus cher | Le prix n’intervient pas.
+- Il y a deux sortes d’argent | Il n’y en a qu’une.
+- Par erreur | Le 2 équilibre les charges.
+= Charges : \(2+\) à gauche, \(2+\) à droite.
+
+? 3 demi | Dans cette réaction, quel est le réducteur : \(\text{Zn}+2\text{H}^+\rightarrow\text{Zn}^{2+}+\text{H}_2\) ?
++ Zn
+- \(\text{H}^+\) | Il capte les électrons.
+- \(\text{Zn}^{2+}\) | C’est un produit.
+- \(\text{H}_2\) | C’est un produit.
+= Le zinc perd deux électrons.
+
+@chapitre classification-qualitative-oxydoreduction | Chimie · Classer les métaux | fiches/premiere-s2-physique/classification-qualitative-oxydoreduction.html | fiches/premiere-s2-physique/classification-qualitative-oxydoreduction.html#entrainement | 
+@notion experiences | Les expériences | 1. Expériences
+@notion classement | Le classement | 2. Classement
+@notion comparer | Comparer | 3. Comparer et classer
+
+? 1 experiences | Une lame de cuivre plongée dans une solution d’ions argent se couvre :
++ d’argent
+- de fer | Il n’y en a pas.
+- de zinc | Il n’y en a pas.
+- de rien | Une réaction a lieu.
+= Le cuivre est plus réducteur que l’argent.
+
+? 1 experiences | Une lame d’argent dans une solution d’ions cuivre :
++ ne réagit pas
+- se couvre de cuivre | L’argent est moins réducteur que le cuivre.
+- disparaît | Elle n’est pas attaquée.
+- prend feu | Aucune réaction.
+= La réaction ne se fait que dans un sens.
+
+? 1 classement | Un métal qui cède facilement ses électrons est :
++ très réducteur
+- très oxydant | Un oxydant capte des électrons.
+- noble | Un métal noble les garde.
+- inerte | Il réagit facilement.
+= Exemple : le zinc, l’aluminium.
+
+? 1 classement | L’or est appelé « métal noble » parce qu’il :
++ réagit très peu
+- appartient aux rois | Ce n’est pas le sens chimique.
+- fond à l’air | Il est solide.
+- est un gaz | C’est un métal solide.
+= Il ne rouille pas et garde son éclat.
+
+? 1 comparer | Quel métal est le plus réducteur ?
++ Le zinc
+- Le cuivre | Il l’est moins que le zinc.
+- L’argent | Il l’est moins que le cuivre.
+- L’or | C’est le moins réducteur des quatre.
+= Zinc > fer > cuivre > argent > or.
+
+? 2 comparer | Quels métaux sont attaqués par l’acide chlorhydrique ?
++ Le fer et le zinc
+- L’or et l’argent | Ils sont après l’hydrogène.
+- Le cuivre et l’or | Ils sont après l’hydrogène.
+- Aucun métal | Le fer et le zinc réagissent bien.
+= Ils libèrent du dihydrogène.
+
+? 2 comparer | Quel gaz se dégage quand le zinc réagit avec un acide chlorhydrique ?
++ Le dihydrogène
+- Le dioxygène | Ce n’est pas le gaz formé.
+- Le dioxyde de carbone | Il n’y a pas de carbone.
+- Le dichlore | Les ions chlorure ne réagissent pas.
+= Il fait « pop » près d’une flamme.
+
+? 2 classement | Si A réagit avec les ions de B, alors :
++ A est plus réducteur que B
+- B est plus réducteur que A | B serait resté sous forme d’ions.
+- A et B sont égaux | La réaction montre une différence.
+- A est un gaz | Rien ne le dit.
+= A donne ses électrons aux ions de B.
+
+? 2 experiences | Une solution bleue d’ions cuivre se décolore au contact du zinc. Pourquoi ?
++ Les ions cuivre deviennent du cuivre métal
+- Le zinc est un colorant | Il ne colore pas.
+- L’eau s’évapore | Ce n’est pas la cause.
+- Le cuivre devient du zinc | Un élément ne se transforme pas en un autre.
+= Les ions \(\text{Cu}^{2+}\), bleus, sont consommés.
+
+? 2 comparer | Pourquoi ne garde-t-on pas une solution de sulfate de cuivre dans un récipient en fer ?
++ Le fer serait attaqué
+- Le fer changerait en or | C’est impossible.
+- La solution gèlerait | Ce n’est pas la raison.
+- Le fer est trop léger | Ce n’est pas la raison.
+= Le fer est plus réducteur que le cuivre.
+
+? 3 comparer | A réagit avec les ions de B ; B réagit avec les ions de C. A réagit-il avec les ions de C ?
++ Oui, sans doute, car A est le plus réducteur
+- Non, jamais | Le classement permet de le prévoir.
+- Seulement la nuit | La lumière ne compte pas ici.
+- On ne peut rien prévoir | Le classement permet de le prévoir.
+= Ordre : A, puis B, puis C.
+
+? 3 classement | Le métal le plus réducteur a pour ion :
++ l’oxydant le plus faible
+- l’oxydant le plus fort | C’est l’inverse.
+- un gaz | Ce n’est pas la règle.
+- le même métal | L’ion est l’autre forme du couple.
+= Bon donneur d’électrons d’un côté, mauvais receveur de l’autre.
+
+@chapitre classification-quantitative-oxydoreduction | Chimie · Potentiels et piles | fiches/premiere-s2-physique/classification-quantitative-oxydoreduction.html | fiches/premiere-s2-physique/classification-quantitative-oxydoreduction.html#entrainement | 
+@notion potentiels | L’échelle des potentiels | 1. Échelle des potentiels
+@notion pile | La pile | 2. Pile électrochimique
+@notion daniell | La pile Daniell | 4. Pile Daniell
+
+? 1 pile | Une pile transforme l’énergie :
++ chimique en énergie électrique
+- électrique en énergie chimique | C’est l’électrolyse.
+- lumineuse en énergie électrique | C’est le panneau solaire.
+- électrique en lumière | C’est la lampe.
+= Une réaction d’oxydoréduction fournit le courant.
+
+? 1 daniell | Quels métaux la pile Daniell utilise-t-elle ?
++ Le zinc et le cuivre
+- L’or et l’argent | Ce ne sont pas ses électrodes.
+- Le fer et le plomb | Ce ne sont pas ses électrodes.
+- Le sodium et le calcium | Ils réagissent violemment avec l’eau.
+= Chacun plonge dans une solution de ses ions.
+
+? 1 daniell | Quelle est la borne négative de la pile Daniell ?
++ Le zinc
+- Le cuivre | C’est la borne positive.
+- Le pont salin | Ce n’est pas une borne.
+- L’eau | Ce n’est pas une borne.
+= Le zinc cède des électrons.
+
+? 1 potentiels | Quelle est la référence des potentiels ?
++ Le couple \(\text{H}^+/\text{H}_2\)
+- Le couple \(\text{Cu}^{2+}/\text{Cu}\) | Son potentiel est de 0,34 V.
+- Le couple \(\text{Zn}^{2+}/\text{Zn}\) | Son potentiel est de −0,76 V.
+- L’or | Son potentiel est très élevé.
+= On lui donne la valeur 0 V.
+
+? 1 pile | À quoi sert le pont salin ?
++ À fermer le circuit en laissant passer des ions
+- À saler la solution | Le goût ne compte pas.
+- À chauffer la pile | Ce n’est pas son rôle.
+- À arrêter le courant | Il le permet.
+= Il garde les solutions neutres.
+
+? 2 daniell | \(E°(\text{Cu}^{2+}/\text{Cu})=0{,}34\) V et \(E°(\text{Zn}^{2+}/\text{Zn})=-0{,}76\) V. Quelle est la f.é.m., en V ?
+N 1,1
+= \(0{,}34-(-0{,}76)=1{,}10\).
+
+? 2 potentiels | Plus le potentiel d’un couple est élevé, plus :
++ son oxydant est fort
+- son réducteur est fort | C’est l’inverse.
+- son métal est lourd | La masse ne compte pas.
+- sa solution est chaude | La température n’est pas la question.
+= L’or est tout en haut de l’échelle.
+
+? 2 pile | Dans le fil extérieur, les électrons vont :
++ de la borne négative vers la borne positive
+- de la borne positive vers la borne négative | C’est le sens du courant.
+- au hasard | Leur sens est fixé.
+- nulle part | Ils circulent.
+= Le courant va, par convention, dans l’autre sens.
+
+? 2 daniell | Que devient la masse de la lame de zinc quand la pile fonctionne ?
++ Elle diminue
+- Elle augmente | C’est le cas de la lame de cuivre.
+- Elle ne change pas | Le zinc est consommé.
+- Elle double | Le zinc est consommé.
+= \(\text{Zn}\rightarrow\text{Zn}^{2+}+2e^-\).
+
+? 2 pile | L’électrode où se fait l’oxydation s’appelle :
++ l’anode
+- la cathode | C’est l’électrode de la réduction.
+- le pont | Il relie les solutions.
+- le voltmètre | C’est un appareil de mesure.
+= Astuce : anode et oxydation commencent par une voyelle.
+
+? 3 potentiels | \(E°_1=0{,}80\) V (argent) et \(E°_2=-0{,}44\) V (fer). Quelle réaction est spontanée ?
++ Le fer réduit les ions argent
+- L’argent réduit les ions fer | L’oxydant le plus fort est \(\text{Ag}^+\).
+- Aucune | L’écart est grand, 1,24 V.
+- Les deux à la fois | Une seule est spontanée.
+= L’oxydant le plus fort réagit avec le réducteur le plus fort.
+
+? 3 pile | Pourquoi une pile finit-elle par s’user ?
++ Ses réactifs sont consommés
+- Elle a froid | Ce n’est pas la cause principale.
+- Les électrons sont fatigués | Ce n’est pas une explication.
+- Le fil devient trop long | Ce n’est pas la cause.
+= Quand la réaction s’arrête, le courant s’arrête.
+
+@chapitre oxydoreduction-solution-aqueuse | Chimie · Oxydoréduction en solution aqueuse | fiches/premiere-s2-physique/oxydoreduction-solution-aqueuse.html | fiches/premiere-s2-physique/oxydoreduction-solution-aqueuse.html#entrainement | 
+@notion demi | Équilibrer une demi-équation | 1. Équilibrer une demi-équation
+@notion bilan | Le bilan | 2. Bilan de la réaction
+@notion quantites | Les quantités | 4. Quantités et données de réaction
+
+? 1 demi | En milieu acide, avec quoi équilibre-t-on l’oxygène ?
++ Avec des molécules d’eau
+- Avec du dioxygène | On ajoute \(\text{H}_2\text{O}\).
+- Avec du sel | On ajoute \(\text{H}_2\text{O}\).
+- Avec des électrons | Ils équilibrent les charges.
+= Puis l’hydrogène avec des \(\text{H}^+\).
+
+? 1 demi | Avec quoi équilibre-t-on les charges ?
++ Avec des électrons
+- Avec de l’eau | Elle est neutre.
+- Avec du métal | Il est neutre.
+- Avec de la chaleur | Elle n’a pas de charge.
+= C’est la dernière étape.
+
+? 1 demi | Quelle est la couleur des ions permanganate \(\text{MnO}_4^-\) ?
++ Violette
+- Incolore | C’est la couleur de \(\text{Mn}^{2+}\), en solution diluée.
+- Verte | Ce n’est pas la leur.
+- Bleue | C’est celle des ions cuivre.
+= Leur disparition montre la fin de la réaction.
+
+? 1 quantites | 0,5 L d’une solution à 0,2 mol/L contient combien de moles ?
+N 0,1
+= \(n=C\times V\).
+
+? 1 bilan | Avant d’additionner deux demi-équations, il faut avoir :
++ le même nombre d’électrons
+- le même nombre d’atomes de fer | Ce n’est pas la règle.
+- la même couleur | Ce n’est pas la règle.
+- la même masse | Ce n’est pas la règle.
+= Les électrons doivent se simplifier.
+
+? 2 demi | \(\text{MnO}_4^-+8\text{H}^++n\,e^-\rightarrow\text{Mn}^{2+}+4\text{H}_2\text{O}\). Combien vaut \(n\) ?
+N 5
+= À gauche \(+7\), à droite \(+2\) : il faut 5 électrons.
+
+? 2 bilan | \(\text{Fe}^{2+}\rightarrow\text{Fe}^{3+}+e^-\). Combien d’ions \(\text{Fe}^{2+}\) réagissent avec un ion \(\text{MnO}_4^-\) ?
+N 5
+= Il faut fournir 5 électrons.
+
+? 2 quantites | 1 mol de \(\text{MnO}_4^-\) réagit avec 5 mol de \(\text{Fe}^{2+}\). Avec 0,02 mol de \(\text{MnO}_4^-\), combien de moles de \(\text{Fe}^{2+}\) ?
+N 0,1
+= \(5\times0{,}02\).
+
+? 2 demi | \(\text{Cr}_2\text{O}_7^{2-}\rightarrow 2\text{Cr}^{3+}\). Combien de molécules d’eau faut-il à droite ?
+N 7
+= Une par atome d’oxygène.
+
+? 2 bilan | Que vérifie-t-on à la fin dans l’équation-bilan ?
++ Les atomes et les charges des deux côtés
+- Les couleurs | Elles ne s’équilibrent pas.
+- Les prix | Ils n’ont rien à voir.
+- Seulement les atomes d’oxygène | Il faut vérifier tous les éléments et les charges.
+= Rien ne se perd, ni atome, ni charge.
+
+? 3 quantites | À quoi sert un dosage d’oxydoréduction ?
++ À trouver une concentration inconnue
+- À colorer une solution | La couleur sert seulement de repère.
+- À fabriquer un métal pur | Ce n’est pas son but.
+- À mesurer une longueur | Ce n’est pas son but.
+= À l’équivalence, les réactifs sont dans les proportions de l’équation.
+
+? 3 bilan | On combine une demi-équation à 2 électrons et une à 3 électrons. Combien d’électrons sont échangés dans le bilan le plus simple ?
+N 6
+= On multiplie par 3 et par 2.
+
+@chapitre electrolyses-bilan-quantitatif | Chimie · Les électrolyses | fiches/premiere-s2-physique/electrolyses-bilan-quantitatif.html | fiches/premiere-s2-physique/electrolyses-bilan-quantitatif.html#entrainement | 
+@notion principe | Le principe | 1. Principe
+@notion bilan | Le calcul | 2. Bilan quantitatif
+@notion applications | Les applications | 4. Applications
+
+? 1 principe | Une électrolyse est une réaction :
++ forcée par un courant électrique
+- spontanée | C’est la pile.
+- sans courant | Elle a besoin d’un générateur.
+- nucléaire | C’est une réaction chimique.
+= On branche un générateur.
+
+? 1 principe | À la cathode se fait :
++ une réduction
+- une oxydation | Elle se fait à l’anode.
+- une fusion | Ce n’est pas un changement d’état.
+- rien | Des électrons y arrivent.
+= C’est vrai dans une pile comme dans une électrolyse.
+
+? 1 bilan | Quelle est la relation entre charge, intensité et temps ?
++ \(Q=I\times t\)
+- \(Q=\frac{I}{t}\) | On multiplie.
+- \(Q=I+t\) | On multiplie.
+- \(Q=\frac{t}{I}\) | On multiplie.
+= Coulombs = ampères × secondes.
+
+? 1 bilan | Un courant de 2 A passe pendant 100 s. Quelle est la charge, en C ?
+N 200
+= \(2\times100\).
+
+? 1 applications | L’électrolyse de l’eau donne :
++ du dihydrogène et du dioxygène
+- du sel et du sucre | L’eau n’en contient pas.
+- du dioxyde de carbone | Il n’y a pas de carbone.
+- du diazote | Il n’y a pas d’azote.
+= Deux volumes de H₂ pour un volume de O₂.
+
+? 2 applications | On obtient 40 mL de H₂ par électrolyse de l’eau. Combien de mL de O₂ ?
+N 20
+= Deux fois moins.
+
+? 2 applications | Pour couvrir une cuillère d’argent, on la place :
++ à la cathode
+- à l’anode | Le métal s’y dissoudrait.
+- hors du bain | Elle doit toucher la solution.
+- dans le générateur | Ce n’est pas possible.
+= Les ions argent s’y réduisent et se déposent.
+
+? 2 bilan | Que représente le faraday, environ 96 500 C/mol ?
++ La charge d’une mole d’électrons
+- La masse d’une mole d’électrons | C’est une charge.
+- La tension du générateur | C’est une charge.
+- La charge d’un seul électron | Elle vaut \(1{,}6\times10^{-19}\) C.
+= \(n(e^-)=\frac{Q}{F}\).
+
+? 2 bilan | Il passe 0,4 mol d’électrons. Combien de moles de cuivre se déposent (\(\text{Cu}^{2+}+2e^-\rightarrow\text{Cu}\)) ?
+N 0,2
+= Il faut 2 électrons par atome.
+
+? 2 applications | Quel métal fabrique-t-on à grande échelle par électrolyse ?
++ L’aluminium
+- Le bronze | C’est un alliage.
+- L’acier | C’est un alliage obtenu dans des fours.
+- Le laiton | C’est un alliage.
+= Il faut beaucoup d’électricité.
+
+? 3 bilan | 0,2 mol de cuivre se dépose (M = 63,5 g/mol). Quelle est la masse, en g ?
+N 12,7
+= \(0{,}2\times63{,}5\).
+
+? 3 principe | Quelle est la différence entre une pile et une électrolyse ?
++ La pile fournit du courant, l’électrolyse en consomme
+- La pile consomme du courant | Elle en fournit.
+- Il n’y en a pas | Les échanges d’énergie sont inversés.
+- L’électrolyse se fait sans électrodes | Il en faut deux.
+= Recharger une batterie, c’est faire une électrolyse.
+
+@chapitre oxydoreduction-voie-seche | Chimie · Oxydoréduction par voie sèche | fiches/premiere-s2-physique/oxydoreduction-voie-seche.html | fiches/premiere-s2-physique/oxydoreduction-voie-seche.html#entrainement | 
+@notion reactions | Sans solution aqueuse | 1. Réactions sans solution aqueuse
+@notion identifier | Oxydant et réducteur | 2. Identifier oxydant et réducteur
+@notion nombres | Les nombres d’oxydation | 3. Électronégativité et nombres d'oxydation
+@notion corrosion | La corrosion | 4. Corrosion et prévention
+
+? 1 reactions | « Par voie sèche » veut dire :
++ sans eau comme solvant
+- dans le désert | Ce n’est pas le sens.
+- sans chaleur | On chauffe souvent.
+- sans réaction | Une réaction a lieu.
+= Exemple : la combustion du magnésium.
+
+? 1 corrosion | La rouille se forme sur :
++ le fer, avec l’air et l’eau
+- l’or | Il ne se corrode pas.
+- le verre | Ce n’est pas un métal.
+- le plastique | Ce n’est pas un métal.
+= Au bord de la mer, le sel accélère la corrosion.
+
+? 1 nombres | Quel est le nombre d’oxydation d’un métal pur, comme Fe ?
+N 0
+= Un corps simple a le nombre 0.
+
+? 1 corrosion | Comment protège-t-on une grille en fer ?
++ En la peignant
+- En la mouillant | Cela accélère la rouille.
+- En la salant | Cela accélère la rouille.
+- En la laissant dehors sans rien | Elle rouillera.
+= La peinture isole le fer de l’air et de l’eau.
+
+? 1 reactions | \(2\text{Mg}+\text{O}_2\rightarrow2\text{MgO}\). Quel est l’oxydant ?
++ Le dioxygène
+- Le magnésium | Il cède des électrons.
+- L’oxyde de magnésium | C’est le produit.
+- Il n’y en a pas | C’est une oxydoréduction.
+= Il capte les électrons du magnésium.
+
+? 2 nombres | Quel est le nombre d’oxydation de l’oxygène dans la plupart de ses composés ?
+N -2
+= Sauf exceptions, comme l’eau oxygénée.
+
+? 2 nombres | Quel est le nombre d’oxydation du fer dans \(\text{Fe}_2\text{O}_3\) ?
+N 3
+= \(2x+3\times(-2)=0\).
+
+? 2 identifier | Quand le nombre d’oxydation d’un élément augmente, il y a :
++ oxydation
+- réduction | Il diminuerait.
+- fusion | Ce n’est pas un changement d’état.
+- aucun changement | Il a perdu des électrons.
+= Il a perdu des électrons.
+
+? 2 identifier | \(\text{Fe}_2\text{O}_3+2\text{Al}\rightarrow\text{Al}_2\text{O}_3+2\text{Fe}\). Quel est le réducteur ?
++ L’aluminium
+- L’oxyde de fer | Il est réduit.
+- Le fer | C’est un produit.
+- L’alumine | C’est un produit.
+= L’aluminothermie sert à souder des rails.
+
+? 2 corrosion | Recouvrir le fer de zinc s’appelle :
++ la galvanisation
+- la distillation | Elle sépare des liquides.
+- la filtration | Elle sépare un solide d’un liquide.
+- la fermentation | C’est une réaction biologique.
+= Tôles et seaux galvanisés durent plus longtemps.
+
+? 3 corrosion | Pourquoi le zinc protège-t-il le fer même quand la couche est rayée ?
++ Le zinc, plus réducteur, est attaqué à la place du fer
+- Le zinc repousse l’eau | Ce n’est pas la raison.
+- Le fer devient du zinc | C’est impossible.
+- La rayure se referme toute seule | Ce n’est pas la raison.
+= On parle de protection par « anode sacrificielle ».
+
+? 3 nombres | Dans \(\text{H}_2\text{SO}_4\), quel est le nombre d’oxydation du soufre ?
+N 6
+= \(2\times1+x+4\times(-2)=0\).
+
+@chapitre phosphates-engrais-plastiques | Chimie · Phosphates, engrais, plastiques | fiches/premiere-s2-physique/phosphates-engrais-plastiques.html | fiches/premiere-s2-physique/phosphates-engrais-plastiques.html#entrainement | 
+@notion engrais | Phosphates et engrais | 1. Phosphates et engrais
+@notion polymere | La polymérisation | 2. Polymérisation
+@notion senegal | Les phosphates du Sénégal | 3. Phosphates et ressources du Sénégal
+@notion plastiques | Les plastiques | 4. Matières plastiques et cycle de vie
+
+? 1 engrais | Que veulent dire les lettres N, P et K sur un sac d’engrais ?
++ Azote, phosphore et potassium
+- Nickel, plomb et krypton | Ce ne sont pas des éléments nourriciers.
+- Nord, plaine et colline | Ce sont des symboles chimiques.
+- Nature, plante et kilo | Ce sont des symboles chimiques.
+= Les trois éléments majeurs pour les plantes.
+
+? 1 senegal | Où exploite-t-on des phosphates au Sénégal ?
++ À Taïba, dans la région de Thiès
+- À Dakar-Plateau | C’est un centre-ville.
+- À Gorée | C’est une petite île habitée.
+- À Ziguinchor-ville | Ce n’est pas le grand site exploité.
+= On en trouve aussi dans la région de Matam.
+
+? 1 plastiques | Le sigle PVC désigne :
++ le polychlorure de vinyle
+- un produit vaisselle | C’est un plastique.
+- un métal | C’est un plastique.
+- un engrais | C’est un plastique.
+= Tuyaux, fenêtres, câbles.
+
+? 1 plastiques | Pourquoi les sachets plastiques polluent-ils longtemps ?
++ Ils se dégradent très lentement
+- Ils fondent dans l’eau | Ils n’y sont pas solubles.
+- Ils sont vivants | Ce sont des polymères.
+- Ils deviennent du sable | Ils se cassent en très petits morceaux.
+= Les animaux qui les avalent peuvent en mourir.
+
+? 1 polymere | Le monomère est :
++ la petite molécule de départ
+- le plastique final | C’est le polymère.
+- la machine | C’est une molécule.
+- la couleur | C’est une molécule.
+= Des milliers de monomères s’attachent les uns aux autres.
+
+? 2 engrais | Pourquoi transforme-t-on le phosphate naturel ?
++ Il est presque insoluble, donc peu utile aux plantes
+- Il est trop sucré | Ce n’est pas la raison.
+- Il est radioactif au point de briller | Ce n’est pas la raison.
+- Il est trop léger | Ce n’est pas la raison.
+= On le traite par l’acide sulfurique pour le rendre assimilable.
+
+? 2 polymere | La formation du polyéthylène est une réaction de :
++ polyaddition
+- combustion | On brûlerait le gaz.
+- neutralisation | C’est une réaction acide-base.
+- distillation | C’est une séparation.
+= Les doubles liaisons s’ouvrent et les molécules s’accrochent.
+
+? 2 engrais | Quel danger présente un excès d’engrais ?
++ La pollution de l’eau et la prolifération d’algues
+- Le refroidissement du sol | Ce n’est pas l’effet.
+- La disparition du soleil | Ce n’est pas l’effet.
+- Aucun | La pollution est bien connue.
+= On parle d’eutrophisation.
+
+? 2 engrais | Un sac de 50 kg porte « 10-20-10 ». Combien de kg d’azote contient-il ?
+N 5
+= 10 % de 50 kg.
+
+? 2 plastiques | Quel plastique ramollit à la chaleur et peut être remoulé ?
++ Un thermoplastique
+- Un thermodurcissable | Il durcit pour toujours.
+- Le verre | Ce n’est pas un plastique.
+- La bakélite | Elle est thermodurcissable.
+= C’est ce qui permet de le recycler.
+
+? 3 polymere | La masse molaire d’un polyéthylène est 28 000 g/mol, celle du monomère 28 g/mol. Quel est le degré de polymérisation ?
+N 1000 ou 1 000
+= \(\frac{28\,000}{28}\).
+
+? 3 senegal | Quel est l’intérêt pour le pays de fabriquer de l’acide phosphorique et des engrais ?
++ Vendre un produit transformé, plus cher que le minerai
+- Vider les mines plus vite | Ce n’est pas un avantage.
+- Éviter toute pollution | Ces usines doivent au contraire la surveiller.
+- Supprimer l’agriculture | Les engrais servent à l’agriculture.
+= Cela crée aussi des emplois.
