@@ -1,0 +1,457 @@
+# Quiz de la page simulation/ – Seconde L, maths. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id seconde-l-maths
+@classe Seconde
+@series L
+@matiere Maths
+
+@chapitre calcul-r | Calculer avec les réels | fiches/seconde-l-maths/calcul-r.html | fiches/seconde-l-maths/calcul-r.html#entrainement | 
+@notion n1 | Fractions et puissances | 1. Fractions et puissances
+@notion n2 | Racines carrées | 2. Racines carrées
+@notion n3 | Développer et factoriser | 3. Développer et factoriser
+@notion n4 | Intervalles et valeur absolue | 4. Intervalles et valeur absolue
+@notion n5 | Équations et inéquations | 5. Équations et inéquations du premier degré
+
+? 1 n1 | Combien vaut \(2^3\times2^2\) ?
+N 32
+= \(2^{3+2}=2^5=32\).
+
+? 1 n1 | \(\frac12+\frac13=\)
++ \(\frac56\)
+- \(\frac25\) | On n’additionne pas les dénominateurs.
+- \(\frac16\) | C’est le produit.
+- \(\frac23\) | Il faut le même dénominateur.
+= \(\frac36+\frac26=\frac56\).
+
+? 1 n2 | \(\sqrt{49}=\)
+N 7
+= Car \(7^2=49\).
+
+? 1 n3 | Développez \((x+3)^2\).
++ \(x^2+6x+9\)
+- \(x^2+9\) | Le double produit \(2\times x\times3\) manque.
+- \(x^2+3x+9\) | Le double produit est \(6x\).
+- \(2x+6\) | C’est \(2(x+3)\).
+= \((a+b)^2=a^2+2ab+b^2\).
+
+? 1 n5 | Résolvez \(3x-6=0\). Combien vaut \(x\) ?
+N 2
+= \(3x=6\), donc \(x=2\).
+
+? 2 n2 | \(\sqrt{50}=\)
++ \(5\sqrt2\)
+- \(25\sqrt2\) | \(\sqrt{25}=5\).
+- \(2\sqrt5\) | Cela donne \(\sqrt{20}\).
+- \(25\) | C’est la moitié de 50, pas sa racine.
+= \(50=25\times2\).
+
+? 2 n3 | Factorisez \(x^2-16\).
++ \((x-4)(x+4)\)
+- \((x-4)^2\) | Cela donne \(x^2-8x+16\).
+- \((x-8)(x+8)\) | Cela donne \(x^2-64\).
+- \(x(x-16)\) | Cela donne \(x^2-16x\).
+= \(a^2-b^2=(a-b)(a+b)\).
+
+? 2 n4 | \([-1\,;4]\cap[2\,;7]=\)
++ \([2\,;4]\)
+- \([-1\,;7]\) | C’est la réunion.
+- \([4\,;7]\) | 5 n’est pas dans le premier.
+- \([-1\,;2]\) | 0 n’est pas dans le second.
+= L’intersection garde les nombres communs.
+
+? 2 n5 | Résolvez \(-2x<8\).
++ \(x>-4\)
+- \(x<-4\) | On divise par un nombre négatif : le sens change.
+- \(x>4\) | \(8\div(-2)=-4\).
+- \(x<4\) | Le signe et le sens sont faux.
+= Diviser par \(-2\) renverse l’inégalité.
+
+? 2 n4 | Combien vaut la distance entre \(-2\) et \(5\) ?
+N 7
+= \(\lvert5-(-2)\rvert=7\).
+
+? 3 n2 | \(\sqrt{(-5)^2}=\)
+N 5
+= \((-5)^2=25\) et \(\sqrt{25}=5\). Une racine n’est jamais négative.
+
+? 3 n4 | \(\lvert x-3\rvert\le2\) équivaut à :
++ \(1\le x\le5\)
+- \(x\le5\) | 0 convient ici, mais \(\lvert0-3\rvert=3\).
+- \(-2\le x\le2\) | On mesure la distance à 3, pas à 0.
+- \(3\le x\le5\) | On peut aussi être à gauche de 3.
+= À 2 au plus de 3 : de 1 à 5.
+
+@chapitre droites-plan | Les droites du plan | fiches/seconde-l-maths/droites-plan.html | fiches/seconde-l-maths/droites-plan.html#entrainement | 
+@notion n1 | Équation d’une droite | 1. Équation d'une droite
+@notion n2 | Parallèles et perpendiculaires | 2. Parallèles et perpendiculaires
+@notion n3 | Intersection | 3. Intersection
+@notion n4 | Distances et figures | 4. Distances et figures
+
+? 1 n1 | Quel est le coefficient directeur de \(y=3x-5\) ?
+N 3
+= Dans \(y=ax+b\), c’est \(a\).
+
+? 1 n1 | Où la droite \(y=2x+4\) coupe-t-elle l’axe des ordonnées ?
++ En \((0\,;4)\)
+- En \((4\,;0)\) | Sur l’axe des ordonnées, \(x=0\).
+- En \((0\,;2)\) | 2 est la pente.
+- En \((2\,;4)\) | Ce point n’est pas sur l’axe.
+= Pour \(x=0\), \(y=4\).
+
+? 1 n2 | Quelle droite est parallèle à \(y=2x+1\) ?
++ \(y=2x-7\)
+- \(y=-2x+1\) | La pente est différente.
+- \(y=x+1\) | La pente est différente.
+- \(y=\frac12x+1\) | La pente est différente.
+= Même coefficient directeur.
+
+? 1 n1 | Le point \((1\,;5)\) est-il sur la droite \(y=2x+3\) ?
++ Oui, car \(2\times1+3=5\)
+- Non, car \(1\ne5\) | On remplace \(x\) dans l’équation.
+- Non, car \(2+3=6\) | \(2+3=5\).
+- On ne peut pas savoir | Il suffit de calculer.
+= Ses coordonnées vérifient l’équation.
+
+? 1 n4 | \(A(2\,;1)\) et \(B(6\,;1)\). Combien vaut \(AB\) ?
+N 4
+= Même ordonnée : \(6-2=4\).
+
+? 2 n1 | \(A(1\,;2)\) et \(B(3\,;8)\). Quel est le coefficient directeur de \((AB)\) ?
+N 3
+= \(\frac{8-2}{3-1}=\frac62\).
+
+? 2 n2 | Quelle droite est perpendiculaire à \(y=2x\), dans un repère orthonormé ?
++ \(y=-\frac12x\)
+- \(y=-2x\) | \(2\times(-2)=-4\).
+- \(y=\frac12x\) | Le produit vaut 1, pas \(-1\).
+- \(y=2x+3\) | Elle est parallèle.
+= Le produit des pentes vaut \(-1\).
+
+? 2 n3 | Les droites \(y=x+1\) et \(y=-2x+7\) se coupent. Quelle est l’abscisse du point commun ?
+N 2
+= \(x+1=-2x+7\), donc \(3x=6\).
+
+? 2 n4 | \(A(1\,;3)\) et \(B(5\,;7)\). Quel est le milieu de \([AB]\) ?
++ \((3\,;5)\)
+- \((4\,;4)\) | Ce sont les différences.
+- \((6\,;10)\) | On a oublié de diviser par 2.
+- \((2\,;2)\) | On a pris la moitié des différences.
+= Moyenne des abscisses, moyenne des ordonnées.
+
+? 2 n1 | L’équation \(x=3\) est celle d’une droite :
++ verticale
+- horizontale | Ce serait \(y=3\).
+- qui passe par l’origine | Pour \(x=3\), on n’est pas en O.
+- de pente 3 | Une verticale n’a pas de pente.
+= Tous ses points ont l’abscisse 3.
+
+? 3 n4 | \(A(0\,;0)\) et \(B(3\,;4)\). Combien vaut \(AB\) ?
+N 5
+= \(\sqrt{3^2+4^2}=\sqrt{25}\).
+
+? 3 n2 | Comment montrer que trois points A, B, C sont alignés ?
++ Vérifier que \((AB)\) et \((AC)\) ont la même pente
+- Vérifier que \(AB=AC\) | Le triangle serait isocèle.
+- Vérifier qu’ils ont la même abscisse | Ce n’est qu’un cas particulier.
+- Regarder le dessin | Un dessin ne prouve rien.
+= Même pente et un point commun : même droite.
+
+@chapitre fonction-affine | La fonction affine | fiches/seconde-l-maths/fonction-affine.html | fiches/seconde-l-maths/fonction-affine.html#entrainement | 
+@notion n1 | Représenter | 1. Représenter
+@notion n2 | Trouver la fonction | 2. Déterminer une fonction affine
+@notion n3 | Signe et variations | 3. Signe et variations
+@notion n4 | Par morceaux | 4. Fonction affine par morceaux
+@notion n5 | Comparer deux tarifs | Méthode : comparer deux tarifs
+
+? 1 n1 | \(f(x)=2x+1\). Combien vaut \(f(3)\) ?
+N 7
+= \(2\times3+1\).
+
+? 1 n1 | La courbe d’une fonction affine est :
++ une droite
+- une parabole | C’est le second degré.
+- un cercle | Ce n’est pas une fonction affine.
+- un segment courbe | Elle n’est jamais courbe.
+= Deux points suffisent pour la tracer.
+
+? 1 n3 | \(f(x)=-3x+2\) est :
++ décroissante
+- croissante | Le coefficient \(-3\) est négatif.
+- constante | Ce serait \(a=0\).
+- croissante puis décroissante | Une droite ne change pas de sens.
+= Le signe de \(a\) donne la variation.
+
+? 1 n1 | Laquelle est une fonction linéaire ?
++ \(f(x)=5x\)
+- \(f(x)=5x+2\) | Elle est affine, mais \(b\ne0\).
+- \(f(x)=5\) | Elle est constante.
+- \(f(x)=x^2\) | Elle n’est pas affine.
+= Linéaire : \(b=0\).
+
+? 1 n3 | Pour quelle valeur de \(x\) a-t-on \(2x-8=0\) ?
+N 4
+= \(2x=8\).
+
+? 2 n2 | \(f(1)=5\) et \(f(4)=14\). Combien vaut le coefficient directeur ?
+N 3
+= \(\frac{14-5}{4-1}=\frac93\).
+
+? 2 n2 | \(f(x)=3x+b\) et \(f(2)=10\). Combien vaut \(b\) ?
+N 4
+= \(6+b=10\).
+
+? 2 n3 | Pour quels \(x\) a-t-on \(2x-6>0\) ?
++ \(x>3\)
+- \(x<3\) | Pour \(x=0\), on trouve \(-6\).
+- \(x>6\) | \(6\div2=3\).
+- \(x>-3\) | Pour \(x=0\), on trouve \(-6\).
+= \(2x>6\).
+
+? 2 n4 | L’eau coûte 200 F le m³ jusqu’à 20 m³. Combien coûtent 15 m³, en francs ?
+N 3000 ou 3 000
+= \(15\times200\).
+
+? 2 n5 | Taxi A : 500 F + 100 F/km. Taxi B : 200 F/km. Pour 3 km, lequel est le moins cher ?
++ Le taxi B
+- Le taxi A | Il coûte 800 F, contre 600 F.
+- Ils coûtent pareil | C’est vrai à 5 km.
+- On ne peut pas savoir | Il suffit de calculer.
+= A : \(500+300=800\) F ; B : \(600\) F.
+
+? 3 n4 | Jusqu’à 20 m³ : 200 F le m³ ; au-delà : 700 F pour chaque m³ en plus. Combien coûtent 25 m³, en francs ?
+N 7500 ou 7 500
+= \(20\times200+5\times700=4\,000+3\,500\).
+
+? 3 n5 | Taxi A : 500 F + 100 F/km. Taxi B : 200 F/km. À partir de combien de km A et B coûtent-ils pareil ?
+N 5
+= \(500+100x=200x\), donc \(100x=500\).
+
+@chapitre lectures-graphiques | Lire un graphique | fiches/seconde-l-maths/lectures-graphiques.html | fiches/seconde-l-maths/lectures-graphiques.html#entrainement | 
+@notion n1 | Lire une courbe | 1. Lire une courbe
+@notion n2 | Comparer deux courbes | 2. Comparer deux courbes
+@notion n3 | Interpoler | 3. L'interpolation linéaire
+@notion n4 | Interpoler dans l’autre sens | 4. Interpoler dans l'autre sens
+@notion n5 | L’essentiel | À retenir
+
+? 1 n5 | Pour lire l’image de 2, on part :
++ de 2 sur l’axe horizontal
+- de 2 sur l’axe vertical | On trouverait les antécédents.
+- de l’origine | On part de la valeur donnée.
+- du point le plus haut | Il donne le maximum.
+= On monte à la courbe, puis on lit \(y\).
+
+? 1 n5 | Pour trouver les antécédents de 3, on part :
++ de 3 sur l’axe vertical
+- de 3 sur l’axe horizontal | On trouverait l’image.
+- du titre | Il ne donne pas de valeur.
+- du point le plus bas | Il donne le minimum.
+= On rejoint la courbe et on lit \(x\).
+
+? 1 n1 | Le point \((2\,;5)\) est sur la courbe de \(f\). On sait que :
++ \(f(2)=5\)
+- \(f(5)=2\) | L’abscisse est le nombre de départ.
+- \(f(2)=2\) | L’ordonnée est 5.
+- \(f(0)=5\) | L’abscisse est 2.
+= L’ordonnée est l’image de l’abscisse.
+
+? 1 n1 | Une courbe qui monte de gauche à droite montre une fonction :
++ croissante
+- décroissante | Elle descendrait.
+- constante | Elle serait horizontale.
+- impossible | C’est très courant.
+= Quand \(x\) augmente, \(f(x)\) augmente.
+
+? 1 n1 | Le point le plus haut d’une courbe donne :
++ le maximum
+- le minimum | C’est le point le plus bas.
+- la moyenne | Elle ne se lit pas ainsi.
+- l’origine | C’est le point \((0\,;0)\).
+= Son ordonnée est la plus grande valeur.
+
+? 2 n2 | Les solutions de \(f(x)=g(x)\) sont :
++ les abscisses des points communs aux deux courbes
+- les ordonnées de ces points | On cherche des valeurs de \(x\).
+- les maximums | Ils ne concernent pas l’égalité.
+- toujours deux nombres | Il peut y en avoir zéro ou plus.
+= Au point commun, les deux images sont égales.
+
+? 2 n2 | \(f(x)>g(x)\) correspond aux endroits où :
++ la courbe de \(f\) est au-dessus de celle de \(g\)
+- la courbe de \(f\) est en dessous | Ce serait \(f(x)<g(x)\).
+- les courbes se croisent | Ce serait l’égalité.
+- \(f\) est croissante | On ne parle pas de variation.
+= Plus haut veut dire plus grand.
+
+? 2 n3 | Un enfant mesure 80 cm à 2 ans et 90 cm à 3 ans. Quelle taille estime-t-on à 2 ans et demi, en cm ?
+N 85
+= Au milieu du temps, au milieu des tailles.
+
+? 2 n3 | Une valeur trouvée par interpolation est :
++ approchée
+- toujours exacte | On remplace la courbe par un segment.
+- toujours fausse | Elle est souvent proche.
+- négative | Ce n’est pas la règle.
+= On écrit « environ ».
+
+? 2 n4 | Une ville passe de 40 000 habitants en 2010 à 50 000 en 2020. En quelle année en avait-elle environ 45 000 ?
+N 2015
+= À mi-chemin de la hausse, à mi-chemin du temps.
+
+? 3 n3 | \(f(10)=100\) et \(f(20)=160\). Quelle valeur estime-t-on pour \(f(15)\) ?
+N 130
+= \(100+\frac{60}{10}\times5\).
+
+? 3 n5 | On connaît une population jusqu’en 2023 et l’on prédit celle de 2060. Que fait-on ?
++ Une extrapolation, plus risquée
+- Une interpolation | 2060 est en dehors des données.
+- Une lecture exacte | L’avenir n’est pas mesuré.
+- Une moyenne | On prolonge une tendance.
+= Rien ne garantit que la tendance continue.
+
+@chapitre proportionnalite | Proportionnalité et pourcentages | fiches/seconde-l-maths/proportionnalite.html | fiches/seconde-l-maths/proportionnalite.html#entrainement | 
+@notion n1 | Reconnaître | 1. Reconnaître la proportionnalité
+@notion n2 | Pourcentages | 2. Pourcentages
+@notion n3 | Échelles | 3. Échelles
+@notion n4 | Vitesse | 4. Mouvement uniforme
+@notion n5 | Les pièges | Pièges à éviter
+
+? 1 n1 | 3 kg de riz coûtent 1 500 F. Combien coûtent 5 kg, en francs ?
+N 2500 ou 2 500
+= 1 kg coûte 500 F, et \(5\times500=2\,500\).
+
+? 1 n2 | Combien font 20 % de 8 000 F, en francs ?
+N 1600 ou 1 600
+= \(8\,000\times0{,}2\).
+
+? 1 n4 | Une voiture roule à 80 km/h pendant 3 h. Combien de km parcourt-elle ?
+N 240
+= \(d=v\times t\).
+
+? 1 n1 | Sur un graphique, une situation proportionnelle donne :
++ une droite qui passe par l’origine
+- une courbe | Les points sont alignés.
+- une droite horizontale | \(y\) ne changerait pas.
+- une droite qui ne passe pas par l’origine | Il y aurait une part fixe.
+= Pour 0 kg, on paie 0 F.
+
+? 1 n2 | Augmenter un prix de 10 %, c’est le multiplier par :
++ 1,10
+- 0,10 | On obtiendrait la hausse seule.
+- 0,90 | C’est une baisse de 10 %.
+- 10 | Le prix serait dix fois plus grand.
+= \(1+\frac{10}{100}\).
+
+? 2 n2 | Un article de 10 000 F baisse de 25 %. Quel est le nouveau prix, en francs ?
+N 7500 ou 7 500
+= \(10\,000\times0{,}75\).
+
+? 2 n3 | Sur une carte au 1/100 000, 1 cm représente :
++ 1 km
+- 100 m | \(100\,000\) cm font \(1\,000\) m.
+- 10 km | C’est l’échelle 1/1 000 000.
+- 100 km | C’est bien trop grand.
+= \(100\,000\) cm \(=1\,000\) m \(=1\) km.
+
+? 2 n4 | 2 h 30 min, en heures décimales, font :
++ 2,5 h
+- 2,3 h | 30 minutes font une demi-heure.
+- 2,30 h | C’est le même nombre que 2,3.
+- 230 h | Ce n’est pas une conversion.
+= \(30\div60=0{,}5\).
+
+? 2 n2 | Dans une classe de 40 élèves, 24 sont des filles. Quel est le pourcentage de filles ?
+N 60
+= \(\frac{24}{40}\times100\).
+
+? 2 n5 | Un prix augmente de 20 %, puis baisse de 20 %. À la fin, il est :
++ un peu plus bas qu’au départ
+- égal au départ | \(1{,}2\times0{,}8=0{,}96\).
+- plus haut qu’au départ | \(0{,}96\) est plus petit que 1.
+- nul | Il baisse seulement de 4 %.
+= La baisse porte sur un prix plus grand.
+
+? 3 n2 | Après une remise de 20 %, un sac coûte 8 000 F. Quel était son prix, en francs ?
+N 10000 ou 10 000
+= \(x\times0{,}8=8\,000\).
+
+? 3 n5 | On fait 120 km à 60 km/h, puis le retour à 40 km/h. Quelle est la vitesse moyenne, en km/h ?
+N 48
+= 240 km en \(2+3=5\) h : \(240\div5=48\), et non 50.
+
+@chapitre statistique | La statistique | fiches/seconde-l-maths/statistique.html | fiches/seconde-l-maths/statistique.html#entrainement | 
+@notion n1 | Série discrète | 1. Série discrète
+@notion n2 | Séries en classes | 2. Série groupée en classes
+@notion n3 | Choisir et interpréter | 3. Choisir et interpréter
+@notion n4 | Le diagramme circulaire | Méthode : diagramme circulaire
+@notion n5 | Le vocabulaire | Vocabulaire clé
+
+? 1 n1 | Notes : 8, 10, 12. Quelle est la moyenne ?
+N 10
+= \((8+10+12)\div3\).
+
+? 1 n1 | Le mode est la valeur :
++ la plus fréquente
+- la plus grande | C’est le maximum.
+- du milieu | C’est la médiane.
+- la plus petite | C’est le minimum.
+= Celle qui a le plus grand effectif.
+
+? 1 n1 | Notes rangées : 5, 9, 11, 14, 18. Quelle est la médiane ?
+N 11
+= C’est la valeur du milieu : deux en dessous, deux au-dessus.
+
+? 1 n5 | La couleur préférée est un caractère :
++ qualitatif
+- quantitatif | Ce n’est pas un nombre.
+- continu | Il faut des nombres.
+- impossible à étudier | On peut compter les réponses.
+= Il ne se mesure pas.
+
+? 1 n1 | 6 élèves sur 20 ont eu 12. Quelle est la fréquence, en % ?
+N 30
+= \(\frac6{20}\times100\).
+
+? 2 n2 | Quel est le centre de la classe \([10\,;20[\) ?
+N 15
+= \((10+20)\div2\).
+
+? 2 n4 | Dans un diagramme circulaire, quel angle représente 25 %, en degrés ?
+N 90
+= \(360\times0{,}25\).
+
+? 2 n1 | 3 élèves ont 8 et 2 élèves ont 13. Quelle est la moyenne ?
+N 10
+= \((3\times8+2\times13)\div5=50\div5\).
+
+? 2 n3 | L’écart-type mesure :
++ la dispersion autour de la moyenne
+- la plus grande valeur | C’est le maximum.
+- le nombre d’élèves | C’est l’effectif total.
+- la valeur du milieu | C’est la médiane.
+= Petit écart-type : valeurs regroupées.
+
+? 2 n1 | Quelle est l’étendue de la série 4, 7, 9, 15 ?
+N 11
+= \(15-4\).
+
+? 3 n3 | Deux classes ont 10 de moyenne. Écarts-types : A 1,5 et B 5. Laquelle est la plus homogène ?
++ La classe A
+- La classe B | Son écart-type est plus grand.
+- Aucune différence | La dispersion est différente.
+- On ne peut pas savoir | L’écart-type le dit.
+= Les notes de A sont proches de 10.
+
+? 3 n3 | Salaires d’une petite entreprise : quatre à 100 000 F et un à 2 000 000 F. Quel nombre décrit le mieux un salaire courant ?
++ La médiane
+- La moyenne | Le très gros salaire la tire vers le haut.
+- L’étendue | Elle mesure un écart.
+- Le maximum | Un seul l’a.
+= Médiane 100 000 F, moyenne 480 000 F.

@@ -1,0 +1,1180 @@
+# Quiz de la page simulation/ – Seconde S, maths. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id seconde-s-maths
+@classe Seconde
+@series S
+@matiere Maths
+
+@chapitre calcul-dans-r | Calcul dans ℝ | fiches/seconde-s-maths/calcul-dans-r.html | fiches/seconde-s-maths/calcul-dans-r.html#entrainement | 
+@notion n1 | Ensembles de nombres | 1. Les ensembles de nombres
+@notion n2 | Puissances | 2. Puissances d'un réel
+@notion n3 | Radicaux | 3. Calculer avec les radicaux
+@notion n4 | Valeur absolue | 4. La valeur absolue et la distance
+@notion n5 | Les pièges | Pièges à éviter
+
+? 1 n1 | Quel nombre est irrationnel ?
++ \(\sqrt2\)
+- \(\frac13\) | C’est une fraction.
+- \(0{,}25\) | C’est \(\frac14\).
+- \(-7\) | C’est un entier relatif.
+= Il ne s’écrit pas comme une fraction d’entiers.
+
+? 1 n2 | \(10^{-2}=\)
++ \(0{,}01\)
+- \(-100\) | Un exposant négatif ne rend pas le nombre négatif.
+- \(-20\) | Ce n’est pas un produit.
+- \(100\) | C’est \(10^2\).
+= \(10^{-2}=\frac1{100}\).
+
+? 1 n3 | \(\sqrt3\times\sqrt{12}=\)
+N 6
+= \(\sqrt{36}\).
+
+? 1 n4 | \(\lvert-8\rvert=\)
+N 8
+= C’est la distance entre \(-8\) et 0.
+
+? 1 n2 | \((3^2)^3=\)
++ \(3^6\)
+- \(3^5\) | On multiplie les exposants.
+- \(3^8\) | \(2\times3=6\).
+- \(9^6\) | \(9^3\) serait juste.
+= \((a^n)^p=a^{np}\).
+
+? 2 n3 | \(5\sqrt3-2\sqrt3=\)
++ \(3\sqrt3\)
+- \(3\) | On garde le radical.
+- \(7\sqrt3\) | On soustrait.
+- \(3\sqrt0\) | On ne soustrait pas sous le radical.
+= Comme \(5x-2x=3x\).
+
+? 2 n4 | Combien de solutions a \(\lvert x-2\rvert=5\) ?
+N 2
+= \(-3\) et 7.
+
+? 2 n2 | L’écriture scientifique de \(0{,}00045\) est :
++ \(4{,}5\times10^{-4}\)
+- \(45\times10^{-5}\) | Il faut un nombre entre 1 et 10.
+- \(4{,}5\times10^{4}\) | Le nombre est petit : exposant négatif.
+- \(0{,}45\times10^{-3}\) | Il faut un nombre entre 1 et 10.
+= Un seul chiffre non nul avant la virgule.
+
+? 2 n5 | \(\sqrt{9+16}=\)
+N 5
+= On calcule d’abord \(25\) ; ce n’est pas \(3+4\).
+
+? 2 n3 | Pour enlever le radical du dénominateur de \(\frac1{\sqrt5-\sqrt3}\), on multiplie haut et bas par :
++ \(\sqrt5+\sqrt3\)
+- \(\sqrt5-\sqrt3\) | Il resterait un radical.
+- \(\sqrt{15}\) | Il resterait des radicaux.
+- \(2\) | Le radical resterait.
+= Le dénominateur devient \(5-3=2\).
+
+? 3 n5 | \(\sqrt{(2-\sqrt7)^2}=\)
++ \(\sqrt7-2\)
+- \(2-\sqrt7\) | Ce nombre est négatif.
+- \(\sqrt7+2\) | On ne change pas les deux signes.
+- \(-5\) | Une racine n’est jamais négative.
+= C’est \(\lvert2-\sqrt7\rvert\), et \(\sqrt7>2\).
+
+? 3 n4 | L’équation \(\lvert x-1\rvert=-3\) :
++ n’a aucune solution
+- a pour solution \(-2\) | \(\lvert-3\rvert=3\).
+- a deux solutions | Ce serait vrai avec 3.
+- a pour solution 4 | \(\lvert3\rvert=3\).
+= Une valeur absolue n’est jamais négative.
+
+@chapitre intervalles-calcul-approche | Intervalles et calcul approché | fiches/seconde-s-maths/intervalles-calcul-approche.html | fiches/seconde-s-maths/intervalles-calcul-approche.html#entrainement | 
+@notion n1 | Les intervalles | 1. Représenter les intervalles
+@notion n2 | Quatre écritures | 2. Quatre écritures pour un même intervalle
+@notion n3 | Encadrer et arrondir | 3. Encadrer et arrondir
+@notion n4 | L’incertitude | 4. L'incertitude dans la vie courante
+@notion n5 | Les formules | Formules à connaître
+
+? 1 n1 | \([2\,;5[\) contient :
++ 2, mais pas 5
+- 5, mais pas 2 | Le crochet de 5 est tourné vers l’extérieur.
+- 2 et 5 | 5 est exclu.
+- ni 2 ni 5 | 2 est compris.
+= Crochet tourné vers l’intérieur : la borne est prise.
+
+? 1 n1 | L’ensemble des \(x\ge3\) s’écrit :
++ \([3\,;+\infty[\)
+- \(]3\,;+\infty[\) | 3 est compris.
+- \(]-\infty\,;3]\) | Ce sont les \(x\le3\).
+- \([3\,;+\infty]\) | L’infini a toujours un crochet ouvert.
+= On part de 3 et on ne s’arrête pas.
+
+? 1 n2 | Quel est le centre de \([1\,;7]\) ?
+N 4
+= \((1+7)\div2\).
+
+? 1 n3 | Quel est l’arrondi de \(3{,}867\) à deux chiffres après la virgule ?
+N 3,87
+= Le chiffre suivant est 7 : on augmente.
+
+? 1 n1 | \([0\,;4]\cap[3\,;9]=\)
++ \([3\,;4]\)
+- \([0\,;9]\) | C’est la réunion.
+- \([4\,;9]\) | 9 n’est pas dans le premier.
+- \([0\,;3]\) | 1 n’est pas dans le second.
+= La partie commune.
+
+? 2 n2 | \([1\,;7]\) se traduit par :
++ \(\lvert x-4\rvert\le3\)
+- \(\lvert x-3\rvert\le4\) | Cela donne \([-1\,;7]\).
+- \(\lvert x\rvert\le7\) | Cela donne \([-7\,;7]\).
+- \(\lvert x-4\rvert\le6\) | Le rayon est la moitié de 6.
+= Centre 4, rayon 3.
+
+? 2 n3 | La partie entière de \(-2{,}3\) est :
++ \(-3\)
+- \(-2\) | \(-2\) est plus grand que \(-2{,}3\).
+- \(2\) | Le nombre est négatif.
+- \(0\) | Il faut le plus grand entier inférieur ou égal.
+= \(-3\le-2{,}3<-2\).
+
+? 2 n5 | \(2\le x\le3\) et \(4\le y\le6\). Alors \(x+y\) est entre 6 et :
+N 9
+= On ajoute les bornes : \(3+6\).
+
+? 2 n4 | Une longueur vaut 12,4 cm à 0,1 cm près. Elle est entre :
++ 12,3 cm et 12,5 cm
+- 12 cm et 13 cm | L’incertitude est de 0,1 cm.
+- 12,4 cm et 12,5 cm | Elle peut aussi être plus petite.
+- 12,39 cm et 12,41 cm | L’incertitude serait de 0,01 cm.
+= On enlève et on ajoute 0,1.
+
+? 2 n5 | \(1\le y\le3\). Alors :
++ \(-3\le-y\le-1\)
+- \(-1\le-y\le-3\) | \(-1\) est plus grand que \(-3\).
+- \(1\le-y\le3\) | Le signe a changé.
+- \(-3\le-y\le1\) | \(-y\) est toujours négatif ici.
+= Multiplier par \(-1\) renverse l’ordre.
+
+? 3 n5 | \(5\le x\le6\) et \(1\le y\le3\). Un encadrement de \(x-y\) est :
++ \(2\le x-y\le5\)
+- \(4\le x-y\le3\) | On ne soustrait pas borne à borne.
+- \(3\le x-y\le4\) | Avec \(x=5\) et \(y=3\), on trouve 2.
+- \(6\le x-y\le9\) | C’est \(x+y\).
+= Plus petit : \(5-3\) ; plus grand : \(6-1\).
+
+? 3 n5 | \(-3\le x\le2\). Que peut-on dire de \(x^2\) ?
++ \(0\le x^2\le9\)
+- \(9\le x^2\le4\) | 9 est plus grand que 4.
+- \(4\le x^2\le9\) | Pour \(x=0\), on trouve 0.
+- \(-9\le x^2\le4\) | Un carré n’est jamais négatif.
+= \(x\) passe par 0, et \((-3)^2=9\).
+
+@chapitre calcul-vectoriel | Calcul vectoriel | fiches/seconde-s-maths/calcul-vectoriel.html | fiches/seconde-s-maths/calcul-vectoriel.html#entrainement | 
+@notion n1 | Additionner | 1. Additionner deux vecteurs
+@notion n2 | Multiplier par un réel | 2. Multiplier un vecteur par un réel
+@notion n3 | Décomposer | 3. Décomposer un vecteur
+@notion n4 | Démontrer | 4. Démontrer avec les vecteurs
+@notion n5 | Les pièges | Pièges à éviter
+
+? 1 n1 | \(\vec{AB}+\vec{BC}=\)
++ \(\vec{AC}\)
+- \(\vec{CA}\) | On part de A et on arrive en C.
+- \(\vec0\) | Il faudrait revenir en A.
+- \(\vec{BB}\) | C’est le vecteur nul.
+= C’est la relation de Chasles.
+
+? 1 n1 | Le vecteur opposé à \(\vec{AB}\) est :
++ \(\vec{BA}\)
+- \(\vec{AB}\) | C’est lui-même.
+- \(\vec{AA}\) | C’est le vecteur nul.
+- \(2\vec{AB}\) | Il a le même sens.
+= Même longueur, sens contraire.
+
+? 1 n4 | \(I\) est le milieu de \([AB]\). Alors :
++ \(\vec{AI}=\vec{IB}\)
+- \(\vec{IA}=\vec{IB}\) | Leurs sens sont contraires.
+- \(\vec{AI}=\vec{AB}\) | Il manque \(\frac12\).
+- \(\vec{AI}=\vec{BI}\) | Leurs sens sont contraires.
+= On fait deux fois le même chemin.
+
+? 1 n2 | Le vecteur \(-3\vec u\) a, par rapport à \(\vec u\) :
++ un sens contraire et une longueur triple
+- le même sens et une longueur triple | Le coefficient est négatif.
+- une autre direction | La direction est la même.
+- la même longueur | Elle est multipliée par 3.
+= Le signe donne le sens, la valeur donne la longueur.
+
+? 1 n4 | Deux vecteurs \(\vec u\) et \(3\vec u\) (non nuls) sont :
++ colinéaires
+- perpendiculaires | Ils ont la même direction.
+- égaux | Leurs longueurs sont différentes.
+- opposés | Ils ont le même sens.
+= L’un est un multiple de l’autre.
+
+? 2 n5 | \(\vec{AB}=\vec{DC}\) (points non alignés). Quel quadrilatère est un parallélogramme ?
++ \(ABCD\)
+- \(ABDC\) | Ce serait \(\vec{AB}=\vec{CD}\).
+- \(ACBD\) | L’ordre des lettres est faux.
+- \(ADBC\) | L’ordre des lettres est faux.
+= Attention à l’ordre des lettres.
+
+? 2 n4 | Pour prouver que A, B et C sont alignés, on montre que :
++ \(\vec{AC}=k\,\vec{AB}\)
+- \(AB=AC\) | Le triangle serait isocèle.
+- \(\vec{AB}+\vec{BC}=\vec{AC}\) | C’est toujours vrai.
+- \(\vec{AB}=\vec0\) | A et B seraient confondus.
+= Vecteurs colinéaires avec un point commun.
+
+? 2 n2 | \(\lVert\vec u\rVert=4\). Combien vaut \(\lVert-2\vec u\rVert\) ?
+N 8
+= Une longueur est positive : \(2\times4\).
+
+? 2 n1 | \(ABCD\) est un parallélogramme. \(\vec{AB}+\vec{AD}=\)
++ \(\vec{AC}\)
+- \(\vec{BD}\) | C’est l’autre diagonale.
+- \(\vec{CA}\) | Le sens est contraire.
+- \(\vec0\) | La somme n’est pas nulle.
+= La diagonale qui part de A.
+
+? 2 n3 | \(\vec{AB}\) en fonction de \(\vec{OA}\) et \(\vec{OB}\) :
++ \(\vec{OB}-\vec{OA}\)
+- \(\vec{OA}-\vec{OB}\) | C’est \(\vec{BA}\).
+- \(\vec{OA}+\vec{OB}\) | Il faut une différence.
+- \(\vec{AO}-\vec{OB}\) | Il faut \(\vec{AO}+\vec{OB}\).
+= \(\vec{AO}+\vec{OB}\), avec \(\vec{AO}=-\vec{OA}\).
+
+? 3 n3 | \(\vec{BM}=\frac13\vec{BC}\). Alors \(\vec{AM}=\)
++ \(\frac23\vec{AB}+\frac13\vec{AC}\)
+- \(\frac13\vec{AB}+\frac23\vec{AC}\) | M est plus proche de B.
+- \(\vec{AB}+\frac13\vec{AC}\) | \(\vec{BC}=\vec{AC}-\vec{AB}\).
+- \(\frac13\vec{AB}+\frac13\vec{AC}\) | La somme des coefficients doit être 1.
+= \(\vec{AB}+\frac13(\vec{AC}-\vec{AB})\).
+
+? 3 n5 | \(\lVert\vec u\rVert=3\) et \(\lVert\vec v\rVert=4\). La longueur de \(\vec u+\vec v\) est :
++ au plus 7, selon l’angle entre eux
+- toujours 7 | Seulement s’ils ont le même sens.
+- toujours 5 | Seulement s’ils sont perpendiculaires.
+- toujours 1 | Seulement s’ils sont de sens contraires.
+= On n’ajoute pas simplement les longueurs.
+
+@chapitre barycentre | Le barycentre | fiches/seconde-s-maths/barycentre.html | fiches/seconde-s-maths/barycentre.html#entrainement | 
+@notion n1 | L’idée | 1. L'idée : une balance en équilibre
+@notion n2 | Deux points | 2. Barycentre de deux points
+@notion n3 | Trois points | 3. Barycentre de trois points
+@notion n4 | Réduire une somme | 4. Réduire une somme de vecteurs
+@notion n5 | L’essentiel | À retenir
+
+? 1 n5 | Le barycentre de \((A,a)\) et \((B,b)\) existe si :
++ \(a+b\ne0\)
+- \(a=b\) | Ce n’est pas nécessaire.
+- \(a>0\) seulement | Un poids peut être négatif.
+- \(A=B\) | Ce n’est pas la condition.
+= La somme des coefficients ne doit pas être nulle.
+
+? 1 n5 | Le barycentre de \((A,1)\) et \((B,1)\) est :
++ le milieu de \([AB]\)
+- A | B a le même poids.
+- B | A a le même poids.
+- il n’existe pas | \(1+1=2\).
+= Poids égaux : équilibre au milieu.
+
+? 1 n1 | On pose 3 kg en A et 1 kg en B. L’équilibre se fait :
++ plus près de A
+- plus près de B | Le poids le plus lourd attire l’équilibre.
+- au milieu | Les poids sont différents.
+- en dehors de \([AB]\) | Les deux poids sont positifs.
+= Comme une balance ou une balançoire.
+
+? 1 n5 | Le barycentre de deux points distincts A et B est toujours :
++ sur la droite \((AB)\)
+- entre A et B | Il peut être dehors si un poids est négatif.
+- en dehors de \((AB)\) | Il est sur cette droite.
+- le milieu | Seulement si les poids sont égaux.
+= Même direction que \(\vec{AB}\).
+
+? 1 n3 | Trois points de même poids : leur barycentre est :
++ le centre de gravité du triangle
+- un sommet | Aucun sommet ne pèse plus.
+- le milieu d’un côté | Le troisième point compte aussi.
+- le centre du cercle circonscrit | C’est un autre point en général.
+= Le point de rencontre des médianes.
+
+? 2 n2 | \(G\) est le barycentre de \((A,3)\) et \((B,1)\). \(\vec{AG}=\)
++ \(\frac14\vec{AB}\)
+- \(\frac34\vec{AB}\) | Au numérateur, on met le poids de B.
+- \(\frac13\vec{AB}\) | On divise par la somme 4.
+- \(3\vec{AB}\) | G est entre A et B.
+= \(\vec{AG}=\frac b{a+b}\vec{AB}\).
+
+? 2 n2 | \(AB=10\) cm et \(G\) est le barycentre de \((A,2)\) et \((B,3)\). Combien vaut \(AG\), en cm ?
+N 6
+= \(\frac35\times10\).
+
+? 2 n5 | \((A,2)\) et \((B,6)\) ont le même barycentre que :
++ \((A,1)\) et \((B,3)\)
+- \((A,6)\) et \((B,2)\) | Les poids sont échangés.
+- \((A,2)\) et \((B,3)\) | Il faut diviser les deux poids.
+- \((A,1)\) et \((B,1)\) | Le rapport a changé.
+= On peut diviser tous les poids par un même nombre.
+
+? 2 n4 | \(G\) barycentre de \((A,2)\) et \((B,1)\). \(2\vec{MA}+\vec{MB}=\)
++ \(3\vec{MG}\)
+- \(\vec{MG}\) | On met la somme des poids.
+- \(2\vec{MG}\) | \(2+1=3\).
+- \(3\vec{GM}\) | Le sens est contraire.
+= \((a+b)\vec{MG}\).
+
+? 2 n3 | On remplace A (poids 2) et B (poids 1) par leur barycentre H. Quel poids donne-t-on à H ?
+N 3
+= La somme des deux poids.
+
+? 3 n2 | \(G\) est le barycentre de \((A,-1)\) et \((B,3)\). Où est-il ?
++ Sur \((AB)\), au-delà de B
+- Entre A et B | Les poids sont de signes contraires.
+- Sur \((AB)\), au-delà de A | Il est du côté du plus grand poids.
+- Il n’existe pas | \(-1+3=2\).
+= \(\vec{AG}=\frac32\vec{AB}\).
+
+? 3 n4 | \(3\,MG=9\) cm, avec \(G\) fixe. L’ensemble des points \(M\) est :
++ le cercle de centre G et de rayon 3 cm
+- le cercle de centre G et de rayon 9 cm | \(MG=9\div3\).
+- une droite | Les points sont à égale distance de G.
+- le seul point G | \(MG\) n’est pas nul.
+= Tous les points à 3 cm de G.
+
+@chapitre reperage-droites | Repérage et droites | fiches/seconde-s-maths/reperage-droites.html | fiches/seconde-s-maths/reperage-droites.html#entrainement | 
+@notion n1 | Coordonnées | 1. Coordonnées d'un point et d'un vecteur
+@notion n2 | Le déterminant | 2. Le déterminant, outil de colinéarité
+@notion n3 | Équation d’une droite | 3. Trouver l'équation d'une droite
+@notion n4 | Équations paramétriques | 4. Équations paramétriques
+@notion n5 | Changer d’origine | 5. Changer d'origine
+
+? 1 n1 | \(A(1\,;1)\) et \(B(5\,;4)\). \(\vec{AB}\) a pour coordonnées :
++ \((4\,;3)\)
+- \((6\,;5)\) | On soustrait.
+- \((-4\,;-3)\) | C’est \(\vec{BA}\).
+- \((3\,;2{,}5)\) | C’est le milieu.
+= Arrivée moins départ.
+
+? 1 n1 | \(A(2\,;6)\) et \(B(4\,;10)\). Quelle est l’ordonnée du milieu ?
+N 8
+= \((6+10)\div2\).
+
+? 1 n3 | La droite \(y=4\) est :
++ horizontale
+- verticale | Ce serait \(x=4\).
+- oblique | La pente est nulle.
+- un point | C’est une droite.
+= Tous ses points ont l’ordonnée 4.
+
+? 1 n3 | Deux droites de même coefficient directeur sont :
++ parallèles
+- perpendiculaires | Le produit des pentes serait \(-1\).
+- toujours confondues | Elles peuvent être distinctes.
+- sécantes en un seul point | Elles ont la même direction.
+= \(m=m'\).
+
+? 1 n2 | Deux vecteurs sont colinéaires si leur déterminant est égal à :
+N 0
+= \(xy'-yx'=0\).
+
+? 2 n2 | Quel est le déterminant de \(\vec u(2\,;1)\) et \(\vec v(3\,;4)\) ?
+N 5
+= \(2\times4-1\times3\).
+
+? 2 n3 | Un vecteur directeur de \(2x+3y-1=0\) est :
++ \((-3\,;2)\)
+- \((2\,;3)\) | C’est un vecteur normal.
+- \((3\,;2)\) | Le signe est faux.
+- \((2\,;-1)\) | On n’utilise pas la constante.
+= Pour \(ax+by+c=0\) : \((-b\,;a)\).
+
+? 2 n4 | \(x=1+3t\) et \(y=2-t\). Quel point obtient-on pour \(t=0\) ?
++ \((1\,;2)\)
+- \((3\,;-1)\) | C’est le vecteur directeur.
+- \((4\,;1)\) | C’est pour \(t=1\).
+- \((0\,;0)\) | On remplace \(t\), pas \(x\).
+= On lit les constantes.
+
+? 2 n3 | Le point \((7\,;0)\) est-il sur la droite \(x+3y-7=0\) ?
++ Oui
+- Non, car \(0\ne7\) | On remplace les deux coordonnées.
+- Non, car \(7+3=10\) | \(3\times0=0\).
+- On ne peut pas savoir | Le calcul le dit.
+= \(7+0-7=0\).
+
+? 2 n1 | Sur une droite graduée, \(x_A=5\) et \(x_B=2\). Combien vaut \(\overline{AB}\) ?
+N -3
+= \(2-5\) : la mesure algébrique garde le signe.
+
+? 3 n4 | \(x=1+3t\), \(y=2-t\). Quelle équation cartésienne obtient-on ?
++ \(x+3y-7=0\)
+- \(x-3y+5=0\) | Avec \(t=1\), le point \((4\,;1)\) ne convient pas.
+- \(3x-y-1=0\) | Avec \(t=1\), le point \((4\,;1)\) ne convient pas.
+- \(x+y-3=0\) | Avec \(t=1\), le point \((4\,;1)\) ne convient pas.
+= \(t=2-y\), donc \(x=1+3(2-y)\).
+
+? 3 n5 | Nouvelle origine \(\Omega(2\,;1)\). La courbe \(y=(x-2)^2+1\) devient :
++ \(Y=X^2\)
+- \(Y=X^2+1\) | 1 est absorbé par \(Y=y-1\).
+- \(Y=(X-2)^2\) | 2 est absorbé par \(X=x-2\).
+- \(Y=X^2-3\) | Aucune constante ne reste.
+= \(X=x-2\) et \(Y=y-1\).
+
+@chapitre produit-scalaire | Le produit scalaire | fiches/seconde-s-maths/produit-scalaire.html | fiches/seconde-s-maths/produit-scalaire.html#entrainement | 
+@notion n1 | La définition | 1. Comprendre la définition
+@notion n2 | Calculer | 2. Trois façons de calculer
+@notion n3 | Le triangle rectangle | 3. Relations métriques dans le triangle rectangle
+@notion n4 | Droites et cercles | 4. Droites et cercles dans un repère orthonormé
+@notion n5 | L’essentiel | À retenir
+
+? 1 n5 | Le produit scalaire de deux vecteurs est :
++ un nombre
+- un vecteur | C’est un réel.
+- un point | C’est un réel.
+- un angle | Il aide à trouver l’angle.
+= Il peut être positif, négatif ou nul.
+
+? 1 n5 | Deux vecteurs non nuls sont orthogonaux si leur produit scalaire vaut :
+N 0
+= C’est l’outil des angles droits.
+
+? 1 n2 | \(\vec u(2\,;3)\) et \(\vec v(4\,;1)\). Combien vaut \(\vec u\cdot\vec v\) ?
+N 11
+= \(2\times4+3\times1\).
+
+? 1 n3 | Triangle rectangle en A : \(AB=3\) et \(AC=4\). Combien vaut \(BC\) ?
+N 5
+= Pythagore : \(9+16=25\).
+
+? 1 n1 | L’angle de deux vecteurs est obtus. Leur produit scalaire est :
++ négatif
+- positif | C’est le cas d’un angle aigu.
+- nul | C’est le cas d’un angle droit.
+- égal à 1 | Il dépend des longueurs.
+= Le cosinus est alors négatif.
+
+? 2 n2 | \(\lVert\vec u\rVert=4\), \(\lVert\vec v\rVert=5\), angle 60°. Combien vaut \(\vec u\cdot\vec v\) ?
+N 10
+= \(4\times5\times\frac12\).
+
+? 2 n2 | \(\vec u(3\,;4)\). Quelle est sa norme ?
+N 5
+= \(\sqrt{9+16}\).
+
+? 2 n4 | Le cercle \((x-2)^2+(y-1)^2=9\) a pour rayon :
+N 3
+= \(R^2=9\).
+
+? 2 n4 | Le cercle \((x+3)^2+(y-1)^2=5\) a pour centre :
++ \((-3\,;1)\)
+- \((3\,;-1)\) | On change le signe des nombres écrits.
+- \((3\,;1)\) | \(x+3=x-(-3)\).
+- \((-3\,;-1)\) | \(y-1\) donne \(+1\).
+= Forme \((x-a)^2+(y-b)^2=R^2\).
+
+? 2 n4 | Un vecteur normal à la droite \(2x-y+1=0\) est :
++ \((2\,;-1)\)
+- \((1\,;2)\) | C’est un vecteur directeur.
+- \((-1\,;1)\) | On prend les coefficients de \(x\) et \(y\).
+- \((2\,;1)\) | Le coefficient de \(y\) est \(-1\).
+= Pour \(ax+by+c=0\) : \((a\,;b)\).
+
+? 3 n3 | Triangle rectangle en A, hauteur \([AH]\), \(HB=4\) et \(HC=9\). Combien vaut \(AH\) ?
+N 6
+= \(AH^2=HB\times HC=36\).
+
+? 3 n4 | \([AB]\) est un diamètre d’un cercle et M est sur ce cercle. Alors \(\vec{MA}\cdot\vec{MB}=\)
+N 0
+= L’angle \(\widehat{AMB}\) est droit.
+
+@chapitre angles-trigonometrie | Angles et trigonométrie | fiches/seconde-s-maths/angles-trigonometrie.html | fiches/seconde-s-maths/angles-trigonometrie.html#entrainement | 
+@notion n1 | Angles inscrits | 1. Angles inscrits et angles au centre
+@notion n2 | Le radian | 2. Le radian
+@notion n3 | Mesure principale | 3. Mesure principale d'un angle orienté
+@notion n4 | Le cercle trigonométrique | 4. Le cercle trigonométrique
+@notion n5 | Angles associés | 5. Utiliser les angles associés
+
+? 1 n2 | \(\pi\) radians font combien de degrés ?
+N 180
+= Un demi-tour.
+
+? 1 n1 | Un angle au centre mesure 80°. L’angle inscrit qui intercepte le même arc mesure, en degrés :
+N 40
+= L’angle inscrit est la moitié.
+
+? 1 n4 | Sur le cercle trigonométrique, le cosinus se lit sur :
++ l’axe horizontal
+- l’axe vertical | C’est le sinus.
+- le rayon | Il vaut toujours 1.
+- l’arc | Il donne l’angle.
+= Cosinus : abscisse ; sinus : ordonnée.
+
+? 1 n4 | Combien vaut \(\sin 30°\) ?
++ \(\frac12\)
+- \(\frac{\sqrt3}2\) | C’est \(\cos30°\).
+- \(1\) | C’est \(\sin90°\).
+- \(\frac{\sqrt2}2\) | C’est \(\sin45°\).
+= Une valeur à connaître.
+
+? 1 n1 | Un angle inscrit dans un demi-cercle est :
++ droit
+- aigu | L’angle au centre vaut 180°.
+- plat | Il vaut la moitié de 180°.
+- nul | Il vaut la moitié de 180°.
+= \(180\div2=90\).
+
+? 2 n2 | \(60°\) en radians :
++ \(\frac\pi3\)
+- \(\frac\pi6\) | C’est 30°.
+- \(\frac\pi4\) | C’est 45°.
+- \(\frac\pi2\) | C’est 90°.
+= \(\frac{60\pi}{180}\).
+
+? 2 n3 | La mesure principale de \(\frac{7\pi}4\) est :
++ \(-\frac\pi4\)
+- \(\frac\pi4\) | Il manque le signe.
+- \(\frac{7\pi}4\) | Elle dépasse \(\pi\).
+- \(\frac{3\pi}4\) | On retire \(2\pi\), pas \(\pi\).
+= \(\frac{7\pi}4-2\pi\).
+
+? 2 n5 | \(\cos(-\alpha)=\)
++ \(\cos\alpha\)
+- \(-\cos\alpha\) | C’est \(\cos(\pi-\alpha)\).
+- \(\sin\alpha\) | C’est \(\cos(\frac\pi2-\alpha)\).
+- \(-\sin\alpha\) | C’est \(\sin(-\alpha)\).
+= Les deux points ont la même abscisse.
+
+? 2 n4 | \(\cos\alpha=0{,}6\) et l’angle est aigu. Combien vaut \(\sin\alpha\) ?
+N 0,8
+= \(1-0{,}36=0{,}64\).
+
+? 2 n2 | Un arc a un rayon de 5 cm et un angle de 2 radians. Quelle est sa longueur, en cm ?
+N 10
+= \(\ell=R\alpha\).
+
+? 3 n5 | \(\cos\frac{5\pi}6=\)
++ \(-\frac{\sqrt3}2\)
+- \(\frac{\sqrt3}2\) | L’angle est dans le deuxième quart.
+- \(-\frac12\) | C’est \(\cos\frac{2\pi}3\).
+- \(\frac12\) | C’est \(\sin\frac{5\pi}6\).
+= \(\frac{5\pi}6=\pi-\frac\pi6\).
+
+? 3 n4 | \(\sin\alpha=\frac35\) et \(\frac\pi2<\alpha<\pi\). Alors \(\cos\alpha=\)
++ \(-\frac45\)
+- \(\frac45\) | Dans ce quart, le cosinus est négatif.
+- \(\frac25\) | On utilise \(\cos^2+\sin^2=1\).
+- \(-\frac25\) | On utilise \(\cos^2+\sin^2=1\).
+= \(\cos^2\alpha=\frac{16}{25}\), et le signe est négatif.
+
+@chapitre transformations | Les transformations du plan | fiches/seconde-s-maths/transformations.html | fiches/seconde-s-maths/transformations.html#entrainement | 
+@notion n1 | L’homothétie | 1. L'homothétie
+@notion n2 | La rotation | 2. La rotation
+@notion n3 | Composer | 3. Composer des transformations
+@notion n4 | Avec les coordonnées | 4. Expressions analytiques simples
+@notion n5 | L’essentiel | À retenir
+
+? 1 n5 | Une translation est définie par :
++ un vecteur
+- un centre et un angle | C’est une rotation.
+- un centre et un rapport | C’est une homothétie.
+- un axe | C’est une symétrie axiale.
+= Tous les points glissent de la même façon.
+
+? 1 n1 | Une homothétie de rapport 3 multiplie les longueurs par :
+N 3
+= Et les aires par 9.
+
+? 1 n2 | Quel point ne bouge pas dans une rotation ?
++ Son centre
+- Aucun | Le centre est fixe.
+- Tous | Les autres tournent.
+- L’origine toujours | Seulement si elle est le centre.
+= C’est un point fixe.
+
+? 1 n5 | Une isométrie conserve :
++ les distances
+- seulement les couleurs | Ce n’est pas une notion de géométrie.
+- rien | Les longueurs restent les mêmes.
+- la position des points | Les points bougent en général.
+= Translation, symétrie, rotation.
+
+? 1 n1 | Une homothétie de rapport \(\frac12\) est :
++ une réduction
+- un agrandissement | Il faudrait un rapport plus grand que 1.
+- une rotation | Elle ne fait pas tourner.
+- une translation | Elle a un centre fixe.
+= Les longueurs sont divisées par 2.
+
+? 2 n1 | Une homothétie de rapport 3 transforme une figure de 5 cm². Quelle est la nouvelle aire, en cm² ?
+N 45
+= \(5\times3^2\).
+
+? 2 n4 | Par la translation de vecteur \((2\,;-1)\), le point \((3\,;4)\) devient :
++ \((5\,;3)\)
+- \((1\,;5)\) | On a soustrait.
+- \((6\,;-4)\) | On ajoute, on ne multiplie pas.
+- \((5\,;5)\) | \(4-1=3\).
+= On ajoute les coordonnées.
+
+? 2 n3 | Une rotation de 30° puis une de 50°, de même centre et de même sens, reviennent à une rotation de combien de degrés ?
+N 80
+= Les angles s’ajoutent.
+
+? 2 n1 | Une homothétie de rapport \(-1\) est :
++ une symétrie centrale
+- l’identité | C’est le rapport 1.
+- une translation | Elle a un centre fixe.
+- une symétrie axiale | Il n’y a pas d’axe.
+= Le point passe de l’autre côté, à la même distance.
+
+? 2 n2 | Une rotation de centre O et d’angle 60° envoie M sur M′. Le triangle OMM′ est :
++ équilatéral
+- rectangle | L’angle en O est de 60°.
+- plat | Les points ne sont pas alignés.
+- quelconque | \(OM=OM'\).
+= Isocèle avec un angle de 60°.
+
+? 3 n3 | La symétrie de centre A suivie de celle de centre B est :
++ la translation de vecteur \(2\vec{AB}\)
+- la translation de vecteur \(\vec{AB}\) | La longueur est double.
+- une rotation de 90° | L’angle total est de 360°.
+- une symétrie centrale | Elle n’a pas de point fixe si A et B sont distincts.
+= Deux demi-tours font un glissement.
+
+? 3 n1 | A est fixe et M décrit un cercle de rayon 4 cm. Le milieu de \([AM]\) décrit un cercle de rayon, en cm :
+N 2
+= Homothétie de centre A et de rapport \(\frac12\).
+
+@chapitre geometrie-espace | Géométrie dans l’espace | fiches/seconde-s-maths/geometrie-espace.html | fiches/seconde-s-maths/geometrie-espace.html#entrainement | 
+@notion n1 | Positions relatives | 2. Positions relatives
+@notion n2 | Le parallélisme | 3. Les théorèmes du parallélisme
+@notion n3 | L’orthogonalité | 4. Orthogonalité
+@notion n4 | Les volumes | Formules à connaître
+@notion n5 | L’essentiel | À retenir
+
+? 1 n5 | Combien de points non alignés faut-il pour déterminer un plan ?
+N 3
+= Une table à trois pieds ne boite pas.
+
+? 1 n1 | Deux droites de l’espace qui ne sont ni sécantes ni parallèles sont :
++ non coplanaires
+- confondues | Elles auraient tous leurs points communs.
+- impossibles | Elles existent dans l’espace.
+- perpendiculaires à coup sûr | L’angle peut être quelconque.
+= Aucun plan ne contient les deux.
+
+? 1 n4 | Un pavé mesure 2 cm, 3 cm et 5 cm. Quel est son volume, en cm³ ?
+N 30
+= \(2\times3\times5\).
+
+? 1 n1 | Dans une salle, le sol et le plafond sont en général :
++ deux plans parallèles
+- deux plans sécants | Ils ne se rencontrent pas.
+- deux droites | Ce sont des surfaces.
+- perpendiculaires | Ce sont les murs et le sol.
+= Ils ne se coupent jamais.
+
+? 1 n4 | Le volume d’une pyramide est :
++ \(\frac13\times\) base \(\times\) hauteur
+- base \(\times\) hauteur | C’est celui du prisme.
+- \(\frac12\times\) base \(\times\) hauteur | C’est l’aire d’un triangle.
+- \(3\times\) base \(\times\) hauteur | On divise par 3.
+= Le tiers du prisme de même base et de même hauteur.
+
+? 2 n4 | Une pyramide a une base de 12 cm² et une hauteur de 5 cm. Quel est son volume, en cm³ ?
+N 20
+= \(\frac{12\times5}3\).
+
+? 2 n3 | Pour prouver qu’une droite est perpendiculaire à un plan, on montre qu’elle est orthogonale à :
++ deux droites sécantes de ce plan
+- une seule droite du plan | Une seule ne suffit pas.
+- deux droites parallèles du plan | Elles donnent une seule direction.
+- un point du plan | Un point n’a pas de direction.
+= Elle est alors orthogonale à toutes les droites du plan.
+
+? 2 n2 | Un plan coupe deux plans parallèles. Les deux droites obtenues sont :
++ parallèles
+- sécantes | Les plans ne se rencontrent pas.
+- perpendiculaires | Ce n’est pas la règle.
+- non coplanaires | Elles sont dans le plan qui coupe.
+= Comme un mur qui coupe le sol et le plafond.
+
+? 2 n2 | Une droite est parallèle à un plan si elle est parallèle à :
++ une droite de ce plan
+- un point de ce plan | Un point n’a pas de direction.
+- toutes les droites du plan | C’est impossible.
+- une perpendiculaire au plan | Elle couperait le plan.
+= Une seule suffit.
+
+? 2 n4 | On double toutes les longueurs d’un cube. Son volume est multiplié par :
+N 8
+= \(2^3\).
+
+? 3 n4 | Un cube a une arête de 1 m. Sa grande diagonale mesure :
++ \(\sqrt3\) m
+- \(\sqrt2\) m | C’est la diagonale d’une face.
+- 3 m | On prend la racine de 3.
+- 2 m | On utilise deux fois Pythagore.
+= \(1^2+1^2+1^2=3\).
+
+? 3 n1 | Sur un dessin en perspective, deux droites se croisent. Dans l’espace :
++ elles ne se coupent pas forcément
+- elles se coupent toujours | Le dessin peut tromper.
+- elles sont parallèles | Deux parallèles ne se croisent pas sur le dessin.
+- elles sont confondues | Elles seraient superposées.
+= L’une peut passer devant l’autre.
+
+@chapitre generalites-fonctions | Généralités sur les fonctions | fiches/seconde-s-maths/generalites-fonctions.html | fiches/seconde-s-maths/generalites-fonctions.html#entrainement | 
+@notion n1 | L’ensemble de définition | 1. L'ensemble de définition
+@notion n2 | Lire une courbe | 2. Lire une courbe
+@notion n3 | Sens de variation | 3. Démontrer un sens de variation
+@notion n4 | Parité | 4. Parité
+@notion n5 | Composer | 5. Composer deux fonctions
+
+? 1 n1 | \(f(x)=\frac1{x-3}\). Quelle valeur de \(x\) est interdite ?
+N 3
+= On ne divise pas par 0.
+
+? 1 n2 | \(f(2)=7\). Alors 2 est :
++ un antécédent de 7
+- l’image de 7 | L’image de 2 est 7.
+- le maximum | On n’en sait rien.
+- un zéro | Il faudrait \(f(2)=0\).
+= Et 7 est l’image de 2.
+
+? 1 n3 | Une fonction décroissante :
++ renverse l’ordre
+- garde l’ordre | C’est une fonction croissante.
+- est toujours négative | Le signe est autre chose.
+- ne change jamais | C’est une fonction constante.
+= Quand \(x\) augmente, \(f(x)\) diminue.
+
+? 1 n4 | Une fonction est paire si :
++ \(f(-x)=f(x)\)
+- \(f(-x)=-f(x)\) | Elle est impaire.
+- \(f(x)=2x\) | Elle est impaire.
+- \(f(0)=2\) | Une seule valeur ne suffit pas.
+= Sa courbe est symétrique par rapport à l’axe des ordonnées.
+
+? 1 n2 | Combien d’images un réel de l’ensemble de définition a-t-il ?
+N 1
+= Mais un nombre peut avoir plusieurs antécédents.
+
+? 2 n1 | L’ensemble de définition de \(\sqrt{x+2}\) est :
++ \([-2\,;+\infty[\)
+- \(]-2\,;+\infty[\) | \(\sqrt0\) existe.
+- \([2\,;+\infty[\) | Il faut \(x+2\ge0\).
+- \(\mathbb R\) | La racine d’un négatif n’existe pas.
+= \(x\ge-2\).
+
+? 2 n5 | \(f(x)=2x-1\) et \(g(x)=x^2\). Combien vaut \((g\circ f)(3)\) ?
+N 25
+= \(f(3)=5\), puis \(5^2\).
+
+? 2 n4 | La fonction \(x\mapsto x^3\) est :
++ impaire
+- paire | \((-2)^3=-8\).
+- ni paire ni impaire | \((-x)^3=-x^3\).
+- constante | Elle varie.
+= Symétrie par rapport à l’origine.
+
+? 2 n3 | Le taux de variation entre \(a\) et \(b\) est :
++ \(\frac{f(b)-f(a)}{b-a}\)
+- \(\frac{b-a}{f(b)-f(a)}\) | Le quotient est renversé.
+- \(f(b)-f(a)\) | Il faut diviser par \(b-a\).
+- \(f(b-a)\) | On compare deux images.
+= Positif : croissante ; négatif : décroissante.
+
+? 2 n2 | Résoudre \(f(x)=0\) sur un graphique, c’est lire :
++ les abscisses où la courbe coupe l’axe horizontal
+- l’ordonnée du point sur l’axe vertical | C’est \(f(0)\).
+- le maximum | Ce n’est pas la question.
+- la pente | Ce n’est pas la question.
+= Sur l’axe horizontal, l’ordonnée vaut 0.
+
+? 3 n4 | \(h(x)=x^2+x\). \(h(1)=2\) et \(h(-1)=0\). La fonction \(h\) est :
++ ni paire ni impaire
+- paire | Il faudrait \(h(-1)=2\).
+- impaire | Il faudrait \(h(-1)=-2\).
+- les deux | Seule la fonction nulle l’est.
+= Un seul contre-exemple suffit.
+
+? 3 n5 | \(f(x)=2x-1\) et \(g(x)=x^2\). \((f\circ g)(x)=\)
++ \(2x^2-1\)
+- \((2x-1)^2\) | C’est \(g\circ f\).
+- \(2x^3-x^2\) | C’est le produit.
+- \(x^2+2x-1\) | C’est la somme.
+= \(g\) d’abord, \(f\) ensuite.
+
+@chapitre fonctions-reference | Les fonctions de référence | fiches/seconde-s-maths/fonctions-reference.html | fiches/seconde-s-maths/fonctions-reference.html#entrainement | 
+@notion n1 | Le carré | 1. La fonction carré et les paraboles
+@notion n2 | L’inverse | 2. La fonction inverse et les hyperboles
+@notion n3 | Cube et racine | 3. Cube et racine carrée
+@notion n4 | La partie entière | 4. La partie entière
+@notion n5 | Se servir des courbes | 5. Se servir des courbes
+
+? 1 n1 | La courbe de \(x^2\) est :
++ une parabole
+- une droite | Elle est courbe.
+- une hyperbole | C’est \(\frac1x\).
+- un cercle | Ce n’est pas un cercle.
+= Son sommet est l’origine.
+
+? 1 n2 | \(\frac1x\) n’existe pas pour \(x=\)
+N 0
+= On ne divise pas par 0.
+
+? 1 n3 | La fonction racine carrée est définie sur :
++ \([0\,;+\infty[\)
+- \(\mathbb R\) | La racine d’un négatif n’existe pas dans \(\mathbb R\).
+- \(]-\infty\,;0]\) | Ce sont les négatifs.
+- \(\mathbb R^*\) | Les négatifs sont exclus et 0 est permis.
+= \(\sqrt0=0\).
+
+? 1 n4 | \(E(3{,}8)=\)
+N 3
+= Le plus grand entier inférieur ou égal à 3,8.
+
+? 1 n1 | La parabole de \(-x^2\) est tournée :
++ vers le bas
+- vers le haut | Le coefficient est négatif.
+- vers la gauche | Une parabole de fonction est verticale.
+- vers la droite | Une parabole de fonction est verticale.
+= Le signe de \(a\) donne le sens.
+
+? 2 n1 | \(f(x)=x^2-6x+5\). Quelle est l’abscisse du sommet ?
+N 3
+= \(-\frac b{2a}=\frac62\).
+
+? 2 n1 | \(f(x)=(x-3)^2-4\). Quel est le minimum de \(f\) ?
+N -4
+= Un carré vaut au moins 0.
+
+? 2 n5 | La courbe de \((x-2)^2\) est celle de \(x^2\) déplacée de 2 :
++ vers la droite
+- vers la gauche | Ce serait \((x+2)^2\).
+- vers le haut | Ce serait \(x^2+2\).
+- vers le bas | Ce serait \(x^2-2\).
+= Le sommet passe en \(x=2\).
+
+? 2 n3 | Pour \(x=0{,}5\), quel est le plus petit nombre ?
++ \(x^3\)
+- \(x\) | \(0{,}5\).
+- \(x^2\) | \(0{,}25\).
+- \(\sqrt x\) | Environ \(0{,}71\).
+= \(0{,}125\) : entre 0 et 1, les puissances diminuent.
+
+? 2 n2 | Sur \(]0\,;+\infty[\), la fonction \(\frac1x\) est :
++ décroissante
+- croissante | \(\frac12>\frac13\).
+- constante | Elle varie.
+- nulle | Elle ne s’annule jamais.
+= Partager entre plus de personnes donne moins à chacun.
+
+? 3 n2 | Pourquoi ne dit-on pas que \(\frac1x\) est décroissante sur \(\mathbb R^*\) ?
++ Car \(-1<1\) et pourtant \(\frac1{-1}<\frac11\)
+- Car elle est croissante partout | Elle décroît sur chaque intervalle.
+- Car elle est constante | Elle varie.
+- Car elle est paire | Elle est impaire.
+= On le dit seulement sur chaque intervalle.
+
+? 3 n5 | Les courbes de \(x^2\) et de \(x+2\) se coupent en \(x=-1\) et \(x=2\). Entre les deux :
++ \(x^2<x+2\)
+- \(x^2>x+2\) | Pour \(x=0\) : \(0<2\).
+- \(x^2=x+2\) | L’égalité est aux deux bouts.
+- on ne peut pas savoir | On teste une valeur.
+= La droite est au-dessus de la parabole.
+
+@chapitre second-degre | Le second degré | fiches/seconde-s-maths/second-degre.html | fiches/seconde-s-maths/second-degre.html#entrainement | 
+@notion n2 | Résoudre | 2. Résoudre avec le discriminant
+@notion n3 | Le signe | 3. Le signe du trinôme
+@notion n4 | Autres équations | 4. Équations qui s'y ramènent
+@notion n5 | L’essentiel | À retenir
+
+? 1 n5 | Le discriminant de \(ax^2+bx+c\) est :
++ \(b^2-4ac\)
+- \(b^2+4ac\) | Le signe est « moins ».
+- \(2b-4ac\) | C’est le carré de \(b\).
+- \(\frac{-b}{2a}\) | C’est l’abscisse du sommet.
+= On le note \(\Delta\).
+
+? 1 n2 | Si \(\Delta<0\), combien y a-t-il de solutions réelles ?
+N 0
+= On ne prend pas la racine d’un négatif dans \(\mathbb R\).
+
+? 1 n2 | Si \(\Delta>0\), combien y a-t-il de solutions réelles ?
+N 2
+= Une avec \(-\sqrt\Delta\), une avec \(+\sqrt\Delta\).
+
+? 1 n2 | Les solutions de \(x^2=9\) sont :
++ \(3\) et \(-3\)
+- \(3\) seulement | \((-3)^2=9\) aussi.
+- \(81\) | On cherche un nombre dont le carré est 9.
+- aucune | 3 convient.
+= Deux nombres opposés ont le même carré.
+
+? 1 n2 | Calculez \(\Delta\) pour \(x^2-5x+6=0\).
+N 1
+= \(25-24\).
+
+? 2 n2 | \(x^2-5x+6=0\) a pour solutions 2 et :
+N 3
+= Leur produit est 6 et leur somme 5.
+
+? 2 n3 | Si \(\Delta>0\), entre ses racines un trinôme a :
++ le signe contraire de \(a\)
+- le signe de \(a\) | C’est à l’extérieur des racines.
+- toujours le signe plus | Cela dépend de \(a\).
+- la valeur 0 | Il est nul aux racines seulement.
+= À l’extérieur, il a le signe de \(a\).
+
+? 2 n5 | La somme des racines de \(2x^2-6x+1=0\) vaut :
+N 3
+= \(-\frac ba=\frac62\).
+
+? 2 n2 | Les solutions de \(2x^2-5x=0\) sont :
++ \(0\) et \(\frac52\)
+- \(\frac52\) seulement | En divisant par \(x\), on perd 0.
+- \(0\) et \(\frac25\) | \(2x=5\).
+- \(0\) et \(-\frac52\) | \(2x-5=0\).
+= \(x(2x-5)=0\).
+
+? 2 n3 | \(x^2-4x+3<0\) (racines 1 et 3) a pour solution :
++ \(]1\,;3[\)
+- \(]-\infty\,;1[\cup]3\,;+\infty[\) | Le trinôme y est positif.
+- \([1\,;3]\) | Aux racines, il est nul.
+- aucune | Pour \(x=2\), on trouve \(-1\).
+= \(a=1>0\) : négatif entre les racines.
+
+? 3 n4 | Un champ a 30 m de périmètre et 54 m² d’aire. Quelle est sa largeur (petit côté), en m ?
+N 6
+= Somme 15 et produit 54 : 6 et 9.
+
+? 3 n4 | Combien de solutions réelles a \(x^4-5x^2+4=0\) ?
+N 4
+= \(X=x^2\) donne 1 ou 4, donc \(x=\pm1\) ou \(\pm2\).
+
+@chapitre polynomes-fractions | Polynômes et fractions rationnelles | fiches/seconde-s-maths/polynomes-fractions.html | fiches/seconde-s-maths/polynomes-fractions.html#entrainement | 
+@notion n1 | Factoriser | 1. Factoriser par x − α : trois méthodes
+@notion n2 | Racine évidente | 2. Trouver une racine évidente
+@notion n3 | Signe | 3. Étudier le signe d'un polynôme factorisé
+@notion n4 | Fractions rationnelles | 4. Fractions rationnelles
+@notion n5 | Le vocabulaire | À retenir
+
+? 1 n5 | Quel est le degré de \(5x^3-x+2\) ?
+N 3
+= Le plus grand exposant.
+
+? 1 n5 | 2 est une racine de \(P\) si :
++ \(P(2)=0\)
+- \(P(0)=2\) | C’est le terme constant.
+- \(P(2)=2\) | Une racine annule le polynôme.
+- \(P\) est de degré 2 | Le degré ne donne pas les racines.
+= On dit aussi « zéro ».
+
+? 1 n1 | Si \(P(3)=0\), alors \(P(x)\) se factorise par :
++ \(x-3\)
+- \(x+3\) | \(x+3\) s’annule en \(-3\).
+- \(3x\) | \(3x\) s’annule en 0.
+- \(x^3\) | \(x^3\) s’annule en 0.
+= C’est le théorème clé.
+
+? 1 n4 | \(\frac{x+1}{x-5}\) n’existe pas pour \(x=\)
+N 5
+= Le dénominateur serait nul.
+
+? 1 n2 | \(P(x)=x^2+x-2\). Combien vaut \(P(1)\) ?
+N 0
+= 1 est donc une racine évidente.
+
+? 2 n5 | Le degré de \((x^2+1)(x^3-x)\) est :
+N 5
+= Les degrés s’ajoutent : \(2+3\).
+
+? 2 n4 | \(\frac{(x-2)(x+2)}{(x-2)(x-3)}\) se simplifie en :
++ \(\frac{x+2}{x-3}\), pour \(x\ne2\) et \(x\ne3\)
+- \(\frac{x+2}{x-3}\), pour tout \(x\) | Les valeurs interdites restent.
+- \(\frac{x-2}{x-3}\) | On a enlevé le mauvais facteur.
+- \(\frac23\) | On ne simplifie pas les \(x\) d’une somme.
+= On simplifie un facteur, jamais un terme.
+
+? 2 n2 | Pour \(x^3-4x^2+x+6\), quelles racines entières essaie-t-on ?
++ Les diviseurs de 6
+- Les multiples de 4 | On regarde le terme constant.
+- Tous les nombres jusqu’à 100 | C’est trop long et inutile.
+- Seulement 0 | \(P(0)=6\).
+= \(\pm1\), \(\pm2\), \(\pm3\), \(\pm6\).
+
+? 2 n1 | Quel est le reste de la division de \(P(x)=x^2+1\) par \(x-2\) ?
+N 5
+= Le reste est \(P(2)=4+1\).
+
+? 2 n3 | \((x-1)(x-4)\) est positif pour :
++ \(x<1\) ou \(x>4\)
+- \(1<x<4\) | Pour \(x=2\) : \(1\times(-2)=-2\).
+- \(x>1\) | Pour \(x=2\), il est négatif.
+- tout \(x\) | Pour \(x=2\), il est négatif.
+= Deux facteurs de même signe.
+
+? 3 n3 | \(\frac{x+2}{x-3}\le0\) a pour solution :
++ \([-2\,;3[\)
+- \([-2\,;3]\) | 3 est interdit.
+- \(]-2\,;3[\) | En \(-2\), le quotient vaut 0.
+- \(]-\infty\,;-2]\) | Pour \(x=-5\), le quotient est positif.
+= Signes contraires entre \(-2\) et 3.
+
+? 3 n1 | Pour utiliser Hörner avec \(x^3-7x+6\), quels coefficients écrit-on ?
++ 1, 0, −7, 6
+- 1, −7, 6 | On oublie le terme en \(x^2\).
+- 3, 1, 0, 6 | Ce sont des exposants et des coefficients mêlés.
+- 0, 1, −7, 6 | L’ordre est faux.
+= Le coefficient de \(x^2\) est 0.
+
+@chapitre systemes | Systèmes et programmation linéaire | fiches/seconde-s-maths/systemes.html | fiches/seconde-s-maths/systemes.html#entrainement | 
+@notion n1 | Deux équations | 1. Deux équations, deux inconnues
+@notion n2 | Trois équations | 2. Trois équations, deux inconnues
+@notion n3 | Inéquations | 3. Inéquations : le régionnement du plan
+@notion n4 | Programmation linéaire | 4. Programmation linéaire
+@notion n5 | Les formules | Formules à connaître
+
+? 1 n1 | \(x+y=10\) et \(x-y=4\). Combien vaut \(x\) ?
+N 7
+= En ajoutant : \(2x=14\).
+
+? 1 n1 | \(x=3\) et \(2x+y=10\). Combien vaut \(y\) ?
+N 4
+= \(6+y=10\).
+
+? 1 n5 | Deux droites parallèles et distinctes donnent un système avec :
++ aucune solution
+- une solution | Elles ne se coupent pas.
+- une infinité de solutions | Il faudrait des droites confondues.
+- deux solutions | Deux droites n’ont jamais exactement deux points communs.
+= Pas de point commun.
+
+? 1 n3 | Le point \((1\,;2)\) vérifie-t-il \(x+y\le4\) ?
++ Oui, car \(3\le4\)
+- Non, car \(2>1\) | On compare la somme à 4.
+- Non, car \(3\ne4\) | « Inférieur ou égal » accepte 3.
+- On ne peut pas savoir | Il suffit de calculer.
+= On remplace \(x\) et \(y\).
+
+? 1 n1 | La méthode par substitution consiste à :
++ exprimer une inconnue avec l’autre et remplacer
+- dessiner un cercle | Ce n’est pas la méthode.
+- essayer au hasard | Ce n’est pas une méthode.
+- additionner toutes les lettres | Ce n’est pas la méthode.
+= On obtient une équation à une inconnue.
+
+? 2 n5 | \(2x+3y=8\) et \(x-y=-1\). Quel est le déterminant \(D\) ?
+N -5
+= \(2\times(-1)-1\times3\).
+
+? 2 n5 | Si \(D\ne0\), le système a :
++ une seule solution
+- aucune solution | Ce cas demande \(D=0\).
+- une infinité de solutions | Ce cas demande \(D=0\).
+- exactement deux solutions | C’est impossible ici.
+= Les droites sont sécantes.
+
+? 2 n1 | 3 cahiers et 2 stylos coûtent 1 300 F ; 1 cahier et 2 stylos coûtent 700 F. Quel est le prix d’un cahier, en francs ?
+N 300
+= Par différence : 2 cahiers coûtent 600 F.
+
+? 2 n4 | En programmation linéaire, le meilleur résultat se trouve :
++ à un sommet de la région
+- toujours en \((0\,;0)\) | Ce point donne souvent zéro bénéfice.
+- au centre de la région | On peut faire mieux au bord.
+- hors de la région | Les contraintes seraient violées.
+= On calcule la valeur à chaque sommet.
+
+? 2 n3 | Quand trace-t-on la droite en pointillés ?
++ Quand l’inégalité est stricte
+- Toujours | Avec \(\le\), la droite est comprise.
+- Jamais | Avec \(<\), elle est exclue.
+- Quand elle est verticale | La position ne compte pas.
+= Pointillés : la droite ne fait pas partie de la solution.
+
+? 3 n4 | Le bénéfice est \(3x+4y\). Les sommets sont \((0\,;0)\), \((4\,;0)\), \((2\,;2)\) et \((0\,;3)\). Quel est le maximum ?
+N 14
+= Valeurs : 0, 12, 14, 12.
+
+? 3 n2 | Le couple \((1\,;2)\) vérifie deux équations d’un système. La troisième est \(x+y=5\). Le système a :
++ aucune solution, si les deux premières droites sont sécantes
+- la solution \((1\,;2)\) | \(1+2=3\), pas 5.
+- la solution \((2\,;3)\) | Elle ne vérifie pas les deux premières.
+- une infinité de solutions | Les droites ne sont pas confondues.
+= Le seul couple possible ne convient pas à la troisième.
+
+@chapitre statistique | La statistique | fiches/seconde-s-maths/statistique.html | fiches/seconde-s-maths/statistique.html#entrainement | 
+@notion n1 | Organiser | 1. Organiser les données
+@notion n2 | Les paramètres de position | 2. Calculer les paramètres de position
+@notion n3 | La dispersion | 3. Mesurer la dispersion
+@notion n4 | Les classes | 4. Séries regroupées en classes
+@notion n5 | Les pièges | Pièges à éviter
+
+? 1 n1 | Dans une classe de 50 élèves, 10 viennent à vélo. Quelle est la fréquence, en % ?
+N 20
+= \(\frac{10}{50}\times100\).
+
+? 1 n2 | Série : 4, 6, 6, 6, 9. Quel est le mode ?
+N 6
+= La valeur la plus fréquente.
+
+? 1 n3 | Quelle est l’étendue de 5, 8, 12, 19 ?
+N 14
+= \(19-5\).
+
+? 1 n1 | Pour un caractère qualitatif, comme le sport préféré, on choisit :
++ un diagramme à bandes ou circulaire
+- un polygone des effectifs cumulés | Il faut des valeurs rangées.
+- un histogramme | Il faut des classes de nombres.
+- une droite | Elle ne montre pas des catégories.
+= Les catégories n’ont pas d’ordre.
+
+? 1 n2 | Série : 10, 12, 14. Quelle est la moyenne ?
+N 12
+= \(36\div3\).
+
+? 2 n2 | Quelle est la médiane de 3, 5, 9, 11 ?
+N 7
+= Nombre pair de valeurs : \((5+9)\div2\).
+
+? 2 n3 | La variance vaut 9. Combien vaut l’écart type ?
+N 3
+= \(\sqrt9\).
+
+? 2 n4 | Quel est le centre de la classe \([40\,;60[\) ?
+N 50
+= \((40+60)\div2\).
+
+? 2 n3 | Un écart type petit montre des valeurs :
++ regroupées autour de la moyenne
+- très étalées | L’écart type serait grand.
+- toutes négatives | Il ne donne pas le signe.
+- très grandes | Il ne donne pas la taille.
+= La série est régulière.
+
+? 2 n2 | Environ quelle part des valeurs est inférieure ou égale au premier quartile ?
++ Un quart
+- La moitié | C’est la médiane.
+- Les trois quarts | C’est le troisième quartile.
+- Toutes | C’est le maximum.
+= Au moins 25 %.
+
+? 3 n5 | Une classe de 20 élèves a 10 de moyenne, une autre de 30 élèves a 15. Quelle est la moyenne des 50 élèves ?
+N 13
+= \((200+450)\div50\) ; ce n’est pas \(12{,}5\).
+
+? 3 n5 | Un élève trouve une variance de \(-4\). Que peut-on dire ?
++ Il y a une erreur de calcul
+- La série est très régulière | La variance serait proche de 0.
+- La moyenne est négative | La variance ne dit rien du signe de la moyenne.
+- L’écart type est \(-2\) | Un écart type n’est jamais négatif.
+= C’est une moyenne de carrés, donc jamais négative.
