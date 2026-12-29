@@ -1,0 +1,1331 @@
+# Quiz de la page simulation/ – Terminale S2, SVT. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id terminale-s2-svt
+@classe Terminale
+@series S2 S2A S4 S5
+@matiere SVT
+@stats s2-svt
+
+@chapitre message-nerveux | Le message nerveux | fiches/svt/potentiels.html | exercices/svt-s-potentiels.html | NE
+@notion trace | Lire un enregistrement | 1. Lire un enregistrement
+@notion ions | Mouvements d’ions | 2. Les mouvements d'ions
+@notion repos | Potentiel de repos | 3. Origine du potentiel de repos
+@notion seuil | Seuil et période réfractaire | 4. Seuil et période réfractaire
+
+? 1 repos | Au repos, l’intérieur de la fibre nerveuse est, par rapport à l’extérieur :
++ négatif
+- positif | C’est ce qu’on observe brièvement pendant le potentiel d’action.
+- au même potentiel | La membrane au repos est polarisée : il existe une différence de potentiel.
+- tantôt positif, tantôt négatif | Au repos, le potentiel est stable.
+= Le potentiel de repos est d’environ −70 mV : l’intérieur est négatif.
+
+? 1 repos | Au repos, quel ion est plus concentré à l’intérieur de la fibre ?
++ Le potassium \(\mathrm{K^+}\)
+- Le sodium \(\mathrm{Na^+}\) | Il est plus concentré à l’extérieur.
+- Les deux à égalité | La répartition des ions est inégale.
+- Aucun des deux | Le potassium est bien plus concentré dedans que dehors.
+= \(\mathrm{K^+}\) est surtout dedans, \(\mathrm{Na^+}\) surtout dehors.
+
+? 2 repos | Quel est le rôle de la pompe sodium-potassium ?
++ Maintenir les différences de concentration, en consommant de l’ATP
+- Déclencher la montée du potentiel d’action | Cette montée est due à l’entrée passive de \(\mathrm{Na^+}\) par des canaux.
+- Faire entrer le sodium | Elle fait sortir \(\mathrm{Na^+}\) et entrer \(\mathrm{K^+}\).
+- Laisser passer les ions sans énergie | C’est le rôle des canaux ioniques.
+= La pompe fait sortir 3 \(\mathrm{Na^+}\) et entrer 2 \(\mathrm{K^+}\), contre leur gradient : cela demande de l’ATP.
+
+? 1 trace | Sur un tracé, la montée rapide du potentiel de −70 mV à +30 mV s’appelle :
++ la dépolarisation
+- la repolarisation | C’est le retour vers le potentiel de repos.
+- l’hyperpolarisation | C’est quand le potentiel descend sous sa valeur de repos.
+- la période réfractaire | C’est une durée pendant laquelle la fibre répond mal ou pas.
+= Pendant la dépolarisation, l’intérieur de la fibre devient moins négatif, puis positif.
+
+? 2 trace | Un tracé passe de −70 mV à +30 mV. Quelle est l’amplitude du potentiel d’action, en mV ?
+N 100
+= L’amplitude est la différence : \(30 - (-70) = 100\ \mathrm{mV}\).
+
+? 2 trace | Après le pic, le tracé descend un peu sous −70 mV avant d’y revenir. C’est :
++ une hyperpolarisation
+- une dépolarisation | Le potentiel deviendrait moins négatif.
+- un second potentiel d’action | Il n’y a pas de nouvelle montée au-dessus de 0.
+- l’artéfact de stimulation | Il apparaît au début, au moment de la stimulation.
+= L’intérieur est, pour un court instant, plus négatif qu’au repos.
+
+? 1 ions | La dépolarisation du potentiel d’action est due à :
++ l’entrée de \(\mathrm{Na^+}\)
+- la sortie de \(\mathrm{K^+}\) | Elle est responsable de la repolarisation.
+- l’entrée de \(\mathrm{K^+}\) | Pendant le potentiel d’action, \(\mathrm{K^+}\) sort.
+- la pompe sodium-potassium | Elle travaille en continu et n’est pas à l’origine du pic.
+= Les canaux à sodium s’ouvrent : \(\mathrm{Na^+}\), plus concentré dehors, entre et rend l’intérieur positif.
+
+? 1 ions | La repolarisation est due surtout à :
++ la sortie de \(\mathrm{K^+}\)
+- l’entrée de \(\mathrm{Na^+}\) | C’est la cause de la dépolarisation.
+- la sortie de \(\mathrm{Na^+}\) par les canaux | Les canaux à sodium laissent entrer \(\mathrm{Na^+}\).
+- l’arrivée d’un nouveau stimulus | La repolarisation se produit toute seule.
+= Les canaux à potassium s’ouvrent plus lentement : \(\mathrm{K^+}\) sort et l’intérieur redevient négatif.
+
+? 3 ions | On place une fibre dans un milieu très pauvre en \(\mathrm{Na^+}\). L’amplitude du potentiel d’action :
++ diminue
+- augmente | Moins de sodium peut entrer.
+- ne change pas | Le pic dépend de l’entrée du sodium extérieur.
+- double | Il n’y a pas de raison que le pic soit plus haut.
+= Le pic est dû à l’entrée de \(\mathrm{Na^+}\). S’il y en a peu dehors, il en entre moins.
+
+? 1 seuil | Sur une fibre nerveuse isolée, un stimulus inférieur au seuil :
++ ne déclenche pas de potentiel d’action
+- déclenche un petit potentiel d’action | Pour une fibre isolée, c’est tout ou rien.
+- déclenche un potentiel d’action normal | Il faut atteindre le seuil.
+- détruit la fibre | Un stimulus faible n’abîme pas la fibre.
+= C’est la loi du tout ou rien : sous le seuil, rien ; à partir du seuil, une réponse complète.
+
+? 2 seuil | Une fibre isolée reçoit un stimulus deux fois plus fort que le seuil. L’amplitude du potentiel d’action est :
++ la même qu’au seuil
+- deux fois plus grande | L’amplitude ne dépend pas de l’intensité, une fois le seuil franchi.
+- plus petite | L’amplitude reste maximale.
+- nulle | Le seuil est dépassé : la fibre répond.
+= Loi du tout ou rien : la réponse d’une fibre est maximale dès le seuil.
+
+? 3 seuil | Un nerf entier répond par une amplitude qui augmente avec l’intensité du stimulus. Pourquoi ?
++ Il contient de nombreuses fibres, recrutées peu à peu
+- Chaque fibre donne une réponse de plus en plus grande | Chaque fibre obéit à la loi du tout ou rien.
+- Un nerf n’a pas de seuil | Les fibres d’un nerf ont chacune leur seuil.
+- Le nerf contient une seule grosse fibre | Un nerf est un ensemble de nombreuses fibres.
+= Les fibres n’ont pas toutes le même seuil : plus le stimulus est fort, plus il y a de fibres actives.
+
+@chapitre synapse | La synapse | fiches/svt/synapse.html | exercices/svt-s-synapse.html | NE
+@notion liberation | Libération du neurotransmetteur | 1. Du potentiel d'action à la libération
+@notion message | Le message chimique | 2. Le message chimique
+@notion arret | Arrêt du message | 3. Arrêt du message
+@notion integration | Sommation et intégration | 4. Sommation et intégration
+
+? 1 liberation | Où se trouvent les vésicules de neurotransmetteur ?
++ Dans le bouton synaptique, avant la fente
+- Dans la membrane postsynaptique | Elle porte les récepteurs, pas les vésicules.
+- Dans la fente synaptique | Le neurotransmetteur y passe, mais les vésicules restent dans le bouton.
+- Dans le noyau du neurone | Les vésicules sont au bout de l’axone.
+= Les vésicules sont dans l’élément présynaptique : c’est ce qui impose le sens du message.
+
+? 1 liberation | Dans quel sens passe le message dans une synapse chimique ?
++ Du neurone présynaptique vers la cellule postsynaptique
+- Dans les deux sens | Seul le bouton présynaptique contient des vésicules.
+- De la cellule postsynaptique vers le neurone présynaptique | Elle porte les récepteurs, pas les vésicules.
+- Au hasard | Le sens est imposé par la structure de la synapse.
+= La transmission est unidirectionnelle : vésicules d’un côté, récepteurs de l’autre.
+
+? 2 liberation | L’arrivée du potentiel d’action dans le bouton synaptique provoque l’entrée d’un ion indispensable. Lequel ?
++ Le calcium \(\mathrm{Ca^{2+}}\)
+- Le chlore \(\mathrm{Cl^-}\) | Il agit sur la membrane postsynaptique des synapses inhibitrices.
+- Le potassium \(\mathrm{K^+}\) | Il sort pendant la repolarisation.
+- Le fer \(\mathrm{Fe^{2+}}\) | Il intervient dans l’hémoglobine, pas ici.
+= L’entrée de \(\mathrm{Ca^{2+}}\) provoque la fusion des vésicules avec la membrane et la libération du neurotransmetteur.
+
+? 3 liberation | On supprime le calcium du milieu extérieur. On stimule le neurone présynaptique. Que se passe-t-il ?
++ Le potentiel d’action arrive au bouton, mais le message ne passe pas
+- Le message passe normalement | Sans calcium, les vésicules ne libèrent pas leur contenu.
+- Le potentiel d’action ne se propage plus dans l’axone | La propagation repose sur \(\mathrm{Na^+}\) et \(\mathrm{K^+}\).
+- Le message passe dans l’autre sens | La structure de la synapse ne change pas.
+= Sans entrée de \(\mathrm{Ca^{2+}}\), pas d’exocytose, donc pas de neurotransmetteur dans la fente.
+
+? 1 message | Le neurotransmetteur se fixe sur :
++ des récepteurs de la membrane postsynaptique
+- les vésicules | Il en sort ; il ne s’y fixe pas pour agir.
+- le noyau de la cellule postsynaptique | Il agit sur la membrane.
+- la gaine de myéline | Elle entoure l’axone et ne joue pas ce rôle.
+= Chaque neurotransmetteur a ses récepteurs spécifiques, comme une clé dans une serrure.
+
+? 2 message | Dans une synapse excitatrice, la membrane postsynaptique :
++ se dépolarise
+- s’hyperpolarise | C’est l’effet d’une synapse inhibitrice.
+- ne change pas de potentiel | Le neurotransmetteur ouvre des canaux ioniques.
+- libère le neurotransmetteur | C’est le rôle du bouton présynaptique.
+= L’entrée de \(\mathrm{Na^+}\) crée un potentiel postsynaptique excitateur (PPSE), qui rapproche du seuil.
+
+? 2 message | Une synapse inhibitrice :
++ éloigne le neurone suivant de son seuil
+- détruit le neurone suivant | Le neurone reste vivant et peut répondre à d’autres messages.
+- déclenche toujours un potentiel d’action | C’est l’inverse.
+- n’utilise pas de neurotransmetteur | Elle utilise un neurotransmetteur inhibiteur, comme le GABA.
+= L’entrée de \(\mathrm{Cl^-}\) ou la sortie de \(\mathrm{K^+}\) hyperpolarise la membrane : c’est un PPSI.
+
+? 3 message | Le curare occupe les récepteurs de l’acétylcholine sans les activer. Quel est son effet sur le muscle ?
++ Une paralysie
+- Une contraction permanente | Les récepteurs ne sont pas activés, ils sont bloqués.
+- Aucun effet | Le muscle ne reçoit plus le message nerveux.
+- Une contraction plus forte | L’acétylcholine ne peut plus se fixer.
+= Le message ne passe plus à la plaque motrice : le muscle ne se contracte pas.
+
+? 1 arret | Après son action, l’acétylcholine est :
++ dégradée par une enzyme
+- gardée dans la fente | Le muscle ou le neurone resterait excité.
+- transformée en potentiel d’action | Une molécule ne devient pas un signal électrique.
+- envoyée dans le sang vers le cerveau | Elle agit localement, dans la synapse.
+= L’acétylcholinestérase la dégrade : la synapse est prête pour un nouveau message.
+
+? 2 arret | Un produit bloque l’acétylcholinestérase. Au niveau d’une synapse neuromusculaire :
++ la contraction se prolonge
+- le muscle ne se contracte plus dès le début | Au contraire, l’acétylcholine reste plus longtemps dans la fente.
+- rien ne change | L’enzyme sert à arrêter le message.
+- l’acétylcholine n’est plus libérée | L’enzyme agit après la libération.
+= L’acétylcholine n’est plus détruite : elle continue d’agir sur les récepteurs.
+
+? 2 integration | Un neurone reçoit en même temps des messages excitateurs et inhibiteurs. Que fait-il ?
++ Il en fait la somme et répond si le seuil est atteint
+- Il répond toujours au premier message | Il additionne tous les effets reçus.
+- Il répond uniquement aux messages excitateurs | Les messages inhibiteurs comptent aussi.
+- Il ne répond jamais | Il répond si la somme atteint le seuil.
+= C’est l’intégration nerveuse : sommation des PPSE et des PPSI.
+
+? 3 integration | Deux PPSE trop faibles arrivent presque en même temps par la même synapse, et un potentiel d’action naît. C’est :
++ une sommation temporelle
+- une sommation spatiale | Elle fait intervenir plusieurs synapses différentes.
+- une inhibition | Un potentiel d’action est né.
+- une période réfractaire | Pendant cette période, la réponse serait diminuée ou absente.
+= Même synapse, messages rapprochés dans le temps : la sommation est temporelle.
+
+@chapitre reflexes | Les réflexes | fiches/svt/reflexes.html | exercices/svt-s2-ch02.html | RE
+@notion arc | L’arc réflexe | 1. L'arc réflexe
+@notion myotatique | Réflexe myotatique | 2. Le réflexe myotatique
+@notion flexion | Réflexe de flexion | 3. Le réflexe de flexion
+@notion volonte | Réflexe et volonté | 4. Réflexe et volonté
+
+? 1 arc | Dans quel ordre le message passe-t-il dans un arc réflexe ?
++ Récepteur, neurone sensitif, centre nerveux, neurone moteur, effecteur
+- Effecteur, neurone moteur, centre nerveux, neurone sensitif, récepteur | C’est l’ordre inverse.
+- Récepteur, neurone moteur, centre nerveux, neurone sensitif, effecteur | Le neurone sensitif conduit le message vers le centre.
+- Cerveau, moelle, muscle | Le cerveau n’est pas nécessaire à un réflexe médullaire.
+= Le message part du récepteur, passe par le centre nerveux, et finit à l’organe qui agit.
+
+? 1 arc | Un réflexe médullaire a pour centre nerveux :
++ la moelle épinière
+- le cerveau | Le cerveau est informé, mais il ne commande pas ce réflexe.
+- le muscle | C’est l’effecteur.
+- la peau | Elle contient des récepteurs.
+= « Médullaire » vient de la moelle. Le circuit est court, donc la réponse est rapide.
+
+? 2 arc | Par où les fibres sensitives entrent-elles dans la moelle épinière ?
++ Par la racine dorsale
+- Par la racine ventrale | C’est par là que sortent les fibres motrices.
+- Par la substance blanche ventrale | Elles entrent par une racine du nerf rachidien.
+- Directement par le cerveau | Le message arrive d’abord à la moelle.
+= Racine dorsale : entrée sensitive. Racine ventrale : sortie motrice.
+
+? 3 arc | On coupe la racine ventrale d’un nerf rachidien. L’animal :
++ sent encore la stimulation mais ne peut plus bouger les muscles concernés
+- ne sent plus rien mais bouge encore | C’est l’effet d’une section de la racine dorsale.
+- ne sent plus rien et ne bouge plus | Il faudrait couper les deux racines, ou le nerf entier.
+- n’a aucun trouble | Les fibres motrices passent par cette racine.
+= La racine ventrale contient les fibres motrices : la sensibilité reste, la motricité disparaît.
+
+? 1 myotatique | Quel est le stimulus du réflexe myotatique ?
++ L’étirement du muscle
+- Une piqûre de la peau | Elle déclenche un réflexe de flexion.
+- Une lumière vive | Elle déclenche le réflexe pupillaire.
+- La volonté | Un réflexe est involontaire.
+= Le muscle étiré se contracte. C’est ce qui se passe quand on frappe le tendon sous le genou.
+
+? 2 myotatique | Quels sont les récepteurs du réflexe myotatique ?
++ Les fuseaux neuromusculaires
+- Les récepteurs de la douleur | Ils interviennent dans le réflexe de flexion.
+- Les plaques motrices | Ce sont des synapses entre un neurone moteur et le muscle.
+- Les motoneurones | Ils portent l’ordre moteur.
+= Les fuseaux neuromusculaires, dans le muscle, sont sensibles à l’étirement.
+
+? 2 myotatique | Combien de synapses y a-t-il, dans la moelle, sur le trajet direct du réflexe myotatique ?
+N 1
+= Le neurone sensitif est en contact direct avec le motoneurone : le réflexe est monosynaptique.
+
+? 3 myotatique | Pendant le réflexe rotulien, que fait le muscle antagoniste ?
++ Il se relâche, car son motoneurone est inhibé
+- Il se contracte aussi fort | La jambe ne pourrait pas se tendre.
+- Il se contracte grâce au cerveau | Le cerveau n’intervient pas dans ce réflexe.
+- Rien ne change pour ses motoneurones | Un interneurone inhibiteur agit sur eux.
+= C’est l’inhibition réciproque : quand un muscle se contracte, son antagoniste se relâche.
+
+? 1 flexion | On marche sur une épine : le pied se retire. Ce réflexe est :
++ polysynaptique
+- monosynaptique | C’est le cas du réflexe myotatique.
+- volontaire | Le retrait se fait avant même qu’on ressente la douleur.
+- sans synapse | Tout arc réflexe médullaire comporte au moins une synapse.
+= Le message passe par des interneurones : il y a plusieurs synapses.
+
+? 2 flexion | Pourquoi le réflexe de flexion est-il plus lent que le réflexe myotatique ?
++ Il fait intervenir plus de synapses
+- Il passe d’abord par le cerveau | Son centre est aussi la moelle épinière.
+- Il est volontaire | C’est un réflexe : il est involontaire.
+- La moelle ne participe pas | La moelle est son centre nerveux.
+= Chaque synapse ajoute un délai, d’environ 0,5 ms.
+
+? 1 volonte | Quelle est une caractéristique d’un réflexe inné ?
++ Il est involontaire et toujours semblable pour un même stimulus
+- Il est réfléchi | Il se produit sans décision.
+- Il est différent à chaque fois | Il est stéréotypé.
+- Il s’apprend à l’école | Un réflexe inné existe dès la naissance.
+= Rapide, involontaire, stéréotypé : ce sont les trois mots à retenir.
+
+? 2 volonte | On peut tenir quelques instants un plat très chaud pour ne pas le lâcher. Cela montre que :
++ le cerveau peut modérer un réflexe
+- le réflexe n’existe pas | Il existe, mais il est freiné.
+- la moelle décide volontairement | La volonté dépend du cerveau.
+- la peau ne sent pas la chaleur | On sent bien la chaleur.
+= Des voies descendantes venues du cerveau agissent sur les neurones de la moelle.
+
+@chapitre muscle | Le muscle et son énergie | fiches/svt/muscle-fonctionnement.html | exercices/svt-s-muscle-sarcomere.html | MU EN
+@notion declenchement | De l’influx à la contraction | 1. De l'influx à la contraction
+@notion ponts | Glissement et ponts | 2. Le cycle des ponts
+@notion secousse | Secousse et tétanos | 3. Secousse, sommation, tétanos
+@notion energie | Énergie et fatigue | 4. Énergie et fatigue
+
+? 1 declenchement | Quel ion, libéré dans la fibre musculaire, déclenche la contraction ?
++ Le calcium \(\mathrm{Ca^{2+}}\)
+- Le sodium \(\mathrm{Na^+}\) | Il intervient dans le potentiel d’action, juste avant.
+- Le potassium \(\mathrm{K^+}\) | Il intervient dans la repolarisation.
+- Le chlore \(\mathrm{Cl^-}\) | Il n’est pas l’ion qui déclenche la contraction.
+= \(\mathrm{Ca^{2+}}\) sort du réticulum sarcoplasmique, se fixe sur la troponine et libère les sites de l’actine.
+
+? 1 declenchement | La synapse entre un neurone moteur et une fibre musculaire s’appelle :
++ la plaque motrice
+- le sarcomère | C’est l’unité de contraction de la myofibrille.
+- le fuseau neuromusculaire | C’est un récepteur sensible à l’étirement.
+- le réticulum sarcoplasmique | C’est la réserve de calcium de la fibre.
+= À la plaque motrice, le neurone libère de l’acétylcholine.
+
+? 2 declenchement | Mettez dans l’ordre : après l’arrivée du message nerveux au muscle, on observe :
++ acétylcholine, potentiel d’action musculaire, sortie de \(\mathrm{Ca^{2+}}\), contraction
+- contraction, sortie de \(\mathrm{Ca^{2+}}\), acétylcholine, potentiel d’action | La contraction est la dernière étape.
+- sortie de \(\mathrm{Ca^{2+}}\), acétylcholine, contraction, potentiel d’action | L’acétylcholine agit en premier, à la plaque motrice.
+- potentiel d’action musculaire, contraction, acétylcholine, sortie de \(\mathrm{Ca^{2+}}\) | La contraction a besoin du calcium.
+= Le signal est chimique, puis électrique, puis calcique ; enfin le muscle se contracte.
+
+? 1 ponts | Pendant la contraction, les filaments d’actine et de myosine :
++ glissent les uns par rapport aux autres
+- se raccourcissent | Leur longueur ne change pas : c’est le sarcomère qui raccourcit.
+- s’allongent | Le sarcomère raccourcit, sans allongement des filaments.
+- disparaissent | Ils restent présents.
+= L’actine glisse entre les filaments de myosine : le sarcomère raccourcit.
+
+? 2 ponts | Pendant la contraction, dans un sarcomère, la bande sombre A :
++ garde la même longueur
+- raccourcit | C’est la bande claire I qui raccourcit.
+- disparaît | Elle correspond à la longueur de la myosine, qui ne change pas.
+- s’allonge | Les filaments de myosine ne s’allongent pas.
+= La bande A a la longueur des filaments de myosine : elle ne change pas. La bande I et la zone H raccourcissent.
+
+? 3 ponts | Quelques heures après la mort, les muscles deviennent rigides. Pourquoi ?
++ Il n’y a plus d’ATP pour détacher la myosine de l’actine
+- Il n’y a plus de calcium | C’est le manque d’ATP qui bloque les ponts.
+- Le cerveau envoie encore des ordres | Il n’y a plus d’activité nerveuse.
+- Les filaments ont disparu | Ils restent attachés entre eux.
+= L’ATP est nécessaire pour détacher les têtes de myosine. Sans ATP, les ponts restent accrochés.
+
+? 1 secousse | Un muscle reçoit une seule stimulation efficace. Il répond par :
++ une secousse
+- un tétanos parfait | Il faut des stimulations très rapprochées.
+- une fatigue | Elle apparaît après un travail prolongé.
+- un relâchement seulement | Il se contracte d’abord.
+= La secousse comprend un temps de latence, une contraction et un relâchement.
+
+? 2 secousse | Des stimulations rapprochées arrivent pendant le relâchement de chaque secousse. On observe :
++ un tétanos imparfait
+- un tétanos parfait | Les stimulations arriveraient pendant la contraction : le tracé serait lisse.
+- des secousses isolées | Elles seraient séparées par un relâchement complet.
+- aucune réponse | Chaque stimulation est efficace.
+= Les secousses fusionnent en partie : le tracé garde des ondulations.
+
+? 1 energie | Quelle molécule fournit directement l’énergie de la contraction ?
++ L’ATP
+- Le glucose | Il sert à fabriquer de l’ATP.
+- L’acide lactique | C’est un produit de la fermentation.
+- Le dioxygène | Il permet la respiration, qui produit de l’ATP.
+= L’ATP est la seule énergie que la myosine peut utiliser. Les autres sources servent à le reconstituer.
+
+? 2 energie | Lors d’un effort très bref et intense, sans assez de dioxygène, le muscle produit :
++ de l’acide lactique
+- seulement du \(\mathrm{CO_2}\) et de l’eau | C’est le bilan de la respiration.
+- de l’éthanol | C’est le produit de la fermentation alcoolique, chez la levure.
+- du glycogène | Il est au contraire consommé.
+= C’est la fermentation lactique : rapide, sans dioxygène, mais elle donne peu d’ATP.
+
+? 2 energie | Lors d’un effort long et modéré, comme une marche, l’ATP vient surtout de :
++ la respiration, dans les mitochondries
+- la fermentation lactique | Elle sert surtout pour les efforts intenses et courts.
+- la créatine phosphate | Sa réserve dure une dizaine de secondes.
+- l’ATP déjà stocké | Il ne suffit que pour quelques secondes.
+= La respiration est plus lente à démarrer, mais elle donne beaucoup plus d’ATP.
+
+? 3 energie | Une fibre musculaire est riche en mitochondries et entourée de nombreux capillaires. Elle est adaptée :
++ aux efforts longs
+- aux efforts très courts et explosifs | Ces fibres-là comptent plutôt sur la fermentation.
+- à l’absence de dioxygène | Les mitochondries ont besoin de dioxygène.
+- à aucun effort | Elle est au contraire très endurante.
+= Beaucoup de dioxygène et de mitochondries : la fibre produit son ATP par la respiration et se fatigue peu.
+
+@chapitre coeur | Le cœur et son automatisme | fiches/svt/automatisme-cardiaque.html | exercices/svt-s2-automatisme-cardiaque.html | CA
+@notion nodal | Le tissu nodal | 1. Le tissu nodal
+@notion propagation | Propagation dans le cœur | 2. Propagation de l'influx
+@notion ecg | Électrocardiogramme | 3. L'électrocardiogramme
+@notion regulation | Régulation de la fréquence | 4. Régulation de la fréquence
+
+? 1 nodal | Un cœur isolé, placé dans un liquide nourricier adapté :
++ continue de battre un certain temps
+- s’arrête tout de suite, faute d’ordre du cerveau | Le rythme naît dans le cœur lui-même.
+- ne bat que si on le stimule | Il est capable de se stimuler seul.
+- bat seulement s’il reçoit de l’adrénaline | L’adrénaline modifie le rythme, elle ne le crée pas.
+= C’est l’automatisme cardiaque : le cœur produit lui-même son rythme.
+
+? 1 nodal | Chez les mammifères, quelle structure donne normalement le rythme du cœur ?
++ Le nœud sinusal
+- Le faisceau de His | Il conduit l’influx vers les ventricules.
+- Le nerf vague | Il ralentit le cœur, mais ne crée pas le rythme.
+- Le ventricule gauche | Il propulse le sang dans l’aorte.
+= Le nœud sinusal, dans l’oreillette droite, a la fréquence propre la plus élevée : il impose son rythme.
+
+? 3 nodal | Le nœud sinusal ne fonctionne plus. Le plus souvent, le cœur :
++ bat plus lentement, commandé par le nœud auriculo-ventriculaire
+- bat plus vite | Les autres centres ont une fréquence propre plus basse.
+- garde exactement le même rythme | Le nœud sinusal est le plus rapide des centres.
+- est commandé par le cerveau | L’automatisme reste dans le cœur.
+= Le nœud auriculo-ventriculaire prend le relais, autour de 40 à 60 battements par minute.
+
+? 2 propagation | Dans quel ordre l’influx parcourt-il le cœur ?
++ Nœud sinusal, oreillettes, nœud auriculo-ventriculaire, faisceau de His, ventricules
+- Faisceau de His, nœud sinusal, ventricules, oreillettes | Le départ se fait au nœud sinusal.
+- Ventricules, oreillettes, nœud sinusal | Les oreillettes se contractent avant les ventricules.
+- Nœud auriculo-ventriculaire, nœud sinusal, faisceau de His | Le nœud sinusal vient en premier.
+= Du haut vers le bas : d’abord les oreillettes, ensuite les ventricules.
+
+? 2 propagation | L’influx est retardé au nœud auriculo-ventriculaire. À quoi sert ce retard ?
++ À laisser les oreillettes finir de se vider avant la contraction des ventricules
+- À arrêter le cœur | Le retard est très court, environ 0,1 s.
+- À contracter les ventricules avant les oreillettes | C’est l’ordre inverse.
+- À augmenter la fréquence | La fréquence dépend du nœud sinusal.
+= Les ventricules se remplissent complètement avant de se contracter.
+
+? 1 propagation | La contraction des ventricules s’appelle :
++ la systole ventriculaire
+- la diastole | C’est le relâchement.
+- la systole auriculaire | C’est la contraction des oreillettes.
+- l’automatisme | C’est la capacité de battre seul.
+= Systole : contraction. Diastole : relâchement.
+
+? 1 ecg | Sur un électrocardiogramme, l’onde P correspond à :
++ la dépolarisation des oreillettes
+- la dépolarisation des ventricules | C’est le complexe QRS.
+- la repolarisation des ventricules | C’est l’onde T.
+- l’ouverture des valvules | L’ECG enregistre une activité électrique, pas un mouvement.
+= P : oreillettes. QRS : ventricules. T : repolarisation des ventricules.
+
+? 2 ecg | Sur un ECG, deux sommets R sont séparés de 0,80 s. Quelle est la fréquence cardiaque, en battements par minute ?
+N 75
+= \(\frac{60}{0{,}80} = 75\) battements par minute.
+
+? 2 ecg | Un cœur bat 70 fois par minute et éjecte 70 mL à chaque battement. Quel est le débit cardiaque, en L/min ?
+N 4,9
+= \(70 \times 70 = 4900\ \mathrm{mL/min}\), soit 4,9 L/min.
+
+? 1 regulation | Quel est l’effet des nerfs parasympathiques (nerfs vagues) sur le cœur ?
++ Ils le ralentissent
+- Ils l’accélèrent | C’est l’effet des nerfs sympathiques.
+- Ils n’ont pas d’effet | Leur section accélère le cœur : ils avaient donc un effet.
+- Ils créent le battement | Le rythme naît dans le tissu nodal.
+= Le parasympathique libère de l’acétylcholine et freine le nœud sinusal.
+
+? 2 regulation | On coupe les deux nerfs vagues d’un animal au repos. Son cœur :
++ accélère
+- ralentit | On supprime un frein, pas un accélérateur.
+- s’arrête | Le cœur a son propre automatisme.
+- garde le même rythme | Au repos, le nerf vague freine en permanence.
+= Au repos, le frein vagal domine. Sans lui, le cœur bat plus vite.
+
+? 2 regulation | Pendant une forte émotion, quelle hormone accélère le cœur ?
++ L’adrénaline
+- L’insuline | Elle agit sur la glycémie.
+- La progestérone | Elle prépare l’utérus à une grossesse.
+- L’acétylcholine | C’est un neurotransmetteur, qui ralentit le cœur.
+= L’adrénaline, libérée par la médullosurrénale, agit comme le système sympathique.
+
+@chapitre pression | La pression artérielle | fiches/svt/pression-arterielle.html | exercices/svt-s2-ch04.html | PA
+@notion mesure | Mesurer la pression | 1. Mesurer la pression
+@notion facteurs | Ce qui détermine la pression | 2. Ce qui détermine la pression
+@notion baro | Réflexe des barorécepteurs | 3. Le réflexe barorécepteur
+@notion long | Régulation à long terme | 4. Régulations à long terme
+
+? 1 mesure | Une tension de 12/8 signifie que la pression systolique est de :
++ 12 cm de mercure
+- 8 cm de mercure | C’est la pression diastolique.
+- 20 cm de mercure | On n’additionne pas les deux nombres.
+- 4 cm de mercure | C’est la différence entre les deux.
+= Le premier nombre est la pression pendant la systole, le second pendant la diastole.
+
+? 1 mesure | La pression artérielle est maximale pendant :
++ la systole ventriculaire
+- la diastole | Le cœur se relâche : la pression est minimale.
+- le sommeil | La pression y est en général plus basse.
+- la contraction des oreillettes | Elle remplit les ventricules, mais ne pousse pas le sang dans l’aorte.
+= Les ventricules se contractent et poussent le sang dans les artères.
+
+? 2 mesure | Pour une tension de 120/80 mmHg, la pression moyenne est environ diastolique + un tiers de la différence. Elle vaut, en mmHg, arrondie à l’unité :
+N 93
+= \(80 + \frac{120 - 80}{3} \approx 93\ \mathrm{mmHg}\).
+
+? 1 facteurs | Que se passe-t-il si les artérioles se resserrent (vasoconstriction) ?
++ La pression artérielle augmente
+- La pression artérielle diminue | C’est l’effet d’une vasodilatation.
+- Rien ne change | Le diamètre des vaisseaux change la résistance au passage du sang.
+- Le cœur s’arrête | Le cœur continue de battre.
+= La résistance augmente : la pression monte.
+
+? 2 facteurs | Après une hémorragie importante, la pression artérielle :
++ diminue, car le volume de sang est plus faible
+- augmente, car le cœur accélère | Le cœur accélère pour compenser une pression qui a baissé.
+- ne change pas | Le volume sanguin a une influence directe.
+- devient nulle tout de suite | L’organisme compense en partie.
+= Moins de sang dans les vaisseaux : la pression baisse, et l’organisme réagit pour la relever.
+
+? 1 facteurs | La pression artérielle dépend surtout :
++ du débit cardiaque et de la résistance des vaisseaux
+- de la glycémie seulement | La glycémie est une autre constante.
+- de la couleur du sang | Elle dépend de l’oxygénation, pas de la pression.
+- du nombre de lymphocytes | Ils interviennent dans l’immunité.
+= Plus le cœur envoie de sang et plus les artérioles sont serrées, plus la pression est élevée.
+
+? 1 baro | Où se trouvent les principaux barorécepteurs ?
++ Dans la paroi de la crosse aortique et des sinus carotidiens
+- Dans le foie | Le foie intervient dans la glycémie.
+- Dans la peau | Ses récepteurs informent sur le toucher ou la température.
+- Dans le ventricule gauche | Ce sont surtout de grosses artères qui portent ces récepteurs.
+= Ils sont placés sur les artères qui mènent le sang au corps et au cerveau.
+
+? 2 baro | La pression artérielle augmente brusquement. Le réflexe provoque :
++ un ralentissement du cœur et une dilatation des vaisseaux
+- une accélération du cœur | La pression monterait encore plus.
+- un resserrement des vaisseaux | La pression monterait encore plus.
+- aucun changement | Les barorécepteurs détectent la hausse.
+= La réponse s’oppose à la hausse : c’est un rétrocontrôle négatif.
+
+? 2 baro | Quand la pression baisse, les barorécepteurs :
++ envoient moins de messages nerveux au bulbe rachidien
+- envoient plus de messages | C’est leur réaction à une hausse.
+- sécrètent de l’adrénaline | Ce sont des récepteurs, pas des glandes.
+- cessent de vivre | Leur activité diminue seulement.
+= Moins étirés, ils envoient moins de messages. Le bulbe accélère alors le cœur et resserre les vaisseaux.
+
+? 3 baro | On coupe les nerfs qui viennent des barorécepteurs. La pression artérielle :
++ augmente et devient instable
+- diminue fortement | Sans leurs messages, le centre bulbaire n’est plus freiné.
+- reste parfaitement stable | L’organisme a perdu son système de contrôle rapide.
+- ne dépend plus du cœur | Le débit cardiaque compte toujours.
+= Le bulbe se comporte comme si la pression était basse : le cœur accélère et les vaisseaux se resserrent.
+
+? 2 long | Quelle hormone, liée au rein, fait remonter la pression en resserrant les vaisseaux ?
++ L’angiotensine
+- L’insuline | Elle abaisse la glycémie.
+- La testostérone | C’est une hormone sexuelle.
+- La gastrine | Elle agit sur l’estomac.
+= Le rein libère de la rénine, qui permet la formation de l’angiotensine. Celle-ci resserre les vaisseaux.
+
+? 1 long | Quelle habitude peut favoriser l’hypertension ?
++ Manger trop salé
+- Marcher tous les jours | L’activité physique aide à protéger le cœur et les vaisseaux.
+- Manger des fruits et des légumes | Ils font partie d’une alimentation conseillée.
+- Dormir suffisamment | Le repos ne favorise pas l’hypertension.
+= Un excès de sel retient l’eau et augmente le volume sanguin. La sédentarité et le stress jouent aussi.
+
+@chapitre glycemie | La glycémie | fiches/svt/glycemie.html | exercices/svt-s-glycemie.html | GL
+@notion pourquoi | Pourquoi réguler | 1. Pourquoi réguler ?
+@notion repas | Après un repas | 2. Réponse à un repas
+@notion jeune | Entre les repas | 3. Réponse à un jeûne
+@notion nerveuse | Régulation nerveuse et hormonale | 4. Régulation nerveuse et hormonale
+@notion diabete | Le diabète | 5. Le diabète
+
+? 1 pourquoi | La glycémie normale à jeun est proche de :
++ 1 g/L
+- 10 g/L | Ce serait une hyperglycémie extrême.
+- 0,1 g/L | Ce serait une hypoglycémie très grave.
+- 5 g/L | C’est bien au-dessus de la normale.
+= La glycémie est maintenue autour de 1 g de glucose par litre de sang.
+
+? 2 pourquoi | Pourquoi une forte hypoglycémie est-elle dangereuse ?
++ Le cerveau a besoin d’un apport continu de glucose
+- Les os ont besoin de glucose pour grandir | Ce n’est pas le danger immédiat.
+- Le sang devient trop épais | L’hypoglycémie ne rend pas le sang épais.
+- Le foie produit trop d’insuline | L’insuline est produite par le pancréas.
+= Le cerveau consomme surtout du glucose et n’en a presque pas en réserve.
+
+? 1 repas | Quelle hormone fait baisser la glycémie ?
++ L’insuline
+- Le glucagon | Il fait monter la glycémie.
+- L’adrénaline | Elle fait monter la glycémie, par exemple pendant un stress.
+- Le cortisol | Il fait monter la glycémie.
+= L’insuline est la principale hormone hypoglycémiante.
+
+? 1 repas | L’insuline est sécrétée par :
++ les cellules β des îlots de Langerhans
+- les cellules α des îlots de Langerhans | Elles sécrètent le glucagon.
+- les cellules du foie | Le foie est un organe cible.
+- l’hypophyse | Elle sécrète d’autres hormones, comme FSH et LH.
+= Les îlots de Langerhans sont dans le pancréas : β pour l’insuline, α pour le glucagon.
+
+? 2 repas | Après un repas, l’insuline agit sur le foie. Il :
++ met le glucose en réserve sous forme de glycogène
+- libère du glucose dans le sang | C’est l’effet du glucagon.
+- fabrique de l’insuline | C’est le rôle du pancréas.
+- élimine le glucose dans la bile | Le glucose est stocké, pas éliminé.
+= C’est la glycogénogenèse : glucose → glycogène.
+
+? 1 jeune | Pendant un jeûne, quel organe libère du glucose dans le sang ?
++ Le foie
+- Le muscle | Il garde son glycogène pour lui-même.
+- Le pancréas | Il sécrète des hormones, pas du glucose.
+- Le cerveau | Il consomme du glucose.
+= Le foie transforme son glycogène en glucose et le libère dans le sang.
+
+? 2 jeune | La transformation du glycogène en glucose s’appelle :
++ la glycogénolyse
+- la glycogénogenèse | C’est la fabrication du glycogène.
+- la glycolyse | C’est la dégradation du glucose.
+- la néoglucogenèse | C’est la fabrication de glucose à partir d’autres molécules, comme des acides aminés.
+= « Lyse » veut dire coupure : le glycogène est découpé en glucose.
+
+? 3 jeune | On enlève le pancréas d’un animal. Sa glycémie :
++ augmente fortement
+- diminue fortement | L’absence d’insuline l’emporte sur l’absence de glucagon.
+- ne change pas | Le pancréas est l’organe clé de cette régulation.
+- devient nulle | Le foie libère toujours du glucose.
+= Sans insuline, le glucose n’est plus mis en réserve : l’animal devient diabétique.
+
+? 2 nerveuse | Lors d’un stress, l’adrénaline :
++ fait monter la glycémie
+- fait baisser la glycémie | Seule l’insuline a clairement cet effet.
+- n’a pas d’effet sur la glycémie | Elle stimule la libération de glucose par le foie.
+- détruit les cellules β | Elle ne les détruit pas.
+= Elle stimule la glycogénolyse : le corps dispose de plus d’énergie pour réagir.
+
+? 1 diabete | Dans le diabète de type 1 :
++ les cellules β sont détruites et l’insuline manque
+- le corps produit trop d’insuline | C’est un manque d’insuline.
+- les cellules α sont détruites | Ce sont les cellules β qui sont touchées.
+- le foie ne contient plus de cellules | Le foie n’est pas la cause.
+= Le système immunitaire détruit les cellules β. La personne a besoin d’insuline.
+
+? 2 diabete | Dans le diabète de type 2, au début, le problème principal est :
++ une mauvaise réponse des tissus à l’insuline
+- une absence totale d’insuline | C’est plutôt le cas du type 1.
+- un manque de glucose dans le sang | La glycémie est trop élevée.
+- une infection par un virus | Le type 2 n’est pas une maladie infectieuse.
+= On parle d’insulinorésistance. La sécrétion d’insuline peut ensuite devenir insuffisante.
+
+? 3 diabete | On injecte de l’insuline à deux personnes diabétiques. Chez A, la glycémie baisse nettement. Chez B, elle baisse très peu. On peut penser que :
++ B a des tissus peu sensibles à l’insuline
+- A n’est pas diabétique | L’énoncé dit qu’il l’est.
+- B manque seulement d’insuline | L’injection aurait alors fait baisser sa glycémie.
+- l’insuline fait monter la glycémie de B | Elle baisse un peu.
+= La réponse faible à l’insuline est un argument pour une insulinorésistance, comme dans le type 2.
+
+@chapitre milieu-interieur | Le milieu intérieur | fiches/svt/milieu-interieur.html | exercices/svt-s2-milieu-interieur.html | MI
+@notion liquides | Les trois liquides | 1. Les trois liquides
+@notion echanges | Les échanges | 2. Les échanges
+@notion composition | Composition | 3. Composition
+@notion lymphe | Rôle de la lymphe | 4. Rôle de la lymphe et des défenses
+
+? 1 liquides | Le milieu intérieur est formé :
++ du plasma, du liquide interstitiel et de la lymphe
+- du sang et de l’urine | L’urine est éliminée : elle ne fait pas partie du milieu intérieur.
+- du contenu des cellules | C’est le milieu intracellulaire.
+- du contenu du tube digestif | Il est considéré comme extérieur à l’organisme.
+= Ce sont les liquides extracellulaires qui baignent les cellules ou circulent dans les vaisseaux.
+
+? 1 liquides | Quel liquide baigne directement les cellules ?
++ Le liquide interstitiel
+- Le plasma | Il est dans les vaisseaux sanguins.
+- La lymphe | Elle circule dans les vaisseaux lymphatiques.
+- L’urine | Elle est produite par les reins pour être éliminée.
+= Il occupe l’espace entre les cellules et les capillaires.
+
+? 2 liquides | D’où vient la lymphe ?
++ Du liquide interstitiel repris par les vaisseaux lymphatiques
+- De l’urine | L’urine est rejetée à l’extérieur.
+- Du cytoplasme des cellules | La lymphe vient du liquide qui entoure les cellules.
+- De l’estomac | Le liquide de l’estomac est un suc digestif.
+= Le liquide en excès entre les cellules entre dans les capillaires lymphatiques et retourne au sang.
+
+? 2 liquides | Un adulte de 70 kg contient environ 60 % d’eau. Quelle masse d’eau cela représente-t-il, en kg ?
+N 42
+= \(70 \times 0{,}60 = 42\ \mathrm{kg}\) d’eau.
+
+? 1 echanges | Entre le sang et les cellules, le dioxygène va :
++ du sang vers les cellules
+- des cellules vers le sang | C’est le trajet du dioxyde de carbone.
+- dans les deux sens de façon égale | Les cellules en consomment : il va vers elles.
+- directement des poumons aux cellules, sans le sang | C’est le sang qui le transporte.
+= Il diffuse du milieu où il est le plus abondant, le sang, vers les cellules.
+
+? 2 echanges | L’urée est fabriquée surtout par :
++ le foie
+- le rein | Le rein l’élimine, mais il ne la fabrique pas.
+- le muscle | Ce n’est pas l’organe principal de sa fabrication.
+- le cerveau | Il n’a pas ce rôle.
+= Le foie forme l’urée à partir des déchets azotés. Le sang la transporte jusqu’aux reins.
+
+? 1 composition | Quelle est la grande différence entre le plasma et le liquide interstitiel ?
++ Le plasma contient beaucoup plus de protéines
+- Le plasma ne contient pas d’eau | Il en contient environ 90 %.
+- Le liquide interstitiel contient des globules rouges | Ils restent dans les vaisseaux.
+- Le plasma ne contient pas de glucose | Il transporte le glucose.
+= Les protéines sont trop grosses pour traverser facilement la paroi des capillaires.
+
+? 2 composition | À quoi servent, entre autres, les protéines du plasma ?
++ À retenir l’eau dans les vaisseaux
+- À donner sa couleur rouge au sang | C’est l’hémoglobine des globules rouges.
+- À fabriquer l’urée | C’est le foie qui la fabrique.
+- À faire battre le cœur | Le rythme vient du tissu nodal.
+= Elles exercent une pression qui attire l’eau vers le sang : la pression oncotique.
+
+? 3 composition | Une personne manque gravement de protéines dans le plasma. On peut observer :
++ des œdèmes
+- une baisse du liquide interstitiel | L’eau est moins retenue dans les vaisseaux : elle passe vers les tissus.
+- une glycémie nulle | Il n’y a pas de lien direct.
+- un arrêt de la lymphe | La lymphe continue de circuler.
+= L’eau n’est plus assez retenue dans le sang et s’accumule entre les cellules : les tissus gonflent.
+
+? 1 lymphe | Dans les ganglions lymphatiques, on trouve surtout :
++ des lymphocytes
+- des globules rouges | Ils circulent dans le sang.
+- des spermatozoïdes | Ils sont produits dans les testicules.
+- des neurones | Ils forment le tissu nerveux.
+= Les ganglions sont des lieux de défense : les lymphocytes y rencontrent les antigènes.
+
+? 2 lymphe | Un vaisseau lymphatique de la jambe est bouché. Que se passe-t-il ?
++ La jambe gonfle
+- La jambe maigrit | Le liquide s’accumule au lieu d’être évacué.
+- Le cœur s’arrête | Le blocage est local.
+- La glycémie augmente | Il n’y a pas de lien direct.
+= Le liquide interstitiel n’est plus drainé : un œdème se forme.
+
+? 3 lymphe | Après un repas riche en graisses, la lymphe qui vient de l’intestin est blanche. Pourquoi ?
++ Elle transporte les lipides absorbés
+- Elle contient du lait | Le lait est digéré dans le tube digestif.
+- Elle est remplie de globules blancs seulement | La couleur vient des graisses.
+- Elle est infectée | C’est un phénomène normal.
+= Une grande partie des lipides passe dans la lymphe avant de rejoindre le sang.
+
+@chapitre immunite | La réponse immunitaire | fiches/svt/reponse-immunitaire.html | exercices/svt-s2-ch03.html | IM
+@notion reconnaissance | Reconnaissance | 1. Reconnaissance
+@notion amplification | Amplification | 2. Amplification
+@notion elimination | Élimination | 3. Élimination
+@notion memoire | Mémoire immunitaire | 4. Mémoire immunitaire
+
+? 1 reconnaissance | Qu’est-ce qu’un antigène ?
++ Une substance reconnue par le système immunitaire, qui peut déclencher une réponse
+- Une molécule qui défend l’organisme | C’est l’anticorps.
+- Une cellule du sang | Un antigène est une substance, souvent à la surface d’un microbe.
+- Un médicament contre les bactéries | C’est un antibiotique.
+= Antigène : ce qui est reconnu. Anticorps : ce qui défend.
+
+? 2 reconnaissance | Quel est le rôle d’un macrophage dans le déclenchement d’une réponse spécifique ?
++ Il phagocyte le microbe et présente ses antigènes aux lymphocytes T4
+- Il fabrique les anticorps | Ce sont les plasmocytes.
+- Il tue les cellules infectées par contact | C’est le rôle des lymphocytes T cytotoxiques.
+- Il garde la mémoire du microbe | Ce sont les cellules mémoire.
+= C’est une cellule présentatrice d’antigène.
+
+? 1 amplification | Les anticorps sont sécrétés par :
++ les plasmocytes
+- les lymphocytes T8 | Ils donnent des cellules qui tuent par contact.
+- les globules rouges | Ils transportent le dioxygène.
+- les macrophages | Ils phagocytent.
+= Les lymphocytes B activés se transforment en plasmocytes, qui sécrètent les anticorps.
+
+? 2 amplification | Quel est le rôle des interleukines sécrétées par les lymphocytes T4 ?
++ Stimuler la multiplication des lymphocytes B et T8 activés
+- Détruire directement les bactéries | Elles sont des messagers, pas des armes.
+- Transporter le dioxygène | C’est le rôle de l’hémoglobine.
+- Bloquer la réponse immunitaire | Elles l’amplifient.
+= Les T4 sont les chefs d’orchestre : sans eux, les réponses B et T8 sont très faibles.
+
+? 2 amplification | La sélection clonale signifie que :
++ seuls les lymphocytes qui reconnaissent l’antigène se multiplient
+- tous les lymphocytes se multiplient | Seuls ceux dont le récepteur correspond à l’antigène sont choisis.
+- les microbes se multiplient | Il s’agit des lymphocytes.
+- on fabrique un animal identique | Le mot « clone » désigne ici des cellules identiques.
+= L’antigène « choisit » les lymphocytes capables de le reconnaître.
+
+? 1 elimination | L’immunité à médiation humorale fait intervenir :
++ des anticorps
+- des cellules tueuses par contact | C’est l’immunité à médiation cellulaire.
+- seulement la peau | La peau est une barrière naturelle.
+- des antibiotiques | Ce sont des médicaments.
+= « Humorale » vient d’humeur, un liquide du corps : les anticorps circulent dans le sang et la lymphe.
+
+? 1 elimination | Quelles cellules détruisent les cellules infectées par un virus ?
++ Les lymphocytes T cytotoxiques
+- Les plasmocytes | Ils sécrètent des anticorps.
+- Les globules rouges | Ils n’ont pas de rôle immunitaire direct.
+- Les plaquettes | Elles interviennent dans la coagulation.
+= Les T8 activés deviennent des T cytotoxiques, qui tuent par contact.
+
+? 3 elimination | À quoi sert la fixation des anticorps sur un antigène ?
++ À le neutraliser et à faciliter la phagocytose
+- À le multiplier | L’antigène est au contraire neutralisé.
+- À le transformer en anticorps | Un antigène ne devient pas un anticorps.
+- À le cacher aux macrophages | Les macrophages reconnaissent mieux le complexe.
+= Il se forme un complexe immun, que les phagocytes éliminent plus facilement.
+
+? 1 memoire | Lors d’un second contact avec le même antigène, la réponse est :
++ plus rapide et plus forte
+- plus lente | Les cellules mémoire permettent d’aller plus vite.
+- identique à la première | La mémoire immunitaire change la réponse.
+- absente | L’organisme réagit même mieux.
+= Les cellules mémoire, formées au premier contact, se multiplient très vite.
+
+? 2 memoire | Le principe d’un vaccin est :
++ d’introduire un antigène rendu inoffensif pour créer une mémoire
+- d’apporter des anticorps tout prêts | C’est la sérothérapie.
+- de tuer les bactéries avec un médicament | C’est l’antibiothérapie.
+- de donner la maladie grave | Le vaccin ne provoque pas la maladie grave.
+= La vaccination prépare des cellules mémoire avant la rencontre avec le microbe.
+
+? 2 memoire | La sérothérapie protège :
++ tout de suite, mais pour peu de temps
+- lentement, mais longtemps | C’est le cas de la vaccination.
+- tout de suite et pour toute la vie | Les anticorps reçus disparaissent en quelques semaines.
+- jamais | Elle est utile en urgence, par exemple contre le tétanos.
+= On apporte des anticorps déjà fabriqués : l’effet est immédiat, mais il ne crée pas de mémoire.
+
+? 3 memoire | Une souris est vaccinée contre le microbe A. On lui injecte le microbe B, très différent. Elle :
++ n’est pas protégée contre B
+- est protégée contre B | La mémoire est spécifique de l’antigène A.
+- est protégée contre tous les microbes | Chaque vaccin vise un ou quelques microbes précis.
+- ne peut plus se défendre contre A | Sa mémoire contre A est conservée.
+= La réponse immunitaire acquise est spécifique.
+
+@chapitre vih | Le VIH et le sida | fiches/svt/vih-sida.html | exercices/svt-s-vih.html |
+@notion virus | Le virus | 1. Le virus
+@notion cycle | Cycle du virus | 2. Cycle et conséquences
+@notion evolution | Évolution de l’infection | 3. Évolution de la maladie
+@notion prevention | Prévention et traitement | 4. Prévention et traitement
+
+? 1 virus | Quelles cellules le VIH infecte-t-il principalement ?
++ Les lymphocytes T4
+- Les globules rouges | Ils n’ont ni noyau ni récepteur CD4.
+- Les neurones moteurs | Ce ne sont pas ses cibles principales.
+- Les plaquettes | Elles interviennent dans la coagulation.
+= Le VIH se fixe sur le récepteur CD4, porté surtout par les lymphocytes T4.
+
+? 1 virus | Le matériel génétique du VIH est :
++ de l’ARN
+- de l’ADN | L’ADN viral est fabriqué après l’entrée dans la cellule.
+- une protéine | Les protéines forment l’enveloppe et les enzymes du virus.
+- un lipide | Les lipides font partie de son enveloppe.
+= C’est un rétrovirus : son information est portée par de l’ARN.
+
+? 2 virus | Quelle protéine du VIH se fixe sur le récepteur CD4 ?
++ La gp120
+- L’hémoglobine | Elle se trouve dans les globules rouges.
+- L’insuline | C’est une hormone.
+- L’actine | C’est une protéine du muscle.
+= La gp120, à la surface du virus, s’adapte au récepteur CD4 comme une clé à une serrure.
+
+? 1 cycle | Quel est le rôle de la transcriptase inverse ?
++ Copier l’ARN viral en ADN
+- Copier l’ADN en ARN | C’est la transcription habituelle de la cellule.
+- Détruire le virus | C’est une enzyme du virus, qui lui est utile.
+- Fabriquer des anticorps | Ce sont les plasmocytes qui les fabriquent.
+= « Inverse » car elle fait le contraire de la transcription habituelle : ARN → ADN.
+
+? 2 cycle | Après la formation de l’ADN viral, que devient-il ?
++ Il s’intègre dans l’ADN de la cellule
+- Il est tout de suite détruit | Il s’installe au contraire dans la cellule.
+- Il sort de la cellule | Ce sont les nouveaux virus qui sortent.
+- Il reste dans le sang | Il est à l’intérieur de la cellule.
+= Il devient un provirus : la cellule peut ensuite fabriquer de nouveaux virus.
+
+? 2 cycle | Pourquoi la destruction des lymphocytes T4 affaiblit-elle toute l’immunité ?
++ Ils stimulent à la fois les lymphocytes B et les T8
+- Ils fabriquent tous les anticorps | Ce sont les plasmocytes, issus des lymphocytes B.
+- Ils sont les seules cellules du sang | Le sang contient beaucoup d’autres cellules.
+- Ils transportent le dioxygène | C’est le rôle des globules rouges.
+= Sans l’aide des T4, les réponses humorale et cellulaire sont très diminuées.
+
+? 1 evolution | Être séropositif pour le VIH signifie :
++ avoir dans le sang des anticorps contre le VIH
+- avoir forcément le sida | Le sida est un stade avancé de l’infection.
+- être guéri | Les anticorps montrent un contact avec le virus, pas une guérison.
+- être vacciné contre le VIH | Il n’existe pas de vaccin courant contre le VIH.
+= La séropositivité montre que l’organisme a rencontré le virus. Une personne traitée peut ne jamais avoir le sida.
+
+? 2 evolution | Une maladie opportuniste est une maladie :
++ qui profite de l’affaiblissement des défenses
+- qui touche seulement les enfants | L’âge n’est pas le critère.
+- qui renforce l’immunité | Elle profite au contraire de sa faiblesse.
+- toujours causée par le VIH lui-même | Elle est causée par d’autres microbes.
+= Ces microbes sont souvent contrôlés par une personne en bonne santé.
+
+? 3 evolution | Un test de dépistage est fait deux jours après un risque. Il est négatif. Que peut-on dire ?
++ C’est trop tôt pour conclure : il faut refaire un test plus tard
+- La personne n’est sûrement pas infectée | Les signes de l’infection ne sont pas encore détectables.
+- La personne a le sida | Un test négatif ne montre pas cela.
+- Le test a guéri la personne | Un test ne soigne pas.
+= Il existe un délai avant que le test puisse détecter l’infection. Un professionnel de santé indique quand le refaire.
+
+? 1 prevention | Comment le VIH peut-il se transmettre ?
++ Par le sang, les rapports sexuels non protégés, et de la mère à l’enfant
+- En serrant la main | Le virus ne se transmet pas par le contact de la peau.
+- En partageant un repas | Il ne se transmet pas par la nourriture.
+- Par une piqûre de moustique | Le moustique ne transmet pas le VIH.
+= Les gestes de la vie courante ne transmettent pas le VIH.
+
+? 2 prevention | Que font les médicaments antirétroviraux ?
++ Ils bloquent la multiplication du virus sans l’éliminer totalement
+- Ils éliminent définitivement le virus | Le virus reste présent dans des cellules réservoirs.
+- Ils agissent comme des antibiotiques | Un antibiotique agit sur les bactéries, pas sur les virus.
+- Ils détruisent les lymphocytes T4 | Ils permettent au contraire à leur nombre de remonter.
+= Bien suivis, ils peuvent empêcher l’évolution vers le sida.
+
+? 3 prevention | Un médicament bloque la transcriptase inverse. Quelle étape est empêchée ?
++ La fabrication de l’ADN viral
+- La fixation du virus sur la cellule | Elle dépend de la gp120 et du CD4.
+- La sortie des virus déjà formés | Elle a lieu à la fin du cycle.
+- La phagocytose | C’est une réaction de défense de l’organisme.
+= Sans ADN viral, il n’y a pas d’intégration dans la cellule, donc pas de nouveaux virus.
+
+@chapitre gametogenese | Gamètes et méiose | fiches/svt/gametogenese.html | exercices/svt-s-gametogenese.html | FE
+@notion organes | Organes reproducteurs | 1. Les organes reproducteurs
+@notion meiose | La méiose | 2. La méiose
+@notion sperma | Spermatogenèse | 3. Spermatogenèse
+@notion ovo | Ovogenèse | 4. Ovogenèse
+
+? 1 organes | Où sont produits les spermatozoïdes ?
++ Dans les tubes séminifères des testicules
+- Dans la prostate | Elle produit une partie du liquide séminal.
+- Dans la vessie | Elle contient l’urine.
+- Dans l’épididyme | Les spermatozoïdes y mûrissent, mais n’y sont pas formés.
+= Les tubes séminifères produisent les spermatozoïdes ; les cellules de Leydig produisent la testostérone.
+
+? 2 organes | Quelles cellules du testicule sécrètent la testostérone ?
++ Les cellules de Leydig
+- Les cellules de Sertoli | Elles nourrissent les cellules de la lignée germinale.
+- Les spermatogonies | Elles donnent les spermatozoïdes.
+- Les spermatozoïdes | Ce sont les gamètes.
+= Les cellules de Leydig sont entre les tubes séminifères.
+
+? 1 meiose | Une cellule humaine a 46 chromosomes. Combien en a un gamète ?
+N 23
+= La méiose divise par 2 le nombre de chromosomes : \(2n = 46\) donne \(n = 23\).
+
+? 1 meiose | La méiose comprend :
++ une duplication de l’ADN suivie de deux divisions
+- une seule division | C’est le cas de la mitose.
+- deux duplications de l’ADN et deux divisions | L’ADN n’est pas dupliqué entre les deux divisions.
+- aucune division | Une cellule donne quatre produits.
+= Une cellule \(2n\) donne ainsi quatre cellules \(n\).
+
+? 2 meiose | Pendant la première division de méiose, ce qui se sépare, ce sont :
++ les chromosomes homologues
+- les chromatides | Elles se séparent pendant la deuxième division.
+- les noyaux | Le noyau se divise, mais ce sont les homologues qui se séparent.
+- les gènes d’un même chromosome | Ils restent en général sur le même chromosome.
+= Anaphase I : chaque homologue part vers un pôle. Anaphase II : les chromatides se séparent.
+
+? 2 meiose | Le crossing-over est un échange entre :
++ des chromatides de chromosomes homologues
+- deux chromosomes sans rapport | Il a lieu entre homologues, appariés en prophase I.
+- deux gamètes | Il a lieu avant la formation des gamètes.
+- la mère et l’enfant | C’est un échange à l’intérieur d’une cellule.
+= Il se produit en prophase I et crée de nouvelles associations d’allèles : le brassage intrachromosomique.
+
+? 3 meiose | Sans tenir compte du crossing-over, combien de types de gamètes différents peut produire une cellule avec \(2n = 6\) ?
+N 8
+= Il y a \(2^n\) possibilités, avec \(n = 3\) paires : \(2^3 = 8\).
+
+? 1 sperma | Un spermatocyte I donne à la fin :
++ 4 spermatozoïdes
+- 1 spermatozoïde | C’est l’ovogenèse qui donne un seul gamète.
+- 2 spermatozoïdes | Il y a deux divisions, donc quatre cellules.
+- 8 spermatozoïdes | Deux divisions donnent \(2^2 = 4\) cellules.
+= Deux divisions donnent 4 spermatides, qui deviennent 4 spermatozoïdes.
+
+? 2 sperma | La transformation d’une spermatide en spermatozoïde est une :
++ différenciation
+- mitose | La cellule ne se divise plus.
+- méiose | La méiose est déjà terminée.
+- fécondation | Il n’y a pas de rencontre de gamètes.
+= C’est la spermiogenèse : la cellule prend un flagelle et un acrosome, sans se diviser.
+
+? 1 ovo | Quand l’ovogenèse commence-t-elle ?
++ Avant la naissance
+- À la puberté | Elle reprend à la puberté, mais elle a commencé bien avant.
+- À la ménopause | C’est à peu près la fin de l’activité des ovaires.
+- À la première grossesse | Elle n’attend pas une grossesse.
+= Les ovocytes I se forment chez le fœtus, puis restent bloqués en prophase I.
+
+? 2 ovo | Un ovocyte I donne à la fin :
++ un seul gamète et des globules polaires
+- quatre ovules | Les divisions sont inégales : une seule cellule garde presque tout le cytoplasme.
+- deux ovules | Un seul gamète est formé.
+- quatre spermatozoïdes | C’est la spermatogenèse.
+= Les globules polaires, très petits, dégénèrent.
+
+? 3 ovo | Au moment de l’ovulation, l’ovocyte II est bloqué en métaphase II. Quand termine-t-il sa méiose ?
++ Quand un spermatozoïde y pénètre
+- Juste avant l’ovulation | Il est encore bloqué au moment de l’ovulation.
+- Au moment des règles | S’il n’est pas fécondé, il dégénère.
+- Jamais | Il la termine s’il est fécondé.
+= L’entrée du spermatozoïde réactive l’ovocyte, qui expulse le second globule polaire.
+
+@chapitre hormones | Hormones sexuelles et cycle | fiches/svt/regulation-genitale.html | exercices/svt-s-regulation-genitale.html | RP
+@notion homme | Chez l’homme | 1. Chez l'homme
+@notion ovarien | Cycle ovarien | 2. Le cycle ovarien
+@notion uterin | Cycle utérin | 3. Le cycle utérin
+@notion retro | Rétrocontrôles | 4. Rétrocontrôles
+
+? 1 homme | Quelle hormone hypophysaire stimule les cellules de Leydig ?
++ La LH
+- La FSH | Elle agit surtout sur les cellules de Sertoli.
+- La testostérone | Elle est produite par les cellules de Leydig.
+- La progestérone | C’est surtout une hormone de l’ovaire.
+= LH → cellules de Leydig → testostérone.
+
+? 2 homme | Après une castration, les taux de FSH et de LH :
++ augmentent
+- diminuent | La testostérone les freinait : ce frein a disparu.
+- ne changent pas | L’hypophyse est sous le contrôle des hormones du testicule.
+- deviennent nuls | L’hypophyse fonctionne toujours.
+= Sans testostérone, il n’y a plus de rétrocontrôle négatif sur l’hypophyse.
+
+? 1 homme | La GnRH est sécrétée par :
++ l’hypothalamus
+- l’hypophyse | Elle répond à la GnRH en sécrétant FSH et LH.
+- le testicule | Il répond à la FSH et à la LH.
+- l’utérus | C’est un organe cible des hormones ovariennes.
+= Hypothalamus (GnRH) → hypophyse (FSH, LH) → gonades.
+
+? 1 ovarien | Qu’est-ce qui déclenche l’ovulation ?
++ Le pic de LH
+- La chute de la progestérone | Elle provoque les règles.
+- Le pic de testostérone | Ce n’est pas le signal de l’ovulation.
+- La formation du corps jaune | Il se forme après l’ovulation.
+= L’ovulation a lieu environ un jour et demi après le début de la montée de LH.
+
+? 2 ovarien | Après l’ovulation, le follicule rompu devient :
++ le corps jaune
+- un ovocyte | L’ovocyte vient d’être libéré.
+- l’endomètre | C’est la paroi interne de l’utérus.
+- un embryon | L’embryon vient de la fécondation.
+= Le corps jaune sécrète de la progestérone et des œstrogènes.
+
+? 2 ovarien | Pendant la phase folliculaire, les follicules sécrètent surtout :
++ des œstrogènes
+- de la progestérone | Elle vient surtout du corps jaune, après l’ovulation.
+- de la LH | Elle vient de l’hypophyse.
+- de la GnRH | Elle vient de l’hypothalamus.
+= Les œstrogènes montent avec la croissance du follicule.
+
+? 1 uterin | Les règles sont provoquées par :
++ la chute des hormones ovariennes
+- le pic de LH | Il provoque l’ovulation.
+- l’augmentation de la progestérone | Elle maintient l’endomètre.
+- la fécondation | En cas de grossesse, il n’y a pas de règles.
+= Sans fécondation, le corps jaune régresse : œstrogènes et progestérone chutent, et l’endomètre se détache.
+
+? 2 uterin | Quel est le rôle de la progestérone sur l’utérus ?
++ Préparer l’endomètre à accueillir l’embryon
+- Déclencher les règles | C’est sa chute qui les déclenche.
+- Provoquer des contractions fortes | Elle calme au contraire le muscle de l’utérus.
+- Détruire l’endomètre | Elle le maintient et le rend prêt à la nidation.
+= On l’appelle parfois l’hormone de la grossesse.
+
+? 3 uterin | On retire les ovaires d’une souris adulte. Son utérus :
++ s’atrophie et ne montre plus de cycle
+- continue son cycle normalement | Le cycle de l’utérus est commandé par les hormones de l’ovaire.
+- grossit beaucoup | Il ne reçoit plus d’œstrogènes.
+- fabrique lui-même les hormones manquantes | Ce n’est pas son rôle.
+= L’ovaire agit sur l’utérus par ses hormones. Des injections d’œstrogènes et de progestérone rétablissent des changements.
+
+? 2 retro | Juste avant l’ovulation, un taux élevé d’œstrogènes exerce sur l’hypophyse :
++ un rétrocontrôle positif
+- un rétrocontrôle négatif | C’est le cas le reste du temps, à taux plus faible.
+- aucun effet | Il provoque le pic de LH.
+- une destruction | L’hypophyse n’est pas détruite.
+= C’est ce rétrocontrôle positif qui déclenche le pic de LH.
+
+? 2 retro | Comment agit une pilule combinée (œstrogène et progestérone de synthèse) ?
++ Elle freine l’hypophyse et empêche l’ovulation
+- Elle déclenche un pic de LH | Elle supprime au contraire ce pic.
+- Elle détruit les ovaires | Les cycles reprennent après l’arrêt.
+- Elle tue les spermatozoïdes | C’est le rôle d’un spermicide.
+= Elle exerce un rétrocontrôle négatif permanent : FSH et LH restent basses.
+
+? 3 retro | Chez une femme, FSH et LH sont très élevées, mais les œstrogènes sont très bas. Le problème vient probablement :
++ des ovaires
+- de l’hypophyse | Elle fonctionne : elle sécrète beaucoup de FSH et de LH.
+- de l’hypothalamus | L’hypophyse est bien stimulée.
+- de l’utérus | Il ne sécrète pas les œstrogènes du cycle.
+= Les ovaires ne répondent plus : sans œstrogènes, l’hypophyse n’est plus freinée. C’est ce qu’on observe à la ménopause.
+
+@chapitre plantes | Reproduction des plantes à fleurs | fiches/svt/spermaphytes.html | exercices/svt-s2-spermaphytes.html | VG
+@notion fleur | Organes de la fleur | 1. Les organes de la fleur
+@notion gametes | Formation des gamètes | 2. Formation des gamètes
+@notion fecondation | Pollinisation et double fécondation | 3. Pollinisation et double fécondation
+@notion graine | Graine et fruit | 4. Graine, fruit et dissémination
+@notion types | Types de graines | 5. Types de graines et cycle chromosomique
+
+? 1 fleur | L’organe mâle de la fleur est :
++ l’étamine
+- le pistil | C’est l’organe femelle.
+- le sépale | Il protège le bouton de la fleur.
+- le pétale | Il attire souvent les insectes.
+= L’étamine porte l’anthère, qui produit le pollen.
+
+? 1 fleur | Où se trouvent les ovules d’une fleur ?
++ Dans l’ovaire, à la base du pistil
+- Dans l’anthère | Elle contient les grains de pollen.
+- Sur le stigmate | Il reçoit le pollen.
+- Dans les pétales | Ils n’ont pas de rôle reproducteur direct.
+= Le pistil comprend le stigmate, le style et l’ovaire.
+
+? 2 gametes | Le grain de pollen contient, avant la fécondation :
++ des cellules à \(n\) chromosomes
+- des cellules à \(2n\) chromosomes | Il se forme après une méiose.
+- des cellules à \(3n\) chromosomes | C’est le cas de l’albumen.
+- aucun chromosome | Toute cellule de pollen a un noyau.
+= Une méiose dans l’anthère donne des microspores à \(n\), qui deviennent des grains de pollen.
+
+? 2 gametes | Dans le sac embryonnaire, le gamète femelle s’appelle :
++ l’oosphère
+- le noyau secondaire | Il participe à la formation de l’albumen.
+- l’antipode | Ces cellules ne sont pas fécondées.
+- le tube pollinique | Il est formé par le grain de pollen.
+= L’oosphère, à \(n\) chromosomes, est fécondée et donne le zygote.
+
+? 3 gametes | Dans un ovule, une cellule mère à \(2n\) subit la méiose, puis une seule mégaspore survit. Elle subit trois mitoses. Combien de noyaux contient alors le sac embryonnaire ?
+N 8
+= \(2^3 = 8\) noyaux. Ils se répartissent en 7 cellules, dont l’oosphère.
+
+? 1 fecondation | La pollinisation est :
++ le transport du pollen jusqu’au stigmate
+- la fusion des gamètes | C’est la fécondation, qui vient après.
+- la formation du fruit | Elle a lieu après la fécondation.
+- la germination de la graine | Elle donne une nouvelle plante, bien plus tard.
+= Le vent et les insectes, par exemple, transportent le pollen.
+
+? 2 fecondation | Chez les plantes à fleurs, on parle de double fécondation parce que :
++ les deux gamètes mâles d’un même tube pollinique fusionnent chacun avec une cible
+- deux grains de pollen fécondent la même oosphère | Une oosphère est fécondée par un seul gamète.
+- il y a deux fleurs | Tout se passe dans un seul sac embryonnaire.
+- la fécondation se fait deux années de suite | Les deux fusions se font presque en même temps.
+= L’un féconde l’oosphère (zygote \(2n\)), l’autre le noyau secondaire (albumen \(3n\)).
+
+? 2 fecondation | Une plante a \(2n = 14\) chromosomes. Combien en a une cellule de l’albumen ?
+N 21
+= L’albumen est à \(3n\), avec \(n = 7\) : \(3 \times 7 = 21\) chromosomes.
+
+? 1 graine | Après la fécondation, l’ovule devient :
++ la graine
+- le fruit | C’est l’ovaire qui devient le fruit.
+- la fleur | La fleur se fane.
+- le pollen | Le pollen se forme dans l’étamine.
+= Ovule → graine. Ovaire → fruit.
+
+? 1 graine | Une mangue est :
++ un fruit, formé à partir de l’ovaire
+- une graine | La graine est dans le noyau de la mangue.
+- un ovule | L’ovule devient la graine.
+- une fleur | La fleur a disparu.
+= L’ovaire de la fleur du manguier se transforme en fruit, qui contient la graine.
+
+? 3 graine | On enlève les étamines d’une fleur avant l’ouverture, puis on l’enferme dans un sachet. Elle ne donne pas de fruit. Cela montre que :
++ le pollen est nécessaire à la formation du fruit
+- les étamines nourrissent le fruit | Une fleur sans étamines, mais pollinisée à la main, peut donner un fruit.
+- le sachet est toxique | Un témoin pollinisé dans un sachet donnerait un fruit.
+- les pétales produisent le fruit | Les pétales étaient présents, et il n’y a pas eu de fruit.
+= Sans pollen, pas de fécondation, donc en général pas de graine ni de fruit.
+
+? 2 types | Dans une graine d’arachide, où sont surtout les réserves ?
++ Dans les cotylédons
+- Dans l’albumen | C’est le cas du mil ou du maïs.
+- Dans le tégument | Il protège la graine.
+- Dans la racine | La graine n’a pas encore de vraie racine.
+= L’arachide est une graine sans albumen à maturité : les réserves sont passées dans les cotylédons.
+
+@chapitre genetique | Les lois de Mendel | fiches/svt/lois-statistiques.html | exercices/svt-s2-ch06.html | GF
+@notion mono | Un seul caractère | 1. Le monohybridisme
+@notion di | Deux caractères | 2. Le dihybridisme
+@notion test | Test-cross | 3. Le test-cross
+@notion hypothese | Valider une hypothèse | 4. Valider une hypothèse
+
+? 1 mono | On croise deux lignées pures, l’une à fleurs rouges et l’autre à fleurs blanches. Toute la F1 est rouge. L’allèle dominant est :
++ rouge
+- blanc | Le blanc ne s’exprime pas en F1 : il est récessif.
+- les deux | On verrait un mélange, par exemple du rose.
+- On ne peut pas savoir | Le phénotype de la F1 donne la réponse.
+= En F1, tous les individus sont hétérozygotes : l’allèle qui s’exprime est dominant.
+
+? 1 mono | On croise \(Aa \times Aa\), avec \(A\) dominant. Quelle proportion de la descendance a le phénotype récessif ?
++ \(\frac14\)
+- \(\frac12\) | C’est la proportion d’hétérozygotes.
+- \(\frac34\) | C’est la proportion du phénotype dominant.
+- \(0\) | Les parents portent tous les deux l’allèle \(a\).
+= L’échiquier donne \(AA\), \(Aa\), \(Aa\), \(aa\) : un sur quatre est \(aa\).
+
+? 2 mono | La F1 de deux lignées pures, rouge et blanche, est entièrement rose. Il s’agit :
++ d’une dominance incomplète
+- d’une dominance complète | La F1 aurait la couleur d’un des parents.
+- d’une erreur | Ce résultat est connu, chez la belle-de-nuit par exemple.
+- d’un gène porté par le chromosome X | Rien ne l’indique ici.
+= Les deux allèles s’expriment en partie : le phénotype de l’hétérozygote est intermédiaire.
+
+? 2 mono | En F2, on obtient 300 plantes à graines lisses et 100 à graines ridées. Le rapport est de 3 pour 1. Les parents F1 étaient :
++ tous les deux hétérozygotes
+- tous les deux homozygotes dominants | Il n’y aurait aucune graine ridée.
+- un hétérozygote et un homozygote récessif | On aurait moitié-moitié.
+- tous les deux homozygotes récessifs | Toutes les graines seraient ridées.
+= \(\frac34\) et \(\frac14\) : c’est le résultat de \(Aa \times Aa\).
+
+? 1 di | Un individu \(AaBb\) a deux gènes indépendants. Combien de types de gamètes produit-il ?
+N 4
+= \(AB\), \(Ab\), \(aB\) et \(ab\), chacun avec la probabilité \(\frac14\).
+
+? 2 di | Pour deux gènes indépendants, \(AaBb \times AaBb\) donne en phénotypes :
++ 9 : 3 : 3 : 1
+- 3 : 1 | C’est le résultat pour un seul gène.
+- 1 : 1 : 1 : 1 | C’est le résultat du test-cross \(AaBb \times aabb\).
+- 1 : 2 : 1 | C’est la répartition des génotypes pour un seul gène.
+= Sur 16 cases : 9 \([AB]\), 3 \([Ab]\), 3 \([aB]\) et 1 \([ab]\).
+
+? 3 di | On croise \(AaBb \times AaBb\), gènes indépendants. Quelle est la probabilité d’obtenir un individu \(aabb\) ?
++ \(\frac{1}{16}\)
+- \(\frac14\) | C’est la probabilité d’obtenir \(aa\) seul.
+- \(\frac18\) | On multiplie \(\frac14\) par \(\frac14\).
+- \(\frac{9}{16}\) | C’est la probabilité du double phénotype dominant.
+= Gènes indépendants : \(\frac14 \times \frac14 = \frac{1}{16}\).
+
+? 1 test | Un test-cross consiste à croiser l’individu étudié avec :
++ un homozygote récessif
+- un homozygote dominant | Toute la descendance aurait le phénotype dominant : on n’apprendrait rien.
+- un hétérozygote | Le résultat serait moins direct à lire.
+- lui-même | C’est une autofécondation.
+= L’homozygote récessif ne masque rien : la descendance montre directement les gamètes de l’individu étudié.
+
+? 2 test | Un test-cross donne 50 % de phénotype dominant et 50 % de phénotype récessif. L’individu testé est :
++ hétérozygote \(Aa\)
+- homozygote \(AA\) | Toute la descendance aurait le phénotype dominant.
+- homozygote \(aa\) | Toute la descendance aurait le phénotype récessif.
+- On ne peut pas savoir | Les proportions donnent la réponse.
+= Il produit deux types de gamètes, \(A\) et \(a\), en quantités égales.
+
+? 3 test | Le test-cross d’un double hétérozygote donne 45 % ; 45 % ; 5 % ; 5 %. Les deux gènes sont :
++ liés, avec crossing-over
+- indépendants | On aurait 25 % pour chaque phénotype.
+- liés, sans crossing-over | On aurait seulement deux phénotypes, à 50 % chacun.
+- portés par deux paires de chromosomes différentes | Ils seraient alors indépendants.
+= Les phénotypes parentaux dominent (90 %) ; les recombinés (10 %) viennent du crossing-over.
+
+? 2 test | Dans un test-cross, 10 % de la descendance est recombinée. Quelle est la distance entre les deux gènes, en centimorgans ?
+N 10
+= 1 % de recombinaison correspond à 1 centimorgan : la distance est de 10 cM.
+
+? 2 hypothese | On attend 3 pour 1 et on obtient 74 et 26 sur 100 descendants. Que conclure ?
++ C’est proche de 75 et 25 : l’hypothèse est acceptable
+- L’hypothèse est fausse, car ce n’est pas exactement 75 et 25 | Un petit écart dû au hasard est normal.
+- Il faut supprimer des résultats | On garde toujours toutes les données.
+- Les parents étaient de lignée pure | Il n’y aurait pas deux phénotypes dans ces proportions.
+= Les proportions de Mendel sont des probabilités : les résultats réels s’en approchent.
+
+@chapitre heredite-humaine | L’hérédité humaine | fiches/svt/heredite-humaine.html | exercices/svt-s2-ch06.html | GH
+@notion dominance | Dominant ou récessif | 1. Dominant ou récessif ?
+@notion localisation | Autosome ou chromosome sexuel | 2. Autosomal ou lié au sexe ?
+@notion risque | Calculer un risque | 3. Calculer un risque
+@notion afrique | Maladies héréditaires en Afrique | 4. Les maladies héréditaires en Afrique
+
+? 1 dominance | Deux parents sains ont un enfant malade. L’allèle de la maladie est :
++ récessif
+- dominant | Un parent qui le porte serait malade.
+- absent chez les parents | L’enfant l’a reçu de ses parents.
+- On ne peut pas savoir | Cet indice est justement le plus utile.
+= L’allèle était présent chez les parents sans s’exprimer : il est récessif.
+
+? 1 dominance | Une personne saine qui porte un allèle récessif de maladie est :
++ hétérozygote
+- homozygote récessive | Elle serait malade.
+- homozygote dominante | Elle ne porterait pas l’allèle de la maladie.
+- forcément un homme | Les femmes aussi peuvent être hétérozygotes.
+= On dit aussi conductrice, ou porteuse saine.
+
+? 2 dominance | Deux parents malades ont un enfant sain. L’allèle de la maladie est :
++ dominant
+- récessif | Deux parents malades seraient homozygotes : tous leurs enfants seraient malades.
+- lié au chromosome Y | Une mère malade ne porte pas de chromosome Y.
+- On ne peut pas savoir | On peut raisonner comme pour deux parents sains avec un enfant malade.
+= L’enfant sain a reçu un allèle sain de chaque parent. Il était masqué chez eux : l’allèle malade est dominant.
+
+? 1 localisation | Une maladie récessive liée au chromosome X touche surtout :
++ les garçons
+- les filles | Elles ont deux X : un allèle sain peut masquer l’allèle malade.
+- autant les filles que les garçons | C’est le cas pour un gène porté par un autosome.
+- uniquement les mères | Ce n’est pas une question d’âge ou de maternité.
+= Un garçon n’a qu’un seul X : un seul allèle suffit pour être malade.
+
+? 2 localisation | Un père transmet son chromosome X :
++ à toutes ses filles et à aucun de ses fils
+- à tous ses enfants | Ses fils reçoivent son chromosome Y.
+- à tous ses fils | Ils reçoivent leur X de leur mère.
+- à la moitié de ses filles | Toutes les filles reçoivent l’unique X de leur père.
+= Fille : un X du père et un X de la mère. Fils : le Y du père et un X de la mère.
+
+? 3 localisation | Une fille est atteinte d’une maladie récessive. Son père est sain. Le gène peut-il être sur la partie propre au chromosome X ?
++ Non, car le père aurait transmis un X sain à sa fille
+- Oui, si la mère est malade | Même dans ce cas, le X du père porte un allèle sain qui s’exprime.
+- Oui, toujours | Il faut regarder le phénotype du père.
+- On ne peut pas savoir | Le raisonnement sur l’unique X du père suffit.
+= Un père sain a un X avec l’allèle normal, transmis à toutes ses filles : elles ne peuvent pas être malades. Le gène est donc sur un autosome.
+
+? 1 risque | Deux parents sont hétérozygotes pour une maladie autosomique récessive. Quelle est la probabilité que leur enfant soit malade ?
++ \(\frac14\)
+- \(\frac12\) | C’est la probabilité que l’enfant soit porteur sain.
+- \(\frac34\) | C’est la probabilité que l’enfant soit sain.
+- \(1\) | Les parents ont aussi chacun un allèle sain.
+= \(Aa \times Aa\) : un enfant sur quatre, en moyenne, est \(aa\).
+
+? 2 risque | Un couple d’hétérozygotes a déjà un enfant malade (maladie récessive autosomique). Pour le prochain enfant, le risque est de :
++ \(\frac14\), comme pour le premier
+- \(0\), car il y a déjà un malade | Chaque naissance est indépendante des autres.
+- \(\frac12\) | Les génotypes des parents n’ont pas changé.
+- \(\frac{1}{16}\) | C’est la probabilité que deux enfants à naître soient tous les deux malades.
+= Le hasard n’a pas de mémoire : la probabilité est la même à chaque naissance.
+
+? 3 risque | Une mère est conductrice de l’hémophilie (liée à X, récessive). Le père est sain. Quelle est la probabilité qu’un de leurs fils soit hémophile ?
++ \(\frac12\)
+- \(\frac14\) | C’est la probabilité qu’un enfant, fille ou garçon, soit un garçon hémophile.
+- \(1\) | La mère a aussi un X avec l’allèle normal.
+- \(0\) | Les fils reçoivent leur X de leur mère.
+= Un fils reçoit l’un des deux X de sa mère : une chance sur deux de recevoir l’allèle malade.
+
+? 1 afrique | La drépanocytose est une maladie :
++ génétique, qui touche l’hémoglobine
+- contagieuse | Elle ne se transmet pas par contact.
+- causée par un moustique | C’est le paludisme qui est transmis par un moustique.
+- causée par un manque de fer | C’est une cause d’anémie, mais pas de la drépanocytose.
+= Une mutation donne une hémoglobine anormale, HbS, qui déforme les globules rouges.
+
+? 2 afrique | Une personne AS (hétérozygote) pour la drépanocytose a un enfant avec une personne AS. Quelle est la probabilité que l’enfant soit SS ?
++ \(\frac14\)
+- \(\frac12\) | C’est la probabilité que l’enfant soit AS.
+- \(0\) | Chaque parent peut transmettre l’allèle S.
+- \(1\) | Chaque parent peut aussi transmettre l’allèle A.
+= AS × AS donne AA (\(\frac14\)), AS (\(\frac12\)) et SS (\(\frac14\)). C’est pourquoi un test avant le mariage est utile.
+
+? 3 afrique | L’allèle S est fréquent dans les régions où le paludisme est présent. Pourquoi ?
++ Les personnes AS résistent mieux aux formes graves du paludisme
+- Le moustique injecte l’allèle S | Un allèle se transmet des parents aux enfants.
+- Les personnes SS ne sont jamais malades | Elles souffrent de la drépanocytose.
+- Le paludisme crée la mutation | Il favorise les porteurs de l’allèle, il ne le crée pas.
+= C’est un exemple de sélection naturelle : l’allèle S est avantageux chez les hétérozygotes.

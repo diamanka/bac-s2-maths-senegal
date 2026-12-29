@@ -3619,3 +3619,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-29 — Claude — Simulation : sciences physiques de Terminale S2
 - `tools/simulation/terminale-s2-physique.txt` : 14 chapitres, 168 questions (valable S2A, S4, S5). Les sujets de bac proposés viennent des lignes de `tools/statistiques/s2-physique.txt` (PDF directs). Prochaine matière en cours par Claude : SVT de Terminale S2, puis le BFEM.
+
+### 2026-12-29 — Claude — Simulation : SVT de Terminale S2
+- `tools/simulation/terminale-s2-svt.txt` : 15 chapitres, 180 questions (valable S2A, S4, S5). Chaque question doit se comprendre seule : elles sont tirées au hasard, ne pas écrire « la même », « maintenant ». Prochaine étape de Claude : le BFEM (Troisième).
