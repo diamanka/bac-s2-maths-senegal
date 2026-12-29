@@ -1336,6 +1336,45 @@ def _science_dossier(page):
     return page
 
 
+def _heritage_dossier(page):
+    page["sections"].append(("Senegal's heritage: places and living traditions", '''<div class="practice-extension">
+<p><b class="hl">Objectifs :</b> distinguer patrimoine matériel et immatériel, comprendre un document culturel en anglais, défendre une idée sans généraliser, et proposer une action de sauvegarde.</p>
+<p lang="en"><b class="hl">Tangible heritage</b> includes physical places, buildings and objects that communities value. <b class="hl">Intangible cultural heritage</b> includes knowledge, skills, customs and practices that people teach and learn. A place and a living tradition may be connected without belonging to the same UNESCO list.</p>
+<figure style="margin:12px 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 316" role="img" aria-label="Three UNESCO inscription dates in Senegal: Saint-Louis 2000, Saloum Delta 2011, Ceebu Jën 2021" style="width:100%;height:auto;max-width:560px;display:block;margin:auto">
+<rect width="320" height="316" rx="14" fill="#f8fafc" stroke="#64748b"/>
+<g font-family="Arial,sans-serif" fill="#142d47"><text x="16" y="24" font-size="16" font-weight="700">Heritage in Senegal</text><text x="16" y="42" font-size="11.5">Dates of UNESCO inscription</text>
+<path d="M37 67 V266" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+<g><rect x="57" y="55" width="247" height="68" rx="10" fill="#dbeafe" stroke="#2563eb"/><circle cx="37" cy="79" r="8" fill="#1d4ed8"/><text x="69" y="77" font-size="17" font-weight="700">2000 · Saint-Louis</text><text x="69" y="94" font-size="12">Historic urban heritage</text><text x="69" y="111" font-size="11" font-weight="700">WORLD HERITAGE SITE</text></g>
+<g><rect x="57" y="132" width="247" height="68" rx="10" fill="#dcfce7" stroke="#15803d"/><circle cx="37" cy="156" r="8" fill="#166534"/><text x="69" y="154" font-size="17" font-weight="700">2011 · Saloum Delta</text><text x="69" y="171" font-size="12">Cultural landscape</text><text x="69" y="188" font-size="11" font-weight="700">WORLD HERITAGE SITE</text></g>
+<g><rect x="57" y="209" width="247" height="68" rx="10" fill="#fef3c7" stroke="#a16207"/><circle cx="37" cy="233" r="8" fill="#92400e"/><text x="69" y="231" font-size="17" font-weight="700">2021 · Ceebu Jën</text><text x="69" y="248" font-size="12">Culinary knowledge and customs</text><text x="69" y="265" font-size="11" font-weight="700">INTANGIBLE HERITAGE LIST</text></g>
+<text x="16" y="298" font-size="11">Sources: UNESCO lists 956, 1359, 01748.</text></g></svg><figcaption>Frise originale : années d'inscription, et non de création des traditions ou des sites.</figcaption></figure>
+<div class="tbl"><table><thead><tr><th>Heritage</th><th>What it tells us</th><th>Possible action</th></tr></thead><tbody>
+<tr><th scope="row">Island of Saint-Louis (2000)</th><td>Urban history: streets, quays and architecture.</td><td>Document buildings and support responsible conservation.</td></tr>
+<tr><th scope="row">Saloum Delta (2011)</th><td>Cultural landscape: evidence of the long relationship between coastal communities and their environment.</td><td>Protect archaeological sites and respect local livelihoods.</td></tr>
+<tr><th scope="row">Ceebu Jën (2021)</th><td>Living tradition: culinary skills and shared social practices, with regional variation.</td><td>Encourage intergenerational learning without prescribing one recipe to everyone.</td></tr>
+</tbody></table></div>
+<p lang="en"><b class="hl">Reading dossier.</b> UNESCO recognised the Island of Saint-Louis in 2000 and the Saloum Delta in 2011 on its World Heritage List. The first is a historic town, whereas the second bears evidence of generations of coastal settlement. In 2021, Ceebu Jën was recognised on the separate Representative List for living cultural heritage. Its history is linked to fishing communities in Saint-Louis. Recipes may differ, but preparing and sharing the meal can pass knowledge from one generation to another. Inscription does not mean that these traditions began in those years, nor does it mean that every family practises them in exactly the same way. Protecting heritage requires listening to communities as well as caring for objects and places.</p>
+<p>Texte pédagogique original fondé sur les notices et décisions UNESCO (références facultatives en bas de fiche), sans reproduction de leurs images ni de leur texte.</p>
+</div>'''))
+    page["sections"].append(("Respectful language and a heritage project", '''<div class="practice-extension">
+<p lang="en"><b class="hl">Key words:</b> safeguarding — sauvegarde; to pass on — transmettre; to preserve — préserver; community — communauté; custom — coutume; living heritage — patrimoine vivant; cultural landscape — paysage culturel; craftsmanship — savoir-faire artisanal.</p>
+<p lang="en"><b class="hl">Language workshop:</b> Use the past simple for a dated event (<i>UNESCO recognised the practice in 2021</i>), the present perfect for an ongoing result without a specified past time (<i>Communities have passed on their skills</i>), <i>used to + infinitive</i> for past habits, and <i>be used to + noun/-ing</i> for familiarity. The passive highlights the heritage (<i>The site was inscribed in 2000</i>). <i>Although, whereas, because</i> compare, qualify and explain.</p>
+<div class="practice-card" lang="en"><b class="hl">Example: fictional school heritage day.</b><p>Students invite willing community members to explain a craft, a family recipe or a local celebration. A speaker may choose what to share; nobody must disclose a religious belief or appear in a photograph. Students ask permission before recording, prepare labels in French and English, and distinguish what one participant says from what a published source establishes. Although they come from different backgrounds, they can work together on the same exhibition.</p><p><b>Method:</b> Identify the practice → Ask and listen → Verify the context → Share with permission → Reflect on what could be improved.</p></div>
+<p><b class="hl">Pièges :</b> ne pas confondre date d’inscription et date d’origine ; ne pas assimiler une pratique à un site ni à toutes les familles ; ne pas confondre <i>used to do</i> et <i>am used to doing</i> ; ne pas donner une opinion comme un fait vérifié.</p></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Reading and comparison (6 marks).</b> Use the timeline and dossier. (a) Name the two World Heritage sites, with their inscription dates (2). (b) Which example belongs to a different UNESCO list? Why? (2). (c) Does 2021 mean that Ceebu Jën was invented that year? Explain (2).</span>',
+       '<p lang="en"><b>(a)</b> Island of Saint-Louis (2000) and Saloum Delta (2011). <b>(b)</b> Ceebu Jën (2021); it represents a living culinary practice rather than a listed physical site. <b>(c)</b> No. The date marks its UNESCO inscription, not the origin of the tradition.</p>'),
+      ('<span lang="en"><b>Part II — Vocabulary and language (6 marks).</b> (a) Rewrite in the passive: UNESCO inscribed the Island of Saint-Louis in 2000 (2). (b) Complete: My aunt used to … (prepare) the dish on Sundays; I am used to … (learn) from her (2). (c) Combine using <i>although</i>: Our classmates follow different customs. They can cooperate on the exhibition (2).</span>',
+       '<p lang="en"><b>(a)</b> The Island of Saint-Louis was inscribed by UNESCO in 2000. <b>(b)</b> My aunt used to <strong>prepare</strong> the dish on Sundays; I am used to <strong>learning</strong> from her. <b>(c)</b> Although our classmates follow different customs, they can cooperate on the exhibition.</p>'),
+      ('<span lang="en"><b>Part III — Written expression (8 marks).</b> Write 90–120 words to propose a fictional school heritage exhibition. Include two accurate, dated facts from the dossier, explain how to safeguard one living practice or cultural site, and describe how to welcome people with different customs. Use one passive sentence and one contrast connector.</span>',
+       '<p lang="en"><b>One possible answer:</b> Our school could organise an exhibition about Senegalese heritage. The Island of Saint-Louis was inscribed on the World Heritage List in 2000, while Ceebu Jën was recognised on the intangible heritage list in 2021. These examples show that heritage includes both places and living practices. We could invite willing community members to describe how they learned a craft or a recipe. Although families may have different customs, everyone should be welcome. We would ask permission before taking photographs and explain the context of each contribution. Our exhibition could also encourage pupils to care for historic places.</p><p><b>Barème indicatif :</b> faits exacts et datés (2), sauvegarde concrète (2), respect et nuance (2), langue et cohésion (2).</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Références facultatives : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=6">Programme national CNA, mars 2017, Première p. 22 (Cultural Heritage, séries L)</a> ; UNESCO : <a href="https://whc.unesco.org/en/list/956/">Island of Saint-Louis (2000)</a>, <a href="https://whc.unesco.org/en/list/1359/">Saloum Delta (2011)</a>, <a href="https://ich.unesco.org/en/Decisions/16.COM/8.b.36">décision 16.COM 8.b.36 (Ceebu Jën, 2021)</a> et <a href="https://ich.unesco.org/en/RL/ceebu-jn-the-culinary-art-of-senegal-01748">notice 01748</a>. Frise, textes pédagogiques et exercices originaux, autonomes. Projet de classe fictif.'
+    return page
+
+
 _make_enriched = make
 def make(d):
     page = _make_enriched(d)
@@ -1351,6 +1390,8 @@ def make(d):
         _education_dossier(page)
     elif d["id"] == "science-technology":
         _science_dossier(page)
+    elif d["id"] == "heritage":
+        _heritage_dossier(page)
     return page
 
 
