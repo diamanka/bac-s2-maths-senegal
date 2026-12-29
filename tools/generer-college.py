@@ -136,6 +136,8 @@ GR = {"1": "1<sup>er</sup> groupe", "2": "2<sup>e</sup> groupe", "r": "secours"}
 
 # Scans complets récupérés après transcription, correction rédigée conservée par son identifiant.
 _SCANS_ORIGINAUX = {
+    ('mathematiques', '2024_g2_transcrit.pdf'): ('2024_g2_sujet.pdf', 'Copie de l’épreuve DEXCO 2024, session normale, 2<sup>e</sup> groupe. Deux pages complètes de questions ; haut de la première page rogné, année et en-tête confirmés à la page 2. Source : Le Petit Koldois. Le sujet et le corrigé ont été séparés sans retouche des pages.', 'https://www.lepetitkoldois.sn/second-groupe-bfem-2024'),
+    ('francais', '2025_tsq_g2_transcrit.pdf'): ('2025_tsq_g2_sujet.pdf', 'Copie complète de l’épreuve DEXCO 2025, session normale, 2<sup>e</sup> groupe, une page. Texte d’Émile Zola (1891). Scan provenant d’Épreuves et Corrigés. Corrigé rédigé non officiel.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/39897-texte-suivi-de-questions-bfem-2025-senegal-2e-groupe-portrait-vocabulaire-et-analyse-grammaticale'),
     ('mathematiques', '2024_g1_transcrit.pdf'): ('2024_g1_sujet.pdf', 'Copie complète de l’épreuve du ministère de l’Éducation nationale (DEXCO) : session normale 2024, 1<sup>er</sup> groupe, 2 pages. Scan provenant de Sama École. Corrigé rédigé non officiel.', 'https://samaecole.com/Maths/3eme/Sujet%20BFEM%202024.pdf'),
     ('physique-chimie', '2025_g2_transcrit.pdf'): ('2025_g2_sujet.pdf', 'Copie complète de l’épreuve du ministère de l’Éducation nationale (DEXCO) : session normale 2025, 2<sup>e</sup> groupe, 1 page. Scan provenant de Épreuves et Corrigés. Corrigé rédigé non officiel.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/39898-physique-chimie-bfem-2025-senegal-2e-groupe'),
     ('francais', '2026_composition_transcrit.pdf'): ('2026_composition_sujet.pdf', 'Copie complète de l’épreuve du ministère de l’Éducation nationale (DEXCO) : session normale 2026, 1<sup>er</sup> groupe, 1 page. Scan provenant d’Épreuves et Corrigés. Corrigé rédigé non officiel.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/43147-bfem-2026-epreuve-de-composition-francaise-pdf-sujet-officiel'),
@@ -152,6 +154,9 @@ def _ajout(slug, annee, groupe, court, titre, fichier, note, url, corrige=None):
         e.update(fichier=f"college/bfem/sujets/{slug}/{nouveau}", note=provenance, url=source,
                  session=court.replace("Transcription", "Copie d’origine"), session_court=court.replace("Transcription", "Copie d’origine"),
                  corrige_redige=pathlib.Path(fichier).stem)
+        if (slug, fichier) == ('mathematiques', '2024_g2_transcrit.pdf'):
+            e['corrige'] = dict(fichier='college/bfem/sujets/mathematiques/2024_g2_corrige_officiel.pdf', note='Corrigé officiel DEXCO, trois pages (1/3 à 3/3), extrait du même document, sans retouche des pages.')
+            e['corrige_complementaire'] = True
     if corrige:
         e["corrige"] = corrige
     SOURCES[slug].append(e)
@@ -546,7 +551,10 @@ _ajout("arabe", "2021", "2", "LV2 · Transcription · " + GR["2"], "Sujet", "202
        N_VU + " Voyelles à vérifier sur la copie en cas de doute.", _SC + "893314181/BFEM-2021-2nd-Tour")
 
 _FA24 = _SC + "756947217/Corriges-Svt-Pc-Et-Tsq-Pour-Option-Franco-Arabe"
-_ajout("svt", "2024", "2", "Corrigé seul · " + GR["2"], "Corrigé", "2024_g2_corrige_officiel_transcrit.pdf", _COFF + " Le sujet n’a pas encore été retrouvé.", _FA24)
+_ajout("svt", "2024", "2", "Copie d’origine · " + GR["2"], "Sujet", "2024_g2_sujet.pdf",
+       "Copie DEXCO 2024, session normale, 2<sup>e</sup> groupe : deux pages, schéma et carte complets. Source : Le Petit Koldois. Attention : le corrigé ressaisi indique F vrai à l’exercice 3, mais la dorsale entre l’Afrique et l’Amérique crée de la croûte océanique ; F est donc faux selon le document. Voir les explications détaillées ci-dessous.",
+       "https://www.lepetitkoldois.sn/second-groupe-bfem-2024", dict(fichier="college/bfem/sujets/svt/2024_g2_corrige_officiel_transcrit.pdf", note=_COFF + " Document historique conservé tel quel ; le sujet a été retrouvé depuis. Lire la précision sur les réponses D et F dans le corrigé détaillé."))
+SOURCES['svt'][-1]['corrige_complementaire'] = True
 _ajout("physique-chimie", "2024", "2", "Transcription · " + GR["2"], "Énoncé et corrigé", "2024_g2_corrige_officiel_transcrit.pdf", _COFF + " Il reprend l’énoncé.", _FA24)
 _ajout("francais", "2024", "2", "Option franco-arabe · Corrigé seul · " + GR["2"], "Corrigé du texte suivi de questions", "2024_tsq_g2_franco_arabe_corrige_transcrit.pdf",
        _COFF + " Le texte est résumé. La feuille de questions n’a pas encore été retrouvée.", _FA24)
@@ -726,6 +734,10 @@ def carte_annee(s, redige=None):
                      f'<p class="ann-note">{c["note"]}</p>'
                      f'<div class="ann-reader" data-kind="pdf" data-auto><a href="../sujets/{c["fichier"].split("/sujets/")[1]}">Corrigé</a>'
                      f'<div class="ann-render"></div></div></details>')
+            if s.get('corrige_complementaire') and redige:
+                docs += (f'<details class="ann-correction"><summary>Voir le corrigé détaillé (rédigé)</summary>'
+                         f'<div class="ann-reader" data-kind="html" data-auto><a href="../corriges/{redige}.html">Corrigé rédigé (non officiel)</a>'
+                         f'<div class="ann-render"></div></div></details>')
         elif redige:  # tools/corriges-bfem/, même présentation que les concours
             docs = (f'{lecteur}<details class="ann-correction"><summary>Voir le corrigé</summary>'
                     f'<div class="ann-reader" data-kind="html" data-auto><a href="../corriges/{redige}.html">Corrigé rédigé (non officiel)</a>'

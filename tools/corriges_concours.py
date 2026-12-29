@@ -49,7 +49,7 @@ def generer(slug, nom, bfem=False):
     for p in sources:
         sujet = p.stem[len(slug) + 1:]
         # Le sujet est un PDF ou une transcription HTML (la page est préférée quand elle existe seule).
-        origine = {('mathematiques', '2024_g1_transcrit'): '2024_g1_sujet', ('physique-chimie', '2025_g2_transcrit'): '2025_g2_sujet', ('francais', '2026_tsq_g1_transcrit'): '2026_tsq_g1_sujet', ('francais', '2026_composition_transcrit'): '2026_composition_sujet', ('histoire-geographie', '2026_g1_transcrit'): '2026_g1_sujet', ('physique-chimie', '2026_g1_transcrit'): '2026_g1_sujet'}.get((slug, sujet)) if bfem else None
+        origine = {('mathematiques', '2024_g2_transcrit'): '2024_g2_sujet', ('francais', '2025_tsq_g2_transcrit'): '2025_tsq_g2_sujet', ('mathematiques', '2024_g1_transcrit'): '2024_g1_sujet', ('physique-chimie', '2025_g2_transcrit'): '2025_g2_sujet', ('francais', '2026_tsq_g1_transcrit'): '2026_tsq_g1_sujet', ('francais', '2026_composition_transcrit'): '2026_composition_sujet', ('histoire-geographie', '2026_g1_transcrit'): '2026_g1_sujet', ('physique-chimie', '2026_g1_transcrit'): '2026_g1_sujet'}.get((slug, sujet)) if bfem else None
         sujet_lien = origine if origine and (pdfs / f'{origine}.pdf').exists() else sujet
         ext = 'pdf' if (pdfs / f'{sujet_lien}.pdf').exists() else 'html'
         assert (pdfs / f'{sujet_lien}.{ext}').exists(), sujet_lien
@@ -66,6 +66,10 @@ def generer(slug, nom, bfem=False):
                 f'<header class="hero"><div class="ico">{icone}</div><h1>{t}</h1><p>Corrigé rédigé, non officiel · {html.escape(nom)}</p></header>\n<main>\n'
                 f'<a class="back" href="{retour}">← {html.escape(nom)}</a> <a class="back" href="{pdf}/{sujet_lien}.{ext}">Voir le sujet{" (PDF)" if ext == "pdf" else ""}</a>\n{corps}\n'
                 '<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>\n' + prof(pied))
+        if bfem and (slug, sujet) == ('mathematiques', '2024_g2_transcrit'):
+            page = page.replace(' Le corrigé du jury n’a pas été publié.', ' Le corrigé officiel DEXCO est accessible dans le catalogue de mathématiques.')
+        if bfem and (slug, sujet) == ('svt', '2024_g2_sujet'):
+            page = page.replace(' Le corrigé du jury n’a pas été publié.', ' Le corrigé ressaisi est également accessible dans le catalogue de SVT ; les divergences D et F sont expliquées ici.')
         if slug == 'cfee' and (sujet.endswith(('_2023', 'durable_2021')) or sujet in ('developpement-durable_2022', 'langue-communication-competence_2022', 'langue-communication_2022', 'education-artistique_2022', 'arabe_2022', 'arabe_2023-copie-web', 'education-artistique_2024', 'arabe_2024', 'arabe_2025')):  # un guide de correction existe en ligne ou est indexé
             page = page.replace(' Le corrigé du jury n’a pas été publié.', '')
         if slug == 'cfee' and sujet.endswith(('-sujet-auf', '-resafad')):
