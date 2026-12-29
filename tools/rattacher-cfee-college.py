@@ -122,7 +122,7 @@ def pages_matieres(root, catalog):
         onglets = ''
         if vieux:
             onglets = ('<div class="ann-tabs" role="group" aria-label="Filtrer par période"><button type="button" class="p-all" data-g="all" aria-pressed="true">Tous les sujets</button>'
-                       '<button type="button" class="p-1" data-g="1" aria-pressed="false">Depuis 2015</button><button type="button" class="p-2" data-g="2" aria-pressed="false">Avant 2015 : ' + ', '.join(a.lower() for a in anciens) + '</button></div>')
+                       '<button type="button" class="p-1" data-g="1" aria-pressed="false">Depuis 2013</button><button type="button" class="p-2" data-g="2" aria-pressed="false">1992 à 2012 : ' + ', '.join(a.lower() for a in anciens) + '</button></div>')
         annales = ('<h2>Sujets et corrigés</h2><div class="ann-ui ann-catalogue">' + onglets + '<p class="hint">Choisissez une année.</p><section class="ch ann-section"><div class="ann-grid">' + grille + '</div></section></div>')
         cles = [m.replace("Éducation au ", "").lower() for m in modernes]
         docs = [h for h in hors if any(c in unescape(h[1]).lower() for c in cles)]

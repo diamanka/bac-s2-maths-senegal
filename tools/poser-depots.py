@@ -66,7 +66,7 @@ def carte(d, page):
     p = '../' * page.count('/')
     g = d.get('groupe', '')
     if page.startswith('college/cfee/'):
-        g = '1' if d['annee'] >= 2015 else '2'
+        g = '1' if d['annee'] >= 2013 else '2'
         meta = d.get('titre', '')
     else:
         meta = ' · '.join(x for x in (GROUPES[g], d.get('titre', '')) if x)
