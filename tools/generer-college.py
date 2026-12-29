@@ -433,7 +433,13 @@ for _s, _a, _g_, _c, _f, _x, _u in [
     ("francais", "2026", "1", "Texte suivi · ", "2026_tsq_g1", " Le texte d’auteur est résumé.", "d1ede464-e523-4cd5-b217-7d74b3d00497/texte-suivi-de-questions-bfem-2026-senegal"),
     ("francais", "2025", "2", "Texte suivi · ", "2025_tsq_g2", "", "ce085b2e-e13d-4872-b918-60e88e9978eb/texte-suivi-de-questions-bfem-2025-senegal"),
 ]:
-    _ajout(_s, _a, _g_, _c + "Transcription · " + GR[_g_], "Sujet", _f + "_transcrit.pdf", N_ALLO + _x, _ALLO + _u)
+    if _s == "francais" and _f == "2026_tsq_g1":
+        _ajout(_s, _a, _g_, _c + "Copie d’origine · " + GR[_g_], "Sujet", "2026_tsq_g1_sujet.pdf",
+               "Copie complète de l’épreuve du ministère de l’Éducation nationale (DEXCO) : session normale 2026, 1<sup>er</sup> groupe, page 1/1. Scan provenant d’Épreuves et Corrigés. Corrigé rédigé non officiel.",
+               "https://epreuvesetcorriges.com/categories/senegal/examens/bfem/43151-bfem-2026-epreuve-de-texte-suivi-de-questions-pdf-sujet-officiel")
+        SOURCES[_s][-1]["corrige_redige"] = "2026_tsq_g1_transcrit"
+    else:
+        _ajout(_s, _a, _g_, _c + "Transcription · " + GR[_g_], "Sujet", _f + "_transcrit.pdf", N_ALLO + _x, _ALLO + _u)
 
 
 # Lot du 25/12/2026 : recueil de M. A. K. Diop (Thiès), blog de M. Diop (Linguère), BFEM 2020 tamponné, liste de compositions.
@@ -719,7 +725,7 @@ def carte_annee(s, redige=None):
 def annales_html(slug, nom=""):
     faits = runpy.run_path(str(RACINE / "tools/corriges_concours.py"))["generer"](slug, f"BFEM · {nom}", bfem=True)
     def redige(s):
-        cle = pathlib.Path(s.get("fichier") or "-").stem
+        cle = s.get("corrige_redige") or pathlib.Path(s.get("fichier") or "-").stem
         return f"{slug}/{cle}" if cle in faits else None
     entrees = sorted(SOURCES.get(slug, []), key=lambda s: s["annee"], reverse=True)
     if not entrees:
