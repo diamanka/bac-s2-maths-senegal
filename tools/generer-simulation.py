@@ -61,7 +61,7 @@ def lire(f):
             p = [x.strip() for x in l[9:].split('|')]
             ch = {'id': p[0], 'titre': p[1], 'fiche': p[2], 'exos': p[3], 'bac': annales(d['stats'], p[4].split()) if d.get('stats') else [], 'notions': {}, 'q': []}
             for x in filter(None, p[2:4]):
-                if not (R / x).exists(): ko('page absente : ' + x)
+                if not (R / x.split('#')[0]).exists() or ('#' in x and f'id="{x.split("#")[1]}"' not in (R / x.split('#')[0]).read_text(encoding='utf-8')): ko('page absente : ' + x)
             h2 = titres(p[2]); d['chapitres'].append(ch)
         elif l.startswith('@notion'):
             p = [x.strip() for x in l[7:].split('|')]

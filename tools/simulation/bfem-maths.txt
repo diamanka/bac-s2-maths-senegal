@@ -1,0 +1,1043 @@
+# Quiz de la page simulation/ – Troisième (BFEM), mathématiques. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id bfem-maths
+@classe Troisième
+@examen BFEM
+@matiere Mathématiques
+@stats bfem-mathematiques
+
+@chapitre racines | Racine carrée | fiches/troisieme-mathematiques/racine-carree.html | fiches/troisieme-mathematiques/racine-carree.html#entrainement | RC
+@notion comprendre | Comprendre la racine carrée | 1. Comprendre la racine carrée
+@notion regles | Règles de calcul | Formules à connaître
+@notion absolue | Racine et valeur absolue | 2. Racine carrée et valeur absolue
+@notion encadrer | Encadrer | Exemple 3 · Encadrer
+@notion denominateur | Dénominateur sans racine | Exemple 2 · Rendre rationnel un dénominateur
+
+? 1 comprendre | \(\sqrt{49}\) est égal à :
+N 7
+= 7 est le nombre positif dont le carré est 49 : \(7^2 = 49\).
+
+? 1 comprendre | Quel nombre n’a pas de racine carrée ?
++ \(-9\)
+- \(0\) | \(\sqrt0 = 0\), car \(0^2 = 0\).
+- \(2\) | \(\sqrt2\) existe : il vaut environ 1,41.
+- \(\frac14\) | \(\sqrt{\frac14} = \frac12\).
+= Un carré n’est jamais négatif : un nombre strictement négatif n’a pas de racine carrée.
+
+? 1 comprendre | L’aire d’un carré est de 64 cm². Combien mesure son côté, en cm ?
+N 8
+= Le côté est \(\sqrt{64} = 8\) cm.
+
+? 1 regles | \(\sqrt{9 + 16}\) est égal à :
++ \(5\)
+- \(7\) | La racine d’une somme n’est pas la somme des racines : on calcule d’abord \(9 + 16\).
+- \(25\) | Il reste à prendre la racine carrée de 25.
+- \(12\) | C’est \(\sqrt{9 \times 16}\).
+= \(\sqrt{9 + 16} = \sqrt{25} = 5\).
+
+? 1 regles | \(\sqrt{2} \times \sqrt{8}\) est égal à :
+N 4
+= \(\sqrt2 \times \sqrt8 = \sqrt{16} = 4\).
+
+? 2 regles | \(\sqrt{50}\) s’écrit aussi :
++ \(5\sqrt2\)
+- \(2\sqrt5\) | \(2\sqrt5 = \sqrt{20}\). Il faut sortir 25 de la racine.
+- \(25\sqrt2\) | \(\sqrt{25} = 5\) : c’est 5 qui sort, pas 25.
+- \(10\sqrt5\) | Écrivez 50 comme \(25 \times 2\).
+= \(\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt2\).
+
+? 2 regles | \(3\sqrt5 + 4\sqrt5\) est égal à :
++ \(7\sqrt5\)
+- \(7\sqrt{10}\) | On additionne les coefficients, pas les nombres sous la racine.
+- \(12\sqrt5\) | On additionne 3 et 4, on ne les multiplie pas.
+- \(35\) | \(\sqrt5\) n’est pas égal à 5.
+= On regroupe les racines identiques, comme \(3x + 4x = 7x\).
+
+? 2 absolue | \(\sqrt{(-5)^2}\) est égal à :
++ \(5\)
+- \(-5\) | Une racine carrée n’est jamais négative.
+- \(25\) | \((-5)^2 = 25\), puis il faut prendre la racine.
+- Il n’existe pas | \((-5)^2 = 25\) est positif : la racine existe.
+= \(\sqrt{(-5)^2} = \sqrt{25} = 5\). En général, \(\sqrt{a^2} = |a|\).
+
+? 3 absolue | \(\sqrt{(1 - \sqrt3)^2}\) est égal à :
++ \(\sqrt3 - 1\)
+- \(1 - \sqrt3\) | Ce nombre est négatif, car \(\sqrt3 \approx 1{,}73\).
+- \(-2\) | Le résultat d’une racine carrée est positif.
+- \(4 - 2\sqrt3\) | C’est le carré, avant de prendre la racine.
+= \(1 - \sqrt3\) est négatif : sa valeur absolue est \(\sqrt3 - 1\).
+
+? 2 denominateur | \(\dfrac{6}{\sqrt3}\) est égal à :
++ \(2\sqrt3\)
+- \(6\sqrt3\) | Il faut encore diviser par \(\sqrt3 \times \sqrt3 = 3\).
+- \(2\) | \(\frac{6}{3} = 2\), mais le dénominateur est \(\sqrt3\), pas 3.
+- \(\sqrt2\) | On multiplie en haut et en bas par \(\sqrt3\).
+= \(\dfrac{6}{\sqrt3} = \dfrac{6\sqrt3}{3} = 2\sqrt3\).
+
+? 3 denominateur | \(\dfrac{1}{\sqrt5 - 2}\) est égal à :
++ \(\sqrt5 + 2\)
+- \(\sqrt5 - 2\) | On multiplie en haut et en bas par l’expression conjuguée, \(\sqrt5 + 2\).
+- \(\frac{1}{3}\) | \(\sqrt5 - 2\) n’est pas égal à \(5 - 2\).
+- \(\frac{\sqrt5}{5} - \frac12\) | L’inverse d’une différence n’est pas la différence des inverses.
+= \(\dfrac{\sqrt5 + 2}{(\sqrt5 - 2)(\sqrt5 + 2)} = \dfrac{\sqrt5 + 2}{5 - 4} = \sqrt5 + 2\).
+
+? 3 encadrer | On sait que \(1{,}732 < \sqrt3 < 1{,}733\). Quel est l’encadrement de \(-2\sqrt3\) ?
++ \(-3{,}466 < -2\sqrt3 < -3{,}464\)
+- \(-3{,}464 < -2\sqrt3 < -3{,}466\) | \(-3{,}464\) est plus grand que \(-3{,}466\) : l’ordre change.
+- \(3{,}464 < -2\sqrt3 < 3{,}466\) | \(-2\sqrt3\) est un nombre négatif.
+- \(-0{,}268 < -2\sqrt3 < -0{,}267\) | On multiplie par \(-2\), on ne soustrait pas 2.
+= En multipliant par un nombre négatif, on change le sens des inégalités.
+
+@chapitre equations | Équations et inéquations | fiches/troisieme-mathematiques/equations-inequations-une-inconnue.html | fiches/troisieme-mathematiques/equations-inequations-une-inconnue.html#entrainement | EQ
+@notion produit | Produit nul | 1. L’équation produit nul
+@notion absolue | Équation avec valeur absolue | 2. L’équation avec valeur absolue
+@notion signe | Signe et inéquations | Exemple 2 · Résoudre une inéquation produit
+@notion factoriser | Factoriser puis résoudre | Exemple 1 · Factoriser puis résoudre
+@notion pieges | Pièges à éviter | Pièges à éviter
+
+? 1 produit | Les solutions de \((x - 3)(x + 2) = 0\) sont :
++ \(3\) et \(-2\)
+- \(-3\) et \(2\) | \(x - 3 = 0\) donne \(x = 3\) : attention au signe.
+- \(3\) seulement | L’autre facteur peut aussi être nul.
+- \(6\) et \(0\) | On cherche ce qui annule chaque facteur.
+= Un produit est nul si l’un de ses facteurs est nul : \(x = 3\) ou \(x = -2\).
+
+? 2 produit | Quelle est la solution positive de \((2x - 7)(x + 1) = 0\) ?
+N 3,5
+= \(2x - 7 = 0\) donne \(x = \frac72 = 3{,}5\). L’autre solution est \(-1\).
+
+? 1 pieges | L’équation \(x^2 = 5x\) a pour solutions :
++ \(0\) et \(5\)
+- \(5\) seulement | En divisant par \(x\), on a perdu la solution 0.
+- \(0\) seulement | Vérifiez avec 5 : \(5^2 = 25\) et \(5 \times 5 = 25\).
+- \(-5\) et \(5\) | \((-5)^2 = 25\), mais \(5 \times (-5) = -25\).
+= \(x^2 - 5x = x(x - 5) = 0\), donc \(x = 0\) ou \(x = 5\).
+
+? 1 factoriser | \(x^2 - 9\) se factorise en :
++ \((x - 3)(x + 3)\)
+- \((x - 3)^2\) | \((x - 3)^2 = x^2 - 6x + 9\).
+- \((x - 9)(x + 9)\) | Cela donne \(x^2 - 81\).
+- \(x(x - 9)\) | Cela donne \(x^2 - 9x\).
+= C’est l’identité \(a^2 - b^2 = (a - b)(a + b)\), avec \(b = 3\).
+
+? 2 factoriser | \(x^2 + 6x + 9\) est égal à :
++ \((x + 3)^2\)
+- \((x + 9)^2\) | Le dernier terme serait 81.
+- \((x - 3)(x + 3)\) | Cela donne \(x^2 - 9\).
+- \((x + 3)(x - 3)^2\) | Ce serait du troisième degré.
+= \((a + b)^2 = a^2 + 2ab + b^2\), avec \(a = x\) et \(b = 3\).
+
+? 3 factoriser | Les solutions de \((x + 4)^2 - 9 = 0\) sont :
++ \(-7\) et \(-1\)
+- \(7\) et \(1\) | \(x + 1 = 0\) donne \(x = -1\) et \(x + 7 = 0\) donne \(x = -7\).
+- \(-1\) seulement | \(x + 4\) peut être égal à 3 ou à \(-3\).
+- \(-4\) et \(9\) | On factorise d’abord avec \(a^2 - b^2\).
+= \((x + 4 - 3)(x + 4 + 3) = (x + 1)(x + 7) = 0\).
+
+? 1 absolue | L’équation \(|x| = 4\) a pour solutions :
++ \(4\) et \(-4\)
+- \(4\) seulement | \(-4\) est aussi à la distance 4 de zéro.
+- \(16\) | \(|16| = 16\).
+- Aucune solution | Une distance peut valoir 4.
+= Deux nombres sont à la distance 4 de zéro : 4 et \(-4\).
+
+? 2 absolue | Combien l’équation \(|x - 5| = -2\) a-t-elle de solutions ?
+N 0
+= Une valeur absolue n’est jamais négative : il n’y a aucune solution.
+
+? 2 absolue | Les solutions de \(|2x - 1| = 7\) sont :
++ \(4\) et \(-3\)
+- \(4\) et \(-4\) | On résout \(2x - 1 = 7\) puis \(2x - 1 = -7\).
+- \(4\) seulement | N’oubliez pas le cas \(2x - 1 = -7\).
+- \(3\) et \(-4\) | Vérifiez : \(2 \times 3 - 1 = 5\).
+= \(2x - 1 = 7\) donne \(x = 4\) ; \(2x - 1 = -7\) donne \(x = -3\).
+
+? 1 pieges | \(-2x < 6\) équivaut à :
++ \(x > -3\)
+- \(x < -3\) | On divise par un nombre négatif : le sens change.
+- \(x > 3\) | \(6 \div (-2) = -3\).
+- \(x < 3\) | Deux erreurs : le signe et le sens.
+= En divisant par \(-2\), on change le sens de l’inégalité.
+
+? 2 signe | Pour quelles valeurs de \(x\) a-t-on \(2x - 6 > 0\) ?
++ \(x > 3\)
+- \(x < 3\) | Essayez \(x = 0\) : \(-6\) n’est pas positif.
+- \(x > -3\) | \(2x > 6\) donne \(x > 3\).
+- \(x > 12\) | On divise 6 par 2, on ne multiplie pas.
+= \(2x > 6\), donc \(x > 3\).
+
+? 3 signe | L’ensemble des solutions de \((x - 2)(3 - x) \geq 0\) est :
++ \([2 ; 3]\)
+- \(]-\infty ; 2] \cup [3 ; +\infty[\) | Essayez \(x = 0\) : \((-2) \times 3 = -6\), qui est négatif.
+- \(]2 ; 3[\) | Les bornes conviennent, car le produit peut être nul.
+- \([-3 ; -2]\) | \(x - 2\) s’annule en 2 et \(3 - x\) en 3.
+= Entre 2 et 3, les deux facteurs sont positifs. Ailleurs, ils sont de signes contraires.
+
+@chapitre statistique | Statistique | fiches/troisieme-mathematiques/statistique.html | fiches/troisieme-mathematiques/statistique.html#entrainement | ST
+@notion classes | Effectifs, fréquences et classes | 1. Une série groupée en classes
+@notion formules | Moyenne et formules | Formules à connaître
+@notion mediane | Médiane | 3. La médiane par le calcul
+@notion histo | Histogramme | 2. L’histogramme
+
+? 1 classes | Dans une classe de 40 élèves, 10 viennent à vélo. Quelle est la fréquence, en pourcentage ?
+N 25
+= \(\frac{10}{40} = 0{,}25 = 25\,\%\).
+
+? 1 formules | Quel est le centre de la classe \([10 ; 20[\) ?
+N 15
+= Le centre est \(\frac{10 + 20}{2} = 15\).
+
+? 1 formules | Quelle est la moyenne des notes 8 ; 10 ; 15 ?
+N 11
+= \(\frac{8 + 10 + 15}{3} = \frac{33}{3} = 11\).
+
+? 2 formules | 3 élèves ont 10 et 2 élèves ont 15. Quelle est la moyenne ?
++ \(12\)
+- \(12{,}5\) | C’est la moyenne de 10 et 15 : il faut tenir compte du nombre d’élèves.
+- \(60\) | C’est le total des notes. Il reste à diviser par 5.
+- \(5\) | C’est le nombre d’élèves.
+= \(\frac{3 \times 10 + 2 \times 15}{5} = \frac{60}{5} = 12\).
+
+? 2 classes | Les effectifs sont, dans l’ordre des classes, 8 ; 14 ; 12 ; 6. Quel est l’effectif cumulé croissant de la troisième classe ?
+N 34
+= On additionne les effectifs jusqu’à la troisième classe : \(8 + 14 + 12 = 34\).
+
+? 1 classes | La classe modale est :
++ celle qui a le plus grand effectif
+- celle du milieu | La classe du milieu n’a pas toujours le plus grand effectif.
+- celle qui contient la moyenne | Ce n’est pas la définition.
+- la dernière classe | Il faut regarder les effectifs.
+= C’est la classe la plus fréquente, quand les classes ont la même amplitude.
+
+? 1 mediane | Quelle est la médiane de la série 7 ; 8 ; 9 ; 11 ; 12 ; 14 ; 15 ?
+N 11
+= Il y a 7 valeurs rangées dans l’ordre : la médiane est la 4e, donc 11.
+
+? 2 mediane | Quelle est la première chose à faire pour trouver la médiane d’une liste de notes ?
++ Ranger les notes dans l’ordre
+- Additionner les notes | On fait cela pour la moyenne.
+- Prendre la note du milieu de la liste donnée | La liste n’est peut-être pas rangée.
+- Diviser la plus grande note par 2 | Cela n’a pas de rapport avec la médiane.
+= La médiane partage la série rangée en deux moitiés de même effectif.
+
+? 2 mediane | L’effectif total est de 40. L’effectif cumulé croissant est de 8 pour \([0 ; 10[\), 22 pour \([10 ; 20[\) et 34 pour \([20 ; 30[\). La classe médiane est :
++ \([10 ; 20[\)
+- \([20 ; 30[\) | La moitié de 40 est 20, déjà atteinte dans la classe précédente.
+- \([0 ; 10[\) | À la fin de cette classe, on n’a que 8 élèves.
+- On ne peut pas savoir | Les effectifs cumulés suffisent.
+= La moitié de 40 est 20 : ce nombre est dépassé dans la classe \([10 ; 20[\).
+
+? 3 formules | Dans un diagramme circulaire, une catégorie représente 25 % des élèves. Quel est l’angle de son secteur, en degrés ?
+N 90
+= \(360 \times 0{,}25 = 90°\).
+
+? 1 histo | Dans un histogramme dont toutes les classes ont la même amplitude, la hauteur d’un rectangle représente :
++ l’effectif de la classe
+- la moyenne de la classe | Un histogramme montre les effectifs ou les fréquences.
+- le centre de la classe | Le centre se lit sur l’axe horizontal.
+- le nombre de classes | On le trouve en comptant les rectangles.
+= Quand les classes ont la même amplitude, la hauteur est proportionnelle à l’effectif.
+
+? 3 classes | La fréquence d’une classe est de 15 % et l’effectif total est de 40. Quel est l’effectif de cette classe ?
+N 6
+= \(40 \times 0{,}15 = 6\).
+
+@chapitre affines | Applications affines | fiches/troisieme-mathematiques/applications-affines.html | fiches/troisieme-mathematiques/applications-affines.html#entrainement | AA
+@notion image | Image et antécédent | 1. Image et antécédent
+@notion retenir | Coefficient et sens de variation | À retenir
+@notion trouver | Trouver une application affine | Exemple 1 · Trouver une application affine
+@notion intervalles | Affine par intervalles | 2. Application affine par intervalles
+@notion tarifs | Comparer deux tarifs | Méthode type : comparer deux tarifs
+
+? 1 image | \(f(x) = 2x - 3\). Quelle est l’image de 5 ?
+N 7
+= \(f(5) = 2 \times 5 - 3 = 7\).
+
+? 1 image | \(f(x) = 2x - 3\). Quel est l’antécédent de 9 ?
++ \(6\)
+- \(15\) | C’est l’image de 9. On cherche \(x\) tel que \(f(x) = 9\).
+- \(3\) | \(f(3) = 3\).
+- \(12\) | Il reste à diviser par 2.
+= \(2x - 3 = 9\) donne \(2x = 12\), donc \(x = 6\).
+
+? 1 retenir | \(f(x) = -3x + 4\). L’application \(f\) est :
++ décroissante
+- croissante | Le coefficient est \(-3\), qui est négatif.
+- constante | Elle serait constante si le coefficient était 0.
+- croissante puis décroissante | Une application affine garde toujours le même sens de variation.
+= Le coefficient \(a = -3\) est négatif : \(f\) est décroissante.
+
+? 1 retenir | La droite qui représente \(f(x) = 2x + 5\) coupe l’axe des ordonnées au point :
++ \((0 ; 5)\)
+- \((5 ; 0)\) | Sur l’axe des ordonnées, c’est l’abscisse qui vaut 0.
+- \((0 ; 2)\) | 2 est le coefficient directeur.
+- \((2 ; 5)\) | \(f(2) = 9\).
+= \(f(0) = 5\) : la droite passe par \((0 ; 5)\).
+
+? 1 retenir | Laquelle de ces applications est linéaire ?
++ \(f(x) = 4x\)
+- \(f(x) = 4x + 1\) | Elle est affine, mais pas linéaire, à cause du \(+1\).
+- \(f(x) = x^2\) | Elle n’est pas affine.
+- \(f(x) = 4\) | Elle est constante.
+= Une application linéaire s’écrit \(f(x) = ax\) : sa droite passe par l’origine.
+
+? 2 trouver | \(f\) est affine, avec \(f(1) = 5\) et \(f(3) = 1\). Quel est son coefficient ?
+N -2
+= \(a = \frac{f(3) - f(1)}{3 - 1} = \frac{1 - 5}{2} = -2\).
+
+? 2 trouver | \(f(x) = -2x + b\) et \(f(1) = 5\). Combien vaut \(b\) ?
+N 7
+= \(-2 \times 1 + b = 5\), donc \(b = 7\).
+
+? 3 trouver | \(f\) est affine, avec \(f(0) = 3\) et \(f(2) = 7\). On a :
++ \(f(x) = 2x + 3\)
+- \(f(x) = 3x + 2\) | \(f(0)\) donne \(b\) : \(b = 3\).
+- \(f(x) = 4x + 3\) | Il faut diviser \(7 - 3\) par \(2 - 0\).
+- \(f(x) = 2x + 7\) | \(f(0)\) vaudrait 7.
+= \(b = f(0) = 3\) et \(a = \frac{7 - 3}{2} = 2\).
+
+? 2 intervalles | \(g(x) = |x - 2| + 1\). Pour \(x \geq 2\), \(g(x)\) est égal à :
++ \(x - 1\)
+- \(-x + 3\) | C’est l’expression pour \(x \leq 2\).
+- \(x + 3\) | \(-2 + 1 = -1\).
+- \(x - 3\) | On ajoute 1, on ne le soustrait pas.
+= Si \(x \geq 2\), \(|x - 2| = x - 2\), donc \(g(x) = x - 2 + 1 = x - 1\).
+
+? 3 intervalles | \(g(x) = |x - 2| + 1\). Quelle est la plus petite valeur de \(g(x)\) ?
+N 1
+= Une valeur absolue est au moins égale à 0. Elle vaut 0 pour \(x = 2\), et \(g(2) = 1\).
+
+? 2 tarifs | Tarif A : 200 F par trajet. Tarif B : 1000 F d’abonnement puis 100 F par trajet. Pour combien de trajets les deux prix sont-ils égaux ?
+N 10
+= \(200x = 1000 + 100x\), donc \(100x = 1000\) et \(x = 10\).
+
+? 3 tarifs | Tarif A : 200 F par trajet. Tarif B : 1000 F d’abonnement puis 100 F par trajet. Pour 15 trajets, le plus avantageux est :
++ le tarif B
+- le tarif A | A coûte 3000 F et B coûte 2500 F.
+- les deux coûtent pareil | C’est le cas pour 10 trajets.
+- On ne peut pas savoir | On calcule les deux prix pour 15 trajets.
+= A : \(200 \times 15 = 3000\) F. B : \(1000 + 100 \times 15 = 2500\) F.
+
+@chapitre systemes | Systèmes d’équations | fiches/troisieme-mathematiques/systemes-equations.html | fiches/troisieme-mathematiques/systemes-equations.html#entrainement | SE
+@notion retenir | Comprendre un système | À retenir
+@notion substitution | Substitution | Exemple 1 · Par substitution
+@notion combinaison | Combinaison | Exemple 2 · Par combinaison
+@notion graphique | Résolution graphique | 2. Résolution graphique
+@notion probleme | Mettre en équations | Exemple 3 · Mettre un problème en équations
+
+? 1 retenir | Quel couple \((x ; y)\) est solution de \(x + y = 7\) ?
++ \((4 ; 3)\)
+- \((4 ; 4)\) | \(4 + 4 = 8\).
+- \((7 ; 7)\) | \(7 + 7 = 14\).
+- \((3 ; 5)\) | \(3 + 5 = 8\).
+= \(4 + 3 = 7\). Une équation à deux inconnues a une infinité de couples solutions.
+
+? 1 retenir | Pour vérifier qu’un couple est solution d’un système, on le remplace :
++ dans les deux équations
+- dans la première équation seulement | Il peut vérifier la première sans vérifier la seconde.
+- dans la deuxième équation seulement | Les deux équations doivent être vraies en même temps.
+- dans aucune équation | La vérification permet de trouver une erreur de calcul.
+= Une solution doit vérifier les deux équations en même temps.
+
+? 2 retenir | Le couple \((2 ; -1)\) est-il solution du système \(3x + y = 5\) et \(x - 2y = 3\) ?
++ Non, il ne vérifie que la première équation
+- Oui | \(2 - 2 \times (-1) = 4\), et non 3.
+- Non, il ne vérifie aucune équation | \(3 \times 2 + (-1) = 5\) est vrai.
+- Non, il ne vérifie que la deuxième équation | C’est la première qui est vérifiée.
+= Première : \(6 - 1 = 5\), vrai. Deuxième : \(2 + 2 = 4 \neq 3\), faux.
+
+? 1 substitution | \(y = 7 - x\) et \(2x - y = 5\). Combien vaut \(x\) ?
+N 4
+= On remplace \(y\) : \(2x - (7 - x) = 5\), donc \(3x = 12\) et \(x = 4\).
+
+? 2 substitution | On remplace \(y\) par \(7 - x\) dans \(2x - y = 5\). On obtient :
++ \(2x - 7 + x = 5\)
+- \(2x - 7 - x = 5\) | Le signe « moins » devant la parenthèse change aussi le signe de \(-x\).
+- \(2x + 7 - x = 5\) | Il y a un signe « moins » devant \(y\).
+- \(2x - 7x = 5\) | \(7 - x\) n’est pas \(7x\).
+= \(2x - (7 - x) = 2x - 7 + x\).
+
+? 2 combinaison | Pour éliminer \(y\) dans \(3x + 2y = 16\) et \(5x - 4y = 12\), on peut :
++ multiplier la première équation par 2, puis additionner
+- additionner directement les deux équations | Il resterait \(-2y\).
+- multiplier la deuxième équation par 2, puis additionner | On obtiendrait \(2y - 8y\).
+- diviser la première équation par 2, puis additionner | Il resterait \(y - 4y\).
+= \(6x + 4y = 32\) et \(5x - 4y = 12\) : en additionnant, \(11x = 44\).
+
+? 2 combinaison | \(x + y = 10\) et \(x - y = 2\). Combien vaut \(x\) ?
+N 6
+= En additionnant : \(2x = 12\), donc \(x = 6\). Puis \(y = 4\).
+
+? 3 combinaison | \(3x + 2y = 16\) et \(5x - 4y = 12\). Combien vaut \(y\) ?
+N 2
+= On trouve \(x = 4\), puis \(12 + 2y = 16\), donc \(y = 2\).
+
+? 1 graphique | La solution d’un système de deux équations se lit graphiquement :
++ au point d’intersection des deux droites
+- à l’origine du repère | C’est le cas seulement si les deux droites y passent.
+- sur l’axe des ordonnées | Le point d’intersection n’y est pas toujours.
+- au milieu d’une droite | Une droite n’a pas de milieu.
+= Ce point est sur les deux droites : ses coordonnées vérifient les deux équations.
+
+? 2 graphique | Les deux droites d’un système sont parallèles et distinctes. Le système a :
++ aucune solution
+- une seule solution | Il faudrait que les droites se coupent.
+- une infinité de solutions | Ce serait le cas de deux droites confondues.
+- deux solutions | Deux droites distinctes ont au plus un point commun.
+= Les droites ne se coupent pas : aucun couple ne vérifie les deux équations.
+
+? 2 probleme | 3 kg de mangues et 2 kg d’oranges coûtent 3100 F. Avec \(x\) le prix du kilo de mangues et \(y\) celui des oranges, on écrit :
++ \(3x + 2y = 3100\)
+- \(2x + 3y = 3100\) | Il y a 3 kg de mangues, donc \(3x\).
+- \(x + y = 3100\) | Il faut tenir compte du nombre de kilos.
+- \(5xy = 3100\) | On additionne les deux prix, on ne les multiplie pas.
+= Prix des mangues : \(3x\). Prix des oranges : \(2y\). Total : 3100 F.
+
+? 3 probleme | Un stylo et un cahier coûtent 500 F. Deux stylos et un cahier coûtent 650 F. Combien coûte le cahier, en francs ?
+N 350
+= Par soustraction, un stylo coûte \(650 - 500 = 150\) F. Le cahier coûte \(500 - 150 = 350\) F.
+
+@chapitre inequations-deux | Inéquations à deux inconnues | fiches/troisieme-mathematiques/systemes-inequations.html | fiches/troisieme-mathematiques/systemes-inequations.html#entrainement | SI
+@notion retenir | Demi-plans et point test | À retenir
+@notion une | Résoudre une inéquation | 1. Résoudre une inéquation
+@notion systeme | Résoudre un système | 2. Résoudre un système
+@notion pieges | Pièges à éviter | Pièges à éviter
+
+? 1 retenir | L’ensemble des solutions d’une inéquation comme \(x + y \leq 4\) est représenté par :
++ un demi-plan
+- un point | Une inéquation à deux inconnues a une infinité de solutions.
+- un segment | Les solutions occupent tout un côté d’une droite.
+- un cercle | La frontière est une droite.
+= La droite \(x + y = 4\) partage le plan en deux : l’un des deux côtés contient les solutions.
+
+? 1 retenir | À quoi sert un point test ?
++ À savoir quel demi-plan contient les solutions
+- À tracer la droite | On utilise deux points de la droite.
+- À trouver le milieu de la droite | Une droite n’a pas de milieu.
+- À calculer une distance | On regarde seulement si l’inégalité est vraie.
+= Si le point test vérifie l’inéquation, tous les points de son côté la vérifient aussi.
+
+? 1 une | L’origine \(O(0 ; 0)\) vérifie-t-elle \(x + y \leq 4\) ?
++ Oui, car \(0 \leq 4\)
+- Non, car \(0 < 4\) | \(0 < 4\) rend justement l’inéquation vraie.
+- Non, car elle n’est pas sur la droite | Les solutions ne sont pas seulement sur la droite.
+- On ne peut pas savoir | On remplace \(x\) et \(y\) par 0.
+= \(0 + 0 = 0\) et \(0 \leq 4\) : l’origine est une solution.
+
+? 1 une | Quel couple est solution de \(2x - y \geq 1\) ?
++ \((3 ; 1)\)
+- \((0 ; 0)\) | \(0 \geq 1\) est faux.
+- \((-2 ; 4)\) | \(-4 - 4 = -8\), qui est plus petit que 1.
+- \((1 ; 3)\) | \(2 - 3 = -1\), qui est plus petit que 1.
+= \(2 \times 3 - 1 = 5\) et \(5 \geq 1\).
+
+? 2 une | Pour tracer la droite \(x + y = 4\), on peut utiliser les points :
++ \((0 ; 4)\) et \((4 ; 0)\)
+- \((0 ; 0)\) et \((4 ; 4)\) | \(0 + 0 = 0\) : l’origine n’est pas sur la droite.
+- \((4 ; 4)\) et \((1 ; 1)\) | \(4 + 4 = 8\) et \(1 + 1 = 2\).
+- \((0 ; -4)\) et \((-4 ; 0)\) | La somme vaut \(-4\).
+= \(0 + 4 = 4\) et \(4 + 0 = 4\).
+
+? 2 une | Avec \(x + y < 4\), les points de la droite \(x + y = 4\) :
++ ne sont pas solutions
+- sont tous solutions | L’inégalité est stricte.
+- sont les seules solutions | Les solutions forment un demi-plan.
+- sont solutions seulement si \(x > 0\) | Sur la droite, \(x + y\) vaut toujours 4.
+= L’inégalité est stricte : \(4 < 4\) est faux. La droite n’est pas comprise.
+
+? 1 pieges | La droite \(y = 2x\) passe par l’origine. Pour trouver le bon demi-plan, on teste :
++ un autre point que l’origine
+- l’origine | Elle est sur la droite : le test ne permet pas de choisir un côté.
+- deux points de la droite | Ils servent à la tracer.
+- aucun point | Il faut un test pour choisir le côté.
+= On prend un point qui n’est pas sur la droite, par exemple \((1 ; 0)\).
+
+? 2 systeme | Les solutions d’un système de deux inéquations sont les points :
++ communs aux deux demi-plans
+- de l’un ou de l’autre demi-plan | Il faut vérifier les deux inéquations en même temps.
+- d’intersection des deux droites seulement | C’est le cas d’un système d’équations.
+- situés sur les deux axes | Les axes n’ont pas de rôle particulier.
+= On garde la partie du plan où les deux inéquations sont vraies.
+
+? 2 systeme | Quel couple est solution du système \(y < x + 2\) et \(y > -x\) ?
++ \((2 ; 1)\)
+- \((0 ; 3)\) | \(3 < 2\) est faux.
+- \((-1 ; 0)\) | \(0 > 1\) est faux.
+- \((0 ; 0)\) | \(0 > 0\) est faux : l’inégalité est stricte.
+= \(1 < 4\) est vrai et \(1 > -2\) est vrai.
+
+? 3 systeme | Le couple \((1 ; 4)\) vérifie-t-il \(x + y \leq 6\) et \(y \geq 3x\) ?
++ Oui, les deux inéquations
+- Seulement la première | \(4 \geq 3\) est vrai aussi.
+- Seulement la deuxième | \(1 + 4 = 5\) et \(5 \leq 6\).
+- Aucune des deux | Remplacez \(x\) par 1 et \(y\) par 4.
+= \(5 \leq 6\) est vrai et \(4 \geq 3\) est vrai.
+
+? 3 une | L’inéquation \(2x + y - 6 \leq 0\) peut s’écrire :
++ \(y \leq -2x + 6\)
+- \(y \geq -2x + 6\) | On ne change pas le sens en ajoutant ou en soustrayant.
+- \(y \leq 2x + 6\) | En passant \(2x\) de l’autre côté, son signe change.
+- \(y \leq 2x - 6\) | Les deux termes changent de signe.
+= On soustrait \(2x\) et on ajoute 6 dans les deux membres.
+
+? 2 pieges | Après avoir tracé et testé, on hachure en général :
++ la partie qui ne convient pas
+- la droite seulement | On précise seulement si la droite est comprise.
+- toujours la partie du haut | Cela dépend du résultat du test.
+- tout le plan | On ne verrait plus les solutions.
+= La zone restée blanche est l’ensemble des solutions. Gardez toujours le même code.
+
+@chapitre espace | Géométrie dans l’espace | fiches/troisieme-mathematiques/geometrie-espace.html | fiches/troisieme-mathematiques/geometrie-espace.html#entrainement | ES
+@notion formules | Volumes et aires | Formules à connaître
+@notion pyramide | Pyramide et cône | 1. Pyramide régulière et cône
+@notion section | Section, réduction et tronc | 2. Section, réduction et tronc
+@notion patron | Patron du cône | 3. Le patron du cône
+@notion pieges | Pièges à éviter | Pièges à éviter
+
+? 1 formules | Le volume d’une pyramide de base \(B\) et de hauteur \(h\) est :
++ \(\dfrac{B \times h}{3}\)
+- \(B \times h\) | C’est le volume d’un prisme : une pyramide en fait le tiers.
+- \(\dfrac{B \times h}{2}\) | Diviser par 2, c’est pour l’aire d’un triangle.
+- \(3 \times B \times h\) | On divise par 3, on ne multiplie pas.
+= La pyramide occupe un tiers du prisme de même base et de même hauteur.
+
+? 1 formules | Une pyramide a une base de 30 cm² et une hauteur de 10 cm. Quel est son volume, en cm³ ?
+N 100
+= \(V = \frac{30 \times 10}{3} = 100\) cm³.
+
+? 2 formules | Un cône a un rayon de 3 cm et une hauteur de 4 cm. Son volume est :
++ \(12\pi\) cm³
+- \(36\pi\) cm³ | Il reste à diviser par 3.
+- \(4\pi\) cm³ | On calcule \(3^2 = 9\), puis \(9 \times 4\), avant de diviser par 3.
+- \(15\pi\) cm³ | C’est l’aire latérale, avec une génératrice de 5 cm.
+= \(V = \frac{\pi \times 3^2 \times 4}{3} = 12\pi\) cm³.
+
+? 1 pyramide | Dans un cône de révolution, le triangle formé par la hauteur, le rayon et la génératrice est :
++ rectangle
+- équilatéral | La génératrice est plus longue que le rayon et que la hauteur.
+- toujours isocèle | Il l’est seulement si la hauteur est égale au rayon.
+- quelconque | La hauteur est perpendiculaire à la base.
+= La hauteur est perpendiculaire au rayon : on peut utiliser le théorème de Pythagore.
+
+? 2 pyramide | Un cône a un rayon de 5 cm et une hauteur de 12 cm. Quelle est la longueur de sa génératrice, en cm ?
+N 13
+= \(g^2 = 5^2 + 12^2 = 25 + 144 = 169\), donc \(g = 13\) cm.
+
+? 3 pyramide | Une pyramide régulière a pour base un carré de 6 cm de côté et pour hauteur 4 cm. Quelle est la hauteur d’une face latérale, en cm ?
+N 5
+= Dans le triangle rectangle de côtés 4 cm (hauteur) et 3 cm (demi-côté) : \(\sqrt{16 + 9} = 5\) cm.
+
+? 1 section | On coupe une pyramide par un plan parallèle à sa base. La section est :
++ une réduction de la base
+- toujours un cercle | C’est le cas d’un cône, pas d’une pyramide.
+- de même taille que la base | Elle est plus petite, car plus proche du sommet.
+- un triangle dans tous les cas | Elle a la même forme que la base.
+= La section a la même forme que la base, avec des longueurs plus petites.
+
+? 2 section | Un cône est coupé à mi-hauteur, parallèlement à la base. Le volume du petit cône est celui du grand :
++ divisé par 8
+- divisé par 2 | C’est le cas des longueurs, pas des volumes.
+- divisé par 4 | C’est le cas des aires.
+- divisé par 3 | Le 3 de la formule est le même pour les deux cônes.
+= \(k = \frac12\), et les volumes sont multipliés par \(k^3 = \frac18\).
+
+? 3 section | Un cône a un volume de 108 cm³. On enlève le petit cône obtenu avec un coefficient \(k = \frac13\). Quel est le volume du tronc, en cm³ ?
+N 104
+= Le petit cône a pour volume \(108 \times \frac{1}{27} = 4\) cm³. Le tronc : \(108 - 4 = 104\) cm³.
+
+? 2 section | Les longueurs d’un solide sont multipliées par 3. Ses aires sont multipliées par :
+N 9
+= Les aires sont multipliées par \(k^2 = 3^2 = 9\).
+
+? 3 patron | Un cône a un rayon de 3 cm et une génératrice de 9 cm. Quel est l’angle du secteur de son patron, en degrés ?
+N 120
+= \(360 \times \frac{3}{9} = 120°\).
+
+? 1 pieges | Combien de litres contient une cuve de 2 m³ ?
+N 2000
+= 1 m³ = 1000 litres, donc 2 m³ = 2000 litres.
+
+@chapitre reperage | Repérage dans le plan | fiches/troisieme-mathematiques/reperage-plan.html | fiches/troisieme-mathematiques/reperage-plan.html#entrainement | RP
+@notion formules | Coordonnées, milieu et distance | Formules à connaître
+@notion triangle | Vecteurs orthogonaux, colinéaires | À retenir
+@notion droite | Équation d’une droite | Exemple 2 · Équation d’une droite
+@notion positions | Droites parallèles ou perpendiculaires | Droites parallèles, droites perpendiculaires
+@notion quadri | Nature d’un quadrilatère | Méthode type : quel quadrilatère ?
+
+? 1 formules | \(A(1 ; 2)\) et \(B(5 ; 3)\). Les coordonnées de \(\overrightarrow{AB}\) sont :
++ \((4 ; 1)\)
+- \((-4 ; -1)\) | C’est \(\overrightarrow{BA}\) : on fait arrivée moins départ.
+- \((6 ; 5)\) | On soustrait les coordonnées, on ne les additionne pas.
+- \((3 ; 2{,}5)\) | C’est le milieu de \([AB]\).
+= \((x_B - x_A ; y_B - y_A) = (5 - 1 ; 3 - 2) = (4 ; 1)\).
+
+? 1 formules | \(A(2 ; 1)\) et \(B(6 ; 5)\). Quelle est l’abscisse du milieu de \([AB]\) ?
+N 4
+= \(\frac{2 + 6}{2} = 4\). L’ordonnée est \(\frac{1 + 5}{2} = 3\).
+
+? 2 formules | Dans un repère orthonormé, \(A(1 ; 1)\) et \(B(4 ; 5)\). Quelle est la distance \(AB\) ?
+N 5
+= \(AB = \sqrt{(4-1)^2 + (5-1)^2} = \sqrt{9 + 16} = 5\).
+
+? 2 formules | \(A(-2 ; 3)\) et \(B(4 ; -5)\). Quelle est l’abscisse de \(\overrightarrow{AB}\) ?
+N 6
+= \(4 - (-2) = 4 + 2 = 6\). Attention au double signe « moins ».
+
+? 1 triangle | Deux vecteurs \(\vec{u}(x ; y)\) et \(\vec{v}(x' ; y')\) sont orthogonaux, en repère orthonormé, si :
++ \(xx' + yy' = 0\)
+- \(xy' - x'y = 0\) | C’est la condition de colinéarité.
+- \(xx' - yy' = 0\) | C’est une somme.
+- \(x = x'\) et \(y = y'\) | Les vecteurs seraient égaux.
+= Orthogonaux : une somme. Colinéaires : une différence.
+
+? 2 triangle | Les vecteurs \(\vec{u}(4 ; 2)\) et \(\vec{v}(-2 ; 4)\), en repère orthonormé, sont :
++ orthogonaux
+- colinéaires | \(4 \times 4 - 2 \times (-2) = 20\), qui n’est pas nul.
+- égaux | Leurs coordonnées sont différentes.
+- ni orthogonaux ni colinéaires | Calculez \(xx' + yy'\).
+= \(4 \times (-2) + 2 \times 4 = -8 + 8 = 0\).
+
+? 2 triangle | Les vecteurs \(\vec{u}(2 ; 3)\) et \(\vec{v}(4 ; y)\) sont colinéaires. Combien vaut \(y\) ?
+N 6
+= \(2 \times y - 4 \times 3 = 0\), donc \(y = 6\). On voit aussi que \(\vec{v} = 2\vec{u}\).
+
+? 2 droite | La droite \(y = 2x - 1\) passe par le point :
++ \((3 ; 5)\)
+- \((5 ; 3)\) | \(2 \times 5 - 1 = 9\), et non 3.
+- \((0 ; 1)\) | Pour \(x = 0\), \(y = -1\).
+- \((1 ; 2)\) | \(2 \times 1 - 1 = 1\).
+= \(2 \times 3 - 1 = 5\) : les coordonnées vérifient l’équation.
+
+? 3 droite | Une droite passe par \(A(0 ; 1)\) et \(B(2 ; 5)\). Son équation est :
++ \(y = 2x + 1\)
+- \(y = x + 2\) | Pour \(x = 0\), on trouverait 2 au lieu de 1.
+- \(y = 4x + 1\) | Le coefficient est \(\frac{5 - 1}{2 - 0} = 2\).
+- \(y = 2x + 5\) | L’ordonnée à l’origine est 1, car \(A\) est sur l’axe des ordonnées.
+= \(a = \frac{5 - 1}{2 - 0} = 2\) et \(b = 1\).
+
+? 1 positions | Les droites \(y = 3x + 1\) et \(y = 3x - 4\) sont :
++ parallèles
+- perpendiculaires | Il faudrait que le produit des coefficients soit \(-1\).
+- confondues | Leurs ordonnées à l’origine sont différentes.
+- sécantes | Elles ont le même coefficient directeur.
+= Même coefficient directeur : les droites sont parallèles.
+
+? 3 positions | Quelle droite est perpendiculaire à \(y = 2x + 3\), en repère orthonormé ?
++ \(y = -\frac12x + 1\)
+- \(y = -2x + 1\) | \(2 \times (-2) = -4\), et non \(-1\).
+- \(y = \frac12x + 1\) | \(2 \times \frac12 = 1\), et non \(-1\).
+- \(y = 2x - 3\) | Cette droite est parallèle.
+= \(2 \times \left(-\frac12\right) = -1\).
+
+? 2 quadri | On montre que \(\overrightarrow{AB} = \overrightarrow{DC}\) et que l’angle \(\widehat{BAD}\) est droit. \(ABCD\) est :
++ un rectangle
+- seulement un parallélogramme | L’angle droit donne une information de plus.
+- un losange | Il faudrait deux côtés consécutifs égaux.
+- un trapèze quelconque | Il a deux paires de côtés parallèles.
+= Un parallélogramme qui a un angle droit est un rectangle.
+
+@chapitre trigonometrie | Triangle rectangle et trigonométrie | fiches/troisieme-mathematiques/relations-trigonometriques.html | fiches/troisieme-mathematiques/relations-trigonometriques.html#entrainement | TR
+@notion vocabulaire | Vocabulaire | 1. Le vocabulaire
+@notion formules | Cosinus, sinus, tangente | 2. Formules à connaître
+@notion angles | Angles remarquables | 3. Les angles remarquables
+@notion cote | Calculer un côté | Exemple 1 · Calculer un côté
+@notion passer | Du cosinus au sinus | Exemple 2 · Passer du cosinus au sinus
+
+? 1 vocabulaire | Dans un triangle \(ABC\) rectangle en \(A\), l’hypoténuse est :
++ \([BC]\)
+- \([AB]\) | C’est un côté de l’angle droit.
+- \([AC]\) | C’est un côté de l’angle droit.
+- Cela dépend de l’angle choisi | L’hypoténuse est toujours le côté opposé à l’angle droit.
+= L’hypoténuse est en face de l’angle droit : c’est le plus long côté.
+
+? 1 vocabulaire | \(ABC\) est rectangle en \(A\). Le côté opposé à l’angle \(\hat{B}\) est :
++ \([AC]\)
+- \([AB]\) | Il touche l’angle \(\hat{B}\) : c’est le côté adjacent.
+- \([BC]\) | C’est l’hypoténuse.
+- Il n’y en a pas | Chaque angle aigu d’un triangle rectangle a un côté opposé.
+= Le côté opposé ne touche pas le sommet de l’angle.
+
+? 1 formules | Dans un triangle rectangle, le cosinus d’un angle aigu est :
++ \(\dfrac{\text{adjacent}}{\text{hypoténuse}}\)
+- \(\dfrac{\text{opposé}}{\text{hypoténuse}}\) | C’est le sinus.
+- \(\dfrac{\text{opposé}}{\text{adjacent}}\) | C’est la tangente.
+- \(\dfrac{\text{hypoténuse}}{\text{adjacent}}\) | La fraction est renversée : un cosinus est plus petit que 1.
+= Cosinus : adjacent sur hypoténuse. Sinus : opposé sur hypoténuse. Tangente : opposé sur adjacent.
+
+? 2 formules | \(ABC\) est rectangle en \(A\), avec \(AB = 3\), \(AC = 4\) et \(BC = 5\). Combien vaut \(\cos\hat{B}\) ?
+N 0,6 ou 3/5
+= \(\cos\hat{B} = \frac{AB}{BC} = \frac35 = 0{,}6\).
+
+? 2 formules | \(ABC\) est rectangle en \(A\), avec \(AB = 5\) et \(AC = 12\). Combien vaut \(\tan\hat{B}\) ?
++ \(\frac{12}{5}\)
+- \(\frac{5}{12}\) | C’est \(\tan\hat{C}\).
+- \(\frac{12}{13}\) | C’est \(\sin\hat{B}\).
+- \(\frac{5}{13}\) | C’est \(\cos\hat{B}\).
+= \(\tan\hat{B} = \frac{\text{opposé}}{\text{adjacent}} = \frac{AC}{AB} = \frac{12}{5}\).
+
+? 1 angles | \(\cos 60°\) est égal à :
++ \(\frac12\)
+- \(\frac{\sqrt3}{2}\) | C’est \(\cos 30°\), et aussi \(\sin 60°\).
+- \(\frac{\sqrt2}{2}\) | C’est \(\cos 45°\).
+- \(\sqrt3\) | C’est \(\tan 60°\). Un cosinus ne dépasse pas 1.
+= \(\cos 60° = \sin 30° = \frac12\).
+
+? 1 angles | \(\tan 45°\) est égal à :
+N 1
+= Dans un triangle rectangle isocèle, les deux côtés de l’angle droit sont égaux : leur rapport est 1.
+
+? 2 cote | \(ABC\) est rectangle en \(A\), \(BC = 8\) cm et \(\hat{B} = 30°\). Combien mesure \(AC\), en cm ?
+N 4
+= \(\sin\hat{B} = \frac{AC}{BC}\), donc \(AC = 8 \times \sin 30° = 8 \times \frac12 = 4\) cm.
+
+? 3 cote | \(ABC\) est rectangle en \(A\), \(AB = 6\) cm et \(\hat{B} = 60°\). Combien mesure \(BC\), en cm ?
++ \(12\)
+- \(3\) | On divise par \(\cos 60°\), on ne multiplie pas. L’hypoténuse est le plus long côté.
+- \(6\sqrt3\) | C’est la longueur de \(AC\).
+- \(6\) | L’hypoténuse est plus longue que les autres côtés.
+= \(\cos 60° = \frac{AB}{BC}\), donc \(BC = \frac{6}{0{,}5} = 12\) cm.
+
+? 2 passer | \(x\) est un angle aigu et \(\cos x = 0{,}6\). Combien vaut \(\sin x\) ?
+N 0,8
+= \(\sin^2 x = 1 - 0{,}36 = 0{,}64\), donc \(\sin x = 0{,}8\), car \(\sin x\) est positif.
+
+? 1 passer | Pour tout angle aigu \(x\), \(\cos^2 x + \sin^2 x\) est égal à :
+N 1
+= C’est la relation fondamentale, qui vient du théorème de Pythagore.
+
+? 3 passer | Un élève trouve \(\sin x = 1{,}2\). Que faut-il en penser ?
++ Il y a une erreur, car un sinus ne dépasse pas 1
+- C’est possible pour un grand angle aigu | Même proche de 90°, le sinus reste plus petit que 1.
+- C’est possible si l’hypoténuse est grande | Le côté opposé est toujours plus court que l’hypoténuse.
+- Il fallait trouver un nombre négatif | Le sinus d’un angle aigu est positif.
+= Le sinus d’un angle aigu est compris entre 0 et 1. La fraction est sans doute à l’envers.
+
+@chapitre vecteurs | Vecteurs | fiches/troisieme-mathematiques/vecteurs.html | fiches/troisieme-mathematiques/vecteurs.html#entrainement | VE
+@notion additionner | Additionner des vecteurs | 1. Additionner des vecteurs
+@notion multiplier | Multiplier par un réel | 2. Multiplier un vecteur par un réel
+@notion prouver | Prouver avec des vecteurs | 3. Prouver avec des vecteurs
+@notion formules | Égalités à connaître | Formules à connaître
+
+? 1 additionner | \(\overrightarrow{AB} + \overrightarrow{BC}\) est égal à :
++ \(\overrightarrow{AC}\)
+- \(\overrightarrow{CA}\) | On part de \(A\) et on arrive en \(C\).
+- \(\overrightarrow{BB}\) | C’est le vecteur nul.
+- \(2\overrightarrow{AB}\) | Il faudrait que les deux vecteurs soient égaux.
+= C’est la relation de Chasles : on va de \(A\) à \(C\) en passant par \(B\).
+
+? 2 additionner | \(\overrightarrow{AB} - \overrightarrow{CB}\) est égal à :
++ \(\overrightarrow{AC}\)
+- \(\overrightarrow{CA}\) | \(-\overrightarrow{CB} = \overrightarrow{BC}\) : on part de \(A\).
+- \(\vec{0}\) | \(\overrightarrow{AB}\) et \(\overrightarrow{CB}\) ne sont pas égaux en général.
+- \(\overrightarrow{BC}\) | C’est seulement le second morceau.
+= \(-\overrightarrow{CB} = \overrightarrow{BC}\), donc \(\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}\).
+
+? 2 additionner | \(\overrightarrow{EF} + \overrightarrow{GE} + \overrightarrow{FG}\) est égal à :
++ \(\vec{0}\)
+- \(\overrightarrow{EG}\) | On revient au point de départ.
+- \(\overrightarrow{GF}\) | Rangez les vecteurs bout à bout.
+- \(3\overrightarrow{EF}\) | Les trois vecteurs sont différents.
+= \(\overrightarrow{EF} + \overrightarrow{FG} + \overrightarrow{GE} = \overrightarrow{EE} = \vec{0}\).
+
+? 2 additionner | \(ABCD\) est un parallélogramme. \(\overrightarrow{AB} + \overrightarrow{AD}\) est égal à :
++ \(\overrightarrow{AC}\)
+- \(\overrightarrow{BD}\) | C’est l’autre diagonale : elle ne part pas de \(A\).
+- \(\overrightarrow{CA}\) | Le sens est inversé.
+- \(\vec{0}\) | Les deux vecteurs ne sont pas opposés.
+= Deux vecteurs de même origine : leur somme est la diagonale qui part de cette origine.
+
+? 1 formules | Le vecteur opposé à \(\overrightarrow{AB}\) est :
++ \(\overrightarrow{BA}\)
+- \(\overrightarrow{AB}\) | C’est le vecteur lui-même.
+- \(\overrightarrow{AA}\) | C’est le vecteur nul.
+- \(2\overrightarrow{AB}\) | Il a le même sens que \(\overrightarrow{AB}\).
+= Même direction, même longueur, sens contraire : \(\overrightarrow{BA} = -\overrightarrow{AB}\).
+
+? 1 formules | \(I\) est le milieu de \([AB]\). On peut écrire :
++ \(\overrightarrow{AI} = \overrightarrow{IB}\)
+- \(\overrightarrow{AI} = \overrightarrow{BI}\) | Ces deux vecteurs sont de sens contraires.
+- \(\overrightarrow{AB} = \overrightarrow{AI}\) | \([AB]\) est deux fois plus long que \([AI]\).
+- \(\overrightarrow{AI} + \overrightarrow{IB} = \vec{0}\) | Cette somme vaut \(\overrightarrow{AB}\).
+= On avance deux fois du même vecteur : de \(A\) à \(I\), puis de \(I\) à \(B\).
+
+? 1 multiplier | Le vecteur \(-3\vec{u}\), avec \(\vec{u}\) non nul, a :
++ la même direction que \(\vec{u}\) et le sens contraire
+- la même direction et le même sens | Le nombre \(-3\) est négatif.
+- une direction perpendiculaire à \(\vec{u}\) | Multiplier par un nombre ne change pas la direction.
+- une longueur négative | Une longueur est toujours positive.
+= Il est trois fois plus long que \(\vec{u}\), de même direction et de sens contraire.
+
+? 2 multiplier | La longueur de \(\vec{u}\) est 4. Quelle est la longueur de \(-2\vec{u}\) ?
+N 8
+= La longueur est multipliée par \(|-2| = 2\) : \(2 \times 4 = 8\).
+
+? 1 prouver | \(ABCD\) est un parallélogramme si :
++ \(\overrightarrow{AB} = \overrightarrow{DC}\)
+- \(\overrightarrow{AB} = \overrightarrow{CD}\) | Attention à l’ordre des lettres : ces vecteurs sont de sens contraires.
+- \(\overrightarrow{AB} = \overrightarrow{AD}\) | Les points \(B\) et \(D\) seraient confondus.
+- \(\overrightarrow{AC} = \overrightarrow{BD}\) | Ces vecteurs sont les diagonales.
+= En faisant le tour \(A\), \(B\), \(C\), \(D\), les côtés \([AB]\) et \([DC]\) vont dans le même sens.
+
+? 2 prouver | \(\overrightarrow{AF} = 2\,\overrightarrow{AE}\). Que peut-on dire des points \(A\), \(E\) et \(F\) ?
++ Ils sont alignés
+- Ils forment un triangle rectangle | Les vecteurs ont la même direction.
+- Ils forment un parallélogramme | Il faut quatre points.
+- \(F\) est le milieu de \([AE]\) | C’est \(E\) qui est le milieu de \([AF]\).
+= Les vecteurs sont colinéaires et ont le point \(A\) en commun : les points sont alignés.
+
+? 3 prouver | On montre que \(\overrightarrow{MN} = \frac12\overrightarrow{BC}\), avec \(M\) hors de la droite \((BC)\). On peut conclure que :
++ les droites \((MN)\) et \((BC)\) sont parallèles
+- \(MNCB\) est un parallélogramme | Les vecteurs n’ont pas la même longueur.
+- \(M\) est le milieu de \([BC]\) | \(M\) n’est pas sur la droite \((BC)\).
+- les droites sont perpendiculaires | Des vecteurs colinéaires ont la même direction.
+= Les vecteurs sont colinéaires : les droites ont la même direction.
+
+? 3 formules | Pour des longueurs, \(AB + BC = AC\) est vrai :
++ seulement si \(B\) est sur le segment \([AC]\)
+- toujours | Dans un triangle, \(AB + BC\) est plus grand que \(AC\).
+- jamais | C’est vrai quand \(B\) est entre \(A\) et \(C\).
+- seulement dans un triangle rectangle | Ce sont alors les carrés des longueurs qui s’additionnent.
+= La relation de Chasles est toujours vraie pour des vecteurs, mais pas pour des longueurs.
+
+@chapitre thales | Théorème de Thalès | fiches/troisieme-mathematiques/theoreme-de-thales.html | fiches/troisieme-mathematiques/theoreme-de-thales.html#entrainement | TH
+@notion theoreme | Le théorème | 2. Le théorème
+@notion reciproque | La réciproque | 3. La réciproque
+@notion calculer | Calculer une longueur | Exemple 1 · Calculer une longueur
+@notion partager | Partager un segment | 4. Partager un segment en parts égales
+@notion pieges | Pièges à éviter | Pièges à éviter
+
+? 1 theoreme | Quelle condition est nécessaire pour utiliser le théorème de Thalès ?
++ Deux droites parallèles
+- Un angle droit | C’est la condition du théorème de Pythagore.
+- Un triangle isocèle | Thalès marche dans n’importe quel triangle.
+- Un cercle | Il n’y a pas besoin de cercle.
+= Il faut deux droites parallèles qui coupent deux droites sécantes.
+
+? 1 theoreme | \(M \in [AB]\), \(N \in [AC]\) et \((MN) \parallel (BC)\). Quelle égalité est vraie ?
++ \(\dfrac{AM}{AB} = \dfrac{AN}{AC} = \dfrac{MN}{BC}\)
+- \(\dfrac{AM}{MB} = \dfrac{MN}{BC}\) | Avec \(\frac{MN}{BC}\), il faut \(\frac{AM}{AB}\).
+- \(\dfrac{AM}{AC} = \dfrac{AN}{AB}\) | On compare deux longueurs prises sur la même droite.
+- \(\dfrac{AB}{AM} = \dfrac{AN}{AC}\) | Il faut mettre les petites longueurs du même côté des fractions.
+= Petit triangle en haut, grand triangle en bas, dans les trois rapports.
+
+? 1 calculer | \(M \in [AB]\), \(N \in [AC]\), \((MN) \parallel (BC)\). \(AM = 4\), \(AB = 10\) et \(AC = 15\). Combien vaut \(AN\) ?
+N 6
+= \(\frac{4}{10} = \frac{AN}{15}\), donc \(AN = \frac{4 \times 15}{10} = 6\).
+
+? 2 calculer | \(M \in [AB]\), \(N \in [AC]\), \((MN) \parallel (BC)\). \(AM = 5\), \(AB = 8\) et \(BC = 12\). Combien vaut \(MN\) ?
+N 7,5
+= \(\frac58 = \frac{MN}{12}\), donc \(MN = \frac{5 \times 12}{8} = 7{,}5\).
+
+? 3 calculer | \(M \in [AB]\), \(N \in [AC]\), \((MN) \parallel (BC)\). \(AM = 3\), \(MB = 6\) et \(MN = 4\). Combien vaut \(BC\) ?
++ \(12\)
+- \(8\) | On a utilisé \(\frac{AM}{MB}\) : il faut \(AB = 3 + 6 = 9\).
+- \(6\) | \(6\) est la longueur \(MB\).
+- \(\frac43\) | \(BC\) est plus grand que \(MN\).
+= \(AB = 9\), donc \(\frac39 = \frac{4}{BC}\) et \(BC = 12\).
+
+? 1 reciproque | À quoi sert la réciproque du théorème de Thalès ?
++ À démontrer que deux droites sont parallèles
+- À calculer une longueur | On utilise le théorème lui-même.
+- À démontrer qu’un triangle est rectangle | On utilise la réciproque de Pythagore.
+- À trouver un angle | On utilise plutôt la trigonométrie.
+= Si les rapports sont égaux et les points bien placés, les droites sont parallèles.
+
+? 2 reciproque | \(M \in [AB]\) et \(N \in [AC]\). \(AM = 3\), \(AB = 7{,}5\), \(AN = 4\) et \(AC = 10\). Les droites \((MN)\) et \((BC)\) sont :
++ parallèles
+- sécantes | Les deux rapports sont égaux à 0,4.
+- perpendiculaires | Rien n’indique un angle droit.
+- On ne peut pas savoir | On compare \(\frac{AM}{AB}\) et \(\frac{AN}{AC}\).
+= \(\frac{3}{7{,}5} = 0{,}4\) et \(\frac{4}{10} = 0{,}4\) : d’après la réciproque, elles sont parallèles.
+
+? 2 reciproque | \(M \in [AB]\) et \(N \in [AC]\). \(\frac{AM}{AB} = 0{,}5\) et \(\frac{AN}{AC} = 0{,}6\). Les droites \((MN)\) et \((BC)\) :
++ ne sont pas parallèles
+- sont parallèles | Les rapports sont différents.
+- sont confondues | \(M\) et \(N\) ne sont pas tous deux sur \((BC)\).
+- sont forcément perpendiculaires | Les rapports ne donnent pas d’angle droit.
+= Les rapports ne sont pas égaux, donc les droites ne sont pas parallèles.
+
+? 3 reciproque | Pour la réciproque, en plus de l’égalité des rapports, il faut vérifier que :
++ les points sont alignés dans le même ordre
+- le triangle est isocèle | Ce n’est pas une condition.
+- les longueurs sont des nombres entiers | Elles peuvent être décimales.
+- les droites sont parallèles | C’est justement ce qu’on veut démontrer.
+= \(A, M, B\) et \(A, N, C\) doivent être alignés dans le même ordre.
+
+? 1 pieges | Pour comparer \(\frac{2}{3}\) et \(\frac{5}{7{,}5}\), le plus sûr est de :
++ faire les produits en croix
+- arrondir les deux à l’unité | Deux rapports différents peuvent avoir le même arrondi.
+- comparer les numérateurs | Il faut comparer les fractions entières.
+- additionner les fractions | Cela ne permet pas de les comparer.
+= \(2 \times 7{,}5 = 15\) et \(3 \times 5 = 15\) : les rapports sont exactement égaux.
+
+? 2 partager | Pour partager un segment \([AB]\) en 3 parts égales sans règle graduée, on commence par :
++ tracer une demi-droite d’origine \(A\) et y reporter 3 longueurs égales
+- tracer la médiatrice de \([AB]\) | Elle partage le segment en 2.
+- tracer un cercle de diamètre \([AB]\) | Il ne donne pas trois parts.
+- mesurer \(AB\) puis diviser par 3 | L’énoncé dit : sans règle graduée.
+= On joint ensuite le dernier point à \(B\), puis on trace des parallèles.
+
+? 3 calculer | À la même heure, un bâton de 1 m a une ombre de 1,5 m et un arbre a une ombre de 12 m. Quelle est la hauteur de l’arbre, en m ?
+N 8
+= Les rayons du soleil sont parallèles : \(\frac{h}{1} = \frac{12}{1{,}5} = 8\).
+
+@chapitre angles-inscrits | Cercle et angles inscrits | fiches/troisieme-mathematiques/angles-inscrits.html | fiches/troisieme-mathematiques/angles-inscrits.html#entrainement | AI
+@notion centre | Angle inscrit, angle au centre | 1. Angle inscrit et angle au centre
+@notion moitie | Pourquoi la moitié | 2. Pourquoi la moitié ?
+@notion demi | Triangle dans un demi-cercle | 3. Le triangle inscrit dans un demi-cercle
+@notion pieges | Pièges à éviter | Pièges à éviter
+
+? 1 centre | Un angle inscrit dans un cercle a son sommet :
++ sur le cercle
+- au centre du cercle | C’est un angle au centre.
+- à l’extérieur du cercle | Le sommet doit être sur le cercle.
+- n’importe où dans le disque | Il est exactement sur le cercle.
+= Angle inscrit : sommet sur le cercle. Angle au centre : sommet au centre.
+
+? 1 centre | Un angle au centre mesure 96°. Combien mesure un angle inscrit qui intercepte le même arc, en degrés ?
+N 48
+= L’angle inscrit est la moitié de l’angle au centre : \(96 \div 2 = 48°\).
+
+? 1 centre | Un angle inscrit mesure 35°. Combien mesure l’angle au centre qui intercepte le même arc, en degrés ?
+N 70
+= L’angle au centre est le double : \(2 \times 35 = 70°\).
+
+? 2 centre | Deux angles inscrits interceptent le même arc. Ils sont :
++ égaux
+- supplémentaires | Leur somme n’est pas 180° en général.
+- l’un le double de l’autre | C’est la relation entre angle au centre et angle inscrit.
+- toujours droits | Seulement si l’arc est un demi-cercle.
+= Chacun vaut la moitié du même angle au centre.
+
+? 1 demi | \([AB]\) est un diamètre d’un cercle et \(M\) un point du cercle, différent de \(A\) et de \(B\). L’angle \(\widehat{AMB}\) mesure, en degrés :
+N 90
+= Un triangle inscrit dans un demi-cercle est rectangle : l’angle qui « voit » le diamètre est droit.
+
+? 2 demi | \([EF]\) est un diamètre et \(G\) un point du cercle. \(\widehat{GEF} = 25°\). Combien mesure \(\widehat{EFG}\), en degrés ?
+N 65
+= Le triangle est rectangle en \(G\) : \(90 - 25 = 65°\).
+
+? 3 demi | \([AB]\) est un diamètre de 10 cm. \(M\) est sur le cercle et \(AM = 6\) cm. Combien mesure \(MB\), en cm ?
+N 8
+= Le triangle \(AMB\) est rectangle en \(M\) : \(MB^2 = 100 - 36 = 64\), donc \(MB = 8\) cm.
+
+? 1 moitie | \(A\) et \(B\) sont sur un cercle de centre \(O\). Le triangle \(OAB\) est toujours :
++ isocèle en \(O\)
+- équilatéral | Il l’est seulement si \(\widehat{AOB} = 60°\).
+- rectangle en \(O\) | Il l’est seulement si \(\widehat{AOB} = 90°\).
+- quelconque | \(OA\) et \(OB\) sont deux rayons.
+= \(OA = OB\), car ce sont deux rayons du même cercle.
+
+? 2 moitie | \(A\) et \(B\) sont sur un cercle de centre \(O\) et \(\widehat{AOB} = 70°\). Combien mesure \(\widehat{OAB}\), en degrés ?
+N 55
+= \(OAB\) est isocèle en \(O\) : \(\frac{180 - 70}{2} = 55°\).
+
+? 2 pieges | La relation « l’angle inscrit est la moitié de l’angle au centre » est vraie :
++ quand les deux angles interceptent le même arc
+- pour tous les angles d’un cercle | Il faut le même arc.
+- seulement pour un angle droit | Elle est vraie pour toutes les mesures, avec le même arc.
+- quand le sommet de l’angle inscrit est au centre | Ce serait alors un angle au centre.
+= Repérez toujours l’arc intercepté par chaque angle.
+
+? 3 centre | \(A\), \(B\), \(C\) sont sur un cercle de centre \(O\). \(\widehat{ACB} = 35°\). Combien mesure \(\widehat{OAB}\), en degrés ?
+N 55
+= \(\widehat{AOB} = 70°\). Le triangle \(OAB\) est isocèle en \(O\), donc \(\widehat{OAB} = \frac{180 - 70}{2} = 55°\).
+
+? 1 pieges | Un point \(P\) est à l’intérieur du cercle, mais pas au centre. L’angle \(\widehat{APB}\), avec \(A\) et \(B\) sur le cercle, est :
++ ni inscrit ni au centre
+- inscrit | Son sommet n’est pas sur le cercle.
+- au centre | Son sommet n’est pas le centre.
+- toujours droit | Rien ne permet de l’affirmer.
+= On ne peut pas utiliser directement la propriété des angles inscrits.
+
+@chapitre transformations | Transformations du plan | fiches/troisieme-mathematiques/transformations-plan.html | fiches/troisieme-mathematiques/transformations-plan.html#entrainement | TP
+@notion quatre | Les quatre transformations | 1. Les quatre transformations
+@notion rotation | La rotation | 2. La rotation
+@notion composer | Composer deux symétries | 3. Composer deux symétries
+@notion retenir | Ce qui est conservé | À retenir
+
+? 1 quatre | Une translation est définie par :
++ un vecteur
+- un centre et un angle | C’est une rotation.
+- un axe | C’est une symétrie orthogonale.
+- un centre | C’est une symétrie centrale.
+= Tous les points se déplacent du même vecteur.
+
+? 1 quatre | \(M'\) est l’image de \(M\) par la symétrie de centre \(O\). Alors :
++ \(O\) est le milieu de \([MM']\)
+- \(M\) est le milieu de \([OM']\) | C’est \(O\) qui est au milieu.
+- \((OM)\) est perpendiculaire à \((OM')\) | Les trois points sont alignés.
+- \(M' = O\) | C’est vrai seulement si \(M = O\).
+= La symétrie centrale est un demi-tour autour de \(O\).
+
+? 1 quatre | Dans une symétrie orthogonale d’axe \((D)\), si \(M\) n’est pas sur \((D)\), la droite \((D)\) est :
++ la médiatrice de \([MM']\)
+- parallèle à \((MM')\) | Elle est perpendiculaire à \((MM')\).
+- la droite \((MM')\) | Elle coupe \([MM']\) en son milieu, à angle droit.
+- un côté du triangle \(OMM'\) | Il n’y a pas de point \(O\) ici.
+= C’est comme un pliage le long de \((D)\).
+
+? 2 quatre | \(M(2 ; 5)\). Quelle est l’abscisse de son image par la symétrie de centre \(O\), l’origine ?
+N -2
+= L’image est \((-2 ; -5)\) : les deux coordonnées changent de signe.
+
+? 2 quatre | \(M(2 ; 5)\). Son image par la translation de vecteur \(\vec{u}(3 ; -1)\) est :
++ \((5 ; 4)\)
+- \((-1 ; 6)\) | On ajoute les coordonnées du vecteur, on ne les soustrait pas.
+- \((6 ; -5)\) | On additionne, on ne multiplie pas.
+- \((5 ; 6)\) | \(5 + (-1) = 4\).
+= \((2 + 3 ; 5 - 1) = (5 ; 4)\).
+
+? 1 rotation | Une rotation de 180° est aussi :
++ une symétrie centrale
+- une translation | Une translation ne fait pas tourner.
+- une symétrie orthogonale | Celle-ci retourne la figure, comme un pliage.
+- la transformation qui ne change rien | Il faudrait un tour complet, 360°.
+= Un demi-tour autour d’un point est la symétrie de centre ce point.
+
+? 1 rotation | Quand on parle de rotation, le sens direct est :
++ le sens contraire des aiguilles d’une montre
+- le sens des aiguilles d’une montre | C’est le sens indirect.
+- toujours vers la droite | On regarde comment la figure tourne.
+- vers le haut | Une rotation tourne autour d’un point.
+= C’est le sens positif, choisi par convention.
+
+? 2 rotation | \(ABC\) est un triangle équilatéral. Une rotation de centre \(A\) amène \(B\) sur \(C\). Son angle mesure, en degrés :
+N 60
+= Dans un triangle équilatéral, \(AB = AC\) et \(\widehat{BAC} = 60°\).
+
+? 1 retenir | Laquelle de ces grandeurs change après une translation ?
++ La position de la figure
+- La longueur des côtés | Une translation conserve les longueurs.
+- La mesure des angles | Une translation conserve les angles.
+- L’aire | Une translation conserve les aires.
+= Translation, rotation et symétries conservent longueurs, angles et aires.
+
+? 2 retenir | L’image d’un cercle de rayon 4 cm par une rotation est :
++ un cercle de rayon 4 cm
+- un cercle de rayon 8 cm | Une rotation conserve les longueurs.
+- une ellipse | La forme est conservée.
+- un disque de rayon 2 cm | Les longueurs ne changent pas.
+= La figure garde sa forme et ses dimensions.
+
+? 2 composer | On applique la symétrie de centre \(I\), puis celle de centre \(J\). Le résultat est :
++ la translation de vecteur \(2\,\overrightarrow{IJ}\)
+- la translation de vecteur \(\overrightarrow{IJ}\) | Le déplacement est deux fois plus grand.
+- la symétrie dont le centre est le milieu de \([IJ]\) | Deux demi-tours remettent la figure dans le même sens.
+- une rotation de 90° | Deux demi-tours font un tour complet.
+= Deux demi-tours donnent une translation, de vecteur \(2\,\overrightarrow{IJ}\).
+
+? 3 composer | On compose deux symétries dont les axes sont perpendiculaires et se coupent en \(O\). On obtient :
++ la symétrie de centre \(O\)
+- une translation | C’est le cas quand les axes sont parallèles.
+- une symétrie orthogonale | Deux retournements remettent la figure à l’endroit.
+- une rotation de 90° | L’angle est le double de l’angle entre les axes : 180°.
+= L’angle entre les axes est de 90° : on obtient une rotation de 180°, c’est-à-dire une symétrie centrale.

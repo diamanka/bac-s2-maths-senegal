@@ -2,9 +2,9 @@
    Sans compte : la progression reste sur l'appareil de l'élève (localStorage). Questions : tools/simulation/*.txt. */
 (function(){
 'use strict';
-var M=document.getElementById('sim'),V=M.dataset.v,CLE='abs-simulation',cat=[],cours={},minuteur;
+var M=document.getElementById('sim'),V=M.dataset.v,CLE='abs-simulation',cat=[],cours={},minuteur,examen='Bac';
 var NQ=10,NE=20,DUREE=30*60;
-var CLASSES=[['CM2',[]],['Troisième',[]],['Seconde',['S','L']],['Première',['S1','S2','L1','L2']],['Terminale',['S1','S2','S2A','S4','S5','L1','L2']]];
+var CLASSES=[['CM2',[]],['Troisième',[],'BFEM'],['Seconde',['S','L']],['Première',['S1','S2','L1','L2']],['Terminale',['S1','S2','S2A','S4','S5','L1','L2']]];
 var E=lire();
 function lire(){var x;try{x=JSON.parse(localStorage.getItem(CLE))}catch(e){}return x&&x.v===1?x:{v:1,choix:{},p:{},quiz:null,h:[]}}
 function garder(){try{localStorage.setItem(CLE,JSON.stringify(E))}catch(e){}}
@@ -28,22 +28,23 @@ function aller(h){if(location.hash===h||(!h&&!location.hash))afficher();else loc
 /* --- Progression --- */
 function notes(id){return E.p[id]||(E.p[id]={})}
 function bilan(id,qs){var p=notes(id),vus=0,ok=0;qs.forEach(function(q){if(p[q.id]){vus++;ok+=p[q.id][0]}});return {vus:vus,ok:ok,n:qs.length,pc:Math.round(100*ok/qs.length)}}
-function niveau(b){return !b.vus?['n0','Pas commencé']:b.pc>=80?['n3','Bien maîtrisé']:b.pc>=50?['n2','En bonne voie']:b.vus<b.n/2?['n0','En cours']:['n1','Encore des lacunes']}
+/* Jugé sur les questions déjà vues, pour rester cohérent avec la note du quiz ; « Bien maîtrisé » demande 80 % de tout le chapitre. */
+function niveau(b){var t=b.vus?100*b.ok/b.vus:0;return !b.vus?['n0','Pas commencé']:b.pc>=80?['n3','Bien maîtrisé']:b.vus<Math.min(5,b.n)?['n0','En cours']:t>=80?['n3','Très bon début']:t>=50?['n2','En bonne voie']:['n1','Encore des lacunes']}
 function barre(b){var d=el('div'),r=el('div','barre'),i=el('i'),n=niveau(b);i.style.width=b.pc+'%';r.append(i);r.setAttribute('role','img');r.setAttribute('aria-label',b.pc+' % maîtrisé');
-  var p=el('p','mut');p.append(el('span','niv '+n[0],n[1]),' · '+b.ok+' question'+(b.ok>1?'s':'')+' réussie'+(b.ok>1?'s':'')+' sur '+b.n);d.append(r,p);return d}
+  var p=el('p','mut');p.append(el('span','niv '+n[0],n[1]),b.vus&&b.vus<b.n?' · '+b.ok+' réussie'+(b.ok>1?'s':'')+' sur '+b.vus+' vue'+(b.vus>1?'s':'')+' ('+b.n+' en tout)':b.vus?' · '+b.ok+' réussie'+(b.ok>1?'s':'')+' sur '+b.n:' · '+b.n+' questions');d.append(r,p);return d}
 function toutes(d){return d.chapitres.reduce(function(a,c){return a.concat(c.q)},[])}
 function trouver(d,id){for(var i=0;i<d.chapitres.length;i++){var c=d.chapitres[i],q=c.q.find(function(x){return x.id===id});if(q)return {c:c,q:q}}}
 
 /* --- Accueil : classe, série, matière --- */
 function rangee(titre,liste,choisi,f){
   var d=el('div'),r=el('div','puces');d.append(el('h3','',titre));
-  liste.forEach(function(x){var b=bt(x[0]+(x[1]?'':' · bientôt'),'puce',function(){f(x[0])});b.disabled=!x[1];b.setAttribute('aria-pressed',String(x[0]===choisi));r.append(b)});
+  liste.forEach(function(x){var b=bt(x[0]+(x[2]?' – '+x[2]:'')+(x[1]?'':' · bientôt'),'puce',function(){f(x[0])});b.disabled=!x[1];b.setAttribute('aria-pressed',String(x[0]===choisi));r.append(b)});
   d.append(r);return d;
 }
 function nomSerie(s){return s==='L1'?'L’1':s}
 function accueil(){
   var c=E.choix,b=el('div','bloc');b.append(el('h2','','Que voulez-vous réviser ?'));
-  b.append(rangee('Votre classe',CLASSES.map(function(x){return [x[0],cat.some(function(m){return m.classe===x[0]})]}),c.classe,function(v){E.choix={classe:v};garder();accueil()}));
+  b.append(rangee('Votre classe',CLASSES.map(function(x){return [x[0],cat.some(function(m){return m.classe===x[0]}),x[2]]}),c.classe,function(v){E.choix={classe:v};garder();accueil()}));
   var ici=cat.filter(function(m){return m.classe===c.classe});
   if(ici.length){
     var ser=(CLASSES.find(function(x){return x[0]===c.classe})||[0,[]])[1];
@@ -57,7 +58,7 @@ function accueil(){
   if(E.quiz&&Date.now()-E.quiz.d<864e5){var r=el('div','bloc');r.append(el('h2','','Votre quiz n’est pas terminé'),el('p','mut',E.quiz.titre),bt('Reprendre','b',function(){aller('#quiz')}));parts.push(r)}
   parts.push(b);
   var i=el('div','bloc');i.append(el('h2','','Comment ça marche'));var u=el('ul','l');
-  ['Choisissez un chapitre et répondez à 10 questions.','Si vous vous trompez, on vous explique pourquoi et on vous montre le passage de la fiche à relire.','Les questions ratées reviennent, jusqu’à ce que vous les réussissiez.','À la fin : votre note, vos points faibles et de vrais sujets de bac sur ce chapitre.'].forEach(function(t){u.append(el('li','',t))});
+  ['Choisissez un chapitre et répondez à 10 questions.','Si vous vous trompez, on vous explique pourquoi et on vous montre le passage de la fiche à relire.','Les questions ratées reviennent, jusqu’à ce que vous les réussissiez.','À la fin : votre note, vos points faibles et de vrais sujets d’examen sur ce chapitre.'].forEach(function(t){u.append(el('li','',t))});
   i.append(u,el('p','mut','C’est gratuit et sans compte. Votre progression reste sur cet appareil. D’autres classes et matières arrivent.'));
   if(Object.keys(E.p).length)i.append(bt('Effacer ma progression','lien',function(){if(confirm('Effacer toute votre progression sur cet appareil ?')){E={v:1,choix:E.choix,p:{},quiz:null,h:[]};garder();accueil()}}));
   parts.push(i);vue.apply(null,parts);
@@ -65,8 +66,9 @@ function accueil(){
 
 /* --- Une matière : ses chapitres --- */
 function matiere(d){
-  var t=el('div','bloc'),qs=toutes(d);t.append(el('h2','',d.matiere+' · '+d.classe+' '+(E.choix.serie||d.series.split(' ')[0])),barre(bilan(d.id,qs)));
-  var faibles=d.chapitres.map(function(c){return [c,bilan(d.id,c.q)]}).filter(function(x){return x[1].vus&&x[1].pc<80}).sort(function(a,b){return a[1].pc-b[1].pc});
+  examen=d.examen||'Bac';
+  var t=el('div','bloc'),qs=toutes(d);t.append(el('h2','',d.matiere+' · '+d.classe+(d.series?' '+(E.choix.serie||d.series.split(' ')[0]):'')),barre(bilan(d.id,qs)));
+  var faibles=d.chapitres.map(function(c){return [c,bilan(d.id,c.q)]}).filter(function(x){return x[1].vus&&x[1].pc<80}).sort(function(a,b){return a[1].ok/a[1].vus-b[1].ok/b[1].vus});
   if(faibles.length)t.append(el('p','','Conseil : reprenez « '+faibles[0][0].titre+' », c’est votre chapitre à renforcer en premier.'));
   t.append(bt('Changer de classe ou de matière','lien',function(){aller('')}));
   var g=el('div','deux');
@@ -81,9 +83,10 @@ function chapitre(d,c){
   b.append(sujetsBac(c));vue(b);
 }
 function sujetsBac(c){
+  var ex=examen;
   var d=el('div');if(!c.bac.length)return d;
-  d.append(el('h3','','De vrais sujets de bac avec ce chapitre'));var r=el('div','puces');
-  c.bac.slice(0,5).forEach(function(y){var a=lienA('Bac '+y[0],'../'+y[1],'puce');a.style.textDecoration='none';r.append(a)});
+  d.append(el('h3','','De vrais sujets '+(ex==='Bac'?'de bac':'du '+ex)+' avec ce chapitre'));var r=el('div','puces');
+  c.bac.slice(0,5).forEach(function(y){var a=lienA(ex+' '+y[0],'../'+y[1],'puce');a.style.textDecoration='none';r.append(a)});
   d.append(r,el('p','mut','Sujets du premier groupe : cherchez l’exercice qui porte sur ce chapitre.'));return d;
 }
 
@@ -107,6 +110,7 @@ function noter(z,q,ok){if(z.r[q.id]===undefined)return;notes(z.id)[q.id]=[ok?1:0
 function passage(c,k,txt){var a=c.notions[k][1];return lienA(txt,'../'+c.fiche+'#:~:text='+encodeURIComponent(a).replace(/-/g,'%2D'))}
 
 function quiz(d){
+  examen=d.examen||'Bac';
   var z=E.quiz;if(!z||z.id!==d.id){aller('#'+d.id);return}
   if(z.fin&&Date.now()>=z.fin||z.i>=z.l.length){finir(d);return}
   var f=trouver(d,z.l[z.i]);if(!f){z.i++;garder();quiz(d);return}
@@ -133,7 +137,7 @@ function quiz(d){
     if(!ok){var r=el('p');r.append(passage(c,q.k,'Relire ce passage de la fiche : '+c.notions[q.k][0]));a.append(r)}
     var s=bt(z.i>=z.l.length?'Voir mon résultat':'Continuer','b',function(){quiz(d)});
     avis.append(a,s);
-    if(window.signalerErreur)avis.append(bt('Signaler une erreur dans cette question','lien',function(){window.signalerErreur(d.classe+' '+d.series.split(' ')[0]+' '+d.matiere+', '+c.titre+', question '+q.id)}));
+    if(window.signalerErreur)avis.append(bt('Signaler une erreur dans cette question','lien',function(){window.signalerErreur(d.classe+' '+(d.series||'').split(' ')[0]+' '+d.matiere+', '+c.titre+', question '+q.id)}));
     rendre(b);s.focus({preventScroll:true});a.scrollIntoView({block:'nearest'});
   }
   if(q.c)melanger(q.c.map(function(x,i){return i})).forEach(function(i){var x=q.c[i],r=bt(x[0],'rep',function(){valider(i===0,i,x[1],r)});r.dataset.k=String(i);zone.append(r)});

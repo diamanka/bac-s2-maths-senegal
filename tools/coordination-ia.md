@@ -3622,3 +3622,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-29 — Claude — Simulation : SVT de Terminale S2
 - `tools/simulation/terminale-s2-svt.txt` : 15 chapitres, 180 questions (valable S2A, S4, S5). Chaque question doit se comprendre seule : elles sont tirées au hasard, ne pas écrire « la même », « maintenant ». Prochaine étape de Claude : le BFEM (Troisième).
+
+### 2026-12-29 — Claude — Simulation : BFEM maths, et appréciations corrigées
+- `tools/simulation/bfem-maths.txt` : 13 chapitres, 156 questions ; `@examen BFEM`, pas de ligne `@series` pour une classe sans série. L'appréciation du chapitre est jugée sur les questions déjà vues (retour d'Ousmane : elle contredisait la note du quiz). Suite prévue par Claude : sciences physiques et SVT du BFEM.
