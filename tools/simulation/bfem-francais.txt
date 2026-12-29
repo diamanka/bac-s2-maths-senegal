@@ -1,0 +1,1555 @@
+# Quiz de la page simulation/ – Troisième (BFEM), français. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id bfem-francais
+@classe Troisième
+@examen BFEM
+@matiere Français
+@stats bfem-francais
+
+@chapitre nature | La nature des mots | fiches/troisieme-francais/nature.html | fiches/troisieme-francais/nature.html#entrainement | NF
+@notion retenir | L’essentiel | À retenir
+@notion classes | Les classes de mots | 1. Les classes de mots
+@notion determinant | Déterminant ou pronom | 2. Déterminant ou pronom ?
+@notion pronoms | Les pronoms | 3. Les pronoms à reconnaître
+@notion que | Le cas de « que » | 5. Le cas de « que »
+
+? 1 retenir | La nature d’un mot dit :
++ ce qu’il est
+- son rôle dans la phrase | C’est la fonction.
+- son contraire | C’est l’antonyme.
+- son nombre de lettres | Cela n’a pas de lien avec la grammaire.
+= On trouve la nature dans le dictionnaire : nom, verbe, adjectif…
+
+? 1 retenir | Lequel de ces mots désigne une nature et non une fonction ?
++ adverbe
+- sujet | C’est une fonction.
+- attribut | C’est une fonction.
+- complément d’objet direct | C’est une fonction.
+= Nom, verbe, adjectif, pronom, adverbe et préposition sont des natures.
+
+? 1 classes | Quelle est la nature de « lentement » ?
++ adverbe
+- adjectif qualificatif | L’adjectif est « lent ».
+- nom | Le nom est « lenteur ».
+- verbe | « Ralentir » est un verbe de la même famille.
+= Beaucoup d’adverbes finissent par -ment. Ils sont invariables.
+
+? 1 classes | Dans « Il part avec son frère », quelle est la nature de « avec » ?
++ préposition
+- conjonction de coordination | Ce sont mais, ou, et, donc, or, ni, car.
+- adverbe | « Avec » introduit ici un complément.
+- pronom | Il ne remplace pas un nom.
+= À, de, dans, pour, avec, sans, chez sont des prépositions.
+
+? 1 classes | Quelle est la liste des conjonctions de coordination ?
++ mais, ou, et, donc, or, ni, car
+- à, dans, par, pour, en, vers, avec | Ce sont des prépositions.
+- qui, que, quoi, dont, où | Ce sont des pronoms relatifs.
+- quand, si, comme, parce que | Ce sont des conjonctions de subordination.
+= On retient : « Mais où est donc Ornicar ? »
+
+? 1 determinant | Dans « Je le lis », quelle est la nature de « le » ?
++ pronom personnel
+- article défini | L’article se place devant un nom : le livre.
+- adjectif | Il ne qualifie rien.
+- préposition | Il ne relie pas deux mots.
+= Devant un verbe, « le » remplace un nom : c’est un pronom.
+
+? 2 determinant | Dans « Je leur parle », quelle est la nature de « leur » ?
++ pronom personnel
+- déterminant possessif | Il serait devant un nom : leur maison.
+- adverbe | Il remplace « à eux ».
+- pronom possessif | Ce serait « le leur ».
+= « Leur » devant un verbe = à eux, à elles. Il ne prend jamais de s.
+
+? 2 determinant | Dans « Chaque élève a son livre », quelle est la nature de « chaque » ?
++ déterminant indéfini
+- pronom indéfini | Le pronom est « chacun ».
+- adjectif qualificatif | Il ne donne pas de qualité.
+- adverbe | Il accompagne un nom.
+= Chaque + nom : déterminant. Chacun, seul : pronom.
+
+? 2 pronoms | Dans « J’y vais », quelle est la nature de « y » ?
++ pronom
+- préposition | Il remplace un lieu.
+- conjonction | Il ne relie pas deux propositions.
+- nom | Il remplace un groupe.
+= « Y » veut dire ici « à cet endroit ».
+
+? 1 pronoms | Quel est le pronom relatif dans « La fille dont je parle est ma sœur » ?
++ dont
+- je | C’est un pronom personnel.
+- ma | C’est un déterminant possessif.
+- la | C’est un article défini.
+= Qui, que, quoi, dont, où, lequel sont des pronoms relatifs.
+
+? 3 que | Dans « Le livre que je lis est beau », quelle est la nature de « que » ?
++ pronom relatif
+- conjonction de subordination | Elle suit un verbe : je pense que…
+- adverbe exclamatif | Ce serait « Que c’est beau ! ».
+- pronom interrogatif | Ce serait « Que lis-tu ? ».
+= « Que » remplace « le livre », son antécédent.
+
+? 3 que | Dans « Je pense que tu réussiras », quelle est la nature de « que » ?
++ conjonction de subordination
+- pronom relatif | Il n’a pas d’antécédent.
+- pronom interrogatif | Ce n’est pas une question.
+- adverbe | Il relie deux propositions.
+= « Que » suit un verbe et ne remplace aucun nom.
+
+@chapitre fonctions | Les fonctions dans la phrase | fiches/troisieme-francais/fonctions.html | fiches/troisieme-francais/fonctions.html#entrainement | NF
+@notion verbe | Autour du verbe | 1. Autour du verbe
+@notion cc | Compléments circonstanciels | 2. Les compléments circonstanciels
+@notion nom | Autour du nom | 3. Autour du nom
+@notion inverse | Le sujet inversé | 4. Le sujet inversé
+
+? 1 verbe | Dans « Il répare le toit », quelle est la fonction de « le toit » ?
++ COD de « répare »
+- sujet de « répare » | Le sujet est « il ».
+- COI de « répare » | Il n’y a pas de préposition.
+- attribut du sujet | Il faudrait un verbe comme être.
+= Il répare quoi ? Le toit.
+
+? 1 verbe | Dans « Elle parle à sa mère », quelle est la fonction de « à sa mère » ?
++ COI de « parle »
+- COD de « parle » | Le complément est introduit par « à ».
+- complément circonstanciel de lieu | On ne demande pas où, mais à qui.
+- sujet | Le sujet est « elle ».
+= Elle parle à qui ? À sa mère.
+
+? 1 verbe | Dans « Le ciel devient sombre », quelle est la fonction de « sombre » ?
++ attribut du sujet
+- COD | Après devenir, c’est un attribut.
+- épithète | L’épithète est collée au nom : un ciel sombre.
+- complément du nom | Il serait introduit par une préposition.
+= Être, sembler, devenir, rester, paraître introduisent un attribut.
+
+? 2 verbe | Dans « Il donne un cahier à Fatou », quelle est la fonction de « à Fatou » ?
++ complément d’objet second
+- COD | Le COD est « un cahier ».
+- complément d’agent | La phrase n’est pas au passif.
+- complément du nom | Il dépend du verbe « donne ».
+= C’est un deuxième complément d’objet, après un COD.
+
+? 2 verbe | Dans « La lettre est écrite par Ali », quelle est la fonction de « par Ali » ?
++ complément d’agent
+- sujet | Le sujet du verbe est « la lettre ».
+- COI | La phrase est au passif : « par Ali » fait l’action.
+- complément circonstanciel de moyen | Ali est la personne qui écrit.
+= Verbe passif + par : c’est celui qui fait l’action.
+
+? 1 cc | Dans « Il part à l’aube », « à l’aube » est un complément circonstanciel de :
++ temps
+- lieu | On ne demande pas où, mais quand.
+- manière | On ne demande pas comment.
+- cause | On ne demande pas pourquoi.
+= Il part quand ? À l’aube.
+
+? 2 cc | Dans « Il tremble de froid », « de froid » est un complément circonstanciel de :
++ cause
+- manière | Le froid explique pourquoi il tremble.
+- moyen | Il ne se sert pas du froid.
+- temps | On ne demande pas quand.
+= Pourquoi tremble-t-il ? À cause du froid.
+
+? 2 cc | Dans « Il écrit au stylo », « au stylo » est un complément circonstanciel de :
++ moyen
+- lieu | Il n’écrit pas dans le stylo.
+- accompagnement | On demande avec quoi, pas avec qui.
+- but | Ce n’est pas son but.
+= Au moyen de quoi écrit-il ? D’un stylo.
+
+? 1 nom | Dans « une vieille pirogue », quelle est la fonction de « vieille » ?
++ épithète de « pirogue »
+- attribut de « pirogue » | Il n’y a pas de verbe d’état.
+- complément du nom | C’est un adjectif, sans préposition.
+- sujet | C’est un adjectif qui qualifie un nom.
+= L’adjectif placé à côté du nom est épithète.
+
+? 1 nom | Dans « la cour de l’école », quelle est la fonction de « de l’école » ?
++ complément du nom « cour »
+- COI | Il ne dépend pas d’un verbe.
+- complément circonstanciel de lieu | Il précise le nom « cour ».
+- épithète | L’épithète est un adjectif.
+= Nom + préposition + nom : complément du nom.
+
+? 2 nom | Dans « Dakar, capitale du Sénégal, est une grande ville », quelle est la fonction de « capitale du Sénégal » ?
++ apposition à « Dakar »
+- attribut de « Dakar » | L’attribut est « une grande ville ».
+- sujet | Le sujet est « Dakar ».
+- COD | Le verbe être n’a pas de COD.
+= L’apposition est séparée par des virgules et désigne la même chose.
+
+? 3 inverse | Dans « Au fond de la cour poussait un manguier », quel est le sujet ?
++ un manguier
+- la cour | Ce n’est pas la cour qui poussait.
+- au fond de la cour | C’est un complément circonstanciel de lieu.
+- il n’y en a pas | Le sujet est placé après le verbe.
+= Qu’est-ce qui poussait ? Un manguier : le sujet est inversé.
+
+@chapitre analyse-logique | L’analyse logique | fiches/troisieme-francais/analyse-logique.html | fiches/troisieme-francais/analyse-logique.html#entrainement | AL
+@notion retenir | L’essentiel | À retenir
+@notion relier | Relier des propositions | 1. Relier des propositions
+@notion subordonnees | Les subordonnées | 2. Les subordonnées
+@notion exemples | Des exemples analysés | 3. Des exemples analysés
+
+? 1 retenir | Comment compte-t-on les propositions d’une phrase ?
++ On compte les verbes conjugués
+- On compte les virgules | Une virgule peut séparer de simples mots.
+- On compte les noms | Un nom ne fait pas une proposition.
+- On compte tous les verbes, même à l’infinitif | L’infinitif n’est pas conjugué.
+= Autant de verbes conjugués, autant de propositions.
+
+? 1 retenir | Combien de propositions dans « Quand il pleut, je reste à la maison et je lis » ?
+N 3
+= Trois verbes conjugués : pleut, reste, lis.
+
+? 1 relier | « Le vent souffle, la pluie tombe. » Ces deux propositions sont :
++ juxtaposées
+- coordonnées | Il faudrait et, mais, car…
+- subordonnées | Aucune ne dépend de l’autre.
+- principales et subordonnées | Il n’y a pas de mot de subordination.
+= Elles sont séparées seulement par une virgule.
+
+? 1 relier | « Le vent souffle et la pluie tombe. » Ces deux propositions sont :
++ coordonnées
+- juxtaposées | Elles sont reliées par « et ».
+- subordonnées | Aucune ne dépend de l’autre.
+- infinitives | Les verbes sont conjugués.
+= « Et » est une conjonction de coordination.
+
+? 1 subordonnees | Quel mot introduit une subordonnée relative ?
++ un pronom relatif
+- une conjonction de coordination | Elle relie des propositions de même rang.
+- une préposition | Elle introduit un groupe de mots.
+- un article | Il accompagne un nom.
+= Qui, que, dont, où, lequel.
+
+? 1 subordonnees | Quelle est la fonction d’une subordonnée relative ?
++ complément de l’antécédent
+- sujet de la principale | Elle complète un nom.
+- complément d’agent | Il se trouve dans une phrase passive.
+- attribut | Elle complète un nom.
+= L’antécédent est le nom que le pronom relatif remplace.
+
+? 2 exemples | Dans « Je crois que tu as raison », « que tu as raison » est une subordonnée :
++ conjonctive, COD de « crois »
+- relative, complément de l’antécédent | « Que » ne remplace aucun nom.
+- interrogative indirecte | On n’interroge pas.
+- participiale | Il n’y a pas de participe seul.
+= Je crois quoi ? Que tu as raison.
+
+? 2 exemples | Dans « Il ignore si le car partira », « si le car partira » est :
++ une interrogative indirecte
+- une circonstancielle de condition | On peut dire : « Le car partira-t-il ? Il l’ignore. »
+- une relative | « Si » n’est pas un pronom relatif.
+- une principale | Elle dépend de « ignore ».
+= Elle est COD de « ignore ».
+
+? 3 exemples | Dans « J’entends les oiseaux chanter », la subordonnée est :
++ infinitive
+- relative | Il n’y a pas de pronom relatif.
+- participiale | « Chanter » est un infinitif.
+- circonstancielle | Elle est COD de « entends ».
+= L’infinitif « chanter » a son propre sujet : les oiseaux.
+
+? 3 exemples | Dans « La nuit tombée, ils rentrèrent », la subordonnée est :
++ participiale
+- infinitive | « Tombée » est un participe.
+- relative | Il n’y a pas de pronom relatif.
+- interrogative | On n’interroge pas.
+= Le participe « tombée » a son propre sujet : la nuit.
+
+? 2 relier | Dans « Je rentre parce que la pluie tombe », quelle est la proposition principale ?
++ Je rentre
+- parce que la pluie tombe | Elle dépend de l’autre : c’est la subordonnée.
+- la pluie tombe | Il manque le mot de liaison : c’est une partie de la subordonnée.
+- toute la phrase | Il y a deux propositions.
+= La principale commande la subordonnée.
+
+? 2 exemples | Dans « L’homme qui frappe à la porte est mon oncle », quelle est la principale ?
++ L’homme est mon oncle
+- L’homme qui frappe | « Qui frappe » appartient à la subordonnée.
+- qui frappe à la porte | C’est la subordonnée relative.
+- est mon oncle | Il manque le sujet « l’homme ».
+= La relative coupe la principale en deux, mais c’est une seule proposition.
+
+@chapitre circonstancielles | Les subordonnées circonstancielles | fiches/troisieme-francais/circonstancielles.html | fiches/troisieme-francais/circonstancielles.html#entrainement | TS
+@notion retenir | L’essentiel | À retenir
+@notion tableau | Conjonctions et modes | 1. Le tableau à connaître
+@notion si | Le système avec « si » | 2. Le système avec « si »
+@notion cause | Cause ou conséquence | 3. Cause ou conséquence ?
+@notion autrement | Dire autrement | 4. Dire la même chose autrement
+
+? 1 retenir | Quel mot introduit une subordonnée circonstancielle ?
++ une conjonction de subordination
+- un pronom relatif | Il introduit une relative.
+- une conjonction de coordination | Elle relie des propositions de même rang.
+- un article | Il accompagne un nom.
+= Quand, parce que, afin que, bien que, si…
+
+? 1 tableau | « Afin que » exprime :
++ le but
+- la cause | On dit parce que, puisque.
+- le temps | On dit quand, lorsque.
+- la condition | On dit si, à condition que.
+= Pour que et afin que sont suivis du subjonctif.
+
+? 1 tableau | « Bien que » exprime :
++ la concession
+- la cause | On dit parce que.
+- la conséquence | On dit si bien que.
+- le but | On dit pour que.
+= Bien qu’il soit malade, il travaille.
+
+? 2 tableau | Complétez : « Bien qu’il … fatigué, il continue. »
++ soit
+- est | Bien que demande le subjonctif.
+- sera | Bien que demande le subjonctif.
+- serait | Bien que demande le subjonctif, pas le conditionnel.
+= Bien que + subjonctif.
+
+? 2 tableau | Laquelle de ces conjonctions est suivie de l’indicatif ?
++ après que
+- avant que | Elle est suivie du subjonctif.
+- pour que | Elle est suivie du subjonctif.
+- quoique | Elle est suivie du subjonctif.
+= On dit : après qu’il est parti. C’est un piège classique.
+
+? 1 si | Complétez : « Si tu travailles, tu … »
++ réussiras
+- réussirais | Avec si + présent, la principale est au futur.
+- aurais réussi | Il faudrait « si tu avais travaillé ».
+- réussissais | On met le futur.
+= Si + présent → futur.
+
+? 1 si | Quelle phrase est correcte ?
++ Si j’avais de l’argent, j’achèterais un vélo.
+- Si j’aurais de l’argent, j’achèterais un vélo. | Jamais de conditionnel après « si ».
+- Si j’avais de l’argent, j’achèterai un vélo. | Avec l’imparfait, on met le conditionnel : achèterais.
+- Si j’ai de l’argent, j’achèterais un vélo. | Avec le présent, on met le futur.
+= Si + imparfait → conditionnel présent.
+
+? 3 si | Complétez : « Si tu étais venu, tu l’… »
++ aurais vu
+- verras | Il faudrait « si tu viens ».
+- verrais | Il faudrait « si tu venais ».
+- avais vu | La principale est au conditionnel passé.
+= Si + plus-que-parfait → conditionnel passé : c’est trop tard.
+
+? 2 cause | Dans « Il est malade, si bien qu’il est absent », la subordonnée exprime :
++ la conséquence
+- la cause | La cause est « il est malade ».
+- le but | Il n’est pas absent exprès.
+- la condition | Il n’y a pas de « si » de condition.
+= Si bien que introduit le résultat.
+
+? 1 cause | Transformez en cause : « Il pleut, donc je reste. »
++ Je reste parce qu’il pleut.
+- Je reste si bien qu’il pleut. | La pluie serait la conséquence.
+- Il pleut parce que je reste. | On inverse la cause et la conséquence.
+- Je reste pour qu’il pleuve. | Ce serait un but.
+= La cause est la pluie.
+
+? 2 autrement | Remplacez la subordonnée : « Bien qu’il soit fatigué, il court. »
++ Malgré sa fatigue, il court.
+- À cause de sa fatigue, il court. | Ce serait une cause.
+- Grâce à sa fatigue, il court. | Ce serait une cause positive.
+- Pour sa fatigue, il court. | Ce serait un but.
+= Bien que + phrase = malgré + nom.
+
+? 2 autrement | Remplacez la subordonnée : « Quand il arriva, tous se levèrent. »
++ À son arrivée, tous se levèrent.
+- Malgré son arrivée, tous se levèrent. | Ce serait une concession.
+- Pour son arrivée, tous se levèrent. | Ce serait un but.
+- Sans son arrivée, tous se levèrent. | Ce serait une condition ou un manque.
+= On remplace le verbe par un nom de la même famille : arriver → arrivée.
+
+@chapitre conjugaison | La conjugaison | fiches/troisieme-francais/conjugaison.html | fiches/troisieme-francais/conjugaison.html#entrainement | CJ
+@notion retenir | L’essentiel | À retenir
+@notion terminaisons | Les terminaisons | 1. Les terminaisons
+@notion simple | Le passé simple | 2. Le passé simple
+@notion verbes | Les verbes à connaître | 3. Les verbes à connaître
+@notion imparfait | Imparfait ou passé simple | 4. Imparfait ou passé simple ?
+@notion composes | Les temps composés | 5. Les temps composés
+
+? 1 simple | Mettez « chanter » au passé simple : « ils … »
++ chantèrent
+- chantirent | Les verbes en -er font -èrent.
+- chantaient | C’est l’imparfait.
+- ont chanté | C’est le passé composé.
+= Verbes en -er : -ai, -as, -a, -âmes, -âtes, -èrent.
+
+? 1 verbes | Mettez « être » au passé simple : « il … »
++ fut
+- fût | Avec l’accent, c’est le subjonctif imparfait.
+- était | C’est l’imparfait.
+- fit | C’est le verbe faire.
+= Il fut, ils furent.
+
+? 2 simple | Mettez « venir » au passé simple : « il … »
++ vint
+- vena | Ce n’est pas un verbe du premier groupe.
+- vit | C’est le verbe voir.
+- venait | C’est l’imparfait.
+= Il vint, ils vinrent. De même : il tint.
+
+? 1 verbes | Mettez « aller » au futur : « nous … »
++ irons
+- allerons | Aller est irrégulier : ir-.
+- irions | C’est le conditionnel présent.
+- allons | C’est le présent.
+= J’irai, tu iras, il ira, nous irons.
+
+? 2 verbes | Mettez au subjonctif présent : « Il faut que tu … tes devoirs. » (faire)
++ fasses
+- fais | C’est l’indicatif présent.
+- feras | C’est le futur.
+- faisais | C’est l’imparfait.
+= Que je fasse, que tu fasses, qu’il fasse.
+
+? 2 verbes | Mettez au subjonctif présent : « Je veux qu’il … la vérité. » (savoir)
++ sache
+- sait | C’est l’indicatif présent.
+- saura | C’est le futur.
+- save | Cette forme n’existe pas.
+= Que je sache, qu’il sache, que nous sachions.
+
+? 1 terminaisons | « Je viendrais si je pouvais. » À quel temps est « viendrais » ?
++ conditionnel présent
+- futur simple | Le futur est « viendrai », sans s.
+- imparfait | L’imparfait est « venais ».
+- subjonctif présent | Le subjonctif est « vienne ».
+= Astuce : remplacer par « nous viendrions ».
+
+? 1 imparfait | Quel temps emploie-t-on pour décrire le décor dans un récit au passé ?
++ l’imparfait
+- le passé simple | Il exprime les actions qui se suivent.
+- le futur | Il parle de l’avenir.
+- l’impératif | Il exprime un ordre.
+= Le soleil brillait (décor). Soudain, un cri retentit (action).
+
+? 1 composes | « J’avais fini » est :
++ au plus-que-parfait
+- au passé composé | Ce serait « j’ai fini ».
+- au futur antérieur | Ce serait « j’aurai fini ».
+- à l’imparfait | Ce serait « je finissais ».
+= Auxiliaire à l’imparfait + participe passé.
+
+? 2 composes | Dans « Il aurait dû partir », « aurait dû » est :
++ au conditionnel passé
+- au futur antérieur | Ce serait « aura dû ».
+- au plus-que-parfait | Ce serait « avait dû ».
+- au conditionnel présent | Ce serait « devrait ».
+= Auxiliaire au conditionnel présent + participe passé.
+
+? 1 retenir | Quel mode sert à donner un ordre ?
++ l’impératif
+- l’indicatif | Il présente une action comme réelle.
+- le conditionnel | Il exprime une condition ou une politesse.
+- l’infinitif seulement | C’est surtout l’impératif : « Sors ! ».
+= Il n’a que trois personnes : sors, sortons, sortez.
+
+? 3 simple | Quelle forme est correcte au passé simple ?
++ nous chantâmes
+- nous chantames | Il manque l’accent circonflexe.
+- nous chantèrent | C’est la terminaison de « ils ».
+- nous chantions | C’est l’imparfait.
+= Nous et vous prennent un accent circonflexe : -âmes, -âtes.
+
+@chapitre voix | Voix active et voix passive | fiches/troisieme-francais/voix.html | fiches/troisieme-francais/voix.html#entrainement | VX
+@notion retenir | L’essentiel | À retenir
+@notion transformation | La transformation | 1. La transformation
+@notion temps | Garder le même temps | 2. Garder le même temps
+@notion on | Le cas de « on » | 3. Le cas de « on »
+@notion confondre | Ne pas confondre | 4. Ne pas confondre
+
+? 1 retenir | Quel complément de la phrase active devient sujet au passif ?
++ le COD
+- le COI | Un verbe sans COD ne se met pas au passif.
+- le complément de lieu | Il ne change pas de fonction.
+- l’attribut | Le verbe être n’a pas de passif.
+= Le maçon construit la maison → La maison est construite par le maçon.
+
+? 1 transformation | Mettez au passif : « Le chat mange la souris. »
++ La souris est mangée par le chat.
+- La souris mange le chat. | Le sens est inversé.
+- La souris a été mangée par le chat. | Le verbe actif est au présent.
+- La souris est mangé par le chat. | Le participe s’accorde avec « la souris ».
+= Être au présent + participe accordé.
+
+? 1 temps | Mettez au passif : « Ali lavait la voiture. »
++ La voiture était lavée par Ali.
+- La voiture est lavée par Ali. | Le verbe actif est à l’imparfait.
+- La voiture a été lavée par Ali. | C’est le passé composé.
+- La voiture fut lavée par Ali. | C’est le passé simple.
+= Imparfait → était + participe passé.
+
+? 2 temps | Mettez au passif : « Le maire a ouvert la séance. »
++ La séance a été ouverte par le maire.
+- La séance était ouverte par le maire. | Le verbe actif est au passé composé.
+- La séance est ouverte par le maire. | Ce serait le présent.
+- La séance a ouvert le maire. | Le sens est inversé.
+= Passé composé → a été + participe passé.
+
+? 2 temps | Mettez au passif : « Les élèves planteront des arbres. »
++ Des arbres seront plantés par les élèves.
+- Des arbres sont plantés par les élèves. | Le verbe actif est au futur.
+- Des arbres seraient plantés par les élèves. | C’est le conditionnel.
+- Des arbres planteront les élèves. | Il manque l’auxiliaire être.
+= Futur → seront + participe passé.
+
+? 2 on | Mettez au passif : « On a volé le vélo. »
++ Le vélo a été volé.
+- Le vélo a été volé par on. | On supprime « on » : on ne sait pas qui.
+- Le vélo a volé. | Il manque « été ».
+- Le vélo est volé. | Le verbe actif est au passé composé.
+= Avec « on », il n’y a pas de complément d’agent.
+
+? 1 retenir | Quel verbe ne peut PAS se mettre au passif ?
++ dormir
+- laver | Il a un COD : laver quelque chose.
+- manger | Il a un COD : manger quelque chose.
+- construire | Il a un COD : construire quelque chose.
+= On ne dort pas quelque chose : pas de COD, pas de passif.
+
+? 3 confondre | Quelle phrase est au passif ?
++ La porte est fermée par le gardien.
+- Elle est partie hier. | C’est un passé composé actif.
+- Il est venu ce matin. | C’est un passé composé actif.
+- Le ciel est bleu. | « Bleu » est attribut du sujet.
+= On peut dire : le gardien ferme la porte.
+
+? 1 transformation | Comment s’appelle « par le maçon » dans « La maison est construite par le maçon » ?
++ complément d’agent
+- COD | La phrase est au passif.
+- complément du nom | Il dépend du verbe.
+- complément de lieu | Le maçon est une personne.
+= Il fait l’action : il était sujet à la voix active.
+
+? 2 transformation | Mettez à l’actif : « Le voleur fut arrêté par la police. »
++ La police arrêta le voleur.
+- La police arrête le voleur. | « Fut arrêté » est au passé simple.
+- Le voleur arrêta la police. | Le sens est inversé.
+- La police a arrêté le voleur. | « Fut arrêté » donne le passé simple, pas le passé composé.
+= On garde le temps : fut arrêté → arrêta.
+
+? 3 temps | Mettez au passif : « Il faut que le médecin examine l’enfant. »
++ Il faut que l’enfant soit examiné par le médecin.
+- Il faut que l’enfant est examiné par le médecin. | Il faut le subjonctif : soit.
+- Il faut que l’enfant sera examiné par le médecin. | Il faut le subjonctif : soit.
+- Il faut que l’enfant examine le médecin. | Le sens est inversé.
+= Subjonctif présent → soit + participe passé.
+
+? 2 on | Dans « Il est aimé de tous », quelle est la fonction de « de tous » ?
++ complément d’agent
+- complément du nom | Il dépend du verbe « est aimé ».
+- COI | À l’actif, on dit : tous l’aiment.
+- complément circonstanciel de lieu | Ce n’est pas un lieu.
+= Le complément d’agent peut être introduit par « de ».
+
+@chapitre discours | Discours direct et indirect | fiches/troisieme-francais/discours.html | fiches/troisieme-francais/discours.html#entrainement | DI
+@notion retenir | L’essentiel | À retenir
+@notion types | Selon le type de phrase | 1. Transformer selon le type de phrase
+@notion temps | La concordance des temps | 2. La concordance des temps
+@notion mots | Temps et lieu | 3. Les mots de temps et de lieu
+
+? 1 retenir | À quoi reconnaît-on le discours direct ?
++ aux deux-points et aux guillemets
+- au mot « que » | Il introduit le discours indirect.
+- à l’absence de verbe | Il y a un verbe de parole.
+- au passé simple | Le temps n’est pas l’indice.
+= Les paroles sont rapportées telles quelles.
+
+? 1 types | Mettez au discours indirect : « Il dit : “Je pars.” »
++ Il dit qu’il part.
+- Il dit que je pars. | « Je » devient « il ».
+- Il dit : qu’il part. | On supprime les deux-points.
+- Il dit qu’il partait. | Le verbe « dit » est au présent : le temps ne change pas.
+= On change la personne et on ajoute « que ».
+
+? 1 types | Mettez au discours indirect : « Il me demande : “Pars-tu ?” »
++ Il me demande si je pars.
+- Il me demande est-ce que je pars. | On emploie « si ».
+- Il me demande que je pars. | Pour une question, on emploie « si ».
+- Il me demande si je pars ? | Le point d’interrogation disparaît.
+= Question à laquelle on répond oui ou non → si.
+
+? 2 types | Mettez au discours indirect : « Elle me demande : “Qu’est-ce que tu fais ?” »
++ Elle me demande ce que je fais.
+- Elle me demande qu’est-ce que je fais. | « Qu’est-ce que » devient « ce que ».
+- Elle me demande si je fais. | On demande quoi : ce que.
+- Elle me demande ce qui je fais. | « Ce qui » est sujet.
+= Qu’est-ce que → ce que. Qu’est-ce qui → ce qui.
+
+? 1 types | Mettez au discours indirect : « Il me dit : “Sors !” »
++ Il me dit de sortir.
+- Il me dit que je sors. | Un ordre devient de + infinitif.
+- Il me dit sors. | Il manque « de » et l’infinitif.
+- Il me dit si je sors. | Ce n’est pas une question.
+= Impératif → de + infinitif.
+
+? 2 temps | « Il a dit : “Je viendrai.” » devient :
++ Il a dit qu’il viendrait.
+- Il a dit qu’il viendra. | Après un verbe au passé, le futur devient conditionnel.
+- Il a dit qu’il venait. | C’est pour « je viens ».
+- Il a dit qu’il était venu. | C’est pour « je suis venu ».
+= Futur → conditionnel présent.
+
+? 2 temps | « Elle a dit : “Je suis malade.” » devient :
++ Elle a dit qu’elle était malade.
+- Elle a dit qu’elle est malade. | Au BFEM, on applique la concordance : imparfait.
+- Elle a dit qu’elle sera malade. | Le présent ne devient pas futur.
+- Elle a dit qu’elle avait été malade. | C’est pour le passé composé.
+= Présent → imparfait.
+
+? 3 temps | « Il a dit : “J’ai fini.” » devient :
++ Il a dit qu’il avait fini.
+- Il a dit qu’il a fini. | Après un verbe au passé, le temps recule.
+- Il a dit qu’il finissait. | C’est pour « je finis ».
+- Il a dit qu’il finirait. | C’est pour « je finirai ».
+= Passé composé → plus-que-parfait.
+
+? 1 mots | Dans un récit au passé, « demain » devient :
++ le lendemain
+- la veille | C’est pour « hier ».
+- ce jour-là | C’est pour « aujourd’hui ».
+- alors | C’est pour « maintenant ».
+= Hier → la veille ; aujourd’hui → ce jour-là ; demain → le lendemain.
+
+? 1 mots | Dans un récit au passé, « hier » devient :
++ la veille
+- le lendemain | C’est pour « demain ».
+- la semaine suivante | C’est pour « la semaine prochaine ».
+- là | C’est pour « ici ».
+= La veille : le jour d’avant.
+
+? 3 mots | « Il a dit : “Je partirai demain avec mon frère.” » devient :
++ Il a dit qu’il partirait le lendemain avec son frère.
+- Il a dit qu’il partira demain avec son frère. | Le temps et « demain » changent aussi.
+- Il a dit qu’il partirait le lendemain avec mon frère. | « Mon » devient « son ».
+- Il a dit qu’il partait la veille avec son frère. | « Demain » devient « le lendemain ».
+= Trois changements : le temps, la personne, le mot de temps.
+
+? 2 retenir | Mettez au discours direct : « Il demande où je vais. »
++ Il demande : « Où vas-tu ? »
+- Il demande : « Où je vais. » | On parle à quelqu’un : tu.
+- Il demande où vas-tu. | Il manque les deux-points et les guillemets.
+- Il demande : « Si tu vas ? » | La question porte sur le lieu.
+= On remet les deux-points, les guillemets et le point d’interrogation.
+
+@chapitre phrases | Types et formes de phrases | fiches/troisieme-francais/phrases.html | fiches/troisieme-francais/phrases.html#entrainement | TF RL
+@notion types | Les quatre types | 1. Les quatre types
+@notion interrogation | L’interrogation | 2. L’interrogation
+@notion negation | La négation | 3. La négation
+@notion impersonnelle | La forme impersonnelle | 4. La forme impersonnelle
+@notion relief | La mise en relief | 5. La mise en relief
+
+? 1 types | Quel est le type de « Pars à huit heures. » ?
++ injonctif
+- déclaratif | On donne ici un ordre, pas une information.
+- interrogatif | Il n’y a pas de question.
+- exclamatif | On n’exprime pas un sentiment.
+= La phrase injonctive donne un ordre ou un conseil.
+
+? 1 types | Quel est le type de « Que ce car est vieux ! » ?
++ exclamatif
+- interrogatif | Il y a un point d’exclamation, pas de question.
+- injonctif | Il n’y a pas d’ordre.
+- déclaratif | On exprime un sentiment.
+= La phrase exclamative exprime un sentiment.
+
+? 2 types | La négation est :
++ une forme de phrase
+- un type de phrase | Il n’y a que quatre types.
+- un mode du verbe | L’indicatif est un mode.
+- une nature de mot | « Adverbe » est une nature.
+= Types : déclaratif, interrogatif, injonctif, exclamatif. La négation est une forme.
+
+? 1 interrogation | Laquelle de ces questions est totale ?
++ Viens-tu demain ?
+- Quand viens-tu ? | Elle porte sur le temps : elle est partielle.
+- Où vas-tu ? | Elle porte sur le lieu : elle est partielle.
+- Qui est venu ? | Elle porte sur la personne : elle est partielle.
+= On répond par oui ou par non à une question totale.
+
+? 2 interrogation | Laquelle de ces questions est au registre soutenu ?
++ Viens-tu ?
+- Est-ce que tu viens ? | C’est le registre courant.
+- Tu viens ? | C’est le registre familier.
+- Tu viens ou quoi ? | C’est très familier.
+= L’inversion du sujet marque le registre soutenu.
+
+? 1 negation | Mettez à la forme négative : « Il a tout vu. »
++ Il n’a rien vu.
+- Il n’a pas tout vu. | Cela veut dire qu’il a vu une partie.
+- Il a rien vu. | Il manque « n’ » à l’écrit.
+- Il n’a vu personne. | « Personne » est le contraire de « tout le monde ».
+= Tout → rien ; quelqu’un → personne ; toujours → jamais.
+
+? 2 negation | « Il ne mange que du riz » veut dire :
++ Il mange seulement du riz
+- Il ne mange pas de riz | « Ne… que » n’est pas une vraie négation.
+- Il mange de tout | C’est le contraire.
+- Il n’aime pas le riz | On parle de ce qu’il mange.
+= Ne… que = seulement : c’est une restriction.
+
+? 1 impersonnelle | Quelle phrase est à la forme impersonnelle ?
++ Il faut partir.
+- Il court vite. | « Il » désigne une personne.
+- Il mange du riz. | « Il » désigne une personne.
+- Il est mon frère. | « Il » désigne une personne.
+= Dans « il faut, il pleut », « il » ne désigne personne.
+
+? 3 impersonnelle | Dans « Il est arrivé deux lettres », quel est le sujet réel ?
++ deux lettres
+- il | C’est le sujet grammatical.
+- arrivé | C’est une partie du verbe.
+- il n’y en a pas | Ce sont les lettres qui sont arrivées.
+= Qu’est-ce qui est arrivé ? Deux lettres.
+
+? 1 relief | Mettez « Awa » en relief : « Awa a gagné la course. »
++ C’est Awa qui a gagné la course.
+- Awa a-t-elle gagné la course ? | C’est une question.
+- La course a été gagnée par Awa. | C’est la voix passive.
+- Awa n’a pas gagné la course. | C’est la forme négative.
+= C’est… qui met en relief le sujet.
+
+? 2 relief | Mettez « la course » en relief : « Awa a gagné la course. »
++ C’est la course qu’Awa a gagnée.
+- C’est la course qui a gagné Awa. | Le sens change.
+- Awa gagne la course. | Le temps change, sans mise en relief.
+- C’est Awa qui a gagné la course. | On met en relief Awa.
+= C’est… que met en relief un complément. Le participe s’accorde.
+
+? 2 relief | « La course, Awa l’a gagnée. » Quel procédé met « la course » en relief ?
++ le détachement avec reprise par un pronom
+- la voix passive | Le sujet fait toujours l’action.
+- le présentatif c’est… que | Il n’y a pas « c’est ».
+- la négation | La phrase est affirmative.
+= « La course » est placée en tête et reprise par « l’ ».
+
+@chapitre accords | Les accords | fiches/troisieme-francais/accords.html | fiches/troisieme-francais/accords.html#entrainement | 
+@notion verbe | Le verbe et son sujet | 1. Le verbe et son sujet
+@notion participe | Le participe passé | 2. Le participe passé
+@notion pronominaux | Les verbes pronominaux | 3. Les verbes pronominaux
+@notion adjectif | L’adjectif | 4. L’adjectif
+@notion pluriel | Le pluriel des noms | 5. Le pluriel des noms
+
+? 1 verbe | Complétez : « Les fleurs du jardin … bon. »
++ sentent
+- sent | Le sujet est « les fleurs », pas « le jardin ».
+- sentes | C’est la terminaison de « tu » au subjonctif.
+- senti | C’est le participe passé.
+= On cherche le sujet : qu’est-ce qui sent bon ? Les fleurs.
+
+? 2 verbe | Complétez : « C’est moi qui … gagné. »
++ ai
+- a | « Qui » remplace « moi » : première personne.
+- as | C’est la deuxième personne.
+- est | On dit « j’ai gagné ».
+= C’est moi qui ai, c’est toi qui as.
+
+? 1 participe | Complétez : « Elles sont … hier. »
++ parties
+- partis | Le sujet est féminin pluriel.
+- parti | Avec être, le participe s’accorde.
+- partie | Le sujet est au pluriel.
+= Avec être, on accorde avec le sujet.
+
+? 1 participe | Complétez : « Elle a … des fleurs. »
++ cueilli
+- cueillie | Avec avoir, pas d’accord avec le sujet.
+- cueillies | Le COD est placé après le verbe.
+- cueillis | Le COD est placé après, et « fleurs » est féminin.
+= COD après le verbe : pas d’accord.
+
+? 2 participe | Complétez : « Les fleurs qu’elle a … sont belles. »
++ cueillies
+- cueilli | Le COD « que » (les fleurs) est placé avant.
+- cueillie | « Fleurs » est au pluriel.
+- cueillis | « Fleurs » est féminin.
+= Avec avoir, on accorde avec le COD placé avant.
+
+? 3 pronominaux | Complétez : « Elle s’est … les mains. »
++ lavé
+- lavée | Le COD « les mains » est placé après.
+- lavées | Le COD est placé après le verbe.
+- laver | Après « est », on met le participe passé.
+= Elle s’est lavée, mais elle s’est lavé les mains.
+
+? 3 pronominaux | Complétez : « Elles se sont … au téléphone. »
++ parlé
+- parlées | On parle à quelqu’un : « se » est COI.
+- parlés | « Se » est COI : pas d’accord.
+- parler | Après « sont », on met le participe passé.
+= Parler à : pas de COD, donc pas d’accord.
+
+? 1 adjectif | Complétez : « un pagne et une robe … »
++ neufs
+- neuves | Un masculin et un féminin donnent un masculin pluriel.
+- neuve | Il y a deux noms.
+- neuf | Il y a deux noms.
+= Masculin + féminin = masculin pluriel.
+
+? 2 adjectif | Quelle orthographe est correcte ?
++ des robes marron
+- des robes marrons | « Marron » vient d’un nom : il est invariable.
+- des robes marronnes | Cette forme n’existe pas.
+- des robe marron | Le nom « robes » est au pluriel.
+= Marron et orange ne changent pas. Mais on écrit : des robes roses.
+
+? 2 adjectif | Quelle orthographe est correcte ?
++ une demi-heure
+- une demie-heure | Devant le nom, « demi » est invariable.
+- une demi heure et demi | L’expression n’est pas correcte.
+- une demie heure | Il faut « demi » et un trait d’union.
+= Mais on écrit : deux heures et demie.
+
+? 1 pluriel | Quel est le pluriel de « cheval » ?
++ chevaux
+- chevals | Les noms en -al font -aux.
+- chevaus | On écrit -aux avec un x.
+- cheveux | C’est le pluriel de « cheveu ».
+= Mais : des bals, des festivals, des carnavals.
+
+? 2 pluriel | Lequel de ces noms prend un x au pluriel ?
++ genou
+- clou | On écrit : des clous.
+- trou | On écrit : des trous.
+- cou | On écrit : des cous.
+= Bijou, caillou, chou, genou, hibou, joujou, pou.
+
+@chapitre homophones | Les homophones | fiches/troisieme-francais/homophones.html | fiches/troisieme-francais/homophones.html#entrainement | 
+@notion frequents | Les plus fréquents | 1. Les plus fréquents
+@notion tout | Tout, quelque, même | 2. Tout, quelque, même
+@notion noms | Les noms qui se ressemblent | 3. Les noms qui se ressemblent
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 frequents | Complétez : « Il … faim, il va … Matam. »
++ a / à
+- à / a | On dit « il avait faim » : c’est « a ».
+- a / a | On ne peut pas dire « il va avait Matam ».
+- à / à | On dit « il avait faim » : c’est « a ».
+= A = avait. Sinon, on écrit à.
+
+? 1 frequents | Complétez : « … frère et lui … là. »
++ Son / sont
+- Sont / son | « Sont » se remplace par « étaient ».
+- Son / son | « Lui étaient là » : il faut « sont ».
+- Sont / sont | « Mon frère » : il faut « son ».
+= Son = mon. Sont = étaient.
+
+? 1 frequents | Complétez : « … garçon … lave. »
++ Ce / se
+- Se / ce | Devant un nom, on écrit « ce ».
+- Ce / ce | Devant le verbe, on dit « je me lave » : il faut « se ».
+- Se / se | Devant un nom, on écrit « ce ».
+= Ce + nom ; se + verbe.
+
+? 2 frequents | Complétez : « Il aime … parents. » (les siens)
++ ses
+- ces | « Ces » sert à montrer : ces arbres-là.
+- c’est | Il veut dire « cela est ».
+- s’est | Il est suivi d’un participe passé.
+= Ses = les siens. Ces = ceux-là.
+
+? 2 frequents | Complétez : « … lui qui … levé. »
++ C’est / s’est
+- S’est / c’est | « Cela est lui » : il faut « c’est ».
+- C’est / c’est | On dit « je me suis levé » : il faut « s’est ».
+- Ces / ses | Il faut un verbe.
+= C’est = cela est. S’est = me suis.
+
+? 1 frequents | Complétez : « … vas-tu ? À Thiès … à Mbour ? »
++ Où / ou
+- Ou / où | Pour un lieu, on met l’accent.
+- Où / où | « Ou bien à Mbour » : pas d’accent.
+- Ou / ou | Pour un lieu, on met l’accent.
+= Ou = ou bien. Où = lieu ou temps.
+
+? 2 frequents | Complétez : « Je … parle de … enfants. »
++ leur / leurs
+- leurs / leurs | Devant un verbe, « leur » ne prend jamais de s.
+- leur / leur | « Enfants » est au pluriel.
+- leurs / leur | C’est l’inverse.
+= Leur + verbe = lui. Leurs + nom au pluriel.
+
+? 2 frequents | Complétez : « Il … dormir un … »
++ peut / peu
+- peu / peut | « Il pouvait » : il faut « peut ».
+- peux / peu | « Peux » va avec je ou tu.
+- peut / peut | « Un peu » : une petite quantité.
+= Peut = pouvait. Peu = pas beaucoup.
+
+? 2 tout | Complétez : « Il vient … les jours. »
++ tous
+- tout | « Les jours » est masculin pluriel.
+- toutes | « Jours » est masculin.
+- toute | « Jours » est masculin pluriel.
+= Devant un nom, « tout » s’accorde.
+
+? 3 tout | Complétez : « … soit ton choix, je t’aiderai. »
++ Quel que
+- Quelque | Devant le verbe être, on écrit en deux mots.
+- Quelle que | « Choix » est masculin.
+- Quels que | « Choix » est ici au singulier.
+= Quel que + être : quel s’accorde avec le sujet.
+
+? 1 noms | Complétez : « Le … a reçu les pêcheurs près de la … »
++ maire / mer
+- mère / maire | On parle du chef de la commune et de l’océan.
+- mer / mère | On parle du chef de la commune et de l’océan.
+- maire / mère | Les pêcheurs travaillent près de la mer.
+= La mer (eau), la mère (maman), le maire (commune).
+
+? 1 pieges | Quelle orthographe est correcte ?
++ quand même
+- comme même | C’est une faute fréquente : on dit « quand même ».
+- quant même | « Quant » est suivi de « à ».
+- quand mêmes | « Même » est ici invariable.
+= De même, on écrit malgré et parmi, sans s.
+
+@chapitre mots | Former les mots | fiches/troisieme-francais/former-mots.html | fiches/troisieme-francais/former-mots.html#entrainement | FM SA
+@notion retenir | L’essentiel | À retenir
+@notion derivation | La dérivation | 1. La dérivation
+@notion composition | La composition | 2. La composition et les autres procédés
+@notion synonymes | Synonymes et autres relations | 3. Synonymes, antonymes, homonymes, paronymes
+
+? 1 retenir | Comment appelle-t-on l’élément placé avant le radical ?
++ le préfixe
+- le suffixe | Il est placé après le radical.
+- la terminaison | Elle est à la fin du mot.
+- l’article | C’est un mot placé devant le nom.
+= Préfixe + radical + suffixe : in- + cess- + -ant.
+
+? 1 derivation | Quel est le sens du préfixe dans « refaire » ?
++ de nouveau
+- le contraire | Ce serait « défaire ».
+- avant | C’est le sens de pré- : prévenir.
+- au-dessus | C’est le sens de sur- : surcharge.
+= Re- veut dire « de nouveau ».
+
+? 1 derivation | Quel est le contraire de « lisible », formé avec un préfixe ?
++ illisible
+- inlisible | Devant l, « in- » devient « il- ».
+- délisible | Ce mot n’existe pas.
+- relisible | Re- veut dire « de nouveau ».
+= In- devient il-, im-, ir- : illisible, impossible, irréel.
+
+? 1 derivation | Quel suffixe forme un adjectif qui veut dire « que l’on peut laver » ?
++ -able
+- -ment | Il forme un adverbe ou un nom.
+- -eur | Il forme le nom de celui qui agit.
+- -ette | Il forme un diminutif.
+= Laver → lavable.
+
+? 2 derivation | Que veut dire « maisonnette » ?
++ petite maison
+- grande maison | -ette marque la petite taille.
+- maison ancienne | -ette ne parle pas de l’âge.
+- maçon | C’est un métier.
+= Les suffixes -et et -ette sont des diminutifs.
+
+? 2 retenir | Lequel de ces mots est de la même famille que « terre » ?
++ enterrer
+- terrible | Il vient d’un mot qui veut dire « effrayer ».
+- terreur | Il vient d’un mot qui veut dire « effrayer ».
+- sol | C’est un synonyme, pas un mot de la famille.
+= Une famille partage le même radical et une idée commune.
+
+? 1 synonymes | Quel est un synonyme de « peur » ?
++ crainte
+- courage | C’est un contraire.
+- peureux | C’est un mot de la même famille, pas un synonyme.
+- pleur | Il ressemble seulement par le son.
+= Un synonyme a un sens proche et la même nature.
+
+? 1 synonymes | Quel est l’antonyme de « patient » ?
++ impatient
+- patience | C’est un nom de la même famille.
+- malade | Un patient est parfois un malade, mais ce n’est pas le contraire.
+- calme | C’est plutôt un synonyme.
+= Antonyme : mot de sens contraire.
+
+? 2 synonymes | « Allusion » et « illusion » sont :
++ des paronymes
+- des synonymes | Leur sens est différent.
+- des homonymes | Ils ne se prononcent pas exactement pareil.
+- des antonymes | Leur sens n’est pas contraire.
+= Les paronymes se ressemblent, mais n’ont pas le même sens.
+
+? 2 synonymes | « Saut », « seau » et « sot » sont :
++ des homonymes
+- des paronymes | Ils se prononcent exactement pareil.
+- des synonymes | Leur sens est différent.
+- de la même famille | Ils n’ont pas le même radical.
+= Même son, sens différents.
+
+? 2 composition | Que veut dire « géographie », formé de « géo » et « graphie » ?
++ description de la Terre
+- étude de la vie | C’est la biologie.
+- mesure de la chaleur | C’est la thermométrie.
+- écriture à la main | « Géo » veut dire terre.
+= Géo : terre. Graphie : écriture, description.
+
+? 3 synonymes | Choisissez le bon mot : « L’orage est … : il va éclater. »
++ imminent
+- éminent | Il veut dire « remarquable ».
+- immense | Il parle de la taille.
+- innocent | Il veut dire « non coupable ».
+= Imminent : qui va arriver tout de suite. Éminent : remarquable.
+
+@chapitre sens | Le sens des mots et les figures | fiches/troisieme-francais/sens-figures.html | fiches/troisieme-francais/sens-figures.html#entrainement | VS LX
+@notion retenir | L’essentiel | À retenir
+@notion propre | Sens propre et figuré | 1. Sens propre et sens figuré
+@notion champ | Le champ lexical | 2. Le champ lexical
+@notion figures | Les figures | 3. Les principales figures
+@notion analyser | Analyser une comparaison | 4. Analyser une comparaison
+
+? 1 propre | Dans quelle phrase « dévorer » est-il au sens figuré ?
++ Elle dévore ce roman.
+- Le lion dévore sa proie. | C’est le sens propre : manger.
+- Le chien dévore la viande. | C’est le sens propre : manger.
+- Les hyènes dévorent la gazelle. | C’est le sens propre : manger.
+= On ne mange pas un livre : on le lit très vite.
+
+? 1 retenir | Un mot qui a plusieurs sens est :
++ polysémique
+- invariable | Il ne change pas de forme.
+- homonyme | Les homonymes sont des mots différents.
+- composé | Il est formé de plusieurs mots.
+= Exemple : « cœur ». Le contexte aide à choisir le sens.
+
+? 1 champ | « Tonnerre, éclair, averse » forment le champ lexical :
++ de l’orage
+- de la guerre | On aurait soldat, arme, combat.
+- de l’école | On aurait élève, cahier, classe.
+- de la joie | On aurait rire, fête, bonheur.
+= Un champ lexical réunit des mots autour d’une même idée.
+
+? 1 figures | « Les rues se croisent comme des serpents. » C’est :
++ une comparaison
+- une métaphore | Il y a un mot-outil : « comme ».
+- une hyperbole | On n’exagère pas.
+- un euphémisme | On n’adoucit rien.
+= Un mot-outil (comme, tel, pareil à) : comparaison.
+
+? 1 figures | « Cette rue est un serpent. » C’est :
++ une métaphore
+- une comparaison | Il n’y a pas de mot-outil.
+- une anaphore | On ne répète pas un mot en début de phrase.
+- une énumération | Il n’y a pas de liste.
+= On rapproche deux choses sans mot-outil.
+
+? 1 figures | « Le vent chante dans les palmes. » C’est :
++ une personnification
+- une hyperbole | On n’exagère pas.
+- une antithèse | On n’oppose pas deux idées.
+- un euphémisme | On n’adoucit rien.
+= Chanter est une action humaine donnée au vent.
+
+? 1 figures | « Je meurs de soif. » C’est :
++ une hyperbole
+- un euphémisme | On exagère, on n’adoucit pas.
+- une comparaison | Il n’y a pas de mot-outil.
+- une personnification | On parle déjà d’une personne.
+= Hyperbole : exagération.
+
+? 2 figures | « Il nous a quittés », pour dire « il est mort ». C’est :
++ un euphémisme
+- une hyperbole | On n’exagère pas : on adoucit.
+- une métaphore filée | On n’a qu’une expression adoucie.
+- une anaphore | On ne répète pas.
+= Euphémisme : on adoucit une réalité pénible.
+
+? 2 figures | « Le jour il rit, la nuit il pleure. » C’est :
++ une antithèse
+- une énumération | Il n’y a pas de liste.
+- une ironie | On ne dit pas le contraire de ce que l’on pense.
+- une comparaison | Il n’y a pas de mot-outil.
+= On oppose jour et nuit, rire et pleurer.
+
+? 2 analyser | Dans « Awa court comme une gazelle », quel est le comparant ?
++ une gazelle
+- Awa | C’est le comparé.
+- comme | C’est l’outil de comparaison.
+- court | C’est le point commun.
+= Comparé : Awa. Comparant : une gazelle.
+
+? 3 champ | Quelle est la différence entre champ lexical et champ sémantique ?
++ Le champ sémantique regroupe tous les sens d’un seul mot
+- C’est la même chose | L’un réunit des mots, l’autre des sens.
+- Le champ lexical regroupe les sens d’un mot | C’est l’inverse.
+- Le champ sémantique regroupe des mots qui riment | Il s’agit du sens, pas du son.
+= Champ lexical : plusieurs mots, une idée. Champ sémantique : un mot, plusieurs sens.
+
+? 3 figures | « Bravo, encore en retard ! » dit à un élève. C’est :
++ une ironie
+- un compliment sincère | On veut dire le contraire.
+- une comparaison | Il n’y a pas de mot-outil.
+- une personnification | On parle à une personne.
+= L’ironie dit le contraire de ce que l’on pense.
+
+@chapitre recit | Raconter et décrire | fiches/troisieme-francais/raconter-decrire.html | fiches/troisieme-francais/raconter-decrire.html#entrainement | PC
+@notion retenir | L’essentiel | À retenir
+@notion schema | Le schéma narratif | 1. Le schéma narratif
+@notion point | Le point de vue | 2. Le point de vue
+@notion temps | Les temps du récit | 3. Les temps du récit
+@notion decrire | Décrire | 4. Décrire
+@notion portrait | Le portrait | 5. Le portrait
+
+? 1 schema | Combien d’étapes compte le schéma narratif ?
+N 5
+= Situation initiale, élément perturbateur, péripéties, élément de résolution, situation finale.
+
+? 1 schema | « Un matin, son troupeau disparut. » C’est :
++ l’élément perturbateur
+- la situation initiale | Elle présente le lieu, le temps et les personnages.
+- la situation finale | Elle vient à la fin.
+- l’élément de résolution | Il règle le problème.
+= Un fait change tout et lance l’histoire.
+
+? 1 schema | Que présente la situation initiale ?
++ le lieu, le moment et les personnages
+- la fin de l’histoire | C’est la situation finale.
+- le combat principal | Il fait partie des péripéties.
+- la morale | Elle vient souvent à la fin.
+= « Un berger vivait seul près du fleuve. »
+
+? 1 retenir | Qui raconte l’histoire dans un récit ?
++ le narrateur
+- toujours l’auteur | L’auteur écrit, mais il peut inventer un narrateur.
+- le lecteur | Il lit l’histoire.
+- l’éditeur | Il publie le livre.
+= Le narrateur peut être un personnage de l’histoire.
+
+? 2 point | Le narrateur sait tout, même les pensées de tous les personnages. La focalisation est :
++ zéro
+- interne | On ne connaît que les pensées d’un seul personnage.
+- externe | On ne voit que les gestes et les paroles.
+- impossible | Ce cas est très fréquent.
+= On dit aussi : narrateur omniscient.
+
+? 2 point | Le narrateur décrit seulement ce que l’on peut voir et entendre. La focalisation est :
++ externe
+- interne | On aurait les pensées d’un personnage.
+- zéro | On connaîtrait toutes les pensées.
+- double | Ce n’est pas l’un des trois points de vue.
+= Il observe de l’extérieur, comme une caméra.
+
+? 1 temps | Dans un récit au passé, quel temps emploie-t-on pour les actions qui se suivent ?
++ le passé simple
+- l’imparfait | Il sert au décor et aux habitudes.
+- le futur | Il parle de l’avenir.
+- le conditionnel | Il exprime une condition.
+= « Il prit son sac, ouvrit la porte et sortit. »
+
+? 2 temps | Quel temps exprime une action passée avant une autre action passée ?
++ le plus-que-parfait
+- l’imparfait | Il exprime le décor.
+- le présent | Il ne parle pas du passé.
+- le futur antérieur | Il parle de l’avenir.
+= « Il chercha la clé qu’il avait perdue. »
+
+? 1 decrire | Quels mots servent à organiser une description ?
++ au loin, à droite, au centre
+- car, donc, parce que | Ils servent à argumenter.
+- hier, demain, puis | Ils situent dans le temps.
+- certes, cependant | Ils servent à argumenter.
+= Ce sont des repères de lieu : ils guident le regard.
+
+? 2 decrire | Une description qui montre les sentiments de celui qui regarde est :
++ subjective
+- objective | Elle serait neutre.
+- injonctive | Ce mot concerne un ordre.
+- interrogative | Ce mot concerne une question.
+= Subjective : personnelle. Objective : neutre.
+
+? 1 portrait | Quel élément appartient au portrait moral ?
++ la générosité
+- la taille | C’est le portrait physique.
+- les vêtements | C’est le portrait physique.
+- la couleur des yeux | C’est le portrait physique.
+= Le portrait moral décrit les qualités, les défauts et les habitudes.
+
+? 3 decrire | Quelle phrase évite le mieux les verbes pauvres ?
++ Au centre de la place se dressait un vieux fromager.
+- Il y avait un vieux fromager au centre de la place. | « Il y avait » est une tournure pauvre.
+- Un vieux fromager était au centre de la place. | « Était » est un verbe pauvre.
+- Au centre, on avait un vieux fromager. | « Avait » est un verbe pauvre.
+= On préfère des verbes précis : se dresser, s’étendre, couler, briller.
+
+@chapitre argumenter | Argumenter | fiches/troisieme-francais/argumenter.html | fiches/troisieme-francais/argumenter.html#entrainement | VA JE SO DV
+@notion retenir | L’essentiel | À retenir
+@notion elements | Les éléments | 1. Les éléments
+@notion connecteurs | Les connecteurs | 2. Les connecteurs logiques
+@notion paragraphe | Le paragraphe | 3. Le paragraphe argumentatif
+@notion concession | La concession | 4. La concession
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 elements | Qu’est-ce que la thèse ?
++ l’opinion que l’on défend
+- le sujet dont on parle | C’est le thème.
+- un fait qui illustre | C’est l’exemple.
+- la raison qui appuie l’opinion | C’est l’argument.
+= Thème : le sport à l’école. Thèse : il faut plus de sport à l’école.
+
+? 1 elements | « Dans mon école, l’équipe de lutte apprend la discipline. » C’est :
++ un exemple
+- une thèse | On ne donne pas une opinion générale.
+- un thème | Le thème est un sujet, pas un fait.
+- une conclusion | On ne résume rien.
+= Un exemple est un fait précis.
+
+? 2 pieges | Quelle est la différence entre un argument et un exemple ?
++ L’argument est une raison, l’exemple est un fait qui l’illustre
+- C’est la même chose | On perd des points à les confondre.
+- L’exemple est une raison générale | C’est l’argument.
+- L’argument est toujours un chiffre | Un chiffre est plutôt un exemple.
+= On donne d’abord la raison, puis le fait.
+
+? 1 connecteurs | Quel connecteur exprime la cause ?
++ car
+- donc | Il exprime la conséquence.
+- cependant | Il exprime l’opposition.
+- par exemple | Il annonce une illustration.
+= Car, parce que, en effet, grâce à, à cause de.
+
+? 1 connecteurs | Quel connecteur exprime l’opposition ?
++ cependant
+- ainsi | Il exprime la conséquence ou l’illustration.
+- de plus | Il ajoute une idée.
+- en effet | Il exprime la cause ou l’explication.
+= Mais, cependant, en revanche, au contraire.
+
+? 1 connecteurs | Quel connecteur ajoute un argument ?
++ de plus
+- donc | Il exprime la conséquence.
+- mais | Il exprime l’opposition.
+- en somme | Il annonce la conclusion.
+= D’abord, ensuite, de plus, en outre, enfin.
+
+? 2 connecteurs | Complétez : « Il a beaucoup travaillé, … il a réussi. »
++ c’est pourquoi
+- car | Il introduirait la cause.
+- cependant | Il marquerait une opposition.
+- bien que | Il marquerait une concession.
+= La réussite est la conséquence du travail.
+
+? 2 paragraphe | Dans quel ordre écrit-on un paragraphe argumentatif ?
++ idée, explication, exemple, petite conclusion
+- exemple, conclusion, titre, idée | On commence par l’idée.
+- conclusion, exemple, idée | On termine par la conclusion.
+- question, dialogue, chanson | Ce n’est pas un paragraphe argumentatif.
+= Une seule idée par paragraphe.
+
+? 2 concession | « Certes, le téléphone distrait les élèves, mais il leur permet de chercher des leçons. » C’est :
++ une concession
+- une comparaison | On ne compare pas avec un mot-outil.
+- une énumération | Il n’y a pas de liste.
+- une description | On défend une opinion.
+= On accepte une partie de l’avis contraire, puis on défend le sien.
+
+? 3 retenir | Quelle est la différence entre convaincre et persuader ?
++ Convaincre s’adresse à la raison, persuader aux sentiments
+- C’est la même chose | Les moyens sont différents.
+- Convaincre s’adresse aux sentiments | C’est l’inverse.
+- Persuader, c’est donner des chiffres | Les chiffres parlent à la raison.
+= Un bon texte fait souvent les deux.
+
+? 1 pieges | Quelle phrase faut-il éviter dans un devoir ?
++ Tous les jeunes sont paresseux.
+- Certains jeunes manquent de repères. | Elle est nuancée.
+- Beaucoup de jeunes travaillent dur. | Elle est nuancée.
+- Une partie des jeunes cherche un emploi. | Elle est nuancée.
+= On évite de généraliser : « tous », « toujours », « jamais ».
+
+? 2 elements | « Le sport ferait perdre du temps aux élèves » : l’auteur veut répondre à cette idée. C’est :
++ la thèse adverse
+- sa propre thèse | Il ne la partage pas.
+- un exemple | C’est une opinion, pas un fait précis.
+- le thème | Le thème est le sport à l’école.
+= On la présente pour mieux la discuter.
+
+@chapitre composition | La composition française | fiches/troisieme-francais/composition.html | fiches/troisieme-francais/composition.html#entrainement | OE
+@notion epreuve | L’épreuve | L’épreuve
+@notion temps | Gérer deux heures | 1. Gérer deux heures
+@notion analyser | Analyser le sujet | 2. Analyser le sujet
+@notion intro | L’introduction | 3. L’introduction
+@notion developpement | Le développement | 4. Le développement
+@notion conclusion | La conclusion | 5. La conclusion
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 epreuve | Au BFEM, combien de sujets de composition française faut-il traiter ?
+N 1
+= On choisit un sujet sur deux et on ne traite que celui-là.
+
+? 1 intro | Quelles sont les trois étapes d’une introduction ?
++ amener le sujet, poser le problème, annoncer le plan
+- donner son avis, saluer, conclure | Ce ne sont pas les étapes attendues.
+- citer trois exemples | Les exemples vont dans le développement.
+- résumer tout le devoir | On annonce seulement le plan.
+= Elle s’écrit en un seul paragraphe.
+
+? 1 intro | Qu’est-ce que la problématique ?
++ la question que pose le sujet
+- le titre du livre | Ce n’est pas une question.
+- la dernière phrase du devoir | Elle vient dans l’introduction.
+- une faute de français | Ce n’est pas le sens du mot.
+= Le développement répond à cette question.
+
+? 2 analyser | Le sujet dit : « Quelles sont les causes du chômage ? Proposez des solutions. » Quel plan choisir ?
++ 1. les causes, 2. les solutions
+- 1. ressemblances, 2. différences | Ce plan sert à comparer.
+- 1. avantages, 2. inconvénients | Le sujet ne les demande pas.
+- 1. les solutions seulement | On oublie la moitié du sujet.
+= Le plan suit la consigne.
+
+? 2 analyser | Le sujet demande : « Que pensez-vous de cette affirmation ? » Quel plan convient ?
++ ce qui est vrai, les limites, un avis nuancé
+- raconter sa vie | On attend une argumentation.
+- faire une liste de personnages | On attend une argumentation.
+- recopier l’affirmation | Il faut la discuter.
+= On examine les deux côtés avant de donner son avis.
+
+? 1 analyser | Que faut-il faire en premier devant un sujet ?
++ le lire plusieurs fois et souligner les mots clés
+- écrire tout de suite au propre | On risque le hors-sujet.
+- écrire la conclusion au propre | On cherche d’abord les idées.
+- compter les lignes de la copie | Ce n’est pas utile.
+= Bien comprendre la question évite le hors-sujet.
+
+? 1 developpement | Qu’est-ce qui relie deux grandes parties ?
++ une phrase de transition
+- un titre souligné | On n’écrit pas de titres dans une composition.
+- un dessin | Il n’a pas sa place ici.
+- une liste de mots | On écrit des phrases.
+= Elle résume la partie finie et annonce la suivante.
+
+? 1 conclusion | Que trouve-t-on dans une bonne conclusion ?
++ la réponse résumée, puis une ouverture
+- un nouvel argument | Il devait être dans le développement.
+- l’annonce du plan | Elle est dans l’introduction.
+- des excuses au correcteur | On n’en met pas.
+= L’ouverture peut être une question voisine ou un souhait.
+
+? 1 pieges | Qu’est-ce que le hors-sujet ?
++ écrire sur autre chose que ce qui est demandé
+- faire une faute d’accord | C’est une faute de langue.
+- écrire trop petit | C’est une question de présentation.
+- oublier son nom | Ce n’est pas le sens du mot.
+= Il arrive souvent quand on récite un devoir déjà fait.
+
+? 2 pieges | Quelle phrase convient pour annoncer un plan ?
++ Nous verrons d’abord ses avantages, puis ses limites.
+- Dans la première partie, je vais parler de ses avantages. | Cette formule est lourde : on l’évite.
+- Mon plan est : 1, 2, 3. | On écrit une phrase complète.
+- Je n’ai pas de plan. | On en a toujours un.
+= On annonce les parties avec des phrases simples.
+
+? 2 pieges | Le sujet porte sur un roman lu en classe. Comment utiliser l’histoire ?
++ comme preuve pour appuyer ses idées
+- en la racontant du début à la fin | On perd du temps, et ce n’est pas demandé.
+- en l’oubliant complètement | Il faut des exemples de l’œuvre.
+- en changeant la fin | On doit rester fidèle au livre.
+= Une idée, puis un passage précis de l’œuvre.
+
+? 2 temps | Sur deux heures, combien de temps garder à peu près pour relire ?
++ 15 minutes
+- 1 minute | C’est trop peu pour corriger les fautes.
+- 1 heure | Il ne resterait pas assez de temps pour écrire.
+- aucune | Relire fait gagner des points.
+= On vérifie les accords, les accents, la ponctuation et les connecteurs.
+
+@chapitre longue-lettre | Une si longue lettre | fiches/troisieme-francais/une-si-longue-lettre.html | fiches/troisieme-francais/une-si-longue-lettre.html#entrainement | UL
+@notion retenir | L’essentiel | À retenir
+@notion resume | Le résumé | 1. Le résumé
+@notion personnages | Les personnages | 2. Les personnages
+@notion comparer | Les deux amies | 3. Comparer les deux amies
+@notion themes | Les thèmes | 4. Les thèmes
+@notion ecriture | L’écriture | 5. L’écriture
+
+? 1 retenir | Qui a écrit « Une si longue lettre » ?
++ Mariama Bâ
+- Ramatoulaye | C’est la narratrice, un personnage.
+- Aminata Sow Fall | Elle a écrit « La Grève des bàttu ».
+- Léopold Sédar Senghor | Il a surtout écrit de la poésie.
+= Le roman est publié à Dakar en 1979.
+
+? 1 retenir | À qui Ramatoulaye écrit-elle ?
++ à son amie Aïssatou
+- à sa fille Daba | C’est un personnage dont elle parle.
+- à son mari Modou | Il est mort au début du livre.
+- à Binetou | C’est la seconde épouse de Modou.
+= Aïssatou est son amie d’enfance.
+
+? 1 resume | Quel événement pousse Ramatoulaye à écrire ?
++ la mort de son mari
+- le mariage de sa fille | Ce n’est pas le point de départ.
+- un voyage en France | Ce n’est pas le point de départ.
+- la naissance d’un enfant | Ce n’est pas le point de départ.
+= Modou Fall meurt d’une crise cardiaque. Elle écrit pendant son veuvage.
+
+? 1 personnages | Qui est Binetou ?
++ une lycéenne, seconde épouse de Modou
+- la mère de Modou | Ce n’est pas elle.
+- une amie de Ramatoulaye | C’est une amie de sa fille Daba.
+- une sage-femme | Ce n’est pas son métier : elle est lycéenne.
+= Sa mère la pousse à ce mariage pour l’argent.
+
+? 2 personnages | Quel est le métier de Mawdo Bâ, le mari d’Aïssatou ?
++ médecin
+- enseignant | C’est le métier de Ramatoulaye.
+- juriste | C’est le métier de Modou Fall.
+- bijoutier | C’est le métier du père d’Aïssatou.
+= Il cède à sa mère et épouse la petite Nabou.
+
+? 2 comparer | Que fait Aïssatou quand son mari prend une seconde épouse ?
++ elle divorce et part
+- elle reste avec lui | C’est Ramatoulaye qui ne divorce pas.
+- elle arrête de travailler | Elle étudie et devient interprète.
+- elle épouse Tamsir | C’est Ramatoulaye qui le refuse.
+= Elle construit une nouvelle vie, à l’étranger.
+
+? 2 comparer | Qu’ont en commun Ramatoulaye et Aïssatou ?
++ elles sont instruites et trahies par la polygamie
+- elles ont toutes deux divorcé | Seule Aïssatou divorce.
+- elles vivent toutes deux aux États-Unis | Seule Aïssatou y vit.
+- elles sont sœurs | Elles sont amies d’enfance.
+= Elles ont aussi fait un mariage d’amour.
+
+? 2 resume | Qui Ramatoulaye refuse-t-elle d’épouser après son veuvage ?
++ Tamsir et Daouda Dieng
+- Mawdo et Modou | Mawdo est le mari d’Aïssatou, Modou est mort.
+- Personne, elle se remarie | Elle élève seule ses enfants.
+- Le père de Binetou | Ce n’est pas dans l’histoire.
+= Elle dit non deux fois : elle n’est donc pas seulement résignée.
+
+? 1 themes | Quel est le thème central du roman ?
++ la condition des femmes
+- la guerre mondiale | Le roman ne raconte pas une guerre.
+- la vie des pilotes | C’est « Vol de nuit ».
+- la chasse | Ce n’est pas un thème du livre.
+= Il parle aussi de l’amitié, de l’instruction, des castes et de la tradition.
+
+? 2 themes | Que représente l’instruction dans le roman ?
++ un chemin vers la liberté
+- une perte de temps | Elle aide les deux amies à travailler et à choisir.
+- un danger pour les enfants | Le roman la défend.
+- un privilège réservé aux hommes | Les héroïnes sont instruites.
+= Aïssatou étudie, puis gagne sa vie seule.
+
+? 1 ecriture | Quelle est la forme de ce roman ?
++ une lettre
+- une pièce de théâtre | Il n’y a pas de scènes à jouer.
+- un poème | C’est un texte en prose.
+- un conte avec des animaux | Les personnages sont des humains.
+= On parle de roman par lettre, ou épistolaire. Il ressemble aussi à un journal intime.
+
+? 3 personnages | Que représente Daba, la fille aînée de Ramatoulaye ?
++ la nouvelle génération, plus libre
+- la tradition des castes | C’est plutôt Tante Nabou.
+- la jeune fille sacrifiée | C’est plutôt Binetou.
+- la soumission | Elle parle et décide avec franchise.
+= Elle croit à un couple fondé sur le dialogue et l’égalité.
+
+@chapitre vol-de-nuit | Vol de nuit | fiches/troisieme-francais/vol-de-nuit.html | fiches/troisieme-francais/vol-de-nuit.html#entrainement | VN
+@notion retenir | L’essentiel | À retenir
+@notion resume | Le résumé | 1. Le résumé
+@notion personnages | Les personnages | 2. Les personnages
+@notion themes | Les thèmes | 3. Les thèmes
+@notion riviere | Rivière est-il inhumain | 4. Rivière est-il inhumain ?
+@notion ecriture | L’écriture | 5. L’écriture
+
+? 1 retenir | Qui a écrit « Vol de nuit » ?
++ Antoine de Saint-Exupéry
+- Rivière | C’est un personnage du roman.
+- Mariama Bâ | Elle a écrit « Une si longue lettre ».
+- Victor Hugo | Il a vécu bien avant les avions.
+= Il a aussi écrit « Le Petit Prince ».
+
+? 1 retenir | Quel métier l’auteur exerçait-il ?
++ pilote
+- médecin | Ce n’est pas son métier.
+- professeur | Ce n’est pas son métier.
+- marin | Il volait, il ne naviguait pas.
+= Il a travaillé pour l’Aéropostale, en Afrique de l’Ouest et en Amérique du Sud.
+
+? 1 retenir | Où l’histoire se passe-t-elle ?
++ en Amérique du Sud
+- en France | C’est une erreur fréquente.
+- au Sénégal | L’auteur y est passé, mais le roman se situe ailleurs.
+- en Chine | Ce n’est pas le cadre du roman.
+= Les avions rejoignent Buenos Aires, en Argentine.
+
+? 1 resume | Que transportent les avions du roman ?
++ du courrier
+- des soldats | Ce ne sont pas des avions de guerre.
+- des touristes | C’est l’époque des premiers vols postaux.
+- des animaux | Ce n’est pas le cas.
+= Le roman raconte les débuts des vols postaux de nuit.
+
+? 1 resume | Qu’arrive-t-il au pilote Fabien ?
++ il disparaît dans un cyclone
+- il arrive le premier à Buenos Aires | Il n’arrive jamais.
+- il est renvoyé | C’est le vieux Roblet qui est renvoyé.
+- il devient directeur | Le directeur est Rivière.
+= Il vient de Patagonie et n’a presque plus d’essence.
+
+? 1 personnages | Qui est Rivière ?
++ le directeur du réseau
+- un jeune pilote marié | C’est Fabien.
+- un vieux mécanicien | C’est Roblet.
+- un inspecteur | C’est Robineau.
+= C’est un chef exigeant et solitaire.
+
+? 2 personnages | Quel pilote a échappé à une tempête dans les Andes ?
++ Pellerin
+- Fabien | Il disparaît dans un cyclone.
+- Robineau | Il est inspecteur.
+- Roblet | Il est mécanicien.
+= Il revient du Chili et reste modeste.
+
+? 2 personnages | Que représente la femme de Fabien ?
++ l’amour et le bonheur personnel
+- le devoir | C’est plutôt Rivière.
+- la discipline | C’est plutôt Rivière ou Robineau.
+- la nature | La nature est représentée par le ciel et l’orage.
+= Elle s’oppose à Rivière, qui place l’œuvre au-dessus des hommes.
+
+? 2 themes | Quelle grande question le roman pose-t-il ?
++ Le devoir vaut-il plus que le bonheur ?
+- Faut-il aller à l’école ? | Ce n’est pas le sujet.
+- La polygamie est-elle juste ? | C’est le sujet d’« Une si longue lettre ».
+- L’argent fait-il le bonheur ? | Le roman parle surtout d’action et de devoir.
+= C’est un sujet de composition fréquent.
+
+? 2 riviere | Pourquoi Rivière sanctionne-t-il même les petites fautes ?
++ pour éviter des accidents
+- pour gagner plus d’argent | Ce n’est pas son but.
+- parce qu’il déteste les pilotes | Il les respecte et souffre pour eux.
+- parce qu’il s’ennuie | Il est au contraire très occupé.
+= Une petite erreur peut coûter une vie.
+
+? 3 riviere | Pourquoi peut-on dire que Rivière n’est pas sans cœur ?
++ il souffre en silence
+- il arrête tous les vols | Il ne les suspend pas.
+- il pleure devant tous | Il cache sa peine.
+- il pardonne toutes les fautes | Il est au contraire sévère.
+= Il cache sa pitié pour rester ferme. C’est la solitude du chef.
+
+? 3 ecriture | Combien de temps dure à peu près l’action du roman ?
++ une nuit
+- un an | L’action est très concentrée.
+- toute une vie | L’action est très concentrée.
+- un mois | L’action est très concentrée.
+= Le lecteur passe du bureau de Rivière au poste de pilotage de Fabien.

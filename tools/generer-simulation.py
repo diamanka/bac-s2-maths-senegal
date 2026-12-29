@@ -25,7 +25,7 @@ def annales(nom, codes):
     modele = re.search(r'^@sujets (.*)', txt, re.M)
     r, partie = {}, {}
     for l in txt.splitlines():
-        m = re.match(r'(\d{4}) 1 \| (.*)', l)
+        m = re.match(r'(\d{4}) 1[a-z]? \| (.*)', l)
         if not m:
             continue
         corps, *lien = [x.strip() for x in m[2].split('|')]
@@ -35,9 +35,9 @@ def annales(nom, codes):
         for ex in corps.split(';'):
             tete, _, reste = ex.partition(':')
             if set(re.split(r'[+\s]+', tete.strip())) & set(codes) or (len(codes) > 1 and set(reste.split()) & set(codes)):
-                r[int(m[1])] = lien
+                r.setdefault(int(m[1]), lien)
             elif set(reste.split()) & set(codes):
-                partie[int(m[1])] = lien
+                partie.setdefault(int(m[1]), lien)
     return [[y, l] for y, l in sorted((r or partie).items(), reverse=True)[:8]]
 
 

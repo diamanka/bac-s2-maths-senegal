@@ -3649,3 +3649,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-29 — Claude — Simulation : anglais du BFEM
 - `tools/simulation/bfem-anglais.txt` : 13 chapitres, 156 questions. Le générateur accepte maintenant deux questions au même énoncé dans un chapitre (« Quelle phrase est correcte ? ») si la bonne réponse diffère. Suite prévue par Claude : français du BFEM.
+
+### 2026-12-29 — Claude — Simulation : français du BFEM
+- `tools/simulation/bfem-francais.txt` : 17 chapitres, 204 questions (grammaire, vocabulaire, composition, « Une si longue lettre », « Vol de nuit » ; aucun passage des œuvres recopié). Le générateur lit maintenant les années notées `1t`, `1c`… dans les statistiques. Les huit matières principales du BFEM sont faites. Suite prévue par Claude : Terminale L.
