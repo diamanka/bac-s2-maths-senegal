@@ -1230,6 +1230,60 @@ def _environment_dossier(page):
     return page
 
 
+def _education_chart():
+    # ANSD, RGPH-5, rapport définitif, thème XII, tableau XII-9 (p. 23).
+    groups = (("Urban", 41.2, 19.8), ("Rural", 17.5, 7.1), ("Senegal", 30.3, 14.0))
+    x0, scale = 29, 4.8
+    bars = []
+    for i, (name, gross, net) in enumerate(groups):
+        y = 121 + i * 76
+        bars.append(f'<text x="12" y="{y-7}" font-size="16" font-weight="700" fill="#163655">{name}</text>')
+        for v, dy, color in ((gross, 0, "#126c87"), (net, 24, "#a34c29")):
+            bars.append(f'<rect x="{x0}" y="{y+dy}" width="{v*scale:.2f}" height="19" rx="3" fill="{color}"/>'
+                        f'<text x="{x0+v*scale+6:.2f}" y="{y+dy+14}" font-size="14" font-weight="700" fill="#163655">{v:.1f}%</text>')
+    ticks = ''.join(f'<line x1="{x0+scale*n:.2f}" x2="{x0+scale*n:.2f}" y1="111" y2="318" stroke="#bfd3df" stroke-dasharray="3 3"/>'
+                    f'<text x="{x0+scale*n:.2f}" y="336" text-anchor="middle" fill="#163655" font-size="13">{n}</text>' for n in (0,10,20,30,40,50))
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 369" role="img" aria-label="Secondary school enrolment rates in Senegal, 2023, official ages 16 to 18: urban gross 41.2 percent net 19.8, rural gross 17.5 net 7.1, national gross 30.3 net 14.0" style="max-width:100%;height:auto">'
+            '<rect x="1" y="1" width="318" height="367" rx="12" fill="#f3f8fc" stroke="#86a8bd"/>'
+            '<g font-family="Arial,sans-serif"><text x="160" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#163655">Secondary schooling in Senegal</text>'
+            '<text x="160" y="47" text-anchor="middle" font-size="14" fill="#163655">2023 · official age range 16–18</text>'
+            '<rect x="16" y="60" width="13" height="13" rx="2" fill="#126c87"/><text x="35" y="71" font-size="14" fill="#163655">Gross enrolment rate (first bar)</text>'
+            '<rect x="16" y="80" width="13" height="13" rx="2" fill="#a34c29"/><text x="35" y="91" font-size="14" fill="#163655">Net enrolment rate (second bar)</text>'
+            +ticks+''.join(bars)+
+            '<text x="160" y="358" text-anchor="middle" font-size="13" fill="#163655">Enrolment rate (%) · ANSD, RGPH-5</text></g></svg>')
+
+
+def _education_dossier(page):
+    section = '''<div class="practice-extension">
+<p><strong class="hl" lang="en">School enrolment</strong> : scolarisation ; <strong class="hl" lang="en">official school-age population</strong> : population de l’âge théorique d’un cycle ; <strong class="hl" lang="en">gross enrolment rate (GER)</strong> : taux brut de scolarisation (TBS) ; <strong class="hl" lang="en">net enrolment rate (NER)</strong> : taux net de scolarisation (TNS) ; <strong class="hl" lang="en">gap</strong> : écart ; <strong class="hl" lang="en">learning opportunities</strong> : possibilités d’apprentissage.</p>
+<p lang="en"><b>Reading real data:</b> the 2023 population census in Senegal (RGPH-5) reports a gross secondary enrolment rate of 30.3% and a net rate of 14.0%. The official age range used for this level is 16–18. Both rates are higher in urban areas than in rural areas. The two indicators have the same age-group denominator, but different numerators.</p>'''
+    section += fig(_education_chart(), "Données réelles : ANSD, RGPH-5 2023, rapport définitif, thème XII, p. 23, tableau XII-9. Cycle secondaire (16–18 ans), ensemble des sexes. Comparaison sur une même échelle de 0 à 50 %.")
+    section += '''<table class="table"><thead><tr><th>Area</th><th>Gross rate (%)</th><th>Net rate (%)</th></tr></thead><tbody><tr><th scope="row">Urban</th><td>41.2</td><td>19.8</td></tr><tr><th scope="row">Rural</th><td>17.5</td><td>7.1</td></tr><tr><th scope="row">Senegal</th><td>30.3</td><td>14.0</td></tr></tbody></table>
+<p><strong class="hl">Two measures, two questions.</strong> Le <em>gross enrolment rate</em> rapporte tous les élèves inscrits au cycle secondaire, quel que soit leur âge, à la population d’âge théorique (16–18 ans). Le <em>net enrolment rate</em> rapporte uniquement les 16–18 ans inscrits à ce cycle à la même population. Le taux brut peut donc dépasser 100 % ; pas le taux net. Ces taux ne sont ni des taux de réussite au Bac, ni des taux d'abandon scolaire.</p>
+<p><b>Worked example (fictional counts):</b> if a district has 200 young people aged 16–18, 60 learners of all ages enrolled at secondary level, and 32 learners aged 16–18 enrolled at that level, GER = 60 ÷ 200 × 100 = <strong>30%</strong>, NER = 32 ÷ 200 × 100 = <strong>16%</strong>. These invented numbers illustrate the definitions, not an actual district.</p>
+<p><strong class="hl">Compare rates in percentage points.</strong> The urban/rural difference in the gross rate is 41.2 − 17.5 = <strong>23.7 percentage points</strong>. The national rate is not the simple mean of both area rates. A lower rate alone cannot tell us why students are not enrolled or which intervention would be effective.</p>
+<p lang="en"><b>Model:</b> According to ANSD, the urban net enrolment rate at secondary level was 19.8% in Senegal in 2023, compared with 7.1% in rural areas. This difference is worth investigating. The census figures do not prove that any single factor caused the gap. More information about transport, school access and other circumstances would be useful.</p></div>'''
+    page["sections"].append(("Reading real data: secondary education and equal opportunities", section))
+    page["sections"].append(("Citizenship, study skills and a school reading project", '''<div class="practice-extension">
+<p><b>Fictional situation:</b> a school reading club wants pupils with different learning needs to participate. It plans a reading corner, a quiet study session, a storytelling meeting and group discussions with agreed rules. The club welcomes knowledge from families and communities as well as written books. Participation is voluntary and no pupil has to disclose personal or family circumstances.</p>
+<table class="table"><thead><tr><th>Structure</th><th>Use</th><th>Example</th></tr></thead><tbody><tr><th scope="row">who / which / where</th><td>Relative clauses</td><td>A library is a place where students can read.</td></tr><tr><th scope="row">more … than</th><td>Comparison</td><td>Group work can be more interactive than silent reading.</td></tr><tr><th scope="row">if + present, will + verb</th><td>First conditional</td><td>If the library opens after class, more pupils will be able to use it.</td></tr><tr><th scope="row">could / should</th><td>Possibility / recommendation</td><td>The club could lend books; members should listen respectfully.</td></tr><tr><th scope="row">although / whereas</th><td>Concession / contrast</td><td>Although learners differ, everyone deserves respect.</td></tr></tbody></table>
+<p><strong class="hl">Plan, practise, evaluate.</strong> Before a project, set a clear learning goal (e.g. explain the main idea of a short text). Use a checklist: title, two useful ideas, new vocabulary, one question. After a session, try a different but similar text and compare your answers with the criteria, not with other pupils. This connects study skills with active citizenship and peaceful discussion.</p>
+<div class="practice-card" lang="en"><b>Model: a polite request</b><p>Dear Head Teacher,</p><p>We are writing to suggest a reading corner where pupils can borrow books and share summaries. If the school gives the club a regular meeting time, we will organise sessions that welcome different ways of learning. We could invite volunteers to tell stories and help pupils discuss them respectfully. We would be grateful for your advice.</p><p>Yours faithfully,<br>Members of the fictional reading club</p></div>
+<p><b>Method:</b> present an accurate observation, explain its limits, make realistic proposals, and choose a way to evaluate progress without collecting private information. In a formal letter, use a polite opening and closing; in an opinion paragraph, include a clear argument and example.</p></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Reading real data (6 marks).</b> Use the chart. (a) Identify the country, year and official age range for secondary education (2). (b) Calculate the urban/rural difference in the <em>net</em> rate in percentage points (2). (c) Does the national net rate of 14.0% mean that 14% of enrolled pupils passed the Bac? Justify (2).</span>',
+       '<p lang="en"><b>(a)</b> Senegal, 2023, ages 16–18. <b>(b)</b> 19.8 − 7.1 = <strong>12.7 percentage points</strong>. <b>(c)</b> No. The net rate compares those aged 16–18 who are enrolled at secondary level with the whole population of that age group. It does not measure exam results.</p>'),
+      ('<span lang="en"><b>Part II — Language and applying definitions (6 marks).</b> A fictional district has 500 young people aged 16–18, 155 pupils of all ages at secondary level and 70 pupils aged 16–18 at that level. (a) Calculate GER and NER (2). (b) Join: This is a room. Pupils study there after class. Use <em>where</em> (2). (c) Complete: If the club lends books, more pupils … (be able to) read them (2).</span>',
+       '<p lang="en"><b>(a)</b> GER = 155 ÷ 500 × 100 = <strong>31%</strong>; NER = 70 ÷ 500 × 100 = <strong>14%</strong>. <b>(b)</b> This is a room where pupils study after class. <b>(c)</b> If the club lends books, more pupils will be able to read them.</p>'),
+      ('<span lang="en"><b>Part III — Writing (8 marks).</b> Write 90–120 words to a fictional school council about learning opportunities. Include one accurate, dated ANSD statistic and its limits, suggest two inclusive actions, and explain how you would check whether one works. Use a relative clause and a first conditional. No real identities or private data.</span>',
+       '<p lang="en"><b>One possible answer:</b> According to ANSD, in 2023 the rural net secondary enrolment rate in Senegal was 7.1%. This measure concerns the official age group of 16 to 18, not examination results. Our fictional school council could create a quiet reading corner where pupils can use shared books. It could also organise discussion sessions that welcome different ways of learning. If the club provides short practice texts, pupils will be able to check their understanding. We could compare anonymous group totals from similar reading activities before and after the project. However, the national census does not explain our individual school’s needs, so we should ask for suggestions.</p><p><b>Barème indicatif :</b> donnée datée et limite (2), deux propositions adaptées (2), évaluation concrète (2), relative, conditionnelle et cohésion (2).</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Références facultatives : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=6">Programme national CNA, mars 2017, Première p. 22 (Education, séries L)</a> ; <a href="https://www.ansd.sn/sites/default/files/recensements/rapport/Chapitre-12_SITUATION-FEMMES-Rapport-def-RGPH-5.pdf#page=23">ANSD, RGPH-5 2023, rapport définitif, thème XII, p. 23, tableau XII-9</a> ; <a href="https://www.ansd.sn/sites/default/files/recensements/rapport/Chapitre-2_EDUCATION-Rapport-def-RGPH-5.pdf#page=27">ANSD, thème II, p. 27</a>. Supports et corrigés autonomes, exemples et club fictifs.'
+    return page
+
+
 _make_enriched = make
 def make(d):
     page = _make_enriched(d)
@@ -1241,6 +1295,8 @@ def make(d):
         _economy_dossier(page)
     elif d["id"] == "health-environment":
         _environment_dossier(page)
+    elif d["id"] == "education":
+        _education_dossier(page)
     return page
 
 
