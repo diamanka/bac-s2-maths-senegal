@@ -87,8 +87,10 @@ def appliquer(records, regles, racine=Path('.')):
                 e.pop(champ, None)
             libelle = ('Autre proposition de corrigé (PDF, complément)' if r.get('autre_proposition_pdf')
                        else 'Corrigé rédigé non officiel (complément)')
-            doc = {'href':r['corrige_redige'], 'label':r.get('libelle_corrige_conserve', libelle)}
-        if not any(d.get('href') == doc['href'] for d in e.setdefault('documents',[])):
+            # Un corrigé original peut être le premier corrigé de la fiche.
+            doc = ({'href':r['corrige_redige'], 'label':r.get('libelle_corrige_conserve', libelle)}
+                   if r['corrige_redige'] is not None else None)
+        if doc is not None and not any(d.get('href') == doc['href'] for d in e.setdefault('documents',[])):
             e['documents'].append(doc)
 
 def retirer_transcriptions(records, regles):
