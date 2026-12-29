@@ -136,6 +136,8 @@ GR = {"1": "1<sup>er</sup> groupe", "2": "2<sup>e</sup> groupe", "r": "secours"}
 
 # Scans complets récupérés après transcription, correction rédigée conservée par son identifiant.
 _SCANS_ORIGINAUX = {
+    ('histoire-geographie', '2024_g1_transcrit.pdf'): ('2024_g1_sujet.pdf', 'Copie DEXCO 2024, session normale, 1<sup>er</sup> groupe. Deux pages complètes de questions et documents, remises dans l’ordre sans retouche ; en-tête partiellement rogné en haut de la page 1, année confirmée par le pied de page et la page 2. Source : Épreuves et Corrigés. Corrigé rédigé non officiel.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/42733-histoire-geographie-bfem-2026-senegal-prepa'),
+    ('physique-chimie', '2024_g1_transcrit.pdf'): ('2024_g1_sujet.pdf', 'Copie DEXCO 2024, session normale, 1<sup>er</sup> groupe, deux pages complètes. Extraite sans retouche d’une compilation Épreuves et Corrigés. Le corrigé ressaisi historique est conservé. Précisions : 1.2.2, la réponse attendue dans cette liste est « alcynes » ; 1.2.4, l’égalité des quantités de matière vaut ici pour l’acide et la base monofonctionnels (proportions 1:1). Les produits corrosifs du sujet relèvent uniquement d’un exercice théorique ou d’une manipulation en laboratoire sous supervision du professeur.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/42735-physique-chimie-bfem-2026-senegal-prepa-annales'),
     ('mathematiques', '2024_g2_transcrit.pdf'): ('2024_g2_sujet.pdf', 'Copie de l’épreuve DEXCO 2024, session normale, 2<sup>e</sup> groupe. Deux pages complètes de questions ; haut de la première page rogné, année et en-tête confirmés à la page 2. Source : Le Petit Koldois. Le sujet et le corrigé ont été séparés sans retouche des pages.', 'https://www.lepetitkoldois.sn/second-groupe-bfem-2024'),
     ('francais', '2025_tsq_g2_transcrit.pdf'): ('2025_tsq_g2_sujet.pdf', 'Copie complète de l’épreuve DEXCO 2025, session normale, 2<sup>e</sup> groupe, une page. Texte d’Émile Zola (1891). Scan provenant d’Épreuves et Corrigés. Corrigé rédigé non officiel.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/39897-texte-suivi-de-questions-bfem-2025-senegal-2e-groupe-portrait-vocabulaire-et-analyse-grammaticale'),
     ('mathematiques', '2024_g1_transcrit.pdf'): ('2024_g1_sujet.pdf', 'Copie complète de l’épreuve du ministère de l’Éducation nationale (DEXCO) : session normale 2024, 1<sup>er</sup> groupe, 2 pages. Scan provenant de Sama École. Corrigé rédigé non officiel.', 'https://samaecole.com/Maths/3eme/Sujet%20BFEM%202024.pdf'),
@@ -521,7 +523,8 @@ for _s, _f, _k, _n in (
     ("physique-chimie", "2022_transcrit", "2022_g1_corrige_officiel_transcrit", _COFF),
     ("svt", "2025_normale_g1_sujet", "2025_g1_corrige_transcrit", "Corrigé ressaisi d’après un document à l’en-tête du ministère, sans tampon visible. Transcription non officielle."),
 ):
-    _e = [e for e in SOURCES[_s] if e["fichier"].endswith("/" + _f + ".pdf")]
+    _sujet_pdf = _SCANS_ORIGINAUX.get((_s, _f + ".pdf"), (_f + ".pdf",))[0]
+    _e = [e for e in SOURCES[_s] if e["fichier"].endswith("/" + _sujet_pdf)]
     assert len(_e) == 1 and not _e[0].get("corrige"), (_s, _f, len(_e))
     _e[0]["corrige"] = dict(fichier=f"college/bfem/sujets/{_s}/{_k}.pdf", note=_n)
 

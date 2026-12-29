@@ -49,7 +49,7 @@ def generer(slug, nom, bfem=False):
     for p in sources:
         sujet = p.stem[len(slug) + 1:]
         # Le sujet est un PDF ou une transcription HTML (la page est préférée quand elle existe seule).
-        origine = {('mathematiques', '2024_g2_transcrit'): '2024_g2_sujet', ('francais', '2025_tsq_g2_transcrit'): '2025_tsq_g2_sujet', ('mathematiques', '2024_g1_transcrit'): '2024_g1_sujet', ('physique-chimie', '2025_g2_transcrit'): '2025_g2_sujet', ('francais', '2026_tsq_g1_transcrit'): '2026_tsq_g1_sujet', ('francais', '2026_composition_transcrit'): '2026_composition_sujet', ('histoire-geographie', '2026_g1_transcrit'): '2026_g1_sujet', ('physique-chimie', '2026_g1_transcrit'): '2026_g1_sujet'}.get((slug, sujet)) if bfem else None
+        origine = {('histoire-geographie', '2024_g1_transcrit'): '2024_g1_sujet', ('mathematiques', '2024_g2_transcrit'): '2024_g2_sujet', ('francais', '2025_tsq_g2_transcrit'): '2025_tsq_g2_sujet', ('mathematiques', '2024_g1_transcrit'): '2024_g1_sujet', ('physique-chimie', '2025_g2_transcrit'): '2025_g2_sujet', ('francais', '2026_tsq_g1_transcrit'): '2026_tsq_g1_sujet', ('francais', '2026_composition_transcrit'): '2026_composition_sujet', ('histoire-geographie', '2026_g1_transcrit'): '2026_g1_sujet', ('physique-chimie', '2026_g1_transcrit'): '2026_g1_sujet'}.get((slug, sujet)) if bfem else None
         sujet_lien = origine if origine and (pdfs / f'{origine}.pdf').exists() else sujet
         ext = 'pdf' if (pdfs / f'{sujet_lien}.pdf').exists() else 'html'
         assert (pdfs / f'{sujet_lien}.{ext}').exists(), sujet_lien
