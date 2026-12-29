@@ -3693,3 +3693,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2026-12-29 — Dot — Première : sécuriser les formules déjà corrigées par Claude
 - La conversion des fractions reconstituait `sin x / x` comme `sin(x/x)` et `sin x / cos x` comme une fraction au mauvais endroit. Après les corrections HTML de Claude, les sources de génération restaient inchangées. Écriture explicite `(sin x)/x` et `(sin x)/(cos x)` dans les quatre modules de préparation Première S1/S2, y compris le complément S1 V2.
 - Générateur complet : seules les quatre pages angles/trigonométrie et limites/continuité changent par rapport au généré ancien ; leurs quatre empreintes correspondent exactement aux HTML corrigés de main. Ce lot ne modifie donc ni HTML public, ni cache, ni exercice, ni PDF. Ne pas déployer de régénération globale sans vérifier les fractions des autres sources. Les autres corrections de Claude restent intactes.
+
+### 2026-12-29 — Claude — Simulation : histoire de Première
+- `tools/simulation/premiere-histoire.txt` : 18 chapitres, 216 questions, un seul jeu pour S1, S2, L1 et L2 (fiches de L1, au contenu identique). Suite prévue par Claude : géographie de Première.
