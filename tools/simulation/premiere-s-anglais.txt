@@ -1,0 +1,100 @@
+# Huit chapitres repris de premiere-l-anglais.txt : les corriger là-bas.
+# Quiz de la page simulation/ – Première S, anglais. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-s-anglais
+@classe Première
+@series S1 S2
+@matiere Anglais
+@reprendre premiere-l-anglais : temps noms phrases competences communication economie metiers sante-environnement
+
+@chapitre sciences | Science and technology | fiches/premiere-s1-anglais/anglais-science-technology.html | fiches/premiere-s1-anglais/anglais-science-technology.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion gram | La grammaire | 1. Grammar and communicative functions
+@notion invention | Invention et découverte | 4. Invention, design and reliable information
+@notion energy | L’électricité | 5. Reading real scientific data: electricity production in Senegal
+
+? 1 vocab | Que veut dire « device » ?
++ Un appareil
+- Une devise | C’est « motto » ou « currency ».
+- Un vice | C’est « vice ».
+- Un devoir | C’est « homework ».
+= A phone is an electronic device.
+
+? 1 vocab | Que veut dire « experiment » en science ?
++ Une expérience de laboratoire
+- L’expérience de la vie | C’est « experience ».
+- Un expert | C’est « expert ».
+- Une explication | C’est « explanation ».
+= To carry out an experiment.
+
+? 1 gram | Quel mot commence une série d’étapes ?
++ First
+- Finally | Il annonce la dernière étape.
+- However | Il marque une opposition.
+- Because | Il donne une cause.
+= First, then, next, finally.
+
+? 1 energy | Que veut dire « wind power » ?
++ L’énergie du vent
+- L’énergie du soleil | C’est « solar power ».
+- L’énergie de l’eau | C’est « hydropower ».
+- Le bruit du vent | Ce n’est pas le sens.
+= Le parc de Taïba Ndiaye en produit au Sénégal.
+
+? 1 vocab | Que veut dire « research » ?
++ La recherche
+- La richesse | C’est « wealth ».
+- Le résultat | C’est « result ».
+- La recette | C’est « recipe ».
+= Mot indénombrable : research, sans s.
+
+? 2 invention | Quelle est la différence entre « invention » et « discovery » ?
++ On invente du nouveau, on découvre ce qui existait déjà
+- C’est la même chose | Le téléphone et une étoile sont deux cas différents.
+- On invente les planètes | On les découvre.
+- On découvre les machines | On les invente.
+= The telephone was invented ; Neptune was discovered.
+
+? 2 gram | Complétez : « The temperature ___ every hour. »
++ is recorded
+- records | La température est notée par quelqu’un.
+- is record | Il faut le participe passé.
+- recording | Il manque un verbe conjugué.
+= Passif présent, très utilisé en science.
+
+? 2 gram | Complétez : « The second sample is ___ than the first. »
++ warmer
+- more warm | L’adjectif est court.
+- warmest | C’est le superlatif.
+- as warm | On dirait « as… as ».
+= Adjectif court + -er + than.
+
+? 2 energy | A 2 kW machine works for 3 hours. How much energy does it use, in kWh?
+N 6
+= Energy = power × time : 2 × 3 = 6 kWh.
+
+? 2 invention | Que veut dire « The prototype was improved after feedback » ?
++ Le premier modèle a été amélioré grâce aux remarques
+- Le modèle a été jeté | « Improved » veut dire « amélioré ».
+- Le modèle a été vendu | La phrase ne le dit pas.
+- Le modèle mange | « Feedback » veut dire « retour, remarque ».
+= Test, feedback, improvement.
+
+? 3 gram | Deux choses augmentent en même temps. Que peut-on écrire ?
++ This may be a link, but it does not prove a cause.
+- One surely causes the other. | Ce n’est pas prouvé.
+- Nothing can be measured. | On vient de mesurer.
+- The numbers are wrong. | Rien ne le montre.
+= Correlation is not causation.
+
+? 3 energy | « The share of renewables rose from 19% to 22% ». De combien de points a-t-elle augmenté ?
+N 3
+= 22 − 19 = 3 percentage points (points de pourcentage).
