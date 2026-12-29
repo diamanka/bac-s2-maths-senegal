@@ -94,7 +94,7 @@ enrich(c,'35','9',[
  'Si f n’est pas définie en a mais admet une limite finie ℓ, définir le prolongement continu par f(a)=ℓ.'
 ],[[dt('Continuité à droite'),hl('lim_{x→a⁺} f(x)=f(a)')],[dt('Continuité à gauche'),hl('lim_{x→a⁻} f(x)=f(a)')]],[
  ('Continuité par morceaux et prolongement','<p>f(x)=(x²−1)/(x−1), x≠1 : f=x+1. Limite 2 en 1. Définir F(1)=2 et F=f ailleurs prolonge par continuité.</p>'+fig(continuity(),'Ajouter exactement le point (1;2).')+'<p>f=x+1 si x&lt;0, f=2+x si x≥0 : limites gauche 1 et droite 2. Continue à droite mais pas à gauche ni en 0.</p>'),
- ('Limites trigonométriques et valeurs intermédiaires','<p>En radians sin x/x→1 au voisinage de 0 ; sin(3x)/x→3. La continuité permet au moins un antécédent d’une valeur intermédiaire ; elle ne suffit pas à garantir l’unicité.</p>')
+ ('Limites trigonométriques et valeurs intermédiaires','<p>En radians (sin x)/x→1 au voisinage de 0 ; sin(3x)/x→3. La continuité permet au moins un antécédent d’une valeur intermédiaire ; elle ne suffit pas à garantir l’unicité.</p>')
 ],[
  ('Calculer lim_{x→0} sin(4x)/(2x).','<p>2·sin(4x)/(4x)→<b>2</b>.</p>'),
  ('Prolonger par continuité f(x)=(x²−9)/(x−3) en 3.','<p>f=x+3 pour x≠3 ; limite 6, définir F(3)=6.</p>'),

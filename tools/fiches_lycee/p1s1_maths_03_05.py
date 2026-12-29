@@ -78,7 +78,7 @@ def svg_cercle():
 C4 = mk(4, slug="angles-orientes-trigonometrie", titre="Angles orientés et trigonométrie", ico="🧭", c1="#7d3c98", c2="#bb8fce",
     retenir=[
         f"{hl('π rad = 180°')} ; un angle orienté est défini modulo {hl('2π')}. La mesure principale est dans {hl(']−π ; π]')}.",
-        f"{hl('cos²x + sin²x = 1')} ; {hl('tan x = sin x / cos x')}.",
+        f"{hl('cos²x + sin²x = 1')} ; {hl('tan x = (sin x)/(cos x)')}.",
         f"{hl('cos(a + b) = cos a cos b − sin a sin b')} ; {hl('sin(a + b) = sin a cos b + cos a sin b')}.",
         f"Duplication : {hl('cos 2a = 2cos²a − 1 = 1 − 2sin²a')} ; {hl('sin 2a = 2 sin a cos a')}.",
         f"cos x = cos a ⇔ x = ±a + 2kπ ; sin x = sin a ⇔ x = a + 2kπ ou x = π − a + 2kπ.",
