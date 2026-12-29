@@ -1284,6 +1284,58 @@ def _education_dossier(page):
     return page
 
 
+def _science_power_chart():
+    # Senelec Rapport annuel 2025, p. 22, tableau de production par source.
+    values = (("Thermal", 5832.76, "#a34c29"), ("Hydropower", 806.97, "#126c87"),
+              ("Solar", 437.91, "#367a49"), ("Wind", 408.69, "#6957a6"))
+    total = sum(v for _, v, _ in values)
+    bars = []
+    x0, scale = 23, 2.45
+    for i, (name, value, color) in enumerate(values):
+        share = value / total * 100
+        y = 81 + i * 58
+        bars.append(f'<text x="15" y="{y-7}" font-size="16" font-weight="700" fill="#163655">{name}</text>'
+                    f'<rect x="{x0}" y="{y}" width="{share*scale:.2f}" height="22" rx="3" fill="{color}"/>'
+                    f'<text x="{x0+share*scale+6:.2f}" y="{y+16}" font-size="14" font-weight="700" fill="#163655">{share:.1f}%</text>')
+    ticks = ''.join(f'<line x1="{x0+scale*n:.2f}" x2="{x0+scale*n:.2f}" y1="70" y2="281" stroke="#bfd3df" stroke-dasharray="3 3"/>'
+                    f'<text x="{x0+scale*n:.2f}" y="302" text-anchor="middle" fill="#163655" font-size="13">{n}</text>' for n in (0,25,50,75,100))
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 339" role="img" aria-label="Electricity by source in Senegal in 2025, Senelec annual report: thermal 77.9 percent, hydropower 10.8, solar 5.8, wind 5.5" style="max-width:100%;height:auto">'
+            '<rect x="1" y="1" width="318" height="337" rx="12" fill="#f3f8fc" stroke="#86a8bd"/>'
+            '<g font-family="Arial,sans-serif"><text x="160" y="27" text-anchor="middle" font-size="19" font-weight="700" fill="#163655">Electricity by source</text>'
+            '<text x="160" y="50" text-anchor="middle" font-size="15" fill="#163655">Senegal · 2025 · Senelec report</text>'
+            +ticks+''.join(bars)+
+            '<text x="160" y="323" text-anchor="middle" font-size="13" fill="#163655">Share of electricity generated (%)</text></g></svg>')
+
+
+def _science_dossier(page):
+    section = '''<div class="practice-extension">
+<p lang="en"><strong class="hl">Science, energy and reliable evidence.</strong> In its 2025 annual report, Senelec records 7,486.33 GWh of electricity produced or purchased, classified by energy source. Thermal generation was the largest category. Electricity from hydropower, sunlight and wind represented about 22.1% of the reported total. These figures describe energy over a year, not how much power each generator can supply at one moment.</p>
+<figure>''' + _science_power_chart() + '''<figcaption>Original chart from Senelec, <i>Rapport annuel 2025</i>, p. 22, production by source. Shares calculated from the published GWh totals, rounded to one decimal place.</figcaption></figure>
+<table class="table"><thead><tr><th>Source</th><th>2024 (GWh)</th><th>2025 (GWh)</th></tr></thead><tbody><tr><th scope="row">Thermal</th><td>6,029.92</td><td>5,832.76</td></tr><tr><th scope="row">Hydropower</th><td>651.73</td><td>806.97</td></tr><tr><th scope="row">Solar</th><td>410.38</td><td>437.91</td></tr><tr><th scope="row">Wind</th><td>373.83</td><td>408.69</td></tr><tr><th scope="row">Total</th><td>7,465.86</td><td>7,486.33</td></tr></tbody></table>
+<p><strong class="hl">Power vs energy.</strong> Power is the rate of energy transfer (W, kW or MW); energy is an amount over a period (Wh, kWh or GWh). One GWh equals one million kWh. For constant power, energy in kWh equals power in kW multiplied by time in hours. A fictional 0.2 kW projector used for 3 hours consumes 0.6 kWh, not 0.6 kW.</p>
+<p><b>Worked example:</b> the amount from the three renewable categories in 2025 was 806.97 + 437.91 + 408.69 = <strong>1,653.57 GWh</strong>; its share was 1,653.57 ÷ 7,486.33 × 100 ≈ <strong>22.1%</strong>. In 2024 it was about 19.2%. The difference is approximately 2.9 percentage points using the unrounded shares. This is not a percentage of installed power or the share of households with access to electricity.</p>
+<p lang="en"><b>Model:</b> Solar generation increased from 410.38 GWh in 2024 to 437.91 GWh in 2025, whereas thermal generation fell. However, the data do not establish why this happened. We would need further evidence about demand, weather and other factors before explaining the changes.</p>
+<p><b>Language toolkit:</b> <strong class="hl">generate</strong> (produire), <strong class="hl">energy source</strong> (source d'énergie), <strong class="hl">power</strong> (puissance), <strong class="hl">annual output</strong> (production annuelle), <strong class="hl">share</strong> (part), <strong class="hl">evidence</strong> (éléments de preuve). Use <em>rose from … to …</em> for a change; <em>rose by …</em> for the amount of the change. English numbers use a decimal point and a comma as a thousands separator here: 1,653.57.</p></div>'''
+    page["sections"].append(("Reading real scientific data: electricity production in Senegal", section))
+    page["sections"].append(("A scientific report: evidence, information and clear language", '''<div class="practice-extension">
+<p lang="en">A fictional class wants to compare how much electricity its classroom equipment uses. Instead of making assumptions, pupils read a simulated table of power ratings and operating times. They check units and calculate energy using the same method for each device. They then write a short report stating their assumptions and the limits of their results. No practical electrical work is required.</p>
+<table class="table"><thead><tr><th>Structure</th><th>Use</th><th>Example</th></tr></thead><tbody><tr><th scope="row">Passive voice</th><td>Process and evidence</td><td>The figures are recorded in gigawatt-hours.</td></tr><tr><th scope="row">whereas / compared with</th><td>Compare facts</td><td>Solar output rose, whereas thermal output fell.</td></tr><tr><th scope="row">may / might</th><td>Possibility</td><td>Several factors may influence annual output.</td></tr><tr><th scope="row">if + present, will + verb</th><td>Likely result under a condition</td><td>If the duration doubles at constant power, the energy used will double.</td></tr><tr><th scope="row">must / should</th><td>Requirement / recommendation</td><td>We must check the units; we should record our assumptions.</td></tr></tbody></table>
+<p><strong class="hl">Four steps to reliable reporting:</strong> identify the source and date; check units and reproduce a calculation; report observations separately from possible explanations; state what additional evidence would be useful. For online information, compare the original report with the secondary summary, rather than treating a headline as proof.</p>
+<div class="practice-card" lang="en"><b>Model scientific paragraph</b><p>The data were taken from a dated annual report. I calculated the share of each source using the total for the same year. Hydropower contributed more electricity than either solar or wind. These figures show annual energy, not installed capacity. If we want to explain the changes, we should examine more information about the generation conditions and electricity demand.</p></div></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Reading real data (6 marks).</b> Use the chart and production table. (a) Which source contributed most electricity in 2025 and what was its share, rounded to one decimal place? (2) (b) Calculate the absolute change in solar generation from 2024 to 2025 in GWh (2). (c) Does the 2025 wind share measure installed wind power? Explain (2).</span>',
+       '<p lang="en"><b>(a)</b> Thermal generation, <strong>77.9%</strong>. <b>(b)</b> 437.91 − 410.38 = <strong>27.53 GWh</strong>. <b>(c)</b> No. The share compares the amount of wind-generated electricity over the year with the total energy reported, not installed capacity in MW.</p>'),
+      ('<span lang="en"><b>Part II — Language and calculation (6 marks).</b> (a) A fictional device with constant power of 0.15 kW operates for four hours. Calculate the energy used in kWh (2). (b) Rewrite in the passive: The students recorded the readings (2). (c) Complete: If the device operates for eight hours at the same constant power, it … (use) twice as much energy (2).</span>',
+       '<p lang="en"><b>(a)</b> 0.15 × 4 = <strong>0.60 kWh</strong>. <b>(b)</b> The readings were recorded by the students. <b>(c)</b> If the device operates for eight hours at the same constant power, it will use twice as much energy (1.20 kWh).</p>'),
+      ('<span lang="en"><b>Part III — Scientific writing (8 marks).</b> Write 90–120 words to a fictional science club. Cite two dated values from the Senelec data and compare them; distinguish observation and explanation; suggest a method for checking a claim about electricity use. Include a passive construction and a conditional. Use only a paper or simulated investigation.</span>',
+       '<p lang="en"><b>One possible answer:</b> According to Senelec, hydropower supplied 806.97 GWh in 2025, compared with 651.73 GWh in 2024. The figures were recorded as annual energy, not power. They show an increase, but they do not prove which factors caused it. Our fictional science club could check a claim about classroom electricity use by studying a simulated list of device ratings and operating times. If we use the same units for each calculation, our results will be easier to compare. We should state our assumptions and repeat the calculations independently. A clear data table would help readers assess our findings.</p><p><b>Barème indicatif :</b> données datées et comparaison (2), distinction constat/explication (2), méthode réaliste (2), passive/conditionnelle/cohésion (2).</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Références facultatives : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=6">Programme national CNA, mars 2017, Première p. 22 (Science and Technology, séries S)</a> ; <a href="https://senelec.sn/media/rapports/pdf/Rapport_annuel_Senelec_2025_VF.pdf#page=22">Senelec, rapport annuel 2025, p. 22, tableau de production par source</a>. Graphique, méthode et exercices originaux, autonomes. Situations de classe fictives.'
+    return page
+
+
 _make_enriched = make
 def make(d):
     page = _make_enriched(d)
@@ -1297,6 +1349,8 @@ def make(d):
         _environment_dossier(page)
     elif d["id"] == "education":
         _education_dossier(page)
+    elif d["id"] == "science-technology":
+        _science_dossier(page)
     return page
 
 
