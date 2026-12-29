@@ -1,0 +1,3039 @@
+# Quiz de la page simulation/ – Première S2, SVT (chapitres repris en S1 et L2). Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-s2-svt
+@classe Première
+@series S2
+@matiere SVT
+
+@chapitre techniques-etude-cellule | Biologie · Étudier la cellule | fiches/premiere-s2-svt/techniques-etude-cellule.html | fiches/premiere-s2-svt/techniques-etude-cellule.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Préparer et observer | 1. Préparation et observation
+@notion deux | Séparer et identifier | 2. Fractionner et identifier
+
+? 1 rep | Quel appareil permet de voir une cellule entière, parfois vivante ?
++ Le microscope optique
+- Le microscope électronique | Il observe des préparations non vivantes.
+- Le télescope | Il sert à voir les astres.
+- La balance | Elle mesure une masse.
+= La plupart des cellules sont invisibles à l’œil nu.
+
+? 1 rep | Quel appareil montre les détails les plus fins (ultrastructure) ?
++ Le microscope électronique
+- La loupe | Elle grossit peu.
+- Le microscope optique | Il montre moins de détails.
+- Les jumelles | Elles servent à voir loin.
+= Il utilise des électrons à la place de la lumière.
+
+? 1 un | Pourquoi colore-t-on une préparation ?
++ Pour mieux voir certaines parties
+- Pour la rendre jolie | Le but est de voir.
+- Pour nourrir la cellule | Ce n’est pas une nourriture.
+- Pour la rendre plus grande | Le colorant ne grossit pas.
+= Le noyau, par exemple, ressort bien avec certains colorants.
+
+? 1 deux | À quoi sert la centrifugation ?
++ À séparer les constituants d’un mélange en le faisant tourner très vite
+- À chauffer les cellules | Ce n’est pas son but.
+- À colorer l’ADN | C’est la réaction de Feulgen.
+- À photographier | Ce n’est pas son but.
+= Les éléments les plus lourds ou denses vont au fond.
+
+? 1 deux | Après une centrifugation, ce qui est au fond du tube s’appelle :
++ le culot
+- le surnageant | C’est le liquide au-dessus.
+- la lame | C’est le support en verre.
+- le témoin | C’est une expérience de comparaison.
+= On peut ensuite l’étudier séparément.
+
+? 2 rep | Que met en évidence la réaction de Feulgen ?
++ L’ADN
+- L’amidon | On utilise l’eau iodée.
+- Les lipides | Ce n’est pas le but de ce test.
+- L’eau | Ce n’est pas le but de ce test.
+= Il se trouve surtout dans le noyau.
+
+? 2 vocab | Que veut dire « résolution » ?
++ La capacité à distinguer deux points voisins
+- La taille de l’image | C’est le grossissement.
+- Le prix de l’appareil | Ce n’est pas une grandeur optique.
+- La couleur de l’image | Ce n’est pas le sens.
+= Agrandir une image floue ne donne pas plus de détails.
+
+? 2 un | Une cellule de 0,05 mm mesure 20 mm sur le dessin. Quel est le grossissement ?
+N 400
+= \(20\div0{,}05=400\).
+
+? 2 deux | Que fait la chromatographie ?
++ Elle sépare les molécules d’un mélange
+- Elle mesure la température | C’est le thermomètre.
+- Elle coupe les cellules | C’est le microtome.
+- Elle filme les cellules | Ce n’est pas son but.
+= Chaque substance avance plus ou moins loin.
+
+? 2 vocab | Que fait la fixation ?
++ Elle conserve la structure, mais tue souvent la cellule
+- Elle rend la cellule vivante | C’est l’inverse.
+- Elle colle la lame à la table | Ce n’est pas le sens.
+- Elle fait grandir la cellule | Ce n’est pas le but.
+= On fige la cellule comme sur une photo.
+
+? 3 deux | On donne à des cellules une molécule radioactive et on la suit. Que peut-on savoir ?
++ Le trajet et le devenir de cette molécule
+- La masse de la Terre | Cela n’a pas de rapport.
+- L’âge du chercheur | Cela n’a pas de rapport.
+- Seulement la couleur | On cherche un trajet.
+= C’est le traçage (autoradiographie).
+
+? 3 un | Pourquoi une photo au microscope électronique ne montre-t-elle pas une cellule vivante ?
++ La préparation est fixée, coupée très fin et placée sous vide
+- Le microscope est trop petit | Il est grand.
+- Les électrons sont vivants | Ils ne le sont pas.
+- La photo est en noir et blanc | La couleur n’est pas la raison.
+= Aucune cellule ne survit à ce traitement.
+
+@chapitre cellule-organisation | Biologie · L’organisation de la cellule | fiches/premiere-s2-svt/cellule-organisation.html | fiches/premiere-s2-svt/cellule-organisation.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Comparer les cellules | 1. Comparer les structures
+@notion deux | L’organisation fine | 2. Observer l'organisation fine
+
+? 1 un | Que trouve-t-on dans une cellule végétale, mais pas dans une cellule animale ?
++ Une paroi et des chloroplastes
+- Un noyau | Les deux en ont un.
+- Une membrane | Les deux en ont une.
+- Du cytoplasme | Les deux en ont.
+= La paroi rigide donne sa forme à la cellule végétale.
+
+? 1 rep | Quel organite produit l’essentiel de l’ATP par la respiration ?
++ La mitochondrie
+- Le noyau | Il contient l’ADN.
+- Le ribosome | Il fabrique des protéines.
+- La vacuole | Elle stocke de l’eau et des substances.
+= C’est la « centrale énergétique ».
+
+? 1 rep | Où se trouve l’essentiel de l’ADN d’une cellule animale ?
++ Dans le noyau
+- Dans la membrane | Elle limite la cellule.
+- Dans la vacuole | Elle stocke des substances.
+- Hors de la cellule | Il est à l’intérieur.
+= Un peu d’ADN se trouve aussi dans les mitochondries.
+
+? 1 rep | Que font les ribosomes ?
++ Ils assemblent les protéines
+- Ils captent la lumière | Ce sont les chloroplastes.
+- Ils digèrent la cellule | Ce sont les lysosomes qui digèrent des déchets.
+- Ils stockent l’eau | C’est la vacuole.
+= Ils lisent l’ARN messager.
+
+? 1 vocab | Une cellule qui a un vrai noyau est dite :
++ eucaryote
+- procaryote | Elle n’a pas de noyau.
+- virale | Un virus n’est pas une cellule.
+- minérale | Une cellule est vivante.
+= Animaux, plantes et champignons sont eucaryotes.
+
+? 2 deux | Que contient la membrane plasmique ?
++ Une double couche de lipides avec des protéines
+- De la cellulose | C’est la paroi végétale.
+- Seulement de l’ADN | Il est dans le noyau.
+- Du calcaire | Ce n’est pas une coquille.
+= Elle contrôle les échanges.
+
+? 2 deux | Quel est le rôle de l’appareil de Golgi ?
++ Modifier, trier et expédier des protéines
+- Capter la lumière | C’est le chloroplaste.
+- Copier l’ADN | Cela se passe dans le noyau.
+- Fabriquer la paroi du noyau seulement | Ce n’est pas son rôle.
+= On le compare à un centre de tri postal.
+
+? 2 deux | Où se fait la photosynthèse ?
++ Dans les chloroplastes
+- Dans les mitochondries | Elles font la respiration.
+- Dans le noyau | Il contient l’information génétique.
+- Dans les ribosomes | Ils font des protéines.
+= Leur couleur verte vient de la chlorophylle.
+
+? 2 un | Une cellule végétale a-t-elle des mitochondries ?
++ Oui, comme la cellule animale
+- Non, elle a des chloroplastes à la place | Elle a les deux.
+- Seulement la nuit | Elles sont là en permanence.
+- Seulement dans les racines | On en trouve dans toute la plante.
+= Une plante respire aussi, jour et nuit.
+
+? 2 un | Barre d’échelle : 2 cm représentent 10 µm. Une cellule mesure 8 cm sur l’image. Quelle est sa taille réelle, en µm ?
+N 40
+= \(8\times10\div2=40\).
+
+? 3 deux | Une cellule du pancréas fabrique beaucoup de protéines. Que voit-on en abondance ?
++ Du réticulum granuleux (avec ribosomes) et un Golgi développé
+- Des chloroplastes | C’est une cellule animale.
+- Une paroi épaisse | C’est une cellule animale.
+- Rien de spécial | La structure suit la fonction.
+= L’organisation d’une cellule renseigne sur son travail.
+
+? 3 vocab | Quelle est la différence entre paroi et membrane ?
++ La paroi est rigide et externe ; la membrane est souple et contrôle les échanges
+- La membrane est rigide, la paroi souple | C’est l’inverse.
+- C’est la même chose | Une cellule végétale a les deux.
+- La paroi existe chez les animaux | Les cellules animales n’en ont pas.
+= Toutes les cellules ont une membrane.
+
+@chapitre bacteries-virus | Biologie · Bactéries et virus | fiches/premiere-s2-svt/bacteries-virus.html | fiches/premiere-s2-svt/bacteries-virus.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | La bactérie | 1. Particularités structurales
+@notion deux | Les virus | 2. Virus et cellules
+
+? 1 un | Une bactérie est :
++ un être vivant fait d’une seule cellule sans noyau
+- un petit animal à plusieurs cellules | Elle n’a qu’une cellule.
+- un virus | Ce sont deux choses différentes.
+- un minéral | Elle est vivante.
+= C’est une cellule procaryote.
+
+? 1 deux | Pour se multiplier, un virus a besoin :
++ d’une cellule vivante
+- de lumière | Il ne fait pas de photosynthèse.
+- d’eau de mer | Ce n’est pas une condition.
+- de rien | Seul, il est inactif.
+= Il détourne la machinerie de la cellule.
+
+? 1 deux | De quoi est fait un virus, au minimum ?
++ De matériel génétique et d’une coque de protéines
+- D’un noyau et d’un cytoplasme | Il n’est pas une cellule.
+- De chloroplastes | Il n’a pas d’organites.
+- De mitochondries | Il n’a pas d’organites.
+= La coque s’appelle la capside.
+
+? 1 un | Où se trouve l’ADN d’une bactérie ?
++ Libre dans le cytoplasme
+- Dans un noyau | Elle n’en a pas.
+- Dans les mitochondries | Elle n’en a pas.
+- Hors de la cellule | Il est à l’intérieur.
+= C’est en général un chromosome en forme d’anneau.
+
+? 1 un | Toutes les bactéries sont-elles dangereuses ?
++ Non, beaucoup sont utiles
+- Oui, toutes | Notre intestin en contient des milliards d’utiles.
+- Oui, sauf en été | La saison ne compte pas.
+- Non, aucune ne l’est | Certaines donnent des maladies, comme le choléra.
+= Yaourt, sols, digestion.
+
+? 2 deux | Pourquoi les antibiotiques ne soignent-ils pas la grippe ?
++ Elle est due à un virus, et ils agissent sur les bactéries
+- Ils sont trop faibles | La dose n’est pas la question.
+- La grippe n’est pas une maladie | C’en est une.
+- Ils coûtent trop cher | Ce n’est pas la raison.
+= Les prendre sans avis médical favorise les résistances.
+
+? 2 rep | Lequel est le plus petit en général ?
++ Un virus
+- Une bactérie | Elle est souvent 10 à 100 fois plus grande.
+- Une cellule humaine | Elle est plus grande qu’une bactérie.
+- Un globule rouge | C’est une cellule.
+= La plupart ne se voient qu’au microscope électronique.
+
+? 2 un | Une bactérie se divise toutes les 20 minutes. Combien y en a-t-il après 1 heure, à partir d’une seule ?
+N 8
+= Trois divisions : 2, 4, 8.
+
+? 2 un | Que sont les plasmides ?
++ De petits anneaux d’ADN en plus du chromosome
+- Des virus | Ce sont des molécules d’ADN.
+- Des noyaux | Une bactérie n’en a pas.
+- Des sucres | Ce sont des molécules d’ADN.
+= Ils peuvent porter des gènes de résistance.
+
+? 2 deux | Laquelle est due à un virus ?
++ Le sida
+- Le choléra | Il est dû à une bactérie.
+- La tuberculose | Elle est due à une bactérie.
+- Le paludisme | Il est dû à un parasite, le plasmodium.
+= Le virus est le VIH.
+
+? 3 deux | Pourquoi dit-on souvent qu’un virus est à la limite du vivant ?
++ Il n’a ni cellule ni énergie propre, mais il se multiplie dans une cellule
+- Il est trop petit pour être vivant | La taille n’est pas le critère.
+- Il est vert | La couleur n’est pas le critère.
+- Il se déplace vite | Ce n’est pas le critère.
+= Seul, il ne se nourrit pas et ne se reproduit pas.
+
+? 3 vocab | Procaryote ou eucaryote : quel est le critère principal ?
++ L’absence ou la présence d’un noyau entouré d’une enveloppe
+- La couleur | Elle ne compte pas.
+- Le danger pour l’homme | Ce n’est pas un critère de structure.
+- La présence d’une membrane | Les deux en ont une.
+= Bactérie : procaryote. Levure : eucaryote.
+
+@chapitre echanges-cellulaires | Biologie · Les échanges cellulaires | fiches/premiere-s2-svt/echanges-cellulaires.html | fiches/premiere-s2-svt/echanges-cellulaires.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion un | Les échanges d’eau | 1. Les échanges d’eau
+@notion deux | Les substances dissoutes | 2. Solutés et particules
+
+? 1 vocab | Qu’est-ce que l’osmose ?
++ Le passage de l’eau à travers une membrane, vers le milieu le plus concentré
+- Le passage du sel vers l’eau pure | C’est de la diffusion.
+- L’évaporation de l’eau | L’eau reste liquide.
+- La fabrication d’eau | L’eau se déplace, elle n’est pas créée.
+= L’eau va vers le milieu hypertonique.
+
+? 1 un | Un globule rouge placé dans l’eau pure :
++ gonfle et éclate
+- se ratatine | C’est le cas dans de l’eau très salée.
+- ne change pas | L’eau entre.
+- se divise | Il n’a pas de noyau.
+= L’eau entre, et il n’a pas de paroi pour résister.
+
+? 1 un | Dans de l’eau très salée, une cellule :
++ perd de l’eau
+- gagne de l’eau | L’eau va vers le milieu le plus concentré.
+- éclate | C’est le cas dans l’eau pure.
+- grandit | Elle se ratatine.
+= C’est pourquoi le poisson salé se dessèche et se conserve.
+
+? 1 vocab | Deux solutions de même concentration sont :
++ isotoniques
+- hypertoniques | Ce mot désigne la plus concentrée.
+- hypotoniques | Ce mot désigne la moins concentrée.
+- insolubles | Ce n’est pas le sens.
+= Il n’y a pas de mouvement net d’eau.
+
+? 1 deux | La diffusion se fait :
++ du plus concentré vers le moins concentré
+- du moins concentré vers le plus concentré | Il faut alors de l’énergie.
+- toujours vers le bas | Elle suit les concentrations.
+- seulement dans le vide | Elle se fait dans un liquide ou un gaz.
+= Comme un parfum qui se répand dans une pièce.
+
+? 2 deux | Le transport actif :
++ demande de l’énergie (ATP)
+- se fait sans énergie | C’est la diffusion.
+- concerne seulement l’eau | Il concerne surtout des ions.
+- n’existe pas chez l’homme | Nos cellules l’utilisent sans cesse.
+= Il peut aller du moins concentré vers le plus concentré.
+
+? 2 un | Une cellule végétale plongée dans une solution très salée est :
++ plasmolysée
+- turgescente | C’est le cas dans l’eau pure.
+- éclatée | Elle perd de l’eau.
+- divisée | Ce n’est pas une division.
+= La membrane se décolle de la paroi.
+
+? 2 un | Pourquoi une cellule végétale n’éclate-t-elle pas dans l’eau pure ?
++ Sa paroi rigide résiste
+- L’eau n’y entre pas | Elle y entre.
+- Elle n’a pas de membrane | Elle en a une.
+- Elle rejette toute l’eau | Elle gonfle, puis la paroi résiste.
+= Elle devient turgescente : c’est ce qui garde la salade ferme.
+
+? 2 deux | Quand une cellule entoure et avale une particule, c’est :
++ la phagocytose
+- l’osmose | Elle concerne l’eau.
+- la photosynthèse | Elle utilise la lumière.
+- la diffusion | Elle se fait molécule par molécule.
+= Nos globules blancs capturent ainsi des microbes.
+
+? 2 un | Un morceau de pomme de terre pèse 10 g, puis 12 g après un bain. De combien de % sa masse a-t-elle augmenté ?
+N 20
+= \(\frac{2}{10}\times100=20\).
+
+? 3 un | Un morceau de pomme de terre a gagné 2 g dans un bain. Que peut-on dire de ce bain ?
++ Il était hypotonique par rapport aux cellules
+- Il était hypertonique | Le morceau aurait perdu de l’eau.
+- Il était isotonique | La masse n’aurait pas changé.
+- Il était vide | Il contenait de l’eau.
+= L’eau est entrée dans les cellules.
+
+? 3 deux | Pourquoi dit-on que la membrane a une perméabilité sélective ?
++ Elle laisse passer certaines substances et pas d’autres
+- Elle laisse tout passer | Elle trie.
+- Elle ne laisse rien passer | La cellule mourrait.
+- Elle change de couleur | Ce n’est pas le sens.
+= Des protéines servent de portes et de pompes.
+
+@chapitre mouvements-cellulaires | Biologie · Les mouvements cellulaires | fiches/premiere-s2-svt/mouvements-cellulaires.html | fiches/premiere-s2-svt/mouvements-cellulaires.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Les cellules qui bougent | 1. Mouvements de cellules
+@notion deux | Les mouvements internes | 2. Mouvements internes
+
+? 1 rep | Quelle structure permet au spermatozoïde de nager ?
++ Un flagelle
+- Une racine | C’est un organe de plante.
+- Une paroi | Elle n’est pas mobile.
+- Un os | C’est une cellule.
+= C’est un long prolongement qui ondule.
+
+? 1 rep | Les cils sont en général :
++ courts et nombreux
+- longs et uniques | C’est plutôt le flagelle.
+- en métal | Ce sont des structures vivantes.
+- à l’intérieur du noyau | Ils sont à la surface.
+= Ils battent ensemble, comme des rames.
+
+? 1 vocab | Qu’est-ce que la cyclose ?
++ Un mouvement du cytoplasme qui entraîne des organites
+- Un tour à vélo | Le mot est biologique.
+- La division de la cellule | C’est la mitose.
+- L’entrée de l’eau | C’est l’osmose.
+= On la voit bien dans certaines cellules végétales.
+
+? 1 un | Comment une amibe se déplace-t-elle ?
++ En déformant son contour (pseudopodes)
+- Avec des pattes | Elle n’a qu’une cellule.
+- Avec des ailes | Elle vit dans l’eau.
+- En roulant sur des roues | Ce n’est pas possible.
+= Pseudopode veut dire « faux pied ».
+
+? 1 vocab | Le cytosquelette est :
++ un réseau de filaments à l’intérieur de la cellule
+- un squelette d’os | Une cellule n’a pas d’os.
+- la paroi végétale | Elle est à l’extérieur.
+- un virus | C’est une structure de la cellule.
+= Il soutient la cellule et sert de rails.
+
+? 2 deux | Une vésicule parcourt 30 µm en 10 s. Quelle est sa vitesse, en µm/s ?
+N 3
+= \(30\div10\).
+
+? 2 un | Quel est le rôle des cils dans la trachée ?
++ Évacuer les poussières et le mucus
+- Avaler les aliments | C’est l’œsophage.
+- Produire du sang | C’est la moelle osseuse.
+- Capter la lumière | C’est l’œil.
+= La fumée de tabac les abîme.
+
+? 2 deux | Les mouvements actifs d’une cellule consomment :
++ de l’ATP
+- du sable | Ce n’est pas une source d’énergie.
+- de la lumière chez tous les êtres | Seules certaines cellules l’utilisent.
+- rien | Il faut de l’énergie.
+= C’est la monnaie d’énergie de la cellule.
+
+? 2 un | Une cellule qui se déplace dans son milieu montre un mouvement :
++ extracellulaire
+- intracellulaire | Il se passe à l’intérieur.
+- minéral | Ce n’est pas le mot.
+- planétaire | Ce n’est pas le mot.
+= Intra : dedans ; extra : dehors.
+
+? 2 deux | Dans une cellule d’élodée, que voit-on circuler pendant la cyclose ?
++ Des chloroplastes
+- Des globules rouges | C’est une plante.
+- Des os | C’est une plante.
+- Des grains de sable | Ce ne sont pas des organites.
+= Le cytoplasme les entraîne le long de la paroi.
+
+? 3 deux | On mesure un déplacement sur une photo. Que faut-il connaître pour trouver la vitesse réelle ?
++ L’échelle et la durée entre deux photos
+- La couleur de la cellule | Elle ne sert pas.
+- Le nom du photographe | Il ne sert pas.
+- La masse du microscope | Elle ne sert pas.
+= Vitesse = distance réelle ÷ temps.
+
+? 3 un | Un globule blanc quitte le sang pour rejoindre une plaie. Quel mécanisme utilise-t-il ?
++ La déformation de sa cellule
+- Un flagelle | Il n’en a pas.
+- Des cils | Il n’en a pas.
+- Le battement du cœur seulement | Le cœur ne le fait pas sortir du vaisseau.
+= Il se glisse entre les cellules de la paroi du vaisseau.
+
+@chapitre mitose | Biologie · La division cellulaire | fiches/premiere-s2-svt/mitose.html | fiches/premiere-s2-svt/mitose.html#entrainement | 
+@notion un | Le cycle cellulaire | 1. Le cycle cellulaire
+@notion deux | Les contrôles | 2. Contrôles du cycle
+
+? 1 un | À la fin d’une mitose, une cellule donne :
+N 2
+= Deux cellules filles.
+
+? 1 un | Les deux cellules filles ont :
++ la même information génétique que la cellule mère
+- la moitié des chromosomes | C’est la méiose.
+- le double des chromosomes | L’ADN a été copié puis partagé.
+- aucun chromosome | Elles en ont chacune un jeu complet.
+= La mitose conserve l’information.
+
+? 1 un | Quel est le bon ordre des phases ?
++ Prophase, métaphase, anaphase, télophase
+- Métaphase, prophase, télophase, anaphase | La prophase est la première.
+- Télophase, anaphase, métaphase, prophase | C’est l’ordre inverse.
+- Anaphase, prophase, métaphase, télophase | La prophase est la première.
+= Pour retenir : PMAT.
+
+? 1 un | En métaphase, les chromosomes sont :
++ alignés au milieu de la cellule
+- aux deux pôles | C’est la télophase.
+- invisibles | Ils sont très visibles.
+- hors de la cellule | Ils sont à l’intérieur.
+= Ils forment la plaque équatoriale.
+
+? 1 un | Une cellule à \(2n=46\) se divise par mitose. Combien de chromosomes a chaque cellule fille ?
+N 46
+= Le nombre est conservé.
+
+? 2 un | Que se passe-t-il pendant la phase S de l’interphase ?
++ L’ADN est copié
+- La cellule se coupe en deux | C’est la fin de la division.
+- Les chromosomes se séparent | C’est l’anaphase.
+- La cellule meurt | Elle se prépare à se diviser.
+= C’est la réplication.
+
+? 2 un | En anaphase, que font les chromatides sœurs ?
++ Elles se séparent et vont vers les pôles opposés
+- Elles se collent | Elles étaient déjà attachées.
+- Elles se copient | C’est la phase S.
+- Elles disparaissent | Elles se déplacent.
+= Des fibres du fuseau les tirent.
+
+? 2 un | Comment se termine la division d’une cellule végétale ?
++ Par la formation d’une nouvelle paroi au milieu
+- Par un étranglement comme chez l’animal | La paroi rigide l’empêche.
+- Par une explosion | Ce n’est pas le cas.
+- Par une fusion | Les cellules se séparent.
+= La cellule animale, elle, s’étrangle.
+
+? 2 un | Une cellule subit 4 mitoses successives. Combien de cellules obtient-on ?
+N 16
+= \(2^4=16\).
+
+? 2 deux | Quand les cellules se divisent sans contrôle, il peut se former :
++ une tumeur
+- un os neuf | Ce n’est pas une croissance normale.
+- un virus | Un virus n’est pas une cellule.
+- une vitamine | C’est une molécule.
+= Le cancer est une maladie de la division cellulaire.
+
+? 3 deux | Pourquoi une cellule vérifie-t-elle son ADN avant de se diviser ?
++ Pour ne pas transmettre d’erreurs
+- Pour gagner du temps | Le contrôle en prend.
+- Pour devenir plus lourde | Ce n’est pas le but.
+- Pour changer d’espèce | Ce n’est pas possible.
+= Une cellule trop abîmée peut s’autodétruire.
+
+? 3 un | À quoi sert la mitose chez un adulte ?
++ À remplacer les cellules usées et réparer les tissus
+- À fabriquer les spermatozoïdes et les ovules | C’est la méiose qui les forme.
+- À rien, il ne grandit plus | La peau se renouvelle sans cesse.
+- À produire du calcaire | Ce n’est pas son rôle.
+= Une plaie se referme grâce à elle.
+
+@chapitre chromosomes | Biologie · Les chromosomes | fiches/premiere-s2-svt/chromosomes.html | fiches/premiere-s2-svt/chromosomes.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion un | La garniture | 1. La garniture
+@notion deux | Méthodes et anomalies | 2. Méthodes et anomalies
+
+? 1 un | Combien de chromosomes une cellule humaine ordinaire contient-elle ?
+N 46
+= 23 paires.
+
+? 1 un | Quels chromosomes sexuels une femme a-t-elle en général ?
++ XX
+- XY | C’est en général le cas d’un homme.
+- YY | Ce n’est pas une garniture habituelle.
+- X seul | C’est une anomalie, le syndrome de Turner.
+= L’homme : XY.
+
+? 1 vocab | Qu’est-ce qu’un caryotype ?
++ La photo des chromosomes classés par paires
+- Une maladie | C’est un document.
+- Un type de cœur | Ce n’est pas le sens.
+- Un groupe sanguin | Ce n’est pas le sens.
+= Ils sont rangés par taille et par forme.
+
+? 1 deux | La trisomie 21, c’est :
++ trois chromosomes 21 au lieu de deux
+- 21 chromosomes au total | La cellule en a 47.
+- un chromosome 21 en moins | Il y en a un en trop.
+- une infection | C’est une anomalie chromosomique.
+= Total : 47 chromosomes.
+
+? 1 un | Une cellule qui a ses chromosomes par paires est dite :
++ diploïde
+- haploïde | Elle n’a qu’un exemplaire de chaque.
+- triploïde | Elle en a trois.
+- stérile | Ce n’est pas le mot.
+= On écrit \(2n\).
+
+? 2 un | Combien de chromosomes un ovule humain contient-il ?
+N 23
+= Il est haploïde : \(n=23\).
+
+? 2 un | Chez une espèce à \(2n=8\), combien de paires y a-t-il ?
+N 4
+= C’est le cas de la mouche drosophile.
+
+? 2 vocab | Un chromosome « double » est formé de :
++ deux chromatides sœurs
+- deux cellules | Il est dans une seule cellule.
+- deux noyaux | Il est dans le noyau.
+- deux virus | Il est fait d’ADN et de protéines.
+= Elles sont réunies au centromère.
+
+? 2 deux | Pourquoi photographie-t-on les chromosomes en métaphase ?
++ Ils y sont très condensés et bien visibles
+- Ils y sont absents | Ils sont présents à toutes les phases.
+- Ils y sont colorés naturellement | On les colore.
+- Ils y sont décondensés | C’est le cas en interphase.
+= Un produit bloque la division à ce moment.
+
+? 2 deux | Une anomalie du nombre de chromosomes vient souvent :
++ d’une mauvaise séparation pendant la méiose
+- d’un mauvais repas | Ce n’est pas la cause.
+- d’un coup de froid | Ce n’est pas la cause.
+- d’un mauvais sort | La cause est biologique.
+= Elle n’est la faute de personne.
+
+? 3 un | La chromatine et le chromosome sont :
++ deux états du même matériel, ADN et protéines
+- deux molécules sans rapport | Le contenu est le même.
+- deux organes | Ce sont des structures du noyau.
+- deux maladies | Ce sont des structures normales.
+= Déroulée en interphase, condensée pendant la division.
+
+? 3 deux | Un caryotype montre 45 chromosomes, avec un seul X. Quel est l’état le plus probable ?
++ Une monosomie X (syndrome de Turner)
+- Une trisomie 21 | On aurait 47 chromosomes.
+- Un caryotype masculin normal | On aurait 46 chromosomes, XY.
+- Un ovule normal | Il aurait 23 chromosomes.
+= Mono : un seul chromosome au lieu de deux.
+
+@chapitre constituants-matiere-vivante | Biologie · Les constituants du vivant | fiches/premiere-s2-svt/constituants-matiere-vivante.html | fiches/premiere-s2-svt/constituants-matiere-vivante.html#entrainement | 
+@notion rep | Les repères | Repères essentiels
+@notion un | Les grandes molécules | 1. Macromolécules
+@notion deux | Leurs rôles | 2. Rôle biologique
+
+? 1 rep | Quel est le constituant le plus abondant des êtres vivants ?
++ L’eau
+- Le sucre | Il est bien moins abondant.
+- Le fer | Il n’y en a que des traces.
+- La graisse | Elle vient après l’eau.
+= Environ 60 à 70 % de notre masse.
+
+? 1 un | De quoi les protéines sont-elles faites ?
++ D’acides aminés
+- De glucose | C’est l’amidon ou le glycogène.
+- D’acides gras | Ce sont les lipides.
+- De nucléotides | C’est l’ADN.
+= Il en existe vingt sortes courantes.
+
+? 1 un | L’amidon est :
++ un glucide
+- un lipide | C’est l’huile, par exemple.
+- une protéine | Il est fait de glucose.
+- un sel minéral | C’est une molécule organique.
+= On en trouve dans le riz, le mil et le pain.
+
+? 1 un | Quel réactif colore l’amidon en bleu-violet ?
++ L’eau iodée
+- La liqueur de Fehling | Elle détecte des sucres réducteurs.
+- L’eau de chaux | Elle détecte le dioxyde de carbone.
+- Le vinaigre | Ce n’est pas un réactif de l’amidon.
+= C’est un test très simple.
+
+? 1 deux | Quel est le rôle principal des glucides ?
++ Fournir de l’énergie
+- Porter l’information génétique | C’est l’ADN.
+- Transporter l’oxygène | C’est l’hémoglobine.
+- Donner la couleur des yeux | Ce sont des pigments.
+= Le glucose est le carburant des cellules.
+
+? 2 un | Un lipide simple (triglycéride) est fait de glycérol et de :
++ trois acides gras
+- trois glucoses | Ce serait un glucide.
+- trois acides aminés | Ce serait un petit peptide.
+- trois sels | Ce sont des minéraux.
+= Tri- veut dire trois.
+
+? 2 deux | Quel rôle les lipides jouent-ils dans la cellule ?
++ Ils forment les membranes et des réserves d’énergie
+- Ils portent les gènes | C’est l’ADN.
+- Ils digèrent les aliments | Ce sont les enzymes.
+- Aucun | Ils sont indispensables.
+= À masse égale, ils donnent plus d’énergie que les glucides.
+
+? 2 deux | Une enzyme est en général :
++ une protéine
+- un sel minéral | C’est une grande molécule.
+- un sucre | Ce n’est pas sa nature.
+- une graisse | Ce n’est pas sa nature.
+= Elle accélère une réaction chimique.
+
+? 2 un | Quels éléments chimiques sont les plus abondants dans la matière organique ?
++ Carbone, hydrogène, oxygène et azote
+- Or, argent, cuivre et zinc | Ce sont des métaux.
+- Hélium, néon et argon | Ce sont des gaz rares.
+- Fer, plomb et étain | Ce sont des métaux.
+= On retient CHON.
+
+? 2 un | Le glycogène est une réserve de glucose :
++ chez l’animal
+- chez la plante | C’est l’amidon.
+- dans les roches | Il est organique.
+- dans l’eau de mer | Il est dans des cellules.
+= Dans le foie et les muscles.
+
+? 3 deux | Pourquoi une protéine chauffée perd-elle souvent sa fonction ?
++ Sa forme dans l’espace change
+- Elle gèle | On la chauffe.
+- Elle devient du sucre | Sa nature ne change pas.
+- Elle s’envole | Elle reste sur place.
+= Comme le blanc d’œuf, qui durcit : c’est la dénaturation.
+
+? 3 un | 100 g d’un aliment frais donnent 25 g de matière sèche. Combien de % d’eau contenait-il ?
+N 75
+= \(100-25=75\).
+
+@chapitre support-information-genetique | Biologie · L’ADN | fiches/premiere-s2-svt/support-information-genetique.html | fiches/premiere-s2-svt/support-information-genetique.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion un | La structure | 1. Structure de l’ADN
+@notion deux | La réplication | 2. Réplication
+
+? 1 un | Quelle est la forme de la molécule d’ADN ?
++ Une double hélice
+- Un cercle plein | Ce n’est pas sa forme.
+- Une étoile | Ce n’est pas sa forme.
+- Un cube | Ce n’est pas sa forme.
+= Deux brins enroulés, comme une échelle tordue.
+
+? 1 un | Quelles sont les quatre bases de l’ADN ?
++ A, T, C, G
+- A, U, C, G | U se trouve dans l’ARN.
+- A, B, C, D | Ce sont des lettres de l’alphabet.
+- X, Y, Z, W | X et Y sont des chromosomes.
+= Adénine, thymine, cytosine, guanine.
+
+? 1 un | Dans l’ADN, l’adénine (A) est toujours en face de :
++ la thymine (T)
+- la guanine (G) | Elle est en face de C.
+- la cytosine (C) | Elle est en face de G.
+- l’adénine (A) | Deux bases identiques ne s’associent pas.
+= A avec T, C avec G.
+
+? 1 un | Un brin porte ATGC. Quel est le brin complémentaire, base par base ?
++ TACG
+- ATGC | On écrit la base associée, pas la même.
+- UACG | U est dans l’ARN.
+- CGTA | On respecte l’ordre des bases.
+= A→T, T→A, G→C, C→G.
+
+? 1 deux | Quand la cellule copie-t-elle son ADN ?
++ Avant de se diviser
+- Après sa mort | Elle ne copie plus rien.
+- Pendant l’anaphase | Les chromatides se séparent.
+- Jamais | Sans copie, l’information serait perdue.
+= Pendant l’interphase, phase S.
+
+? 2 deux | Pourquoi dit-on que la réplication est semi-conservative ?
++ Chaque nouvelle molécule garde un brin ancien et a un brin neuf
+- La moitié de l’ADN est perdue | Rien n’est perdu.
+- Elle se fait une fois sur deux | Elle se fait à chaque cycle.
+- Les deux brins sont neufs | L’un des deux est ancien.
+= Montré par Meselson et Stahl en 1958.
+
+? 2 un | Un ADN contient 30 % de A. Quel est le pourcentage de G ?
+N 20
+= A = T = 30 ; il reste 40 pour C et G.
+
+? 2 vocab | Qu’est-ce qu’un gène ?
++ Un morceau d’ADN qui porte une information
+- Une cellule entière | Il est dans la cellule.
+- Une protéine | Il peut permettre de la fabriquer.
+- Une maladie | Tout le monde a des gènes.
+= Nous en avons environ 20 000 qui codent des protéines.
+
+? 2 un | Un nucléotide est formé d’un phosphate, d’un sucre et :
++ d’une base
+- d’un acide gras | C’est dans les lipides.
+- d’un acide aminé | C’est dans les protéines.
+- d’un métal | Ce n’est pas un constituant.
+= Dans l’ADN, le sucre est le désoxyribose.
+
+? 2 vocab | Une modification de la séquence d’ADN s’appelle :
++ une mutation
+- une mitose | C’est une division.
+- une migration | C’est un déplacement.
+- une digestion | Elle concerne les aliments.
+= Elle peut être sans effet, nuisible ou parfois utile.
+
+? 3 un | Pourquoi la complémentarité des bases est-elle si utile ?
++ Un brin suffit pour refaire l’autre
+- Elle colore l’ADN | Ce n’est pas son rôle.
+- Elle rend l’ADN liquide | Ce n’est pas son rôle.
+- Elle empêche toute copie | Elle permet la copie.
+= C’est la clé de la réplication et de la réparation.
+
+? 3 deux | Une molécule d’ADN se réplique 3 fois. Combien de molécules obtient-on ?
+N 8
+= \(2^3=8\).
+
+@chapitre synthese-proteines | Biologie · La synthèse des protéines | fiches/premiere-s2-svt/synthese-proteines.html | fiches/premiere-s2-svt/synthese-proteines.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion un | ADN et ARN | 1. ADN, ARN et réplication
+@notion deux | De l’ADN à la protéine | 2. De l’ADN à une protéine
+
+? 1 deux | Quelles sont les deux grandes étapes ?
++ La transcription, puis la traduction
+- La traduction, puis la transcription | L’ordre est inverse.
+- La digestion, puis l’absorption | C’est la nutrition.
+- La mitose, puis la méiose | Ce sont des divisions.
+= ADN → ARN messager → protéine.
+
+? 1 un | Quelle base de l’ARN remplace la thymine ?
++ L’uracile (U)
+- L’adénine (A) | Elle est dans les deux.
+- La guanine (G) | Elle est dans les deux.
+- La cytosine (C) | Elle est dans les deux.
+= ARN : A, U, C, G.
+
+? 1 deux | Où se fait la traduction ?
++ Sur les ribosomes, dans le cytoplasme
+- Dans le noyau | C’est la transcription.
+- Dans la vacuole | Elle stocke de l’eau.
+- Sur la paroi | Elle protège la cellule.
+= Le ribosome lit l’ARN messager.
+
+? 1 vocab | Un codon est formé de combien de nucléotides ?
+N 3
+= On parle de triplet.
+
+? 1 deux | À quoi correspond en général un codon ?
++ À un acide aminé
+- À une protéine entière | Il en faut beaucoup.
+- À un chromosome | Il est bien plus grand.
+- À une cellule | Elle est bien plus grande.
+= Les codons sont lus l’un après l’autre.
+
+? 2 deux | Un ARN messager a 30 nucléotides, tous traduits. Combien d’acides aminés donne-t-il ?
+N 10
+= \(30\div3=10\).
+
+? 2 deux | Le brin transcrit d’ADN porte TAC. Quel est le codon de l’ARN ?
++ AUG
+- ATG | L’ARN n’a pas de T.
+- UAC | On écrit les bases complémentaires.
+- TAC | On écrit les bases complémentaires.
+= T→A, A→U, C→G : c’est souvent le codon de départ.
+
+? 2 un | Quelle est la différence entre ADN et ARN messager ?
++ L’ARN a un seul brin et quitte le noyau
+- L’ARN a quatre brins | Il n’en a qu’un.
+- L’ADN sort du noyau pour être lu | Il y reste.
+- Il n’y en a pas | Sucre, base U et nombre de brins diffèrent.
+= Il porte une copie du message.
+
+? 2 deux | Quel est le rôle de l’ARN de transfert ?
++ Il apporte les acides aminés au ribosome
+- Il copie l’ADN | C’est une enzyme qui le fait.
+- Il digère les protéines | Ce sont des enzymes.
+- Il ferme le noyau | Ce n’est pas son rôle.
+= Son anticodon reconnaît le codon.
+
+? 2 deux | Que fait un codon « stop » ?
++ Il arrête la traduction
+- Il arrête le cœur | Il agit dans la cellule.
+- Il ajoute deux acides aminés | Il n’en ajoute aucun.
+- Il commence la protéine | C’est le codon de départ AUG.
+= UAA, UAG et UGA.
+
+? 3 deux | Le code génétique est dit universel. Que veut-on dire ?
++ Presque tous les êtres vivants utilisent le même code
+- Tous les êtres vivants ont les mêmes gènes | Le code est le même, pas le message.
+- Il vient de l’espace | Ce n’est pas le sens.
+- Il ne contient qu’un codon | Il en contient 64.
+= Une bactérie peut ainsi fabriquer de l’insuline humaine.
+
+? 3 deux | Une base est remplacée, mais la protéine ne change pas. Pourquoi ?
++ Plusieurs codons peuvent donner le même acide aminé
+- L’ADN ne sert à rien | Il porte le message.
+- La protéine n’a pas d’acides aminés | Elle en est faite.
+- La cellule est morte | Ce n’est pas la raison.
+= On dit que le code est redondant.
+
+@chapitre enzymes | Biologie · Les enzymes | fiches/premiere-s2-svt/enzymes.html | fiches/premiere-s2-svt/enzymes.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion un | La catalyse | 1. Principe de la catalyse
+@notion deux | Les facteurs | 2. Facteurs d’activité
+
+? 1 un | Que fait une enzyme ?
++ Elle accélère une réaction chimique
+- Elle arrête toutes les réactions | Elle les accélère.
+- Elle fournit de la lumière | Ce n’est pas son rôle.
+- Elle transporte l’oxygène | C’est l’hémoglobine.
+= C’est un catalyseur biologique.
+
+? 1 un | Après la réaction, l’enzyme est :
++ intacte et réutilisable
+- détruite | Elle ressort inchangée.
+- transformée en produit | C’est le substrat qui change.
+- transformée en sucre | C’est une protéine.
+= Une petite quantité suffit.
+
+? 1 vocab | Comment appelle-t-on la molécule sur laquelle l’enzyme agit ?
++ Le substrat
+- Le produit | C’est le résultat.
+- Le témoin | C’est une expérience de comparaison.
+- Le solvant | C’est le liquide.
+= Substrat → produit.
+
+? 1 deux | Vers quelle température les enzymes humaines travaillent-elles le mieux ?
++ 37 °C
+- 0 °C | Elles sont presque inactives.
+- 100 °C | Elles sont détruites.
+- −20 °C | Elles sont inactives.
+= C’est la température du corps.
+
+? 1 un | L’amylase de la salive agit sur :
++ l’amidon
+- les graisses | C’est la lipase.
+- les protéines | C’est la pepsine, par exemple.
+- l’eau | Elle l’utilise, sans que ce soit son substrat principal.
+= Un morceau de pain mâché longtemps devient sucré.
+
+? 2 deux | Que se passe-t-il si l’on fait bouillir une enzyme ?
++ Elle perd son activité pour toujours
+- Elle devient plus rapide | Sa forme est détruite.
+- Rien | Sa forme est détruite.
+- Elle dort et se réveille ensuite | C’est plutôt l’effet du froid.
+= Elle est dénaturée.
+
+? 2 deux | On refroidit une enzyme à 0 °C, puis on la réchauffe à 37 °C. Que devient-elle ?
++ Elle retrouve son activité
+- Elle est détruite | Le froid ralentit sans détruire.
+- Elle explose | Ce n’est pas le cas.
+- Elle change de substrat | Sa forme est restée la même.
+= C’est pourquoi le réfrigérateur conserve les aliments.
+
+? 2 un | On dit que l’enzyme est spécifique. Pourquoi ?
++ Elle agit sur un substrat ou un type de réaction précis
+- Elle est très chère | Ce n’est pas le sens.
+- Elle agit sur tout | C’est l’inverse.
+- Elle est rare | Une cellule en contient des milliers.
+= Comme une clé et sa serrure.
+
+? 2 deux | Dans quel milieu la pepsine de l’estomac agit-elle ?
++ Un milieu très acide (pH 2 environ)
+- Un milieu très basique | L’estomac est acide.
+- Un milieu neutre seulement | Elle y est presque inactive.
+- Sans eau | Il faut de l’eau.
+= Chaque enzyme a son pH optimal.
+
+? 2 un | Où le substrat se fixe-t-il ?
++ Sur le site actif de l’enzyme
+- Sur le noyau | Une enzyme n’a pas de noyau.
+- Sur la paroi du tube | Ce n’est pas le lieu de réaction.
+- Nulle part | Il se fixe un court instant.
+= C’est un petit creux de forme adaptée.
+
+? 3 deux | On ajoute toujours plus de substrat, sans ajouter d’enzyme. La vitesse :
++ augmente puis atteint un maximum
+- augmente sans fin | Toutes les enzymes finissent par être occupées.
+- devient nulle | Elles travaillent toujours.
+- diminue dès le début | Elle augmente d’abord.
+= On parle de saturation.
+
+? 3 un | Pourquoi faut-il un tube témoin sans enzyme ?
++ Pour montrer que c’est bien l’enzyme qui agit
+- Pour utiliser plus de matériel | Il a un but précis.
+- Pour refroidir les autres | Ce n’est pas son rôle.
+- Pour remplacer l’expérience | Il la complète.
+= On ne change qu’une seule chose à la fois.
+
+@chapitre photosynthese | Biologie · La photosynthèse | fiches/premiere-s2-svt/photosynthese.html | fiches/premiere-s2-svt/photosynthese.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | La phase claire | 1. Phase claire
+@notion deux | Le cycle de Calvin | 2. Cycle de Calvin (anciennement phase sombre)
+
+? 1 rep | De quoi la plante a-t-elle besoin pour la photosynthèse ?
++ D’eau, de dioxyde de carbone et de lumière
+- De viande et de sel | Elle fabrique sa matière organique.
+- De dioxygène et d’obscurité | Il faut de la lumière.
+- De sucre et de terre seulement | Elle fabrique le sucre.
+= Elle produit des glucides et du dioxygène.
+
+? 1 rep | Quel gaz la photosynthèse rejette-t-elle ?
++ Le dioxygène
+- Le dioxyde de carbone | Elle l’absorbe.
+- Le diazote | Il ne participe pas.
+- Le méthane | Il ne participe pas.
+= C’est le gaz que nous respirons.
+
+? 1 vocab | Quel pigment capte la lumière ?
++ La chlorophylle
+- L’hémoglobine | C’est un pigment du sang.
+- La mélanine | C’est un pigment de la peau.
+- La craie | Ce n’est pas un pigment.
+= Elle donne leur couleur verte aux feuilles.
+
+? 1 un | Dans quel organite se fait la photosynthèse ?
++ Le chloroplaste
+- La mitochondrie | Elle fait la respiration.
+- Le noyau | Il contient l’ADN.
+- Le ribosome | Il fait des protéines.
+= On en trouve surtout dans les feuilles.
+
+? 1 rep | Une feuille éclairée puis décolorée devient bleu-violet avec l’eau iodée. Qu’a-t-elle fabriqué ?
++ De l’amidon
+- Du sel | L’eau iodée ne le détecte pas.
+- De la graisse | L’eau iodée ne la détecte pas.
+- Du calcaire | Ce n’est pas un produit de la feuille.
+= C’est la forme de réserve du glucose.
+
+? 2 un | D’où vient le dioxygène rejeté ?
++ De l’eau
+- Du dioxyde de carbone | Des expériences avec de l’oxygène marqué l’ont montré.
+- Du sol | L’eau en vient, mais le gaz est issu de l’eau.
+- De la chlorophylle | Elle n’est pas consommée.
+= C’est la photolyse de l’eau.
+
+? 2 deux | Que se passe-t-il dans le cycle de Calvin ?
++ Le CO₂ est transformé en glucides
+- L’eau est cassée | C’est la phase claire.
+- L’oxygène est produit | C’est la phase claire.
+- La lumière est captée | C’est la phase claire.
+= Il utilise l’ATP et le NADPH de la phase claire.
+
+? 2 un | Où se déroule la phase claire ?
++ Dans les membranes des thylakoïdes
+- Dans le stroma | C’est le cycle de Calvin.
+- Dans le noyau | Il contient l’ADN.
+- Dans la racine | Il y fait noir.
+= C’est là que se trouve la chlorophylle.
+
+? 2 rep | La nuit, une plante :
++ respire seulement
+- fait la photosynthèse seulement | Il n’y a pas de lumière.
+- ne fait rien | Elle vit, donc elle respire.
+- rejette beaucoup d’oxygène | Elle en consomme.
+= Le jour, elle fait les deux.
+
+? 2 rep | Quel facteur peut limiter la photosynthèse en plein soleil ?
++ Le manque d’eau ou de CO₂
+- L’excès de noir | Il fait jour.
+- Le bruit | Il n’a pas d’effet.
+- La couleur du pot | Elle n’a pas d’effet direct.
+= Une plante assoiffée ferme ses stomates, donc le CO₂ n’entre plus.
+
+? 3 rep | Une plante rejette 12 mL de O₂ à la lumière et en consomme 3 mL à l’obscurité, dans le même temps. Quelle est la production totale de O₂, en mL ?
+N 15
+= Photosynthèse brute = nette + respiration : \(12+3\).
+
+? 3 deux | Pourquoi l’expression « phase sombre » est-elle trompeuse ?
++ Le cycle de Calvin se fait aussi le jour et dépend des produits de la phase claire
+- Il ne se fait qu’en pleine nuit | Il s’arrête vite sans lumière.
+- Il produit de la lumière | Il n’en produit pas.
+- Il n’existe pas | Il existe bien.
+= Il n’utilise pas directement la lumière.
+
+@chapitre respiration | Biologie · La respiration cellulaire | fiches/premiere-s2-svt/respiration.html | fiches/premiere-s2-svt/respiration.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Mettre en évidence | 1. Mise en évidence sur documents
+@notion deux | Mesurer | 2. Mesurer et comparer
+
+? 1 rep | Que consomme une cellule qui respire ?
++ Du dioxygène et des nutriments
+- Du dioxyde de carbone et de la lumière | C’est la photosynthèse.
+- De l’azote et du sel | Ce n’est pas la respiration.
+- Du sable | Ce n’est pas un nutriment.
+= Elle rejette du CO₂ et de l’eau.
+
+? 1 un | Quel réactif montre le rejet de CO₂ ?
++ L’eau de chaux, qui se trouble
+- L’eau iodée | Elle détecte l’amidon.
+- L’eau sucrée | Elle ne détecte rien.
+- Le papier pH bleu seulement | Le test classique est l’eau de chaux.
+= Soufflez dans de l’eau de chaux : elle devient laiteuse.
+
+? 1 vocab | Dans quel organite se fait l’essentiel de la respiration ?
++ La mitochondrie
+- Le chloroplaste | Il fait la photosynthèse.
+- Le noyau | Il contient l’ADN.
+- La vacuole | Elle stocke des substances.
+= Une cellule musculaire en a beaucoup.
+
+? 1 vocab | L’ATP est :
++ une molécule qui apporte l’énergie aux cellules
+- un gaz | C’est une molécule dissoute.
+- un organe | C’est une molécule.
+- un virus | C’est une molécule.
+= Adénosine triphosphate.
+
+? 1 rep | Les plantes respirent-elles ?
++ Oui, jour et nuit
+- Non, jamais | Toutes leurs cellules ont besoin d’énergie.
+- Seulement la nuit | Le jour, la photosynthèse la masque.
+- Seulement le jour | Elles respirent en permanence.
+= Racines, tiges, feuilles et graines respirent.
+
+? 2 rep | \(\text{C}_6\text{H}_{12}\text{O}_6+a\,\text{O}_2\rightarrow6\,\text{CO}_2+6\,\text{H}_2\text{O}\). Combien vaut \(a\) ?
+N 6
+= Six molécules de dioxygène pour un glucose.
+
+? 2 deux | Le quotient respiratoire est le rapport :
++ CO₂ rejeté / O₂ consommé
+- O₂ consommé / CO₂ rejeté | La fraction est à l’envers.
+- masse / taille | Ce n’est pas un quotient respiratoire.
+- eau / sucre | Ce n’est pas ce rapport.
+= On le note QR.
+
+? 2 deux | Des graines consomment 10 mL de O₂ et rejettent 7 mL de CO₂. Quel est le QR ?
+N 0,7
+= Une valeur proche de 0,7 évoque l’utilisation de lipides.
+
+? 2 deux | 20 g de graines consomment 40 mL de O₂ en 2 h. Quelle est l’intensité respiratoire, en mL par g et par h ?
+N 1
+= \(40\div(20\times2)\).
+
+? 2 un | Où commence la dégradation du glucose ?
++ Dans le cytoplasme, avec la glycolyse
+- Dans le noyau | Il contient l’ADN.
+- Dans le sang | Il transporte le glucose.
+- Hors du corps | C’est dans la cellule.
+= Elle se poursuit ensuite dans la mitochondrie.
+
+? 3 deux | Le QR vaut 1. Quel aliment la cellule utilise-t-elle surtout ?
++ Des glucides
+- Des lipides | Le QR serait proche de 0,7.
+- Du sel | Il ne fournit pas d’énergie.
+- De l’eau | Elle ne fournit pas d’énergie.
+= Pour le glucose : \(6\div6=1\).
+
+? 3 un | Pourquoi le corps se réchauffe-t-il pendant un effort ?
++ Une partie de l’énergie de la respiration devient de la chaleur
+- L’air est plus chaud | La chaleur vient du corps.
+- Le cœur frotte contre les côtes | Ce n’est pas la cause.
+- Le sang bout | Ce n’est pas le cas.
+= Tout n’est pas transformé en ATP.
+
+@chapitre fermentation | Biologie · La fermentation | fiches/premiere-s2-svt/fermentation.html | fiches/premiere-s2-svt/fermentation.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Exploiter des observations | 1. Exploiter des observations
+@notion deux | Les sortes de fermentation | 2. Diversité des transformations
+
+? 1 rep | Une fermentation alcoolique ou lactique se fait :
++ sans utiliser le dioxygène
+- avec beaucoup de lumière | Elle n’en a pas besoin.
+- seulement dans l’espace | Elle est très courante.
+- sans aucun être vivant | Des levures ou des bactéries la font.
+= Elle libère peu d’énergie.
+
+? 1 rep | Que produit la fermentation alcoolique ?
++ De l’éthanol et du dioxyde de carbone
+- Du dioxygène | C’est la photosynthèse.
+- Du lactate | C’est la fermentation lactique.
+- Du sel | Ce n’est pas un produit.
+= Elle est faite par des levures.
+
+? 1 deux | Quel aliment est obtenu par fermentation lactique ?
++ Le lait caillé
+- Le sel | C’est un minéral.
+- L’eau minérale | Elle ne fermente pas.
+- L’huile d’arachide | Elle est pressée.
+= Des bactéries transforment le sucre du lait en acide lactique.
+
+? 1 deux | Pourquoi la pâte à pain gonfle-t-elle ?
++ Les levures dégagent du CO₂
+- La farine se met à bouillir | Il fait trop froid pour cela.
+- L’eau gèle | Il fait trop chaud pour cela.
+- Le sel est un gaz | C’est un solide.
+= Les bulles restent prises dans la pâte.
+
+? 1 vocab | Un milieu sans dioxygène est dit :
++ anaérobie
+- aérobie | Il contient du dioxygène.
+- acide | Ce mot parle du pH.
+- salé | Ce mot parle du sel.
+= Le préfixe an- veut dire « sans ».
+
+? 2 rep | Combien d’ATP nets la fermentation donne-t-elle par glucose ?
+N 2
+= Bien moins que la respiration, qui en donne une trentaine.
+
+? 2 deux | Que se passe-t-il dans un muscle lors d’un effort très intense ?
++ Il produit aussi du lactate
+- Il fait de la photosynthèse | Il n’a pas de chlorophylle.
+- Il produit de l’alcool | C’est le cas des levures.
+- Il s’arrête de consommer du glucose | Il en consomme davantage.
+= Une partie de l’énergie vient de la fermentation lactique.
+
+? 2 un | Des levures dans de l’eau sucrée, sans air : que devient le glucose ?
++ Il diminue
+- Il augmente | Les levures le consomment.
+- Il ne change pas | Les levures le consomment.
+- Il gèle | Ce n’est pas un changement d’état.
+= L’éthanol et le CO₂ augmentent.
+
+? 2 rep | \(\text{C}_6\text{H}_{12}\text{O}_6\rightarrow2\,\text{C}_2\text{H}_5\text{OH}+a\,\text{CO}_2\). Combien vaut \(a\) ?
+N 2
+= Carbone : \(4+2=6\).
+
+? 2 rep | Pourquoi la fermentation donne-t-elle peu d’énergie ?
++ Le glucose n’est dégradé qu’en partie
+- Le glucose est mauvais | C’est le même glucose.
+- Il fait trop froid | Ce n’est pas la raison.
+- Il y a trop d’oxygène | Elle n’en utilise pas.
+= Il reste beaucoup d’énergie dans l’alcool ou le lactate.
+
+? 3 deux | La transformation du vin en vinaigre demande de l’air. Est-ce une vraie fermentation ?
++ Non, c’est une oxydation, malgré son nom traditionnel
+- Oui, car il n’y a pas d’air | Elle a besoin de dioxygène.
+- Oui, car elle produit de l’alcool | Elle le consomme.
+- Non, car aucun être vivant n’agit | Des bactéries la réalisent.
+= Le dioxygène y est utilisé.
+
+? 3 un | Avec de l’air, les levures grandissent plus vite. Pourquoi ?
++ Elles respirent et obtiennent plus d’ATP par glucose
+- L’air les nourrit | Leur nourriture est le glucose.
+- Elles font la photosynthèse | Elles n’ont pas de chlorophylle.
+- L’air les refroidit | Ce n’est pas la raison.
+= La respiration est bien plus rentable.
+
+@chapitre besoins-organisme | Biologie · Les besoins de l’organisme | fiches/premiere-s2-svt/besoins-organisme.html | fiches/premiere-s2-svt/besoins-organisme.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Matière et énergie | 1. Besoins en matière et énergie
+@notion deux | Le bilan | 2. Modèle de bilan
+
+? 1 un | De quoi l’organisme a-t-il besoin ?
++ De matière et d’énergie
+- D’énergie seulement | Il faut aussi construire et réparer.
+- De matière seulement | Il faut aussi de l’énergie.
+- De rien au repos | Même au repos, il dépense de l’énergie.
+= Croissance, réparation, chaleur, mouvement.
+
+? 1 un | Quand on dort, le corps :
++ dépense encore de l’énergie
+- ne dépense rien | Le cœur et le cerveau travaillent.
+- s’arrête | Les organes fonctionnent.
+- ne respire plus | On respire en dormant.
+= C’est le métabolisme de repos.
+
+? 1 rep | Quels constituants n’apportent pas d’énergie ?
++ L’eau, les vitamines et les sels minéraux
+- Les glucides | Environ 17 kJ/g.
+- Les lipides | Environ 38 kJ/g.
+- Les protéines | Environ 17 kJ/g.
+= Ils sont pourtant indispensables.
+
+? 1 vocab | Quelle est l’unité de l’énergie utilisée en biologie ?
++ Le kilojoule
+- Le kilomètre | C’est une distance.
+- Le kilogramme | C’est une masse.
+- Le litre | C’est un volume.
+= On voit aussi la kilocalorie : 1 kcal = 4,18 kJ.
+
+? 1 un | Quel facteur change les besoins en énergie ?
++ L’âge et l’activité
+- La couleur des vêtements | Elle ne compte pas.
+- Le prénom | Il ne compte pas.
+- Le jour de la semaine | Il ne compte pas.
+= Taille, climat et croissance comptent aussi.
+
+? 2 rep | Quel constituant donne le plus d’énergie par gramme ?
++ Les lipides
+- Les glucides | Environ 17 kJ/g.
+- Les protéines | Environ 17 kJ/g.
+- L’eau | Elle n’en donne pas.
+= Environ 38 kJ/g, plus du double.
+
+? 2 rep | Dans un exercice, quelle énergie apportent 10 g de glucides, en kJ (17 kJ/g) ?
+N 170
+= \(10\times17\).
+
+? 2 deux | Le bilan énergétique est :
++ apports − dépenses
+- apports + dépenses | On compare les deux.
+- dépenses ÷ âge | Ce n’est pas la définition.
+- masse × taille | Ce n’est pas la définition.
+= Les deux se mesurent sur la même durée.
+
+? 2 un | À quoi servent surtout les protéines ?
++ À construire et réparer les tissus
+- À colorer le sang en bleu | Le sang est rouge.
+- À remplacer l’eau | Rien ne la remplace.
+- À rien | Elles sont indispensables.
+= Un enfant qui grandit en a besoin pour ses muscles et ses organes.
+
+? 2 un | Pourquoi l’eau est-elle vitale ?
++ Elle transporte les substances et règle la température
+- Elle donne beaucoup d’énergie | Elle n’en apporte pas.
+- Elle remplace les vitamines | Elle ne les remplace pas.
+- Elle fait grossir les os | Ce n’est pas son rôle.
+= Le corps en perd sans cesse, par l’urine, la sueur et la respiration.
+
+? 3 deux | Peut-on juger la santé d’une personne avec le bilan d’un seul jour ?
++ Non, il faut une durée plus longue et d’autres informations
+- Oui, toujours | Les repas et l’activité changent chaque jour.
+- Oui, si elle est jeune | L’âge ne change pas la règle.
+- Non, car les bilans sont inutiles | Ils aident à comprendre.
+= C’est un modèle d’étude, pas un avis médical.
+
+? 3 un | Pourquoi une personne dépense-t-elle plus d’énergie dans le froid ?
++ Son corps produit plus de chaleur pour rester à 37 °C
+- Le froid contient de l’énergie | Ce n’est pas le cas.
+- Elle respire moins | Ce n’est pas la cause.
+- Son sang gèle | Ce n’est pas le cas.
+= Frissonner, c’est produire de la chaleur avec les muscles.
+
+@chapitre aliments-humains | Biologie · Les aliments | fiches/premiere-s2-svt/aliments-humains.html | fiches/premiere-s2-svt/aliments-humains.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | La diversité | 1. Diversité des aliments
+@notion deux | Les constituants | 3. Les constituants et leurs fonctions
+
+? 1 un | Quel aliment sénégalais apporte beaucoup de protéines végétales ?
++ Le niébé
+- Le sucre | C’est un glucide pur.
+- L’huile | C’est surtout un lipide.
+- Le sel | C’est un minéral.
+= Comme les autres légumineuses.
+
+? 1 rep | Le riz et le mil apportent surtout :
++ des glucides
+- des lipides | Ils en contiennent peu.
+- du calcium | Ce sont plutôt les laitages.
+- de l’eau seulement | Ils contiennent beaucoup d’amidon.
+= Sous forme d’amidon.
+
+? 1 rep | L’huile d’arachide est surtout faite de :
++ lipides
+- glucides | Elle n’en contient presque pas.
+- protéines | Elles restent dans le tourteau.
+- eau | L’huile n’en contient presque pas.
+= Les lipides sont aussi une réserve d’énergie.
+
+? 1 un | Le poisson et la viande sont surtout connus pour leurs :
++ protéines
+- fibres | Elles viennent des végétaux.
+- glucides | Ils en contiennent très peu.
+- sucres | Ils en contiennent très peu.
+= Les œufs et le lait aussi.
+
+? 1 vocab | Un aliment simple, au sens scolaire, est :
++ un constituant, comme un glucide ou un lipide
+- un plat facile à cuire | Ce n’est pas le sens.
+- un aliment bon marché | Ce n’est pas le sens.
+- un fruit seulement | Ce n’est pas le sens.
+= La plupart des aliments sont complexes : ils en contiennent plusieurs.
+
+? 2 deux | Quel sel minéral est important pour les os ?
++ Le calcium
+- L’or | Il n’est pas un nutriment.
+- Le plomb | Il est toxique.
+- Le néon | C’est un gaz.
+= On le trouve dans le lait et certains poissons.
+
+? 2 deux | À quoi sert le fer dans l’organisme ?
++ À fabriquer l’hémoglobine
+- À durcir les os | C’est plutôt le calcium.
+- À voir la nuit | C’est plutôt la vitamine A.
+- À digérer les graisses | Ce sont la bile et la lipase.
+= L’hémoglobine transporte l’oxygène.
+
+? 2 deux | Quelle vitamine trouve-t-on dans les agrumes ?
++ La vitamine C
+- La vitamine D | Le soleil aide la peau à la fabriquer.
+- La vitamine B12 | Elle vient surtout des produits animaux.
+- Aucune | Ils en contiennent beaucoup.
+= Oranges, citrons, et aussi mangues et bissap frais.
+
+? 2 deux | Quel est le rôle des fibres végétales ?
++ Aider le transit intestinal
+- Donner beaucoup d’énergie | Elles sont peu digérées.
+- Fabriquer le sang | Ce n’est pas leur rôle.
+- Remplacer l’eau | Elles ont au contraire besoin d’eau.
+= Légumes, fruits et céréales complètes en contiennent.
+
+? 2 un | Pourquoi le lait est-il dit « aliment complet » pour le bébé ?
++ Il contient presque tous les constituants dont il a besoin
+- Il est blanc | La couleur ne compte pas.
+- Il est liquide | L’eau l’est aussi.
+- Il ne contient que du sucre | Il contient aussi lipides, protéines et minéraux.
+= Le lait maternel est le mieux adapté au nourrisson.
+
+? 3 un | 100 g d’un aliment frais contiennent 80 g d’eau. Combien de grammes de matière sèche y a-t-il dans 250 g ?
+N 50
+= 20 g pour 100 g, donc \(20\times2{,}5=50\).
+
+? 3 deux | Pourquoi vaut-il mieux varier les aliments ?
++ Aucun aliment ordinaire n’apporte tout ce qu’il faut
+- Pour dépenser plus | Ce n’est pas la raison.
+- Parce que les goûts sont interdits | Cela n’a pas de sens.
+- Parce qu’un aliment répété devient un poison | Ce n’est pas la règle.
+= La diversité permet de couvrir tous les besoins.
+
+@chapitre rations-alimentaires | Biologie · La ration alimentaire | fiches/premiere-s2-svt/rations-alimentaires.html | fiches/premiere-s2-svt/rations-alimentaires.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion un | Analyser une ration | 1. Analyse d’une ration
+@notion deux | Comparer | 2. Comparer des apports fictifs
+
+? 1 vocab | Qu’est-ce qu’une ration alimentaire ?
++ L’ensemble des aliments consommés pendant une durée donnée
+- Un seul aliment | Elle les réunit tous.
+- Une punition | Ce n’est pas le sens.
+- Une boisson | Elle réunit aliments et boissons.
+= La durée est souvent d’une journée.
+
+? 1 vocab | Qu’est-ce qu’une carence ?
++ Le manque durable d’un nutriment
+- Un excès de nourriture | C’est l’inverse.
+- Un repas | Ce n’est pas le sens.
+- Une allergie | C’est une réaction de défense.
+= Exemple : le manque de fer ou d’iode.
+
+? 1 un | Une ration équilibrée doit être :
++ suffisante et variée
+- très grande | La quantité ne fait pas tout.
+- faite d’un seul aliment | Il manquerait des nutriments.
+- sans eau | L’eau est indispensable.
+= Quantité et qualité comptent toutes les deux.
+
+? 1 deux | Quel manque provoque le goitre ?
++ L’iode
+- Le sucre | Ce n’est pas lié à la thyroïde.
+- L’eau | Ce n’est pas la cause.
+- Le fer | Son manque peut donner une anémie.
+= C’est pourquoi on vend du sel iodé.
+
+? 1 deux | Un manque durable de fer peut contribuer à :
++ une anémie
+- une carie | Elle est liée surtout au sucre et aux bactéries.
+- une fracture | Elle est due à un choc.
+- une myopie | C’est un défaut de l’œil.
+= Seul un professionnel de santé peut faire le diagnostic.
+
+? 2 un | Les besoins d’une femme enceinte sont :
++ augmentés
+- nuls | Elle nourrit aussi son enfant.
+- plus faibles que d’habitude | Elle nourrit aussi son enfant.
+- les mêmes que ceux d’un bébé | Ils sont différents.
+= Fer, acide folique et énergie en particulier : elle est suivie par un soignant.
+
+? 2 deux | Le marasme et le kwashiorkor sont des maladies dues à :
++ une malnutrition grave de l’enfant
+- un virus | Ce ne sont pas des infections.
+- un excès de soleil | Ce n’est pas la cause.
+- un manque de sommeil | Ce n’est pas la cause.
+= Elles doivent être soignées dans un centre de santé.
+
+? 2 un | Peut-on avoir assez d’énergie et souffrir quand même d’une carence ?
++ Oui, s’il manque des vitamines ou des minéraux
+- Non, l’énergie suffit | La qualité compte aussi.
+- Oui, mais seulement en Europe | C’est possible partout.
+- Non, jamais chez l’enfant | L’enfant y est même plus sensible.
+= On parle de « faim cachée ».
+
+? 2 deux | Une ration fictive contient 300 g de glucides, 60 g de lipides et 40 g de protéines. Quelle est la masse totale, en g ?
+N 400
+= \(300+60+40\).
+
+? 2 deux | Dans une ration fictive de 400 g (300 g de glucides, 60 g de lipides, 40 g de protéines), quelle est la part des glucides, en % ?
+N 75
+= \(\frac{300}{400}\times100\).
+
+? 3 un | Un tableau donne la composition d’un repas de classe. Que ne peut-on pas en déduire ?
++ L’état de santé d’un élève
+- La quantité de glucides | Elle est dans le tableau.
+- La présence de protéines | Elle est dans le tableau.
+- L’aliment le plus riche en eau | On peut le lire.
+= Un tableau n’est pas un diagnostic.
+
+? 3 un | Quel ajout enrichit le mieux un repas de riz blanc seul ?
++ Du niébé et des légumes
+- Encore du riz | On n’ajoute rien de nouveau.
+- Du sucre | On ajoute seulement des glucides.
+- Du sel | Il n’apporte ni protéines ni vitamines.
+= Protéines, fibres, vitamines et minéraux.
+
+@chapitre digestion | Biologie · La digestion | fiches/premiere-s2-svt/digestion.html | fiches/premiere-s2-svt/digestion.html#entrainement | 
+@notion un | Les étapes | 1. Les étapes
+@notion deux | Les enzymes digestives | 2. Les enzymes
+
+? 1 un | Quel est le bon trajet des aliments ?
++ Bouche, œsophage, estomac, intestin grêle, gros intestin
+- Bouche, estomac, œsophage, intestin grêle | L’œsophage vient avant l’estomac.
+- Bouche, poumons, estomac, intestin | Les poumons reçoivent l’air.
+- Estomac, bouche, intestin, œsophage | On commence par la bouche.
+= Le tube digestif d’un adulte mesure plusieurs mètres.
+
+? 1 un | La digestion transforme les aliments en :
++ nutriments
+- vitamines seulement | Il y a aussi le glucose, les acides aminés, etc.
+- oxygène | Il vient des poumons.
+- sang | Les nutriments passent dans le sang.
+= De petites molécules qui peuvent passer dans le sang.
+
+? 1 deux | En quoi l’amidon est-il finalement transformé ?
++ En glucose
+- En acides aminés | C’est le cas des protéines.
+- En acides gras | C’est le cas des lipides.
+- En sel | Ce n’est pas possible.
+= Par l’amylase, puis la maltase.
+
+? 1 deux | En quoi les protéines sont-elles transformées ?
++ En acides aminés
+- En glucose | C’est le cas de l’amidon.
+- En glycérol | C’est le cas des lipides.
+- En eau de mer | Ce n’est pas possible.
+= Par la pepsine, la trypsine et d’autres enzymes.
+
+? 1 un | Quel est le rôle des dents ?
++ Couper et broyer
+- Produire du suc gastrique | C’est l’estomac.
+- Absorber le glucose | C’est l’intestin grêle.
+- Fabriquer la bile | C’est le foie.
+= C’est la digestion mécanique.
+
+? 2 deux | Quel est le rôle de la bile ?
++ Disperser les graisses en fines gouttelettes
+- Digérer l’amidon | C’est l’amylase.
+- Colorer le sang | Ce n’est pas son rôle.
+- Refroidir l’estomac | Ce n’est pas son rôle.
+= Le foie la produit ; elle ne contient pas d’enzyme digestive.
+
+? 2 un | Où se fait surtout l’absorption des nutriments ?
++ Dans l’intestin grêle
+- Dans la bouche | Les aliments y passent trop vite.
+- Dans l’œsophage | Il ne fait que conduire.
+- Dans l’estomac | Il en absorbe très peu.
+= Sa surface intérieure est immense.
+
+? 2 deux | Quelle enzyme agit sur les lipides ?
++ La lipase
+- L’amylase | Elle agit sur l’amidon.
+- La pepsine | Elle agit sur les protéines.
+- La lactase | Elle agit sur le sucre du lait.
+= Le nom rappelle souvent le substrat.
+
+? 2 un | Quel est le rôle du gros intestin ?
++ Récupérer de l’eau et former les selles
+- Broyer les aliments | Ce sont les dents.
+- Produire la salive | Ce sont les glandes salivaires.
+- Pomper le sang | C’est le cœur.
+= La diarrhée fait perdre beaucoup d’eau et de sels.
+
+? 2 deux | Du pain mâché et de l’eau iodée ne donnent plus de couleur bleue. Pourquoi ?
++ L’amylase de la salive a transformé l’amidon
+- Le pain n’a jamais eu d’amidon | Il en contient beaucoup.
+- L’eau iodée est du sucre | C’est un réactif.
+- La salive est bleue | Elle est incolore.
+= Après un temps suffisant, l’amidon a disparu.
+
+? 3 un | Pourquoi l’estomac ne se digère-t-il pas lui-même ?
++ Un mucus protège sa paroi
+- Il est en plastique | C’est un organe vivant.
+- Il n’a pas d’acide | Il est très acide.
+- Il ne contient pas d’enzyme | Il contient de la pepsine.
+= Si cette protection est abîmée, un ulcère peut apparaître.
+
+? 3 deux | De la viande hachée est digérée plus vite qu’un gros morceau. Pourquoi ?
++ La surface de contact avec les enzymes est plus grande
+- Elle est moins lourde | La masse peut être la même.
+- Elle contient plus d’eau | Ce n’est pas la raison.
+- Elle est déjà en acides aminés | Hacher ne coupe pas les molécules.
+= C’est l’intérêt de bien mâcher.
+
+@chapitre destinee-nutriments | Biologie · La destinée des nutriments | fiches/premiere-s2-svt/destinee-nutriments.html | fiches/premiere-s2-svt/destinee-nutriments.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion un | La villosité | 1. Une villosité intestinale
+@notion deux | Les deux voies | 2. Deux voies
+
+? 1 vocab | Qu’est-ce que l’absorption intestinale ?
++ Le passage des nutriments dans le sang ou la lymphe
+- Le fait de boire | Ce n’est pas le sens.
+- Le broyage des aliments | C’est la mastication.
+- La sortie des déchets | C’est l’élimination.
+= Elle se fait surtout dans l’intestin grêle.
+
+? 1 un | Que sont les villosités ?
++ De petits replis de la paroi de l’intestin grêle
+- Des poils sur la peau | Elles sont dans l’intestin.
+- Des bactéries | Ce sont des replis de la paroi.
+- Des os | Ce sont des replis de la paroi.
+= Elles donnent à la paroi un aspect de velours.
+
+? 1 un | Quel est l’intérêt des villosités ?
++ Augmenter la surface d’échange
+- Bloquer les nutriments | Elles aident leur passage.
+- Produire de l’air | Ce n’est pas leur rôle.
+- Durcir l’intestin | Ce n’est pas leur rôle.
+= Plus la surface est grande, plus le passage est efficace.
+
+? 1 deux | Le glucose passe surtout dans :
++ le sang
+- la lymphe | Ce sont surtout les graisses.
+- l’air | Il est dissous dans le sang.
+- les os | Il voyage dans le sang.
+= Avec les acides aminés, l’eau et les sels minéraux.
+
+? 1 deux | Quel organe reçoit d’abord le sang qui vient de l’intestin ?
++ Le foie
+- Le cerveau | Le sang passe d’abord par le foie.
+- Le pied | Il est au bout de la circulation.
+- Le poumon | Le sang passe d’abord par le foie.
+= Par la veine porte.
+
+? 2 deux | Par quelle voie passe l’essentiel des lipides ?
++ La voie lymphatique
+- La voie respiratoire | Elle transporte l’air.
+- La veine porte directement | C’est la voie du glucose.
+- La voie urinaire | Elle élimine des déchets.
+= Dans les vaisseaux chylifères, puis le sang.
+
+? 2 deux | Que fait le foie du glucose en excès ?
++ Il le stocke en glycogène
+- Il le jette | Il le garde en réserve.
+- Il le change en sel | Ce n’est pas possible.
+- Il le change en oxygène | Ce n’est pas possible.
+= Il le rend entre les repas.
+
+? 2 un | Pourquoi la paroi des villosités est-elle très mince ?
++ Pour que les nutriments passent facilement
+- Pour casser plus vite | Ce n’est pas un but.
+- Pour laisser voir les aliments | Ce n’est pas un but.
+- Par manque de nourriture | C’est sa structure normale.
+= Une seule couche de cellules sépare l’intestin du sang.
+
+? 2 deux | Que font les cellules avec les acides aminés ?
++ Elles fabriquent leurs propres protéines
+- Elles fabriquent du fer | Un élément chimique ne se fabrique pas ainsi.
+- Elles les rejettent tous | Elles les utilisent.
+- Elles en font de l’eau de mer | Ce n’est pas possible.
+= Les acides aminés sont comme des briques.
+
+? 2 un | Le sang qui arrive à l’intestin a 0,9 g/L de glucose ; après un repas, celui qui en repart a 1,8 g/L. Par combien la concentration est-elle multipliée ?
+N 2
+= Du glucose est passé de l’intestin dans le sang.
+
+? 3 un | Une maladie détruit les villosités. Quelle est la conséquence ?
++ Les nutriments sont mal absorbés
+- Le malade digère deux fois mieux | La surface d’échange diminue.
+- Il n’a plus besoin de manger | Ses besoins restent les mêmes.
+- Il respire plus vite | Ce n’est pas la conséquence directe.
+= Il peut maigrir et souffrir de carences malgré des repas normaux.
+
+? 3 deux | Pourquoi le sang de la veine porte est-il parfois plus sucré que celui du bras après un repas ?
++ Il vient directement de l’intestin, avant le passage par le foie
+- Le bras produit du sel | Ce n’est pas la raison.
+- Le sang du bras est artificiel | C’est le même sang.
+- La veine porte fabrique du sucre | Elle le transporte.
+= Le foie retient ensuite une partie du glucose.
+
+
+@chapitre introduction-geologie | Géologie · Introduction | fiches/premiere-s2-svt/introduction-geologie.html | fiches/premiere-s2-svt/introduction-geologie.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Du terrain à la carte | 1. Du terrain à la carte
+@notion deux | Les objectifs | 2. Les objectifs
+
+? 1 deux | Qu’étudie la géologie ?
++ La Terre, ses roches et son histoire
+- Les étoiles | C’est l’astronomie.
+- Les plantes | C’est la botanique.
+- Les sociétés | Ce sont les sciences humaines.
+= Elle sert aussi à trouver de l’eau et des minerais.
+
+? 1 vocab | Qu’est-ce qu’un affleurement ?
++ Un endroit où la roche est visible en surface
+- Une fleur | Ce n’est pas le sens.
+- Une rivière souterraine | C’est de l’hydrogéologie.
+- Un outil | C’est un lieu.
+= Falaise, carrière, bord de route.
+
+? 1 rep | Quelle science étudie les fossiles ?
++ La paléontologie
+- La météorologie | Elle étudie le temps qu’il fait.
+- La pétrographie | Elle décrit les roches.
+- La sismologie | Elle étudie les séismes.
+= Les fossiles racontent la vie du passé.
+
+? 1 vocab | Un fossile est :
++ un reste ou une trace d’un être vivant ancien
+- une pierre précieuse | Il a une origine vivante.
+- un outil préhistorique | C’est l’archéologie qui l’étudie.
+- un animal vivant | Il est très ancien.
+= Coquille, os, empreinte de feuille ou de pas.
+
+? 1 un | Que regarde d’abord un géologue sur le terrain ?
++ Les roches en place et leur disposition
+- Le prix du terrain | Ce n’est pas de la géologie.
+- La couleur du ciel | Ce n’est pas son sujet.
+- Le nom du village | Il le note, mais étudie les roches.
+= Il dessine, mesure, photographie et prélève.
+
+? 2 rep | L’étude des couches et de leur ordre s’appelle :
++ la stratigraphie
+- la minéralogie | Elle étudie les minéraux.
+- la volcanologie | Elle étudie les volcans.
+- l’hydrogéologie | Elle étudie les eaux souterraines.
+= « Strate » veut dire couche.
+
+? 2 rep | Qui cherche où creuser un forage d’eau ?
++ L’hydrogéologue
+- Le paléontologue | Il étudie les fossiles.
+- Le sismologue | Il étudie les séismes.
+- Le botaniste | Il étudie les plantes.
+= Il étudie les nappes souterraines.
+
+? 2 un | Une coupe géologique montre :
++ les couches en profondeur, comme si l’on coupait le sol
+- le dessus des toits | Ce serait un plan de ville.
+- la météo | Ce n’est pas son objet.
+- la carte des routes | Ce n’est pas son objet.
+= C’est une interprétation, que l’on peut corriger.
+
+? 2 un | Des coquilles marines fossiles sont trouvées loin de la mer. Que peut-on supposer ?
++ La mer a pu occuper cet endroit
+- Un pêcheur les a oubliées | Elles sont prises dans la roche.
+- Les coquillages vivent sous terre | Ils vivaient dans la mer.
+- La roche fabrique des coquilles | Elles viennent d’êtres vivants.
+= Le géologue cherche ensuite d’autres indices.
+
+? 2 deux | À quoi sert la géologie pour la sécurité ?
++ À connaître les zones à risque : séismes, glissements, volcans
+- À arrêter les volcans | On ne peut pas les arrêter.
+- À prédire l’heure exacte d’un séisme | On ne sait pas le faire.
+- À rien | Elle aide à mieux construire.
+= On évite de construire dans les zones dangereuses.
+
+? 3 deux | Pourquoi une seule roche ne suffit-elle pas à raconter l’histoire d’une région ?
++ Elle n’apporte qu’une partie des informations
+- Elle est trop lourde | Ce n’est pas la raison.
+- Les roches mentent | On doit seulement les comparer.
+- L’histoire est écrite dessus | Il faut l’interpréter.
+= Il faut comparer beaucoup d’indices.
+
+? 3 rep | Un géologue étudie des plis et des failles. Quelle est sa discipline ?
++ La tectonique
+- La paléontologie | Elle étudie les fossiles.
+- La minéralogie | Elle étudie les minéraux.
+- La météorologie | Elle étudie l’atmosphère.
+= Elle étudie les déformations de l’écorce terrestre.
+
+@chapitre types-roches | Géologie · Les types de roches | fiches/premiere-s2-svt/types-roches.html | fiches/premiere-s2-svt/types-roches.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Classer par origine | 1. Classer par genèse
+@notion deux | Les critères | 2. Critères et limites
+
+? 1 rep | Quelles sont les trois grandes familles de roches ?
++ Magmatiques, sédimentaires, métamorphiques
+- Dures, molles, liquides | Ce n’est pas la classification.
+- Rouges, noires, blanches | La couleur ne suffit pas.
+- Grandes, moyennes, petites | La taille ne compte pas.
+= On les classe selon leur origine.
+
+? 1 rep | Une roche issue du refroidissement d’un magma est :
++ magmatique
+- sédimentaire | Elle vient de dépôts.
+- métamorphique | Elle vient d’une transformation à l’état solide.
+- vivante | Une roche n’est pas vivante.
+= Granite et basalte.
+
+? 1 un | Le grès est une roche :
++ sédimentaire
+- magmatique | Il est fait de grains de sable cimentés.
+- métamorphique | Il est fait de grains de sable cimentés.
+- artificielle | Il est naturel.
+= On voit souvent les grains de sable.
+
+? 1 un | Le gneiss est une roche :
++ métamorphique
+- sédimentaire | Il s’est transformé en profondeur.
+- volcanique | Il ne vient pas d’une lave.
+- résiduelle | C’est le cas de la latérite.
+= On y voit des lits clairs et sombres.
+
+? 1 un | Le basalte est une roche :
++ volcanique
+- sédimentaire | Il vient d’une lave.
+- métamorphique | Il vient d’une lave.
+- plutonique | C’est le cas du granite.
+= On en trouve sur la presqu’île du Cap-Vert.
+
+? 2 deux | Une roche contient des coquilles et des couches parallèles. Elle est sans doute :
++ sédimentaire
+- magmatique | Un magma détruirait les coquilles.
+- volcanique | Une lave détruirait les coquilles.
+- plutonique | Elle se forme en profondeur à partir d’un magma.
+= Fossiles et strates sont de bons indices.
+
+? 2 deux | Pourquoi la couleur ne suffit-elle pas pour classer une roche ?
++ Des roches de familles différentes ont la même couleur
+- Les roches sont transparentes | La plupart ne le sont pas.
+- La couleur change chaque jour | Ce n’est pas le cas.
+- Tout est gris | Les couleurs varient.
+= On regarde l’origine, la texture et les minéraux.
+
+? 2 rep | Une roche plutonique s’est refroidie :
++ lentement, en profondeur
+- vite, à l’air | C’est une roche volcanique.
+- sous la glace | Ce n’est pas la règle.
+- en quelques secondes | Il faut très longtemps.
+= Ses cristaux ont le temps de grandir.
+
+? 2 rep | La latérite est une roche :
++ résiduelle
+- magmatique | Elle vient de l’altération sur place.
+- métamorphique | Elle ne s’est pas formée en profondeur.
+- volcanique | Elle ne vient pas d’une lave.
+= Rouge à cause des oxydes de fer, très utilisée pour les pistes.
+
+? 2 vocab | Quelle est la différence entre minéral et roche ?
++ Une roche est faite d’un ou plusieurs minéraux
+- Un minéral est fait de roches | C’est l’inverse.
+- C’est la même chose | Le quartz est un minéral, le granite une roche.
+- Le minéral est vivant | Il ne l’est pas.
+= Le granite contient quartz, feldspath et mica.
+
+? 3 un | Pourquoi le granite et le basalte sont-ils dans la même famille ?
++ Tous deux viennent d’un magma
+- Ils ont la même couleur | Le granite est clair, le basalte sombre.
+- Ils ont la même texture | Leurs cristaux n’ont pas la même taille.
+- Ils contiennent des fossiles | Ils n’en contiennent pas.
+= Leur différence : le lieu et la vitesse de refroidissement, et la composition.
+
+? 3 deux | Une goutte d’acide fait mousser une roche. Quel minéral contient-elle sans doute ?
++ Du calcaire (calcite)
+- Du quartz | Il ne réagit pas.
+- De l’or | Il ne réagit pas.
+- Du mica | Il ne mousse pas.
+= Le gaz dégagé est du dioxyde de carbone. Ce test se fait avec un professeur.
+
+@chapitre roches-magmatiques | Géologie · Granite et basalte | fiches/premiere-s2-svt/roches-magmatiques.html | fiches/premiere-s2-svt/roches-magmatiques.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Comparer les textures | 1. Comparaison des textures
+@notion deux | Leur formation | 2. Genèse des deux roches
+
+? 1 un | Dans le granite, les cristaux sont :
++ visibles à l’œil nu
+- invisibles | C’est le cas de la plupart de ceux du basalte.
+- absents | Il en est entièrement fait.
+- liquides | Ils sont solides.
+= On dit que sa texture est grenue.
+
+? 1 un | De quelle couleur est en général le basalte ?
++ Sombre
+- Blanc | C’est une roche noire ou gris foncé.
+- Vert clair | C’est une roche noire ou gris foncé.
+- Transparent | C’est une roche opaque.
+= Il contient des minéraux riches en fer et magnésium.
+
+? 1 rep | Quels sont les trois minéraux courants du granite ?
++ Quartz, feldspath et mica
+- Or, argent et cuivre | Ce sont des métaux.
+- Sel, sucre et sable | Le sucre n’est pas un minéral.
+- Calcite, gypse et sel | Ils sont surtout dans des roches sédimentaires.
+= Le mica brille en petites paillettes.
+
+? 1 deux | Où le basalte se refroidit-il ?
++ En surface, ou presque
+- Très profondément | C’est le granite.
+- Dans les nuages | Il vient d’une coulée de lave.
+- Dans un glacier | Il vient d’une coulée de lave.
+= Il se refroidit vite.
+
+? 1 vocab | Que veut dire « cristallisation » ?
++ La formation de minéraux solides à partir du magma
+- La fonte d’une roche | C’est la fusion.
+- La casse d’une roche | C’est la fracturation.
+- Le nettoyage du verre | Ce n’est pas le sens.
+= Elle se fait en refroidissant.
+
+? 2 deux | Pourquoi les cristaux du granite sont-ils gros ?
++ Il a refroidi lentement
+- Il a refroidi très vite | Les cristaux seraient minuscules.
+- Il est plus jeune | L’âge n’est pas la cause.
+- Il a été taillé | Ils sont naturels.
+= Ils ont eu le temps de grandir.
+
+? 2 un | La texture du basalte est dite :
++ microlitique
+- grenue | C’est celle du granite.
+- feuilletée | C’est celle de certaines roches métamorphiques.
+- fossilifère | Il ne contient pas de fossiles.
+= De petites baguettes de cristaux, dans une pâte.
+
+? 2 deux | Une lave jetée dans l’eau froide donne souvent :
++ du verre volcanique
+- de gros cristaux | Il faudrait un refroidissement lent.
+- du calcaire | C’est une autre origine.
+- du sable de plage | Ce n’est pas ce que l’on obtient directement.
+= Le refroidissement est trop rapide pour former des cristaux.
+
+? 2 un | Quelle roche magmatique est en général la plus riche en silice ?
++ Le granite
+- Le basalte | Il en contient moins.
+- Les deux pareil | Leur composition est différente.
+- Aucune | Les deux en contiennent.
+= C’est pourquoi le granite contient du quartz.
+
+? 2 deux | On voit du granite en surface, alors qu’il se forme en profondeur. Pourquoi ?
++ L’érosion a enlevé les roches du dessus
+- Il est tombé du ciel | Il vient de la profondeur.
+- Il pousse comme une plante | Une roche ne pousse pas.
+- Il flotte | Il est solide et lourd.
+= Il a fallu des millions d’années, et souvent un soulèvement.
+
+? 3 deux | Une roche a quelques gros cristaux dans une pâte très fine. Que s’est-il passé ?
++ Un refroidissement lent, puis rapide
+- Un refroidissement rapide, puis lent | Les gros cristaux se sont formés d’abord.
+- Aucun refroidissement | Elle est solide.
+- Une sédimentation | Il s’agit de cristaux d’un magma.
+= Les gros en profondeur, la pâte lors de la montée.
+
+? 3 un | Quelle roche a à peu près la même composition que le basalte, mais des cristaux visibles ?
++ Le gabbro
+- Le granite | Il est plus riche en silice.
+- Le grès | Il est sédimentaire.
+- La rhyolite | C’est l’équivalent volcanique du granite.
+= Le gabbro a refroidi lentement en profondeur.
+
+@chapitre roches-sedimentaires-residuelles | Géologie · Roches sédimentaires et résiduelles | fiches/premiere-s2-svt/roches-sedimentaires-residuelles.html | fiches/premiere-s2-svt/roches-sedimentaires-residuelles.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Dépôt et consolidation | 1. Dépôt et consolidation
+@notion deux | Les roches résiduelles | 2. Formation résiduelle
+
+? 1 rep | Quel est l’ordre de formation d’une roche sédimentaire ?
++ Altération, transport, dépôt, consolidation
+- Dépôt, transport, altération, consolidation | Il faut d’abord user la roche.
+- Consolidation, dépôt, altération, transport | La consolidation est à la fin.
+- Fusion, refroidissement, dépôt, transport | La fusion concerne le magma.
+= La dernière étape s’appelle la diagenèse.
+
+? 1 un | De quoi le grès est-il fait ?
++ De grains de sable cimentés
+- De lave | C’est le basalte.
+- De bois | C’est plutôt l’origine du charbon.
+- De coquilles seulement | C’est plutôt certains calcaires.
+= On l’utilise dans la construction.
+
+? 1 un | Beaucoup de calcaires se forment à partir :
++ de coquilles et de squelettes d’êtres marins
+- de lave | Ce serait une roche volcanique.
+- d’or | Ce n’est pas son origine.
+- de glace | Ce n’est pas son origine.
+= Il sert à fabriquer le ciment, à Rufisque par exemple.
+
+? 1 vocab | Qu’est-ce qui lie les grains entre eux ?
++ Un ciment minéral
+- De la colle à bois | Le ciment est naturel.
+- Du vent | Il les transporte.
+- De la lave | Elle les brûlerait.
+= C’est la cimentation.
+
+? 1 deux | De quelle couleur est souvent la latérite ?
++ Rouge
+- Bleue | Elle contient du fer oxydé.
+- Blanche | Elle contient du fer oxydé.
+- Transparente | Elle est opaque.
+= Comme la rouille, à cause des oxydes de fer.
+
+? 2 deux | Pourquoi la latérite est-elle dite « résiduelle » ?
++ Elle est formée de ce qui reste sur place après l’altération
+- Elle est jetée par les usines | Elle est naturelle.
+- Elle est transportée par la mer | Elle se forme sur place.
+- Elle tombe des volcans | Elle ne vient pas d’une éruption.
+= L’eau emporte les éléments solubles.
+
+? 2 un | Un courant ralentit. Que dépose-t-il d’abord ?
++ Les gros grains
+- Les argiles | Elles restent longtemps en suspension.
+- Le sel dissous | Il reste dans l’eau.
+- Rien | Il ne peut plus tout porter.
+= Galets, puis sable, puis argile.
+
+? 2 rep | Quelle est la différence entre altération et érosion ?
++ L’altération transforme la roche, l’érosion enlève les débris
+- C’est la même chose | Ce sont deux étapes.
+- L’érosion se fait en profondeur | Elle se fait en surface.
+- L’altération est un transport | Elle se fait sur place.
+= Eau, vent, sel et racines y participent.
+
+? 2 un | Le sel gemme se forme par :
++ évaporation de l’eau salée
+- fusion d’un magma | C’est une roche d’origine chimique.
+- pression en profondeur | C’est l’origine des roches métamorphiques.
+- dépôt de coquilles | C’est l’origine de calcaires.
+= On récolte le sel de la même façon au lac Rose ou dans le Sine-Saloum.
+
+? 2 deux | Quel climat favorise les croûtes latéritiques ?
++ Un climat chaud, avec une saison des pluies
+- Un climat polaire | L’altération y est très lente.
+- Un climat sans aucune pluie | L’eau est nécessaire.
+- Un climat toujours glacé | L’altération y est très lente.
+= C’est le cas d’une bonne partie du Sénégal.
+
+? 3 un | Des grains de sable bien ronds et bien triés indiquent :
++ un long transport
+- un transport très court | Les grains seraient anguleux.
+- une éruption | Ce sont des grains usés.
+- une fusion | Ils auraient fondu.
+= Les chocs ont usé les angles.
+
+? 3 vocab | Que se passe-t-il pendant la diagenèse ?
++ Les sédiments sont tassés, perdent leur eau et se cimentent
+- Ils fondent | Ce serait un magma.
+- Ils s’envolent | Ils sont enfouis.
+- Ils redeviennent des êtres vivants | Ce n’est pas possible.
+= La vase devient argile, le sable devient grès.
+
+@chapitre roches-metamorphiques | Géologie · Les roches métamorphiques | fiches/premiere-s2-svt/roches-metamorphiques.html | fiches/premiere-s2-svt/roches-metamorphiques.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Les types | 1. Types de métamorphisme
+@notion deux | Les transformations | 2. Transformations
+
+? 1 vocab | Le métamorphisme est une transformation :
++ à l’état solide
+- à l’état liquide | Il y aurait un magma.
+- à l’état gazeux | La roche reste solide.
+- sans aucun changement | Les minéraux changent.
+= La roche ne fond pas.
+
+? 1 rep | Quels sont les deux facteurs principaux ?
++ La température et la pression
+- Le vent et la pluie | Ils agissent en surface.
+- La lumière et le son | Ils n’agissent pas en profondeur.
+- Le jour et la nuit | Ils n’agissent pas en profondeur.
+= Elles augmentent avec la profondeur.
+
+? 1 deux | En quoi un calcaire peut-il se transformer ?
++ En marbre
+- En granite | Il vient d’un magma.
+- En basalte | Il vient d’une lave.
+- En latérite | Elle vient d’une altération.
+= Les cristaux de calcite grandissent.
+
+? 1 un | Le métamorphisme de contact est dû :
++ à la chaleur d’un magma tout proche
+- au contact de la mer | Il s’agit d’un magma.
+- à un choc de voiture | Ce n’est pas géologique.
+- au vent | Il n’a pas cet effet.
+= Il touche une petite zone autour de l’intrusion.
+
+? 1 un | Le métamorphisme régional se produit surtout :
++ lors de la formation des montagnes
+- sur les plages | La pression y est trop faible.
+- dans les nuages | Ce n’est pas un lieu géologique.
+- dans les lacs | La pression y est trop faible.
+= Il touche de très grandes surfaces.
+
+? 2 deux | Quelle est la suite, quand température et pression augmentent ?
++ Argile, schiste, micaschiste, gneiss
+- Gneiss, micaschiste, schiste, argile | C’est l’ordre inverse.
+- Sable, basalte, or, argile | Ce n’est pas une suite réelle.
+- Granite, calcaire, sel, schiste | Ce n’est pas une suite réelle.
+= Le gneiss marque un degré élevé.
+
+? 2 vocab | Que veut dire « schistosité » ?
++ Une disposition en feuillets
+- Une couleur rouge | Ce n’est pas une couleur.
+- La présence de fossiles | Ils disparaissent souvent.
+- La présence d’eau salée | Ce n’est pas le sens.
+= L’ardoise se débite ainsi en plaques.
+
+? 2 deux | Que deviennent souvent les fossiles ?
++ Ils sont déformés ou effacés
+- Ils grandissent | Ils ne vivent plus.
+- Ils reviennent à la vie | Ce n’est pas possible.
+- Ils se multiplient | Ce n’est pas possible.
+= À cause de la recristallisation.
+
+? 2 un | Si la température monte encore et que la roche fond, on obtient :
++ un magma
+- un schiste | Il se forme sans fusion.
+- un calcaire | Il se forme en surface.
+- une argile | Elle vient de l’altération.
+= On quitte alors le métamorphisme.
+
+? 2 deux | Un grès pur transformé donne :
++ un quartzite
+- un marbre | Il vient du calcaire.
+- un basalte | Il vient d’une lave.
+- un charbon | Il vient de végétaux.
+= C’est une roche très dure.
+
+? 3 un | Comment appelle-t-on la zone transformée autour d’un granite ?
++ L’auréole de métamorphisme
+- La couronne solaire | C’est de l’astronomie.
+- Le cratère | C’est une forme de volcan.
+- La nappe | C’est de l’eau, ou une unité tectonique.
+= Plus on s’éloigne du granite, moins la roche est transformée.
+
+? 3 deux | Le schiste et le marbre viennent de roches différentes. Que montre cet exemple ?
++ Le résultat dépend aussi de la roche de départ
+- Le hasard décide de tout | On peut l’expliquer.
+- La température ne compte pas | Elle compte beaucoup.
+- Toutes les roches donnent du marbre | Seuls les calcaires en donnent.
+= Argile → schiste ; calcaire → marbre.
+
+@chapitre cycle-roches | Géologie · Le cycle des roches | fiches/premiere-s2-svt/cycle-roches.html | fiches/premiere-s2-svt/cycle-roches.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Un réseau | 1. Un réseau de transformations
+@notion deux | Durées | 2. Durées et dynamique
+
+? 1 rep | Que devient un magma qui refroidit ?
++ Une roche magmatique
+- Une roche sédimentaire | Elle vient de dépôts.
+- Une plante | Ce n’est pas possible.
+- De l’eau douce | Ce n’est pas possible.
+= Granite en profondeur, basalte en surface.
+
+? 1 rep | Que deviennent des sédiments enfouis et cimentés ?
++ Une roche sédimentaire
+- Une lave | Il faudrait une fusion.
+- Un granite | Il vient d’un magma.
+- Un fossile | Il peut y en avoir dedans.
+= Le sable devient du grès.
+
+? 1 un | Une roche qui fond en profondeur donne :
++ un magma
+- un sédiment | Il vient de l’altération.
+- une latérite | Elle vient de l’altération.
+- un marbre | Il se forme sans fusion.
+= La fusion est souvent partielle.
+
+? 1 un | Un granite en surface est usé par la pluie. Il donne :
++ des sables et des argiles
+- de la lave | Il faudrait le faire fondre.
+- de l’or pur | Ce n’est pas le résultat habituel.
+- du pétrole | Il vient de matière organique.
+= Ce sont les débris de ses minéraux.
+
+? 1 deux | Combien de temps dure une transformation de roche en profondeur ?
++ Souvent des millions d’années
+- Une journée | C’est très lent.
+- Une heure | C’est très lent.
+- Un mois | C’est très lent.
+= À l’échelle humaine, on ne la voit pas.
+
+? 2 un | Pourquoi parle-t-on de cycle ?
++ Les roches peuvent se transformer sans cesse les unes en les autres
+- Elles tournent sur elles-mêmes | Ce n’est pas le sens.
+- Elles reviennent chaque année | Les durées sont immenses.
+- Elles sont rondes | Ce n’est pas le sens.
+= Le matériau est recyclé.
+
+? 2 un | Une roche doit-elle passer par toutes les étapes ?
++ Non, plusieurs chemins sont possibles
+- Oui, toujours dans le même ordre | Ce n’est pas un circuit obligatoire.
+- Oui, en cent ans | Il n’y a pas de durée fixe.
+- Non, car elle ne change jamais | Elle peut changer.
+= Un granite peut être érodé, métamorphisé ou fondu.
+
+? 2 deux | Qu’est-ce qui ramène vers la surface une roche profonde ?
++ Le soulèvement et l’érosion
+- Les poissons | Ils n’ont pas cet effet.
+- La lune | Elle agit surtout sur les marées.
+- La pluie seule, en un jour | Il faut très longtemps.
+= C’est l’exhumation.
+
+? 2 deux | Quelle énergie met en mouvement l’eau et le vent qui usent les roches ?
++ L’énergie du Soleil
+- L’énergie nucléaire des centrales | Ce n’est pas naturel.
+- L’énergie des animaux | Elle est bien trop faible.
+- Aucune | Il faut de l’énergie.
+= Le magma et les plaques, eux, dépendent de la chaleur interne.
+
+? 2 vocab | Passage du solide au liquide : c’est :
++ la fusion
+- la cristallisation | C’est l’inverse.
+- la sédimentation | C’est un dépôt.
+- l’altération | C’est une transformation en surface.
+= Le magma se forme ainsi.
+
+? 3 un | Un grès contient des grains de granite. Quelle roche est la plus ancienne ?
++ Le granite
+- Le grès | Ses grains existaient avant lui.
+- Elles ont le même âge | Le granite a dû être érodé d’abord.
+- On ne peut pas savoir | Les grains le montrent.
+= Les morceaux sont plus vieux que la roche qui les contient.
+
+? 3 un | Un gneiss est issu d’un ancien granite. Quel est le bon trajet ?
++ Magma, granite, enfouissement, gneiss
+- Gneiss, magma, sable, granite | Le granite vient avant le gneiss.
+- Sable, sel, granite, gneiss | Le granite vient d’un magma.
+- Fossile, granite, lave, gneiss | Un fossile ne donne pas un granite.
+= Il n’a pas fondu entre granite et gneiss.
+
+@chapitre structure-globe | Géologie · La structure du globe | fiches/premiere-s2-svt/structure-globe.html | fiches/premiere-s2-svt/structure-globe.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Les enveloppes | 1. Enveloppes internes
+@notion deux | Les ondes sismiques | 2. Ondes sismiques
+
+? 1 un | Quelles sont les trois grandes couches de la Terre, de l’extérieur vers le centre ?
++ Croûte, manteau, noyau
+- Noyau, manteau, croûte | C’est du centre vers l’extérieur.
+- Manteau, croûte, noyau | La croûte est en surface.
+- Eau, sable, or | Ce n’est pas la structure du globe.
+= Comme la coquille, le blanc et le jaune d’un œuf.
+
+? 1 un | Le noyau externe est :
++ liquide
+- solide | C’est le noyau interne.
+- gazeux | La pression y est trop forte.
+- vide | Il est fait surtout de fer.
+= Il produit le champ magnétique terrestre.
+
+? 1 un | De quoi le noyau est-il surtout composé ?
++ De fer
+- De calcaire | C’est une roche de surface.
+- D’eau | Elle est en surface.
+- D’or | Il n’en est pas fait surtout.
+= Avec un peu de nickel.
+
+? 1 vocab | Quelle est la limite entre la croûte et le manteau ?
++ Le Moho
+- L’équateur | C’est une ligne en surface.
+- Le foyer | C’est le point de départ d’un séisme.
+- La dorsale | C’est un relief sous-marin.
+= Du nom du savant Mohorovičić.
+
+? 1 deux | Quelles ondes arrivent les premières à un sismographe ?
++ Les ondes P
+- Les ondes S | Elles sont secondes.
+- Les ondes de surface | Elles arrivent après.
+- Les ondes radio | Elles ne viennent pas du séisme.
+= P comme premières, S comme secondes.
+
+? 2 deux | Quelles ondes ne traversent pas les liquides ?
++ Les ondes S
+- Les ondes P | Elles traversent solides et liquides.
+- Toutes | Les P les traversent.
+- Aucune | Les S sont arrêtées.
+= C’est ainsi qu’on a su que le noyau externe est liquide.
+
+? 2 un | Le manteau est surtout :
++ solide, mais capable de se déformer lentement
+- liquide comme de l’eau | Il transmet les ondes S.
+- gazeux | La pression est énorme.
+- vide | C’est la plus grande partie du volume de la Terre.
+= Il s’écoule de quelques centimètres par an.
+
+? 2 rep | La croûte océanique est, par rapport à la croûte continentale :
++ plus mince et plus dense
+- plus épaisse et moins dense | C’est l’inverse.
+- identique | L’épaisseur et la composition diffèrent.
+- plus légère | Elle est plus dense.
+= Environ 7 km contre 30 à 70 km.
+
+? 2 vocab | La lithosphère comprend :
++ la croûte et la partie rigide du manteau supérieur
+- le noyau | Il est bien plus profond.
+- l’atmosphère | C’est l’air.
+- les océans | C’est l’hydrosphère.
+= Elle est découpée en plaques.
+
+? 2 un | Quel est à peu près le rayon de la Terre ?
++ 6 400 km
+- 640 km | C’est dix fois trop peu.
+- 64 000 km | C’est dix fois trop.
+- 100 km | C’est l’ordre de grandeur de la lithosphère.
+= Le forage le plus profond ne dépasse guère 12 km.
+
+? 3 deux | Comment connaît-on l’intérieur du globe sans y aller ?
++ Par les changements de vitesse des ondes sismiques
+- Par des photos | On ne peut pas y placer d’appareil.
+- En creusant jusqu’au centre | Personne n’a dépassé 12 km environ.
+- En écoutant les volcans seulement | Ils viennent de peu profond.
+= Comme une échographie de la Terre.
+
+? 3 deux | Une onde P parcourt 60 km en 10 s dans la croûte. Quelle est sa vitesse, en km/s ?
+N 6
+= \(60\div10\).
+
+@chapitre tectonique-plaques | Géologie · La tectonique des plaques | fiches/premiere-s2-svt/tectonique-plaques.html | fiches/premiere-s2-svt/tectonique-plaques.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion un | Dérive et expansion | 1. Dérive des continents et expansion
+@notion deux | Les limites de plaques | 2. Limites de plaques
+
+? 1 un | Qui a proposé la dérive des continents en 1912 ?
++ Alfred Wegener
+- Isaac Newton | Il a étudié la gravitation.
+- Louis Pasteur | Il a étudié les microbes.
+- Charles Darwin | Il a étudié l’évolution.
+= Il était météorologue allemand.
+
+? 1 deux | Deux plaques qui s’écartent forment :
++ une dorsale
+- une montagne de collision | Les plaques se rapprochent.
+- une fosse | Elle est liée à la subduction.
+- un delta | Il est formé par un fleuve.
+= De la croûte océanique y naît.
+
+? 1 deux | Une plaque qui plonge sous une autre : c’est :
++ la subduction
+- la collision | Les deux continents se heurtent.
+- le coulissage | Les plaques glissent côte à côte.
+- la sédimentation | C’est un dépôt.
+= Elle s’accompagne de séismes et de volcans.
+
+? 1 deux | L’Himalaya s’est formé par :
++ la collision de l’Inde et de l’Asie
+- un volcan géant | Ce n’est pas un volcan.
+- l’écartement de deux plaques | Elles se rapprochent.
+- le vent | Il ne peut pas créer une chaîne.
+= Il s’élève encore un peu chaque année.
+
+? 1 un | À quelle vitesse les plaques se déplacent-elles ?
++ Quelques centimètres par an
+- Quelques kilomètres par heure | C’est bien trop rapide.
+- Quelques mètres par jour | C’est bien trop rapide.
+- Elles sont immobiles | Le GPS mesure leur mouvement.
+= Comme la pousse des ongles.
+
+? 2 un | Quel indice montre que l’Afrique et l’Amérique du Sud étaient réunies ?
++ Leurs côtes s’emboîtent et portent les mêmes fossiles anciens
+- On y parle la même langue | Ce n’est pas un indice géologique.
+- Elles ont le même drapeau | Ce n’est pas un indice géologique.
+- Il y fait chaud | Ce n’est pas une preuve.
+= Elles formaient une partie du Gondwana.
+
+? 2 un | L’âge du fond océanique, en s’éloignant de la dorsale :
++ augmente
+- diminue | La croûte la plus jeune est à la dorsale.
+- reste le même | Il varie avec la distance.
+- devient nul | Il est presque nul à la dorsale.
+= C’est la preuve de l’expansion.
+
+? 2 un | Le fond océanique s’est éloigné de 40 km en 2 millions d’années. Quelle est la vitesse, en cm par an ?
+N 2
+= 4 000 000 cm ÷ 2 000 000 ans.
+
+? 2 deux | Aux failles transformantes, les plaques :
++ coulissent l’une contre l’autre
+- s’écartent | C’est la dorsale.
+- plongent | C’est la subduction.
+- fondent | Ce n’est pas le cas.
+= Exemple : San Andreas, en Californie.
+
+? 2 vocab | Pourquoi est-ce la plaque océanique qui plonge ?
++ Elle est plus dense
+- Elle est plus chaude | En vieillissant, elle est au contraire plus froide.
+- Elle est mouillée | Ce n’est pas la raison.
+- Elle est plus grande | La taille ne compte pas.
+= La croûte continentale est trop légère.
+
+? 3 un | Pourquoi l’idée de Wegener a-t-elle d’abord été rejetée ?
++ Il n’expliquait pas bien ce qui déplaçait les continents
+- Il n’avait aucun indice | Il en avait beaucoup.
+- Il était trop jeune | Ce n’est pas la raison principale.
+- Les cartes étaient interdites | Ce n’est pas le cas.
+= L’étude des fonds océaniques lui a donné raison vers 1960.
+
+? 3 deux | Le Sénégal connaît peu de séismes. Pourquoi ?
++ Il est loin des limites de plaques
+- Le sable les empêche | Ce n’est pas la raison.
+- Il fait trop chaud | La météo ne compte pas.
+- L’océan les absorbe | Ce n’est pas la raison.
+= Sa côte est une marge dite passive.
+
+@chapitre seismes | Géologie · Les séismes | fiches/premiere-s2-svt/seismes.html | fiches/premiere-s2-svt/seismes.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | L’origine | 1. Origine
+@notion deux | Mesure et risques | 2. Mesure et risques
+
+? 1 un | Qu’est-ce qui provoque la plupart des séismes ?
++ La rupture brutale de roches le long d’une faille
+- Une tempête | La météo n’en est pas la cause.
+- La colère des animaux | La cause est géologique.
+- Les marées | Elles ne sont pas la cause principale.
+= L’énergie accumulée se libère d’un coup.
+
+? 1 vocab | Le point de la surface situé juste au-dessus du foyer s’appelle :
++ l’épicentre
+- l’hypocentre | C’est le foyer lui-même.
+- le cratère | C’est une forme de volcan.
+- le sommet | Ce n’est pas le mot.
+= C’est là que les secousses sont souvent les plus fortes.
+
+? 1 deux | Quel appareil enregistre les séismes ?
++ Le sismographe
+- Le baromètre | Il mesure la pression de l’air.
+- Le thermomètre | Il mesure la température.
+- Le télescope | Il observe le ciel.
+= Il trace un sismogramme.
+
+? 1 rep | La magnitude mesure :
++ l’énergie libérée par le séisme
+- le nombre de maisons | Ce sont des dégâts.
+- la durée du jour | Cela n’a pas de rapport.
+- la profondeur de la mer | Cela n’a pas de rapport.
+= Il n’y en a qu’une par séisme.
+
+? 1 deux | Que faut-il faire pendant un séisme, à l’intérieur ?
++ S’abriter sous une table solide, loin des vitres
+- Prendre l’ascenseur | Il peut se bloquer.
+- Courir près des fenêtres | Elles peuvent éclater.
+- Allumer une bougie | Le gaz peut fuir.
+= Dehors, on s’éloigne des bâtiments.
+
+? 2 rep | Quelle est la différence entre intensité et magnitude ?
++ L’intensité décrit les effets en un lieu, la magnitude l’énergie du séisme
+- L’intensité est unique, la magnitude change selon le lieu | C’est l’inverse.
+- Il n’y en a pas | Ce sont deux échelles.
+- L’intensité se mesure en degrés Celsius | C’est la température.
+= Loin de l’épicentre, l’intensité diminue.
+
+? 2 un | Un séisme sous la mer peut provoquer :
++ un tsunami
+- une éclipse | Elle dépend de la Lune et du Soleil.
+- un désert | Ce n’est pas une conséquence.
+- une marée normale | Elle dépend de la Lune.
+= Des vagues énormes atteignent la côte.
+
+? 2 un | Où se produisent la plupart des séismes ?
++ Aux limites des plaques
+- Au centre des plaques | Ils y sont rares.
+- Aux pôles seulement | Ce n’est pas la règle.
+- Dans les déserts seulement | Ce n’est pas la règle.
+= Par exemple au Japon, au Chili ou en Turquie.
+
+? 2 deux | Comment réduire le nombre de victimes ?
++ En construisant des bâtiments parasismiques
+- En empêchant les séismes | On ne sait pas le faire.
+- En construisant plus haut sans règle | Cela augmente le risque.
+- En ignorant les alertes | Cela augmente le risque.
+= La prévention sauve des vies.
+
+? 2 deux | Les ondes P arrivent à 8 h 00 min 10 s, les ondes S à 8 h 00 min 25 s. Quel est l’écart, en s ?
+N 15
+= Plus l’écart est grand, plus le séisme est loin.
+
+? 3 deux | Combien de stations faut-il au minimum pour situer un épicentre avec des distances ?
+N 3
+= Trois cercles se coupent en un seul point.
+
+? 3 deux | Deux villes sont à la même distance d’un épicentre. L’une est bien plus touchée. Pourquoi ?
++ Le sol y est plus meuble ou les constructions plus fragiles
+- La magnitude y est plus forte | Elle est la même pour tout le séisme.
+- Les ondes l’ont choisie | Ce n’est pas une explication.
+- Il y fait plus chaud | La météo ne compte pas.
+= Un sol mou amplifie les secousses.
+
+@chapitre volcanisme | Géologie · Le volcanisme | fiches/premiere-s2-svt/volcanisme.html | fiches/premiere-s2-svt/volcanisme.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | L’origine des magmas | 1. Origine des magmas
+@notion deux | Les éruptions | 2. Types d’éruptions
+
+? 1 vocab | Quelle est la différence entre magma et lave ?
++ La lave est le magma arrivé en surface
+- Le magma est froid | Il est très chaud.
+- La lave est de l’eau | C’est de la roche fondue.
+- Il n’y en a pas | Le lieu et la teneur en gaz changent.
+= En sortant, le magma perd ses gaz.
+
+? 1 deux | Une éruption effusive donne surtout :
++ des coulées de lave
+- des nuages de cendres explosifs | C’est l’éruption explosive.
+- de la pluie | Ce n’est pas un produit volcanique.
+- du sable de plage | Ce n’est pas le produit direct.
+= Exemple : Hawaï.
+
+? 1 deux | Une éruption explosive projette :
++ des cendres et des blocs
+- des fleurs | Ce n’est pas possible.
+- de l’eau douce seulement | Elle projette des roches.
+- rien | Elle est très violente.
+= Exemple : la montagne Pelée, en 1902.
+
+? 1 vocab | Un volcan au milieu d’une plaque, comme à Hawaï, est dû à :
++ un point chaud
+- une subduction | Elle est au bord des plaques.
+- une dorsale | Elle est au bord des plaques.
+- un glacier | Il n’a pas cet effet.
+= Du matériel chaud remonte du manteau.
+
+? 1 un | Un magma est formé de :
++ roche fondue, cristaux et gaz
+- eau et sel | C’est l’eau de mer.
+- sable et vent | Ce n’est pas un magma.
+- feu et fumée | C’est de la roche fondue.
+= Ce sont les gaz qui poussent le magma.
+
+? 2 rep | Un magma riche en silice est en général :
++ visqueux
+- très fluide | C’est le cas d’un magma pauvre en silice.
+- froid comme la glace | Il est très chaud.
+- transparent | Il ne l’est pas.
+= Il retient les gaz : l’éruption est souvent explosive.
+
+? 2 un | Pourquoi le manteau fond-il en partie sous une dorsale ?
++ La pression diminue quand il remonte
+- Le soleil le chauffe | Il est trop profond.
+- L’eau de mer bout | Ce n’est pas la cause.
+- Il est frotté par les poissons | Ce n’est pas la cause.
+= C’est la fusion par décompression.
+
+? 2 un | Dans une zone de subduction, qu’est-ce qui aide le manteau à fondre ?
++ L’eau libérée par la plaque qui plonge
+- Le vent | Il n’agit pas en profondeur.
+- Le sable | Ce n’est pas la cause.
+- L’air | Il n’agit pas en profondeur.
+= L’eau abaisse la température de fusion.
+
+? 2 deux | Qu’est-ce qu’une nuée ardente ?
++ Un nuage brûlant de gaz, de cendres et de blocs qui dévale la pente
+- Un orage d’été | Ce n’est pas un phénomène météo.
+- Une coulée lente | Elle est très rapide.
+- Un arc-en-ciel | Ce n’est pas le sens.
+= Elle est extrêmement meurtrière.
+
+? 2 deux | Quel avantage les volcans apportent-ils ?
++ Des sols fertiles et de l’énergie géothermique
+- Du pétrole en surface | Il a une autre origine.
+- De la neige | Ce n’est pas un effet.
+- Aucun | Des millions de gens vivent près d’eux.
+= C’est l’une des raisons du peuplement de leurs pentes.
+
+? 3 deux | Les Mamelles, à Dakar, sont :
++ les restes d’un ancien volcan
+- des dunes de sable | Elles sont faites de roches volcaniques.
+- des collines artificielles | Elles sont naturelles.
+- des récifs de corail | Elles sont faites de roches volcaniques.
+= Le volcan est éteint ; le phare est construit sur l’une d’elles.
+
+? 3 rep | Pourquoi une bouteille de soda secouée ressemble-t-elle à une éruption ?
++ Les gaz se libèrent d’un coup et entraînent le liquide
+- Le soda est chaud | Il peut être froid.
+- Le soda est une roche | C’est une comparaison.
+- La bouteille fond | Elle ne fond pas.
+= Le dégazage est le moteur de l’éruption.
+
+@chapitre deformations-roches | Géologie · Plis et failles | fiches/premiere-s2-svt/deformations-roches.html | fiches/premiere-s2-svt/deformations-roches.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Plis et failles | 1. Plis et failles
+@notion deux | Les contraintes | 2. Contraintes
+
+? 1 rep | Un pli est une déformation :
++ souple
+- cassante | C’est une faille.
+- liquide | La roche reste solide.
+- chimique | C’est une déformation mécanique.
+= Les couches ondulent sans se casser.
+
+? 1 rep | Une faille est :
++ une cassure avec déplacement
+- une ondulation | C’est un pli.
+- un dépôt | C’est une couche.
+- une coulée | C’est de la lave.
+= Sans déplacement, on parle de fracture ou de diaclase.
+
+? 1 vocab | Un pli en forme de voûte (bombé vers le haut) est un :
++ anticlinal
+- synclinal | Il est en forme de cuvette.
+- volcan | Ce n’est pas un pli.
+- filon | C’est une fracture remplie.
+= Les couches les plus anciennes sont en son cœur.
+
+? 1 deux | La compression :
++ rapproche et raccourcit
+- étire | C’est la distension.
+- ne fait rien | Elle plisse et casse les roches.
+- refroidit | Ce n’est pas une question de température.
+= Elle donne des plis et des failles inverses.
+
+? 1 deux | La distension donne surtout :
++ des failles normales
+- des plis serrés | Ils viennent de la compression.
+- des failles inverses | Elles viennent de la compression.
+- des fossiles | Ils ne dépendent pas de cela.
+= Le terrain s’allonge.
+
+? 2 vocab | Dans un synclinal, les couches du centre sont :
++ les plus récentes
+- les plus anciennes | C’est l’anticlinal.
+- toutes du même âge | Les couches se succèdent.
+- absentes | Elles sont visibles.
+= Si la série n’est pas renversée.
+
+? 2 un | Pourquoi les roches profondes se plissent-elles plutôt que de casser ?
++ La chaleur et la pression les rendent plus souples
+- Elles sont mouillées | Ce n’est pas la raison principale.
+- Elles sont plus jeunes | L’âge ne compte pas.
+- Elles sont liquides | Elles restent solides.
+= En surface, à froid, elles cassent plus facilement.
+
+? 2 un | Une couche est à 120 m d’un côté d’une faille et à 80 m de l’autre. Quel est le décalage vertical, en m ?
+N 40
+= C’est le rejet vertical.
+
+? 2 un | Une faille coupe trois couches. Elle est :
++ plus récente que les trois couches
+- plus ancienne | Elle n’aurait rien pu couper.
+- du même âge que la plus ancienne | Les trois étaient déjà là.
+- sans âge possible | L’ordre se déduit.
+= C’est le principe de recoupement.
+
+? 2 deux | Un bloc effondré entre deux failles normales s’appelle :
++ un graben (fossé)
+- un horst | C’est le bloc resté en relief.
+- un anticlinal | C’est un pli.
+- un cratère | C’est une forme de volcan.
+= Exemple : la vallée du Rift, en Afrique de l’Est.
+
+? 3 deux | Des terrains anciens recouvrent des terrains plus récents sur des kilomètres. Quelle explication est possible ?
++ Un chevauchement (charriage)
+- Un simple dépôt | Le plus récent serait au-dessus.
+- Une erreur de la nature | Il y a une explication.
+- Une inondation | Elle ne déplace pas ainsi des roches.
+= Une forte compression pousse une masse sur l’autre.
+
+? 3 un | Des couches sont plissées, puis recouvertes de couches horizontales. Que peut-on dire ?
++ Le plissement a eu lieu avant le dépôt des couches horizontales
+- Le plissement est le plus récent | Les couches du dessus seraient aussi plissées.
+- Tout est du même âge | Il y a eu plusieurs étapes.
+- Rien | L’ordre se déduit.
+= C’est une discordance.
+
+@chapitre chronologie-geologie | Géologie · Dater les événements | fiches/premiere-s2-svt/chronologie-geologie.html | fiches/premiere-s2-svt/chronologie-geologie.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion un | La datation relative | 1. Datation relative
+@notion deux | La datation absolue | 2. Datation absolue
+
+? 1 un | Dans des couches non déformées, la plus ancienne est :
++ en bas
+- en haut | C’est la plus récente.
+- au milieu | Elle n’est ni la première ni la dernière.
+- la plus épaisse | L’épaisseur ne donne pas l’âge.
+= C’est le principe de superposition.
+
+? 1 un | La datation relative donne :
++ un ordre : avant, après
+- un âge en années | C’est la datation absolue.
+- une masse | Elle parle de temps.
+- une température | Elle parle de temps.
+= On classe les événements.
+
+? 1 deux | La datation absolue utilise surtout :
++ la radioactivité
+- la couleur | Elle ne donne pas l’âge.
+- le poids | Il ne donne pas l’âge.
+- le goût | Il ne donne pas l’âge.
+= Certains atomes se désintègrent à un rythme connu.
+
+? 1 vocab | La demi-vie est le temps au bout duquel :
++ la moitié des atomes radioactifs a disparu
+- tous les atomes ont disparu | Il en reste la moitié.
+- la roche fond | Ce n’est pas le sens.
+- le fossile revit | Ce n’est pas possible.
+= Elle est constante pour un isotope donné.
+
+? 1 deux | Quel est l’âge de la Terre ?
++ Environ 4,5 milliards d’années
+- 6 000 ans | Les roches sont bien plus vieilles.
+- 1 million d’années | C’est bien trop peu.
+- 100 milliards d’années | C’est plus que l’âge de l’Univers.
+= On l’a trouvé en datant des météorites.
+
+? 2 vocab | Un bon fossile stratigraphique a vécu :
++ peu de temps, sur une grande surface
+- longtemps, dans un seul lac | Il ne daterait rien de précis.
+- jamais | Il doit avoir existé.
+- toujours, partout | Il ne daterait rien de précis.
+= Exemple : beaucoup d’ammonites.
+
+? 2 un | Un filon coupe des couches. Il est :
++ plus récent qu’elles
+- plus ancien | Il n’aurait rien pu couper.
+- du même âge | Elles étaient déjà là.
+- impossible à placer | Le recoupement le permet.
+= Principe de recoupement.
+
+? 2 deux | Il reste un quart de l’isotope de départ. Combien de demi-vies se sont écoulées ?
+N 2
+= Une demi-vie : la moitié ; deux : le quart.
+
+? 2 deux | Une demi-vie vaut 5 700 ans (carbone 14). Il reste la moitié. Quel est l’âge, en années ?
+N 5700 ou 5 700
+= Une seule demi-vie est passée.
+
+? 2 un | Une couche contient des galets de granite. Le granite est :
++ plus ancien que la couche
+- plus récent | Les galets existaient avant le dépôt.
+- du même âge | Il a fallu l’éroder d’abord.
+- vivant | Une roche ne l’est pas.
+= Principe d’inclusion.
+
+? 3 deux | Peut-on dater un dinosaure de 100 millions d’années au carbone 14 ?
++ Non, il n’en reste plus de mesurable
+- Oui, facilement | Au-delà de 50 000 ans environ, il n’en reste presque plus.
+- Oui, s’il est grand | La taille ne compte pas.
+- Non, car il n’avait pas de carbone | Tout être vivant en contient.
+= On date plutôt des roches volcaniques voisines, avec d’autres isotopes.
+
+? 3 un | Deux couches éloignées contiennent le même fossile stratigraphique. Que peut-on conclure ?
++ Elles ont à peu près le même âge
+- Elles sont au même endroit | Elles sont éloignées.
+- Elles ont la même épaisseur | Le fossile ne le dit pas.
+- L’une a glissé | Rien ne le montre.
+= Principe d’identité paléontologique.
+
+@chapitre carte-geologique | Géologie · La carte géologique | fiches/premiere-s2-svt/carte-geologique.html | fiches/premiere-s2-svt/carte-geologique.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Carte et profil | 1. Carte, échelle et profil
+@notion deux | Interpréter | 2. Interpréter sans inventer
+
+? 1 un | Que montrent les couleurs d’une carte géologique ?
++ Les différentes formations rocheuses
+- Les pays | C’est une carte politique.
+- Les températures | C’est une carte du climat.
+- Les routes | C’est une carte routière.
+= La légende explique chaque couleur.
+
+? 1 rep | Une courbe de niveau relie des points :
++ de même altitude
+- de même température | Ce sont des isothermes.
+- de même population | Ce n’est pas son rôle.
+- de même couleur | Ce n’est pas son rôle.
+= Elle dessine le relief.
+
+? 1 deux | Des courbes de niveau très serrées indiquent :
++ une pente forte
+- un terrain plat | Elles seraient très écartées.
+- un lac | Il est plat.
+- une ville | Elles ne montrent que le relief.
+= L’altitude change vite sur une courte distance.
+
+? 1 rep | À l’échelle 1/50 000, 1 cm sur la carte représente combien de mètres ?
+N 500
+= 50 000 cm = 500 m.
+
+? 1 rep | Quel élément explique les symboles d’une carte ?
++ La légende
+- Le titre | Il donne le sujet.
+- L’échelle | Elle donne les distances.
+- L’orientation | Elle donne le nord.
+= On la lit toujours en premier.
+
+? 2 rep | À l’échelle 1/50 000, deux villages sont à 6 cm. Quelle est la distance réelle, en km ?
+N 3
+= \(6\times500=3\,000\) m.
+
+? 2 vocab | Le pendage d’une couche est :
++ son inclinaison
+- son épaisseur | C’est une autre mesure.
+- son âge | Il est donné par la légende.
+- sa couleur | Elle est conventionnelle.
+= On l’exprime en degrés.
+
+? 2 rep | L’équidistance vaut 10 m. On traverse 4 intervalles entre courbes en montant. De combien de mètres est-on monté ?
+N 40
+= \(4\times10\).
+
+? 2 un | Par quoi commence-t-on une coupe géologique ?
++ Par le profil topographique
+- Par le coloriage | Il vient à la fin.
+- Par la conclusion | Elle vient à la fin.
+- Par les fossiles | Ils ne tracent pas le relief.
+= On reporte d’abord les altitudes.
+
+? 2 vocab | Que veut dire « point coté » ?
++ Un point dont l’altitude est écrite
+- Un point très cher | Ce n’est pas le sens.
+- Un point noté sur 20 | Ce n’est pas le sens.
+- Un point au bord de la mer | Il peut être partout.
+= Souvent un sommet ou un carrefour.
+
+? 3 deux | Une carte ne donne aucun pendage. Que peut-on dire de la coupe ?
++ Plusieurs interprétations peuvent être possibles
+- Elle est forcément exacte | Il manque des données.
+- Elle est interdite | On peut proposer une hypothèse.
+- Les couches sont verticales | Rien ne le montre.
+= On écrit ce qui est sûr et ce qui est supposé.
+
+? 3 deux | Des couches horizontales affleurent sur les pentes d’une vallée. Où sont les plus anciennes ?
++ Au fond de la vallée
+- En haut | Ce sont les plus récentes.
+- Partout | Chaque couche a son âge.
+- Nulle part | La rivière les a mises au jour.
+= La rivière a creusé jusqu’aux couches du bas.
+
+@chapitre paleogeographie | Géologie · Reconstituer les anciens milieux | fiches/premiere-s2-svt/paleogeographie.html | fiches/premiere-s2-svt/paleogeographie.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Les indices | 1. Indices de milieu
+@notion deux | L’évolution | 2. Reconstituer l’évolution
+
+? 1 vocab | La paléogéographie cherche à :
++ reconstituer les paysages du passé
+- dessiner les villes de demain | Elle étudie le passé.
+- prévoir la météo | Ce n’est pas son but.
+- compter les habitants | C’est la démographie.
+= « Paléo » veut dire « ancien ».
+
+? 1 un | Des fossiles de coraux indiquent en général :
++ une mer chaude et peu profonde
+- un désert | Les coraux vivent dans la mer.
+- une forêt | Les coraux vivent dans la mer.
+- un glacier | Ils ont besoin de chaleur.
+= On compare avec les coraux actuels.
+
+? 1 un | De gros galets arrondis évoquent :
++ un cours d’eau rapide ou une plage agitée
+- un lac très calme | Il déposerait de la vase.
+- le fond des océans | Il reçoit surtout des boues fines.
+- un nuage | Ce n’est pas un milieu de dépôt.
+= Il faut un courant fort pour les transporter.
+
+? 1 vocab | Une transgression marine est :
++ une avancée de la mer sur le continent
+- un retrait de la mer | C’est une régression.
+- une tempête d’un jour | C’est un phénomène long.
+- une pollution | Ce n’est pas le sens.
+= Des couches marines recouvrent alors des couches continentales.
+
+? 1 un | Du sel et du gypse en couches indiquent :
++ une évaporation intense
+- un climat glacial | Il faut de la chaleur.
+- une forte pluie | Le sel serait dissous.
+- un volcan | Ce sont des roches d’évaporation.
+= Comme dans une lagune très salée.
+
+? 2 rep | Un fossile de faciès renseigne surtout sur :
++ le milieu de vie
+- l’âge exact | C’est plutôt le rôle du fossile stratigraphique.
+- la masse de la Terre | Ce n’est pas son rôle.
+- la température du Soleil | Ce n’est pas son rôle.
+= Coraux, huîtres, certaines plantes.
+
+? 2 deux | De bas en haut : grès de rivière, puis calcaire marin. Que s’est-il passé ?
++ La mer a avancé
+- La mer s’est retirée | L’ordre serait inverse.
+- Un volcan est né | Il n’y a pas de roche volcanique.
+- Rien | Le milieu a changé.
+= Le plus récent est au-dessus.
+
+? 2 deux | De bas en haut : calcaire marin, puis grès de rivière. C’est :
++ une régression
+- une transgression | L’ordre serait inverse.
+- une éruption | Il n’y a pas de lave.
+- un séisme | Rien ne le montre.
+= La mer s’est retirée.
+
+? 2 un | Quel principe utilise-t-on pour comprendre le passé ?
++ Les phénomènes d’hier ressemblaient à ceux d’aujourd’hui
+- Tout était différent et impossible à comprendre | On ne pourrait rien dire.
+- Rien n’a jamais changé | Les paysages ont changé.
+- Le passé se répète chaque année | Ce n’est pas le sens.
+= C’est le principe d’actualisme.
+
+? 2 vocab | Qu’est-ce qu’un faciès ?
++ L’ensemble des caractères d’une roche liés à son milieu
+- Le visage du géologue | Ce n’est pas le sens.
+- Le prix de la roche | Ce n’est pas le sens.
+- Le nom d’un fossile | Ce n’est pas le sens.
+= Grains, fossiles, couleur, structures.
+
+? 3 un | Pourquoi un fossile isolé peut-il tromper ?
++ Il a pu être transporté loin de son lieu de vie
+- Il peut mentir | Il faut l’interpréter.
+- Il change d’espèce | Ce n’est pas possible.
+- Il est toujours faux | Il est utile avec d’autres indices.
+= On parle de fossile remanié.
+
+? 3 deux | On trouve des fossiles marins au sommet d’une montagne. Quelle est la meilleure explication ?
++ Des couches formées en mer ont été soulevées
+- La mer était à 5 000 m de haut | Il n’y a pas assez d’eau pour cela.
+- Des pêcheurs les y ont portés | Ils sont dans la roche.
+- Les coquillages ont grimpé | Ils vivaient dans la mer.
+= La tectonique a formé la montagne.
+
+@chapitre geologie-senegal | Géologie · La géologie du Sénégal | fiches/premiere-s2-svt/geologie-senegal.html | fiches/premiere-s2-svt/geologie-senegal.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères essentiels
+@notion un | Où sont les roches | 1. Localisation schématique
+@notion deux | Une longue histoire | 2. Caractères et histoire
+
+? 1 rep | Quelle grande unité couvre l’ouest et la plus grande partie du Sénégal ?
++ Le bassin sédimentaire
+- Une chaîne de volcans actifs | Il n’y en a pas.
+- Un glacier | Le climat est chaud.
+- Une dorsale | Elle est au milieu de l’océan.
+= C’est le bassin sénégalo-mauritanien.
+
+? 1 rep | Où trouve-t-on les roches les plus anciennes du pays ?
++ Au sud-est, vers Kédougou
+- À Dakar | Les roches y sont bien plus récentes.
+- Dans les Niayes | Ce sont des dunes et des sols récents.
+- À Saint-Louis | Ce sont des dépôts récents.
+= C’est le socle : plus de 2 milliards d’années.
+
+? 1 un | Quelle roche volcanique voit-on à Dakar ?
++ Le basalte
+- Le marbre | Il est métamorphique.
+- Le sel gemme | Il est sédimentaire.
+- Le charbon | Il est sédimentaire.
+= Aux Mamelles et sur la corniche, par exemple.
+
+? 1 vocab | Qu’est-ce que le socle ?
++ Un ensemble de roches très anciennes, dures et déformées
+- Une plage | Elle est faite de sable récent.
+- Une nappe d’eau | Ce n’est pas une roche.
+- Le pied d’une statue | Le mot a ici un sens géologique.
+= Il est recouvert ailleurs par des sédiments.
+
+? 1 vocab | Un bassin sédimentaire est une région où :
++ des sédiments se sont accumulés
+- l’on se baigne | Ce n’est pas le sens.
+- le magma sort | C’est un volcan.
+- rien ne se dépose | C’est l’inverse.
+= Les couches y sont souvent presque horizontales.
+
+? 2 rep | Quel métal précieux est lié au socle du sud-est ?
++ L’or
+- Le platine de l’océan | Ce n’est pas la ressource connue.
+- L’argent de Dakar | Ce n’est pas la ressource connue.
+- Le mercure de Thiès | Ce n’est pas une ressource naturelle du lieu.
+= Sabodala est une grande mine d’or.
+
+? 2 un | Les roches du bassin sédimentaire sont surtout :
++ des sables, argiles et calcaires
+- des granites | Ils sont dans le socle.
+- des gneiss | Ils sont dans le socle.
+- des laves | Elles sont limitées à quelques endroits.
+= Les phosphates en font aussi partie.
+
+? 2 deux | Des calcaires marins près de Dakar et de Thiès montrent que :
++ la mer a recouvert la région autrefois
+- un volcan les a crachés | Ce ne sont pas des laves.
+- il y avait un glacier | Il ne dépose pas de calcaire marin.
+- le désert est très ancien | Ils se forment en mer.
+= Ils sont exploités pour le ciment.
+
+? 2 rep | Le socle de l’est appartient à un ensemble plus vaste :
++ le craton ouest-africain
+- l’Himalaya | Il est en Asie.
+- la dorsale atlantique | Elle est au milieu de l’océan.
+- le Massif central | Il est en France.
+= Un craton est un vieux morceau stable de continent.
+
+? 2 deux | D’ouest en est, l’âge des grandes unités :
++ augmente dans l’ensemble
+- diminue | Le socle ancien est à l’est.
+- reste le même | Le bassin est bien plus jeune que le socle.
+- est inconnu | Il est étudié depuis longtemps.
+= Bassin récent à l’ouest, socle ancien à l’est.
+
+? 3 deux | Une carte signale du fer dans une région. Peut-on dire qu’il y a une mine en activité ?
++ Non, présence ne veut pas dire exploitation
+- Oui, toujours | Il faut que ce soit rentable et possible.
+- Oui, si la carte est en couleurs | La couleur ne le dit pas.
+- Non, car le fer n’existe pas au Sénégal | Il y en a, à la Falémé.
+= Transport, prix et quantité comptent.
+
+? 3 un | Pourquoi le relief du Sénégal est-il surtout plat ?
++ Le bassin sédimentaire a des couches presque horizontales, peu soulevées
+- Le vent a tout coupé en un an | L’érosion prend des millions d’années.
+- Il n’y a pas de roches | Il y en a partout sous le sable.
+- La mer l’écrase | Ce n’est pas la raison.
+= Le point le plus haut est au sud-est, près de Kédougou.
+
+@chapitre ressources-geologiques-senegal | Géologie · Les ressources du Sénégal | fiches/premiere-s2-svt/ressources-geologiques-senegal.html | fiches/premiere-s2-svt/ressources-geologiques-senegal.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion un | L’eau | 1. L’eau et les nappes
+@notion deux | Énergie et minerais | 2. Ressources énergétiques, matériaux et minerais
+
+? 1 vocab | Qu’est-ce qu’une nappe phréatique ?
++ De l’eau stockée dans le sous-sol, près de la surface
+- Un tissu de table | Ce n’est pas le sens.
+- Une rivière | Elle est en surface.
+- Une couche de pétrole | C’est de l’eau.
+= C’est elle que l’on atteint avec un puits.
+
+? 1 deux | Quelle ressource exploite-t-on à Taïba ?
++ Les phosphates
+- L’or | Il est vers Kédougou.
+- Le pétrole | Il est en mer.
+- Le sel | Il est plutôt au Sine-Saloum et au lac Rose.
+= Ils servent à fabriquer des engrais.
+
+? 1 deux | Dans quelle région se trouve l’or du Sénégal ?
++ Kédougou
+- Louga | Ce n’est pas une région aurifère.
+- Fatick | Ce n’est pas une région aurifère.
+- Dakar | Ce n’est pas une région aurifère.
+= La mine de Sabodala est industrielle ; il existe aussi l’orpaillage.
+
+? 1 deux | Que produit le champ de Sangomar ?
++ Du pétrole
+- Du fer | Il est à l’est.
+- Des diamants | Ce n’est pas la ressource.
+- De l’eau douce | Il est en mer.
+= Il est au large du Sine-Saloum et produit depuis 2024.
+
+? 1 deux | À quoi sert surtout le calcaire ?
++ À fabriquer du ciment
+- À faire de l’essence | Elle vient du pétrole.
+- À faire des bijoux en or | Ce n’est pas un métal.
+- À nourrir les hommes | Ce n’est pas un aliment.
+= Des cimenteries sont installées à Rufisque et vers Thiès.
+
+? 2 deux | Avec quel pays le Sénégal partage-t-il le gaz de Grand Tortue Ahmeyim ?
++ La Mauritanie
+- Le Mali | Il n’a pas de mer.
+- La Guinée | Le champ est au nord.
+- La Gambie | Le champ est au nord.
+= Il est au large de Saint-Louis.
+
+? 2 un | Quel risque un pompage trop fort fait-il courir à une nappe côtière ?
++ L’entrée d’eau salée
+- Le gel | Il fait trop chaud.
+- Une éruption | Il n’y a pas de lien.
+- Une neige acide | Il n’y a pas de lien.
+= C’est la salinisation, visible dans les Niayes et la presqu’île.
+
+? 2 un | Comment une nappe se remplit-elle ?
++ Par l’infiltration de la pluie
+- Par le magma | Ce n’est pas de l’eau.
+- Par la rosée seulement | Elle est bien trop faible.
+- Jamais | Elle se recharge pendant l’hivernage.
+= Certaines nappes profondes, elles, se rechargent très peu.
+
+? 2 deux | Que trouve-t-on dans les sables du littoral, vers Diogo ?
++ Du zircon et de l’ilménite
+- Du charbon | Ce n’est pas la ressource.
+- De l’uranium enrichi | Ce n’est pas un produit naturel.
+- Du cuivre pur | Ce n’est pas la ressource.
+= Ce sont des minéraux lourds.
+
+? 2 vocab | Qu’est-ce qu’un gisement ?
++ Une concentration naturelle d’une substance utile
+- Une usine | C’est un lieu de fabrication.
+- Un magasin | Ce n’est pas le sens.
+- Un déchet | Ce n’est pas le sens.
+= Il n’est exploité que si c’est possible et rentable.
+
+? 3 deux | Quel danger l’orpaillage artisanal fait-il courir quand on utilise du mercure ?
++ L’empoisonnement de l’eau, des poissons et des personnes
+- Aucun | Le mercure est très toxique.
+- La fonte des glaces | Il n’y a pas de lien.
+- Un séisme | Il n’y a pas de lien.
+= Le mercure s’accumule dans la chaîne alimentaire.
+
+? 3 un | Une nappe reçoit 50 millions de m³ par an, et on en pompe 65 millions. Que va-t-il se passer ?
++ Son niveau va baisser
+- Son niveau va monter | On retire plus que l’on ne reçoit.
+- Rien | Le bilan est négatif de 15 millions.
+- Elle va devenir du pétrole | Ce n’est pas possible.
+= On parle de surexploitation.
