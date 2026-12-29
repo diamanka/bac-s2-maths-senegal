@@ -3,7 +3,7 @@
 (function(){
 'use strict';
 var M=document.getElementById('sim'),V=M.dataset.v,CLE='abs-simulation',cat=[],cours={},minuteur,examen='Bac';
-var NQ=10,NE=20,DUREE=30*60;
+var NE=20,DUREE=30*60;
 var CLASSES=[['CM2',[]],['Troisième',[],'BFEM'],['Seconde',['S','L']],['Première',['S1','S2','L1','L2']],['Terminale',['S1','S2','S2A','S4','S5','L1','L2']]];
 var E=lire();
 function lire(){var x;try{x=JSON.parse(localStorage.getItem(CLE))}catch(e){}return x&&x.v===1?x:{v:1,choix:{},p:{},quiz:null,h:[]}}
@@ -58,13 +58,16 @@ function accueil(){
   if(E.quiz&&Date.now()-E.quiz.d<864e5){var r=el('div','bloc');r.append(el('h2','','Votre quiz n’est pas terminé'),el('p','mut',E.quiz.titre),bt('Reprendre','b',function(){aller('#quiz')}));parts.push(r)}
   parts.push(b);
   var i=el('div','bloc');i.append(el('h2','','Comment ça marche'));var u=el('ul','l');
-  ['Choisissez un chapitre et répondez à 10 questions.','Si vous vous trompez, on vous explique pourquoi et on vous montre le passage de la fiche à relire.','Les questions ratées reviennent, jusqu’à ce que vous les réussissiez.','À la fin : votre note, vos points faibles et de vrais sujets d’examen sur ce chapitre.'].forEach(function(t){u.append(el('li','',t))});
+  ['Choisissez un chapitre et répondez à toutes ses questions, l’une après l’autre (12 à 15).','Si vous vous trompez, on vous explique pourquoi et on vous montre le passage de la fiche à relire.','Les questions ratées reviennent, jusqu’à ce que vous les réussissiez.','À la fin : votre note, vos points faibles et de vrais sujets d’examen sur ce chapitre.'].forEach(function(t){u.append(el('li','',t))});
   i.append(u,el('p','mut','C’est gratuit et sans compte. Votre progression reste sur cet appareil. D’autres classes et matières arrivent.'));
   if(Object.keys(E.p).length)i.append(bt('Effacer ma progression','lien',function(){if(confirm('Effacer toute votre progression sur cet appareil ?')){E={v:1,choix:E.choix,p:{},quiz:null,h:[]};garder();accueil()}}));
   parts.push(i);vue.apply(null,parts);
 }
 
 /* --- Une matière : ses chapitres --- */
+/* Questions d'un chapitre pas encore réussies : jamais vues ou ratées la dernière fois. */
+function aFaire(d,c){var p=notes(d.id);return c.q.filter(function(q){return !p[q.id]||!p[q.id][0]})}
+function nq(n){return n+' question'+(n>1?'s':'')}
 function matiere(d){
   examen=d.examen||'Bac';
   var t=el('div','bloc'),qs=toutes(d);t.append(el('h2','',d.matiere+' · '+d.classe+(d.series?' '+(E.choix.serie||d.series.split(' ')[0]):'')),barre(bilan(d.id,qs)));
@@ -78,7 +81,9 @@ function matiere(d){
 }
 function chapitre(d,c){
   var b=el('div','bloc');b.append(bt('← Tous les chapitres','lien',function(){matiere(d)}),el('h2','',c.titre),barre(bilan(d.id,c.q)));
-  b.append(bt(bilan(d.id,c.q).vus?'Continuer : 10 questions':'Commencer : 10 questions','b',function(){demarrer(d,c)}),lienA('Lire la fiche d’abord','../'+c.fiche,'b sec'));
+  var af=aFaire(d,c),vus=bilan(d.id,c.q).vus,partie=vus&&af.length&&af.length<c.q.length;
+  if(partie)b.append(bt('Finir le chapitre : '+nq(af.length),'b',function(){demarrer(d,c,af)}));
+  b.append(bt((vus?'Refaire tout le chapitre : ':'Commencer : ')+nq(c.q.length),partie?'b sec':'b',function(){demarrer(d,c)}),lienA('Lire la fiche d’abord','../'+c.fiche,'b sec'));
   if(c.exos)b.append(lienA('Exercices corrigés','../'+c.exos,'b sec'));
   b.append(sujetsBac(c));vue(b);
 }
@@ -91,13 +96,13 @@ function sujetsBac(c){
 }
 
 /* --- Choix des questions : ratées d'abord, puis jamais vues, puis déjà réussies ; du facile au difficile --- */
-function choisir(id,qs,n){
+function choisir(id,qs){
   var p=notes(id);
-  return melanger(qs).map(function(q){var x=p[q.id];return [x?(x[0]?2:0):1,q]}).sort(function(a,b){return a[0]-b[0]||(a[0]===1?a[1].n-b[1].n:0)||(a[0]===2?p[a[1].id][1]-p[b[1].id][1]:0)}).slice(0,n).map(function(x){return x[1]}).sort(function(a,b){return a.n-b.n});
+  return melanger(qs).map(function(q){var x=p[q.id];return [x?(x[0]?2:0):1,q]}).sort(function(a,b){return a[0]-b[0]||(a[0]===1?a[1].n-b[1].n:0)||(a[0]===2?p[a[1].id][1]-p[b[1].id][1]:0)}).map(function(x){return x[1]}).sort(function(a,b){return a.n-b.n});
 }
-function demarrer(d,c){
+function demarrer(d,c,qs){
   var l;
-  if(c)l=choisir(d.id,c.q,NQ);
+  if(c)l=choisir(d.id,qs||c.q);
   else{ /* épreuve : chaque chapitre est représenté, les plus fréquents au bac un peu plus */
     var tas=d.chapitres.map(function(x){return melanger(x.q)}),ordre=d.chapitres.map(function(x,i){return i}).sort(function(a,b){return d.chapitres[b].bac.length-d.chapitres[a].bac.length});l=[];
     for(var i=0;l.length<NE;i++){var t=tas[ordre[i%ordre.length]];if(t.length)l.push(t.pop())}
@@ -165,8 +170,10 @@ function finir(d){
   if(ks.length){var l=el('div','bloc'),u=el('ul','l');l.append(el('h2','','À revoir en priorité'));ks.slice(0,6).forEach(function(k){var x=lac[k],li=el('li');li.append(passage(x.c,x.k,(c?'':x.c.titre+' : ')+x.c.notions[x.k][0]),' · '+x.n+' erreur'+(x.n>1?'s':''));u.append(li)});l.append(u);out.push(l)}
   var s=el('div','bloc');s.append(el('h2','','Et maintenant ?'));
   if(c){
-    var bc=bilan(d.id,c.q),reste=bc.n-bc.vus;
-    s.append(bt(reste>=NQ?NQ+' autres questions':'Refaire un quiz sur ce chapitre'+(reste?' ('+reste+' nouvelle'+(reste>1?'s':'')+')':''),'b',function(){demarrer(d,c)}));
+    var af=aFaire(d,c),suiv=d.chapitres[d.chapitres.indexOf(c)+1],un=false;
+    if(af.length&&af.length<c.q.length){un=true;s.append(bt(af.length>1?'Reprendre les '+nq(af.length)+' à revoir':'Reprendre la question à revoir','b',function(){demarrer(d,c,af)}))}
+    if(suiv&&pc>=50){s.append(bt('Chapitre suivant : '+suiv.titre,un?'b sec':'b',function(){demarrer(d,suiv)}));un=true}
+    s.append(bt('Refaire tout le chapitre',un?'b sec':'b',function(){demarrer(d,c)}));
     if(pc<50)s.append(lienA('Relire la fiche','../'+c.fiche,'b sec'));else if(c.exos)s.append(lienA('Passer aux exercices corrigés','../'+c.exos,'b sec'));
     if(pc>=50)s.append(sujetsBac(c));
   }

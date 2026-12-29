@@ -3685,3 +3685,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Nouveaux : `terminale-l-maths` (9 chapitres + statistiques de S2), `terminale-l2-economie` (10), `terminale-l2-physique` (9), `terminale-l2-svt` (4 + 9 repris de S2). Toute la Terminale est couverte pour les matières principales.
 - **Formules fausses corrigées dans 28 pages (fiches et corrigés)** : une conversion automatique avait mal placé des fractions, par exemple ln(x/x) au lieu de (ln x)/x, ln(2/λ) au lieu de (ln 2)/λ, « 1·240/λ » au lieu de 1240/λ, « 4·000/0,2 » au lieu de 4000/0,2. Avant toute conversion de formules, vérifier `\ln \frac`, `\sin \frac`, `\frac{…}{\ln }` et les nombres à milliers.
 - Fiche UEMOA : le retrait du Mali, du Burkina Faso et du Niger de la CEDEAO est effectif depuis le 29 janvier 2025.
+
+### 2026-12-29 — Claude — Simulation : un quiz de chapitre pose toutes ses questions (demande d'Ousmane)
+- Plus de quiz limité à 10 : les 12 (ou 15) questions du chapitre passent l'une après l'autre, note sur 20. À la fin : reprendre seulement les questions ratées, passer au chapitre suivant, ou refaire tout le chapitre. Un chapitre commencé avec l'ancienne version propose « Finir le chapitre : 2 questions ». Épreuve blanche inchangée (20 questions).
