@@ -134,8 +134,10 @@ U_REU = "https://troisieme.reussite-sn.com/"
 GR = {"1": "1<sup>er</sup> groupe", "2": "2<sup>e</sup> groupe", "r": "secours"}
 
 
-# Scans 2026 complets récupérés après transcription, correction rédigée conservée par son identifiant.
-_SCANS_2026 = {
+# Scans complets récupérés après transcription, correction rédigée conservée par son identifiant.
+_SCANS_ORIGINAUX = {
+    ('mathematiques', '2024_g1_transcrit.pdf'): ('2024_g1_sujet.pdf', 'Copie complète de l’épreuve du ministère de l’Éducation nationale (DEXCO) : session normale 2024, 1<sup>er</sup> groupe, 2 pages. Scan provenant de Sama École. Corrigé rédigé non officiel.', 'https://samaecole.com/Maths/3eme/Sujet%20BFEM%202024.pdf'),
+    ('physique-chimie', '2025_g2_transcrit.pdf'): ('2025_g2_sujet.pdf', 'Copie complète de l’épreuve du ministère de l’Éducation nationale (DEXCO) : session normale 2025, 2<sup>e</sup> groupe, 1 page. Scan provenant de Épreuves et Corrigés. Corrigé rédigé non officiel.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/39898-physique-chimie-bfem-2025-senegal-2e-groupe'),
     ('francais', '2026_composition_transcrit.pdf'): ('2026_composition_sujet.pdf', 'Copie complète de l’épreuve du ministère de l’Éducation nationale (DEXCO) : session normale 2026, 1<sup>er</sup> groupe, 1 page. Scan provenant d’Épreuves et Corrigés. Corrigé rédigé non officiel.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/43147-bfem-2026-epreuve-de-composition-francaise-pdf-sujet-officiel'),
     ('histoire-geographie', '2026_g1_transcrit.pdf'): ('2026_g1_sujet.pdf', 'Copie complète de l’épreuve du ministère de l’Éducation nationale (DEXCO) : session normale 2026, 1<sup>er</sup> groupe, 2 pages. Scan provenant d’Épreuves et Corrigés. Corrigé rédigé non officiel.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/43146-bfem-2026-epreuve-d-histoire-geographie-pdf-sujet-officiel'),
     ('physique-chimie', '2026_g1_transcrit.pdf'): ('2026_g1_sujet.pdf', 'Copie complète de l’épreuve du ministère de l’Éducation nationale (DEXCO) : session normale 2026, 1<sup>er</sup> groupe, 2 pages. Scan provenant d’Épreuves et Corrigés. Corrigé rédigé non officiel.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/43149-bfem-2026-epreuve-de-physique-chimie-pdf-sujet-officiel'),
@@ -144,7 +146,7 @@ _SCANS_2026 = {
 def _ajout(slug, annee, groupe, court, titre, fichier, note, url, corrige=None):
     e = dict(annee=annee, groupe=groupe, session=court, session_court=court, titre=titre, note=note,
              fichier=f"college/bfem/sujets/{slug}/{fichier}", url=url, lien=None)
-    scan = _SCANS_2026.get((slug, fichier))
+    scan = _SCANS_ORIGINAUX.get((slug, fichier))
     if scan:
         nouveau, provenance, source = scan
         e.update(fichier=f"college/bfem/sujets/{slug}/{nouveau}", note=provenance, url=source,
