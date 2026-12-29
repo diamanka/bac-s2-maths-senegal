@@ -3696,3 +3696,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-29 — Claude — Simulation : histoire de Première
 - `tools/simulation/premiere-histoire.txt` : 18 chapitres, 216 questions, un seul jeu pour S1, S2, L1 et L2 (fiches de L1, au contenu identique). Suite prévue par Claude : géographie de Première.
+
+
+### 2026-12-29 — Dot — Première anglais L : Free Time and Entertainment, Dakar 2026
+- Deux fiches L’1/L2 seules. CNA mars 2017, Première p. 20 (https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=4), thème loisirs et divertissements. Dossier original en anglais sur les JOJ Dakar 2026, annonce du CIO mise à jour le 29 octobre 2026 (https://stillmed.olympics.com/media/Documents/News/2026/04/Dakar-2026-Media-Advisory-Full-ENG.pdf#page=1) : 31 octobre–13 novembre, Dakar/Diamniadio/Saly, 25 sports de compétition et 10 sports d’engagement. Graphique SVG original à échelle commune, unité nombre de sports (pas de participants ni de médailles), vérifié à 280 px. Programme scolaire fictif : sport, lecture, théâtre, art, modalités de participation, préférences et suggestions. Trois activités autonomes corrigées (6+6+8, modèle écrit); dix anciennes activités strictement conservées, 13 par fiche.
+- Générateur complet 641 fiches et 26 compléments : deux seuls HTML cibles modifiés, catalogues L1/L2 badges 13. Aucun changement de quiz, d’autres fiches ou de PDF, cache v1115. Attendre la mise en ligne .com et QA mobile avant comptage.
