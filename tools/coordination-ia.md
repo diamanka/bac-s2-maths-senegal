@@ -3677,3 +3677,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - `terminale-l-francais.txt` (17 chapitres, 204 questions) et `terminale-l-anglais.txt` (15 chapitres, 180 questions), valables en L et en S ; `terminale-s-francais.txt` et `terminale-s-anglais.txt` les reprennent avec les années de bac des séries S. Ne corriger que les fichiers L.
 - Principe demandé par Ousmane : une matière commune à plusieurs séries n'a qu'un jeu de questions, partagé.
 - Fiches : `theatre` (dates de Molière), `poesie` (« Leurres et lueurs » est un recueil de poèmes). Suite prévue par Claude : sciences de S1.
+
+### 2026-12-29 — Claude — Simulation : sciences de Terminale S1, questions partagées avec S2
+- `@reprendre X : a b c` (nouveau) reprend seulement ces chapitres. Physique-chimie S1 = tout S2 ; SVT S1 = les 12 chapitres communs ; maths S1 = 6 chapitres propres (arithmétique, transformations, espace, coniques, courbes paramétrées, géométrie plane) + 7 chapitres de S2. Une question commune se corrige dans le fichier S2 et change partout.

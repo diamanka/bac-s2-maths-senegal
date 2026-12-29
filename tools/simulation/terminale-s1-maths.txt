@@ -1,0 +1,501 @@
+# Quiz de la page simulation/ – Terminale S2, maths S1. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+# Les chapitres communs avec S2 sont repris de terminale-s2-maths.txt : les corriger là-bas.
+@id terminale-s1-maths
+@classe Terminale
+@series S1
+@matiere Mathématiques
+@stats s1-maths
+@reprendre terminale-s2-maths : fonctions exp-ln integrales suites probabilites complexes equations-differentielles
+
+@chapitre arithmetique | Arithmétique | fiches/s1/arithmetique.html | exercices/maths-s1-arithmetique.html | AR
+@notion retenir | L’essentiel | À retenir
+@notion outils | Les outils | Outils et leur usage
+@notion euclide | Division et pgcd | 1. Division euclidienne et pgcd
+@notion congruences | Gauss, congruences, Fermat | 3. Gauss, congruences, Fermat
+@notion bases | Les bases | 4. Bases de numération
+@notion premiers | Nombres premiers | 5. Nombres premiers
+
+? 1 euclide | Quel est le reste de la division de 47 par 6 ?
+N 5
+= \(47 = 6 \times 7 + 5\), et \(0 \leq 5 < 6\).
+
+? 1 euclide | Combien vaut pgcd(84 ; 60) ?
+N 12
+= Euclide : \(84 = 60 + 24\), \(60 = 2 \times 24 + 12\), \(24 = 2 \times 12\). Le dernier reste non nul est 12.
+
+? 1 retenir | Que signifie « a et b sont premiers entre eux » ?
++ Leur pgcd vaut 1
+- a et b sont tous deux premiers | 8 et 9 sont premiers entre eux, sans être premiers.
+- a divise b | Le pgcd serait alors a.
+- Leur produit vaut 1 | Il s’agit de leurs diviseurs communs.
+= Leur seul diviseur positif commun est 1.
+
+? 1 bases | Que vaut le nombre écrit 101 en base 2 ?
+N 5
+= \(1 \times 2^2 + 0 \times 2 + 1 = 5\).
+
+? 1 premiers | Quelle est la décomposition de 60 en facteurs premiers ?
++ \(2^2 \times 3 \times 5\)
+- \(4 \times 15\) | 4 et 15 ne sont pas premiers.
+- \(2 \times 3 \times 5\) | Ce produit vaut 30.
+- \(6 \times 10\) | 6 et 10 ne sont pas premiers.
+= \(4 \times 3 \times 5 = 60\).
+
+? 2 outils | L’équation \(6x + 9y = 4\) a-t-elle des solutions entières ?
++ Non, car pgcd(6 ; 9) = 3 ne divise pas 4
+- Oui, une seule | Quand il y a une solution, il y en a une infinité.
+- Oui, une infinité | Il faudrait que le pgcd divise 4.
+- Non, car 6 et 9 ne sont pas premiers | Ce n’est pas cela qui compte.
+= \(6x + 9y\) est toujours un multiple de 3.
+
+? 2 congruences | Quel est le reste de \(2^{10}\) dans la division par 11 ?
+N 1
+= Fermat : 11 est premier et ne divise pas 2, donc \(2^{10} \equiv 1\) modulo 11.
+
+? 2 euclide | Quel est le reste de la division euclidienne de \(-7\) par 5 ?
++ 3
+- \(-2\) | Un reste n’est jamais négatif.
+- 2 | \(-7 - 2 = -9\) n’est pas un multiple de 5.
+- 7 | Le reste doit être plus petit que 5.
+= \(-7 = 5 \times (-2) + 3\).
+
+? 2 congruences | Quel est l’inverse de 5 modulo 7, entre 1 et 6 ?
+N 3
+= \(5 \times 3 = 15 = 2 \times 7 + 1\), donc \(5 \times 3 \equiv 1\) modulo 7.
+
+? 2 bases | Comment s’écrit 23 en base 5 ?
++ 43
+- 34 | On lit les restes de bas en haut, pas dans l’ordre où ils viennent.
+- 53 | Le chiffre 5 n’existe pas en base 5.
+- 403 | Ce nombre vaut 103.
+= \(23 = 4 \times 5 + 3\) : les chiffres sont 4 puis 3.
+
+? 3 congruences | \(a\) divise \(bc\). Quelle condition permet de dire que \(a\) divise \(c\) ?
++ \(a\) et \(b\) sont premiers entre eux
+- \(b\) et \(c\) sont premiers entre eux | Avec \(a = 6\), \(b = 2\), \(c = 3\), \(a\) divise \(bc\) mais pas \(c\).
+- \(a < c\) | La taille ne suffit pas.
+- Aucune, c’est toujours vrai | 4 divise \(2 \times 6\), mais 4 ne divise pas 6.
+= C’est le théorème de Gauss.
+
+? 3 outils | \((2 ; -1)\) est solution de \(3x + 5y = 1\). Quelles sont toutes les solutions ?
++ \((2 + 5k \, ; -1 - 3k)\), \(k\) entier
+- \((2 + 3k \, ; -1 + 5k)\), \(k\) entier | Vérifiez : \(3(2+3k) + 5(-1+5k) = 1 + 34k\).
+- \((2 + 5k \, ; -1 + 3k)\), \(k\) entier | Les deux variations doivent se compenser : il faut des signes contraires.
+- Seulement \((2 ; -1)\) | Il y en a une infinité.
+= \(3 \times 5k - 5 \times 3k = 0\) : la somme reste égale à 1.
+
+@chapitre transformations | Transformations du plan et complexes | fiches/s1/transformations.html |  | TR
+@notion ecritures | Les écritures complexes | Écritures complexes
+@notion base | Les écritures de base | 1. Les écritures de base
+@notion similitudes | Similitudes directes | 2. Similitudes directes
+@notion invariants | Points invariants | 3. Points invariants
+@notion ensembles | Ensembles de points | 4. Ensembles de points
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 ecritures | Quelle transformation a pour écriture \(z' = z + 3i\) ?
++ Une translation
+- Une rotation | Il faudrait multiplier \(z\) par un nombre de module 1, différent de 1.
+- Une homothétie | Il faudrait multiplier \(z\) par un réel.
+- Une réflexion | Il faudrait le conjugué de \(z\).
+= On ajoute un nombre : le vecteur a pour affixe \(3i\).
+
+? 1 ecritures | Quelle transformation a pour écriture \(z' = iz\) ?
++ La rotation de centre O et d’angle \(\dfrac{\pi}{2}\)
+- La translation de vecteur d’affixe \(i\) | Ce serait \(z' = z + i\).
+- L’homothétie de centre O et de rapport 2 | Ce serait \(z' = 2z\).
+- La symétrie d’axe réel | Ce serait \(z' = \bar{z}\).
+= \(i = e^{i\pi/2}\) : module 1 et argument \(\frac{\pi}{2}\).
+
+? 1 base | Quelle transformation a pour écriture \(z' = \bar{z}\) ?
++ La réflexion par rapport à l’axe réel
+- La symétrie de centre O | Ce serait \(z' = -z\).
+- La réflexion par rapport à l’axe imaginaire | Ce serait \(z' = -\bar{z}\).
+- L’identité | Ce serait \(z' = z\).
+= Le conjugué change seulement le signe de la partie imaginaire.
+
+? 1 similitudes | Quel est le rapport de la similitude \(z' = (3 + 4i)z + 1\) ?
+N 5
+= Le rapport est \(|a| = \sqrt{3^2 + 4^2} = 5\).
+
+? 1 ensembles | Quel est l’ensemble des points \(M(z)\) tels que \(|z - 2| = 3\) ?
++ Le cercle de centre d’affixe 2 et de rayon 3
+- La droite d’équation \(x = 2\) | Une distance constante à un point donne un cercle.
+- Le cercle de centre d’affixe 3 et de rayon 2 | Vous avez échangé le centre et le rayon.
+- Une médiatrice | Il faudrait deux distances égales.
+= \(|z - 2|\) est la distance de \(M\) au point d’affixe 2.
+
+? 2 invariants | Quel est le point invariant de \(z' = 2z - 4\) ?
++ Le point d’affixe 4
+- Le point d’affixe \(-4\) | Résolvez \(z = 2z - 4\).
+- Le point d’affixe 2 | \(2 \times 2 - 4 = 0\), pas 2.
+- Il n’y en a pas | Seule une translation non nulle n’en a pas ici.
+= \(z = 2z - 4\) donne \(z = 4\).
+
+? 2 ensembles | Quel est l’ensemble des points tels que \(|z - 1| = |z + 1|\) ?
++ L’axe des imaginaires
+- L’axe des réels | Un point de cet axe n’est pas, en général, à égale distance de 1 et de \(-1\).
+- Le cercle de centre O et de rayon 1 | Deux distances égales donnent une droite.
+- Le point O seulement | D’autres points conviennent, comme \(i\).
+= C’est la médiatrice du segment joignant les points d’affixes 1 et \(-1\).
+
+? 2 similitudes | \(z' = 2i\,z + 1\) est une similitude directe. Quel est son angle ?
++ \(\dfrac{\pi}{2}\)
+- 2 | C’est son rapport.
+- \(\pi\) | Ce serait l’argument d’un réel négatif.
+- 0 | Ce serait l’argument d’un réel positif.
+= L’angle est un argument de \(a = 2i\).
+
+? 2 ecritures | Quelle est l’écriture de l’homothétie de centre O et de rapport \(-3\) ?
++ \(z' = -3z\)
+- \(z' = z - 3\) | C’est une translation.
+- \(z' = -3\bar{z}\) | Il n’y a pas de conjugué dans une homothétie.
+- \(z' = 3iz\) | On multiplie par un réel.
+= Centre O : \(z' - 0 = k(z - 0)\).
+
+? 2 pieges | Pourquoi ne peut-on pas utiliser \(\omega = \dfrac{b}{1 - a}\) quand \(a = 1\) ?
++ On diviserait par 0 : la transformation est une translation
+- Parce que \(b\) est nul | \(b\) peut avoir n’importe quelle valeur.
+- Parce que c’est une rotation d’angle 1 | \(z' = z + b\) n’est pas une rotation.
+- On peut, la formule marche toujours | \(1 - a\) vaut 0.
+= Une translation de vecteur non nul n’a aucun point invariant.
+
+? 3 similitudes | Une similitude de rapport 3 transforme un triangle d’aire 2. Quelle est l’aire de l’image ?
+N 18
+= Les longueurs sont multipliées par 3, donc les aires par \(3^2 = 9\).
+
+? 3 similitudes | \(z' = (1 + i)z\). Quels sont le rapport et l’angle ?
++ \(\sqrt{2}\) et \(\dfrac{\pi}{4}\)
+- 2 et \(\dfrac{\pi}{4}\) | \(|1 + i| = \sqrt{1 + 1}\).
+- \(\sqrt{2}\) et \(\dfrac{\pi}{2}\) | L’argument de \(1 + i\) est \(\frac{\pi}{4}\).
+- 1 et \(\dfrac{\pi}{4}\) | Le module de \(1 + i\) n’est pas 1.
+= \(1 + i = \sqrt{2}\,e^{i\pi/4}\).
+
+@chapitre espace | Géométrie dans l’espace | fiches/s1/geometrie-espace.html | exercices/maths-s1-espace.html | GE
+@notion formules | Les formules | Formules clés
+@notion vecteurs | Les vecteurs | 1. Vecteurs de l'espace
+@notion plans | Plans et droites | 2. Plans et droites
+@notion intersections | Intersections et distances | 3. Intersections et distances
+@notion mixte | Produit mixte | 5. Produit mixte et coplanarité
+@notion transformations | Transformations | 6. Transformations élémentaires de l’espace
+@notion sphere | La sphère | 7. La sphère
+
+? 1 vecteurs | \(\vec{u}(1 ; 2 ; 3)\) et \(\vec{v}(2 ; -1 ; 0)\). Que vaut \(\vec{u} \cdot \vec{v}\) ?
+N 0
+= \(1 \times 2 + 2 \times (-1) + 3 \times 0 = 0\) : les vecteurs sont orthogonaux.
+
+? 1 plans | Quel vecteur est normal au plan \(2x - y + 3z - 5 = 0\) ?
++ \((2 ; -1 ; 3)\)
+- \((2 ; 1 ; 3)\) | Le coefficient de \(y\) est \(-1\).
+- \((2 ; -1 ; -5)\) | \(-5\) est la constante, pas un coefficient.
+- \((-5 ; 3 ; -1)\) | On lit les coefficients de \(x\), \(y\), \(z\) dans l’ordre.
+= Un vecteur normal a pour coordonnées \((a ; b ; c)\).
+
+? 1 vecteurs | Quelle est la norme de \(\vec{u}(1 ; 2 ; 2)\) ?
+N 3
+= \(\sqrt{1 + 4 + 4} = \sqrt{9} = 3\).
+
+? 1 sphere | Quel est le rayon de la sphère \((x-1)^2 + y^2 + (z+2)^2 = 16\) ?
+N 4
+= Le second membre est \(R^2 = 16\).
+
+? 1 vecteurs | Que dit-on du vecteur \(\vec{u} \wedge \vec{v}\) ?
++ Il est orthogonal à \(\vec{u}\) et à \(\vec{v}\)
+- C’est un nombre | C’est le produit scalaire qui est un nombre.
+- Il est toujours nul | Il n’est nul que si les vecteurs sont colinéaires.
+- Il est égal à \(\vec{u} + \vec{v}\) | Ce n’est pas une somme.
+= Il sert à trouver un vecteur normal à un plan.
+
+? 2 intersections | Quelle est la distance de l’origine O au plan \(x + 2y + 2z - 6 = 0\) ?
+N 2
+= \(\dfrac{|-6|}{\sqrt{1 + 4 + 4}} = \dfrac{6}{3} = 2\).
+
+? 2 intersections | La droite \(x = 1 + t,\; y = 2t,\; z = 3 - t\) coupe le plan \(x + y + z = 6\). En quel point ?
++ \((2 ; 2 ; 2)\)
+- \((1 ; 0 ; 3)\) | C’est le point pour \(t = 0\) : la somme vaut 4.
+- \((3 ; 4 ; 1)\) | C’est le point pour \(t = 2\) : la somme vaut 8.
+- \((6 ; 0 ; 0)\) | Ce point est sur le plan, pas sur la droite.
+= \(1 + t + 2t + 3 - t = 4 + 2t = 6\) donne \(t = 1\).
+
+? 2 mixte | Le produit mixte de trois vecteurs est nul. Que peut-on dire ?
++ Ils sont coplanaires
+- Ils sont égaux | Trois vecteurs différents peuvent être coplanaires.
+- Ils sont orthogonaux deux à deux | Leur produit mixte ne serait pas nul, sauf vecteur nul.
+- L’un des trois est forcément nul | Ce n’est pas nécessaire.
+= Le « volume » construit sur eux est nul : tout est dans un même plan.
+
+? 2 formules | \(\overrightarrow{AB} \wedge \overrightarrow{AC}\) a pour norme 10. Quelle est l’aire du triangle ABC ?
+N 5
+= La norme donne l’aire du parallélogramme : le triangle en est la moitié.
+
+? 2 transformations | Quelle est l’image de \(M(1 ; 2 ; 3)\) par l’homothétie de centre O et de rapport \(-2\) ?
++ \((-2 ; -4 ; -6)\)
+- \((-1 ; 0 ; 1)\) | On multiplie, on n’enlève pas 2.
+- \((2 ; 4 ; 6)\) | Le rapport est négatif.
+- \((-1 ; -2 ; -3)\) | Ce serait la symétrie de centre O.
+= \(\overrightarrow{OM'} = -2\,\overrightarrow{OM}\).
+
+? 3 sphere | Une sphère de rayon 5 est coupée par un plan situé à la distance 3 du centre. Quel est le rayon du cercle obtenu ?
+N 4
+= \(r = \sqrt{R^2 - d^2} = \sqrt{25 - 9} = 4\).
+
+? 3 plans | Les plans \(x + y + z = 1\) et \(2x + 2y + 2z = 7\) sont :
++ strictement parallèles
+- confondus | La seconde équation donne \(x + y + z = 3{,}5\).
+- sécants suivant une droite | Leurs vecteurs normaux sont colinéaires.
+- perpendiculaires | Le produit scalaire des normaux vaut 6, pas 0.
+= Même direction, mais aucun point commun.
+
+@chapitre coniques | Les coniques | fiches/s1/courbes-planes.html | exercices/maths-tc-ch04.html | CN
+@notion trois | Les trois coniques | Les trois coniques
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion parabole | La parabole | 1. La parabole
+@notion ellipse | L’ellipse | 2. L'ellipse
+@notion hyperbole | L’hyperbole | 3. L'hyperbole
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 trois | Quelle courbe a pour équation \(\dfrac{x^2}{25} + \dfrac{y^2}{9} = 1\) ?
++ Une ellipse
+- Une hyperbole | Il faudrait un signe moins entre les deux termes.
+- Une parabole | Il n’y aurait qu’un seul carré.
+- Une droite | Il n’y aurait pas de carrés.
+= Somme de deux carrés divisés par des nombres positifs différents.
+
+? 1 trois | Quelle courbe a pour équation \(\dfrac{x^2}{9} - \dfrac{y^2}{16} = 1\) ?
++ Une hyperbole
+- Une ellipse | Il faudrait un signe plus.
+- Un cercle | Il faudrait un signe plus et des dénominateurs égaux.
+- Une parabole | Il n’y aurait qu’un seul carré.
+= Le signe moins fait l’hyperbole.
+
+? 1 vocab | L’excentricité d’une conique vaut 0,5. Quelle est sa nature ?
++ Une ellipse
+- Une parabole | Son excentricité vaut 1.
+- Une hyperbole | Son excentricité est plus grande que 1.
+- On ne peut pas savoir | L’excentricité suffit.
+= \(e < 1\) : ellipse ; \(e = 1\) : parabole ; \(e > 1\) : hyperbole.
+
+? 1 parabole | Comment définit-on une parabole ?
++ Les points à égale distance d’un foyer et d’une droite
+- Les points à égale distance de deux foyers | C’est une médiatrice.
+- Les points à distance fixe d’un point | C’est un cercle.
+- Les points dont la somme des distances à deux foyers est fixe | C’est une ellipse.
+= La droite s’appelle la directrice.
+
+? 1 ellipse | Pour l’ellipse \(\dfrac{x^2}{25} + \dfrac{y^2}{9} = 1\), que vaut \(MF + MF'\) ?
+N 10
+= \(a = 5\) et \(MF + MF' = 2a = 10\).
+
+? 2 ellipse | Pour l’ellipse \(\dfrac{x^2}{25} + \dfrac{y^2}{9} = 1\), que vaut \(c\) ?
+N 4
+= \(c^2 = a^2 - b^2 = 25 - 9 = 16\).
+
+? 2 hyperbole | Pour l’hyperbole \(\dfrac{x^2}{9} - \dfrac{y^2}{16} = 1\), que vaut \(c\) ?
+N 5
+= \(c^2 = a^2 + b^2 = 9 + 16 = 25\).
+
+? 2 hyperbole | Quelles sont les asymptotes de \(\dfrac{x^2}{9} - \dfrac{y^2}{16} = 1\) ?
++ \(y = \pm \dfrac{4}{3}x\)
+- \(y = \pm \dfrac{3}{4}x\) | La pente est \(\frac{b}{a}\), avec \(a = 3\) et \(b = 4\).
+- \(y = \pm \dfrac{16}{9}x\) | Prenez les racines carrées des dénominateurs.
+- \(x = \pm 3\) | Ce sont les abscisses des sommets.
+= \(y = \pm \frac{b}{a}x\).
+
+? 2 parabole | Quel est le foyer de la parabole \(y = x^2\) ?
++ \(\left(0 ; \dfrac{1}{4}\right)\)
+- \((0 ; 0)\) | C’est le sommet.
+- \((0 ; 4)\) | C’est \(\frac{1}{4a}\), pas \(4a\).
+- \(\left(\dfrac{1}{4} ; 0\right)\) | Le foyer est sur l’axe de symétrie (Oy).
+= \(F\left(0 ; \frac{1}{4a}\right)\) avec \(a = 1\).
+
+? 2 pieges | Que faut-il faire d’abord avec \(4x^2 + 9y^2 = 36\) ?
++ Diviser par 36 pour obtenir 1 à droite
+- Dire que \(a = 4\) et \(b = 9\) | L’équation n’est pas encore sous la bonne forme.
+- Prendre la racine de chaque terme | La racine d’une somme n’est pas la somme des racines.
+- Conclure que c’est un cercle | Les coefficients sont différents.
+= On trouve \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) : \(a = 3\), \(b = 2\).
+
+? 3 ellipse | Où sont les foyers de l’ellipse \(\dfrac{x^2}{9} + \dfrac{y^2}{25} = 1\) ?
++ Sur l’axe des ordonnées
+- Sur l’axe des abscisses | Le grand axe est vertical, car \(25 > 9\).
+- À l’origine | Ce serait un cercle.
+- Il n’y en a pas | Une ellipse a deux foyers.
+= Les foyers sont toujours sur le grand axe : ici \((0 ; \pm 4)\).
+
+? 3 ellipse | Quelle est l’excentricité d’un cercle ?
+N 0
+= \(a = b\), donc \(c = 0\) et \(e = \frac{c}{a} = 0\).
+
+@chapitre parametrees | Les courbes paramétrées | fiches/s1/courbes-planes.html | exercices/maths-tc-ch04.html | CP
+@notion param | Courbes paramétrées | 4. Courbes paramétrées
+@notion etude | L’étude complète | 5. Étude complète d’une courbe paramétrée
+@notion vocab | Le vocabulaire | Vocabulaire clé
+
+? 1 param | \(x = t + 1\) et \(y = t^2\). Quel est le point pour \(t = 2\) ?
++ \((3 ; 4)\)
+- \((2 ; 4)\) | \(x = t + 1 = 3\).
+- \((4 ; 3)\) | Vous avez échangé \(x\) et \(y\).
+- \((3 ; 2)\) | \(y = t^2 = 4\).
+= On remplace \(t\) par 2 dans les deux expressions.
+
+? 1 param | \(x = \cos t\) et \(y = \sin t\), avec \(t \in [0 ; 2\pi]\). Quelle est la courbe ?
++ Le cercle de centre O et de rayon 1
+- Une parabole | On utilise \(\cos^2 t + \sin^2 t = 1\).
+- Une droite | \(x\) et \(y\) ne sont pas liés par une équation du premier degré.
+- Une hyperbole | On a \(x^2 + y^2 = 1\), avec un plus.
+= \(x^2 + y^2 = \cos^2 t + \sin^2 t = 1\).
+
+? 1 param | \(x = t\) et \(y = t^2\), avec \(t\) réel. Quelle est la courbe ?
++ La parabole \(y = x^2\)
+- La droite \(y = x\) | \(y\) est le carré de \(t\).
+- Un cercle | On n’a pas \(x^2 + y^2\) constant.
+- L’hyperbole \(xy = 1\) | Le produit vaut \(t^3\).
+= On remplace \(t\) par \(x\).
+
+? 1 etude | Quel vecteur dirige la tangente au point de paramètre \(t\), s’il n’est pas nul ?
++ \((x'(t) ; y'(t))\)
+- \((x(t) ; y(t))\) | C’est la position du point.
+- \((y(t) ; x(t))\) | Ce ne sont pas les dérivées.
+- \((t ; 1)\) | Il ne dépend pas de la courbe.
+= Pour un mobile, c’est le vecteur vitesse.
+
+? 1 param | \(x = 1 + 2t\) et \(y = 3 - t\), avec \(t\) réel. Quelle est la courbe ?
++ Une droite
+- Un cercle | Il n’y a ni carré ni cosinus.
+- Une parabole | \(x\) et \(y\) sont du premier degré en \(t\).
+- Un point | Le point bouge avec \(t\).
+= Un vecteur directeur est \((2 ; -1)\).
+
+? 2 etude | \(x(-t) = x(t)\) et \(y(-t) = -y(t)\). Quelle symétrie la courbe a-t-elle ?
++ Par rapport à l’axe des abscisses
+- Par rapport à l’axe des ordonnées | Il faudrait changer le signe de \(x\).
+- Par rapport à l’origine | Il faudrait changer les deux signes.
+- Aucune | Deux points de même abscisse ont des ordonnées opposées.
+= Les points \((x ; y)\) et \((x ; -y)\) sont tous deux sur la courbe.
+
+? 2 etude | En un point, \(x'(t) = 2\) et \(y'(t) = 0\). Comment est la tangente ?
++ Horizontale
+- Verticale | Il faudrait \(x' = 0\) et \(y' \neq 0\).
+- Inclinée à 45° | Il faudrait \(x' = y'\).
+- Elle n’existe pas | Le vecteur \((2 ; 0)\) n’est pas nul.
+= Le vecteur \((2 ; 0)\) est horizontal.
+
+? 2 param | \(x = 2\cos t\) et \(y = 3\sin t\). Quelle est l’équation de la courbe ?
++ \(\dfrac{x^2}{4} + \dfrac{y^2}{9} = 1\)
+- \(x^2 + y^2 = 1\) | Il faut diviser \(x\) par 2 et \(y\) par 3.
+- \(\dfrac{x^2}{2} + \dfrac{y^2}{3} = 1\) | Il faut les carrés de 2 et de 3.
+- \(\dfrac{x^2}{4} - \dfrac{y^2}{9} = 1\) | \(\cos^2 t + \sin^2 t = 1\), avec un plus.
+= \(\frac{x}{2} = \cos t\) et \(\frac{y}{3} = \sin t\).
+
+? 2 param | \(x = t + 1\) et \(y = t^2\), avec \(t\) réel. Quelle est l’équation cartésienne ?
++ \(y = (x - 1)^2\)
+- \(y = x^2 + 1\) | On a \(t = x - 1\), puis on élève au carré.
+- \(y = (x + 1)^2\) | \(t = x - 1\), pas \(x + 1\).
+- \(y = x^2\) | Il faut tenir compte du \(+1\).
+= On tire \(t\) de la première équation et on remplace dans la seconde.
+
+? 2 etude | \(x(t)\) et \(y(t)\) ont toutes deux pour période \(2\pi\). Sur quel intervalle suffit-il d’étudier ?
++ Un intervalle de longueur \(2\pi\)
+- Tout \(\mathbb{R}\) | La courbe se répète.
+- \([0 ; 1]\) | On n’aurait qu’un morceau.
+- Un intervalle de longueur \(4\pi\) | On ferait deux fois le même travail.
+= Après une période, le point repasse au même endroit.
+
+? 3 etude | \(x(t) = t^2\) et \(y(t) = t^3 - 3t\). Pour quelle valeur positive de \(t\) la tangente est-elle horizontale ?
+N 1
+= \(y'(t) = 3t^2 - 3 = 0\) donne \(t = 1\), et \(x'(1) = 2 \neq 0\).
+
+? 3 vocab | \(x = \cos t\) et \(y = \sin t\), mais avec \(t \in [0 ; \pi]\). Qu’obtient-on ?
++ Un demi-cercle
+- Le cercle entier | Il faut \(t\) jusqu’à \(2\pi\).
+- Un segment | Les points sont à la distance 1 de O.
+- Un quart de cercle | Il faudrait \(t \in [0 ; \frac{\pi}{2}]\).
+= \(\sin t \geq 0\) sur \([0 ; \pi]\) : c’est la moitié du haut.
+
+@chapitre geometrie-plane | Géométrie plane et barycentres | fiches/s1/geometrie-plane.html |  | 
+@notion formules | Les formules | Formules à connaître
+@notion vecteurs | Vecteurs et repérage | 1. Vecteurs et repérage
+@notion scalaire | Produit scalaire | 2. Produit scalaire et Al-Kashi
+@notion droites | Les droites | 3. Droites
+@notion cercles | Les cercles | 4. Cercles
+@notion bary | Les barycentres | 5. Barycentres
+
+? 1 vecteurs | \(A(1 ; 2)\) et \(B(4 ; 6)\). Quelle est la distance AB ?
+N 5
+= \(\sqrt{3^2 + 4^2} = \sqrt{25} = 5\).
+
+? 1 scalaire | \(\vec{u} \cdot \vec{v} = 0\), avec deux vecteurs non nuls. Ils sont :
++ orthogonaux
+- colinéaires | C’est le déterminant qui serait nul.
+- égaux | Le produit scalaire serait \(\|\vec{u}\|^2\), non nul.
+- opposés | Le produit scalaire serait négatif.
+= Le cosinus de l’angle est nul : l’angle est droit.
+
+? 1 droites | Quel vecteur est normal à la droite \(3x - 2y + 1 = 0\) ?
++ \((3 ; -2)\)
+- \((2 ; 3)\) | C’est un vecteur directeur.
+- \((3 ; 1)\) | 1 est la constante.
+- \((-2 ; 1)\) | On lit les coefficients de \(x\) et de \(y\).
+= Pour \(ax + by + c = 0\), un vecteur normal est \((a ; b)\).
+
+? 1 cercles | Quel est le centre du cercle \((x - 2)^2 + (y + 3)^2 = 16\) ?
++ \((2 ; -3)\)
+- \((-2 ; 3)\) | Les signes de l’équation sont contraires à ceux du centre.
+- \((2 ; 3)\) | \(y + 3 = y - (-3)\).
+- \((4 ; 4)\) | 4 est le rayon.
+= Forme : \((x - a)^2 + (y - b)^2 = R^2\).
+
+? 1 bary | G est l’isobarycentre des sommets d’un triangle ABC. Comment l’appelle-t-on aussi ?
++ Le centre de gravité
+- L’orthocentre | C’est le point commun des hauteurs.
+- Le centre du cercle circonscrit | C’est le point commun des médiatrices.
+- Le centre du cercle inscrit | C’est le point commun des bissectrices.
+= C’est le point commun des médianes.
+
+? 2 scalaire | Dans un triangle, \(b = 3\), \(c = 4\) et \(\widehat{A} = 60°\). Que vaut \(a^2\) ?
+N 13
+= Al-Kashi : \(a^2 = 9 + 16 - 2 \times 3 \times 4 \times \frac{1}{2} = 13\).
+
+? 2 formules | Quelle est la distance de O à la droite \(3x + 4y - 10 = 0\) ?
+N 2
+= \(\dfrac{|-10|}{\sqrt{9 + 16}} = \dfrac{10}{5} = 2\).
+
+? 2 cercles | Quel est le rayon du cercle \(x^2 + y^2 - 4x + 6y - 3 = 0\) ?
+N 4
+= \((x - 2)^2 + (y + 3)^2 = 3 + 4 + 9 = 16\).
+
+? 2 cercles | Quel est l’ensemble des points M tels que \(\overrightarrow{MA} \cdot \overrightarrow{MB} = 0\) ?
++ Le cercle de diamètre [AB]
+- La médiatrice de [AB] | Ce serait \(MA = MB\).
+- La droite (AB) | Les vecteurs y sont colinéaires, pas orthogonaux.
+- Le cercle de centre A passant par B | Ce serait \(MA = AB\).
+= L’angle en M est droit, ou bien M est en A ou en B.
+
+? 2 bary | G est le barycentre de (A ; 1) et (B ; 3). Où est G ?
++ Aux trois quarts de [AB] en partant de A
+- Au milieu de [AB] | Il faudrait des coefficients égaux.
+- Au quart de [AB] en partant de A | G est plus près du point qui a le plus grand coefficient.
+- En dehors de [AB] | Les deux coefficients sont positifs.
+= \(\overrightarrow{AG} = \frac{3}{4}\overrightarrow{AB}\).
+
+? 3 bary | Pourquoi (A ; 2) et (B ; \(-2\)) n’ont-ils pas de barycentre ?
++ La somme des coefficients est nulle
+- Un coefficient est négatif | C’est permis, si la somme n’est pas nulle.
+- Les points sont trop proches | La distance ne compte pas.
+- Il faut toujours trois points | Deux suffisent.
+= Il faudrait diviser par \(2 + (-2) = 0\).
+
+? 3 droites | Quelle droite est perpendiculaire à \(2x - y + 1 = 0\) ?
++ \(x + 2y - 3 = 0\)
+- \(2x - y + 5 = 0\) | Elle est parallèle : même vecteur normal.
+- \(2x + y = 0\) | Produit des normaux : \(4 - 1 = 3\).
+- \(-2x + y - 4 = 0\) | Elle est parallèle : normaux opposés.
+= \((2 ; -1) \cdot (1 ; 2) = 2 - 2 = 0\).

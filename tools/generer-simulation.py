@@ -52,10 +52,14 @@ def lire(f):
             if len({c[0] for c in q['c']}) != len(q['c']): ko('réponses identiques : ' + q['t'])
         ch['q'].append(q)
     lignes = f.read_text(encoding='utf-8').splitlines()
-    for l in list(lignes):   # @reprendre X : mêmes chapitres que X.txt, pour d'autres séries
+    for l in list(lignes):   # @reprendre X : mêmes chapitres que X.txt, pour d'autres séries ; @reprendre X : a b c = seulement ces chapitres
         if l.startswith('@reprendre '):
-            t = (f.parent / (l[11:].strip() + '.txt')).read_text(encoding='utf-8').splitlines()
-            lignes.remove(l); lignes += t[next(i for i, x in enumerate(t) if x.startswith('@chapitre')):]
+            nom, _, choix = l[11:].partition(':')
+            t = re.split(r'^(?=@chapitre )', (f.parent / (nom.strip() + '.txt')).read_text(encoding='utf-8'), flags=re.M)[1:]
+            t = {x.split('|')[0][9:].strip(): x for x in t}
+            for c in choix.split() or t:
+                if c not in t: raise SystemExit(f'{f.name} : chapitre à reprendre inconnu : {c}')
+            lignes.remove(l); lignes += [y for c in choix.split() or t for y in t[c].splitlines()]
     for n, l in enumerate(lignes, 1):
         l = l.strip()
         if not l or l.startswith('#'): continue
