@@ -1,0 +1,578 @@
+# Quiz de la page simulation/ – Première L2, économie. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-l2-economie
+@classe Première
+@series L2
+@matiere Économie
+
+@chapitre consommation-epargne | Consommation et épargne | fiches/premiere-l2-economie/economie-consommation-epargne.html | fiches/premiere-l2-economie/economie-consommation-epargne.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères et formules
+@notion un | Mesurer la consommation | 1. Mesurer la consommation
+@notion deux | Les décisions du consommateur | 2. Comprendre les décisions du consommateur
+
+? 1 vocab | Qu’est-ce que l’épargne ?
++ La partie du revenu qui n’est pas consommée
+- L’argent dépensé au marché | C’est la consommation.
+- Une dette | C’est de l’argent à rembourser.
+- Un impôt | Il est versé à l’État.
+= Revenu disponible = consommation + épargne.
+
+? 1 rep | Un ménage gagne 200 000 F et dépense 170 000 F. Combien épargne-t-il, en F ?
+N 30000 ou 30 000
+= \(200\,000-170\,000\).
+
+? 1 un | Le pouvoir d’achat est :
++ ce que le revenu permet réellement d’acheter
+- le montant écrit sur la fiche de paie | C’est le revenu nominal.
+- le droit de vendre | Ce n’est pas le sens.
+- la force physique | Ce n’est pas le sens.
+= Il dépend du revenu et des prix.
+
+? 1 un | Les prix montent et le salaire ne change pas. Le pouvoir d’achat :
++ baisse
+- augmente | On achète moins avec la même somme.
+- ne change pas | Il dépend aussi des prix.
+- double | On achète moins avec la même somme.
+= C’est l’effet de l’inflation.
+
+? 1 un | Laquelle est une consommation d’un ménage ?
++ Acheter du riz pour le repas
+- Acheter un tracteur pour une ferme | C’est un investissement.
+- Déposer de l’argent à la banque | C’est de l’épargne.
+- Payer un salaire | C’est une charge d’entreprise.
+= Elle satisfait directement un besoin.
+
+? 2 rep | Revenu 100 000 F, consommation 80 000 F. Quelle est la propension moyenne à consommer ?
+N 0,8
+= \(\frac{C}{R}=\frac{80\,000}{100\,000}\).
+
+? 2 rep | La propension moyenne à consommer vaut 0,75. Combien vaut la propension moyenne à épargner ?
+N 0,25
+= Leur somme vaut 1.
+
+? 2 rep | Un ménage dépense 200 000 F, dont 90 000 F de nourriture. Quel est le coefficient budgétaire de l’alimentation, en % ?
+N 45
+= \(\frac{90}{200}\times100\).
+
+? 2 deux | En général, quand le revenu augmente, la part de l’alimentation dans le budget :
++ diminue
+- augmente | C’est la dépense qui augmente, pas la part.
+- devient nulle | On mange toujours.
+- reste exactement la même | L’observation montre une baisse.
+= C’est la loi d’Engel.
+
+? 2 vocab | Acheter un téléphone parce que tous les amis l’ont, c’est :
++ l’effet de démonstration (d’imitation)
+- l’effet cliquet | Il parle d’habitudes que l’on garde.
+- l’épargne forcée | On dépense au contraire.
+- la loi du marché | Ce n’est pas le mot.
+= La société influence nos achats.
+
+? 3 rep | Le revenu augmente de 20 000 F et la consommation de 15 000 F. Quelle est la propension marginale à consommer ?
+N 0,75
+= \(\frac{\Delta C}{\Delta R}=\frac{15}{20}\).
+
+? 3 vocab | Une famille perd une partie de ses revenus, mais garde ses habitudes de dépense. C’est :
++ l’effet cliquet
+- l’effet de démonstration | Il parle d’imitation.
+- l’inflation | C’est la hausse des prix.
+- l’investissement | Il concerne le capital.
+= On baisse difficilement son niveau de vie.
+
+@chapitre investissement | L’investissement | fiches/premiere-l2-economie/economie-investissement.html | fiches/premiere-l2-economie/economie-investissement.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères et formules
+@notion un | Types et mesure | 1. Typologie et mesure
+@notion deux | Le financement | 2. Le financement des investissements
+@notion trois | Les effets | 3. Production, emploi, revenus et développement
+
+? 1 un | Lequel est un investissement ?
++ L’achat d’une machine par une usine
+- L’achat de pain par une famille | C’est une consommation.
+- Le paiement du loyer | C’est une dépense courante.
+- Un don | Ce n’est pas un achat de capital.
+= Il sert à produire pendant plusieurs années.
+
+? 1 un | Remplacer une machine usée est un investissement :
++ de remplacement
+- de capacité | Il sert à produire plus.
+- financier | Ce n’est pas un achat de titres.
+- de luxe | Ce n’est pas une catégorie du cours.
+= Il garde la même capacité.
+
+? 1 un | Acheter une deuxième machine identique pour produire plus est un investissement :
++ de capacité
+- de remplacement | La première fonctionne encore.
+- de productivité seulement | On produit plus, avec la même technique.
+- nul | Le capital augmente.
+= On répond à une demande plus forte.
+
+? 1 deux | Une entreprise paie sa machine avec ses propres bénéfices. C’est :
++ l’autofinancement
+- un crédit | Il faudrait emprunter.
+- une subvention | Elle vient de l’État.
+- un impôt | Elle ne verse rien à l’État.
+= Elle ne paie pas d’intérêts.
+
+? 1 vocab | L’amortissement traduit :
++ la perte de valeur du matériel avec le temps
+- la hausse des salaires | Ce n’est pas le sens.
+- le choc d’une voiture | Le mot a ici un sens économique.
+- la vente du matériel | Ce n’est pas le sens.
+= Usure et progrès technique.
+
+? 2 rep | Investissement brut : 80 millions. Usure du capital : 30 millions. Quel est l’investissement net, en millions ?
+N 50
+= Net = brut − consommation de capital fixe.
+
+? 2 rep | FBCF : 300, PIB : 1 200. Quel est le taux d’investissement, en % ?
+N 25
+= \(\frac{300}{1\,200}\times100\).
+
+? 2 deux | Quel est l’inconvénient de l’emprunt ?
++ Il faut rembourser avec des intérêts
+- Il est toujours gratuit | Les intérêts sont un coût.
+- Il est interdit aux entreprises | Il est très courant.
+- Il supprime les bénéfices à coup sûr | Un bon projet rapporte plus qu’il ne coûte.
+= Mais il permet d’investir plus tôt.
+
+? 2 trois | Un pays construit une route. Quel effet peut-on attendre ?
++ Des emplois, puis un commerce plus facile
+- Une baisse immédiate de la population | Ce n’est pas un effet.
+- La fin des impôts | Ce n’est pas un effet.
+- Aucun | Les effets sont nombreux.
+= Effet pendant les travaux, puis effet durable.
+
+? 2 deux | Vendre des actions pour financer un projet, c’est :
++ faire entrer des associés dans l’entreprise
+- emprunter à la banque | Une action n’est pas une dette.
+- demander une aide | Ce n’est pas un don.
+- payer un impôt | Ce n’est pas le cas.
+= Les actionnaires apportent de l’argent contre une part.
+
+? 3 rep | La propension marginale à consommer est 0,8. Combien vaut le multiplicateur simple ?
+N 5
+= \(\frac{1}{1-0{,}8}=\frac{1}{0{,}2}\).
+
+? 3 trois | Un investissement crée-t-il toujours des emplois dans l’entreprise ?
++ Non, une machine peut aussi remplacer des travailleurs
+- Oui, toujours | Un robot peut supprimer des postes.
+- Non, jamais | Une extension peut en créer.
+- Oui, si la machine est rouge | La couleur ne compte pas.
+= Il faut regarder le type d’investissement et ses effets ailleurs.
+
+@chapitre prix-marches | Prix et marchés | fiches/premiere-l2-economie/economie-prix-marches.html | fiches/premiere-l2-economie/economie-prix-marches.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères et formules
+@notion un | Prix et équilibre | 1. Valeur, prix et formation de l’équilibre
+@notion deux | Les formes de marché | 2. Les formes de marché
+@notion trois | Coûts et profit | 3. Coûts, recettes et choix du producteur
+
+? 1 vocab | L’offre est :
++ la quantité que les vendeurs veulent vendre à un prix donné
+- la quantité que les acheteurs veulent | C’est la demande.
+- un cadeau | Le mot a ici un sens économique.
+- le prix | C’est une quantité.
+= Elle augmente en général quand le prix monte.
+
+? 1 un | En général, quand le prix d’un bien augmente, la quantité demandée :
++ diminue
+- augmente | Les acheteurs renoncent ou changent de produit.
+- ne change jamais | Elle réagit souvent.
+- double | Elle diminue.
+= C’est la loi de la demande.
+
+? 1 un | Au prix d’équilibre :
++ l’offre est égale à la demande
+- l’offre est nulle | Des biens s’échangent.
+- le prix est nul | Il est positif.
+- la demande est nulle | Des biens s’échangent.
+= Il n’y a ni surplus ni pénurie dans le modèle.
+
+? 1 deux | Un seul vendeur sur un marché, c’est :
++ un monopole
+- un oligopole | Il y a quelques vendeurs.
+- la concurrence parfaite | Il y a beaucoup de vendeurs.
+- un troc | C’est un échange sans monnaie.
+= Exemple : souvent la distribution d’eau dans un pays.
+
+? 1 rep | On vend 50 sacs à 2 000 F l’un. Quelle est la recette totale, en F ?
+N 100000 ou 100 000
+= Prix × quantité.
+
+? 2 rep | Recette : 500 000 F. Coût total : 420 000 F. Quel est le profit, en F ?
+N 80000 ou 80 000
+= Profit = recette − coût.
+
+? 2 trois | Lequel est un coût fixe pour un boulanger ?
++ Le loyer du local
+- La farine | Elle dépend du nombre de pains.
+- La levure | Elle dépend du nombre de pains.
+- Les sachets | Ils dépendent des ventes.
+= Il le paie même s’il ne produit rien.
+
+? 2 rep | Produire 100 pains coûte 12 000 F. Quel est le coût moyen d’un pain, en F ?
+N 120
+= \(\frac{12\,000}{100}\).
+
+? 2 un | La récolte de mangues est très abondante. Que devient leur prix, en général ?
++ Il baisse
+- Il monte | L’offre augmente.
+- Il disparaît | On les vend toujours.
+- Il est fixé par la pluie | C’est l’offre plus grande qui agit.
+= Plus d’offre, même demande : le prix recule.
+
+? 2 deux | Trois grandes entreprises se partagent un marché. C’est :
++ un oligopole
+- un monopole | Il n’y aurait qu’un vendeur.
+- la concurrence parfaite | Il y aurait beaucoup de petits vendeurs.
+- un marché vide | Il y a trois vendeurs.
+= Exemple : la téléphonie mobile dans beaucoup de pays.
+
+? 3 trois | Coût de 10 unités : 5 000 F. Coût de 11 unités : 5 300 F. Quel est le coût marginal de la 11e, en F ?
+N 300
+= C’est le coût de l’unité supplémentaire.
+
+? 3 trois | Une entreprise vend beaucoup mais perd de l’argent. Est-ce possible ?
++ Oui, si ses coûts dépassent ses recettes
+- Non, jamais | Recette et profit sont différents.
+- Oui, mais seulement si elle ferme | Elle peut perdre en travaillant.
+- Non, car vendre rapporte toujours | Il faut enlever les coûts.
+= Vendre à perte augmente la recette, pas le profit.
+
+@chapitre monnaie-credit | La monnaie et le crédit | fiches/premiere-l2-economie/economie-monnaie-credit.html | fiches/premiere-l2-economie/economie-monnaie-credit.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères et formules
+@notion un | Formes et fonctions | 1. Les formes et les fonctions de la monnaie
+@notion deux | Le crédit | 3. Crédit, institutions et marchés
+@notion trois | L’UMOA | 4. La zone franc et l’UMOA
+
+? 1 un | Quelles sont les trois fonctions de la monnaie ?
++ Payer, mesurer les prix, garder de la valeur
+- Manger, dormir, voyager | Ce ne sont pas ses fonctions.
+- Décorer, chauffer, éclairer | Ce ne sont pas ses fonctions.
+- Prêter, voler, donner | Ce ne sont pas ses fonctions.
+= Intermédiaire d’échange, unité de compte, réserve de valeur.
+
+? 1 vocab | Les billets et les pièces forment la monnaie :
++ fiduciaire
+- scripturale | Elle est sur les comptes.
+- électronique | C’est une forme sans billet.
+- étrangère | Ce n’est pas la question.
+= Le mot vient de « confiance ».
+
+? 1 trois | Quelle banque émet le franc CFA au Sénégal ?
++ La BCEAO
+- La Banque mondiale | Elle prête aux États.
+- La BRVM | C’est la bourse régionale.
+- Le ministère de l’Économie | Il ne crée pas les billets.
+= Son siège est à Dakar.
+
+? 1 trois | Combien de pays compte l’UMOA ?
+N 8
+= Bénin, Burkina, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo.
+
+? 1 vocab | Une créance est :
++ le droit de recevoir un remboursement
+- une somme à payer | C’est une dette.
+- un impôt | Ce n’est pas le sens.
+- une croyance | Le mot a ici un sens économique.
+= Ma dette est la créance de mon prêteur.
+
+? 2 rep | On emprunte 100 000 F à 6 % d’intérêt simple pendant un an. Combien d’intérêts paie-t-on, en F ?
+N 6000 ou 6 000
+= \(100\,000\times0{,}06\).
+
+? 2 rep | Intérêt simple : 200 000 F à 5 % pendant 3 ans. Quel est le total des intérêts, en F ?
+N 30000 ou 30 000
+= \(200\,000\times0{,}05\times3\).
+
+? 2 rep | M1 comprend :
++ les billets, les pièces et les dépôts utilisables tout de suite
+- les maisons | Ce ne sont pas des moyens de paiement.
+- les actions en bourse | Il faut d’abord les vendre.
+- l’or des bijoutiers | Il n’en fait pas partie.
+= C’est la monnaie la plus liquide.
+
+? 2 vocab | Un actif « liquide » est un actif :
++ que l’on transforme vite en argent, sans perte
+- que l’on peut boire | Le mot est une image.
+- mouillé | Le mot est une image.
+- interdit | Ce n’est pas le sens.
+= Un billet est plus liquide qu’un terrain.
+
+? 2 deux | Pourquoi une banque demande-t-elle une garantie ?
++ Pour se protéger si l’emprunteur ne rembourse pas
+- Pour faire joli | Elle a un rôle précis.
+- Pour refuser tout le monde | Elle permet au contraire de prêter.
+- Pour payer moins d’électricité | Ce n’est pas la raison.
+= Le risque influence aussi le taux d’intérêt.
+
+? 3 trois | Combien de francs CFA valent 10 euros ?
+N 6559,57 ou 6 559,57
+= 1 euro = 655,957 F CFA, une parité fixe.
+
+? 3 rep | M1 = 7 000 et M2 = 10 000. Peut-on dire que la monnaie totale vaut 17 000 ?
++ Non, M2 contient déjà M1
+- Oui, on additionne | On compterait M1 deux fois.
+- Oui, si l’année est bissextile | Cela n’a pas de rapport.
+- Non, la monnaie totale est 3 000 | C’est la différence entre les deux.
+= La masse monétaire est ici de 10 000.
+
+@chapitre methodologie-calculs-graphiques | Calculs et graphiques | fiches/premiere-l2-economie/economie-methodologie-calculs-graphiques.html | fiches/premiere-l2-economie/economie-methodologie-calculs-graphiques.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères et formules
+@notion un | Variation et indice | 1. Calculs de variation et d’indice
+@notion deux | Choisir un graphique | 2. Choisir une représentation
+
+? 1 rep | Un prix passe de 200 F à 250 F. Quel est le taux de variation, en % ?
+N 25
+= \(\frac{50}{200}\times100\).
+
+? 1 rep | Dans un taux de variation, on divise par :
++ la valeur initiale
+- la valeur finale | On compare au point de départ.
+- la moyenne | Ce n’est pas la formule.
+- 1 000 | Ce n’est pas la formule.
+= \(\frac{\text{finale}-\text{initiale}}{\text{initiale}}\times100\).
+
+? 1 deux | Quel graphique convient pour l’évolution d’un prix sur dix ans ?
++ Une courbe
+- Un diagramme circulaire | Il montre des parts.
+- Un dessin libre | Il ne permet pas de lire.
+- Une carte | Elle montre des lieux.
+= Le temps est sur l’axe horizontal.
+
+? 1 deux | Quel graphique convient pour montrer les parts d’un budget ?
++ Un diagramme circulaire
+- Une courbe | Elle montre une évolution.
+- Un histogramme de classes d’âge | Ce n’est pas la même donnée.
+- Une droite | Elle ne montre pas de parts.
+= Le disque entier vaut 100 %.
+
+? 1 rep | 30 filles dans une classe de 50 élèves. Quelle est la part des filles, en % ?
+N 60
+= \(\frac{30}{50}\times100\).
+
+? 2 un | Une hausse de 20 % correspond au coefficient multiplicateur :
+N 1,2
+= \(1+0{,}20\).
+
+? 2 un | Un prix de 1 000 F baisse de 15 %. Quel est le nouveau prix, en F ?
+N 850
+= \(1\,000\times0{,}85\).
+
+? 2 rep | En base 100, une valeur passe de 400 à 500. Quel est l’indice de la deuxième ?
+N 125
+= \(\frac{500}{400}\times100\).
+
+? 2 deux | Dans un diagramme circulaire, quel angle représente 25 %, en degrés ?
+N 90
+= \(\frac{25}{100}\times360\).
+
+? 2 vocab | Une valeur « en volume » est corrigée :
++ de la hausse des prix
+- du nombre d’élèves | Ce n’est pas le sens.
+- du poids | Ce n’est pas le sens.
+- de la distance | Ce n’est pas le sens.
+= On enlève l’effet de l’inflation.
+
+? 3 un | Une hausse de 10 % puis une baisse de 10 %. Au total :
++ on obtient une baisse de 1 %
+- on revient au départ | \(1{,}1\times0{,}9=0{,}99\).
+- on obtient une hausse de 1 % | \(1{,}1\times0{,}9=0{,}99\).
+- on obtient une baisse de 20 % | \(1{,}1\times0{,}9=0{,}99\).
+= Les deux pourcentages ne portent pas sur la même valeur.
+
+? 3 vocab | Dans un histogramme à classes inégales, l’effectif est représenté par :
++ l’aire du rectangle
+- la hauteur seule | Elle tromperait pour une classe large.
+- la couleur | Elle ne donne pas l’effectif.
+- la place du rectangle | Elle indique la classe.
+= Une classe deux fois plus large a une hauteur corrigée.
+
+@chapitre methodologie-documents | Étudier un document | fiches/premiere-l2-economie/economie-methodologie-documents.html | fiches/premiere-l2-economie/economie-methodologie-documents.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères et formules
+@notion un | Analyser un texte | 1. Analyser un texte économique
+@notion deux | Exploiter un tableau | 2. Exploiter un tableau
+
+? 1 deux | Que lit-on d’abord devant un tableau ?
++ Le titre, la source, la date et les unités
+- Le plus grand nombre | On ne sait pas encore ce qu’il mesure.
+- La dernière ligne | On commence par le titre.
+- La couleur | Elle n’apporte pas l’information.
+= Sans unité, un nombre ne veut rien dire.
+
+? 1 un | La thèse d’un texte est :
++ l’idée défendue par l’auteur
+- le titre du journal | C’est la source.
+- le nombre de lignes | Ce n’est pas une idée.
+- un exemple | Il sert à illustrer.
+= Le thème est le sujet ; la thèse est la position.
+
+? 1 vocab | Qu’est-ce que la source d’un document ?
++ L’organisme ou l’auteur d’origine
+- La couleur du papier | Ce n’est pas une source.
+- La salle de classe | Ce n’est pas une source.
+- Le stylo utilisé | Ce n’est pas une source.
+= Exemple : l’ANSD pour les statistiques du Sénégal.
+
+? 1 vocab | Le « champ » d’une statistique est :
++ la population ou l’activité étudiée
+- un terrain agricole | Le mot a ici un autre sens.
+- la date | Elle est indiquée à part.
+- le total | C’est un résultat.
+= « Ménages urbains », par exemple.
+
+? 1 un | Comment utiliser une citation du texte ?
++ Courte, entre guillemets, puis expliquée
+- Longue et sans explication | Citer n’est pas analyser.
+- Modifiée sans le dire | On respecte le texte.
+- Jamais | Elle sert de preuve.
+= On dit ensuite ce qu’elle montre.
+
+? 2 deux | Le taux de chômage passe de 20 % à 23 %. Il a augmenté de :
++ 3 points de pourcentage
+- 3 % | En pourcentage, c’est \(\frac{3}{20}\), soit 15 %.
+- 43 % | On n’additionne pas les taux.
+- 23 points | C’est la valeur finale.
+= On soustrait deux pourcentages : on obtient des points.
+
+? 2 rep | 40 entreprises sur 160 exportent. Quelle est la part des exportatrices, en % ?
+N 25
+= \(\frac{40}{160}\times100\).
+
+? 2 deux | Quelle phrase décrit bien une donnée ?
++ En 2025, 30 % des ménages étudiés ont un réfrigérateur
+- 30 % c’est peu | On ne sait pas de quoi il s’agit.
+- Le tableau est intéressant | Aucune donnée n’est lue.
+- Beaucoup de gens en ont | Il manque le chiffre.
+= Date, valeur, unité, population.
+
+? 2 un | Quelle est la différence entre un argument et un exemple ?
++ L’argument donne une raison, l’exemple l’illustre
+- C’est la même chose | Ils n’ont pas le même rôle.
+- L’exemple est toujours faux | Il peut être exact.
+- L’argument est un chiffre | Ce peut être un raisonnement.
+= Un bon paragraphe a les deux.
+
+? 2 vocab | Une « tendance » est :
++ un mouvement général observé
+- une valeur isolée | Il faut plusieurs dates.
+- une mode de vêtements | Le mot a ici un autre sens.
+- une erreur | Ce n’est pas le sens.
+= Une petite baisse d’un an n’annule pas une hausse sur dix ans.
+
+? 3 deux | Un tableau montre que deux grandeurs augmentent ensemble. Que peut-on écrire ?
++ Elles évoluent dans le même sens ; la cause reste à prouver
+- La première cause la seconde, c’est sûr | Le tableau ne le prouve pas.
+- Le tableau est faux | Rien ne le montre.
+- Il n’y a rien à dire | On décrit d’abord.
+= Observer, puis proposer une explication avec le cours.
+
+? 3 un | Que faut-il faire si le document ne donne pas l’information demandée ?
++ Le dire et utiliser le cours, sans rien inventer
+- Inventer un chiffre | Ce serait faux.
+- Laisser la page blanche | On peut expliquer la limite.
+- Changer la question | On répond à la question posée.
+= Reconnaître une limite est une qualité.
+
+@chapitre methodologie-question-analyse | La question d’analyse | fiches/premiere-l2-economie/economie-methodologie-question-analyse.html | fiches/premiere-l2-economie/economie-methodologie-question-analyse.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion rep | Les repères | Repères et formules
+@notion un | Comprendre la consigne | 1. Décomposer la consigne
+@notion deux | Construire la réponse | 2. Construire, justifier et organiser
+
+? 1 un | Que fait-on en premier devant une question ?
++ On repère les mots-clés et le verbe de consigne
+- On écrit la conclusion | On n’a pas encore réfléchi.
+- On recopie tout le cours | On répond à la question seulement.
+- On compte les lignes | Ce n’est pas utile.
+= Définir les mots évite le hors-sujet.
+
+? 1 rep | Que contient l’introduction ?
++ Le contexte, les définitions, le problème et le plan
+- Tous les exemples | Ils vont dans le développement.
+- Seulement la réponse | Elle vient en conclusion.
+- Rien d’utile | Elle guide le lecteur.
+= Elle est courte et précise.
+
+? 1 rep | Que doit faire la conclusion ?
++ Répondre clairement à la question
+- Commencer une nouvelle partie | Le développement est fini.
+- Recopier l’introduction | Elle doit répondre.
+- Poser dix questions | Elle doit répondre.
+= On peut ajouter une limite ou une perspective.
+
+? 1 vocab | Un argument est :
++ une raison qui soutient une idée
+- une dispute | Le mot a ici un autre sens.
+- une définition | Elle explique un mot.
+- un titre | Il nomme une partie.
+= On l’appuie sur un exemple ou un chiffre.
+
+? 1 un | « Distinguez l’épargne et l’investissement » demande :
++ de montrer les différences
+- de raconter l’histoire de la banque | C’est hors sujet.
+- de dire lequel on préfère | On ne demande pas un avis.
+- de calculer un taux | On ne demande pas un calcul.
+= On compare avec les mêmes critères.
+
+? 2 un | « Dans quelle mesure… ? » attend une réponse :
++ nuancée, avec des conditions et des limites
+- oui ou non seulement | Il faut nuancer.
+- en un mot | Il faut argumenter.
+- chiffrée seulement | Il faut aussi expliquer.
+= « Oui, à condition que… ; mais… »
+
+? 2 deux | Quel est le bon ordre dans un paragraphe ?
++ Idée, explication, exemple, lien avec le sujet
+- Exemple, exemple, exemple | Il manque l’idée.
+- Conclusion, titre, idée | L’idée vient d’abord.
+- Idée seule | Il faut la prouver.
+= Une idée par paragraphe.
+
+? 2 deux | Combien de grandes parties prévoit-on en général ?
++ Deux ou trois
+- Dix | Le devoir serait éparpillé.
+- Aucune | Il faut une organisation.
+- Vingt | Le devoir serait éparpillé.
+= Le nombre dépend de la question.
+
+? 2 vocab | Une nuance sert à :
++ éviter une généralisation abusive
+- rendre la phrase plus longue | Ce n’est pas le but.
+- cacher la réponse | Elle la précise.
+- changer de sujet | On reste sur le sujet.
+= « Souvent », « dans certains cas », « à condition que ».
+
+? 2 deux | Quelle phrase est la meilleure idée directrice ?
++ L’investissement peut créer des emplois en augmentant la production
+- Je vais parler de l’investissement | On ne sait pas ce qui est affirmé.
+- L’investissement, c’est bien | C’est trop vague.
+- Les emplois | Ce n’est pas une phrase.
+= Elle affirme quelque chose de précis.
+
+? 3 un | Sujet : « L’investissement favorise-t-il toujours l’emploi ? » Sur quel mot porte la difficulté ?
++ « toujours »
+- « l’ » | C’est un article.
+- « favorise » seulement | C’est « toujours » qui invite à nuancer.
+- « emploi » seulement | Il faut le définir, mais la nuance est ailleurs.
+= Il suffit d’un cas contraire pour répondre « pas toujours ».
+
+? 3 rep | Quel plan convient au sujet « L’investissement favorise-t-il toujours l’emploi ? » ?
++ Il crée des emplois ; mais il peut aussi en supprimer
+- L’histoire du travail ; la géographie du Sénégal | C’est hors sujet.
+- La monnaie ; le crédit ; la bourse | C’est un autre chapitre.
+- Oui ; oui ; oui | Il n’y a pas de discussion.
+= Chaque partie répond directement à la question.

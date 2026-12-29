@@ -1,0 +1,554 @@
+# Quiz de la page simulation/ – Première L, initiation à la philosophie (facultative). Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-l-philosophie
+@classe Première
+@series L1 L2
+@matiere Philosophie
+
+@chapitre questionnement | Initiation : apprendre à questionner | fiches/premiere-l1-philosophie/philo-initiation-questionnement.html | fiches/premiere-l1-philosophie/philo-initiation-questionnement.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion retenir | L’essentiel | À retenir
+@notion un | De l’expérience à la question | 2. De l’expérience à la question
+@notion deux | Plusieurs démarches | 3. Distinguer plusieurs démarches
+
+? 1 retenir | Par quoi commence souvent la philosophie ?
++ Par l’étonnement
+- Par un examen | C’est une épreuve scolaire.
+- Par un calcul | C’est plutôt les mathématiques.
+- Par une dispute | On cherche ensemble, sans se battre.
+= On interroge ce qui paraissait évident.
+
+? 1 retenir | Laquelle est une question philosophique ?
++ Qu’est-ce qu’une vie heureuse ?
+- À quelle heure part le bus ? | C’est une question de fait.
+- Combien coûte ce cahier ? | C’est une question de fait.
+- Qui a gagné le match ? | C’est une question de fait.
+= On ne peut pas y répondre par une simple vérification.
+
+? 1 vocab | Une opinion est :
++ un avis que l’on n’a pas forcément justifié
+- une vérité prouvée | Elle peut être fausse.
+- une loi | Elle est votée.
+- une expérience de laboratoire | C’est une démarche scientifique.
+= Philosopher, c’est examiner ses opinions.
+
+? 1 vocab | Le mot « philosophie » veut dire :
++ amour de la sagesse
+- science des étoiles | C’est l’astronomie.
+- art de parler fort | Ce n’est pas le sens.
+- étude des plantes | C’est la botanique.
+= Il vient du grec : « philo », aimer, et « sophia », sagesse.
+
+? 1 deux | « Quelle est la température d’ébullition de l’eau ? » est une question :
++ scientifique
+- philosophique | On peut la mesurer.
+- religieuse | On peut la mesurer.
+- morale | Elle ne parle pas du bien et du mal.
+= Une expérience donne la réponse.
+
+? 2 vocab | Que veut dire « doute méthodique » ?
++ Suspendre son jugement un moment, pour vérifier
+- Ne jamais croire personne | Il est provisoire.
+- Avoir peur | Ce n’est pas une émotion.
+- Changer d’avis chaque jour | Il a un but précis.
+= C’est la démarche de Descartes.
+
+? 2 deux | Socrate avait l’habitude de :
++ poser des questions aux gens pour les faire réfléchir
+- écrire de longs livres | Il n’a rien écrit.
+- vendre des réponses | Il critiquait ceux qui le faisaient.
+- éviter la discussion | Il discutait sur la place publique.
+= On le connaît surtout par Platon.
+
+? 2 un | Un élève dit : « Cette règle est injuste. » Quelle question fait avancer la réflexion ?
++ Qu’est-ce qui rend une règle juste ?
+- Qui a parlé ? | C’est une question de fait.
+- Quelle heure est-il ? | Cela n’a pas de rapport.
+- Pourquoi es-tu fâché ? | On quitte l’idée pour la personne.
+= On passe du cas particulier à l’idée de justice.
+
+? 2 retenir | Philosopher, est-ce refuser tous les savoirs ?
++ Non, c’est les examiner avec raison
+- Oui, tout est faux | Cette phrase se détruirait elle-même.
+- Oui, sauf les maths | Aucun savoir n’est refusé d’avance.
+- Non, c’est tout accepter | On examine avant d’accepter.
+= On garde ce qui résiste à l’examen.
+
+? 2 deux | Quelle est la différence entre un fait et une valeur ?
++ Le fait dit ce qui est, la valeur ce qui est jugé bon
+- C’est la même chose | L’un se constate, l’autre se discute.
+- Le fait est toujours faux | Un fait est constaté.
+- La valeur est un prix | Le mot a ici un autre sens.
+= « Il ment » : fait. « Mentir est mal » : valeur.
+
+? 3 un | « Tout le monde le pense, donc c’est vrai. » Que répondre ?
++ Le nombre de gens ne prouve pas la vérité
+- C’est toujours exact | On a longtemps cru que le Soleil tournait autour de la Terre.
+- C’est vrai si l’on vote | On ne vote pas la vérité.
+- C’est vrai le matin | Le moment ne change rien.
+= Il faut des raisons.
+
+? 3 retenir | Pourquoi accepter de changer d’avis n’est-il pas une faiblesse ?
++ C’est reconnaître une meilleure raison
+- C’est obéir au plus fort | On suit la raison, pas la force.
+- C’est oublier ses idées | On les corrige.
+- C’est plaire à tous | Le but est la vérité.
+= On cherche à comprendre, pas à gagner.
+
+@chapitre concepts-arguments | Initiation : concepts et arguments | fiches/premiere-l1-philosophie/philo-initiation-concepts-arguments.html | fiches/premiere-l1-philosophie/philo-initiation-concepts-arguments.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion retenir | L’essentiel | À retenir
+@notion un | Construire un argument | 2. Construire un argument logique
+@notion deux | Repérer les faux raisonnements | 4. Détecter des raisonnements faibles
+
+? 1 retenir | Un argument est :
++ une raison donnée pour soutenir une idée
+- un cri | Il ne prouve rien.
+- un exemple seulement | L’exemple illustre l’argument.
+- une insulte | Elle ne prouve rien.
+= Il répond à la question « pourquoi ? ».
+
+? 1 vocab | La phrase dont part un raisonnement s’appelle :
++ une prémisse
+- une conclusion | Elle vient à la fin.
+- un titre | Ce n’est pas une étape du raisonnement.
+- une rime | C’est de la poésie.
+= Les prémisses mènent à la conclusion.
+
+? 1 un | Tous les hommes sont mortels. Socrate est un homme. Donc :
++ Socrate est mortel
+- Socrate est immortel | Cela contredit les prémisses.
+- Tous les mortels sont Socrate | Ce n’est pas ce que l’on peut déduire.
+- Socrate est un dieu | Ce n’est pas ce que l’on peut déduire.
+= C’est un syllogisme.
+
+? 1 vocab | Un sophisme est :
++ un raisonnement trompeur
+- une belle histoire | Ce n’est pas le sens.
+- une vérité scientifique | Il est faux ou mal construit.
+- un livre ancien | Ce n’est pas le sens.
+= Il a l’air juste, mais il ne l’est pas.
+
+? 1 vocab | « Deux élèves de cette école sont en retard, donc tous le sont. » C’est :
++ une généralisation hâtive
+- une bonne preuve | Deux cas ne suffisent pas.
+- une définition | On affirme quelque chose.
+- un exemple utile | On en tire trop.
+= On passe trop vite de quelques cas à tous.
+
+? 2 vocab | « Tous les oiseaux volent. » Quel est un contre-exemple ?
++ L’autruche
+- Le pigeon | Il vole.
+- L’aigle | Il vole.
+- La chauve-souris | Elle vole, mais ce n’est pas un oiseau.
+= Un seul cas suffit à réfuter « tous ».
+
+? 2 deux | « Il est jeune, donc il a tort. » Quel est le défaut ?
++ On attaque la personne au lieu de son idée
+- La phrase est trop courte | Ce n’est pas le défaut.
+- Il est peut-être vieux | L’âge ne change pas l’argument.
+- Aucun | L’âge ne prouve pas l’erreur.
+= On doit examiner ce qu’il dit.
+
+? 2 retenir | Un concept est :
++ une idée générale que l’on doit définir
+- un objet que l’on touche | On ne touche pas la justice.
+- un exemple | L’exemple est un cas particulier.
+- un sentiment passager | C’est une idée.
+= Liberté, justice, bonheur, vérité.
+
+? 2 deux | « Ou bien tu es avec moi, ou bien tu es contre moi. » Quel est le défaut ?
++ On oublie les autres possibilités
+- La phrase est impolie seulement | Le défaut est logique.
+- Elle est trop vraie | On peut être neutre, ou d’accord en partie.
+- Elle est au présent | Le temps ne compte pas.
+= C’est un faux dilemme.
+
+? 2 retenir | À quoi sert une objection ?
++ À tester la solidité d’un argument
+- À gagner par la force | C’est un outil de réflexion.
+- À insulter | On critique l’idée.
+- À finir la discussion | Elle la fait avancer.
+= Un bon devoir répond aux objections.
+
+? 3 un | Tous les chats sont mortels. Socrate est mortel. Donc Socrate est un chat. Pourquoi est-ce faux ?
++ D’autres êtres que les chats sont mortels
+- Socrate n’a jamais existé | Ce n’est pas le défaut logique.
+- Les chats sont immortels | La première phrase est vraie.
+- C’est vrai, en fait | La conclusion ne découle pas des prémisses.
+= Même avec des prémisses vraies, un raisonnement peut être mal construit.
+
+? 3 un | Un raisonnement peut-il être bien construit et arriver à une conclusion fausse ?
++ Oui, si une prémisse est fausse
+- Non, jamais | Tout dépend aussi des prémisses.
+- Oui, s’il est long | La longueur ne compte pas.
+- Non, sauf en poésie | Le genre ne compte pas.
+= Validité (la forme) et vérité (le contenu) sont différentes.
+
+@chapitre problematique | Initiation : la problématique | fiches/premiere-l1-philosophie/philo-initiation-problematique.html | fiches/premiere-l1-philosophie/philo-initiation-problematique.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion retenir | L’essentiel | À retenir
+@notion un | Les termes du sujet | 2. Les termes de la question
+@notion deux | La tension | 3. Mettre au jour la tension
+
+? 1 retenir | La problématique est :
++ la difficulté que le sujet demande de résoudre
+- le sujet recopié | Il faut montrer où est la difficulté.
+- la réponse finale | Elle vient en conclusion.
+- le nombre de parties | C’est le plan.
+= Elle met en tension deux idées.
+
+? 1 un | Que fait-on d’abord devant un sujet ?
++ On définit les mots importants
+- On écrit la conclusion | On n’a pas encore réfléchi.
+- On cherche une citation célèbre | Elle ne remplace pas la réflexion.
+- On compte les lettres | Ce n’est pas utile.
+= Un mot peut avoir plusieurs sens.
+
+? 1 vocab | Un présupposé est :
++ une idée admise sans être dite dans la question
+- une réponse exacte | Il faut justement l’examiner.
+- un post-scriptum | Ce n’est pas le sens.
+- une erreur d’orthographe | Ce n’est pas le sens.
+= « Pourquoi ment-il ? » suppose qu’il ment.
+
+? 1 vocab | Un paradoxe est :
++ une idée qui semble contradictoire
+- une paire de chaussures | Ce n’est pas le sens.
+- une loi physique | Ce n’est pas le sens.
+- une définition | Ce n’est pas le sens.
+= « Il faut des règles pour être libre » en a l’air.
+
+? 1 un | « Peut-on… ? » peut vouloir dire :
++ est-ce possible ? ou est-ce permis ?
+- combien ? | C’est une question de quantité.
+- où ? | C’est une question de lieu.
+- quand ? | C’est une question de temps.
+= Il faut examiner les deux sens.
+
+? 2 deux | Sujet : « Peut-on être libre en obéissant ? » Quelle est la tension ?
++ Obéir semble limiter la liberté, mais une loi juste peut la protéger
+- Obéir est facile, écrire est difficile | Ce n’est pas le sujet.
+- La liberté coûte cher | Ce n’est pas la difficulté posée.
+- Il n’y en a pas | Le sujet oppose deux idées.
+= Les deux côtés ont de bonnes raisons.
+
+? 2 un | « Faut-il dire la vérité à tout prix ? » Quelle partie pose problème ?
++ « à tout prix »
+- « la » | C’est un article.
+- « dire » seulement | L’expression finale est décisive.
+- le point d’interrogation | Il marque la question.
+= Même si la vérité fait du mal ?
+
+? 2 vocab | L’enjeu d’un sujet est :
++ ce que l’on gagne à y répondre
+- un pari d’argent | Le mot a ici un autre sens.
+- la longueur du devoir | Ce n’est pas le sens.
+- le nom de l’auteur | Ce n’est pas le sens.
+= Il montre pourquoi la question compte.
+
+? 2 retenir | Quelle est la meilleure problématique pour « Le travail rend-il libre ? » ?
++ Le travail est une contrainte : comment pourrait-il rendre libre ?
+- Le travail rend-il libre ? | C’est le sujet recopié.
+- J’aime travailler | C’est un goût personnel.
+- Le travail existe depuis longtemps | C’est un fait, pas un problème.
+= On voit la difficulté.
+
+? 2 deux | Que faut-il faire de la première réponse qui vient à l’esprit ?
++ L’examiner et chercher ce qui s’y oppose
+- La garder sans réfléchir | C’est une opinion.
+- L’effacer toujours | Elle peut contenir du vrai.
+- La cacher | On peut en partir.
+= Elle sert souvent de première partie.
+
+? 3 un | Quel est le présupposé de « Pourquoi les hommes ont-ils besoin de lois ? » ?
++ Que les hommes ont besoin de lois
+- Que les lois sont mauvaises | La question ne le dit pas.
+- Que les hommes sont des animaux | La question ne le dit pas.
+- Que les femmes n’en ont pas besoin | « Les hommes » désigne ici l’humanité.
+= On peut commencer par interroger cette idée.
+
+? 3 deux | Comment sort-on souvent d’une tension ?
++ En distinguant plusieurs sens d’un mot ou plusieurs conditions
+- En choisissant au hasard | Il faut des raisons.
+- En refusant de répondre | On doit répondre.
+- En répétant la question | On n’avance pas.
+= Exemple : obéir à la force, ou obéir à une loi que l’on approuve.
+
+@chapitre dissertation | Initiation : la dissertation | fiches/premiere-l1-philosophie/philo-initiation-dissertation.html | fiches/premiere-l1-philosophie/philo-initiation-dissertation.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion retenir | L’essentiel | À retenir
+@notion un | Analyser le sujet | 2. Analyser le sujet avant de rédiger
+@notion deux | Le paragraphe | 3. Structurer un paragraphe
+
+? 1 retenir | Une dissertation est :
++ une réponse argumentée à une question
+- un récit de vacances | C’est une narration.
+- un résumé de livre | On répond à une question.
+- une liste de citations | Il faut raisonner.
+= On pense par soi-même, avec ordre.
+
+? 1 retenir | Quelles sont les trois grandes étapes du devoir ?
++ Introduction, développement, conclusion
+- Titre, dessin, signature | Ce ne sont pas les étapes.
+- Question, réponse, note | Ce ne sont pas les étapes.
+- Début, pause, fin | Il faut un développement.
+= Chacune a un rôle précis.
+
+? 1 un | Au brouillon, on commence par :
++ analyser les mots du sujet
+- rédiger la conclusion au propre | On n’a pas encore réfléchi.
+- choisir la couleur du stylo | Ce n’est pas utile.
+- recopier un ancien devoir | Chaque sujet est différent.
+= Un quart du temps au moins peut servir à réfléchir.
+
+? 1 vocab | Une transition sert à :
++ passer logiquement d’une partie à l’autre
+- terminer le devoir | C’est la conclusion.
+- citer un auteur | Ce n’est pas son rôle.
+- changer de sujet | On reste sur le même sujet.
+= Elle montre pourquoi il faut aller plus loin.
+
+? 1 deux | Un paragraphe développe :
++ une seule idée
+- dix idées | On s’y perdrait.
+- aucune idée | Il serait vide.
+- toute la dissertation | C’est l’ensemble qui le fait.
+= Idée, justification, exemple, lien au sujet.
+
+? 2 deux | Une citation doit être :
++ expliquée et utile au raisonnement
+- la plus longue possible | Elle ne remplace pas la réflexion.
+- placée au hasard | Elle doit servir une idée.
+- inventée | C’est malhonnête.
+= Mieux vaut un argument clair qu’une citation mal comprise.
+
+? 2 retenir | L’introduction doit :
++ poser le problème sans donner déjà toute la réponse
+- donner la réponse complète | Elle vient à la fin.
+- raconter la vie de Platon | C’est hors sujet.
+- compter trois pages | Elle est courte.
+= Elle donne envie de chercher.
+
+? 2 vocab | Que veut dire « nuancer » ?
++ Préciser les limites d’une affirmation
+- Dire le contraire de tout | On garde ce qui est vrai.
+- Changer de couleur | Le mot a ici un autre sens.
+- Ne rien affirmer | On affirme avec précision.
+= « Oui, mais à condition que… »
+
+? 2 un | « Toute vérité est-elle bonne à dire ? » Quel plan convient ?
++ Dire la vérité est un devoir ; mais elle peut blesser ; il faut savoir comment et quand la dire
+- La vérité ; le mensonge ; la météo | La dernière partie est hors sujet.
+- Oui ; oui ; oui | Il n’y a pas de discussion.
+- Platon ; Descartes ; Sartre | Des noms ne font pas un plan.
+= Chaque partie répond à la question.
+
+? 2 retenir | Dans la conclusion, on :
++ répond clairement et rappelle le chemin suivi
+- ajoute un nouvel argument important | Il fallait le développer avant.
+- pose le sujet pour la première fois | C’est dans l’introduction.
+- s’excuse | Ce n’est pas utile.
+= Le lecteur doit savoir ce que vous pensez, et pourquoi.
+
+? 3 deux | Quel est le défaut d’un paragraphe fait seulement d’un exemple ?
++ Un cas particulier ne prouve pas une idée générale
+- Il est trop joli | Ce n’est pas un défaut.
+- Il est trop court | La longueur n’est pas la question.
+- Il n’en a pas | Il manque l’argument.
+= L’exemple éclaire, l’argument justifie.
+
+? 3 un | Faut-il toujours un plan « oui, non, peut-être » ?
++ Non, le plan dépend de la question posée
+- Oui, c’est obligatoire | D’autres plans conviennent.
+- Oui, dans le même ordre | Ce serait mécanique.
+- Non, il ne faut pas de plan | Il en faut un.
+= Une partie qui contredit simplement la précédente n’avance pas.
+
+@chapitre lecture-texte | Initiation : lire un texte philosophique | fiches/premiere-l1-philosophie/philo-initiation-lecture-texte.html | fiches/premiere-l1-philosophie/philo-initiation-lecture-texte.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion retenir | L’essentiel | À retenir
+@notion un | Lire plusieurs fois | 2. Lire plusieurs fois
+@notion deux | Savoir et comprendre | 3. Texte original d’entraînement
+
+? 1 retenir | Le thème d’un texte est :
++ ce dont il parle
+- ce que l’auteur soutient | C’est la thèse.
+- le nom de l’auteur | Ce n’est pas le thème.
+- la dernière phrase | Ce n’est pas toujours le thème.
+= Exemple : la liberté.
+
+? 1 retenir | La thèse d’un texte est :
++ la position que l’auteur défend
+- le sujet général | C’est le thème.
+- un exemple | Il illustre la thèse.
+- la question du professeur | Ce n’est pas la thèse.
+= On doit pouvoir la dire en une phrase.
+
+? 1 un | Pourquoi lire le texte plusieurs fois ?
++ Pour comprendre d’abord l’ensemble, puis les détails
+- Pour l’apprendre par cœur | Ce n’est pas le but.
+- Pour perdre du temps | C’est du temps gagné.
+- Pour trouver des fautes | Ce n’est pas le but.
+= À la deuxième lecture, on repère les connecteurs.
+
+? 1 vocab | « Mais », « donc », « car » sont :
++ des connecteurs logiques
+- des noms propres | Ils relient des idées.
+- des verbes | Ils relient des idées.
+- des titres | Ils relient des idées.
+= Ils montrent le chemin du raisonnement.
+
+? 1 vocab | Faire de la paraphrase, c’est :
++ répéter le texte autrement, sans l’expliquer
+- expliquer un concept | C’est ce qu’il faut faire.
+- critiquer l’auteur | C’est une autre étape.
+- lire à voix haute | Ce n’est pas le sens.
+= Il faut dire pourquoi l’auteur écrit cela.
+
+? 2 un | « Pourtant » annonce :
++ une opposition
+- une conséquence | C’est « donc ».
+- une cause | C’est « car ».
+- un exemple | C’est « par exemple ».
+= L’auteur nuance ou contredit ce qui précède.
+
+? 2 un | « Donc » annonce :
++ une conséquence
+- une opposition | C’est « mais » ou « pourtant ».
+- une cause | C’est « car » ou « parce que ».
+- une question | Il introduit une conclusion.
+= C’est souvent là que se trouve la thèse ou une étape importante.
+
+? 2 deux | Un élève répète une bonne réponse sans la comprendre. Que lui manque-t-il ?
++ La justification
+- La bonne réponse | Il l’a.
+- Une meilleure voix | Ce n’est pas la question.
+- De la chance | Il en a peut-être eu.
+= Avoir raison et savoir pourquoi sont deux choses.
+
+? 2 retenir | Quand peut-on critiquer l’auteur ?
++ Après avoir bien compris son argument
+- Avant de le lire | On ne saurait pas quoi critiquer.
+- Jamais | On peut discuter ses idées.
+- Dès le titre | Il faut lire le raisonnement.
+= Sinon on critique une idée qu’il n’a pas dite.
+
+? 2 vocab | Une bonne interprétation s’appuie sur :
++ les mots du texte
+- son humeur du jour | Elle ne prouve rien.
+- la vie privée du professeur | Cela n’a pas de rapport.
+- la longueur du texte | Cela n’a pas de rapport.
+= On cite, puis on explique.
+
+? 3 retenir | Un auteur écrit : « On dit souvent que l’homme libre fait ce qu’il veut. » Est-ce sa thèse ?
++ Pas forcément : il peut citer une opinion pour la critiquer
+- Oui, toute phrase est la thèse | « On dit souvent » marque une distance.
+- Non, car c’est une question | Ce n’est pas une question.
+- Oui, car c’est au début | La thèse peut être ailleurs.
+= On cherche la suite : « mais… », « pourtant… ».
+
+? 3 deux | Quelle est la différence entre croire et savoir ?
++ Savoir demande de bonnes raisons, croire non
+- Croire est toujours faux | Une croyance peut être vraie.
+- Savoir est toujours facile | Il faut souvent chercher longtemps.
+- Il n’y en a pas | On peut croire sans preuve.
+= C’est une question déjà posée par Platon.
+
+@chapitre ethique-culture | Initiation : éthique et culture | fiches/premiere-l1-philosophie/philo-initiation-ethique-culture.html | fiches/premiere-l1-philosophie/philo-initiation-ethique-culture.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion retenir | L’essentiel | À retenir
+@notion un | Du fait à la norme | 3. Du fait à la norme
+@notion deux | Délibérer | 4. Délibérer
+
+? 1 vocab | L’éthique est une réflexion sur :
++ la façon de bien agir
+- la forme des plantes | C’est la biologie.
+- le prix des choses | C’est l’économie.
+- la vitesse des voitures | C’est la physique.
+= Que dois-je faire, et pourquoi ?
+
+? 1 vocab | La culture d’un groupe comprend :
++ ses langues, ses savoirs, ses valeurs et ses pratiques
+- seulement ses champs | Le mot a ici un sens plus large.
+- seulement ses livres | Les gestes et les récits en font aussi partie.
+- la couleur de la peau | Elle est biologique, pas culturelle.
+= Elle se transmet et se transforme.
+
+? 1 un | « On fait toujours ainsi. » Cette phrase prouve-t-elle que c’est juste ?
++ Non, une habitude n’est pas une justification
+- Oui, toujours | Des pratiques anciennes ont été injustes, comme l’esclavage.
+- Oui, si c’est ancien | L’âge d’une pratique ne prouve rien.
+- Non, car toute tradition est mauvaise | Beaucoup sont précieuses.
+= Il faut examiner les raisons et les effets.
+
+? 1 vocab | Respecter une personne, c’est :
++ reconnaître sa dignité, même sans être d’accord avec elle
+- accepter toutes ses idées | On peut discuter ses idées.
+- avoir peur d’elle | La peur n’est pas le respect.
+- ne jamais lui parler | Le dialogue est une marque de respect.
+= On critique une idée, pas la valeur de la personne.
+
+? 1 vocab | Une norme est :
++ une règle qui guide les comportements
+- un appareil | Ce n’est pas le sens.
+- une moyenne de notes | Ce n’est pas le sens.
+- un fait naturel | Elle vient d’une société.
+= Elle peut être écrite ou non.
+
+? 2 un | Laquelle de ces phrases est une norme ?
++ Il faut saluer les anciens
+- Il pleut à Kolda | C’est un fait.
+- Cet élève a 17 ans | C’est un fait.
+- Le mil est une céréale | C’est un fait.
+= « Il faut », « on doit », « il est interdit ».
+
+? 2 deux | Délibérer, c’est :
++ peser les raisons avant de décider
+- décider tout de suite | On prend le temps de réfléchir.
+- laisser le hasard choisir | On cherche des raisons.
+- obéir sans réfléchir | On examine la situation.
+= Seul ou avec les autres.
+
+? 2 retenir | Comprendre une pratique, est-ce l’approuver ?
++ Non, on peut comprendre et critiquer
+- Oui, toujours | Expliquer n’est pas justifier.
+- Oui, si elle est étrangère | L’origine ne change rien.
+- Non, car on ne peut rien comprendre | On peut apprendre et demander.
+= Comprendre évite de juger trop vite.
+
+? 2 vocab | Être responsable de ses actes, c’est :
++ pouvoir en répondre et en accepter les conséquences
+- être le chef | On peut l’être sans commander.
+- ne jamais se tromper | Personne n’y arrive.
+- accuser les autres | C’est l’inverse.
+= On répond de ce que l’on a choisi.
+
+? 2 deux | Un ami vous demande de mentir pour le protéger. Pourquoi est-ce un dilemme ?
++ Deux valeurs s’opposent : l’amitié et la vérité
+- C’est un calcul difficile | Ce n’est pas un calcul.
+- Il n’y a qu’une valeur en jeu | Il y en a au moins deux.
+- Le mensonge est toujours amusant | Ce n’est pas la question.
+= On examine le danger, les conséquences et ce que l’on doit à chacun.
+
+? 3 un | « Chaque culture a sa vérité, donc on ne peut rien critiquer. » Quelle est la limite de cette idée ?
++ On ne pourrait même plus condamner l’esclavage ou la torture
+- Aucune | Elle empêche toute critique.
+- Les cultures n’existent pas | Elles existent.
+- Seule une culture est bonne | Ce serait l’excès inverse.
+= On peut respecter les cultures et défendre la dignité de chacun.
+
+? 3 deux | « Agis comme si tout le monde devait agir ainsi. » À quoi sert ce test ?
++ À voir si une règle d’action peut valoir pour tous
+- À copier ses voisins | On ne copie pas, on juge la règle.
+- À plaire à tout le monde | Ce n’est pas le but.
+- À gagner du temps | Ce n’est pas le but.
+= L’idée vient de Kant. Si tout le monde mentait, plus personne ne croirait personne.
