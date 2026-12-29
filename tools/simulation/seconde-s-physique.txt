@@ -1,0 +1,1992 @@
+# Quiz de la page simulation/ – Seconde S, sciences physiques. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id seconde-s-physique
+@classe Seconde
+@series S
+@matiere Sciences physiques
+
+@chapitre electrisation | L’électrisation | fiches/seconde-s-physique/electrisation.html | fiches/seconde-s-physique/electrisation.html#entrainement | 
+@notion n1 | Électriser | 1. Les trois façons d'électriser
+@notion n2 | Deux espèces de charges | 2. Deux espèces de charges
+@notion n3 | Le rôle des électrons | 3. Interprétation : l'atome et les électrons
+@notion n4 | Conducteurs et isolants | 4. Conducteurs et isolants
+@notion n5 | L’influence | 5. L'influence et ses applications
+
+? 1 n1 | On peut électriser un corps par frottement, par contact ou par :
++ influence
+- refroidissement | La température n’est pas en cause.
+- dilution | C’est pour les solutions.
+- réfraction | C’est pour la lumière.
+= L’influence agit à distance.
+
+? 1 n2 | Deux charges de signes contraires :
++ s’attirent
+- se repoussent | C’est le cas de deux charges de même signe.
+- s’ignorent | Elles agissent l’une sur l’autre.
+- disparaissent | Elles existent toujours.
+= Plus et moins s’attirent.
+
+? 1 n3 | Quelle particule passe d’un corps à l’autre quand on frotte ?
++ L’électron
+- Le proton | Il reste dans le noyau.
+- Le neutron | Il reste dans le noyau.
+- Le noyau | Il ne bouge pas.
+= Les électrons éloignés du noyau s’arrachent facilement.
+
+? 1 n4 | Lequel est un conducteur ?
++ Le cuivre
+- Le verre | C’est un isolant.
+- Le plastique | C’est un isolant.
+- L’air sec | C’est un isolant.
+= Les métaux ont des électrons libres.
+
+? 1 n5 | À quoi sert un paratonnerre ?
++ À conduire la foudre vers le sol
+- À créer des éclairs | Il protège.
+- À faire pleuvoir | Ce n’est pas son rôle.
+- À capter la radio | Ce n’est pas son rôle.
+= La décharge évite le bâtiment.
+
+? 2 n3 | Un corps qui a perdu des électrons est chargé :
++ positivement
+- négativement | Il en aurait gagné.
+- pas du tout | Il n’est plus neutre.
+- on ne peut pas savoir | Le signe est connu.
+= Il lui reste plus de protons que d’électrons.
+
+? 2 n3 | Une règle frottée porte \(-3{,}2\times10^{-19}\) C. Combien d’électrons a-t-elle gagnés ? (\(e=1{,}6\times10^{-19}\) C)
+N 2
+= \(\frac{3{,}2}{1{,}6}\).
+
+? 2 n2 | Une règle frottée porte \(-4\) nC. Le chiffon, neutre au départ, porte combien de nC ?
+N 4
+= La charge totale reste nulle.
+
+? 2 n4 | Que fait la mise à la terre d’un conducteur chargé ?
++ Elle le décharge
+- Elle le charge davantage | Les charges s’écoulent vers le sol.
+- Elle le rend isolant | Il reste conducteur.
+- Rien | Les charges s’écoulent.
+= Le sol est un conducteur immense.
+
+? 2 n5 | Pendant un orage, quel est le meilleur abri ?
++ Un bâtiment
+- Un arbre isolé | La foudre le frappe facilement.
+- Le milieu d’un champ | On y est le point le plus haut.
+- La mer | L’eau conduit le courant.
+= Une voiture fermée convient aussi.
+
+? 3 n2 | Quelle observation prouve que deux corps sont tous les deux chargés ?
++ Ils se repoussent
+- Ils s’attirent | Un corps neutre est aussi attiré.
+- Ils se touchent | Le contact ne prouve rien.
+- Ils sont lourds | Le poids ne prouve rien.
+= Seule la répulsion est une preuve.
+
+? 3 n5 | Un bâton chargé attire un petit papier neutre. Pourquoi ?
++ Les charges du papier se déplacent un peu et les contraires sont plus près du bâton
+- Le papier est aimanté | Le papier n’est pas magnétique.
+- Le papier a gagné des protons | Les protons ne bougent pas.
+- Le bâton aspire l’air | Ce n’est pas la cause.
+= C’est l’influence.
+
+@chapitre courant-electrique | Le courant électrique | fiches/seconde-s-physique/courant-electrique.html | fiches/seconde-s-physique/courant-electrique.html#entrainement | 
+@notion n1 | Circuit et schéma | 1. Un circuit simple et son schéma
+@notion n2 | La nature du courant | 2. La nature du courant
+@notion n3 | Les effets | 3. Les effets du courant
+@notion n4 | Série et dérivation | 4. Montages en série et en dérivation
+@notion n5 | La sécurité | 5. La sécurité
+
+? 1 n2 | Dans un métal, le courant est un déplacement :
++ d’électrons
+- d’atomes | Ils restent en place.
+- de protons | Ils restent dans le noyau.
+- d’ions négatifs seulement | C’est dans les solutions.
+= Les électrons libres avancent tous dans le même sens.
+
+? 1 n1 | Interrupteur ouvert, la lampe est :
++ éteinte
+- allumée | Le circuit est coupé.
+- grillée | Elle marchera quand on fermera.
+- plus brillante | Aucun courant ne passe.
+= Ouvert : le courant ne passe pas.
+
+? 1 n3 | Le moteur utilise surtout l’effet :
++ magnétique
+- lumineux | C’est la lampe.
+- chimique | C’est la pile ou l’électrolyse.
+- thermique | C’est le fer à repasser.
+= Le courant crée un champ magnétique.
+
+? 1 n4 | Dans une maison, si une lampe grille, les autres :
++ restent allumées
+- s’éteignent toutes | C’est le cas en série.
+- grillent aussi | Chacune a sa branche.
+- changent de tension | La tension reste la même.
+= Elles sont en dérivation.
+
+? 1 n5 | Avant de réparer une prise, il faut :
++ couper le disjoncteur
+- mouiller ses mains | C’est très dangereux.
+- allumer la lampe | Le courant doit être coupé.
+- se dépêcher | La sécurité passe avant.
+= Et confier les réparations à un professionnel.
+
+? 2 n2 | Dans une solution, les ions positifs vont vers :
++ la cathode
+- l’anode | Ce sont les ions négatifs.
+- la surface | Ce n’est pas la règle.
+- le fond | Ce n’est pas la règle.
+= La cathode est reliée à la borne −.
+
+? 2 n1 | Hors du générateur, les électrons vont :
++ de la borne − vers la borne +
+- de la borne + vers la borne − | C’est le sens conventionnel du courant.
+- dans un sens puis dans l’autre avec une pile | Avec une pile, le sens est fixe.
+- nulle part | Ils se déplacent lentement.
+= Sens inverse du courant conventionnel.
+
+? 2 n5 | Une victime est encore en contact avec le courant. Que faire d’abord ?
++ Couper le courant
+- La tirer à mains nues | On serait électrisé.
+- Lui donner à boire | Il faut d’abord supprimer le danger.
+- Attendre | Chaque seconde compte.
+= Puis appeler les secours.
+
+? 2 n3 | L’effet qui ne dépend pas du sens du courant est l’effet :
++ thermique
+- magnétique | Il s’inverse avec le courant.
+- chimique | Les électrodes échangent leurs rôles.
+- aucun | L’échauffement a lieu dans les deux sens.
+= Une résistance chauffe dans les deux sens.
+
+? 2 n2 | Quelle eau conduit le mieux le courant ?
++ L’eau salée
+- L’eau distillée | Elle a très peu d’ions.
+- L’eau pure glacée | Elle conduit très mal.
+- Elles conduisent toutes pareil | Cela dépend des ions dissous.
+= Les ions transportent les charges.
+
+? 3 n2 | Les électrons avancent de moins d’un millimètre par seconde. Pourquoi la lampe s’allume-t-elle aussitôt ?
++ Tous les électrons du circuit se mettent en mouvement ensemble
+- Ils accélèrent dans l’interrupteur | Leur vitesse reste faible.
+- La lampe a sa propre réserve de courant | Elle n’en a pas.
+- La lumière les pousse | Ce n’est pas la cause.
+= Comme l’eau d’un tuyau déjà plein.
+
+? 3 n4 | Le courant avant la lampe est de 0,5 A. Combien vaut-il après la lampe, en A ?
+N 0,5
+= Le courant n’est pas « usé » par la lampe.
+
+@chapitre intensite | L’intensité du courant | fiches/seconde-s-physique/intensite.html | fiches/seconde-s-physique/intensite.html#entrainement | 
+@notion n1 | Définir | 1. Définir l'intensité
+@notion n2 | Mesurer | 2. Mesurer l'intensité
+@notion n3 | Les lois | 3. Les lois de l'intensité
+@notion n4 | Les formules | Formules à connaître
+@notion n5 | Les pièges | Pièges à éviter
+
+? 1 n1 | L’intensité se mesure en :
++ ampères
+- volts | C’est la tension.
+- ohms | C’est la résistance.
+- watts | C’est la puissance.
+= Symbole : A.
+
+? 1 n2 | L’ampèremètre se branche :
++ en série
+- en dérivation | C’est un court-circuit : il serait détruit.
+- sur une prise | C’est très dangereux.
+- hors du circuit | Il doit être traversé par le courant.
+= Le courant à mesurer doit le traverser.
+
+? 1 n3 | Au nœud arrivent 0,8 A. Une branche emporte 0,5 A. Combien emporte l’autre, en A ?
+N 0,3
+= Loi des nœuds : \(0{,}8=0{,}5+0{,}3\).
+
+? 1 n4 | 1 A fait combien de mA ?
+N 1000 ou 1 000
+= Milli veut dire un millième.
+
+? 1 n3 | Dans un circuit en série, l’intensité est :
++ la même partout
+- plus faible après chaque lampe | Le courant n’est pas usé.
+- nulle à la fin | Elle est la même.
+- plus forte près de la borne + | Elle est la même.
+= Un seul chemin, un seul courant.
+
+? 2 n4 | Un courant de 2 A passe pendant 5 minutes. Quelle charge a circulé, en coulombs ?
+N 600
+= \(2\times300\) s.
+
+? 2 n2 | On ne connaît pas l’intensité. Quel calibre choisit-on d’abord ?
++ Le plus grand
+- Le plus petit | L’appareil pourrait être abîmé.
+- N’importe lequel | Il y a un risque.
+- Aucun | Il faut en choisir un.
+= On descend ensuite pour gagner en précision.
+
+? 2 n2 | Calibre 500 mA, cadran de 100 divisions, lecture 60. Quelle est l’intensité, en mA ?
+N 300
+= \(\frac{60\times500}{100}\).
+
+? 2 n1 | L’intensité ressemble, pour l’eau, à :
++ un débit
+- une hauteur | C’est plutôt la tension.
+- une température | Ce n’est pas la bonne image.
+- une couleur | Ce n’est pas la bonne image.
+= Une quantité de charges par seconde.
+
+? 2 n4 | Une batterie de 4 000 mAh alimente un téléphone qui consomme 250 mA. Combien d’heures tient-elle ?
+N 16
+= \(4\,000\div250\).
+
+? 3 n5 | Un calcul donne \(I=-0{,}2\) A. Que veut dire le signe ?
++ Le courant va dans le sens contraire de la flèche choisie
+- Le calcul est forcément faux | Un signe négatif est possible.
+- Il n’y a pas de courant | Il y a 0,2 A.
+- Les électrons sont positifs | Leur charge est toujours négative.
+= La valeur est de 0,2 A.
+
+? 3 n5 | Un élève calcule \(Q=I\times t\) avec \(I=3\) A et \(t=2\) min, et trouve 6 C. Quelle est la bonne valeur, en coulombs ?
+N 360
+= Le temps doit être en secondes : \(3\times120\).
+
+@chapitre tension | La tension électrique | fiches/seconde-s-physique/tension.html | fiches/seconde-s-physique/tension.html#entrainement | 
+@notion n1 | Une image | 1. Une image : la hauteur d'eau
+@notion n2 | Mesurer | 2. Mesurer une tension
+@notion n3 | Les lois | 3. Les lois des tensions
+@notion n4 | Les tensions variables | 4. Les tensions variables
+@notion n5 | Les formules | Formules à connaître
+
+? 1 n2 | Le voltmètre se branche :
++ en dérivation
+- en série | Le circuit ne marcherait presque plus.
+- à la place de la pile | Il ne fournit rien.
+- dans l’eau | C’est dangereux.
+= Aux bornes du dipôle.
+
+? 1 n1 | La tension d’une pile ronde est d’environ :
++ 1,5 V
+- 230 V | C’est le secteur.
+- 12 V | C’est une batterie de voiture.
+- 5 V | C’est un chargeur USB.
+= Trois piles en série donnent 4,5 V.
+
+? 1 n3 | Deux lampes en dérivation sur une pile de 9 V ont chacune une tension de combien de volts ?
+N 9
+= En dérivation, la tension est la même.
+
+? 1 n3 | Deux lampes en série sur 12 V. La première a 7 V. Combien a la seconde, en volts ?
+N 5
+= \(12-7\).
+
+? 1 n5 | L’unité de la tension est :
++ le volt
+- l’ampère | C’est l’intensité.
+- le hertz | C’est la fréquence.
+- le coulomb | C’est la charge.
+= Symbole : V.
+
+? 2 n5 | \(U_{AB}=6\) V. Combien vaut \(U_{BA}\), en volts ?
+N -6
+= On change le sens, donc le signe.
+
+? 2 n5 | \(V_A=9\) V et \(V_B=3\) V. Combien vaut \(U_{AB}\), en volts ?
+N 6
+= \(V_A-V_B\).
+
+? 2 n4 | La période d’une tension est de 0,02 s. Quelle est sa fréquence, en Hz ?
+N 50
+= \(f=\frac1T\).
+
+? 2 n3 | La tension aux bornes d’un interrupteur fermé est :
++ nulle
+- celle de la pile | C’est quand il est ouvert.
+- infinie | Ce n’est pas possible.
+- négative | Elle est nulle.
+= Il se comporte comme un fil.
+
+? 2 n4 | Une tension alternative :
++ change régulièrement de signe
+- est toujours constante | C’est une tension continue.
+- est toujours nulle | Elle varie.
+- vient d’une pile | Une pile donne une tension continue.
+= Le secteur est alternatif.
+
+? 3 n4 | Sur l’oscilloscope, une période occupe 4 divisions de 5 ms. Quelle est la période, en ms ?
+N 20
+= \(4\times5\).
+
+? 3 n1 | Peut-il y avoir une tension sans courant ?
++ Oui, aux bornes d’une pile non branchée
+- Non, jamais | Une pile posée sur la table a une tension.
+- Oui, dans un fil seul | La tension y est nulle.
+- Non, car la tension crée toujours un courant | Il faut un circuit fermé.
+= Comme une hauteur d’eau derrière un robinet fermé.
+
+@chapitre dipoles-passifs | Les dipôles passifs | fiches/seconde-s-physique/dipoles-passifs.html | fiches/seconde-s-physique/dipoles-passifs.html#entrainement | 
+@notion n1 | La caractéristique | 1. Tracer une caractéristique
+@notion n2 | La loi d’Ohm | 2. La loi d'Ohm
+@notion n3 | Associer des résistances | 3. Associer des conducteurs ohmiques
+@notion n4 | La diode | 4. La diode
+@notion n5 | L’essentiel | À retenir
+
+? 1 n2 | La loi d’Ohm s’écrit :
++ \(U=R\times I\)
+- \(U=R+I\) | C’est un produit.
+- \(I=R\times U\) | \(I=\frac UR\).
+- \(R=U\times I\) | \(R=\frac UI\).
+= Tension en volts, résistance en ohms, intensité en ampères.
+
+? 1 n2 | \(R=20\) Ω et \(I=0{,}5\) A. Combien vaut \(U\), en volts ?
+N 10
+= \(20\times0{,}5\).
+
+? 1 n3 | Deux résistances de 30 Ω et 70 Ω en série donnent combien d’ohms ?
+N 100
+= En série, on additionne.
+
+? 1 n4 | Une diode laisse passer le courant :
++ dans un seul sens
+- dans les deux sens | C’est une résistance.
+- jamais | Elle conduit dans le sens passant.
+- seulement la nuit | Cela ne dépend pas de l’heure.
+= Son symbole ressemble à une flèche.
+
+? 1 n5 | La caractéristique d’un dipôle passif passe par :
++ l’origine
+- le point \((1\,;0)\) | Sans courant, la tension est nulle.
+- aucun point | C’est une courbe.
+- le haut du graphique | Ce n’est pas la règle.
+= Pas de courant, pas de tension.
+
+? 2 n2 | \(U=6\) V et \(I=0{,}12\) A. Combien vaut \(R\), en ohms ?
+N 50
+= \(\frac6{0{,}12}\).
+
+? 2 n3 | Deux résistances de 60 Ω en dérivation donnent combien d’ohms ?
+N 30
+= Deux chemins égaux : la moitié.
+
+? 2 n1 | La caractéristique d’un conducteur ohmique est :
++ une droite
+- une courbe | C’est le cas d’une lampe.
+- un cercle | Ce n’est pas possible ici.
+- un escalier | Ce n’est pas le cas.
+= La tension est proportionnelle à l’intensité.
+
+? 2 n4 | Pourquoi met-on un résistor en série avec une DEL ?
++ Pour limiter le courant et la protéger
+- Pour la faire tourner | Une DEL ne tourne pas.
+- Pour changer sa couleur | La couleur dépend de la DEL.
+- Pour la refroidir avec de l’eau | Ce n’est pas son rôle.
+= Sans lui, elle grille.
+
+? 2 n5 | En dérivation, la résistance équivalente est :
++ plus petite que la plus petite des deux
+- égale à la somme | C’est en série.
+- plus grande que les deux | Le courant a plus de chemins.
+- toujours nulle | Elle est petite, mais pas nulle.
+= Plus de passages, moins de résistance.
+
+? 3 n3 | Deux résistances de 20 Ω et 30 Ω en dérivation donnent combien d’ohms ?
+N 12
+= \(\frac{20\times30}{20+30}\).
+
+? 3 n4 | Une DEL fonctionne sous 2 V avec 0,02 A. La pile fait 9 V. Quelle résistance faut-il en série, en ohms ?
+N 350
+= \(\frac{9-2}{0{,}02}\).
+
+@chapitre dipoles-actifs | Les dipôles actifs | fiches/seconde-s-physique/dipoles-actifs.html | fiches/seconde-s-physique/dipoles-actifs.html#entrainement | 
+@notion n1 | La pile | 1. La caractéristique d'une pile
+@notion n2 | Le point de fonctionnement | 2. Le point de fonctionnement
+@notion n3 | Associer | 3. Associer des générateurs
+@notion n4 | Les récepteurs actifs | 4. Récepteurs actifs
+@notion n5 | Les formules | Formules à connaître
+
+? 1 n1 | La f.é.m. d’une pile se lit quand la pile :
++ ne débite aucun courant
+- est en court-circuit | La tension est alors nulle.
+- est vide | Elle ne marche plus.
+- est mouillée | Ce n’est pas la condition.
+= Alors \(U=E\).
+
+? 1 n5 | Pour un générateur, la tension est :
++ \(U=E-rI\)
+- \(U=E+rI\) | La tension baisse quand elle débite.
+- \(U=rI\) | C’est un simple résistor.
+- \(U=E\times I\) | C’est une puissance.
+= \(r\) est la résistance interne.
+
+? 1 n3 | Trois piles de 1,5 V en série, dans le même sens, donnent combien de volts ?
+N 4,5
+= \(3\times1{,}5\).
+
+? 1 n4 | Un moteur transforme l’énergie électrique surtout en :
++ énergie mécanique
+- lumière | C’est la lampe.
+- énergie chimique | C’est la batterie en charge.
+- pétrole | Ce n’est pas possible.
+= Il fait tourner.
+
+? 1 n1 | Quand une pile débite plus de courant, sa tension :
++ baisse
+- augmente | \(U=E-rI\).
+- reste toujours égale à E | Seulement si \(r=0\).
+- change de signe | Elle baisse seulement.
+= À cause de la résistance interne.
+
+? 2 n5 | \(E=4{,}5\) V, \(r=0{,}5\) Ω et \(I=1\) A. Quelle est la tension de la pile, en volts ?
+N 4
+= \(4{,}5-0{,}5\).
+
+? 2 n5 | \(E=12\) V, \(r=1\) Ω, résistance extérieure 5 Ω. Quelle est l’intensité, en ampères ?
+N 2
+= Loi de Pouillet : \(\frac{12}{5+1}\).
+
+? 2 n2 | Le point de fonctionnement est :
++ l’intersection des deux caractéristiques
+- le point où I est nul | Le circuit serait ouvert.
+- le milieu de la pile | Ce n’est pas un lieu.
+- le point le plus haut | Ce n’est pas la règle.
+= La pile et le récepteur ont même tension et même intensité.
+
+? 2 n3 | Une pile de 9 V et une de 6 V sont en opposition. Quelle f.é.m. reste-t-il, en volts ?
+N 3
+= On soustrait.
+
+? 2 n4 | Un moteur bloqué risque de brûler parce que :
++ l’intensité devient très grande
+- il refroidit | Il chauffe.
+- la tension devient nulle | Elle reste appliquée.
+- il ne reçoit plus de courant | Il en reçoit trop.
+= Il faut couper tout de suite.
+
+? 3 n1 | Une pile donne 4,2 V pour 0,2 A et 3,6 V pour 0,6 A. Quelle est sa résistance interne, en ohms ?
+N 1,5
+= \(\frac{4{,}2-3{,}6}{0{,}6-0{,}2}\).
+
+? 3 n5 | \(E=4{,}5\) V et \(r=1{,}5\) Ω. Quel est le courant de court-circuit, en ampères ?
+N 3
+= \(\frac Er\) : dangereux avec une batterie de voiture.
+
+@chapitre amplificateur-operationnel | L’amplificateur opérationnel | fiches/seconde-s-physique/amplificateur-operationnel.html | fiches/seconde-s-physique/amplificateur-operationnel.html#entrainement | 
+@notion n1 | À quoi ça sert | 1. À quoi sert un amplificateur ?
+@notion n2 | Le montage inverseur | 2. Le montage inverseur
+@notion n3 | La saturation | 3. La caractéristique de transfert
+@notion n4 | Non inverseur et suiveur | 4. Le montage non inverseur et le suiveur
+@notion n5 | L’essentiel | À retenir
+
+? 1 n1 | À quoi sert un amplificateur ?
++ À augmenter une tension
+- À produire de l’eau | Ce n’est pas son rôle.
+- À peser un objet | C’est une balance.
+- À éteindre un feu | Ce n’est pas son rôle.
+= Entre un micro et un haut-parleur, par exemple.
+
+? 1 n5 | Combien d’entrées a un amplificateur opérationnel ?
+N 2
+= Une inverseuse, une non inverseuse.
+
+? 1 n5 | Pour marcher, un amplificateur opérationnel doit être :
++ alimenté
+- mouillé | L’eau l’abîme.
+- aimanté | Ce n’est pas utile.
+- branché sur 230 V directement | Il serait détruit.
+= En général sous +15 V et −15 V.
+
+? 1 n1 | Le gain est le rapport :
++ de la tension de sortie sur la tension d’entrée
+- de la tension d’entrée sur celle de sortie | C’est l’inverse.
+- de deux masses | On compare des tensions.
+- de deux durées | On compare des tensions.
+= Il n’a pas d’unité.
+
+? 1 n4 | Le montage suiveur donne une sortie :
++ égale à l’entrée
+- dix fois plus grande | Son gain est 1.
+- nulle | Elle suit l’entrée.
+- de signe contraire | Elle garde le signe.
+= Il permet de mesurer sans perturber.
+
+? 2 n2 | \(R_1=1\) kΩ et \(R_2=10\) kΩ, montage inverseur. Quel est le gain ?
+N -10
+= \(-\frac{R_2}{R_1}\).
+
+? 2 n2 | Gain \(-5\) et entrée 0,4 V. Quelle est la tension de sortie, en volts ?
+N -2
+= \(-5\times0{,}4\).
+
+? 2 n4 | \(R_1=1\) kΩ et \(R_2=4\) kΩ, montage non inverseur. Quel est le gain ?
+N 5
+= \(1+\frac{R_2}{R_1}\).
+
+? 2 n3 | Quand la sortie atteint sa valeur maximale et n’augmente plus, on parle de :
++ saturation
+- suiveur | C’est un montage.
+- court-circuit | C’est autre chose.
+- fréquence | C’est autre chose.
+= Le son d’une radio trop forte devient déformé.
+
+? 2 n5 | Dans l’amplificateur idéal, les courants d’entrée sont :
++ nuls
+- très grands | Il ne prend rien au signal.
+- égaux à 1 A | Ils sont nuls.
+- négatifs | Ils sont nuls.
+= C’est la première hypothèse des calculs.
+
+? 3 n3 | Gain \(-10\), saturation à 14 V, entrée 2 V. Quelle est la sortie réelle, en volts ?
+N -14
+= Le calcul donne \(-20\) V : impossible, la sortie est bloquée.
+
+? 3 n1 | D’où vient l’énergie supplémentaire du signal amplifié ?
++ De l’alimentation
+- Du signal d’entrée | Il est trop faible.
+- De nulle part | L’énergie ne se crée pas.
+- Du haut-parleur | Il la reçoit.
+= C’est pourquoi une radio use ses piles.
+
+@chapitre forces | Les forces | fiches/seconde-s-physique/forces.html | fiches/seconde-s-physique/forces.html#entrainement | 
+@notion n1 | Reconnaître | 1. Reconnaître les forces
+@notion n2 | Représenter | 2. Représenter une force
+@notion n3 | Actions réciproques | 3. Actions réciproques
+@notion n4 | Le ressort | 4. Le ressort et la loi de Hooke
+@notion n5 | Additionner | 5. Additionner et décomposer des forces
+
+? 1 n2 | L’intensité d’une force s’exprime en :
++ newtons
+- joules | C’est l’énergie.
+- kilogrammes | C’est la masse.
+- pascals | C’est la pression.
+= Symbole : N.
+
+? 1 n1 | Le poids est une force :
++ à distance
+- de contact | La Terre attire sans toucher.
+- électrique | C’est la gravité.
+- imaginaire | Il fait tomber les objets.
+= Comme la force d’un aimant.
+
+? 1 n2 | Combien de caractéristiques a une force ?
+N 4
+= Point d’application, direction, sens, intensité.
+
+? 1 n3 | A exerce 10 N sur B. Combien de newtons B exerce-t-il sur A ?
+N 10
+= Même intensité, sens contraire.
+
+? 1 n4 | L’allongement d’un ressort est :
++ proportionnel à la force
+- toujours le même | Il augmente avec la force.
+- égal à sa longueur | C’est la longueur moins la longueur à vide.
+- nul | Il s’allonge.
+= C’est la loi de Hooke.
+
+? 2 n5 | Deux forces perpendiculaires de 3 N et 4 N ont une résultante de combien de newtons ?
+N 5
+= \(\sqrt{3^2+4^2}\), et non 7.
+
+? 2 n4 | \(k=50\) N/m et l’allongement est de 0,1 m. Quelle est la tension, en newtons ?
+N 5
+= \(T=k\times\Delta\ell\).
+
+? 2 n5 | Deux forces de même sens et de même direction, 6 N et 2 N, ont une résultante de combien de newtons ?
+N 8
+= Même direction, même sens : on ajoute.
+
+? 2 n1 | Un livre est posé sur une table. Quelles forces subit-il ?
++ Son poids et la réaction de la table
+- Son poids seulement | Il tomberait.
+- La réaction seulement | Il monterait.
+- Aucune | Il est immobile, mais il subit des forces.
+= Elles se compensent.
+
+? 2 n2 | Échelle : 1 cm pour 10 N. Quelle est la longueur de la flèche de 35 N, en cm ?
+N 3,5
+= \(35\div10\).
+
+? 3 n3 | L’action et la réaction s’annulent-elles ?
++ Non, elles agissent sur deux corps différents
+- Oui, car elles sont opposées | On ne les ajoute pas : elles n’ont pas le même receveur.
+- Oui, car elles sont nulles | Elles existent.
+- Non, car l’une est plus forte | Elles ont la même intensité.
+= Le nageur pousse l’eau, l’eau pousse le nageur.
+
+? 3 n4 | Un ressort mesure 12 cm à vide et 17 cm avec 2 N. Combien mesure-t-il avec 4 N, en cm ?
+N 22
+= 5 cm pour 2 N, donc 10 cm pour 4 N : \(12+10\).
+
+@chapitre poids-masse | Poids et masse | fiches/seconde-s-physique/poids-masse.html | fiches/seconde-s-physique/poids-masse.html#entrainement | 
+@notion n1 | Ne pas confondre | 1. Poids et masse : ne pas confondre
+@notion n2 | La pesanteur | 2. L'intensité de la pesanteur
+@notion n3 | Le centre de gravité | 3. Trouver le centre de gravité
+@notion n4 | Masse volumique et densité | 4. Masse volumique et densité
+@notion n5 | Les formules | Formules à connaître
+
+? 1 n1 | Quelle grandeur ne change pas quand on va sur la Lune ?
++ La masse
+- Le poids | Il est six fois plus petit.
+- L’intensité de la pesanteur | Elle vaut 1,6 N/kg.
+- Aucune | La masse reste la même.
+= La quantité de matière est la même.
+
+? 1 n5 | \(m=3\) kg et \(g=10\) N/kg. Combien vaut le poids, en newtons ?
+N 30
+= \(P=mg\).
+
+? 1 n1 | Le dynamomètre mesure :
++ le poids
+- la masse | C’est la balance.
+- le volume | C’est l’éprouvette graduée.
+- la température | C’est le thermomètre.
+= Le poids est une force.
+
+? 1 n3 | Le centre de gravité d’un disque homogène est :
++ son centre
+- un point du bord | Il ne serait pas équilibré.
+- en dehors du disque | Pas pour un disque plein.
+- n’importe où | Il est unique.
+= C’est là que l’on peut le faire tenir sur un doigt.
+
+? 1 n4 | Un corps flotte sur l’eau si sa densité est :
++ inférieure à 1
+- supérieure à 1 | Il coule.
+- égale à 10 | Il coule.
+- négative | Une densité n’est jamais négative.
+= L’huile et la glace flottent.
+
+? 2 n5 | Un objet a un poids de 49 N. Quelle est sa masse, en kg, avec \(g=9{,}8\) N/kg ?
+N 5
+= \(49\div9{,}8\).
+
+? 2 n4 | Un métal de 270 g occupe 100 cm³. Quelle est sa masse volumique, en g/cm³ ?
+N 2,7
+= C’est l’aluminium.
+
+? 2 n2 | Où \(g\) est-il le plus grand sur la Terre ?
++ Aux pôles
+- À l’équateur | Il y est le plus petit.
+- Au sommet des montagnes | Il diminue avec l’altitude.
+- Partout pareil | Il varie un peu.
+= La Terre est un peu aplatie et elle tourne.
+
+? 2 n5 | 1 g/cm³ fait combien de kg/m³ ?
+N 1000 ou 1 000
+= C’est la masse volumique de l’eau.
+
+? 2 n3 | Un objet posé reste stable si la verticale de son centre de gravité :
++ tombe dans sa base
+- passe à côté de sa base | Il bascule.
+- est horizontale | Une verticale ne l’est pas.
+- touche son sommet | Ce n’est pas la condition.
+= Base large et charge basse : bonne stabilité.
+
+? 3 n4 | Un cube de 2 cm d’arête a une masse de 62,4 g. Quelle est sa masse volumique, en g/cm³ ?
+N 7,8
+= Volume 8 cm³ : c’est du fer.
+
+? 3 n2 | Un astronaute de 80 kg est sur Mars (\(g=3{,}7\) N/kg). Quel est son poids, en newtons ?
+N 296
+= \(80\times3{,}7\).
+
+@chapitre equilibre-trois-forces | Équilibre et forces | fiches/seconde-s-physique/equilibre-trois-forces.html | fiches/seconde-s-physique/equilibre-trois-forces.html#entrainement | 
+@notion n1 | Deux forces | 1. Équilibre sous l'action de deux forces
+@notion n2 | Trois forces | 2. Équilibre sous l'action de trois forces
+@notion n3 | Résoudre | 3. Deux méthodes de résolution
+@notion n4 | Le plan incliné | 4. Le plan incliné
+@notion n5 | Les pièges | Pièges à éviter
+
+? 1 n1 | Un objet est en équilibre sous deux forces. Elles ont :
++ même intensité et sens contraires
+- même sens | L’objet bougerait.
+- des intensités différentes | L’objet bougerait.
+- des directions perpendiculaires | L’objet bougerait.
+= Et la même droite d’action.
+
+? 1 n1 | Un cadre de 20 N pend à un seul fil. Quelle est la tension du fil, en newtons ?
+N 20
+= Elle compense le poids.
+
+? 1 n2 | À l’équilibre, la somme vectorielle des forces est :
++ nulle
+- maximale | L’objet bougerait.
+- égale au poids | Le poids est compensé.
+- toujours vers le haut | Elle est nulle.
+= \(\sum\vec F=\vec0\).
+
+? 1 n2 | Trois forces non parallèles à l’équilibre, mises bout à bout, forment :
++ un triangle fermé
+- une droite | Elles ont des directions différentes.
+- un cercle | Ce sont des segments.
+- un angle ouvert | La somme ne serait pas nulle.
+= On revient au point de départ.
+
+? 1 n4 | Sur un plan incliné sans frottement, la réaction est :
++ perpendiculaire au plan
+- verticale | Seulement si le plan est horizontal.
+- parallèle au plan | C’est le frottement.
+- nulle | Le plan soutient l’objet.
+= Le support pousse droit devant lui.
+
+? 2 n4 | Un objet de 100 N est retenu sur un plan incliné à 30°, sans frottement. Quelle est la tension du fil parallèle au plan, en newtons ?
+N 50
+= \(P\sin30°=100\times0{,}5\).
+
+? 2 n3 | Une lampe de 40 N pend à deux fils verticaux identiques. Quelle est la tension de chacun, en newtons ?
+N 20
+= Les deux fils se partagent le poids.
+
+? 2 n3 | Dans la méthode des projections, on écrit :
++ que la somme sur chaque axe est nulle
+- que toutes les forces sont égales | Ce n’est pas la règle.
+- que le poids est nul | Il existe toujours.
+- que les angles s’ajoutent | On projette des forces.
+= Une équation pour \(x\), une pour \(y\).
+
+? 2 n5 | Peut-on écrire \(R=P\) sur un plan incliné sans frottement ?
++ Non, \(R=P\cos\alpha\)
+- Oui, toujours | Seulement si le plan est horizontal.
+- Oui, si l’objet est lourd | Le poids ne change pas la règle.
+- Non, R est nulle | Le plan soutient l’objet.
+= La réaction est un peu plus petite que le poids.
+
+? 2 n1 | Un livre de 8 N est posé sur une table horizontale. Quelle est la réaction de la table, en newtons ?
+N 8
+= Elle compense le poids.
+
+? 3 n3 | Deux fils tiennent une lampe. On les écarte davantage. Leur tension :
++ augmente
+- diminue | Ils tirent de plus en plus de côté.
+- reste la même | Elle dépend de l’angle.
+- devient nulle | La lampe tomberait.
+= Un fil presque horizontal est très tendu et peut casser.
+
+? 3 n5 | Pour un plan presque horizontal, la tension du fil est presque nulle. Quelle formule convient ?
++ \(T=P\sin\alpha\)
+- \(T=P\cos\alpha\) | Pour \(\alpha=0\), elle donnerait \(T=P\).
+- \(T=P\) | Il faudrait un plan vertical.
+- \(T=\frac P{\sin\alpha}\) | Elle deviendrait énorme.
+= \(\sin0=0\) : c’est un bon contrôle.
+
+@chapitre equilibre-axe | Équilibre autour d’un axe | fiches/seconde-s-physique/equilibre-axe.html | fiches/seconde-s-physique/equilibre-axe.html#entrainement | 
+@notion n1 | L’effet de rotation | 1. L'effet de rotation
+@notion n2 | Le théorème des moments | 2. Le théorème des moments
+@notion n3 | Les leviers | 3. Les trois genres de leviers
+@notion n4 | Poulies et treuils | 5. Poulies et treuils
+@notion n5 | Les formules | Formules à connaître
+
+? 1 n1 | Pour ouvrir une porte facilement, on pousse :
++ loin des gonds
+- près des gonds | L’effort est plus grand.
+- sur les gonds | La porte ne tourne pas.
+- vers le haut | La porte ne tourne pas.
+= Le bras de levier est plus grand.
+
+? 1 n5 | Force 20 N, bras de levier 0,5 m. Quel est le moment, en N·m ?
+N 10
+= \(F\times d\).
+
+? 1 n3 | La brouette est un levier où, au milieu, se trouve :
++ la charge
+- l’axe | C’est la balance.
+- la force de la main | C’est la pince à épiler.
+- rien | La charge est entre la roue et les mains.
+= Levier du deuxième genre.
+
+? 1 n1 | Une force dirigée vers l’axe :
++ ne fait pas tourner
+- fait tourner très vite | Son bras de levier est nul.
+- fait tourner lentement | Son moment est nul.
+- casse toujours l’axe | Ce n’est pas la règle.
+= \(d=0\), donc moment nul.
+
+? 1 n4 | Une poulie fixe sert surtout à :
++ changer la direction de l’effort
+- diviser l’effort par dix | L’effort reste égal au poids.
+- alourdir la charge | Le poids ne change pas.
+- mesurer le temps | Ce n’est pas son rôle.
+= Au puits, on tire vers le bas pour monter le seau.
+
+? 2 n2 | Un enfant de 300 N est à 2 m de l’axe d’une balançoire. À combien de mètres placer un enfant de 400 N ?
+N 1,5
+= \(300\times2=400\times1{,}5\).
+
+? 2 n4 | Une poulie mobile soulève 200 N. Quel effort faut-il, en newtons, sans frottement ?
+N 100
+= L’effort est divisé par deux, mais on tire deux fois plus de corde.
+
+? 2 n2 | À l’équilibre, la somme algébrique des moments est :
++ nulle
+- positive | L’objet tournerait.
+- égale au poids | On compare des moments.
+- toujours de 1 N·m | Elle est nulle.
+= Les deux sens de rotation se compensent.
+
+? 2 n5 | L’unité du moment d’une force est :
++ le newton-mètre
+- le newton par mètre | C’est la raideur d’un ressort.
+- le kilogramme | C’est la masse.
+- le mètre par seconde | C’est la vitesse.
+= On multiplie des newtons par des mètres.
+
+? 2 n3 | Les ciseaux sont un levier où l’axe est :
++ entre les mains et l’objet coupé
+- au bout des lames | L’axe est la vis centrale.
+- dans la main | L’axe est la vis centrale.
+- absent | La vis est l’axe.
+= Levier du premier genre.
+
+? 3 n3 | Une brouette de 600 N a son centre de gravité à 0,5 m de la roue, et les poignées à 1,5 m. Quel effort faut-il, en newtons ?
+N 200
+= \(F\times1{,}5=600\times0{,}5\).
+
+? 3 n4 | Avec un treuil, \(R=40\) cm (manivelle), \(r=10\) cm (tambour) et \(P=200\) N. Quel effort faut-il, en newtons ?
+N 50
+= \(200\times\frac{10}{40}\).
+
+@chapitre mouvement | Le mouvement | fiches/seconde-s-physique/mouvement.html | fiches/seconde-s-physique/mouvement.html#entrainement | 
+@notion n1 | La relativité | 1. La relativité du mouvement
+@notion n2 | Lire un enregistrement | 2. Exploiter un enregistrement
+@notion n3 | Le vecteur vitesse | 3. Le vecteur vitesse
+@notion n4 | Rectiligne uniforme | 4. Le mouvement rectiligne uniforme
+@notion n5 | Circulaire uniforme | 5. Le mouvement circulaire uniforme
+
+? 1 n1 | Le mouvement se décrit toujours par rapport à :
++ un référentiel
+- une couleur | Elle ne compte pas.
+- une masse | Elle ne suffit pas.
+- rien | Il faut un objet de référence.
+= Assis dans un car, on bouge par rapport à la route.
+
+? 1 n4 | Un car roule à 60 km/h pendant 2 h. Combien de km parcourt-il ?
+N 120
+= \(d=v\times t\).
+
+? 1 n2 | Des points régulièrement espacés montrent un mouvement :
++ uniforme
+- accéléré | Ils s’écarteraient.
+- ralenti | Ils se rapprocheraient.
+- nul | Il n’y aurait qu’un point.
+= La vitesse est constante.
+
+? 1 n3 | Le vecteur vitesse est dirigé :
++ dans le sens du mouvement
+- vers le bas toujours | C’est le poids.
+- vers l’arrière | Ce serait le sens contraire.
+- vers le centre de la Terre | C’est le poids.
+= Il est tangent à la trajectoire.
+
+? 1 n5 | L’aiguille des secondes fait un tour en combien de secondes ?
+N 60
+= C’est sa période.
+
+? 2 n4 | 72 km/h font combien de m/s ?
+N 20
+= On divise par 3,6.
+
+? 2 n4 | \(x=5t+3\) (en mètres). Où est le mobile à \(t=2\) s, en mètres ?
+N 13
+= \(5\times2+3\).
+
+? 2 n5 | Une roue fait 5 tours par seconde. Quelle est sa période, en secondes ?
+N 0,2
+= \(T=\frac1f\).
+
+? 2 n5 | Une roue de 0,5 m de rayon tourne à 4 rad/s. Quelle est la vitesse d’un point du bord, en m/s ?
+N 2
+= \(v=R\omega\).
+
+? 2 n1 | Vue du sol, la valve d’une roue de vélo qui roule décrit :
++ une suite d’arches
+- un cercle | C’est vu du cadre.
+- une droite | Elle monte et descend.
+- un point | Elle bouge.
+= La trajectoire dépend du référentiel.
+
+? 3 n4 | Deux villes sont à 270 km. Un car part de l’une à 60 km/h, une voiture de l’autre à 75 km/h, au même instant. Après combien d’heures se croisent-ils ?
+N 2
+= Ils se rapprochent de 135 km chaque heure.
+
+? 3 n3 | Dans un mouvement circulaire uniforme, le vecteur vitesse est-il constant ?
++ Non, sa direction change
+- Oui, car la valeur est constante | Un vecteur a aussi une direction.
+- Oui, car le cercle est fixe | La tangente tourne.
+- Non, sa valeur augmente | Elle reste la même.
+= Uniforme veut dire que seule la valeur est constante.
+
+@chapitre propagation-lumiere | La propagation de la lumière | fiches/seconde-s-physique/propagation-lumiere.html | fiches/seconde-s-physique/propagation-lumiere.html#entrainement | 
+@notion n1 | Faisceaux | 1. Les faisceaux lumineux
+@notion n2 | Les ombres | 2. Les ombres
+@notion n3 | Les éclipses | 3. Les éclipses
+@notion n4 | La chambre noire | 4. La chambre noire
+@notion n5 | La vitesse | 5. La vitesse de la lumière
+
+? 1 n1 | Dans l’air, la lumière se propage :
++ en ligne droite
+- en zigzag | Le milieu est homogène.
+- en cercle | Le milieu est homogène.
+- seulement vers le bas | Elle va dans toutes les directions.
+= Cela explique les ombres.
+
+? 1 n1 | La Lune est une source :
++ secondaire
+- primaire | Elle ne produit pas de lumière.
+- éteinte et invisible | On la voit.
+- artificielle | Elle est naturelle.
+= Elle renvoie la lumière du Soleil.
+
+? 1 n3 | Lors d’une éclipse de Soleil, qui se place au milieu ?
++ La Lune
+- La Terre | C’est l’éclipse de Lune.
+- Le Soleil | Il est au bout.
+- Mars | Elle n’intervient pas.
+= La Lune cache le Soleil.
+
+? 1 n4 | L’image dans une chambre noire est :
++ renversée
+- droite | Les rayons se croisent au trou.
+- invisible | On la voit sur l’écran.
+- toujours en couleurs fausses | Les couleurs sont gardées.
+= Haut et bas, gauche et droite sont échangés.
+
+? 1 n5 | La vitesse de la lumière dans le vide est d’environ :
++ 300 000 km/s
+- 340 m/s | C’est le son.
+- 300 km/h | C’est bien trop peu.
+- 3 000 km/s | C’est cent fois trop peu.
+= Rien ne va plus vite.
+
+? 2 n2 | Une source étendue donne une ombre :
++ aux bords flous
+- parfaitement nette | C’est avec une source ponctuelle.
+- colorée | Ce n’est pas la règle.
+- inexistante | Il y a une ombre et une pénombre.
+= Les bords forment la pénombre.
+
+? 2 n2 | Un bâton de 1 m a une ombre de 0,8 m. Un arbre a une ombre de 20 m au même moment. Quelle est sa hauteur, en mètres ?
+N 25
+= \(20\div0{,}8\).
+
+? 2 n5 | La lumière met environ 500 s pour venir du Soleil. Quelle est la distance, en millions de km ?
+N 150
+= \(300\,000\times500=150\,000\,000\) km.
+
+? 2 n3 | À quelle phase de la Lune une éclipse de Lune se produit-elle ?
++ À la pleine lune
+- À la nouvelle lune | C’est l’éclipse de Soleil.
+- Au premier quartier | Les trois astres ne sont pas alignés.
+- À n’importe quelle phase | Il faut l’alignement.
+= La Terre est entre le Soleil et la Lune.
+
+? 2 n3 | Pour regarder une éclipse de Soleil, il faut :
++ des lunettes spéciales aux normes
+- des lunettes de soleil ordinaires | Elles ne protègent pas assez.
+- rien du tout | La rétine peut être brûlée.
+- des jumelles | Elles concentrent la lumière : très dangereux.
+= Les brûlures de l’œil ne font pas mal, mais peuvent rester.
+
+? 3 n4 | On agrandit le trou d’une chambre noire. L’image devient :
++ plus lumineuse, mais plus floue
+- plus nette et plus sombre | C’est l’inverse.
+- droite | Elle reste renversée.
+- plus nette et plus lumineuse | On perd en netteté.
+= Chaque point donne une tache plus large.
+
+? 3 n3 | Pourquoi n’y a-t-il pas une éclipse chaque mois ?
++ L’orbite de la Lune est inclinée
+- La Lune s’arrête parfois | Elle tourne sans arrêt.
+- Le Soleil s’éteint | Il brille toujours.
+- Les nuages l’empêchent | Ils ne changent pas les astres.
+= Le plus souvent, les trois astres ne sont pas exactement alignés.
+
+@chapitre reflexion | La réflexion | fiches/seconde-s-physique/reflexion.html | fiches/seconde-s-physique/reflexion.html#entrainement | 
+@notion n1 | Les lois | 1. Les lois de la réflexion
+@notion n2 | L’image | 2. L'image donnée par un miroir plan
+@notion n3 | Le champ | 3. Le champ d'un miroir
+@notion n4 | Applications | 4. Applications
+@notion n5 | L’essentiel | À retenir
+
+? 1 n1 | L’angle d’incidence est de 35°. Quel est l’angle de réflexion, en degrés ?
+N 35
+= Ils sont égaux.
+
+? 1 n1 | Les angles se mesurent à partir :
++ de la normale
+- du miroir | C’est l’erreur la plus fréquente.
+- du sol | Ce n’est pas la référence.
+- de l’œil | Ce n’est pas la référence.
+= La normale est perpendiculaire au miroir.
+
+? 1 n2 | Vous êtes à 2 m d’un miroir. À combien de mètres derrière le miroir est votre image ?
+N 2
+= Image et objet sont à la même distance du miroir.
+
+? 1 n2 | L’image dans un miroir plan est :
++ virtuelle
+- réelle | On ne peut pas la recevoir sur un écran.
+- plus grande que l’objet | Elle a la même taille.
+- renversée haut et bas | Elle reste droite.
+= Elle semble être derrière le miroir.
+
+? 1 n5 | Une feuille de papier renvoie la lumière :
++ dans toutes les directions
+- dans une seule direction | C’est un miroir.
+- jamais | On la voit.
+- seulement vers le haut | Elle la diffuse partout.
+= C’est la diffusion.
+
+? 2 n2 | Vous êtes à 2 m d’un miroir. À combien de mètres êtes-vous de votre image ?
+N 4
+= \(2+2\).
+
+? 2 n1 | Un rayon arrive perpendiculairement au miroir. Il :
++ revient sur lui-même
+- traverse | Le miroir le renvoie.
+- part à 90° | L’angle d’incidence est nul.
+- s’arrête | Il est réfléchi.
+= \(i=r=0\).
+
+? 2 n3 | Si l’on s’approche d’un miroir, son champ :
++ s’agrandit
+- diminue | On en voit davantage.
+- ne change pas | Il dépend de la position de l’œil.
+- devient nul | On voit toujours quelque chose.
+= Comme par une fenêtre.
+
+? 2 n4 | Le périscope est fait de :
++ deux miroirs parallèles
+- une loupe seule | Il renvoie la lumière avec des miroirs.
+- un prisme de sel | Ce n’est pas sa composition.
+- une pile | Il n’en a pas besoin.
+= Il permet de voir par-dessus un obstacle.
+
+? 2 n2 | Pourquoi écrit-on AMBULANCE à l’envers sur certains véhicules ?
++ Pour qu’on le lise bien dans un rétroviseur
+- Par erreur | C’est voulu.
+- Pour faire joli | Le but est pratique.
+- Pour les gauchers | Ce n’est pas la raison.
+= Le miroir échange la gauche et la droite.
+
+? 3 n4 | Vous mesurez 1,70 m. Quelle hauteur minimale de miroir faut-il pour se voir en entier, en mètres ?
+N 0,85
+= La moitié de sa taille, à toute distance.
+
+? 3 n1 | On fait tourner un miroir de 10°. De combien de degrés tourne le rayon réfléchi ?
+N 20
+= Du double.
+
+@chapitre refraction-dispersion | Réfraction et dispersion | fiches/seconde-s-physique/refraction-dispersion.html | fiches/seconde-s-physique/refraction-dispersion.html#entrainement | 
+@notion n1 | La réfraction | 1. La réfraction
+@notion n2 | La réflexion totale | 2. La réflexion totale
+@notion n3 | Le prisme | 3. Le prisme et la dispersion
+@notion n4 | La couleur des objets | 4. La couleur des objets
+@notion n5 | L’essentiel | À retenir
+
+? 1 n1 | Un bâton plongé dans l’eau paraît :
++ brisé
+- plus lourd | On parle de ce que l’on voit.
+- transparent | Ce n’est pas l’effet.
+- plus long hors de l’eau | Seule la partie dans l’eau paraît déplacée.
+= La lumière change de direction en sortant de l’eau.
+
+? 1 n3 | Un prisme sépare la lumière blanche en :
++ plusieurs couleurs
+- deux ombres | Ce n’est pas l’effet.
+- rouge seulement | Il y a toutes les couleurs.
+- rien | On voit un spectre.
+= C’est la dispersion.
+
+? 1 n3 | L’arc-en-ciel est dû :
++ aux gouttes de pluie
+- au sable | Il ne disperse pas ainsi.
+- à la Lune | La lumière vient du Soleil.
+- au tonnerre | C’est un bruit.
+= Elles jouent le rôle de petits prismes.
+
+? 1 n5 | L’indice de l’eau est d’environ :
++ 1,33
+- 0,5 | Un indice est au moins 1.
+- 10 | C’est bien trop grand.
+- 2,42 | C’est le diamant.
+= Air : 1 ; eau : 1,33 ; verre : 1,5.
+
+? 1 n4 | Un objet noir au soleil :
++ chauffe davantage
+- reste froid | Il absorbe presque toute la lumière.
+- renvoie toute la lumière | C’est le blanc.
+- devient blanc | Sa couleur ne change pas.
+= Il absorbe presque toutes les couleurs.
+
+? 2 n1 | En passant de l’air dans l’eau, le rayon :
++ se rapproche de la normale
+- s’éloigne de la normale | C’est de l’eau vers l’air.
+- s’arrête | Il traverse.
+- revient en arrière | Seule une petite partie est réfléchie.
+= L’eau est plus réfringente.
+
+? 2 n3 | Quelle couleur est la plus déviée par un prisme ?
++ Le violet
+- Le rouge | C’est la moins déviée.
+- Le vert | Il est au milieu.
+- Le jaune | Il est vers le rouge.
+= L’indice du verre est plus grand pour le violet.
+
+? 2 n2 | La fibre optique utilise :
++ la réflexion totale
+- l’ombre | Ce n’est pas le principe.
+- l’évaporation | Ce n’est pas le principe.
+- l’aimantation | Ce n’est pas le principe.
+= La lumière reste enfermée dans la fibre.
+
+? 2 n1 | Un rayon arrive perpendiculairement à la surface de l’eau. Il :
++ n’est pas dévié
+- est dévié de 45° | L’angle d’incidence est nul.
+- est totalement réfléchi | Il entre dans l’eau.
+- devient rouge | Sa couleur ne change pas.
+= \(\sin0=0\).
+
+? 2 n4 | Une feuille verte, éclairée en lumière blanche, diffuse surtout :
++ le vert
+- le rouge | Elle l’absorbe.
+- rien | On la verrait noire.
+- toutes les couleurs | Elle serait blanche.
+= On voit la couleur qu’elle renvoie.
+
+? 3 n4 | Éclairé seulement en lumière rouge, un objet vert paraît :
++ noir
+- vert | Il n’y a pas de vert à renvoyer.
+- rouge vif | Il absorbe le rouge.
+- blanc | Il ne renvoie presque rien.
+= Il ne reçoit aucune lumière qu’il puisse diffuser.
+
+? 3 n2 | La réflexion totale est-elle possible de l’air vers l’eau ?
++ Non, il faut aller du milieu le plus réfringent vers le moins réfringent
+- Oui, toujours | L’air est le moins réfringent.
+- Oui, avec un grand angle | Le rayon entre toujours dans l’eau.
+- Non, car l’eau est froide | La température n’est pas la raison.
+= De l’eau vers l’air, elle existe.
+
+@chapitre melanges-corps-purs | Mélanges et corps purs | fiches/seconde-s-physique/melanges-corps-purs.html | fiches/seconde-s-physique/melanges-corps-purs.html#entrainement | 
+@notion n1 | Classer | 1. Classer la matière
+@notion n2 | De l’eau boueuse à l’eau pure | 2. De l'eau boueuse à l'eau pure
+@notion n3 | Reconnaître un corps pur | 3. Reconnaître un corps pur
+@notion n4 | L’électrolyse de l’eau | 4. Corps simple ou composé : l'électrolyse de l'eau
+@notion n5 | L’air | 5. L'air, un mélange homogène
+
+? 1 n1 | L’eau et l’huile sont :
++ non miscibles
+- miscibles | L’huile flotte au-dessus.
+- identiques | Ce sont deux liquides différents.
+- des métaux | Ce sont des liquides.
+= On voit deux couches.
+
+? 1 n1 | Lequel est un corps pur simple ?
++ Le dioxygène \(O_2\)
+- L’eau \(H_2O\) | Elle contient deux éléments.
+- Le dioxyde de carbone \(CO_2\) | Il contient deux éléments.
+- L’air | C’est un mélange.
+= Un seul élément : l’oxygène.
+
+? 1 n2 | Pour séparer des liquides miscibles, on utilise :
++ la distillation
+- la filtration | Le filtre laisse passer les deux.
+- l’aimant | Il n’attire pas les liquides courants.
+- le tamis | Il sépare des solides.
+= Leurs températures d’ébullition sont différentes.
+
+? 1 n3 | Pendant la fusion de la glace pure, la température est de :
++ 0 °C et ne change pas
+- 0 °C puis monte | Elle attend la fin de la fusion.
+- 100 °C | C’est l’ébullition.
+- 37 °C | C’est celle du corps humain.
+= C’est un palier.
+
+? 1 n5 | L’air contient environ quel pourcentage de dioxygène ?
+N 21
+= Et environ 78 % de diazote.
+
+? 2 n4 | On obtient 30 mL de dihydrogène par électrolyse de l’eau. Combien de mL de dioxygène ?
+N 15
+= La moitié.
+
+? 2 n4 | L’électrolyse montre que l’eau est un corps :
++ composé
+- simple | On obtient deux gaz différents.
+- mélangé | C’est un corps pur.
+- radioactif | Ce n’est pas le cas.
+= Elle est faite d’hydrogène et d’oxygène.
+
+? 2 n2 | Le liquide recueilli à la fin d’une distillation est :
++ le distillat
+- le filtrat | Il a traversé un filtre.
+- le résidu | C’est ce qui reste.
+- le réactif | C’est pour une réaction.
+= L’eau distillée en est un.
+
+? 2 n5 | Dans 50 L d’air, combien y a-t-il de litres de dioxygène, en prenant un cinquième ?
+N 10
+= \(50\div5\).
+
+? 2 n1 | Comment séparer les couleurs d’une encre ?
++ Par chromatographie
+- Par décantation | Les colorants sont dissous.
+- Avec un aimant | Ils ne sont pas attirés.
+- Par tamisage | Ce sont des liquides.
+= Chaque colorant monte à sa vitesse.
+
+? 3 n3 | Un liquide bout à 100 °C puis la température monte à 103 °C pendant l’ébullition. C’est :
++ un mélange, comme l’eau salée
+- de l’eau pure | Elle resterait à 100 °C.
+- de la glace | Elle est solide.
+- un corps simple | Il aurait un palier.
+= Pas de palier : ce n’est pas un corps pur.
+
+? 3 n2 | On a du sable, du sel et de la limaille. Dans quel ordre les sépare-t-on ?
++ Aimant, eau, filtration, évaporation
+- Évaporation, aimant, filtration | Il n’y a pas encore d’eau.
+- Filtration, aimant, évaporation | Il faut d’abord dissoudre le sel.
+- Chromatographie seulement | Elle sépare des colorants.
+= Le sel dissous traverse le filtre, puis revient quand l’eau part.
+
+@chapitre atomes-classification | L’atome et la classification | fiches/seconde-s-physique/atomes-classification.html | fiches/seconde-s-physique/atomes-classification.html#entrainement | 
+@notion n1 | L’atome | 1. La structure de l'atome
+@notion n2 | L’élément | 2. L'élément chimique
+@notion n3 | Les électrons | 3. La répartition des électrons
+@notion n4 | Le tableau périodique | 4. La classification périodique
+@notion n5 | Les ions | 5. La règle de l'octet et les ions
+
+? 1 n1 | Un atome est électriquement :
++ neutre
+- positif | Il a autant d’électrons que de protons.
+- négatif | Il a autant de protons que d’électrons.
+- variable | C’est l’ion qui est chargé.
+= Protons et électrons se compensent.
+
+? 1 n2 | Le numéro atomique Z est le nombre de :
++ protons
+- neutrons | C’est \(A-Z\).
+- nucléons | C’est \(A\).
+- molécules | Ce n’est pas le sens.
+= Il définit l’élément.
+
+? 1 n1 | \(^{27}_{13}\text{Al}\) : combien y a-t-il de neutrons ?
+N 14
+= \(27-13\).
+
+? 1 n3 | Combien d’électrons au plus la couche K contient-elle ?
+N 2
+= Et la couche L, 8.
+
+? 1 n4 | Les éléments d’une même colonne ont :
++ des propriétés voisines
+- la même masse | Elle augmente vers le bas.
+- le même nom | Chacun a le sien.
+- le même nombre de protons | Ce serait le même élément.
+= Ils ont le même nombre d’électrons externes.
+
+? 2 n3 | Le chlore a \(Z=17\). Combien d’électrons a-t-il sur sa couche externe ?
+N 7
+= \(2+8+7\).
+
+? 2 n5 | L’atome de sodium (\(Z=11\)) donne l’ion :
++ \(Na^+\)
+- \(Na^-\) | Il perd son électron externe.
+- \(Na^{2+}\) | Il n’a qu’un électron externe.
+- \(Na^{7-}\) | Il perd plus facilement un électron.
+= Il garde alors 8 électrons externes.
+
+? 2 n2 | Deux isotopes ont :
++ le même nombre de protons, pas de neutrons
+- le même nombre de neutrons, pas de protons | Ce seraient deux éléments.
+- la même masse | Leurs neutrons sont différents.
+- des noms différents d’éléments | C’est le même élément.
+= Carbone 12 et carbone 14.
+
+? 2 n4 | Les gaz rares réagissent très peu parce que :
++ leur couche externe est complète
+- ils sont très lourds | L’hélium est très léger.
+- ils n’ont pas d’électrons | Ils en ont.
+- ils sont liquides | Ce sont des gaz.
+= Hélium, néon, argon.
+
+? 2 n5 | L’ion \(O^{2-}\) (\(Z=8\)) a combien d’électrons ?
+N 10
+= \(8+2\).
+
+? 3 n4 | Un atome a pour formule électronique \(K^2L^8M^2\). Il est :
++ sur la 3e ligne, dans la colonne II
+- sur la 2e ligne, dans la colonne III | On compte les couches pour la ligne.
+- sur la 2e ligne, dans la colonne VIII | On regarde la dernière couche.
+- sur la 3e ligne, dans la colonne VIII | Il a 2 électrons externes.
+= C’est le magnésium.
+
+? 3 n2 | Le cuivre rouge, l’oxyde de cuivre noir et la solution bleue ont en commun :
++ l’élément cuivre
+- leur couleur | Elle est différente.
+- leur charge | Seuls les ions sont chargés.
+- leur état | Certains sont solides, l’autre liquide.
+= L’élément se conserve dans les réactions.
+
+@chapitre liaisons-chimiques | Les liaisons chimiques | fiches/seconde-s-physique/liaisons-chimiques.html | fiches/seconde-s-physique/liaisons-chimiques.html#entrainement | 
+@notion n1 | La liaison covalente | 1. La liaison covalente
+@notion n2 | Le schéma de Lewis | 2. Écrire un schéma de Lewis
+@notion n3 | La liaison ionique | 3. La liaison ionique
+@notion n4 | Comparer les corps | 4. Comparer les types de corps
+@notion n5 | L’essentiel | À retenir
+
+? 1 n1 | Dans une liaison covalente, deux atomes :
++ mettent en commun des électrons
+- échangent leurs noyaux | Les noyaux ne bougent pas.
+- se repoussent | Ils restent liés.
+- perdent leurs protons | Le noyau ne change pas.
+= Un doublet partagé forme une liaison.
+
+? 1 n2 | Combien de liaisons l’hydrogène forme-t-il ?
+N 1
+= Il a un seul électron.
+
+? 1 n2 | Combien de liaisons le carbone forme-t-il ?
+N 4
+= Comme dans le méthane \(CH_4\).
+
+? 1 n3 | Le sel de cuisine est un composé :
++ ionique
+- métallique | Il ne brille pas et casse net.
+- moléculaire | Il est fait d’ions.
+- simple | Il contient deux éléments.
+= \(Na^+\) et \(Cl^-\) s’attirent.
+
+? 1 n4 | Quel type de corps conduit le courant à l’état solide ?
++ Un métal
+- Le sucre | Il est moléculaire.
+- Le sel solide | Ses ions sont bloqués.
+- Le bois sec | C’est un isolant.
+= Grâce à ses électrons libres.
+
+? 2 n1 | La molécule de diazote \(N_2\) a une liaison :
++ triple
+- simple | C’est \(H_2\) ou \(Cl_2\).
+- double | C’est \(O_2\).
+- ionique | Ce sont deux atomes identiques.
+= L’azote forme 3 liaisons.
+
+? 2 n3 | Quelle formule obtient-on avec \(Ca^{2+}\) et \(Cl^-\) ?
++ \(CaCl_2\)
+- \(CaCl\) | La charge totale ne serait pas nulle.
+- \(Ca_2Cl\) | La charge totale ne serait pas nulle.
+- \(CaCl_3\) | Il y aurait trop de charges négatives.
+= Deux ions chlorure pour un ion calcium.
+
+? 2 n5 | Les atomes s’unissent pour :
++ avoir une couche externe complète
+- devenir plus lourds | Ce n’est pas la raison.
+- changer de noyau | Le noyau ne change pas.
+- perdre leur nom | L’élément est conservé.
+= C’est la règle de l’octet.
+
+? 2 n4 | Le sel conduit le courant quand il est :
++ fondu ou dissous dans l’eau
+- bien sec | Ses ions sont bloqués.
+- très froid | Ses ions sont bloqués.
+- toujours | Solide, il est isolant.
+= Ses ions peuvent alors se déplacer.
+
+? 2 n1 | La molécule d’eau a une forme :
++ coudée
+- droite | C’est \(CO_2\).
+- ronde | Ce n’est pas la description.
+- en étoile | Elle n’a que trois atomes.
+= L’angle est d’environ 105°.
+
+? 3 n3 | Quelle formule obtient-on avec \(Al^{3+}\) et \(O^{2-}\) ?
++ \(Al_2O_3\)
+- \(AlO\) | \(3-2=1\) : ce n’est pas neutre.
+- \(Al_3O_2\) | \(9-4=5\) : ce n’est pas neutre.
+- \(AlO_3\) | \(3-6=-3\) : ce n’est pas neutre.
+= \(2\times3=3\times2\).
+
+? 3 n5 | Deux corps ont la même formule brute \(C_2H_6O\), mais des liaisons différentes. Ce sont :
++ des isomères
+- des isotopes | Ce mot s’emploie pour des atomes.
+- des ions | Ils sont neutres.
+- le même corps | Leurs propriétés sont différentes.
+= L’éthanol et le méthoxyméthane.
+
+@chapitre mole | La mole | fiches/seconde-s-physique/mole.html | fiches/seconde-s-physique/mole.html#entrainement | 
+@notion n1 | Pourquoi la mole | 1. Pourquoi la mole ?
+@notion n2 | La masse molaire | 2. Calculer une masse molaire
+@notion n3 | Passer d’une grandeur à l’autre | 3. Passer d'une grandeur à l'autre
+@notion n4 | Les gaz | 4. Les gaz
+@notion n5 | Composition | 5. Composition centésimale et formule
+
+? 1 n1 | La mole sert à :
++ compter des particules par paquets
+- mesurer une longueur | C’est le mètre.
+- mesurer une durée | C’est la seconde.
+- peser un camion | C’est la tonne.
+= Comme on compte les œufs par plateaux.
+
+? 1 n2 | Quelle est la masse molaire de l’eau \(H_2O\), en g/mol ? (H : 1 ; O : 16)
+N 18
+= \(2+16\).
+
+? 1 n3 | La relation entre \(n\), \(m\) et \(M\) est :
++ \(n=\frac mM\)
+- \(n=m\times M\) | On divise.
+- \(n=\frac Mm\) | C’est l’inverse.
+- \(n=m+M\) | On divise.
+= Masse en grammes, masse molaire en g/mol.
+
+? 1 n3 | Combien de moles y a-t-il dans 24 g de carbone ? (C : 12)
+N 2
+= \(24\div12\).
+
+? 1 n4 | À 0 °C et sous pression normale, une mole de gaz occupe environ :
++ 22,4 L
+- 1 L | C’est bien trop peu.
+- 18 L | 18 g est la masse d’une mole d’eau.
+- 224 L | C’est dix fois trop.
+= C’est vrai pour tous les gaz.
+
+? 2 n2 | Quelle est la masse molaire du dioxyde de carbone, en g/mol ? (C : 12 ; O : 16)
+N 44
+= \(12+2\times16\).
+
+? 2 n3 | Quelle est la masse de 0,5 mol d’eau, en grammes ? (\(M=18\) g/mol)
+N 9
+= \(0{,}5\times18\).
+
+? 2 n4 | Quel volume occupent 2 mol de gaz, en litres, dans les conditions normales ?
+N 44,8
+= \(2\times22{,}4\).
+
+? 2 n4 | Le dioxyde de carbone (\(M=44\) g/mol), comparé à l’air (29), est :
++ plus lourd : il s’accumule en bas
+- plus léger : il monte | \(44>29\).
+- de même densité | \(44\ne29\).
+- liquide | C’est un gaz.
+= Danger au fond des puits et des caves.
+
+? 2 n1 | Une mole contient combien de particules, environ ?
++ \(6{,}02\times10^{23}\)
+- \(6{,}02\times10^{-23}\) | L’exposant est positif.
+- \(1\,000\) | C’est bien trop peu.
+- \(22{,}4\) | C’est un volume en litres.
+= Constante d’Avogadro.
+
+? 3 n5 | Quel est le pourcentage en masse de carbone dans \(CH_4\) ? (C : 12 ; H : 1)
+N 75
+= \(\frac{12}{16}\times100\).
+
+? 3 n4 | On sent une fuite de gaz butane. Que faut-il faire ?
++ Ouvrir, ne rien allumer et ne toucher aucun interrupteur
+- Allumer la lumière pour chercher | Une étincelle peut tout faire exploser.
+- Craquer une allumette | Le gaz peut exploser.
+- Fermer les fenêtres | Le gaz doit sortir.
+= Plus lourd que l’air, il reste au ras du sol.
+
+@chapitre reactions-chimiques | Les réactions chimiques | fiches/seconde-s-physique/reactions-chimiques.html | fiches/seconde-s-physique/reactions-chimiques.html#entrainement | 
+@notion n1 | Reconnaître | 1. Reconnaître une réaction chimique
+@notion n2 | Équilibrer | 2. Équilibrer une équation-bilan
+@notion n3 | Le bilan molaire | 3. Le bilan molaire
+@notion n4 | Le réactif limitant | 4. Le réactif limitant
+@notion n5 | Le charbon de bois | 5. Danger du charbon de bois
+
+? 1 n1 | Laquelle est une réaction chimique ?
++ La rouille du fer
+- La fonte de la glace | L’eau reste de l’eau.
+- La dissolution du sel | On peut le récupérer.
+- La casse d’un verre | C’est toujours du verre.
+= De nouvelles substances se forment.
+
+? 1 n1 | Les corps qui disparaissent pendant une réaction sont :
++ les réactifs
+- les produits | Ils apparaissent.
+- les solvants | Ce n’est pas leur rôle.
+- les catalyseurs | Ils sont retrouvés à la fin.
+= On les écrit à gauche de la flèche.
+
+? 1 n2 | Dans une équation équilibrée, chaque élément a :
++ le même nombre d’atomes des deux côtés
+- plus d’atomes à droite | Rien ne se crée.
+- plus d’atomes à gauche | Rien ne se perd.
+- un seul atome | Il peut en avoir plusieurs.
+= Les atomes se réarrangent.
+
+? 1 n5 | Quel gaz mortel un fourneau produit-il dans une pièce fermée ?
++ Le monoxyde de carbone
+- Le diazote | Il est dans l’air normal.
+- La vapeur d’eau | Elle n’est pas toxique.
+- Le dioxygène | On en a besoin pour respirer.
+= Sans odeur ni couleur.
+
+? 1 n3 | \(2H_2+O_2\to2H_2O\). Avec 2 mol de \(H_2\), combien de moles de \(O_2\) faut-il ?
+N 1
+= On lit les coefficients.
+
+? 2 n2 | \(CH_4+\,…\,O_2\to CO_2+2H_2O\). Quel coefficient manque ?
+N 2
+= À droite : \(2+2=4\) atomes d’oxygène.
+
+? 2 n3 | \(2H_2+O_2\to2H_2O\). Avec 6 mol de \(H_2\) et assez de dioxygène, combien de moles d’eau obtient-on ?
+N 6
+= Même coefficient : même quantité.
+
+? 2 n4 | Le réactif limitant est celui :
++ qui est épuisé le premier
+- qui reste à la fin | Il est en excès.
+- qui coûte le plus cher | Le prix ne compte pas.
+- qui se forme | C’est un produit.
+= Il fixe la quantité de produit.
+
+? 2 n4 | \(Fe+S\to FeS\). On a 0,1 mol de fer et 0,3 mol de soufre. Quel est le réactif limitant ?
++ Le fer
+- Le soufre | Il en reste 0,2 mol.
+- Aucun | Les quantités sont différentes.
+- Le sulfure de fer | C’est le produit.
+= Ils réagissent mole à mole.
+
+? 2 n5 | Une personne a mal à la tête et des vertiges près d’un fourneau allumé. Que faire d’abord ?
++ La sortir à l’air libre
+- La laisser dormir | Elle peut mourir.
+- Fermer la porte | Il faut de l’air.
+- Rajouter du charbon | Le danger augmente.
+= Puis appeler les secours.
+
+? 3 n3 | Combien de litres d’air faut-il pour brûler 1 L de méthane, si \(CH_4\) demande 2 L de dioxygène et si l’air en contient un cinquième ?
+N 10
+= \(2\times5\).
+
+? 3 n4 | 5,6 g de fer réagissent entièrement avec 3,2 g de soufre. Quelle masse de sulfure de fer obtient-on, en grammes ?
+N 8,8
+= La masse se conserve.
+
+@chapitre solutions-aqueuses | Les solutions aqueuses | fiches/seconde-s-physique/solutions-aqueuses.html | fiches/seconde-s-physique/solutions-aqueuses.html#entrainement | 
+@notion n1 | La dissolution | 1. La dissolution
+@notion n2 | Les ions | 2. Calculer les concentrations des ions
+@notion n3 | Préparer par dissolution | 3. Préparer une solution par dissolution
+@notion n4 | La dilution | 4. Préparer une solution par dilution
+@notion n5 | Les formules | Formules à connaître
+
+? 1 n1 | Dans une solution aqueuse, le solvant est :
++ l’eau
+- le sel | C’est un soluté.
+- le sucre | C’est un soluté.
+- l’huile | « Aqueuse » veut dire « dans l’eau ».
+= Le soluté est dissous dedans.
+
+? 1 n5 | La concentration molaire est :
++ \(C=\frac nV\)
+- \(C=n\times V\) | On divise.
+- \(C=\frac Vn\) | C’est l’inverse.
+- \(C=m\times V\) | On divise des moles par des litres.
+= En mol/L.
+
+? 1 n5 | On dissout 0,5 mol pour faire 2 L. Quelle est la concentration, en mol/L ?
+N 0,25
+= \(0{,}5\div2\).
+
+? 1 n1 | Une solution qui ne peut plus dissoudre de sel est :
++ saturée
+- diluée | Elle en contient peu.
+- pure | Elle contient du sel.
+- neutre | Ce mot parle du pH ou de la charge.
+= Le sel ajouté reste au fond.
+
+? 1 n4 | Diluer, c’est ajouter :
++ de l’eau
+- du sel | On concentrerait.
+- de l’acide | Ce n’est pas diluer.
+- du sable | Il ne se dissout pas.
+= La quantité de soluté ne change pas.
+
+? 2 n2 | \(CaCl_2\) à 0,2 mol/L. Quelle est la concentration en ions \(Cl^-\), en mol/L ?
+N 0,4
+= Deux ions chlorure par formule.
+
+? 2 n3 | Quelle masse de sel (\(M=58{,}5\) g/mol) faut-il pour 1 L à 2 mol/L, en grammes ?
+N 117
+= \(2\times58{,}5\).
+
+? 2 n4 | On a 100 mL à 1 mol/L. On complète à 500 mL. Quelle est la nouvelle concentration, en mol/L ?
+N 0,2
+= Volume 5 fois plus grand, concentration 5 fois plus petite.
+
+? 2 n1 | L’eau sucrée ne conduit presque pas le courant parce que :
++ le sucre reste en molécules, sans ions
+- le sucre est blanc | La couleur ne compte pas.
+- le sucre est lourd | La masse ne compte pas.
+- l’eau a disparu | Elle est toujours là.
+= Il faut des ions pour transporter les charges.
+
+? 2 n2 | Une solution est toujours électriquement :
++ neutre
+- positive | Les ions négatifs compensent.
+- négative | Les ions positifs compensent.
+- chargée au hasard | Les charges s’équilibrent.
+= C’est l’électroneutralité.
+
+? 3 n4 | On veut 500 mL à 0,1 mol/L à partir d’une solution à 2 mol/L. Quel volume prélever, en mL ?
+N 25
+= \(\frac{0{,}1\times500}2\).
+
+? 3 n3 | Un élève verse 1 L d’eau sur le sel au lieu de compléter jusqu’à 1 L. La concentration est :
++ un peu fausse, car le volume de la solution n’est pas exactement 1 L
+- juste, c’est pareil | On divise par le volume de la solution.
+- nulle | Le sel est dissous.
+- deux fois plus grande | L’erreur est faible.
+= On dissout d’abord, puis on complète jusqu’au trait.
+
+@chapitre solution-acide | Les solutions acides | fiches/seconde-s-physique/solution-acide.html | fiches/seconde-s-physique/solution-acide.html#entrainement | 
+@notion n1 | Le jet d’eau | 1. L'expérience du jet d'eau
+@notion n2 | Tests | 2. Tests d'identification
+@notion n3 | Action sur les métaux | 3. Action sur les métaux
+@notion n4 | Action sur le calcaire | 4. Action sur le calcaire
+@notion n5 | La sécurité | 5. Les acides autour de nous et la sécurité
+
+? 1 n2 | Une solution acide a un pH :
++ inférieur à 7
+- supérieur à 7 | Elle serait basique.
+- égal à 7 | Elle serait neutre.
+- égal à 14 | Elle serait très basique.
+= À 25 °C.
+
+? 1 n2 | Dans un acide, le BBT devient :
++ jaune
+- bleu | C’est dans une base.
+- vert | C’est en milieu neutre.
+- rouge | C’est l’hélianthine.
+= Jaune : acide.
+
+? 1 n3 | L’acide chlorhydrique sur le zinc dégage :
++ du dihydrogène
+- du dioxygène | Ce n’est pas le gaz formé.
+- du diazote | Ce n’est pas le gaz formé.
+- du dichlore | Ce n’est pas le gaz formé.
+= Il fait une petite détonation à la flamme.
+
+? 1 n4 | L’acide sur le calcaire dégage :
++ du dioxyde de carbone
+- du dihydrogène | C’est avec un métal.
+- du dioxygène | Ce n’est pas le gaz formé.
+- rien | On voit des bulles.
+= Il trouble l’eau de chaux.
+
+? 1 n5 | Quel fruit contient un acide ?
++ Le citron
+- Aucun | Beaucoup de fruits sont acides.
+- Le savon | Ce n’est pas un fruit, et il est basique.
+- La cendre | Ce n’est pas un fruit, et elle est basique.
+= Le tamarin aussi.
+
+? 2 n3 | Quel métal n’est pas attaqué par l’acide chlorhydrique ?
++ Le cuivre
+- Le zinc | La réaction est vive.
+- Le fer | Il est attaqué lentement.
+- L’aluminium | Il est attaqué après un moment.
+= L’argent et l’or non plus.
+
+? 2 n1 | Dans l’expérience du jet d’eau, l’eau monte parce que le gaz HCl :
++ se dissout très vite dans l’eau
+- est très chaud | Ce n’est pas la cause.
+- est plus lourd que l’eau | C’est un gaz.
+- brûle | Il ne brûle pas ici.
+= La pression baisse dans le ballon.
+
+? 2 n5 | Pour diluer un acide concentré, on verse :
++ l’acide dans l’eau
+- l’eau dans l’acide | Il peut y avoir des projections brûlantes.
+- l’acide dans la Javel | Un gaz toxique se dégage.
+- l’acide dans la main | C’est très dangereux.
+= Lentement, avec gants et lunettes.
+
+? 2 n2 | Le nitrate d’argent donne avec les ions chlorure un précipité :
++ blanc qui noircit à la lumière
+- bleu | C’est le cuivre avec la soude.
+- rouille | C’est le fer III avec la soude.
+- vert | C’est le fer II avec la soude.
+= C’est le chlorure d’argent.
+
+? 2 n5 | De l’acide touche la peau. Que faire d’abord ?
++ Rincer longtemps à l’eau
+- Frotter avec du sable | On blesse davantage la peau.
+- Attendre | L’acide continue d’attaquer.
+- Mettre de la soude | Elle brûle aussi.
+= Au moins 15 minutes, puis consulter.
+
+? 3 n3 | \(Zn+2H^+\to Zn^{2+}+H_2\). Avec 0,02 mol de zinc, combien de moles de \(H^+\) faut-il ?
+N 0,04
+= Deux fois plus.
+
+? 3 n4 | Pourquoi le vinaigre enlève-t-il le dépôt blanc d’une bouilloire ?
++ Son acide attaque le calcaire
+- Il est très chaud | Il agit aussi à froid.
+- Il le peint | Le dépôt disparaît vraiment.
+- Il contient du savon | Ce n’est pas le cas.
+= Avec un dégagement de dioxyde de carbone.
+
+@chapitre solution-basique | Les solutions basiques | fiches/seconde-s-physique/solution-basique.html | fiches/seconde-s-physique/solution-basique.html#entrainement | 
+@notion n1 | La soude | 1. La soude et sa solution
+@notion n2 | Identifier des métaux | 2. L'identification des ions métalliques
+@notion n3 | Acide et base | 3. La réaction entre un acide fort et une base forte
+@notion n4 | La sécurité | 4. Les bases autour de nous et la sécurité
+@notion n5 | L’essentiel | À retenir
+
+? 1 n5 | Une solution basique contient en excès des ions :
++ \(HO^-\)
+- \(H_3O^+\) | C’est une solution acide.
+- \(Na^+\) | Il ne rend pas basique.
+- \(Cl^-\) | Il ne rend pas basique.
+= Les ions hydroxyde.
+
+? 1 n5 | La phénolphtaléine devient, dans une base :
++ rose
+- jaune | Ce n’est pas sa couleur.
+- noire | Ce n’est pas sa couleur.
+- incolore | C’est en milieu acide ou neutre.
+= Pour un pH plus grand que 8,2 environ.
+
+? 1 n1 | La soude sert à fabriquer :
++ du savon
+- du sucre | Il vient d’une plante.
+- de l’essence | Elle vient du pétrole.
+- du verre de montre seulement | Ce n’est pas son usage connu.
+= Avec de l’huile, comme celle de palme ou de karité.
+
+? 1 n4 | Où faut-il garder un déboucheur ?
++ Dans son flacon d’origine, hors de portée des enfants
+- Dans une bouteille de boisson | Un enfant pourrait le boire et mourir.
+- Près de la nourriture | On pourrait se tromper.
+- Ouvert sur une table | C’est dangereux.
+= La soude brûle gravement.
+
+? 1 n3 | Un acide et une base mélangés :
++ réagissent en dégageant de la chaleur
+- gèlent | Le mélange chauffe.
+- ne réagissent jamais | Les ions se combinent.
+- deviennent toujours du métal | Il se forme de l’eau.
+= C’est la neutralisation.
+
+? 2 n2 | La soude donne avec les ions cuivre II un précipité :
++ bleu
+- vert | C’est le fer II.
+- rouille | C’est le fer III.
+- noir | Ce n’est pas la bonne couleur.
+= C’est l’hydroxyde de cuivre.
+
+? 2 n2 | Un précipité rouille avec la soude révèle l’ion :
++ \(Fe^{3+}\)
+- \(Fe^{2+}\) | Il donne du vert.
+- \(Cu^{2+}\) | Il donne du bleu.
+- \(Zn^{2+}\) | Il donne du blanc.
+= Rouille comme le fer oxydé.
+
+? 2 n3 | \(H_3O^++HO^-\to\)
++ \(2H_2O\)
+- \(H_2+O_2\) | Aucun gaz ne se dégage.
+- \(NaCl\) | Ces ions sont spectateurs.
+- \(HCl\) | Ce n’est pas le produit.
+= Il se forme de l’eau.
+
+? 2 n3 | 20 mL d’acide à 0,1 mol/L sont neutralisés par 10 mL de soude. Quelle est la concentration de la soude, en mol/L ?
+N 0,2
+= \(C_aV_a=C_bV_b\).
+
+? 2 n4 | De la soude touche la peau, sans douleur. Que faire ?
++ Rincer longtemps à l’eau quand même
+- Rien, puisque cela ne fait pas mal | La brûlure peut être profonde.
+- Souffler dessus | Cela n’enlève rien.
+- Mettre de l’acide | Il brûle aussi.
+= La douleur peut venir plus tard ; il faut consulter.
+
+? 3 n1 | Pourquoi garde-t-on la soude dans un flacon bien fermé ?
++ Elle absorbe l’eau et le dioxyde de carbone de l’air
+- Elle s’envole | C’est un solide.
+- Elle brille | Ce n’est pas la raison.
+- Elle gèle | Ce n’est pas la raison.
+= Les pastilles deviennent collantes.
+
+? 3 n4 | Pourquoi ne pas mettre de soude dans une marmite en aluminium ?
++ Elle attaque l’aluminium
+- Elle le rend plus brillant et solide | Elle le ronge.
+- Elle devient du sucre | Ce n’est pas possible.
+- Elle ne se dissout pas | Elle se dissout très bien.
+= La marmite serait percée.
+
+@chapitre ph-indicateurs | Le pH et les indicateurs | fiches/seconde-s-physique/ph-indicateurs.html | fiches/seconde-s-physique/ph-indicateurs.html#entrainement | 
+@notion n1 | L’échelle de pH | 1. L'échelle de pH
+@notion n2 | Calculer un pH | 2. Calculer un pH
+@notion n3 | Les indicateurs | 3. Encadrer un pH avec des indicateurs
+@notion n4 | La dilution | 4. L'effet de la dilution
+@notion n5 | L’importance du pH | 5. L'importance du pH
+
+? 1 n1 | Quel pH est le plus acide ?
++ 2
+- 5 | 2 est plus petit.
+- 7 | C’est neutre.
+- 11 | C’est basique.
+= Plus le pH est petit, plus la solution est acide.
+
+? 1 n1 | Une solution de pH 7 à 25 °C est :
++ neutre
+- acide | Il faudrait moins de 7.
+- basique | Il faudrait plus de 7.
+- dangereuse | L’eau pure a ce pH.
+= Autant d’ions \(H_3O^+\) que d’ions \(HO^-\).
+
+? 1 n3 | Le BBT est bleu. La solution est :
++ basique
+- acide | Il serait jaune.
+- neutre | Il serait vert.
+- impossible à connaître | La couleur le dit.
+= Au-dessus de pH 7,6.
+
+? 1 n3 | L’appareil qui mesure le pH avec précision est :
++ le pH-mètre
+- le voltmètre | Il mesure une tension.
+- le thermomètre | Il mesure une température.
+- la balance | Elle mesure une masse.
+= Le papier pH est moins précis.
+
+? 1 n5 | La plupart des cultures préfèrent un sol de pH :
++ entre 6 et 7
+- égal à 1 | C’est bien trop acide.
+- égal à 14 | C’est bien trop basique.
+- sans importance | Le pH change la récolte.
+= Certains sols de mangrove sont devenus trop acides.
+
+? 2 n2 | \([H_3O^+]=10^{-3}\) mol/L. Quel est le pH ?
+N 3
+= On lit l’exposant sans le signe.
+
+? 2 n2 | Un acide fort a une concentration de 0,01 mol/L. Quel est son pH ?
+N 2
+= \(0{,}01=10^{-2}\).
+
+? 2 n4 | On dilue 10 fois un acide fort de pH 3. Quel est le nouveau pH ?
+N 4
+= Le pH monte de 1.
+
+? 2 n5 | Le pH du sang humain est proche de :
++ 7,4
+- 2 | C’est l’estomac ou le citron.
+- 12 | C’est très basique.
+- 5 | Ce serait mortel.
+= Il varie très peu.
+
+? 2 n3 | Pour utiliser le papier pH, on :
++ dépose une goutte dessus avec un agitateur
+- trempe le papier dans le flacon | On souille le produit.
+- goûte la solution | C’est très dangereux.
+- brûle le papier | On perd la mesure.
+= Puis on compare la couleur.
+
+? 3 n1 | Une solution de pH 2 est combien de fois plus acide qu’une solution de pH 4 ?
+N 100
+= Chaque unité de pH compte pour un facteur 10.
+
+? 3 n3 | La phénolphtaléine reste incolore. La solution est-elle forcément acide ?
++ Non, son pH est seulement inférieur à 8,2 environ
+- Oui, toujours | L’eau pure donne le même résultat.
+- Non, elle est forcément basique | Elle serait rose au-dessus de 10.
+- Oui, avec un pH de 1 | On ne peut pas être si précis.
+= Un seul indicateur donne une limite, pas une valeur.
+
+@chapitre identification-ions | Identifier des ions | fiches/seconde-s-physique/identification-ions.html | fiches/seconde-s-physique/identification-ions.html#entrainement | 
+@notion n1 | Le précipité | 1. Pourquoi un précipité se forme-t-il ?
+@notion n2 | La démarche | 2. La démarche d'identification
+@notion n3 | Séparer | 3. Séparer les ions d'un mélange
+@notion n4 | Applications | 4. Applications
+@notion n5 | Les tests | Tests à connaître
+
+? 1 n1 | Un précipité est :
++ un solide qui se forme dans une solution
+- un gaz | Ce sont des bulles.
+- une flamme | Ce n’est pas le sens.
+- un liquide coloré | Il est solide.
+= Il trouble le liquide puis tombe au fond.
+
+? 1 n5 | Quel réactif révèle les ions chlorure ?
++ Le nitrate d’argent
+- La soude | Elle révèle des ions métalliques.
+- L’eau de chaux | Elle révèle le dioxyde de carbone.
+- Le BBT | Il indique le pH.
+= Précipité blanc qui noircit à la lumière.
+
+? 1 n5 | La soude donne un précipité vert avec :
++ \(Fe^{2+}\)
+- \(Fe^{3+}\) | Il donne du rouille.
+- \(Cu^{2+}\) | Il donne du bleu.
+- \(Al^{3+}\) | Il donne du blanc.
+= Fer II : vert.
+
+? 1 n5 | À la flamme, l’ion sodium donne une couleur :
++ jaune
+- verte | C’est le cuivre.
+- violette | C’est le potassium.
+- bleue | Ce n’est pas le sodium.
+= Un jaune vif, comme quand l’eau salée déborde sur le gaz.
+
+? 1 n4 | Une eau « dure » contient beaucoup d’ions :
++ calcium et magnésium
+- or et argent | Ils n’y sont pas.
+- hydronium | Ce serait une eau acide.
+- cuivre seulement | Ce n’est pas la cause.
+= Le savon y mousse mal.
+
+? 2 n5 | Le chlorure de baryum révèle les ions :
++ sulfate
+- sodium | On utilise la flamme.
+- ammonium | On utilise la soude à chaud.
+- cuivre | On utilise la soude.
+= Précipité blanc.
+
+? 2 n5 | On ajoute un acide et un gaz trouble l’eau de chaux. L’ion présent est :
++ le carbonate
+- le chlorure | Il ne donne pas de gaz ainsi.
+- le sulfate | Il ne donne pas de gaz ainsi.
+- le sodium | Il ne donne pas de gaz.
+= Le gaz est le dioxyde de carbone.
+
+? 2 n2 | À quoi sert un tube témoin ?
++ À comparer avec un tube sans l’ion cherché
+- À décorer | Il sert au raisonnement.
+- À chauffer | Ce n’est pas son rôle.
+- À jeter les restes | Ce n’est pas son rôle.
+= On voit ainsi ce que l’ion a changé.
+
+? 2 n4 | Pourquoi porter des gants avec le nitrate d’argent ?
++ Il tache la peau en noir
+- Il gèle les mains | Ce n’est pas son effet.
+- Il sent bon | Ce n’est pas la raison.
+- Il est aimanté | Ce n’est pas le cas.
+= Les sels de baryum, eux, sont toxiques.
+
+? 2 n1 | Les ions qui ne participent pas à la réaction sont appelés :
++ spectateurs
+- limitants | Ce mot s’emploie pour un réactif.
+- isotopes | Ce sont des atomes.
+- solvants | C’est l’eau.
+= On ne les écrit pas dans l’équation.
+
+? 3 n2 | Une solution bleue donne un précipité bleu avec la soude et blanc avec le chlorure de baryum. C’est :
++ le sulfate de cuivre
+- le chlorure de fer | Il n’est pas bleu.
+- le carbonate de sodium | Il est incolore.
+- le chlorure de cuivre | Le baryum révèle le sulfate.
+= \(Cu^{2+}\) et \(SO_4^{2-}\).
+
+? 3 n3 | Une solution contient \(Cu^{2+}\) et \(Al^{3+}\). On ajoute un excès de soude, puis on filtre. Que trouve-t-on sur le filtre ?
++ L’hydroxyde de cuivre
+- L’aluminium | Son hydroxyde se redissout dans l’excès de soude.
+- Rien | Le cuivre reste solide.
+- Les deux | L’un des deux se redissout.
+= On sépare ainsi les deux ions.

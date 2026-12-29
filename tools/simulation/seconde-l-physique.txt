@@ -1,0 +1,846 @@
+# Quiz de la page simulation/ – Seconde L, sciences physiques. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id seconde-l-physique
+@classe Seconde
+@series L
+@matiere Sciences physiques
+
+@chapitre melanges-corps-purs | Mélanges et corps purs | fiches/seconde-l-physique/melanges-corps-purs.html | fiches/seconde-l-physique/melanges-corps-purs.html#entrainement | 
+@notion n1 | Classer la matière | 1. Classer la matière
+@notion n2 | Séparer | 2. Séparer les constituants
+@notion n3 | L’eau potable | 3. Rendre une eau potable
+@notion n4 | Reconnaître un corps pur | 4. Reconnaître un corps pur
+@notion n5 | L’électrolyse de l’eau | 5. Électrolyse de l'eau
+
+? 1 n1 | L’eau boueuse est un mélange :
++ hétérogène
+- homogène | On voit les particules de terre.
+- pur | Il y a plusieurs constituants.
+- simple | Ce mot s’emploie pour un corps pur.
+= On distingue ses constituants à l’œil.
+
+? 1 n1 | L’eau salée est un mélange :
++ homogène
+- hétérogène | On ne distingue pas le sel dissous.
+- solide | Elle est liquide.
+- impossible | On en fait à la cuisine.
+= Un seul aspect partout.
+
+? 1 n2 | Comment retirer de la limaille de fer du sable ?
++ Avec un aimant
+- Avec un filtre à café | Les deux solides y resteraient.
+- En soufflant très fort | Ce n’est pas une bonne séparation.
+- En gelant le tout | Rien ne se séparerait.
+= Le fer est attiré, le sable non.
+
+? 1 n4 | À quelle température l’eau pure bout-elle, à pression normale, en °C ?
+N 100
+= Et elle gèle à 0 °C.
+
+? 1 n2 | Laisser reposer l’eau pour que la terre tombe au fond, c’est :
++ la décantation
+- la distillation | On chauffe puis on refroidit la vapeur.
+- la filtration | On passe à travers un filtre.
+- la chromatographie | Elle sépare des colorants.
+= Comme dans un canari.
+
+? 2 n2 | Comment récolte-t-on le sel dans les marais salants ?
++ Par évaporation de l’eau
+- Par filtration | Le sel dissous traverse le filtre.
+- Avec un aimant | Le sel n’est pas attiré.
+- Par décantation | Le sel dissous ne tombe pas au fond.
+= Le soleil et le vent font partir l’eau.
+
+? 2 n3 | Une eau filtrée et limpide est-elle potable à coup sûr ?
++ Non, elle peut contenir des microbes invisibles
+- Oui, car elle est claire | On ne voit pas les microbes.
+- Oui, car le filtre enlève tout | Il laisse passer des microbes et les sels.
+- Non, car l’eau n’est jamais potable | Une eau traitée l’est.
+= Il faut encore la désinfecter.
+
+? 2 n5 | L’électrolyse de l’eau donne 10 mL de dioxygène. Combien de mL de dihydrogène obtient-on ?
+N 20
+= Deux fois plus de dihydrogène.
+
+? 2 n5 | Quel gaz rallume une bûchette incandescente ?
++ Le dioxygène
+- Le dihydrogène | Il fait une petite détonation.
+- Le dioxyde de carbone | Il éteint la flamme.
+- Le diazote | Il éteint la flamme.
+= C’est son test habituel.
+
+? 2 n5 | L’air contient surtout :
++ du diazote
+- du dioxygène | Environ 21 % seulement.
+- du dioxyde de carbone | Très peu.
+- de la vapeur d’eau seulement | Elle y est en petite quantité.
+= Environ 78 %.
+
+? 3 n4 | On chauffe un liquide. Pendant l’ébullition, sa température continue de monter. Que peut-on dire ?
++ C’est un mélange
+- C’est un corps pur | Sa température resterait constante.
+- Le thermomètre est cassé | Ce comportement est normal pour un mélange.
+- Ce n’est pas un liquide | Il bout.
+= Un corps pur garde la même température : on dit qu’il y a un palier.
+
+? 3 n1 | Pourquoi l’eau minérale n’est-elle pas un corps pur ?
++ Elle contient des sels dissous
+- Elle est en bouteille | Cela ne change pas sa composition.
+- Elle est transparente | L’eau pure l’est aussi.
+- Elle est froide | La température ne compte pas.
+= L’étiquette donne la liste de ces sels.
+
+@chapitre mouvement-vitesse | Mouvement et vitesse | fiches/seconde-l-physique/mouvement-vitesse.html | fiches/seconde-l-physique/mouvement-vitesse.html#entrainement | 
+@notion n1 | La relativité du mouvement | 1. La relativité du mouvement
+@notion n2 | Reconnaître un mouvement | 2. Reconnaître un mouvement
+@notion n3 | Calculer une vitesse | 3. Calculer une vitesse
+@notion n4 | La sécurité routière | 5. Sécurité routière
+@notion n5 | Les formules | Formules à connaître
+
+? 1 n1 | Un passager est assis dans un car qui roule. Par rapport au car, il est :
++ au repos
+- en mouvement | Il l’est par rapport à la route.
+- en rotation | Il ne tourne pas.
+- en chute | Il ne tombe pas.
+= Le mouvement dépend de l’objet de référence.
+
+? 1 n2 | La trajectoire d’un point d’une roue autour de son axe est :
++ circulaire
+- rectiligne | Il ne va pas en ligne droite.
+- immobile | Il tourne.
+- carrée | Il reste à la même distance de l’axe.
+= Il décrit un cercle.
+
+? 1 n5 | Une voiture parcourt 180 km en 3 h. Quelle est sa vitesse moyenne, en km/h ?
+N 60
+= \(180\div3\).
+
+? 1 n2 | Un mouvement uniforme a une vitesse :
++ constante
+- qui augmente | Il est accéléré.
+- qui diminue | Il est ralenti.
+- toujours nulle | L’objet serait au repos.
+= Mêmes distances pendant des durées égales.
+
+? 1 n4 | Que faut-il éviter au volant ?
++ Téléphoner
+- Regarder la route | C’est indispensable.
+- Mettre sa ceinture | C’est obligatoire et utile.
+- Garder ses distances | C’est prudent.
+= Le téléphone allonge le temps de réaction.
+
+? 2 n5 | 10 m/s font combien de km/h ?
+N 36
+= On multiplie par 3,6.
+
+? 2 n3 | On marche à 5 km/h pendant 2 h 30 min. Quelle distance parcourt-on, en km ?
+N 12,5
+= \(5\times2{,}5\).
+
+? 2 n2 | Les positions successives d’un mobile sont de plus en plus écartées. Son mouvement est :
++ accéléré
+- ralenti | Elles se rapprocheraient.
+- uniforme | Elles seraient régulières.
+- nul | Il avance.
+= Il parcourt de plus en plus de chemin.
+
+? 2 n4 | La distance d’arrêt est égale à la distance de réaction plus :
++ la distance de freinage
+- la longueur de la voiture | Elle ne compte pas ici.
+- la vitesse | On ajoute des distances.
+- le temps de réaction | On ajoute des distances.
+= On réagit d’abord, on freine ensuite.
+
+? 2 n3 | 1 h 30 min, en heures décimales, font :
++ 1,5 h
+- 1,3 h | 30 minutes font une demi-heure.
+- 1,30 h | C’est le même nombre que 1,3.
+- 90 h | Ce sont 90 minutes.
+= \(30\div60=0{,}5\).
+
+? 3 n4 | La vitesse double. La distance de freinage est multipliée par combien ?
+N 4
+= C’est pourquoi la vitesse est si dangereuse.
+
+? 3 n1 | Deux trains roulent côte à côte à la même vitesse et dans le même sens. Vu du premier, le second paraît :
++ immobile
+- deux fois plus rapide | Ce serait en sens contraire.
+- en marche arrière | Les vitesses sont égales.
+- en train de tourner | Il avance tout droit.
+= L’un est au repos par rapport à l’autre.
+
+@chapitre force | Les forces | fiches/seconde-l-physique/force.html | fiches/seconde-l-physique/force.html#entrainement | 
+@notion n1 | Les effets d’une force | 1. Les effets d'une force
+@notion n2 | Représenter | 2. Classer et représenter
+@notion n3 | Mesurer | 3. Mesurer
+@notion n4 | L’équilibre | 4. Équilibre sous deux forces
+@notion n5 | L’interaction | 5. L'interaction
+
+? 1 n3 | En quelle unité mesure-t-on une force ?
++ En newtons
+- En kilogrammes | C’est la masse.
+- En mètres | C’est une longueur.
+- En volts | C’est une tension.
+= Le symbole est N.
+
+? 1 n3 | Quel appareil mesure une force ?
++ Le dynamomètre
+- La balance | Elle mesure une masse.
+- Le thermomètre | Il mesure une température.
+- Le chronomètre | Il mesure une durée.
+= Il contient un ressort.
+
+? 1 n1 | Une force peut :
++ déformer un objet
+- changer la couleur du ciel | Ce n’est pas une action mécanique.
+- arrêter le temps | Ce n’est pas possible.
+- ne jamais rien faire | Elle a des effets.
+= Elle peut aussi mettre en mouvement.
+
+? 1 n2 | Le poids est une force dirigée :
++ vers le bas
+- vers le haut | Les objets tombent.
+- vers la droite | Il est vertical.
+- dans tous les sens | Il a un seul sens.
+= Direction verticale, sens vers le bas.
+
+? 1 n2 | Laquelle est une force à distance ?
++ L’attraction d’un aimant
+- La poussée de la main | Elle demande un contact.
+- La tension d’une corde | Elle demande un contact.
+- Le frottement du sol | Il demande un contact.
+= Le poids aussi agit à distance.
+
+? 2 n2 | Échelle : 1 cm pour 20 N. Quelle est la longueur de la flèche d’une force de 60 N, en cm ?
+N 3
+= \(60\div20\).
+
+? 2 n4 | Une lampe pend à un fil, immobile. La tension du fil et le poids :
++ se compensent
+- sont tous deux vers le bas | La tension est vers le haut.
+- sont nuls | La lampe a un poids.
+- ont des intensités différentes | La lampe bougerait.
+= Même intensité, sens contraires.
+
+? 2 n2 | Le frottement du sol sur une caisse tirée vers la droite est dirigé :
++ vers la gauche
+- vers la droite | Il s’oppose au mouvement.
+- vers le haut | C’est la réaction du sol.
+- vers le bas | C’est le poids.
+= Sens contraire du mouvement.
+
+? 2 n5 | Vous poussez un mur. Le mur :
++ vous pousse aussi, avec la même intensité
+- ne fait rien | Vous sentez sa poussée sur vos mains.
+- vous tire | La force est en sens contraire.
+- pousse deux fois plus fort | Les intensités sont égales.
+= C’est l’interaction.
+
+? 2 n3 | Un ressort s’allonge de 4 cm pour 3 N. De combien de cm s’allonge-t-il pour 6 N ?
+N 8
+= L’allongement est proportionnel à la force.
+
+? 3 n5 | Pourquoi une pirogue avance-t-elle quand on pagaie ?
++ La pagaie pousse l’eau en arrière, et l’eau la pousse en avant
+- L’eau tire toute seule | Il faut l’action de la pagaie.
+- Le vent est toujours favorable | On avance aussi sans vent.
+- La pirogue n’a pas de poids | Elle en a un.
+= Action et réaction.
+
+? 3 n1 | Une balle roule sur le sol et finit par s’arrêter. Pourquoi ?
++ À cause des frottements
+- Sa force est épuisée | Une balle ne possède pas une réserve de force.
+- Son poids a disparu | Le poids reste le même.
+- Elle est fatiguée | Un objet ne se fatigue pas.
+= Sans frottement, elle garderait sa vitesse.
+
+@chapitre poids-masse | Poids et masse | fiches/seconde-l-physique/poids-masse.html | fiches/seconde-l-physique/poids-masse.html#entrainement | 
+@notion n1 | Ne pas confondre | 1. Ne pas confondre
+@notion n2 | La relation | 2. La relation
+@notion n3 | Selon le lieu | 3. La pesanteur change avec le lieu
+@notion n4 | Le centre de gravité | 4. Le centre de gravité
+@notion n5 | La masse volumique | 5. Masse volumique
+
+? 1 n1 | La masse se mesure avec :
++ une balance
+- un dynamomètre | Il mesure le poids.
+- un voltmètre | Il mesure une tension.
+- une règle | Elle mesure une longueur.
+= Elle s’exprime en kilogrammes.
+
+? 1 n1 | Le poids s’exprime en :
++ newtons
+- kilogrammes | C’est la masse.
+- litres | C’est un volume.
+- mètres | C’est une longueur.
+= Le poids est une force.
+
+? 1 n2 | Quelle est la relation entre poids et masse ?
++ \(P=m\times g\)
+- \(P=m\div g\) | On multiplie.
+- \(P=m+g\) | On multiplie.
+- \(P=g\div m\) | On multiplie.
+= \(g\) est l’intensité de la pesanteur.
+
+? 1 n2 | Une masse de 5 kg a quel poids, en newtons, avec \(g=10\) N/kg ?
+N 50
+= \(5\times10\).
+
+? 1 n1 | Sur la Lune, la masse d’un objet est :
++ la même que sur la Terre
+- six fois plus petite | C’est le poids.
+- nulle | L’objet existe toujours.
+- plus grande | Elle ne change pas.
+= La quantité de matière ne change pas.
+
+? 2 n3 | Sur la Lune, \(g=1{,}6\) N/kg. Quel est le poids d’un élève de 50 kg, en newtons ?
+N 80
+= \(50\times1{,}6\).
+
+? 2 n2 | Un sac pèse 200 N. Quelle est sa masse, en kg, avec \(g=10\) N/kg ?
+N 20
+= \(200\div10\).
+
+? 2 n5 | Un objet de 20 g a un volume de 10 cm³. Quelle est sa masse volumique, en g/cm³ ?
+N 2
+= \(\rho=\frac mV\).
+
+? 2 n5 | Pourquoi l’huile flotte-t-elle sur l’eau ?
++ Elle est moins dense que l’eau
+- Elle est jaune | La couleur ne compte pas.
+- Elle est plus lourde | Elle coulerait.
+- Elle se mélange | Elle ne se mélange pas.
+= 0,92 g/cm³ contre 1 g/cm³.
+
+? 2 n4 | Pourquoi un car très chargé sur le toit est-il dangereux ?
++ Son centre de gravité est trop haut
+- Il devient plus léger | Il est plus lourd.
+- Son moteur s’arrête | Ce n’est pas la raison.
+- Il a plus de roues | Le nombre de roues ne change pas.
+= Il se renverse plus facilement dans un virage.
+
+? 3 n5 | Une bague « en or » a une masse de 11,7 g et un volume de 1,5 cm³. L’or fait 19,3 g/cm³. Que peut-on dire ?
++ Ce n’est pas de l’or
+- C’est de l’or pur | Il faudrait près de 29 g.
+- On ne peut pas savoir | On calcule la masse volumique.
+- Elle flotte sur l’eau | Elle est plus dense que l’eau.
+= \(11{,}7\div1{,}5=7{,}8\) : c’est la valeur du fer.
+
+? 3 n1 | « Je pèse 60 kg. » Que devrait-on dire en physique ?
++ Ma masse est de 60 kg
+- Mon poids est de 60 kg | Un poids est en newtons.
+- Ma force est de 60 kg | Une force est en newtons.
+- Mon volume est de 60 kg | Un volume est en litres ou en m³.
+= Le poids est d’environ 588 N.
+
+@chapitre circuit-electrique | Le circuit électrique | fiches/seconde-l-physique/circuit-electrique.html | fiches/seconde-l-physique/circuit-electrique.html#entrainement | 
+@notion n1 | Les symboles | 1. Les symboles
+@notion n2 | Série et dérivation | 2. Série et dérivation
+@notion n3 | L’installation de la maison | 3. L'installation domestique
+@notion n4 | Les effets du courant | 4. Les effets du courant
+@notion n5 | L’essentiel | À retenir
+
+? 1 n5 | Pour que le courant circule, le circuit doit être :
++ fermé
+- ouvert | Le courant ne passe pas.
+- mouillé | C’est dangereux et inutile.
+- vide | Il faut un générateur.
+= Interrupteur fermé : le courant passe.
+
+? 1 n5 | Hors du générateur, le courant va :
++ de la borne + vers la borne −
+- de la borne − vers la borne + | C’est le sens des électrons.
+- dans les deux sens à la fois | Avec une pile, il a un seul sens.
+- au hasard | Son sens est fixé.
+= C’est le sens conventionnel.
+
+? 1 n1 | Quel appareil fournit l’énergie ?
++ La pile
+- La lampe | Elle reçoit l’énergie.
+- L’interrupteur | Il commande.
+- Le moteur | Il reçoit l’énergie.
+= C’est un générateur.
+
+? 1 n2 | Deux lampes sont en série. L’une grille. L’autre :
++ s’éteint
+- brille plus | La boucle est coupée.
+- reste allumée | C’est le cas en dérivation.
+- change de couleur | Elle s’éteint.
+= Il n’y a qu’un seul chemin.
+
+? 1 n4 | Un fer à repasser utilise l’effet :
++ thermique
+- chimique | C’est la batterie.
+- magnétique | C’est le moteur.
+- sonore | Ce n’est pas son but.
+= Le courant chauffe la résistance.
+
+? 2 n2 | Dans une maison, les appareils sont branchés :
++ en dérivation
+- en série | Tout s’éteindrait à la première panne.
+- en court-circuit | C’est dangereux.
+- sans fil | Ils ont besoin d’un circuit.
+= Chacun marche sans dépendre des autres.
+
+? 2 n3 | Quelle est la tension du secteur au Sénégal, en volts ?
+N 230
+= Elle peut tuer.
+
+? 2 n3 | À quoi sert un disjoncteur ?
++ À couper le courant s’il est trop fort
+- À augmenter le courant | Il protège.
+- À éclairer | Ce n’est pas son rôle.
+- À mesurer la température | Ce n’est pas son rôle.
+= Il évite un incendie.
+
+? 2 n1 | Quel dipôle ne laisse passer le courant que dans un sens ?
++ La diode
+- La lampe | Elle marche dans les deux sens.
+- Le fil | Il conduit dans les deux sens.
+- La résistance | Elle conduit dans les deux sens.
+= Son symbole est un triangle contre une barre.
+
+? 2 n3 | Quelle est la couleur du fil de terre ?
++ Vert et jaune
+- Rouge seulement | C’est souvent une phase.
+- Bleu | C’est le neutre.
+- Noir | C’est souvent une phase.
+= Il protège les personnes.
+
+? 3 n5 | On relie directement les deux bornes d’une batterie par un fil. Que se passe-t-il ?
++ Un court-circuit, avec risque de brûlure et d’incendie
+- Rien | Le courant devient très grand.
+- La batterie se recharge | Elle se vide très vite.
+- Le fil devient froid | Il chauffe beaucoup.
+= À ne jamais faire.
+
+? 3 n2 | On ajoute une troisième lampe en série avec deux autres. Leur éclat :
++ diminue
+- augmente | Le courant est plus faible.
+- ne change pas | C’est à peu près le cas en dérivation.
+- devient nul à coup sûr | Elles brillent moins.
+= Les lampes se partagent la tension.
+
+@chapitre intensite-tension | Intensité et tension | fiches/seconde-l-physique/intensite-tension.html | fiches/seconde-l-physique/intensite-tension.html#entrainement | 
+@notion n1 | L’intensité | 1. Mesurer une intensité
+@notion n2 | La tension | 2. Mesurer une tension
+@notion n3 | Adapter une lampe | 3. Adapter une lampe
+@notion n4 | La tension alternative | 4. Tension alternative
+@notion n5 | Les lois | Formules à connaître
+
+? 1 n1 | L’unité de l’intensité est :
++ l’ampère
+- le volt | C’est la tension.
+- le newton | C’est la force.
+- l’ohm | C’est la résistance.
+= Symbole : A.
+
+? 1 n2 | L’unité de la tension est :
++ le volt
+- l’ampère | C’est l’intensité.
+- le kilogramme | C’est la masse.
+- le mètre | C’est la longueur.
+= Symbole : V.
+
+? 1 n1 | L’ampèremètre se branche :
++ en série
+- en dérivation | Il pourrait être détruit.
+- n’importe où sans règle | Il doit être traversé par le courant.
+- hors du circuit | Il ne mesurerait rien.
+= Le courant doit le traverser.
+
+? 1 n2 | Le voltmètre se branche :
++ en dérivation
+- en série | Le circuit ne marcherait presque plus.
+- à la place de la pile | Il ne fournit pas d’énergie.
+- à la place de la lampe | Il se branche à ses bornes.
+= Aux bornes de l’appareil.
+
+? 1 n5 | En série, l’intensité est de 0,3 A dans la première lampe. Combien vaut-elle dans la seconde, en A ?
+N 0,3
+= Elle est la même partout.
+
+? 2 n5 | En dérivation, \(I_1=0{,}2\) A et \(I_2=0{,}5\) A. Quelle est l’intensité totale, en A ?
+N 0,7
+= Les intensités s’ajoutent.
+
+? 2 n5 | En série, une pile de 9 V alimente deux lampes. La première a 5 V. Combien a la seconde, en V ?
+N 4
+= Les tensions s’ajoutent : \(5+4=9\).
+
+? 2 n3 | Une lampe prévue pour 6 V reçoit 12 V. Elle :
++ risque de griller
+- brille faiblement | Ce serait avec 3 V.
+- brille normalement | La tension est trop forte.
+- ne s’allume jamais | Elle brille trop.
+= C’est une surtension.
+
+? 2 n1 | 450 mA font combien d’ampères ?
+N 0,45
+= On divise par 1 000.
+
+? 2 n4 | La tension du secteur est :
++ alternative
+- continue | C’est le cas d’une pile.
+- nulle | Elle vaut 230 V.
+- chimique | Ce mot ne convient pas.
+= Elle change de sens 50 fois par seconde, aller et retour.
+
+? 3 n5 | Un courant de 2 A passe pendant 60 s. Quelle charge circule, en coulombs ?
+N 120
+= \(Q=I\times t\).
+
+? 3 n2 | Quelle phrase est juste ?
++ L’intensité traverse la lampe, la tension existe entre ses bornes
+- La tension traverse la lampe | C’est le courant qui traverse.
+- L’intensité est usée par la lampe | Elle est la même avant et après.
+- La tension et l’intensité sont la même chose | L’une est en volts, l’autre en ampères.
+= Débit d’un côté, différence de niveau de l’autre.
+
+@chapitre electricite-environnement | L’électricité autour de nous | fiches/seconde-l-physique/electricite-environnement.html | fiches/seconde-l-physique/electricite-environnement.html#entrainement | 
+@notion n1 | L’électrisation | 1. Les phénomènes d'électrisation
+@notion n2 | La foudre | 2. La foudre
+@notion n3 | Les sources | 3. Les sources d'électricité
+@notion n4 | Le corps humain | 4. Le courant et le corps humain
+@notion n5 | L’essentiel | À retenir
+
+? 1 n1 | Une règle frottée attire de petits papiers. Elle est :
++ électrisée
+- aimantée | Un aimant n’attire pas le papier.
+- mouillée | Ce n’est pas la raison.
+- chauffée | Ce n’est pas la raison.
+= Le frottement a déplacé des électrons.
+
+? 1 n5 | Deux charges de même signe :
++ se repoussent
+- s’attirent | Ce sont les signes contraires.
+- s’annulent toujours | Elles se repoussent.
+- ne font rien | Elles agissent l’une sur l’autre.
+= Plus et plus, ou moins et moins.
+
+? 1 n5 | Quel matériau est isolant ?
++ Le plastique
+- Le cuivre | Il conduit très bien.
+- Le fer | Il conduit.
+- L’eau salée | Elle conduit.
+= C’est pourquoi il entoure les fils.
+
+? 1 n2 | L’éclair est :
++ une décharge électrique
+- un feu allumé par le vent | Ce n’est pas la cause.
+- une étoile filante | Ce n’est pas un astre.
+- un bruit | Le bruit est le tonnerre.
+= Entre un nuage et le sol, ou entre deux nuages.
+
+? 1 n3 | Un panneau solaire transforme en électricité :
++ la lumière
+- le vent | C’est l’éolienne.
+- l’eau | C’est le barrage.
+- le pétrole | C’est la centrale thermique.
+= Le Sénégal reçoit beaucoup de soleil.
+
+? 2 n2 | Pendant un orage, il ne faut pas :
++ s’abriter sous un arbre isolé
+- rester dans un bâtiment | C’est un bon abri.
+- sortir de l’eau | C’est prudent.
+- débrancher les appareils | C’est prudent.
+= La foudre tombe souvent sur les points hauts.
+
+? 2 n2 | On entend le tonnerre 6 secondes après l’éclair. À combien de km est l’orage, environ ?
+N 2
+= \(6\div3\) : le son parcourt 1 km en 3 s.
+
+? 2 n4 | Une personne est en contact avec un fil électrique. Que faire en premier ?
++ Couper le courant sans la toucher
+- La tirer par la main | On serait électrisé aussi.
+- Lui verser de l’eau | C’est très dangereux.
+- La photographier | Il faut agir et appeler les secours.
+= Puis appeler le 15 ou le 18.
+
+? 2 n1 | Un corps qui gagne des électrons devient :
++ négatif
+- positif | Il en aurait perdu.
+- neutre | Il porte une charge.
+- plus chaud | Ce n’est pas la conséquence.
+= L’électron est négatif.
+
+? 2 n3 | Quel barrage fournit de l’électricité au Sénégal et à ses voisins ?
++ Manantali
+- Diama | Il arrête surtout l’eau salée.
+- Taïba Ndiaye | C’est un parc éolien.
+- Bokhol | C’est une centrale solaire.
+= Il est au Mali et géré par l’OMVS.
+
+? 3 n4 | Pourquoi est-il plus dangereux de toucher une prise avec les mains mouillées ?
++ Le corps mouillé conduit mieux le courant
+- L’eau est froide | La température n’est pas la cause.
+- L’eau augmente la tension | La tension reste de 230 V.
+- La prise fond | Ce n’est pas la raison.
+= Le courant qui traverse le corps est plus fort.
+
+? 3 n1 | On électrise une règle. A-t-on créé des charges ?
++ Non, des électrons sont passés d’un corps à l’autre
+- Oui, de nouvelles charges | La charge totale ne change pas.
+- Oui, avec la chaleur | Ce n’est pas le phénomène.
+- Non, il n’y a aucune charge | La règle est chargée.
+= Ce que l’un perd, l’autre le gagne.
+
+@chapitre structure-matiere | Atomes, molécules et moles | fiches/seconde-l-physique/structure-matiere.html | fiches/seconde-l-physique/structure-matiere.html#entrainement | 
+@notion n1 | L’atome | 1. L'atome
+@notion n2 | Molécules et ions | 2. Molécules et ions
+@notion n3 | La mole | 3. La mole
+@notion n4 | La masse molaire | Masse molaire
+@notion n5 | Les formules | Formules à connaître
+
+? 1 n1 | Le noyau d’un atome contient :
++ des protons et des neutrons
+- des électrons | Ils sont autour du noyau.
+- des molécules | Elles sont faites d’atomes.
+- rien | Il porte presque toute la masse.
+= Les électrons tournent autour.
+
+? 1 n1 | L’électron a une charge :
++ négative
+- positive | C’est le proton.
+- nulle | C’est le neutron.
+- variable | Elle est toujours la même.
+= Le proton est positif.
+
+? 1 n2 | La formule de l’eau est :
++ \(H_2O\)
+- \(CO_2\) | C’est le dioxyde de carbone.
+- \(O_2\) | C’est le dioxygène.
+- \(NaCl\) | C’est le sel.
+= Deux atomes d’hydrogène et un d’oxygène.
+
+? 1 n1 | Quel est le symbole du fer ?
++ Fe
+- F | C’est le fluor.
+- Fr | C’est le francium.
+- Ca | C’est le calcium.
+= Du latin « ferrum ».
+
+? 1 n2 | Un ion est :
++ un atome ou un groupe d’atomes chargé
+- un atome neutre | L’ion porte une charge.
+- un liquide | Ce n’est pas le sens.
+- un noyau vide | Ce n’est pas le sens.
+= Il a perdu ou gagné des électrons.
+
+? 2 n1 | Le sodium a 11 protons et 23 nucléons. Combien a-t-il de neutrons ?
+N 12
+= \(23-11\).
+
+? 2 n4 | Quelle est la masse molaire de l’eau, en g/mol ? (H : 1 ; O : 16)
+N 18
+= \(2\times1+16\).
+
+? 2 n5 | Combien de moles y a-t-il dans 36 g d’eau ? (\(M=18\) g/mol)
+N 2
+= \(n=\frac mM\).
+
+? 2 n2 | L’ion \(Na^+\) a :
++ perdu un électron
+- gagné un électron | Il serait négatif.
+- gagné un proton | Le noyau ne change pas.
+- perdu un neutron | Le noyau ne change pas.
+= Il a une charge positive en trop.
+
+? 2 n3 | Une mole contient environ :
++ \(6\times10^{23}\) particules
+- 12 particules | C’est une douzaine.
+- 1 000 particules | C’est bien trop peu.
+- \(10^{-10}\) particules | On ne peut pas avoir moins d’une particule.
+= C’est le nombre d’Avogadro.
+
+? 3 n4 | Quelle est la masse molaire du dioxyde de carbone \(CO_2\), en g/mol ? (C : 12 ; O : 16)
+N 44
+= \(12+2\times16\).
+
+? 3 n2 | Quelle différence y a-t-il entre \(2H_2O\) et \(H_2O_2\) ?
++ Deux molécules d’eau d’un côté, une autre substance de l’autre
+- Aucune | L’indice change la substance.
+- La seconde est de l’eau chaude | La température ne change pas la formule.
+- La première est un ion | Aucune charge n’est écrite.
+= Coefficient : nombre de molécules ; indice : nombre d’atomes.
+
+@chapitre transformations-matiere | Les transformations de la matière | fiches/seconde-l-physique/transformations-matiere.html | fiches/seconde-l-physique/transformations-matiere.html#entrainement | 
+@notion n1 | Les changements d’état | 1. Les changements d'état
+@notion n2 | Physique ou chimique | 2. Physique ou chimique ?
+@notion n3 | Les combustions | 3. Les combustions
+@notion n4 | Équilibrer | 4. Équilibrer une équation
+@notion n5 | L’essentiel | À retenir
+
+? 1 n1 | Le passage de solide à liquide est :
++ la fusion
+- la solidification | C’est l’inverse.
+- la vaporisation | C’est de liquide à gaz.
+- la condensation | C’est de gaz à liquide.
+= La glace fond.
+
+? 1 n2 | Laquelle est une transformation chimique ?
++ Le bois qui brûle
+- La glace qui fond | C’est toujours de l’eau.
+- Le sucre qui se dissout | On peut le récupérer.
+- L’eau qui bout | C’est toujours de l’eau.
+= Il reste des cendres et des gaz : de nouvelles substances.
+
+? 1 n5 | Dans une réaction, la masse totale :
++ se conserve
+- augmente toujours | Rien ne se crée.
+- diminue toujours | Rien ne se perd.
+- devient nulle | Les atomes restent.
+= C’est la loi de Lavoisier.
+
+? 1 n5 | Une combustion a besoin :
++ de dioxygène
+- d’eau | Elle éteint souvent le feu.
+- de diazote | Il ne fait pas brûler.
+- d’obscurité | La lumière ne compte pas.
+= Un combustible, un comburant et de la chaleur.
+
+? 1 n2 | La rouille est une transformation :
++ chimique
+- physique | Une nouvelle substance apparaît.
+- imaginaire | On la voit sur le fer.
+- magnétique | Ce n’est pas le cas.
+= Le fer réagit avec l’air et l’eau.
+
+? 2 n3 | Quel gaz trouble l’eau de chaux ?
++ Le dioxyde de carbone
+- Le dioxygène | Il rallume une bûchette.
+- Le dihydrogène | Il fait une détonation.
+- Le diazote | Il n’a pas cet effet.
+= C’est son test.
+
+? 2 n3 | Pourquoi ne pas allumer un fourneau à charbon dans une pièce fermée ?
++ Il produit du monoxyde de carbone, un gaz mortel
+- Il refroidit la pièce | Il la chauffe.
+- Il fait trop de bruit | Ce n’est pas le danger.
+- Il consomme de l’eau | Ce n’est pas le cas.
+= Ce gaz est invisible et sans odeur.
+
+? 2 n4 | \(2H_2+O_2\to2\,…\) Quelle formule complète l’équation ?
++ \(H_2O\)
+- \(HO\) | Il faut 4 atomes d’hydrogène à droite.
+- \(H_2O_2\) | Il y aurait trop d’oxygène.
+- \(O_2\) | L’hydrogène aurait disparu.
+= Quatre H et deux O de chaque côté.
+
+? 2 n5 | 12 g de carbone brûlent avec 32 g de dioxygène. Quelle masse de dioxyde de carbone obtient-on, en g ?
+N 44
+= \(12+32\).
+
+? 2 n1 | Quand l’eau gèle, son volume :
++ augmente un peu
+- diminue beaucoup | La glace prend plus de place.
+- ne change pas | La masse, elle, ne change pas.
+- double | L’augmentation est d’environ 9 %.
+= Une bouteille pleine peut éclater au congélateur.
+
+? 3 n4 | Pour équilibrer une équation, on n’a jamais le droit de changer :
++ les indices dans les formules
+- les coefficients | C’est justement ce que l’on ajuste.
+- l’ordre des réactifs | Il peut changer.
+- la couleur du stylo | Cela n’a pas d’importance.
+= Changer un indice, c’est changer de substance.
+
+? 3 n3 | De l’huile prend feu dans une marmite. Que faire ?
++ Couvrir avec un couvercle, sans jeter d’eau
+- Jeter de l’eau | L’huile en feu serait projetée partout.
+- Souffler dessus | On apporte de l’air.
+- Transporter la marmite dehors | On risque de se brûler.
+= Sans dioxygène, le feu s’éteint.
+
+@chapitre solutions-acides-basiques | Solutions, acides et bases | fiches/seconde-l-physique/solutions-acides-basiques.html | fiches/seconde-l-physique/solutions-acides-basiques.html#entrainement | 
+@notion n1 | Une solution | 1. Une solution
+@notion n2 | L’échelle de pH | 2. L'échelle de pH
+@notion n3 | Les indicateurs | 3. Les indicateurs colorés
+@notion n4 | Acides et bases usuels | 4. Acides et bases usuels
+@notion n5 | La sécurité | 5. Applications et sécurité
+
+? 1 n2 | Une solution de pH 3 est :
++ acide
+- basique | Il faudrait un pH plus grand que 7.
+- neutre | Il faudrait un pH de 7.
+- pure | Le pH ne dit pas cela.
+= Au-dessous de 7 : acide.
+
+? 1 n2 | Quel est le pH d’une solution neutre, à 25 °C ?
+N 7
+= Comme l’eau pure.
+
+? 1 n1 | Dans de l’eau sucrée, le sucre est :
++ le soluté
+- le solvant | C’est l’eau.
+- le filtre | Ce n’est pas un appareil.
+- l’ion | Il reste en molécules.
+= Le solvant dissout, le soluté est dissous.
+
+? 1 n4 | Lequel est acide ?
++ Le citron
+- Le savon | Il est basique.
+- L’eau de Javel | Elle est basique.
+- L’eau pure | Elle est neutre.
+= Son pH est d’environ 2,3.
+
+? 1 n3 | Le BBT devient jaune dans une solution :
++ acide
+- basique | Il devient bleu.
+- neutre | Il devient vert.
+- très froide | Il réagit au pH.
+= Jaune, vert, bleu : acide, neutre, basique.
+
+? 2 n1 | On dissout 20 g de sel pour faire 2 L de solution. Quelle est la concentration, en g/L ?
+N 10
+= \(20\div2\).
+
+? 2 n5 | Pour diluer un acide, on verse :
++ l’acide dans l’eau, lentement
+- l’eau dans l’acide | La chaleur peut provoquer des projections.
+- les deux très vite | C’est dangereux.
+- l’acide dans la Javel | Un gaz toxique se dégage.
+= Avec des gants et des lunettes.
+
+? 2 n5 | Pourquoi ne jamais mélanger eau de Javel et acide ?
++ Il se dégage un gaz toxique, le dichlore
+- Le mélange sent bon | Le gaz est dangereux.
+- Il devient solide | Ce n’est pas le danger.
+- Il ne se passe rien | Un gaz toxique se forme.
+= Attention aux produits de toilettes.
+
+? 2 n3 | Le bissap est rouge en milieu acide. Il sert donc :
++ d’indicateur coloré naturel
+- de solvant | C’est une boisson à base d’eau.
+- de métal | Ce n’en est pas un.
+- de carburant | Ce n’en est pas un.
+= Il devient vert-bleu en milieu basique.
+
+? 2 n4 | Une goutte d’acide sur du calcaire fait :
++ des bulles de dioxyde de carbone
+- de l’or | Ce n’est pas possible.
+- de la glace | Ce n’est pas la réaction.
+- rien | Le calcaire est attaqué.
+= C’est une effervescence.
+
+? 3 n2 | On ajoute beaucoup d’eau à une solution acide. Son pH :
++ monte et se rapproche de 7
+- descend | Elle devient moins acide.
+- dépasse 7 | L’eau pure ne la rend pas basique.
+- reste toujours le même | Il change avec la dilution.
+= Il ne dépasse jamais 7.
+
+? 3 n5 | Un agriculteur a un sol trop acide. Que peut-il y mettre ?
++ De la chaux, qui est basique
+- Du vinaigre | Il est acide.
+- Du jus de citron | Il est acide.
+- De l’acide de batterie | C’est dangereux et acide.
+= On dit qu’il « chaule » son sol, avec les conseils d’un technicien.
