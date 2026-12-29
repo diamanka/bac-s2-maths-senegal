@@ -41,7 +41,9 @@ jobs:
           test -f "$GITHUB_WORKSPACE/tools/synchroniser-annales.py"
       - name: Recalculer les vues et les compteurs (années, séries, matières)
         run: |
-          sudo apt-get install -y --no-install-recommends poppler-utils python3-numpy python3-pil >/dev/null
+          # L’installation reste parfois bloquée : on la coupe après 2 minutes et on recommence.
+          installer() { sudo timeout -k 10 120 apt-get install -y --no-install-recommends poppler-utils python3-numpy python3-pil >/dev/null; }
+          installer || { sudo dpkg --configure -a; installer; } || installer
           /usr/bin/python3 tools/scans-lecture.py
           python3 tools/rattacher-cfee-college.py
           python3 tools/synchroniser-annales.py
