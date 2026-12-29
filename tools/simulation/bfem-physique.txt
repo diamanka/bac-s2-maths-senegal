@@ -1,0 +1,879 @@
+# Quiz de la page simulation/ – Troisième (BFEM), sciences physiques. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id bfem-physique
+@classe Troisième
+@examen BFEM
+@matiere Sciences physiques
+@stats bfem-physique-chimie
+
+@chapitre solutions | Solutions aqueuses | fiches/troisieme-physique-chimie/solutions-aqueuses.html | fiches/troisieme-physique-chimie/solutions-aqueuses.html#entrainement | SO
+@notion retenir | Soluté, solvant, concentration | À retenir
+@notion formules | Formules et calculs | Formules à connaître
+@notion saturation | Saturation et solubilité | 1. Saturation et solubilité
+@notion preparer | Préparer une solution | 2. Préparer une solution
+@notion pieges | Pièges à éviter | Pièges à éviter
+
+? 1 retenir | Dans l’eau sucrée, le sucre est :
++ le soluté
+- le solvant | Le solvant est le liquide qui dissout : ici, l’eau.
+- la solution | La solution est l’ensemble de l’eau et du sucre.
+- le précipité | Un précipité est un solide qui apparaît dans une solution.
+= Soluté : ce qu’on dissout. Solvant : ce qui dissout. Solution : le mélange obtenu.
+
+? 1 retenir | Une solution aqueuse est une solution dont le solvant est :
++ l’eau
+- l’alcool | « Aqueuse » vient du mot latin qui veut dire eau.
+- le sel | Le sel est un soluté.
+- l’huile | L’huile ne donne pas une solution aqueuse.
+= Dans une solution aqueuse, l’eau est toujours le solvant.
+
+? 1 formules | On dissout 20 g de sel dans l’eau pour obtenir 0,5 L de solution. Quelle est la concentration massique, en g/L ?
+N 40
+= \(C_m = \frac{m}{V} = \frac{20}{0{,}5} = 40\ \mathrm{g/L}\).
+
+? 2 formules | Une solution de 2 L contient 0,4 mol de soluté. Quelle est sa concentration molaire, en mol/L ?
+N 0,2
+= \(C = \frac{n}{V} = \frac{0{,}4}{2} = 0{,}2\ \mathrm{mol/L}\).
+
+? 2 formules | Combien de moles y a-t-il dans 4 g de soude NaOH ? (\(M = 40\ \mathrm{g/mol}\))
+N 0,1
+= \(n = \frac{m}{M} = \frac{4}{40} = 0{,}1\ \mathrm{mol}\).
+
+? 1 pieges | 250 mL correspondent, en litres, à :
+N 0,25
+= 1 L = 1000 mL, donc \(250 \div 1000 = 0{,}25\ \mathrm{L}\).
+
+? 1 saturation | Une solution est saturée quand :
++ le soluté ajouté ne se dissout plus
+- elle est très colorée | La couleur ne prouve pas la saturation.
+- elle ne contient plus de solvant | Il faut du solvant pour avoir une solution.
+- on vient d’ajouter de l’eau | L’eau permet au contraire de dissoudre plus de soluté.
+= On voit alors du solide au fond du récipient, même après avoir remué.
+
+? 2 saturation | La solubilité du sel est d’environ 360 g/L à 20 °C. On met 400 g de sel dans 1 L d’eau. Quelle masse de sel ne se dissout pas, en g ?
+N 40
+= \(400 - 360 = 40\ \mathrm{g}\) restent au fond : la solution est saturée.
+
+? 1 retenir | Quand on dilue une solution, on :
++ ajoute du solvant
+- ajoute du soluté | La solution deviendrait plus concentrée.
+- enlève de l’eau | C’est une évaporation : la solution devient plus concentrée.
+- change de soluté | Le soluté reste le même.
+= La quantité de soluté ne change pas, mais le volume augmente : la concentration diminue.
+
+? 2 preparer | Pour préparer une solution par dissolution, on complète avec de l’eau jusqu’au trait de jauge d’une :
++ fiole jaugée
+- burette | Elle sert à verser goutte à goutte pendant un dosage.
+- pipette | Elle sert à prélever un volume précis.
+- éprouvette à gaz | Elle n’est pas assez précise ici.
+= La fiole jaugée donne un volume précis de solution.
+
+? 3 preparer | On veut 200 mL de solution à 0,1 mol/L à partir d’une solution à 1 mol/L. Quel volume faut-il prélever, en mL ?
+N 20
+= \(V_i = \frac{C_fV_f}{C_i} = \frac{0{,}1 \times 200}{1} = 20\ \mathrm{mL}\).
+
+? 3 formules | Une solution de soude (\(M = 40\ \mathrm{g/mol}\)) a une concentration de 0,5 mol/L. Sa concentration massique est :
++ 20 g/L
+- 80 g/L | On multiplie par la masse molaire, on ne divise pas.
+- 0,0125 g/L | \(C_m = C \times M\), et non \(\frac{C}{M}\).
+- 40,5 g/L | On multiplie, on n’additionne pas.
+= \(C_m = C \times M = 0{,}5 \times 40 = 20\ \mathrm{g/L}\).
+
+@chapitre acides-bases | Acides et bases | fiches/troisieme-physique-chimie/acides-bases.html | fiches/troisieme-physique-chimie/acides-bases.html#entrainement | AB
+@notion nature | Reconnaître une solution | 1. Reconnaître la nature d’une solution
+@notion reaction | Réaction acide-base | 2. La réaction entre l’acide chlorhydrique et la soude
+@notion dosage | Le dosage | 3. Le dosage
+@notion securite | Calcaire et sécurité | 4. Acides, calcaire et sécurité
+
+? 1 nature | De quelle couleur est le bleu de bromothymol (BBT) dans un acide ?
++ Jaune
+- Bleu | C’est sa couleur en milieu basique.
+- Vert | C’est sa couleur en milieu neutre.
+- Rouge | Le BBT ne devient pas rouge.
+= Acide : jaune. Neutre : vert. Basique : bleu.
+
+? 1 nature | Quelle solution est basique ?
++ L’eau de chaux
+- Le jus de citron | Il est acide.
+- L’eau salée | Elle est neutre.
+- Le vinaigre | Il est acide.
+= L’eau de chaux, la soude et l’eau de Javel sont basiques : le BBT y devient bleu.
+
+? 1 nature | Le BBT devient vert dans une solution. Elle est :
++ neutre
+- acide | Le BBT serait jaune.
+- basique | Le BBT serait bleu.
+- forcément de l’eau pure | L’eau salée et l’eau sucrée sont aussi neutres.
+= Le vert indique un milieu neutre.
+
+? 1 reaction | L’acide chlorhydrique et la soude réagissent. Il se forme :
++ du chlorure de sodium et de l’eau
+- du dihydrogène et de l’eau | Le dihydrogène se forme quand un acide attaque un métal.
+- du dioxyde de carbone | Il se forme quand un acide attaque du calcaire.
+- seulement de l’eau | Il se forme aussi un sel.
+= \(\mathrm{HCl + NaOH \to NaCl + H_2O}\).
+
+? 2 reaction | La réaction entre un acide et une base est exothermique. Cela signifie :
++ qu’elle dégage de la chaleur
+- qu’elle absorbe de la chaleur | Ce serait une réaction endothermique.
+- qu’elle est très lente | Le mot ne parle pas de la vitesse.
+- qu’elle produit de la lumière | Il s’agit de chaleur.
+= On le sent en touchant le tube à essai : il se réchauffe.
+
+? 2 reaction | On mélange 0,02 mol d’acide chlorhydrique et 0,01 mol de soude. Le mélange est :
++ acide
+- neutre | Il faudrait des quantités égales.
+- basique | Il y aurait plus de soude que d’acide.
+- On ne peut pas savoir | On compare les quantités de matière.
+= L’acide est en excès : il en reste 0,01 mol. Le BBT est jaune.
+
+? 1 dosage | Doser une solution, c’est :
++ trouver sa concentration inconnue
+- la chauffer | Un dosage se fait en général sans chauffer.
+- la peser | On mesure un volume versé, pas une masse.
+- la diluer | La dilution ne donne pas la concentration.
+= On utilise une autre solution, dont on connaît la concentration.
+
+? 1 dosage | À l’équivalence d’un dosage de l’acide chlorhydrique par la soude, le BBT devient :
++ vert
+- jaune | L’acide serait encore en excès.
+- bleu | La base serait en excès.
+- incolore | Le BBT est toujours coloré.
+= À l’équivalence, le mélange est neutre.
+
+? 2 dosage | On dose 20 mL d’acide chlorhydrique par de la soude à 0,1 mol/L. Il faut 10 mL de soude. Quelle est la concentration de l’acide, en mol/L ?
+N 0,05
+= \(C_a = \frac{C_bV_b}{V_a} = \frac{0{,}1 \times 10}{20} = 0{,}05\ \mathrm{mol/L}\).
+
+? 3 dosage | Quel volume de soude à 0,2 mol/L faut-il pour neutraliser 50 mL d’acide chlorhydrique à 0,1 mol/L, en mL ?
+N 25
+= \(V_b = \frac{C_aV_a}{C_b} = \frac{0{,}1 \times 50}{0{,}2} = 25\ \mathrm{mL}\).
+
+? 1 securite | Pour diluer un acide concentré, on verse :
++ l’acide dans l’eau, doucement
+- l’eau dans l’acide | L’eau peut bouillir et projeter de l’acide.
+- les deux en même temps, vite | Il faut verser l’acide lentement.
+- l’acide dans la soude concentrée | La réaction serait très violente.
+= Versé peu à peu dans beaucoup d’eau, l’acide s’échauffe sans danger de projection. On porte aussi des gants et des lunettes.
+
+? 2 securite | Un acide attaque du calcaire. Le gaz qui se dégage trouble l’eau de chaux. C’est :
++ le dioxyde de carbone
+- le dihydrogène | Il brûle avec une petite détonation, mais ne trouble pas l’eau de chaux.
+- le dioxygène | Il rallume une bûchette presque éteinte.
+- le chlore | Ce gaz toxique n’est pas produit par cette réaction.
+= L’eau de chaux se trouble : c’est le test du dioxyde de carbone.
+
+@chapitre hydrocarbures | Hydrocarbures et combustions | fiches/troisieme-physique-chimie/hydrocarbures.html | fiches/troisieme-physique-chimie/hydrocarbures.html#entrainement | HC
+@notion retenir | Reconnaître un hydrocarbure | À retenir
+@notion familles | Les trois familles | 1. Les trois familles
+@notion combustion | Combustions complètes | 2. Les combustions complètes
+@notion danger | Dangers à la maison | 3. Les dangers à la maison
+@notion methode | Équilibrer une combustion | Méthode type : équilibrer une combustion
+
+? 1 retenir | Un hydrocarbure ne contient que :
++ du carbone et de l’hydrogène
+- du carbone et de l’oxygène | Le dioxyde de carbone, par exemple, n’est pas un hydrocarbure.
+- de l’hydrogène et de l’oxygène | C’est le cas de l’eau.
+- du carbone, de l’hydrogène et de l’oxygène | L’éthanol contient ces trois éléments : ce n’est pas un hydrocarbure.
+= « Hydro » pour hydrogène, « carbure » pour carbone.
+
+? 1 familles | Quelle est la formule du méthane ?
++ \(\mathrm{CH_4}\)
+- \(\mathrm{C_2H_4}\) | C’est l’éthylène.
+- \(\mathrm{C_2H_2}\) | C’est l’acétylène.
+- \(\mathrm{CO_2}\) | C’est le dioxyde de carbone.
+= Le méthane est le premier des alcanes, avec un seul carbone.
+
+? 2 familles | La formule générale des alcanes est :
++ \(\mathrm{C_nH_{2n+2}}\)
+- \(\mathrm{C_nH_{2n}}\) | C’est celle des alcènes.
+- \(\mathrm{C_nH_{2n-2}}\) | C’est celle des alcynes.
+- \(\mathrm{C_nH_n}\) | Ce n’est la formule générale d’aucune des trois familles.
+= Vérifiez avec le méthane : \(n = 1\) donne \(\mathrm{CH_4}\).
+
+? 2 familles | Le butane est un alcane à 4 carbones. Combien a-t-il d’atomes d’hydrogène ?
+N 10
+= \(2n + 2 = 2 \times 4 + 2 = 10\) : la formule est \(\mathrm{C_4H_{10}}\).
+
+? 2 familles | \(\mathrm{C_3H_6}\) est :
++ un alcène
+- un alcane | L’alcane à 3 carbones est \(\mathrm{C_3H_8}\).
+- un alcyne | L’alcyne à 3 carbones est \(\mathrm{C_3H_4}\).
+- un alcool | Il n’y a pas d’oxygène.
+= \(\mathrm{H}\) est le double de \(\mathrm{C}\) : la formule est de type \(\mathrm{C_nH_{2n}}\).
+
+? 1 combustion | La combustion complète d’un hydrocarbure produit :
++ du dioxyde de carbone et de l’eau
+- du dihydrogène et du carbone | Ils ne sont pas les produits d’une combustion complète.
+- du monoxyde de carbone seulement | Il se forme quand la combustion est incomplète.
+- du dioxygène | Le dioxygène est consommé.
+= Hydrocarbure + dioxygène → dioxyde de carbone + eau.
+
+? 1 combustion | Une flamme jaune qui laisse un dépôt noir montre que la combustion est :
++ incomplète
+- complète | La flamme serait bleue, sans fumée noire.
+- impossible | Il y a bien une flamme.
+- sans danger | Il peut se former du monoxyde de carbone, un gaz mortel.
+= Le dioxygène manque : il se forme du carbone, la suie.
+
+? 2 methode | \(\mathrm{CH_4 + 2\,O_2 \to CO_2 + x\,H_2O}\). Combien vaut \(x\) ?
+N 2
+= Il y a 4 atomes d’hydrogène à gauche, donc 2 molécules d’eau à droite.
+
+? 3 methode | \(\mathrm{C_3H_8 + x\,O_2 \to 3\,CO_2 + 4\,H_2O}\). Combien vaut \(x\) ?
+N 5
+= À droite : \(3 \times 2 + 4 = 10\) atomes d’oxygène, donc 5 molécules \(\mathrm{O_2}\).
+
+? 3 combustion | On brûle complètement 8 g de méthane (\(M = 16\ \mathrm{g/mol}\)). Combien de moles de dioxyde de carbone obtient-on ?
+N 0,5
+= \(n = \frac{8}{16} = 0{,}5\ \mathrm{mol}\) de méthane, et une mole de \(\mathrm{CH_4}\) donne une mole de \(\mathrm{CO_2}\).
+
+? 1 danger | Pourquoi le monoxyde de carbone est-il si dangereux ?
++ Il est mortel et n’a pas d’odeur
+- Il a une odeur très forte | On ne le sent pas, et c’est ce qui le rend si dangereux.
+- Il explose toujours | Le danger principal est l’intoxication.
+- Il refroidit la pièce | Ce n’est pas un danger de ce gaz.
+= On n’allume jamais un fourneau à charbon ou un groupe électrogène dans une pièce fermée.
+
+? 2 danger | Vous sentez une odeur de gaz dans la cuisine. Que faut-il faire ?
++ Fermer la bouteille et ouvrir les fenêtres, sans toucher aux interrupteurs
+- Allumer la lumière pour mieux voir | Une étincelle peut provoquer une explosion.
+- Craquer une allumette pour trouver la fuite | Le gaz peut exploser.
+- Fermer les fenêtres | Il faut au contraire aérer.
+= On évite toute flamme et toute étincelle, et on fait partir le gaz.
+
+@chapitre metaux | Les métaux usuels | fiches/troisieme-physique-chimie/metaux-usuels.html | fiches/troisieme-physique-chimie/metaux-usuels.html#entrainement | ME
+@notion oxydation | Oxydation à chaud | 1. L’oxydation à chaud
+@notion air | Action de l’air | 2. L’action de l’air à froid
+@notion acides | Action des acides | 3. L’action des acides dilués
+@notion calcul | Calculer avec une équation | Méthode type : calculer avec une équation-bilan
+
+? 1 oxydation | Quand un métal réagit avec le dioxygène, il se forme :
++ un oxyde
+- un acide | Il se forme un composé du métal et de l’oxygène.
+- du dihydrogène | Il se forme quand un acide attaque un métal.
+- un hydrocarbure | Il n’y a ni carbone ni hydrogène ici.
+= Métal + dioxygène → oxyde métallique.
+
+? 1 oxydation | L’oxyde d’aluminium, \(\mathrm{Al_2O_3}\), s’appelle aussi :
++ l’alumine
+- la rouille | Elle concerne le fer.
+- le vert-de-gris | Il se forme sur le cuivre.
+- la soude | C’est l’hydroxyde de sodium.
+= L’alumine est une poudre blanche.
+
+? 2 oxydation | \(\mathrm{2\,Cu + O_2 \to x\,CuO}\). Combien vaut \(x\) ?
+N 2
+= Il y a 2 atomes de cuivre et 2 atomes d’oxygène à gauche : il faut 2 CuO à droite.
+
+? 3 oxydation | \(\mathrm{4\,Al + x\,O_2 \to 2\,Al_2O_3}\). Combien vaut \(x\) ?
+N 3
+= À droite : \(2 \times 3 = 6\) atomes d’oxygène, donc 3 molécules \(\mathrm{O_2}\).
+
+? 1 air | Quel métal rouille à l’air humide ?
++ Le fer
+- L’aluminium | Il se couvre d’une couche d’alumine qui le protège.
+- Le cuivre | Il se couvre de vert-de-gris.
+- Le zinc | Il se couvre d’une couche protectrice.
+= La rouille est poreuse : elle ne protège pas le fer, qui continue à s’abîmer.
+
+? 2 air | Pourquoi l’aluminium résiste-t-il bien à l’air ?
++ Une couche mince d’alumine le protège
+- Il ne réagit jamais avec le dioxygène | Il réagit, mais seulement en surface.
+- Il est recouvert de rouille | La rouille est propre au fer.
+- Il est recouvert de peinture | Même sans peinture, il résiste.
+= La couche d’alumine est imperméable : elle arrête l’oxydation.
+
+? 1 air | Comment protéger le fer de la rouille ?
++ En le peignant ou en le graissant
+- En le mouillant | L’eau favorise la rouille.
+- En le laissant à l’air | Le dioxygène de l’air participe à la rouille.
+- En versant de l’acide dessus | L’acide attaque le fer.
+= Il faut empêcher l’air et l’eau de toucher le métal.
+
+? 1 acides | Quel métal n’est pas attaqué par l’acide chlorhydrique dilué ?
++ Le cuivre
+- Le fer | Il réagit avec un dégagement de dihydrogène.
+- Le zinc | Il réagit vivement.
+- L’aluminium | Il réagit aussi, après un petit moment.
+= L’acide chlorhydrique dilué attaque Fe, Zn et Al, mais pas Cu.
+
+? 1 acides | Quel gaz se dégage quand l’acide chlorhydrique attaque le zinc ?
++ Le dihydrogène
+- Le dioxyde de carbone | Il se dégage avec le calcaire.
+- Le dioxygène | Il ne se forme pas dans cette réaction.
+- Le diazote | Il n’y a pas d’azote dans les réactifs.
+= Près d’une flamme, le dihydrogène brûle avec une petite détonation.
+
+? 2 acides | \(\mathrm{Fe + x\,HCl \to FeCl_2 + H_2}\). Combien vaut \(x\) ?
+N 2
+= Il y a 2 atomes de chlore et 2 atomes d’hydrogène à droite.
+
+? 3 calcul | On attaque 13 g de zinc (\(M = 65\ \mathrm{g/mol}\)) par un excès d’acide : \(\mathrm{Zn + 2\,HCl \to ZnCl_2 + H_2}\). Combien de moles de dihydrogène obtient-on ?
+N 0,2
+= \(n = \frac{13}{65} = 0{,}2\ \mathrm{mol}\) de zinc, et une mole de zinc donne une mole de \(\mathrm{H_2}\).
+
+? 3 calcul | On obtient 0,2 mol de dihydrogène. Avec un volume molaire de 24 L/mol, quel est le volume de gaz, en litres ?
+N 4,8
+= \(V = n \times V_m = 0{,}2 \times 24 = 4{,}8\ \mathrm{L}\).
+
+@chapitre electrisation | Électrisation et courant | fiches/troisieme-physique-chimie/electrisation-courant.html | fiches/troisieme-physique-chimie/electrisation-courant.html#entrainement | EC
+@notion electrisation | L’électrisation | 1. L’électrisation
+@notion conducteurs | Conducteurs et isolants | 2. Conducteurs et isolants
+@notion courant | Le courant électrique | 3. Le courant électrique
+@notion lois | Lois des circuits | 4. Les lois des circuits
+@notion foudre | La foudre | 5. La foudre
+
+? 1 electrisation | Un corps qui gagne des électrons devient :
++ négatif
+- positif | Un corps devient positif quand il perd des électrons.
+- neutre | Il était neutre avant de gagner des électrons.
+- aimanté | Il s’agit d’électricité, pas de magnétisme.
+= Les électrons portent une charge négative.
+
+? 1 electrisation | Deux corps chargés positivement :
++ se repoussent
+- s’attirent | Ce sont les charges de signes contraires qui s’attirent.
+- n’agissent pas l’un sur l’autre | Des charges exercent toujours une action.
+- deviennent neutres | Ils gardent leur charge.
+= Même signe : répulsion. Signes contraires : attraction.
+
+? 2 electrisation | On frotte une règle en plastique avec un chiffon de laine. La règle devient négative. Le chiffon devient :
++ positif
+- négatif | Il a perdu les électrons que la règle a gagnés.
+- neutre | Des électrons sont passés du chiffon à la règle.
+- plus lourd | Il a perdu des électrons, de masse négligeable.
+= Les électrons gagnés par la règle viennent du chiffon.
+
+? 1 conducteurs | Lequel de ces matériaux est un isolant ?
++ Le verre
+- Le cuivre | C’est un très bon conducteur.
+- L’eau salée | Ses ions conduisent le courant.
+- Le graphite | La mine de crayon conduit le courant.
+= Dans un isolant, les charges ne peuvent pas circuler librement.
+
+? 1 conducteurs | Dans un fil de cuivre, le courant est un déplacement :
++ d’électrons
+- de protons | Ils restent dans les noyaux des atomes.
+- d’ions | C’est le cas dans une solution, comme l’eau salée.
+- d’atomes de cuivre | Les atomes restent en place.
+= Dans un métal : des électrons. Dans une solution : des ions.
+
+? 2 courant | À l’extérieur du générateur, le sens conventionnel du courant va :
++ de la borne + à la borne −
+- de la borne − à la borne + | C’est le sens de déplacement des électrons.
+- dans les deux sens à la fois | En courant continu, il y a un seul sens.
+- au hasard | Le sens est fixé par convention.
+= Les électrons se déplacent dans le sens contraire.
+
+? 1 courant | Un courant de 2 A circule pendant 10 s. Quelle est la quantité d’électricité, en coulombs ?
+N 20
+= \(q = I \times t = 2 \times 10 = 20\ \mathrm{C}\).
+
+? 2 courant | Un courant de 0,5 A circule pendant 2 minutes. Quelle est la quantité d’électricité, en coulombs ?
+N 60
+= \(t = 120\ \mathrm{s}\), donc \(q = 0{,}5 \times 120 = 60\ \mathrm{C}\).
+
+? 3 courant | \(q = 3{,}2\ \mathrm{C}\) et \(e = 1{,}6 \times 10^{-19}\ \mathrm{C}\). Le nombre d’électrons est :
++ \(2 \times 10^{19}\)
+- \(2 \times 10^{-19}\) | Un nombre d’électrons ne peut pas être plus petit que 1.
+- \(5{,}12 \times 10^{-19}\) | On divise \(q\) par \(e\), on ne multiplie pas.
+- \(2\) | N’oubliez pas la puissance de 10.
+= \(n = \frac{q}{e} = \frac{3{,}2}{1{,}6 \times 10^{-19}} = 2 \times 10^{19}\).
+
+? 1 lois | Dans un circuit en série, l’intensité est :
++ la même partout
+- plus grande près de la borne + | Le courant ne s’use pas en chemin.
+- partagée entre les lampes | C’est le cas en dérivation.
+- nulle après la première lampe | Le courant traverse tout le circuit.
+= En série : même intensité. En dérivation : même tension.
+
+? 2 lois | Un courant de 0,8 A arrive à un nœud et se partage en deux branches. L’une reçoit 0,3 A. Combien reçoit l’autre, en A ?
+N 0,5
+= Loi des nœuds : \(0{,}8 = 0{,}3 + I_2\), donc \(I_2 = 0{,}5\ \mathrm{A}\).
+
+? 1 foudre | Pendant un orage, que faut-il éviter ?
++ S’abriter sous un arbre isolé
+- Rester dans une maison | C’est un bon abri.
+- Sortir de l’eau | C’est justement ce qu’il faut faire.
+- Rester dans une voiture fermée | La carrosserie protège les passagers.
+= La foudre tombe plus souvent sur les points hauts et isolés.
+
+@chapitre resistance | Résistance et loi d’Ohm | fiches/troisieme-physique-chimie/resistance-electrique.html | fiches/troisieme-physique-chimie/resistance-electrique.html#entrainement | RS
+@notion retenir | Comprendre la résistance | À retenir
+@notion formules | Loi d’Ohm et associations | Formules à connaître
+@notion caracteristique | La caractéristique | 1. La caractéristique intensité-tension
+@notion corps | Danger pour le corps | 2. La résistance du corps humain
+@notion pieges | Pièges à éviter | Pièges à éviter
+
+? 1 retenir | L’unité de la résistance électrique est :
++ l’ohm
+- le volt | C’est l’unité de la tension.
+- l’ampère | C’est l’unité de l’intensité.
+- le watt | C’est l’unité de la puissance.
+= La résistance se note \(R\) et se mesure en ohms (Ω).
+
+? 1 formules | La loi d’Ohm s’écrit :
++ \(U = R \times I\)
+- \(U = \frac{R}{I}\) | La tension augmente avec l’intensité.
+- \(R = U \times I\) | \(U \times I\) donne la puissance.
+- \(I = R \times U\) | Une grande résistance diminue l’intensité.
+= \(U\) en volts, \(R\) en ohms, \(I\) en ampères.
+
+? 1 formules | Un conducteur de 47 Ω est traversé par un courant de 0,2 A. Quelle est la tension, en volts ?
+N 9,4
+= \(U = R \times I = 47 \times 0{,}2 = 9{,}4\ \mathrm{V}\).
+
+? 1 formules | La tension est de 12 V et l’intensité de 0,5 A. Quelle est la résistance, en ohms ?
+N 24
+= \(R = \frac{U}{I} = \frac{12}{0{,}5} = 24\ \Omega\).
+
+? 2 pieges | 50 mA correspondent, en ampères, à :
+N 0,05
+= 1 A = 1000 mA, donc \(50 \div 1000 = 0{,}05\ \mathrm{A}\).
+
+? 1 formules | Deux résistances de 30 Ω et 60 Ω sont en série. Quelle est la résistance équivalente, en ohms ?
+N 90
+= En série, on additionne : \(30 + 60 = 90\ \Omega\).
+
+? 2 formules | Deux résistances de 30 Ω et 60 Ω sont en dérivation. Quelle est la résistance équivalente, en ohms ?
+N 20
+= \(R_e = \frac{30 \times 60}{30 + 60} = \frac{1800}{90} = 20\ \Omega\).
+
+? 2 retenir | La résistance équivalente de deux résistances en dérivation est :
++ plus petite que chacune des deux
+- égale à leur somme | C’est le cas en série.
+- plus grande que chacune des deux | Le courant a deux chemins : il passe plus facilement.
+- toujours nulle | Elle est plus petite, mais pas nulle.
+= Avec deux chemins au lieu d’un, le courant passe plus facilement.
+
+? 1 caracteristique | La caractéristique d’un conducteur ohmique est :
++ une droite qui passe par l’origine
+- une courbe | La tension est proportionnelle à l’intensité.
+- un cercle | Le graphique représente \(U\) en fonction de \(I\).
+- une droite horizontale | La tension augmente avec l’intensité.
+= \(U = R \times I\) est une situation de proportionnalité.
+
+? 2 caracteristique | La caractéristique \(U\) en fonction de \(I\) passe par le point (0,2 A ; 4 V). Quelle est la résistance, en ohms ?
+N 20
+= \(R = \frac{4}{0{,}2} = 20\ \Omega\) : c’est la pente de la droite.
+
+? 3 formules | Un fil est remplacé par un fil du même métal, de même section, mais deux fois plus long. Sa résistance est :
++ multipliée par 2
+- divisée par 2 | Un fil plus long s’oppose davantage au courant.
+- inchangée | La résistance dépend de la longueur.
+- multipliée par 4 | \(R = \rho\frac{\ell}{S}\) : la longueur n’est pas au carré.
+= \(R = \rho\frac{\ell}{S}\) : la résistance est proportionnelle à la longueur.
+
+? 1 corps | Pourquoi ne faut-il jamais toucher un appareil électrique avec les mains mouillées ?
++ La peau mouillée résiste moins, donc le courant est plus fort
+- L’eau augmente la tension de la prise | La tension reste la même.
+- La peau mouillée devient isolante | C’est le contraire.
+- L’appareil risque seulement de rouiller | Le danger est l’électrocution.
+= Même tension, résistance plus faible : l’intensité est plus grande, donc le danger aussi.
+
+@chapitre lentilles | Lentilles et vision | fiches/troisieme-physique-chimie/lentilles-minces.html | fiches/troisieme-physique-chimie/lentilles-minces.html#entrainement | LE
+@notion retenir | Types de lentilles et vergence | À retenir
+@notion vocabulaire | Vocabulaire | 1. Le vocabulaire
+@notion rayons | Trois rayons à tracer | 2. Les trois rayons à savoir tracer
+@notion image | Où se forme l’image | 3. Où se forme l’image ?
+@notion oeil | L’œil et ses défauts | 4. L’œil et ses défauts
+
+? 1 retenir | Une lentille à bords minces est :
++ convergente
+- divergente | Une lentille divergente a des bords épais.
+- toujours plate | Son centre est plus épais que ses bords.
+- opaque | Une lentille est transparente.
+= Bords minces : convergente. Bords épais : divergente.
+
+? 1 retenir | Quelle est la formule de la vergence ?
++ \(C = \dfrac{1}{f}\), avec \(f\) en mètres
+- \(C = f\), avec \(f\) en mètres | La vergence est l’inverse de la distance focale.
+- \(C = \dfrac{1}{f}\), avec \(f\) en centimètres | La distance focale doit être en mètres.
+- \(C = 2f\) | Il s’agit d’un inverse.
+= La vergence s’exprime en dioptries (δ).
+
+? 2 retenir | Une lentille convergente a une distance focale de 20 cm. Quelle est sa vergence, en dioptries ?
+N 5
+= \(f = 0{,}20\ \mathrm{m}\), donc \(C = \frac{1}{0{,}20} = 5\) δ.
+
+? 2 retenir | Une lentille a une vergence de 8 δ. Quelle est sa distance focale, en centimètres ?
+N 12,5
+= \(f = \frac18 = 0{,}125\ \mathrm{m}\), soit 12,5 cm.
+
+? 1 vocabulaire | Le point où se rejoignent les rayons arrivés parallèles à l’axe d’une lentille convergente est :
++ le foyer image
+- le centre optique | Un rayon qui y passe n’est pas dévié.
+- la rétine | C’est la partie de l’œil où se forme l’image.
+- le foyer objet | Les rayons qui en viennent ressortent parallèles à l’axe.
+= On le note \(F'\).
+
+? 1 rayons | Un rayon qui passe par le centre optique d’une lentille :
++ continue tout droit
+- passe par le foyer image | C’est le cas d’un rayon arrivé parallèle à l’axe.
+- ressort parallèle à l’axe | C’est le cas d’un rayon passé par le foyer objet.
+- est arrêté | La lentille est transparente.
+= Le rayon qui passe par \(O\) n’est pas dévié : c’est le plus facile à tracer.
+
+? 2 rayons | Un rayon arrive parallèle à l’axe sur une lentille convergente. Il ressort :
++ en passant par le foyer image
+- sans être dévié | C’est le cas du rayon qui passe par le centre.
+- parallèle à l’axe | C’est le cas d’un rayon passé par le foyer objet.
+- en s’éloignant de l’axe | C’est l’effet d’une lentille divergente.
+= C’est la définition du foyer image \(F'\).
+
+? 2 image | Une loupe donne une image droite et agrandie. L’objet est placé :
++ entre la lentille et son foyer
+- très loin de la lentille | L’image serait renversée et plus petite.
+- au double de la distance focale | L’image serait renversée et de même taille.
+- derrière l’observateur | L’objet est devant la loupe, tout près.
+= À moins d’une distance focale, l’image est virtuelle, droite et plus grande.
+
+? 3 image | Un objet est placé à \(2f\) d’une lentille convergente. L’image est :
++ renversée et de même taille
+- droite et plus grande | C’est le cas de la loupe, à moins de \(f\).
+- renversée et plus petite | C’est le cas à plus de \(2f\).
+- droite et de même taille | Une image réelle est toujours renversée.
+= À \(2f\), l’image se forme aussi à \(2f\) de l’autre côté.
+
+? 1 oeil | Un œil myope voit mal :
++ de loin
+- de près | C’est le cas d’un hypermétrope.
+- les couleurs | Ce serait le daltonisme.
+- la nuit seulement | La myopie gêne aussi le jour.
+= L’image d’un objet éloigné se forme en avant de la rétine.
+
+? 1 oeil | Avec quelle lentille corrige-t-on la myopie ?
++ Une lentille divergente
+- Une lentille convergente | Elle corrige l’hypermétropie et la presbytie.
+- Une loupe | C’est une lentille convergente.
+- Un prisme | Il disperse la lumière.
+= L’œil myope est trop convergent : la lentille divergente écarte les rayons avant l’œil.
+
+? 2 oeil | Avec l’âge, un adulte éloigne son journal pour lire. Il est sans doute :
++ presbyte
+- myope | Un myope voit bien de près.
+- daltonien | Il s’agirait de confondre des couleurs.
+- aveugle | Il lit encore, à condition d’éloigner le journal.
+= L’œil accommode moins bien avec l’âge. On corrige avec des lentilles convergentes.
+
+@chapitre lumiere | Dispersion de la lumière | fiches/troisieme-physique-chimie/dispersion-lumiere.html | fiches/troisieme-physique-chimie/dispersion-lumiere.html#entrainement | LU
+@notion retenir | Lumière blanche et couleurs | À retenir
+@notion prisme | Le prisme | 1. Le prisme
+@notion synthese | Refaire la lumière blanche | 2. Refaire la lumière blanche
+@notion couleur | Couleur des objets | 3. La couleur des objets
+
+? 1 retenir | La lumière blanche est :
++ un mélange de lumières de toutes les couleurs
+- une lumière d’une seule couleur | Ce serait une lumière monochromatique.
+- une lumière sans couleur | Un prisme montre toutes les couleurs qu’elle contient.
+- un mélange de noir et de gris | Le noir correspond à une absence de lumière.
+= Elle est polychromatique : du rouge au violet.
+
+? 1 retenir | Une lumière monochromatique :
++ a une seule couleur
+- a toutes les couleurs | C’est une lumière polychromatique.
+- est toujours blanche | La lumière blanche contient plusieurs couleurs.
+- est invisible | Un laser rouge, par exemple, se voit très bien.
+= « Mono » veut dire un, « chrome » veut dire couleur.
+
+? 1 prisme | Un prisme traversé par la lumière blanche donne :
++ un spectre coloré
+- une lumière noire | Le prisme laisse passer la lumière.
+- une ombre | Le prisme est transparent.
+- une lumière plus blanche | Il sépare les couleurs au lieu de les mélanger.
+= C’est la dispersion : les couleurs sont séparées.
+
+? 2 prisme | Quelle couleur est la plus déviée par un prisme ?
++ Le violet
+- Le rouge | C’est la moins déviée.
+- Le vert | Il est au milieu du spectre.
+- Toutes le sont autant | Si c’était le cas, elles ne seraient pas séparées.
+= Du moins dévié au plus dévié : du rouge au violet.
+
+? 1 prisme | Dans l’arc-en-ciel, qu’est-ce qui joue le rôle du prisme ?
++ Les gouttes de pluie
+- Les nuages | Ce sont les gouttes qui dispersent la lumière.
+- Le vent | Il n’a pas d’effet sur la lumière.
+- Le sol | L’arc-en-ciel se forme dans le ciel.
+= Il faut du soleil et de la pluie en même temps.
+
+? 2 prisme | Pour voir un arc-en-ciel, il faut avoir :
++ le Soleil dans le dos
+- le Soleil en face | On regarde vers la pluie, le dos au Soleil.
+- la pluie dans le dos | La pluie est devant soi.
+- la nuit complète | Il faut la lumière du Soleil.
+= La lumière du Soleil entre dans les gouttes et revient vers nos yeux.
+
+? 1 synthese | On fait tourner très vite un disque peint aux couleurs du spectre. On voit :
++ du blanc
+- du noir | Le mélange des lumières colorées donne du blanc.
+- seulement du rouge | Toutes les couleurs se mélangent dans l’œil.
+- chaque couleur bien séparée | La rotation est trop rapide pour l’œil.
+= C’est le disque de Newton : la synthèse de la lumière blanche.
+
+? 1 couleur | Une tomate est rouge à la lumière du jour parce qu’elle :
++ diffuse surtout la lumière rouge
+- absorbe surtout la lumière rouge | La couleur vue est celle qui est renvoyée.
+- produit de la lumière rouge | Une tomate n’est pas une source de lumière.
+- laisse passer le vert | Elle absorbe les autres couleurs.
+= Un objet absorbe une partie de la lumière et renvoie le reste.
+
+? 2 couleur | On éclaire un objet vert avec une lumière rouge. Il paraît :
++ noir
+- vert | Il n’y a pas de vert dans la lumière reçue.
+- rouge | Un objet vert absorbe le rouge.
+- blanc | Un objet blanc paraîtrait rouge.
+= Il absorbe le rouge et n’a pas de vert à renvoyer.
+
+? 2 couleur | On éclaire une feuille blanche avec une lumière verte. Elle paraît :
++ verte
+- blanche | Elle ne reçoit que du vert.
+- noire | Le blanc renvoie toutes les lumières reçues.
+- rouge | Il n’y a pas de rouge dans la lumière reçue.
+= Un objet blanc renvoie toutes les couleurs qu’il reçoit : ici, seulement le vert.
+
+? 3 couleur | Pourquoi porte-t-on plutôt des vêtements clairs quand il fait très chaud ?
++ Ils renvoient la plus grande partie de la lumière
+- Ils absorbent plus de lumière | Ce sont les vêtements foncés.
+- Ils produisent du froid | Un tissu ne produit pas de froid.
+- Ils sont toujours plus légers | C’est la couleur qui compte ici.
+= Un vêtement noir absorbe presque toute la lumière et s’échauffe davantage.
+
+? 3 retenir | Une lumière traverse un prisme et ressort sans se décomposer, avec une seule couleur. Cette lumière est :
++ monochromatique
+- blanche | Elle donnerait un spectre coloré.
+- polychromatique | On verrait plusieurs couleurs.
+- noire | Le noir est une absence de lumière.
+= Une seule couleur ne peut pas être séparée en plusieurs.
+
+@chapitre forces | Forces et équilibre | fiches/troisieme-physique-chimie/forces.html | fiches/troisieme-physique-chimie/forces.html#entrainement | FO
+@notion types | Types d’actions | 1. Les types d’actions
+@notion representer | Représenter une force | 2. Représenter une force
+@notion poids | Le poids | 3. Le poids
+@notion equilibre | Équilibre sous deux forces | 4. Équilibre sous l’action de deux forces
+@notion reciproques | Actions réciproques | 5. Le principe des actions réciproques
+
+? 1 types | Laquelle de ces actions s’exerce à distance ?
++ L’action d’un aimant sur un clou
+- La poussée du doigt sur une porte | Le doigt touche la porte.
+- La traction d’une corde | La corde est attachée à l’objet.
+- L’action du vent sur une voile | L’air touche la voile.
+= Le poids et l’action d’un aimant agissent sans contact.
+
+? 1 representer | L’unité de l’intensité d’une force est :
++ le newton
+- le kilogramme | C’est l’unité de la masse.
+- le joule | C’est l’unité du travail et de l’énergie.
+- le watt | C’est l’unité de la puissance.
+= L’intensité d’une force se mesure en newtons (N), avec un dynamomètre.
+
+? 1 representer | Avec quel appareil mesure-t-on l’intensité d’une force ?
++ Un dynamomètre
+- Une balance | Elle mesure une masse.
+- Un voltmètre | Il mesure une tension électrique.
+- Un thermomètre | Il mesure une température.
+= Le dynamomètre contient un ressort qui s’allonge avec la force.
+
+? 2 representer | On choisit l’échelle 1 cm pour 10 N. Quelle est la longueur de la flèche d’une force de 35 N, en cm ?
+N 3,5
+= \(35 \div 10 = 3{,}5\ \mathrm{cm}\).
+
+? 1 poids | Quelle est la direction du poids d’un objet ?
++ Verticale
+- Horizontale | Un objet lâché tombe vers le bas.
+- Parallèle au sol en pente | Le poids reste vertical, même sur une pente.
+- Cela dépend de l’objet | La direction est la même pour tous.
+= Le poids est vertical, dirigé vers le bas, et s’applique au centre de gravité.
+
+? 1 poids | Un sac a une masse de 25 kg. Avec \(g = 10\ \mathrm{N/kg}\), quel est son poids, en newtons ?
+N 250
+= \(P = m \times g = 25 \times 10 = 250\ \mathrm{N}\).
+
+? 2 poids | Un astronaute de 70 kg va sur la Lune. Sa masse là-bas est :
++ 70 kg
+- environ 12 kg | C’est son poids qui est environ 6 fois plus petit.
+- 420 kg | La masse n’augmente pas.
+- 0 kg | Il est toujours fait de la même matière.
+= La masse ne change pas d’un lieu à l’autre. Le poids, lui, change.
+
+? 1 equilibre | Un solide soumis à deux forces est en équilibre si ces forces ont :
++ la même droite d’action, la même intensité et des sens contraires
+- la même intensité et le même sens | Elles entraîneraient l’objet du même côté.
+- des intensités différentes | L’objet se mettrait en mouvement.
+- des droites d’action perpendiculaires | Elles ne pourraient pas se compenser.
+= On écrit \(\vec{F_1} + \vec{F_2} = \vec{0}\).
+
+? 2 equilibre | Une lampe de poids 15 N est suspendue à un fil et reste immobile. Quelle est la tension du fil, en newtons ?
+N 15
+= La lampe est en équilibre : la tension du fil a la même intensité que le poids.
+
+? 3 equilibre | Un livre de 0,8 kg est posé sur une table horizontale. Avec \(g = 10\ \mathrm{N/kg}\), quelle est l’intensité de la réaction de la table, en newtons ?
+N 8
+= \(P = 0{,}8 \times 10 = 8\ \mathrm{N}\) et, à l’équilibre, \(R = P\).
+
+? 2 reciproques | Un footballeur frappe un ballon avec une force de 200 N. Le ballon exerce sur son pied une force de :
++ 200 N, de sens contraire
+- 0 N | Le pied sent bien le choc.
+- 100 N, de sens contraire | Les deux forces ont toujours la même intensité.
+- 200 N, dans le même sens | Les deux forces sont opposées.
+= Si A exerce une force sur B, alors B exerce sur A une force opposée.
+
+? 3 reciproques | Les deux forces d’une action réciproque ne s’annulent pas. Pourquoi ?
++ Elles s’appliquent à deux corps différents
+- Elles n’ont pas la même intensité | Elles ont exactement la même intensité.
+- Elles ont le même sens | Elles sont de sens contraires.
+- L’une arrive après l’autre | Elles existent en même temps.
+= Pour s’annuler, deux forces doivent s’appliquer au même corps.
+
+@chapitre travail | Travail et puissance | fiches/troisieme-physique-chimie/travail-puissance.html | fiches/troisieme-physique-chimie/travail-puissance.html#entrainement | TP
+@notion retenir | Travail et puissance | À retenir
+@notion formules | Formules et calculs | Formules à connaître
+@notion signe | Moteur ou résistant | 1. Travail moteur ou résistant
+@notion pieges | Pièges à éviter | Pièges à éviter
+
+? 1 retenir | L’unité du travail est :
++ le joule
+- le watt | C’est l’unité de la puissance.
+- le newton | C’est l’unité de la force.
+- le mètre | C’est l’unité de longueur.
+= Un joule est le travail d’une force de 1 N sur un déplacement de 1 m.
+
+? 1 retenir | La puissance est :
++ la rapidité avec laquelle un travail est fait
+- une autre façon de dire force | Deux moteurs peuvent exercer la même force et avoir des puissances différentes.
+- la masse d’une machine | La masse n’est pas une puissance.
+- la distance parcourue | Elle intervient dans le travail.
+= Même travail en moins de temps : la puissance est plus grande.
+
+? 1 formules | Une force de 80 N déplace une caisse de 5 m dans sa direction et son sens. Quel est son travail, en joules ?
+N 400
+= \(W = F \times \ell = 80 \times 5 = 400\ \mathrm{J}\).
+
+? 2 formules | On monte un seau de 10 kg à 15 m de hauteur. Avec \(g = 10\ \mathrm{N/kg}\), quel est le travail nécessaire, en joules ?
+N 1500
+= \(W = m \times g \times h = 10 \times 10 \times 15 = 1500\ \mathrm{J}\).
+
+? 1 formules | Un travail de 600 J est fait en 30 s. Quelle est la puissance, en watts ?
+N 20
+= \(\mathcal{P} = \frac{W}{t} = \frac{600}{30} = 20\ \mathrm{W}\).
+
+? 2 pieges | Un moteur fait un travail de 24 000 J en 2 minutes. Quelle est sa puissance, en watts ?
+N 200
+= \(t = 120\ \mathrm{s}\), donc \(\mathcal{P} = \frac{24\,000}{120} = 200\ \mathrm{W}\).
+
+? 3 formules | Un cheval tire une charrette avec une force de 400 N à la vitesse de 1,5 m/s. Quelle est sa puissance, en watts ?
+N 600
+= \(\mathcal{P} = F \times v = 400 \times 1{,}5 = 600\ \mathrm{W}\).
+
+? 1 signe | Un travail résistant est le travail d’une force qui :
++ s’oppose au mouvement
+- aide le mouvement | C’est un travail moteur.
+- est perpendiculaire au mouvement | Son travail est nul.
+- est très grande | L’intensité ne donne pas la nature du travail.
+= Les frottements ont en général un travail résistant.
+
+? 2 signe | Une valise est déplacée sur un sol horizontal. Le travail de son poids est :
++ nul
+- moteur | Il le serait si la valise descendait.
+- résistant | Il le serait si la valise montait.
+- égal à son poids | Un travail ne s’exprime pas en newtons.
+= Le poids est vertical et le déplacement est horizontal : ils sont perpendiculaires.
+
+? 1 signe | Une pierre tombe d’un toit. Le travail de son poids est :
++ moteur
+- résistant | Il l’est quand l’objet monte.
+- nul | Le poids a la même direction que le mouvement.
+- négatif car elle tombe | Le poids aide la chute : son travail est positif.
+= Le poids est dirigé vers le bas, comme le mouvement.
+
+? 3 retenir | Deux ouvriers montent la même charge à la même hauteur. Awa met 10 s, Moussa met 20 s. On peut dire que :
++ ils font le même travail, mais Awa est plus puissante
+- Awa fait un travail deux fois plus grand | Même charge et même hauteur : le travail est le même.
+- Moussa est plus puissant | Il met plus de temps.
+- ils ont la même puissance | Leurs durées sont différentes.
+= \(W = m \times g \times h\) est le même, et \(\mathcal{P} = \frac{W}{t}\).
+
+? 2 pieges | Une vitesse de 36 km/h vaut, en m/s :
+N 10
+= \(36\,000\ \mathrm{m}\) en \(3600\ \mathrm{s}\) : \(36 \div 3{,}6 = 10\ \mathrm{m/s}\).
+
+@chapitre energies | Énergies et rendement | fiches/troisieme-physique-chimie/transformations-energies.html | fiches/troisieme-physique-chimie/transformations-energies.html#entrainement | EN
+@notion retenir | Conservation, effet Joule | À retenir
+@notion formes | Formes d’énergie | 1. Les formes d’énergie
+@notion convertisseurs | Convertisseurs | 2. Les convertisseurs
+@notion formules | Formules et calculs | Formules à connaître
+
+? 1 formes | Une voiture qui roule possède de l’énergie :
++ cinétique
+- potentielle à cause de sa vitesse | L’énergie liée au mouvement est l’énergie cinétique.
+- lumineuse uniquement | L’énergie de son mouvement est plus importante ici.
+- nulle | Il faut de l’énergie pour la mettre en mouvement.
+= Énergie cinétique : due au mouvement. Énergie potentielle : due à la hauteur.
+
+? 1 formes | L’eau retenue en haut d’un barrage possède de l’énergie :
++ potentielle
+- cinétique | L’eau retenue ne bouge presque pas.
+- électrique | L’électricité est produite plus tard, par l’alternateur.
+- chimique | On utilise ici la hauteur de l’eau.
+= Quand l’eau descend, cette énergie se transforme en énergie cinétique.
+
+? 2 formes | La vitesse d’une voiture double. Son énergie cinétique, \(E_c = \frac12mv^2\), est multipliée par :
+N 4
+= La vitesse est au carré : \(2^2 = 4\). C’est pourquoi la vitesse est si dangereuse.
+
+? 1 convertisseurs | Un panneau solaire transforme :
++ l’énergie de la lumière en énergie électrique
+- l’énergie électrique en lumière | C’est le rôle d’une lampe.
+- l’énergie chimique en énergie électrique | C’est le rôle d’une pile.
+- l’énergie mécanique en énergie électrique | C’est le rôle d’un alternateur.
+= On dit aussi énergie rayonnante.
+
+? 1 convertisseurs | Quel appareil transforme l’énergie mécanique en énergie électrique ?
++ L’alternateur
+- Le moteur électrique | Il fait la transformation inverse.
+- Le fer à repasser | Il transforme l’énergie électrique en chaleur.
+- La pile | Elle utilise de l’énergie chimique.
+= La dynamo d’un vélo fonctionne sur le même principe.
+
+? 1 retenir | L’effet Joule est :
++ l’échauffement d’un conducteur traversé par un courant
+- le refroidissement d’un conducteur | Le conducteur s’échauffe.
+- la production de lumière par le Soleil | Il s’agit d’un phénomène électrique.
+- l’attraction entre deux aimants | C’est du magnétisme.
+= Il est utile dans un fer à repasser, mais c’est une perte dans un câble.
+
+? 1 formules | Une lampe fonctionne sous 220 V avec un courant de 0,5 A. Quelle est sa puissance, en watts ?
+N 110
+= \(\mathcal{P} = U \times I = 220 \times 0{,}5 = 110\ \mathrm{W}\).
+
+? 2 formules | Un ventilateur de 60 W fonctionne pendant 5 h. Quelle énergie consomme-t-il, en wattheures ?
+N 300
+= \(E = \mathcal{P} \times t = 60 \times 5 = 300\ \mathrm{Wh}\), soit 0,3 kWh.
+
+? 2 formules | Un appareil de 2000 W fonctionne 3 h. Quelle énergie consomme-t-il, en kWh ?
+N 6
+= \(2000\ \mathrm{W} = 2\ \mathrm{kW}\), donc \(E = 2 \times 3 = 6\ \mathrm{kWh}\).
+
+? 3 formules | Un conducteur de 10 Ω est traversé par un courant de 2 A pendant 60 s. Quelle énergie dégage-t-il par effet Joule, en joules ?
+N 2400
+= \(E = R \times I^2 \times t = 10 \times 4 \times 60 = 2400\ \mathrm{J}\).
+
+? 2 convertisseurs | Un moteur reçoit 1000 J et fournit 800 J de travail utile. Quel est son rendement, en pourcentage ?
+N 80
+= \(r = \frac{800}{1000} = 0{,}8 = 80\,\%\). Le reste est perdu, surtout en chaleur.
+
+? 3 retenir | Un vendeur affirme que son moteur a un rendement de 120 %. C’est :
++ impossible, car l’énergie ne se crée pas
+- possible si le moteur est neuf | Même neuf, un moteur ne crée pas d’énergie.
+- possible s’il tourne très vite | La vitesse ne crée pas d’énergie.
+- normal | Le rendement est toujours inférieur à 100 %.
+= Une machine ne peut pas fournir plus d’énergie qu’elle n’en reçoit.

@@ -3625,3 +3625,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-29 — Claude — Simulation : BFEM maths, et appréciations corrigées
 - `tools/simulation/bfem-maths.txt` : 13 chapitres, 156 questions ; `@examen BFEM`, pas de ligne `@series` pour une classe sans série. L'appréciation du chapitre est jugée sur les questions déjà vues (retour d'Ousmane : elle contredisait la note du quiz). Suite prévue par Claude : sciences physiques et SVT du BFEM.
+
+### 2026-12-29 — Claude — Simulation : sciences physiques du BFEM
+- `tools/simulation/bfem-physique.txt` : 11 chapitres, 132 questions. SVT du BFEM en cours par Claude.
