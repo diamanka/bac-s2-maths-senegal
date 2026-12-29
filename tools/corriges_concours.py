@@ -49,7 +49,7 @@ def generer(slug, nom, bfem=False):
     for p in sources:
         sujet = p.stem[len(slug) + 1:]
         # Le sujet est un PDF ou une transcription HTML (la page est préférée quand elle existe seule).
-        origine = {('histoire-geographie', '2024_g1_transcrit'): '2024_g1_sujet', ('mathematiques', '2024_g2_transcrit'): '2024_g2_sujet', ('francais', '2025_tsq_g2_transcrit'): '2025_tsq_g2_sujet', ('mathematiques', '2024_g1_transcrit'): '2024_g1_sujet', ('physique-chimie', '2025_g2_transcrit'): '2025_g2_sujet', ('francais', '2026_tsq_g1_transcrit'): '2026_tsq_g1_sujet', ('francais', '2026_composition_transcrit'): '2026_composition_sujet', ('histoire-geographie', '2026_g1_transcrit'): '2026_g1_sujet', ('physique-chimie', '2026_g1_transcrit'): '2026_g1_sujet'}.get((slug, sujet)) if bfem else None
+        origine = {('francais', '2025_normale_g1_sujet'): '2025_composition_g1_sujet', ('histoire-geographie', '2024_g1_transcrit'): '2024_g1_sujet', ('mathematiques', '2024_g2_transcrit'): '2024_g2_sujet', ('francais', '2025_tsq_g2_transcrit'): '2025_tsq_g2_sujet', ('mathematiques', '2024_g1_transcrit'): '2024_g1_sujet', ('physique-chimie', '2025_g2_transcrit'): '2025_g2_sujet', ('francais', '2026_tsq_g1_transcrit'): '2026_tsq_g1_sujet', ('francais', '2026_composition_transcrit'): '2026_composition_sujet', ('histoire-geographie', '2026_g1_transcrit'): '2026_g1_sujet', ('physique-chimie', '2026_g1_transcrit'): '2026_g1_sujet'}.get((slug, sujet)) if bfem else None
         sujet_lien = origine if origine and (pdfs / f'{origine}.pdf').exists() else sujet
         ext = 'pdf' if (pdfs / f'{sujet_lien}.pdf').exists() else 'html'
         assert (pdfs / f'{sujet_lien}.{ext}').exists(), sujet_lien
@@ -66,6 +66,10 @@ def generer(slug, nom, bfem=False):
                 f'<header class="hero"><div class="ico">{icone}</div><h1>{t}</h1><p>Corrigé rédigé, non officiel · {html.escape(nom)}</p></header>\n<main>\n'
                 f'<a class="back" href="{retour}">← {html.escape(nom)}</a> <a class="back" href="{pdf}/{sujet_lien}.{ext}">Voir le sujet{" (PDF)" if ext == "pdf" else ""}</a>\n{corps}\n'
                 '<p class="foot">Corrigé rédigé pour ce site, non officiel, à faire relire par un professeur. Le corrigé du jury n’a pas été publié.</p>\n' + prof(pied))
+        if bfem and (slug, sujet) == ('francais', '2025_normale_g1_sujet'):
+            page = page.replace('Voir le sujet (PDF)</a>', 'Voir le sujet (PDF)</a> <a class="back" href="2025_tsq_g1_sujet.html">Corrigé du texte suivi de questions</a>', 1)
+        if bfem and (slug, sujet) == ('francais', '2025_tsq_g1_sujet'):
+            page = page.replace(' Le corrigé du jury n’a pas été publié.', ' Le corrigé ressaisi (en-tête non vérifié) est également proposé dans le catalogue de français.')
         if bfem and (slug, sujet) == ('mathematiques', '2024_g2_transcrit'):
             page = page.replace(' Le corrigé du jury n’a pas été publié.', ' Le corrigé officiel DEXCO est accessible dans le catalogue de mathématiques.')
         if bfem and (slug, sujet) == ('svt', '2024_g2_sujet'):

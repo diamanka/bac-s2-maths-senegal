@@ -114,9 +114,9 @@ SOURCES = {
 
     ],
     "francais": [
-        dict(annee="2025", groupe="1", session="Session normale · 1<sup>er</sup> groupe", session_court="Session normale",
-             titre="Composition française et texte suivi de questions", note="BFEM 2025. En-tête officiel : République du Sénégal, ministère de l’Éducation nationale, Direction des examens et concours. Pas de corrigé dans ce fichier.",
-             fichier="college/bfem/sujets/francais/2025_normale_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None),
+        dict(annee="2025", groupe="1", session="Composition · 1<sup>er</sup> groupe", session_court="Composition · 1<sup>er</sup> groupe",
+             titre="Composition française", note="Copie DEXCO 2025, session normale, 1<sup>er</sup> groupe. Page 1/1 : composition française. Extraite sans retouche du fichier combiné déjà archivé ; le texte suivi de questions dispose de sa propre carte ci-dessous. Source : CEM Djibril Diaw.",
+             fichier="college/bfem/sujets/francais/2025_composition_g1_sujet.pdf", url="https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/", lien=None, corrige_redige="2025_normale_g1_sujet"),
 
     ],
 }
@@ -136,6 +136,7 @@ GR = {"1": "1<sup>er</sup> groupe", "2": "2<sup>e</sup> groupe", "r": "secours"}
 
 # Scans complets récupérés après transcription, correction rédigée conservée par son identifiant.
 _SCANS_ORIGINAUX = {
+    ('francais', '2025_tsq_g1_transcrit.pdf'): ('2025_tsq_g1_sujet.pdf', 'Copie DEXCO 2025, session normale, 1<sup>er</sup> groupe. Texte suivi de questions, une page complète extraite sans retouche de la seconde page du fichier combiné déjà archivé. Source : CEM Djibril Diaw. Le corrigé ressaisi historique, non authentifié, et le corrigé rédigé non officiel sont distingués.', 'https://www.cemdjibrildiaw.com/courses/telechargez-les-epreuves-du-bfem-2025/'),
     ('histoire-geographie', '2024_g1_transcrit.pdf'): ('2024_g1_sujet.pdf', 'Copie DEXCO 2024, session normale, 1<sup>er</sup> groupe. Deux pages complètes de questions et documents, remises dans l’ordre sans retouche ; en-tête partiellement rogné en haut de la page 1, année confirmée par le pied de page et la page 2. Source : Épreuves et Corrigés. Corrigé rédigé non officiel.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/42733-histoire-geographie-bfem-2026-senegal-prepa'),
     ('physique-chimie', '2024_g1_transcrit.pdf'): ('2024_g1_sujet.pdf', 'Copie DEXCO 2024, session normale, 1<sup>er</sup> groupe, deux pages complètes. Extraite sans retouche d’une compilation Épreuves et Corrigés. Le corrigé ressaisi historique est conservé. Précisions : 1.2.2, la réponse attendue dans cette liste est « alcynes » ; 1.2.4, l’égalité des quantités de matière vaut ici pour l’acide et la base monofonctionnels (proportions 1:1). Les produits corrosifs du sujet relèvent uniquement d’un exercice théorique ou d’une manipulation en laboratoire sous supervision du professeur.', 'https://epreuvesetcorriges.com/categories/senegal/examens/bfem/42735-physique-chimie-bfem-2026-senegal-prepa-annales'),
     ('mathematiques', '2024_g2_transcrit.pdf'): ('2024_g2_sujet.pdf', 'Copie de l’épreuve DEXCO 2024, session normale, 2<sup>e</sup> groupe. Deux pages complètes de questions ; haut de la première page rogné, année et en-tête confirmés à la page 2. Source : Le Petit Koldois. Le sujet et le corrigé ont été séparés sans retouche des pages.', 'https://www.lepetitkoldois.sn/second-groupe-bfem-2024'),
@@ -514,6 +515,8 @@ _ajout("svt", "2025", "2", "Corrigé seul · " + GR["2"], "Corrigé", "2025_g2_c
 _ajout("francais", "2025", "1", "Texte suivi · Transcription · " + GR["1"], "Sujet", "2025_tsq_g1_transcrit.pdf",
        N_VU + " Le texte d’auteur est résumé.", _SC + "895918599/epreuves-BFEM-2025-texte-suivi-de-questions",
        dict(fichier="college/bfem/sujets/francais/2025_tsq_g1_corrige_transcrit.pdf", note="Corrigé ressaisi. En-tête officiel non vérifié."))
+SOURCES["francais"][-1]["corrige_redige"] = "2025_tsq_g1_sujet"
+SOURCES["francais"][-1]["corrige_complementaire"] = True
 _COFF = "Corrigé officiel ressaisi d’après une copie qui porte le tampon de la Direction des examens et concours. Transcription non officielle."
 for _s, _f, _k, _n in (
     ("mathematiques", "2022_transcrit", "2022_g1_corrige_officiel_transcrit", _COFF),
