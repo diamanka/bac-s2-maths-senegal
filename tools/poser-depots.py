@@ -121,7 +121,7 @@ def appliquer(racine='.'):
         if page.startswith(('tools/', 'administration/', '_site/', '.')):
             continue
         s = f.read_text(encoding='utf-8')
-        if 'annales-ui.js' not in s or '</body>' not in s or re.search(r'http-equiv="?refresh', s, re.I):
+        if page != 'simulation/index.html' and 'annales-ui.js' not in s or '</body>' not in s or re.search(r'http-equiv="?refresh', s, re.I):
             continue
         s = re.sub(r'<script defer src="[./]*signaler\.js[^"]*"></script>', '', s)
         i = s.rfind('</body>')

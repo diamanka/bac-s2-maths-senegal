@@ -53,6 +53,7 @@
     var r=document.getElementById('bk'),u=r&&r.closest('.ann-ui');if(!u||u.querySelector('.sig-b'))return;
     u.appendChild(bouton(function(){return propre((u.querySelector('h2')||{}).textContent)}));
   }
+  window.signalerErreur=ouvrir;
   var app=document.getElementById('app');
   if(app){vue();new MutationObserver(vue).observe(app,{childList:true})}
 })();

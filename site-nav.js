@@ -22,6 +22,7 @@ function buildNav(){
  +'<li class="has"><a class="l" href="'+prefix+'college/">Collège</a><div class="sub">'+collegeSub()+'</div></li>'
  +'<li class="has"><a class="l" href="'+prefix+'lycee/">Lycée</a><div class="sub"><a href="'+prefix+'lycee/seconde/">Seconde</a><a href="'+prefix+'lycee/premiere/">Première</a><a href="'+prefix+'bac.html">Terminale – BAC</a></div></li>'
  +'<li class="has"><a class="l" href="'+prefix+'concours/">Concours</a><div class="sub">'+concoursSub()+'</div></li>'
+ +'<li><a class="l" href="'+prefix+'simulation/">Simulation</a></li>'
  +'<li><a class="l" href="'+prefix+'universites/">Liens utiles</a></li>'
  +'<li><a class="l" href="'+prefix+'contact/">Contact</a></li>'
  +'</ul></nav>');
@@ -37,6 +38,7 @@ function markCurrent(nav){
  else if(/^concours\//.test(rel))top="concours/";
  else if(/^universites\//.test(rel))top="universites/";
  else if(/^contact\//.test(rel))top="contact/";
+ else if(/^simulation\//.test(rel))top="simulation/";
  if(!top)return;
  var links=nav.querySelectorAll("ul>li>a.l");
  var already=nav.querySelector('ul>li>a.l[aria-current="page"]');
@@ -50,10 +52,11 @@ function markCurrent(nav){
 function complete(nav){
  var ul=nav.querySelector("ul");if(!ul)return;
  var tops=ul.querySelectorAll(":scope>li>a.l");
- var hasLiens=false,hasContact=false,concoursLi=null,collegeLi=null;
+ var hasLiens=false,hasContact=false,liensLi=null,hasSimulation=false,concoursLi=null,collegeLi=null;
  for(var i=0;i<tops.length;i++){
   var t=(tops[i].textContent||"").trim();
-  if(t==="Liens utiles"||t==="Universités")hasLiens=true;
+  if(t==="Liens utiles"||t==="Universités"){hasLiens=true;liensLi=tops[i].parentNode}
+  if(t==="Simulation")hasSimulation=true;
   if(t==="Contact")hasContact=true;
   if(t==="Concours")concoursLi=tops[i].parentNode;
   if(t==="Collège")collegeLi=tops[i].parentNode;
@@ -76,6 +79,7 @@ function complete(nav){
    });
   }
  }
+ if(!hasSimulation)ul.insertBefore(el('<li><a class="l" href="'+prefix+'simulation/">Simulation</a></li>'),liensLi||(concoursLi&&concoursLi.nextSibling));
  if(!hasLiens)ul.appendChild(el('<li><a class="l" href="'+prefix+'universites/">Liens utiles</a></li>'));
  if(!hasContact)ul.appendChild(el('<li><a class="l" href="'+prefix+'contact/">Contact</a></li>'));
 }
