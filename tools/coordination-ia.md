@@ -3688,3 +3688,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-29 — Claude — Simulation : un quiz de chapitre pose toutes ses questions (demande d'Ousmane)
 - Plus de quiz limité à 10 : les 12 (ou 15) questions du chapitre passent l'une après l'autre, note sur 20. À la fin : reprendre seulement les questions ratées, passer au chapitre suivant, ou refaire tout le chapitre. Un chapitre commencé avec l'ancienne version propose « Finir le chapitre : 2 questions ». Épreuve blanche inchangée (20 questions).
+
+
+### 2026-12-29 — Dot — Première : sécuriser les formules déjà corrigées par Claude
+- La conversion des fractions reconstituait `sin x / x` comme `sin(x/x)` et `sin x / cos x` comme une fraction au mauvais endroit. Après les corrections HTML de Claude, les sources de génération restaient inchangées. Écriture explicite `(sin x)/x` et `(sin x)/(cos x)` dans les quatre modules de préparation Première S1/S2, y compris le complément S1 V2.
+- Générateur complet : seules les quatre pages angles/trigonométrie et limites/continuité changent par rapport au généré ancien ; leurs quatre empreintes correspondent exactement aux HTML corrigés de main. Ce lot ne modifie donc ni HTML public, ni cache, ni exercice, ni PDF. Ne pas déployer de régénération globale sans vérifier les fractions des autres sources. Les autres corrections de Claude restent intactes.

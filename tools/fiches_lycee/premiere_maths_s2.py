@@ -463,7 +463,7 @@ MATHS_S2 = [{'slug': 'polynomes-equations-inequations-systemes',
   'c2': '#bb8fce',
   'retenir': ['<span class="hl">π rad = 180°</span> ; un angle orienté est défini modulo <span class="hl">2π</span>. '
               'La mesure principale est dans <span class="hl">]−π ; π]</span>.',
-              '<span class="hl">cos²x + sin²x = 1</span> ; <span class="hl">tan x = sin x / cos x</span>.',
+              '<span class="hl">cos²x + sin²x = 1</span> ; <span class="hl">tan x = (sin x)/(cos x)</span>.',
               '<span class="hl">cos(a + b) = cos a cos b − sin a sin b</span> ; <span class="hl">sin(a + b) = sin a '
               'cos b + cos a sin b</span>.',
               'Duplication : <span class="hl">cos 2a = 2cos²a − 1 = 1 − 2sin²a</span> ; <span class="hl">sin 2a = 2 '
@@ -705,7 +705,7 @@ MATHS_S2 = [{'slug': 'polynomes-equations-inequations-systemes',
   'c2': '#ec7063',
   'retenir': ['En ±∞, une fraction rationnelle a la même limite que le quotient de ses <span class="hl">termes de plus '
               'haut degré</span>.',
-              '<span class="hl">lim sin x / x = 1</span> et <span class="hl">lim (1 − cos x)/x² = 1/2</span> quand x → '
+              '<span class="hl">lim (sin x)/x = 1</span> et <span class="hl">lim (1 − cos x)/x² = 1/2</span> quand x → '
               '0.',
               'Théorème des gendarmes : si u ≤ f ≤ v et u, v tendent vers ℓ, alors f tend vers ℓ.',
               '<span class="hl">f continue en a</span> ⇔ lim_{x→a} f(x) = f(a). Les polynômes, fractions rationnelles, '
@@ -719,7 +719,7 @@ MATHS_S2 = [{'slug': 'polynomes-equations-inequations-systemes',
                 'lim [f(x) − (ax + b)] = 0 ⇒ <span class="hl">y = ax + b</span>'],
                ['<span class="dt">Formes indéterminées</span>', '∞ − ∞ ; 0 × ∞ ; ∞/∞ ; 0/0'],
                ['<span class="dt">Quantité conjuguée</span>', '<span class="hl">(√A − √B)(√A + √B) = A − B</span>'],
-               ['<span class="dt">Limite de sin x / x</span>', '<span class="hl">1</span> en 0']],
+               ['<span class="dt">Limite de (sin x)/x</span>', '<span class="hl">1</span> en 0']],
   'vocab': ['<b>Limite finie ou infinie</b> en a ou en ±∞.',
             '<b>Forme indéterminée</b> : cas où l’on ne peut pas conclure directement.',
             '<b>Asymptote</b> : droite dont la courbe se rapproche à l’infini.',
@@ -773,7 +773,7 @@ MATHS_S2 = [{'slug': 'polynomes-equations-inequations-systemes',
   'exemples': [('Exemple résolu 1 : limites',
                 '<p>lim_{x→+∞} (3x² − x + 1)/(x² + 2) = lim 3x²/x² = <span class="hl">3</span>.</p><p>lim_{x→2} (x² − '
                 '4)/(x − 2) = lim (x + 2) = <span class="hl">4</span>.</p><p>√(x² + 1) − x = 1/(√(x² + 1) + x) → <span '
-                'class="hl">0</span> en +∞ (quantité conjuguée).</p><p>|sin x / x| ≤ 1/x → 0 : lim_{x→+∞} sin x / x = '
+                'class="hl">0</span> en +∞ (quantité conjuguée).</p><p>|(sin x)/x| ≤ 1/x → 0 : lim_{x→+∞} (sin x)/x = '
                 '0 (gendarmes).</p>'),
                ('Exemple résolu 2 : asymptotes',
                 '<p>f(x) = (2x² + 1)/(x − 1). On a 2x² + 1 = (x − 1)(2x + 2) + 3, donc <span class="hl">f(x) = 2x + 2 '

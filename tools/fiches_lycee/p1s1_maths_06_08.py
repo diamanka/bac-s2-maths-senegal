@@ -16,12 +16,12 @@ def svg_asympt():
 C6 = mk(6, slug="limites-continuite", titre="Limites et continuité", ico="∞", c1="#c0392b", c2="#ec7063",
     retenir=[
         f"En ±∞, une fraction rationnelle a la même limite que le quotient de ses {hl('termes de plus haut degré')}.",
-        f"{hl('lim sin x / x = 1')} et {hl('lim (1 − cos x)/x² = 1/2')} quand x → 0.",
+        f"{hl('lim (sin x)/x = 1')} et {hl('lim (1 − cos x)/x² = 1/2')} quand x → 0.",
         f"Théorème des gendarmes : si u ≤ f ≤ v et u, v tendent vers ℓ, alors f tend vers ℓ.",
         f"{hl('f continue en a')} ⇔ lim_{{x→a}} f(x) = f(a). Les polynômes, fractions rationnelles, racines sont continus sur leur domaine.",
         f"{hl('Théorème des valeurs intermédiaires')} : f continue sur [a ; b], k entre f(a) et f(b) ⇒ f(x) = k a une solution dans [a ; b] ; si f est de plus strictement monotone, la solution est unique.",
     ],
-    formules=[[dt("Asymptote verticale"), "lim_{x→a} f(x) = ±∞ ⇒ " + hl("x = a")], [dt("Asymptote horizontale"), "lim_{x→±∞} f(x) = ℓ ⇒ " + hl("y = ℓ")], [dt("Asymptote oblique"), "lim [f(x) − (ax + b)] = 0 ⇒ " + hl("y = ax + b")], [dt("Formes indéterminées"), "∞ − ∞ ; 0 × ∞ ; ∞/∞ ; 0/0"], [dt("Quantité conjuguée"), hl("(√A − √B)(√A + √B) = A − B")], [dt("Limite de sin x / x"), hl("1") + " en 0"]],
+    formules=[[dt("Asymptote verticale"), "lim_{x→a} f(x) = ±∞ ⇒ " + hl("x = a")], [dt("Asymptote horizontale"), "lim_{x→±∞} f(x) = ℓ ⇒ " + hl("y = ℓ")], [dt("Asymptote oblique"), "lim [f(x) − (ax + b)] = 0 ⇒ " + hl("y = ax + b")], [dt("Formes indéterminées"), "∞ − ∞ ; 0 × ∞ ; ∞/∞ ; 0/0"], [dt("Quantité conjuguée"), hl("(√A − √B)(√A + √B) = A − B")], [dt("Limite de (sin x)/x"), hl("1") + " en 0"]],
     vocab=["<b>Limite finie ou infinie</b> en a ou en ±∞.", "<b>Forme indéterminée</b> : cas où l’on ne peut pas conclure directement.", "<b>Asymptote</b> : droite dont la courbe se rapproche à l’infini.", "<b>Continuité</b> : « on peut tracer la courbe sans lever le crayon ».", "<b>Valeur intermédiaire</b> : toute valeur entre f(a) et f(b) est atteinte."],
     sections=[
         ("Calculer une limite", "<p>On applique les limites usuelles et les opérations. En cas de forme indéterminée : factoriser par le terme dominant (en ±∞), simplifier (en un point), ou multiplier par la quantité conjuguée (racines).</p>"),
@@ -29,7 +29,7 @@ C6 = mk(6, slug="limites-continuite", titre="Limites et continuité", ico="∞",
         ("Continuité et théorème des valeurs intermédiaires", "<p>Pour prouver qu’une équation f(x) = 0 a une solution unique dans [a ; b] : montrer que f est continue et strictement monotone, puis que f(a) et f(b) sont de signes contraires. On peut alors encadrer la solution par balayage.</p>"),
     ],
     exemples=[
-        ("Exemple résolu 1 : limites", "<p>lim_{x→+∞} (3x² − x + 1)/(x² + 2) = lim 3x²/x² = <span class=\"hl\">3</span>.</p><p>lim_{x→2} (x² − 4)/(x − 2) = lim (x + 2) = <span class=\"hl\">4</span>.</p><p>√(x² + 1) − x = 1/(√(x² + 1) + x) → <span class=\"hl\">0</span> en +∞ (quantité conjuguée).</p><p>|sin x / x| ≤ 1/x → 0 : lim_{x→+∞} sin x / x = 0 (gendarmes).</p>"),
+        ("Exemple résolu 1 : limites", "<p>lim_{x→+∞} (3x² − x + 1)/(x² + 2) = lim 3x²/x² = <span class=\"hl\">3</span>.</p><p>lim_{x→2} (x² − 4)/(x − 2) = lim (x + 2) = <span class=\"hl\">4</span>.</p><p>√(x² + 1) − x = 1/(√(x² + 1) + x) → <span class=\"hl\">0</span> en +∞ (quantité conjuguée).</p><p>|(sin x)/x| ≤ 1/x → 0 : lim_{x→+∞} (sin x)/x = 0 (gendarmes).</p>"),
         ("Exemple résolu 2 : asymptotes", "<p>f(x) = (2x² + 1)/(x − 1). On a 2x² + 1 = (x − 1)(2x + 2) + 3, donc <span class=\"hl\">f(x) = 2x + 2 + 3/(x − 1)</span>. Asymptote verticale x = 1 ; asymptote oblique y = 2x + 2 (car 3/(x − 1) → 0). Position : f(x) − (2x + 2) = 3/(x − 1) est positif pour x &gt; 1 (courbe au-dessus) et négatif pour x &lt; 1.</p>"),
         ("Exemple résolu 3 : théorème des valeurs intermédiaires", "<p>f(x) = x³ + x − 1. f est continue et strictement croissante (f′ = 3x² + 1 &gt; 0), f(0) = −1 &lt; 0 et f(1) = 1 &gt; 0 : il existe une unique solution α dans ]0 ; 1[. Balayage : f(0,6) = −0,184 &lt; 0 et f(0,7) = 0,043 &gt; 0, donc 0,6 &lt; α &lt; 0,7 ; f(0,68) ≈ −0,0056 et f(0,69) ≈ 0,0185 donnent <span class=\"hl\">0,68 &lt; α &lt; 0,69</span>.</p>"),
     ],
