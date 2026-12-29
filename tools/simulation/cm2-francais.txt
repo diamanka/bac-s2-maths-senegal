@@ -1,0 +1,821 @@
+# Quiz de la page simulation/ – CM2, français. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cm2-francais
+@classe CM2
+@examen CFEE
+@matiere Français
+
+@chapitre vocabulaire | Le vocabulaire | fiches/cfee-langue-communication/vocabulaire.html | fiches/cfee-langue-communication/vocabulaire.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Fabriquer des mots | 1. Fabriquer des mots
+@notion deux | Le champ lexical | 2. Le champ lexical
+@notion trois | Les expressions | 3. Expressions
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quel est le contraire de « grand » ?
++ petit
+- haut | C’est un mot de sens proche.
+- gros | Ce n’est pas le contraire.
+- long | Ce n’est pas le contraire.
+= Un mot de sens contraire est un antonyme.
+
+? 1 retenir | Quel mot a presque le même sens que « content » ?
++ joyeux
+- triste | C’est le contraire.
+- fatigué | Le sens est différent.
+- pressé | Le sens est différent.
+= Un mot de même sens est un synonyme.
+
+? 1 un | Quel mot est de la même famille que « dent » ?
++ dentiste
+- danse | Le sens est différent.
+- dedans | Le sens est différent.
+- lent | Le sens est différent.
+= Dent, dentiste, dentifrice, édenté.
+
+? 1 un | Quel mot fabrique-t-on avec « re- » pour dire « faire de nouveau » ?
++ refaire
+- défaire | « Dé- » veut dire le contraire.
+- parfaire | Cela veut dire « rendre parfait ».
+- faire | Il n’y a pas de préfixe.
+= Re- est un préfixe.
+
+? 1 un | Quel est le contraire de « possible », avec un préfixe ?
++ impossible
+- possibilité | C’est un mot de la même famille.
+- repossible | Ce mot n’existe pas.
+- dépossible | Ce mot n’existe pas.
+= Im-, in-, il- et ir- servent à dire « non ».
+
+? 2 deux | Quel mot n’est pas du champ lexical de l’école ?
++ filet de pêche
+- cahier | On l’utilise en classe.
+- maître | Il enseigne.
+- tableau | On écrit dessus.
+= Un champ lexical réunit les mots d’un même thème.
+
+? 2 trois | « Avoir la main verte » veut dire :
++ savoir bien faire pousser les plantes
+- avoir de la peinture sur la main | C’est le sens propre.
+- être malade | Ce n’est pas le sens.
+- être jaloux | On dit « vert de jalousie ».
+= C’est un sens figuré.
+
+? 2 un | Quel nom vient du verbe « construire » ?
++ construction
+- constructif | C’est un adjectif.
+- construit | C’est une forme du verbe.
+- reconstruire | C’est un verbe.
+= Le suffixe -tion fabrique des noms.
+
+? 2 retenir | Dans « une glace au chocolat » et « se regarder dans la glace », le mot « glace » :
++ a deux sens différents
+- a le même sens | L’un se mange, l’autre est un miroir.
+- est mal écrit | L’orthographe est la même.
+- est un verbe | C’est un nom.
+= Un mot peut avoir plusieurs sens.
+
+? 2 trois | « Donner sa langue au chat » veut dire :
++ renoncer à trouver la réponse
+- nourrir un chat | C’est une image.
+- parler trop | On dit « être bavard ».
+- mentir | Ce n’est pas le sens.
+= On le dit dans une devinette.
+
+? 3 un | Que veut dire « -ette » dans « maisonnette » ?
++ petite
+- grande | C’est l’inverse.
+- vieille | Ce n’est pas le sens.
+- jolie | Ce n’est pas le sens.
+= Fillette, fourchette : -ette est un diminutif.
+
+? 3 pieges | Quelle phrase utilise un mot au sens figuré ?
++ Il dévore son livre
+- Le lion dévore sa proie | C’est le sens propre.
+- Il mange une mangue | C’est le sens propre.
+- Il ouvre son livre | C’est le sens propre.
+= Il lit avec beaucoup de plaisir et très vite.
+
+@chapitre nature-fonction | Nature et fonction des mots | fiches/cfee-langue-communication/nature-fonction.html | fiches/cfee-langue-communication/nature-fonction.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Un modèle d’analyse | 1. Modèle d’analyse
+@notion deux | Les pronoms | 2. Les pronoms
+@notion trois | Les degrés de l’adjectif | 3. Degrés de l’adjectif
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quelle est la nature du mot « courir » ?
++ un verbe
+- un nom | On ne dit pas « un courir ».
+- un adjectif | Il ne décrit pas un nom.
+- un article | Les articles sont le, la, un, une…
+= Il dit une action.
+
+? 1 un | « Le chien aboie. » Quel est le sujet ?
++ Le chien
+- aboie | C’est le verbe.
+- Le | C’est seulement l’article.
+- Il n’y en a pas | Qui est-ce qui aboie ?
+= On demande : qui est-ce qui aboie ?
+
+? 1 un | « Awa mange une mangue. » Quelle est la fonction de « une mangue » ?
++ Complément d’objet direct (COD)
+- Sujet | Le sujet est Awa.
+- Complément de lieu | On ne dit pas où.
+- Attribut du sujet | Le verbe n’est pas un verbe d’état.
+= Awa mange quoi ? Une mangue.
+
+? 1 retenir | Quelle est la nature du mot « beau » dans « un beau cheval » ?
++ adjectif qualificatif
+- nom | Le nom est « cheval ».
+- verbe | Il ne dit pas une action.
+- adverbe | Il s’accorde avec « cheval ».
+= Il dit comment est le cheval.
+
+? 1 deux | « Fatou chante. Elle danse. » Quel mot remplace « Fatou » ?
++ Elle
+- chante | C’est un verbe.
+- danse | C’est un verbe.
+- Fatou | C’est le nom remplacé.
+= C’est un pronom personnel.
+
+? 2 un | « Hier, il a plu à Kolda. » Quelle est la fonction de « Hier » ?
++ Complément circonstanciel de temps
+- Complément circonstanciel de lieu | C’est « à Kolda ».
+- Sujet | Le sujet est « il ».
+- COD | On ne dit pas « il a plu quoi ».
+= Il répond à la question « quand ? ».
+
+? 2 un | « Il parle à son père. » Quelle est la fonction de « à son père » ?
++ Complément d’objet indirect (COI)
+- COD | Il y a la préposition « à ».
+- Sujet | Le sujet est « il ».
+- Complément de temps | On ne dit pas quand.
+= Il parle à qui ? À son père.
+
+? 2 un | « Moussa est grand. » Quelle est la fonction de « grand » ?
++ Attribut du sujet
+- COD | « Est » est un verbe d’état.
+- Sujet | Le sujet est Moussa.
+- Complément de lieu | On ne dit pas où.
+= Il décrit le sujet, avec le verbe « être ».
+
+? 2 trois | « Ali est plus rapide que Samba. » C’est :
++ un comparatif de supériorité
+- un comparatif d’infériorité | On dirait « moins rapide que ».
+- un comparatif d’égalité | On dirait « aussi rapide que ».
+- un superlatif | On dirait « le plus rapide ».
+= Plus… que.
+
+? 2 deux | « Voici mon stylo ; où est le tien ? » Quel est le mot « le tien » ?
++ un pronom possessif
+- un adjectif possessif | C’est « mon ».
+- un nom | Il remplace un nom.
+- un verbe | Le verbe est « est ».
+= Il remplace « ton stylo ».
+
+? 3 deux | « Le livre que je lis est beau. » Quelle est la nature de « que » ?
++ pronom relatif
+- pronom personnel | Le pronom personnel est « je ».
+- article | L’article est « le ».
+- adjectif | Il ne décrit pas.
+= Il remplace « le livre ».
+
+? 3 pieges | Quelle est la différence entre nature et fonction ?
++ La nature dit ce qu’est le mot, la fonction son rôle dans la phrase
+- C’est la même chose | Un nom peut être sujet ou COD.
+- La nature change selon la phrase, jamais la fonction | C’est surtout la fonction qui change.
+- La fonction est le nombre de lettres | Ce n’est pas le sens.
+= « Chat » est un nom : il peut être sujet ou COD.
+
+@chapitre phrase-analyse | La phrase et ses propositions | fiches/cfee-langue-communication/phrase-analyse.html | fiches/cfee-langue-communication/phrase-analyse.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Lier des propositions | 1. Lier des propositions
+@notion deux | L’analyse logique | 2. Faire l’analyse logique
+@notion trois | Types et formes | 3. Types et formes
+
+? 1 trois | « Où vas-tu ? » est une phrase :
++ interrogative
+- déclarative | Elle pose une question.
+- impérative | Elle ne donne pas d’ordre.
+- exclamative | Elle n’exprime pas une émotion forte.
+= Elle se termine par un point d’interrogation.
+
+? 1 trois | « Ferme la porte. » est une phrase :
++ impérative
+- interrogative | Elle ne pose pas de question.
+- exclamative | Elle donne un ordre.
+- déclarative | Elle ne raconte pas, elle ordonne.
+= Elle donne un ordre ou un conseil.
+
+? 1 trois | Mettez à la forme négative : « Il mange. »
++ Il ne mange pas.
+- Il mange pas. | Il manque « ne ».
+- Il ne mange. | Il manque « pas ».
+- Non mange-t-il. | Ce n’est pas une phrase correcte.
+= Ne… pas entourent le verbe.
+
+? 1 retenir | Combien de propositions compte-t-on ? « Le maître parle et les élèves écoutent. »
+N 2
+= Deux verbes conjugués : parle, écoutent.
+
+? 1 retenir | Une phrase qui a un seul verbe conjugué est :
++ simple
+- complexe | Il faut au moins deux verbes conjugués.
+- négative | Ce mot parle de « ne… pas ».
+- longue | La longueur ne compte pas.
+= Une seule proposition : indépendante.
+
+? 2 un | « Il pleut, mais je sors. » Les deux propositions sont :
++ coordonnées
+- juxtaposées | Il y a le mot « mais ».
+- subordonnées | Aucune ne dépend de l’autre.
+- négatives | Il n’y a pas de négation.
+= Mais, ou, et, donc, or, ni, car.
+
+? 2 un | « Le vent souffle, la porte claque. » Les propositions sont :
++ juxtaposées
+- coordonnées | Il n’y a pas de conjonction.
+- subordonnées | Aucune ne dépend de l’autre.
+- interrogatives | Il n’y a pas de question.
+= Elles sont séparées par une virgule.
+
+? 2 deux | « Je pars quand la cloche sonne. » Quelle est la proposition principale ?
++ Je pars
+- quand la cloche sonne | C’est la subordonnée.
+- la cloche | Ce n’est pas une proposition.
+- quand | C’est le mot qui relie.
+= Elle a du sens toute seule.
+
+? 2 deux | « L’enfant qui pleure a faim. » « qui pleure » est une subordonnée :
++ relative
+- de temps | Elle commencerait par « quand ».
+- de cause | Elle commencerait par « parce que ».
+- de but | Elle commencerait par « pour que ».
+= Elle complète le nom « enfant ».
+
+? 2 trois | Quelle phrase est à la voix passive ?
++ La souris est mangée par le chat.
+- Le chat mange la souris. | C’est la voix active.
+- Le chat a mangé la souris. | C’est la voix active.
+- Le chat veut une souris. | C’est la voix active.
+= Le sujet subit l’action.
+
+? 3 deux | « Je reste parce que je suis malade. » La subordonnée exprime :
++ la cause
+- le but | On dirait « pour que ».
+- le temps | On dirait « quand ».
+- le lieu | On dirait « où ».
+= Elle répond à « pourquoi ? ».
+
+? 3 trois | Mettez à la voix passive : « Le maçon construit la maison. »
++ La maison est construite par le maçon.
+- La maison construit le maçon. | Le sens change.
+- La maison a construit le maçon. | Le sens change.
+- La maison était construite par le maçon. | Le temps change : c’est le présent.
+= Être au présent + participe passé.
+
+@chapitre conjugaison-indicatif | Les temps de l’indicatif | fiches/cfee-langue-communication/conjugaison-indicatif.html | fiches/cfee-langue-communication/conjugaison-indicatif.html#entrainement | 
+@notion un | Les temps simples | 1. Les temps simples
+@notion deux | Les temps composés | 2. Les temps composés
+@notion trois | Les verbes délicats | 3. Verbes délicats
+
+? 1 un | Complétez au présent : « Nous ___ (manger). »
++ mangeons
+- mangons | Il faut un e pour garder le son « j ».
+- mangeont | Avec « nous », on écrit -ons.
+- mangez | C’est la forme avec « vous ».
+= Nous mangeons, nous nageons.
+
+? 1 un | « Demain, je ___ au marché. » (aller, futur)
++ irai
+- vais | C’est le présent.
+- allais | C’est l’imparfait.
+- allerai | Cette forme n’existe pas.
+= J’irai, tu iras, il ira.
+
+? 1 un | « Autrefois, il ___ à pied. » (marcher, imparfait)
++ marchait
+- marche | C’est le présent.
+- marchera | C’est le futur.
+- marcha | C’est le passé simple.
+= Une habitude dans le passé : imparfait.
+
+? 1 deux | « Hier, j’ ___ une lettre. » (écrire, passé composé)
++ ai écrit
+- écris | C’est le présent.
+- écrirai | C’est le futur.
+- ai écrire | Il faut le participe passé.
+= Auxiliaire avoir + participe passé.
+
+? 1 un | Quelle est la terminaison avec « tu » au présent, pour « chanter » ?
++ tu chantes
+- tu chante | Il manque le s.
+- tu chantent | C’est avec « ils ».
+- tu chantez | C’est avec « vous ».
+= Avec « tu », il y a presque toujours un s.
+
+? 2 un | « Ils ___ (finir) leur travail. » (présent)
++ finissent
+- finissons | C’est avec « nous ».
+- finit | C’est avec « il ».
+- finient | Cette forme n’existe pas.
+= Verbe du 2e groupe : -issent.
+
+? 2 deux | « Elle ___ (partir) hier. » (passé composé)
++ est partie
+- a parti | « Partir » se conjugue avec « être ».
+- est parti | Le sujet est féminin.
+- partira | C’est le futur.
+= Avec « être », le participe s’accorde avec le sujet.
+
+? 2 un | « Soudain, le lion ___ (bondir). » (passé simple)
++ bondit
+- bondissait | C’est l’imparfait.
+- bondira | C’est le futur.
+- bondissent | Le sujet est au singulier.
+= Une action brève dans un récit.
+
+? 2 deux | « Il ___ déjà ___ quand je suis arrivé. » (manger, plus-que-parfait)
++ avait mangé
+- a mangé | C’est le passé composé.
+- aura mangé | C’est le futur antérieur.
+- mangeait | C’est l’imparfait.
+= Auxiliaire à l’imparfait + participe passé.
+
+? 2 trois | « Vous ___ (dire) la vérité. » (présent)
++ dites
+- disez | Cette forme n’existe pas.
+- dîtes | Sans accent au présent.
+- dit | C’est avec « il ».
+= Vous dites, vous faites, vous êtes.
+
+? 3 trois | « Je t’___ (appeler) ce soir. » (futur)
++ appellerai
+- appelerai | Il faut deux l au futur.
+- appellerais | C’est le conditionnel.
+- appelle | C’est le présent.
+= Deux l devant un e muet.
+
+? 3 deux | « Quand j’ ___ (finir), je jouerai. » (futur antérieur)
++ aurai fini
+- avais fini | C’est le plus-que-parfait.
+- ai fini | C’est le passé composé.
+- finissais | C’est l’imparfait.
+= L’action est finie avant une autre action future.
+
+@chapitre conjugaison-autres-modes | Impératif, conditionnel, subjonctif | fiches/cfee-langue-communication/conjugaison-autres-modes.html | fiches/cfee-langue-communication/conjugaison-autres-modes.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Avec « si » | 1. Avec « si »
+@notion deux | Le subjonctif | 2. Le subjonctif présent
+@notion trois | L’impératif | 3. L’impératif
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 trois | Mettez à l’impératif, avec « tu » : « ranger ses affaires ».
++ Range tes affaires.
+- Ranges tes affaires. | Pas de s pour les verbes en -er.
+- Tu ranges tes affaires. | L’impératif n’a pas de sujet.
+- Ranger tes affaires. | C’est l’infinitif.
+= Verbe en -er : pas de s à la 2e personne.
+
+? 1 trois | « ___ (être) sages, les enfants ! »
++ Soyez
+- Êtes | C’est le présent de l’indicatif.
+- Soyer | La terminaison est -ez.
+- Sois | C’est avec « tu ».
+= Sois, soyons, soyez.
+
+? 1 un | « Si j’avais de l’argent, j’___ un vélo. » (acheter)
++ achèterais
+- achèterai | C’est le futur.
+- achetais | On ne met pas l’imparfait deux fois ici.
+- achète | C’est le présent.
+= Si + imparfait → conditionnel présent.
+
+? 1 deux | « Il faut que tu ___ (venir). »
++ viennes
+- viens | C’est l’indicatif.
+- viendras | C’est le futur.
+- venir | C’est l’infinitif.
+= Il faut que + subjonctif.
+
+? 1 un | « Si tu travailles, tu ___ (réussir). » (futur)
++ réussiras
+- réussirais | C’est après « si » + imparfait.
+- réussissais | C’est l’imparfait.
+- réussir | C’est l’infinitif.
+= Si + présent → futur.
+
+? 2 deux | « Je veux qu’il ___ (être) à l’heure. »
++ soit
+- est | C’est l’indicatif.
+- sera | C’est le futur.
+- soie | Avec « il », on écrit soit.
+= Que je sois, que tu sois, qu’il soit.
+
+? 2 deux | « Il faut que nous ___ (faire) nos devoirs. »
++ fassions
+- faisons | C’est l’indicatif.
+- ferons | C’est le futur.
+- faisions | C’est l’imparfait.
+= Que je fasse, que nous fassions.
+
+? 2 retenir | Quel est le participe présent de « chanter » ?
++ chantant
+- chanté | C’est le participe passé.
+- chanter | C’est l’infinitif.
+- chantait | C’est l’imparfait.
+= « En chantant » : le gérondif.
+
+? 2 pieges | « ___-moi ce livre. » (donner)
++ Donne
+- Donnes | Pas de s.
+- Donner | C’est l’infinitif.
+- Donné | C’est le participe passé.
+= Mais on écrit « donnes-en ».
+
+? 2 un | Quelle phrase est correcte ?
++ Si j’étais grand, je serais pilote.
+- Si je serais grand, je serais pilote. | Jamais de conditionnel juste après « si » de condition.
+- Si j’étais grand, je serai pilote. | Il faut le conditionnel.
+- Si je suis grand, je serais pilote. | Les temps ne vont pas ensemble.
+= Les « si » n’aiment pas les « -rais ».
+
+? 3 deux | « Bien qu’il ___ (avoir) mal, il joue. »
++ ait
+- a | C’est l’indicatif.
+- aie | Avec « il », on écrit ait.
+- est | C’est le verbe être.
+= Bien que + subjonctif.
+
+? 3 trois | « N’___ (avoir) pas peur, mon enfant. »
++ aie
+- as | C’est l’indicatif.
+- ait | C’est le subjonctif avec « il ».
+- aies | Pas de s à l’impératif.
+= Aie, ayons, ayez.
+
+@chapitre orthographe-accords | Les accords | fiches/cfee-langue-communication/orthographe-accords.html | fiches/cfee-langue-communication/orthographe-accords.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Le participe passé | 1. Le participe passé
+@notion deux | Les pluriels | 2. Pluriels
+@notion trois | Les couleurs | 3. Adjectifs de couleur
+
+? 1 deux | Quel est le pluriel de « cheval » ?
++ chevaux
+- chevals | Les noms en -al font souvent -aux.
+- chevaus | On écrit -aux avec un x.
+- cheveaux | Le mot perd son l, mais pas de e.
+= Un journal, des journaux.
+
+? 1 deux | Quel est le pluriel de « bijou » ?
++ bijoux
+- bijous | C’est une exception.
+- bijou | Il faut la marque du pluriel.
+- bijouses | Ce mot n’existe pas.
+= Bijou, caillou, chou, genou, hibou, joujou, pou.
+
+? 1 retenir | Quelle phrase est bien écrite ?
++ Les petites filles jouent.
+- Les petite filles jouent. | L’adjectif s’accorde au pluriel.
+- Les petites filles joue. | Le verbe s’accorde avec « filles ».
+- Les petites fille jouent. | Le nom est au pluriel.
+= Tout s’accorde : article, adjectif, nom, verbe.
+
+? 1 un | « Les élèves sont ___. » (partir)
++ partis
+- parti | Avec « être », on accorde avec le sujet.
+- partir | C’est l’infinitif.
+- partit | C’est le passé simple.
+= Sujet masculin pluriel.
+
+? 1 deux | Quel est le pluriel de « gâteau » ?
++ gâteaux
+- gâteaus | Les noms en -eau prennent un x.
+- gâteau | Il faut la marque du pluriel.
+- gâtaux | On garde -eau.
+= Un bateau, des bateaux.
+
+? 2 un | « Elle a ___ une chanson. » (chanter)
++ chanté
+- chantée | Avec « avoir », pas d’accord avec le sujet.
+- chanter | On peut dire « elle a vendu » : participe passé.
+- chantés | Le COD est après le verbe.
+= Le COD « une chanson » est placé après.
+
+? 2 un | « Les mangues que j’ai ___ sont mûres. » (acheter)
++ achetées
+- acheté | Le COD « que » est placé avant.
+- achetés | « Mangues » est féminin.
+- acheter | Il faut le participe passé.
+= Le COD placé avant commande l’accord : les mangues.
+
+? 2 trois | « Des robes ___ » (marron)
++ marron
+- marrons | « Marron » vient d’un nom : il ne change pas.
+- marronnes | Cette forme n’est pas correcte ici.
+- maronnes | Ce mot n’est pas correct.
+= Comme orange : invariable.
+
+? 2 retenir | « Le chien et le chat ___. » (dormir, présent)
++ dorment
+- dort | Il y a deux sujets.
+- dormons | C’est avec « nous ».
+- dors | C’est avec « je » ou « tu ».
+= Deux sujets au singulier font un pluriel.
+
+? 2 trois | « Des chemises ___ » (bleu)
++ bleues
+- bleu | L’adjectif s’accorde.
+- bleus | « Chemises » est féminin.
+- bleue | « Chemises » est au pluriel.
+= Bleu, vert, blanc s’accordent.
+
+? 3 trois | « Des jupes ___ » (bleu clair)
++ bleu clair
+- bleues claires | Une couleur faite de deux mots ne change pas.
+- bleus clairs | Une couleur faite de deux mots ne change pas.
+- bleues clair | Une couleur faite de deux mots ne change pas.
+= Invariable.
+
+? 3 deux | Quel est le pluriel de « un timbre-poste » ?
++ des timbres-poste
+- des timbre-postes | C’est « timbre » qui prend le s.
+- des timbres-postes | Ce sont des timbres de la poste.
+- des timbre-poste | Il faut un s à « timbre ».
+= Des timbres pour la poste.
+
+@chapitre homophones-dictee | Les homophones et la dictée | fiches/cfee-langue-communication/homophones-dictee.html | fiches/cfee-langue-communication/homophones-dictee.html#entrainement | 
+@notion un | Les astuces | 1. Astuces
+@notion deux | Pendant la dictée | 2. Pendant la dictée
+
+? 1 un | « Il ___ faim. »
++ a
+- à | On peut dire « il avait » : c’est le verbe avoir.
+- as | C’est avec « tu ».
+- ah | C’est une exclamation.
+= Avait → a, sans accent.
+
+? 1 un | « Je vais ___ l’école. »
++ à
+- a | On ne peut pas dire « je vais avait ».
+- as | C’est le verbe avoir avec « tu ».
+- ha | C’est une exclamation.
+= C’est une préposition.
+
+? 1 un | « Omar ___ Awa jouent. »
++ et
+- est | On ne peut pas dire « Omar était Awa ».
+- es | C’est avec « tu ».
+- ai | C’est avec « je ».
+= On peut dire « et puis ».
+
+? 1 un | « ___ chiens aboient. » (les chiens de la famille Diop)
++ Leurs
+- Leur | Il y a plusieurs chiens.
+- L’heure | C’est le temps.
+- Leures | Ce mot n’existe pas.
+= Devant un nom au pluriel : leurs.
+
+? 1 un | « Les enfants ___ contents. »
++ sont
+- son | On peut dire « étaient » : c’est le verbe être.
+- sons | Ce sont des bruits.
+- s’ont | Cette forme n’existe pas.
+= Étaient → sont.
+
+? 2 un | « ___ mis son chapeau. »
++ On a
+- On n’a | La phrase n’est pas négative.
+- Ont a | « Ont » est le verbe avoir au pluriel.
+- Ont à | « Ont » est le verbe avoir au pluriel.
+= « On » peut être remplacé par « il ».
+
+? 2 un | « Il ___ lavé les mains. »
++ s’est
+- c’est | On peut dire « je me suis ».
+- ses | Il se place devant un nom.
+- ces | Il se place devant un nom.
+= Se laver : il s’est lavé.
+
+? 2 un | « ___ fleurs que je te montre sont belles. »
++ Ces
+- Ses | On montre, on ne dit pas à qui elles sont.
+- C’est | Il faut un déterminant.
+- S’est | Il faut un déterminant.
+= Ces : on montre ; ses : les siennes.
+
+? 2 un | « Tu veux du thé ___ du café ? »
++ ou
+- où | On ne parle pas de lieu.
+- houe | C’est un outil pour cultiver.
+- août | C’est un mois.
+= On peut dire « ou bien ».
+
+? 2 deux | Que fait-on à la fin d’une dictée ?
++ On relit en vérifiant les accords
+- On rend tout de suite | On perd des points faciles.
+- On change tous les mots | On corrige seulement les erreurs.
+- On dort | On utilise le temps donné.
+= Verbe et sujet, pluriels, homophones, ponctuation.
+
+? 3 un | « ___ que tu dis est vrai. »
++ Ce
+- Se | « Se » va devant un verbe pronominal.
+- Ceux | On ne parle pas de personnes.
+- Ceu | Ce mot n’existe pas.
+= Ce que = la chose que.
+
+? 3 un | « Il est venu ___ parler. »
++ sans
+- s’en | On peut dire « avec » : c’est sans.
+- cent | C’est le nombre 100.
+- sang | C’est le liquide rouge.
+= Sans est le contraire de avec.
+
+@chapitre comprendre-texte | Comprendre un texte | fiches/cfee-langue-communication/comprendre-texte.html | fiches/cfee-langue-communication/comprendre-texte.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Reconnaître le type | 1. Reconnaître le type
+@notion deux | Lire un texte | 2. Texte d’entraînement
+@notion trois | Le sens des mots | 3. Le sens des mots
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 un | Un texte qui raconte une histoire est :
++ narratif
+- descriptif | Il montre comment est une chose.
+- explicatif | Il explique un phénomène.
+- injonctif | Il donne des consignes.
+= Contes, récits, romans.
+
+? 1 un | Une recette de cuisine est un texte :
++ qui donne des consignes
+- qui raconte | Il n’y a pas d’histoire.
+- qui décrit un paysage | Elle dit quoi faire.
+- qui défend une idée | Elle dit quoi faire.
+= Coupez, mélangez, faites cuire.
+
+? 1 deux | « Samba prit sa pirogue avant le lever du soleil. » Quand part-il ?
++ Très tôt le matin
+- À midi | Le soleil serait haut.
+- Le soir | Le soleil se coucherait.
+- On ne sait pas | Le texte le dit.
+= « Avant le lever du soleil ».
+
+? 1 deux | « Samba prit sa pirogue. » Quel est sans doute le métier de Samba ?
++ Pêcheur
+- Boulanger | Il travaille avec du pain.
+- Maçon | Il construit des maisons.
+- Chauffeur | Il conduit une voiture.
+= La pirogue est un indice.
+
+? 1 trois | Pour trouver le sens d’un mot inconnu, on regarde d’abord :
++ les mots autour
+- la couleur de la page | Elle n’aide pas.
+- le nombre de pages | Il n’aide pas.
+- le dernier mot du livre | Il n’aide pas.
+= C’est le contexte. Puis on vérifie dans un dictionnaire.
+
+? 2 retenir | Un personnage principal est :
++ celui dont on parle le plus
+- toujours le plus grand | La taille ne compte pas.
+- toujours l’auteur | L’auteur écrit l’histoire.
+- le dernier cité | L’ordre ne compte pas.
+= L’histoire tourne autour de lui.
+
+? 2 deux | « Ses mains tremblaient et sa voix était faible. » Que ressent-il sans doute ?
++ De la peur
+- De la joie | Les indices ne vont pas avec la joie.
+- De la faim seulement | Rien ne parle de nourriture.
+- Rien | Son corps montre une émotion.
+= Le texte ne le dit pas : on le devine.
+
+? 2 un | « Le baobab est immense. Son tronc est large et gris. » Ce passage est :
++ descriptif
+- narratif | Il ne se passe rien.
+- un dialogue | Personne ne parle.
+- une recette | Il n’y a pas de consigne.
+= Il montre comment est l’arbre.
+
+? 2 pieges | Comment faut-il répondre à une question sur un texte ?
++ Par une phrase complète, avec ce que dit le texte
+- Par oui ou non seulement | On justifie.
+- En inventant | On s’appuie sur le texte.
+- En recopiant tout le texte | On choisit le passage utile.
+= On reprend les mots de la question.
+
+? 2 trois | « L’averse a trempé les élèves. » Que veut dire « averse » ?
++ Une forte pluie soudaine
+- Un vent sec | Il ne mouille pas.
+- Un camion | Le mot « trempé » donne l’indice.
+- Un bruit | Il ne mouille pas.
+= Trempé = tout mouillé.
+
+? 3 retenir | Qu’est-ce que l’idée principale d’un texte ?
++ Ce qu’il faut retenir si l’on ne garde qu’une phrase
+- Le premier mot | Il ne résume pas le texte.
+- Le détail le plus drôle | Un détail n’est pas l’idée principale.
+- Le nom de l’imprimeur | Il n’est pas dans l’histoire.
+= Le titre aide souvent à la trouver.
+
+? 3 deux | « Il regarda le ciel noir et rentra vite le linge. » Pourquoi ?
++ Il pense qu’il va pleuvoir
+- Il a sommeil | Rien ne le montre.
+- Le linge est sale | Rien ne le montre.
+- C’est la fête | Rien ne le montre.
+= Le ciel noir est un indice.
+
+@chapitre production-ecrits | Écrire une rédaction | fiches/cfee-langue-communication/production-ecrits.html | fiches/cfee-langue-communication/production-ecrits.html#entrainement | 
+@notion un | Avant d’écrire | 1. Avant d’écrire
+@notion deux | Le plan d’un récit | 2. Un plan de récit
+@notion trois | Se relire | 4. Se relire
+
+? 1 un | Que fait-on avant d’écrire ?
++ On lit le sujet et on cherche des idées au brouillon
+- On recopie un ancien texte | Il faut répondre au sujet.
+- On écrit la fin | Il faut un plan.
+- On compte les lignes | Ce n’est pas la première étape.
+= Qui ? Où ? Quand ? Quoi ?
+
+? 1 deux | Quelles sont les trois parties d’une rédaction ?
++ Introduction, développement, conclusion
+- Titre, date, signature | C’est plutôt une lettre.
+- Question, réponse, dessin | Ce ne sont pas les parties.
+- Nom, prénom, classe | C’est l’en-tête.
+= Début, milieu, fin.
+
+? 1 trois | Par quoi commence une phrase ?
++ Une majuscule
+- Une virgule | Elle est à l’intérieur.
+- Un point | Il est à la fin.
+- Un tiret toujours | Il sert dans un dialogue.
+= Et elle finit par un point.
+
+? 1 deux | Quel mot convient pour commencer un récit ?
++ Un jour,
+- Enfin, | Il annonce la fin.
+- Donc, | Il annonce une conséquence.
+- Par conséquent, | Il annonce une conséquence.
+= Puis : ensuite, soudain, enfin.
+
+? 1 un | Dans une lettre à un ami, on commence par :
++ Cher Moussa,
+- Monsieur le Directeur, | C’est trop officiel.
+- Il était une fois | C’est un conte.
+- Article premier | C’est une loi.
+= Et on finit par une formule amicale et la signature.
+
+? 2 deux | Quel mot annonce un événement inattendu ?
++ Soudain
+- D’habitude | Il annonce une habitude.
+- Toujours | Il annonce une habitude.
+- Chaque jour | Il annonce une habitude.
+= Il réveille le lecteur.
+
+? 2 trois | Quel est le défaut de cette phrase ? « Il va et il prend et il part et il revient. »
++ Le mot « et il » est trop répété
+- Elle est trop courte | Ce n’est pas le défaut.
+- Il manque un verbe | Il y en a quatre.
+- Il n’y en a pas | Elle est lourde.
+= On coupe en phrases courtes et on varie.
+
+? 2 deux | Dans un dialogue, chaque nouvelle personne qui parle :
++ commence une nouvelle ligne avec un tiret
+- écrit en rouge | La couleur ne compte pas.
+- reste sur la même ligne | On ne saurait plus qui parle.
+- commence par un point | On met un tiret.
+= — Où vas-tu ? — Au marché.
+
+? 2 un | Sujet : « Décrivez votre village. » Que faut-il écrire ?
++ Comment sont les maisons, les arbres, les gens
+- La vie d’un footballeur | C’est hors sujet.
+- Une recette | C’est hors sujet.
+- Une opération | C’est hors sujet.
+= On décrit ce que l’on voit, entend et sent.
+
+? 2 trois | Quelle phrase est la mieux ponctuée ?
++ Le matin, les coqs chantent et le village se réveille.
+- le matin les coqs chantent et le village se réveille | Il manque la majuscule, la virgule et le point.
+- Le matin les, coqs chantent. | La virgule est mal placée.
+- Le. Matin. Les coqs. | Les points coupent la phrase.
+= Majuscule, virgule, point.
+
+? 3 trois | Que vérifie-t-on en se relisant ?
++ Le sujet, les accords et la ponctuation
+- Seulement la couleur du stylo | Ce n’est pas l’essentiel.
+- Rien | Il reste souvent des erreurs.
+- Seulement son nom | Il faut relire le texte.
+= Relire deux fois : une pour le sens, une pour l’orthographe.
+
+? 3 un | Quel est le plus grand défaut d’une rédaction ?
++ Être hors sujet
+- Avoir une rature propre | C’est peu grave.
+- Être écrite en bleu | C’est normal.
+- Commencer par « Un jour » | C’est permis.
+= Même bien écrite, elle ne répond pas à ce qui est demandé.

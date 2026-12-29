@@ -1,0 +1,190 @@
+# Quiz de la page simulation/ – CM2, éducation artistique. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cm2-arts
+@classe CM2
+@examen CFEE
+@matiere Éducation artistique
+
+@chapitre dessin-decoration | Dessin, frises et couleurs | fiches/cfee-education-artistique/dessin-decoration.html | fiches/cfee-education-artistique/dessin-decoration.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | La rosace | 2. La rosace à six pétales
+@notion deux | La frise | 3. La frise
+@notion trois | Dessiner en étapes | 1. Dessiner en étapes
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quelles sont les trois couleurs primaires ?
++ Rouge, jaune, bleu
+- Vert, orange, violet | Ce sont des couleurs secondaires.
+- Noir, blanc, gris | Ce ne sont pas des primaires.
+- Rose, marron, gris | Ce ne sont pas des primaires.
+= On ne peut pas les obtenir par mélange en peinture.
+
+? 1 retenir | Que donne le mélange du jaune et du bleu ?
++ Du vert
+- De l’orange | C’est jaune et rouge.
+- Du violet | C’est rouge et bleu.
+- Du noir | Ce n’est pas ce mélange.
+= Le vert est une couleur secondaire.
+
+? 1 retenir | Que donne le mélange du rouge et du jaune ?
++ De l’orange
+- Du vert | C’est jaune et bleu.
+- Du violet | C’est rouge et bleu.
+- Du bleu | C’est une primaire.
+= Plus il y a de rouge, plus il est foncé.
+
+? 1 un | Avec quel outil trace-t-on une rosace ?
++ Le compas
+- L’équerre | Elle sert aux angles droits.
+- La gomme | Elle efface.
+- Les ciseaux | Ils coupent.
+= On garde toujours le même écart.
+
+? 1 deux | Une frise est :
++ une bande avec un motif qui se répète
+- un seul grand dessin | Il faut une répétition.
+- une chanson | C’est de la musique.
+- une statue | Elle est en volume.
+= On en voit sur les murs, les pagnes et les calebasses.
+
+? 2 deux | Une bande mesure 24 cm. Chaque case fait 3 cm. Combien de motifs peut-on dessiner ?
+N 8
+= \(24\div3\).
+
+? 2 deux | Dans une frise A-B-A-B, quel motif vient après B ?
++ A
+- B | Les motifs alternent.
+- C | Il n’y a que A et B.
+- Rien | La frise continue.
+= C’est une alternance.
+
+? 2 un | Combien de pétales la rosace du cours a-t-elle ?
+N 6
+= On reporte six fois le rayon sur le cercle.
+
+? 2 retenir | Dessiner un objet posé devant soi, c’est un dessin :
++ d’observation
+- de mémoire | L’objet n’est plus là.
+- d’imagination | On invente.
+- d’illustration | Il accompagne un texte.
+= On regarde souvent le modèle.
+
+? 2 trois | Comment tenir son crayon au début d’un dessin ?
++ En appuyant légèrement
+- En appuyant très fort | On ne peut plus effacer.
+- Avec les pieds | Ce n’est pas demandé.
+- En faisant des trous | On abîme la feuille.
+= On renforce le trait à la fin.
+
+? 3 pieges | Quel est le défaut d’un dessin tout petit dans un coin ?
++ Il est mal cadré
+- Il est trop coloré | Ce n’est pas la question.
+- Il est trop grand | C’est l’inverse.
+- Il n’en a pas | La feuille est presque vide.
+= Le sujet doit occuper une bonne partie de la feuille.
+
+? 3 trois | Dans quel ordre travaille-t-on ?
++ Esquisse légère, détails, traits nets, couleurs
+- Couleurs, esquisse, détails, gomme | On colorie à la fin.
+- Détails, couleurs, esquisse, cadre | On commence par l’ensemble.
+- Couleurs seulement | Il faut d’abord dessiner.
+= Du plus grand au plus petit.
+
+@chapitre musique-scene | Musique et théâtre | fiches/cfee-education-artistique/musique-scene.html | fiches/cfee-education-artistique/musique-scene.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Les instruments | 1. Classer les instruments
+@notion deux | L’hymne | 2. L’hymne
+@notion trois | Parler au public | 4. Parler au public
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 un | Le sabar est un instrument :
++ à percussion
+- à cordes | Il n’a pas de cordes que l’on pince.
+- à vent | On ne souffle pas dedans.
+- électrique | Il est fait de bois et de peau.
+= On le frappe avec une main et une baguette.
+
+? 1 un | La kora est un instrument :
++ à cordes
+- à percussion | On pince ses cordes.
+- à vent | On pince ses cordes.
+- à touches | Elle n’a pas de clavier.
+= Elle en a souvent 21.
+
+? 1 deux | Qui a écrit les paroles de l’hymne national du Sénégal ?
++ Léopold Sédar Senghor
+- Youssou N’Dour | C’est un chanteur.
+- Lat Dior | C’était un roi du Cayor.
+- Ousmane Sembène | C’était un écrivain et cinéaste.
+= La musique est de Herbert Pepper.
+
+? 1 deux | Comment écoute-t-on l’hymne national ?
++ Debout et en silence
+- En courant | C’est un manque de respect.
+- En mangeant | C’est un manque de respect.
+- Assis en parlant | C’est un manque de respect.
+= C’est un signe de respect pour le pays.
+
+? 1 trois | Sur scène, il faut parler :
++ fort, lentement et vers le public
+- en tournant le dos | On ne vous entend pas.
+- tout bas | On ne vous entend pas.
+- le plus vite possible | On ne vous comprend pas.
+= On regarde les gens.
+
+? 2 un | La flûte peule est un instrument :
++ à vent
+- à cordes | On souffle dedans.
+- à percussion | On souffle dedans.
+- à peau | On souffle dedans.
+= Le berger en joue.
+
+? 2 un | Quel instrument est fait de lames de bois et de calebasses ?
++ Le balafon
+- La trompette | Elle est en métal.
+- La guitare | Elle a des cordes.
+- Le tama | C’est un petit tambour d’aisselle.
+= On frappe les lames avec des baguettes.
+
+? 2 retenir | Dans une chanson, la pulsation est :
++ un battement régulier
+- le titre | C’est le nom.
+- le chanteur | C’est une personne.
+- la fin | C’est autre chose.
+= Comme le cœur : on peut la taper dans ses mains.
+
+? 2 retenir | Une petite pièce courte et souvent drôle est :
++ un sketch
+- un hymne | C’est un chant officiel.
+- une dictée | C’est un exercice de français.
+- un tambour | C’est un instrument.
+= On la joue avec des gestes et des costumes.
+
+? 2 pieges | Pour bien chanter, il faut :
++ se tenir droit et respirer
+- crier | On abîme sa voix.
+- se boucher le nez | La voix sort mal.
+- baisser la tête | La voix sort mal.
+= Et écouter les autres.
+
+? 3 un | Lequel n’est pas de la même famille que les autres ?
++ Le xalam
+- Le djembé | C’est une percussion.
+- Le tama | C’est une percussion.
+- Le sabar | C’est une percussion.
+= Le xalam est un instrument à cordes.
+
+? 3 pieges | Pourquoi ne pas lire son texte pendant un sketch ?
++ On ne regarde plus le public et on joue mal
+- C’est interdit par la loi | Ce n’est pas la raison.
+- Le papier fait du bruit | Ce n’est pas la vraie raison.
+- Les spectateurs savent déjà le texte | Ils le découvrent.
+= On apprend son rôle avant.

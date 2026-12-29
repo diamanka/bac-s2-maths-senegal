@@ -1,0 +1,725 @@
+# Quiz de la page simulation/ – CM2, histoire, géographie, IST. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cm2-decouverte-du-monde
+@classe CM2
+@examen CFEE
+@matiere Découverte du monde
+
+@chapitre royaumes-senegal | Histoire · Les royaumes du Sénégal | fiches/cfee-decouverte-du-monde/royaumes-senegal.html | fiches/cfee-decouverte-du-monde/royaumes-senegal.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Royaumes et titres | 1. Tableau
+@notion deux | L’organisation | 2. L’organisation
+@notion trois | Les résistants | 3. Des résistants
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 un | Quel était le titre du roi du Cayor ?
++ Damel
+- Brak | C’était le roi du Walo.
+- Bourba | C’était le roi du Djolof.
+- Bour | C’était le roi du Sine ou du Saloum.
+= Lat Dior a été damel du Cayor.
+
+? 1 un | Quel était le titre du roi du Walo ?
++ Brak
+- Damel | C’était le roi du Cayor.
+- Teigne | C’était le roi du Baol.
+- Bourba | C’était le roi du Djolof.
+= Le Walo se trouvait près du fleuve Sénégal.
+
+? 1 retenir | Qui est le fondateur légendaire du Djolof ?
++ Ndiadiane Ndiaye
+- Lat Dior | Il a régné sur le Cayor.
+- Alpha Molo | Il a fondé le Fouladou.
+- Senghor | C’est le premier président.
+= La légende dit qu’il est sorti des eaux.
+
+? 1 trois | Qui s’est opposé au chemin de fer dans le Cayor ?
++ Lat Dior
+- Ndiadiane Ndiaye | Il a vécu bien avant.
+- Abdou Diouf | C’est un président du Sénégal.
+- Faidherbe | C’était un gouverneur français.
+= Il est mort à Dékheulé en 1886.
+
+? 1 trois | Qui a fondé le royaume du Fouladou ?
++ Alpha Molo
+- Maba Diakhou Bâ | Il a combattu au Rip.
+- Alboury Ndiaye | Il régnait sur le Djolof.
+- Ndaté Yalla | Elle régnait sur le Walo.
+= Son fils Moussa Molo Baldé lui a succédé.
+
+? 2 trois | Quelle reine du Walo a résisté aux Français ?
++ Ndaté Yalla
+- Aline Sitoé Diatta | Elle était de Casamance.
+- Mariama Bâ | C’est une écrivaine.
+- La Grande Royale | C’est un personnage de roman.
+= Elle a affronté Faidherbe vers 1855.
+
+? 2 trois | Quelle femme de Casamance a résisté à la colonisation ?
++ Aline Sitoé Diatta
+- Ndaté Yalla | Elle était du Walo.
+- Ken Bugul | C’est une écrivaine.
+- Aminata Sow Fall | C’est une écrivaine.
+= Elle a été déportée et elle est morte loin de chez elle.
+
+? 2 trois | Comment Cheikh Ahmadou Bamba a-t-il résisté ?
++ De façon pacifique
+- Avec une armée | Il refusait la violence.
+- En achetant des armes | Il refusait la violence.
+- Il n’a pas résisté | Il a été exilé pour cela.
+= Il a été exilé au Gabon de 1895 à 1902.
+
+? 2 retenir | Quel royaume a été touché le premier par l’islam, au XIe siècle ?
++ Le Tékrour
+- Le Sine | L’islam y est venu bien plus tard.
+- Le Baol | Ce n’est pas le premier.
+- Le Fouladou | Il n’existait pas encore.
+= Avec le roi War Diabi.
+
+? 2 deux | Comment appelait-on les guerriers du roi ?
++ Les ceddo
+- Les griots | Ils gardent la mémoire.
+- Les tirailleurs | Ils servaient l’armée coloniale.
+- Les préfets | Ce sont des fonctionnaires d’aujourd’hui.
+= Ils défendaient le royaume.
+
+? 3 retenir | Que se passe-t-il à la bataille de Danki, vers 1549 ?
++ Le Cayor se libère du Djolof
+- Lat Dior meurt | C’est à Dékheulé, en 1886.
+- Le Sénégal devient indépendant | C’est en 1960.
+- Les Français arrivent | Ce n’est pas cet événement.
+= L’empire du Djolof éclate alors en plusieurs royaumes.
+
+? 3 pieges | Quelle est l’erreur ? « Lat Dior est mort à Danki en 1886. »
++ Le lieu : c’est Dékheulé
+- La date | 1886 est la bonne date.
+- Le nom | Il s’agit bien de Lat Dior.
+- Il n’y en a pas | Danki est une bataille du XVIe siècle.
+= Il ne faut pas confondre les deux batailles.
+
+@chapitre europeens-traite-colonisation | Histoire · De la traite à l’indépendance | fiches/cfee-decouverte-du-monde/europeens-traite-colonisation.html | fiches/cfee-decouverte-du-monde/europeens-traite-colonisation.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | La frise | 1. Frise
+@notion deux | Raisons et conséquences | 2. Raisons et conséquences
+@notion trois | Les présidents | 3. Les présidents du Sénégal
+
+? 1 retenir | Quand le Sénégal est-il devenu indépendant ?
++ En 1960
+- En 1848 | C’est l’abolition de l’esclavage dans les colonies françaises.
+- En 1492 | C’est l’arrivée de Colomb en Amérique.
+- En 2000 | C’est l’élection d’Abdoulaye Wade.
+= On fête l’indépendance le 4 avril.
+
+? 1 trois | Qui a été le premier président du Sénégal ?
++ Léopold Sédar Senghor
+- Abdou Diouf | Il est le deuxième.
+- Abdoulaye Wade | Il est le troisième.
+- Macky Sall | Il est le quatrième.
+= De 1960 à 1980.
+
+? 1 retenir | Quelle île rappelle la traite des esclaves ?
++ Gorée
+- Madagascar | C’est un pays de l’océan Indien.
+- La Corse | C’est une île de France.
+- Carabane | Le grand lieu de mémoire est Gorée.
+= On y visite la Maison des Esclaves.
+
+? 1 retenir | En quelle année Christophe Colomb arrive-t-il en Amérique ?
+N 1492
+= Il croyait être arrivé aux Indes.
+
+? 1 retenir | En quelle année la France abolit-elle définitivement l’esclavage dans ses colonies ?
+N 1848
+= Avec Victor Schœlcher.
+
+? 2 retenir | Quel peuple d’Europe atteint le Cap-Vert le premier, en 1444 ?
++ Les Portugais
+- Les Russes | Ils n’y sont pas venus alors.
+- Les Italiens | Ce ne sont pas eux.
+- Les Suisses | Ils n’ont pas de mer.
+= Ils longeaient les côtes d’Afrique.
+
+? 2 deux | Que cherchaient les Européens ?
++ De l’or, des épices et une route vers les Indes
+- De la neige | Ils en avaient chez eux.
+- Des écoles | Ce n’était pas leur but.
+- Du pétrole | On ne l’utilisait pas encore ainsi.
+= Et aussi des terres et des fidèles pour leur religion.
+
+? 2 deux | Le commerce triangulaire reliait :
++ l’Europe, l’Afrique et l’Amérique
+- l’Asie, l’Océanie et l’Afrique | Ce ne sont pas ces continents.
+- Dakar, Thiès et Kaolack | C’était un commerce entre continents.
+- la France, l’Italie et l’Espagne | C’était un commerce entre continents.
+= Des millions d’Africains ont été déportés.
+
+? 2 trois | Quel président a gouverné de 2000 à 2012 ?
++ Abdoulaye Wade
+- Abdou Diouf | C’était de 1981 à 2000.
+- Macky Sall | C’était de 2012 à 2024.
+- Léopold Sédar Senghor | C’était de 1960 à 1980.
+= Senghor, Diouf, Wade, Sall, Faye.
+
+? 2 deux | Que veut dire « travail forcé » ?
++ Des gens obligés de travailler, sans vrai salaire
+- Un travail bien payé | C’est l’inverse.
+- Un devoir d’école | Ce n’est pas le sens.
+- Un sport | Ce n’est pas le sens.
+= Les colonisateurs l’ont imposé pour les routes et le rail.
+
+? 3 un | Rangez dans l’ordre : indépendance, abolition de 1848, arrivée des Portugais.
++ Portugais, abolition, indépendance
+- Abolition, Portugais, indépendance | Les Portugais arrivent en 1444.
+- Indépendance, abolition, Portugais | C’est l’ordre inverse.
+- Portugais, indépendance, abolition | L’indépendance est en 1960.
+= 1444, 1848, 1960.
+
+? 3 deux | Quelle invention aidait les marins à trouver le nord ?
++ La boussole
+- Le téléphone | Il date du XIXe siècle.
+- L’avion | Il date du XXe siècle.
+- La montre à pile | Elle date du XXe siècle.
+= Son aiguille montre le nord.
+
+@chapitre geographie-milieu | Géographie · Le milieu | fiches/cfee-decouverte-du-monde/geographie-milieu.html | fiches/cfee-decouverte-du-monde/geographie-milieu.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Climat et végétation | 1. Climat et végétation
+@notion deux | Habitat et milieu | 2. Habitat et milieu
+@notion trois | S’orienter | 3. S’orienter
+
+? 1 retenir | Combien de régions le Sénégal a-t-il ?
+N 14
+= Dakar, Thiès, Kolda, Matam, Kédougou…
+
+? 1 retenir | Quel pays se trouve au nord du Sénégal ?
++ La Mauritanie
+- Le Mali | Il est à l’est.
+- La Guinée | Elle est au sud-est.
+- La Guinée-Bissau | Elle est au sud.
+= Le fleuve Sénégal forme la frontière.
+
+? 1 retenir | Quelles sont les deux saisons du Sénégal ?
++ La saison sèche et la saison des pluies
+- L’hiver et l’automne | Ce sont des saisons d’Europe.
+- Le printemps et l’été | Ce sont des saisons d’Europe.
+- Le jour et la nuit | Ce ne sont pas des saisons.
+= La saison des pluies s’appelle l’hivernage.
+
+? 1 trois | Où le soleil se lève-t-il ?
++ À l’est
+- À l’ouest | Il s’y couche.
+- Au nord | Ce n’est pas là.
+- Au sud | Ce n’est pas là.
+= Il se couche à l’ouest, du côté de l’océan au Sénégal.
+
+? 1 retenir | Le relief du Sénégal est surtout :
++ plat
+- très montagneux | Le point le plus haut a 581 m.
+- couvert de glaciers | Il fait trop chaud.
+- fait de volcans actifs | Il n’y en a pas.
+= Le point le plus haut est au sud-est.
+
+? 2 un | Où pleut-il le plus au Sénégal ?
++ Au sud, en Casamance
+- Au nord, vers Podor | C’est la zone la plus sèche.
+- Au centre | Il y pleut moins qu’au sud.
+- Partout pareil | Les pluies augmentent vers le sud.
+= C’est pourquoi on y trouve des forêts.
+
+? 2 un | Quelle végétation trouve-t-on au Ferlo ?
++ La steppe
+- La forêt dense | Elle est au sud.
+- La mangrove | Elle est au bord des eaux salées.
+- Le verger de pommes | Le climat ne convient pas.
+= Quelques arbres et des herbes rares.
+
+? 2 un | Quel vent chaud et sec vient de l’est ?
++ L’harmattan
+- L’alizé maritime | Il est doux et frais.
+- La mousson | Elle apporte la pluie.
+- Le mistral | Il souffle en France.
+= Il transporte de la poussière.
+
+? 2 deux | À quoi sert la case à impluvium de Casamance ?
++ À recueillir l’eau de pluie
+- À garder les voitures | Ce n’est pas son but.
+- À faire du feu | Ce n’est pas son but.
+- À attraper des poissons | Ce n’est pas son but.
+= Son toit ouvert au milieu guide l’eau.
+
+? 2 trois | Quel élément de la carte explique les couleurs et les signes ?
++ La légende
+- Le titre | Il dit le sujet.
+- L’échelle | Elle donne les distances.
+- Le cadre | Il entoure la carte.
+= On la lit avant de répondre.
+
+? 3 deux | Pourquoi l’éleveur du Ferlo habite-t-il souvent une hutte légère ?
++ Il se déplace avec son troupeau
+- Il n’aime pas les maisons | Ce n’est pas la raison.
+- Il pleut tout le temps | Le Ferlo est sec.
+- Il habite en ville | Il vit à la campagne.
+= L’habitat dépend du mode de vie.
+
+? 3 trois | Vous regardez vers le nord. Où se trouve l’est ?
++ À votre droite
+- À votre gauche | C’est l’ouest.
+- Derrière vous | C’est le sud.
+- Devant vous | C’est le nord.
+= Nord devant, sud derrière, est à droite, ouest à gauche.
+
+@chapitre geographie-activites | Géographie · Les activités | fiches/cfee-decouverte-du-monde/geographie-activites.html | fiches/cfee-decouverte-du-monde/geographie-activites.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Produits et lieux | 1. Produits et lieux
+@notion deux | L’industrie | 2. Industrie : quel type ?
+@notion trois | La population | 3. La population
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Une culture faite pour nourrir la famille est :
++ vivrière
+- de rente | Elle est faite pour être vendue.
+- minière | Ce n’est pas une culture.
+- artisanale | Ce n’est pas une culture.
+= Mil, maïs, riz.
+
+? 1 un | Où cultive-t-on beaucoup la canne à sucre ?
++ À Richard-Toll
+- À Kédougou | On y trouve de l’or.
+- À Mbour | On y pêche.
+- À Dakar | L’espace manque.
+= Dans la vallée du fleuve Sénégal.
+
+? 1 un | Quelle est la grande culture de vente du bassin arachidier ?
++ L’arachide
+- Le cacao | Il pousse en climat plus humide.
+- Le blé | Il est importé.
+- Le raisin | Le climat ne convient pas.
+= On en fait de l’huile.
+
+? 1 retenir | Exporter, c’est :
++ vendre à l’étranger
+- acheter à l’étranger | C’est importer.
+- voler | Ce n’est pas le sens.
+- donner | Ce n’est pas le sens.
+= Le Sénégal exporte du poisson et des phosphates, par exemple.
+
+? 1 un | Quelle ville est connue pour la pêche ?
++ Kayar
+- Tambacounda | Elle est loin de la mer.
+- Linguère | Elle est loin de la mer.
+- Touba | Elle est loin de la mer.
+= Comme Mbour, Joal et Saint-Louis.
+
+? 2 deux | Extraire des phosphates est une industrie :
++ extractive
+- alimentaire | Elle fabrique de la nourriture.
+- mécanique | Elle monte des machines.
+- textile | Elle fait des tissus.
+= On tire un produit du sous-sol.
+
+? 2 deux | Mettre du poisson en boîte est une industrie :
++ alimentaire
+- chimique | Elle fait des engrais, par exemple.
+- extractive | Elle tire du sous-sol.
+- mécanique | Elle monte des machines.
+= On transforme de la nourriture.
+
+? 2 trois | Le départ des villages vers les villes s’appelle :
++ l’exode rural
+- la transhumance | C’est le déplacement des troupeaux.
+- le tourisme | C’est voyager pour le plaisir.
+- la récolte | C’est ramasser les produits.
+= Beaucoup de jeunes cherchent du travail.
+
+? 2 trois | 600 habitants vivent sur 20 km². Quelle est la densité, en habitants par km² ?
+N 30
+= \(600\div20\).
+
+? 2 un | Dans quelle région se trouve la mine d’or de Sabodala ?
++ Kédougou
+- Thiès | On y trouve des phosphates.
+- Kaolack | On y trouve du sel.
+- Louga | Ce n’est pas une région d’or.
+= Au sud-est du pays.
+
+? 3 pieges | Le tourisme est :
++ un service
+- une industrie qui fabrique des objets | Il ne fabrique pas d’objets.
+- une culture | On ne le plante pas.
+- une mine | On n’extrait rien.
+= Hôtels, guides, transport, restaurants.
+
+? 3 trois | Où la population est-elle la plus serrée ?
++ À l’ouest, vers Dakar
+- À l’est, vers Kédougou | La densité y est faible.
+- Au centre du Ferlo | La densité y est faible.
+- Partout pareil | L’ouest est bien plus peuplé.
+= Le port, les emplois et les écoles attirent.
+
+@chapitre corps-humain | Sciences · Le corps humain | fiches/cfee-decouverte-du-monde/corps-humain.html | fiches/cfee-decouverte-du-monde/corps-humain.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Les appareils | 1. Les appareils
+@notion deux | Le trajet des aliments | 2. Le trajet des aliments
+@notion trois | Le sang | 3. Le sang
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 un | Quel organe fait circuler le sang ?
++ Le cœur
+- L’estomac | Il digère.
+- Le poumon | Il sert à respirer.
+- Le rein | Il fabrique l’urine.
+= Il bat sans s’arrêter.
+
+? 1 un | Avec quels organes respire-t-on ?
++ Les poumons
+- Les reins | Ils filtrent le sang.
+- Les intestins | Ils servent à la digestion.
+- Les os | Ils soutiennent le corps.
+= L’air passe par le nez, la trachée et les bronches.
+
+? 1 retenir | Quel sens utilise-t-on avec la langue ?
++ Le goût
+- L’ouïe | C’est avec les oreilles.
+- L’odorat | C’est avec le nez.
+- La vue | C’est avec les yeux.
+= Les cinq sens : vue, ouïe, odorat, goût, toucher.
+
+? 1 deux | Où commence la digestion ?
++ Dans la bouche
+- Dans l’estomac | Les aliments y arrivent après.
+- Dans le gros intestin | C’est la fin.
+- Dans le cœur | Il ne digère pas.
+= Les dents broient et la salive commence le travail.
+
+? 1 retenir | Quel gaz rejette-t-on en soufflant ?
++ Plus de dioxyde de carbone que dans l’air ordinaire
+- Du gaz de cuisine | Ce n’est pas un gaz du corps.
+- Seulement de l’oxygène | On en garde une partie.
+- Rien | On rejette de l’air modifié.
+= Le corps garde de l’oxygène et rejette du CO₂.
+
+? 2 pieges | Où les nutriments passent-ils dans le sang ?
++ Dans l’intestin grêle
+- Dans l’estomac | Il prépare la bouillie.
+- Dans la bouche | Les aliments ne sont pas prêts.
+- Dans les poumons | C’est l’oxygène qui y passe.
+= Sa paroi est très fine.
+
+? 2 trois | Quel est le rôle des globules blancs ?
++ Défendre le corps contre les microbes
+- Transporter l’oxygène | Ce sont les globules rouges.
+- Arrêter le saignement | Ce sont les plaquettes.
+- Colorer les yeux | Ce n’est pas leur rôle.
+= Ce sont les soldats du corps.
+
+? 2 trois | Quel est le rôle des plaquettes ?
++ Arrêter le saignement
+- Transporter l’oxygène | Ce sont les globules rouges.
+- Manger les microbes | Ce sont les globules blancs.
+- Digérer | Ce n’est pas leur rôle.
+= Elles aident à former la croûte.
+
+? 2 un | Quels organes fabriquent l’urine ?
++ Les reins
+- Les poumons | Ils servent à respirer.
+- Le foie | Il a d’autres rôles.
+- Le cœur | Il pousse le sang.
+= Elle s’accumule dans la vessie.
+
+? 2 pieges | Une artère transporte le sang :
++ du cœur vers les organes
+- des organes vers le cœur | C’est une veine.
+- seulement dans la tête | Il y en a partout.
+- hors du corps | Le sang reste dans le corps.
+= Artère : aller ; veine : retour.
+
+? 3 un | Quel appareil commande les mouvements ?
++ L’appareil nerveux
+- L’appareil digestif | Il transforme les aliments.
+- L’appareil excréteur | Il élimine l’urine.
+- L’appareil respiratoire | Il prend l’oxygène.
+= Le cerveau envoie des ordres par les nerfs.
+
+? 3 un | Un camarade saigne beaucoup. Que faites-vous en premier ?
++ J’appelle tout de suite un adulte et les secours
+- Je touche la plaie avec les mains | On ne touche pas le sang d’une autre personne.
+- Je pars en courant sans rien dire | Il a besoin d’aide.
+- Je mets du sable | Cela salit la plaie.
+= SAMU : 1515. On appuie ensuite avec un linge propre, sans toucher le sang.
+
+@chapitre etres-vivants | Sciences · Les êtres vivants | fiches/cfee-decouverte-du-monde/etres-vivants.html | fiches/cfee-decouverte-du-monde/etres-vivants.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Milieu et organes | 1. Milieu et organes
+@notion deux | Résister au climat | 2. Résister au climat
+@notion trois | Les régimes alimentaires | 3. Régimes alimentaires
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Lequel est un être vivant ?
++ Un baobab
+- Une pierre | Elle ne naît pas et ne se nourrit pas.
+- Une voiture | Elle est fabriquée.
+- Un nuage | Il ne se reproduit pas.
+= Il naît, se nourrit, grandit, se reproduit et meurt.
+
+? 1 un | Avec quoi un poisson respire-t-il ?
++ Avec des branchies
+- Avec des poumons | La plupart des poissons n’en ont pas.
+- Avec des feuilles | Ce sont des organes de plantes.
+- Avec des ailes | Elles servent à voler.
+= Il prend l’oxygène de l’eau.
+
+? 1 trois | La vache est :
++ herbivore
+- carnivore | Elle ne mange pas de viande.
+- insectivore | Elle ne mange pas d’insectes.
+- omnivore | Elle mange de l’herbe.
+= Herbivore : qui mange des plantes.
+
+? 1 trois | Un animal qui mange de la viande est :
++ carnivore
+- herbivore | Il mange de l’herbe.
+- granivore | Il mange des graines.
+- frugivore | Il mange des fruits.
+= Lion, hyène, chat.
+
+? 1 retenir | Quelle partie de la plante prend l’eau dans le sol ?
++ La racine
+- La fleur | Elle sert à la reproduction.
+- La feuille | Elle capte la lumière.
+- Le fruit | Il contient les graines.
+= Elle fixe aussi la plante.
+
+? 2 pieges | La chauve-souris est :
++ un mammifère
+- un oiseau | Elle a des poils et allaite ses petits.
+- un insecte | Elle a des os.
+- un reptile | Elle a des poils.
+= Elle vole, mais elle allaite.
+
+? 2 pieges | Que contient la bosse du dromadaire ?
++ De la graisse
+- De l’eau | C’est une erreur fréquente.
+- Du sable | Ce n’est pas possible.
+- De l’air | Ce n’est pas son contenu.
+= C’est une réserve d’énergie.
+
+? 2 retenir | La grenouille est :
++ un amphibien
+- un reptile | Sa peau est nue et humide.
+- un poisson | Adulte, elle a des pattes et des poumons.
+- un mammifère | Elle n’allaite pas.
+= Elle vit dans l’eau et sur terre.
+
+? 2 deux | Comment le baobab résiste-t-il à la saison sèche ?
++ Il garde de l’eau et perd ses feuilles
+- Il se déplace | Un arbre ne marche pas.
+- Il boit la nuit seulement | Il garde des réserves.
+- Il change en pierre | Ce n’est pas possible.
+= Moins de feuilles, moins d’eau perdue.
+
+? 2 deux | Où beaucoup d’oiseaux migrateurs viennent-ils passer l’hiver au Sénégal ?
++ Au parc du Djoudj
+- Au marché Sandaga | C’est un marché de Dakar.
+- Au stade | Ce n’est pas un lieu pour eux.
+- Dans les mines | Ce n’est pas un lieu pour eux.
+= Près de Saint-Louis : pélicans, flamants, canards.
+
+? 3 un | Un animal a des pattes palmées. Où vit-il sans doute ?
++ Près de l’eau
+- Dans le désert | Les palmes n’y servent pas.
+- Au sommet des arbres seulement | Les palmes n’y servent pas.
+- Sous la terre | Les palmes n’y servent pas.
+= Canard, grenouille : les palmes aident à nager.
+
+? 3 retenir | De quoi une graine a-t-elle besoin pour germer ?
++ D’eau, d’air et de chaleur
+- De sel et de sable | Le sel la gêne.
+- De bruit et de vent | Ils ne la font pas germer.
+- De lumière et de viande | Ce ne sont pas ses besoins.
+= Sans eau, elle peut attendre très longtemps.
+
+@chapitre matiere-eau-air | Sciences · L’eau, l’air, la matière | fiches/cfee-decouverte-du-monde/matiere-eau-air.html | fiches/cfee-decouverte-du-monde/matiere-eau-air.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Les changements d’état | 1. Les changements d’état
+@notion deux | Dilatation et métaux | 3. Dilatation et métaux
+@notion trois | L’eau potable | 4. Eau potable
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | La glace est de l’eau à l’état :
++ solide
+- liquide | C’est l’eau du robinet.
+- gazeux | C’est la vapeur.
+- pâteux | Ce n’est pas un des trois états.
+= Les trois états : solide, liquide, gazeux.
+
+? 1 retenir | À quelle température l’eau pure bout-elle, en °C (au niveau de la mer) ?
+N 100
+= Et la glace fond à 0 °C.
+
+? 1 un | Le passage de la glace à l’eau s’appelle :
++ la fusion
+- la solidification | C’est l’inverse.
+- la vaporisation | C’est de liquide à gaz.
+- la condensation | C’est de gaz à liquide.
+= La glace fond.
+
+? 1 trois | Comment rendre l’eau d’un puits plus sûre ?
++ La filtrer, puis la faire bouillir ou la javelliser
+- La regarder | Une eau claire peut contenir des microbes.
+- Y ajouter du sucre | Il ne tue pas les microbes.
+- La laisser au soleil dans un seau ouvert | Elle se salit.
+= Puis on la garde dans un récipient fermé.
+
+? 1 retenir | Quel gaz est le plus abondant dans l’air ?
++ Le diazote
+- Le dioxygène | Il fait environ 21 %.
+- Le dioxyde de carbone | Il y en a très peu.
+- La vapeur d’essence | Ce n’est pas un gaz normal de l’air.
+= Environ 78 %.
+
+? 2 retenir | Que faut-il pour qu’un feu brûle ?
++ Un combustible, de l’air et de la chaleur
+- De l’eau et du sable | Ils éteignent le feu.
+- Seulement du bois | Il faut aussi de l’air et de la chaleur.
+- Du froid | Il faut de la chaleur.
+= Si l’on enlève l’un des trois, le feu s’éteint.
+
+? 2 deux | Quand on chauffe un métal, il :
++ s’allonge un peu
+- rétrécit | C’est quand il refroidit.
+- devient du bois | Ce n’est pas possible.
+- disparaît | Il reste là.
+= C’est la dilatation.
+
+? 2 deux | Pourquoi peint-on une grille en fer ?
++ Pour l’empêcher de rouiller
+- Pour la rendre plus lourde | Ce n’est pas le but.
+- Pour la chauffer | Ce n’est pas le but.
+- Pour la casser | Ce n’est pas le but.
+= La peinture la protège de l’air humide.
+
+? 2 un | Le linge sèche au soleil. Que devient l’eau ?
++ De la vapeur dans l’air
+- De la glace | Il fait chaud.
+- Du savon | Ce n’est pas possible.
+- Elle disparaît pour toujours | Elle est dans l’air.
+= C’est l’évaporation.
+
+? 2 un | Des gouttes se forment sur une bouteille très froide. D’où viennent-elles ?
++ De la vapeur d’eau de l’air
+- De l’intérieur de la bouteille | Elle est fermée.
+- De la pluie | Il ne pleut pas dans la maison.
+- Du verre qui fond | Il ne fond pas ainsi.
+= C’est la condensation.
+
+? 3 pieges | Pourquoi ne faut-il jamais brûler du charbon dans une chambre fermée ?
++ Il dégage un gaz mortel que l’on ne sent pas
+- Cela coûte cher | Le danger est bien plus grave.
+- Cela fait du bruit | Ce n’est pas le danger.
+- Cela attire les moustiques | Ce n’est pas le danger.
+= C’est le monoxyde de carbone.
+
+? 3 retenir | Un ballon gonflé est un peu plus lourd qu’un ballon vide. Que montre-t-on ?
++ L’air a une masse
+- L’air est liquide | C’est un gaz.
+- L’air n’existe pas | On vient de le peser.
+- Le ballon a grandi seul | On y a mis de l’air.
+= Environ 1,2 g pour un litre d’air.
+
+@chapitre objets-techniques | Sciences · Les objets techniques | fiches/cfee-decouverte-du-monde/objets-techniques.html | fiches/cfee-decouverte-du-monde/objets-techniques.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Un circuit simple | 1. Un circuit simple
+@notion deux | Entretenir | 2. Entretenir
+@notion trois | La sécurité | 4. Le courant du secteur
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 un | De quoi a-t-on besoin pour allumer une petite lampe ?
++ Une pile, des fils et une lampe
+- De l’eau et du savon | Ils ne donnent pas de courant.
+- Du sable et une corde | Ils ne conduisent pas le courant.
+- Un marteau et un clou | Ils ne donnent pas de courant.
+= On peut ajouter un interrupteur.
+
+? 1 retenir | Pour que la lampe brille, le circuit doit être :
++ fermé
+- ouvert | Le courant ne passe pas.
+- mouillé | C’est dangereux.
+- coupé | Le courant ne passe pas.
+= Le courant doit pouvoir faire le tour.
+
+? 1 retenir | Lequel est un conducteur ?
++ Le cuivre
+- Le plastique | C’est un isolant.
+- Le bois sec | C’est un isolant.
+- Le verre | C’est un isolant.
+= Les métaux conduisent le courant.
+
+? 1 trois | Que faut-il éviter près d’une prise ?
++ Avoir les mains mouillées
+- Avoir les mains sèches | C’est plus sûr.
+- Porter des chaussures | Ce n’est pas un danger.
+- Être calme | Ce n’est pas un danger.
+= L’eau du robinet conduit le courant.
+
+? 1 deux | Comment entretient-on la chaîne d’un vélo ?
++ On la nettoie et on la graisse
+- On la mouille chaque soir | Elle rouille.
+- On la met au feu | Elle s’abîme.
+- On ne fait rien | Elle s’use et peut casser.
+= Le vélo roule mieux et dure plus longtemps.
+
+? 2 un | Quel est le rôle de l’interrupteur ?
++ Ouvrir ou fermer le circuit
+- Fabriquer le courant | C’est la pile.
+- Donner la lumière | C’est la lampe.
+- Refroidir la pile | Ce n’est pas son rôle.
+= Allumer ou éteindre.
+
+? 2 deux | Avant de nettoyer une télévision, il faut :
++ la débrancher
+- la mouiller | L’eau et l’électricité sont dangereuses.
+- l’allumer | Elle doit être éteinte et débranchée.
+- l’ouvrir | On n’ouvre pas un appareil.
+= Et l’on essuie avec un chiffon sec.
+
+? 2 trois | Un fil électrique est tombé dans la rue. Que faites-vous ?
++ Je m’éloigne et je préviens un adulte
+- Je le ramasse | C’est mortel.
+- Je le pousse avec un bâton mouillé | Le bois mouillé conduit.
+- Je joue à côté | C’est très dangereux.
+= On empêche aussi les autres d’approcher.
+
+? 2 deux | Pourquoi range-t-on la houe dans un endroit sec ?
++ Pour qu’elle ne rouille pas
+- Pour qu’elle grandisse | Un outil ne grandit pas.
+- Pour qu’elle soit plus lourde | Ce n’est pas le but.
+- Pour la cacher | Ce n’est pas le but.
+= On la nettoie aussi après le travail.
+
+? 2 retenir | Un objet technique est :
++ fabriqué par l’homme pour un usage
+- trouvé dans la nature | Une pierre n’est pas un objet technique.
+- un animal | Il est vivant.
+- toujours électrique | Une houe en est un aussi.
+= Stylo, vélo, téléphone, calebasse taillée.
+
+? 3 trois | Une personne reçoit un choc et reste collée à un fil. Que faut-il faire d’abord ?
++ Ne pas la toucher, et faire couper le courant
+- La tirer par la main | Vous recevriez aussi le courant.
+- Lui jeter de l’eau | L’eau conduit le courant.
+- Attendre sans rien dire | Il faut agir vite.
+= Puis on appelle les secours : 18 ou 1515.
+
+? 3 pieges | Ça sent le gaz dans la cuisine. Que ne faut-il surtout pas faire ?
++ Allumer une flamme ou la lumière
+- Ouvrir les fenêtres | C’est une bonne idée.
+- Sortir | C’est une bonne idée.
+- Prévenir un adulte | C’est une bonne idée.
+= Une étincelle peut provoquer une explosion.

@@ -1,0 +1,646 @@
+# Quiz de la page simulation/ – CM2, éducation au développement durable. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cm2-developpement-durable
+@classe CM2
+@examen CFEE
+@matiere Développement durable
+
+@chapitre etat-organisations | L’État et les organisations | fiches/cfee-developpement-durable/etat-organisations.html | fiches/cfee-developpement-durable/etat-organisations.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Les pouvoirs | 1. Les pouvoirs
+@notion deux | Les organisations africaines | 2. Les organisations africaines
+@notion trois | Les organisations mondiales | 3. Les organisations mondiales
+
+? 1 retenir | Quelle est la devise du Sénégal ?
++ Un Peuple – Un But – Une Foi
+- Liberté – Égalité – Fraternité | C’est la devise de la France.
+- Union – Travail – Progrès | Ce n’est pas la sienne.
+- Paix et Pain | Ce n’est pas la sienne.
+= Elle est écrite dans la Constitution.
+
+? 1 retenir | Quelles sont les couleurs du drapeau du Sénégal ?
++ Vert, jaune, rouge, avec une étoile verte
+- Bleu, blanc, rouge | C’est le drapeau de la France.
+- Vert, blanc, orange | Ce n’est pas le sien.
+- Rouge et noir | Ce n’est pas le sien.
+= L’étoile verte est au milieu de la bande jaune.
+
+? 1 un | Qui vote les lois ?
++ L’Assemblée nationale
+- La police | Elle fait respecter la loi.
+- Le médecin | Ce n’est pas son rôle.
+- Le maître | Ce n’est pas son rôle.
+= C’est le pouvoir législatif.
+
+? 1 un | Qui rend la justice ?
++ Les juges
+- Les députés | Ils votent les lois.
+- Les ministres | Ils gouvernent.
+- Les commerçants | Ce n’est pas leur rôle.
+= C’est le pouvoir judiciaire.
+
+? 1 trois | Quelle organisation s’occupe des enfants ?
++ L’UNICEF
+- La FAO | Elle s’occupe de l’alimentation.
+- L’OMS | Elle s’occupe de la santé.
+- La FIFA | Elle s’occupe du football.
+= Santé, école, protection.
+
+? 2 trois | Quelle organisation s’occupe de la santé dans le monde ?
++ L’OMS
+- L’UNESCO | Elle s’occupe d’éducation et de culture.
+- Le HCR | Il s’occupe des réfugiés.
+- La BCEAO | C’est une banque centrale.
+= Organisation mondiale de la santé.
+
+? 2 deux | De quel fleuve l’OMVS s’occupe-t-elle ?
++ Le fleuve Sénégal
+- Le Nil | Il est loin, au nord-est de l’Afrique.
+- La Casamance | Ce n’est pas son fleuve.
+- La Gambie | C’est l’OMVG.
+= Avec la Guinée, le Mali et la Mauritanie.
+
+? 2 deux | Que veut dire UA ?
++ Union africaine
+- Union des artistes | Ce n’est pas le sens.
+- Usine d’arachide | Ce n’est pas le sens.
+- Université d’Afrique | Ce n’est pas le sens.
+= Son siège est à Addis-Abeba, en Éthiopie.
+
+? 2 un | Le pouvoir exécutif est exercé par :
++ le président et le gouvernement
+- les juges | C’est le pouvoir judiciaire.
+- les députés | C’est le pouvoir législatif.
+- les journalistes | Ce n’est pas un des trois pouvoirs.
+= Il fait appliquer les lois.
+
+? 2 un | La loi la plus importante du pays s’appelle :
++ la Constitution
+- le règlement de l’école | Il vaut dans une école.
+- le code de la route | Il parle de la circulation.
+- le journal officiel | C’est là que l’on publie les lois.
+= Toutes les autres lois doivent la respecter.
+
+? 3 deux | Quelle organisation l’UA a-t-elle remplacée en 2002 ?
++ L’OUA
+- L’ONU | Elle existe toujours.
+- La CEDEAO | Elle existe toujours.
+- L’OMVS | Elle existe toujours.
+= L’Organisation de l’unité africaine, née en 1963.
+
+? 3 un | Pourquoi sépare-t-on les trois pouvoirs ?
++ Pour qu’une seule personne ne décide pas de tout
+- Pour payer plus de monde | Ce n’est pas la raison.
+- Pour aller plus lentement | Ce n’est pas la raison.
+- Parce que c’est joli | Ce n’est pas la raison.
+= C’est une protection pour les citoyens.
+
+@chapitre organisations-institutions-locales | La commune et le quartier | fiches/cfee-developpement-durable/organisations-institutions-locales.html | fiches/cfee-developpement-durable/organisations-institutions-locales.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Qui dirige | 1. Qui dirige ?
+@notion deux | Le rôle de la commune | 2. À quoi sert la commune ?
+@notion trois | Les organisations | 3. Les organisations
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 un | Qui dirige la commune ?
++ Le maire
+- Le préfet | Il est à la tête du département.
+- Le gouverneur | Il est à la tête de la région.
+- Le ministre | Il est au gouvernement.
+= Avec le conseil municipal.
+
+? 1 un | Qui représente l’État dans la région ?
++ Le gouverneur
+- Le maire | Il est élu dans la commune.
+- Le chef de village | Il s’occupe du village.
+- Le directeur d’école | Il dirige l’école.
+= Il est nommé.
+
+? 1 deux | Où déclare-t-on la naissance d’un bébé ?
++ À l’état civil
+- Au marché | On y achète.
+- Au stade | On y joue.
+- À la gare | On y prend le train ou le car.
+= Sans acte de naissance, il est difficile de passer les examens.
+
+? 1 pieges | Le maire est :
++ élu
+- nommé par le préfet | Il est choisi par un vote.
+- choisi au hasard | Il est choisi par un vote.
+- maire de père en fils | Il est choisi par un vote.
+= Le préfet, lui, est nommé.
+
+? 1 trois | Que veut dire APE ?
++ Association des parents d’élèves
+- Atelier de peinture d’école | Ce n’est pas le sens.
+- Amis des petits enfants | Ce n’est pas le sens.
+- Association des pêcheurs | Ce n’est pas le sens.
+= Elle aide l’école.
+
+? 2 trois | Que fait une ASC ?
++ Du sport et des activités culturelles
+- Des lois | C’est l’Assemblée nationale.
+- Des routes nationales | C’est l’État.
+- Des billets de banque | C’est la BCEAO.
+= Association sportive et culturelle.
+
+? 2 un | Qui est à la tête d’un département, au nom de l’État ?
++ Le préfet
+- Le sous-préfet | Il est dans l’arrondissement.
+- Le gouverneur | Il est dans la région.
+- Le délégué de quartier | Il est dans le quartier.
+= Le département a aussi un conseil départemental, élu.
+
+? 2 deux | Lequel est un travail de la commune ?
++ S’occuper des ordures et des marchés
+- Fabriquer les passeports | Ce n’est pas son rôle.
+- Commander l’armée | C’est le rôle de l’État.
+- Voter les lois | C’est l’Assemblée nationale.
+= Aussi l’éclairage et l’entretien des écoles.
+
+? 2 deux | D’où vient une partie de l’argent de la commune ?
++ Des taxes
+- Des amendes données aux élèves | Ce n’est pas ainsi.
+- De la loterie de l’école | Ce n’est pas sa source.
+- De nulle part | Elle a un budget.
+= Et de l’aide de l’État.
+
+? 2 retenir | À l’école, qu’est-ce que le gouvernement scolaire ?
++ Des élèves élus qui aident à la vie de l’école
+- Le gouvernement du pays | Il s’agit de l’école.
+- Les parents | C’est l’APE.
+- Les gendarmes | Ce n’est pas leur rôle.
+= Propreté, santé, sport, bibliothèque.
+
+? 3 un | Rangez du plus petit au plus grand :
++ commune, département, région
+- région, département, commune | C’est du plus grand au plus petit.
+- département, commune, région | La commune est la plus petite.
+- région, commune, département | La région est la plus grande.
+= Le pays compte 14 régions.
+
+? 3 pieges | Un vieux livre parle de « communauté rurale ». Que faut-il savoir ?
++ Elle n’existe plus : on parle maintenant de commune
+- Elle dirige le pays | Elle ne l’a jamais fait.
+- Elle a remplacé la région | Ce n’est pas le cas.
+- Elle existe seulement à Dakar | Elle n’existe plus.
+= Depuis la loi de 2013.
+
+@chapitre vivre-ensemble-conflits | Vivre ensemble | fiches/cfee-developpement-durable/vivre-ensemble-conflits.html | fiches/cfee-developpement-durable/vivre-ensemble-conflits.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Causes et réponses | 1. Causes et réponses
+@notion deux | La médiation | 2. Les étapes de la médiation
+@notion trois | Droits et devoirs | 3. Droits et devoirs
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 un | Un camarade vous bouscule sans le vouloir. Que faites-vous ?
++ Je lui parle calmement
+- Je le frappe | Cela aggrave le conflit.
+- J’appelle mes amis pour me venger | Cela aggrave le conflit.
+- Je déchire son cahier | Cela aggrave le conflit.
+= Il s’excuse, et tout s’arrête.
+
+? 1 trois | Lequel est un droit de l’enfant ?
++ Aller à l’école
+- Travailler toute la journée | C’est interdit pour un enfant.
+- Conduire une voiture | Il faut l’âge et le permis.
+- Commander ses parents | Ce n’est pas un droit.
+= Aussi : avoir un nom, être soigné, être protégé, jouer.
+
+? 1 trois | Lequel est un devoir de l’élève ?
++ Respecter les autres et le matériel
+- Se moquer | C’est un manque de respect.
+- Casser les tables | C’est interdit.
+- Arriver en retard | C’est un manquement.
+= Les droits vont avec des devoirs.
+
+? 1 deux | Une personne qui aide deux camps à se parler est :
++ un médiateur
+- un adversaire | Il est dans un camp.
+- un voleur | Ce n’est pas le sens.
+- un arbitre de boxe | Il ne règle pas les disputes.
+= Il écoute les deux côtés.
+
+? 1 retenir | Traiter mal quelqu’un à cause de sa langue ou de sa religion, c’est :
++ une discrimination
+- une blague | Cela blesse.
+- un droit | C’est interdit.
+- un jeu | Cela blesse.
+= Nous sommes différents et égaux.
+
+? 2 retenir | Quelle tradition sénégalaise calme les disputes par le rire ?
++ Le cousinage à plaisanterie
+- La lutte | C’est un sport.
+- Le marché | C’est un lieu de commerce.
+- La circoncision | Ce n’est pas son but.
+= Entre Sérères et Peuls, ou entre Diop et Ndiaye.
+
+? 2 retenir | L’arbre à palabres est un lieu :
++ où l’on discute pour trouver un accord
+- où l’on dort | Ce n’est pas son rôle.
+- où l’on vend du poisson | Ce n’est pas son rôle.
+- où l’on se bat | C’est l’inverse.
+= Chacun parle et écoute.
+
+? 2 trois | Quel numéro appeler si un enfant subit des violences au Sénégal ?
+N 116
+= On peut aussi parler à un adulte de confiance.
+
+? 2 un | Votre stylo a disparu. Quelle est la bonne réaction ?
++ Chercher, puis prévenir le maître
+- Accuser son voisin sans preuve | C’est injuste.
+- Prendre celui d’un autre | C’est un vol.
+- Se battre | Cela n’aide pas.
+= On n’accuse jamais sans preuve.
+
+? 2 un | Un troupeau entre dans un champ. Que doit faire le paysan ?
++ Faire constater les dégâts et voir le chef de village
+- Tuer les bêtes | C’est interdit et grave.
+- Se battre avec le berger | Cela peut finir très mal.
+- Brûler la case du berger | C’est un crime.
+= On cherche une réparation juste.
+
+? 3 pieges | Vous voyez un élève harcelé chaque jour. Que faites-vous ?
++ J’en parle à un adulte et je reste près de lui
+- Je ris avec les autres | Cela fait encore plus mal.
+- Je me tais | Le silence aide le harceleur.
+- Je filme | Cela fait encore plus mal.
+= Demander de l’aide n’est pas « rapporter ».
+
+? 3 deux | Quelle phrase aide à régler un conflit ?
++ « Je suis triste quand tu te moques de mon nom. »
+- « Tu es toujours bête ! » | C’est une insulte.
+- « Tu vas voir ! » | C’est une menace.
+- « Je ne te parlerai plus jamais ! » | Le dialogue s’arrête.
+= On parle de ce que l’on ressent, avec « je ».
+
+@chapitre insalubrite-paludisme-diarrhees | Propreté, paludisme, diarrhées | fiches/cfee-developpement-durable/insalubrite-paludisme-diarrhees.html | fiches/cfee-developpement-durable/insalubrite-paludisme-diarrhees.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Causes et solutions | 1. Causes et conséquences
+@notion deux | Gérer les déchets | 3. Gérer les déchets
+@notion trois | Signes et conduite | 4. Signes et conduite
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quel animal transmet le paludisme ?
++ Le moustique
+- La mouche | Elle peut porter d’autres microbes.
+- Le chien | Ce n’est pas lui.
+- Le rat | Il transmet d’autres maladies.
+= C’est l’anophèle femelle.
+
+? 1 retenir | Comment se protège-t-on la nuit ?
++ En dormant sous une moustiquaire imprégnée
+- En dormant dehors sans rien | On est piqué.
+- En laissant l’eau dans les seaux | Les moustiques y naissent.
+- En buvant beaucoup de sucre | Cela ne protège pas.
+= Toute la famille, toute l’année.
+
+? 1 retenir | Quand faut-il se laver les mains ?
++ Avant de manger et après les toilettes
+- Une fois par semaine | Ce n’est pas assez.
+- Seulement les jours de fête | C’est tous les jours.
+- Jamais | Les microbes entrent par la bouche.
+= Avec de l’eau et du savon.
+
+? 1 un | Où les moustiques pondent-ils leurs œufs ?
++ Dans l’eau qui ne bouge pas
+- Dans le feu | C’est impossible.
+- Dans le sable sec | Il leur faut de l’eau.
+- Dans le savon | Il leur faut de l’eau.
+= On vide les vieux pneus, pots et bassines.
+
+? 1 deux | Où met-on les ordures ?
++ Dans une poubelle fermée
+- Dans le caniveau | Il se bouche et l’eau stagne.
+- Dans la rue | Les mouches et les rats arrivent.
+- Dans le puits | L’eau est empoisonnée.
+= Puis elles sont ramassées.
+
+? 2 retenir | Laquelle est une maladie des mains et de l’eau sales ?
++ Le choléra
+- L’asthme | C’est une maladie de la respiration.
+- La myopie | C’est un défaut de l’œil.
+- La carie | C’est une maladie des dents.
+= Comme la dysenterie et la typhoïde.
+
+? 2 trois | Un petit enfant a la diarrhée. Quel est le grand danger ?
++ Il perd trop d’eau
+- Il grandit trop vite | Ce n’est pas un danger de la diarrhée.
+- Il devient sourd | Ce n’est pas la conséquence.
+- Il a trop chaud aux pieds | Ce n’est pas le danger.
+= C’est la déshydratation : un adulte doit l’emmener vite au poste de santé.
+
+? 2 trois | Votre petit frère a de la fièvre. Que faites-vous ?
++ Je préviens tout de suite un adulte
+- Je lui donne un médicament au hasard | C’est dangereux.
+- J’attends une semaine | Le paludisme peut être très grave.
+- Je ne dis rien | Il faut agir vite.
+= On va rapidement au poste de santé pour un test.
+
+? 2 deux | Que peut-on faire avec les épluchures ?
++ Du compost pour le jardin
+- Du plastique | Ce n’est pas possible ainsi.
+- Du verre | Ce n’est pas possible.
+- Rien d’utile | Elles nourrissent la terre.
+= Ce sont des déchets organiques.
+
+? 2 deux | Que veut dire recycler ?
++ Transformer un déchet en un nouvel objet
+- Jeter plus loin | On ne règle rien.
+- Brûler dans la cour | La fumée est dangereuse.
+- Cacher sous la terre | On ne règle rien.
+= Le verre, le métal et certains plastiques se recyclent.
+
+? 3 un | Une maladie qui touche beaucoup de gens en peu de temps dans une région est :
++ une épidémie
+- une allergie | Elle ne se transmet pas.
+- une blessure | Ce n’est pas une maladie qui se propage.
+- une carence | C’est un manque de nutriment.
+= Si elle touche le monde entier, c’est une pandémie.
+
+? 3 pieges | Pourquoi ne faut-il pas prendre un médicament sans l’avis d’un soignant ?
++ Il peut être dangereux ou ne pas convenir
+- Il a mauvais goût | Ce n’est pas la vraie raison.
+- Il coûte toujours trop cher | Ce n’est pas la vraie raison.
+- Les médicaments sont inutiles | Bien utilisés, ils soignent.
+= On demande toujours à un adulte et au poste de santé.
+
+@chapitre famille-sante-vih | La famille et la santé | fiches/cfee-developpement-durable/famille-sante-vih.html | fiches/cfee-developpement-durable/famille-sante-vih.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | La famille | 1. La taille de la famille
+@notion deux | Le carnet de santé | 2. Le carnet de santé
+@notion trois | Comprendre le VIH | 3. Comprendre le VIH
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Où une femme enceinte doit-elle être suivie ?
++ Au centre ou au poste de santé
+- Au marché | On n’y soigne pas.
+- À la gare | On n’y soigne pas.
+- Nulle part | Le suivi protège la mère et le bébé.
+= Ce sont les consultations prénatales.
+
+? 1 retenir | Quel est le meilleur aliment d’un bébé pendant ses six premiers mois ?
++ Le lait de sa mère
+- Le riz | Il est trop petit.
+- Le soda | C’est mauvais pour lui.
+- Le café | C’est dangereux pour lui.
+= Il contient ce qu’il faut et protège des maladies.
+
+? 1 deux | À quoi sert un vaccin ?
++ À protéger d’une maladie avant de l’attraper
+- À faire grandir les cheveux | Ce n’est pas son rôle.
+- À nourrir | Ce n’est pas un aliment.
+- À punir | Il protège.
+= Le corps apprend à se défendre.
+
+? 1 trois | Peut-on attraper le VIH en serrant la main ?
++ Non
+- Oui, toujours | Le virus ne passe pas ainsi.
+- Oui, s’il fait chaud | Le virus ne passe pas ainsi.
+- Oui, à l’école | Le virus ne passe pas ainsi.
+= Ni en jouant, ni en mangeant ensemble.
+
+? 1 deux | Que note-t-on dans le carnet de santé ?
++ Les vaccins et le poids de l’enfant
+- Les notes de calcul | C’est le bulletin.
+- Les courses | C’est une liste.
+- Les matchs | Ce n’est pas son rôle.
+= On le garde bien et on l’apporte à chaque visite.
+
+? 2 un | Pourquoi espacer les naissances ?
++ Pour la santé de la mère et des enfants
+- Pour changer de maison | Ce n’est pas la raison.
+- Pour avoir moins de vaccins | Chaque enfant a besoin de ses vaccins.
+- Il n’y a pas de raison | C’est important pour la santé.
+= La mère a le temps de reprendre des forces.
+
+? 2 trois | Par quel objet le sang d’une autre personne peut-il transmettre le VIH ?
++ Une lame ou une aiguille déjà utilisée
+- Un verre | Le virus ne passe pas ainsi.
+- Un ballon | Le virus ne passe pas ainsi.
+- Un cahier | Le virus ne passe pas ainsi.
+= On n’échange jamais une lame, et on ne touche pas une seringue trouvée.
+
+? 2 trois | Un moustique peut-il transmettre le VIH ?
++ Non
+- Oui | Il transmet le paludisme, pas le VIH.
+- Oui, la nuit seulement | Le VIH ne vit pas dans le moustique.
+- Oui, pendant l’hivernage | Le VIH ne vit pas dans le moustique.
+= Il ne faut pas confondre les deux maladies.
+
+? 2 retenir | Une personne qui a le VIH et qui prend son traitement peut :
++ étudier, travailler et vivre longtemps
+- contaminer en parlant | Le virus ne passe pas ainsi.
+- ne plus sortir | Elle vit normalement.
+- voler | Cela n’a pas de sens.
+= Il faut la respecter et ne pas la rejeter.
+
+? 2 un | Quel problème une famille peut-elle avoir si ses revenus ne suffisent pas ?
++ Des enfants mal nourris ou qui quittent l’école
+- Trop de médicaments | Ils sont au contraire difficiles à acheter.
+- Trop de maisons | Il est au contraire difficile de se loger.
+- Aucun | Les difficultés sont réelles.
+= Tous les enfants ont droit à l’école et aux soins.
+
+? 3 pieges | Quelle est la différence entre VIH et sida ?
++ Le VIH est le virus ; le sida est la maladie avancée
+- C’est la même chose | On peut avoir le virus sans être malade.
+- Le sida est un moustique | C’est une maladie.
+- Le VIH est un médicament | C’est un virus.
+= Avec le traitement, on peut éviter le sida.
+
+? 3 pieges | Quelqu’un vend un produit qui « guérit le sida en une semaine ». Que penser ?
++ C’est faux : il faut aller au centre de santé
+- C’est vrai s’il est cher | Le prix ne prouve rien.
+- C’est vrai si un ami le dit | Ce n’est pas une preuve.
+- Il faut l’essayer sans rien dire | C’est dangereux.
+= Le vrai traitement est donné par les soignants.
+
+@chapitre pollution-respiration-peau | Pollution et maladies | fiches/cfee-developpement-durable/pollution-respiration-peau.html | fiches/cfee-developpement-durable/pollution-respiration-peau.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Les pollutions | 1. Les pollutions
+@notion deux | Les maladies | 2. Les maladies
+@notion trois | Les bons gestes | 3. Les bons gestes
+
+? 1 un | Qu’est-ce qui pollue l’air ?
++ La fumée des véhicules
+- Les arbres | Ils aident à garder l’air propre.
+- La pluie propre | Elle lave l’air.
+- Les livres | Ils ne polluent pas l’air.
+= Aussi les feux d’ordures et les usines.
+
+? 1 trois | Où faut-il tousser ?
++ Dans son coude
+- Vers son voisin | On lui envoie des microbes.
+- Dans sa main, sans la laver | La main porte alors les microbes.
+- Sur la nourriture | On la salit.
+= Puis on se lave les mains.
+
+? 1 un | Que peut-on faire contre les sachets plastiques ?
++ Utiliser un sac en tissu
+- Les jeter dans la mer | Les poissons et les tortues en meurent.
+- Les brûler dans la cour | La fumée est toxique.
+- Les enterrer dans le champ | Le sol est abîmé.
+= On peut s’en servir des centaines de fois.
+
+? 1 deux | Laquelle est une maladie de la peau ?
++ La gale
+- La grippe | Elle touche la respiration.
+- L’asthme | Il touche la respiration.
+- La carie | Elle touche les dents.
+= Elle gratte beaucoup, surtout la nuit.
+
+? 1 un | Trop de bruit, est-ce une pollution ?
++ Oui, il fatigue et abîme les oreilles
+- Non, jamais | Le bruit fort est dangereux.
+- Oui, mais seulement le lundi | Le jour ne compte pas.
+- Non, car on ne le voit pas | On l’entend.
+= On baisse le son, surtout la nuit.
+
+? 2 deux | L’asthme est-il contagieux ?
++ Non
+- Oui, en parlant | Il ne s’attrape pas.
+- Oui, en jouant | Il ne s’attrape pas.
+- Oui, par l’eau | Il ne s’attrape pas.
+= On peut jouer avec un camarade asthmatique.
+
+? 2 deux | Un voisin tousse depuis plus de deux semaines et maigrit. Que doit-il faire ?
++ Aller au poste de santé
+- Attendre encore un an | Cela peut être grave.
+- Changer de chemise | Cela ne soigne pas.
+- Dormir dehors | Cela ne soigne pas.
+= Cela peut être la tuberculose : elle se soigne.
+
+? 2 trois | Que ne faut-il pas partager ?
++ Son peigne et sa serviette
+- Son sourire | On peut le partager.
+- Un livre | On peut le partager.
+- Un ballon | On peut le partager.
+= Pour éviter la teigne et la gale.
+
+? 2 un | Pourquoi plante-t-on des arbres en ville ?
++ Ils donnent de l’ombre et un air plus propre
+- Ils font du bruit | Ils n’en font presque pas.
+- Ils salissent l’eau | Ce n’est pas le cas.
+- Ils remplacent l’école | Ce n’est pas possible.
+= Il faut aussi les arroser et les protéger.
+
+? 2 retenir | Quel vaccin protège contre les formes graves de tuberculose chez l’enfant ?
++ Le BCG
+- L’ONU | C’est une organisation.
+- Le SRO | C’est une solution pour la diarrhée.
+- L’APE | C’est une association de parents.
+= On le fait à la naissance.
+
+? 3 retenir | Un allergène est :
++ ce qui déclenche une allergie
+- un médicament | Il soigne.
+- une école | Ce n’est pas le sens.
+- un arbre | Son pollen peut en être un, mais pas tout arbre.
+= Poussière, fumée, pollen, certains aliments.
+
+? 3 trois | Un élève a la gale. Pourquoi soigner toute la famille ?
++ Elle passe facilement d’une personne à l’autre
+- Pour faire plaisir | Il y a une raison de santé.
+- Pour dépenser plus | Ce n’est pas la raison.
+- Parce que la maison est petite | Ce n’est pas la raison principale.
+= On lave aussi les draps et les habits.
+
+@chapitre ressources-nutrition | Ressources et nutrition | fiches/cfee-developpement-durable/ressources-nutrition.html | fiches/cfee-developpement-durable/ressources-nutrition.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Les carences | 2. Les carences
+@notion deux | Gérer durablement | 3. Gérer durablement
+@notion trois | Les dents | 4. Les dents
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Laquelle est une ressource naturelle ?
++ La forêt
+- Le téléphone | Il est fabriqué.
+- L’école | Elle est construite.
+- Le sachet plastique | Il est fabriqué.
+= Aussi l’eau, le sol, les poissons, les minerais.
+
+? 1 trois | Quand faut-il se brosser les dents ?
++ Matin et soir
+- Une fois par mois | Ce n’est pas assez.
+- Seulement quand elles font mal | C’est trop tard.
+- Jamais | Des caries apparaissent.
+= Avec une brosse ou un bâton frotte-dents propre (sothiou).
+
+? 1 deux | Quand on coupe un arbre, il faut :
++ en planter d’autres
+- couper aussi les autres | La forêt disparaît.
+- brûler le reste | Le sol est abîmé.
+- ne rien faire | La forêt diminue.
+= C’est le reboisement.
+
+? 1 un | Quel aliment donne des protéines ?
++ Le poisson
+- Le sucre | Il donne de l’énergie.
+- L’eau | Elle est indispensable, mais sans protéines.
+- Le sel | Il n’en contient pas.
+= Aussi l’œuf, le lait, la viande et le niébé.
+
+? 1 deux | Quel danger les feux de brousse représentent-ils ?
++ Ils détruisent les plantes, les animaux et le sol
+- Ils font pleuvoir | Ce n’est pas leur effet.
+- Ils nettoient la terre | Ils l’abîment.
+- Ils refroidissent l’air | Ils le chauffent et l’enfument.
+= On n’abandonne jamais un feu.
+
+? 2 un | Quel manque peut donner un goitre ?
++ L’iode
+- Le sucre | Ce n’est pas la cause.
+- L’eau | Ce n’est pas la cause.
+- Le sable | Ce n’est pas un aliment.
+= On utilise du sel iodé.
+
+? 2 un | Quel aliment est riche en vitamine A ?
++ La carotte
+- Le riz blanc | Il n’en contient presque pas.
+- Le sel | Il n’en contient pas.
+- L’eau | Elle n’en contient pas.
+= Aussi la mangue et le foie. Elle aide à bien voir le soir.
+
+? 2 deux | Pourquoi interdit-on parfois la pêche pendant quelques semaines ?
++ Pour laisser les poissons se reproduire
+- Pour reposer la mer du sel | Ce n’est pas la raison.
+- Pour punir les pêcheurs | Ce n’est pas la raison.
+- Pour nettoyer les pirogues | Ce n’est pas la raison.
+= C’est le repos biologique.
+
+? 2 deux | À quoi sert un foyer amélioré ?
++ À utiliser moins de bois
+- À brûler plus de bois | C’est l’inverse.
+- À refroidir la maison | Ce n’est pas son rôle.
+- À garder l’eau | Ce n’est pas son rôle.
+= Il fait aussi moins de fumée.
+
+? 2 trois | Qu’est-ce qui abîme le plus les dents ?
++ Les bonbons et les boissons sucrées
+- L’eau | Elle ne les abîme pas.
+- Les légumes | Ils ne les abîment pas ainsi.
+- La lecture | Il n’y a pas de lien.
+= Les bactéries transforment le sucre en acide.
+
+? 3 retenir | Quel est le bon enchaînement ?
++ On coupe trop d’arbres, le sol s’abîme, les récoltes baissent
+- On coupe les arbres, il pleut plus, on récolte plus | C’est l’inverse.
+- On plante des arbres, le désert avance | Les arbres le freinent.
+- On récolte plus, les arbres tombent du ciel | Cela n’a pas de sens.
+= C’est ainsi que la désertification appauvrit les familles.
+
+? 3 pieges | Un petit enfant a un gros ventre et des jambes très maigres. Que faut-il penser ?
++ Il est peut-être mal nourri : il faut l’emmener au poste de santé
+- Il est en pleine santé | Un ventre gonflé n’est pas un signe de santé.
+- Il a trop mangé | Ses jambes maigres montrent autre chose.
+- Il va guérir seul | Il a besoin de soins.
+= Un soignant le pèse et le mesure.

@@ -1,0 +1,652 @@
+# Quiz de la page simulation/ – CM2, maths. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cm2-maths
+@classe CM2
+@examen CFEE
+@matiere Maths
+
+@chapitre grands-nombres | Les grands nombres | fiches/cfee-mathematiques/grands-nombres.html | fiches/cfee-mathematiques/grands-nombres.html#entrainement | 
+@notion un | Le tableau | 1. Le tableau
+@notion deux | Écrire et comparer | 2. Écrire et comparer
+@notion trois | Diviser sans reste | 3. Diviser sans reste
+
+? 1 deux | Comment écrit-on « trois mille cinquante » en chiffres ?
+N 3050 ou 3 050
+= 3 milliers, 0 centaine, 5 dizaines, 0 unité.
+
+? 1 un | Dans 45 872, quel est le chiffre des centaines ?
+N 8
+= 45 milliers, 8 centaines, 7 dizaines, 2 unités.
+
+? 1 deux | Quel est le plus grand nombre ?
++ 9 870
+- 9 807 | Comparez les dizaines : 7 est plus grand que 0.
+- 8 970 | 8 milliers, c’est moins que 9 milliers.
+- 987 | Il n’a que trois chiffres.
+= On compare en partant de la gauche.
+
+? 1 deux | Quel nombre vient juste après 2 999 ?
+N 3000 ou 3 000
+= \(2\,999+1=3\,000\).
+
+? 1 trois | Un nombre est divisible par 2 quand il se termine par :
++ 0, 2, 4, 6 ou 8
+- 1, 3, 5, 7 ou 9 | Ce sont les nombres impairs.
+- 5 seulement | C’est un multiple de 5.
+- n’importe quel chiffre | 7 n’est pas divisible par 2.
+= C’est un nombre pair.
+
+? 2 trois | Lequel est divisible par 5 ?
++ 135
+- 152 | Il se termine par 2.
+- 553 | Il se termine par 3.
+- 501 | Il se termine par 1.
+= Il faut finir par 0 ou 5.
+
+? 2 trois | Lequel est divisible par 3 ?
++ 123
+- 124 | \(1+2+4=7\), pas un multiple de 3.
+- 125 | \(1+2+5=8\), pas un multiple de 3.
+- 131 | \(1+3+1=5\), pas un multiple de 3.
+= \(1+2+3=6\), et 6 est divisible par 3.
+
+? 2 deux | Écrivez en chiffres : deux millions trente mille.
+N 2030000 ou 2 030 000
+= 2 millions, 030 mille, 000.
+
+? 2 un | Combien y a-t-il de centaines dans 4 700 ?
+N 47
+= \(47\times100=4\,700\). Attention : le chiffre des centaines est 7, le nombre de centaines est 47.
+
+? 2 deux | Rangez du plus petit au plus grand : 5 050 ; 5 500 ; 5 005.
++ 5 005 ; 5 050 ; 5 500
+- 5 500 ; 5 050 ; 5 005 | C’est du plus grand au plus petit.
+- 5 050 ; 5 005 ; 5 500 | 5 005 est plus petit que 5 050.
+- 5 005 ; 5 500 ; 5 050 | 5 050 est plus petit que 5 500.
+= On regarde les centaines, puis les dizaines.
+
+? 3 trois | 47 mangues sont rangées par sacs de 9. Combien de sacs pleins fait-on ?
+N 5
+= \(9\times5=45\), et il reste 2 mangues.
+
+? 3 trois | Quel est le plus petit nombre à ajouter à 82 pour qu’il soit divisible par 9 ?
+N 8
+= \(82+8=90\), et \(9+0=9\).
+
+@chapitre operations | Les quatre opérations | fiches/cfee-mathematiques/operations.html | fiches/cfee-mathematiques/operations.html#entrainement | 
+@notion un | Des exemples | 1. Exemples
+@notion deux | Diviser par un nombre à virgule | 2. Diviseur à virgule
+@notion trois | Calcul rapide | 3. Calcul rapide
+
+? 1 un | \(1\,250+375=\) ?
+N 1625 ou 1 625
+= On aligne les unités sous les unités.
+
+? 1 un | \(800-245=\) ?
+N 555
+= Vérifiez : \(555+245=800\).
+
+? 1 un | \(36\times5=\) ?
+N 180
+= \(30\times5=150\) et \(6\times5=30\).
+
+? 1 trois | \(4{,}5\times10=\) ?
+N 45
+= On déplace la virgule d’un rang vers la droite.
+
+? 1 un | \(144\div12=\) ?
+N 12
+= \(12\times12=144\).
+
+? 2 un | \(3{,}6+2{,}75=\) ?
+N 6,35
+= On aligne les virgules : \(3{,}60+2{,}75\).
+
+? 2 un | \(10-3{,}4=\) ?
+N 6,6
+= \(10{,}0-3{,}4\).
+
+? 2 trois | \(250\div100=\) ?
+N 2,5
+= On déplace la virgule de deux rangs vers la gauche.
+
+? 2 un | \(2{,}5\times4=\) ?
+N 10
+= \(25\times4=100\), puis un chiffre après la virgule : 10,0.
+
+? 2 trois | \(24\times0{,}5=\) ?
+N 12
+= Multiplier par 0,5, c’est prendre la moitié.
+
+? 3 deux | \(12\div0{,}5=\) ?
+N 24
+= \(120\div5=24\). Il y a deux demis dans chaque unité.
+
+? 3 trois | Quelle est la façon la plus rapide de calculer \(36\times25\) ?
++ \(36\times100\div4\)
+- \(36\times20\) | On oublie 5 fois 36.
+- \(36+25\) | Ce n’est pas une addition.
+- \(36\times10\div4\) | 25 est le quart de 100, pas de 10.
+= \(3\,600\div4=900\).
+
+@chapitre fractions | Les fractions | fiches/cfee-mathematiques/fractions.html | fiches/cfee-mathematiques/fractions.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Voir une fraction | 1. Voir une fraction
+@notion deux | Comparer | 2. Comparer
+@notion trois | Calculer | 3. Calculer
+
+? 1 un | On coupe un pain en 4 parts égales et on en mange 1. Quelle fraction a-t-on mangée ?
++ \(\frac{1}{4}\)
+- \(\frac{4}{1}\) | Le nombre de parts s’écrit en bas.
+- \(\frac{3}{4}\) | C’est ce qui reste.
+- \(\frac{1}{3}\) | Le pain est coupé en 4, pas en 3.
+= En bas : les parts du pain entier ; en haut : les parts prises.
+
+? 1 retenir | Dans \(\frac{3}{5}\), comment s’appelle le 5 ?
++ Le dénominateur
+- Le numérateur | C’est le nombre du haut, 3.
+- Le quotient | C’est le résultat d’une division.
+- Le reste | Il apparaît dans une division.
+= Il dit en combien de parts on a partagé.
+
+? 1 trois | \(\frac{1}{5}+\frac{3}{5}=\) ?
++ \(\frac{4}{5}\)
+- \(\frac{4}{10}\) | On n’additionne pas les dénominateurs.
+- \(\frac{3}{25}\) | On n’a pas multiplié.
+- \(\frac{2}{5}\) | C’est une soustraction.
+= Même dénominateur : on additionne les numérateurs.
+
+? 1 trois | Combien fait la moitié de 50 ?
+N 25
+= \(50\div2\).
+
+? 1 deux | Quelle fraction est égale à 1 ?
++ \(\frac{7}{7}\)
+- \(\frac{1}{7}\) | C’est une seule part sur 7.
+- \(\frac{7}{1}\) | Cela fait 7.
+- \(\frac{6}{7}\) | Il manque une part.
+= On a pris toutes les parts.
+
+? 2 deux | Quelle est la plus grande fraction ?
++ \(\frac{1}{2}\)
+- \(\frac{1}{3}\) | Plus on fait de parts, plus elles sont petites.
+- \(\frac{1}{4}\) | Plus on fait de parts, plus elles sont petites.
+- \(\frac{1}{8}\) | Plus on fait de parts, plus elles sont petites.
+= Avec le même numérateur, le plus petit dénominateur gagne.
+
+? 2 trois | Combien font les \(\frac{3}{4}\) de 20 ?
+N 15
+= \(20\div4=5\), puis \(5\times3=15\).
+
+? 2 deux | Quelle fraction est égale à \(\frac{1}{2}\) ?
++ \(\frac{5}{10}\)
+- \(\frac{2}{5}\) | La moitié de 5 est 2,5.
+- \(\frac{1}{4}\) | C’est la moitié de \(\frac{1}{2}\).
+- \(\frac{3}{4}\) | C’est plus qu’une moitié.
+= On multiplie en haut et en bas par 5.
+
+? 2 trois | \(\frac{1}{2}+\frac{1}{4}=\) ?
++ \(\frac{3}{4}\)
+- \(\frac{2}{6}\) | On n’additionne pas les dénominateurs.
+- \(\frac{1}{6}\) | On n’additionne pas les dénominateurs.
+- \(\frac{2}{4}\) | \(\frac{1}{2}=\frac{2}{4}\), il faut encore ajouter \(\frac{1}{4}\).
+= \(\frac{2}{4}+\frac{1}{4}\).
+
+? 2 deux | Écrivez \(\frac{1}{4}\) en nombre à virgule.
+N 0,25
+= \(1\div4\).
+
+? 3 trois | Un champ : \(\frac{2}{5}\) est semé en mil, le reste en arachide. Quelle fraction est en arachide ?
++ \(\frac{3}{5}\)
+- \(\frac{2}{5}\) | C’est la part du mil.
+- \(\frac{5}{5}\) | C’est tout le champ.
+- \(\frac{1}{5}\) | \(5-2=3\).
+= \(\frac{5}{5}-\frac{2}{5}\).
+
+? 3 trois | Les \(\frac{2}{3}\) d’une somme font 600 F. Quelle est la somme entière, en F ?
+N 900
+= Un tiers vaut 300 F, donc trois tiers valent 900 F.
+
+@chapitre longueurs-perimetres-aires | Longueurs, périmètres et aires | fiches/cfee-mathematiques/longueurs-perimetres-aires.html | fiches/cfee-mathematiques/longueurs-perimetres-aires.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Les conversions | 1. Conversions
+@notion deux | Retrouver une dimension | 2. Retrouver une dimension
+@notion trois | Clôtures et arbres | 3. Clôtures et arbres
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 un | 3 km, c’est combien de mètres ?
+N 3000 ou 3 000
+= 1 km = 1 000 m.
+
+? 1 un | 250 cm, c’est combien de mètres ?
+N 2,5
+= 1 m = 100 cm.
+
+? 1 retenir | Quel est le périmètre d’un carré de 6 m de côté, en m ?
+N 24
+= \(6\times4\).
+
+? 1 retenir | Quelle est l’aire d’un rectangle de 8 m sur 5 m, en m² ?
+N 40
+= Longueur × largeur.
+
+? 1 pieges | Avec quoi mesure-t-on une aire ?
++ En mètres carrés
+- En mètres | C’est pour une longueur.
+- En litres | C’est pour une capacité.
+- En kilogrammes | C’est pour une masse.
+= On écrit m².
+
+? 2 retenir | Un jardin rectangulaire mesure 12 m sur 7 m. Quel est son périmètre, en m ?
+N 38
+= \((12+7)\times2\).
+
+? 2 deux | Un rectangle a une aire de 60 m² et une longueur de 10 m. Quelle est sa largeur, en m ?
+N 6
+= \(60\div10\).
+
+? 2 deux | Le périmètre d’un carré est 36 m. Combien mesure un côté, en m ?
+N 9
+= \(36\div4\).
+
+? 2 un | 2 hectares, c’est combien de m² ?
+N 20000 ou 20 000
+= 1 ha = 10 000 m².
+
+? 2 retenir | Un triangle a une base de 10 cm et une hauteur de 6 cm. Quelle est son aire, en cm² ?
+N 30
+= \(10\times6\div2\).
+
+? 3 trois | On clôture un champ carré de 50 m de côté, en laissant une porte de 4 m. Combien de mètres de grillage faut-il ?
+N 196
+= \(50\times4=200\), puis \(200-4\).
+
+? 3 trois | Une allée droite mesure 40 m. On plante un arbre tous les 5 m, avec un arbre à chaque bout. Combien d’arbres faut-il ?
+N 9
+= \(40\div5=8\) intervalles, donc 9 arbres.
+
+@chapitre figures-planes | Les figures planes | fiches/cfee-mathematiques/figures-planes.html | fiches/cfee-mathematiques/figures-planes.html#entrainement | 
+@notion un | Reconnaître | 1. Reconnaître
+@notion deux | Construire un hexagone | 2. Construire un hexagone
+@notion trois | Symétrie, agrandissement | 3. Symétrie, agrandissement
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 un | Quelle figure a quatre côtés égaux et quatre angles droits ?
++ Le carré
+- Le losange | Ses angles ne sont pas toujours droits.
+- Le rectangle | Ses quatre côtés ne sont pas toujours égaux.
+- Le triangle | Il a trois côtés.
+= C’est à la fois un rectangle et un losange.
+
+? 1 un | Combien de côtés un hexagone a-t-il ?
+N 6
+= Pentagone 5, hexagone 6, octogone 8.
+
+? 1 un | Un triangle qui a trois côtés égaux est :
++ équilatéral
+- isocèle | Il a au moins deux côtés égaux.
+- rectangle | Il a un angle droit.
+- plat | Ce n’est pas un nom de triangle.
+= Ses trois angles sont aussi égaux.
+
+? 1 un | Le rayon d’un cercle est 5 cm. Quel est son diamètre, en cm ?
+N 10
+= Diamètre = 2 × rayon.
+
+? 1 un | Avec quel instrument trace-t-on un cercle ?
++ Le compas
+- L’équerre | Elle sert aux angles droits.
+- La règle | Elle sert aux lignes droites.
+- La balance | Elle mesure une masse.
+= La pointe est au centre.
+
+? 2 un | Avec quel instrument vérifie-t-on un angle droit ?
++ L’équerre
+- Le compas | Il trace des cercles.
+- Le mètre ruban | Il mesure des longueurs.
+- Le chronomètre | Il mesure des durées.
+= Un angle droit mesure 90 degrés.
+
+? 2 trois | Combien d’axes de symétrie un carré a-t-il ?
+N 4
+= Les deux diagonales et les deux lignes qui passent par le milieu des côtés.
+
+? 2 un | Deux droites qui ne se coupent jamais sont :
++ parallèles
+- perpendiculaires | Elles se coupent à angle droit.
+- sécantes | Elles se coupent.
+- courbes | Une droite n’est pas courbe.
+= Comme les deux bords d’une règle.
+
+? 2 trois | On agrandit une figure deux fois. Un côté de 4 cm mesure alors combien de cm ?
+N 8
+= Toutes les longueurs sont multipliées par 2.
+
+? 2 deux | Pour tracer un hexagone régulier dans un cercle, quel écart de compas reporte-t-on ?
++ Le rayon du cercle
+- Le diamètre | Il est deux fois trop grand.
+- Le périmètre | Il est bien trop grand.
+- Un écart au hasard | On ne reviendrait pas au point de départ.
+= On le reporte six fois autour du cercle.
+
+? 3 un | La somme des angles d’un triangle fait 180°. Deux angles mesurent 90° et 30°. Combien mesure le troisième, en degrés ?
+N 60
+= \(180-90-30\).
+
+? 3 pieges | Laquelle de ces phrases est vraie ?
++ Tout carré est un rectangle
+- Tout rectangle est un carré | Ses côtés ne sont pas toujours égaux.
+- Tout losange est un carré | Ses angles ne sont pas toujours droits.
+- Tout triangle est équilatéral | Beaucoup ont des côtés différents.
+= Le carré a bien quatre angles droits.
+
+@chapitre solides | Les solides | fiches/cfee-mathematiques/solides.html | fiches/cfee-mathematiques/solides.html#entrainement | 
+@notion un | Reconnaître un solide | 1. Les solides
+@notion deux | Faces et arêtes | 2. Faces et arêtes
+@notion trois | Aires et volumes | 3. Aires et volumes
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 deux | Combien de faces un cube a-t-il ?
+N 6
+= Toutes sont des carrés égaux.
+
+? 1 un | Une boîte de conserve ronde a la forme :
++ d’un cylindre
+- d’un cube | Ses faces seraient carrées.
+- d’une boule | Elle roulerait dans tous les sens.
+- d’une pyramide | Elle finirait en pointe.
+= Ses deux bases sont des disques.
+
+? 1 un | Une brique ou une boîte de craies a la forme :
++ d’un pavé droit
+- d’un cylindre | Elle n’est pas ronde.
+- d’une boule | Elle a des faces plates.
+- d’un cône | Elle n’a pas de pointe.
+= Ses six faces sont des rectangles.
+
+? 1 deux | Combien d’arêtes un cube a-t-il ?
+N 12
+= Quatre en haut, quatre en bas, quatre debout.
+
+? 1 trois | Un cube a 2 cm d’arête. Quel est son volume, en cm³ ?
+N 8
+= \(2\times2\times2\).
+
+? 2 deux | Combien de sommets un pavé droit a-t-il ?
+N 8
+= Quatre en haut et quatre en bas.
+
+? 2 trois | Une boîte mesure 5 cm, 4 cm et 3 cm. Quel est son volume, en cm³ ?
+N 60
+= \(5\times4\times3\).
+
+? 2 trois | Quelle est l’aire totale d’un cube de 3 cm d’arête, en cm² ?
+N 54
+= Une face : 9 cm² ; six faces : \(9\times6\).
+
+? 2 trois | Un réservoir a une base de 2 m² et une hauteur de 1,5 m. Quel est son volume, en m³ ?
+N 3
+= Aire de la base × hauteur.
+
+? 2 pieges | Avec quoi mesure-t-on un volume ?
++ En mètres cubes
+- En mètres carrés | C’est pour une aire.
+- En mètres | C’est pour une longueur.
+- En degrés | C’est pour un angle ou une température.
+= On écrit m³.
+
+? 3 trois | On double l’arête d’un cube. Son volume est multiplié par :
+N 8
+= \(2\times2\times2=8\).
+
+? 3 deux | Avec du fil de fer, on fabrique un cube de 5 cm d’arête. Quelle longueur de fil faut-il, en cm ?
+N 60
+= 12 arêtes de 5 cm.
+
+@chapitre masses-capacites-volumes | Masses et capacités | fiches/cfee-mathematiques/masses-capacites-volumes.html | fiches/cfee-mathematiques/masses-capacites-volumes.html#entrainement | 
+@notion un | Les tableaux | 1. Tableaux
+@notion deux | La citerne | 2. Citerne
+@notion trois | Brut, net, tare | 3. Brut, net, tare
+
+? 1 un | 1 kg, c’est combien de grammes ?
+N 1000 ou 1 000
+= « Kilo » veut dire mille.
+
+? 1 un | 1 tonne, c’est combien de kilogrammes ?
+N 1000 ou 1 000
+= Un petit camion peut porter quelques tonnes.
+
+? 1 un | 5 litres, c’est combien de décilitres ?
+N 50
+= 1 L = 10 dL.
+
+? 1 trois | La masse du sac vide s’appelle :
++ la tare
+- la masse nette | C’est la masse du produit seul.
+- la masse brute | C’est le sac plein.
+- la capacité | C’est ce que peut contenir un récipient.
+= Brut = net + tare.
+
+? 1 un | Quelle unité convient pour l’eau d’une bouteille ?
++ Le litre
+- Le mètre | Il mesure une longueur.
+- Le kilomètre | Il mesure une distance.
+- La tonne | C’est bien trop grand.
+= Une grande bouteille contient 1,5 L.
+
+? 2 trois | Un sac plein pèse 52 kg. Le sac vide pèse 2 kg. Quelle est la masse nette, en kg ?
+N 50
+= \(52-2\).
+
+? 2 un | 2,5 kg, c’est combien de grammes ?
+N 2500 ou 2 500
+= \(2{,}5\times1\,000\).
+
+? 2 deux | 1 m³ d’eau, c’est combien de litres ?
+N 1000 ou 1 000
+= Et 1 dm³ = 1 L.
+
+? 2 un | 1 quintal, c’est combien de kilogrammes ?
+N 100
+= 10 quintaux font une tonne.
+
+? 2 deux | Une citerne de 3 m³ est pleine. Combien de bidons de 20 L peut-on remplir ?
+N 150
+= \(3\,000\div20\).
+
+? 3 trois | 10 boîtes pleines pèsent 8 kg. Une boîte vide pèse 50 g. Quelle est la masse nette totale, en kg ?
+N 7,5
+= Tare : \(10\times50=500\) g, soit 0,5 kg ; \(8-0{,}5\).
+
+? 3 deux | Une citerne mesure 2 m, 1 m et 1 m. Elle est à moitié pleine. Combien de litres contient-elle ?
+N 1000 ou 1 000
+= Volume 2 m³ = 2 000 L ; la moitié fait 1 000 L.
+
+@chapitre durees-vitesses | Durées et vitesses | fiches/cfee-mathematiques/durees-vitesses.html | fiches/cfee-mathematiques/durees-vitesses.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion un | Calculer des durées | 1. Calculer des durées
+@notion deux | Heures décimales | 2. Heures décimales
+@notion trois | Un voyage | 3. Un voyage
+
+? 1 un | Combien de minutes y a-t-il dans 2 heures ?
+N 120
+= \(2\times60\).
+
+? 1 un | Un car part à 8 h et arrive à 11 h 30. Combien de temps dure le trajet ?
++ 3 h 30 min
+- 2 h 30 min | De 8 h à 11 h, il y a déjà 3 h.
+- 4 h 30 min | De 8 h à 11 h, il y a 3 h.
+- 3 h | Il manque les 30 minutes.
+= Arrivée − départ.
+
+? 1 retenir | Une voiture roule à 60 km/h pendant 3 h. Quelle distance parcourt-elle, en km ?
+N 180
+= Distance = vitesse × durée.
+
+? 1 un | Combien d’heures y a-t-il dans un jour ?
+N 24
+= Et 7 jours dans une semaine.
+
+? 1 un | Combien de minutes font 180 secondes ?
+N 3
+= \(180\div60\).
+
+? 2 retenir | Un cycliste fait 45 km en 3 h. Quelle est sa vitesse, en km/h ?
+N 15
+= Vitesse = distance ÷ durée.
+
+? 2 deux | 1 h 30 min, c’est combien d’heures en nombre à virgule ?
+N 1,5
+= 30 minutes, c’est la moitié d’une heure. Ce n’est pas 1,30 h.
+
+? 2 un | 2 h 45 min + 1 h 30 min = ?
++ 4 h 15 min
+- 3 h 75 min | 75 min = 1 h 15 min.
+- 4 h 75 min | On ajoute une heure et on enlève 60 minutes.
+- 3 h 15 min | On oublie l’heure retenue.
+= \(45+30=75\) min, soit 1 h 15 min.
+
+? 2 retenir | Une moto roule à 40 km/h. Combien d’heures met-elle pour faire 120 km ?
+N 3
+= Durée = distance ÷ vitesse.
+
+? 2 deux | Combien de minutes font 0,25 heure ?
+N 15
+= Un quart d’heure.
+
+? 3 trois | Un car part à 7 h 40 et roule 2 h 35 min. À quelle heure arrive-t-il ?
++ 10 h 15
+- 9 h 75 | 75 min dépassent une heure.
+- 9 h 15 | On oublie l’heure retenue.
+- 10 h 05 | \(40+35=75\) min, soit 1 h 15 min.
+= 7 h 40 + 2 h = 9 h 40 ; + 35 min = 10 h 15.
+
+? 3 trois | Deux voitures partent l’une vers l’autre, à 50 km/h et 70 km/h. 240 km les séparent. Après combien d’heures se croisent-elles ?
+N 2
+= Ensemble elles avancent de 120 km par heure.
+
+@chapitre pourcentage-interet | Pourcentages, règle de trois, échelle | fiches/cfee-mathematiques/pourcentage-interet.html | fiches/cfee-mathematiques/pourcentage-interet.html#entrainement | 
+@notion un | La règle de trois | 1. Règle de trois
+@notion deux | Remise et intérêt | 2. Remise et intérêt
+@notion trois | L’échelle | 3. Échelle
+
+? 1 un | 3 cahiers coûtent 600 F. Combien coûte un cahier, en F ?
+N 200
+= \(600\div3\).
+
+? 1 un | 3 cahiers coûtent 600 F. Combien coûtent 5 cahiers, en F ?
+N 1000 ou 1 000
+= Un cahier : 200 F ; \(200\times5\).
+
+? 1 deux | Combien font 10 % de 500 F, en F ?
+N 50
+= \(500\div10\).
+
+? 1 deux | 50 %, c’est la même chose que :
++ la moitié
+- le quart | C’est 25 %.
+- le double | C’est 200 %.
+- un dixième | C’est 10 %.
+= 50 sur 100.
+
+? 1 trois | Sur un plan à l’échelle 1/100, 1 cm représente combien de cm en vrai ?
+N 100
+= C’est-à-dire 1 m.
+
+? 2 deux | Une robe de 8 000 F a une remise de 25 %. Combien paie-t-on, en F ?
+N 6000 ou 6 000
+= Remise : 2 000 F ; \(8\,000-2\,000\).
+
+? 2 deux | On place 100 000 F à 5 % par an. Quel est l’intérêt au bout d’un an, en F ?
+N 5000 ou 5 000
+= \(100\,000\times5\div100\).
+
+? 2 deux | Dans une classe de 40 élèves, 60 % sont des filles. Combien y a-t-il de filles ?
+N 24
+= \(40\times60\div100\).
+
+? 2 trois | Sur une carte au 1/50 000, 4 cm représentent combien de km ?
+N 2
+= \(4\times50\,000=200\,000\) cm = 2 km.
+
+? 2 un | 4 ouvriers creusent un puits en 6 jours. Combien de jours faut-il à 8 ouvriers, au même rythme ?
+N 3
+= Deux fois plus d’ouvriers, deux fois moins de temps.
+
+? 3 deux | Après une remise de 10 %, on paie 9 000 F. Quel était le prix, en F ?
+N 10000 ou 10 000
+= 9 000 F, c’est 90 % du prix ; 10 % font 1 000 F.
+
+? 3 deux | On place 60 000 F à 5 % par an, pendant 4 mois. Quel est l’intérêt, en F ?
+N 1000 ou 1 000
+= Pour un an : 3 000 F ; 4 mois, c’est un tiers de l’année.
+
+@chapitre problemes | Résoudre un problème | fiches/cfee-mathematiques/problemes.html | fiches/cfee-mathematiques/problemes.html#entrainement | 
+@notion un | La méthode | 1. La méthode
+@notion deux | Le commerce | 2. Formules de commerce
+@notion trois | Un problème complet | 3. Un problème complet
+
+? 1 un | Que fait-on en premier devant un problème ?
++ On lit bien tout l’énoncé
+- On additionne tous les nombres | Il faut d’abord comprendre.
+- On écrit la réponse au hasard | Il faut d’abord comprendre.
+- On regarde chez son voisin | On travaille seul.
+= Puis on souligne la question et les nombres utiles.
+
+? 1 deux | Un marchand achète une chèvre 40 000 F et la vend 50 000 F. Quel est son bénéfice, en F ?
+N 10000 ou 10 000
+= Bénéfice = prix de vente − prix d’achat.
+
+? 1 deux | Il achète un vélo 30 000 F et le revend 25 000 F. Il fait :
++ une perte de 5 000 F
+- un bénéfice de 5 000 F | Il vend moins cher qu’il n’a acheté.
+- une perte de 55 000 F | On soustrait.
+- rien | Il y a un écart de 5 000 F.
+= Il a perdu \(30\,000-25\,000\).
+
+? 1 trois | Awa a 2 000 F. Elle achète 3 cahiers à 300 F. Combien lui reste-t-il, en F ?
+N 1100 ou 1 100
+= \(3\times300=900\) ; \(2\,000-900\).
+
+? 1 deux | Prix d’achat 15 000 F, frais de transport 2 000 F. Quel est le prix de revient, en F ?
+N 17000 ou 17 000
+= Prix de revient = prix d’achat + frais.
+
+? 2 deux | Prix de revient 17 000 F, prix de vente 20 000 F. Quel est le bénéfice, en F ?
+N 3000 ou 3 000
+= \(20\,000-17\,000\).
+
+? 2 trois | 12 caisses de 24 bouteilles. 8 bouteilles sont cassées. Combien en reste-t-il ?
+N 280
+= \(12\times24=288\) ; \(288-8\).
+
+? 2 trois | 35 élèves paient chacun 500 F pour une sortie. Le car coûte 15 000 F. Combien reste-t-il, en F ?
+N 2500 ou 2 500
+= \(35\times500=17\,500\) ; \(17\,500-15\,000\).
+
+? 2 un | Vous trouvez qu’un élève mesure 145 m. Que faut-il faire ?
++ Vérifier : ce résultat est impossible
+- Garder la réponse | Personne ne mesure 145 m.
+- Changer l’énoncé | On ne change pas l’énoncé.
+- Ajouter 10 | Il faut refaire le calcul ou l’unité.
+= C’est sans doute 145 cm, soit 1,45 m.
+
+? 2 deux | Un sac de 50 kg de riz coûte 20 000 F. Quel est le prix du kilo, en F ?
+N 400
+= \(20\,000\div50\).
+
+? 3 deux | On achète 100 œufs à 80 F l’un. 5 se cassent. On vend les autres 100 F l’un. Quel est le bénéfice, en F ?
+N 1500 ou 1 500
+= Achat : 8 000 F ; vente : \(95\times100=9\,500\) F.
+
+? 3 trois | On partage 9 000 F entre Moussa et Fatou. Fatou reçoit 1 000 F de plus. Combien reçoit Moussa, en F ?
+N 4000 ou 4 000
+= \(9\,000-1\,000=8\,000\) ; la moitié fait 4 000 F, et Fatou a 5 000 F.
