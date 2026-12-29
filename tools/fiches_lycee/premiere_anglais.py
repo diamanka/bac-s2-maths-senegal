@@ -1453,6 +1453,50 @@ def _events_dossier(page):
     return page
 
 
+def _noun_phrases_dossier(page):
+    page["sections"].append(("Build a noun phrase: from the head noun to the determiner", '''<div class="practice-extension">
+<p><b class="hl">Objectifs :</b> identifier le nom principal d’un groupe nominal, choisir l’article ou le quantifieur selon le sens, réaliser l’accord et produire une description de matériel scolaire précise. On peut mémoriser les expressions avec leurs exemples plutôt que traduire chaque mot du français.</p>
+<figure style="margin:12px 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 318" role="img" aria-label="Choosing a determiner: singular countable noun a book; general plural books; general uncountable information; specific referent the book or the information" style="width:100%;height:auto;max-width:560px;display:block;margin:auto">
+<rect x="1" y="1" width="318" height="316" rx="14" fill="#f3f8fc" stroke="#86a8bd"/>
+<g font-family="Arial,sans-serif" fill="#163655"><text x="15" y="27" font-size="18" font-weight="700">Choose a determiner</text><text x="15" y="45" font-size="11.5">First identify the noun and intended meaning.</text>
+<rect x="15" y="58" width="290" height="53" rx="8" fill="#dbeafe" stroke="#2563eb"/><text x="26" y="78" font-size="15" font-weight="700">Singular, countable</text><text x="26" y="98" font-size="13">a book · an exercise · each pupil</text>
+<rect x="15" y="120" width="290" height="53" rx="8" fill="#dcfce7" stroke="#15803d"/><text x="26" y="140" font-size="15" font-weight="700">Plural, general</text><text x="26" y="160" font-size="13">Books help us learn. · some books</text>
+<rect x="15" y="182" width="290" height="53" rx="8" fill="#fef3c7" stroke="#a16207"/><text x="26" y="202" font-size="15" font-weight="700">Uncountable, general</text><text x="26" y="222" font-size="13">Information is useful. · some advice</text>
+<rect x="15" y="244" width="290" height="56" rx="8" fill="#e0e7ff" stroke="#6366f1"/><text x="26" y="264" font-size="15" font-weight="700">Specific referent</text><text x="26" y="284" font-size="13">the book · the books · the information</text></g></svg><figcaption>Schéma original : première décision selon la nature du nom, puis selon le contexte. Ce ne sont pas quatre catégories exclusives : un nom dénombrable ou indénombrable peut aussi désigner une réalité précise.</figcaption></figure>
+<p lang="en"><b class="hl">The noun phrase:</b> <i>those three useful English books on the shelf</i>. <b>Books</b> is the head noun; <i>those</i> is a demonstrative determiner; <i>three</i> gives the number; <i>useful English</i> modifies the head; <i>on the shelf</i> specifies its location. The head determines the agreement: <i>Those three books <b>are</b> on the shelf.</i> Compare <i>The box of books <b>is</b> on the shelf.</i> The head is now singular <i>box</i>, not plural <i>books</i>.</p>
+<div class="tbl"><table><thead><tr><th>Quantity</th><th>Countable plural</th><th>Uncountable</th></tr></thead><tbody>
+<tr><th scope="row">A large amount</th><td>many pencils</td><td>much equipment</td></tr>
+<tr><th scope="row">A small but positive amount</th><td>a few pencils</td><td>a little time</td></tr>
+<tr><th scope="row">Almost none / not enough</th><td>few pencils</td><td>little time</td></tr>
+<tr><th scope="row">Question / negative</th><td>any pencils</td><td>any information</td></tr>
+<tr><th scope="row">Both types</th><td>some pencils, a lot of books</td><td>some water, a lot of advice</td></tr></tbody></table></div>
+<p><b class="hl">Points de vigilance :</b> on compte <i>two pieces of information</i> ou <i>two pieces of advice</i>, non <i>two informations</i> ; <i>furniture</i> et <i>equipment</i> sont normalement indénombrables. Certains noms changent de sens : <i>paper</i> (matière) / <i>a paper</i> (article ou document), <i>chicken</i> (viande) / <i>a chicken</i> (animal). On emploie souvent <i>some</i> dans une offre ou une demande polie : <i>Would you like some water?</i></p>
+<p lang="en"><b class="hl">Worked example:</b> The school received <i>a few dictionaries</i> (some, enough to begin), but it has <i>little space</i> (almost none). The dictionaries are now known, so <i>the dictionaries</i> can identify them. The indefinite article depends on the first <b>sound</b>: <i>a useful dictionary</i>, <i>an honest answer</i>. General statements often use no article: <i>Libraries support learning.</i></p></div>'''))
+    page["sections"].append(("Describe accurately: pronouns, relative clauses and degree", '''<div class="practice-extension">
+<div class="tbl"><table><thead><tr><th>Function</th><th>Example</th><th>Meaning</th></tr></thead><tbody>
+<tr><th scope="row">Subject / object</th><td>She asked him.</td><td>Who acts? Who receives the action?</td></tr>
+<tr><th scope="row">Possessive determiner</th><td>my notebook, their notebooks</td><td>It precedes a noun.</td></tr>
+<tr><th scope="row">Possessive pronoun</th><td>mine, yours, theirs</td><td>It replaces the whole noun phrase: The notebook is mine.</td></tr>
+<tr><th scope="row">Reflexive / emphasis</th><td>She introduced herself. She made it herself.</td><td>The subject is also the object; or the subject does it personally.</td></tr>
+<tr><th scope="row">Singular and plural possessors</th><td>the pupil’s desk; the pupils’ desks; the children’s books</td><td>Singular: ’s; regular plural ending in s: apostrophe after s; irregular plural: ’s.</td></tr></tbody></table></div>
+<p lang="en"><b class="hl">Identifying relatives</b> give information needed to identify the referent: <i>The pupils who registered yesterday can borrow books.</i> Only that group can borrow. An object pronoun can be omitted: <i>The book (that) I borrowed is new.</i> A subject relative pronoun cannot: <i>The pupil who borrowed the book is here.</i></p>
+<p lang="en"><b class="hl">Non-defining relatives</b> add extra information between commas: <i>Awa, who registered yesterday, can borrow books.</i> We do not use <i>that</i> or omit the relative pronoun here. <i>Whose</i> expresses possession: <i>The pupil whose notebook was lost reported it.</i></p>
+<div class="practice-card" lang="en"><b class="hl">Worked example: degree and comparison.</b><p>The old room is small. The new room is <i>larger than</i> the old room. It is also <i>more comfortable</i> and <i>much quieter</i>. A third room is <i>the most spacious</i> of the three. Use <i>as … as</i> for equality. Irregular forms: <i>good — better — best</i>; <i>bad — worse — worst</i>. Compare <i>very quiet</i> (strong degree) with <i>too noisy to study</i> (excess that prevents an action). Adjective: <i>a careful pupil</i>; adverb: <i>the pupil works carefully</i>. Frequency: <i>Awa often studies here</i>, but <i>Awa is often here</i>.</p></div>
+<p><b class="hl">Méthode de relecture :</b> souligner le nom principal et son verbe ; vérifier singulier/pluriel, puis article et quantifieur ; rechercher un antécédent clair pour chaque pronom ; vérifier ponctuation des relatives et forme des comparatifs. Éviter <i>more better</i>, <i>the most easiest</i>, <i>she sings good</i> et <i>it's cover</i> : écrire <i>better</i>, <i>the easiest</i>, <i>she sings well</i>, <i>its cover</i> (possessif) ; <i>it's</i> = <i>it is</i> ou <i>it has</i>.</p></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Determiners and agreement (6 marks).</b> (a) Complete with <i>a</i>, <i>an</i> or <i>the</i>: We found … useful map near … old cupboard. … map shows our region (3). (b) Correct the sentence: The box of new books are on the table (1). (c) Choose <i>few</i> or <i>a few</i>: We have … pencils, so we can begin; but … rulers, so most pupils cannot measure the lines (2).</span>',
+       '<p lang="en"><b>(a)</b> <strong>a</strong> useful map, <strong>an</strong> old cupboard, <strong>The</strong> map. The map is now known. <b>(b)</b> The box of new books <strong>is</strong> on the table: the head noun is box. <b>(c)</b> <strong>a few</strong> pencils (positive quantity); <strong>few</strong> rulers (insufficient number).</p>'),
+      ('<span lang="en"><b>Part II — Relative clauses and reference (6 marks).</b> (a) Combine as an identifying relative: The pupil lost a ruler. The ruler belongs to the school (2). (b) Add non-defining information: Aminata is our librarian. She speaks three languages (2). (c) Rewrite without repeating the noun: These are my notebooks; those are your notebooks. Then complete with an adverb: The assistant explains the instructions (clear) (2).</span>',
+       '<p lang="en"><b>(a)</b> The ruler <strong>that/which the pupil lost</strong> belongs to the school; the object relative may be omitted. <b>(b)</b> Aminata, <strong>who speaks three languages</strong>, is our librarian. The commas mark extra information. <b>(c)</b> These are my notebooks; those are <strong>yours</strong>. The assistant explains the instructions <strong>clearly</strong>.</p>'),
+      ('<span lang="en"><b>Part III — Written expression (8 marks).</b> Write 90–120 words describing a fictional school reading room and proposing two improvements. Use at least one uncountable noun with a quantifier, a specific <i>the</i>, an identifying relative, one non-defining relative with commas, a comparative and an adverb of frequency or manner. Underline or identify four of these forms.</span>',
+       '<p lang="en"><b>One possible answer:</b> Our school has a reading room that opens every afternoon. There are <strong>a few</strong> dictionaries on <strong>the</strong> central shelf, but we need <strong>more equipment</strong> for group projects. The pupils who work quietly can use the small tables. Awa, <strong>who organises</strong> the reading club, often helps younger pupils choose books. The new shelf is <strong>larger than</strong> the old one, so it can hold more dictionaries. I suggest adding a cupboard for shared materials and putting clear labels on the shelves. We could also write simple instructions for borrowing books. The room would become more welcoming and easier to use.</p><p><b>Barème indicatif :</b> contenu et deux améliorations (2), articles/quantifieurs et accord (2), relatives et ponctuation (2), comparatif/adverbe et cohérence (2). Les formes surlignées sont des exemples, pas les seules réponses possibles.</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Référence facultative : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=4">Programme national CNA, mars 2017, Première p. 20 (Nouns, Adjectives, Adverbs, séries L et S)</a>. Schéma, situations et exercices originaux, autonomes.'
+    return page
+
+
 _make_enriched = make
 def make(d):
     page = _make_enriched(d)
@@ -1474,6 +1518,8 @@ def make(d):
         _leisure_dossier(page)
     elif d["id"] == "events-changes":
         _events_dossier(page)
+    elif d["id"] == "noun-phrases":
+        _noun_phrases_dossier(page)
     return page
 
 
