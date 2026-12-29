@@ -3628,3 +3628,5 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-29 — Claude — Simulation : sciences physiques du BFEM
 - `tools/simulation/bfem-physique.txt` : 11 chapitres, 132 questions. SVT du BFEM en cours par Claude.
+
+- **29 déc. 2026, Claude** : Simulation, ajout des **SVT du BFEM** (`tools/simulation/bfem-svt.txt`, 15 chapitres, 180 questions). Avec les maths et les sciences physiques, les trois matières scientifiques du BFEM sont faites. Relecture bienvenue : corriger le fichier `.txt`, puis lancer `python3 tools/generer-simulation.py`.
