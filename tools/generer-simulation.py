@@ -87,6 +87,11 @@ def lire(f):
         if len(c['q']) < 12: raise SystemExit(c['titre'] + ' : moins de 12 questions')
         vides = set(c['notions']) - {x['k'] for x in c['q']}
         if vides: raise SystemExit(f"{c['titre']} : notions sans question {vides}")
+    vus = set()   # même énoncé (« Quelle phrase est correcte ? ») : l’identifiant tient aussi compte de la bonne réponse
+    for c in d['chapitres']:
+        for x in c['q']:
+            if x['id'] in vus: x['id'] = hashlib.md5((c['id'] + x['t'] + json.dumps(x['c'][:1], ensure_ascii=False)).encode()).hexdigest()[:8]
+            vus.add(x['id'])
     ids = [x['id'] for c in d['chapitres'] for x in c['q']]
     assert len(ids) == len(set(ids)), 'question en double'
     return d

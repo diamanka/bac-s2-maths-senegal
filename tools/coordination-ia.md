@@ -3646,3 +3646,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-29 — Claude — Simulation : éducation civique du BFEM
 - `tools/simulation/bfem-education-civique.txt` : 10 chapitres, 120 questions. Suite en cours par Claude : anglais, puis français du BFEM.
+
+### 2026-12-29 — Claude — Simulation : anglais du BFEM
+- `tools/simulation/bfem-anglais.txt` : 13 chapitres, 156 questions. Le générateur accepte maintenant deux questions au même énoncé dans un chapitre (« Quelle phrase est correcte ? ») si la bonne réponse diffère. Suite prévue par Claude : français du BFEM.
