@@ -3602,3 +3602,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2026-12-29 — Dot — Français L 2017, corrigé du sujet R (remplacement)
 - Deux pages officielles archivées relues, code 17 G 01 A R, 1er groupe, séries L1a/L1b/L’1/L2, SHA256 exact. Distinct du sujet A02 ; date d’administration précise toujours non confirmée, pas de reclassement comme session normale. Aucun barème officiel exact retrouvé. Proposition pédagogique non officielle des trois sujets : résumé de 122 mots (124 en séparant les élisions), discussion rédigée, commentaire composé rédigé de Césaire et plan suivi, dissertation rédigée sur Cortázar. Pas de reproduction du texte de Césaire, pas de barème inventé.
 - Rattachement du corrigé au PDF exact par le registre CDX, essai sur L’1/L2 avec contrôle du sujet normal inchangé. Original conservé ; index central 644 (498 rédigés non vérifiés), une entrée recherche/sitemap, cache v1088. Aucun nouveau sujet et couverture inchangée. Vérifier la mise en ligne .com et les parcours mobiles avant annonce.
+
+### 2026-12-29 — Muse — Page « Réviser pendant les congés »
+- Périmètre : nouvelle page `revisions-conges/` reliée depuis l'accueil, sélection par série terminale (S1, S2, L'1, L2) de fiches et exercices déjà en ligne uniquement, aucun nouveau contenu pédagogique. Remplace la PR #669 en conflit après mouvement de main.
+- Statut : en cours, vérification en ligne de chaque lien et rendu téléphone avant annonce.
