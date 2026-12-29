@@ -1,0 +1,191 @@
+# Quiz de la page simulation/ – Seconde S, SVT. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id seconde-s-svt
+@classe Seconde
+@series S
+@matiere SVT
+@reprendre seconde-l-svt : structure-ecosysteme fonctionnement-evolution-ecosysteme ecosystemes-senegal sols eau energie espace-rural espace-urbain
+
+@chapitre espece-variation | L’espèce et la variation | fiches/seconde-s-svt/espece-variation.html | fiches/seconde-s-svt/espece-variation.html#entrainement | 
+@notion n1 | La notion d’espèce | 1. La notion d'espèce
+@notion n2 | Deux types de variations | 2. Deux types de variations
+@notion n3 | Représenter | 3. Représenter une distribution
+@notion n4 | Calculer | 4. Calculer les paramètres
+@notion n5 | La sélection | 5. Applications : la sélection
+
+? 1 n1 | Deux individus sont de la même espèce s’ils :
++ peuvent se reproduire entre eux et avoir des petits fertiles
+- ont la même couleur | La couleur peut varier.
+- vivent au même endroit | Des espèces différentes vivent ensemble.
+- ont le même âge | L’âge ne compte pas.
+= Un chihuahua et un berger allemand sont de la même espèce.
+
+? 1 n1 | Le nom scientifique de l’homme est :
++ Homo sapiens
+- Arachis hypogaea | C’est l’arachide.
+- Adansonia digitata | C’est le baobab.
+- Canis | C’est le genre du chien.
+= Deux mots latins : genre et espèce.
+
+? 1 n2 | Une variation due au milieu et non héréditaire est :
++ une somation
+- une mutation | Elle touche les gènes.
+- une espèce | Ce n’est pas le sens.
+- une maladie | Ce n’est pas le sens.
+= Comme la peau bronzée.
+
+? 1 n2 | Une mutation est un changement :
++ du matériel génétique
+- de vêtement | Ce n’est pas le sens.
+- d’humeur | Ce n’est pas le sens.
+- de lieu | Ce n’est pas le sens.
+= Elle peut être héréditaire.
+
+? 1 n3 | La taille est un caractère :
++ quantitatif
+- qualitatif | Elle se mesure.
+- invisible | Elle se voit.
+- toujours identique | Elle varie.
+= On l’exprime avec un nombre.
+
+? 2 n1 | Le mulet est presque toujours stérile. Que montre-t-il ?
++ L’âne et le cheval sont deux espèces
+- L’âne et le cheval sont de la même espèce | Leur petit n’est pas fertile.
+- Le mulet est malade | C’est normal pour lui.
+- L’âne est une plante | C’est un animal.
+= La descendance doit être fertile.
+
+? 2 n2 | Un homme se muscle au sport. Ses enfants :
++ ne naissent pas plus musclés pour autant
+- naissent très musclés | Ce caractère acquis ne se transmet pas.
+- naissent sans muscles | Ce n’est pas la conséquence.
+- changent d’espèce | Ce n’est pas possible.
+= C’est une somation.
+
+? 2 n3 | Une courbe de tailles à deux sommets fait penser à :
++ un mélange de deux variétés
+- une population homogène | Elle aurait un seul sommet.
+- une erreur à coup sûr | C’est fréquent.
+- une seule plante | Il y a beaucoup de mesures.
+= Chaque variété a sa taille la plus fréquente.
+
+? 2 n4 | Deux lots de gousses ont la même moyenne. Le lot A a un écart type de 2, le lot B de 7. Le plus homogène est :
++ le lot A
+- le lot B | Son écart type est plus grand.
+- aucun | On peut les comparer.
+- les deux pareils | Les écarts types sont différents.
+= Petit écart type : valeurs regroupées.
+
+? 2 n2 | L’albinisme est dû :
++ à une mutation : peu ou pas de mélanine
+- à une malédiction | C’est une croyance fausse.
+- à une contagion | On ne l’attrape pas.
+- au soleil | Il est présent dès la naissance.
+= Ces personnes ont droit au même respect et doivent se protéger du soleil.
+
+? 3 n5 | Dans une lignée pure, on trie les plus grandes graines pour les semer. Résultat ?
++ Les récoltes ne deviennent pas plus grandes
+- Elles doublent chaque année | Toutes ont les mêmes gènes.
+- Elles deviennent une autre espèce | Ce n’est pas possible ainsi.
+- Elles disparaissent | Elles poussent normalement.
+= Les différences y sont des somations.
+
+? 3 n1 | Existe-t-il des races humaines au sens de la biologie ?
++ Non, une seule espèce, avec de très faibles différences génétiques
+- Oui, trois | La science ne retient pas cette idée.
+- Oui, une par pays | Un pays n’est pas un groupe biologique.
+- Non, car les hommes sont tous identiques | Chacun est différent des autres.
+= Tous les hommes sont Homo sapiens.
+
+@chapitre evolution | L’évolution | fiches/seconde-s-svt/evolution.html | fiches/seconde-s-svt/evolution.html#entrainement | 
+@notion n1 | Le cœur des Vertébrés | 1. Comparer le cœur des Vertébrés
+@notion n2 | L’encéphale | 2. Comparer l'encéphale des Vertébrés
+@notion n3 | D’autres indices | 3. D'autres preuves de l'évolution
+@notion n4 | Les théories | 4. Les théories de l'évolution
+@notion n5 | L’évolution aujourd’hui | 5. L'évolution se voit aujourd'hui
+
+? 1 n1 | Combien de cavités a le cœur des Mammifères ?
+N 4
+= Deux oreillettes et deux ventricules.
+
+? 1 n1 | Combien de cavités a le cœur des Poissons ?
+N 2
+= Une oreillette et un ventricule.
+
+? 1 n3 | Un fossile est :
++ un reste ou une trace d’un être vivant ancien
+- une pierre précieuse | Ce n’est pas le sens.
+- un outil | Il est fabriqué par l’homme.
+- un animal actuel | Il est ancien.
+= Conservé dans une roche.
+
+? 1 n4 | Qui a proposé la sélection naturelle ?
++ Darwin
+- Lamarck | Il parlait d’usage et de besoin.
+- Newton | Il étudiait la physique.
+- Pasteur | Il étudiait les microbes.
+= En 1859.
+
+? 1 n2 | Chez quels Vertébrés les hémisphères cérébraux sont-ils les plus développés ?
++ Les Mammifères
+- Les Poissons | Ils sont petits.
+- Les Amphibiens | Ils sont petits et lisses.
+- Les Reptiles | Ils sont modestes.
+= Surtout chez l’homme.
+
+? 2 n4 | Selon Lamarck, le cou de la girafe s’allonge parce que :
++ elle l’étire et transmet ce changement
+- les plus longs cous survivent mieux | C’est l’explication de Darwin.
+- une mutation brusque apparaît | C’est De Vries.
+- elle mange de l’herbe | Elle broute les arbres.
+= Cette transmission n’est pas retenue aujourd’hui.
+
+? 2 n3 | L’aile de la chauve-souris et le bras de l’homme ont le même plan. Ce sont des organes :
++ homologues
+- analogues | Ils auraient la même fonction, mais une origine différente.
+- fossiles | Ils sont actuels.
+- inutiles | Ils servent.
+= Signe d’un ancêtre commun.
+
+? 2 n1 | Quel avantage donne un cœur à quatre cavités ?
++ Le sang riche et le sang pauvre en oxygène ne se mélangent pas
+- Le cœur est plus léger | Ce n’est pas l’avantage.
+- On n’a plus besoin de respirer | On respire toujours.
+- Le sang devient bleu | Ce n’est pas le cas.
+= Les organes sont mieux nourris en oxygène.
+
+? 2 n5 | Des moustiques résistent à un insecticide. Pourquoi ?
++ Quelques résistants ont survécu et se sont reproduits
+- Ils ont appris à se défendre | C’est une affaire de gènes.
+- Le produit les a nourris | Il a tué les autres.
+- Ils ont changé de pays | Ce n’est pas la raison.
+= Le produit a sélectionné les résistants.
+
+? 2 n5 | Pourquoi suivre un traitement antibiotique jusqu’au bout, comme prescrit ?
++ Pour ne pas laisser survivre des bactéries résistantes
+- Pour finir la boîte | Ce n’est pas la vraie raison.
+- Pour grossir | Ce n’est pas le but.
+- Parce que le goût est bon | Ce n’est pas la raison.
+= On ne le prend que sur ordonnance.
+
+? 3 n4 | Que dit la biologie sur l’homme et les grands singes actuels ?
++ Ils ont un ancêtre commun
+- L’homme descend du chimpanzé actuel | Ce sont deux branches différentes.
+- Ils n’ont aucune parenté | Leur ADN et leur squelette se ressemblent beaucoup.
+- Le singe descend de l’homme | Ce sont deux branches différentes.
+= Comme des cousins, pas comme un grand-père et son petit-fils.
+
+? 3 n4 | Qui évolue ?
++ La population, au fil des générations
+- Un individu, pendant sa vie | Il change, mais il n’évolue pas en ce sens.
+- Seulement les plantes | Toutes les espèces sont concernées.
+- Personne | On l’observe chez les insectes et les bactéries.
+= Certains caractères deviennent plus fréquents.

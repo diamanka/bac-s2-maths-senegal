@@ -1,0 +1,709 @@
+# Quiz de la page simulation/ – Seconde L, SVT (reprise en S). Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id seconde-l-svt
+@classe Seconde
+@series L
+@matiere SVT
+
+@chapitre structure-ecosysteme | L’écosystème et sa structure | fiches/seconde-l-svt/structure-ecosysteme.html | fiches/seconde-l-svt/structure-ecosysteme.html#entrainement | 
+@notion n1 | Biotope et biocénose | 1. Biotope et biocénose
+@notion n2 | Les strates | 2. L'organisation verticale des végétaux
+@notion n3 | L’aire minimale | 3. L'organisation horizontale : l'aire minimale
+@notion n4 | Le peuplement animal | 4. Le peuplement animal
+@notion n5 | Mesurer un peuplement | Repères à connaître
+
+? 1 n1 | Un écosystème est formé :
++ d’un milieu et des êtres vivants qui l’occupent
+- des animaux seulement | Il y a aussi les plantes et le milieu.
+- du sol seulement | Il y a aussi les êtres vivants.
+- d’une seule plante | Elle n’est qu’un élément.
+= Écosystème = biotope + biocénose.
+
+? 1 n1 | Le biotope est :
++ le milieu physique : sol, eau, lumière
+- l’ensemble des êtres vivants | C’est la biocénose.
+- un animal | Il fait partie de la biocénose.
+- une maladie | Ce n’est pas le sens.
+= Le lieu de vie.
+
+? 1 n1 | L’ensemble des êtres vivants d’un milieu est :
++ la biocénose
+- le biotope | C’est le milieu physique.
+- le climat | Il fait partie du biotope.
+- le quadrat | C’est un carré de relevé.
+= Plantes, animaux, microbes.
+
+? 1 n2 | L’étage le plus haut de la forêt est formé :
++ des grands arbres
+- des herbes | Elles sont près du sol.
+- des mousses | Elles sont au sol.
+- des arbustes | Ils sont au milieu.
+= C’est la strate arborée.
+
+? 1 n4 | Où vivent surtout les termites et les vers de terre ?
++ Dans le sol
+- Dans la cime des arbres | Ce sont les singes et les rapaces.
+- Dans l’air | Ils vivent sous terre.
+- Dans la mer | Ils vivent sur la terre ferme.
+= Ils aèrent la terre.
+
+? 2 n5 | On compte 240 pieds d’herbe dans 20 m². Quelle est la densité, en pieds par m² ?
+N 12
+= \(240\div20\).
+
+? 2 n5 | Une herbe est présente dans 16 relevés sur 20. Quelle est sa fréquence, en % ?
+N 80
+= Une espèce constante.
+
+? 2 n2 | Pourquoi les plantes forment-elles des étages ?
++ Elles se partagent la lumière
+- Elles ont peur du sol | Une plante n’a pas peur.
+- Elles fuient l’eau | Elles en ont besoin.
+- C’est l’homme qui les range | Cela se fait naturellement.
+= Celles du bas supportent l’ombre.
+
+? 2 n1 | Des tilapias vivant dans un même lac forment :
++ une population
+- une biosphère | C’est l’ensemble de la planète vivante.
+- un biotope | C’est le milieu physique.
+- une strate | C’est un étage.
+= Même espèce, même endroit.
+
+? 2 n3 | L’aire minimale est :
++ la plus petite surface qui contient presque toutes les espèces
+- la plus petite plante | C’est une surface.
+- le plus petit pays | Ce n’est pas le sens.
+- la surface d’un seul arbre | Elle dépend du groupement étudié.
+= Au-delà, on ne trouve presque plus d’espèces nouvelles.
+
+? 3 n4 | On marque 50 poissons et on les relâche. Plus tard, on en pêche 40, dont 10 marqués. Combien y a-t-il de poissons, environ ?
+N 200
+= \(\frac{50\times40}{10}\).
+
+? 3 n3 | Surface doublée : 12, 16, 18, 19, 19 espèces. Que montre la fin de la série ?
++ On a trouvé presque toutes les espèces
+- Il faut encore doubler dix fois | Le nombre n’augmente plus.
+- Les espèces disparaissent | Leur nombre reste à 19.
+- Le comptage est faux | Ce palier est normal.
+= La courbe s’aplatit.
+
+@chapitre fonctionnement-evolution-ecosysteme | Fonctionnement de l’écosystème | fiches/seconde-l-svt/fonctionnement-evolution-ecosysteme.html | fiches/seconde-l-svt/fonctionnement-evolution-ecosysteme.html#entrainement | 
+@notion n1 | Climat et vie | 1. L'influence des facteurs climatiques
+@notion n2 | Relations entre êtres vivants | 3. L'influence des facteurs biotiques
+@notion n3 | Production et chaînes | 4. Production et pyramides
+@notion n4 | Le cycle du carbone | 5. Le cycle de la matière : l'exemple du carbone
+@notion n5 | L’évolution des écosystèmes | 6. L'évolution des écosystèmes
+
+? 1 n3 | Une chaîne alimentaire commence toujours par :
++ un végétal vert
+- un lion | C’est un consommateur.
+- un champignon | C’est un décomposeur.
+- un homme | C’est un consommateur.
+= Il fabrique sa matière avec la lumière.
+
+? 1 n3 | Dans « herbe → criquet → oiseau », la flèche veut dire :
++ est mangé par
+- mange | L’herbe ne mange pas le criquet.
+- devient l’ami de | Ce n’est pas le sens.
+- est plus petit que | Ce n’est pas le sens.
+= Elle suit le trajet de la matière.
+
+? 1 n2 | Le chat sauvage et le rongeur : quelle relation ?
++ La prédation
+- La symbiose | Les deux y gagneraient.
+- Le commensalisme | L’un serait nourri sans nuire à l’autre.
+- L’amitié | Ce n’est pas une relation écologique.
+= L’un mange l’autre.
+
+? 1 n4 | Quel phénomène retire du dioxyde de carbone de l’air ?
++ La photosynthèse
+- La respiration | Elle en rejette.
+- La combustion | Elle en rejette.
+- Les feux de brousse | Ils en rejettent.
+= Les plantes vertes le font le jour.
+
+? 1 n1 | Comment le baobab résiste-t-il à la sécheresse ?
++ Il garde de l’eau dans son tronc
+- Il n’a pas de racines | Il en a.
+- Il se déplace | Un arbre ne se déplace pas.
+- Il boit la nuit dans l’air seulement | Il puise l’eau du sol.
+= Et il perd ses feuilles en saison sèche.
+
+? 2 n2 | Le striga pousse sur les racines du mil et l’affaiblit. C’est :
++ du parasitisme
+- de la symbiose | Le mil n’y gagne rien.
+- de la photosynthèse | C’est une fabrication de matière.
+- du mutualisme | Le mil est perdant.
+= L’un vit aux dépens de l’autre.
+
+? 2 n2 | L’arachide et les bactéries de ses racines s’aident. C’est :
++ une symbiose
+- une prédation | Aucun ne mange l’autre.
+- une compétition | Elles coopèrent.
+- un parasitisme | Les deux y gagnent.
+= Les bactéries fixent l’azote, la plante les nourrit.
+
+? 2 n3 | Une prairie produit 20 t et en consomme 12 par sa respiration. Combien de tonnes reste-t-il ?
+N 8
+= Productivité nette = brute − respiration.
+
+? 2 n5 | Un champ abandonné devient peu à peu une brousse. C’est une évolution :
++ progressive
+- régressive | Le milieu s’enrichit.
+- impossible | On l’observe dans les jachères.
+- instantanée | Il faut des années.
+= La biomasse et la diversité augmentent.
+
+? 2 n4 | Que se passerait-il sans décomposeurs ?
++ Les débris s’accumuleraient et le sol s’appauvrirait
+- Les plantes pousseraient mieux | Elles manqueraient de sels minéraux.
+- Rien | Leur rôle est essentiel.
+- L’eau disparaîtrait | Ce n’est pas la conséquence.
+= Bactéries et champignons rendent les sels minéraux au sol.
+
+? 3 n3 | Pourquoi y a-t-il moins de lions que de gazelles ?
++ À chaque étage, une grande partie de la matière est perdue
+- Les lions ne se reproduisent jamais | Ils se reproduisent.
+- Les gazelles mangent les lions | C’est l’inverse.
+- Les lions vivent dans l’eau | Ce n’est pas le cas.
+= Il reste environ un dixième d’un niveau au suivant.
+
+? 3 n1 | La plante respire-t-elle le jour ?
++ Oui, elle respire jour et nuit
+- Non, seulement la nuit | La photosynthèse cache sa respiration le jour.
+- Non, une plante ne respire pas | Toutes ses cellules respirent.
+- Oui, mais seulement le matin | Elle ne s’arrête jamais.
+= Le jour, elle fait aussi la photosynthèse.
+
+@chapitre ecosystemes-senegal | Les écosystèmes du Sénégal | fiches/seconde-l-svt/ecosystemes-senegal.html | fiches/seconde-l-svt/ecosystemes-senegal.html#entrainement | 
+@notion n1 | Le rôle de la pluie | 1. Une répartition commandée par la pluie
+@notion n2 | Milieux terrestres | 2. Les écosystèmes terrestres
+@notion n3 | Milieux aquatiques | 3. Les écosystèmes aquatiques
+@notion n4 | Leur importance | 4. L'importance des écosystèmes
+@notion n5 | Les aires protégées | 5. Les aires protégées
+
+? 1 n1 | Du nord au sud du Sénégal, la pluie :
++ augmente
+- diminue | Le nord est plus sec.
+- ne change pas | L’écart est grand.
+- disparaît | Le sud est le plus arrosé.
+= De moins de 300 mm à plus de 1 000 mm.
+
+? 1 n2 | Quelle végétation trouve-t-on dans le Ferlo ?
++ La steppe
+- La forêt dense | Elle est en Casamance.
+- La mangrove | Elle est sur les estuaires.
+- La toundra | Elle est dans les pays froids.
+= Herbes basses et arbustes épineux.
+
+? 1 n3 | L’arbre de la mangrove est :
++ le palétuvier
+- le baobab | Il pousse en savane.
+- le filao | Il fixe les dunes.
+- l’acacia | Il pousse en zone sèche.
+= Ses racines sortent de l’eau.
+
+? 1 n5 | Quel parc accueille des oiseaux migrateurs près de Saint-Louis ?
++ Le Djoudj
+- Le Niokolo-Koba | Il est au sud-est.
+- Les îles de la Madeleine | Elles sont près de Dakar.
+- Le parc de Hann | C’est un parc de ville, à Dakar.
+= Il est au patrimoine mondial.
+
+? 1 n2 | Le parc du Niokolo-Koba protège surtout :
++ la savane et ses grands mammifères
+- la mer | Il est à l’intérieur du pays.
+- un désert de sable | Il est boisé.
+- des glaciers | Il fait chaud.
+= Au sud-est du Sénégal.
+
+? 2 n3 | Une eau saumâtre est :
++ un mélange d’eau douce et d’eau salée
+- une eau très froide | La température ne compte pas.
+- une eau pure | Elle contient du sel.
+- une eau de pluie | Elle est douce.
+= On la trouve dans les estuaires.
+
+? 2 n1 | Quel vent apporte la pluie par le sud ?
++ La mousson
+- L’harmattan | Il est sec.
+- Le mistral | Il souffle en France.
+- L’alizé continental | Il est sec.
+= Il vient de l’océan.
+
+? 2 n2 | Quelle différence y a-t-il entre steppe et savane ?
++ L’herbe est discontinue dans la steppe, continue dans la savane
+- La savane est dans la mer | Elle est terrestre.
+- La steppe est plus arrosée | Elle est plus sèche.
+- Aucune | L’aspect et la pluie sont différents.
+= La savane a de hautes herbes.
+
+? 2 n4 | La mangrove est utile aux poissons parce qu’elle :
++ abrite leurs petits
+- les empêche de respirer | Ils y vivent bien.
+- les nourrit de sable | Ce n’est pas une nourriture.
+- les chasse | C’est l’inverse.
+= On parle de « nurserie ». Elle protège aussi la côte.
+
+? 2 n5 | Que peut-on faire dans une aire protégée ?
++ Observer, et parfois exploiter de façon durable
+- Tout couper | C’est interdit.
+- Chasser librement | C’est interdit ou très réglementé.
+- Jeter des ordures | C’est interdit.
+= Protéger ne veut pas toujours dire tout interdire.
+
+? 3 n1 | Une station reçoit 1 150 mm de pluie et a des lianes et des palmiers à huile. Où est-elle ?
++ En Casamance
+- À Podor | Il y pleut très peu.
+- À Matam | Il y pleut peu.
+- Dans le Ferlo | C’est une steppe.
+= C’est le domaine subguinéen.
+
+? 3 n4 | On détruit une mangrove. Quelle conséquence est la plus probable ?
++ Moins de poissons et une côte plus fragile
+- Plus de poissons | Leurs petits perdent leur abri.
+- Une forêt dense de caïlcédrats | Le sol est salé.
+- De la neige | Ce n’est pas possible ici.
+= Les villages de pêcheurs en souffrent aussi.
+
+@chapitre sols | Les sols | fiches/seconde-l-svt/sols.html | fiches/seconde-l-svt/sols.html#entrainement | 
+@notion n1 | La naissance d’un sol | 1. Comment naît un sol ?
+@notion n2 | Le profil | 2. Le profil d'un sol
+@notion n3 | Les propriétés | 3. Les propriétés du sol
+@notion n4 | La dégradation | 4. La dégradation des sols
+@notion n5 | Protéger les sols | 5. Protéger et réhabiliter les sols
+
+? 1 n1 | Un sol se forme à partir :
++ d’une roche et de l’action des êtres vivants
+- de l’air seulement | Il faut une roche.
+- du béton | Il est fabriqué par l’homme.
+- du jour au lendemain | Il faut des siècles.
+= La roche s’altère, puis l’humus s’ajoute.
+
+? 1 n3 | L’humus vient :
++ de la décomposition des débris végétaux et animaux
+- de la mer | Elle apporte du sel.
+- des volcans seulement | Ce n’est pas son origine.
+- du plastique | Il ne se décompose presque pas.
+= Il nourrit le sol et retient l’eau.
+
+? 1 n2 | Les couches d’un sol s’appellent :
++ des horizons
+- des strates de forêt | Ce sont des étages de plantes.
+- des racines | Ce sont des organes de plantes.
+- des nappes | Ce sont des réserves d’eau.
+= Leur ensemble est le profil.
+
+? 1 n3 | Dans quel sol l’eau passe-t-elle le plus vite ?
++ Le sable
+- L’argile | Elle retient l’eau.
+- La boue compacte | L’eau y passe mal.
+- Le sol goudronné | L’eau ruisselle dessus.
+= Le sol dior est sableux.
+
+? 1 n5 | Que peut-on ajouter pour enrichir un sol ?
++ Du compost ou du fumier
+- Du sel | Il stérilise le sol.
+- Du sable de mer | Il apporte du sel.
+- Du plastique | Il pollue.
+= Ils apportent de l’humus.
+
+? 2 n3 | On verse 100 mL d’eau sur du sable et on en recueille 75 mL. Combien de mL le sable a-t-il retenus ?
+N 25
+= \(100-75\).
+
+? 2 n5 | Quel arbre fertilise le champ de mil sans lui faire d’ombre en saison des pluies ?
++ Le kadd
+- Le manguier | Il garde ses feuilles.
+- Le cocotier | Ce n’est pas son rôle.
+- Le palétuvier | Il pousse dans la mangrove.
+= Il perd ses feuilles pendant la saison des pluies.
+
+? 2 n4 | Un sol trop salé est appelé, dans le Sine-Saloum :
++ une tanne
+- un dior | C’est un sol sableux.
+- un deck | C’est un sol plus argileux.
+- une dune | C’est un tas de sable.
+= Presque rien n’y pousse.
+
+? 2 n5 | À quoi sert un cordon de pierres dans un champ en pente ?
++ À ralentir l’eau qui ruisselle
+- À décorer | Il protège le sol.
+- À chauffer le sol | Ce n’est pas le but.
+- À attirer la pluie | Ce n’est pas possible.
+= La terre reste sur place.
+
+? 2 n5 | Pourquoi alterner le mil et le niébé ?
++ Le niébé rend de l’azote au sol
+- Pour changer de couleur | Ce n’est pas la raison.
+- Le mil craint le soleil | Il l’aime.
+- Le niébé mange le mil | Une plante n’en mange pas une autre ainsi.
+= C’est une légumineuse, aidée par des bactéries.
+
+? 3 n3 | Trop d’argile dans un sol :
++ gêne l’air et peut asphyxier les racines
+- est toujours idéal | L’eau y reste trop longtemps.
+- rend le sol très léger | Il est lourd.
+- fait partir l’eau très vite | C’est le sable.
+= Une bonne terre mélange sable, argile et humus.
+
+? 3 n5 | L’engrais chimique peut-il remplacer l’humus ?
++ Non, il nourrit la plante mais n’améliore pas la structure du sol
+- Oui, tout à fait | Le sol reste pauvre et compact.
+- Oui, car c’est la même chose | L’humus est organique.
+- Non, car il ne sert à rien | Il apporte des sels minéraux.
+= Les deux ont des rôles différents.
+
+@chapitre eau | L’eau | fiches/seconde-l-svt/eau.html | fiches/seconde-l-svt/eau.html#entrainement | 
+@notion n1 | Où est l’eau | 1. Où se trouve l'eau ?
+@notion n2 | Le cycle de l’eau | 2. Le cycle de l'eau
+@notion n3 | Les pollutions | 3. Les pollutions de l'eau
+@notion n4 | L’eau potable | 4. Rendre l'eau potable
+@notion n5 | Gérer l’eau | 5. Gérer l'eau durablement
+
+? 1 n1 | La plus grande partie de l’eau de la Terre est :
++ salée
+- douce | Elle n’en fait que 3 % environ.
+- gelée | Les glaces sont une petite partie.
+- dans les nuages | C’est une quantité minuscule.
+= Environ 97 %.
+
+? 1 n2 | Sous l’effet du Soleil, l’eau de la mer :
++ s’évapore
+- gèle | Il faut du froid.
+- devient du sable | Ce n’est pas possible.
+- disparaît pour toujours | Elle revient en pluie.
+= C’est le début du cycle.
+
+? 1 n4 | Une eau claire est-elle toujours potable ?
++ Non, les microbes ne se voient pas
+- Oui, toujours | On ne voit pas les microbes.
+- Oui, si elle est froide | La température ne les tue pas forcément.
+- Non, elle est toujours salée | Une eau claire peut être douce.
+= Il faut la traiter ou l’analyser.
+
+? 1 n1 | Quel lac fournit une grande partie de l’eau de Dakar ?
++ Le lac de Guiers
+- Le lac Rose | Il est très salé.
+- Le lac Tchad | Il est dans d’autres pays.
+- Le lac Victoria | Il est en Afrique de l’Est.
+= Au nord du pays.
+
+? 1 n5 | Quel geste économise l’eau ?
++ Réparer un robinet qui goutte
+- Arroser à midi | L’eau s’évapore.
+- Laisser couler en se brossant les dents | On gaspille.
+- Laver la voiture chaque jour | On gaspille.
+= Une goutte par seconde fait plus de 4 litres par jour.
+
+? 2 n2 | Le passage de la vapeur à de fines gouttes est :
++ la condensation
+- l’évaporation | C’est l’inverse.
+- l’infiltration | L’eau entre dans le sol.
+- le ruissellement | L’eau coule en surface.
+= Elle forme les nuages.
+
+? 2 n3 | Trop de nitrates dans un lac fait :
++ pousser beaucoup d’algues
+- disparaître l’eau | Elle reste.
+- geler le lac | Ce n’est pas l’effet.
+- venir du sel | Ce n’est pas l’effet.
+= C’est l’eutrophisation : les poissons manquent d’oxygène.
+
+? 2 n3 | Pourquoi éloigner les latrines d’un puits ?
++ Les microbes peuvent atteindre la nappe
+- Pour l’ombre | Ce n’est pas la raison.
+- Pour gagner de la place | Ce n’est pas la raison.
+- L’eau aurait trop de sucre | Ce n’est pas le danger.
+= Au moins 15 à 30 m, selon le sol.
+
+? 2 n4 | Quel geste tue les microbes de l’eau à la maison ?
++ La faire bouillir à gros bouillons
+- La filtrer sur un tissu seulement | Les microbes passent.
+- La laisser au frais | Ils survivent.
+- Y ajouter du sucre | Cela ne les tue pas.
+= On la garde ensuite dans un récipient propre et fermé.
+
+? 2 n5 | Quel organisme gère en commun le fleuve Sénégal ?
++ L’OMVS
+- La CEDEAO | Elle s’occupe surtout d’économie régionale.
+- L’UNESCO | Elle s’occupe d’éducation et de culture.
+- La FIFA | Elle s’occupe de football.
+= Mali, Mauritanie, Sénégal, Guinée.
+
+? 3 n5 | Un robinet perd 4 L par jour. Combien de litres perd-il en 30 jours ?
+N 120
+= \(4\times30\).
+
+? 3 n2 | Un nuage est fait surtout :
++ de fines gouttelettes d’eau
+- de vapeur d’eau | La vapeur est invisible.
+- de fumée | Ce n’est pas sa composition.
+- de coton | On le croit en le regardant.
+= Si on le voit, c’est que l’eau est liquide ou en glace.
+
+@chapitre energie | L’énergie | fiches/seconde-l-svt/energie.html | fiches/seconde-l-svt/energie.html#entrainement | 
+@notion n1 | Classer les sources | 1. Classer les sources d'énergie
+@notion n2 | Au Sénégal | 2. L'énergie au Sénégal
+@notion n3 | Le bois-énergie | 3. Le problème du bois-énergie
+@notion n4 | Le biodigesteur | 4. Le biodigesteur
+@notion n5 | Les bons gestes | 5. Gérer l'énergie : les bons gestes
+
+? 1 n1 | Quelle énergie est renouvelable ?
++ Le vent
+- Le pétrole | Il met des millions d’années à se former.
+- Le charbon de terre | Il met des millions d’années à se former.
+- Le gaz naturel | Il met des millions d’années à se former.
+= Il souffle toujours, même si on l’utilise.
+
+? 1 n1 | Le pétrole est une énergie :
++ fossile
+- renouvelable | Il s’épuise.
+- solaire directe | Il vient de très anciens êtres vivants.
+- éolienne | C’est le vent.
+= Il s’est formé pendant des millions d’années.
+
+? 1 n2 | Où se trouve le grand parc éolien du Sénégal ?
++ À Taïba Ndiaye
+- À Bokhol | C’est une centrale solaire.
+- À Manantali | C’est un barrage au Mali.
+- À Kédougou | On y exploite de l’or.
+= Des éoliennes face au vent de la côte.
+
+? 1 n5 | Quelle lampe consomme le moins ?
++ La DEL
+- L’ampoule à filament | Elle chauffe beaucoup.
+- La lampe à pétrole | Elle consomme un combustible et fume.
+- Elles consomment toutes pareil | L’écart est très grand.
+= Une DEL de 9 W éclaire comme une ampoule de 75 W.
+
+? 1 n3 | Pourquoi trop couper de bois est-il dangereux ?
++ La forêt disparaît et le sol s’appauvrit
+- Le bois devient bleu | Ce n’est pas une conséquence.
+- Il pleut trop | Ce n’est pas la conséquence.
+- Les animaux ont plus d’abris | Ils en perdent.
+= Le désert gagne du terrain.
+
+? 2 n3 | Quel est l’avantage d’un foyer amélioré ?
++ Moins de bois brûlé et moins de fumée
+- Plus de fumée | C’est l’inverse.
+- Il marche sans combustible | Il en faut encore.
+- Il refroidit les plats | Il les cuit.
+= C’est meilleur pour la forêt et pour les poumons.
+
+? 2 n4 | Le biogaz vient :
++ de la fermentation de déchets sans air
+- du vent | C’est l’éolienne.
+- de l’eau de mer | Ce n’est pas sa source.
+- du sable | Ce n’est pas sa source.
+= Bouse et déchets végétaux dans une cuve fermée.
+
+? 2 n5 | Un appareil de 2 kW marche 3 heures. Quelle énergie consomme-t-il, en kWh ?
+N 6
+= \(E=P\times t\).
+
+? 2 n2 | Depuis quelle année le pétrole de Sangomar est-il produit ?
+N 2024
+= Au large du Sénégal.
+
+? 2 n1 | Quel est l’inconvénient de l’énergie solaire ?
++ Rien la nuit : il faut la stocker
+- Elle fume | Un panneau ne fume pas.
+- Elle s’épuise | Le Soleil brillera longtemps.
+- Elle est interdite | Elle est encouragée.
+= On utilise des batteries.
+
+? 3 n1 | Le bois est-il toujours une énergie renouvelable ?
++ Non, seulement si l’on replante autant qu’on coupe
+- Oui, toujours | La forêt peut disparaître.
+- Non, jamais | Un arbre peut repousser.
+- Oui, car il brûle | Brûler ne le renouvelle pas.
+= Il faut comparer la coupe et la repousse.
+
+? 3 n5 | Une ampoule consomme 137 kWh par an, une DEL 17 kWh. À 100 F le kWh, combien économise-t-on par an, en francs ?
+N 12000 ou 12 000
+= \((137-17)\times100\).
+
+@chapitre espace-rural | L’espace rural | fiches/seconde-l-svt/espace-rural.html | fiches/seconde-l-svt/espace-rural.html#entrainement | 
+@notion n1 | Comprendre la dégradation | 1. Comprendre la dégradation
+@notion n2 | Lutter | 2. Lutter contre la dégradation
+@notion n3 | Les grands travaux | 3. Les grands travaux et leurs impacts
+@notion n4 | Avec les habitants | 4. Aménager avec les habitants
+@notion n5 | Causes et conséquences | Repères à connaître
+
+? 1 n1 | La désertification est :
++ la dégradation des terres des régions sèches
+- un voyage dans le désert | Ce n’est pas le sens.
+- la pluie dans le désert | C’est plutôt l’inverse.
+- la construction de villes | C’est l’urbanisation.
+= Le sol perd sa fertilité et ses plantes.
+
+? 1 n5 | Laquelle est une cause humaine ?
++ La déforestation
+- La sécheresse | Elle est surtout naturelle.
+- Le vent | Il est naturel.
+- Le relief | Il est naturel.
+= On dit aussi « anthropique ».
+
+? 1 n5 | Le surpâturage, c’est :
++ trop de bêtes pour l’herbe disponible
+- trop d’herbe | C’est l’inverse.
+- trop de pluie | Ce n’est pas le sens.
+- trop de champs | Ce n’est pas le sens.
+= Le sol est piétiné et durci.
+
+? 1 n2 | Quel arbre fixe les dunes des Niayes ?
++ Le filao
+- Le manguier | Ce n’est pas son usage principal.
+- Le rônier | Ce n’est pas son usage principal.
+- Le palétuvier | Il pousse dans la mangrove.
+= Une bande de filaos longe la côte.
+
+? 1 n2 | La Grande Muraille Verte est :
++ un projet de reboisement et de restauration des terres
+- un mur de pierre | Ce sont des plantes.
+- un stade | Ce n’est pas le sens.
+- une route | Ce n’est pas le sens.
+= Du Sénégal à Djibouti.
+
+? 2 n3 | À quoi sert surtout le barrage de Diama ?
++ À arrêter la remontée de l’eau salée
+- À produire beaucoup d’électricité | C’est Manantali.
+- À fournir de l’or | Ce n’est pas son rôle.
+- À loger des familles | Ce n’est pas son rôle.
+= Près de l’embouchure du fleuve Sénégal.
+
+? 2 n3 | Quel effet négatif les barrages ont-ils eu sur la santé ?
++ Plus de bilharziose et de paludisme
+- Plus de fractures | Ce n’est pas l’effet connu.
+- Moins d’eau douce | Il y en a plus.
+- Aucun | L’eau calme favorise des maladies.
+= Les escargots et les moustiques aiment l’eau calme.
+
+? 2 n2 | La mise en défens consiste à :
++ interdire un temps la coupe et le pâturage
+- brûler l’herbe | On la protège.
+- construire une usine | Ce n’est pas le sens.
+- vendre le terrain | Ce n’est pas le sens.
+= La nature se régénère seule.
+
+? 2 n2 | Que faire d’un bidon de pesticide vide ?
++ Ne jamais le réutiliser pour l’eau ou l’huile
+- Y garder de l’eau à boire | On peut s’empoisonner.
+- Le laver et y mettre du lait | Des restes toxiques demeurent.
+- Le donner aux enfants | C’est très dangereux.
+= Des restes de poison restent toujours.
+
+? 2 n4 | Pourquoi associer les habitants à un projet ?
++ Ils connaissent le milieu et entretiendront l’ouvrage
+- Pour gagner du temps en les ignorant | C’est l’inverse.
+- Parce qu’ils n’ont rien à faire | Ce n’est pas la raison.
+- C’est inutile | Un projet sans eux échoue souvent.
+= Le projet répond alors à un vrai besoin.
+
+? 3 n1 | Un pâturage peut nourrir 105 bœufs et on en met 200. Combien y en a-t-il en trop ?
+N 95
+= La capacité de charge est dépassée : c’est du surpâturage.
+
+? 3 n1 | Pourquoi parle-t-on du « cercle » de la désertification ?
++ Chaque dégradation provoque la suivante
+- Le désert est rond | Ce n’est pas le sens.
+- On tourne autour d’un puits | Ce n’est pas le sens.
+- Elle s’arrête toujours seule | Elle s’aggrave au contraire.
+= Moins d’arbres, sol nu, érosion, récoltes faibles, nouvelles coupes.
+
+@chapitre espace-urbain | L’espace urbain | fiches/seconde-l-svt/espace-urbain.html | fiches/seconde-l-svt/espace-urbain.html#entrainement | 
+@notion n1 | Pourquoi les villes se dégradent | 1. Pourquoi les villes se dégradent-elles ?
+@notion n2 | Les inondations | 2. Les inondations urbaines
+@notion n3 | L’avancée de la mer | 3. L'avancée de la mer
+@notion n4 | Les ordures | 4. Les ordures : un problème et une ressource
+@notion n5 | Eaux usées et grands travaux | 5. L'épuration des eaux usées
+
+? 1 n1 | L’exode rural est :
++ le départ des campagnes vers la ville
+- le départ des villes vers la mer | Ce n’est pas le sens.
+- un voyage de vacances | On part pour s’installer.
+- une maladie | Ce n’est pas le sens.
+= Il fait grandir les villes très vite.
+
+? 1 n4 | Dans la règle des 3 R, « réduire » veut dire :
++ produire moins de déchets
+- brûler les déchets | Les fumées sont toxiques.
+- jeter dans le caniveau | On provoque des inondations.
+- acheter plus de sachets | C’est l’inverse.
+= Prendre un panier au lieu d’un sachet.
+
+? 1 n2 | Que provoquent les ordures jetées dans les caniveaux ?
++ Des inondations
+- De la fraîcheur | Ce n’est pas l’effet.
+- Des arbres | Ce n’est pas l’effet.
+- De l’eau potable | L’eau est polluée.
+= L’eau de pluie ne peut plus s’écouler.
+
+? 1 n4 | Quelle grande décharge se trouve près de Dakar ?
++ Mbeubeuss
+- Cambérène | C’est une station d’épuration.
+- Bandia | C’est une réserve d’animaux.
+- Diamniadio | C’est une ville nouvelle.
+= Ouverte en 1968.
+
+? 1 n5 | Une station d’épuration sert à :
++ nettoyer les eaux usées
+- produire de l’essence | Ce n’est pas son rôle.
+- vendre de l’eau en bouteille | Ce n’est pas son rôle.
+- mesurer la pluie | C’est le pluviomètre.
+= Avant de les rejeter ou de les réutiliser.
+
+? 2 n2 | Pourquoi certains quartiers de Pikine sont-ils inondés ?
++ Ils sont bâtis dans d’anciens lacs et marécages
+- La mer y monte chaque jour | Ce n’est pas la cause principale.
+- Il y neige | Ce n’est pas possible ici.
+- Ils sont sur une montagne | Ils sont dans des creux.
+= Pendant les années sèches, on avait oublié l’eau.
+
+? 2 n3 | Quelle action aggrave l’érosion de la côte ?
++ Prendre du sable sur la plage
+- Planter des filaos | Ils retiennent le sable.
+- Poser des enrochements | Ils protègent, au moins sur place.
+- Déplacer les maisons exposées | C’est une solution.
+= Le sable protège la terre des vagues.
+
+? 2 n4 | Que peut-on faire des épluchures ?
++ Du compost
+- Du plastique | Ce sont des matières organiques.
+- De l’essence dans la voiture | Ce n’est pas direct.
+- Rien du tout | Elles sont utiles.
+= Il enrichit les jardins.
+
+? 2 n4 | Quel déchet met des centaines d’années à disparaître ?
++ Le sachet en plastique
+- L’épluchure de mangue | Quelques semaines à quelques mois.
+- La feuille de papier | Quelques mois.
+- Le pain | Quelques jours ou semaines.
+= Et il étouffe les animaux.
+
+? 2 n1 | La part de la population qui vit en ville au Sénégal, en 2023, est d’environ :
++ 55 %
+- 10 % | C’est bien plus.
+- 95 % | C’est moins.
+- 25 % | C’est plus du double.
+= Plus d’un habitant sur deux.
+
+? 3 n4 | 8 000 habitants produisent chacun 0,5 kg d’ordures par jour. Combien de tonnes cela fait-il par jour ?
+N 4
+= 4 000 kg.
+
+? 3 n4 | Pourquoi ne faut-il pas brûler les plastiques ?
++ Les fumées sont toxiques
+- Ils ne brûlent pas | Ils brûlent très bien.
+- Cela fait pleuvoir | Ce n’est pas l’effet.
+- La cendre attire les oiseaux | Ce n’est pas le danger.
+= Elles abîment les poumons.

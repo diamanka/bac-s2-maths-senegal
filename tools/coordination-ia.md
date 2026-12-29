@@ -3827,3 +3827,4 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - **Simulation, anglais de Seconde (L et S)** : `tools/simulation/seconde-anglais.txt`, 11 chapitres, 132 questions.
 - **Simulation, maths de Seconde** : `seconde-l-maths.txt` (6 chapitres, 72 questions) et `seconde-s-maths.txt` (15 chapitres, 180 questions).
 - **Simulation, sciences physiques de Seconde** : `seconde-l-physique.txt` (10 chapitres, 120 questions) et `seconde-s-physique.txt` (25 chapitres, 300 questions).
+- **Simulation, SVT et philosophie de Seconde** : `seconde-l-svt.txt` (8 chapitres, 96 questions, repris en S), `seconde-s-svt.txt` (+ 2 chapitres) et `seconde-l-philosophie.txt` (4 chapitres, 48 questions). La Seconde est complète pour les matières principales. Non relu par un enseignant.
