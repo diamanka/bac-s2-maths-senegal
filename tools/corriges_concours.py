@@ -49,7 +49,8 @@ def generer(slug, nom, bfem=False):
     for p in sources:
         sujet = p.stem[len(slug) + 1:]
         # Le sujet est un PDF ou une transcription HTML (la page est préférée quand elle existe seule).
-        sujet_lien = '2026_tsq_g1_sujet' if bfem and slug == 'francais' and sujet == '2026_tsq_g1_transcrit' and (pdfs / '2026_tsq_g1_sujet.pdf').exists() else sujet
+        origine = {('francais', '2026_tsq_g1_transcrit'): '2026_tsq_g1_sujet', ('francais', '2026_composition_transcrit'): '2026_composition_sujet', ('histoire-geographie', '2026_g1_transcrit'): '2026_g1_sujet', ('physique-chimie', '2026_g1_transcrit'): '2026_g1_sujet'}.get((slug, sujet)) if bfem else None
+        sujet_lien = origine if origine and (pdfs / f'{origine}.pdf').exists() else sujet
         ext = 'pdf' if (pdfs / f'{sujet_lien}.pdf').exists() else 'html'
         assert (pdfs / f'{sujet_lien}.{ext}').exists(), sujet_lien
         titre, icone, corps = convertir(p.read_text(encoding='utf-8'))
