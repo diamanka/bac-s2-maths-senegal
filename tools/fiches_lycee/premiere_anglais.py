@@ -1375,6 +1375,45 @@ def _heritage_dossier(page):
     return page
 
 
+def _leisure_dossier(page):
+    page["sections"].append(("Sport, culture and participation: Dakar 2026", '''<div class="practice-extension">
+<p><b class="hl">Objectifs :</b> lire et comparer des données culturelles et sportives, expliquer ses préférences, négocier un programme de loisirs et proposer des activités accessibles.</p>
+<p lang="en"><b class="hl">Reading dossier.</b> At the Youth Olympic Games in Senegal, sports and cultural exchange were brought together. The official media advisory, updated on 29 October 2026, announced a programme running from 31 October to 13 November, with venues in Dakar, Diamniadio and Saly. It distinguished sports in the medal competition from activities intended to encourage young people to discover sports. The two categories have different purposes: winning a medal is not the only way to take part. The event also offered opportunities for learning and cultural exchange. A school does not need to organise a large international event to apply this idea. It could combine a sports activity with a drama workshop, a reading club or an exhibition.</p>
+<figure style="margin:12px 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="Dakar 2026 official programme: 25 competition sports and 10 engagement sports, not numbers of athletes" style="width:100%;height:auto;max-width:560px;display:block;margin:auto">
+<rect x="1" y="1" width="318" height="256" rx="12" fill="#f3f8fc" stroke="#86a8bd"/>
+<g font-family="Arial,sans-serif" fill="#163655">
+<text x="16" y="25" font-size="18" font-weight="700">Dakar 2026</text><text x="16" y="45" font-size="13">Official programme · number of sports</text>
+<text x="16" y="72" font-size="16" font-weight="700">Medal competition</text><rect x="16" y="80" width="250" height="29" rx="4" fill="#145d8a"/><text x="256" y="100" text-anchor="end" font-size="17" font-weight="700" fill="#fff">25</text>
+<text x="16" y="137" font-size="16" font-weight="700">Sport discovery / engagement</text><rect x="16" y="145" width="100" height="29" rx="4" fill="#247a48"/><text x="106" y="165" text-anchor="end" font-size="17" font-weight="700" fill="#fff">10</text>
+<line x1="16" y1="192" x2="266" y2="192" stroke="#64748b"/><g font-size="12" text-anchor="middle">
+<text x="16" y="208">0</text><text x="66" y="208">5</text><text x="116" y="208">10</text><text x="166" y="208">15</text><text x="216" y="208">20</text><text x="266" y="208">25</text></g>
+<g stroke="#64748b"><path d="M16 188v8 M66 188v8 M116 188v8 M166 188v8 M216 188v8 M266 188v8"/></g>
+<text x="16" y="231" font-size="12" font-weight="700">Source: IOC media advisory, 29 Oct. 2026</text>
+<text x="16" y="246" font-size="11.5">Sports, not athletes or medals.</text></g></svg><figcaption>Graphique original d'après le programme annoncé dans le dossier du CIO, p. 1. Les barres comparent des nombres de sports, pas une fréquentation réelle.</figcaption></figure>
+<div class="tbl"><table><thead><tr><th>Activity</th><th>Purpose</th><th>Language</th></tr></thead><tbody><tr><th scope="row">Competition</th><td>Take part in a sporting contest.</td><td>compete, athlete, medal</td></tr><tr><th scope="row">Discovery activity</th><td>Try a sport and acquire new skills.</td><td>participate, learn, practise</td></tr><tr><th scope="row">Cultural activity</th><td>Meet others and share artistic interests.</td><td>performance, workshop, exhibition</td></tr></tbody></table></div>
+<p lang="en"><b class="hl">Interpreting the graph:</b> the number of competition sports was 25 in the announced programme, compared with 10 engagement sports. There were 15 more sports in the first category. You cannot conclude that the first category involved 2.5 times as many participants: the unit of measurement is sports, not people.</p>
+<p>Références : dossier du CIO mis à jour le 29 octobre 2026, p. 1, et communiqué d'ouverture daté du 31 octobre ; texte reformulé et graphique autonomes.</p></div>'''))
+    page["sections"].append(("Planning accessible leisure activities", '''<div class="practice-extension">
+<p lang="en"><strong class="hl">Language workshop:</strong> say <i>I prefer reading to watching TV</i> for a general preference, <i>I'd rather visit the exhibition than play a match</i> for a choice, and <i>Why don't we organise a workshop?</i> to suggest an activity. <i>I'd rather</i> is followed by the bare infinitive; <i>prefer X to Y</i> uses parallel structures. Use <i>could</i> for a proposal, <i>should</i> for advice, and <i>don't have to</i> to indicate that something is optional.</p>
+<p lang="en"><b>Useful vocabulary:</b> <strong class="hl">leisure</strong> (loisirs), <strong class="hl">take part in</strong> (participer à), <strong class="hl">teamwork</strong> (travail d'équipe), <strong class="hl">fair play</strong> (respect du jeu), <strong class="hl">workshop</strong> (atelier), <strong class="hl">audience</strong> (public), <strong class="hl">venue</strong> (lieu), <strong class="hl">accessible</strong> (accessible).</p>
+<div class="practice-card" lang="en"><b class="hl">Worked example: a fictional school programme.</b><div class="tbl"><table><thead><tr><th>Time</th><th>Activity</th><th>Arrangement</th></tr></thead><tbody><tr><th scope="row">09:00–09:45</th><td>Reading workshop</td><td>Printed texts and oral reading</td></tr><tr><th scope="row">10:00–10:45</th><td>Team games</td><td>Several roles, including non-playing roles</td></tr><tr><th scope="row">11:00–11:45</th><td>Drama and art</td><td>Perform, draw or listen</td></tr></tbody></table></div>
+<p>Amina prefers drama to sport. Mamadou would rather play a team game. Amina suggests taking part in different activities, then meeting at the drama workshop. Neither pupil has to perform in front of an audience. They can choose a role that suits them. Organisers ask participants what practical arrangements would help them join, instead of assuming everyone has the same needs.</p></div>
+<p><b class="hl">Method:</b> identify two interests; propose an activity; explain a preference; agree on a feasible timetable; check that different ways of taking part are available.</p>
+<p><b class="hl">Pièges :</b> <i>play football</i>, mais <i>go swimming</i> ou <i>do athletics</i> ; ne pas écrire <i>would rather to go</i> ; distinguer <i>spectator</i> (spectateur) et <i>participant</i> ; ne pas confondre nombre de sports et nombre de personnes.</p></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Reading a factual document (6 marks).</b> Use the Dakar 2026 dossier and graph. (a) Give the three host locations and the announced dates (2). (b) Calculate the difference between the two numbers of sports and express it in a sentence (2). (c) Does the graph give the number of young people who attended? Explain (2).</span>',
+       '<p lang="en"><b>(a)</b> Dakar, Diamniadio and Saly; 31 October–13 November 2026. <b>(b)</b> 25 − 10 = <strong>15</strong>: the competition category contained 15 more sports than the discovery category. <b>(c)</b> No. The figures describe categories of sports in the announced programme, not attendance.</p>'),
+      ('<span lang="en"><b>Part II — Vocabulary and communication (6 marks).</b> (a) Rewrite using <i>would rather</i>: I prefer going to the theatre to staying at home (2). (b) Rewrite as an optional activity: It is not necessary to perform on stage (2). (c) Suggest that two classmates visit an art exhibition together, and add a polite refusal giving a reason (2).</span>',
+       '<p lang="en"><b>(a)</b> I would rather go to the theatre than stay at home. <b>(b)</b> You don’t have to perform on stage. <b>(c)</b> Example: Why don’t we visit the art exhibition together? — Thank you, but I’d rather go tomorrow because I’m busy this afternoon.</p>'),
+      ('<span lang="en"><b>Part III — Written expression (8 marks).</b> In 90–120 words, propose a fictional school leisure day inspired by the Dakar 2026 dossier. Include one accurate fact, one sporting and one artistic or intellectual activity, two ways to help pupils participate and a reasonable timetable. Express a preference and a suggestion.</span>',
+       '<p lang="en"><b>One possible answer:</b> The official programme for Dakar 2026 included 25 competition sports and ten engagement sports. Our school could use this idea to organise a leisure day that is not only about winning. At nine o’clock, students could choose a reading workshop or a friendly team game. At eleven, we could hold an exhibition of drawings. I would rather help with the exhibition than play football, but both choices deserve respect. We should offer different roles and provide clear written and oral instructions so more pupils can participate. Let’s finish with a discussion about what each group enjoyed and what we could improve next time.</p><p><b>Barème indicatif :</b> fait exact (2), activités et organisation (2), participation inclusive (2), langue et cohésion (2).</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Références facultatives : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=4">Programme national CNA, mars 2017, Première p. 20 (Free Time and Entertainment, séries L)</a> ; <a href="https://stillmed.olympics.com/media/Documents/News/2026/04/Dakar-2026-Media-Advisory-Full-ENG.pdf#page=1">CIO, Media advisory Dakar 2026, mise à jour 29 octobre 2026, p. 1</a>. Graphique, texte et activités originaux, autonomes. Programme de classe fictif.'
+    return page
+
+
 _make_enriched = make
 def make(d):
     page = _make_enriched(d)
@@ -1392,6 +1431,8 @@ def make(d):
         _science_dossier(page)
     elif d["id"] == "heritage":
         _heritage_dossier(page)
+    elif d["id"] == "leisure":
+        _leisure_dossier(page)
     return page
 
 
