@@ -3680,3 +3680,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-29 — Claude — Simulation : sciences de Terminale S1, questions partagées avec S2
 - `@reprendre X : a b c` (nouveau) reprend seulement ces chapitres. Physique-chimie S1 = tout S2 ; SVT S1 = les 12 chapitres communs ; maths S1 = 6 chapitres propres (arithmétique, transformations, espace, coniques, courbes paramétrées, géométrie plane) + 7 chapitres de S2. Une question commune se corrige dans le fichier S2 et change partout.
+
+### 2026-12-29 — Claude — Simulation : fin de la Terminale L, et formules corrigées dans les fiches
+- Nouveaux : `terminale-l-maths` (9 chapitres + statistiques de S2), `terminale-l2-economie` (10), `terminale-l2-physique` (9), `terminale-l2-svt` (4 + 9 repris de S2). Toute la Terminale est couverte pour les matières principales.
+- **Formules fausses corrigées dans 28 pages (fiches et corrigés)** : une conversion automatique avait mal placé des fractions, par exemple ln(x/x) au lieu de (ln x)/x, ln(2/λ) au lieu de (ln 2)/λ, « 1·240/λ » au lieu de 1240/λ, « 4·000/0,2 » au lieu de 4000/0,2. Avant toute conversion de formules, vérifier `\ln \frac`, `\sin \frac`, `\frac{…}{\ln }` et les nombres à milliers.
+- Fiche UEMOA : le retrait du Mali, du Burkina Faso et du Niger de la CEDEAO est effectif depuis le 29 janvier 2025.

@@ -1,0 +1,379 @@
+# Quiz de la page simulation/ – Terminale S2, SVT. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+# Les autres chapitres sont repris de terminale-s2-svt.txt : les corriger là-bas.
+@id terminale-l2-svt
+@classe Terminale
+@series L2
+@matiere SVT
+@stats l2-svt
+@reprendre terminale-s2-svt : reflexes coeur pression glycemie immunite vih gametogenese hormones heredite-humaine
+
+@chapitre encephale | Le cerveau | fiches/svt/encephale.html | exercices/svt-l1l2-ch01.html | NC
+@notion regions | Les régions | Régions de l'encéphale et fonctions
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion protection | La protection | Localisation et protection
+@notion parties | Les trois parties | 1. Les trois parties
+@notion substance | Substance grise et blanche | 2. Substance grise et blanche
+
+? 1 parties | Quelles sont les trois parties de l’encéphale ?
++ Le cerveau, le cervelet et le tronc cérébral
+- Le cœur, les poumons et le foie | Ils sont dans le tronc du corps.
+- La moelle, les nerfs et les muscles | Ils ne sont pas dans le crâne.
+- L’œil, l’oreille et le nez | Ce sont des organes des sens.
+= Elles sont dans la boîte crânienne.
+
+? 1 regions | Quelle partie aide à garder l’équilibre ?
++ Le cervelet
+- Le bulbe rachidien | Il commande la respiration et le cœur.
+- L’hypothalamus | Il règle la faim, la soif, la température.
+- Le cortex occipital | Il traite la vision.
+= Il coordonne aussi les gestes précis.
+
+? 1 regions | Quelle région du cortex traite la vision ?
++ La région occipitale, à l’arrière
+- La région frontale, à l’avant | Elle commande les mouvements volontaires.
+- La région temporale, sur le côté | Elle traite surtout l’audition.
+- La région pariétale, en haut | Elle traite le toucher.
+= Un choc à l’arrière de la tête peut troubler la vue.
+
+? 1 protection | Qu’est-ce qui protège l’encéphale ?
++ Le crâne, les méninges et un liquide
+- Les côtes | Elles protègent les poumons et le cœur.
+- La peau seulement | Elle ne suffit pas.
+- Les muscles du bras | Ils sont loin de la tête.
+= Une infection des méninges s’appelle une méningite.
+
+? 1 vocab | Le côté gauche du cerveau commande surtout :
++ le côté droit du corps
+- le côté gauche du corps | Les voies nerveuses se croisent.
+- seulement les jambes | Il commande aussi le bras et le visage.
+- seulement le cœur | Ce n’est pas son rôle.
+= Une lésion à gauche peut paralyser le côté droit.
+
+? 2 substance | Où est la substance grise du cerveau ?
++ Surtout à la surface, dans le cortex
+- Seulement au centre | C’est le cas de la moelle épinière.
+- Dans les os du crâne | C’est du tissu nerveux.
+- Il n’y en a pas | Elle contient les corps des neurones.
+= Dans la moelle épinière, c’est l’inverse : le gris est au centre.
+
+? 2 substance | De quoi la substance blanche est-elle surtout faite ?
++ De fibres nerveuses entourées de myéline
+- De corps cellulaires | Ils forment la substance grise.
+- De sang | Ce n’est pas sa composition.
+- D’os | C’est du tissu nerveux.
+= La myéline lui donne sa couleur et accélère les messages.
+
+? 2 regions | Un malade comprend tout, mais parle très difficilement. Quelle aire peut être touchée ?
++ L’aire de Broca
+- L’aire visuelle | Il aurait des troubles de la vue.
+- Le cervelet | Il aurait surtout des troubles de l’équilibre.
+- L’aire de Wernicke | Il comprendrait mal les paroles.
+= Elle sert à produire le langage parlé.
+
+? 2 regions | Pourquoi une blessure du bulbe rachidien est-elle très grave ?
++ Il commande la respiration et le rythme du cœur
+- Il commande les cheveux | Ce n’est pas son rôle.
+- Il fabrique le sang | C’est le rôle de la moelle osseuse.
+- Il sert seulement à goûter | Son rôle est vital.
+= Ces fonctions s’arrêtent si le centre est détruit.
+
+? 2 regions | Quelle région règle la température, la faim et la soif ?
++ L’hypothalamus
+- Le cervelet | Il coordonne les mouvements.
+- Le cortex temporal | Il traite surtout l’audition.
+- La moelle épinière | Elle est hors du crâne.
+= Il commande aussi l’hypophyse, donc des hormones.
+
+? 3 vocab | Qu’apporte l’IRM fonctionnelle ?
++ Elle montre les régions actives pendant une tâche
+- Elle soigne les maladies | C’est un examen.
+- Elle mesure la taille des os | On voit ici l’activité du cerveau.
+- Elle remplace le sommeil | Cela n’a pas de sens.
+= On demande par exemple à la personne de lire ou de bouger un doigt.
+
+? 3 parties | Un malade ne peut plus bouger volontairement la main droite, mais sent qu’on la touche. Quelle aire peut être atteinte ?
++ L’aire motrice gauche
+- L’aire sensitive gauche | Il ne sentirait plus sa main.
+- L’aire motrice droite | Elle commande la main gauche.
+- L’aire visuelle | Elle ne commande pas la main.
+= Bouger dépend de l’aire motrice, sentir de l’aire sensitive.
+
+@chapitre moelle | La moelle épinière et les nerfs | fiches/svt/moelle.html | exercices/svt-l1l2-ch01.html | NC
+@notion neurones | Où sont les neurones | Où se trouvent les neurones ?
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion protection | La protection | Localisation et protection
+@notion coupe | Aspect en coupe | 1. Aspect en coupe
+@notion racines | Racines et nerfs | 2. Racines et nerfs
+
+? 1 protection | Où se trouve la moelle épinière ?
++ Dans la colonne vertébrale
+- Dans le crâne | On y trouve l’encéphale.
+- Dans le ventre | On y trouve les organes digestifs.
+- Dans les os des jambes | On y trouve de la moelle osseuse.
+= Les vertèbres forment un canal qui la protège.
+
+? 1 coupe | Quelle est la forme de la substance grise sur une coupe de moelle ?
++ Un H, ou un papillon
+- Un cercle vide | Le centre est occupé par la substance grise.
+- Une étoile à cinq branches | Ce n’est pas sa forme.
+- Un carré | Ce n’est pas sa forme.
+= Elle est au centre, entourée de substance blanche.
+
+? 1 racines | Que conduit la racine dorsale d’un nerf rachidien ?
++ Les messages sensitifs vers la moelle
+- Les messages moteurs vers les muscles | C’est la racine ventrale.
+- Le sang | C’est le rôle des vaisseaux.
+- L’air | C’est le rôle des bronches.
+= Elle porte un renflement : le ganglion spinal.
+
+? 1 racines | Que conduit la racine ventrale ?
++ Les messages moteurs vers les muscles
+- Les messages sensitifs vers la moelle | C’est la racine dorsale.
+- Les aliments | Ce n’est pas un tube digestif.
+- Les hormones | Elles circulent dans le sang.
+= Elle n’a pas de renflement.
+
+? 1 vocab | Pourquoi dit-on qu’un nerf rachidien est mixte ?
++ Il contient des fibres sensitives et des fibres motrices
+- Il est de deux couleurs | Ce n’est pas la raison.
+- Il va à droite et à gauche | Chaque nerf sert un côté.
+- Il contient du sang et de l’air | Il contient des fibres nerveuses.
+= Les deux racines se réunissent pour le former.
+
+? 2 neurones | Où sont les corps cellulaires des neurones sensitifs ?
++ Dans le ganglion spinal
+- Dans la corne antérieure | On y trouve ceux des motoneurones.
+- Dans le muscle | On y trouve des terminaisons.
+- Dans la substance blanche | On y trouve des fibres.
+= C’est le renflement de la racine dorsale.
+
+? 2 neurones | Où sont les corps cellulaires des motoneurones ?
++ Dans la corne antérieure de la substance grise
+- Dans le ganglion spinal | On y trouve ceux des neurones sensitifs.
+- Dans le cerveau seulement | Ceux qui commandent directement les muscles du corps sont dans la moelle.
+- Dans la peau | On y trouve des récepteurs.
+= Leur axone sort par la racine ventrale.
+
+? 2 racines | La racine ventrale est coupée. Que se passe-t-il dans la zone concernée ?
++ Les muscles ne bougent plus, mais on sent encore
+- On ne sent plus, mais on bouge encore | Ce serait la racine dorsale.
+- Tout reste normal | La commande des muscles est coupée.
+- On ne sent plus et on ne bouge plus | Il faudrait couper les deux racines ou le nerf.
+= Elle ne porte que des messages moteurs.
+
+? 2 racines | La racine dorsale est coupée. Que se passe-t-il dans la zone concernée ?
++ On ne sent plus, mais les muscles peuvent encore bouger
+- On ne peut plus bouger | Ce serait la racine ventrale.
+- Le cœur s’arrête | Ce n’est pas lié.
+- On sent mieux | Les messages sensitifs n’arrivent plus.
+= Elle ne porte que des messages sensitifs.
+
+? 2 vocab | À quoi sert un interneurone ?
++ À relier un neurone à un autre dans la moelle
+- À faire bouger directement un muscle | C’est le motoneurone.
+- À capter la lumière | C’est le rôle de l’œil.
+- À fabriquer du sang | Ce n’est pas son rôle.
+= Il se trouve dans la substance grise.
+
+? 3 vocab | Après un accident, la moelle est sectionnée au milieu du dos. Que risque la personne ?
++ La paralysie des jambes
+- La paralysie des bras seulement | Leurs nerfs partent plus haut.
+- La perte de la vue | Elle dépend de l’encéphale.
+- La perte de l’odorat | Il dépend de l’encéphale.
+= Les messages ne passent plus entre le cerveau et le bas du corps. Ne déplacez jamais un blessé du dos : appelez les secours.
+
+? 3 coupe | Quelle différence y a-t-il entre la moelle et le cerveau ?
++ Dans la moelle, la substance grise est au centre ; dans le cerveau, surtout en surface
+- La moelle n’a pas de substance grise | Elle en a, en forme de H.
+- Le cerveau n’a pas de substance blanche | Elle est en profondeur.
+- Il n’y en a pas | La disposition est inversée.
+= C’est une question fréquente.
+
+@chapitre fecondation | La fécondation et la grossesse | fiches/svt/fecondation.html | exercices/svt-s-fecondation.html | FE
+@notion durees | Durées et chiffres | Durées et chiffres à connaître
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion spermatozoide | Le spermatozoïde | 1. Le spermatozoïde
+@notion rencontre | La rencontre | 2. Rencontre et pénétration
+@notion blocage | Un seul spermatozoïde | 3. Activation et blocage de la polyspermie
+@notion developpement | Le début du développement | 4. Caryogamie et début du développement
+
+? 1 vocab | Qu’est-ce que la fécondation ?
++ L’union d’un spermatozoïde et d’un ovocyte
+- La naissance du bébé | Elle a lieu neuf mois plus tard.
+- La libération de l’ovocyte | C’est l’ovulation.
+- L’arrivée des règles | Elle montre l’absence de grossesse.
+= Elle donne la première cellule du futur enfant.
+
+? 1 rencontre | Où la fécondation a-t-elle lieu ?
++ Dans la trompe
+- Dans l’estomac | Il fait partie du tube digestif.
+- Dans l’ovaire | L’ovocyte en est déjà sorti.
+- Dans le vagin | Les spermatozoïdes doivent remonter plus haut.
+= Dans sa partie proche de l’ovaire, l’ampoule.
+
+? 1 durees | Combien de chromosomes le zygote humain contient-il ?
+N 46
+= 23 viennent du père et 23 de la mère.
+
+? 1 durees | Combien de temps l’ovocyte peut-il être fécondé après l’ovulation ?
++ Environ 24 heures
+- Environ un mois | C’est la durée d’un cycle.
+- Environ une semaine | C’est beaucoup trop long.
+- Environ une minute | C’est trop court.
+= Les spermatozoïdes, eux, peuvent survivre 3 à 5 jours.
+
+? 1 spermatozoide | À quoi sert le flagelle du spermatozoïde ?
++ À avancer
+- À respirer | Ce n’est pas son rôle.
+- À nourrir l’embryon | Ce n’est pas son rôle.
+- À porter les chromosomes | Ils sont dans la tête.
+= Il bat comme une queue.
+
+? 2 developpement | Qu’est-ce que la nidation ?
++ L’implantation de l’embryon dans l’utérus
+- L’union des noyaux | C’est la caryogamie.
+- La sortie de l’ovocyte | C’est l’ovulation.
+- La sortie du placenta | C’est la délivrance.
+= Elle a lieu environ une semaine après la fécondation.
+
+? 2 durees | Qui détermine le sexe chromosomique de l’enfant ?
++ Le spermatozoïde, qui porte X ou Y
+- L’ovocyte, qui porte X ou Y | Il porte toujours un X.
+- L’alimentation de la mère | Elle ne change pas les chromosomes.
+- L’ordre des naissances | Il n’a pas d’effet.
+= X donne XX, une fille ; Y donne XY, un garçon. La mère n’en est donc pas responsable.
+
+? 2 blocage | Pourquoi un seul spermatozoïde entre-t-il dans l’ovocyte ?
++ L’enveloppe de l’ovocyte change aussitôt et bloque les autres
+- Il n’y en a qu’un seul | Il y en a des millions au départ.
+- Les autres dorment | Ce n’est pas la raison.
+- L’ovocyte est trop petit | C’est une très grosse cellule.
+= Avec deux spermatozoïdes, l’œuf aurait trop de chromosomes.
+
+? 2 spermatozoide | Que contient l’acrosome ?
++ Des enzymes qui traversent l’enveloppe de l’ovocyte
+- Des chromosomes | Ils sont dans le noyau.
+- Du sang | Ce n’est pas son contenu.
+- De l’air | Ce n’est pas son contenu.
+= Il coiffe la tête du spermatozoïde.
+
+? 2 developpement | Quelle hormone les tests de grossesse cherchent-ils ?
++ L’hCG
+- L’insuline | Elle règle le sucre du sang.
+- L’adrénaline | Elle accélère le cœur.
+- La testostérone | C’est une hormone sexuelle masculine.
+= Elle est produite par le futur placenta et passe dans l’urine.
+
+? 3 developpement | Pourquoi l’alcool est-il dangereux pendant la grossesse ?
++ Il passe du sang de la mère à celui du fœtus
+- Il fait grossir le placenta seulement | Il atteint le cerveau du bébé.
+- Il n’est dangereux qu’à la naissance | Il l’est pendant toute la grossesse.
+- Il ne l’est pas | Même une petite quantité est déconseillée.
+= Le tabac, des médicaments et des virus passent aussi. Les deux sangs ne se mélangent pourtant pas.
+
+? 3 vocab | Pourquoi dit-on que la fécondation « rétablit la diploïdie » ?
++ Deux gamètes à 23 chromosomes donnent une cellule à 46
+- Les gamètes ont 46 chromosomes | Ils en ont 23.
+- Le zygote a 23 chromosomes | Il en a 46.
+- Elle supprime des chromosomes | C’est la méiose qui divise leur nombre par deux.
+= La méiose divise par deux, la fécondation remet au complet.
+
+@chapitre contraception | La contraception | fiches/svt/contraception.html | exercices/svt-l1l2-ch02.html | RP
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion pourquoi | Pourquoi | 1. Pourquoi contracepter ?
+@notion hormonales | Méthodes hormonales | 2. Méthodes hormonales
+@notion mecaniques | Méthodes mécaniques | 3. Méthodes mécaniques et locales
+@notion efficacite | Efficacité et choix | 4. Efficacité et choix
+
+? 1 pourquoi | À quoi sert la contraception ?
++ À éviter une grossesse non désirée
+- À guérir le paludisme | C’est le rôle de médicaments précis.
+- À provoquer une grossesse | C’est l’inverse.
+- À arrêter une grossesse commencée | Ce n’est pas une contraception.
+= Elle permet aussi d’espacer les naissances.
+
+? 1 mecaniques | Quelle méthode protège aussi contre le VIH ?
++ Le préservatif
+- La pilule | Elle agit seulement sur la grossesse.
+- Le stérilet (DIU) | Il agit seulement sur la grossesse.
+- L’implant | Il agit seulement sur la grossesse.
+= Il faut bien l’utiliser, à chaque rapport.
+
+? 1 vocab | Que veut dire IST ?
++ Infection sexuellement transmissible
+- Institut des sciences et techniques | Ce n’est pas le sens ici.
+- Injection sans traitement | Ce n’est pas le sens du sigle.
+- Indice de santé totale | Ce n’est pas le sens du sigle.
+= Exemples : VIH, syphilis, hépatite B.
+
+? 1 mecaniques | Comment le préservatif empêche-t-il la grossesse ?
++ Il arrête les spermatozoïdes
+- Il bloque l’ovulation | C’est l’action de la pilule.
+- Il tue l’embryon | Il n’y a pas eu de fécondation.
+- Il change le sang | Il n’agit pas sur le corps.
+= C’est une méthode barrière.
+
+? 1 efficacite | À qui demander conseil pour choisir une méthode ?
++ À un professionnel de santé
+- À une publicité | Elle cherche à vendre.
+- À un inconnu sur Internet | L’information peut être fausse.
+- À personne | Un mauvais choix peut être risqué.
+= Sage-femme, médecin, infirmier ou centre de planification.
+
+? 2 hormonales | Quelle est l’action principale de la pilule combinée ?
++ Elle empêche l’ovulation
+- Elle tue les spermatozoïdes | C’est l’action d’un spermicide.
+- Elle ferme les trompes | C’est une opération.
+- Elle protège des infections | Elle n’a pas cet effet.
+= Ses hormones freinent l’hypophyse : pas de pic de LH.
+
+? 2 hormonales | Les hormones de la pilule freinent la sécrétion de FSH et de LH. C’est :
++ un rétrocontrôle négatif
+- un rétrocontrôle positif | La sécrétion augmenterait.
+- un réflexe | Il n’y a pas de message nerveux rapide.
+- une infection | Ce n’est pas un microbe.
+= Le résultat s’oppose à la commande.
+
+? 2 vocab | Que fait un progestatif sur la glaire du col ?
++ Il l’épaissit et gêne le passage des spermatozoïdes
+- Il la rend plus fluide | Les spermatozoïdes passeraient mieux.
+- Il la supprime | Elle devient épaisse.
+- Rien | Son action est importante.
+= C’est l’effet principal de plusieurs contraceptifs.
+
+? 2 mecaniques | Comment agit surtout le DIU au cuivre ?
++ Le cuivre gêne les spermatozoïdes
+- Il bloque l’ovulation | L’ovulation continue.
+- Il augmente la température | Ce n’est pas son action.
+- Il endort l’utérus | Ce n’est pas son action.
+= Il est placé dans l’utérus par un professionnel de santé.
+
+? 2 vocab | Quand utilise-t-on une contraception d’urgence ?
++ Le plus tôt possible après un rapport non protégé
+- Avant chaque rapport | Ce n’est pas une méthode habituelle.
+- Un mois après | C’est trop tard.
+- Pendant la grossesse | Elle ne sert plus à rien.
+= On la demande en pharmacie ou dans un centre de santé.
+
+? 3 efficacite | Pourquoi l’efficacité réelle est-elle parfois plus faible que l’efficacité annoncée ?
++ À cause des oublis et des erreurs d’utilisation
+- À cause de la saison | Elle ne joue pas ce rôle.
+- À cause du groupe sanguin | Il ne joue pas ce rôle.
+- Elle est toujours la même | L’usage courant n’est pas l’usage parfait.
+= Un oubli de pilule peut suffire.
+
+? 3 efficacite | Pourquoi associer parfois pilule et préservatif ?
++ Pour éviter à la fois une grossesse et une IST
+- Pour annuler l’effet de la pilule | Les deux ne se gênent pas.
+- Parce que c’est obligatoire | C’est un choix de prévention.
+- Pour ne plus consulter | Le suivi médical reste utile.
+= La pilule ne protège pas des infections.

@@ -1,0 +1,792 @@
+# Quiz de la page simulation/ – Terminale S2, physique-chimie L2. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id terminale-l2-physique
+@classe Terminale
+@series L2
+@matiere Sciences physiques
+@stats l2-physique
+
+@chapitre plastiques | Matières plastiques et textiles | fiches/l2-physique/c1-matieres-plastiques.html | exercices/pc-l1l2-ch01.html | PO
+@notion courants | Les plastiques courants | Quelques plastiques courants
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion plastique | Qu’est-ce qu’un plastique | 1. Qu'est-ce qu'un plastique ?
+@notion polymerisation | La polymérisation | 2. Polymérisation
+@notion thermo | Deux familles | 3. Thermoplastiques et thermodurcissables
+@notion environnement | L’environnement | 4. Environnement
+
+? 1 vocab | Qu’est-ce qu’un polymère ?
++ Une très longue molécule faite de motifs répétés
+- Une petite molécule de départ | C’est le monomère.
+- Un métal | Les plastiques ne sont pas des métaux.
+- Un gaz de l’air | Ce n’est pas la définition.
+= « Poly » veut dire plusieurs.
+
+? 1 vocab | Comment appelle-t-on la petite molécule de départ ?
++ Le monomère
+- Le polymère | C’est la longue molécule formée.
+- Le noyau | Il est dans l’atome.
+- Le savon | C’est un autre produit.
+= « Mono » veut dire un seul.
+
+? 1 plastique | De quelle matière première viennent la plupart des plastiques ?
++ Du pétrole
+- Du sable | Il sert à faire le verre.
+- Du fer | Il sert à faire l’acier.
+- Du sel | Il ne suffit pas à faire un plastique.
+= On cherche aussi à en fabriquer à partir de plantes.
+
+? 1 courants | Quel plastique sert souvent à faire des tuyaux ?
++ Le PVC
+- Le coton | C’est une fibre naturelle.
+- La bakélite | Elle sert aux prises et aux manches de casseroles.
+- Le verre | Ce n’est pas un plastique.
+= PVC : polychlorure de vinyle.
+
+? 1 environnement | Pourquoi les sachets plastiques posent-ils un problème ?
++ Ils mettent très longtemps à disparaître
+- Ils sont trop lourds | Ils sont très légers.
+- Ils se transforment en eau | Ils se cassent en petits morceaux.
+- Ils attirent la pluie | Ce n’est pas vrai.
+= Ils polluent les sols et la mer, et des animaux les avalent.
+
+? 2 thermo | Un plastique ramollit quand on le chauffe et peut être remoulé. Il est :
++ thermoplastique
+- thermodurcissable | Il ne ramollit plus une fois durci.
+- naturel | On parle de son comportement à la chaleur.
+- biodégradable | Ce n’est pas la même propriété.
+= C’est pourquoi on peut le recycler facilement.
+
+? 2 thermo | Pourquoi la bakélite convient-elle aux manches de casseroles ?
++ Elle ne ramollit pas à la chaleur
+- Elle fond facilement | Le manche serait dangereux.
+- Elle conduit bien l’électricité | C’est un isolant.
+- Elle se dissout dans l’eau | On lave les casseroles.
+= C’est un plastique thermodurcissable.
+
+? 2 polymerisation | De quoi le monomère a-t-il besoin pour une polymérisation par addition ?
++ D’une double liaison entre deux carbones
+- D’un atome de fer | Ce n’est pas nécessaire.
+- D’une molécule d’eau | Aucune molécule d’eau n’intervient.
+- D’un noyau radioactif | Ce n’est pas une réaction nucléaire.
+= La double liaison s’ouvre et les molécules s’accrochent.
+
+? 2 polymerisation | Quel est le monomère du polyéthylène ?
++ L’éthylène \(\mathrm{CH_2{=}CH_2}\)
+- L’eau \(\mathrm{H_2O}\) | Elle n’a pas de carbone.
+- Le méthane \(\mathrm{CH_4}\) | Il n’a pas de double liaison.
+- Le dioxyde de carbone \(\mathrm{CO_2}\) | Ce n’est pas un monomère de ce plastique.
+= Poly-éthylène : beaucoup d’éthylène.
+
+? 2 vocab | Le coton est une fibre :
++ naturelle
+- synthétique | C’est le cas du nylon ou du polyester.
+- artificielle | C’est le cas de la viscose.
+- métallique | Il vient d’une plante.
+= Il est fait de cellulose, comme le lin.
+
+? 3 polymerisation | Lors d’une polycondensation, que forme-t-on en plus du polymère ?
++ De petites molécules, souvent de l’eau
+- Rien d’autre | C’est le cas de l’addition.
+- De l’électricité | Ce n’est pas une pile.
+- Du pétrole | C’est la matière de départ.
+= Le nylon et le polyester se forment ainsi.
+
+? 3 polymerisation | La masse molaire de l’éthylène est 28 g/mol. Celle d’un polyéthylène de 1 000 motifs est, en g/mol :
+N 28000 ou 28 000
+= \(1\,000 \times 28 = 28\,000\).
+
+@chapitre savons | Les savons et les corps gras | fiches/l2-physique/c3-savons.html | exercices/pc-l2-esters-hydrolyse.html | SA ES
+@notion corps | Les corps de la réaction | Les corps de la réaction
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion fabriquer | Fabriquer un savon | 1. Fabriquer un savon
+@notion structure | La structure | 2. Structure du savon
+@notion action | L’action du savon | 3. Action détergente
+@notion limites | Eau dure et pH | 4. Limites : eau dure et pH
+
+? 1 fabriquer | Avec quoi fabrique-t-on un savon ?
++ Un corps gras et de la soude
+- Du sucre et de l’eau | Il n’y a pas de corps gras.
+- Du sable et du sel | Ils ne donnent pas de savon.
+- Du fer et un acide | Cette réaction donne du dihydrogène.
+= On utilise par exemple l’huile de palme ou le beurre de karité.
+
+? 1 vocab | Comment s’appelle la réaction qui donne le savon ?
++ La saponification
+- La combustion | C’est une réaction avec le dioxygène.
+- La fission | C’est une réaction nucléaire.
+- La polymérisation | Elle donne des plastiques.
+= Le mot vient du latin « sapo », savon.
+
+? 1 vocab | Que veut dire « hydrophile » ?
++ Qui aime l’eau
+- Qui fuit l’eau | C’est « hydrophobe ».
+- Qui brûle | Ce n’est pas le sens.
+- Qui pèse lourd | Ce n’est pas le sens.
+= « Hydro » : eau ; « phile » : qui aime.
+
+? 1 corps | Quel autre produit obtient-on avec le savon ?
++ Le glycérol
+- Le pétrole | Il n’apparaît pas ici.
+- Le chlore | Il n’apparaît pas ici.
+- Le nylon | C’est un polymère.
+= On l’appelle aussi glycérine : on l’utilise dans les crèmes.
+
+? 1 fabriquer | Pourquoi faut-il porter des gants et des lunettes avec la soude ?
++ Elle brûle la peau et les yeux
+- Elle sent mauvais | Ce n’est pas le danger principal.
+- Elle tache les habits | Ce n’est pas le danger principal.
+- Ce n’est pas nécessaire | Une projection peut rendre aveugle.
+= C’est un produit corrosif : en cas de contact, rincez longtemps à l’eau.
+
+? 2 structure | Quelle partie de la molécule de savon s’accroche à la graisse ?
++ La longue chaîne carbonée
+- La tête \(\mathrm{COO^-}\) | Elle préfère l’eau.
+- L’ion \(\mathrm{Na^+}\) | Il reste dans l’eau.
+- Aucune | Le savon ne pourrait pas nettoyer.
+= La queue est hydrophobe, la tête est hydrophile.
+
+? 2 action | Qu’est-ce qu’une micelle ?
++ Un groupe de molécules de savon autour d’une goutte de graisse
+- Une bulle d’air | Ce n’est pas la définition.
+- Un microbe | Le savon aide à l’enlever.
+- Un grain de sable | Ce n’est pas la définition.
+= L’eau de rinçage emporte la graisse ainsi entourée.
+
+? 2 limites | Dans une eau dure, le savon :
++ mousse mal
+- mousse beaucoup plus | C’est l’inverse.
+- devient un acide | Il reste basique.
+- explose | Il n’y a pas de danger de ce type.
+= Les ions calcium et magnésium forment un dépôt avec le savon.
+
+? 2 corps | À quoi sert l’eau salée à la fin de la fabrication ?
++ À faire précipiter le savon
+- À donner du goût | Le savon ne se mange pas.
+- À refroidir le four | Ce n’est pas son rôle.
+- À fabriquer la graisse | Elle est là depuis le début.
+= C’est le relargage : le savon est peu soluble dans l’eau salée.
+
+? 2 limites | Le pH d’une eau savonneuse est environ :
++ 9 à 10
+- 2 | Ce serait très acide, comme le jus de citron.
+- 7 | Ce serait neutre.
+- 5 | Ce serait un peu acide.
+= Le savon est légèrement basique.
+
+? 3 fabriquer | Combien de moles de soude faut-il pour une mole de triglycéride ?
+N 3
+= Un triglycéride contient trois fonctions ester : il faut une mole de soude pour chacune.
+
+? 3 vocab | Quelle est la différence entre hydrolyse et saponification d’un ester ?
++ La saponification est totale, l’hydrolyse par l’eau est limitée
+- L’hydrolyse est totale, la saponification est limitée | C’est l’inverse.
+- Il n’y en a pas | L’une utilise l’eau, l’autre une base forte.
+- La saponification forme un plastique | Elle forme un carboxylate et un alcool.
+= Avec la soude, tout l’ester peut réagir.
+
+@chapitre lessives | Lessives, antiseptiques et désinfectants | fiches/l2-physique/c4-lessives-antiseptiques.html |  | 
+@notion produits | Les produits d’hygiène | Produits d'hygiène
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion lessives | Les lessives | 1. Les lessives
+@notion antiseptiques | Les antiseptiques | 2. Antiseptiques
+@notion desinfectants | Les désinfectants | 3. Désinfectants
+@notion precautions | Les précautions | 4. Précautions
+
+? 1 vocab | Un antiseptique s’utilise sur :
++ la peau et les plaies
+- le carrelage | On y met un désinfectant.
+- le moteur d’une voiture | Ce n’est pas son usage.
+- les murs | On y met un désinfectant.
+= Il agit contre les microbes sur un tissu vivant.
+
+? 1 vocab | Un désinfectant s’utilise sur :
++ les objets et les surfaces
+- une plaie ouverte | Il peut brûler la peau.
+- les yeux | C’est dangereux.
+- la nourriture prête à manger | Il peut intoxiquer.
+= Exemple : l’eau de Javel sur le sol des toilettes.
+
+? 1 precautions | Peut-on mélanger l’eau de Javel avec un produit acide ?
++ Non, jamais : un gaz toxique se forme
+- Oui, le mélange nettoie mieux | Il peut tuer dans une pièce fermée.
+- Oui, avec de l’eau chaude | La chaleur n’enlève pas le danger.
+- Oui, en petite quantité | Même un peu de gaz est dangereux.
+= Il se dégage du dichlore. Un détartrant ou du vinaigre sont des acides.
+
+? 1 produits | Lequel est un antiseptique ?
++ L’alcool à 70 %
+- L’eau de Javel | C’est un désinfectant.
+- La lessive | C’est un détergent.
+- Le sable | Il ne tue pas les microbes.
+= La Bétadine et l’eau oxygénée diluée en sont d’autres.
+
+? 1 lessives | À quoi servent les enzymes d’une lessive ?
++ À détruire certaines taches
+- À parfumer le linge | C’est le rôle du parfum.
+- À colorer le linge | Ce n’est pas leur rôle.
+- À chauffer l’eau | C’est la machine qui chauffe.
+= Elles attaquent les taches de sang, d’œuf ou de sauce.
+
+? 2 lessives | Quel avantage une lessive a-t-elle sur le savon ?
++ Elle nettoie bien même en eau dure
+- Elle ne contient aucun produit chimique | Elle en contient plusieurs.
+- Elle se mange | Elle est toxique.
+- Elle n’a pas besoin d’eau | Il faut de l’eau.
+= Ses tensioactifs ne forment pas de dépôt avec le calcaire.
+
+? 2 lessives | Pourquoi a-t-on limité les phosphates dans les lessives ?
++ Ils font pousser trop d’algues dans l’eau
+- Ils coûtent trop cher | Ce n’est pas la raison principale.
+- Ils sentent mauvais | Ce n’est pas la raison.
+- Ils rendent le linge noir | Ce n’est pas vrai.
+= Ces algues prennent l’oxygène et les poissons meurent : c’est l’eutrophisation.
+
+? 2 desinfectants | L’eau de Javel est :
++ un oxydant
+- un acide fort | Elle est basique.
+- un corps gras | Elle ne contient pas de graisse.
+- un métal | C’est une solution.
+= L’ion hypochlorite \(\mathrm{ClO^-}\) détruit les microbes et les couleurs.
+
+? 2 vocab | On dilue 10 fois une solution. Sa concentration est :
++ divisée par 10
+- multipliée par 10 | On ajoute de l’eau : elle devient moins concentrée.
+- inchangée | Le même produit est réparti dans plus d’eau.
+- nulle | Il reste du produit.
+= Le volume est multiplié par 10.
+
+? 2 vocab | On prélève 20 mL de solution à 5 g/L et on complète à 100 mL. Quelle est la nouvelle concentration, en g/L ?
+N 1
+= \(C_1V_1 = C_2V_2\) : \(5 \times 20 \div 100 = 1\).
+
+? 3 antiseptiques | Pourquoi l’alcool à 70 % agit-il mieux que l’alcool pur ?
++ L’eau l’aide à pénétrer dans les microbes
+- L’alcool pur est gelé | Il est liquide.
+- L’alcool pur n’existe pas | On en trouve en laboratoire.
+- L’eau tue les microbes toute seule | Elle ne suffit pas.
+= L’alcool pur s’évapore vite et fige seulement la surface.
+
+? 3 precautions | Que faire si un enfant boit de l’eau de Javel ?
++ Appeler tout de suite les secours, sans le faire vomir
+- Le faire vomir | Le produit brûlerait la gorge une seconde fois.
+- Attendre de voir | Chaque minute compte.
+- Lui donner un produit acide | Un gaz toxique peut se former.
+= Gardez la bouteille pour la montrer. Rangez ces produits hors de portée des enfants.
+
+@chapitre pollution | La pollution de l’air et de l’eau | fiches/l2-physique/c5-pollution-air-eau.html |  | 
+@notion causes | Causes et effets | Causes et effets
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion air | La pollution de l’air | 1. La pollution de l'air
+@notion pluies | Les pluies acides | 2. Les pluies acides
+@notion eau | La pollution de l’eau | 3. La pollution de l'eau
+@notion agir | Agir | 4. Agir
+
+? 1 air | Quel gaz est le principal responsable du réchauffement climatique ?
++ Le dioxyde de carbone
+- Le dioxygène | C’est le gaz que nous respirons.
+- Le diazote | Il forme la plus grande partie de l’air.
+- L’hélium | Ce n’est pas un gaz à effet de serre.
+= Il vient surtout de la combustion du pétrole, du charbon et du gaz.
+
+? 1 causes | Quel gaz très toxique se forme quand un feu manque d’air ?
++ Le monoxyde de carbone
+- Le dioxygène | C’est lui qui manque.
+- La vapeur d’eau | Elle n’est pas toxique.
+- Le diazote | Il ne vient pas de ce feu.
+= Il n’a ni odeur ni couleur. Ne faites jamais brûler de charbon dans une pièce fermée.
+
+? 1 vocab | Qu’est-ce qu’une station d’épuration ?
++ Un lieu où l’on nettoie les eaux usées
+- Une station d’essence | On y vend du carburant.
+- Un barrage | Il retient l’eau.
+- Une usine de savon | Ce n’est pas la définition.
+= L’eau est traitée avant d’être rejetée.
+
+? 1 pluies | Une pluie est dite acide quand son pH est :
++ inférieur à 5,6
+- supérieur à 7 | Elle serait basique.
+- égal à 7 | C’est le pH de l’eau pure.
+- égal à 14 | Ce serait très basique.
+= Une pluie normale a déjà un pH d’environ 5,6 à cause du \(\mathrm{CO_2}\) dissous.
+
+? 1 agir | Quelle action réduit la pollution de l’air en ville ?
++ Développer les transports en commun
+- Brûler les ordures dans la rue | La fumée est toxique.
+- Laisser tourner les moteurs à l’arrêt | On pollue pour rien.
+- Couper les arbres | Ils aident à nettoyer l’air.
+= Moins de voitures, moins de gaz et de particules.
+
+? 2 pluies | Quels gaz sont à l’origine des pluies acides ?
++ Le dioxyde de soufre et les oxydes d’azote
+- Le dioxygène et le diazote | Ce sont les gaz normaux de l’air.
+- L’hélium et le néon | Ils ne réagissent presque pas.
+- Le dihydrogène et le méthane | Ils ne donnent pas ces acides.
+= Ils donnent de l’acide sulfurique et de l’acide nitrique.
+
+? 2 vocab | L’ozone près du sol se forme dans l’air à partir d’autres gaz. C’est un polluant :
++ secondaire
+- primaire | Un polluant primaire sort directement de la source.
+- naturel et sans danger | Il irrite les poumons.
+- solide | C’est un gaz.
+= Le soleil et les gaz des voitures participent à sa formation.
+
+? 2 eau | Trop d’engrais arrivent dans un lac. Que se passe-t-il d’abord ?
++ Les algues se multiplient
+- L’eau devient plus claire | Elle devient verte.
+- Les poissons se multiplient | Ils finissent par manquer d’oxygène.
+- Le lac gèle | Ce n’est pas lié.
+= Ensuite, leur décomposition consomme l’oxygène de l’eau.
+
+? 2 causes | Quel effet la pluie acide a-t-elle sur une statue en calcaire ?
++ Elle la ronge
+- Elle la rend plus solide | L’acide attaque le calcaire.
+- Elle la colore en bleu | Ce n’est pas l’effet.
+- Aucun | La réaction est réelle, même si elle est lente.
+= Le calcaire réagit avec les acides en donnant du \(\mathrm{CO_2}\).
+
+? 2 agir | La limite pour les nitrates dans l’eau potable est 50 mg/L. Une eau contient 0,08 g/L. Est-elle conforme ?
++ Non, car 0,08 g/L = 80 mg/L
+- Oui, car 0,08 est plus petit que 50 | Il faut la même unité.
+- Oui, car 0,08 g/L = 8 mg/L | 1 g = 1 000 mg.
+- On ne peut pas comparer | On convertit.
+= 80 mg/L dépasse 50 mg/L.
+
+? 3 vocab | Quelle est la différence entre l’effet de serre et le trou de la couche d’ozone ?
++ Le premier garde la chaleur, le second laisse passer des rayons UV
+- C’est le même problème | Les causes et les effets sont différents.
+- Le premier refroidit la Terre | Il la réchauffe.
+- Le second vient du \(\mathrm{CO_2}\) | Il vient surtout de gaz chlorés, les CFC.
+= Beaucoup de copies les confondent.
+
+? 3 pluies | On passe d’un pH 5 à un pH 4. La concentration en ions \(\mathrm{H_3O^+}\) est :
++ multipliée par 10
+- divisée par 10 | Un pH plus petit veut dire plus acide.
+- multipliée par 1,25 | L’échelle de pH n’est pas proportionnelle.
+- augmentée de 1 | Ce n’est pas une addition.
+= \([\mathrm{H_3O^+}] = 10^{-pH}\).
+
+@chapitre electricite | Production et transport de l’électricité | fiches/l2-physique/p1-production-transport-electricite.html | exercices/pc-l1l2-ch03.html | TF EN
+@notion chaine | La chaîne électrique | Chaîne électrique
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion produire | Produire l’électricité | 1. Produire de l'électricité
+@notion transfo | Le transformateur | 2. Le transformateur
+@notion transporter | Transporter | 3. Transporter à haute tension
+@notion securite | La sécurité | 4. Utiliser en sécurité
+
+? 1 produire | Quel appareil transforme un mouvement en électricité dans une centrale ?
++ L’alternateur
+- Le transformateur | Il change seulement la tension.
+- L’ampoule | Elle utilise l’électricité.
+- Le disjoncteur | Il protège l’installation.
+= Un aimant tourne devant une bobine.
+
+? 1 produire | Laquelle est une source d’énergie renouvelable ?
++ Le soleil
+- Le charbon | Il a fallu des millions d’années pour le former.
+- Le pétrole | Ses réserves s’épuisent.
+- Le gaz naturel | Ses réserves s’épuisent.
+= Le vent et l’eau des barrages en sont aussi.
+
+? 1 transfo | À quoi sert un transformateur ?
++ À augmenter ou à diminuer une tension alternative
+- À créer de l’énergie | L’énergie ne se crée pas.
+- À stocker l’électricité | C’est le rôle d’une batterie.
+- À mesurer le courant | C’est le rôle de l’ampèremètre.
+= Il est fait de deux bobines sur un noyau de fer.
+
+? 1 securite | Que ne faut-il jamais faire ?
++ Toucher un appareil électrique avec les mains mouillées
+- Couper le courant avant une réparation | C’est au contraire obligatoire.
+- Brancher un appareil à la terre | Cela protège.
+- Remplacer un fil dénudé | C’est une bonne chose, courant coupé.
+= L’eau aide le courant à traverser le corps.
+
+? 1 chaine | Quelle est la tension du secteur dans les maisons au Sénégal ?
++ 230 V
+- 12 V | C’est la tension d’une batterie de voiture.
+- 1,5 V | C’est la tension d’une petite pile.
+- 30 000 V | C’est une tension de ligne.
+= À la fréquence de 50 Hz. Cette tension peut tuer.
+
+? 2 transfo | Un transformateur a 100 spires au primaire et 1 000 au secondaire. Il est :
++ élévateur
+- abaisseur | Il y a plus de spires au secondaire.
+- isolant | On cherche s’il élève ou abaisse la tension.
+- sans effet | Les nombres de spires sont différents.
+= La tension est multipliée par 10.
+
+? 2 transfo | \(N_1 = 1\,000\), \(N_2 = 50\), \(U_1 = 240\) V. Combien vaut \(U_2\), en volts ?
+N 12
+= \(U_2 = 240 \times \frac{50}{1\,000} = 12\) V.
+
+? 2 transporter | Pourquoi transporte-t-on l’électricité à haute tension ?
++ Pour réduire les pertes dans les câbles
+- Pour aller plus vite | La vitesse n’est pas la raison.
+- Pour éclairer les campagnes la nuit | Les câbles n’éclairent pas.
+- Parce que c’est sans danger | C’est au contraire très dangereux.
+= Pour la même puissance, l’intensité est plus faible.
+
+? 2 transporter | Une ligne de résistance 10 Ω est parcourue par 5 A. Quelle puissance est perdue, en watts ?
+N 250
+= \(P = RI^2 = 10 \times 25\).
+
+? 2 vocab | Qu’est-ce que l’effet Joule ?
++ L’échauffement d’un conducteur traversé par un courant
+- Le bruit d’un moteur | Ce n’est pas la définition.
+- La lumière du soleil | Ce n’est pas la définition.
+- La panne d’un appareil | Ce n’est pas la définition.
+= Utile dans un fer à repasser, gênant dans une ligne.
+
+? 3 transporter | On multiplie la tension par 10, à puissance égale. Les pertes sont :
++ divisées par 100
+- divisées par 10 | L’intensité est divisée par 10, mais elle est au carré.
+- multipliées par 10 | Elles diminuent.
+- inchangées | L’intensité change.
+= \(I\) est divisée par 10, donc \(RI^2\) par \(10^2\).
+
+? 3 transfo | Pourquoi un transformateur ne marche-t-il pas avec une pile ?
++ La pile donne un courant continu
+- La pile est trop petite | Même une grosse batterie ne marcherait pas.
+- La pile n’a pas de fils | On peut en ajouter.
+- La pile est froide | La température n’est pas la raison.
+= Il faut un courant qui varie pour créer une tension dans la seconde bobine.
+
+@chapitre nucleaire | L’énergie nucléaire et la radioactivité | fiches/l2-physique/p2-energie-nucleaire.html | exercices/pc-l1l2-ch04.html | NU
+@notion types | Les désintégrations | Les trois types de désintégration
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion noyau | Le noyau | 1. Le noyau et la radioactivité
+@notion loi | La décroissance | 2. La loi de décroissance
+@notion fission | Fission et fusion | 3. Fission et fusion
+@notion risques | Avantages et risques | 4. Énergie, avantages et risques
+
+? 1 noyau | De quoi le noyau d’un atome est-il formé ?
++ De protons et de neutrons
+- D’électrons | Ils tournent autour du noyau.
+- De molécules | Elles sont faites d’atomes.
+- De photons | Ce sont des grains de lumière.
+= On les appelle les nucléons.
+
+? 1 noyau | Le noyau \(^{14}_{6}\mathrm{C}\) contient combien de neutrons ?
+N 8
+= \(A - Z = 14 - 6\).
+
+? 1 vocab | Que sont deux isotopes ?
++ Des noyaux avec autant de protons, mais pas autant de neutrons
+- Des noyaux avec autant de neutrons, mais pas autant de protons | Ce seraient deux éléments différents.
+- Deux molécules identiques | On parle de noyaux.
+- Deux électrons | On parle de noyaux.
+= Exemple : carbone 12 et carbone 14.
+
+? 1 types | La particule α est un noyau :
++ d’hélium
+- d’uranium | Il est beaucoup plus gros.
+- de carbone | Il a 6 protons.
+- de fer | Il a 26 protons.
+= \(^{4}_{2}\mathrm{He}\) : deux protons et deux neutrons.
+
+? 1 fission | Un noyau lourd se casse en deux noyaux plus légers. C’est :
++ une fission
+- une fusion | Deux noyaux légers s’unissent.
+- une dissolution | C’est un mélange dans un liquide.
+- une évaporation | C’est un changement d’état.
+= C’est la réaction des centrales nucléaires.
+
+? 2 vocab | La demi-vie d’un échantillon est 8 jours. Quelle fraction reste-t-il après 16 jours ?
++ Un quart
+- Rien | On divise par 2 à chaque fois.
+- La moitié | Ce serait après 8 jours.
+- Un huitième | Ce serait après 24 jours.
+= Deux demi-vies : \(\frac{1}{2} \times \frac{1}{2}\).
+
+? 2 loi | On part de 800 noyaux. Combien en reste-t-il après 3 demi-vies ?
+N 100
+= 800, puis 400, puis 200, puis 100.
+
+? 2 noyau | Le radium se désintègre : \({}^{226}_{88}\mathrm{Ra} \to {}^{A}_{Z}\mathrm{Rn} + {}^{4}_{2}\mathrm{He}\). Combien vaut \(A\) ?
+N 222
+= Conservation du nombre de masse : \(226 = A + 4\).
+
+? 2 fission | Quelle réaction fait briller le Soleil ?
++ La fusion
+- La fission | Elle casse des noyaux lourds.
+- La combustion | Il n’y a pas de feu avec du dioxygène.
+- La saponification | C’est une réaction chimique.
+= Des noyaux d’hydrogène s’unissent en hélium.
+
+? 2 risques | Quel est un inconvénient des centrales nucléaires ?
++ Elles produisent des déchets radioactifs
+- Elles rejettent beaucoup de \(\mathrm{CO_2}\) | Leur fonctionnement en émet très peu.
+- Elles ne marchent que la nuit | Elles marchent jour et nuit.
+- Elles consomment du pétrole | Elles utilisent de l’uranium.
+= Certains restent dangereux des milliers d’années.
+
+? 3 types | Dans une désintégration \(\beta^-\), que devient le nombre de protons ?
++ Il augmente de 1
+- Il diminue de 1 | C’est le cas de \(\beta^+\).
+- Il diminue de 2 | C’est le cas de la particule α.
+- Il ne change pas | C’est le nombre de masse qui ne change pas.
+= Un neutron devient un proton et un électron est émis.
+
+? 3 vocab | Qu’est-ce qu’une réaction en chaîne ?
++ Les neutrons libérés provoquent d’autres fissions
+- Des atomes attachés par une chaîne | C’est une image.
+- Une réaction très lente | Elle peut être très rapide.
+- Une réaction entre un acide et une base | Elle est chimique.
+= Dans une centrale, on la contrôle ; dans une bombe, non.
+
+@chapitre ondes | Les ondes mécaniques et le son | fiches/l2-physique/p3-signaux-ondes-mecaniques.html | exercices/pc-l1l2-ch04.html | ON
+@notion vitesses | Les vitesses du son | Vitesses du son
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion onde | Qu’est-ce qu’une onde | 1. Qu'est-ce qu'une onde ?
+@notion celerite | Célérité et retard | 2. Célérité et retard
+@notion periodiques | Ondes périodiques | 3. Ondes périodiques
+@notion son | Le son | 4. Le son
+
+? 1 onde | Que transporte une onde ?
++ De l’énergie, sans transporter de matière
+- De l’eau d’une rive à l’autre | L’eau monte et descend sur place.
+- Des objets | Un bouchon ne suit pas la vague.
+- Rien du tout | Elle transporte bien de l’énergie.
+= Un bouchon sur l’eau monte et descend quand la vague passe.
+
+? 1 son | Le son peut-il se propager dans le vide ?
++ Non
+- Oui, plus vite que dans l’air | Il lui faut de la matière.
+- Oui, mais lentement | Il lui faut de la matière.
+- Seulement la nuit | L’heure n’y change rien.
+= Une onde mécanique a besoin d’un milieu : air, eau, métal…
+
+? 1 vitesses | Quelle est à peu près la vitesse du son dans l’air ?
++ 340 m/s
+- 300 000 km/s | C’est la vitesse de la lumière.
+- 3 m/s | C’est la vitesse d’un coureur lent.
+- 1 500 m/s | C’est sa vitesse dans l’eau.
+= C’est pourquoi on voit l’éclair avant d’entendre le tonnerre.
+
+? 1 vocab | Quelle est l’unité de la fréquence ?
++ Le hertz
+- Le mètre | C’est l’unité de la longueur d’onde.
+- La seconde | C’est l’unité de la période.
+- Le watt | C’est l’unité de la puissance.
+= Un hertz, c’est une vibration par seconde.
+
+? 1 celerite | Le tonnerre arrive 3 s après l’éclair. À quelle distance est l’orage, en mètres (v = 340 m/s) ?
+N 1020 ou 1 020
+= \(d = v \times t = 340 \times 3\).
+
+? 2 vocab | La période d’une onde est 0,01 s. Quelle est sa fréquence, en hertz ?
+N 100
+= \(f = \frac{1}{T} = \frac{1}{0{,}01}\).
+
+? 2 periodiques | Une onde a une fréquence de 170 Hz et une célérité de 340 m/s. Quelle est sa longueur d’onde, en mètres ?
+N 2
+= \(\lambda = \frac{v}{f} = \frac{340}{170}\).
+
+? 2 son | Un son plus aigu a :
++ une fréquence plus grande
+- une fréquence plus petite | Il serait plus grave.
+- une amplitude plus grande | Il serait plus fort.
+- une vitesse plus grande | Dans un même milieu, la vitesse ne change pas.
+= Fréquence : grave ou aigu. Amplitude : faible ou fort.
+
+? 2 vitesses | Dans quel milieu le son va-t-il le plus vite ?
++ L’acier
+- L’air | C’est le plus lent des trois.
+- L’eau | Il y va moins vite que dans l’acier.
+- Le vide | Il ne s’y propage pas.
+= Environ 5 000 m/s dans l’acier.
+
+? 2 son | À quoi servent les ultrasons à l’hôpital ?
++ À l’échographie
+- À mesurer la fièvre | On utilise un thermomètre.
+- À faire dormir le malade | Ce n’est pas leur usage.
+- À éclairer la salle | Ce n’est pas de la lumière.
+= Nous ne les entendons pas : plus de 20 000 Hz.
+
+? 3 son | Vous criez devant une falaise et l’écho revient après 2 s. À quelle distance est-elle, en mètres (v = 340 m/s) ?
+N 340
+= Le son fait l’aller et le retour : \(340 \times 2 \div 2\).
+
+? 3 onde | Dans une onde transversale, comment la perturbation se déplace-t-elle ?
++ Perpendiculairement au sens de propagation
+- Dans le sens de propagation | C’est une onde longitudinale, comme le son.
+- En cercle toujours | Ce n’est pas la définition.
+- Elle ne bouge pas | Il n’y aurait pas d’onde.
+= Exemple : une corde que l’on secoue de haut en bas.
+
+@chapitre lumiere | La lumière : réflexion, réfraction, interférences | fiches/l2-physique/p4-lumiere-ondulatoire.html | exercices/pc-l1l2-ch04.html | IL ON
+@notion rayons | Réflexion et réfraction | Au bac L2 : tracer les rayons réfléchi et réfracté
+@notion observer | Diffraction et interférences | Diffraction et interférences : distinguer les observations
+@notion retenir | L’essentiel | À retenir
+@notion couleurs | Les couleurs | Couleurs et longueurs d'onde
+
+? 1 rayons | La lumière rebondit sur un miroir. C’est :
++ la réflexion
+- la réfraction | La lumière passe dans l’autre milieu.
+- la diffraction | La lumière s’étale après une petite ouverture.
+- l’évaporation | C’est un changement d’état.
+= Le rayon reste dans le premier milieu.
+
+? 1 rayons | Un crayon plongé dans l’eau paraît cassé. C’est à cause de :
++ la réfraction
+- la réflexion | La lumière change ici de milieu.
+- la radioactivité | Cela n’a pas de rapport.
+- l’ombre | Ce n’est pas la raison.
+= La lumière change de direction en passant de l’eau à l’air.
+
+? 1 rayons | Un rayon arrive avec un angle d’incidence de 40° sur un miroir. Quel est l’angle de réflexion, en degrés ?
+N 40
+= L’angle de réflexion est égal à l’angle d’incidence.
+
+? 1 retenir | Quelle est la vitesse de la lumière dans le vide ?
++ 300 000 km/s
+- 340 m/s | C’est la vitesse du son dans l’air.
+- 300 km/h | C’est la vitesse d’un train rapide.
+- 1 500 m/s | C’est la vitesse du son dans l’eau.
+= On l’écrit aussi \(3 \times 10^8\) m/s.
+
+? 1 couleurs | Entre quelles longueurs d’onde voyons-nous la lumière ?
++ Environ 400 et 800 nm
+- 20 et 20 000 Hz | Ce sont les fréquences des sons audibles.
+- 1 et 2 m | Ce sont des ondes radio.
+- 0 et 10 nm | Ce sont surtout des rayons X.
+= Du violet au rouge.
+
+? 2 rayons | Un rayon fait 30° avec la surface d’un miroir. Quel est l’angle d’incidence, en degrés ?
+N 60
+= On mesure à partir de la normale : \(90 - 30\).
+
+? 2 observer | Que voit-on sur l’écran dans une expérience d’interférences ?
++ Des bandes claires et sombres qui alternent
+- Une seule tache noire | Il y a aussi de la lumière.
+- Une image du Soleil | Ce n’est pas le résultat.
+- Rien | Des franges apparaissent.
+= Lumière + lumière peut donner de l’obscurité.
+
+? 2 observer | La lumière s’étale après une fente très étroite. C’est :
++ la diffraction
+- la réfraction | Il n’y a pas de changement de milieu.
+- la réflexion | La lumière ne rebondit pas.
+- la fusion | C’est une réaction nucléaire.
+= Plus la fente est étroite, plus l’étalement est grand.
+
+? 2 couleurs | Quelle couleur a la plus grande longueur d’onde ?
++ Le rouge
+- Le violet | C’est la plus petite du visible.
+- Le bleu | Elle est plus petite que celle du vert.
+- Le vert | Elle est au milieu du visible.
+= Violet, bleu, vert, jaune, orange, rouge.
+
+? 2 retenir | Que prouvent les interférences lumineuses ?
++ Que la lumière se comporte comme une onde
+- Que la lumière est un liquide | Ce n’est pas une matière.
+- Que la lumière est immobile | Elle va très vite.
+- Que la lumière est un son | Elle se propage dans le vide.
+= L’effet photoélectrique montre, lui, l’aspect « grains ».
+
+? 3 rayons | Qu’est-ce que la « normale » sur un schéma ?
++ La droite perpendiculaire à la surface au point d’incidence
+- Le rayon le plus lumineux | Ce n’est pas un rayon.
+- La surface du miroir | Elle lui est perpendiculaire.
+- Le rayon réfléchi | La normale n’est pas un rayon.
+= Tous les angles se mesurent à partir d’elle.
+
+? 3 observer | Pour obtenir des interférences, les deux sources doivent être :
++ cohérentes, comme deux fentes éclairées par la même source
+- de couleurs différentes | Leurs ondes ne resteraient pas accordées.
+- deux lampes ordinaires | Leurs ondes changent sans cesse, chacune de son côté.
+- très éloignées | On les met au contraire tout près.
+= C’est le principe des fentes d’Young.
+
+@chapitre photon | L’effet photoélectrique et le photon | fiches/l2-physique/p5-dualite-onde-corpuscule.html |  | PE
+@notion seuil | La longueur d’onde seuil | Au bac L2 : comparer à la longueur d’onde seuil
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion photon | Le photon | 1. Le photon
+@notion effet | L’effet photoélectrique | 2. L'effet photoélectrique
+@notion dualite | Onde et corpuscule | 4. Dualité onde-corpuscule
+
+? 1 vocab | Qu’est-ce qu’un photon ?
++ Un grain d’énergie lumineuse
+- Un grain de sable | Ce n’est pas de la matière ordinaire.
+- Une partie du noyau | Ce sont les protons et les neutrons.
+- Un appareil photo | Le mot a ici un autre sens.
+= La lumière échange son énergie par petits paquets.
+
+? 1 effet | Qu’est-ce que l’effet photoélectrique ?
++ De la lumière arrache des électrons à un métal
+- Un courant éclaire une lampe | C’est l’effet inverse, dans une ampoule.
+- Un métal fond au soleil | C’est un effet de la chaleur.
+- Une photo se colore | Ce n’est pas ce phénomène.
+= Il est utilisé dans des détecteurs de lumière.
+
+? 1 effet | Quel savant a expliqué l’effet photoélectrique en 1905 ?
++ Einstein
+- Newton | Il a vécu au XVIIe siècle.
+- Pasteur | Il a travaillé sur les microbes.
+- Archimède | Il a vécu dans l’Antiquité.
+= Il a reçu le prix Nobel pour ce travail.
+
+? 1 photon | Quelle formule donne l’énergie d’un photon ?
++ \(E = h\nu\)
+- \(E = mgh\) | C’est l’énergie d’un objet en hauteur.
+- \(U = RI\) | C’est la loi d’Ohm.
+- \(P = UI\) | C’est la puissance électrique.
+= \(h\) est la constante de Planck, \(\nu\) la fréquence.
+
+? 1 photon | Quel photon a le plus d’énergie ?
++ Le photon bleu
+- Le photon rouge | Sa fréquence est plus petite.
+- Ils ont tous la même énergie | Elle dépend de la couleur.
+- Le photon orange | Sa fréquence est plus petite que celle du bleu.
+= Plus la longueur d’onde est courte, plus l’énergie est grande.
+
+? 2 seuil | La longueur d’onde seuil d’un métal est 500 nm. Quelle lumière arrache des électrons ?
++ Celle de 420 nm
+- Celle de 600 nm | Ses photons n’ont pas assez d’énergie.
+- Celle de 700 nm | Ses photons n’ont pas assez d’énergie.
+- Toutes | Il y a un seuil.
+= Il faut une longueur d’onde plus petite ou égale au seuil.
+
+? 2 seuil | Une lumière rouge n’arrache pas d’électron. Que se passe-t-il si on la rend deux fois plus forte ?
++ Toujours rien
+- Des électrons sortent | Chaque photon garde la même énergie.
+- Le métal devient bleu | Ce n’est pas l’effet.
+- Les photons deviennent plus énergétiques | Il y en a plus, mais chacun reste pareil.
+= Un seul photon doit avoir assez d’énergie.
+
+? 2 seuil | Une lumière arrache déjà des électrons. Si on augmente son intensité :
++ plus d’électrons sortent
+- les électrons sortent plus vite | Leur énergie dépend de la couleur.
+- rien ne change | Il y a plus de photons.
+- l’effet s’arrête | Il augmente.
+= Plus de photons, donc plus d’électrons arrachés.
+
+? 2 vocab | Qu’est-ce que le travail d’extraction ?
++ L’énergie minimale pour arracher un électron au métal
+- Le travail des mineurs | Le mot a ici un autre sens.
+- La masse du métal | C’est une énergie.
+- La vitesse de la lumière | C’est une énergie.
+= On le note \(W_0\).
+
+? 2 effet | Un photon de 3,1 eV arrive sur un métal dont le travail d’extraction est 2,3 eV. Quelle énergie cinétique l’électron a-t-il au maximum, en eV ?
+N 0,8
+= \(E_c = 3{,}1 - 2{,}3\).
+
+? 3 dualite | Que veut dire « dualité onde-corpuscule » ?
++ La lumière se comporte comme une onde ou comme des grains, selon l’expérience
+- Il y a deux sortes de lumière | C’est la même lumière.
+- La lumière est moitié eau, moitié air | Ce n’est pas de la matière.
+- La lumière est seulement une onde | L’effet photoélectrique montre le contraire.
+= Interférences : onde. Effet photoélectrique : photons.
+
+? 3 photon | \(E(\mathrm{eV}) = \dfrac{1240}{\lambda(\mathrm{nm})}\). Quelle est l’énergie d’un photon de 620 nm, en eV ?
+N 2
+= \(1240 \div 620 = 2\).

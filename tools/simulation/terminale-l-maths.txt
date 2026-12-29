@@ -1,0 +1,738 @@
+# Quiz de la page simulation/ – Terminale S2, maths L. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+# Le chapitre de statistiques est repris de terminale-s2-maths.txt : le corriger là-bas.
+@id terminale-l-maths
+@classe Terminale
+@series L1 L2
+@matiere Mathématiques
+@stats l-maths
+@reprendre terminale-s2-maths : statistiques
+
+@chapitre polynomes | Polynômes, équations et signes | fiches/l/maths/polynomes-signes.html | exercices/maths-l1l2-ch02.html | PO
+@notion racine | Racine et division | 1. Polynôme, racine et division
+@notion horner | Méthode de Hörner | 2. Méthode de Hörner, pas à pas
+@notion signe | Signe d’un produit | 3. Signe d’un produit et multiplicité
+@notion fraction | Fraction et valeur interdite | 4. Fraction rationnelle et valeur interdite
+
+? 1 racine | Quel est le degré de \(P(x) = 2x^3 - 5x + 1\) ?
+N 3
+= C’est le plus grand exposant de \(x\).
+
+? 1 racine | \(P(x) = x^2 - 5x + 6\). Combien vaut \(P(2)\) ?
+N 0
+= \(4 - 10 + 6 = 0\) : 2 est donc une racine de \(P\).
+
+? 1 racine | \(P(3) = 0\). Par quoi peut-on factoriser \(P(x)\) ?
++ \(x - 3\)
+- \(x + 3\) | Ce facteur s’annule en \(-3\).
+- \(3x\) | Ce facteur s’annule en 0.
+- \(x^2 - 3\) | Ce facteur ne s’annule pas en 3.
+= Si \(a\) est une racine, \(P(x) = (x - a)\,Q(x)\).
+
+? 1 signe | Quel est le discriminant de \(x^2 - 5x + 6\) ?
+N 1
+= \(\Delta = b^2 - 4ac = 25 - 24 = 1\).
+
+? 1 fraction | Quelle est la valeur interdite de \(\dfrac{x + 2}{x - 4}\) ?
+N 4
+= Le dénominateur s’annule pour \(x = 4\).
+
+? 2 signe | Quelles sont les solutions de \(x^2 - 5x + 6 = 0\) ?
++ 2 et 3
+- \(-2\) et \(-3\) | Leur somme vaudrait \(-5\), pas 5.
+- 1 et 6 | Leur somme vaut 7.
+- 5 et 6 | Ce sont des coefficients.
+= Somme 5, produit 6.
+
+? 2 signe | Quel est le signe de \((x - 1)(x - 3)\) entre 1 et 3 ?
++ Négatif
+- Positif | Prenez \(x = 2\) : \(1 \times (-1)\).
+- Nul | Il ne s’annule qu’en 1 et en 3.
+- Il change plusieurs fois | Il n’y a pas de racine entre 1 et 3.
+= Un facteur est positif, l’autre négatif.
+
+? 2 signe | Quel est l’ensemble des solutions de \((x - 1)(x - 3) \geq 0\) ?
++ \(]-\infty ; 1] \cup [3 ; +\infty[\)
+- \([1 ; 3]\) | Le produit y est négatif.
+- \(]1 ; 3[\) | Le produit y est strictement négatif.
+- \([3 ; +\infty[\) seulement | Pour \(x = 0\), le produit vaut 3.
+= Le trinôme est positif à l’extérieur des racines, et nul en 1 et en 3.
+
+? 2 horner | On divise \(x^3 - 2x^2 - 5x + 6\) par \(x - 1\). Quel est le quotient ?
++ \(x^2 - x - 6\)
+- \(x^2 - 3x - 8\) | On ajoute à chaque étape le produit par 1, on ne le retranche pas.
+- \(x^2 + x - 6\) | Le deuxième coefficient est \(-2 + 1 = -1\).
+- \(x^2 - 2x - 5\) | Il faut faire les calculs de Hörner.
+= Coefficients : 1, \(-1\), \(-6\), et le reste est 0.
+
+? 2 racine | \(x^2 + 4 = 0\) a-t-elle des solutions réelles ?
++ Non
+- Oui, \(-2\) et 2 | \(2^2 + 4 = 8\).
+- Oui, \(-4\) | \((-4)^2 + 4 = 20\).
+- Oui, une seule | Le discriminant est négatif.
+= Un carré est positif ou nul, donc \(x^2 + 4 \geq 4\).
+
+? 3 horner | \(P(x) = (x - 1)(x^2 - x - 6)\). Quelles sont ses racines ?
++ \(-2\), 1 et 3
+- \(-3\), 1 et 2 | \(x^2 - x - 6\) s’annule en \(-2\) et en 3.
+- 1 seulement | Le second facteur a aussi des racines.
+- 1 et 6 | \(36 - 6 - 6 = 24\).
+= \(x^2 - x - 6 = (x + 2)(x - 3)\).
+
+? 3 signe | Le facteur \((x - 2)^2\) change-t-il le signe d’un produit ?
++ Non, il est toujours positif ou nul
+- Oui, en 2 | Un carré n’est jamais négatif.
+- Oui, partout | Un carré n’est jamais négatif.
+- Seulement si \(x < 0\) | Le carré reste positif.
+= Il annule le produit en 2, mais ne change pas son signe.
+
+@chapitre systemes | Les systèmes d’équations | fiches/l/maths/systemes.html | exercices/maths-l-systemes-equations.html | SY
+@notion methodes | Quelle méthode choisir | Méthodes selon le système
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 vocab | Qu’est-ce que résoudre un système ?
++ Trouver les valeurs qui vérifient toutes les équations
+- Résoudre une seule équation | Il faut les vérifier toutes ensemble.
+- Additionner les inconnues | Ce n’est pas le but.
+- Dessiner une courbe | Un dessin peut aider, sans être obligatoire.
+= La solution d’un système à deux inconnues est un couple \((x ; y)\).
+
+? 1 methodes | \(x + y = 10\) et \(x - y = 4\). Combien vaut \(x\) ?
+N 7
+= On additionne : \(2x = 14\).
+
+? 1 methodes | \(x + y = 10\) et \(x - y = 4\). Combien vaut \(y\) ?
+N 3
+= \(x = 7\), donc \(y = 10 - 7\).
+
+? 1 methodes | \(y = 2x\) et \(x + y = 12\). Quelle est la solution ?
++ \((4 ; 8)\)
+- \((8 ; 4)\) | On aurait \(y = \frac{x}{2}\).
+- \((6 ; 6)\) | \(y\) doit être le double de \(x\).
+- \((3 ; 9)\) | \(y\) serait le triple de \(x\).
+= \(x + 2x = 12\), donc \(x = 4\) et \(y = 8\).
+
+? 1 vocab | On remplace une inconnue par son expression. Quelle est cette méthode ?
++ La substitution
+- La combinaison | On additionne alors des équations.
+- La dérivation | Elle concerne les fonctions.
+- La factorisation | Elle transforme une somme en produit.
+= Elle est commode quand on a déjà \(y = \dots\)
+
+? 2 methodes | 3 cahiers et 2 stylos coûtent 1 900 F ; 1 cahier et 2 stylos coûtent 900 F. Quel est le prix d’un cahier, en francs ?
+N 500
+= On soustrait : 2 cahiers coûtent 1 000 F.
+
+? 2 vocab | Deux droites sont parallèles et distinctes. Combien de solutions a le système ?
+N 0
+= Elles n’ont aucun point commun.
+
+? 2 vocab | \(x + y = 3\) et \(2x + 2y = 6\). Combien y a-t-il de solutions ?
++ Une infinité
+- Aucune | \((1 ; 2)\) convient par exemple.
+- Une seule | \((1 ; 2)\) et \((3 ; 0)\) conviennent toutes les deux.
+- Deux | Il y en a bien plus.
+= La seconde équation est le double de la première : c’est la même droite.
+
+? 2 pieges | Dans un système avec \(\ln x\), quelle condition faut-il écrire d’abord ?
++ \(x > 0\)
+- \(x \neq 0\) | Un nombre négatif n’a pas de logarithme non plus.
+- \(x \geq 0\) | \(\ln 0\) n’existe pas.
+- \(x < 0\) | C’est l’inverse.
+= Le logarithme n’existe que pour les nombres strictement positifs.
+
+? 2 methodes | Comment résout-on un système de trois équations à trois inconnues ?
++ On élimine une inconnue à la fois, puis on remonte
+- On résout chaque équation seule | Une équation seule ne suffit pas.
+- On choisit des nombres au hasard | Ce n’est pas une méthode.
+- On garde seulement deux équations | La solution doit vérifier les trois.
+= C’est la méthode du pivot de Gauss.
+
+? 3 methodes | \(\ln x + \ln y = \ln 6\) et \(x + y = 5\). Quelle est une solution ?
++ \((2 ; 3)\)
+- \((1 ; 4)\) | Le produit vaut 4, pas 6.
+- \((6 ; -1)\) | \(\ln(-1)\) n’existe pas.
+- \((1 ; 6)\) | La somme vaut 7.
+= \(xy = 6\) et \(x + y = 5\).
+
+? 3 pieges | Que faut-il faire à la fin de la résolution ?
++ Vérifier la solution dans toutes les équations
+- Vérifier dans la première seulement | Elle peut être fausse dans une autre.
+- Changer les signes | Ce serait une erreur.
+- Rien | Une vérification évite beaucoup d’erreurs.
+= On remplace \(x\) et \(y\) par les valeurs trouvées.
+
+@chapitre composees | Fonctions composées et domaines | fiches/l/maths/fonctions-composees.html | exercices/maths-l-fonctions-composees.html | 
+@notion conditions | Les conditions d’existence | Conditions d'existence usuelles
+@notion calculer | Calculer une composée | 1. Calculer une composée
+@notion domaine | Trouver le domaine | 2. Trouver le domaine
+@notion derivee | Dérivée d’une composée | 3. Dérivée d'une composée
+
+? 1 calculer | \(f(x) = x + 1\) et \(g(x) = x^2\). Combien vaut \((g \circ f)(2)\) ?
+N 9
+= \(f(2) = 3\), puis \(g(3) = 9\).
+
+? 1 calculer | \(f(x) = x + 1\) et \(g(x) = x^2\). Combien vaut \((f \circ g)(2)\) ?
+N 5
+= \(g(2) = 4\), puis \(f(4) = 5\).
+
+? 1 calculer | Pour calculer \((g \circ f)(x)\), par quelle fonction commence-t-on ?
++ Par \(f\)
+- Par \(g\) | On lit \(g(f(x))\) : \(f\) agit en premier sur \(x\).
+- Par la plus simple | L’ordre est imposé.
+- Par la plus grande | L’ordre est imposé.
+= La fonction la plus proche de \(x\) agit en premier.
+
+? 1 conditions | Pour quelles valeurs \(\sqrt{x - 3}\) existe-t-il ?
++ \(x \geq 3\)
+- \(x > 0\) | Pour \(x = 1\), on aurait \(\sqrt{-2}\).
+- \(x \leq 3\) | Pour \(x = 0\), on aurait \(\sqrt{-3}\).
+- Tous les réels | Il faut un nombre positif ou nul sous la racine.
+= \(x - 3 \geq 0\).
+
+? 1 conditions | Pour quelles valeurs \(\ln(x - 1)\) existe-t-il ?
++ \(x > 1\)
+- \(x \geq 1\) | \(\ln 0\) n’existe pas.
+- \(x > 0\) | Pour \(x = 0{,}5\), on aurait \(\ln(-0{,}5)\).
+- \(x \neq 1\) | Pour \(x = 0\), on aurait \(\ln(-1)\).
+= \(x - 1 > 0\).
+
+? 2 conditions | Quel est le domaine de \(\dfrac{1}{x^2 - 4}\) ?
++ Tous les réels sauf \(-2\) et 2
+- Tous les réels sauf 4 | \(4^2 - 4 = 12\), ce n’est pas nul.
+- Tous les réels sauf 2 | \(-2\) annule aussi le dénominateur.
+- \(x > 2\) | \(x = 0\) convient aussi.
+= \(x^2 = 4\) donne \(x = -2\) ou \(x = 2\).
+
+? 2 calculer | \(f(x) = 2x\) et \(g(x) = x + 3\). Quelle est l’expression de \((g \circ f)(x)\) ?
++ \(2x + 3\)
+- \(2x + 6\) | C’est \((f \circ g)(x) = 2(x + 3)\).
+- \(2x^2 + 6x\) | C’est un produit, pas une composée.
+- \(3x + 3\) | C’est une somme.
+= \(g(2x) = 2x + 3\).
+
+? 2 derivee | Quelle est la dérivée de \(\ln(3x + 1)\) ?
++ \(\dfrac{3}{3x + 1}\)
+- \(\dfrac{1}{3x + 1}\) | Il manque la dérivée de \(3x + 1\).
+- \(\dfrac{3}{x}\) | Il faut garder \(3x + 1\) au dénominateur.
+- \(3\ln(3x + 1)\) | La dérivée de \(\ln u\) est \(\frac{u'}{u}\).
+= \((\ln u)' = \frac{u'}{u}\) avec \(u = 3x + 1\).
+
+? 2 derivee | Quelle est la dérivée de \(e^{2x}\) ?
++ \(2e^{2x}\)
+- \(e^{2x}\) | Il manque la dérivée de \(2x\).
+- \(2x\,e^{2x}\) | On multiplie par 2, pas par \(2x\).
+- \(e^{2}\) | \(e^{2x}\) dépend de \(x\).
+= \((e^u)' = u'e^u\).
+
+? 2 domaine | L’ordre compte-t-il dans une composée ?
++ Oui, \(g \circ f\) et \(f \circ g\) sont en général différentes
+- Non, jamais | Essayez \(x + 1\) et \(x^2\) avec \(x = 2\) : on trouve 9 et 5.
+- Seulement avec \(\ln\) | C’est vrai pour beaucoup de fonctions.
+- Non, car le produit est commutatif | Ce n’est pas un produit.
+= Mettre ses chaussettes puis ses chaussures n’est pas pareil que l’inverse.
+
+? 3 domaine | \(f(x) = x^2 - 1\) et \(g(x) = \sqrt{x}\). Pour quel nombre \((g \circ f)(x)\) n’existe-t-il pas ?
++ 0
+- 1 | \(\sqrt{0} = 0\) existe.
+- 2 | \(\sqrt{3}\) existe.
+- \(-3\) | \(\sqrt{8}\) existe.
+= \(f(0) = -1\), et \(\sqrt{-1}\) n’existe pas dans les réels.
+
+? 3 derivee | Quelle est la dérivée de \((2x + 1)^3\) ?
++ \(6(2x + 1)^2\)
+- \(3(2x + 1)^2\) | Il manque la dérivée de \(2x + 1\).
+- \(6x^2\) | On garde la parenthèse.
+- \(2(2x + 1)^3\) | L’exposant doit baisser d’une unité.
+= \((u^3)' = 3u'u^2\) avec \(u' = 2\).
+
+@chapitre exp-ln | Exponentielle et logarithme | fiches/l/maths/exp-log.html | exercices/maths-l1l2-ch05.html | EQ
+@notion valeurs | Valeurs et règles | Valeurs et règles à connaître
+@notion proprietes | Les propriétés | 1. Propriétés algébriques
+@notion equations | Équations et inéquations | 2. Équations et inéquations
+@notion changement | Changement de variable | 3. Changement de variable
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 valeurs | Combien vaut \(\ln 1\) ?
+N 0
+= \(e^0 = 1\), donc \(\ln 1 = 0\).
+
+? 1 valeurs | Combien vaut \(\ln(e^3)\) ?
+N 3
+= \(\ln\) et l’exponentielle se défont l’une l’autre.
+
+? 1 proprietes | \(\ln 2 + \ln 5\) est égal à :
++ \(\ln 10\)
+- \(\ln 7\) | On multiplie, on n’additionne pas les nombres.
+- \(\ln 2 \times \ln 5\) | La somme des ln donne le ln du produit.
+- 7 | Il ne faut pas supprimer les ln.
+= \(\ln a + \ln b = \ln(ab)\).
+
+? 1 proprietes | \(e^2 \times e^3\) est égal à :
++ \(e^5\)
+- \(e^6\) | On additionne les exposants.
+- \(2e^5\) | Il n’y a pas de facteur 2.
+- \(e^{23}\) | On additionne les exposants.
+= \(e^a e^b = e^{a+b}\).
+
+? 1 equations | Quelle est la solution de \(e^x = 5\) ?
++ \(\ln 5\)
+- \(e^5\) | On prend le logarithme, pas l’exponentielle.
+- \(\dfrac{5}{e}\) | \(e^x\) n’est pas \(e \times x\).
+- 5 | \(e^5 \approx 148\).
+= On prend \(\ln\) des deux côtés.
+
+? 2 equations | Quelle est la solution de \(\ln x = 2\) ?
++ \(e^2\)
+- \(\ln 2\) | On prend l’exponentielle des deux côtés.
+- \(2e\) | \(\ln(2e) = \ln 2 + 1\).
+- 100 | Ce serait avec le logarithme décimal.
+= \(x = e^2 \approx 7{,}39\).
+
+? 2 equations | \(\ln(x - 1) = 0\). Combien vaut \(x\) ?
+N 2
+= \(x - 1 = e^0 = 1\).
+
+? 2 pieges | L’équation \(e^x = -3\) a :
++ aucune solution
+- une solution : \(\ln(-3)\) | \(\ln(-3)\) n’existe pas.
+- une solution : \(-\ln 3\) | \(e^{-\ln 3} = \frac{1}{3}\).
+- deux solutions | \(e^x\) est toujours positif.
+= Une exponentielle est toujours strictement positive.
+
+? 2 proprietes | \(\ln 8\) est égal à :
++ \(3\ln 2\)
+- \(8\ln 1\) | Cela vaut 0.
+- \(\ln 2 + 3\) | L’exposant 3 multiplie, il ne s’ajoute pas.
+- \(\ln 4 \times \ln 2\) | Ce serait une somme : \(\ln 4 + \ln 2\).
+= \(8 = 2^3\), donc \(\ln 8 = 3\ln 2\).
+
+? 2 equations | Quelles sont les solutions de \(\ln x < 0\) ?
++ \(0 < x < 1\)
+- \(x < 0\) | \(\ln x\) n’existe pas pour \(x \leq 0\).
+- \(x < 1\) | Il faut aussi \(x > 0\).
+- \(x > 1\) | \(\ln x\) y est positif.
+= \(\ln x < \ln 1\), avec \(x > 0\).
+
+? 3 changement | \(e^{2x} - 3e^x + 2 = 0\). Quelles sont les solutions ?
++ 0 et \(\ln 2\)
+- 1 et 2 | Ce sont les valeurs de \(X = e^x\), pas de \(x\).
+- 0 et 2 | \(e^x = 2\) donne \(x = \ln 2\).
+- \(\ln 3\) et 2 | Vérifiez avec \(X^2 - 3X + 2 = 0\).
+= \(X = e^x\) : \(X = 1\) ou \(X = 2\), donc \(x = 0\) ou \(x = \ln 2\).
+
+? 3 pieges | \(\ln x + \ln(x - 2) = \ln 3\). Quelle est la solution ?
++ 3
+- \(-1\) | \(\ln(-1)\) n’existe pas.
+- \(-1\) et 3 | Il faut \(x > 2\).
+- 5 | \(5 \times 3 = 15\), pas 3.
+= \(x(x - 2) = 3\) donne 3 ou \(-1\), mais il faut \(x > 2\).
+
+@chapitre limites | Limites et asymptotes | fiches/l/maths/limites-asymptotes.html | exercices/maths-l1l2-ch03.html | FO
+@notion connaitre | Les limites à connaître | Limites à connaître
+@notion calculer | Calculer une limite | 1. Calculer une limite
+@notion interpreter | Les asymptotes | 2. Interpréter : asymptotes
+@notion croissances | Croissances comparées | 3. Croissances comparées
+
+? 1 connaitre | Quelle est la limite de \(\dfrac{1}{x}\) quand \(x \to +\infty\) ?
+N 0
+= Plus \(x\) est grand, plus \(\frac{1}{x}\) est proche de 0.
+
+? 1 connaitre | Quelle est la limite de \(e^x\) quand \(x \to -\infty\) ?
++ 0
+- \(-\infty\) | \(e^x\) est toujours positif.
+- \(+\infty\) | C’est la limite en \(+\infty\).
+- 1 | C’est la valeur en 0.
+= La courbe se rapproche de l’axe des abscisses.
+
+? 1 connaitre | Quelle est la limite de \(\ln x\) quand \(x \to 0^+\) ?
++ \(-\infty\)
+- 0 | C’est la valeur de \(\ln 1\).
+- \(+\infty\) | C’est la limite en \(+\infty\).
+- 1 | C’est la valeur de \(\ln e\).
+= La droite \(x = 0\) est asymptote verticale.
+
+? 1 interpreter | \(f(x) \to 2\) quand \(x \to +\infty\). Quelle est l’asymptote ?
++ La droite horizontale \(y = 2\)
+- La droite verticale \(x = 2\) | Il faudrait une limite infinie en 2.
+- La droite \(y = 2x\) | Elle n’est pas horizontale.
+- Il n’y en a pas | Une limite finie à l’infini en donne une.
+= La courbe se rapproche de la hauteur 2.
+
+? 1 interpreter | \(f(x) \to +\infty\) quand \(x \to 3\). Quelle est l’asymptote ?
++ La droite verticale \(x = 3\)
+- La droite horizontale \(y = 3\) | Il faudrait \(f(x) \to 3\) à l’infini.
+- La droite \(y = x + 3\) | Ce serait une asymptote oblique.
+- Il n’y en a pas | Une limite infinie en un nombre en donne une.
+= La courbe monte le long de cette droite.
+
+? 2 calculer | Quelle est la limite de \(\dfrac{2x + 1}{x - 3}\) quand \(x \to +\infty\) ?
+N 2
+= On garde les termes de plus haut degré : \(\frac{2x}{x} = 2\).
+
+? 2 calculer | Quelle est la limite de \(x^2 - 5x\) quand \(x \to +\infty\) ?
++ \(+\infty\)
+- \(-\infty\) | \(x^2\) l’emporte sur \(5x\).
+- 0 | Les deux termes ne se compensent pas.
+- \(-5\) | C’est un coefficient.
+= \(x^2\left(1 - \frac{5}{x}\right)\) : le terme de plus haut degré gagne.
+
+? 2 interpreter | Quelle est l’asymptote verticale de \(\dfrac{2x + 1}{x - 3}\) ?
++ \(x = 3\)
+- \(x = -3\) | Le dénominateur s’annule en 3.
+- \(y = 2\) | C’est l’asymptote horizontale.
+- \(x = 2\) | Le dénominateur n’y est pas nul.
+= Le dénominateur s’annule en 3, mais pas le numérateur.
+
+? 2 croissances | Quelle est la limite de \(\dfrac{\ln x}{x}\) quand \(x \to +\infty\) ?
+N 0
+= \(x\) grandit beaucoup plus vite que \(\ln x\).
+
+? 2 croissances | Quelle fonction grandit le plus vite en \(+\infty\) ?
++ \(e^x\)
+- \(x^2\) | L’exponentielle dépasse toutes les puissances.
+- \(\ln x\) | C’est la plus lente.
+- \(x\) | L’exponentielle est bien plus rapide.
+= Ordre : \(\ln x\), puis les puissances, puis \(e^x\).
+
+? 3 interpreter | \(f(x) = x + 1 + \dfrac{2}{x}\). Quelle est l’asymptote oblique ?
++ \(y = x + 1\)
+- \(y = x\) | L’écart \(f(x) - x\) tend vers 1, pas vers 0.
+- \(y = 2x\) | L’écart ne tend pas vers 0.
+- \(y = 1\) | \(f(x)\) tend vers l’infini.
+= \(f(x) - (x + 1) = \frac{2}{x}\) tend vers 0.
+
+? 3 interpreter | \(f(x) - (x + 1) = \dfrac{2}{x}\). Pour \(x > 0\), la courbe est :
++ au-dessus de la droite \(y = x + 1\)
+- au-dessous de cette droite | \(\frac{2}{x}\) est positif.
+- confondue avec cette droite | L’écart n’est jamais nul.
+- tantôt au-dessus, tantôt au-dessous | Le signe ne change pas pour \(x > 0\).
+= On regarde le signe de l’écart.
+
+@chapitre etude | Étudier une fonction | fiches/l/maths/etude-fonction-ln.html | exercices/maths-l1l2-ch03.html | FO
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion domaine | Domaine et limites | 1. Domaine et limites
+@notion variations | Dérivée et variations | 2. Dérivée et variations
+@notion trace | Zéro et tracé | 3. Zéro de f et tracé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 variations | Quelle est la dérivée de \(x^3\) ?
++ \(3x^2\)
+- \(x^2\) | Il manque le facteur 3.
+- \(3x\) | L’exposant baisse d’une unité : il reste 2.
+- \(\dfrac{x^4}{4}\) | C’est une primitive.
+= \((x^n)' = n\,x^{n-1}\).
+
+? 1 variations | \(f'(x) > 0\) sur un intervalle. La fonction y est :
++ croissante
+- décroissante | Il faudrait \(f'(x) < 0\).
+- constante | Il faudrait \(f'(x) = 0\) partout.
+- positive | Le signe de \(f'\) ne donne pas celui de \(f\).
+= Le signe de la dérivée donne le sens de variation.
+
+? 1 variations | Quelle est la dérivée de \(\ln x\) ?
++ \(\dfrac{1}{x}\)
+- \(\ln x\) | C’est l’exponentielle qui est égale à sa dérivée.
+- \(e^x\) | C’est la réciproque, pas la dérivée.
+- \(\dfrac{1}{x^2}\) | C’est, au signe près, la dérivée de \(\frac{1}{x}\).
+= Pour \(x > 0\).
+
+? 1 vocab | Qu’est-ce qu’un extremum ?
++ Un maximum ou un minimum
+- Le domaine de la fonction | Ce n’est pas le sens.
+- Une asymptote | C’est une droite.
+- Un point où la fonction n’existe pas | C’est une valeur interdite.
+= La dérivée s’y annule souvent en changeant de signe.
+
+? 1 trace | Où la courbe coupe-t-elle l’axe des abscisses ?
++ Là où \(f(x) = 0\)
+- Là où \(f'(x) = 0\) | La tangente y est horizontale.
+- Là où \(x = 0\) | C’est l’axe des ordonnées.
+- Toujours en 1 | Cela dépend de la fonction.
+= On résout l’équation \(f(x) = 0\).
+
+? 2 variations | \(f(x) = x^2 - 4x + 1\). Pour quelle valeur de \(x\) la dérivée s’annule-t-elle ?
+N 2
+= \(f'(x) = 2x - 4\).
+
+? 2 domaine | Quel est le domaine de \(f(x) = \dfrac{1 + \ln x}{x}\) ?
++ \(]0 ; +\infty[\)
+- Tous les réels | \(\ln x\) n’existe que pour \(x > 0\).
+- Tous les réels sauf 0 | Les nombres négatifs n’ont pas de logarithme.
+- \([1 ; +\infty[\) | \(x = 0{,}5\) convient aussi.
+= Il faut \(x > 0\), et \(x \neq 0\) est alors assuré.
+
+? 2 trace | Quelle est l’équation de la tangente à la courbe de \(x^2\) au point d’abscisse 1 ?
++ \(y = 2x - 1\)
+- \(y = 2x\) | Elle ne passe pas par \((1 ; 1)\).
+- \(y = x\) | La pente est \(f'(1) = 2\).
+- \(y = 2x + 1\) | Pour \(x = 1\), on trouverait 3.
+= \(y = f'(1)(x - 1) + f(1) = 2(x - 1) + 1\).
+
+? 2 variations | \(f'\) est positive avant 1, nulle en 1 et négative après. En 1, \(f\) a :
++ un maximum
+- un minimum | La fonction monte puis descend.
+- un zéro | On ne connaît pas \(f(1)\).
+- une asymptote | \(f\) existe en 1.
+= Croissante, puis décroissante.
+
+? 2 pieges | \(f'(x) = -\dfrac{\ln x}{x^2}\). Quel est son signe pour \(x > 1\) ?
++ Négatif
+- Positif | \(\ln x > 0\) et il y a un signe moins devant.
+- Nul | \(\ln x\) ne s’annule qu’en 1.
+- Il change | \(\ln x\) reste positif pour \(x > 1\).
+= \(x^2 > 0\) et \(\ln x > 0\), donc le quotient avec le signe moins est négatif.
+
+? 3 trace | Pour quel \(x\) la fonction \(f(x) = \dfrac{1 + \ln x}{x}\) s’annule-t-elle ?
++ \(\dfrac{1}{e}\)
+- 1 | \(f(1) = 1\).
+- \(e\) | \(f(e) = \frac{2}{e}\).
+- 0 | \(f\) n’existe pas en 0.
+= \(1 + \ln x = 0\) donne \(\ln x = -1\), donc \(x = e^{-1}\).
+
+? 3 variations | Quelle est la dérivée de \(\dfrac{x + 1}{x - 1}\) ?
++ \(\dfrac{-2}{(x - 1)^2}\)
+- \(\dfrac{2}{(x - 1)^2}\) | Le numérateur est \((x - 1) - (x + 1)\).
+- 1 | La dérivée d’un quotient n’est pas le quotient des dérivées.
+- \(\dfrac{2x}{(x - 1)^2}\) | Les termes en \(x\) se simplifient.
+= \(\frac{u'v - uv'}{v^2} = \frac{(x - 1) - (x + 1)}{(x - 1)^2}\).
+
+@chapitre suites | Les suites | fiches/l/maths/suites.html | exercices/maths-l1l2-ch01.html | SU
+@notion formules | Les formules | Formules clés
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion reconnaitre | Reconnaître une suite | 1. Reconnaître une suite
+@notion deux | Arithmétique ou géométrique | 2. Suites arithmétiques et géométriques
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 reconnaitre | 5 ; 8 ; 11 ; 14… Quelle est cette suite ?
++ Arithmétique de raison 3
+- Géométrique de raison 3 | On ajoute 3, on ne multiplie pas.
+- Arithmétique de raison 5 | 5 est le premier terme.
+- Ni l’une ni l’autre | On ajoute toujours 3.
+= \(8 - 5 = 11 - 8 = 3\).
+
+? 1 reconnaitre | 3 ; 6 ; 12 ; 24… Quelle est cette suite ?
++ Géométrique de raison 2
+- Arithmétique de raison 3 | \(12 - 6 = 6\), pas 3.
+- Géométrique de raison 3 | 3 est le premier terme.
+- Arithmétique de raison 2 | On multiplie par 2.
+= On multiplie toujours par 2.
+
+? 1 formules | \(U_0 = 4\) et la raison est 5 (suite arithmétique). Combien vaut \(U_{10}\) ?
+N 54
+= \(U_{10} = 4 + 10 \times 5\).
+
+? 1 formules | \(U_0 = 3\) et la raison est 2 (suite géométrique). Combien vaut \(U_4\) ?
+N 48
+= \(U_4 = 3 \times 2^4 = 3 \times 16\).
+
+? 1 formules | Une hausse de 10 % revient à multiplier par :
++ 1,1
+- 0,1 | On obtiendrait seulement l’augmentation.
+- 10 | Ce serait une très forte hausse.
+- 0,9 | C’est une baisse de 10 %.
+= \(1 + \frac{10}{100}\).
+
+? 2 formules | Une moto perd 20 % de sa valeur chaque année. Par combien multiplie-t-on sa valeur ?
+N 0,8
+= \(1 - \frac{20}{100} = 0{,}8\).
+
+? 2 deux | Un salaire de 100 000 F augmente de 5 000 F chaque année. Les salaires forment une suite :
++ arithmétique
+- géométrique | On ajoute une somme fixe, on ne multiplie pas.
+- constante | Le salaire change.
+- décroissante | Il augmente.
+= Raison : 5 000.
+
+? 2 deux | Quelle est la somme 1 + 2 + 3 + … + 10 ?
+N 55
+= Nombre de termes × (premier + dernier) ÷ 2 = \(10 \times 11 \div 2\).
+
+? 2 pieges | Combien y a-t-il de termes de \(U_3\) à \(U_{10}\) ?
+N 8
+= \(10 - 3 + 1 = 8\) : on n’oublie pas le \(+1\).
+
+? 2 deux | Une suite géométrique de premier terme 100 a pour raison 0,5. Vers quoi tend-elle ?
++ Vers 0
+- Vers \(+\infty\) | Il faudrait une raison plus grande que 1.
+- Vers 0,5 | C’est la raison, pas la limite.
+- Vers 50 | C’est le deuxième terme.
+= \(0{,}5^n\) tend vers 0.
+
+? 3 vocab | \(U_{n+1} = 0{,}8\,U_n + 40\). Quel est le point fixe ?
+N 200
+= \(L = 0{,}8L + 40\) donne \(0{,}2L = 40\).
+
+? 3 deux | Une ville de 10 000 habitants grandit de 3 % par an. Quelle est sa population après \(n\) années ?
++ \(10\,000 \times 1{,}03^n\)
+- \(10\,000 + 0{,}03n\) | On n’ajoute pas un taux à des habitants.
+- \(10\,000 \times 0{,}03^n\) | La population s’effondrerait.
+- \(10\,000 + 300n\) | La hausse de 3 % porte sur une population de plus en plus grande.
+= Suite géométrique de raison 1,03.
+
+@chapitre probabilites | Dénombrement et probabilités | fiches/l/maths/denombrement-probas.html | exercices/maths-l1l2-ch06.html | PR
+@notion compter | Compter | Compter
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion outils | Factorielle, arrangements, combinaisons | 1. Factorielle, arrangements, combinaisons
+@notion probas | Probabilités | 2. Probabilités par dénombrement
+@notion tirages | Tirages successifs | 3. Tirages successifs sans remise
+
+? 1 outils | Combien vaut 4! ?
+N 24
+= \(4 \times 3 \times 2 \times 1\).
+
+? 1 probas | On lance un dé équilibré. Quelle est la probabilité d’obtenir 6 ?
++ \(\dfrac{1}{6}\)
+- \(\dfrac{6}{1}\) | Une probabilité ne dépasse jamais 1.
+- \(\dfrac{1}{2}\) | Il y a six faces, pas deux.
+- 6 | Une probabilité ne dépasse jamais 1.
+= Un cas favorable sur six.
+
+? 1 probas | La probabilité qu’il pleuve est 0,3. Quelle est la probabilité qu’il ne pleuve pas ?
+N 0,7
+= \(1 - 0{,}3\).
+
+? 1 compter | On choisit 2 délégués parmi 5 élèves, sans distinguer leurs rôles. Combien de choix possibles ?
+N 10
+= \(C_5^2 = \frac{5 \times 4}{2} = 10\).
+
+? 1 vocab | Dans une combinaison, l’ordre :
++ ne compte pas
+- compte | C’est le cas des arrangements.
+- est toujours croissant | On ne range pas les objets.
+- compte deux fois | On ne le compte pas du tout.
+= Choisir Awa et Moussa, ou Moussa et Awa, c’est le même choix.
+
+? 2 compter | On élit un président et un secrétaire parmi 5 élèves. Combien de possibilités ?
+N 20
+= \(A_5^2 = 5 \times 4\) : ici l’ordre compte.
+
+? 2 probas | Un sac contient 3 boules rouges et 2 vertes. Quelle est la probabilité de tirer une rouge ?
++ \(\dfrac{3}{5}\)
+- \(\dfrac{3}{2}\) | Une probabilité ne dépasse jamais 1.
+- \(\dfrac{1}{3}\) | Il y a 3 cas favorables sur 5.
+- \(\dfrac{2}{5}\) | C’est la probabilité d’une verte.
+= 3 boules rouges sur 5 boules.
+
+? 2 compter | Un code a 3 chiffres de 0 à 9, avec répétitions possibles. Combien de codes existe-t-il ?
+N 1000 ou 1 000
+= \(10 \times 10 \times 10\).
+
+? 2 tirages | 3 rouges et 2 vertes. On tire deux boules sans remise. Quelle est la probabilité d’avoir deux rouges ?
++ \(\dfrac{3}{10}\)
+- \(\dfrac{9}{25}\) | C’est le résultat avec remise.
+- \(\dfrac{6}{5}\) | Une probabilité ne dépasse jamais 1.
+- \(\dfrac{2}{5}\) | Il faut multiplier par \(\frac{2}{4}\) la probabilité \(\frac{3}{5}\).
+= \(\frac{3}{5} \times \frac{2}{4} = \frac{6}{20}\).
+
+? 2 tirages | Sur un arbre de probabilités, que fait-on le long d’une branche ?
++ On multiplie
+- On additionne | On additionne ensuite les branches favorables.
+- On soustrait | Ce n’est pas la règle.
+- On divise | Ce n’est pas la règle.
+= Puis on additionne les résultats des branches qui conviennent.
+
+? 3 probas | On lance deux fois une pièce. Quelle est la probabilité d’avoir au moins un « pile » ?
++ \(\dfrac{3}{4}\)
+- \(\dfrac{1}{2}\) | Comptez les cas : PP, PF, FP, FF.
+- \(\dfrac{1}{4}\) | C’est la probabilité de n’en avoir aucun.
+- 1 | On peut avoir deux « face ».
+= \(1 - P(\text{aucun pile}) = 1 - \frac{1}{4}\).
+
+? 3 compter | Lequel est égal à \(C_{10}^{8}\) ?
++ \(C_{10}^{2}\)
+- \(C_8^{10}\) | On ne peut pas choisir 10 objets parmi 8.
+- \(A_{10}^{2}\) | L’ordre compterait.
+- \(8!\) | Ce n’est pas la formule.
+= Choisir 8 objets, c’est aussi choisir les 2 qu’on laisse : 45 possibilités.
+
+@chapitre integrales | Primitives, intégrales et aires | fiches/l/maths/integrales-aires.html | exercices/maths-l-integrales-aires.html | IN
+@notion usuelles | Primitives usuelles | Primitives usuelles
+@notion vocab | Le vocabulaire | Vocabulaire clé
+@notion calculer | Calculer une intégrale | 1. Calculer une intégrale
+@notion aire | L’aire sous une courbe | 2. Aire sous une courbe
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 usuelles | Quelle est une primitive de \(2x\) ?
++ \(x^2\)
+- 2 | C’est la dérivée de \(2x\).
+- \(2x^2\) | Sa dérivée est \(4x\).
+- \(\dfrac{x}{2}\) | Sa dérivée est \(\frac{1}{2}\).
+= On dérive pour vérifier : \((x^2)' = 2x\).
+
+? 1 usuelles | Quelle est une primitive de \(\dfrac{1}{x}\) sur \(]0 ; +\infty[\) ?
++ \(\ln x\)
+- \(-\dfrac{1}{x^2}\) | C’est sa dérivée.
+- \(e^x\) | Sa dérivée est \(e^x\).
+- 1 | Sa dérivée est 0.
+= \((\ln x)' = \frac{1}{x}\).
+
+? 1 calculer | Combien vaut \(\displaystyle\int_0^3 2x\,dx\) ?
+N 9
+= \(F(x) = x^2\), donc \(F(3) - F(0) = 9 - 0\).
+
+? 1 vocab | Que veut dire « F est une primitive de f » ?
++ \(F' = f\)
+- \(f' = F\) | C’est l’inverse.
+- \(F = f\) | Ce n’est vrai que pour certaines fonctions, comme \(e^x\).
+- \(F(0) = f(0)\) | Cela ne suffit pas.
+= Dériver F redonne f.
+
+? 1 calculer | \(\displaystyle\int_a^b f(x)\,dx\) est égal à :
++ \(F(b) - F(a)\)
+- \(F(a) - F(b)\) | L’ordre est inverse.
+- \(f(b) - f(a)\) | On utilise une primitive.
+- \(F(b) + F(a)\) | On soustrait.
+= Borne du haut moins borne du bas.
+
+? 2 usuelles | Quelle est une primitive de \(x^2\) ?
++ \(\dfrac{x^3}{3}\)
+- \(2x\) | C’est la dérivée.
+- \(x^3\) | Sa dérivée est \(3x^2\).
+- \(\dfrac{x^2}{2}\) | Sa dérivée est \(x\).
+= \(\frac{x^{n+1}}{n+1}\) avec \(n = 2\).
+
+? 2 calculer | Combien vaut \(\displaystyle\int_1^e \dfrac{1}{x}\,dx\) ?
+N 1
+= \(\ln e - \ln 1 = 1 - 0\).
+
+? 2 aire | Une unité vaut 2 cm sur chaque axe. Combien de cm² fait une unité d’aire ?
+N 4
+= \(2 \times 2 = 4\).
+
+? 2 aire | \(f\) est positive sur \([a ; b]\). Que représente \(\displaystyle\int_a^b f(x)\,dx\) ?
++ L’aire entre la courbe et l’axe des abscisses
+- La longueur de la courbe | C’est une autre notion.
+- La pente de la courbe | C’est la dérivée.
+- Le maximum de \(f\) | Ce n’est pas lié.
+= Entre les droites \(x = a\) et \(x = b\), en unités d’aire.
+
+? 2 usuelles | Quelle est une primitive de \(\dfrac{2x}{x^2 + 1}\) ?
++ \(\ln(x^2 + 1)\)
+- \(\dfrac{1}{x^2 + 1}\) | Sa dérivée est \(\frac{-2x}{(x^2+1)^2}\).
+- \(\dfrac{x^2}{x^2 + 1}\) | Sa dérivée est \(\frac{2x}{(x^2+1)^2}\).
+- \(2\ln(x^2 + 1)\) | Sa dérivée est deux fois trop grande.
+= Forme \(\frac{u'}{u}\), avec \(u = x^2 + 1 > 0\).
+
+? 3 pieges | \(f\) est négative sur \([a ; b]\). Comment calcule-t-on l’aire ?
++ On prend l’opposé de l’intégrale
+- On prend l’intégrale telle quelle | On trouverait un nombre négatif.
+- L’aire est nulle | Il y a bien une surface.
+- On ne peut pas la calculer | On change seulement le signe.
+= Une aire est toujours positive.
+
+? 3 pieges | \(f\) change de signe en 2 sur \([0 ; 5]\). Comment calcule-t-on l’aire ?
++ On découpe en \([0 ; 2]\) et \([2 ; 5]\)
+- On calcule une seule intégrale | Les morceaux se compenseraient.
+- On garde seulement \([0 ; 2]\) | On oublierait une partie.
+- On divise par 2 | Cela n’a pas de sens.
+= On prend la valeur positive de chaque morceau, puis on additionne.
