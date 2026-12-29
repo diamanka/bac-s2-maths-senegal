@@ -1,0 +1,1561 @@
+# Quiz de la page simulation/ – Terminale S2, philosophie. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id terminale-l-philosophie
+@classe Terminale
+@series L1 L2
+@matiere Philosophie
+@stats l-philosophie
+
+@chapitre origines | Les origines de la philosophie | fiches/philosophie/origines-reflexion.html |  | PH
+@notion retenir | L’essentiel | À retenir
+@notion mythe | Du mythe au logos | 1. Du mythe au logos
+@notion distinguer | Philosophie, science, religion | 2. Philosophie, science, religion
+@notion etonnement | L’étonnement et le doute | 3. L'étonnement, le doute, le dialogue
+@notion grece | Pourquoi en Grèce | 4. Pourquoi en Grèce ? Le mythe, la cité, le logos
+
+? 1 retenir | Que veut dire le mot « philosophie » en grec ?
++ L’amour de la sagesse
+- La science des étoiles | C’est l’astronomie.
+- L’art de parler en public | C’est la rhétorique.
+- La connaissance des dieux | C’est la théologie.
+= Philia veut dire amour, sophia veut dire sagesse. Le philosophe cherche le savoir, il ne prétend pas le posséder.
+
+? 1 mythe | Qu’est-ce qu’un mythe ?
++ Un récit qui explique le monde par des puissances surnaturelles
+- Une démonstration | Elle relève du raisonnement.
+- Une loi de la physique | Elle se vérifie par l’expérience.
+- Un mensonge sans intérêt | Le mythe a une valeur symbolique.
+= La philosophie naît quand on cherche des raisons plutôt que des récits.
+
+? 1 mythe | Que désigne le « logos » ?
++ La raison, le discours rationnel
+- L’opinion | En grec, c’est la doxa.
+- Le récit des dieux | C’est le mythe.
+- L’amour | En grec, c’est philia ou éros.
+= Passer du mythe au logos, c’est expliquer par des arguments.
+
+? 1 retenir | Comment appelle-t-on une opinion que l’on n’a pas examinée ?
++ La doxa
+- Le logos | C’est la raison.
+- La maïeutique | C’est l’art d’accoucher les esprits.
+- La métaphysique | C’est l’étude des premières causes.
+= La philosophie commence quand on soumet ses opinions à l’examen.
+
+? 1 etonnement | Selon Platon et Aristote, qu’est-ce qui pousse à philosopher ?
++ L’étonnement
+- La recherche de l’argent | Aristote dit justement que l’on philosophe sans chercher l’utile.
+- L’obéissance | Philosopher demande de penser par soi-même.
+- La peur des dieux | Ce n’est pas leur réponse.
+= On s’étonne que le monde soit ainsi, et l’on cherche pourquoi.
+
+? 2 etonnement | Qu’est-ce que la maïeutique de Socrate ?
++ L’art de faire accoucher les esprits par des questions
+- L’art de gagner un débat à tout prix | C’est ce que Socrate reproche aux sophistes.
+- L’art de réciter des poèmes | Ce n’est pas sa méthode.
+- L’art de guérir les corps | C’est la médecine.
+= Socrate aide l’autre à découvrir ce qu’il pense vraiment.
+
+? 1 etonnement | « Connais-toi toi-même » est une formule reprise par :
++ Socrate
+- Marx | Il insiste sur la transformation du monde.
+- Popper | Il a réfléchi sur la science.
+- Hobbes | Il a réfléchi sur l’État.
+= Elle était inscrite sur le temple de Delphes. Socrate en fait un devoir d’examen de soi.
+
+? 2 distinguer | Qu’est-ce qui distingue la philosophie de la religion ?
++ La philosophie s’appuie sur la raison, la religion sur la foi
+- La philosophie interdit de croire | Un philosophe peut être croyant.
+- La religion ne pose aucune question | Elle répond aussi à des questions sur la vie et la mort.
+- Il n’y a pas de différence | Leur démarche est différente.
+= La philosophie interroge les fondements ; la religion repose sur la foi et la révélation.
+
+? 2 distinguer | Qu’est-ce qui distingue la science de la philosophie ?
++ La science étudie un domaine précis avec des méthodes vérifiables
+- La science ne se trompe jamais | Elle corrige sans cesse ses erreurs.
+- La philosophie n’utilise pas la raison | Elle est au contraire un exercice de la raison.
+- La philosophie fait des expériences en laboratoire | C’est la démarche de certaines sciences.
+= La philosophie interroge les principes : qu’est-ce que prouver ? qu’est-ce que connaître ?
+
+? 2 grece | À quoi Vernant relie-t-il la naissance de la raison grecque ?
++ À la vie de la cité et à la discussion publique
+- Au climat de la Grèce | Ce n’est pas son explication.
+- À un miracle des dieux | Il cherche une explication historique.
+- À la puissance de l’armée | Ce n’est pas son explication.
+= Quand on décide par le débat, l’argument remplace l’autorité du récit.
+
+? 2 grece | Qui est souvent présenté comme le premier philosophe grec ?
++ Thalès de Milet
+- Platon | Il vient environ deux siècles plus tard.
+- Descartes | Il vit au XVIIe siècle.
+- Épicure | Il vit après Platon et Aristote.
+= Au VIe siècle avant J.-C., il cherche une cause naturelle à l’origine du monde.
+
+? 3 distinguer | À quoi Descartes compare-t-il la philosophie, et quelles en sont les racines ?
++ À un arbre dont les racines sont la métaphysique
+- À un arbre dont les racines sont la médecine | La médecine est une branche.
+- À une maison dont le toit est la morale | Il parle d’un arbre.
+- À un fleuve dont la source est la physique | La physique est le tronc de l’arbre.
+= Racines : métaphysique. Tronc : physique. Branches : médecine, mécanique, morale.
+
+@chapitre finalites | À quoi sert la philosophie ? | fiches/philosophie/enjeux-finalites.html |  | PH
+@notion retenir | L’essentiel | À retenir
+@notion utile | Est-elle utile | 1. La philosophie est-elle utile ?
+@notion finalites | Trois finalités | 3. Trois finalités à ne pas confondre
+@notion aujourdhui | Philosopher aujourd’hui | 4. Philosopher aujourd'hui, au Sénégal et ailleurs
+
+? 1 finalites | Quelles sont les trois finalités de la philosophie ?
++ Théorique, pratique et critique
+- Militaire, sportive et artistique | Ce ne sont pas ses buts.
+- Religieuse, commerciale et politique | Ce n’est pas le classement du cours.
+- Passée, présente et future | Ce sont des moments du temps.
+= Comprendre, bien vivre, se libérer des préjugés.
+
+? 1 retenir | Pour Kant, que sont les Lumières ?
++ Le courage de se servir de son propre entendement
+- L’invention de l’électricité | Il s’agit de l’esprit, pas de l’éclairage.
+- L’obéissance à un maître | C’est au contraire la fin de la tutelle.
+- La connaissance de tous les livres | On peut lire beaucoup sans penser par soi-même.
+= Sa devise est « Sapere aude » : ose penser par toi-même.
+
+? 1 retenir | Quel penseur dit que les philosophes ont interprété le monde, mais qu’il faut le transformer ?
++ Marx
+- Épicure | Il cherche le bonheur par la maîtrise des désirs.
+- Platon | Il cherche à contempler le vrai.
+- Descartes | Il cherche des certitudes.
+= C’est la onzième des Thèses sur Feuerbach, en 1845.
+
+? 2 finalites | Dans la caverne de Platon, que représentent les ombres ?
++ Les opinions et les apparences
+- La vérité | Elle est à l’extérieur de la caverne.
+- Les dieux | Ce n’est pas leur sens.
+- Les lois de la cité | Ce n’est pas leur sens.
+= Les prisonniers prennent les ombres pour la réalité. Philosopher, c’est sortir de la caverne.
+
+? 2 finalites | Pour Épicure, à quoi sert surtout la philosophie ?
++ À atteindre le bonheur
+- À devenir riche | Il conseille de limiter ses désirs.
+- À gagner les élections | Il conseille plutôt de vivre à l’écart.
+- À construire des machines | C’est le rôle de la technique.
+= Elle est comme une médecine de l’âme : elle délivre de la peur de la mort et des faux désirs.
+
+? 2 finalites | « Faut-il dire toute la vérité à un malade ? » Cette question relève surtout de la finalité :
++ pratique
+- théorique | Il ne s’agit pas seulement de connaître.
+- esthétique | Il ne s’agit pas du beau.
+- économique | Il ne s’agit pas de profit.
+= Pratique veut dire : qui concerne l’action et la vie bonne.
+
+? 1 retenir | Qu’est-ce que l’esprit critique ?
++ Le refus d’admettre une idée sans l’examiner
+- L’habitude de critiquer tout le monde | Critiquer veut dire ici examiner.
+- Le refus de toute idée | On accepte une idée quand elle est justifiée.
+- La confiance dans la rumeur | C’est l’inverse.
+= Il s’applique aussi à ses propres idées.
+
+? 2 utile | « La philosophie ne sert à rien, car elle ne rapporte pas d’argent. » Que suppose cette opinion ?
++ Que l’utile se réduit au profit
+- Que la philosophie est une science exacte | L’opinion n’en parle pas.
+- Que tout le monde est philosophe | L’opinion n’en parle pas.
+- Que l’argent est mauvais | Elle en fait au contraire la mesure de tout.
+= Dégager un présupposé, c’est déjà philosopher : l’utile peut aussi être ce qui forme le jugement.
+
+? 1 utile | Que forme la philosophie chez celui qui la pratique ?
++ Le jugement
+- Les muscles | C’est le rôle du sport.
+- La mémoire seulement | Réciter ne suffit pas.
+- L’obéissance aveugle | Elle apprend à examiner.
+= Elle aide à discuter, à décider et à justifier ses choix.
+
+? 2 aujourdhui | Pourquoi les sciences ne suffisent-elles pas à dire ce qu’il faut faire ?
++ Elles décrivent ce qui est, pas ce qui doit être
+- Elles se trompent toujours | Elles donnent des connaissances solides.
+- Elles sont trop récentes | L’âge n’est pas en cause.
+- Elles ne concernent que l’Europe | Elles sont universelles.
+= Savoir comment faire une chose ne dit pas s’il faut la faire.
+
+? 3 aujourdhui | Que reproche-t-on à celui qui veut transformer le monde sans le comprendre ?
++ D’agir aveuglément
+- De trop réfléchir | Il ne réfléchit pas assez.
+- D’être trop lent | Il agit au contraire trop vite.
+- De respecter les traditions | Ce n’est pas le reproche.
+= L’action et la pensée ont besoin l’une de l’autre.
+
+? 3 finalites | Kant dit que l’homme est lui-même responsable de sa « minorité ». Pourquoi ?
++ Par paresse et par lâcheté, il laisse les autres penser à sa place
+- Parce qu’il est trop jeune | Il ne parle pas de l’âge.
+- Parce qu’il manque d’intelligence | Il manque de courage, non d’intelligence.
+- Parce que la loi l’y oblige | Kant accuse l’homme lui-même.
+= Minorité veut dire ici : incapacité de se servir de son entendement sans un guide.
+
+@chapitre conscience | La conscience | fiches/philosophie/conscience.html |  | HO
+@notion retenir | L’essentiel | À retenir
+@notion certitude | La première certitude | 1. La conscience, première certitude
+@notion identite | Conscience et identité | 2. Conscience, mémoire et identité
+@notion inconscient | L’inconscient | 3. Les limites de la conscience : l'inconscient
+@notion morale | La conscience morale | 4. La conscience morale
+
+? 1 certitude | Qui a écrit « Je pense, donc je suis » ?
++ Descartes
+- Freud | Il a étudié l’inconscient.
+- Sartre | Il a écrit « l’existence précède l’essence ».
+- Socrate | Il n’a rien écrit.
+= La formule est dans le « Discours de la méthode », en 1637.
+
+? 2 certitude | Pourquoi le « je pense » résiste-t-il au doute ?
++ Pour douter, il faut déjà penser
+- Parce qu’on le voit de ses yeux | Descartes doute aussi des sens.
+- Parce qu’un maître l’a enseigné | Descartes refuse l’argument d’autorité.
+- Parce que le corps le prouve | Le corps peut encore être mis en doute.
+= Même si je me trompe sur tout, je pense : c’est la première certitude.
+
+? 1 retenir | Quelle est la différence entre conscience spontanée et conscience réflexive ?
++ La conscience réflexive revient sur elle-même
+- La conscience réflexive est inconsciente | C’est une contradiction.
+- La conscience spontanée est réservée aux adultes | Un enfant voit et sent aussi.
+- Il n’y en a pas | Voir et savoir que l’on voit sont deux choses.
+= Je vois un arbre : spontanée. Je pense que je suis en train de voir : réflexive.
+
+? 1 morale | Qu’est-ce que la conscience morale ?
++ Le jugement intérieur sur le bien et le mal
+- La connaissance du monde extérieur | C’est la conscience psychologique.
+- La mémoire des dates | Ce n’est pas un jugement de valeur.
+- La loi de l’État | Elle vient de l’extérieur.
+= Le remords en est un signe.
+
+? 1 inconscient | Qui a développé l’idée d’inconscient avec la psychanalyse ?
++ Freud
+- Kant | Il a réfléchi sur le devoir et la connaissance.
+- Rousseau | Il voit dans la conscience un guide.
+- Locke | Il fonde l’identité sur la mémoire.
+= Pour lui, une grande partie de notre vie psychique nous échappe.
+
+? 2 inconscient | Lequel de ces faits Freud interprète-t-il comme un signe de l’inconscient ?
++ Un lapsus
+- Un calcul juste | C’est un acte conscient.
+- Une règle de grammaire | C’est un savoir appris.
+- Un choix longuement réfléchi | Il est conscient, au moins en grande partie.
+= Rêves, lapsus et actes manqués ont pour lui un sens caché.
+
+? 2 inconscient | Quelles sont les trois instances du psychisme selon Freud ?
++ Le ça, le moi et le surmoi
+- Le corps, l’âme et l’esprit | C’est une division plus ancienne.
+- Le vrai, le beau et le bien | Ce sont des valeurs.
+- La thèse, l’antithèse et la synthèse | C’est un type de plan.
+= Le ça : les pulsions. Le surmoi : les interdits. Le moi cherche l’équilibre.
+
+? 2 identite | Pour Locke, qu’est-ce qui fait que je reste la même personne ?
++ La conscience et la mémoire de mes actes
+- Mon corps, qui ne change jamais | Le corps change sans cesse.
+- Mon nom | On peut changer de nom.
+- Le regard des autres | Ce n’est pas la réponse de Locke.
+= Je suis la même personne parce que je me souviens de mes actes et les assume.
+
+? 3 retenir | Husserl dit que la conscience est toujours « conscience de quelque chose ». Comment appelle-t-on cette idée ?
++ L’intentionnalité
+- L’inconscient | C’est l’idée de Freud.
+- Le cogito | C’est l’idée de Descartes.
+- L’hétéronomie | C’est recevoir sa loi d’ailleurs.
+= La conscience n’est pas une boîte fermée : elle est tournée vers un objet.
+
+? 3 inconscient | Que répond Sartre à celui qui s’excuse en invoquant l’inconscient ?
++ La conscience reste libre et responsable
+- Il a raison, nous ne décidons de rien | Sartre défend la liberté.
+- L’inconscient est la seule vérité | Sartre critique cette idée.
+- Il faut obéir à ses pulsions | Ce n’est pas sa thèse.
+= S’excuser ainsi serait de la « mauvaise foi ».
+
+? 2 morale | À quoi Kant compare-t-il la conscience morale ?
++ À un tribunal intérieur
+- À un miroir brisé | Ce n’est pas son image.
+- À un fleuve | Ce n’est pas son image.
+- À un instinct animal | La conscience morale est liée à la raison.
+= Chacun y est à la fois l’accusé et le juge.
+
+? 1 retenir | Pourquoi ne faut-il pas confondre conscience psychologique et conscience morale ?
++ L’une connaît, l’autre juge le bien et le mal
+- L’une est vraie, l’autre est fausse | Les deux existent.
+- L’une appartient aux savants | Tout homme possède les deux.
+- Elles s’opposent toujours | La conscience morale suppose la première.
+= On dit « avoir conscience de » pour la première et « avoir mauvaise conscience » pour la seconde.
+
+@chapitre liberte | La liberté | fiches/philosophie/liberte.html |  | LI
+@notion retenir | L’essentiel | À retenir
+@notion commun | Faire ce que l’on veut | 1. Le sens commun : faire ce que l'on veut
+@notion determinisme | Les déterminismes | 2. Les déterminismes : une liberté illusoire ?
+@notion autonomie | L’autonomie | 3. L'autonomie : se donner sa loi
+@notion sartre | Liberté et responsabilité | 4. Liberté et responsabilité : Sartre
+
+? 1 retenir | Qu’est-ce que le libre arbitre ?
++ Le pouvoir de choisir par soi-même
+- Le pouvoir d’un juge au football | Le mot arbitre veut dire ici décision.
+- L’obéissance à la loi | Ce n’est pas le sens du mot.
+- L’absence de toute pensée | Choisir suppose de penser.
+= Pour Descartes, il est sans limite : on peut toujours dire oui ou non.
+
+? 1 determinisme | Que soutient le déterminisme ?
++ Tout événement a des causes
+- Tout arrive par hasard | C’est l’inverse.
+- L’homme est totalement libre | Il met justement la liberté en question.
+- Rien n’existe | C’est une autre idée, le nihilisme.
+= Nature, éducation, société et inconscient peuvent peser sur nos choix.
+
+? 1 autonomie | Que veut dire « autonomie » ?
++ Se donner à soi-même sa propre loi
+- Vivre sans aucune loi | On parlerait d’anarchie ou de licence.
+- Obéir à un chef | C’est l’hétéronomie.
+- Vivre seul | L’autonomie n’est pas la solitude.
+= Du grec autos (soi-même) et nomos (loi).
+
+? 1 commun | Pour Hobbes, être libre, c’est :
++ ne rencontrer aucun obstacle à son action
+- obéir à sa raison | C’est plutôt Kant.
+- connaître les causes qui nous déterminent | C’est plutôt Spinoza.
+- se créer par ses choix | C’est plutôt Sartre.
+= C’est une liberté définie par l’absence d’empêchement.
+
+? 2 determinisme | Selon Spinoza, pourquoi les hommes se croient-ils libres ?
++ Ils ignorent les causes qui les déterminent
+- Ils connaissent toutes les causes | Ils ne connaissent que leurs désirs.
+- Ils obéissent à la loi | Ce n’est pas son explication.
+- Ils n’ont aucun désir | Ils ont conscience de leurs désirs.
+= La vraie liberté consiste à comprendre ces causes.
+
+? 1 sartre | « L’existence précède l’essence » est une formule de :
++ Sartre
+- Descartes | Il a écrit « je pense, donc je suis ».
+- Spinoza | Il affirme le déterminisme.
+- Platon | Il place au contraire les essences d’abord.
+= L’homme n’a pas de nature fixée d’avance : il se fait par ses actes.
+
+? 2 sartre | Qu’est-ce que la « mauvaise foi » chez Sartre ?
++ Se mentir à soi-même pour fuir sa liberté
+- Mentir aux autres pour gagner de l’argent | Le mot désigne ici un mensonge à soi.
+- Ne pas croire en Dieu | Le mot « foi » n’est pas pris dans ce sens.
+- Refuser de payer ses dettes | C’est un autre sens du mot.
+= Exemple : dire « je n’ai pas le choix » alors que l’on choisit.
+
+? 2 autonomie | Pour Rousseau, obéir à la loi que l’on s’est donnée, c’est :
++ la liberté
+- l’esclavage | L’esclavage est d’obéir à ses seuls appétits.
+- la tyrannie | Le tyran impose sa loi aux autres.
+- l’illusion | Ce n’est pas sa thèse.
+= Le citoyen est libre quand il participe à la loi.
+
+? 2 commun | Pourquoi celui qui suit tous ses désirs n’est-il pas vraiment libre ?
++ Il est dominé par ses passions
+- Il est puni par la loi | Ce n’est pas toujours le cas.
+- Il n’a pas de désirs | Il en a au contraire beaucoup.
+- Il est trop raisonnable | Il n’écoute pas sa raison.
+= Il est comme l’esclave de ses envies.
+
+? 2 autonomie | Pour Montesquieu, la liberté politique est :
++ le droit de faire ce que les lois permettent
+- le droit de tout faire | Alors les autres auraient ce même pouvoir contre nous.
+- l’absence d’État | Il réfléchit à un bon gouvernement.
+- le pouvoir d’un seul | Il veut séparer les pouvoirs.
+= Elle demande la séparation des pouvoirs.
+
+? 3 determinisme | Pour les stoïciens comme Épictète, un esclave peut être libre. Comment ?
++ En restant maître de ses jugements
+- En devenant roi | La liberté est ici intérieure.
+- En oubliant sa situation | Il la regarde au contraire avec lucidité.
+- En suivant tous ses désirs | Il faut au contraire les maîtriser.
+= Il faut distinguer ce qui dépend de nous et ce qui n’en dépend pas.
+
+? 3 sartre | Que veut dire Sartre par « condamné à être libre » ?
++ Même refuser de choisir est encore un choix
+- La liberté est une punition de l’État | Il ne parle pas de justice pénale.
+- Personne n’est libre | Il dit le contraire.
+- Il faut aller en prison pour être libre | C’est une image.
+= On ne peut pas échapper à sa liberté, donc à sa responsabilité.
+
+@chapitre devoir | Le devoir | fiches/philosophie/devoir.html |  | 
+@notion retenir | L’essentiel | À retenir
+@notion devoir | Ce qu’est un devoir | 1. Ce qu'est un devoir
+@notion kant | Kant | 2. Kant : le devoir par respect de la loi morale
+@notion autres | Autres conceptions | 3. Les autres conceptions et les conflits de devoirs
+@notion loi | Devoir, loi et société | 4. Devoir, loi et société
+
+? 1 devoir | Quelle est la différence entre obligation et contrainte ?
++ L’obligation s’adresse à ma liberté, la contrainte me force
+- C’est la même chose | On peut refuser une obligation, pas une contrainte physique.
+- La contrainte est toujours morale | Elle est une force extérieure.
+- L’obligation est toujours physique | Elle est morale ou juridique.
+= Je suis obligé de tenir ma promesse ; je suis contraint par celui qui me pousse.
+
+? 1 kant | Pour Kant, une action est vraiment morale quand elle est faite :
++ par devoir
+- par intérêt | L’intérêt n’a pas de valeur morale.
+- par peur | La peur n’a pas de valeur morale.
+- pour être admiré | C’est encore un intérêt.
+= Par respect pour la loi morale, et non pour un avantage.
+
+? 2 kant | Un commerçant est honnête seulement pour garder ses clients. Pour Kant, il agit :
++ conformément au devoir, mais pas par devoir
+- par devoir | Il agit par intérêt.
+- contre le devoir | Son acte est honnête.
+- sans raison | Il a une raison : son intérêt.
+= L’acte est le même, mais l’intention change tout.
+
+? 2 kant | Quelle règle donne l’impératif catégorique ?
++ Agis comme si ta règle devait valoir pour tous
+- Si tu veux réussir, travaille | C’est un impératif hypothétique : il dépend d’un but.
+- Fais ce qui te plaît | Ce n’est pas une règle morale chez Kant.
+- Obéis toujours au plus fort | La force ne fonde pas le devoir.
+= On se demande : et si tout le monde faisait comme moi ?
+
+? 2 kant | « Traiter l’humanité comme une fin » veut dire :
++ ne jamais utiliser autrui seulement comme un moyen
+- mettre fin à l’humanité | Le mot « fin » veut dire ici but.
+- servir tout le monde sans réfléchir | Il s’agit de respect.
+- s’occuper seulement de soi | Il s’agit de toute personne, soi et les autres.
+= Exploiter ou tromper quelqu’un, c’est le traiter comme une chose.
+
+? 1 autres | Pour l’utilitarisme, une action est bonne quand :
++ elle augmente le bonheur du plus grand nombre
+- elle respecte une règle, quelles que soient les conséquences | C’est plutôt Kant.
+- elle me plaît | Il faut penser à tous.
+- elle est difficile | La difficulté n’est pas le critère.
+= Bentham et Mill jugent l’action selon ses conséquences.
+
+? 2 autres | Pour Aristote, comment devient-on vertueux ?
++ Par l’habitude
+- Par la naissance seulement | La vertu s’acquiert en agissant.
+- Par la richesse | Ce n’est pas la source de la vertu.
+- Par un seul grand acte | Il faut répéter les bonnes actions.
+= La vertu est un juste milieu : le courage, entre la lâcheté et la témérité.
+
+? 1 loi | À quelle loi Antigone obéit-elle en enterrant son frère ?
++ À une loi non écrite qu’elle juge supérieure
+- À la loi du roi | Le roi l’avait interdit.
+- À la loi du plus fort | Elle est faible devant le roi.
+- À aucune loi | Elle invoque une loi plus haute.
+= Une loi de l’État peut entrer en conflit avec la conscience.
+
+? 2 loi | Qu’est-ce que la désobéissance civile ?
++ Le refus public et non violent d’une loi jugée injuste
+- Un vol commis en cachette | Elle est publique et ne cherche pas un profit.
+- Une révolte armée | Elle est non violente.
+- Un oubli de la loi | Le refus est volontaire et expliqué.
+= Gandhi et Martin Luther King en sont des exemples.
+
+? 2 autres | Chez Sartre, un élève hésite entre rester avec sa mère et rejoindre la Résistance. Que montre cet exemple ?
++ Des devoirs peuvent entrer en conflit, et il faut choisir
+- La morale donne toujours une réponse toute faite | Sartre dit le contraire.
+- Il ne faut jamais aider sa mère | Ce n’est pas ce qu’il dit.
+- Le devoir n’existe pas | L’élève en ressent justement deux.
+= Il doit choisir lui-même et assumer son choix.
+
+? 3 retenir | Pour Kant, le devoir est-il contraire à la liberté ?
++ Non, car la raison se donne à elle-même sa loi
+- Oui, car le devoir vient toujours d’un maître | Ce serait l’hétéronomie.
+- Oui, car on ne choisit jamais | Agir par devoir suppose la liberté.
+- Non, car le devoir consiste à faire ce qu’on désire | Le devoir se distingue du désir.
+= Obéir à la loi de sa raison, c’est être autonome.
+
+? 3 autres | À quoi Hans Jonas étend-il notre responsabilité ?
++ Aux générations futures et à la nature
+- Seulement à notre famille | Il va beaucoup plus loin.
+- Aux ancêtres seulement | Il regarde vers l’avenir.
+- Aux machines | Elles ne sont pas l’objet de ce devoir.
+= À l’âge de la technique, nos actes ont des effets très lointains.
+
+@chapitre individu | L’individu et la société | fiches/philosophie/individu-societe.html |  | 
+@notion retenir | L’essentiel | À retenir
+@notion condition | La société, condition | 1. La société, condition de l’individu
+@notion contrainte | La société, contrainte | 2. La société, contrainte pour l’individu
+@notion socialisation | La socialisation | 3. Socialisation, identité et reconnaissance
+@notion transformer | Transformer la société | 4. Liberté individuelle et transformation de la société
+
+? 1 retenir | Qui a dit que l’homme est « un animal politique » ?
++ Aristote
+- Durkheim | Il parle de faits sociaux.
+- Sartre | Il insiste sur le choix individuel.
+- Hobbes | Il insiste sur la peur et la sécurité.
+= L’homme est fait pour vivre en cité et s’y accomplir.
+
+? 1 contrainte | Qu’est-ce qu’un fait social pour Durkheim ?
++ Une manière d’agir ou de penser qui s’impose à l’individu
+- Un événement dans un journal | Le mot a un sens précis en sociologie.
+- Une aide de l’État | Ce n’est pas ce sens de « social ».
+- Une décision personnelle | Il vient de l’extérieur de l’individu.
+= La langue, la mode ou les règles du mariage en sont des exemples.
+
+? 1 socialisation | Qu’est-ce que la socialisation ?
++ L’apprentissage des règles de la société
+- La nationalisation des entreprises | C’est une politique économique.
+- Le fait d’avoir beaucoup d’amis | Le sens est plus large.
+- La création d’un parti | Ce n’est pas le sens du mot.
+= Elle commence dans la famille et continue à l’école et au travail.
+
+? 2 retenir | Qu’est-ce que l’« insociable sociabilité » selon Kant ?
++ Le désir de vivre avec les autres et celui de s’en isoler
+- Le refus de toute société | L’homme veut aussi vivre avec les autres.
+- L’amour parfait entre les hommes | Kant parle d’une tension.
+- La vie des animaux en groupe | Il parle de l’homme.
+= Cette tension pousse l’homme à développer ses talents.
+
+? 2 condition | Pour Hobbes, que serait la vie sans autorité commune ?
++ Une guerre de tous contre tous
+- Un paradis | C’est l’inverse.
+- Une grande école | Ce n’est pas son image.
+- Un marché bien réglé | Sans règle, la peur domine.
+= C’est pourquoi les hommes passent un pacte et créent l’État.
+
+? 2 contrainte | Comment la société fait-elle respecter une norme sans violence ?
++ Par la honte, la moquerie ou l’exclusion
+- Elle ne le peut pas | La pression du groupe est très forte.
+- Seulement par la prison | C’est la sanction de certaines lois.
+- Par le hasard | La pression est bien réelle.
+= Elle peut aussi récompenser ceux qui se conforment.
+
+? 1 contrainte | Qu’est-ce que le conformisme ?
++ Suivre le groupe sans examiner la règle
+- Inventer de nouvelles règles | C’est l’inverse.
+- Obéir à une loi que l’on a examinée | On a alors réfléchi.
+- Vivre hors de la société | Le conformiste suit le groupe.
+= « Tout le monde le fait » n’est pas une raison suffisante.
+
+? 2 transformer | La déviance est-elle toujours négative ?
++ Non, elle peut montrer qu’une norme est injuste
+- Oui, tout écart est un crime | Certains écarts ont fait progresser la justice.
+- Oui, car les normes sont parfaites | Elles changent avec le temps.
+- Non, car tout est permis | Certaines transgressions causent un tort réel.
+= Il faut examiner la règle et le tort causé.
+
+? 1 condition | Qu’est-ce que l’individu reçoit de la société ?
++ Le langage, l’éducation, la sécurité
+- La respiration | C’est une fonction naturelle.
+- La couleur de ses yeux | C’est une donnée biologique.
+- Rien | Sans elle, il ne parlerait même pas.
+= Même la pensée se forme avec une langue apprise des autres.
+
+? 2 retenir | Pour Marx, qu’est-ce qui forme l’homme ?
++ L’ensemble des rapports sociaux
+- Une nature éternelle | Il critique cette idée.
+- Le climat | Ce n’est pas sa thèse.
+- La volonté seule | Les conditions sociales pèsent sur elle.
+= La classe, le travail et la propriété influencent nos idées.
+
+? 3 socialisation | Pourquoi dit-on que l’individu n’est pas une simple copie de sa société ?
++ Il interprète les normes et peut les transformer
+- Il vit hors de toute norme | Il est toujours pris dans des normes.
+- Il naît déjà formé | Il se forme dans ses relations.
+- Il oublie tout ce qu’il apprend | Il le transforme.
+= La société forme l’individu, et l’individu agit sur elle.
+
+? 3 transformer | Quel plan dépasse le mieux l’opposition « l’individu contre la société » ?
++ Elle contraint, elle construit, puis une société juste concilie les deux
+- Elle contraint, elle contraint, elle contraint | On ne discute pas.
+- L’individu a toujours raison | On oublie ce que la société apporte.
+- Raconter sa vie de famille | Il faut des arguments et des auteurs.
+= On montre les deux côtés, puis à quelles conditions ils s’accordent.
+
+@chapitre etat | L’État | fiches/philosophie/etat.html |  | ET
+@notion retenir | L’essentiel | À retenir
+@notion notions | Les notions clés | Notions clés
+@notion pourquoi | Pourquoi un État | 1. Pourquoi un État ?
+@notion contrat | Le contrat social | 2. Les théories du contrat social
+@notion limiter | Limiter le pouvoir | 3. Limiter le pouvoir : démocratie et droits
+@notion critiques | Critiques de l’État | 4. Critiques de l'État
+
+? 1 retenir | Quelle est la différence entre État et gouvernement ?
++ L’État est l’institution durable, le gouvernement est l’équipe qui dirige
+- C’est la même chose | Le gouvernement change, l’État demeure.
+- Le gouvernement est plus grand que l’État | Il n’en est qu’une partie.
+- L’État change à chaque élection | C’est le gouvernement qui peut changer.
+= Il faut aussi les distinguer de la nation et de la société.
+
+? 1 pourquoi | Comment Max Weber définit-il l’État ?
++ Par le monopole de la violence légitime
+- Par la richesse de ses habitants | Ce n’est pas son critère.
+- Par la langue commune | Ce critère concerne plutôt la nation.
+- Par l’absence de lois | L’État fait les lois.
+= Seul l’État a le droit reconnu d’utiliser la force, par la police ou la justice.
+
+? 1 contrat | Pour Hobbes, pourquoi les hommes créent-ils l’État ?
++ Pour sortir de la guerre de tous contre tous
+- Pour devenir plus riches que les autres | Ils cherchent d’abord la paix.
+- Pour obéir aux dieux | C’est un pacte entre les hommes.
+- Pour voyager | Ce n’est pas la raison.
+= Ils cèdent leurs droits à un souverain fort en échange de la sécurité.
+
+? 2 contrat | Quels droits Locke place-t-il avant l’État ?
++ La vie, la liberté et la propriété
+- Le vote, la grève et l’école | Ce sont des droits plus récents.
+- Aucun, l’État crée tous les droits | Pour lui, l’État doit protéger des droits naturels.
+- Le droit du plus fort | Il veut au contraire en protéger les hommes.
+= Si l’État devient tyrannique, le peuple peut résister.
+
+? 1 contrat | Pour Rousseau, qui est le souverain ?
++ Le peuple
+- Le roi | Rousseau refuse cette idée.
+- Le plus riche | La richesse ne donne pas ce droit.
+- Le général de l’armée | La force ne fait pas le droit.
+= La loi est l’expression de la volonté générale.
+
+? 2 contrat | Le contrat social est :
++ une hypothèse qui justifie l’autorité politique
+- un papier signé par les premiers hommes | Ce n’est pas un fait historique.
+- un contrat de travail | Il fonde la vie politique.
+- une loi du Sénégal | C’est une idée philosophique.
+= Il sert à répondre à la question : pourquoi obéir ?
+
+? 1 limiter | Quels sont les trois pouvoirs que Montesquieu veut séparer ?
++ Législatif, exécutif, judiciaire
+- Religieux, militaire, commercial | Ce ne sont pas ces pouvoirs.
+- Local, régional, national | Ce sont des niveaux d’administration.
+- La presse, l’école, l’armée | Ce ne sont pas ces pouvoirs.
+= Faire la loi, l’appliquer, juger. Le pouvoir doit arrêter le pouvoir.
+
+? 2 notions | Quelle est la différence entre légal et légitime ?
++ Légal : conforme à la loi. Légitime : reconnu comme juste
+- C’est la même chose | Une loi peut être injuste.
+- Légitime veut dire interdit | C’est le contraire.
+- Légal veut dire juste | Une loi peut être légale et injuste.
+= L’apartheid était légal en Afrique du Sud, mais il n’était pas juste.
+
+? 2 limiter | Contre quel danger de la démocratie Tocqueville met-il en garde ?
++ La tyrannie de la majorité
+- Le manque de rois | Il ne demande pas leur retour.
+- L’excès d’écoles | Il défend l’instruction.
+- La séparation des pouvoirs | Elle protège la liberté.
+= Une majorité peut écraser une minorité : il faut protéger les droits de tous.
+
+? 1 critiques | Pour Marx, l’État est au service :
++ de la classe dominante
+- de tous, à égalité | C’est ce qu’il conteste.
+- des artistes | Ce n’est pas sa thèse.
+- de la nature | Ce n’est pas sa thèse.
+= Il devrait disparaître avec les classes sociales.
+
+? 2 critiques | Que veulent les anarchistes ?
++ La suppression de l’État
+- Un État plus fort | C’est l’inverse.
+- Le retour du roi | Ils refusent toute domination.
+- La séparation des pouvoirs seulement | Ils vont plus loin.
+= On leur objecte que, sans État, le plus fort risque de dominer.
+
+? 3 limiter | Selon Spinoza, quel est le but de l’État ?
++ La liberté
+- La peur | L’État doit au contraire en libérer les hommes.
+- La guerre | Ce n’est pas sa fin.
+- L’obéissance des esprits | L’État ne doit pas contraindre la pensée.
+= Un bon État permet à chacun de penser et de s’exprimer.
+
+@chapitre culture | Nature et culture | fiches/philosophie/nature-culture.html |  | CU
+@notion retenir | L’essentiel | À retenir
+@notion notions | Les notions clés | Notions clés
+@notion opposition | L’opposition | 1. L’opposition nature / culture
+@notion test | Naturel ou culturel | 3. Ce qui paraît naturel est souvent culturel
+@notion passage | Le passage et ses limites | 4. Le passage de la nature à la culture, et ses limites
+
+? 1 opposition | En philosophie, que désigne la culture ?
++ Tout ce que l’homme apprend, produit et transmet
+- Seulement le travail de la terre | C’est l’agriculture, un autre sens du mot.
+- Seulement les livres et les musées | Les gestes, les lois et la cuisine en font aussi partie.
+- Ce que l’on reçoit à la naissance | C’est l’inné, la nature.
+= La langue, les techniques, les mœurs et les lois sont de la culture.
+
+? 1 notions | Qu’est-ce que l’inné ?
++ Ce que l’on reçoit à la naissance
+- Ce que l’on apprend | C’est l’acquis.
+- Ce que l’on achète | Ce n’est pas le sens du mot.
+- Ce que l’on oublie | Ce n’est pas le sens du mot.
+= Inné s’oppose à acquis.
+
+? 1 notions | Qu’est-ce que l’ethnocentrisme ?
++ Juger les autres cultures d’après la sienne
+- Étudier une ethnie avec respect | C’est le travail de l’ethnologue.
+- Aimer sa culture | On peut aimer la sienne sans mépriser les autres.
+- Vivre au centre d’un pays | Le mot parle d’un jugement.
+= On prend sa propre culture pour la seule normale.
+
+? 1 retenir | Pour Kant, comment l’homme devient-il homme ?
++ Par l’éducation
+- Par la force | Ce n’est pas sa réponse.
+- Par la naissance seulement | L’homme naît inachevé.
+- Par la fortune | Ce n’est pas sa réponse.
+= L’homme est ce que l’éducation fait de lui.
+
+? 2 test | Quel est le meilleur indice qu’un comportement est culturel ?
++ Il varie d’une société à l’autre
+- Il est le même partout | C’est plutôt un signe de nature.
+- Il est ancien | Une coutume ancienne reste culturelle.
+- Il est agréable | Cela ne prouve rien.
+= Avoir faim est naturel ; la manière de manger est culturelle.
+
+? 2 test | Que montre Marcel Mauss avec les « techniques du corps » ?
++ Même marcher ou nager s’apprend et varie selon les sociétés
+- Tous les hommes bougent de la même façon | Il montre le contraire.
+- Le corps n’a aucune importance | Il l’étudie justement.
+- Seuls les sportifs ont un corps éduqué | Tout le monde apprend des gestes.
+= Ce qui paraît naturel est souvent appris.
+
+? 2 notions | Qui a écrit que chacun appelle « barbarie » ce qui n’est pas de son usage ?
++ Montaigne
+- Hobbes | Il écrit sur l’État.
+- Popper | Il écrit sur la science.
+- Freud | Il écrit sur l’inconscient.
+= Dans l’essai « Des cannibales », il critique l’ethnocentrisme des Européens.
+
+? 2 passage | Selon Lévi-Strauss, quelle règle marque le passage de la nature à la culture ?
++ La prohibition de l’inceste
+- L’interdiction de voler | Elle existe, mais ce n’est pas son exemple.
+- L’obligation de voter | Elle est récente et n’est pas universelle.
+- Le port de vêtements | Ce n’est pas son exemple.
+= Elle est universelle comme la nature, mais c’est une règle, comme la culture.
+
+? 2 passage | Quel est le danger du relativisme absolu ?
++ On ne peut plus critiquer aucune pratique
+- On respecte trop les savants | Ce n’est pas le problème.
+- On méprise les autres cultures | C’est l’ethnocentrisme.
+- On supprime les langues | Ce n’est pas le problème.
+= On peut respecter toutes les cultures et défendre quand même le respect de la personne.
+
+? 1 retenir | Pour Lévi-Strauss, les cultures sont :
++ diverses, sans hiérarchie entre elles
+- classées de la plus basse à la plus haute | Il critique cette idée.
+- toutes identiques | Il insiste sur leur diversité.
+- liées à la race | Il critique l’idée de race.
+= Il l’explique dans « Race et histoire », en 1952.
+
+? 3 opposition | Pourquoi Rousseau imagine-t-il un « état de nature » ?
++ Pour distinguer ce qui est naturel de ce que la société a ajouté
+- Pour décrire un pays qu’il a visité | C’est une hypothèse, pas un voyage.
+- Pour demander aux hommes de revenir dans la forêt | Ce n’est pas son projet.
+- Pour étudier les animaux | Il réfléchit sur l’homme.
+= C’est une fiction qui aide à juger la société.
+
+? 3 passage | Pourquoi l’opposition entre nature et culture n’est-elle pas totale ?
++ La culture transforme la nature et s’appuie sur nos besoins
+- La nature n’existe pas | Le corps et les besoins sont bien réels.
+- La culture est innée | Elle s’apprend.
+- Les animaux ont des lois écrites | Ce n’est pas le cas.
+= L’agriculture en est un bon exemple : du naturel travaillé par l’homme.
+
+@chapitre africaine | La philosophie africaine | fiches/philosophie/philosophie-africaine.html |  | 
+@notion retenir | L’essentiel | À retenir
+@notion auteurs | Les auteurs | Repères : auteurs, œuvres, idées
+@notion parler | Peut-on en parler | 1. Peut-on parler de philosophie africaine ?
+@notion ethno | L’ethnophilosophie | 3. Ethnophilosophie : une défense qui devient un piège
+@notion critique | Une philosophie critique | 4. Une philosophie critique, ancrée et universelle
+
+? 1 ethno | Qu’est-ce que l’ethnophilosophie ?
++ L’idée d’une philosophie collective propre à tout un peuple
+- L’étude des philosophes grecs | Ce n’est pas le sens du mot.
+- Une science naturelle | Ce n’est pas une science de la nature.
+- La critique individuelle d’un auteur | C’est ce que Hountondji lui oppose.
+= Elle suppose une pensée sans auteur, partagée par tous.
+
+? 1 auteurs | Qui a écrit « La philosophie bantoue » en 1945 ?
++ Placide Tempels
+- Paulin Hountondji | Il critique ce livre.
+- Cheikh Anta Diop | Il a écrit « Nations nègres et culture ».
+- Léopold Sédar Senghor | Il est lié à la négritude.
+= Ce missionnaire belge décrit une pensée de la « force vitale ».
+
+? 1 auteurs | Quel philosophe béninois a critiqué l’ethnophilosophie ?
++ Paulin Hountondji
+- Placide Tempels | Il en est l’auteur le plus connu.
+- Amadou Hampâté Bâ | Il a transmis la tradition orale.
+- Aimé Césaire | C’est un poète martiniquais.
+= Son livre « Sur la “philosophie africaine” » date de 1976.
+
+? 2 critique | Comment Hountondji définit-il la philosophie africaine ?
++ L’ensemble des textes philosophiques écrits par des Africains
+- L’ensemble des proverbes | Ils peuvent être un matériau, mais ne suffisent pas.
+- Une pensée unique de tous les Africains | C’est ce qu’il critique.
+- Une religion | Ce n’est pas sa définition.
+= Il faut des auteurs identifiables et des arguments que l’on peut discuter.
+
+? 1 auteurs | Quelle thèse Cheikh Anta Diop défend-il ?
++ L’Égypte ancienne est africaine et a beaucoup apporté à la civilisation
+- L’Afrique n’a pas d’histoire | Il combat cette idée.
+- La philosophie est réservée à l’Europe | Il combat cette idée.
+- L’Égypte n’a rien apporté aux Grecs | Il défend le contraire.
+= Il l’expose dans « Nations nègres et culture », en 1954.
+
+? 1 retenir | Qui sont les trois fondateurs de la négritude ?
++ Senghor, Césaire et Damas
+- Tempels, Towa et Hountondji | Ils écrivent sur la philosophie africaine.
+- Diop, Ndaw et Bâ | Ils ne sont pas les fondateurs de ce mouvement.
+- Kant, Hegel et Marx | Ce sont des philosophes allemands.
+= Ce mouvement affirme la valeur de l’identité et des cultures noires.
+
+? 2 critique | Que demande Marcien Towa à la philosophie en Afrique ?
++ De servir l’émancipation par la critique
+- De célébrer le passé sans le juger | Il s’y oppose.
+- De copier l’Europe | Il veut une pensée libre.
+- De se taire sur la politique | Il lie la pensée à la libération.
+= Il critique aussi bien la domination extérieure que les blocages internes.
+
+? 2 ethno | Quel reproche fait-on à l’ethnophilosophie ?
++ Elle enferme l’Afrique dans une pensée unique et figée
+- Elle est écrite par trop d’auteurs africains | Le reproche est inverse.
+- Elle aime trop le débat | Elle le suppose absent.
+- Elle parle trop de mathématiques | Ce n’est pas son sujet.
+= Partout, les philosophes se contredisent et discutent : en Afrique aussi.
+
+? 2 auteurs | Quel penseur a rappelé la valeur de la tradition orale africaine ?
++ Amadou Hampâté Bâ
+- Max Weber | C’est un sociologue allemand.
+- Francis Bacon | C’est un philosophe anglais.
+- Hans Jonas | Il a écrit sur la responsabilité.
+= Cet écrivain malien a recueilli et transmis des récits et des sagesses.
+
+? 3 parler | À quelle condition un proverbe peut-il nourrir la philosophie ?
++ Si on l’analyse, le discute et le critique
+- Si on le répète souvent | Répéter n’est pas examiner.
+- S’il est très ancien | L’âge ne prouve pas la vérité.
+- Jamais | Il peut être un bon point de départ.
+= La sagesse devient philosophie quand elle accepte l’examen.
+
+? 2 auteurs | Quel philosophe sénégalais a écrit « La pensée africaine » en 1983 ?
++ Alassane Ndaw
+- Marcien Towa | Il est camerounais.
+- Paulin Hountondji | Il est béninois.
+- Placide Tempels | Il est belge.
+= Il étudie les formes de la pensée africaine traditionnelle.
+
+? 3 critique | « Une idée est vraie parce qu’elle est africaine. » Que répondre ?
++ Une idée ne vaut pas par son origine, mais par ses raisons
+- C’est juste, l’origine fait la vérité | On ne pourrait plus discuter.
+- Aucune idée africaine n’est vraie | C’est un préjugé.
+- La vérité est européenne | C’est un préjugé.
+= Une idée peut naître en Afrique et valoir pour tous.
+
+@chapitre pensee-scientifique | La pensée scientifique | fiches/philosophie/pensee-scientifique.html |  | SC
+@notion retenir | L’essentiel | À retenir
+@notion notions | Les notions clés | Notions clés
+@notion histoire | Une histoire discontinue | 2. Une histoire discontinue
+@notion demarche | La démarche expérimentale | 3. La démarche expérimentale, pas à pas
+@notion obstacles | Obstacles et ruptures | 4. Obstacles et ruptures
+
+? 1 notions | Qu’est-ce qu’une hypothèse ?
++ Une explication provisoire à vérifier
+- Une vérité définitive | Elle doit encore être mise à l’épreuve.
+- Un résultat d’expérience | L’expérience sert à la tester.
+- Une opinion que l’on ne discute pas | Elle est faite pour être discutée.
+= Elle guide l’expérience.
+
+? 1 demarche | Dans quel ordre se fait la démarche expérimentale de Claude Bernard ?
++ Observation, hypothèse, expérience, conclusion
+- Conclusion, expérience, hypothèse, observation | C’est l’ordre inverse.
+- Expérience, conclusion, observation, hypothèse | On ne fait pas d’expérience sans idée à tester.
+- Hypothèse, conclusion, observation | Il manque l’expérience.
+= Un fait étonne, on propose une explication, puis on la teste.
+
+? 1 notions | Aller de cas particuliers à une loi générale, c’est :
++ une induction
+- une déduction | Elle va de la loi aux cas.
+- une réfutation | Elle montre qu’une idée est fausse.
+- une intuition | C’est une connaissance immédiate.
+= Exemple : ce métal se dilate, cet autre aussi, donc les métaux se dilatent.
+
+? 2 demarche | Combien de cygnes noirs suffisent pour réfuter « tous les cygnes sont blancs » ?
+N 1
+= Mille cas favorables ne prouvent pas une loi ; un seul cas contraire la réfute.
+
+? 1 obstacles | Pour Bachelard, contre quoi la science se construit-elle ?
++ Contre l’opinion et les connaissances communes
+- Contre la nature | Elle cherche à la connaître.
+- Contre les mathématiques | Elle s’en sert.
+- Contre l’expérience | Elle s’appuie sur elle.
+= Il parle d’« obstacles épistémologiques ».
+
+? 2 obstacles | « Le Soleil semble tourner autour de la Terre. » Pour Bachelard, c’est un exemple :
++ d’obstacle épistémologique
+- de preuve scientifique | L’apparence est ici trompeuse.
+- de loi mathématique | C’est une impression.
+- d’expérience réussie | On n’a rien testé.
+= La première impression doit être corrigée par la raison.
+
+? 1 retenir | Pour Popper, une théorie est scientifique si elle :
++ peut être réfutée
+- explique tout, sans risque d’erreur | C’est justement suspect.
+- est ancienne | L’âge ne compte pas.
+- plaît à tout le monde | Le succès n’est pas une preuve.
+= Elle doit prendre le risque d’être démentie par les faits.
+
+? 2 histoire | Pourquoi dit-on que l’histoire des sciences est « discontinue » ?
++ Elle avance par ruptures et corrections d’erreurs
+- Elle s’est arrêtée | Elle continue.
+- Elle n’a pas d’auteurs | Elle en a beaucoup.
+- Elle répète toujours la même chose | Les théories changent.
+= Einstein, par exemple, a remis en question l’espace et le temps de Newton.
+
+? 2 retenir | Pour Galilée, dans quelle langue le livre de la nature est-il écrit ?
++ La langue mathématique
+- Le latin | Il parle d’une image.
+- Le grec | Il parle d’une image.
+- La langue des poètes | La science cherche des mesures.
+= Connaître la nature, c’est mesurer et calculer.
+
+? 2 retenir | Quel savant du monde arabo-musulman est célèbre pour l’optique ?
++ Ibn al-Haytham
+- Al-Khwârizmî | Il est célèbre pour l’algèbre.
+- Avicenne | Il est célèbre pour la médecine et la philosophie.
+- Hippocrate | C’est un médecin grec.
+= La science n’est pas née d’un seul peuple.
+
+? 3 demarche | Pourquoi change-t-on une seule condition à la fois dans une expérience ?
++ Pour savoir ce qui cause le résultat
+- Pour aller plus vite | C’est souvent plus long.
+- Pour confirmer son idée à coup sûr | L’expérience doit pouvoir la contredire.
+- Parce que la loi l’impose | C’est une exigence de méthode.
+= Si l’on change tout en même temps, on ne peut rien conclure.
+
+? 3 histoire | Une théorie peut être remplacée un jour. Est-ce une faiblesse de la science ?
++ Non, c’est sa force : elle accepte de se corriger
+- Oui, elle ne vaut donc pas mieux qu’une opinion | Elle repose sur des preuves contrôlables.
+- Oui, il faut l’abandonner | Elle reste la meilleure explication disponible.
+- Non, car aucune théorie n’a jamais changé | Beaucoup ont changé.
+= L’opinion se défend, la science se met à l’épreuve.
+
+@chapitre types-sciences | Les types de sciences | fiches/philosophie/types-sciences.html |  | SC
+@notion retenir | L’essentiel | À retenir
+@notion notions | Les notions clés | Notions clés
+@notion exactes | Démontrer et expérimenter | 1. Sciences exactes et sciences expérimentales
+@notion humaines | Les sciences humaines | 2. Le cas des sciences humaines
+@notion objectivite | L’objectivité | 4. Objectivité : un idéal, des degrés
+
+? 1 retenir | Les mathématiques sont une science :
++ formelle
+- de la nature | Elles n’étudient pas des phénomènes observables.
+- humaine | Elles n’étudient pas la société.
+- religieuse | Elles reposent sur la démonstration.
+= Avec la logique, elles portent sur des objets abstraits.
+
+? 1 retenir | Laquelle de ces disciplines est une science humaine ?
++ La sociologie
+- La chimie | C’est une science de la nature.
+- La logique | C’est une science formelle.
+- La biologie | C’est une science de la nature.
+= L’histoire, la psychologie et l’économie en sont aussi.
+
+? 1 exactes | Comment établit-on une vérité en mathématiques ?
++ Par une démonstration
+- Par un vote | La vérité ne dépend pas du nombre.
+- Par une expérience en laboratoire | C’est la méthode des sciences de la nature.
+- Par un témoignage | C’est plutôt utile en histoire.
+= On part d’axiomes et l’on raisonne sans contradiction.
+
+? 2 notions | Qu’est-ce qu’une loi scientifique ?
++ Une relation constante entre des phénomènes
+- Une règle votée par des députés | C’est une loi juridique.
+- Un conseil moral | Ce n’est pas une description.
+- Un fait unique | Une loi vaut pour beaucoup de cas.
+= Elle permet de prévoir.
+
+? 2 humaines | Pourquoi l’objectivité est-elle plus difficile dans les sciences humaines ?
++ L’homme y est à la fois celui qui étudie et celui qui est étudié
+- Les hommes sont trop nombreux | Le nombre peut au contraire aider.
+- On n’y utilise jamais la raison | On y raisonne.
+- Elles n’ont pas d’objet | Elles étudient les conduites humaines.
+= Le chercheur a lui-même des valeurs et des habitudes.
+
+? 2 humaines | Quelle distinction fait-on entre expliquer et comprendre ?
++ Expliquer donne des causes, comprendre saisit le sens d’une action
+- C’est la même chose | Dilthey et Weber les distinguent.
+- Comprendre sert à la physique | On y cherche surtout des causes et des lois.
+- Expliquer, c’est approuver | On peut expliquer sans approuver.
+= On explique la chute d’une pierre, on comprend un sacrifice.
+
+? 2 objectivite | Que demande Durkheim au sociologue ?
++ De traiter les faits sociaux comme des choses
+- De suivre ses impressions | Il faut au contraire s’en méfier.
+- De juger les coupables | Ce n’est pas le rôle de la sociologie.
+- D’inventer des chiffres | Les données doivent être contrôlables.
+= Il faut les étudier de l’extérieur, sans préjugés.
+
+? 2 retenir | Qui a proposé une classification des sciences et défendu le positivisme ?
++ Auguste Comte
+- Paulin Hountondji | Il écrit sur la philosophie africaine.
+- Épicure | Il écrit sur le bonheur.
+- Sartre | Il écrit sur la liberté.
+= Le positivisme n’admet que les faits et leurs lois.
+
+? 3 objectivite | Une théorie explique tout et son contraire. Pour Popper, c’est :
++ un défaut, car on ne peut pas la réfuter
+- une qualité, car elle ne se trompe jamais | Elle ne prend aucun risque.
+- une preuve | Une preuve doit pouvoir échouer.
+- une loi de la nature | Une loi annonce des faits précis.
+= Une théorie scientifique dit ce qui ne devrait pas arriver si elle est vraie.
+
+? 1 notions | Être objectif, c’est :
++ étudier les faits sans suivre ses préférences
+- posséder beaucoup d’objets | Le mot n’a pas ce sens ici.
+- n’avoir aucune idée | On peut avoir des idées et les contrôler.
+- donner son avis en premier | C’est l’inverse.
+= C’est un effort, avec des méthodes que les autres peuvent vérifier.
+
+? 3 exactes | Quelle différence y a-t-il entre démontrer et vérifier ?
++ On démontre par le raisonnement, on vérifie par l’expérience
+- C’est la même chose | Un théorème ne se vérifie pas en laboratoire.
+- On démontre avec des appareils | Ils servent à l’expérience.
+- On vérifie seulement en mathématiques | C’est surtout le cas des sciences de la nature.
+= Mathématiques : démonstration. Physique : expérience.
+
+? 2 humaines | Pour étudier pourquoi des filles quittent l’école, un chercheur interroge les familles. Il cherche surtout à :
++ comprendre leurs raisons
+- démontrer un théorème | Ce n’est pas une science formelle.
+- punir les parents | Ce n’est pas le rôle de la science.
+- mesurer une température | Ce n’est pas l’objet de l’étude.
+= Compter les abandons, c’est mesurer ; écouter les familles, c’est comprendre.
+
+@chapitre technique | Science et technique | fiches/philosophie/science-technique.html |  | TE
+@notion retenir | L’essentiel | À retenir
+@notion avant | La technique avant la science | 1. La technique avant la science
+@notion responsabilite | Progrès et responsabilité | 2. Progrès et responsabilité
+@notion fins | Connaître et produire | 3. Connaître et produire : deux fins, un même monde
+@notion progres | Progrès technique et humain | 4. Progrès technique, progrès humain ?
+
+? 1 fins | Quelle est la différence entre science et technique ?
++ La science cherche à connaître, la technique cherche à agir
+- La science fabrique, la technique explique | C’est l’inverse.
+- La technique est réservée aux animaux | Elle est propre surtout à l’homme.
+- Il n’y en a pas | Leur but est différent.
+= Comprendre l’électricité, c’est de la science ; fabriquer une lampe, c’est de la technique.
+
+? 1 avant | Laquelle est apparue en premier ?
++ La technique
+- La science moderne | Elle naît surtout au XVIIe siècle.
+- Les deux en même temps | L’outil est bien plus ancien.
+- La philosophie | Elle naît longtemps après les outils.
+= Les hommes préhistoriques taillaient déjà la pierre.
+
+? 1 retenir | Qui a écrit que l’homme peut devenir « comme maître et possesseur de la nature » ?
++ Descartes
+- Jonas | Il insiste sur la responsabilité.
+- Rabelais | Il parle de science sans conscience.
+- Heidegger | Il critique la technique moderne.
+= Dans le « Discours de la méthode ». Le mot « comme » est important.
+
+? 1 retenir | « Science sans conscience n’est que ruine de l’âme » est une phrase de :
++ Rabelais
+- Descartes | Il espère beaucoup de la science.
+- Einstein | La phrase est bien plus ancienne : XVIe siècle.
+- Marx | Ce n’est pas lui.
+= Le savoir doit être guidé par des valeurs.
+
+? 2 responsabilite | Quelle est l’idée principale de Hans Jonas ?
++ Nous sommes responsables devant les générations futures
+- Il faut arrêter toute recherche | Il demande de la prudence, pas l’arrêt.
+- La technique est toujours bonne | Il avertit de ses dangers.
+- Seul le présent compte | Il pense à l’avenir.
+= Notre pouvoir est devenu si grand qu’il engage toute l’humanité.
+
+? 2 fins | Pour Bacon, on ne commande à la nature qu’en :
++ lui obéissant
+- la détruisant | Ce n’est pas sa pensée.
+- l’ignorant | Il faut la connaître.
+- la priant | Il parle de connaissance.
+= Il faut connaître ses lois pour agir sur elle.
+
+? 2 responsabilite | Quel exemple montre que la science peut servir au pire ?
++ La bombe atomique d’Hiroshima
+- Le vaccin contre la rage | Il sauve des vies.
+- L’invention des lunettes | Elle aide à voir.
+- La découverte des groupes sanguins | Elle permet les transfusions.
+= La même physique nucléaire donne de l’électricité et des bombes.
+
+? 1 progres | Le progrès technique est-il toujours un progrès humain ?
++ Non, il faut aussi la justice, la liberté et la dignité
+- Oui, une machine rapide rend toujours heureux | La vitesse ne suffit pas.
+- Oui, par définition | Ce sont deux idées différentes.
+- Non, la technique est toujours mauvaise | Elle soigne, nourrit et relie les hommes.
+= La technique donne des moyens ; elle ne choisit pas les buts.
+
+? 2 fins | Qu’est-ce que la technoscience ?
++ Une science étroitement liée à ses applications techniques
+- Une science sans aucun outil | C’est l’inverse.
+- Une musique | On confond avec la techno.
+- Une technique sans science | Les deux sont liées.
+= Le laboratoire a besoin de machines, l’industrie a besoin de la recherche.
+
+? 3 progres | Que craint Heidegger dans la technique moderne ?
++ Elle traite la nature comme un simple stock à exploiter
+- Elle est trop lente | Il critique le rapport au monde, pas la vitesse.
+- Elle coûte trop cher | Ce n’est pas son argument.
+- Elle rend les gens trop savants | Ce n’est pas son argument.
+= L’homme lui-même risque d’être traité comme une ressource.
+
+? 1 progres | Qui doit décider de l’usage d’une technique dangereuse ?
++ Les citoyens, par la politique, le droit et la réflexion
+- La machine elle-même | Elle n’a pas de valeurs.
+- Personne | On laisserait faire le hasard ou l’argent.
+- Seulement celui qui la vend | Il a un intérêt.
+= La science dit ce qui est possible, pas ce qui est souhaitable.
+
+? 3 avant | Que veut montrer Leroi-Gourhan dans « Le geste et la parole » ?
++ L’outil et le langage se sont développés ensemble
+- L’homme a parlé sans jamais utiliser d’outils | Il montre leur lien.
+- Les outils sont apparus après l’écriture | Ils sont bien plus anciens.
+- Le langage est inutile | Il en montre l’importance.
+= La technique fait partie de l’évolution humaine.
+
+@chapitre verite | La vérité | fiches/philosophie/verite.html |  | SC RE
+@notion retenir | L’essentiel | À retenir
+@notion opinion | Vérité et opinion | 1. Vérité et opinion
+@notion criteres | Les critères du vrai | 2. Les critères du vrai
+@notion scientifique | La vérité scientifique | 3. La vérité scientifique
+@notion relativisme | Le relativisme | 4. Relativisme et vérité pratique
+
+? 1 retenir | Selon la définition classique, qu’est-ce que la vérité ?
++ L’accord de la pensée avec le réel
+- Ce que tout le monde croit | Une foule peut se tromper.
+- Ce qui me plaît | Le plaisir ne prouve rien.
+- Ce qui est ancien | Une erreur peut être très ancienne.
+= Dire vrai, c’est dire ce qui est.
+
+? 1 opinion | Peut-on être certain et se tromper ?
++ Oui, la certitude est un sentiment
+- Non, être sûr prouve que l’on a raison | On peut être sûr d’une erreur.
+- Non, sauf les enfants | Les adultes se trompent aussi.
+- Oui, mais seulement en dormant | Cela arrive aussi éveillé.
+= La vérité demande des raisons, pas seulement une conviction.
+
+? 1 criteres | Quel est le critère de la vérité pour Descartes ?
++ L’évidence, ce qui est clair et distinct
+- La tradition | Il s’en méfie.
+- La majorité | Le nombre ne prouve rien.
+- Le plaisir | Ce n’est pas un critère du vrai.
+= On ne reçoit pour vrai que ce qui résiste au doute.
+
+? 2 criteres | À quoi sert le doute de Descartes ?
++ À trouver une vérité certaine
+- À prouver que rien n’est vrai | C’est le but des sceptiques, pas le sien.
+- À se moquer des savants | Ce n’est pas son but.
+- À rester dans l’hésitation | Son doute est provisoire.
+= On l’appelle doute « méthodique » : c’est un moyen.
+
+? 1 opinion | Dans l’allégorie de la caverne, que représente la lumière du soleil ?
++ La vérité et le bien
+- L’opinion | Ce sont les ombres.
+- La richesse | Ce n’est pas son sens.
+- La peur | Ce n’est pas son sens.
+= L’éducation est le chemin difficile des ombres vers la lumière.
+
+? 2 scientifique | Pourquoi dit-on que la vérité scientifique est provisoire ?
++ Une théorie peut être corrigée par de nouveaux faits
+- Les savants mentent | Leurs résultats sont contrôlés.
+- Elle change chaque jour | Beaucoup de résultats durent longtemps.
+- Elle dépend du pays | Elle vaut partout.
+= Provisoire ne veut pas dire faux : elle a résisté aux tests jusqu’ici.
+
+? 1 relativisme | Que soutient le relativisme ?
++ Le vrai dépend du sujet ou de la culture
+- Il existe une seule vérité pour tous | C’est ce qu’il conteste.
+- La science a toujours raison | Ce n’est pas sa thèse.
+- Il faut obéir à l’État | Ce n’est pas le sujet.
+= « À chacun sa vérité. »
+
+? 2 relativisme | Quelle contradiction trouve-t-on dans « Tout est relatif » ?
++ La phrase se présente elle-même comme une vérité pour tous
+- Elle est trop courte | La longueur n’est pas en cause.
+- Elle est trop ancienne | L’âge n’est pas en cause.
+- Il n’y en a aucune | Si tout est relatif, cette phrase l’est aussi.
+= C’est l’objection classique contre le relativisme.
+
+? 2 retenir | Quelle est la différence entre dogmatisme et scepticisme ?
++ Le dogmatique affirme sans examen, le sceptique doute de tout
+- C’est la même attitude | Elles sont opposées.
+- Le sceptique affirme sans preuve | C’est le dogmatique.
+- Le dogmatique doute de tout | C’est le sceptique.
+= L’esprit critique évite ces deux excès.
+
+? 3 criteres | Que veut dire Kant quand il parle de « phénomènes » ?
++ Les choses telles qu’elles nous apparaissent
+- Les choses telles qu’elles sont en elles-mêmes | Il les appelle « choses en soi ».
+- Des événements extraordinaires | C’est le sens courant du mot.
+- Des illusions sans réalité | Le phénomène est bien l’objet de la science.
+= Nous connaissons le réel à travers nos sens et notre esprit.
+
+? 3 relativisme | Pour Hannah Arendt, quelles vérités sont les plus menacées par la politique ?
++ Les vérités de fait
+- Les vérités mathématiques | Il est plus difficile de les nier.
+- Les vérités religieuses | Ce n’est pas son sujet principal.
+- Les goûts et les couleurs | Ce ne sont pas des vérités de fait.
+= Dire qui a fait quoi : un pouvoir peut effacer ou falsifier ces faits.
+
+? 1 opinion | Pourquoi « tout le monde le dit » n’est-il pas une preuve ?
++ Le nombre ne fait pas la vérité
+- Parce que tout le monde ment | On peut se tromper sans mentir.
+- C’est une preuve | On a longtemps cru que le Soleil tournait autour de la Terre.
+- Parce que personne ne parle | Cela n’a pas de sens.
+= Il faut chercher des raisons et vérifier la source.
+
+@chapitre art | L’art | fiches/philosophie/art.html |  | AR
+@notion retenir | L’essentiel | À retenir
+@notion technique | Art et technique | 1. Art et technique
+@notion beau | Le beau et le goût | 2. Le beau et le goût
+@notion fonctions | Les fonctions de l’art | 3. Les fonctions de l'art
+@notion aujourdhui | L’art aujourd’hui | 4. L'art aujourd'hui : reproduction et provocation
+
+? 1 technique | Quelle est la différence entre l’artisan et l’artiste ?
++ L’artisan fait surtout des objets utiles, l’artiste une œuvre qui vaut pour elle-même
+- L’artiste n’a aucun savoir-faire | Il maîtrise une technique.
+- L’artisan ne travaille pas | Il a un vrai savoir-faire.
+- Il n’y a aucune différence | Leur but n’est pas le même, même si la frontière est floue.
+= Une même personne peut parfois être les deux.
+
+? 2 technique | Qu’est-ce que le génie selon Kant ?
++ Le pouvoir de créer sans règle fixée d’avance
+- La capacité de bien copier | Copier n’est pas créer.
+- Une grande mémoire | Ce n’est pas le sens du mot.
+- Un esprit magique | Il parle d’un talent naturel.
+= Le génie donne lui-même ses règles à l’art.
+
+? 1 fonctions | Que veut dire « mimésis » ?
++ Imitation
+- Beauté | On parle du beau.
+- Musique | Ce n’est pas la traduction.
+- Purification | C’est la catharsis.
+= Platon et Aristote définissent l’art par l’imitation, mais le jugent différemment.
+
+? 2 fonctions | Pourquoi Platon se méfie-t-il de l’artiste ?
++ Il copie des apparences et éloigne de la vérité
+- Il gagne trop d’argent | Ce n’est pas son argument.
+- Il travaille trop lentement | Ce n’est pas son argument.
+- Il dit toujours la vérité | C’est l’inverse.
+= Le tableau d’un lit est la copie d’une copie de l’idée de lit.
+
+? 2 fonctions | Qu’est-ce que la catharsis chez Aristote ?
++ La purification des émotions par le spectacle
+- La copie d’un modèle | C’est la mimésis.
+- Le prix d’une œuvre | Ce n’est pas une question d’argent.
+- La destruction d’une œuvre | Ce n’est pas le sens du mot.
+= La tragédie fait éprouver la peur et la pitié, et nous en libère.
+
+? 1 beau | Pour Kant, quand je dis « c’est beau », je :
++ prétends que chacun devrait être d’accord
+- parle seulement de mon goût personnel | On dirait plutôt « cela me plaît ».
+- donne le prix de l’œuvre | Le beau n’est pas le prix.
+- démontre un théorème | Le beau ne se démontre pas par un concept.
+= Le jugement est personnel, mais il prétend valoir pour tous.
+
+? 2 beau | Pour Kant, le plaisir du beau est « désintéressé ». Cela veut dire :
++ qu’il ne dépend pas d’un besoin ou d’un avantage
+- que l’œuvre est ennuyeuse | Le mot n’a pas ce sens.
+- que l’œuvre est gratuite | On ne parle pas du prix.
+- que personne ne la regarde | On la contemple au contraire.
+= Admirer un fruit peint, ce n’est pas vouloir le manger.
+
+? 2 retenir | Pour Bergson, que fait l’artiste ?
++ Il nous montre ce que l’habitude nous cache
+- Il nous fait oublier le réel | Il nous le fait mieux voir.
+- Il copie exactement la nature | Il révèle, il ne copie pas.
+- Il nous donne des ordres | Ce n’est pas son rôle.
+= Dans la vie pratique, nous ne voyons que ce qui est utile.
+
+? 2 aujourdhui | Pour Walter Benjamin, que perd l’œuvre quand on la reproduit partout ?
++ Son aura
+- Son auteur | Il reste connu.
+- Sa couleur | Ce n’est pas son idée.
+- Son titre | Ce n’est pas son idée.
+= L’aura est sa présence unique. Mais plus de gens peuvent connaître l’œuvre.
+
+? 3 aujourdhui | Quelle question pose « Fontaine » de Marcel Duchamp, un urinoir exposé en 1917 ?
++ Qu’est-ce qui fait qu’un objet est une œuvre d’art ?
+- Comment réparer une fuite d’eau ? | L’objet est sorti de son usage.
+- Comment dessiner une source ? | Ce n’est pas un dessin.
+- L’art doit-il être cher ? | Ce n’est pas la question principale.
+= On appelle « ready-made » un objet ordinaire choisi et exposé par l’artiste.
+
+? 2 fonctions | Pour Senghor, qu’est-ce qui caractérise l’art négro-africain ?
++ Le rythme et l’image, liés à la vie collective
+- La copie exacte du réel | Il insiste sur le symbole.
+- L’absence de signification | L’art y exprime une vision du monde.
+- La recherche du profit | Ce n’est pas son idée.
+= L’art y est lié aux fêtes, aux rites et à la communauté.
+
+? 3 beau | Hegel place le beau artistique au-dessus du beau naturel. Pourquoi ?
++ Il est produit par l’esprit
+- Il coûte plus cher | Ce n’est pas une raison philosophique.
+- Il dure toujours plus longtemps | Une montagne dure plus qu’un tableau.
+- La nature est laide | Il ne dit pas cela.
+= Pour lui, l’art montre une idée sous une forme sensible.
+
+@chapitre representation | La représentation artistique | fiches/philosophie/representation-artistique.html |  | AR
+@notion retenir | L’essentiel | À retenir
+@notion imite | L’art imite-t-il | 1. L’art imite-t-il la réalité ?
+@notion invention | Expression et invention | 2. L’art, expression et invention
+@notion representer | Représenter | 3. Représenter, ce n'est pas photocopier
+@notion symbole | Expression et symbole | 4. Expression, symbole, vérité de l'œuvre
+
+? 1 retenir | Qu’est-ce qu’un art figuratif ?
++ Un art qui représente des choses que l’on reconnaît
+- Un art sans aucun objet reconnaissable | C’est l’art abstrait.
+- Un art fait de chiffres | Ce n’est pas le sens du mot.
+- Un art sans auteur | Ce n’est pas le sens du mot.
+= Un portrait ou un paysage sont figuratifs.
+
+? 1 retenir | Quel peintre est un pionnier de l’art abstrait ?
++ Kandinsky
+- Platon | C’est un philosophe.
+- Aristote | C’est un philosophe.
+- Benjamin | C’est un philosophe qui a écrit sur la reproduction.
+= Pour lui, les formes et les couleurs peuvent exprimer des émotions sans montrer d’objet.
+
+? 1 imite | Deux peintres font le portrait de la même personne. Les tableaux sont différents. Pourquoi ?
++ Chaque artiste interprète ce qu’il voit
+- L’un des deux s’est forcément trompé | Il n’y a pas une seule bonne image.
+- La personne a changé de visage | C’est le regard qui change.
+- Les tableaux sont des photocopies | Ce serait alors la même image.
+= Le style et les choix de l’artiste comptent autant que le modèle.
+
+? 2 representer | Une photographie est-elle une copie neutre du réel ?
++ Non, elle choisit un cadre, un moment et une lumière
+- Oui, la machine ne choisit rien | Le photographe choisit.
+- Oui, car elle est en couleurs | La couleur ne change rien à la question.
+- Non, car elle ne montre jamais rien de réel | Elle montre bien quelque chose.
+= Toute représentation suppose un point de vue.
+
+? 2 representer | Que cherche surtout à rendre visible un masque rituel africain ?
++ Une force, un ancêtre ou une fonction rituelle
+- Le visage exact d’un voisin | Il ne cherche pas la ressemblance.
+- Le prix du bois | Ce n’est pas son sens.
+- Rien du tout | Il est plein de signification.
+= Le juger comme une copie ratée, c’est mal le comprendre.
+
+? 1 invention | Quel événement le tableau « Guernica » de Picasso dénonce-t-il ?
++ Le bombardement d’une ville espagnole
+- La conférence de Berlin | Elle concerne le partage de l’Afrique.
+- La révolution russe | Ce n’est pas le sujet.
+- La chute du mur de Berlin | Elle a lieu bien plus tard, en 1989.
+= La ville est bombardée en 1937. Les corps déformés disent la violence.
+
+? 2 invention | Quels arts ont influencé Picasso et des artistes modernes ?
++ Les masques et sculptures d’Afrique
+- Les pyramides de glace | Cela n’existe pas.
+- Les affiches de cinéma sénégalais | Elles sont plus récentes.
+- Aucun | Les influences sont bien connues.
+= Ils y ont trouvé une autre façon de représenter le corps.
+
+? 2 representer | Platon et Aristote partent tous deux de l’imitation. Quelle est leur différence ?
++ Platon y voit un éloignement du vrai, Aristote un moyen d’apprendre
+- Platon l’admire, Aristote la condamne | C’est l’inverse.
+- Ils disent la même chose | Leurs jugements s’opposent.
+- Aucun ne parle d’art | Ils en parlent dans la République et la Poétique.
+= Pour Aristote, reconnaître une chose dans une image est déjà un plaisir.
+
+? 1 symbole | Qu’est-ce qu’un symbole ?
++ Un signe qui renvoie à autre chose
+- Une copie exacte | Il ne ressemble pas toujours.
+- Une erreur | Il a un sens.
+- Un outil | Ce n’est pas un instrument de travail.
+= La colombe est un symbole de paix.
+
+? 3 symbole | Pourquoi ne peut-on pas remplacer une œuvre par son résumé ?
++ Son sens est lié à sa forme et reste ouvert
+- Un résumé est interdit par la loi | Ce n’est pas la raison.
+- Une œuvre n’a aucun sens | Elle peut en avoir plusieurs.
+- Un résumé est toujours faux | Il peut être juste, mais incomplet.
+= Raconter une chanson, ce n’est pas l’entendre.
+
+? 2 symbole | Pour Hegel, l’art est :
++ une idée rendue visible par une forme sensible
+- un simple passe-temps | Il lui donne une grande valeur.
+- une copie de la nature | Il critique cette conception.
+- une science exacte | L’art montre, il ne démontre pas.
+= L’art montre une vérité au lieu de la démontrer.
+
+? 3 imite | Quel exemple montre le mieux que l’art n’est pas toujours une imitation ?
++ Une musique sans paroles
+- Un portrait ressemblant | Il imite un modèle.
+- Une statue d’un roi | Elle représente une personne.
+- Un paysage peint | Il représente un lieu.
+= Une mélodie exprime souvent des émotions sans copier un objet.
+
+@chapitre dissertation | La dissertation | fiches/philosophie/methode-dissertation.html |  | 
+@notion retenir | L’essentiel | À retenir
+@notion analyser | Analyser le sujet | 1. Analyser le sujet
+@notion types | Sujets et plans | 3. Les types de sujets et le plan qui convient
+@notion problematiser | Problématiser | 4. Problématiser, pas à pas
+@notion rediger | Rédiger | 6. Rédiger : introduction, paragraphes, transitions
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce qu’une dissertation de philosophie ?
++ La réponse argumentée à une question
+- La récitation du cours | On répond à une question précise.
+- Un récit personnel | On argumente avec des idées et des auteurs.
+- Un résumé de texte | C’est un autre exercice.
+= On pose un problème et on le discute.
+
+? 1 analyser | Que fait-on en premier devant un sujet ?
++ On définit les mots clés
+- On écrit la conclusion au propre | On ne connaît pas encore la réponse.
+- On cherche une citation à placer | La citation sert une idée, après l’analyse.
+- On recopie le cours | C’est un risque de hors-sujet.
+= On repère aussi la forme de la question : « peut-on », « faut-il », « est-ce ».
+
+? 1 rediger | Que contient l’introduction ?
++ Une accroche, les définitions, le problème, l’annonce du plan
+- La réponse complète | Elle vient à la fin.
+- Tous les auteurs du programme | On choisit les auteurs utiles.
+- La liste des chapitres | On traite un seul sujet.
+= Elle conduit le lecteur jusqu’à la question centrale.
+
+? 2 problematiser | Qu’est-ce que la problématique ?
++ La difficulté cachée dans le sujet, posée en question
+- Le sujet recopié | Il faut dégager la tension.
+- Un problème de mathématiques | Ce n’est pas ce sens.
+- La conclusion | Elle répond à la problématique.
+= On montre que deux réponses sont possibles et s’opposent.
+
+? 1 types | Quel plan convient souvent à une question comme « La liberté est-elle une illusion ? »
++ Thèse, antithèse, synthèse
+- Causes, dates, héros | C’est un plan de récit historique.
+- Une seule partie | On ne discuterait pas.
+- Une liste d’auteurs | Une liste n’est pas un raisonnement.
+= Oui, non, puis une réponse qui dépasse l’opposition.
+
+? 2 types | Que doit apporter la troisième partie ?
++ Un dépassement qui éclaire autrement la question
+- La répétition des deux premières | Elle doit faire avancer la réflexion.
+- La phrase « cela dépend de chacun » | C’est une façon de ne pas répondre.
+- Un nouveau sujet | On resterait hors-sujet.
+= Souvent, on change le sens d’une notion ou l’on précise des conditions.
+
+? 1 pieges | Que faut-il éviter avec les auteurs ?
++ Citer un nom sans expliquer son idée
+- Expliquer une idée avec ses mots | C’est ce qu’il faut faire.
+- Relier l’auteur au sujet | C’est ce qu’il faut faire.
+- Donner un exemple | C’est utile.
+= Un auteur bien expliqué vaut mieux que cinq noms plaqués.
+
+? 2 rediger | À quoi sert une transition ?
++ À montrer pourquoi on passe à la partie suivante
+- À remplir la page | Elle a un rôle logique.
+- À saluer le correcteur | Ce n’est pas son rôle.
+- À donner le titre de la partie | On n’écrit pas de titres.
+= Elle montre la limite de la partie finie.
+
+? 1 rediger | Que met-on dans la conclusion ?
++ Un bilan et une réponse claire
+- Un nouvel argument | Il devait être dans le développement.
+- Le plan du devoir | Il est annoncé dans l’introduction.
+- Des excuses pour le manque de temps | On n’en met pas.
+= L’ouverture est facultative.
+
+? 2 analyser | Qu’est-ce qu’un présupposé dans un sujet ?
++ Une idée que le sujet admet sans la dire
+- Une faute d’orthographe | Ce n’est pas le sens du mot.
+- La réponse attendue | Il faut au contraire l’interroger.
+- Le nom de l’auteur | Ce n’est pas le sens du mot.
+= « Pourquoi l’homme est-il méchant ? » présuppose que l’homme est méchant.
+
+? 3 types | Vos trois parties peuvent changer de place sans rien modifier. Qu’est-ce que cela montre ?
++ C’est une liste, pas un raisonnement
+- C’est un plan parfait | Un raisonnement a un ordre nécessaire.
+- Il faut dix parties | Le nombre n’est pas en cause.
+- Le sujet est mauvais | C’est le plan qu’il faut revoir.
+= Chaque partie doit naître des limites de la précédente.
+
+? 3 problematiser | Sujet : « Faut-il obéir aux lois pour être libre ? » Quelle est la meilleure problématique ?
++ La loi est-elle une simple contrainte, ou la condition de la liberté ?
+- Faut-il obéir aux lois pour être libre ? | C’est le sujet recopié.
+- Combien y a-t-il de lois ? | On sort du sujet.
+- Qui a inventé la prison ? | On sort du sujet.
+= Elle fait apparaître la tension entre obéir et être libre.
+
+@chapitre commentaire | Le commentaire de texte | fiches/philosophie/methode-commentaire.html |  | 
+@notion retenir | L’essentiel | À retenir
+@notion reperes | Thème, thèse, problème | Repères : auteurs, œuvres, idées
+@notion analyser | Analyser le texte | 3. Analyser le texte, pas à pas
+@notion expliquer | Expliquer sans paraphraser | 4. Expliquer sans paraphraser
+@notion discuter | Discuter | 5. Discuter : intérêt, limites, autres auteurs
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quel est le but d’un commentaire de texte ?
++ Expliquer la pensée de l’auteur et la discuter
+- Raconter la vie de l’auteur | Ce n’est pas demandé.
+- Recopier le texte | On l’explique.
+- Réciter le cours sur le thème | On part du texte et on y revient.
+= On montre ce que dit le texte, comment et pourquoi.
+
+? 1 reperes | Qu’est-ce que la thèse d’un texte ?
++ La réponse que l’auteur défend
+- Le sujet général | C’est le thème.
+- Un exemple du texte | Il sert à appuyer la thèse.
+- La question posée | C’est le problème.
+= On doit pouvoir la dire en une phrase.
+
+? 1 reperes | « De quoi parle le texte ? » Cette question permet de trouver :
++ le thème
+- la thèse | On demanderait : que défend l’auteur ?
+- le plan | On chercherait les étapes.
+- la conclusion | On chercherait la fin du raisonnement.
+= Exemple de thème : la liberté.
+
+? 1 retenir | Qu’est-ce que la paraphrase ?
++ Répéter le texte avec d’autres mots
+- Expliquer un concept | C’est ce qu’il faut faire.
+- Discuter une idée | C’est utile à la fin.
+- Citer deux mots du texte | C’est utile si on les explique.
+= Elle n’ajoute rien : c’est le défaut le plus fréquent.
+
+? 2 analyser | Quel mot annonce souvent un renversement dans le texte ?
++ mais
+- en effet | Il annonce une explication.
+- donc | Il annonce une conclusion.
+- par exemple | Il annonce un exemple.
+= Les connecteurs aident à découper le texte en moments.
+
+? 1 analyser | Que marque le plus souvent « donc » ?
++ une conclusion
+- une opposition | On dirait « mais » ou « cependant ».
+- une cause | On dirait « car » ou « parce que ».
+- une illustration | On dirait « par exemple ».
+= C’est souvent là que l’auteur affirme sa thèse.
+
+? 2 expliquer | Quel test permet de repérer une paraphrase ?
++ Ma phrase peut remplacer celle du texte sans rien ajouter
+- Ma phrase est longue | La longueur ne prouve rien.
+- Ma phrase contient une virgule | Cela ne prouve rien.
+- Ma phrase cite un auteur | Cela ne prouve rien.
+= Pour en sortir, on ajoute le pourquoi.
+
+? 2 discuter | Discuter un texte, c’est :
++ en montrer l’intérêt et les limites avec des arguments
+- dire « je n’aime pas » | Un goût n’est pas un argument.
+- donner raison à l’auteur en tout | On ne discute pas.
+- changer de sujet | On reste sur le problème du texte.
+= On peut s’appuyer sur un autre auteur du programme.
+
+? 2 expliquer | Comment citer le texte ?
++ Quelques mots entre guillemets, puis une explication
+- Dix lignes recopiées | On perd du temps et on n’explique pas.
+- Sans guillemets | Il faut montrer ce qui vient de l’auteur.
+- Jamais | On doit s’appuyer sur le texte.
+= Chaque citation doit être expliquée.
+
+? 1 pieges | Quel est un piège fréquent dans le commentaire ?
++ Se servir du texte pour réciter son cours
+- Lire le texte plusieurs fois | C’est nécessaire.
+- Souligner les connecteurs | C’est utile.
+- Dégager la thèse | C’est nécessaire.
+= Le texte n’est pas un prétexte.
+
+? 3 discuter | Un texte affirme que l’homme est entièrement déterminé. Quel auteur peut servir à le discuter ?
++ Sartre
+- Spinoza | Il soutient plutôt le déterminisme : il aiderait à expliquer le texte.
+- Al-Khwârizmî | Il est connu pour l’algèbre.
+- Duchamp | C’est un artiste.
+= Pour Sartre, l’homme est libre et responsable de ses choix.
+
+? 3 expliquer | Pourquoi faut-il expliquer « liberté » dans le sens de l’auteur ?
++ Un même mot change de sens d’un philosophe à l’autre
+- Le mot est étranger | Ce n’est pas la raison.
+- Le mot est trop simple | Il est au contraire riche de sens.
+- L’auteur s’est trompé de mot | On cherche d’abord à le comprendre.
+= Chez Spinoza, c’est comprendre les causes ; chez Sartre, c’est choisir.

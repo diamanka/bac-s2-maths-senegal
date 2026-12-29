@@ -3658,3 +3658,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Périmètre : `fil-actualites.css` et incrément du cache dans `sw.js` uniquement (plus ce journal), à la demande et avec l’accord d’Ousmane.
 - Changements : source en gras italique .95rem, date en gras droit .85rem (chasse fixe), couleur de catégorie, sans fond ; trait plus net entre les annonces ; contraste ≥ 6:1 en clair et en sombre ; aucun changement JS/HTML/JSON. Cache v1102 → v1103, code hors connexion de Claude conservé.
 - Statut : aperçu validé par Ousmane ; publication demandée. Contrôle du déploiement et du site en ligne après fusion.
+### 2026-12-29 — Claude — Simulation : philosophie de Terminale, et bouton corrigé
+- `tools/simulation/terminale-l-philosophie.txt` : 17 chapitres, 204 questions, valables en L et en S. La série S (`terminale-s-philosophie.txt`) reprend ces questions avec ses propres années de bac : ligne `@reprendre`. Ne corriger que le fichier L.
+- Fin de quiz : le bouton n'annonce plus « 10 autres questions » quand il en reste moins (retour d'Ousmane). Suite prévue par Claude : histoire-géographie de Terminale.

@@ -165,7 +165,8 @@ function finir(d){
   if(ks.length){var l=el('div','bloc'),u=el('ul','l');l.append(el('h2','','À revoir en priorité'));ks.slice(0,6).forEach(function(k){var x=lac[k],li=el('li');li.append(passage(x.c,x.k,(c?'':x.c.titre+' : ')+x.c.notions[x.k][0]),' · '+x.n+' erreur'+(x.n>1?'s':''));u.append(li)});l.append(u);out.push(l)}
   var s=el('div','bloc');s.append(el('h2','','Et maintenant ?'));
   if(c){
-    s.append(bt(ks.length?'Refaire un quiz sur ce chapitre':'10 autres questions','b',function(){demarrer(d,c)}));
+    var bc=bilan(d.id,c.q),reste=bc.n-bc.vus;
+    s.append(bt(reste>=NQ?NQ+' autres questions':'Refaire un quiz sur ce chapitre'+(reste?' ('+reste+' nouvelle'+(reste>1?'s':'')+')':''),'b',function(){demarrer(d,c)}));
     if(pc<50)s.append(lienA('Relire la fiche','../'+c.fiche,'b sec'));else if(c.exos)s.append(lienA('Passer aux exercices corrigés','../'+c.exos,'b sec'));
     if(pc>=50)s.append(sujetsBac(c));
   }

@@ -51,7 +51,12 @@ def lire(f):
             if len(q['c']) < 3 or q['c'][0][1]: ko('il faut une bonne réponse en premier et au moins deux mauvaises : ' + q['t'])
             if len({c[0] for c in q['c']}) != len(q['c']): ko('réponses identiques : ' + q['t'])
         ch['q'].append(q)
-    for n, l in enumerate(f.read_text(encoding='utf-8').splitlines(), 1):
+    lignes = f.read_text(encoding='utf-8').splitlines()
+    for l in list(lignes):   # @reprendre X : mêmes chapitres que X.txt, pour d'autres séries
+        if l.startswith('@reprendre '):
+            t = (f.parent / (l[11:].strip() + '.txt')).read_text(encoding='utf-8').splitlines()
+            lignes.remove(l); lignes += t[next(i for i, x in enumerate(t) if x.startswith('@chapitre')):]
+    for n, l in enumerate(lignes, 1):
         l = l.strip()
         if not l or l.startswith('#'): continue
         if l.count('\\(') != l.count('\\)'): ko('formule mal fermée')
