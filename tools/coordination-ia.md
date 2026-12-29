@@ -3590,3 +3590,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - `a_venir` : deux rendez-vous de paiement, UADB le 7 janvier 2027 et UIDT le 9 janvier 2027.
 - Aucun retrait manuel : aucune annonce périmée depuis plusieurs mois et aucune échéance passée. `accueil-fil.json` régénéré avec `tools/maj-fil-actualites.py`.
 - Statut : préparation terminée ; contrôle du déploiement en ligne après publication.
+
+### 2026-12-29 09 h — Dot — Distinguer rendez-vous et dates limites
+- Les deux dates de paiement UADB/UIDT ajoutées par Grok ont été contrôlées dans l’accueil et la page actualités ; la source NetcomSN reprend le communiqué n° 00002267. La mention générique « Jusqu’au … à 9 h » pouvait laisser croire à une clôture au lieu d’un rendez-vous à 9 h. Nouveau champ `nature: rendez-vous` sur ces deux entrées uniquement, dans la source manuelle et le fil ; affichage « Le … à 9 h », et « Aujourd’hui » le jour même. Les vraies dates limites gardent « Jusqu’au » et « Dernier jour ». La génération conserve l’objet `a_venir` intact ; aucune date, source, autre annonce ni ressource pédagogique modifiée. Cache v1086 ; tests JavaScript de rendez-vous futur, jour même et échéance, JSON identiques hors deux nouveaux champs. Vérifier affichage public avant annonce.

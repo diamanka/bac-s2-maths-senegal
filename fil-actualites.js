@@ -92,11 +92,12 @@
   }
   function carteLimite(x) {
     var a = lien(x, cle(x)), n = Math.round((jour(x.date) - auj) / 864e5), j = el("span", "fa-jours" + (n <= 7 ? " fa-proche" : "")), c = el("span", "fa-corps");
+    var rendezVous = x.nature === "rendez-vous";
     if (n) { j.appendChild(el("b", "", String(n))); j.appendChild(document.createTextNode(n > 1 ? "jours" : "jour")); }
-    else j.appendChild(el("strong", "", "Dernier jour"));
+    else j.appendChild(el("strong", "", rendezVous ? "Aujourd’hui" : "Dernier jour"));
     c.appendChild(el("span", "fa-cat", CAT[cle(x)]));
     c.appendChild(titre(x.titre));
-    c.appendChild(bas(x.source, "Jusqu’au " + (x.date_libelle || dateFr(x.date, true))));
+    c.appendChild(bas(x.source, (rendezVous ? "Le " : "Jusqu’au ") + (x.date_libelle || dateFr(x.date, true))));
     a.appendChild(j); a.appendChild(c);
     return a;
   }
