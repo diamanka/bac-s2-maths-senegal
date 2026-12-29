@@ -83,7 +83,7 @@ function chapitre(d,c){
 function sujetsBac(c){
   var d=el('div');if(!c.bac.length)return d;
   d.append(el('h3','','De vrais sujets de bac avec ce chapitre'));var r=el('div','puces');
-  c.bac.slice(0,5).forEach(function(y){var a=lienA('Bac '+y,'../sujets.html?ser=s2&g=1&y='+y,'puce');a.style.textDecoration='none';r.append(a)});
+  c.bac.slice(0,5).forEach(function(y){var a=lienA('Bac '+y[0],'../'+y[1],'puce');a.style.textDecoration='none';r.append(a)});
   d.append(r,el('p','mut','Sujets du premier groupe : cherchez l’exercice qui porte sur ce chapitre.'));return d;
 }
 

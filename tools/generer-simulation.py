@@ -19,18 +19,26 @@ def titres(fiche):
 
 
 def annales(nom, codes):
-    """Sujets de bac (1er groupe) où le chapitre est un exercice à part entière (à défaut, une partie d'exercice), d'après les statistiques."""
-    r, partie = [], []
-    for l in (R / f'tools/statistiques/{nom}.txt').read_text(encoding='utf-8').splitlines():
+    """Sujets de bac (1er groupe) où le chapitre est un exercice à part entière (à défaut, une partie d'exercice),
+    d'après les statistiques : [année, lien]. Le lien est le PDF indiqué sur la ligne, sinon la page @sujets."""
+    txt = (R / f'tools/statistiques/{nom}.txt').read_text(encoding='utf-8')
+    modele = re.search(r'^@sujets (.*)', txt, re.M)
+    r, partie = {}, {}
+    for l in txt.splitlines():
         m = re.match(r'(\d{4}) 1 \| (.*)', l)
-        if m:
-            for ex in m[2].split(';'):
-                tete, _, reste = ex.partition(':')
-                if set(re.split(r'[+\s]+', tete.strip())) & set(codes) or (len(codes) > 1 and set(reste.split()) & set(codes)):
-                    r.append(int(m[1]))
-                elif set(reste.split()) & set(codes):
-                    partie.append(int(m[1]))
-    return sorted(set(r) or set(partie), reverse=True)[:8]
+        if not m:
+            continue
+        corps, *lien = [x.strip() for x in m[2].split('|')]
+        lien = lien[0].split()[0] if lien and lien[0] else modele and modele[1].replace('{g}', '1').replace('{y}', m[1])
+        if not lien or ('?' not in lien and not (R / lien).exists()):
+            continue
+        for ex in corps.split(';'):
+            tete, _, reste = ex.partition(':')
+            if set(re.split(r'[+\s]+', tete.strip())) & set(codes) or (len(codes) > 1 and set(reste.split()) & set(codes)):
+                r[int(m[1])] = lien
+            elif set(reste.split()) & set(codes):
+                partie[int(m[1])] = lien
+    return [[y, l] for y, l in sorted((r or partie).items(), reverse=True)[:8]]
 
 
 def lire(f):
@@ -92,7 +100,7 @@ def main():
         (D / f'donnees/{d["id"]}.json').write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         cat.append({'id': d['id'], 'classe': d['classe'], 'series': d.get('series', d.get('serie', '')).split(), 'matiere': d['matiere'],
                     'n': sum(len(c['q']) for c in d['chapitres'])})
-        print(d['id'], [(c['id'], len(c['q']), c['bac']) for c in d['chapitres']])
+        print(d['id'], [(c['id'], len(c['q']), [b[0] for b in c['bac']]) for c in d['chapitres']])
     (D / 'donnees/catalogue.json').write_text(json.dumps(cat, ensure_ascii=False), encoding='utf-8')
     v = hashlib.md5(b''.join(p.read_bytes() for p in sorted((D / 'donnees').glob('*.json')))).hexdigest()[:8]
     p = D / 'index.html'; s = p.read_text(encoding='utf-8')
