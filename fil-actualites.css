@@ -41,3 +41,22 @@
 .fa-doigt .fa-roule,.fa-cadre:focus-within .fa-roule{animation-play-state:paused}
 @media (hover:hover){.fa-cadre:hover .fa-roule{animation-play-state:paused}}
 @keyframes fa-monter{to{transform:translateY(-50%)}}
+
+/* Dernière ligne : source et date en couleur de catégorie, trait entre les annonces (Grok, 29/12/2026) */
+.fa-item .fa-bas .fa-source,
+.fa-item .fa-bas .fa-date {
+  font-weight: 600;
+  color: var(--c);
+}
+.fa-item .fa-bas .fa-source {
+  font-size: .95rem;
+  font-style: italic;
+}
+.fa-item .fa-bas .fa-date {
+  font-size: .85rem;
+  font-style: normal;
+}
+.fa-liste > .fa-item + .fa-item {
+  border-top: 1px solid var(--ink-2, #54627a);
+  border-top-color: color-mix(in srgb, var(--ink-2) 75%, var(--fa-carte));
+}
