@@ -223,3 +223,10 @@ body.doc-page p.doc-conclusion{border-left:5px solid var(--doc-vert);background:
 body.doc-page p.doc-conclusion>strong:first-child{color:#006b34}
 body.doc-page main h2.doc-conclusion,body.doc-page main h3.doc-conclusion{color:#006b34;background:var(--doc-vert-doux);border:0;border-left:6px solid var(--doc-vert);border-radius:0 .55rem .55rem 0;padding:.45rem .85rem;margin:1.5rem 0 .7rem}
 @media print{body.doc-page main p strong,body.doc-page main li strong{color:#000;background:none}}
+
+/* Marque du site sur les corrigés rédigés (essai : maths S2). Active seulement sur <html data-marque>.
+   Filigrane pâle par-dessus la feuille et mention en bas de page, conservés à l’impression. */
+html[data-marque] .sheets .sheet{position:relative;padding-bottom:max(48px,3rem)}
+html[data-marque] .sheets .sheet::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22560%22%20height=%22440%22%3E%3Cg%20transform=%22rotate%28-28%20280%20220%29%22%20font-family=%22Arial%2Csans-serif%22%20font-weight=%22700%22%20text-anchor=%22middle%22%20fill=%22%23174d90%22%20fill-opacity=%22.075%22%3E%3Ctext%20x=%22280%22%20y=%22220%22%20font-size=%2236%22%3Eannalesdusenegal.com%3C/text%3E%3Ctext%20x=%22280%22%20y=%22248%22%20font-size=%2217%22%3EDocument%20gratuit%3C/text%3E%3C/g%3E%3C/svg%3E") center top/560px 440px repeat;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html[data-marque] .sheets .sheet::before{content:"Gratuit sur annalesdusenegal.com · Ce corrigé ne doit pas être vendu";position:absolute;left:12px;right:12px;bottom:14px;direction:ltr;text-align:center;font:600 11px/1.3 system-ui,sans-serif;color:#51657f}
+@media print{html[data-marque] .sheets .sheet{padding-bottom:14px}html[data-marque] .sheets .sheet::before{bottom:0;font-size:9px}}

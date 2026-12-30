@@ -28,11 +28,13 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 - [ ] Contrôler les corrigés du BFEM et des concours, jamais relus par Claude.
 - [ ] Relire les leçons de langues de Terminale créées le 30/12 (déjà vues en partie par Dot).
 
-## Bloqué, demande un document
+## Bloqué, demande un document ou une décision
 
+- Filigrane : essai en ligne sur six corrigés de maths S2 le 31/12. Attendre l’avis d’Ousmane avant de l’étendre aux autres corrigés rédigés, et sa réponse sur la petite mention au bas des sujets officiels.
 - Maths L 2015 et 2020, 1er groupe : sujet officiel avec son code introuvable.
 - Maths L-AR 2021, 2e groupe : énoncé ambigu à l'exercice 3 (10 % de 24 candidats).
 
 ## Fait
 
 - 2026-12-30 : maths L et S1 contrôlées ; racines et flèches invisibles réparées sur 85 pages.
+- 2026-12-31, 0 h 15 : essai de filigrane sur six corrigés de maths S2, par exemple https://annalesdusenegal.com/corrections/maths-s2-2025-g2

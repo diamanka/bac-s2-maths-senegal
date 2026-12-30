@@ -3980,3 +3980,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-31 00:01 (Paris) — Dot — Alignement technique des codes maths S1
 - Les deux nouveaux corrigés rédigés S1/S1A/S3 2024 et 2025 (2e groupe) affichaient le bon code, mais contenaient deux métadonnées `code-epreuve`, dont une héritée de maths L 2018 (`01G22B18`). Suppression de cette seule balise parasite dans chacune : codes confirmés sur les PDF originaux de 2 et 1 pages, `2024GS21NB0124` et `2025GS21NB0124`. Contenu, barèmes, index, sources et PDF inchangés ; aucune promotion de statut. Quatre mesures 320/390 px sans débordement ; 282 formules KaTeX rendues sur les deux pages, aucun SVG de hauteur nulle. Cache v1193. Aucun nouveau PDF Bac ou CFEE confirmé.
+
+### 2026-12-31 00:15 (Paris) — Claude — Essai de filigrane sur six corrigés de maths S2
+- Demande d’Ousmane : marquer nos corrigés pour décourager la revente. Règle dans `corrections/document.css`, active seulement si `<html data-marque="1">` : filigrane pâle « annalesdusenegal.com » et mention en bas de page, gardés à l’impression. Pages : `maths-s2-2024-remplacement-g1` et `-g2`, `maths-s2-2025-g2`, `maths-s2-2025-remplacement-g1`, `maths-s2-2026-g2`, `Corriges-mathematiques-S-2021-2022`.
+- **Ne pas étendre avant l’accord d’Ousmane.** Les sujets et corrigés de l’Office du Bac ne reçoivent pas de filigrane : ils ne sont pas à nous. PDF et scans inchangés.
