@@ -1,0 +1,746 @@
+# Quiz de la page simulation/ – Seconde, allemand. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id seconde-allemand
+@classe Seconde
+@series S L
+@matiere Allemand
+
+@chapitre schule | L’école et la formation | fiches/seconde-l-allemand/schule-ausbildung.html | fiches/seconde-l-allemand/schule-ausbildung.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Wortschatz
+@notion passiv | Le passif | 2. Grammatik: das Passiv
+@notion neg | La négation | 3. Die Verneinung
+@notion pron | Daran, darauf, darüber… | 4. Die Pronominaladverbien
+@notion phrase | La place du verbe | Methode : phrase allemande
+
+? 1 voc | Que veut dire « der Lehrling » ?
++ l’apprenti
+- le professeur | On dit « der Lehrer ».
+- l’élève de lycée | On dit « der Schüler ».
+- la leçon | On dit « die Lektion ».
+= On dit aussi « der Auszubildende » ou « der Azubi ».
+
+? 1 voc | Que veut dire « eine Prüfung bestehen » ?
++ réussir un examen
+- passer un examen sans savoir le résultat | On dit « eine Prüfung machen ».
+- échouer à un examen | On dit « durchfallen ».
+- préparer un examen | On dit « sich auf eine Prüfung vorbereiten ».
+= Bestehen, bestand, bestanden.
+
+? 1 retenir | Que fait un apprenti dans le système « dual » allemand ?
++ Il partage son temps entre l’entreprise et l’école professionnelle
+- Il reste toute la semaine au lycée | Il travaille aussi en entreprise.
+- Il apprend deux langues | « Dual » parle de deux lieux de formation.
+- Il va à l’université le soir | Il va à la « Berufsschule ».
+= Der Betrieb : l’entreprise. Die Berufsschule : l’école professionnelle.
+
+? 1 phrase | Dans une phrase simple, où se place le verbe conjugué ?
++ en deuxième position
+- toujours à la fin | C’est le cas dans une subordonnée.
+- toujours en premier | C’est le cas dans une question fermée ou un ordre.
+- après l’infinitif | L’infinitif est à la fin.
+= Heute lerne ich Deutsch : « heute » compte pour la première position.
+
+? 2 neg | Complétez : « Ich habe ___ Bruder. »
++ keinen
+- nicht | Un nom sans article défini se nie avec « kein- ».
+- kein | « Bruder » est masculin et complément d’objet : « keinen ».
+- nicht ein | On dit « keinen ».
+= Kein Geld, keine Zeit, keinen Bruder.
+
+? 2 neg | Complétez : « Das ist ___ teuer. »
++ nicht
+- kein | On nie un adjectif avec « nicht ».
+- keine | On nie un adjectif avec « nicht ».
+- nichts | « Nichts » veut dire « rien ».
+= Nicht : verbe, adjectif, nom avec article défini.
+
+? 2 passiv | Mettez au passif : « Der Lehrer korrigiert die Hefte. »
++ Die Hefte werden vom Lehrer korrigiert.
+- Die Hefte sind vom Lehrer korrigieren. | Il faut « werden » et le participe.
+- Die Hefte wird vom Lehrer korrigiert. | « Die Hefte » est un pluriel.
+- Der Lehrer wird die Hefte korrigieren. | C’est un futur.
+= Werden + participe II à la fin ; l’agent avec « von ».
+
+? 2 passiv | Complétez au passé : « Die Schule ___ 1998 gebaut. »
++ wurde
+- wird | C’est le présent.
+- war | « War » décrit un état, pas l’action.
+- würde | C’est le subjonctif II : attention à l’umlaut.
+= Werden → wurde.
+
+? 2 pron | Remplacez : « Ich freue mich auf die Ferien. »
++ Ich freue mich darauf.
+- Ich freue mich auf sie. | Pour une chose, on emploie da(r)- + préposition.
+- Ich freue mich daran. | Le verbe se construit avec « auf ».
+- Ich freue mich worauf. | « Worauf » sert à poser la question.
+= Da + r + auf : le r s’ajoute devant une voyelle.
+
+? 2 pron | Remplacez : « Wir warten auf den Lehrer. »
++ Wir warten auf ihn.
+- Wir warten darauf. | « Darauf » sert pour une chose, pas pour une personne.
+- Wir warten auf ihm. | « Warten auf » demande l’accusatif.
+- Wir warten auf er. | Il faut l’accusatif.
+= Personne : préposition + pronom.
+
+? 3 phrase | Quelle phrase est correcte ?
++ Ich lerne viel, weil ich die Prüfung bestehen will.
+- Ich lerne viel, weil ich will die Prüfung bestehen. | Après « weil », le verbe conjugué va à la fin.
+- Ich lerne viel, weil will ich die Prüfung bestehen. | Après « weil », le verbe conjugué va à la fin.
+- Ich viel lerne, weil ich die Prüfung bestehen will. | Le premier verbe est en deuxième position.
+= Subordonnée : verbe conjugué en dernier.
+
+? 3 passiv | Mettez au Perfekt : « Die Schule wurde gebaut. »
++ Die Schule ist gebaut worden.
+- Die Schule hat gebaut worden. | Le passif se forme avec « sein ».
+- Die Schule ist gebaut geworden. | Au passif, on dit « worden », sans ge-.
+- Die Schule ist worden gebaut. | « Worden » se place après le participe.
+= Ist + participe + worden.
+
+@chapitre arbeitswelt | Le monde du travail | fiches/seconde-l-allemand/arbeitswelt.html | fiches/seconde-l-allemand/arbeitswelt.html#entrainement | 
+@notion voc | Le vocabulaire | Wortschatz
+@notion berufe | Les métiers | 1. Berufe
+@notion plus | Le plus-que-parfait | 2. Grammatik: das Plusquamperfekt
+@notion rel | Les relatifs | 3. Das Relativpronomen
+@notion gen | Prépositions et génitif | 4. Präpositionen mit Genitiv
+@notion avis | Sentiments et avis | 5. Gefühle und Meinungen
+
+? 1 voc | Que veut dire « arbeitslos » ?
++ au chômage
+- travailleur | On dit « fleißig ».
+- fatigué | On dit « müde ».
+- employeur | On dit « der Arbeitgeber ».
+= -los : sans. Arbeitslos : sans travail.
+
+? 1 voc | Que veut dire « der Arbeitgeber » ?
++ l’employeur
+- le salarié | On dit « der Arbeitnehmer ».
+- le collègue | On dit « der Kollege ».
+- le chômeur | On dit « der Arbeitslose ».
+= Geben : donner. L’employeur « donne » le travail.
+
+? 1 berufe | Comment dit-on « elle est médecin » ?
++ Sie ist Ärztin.
+- Sie ist eine Arzt. | Il faut le féminin, et pas d’article.
+- Sie ist die Ärztin von. | La phrase n’est pas construite.
+- Sie hat Ärztin. | On emploie « sein ».
+= Devant un métier, on ne met pas d’article.
+
+? 1 voc | Que veut dire « der Lebenslauf » ?
++ le CV
+- la course à pied | « Lauf » veut dire « course », mais pas ici.
+- la vie privée | On dit « das Privatleben ».
+- le salaire | On dit « der Lohn » ou « das Gehalt ».
+= Mot à mot : le cours de la vie.
+
+? 2 plus | Complétez : « Er ___ nach Berlin gefahren. » (plus-que-parfait)
++ war
+- hatte | « Fahren » se conjugue ici avec « sein ».
+- ist | C’est le Perfekt.
+- wurde | C’est l’auxiliaire du passif.
+= Déplacement → sein : er war gefahren.
+
+? 2 plus | Complétez : « Nachdem er die Schule verlassen ___, suchte er Arbeit. »
++ hatte
+- hat | La suite est au prétérit : il faut le plus-que-parfait.
+- war | « Verlassen » a un complément : « haben ».
+- hätte | C’est le subjonctif II.
+= Nachdem + plus-que-parfait, puis prétérit.
+
+? 2 rel | Complétez : « Die Frau, ___ Mann arbeitslos ist, sucht Arbeit. »
++ deren
+- dessen | « Die Frau » est féminin.
+- der | Il faut le génitif : « dont le mari ».
+- die | Il faut le génitif : « dont le mari ».
+= Dont : dessen (masculin, neutre), deren (féminin, pluriel).
+
+? 2 rel | Complétez : « Der Mann, ___ Sohn in Köln arbeitet, ist Fischer. »
++ dessen
+- deren | « Der Mann » est masculin.
+- wessen | « Wessen » pose une question : à qui ?
+- den | Il faut le génitif.
+= Le relatif prend le genre du nom qui précède.
+
+? 2 gen | Complétez : « Wegen ___ Regens bleiben wir zu Hause. »
++ des
+- dem | À l’écrit, « wegen » demande le génitif.
+- den | « Wegen » ne prend pas l’accusatif.
+- der | « Regen » est masculin.
+= Während, wegen, trotz, statt + génitif.
+
+? 2 avis | Complétez : « Ich habe Angst ___ der Arbeitslosigkeit. »
++ vor
+- von | On dit « Angst vor » + datif.
+- für | « Für » donnerait un autre sens.
+- mit | On dit « zufrieden mit », mais « Angst vor ».
+= Angst haben vor + datif.
+
+? 3 rel | Complétez : « Die Leute, ___ ich helfe, kommen aus Mali. »
++ denen
+- die | « Helfen » demande le datif.
+- den | Au datif pluriel, le relatif est « denen ».
+- deren | C’est le génitif.
+= Relatif au datif : dem, der, dem, denen.
+
+? 3 gen | Que veut dire « Trotz der Krise findet er eine Stelle » ?
++ Malgré la crise, il trouve un poste
+- À cause de la crise, il perd son poste | « Trotz » veut dire « malgré ».
+- Pendant la crise, il cherche un poste | « Pendant » se dit « während ».
+- Au lieu de la crise, il a un poste | « Au lieu de » se dit « statt ».
+= Trotz + génitif : une opposition.
+
+@chapitre wohnen | Se loger | fiches/seconde-l-allemand/wohnen.html | fiches/seconde-l-allemand/wohnen.html#entrainement | 
+@notion voc | Le vocabulaire | Wortschatz
+@notion wo | Wo ou wohin ? | 1. Wo oder wohin?
+@notion konj | Le subjonctif II | 2. Der Konjunktiv II
+@notion stadt | Ville et campagne | 4. Stadt und Land
+
+? 1 voc | Que veut dire « die Miete » ?
++ le loyer
+- la moitié | On dit « die Hälfte ».
+- le milieu | On dit « die Mitte ».
+- le mur | On dit « die Wand » ou « die Mauer ».
+= Mieten : louer, quand on est locataire. Vermieten : louer à quelqu’un.
+
+? 1 voc | Que veut dire « das Schlafzimmer » ?
++ la chambre à coucher
+- le salon | On dit « das Wohnzimmer ».
+- la salle de bains | On dit « das Bad ».
+- la cuisine | On dit « die Küche ».
+= Schlafen : dormir. Zimmer : pièce.
+
+? 1 konj | Que veut dire « Könnten Sie mir bitte helfen? »
++ Pourriez-vous m’aider, s’il vous plaît ?
+- Avez-vous pu m’aider ? | Ce serait « Konnten Sie… », sans umlaut.
+- Vous devez m’aider | C’est une demande polie.
+- Je peux vous aider | C’est « Sie » qui aide.
+= Könnten : subjonctif II de politesse.
+
+? 1 wo | À quelle question répond « auf dem Tisch » dans « Die Lampe steht auf dem Tisch » ?
++ Wo?
+- Wohin? | La lampe ne bouge pas.
+- Wann? | On demande le moment.
+- Wer? | On demande la personne.
+= Wo? position → datif.
+
+? 2 wo | Complétez : « Ich stelle die Lampe auf ___ Tisch. »
++ den
+- dem | Il y a un déplacement : accusatif.
+- der | « Tisch » est masculin, à l’accusatif.
+- das | « Tisch » est masculin.
+= Wohin? → accusatif.
+
+? 2 wo | Complétez : « Das Buch ___ im Regal. »
++ liegt
+- legt | « Legen » est l’action de poser.
+- stellt | « Stellen » est l’action de mettre debout.
+- setzt | « Setzen » est l’action d’asseoir.
+= Liegen, stehen, sitzen : la position. Legen, stellen, setzen : l’action.
+
+? 2 konj | Complétez : « Wenn ich reich ___, würde ich ein Haus kaufen. »
++ wäre
+- war | C’est l’indicatif passé.
+- bin | L’hypothèse n’est pas réelle : subjonctif II.
+- würde sein | On dit simplement « wäre ».
+= Haben → hätte ; sein → wäre ; werden → würde.
+
+? 2 konj | Complétez : « Ich ___ gern ein eigenes Zimmer. » (haben, souhait)
++ hätte
+- hatte | Sans umlaut, c’est le passé.
+- habe | C’est un fait, pas un souhait.
+- würde | Il manquerait un infinitif.
+= Ich hätte gern : j’aimerais avoir.
+
+? 2 stadt | Complétez : « In der Stadt gibt es ___ Markt. »
++ einen
+- ein | Après « es gibt », il faut l’accusatif.
+- einem | « Es gibt » ne prend pas le datif.
+- einer | « Markt » est masculin, à l’accusatif.
+= Es gibt + accusatif.
+
+? 2 stadt | Que veut dire « Auf dem Land ist es ruhiger als in der Stadt » ?
++ C’est plus calme à la campagne qu’en ville
+- C’est aussi calme à la campagne qu’en ville | « Aussi… que » se dit « so… wie ».
+- C’est plus calme en ville | La phrase dit l’inverse.
+- Le pays est plus grand que la ville | « Ruhig » veut dire « calme ».
+= Comparatif en -er + als.
+
+? 3 wo | Complétez : « Er hängt das Bild an ___ Wand. Jetzt hängt es an ___ Wand. »
++ die ; der
+- der ; die | L’action demande l’accusatif, la position le datif.
+- die ; die | La seconde phrase dit où il est : datif.
+- der ; der | La première phrase dit où il le met : accusatif.
+= « Hängen » sert pour l’action et pour la position.
+
+? 3 konj | Quelle phrase est correcte ?
++ Wenn ich Zeit hätte, würde ich dich besuchen.
+- Wenn ich würde Zeit haben, ich besuche dich. | Dans la subordonnée, on met « hätte » à la fin.
+- Wenn ich hätte Zeit, würde ich dich besuchen. | Dans la subordonnée, le verbe conjugué va à la fin.
+- Wenn ich Zeit hätte, ich würde dich besuchen. | Après la virgule, le verbe vient tout de suite.
+= Si j’avais le temps, je te rendrais visite.
+
+@chapitre jugend | Les jeunes : problèmes et espoirs | fiches/seconde-l-allemand/jugend.html | fiches/seconde-l-allemand/jugend.html#entrainement | 
+@notion voc | Le vocabulaire | Wortschatz
+@notion neben | Les subordonnées | 1. Nebensätze
+@notion inf | Zu, um… zu | 2. Infinitivsätze
+@notion part | Les participes | 3. Partizip I und II als Adjektive
+@notion gefuehl | Les sentiments | 4. Gefühle ausdrücken
+@notion conseil | Donner un conseil | Methode : donner un conseil
+
+? 1 voc | Que veut dire « die Hoffnung » ?
++ l’espoir
+- l’offre | On dit « das Angebot ».
+- la cour | On dit « der Hof ».
+- l’ouverture | On dit « die Öffnung ».
+= Hoffen : espérer.
+
+? 1 voc | Que veut dire « die Freizeit » ?
++ le temps libre, les loisirs
+- la liberté | On dit « die Freiheit ».
+- le vendredi | On dit « der Freitag ».
+- l’amitié | On dit « die Freundschaft ».
+= Frei + Zeit : libre + temps.
+
+? 1 gefuehl | Que veut dire « Das ist mir egal » ?
++ Ça m’est égal
+- C’est pareil que moi | On exprime l’indifférence.
+- Ça me plaît | On dit « Das gefällt mir ».
+- Ça me surprend | On dit « Das überrascht mich ».
+= Indifférence : « Das interessiert mich nicht. »
+
+? 1 neben | Quel mot veut dire « parce que » ?
++ weil
+- obwohl | C’est « bien que ».
+- damit | C’est « pour que ».
+- ob | C’est « si », dans une question indirecte.
+= Weil + verbe à la fin.
+
+? 2 neben | Complétez : « ___ ich zehn war, zog ich nach Dakar. »
++ Als
+- Wenn | Pour un moment unique du passé, on emploie « als ».
+- Ob | « Ob » introduit une question indirecte.
+- Damit | « Damit » exprime le but.
+= Als : une fois, dans le passé. Wenn : répétition ou futur.
+
+? 2 neben | Complétez : « Ich weiß nicht, ___ sie kommt. »
++ ob
+- wenn | « Si » dans une question indirecte se dit « ob ».
+- als | « Als » parle du passé.
+- weil | « Weil » donne une cause.
+= On peut répondre par oui ou non : ob.
+
+? 2 inf | Reliez : « Er lernt. Er will Arzt werden. »
++ Er lernt, um Arzt zu werden.
+- Er lernt, für Arzt zu werden. | « Pour » + verbe se dit « um… zu ».
+- Er lernt, um zu werden Arzt. | « Zu » + infinitif va à la fin.
+- Er lernt, damit Arzt zu werden. | Après « damit », il faut un verbe conjugué.
+= Même sujet → um… zu.
+
+? 2 inf | Reliez : « Die Mutter arbeitet viel. Ihre Kinder sollen zur Schule gehen. »
++ Die Mutter arbeitet viel, damit ihre Kinder zur Schule gehen.
+- Die Mutter arbeitet viel, um ihre Kinder zur Schule zu gehen. | Les sujets sont différents : « damit ».
+- Die Mutter arbeitet viel, damit ihre Kinder gehen zur Schule. | Après « damit », le verbe va à la fin.
+- Die Mutter arbeitet viel, obwohl ihre Kinder zur Schule gehen. | « Obwohl » veut dire « bien que ».
+= Sujets différents → damit.
+
+? 2 part | Comment dit-on « l’enfant qui dort » ?
++ das schlafende Kind
+- das geschlafene Kind | L’action est en cours : participe I.
+- das schlafen Kind | Il faut le participe et sa terminaison.
+- das schlafend Kind | Il manque la terminaison de l’adjectif.
+= Infinitif + d + terminaison.
+
+? 2 conseil | Que veut dire « An deiner Stelle würde ich mit ihr sprechen » ?
++ À ta place, je lui parlerais
+- Je lui ai parlé à ta place | C’est un conseil, avec « würde ».
+- Elle parle à ta place | C’est « ich » qui parlerait.
+- Reste à ta place et parle | Ce n’est pas un ordre.
+= Autre conseil : « Du solltest mit ihr sprechen. »
+
+? 3 neben | Quelle phrase est correcte ?
++ Obwohl er jung ist, arbeitet er.
+- Obwohl er jung ist, er arbeitet. | Après la virgule, le verbe vient tout de suite.
+- Obwohl er ist jung, arbeitet er. | Dans la subordonnée, le verbe va à la fin.
+- Obwohl ist er jung, arbeitet er. | Dans la subordonnée, le verbe va à la fin.
+= Verbe, virgule, verbe.
+
+? 3 part | Complétez : « die ___ Tür » (la porte fermée)
++ geschlossene
+- schließende | Ce serait « la porte qui ferme ».
+- geschlossen | Il manque la terminaison.
+- schließen | C’est l’infinitif.
+= Participe II : le résultat.
+
+@chapitre engagement | S’engager pour les autres | fiches/seconde-l-allemand/soziales-engagement.html | fiches/seconde-l-allemand/soziales-engagement.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Wortschatz
+@notion modal | Les verbes de modalité | 2. Perfekt der Modalverben
+@notion je | Je… desto | 3. Je … desto
+@notion passiv | Le passif sans sujet | 4. Das unpersönliche Passiv
+@notion erreur | Les erreurs fréquentes | Häufige Fehler
+
+? 1 voc | Que veut dire « der Verein » ?
++ l’association
+- le voisin | On dit « der Nachbar ».
+- le verre | On dit « das Glas ».
+- le vent | On dit « der Wind ».
+= Der Sportverein : le club de sport.
+
+? 1 voc | Que veut dire « ehrenamtlich » ?
++ bénévole
+- honnête | On dit « ehrlich ».
+- payé | On dit « bezahlt ».
+- officiel | On dit « offiziell » ou « amtlich ».
+= Sans salaire, pour aider.
+
+? 1 modal | Complétez au passé : « Er ___ nicht kommen. » (können)
++ konnte
+- könnte | Avec l’umlaut, c’est « il pourrait ».
+- kann | C’est le présent.
+- gekonnt | C’est le participe.
+= Können → konnte ; müssen → musste ; dürfen → durfte.
+
+? 1 je | Quel est le comparatif de « gut » ?
++ besser
+- guter | Le comparatif est irrégulier.
+- mehr | C’est le comparatif de « viel ».
+- am besten | C’est le superlatif.
+= Gut, besser ; viel, mehr ; gern, lieber ; hoch, höher.
+
+? 2 erreur | Complétez : « Ich helfe ___ Leuten. »
++ den
+- die | « Helfen » demande le datif.
+- der | Au datif pluriel, l’article est « den ».
+- das | « Leute » est un pluriel.
+= Helfen + datif : ich helfe dir, ich helfe den Kindern.
+
+? 2 erreur | Il est interdit de fumer ici. Que dit-on ?
++ Man darf hier nicht rauchen.
+- Man muss hier nicht rauchen. | Cela veut dire « on n’est pas obligé de fumer ».
+- Man will hier nicht rauchen. | Cela veut dire « on ne veut pas ».
+- Man kann hier gern rauchen. | C’est une permission.
+= Nicht dürfen : interdiction. Nicht müssen : pas d’obligation.
+
+? 2 je | Complétez : « Je mehr man lernt, ___ besser versteht man. »
++ desto
+- als | « Als » suit un comparatif simple.
+- wie | « Wie » sert pour l’égalité.
+- so | On dit « desto » ou « umso ».
+= Je + comparatif…, desto + comparatif + verbe.
+
+? 2 passiv | Que veut dire « Am Sonntag wird getanzt » ?
++ Le dimanche, on danse
+- Le dimanche est dansé | On traduit par « on ».
+- Il a dansé dimanche | Il n’y a pas de sujet précis.
+- Dansez dimanche ! | Ce n’est pas un ordre.
+= Passif sans sujet : une activité.
+
+? 2 modal | Que veut dire « Ich habe den Leuten helfen wollen » ?
++ J’ai voulu aider les gens
+- J’ai aidé les gens à vouloir | « Wollen » est le verbe principal.
+- Les gens ont voulu m’aider | Le sujet est « ich ».
+- Je voudrai aider les gens | C’est un passé.
+= On dit plus souvent : « Ich wollte den Leuten helfen. »
+
+? 2 retenir | Que veut dire « Du hättest helfen können! »
++ Tu aurais pu aider !
+- Tu peux aider ! | C’est un reproche sur le passé.
+- Tu as bien aidé ! | C’est un reproche, pas un merci.
+- Tu pourras aider ! | On parle du passé.
+= Un reproche : l’action n’a pas été faite.
+
+? 3 je | Quelle phrase est correcte ?
++ Je größer die Stadt ist, desto zahlreicher sind die Probleme.
+- Je größer ist die Stadt, desto zahlreicher sind die Probleme. | Dans la partie avec « je », le verbe va à la fin.
+- Je größer die Stadt ist, desto zahlreicher die Probleme sind. | Dans la partie avec « desto », le verbe suit le comparatif.
+- Je groß die Stadt ist, desto zahlreich sind die Probleme. | Il faut deux comparatifs.
+= Plus la ville est grande, plus les problèmes sont nombreux.
+
+? 3 passiv | Mettez au passif : « Man raucht hier nicht. »
++ Hier wird nicht geraucht.
+- Hier ist nicht geraucht. | Le passif se forme avec « werden ».
+- Man wird hier nicht geraucht. | « Man » disparaît au passif.
+- Hier werden nicht geraucht. | Sans sujet, le verbe reste au singulier.
+= Sans sujet : wird + participe.
+
+@chapitre kreativitaet | Inventer et créer | fiches/seconde-l-allemand/kreativitaet.html | fiches/seconde-l-allemand/kreativitaet.html#entrainement | 
+@notion voc | Le vocabulaire | Wortschatz
+@notion noms | Des créateurs célèbres | 1. Berühmte Deutsche und Österreicher
+@notion passiv | Passif et modalité | 2. Passiv mit Modalverb
+@notion prep | Adjectif et préposition | 3. Adjektive mit Präposition
+@notion indef | Quelqu’un, rien, on… | 4. Indefinitpronomen
+
+? 1 voc | Que veut dire « die Erfindung » ?
++ l’invention
+- la découverte | On dit « die Entdeckung ».
+- l’expérience vécue | On dit « die Erfahrung ».
+- la fin | On dit « das Ende ».
+= Erfinden, erfand, erfunden.
+
+? 1 noms | Qui a mis au point en Europe l’imprimerie à caractères mobiles ?
++ Johannes Gutenberg
+- Karl Benz | Il a construit une automobile.
+- Albert Einstein | Il est physicien.
+- Clara Schumann | Elle est pianiste et compositrice.
+= Sa Bible est imprimée vers 1455.
+
+? 1 noms | Qui a écrit « Faust » ?
++ Johann Wolfgang von Goethe
+- Friedrich Nietzsche | C’est un philosophe : « Also sprach Zarathustra ».
+- Wolfgang Amadeus Mozart | C’est un compositeur autrichien.
+- Johann Sebastian Bach | C’est un compositeur.
+= Goethe : 1749-1832.
+
+? 1 indef | Que veut dire « niemand » ?
++ personne
+- quelqu’un | On dit « jemand ».
+- rien | On dit « nichts ».
+- jamais | On dit « nie ».
+= Jemand, niemand ; etwas, nichts.
+
+? 2 passiv | Mettez au passif : « Man muss das Buch lesen. »
++ Das Buch muss gelesen werden.
+- Das Buch muss werden gelesen. | « Werden » se place tout à la fin.
+- Das Buch wird gelesen müssen. | Le verbe de modalité est conjugué en deuxième position.
+- Das Buch muss lesen. | C’est le livre qui est lu.
+= Modalité + participe II + werden.
+
+? 2 passiv | Que veut dire « Das Problem kann gelöst werden » ?
++ Le problème peut être résolu
+- Le problème a été résolu | « Kann » dit une possibilité.
+- Le problème peut résoudre | Le sens est passif.
+- Le problème doit être résolu | « Doit » se dit « muss ».
+= Lösen, löste, gelöst.
+
+? 2 prep | Complétez : « Sie ist stolz ___ ihren Sohn. »
++ auf
+- von | « Fier de » se dit « stolz auf ».
+- an | On dit « reich an », mais « stolz auf ».
+- für | On dit « verantwortlich für ».
+= Stolz auf + accusatif.
+
+? 2 prep | Complétez : « Ich bin zufrieden ___ dem Ergebnis. »
++ mit
+- von | « Content de » se dit « zufrieden mit ».
+- auf | On dit « stolz auf ».
+- für | On dit « bekannt für ».
+= Zufrieden mit + datif.
+
+? 2 indef | Complétez : « Ich habe etwas ___ gelernt. » (neu)
++ Neues
+- neu | Après « etwas », l’adjectif prend -es.
+- neues | Après « etwas », il prend aussi une majuscule.
+- Neue | Après « etwas », la terminaison est -es.
+= Etwas Neues, nichts Schönes.
+
+? 2 voc | Que veut dire « der Dichter » ?
++ le poète
+- le dictateur | On dit « der Diktator ».
+- le peintre | On dit « der Maler ».
+- le directeur | On dit « der Direktor ».
+= Das Gedicht : le poème.
+
+? 3 passiv | Mettez au passé : « Das Kind muss geimpft werden. »
++ Das Kind musste geimpft werden.
+- Das Kind muss geimpft wurde. | C’est « müssen » qui se met au passé.
+- Das Kind müsste geimpft werden. | Avec l’umlaut : « devrait être vacciné ».
+- Das Kind musste impfen. | Le sens doit rester passif.
+= Seul le verbe conjugué change.
+
+? 3 prep | Quelle phrase est correcte ?
++ Das Land ist reich an Gold.
+- Das Land ist reich von Gold. | « Riche en » se dit « reich an ».
+- Das Land ist reich in Gold. | On ne traduit pas « en » par « in ».
+- Das Land ist reich auf Gold. | « Auf » va avec « stolz ».
+= Reich an, arm an + datif.
+
+@chapitre medien | Les médias | fiches/seconde-l-allemand/medien.html | fiches/seconde-l-allemand/medien.html#entrainement | 
+@notion voc | Le vocabulaire | Wortschatz
+@notion avantage | Avantages et défauts | 1. Die Medien
+@notion objets | Deux compléments | 2. Verben mit zwei Objekten
+@notion indirekt | Le discours indirect | 3. Konjunktiv I und indirekte Rede
+@notion avis | Comparer, argumenter | 4. Vergleichen und argumentieren
+
+? 1 voc | Que veut dire « die Zeitung » ?
++ le journal
+- le temps | On dit « die Zeit ».
+- le dessin | On dit « die Zeichnung ».
+- la télévision | On dit « das Fernsehen ».
+= Die Zeitschrift : le magazine.
+
+? 1 voc | Que veut dire « die Werbung » ?
++ la publicité
+- les informations | On dit « die Nachrichten ».
+- l’émission | On dit « die Sendung ».
+- la candidature | On dit « die Bewerbung » : attention au Be-.
+= Werben für : faire de la publicité pour.
+
+? 1 voc | Que veut dire « eine Falschmeldung » ?
++ une fausse nouvelle
+- un faux billet | On dit « Falschgeld ».
+- une mauvaise note | On dit « eine schlechte Note ».
+- un appel perdu | On dit « ein verpasster Anruf ».
+= Il faut vérifier la source avant de partager.
+
+? 1 avis | Que veut dire « meiner Meinung nach » ?
++ à mon avis
+- d’un autre côté | On dit « andererseits ».
+- par exemple | On dit « zum Beispiel ».
+- premièrement | On dit « erstens ».
+= Le verbe vient juste après : « Meiner Meinung nach ist… »
+
+? 2 avis | Quelle phrase est correcte ?
++ Meiner Meinung nach ist das Internet nützlich.
+- Meiner Meinung nach das Internet ist nützlich. | Le verbe doit être en deuxième position.
+- Meiner Meinung nach das Internet nützlich ist. | Ce n’est pas une subordonnée.
+- Meine Meinung nach ist das Internet nützlich. | « Nach » demande le datif : « meiner ».
+= « Meiner Meinung nach » compte pour la première position.
+
+? 2 objets | Mettez dans l’ordre : « Fatou schenkt… »
++ ihrem Bruder ein Radio
+- ein Radio ihr Bruder | « À son frère » se met au datif.
+- ihren Bruder einem Radio | Les cas sont inversés.
+- ihr Bruder ein Radio | « À son frère » se met au datif.
+= Personne au datif, puis chose à l’accusatif.
+
+? 2 objets | Remplacez les deux compléments : « Ich schicke meinem Freund die Nachricht. »
++ Ich schicke sie ihm.
+- Ich schicke ihm sie. | Avec deux pronoms, l’accusatif vient d’abord.
+- Ich schicke ihn ihr. | « Nachricht » est féminin, « Freund » masculin.
+- Ich schicke es ihm. | « Nachricht » est féminin.
+= Deux pronoms : accusatif, puis datif.
+
+? 2 indirekt | Rapportez : Er sagt: „Ich bin krank.“
++ Er sagt, er sei krank.
+- Er sagt, ich sei krank. | Celui qui parle devient « er ».
+- Er sagt, er seid krank. | La forme est « er sei ».
+- Er sagt, sei er krank. | Le sujet vient d’abord.
+= Subjonctif I de « sein » : sei, seiest, sei, seien…
+
+? 2 indirekt | Rapportez : Er fragt: „Wo wohnst du?“
++ Er fragt, wo ich wohne.
+- Er fragt, wo wohne ich. | Dans une question indirecte, le verbe va à la fin.
+- Er fragt, ob ich wohne. | On garde le mot « wo ».
+- Er fragt, wo du wohnst. | C’est à moi qu’il pose la question.
+= Mot interrogatif + sujet + verbe à la fin.
+
+? 2 avantage | Quel est un avantage de la radio au Sénégal ?
++ Elle parle dans les langues nationales
+- Elle montre des images | C’est la télévision.
+- Elle est très chère | Elle est plutôt bon marché.
+- Elle ne marche qu’avec Internet | Un poste simple suffit.
+= Billig, in den Landessprachen.
+
+? 3 indirekt | Rapportez : Sie sagt: „Ich habe keine Zeit.“
++ Sie sagt, sie habe keine Zeit.
+- Sie sagt, sie hat keine Zeit gehabt. | La phrase est au présent.
+- Sie sagt, dass sie habe keine Zeit. | Après « dass », le verbe va à la fin.
+- Sie sagt, sie sei keine Zeit. | Le verbe est « haben ».
+= Habe : subjonctif I de « haben ».
+
+? 3 indirekt | Pourquoi dit-on « Sie sagen, sie kämen morgen », et non « sie kommen » ?
++ Parce que le subjonctif I ressemble ici à l’indicatif
+- Parce que l’action est passée | Il s’agit de demain.
+- Parce que « kommen » n’a pas de subjonctif I | Il existe : « er komme ».
+- Parce que c’est une question | C’est une affirmation rapportée.
+= Forme identique → on prend le subjonctif II.
+
+@chapitre armut | Pauvreté et solidarité | fiches/seconde-l-allemand/armut.html | fiches/seconde-l-allemand/armut.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Wortschatz
+@notion cause | Causes, effets, solutions | 1. Ursachen und Folgen
+@notion adj | Décliner l’adjectif | 2. Die Deklination der Adjektive
+@notion avis | Prendre position | 3. Stellung nehmen und Lösungen vorschlagen
+@notion erreur | Les erreurs fréquentes | Häufige Fehler
+
+? 1 voc | Que veut dire « teilen » ?
++ partager
+- téléphoner | On dit « telefonieren ».
+- mendier | On dit « betteln ».
+- tenir | On dit « halten ».
+= Der Teil : la partie.
+
+? 1 voc | Que veut dire « das Trinkwasser » ?
++ l’eau potable
+- la soif | On dit « der Durst ».
+- l’eau de mer | On dit « das Meerwasser ».
+- le verre d’eau | On dit « das Glas Wasser ».
+= Trinken + Wasser : boire + eau.
+
+? 1 cause | Que veut dire « die Landflucht » ?
++ l’exode rural
+- l’avion | On dit « das Flugzeug ».
+- la campagne électorale | On dit « der Wahlkampf ».
+- le paysage | On dit « die Landschaft ».
+= Des gens quittent la campagne pour la ville.
+
+? 1 retenir | Quelle préposition est toujours suivie de l’accusatif ?
++ für
+- mit | « Mit » demande le datif.
+- bei | « Bei » demande le datif.
+- von | « Von » demande le datif.
+= Accusatif : durch, für, gegen, ohne, um.
+
+? 2 retenir | Complétez : « Er arbeitet seit ___ Jahr in Thiès. »
++ einem
+- ein | « Seit » demande le datif.
+- einen | « Seit » demande le datif, et « Jahr » est neutre.
+- einer | « Jahr » est neutre.
+= Datif : aus, bei, mit, nach, seit, von, zu.
+
+? 2 erreur | Complétez : « Sie kämpfen gegen ___ Hunger. »
++ den
+- dem | « Gegen » demande l’accusatif.
+- der | « Gegen » demande l’accusatif.
+- des | « Gegen » ne prend pas le génitif.
+= Der Hunger → gegen den Hunger.
+
+? 2 erreur | Complétez : « mit den armen ___ » (enfants)
++ Kindern
+- Kinder | Au datif pluriel, le nom prend un -n.
+- Kind | L’article « den » annonce un pluriel.
+- Kindes | C’est le génitif singulier.
+= Datif pluriel : den Kindern, den Leuten.
+
+? 2 adj | Complétez : « Das ist ein ___ Problem. » (groß)
++ großes
+- große | Après « ein », le neutre prend -es.
+- großer | -er est la marque du masculin.
+- großen | -en ne convient pas au nominatif.
+= Ein großer Mann, eine große Frau, ein großes Kind.
+
+? 2 adj | Complétez : « Die Familie wohnt in einem ___ Haus. » (klein)
++ kleinen
+- kleines | Au datif, la terminaison est -en.
+- kleinem | Après « einem », la terminaison est -en.
+- kleine | Au datif, la terminaison est -en.
+= Au datif, après un article : toujours -en.
+
+? 2 cause | Complétez : « der Mangel ___ Schulen »
++ an
+- von | « Manque de » se dit « Mangel an ».
+- auf | « Manque de » se dit « Mangel an ».
+- mit | « Manque de » se dit « Mangel an ».
+= Mangel an + datif.
+
+? 3 adj | Complétez : « Ich kenne den ___ Mann. » (jung)
++ jungen
+- junge | À l’accusatif masculin, la terminaison est -en.
+- junger | C’est la forme de « ein junger Mann », au nominatif.
+- junges | « Mann » est masculin.
+= Der junge Mann (sujet), den jungen Mann (objet).
+
+? 3 avis | Quelle phrase propose une solution ?
++ Man sollte mehr Schulen bauen.
+- Viele Kinder haben Hunger. | C’est un constat.
+- Wegen der Dürre ist die Ernte schlecht. | C’est une cause.
+- Deshalb ziehen viele in die Stadt. | C’est une conséquence.
+= Sollte, könnte, müsste : on propose avec prudence.
