@@ -1,0 +1,185 @@
+# Quiz de la page simulation/ – Terminale, allemand. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+
+@id terminale-l-allemand
+@classe Terminale
+@series L1 L2
+@matiere Allemand
+
+@chapitre adjectif | La terminaison de l’adjectif | fiches/revision/allemand/chapitre-declinaison-adjectif.html | fiches/revision/allemand/chapitre-declinaison-adjectif.html | 
+@notion fonction | Trouver le cas | 1. Commencez par la fonction
+@notion defini | Après der, die, das | 2. Avec un article défini : peu de marques fortes
+@notion ein | Après ein, kein, mein ou sans article | 3. Avec ein, kein, mein : regardez ce que montre l’article
+@notion groupes | Épithète ou attribut | 4. Application guidée : trois groupes nominaux
+
+? 1 fonction | Quel cas la préposition « mit » demande-t-elle ?
++ Le datif
+- L’accusatif | « Mit » est toujours suivi du datif.
+- Le nominatif | Le nominatif est le cas du sujet.
+- Le génitif | Le génitif suit par exemple « wegen ».
+= Mit dem Buch, mit der Schule, mit den Kollegen.
+
+? 1 defini | Complétez : « Der ___ Kurs beginnt. » (neu)
++ neue
+- neuer | « Der » montre déjà le masculin.
+- neuen | Le sujet est au nominatif singulier.
+- neu | L’adjectif placé devant le nom prend une terminaison.
+= Nominatif singulier après un article défini : -e.
+
+? 1 ein | Complétez : « Ein ___ Kurs beginnt. » (neu)
++ neuer
+- neue | « Ein » ne montre pas le masculin : l’adjectif doit le faire.
+- neuen | Le groupe est sujet : nominatif.
+- neues | « Kurs » est masculin.
+= « Ein » n’a pas de terminaison, l’adjectif porte le -er.
+
+? 1 ein | Complétez : « Ich suche einen ___ Kurs. » (neu)
++ neuen
+- neuer | « Einen » porte déjà la marque de l’accusatif.
+- neue | L’accusatif masculin demande -en.
+- neues | « Kurs » est masculin.
+= Accusatif masculin : einen neuen Kurs.
+
+? 1 groupes | Complétez : « Das Brot ist ___. » (frisch)
++ frisch
+- frisches | Après « sein », l’adjectif ne prend pas de terminaison.
+- frische | On dit « das frische Brot », mais « das Brot ist frisch ».
+= L’adjectif attribut reste invariable.
+
+? 2 defini | Complétez : « die ___ Bücher » (neu)
++ neuen
+- neue | Après « die » au pluriel, l’adjectif prend -en.
+- neuer | Cette forme ne suit pas l’article défini pluriel.
+= Au pluriel, après l’article défini : toujours -en.
+
+? 2 ein | Complétez : « Das ist mein ___ Buch. » (neu)
++ neues
+- neue | « Mein » ne montre pas le neutre : l’adjectif le montre.
+- neuer | « Buch » est neutre.
+- neuen | Le groupe est au nominatif singulier.
+= Neutre après « mein » sans terminaison : -es.
+
+? 2 ein | Complétez : « Er schneidet das Brot mit einem ___ Messer. » (scharf)
++ scharfen
+- scharfes | « Mit » demande le datif.
+- scharfem | « Einem » porte déjà la marque du datif.
+- scharfe | Au datif, on met -en après « einem ».
+= Mit einem scharfen Messer : avec un couteau aiguisé.
+
+? 2 fonction | Dans « Ich gebe dem neuen Schüler das Buch », à quel cas est « dem neuen Schüler » ?
++ Au datif
+- À l’accusatif | L’accusatif est « das Buch », la chose donnée.
+- Au nominatif | Le sujet est « ich ».
+= Celui à qui l’on donne est au datif.
+
+? 2 ein | Complétez : « Sie trinkt ___ Tee. » (heiß ; « der Tee »)
++ heißen
+- heißer | Ce serait le nominatif ; ici, le thé est ce qu’elle boit.
+- heiße | « Tee » est masculin.
+- heiß | Devant le nom, l’adjectif prend une terminaison.
+= Sans article, l’adjectif porte la marque de l’accusatif masculin : -en.
+
+? 3 ein | Complétez : « wegen ___ Regens » (stark)
++ starken
+- starkes | Le nom « Regens » porte déjà le -s du génitif.
+- starker | Ce n’est pas la marque du génitif masculin.
+- starkem | Ici, le nom en -s est au génitif.
+= Génitif masculin ou neutre sans article : l’adjectif prend -en.
+
+? 3 groupes | « Eine Frau arbeitet mit zwei ___ Kollegen. » (jung)
++ jungen
+- junge | « Mit » demande le datif, même après un nombre.
+- junger | Ce serait un génitif pluriel sans article.
+- jungem | « Kollegen » est ici au pluriel.
+= Datif pluriel : mit zwei jungen Kollegen.
+
+@chapitre ordre-mots | L’ordre des mots | fiches/revision/allemand/fiche-1.html | fiches/revision/allemand/fiche-1.html | 
+@notion place | La place du verbe | L’essentiel
+@notion phrase | Construire la phrase | À vous de jouer
+
+? 1 place | Dans une phrase déclarative simple, où est le verbe conjugué ?
++ En deuxième position
+- En première position | C’est le cas d’une question comme « Kommst du? ».
+- À la fin | C’est le cas de la subordonnée.
+= Heute lese ich : « heute » est premier, « lese » est deuxième.
+
+? 1 phrase | Complétez : « Heute ___ den Artikel. »
++ lese ich
+- ich lese | Avec « heute » en tête, le verbe passe avant le sujet.
+- lesen ich | Avec « ich », le verbe finit par -e.
+- ich lesen | Le verbe est mal placé et mal conjugué.
+= Un élément en tête, puis le verbe, puis le sujet.
+
+? 1 place | Après « weil », où va le verbe conjugué ?
++ À la fin de la subordonnée
+- Juste après « weil » | Le sujet suit « weil », le verbe attend la fin.
+- En deuxième position | C’est la règle de la principale.
+= Weil ich müde bin : parce que je suis fatigué.
+
+? 1 phrase | Que veut dire « weil » ?
++ parce que
+- pendant que | On dit « während ».
+- bien que | On dit « obwohl ».
+- si | On dit « wenn » ou « ob ».
+= « Weil » introduit une cause.
+
+? 1 phrase | Complétez : « Ich bleibe zu Hause, weil ich krank ___. »
++ bin
+- bist | « Bist » va avec « du ».
+- sein | Il faut un verbe conjugué.
+- ist | « Ist » va avec « er », « sie » ou « es ».
+= Le verbe conjugué ferme la subordonnée.
+
+? 2 place | Quelle phrase est correcte ?
++ Morgen fahren wir nach Dakar.
+- Morgen wir fahren nach Dakar. | Le verbe doit être deuxième.
+- Fahren morgen wir nach Dakar. | Une phrase déclarative ne commence pas par le verbe.
+- Morgen wir nach Dakar fahren. | Le verbe n’est à la fin que dans une subordonnée.
+= « Morgen » en tête, puis « fahren », puis « wir ».
+
+? 2 place | Quelle phrase est correcte ?
++ Er lernt, weil er Arzt werden möchte.
+- Er lernt, weil er möchte Arzt werden. | Le verbe conjugué « möchte » doit être à la fin.
+- Er lernt, weil möchte er Arzt werden. | Le sujet suit « weil ».
+- Er lernt, weil er Arzt möchte werden. | L’infinitif vient avant le modal conjugué.
+= Infinitif, puis modal conjugué tout à la fin.
+
+? 2 phrase | Complétez : « …, weil ich das Thema besser ___. »
++ verstehen möchte
+- möchte verstehen | Dans la subordonnée, « möchte » se place en dernier.
+- verstehe möchte | Avec un modal, l’autre verbe est à l’infinitif.
+- verstehen möchten | Avec « ich », on dit « möchte ».
+= L’infinitif, puis le modal conjugué.
+
+? 2 place | Dans « Am Montag habe ich keine Zeit », qu’est-ce qui occupe la première position ?
++ am Montag
+- am | Le groupe entier compte pour une seule position.
+- habe | C’est la deuxième position.
+- ich | Le sujet vient ici après le verbe.
+= Une position peut contenir plusieurs mots.
+
+? 2 phrase | Réunissez : « Sie ist froh. Sie hat Ferien. » (weil)
++ Sie ist froh, weil sie Ferien hat.
+- Sie ist froh, weil sie hat Ferien. | Le verbe doit aller à la fin.
+- Sie ist froh, weil hat sie Ferien. | Le sujet suit « weil ».
+= Une virgule avant « weil », et le verbe à la fin.
+
+? 3 place | La phrase commence par la subordonnée : « Weil es regnet, ___ zu Hause. »
++ bleiben wir
+- wir bleiben | La subordonnée occupe la première position : le verbe suit.
+- wir zu bleiben | Ce groupe n’a pas de verbe conjugué.
+= Toute la subordonnée compte pour la première position.
+
+? 3 phrase | Quelle phrase est entièrement correcte ?
++ Heute lese ich den Artikel, weil ich das Thema besser verstehen möchte.
+- Heute ich lese den Artikel, weil ich das Thema besser verstehen möchte. | Dans la principale, le verbe doit être deuxième.
+- Heute lese ich den Artikel, weil ich möchte das Thema besser verstehen. | Dans la subordonnée, « möchte » va à la fin.
+- Heute lese ich der Artikel, weil ich das Thema besser verstehen möchte. | « Artikel » est objet : il faut « den ».
+= Verbe deuxième dans la principale, dernier dans la subordonnée.

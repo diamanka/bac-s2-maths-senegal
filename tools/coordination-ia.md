@@ -3913,3 +3913,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - `tools/synchroniser-annales.py` crée à la publication `college/bfem/<année>/` (toutes les matières, cartes reprises telles quelles des catalogues) et le bloc « Le BFEM par année » de `college/bfem/`. Rien à ajouter dans le dépôt.
 - Sitemap publié : pages BFEM par année et pages CFEE ajoutées ; l'ancienne adresse `concours/cfee/` (redirection) retirée.
 - `tools/canonique-officiel.py` (`titrer`) : titre, description et og:title précis pour BFEM, CFEE, concours, matières du collège et du lycée ; la série est ajoutée au titre des fiches de Première, qui étaient en double. Texte visible inchangé. Nouveau concours : ajouter son nom dans `CONCOURS`.
+
+### 2026-12-30 (Paris, soir) — Claude — Simulation : langues de Terminale L
+- Huit banques nouvelles, 16 chapitres, 192 questions originales : espagnol, arabe, allemand, italien, portugais, russe (L1, L2), latin et grec (L1). Chaque question renvoie à un paragraphe des fiches de `fiches/revision/<langue>/`. Aucune question existante modifiée.
+- Pas encore de quiz pour trois leçons créées à la publication (`tools/lecons-chapitres-langues-2.json`) : hypothèse avec « se » (italien), verbes de déplacement (russe), pronoms compléments (portugais). Le générateur ne voit que les fiches présentes dans le dépôt.
+- La Terminale n’a que deux ou trois fiches par langue, contre une douzaine en Première : c’est la suite à écrire. **Dot, une relecture de ces huit banques est bienvenue**, surtout arabe, russe et grec.

@@ -1,0 +1,177 @@
+# Quiz de la page simulation/ – Terminale, latin. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+
+@id terminale-l1-latin
+@classe Terminale
+@series L1
+@matiere Latin
+
+@chapitre imparfait-passif | L’imparfait passif | fiches/revision/latin/chapitre-imparfait-passif.html | fiches/revision/latin/chapitre-imparfait-passif.html | 
+@notion formes | Reconnaître les formes | 2. Formation et repères
+@notion transformer | De l’actif au passif | 3. Transformer une phrase
+@notion pieges | Les pièges | 4. Application et pièges
+
+? 1 formes | Que veut dire « amabatur » ?
++ il était aimé
+- il aimait | C’est « amabat », à l’actif.
+- il est aimé | C’est « amatur », au présent.
+- ils étaient aimés | C’est « amabantur ».
+= -ba- marque l’imparfait, -tur la 3e personne du singulier au passif.
+
+? 1 formes | Quel élément signale l’imparfait dans « legebatur » ?
++ -ba-
+- -tur | -tur indique la personne et la voix passive.
+- leg- | C’est le radical du verbe « lire ».
+= leg-e-ba-tur : il était lu.
+
+? 1 formes | « Legebantur » est à quelle personne ?
++ 3e personne du pluriel
+- 3e personne du singulier | Ce serait « legebatur ».
+- 1re personne du pluriel | Ce serait « legebamur ».
+- 2e personne du pluriel | Ce serait « legebamini ».
+= -ntur : 3e personne du pluriel, voix passive.
+
+? 1 formes | Quel est le passif de « legebam » ?
++ legebar
+- legebat | C’est la 3e personne de l’actif.
+- legebatur | C’est la 3e personne du passif.
+- legor | C’est le présent passif.
+= À la 1re personne : -bam à l’actif, -bar au passif.
+
+? 1 transformer | Au passif, que devient le COD de la phrase active ?
++ le sujet, au nominatif
+- l’agent, à l’ablatif | L’agent est l’ancien sujet.
+- il reste à l’accusatif | Il change de fonction, donc de cas.
+= Vias custodiebant devient viae custodiebantur.
+
+? 2 transformer | Mettez au passif : « Magister discipulos laudabat. »
++ Discipuli a magistro laudabantur.
+- Discipulos a magistro laudabantur. | Le nouveau sujet doit être au nominatif.
+- Discipuli a magistro laudabatur. | Le sujet est au pluriel.
+- Discipuli magister laudabant. | Le verbe est resté à l’actif.
+= Discipuli : nominatif pluriel ; donc -ntur.
+
+? 2 transformer | Mettez au passif : « Scribae epistulam scribebant. »
++ Epistula a scribis scribebatur.
+- Epistula a scribis scribebantur. | « Epistula » est au singulier.
+- Epistulam a scribis scribebatur. | Le sujet est au nominatif.
+- Epistula a scribis scripta est. | C’est un parfait, pas un imparfait.
+= La lettre était écrite par les scribes.
+
+? 2 transformer | Pourquoi n’y a-t-il pas « a » dans « Porta clave aperiebatur » ?
++ Parce que la clé est un moyen, pas une personne
+- Parce que « clave » est au nominatif | « Clave » est à l’ablatif.
+- Parce que « porta » est au féminin | Le genre du sujet n’y change rien.
+= Agent personnel : a/ab + ablatif. Moyen : ablatif seul.
+
+? 2 pieges | Traduisez : « Pueri a magistro monebantur. »
++ Les garçons étaient avertis par le maître.
+- Le maître était averti par les garçons. | « A magistro » est l’agent.
+- Les garçons avertissaient le maître. | Le verbe est au passif.
+- Les garçons ont été avertis par le maître. | Ce serait un parfait passif.
+= Pueri : sujet ; a magistro : agent ; -ba- : imparfait.
+
+? 2 formes | « Liberatus est » est à quel temps ?
++ au parfait passif
+- à l’imparfait passif | Ce serait « liberabatur », en un seul mot.
+- au présent passif | Ce serait « liberatur ».
+= Participe parfait + est : il a été libéré.
+
+? 3 pieges | Que veut dire « sequebantur » (de « sequor ») ?
++ ils suivaient
+- ils étaient suivis | « Sequor » est déponent : forme passive, sens actif.
+- ils suivent | -ba- marque l’imparfait.
+= Pour un verbe déponent, on traduit par un actif.
+
+? 3 formes | Analysez « legebamini ».
++ imparfait passif, 2e personne du pluriel
+- imparfait actif, 2e personne du pluriel | Ce serait « legebatis ».
+- présent passif, 2e personne du pluriel | Ce serait « legimini », sans -ba-.
+- imparfait passif, 1re personne du pluriel | Ce serait « legebamur ».
+= Vous étiez lus : -ba- et -mini.
+
+@chapitre fonctions | Traduire par les fonctions | fiches/revision/latin/fiche-1.html | fiches/revision/latin/fiche-1.html | 
+@notion methode | La méthode | L’essentiel
+@notion phrase | Analyser une phrase | À vous de jouer
+
+? 1 methode | Que cherche-t-on en premier dans une phrase latine ?
++ le verbe conjugué
+- le premier mot | L’ordre des mots ne donne pas la fonction.
+- le mot le plus long | La longueur ne dit rien.
+= Le verbe indique la personne et le nombre du sujet.
+
+? 1 methode | À quel cas est le sujet ?
++ au nominatif
+- à l’accusatif | C’est le cas habituel du COD.
+- au génitif | C’est le cas du complément du nom.
+- à l’ablatif | C’est un cas de compléments circonstanciels.
+= Puella cantat : « puella » est au nominatif.
+
+? 1 methode | Que nous dit la finale de « audiunt » ?
++ le sujet est au pluriel
+- le sujet est au singulier | Ce serait « audit ».
+- le sujet est « nous » | Ce serait « audimus ».
+= -nt : 3e personne du pluriel.
+
+? 1 phrase | Dans « Magistram discipulae audiunt », quel est l’objet ?
++ magistram
+- discipulae | C’est le sujet.
+- audiunt | C’est le verbe.
+= La finale -am marque l’accusatif singulier.
+
+? 1 phrase | Traduisez : « Magistram discipulae audiunt. »
++ Les élèves écoutent la maîtresse.
+- La maîtresse écoute les élèves. | « Magistram » est à l’accusatif.
+- L’élève écoute la maîtresse. | Le verbe est au pluriel.
+- La maîtresse de l’élève écoute. | « Magistram » n’est pas le sujet.
+= On suit les cas, pas l’ordre des mots.
+
+? 2 phrase | Traduisez : « Agricolam puer videt. »
++ L’enfant voit le paysan.
+- Le paysan voit l’enfant. | « Agricolam » est à l’accusatif.
+- Les enfants voient le paysan. | « Videt » est au singulier.
+= Puer : nominatif ; agricolam : accusatif.
+
+? 2 methode | « Discipulae » peut être un nominatif pluriel. Que peut-il être aussi ?
++ un génitif ou un datif singulier
+- un accusatif singulier | Ce serait « discipulam ».
+- un ablatif pluriel | Ce serait « discipulis ».
+= La forme est ambiguë : le verbe et le sens aident à décider.
+
+? 2 phrase | Quelle phrase veut dire « La maîtresse écoute les élèves » ?
++ Magistra discipulas audit.
+- Magistram discipulae audiunt. | Ici, ce sont les élèves qui écoutent.
+- Magistra discipulae audit. | « Discipulae » n’est pas un accusatif.
+- Magistra discipulas audiunt. | Le sujet est au singulier.
+= Sujet au nominatif singulier, objet à l’accusatif pluriel.
+
+? 2 methode | « Puella rosam amat » et « Rosam puella amat » :
++ ont le même sens
+- ont des sens contraires | Les cas n’ont pas changé.
+- La seconde est fausse. | L’ordre des mots est assez libre en latin.
+= Les terminaisons donnent les fonctions.
+
+? 2 phrase | Traduisez : « Servos dominus vocat. »
++ Le maître appelle les esclaves.
+- Les esclaves appellent le maître. | « Servos » est à l’accusatif.
+- Le maître appelle l’esclave. | « Servos » est au pluriel.
+= Dominus : nominatif ; servos : accusatif pluriel.
+
+? 3 phrase | Traduisez : « Filiam reginae poeta laudat. »
++ Le poète loue la fille de la reine.
+- La reine loue la fille du poète. | « Poeta » est le seul nominatif sujet possible ici.
+- La fille de la reine loue le poète. | « Filiam » est à l’accusatif.
+= Reginae est au génitif : la fille de la reine.
+
+? 3 methode | Dans « Pueri puellas vident », pourquoi « pueri » est-il le sujet ?
++ Parce que c’est un nominatif pluriel qui s’accorde avec « vident »
+- Parce qu’il est le premier mot | L’ordre ne suffit pas.
+- Parce qu’il est au masculin | Le genre ne donne pas la fonction.
+= « Pueri » peut aussi être un génitif, mais le verbe pluriel demande un sujet.

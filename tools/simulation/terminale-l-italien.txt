@@ -1,0 +1,188 @@
+# Quiz de la page simulation/ – Terminale, italien. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+
+@id terminale-l-italien
+@classe Terminale
+@series L1 L2
+@matiere Italien
+
+@chapitre passif | De l’actif au passif | fiches/revision/italien/chapitre-actif-passif.html | fiches/revision/italien/chapitre-actif-passif.html | 
+@notion cod | Trouver le complément d’objet | 1. Avant de commencer
+@notion former | Former le passif | 2. Construire, puis vérifier
+@notion etat | Action ou état | 3. Action ou état ?
+@notion agent | L’agent avec « da » | Application supplémentaire : un agent facultatif ne change pas le sens du sujet
+
+? 1 cod | Dans « Le alunne leggono il bando », quel mot devient le sujet au passif ?
++ il bando
+- le alunne | Au passif, elles deviennent l’agent.
+- leggono | C’est le verbe.
+= Les élèves lisent quoi ? L’avis : c’est lui qui devient sujet.
+
+? 1 former | Complétez : « Le porte ___ chiuse dal custode. » (présent)
++ sono
+- è | « Le porte » est au pluriel.
+- hanno | Le passif se forme avec « essere ».
+- erano | C’est l’imparfait.
+= Présent passif : sono + participe passé.
+
+? 1 former | Complétez : « Le vincitrici sono ___ dalla giuria. » (scegliere)
++ scelte
+- scelto | Le participe s’accorde avec « le vincitrici ».
+- scelti | Le sujet est féminin.
+- scelta | Le sujet est au pluriel.
+= Féminin pluriel : la finale est -e.
+
+? 1 agent | « da » + « il » donne :
++ dal
+- del | « Del » vient de « di » + « il ».
+- dalla | « Dalla » vient de « da » + « la ».
+- dai | « Dai » vient de « da » + « i ».
+= Il libro è letto dal ragazzo.
+
+? 1 agent | Quel mot introduit celui qui fait l’action ?
++ da
+- per | « Per i clienti » veut dire « pour les clients ».
+- di | « Di » indique souvent l’appartenance.
+- con | « Con » veut dire « avec ».
+= L’agent est introduit par « da ».
+
+? 2 former | Mettez au passif : « Il custode chiuderà le porte. »
++ Le porte saranno chiuse dal custode.
+- Le porte sono chiuse dal custode. | C’est le présent, pas le futur.
+- Le porte saranno chiuso dal custode. | Le participe s’accorde avec « le porte ».
+- Le porte chiuderanno il custode. | Le verbe est resté à l’actif.
+= Le futur passe sur « essere » : saranno.
+
+? 2 former | Mettez au passif : « Il custode ha chiuso le porte. »
++ Le porte sono state chiuse dal custode.
+- Le porte sono chiuse dal custode. | C’est un présent, pas un passé composé.
+- Le porte hanno state chiuse dal custode. | « Essere » se conjugue avec « essere ».
+- Le porte sono stato chiuse dal custode. | « Stato » s’accorde aussi.
+= Passé composé : sono state + chiuse, deux accords.
+
+? 2 former | Mettez au passif : « I tecnici riparavano le stampanti. »
++ Le stampanti erano riparate dai tecnici.
+- Le stampanti era riparato dai tecnici. | Le sujet est féminin pluriel.
+- Le stampanti sono riparate dai tecnici. | Le verbe de départ est à l’imparfait.
+- Le stampanti erano riparate per i tecnici. | « Per » veut dire « pour ».
+= Imparfait : erano, et participe au féminin pluriel.
+
+? 2 etat | Que montre clairement « La porta viene chiusa alle diciotto » ?
++ Une action : on ferme la porte à 18 heures.
+- Un état : la porte est déjà fermée. | Ce sens est possible avec « è chiusa ».
+- Un mouvement : la porte vient. | Ici, « venire » sert d’auxiliaire.
+= « Venire » + participe souligne l’action, aux temps simples.
+
+? 2 cod | Pourquoi « Le alunne parlano del bando » ne se met-il pas à ce passif ?
++ Parce que le verbe n’a pas de complément d’objet direct
+- Parce que « alunne » est au féminin | Le genre du sujet n’empêche rien.
+- Parce que le verbe est au présent | Le présent passif existe.
+= « Del bando » est introduit par « di » : ce n’est pas un objet direct.
+
+? 2 agent | Complétez : « La lettera è stata archiviata ___ bibliotecaria. »
++ dalla
+- dal | « Bibliotecaria » est féminin.
+- dalle | « Bibliotecaria » est au singulier.
+- della | « Della » vient de « di » + « la ».
+= da + la = dalla.
+
+? 3 former | Mettez au passif : « L’architetta ha disegnato le finestre. »
++ Le finestre sono state disegnate dall’architetta.
+- Le finestre sono state disegnato dall’architetta. | Le participe s’accorde avec « le finestre ».
+- Le finestre sono disegnate dall’architetta. | Il manque la marque du passé composé.
+- Le finestre è stata disegnata dall’architetta. | Le sujet est au pluriel.
+= Trois formes s’accordent : sono, state, disegnate.
+
+@chapitre futur | Futur simple et futur antérieur | fiches/revision/italien/fiche-1.html | fiches/revision/italien/fiche-1.html | 
+@notion formes | Les formes | L’essentiel
+@notion emploi | Choisir le bon futur | À vous de jouer
+
+? 1 formes | Que veut dire « ti chiamerò » ?
++ je t’appellerai
+- je t’appelle | Le présent est « ti chiamo ».
+- je t’ai appelé | On dit « ti ho chiamato ».
+- tu m’appelleras | On dit « mi chiamerai ».
+= La finale -ò marque la 1re personne du futur.
+
+? 1 formes | Que veut dire « avrò finito » ?
++ j’aurai fini
+- j’ai fini | On dit « ho finito ».
+- je finirai | On dit « finirò ».
+- j’avais fini | On dit « avevo finito ».
+= Auxiliaire au futur + participe passé.
+
+? 1 formes | Futur de « chiamare » avec « io » :
++ chiamerò
+- chiamarò | Au futur, le « a » de -are devient « e ».
+- chiamo | C’est le présent.
+- chiamavo | C’est l’imparfait.
+= Verbes en -are : chiamare, chiamerò.
+
+? 1 formes | Futur de « avere » avec « noi » :
++ avremo
+- averemo | Le « e » du milieu disparaît.
+- abbiamo | C’est le présent.
+- avranno | Cette forme va avec « loro ».
+= Avrò, avrai, avrà, avremo, avrete, avranno.
+
+? 1 emploi | Complétez : « Domani ___ mia zia. » (visitare, io)
++ visiterò
+- visitavo | L’action est à venir.
+- ho visitato | C’est un passé.
+- avrò visitato | Rien n’indique une action terminée avant une autre.
+= « Domani » demande un futur simple.
+
+? 2 formes | Complétez : « Quando sarai ___, mangeremo. » (arrivare, à une femme)
++ arrivata
+- arrivato | Avec « essere », le participe s’accorde avec une femme.
+- arrivare | Il faut le participe passé.
+- arrivate | Vous parlez à une seule personne.
+= Arrivare se conjugue avec « essere » : le participe s’accorde.
+
+? 2 emploi | Complétez : « Quando ___ il lavoro, ti chiamerò. » (finire, io)
++ avrò finito
+- avevo finito | C’est le plus-que-parfait.
+- ho finito | L’action est encore à venir.
+- sarò finito | « Finire qualcosa » prend « avere ».
+= Le travail sera terminé avant l’appel.
+
+? 2 emploi | Dans « Quando avrò mangiato, uscirò », que se passe-t-il d’abord ?
++ Je mange.
+- Je sors. | La sortie est au futur simple : elle vient après.
+- Les deux en même temps. | Le futur antérieur montre un ordre.
+= Le futur antérieur indique l’action terminée en premier.
+
+? 2 formes | Quel auxiliaire dans « ___ partiti prima di sera » (loro) ?
++ saranno
+- avranno | « Partire » se conjugue avec « essere ».
+- sono | Il faut un futur.
+- sarete | « Sarete » va avec « voi ».
+= Saranno partiti : ils seront partis.
+
+? 2 emploi | Quelle phrase veut dire « Je t’écrirai quand j’aurai lu le livre » ?
++ Ti scriverò quando avrò letto il libro.
+- Ti scriverò quando avevo letto il libro. | « Avevo letto » : j’avais lu.
+- Ti scrivevo quando avrò letto il libro. | « Scrivevo » : j’écrivais.
+- Ti avrò scritto quando leggerò il libro. | L’ordre des actions est inversé.
+= Lire d’abord (futur antérieur), écrire ensuite (futur simple).
+
+? 3 formes | Futur antérieur de « scrivere » avec « tu » :
++ avrai scritto
+- avrai scrivuto | Le participe est irrégulier.
+- sarai scritto | « Scrivere » prend « avere ».
+- scriverai | C’est le futur simple.
+= Scrivere : participe scritto.
+
+? 3 emploi | Quelle phrase est correcte ?
++ Quando avremo studiato, usciremo.
+- Quando avremo studiare, usciremo. | Après l’auxiliaire, il faut le participe.
+- Quando avremo studiato, uscivamo. | « Uscivamo » est un imparfait.
+- Quando saremo studiato, usciremo. | « Studiare » prend « avere ».
+= Avremo studiato, puis usciremo.

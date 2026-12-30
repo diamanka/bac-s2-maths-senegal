@@ -1,0 +1,188 @@
+# Quiz de la page simulation/ – Terminale, espagnol. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+
+@id terminale-l-espagnol
+@classe Terminale
+@series L1 L2
+@matiere Espagnol
+
+@chapitre discours-indirect | Le discours indirect | fiches/revision/espagnol/chapitre-discours-indirect.html | fiches/revision/espagnol/chapitre-discours-indirect.html | 
+@notion personne | Qui parle, à qui ? | 1. Situer le nouveau récit
+@notion temps | Le temps du verbe | 2. Déclaration au passé : marquer le lien temporel
+@notion question | Questions et consignes | 3. Question et consigne : choisir le bon lien
+@notion reperes | Les repères de temps et de lieu | 4. Application guidée : ajuster les repères
+
+? 1 personne | Elena dice: «Estoy en casa». Complétez : « Elena dice que ___ en casa. »
++ está
+- estoy | « Estoy » voudrait dire que c’est vous qui êtes chez vous.
+- estaba | « Dice » est au présent : il n’y a pas de recul dans le passé.
+- estás | On ne parle pas à Elena, on parle d’elle.
+= Avec « dice », on garde le présent ; on change seulement la personne : yo devient ella.
+
+? 1 temps | «Vivo aquí». Complétez : « Dijo que ___ allí. »
++ vivía
+- vive | Après « dijo », et avec « allí », le récit est situé à distance dans le passé.
+- vivirá | La phrase de départ est au présent, pas au futur.
+- viviera | Après « decir que » pour une déclaration, on emploie l’indicatif.
+= Après « dijo », le présent devient souvent un imparfait de l’indicatif.
+
+? 1 question | «¿Vienes mañana?» Complétez : « Me preguntó ___ venía al día siguiente. »
++ si
+- que | « Que » introduit une déclaration, pas une question.
+- cuando | La question ne demande pas « quand ».
+- sí | Avec un accent, « sí » veut dire « oui ».
+= Une question à laquelle on répond par oui ou non se rapporte avec « si ».
+
+? 2 temps | «Volveré». Complétez, dans un récit au passé éloigné : « Dijo que ___. »
++ volvería
+- volvió | Le retour n’est pas encore accompli au moment où il parle.
+- volvía | L’imparfait correspond à un présent de départ, pas à un futur.
+- había vuelto | Ce temps marque une action déjà terminée.
+= Le futur devient conditionnel : c’est le futur vu depuis le passé.
+
+? 2 temps | «He perdido mi cuaderno». Quelle phrase rapporte ces mots de Marta ?
++ Dijo que había perdido su cuaderno.
+- Dijo que perdería su cuaderno. | Le conditionnel annoncerait une perte à venir.
+- Dijo que había perdido mi cuaderno. | « Mi » désignerait votre cahier, pas celui de Marta.
+- Dijo que he perdido su cuaderno. | « He perdido » voudrait dire que c’est vous qui l’avez perdu.
+= Le passé composé devient plus-que-parfait, et « mi » devient « su ».
+
+? 2 question | «Cierra la puerta». Complétez : « Me pidió que ___ la puerta. »
++ cerrara
+- cerraba | Après « pidió que », il faut le subjonctif.
+- cierra | C’est l’impératif de la phrase directe.
+- cerraría | Le conditionnel ne sert pas à rapporter un ordre après « que ».
+= Un ordre rapporté au passé : « pidió que » + imparfait du subjonctif (cerrara ou cerrase).
+
+? 2 question | Complétez : « Me pide que ___ la puerta. » (cerrar)
++ cierre
+- cerrara | « Pide » est au présent : on emploie le subjonctif présent.
+- cierra | Après « pide que », il faut le subjonctif.
+- cerrar | Après « que », le verbe est conjugué.
+= Au présent : « pide que » + présent du subjonctif.
+
+? 2 question | «¿Dónde estudias?» Quelle phrase est correcte ?
++ Me preguntó dónde estudiaba.
+- Me preguntó donde estudiaba. | Le mot interrogatif garde son accent écrit.
+- Me preguntó si dónde estudiaba. | « Si » ne s’ajoute pas à un mot interrogatif.
+- Me preguntó ¿dónde estudiaba? | La question indirecte ne prend pas de points d’interrogation.
+= Dans l’interrogation indirecte, « dónde » garde son accent.
+
+? 1 reperes | On rapporte les paroles longtemps après. Que devient « mañana » ?
++ al día siguiente
+- ayer | « Ayer » veut dire « hier ».
+- la víspera | « La víspera » est la veille.
+- aquel día | Cette expression remplace plutôt « hoy ».
+= « Al día siguiente » : le lendemain du jour où la personne a parlé.
+
+? 2 reperes | «Estoy ocupado hoy», dit Pablo. Une semaine plus tard, que devient « hoy » ?
++ aquel día
+- mañana | « Mañana » veut dire « demain ».
+- al día siguiente | C’est le lendemain, pas le jour même.
+- hoy | « Hoy » désignerait le jour où vous racontez.
+= « Hoy » était le jour de la parole : on écrit « aquel día ».
+
+? 3 temps | Pourquoi peut-on dire « El profesor dijo que la Tierra gira alrededor del Sol » ?
++ Parce que ce fait est toujours vrai.
+- Parce que « dijo » est un présent. | « Dijo » est un passé simple.
+- Parce que le verbe « girar » n’a pas d’imparfait. | Il en a un : « giraba ».
+= Le recul du temps n’est pas obligatoire : une vérité générale peut rester au présent.
+
+? 3 reperes | Lucía a dit à Diego : «Te enviaré mi trabajo mañana». Deux semaines après, que dit Diego ?
++ Me dijo que me enviaría su trabajo al día siguiente.
+- Me dijo que te enviaría mi trabajo al día siguiente. | Diego parle : « te » devient « me » et « mi » devient « su ».
+- Me dijo que me enviará su trabajo mañana. | Deux semaines après, « mañana » ne désigne plus le bon jour.
+- Me dijo que me enviaba su trabajo la víspera. | « La víspera » est la veille.
+= On vérifie trois choses : la personne, le temps et le repère de jour.
+
+@chapitre condition-but | La condition et le but | fiches/revision/espagnol/fiche-1.html | fiches/revision/espagnol/fiche-1.html | 
+@notion si | La condition avec « si » | L’essentiel
+@notion para | Le but avec « para » | À vous de jouer
+
+? 1 si | Complétez : « Si ___ tiempo mañana, visitaremos la biblioteca. » (tener, nosotros)
++ tenemos
+- tendremos | En espagnol, pas de futur après « si » qui exprime une condition.
+- tengamos | Pas de subjonctif présent après « si ».
+- tener | Le verbe doit être conjugué.
+= Condition possible : si + présent de l’indicatif.
+
+? 1 si | Complétez : « Si llegas temprano, ___ hablar. » (poder, nosotros)
++ podremos
+- pudimos | C’est un passé, or la conséquence est à venir.
+- podamos | La conséquence se met à l’indicatif.
+- podríais | Le sujet est « nosotros », pas « vosotros ».
+= La conséquence peut être au futur : podremos hablar.
+
+? 1 para | Complétez : « Voy a la biblioteca para ___ información. » (buscar)
++ buscar
+- busco | Après « para », le verbe reste à l’infinitif quand le sujet est le même.
+- buscando | « Para » n’est pas suivi du gérondif.
+- buscaré | « Para » n’est pas suivi du futur.
+= Para + infinitif : c’est la même personne qui va et qui cherche.
+
+? 1 para | Quel mot exprime le but dans « Estudio para aprobar » ?
++ para
+- estudio | C’est le verbe principal.
+- aprobar | C’est l’action visée, pas le mot qui exprime le but.
+= « Estudio para aprobar » : j’étudie pour réussir.
+
+? 1 si | Que veut dire « Si llueve, me quedaré en casa » ?
++ S’il pleut, je resterai à la maison.
+- S’il pleuvait, je resterais à la maison. | « Llueve » est un présent.
+- Quand il a plu, je suis resté à la maison. | « Me quedaré » est un futur.
+- Oui, il pleut, je reste à la maison. | « Sí » (oui) porte un accent.
+= Le présent après « si » et le futur ensuite : la chose est possible.
+
+? 2 si | Quelle phrase est correcte ?
++ Si estudias, aprobarás.
+- Si estudiarás, aprobarás. | Pas de futur après « si » de condition.
+- Si estudies, aprobarás. | Pas de subjonctif présent après « si ».
+- Si estudiar, aprobarás. | Il faut conjuguer le verbe.
+= Si + présent, puis futur.
+
+? 2 para | Quelle phrase veut dire « Je t’appelle pour t’inviter » ?
++ Te llamo para invitarte.
+- Te llamo por invitarte. | Le but se dit avec « para ».
+- Te llamo para te invitar. | Le pronom se colle à la fin de l’infinitif.
+- Te llamo para invito. | Après « para », il faut l’infinitif.
+= Para + infinitif, et le pronom vient après l’infinitif : invitarte.
+
+? 2 para | « Te doy el libro para que lo ___. » Quel verbe convient ? (leer, tú)
++ leas
+- lees | « Para que » demande le subjonctif.
+- leer | Après « que », le verbe est conjugué.
+- leerás | « Para que » n’est pas suivi du futur.
+= Les deux sujets sont différents (yo, tú) : para que + subjonctif.
+
+? 2 si | Complétez : « Si no ___ el autobús, iremos a pie. » (venir)
++ viene
+- vendrá | Pas de futur après « si » de condition.
+- venga | Pas de subjonctif présent après « si ».
+- vienen | « El autobús » est au singulier.
+= Venir : il change de voyelle, viene.
+
+? 2 si | Dans « Iré al mercado si tengo dinero », quelle est la condition ?
++ si tengo dinero
+- iré al mercado | C’est la conséquence.
+- al mercado | C’est le lieu.
+= La condition peut venir en second : les temps ne changent pas.
+
+? 3 para | Pourquoi dit-on « para que vengas » et non « para venir » dans « Te llamo para que vengas » ?
++ Parce que celui qui appelle et celui qui vient sont différents.
+- Parce que « llamo » est au présent. | Le temps de « llamar » n’y change rien.
+- Parce que « venir » n’a pas d’infinitif. | « Venir » est justement l’infinitif.
+= Même sujet : para + infinitif. Sujets différents : para que + subjonctif.
+
+? 3 si | Quelle phrase complète est correcte ?
++ Si tenemos tiempo mañana, visitaremos la biblioteca para buscar información.
+- Si tendremos tiempo mañana, visitaremos la biblioteca para buscar información. | Pas de futur après « si » de condition.
+- Si tenemos tiempo mañana, visitaremos la biblioteca para buscamos información. | Après « para », il faut l’infinitif.
+- Si tenemos tiempo mañana, visitamos ayer la biblioteca para buscar información. | « Ayer » (hier) ne va pas avec une condition future.
+= Présent après « si », futur dans la conséquence, infinitif après « para ».

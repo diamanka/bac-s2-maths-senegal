@@ -1,0 +1,178 @@
+# Quiz de la page simulation/ – Terminale, russe. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+
+@id terminale-l-russe
+@classe Terminale
+@series L1 L2
+@matiere Russe
+
+@chapitre cas | Choisir le cas : стать, писать, из | fiches/revision/russe/chapitre-choisir-les-cas.html | fiches/revision/russe/chapitre-choisir-les-cas.html | 
+@notion stat | стать et l’instrumental | 2. Стать : état ou métier acquis
+@notion pisat | писать et le datif | 3. Писать : distinguer le message du destinataire
+@notion iz | из et le génitif | 4. Из : origine d’un lieu ou matériau
+@notion groupe | Accorder tout le groupe | Application supplémentaire : identifier ce que désigne le groupe
+
+? 1 stat | Complétez : « Брат стал ___. » (инженер)
++ инженером
+- инженер | Après « стать », le métier se met à l’instrumental.
+- инженеру | C’est le datif.
+- инженера | C’est le génitif.
+= Mon frère est devenu ingénieur : стал инженером.
+
+? 1 pisat | Complétez : « Она пишет письмо ___. » (друг)
++ другу
+- друг | Le destinataire n’est pas au nominatif.
+- другом | C’est l’instrumental.
+- друга | C’est le génitif ou l’accusatif.
+= Celui à qui l’on écrit est au datif.
+
+? 1 iz | Quel cas suit la préposition « из » ?
++ Le génitif
+- Le datif | Le datif suit par exemple « к ».
+- L’instrumental | L’instrumental suit par exemple « с » (avec).
+- L’accusatif | On emploie l’accusatif avec « в » pour dire où l’on va.
+= Из школы, из музея, из Сенегала.
+
+? 1 iz | Complétez : « Мы вернулись из ___. » (школа)
++ школы
+- школу | C’est l’accusatif : on va « в школу ».
+- школе | C’est le prépositionnel : on est « в школе ».
+- школа | « Из » demande le génitif.
+= Из + génitif : из школы.
+
+? 1 stat | Complétez : « Амина ___ врачом. »
++ стала
+- стал | Le verbe s’accorde avec « Амина ».
+- стали | Le sujet est au singulier.
+= Au passé, « стать » s’accorde avec le sujet, pas avec le métier.
+
+? 2 pisat | Dans « Она пишет письмо другу », à quel cas est « письмо » ?
++ À l’accusatif
+- Au datif | Le datif est « другу ».
+- Au génitif | Ce serait « письма ».
+- À l’instrumental | Ce serait « письмом ».
+= C’est l’objet écrit ; sa forme est la même qu’au nominatif.
+
+? 2 pisat | Que veut dire « Она пишет о брате » ?
++ Elle écrit au sujet de son frère.
+- Elle écrit à son frère. | On dirait « пишет брату ».
+- Elle écrit avec son frère. | On dirait « пишет с братом ».
+= « О » + prépositionnel : le sujet dont on parle.
+
+? 2 iz | « Мы идём ___ музея. » Quel mot convient ?
++ из
+- в | « В музей » voudrait dire « au musée », avec une autre forme.
+- о | « О » demande le prépositionnel : « о музее ».
+= Из музея : du musée, on en vient.
+
+? 2 stat | Que veut dire « Он стал читать » ?
++ Il s’est mis à lire.
+- Il est devenu lecteur. | On aurait un nom à l’instrumental.
+- Il a fini de lire. | « Стал » marque ici un début.
+= « Стать » + infinitif : commencer à.
+
+? 2 groupe | Complétez : « Я пишу ___ письмо. » (старый друг)
++ старому другу
+- старый другу | L’adjectif doit aussi passer au datif.
+- старым другом | C’est l’instrumental.
+- старого друга | C’est le génitif ou l’accusatif.
+= J’écris une lettre à un vieil ami : datif pour les deux mots.
+
+? 3 groupe | Complétez : « Олег стал ___. » (хороший преподаватель)
++ хорошим преподавателем
+- хороший преподавателем | L’adjectif doit suivre le cas du nom.
+- хорошему преподавателю | C’est le datif.
+- хорошего преподавателя | C’est le génitif ou l’accusatif.
+= Instrumental pour l’adjectif et pour le nom.
+
+? 3 groupe | Complétez : « Он вернулся из ___. » (маленький город)
++ маленького города
+- маленький города | L’adjectif doit aussi être au génitif.
+- маленькому городу | C’est le datif.
+- маленьком городе | C’est le prépositionnel.
+= Génitif masculin : -ого pour l’adjectif, -а pour le nom.
+
+@chapitre aspect | L’aspect du verbe et l’objet | fiches/revision/russe/fiche-1.html | fiches/revision/russe/fiche-1.html | 
+@notion aspect | L’aspect et l’accusatif | L’essentiel
+@notion choisir | Choisir le bon verbe | À vous de jouer
+
+? 1 aspect | Quel verbe insiste sur le résultat ?
++ прочитать
+- читать | Il présente l’activité, sans dire si elle est finie.
+- читал | C’est le passé de « читать », qui présente l’activité.
+= Прочитать : lire jusqu’au bout.
+
+? 1 aspect | Complétez : « читать ___ » (статья)
++ статью
+- статья | L’objet du verbe se met à l’accusatif.
+- статьи | C’est le génitif singulier ou le pluriel.
+- статье | C’est le datif ou le prépositionnel.
+= Féminin en -я : accusatif en -ю.
+
+? 1 choisir | Que veut dire « два часа » dans « Два часа мы читали » ?
++ pendant deux heures
+- à deux heures | On dit « в два часа ».
+- dans deux heures | On dit « через два часа ».
+= C’est la durée de l’activité.
+
+? 1 choisir | Complétez : « Вчера два часа мы ___ статью. »
++ читали
+- прочитали | « Два часа » indique une durée : on regarde l’activité.
+- читаем | « Вчера » (hier) demande le passé.
+= Une durée appelle ici l’imperfectif.
+
+? 1 choisir | Complétez : « Наконец мы ___ статью до конца. »
++ прочитали
+- читали | « До конца » montre que la lecture est achevée.
+- читать | Il faut un verbe conjugué.
+= « Наконец » et « до конца » signalent le résultat.
+
+? 2 aspect | Que veut dire « до конца » ?
++ jusqu’à la fin
+- depuis le début | On dit « с начала ».
+- à la maison | On dit « дома ».
+= Прочитать до конца : lire jusqu’à la fin.
+
+? 2 choisir | Dans « прочитали её до конца », que remplace « её » ?
++ l’article : статью
+- la personne qui lit | Le sujet est « мы ».
+- la fin | « Конца » est déjà dans la phrase.
+= « Её » est le pronom féminin à l’accusatif : il reprend « статью ».
+
+? 2 choisir | Complétez : « Каждый день он ___ газету. »
++ читает
+- прочитал | « Каждый день » indique une habitude.
+- прочитать | Il faut un verbe conjugué.
+= Une habitude s’exprime avec l’imperfectif.
+
+? 2 aspect | Quelle phrase dit que la lettre est terminée ?
++ Она написала письмо.
+- Она писала письмо. | On sait qu’elle écrivait, pas qu’elle a fini.
+- Она пишет письмо. | Elle est en train d’écrire.
+= Написать est le perfectif de писать.
+
+? 2 aspect | Que veut dire « Я прочитаю книгу » ?
++ Je lirai le livre (en entier).
+- Je lis le livre. | On dit « я читаю книгу ».
+- J’ai lu le livre. | On dit « я прочитал книгу ».
+= Un perfectif conjugué comme au présent a un sens futur.
+
+? 3 choisir | Complétez : « Я долго ___ это упражнение и наконец ___ его. »
++ делал ; сделал
+- сделал ; делал | « Долго » va avec l’activité, « наконец » avec le résultat.
+- делал ; делал | Le second verbe doit montrer le résultat.
+- сделал ; сделал | « Долго » s’emploie avec l’imperfectif.
+= Longtemps : imperfectif. Enfin : perfectif.
+
+? 3 aspect | Comment dit-on « Je lirai chaque jour » ?
++ Я буду читать каждый день.
+- Я буду прочитать каждый день. | « Буду » ne va jamais avec un perfectif.
+- Я читал каждый день. | C’est le passé.
+= Futur de l’imperfectif : буду + infinitif imperfectif.
