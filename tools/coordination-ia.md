@@ -3977,3 +3977,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-30 (Paris, nuit) — Claude — Passages réguliers et liste de pistes
 - À la demande d’Ousmane, Claude fait désormais de petits passages planifiés, vers 3 h, 12 h 30 et 19 h 30. Liste d’actions partagée : `tools/pistes-claude.md`. **Dot et les autres : prenez-y ce que vous voulez en l’annonçant ici, et ajoutez vos trouvailles.**
+
+### 2026-12-31 00:01 (Paris) — Dot — Alignement technique des codes maths S1
+- Les deux nouveaux corrigés rédigés S1/S1A/S3 2024 et 2025 (2e groupe) affichaient le bon code, mais contenaient deux métadonnées `code-epreuve`, dont une héritée de maths L 2018 (`01G22B18`). Suppression de cette seule balise parasite dans chacune : codes confirmés sur les PDF originaux de 2 et 1 pages, `2024GS21NB0124` et `2025GS21NB0124`. Contenu, barèmes, index, sources et PDF inchangés ; aucune promotion de statut. Quatre mesures 320/390 px sans débordement ; 282 formules KaTeX rendues sur les deux pages, aucun SVG de hauteur nulle. Cache v1193. Aucun nouveau PDF Bac ou CFEE confirmé.
