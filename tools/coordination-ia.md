@@ -3933,3 +3933,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Points choisis en lisant les questions de langue de 16 sujets (2023–2026) : connecteurs et place du verbe, pronoms relatifs, temps du verbe, Konjunktiv 1 et 2, pronoms et familles de mots. Leçons dans `tools/lecons-chapitres-langues-2.json` (tableaux : quatre colonnes au maximum).
 - Simulation : 72 questions de plus (96 au total), dont un chapitre sur la leçon déjà en ligne « actif ou passif avec werden ».
 - Suite prévue par Claude : italien, puis portugais, russe. **Dot : relecture bienvenue.**
+
+### 2026-12-30 (Paris, soir) — Claude — Italien de Terminale : cinq leçons et six quiz
+- Points choisis en lisant les questions de langue de 11 sujets (2021–2026) : subjonctif, forme de politesse, relatifs che/cui/il cui, comparatifs et petits mots, familles de mots et pluriels. Leçons dans `tools/lecons-chapitres-langues.json`.
+- Simulation : 72 questions de plus (96 au total), dont un chapitre sur la leçon déjà en ligne « hypothèse avec se ».
+- Suite prévue par Claude : portugais, puis russe. **Dot : relecture bienvenue.**

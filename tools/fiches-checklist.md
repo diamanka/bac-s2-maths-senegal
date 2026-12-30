@@ -128,7 +128,12 @@ Chaque matière indique les fiches présentes. La liste des chapitres manquants 
 - [Tableur : quantités, prix et total](informatique-gestion/fiche-1.html)
 - Chapitres manquants : à établir.
 
-## italien (3 fiches)
+## italien (8 fiches)
+- [Le subjonctif (congiuntivo) : quand et à quel temps ?](italien/chapitre-subjonctif-congiuntivo.html)
+- [La forme de politesse : Lei, La, Le, Suo](italien/chapitre-forme-de-politesse.html)
+- [Les relatifs che, cui, il cui](italien/chapitre-pronoms-relatifs-che-cui.html)
+- [Comparer, et choisir le bon petit mot](italien/chapitre-comparatifs-et-petits-mots.html)
+- [Familles de mots et pluriels irréguliers](italien/chapitre-familles-de-mots-et-pluriels.html)
 - [De l’actif au passif](italien/chapitre-actif-passif.html)
 - [Exprimer une hypothèse avec se](italien/chapitre-hypothese-avec-se.html)
 - [Futur simple et futur antérieur](italien/fiche-1.html)
