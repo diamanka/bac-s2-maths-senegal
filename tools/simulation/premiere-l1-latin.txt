@@ -1,0 +1,461 @@
+# Quiz de la page simulation/ – Première L1, latin. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-l1-latin
+@classe Première
+@series L1
+@matiere Latin
+
+@chapitre cas | Les cas et les fonctions | fiches/premiere-l1-latin/latin-cas-fonctions.html | fiches/premiere-l1-latin/latin-cas-fonctions.html#entrainement | 
+@notion cas | Les six cas | 1. Les cas
+@notion ambigu | Une forme, plusieurs cas | 2. Ambiguïtés
+@notion neutre | Le neutre | 4. Approfondissement : les formes ambiguës et l’accord
+@notion mots | Le vocabulaire | Vocabulaire clé
+@notion methode | La méthode | Méthode type
+
+? 1 cas | Quel cas marque le plus souvent le sujet ?
++ le nominatif
+- l’accusatif | Il marque surtout l’objet direct.
+- le datif | Il marque le destinataire.
+- le génitif | Il marque le complément du nom.
+= Puella legit : la jeune fille lit.
+
+? 1 cas | Quel cas marque le destinataire (« à qui ? ») ?
++ le datif
+- l’ablatif | Il marque le moyen ou une circonstance.
+- le vocatif | Il sert à appeler quelqu’un.
+- le nominatif | Il marque le sujet.
+= Puero librum do : je donne un livre à l’enfant.
+
+? 1 mots | Que veut dire « liber » ?
++ livre
+- jeune fille | On dit « puella ».
+- maître | On dit « magister ».
+- jardin | On dit « hortus ».
+= Liber, libri, masculin.
+
+? 1 methode | Par quoi commence-t-on l’analyse d’une phrase latine ?
++ par le verbe conjugué
+- par le premier mot | Le premier mot n’est pas toujours le sujet.
+- par le dernier nom | L’ordre des mots est souple.
+- par le mot le plus long | Cela n’aide pas.
+= Le verbe donne la personne et le nombre du sujet.
+
+? 2 cas | Dans « Puella librum legit », quelle est la fonction de « librum » ?
++ objet direct
+- sujet | Le sujet est « puella ».
+- destinataire | Ce serait un datif.
+- complément du nom | Ce serait un génitif.
+= La jeune fille lit un livre : -um, accusatif.
+
+? 2 cas | Que veut dire « Magister pueris libros dat » ?
++ Le maître donne des livres aux enfants
+- Les enfants donnent des livres au maître | « Magister » est au nominatif : c’est le sujet.
+- Le maître lit des livres aux enfants | « Dat » vient de « dare » : donner.
+- Le maître donne un livre à l’enfant | « Pueris » et « libros » sont au pluriel.
+= Pueris : datif pluriel. Libros : accusatif pluriel.
+
+? 2 cas | Dans « Puella librum amici legit », que veut dire « amici » ?
++ de l’ami
+- à l’ami | Ce serait « amico ».
+- l’ami, sujet | Ce serait « amicus ».
+- avec l’ami | Ce serait « cum amico ».
+= Génitif : complément du nom « librum ».
+
+? 2 ambigu | Quelle forme peut être un génitif singulier ou un nominatif pluriel ?
++ servi
+- servum | C’est un accusatif singulier.
+- servos | C’est un accusatif pluriel.
+- servorum | C’est un génitif pluriel.
+= Servi : « du serviteur » ou « les serviteurs ».
+
+? 2 neutre | Au neutre, quels cas ont toujours la même forme ?
++ le nominatif et l’accusatif
+- le nominatif et le génitif | Templum, templi : deux formes.
+- l’accusatif et le datif | Templum, templo : deux formes.
+- tous les cas | Le génitif et le datif changent.
+= Templum : « le temple », sujet ou objet.
+
+? 2 neutre | Dans « Puer templum videt », qui voit ?
++ l’enfant
+- le temple | Un temple est ici ce qui est vu.
+- le maître | Il n’est pas dans la phrase.
+- on ne peut pas savoir | « Puer » est au nominatif.
+= Puer : sujet. Templum : objet.
+
+? 3 ambigu | Dans « Puellae cantant » (« cantant » est au pluriel), quel est le cas de « puellae » ?
++ nominatif pluriel
+- génitif singulier | Le verbe au pluriel a besoin d’un sujet.
+- datif singulier | Personne ne reçoit rien ici.
+- accusatif pluriel | Ce serait « puellas ».
+= Les jeunes filles chantent : le verbe aide à choisir.
+
+? 3 cas | Pour dire « Marcus ! » en appelant quelqu’un, on emploie :
++ Marce, au vocatif
+- Marcum, à l’accusatif | C’est l’objet direct.
+- Marci, au génitif | C’est le complément du nom.
+- Marco, au datif | C’est le destinataire.
+= Le vocatif sert à appeler.
+
+@chapitre version | Verbes et propositions | fiches/premiere-l1-latin/latin-version-propositions.html | fiches/premiere-l1-latin/latin-version-propositions.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion temps | Le temps du verbe | 1. Verbe et temps
+@notion relatives | Relatives et infinitives | 2. Relatives et infinitives
+@notion rapport | Avant ou en même temps | 4. Approfondissement : temps relatifs et subordonnées
+@notion reperes | Les formes à connaître | Repères linguistiques
+@notion mots | Le vocabulaire | Vocabulaire clé
+
+? 1 mots | Que veut dire « scribere » ?
++ écrire
+- lire | On dit « legere ».
+- dire | On dit « dicere ».
+- entendre | On dit « audire ».
+= Scribo : j’écris.
+
+? 1 reperes | À quel temps est « legebat » ?
++ à l’imparfait
+- au présent | Ce serait « legit ».
+- au futur | Le signe « -ba- » marque l’imparfait.
+- au plus-que-parfait | Ce serait « legerat ».
+= Il lisait.
+
+? 1 mots | Que veut dire « audio » ?
++ j’entends
+- je dis | On dit « dico ».
+- je pense | On dit « puto ».
+- je lis | On dit « lego ».
+= Audire : entendre, écouter.
+
+? 1 reperes | Comment dit-on « qui », pour un nom féminin sujet ?
++ quae
+- qui | C’est le masculin.
+- quod | C’est le neutre.
+- quem | C’est le masculin, objet.
+= Puella quae legit : la jeune fille qui lit.
+
+? 2 temps | Quel est le parfait de « scribere », à « il » ?
++ scripsit
+- scribebat | C’est l’imparfait.
+- scribit | C’est le présent.
+- scribere | C’est l’infinitif.
+= Scripsit : il a écrit, il écrivit.
+
+? 2 relatives | Que veut dire « Liber quem legis novus est » ?
++ Le livre que tu lis est nouveau
+- Le livre qui te lit est nouveau | « Quem » est objet : que.
+- Tu lis un nouveau livre | Le verbe principal est « est ».
+- Le livre que je lis est nouveau | « Legis » : tu lis.
+= Quem : accusatif, objet de « legis ».
+
+? 2 relatives | Que veut dire « Magister dicit pueros legere » ?
++ Le maître dit que les enfants lisent
+- Le maître dit aux enfants de lire | « Pueros » est le sujet de « legere ».
+- Les enfants disent que le maître lit | « Magister » est le sujet de « dicit ».
+- Le maître lit aux enfants | Le verbe principal est « dicit ».
+= C’est une proposition infinitive.
+
+? 2 retenir | Dans une proposition infinitive, à quel cas est le sujet ?
++ à l’accusatif
+- au nominatif | C’est le cas du sujet d’un verbe conjugué.
+- au génitif | C’est le complément du nom.
+- au vocatif | Il sert à appeler.
+= Dicit puerum legere : il dit que l’enfant lit.
+
+? 2 rapport | Que veut dire « Puer librum legerat » ?
++ L’enfant avait lu le livre
+- L’enfant lisait le livre | Ce serait « legebat ».
+- L’enfant lira le livre | Le verbe est au passé.
+- L’enfant lit le livre | Ce serait « legit ».
+= Plus-que-parfait : une action avant une autre.
+
+? 2 rapport | Quel infinitif veut dire « être venu » ?
++ venisse
+- venire | C’est « venir ».
+- venit | Ce n’est pas un infinitif.
+- venerat | C’est « il était venu ».
+= Puto puerum venisse : je pense que l’enfant est venu.
+
+? 3 rapport | Que veut dire « Magister dixit puerum venisse » ?
++ Le maître a dit que l’enfant était venu
+- Le maître a dit que l’enfant viendra | « Venisse » parle d’une action déjà faite.
+- Le maître dit à l’enfant de venir | « Puerum » est le sujet de « venisse ».
+- L’enfant a dit que le maître était venu | « Magister » est le sujet de « dixit ».
+= La venue a lieu avant la parole.
+
+? 3 retenir | De quoi dépend le cas du pronom relatif ?
++ de sa fonction dans la relative
+- du cas de son antécédent | Seuls le genre et le nombre viennent de l’antécédent.
+- de sa place dans la phrase | L’ordre des mots est souple.
+- du temps du verbe | Le temps ne change pas le cas.
+= Liber quem legis : « liber » est sujet, « quem » est objet.
+
+@chapitre theme | Traduire en latin | fiches/premiere-l1-latin/latin-theme.html | fiches/premiere-l1-latin/latin-theme.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion prep | Les prépositions | 1. Prépositions
+@notion accords | Les accords | 2. Accords
+@notion enrichir | Enrichir la phrase | 4. Approfondissement : enrichir la phrase sans calque du français
+@notion mots | Le vocabulaire | Vocabulaire clé
+@notion reperes | Les modèles | Repères linguistiques
+
+? 1 mots | Comment dit-on « la ville » ?
++ urbs
+- hortus | C’est « jardin ».
+- silva | C’est « forêt ».
+- templum | C’est « temple ».
+= Urbs, urbis, féminin.
+
+? 1 retenir | Quel est l’ordre habituel d’une phrase latine simple ?
++ sujet, objet, verbe
+- verbe, sujet, objet | Cet ordre existe, mais il est moins habituel.
+- objet, verbe, sujet | Cet ordre existe, mais il est moins habituel.
+- aucun ordre ne se rencontre plus qu’un autre | Le verbe est souvent à la fin.
+= Puella librum legit.
+
+? 1 prep | Que veut dire « in urbe » ?
++ dans la ville, sans mouvement
+- vers la ville | Ce serait « in urbem ».
+- sans la ville | « Sans » : sine.
+- avec la ville | « Avec » : cum.
+= In + ablatif : le lieu où l’on est.
+
+? 1 enrichir | Comment dit-on « avec un ami » ?
++ cum amico
+- sine amico | C’est « sans ami ».
+- ad amicum | C’est « vers un ami ».
+- in amico | « In » veut dire « dans ».
+= Cum + ablatif.
+
+? 2 prep | Traduisez : « Ils vont dans la ville. »
++ In urbem eunt
+- In urbe eunt | Avec un mouvement, il faut l’accusatif.
+- In urbem ambulat | Le verbe est au singulier.
+- Urbs eunt | Il manque la préposition.
+= In + accusatif : on entre dans la ville.
+
+? 2 accords | Traduisez : « un livre nouveau », objet direct.
++ librum novum
+- librum nova | « Liber » est masculin.
+- liber novum | Le nom et l’adjectif sont tous deux à l’accusatif.
+- librum novi | L’adjectif prend le même cas que le nom.
+= Même genre, même nombre, même cas.
+
+? 2 reperes | Traduisez : « Je donne un livre à l’enfant. »
++ Puero librum do
+- Puerum librum do | Le destinataire est au datif.
+- Puero liber do | L’objet est à l’accusatif.
+- Puer librum dat | C’est « l’enfant donne un livre ».
+= Do : je donne.
+
+? 2 accords | Traduisez : « les bonnes jeunes filles », sujet.
++ puellae bonae
+- puellas bonas | C’est l’objet direct.
+- puellae boni | L’adjectif doit être féminin.
+- puella bona | C’est un singulier.
+= Nominatif féminin pluriel.
+
+? 2 reperes | Traduisez : « La jeune fille lit un livre. »
++ Puella librum legit
+- Puellam liber legit | Ici, c’est le livre qui lit la jeune fille.
+- Puella librum legunt | Le verbe est au pluriel.
+- Puellae librum legit | Le sujet singulier est « puella ».
+= Sujet, objet, verbe.
+
+? 2 enrichir | Comment dit-on « sans livre » ?
++ sine libro
+- cum libro | C’est « avec un livre ».
+- sine librum | « Sine » demande l’ablatif.
+- ad librum | C’est « vers un livre ».
+= Sine + ablatif.
+
+? 3 enrichir | Que veut dire « Discipuli diligentes magistris flores dant » ?
++ Les élèves sérieux donnent des fleurs aux maîtres
+- Les maîtres donnent des fleurs aux élèves sérieux | « Magistris » est au datif.
+- Les élèves donnent aux maîtres des fleurs sérieuses | « Diligentes » s’accorde ici avec « discipuli ».
+- L’élève sérieux donne une fleur au maître | Tout est au pluriel.
+= Discipuli : sujet. Magistris : destinataires. Flores : objet.
+
+? 3 reperes | Traduisez : « Le maître félicite les bons élèves. »
++ Magister discipulos bonos laudat
+- Magister discipuli boni laudat | L’objet est à l’accusatif.
+- Magistrum discipulos bonos laudat | Le sujet est au nominatif.
+- Magister discipulos bonos laudant | Le sujet est au singulier.
+= Discipulos bonos : accusatif masculin pluriel.
+
+@chapitre lecture | Lire et expliquer un texte | fiches/premiere-l1-latin/latin-lecture-explication.html | fiches/premiere-l1-latin/latin-lecture-explication.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion reperes | Les mots qui guident | Repères linguistiques
+@notion mots | Le vocabulaire | Vocabulaire clé
+@notion virgile | Virgile | 2. Repère littéraire
+@notion cesar | César et la Gaule | 4. Approfondissement : un exemple bref de prose historique
+@notion texte | Le berger | 3. Texte original d’entraînement
+
+? 1 mots | Que veut dire « pastor » ?
++ berger
+- forêt | On dit « silva ».
+- ombre | On dit « umbra ».
+- ami | On dit « amicus ».
+= Pastor, pastoris.
+
+? 1 reperes | Quel mot marque une opposition ?
++ sed
+- quia | Il donne la cause : parce que.
+- postea | Il marque la suite : ensuite.
+- et | Il ajoute : et.
+= Sed : mais.
+
+? 1 virgile | Qui a écrit l’Énéide ?
++ Virgile
+- César | Il a raconté la guerre des Gaules.
+- Homère | Il est l’auteur attribué de l’Odyssée, en grec.
+- Tityre | C’est un berger de la première Bucolique.
+= Virgile a aussi écrit les Bucoliques et les Géorgiques.
+
+? 1 reperes | Que veut dire « postea » ?
++ ensuite
+- parce que | On dit « quia ».
+- mais | On dit « sed ».
+- jamais | Ce mot marque la suite du récit.
+= Il aide à découper le texte.
+
+? 2 texte | « Pastor in umbra arboris sedet. » Où est le berger ?
++ à l’ombre d’un arbre
+- dans la forêt, debout | « Sedet » : il est assis.
+- dans sa maison | « Umbra arboris » : l’ombre d’un arbre.
+- sur une montagne | Le texte ne le dit pas.
+= Arboris : génitif, « de l’arbre ».
+
+? 2 texte | « Silvam videt et aves audit. » Que fait le berger ?
++ Il voit la forêt et entend les oiseaux
+- Il voit les oiseaux et entend la forêt | « Videt » va avec « silvam ».
+- Il coupe la forêt | « Videt » : il voit.
+- Il appelle les oiseaux | « Audit » : il entend.
+= Deux verbes de perception.
+
+? 2 texte | « Postea ambo ad villam eunt. » Que se passe-t-il ?
++ Ils vont tous les deux à la maison de campagne
+- Le berger reste seul | « Ambo » : tous les deux.
+- Ils reviennent de la maison | « Ad » : vers.
+- Ils restent sous l’arbre | « Eunt » : ils vont.
+= La scène passe du calme au déplacement.
+
+? 2 virgile | De quoi parlent surtout les Bucoliques ?
++ de bergers et de la campagne
+- de la guerre des Gaules | C’est le sujet de César.
+- du voyage d’Ulysse | C’est l’Odyssée.
+- des lois de Rome | Ce sont des poèmes.
+= Le premier vers montre Tityre à l’ombre d’un hêtre.
+
+? 2 cesar | Selon la première phrase de César, en combien de parties la Gaule est-elle divisée ?
+N 3
+= « In partes tres » : en trois parties.
+
+? 2 retenir | Comment justifie-t-on une idée dans une explication de texte ?
++ en citant un mot précis du texte
+- en disant que l’on aime le passage | Un goût n’est pas une preuve.
+- en racontant la vie de l’auteur | On part d’abord du texte.
+- en inventant la suite | On explique ce qui est écrit.
+= Une idée, un mot du texte.
+
+? 3 cesar | Dans « Gallia est omnis divisa », quel mot est le sujet ?
++ Gallia
+- omnis | Il s’accorde avec « Gallia » : toute.
+- divisa | Il fait partie du verbe.
+- est | C’est une partie du verbe.
+= Toute la Gaule est divisée…
+
+? 3 retenir | Un seul vers cité suffit-il pour résumer tout un poème ?
++ non, il faut lire la suite
+- oui, le premier vers dit tout | Il pose seulement un début.
+- oui, si le vers est célèbre | Sa célébrité ne change rien.
+- oui, si l’on connaît l’auteur | Il faut lire le texte.
+= Dans la première Bucolique, la suite montre deux bergers aux sorts très différents.
+
+@chapitre vers | Le vers latin | fiches/premiere-l1-latin/latin-versification.html | fiches/premiere-l1-latin/latin-versification.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion schema | Le schéma du vers | 2. Composer le schéma
+@notion mots | Les mots | Vocabulaire clé
+@notion longueurs | Longues et brèves | 1. Longueurs et positions
+@notion exemple | Le vers de Virgile | Exemple commenté
+@notion lire | Lire le vers | 4. Approfondissement : césure et lecture du vers
+
+? 1 retenir | Combien de pieds a l’hexamètre ?
+N 6
+= « Hexa » veut dire « six » en grec.
+
+? 1 retenir | De quoi est fait un dactyle ?
++ une longue et deux brèves
+- deux longues | C’est un spondée.
+- deux brèves et une longue | L’ordre est inversé.
+- trois brèves | Il commence par une longue.
+= — ∪ ∪
+
+? 1 retenir | Comment s’appelle un pied de deux longues ?
++ un spondée
+- un dactyle | Il a une longue et deux brèves.
+- une césure | C’est une coupe dans le vers.
+- une élision | C’est une voyelle qui disparaît.
+= — —
+
+? 1 mots | Que veut dire « versus » ?
++ vers
+- pied | On dit « pes ».
+- syllabe | On dit « syllaba ».
+- césure | On dit « caesura ».
+= Versus, versus, masculin.
+
+? 2 schema | Quel pied est presque toujours un dactyle ?
++ le cinquième
+- le premier | Il peut être dactyle ou spondée.
+- le quatrième | Il peut être dactyle ou spondée.
+- le sixième | Il n’a que deux syllabes.
+= C’est un bon repère pour découper le vers.
+
+? 2 schema | Qu’est-ce qu’une césure ?
++ une coupe entre deux mots, à l’intérieur d’un pied
+- la fin du vers | La césure est dans le vers.
+- la première syllabe du vers | C’est une coupe entre deux mots.
+- une syllabe brève | C’est une question de limite de mot.
+= Elle aide à respirer en lisant.
+
+? 2 schema | Combien de syllabes a le dernier pied ?
+N 2
+= Une longue, puis une syllabe longue ou brève.
+
+? 2 longueurs | Une voyelle est suivie de deux consonnes. En général, la syllabe est :
++ lourde, elle compte comme longue
+- toujours brève | Les deux consonnes l’alourdissent.
+- supprimée | C’est l’élision, et elle concerne deux voyelles.
+- accentuée | La longueur et l’accent sont deux choses différentes.
+= On dit « longue par position ».
+
+? 2 exemple | Dans quelle œuvre se trouve « Tityre, tu patulae recubans sub tegmine fagi » ?
++ les Bucoliques de Virgile
+- l’Énéide de Virgile | Ce vers ouvre un poème de bergers.
+- La Guerre des Gaules de César | C’est un récit en prose.
+- l’Odyssée d’Homère | Elle est écrite en grec.
+= C’est le tout premier vers du recueil.
+
+? 2 lire | Quand on lit un vers à haute voix, faut-il s’arrêter après chaque pied ?
++ non, on respecte les groupes de sens
+- oui, toujours | Les pieds coupent parfois les mots.
+- oui, sauf au début | On suit le sens.
+- non, on lit sans aucune pause | On peut faire une pause de sens.
+= Le pied sert à compter, le sens guide la voix.
+
+? 3 longueurs | Quand fait-on souvent une élision ?
++ quand un mot finit par une voyelle et que le suivant commence par une voyelle
+- quand deux consonnes se suivent | Cela alourdit la syllabe.
+- à la fin de chaque vers | Elle se fait entre deux mots du vers.
+- quand un mot est trop long | La longueur du mot ne compte pas.
+= La voyelle finale ne compte plus.
+
+? 3 schema | Un vers a pour schéma : dactyle, dactyle, dactyle, spondée, dactyle, puis le dernier pied de deux syllabes. Combien a-t-il de syllabes ?
+N 16
+= Quatre dactyles : 12. Un spondée : 2. Dernier pied : 2.

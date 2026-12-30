@@ -1,0 +1,1075 @@
+# Quiz de la page simulation/ – Quatrième, mathématiques. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-maths
+@classe Quatrième
+@matiere Mathématiques
+
+@chapitre rationnels | Nombres rationnels | fiches/quatrieme-mathematiques/nombres-rationnels.html | fiches/quatrieme-mathematiques/nombres-rationnels.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion simplifier | Simplifier et comparer | 1. Simplifier et comparer
+@notion calculer | Calculer | 2. Calculer
+@notion puissances | Les puissances | Formules à connaître
+@notion encadrer | Encadrer | 3. Encadrement et valeur approchée
+
+? 1 simplifier | La fraction \(\dfrac{45}{60}\), rendue irréductible, est égale à :
++ \(\dfrac34\)
+- \(\dfrac{9}{12}\) | On peut encore diviser les deux termes par 3.
+- \(\dfrac43\) | Le numérateur et le dénominateur sont inversés.
+- \(\dfrac45\) | On divise les deux termes par le même nombre : 15.
+= \(45 = 3 \times 15\) et \(60 = 4 \times 15\).
+
+? 1 retenir | \(\lvert -3 \rvert\) est égal à :
+N 3
+= La valeur absolue est la distance du nombre à 0.
+
+? 1 puissances | \(2^3\) est égal à :
+N 8
+= \(2 \times 2 \times 2 = 8\), et non \(2 \times 3\).
+
+? 1 calculer | \(\dfrac12 + \dfrac13\) est égal à :
++ \(\dfrac56\)
+- \(\dfrac25\) | On n’additionne pas les dénominateurs.
+- \(\dfrac16\) | C’est le produit des deux fractions.
+- \(\dfrac23\) | Mettez d’abord les fractions au dénominateur 6.
+= \(\dfrac36 + \dfrac26 = \dfrac56\).
+
+? 2 calculer | \(\dfrac{14}5 \div \dfrac7{10}\) est égal à :
+N 4
+= On multiplie par l’inverse : \(\dfrac{14}5 \times \dfrac{10}7 = 4\).
+
+? 2 calculer | \(\dfrac12 - \dfrac34 \times \dfrac23\) est égal à :
++ \(0\)
+- \(-\dfrac16\) | La multiplication se fait avant la soustraction.
+- \(\dfrac12\) | \(\dfrac34 \times \dfrac23\) vaut \(\dfrac12\), pas 0.
+- \(1\) | On soustrait \(\dfrac12\), on ne l’ajoute pas.
+= \(\dfrac12 - \dfrac12 = 0\).
+
+? 2 simplifier | Quel est le plus petit de ces nombres ?
++ \(-\dfrac52\)
+- \(-\dfrac12\) | Il est plus proche de 0, donc plus grand que \(-\dfrac52\).
+- \(0\) | Un nombre négatif est plus petit que 0.
+- \(\dfrac12\) | C’est le seul nombre positif : c’est le plus grand.
+= De deux nombres négatifs, le plus petit est celui qui est le plus loin de 0.
+
+? 2 puissances | \(2^5 \times 2^3\) est égal à :
++ \(2^8\)
+- \(2^{15}\) | On additionne les exposants, on ne les multiplie pas.
+- \(4^8\) | Le nombre 2 ne change pas.
+- \(2^2\) | On soustrait pour un quotient, pas pour un produit.
+= \(a^m \times a^n = a^{m+n}\).
+
+? 2 puissances | L’écriture scientifique de \(45\,000\) est :
++ \(4{,}5 \times 10^4\)
+- \(45 \times 10^3\) | Il faut un seul chiffre avant la virgule.
+- \(4{,}5 \times 10^3\) | Cela fait 4 500.
+- \(0{,}45 \times 10^5\) | Le chiffre avant la virgule ne doit pas être 0.
+= Un seul chiffre, différent de 0, avant la virgule.
+
+? 2 encadrer | \(\dfrac{17}6 = 2{,}8333\ldots\) Quel est son arrondi au centième ?
++ \(2{,}83\)
+- \(2{,}84\) | Le chiffre suivant est 3 : on garde 2,83.
+- \(2{,}8\) | C’est l’arrondi au dixième.
+- \(2{,}833\) | C’est l’arrondi au millième.
+= Au centième : deux chiffres après la virgule.
+
+? 3 puissances | \(-2^2\) est égal à :
+N -4
+= Sans parenthèses, seul 2 est au carré. Mais \((-2)^2 = 4\).
+
+? 3 calculer | Mbaye dépense \(\dfrac25\) de son argent, puis \(\dfrac13\) du reste. Quelle fraction de son argent lui reste-t-il ?
++ \(\dfrac25\)
+- \(\dfrac4{15}\) | Le tiers se calcule sur le reste, pas sur tout l’argent.
+- \(\dfrac35\) | C’est ce qui reste après la première dépense.
+- \(\dfrac15\) | C’est la deuxième dépense.
+= Il reste \(\dfrac35\), puis \(\dfrac23\) de \(\dfrac35\), soit \(\dfrac25\).
+
+@chapitre algebre | Calcul algébrique | fiches/quatrieme-mathematiques/calcul-algebrique.html | fiches/quatrieme-mathematiques/calcul-algebrique.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formules | Les formules | Formules à connaître
+@notion developper | Développer et réduire | 2. Développer et réduire
+@notion factoriser | Factoriser | 3. Factoriser
+@notion mental | Calcul mental | 4. Calcul mental
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Réduisez \(3x + 5x\).
++ \(8x\)
+- \(15x\) | On additionne 3 et 5.
+- \(8x^2\) | \(x + x\) donne \(2x\), pas \(x^2\).
+- \(8\) | La lettre \(x\) reste.
+= On regroupe les termes en \(x\).
+
+? 1 developper | Développez \(2(x + 4)\).
++ \(2x + 8\)
+- \(2x + 4\) | Le 2 multiplie aussi le 4.
+- \(2x + 6\) | On multiplie 2 par 4, on ne les ajoute pas.
+- \(8x\) | \(2x\) et 8 ne se regroupent pas.
+= \(k(a + b) = ka + kb\).
+
+? 1 pieges | \(-(x - 4)\) est égal à :
++ \(-x + 4\)
+- \(-x - 4\) | Le signe de 4 change aussi.
+- \(x - 4\) | Le signe « moins » change tous les signes.
+- \(x + 4\) | Le signe de \(x\) change aussi.
+= Un « moins » devant la parenthèse change tous les signes.
+
+? 1 factoriser | Factorisez \(7x + 21\).
++ \(7(x + 3)\)
+- \(7(x + 21)\) | \(21 = 7 \times 3\).
+- \(28x\) | \(7x\) et 21 ne se regroupent pas.
+- \(x(7 + 21)\) | 21 ne contient pas \(x\).
+= Le facteur commun est 7.
+
+? 2 formules | \((x + 5)^2\) est égal à :
++ \(x^2 + 10x + 25\)
+- \(x^2 + 25\) | Il manque le double produit \(2 \times x \times 5\).
+- \(x^2 + 5x + 25\) | Le double produit est \(10x\).
+- \(x^2 + 10x + 5\) | \(5^2 = 25\).
+= \((a + b)^2 = a^2 + 2ab + b^2\).
+
+? 2 formules | \((2x + 3)(2x - 3)\) est égal à :
++ \(4x^2 - 9\)
+- \(2x^2 - 9\) | \((2x)^2 = 4x^2\).
+- \(4x^2 + 9\) | Le signe est « moins ».
+- \(4x^2 - 12x - 9\) | Les deux termes en \(x\) s’annulent.
+= \((a + b)(a - b) = a^2 - b^2\).
+
+? 2 developper | Développez et réduisez \((x - 2)(x + 6)\).
++ \(x^2 + 4x - 12\)
+- \(x^2 - 12\) | Il manque les termes \(6x\) et \(-2x\).
+- \(x^2 + 8x - 12\) | \(6x - 2x = 4x\).
+- \(x^2 + 4x + 12\) | \(-2 \times 6 = -12\).
+= \(x^2 + 6x - 2x - 12\).
+
+? 2 factoriser | Factorisez \(x^2 - 49\).
++ \((x - 7)(x + 7)\)
+- \((x - 7)^2\) | Ce carré vaut \(x^2 - 14x + 49\).
+- \((x - 49)(x + 1)\) | Développez : on ne retrouve pas \(x^2 - 49\).
+- \(x(x - 49)\) | Cela vaut \(x^2 - 49x\).
+= C’est \(a^2 - b^2\) avec \(b = 7\).
+
+? 2 mental | Calculez \(99 \times 101\).
+N 9999
+= \((100 - 1)(100 + 1) = 10\,000 - 1\).
+
+? 2 pieges | \((3x)^2\) est égal à :
++ \(9x^2\)
+- \(3x^2\) | Le 3 est aussi au carré.
+- \(6x^2\) | \(3^2 = 9\), pas 6.
+- \(9x\) | \(x\) est aussi au carré.
+= \(3x \times 3x = 9x^2\).
+
+? 3 factoriser | Factorisez \((x + 1)(x - 2) + 3(x + 1)\).
++ \((x + 1)^2\)
+- \((x + 1)(x - 2 + 3x)\) | On garde 3, pas \(3x\).
+- \((x + 1)(x - 6)\) | On ajoute 3, on ne multiplie pas.
+- \(3(x + 1)(x - 2)\) | On a une somme, pas un produit.
+= \((x + 1)(x - 2 + 3) = (x + 1)(x + 1)\).
+
+? 3 mental | Calculez \(57^2 - 43^2\).
+N 1400
+= \((57 - 43)(57 + 43) = 14 \times 100\).
+
+@chapitre equations | Équations | fiches/quatrieme-mathematiques/equations.html | fiches/quatrieme-mathematiques/equations.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion premier | Équation du premier degré | 2. Équation du premier degré
+@notion fractions | Avec des fractions | Avec des fractions
+@notion produit | Équation produit | 3. Équation produit
+@notion problemes | Les problèmes | 4. Problèmes
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 premier | Résolvez \(x + 9 = 4\).
+N -5
+= On retranche 9 aux deux membres : \(x = 4 - 9\).
+
+? 1 pieges | Résolvez \(3x = 12\).
+N 4
+= On divise les deux membres par 3.
+
+? 1 premier | Résolvez \(4x - 5 = 11\).
+N 4
+= \(4x = 16\), donc \(x = 4\).
+
+? 1 retenir | Un produit \(A \times B\) est nul. Que peut-on dire ?
++ \(A = 0\) ou \(B = 0\)
+- \(A = B\) | Deux nombres égaux et non nuls ont un produit non nul.
+- \(A + B = 0\) | C’est vrai pour des opposés, pas ici.
+- \(A = 1\) ou \(B = 1\) | \(1 \times 1 = 1\), pas 0.
+= C’est la règle de l’équation produit.
+
+? 2 premier | Résolvez \(5x - 7 = 2x + 8\).
+N 5
+= \(3x = 15\), donc \(x = 5\).
+
+? 2 premier | Résolvez \(2(x - 3) = 5x + 9\).
+N -5
+= \(2x - 6 = 5x + 9\), donc \(-3x = 15\).
+
+? 2 produit | Quelles sont les solutions de \((x - 6)(x + 2) = 0\) ?
++ \(6\) et \(-2\)
+- \(-6\) et \(2\) | \(x - 6 = 0\) donne \(x = 6\).
+- \(6\) seulement | Le deuxième facteur peut aussi être nul.
+- \(12\) | On cherche ce qui annule chaque facteur.
+= \(x - 6 = 0\) ou \(x + 2 = 0\).
+
+? 2 pieges | Combien de solutions a l’équation \(x^2 = 9\) ?
+N 2
+= Les solutions sont 3 et \(-3\).
+
+? 2 problemes | Awa a 3 ans de plus que Binta. À elles deux, elles ont 29 ans. Quel est l’âge de Binta ?
+N 13
+= \(x + (x + 3) = 29\), donc \(2x = 26\).
+
+? 2 fractions | Résolvez \(\dfrac x5 = -2\).
+N -10
+= On multiplie les deux membres par 5.
+
+? 3 fractions | Que peut-on dire de l’équation \(4(x + 1) = 4x - 3\) ?
++ Elle n’a pas de solution
+- Tout nombre est solution | On obtient \(4 = -3\), ce qui est faux.
+- Sa solution est 0 | Pour \(x = 0\) : \(4\) et \(-3\) sont différents.
+- Sa solution est \(-7\) | Les termes en \(x\) disparaissent.
+= On arrive à \(0x = -7\) : c’est impossible.
+
+? 3 problemes | Un père a 42 ans, sa fille a 12 ans. Dans combien d’années aura-t-il le double de l’âge de sa fille ?
+N 18
+= \(42 + x = 2(12 + x)\), donc \(x = 18\) : 60 ans et 30 ans.
+
+@chapitre inequations | Inéquations | fiches/quatrieme-mathematiques/inequations.html | fiches/quatrieme-mathematiques/inequations.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion resoudre | Résoudre | 1. Résoudre une inéquation
+@notion systemes | Les systèmes | 2. Systèmes d’inéquations
+@notion encadrer | Encadrer | 3. Encadrer une expression
+@notion problemes | « Au moins », « au plus » | Méthode : problème avec « au moins », « au plus »
+
+? 1 resoudre | Résolvez \(x + 6 > 2\).
++ \(x > -4\)
+- \(x > 8\) | On retranche 6, on ne l’ajoute pas.
+- \(x < -4\) | Le sens ne change pas quand on retranche.
+- \(x > 4\) | \(2 - 6 = -4\).
+= On retranche 6 aux deux membres.
+
+? 1 retenir | Quand change-t-on le sens d’une inégalité ?
++ quand on multiplie ou divise par un nombre négatif
+- quand on ajoute un nombre négatif | Ajouter ne change jamais le sens.
+- quand on divise par un nombre positif | Le sens reste le même.
+- à chaque étape du calcul | Le plus souvent, le sens reste le même.
+= Exemple : \(-2x \le 8\) donne \(x \ge -4\).
+
+? 1 problemes | Comment écrit-on « \(x\) est au moins égal à 10 » ?
++ \(x \ge 10\)
+- \(x \le 10\) | C’est « au plus 10 ».
+- \(x > 10\) | 10 est permis.
+- \(x < 10\) | C’est « moins de 10 ».
+= Au moins 10 : 10 ou plus.
+
+? 1 mots | Quel nombre vérifie \(2 < x < 5\) ?
++ 3
+- 2 | L’inégalité est stricte : 2 est exclu.
+- 5 | L’inégalité est stricte : 5 est exclu.
+- 6 | 6 est plus grand que 5.
+= \(x\) est entre 2 et 5, sans les bornes.
+
+? 2 resoudre | Résolvez \(3x - 5 < 7\).
++ \(x < 4\)
+- \(x > 4\) | On divise par 3, positif : le sens reste.
+- \(x < \dfrac23\) | On ajoute 5 aux deux membres : \(3x < 12\).
+- \(x < 9\) | Il faut diviser 12 par 3.
+= \(3x < 12\), donc \(x < 4\).
+
+? 2 resoudre | Résolvez \(-4x < 12\).
++ \(x > -3\)
+- \(x < -3\) | On divise par un nombre négatif : le sens change.
+- \(x > 3\) | \(12 \div (-4) = -3\).
+- \(x < 3\) | Vérifiez le signe et le sens.
+= On divise par \(-4\) et on change le sens.
+
+? 2 systemes | Quelles sont les solutions du système \(x > 2\) et \(x \le 7\) ?
++ \(2 < x \le 7\)
+- \(2 \le x < 7\) | 2 est exclu, 7 est compris.
+- \(x > 7\) | Il faut vérifier les deux conditions.
+- aucune | Par exemple, 5 convient.
+= On garde la partie commune.
+
+? 2 systemes | Combien de nombres vérifient à la fois \(x > 4\) et \(x < 3\) ?
++ aucun
+- un seul | Aucun nombre n’est plus grand que 4 et plus petit que 3.
+- tous ceux entre 3 et 4 | 3,5 n’est pas plus grand que 4.
+- une infinité | Il n’y a pas de partie commune.
+= Le système n’a pas de solution.
+
+? 2 encadrer | On sait que \(2 < x < 5\). Quel encadrement est vrai ?
++ \(6 < 3x < 15\)
+- \(5 < 3x < 8\) | On multiplie par 3, on n’ajoute pas 3.
+- \(2 < 3x < 5\) | Il faut multiplier aussi 2 et 5.
+- \(15 < 3x < 6\) | L’ordre ne change pas quand on multiplie par 3.
+= On multiplie chaque nombre par 3.
+
+? 2 problemes | Un car coûte 25 000 F et l’entrée 1 500 F par personne. On a 60 000 F. Combien de personnes au plus ?
+N 23
+= \(25\,000 + 1\,500x \le 60\,000\) donne \(x \le 23{,}3\ldots\)
+
+? 3 encadrer | On sait que \(2 < x < 5\). Encadrez \(-x\).
++ \(-5 < -x < -2\)
+- \(-2 < -x < -5\) | \(-2\) est plus grand que \(-5\).
+- \(2 < -x < 5\) | \(-x\) est négatif ici.
+- \(-5 < -x < 2\) | La borne de droite est \(-2\).
+= En multipliant par \(-1\), l’ordre s’inverse.
+
+? 3 problemes | Cheikh a eu 9, 13 et 11. Quelle note faut-il au moins au quatrième devoir pour avoir 12 de moyenne ?
+N 15
+= Il faut \(4 \times 12 = 48\) points ; il en a 33.
+
+@chapitre applications | Applications linéaires | fiches/quatrieme-mathematiques/applications-lineaires.html | fiches/quatrieme-mathematiques/applications-lineaires.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formules | Les calculs | Formules à connaître
+@notion reconnaitre | Reconnaître | 1. Reconnaître
+@notion representer | Représenter | 2. Représenter
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 formules | \(f(x) = -4x\). Calculez \(f(3)\).
+N -12
+= \(f(3) = -4 \times 3\).
+
+? 1 reconnaitre | Laquelle de ces applications est linéaire ?
++ \(f(x) = 5x\)
+- \(f(x) = 2x + 3\) | \(f(0) = 3\), et non 0.
+- \(f(x) = x^2\) | \(x\) est au carré.
+- \(f(x) = x - 2\) | \(f(0) = -2\), et non 0.
+= Une application linéaire s’écrit \(f(x) = ax\).
+
+? 1 retenir | La droite d’une application linéaire passe toujours par :
++ l’origine du repère
+- le point \((1\,;1)\) | Seulement si le coefficient est 1.
+- le point \((0\,;1)\) | \(f(0) = 0\), pas 1.
+- aucun point fixe | \(f(0) = 0\) toujours.
+= Car \(f(0) = 0\).
+
+? 1 reconnaitre | 1 kg coûte 600 F, 2 kg coûtent 1 200 F, 5 kg coûtent 3 000 F. Quel est le coefficient ?
+N 600
+= Le prix est \(600 \times\) la masse.
+
+? 2 formules | \(f\) est linéaire et \(f(6) = 9\). Quel est son coefficient ?
+N 1,5
+= \(a = \dfrac96 = 1{,}5\).
+
+? 2 formules | \(f(x) = -4x\). Quel est l’antécédent de 20 ?
+N -5
+= On cherche \(x\) tel que \(-4x = 20\).
+
+? 2 formules | Un prix baisse de 25 %. Par quel nombre est-il multiplié ?
+N 0,75
+= \(1 - \dfrac{25}{100} = 0{,}75\).
+
+? 2 formules | Un prix augmente de 10 %. Quelle application traduit cette hausse ?
++ \(f(x) = 1{,}1x\)
+- \(f(x) = 0{,}1x\) | C’est l’augmentation seule.
+- \(f(x) = x + 10\) | 10 % n’est pas 10 F.
+- \(f(x) = 0{,}9x\) | C’est une baisse de 10 %.
+= \(1 + \dfrac{10}{100} = 1{,}1\).
+
+? 2 representer | Le coefficient d’une application linéaire est négatif. Sa droite, lue de gauche à droite :
++ descend
+- monte | Elle monte si le coefficient est positif.
+- est horizontale | Seulement si le coefficient est nul.
+- ne passe pas par l’origine | Elle y passe toujours.
+= \(a < 0\) : la droite descend.
+
+? 2 pieges | Dans \(f(2) = 5\), que représente 5 ?
++ l’image de 2
+- l’antécédent de 2 | C’est 2 qui est l’antécédent de 5.
+- le coefficient | Si \(f\) est linéaire, le coefficient est 2,5.
+- l’abscisse du point | L’abscisse est 2.
+= 5 est l’image de 2 ; 2 est l’antécédent de 5.
+
+? 3 retenir | \(f\) est linéaire, \(f(2) = 5\) et \(f(3) = 7{,}5\). Calculez \(f(5)\).
+N 12,5
+= \(f(5) = f(2) + f(3)\).
+
+? 3 formules | Après une remise de 25 %, un article coûte 4 500 F. Quel était son prix, en francs ?
+N 6000
+= \(4\,500 \div 0{,}75 = 6\,000\).
+
+@chapitre statistique | Statistique | fiches/quatrieme-mathematiques/statistique.html | fiches/quatrieme-mathematiques/statistique.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion formules | Les formules | Formules à connaître
+@notion exemple | Lire un tableau | 1. Un exemple complet
+@notion classes | Les classes | 2. Regrouper en classes
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Lequel de ces caractères est qualitatif ?
++ la langue parlée
+- l’âge | On le mesure par un nombre.
+- la taille | On la mesure par un nombre.
+- le nombre de livres lus | On le compte.
+= Un caractère qualitatif ne se mesure pas par un nombre.
+
+? 1 retenir | Qu’est-ce que le mode d’une série ?
++ la valeur la plus fréquente
+- la valeur la plus grande | Elle peut être rare.
+- la moyenne des valeurs | C’est un autre calcul.
+- l’effectif total | C’est le nombre de données.
+= Le mode est une valeur, pas un effectif.
+
+? 1 formules | Dans une classe de 40 élèves, 10 ont 14 ans. Quelle est la fréquence de cet âge, en % ?
+N 25
+= \(\dfrac{10}{40} = 0{,}25\), soit 25 %.
+
+? 1 retenir | Combien vaut la somme de toutes les fréquences, en % ?
+N 100
+= Toutes les parties ensemble font le tout.
+
+? 2 formules | Les notes sont 8, 12, 10 et 14. Quelle est la moyenne ?
+N 11
+= \(\dfrac{44}4 = 11\).
+
+? 2 exemple | Valeurs 1, 2, 3 ; effectifs 3, 6, 8. Quel est l’effectif cumulé croissant de la valeur 3 ?
+N 17
+= \(3 + 6 + 8\).
+
+? 2 formules | Une modalité a une fréquence de 40 %. Quel est son angle dans un diagramme circulaire, en degrés ?
+N 144
+= \(360 \times 0{,}4\).
+
+? 2 pieges | Trois élèves ont 10 et un élève a 14. Quelle est la moyenne ?
++ 11
+- 12 | On divise par 4 élèves, pas par 2 valeurs.
+- 10 | Il faut tenir compte de la note 14.
+- 14 | C’est la plus grande note.
+= \(\dfrac{3 \times 10 + 14}4 = \dfrac{44}4\).
+
+? 2 classes | Quel est le centre de la classe \([10\,;20[\) ?
+N 15
+= \(\dfrac{10 + 20}2\).
+
+? 2 classes | Tailles : \([140\,;150[\) : 6 élèves ; \([150\,;160[\) : 14 ; \([160\,;170[\) : 10. Quelle est la classe modale ?
++ \([150\,;160[\)
+- \([160\,;170[\) | C’est la plus haute, pas la plus fréquente.
+- \([140\,;150[\) | Elle a le plus petit effectif.
+- 14 | C’est un effectif, pas une classe.
+= C’est la classe qui a le plus grand effectif.
+
+? 3 formules | La moyenne de 4 notes est 11. Avec une cinquième note, elle devient 12. Quelle est cette note ?
+N 16
+= \(5 \times 12 - 4 \times 11 = 16\).
+
+? 3 formules | Une série compte 40 valeurs. Une modalité a pour fréquence 0,35. Quel est son effectif ?
+N 14
+= \(0{,}35 \times 40\).
+
+@chapitre distance | Distance | fiches/quatrieme-mathematiques/distance.html | fiches/quatrieme-mathematiques/distance.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion point | D’un point à une droite | 1. Distance d’un point à une droite
+@notion cercle | Droite et cercle | 2. Droite et cercle
+@notion deux | Deux cercles | 3. Deux cercles
+
+? 1 retenir | Peut-on construire un triangle de côtés 3 cm, 4 cm et 9 cm ?
++ non
+- oui | \(3 + 4 = 7\), et 9 est plus grand que 7.
+- oui, un triangle rectangle | Le grand côté est trop long.
+- oui, mais très aplati | Les deux petits côtés ne se rejoignent pas.
+= Le plus grand côté doit être inférieur à la somme des deux autres.
+
+? 1 point | Comment mesure-t-on la distance d’un point à une droite ?
++ sur la perpendiculaire à la droite passant par ce point
+- sur n’importe quel segment allant à la droite | En biais, la longueur est plus grande.
+- sur la parallèle à la droite passant par ce point | Elle ne rencontre pas la droite.
+- avec le compas, en ouvrant au hasard | Il faut l’angle droit.
+= C’est le plus court chemin.
+
+? 1 cercle | Un cercle a un rayon de 5 cm. Une droite est à 3 cm du centre. Elle est :
++ sécante au cercle
+- tangente au cercle | Il faudrait une distance de 5 cm.
+- à l’extérieur du cercle | Il faudrait plus de 5 cm.
+- confondue avec un rayon | Une droite n’est pas un segment.
+= \(3 < 5\) : la droite coupe le cercle en deux points.
+
+? 1 mots | La médiatrice d’un segment \([AB]\) est formée des points :
++ à égale distance de \(A\) et de \(B\)
+- situés sur \([AB]\) | Elle coupe \([AB]\) en son milieu.
+- plus proches de \(A\) | Les deux distances sont égales.
+- à égale distance de deux droites | C’est la bissectrice d’un angle.
+= Elle est aussi perpendiculaire à \([AB]\) en son milieu.
+
+? 2 retenir | \(AB = 7\) cm, \(AC = 3\) cm, \(BC = 4\) cm. Où est \(C\) ?
++ sur le segment \([AB]\)
+- hors de la droite \((AB)\) | \(3 + 4 = 7\) : les points sont alignés.
+- au milieu de \([AB]\) | Le milieu serait à 3,5 cm.
+- sur la droite, au-delà de \(B\) | \(C\) est à 3 cm de \(A\), avant \(B\).
+= \(AC + CB = AB\).
+
+? 2 cercle | Une droite est tangente à un cercle de rayon 4 cm. À quelle distance du centre est-elle, en cm ?
+N 4
+= La distance est égale au rayon.
+
+? 2 mots | La tangente en \(M\) à un cercle de centre \(O\) est :
++ perpendiculaire à \((OM)\)
+- parallèle à \((OM)\) | Elle passe par \(M\), un point de \((OM)\).
+- la droite \((OM)\) | Cette droite coupe le cercle.
+- la médiatrice de \([OM]\) | Elle ne passe pas par \(M\).
+= Elle touche le cercle au seul point \(M\).
+
+? 2 deux | Deux cercles ont pour rayons 4 cm et 2,5 cm. Les centres sont à 7 cm. Ils sont :
++ extérieurs
+- sécants | \(7 > 6{,}5\) : ils ne se touchent pas.
+- tangents | Il faudrait 6,5 cm.
+- l’un dans l’autre | Les centres sont trop éloignés.
+= La somme des rayons est 6,5 cm.
+
+? 2 deux | Deux cercles de rayons 4 cm et 2,5 cm sont tangents extérieurement. Quelle est la distance des centres, en cm ?
+N 6,5
+= \(4 + 2{,}5\).
+
+? 2 retenir | \(M\) est sur la bissectrice d’un angle, à 3 cm d’un côté. À quelle distance est-il de l’autre côté, en cm ?
+N 3
+= Un point de la bissectrice est à égale distance des deux côtés.
+
+? 3 retenir | Deux côtés d’un triangle mesurent 6 cm et 10 cm. Entre quelles valeurs est le troisième côté \(x\) ?
++ \(4 < x < 16\)
+- \(6 < x < 10\) | Il peut être plus petit que 6 ou plus grand que 10.
+- \(0 < x < 16\) | Il doit aussi dépasser \(10 - 6\).
+- \(4 < x < 10\) | Il peut aller jusqu’à \(6 + 10\).
+= Entre la différence et la somme des deux autres.
+
+? 3 deux | Deux cercles de rayons 4 cm et 2,5 cm ont leurs centres à 5 cm. Combien ont-ils de points communs ?
+N 2
+= \(1{,}5 < 5 < 6{,}5\) : ils sont sécants.
+
+@chapitre milieux | Droites des milieux | fiches/quatrieme-mathematiques/droites-milieux.html | fiches/quatrieme-mathematiques/droites-milieux.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion theoreme | Le théorème | 1. Utiliser le théorème
+@notion reciproque | La réciproque | 2. Utiliser la réciproque
+@notion quadri | Les quadrilatères | 3. Application aux quadrilatères
+@notion rediger | Rédiger | Méthode : rédiger une démonstration
+
+? 1 retenir | Dans un triangle, la droite qui passe par les milieux de deux côtés est :
++ parallèle au troisième côté
+- perpendiculaire au troisième côté | Ce n’est pas une hauteur.
+- une médiane | Une médiane passe par un sommet.
+- une médiatrice | Elle n’est pas forcément perpendiculaire à un côté.
+= C’est le théorème des milieux.
+
+? 1 theoreme | \(I\) et \(J\) sont les milieux de \([AB]\) et \([AC]\). \(BC = 9\) cm. Combien mesure \(IJ\), en cm ?
+N 4,5
+= \(IJ\) est la moitié de \(BC\).
+
+? 1 theoreme | \(E\) et \(F\) sont les milieux de \([MN]\) et \([MP]\). \(EF = 3\) cm. Combien mesure \(NP\), en cm ?
+N 6
+= \(NP = 2 \times EF\).
+
+? 1 rediger | Dans une démonstration, que fait-on ?
++ on justifie avec des propriétés
+- on mesure sur la figure | Une mesure ne prouve rien.
+- on dit que cela se voit | Il faut une raison.
+- on trace une autre figure | La figure aide, mais ne prouve pas.
+= On sait que… Or… Donc…
+
+? 2 reciproque | \(I\) est le milieu de \([AB]\). La parallèle à \((BC)\) passant par \(I\) coupe \([AC]\) en \(J\). Que dire de \(J\) ?
++ \(J\) est le milieu de \([AC]\)
+- \(J\) est le pied d’une hauteur | On ne parle pas d’angle droit.
+- \(J\) est au tiers de \([AC]\) | Un milieu et une parallèle donnent un milieu.
+- on ne peut rien dire | La réciproque du théorème répond.
+= Milieu + parallèle → milieu.
+
+? 2 theoreme | Un triangle a pour côtés 6, 8 et 10 cm. Quel est le périmètre du triangle formé par les milieux, en cm ?
+N 12
+= \(3 + 4 + 5\) : la moitié de 24.
+
+? 2 theoreme | Pour mesurer une mare \([BC]\), on marque les milieux de \([AB]\) et \([AC]\). Ils sont à 23 m. Quelle est la largeur de la mare, en m ?
+N 46
+= \(BC = 2 \times 23\).
+
+? 2 retenir | Quelle situation permet d’utiliser le théorème des milieux ?
++ on connaît les milieux de deux côtés d’un triangle
+- on connaît les trois angles d’un triangle | Il faut des milieux.
+- on connaît le milieu d’un seul côté, sans parallèle | Il manque un milieu ou une parallèle.
+- on connaît une hauteur | Une hauteur ne donne pas de milieu.
+= Deux milieux → parallèle, et moitié du troisième côté.
+
+? 2 rediger | Que faut-il toujours préciser avant d’appliquer ce théorème ?
++ dans quel triangle on travaille
+- la couleur de la figure | Cela ne sert à rien.
+- la mesure des angles | Elle n’est pas utile ici.
+- l’échelle du dessin | On ne mesure pas.
+= « Dans le triangle \(ABC\), on sait que… »
+
+? 2 quadri | Les milieux des quatre côtés d’un quadrilatère forment toujours :
++ un parallélogramme
+- un carré | Seulement dans des cas particuliers.
+- un triangle | Il y a quatre milieux.
+- un cercle | Quatre points forment un quadrilatère.
+= C’est le théorème de Varignon.
+
+? 3 quadri | \(ABCD\) a pour diagonales \(AC = 8\) cm et \(BD = 6\) cm. Quel est le périmètre du quadrilatère des milieux, en cm ?
+N 14
+= Ses côtés mesurent 4, 3, 4 et 3 cm.
+
+? 3 reciproque | \(I\) est le milieu de \([AB]\). La parallèle à \((AC)\) passant par \(I\) coupe \((BC)\) en \(K\). \(AC = 7\) cm. Combien mesure \(IK\), en cm ?
+N 3,5
+= \(K\) est le milieu de \([BC]\), donc \(IK = AC \div 2\).
+
+@chapitre remarquables | Droites remarquables | fiches/quatrieme-mathematiques/droites-remarquables.html | fiches/quatrieme-mathematiques/droites-remarquables.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion definitions | Les définitions | Définitions
+@notion position | Position des points | 2. Position des points
+@notion gravite | Le centre de gravité | 3. Le centre de gravité
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 definitions | Quelle droite passe par un sommet et par le milieu du côté opposé ?
++ la médiane
+- la médiatrice | Elle est perpendiculaire à un côté, en son milieu.
+- la hauteur | Elle est perpendiculaire au côté opposé.
+- la bissectrice | Elle partage l’angle en deux.
+= Médiane : sommet et milieu.
+
+? 1 definitions | Quelle droite passe par un sommet et est perpendiculaire au côté opposé ?
++ la hauteur
+- la médiane | Elle passe par le milieu du côté.
+- la bissectrice | Elle partage l’angle en deux.
+- la médiatrice | Elle ne passe pas toujours par un sommet.
+= Hauteur : sommet et angle droit.
+
+? 1 retenir | Les trois médianes se coupent :
++ au centre de gravité
+- à l’orthocentre | C’est le point des hauteurs.
+- au centre du cercle inscrit | C’est le point des bissectrices.
+- au centre du cercle circonscrit | C’est le point des médiatrices.
+= On le note souvent \(G\).
+
+? 1 retenir | Les trois hauteurs se coupent :
++ à l’orthocentre
+- au centre de gravité | C’est le point des médianes.
+- au centre du cercle inscrit | C’est le point des bissectrices.
+- au milieu d’un côté | Ce n’est pas le cas en général.
+= On le note souvent \(H\).
+
+? 2 gravite | \(G\) est le centre de gravité et \([AI]\) est une médiane de 9 cm. Combien mesure \(AG\), en cm ?
+N 6
+= \(AG = \dfrac23 AI\).
+
+? 2 gravite | \(G\) est le centre de gravité, \(J\) est le milieu de \([AC]\) et \(BG = 5\) cm. Combien mesure \(GJ\), en cm ?
+N 2,5
+= \(BG = 2 \times GJ\).
+
+? 2 retenir | Trois villages non alignés veulent un puits à égale distance de chacun. Où le creuser ?
++ au centre du cercle circonscrit
+- au centre du cercle inscrit | Il est à égale distance des trois côtés.
+- à l’orthocentre | Il n’est pas à égale distance des sommets.
+- au centre de gravité | Il n’est pas à égale distance des sommets.
+= C’est le point de rencontre des médiatrices.
+
+? 2 position | Dans un triangle rectangle, où est le centre du cercle circonscrit ?
++ au milieu de l’hypoténuse
+- au sommet de l’angle droit | C’est l’orthocentre.
+- à l’extérieur du triangle | C’est le cas avec un angle obtus.
+- au milieu d’un côté de l’angle droit | Il est sur l’hypoténuse.
+= L’hypoténuse est un diamètre du cercle.
+
+? 2 retenir | \(ABC\) est isocèle en \(A\) et \(I\) est le milieu de \([BC]\). Que peut-on dire de \((AI)\) ?
++ elle est perpendiculaire à \((BC)\)
+- elle est parallèle à \((BC)\) | Elle coupe \((BC)\) en \(I\).
+- elle est seulement une médiane | C’est aussi une hauteur et une bissectrice.
+- elle ne partage pas l’angle \(\hat A\) | C’est aussi la bissectrice de \(\hat A\).
+= Dans un triangle isocèle, ces droites sont confondues.
+
+? 2 pieges | Un triangle a un angle obtus. Où est son orthocentre ?
++ à l’extérieur du triangle
+- à l’intérieur du triangle | C’est le cas si les trois angles sont aigus.
+- sur un sommet | C’est le cas d’un triangle rectangle.
+- au milieu d’un côté | Ce n’est pas l’orthocentre.
+= Deux hauteurs tombent en dehors.
+
+? 3 definitions | \(I\) est le centre du cercle inscrit de \(ABC\). \(\hat B = 50°\) et \(\hat C = 70°\). Combien mesure \(\widehat{BIC}\), en degrés ?
+N 120
+= \(180 - 25 - 35\) : les bissectrices partagent les angles en deux.
+
+? 3 retenir | Les hauteurs issues de \(B\) et de \(C\) se coupent en \(H\). Que peut-on dire de \((AH)\) ?
++ elle est perpendiculaire à \((BC)\)
+- elle passe par le milieu de \([BC]\) | C’est vrai pour une médiane.
+- elle partage l’angle \(\hat A\) en deux | C’est vrai pour une bissectrice.
+- elle est parallèle à \((BC)\) | C’est la troisième hauteur.
+= \(H\) est l’orthocentre, donc \((AH)\) est une hauteur.
+
+@chapitre rectangle | Triangle rectangle | fiches/quatrieme-mathematiques/triangle-rectangle.html | fiches/quatrieme-mathematiques/triangle-rectangle.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion pyth | Le théorème de Pythagore | 1. Le théorème de Pythagore
+@notion prouver | Prouver qu’un triangle est rectangle | 2. Prouver qu’un triangle est rectangle
+@notion cercle | Triangle rectangle et cercle | 3. Triangle rectangle et cercle
+@notion formules | Les formules | Formules à connaître
+
+? 1 retenir | Dans un triangle rectangle, comment s’appelle le côté opposé à l’angle droit ?
++ l’hypoténuse
+- la médiane | Elle passe par un sommet et un milieu.
+- la hauteur | Elle est perpendiculaire à un côté.
+- la base | Ce mot ne désigne pas ce côté.
+= C’est aussi le plus grand côté.
+
+? 1 pyth | \(ABC\) est rectangle en \(A\). Quelle égalité est vraie ?
++ \(BC^2 = AB^2 + AC^2\)
+- \(AB^2 = BC^2 + AC^2\) | \(BC\) est l’hypoténuse.
+- \(BC = AB + AC\) | On additionne les carrés.
+- \(AC^2 = AB^2 + BC^2\) | \(BC\) est l’hypoténuse.
+= C’est le théorème de Pythagore.
+
+? 1 pyth | Les côtés de l’angle droit mesurent 3 cm et 4 cm. Combien mesure l’hypoténuse, en cm ?
+N 5
+= \(9 + 16 = 25 = 5^2\).
+
+? 1 retenir | Dans un triangle rectangle, un angle aigu mesure 35°. Combien mesure l’autre, en degrés ?
+N 55
+= Les deux angles aigus font 90° ensemble.
+
+? 2 pyth | L’hypoténuse mesure 13 cm et un côté 5 cm. Combien mesure l’autre côté, en cm ?
+N 12
+= \(169 - 25 = 144 = 12^2\).
+
+? 2 cercle | Dans un triangle rectangle, la médiane issue de l’angle droit mesure 4 cm. Combien mesure l’hypoténuse, en cm ?
+N 8
+= Cette médiane est la moitié de l’hypoténuse.
+
+? 2 prouver | Un triangle a pour côtés 6 cm, 8 cm et 10 cm. Il est :
++ rectangle
+- équilatéral | Les trois côtés sont différents.
+- isocèle | Aucun côté n’est égal à un autre.
+- impossible à construire | \(6 + 8 = 14\), plus grand que 10.
+= \(36 + 64 = 100 = 10^2\).
+
+? 2 prouver | Un triangle a pour côtés 5 cm, 6 cm et 8 cm. Est-il rectangle ?
++ non, car \(25 + 36\) n’est pas égal à \(64\)
+- oui, car \(5 + 6\) est plus grand que \(8\) | Cela montre seulement que le triangle existe.
+- oui, car les trois côtés sont différents | Cela ne prouve rien.
+- on ne peut pas savoir | On compare les carrés.
+= \(25 + 36 = 61\).
+
+? 2 cercle | Un triangle est inscrit dans un cercle et un de ses côtés est un diamètre. Il est :
++ rectangle
+- équilatéral | Le diamètre est le plus grand côté.
+- toujours isocèle | Seulement si le troisième point est bien placé.
+- sans propriété particulière | L’angle opposé au diamètre est droit.
+= Le diamètre est l’hypoténuse.
+
+? 2 pyth | Une échelle de 5 m touche un mur à 4 m de hauteur. À quelle distance du mur est son pied, en m ?
+N 3
+= \(25 - 16 = 9 = 3^2\).
+
+? 3 formules | Un triangle rectangle a pour côtés 6 cm, 8 cm et 10 cm. Combien mesure la hauteur issue de l’angle droit, en cm ?
+N 4,8
+= \(10 \times h = 6 \times 8\), donc \(h = 4{,}8\).
+
+? 3 pyth | Un carré a un côté de 1 m. Le carré de sa diagonale vaut :
++ 2
+- 1 | La diagonale est plus longue que le côté.
+- 4 | On ajoute \(1^2\) et \(1^2\).
+- 1,4 | C’est à peu près la diagonale, pas son carré.
+= \(1^2 + 1^2 = 2\).
+
+@chapitre projection | Projection orthogonale | fiches/quatrieme-mathematiques/projection-orthogonale.html | fiches/quatrieme-mathematiques/projection-orthogonale.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion cas | Les cas utiles | 2. Cas utiles
+@notion pythagore | Avec Pythagore | Avec Pythagore
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | \(H\) est le projeté orthogonal de \(M\) sur la droite \((D)\). Alors :
++ \((MH)\) est perpendiculaire à \((D)\)
+- \((MH)\) est parallèle à \((D)\) | \(H\) est sur \((D)\).
+- \(H\) est le milieu de \((D)\) | Une droite n’a pas de milieu.
+- \(MH\) est la plus grande distance | C’est au contraire la plus courte.
+= Orthogonal veut dire « à angle droit ».
+
+? 1 retenir | \(M\) est un point de la droite \((D)\). Quel est son projeté orthogonal sur \((D)\) ?
++ le point \(M\) lui-même
+- il n’en a pas | Tout point a un projeté.
+- un point au hasard de \((D)\) | Le projeté est unique.
+- le symétrique de \(M\) | On ne fait pas une symétrie.
+= \(M\) est déjà sur la droite.
+
+? 1 cas | Un segment est perpendiculaire à \((D)\). Quel est son projeté sur \((D)\) ?
++ un point
+- un segment de même longueur | C’est le cas d’un segment parallèle.
+- un segment plus long | Un projeté n’est jamais plus long.
+- la droite \((D)\) entière | Un segment ne donne pas une droite.
+= Tous ses points ont le même projeté.
+
+? 1 cas | Un segment de 6 cm est parallèle à \((D)\). Combien mesure son projeté, en cm ?
+N 6
+= Parallèle : même longueur.
+
+? 2 retenir | \(I\) est le milieu de \([AB]\). \([AB]\) se projette en \([A'B']\) de 7 cm. Combien mesure \(A'I'\), en cm ?
+N 3,5
+= La projection conserve le milieu.
+
+? 2 mots | Dans un repère orthonormé, \(M\) a pour coordonnées \((3\,;5)\). Quel est son projeté sur l’axe des abscisses ?
++ \((3\,;0)\)
+- \((0\,;5)\) | C’est le projeté sur l’axe des ordonnées.
+- \((5\,;0)\) | L’abscisse de \(M\) est 3.
+- \((0\,;3)\) | Ce point est sur l’axe des ordonnées.
+= Sur l’axe des abscisses, l’ordonnée est 0.
+
+? 2 pieges | Un segment oblique \([AB]\) se projette en \([A'B']\). Que peut-on dire ?
++ \(A'B' < AB\)
+- \(A'B' = AB\) | C’est vrai si le segment est parallèle à la droite.
+- \(A'B' > AB\) | Un projeté n’est jamais plus long.
+- \(A'B' = 0\) | C’est vrai si le segment est perpendiculaire.
+= Le projeté d’un segment oblique est plus court.
+
+? 2 retenir | \(ABC\) est isocèle en \(A\). Où est le projeté orthogonal de \(A\) sur \((BC)\) ?
++ au milieu de \([BC]\)
+- en \(B\) | Ce serait le cas avec un angle droit en \(B\).
+- en \(C\) | Ce serait le cas avec un angle droit en \(C\).
+- hors du segment \([BC]\) | Dans un triangle isocèle en \(A\), il est dedans.
+= C’est le pied de la hauteur issue de \(A\).
+
+? 2 retenir | \(ABC\) est rectangle en \(A\). Quel est le projeté orthogonal de \(B\) sur \((AC)\) ?
++ \(A\)
+- \(C\) | L’angle droit est en \(A\).
+- \(B\) | \(B\) n’est pas sur \((AC)\).
+- le milieu de \([AC]\) | L’angle droit est en \(A\).
+= \((BA)\) est perpendiculaire à \((AC)\).
+
+? 2 pythagore | Une perche de 5 m est inclinée. Son pied est au sol, son haut à 3 m du sol. À midi, le Soleil étant à la verticale, combien mesure son ombre, en m ?
+N 4
+= \(25 - 9 = 16 = 4^2\).
+
+? 3 pythagore | \(A\) et \(B\) sont à 1 cm et 7 cm de \((D)\), du même côté, et \(A'B' = 8\) cm. Combien mesure \(AB\), en cm ?
+N 10
+= \(8^2 + 6^2 = 100\).
+
+? 3 pythagore | Un segment \([AB]\) de 13 cm se projette en un segment de 12 cm. \(A\) est sur \((D)\). À quelle distance de \((D)\) est \(B\), en cm ?
+N 5
+= \(169 - 144 = 25\).
+
+@chapitre vecteurs | Translations et vecteurs | fiches/quatrieme-mathematiques/translations-vecteurs.html | fiches/quatrieme-mathematiques/translations-vecteurs.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion egalite | Vecteurs égaux et milieu | 2. Égalité de vecteurs et milieu
+@notion somme | La somme | 3. Somme de vecteurs
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce qui définit un vecteur ?
++ une direction, un sens et une longueur
+- une longueur seulement | Il faut aussi savoir où l’on va.
+- un centre et un angle | C’est une rotation.
+- deux droites | Il faut une direction et un sens.
+= \(\overrightarrow{AB}\) va de \(A\) vers \(B\).
+
+? 1 somme | \(\overrightarrow{AB} + \overrightarrow{BC}\) est égal à :
++ \(\overrightarrow{AC}\)
+- \(\overrightarrow{CA}\) | On va de \(A\) vers \(C\).
+- \(\overrightarrow{BB}\) | On part de \(A\) et on arrive en \(C\).
+- \(\overrightarrow{BA}\) | On arrive en \(C\).
+= C’est la relation de Chasles.
+
+? 1 mots | Quel est l’opposé de \(\overrightarrow{AB}\) ?
++ \(\overrightarrow{BA}\)
+- \(\overrightarrow{AB}\) | C’est le même vecteur.
+- \(\overrightarrow{AA}\) | C’est le vecteur nul.
+- \(\overrightarrow{BB}\) | C’est le vecteur nul.
+= Même direction, même longueur, sens contraire.
+
+? 1 retenir | Une translation change-t-elle la longueur d’un segment ?
++ non, jamais
+- oui, elle l’agrandit | La figure glisse sans changer de taille.
+- oui, elle la réduit | La figure glisse sans changer de taille.
+- cela dépend du vecteur | Aucune translation ne change les longueurs.
+= Elle conserve aussi les angles et les aires.
+
+? 2 egalite | \(ABCD\) est un parallélogramme. Quel vecteur est égal à \(\overrightarrow{AB}\) ?
++ \(\overrightarrow{DC}\)
+- \(\overrightarrow{CD}\) | Il va dans l’autre sens.
+- \(\overrightarrow{BC}\) | Ce n’est pas la même direction.
+- \(\overrightarrow{AD}\) | Ce n’est pas la même direction.
+= On tourne \(A, B, C, D\) : \([DC]\) est en face de \([AB]\).
+
+? 2 pieges | \(\overrightarrow{AB} = \overrightarrow{CD}\). Quel quadrilatère est un parallélogramme ?
++ \(ABDC\)
+- \(ABCD\) | Pour \(ABCD\), il faut \(\overrightarrow{AB} = \overrightarrow{DC}\).
+- \(ACBD\) | \([AB]\) et \([CD]\) doivent être des côtés opposés.
+- aucun | Deux vecteurs égaux donnent un parallélogramme.
+= Attention à l’ordre des lettres.
+
+? 2 somme | \(\overrightarrow{EF} + \overrightarrow{FE}\) est égal à :
++ \(\vec 0\)
+- \(\overrightarrow{EF}\) | On revient au point de départ.
+- \(2\,\overrightarrow{EF}\) | Les deux vecteurs sont opposés.
+- \(\overrightarrow{FE}\) | On revient au point de départ.
+= On va de \(E\) à \(F\), puis on revient.
+
+? 2 egalite | \(\overrightarrow{AI} = \overrightarrow{IB}\). Que peut-on dire de \(I\) ?
++ c’est le milieu de \([AB]\)
+- c’est le point \(A\) | Alors \(\overrightarrow{AI}\) serait nul.
+- il est hors de la droite \((AB)\) | Les vecteurs ont la même direction.
+- il est plus près de \(A\) | Les deux longueurs sont égales.
+= Même direction, même sens, même longueur.
+
+? 2 retenir | Un cercle de rayon 3 cm est transformé par une translation. Quel est le rayon de l’image, en cm ?
+N 3
+= La translation conserve les longueurs.
+
+? 2 retenir | Quelle est l’image d’une droite par une translation ?
++ une droite parallèle
+- une droite perpendiculaire | La direction ne change pas.
+- un segment | Une droite reste une droite.
+- un cercle | Une droite reste une droite.
+= La direction est conservée.
+
+? 3 somme | Simplifiez \(\overrightarrow{MN} + \overrightarrow{PQ} + \overrightarrow{NP}\).
++ \(\overrightarrow{MQ}\)
+- \(\overrightarrow{MP}\) | Il reste encore \(\overrightarrow{PQ}\).
+- \(\overrightarrow{NQ}\) | On part de \(M\).
+- \(\overrightarrow{QM}\) | On va de \(M\) vers \(Q\).
+= On change l’ordre : \(\overrightarrow{MN} + \overrightarrow{NP} + \overrightarrow{PQ}\).
+
+? 3 somme | Une pirogue va de \(A\) à \(B\), de \(B\) à \(C\), puis de \(C\) à \(A\). Que vaut la somme des déplacements ?
++ le vecteur nul
+- \(\overrightarrow{AC}\) | Elle est revenue en \(A\).
+- la distance parcourue | Une somme de vecteurs n’est pas une distance.
+- \(\overrightarrow{AB}\) | Elle est revenue en \(A\).
+= Le point d’arrivée est le point de départ.
+
+@chapitre rotations | Rotations et polygones réguliers | fiches/quatrieme-mathematiques/rotations-polygones.html | fiches/quatrieme-mathematiques/rotations-polygones.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formules | Les angles | Formules à connaître
+@notion hexagone | L’hexagone | 2. Construire un hexagone régulier
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Que faut-il pour définir une rotation ?
++ un centre, un angle et un sens
+- un vecteur | C’est une translation.
+- une droite | C’est une symétrie axiale.
+- un centre seulement | Il manque l’angle et le sens.
+= Sens direct : le contraire des aiguilles d’une montre.
+
+? 1 retenir | \(M'\) est l’image de \(M\) par une rotation de centre \(O\). \(OM = 4\) cm. Combien mesure \(OM'\), en cm ?
+N 4
+= Une rotation conserve les longueurs.
+
+? 1 formules | Combien mesure l’angle au centre d’un hexagone régulier, en degrés ?
+N 60
+= \(360 \div 6\).
+
+? 1 retenir | Une rotation de 180° est aussi :
++ une symétrie centrale
+- une symétrie axiale | Une symétrie axiale se fait autour d’une droite.
+- une translation | Les points tournent autour d’un centre.
+- une projection | Les longueurs sont conservées.
+= Un demi-tour autour du centre.
+
+? 2 formules | Un polygone régulier a un angle au centre de 24°. Combien a-t-il de côtés ?
+N 15
+= \(360 \div 24\).
+
+? 2 formules | Combien mesure l’angle intérieur d’un pentagone régulier, en degrés ?
+N 108
+= \(180 - \dfrac{360}5 = 180 - 72\).
+
+? 2 hexagone | Un hexagone régulier est inscrit dans un cercle de rayon 7 cm. Quel est son périmètre, en cm ?
+N 42
+= Le côté est égal au rayon : \(6 \times 7\).
+
+? 2 pieges | Quel quadrilatère est toujours un polygone régulier ?
++ le carré
+- le losange | Ses angles peuvent être différents.
+- le rectangle | Ses côtés peuvent être différents.
+- le parallélogramme | Côtés et angles peuvent être différents.
+= Il faut des côtés égaux et des angles égaux.
+
+? 2 retenir | \(ABCD\) est un carré de centre \(O\), nommé dans le sens direct. Quelle est l’image de \(A\) par la rotation de centre \(O\), d’angle 90°, sens direct ?
++ \(B\)
+- \(D\) | C’est l’image dans l’autre sens.
+- \(C\) | Il faudrait tourner de 180°.
+- \(A\) | Seul le centre ne bouge pas.
+= On avance d’un sommet dans le sens direct.
+
+? 2 retenir | De quel angle tourne la grande aiguille d’une montre en 20 minutes, en degrés ?
+N 120
+= \(360 \times \dfrac{20}{60}\).
+
+? 3 formules | Combien vaut la somme des angles d’un polygone à 6 côtés, en degrés ?
+N 720
+= \((6 - 2) \times 180\).
+
+? 3 retenir | \(M'\) est l’image de \(M\) par une rotation de centre \(O\) et d’angle 60°. Quelle est la nature du triangle \(OMM'\) ?
++ équilatéral
+- rectangle en \(O\) | Il faudrait un angle de 90°.
+- isocèle, mais pas équilatéral | Les deux autres angles font aussi 60°.
+- quelconque | \(OM = OM'\).
+= \(OM = OM'\) et un angle de 60° : les trois angles font 60°.
+
+@chapitre espace | Géométrie dans l’espace | fiches/quatrieme-mathematiques/geometrie-espace.html | fiches/quatrieme-mathematiques/geometrie-espace.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formules | Les formules | Formules à connaître
+@notion mots | Les mots | Vocabulaire clé
+@notion calculs | Calculs | 2. Calculs
+@notion patron | Le patron du cône | 3. Patron du cône
+@notion unites | Les unités | Méthode : unités
+
+? 1 retenir | Quel est le volume d’une pyramide ?
++ aire de la base × hauteur ÷ 3
+- aire de la base × hauteur | C’est le volume d’un prisme.
+- aire de la base × hauteur ÷ 2 | On divise par 3.
+- périmètre de la base × hauteur | Il faut l’aire de la base.
+= C’est la même formule pour le cône.
+
+? 1 unites | Combien de litres y a-t-il dans 1 m³ ?
+N 1000
+= 1 dm³ = 1 L, et 1 m³ = 1 000 dm³.
+
+? 1 mots | Qu’est-ce qu’un tétraèdre ?
++ une pyramide à base triangulaire
+- une pyramide à base carrée | Il a quatre faces, toutes triangulaires.
+- un cône | Un cône a une base ronde.
+- un cube | Un cube a six faces carrées.
+= Il a 4 faces.
+
+? 1 retenir | Quel solide a un disque pour base et un seul sommet ?
++ le cône de révolution
+- le cylindre | Il a deux disques et pas de sommet.
+- la pyramide | Sa base est un polygone.
+- le prisme | Il a deux bases polygonales.
+= Son volume est \(\dfrac13 \pi r^2 h\).
+
+? 2 calculs | Une pyramide a une base carrée de 6 cm de côté et une hauteur de 10 cm. Quel est son volume, en cm³ ?
+N 120
+= \(\dfrac13 \times 36 \times 10\).
+
+? 2 formules | Un cône a un rayon de 3 cm et une hauteur de 4 cm. Combien mesure son apothème, en cm ?
+N 5
+= \(a^2 = 3^2 + 4^2 = 25\).
+
+? 2 calculs | Un cône et un cylindre ont la même base et la même hauteur. Combien de cônes d’eau remplissent le cylindre ?
+N 3
+= Le volume du cône est le tiers de celui du cylindre.
+
+? 2 mots | Combien de faces a une pyramide à base hexagonale ?
+N 7
+= 6 faces latérales et la base.
+
+? 2 calculs | Une pyramide a un volume de 80 cm³ et une base de 24 cm². Quelle est sa hauteur, en cm ?
+N 10
+= \(h = \dfrac{3 \times 80}{24}\).
+
+? 2 formules | Un cône a un rayon de 3 cm et un apothème de 5 cm. Quelle est son aire latérale ?
++ \(15\pi\) cm²
+- \(30\pi\) cm² | C’est \(\pi r a\), sans multiplier par 2.
+- \(45\pi\) cm² | On ne met pas le rayon au carré.
+- \(12\pi\) cm² | C’est le nombre qui donne son volume, en cm³.
+= \(\pi \times 3 \times 5\).
+
+? 3 patron | Un cône a un rayon de 4 cm et un apothème de 12 cm. Quel est l’angle de son patron, en degrés ?
+N 120
+= \(360 \times \dfrac4{12}\).
+
+? 3 unites | Un tas de mil a un volume de 0,942 m³. Combien de sacs de 100 L peut-on remplir entièrement ?
+N 9
+= 0,942 m³ = 942 L : 9 sacs pleins, et il reste 42 L.

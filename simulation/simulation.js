@@ -4,7 +4,7 @@
 'use strict';
 var M=document.getElementById('sim'),V=M.dataset.v,CLE='abs-simulation',cat=[],cours={},minuteur,examen='Bac';
 var NE=20,DUREE=30*60;
-var CLASSES=[['CM2',[]],['Troisième',[],'BFEM'],['Seconde',['S','L']],['Première',['S1','S2','L1','L2']],['Terminale',['S1','S2','S2A','S4','S5','L1','L2']]];
+var CLASSES=[['CM2',[]],['Sixième',[]],['Cinquième',[]],['Quatrième',[]],['Troisième',[],'BFEM'],['Seconde',['S','L']],['Première',['S1','S2','L1','L2']],['Terminale',['S1','S2','S2A','S4','S5','L1','L2']]];
 var E=lire();
 function lire(){var x;try{x=JSON.parse(localStorage.getItem(CLE))}catch(e){}return x&&x.v===1?x:{v:1,choix:{},p:{},quiz:null,h:[]}}
 function garder(){try{localStorage.setItem(CLE,JSON.stringify(E))}catch(e){}}
