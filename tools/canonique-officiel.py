@@ -54,7 +54,9 @@ def adapter(html, chemin):
     html = JSONLD.sub(lambda m: URL_ANCIENNE.sub(lambda u: remplacer(u.group(0)), m.group(0)), html)
     if not canonique and not re.search(r'<meta[^>]+noindex', html, re.I):
         lien = f'<link rel="canonical" href="{adresse(quote(chemin))}">\n'
-        html = re.sub(r'</head>', lambda m: lien + m.group(0), html, count=1, flags=re.I)
+        html, n = re.subn(r'</head>', lambda m: lien + m.group(0), html, count=1, flags=re.I)
+        if not n:  # catalogues générés sans balise </head> (années, séries) : juste après le titre
+            html = re.sub(r'</title>', lambda m: m.group(0) + lien.strip(), html, count=1, flags=re.I)
     return html
 
 
