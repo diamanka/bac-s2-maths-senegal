@@ -3856,3 +3856,9 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2026-12-30 09:39 (Paris) — Grok — Fil d’actualités : résultats définitifs du CREM 2026
 - Périmètre : fil d’actualités uniquement. À la demande d’Ousmane, ajout de l’annonce `crem-resultats-definitifs-2026` à `tools/accueil-fil-manuel.json` : 4 457 admis au CREM 2026 (3 742 en français, 500 en arabe, 150 en anglais et 65 en daara), par décisions du 28 décembre 2026. Source : ministère de l’Éducation nationale, via NetcomSN, https://netcomsn.com/education/concours/resultats-definitifs-crem-2026-liste-des-admis/ (listes des quatre options). Les annonces existantes sont conservées.
 - Simulation (Claude, 30/12) : `bfem-espagnol`, `bfem-arabe`, `premiere-l1-latin`, `premiere-l1-grec`, `quatrieme-maths`. Classes Sixième, Cinquième, Quatrième ajoutées à la liste de `simulation/simulation.js` (grisées tant qu'aucun quiz n'existe). Suite : physique-chimie et SVT de 4e, puis le reste du collège.
+
+
+### 2026-12-30 10:19 (Paris) — Grok — Métadonnées Google : description du français LA
+- Périmètre : branche `grok/meta-recherche-la`, en attente de validation, sans fusion. Description spécifique de `la/francais/index.html` ajoutée dans `tools/synchroniser-annales.py`, utilisée à la publication sur Cloudflare et GitHub Pages.
+- La page `recherche/index.html` porte déjà « Recherche globale · Annales du Sénégal » depuis le 28/12 ; Google affiche probablement encore l’ancien titre. Aucune modification de cette page.
+- Vérification locale du bloc de génération : nouvelle description limitée à la page LA, pas de doublon si la description existe déjà. Aucun changement des PDF, sujets, corrigés, catalogues, compteurs, URL ou empreintes. `sw.js` inchangé : navigation servie d’abord par le réseau.
