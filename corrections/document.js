@@ -245,7 +245,7 @@ if(new URLSearchParams(location.search).get('lecture')==='document'||document.qu
         var logo=ajoute(src,'img','doc-logo-annales');
         logo.src=new URL('../logo.png',document.currentScript.src).href;
         logo.width=52;logo.height=52;logo.alt='';
-        ajoute(src,'strong',null,'Annales du Bac Sénégal');
+        ajoute(src,'strong',null,'Annales du Sénégal');
         ajoute(src,'div','doc-bac-label','Corrigé pédagogique');
       }else{
         ajoute(src,'div','doc-bac-label','Sujet de référence');

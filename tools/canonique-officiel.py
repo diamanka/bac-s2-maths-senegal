@@ -58,6 +58,23 @@ def adapter(html, chemin):
     return html
 
 
+# Ancien nom du site (« Annales Bac Sénégal ») : corrigé partout dans la copie publiée, sans réécrire
+# les milliers de pages du dépôt (demande d'Ousmane : un seul nom, « Annales du Sénégal »).
+NOM_ANCIEN = r'Annales (?:du )?Bac Sénégal(?!ais)'
+NOMS = (
+    (re.compile(r'(?:\s*[—–|·-]\s*' + NOM_ANCIEN + r')?\. Annales du bac sénégalais : sujets et corrigés en ligne(?:, '
+                + NOM_ANCIEN + r')?'),
+     '. Sujets, corrigés et fiches gratuits sur Annales du Sénégal'),
+    (re.compile(NOM_ANCIEN), 'Annales du Sénégal'),
+)
+
+
+def nommer(html):
+    for motif, nom in NOMS:
+        html = motif.sub(nom, html)
+    return html
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--root', required=True)
@@ -69,15 +86,20 @@ def main():
     if args.sitemap_only:
         selection = {unquote(loc.text) for loc in ElementTree.parse(racine / 'sitemap.xml').iter()
                      if loc.tag.rsplit('}', 1)[-1] == 'loc' and loc.text}
-    modifiees = 0
+    modifiees = renommees = 0
     for page in racine.rglob('*.html'):
         chemin = page.relative_to(racine).as_posix()
-        if chemin == '404.html' or (selection is not None and adresse(chemin) not in selection):
-            continue
         try:
-            avant = page.read_text(encoding='utf-8')
+            brut = page.read_text(encoding='utf-8')
         except UnicodeDecodeError:
             continue
+        nomme = nommer(brut)
+        if nomme != brut:
+            page.write_text(nomme, encoding='utf-8')
+            renommees += 1
+        if chemin == '404.html' or (selection is not None and adresse(chemin) not in selection):
+            continue
+        avant = nomme
         # Un sitemap obsolète ne doit jamais rendre canonique une redirection.
         if args.sitemap_only and re.search(r'<meta\b[^>]*\bhttp-equiv\s*=\s*["\']refresh["\']', avant, re.I):
             continue
@@ -85,7 +107,7 @@ def main():
         if apres != avant:
             page.write_text(apres, encoding='utf-8')
             modifiees += 1
-    print(f'Adresse officielle déclarée : {modifiees} pages')
+    print(f'Adresse officielle déclarée : {modifiees} pages ; nom du site corrigé : {renommees} pages')
 
 
 if __name__ == '__main__':

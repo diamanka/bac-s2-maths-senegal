@@ -28,7 +28,7 @@
   logo.width = 52;
   logo.height = 52;
   logo.alt = '';
-  make(left, 'strong', '', 'Annales du Bac Sénégal');
+  make(left, 'strong', '', 'Annales du Sénégal');
   make(left, 'div', 'doc-bac-label', 'Transcription pédagogique');
   const right = make(row, 'div', 'doc-bac-meta');
   const printed = document.querySelector('meta[name="annales-series-sujet-transcrit"]')?.content;

@@ -316,6 +316,7 @@ def graphe(rel: str, html: str, racine: Path, site: str, sociaux: list[str]) -> 
         "@type": "WebSite",
         "@id": BASE + "#website",
         "name": site,
+        "alternateName": ["Annales Sénégal", "annalesdusenegal.com"],
         "url": BASE,
         "inLanguage": "fr",
         "publisher": {"@id": BASE + "#organization"},
