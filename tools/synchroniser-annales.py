@@ -191,6 +191,22 @@ SERIES_RECTIFIEES = {
 GRANDES_MATIERES = ('maths','physique','svt','francais','philosophie','anglais','histoire-geographie','economie')
 NOM_COURANT = {'maths':'Maths','physique':'Physique-chimie'}
 
+MATIERES_BFEM = (('mathematiques','Mathématiques'),('physique-chimie','Physique-Chimie'),('svt','SVT'),('francais','Français'),
+                 ('anglais','Anglais'),('histoire-geographie','Histoire-Géographie'),('education-civique','Éducation civique'),
+                 ('arabe','Arabe'),('espagnol','Espagnol'),('allemand','Allemand'),('italien','Italien'),('portugais','Portugais'),
+                 ('russe','Russe'),('latin','Latin'),('grec','Grec'),('technologie','Technologie'),('facultatives','Épreuves facultatives'))
+
+def cartes_details(h):
+    """Blocs <details class="ann-card">…</details> complets, malgré les <details> imbriqués."""
+    out=[]
+    for m in re.finditer(r'<details class="ann-card',h):
+        n=0
+        for b in re.finditer(r'<details\b|</details>',h[m.start():]):
+            n+=1 if b[0]!='</details>' else -1
+            if n==0:
+                out.append(h[m.start():m.start()+b.end()]); break
+    return out
+
 def read(p): return Path(p).read_text(encoding='utf-8')
 def write(p, s):
     p = Path(p)
@@ -2241,11 +2257,41 @@ def main():
         suite=''.join(f'<a href="../../{a}/{m}/">{escape(nom)} {a}</a>' for a,q in voisins if q)
         nav=f'<nav class="ygrid2" aria-label="Autres années">{suite}</nav>' if suite else ''
         write(p,page(p,f'Bac {nom.lower() if nom!="SVT" else nom} {y} Sénégal : sujets et corrigés',f'Séries {series}. Baccalauréat du Sénégal, session {y}.',f'<p><a class="back" href="../">← Bac {y}, toutes les matières</a> · <a class="back" href="../../">Index par année</a></p>'+cards(p,b,True)+nav))
-    # Ces pages naissent à la publication : elles entrent dans le plan du site publié.
+    # BFEM : une page par année, toutes matières, reprise telle quelle des catalogues de matière
+    # (même profondeur de dossier : les liens relatifs des cartes restent valables).
+    pages_bfem={}; cartes_bfem=defaultdict(dict)
+    for m,nom in MATIERES_BFEM:
+        source=Path(f'college/bfem/{m}/index.html')
+        if not source.is_file(): continue
+        for carte in cartes_details(read(source)):
+            an=re.search(r'<summary>\s*<b>((?:19|20)\d\d)\b',carte)
+            if an: cartes_bfem[int(an[1])].setdefault(nom,[]).append(carte)
+    for y in sorted(cartes_bfem):
+        pages_bfem[y]=f'college/bfem/{y}/index.html'
+    for y,p in pages_bfem.items():
+        cartes=[c for l in cartes_bfem[y].values() for c in l]
+        presents={g for c in cartes for g in re.findall(r'^<details class="ann-card[^"]*" data-g="([^"]*)"',c)}
+        onglets=''.join(f'<button type="button" data-g="{g}" aria-pressed="{str(g=="all").lower()}">{n}</button>' for g,n in [('all','Tous les groupes')]+FILTERS if g=='all' or g in presents)
+        corps='<div class="ann-ui ann-catalogue"><div class="ann-tabs" role="group" aria-label="Filtrer par groupe">'+onglets+'</div><p class="ann-hint">Choisissez une épreuve.</p>'+''.join(f'<section class="ch ann-section"><h2>{escape(nom)}</h2><div class="ann-grid">{"".join(l)}</div></section>' for nom,l in cartes_bfem[y].items())+'</div>'
+        voisins=''.join(f'<a href="../{a}/">BFEM {a}</a>' for a in (y-1,y+1) if a in pages_bfem)
+        n=len(cartes)
+        write(p,page(p,f'BFEM {y} Sénégal : sujets et corrigés',f'{n} épreuve{"s" if n>1 else ""}, classée{"s" if n>1 else ""} par matière. Brevet de fin d’études moyennes, session {y}.','<p><a class="back" href="../">← Matières du BFEM</a></p>'+corps+(f'<nav class="ygrid2" aria-label="Autres années">{voisins}</nav>' if voisins else '')))
+    hub=Path('college/bfem/index.html')
+    if pages_bfem and hub.is_file():
+        debut='<!-- Début BFEM par année -->';fin='<!-- Fin BFEM par année -->'
+        style='<style>.bfem-ans{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}.bfem-ans a{min-width:72px;padding:11px 14px;border:1px solid var(--line,#dbe1ee);border-radius:10px;background:#fff;color:#16213a;text-align:center;font-weight:600;text-decoration:none}:root[data-theme="dark"] .bfem-ans a{background:#18223a;color:#e8edf8;border-color:#33426a}</style>'
+        bloc=debut+style+'<h2>Le BFEM par année</h2><nav class="bfem-ans" aria-label="BFEM par année">'+''.join(f'<a href="{y}/">{y}</a>' for y in sorted(pages_bfem,reverse=True))+'</nav>'+fin
+        h=re.sub(re.escape(debut)+r'.*?'+re.escape(fin),'',read(hub),flags=re.S)
+        k=h.rfind('</main>'); assert k>0, 'college/bfem/index.html sans </main>'
+        write(hub,h[:k]+bloc+h[k:])
+    # Ces pages naissent à la publication : elles entrent dans le plan du site publié,
+    # comme celles du CFEE ; l'ancienne adresse concours/cfee/ n'est qu'une redirection.
     if Path('sitemap.xml').is_file():
         plan=read('sitemap.xml'); racine='https://diamanka.github.io/bac-s2-maths-senegal/'
-        neuves=[f'  <url><loc>{racine}{p[:-10]}</loc></url>' for p in sorted(pages_annee_matiere.values()) if f'{racine}{p[:-10]}<' not in plan]
-        if neuves: write('sitemap.xml',plan.replace('</urlset>','\n'.join(neuves)+'\n</urlset>'))
+        plan=plan.replace(f'  <url><loc>{racine}concours/cfee/</loc></url>\n','')
+        cfee=[q.as_posix() for q in Path('college/cfee').rglob('index.html') if 'http-equiv="refresh"' not in read(q)]
+        neuves=[f'  <url><loc>{racine}{p[:-10]}</loc></url>' for p in sorted([*pages_annee_matiere.values(),*pages_bfem.values(),*cfee]) if f'{racine}{p[:-10]}<' not in plan]
+        write('sitemap.xml',plan.replace('</urlset>',''.join(x+'\n' for x in neuves)+'</urlset>'))
     for s,buckets in panel.items():
         p=f'annales-par-serie/{s}/index.html'; back=f'../../{s}/'
         if not Path(f'{s}/index.html').exists(): back='../../techniques/'

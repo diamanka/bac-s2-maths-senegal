@@ -3908,3 +3908,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Simulation (demande d'Ousmane, « une sorte de jeu ») : suite de jours, badge quand 80 % d'un chapitre est réussi, badge de matière complète, bloc « Vos progrès » à l'accueil. Tout reste sur l'appareil, sans compte (`E.j`, `E.b` dans `abs-simulation`) ; aucune question modifiée.
 - Moteurs de recherche : les pages d'année s'intitulent « Bac 2017 Sénégal : sujets et corrigés, toutes les matières ». `tools/synchroniser-annales.py` crée à la publication `annees/<année>/<matière>/` (« Bac maths 2017 Sénégal : sujets et corrigés ») pour les huit grandes matières, avec les mêmes entrées que la page de l'année, et les ajoute au sitemap publié. Ces pages ne sont pas dans le dépôt : ne pas les y ajouter ni les lister à la main dans `sitemap.xml`.
 - Search Console : propriété HTTPS déjà validée (note du 28/12), rien à refaire.
+
+### 2026-12-30 22:30 (Paris) — Claude — BFEM par année et titres pour les moteurs de recherche
+- `tools/synchroniser-annales.py` crée à la publication `college/bfem/<année>/` (toutes les matières, cartes reprises telles quelles des catalogues) et le bloc « Le BFEM par année » de `college/bfem/`. Rien à ajouter dans le dépôt.
+- Sitemap publié : pages BFEM par année et pages CFEE ajoutées ; l'ancienne adresse `concours/cfee/` (redirection) retirée.
+- `tools/canonique-officiel.py` (`titrer`) : titre, description et og:title précis pour BFEM, CFEE, concours, matières du collège et du lycée ; la série est ajoutée au titre des fiches de Première, qui étaient en double. Texte visible inchangé. Nouveau concours : ajouter son nom dans `CONCOURS`.

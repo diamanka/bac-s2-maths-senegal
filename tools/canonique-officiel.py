@@ -5,6 +5,7 @@ Les fichiers du dépôt ne changent pas (build-cloudflare.sh attend l'ancienne a
 dans les sources). Usage : python3 tools/canonique-officiel.py --root _site
 """
 import argparse, re
+from html import escape, unescape
 from pathlib import Path
 from urllib.parse import quote, unquote
 from xml.etree import ElementTree
@@ -77,6 +78,74 @@ def nommer(html):
     return html
 
 
+# Titres montrés par les moteurs de recherche (balise <title>, description et og:title seulement : le texte
+# visible des pages ne change pas). On dit l'examen ou la classe, la matière, « Sénégal » et le contenu.
+CONCOURS = {
+    'armee': 'Concours sous-officiers de l’armée (ENSOA)', 'cnft': 'Concours eaux et forêts et agriculture (CNFT)',
+    'concours-general': 'Concours général sénégalais', 'crem': 'Concours CREM (élèves-maîtres)',
+    'douanes': 'Concours des douanes', 'ecoles-militaires': 'Concours des écoles militaires (Prytanée)',
+    'ena': 'Concours ENA', 'ensa': 'Concours ENSA Thiès', 'ept': 'Concours EPT Thiès (Polytechnique)',
+    'esea': 'Concours ESEA (ex-ENEA)', 'esmt': 'Concours ESMT Dakar', 'esp': 'Concours ESP Dakar',
+    'fastef': 'Concours FASTEF', 'gendarmerie': 'Concours de la gendarmerie',
+    'greffe': 'Concours greffe et magistrature (CFJ)', 'ipsl': 'Concours IPSL Saint-Louis',
+    'lsed': 'Concours du lycée d’excellence de Diourbel', 'police': 'Concours de la police',
+    'sante': 'Concours infirmier et sage-femme (santé)',
+}
+TITRE = re.compile(r'<title>(.*?)</title>', re.I | re.S)
+SITE = re.compile(r'\s*[—–-]\s*Annales du Sénégal\s*$')
+
+
+def titre_recherche(titre, chemin, html):
+    """Nouveau titre et sa description, ou None si la page garde les siens."""
+    if m := re.fullmatch(r'fiches/premiere-(l1|l2|s1|s2)-[^/]+/[^/]+\.html', chemin):
+        serie = 'L’1' if m[1] == 'l1' else m[1].upper()
+        n = re.sub(r'(Fiche leçon Première)(?: L)?(?=\s*(?:[—–-]|$))', lambda x: f'{x[1]} {serie}', titre, count=1)
+        return (n, None) if n != titre else None
+    base = SITE.sub('', titre)
+    corriges = ' et corrigés' if re.search(r'Voir le corrigé|>\s*Corrigé', html) else ''
+    if chemin == 'college/bfem/index.html':
+        n = 'BFEM Sénégal : sujets et corrigés, toutes les matières'
+        return n, n + '. Annales du BFEM, fiches de révision, exercices et quiz gratuits pour la Troisième.'
+    if re.fullmatch(r'college/bfem/(?!liens-externes)[^/]+/index\.html', chemin) and ' · ' in base:
+        n = f'BFEM {base.split(" · ", 1)[1]} Sénégal : sujets{corriges}'
+        return n, n + '. Annales du BFEM classées par année et par groupe, fiches de révision et exercices.'
+    if chemin == 'college/cfee/index.html':
+        n = 'CFEE Sénégal et entrée en 6e : CM2'
+        return n, n + '. Sujets, fiches de révision, exercices et quiz gratuits pour préparer le CFEE.'
+    if chemin == 'college/cfee/annales/index.html':
+        return f'CFEE Sénégal : anciens sujets{corriges}, entrée en 6e', None
+    if re.fullmatch(r'college/cfee/(?!liens-externes)[^/]+/index\.html', chemin):
+        if ' · ' in base:
+            sujets = (f'sujets{corriges}, ' if corriges else 'sujets, ') if 'class="ann-card' in html else ''
+            return f'CFEE {base.split(" · ", 1)[1]} CM2 Sénégal : {sujets}fiches et exercices', None
+    if m := re.fullmatch(r'concours/([^/]+)/index\.html', chemin):
+        if m[1] in CONCOURS:
+            n = f'{CONCOURS[m[1]]} Sénégal : anciens sujets{corriges}'.replace('sénégalais Sénégal', 'sénégalais')
+            return n, n + '. Épreuves classées par année, à consulter gratuitement.'
+    m = (re.fullmatch(r'college/(?:sixieme|cinquieme|quatrieme)/[^/]+/index\.html', chemin)
+         or re.fullmatch(r'lycee/(?:premiere|seconde)/[^/]+/[^/]+/index\.html', chemin))
+    if m and ' — ' in base:
+        matiere, classe = base.split(' — ')[:2]
+        return f'{matiere} {classe.replace("L1", "L’1")} Sénégal : fiches et exercices corrigés', None
+    return None
+
+
+def titrer(html, chemin):
+    m = TITRE.search(html)
+    neuf = m and titre_recherche(unescape(m[1]).strip(), chemin, html)
+    if not neuf:
+        return html
+    titre, desc = neuf
+    if not SITE.search(titre):
+        titre += ' — Annales du Sénégal'
+    html = html[:m.start(1)] + escape(titre, quote=False) + html[m.end(1):]
+    html = re.sub(r'(<meta\s+property="og:title"\s+content=")[^"]*', lambda x: x[1] + escape(titre), html, count=1)
+    if desc:
+        html = re.sub(r'(<meta\s+(?:name="description"|property="og:description")\s+content=")[^"]*',
+                      lambda x: x[1] + escape(desc), html)
+    return html
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--root', required=True)
@@ -95,7 +164,7 @@ def main():
             brut = page.read_text(encoding='utf-8')
         except UnicodeDecodeError:
             continue
-        nomme = nommer(brut)
+        nomme = titrer(nommer(brut), chemin)
         if nomme != brut:
             page.write_text(nomme, encoding='utf-8')
             renommees += 1
