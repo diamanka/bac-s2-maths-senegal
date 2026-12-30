@@ -1,0 +1,282 @@
+# Quiz de la page simulation/ – CM2, arabe (option). Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cm2-arabe
+@classe CM2
+@examen CFEE
+@matiere Arabe
+
+@chapitre lire | Lire et connaître des mots | fiches/cfee-arabe/lecture-grammaire.html | fiches/cfee-arabe/lecture-grammaire.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion texte | Le petit texte | 1. Petit texte
+@notion voc | Le vocabulaire | 2. Vocabulaire
+
+? 1 retenir | Dans quel sens lit-on l’arabe ?
++ de droite à gauche
+- de gauche à droite | C’est le sens du français.
+- de haut en bas | On lit ligne par ligne, de droite à gauche.
+- de bas en haut | On commence en haut de la page.
+= On commence à droite de la ligne.
+
+? 1 voc | Que veut dire مَاءٌ ?
++ eau
+- pain | On dit خُبْزٌ.
+- maison | On dit بَيْتٌ.
+- arbre | On dit شَجَرَةٌ.
+= شَرِبَ الْمَاءَ : il a bu l’eau.
+
+? 1 voc | Comment dit-on « maison » ?
++ بَيْتٌ
+- سُوقٌ | C’est « marché ».
+- طَبِيبٌ | C’est « médecin ».
+- كِتَابٌ | C’est « livre ».
+= فِي الْبَيْتِ : dans la maison.
+
+? 1 texte | Que veut dire تِلْمِيذٌ ?
++ élève
+- maître | On dit مُعَلِّمٌ.
+- leçon | On dit دَرْسٌ.
+- ami | On dit صَدِيقٌ.
+= Un garçon : تِلْمِيذٌ. Une fille : تِلْمِيذَةٌ.
+
+? 2 voc | Où achète-t-on des légumes ?
++ فِي السُّوقِ
+- فِي الْكِتَابِ | Cela veut dire « dans le livre ».
+- عِنْدَ الطَّبِيبِ | Cela veut dire « chez le médecin ».
+- فِي الْمَاءِ | Cela veut dire « dans l’eau ».
+= سُوقٌ : marché.
+
+? 2 voc | Que veut dire النَّظَافَةُ مُهِمَّةٌ ?
++ La propreté est importante
+- La santé est importante | « Santé » se dit صِحَّةٌ.
+- La propreté est difficile | « Difficile » se dit صَعْبَةٌ.
+- Le pain est important | « Pain » se dit خُبْزٌ.
+= نَظَافَةٌ : propreté.
+
+? 2 texte | أَحْمَدُ يَذْهَبُ إِلَى الْمَدْرَسَةِ. Où va Ahmad ?
++ à l’école
+- au marché | « Marché » se dit سُوقٌ.
+- à la maison | « Maison » se dit بَيْتٌ.
+- chez le médecin | « Médecin » se dit طَبِيبٌ.
+= مَدْرَسَةٌ : école.
+
+? 2 texte | أَحْمَدُ يَقْرَأُ الْكِتَابَ. Que fait Ahmad ?
++ Il lit le livre
+- Il écrit la leçon | « Il écrit » se dit يَكْتُبُ.
+- Il mange le pain | « Il mange » se dit يَأْكُلُ.
+- Il lave le livre | « Il lave » se dit يَغْسِلُ.
+= يَقْرَأُ : il lit.
+
+? 2 texte | Quand Ahmad va-t-il à l’école, si l’on dit صَبَاحًا ?
++ le matin
+- le soir | On dit مَسَاءً.
+- la nuit | On dit لَيْلًا.
+- demain | On dit غَدًا.
+= صَبَاحُ الْخَيْرِ : bonjour.
+
+? 2 retenir | Que montre le signe ّ (chadda) sur une lettre ?
++ que la lettre est doublée
+- que la lettre ne se lit pas | Au contraire, on la fait entendre deux fois.
+- que la lettre est la dernière | Il peut être au milieu du mot.
+- que le mot est au pluriel | Il ne marque pas le nombre.
+= مُعَلِّمٌ : on entend deux « l ».
+
+? 3 voc | Quel mot ne va pas avec les autres ?
++ طَبِيبٌ
+- مَاءٌ | L’eau se boit.
+- خُبْزٌ | Le pain se mange.
+- تَمْرٌ | Les dattes se mangent.
+= Le médecin est une personne ; les autres se mangent ou se boivent.
+
+? 3 texte | Complétez : أَحْمَدُ يَكْتُبُ ___
++ الدَّرْسَ
+- الْمَاءَ | On n’écrit pas l’eau.
+- الْخُبْزَ | On n’écrit pas le pain.
+- الشَّجَرَةَ | On n’écrit pas l’arbre.
+= Ahmad écrit la leçon.
+
+@chapitre phrase | La phrase et les petits mots | fiches/cfee-arabe/lecture-grammaire.html | fiches/cfee-arabe/lecture-grammaire.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion prep | Dans, sur, vers, de | 3. Prépositions
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 prep | Que veut dire فِي ?
++ dans
+- sur | On dit عَلَى.
+- vers | On dit إِلَى.
+- de | On dit مِنْ.
+= فِي الْبَيْتِ : dans la maison.
+
+? 1 retenir | Par quoi commence une phrase verbale ?
++ par un verbe
+- par un nom | C’est la phrase nominale.
+- par une préposition | Ce n’est pas la règle de la phrase verbale.
+- par un point | Le point est à la fin.
+= كَتَبَ التِّلْمِيذُ الدَّرْسَ.
+
+? 1 retenir | Quel mot veut dire « le garçon » ?
++ الْوَلَدُ
+- وَلَدٌ | C’est « un garçon ».
+- بِنْتٌ | C’est « une fille ».
+- الْبِنْتُ | C’est « la fille ».
+= Le, la, les : ال au début du mot.
+
+? 1 prep | Comment dit-on « sur » ?
++ عَلَى
+- فِي | C’est « dans ».
+- مِنْ | C’est « de ».
+- إِلَى | C’est « vers ».
+= الْكِتَابُ عَلَى الطَّاوِلَةِ : le livre est sur la table.
+
+? 2 retenir | Quelle phrase est nominale ?
++ الْبَيْتُ كَبِيرٌ
+- ذَهَبَ الْوَلَدُ | Elle commence par un verbe : « est allé ».
+- كَتَبَ التِّلْمِيذُ | Elle commence par un verbe : « a écrit ».
+- شَرِبَ الْوَلَدُ الْمَاءَ | Elle commence par un verbe : « a bu ».
+= Elle commence par un nom : la maison est grande.
+
+? 2 prep | Complétez : فِي ___ (la maison)
++ الْبَيْتِ
+- الْبَيْتُ | Après فِي, le nom finit par « i ».
+- الْبَيْتَ | Après فِي, le nom finit par « i ».
+- بَيْتٌ | Il manque « la », et le nom finit par « i ».
+= Après une préposition : « i ».
+
+? 2 pieges | Mettez au féminin : تِلْمِيذٌ مُجْتَهِدٌ
++ تِلْمِيذَةٌ مُجْتَهِدَةٌ
+- تِلْمِيذَةٌ مُجْتَهِدٌ | Le deuxième mot change aussi.
+- تِلْمِيذٌ مُجْتَهِدَةٌ | Le premier mot change aussi.
+- التِّلْمِيذُ الْمُجْتَهِدُ | On a ajouté « le », mais c’est toujours un garçon.
+= On ajoute ة aux deux mots.
+
+? 2 pieges | Quel mot est mal écrit ?
++ الْكِتَابٌ
+- الْكِتَابُ | C’est correct : « le livre ».
+- كِتَابٌ | C’est correct : « un livre ».
+- الْوَلَدُ | C’est correct : « le garçon ».
+= On ne met jamais ال et le son « oun » dans le même mot.
+
+? 2 retenir | Dans كَتَبَ التِّلْمِيذُ الدَّرْسَ, qui écrit ?
++ l’élève
+- la leçon | C’est ce que l’on écrit : le mot finit par « a ».
+- le maître | Il n’est pas dans la phrase.
+- le livre | Il n’est pas dans la phrase.
+= Le sujet finit par « ou » : التِّلْمِيذُ.
+
+? 2 prep | Que veut dire مِنَ الْبَيْتِ إِلَى الْمَدْرَسَةِ ?
++ de la maison à l’école
+- de l’école à la maison | L’ordre est inversé.
+- dans la maison et l’école | « Dans » se dit فِي.
+- sur la maison et l’école | « Sur » se dit عَلَى.
+= مِنْ : de. إِلَى : vers.
+
+? 3 retenir | Complétez : شَرِبَ الْوَلَدُ ___
++ الْمَاءَ
+- الْمَاءُ | Ce que l’on boit finit par « a ».
+- الْمَاءِ | « i » vient après une préposition.
+- الْمَاءٌ | On ne met pas ال avec le son « oun ».
+= Le complément d’objet finit par « a ».
+
+? 3 prep | Quelle phrase est correcte ?
++ ذَهَبَ الْوَلَدُ إِلَى السُّوقِ
+- ذَهَبَ الْوَلَدُ إِلَى السُّوقَ | Après إِلَى, le nom finit par « i ».
+- ذَهَبَ الْوَلَدَ إِلَى السُّوقِ | Le garçon est le sujet : « ou ».
+- ذَهَبَ الْوَلَدُ إِلَى السُّوقٌ | On ne met pas ال avec le son « oun ».
+= Le garçon est allé au marché.
+
+@chapitre conjuguer | Conjuguer et écrire | fiches/cfee-arabe/conjugaison-expression.html | fiches/cfee-arabe/conjugaison-expression.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion conj | Conjuguer | 1. Conjuguer كَتَبَ
+@notion verbes | Des verbes utiles | 2. Verbes utiles
+@notion texte | Écrire un petit texte | 3. Écrire un court texte
+
+? 1 verbes | Que veut dire لَعِبَ ?
++ jouer
+- manger | On dit أَكَلَ.
+- laver | On dit غَسَلَ.
+- lire | On dit قَرَأَ.
+= لَعِبَ الْوَلَدُ : le garçon a joué.
+
+? 1 conj | Quel mot veut dire « je » ?
++ أَنَا
+- أَنْتَ | C’est « tu », pour un garçon.
+- هُوَ | C’est « il ».
+- نَحْنُ | C’est « nous ».
+= أَنَا تِلْمِيذٌ : je suis un élève.
+
+? 1 verbes | Comment dit-on « manger » ?
++ أَكَلَ
+- شَرِبَ | C’est « boire ».
+- ذَهَبَ | C’est « aller ».
+- كَتَبَ | C’est « écrire ».
+= أَكَلَ الْخُبْزَ : il a mangé le pain.
+
+? 1 texte | Que veut dire أُحِبُّ مَدْرَسَتِي ?
++ J’aime mon école
+- J’aime ma maison | « Ma maison » se dit بَيْتِي.
+- Mon école est grande | On dirait مَدْرَسَتِي كَبِيرَةٌ.
+- Je vais à l’école | On dirait أَذْهَبُ إِلَى الْمَدْرَسَةِ.
+= أُحِبُّ : j’aime.
+
+? 2 conj | Comment dit-on « elle a écrit » ?
++ كَتَبَتْ
+- كَتَبْتُ | C’est « j’ai écrit ».
+- كَتَبَ | C’est « il a écrit ».
+- تَكْتُبُ | C’est « elle écrit », au présent.
+= Elle, au passé : ـَتْ à la fin.
+
+? 2 conj | Complétez : نَحْنُ ___ (écrire, au présent)
++ نَكْتُبُ
+- أَكْتُبُ | C’est « j’écris ».
+- يَكْتُبُ | C’est « il écrit ».
+- كَتَبْنَا | C’est le passé : « nous avons écrit ».
+= Nous, au présent : نَـ au début.
+
+? 2 retenir | Mettez au futur : أَلْعَبُ
++ سَأَلْعَبُ
+- لَعِبْتُ | C’est le passé.
+- لَا أَلْعَبُ | C’est « je ne joue pas ».
+- اِلْعَبْ | C’est l’ordre : « joue ! ».
+= On ajoute سَـ devant le présent.
+
+? 2 retenir | Que veut dire لَا أَكْتُبُ ?
++ je n’écris pas
+- j’écris | لَا veut dire « ne… pas ».
+- j’écrirai | On dit سَأَكْتُبُ.
+- écris ! | On dit اُكْتُبْ.
+= لَا + présent : la négation.
+
+? 2 verbes | Mettez au présent : شَرِبَ الْوَلَدُ الْمَاءَ
++ يَشْرَبُ الْوَلَدُ الْمَاءَ
+- شَرِبَتِ الْبِنْتُ الْمَاءَ | C’est toujours le passé, et c’est une fille.
+- أَشْرَبُ الْمَاءَ | C’est « je bois ».
+- سَيَشْرَبُ الْوَلَدُ الْمَاءَ | C’est le futur.
+= Il, au présent : يَـ au début.
+
+? 2 conj | Comment dit-on « j’ai lu le livre » ?
++ قَرَأْتُ الْكِتَابَ
+- أَقْرَأُ الْكِتَابَ | C’est « je lis le livre ».
+- قَرَأَتِ الْكِتَابَ | C’est « elle a lu le livre ».
+- قَرَأَ الْكِتَابَ | C’est « il a lu le livre ».
+= Je, au passé : ـْتُ à la fin.
+
+? 3 conj | Complétez : هُمْ ___ (écrire, au présent)
++ يَكْتُبُونَ
+- يَكْتُبُ | C’est « il écrit ».
+- كَتَبُوا | C’est le passé : « ils ont écrit ».
+- نَكْتُبُ | C’est « nous écrivons ».
+= Ils, au présent : يَـ… ـُونَ.
+
+? 3 texte | Pour parler de votre famille, par quelle phrase commencez-vous ?
++ أُسْرَتِي كَبِيرَةٌ
+- مَدْرَسَتِي جَمِيلَةٌ | Elle parle de l’école.
+- شَرِبْتُ الْمَاءَ | Elle ne parle pas de la famille.
+- الْكِتَابُ عَلَى الطَّاوِلَةِ | Elle parle d’un livre.
+= أُسْرَتِي : ma famille.
