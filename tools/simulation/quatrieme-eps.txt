@@ -1,0 +1,694 @@
+# Quiz de la page simulation/ – Quatrième, EPS. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-eps
+@classe Quatrième
+@matiere EPS
+
+@chapitre echauffement | Échauffement et santé | fiches/quatrieme-eps/echauffement-sante.html | fiches/quatrieme-eps/echauffement-sante.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion pouls | Mesurer son pouls | 2. Mesurer son pouls
+@notion qualites | Les qualités physiques | 3. Les qualités physiques
+@notion reagir | Prévenir et réagir | 4. Prévenir et réagir
+@notion hygiene | L’hygiène | 5. Hygiène
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Pourquoi s’échauffe-t-on ?
++ pour préparer les muscles et éviter les blessures
+- pour se fatiguer | On commence doucement.
+- pour gagner du temps | Le but est de se protéger.
+- pour transpirer seulement | Le but est de se protéger.
+= Pendant 10 à 15 minutes.
+
+? 1 retenir | Quel est l’ordre d’une séance ?
++ échauffement, activité, retour au calme
+- activité, échauffement, douche | On s’échauffe avant.
+- retour au calme, activité, échauffement | C’est à l’envers.
+- activité seulement | On risque de se blesser.
+= On finit toujours en douceur.
+
+? 1 retenir | Quand boit-on de l’eau ?
++ avant, pendant et après l’effort
+- jamais pendant | Le corps perd de l’eau.
+- seulement le soir | C’est trop tard.
+- seulement si l’on gagne | Tout le monde en a besoin.
+= Par petites gorgées.
+
+? 1 hygiene | Que retire-t-on avant le sport ?
++ les bijoux
+- les chaussures de sport | Elles protègent les pieds.
+- le maillot | Il fait partie de la tenue.
+- les lacets | Ils tiennent les chaussures.
+= Ils peuvent blesser.
+
+? 2 pouls | On compte 20 battements en 15 secondes. Quel est le pouls, par minute ?
+N 80
+= \(20 \times 4 = 80\).
+
+? 2 qualites | Quelle qualité faut-il pour courir longtemps ?
++ l’endurance
+- la souplesse | Elle sert à la gymnastique.
+- la vitesse | Elle sert au sprint.
+- la force | Elle sert au lancer.
+= On court lentement, en pouvant parler.
+
+? 2 qualites | Quelle qualité travaille-t-on avec des étirements ?
++ la souplesse
+- la vitesse | On la travaille avec des sprints.
+- l’endurance | On la travaille avec une course longue.
+- l’équilibre des comptes | Ce n’est pas une qualité physique.
+= Doucement, sans à-coups.
+
+? 2 reagir | Vous avez une crampe. Que faire ?
++ s’arrêter et étirer doucement le muscle
+- continuer à courir | La douleur augmente.
+- frapper le muscle | On peut le blesser.
+- sauter | La douleur augmente.
+= On boit aussi un peu d’eau.
+
+? 2 reagir | Un camarade a reçu un coup à la tête. Que faire ?
++ arrêter le jeu et prévenir le professeur
+- le faire rejouer tout de suite | C’est dangereux.
+- le laisser rentrer seul | Il faut le surveiller.
+- en rire | Cela peut être grave.
+= Il doit être surveillé et voir un soignant.
+
+? 2 hygiene | Que penser du dopage ?
++ il est interdit et dangereux
+- il est normal | C’est de la tricherie.
+- il est obligatoire | C’est interdit.
+- il est sans risque | Il abîme la santé.
+= Il fausse aussi la compétition.
+
+? 3 reagir | Un élève a la peau très chaude et tient des propos confus en plein soleil. Que faire ?
++ le mettre à l’ombre, le rafraîchir et appeler les secours
+- le faire courir | C’est très dangereux.
+- le couvrir d’une couverture | Il aurait encore plus chaud.
+- attendre la fin du match | C’est une urgence.
+= C’est un coup de chaleur ; SAMU : 1515.
+
+? 3 pieges | Un élève arrive en retard et fait tout de suite un sprint. Quel est le risque ?
++ se blesser un muscle encore froid
+- courir trop bien | Le risque est la blessure.
+- aucun | Le risque est la blessure.
+- boire trop | Il n’y a pas de rapport.
+= On s’échauffe toujours d’abord.
+
+@chapitre courses | Les courses | fiches/quatrieme-eps/courses.html | fiches/quatrieme-eps/courses.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion vitesse | La course de vitesse | 1. La course de vitesse
+@notion relais | Le relais | 2. Le relais
+@notion endurance | L’endurance | 3. L’endurance
+@notion reperes | Les champions | 4. Repères
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 relais | Comment s’appelle le bâton du relais ?
++ le témoin
+- la barre | Elle sert au saut en hauteur.
+- le poids | Il sert au lancer.
+- la haie | C’est un obstacle.
+= On se le passe de main en main.
+
+? 1 retenir | Quel est l’ordre du départ ?
++ « À vos marques », « Prêts », signal
+- signal, « Prêts », « À vos marques » | C’est à l’envers.
+- « Prêts », « À vos marques », signal | On se place d’abord.
+- signal seulement | Il y a deux ordres avant.
+= Partir avant le signal est un faux départ.
+
+? 1 endurance | Pour courir 15 minutes, comment part-on ?
++ lentement
+- le plus vite possible | On s’épuise vite.
+- à reculons | Ce n’est pas une course de fond.
+- en sautant | On se fatigue.
+= On garde la même allure.
+
+? 1 vitesse | Où s’arrête-t-on dans une course de vitesse ?
++ après la ligne d’arrivée
+- juste avant la ligne | On perd du temps.
+- sur la ligne | On ralentit trop tôt.
+- au milieu | La course n’est pas finie.
+= On court quelques mètres au-delà.
+
+? 2 relais | Où doit se faire le passage du témoin ?
++ dans la zone prévue
+- n’importe où | L’équipe est éliminée.
+- sur la ligne d’arrivée | C’est trop tard.
+- hors de la piste | Ce n’est pas permis.
+= Elle mesure 30 m.
+
+? 2 retenir | Une élève court 100 m en 20 s. Quelle est sa vitesse, en m/s ?
+N 5
+= \(100 \div 20 = 5\).
+
+? 2 retenir | 5 m/s font combien de km/h ?
+N 18
+= \(5 \times 3{,}6 = 18\).
+
+? 2 relais | Quand le receveur se met-il à courir ?
++ un peu avant l’arrivée de son camarade
+- après avoir reçu le témoin | On perd de la vitesse.
+- cinq minutes avant | Il partirait trop tôt.
+- il ne court pas | Il doit courir.
+= Il reçoit le témoin déjà lancé.
+
+? 2 reperes | Quelle Sénégalaise a été championne du monde du 400 m en 2001 ?
++ Amy Mbacké Thiam
+- Kène Ndoye | Elle était sauteuse.
+- Mariama Bâ | Elle était écrivaine.
+- Coumba Gawlo | Elle est chanteuse.
+= À Edmonton, au Canada.
+
+? 2 pieges | Pourquoi ne regarde-t-on pas ses adversaires en sprint ?
++ on perd de la vitesse
+- c’est impoli | La raison est l’efficacité.
+- c’est interdit | La raison est l’efficacité.
+- on risque de gagner | On risque de perdre.
+= Le regard reste devant.
+
+? 3 endurance | Comment savoir, sans montre, que l’on court à une bonne allure d’endurance ?
++ on peut encore parler en courant
+- on ne peut plus respirer | On va trop vite.
+- on a mal partout | On va trop vite.
+- on dépasse tout le monde | Ce n’est pas un repère.
+= Si l’on est trop essoufflé, on ralentit.
+
+? 3 relais | Le témoin tombe au passage. Quelle est la cause la plus fréquente ?
++ le donneur l’a lâché avant que l’autre le tienne
+- la piste est trop longue | Ce n’est pas la cause.
+- le témoin est rouge | La couleur ne compte pas.
+- le public crie | Ce n’est pas la cause.
+= On ne lâche que quand l’autre serre.
+
+@chapitre sauts | Sauts et lancers | fiches/quatrieme-eps/sauts-lancers.html | fiches/quatrieme-eps/sauts-lancers.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion conseils | Les conseils | 2. Conseils
+@notion regles | Règles et mesures | 3. Règles et mesures
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quel est l’ordre d’un saut en longueur ?
++ élan, impulsion, suspension, réception
+- réception, élan, impulsion | On finit par la réception.
+- impulsion, élan, réception | On court d’abord.
+- suspension, élan, réception | On court d’abord.
+= On court, on pousse, on vole, on tombe.
+
+? 1 retenir | Que vérifie-t-on avant de lancer un poids ?
++ qu’il n’y a personne devant
+- que tout le monde est devant | C’est très dangereux.
+- la couleur du poids | Elle ne compte pas.
+- le nom du voisin | Il ne compte pas.
+= On attend aussi le signal.
+
+? 1 mots | Qu’est-ce que le pied d’appel ?
++ le pied qui pousse au sol
+- le pied qui reste en l’air | C’est l’autre.
+- le pied le plus grand | La taille ne compte pas.
+- les deux pieds | Un seul pousse.
+= On saute sur un pied.
+
+? 1 pieges | Quand peut-on aller ramasser les poids ?
++ quand le professeur donne le signal
+- pendant les lancers | C’est très dangereux.
+- dès que l’on a lancé | Un autre peut lancer.
+- quand on veut | Il faut le signal.
+= Personne ne traverse pendant un lancer.
+
+? 2 retenir | Le poids, on le :
++ pousse à partir du cou
+- jette comme une balle | On risque de se blesser.
+- fait rouler | On doit le lancer.
+- donne au voisin | On doit le lancer.
+= Le bras se tend à la fin.
+
+? 2 regles | Trois sauts : 3,80 m, 4,10 m et 3,95 m. Lequel compte, en mètres ?
+N 4,10
+= On garde le meilleur.
+
+? 2 conseils | Que veut dire « mordre la planche » ?
++ poser le pied au-delà de la ligne
+- tomber | C’est une autre chose.
+- la prendre avec les dents | C’est une image.
+- sauter trop court | L’essai reste bon.
+= L’essai est annulé.
+
+? 2 retenir | D’où mesure-t-on un saut en longueur ?
++ de la ligne à la trace la plus proche d’elle
+- de la ligne à la tête | On prend la trace la plus proche.
+- du départ de la course | On part de la ligne.
+- entre les deux pieds | On part de la ligne.
+= Si la main touche derrière, on mesure à la main.
+
+? 2 conseils | Que faut-il toujours pour le saut en hauteur ?
++ un tapis de réception
+- un ballon | Il n’est pas utile.
+- des haies | C’est une autre épreuve.
+- de l’eau | Elle n’amortit pas la chute.
+= Pour tomber sans se blesser.
+
+? 2 retenir | En hauteur, quand est-on éliminé ?
++ après trois échecs de suite
+- après un seul échec | On a droit à d’autres essais.
+- après dix échecs | C’est moins.
+- jamais | Il y a une limite.
+= On choisit bien quand sauter.
+
+? 3 regles | Awa : 4,20 m et 4,05 m. Binta : 4,20 m et 4,12 m. Qui est première ?
++ Binta
+- Awa | Son deuxième essai est moins bon.
+- les deux à égalité | On regarde le deuxième meilleur essai.
+- personne | On peut les départager.
+= À égalité, on compare le deuxième meilleur essai.
+
+? 3 pieges | Un élève ralentit et ajuste son pied juste devant la planche. Quel est l’effet ?
++ il perd sa vitesse et saute moins loin
+- il saute plus loin | La vitesse fait la longueur.
+- aucun | La vitesse fait la longueur.
+- il gagne un essai | Ce n’est pas la règle.
+= On règle son élan avant.
+
+@chapitre gym | La gymnastique | fiches/quatrieme-eps/gymnastique.html | fiches/quatrieme-eps/gymnastique.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion elements | Les éléments | 1. Les éléments
+@notion enchainement | L’enchaînement | 2. Construire un enchaînement
+@notion securite | La sécurité | 3. La sécurité
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Dans une roulade avant, où met-on le menton ?
++ contre la poitrine
+- en l’air | La nuque est en danger.
+- sur le tapis | La nuque est en danger.
+- sur l’épaule | On roule de travers.
+= On protège la nuque.
+
+? 1 securite | Sur quoi travaille-t-on ?
++ sur un tapis
+- sur le ciment | On se blesse.
+- sur une table | On peut tomber.
+- sur des cailloux | On se blesse.
+= On vérifie qu’il est bien placé.
+
+? 1 securite | Combien d’élèves passent à la fois sur le tapis ?
+N 1
+= Pour ne pas se heurter.
+
+? 1 mots | Que fait le pareur ?
++ il aide et protège celui qui travaille
+- il juge | C’est un autre rôle.
+- il filme | C’est un autre rôle.
+- il saute avec lui | Il l’accompagne du bras.
+= Il est indispensable pour l’équilibre renversé.
+
+? 2 mots | Que veut dire ATR ?
++ appui tendu renversé
+- arrêt très rapide | Ce n’est pas le sens.
+- avant tout rouler | Ce n’est pas le sens.
+- appui des talons au repos | Ce n’est pas le sens.
+= On est en équilibre sur les mains.
+
+? 2 mots | Qu’est-ce que le gainage ?
++ garder le corps ferme et droit
+- mettre une ceinture | Il s’agit des muscles.
+- s’étirer | C’est la souplesse.
+- courir vite | C’est la vitesse.
+= Il aide à tenir l’équilibre.
+
+? 2 elements | Dans la roue, quel est l’ordre des appuis ?
++ main, main, pied, pied
+- pied, main, pied, main | Les deux mains se suivent.
+- les deux mains ensemble | Elles se posent l’une après l’autre.
+- tête, main, pied | On ne pose pas la tête.
+= Sur une même ligne.
+
+? 2 elements | Comment se reçoit-on après un saut ?
++ en pliant les genoux
+- jambes raides | Le choc est violent.
+- sur les mains | On risque l’entorse.
+- sur le dos | On se blesse.
+= On amortit.
+
+? 2 enchainement | Comment finit-on un enchaînement ?
++ par une position tenue 2 à 3 secondes
+- en courant | On montre une fin nette.
+- en tombant | On montre une fin nette.
+- en parlant | On montre une fin nette.
+= Le jury voit que c’est fini.
+
+? 2 pieges | En équilibre sur les mains, comment sont les bras ?
++ tendus
+- pliés | On tombe.
+- croisés | On tombe.
+- dans le dos | Ils portent le corps.
+= Mains, épaules, bassin et pieds alignés.
+
+? 3 enchainement | Un élève s’arrête et réfléchit entre deux figures. Que perd-il ?
++ des points de liaison et de rythme
+- rien | Les arrêts inutiles comptent.
+- son tour | Il peut continuer.
+- toutes ses figures | Elles restent comptées.
+= On apprend l’enchaînement par cœur.
+
+? 3 securite | Un camarade veut essayer seul un salto. Que dire ?
++ non, c’est dangereux sans professeur
+- vas-y vite | Il peut se blesser gravement.
+- fais-le sur le sable | Le danger reste.
+- je te filme | Le danger reste.
+= Une chute sur la tête peut être très grave.
+
+@chapitre foot | Le football | fiches/quatrieme-eps/football.html | fiches/quatrieme-eps/football.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion terrain | Le terrain | Le terrain
+@notion fautes | Fautes et reprises | 1. Les fautes et reprises
+@notion techniques | Les gestes | 2. Techniques
+@notion tactique | La tactique | 3. Tactique simple
+@notion reperes | Repères sénégalais | 4. Repères sénégalais
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Combien de joueurs a une équipe sur le terrain, avec le gardien ?
+N 11
+= Au collège, on joue souvent à 7.
+
+? 1 fautes | Que fait-on quand le ballon sort sur le côté ?
++ une touche
+- un penalty | C’est pour une faute dans la surface.
+- un corner | C’est derrière la ligne de but.
+- un coup d’envoi | C’est au début ou après un but.
+= On lance à deux mains, les pieds au sol.
+
+? 1 fautes | Que veut dire un carton rouge ?
++ le joueur est exclu
+- un avertissement | C’est le carton jaune.
+- un but | Il n’y a pas de rapport.
+- la mi-temps | Il n’y a pas de rapport.
+= Son équipe joue avec un joueur de moins.
+
+? 1 terrain | À quelle distance du but tire-t-on un penalty, en mètres ?
+N 11
+= Seul le gardien peut défendre.
+
+? 2 fautes | Le défenseur envoie le ballon derrière sa propre ligne de but. Que donne l’arbitre ?
++ un corner
+- une touche | C’est pour les côtés.
+- un penalty | Il n’y a pas de faute.
+- un coup de pied de but | C’est quand l’attaquant l’a touché.
+= Il est tiré du coin du terrain.
+
+? 2 retenir | Combien dure un match, sans les arrêts, en minutes ?
+N 90
+= Deux fois 45 minutes.
+
+? 2 retenir | Quand le but est-il valable ?
++ quand le ballon a passé la ligne en entier
+- quand il touche la ligne | Il doit passer entièrement.
+- quand il touche le poteau | Il doit entrer.
+- quand le public crie | L’arbitre décide.
+= Entre les poteaux et sous la barre.
+
+? 2 techniques | Quelle partie du pied donne la passe courte la plus précise ?
++ l’intérieur du pied
+- la pointe | Elle est peu précise.
+- le talon | Il est difficile à contrôler.
+- la semelle | Elle sert à arrêter le ballon.
+= Le pied d’appui est à côté du ballon.
+
+? 2 tactique | Vous venez de faire une passe. Que faire ensuite ?
++ vous déplacer pour la recevoir de nouveau
+- rester immobile | On ne peut plus vous servir.
+- vous asseoir | Le jeu continue.
+- courir vers votre but | Votre équipe attaque.
+= On se démarque.
+
+? 2 reperes | Jusqu’où est allé le Sénégal à la Coupe du monde 2002 ?
++ en quart de finale
+- en finale | Il s’est arrêté avant.
+- au premier tour | Il est allé plus loin.
+- il n’a pas joué | C’était sa première participation.
+= Il avait battu la France au premier match.
+
+? 3 pieges | Un attaquant est seul devant le but et reçoit le ballon directement sur une touche. Est-il hors-jeu ?
++ non, il n’y a pas de hors-jeu sur une touche
+- oui, toujours | La touche est une exception.
+- oui, s’il marque | La touche est une exception.
+- non, car le hors-jeu n’existe plus | Il existe.
+= Même règle pour le corner et le coup de pied de but.
+
+? 3 pieges | Pourquoi ne faut-il pas que toute l’équipe coure vers le ballon ?
++ elle laisse des espaces vides à l’adversaire
+- le ballon est petit | La raison est l’espace.
+- c’est interdit | C’est permis, mais mauvais.
+- on se fatigue moins | On se fatigue plus.
+= Il faut occuper tout le terrain.
+
+@chapitre ballon | Hand, basket et volley | fiches/quatrieme-eps/hand-basket-volley.html | fiches/quatrieme-eps/hand-basket-volley.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion comparer | Comparer | Comparer
+@notion hand | Le handball | 1. Le handball
+@notion basket | Le basket-ball | 2. Le basket-ball
+@notion volley | Le volley-ball | 3. Le volley-ball
+
+? 1 retenir | Combien de joueurs a une équipe de basket sur le terrain ?
+N 5
+= Handball : 7. Volley : 6.
+
+? 1 retenir | Dans quel sport n’a-t-on pas le droit de bloquer le ballon ?
++ le volley-ball
+- le basket-ball | On peut le tenir.
+- le handball | On peut le tenir.
+- aucun | Au volley, c’est interdit.
+= On le frappe ou on le renvoie avec les doigts.
+
+? 1 retenir | Au volley, combien de touches une équipe a-t-elle au maximum ?
+N 3
+= Puis le ballon doit passer le filet.
+
+? 1 retenir | Combien de points vaut un lancer franc au basket ?
+N 1
+= Un panier normal vaut 2 points.
+
+? 2 hand | Au handball, qui peut rester dans la zone des 6 m ?
++ le gardien
+- tous les joueurs | Elle est réservée.
+- l’arbitre seulement | Le gardien y joue.
+- les attaquants | Ils tirent avant la ligne.
+= On peut sauter au-dessus et tirer en l’air.
+
+? 2 retenir | Au handball, combien de pas peut-on faire avec le ballon en main ?
+N 3
+= Ensuite, on dribble, on passe ou on tire.
+
+? 2 basket | Au basket, on arrête de dribbler, puis on recommence. Que se passe-t-il ?
++ c’est une reprise de dribble : ballon à l’adversaire
+- c’est permis | C’est une faute de règle.
+- c’est un panier | Il n’y a pas de tir.
+- c’est un lancer franc | Ce n’est pas la sanction.
+= Après l’arrêt : passe ou tir.
+
+? 2 volley | Avec quoi fait-on une manchette ?
++ avec les avant-bras tendus
+- avec le poing fermé | Ce n’est pas ce geste.
+- avec le pied | Ce n’est pas ce geste.
+- avec la tête | Ce n’est pas ce geste.
+= Elle sert à recevoir le service.
+
+? 2 volley | Quel geste sert à attaquer en frappant fort vers le bas ?
++ le smash
+- le service | Il met le ballon en jeu.
+- la passe haute | Elle prépare l’attaque.
+- le contre | Il bloque l’attaque.
+= On saute près du filet.
+
+? 2 comparer | Dans quel sport n’y a-t-il aucun contact avec l’adversaire ?
++ le volley-ball
+- le handball | Le contact y est limité.
+- le football | Il y a des contacts.
+- la lutte | Le contact est la base.
+= Un filet sépare les équipes.
+
+? 3 basket | Une équipe marque 4 paniers à 2 points, 2 paniers à 3 points et 3 lancers francs. Combien a-t-elle de points ?
+N 17
+= \(8 + 6 + 3 = 17\).
+
+? 3 volley | Un set est à 25–24. Est-il fini ?
++ non, il faut deux points d’écart
+- oui, 25 suffit | Il faut aussi l’écart.
+- oui, si l’arbitre est fatigué | Il faut l’écart.
+- non, il faut 50 points | Ce n’est pas la règle.
+= Par exemple 26–24.
+
+@chapitre lutte | La lutte et les jeux | fiches/quatrieme-eps/lutte-jeux.html | fiches/quatrieme-eps/lutte-jeux.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion techniques | Les techniques | 2. Techniques simples
+@notion securite | La sécurité | 3. Sécurité
+@notion jeux | Autres jeux | 4. Autres jeux traditionnels
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment dit-on « lutte » en wolof ?
++ làmb
+- wure | C’est l’awalé.
+- sabar | C’est un tambour et une danse.
+- teranga | C’est l’hospitalité.
+= C’est le sport traditionnel du pays.
+
+? 1 securite | À l’école, a-t-on le droit de frapper ?
++ non
+- oui, avec le poing | On fait la lutte simple.
+- oui, si l’on perd | On fait la lutte simple.
+- oui, au visage | C’est dangereux et interdit.
+= On fait la lutte sans frappe.
+
+? 1 jeux | Dans quel jeu sème-t-on des graines dans des trous ?
++ l’awalé
+- la marelle | On saute dans des cases.
+- la course en sac | On saute dans un sac.
+- le tir à la corde | On tire en équipe.
+= On l’appelle aussi « wure ».
+
+? 1 mots | Qu’est-ce que le nguimb ?
++ le pagne du lutteur
+- l’arène | C’est le lieu du combat.
+- le tambour | C’est un instrument.
+- l’arbitre | Il dirige le combat.
+= Il se noue autour de la taille.
+
+? 2 retenir | Quand un lutteur a-t-il perdu ?
++ quand son dos touche le sol
+- quand il transpire | Ce n’est pas une chute.
+- quand il recule d’un pas | Ce n’est pas une chute.
+- quand il parle | Ce n’est pas une chute.
+= Les autres cas de chute dépendent du règlement.
+
+? 2 techniques | Pour être stable, on :
++ plie les genoux et écarte les pieds
+- se tient droit, pieds joints | On tombe facilement.
+- saute sur un pied | On tombe facilement.
+- ferme les yeux | On ne voit pas l’adversaire.
+= On abaisse son centre de gravité.
+
+? 2 techniques | L’adversaire pousse. Que fait un bon lutteur ?
++ il tire pour utiliser cette force
+- il ferme les yeux | Il doit observer.
+- il quitte l’arène | Il continue le combat.
+- il mord | C’est interdit.
+= C’est le principe du contre.
+
+? 2 securite | Que vérifie-t-on sur le sol avant de lutter ?
++ qu’il n’y a pas de pierres
+- qu’il est mouillé | Il serait glissant.
+- qu’il est en ciment | Il est trop dur.
+- sa couleur | Elle ne compte pas.
+= On lutte sur du sable propre ou un tapis.
+
+? 2 mots | Qu’est-ce qu’un bàkk ?
++ un chant ou un poème de louange du lutteur
+- un coup | C’est une parole.
+- un plat | C’est une parole.
+- un tapis | C’est une parole.
+= Il fait partie de la fête.
+
+? 2 securite | Avec qui un élève doit-il lutter ?
++ avec un camarade de même poids
+- avec le plus grand de la classe | Le combat serait dangereux.
+- avec un petit | Ce serait injuste.
+- avec n’importe qui | Le poids compte.
+= Le combat est plus juste et plus sûr.
+
+? 3 pieges | Le plus fort gagne-t-il toujours ?
++ non, la technique et l’équilibre comptent beaucoup
+- oui, toujours | Un lutteur plus léger peut gagner.
+- oui, s’il crie | Crier n’aide pas.
+- non, c’est le plus jeune | L’âge ne décide pas.
+= On utilise la force de l’autre.
+
+? 3 pieges | Un élève vient lutter parce qu’il est en colère contre un autre. Que faire ?
++ refuser le combat et le calmer
+- les laisser se battre | Ce ne serait plus du sport.
+- parier | Ce ne serait plus du sport.
+- filmer | Ce ne serait plus du sport.
+= La lutte est un jeu réglé, avec du respect.
+
+@chapitre regles | Règles et esprit sportif | fiches/quatrieme-eps/regles-esprit-sportif.html | fiches/quatrieme-eps/regles-esprit-sportif.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion roles | Les rôles | 1. Les rôles
+@notion tournoi | Organiser un tournoi | 2. Organiser un tournoi
+@notion olympisme | L’olympisme | 3. L’olympisme
+@notion violence | Violence et tricherie | 4. Violence et tricherie
+@notion tous | Le sport pour tous | 5. Le sport pour tous
+
+? 1 retenir | Que veut dire « fair-play » ?
++ respecter les règles et les adversaires
+- gagner à tout prix | C’est le contraire.
+- tricher sans se faire voir | C’est le contraire.
+- jouer seul | On joue avec les autres.
+= On accepte aussi de perdre.
+
+? 1 olympisme | Combien d’anneaux a le drapeau olympique ?
+N 5
+= Ils représentent l’union des continents.
+
+? 1 roles | Que doit être un arbitre ?
++ impartial
+- ami d’une équipe | Il ne favorise personne.
+- silencieux toujours | Il siffle.
+- le plus fort | Ce n’est pas un joueur.
+= Il ne favorise aucune équipe.
+
+? 1 retenir | Quelle ville a accueilli les Jeux olympiques de la jeunesse en 2026 ?
++ Dakar
+- Paris | Elle a accueilli les Jeux de 2024.
+- Abidjan | C’était au Sénégal.
+- Bamako | C’était au Sénégal.
+= Une première pour l’Afrique.
+
+? 2 tournoi | Quatre équipes jouent chacune une fois contre les autres. Combien y a-t-il de matchs ?
+N 6
+= \(\dfrac{4 \times 3}{2} = 6\).
+
+? 2 tournoi | Huit équipes jouent une coupe : le perdant est éliminé. Combien y a-t-il de matchs ?
+N 7
+= Un éliminé par match, et il reste un vainqueur.
+
+? 2 tournoi | Victoire : 3 points. Nul : 1 point. Une équipe a 2 victoires et 1 nul. Combien a-t-elle de points ?
+N 7
+= \(2 \times 3 + 1 = 7\).
+
+? 2 olympisme | Tous les combien d’années ont lieu les Jeux d’été ?
+N 4
+= Les Jeux modernes existent depuis 1896.
+
+? 2 roles | Que fait un bon spectateur ?
++ il encourage sans insulter
+- il jette des pierres | C’est grave et dangereux.
+- il entre sur le terrain | C’est interdit.
+- il insulte l’arbitre | Il le respecte.
+= La fête est pour tous.
+
+? 2 tous | Comment faire jouer un élève en fauteuil roulant au basket ?
++ adapter les règles et le terrain
+- le laisser regarder | Il a le droit de jouer.
+- le renvoyer | C’est une discrimination.
+- lui donner le sifflet pour toujours | Il a le droit de jouer.
+= Le basket-fauteuil est un vrai sport.
+
+? 3 tournoi | Deux équipes ont 6 points. A : 5 buts pour, 4 contre. B : 7 buts pour, 3 contre. Qui passe devant ?
++ B, avec une différence de +4
+- A, avec une différence de +1 | \(+4\) est meilleur que \(+1\).
+- A, car elle a encaissé 4 buts | C’est un désavantage.
+- personne | On compare les différences de buts.
+= \(7 - 3 = 4\) et \(5 - 4 = 1\).
+
+? 3 violence | Des supporters poussent et lancent des objets dans un stade. Pourquoi est-ce si grave ?
++ une foule en panique peut causer des morts
+- le bruit est désagréable | Le danger est la vie des gens.
+- le match dure plus longtemps | Le danger est la vie des gens.
+- le stade se salit | Le danger est la vie des gens.
+= Huit personnes sont mortes au stade Demba-Diop en 2017.

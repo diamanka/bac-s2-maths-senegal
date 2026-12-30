@@ -1,0 +1,990 @@
+# Quiz de la page simulation/ – Quatrième, éducation artistique. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-arts
+@classe Quatrième
+@matiere Éducation artistique
+
+@chapitre formes | Les arts plastiques | fiches/quatrieme-education-artistique/composantes-arts-plastiques.html | fiches/quatrieme-education-artistique/composantes-arts-plastiques.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion expression | Les formes d’expression | 1. Reconnaître des formes d’expression
+@notion disciplines | Les disciplines | 2. Les principales disciplines plastiques
+@notion lire | Lire une œuvre | Lire une œuvre
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 expression | La danse fait partie des arts :
++ scéniques
+- plastiques | Ils créent des images et des objets.
+- culinaires | Ils concernent la cuisine.
+- graphiques | Ils concernent le dessin.
+= Elle utilise le corps et le geste.
+
+? 1 disciplines | Que crée un sculpteur ?
++ un volume
+- un son | C’est le musicien.
+- un texte | C’est l’écrivain.
+- une danse | C’est le danseur.
+= Il modèle, taille ou assemble.
+
+? 1 pieges | Le pinceau est :
++ un outil
+- un support | Le support est par exemple le papier.
+- un matériau | Le matériau est par exemple la peinture.
+- une œuvre | L’œuvre est le résultat.
+= Il sert à poser la couleur.
+
+? 1 disciplines | Qui conçoit les bâtiments ?
++ l’architecte
+- le graveur | Il imprime des images.
+- le potier | Il travaille l’argile.
+- le vannier | Il tresse des paniers.
+= L’architecture est aussi un art.
+
+? 2 pieges | Un dessin fait à la gouache sur du carton. Quel est le support ?
++ le carton
+- la gouache | C’est le matériau.
+- le pinceau | C’est l’outil.
+- le dessin | C’est l’œuvre.
+= Le support reçoit la peinture.
+
+? 2 disciplines | Que faut-il pour faire une gravure ?
++ une matrice
+- un orchestre | Il sert à la musique.
+- une scène | Elle sert au théâtre.
+- un four | Il sert à la poterie.
+= On l’encre, puis on imprime.
+
+? 2 expression | Un théâtre avec décors, chansons et danses montre que :
++ une œuvre peut réunir plusieurs arts
+- les arts ne se mélangent jamais | Ici, ils se mélangent.
+- le théâtre n’est pas un art | C’est un art scénique.
+- le décor ne sert à rien | Il fait partie du spectacle.
+= Plastique, musique et scène ensemble.
+
+? 2 disciplines | Tresser un panier, c’est :
++ de la vannerie
+- de la poterie | On y travaille l’argile.
+- de la gravure | On y imprime.
+- de l’architecture | On y construit des bâtiments.
+= Un savoir-faire de nombreux villages.
+
+? 2 lire | « Il y a un homme en bleu à gauche. » Que fait-on ?
++ on décrit
+- on interprète | On n’explique pas encore.
+- on juge | On ne donne pas son avis.
+- on invente | On dit ce que l’on voit.
+= On commence toujours par décrire.
+
+? 2 retenir | Lequel n’est pas nécessaire à une création plastique ?
++ un public de mille personnes
+- un support | Il en faut un.
+- un matériau | Il en faut un.
+- une technique | Il en faut une.
+= Et une idée à exprimer.
+
+? 3 lire | « Les couleurs sombres donnent une impression de tristesse. » Que fait-on ?
++ on interprète, avec un indice visuel
+- on décrit seulement | On explique aussi un effet.
+- on nomme l’outil | Il n’est pas question d’outil.
+- on mesure | Il n’y a pas de mesure.
+= L’indice est « couleurs sombres ».
+
+? 3 pieges | Une peinture ne montre que des taches et des lignes. Est-ce une œuvre ?
++ oui, une œuvre peut être non figurative
+- non, il faut un personnage | Ce n’est pas une obligation.
+- non, il faut un paysage | Ce n’est pas une obligation.
+- oui, si elle est chère | Le prix ne compte pas.
+= Elle n’a pas à imiter un objet réel.
+
+@chapitre signes | Points, lignes et hachures | fiches/quatrieme-education-artistique/signes-graphiques-hachures.html | fiches/quatrieme-education-artistique/signes-graphiques-hachures.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion signes | Les signes | 1. Différencier les signes
+@notion gamme | Une gamme de valeurs | 2. Créer une gamme de valeurs
+@notion volume | Suggérer le volume | 3. Suggérer le volume
+@notion confondre | À ne pas confondre | À ne pas confondre
+
+? 1 signes | Quel est le plus petit signe graphique ?
++ le point
+- la ligne | Elle est faite de points.
+- la surface | Elle est plus grande.
+- le cadre | Ce n’est pas un signe de base.
+= Point, ligne, zone.
+
+? 1 retenir | Que sont les hachures ?
++ des séries de traits
+- des taches d’eau | Ce sont des traits.
+- des lettres | Ce sont des traits.
+- des trous | Ce sont des traits.
+= Souvent parallèles ou croisés.
+
+? 1 gamme | Pour foncer une zone au crayon, on :
++ rapproche les traits
+- écarte les traits | Elle devient plus claire.
+- efface | Elle devient plus claire.
+- mouille la feuille | On l’abîme.
+= On voit moins de papier blanc.
+
+? 1 retenir | Que désigne la « valeur » d’une couleur ?
++ si elle est claire ou foncée
+- son prix | Ce n’est pas le sens en dessin.
+- son nom | Le nom est la teinte.
+- son odeur | Ce n’est pas le sens en dessin.
+= Du presque blanc au presque noir.
+
+? 2 volume | La lumière vient de gauche. Où est l’ombre d’une boule ?
++ à droite
+- à gauche | C’est le côté éclairé.
+- au centre | Elle est du côté opposé à la lumière.
+- partout | Un côté est éclairé.
+= Du côté opposé à la lumière.
+
+? 2 signes | À quoi peut servir une ligne ?
++ à entourer une forme
+- à colorer l’air | Ce n’est pas possible.
+- à faire du bruit | Ce n’est pas possible.
+- à peser | Ce n’est pas possible.
+= Elle montre aussi une direction ou un mouvement.
+
+? 2 gamme | On dessine cinq cases du clair au foncé. Comment est la première ?
++ blanche
+- noire | C’est la dernière.
+- hachurée très serré | Elle serait foncée.
+- grise foncée | Elle vient vers la fin.
+= On fonce ensuite peu à peu.
+
+? 2 volume | Comment tracer les hachures sur une boule ?
++ un peu courbes, en suivant la forme
+- toutes droites et au hasard | On perd l’effet de rondeur.
+- en dehors de la boule | On sort du contour.
+- en une seule ligne | Cela ne suffit pas.
+= Elles donnent l’impression du rond.
+
+? 2 retenir | Des hachures croisées sont, en général :
++ plus foncées
+- plus claires | Elles couvrent plus de papier.
+- invisibles | On les voit bien.
+- en couleur | La couleur dépend du crayon.
+= Avec le même crayon.
+
+? 2 volume | L’ombre d’un objet sur le sol s’appelle :
++ l’ombre portée
+- le contour | C’est le bord de l’objet.
+- la hachure | C’est une série de traits.
+- la lumière | C’est le contraire.
+= Elle « pose » l’objet sur le sol.
+
+? 3 confondre | Un rouge foncé et un bleu foncé peuvent-ils avoir la même valeur ?
++ oui, s’ils sont aussi sombres l’un que l’autre
+- non, car ils n’ont pas le même nom | Le nom est la teinte, pas la valeur.
+- non, jamais | Deux couleurs peuvent être aussi foncées.
+- oui, si l’on ajoute du jaune | Ce n’est pas la raison.
+= Sur une photo en noir et blanc, ils seraient le même gris.
+
+? 3 gamme | Entre deux cases, on passe brusquement du gris clair au noir. Que manque-t-il ?
++ des gris intermédiaires
+- du blanc | Il manque des gris.
+- une couleur vive | Il manque des gris.
+- un cadre | Il manque des gris.
+= Le passage doit être progressif.
+
+@chapitre aplat | Aplat, dégradé et lavis | fiches/quatrieme-education-artistique/aplat-degrade-lavis.html | fiches/quatrieme-education-artistique/aplat-degrade-lavis.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion techniques | Les trois techniques | 1. Comparer les trois techniques
+@notion couleurs | Préparer les couleurs | 2. Préparer les couleurs
+@notion animer | Animer une surface | 3. Animer une surface
+@notion procede | Faire un dégradé | Procédé pour un dégradé à la gouache
+@notion confondre | À ne pas confondre | À ne pas confondre
+
+? 1 retenir | Qu’est-ce qu’un aplat ?
++ une surface d’une seule couleur, bien régulière
+- un passage du clair au foncé | C’est un dégradé.
+- une couleur très diluée | C’est un lavis.
+- une assiette | Ce n’est pas ce sens.
+= Comme les bandes d’un drapeau.
+
+? 1 retenir | Qu’est-ce qu’un dégradé ?
++ un passage progressif d’une couleur à une autre
+- une seule couleur | C’est un aplat.
+- un dessin abîmé | Ce n’est pas le sens en peinture.
+- un trait épais | C’est une ligne.
+= Comme le ciel au coucher du soleil.
+
+? 1 retenir | Que met-on beaucoup dans un lavis ?
++ de l’eau
+- du sable | Ce n’est pas le procédé.
+- de la colle | Ce n’est pas le procédé.
+- de l’huile | Ce n’est pas le procédé.
+= On obtient une couche transparente.
+
+? 1 couleurs | Comment éclaircir de la gouache rouge ?
++ avec du blanc
+- avec du noir | Elle devient plus foncée.
+- avec du bleu | On obtient du violet.
+- avec du marron | Elle devient plus foncée.
+= On obtient du rose.
+
+? 2 couleurs | Où fait-on ses mélanges ?
++ sur une palette
+- sur le dessin fini | On risque de l’abîmer.
+- sur la table | On la salit.
+- dans le tube | On gâche la peinture.
+= On essaie d’abord sur un bout de papier.
+
+? 2 procede | Que prépare-t-on pour un beau dégradé entre deux couleurs ?
++ plusieurs mélanges intermédiaires
+- une seule couleur | Il n’y aurait pas de passage.
+- du papier noir | Ce n’est pas nécessaire.
+- un pinceau sec | Il laisse des traces.
+= Trois à cinq mélanges.
+
+? 2 techniques | Quelle technique choisir pour un fond uni ?
++ l’aplat
+- le dégradé | Il change peu à peu.
+- le lavis en taches | Il n’est pas régulier.
+- les hachures | On verrait des traits.
+= Une couleur régulière.
+
+? 2 animer | Quelle technique peut donner l’impression d’un volume rond ?
++ le dégradé
+- l’aplat | Il paraît plat.
+- le papier blanc | Il ne montre pas d’ombre.
+- un seul trait | Il ne montre pas d’ombre.
+= Du clair vers le foncé.
+
+? 2 animer | Pourquoi attendre que la peinture sèche avant une nouvelle couche ?
++ pour ne pas mélanger les couleurs par accident
+- pour qu’elle sente bon | Ce n’est pas la raison.
+- pour qu’elle pèse moins | Ce n’est pas la raison.
+- pour qu’elle change de nom | Ce n’est pas la raison.
+= C’est surtout vrai pour les superpositions.
+
+? 2 couleurs | Avec l’aquarelle, comment obtient-on une couleur plus claire ?
++ en ajoutant de l’eau
+- en ajoutant du noir | Elle fonce.
+- en appuyant plus | Cela ne l’éclaircit pas.
+- en ajoutant de l’encre | Elle fonce.
+= Le blanc du papier apparaît à travers.
+
+? 3 confondre | Ajouter de l’eau ou du blanc à la gouache, est-ce pareil ?
++ non, l’eau la rend transparente, le blanc la garde couvrante
+- oui, toujours | Le résultat est différent.
+- oui, pour le bleu | Le résultat est différent.
+- non, l’eau la rend noire | Elle la rend transparente.
+= On choisit selon l’effet voulu.
+
+? 3 confondre | Un élève demande : « Où est le tube de lavis ? » Que répondre ?
++ le lavis est une façon de peindre, pas une couleur
+- dans la boîte bleue | Il n’y a pas de tube de lavis.
+- il est vendu à part | Il n’y a pas de tube de lavis.
+- c’est du noir | On peut faire un lavis de toute couleur.
+= On dilue une encre ou une peinture.
+
+@chapitre contrastes | Les contrastes | fiches/quatrieme-education-artistique/contrastes-clair-obscur.html | fiches/quatrieme-education-artistique/contrastes-clair-obscur.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion types | Deux types de contraste | 1. Deux types de contraste
+@notion lisibilite | Bien lire | 2. L’effet de la valeur sur la lisibilité
+@notion lumiere | Une scène de lumière | 3. Une scène de lumière
+@notion affiche | L’affiche | Exemple de composition
+@notion verifier | Vérifier | Vérifier un contraste
+
+? 1 retenir | Qu’est-ce qu’un contraste ?
++ une différence forte entre deux éléments voisins
+- une ressemblance | C’est le contraire.
+- une gomme | Ce n’est pas un outil.
+- un cadre | Ce n’est pas un cadre.
+= Clair et foncé, rouge et bleu…
+
+? 1 lisibilite | Quel texte se lit le mieux ?
++ noir sur fond blanc
+- jaune sur fond blanc | Les deux sont clairs.
+- bleu foncé sur fond noir | Les deux sont foncés.
+- gris clair sur fond blanc | Les deux sont clairs.
+= Foncé sur clair.
+
+? 1 types | Le clair-obscur joue sur :
++ la lumière et l’ombre
+- le son | C’est la musique.
+- les lettres | Ce n’est pas le sujet.
+- la taille du papier | Ce n’est pas le sujet.
+= Du presque blanc au presque noir.
+
+? 1 retenir | Quel groupe montre un fort contraste de couleurs ?
++ rouge, bleu, jaune
+- bleu clair, bleu moyen, bleu ciel | Ces bleus se ressemblent.
+- beige, crème, blanc | Ils se ressemblent.
+- gris, gris clair, gris moyen | Ils se ressemblent.
+= Ces trois couleurs sont bien distinctes.
+
+? 2 lumiere | Un objet est éclairé à droite. Où est son ombre portée ?
++ à gauche
+- à droite | C’est le côté de la lampe.
+- au-dessus | Elle est sur le sol.
+- nulle part | Un objet éclairé a une ombre.
+= À l’opposé de la lumière.
+
+? 2 lisibilite | Pourquoi ne pas utiliser seulement le rouge et le vert pour donner une information ?
++ certaines personnes ne les distinguent pas
+- ces couleurs sont interdites | On peut les utiliser.
+- elles coûtent cher | Ce n’est pas la raison.
+- elles s’effacent | Ce n’est pas la raison.
+= On ajoute un mot ou un motif.
+
+? 2 affiche | À quoi sert une petite touche d’orange sur une affiche bleue ?
++ à attirer le regard
+- à la rendre illisible | Bien placée, elle aide.
+- à économiser l’encre | Ce n’est pas le but.
+- à faire sécher la peinture | Ce n’est pas le but.
+= C’est l’accent.
+
+? 2 verifier | Comment vérifier qu’une affiche se lit bien ?
++ la regarder de loin
+- la plier | On ne voit plus rien.
+- la sentir | Cela n’aide pas.
+- la retourner | On ne voit plus rien.
+= On voit ce qui attire l’œil en premier.
+
+? 2 lumiere | Dans quel ordre passe-t-on, de la partie éclairée vers l’ombre ?
++ clair, moyen, foncé
+- foncé, clair, moyen | La partie éclairée est claire.
+- moyen, foncé, clair | La partie éclairée est claire.
+- noir, blanc, noir | Le passage est progressif.
+= C’est la transition.
+
+? 2 types | Une peinture en clair-obscur peut-elle être en couleurs ?
++ oui
+- non, seulement en noir et blanc | Les couleurs peuvent être claires ou foncées.
+- non, c’est interdit | Il n’y a pas de règle ainsi.
+- oui, mais une seule couleur | Il peut y en avoir plusieurs.
+= Ce qui compte est la différence de clarté.
+
+? 3 lisibilite | Un texte vert moyen sur un fond rouge moyen se lit mal. Pourquoi ?
++ les deux couleurs sont aussi foncées l’une que l’autre
+- le vert est interdit | Ce n’est pas la raison.
+- le rouge est trop clair | Les deux sont moyens.
+- le texte est trop long | On parle des couleurs.
+= Deux teintes différentes peuvent avoir la même valeur.
+
+? 3 verifier | Tout est en couleurs vives sur une affiche. Quel est le problème ?
++ rien ne ressort
+- elle est trop sombre | Elle est au contraire très vive.
+- elle est trop petite | On ne parle pas de la taille.
+- aucun | L’œil ne sait pas où regarder.
+= On met en valeur un seul élément principal.
+
+@chapitre cavaliere | La perspective cavalière | fiches/quatrieme-education-artistique/perspective-cavaliere.html | fiches/quatrieme-education-artistique/perspective-cavaliere.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lire | Lire une construction | 1. Lire une construction
+@notion cube | Construire un cube | 2. Construire un cube de côté 6 cm
+@notion pave | Construire un pavé | 3. Construire un pavé droit
+@notion confondre | À ne pas confondre | À ne pas confondre
+
+? 1 retenir | À quoi sert la perspective ?
++ à montrer un volume sur une feuille plate
+- à colorier | Ce n’est pas son but.
+- à écrire | Ce n’est pas son but.
+- à mesurer le temps | Ce n’est pas son but.
+= On donne une impression de profondeur.
+
+? 1 retenir | Comment sont les fuyantes en perspective cavalière ?
++ parallèles
+- toutes en cercle | Ce sont des droites.
+- elles se rejoignent | C’est en perspective frontale.
+- verticales | Elles sont obliques.
+= C’est la règle la plus importante.
+
+? 1 lire | Quelle face garde sa vraie forme ?
++ la face de devant
+- la face du dessus | Elle est déformée.
+- la face de côté | Elle est déformée.
+- aucune | La face de devant la garde.
+= Un carré reste un carré.
+
+? 1 retenir | Comment trace-t-on les arêtes cachées ?
++ en pointillés
+- en rouge épais | Ce n’est pas la règle.
+- en trait fort | Ce sont les arêtes visibles.
+- on les colorie | Ce n’est pas la règle.
+= On les voit « à travers » l’objet.
+
+? 2 cube | Un cube a 6 cm de côté, coefficient 1/2. Quelle est la longueur d’une fuyante, en cm ?
+N 3
+= \(6 \times \dfrac12 = 3\).
+
+? 2 pave | Une boîte a 8 cm de large, 4 cm de haut et 6 cm de profondeur, coefficient 1/2. Quelle largeur dessine-t-on, en cm ?
+N 8
+= Seule la profondeur est réduite.
+
+? 2 cube | Quel angle utilise-t-on souvent pour les fuyantes à l’école, en degrés ?
+N 45
+= La consigne peut en donner un autre.
+
+? 2 cube | Que trace-t-on en premier pour un cube ?
++ le carré de devant
+- les pointillés | Ils viennent après.
+- le carré de derrière | Il vient après les fuyantes.
+- l’ombre | Elle vient à la fin.
+= Puis les fuyantes, puis la face arrière.
+
+? 2 cube | Combien de fuyantes a un cube dessiné en entier ?
+N 4
+= Une à chaque sommet de la face de devant.
+
+? 2 pave | Une boîte a 10 cm de profondeur. Le coefficient est 0,7. Quelle longueur dessine-t-on, en cm ?
+N 7
+= \(10 \times 0{,}7 = 7\).
+
+? 3 confondre | La profondeur dessinée mesure 4 cm, coefficient 1/2. Quelle est la vraie profondeur, en cm ?
+N 8
+= \(4 \div \dfrac12 = 8\).
+
+? 3 confondre | Un élève fait se rejoindre les fuyantes en un point. Que lui dire ?
++ ce n’est plus une perspective cavalière
+- c’est très bien | Elles doivent rester parallèles.
+- il faut plus de couleurs | L’erreur est dans le tracé.
+- il faut effacer la face de devant | Elle est correcte.
+= Le point de fuite appartient à la perspective frontale.
+
+@chapitre lettres | Lettres et objets en relief | fiches/quatrieme-education-artistique/cavaliere-lettres-objets.html | fiches/quatrieme-education-artistique/cavaliere-lettres-objets.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lettre | Une lettre en relief | 1. Dessiner une lettre en relief
+@notion meuble | Un meuble simple | 2. Construire un meuble simple
+@notion arrondis | Les objets arrondis | 3. Les objets arrondis
+@notion planche | Préparer une planche | Préparer une planche
+
+? 1 lettre | Pour donner du relief à une lettre, on ajoute :
++ une épaisseur
+- un accent | Il change la lettre.
+- une rature | Elle salit le dessin.
+- un son | Le dessin est muet.
+= Avec des fuyantes parallèles.
+
+? 1 meuble | Par quoi commence-t-on pour dessiner une table ?
++ par le plateau
+- par la nappe à fleurs | C’est un détail.
+- par l’ombre | Elle vient à la fin.
+- par la chaise | C’est un autre objet.
+= Puis on ajoute les pieds.
+
+? 1 planche | Avec quel trait commence-t-on ?
++ un trait léger
+- un trait noir et épais | Il est difficile à effacer.
+- un trait au feutre | Il ne s’efface pas.
+- un trait au stylo | Il ne s’efface pas.
+= On renforce à la fin.
+
+? 1 arrondis | Un cercle placé de face reste :
++ un cercle
+- un carré | Sa forme ne change pas.
+- une ligne | Sa forme ne change pas.
+- un triangle | Sa forme ne change pas.
+= Sur une face de côté, il s’aplatit.
+
+? 2 lettre | Combien d’angles a la lettre L en gros caractère bâton ?
+N 6
+= On trace une fuyante à partir de chacun, si elle est visible.
+
+? 2 lettre | Toutes les fuyantes d’une lettre en relief doivent être :
++ parallèles et de même longueur
+- de longueurs différentes | L’épaisseur serait irrégulière.
+- dans tous les sens | Le relief serait faux.
+- courbes | Ce sont des droites.
+= L’épaisseur est la même partout.
+
+? 2 arrondis | Un cercle dessiné sur la face de côté d’une boîte ressemble à :
++ une ellipse
+- un carré | Il reste courbe.
+- une étoile | Il reste courbe.
+- un cercle parfait | Il est aplati.
+= Un cercle aplati.
+
+? 2 retenir | Pour dessiner une bouteille ou une urne, on commence par :
++ une boîte simple
+- les reflets | Ils viennent à la fin.
+- l’étiquette | Elle vient à la fin.
+- le fond de la page | Ce n’est pas le plus utile.
+= On dessine ensuite l’objet dedans.
+
+? 2 meuble | Les quatre pieds d’une table sont parallèles. Sur le dessin, ils sont :
++ parallèles aussi
+- croisés | Le dessin serait faux.
+- de plus en plus penchés | Le dessin serait faux.
+- courbes | Le dessin serait faux.
+= Le dessin respecte la réalité.
+
+? 2 lettre | Que fait-on des lignes cachées par la face avant ?
++ on ne les repasse pas
+- on les colorie en rouge | On les laisse.
+- on les épaissit | On ne les verrait pas en vrai.
+- on les écrit | Ce sont des lignes.
+= Elles servaient seulement à construire.
+
+? 3 meuble | Une table dessinée semble voler. Que vérifier d’abord ?
++ que les pieds ont la bonne longueur et touchent le même sol
+- la couleur du bois | Elle ne la fait pas voler.
+- le nom du dessin | Il ne change rien.
+- la taille de la feuille | Elle ne change rien.
+= On peut aussi ajouter une ombre portée.
+
+? 3 lettre | L’épaisseur réelle est de 4 cm, coefficient 1/2. Quelle longueur donne-t-on aux fuyantes, en cm ?
+N 2
+= La même pour toutes.
+
+@chapitre frontale | La perspective frontale | fiches/quatrieme-education-artistique/perspective-frontale.html | fiches/quatrieme-education-artistique/perspective-frontale.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion scene | Lire une scène | 1. Lire une scène
+@notion route | Un couloir ou une route | 2. Représenter un couloir, une route ou une salle
+@notion controler | Contrôler | Contrôler sa construction
+@notion confondre | À ne pas confondre | À ne pas confondre
+
+? 1 scene | Sur le dessin d’une longue route droite, les deux bords :
++ se rapprochent au loin
+- s’écartent au loin | C’est le contraire.
+- restent à la même distance | Ils semblent se rapprocher.
+- montent au ciel | Ils s’arrêtent à l’horizon.
+= Ils vont vers le point de fuite.
+
+? 1 retenir | Que montre la ligne d’horizon ?
++ la hauteur des yeux
+- la hauteur du soleil | Elle dépend du regard.
+- le bord de la feuille | Elle est dans le dessin.
+- la fin de la route | La route s’en approche.
+= Elle est horizontale.
+
+? 1 scene | Un poteau éloigné paraît :
++ plus petit
+- plus grand | C’est le poteau proche.
+- plus large | Il paraît plus fin.
+- de travers | Il reste vertical.
+= Même s’ils ont la même taille en vrai.
+
+? 1 retenir | Où place-t-on le point de fuite ?
++ sur la ligne d’horizon
+- dans un coin au hasard | Il est sur l’horizon.
+- sous la feuille | Il est sur l’horizon.
+- sur le premier poteau | Il est sur l’horizon.
+= Les lignes de profondeur y vont.
+
+? 2 route | Que trace-t-on en premier pour dessiner un couloir ?
++ la ligne d’horizon et le point de fuite
+- les tableaux aux murs | Ce sont des détails.
+- les personnages | Ils viennent après.
+- les ombres | Elles viennent après.
+= C’est la charpente du dessin.
+
+? 2 retenir | Les murs verticaux d’une salle sont dessinés :
++ verticaux
+- penchés | Ils ne penchent pas.
+- courbes | Ils sont droits.
+- en pointillés | Ils sont visibles.
+= Seules les lignes de profondeur changent.
+
+? 2 confondre | Dans quelle perspective les fuyantes se rejoignent-elles ?
++ la perspective frontale
+- la perspective cavalière | Elles y sont parallèles.
+- les deux | Dans une seule.
+- aucune | En frontale, elles se rejoignent.
+= Elles vont au point de fuite.
+
+? 2 confondre | La ligne d’horizon est-elle toujours au milieu de la feuille ?
++ non, on peut la placer plus haut ou plus bas
+- oui, c’est obligatoire | Elle dépend du regard.
+- oui, pour une route | Elle dépend du regard.
+- non, elle est toujours en haut | Elle dépend du regard.
+= Vue d’un arbre, elle est haute dans le dessin.
+
+? 2 controler | Comment vérifier une ligne de profondeur ?
++ la prolonger jusqu’au point de fuite
+- la mesurer | Sa longueur ne suffit pas.
+- la colorier | Cela ne vérifie rien.
+- l’effacer | On ne vérifie rien.
+= Elle doit y arriver.
+
+? 2 route | Que fait-on des traits de construction à la fin ?
++ on efface ceux qui sont inutiles
+- on les repasse tous | Le dessin serait confus.
+- on les peint | Le dessin serait confus.
+- on en ajoute | Le dessin serait confus.
+= On renforce les contours visibles.
+
+? 3 scene | Deux élèves de même taille : l’un est dessiné grand, l’autre petit. Que comprend-on ?
++ le petit est plus loin
+- le petit est plus jeune | Ils ont la même taille.
+- le dessin est faux | C’est l’effet de la distance.
+- le grand est en colère | La taille montre la distance.
+= La taille indique la distance.
+
+? 3 retenir | On dessine la cour vue par un tout petit enfant. Où mettre l’horizon ?
++ assez bas
+- très haut | Ce serait la vue d’un arbre ou d’un toit.
+- il n’y en a pas | Il y a toujours une hauteur des yeux.
+- sur le côté | L’horizon est horizontal.
+= L’horizon est à la hauteur de ses yeux.
+
+@chapitre objets | Objets en perspective frontale | fiches/quatrieme-education-artistique/frontale-formes-et-objets.html | fiches/quatrieme-education-artistique/frontale-formes-et-objets.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion cube | Le carré et le cube | 1. Dessiner un carré et un cube en frontale
+@notion cylindre | Cercle et cylindre | 2. Cercle et cylindre
+@notion natte | La natte | 3. Dessiner un objet usuel : une natte
+@notion plans | Suivre les plans | Dessiner en suivant les plans
+
+? 1 cube | En perspective frontale, le carré de derrière est :
++ plus petit que celui de devant
+- plus grand | Il est plus loin.
+- de même taille | C’est le cas en cavalière.
+- rond | Il reste carré.
+= Il est plus loin de l’œil.
+
+? 1 natte | Les longs bords d’une natte posée devant nous vont vers :
++ le point de fuite
+- le bas de la feuille | Ils s’éloignent.
+- le côté gauche | Ils s’éloignent devant nous.
+- nulle part | Ils vont vers un point.
+= Comme les bords d’une route.
+
+? 1 cylindre | Quel objet a la forme d’un cylindre ?
++ une boîte de lait en poudre
+- un dé | C’est un cube.
+- une brique | C’est un pavé.
+- un ballon | C’est une boule.
+= Deux faces rondes et un tour.
+
+? 1 cylindre | Le dessus d’un verre posé sur la table paraît :
++ aplati, en ellipse
+- carré | Il reste courbe.
+- triangulaire | Il reste courbe.
+- parfaitement rond | On le voit de côté.
+= Sauf si on regarde juste au-dessus.
+
+? 2 cube | À quoi relie-t-on les quatre coins du carré de devant ?
++ au point de fuite
+- aux coins de la feuille | Ce n’est pas la règle.
+- entre eux seulement | On ne verrait pas la profondeur.
+- au centre du carré | Ce n’est pas la règle.
+= Avec des traits légers.
+
+? 2 natte | Les bandes de la natte sont régulières. Sur le dessin, au loin, elles sont :
++ plus serrées
+- plus larges | Le loin paraît plus petit.
+- toutes égales | L’effet de profondeur disparaît.
+- absentes | On les voit encore.
+= Cela donne la profondeur.
+
+? 2 retenir | Une assiette est posée face à nous, bien droite contre un mur. Quelle forme dessine-t-on ?
++ un cercle
+- une ellipse | Il faudrait qu’elle soit penchée.
+- un carré | Elle est ronde.
+- un trait | On la verrait par la tranche.
+= Une forme parallèle à la feuille garde sa forme.
+
+? 2 retenir | Un carré posé sur le sol devient, sur le dessin :
++ une forme à quatre côtés, plus étroite au fond
+- un cercle | Il garde quatre côtés.
+- un carré parfait | Il est déformé par la profondeur.
+- un triangle | Il garde quatre côtés.
+= Les côtés de profondeur se rapprochent.
+
+? 2 cylindre | Pour dessiner un cercle posé sur le sol, on commence par :
++ le carré qui l’entoure
+- un tracé au compas | Le compas ferait un cercle parfait.
+- un point noir | Cela ne suffit pas.
+- une étoile | Ce n’est pas utile.
+= Puis on trace la courbe à l’intérieur.
+
+? 2 plans | Quand ajoute-t-on les motifs ?
++ après avoir construit les formes
+- avant tout | On ne saurait pas où les mettre.
+- jamais | On peut décorer.
+- sur une autre feuille | On les met sur l’objet.
+= Construire d’abord, décorer ensuite.
+
+? 3 cube | Un élève dessine le carré arrière en dehors des fuyantes. Quel est le problème ?
++ les coins ne sont pas alignés avec le point de fuite
+- le carré est trop joli | L’erreur est de construction.
+- il manque de couleur | L’erreur est de construction.
+- il n’y en a pas | Le cube paraît tordu.
+= Les coins arrière sont sur les fuyantes.
+
+? 3 plans | Dans une chambre dessinée en frontale, quelle partie garde sa vraie forme ?
++ le mur du fond
+- le mur de gauche | Il s’éloigne de nous.
+- le sol | Il s’éloigne de nous.
+- le plafond | Il s’éloigne de nous.
+= Il est parallèle à la feuille.
+
+@chapitre empreintes | Empreintes et textures | fiches/quatrieme-education-artistique/empreintes-etude-documentaire.html | fiches/quatrieme-education-artistique/empreintes-etude-documentaire.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion procedes | Deux procédés | 1. Deux procédés à comparer
+@notion observer | Observer un tissu | 2. Observer un tissu ou un panier
+@notion composer | Composer une surface | 3. Composer une surface à partir de traces
+@notion releve | Faire un relevé | Un protocole de relevé
+
+? 1 retenir | Comment fait-on un frottage ?
++ on frotte un crayon sur un papier posé sur un relief
+- on lave le papier | On l’abîme.
+- on gratte la peinture | Ce n’est pas le procédé.
+- on frotte deux pierres | Ce n’est pas le procédé.
+= Le relief apparaît.
+
+? 1 procedes | On trempe une feuille d’arbre dans la peinture et on la presse sur le papier. C’est :
++ une empreinte
+- un frottage | Il se fait avec un crayon.
+- une photo | On n’utilise pas d’appareil.
+- une sculpture | Il n’y a pas de volume.
+= Les nervures se voient.
+
+? 1 retenir | Laquelle est une texture ?
++ rugueux
+- bleu | C’est une couleur.
+- grand | C’est une taille.
+- lourd | C’est une masse.
+= L’aspect d’une surface.
+
+? 1 procedes | Quel objet convient pour un frottage ?
++ une pièce de monnaie propre
+- de l’eau | Elle n’a pas de relief solide.
+- un verre lisse | Il n’a pas de relief.
+- un nuage | On ne peut pas le toucher.
+= Il faut un relief.
+
+? 2 composer | Comment créer un rythme avec une empreinte ?
++ la répéter avec des écarts choisis
+- la faire une seule fois | Il n’y a pas de répétition.
+- tout recouvrir au hasard | On ne voit plus le rythme.
+- la cacher | On ne voit rien.
+= On peut aussi la tourner.
+
+? 2 composer | Faut-il remplir toute la feuille ?
++ non, les vides comptent aussi
+- oui, toujours | Les vides laissent respirer.
+- oui, sinon c’est raté | Les vides laissent respirer.
+- non, il ne faut rien mettre | Il faut des traces.
+= Plein et vide se répondent.
+
+? 2 observer | Que relève-t-on sur un pagne tissé ?
++ le motif qui se répète
+- son prix | Ce n’est pas une observation visuelle.
+- le nom du marché | Ce n’est pas une observation visuelle.
+- son odeur | On dessine ce que l’on voit.
+= Avec les couleurs et le sens des fils.
+
+? 2 observer | On dessine un petit morceau de panier en plus grand. Que faut-il garder ?
++ les proportions
+- la taille réelle | On agrandit.
+- le poids | On ne peut pas le dessiner.
+- rien | Le motif serait faux.
+= Tout est agrandi de la même façon.
+
+? 2 releve | Une étude documentaire montre :
++ ce que l’on observe
+- ce que l’on rêve | C’est un dessin d’imagination.
+- une blague | C’est un dessin humoristique.
+- un secret | Ce n’est pas le but.
+= On dessine avec précision.
+
+? 2 procedes | Que faut-il demander avant de prendre l’empreinte d’un objet qui n’est pas à vous ?
++ l’autorisation
+- le prix | Il faut l’accord du propriétaire.
+- la couleur | Il faut l’accord du propriétaire.
+- rien | On peut l’abîmer.
+= Et on n’abîme pas un objet fragile.
+
+? 3 procedes | L’empreinte est toute tachée et sans détails. Quelle est la cause probable ?
++ il y avait trop de peinture
+- il n’y avait pas de peinture | On ne verrait rien.
+- le papier était blanc | Cela ne fait pas de taches.
+- la feuille était verte | Cela ne change rien.
+= Une fine couche suffit.
+
+? 3 releve | Pourquoi ajoute-t-on une légende à un relevé ?
++ pour dire ce que c’est, où et quand on l’a vu
+- pour raconter un conte | Ici, la légende est une explication.
+- pour cacher les erreurs | Elle informe.
+- pour remplir la page | Elle informe.
+= On pourra le comprendre plus tard.
+
+@chapitre fantastique | Le dessin fantastique | fiches/quatrieme-education-artistique/dessin-fantastique.html | fiches/quatrieme-education-artistique/dessin-fantastique.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion connu | Partir du connu | 1. Partir d’un objet connu
+@notion etrange | Créer l’étrangeté | 2. Trois manières de créer l’étrangeté
+@notion scene | Une scène cohérente | 3. Rendre la scène cohérente
+@notion croquis | Du croquis à l’invention | Du croquis à l’invention
+@notion eviter | À éviter | À éviter
+
+? 1 retenir | Que montre un dessin fantastique ?
++ des choses impossibles ou étranges
+- seulement la réalité | C’est un dessin d’observation.
+- des calculs | Ce n’est pas un dessin d’art.
+- une carte routière | Elle montre la réalité.
+= Une calebasse qui vole, par exemple.
+
+? 1 etrange | Une théière grande comme une maison. Quel est le procédé ?
++ le changement d’échelle
+- la symétrie | Ce n’est pas le procédé.
+- le frottage | C’est une technique de trace.
+- l’aplat | C’est une façon de peindre.
+= On change la taille.
+
+? 1 etrange | Un poisson avec des ailes d’oiseau. Quel est le procédé ?
++ l’hybridation
+- l’effacement | On ajoute au contraire.
+- la copie | On invente.
+- la gravure | C’est une technique d’impression.
+= On mélange deux êtres.
+
+? 1 connu | Par quoi commence-t-on ?
++ par observer un objet connu
+- par la signature | Elle vient à la fin.
+- par le cadre doré | Il vient à la fin.
+- par tout inventer sans regarder | L’observation aide.
+= Une sandale, un coquillage, une calebasse…
+
+? 2 etrange | Une chaise faite de nuages. Qu’a-t-on changé ?
++ la matière
+- le nom | C’est toujours une chaise.
+- le nombre de pieds | On n’en parle pas.
+- l’heure | On n’en parle pas.
+= C’est une transformation de matière.
+
+? 2 retenir | Pourquoi garder quelques éléments reconnaissables ?
++ pour que l’on comprenne le dessin
+- pour aller plus vite | Le but est d’être compris.
+- pour copier un ami | Le but est d’être compris.
+- parce que c’est obligatoire par la loi | Le but est d’être compris.
+= Ils servent de repères.
+
+? 2 scene | Que faut-il décider pour que la scène paraisse vraie ?
++ d’où vient la lumière
+- le prix du dessin | Il ne change rien.
+- l’âge du crayon | Il ne change rien.
+- le jour | Il ne change rien.
+= Et la taille des éléments.
+
+? 2 croquis | Avant de choisir, on fait :
++ plusieurs petits essais
+- un seul dessin au stylo | On ne peut pas comparer.
+- la version finale | Elle vient après.
+- rien | Les essais aident.
+= On garde le plus expressif.
+
+? 2 etrange | Un dessin fantastique doit-il faire peur ?
++ non, il peut être drôle ou poétique
+- oui, toujours | Il peut faire rêver.
+- oui, s’il est noir | La couleur ne décide pas.
+- non, c’est interdit | Il peut aussi faire peur.
+= C’est votre choix.
+
+? 2 croquis | Quel titre convient le mieux ?
++ un titre court qui donne envie de regarder
+- un titre de dix lignes | Il raconte tout.
+- un titre qui explique chaque détail | Le dessin doit parler.
+- « Dessin » | Il ne dit rien.
+= Il ne remplace pas le dessin.
+
+? 3 eviter | Un élève met trente détails bizarres sans idée. Quel est le risque ?
++ on ne comprend plus le dessin
+- il est trop simple | Il est au contraire trop chargé.
+- la feuille est trop grande | Ce n’est pas le problème.
+- aucun | Le regard se perd.
+= Une seule idée forte suffit.
+
+? 3 scene | Le monstre est éclairé à droite, l’arbre à gauche, avec un seul soleil. Que penser ?
++ la lumière n’est pas cohérente
+- c’est parfait | Un seul soleil éclaire du même côté.
+- il manque une couleur | Le problème est la lumière.
+- le monstre est trop petit | Le problème est la lumière.
+= Même dans un monde inventé, on garde une logique.
+
+@chapitre humour | Humour et caricature | fiches/quatrieme-education-artistique/dessin-humoristique-caricature.html | fiches/quatrieme-education-artistique/dessin-humoristique-caricature.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion observer | Observer d’abord | 1. Observer avant d’exagérer
+@notion humour | L’humour visuel | 2. L’humour visuel
+@notion respect | Le respect | 3. Respecter le lecteur et le sujet
+@notion realiser | Réaliser une caricature | Réaliser une caricature
+
+? 1 retenir | Que fait une caricature ?
++ elle exagère certains traits
+- elle copie exactement | C’est un portrait fidèle.
+- elle efface le visage | On doit le reconnaître.
+- elle écrit un roman | C’est un dessin.
+= Un grand sourire devient immense.
+
+? 1 humour | Un escargot gagne une course de vitesse. Pourquoi est-ce drôle ?
++ parce que c’est inattendu
+- parce que c’est vrai | Un escargot est lent.
+- parce que c’est triste | C’est amusant.
+- parce qu’il est rouge | La couleur ne compte pas.
+= C’est un décalage.
+
+? 1 respect | De quoi ne doit-on pas se moquer ?
++ du handicap ou de l’origine d’une personne
+- d’un personnage inventé | On peut en rire avec gentillesse.
+- d’une situation drôle | On peut en rire.
+- d’une mauvaise habitude | On peut la critiquer avec humour.
+= L’humour n’est pas une insulte.
+
+? 1 observer | Que fait-on avant d’exagérer ?
++ on observe le visage
+- on colorie | C’est plus tard.
+- on signe | C’est à la fin.
+- on efface tout | Il faut d’abord dessiner.
+= Sa forme et la place des yeux, du nez, de la bouche.
+
+? 2 realiser | Combien de traits vaut-il mieux exagérer pour commencer ?
+N 1
+= Les autres repères restent normaux.
+
+? 2 humour | Un personnage minuscule porte un poids énorme. Quel procédé reconnaît-on ?
++ le contraste
+- la répétition | Rien ne se répète.
+- le silence | Ce n’est pas un procédé visuel.
+- la copie | On n’imite pas.
+= Petit et grand s’opposent.
+
+? 2 humour | Une règle d’école devient une échelle dans le dessin. C’est :
++ un détournement
+- une erreur | C’est voulu.
+- une copie | On change son usage.
+- une ombre | Ce n’est pas une ombre.
+= L’objet change de fonction.
+
+? 2 respect | Comment doit être la légende d’un dessin d’humour ?
++ courte
+- très longue | Elle étouffe le dessin.
+- la même chose que le dessin | Elle doit le compléter.
+- écrite à l’envers | On doit la lire.
+= Quelques mots suffisent.
+
+? 2 observer | Sur qui est-il préférable de s’exercer en classe ?
++ sur des personnages inventés
+- sur un camarade que l’on n’aime pas | On le blesserait.
+- sur un élève malade | On le blesserait.
+- sur quelqu’un sans son accord | On demande l’accord.
+= On ne blesse personne.
+
+? 2 retenir | Un dessin humoristique peut-il critiquer ?
++ oui, une situation ou une habitude
+- non, jamais | La critique est possible.
+- oui, en insultant | L’insulte n’est pas de l’humour.
+- non, il doit être triste | Il amuse.
+= Par exemple, les ordures dans la rue.
+
+? 3 realiser | On a tout exagéré et on ne reconnaît plus le personnage. Que faire ?
++ garder un seul trait exagéré et remettre les autres
+- exagérer encore | On le reconnaîtra encore moins.
+- écrire son nom partout | Le dessin doit parler.
+- jeter le crayon | Le dessin peut être corrigé.
+= La caricature reste reconnaissable.
+
+? 3 respect | Un dessin fait rire toute la classe, sauf l’élève dessiné, qui pleure. Est-ce de l’humour réussi ?
++ non, il blesse une personne
+- oui, la majorité rit | Le nombre ne rend pas juste.
+- oui, il est bien dessiné | La technique ne suffit pas.
+- non, car il est trop petit | Ce n’est pas la raison.
+= On rit avec quelqu’un, pas contre lui.

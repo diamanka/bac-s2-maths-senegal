@@ -1,0 +1,618 @@
+# Quiz de la page simulation/ – Quatrième, éducation musicale. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-musique
+@classe Quatrième
+@matiere Éducation musicale
+
+@chapitre son | Le son | fiches/quatrieme-education-musicale/son.html | fiches/quatrieme-education-musicale/son.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion qualites | Les quatre qualités | 1. Les quatre qualités
+@notion grave | Grave et aigu | 2. Grave et aigu
+@notion nuances | Nuances et mouvement | 3. Les nuances et le mouvement
+@notion oreilles | Protéger ses oreilles | 4. Protéger ses oreilles
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce qu’un son ?
++ une vibration
+- une lumière | On l’entend, on ne le voit pas.
+- une odeur | On l’entend.
+- un poids | On l’entend.
+= Elle voyage dans l’air jusqu’à l’oreille.
+
+? 1 qualites | La hauteur d’un son dit s’il est :
++ grave ou aigu
+- fort ou doux | C’est l’intensité.
+- long ou court | C’est la durée.
+- joué par une kora ou une flûte | C’est le timbre.
+= Un sifflet est aigu, un gros tambour est grave.
+
+? 1 nuances | En musique, « piano » (p) veut dire :
++ doux
+- fort | C’est « forte ».
+- vite | C’est un tempo.
+- lent | C’est un tempo.
+= C’est une nuance.
+
+? 1 oreilles | Que risque-t-on en écoutant trop fort ?
++ abîmer ses oreilles pour toujours
+- mieux entendre | C’est le contraire.
+- rien | L’oreille ne se répare pas.
+- chanter plus aigu | Il n’y a pas de rapport.
+= On baisse le volume et on fait des pauses.
+
+? 2 qualites | Une kora et une flûte jouent la même note. Qu’est-ce qui change ?
++ le timbre
+- la hauteur | C’est la même note.
+- le nom de la note | C’est la même note.
+- rien | On les reconnaît facilement.
+= C’est la « couleur » du son.
+
+? 2 grave | On tend plus fort une corde. Le son devient :
++ plus aigu
+- plus grave | C’est le contraire.
+- plus long | On parle de hauteur.
+- muet | Elle sonne toujours.
+= Elle vibre plus vite.
+
+? 2 nuances | Que veut dire « crescendo » ?
++ de plus en plus fort
+- de plus en plus doux | C’est « decrescendo ».
+- de plus en plus vite | C’est une question de tempo.
+- s’arrêter | C’est un silence.
+= Le volume monte peu à peu.
+
+? 2 nuances | Quel mot indique un mouvement très rapide ?
++ presto
+- largo | C’est très lent.
+- adagio | C’est lent.
+- andante | C’est une allure de marche.
+= Allegro est vif, presto encore plus.
+
+? 2 retenir | Dans quelle unité mesure-t-on le niveau d’un son ?
++ en décibels
+- en hertz | C’est la hauteur.
+- en mètres | C’est une longueur.
+- en litres | C’est un volume d’eau.
+= On écrit dB.
+
+? 2 oreilles | Une enceinte de concert à 105 dB est dangereuse :
++ en quelques minutes
+- après un an | Le danger est rapide.
+- jamais | Le danger est rapide.
+- seulement pour les enfants | Pour tout le monde.
+= On s’éloigne des enceintes.
+
+? 3 pieges | Le professeur dit : « Chantez plus haut. » Que demande-t-il ?
++ un son plus aigu
+- un son plus fort | Ce serait « plus fort ».
+- de monter sur une chaise | Il parle de la note.
+- de chanter plus vite | Ce serait « plus vite ».
+= En musique, haut veut dire aigu.
+
+? 3 retenir | On voit l’éclair et on entend le tonnerre 3 secondes après. À quelle distance est l’orage, en mètres (son : 340 m/s) ?
+N 1020
+= \(340 \times 3 = 1\,020\) m.
+
+@chapitre notes | Lire les notes | fiches/quatrieme-education-musicale/lire-notes.html | fiches/quatrieme-education-musicale/lire-notes.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion cle | La clé de sol | 1. Les notes en clé de sol
+@notion tons | Tons et demi-tons | 2. Tons et demi-tons
+@notion alterations | Dièse et bémol | 3. Les altérations
+@notion lettres | Les notes en lettres | 4. Notation anglo-saxonne
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Combien de lignes a une portée ?
+N 5
+= Et quatre interlignes.
+
+? 1 retenir | Quelle note vient après « mi » ?
++ fa
+- ré | Elle est avant.
+- sol | Elle est deux notes plus loin.
+- la | Elle est plus loin.
+= Do, ré, mi, fa, sol, la, si.
+
+? 1 cle | Sur quelle ligne se trouve le sol, en clé de sol ?
++ la 2e
+- la 1re | C’est mi.
+- la 3e | C’est si.
+- la 5e | C’est fa.
+= La clé s’enroule autour de cette ligne.
+
+? 1 pieges | Dans quel sens compte-t-on les lignes ?
++ de bas en haut
+- de haut en bas | C’est l’erreur habituelle.
+- de gauche à droite | Les lignes sont l’une sur l’autre.
+- au hasard | Il y a une règle.
+= La 1re ligne est en bas.
+
+? 2 alterations | Que fait un dièse (♯) ?
++ il monte la note d’un demi-ton
+- il la baisse | C’est le bémol.
+- il l’annule | C’est le bécarre qui annule.
+- il la double | Il change la hauteur.
+= Fa♯ est plus haut que fa.
+
+? 2 alterations | Que fait un bémol (♭) ?
++ il baisse la note d’un demi-ton
+- il la monte | C’est le dièse.
+- il l’allonge | C’est le point.
+- il la répète | Il change la hauteur.
+= Si♭ est plus bas que si.
+
+? 2 tons | Entre quelles notes n’y a-t-il qu’un demi-ton ?
++ mi et fa
+- do et ré | Il y a un ton.
+- sol et la | Il y a un ton.
+- la et si | Il y a un ton.
+= Et aussi entre si et do.
+
+? 2 lettres | Dans la notation avec des lettres, que désigne A ?
++ la
+- do | C’est C.
+- sol | C’est G.
+- si | C’est B.
+= A, B, C… commencent au la.
+
+? 2 lettres | Quel accord est noté C ?
++ do majeur
+- la mineur | C’est Am.
+- sol majeur | C’est G.
+- fa majeur | C’est F.
+= C est la note do.
+
+? 2 retenir | Quelles notes sont sur les lignes, de bas en haut ?
++ mi, sol, si, ré, fa
+- fa, la, do, mi | Elles sont dans les interlignes.
+- do, ré, mi, fa, sol | Elles se suivent, ligne et interligne.
+- la, si, do, ré, mi | Elles se suivent.
+= Les interlignes : fa, la, do, mi.
+
+? 3 mots | Combien y a-t-il de tons de do à do, à l’octave ?
+N 6
+= \(1 + 1 + \dfrac12 + 1 + 1 + 1 + \dfrac12 = 6\).
+
+? 3 alterations | Fa♯ et sol♭ sont, sur un piano :
++ la même touche
+- deux touches éloignées | C’est la touche entre fa et sol.
+- deux touches blanches | C’est une touche noire.
+- absentes | On peut les jouer.
+= Deux noms pour un même son.
+
+@chapitre rythme | Le rythme | fiches/quatrieme-education-musicale/rythme.html | fiches/quatrieme-education-musicale/rythme.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion figures | Les figures | Les figures
+@notion mesures | Les mesures | 2. Les mesures simples
+@notion frapper | Frapper le rythme | 3. Frapper le rythme
+@notion poly | Plusieurs rythmes ensemble | 4. Polyrythmie
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce que la pulsation ?
++ le battement régulier de la musique
+- la note la plus aiguë | C’est une question de hauteur.
+- le nom du chanteur | Ce n’est pas le sujet.
+- la fin du morceau | Ce n’est pas le sujet.
+= On la frappe avec le pied.
+
+? 1 figures | Combien de temps dure une noire ?
+N 1
+= C’est notre unité.
+
+? 1 figures | Combien de temps dure une blanche ?
+N 2
+= Elle vaut deux noires.
+
+? 1 figures | Combien de temps dure une ronde ?
+N 4
+= Elle vaut quatre noires.
+
+? 2 figures | Combien de croches faut-il pour faire une noire ?
+N 2
+= Une croche vaut un demi-temps.
+
+? 2 retenir | Une blanche pointée dure combien de temps ?
+N 3
+= \(2 + 1 = 3\) : le point ajoute la moitié.
+
+? 2 mesures | Dans une mesure à 3/4, combien y a-t-il de temps ?
+N 3
+= C’est la mesure de la valse.
+
+? 2 figures | Quel silence dure un temps ?
++ le soupir
+- la pause | Elle dure quatre temps.
+- la demi-pause | Elle dure deux temps.
+- le demi-soupir | Il dure un demi-temps.
+= Il correspond à la noire.
+
+? 2 pieges | Qu’est-ce que le tempo ?
++ la vitesse de la pulsation
+- la suite des durées | C’est le rythme.
+- le volume | C’est l’intensité.
+- la mélodie | C’est la suite des hauteurs.
+= Lent, modéré ou rapide.
+
+? 2 poly | Dans un groupe de sabar, chaque tambour :
++ joue son propre rythme
+- joue exactement comme les autres | Les rythmes se superposent.
+- se tait | Tous participent.
+- joue une mélodie de piano | Ce sont des rythmes.
+= C’est la polyrythmie.
+
+? 3 mesures | Une mesure à 4/4 contient une blanche et une noire. Combien de temps manque-t-il ?
+N 1
+= \(4 - 2 - 1 = 1\).
+
+? 3 frapper | On dit « ta ti-ti ta ta ». Combien de sons frappe-t-on ?
+N 5
+= \(1 + 2 + 1 + 1 = 5\), en quatre temps.
+
+@chapitre gammes | Gammes et intervalles | fiches/quatrieme-education-musicale/gammes-intervalles.html | fiches/quatrieme-education-musicale/gammes-intervalles.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion intervalles | Les intervalles | Les intervalles
+@notion majeur | Majeur et mineur | 2. Majeur et mineur
+@notion accords | Les accords | 3. Accords
+@notion ici | Les gammes d’ici | 4. Les gammes d’ici
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce qu’une gamme ?
++ une suite de notes en ordre
+- un silence | Elle contient des sons.
+- un tambour | C’est une suite de notes.
+- un seul son | Il y en a plusieurs.
+= Do, ré, mi, fa, sol, la, si, do.
+
+? 1 intervalles | Comment s’appelle la distance de do au do suivant ?
++ une octave
+- une tierce | C’est do–mi.
+- une quinte | C’est do–sol.
+- une seconde | C’est do–ré.
+= « Octave » : huit notes.
+
+? 1 retenir | Combien de sons a une gamme pentatonique ?
+N 5
+= « Penta » veut dire cinq.
+
+? 1 retenir | Quelles sont les notes de l’accord de do majeur ?
++ do, mi, sol
+- do, ré, mi | Elles se suivent, ce n’est pas l’accord.
+- fa, la, do | C’est fa majeur.
+- la, do, mi | C’est la mineur.
+= La 1re, la 3e et la 5e.
+
+? 2 pieges | Do–mi est :
++ une tierce
+- une seconde | On compte do, ré, mi : trois.
+- une quarte | C’est do–fa.
+- une octave | C’est do–do.
+= On compte les deux notes du bout.
+
+? 2 intervalles | Do–sol est :
++ une quinte
+- une tierce | C’est do–mi.
+- une quarte | C’est do–fa.
+- une sixte | C’est do–la.
+= Do, ré, mi, fa, sol : cinq.
+
+? 2 intervalles | Ré–fa est :
++ une tierce
+- une seconde | C’est ré–mi.
+- une quarte | C’est ré–sol.
+- une quinte | C’est ré–la.
+= Ré, mi, fa : trois.
+
+? 2 accords | Quelles sont les notes de l’accord de sol majeur ?
++ sol, si, ré
+- sol, la, si | Elles se suivent.
+- do, mi, sol | C’est do majeur.
+- mi, sol, si | C’est mi mineur.
+= On saute une note à chaque fois.
+
+? 2 ici | Combien de cordes a en général la kora ?
+N 21
+= Elle peut être accordée de plusieurs façons.
+
+? 2 majeur | Quelle note change entre do majeur et do mineur ?
++ le mi, qui devient mi bémol
+- le do | Il reste le même.
+- le sol | Il reste le même.
+- aucune | La tierce change.
+= C’est la tierce qui fait la différence.
+
+? 3 pieges | Une chanson en majeur est-elle toujours gaie ?
++ non, le tempo et les paroles comptent aussi
+- oui, toujours | C’est une impression, pas une règle.
+- oui, si elle est lente | Lente, elle peut être triste.
+- non, elle est toujours triste | Ce n’est pas une règle.
+= Ce n’est qu’une tendance.
+
+? 3 accords | Quelles sont les notes de l’accord de la mineur ?
++ la, do, mi
+- la, si, do | Elles se suivent.
+- fa, la, do | C’est fa majeur.
+- ré, fa, la | C’est ré mineur.
+= La, puis on saute une note : do, puis mi.
+
+@chapitre instruments | Les instruments | fiches/quatrieme-education-musicale/instruments.html | fiches/quatrieme-education-musicale/instruments.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion ici | Les instruments d’ici | 2. Les instruments d’ici
+@notion orchestre | L’orchestre symphonique | 3. L’orchestre symphonique
+@notion voix | Les voix | 4. Les voix
+@notion fabriquer | Fabriquer un instrument | 5. Fabriquer un instrument
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 ici | Lequel est un instrument à cordes ?
++ la kora
+- le sabar | C’est un tambour.
+- le balafon | On frappe des lames de bois.
+- la flûte peule | On souffle dedans.
+= Ses cordes sont pincées à deux mains.
+
+? 1 ici | De quoi est fait le balafon ?
++ de lames de bois sur des calebasses
+- de cordes | C’est la kora ou le xalam.
+- d’une peau tendue | C’est un tambour.
+- d’un tube de roseau | C’est une flûte.
+= On le joue avec des baguettes.
+
+? 1 ici | Comment joue-t-on le sabar ?
++ avec une main et une baguette
+- avec un archet | C’est le riti.
+- en soufflant | C’est la flûte.
+- avec les pieds | On utilise les mains.
+= C’est une famille de tambours.
+
+? 1 voix | Quelle est la voix d’homme la plus grave ?
++ la basse
+- le ténor | C’est la plus aiguë chez l’homme.
+- le soprano | C’est une voix aiguë de femme ou d’enfant.
+- le baryton | Il est entre les deux.
+= Ténor, baryton, basse.
+
+? 2 ici | Combien de cordes a le riti ?
+N 1
+= C’est une vièle que l’on frotte avec un archet.
+
+? 2 ici | Quel tambour se tient sous le bras et « parle » ?
++ le tama
+- le djembé | Il se joue à deux mains.
+- le bougarabou | On en joue plusieurs à la fois.
+- le sabar | Il se pose devant soi.
+= On serre les cordes pour changer la hauteur.
+
+? 2 retenir | Dans quelle famille classe-t-on un instrument dont une peau vibre ?
++ les membranophones
+- les cordophones | Ce sont les cordes.
+- les aérophones | C’est l’air.
+- les électrophones | Ils utilisent l’électricité.
+= Membrane : peau.
+
+? 2 orchestre | Lequel est un cuivre ?
++ la trompette
+- le violon | C’est une corde.
+- la clarinette | C’est un bois.
+- la timbale | C’est une percussion.
+= Avec le cor, le trombone et le tuba.
+
+? 2 voix | Que veut dire « a cappella » ?
++ sans instrument
+- très fort | C’est une nuance.
+- avec un tambour | Il n’y a pas d’instrument.
+- en dansant | Il s’agit de la voix seule.
+= On n’entend que les voix.
+
+? 2 fabriquer | Dans une flûte de Pan, quel tube donne le son le plus aigu ?
++ le plus court
+- le plus long | Il donne le plus grave.
+- le plus lourd | C’est la longueur qui compte.
+- le plus coloré | La couleur ne change rien.
+= Plus court, plus aigu.
+
+? 3 orchestre | Le saxophone est en métal. Pourquoi est-ce un « bois » ?
++ le son vient d’une anche en roseau
+- il est peint en marron | La couleur ne compte pas.
+- il flotte | Ce n’est pas la raison.
+- c’est une erreur | C’est bien sa famille.
+= On classe selon la façon de produire le son.
+
+? 3 pieges | La kora est-elle une guitare ?
++ non, c’est une harpe-luth
+- oui, une petite | La forme et le jeu sont différents.
+- oui, une guitare en bois | La forme et le jeu sont différents.
+- non, c’est un tambour | Elle a des cordes.
+= Sa caisse est une grande demi-calebasse.
+
+@chapitre genres | Genres et musiciens | fiches/quatrieme-education-musicale/genres-musiciens.html | fiches/quatrieme-education-musicale/genres-musiciens.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion traditionnelles | Musiques traditionnelles | 1. Musiques traditionnelles
+@notion musiciens | Musiciens sénégalais | 2. Musiciens sénégalais
+@notion ameriques | De l’Afrique aux Amériques | 3. De l’Afrique aux Amériques
+@notion europe | Musique savante européenne | 4. Musique savante européenne
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 musiciens | Quel chanteur a fait connaître le mbalax dans le monde ?
++ Youssou Ndour
+- Bob Marley | Il chantait du reggae.
+- Mozart | C’est un compositeur autrichien.
+- Fela Kuti | Il jouait l’afrobeat.
+= Un musicien sénégalais.
+
+? 1 retenir | Comment se transmet la musique traditionnelle ?
++ oralement
+- seulement par des livres | On l’apprend en écoutant.
+- par la télévision | Elle est bien plus ancienne.
+- elle ne se transmet pas | Les griots la transmettent.
+= De génération en génération.
+
+? 1 ameriques | De quel pays venait Bob Marley ?
++ de la Jamaïque
+- du Sénégal | Il venait des Caraïbes.
+- du Mali | C’est le pays d’Ali Farka Touré.
+- de la France | Il venait des Caraïbes.
+= Le pays du reggae.
+
+? 1 mots | Dans une chanson, quelle partie revient plusieurs fois ?
++ le refrain
+- le couplet | Ses paroles changent.
+- le titre | Il est écrit, pas répété.
+- l’introduction | Elle est au début.
+= Tout le monde le reprend.
+
+? 2 traditionnelles | De quel peuple vient surtout la tradition de la kora ?
++ des Mandingues
+- des Sérères | Ils ont le riti, par exemple.
+- des Lébous | Ils jouent le sabar.
+- des Diolas | Ils ont le bougarabou et l’ekonting.
+= Elle accompagne l’épopée de Soundiata.
+
+? 2 musiciens | Qui était Doudou Ndiaye Rose ?
++ un grand maître des tambours
+- un joueur de piano | Il jouait des percussions.
+- un footballeur | C’était un musicien.
+- un peintre | C’était un musicien.
+= Il dirigeait des dizaines de batteurs.
+
+? 2 ameriques | Laquelle est née parmi les Africains-Américains ?
++ le blues
+- la valse | Elle vient d’Europe.
+- la musique baroque | Elle vient d’Europe.
+- le mbalax | Il vient du Sénégal.
+= Avec le jazz et le gospel.
+
+? 2 mots | Un soliste chante, le chœur répond. Comment s’appelle ce chant ?
++ un chant responsorial
+- un solo | Il n’y aurait qu’une personne.
+- un silence | On chante.
+- un canon | On y chante la même mélodie avec un décalage.
+= Très courant en Afrique.
+
+? 2 traditionnelles | Qu’est-ce que le pekaan ?
++ les chants des pêcheurs du Fouta
+- une danse de Dakar | Il vient du fleuve.
+- un tambour | C’est un chant.
+- un plat de poisson | C’est un chant.
+= Il raconte les épopées du fleuve.
+
+? 2 europe | Quel compositeur est de l’époque classique ?
++ Mozart
+- Bach | Il est baroque.
+- Chopin | Il est romantique.
+- Debussy | Il est plus récent.
+= De 1750 à 1820 environ.
+
+? 3 pieges | Quelle est la différence entre le mbalax et le sabar ?
++ le mbalax est un genre de musique, le sabar un tambour et une danse
+- c’est la même chose | Le mbalax utilise les rythmes du sabar.
+- le sabar est un chanteur | C’est un tambour.
+- le mbalax est un instrument | C’est un genre.
+= Le mbalax est né des rythmes du sabar.
+
+? 3 pieges | Quel avis sur une chanson est le mieux expliqué ?
++ « J’aime le début calme, car il prépare l’entrée des tambours. »
+- « C’est bien. » | On ne sait pas pourquoi.
+- « J’aime. » | On ne sait pas pourquoi.
+- « Mon ami l’aime. » | Ce n’est pas une raison musicale.
+= On donne une raison tirée de la musique.
+
+@chapitre chanter | Chanter et créer | fiches/quatrieme-education-musicale/chanter-creer.html | fiches/quatrieme-education-musicale/chanter-creer.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion echauffement | L’échauffement | 1. Échauffement
+@notion hymne | L’hymne national | 2. L’hymne national
+@notion ensemble | Jouer ensemble | 3. Jouer ensemble
+@notion droits | Droits d’auteur | 5. Droits d’auteur
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 echauffement | Que fait-on avant de chanter ?
++ on échauffe sa voix
+- on crie | On abîme sa voix.
+- on mange beaucoup | On respire moins bien.
+- on court dix minutes | Ce n’est pas l’échauffement de la voix.
+= Doucement, pendant quelques minutes.
+
+? 1 hymne | Comment se tient-on pendant l’hymne national ?
++ debout et immobile
+- assis | On se lève.
+- en dansant | On reste immobile.
+- en parlant | On chante ou on se tait.
+= C’est un signe de respect.
+
+? 1 hymne | Qui a composé la musique de l’hymne du Sénégal ?
++ Herbert Pepper
+- Senghor | Il a écrit les paroles.
+- Mozart | Il a vécu bien avant.
+- Youssou Ndour | Il est né un an avant l’indépendance.
+= Adopté en 1960.
+
+? 1 ensemble | Dans un groupe, que faut-il faire tout le temps ?
++ écouter les autres
+- jouer le plus fort possible | On couvre les autres.
+- jouer plus vite que les autres | On perd le tempo.
+- fermer les oreilles | On ne peut pas rester ensemble.
+= Pour garder le même tempo.
+
+? 2 retenir | Qu’est-ce qu’un canon ?
++ la même mélodie chantée avec un décalage
+- une chanson triste | Le mot ne dit pas l’humeur.
+- un coup de tambour | C’est une façon de chanter.
+- un solo | Il faut plusieurs groupes.
+= Un groupe commence, l’autre le suit.
+
+? 2 pieges | Comment respire-t-on pour bien chanter ?
++ par le ventre, sans lever les épaules
+- en levant les épaules | C’est l’erreur habituelle.
+- sans respirer | On n’aurait plus d’air.
+- très vite | On s’essouffle.
+= Le ventre se gonfle.
+
+? 2 mots | Que veut dire « chanter juste » ?
++ chanter à la bonne hauteur
+- chanter vite | C’est le tempo.
+- chanter fort | C’est l’intensité.
+- chanter debout | C’est la posture.
+= C’est la justesse.
+
+? 2 mots | Qu’est-ce qu’un ostinato ?
++ un motif qui se répète sans arrêt
+- un grand chanteur | C’est un motif.
+- une note fausse | C’est un motif.
+- un instrument | C’est un motif.
+= Il sert souvent d’accompagnement.
+
+? 2 droits | Au Sénégal, quelle société gère les droits d’auteur ?
++ la SODAV
+- la SENELEC | Elle s’occupe de l’électricité.
+- l’ANSD | Elle fait les statistiques.
+- la BCEAO | C’est la banque centrale.
+= Elle aide les artistes à être payés.
+
+? 2 ensemble | À quoi sert le chef de chœur ?
++ à donner le départ, les nuances et l’arrêt
+- à vendre les billets | Ce n’est pas son rôle.
+- à chanter tout seul | Il dirige.
+- à ranger les chaises | Ce n’est pas son rôle.
+= On le regarde.
+
+? 3 droits | Un voisin copie et vend le disque d’un artiste sans demander. Pourquoi est-ce une faute ?
++ il prend le travail de l’artiste sans le payer
+- le disque est trop vieux | Ce n’est pas la raison.
+- il vend trop cher | Le problème est l’autorisation.
+- ce n’en est pas une | C’est du piratage.
+= Une œuvre appartient à son créateur.
+
+? 3 ensemble | Pendant un solo de voix, comment jouent les tambours ?
++ plus doucement
+- plus fort | On n’entendrait plus la voix.
+- plus vite | Le tempo doit rester le même.
+- n’importe comment | On accompagne le soliste.
+= La voix doit rester au premier plan.

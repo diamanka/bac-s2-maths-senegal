@@ -1,0 +1,750 @@
+# Quiz de la page simulation/ – Quatrième, portugais. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-portugais
+@classe Quatrième
+@matiere Portugais
+
+@chapitre apresentar | Se présenter | fiches/quatrieme-portugais/apresentar-se.html | fiches/quatrieme-portugais/apresentar-se.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Vocabulário
+@notion prononcer | Prononcer | 1. Prononciation
+@notion verbes | Ser et ter | 3. Ser et ter
+@notion monde | Le portugais dans le monde | 4. Le portugais dans le monde
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire « bom dia » ?
++ bonjour, le matin
+- bonsoir | C’est « boa noite ».
+- au revoir | C’est « adeus ».
+- merci | C’est « obrigado ».
+= L’après-midi : « boa tarde ».
+
+? 1 mots | Que veut dire « por favor » ?
++ s’il te plaît
+- pardon | C’est « desculpe ».
+- de rien | C’est « de nada ».
+- enchanté | C’est « muito prazer ».
+= Un mot de politesse.
+
+? 1 monde | Dans quel pays voisin du Sénégal le portugais est-il la langue officielle ?
++ la Guinée-Bissau
+- la Gambie | C’est l’anglais.
+- le Mali | On n’y parle pas portugais.
+- la Mauritanie | C’est l’arabe.
+= Sa capitale est Bissau.
+
+? 1 verbes | Complétez : « Eu … do Senegal. » (ser)
++ sou
+- és | C’est la forme de « tu ».
+- é | C’est la forme de « ele ».
+- são | C’est la forme de « eles ».
+= Sou, és, é, somos, são.
+
+? 2 pieges | Awa est une fille. Comment dit-elle « merci » ?
++ obrigada
+- obrigado | C’est pour un garçon.
+- obrigados | C’est un pluriel masculin.
+- de nada | C’est « de rien ».
+= Le mot s’accorde avec la personne qui parle.
+
+? 2 pieges | Comment dit-on « J’ai 14 ans » ?
++ Tenho catorze anos.
+- Sou catorze anos. | On utilise « ter ».
+- Estou catorze anos. | On utilise « ter ».
+- Há catorze anos. | Cela veut dire « il y a 14 ans ».
+= Comme en français : avoir.
+
+? 2 prononcer | Comment se prononce « nh » dans « senhor » ?
++ comme « gn »
+- comme « n » | C’est un son mouillé.
+- comme « r » | C’est un son mouillé.
+- il est muet | On l’entend.
+= Comme dans « montagne ».
+
+? 2 prononcer | Dans « pão » (pain), la voyelle est :
++ nasale
+- muette | On l’entend.
+- identique à « o » | L’air passe par le nez.
+- identique à « i » | L’air passe par le nez.
+= Le tilde (~) l’indique.
+
+? 2 verbes | Complétez : « Tu … irmãos? » (ter)
++ tens
+- tem | C’est la forme de « ele ».
+- tenho | C’est la forme de « eu ».
+- têm | C’est la forme de « eles ».
+= As-tu des frères ?
+
+? 2 retenir | Que veut dire « Moro em Ziguinchor » ?
++ j’habite à Ziguinchor
+- je viens de Ziguinchor | C’est « sou de Ziguinchor ».
+- je vais à Ziguinchor | C’est « vou a Ziguinchor ».
+- j’aime Ziguinchor | C’est « gosto de Ziguinchor ».
+= Morar : habiter.
+
+? 3 pieges | Quelle question est correcte au Portugal ?
++ Como te chamas?
+- Como chamas-te? | Après « como », le pronom passe devant.
+- Como chamas tu te? | L’ordre est faux.
+- Te como chamas? | L’ordre est faux.
+= Un mot interrogatif attire le pronom.
+
+? 3 retenir | À une dame que l’on ne connaît pas, comment demande-t-on son nom ?
++ Como se chama a senhora?
+- Como te chamas? | C’est pour un ami.
+- Como me chamo? | On parle de soi.
+- Como se chamam? | On parle à plusieurs personnes.
+= O senhor / a senhora : forme de respect.
+
+@chapitre escola | L’école et les articles | fiches/quatrieme-portugais/escola-artigos.html | fiches/quatrieme-portugais/escola-artigos.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion classe | En classe | Na sala de aula
+@notion contractions | Les contractions | 1. Les contractions
+@notion pluriel | Le pluriel | 2. Le pluriel
+@notion possessifs | Les possessifs | 3. Les possessifs
+@notion jours | Jours et matières | 4. Dias e disciplinas
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 classe | Que veut dire « a caneta » ?
++ le stylo
+- le crayon | C’est « o lápis ».
+- la chaise | C’est « a cadeira ».
+- le cahier | C’est « o caderno ».
+= On écrit avec.
+
+? 1 jours | Quel jour est « segunda-feira » ?
++ lundi
+- dimanche | C’est « domingo ».
+- mardi | C’est « terça-feira ».
+- vendredi | C’est « sexta-feira ».
+= « Segunda » : la deuxième.
+
+? 1 retenir | Complétez : « … livro » (le livre)
++ o
+- a | C’est le féminin.
+- os | C’est le pluriel.
+- um | C’est « un livre ».
+= O livro, a mesa.
+
+? 1 classe | Que veut dire « a janela » ?
++ la fenêtre
+- la porte | C’est « a porta ».
+- le tableau | C’est « o quadro ».
+- la table | C’est « a mesa ».
+= Dans la salle de classe.
+
+? 2 contractions | Complétez : « Estou … escola. » (em + a)
++ na
+- em a | La contraction est obligatoire.
+- no | « Escola » est féminin.
+- da | C’est de + a.
+= Em + a = na.
+
+? 2 contractions | Complétez : « o livro … professor » (de + o)
++ do
+- da | « Professor » est masculin.
+- de o | La contraction est obligatoire.
+- no | C’est em + o.
+= De + o = do.
+
+? 2 pluriel | Quel est le pluriel de « lição » ?
++ lições
+- liçãos | Ce mot fait -ões.
+- liçães | Ce mot fait -ões.
+- liçãoes | On change toute la fin.
+= -ão → -ões, le plus souvent.
+
+? 2 pluriel | Quel est le pluriel de « jornal » ?
++ jornais
+- jornales | -al devient -ais.
+- jornals | -al devient -ais.
+- jornões | C’est pour -ão.
+= -al → -ais.
+
+? 2 possessifs | Complétez : « … mesa » (ma table)
++ a minha
+- o meu | « Mesa » est féminin.
+- a meu | Le possessif s’accorde.
+- as minhas | Le mot est au singulier.
+= Article + possessif, au Portugal.
+
+? 2 pieges | Quel article met-on devant « problema » ?
++ o
+- a | Le mot est masculin, malgré le -a.
+- as | Le mot est au singulier.
+- uma | Le mot est masculin.
+= Comme « o dia ».
+
+? 3 contractions | Que veut dire « Vou à escola » ? Pourquoi « à » ?
++ je vais à l’école ; c’est a + a
+- je suis à l’école ; c’est em + a | Ce serait « na ».
+- je viens de l’école ; c’est de + a | Ce serait « da ».
+- je passe par l’école ; c’est por + a | Ce serait « pela ».
+= L’accent marque la contraction.
+
+? 3 possessifs | « A sua caneta » peut vouloir dire :
++ son stylo ou votre stylo
+- mon stylo | C’est « a minha ».
+- ton stylo, entre amis | C’est « a tua ».
+- nos stylos | C’est « as nossas ».
+= Il s’accorde avec la chose, pas avec la personne.
+
+@chapitre familia | Famille, ser et estar | fiches/quatrieme-portugais/familia-ser-estar.html | fiches/quatrieme-portugais/familia-ser-estar.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion famille | La famille | A família
+@notion estar | Estar et ficar | 1. Estar et ficar
+@notion decrire | Décrire | 2. Descrever
+@notion comparer | Comparer | 3. Comparer
+@notion maison | La maison | 4. Descrever a casa e o bairro
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 famille | Que veut dire « a irmã » ?
++ la sœur
+- la mère | C’est « a mãe ».
+- la tante | C’est « a tia ».
+- la fille | C’est « a filha ».
+= Le frère : o irmão.
+
+? 1 decrire | De quelle couleur est « vermelho » ?
++ rouge
+- vert | C’est « verde ».
+- noir | C’est « preto ».
+- jaune | C’est « amarelo ».
+= Um livro vermelho.
+
+? 1 estar | Complétez : « Eu … contente. » (estar)
++ estou
+- está | C’est la forme de « ele ».
+- estás | C’est la forme de « tu ».
+- estão | C’est la forme de « eles ».
+= Je suis content.
+
+? 1 retenir | Que veut dire « há » ?
++ il y a
+- il est | C’est « é » ou « está ».
+- il a | C’est « tem ».
+- il va | C’est « vai ».
+= Há dois quartos na casa.
+
+? 2 retenir | Complétez : « A minha mãe … comerciante. »
++ é
+- está | Pour un métier, on utilise « ser ».
+- fica | « Ficar » situe un lieu.
+- há | On décrit une personne.
+= Identité : ser.
+
+? 2 estar | Au Portugal, comment dit-on « Je suis en train d’étudier » ?
++ Estou a estudar.
+- Sou a estudar. | On utilise « estar ».
+- Estou estudar. | Il manque « a ».
+- Tenho a estudar. | On utilise « estar ».
+= Au Brésil : « Estou estudando ».
+
+? 2 pieges | Quel est le comparatif de « bom » ?
++ melhor
+- mais bom | Il est irrégulier.
+- bomer | Cette forme n’existe pas.
+- pior | C’est le comparatif de « mau ».
+= Bom, melhor ; mau, pior.
+
+? 2 comparer | Complétez : « O Pedro é … alto como o Rui. »
++ tão
+- mais | « Mais » va avec « do que ».
+- muito | « Muito » ne compare pas.
+- menos | « Menos » va avec « do que ».
+= Tão … como : aussi … que.
+
+? 2 maison | « Onde está o livro? » Que répond-on ?
++ Está em cima da mesa.
+- É pequeno. | On décrit le livre.
+- São três horas. | On donne l’heure.
+- Chamo-me João. | On donne son nom.
+= Em cima de : sur.
+
+? 2 decrire | Complétez : « uma menina … » (grande de taille)
++ alta
+- alto | « Menina » est féminin.
+- altas | Il n’y a qu’une fille.
+- altos | « Menina » est féminin singulier.
+= L’adjectif s’accorde.
+
+? 3 pieges | Que veut dire « os pais » ?
++ les parents, le père et la mère
+- les pays | C’est « os países ».
+- les cousins | C’est « os primos ».
+- toute la famille | C’est « os parentes » ou « a família ».
+= Faux ami avec « parentes ».
+
+? 3 pieges | Quelle est la différence entre « avô » et « avó » ?
++ grand-père / grand-mère
+- grand-mère / grand-père | C’est l’inverse.
+- oncle / tante | C’est « tio / tia ».
+- aucune | L’accent change le mot.
+= « ô » fermé, « ó » ouvert.
+
+@chapitre rotina | Le présent et la journée | fiches/quatrieme-portugais/presente-rotina.html | fiches/quatrieme-portugais/presente-rotina.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion regulier | Le présent régulier | 1. Le présent régulier
+@notion irreguliers | Les irréguliers | 2. Les irréguliers
+@notion heures | L’heure | 3. As horas
+@notion journee | Ma journée | 4. O meu dia
+@notion obligation | Obligation et intention | 5. Obligation et intention
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 regulier | Complétez : « Eu … português. » (falar)
++ falo
+- falas | C’est la forme de « tu ».
+- fala | C’est la forme de « ele ».
+- falam | C’est la forme de « eles ».
+= Avec « eu », on finit par -o.
+
+? 1 irreguliers | Complétez : « Nós … à escola. » (ir)
++ vamos
+- vou | C’est la forme de « eu ».
+- vão | C’est la forme de « eles ».
+- vais | C’est la forme de « tu ».
+= Nous allons à l’école.
+
+? 1 journee | Que veut dire « Levanto-me às seis horas » ?
++ je me lève à six heures
+- je me couche à six heures | C’est « deito-me ».
+- je mange à six heures | C’est « como ».
+- il est six heures | C’est « são seis horas ».
+= Levantar-se : se lever.
+
+? 1 heures | Quelle heure est-il : « São seis e meia » ?
++ 6 h 30
+- 6 h 15 | C’est « seis e um quarto ».
+- 5 h 30 | C’est « cinco e meia ».
+- 7 h | C’est « sete horas ».
+= Meia : demie.
+
+? 2 pieges | Complétez : « Gosto … futebol. »
++ do
+- o | « Gostar » est suivi de « de ».
+- ao | « Gostar » est suivi de « de ».
+- no | « Gostar » est suivi de « de ».
+= Gostar de + o = do.
+
+? 2 regulier | Complétez : « Eles … cedo. » (partir)
++ partem
+- partam | C’est le subjonctif.
+- partimos | C’est la forme de « nós ».
+- parte | C’est la forme de « ele ».
+= -ir → -em.
+
+? 2 irreguliers | Complétez : « Eu … os trabalhos de casa. » (fazer)
++ faço
+- fazo | Le verbe est irrégulier.
+- faz | C’est la forme de « ele ».
+- fazes | C’est la forme de « tu ».
+= Je fais mes devoirs.
+
+? 2 heures | Comment dit-on « Il est une heure » ?
++ É uma hora.
+- São uma hora. | « Uma » est au singulier.
+- É um hora. | « Hora » est féminin.
+- Está uma hora. | L’heure se dit avec « ser ».
+= À partir de deux : « São duas horas ».
+
+? 2 obligation | Que veut dire « Tenho de estudar » ?
++ je dois étudier
+- j’ai étudié | C’est « estudei ».
+- j’aime étudier | C’est « gosto de estudar ».
+- je vais étudier | C’est « vou estudar ».
+= Ter de + infinitif.
+
+? 2 pieges | Comment dit-on « Je vais manger » ?
++ Vou comer.
+- Vou a comer. | Pas de « a » en portugais.
+- Vou como. | Il faut l’infinitif.
+- Vai comer. | C’est « il va manger ».
+= Ir + infinitif, sans préposition.
+
+? 3 retenir | Au Portugal, comment dit-on « Je ne me lève pas tôt » ?
++ Não me levanto cedo.
+- Não levanto-me cedo. | « Não » attire le pronom devant le verbe.
+- Me não levanto cedo. | L’ordre est faux.
+- Levanto-me não cedo. | « Não » vient en premier.
+= Levanto-me, mais não me levanto.
+
+? 3 pieges | Sur une porte, on lit « PUXE ». Que faites-vous ?
++ vous tirez
+- vous poussez | C’est « empurre ».
+- vous sonnez | C’est « toque ».
+- vous partez | Le verbe est « puxar ».
+= Faux ami : puxar veut dire « tirer ».
+
+@chapitre cidade | La ville et les achats | fiches/quatrieme-portugais/cidade-compras.html | fiches/quatrieme-portugais/cidade-compras.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Vocabulário
+@notion chemin | Indiquer le chemin | 1. Indicar o caminho
+@notion marche | Au marché | 2. No mercado
+@notion pronoms | Les pronoms | 3. Pronoms compléments
+@notion restaurant | Au restaurant | 5. No restaurante: pedir, escolher, pagar
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire « a loja » ?
++ le magasin
+- la rue | C’est « a rua ».
+- la poste | C’est « os correios ».
+- l’argent | C’est « o dinheiro ».
+= On y achète des choses.
+
+? 1 marche | Que veut dire « o peixe » ?
++ le poisson
+- la viande | C’est « a carne ».
+- le pain | C’est « o pão ».
+- le riz | C’est « o arroz ».
+= Arroz com peixe : riz au poisson.
+
+? 1 mots | Quel est le contraire de « caro » ?
++ barato
+- longe | C’est « loin ».
+- grande | C’est « grand ».
+- velho | C’est « vieux ».
+= Cher / bon marché.
+
+? 1 chemin | Que veut dire « à direita » ?
++ à droite
+- à gauche | C’est « à esquerda ».
+- tout droit | C’est « em frente ».
+- à côté | C’est « ao lado ».
+= Vire à direita : tournez à droite.
+
+? 2 pieges | Complétez : « Quanto … os tomates? »
++ custam
+- custa | « Os tomates » est au pluriel.
+- custas | C’est la forme de « tu ».
+- custo | C’est la forme de « eu ».
+= Singulier : Quanto custa?
+
+? 2 retenir | Comment demande-t-on poliment un kilo d’oranges ?
++ Queria um quilo de laranjas.
+- Dá laranjas! | Ce n’est pas poli.
+- Onde ficam as laranjas? | On demande un lieu.
+- Gosto de laranjas. | On parle de ses goûts.
+= Queria : je voudrais.
+
+? 2 pieges | Comment dit-on « en voiture » ?
++ de carro
+- em carro | Le moyen de transport se dit avec « de ».
+- a carro | Seul « a pé » prend « a ».
+- por carro | On utilise « de ».
+= De carro, de autocarro, mais a pé.
+
+? 2 restaurant | Riz : 1 500 F. Eau : 200 F. « Quanto é tudo? » Combien, en francs ?
+N 1700
+= Mil e setecentos francos.
+
+? 2 pronoms | Remplacez, au Portugal : « Compro o livro. »
++ Compro-o.
+- O compro. | Dans une phrase simple, le pronom vient après.
+- Compro-a. | « Livro » est masculin.
+- Compro-lhe. | C’est un COI.
+= Avec un trait d’union.
+
+? 2 mots | Au Portugal, que veut dire « o autocarro » ?
++ le bus
+- la voiture | C’est « o carro ».
+- le train | C’est « o comboio ».
+- le bateau | C’est « o barco ».
+= Au Brésil : « ônibus ».
+
+? 3 pronoms | Mettez à la forme négative : « Compro-o. »
++ Não o compro.
+- Não compro-o. | « Não » attire le pronom devant.
+- O não compro. | « Não » vient en premier.
+- Compro não o. | « Não » vient en premier.
+= Pronom devant le verbe après « não ».
+
+? 3 pieges | Que veut dire « esquisito » ?
++ bizarre
+- exquis | C’est un faux ami.
+- petit | Ce n’est pas le sens.
+- cher | C’est « caro ».
+= Pour un bon plat, on dit « delicioso ».
+
+@chapitre passado | Le passé | fiches/quatrieme-portugais/passado.html | fiches/quatrieme-portugais/passado.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion simple | Le passé simple | 1. Le passé simple portugais
+@notion imparfait | L’imparfait | 2. L’imparfait
+@notion souvenir | Un souvenir | 3. Uma recordação
+@notion ilya | Il y a… | 4. Il y a…
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Que veut dire « ontem » ?
++ hier
+- demain | C’est « amanhã ».
+- aujourd’hui | C’est « hoje ».
+- toujours | C’est « sempre ».
+= Ontem comi peixe.
+
+? 1 simple | Que veut dire « Comi peixe » ?
++ j’ai mangé du poisson
+- je mange du poisson | C’est « como peixe ».
+- je mangerai du poisson | C’est « comerei peixe ».
+- il mange du poisson | C’est « come peixe ».
+= Comer, au passé : eu comi.
+
+? 1 simple | Complétez : « Eu … com ela ontem. » (falar)
++ falei
+- falo | C’est le présent.
+- falava | C’est l’imparfait.
+- falou | C’est la forme de « ele ».
+= -ar → -ei.
+
+? 1 imparfait | Complétez : « Antigamente eu … em Kolda. » (morar)
++ morava
+- moro | C’est le présent.
+- morei | Une habitude se dit à l’imparfait.
+- morarei | C’est le futur.
+= J’habitais.
+
+? 2 simple | Complétez : « Ontem eu … ao mercado. » (ir)
++ fui
+- ia | C’est une action d’un seul jour.
+- vou | C’est le présent.
+- foi | C’est la forme de « ele ».
+= Je suis allé au marché.
+
+? 2 simple | Complétez : « Eles … arroz. » (comer, passé simple)
++ comeram
+- comem | C’est le présent.
+- comiam | C’est l’imparfait.
+- comemos | C’est la forme de « nós ».
+= -er → -eram.
+
+? 2 ilya | Que veut dire « há dois anos » dans « Cheguei há dois anos » ?
++ il y a deux ans
+- dans deux ans | C’est « daqui a dois anos ».
+- pendant deux ans | C’est « durante dois anos ».
+- il a deux ans | C’est « tem dois anos ».
+= Há + durée.
+
+? 2 souvenir | « Todas as tardes, ia ao rio. » De quoi parle-t-on ?
++ d’une habitude
+- d’une action d’un seul jour | « Todas as tardes » : tous les après-midi.
+- du futur | « Ia » est à l’imparfait.
+- d’un ordre | Il n’y a pas d’impératif.
+= Imparfait : habitude.
+
+? 2 imparfait | Complétez : « Quando eu … criança… » (ser)
++ era
+- sou | C’est le présent.
+- fui | On décrit une période : imparfait.
+- estava | On utilise « ser » ici.
+= Quand j’étais enfant.
+
+? 2 simple | Que peut vouloir dire « fui » ?
++ je suis allé, ou je fus
+- je fuis | C’est « fujo ».
+- je serai | C’est « serei ».
+- je vais | C’est « vou ».
+= Même forme pour « ir » et « ser ».
+
+? 3 pieges | Comment dit-on « J’ai mangé » (une fois, hier) ?
++ Comi.
+- Tenho comido. | Cela veut dire « j’ai mangé souvent ces derniers temps ».
+- Estou a comer. | Cela veut dire « je suis en train de manger ».
+- Comia. | Cela veut dire « je mangeais ».
+= Une action finie : passé simple.
+
+? 3 souvenir | « Um dia, … um crocodilo! » (nous avons vu)
++ vimos
+- víamos | « Um dia » annonce un événement.
+- vemos | C’est le présent.
+- veremos | C’est le futur.
+= Événement : pretérito perfeito.
+
+@chapitre futuro | Futur et invitation | fiches/quatrieme-portugais/futuro-convite.html | fiches/quatrieme-portugais/futuro-convite.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion imperatif | L’impératif | 1. L’impératif
+@notion inviter | Inviter | 2. Convidar
+@notion avenir | Parler du futur | 3. Falar do futuro
+@notion sante | La santé | 4. Saúde: dar conselhos
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 avenir | Que veut dire « amanhã » ?
++ demain
+- hier | C’est « ontem ».
+- la semaine prochaine | C’est « na próxima semana ».
+- le matin | C’est « de manhã ».
+= Amanhã vou viajar.
+
+? 1 inviter | Que dit-on à un anniversaire ?
++ Parabéns!
+- Que pena! | C’est « quel dommage ».
+- Boa noite! | C’est « bonsoir ».
+- De nada! | C’est « de rien ».
+= « Félicitations, bon anniversaire ».
+
+? 1 retenir | Que veut dire « Vamos viajar » ?
++ nous allons voyager
+- nous avons voyagé | C’est « viajámos ».
+- nous voyageons souvent | On parle du futur proche.
+- ils voyagent | C’est « viajam ».
+= Ir + infinitif.
+
+? 1 sante | Que veut dire « Dói-me a cabeça » ?
++ j’ai mal à la tête
+- j’ai mal au ventre | C’est « a barriga ».
+- j’ai faim | C’est « tenho fome ».
+- j’ai une grosse tête | « Doer » : faire mal.
+= Doer : faire mal.
+
+? 2 inviter | Quelle réponse accepte une invitation ?
++ Com prazer!
+- Infelizmente não posso. | On refuse.
+- Que pena! | On regrette.
+- Tenho de trabalhar. | On refuse.
+= « Avec plaisir ! »
+
+? 2 imperatif | Comment dit-on « Parle ! » à un ami ?
++ Fala!
+- Fale! | C’est pour « você ».
+- Falas! | C’est le présent.
+- Não fales! | C’est une défense.
+= Verbe falar.
+
+? 2 imperatif | Comment dit-on « Ne parle pas ! » à un ami ?
++ Não fales!
+- Não fala! | Il faut le subjonctif.
+- Não falar! | On s’adresse à une personne précise.
+- Não falas! | C’est « tu ne parles pas ».
+= Não + subjonctif.
+
+? 2 retenir | Complétez : « Eu … uma festa. » (fazer, futur simple)
++ farei
+- fazerei | Le verbe est irrégulier.
+- faço | C’est le présent.
+- fiz | C’est le passé.
+= Farei, direi, trarei.
+
+? 2 pieges | Complétez : « … ir à praia? » (et si on allait… ?)
++ Que tal
+- Que pena | C’est « quel dommage ».
+- Quanto é | On demande un prix.
+- Onde fica | On demande un lieu.
+= Que tal + infinitif.
+
+? 2 inviter | « A festa começa às quatro. Traz a tua irmã! » Que faut-il faire ?
++ venir avec sa sœur
+- laisser sa sœur | « Traz » : amène.
+- venir à trois heures | La fête commence à quatre heures.
+- apporter un gâteau | On n’en parle pas ici.
+= Trazer : apporter, amener.
+
+? 3 avenir | Que veut dire « Quando for grande, quero ser enfermeira » ?
++ quand je serai grande, je veux être infirmière
+- quand j’étais grande, j’étais infirmière | On parle du futur.
+- je suis une grande infirmière | On parle d’un souhait.
+- l’infirmière est grande | On parle d’un souhait.
+= Quando + futur du subjonctif.
+
+? 3 pieges | Comment dit-on « Ne te lève pas ! » ?
++ Não te levantes!
+- Não levantes-te! | « Não » attire le pronom devant.
+- Não te levanta! | Il faut le subjonctif : levantes.
+- Te não levantes! | « Não » vient en premier.
+= Ordre positif : « Levanta-te! »
+
+@chapitre revisao | Lire et écrire | fiches/quatrieme-portugais/revisao-leitura.html | fiches/quatrieme-portugais/revisao-leitura.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion texte | Le texte de Mariama | 1. Un texte et ses questions
+@notion questions | Les mots interrogatifs | 2. Quadro das perguntas
+@notion negation | La négation | 3. Négation et indéfinis
+@notion lettre | Écrire une lettre | 4. Escrever uma carta
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 questions | Que veut dire « quem? » ?
++ qui ?
+- quand ? | C’est « quando? ».
+- où ? | C’est « onde? ».
+- combien ? | C’est « quanto? ».
+= Quem é?
+
+? 1 questions | Que veut dire « onde? » ?
++ où ?
+- comment ? | C’est « como? ».
+- qui ? | C’est « quem? ».
+- quoi ? | C’est « o que? ».
+= Onde moras?
+
+? 1 retenir | Que veut dire « mas » ?
++ mais
+- plus | C’est « mais », en portugais.
+- donc | C’est « então ».
+- aussi | C’est « também ».
+= Attention : « mais » veut dire « plus ».
+
+? 1 lettre | Comment commence une lettre à un ami ?
++ Querido amigo,
+- Um abraço, | On le met à la fin.
+- Até logo, | On le met à la fin.
+- Verdadeiro, | C’est « vrai ».
+= À une amie : « Querida amiga, ».
+
+? 2 negation | Que veut dire « Não vejo ninguém » ?
++ je ne vois personne
+- je ne vois rien | C’est « não vejo nada ».
+- je ne vois jamais | C’est « nunca vejo ».
+- je vois quelqu’un | C’est « vejo alguém ».
+= Ninguém : personne.
+
+? 2 negation | Quel est le contraire de « sempre » ?
++ nunca
+- nada | C’est « rien ».
+- alguém | C’est « quelqu’un ».
+- também | C’est « aussi ».
+= Toujours / jamais.
+
+? 2 texte | « Mariama vai à escola de bicicleta, porque fica longe. » Pourquoi prend-elle son vélo ?
++ parce que l’école est loin
+- parce que l’école est près | « Longe » : loin.
+- parce qu’elle est en retard | Le texte ne le dit pas.
+- parce qu’elle aime la poésie | Ce n’est pas la raison donnée.
+= Longe / perto.
+
+? 2 texte | « Quando for grande, quer ser professora. » Quel métier veut-elle faire ?
++ professeure
+- médecin | C’est « médica ».
+- agricultrice | C’est « agricultora ».
+- commerçante | C’est « comerciante ».
+= Professora : enseignante.
+
+? 2 questions | Complétez : « … irmãos tens? »
++ Quantos
+- Quanto | « Irmãos » est au pluriel.
+- Quantas | « Irmãos » est masculin.
+- Quando | C’est « quand ».
+= Combien de frères.
+
+? 2 lettre | Que veut dire « Um abraço » à la fin d’une lettre ?
++ je t’embrasse, affectueusement
+- un bras | « Abraço » : accolade.
+- au secours | C’est « socorro ».
+- à demain | C’est « até amanhã ».
+= Une formule d’amitié.
+
+? 3 pieges | Que veut dire « Estou constipado », au Portugal ?
++ je suis enrhumé
+- je suis constipé | C’est un faux ami.
+- je suis content | C’est « contente ».
+- je suis fatigué | C’est « cansado ».
+= Un faux ami célèbre.
+
+? 3 pieges | Au Portugal, quand écrit-on « porquê », avec accent ?
++ seul, ou à la fin de la question
+- au début d’une réponse | On écrit « porque ».
+- toujours | « Porque » existe aussi.
+- jamais | « Não vais? Porquê? » est correct.
+= Porque choras? — Não vais? Porquê?

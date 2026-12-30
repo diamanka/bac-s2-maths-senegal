@@ -1,0 +1,829 @@
+# Quiz de la page simulation/ – Quatrième, allemand. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-allemand
+@classe Quatrième
+@matiere Allemand
+
+@chapitre begegnung | Se présenter (Begegnung) | fiches/quatrieme-allemand/begegnung.html | fiches/quatrieme-allemand/begegnung.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Wortschatz
+@notion conjuguer | Conjuguer | 1. Conjuguer au présent
+@notion nombres | Les nombres | 2. Les nombres de 0 à 20
+@notion prononcer | Prononcer | 3. Prononcer
+@notion pays | L’Allemagne | 5. Deutschland kurz
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire « Guten Morgen » ?
++ bonjour, le matin
+- bonsoir | C’est « Guten Abend ».
+- bonne nuit | C’est « Gute Nacht ».
+- au revoir | C’est « Auf Wiedersehen ».
+= « Morgen » veut dire « matin ».
+
+? 1 mots | Comment dit-on « merci » ?
++ danke
+- bitte | C’est « s’il te plaît » ou « je t’en prie ».
+- hallo | C’est « salut ».
+- tschüs | C’est « au revoir ».
+= Et on répond « bitte ».
+
+? 1 pays | Quelle est la capitale de l’Allemagne ?
++ Berlin
+- Munich | C’est une grande ville du sud.
+- Vienne | C’est la capitale de l’Autriche.
+- Hambourg | C’est un grand port.
+= Le pays compte 16 Länder.
+
+? 1 nombres | Que veut dire « zwölf » ?
+N 12
+= Elf (11), zwölf (12), dreizehn (13).
+
+? 2 pieges | Comment dit-on « J’ai 14 ans » ?
++ Ich bin 14 Jahre alt.
+- Ich habe 14 Jahre. | On utilise « sein », pas « haben ».
+- Ich heiße 14 Jahre. | « Heißen » veut dire « s’appeler ».
+- Ich komme 14 Jahre. | « Kommen » veut dire « venir ».
+= Mot à mot : « Je suis vieux de 14 ans ».
+
+? 2 conjuguer | Complétez : « Du … aus Dakar. »
++ kommst
+- komme | C’est la forme de « ich ».
+- kommt | C’est la forme de « er » ou « ihr ».
+- kommen | C’est la forme de « wir » ou « sie ».
+= Avec « du », le verbe finit par -st.
+
+? 2 conjuguer | Complétez : « Wir … Schüler. »
++ sind
+- bin | C’est la forme de « ich ».
+- ist | C’est la forme de « er ».
+- seid | C’est la forme de « ihr ».
+= Verbe « sein » : wir sind.
+
+? 2 retenir | Quelle phrase est correcte ?
++ Heute lerne ich Deutsch.
+- Heute ich lerne Deutsch. | Le verbe doit être en 2e position.
+- Heute Deutsch ich lerne. | Le verbe doit être en 2e position.
+- Lerne heute ich Deutsch. | Ce n’est pas une question.
+= Le verbe conjugué est en 2e position.
+
+? 2 prononcer | Comment se prononce « ei » dans « heißen » ?
++ « aï »
+- « é » | On entend « aï ».
+- « i » long | C’est « ie ».
+- « oï » | C’est « eu ».
+= Comme dans « nein ».
+
+? 2 retenir | Quel mot est bien écrit dans une phrase ?
++ der Schüler
+- der schüler | Un nom prend une majuscule.
+- Der schüler | C’est le nom qui prend la majuscule.
+- der SCHüler | Une seule majuscule suffit.
+= Tous les noms prennent une majuscule.
+
+? 3 pieges | Vous parlez à votre professeur. Que dites-vous ?
++ Woher kommen Sie?
+- Woher kommst du? | C’est pour un ami.
+- Woher kommt ihr? | C’est pour plusieurs amis.
+- Woher komme ich? | On parle de soi.
+= « Sie », avec majuscule, est la forme polie.
+
+? 3 conjuguer | « Er … Omar und er … 15 Jahre alt. » Complétez.
++ heißt / ist
+- heißt / hat | Pour l’âge, on utilise « sein ».
+- heiße / bin | Ce sont les formes de « ich ».
+- heißen / sind | Ce sont les formes de « wir ».
+= Il s’appelle Omar et il a 15 ans.
+
+@chapitre schule | L’école (Schule) | fiches/quatrieme-allemand/schule.html | fiches/quatrieme-allemand/schule.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Wortschatz
+@notion article | L’article | 1. L’article au nominatif
+@notion pronoms | Les pronoms | 2. Pronoms
+@notion jours | Les jours | 3. Les jours et la journée
+@notion classe | En classe | 4. In der Klasse
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire « das Buch » ?
++ le livre
+- le cahier | C’est « das Heft ».
+- la règle | C’est « das Lineal ».
+- la table | C’est « der Tisch ».
+= Au pluriel : die Bücher.
+
+? 1 jours | Quel jour est « Mittwoch » ?
++ mercredi
+- lundi | C’est « Montag ».
+- jeudi | C’est « Donnerstag ».
+- vendredi | C’est « Freitag ».
+= Mot à mot : « milieu de la semaine ».
+
+? 1 retenir | Combien de genres y a-t-il en allemand ?
+N 3
+= Der (masculin), die (féminin), das (neutre).
+
+? 1 classe | Le professeur dit : « Öffnet das Buch! » Que faites-vous ?
++ vous ouvrez le livre
+- vous fermez la porte | « Öffnet » veut dire « ouvrez ».
+- vous écrivez au tableau | C’est « Schreib an die Tafel! ».
+- vous écoutez | C’est « Hört zu! ».
+= « Öffnen » veut dire « ouvrir ».
+
+? 2 article | Complétez : « Das ist … Tafel. » (un tableau, die Tafel)
++ eine
+- ein | C’est pour le masculin et le neutre.
+- der | « Tafel » est féminin.
+- einen | Ce n’est pas le nominatif.
+= Die Tafel → eine Tafel.
+
+? 2 article | Comment dit-on « Ce n’est pas un livre » ?
++ Das ist kein Buch.
+- Das ist nicht ein Buch. | On dit « kein ».
+- Das kein ist Buch. | Le verbe est en 2e position.
+- Das ist keine Buch. | « Buch » est neutre : kein.
+= « Kein » nie un nom.
+
+? 2 pronoms | « Wo ist der Kuli? — … ist hier. »
++ Er
+- Sie | C’est pour un féminin.
+- Es | C’est pour un neutre.
+- Wir | C’est « nous ».
+= Der Kuli → er.
+
+? 2 pieges | Quel est l’article de « Mädchen » (fille) ?
++ das
+- die | Le mot est neutre malgré son sens.
+- der | Le mot est neutre.
+- den | Ce n’est pas le nominatif.
+= Tous les noms en -chen sont neutres.
+
+? 2 retenir | « La sœur d’Ali » : « Das ist … Schwester. »
++ seine
+- ihre | C’est pour une fille qui possède.
+- mein | C’est « mon ».
+- sein | « Schwester » est féminin : seine.
+= Le possesseur est un garçon : sein-.
+
+? 2 mots | Quel nom désigne une matière scolaire ?
++ Erdkunde
+- Stuhl | C’est une chaise.
+- Fenster | C’est une fenêtre.
+- Bleistift | C’est un crayon.
+= « Erdkunde » : la géographie.
+
+? 3 jours | Quelle phrase veut dire « Lundi, nous avons maths à huit heures » ?
++ Am Montag haben wir um acht Uhr Mathe.
+- Am Montag wir haben um acht Uhr Mathe. | Le verbe doit être en 2e position.
+- Um Montag haben wir am acht Uhr Mathe. | « Am » + jour, « um » + heure.
+- Am Mittag haben wir um acht Uhr Mathe. | « Mittag » veut dire « midi ».
+= Am + jour, um + heure.
+
+? 3 pieges | Quelle phrase est correcte ?
++ Ich verstehe nicht.
+- Ich verstehe kein. | « Kein » est suivi d’un nom.
+- Ich nicht verstehe. | Le verbe est en 2e position.
+- Ich kein verstehe. | Le verbe est en 2e position.
+= « Nicht » nie un verbe.
+
+@chapitre leben | La vie à l’école (Schulleben) | fiches/quatrieme-allemand/schulleben.html | fiches/quatrieme-allemand/schulleben.html#entrainement | 
+@notion pluriel | Le pluriel | 1. Le pluriel
+@notion nombres | Les nombres | 2. Les nombres
+@notion heure | L’heure | 3. L’heure
+@notion journee | Ma journée | 4. Mein Tag
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 nombres | Que veut dire « dreißig » ?
+N 30
+= Zwanzig (20), dreißig (30), vierzig (40).
+
+? 1 journee | Que veut dire « Ich stehe auf » ?
++ je me lève
+- je dors | C’est « ich schlafe ».
+- je mange | C’est « ich esse ».
+- je lis | C’est « ich lese ».
+= Verbe : aufstehen.
+
+? 1 pluriel | Quel est le pluriel de « das Kind » ?
++ die Kinder
+- die Kinds | Ce nom prend -er.
+- das Kinder | L’article du pluriel est « die ».
+- die Kinden | Ce nom prend -er.
+= On apprend le pluriel avec le nom.
+
+? 1 heure | Que veut dire « Es ist acht Uhr » ?
++ il est huit heures
+- il est sept heures | C’est « sieben ».
+- j’ai huit ans | C’est « Ich bin acht ».
+- huit jours | C’est « acht Tage ».
+= « Uhr » : heure.
+
+? 2 pieges | Quel nombre est « fünfundzwanzig » ?
+N 25
+= Cinq et vingt : on dit l’unité d’abord.
+
+? 2 heure | Quelle heure est-il : « halb neun » ?
++ 8 h 30
+- 9 h 30 | « Halb neun » est avant neuf heures.
+- 9 h | C’est « neun Uhr ».
+- 8 h 45 | C’est « Viertel vor neun ».
+= À moitié vers neuf heures.
+
+? 2 journee | Complétez : « Er … ein Buch. » (lesen)
++ liest
+- lest | La voyelle change : e → ie.
+- lese | C’est la forme de « ich ».
+- lesen | C’est la forme de « wir ».
+= Ich lese, du liest, er liest.
+
+? 2 journee | Quelle phrase est correcte ?
++ Ich stehe um sechs Uhr auf.
+- Ich aufstehe um sechs Uhr. | La particule va à la fin.
+- Ich stehe auf um sechs Uhr. | La particule se place à la fin.
+- Ich stehe um sechs Uhr. | Il manque la particule « auf ».
+= La particule se sépare.
+
+? 2 heure | Comment dit-on 7 h 15 ?
++ Viertel nach sieben
+- Viertel vor sieben | C’est 6 h 45.
+- halb sieben | C’est 6 h 30.
+- halb acht | C’est 7 h 30.
+= « Nach » : après.
+
+? 2 nombres | Comment écrit-on 61 ?
++ einundsechzig
+- sechzigundeins | L’unité vient d’abord.
+- sechsundeinzig | Ce nombre n’existe pas.
+- einsundsechzig | On écrit « ein », sans -s.
+= Ein + und + sechzig.
+
+? 3 journee | Mettez au « er » : « Ich fahre um sieben Uhr. »
++ Er fährt um sieben Uhr.
+- Er fahrt um sieben Uhr. | Il manque l’inflexion : ä.
+- Er fahre um sieben Uhr. | La forme de « er » finit par -t.
+- Er fahren um sieben Uhr. | C’est la forme du pluriel.
+= Fahren : du fährst, er fährt.
+
+? 3 heure | « Der Unterricht fängt um acht an und dauert bis zwölf. » Combien d’heures dure-t-il ?
+N 4
+= De huit heures à midi.
+
+@chapitre familie | Famille et fêtes | fiches/quatrieme-allemand/familie-feste.html | fiches/quatrieme-allemand/familie-feste.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Wortschatz
+@notion articles | Les articles | 1. Les articles : nominatif et accusatif
+@notion imperatif | L’impératif | 2. L’impératif
+@notion invitation | Une invitation | 3. Eine Einladung
+@notion fetes | Les fêtes | 4. Fêtes
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire « die Schwester » ?
++ la sœur
+- la mère | C’est « die Mutter ».
+- la tante | C’est « die Tante ».
+- la grand-mère | C’est « die Oma ».
+= Le frère : der Bruder.
+
+? 1 mots | Que veut dire « das Geschenk » ?
++ le cadeau
+- la fête | C’est « das Fest ».
+- le gâteau | C’est « der Kuchen ».
+- l’invitation | C’est « die Einladung ».
+= Schenken : offrir.
+
+? 1 fetes | Quand dit-on « Frohe Weihnachten! » ?
++ à Noël
+- à Pâques | C’est « Ostern ».
+- à un anniversaire | C’est « Alles Gute zum Geburtstag! ».
+- au Nouvel An | C’est « Ein gutes neues Jahr! ».
+= Weihnachten : Noël.
+
+? 1 imperatif | Que veut dire « Komm! » ?
++ viens !
+- mange ! | C’est « Iss! ».
+- lis ! | C’est « Lies! ».
+- attends ! | C’est « Warte! ».
+= Infinitif : kommen.
+
+? 2 articles | Complétez : « Ich habe … Bruder. »
++ einen
+- ein | À l’accusatif masculin, on dit « einen ».
+- eine | « Bruder » est masculin.
+- einem | C’est le datif.
+= Le masculin change : ein → einen.
+
+? 2 articles | Complétez : « Ich sehe … Lehrer. » (le professeur)
++ den
+- der | C’est le nominatif.
+- dem | C’est le datif.
+- das | « Lehrer » est masculin.
+= Complément d’objet direct : accusatif.
+
+? 2 articles | À l’accusatif, quel article ne change pas ?
++ die
+- der, qui devient « die » | « Der » devient « den ».
+- ein, au masculin | Il devient « einen ».
+- mein, au masculin | Il devient « meinen ».
+= Seul le masculin change.
+
+? 2 pieges | Quelle phrase est correcte ?
++ Das ist ein Freund.
+- Das ist einen Freund. | Après « sein », on met le nominatif.
+- Das ist einem Freund. | Après « sein », on met le nominatif.
+- Das ist eine Freund. | « Freund » est masculin.
+= « Sein » n’est jamais suivi de l’accusatif.
+
+? 2 retenir | Complétez : « Das Geschenk ist für … » (lui)
++ ihn
+- er | C’est le sujet.
+- ihm | C’est le datif ; « für » veut l’accusatif.
+- sein | C’est un possessif.
+= Für + accusatif.
+
+? 2 invitation | Comment refuse-t-on poliment ?
++ Leider kann ich nicht.
+- Ja, gern! | On accepte.
+- Einverstanden. | On est d’accord.
+- Ich komme. | On accepte.
+= « Leider » : malheureusement.
+
+? 3 imperatif | À un inconnu, comment dit-on « Attendez, s’il vous plaît » ?
++ Warten Sie bitte!
+- Warte bitte! | C’est pour un ami.
+- Wartet bitte! | C’est pour plusieurs amis.
+- Sie warten bitte! | À l’impératif, le verbe vient d’abord.
+= Avec « Sie », le pronom suit le verbe.
+
+? 3 invitation | « Das Fest beginnt um vier Uhr. Es gibt Kuchen. » Quelle phrase est vraie ?
++ la fête commence à quatre heures et il y a du gâteau
+- la fête finit à quatre heures | « Beginnt » veut dire « commence ».
+- il n’y a rien à manger | « Kuchen » veut dire « gâteau ».
+- la fête dure quatre jours | « Uhr » indique l’heure.
+= « Es gibt » : il y a.
+
+@chapitre reisen | Voyager (Reisen) | fiches/quatrieme-allemand/reisen.html | fiches/quatrieme-allemand/reisen.html#entrainement | 
+@notion mots | Le vocabulaire | Wortschatz
+@notion wo | Où ? Vers où ? | 1. Wohin? Wo?
+@notion parfait | Le parfait | 2. Le parfait régulier
+@notion comparer | Comparer | 3. Comparer
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire « der Zug » ?
++ le train
+- le vélo | C’est « das Fahrrad ».
+- l’avion | C’est « das Flugzeug ».
+- le bateau | C’est « das Schiff ».
+= Der Bahnhof : la gare.
+
+? 1 mots | Que veut dire « links » ?
++ à gauche
+- à droite | C’est « rechts ».
+- tout droit | C’est « geradeaus ».
+- à pied | C’est « zu Fuß ».
+= Links, rechts, geradeaus.
+
+? 1 wo | Avec quel mot demande-t-on où l’on est ?
++ wo?
+- wohin? | On demande où l’on va.
+- wer? | On demande qui.
+- wann? | On demande quand.
+= Wo bist du?
+
+? 1 comparer | Comment dit-on « plus petit que » ?
++ kleiner als
+- klein als | Il manque -er.
+- am kleinsten | C’est « le plus petit ».
+- so klein wie | C’est « aussi petit que ».
+= Adjectif + -er + als.
+
+? 2 wo | Complétez : « Ich gehe in … Schule. » (je vais à l’école)
++ die
+- der | Ce serait pour « je suis à l’école ».
+- den | « Schule » est féminin.
+- das | « Schule » est féminin.
+= Déplacement : accusatif.
+
+? 2 wo | Complétez : « Ich bin in … Schule. » (je suis à l’école)
++ der
+- die | Ce serait pour « je vais à l’école ».
+- dem | « Schule » est féminin.
+- den | « Schule » est féminin.
+= On ne bouge pas : datif.
+
+? 2 parfait | Mettez au parfait : « Ich spiele. »
++ Ich habe gespielt.
+- Ich habe spielen. | Il faut le participe.
+- Ich bin gespielt. | « Spielen » prend « haben ».
+- Ich gespielt habe. | L’auxiliaire est en 2e position.
+= Haben + ge-…-t.
+
+? 2 parfait | Complétez : « Ich … nach Berlin gereist. »
++ bin
+- habe | Un déplacement prend « sein ».
+- ist | C’est la forme de « er ».
+- hat | C’est la forme de « er » de « haben ».
+= Verbe de déplacement : sein.
+
+? 2 comparer | Quel est le comparatif de « gut » ?
++ besser
+- guter | Il est irrégulier.
+- gutter | Cette forme n’existe pas.
+- am besten | C’est le superlatif.
+= Gut, besser, am besten.
+
+? 2 pieges | Comment dit-on « Je vais au Sénégal » ?
++ Ich fahre in den Senegal.
+- Ich fahre nach Senegal. | Ce pays prend un article.
+- Ich fahre in dem Senegal. | Avec un déplacement : accusatif.
+- Ich fahre aus dem Senegal. | « Aus » veut dire « de ».
+= Der Senegal → in den Senegal.
+
+? 3 comparer | « Dakar ist nicht so groß wie Berlin. » Que comprend-on ?
++ Berlin est plus grande que Dakar
+- Dakar est plus grande que Berlin | « Nicht so … wie » : pas aussi … que.
+- les deux villes sont égales | Il y a « nicht ».
+- Berlin est petite | On compare seulement.
+= So … wie : aussi … que.
+
+? 3 parfait | Quel est le participe de « besuchen » (visiter) ?
++ besucht
+- gebesucht | Les verbes en be- ne prennent pas ge-.
+- besuchen | C’est l’infinitif.
+- gesucht | C’est le participe de « suchen » (chercher).
+= Ich habe meine Oma besucht.
+
+@chapitre sante | La santé (Gesundheit) | fiches/quatrieme-allemand/gesundheit.html | fiches/quatrieme-allemand/gesundheit.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion corps | Le corps | Der Körper
+@notion medecin | Chez le médecin | 1. Beim Arzt
+@notion subordonnee | La subordonnée | 2. La subordonnée
+@notion parfait | Le parfait irrégulier | 3. Le parfait irrégulier
+@notion pronominaux | Les verbes pronominaux | 4. Les pronominaux
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 corps | Que veut dire « der Kopf » ?
++ la tête
+- le ventre | C’est « der Bauch ».
+- le pied | C’est « der Fuß ».
+- le dos | C’est « der Rücken ».
+= Kopfschmerzen : mal de tête.
+
+? 1 corps | Que veut dire « das Auge » ?
++ l’œil
+- l’oreille | C’est « das Ohr ».
+- la bouche | C’est « der Mund ».
+- le nez | C’est « die Nase ».
+= Au pluriel : die Augen.
+
+? 1 medecin | Que souhaite-t-on à un malade ?
++ Gute Besserung!
+- Guten Appetit! | On le dit avant un repas.
+- Gute Reise! | On le dit avant un voyage.
+- Gute Nacht! | On le dit avant de dormir.
+= « Bon rétablissement ! »
+
+? 1 retenir | Que veut dire « Mein Bauch tut weh » ?
++ j’ai mal au ventre
+- j’ai faim | C’est « Ich habe Hunger ».
+- mon ventre est grand | « Weh tun » : faire mal.
+- je mange bien | « Weh tun » : faire mal.
+= On change seulement la partie du corps.
+
+? 2 subordonnee | Quelle phrase est correcte ?
++ Er kommt nicht, weil er krank ist.
+- Er kommt nicht, weil er ist krank. | Le verbe va à la fin.
+- Er kommt nicht, weil ist er krank. | Le verbe va à la fin.
+- Er kommt nicht, weil krank er ist. | Le sujet suit « weil ».
+= Après « weil », le verbe conjugué est à la fin.
+
+? 2 pieges | Comment dit-on « J’ai de la fièvre » ?
++ Ich habe Fieber.
+- Ich bin Fieber. | On utilise « haben ».
+- Ich mache Fieber. | On utilise « haben ».
+- Ich Fieber habe. | Le verbe est en 2e position.
+= Avec un nombre : Ich habe 38 Grad Fieber.
+
+? 2 parfait | Quel est le participe de « essen » ?
++ gegessen
+- geesst | Le verbe est irrégulier.
+- gegesst | Il finit par -en.
+- essen | C’est l’infinitif.
+= Ich habe gegessen.
+
+? 2 parfait | Complétez : « Er … nach Hause gegangen. »
++ ist
+- hat | « Gehen » prend « sein ».
+- bin | C’est la forme de « ich ».
+- haben | « Gehen » prend « sein ».
+= Verbe de déplacement.
+
+? 2 pronominaux | Complétez : « Ich wasche … »
++ mich
+- sich | C’est pour « er » ou « sie ».
+- dich | C’est pour « du ».
+- uns | C’est pour « wir ».
+= Je me lave.
+
+? 2 subordonnee | Que veut dire « wenn » ?
++ quand, si
+- parce que | C’est « weil ».
+- que | C’est « dass ».
+- mais | C’est « aber ».
+= Wenn ich müde bin, schlafe ich.
+
+? 3 subordonnee | Complétez : « Wenn ich krank bin, … zum Arzt. »
++ gehe ich
+- ich gehe | Le verbe vient juste après la virgule.
+- gehen ich | La forme de « ich » est « gehe ».
+- ich gehen | Deux erreurs : ordre et forme.
+= La subordonnée compte pour la 1re place.
+
+? 3 medecin | « Seit wann haben Sie Schmerzen? — Seit gestern. » Depuis quand le patient a-t-il mal ?
++ depuis hier
+- depuis une semaine | « Gestern » : hier.
+- depuis ce matin | « Gestern » : hier.
+- depuis demain | C’est « morgen », et c’est impossible.
+= Seit : depuis.
+
+@chapitre klub | Le club d’allemand (Deutschklub) | fiches/quatrieme-allemand/deutschklub.html | fiches/quatrieme-allemand/deutschklub.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion modaux | Les verbes de modalité | 1. Les verbes de modalité
+@notion datif | Le datif | 2. Le datif
+@notion projet | Discuter d’un projet | 3. Ein Projekt planen
+@notion monde | L’allemand dans le monde | 4. L’allemand dans le monde
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 modaux | Que veut dire « Ich kann schwimmen » ?
++ je sais nager
+- je dois nager | C’est « Ich muss schwimmen ».
+- je veux nager | C’est « Ich will schwimmen ».
+- je n’aime pas nager | Il n’y a pas de négation.
+= Können : pouvoir, savoir.
+
+? 1 projet | Que veut dire « Gute Idee! » ?
++ bonne idée !
+- bon appétit ! | C’est « Guten Appetit! ».
+- bonne nuit ! | C’est « Gute Nacht! ».
+- dommage ! | C’est « Schade! ».
+= On réagit positivement.
+
+? 1 monde | Dans quel pays parle-t-on aussi allemand ?
++ en Autriche
+- en Espagne | On y parle espagnol.
+- au Portugal | On y parle portugais.
+- en Italie, partout | Seulement dans une région.
+= Et dans une grande partie de la Suisse.
+
+? 1 modaux | Que veut dire « Ich muss lernen » ?
++ je dois apprendre
+- je peux apprendre | C’est « Ich kann lernen ».
+- j’aimerais apprendre | C’est « Ich möchte lernen ».
+- j’ai le droit d’apprendre | C’est « Ich darf lernen ».
+= Müssen : devoir.
+
+? 2 pieges | Complétez : « Er … gut singen. » (können)
++ kann
+- kannt | Pas de -t à la 3e personne.
+- könnt | C’est la forme de « ihr ».
+- können | C’est la forme de « wir ».
+= Ich kann, er kann.
+
+? 2 retenir | Quelle phrase est correcte ?
++ Wir müssen ein Plakat machen.
+- Wir müssen machen ein Plakat. | L’infinitif va à la fin.
+- Wir machen müssen ein Plakat. | Le verbe conjugué est « müssen ».
+- Wir ein Plakat müssen machen. | Le verbe conjugué est en 2e position.
+= L’infinitif est à la fin.
+
+? 2 datif | Complétez : « Ich helfe … Mutter. »
++ der
+- die | « Helfen » veut le datif.
+- den | « Mutter » est féminin singulier.
+- dem | C’est pour le masculin et le neutre.
+= Die Mutter → der Mutter.
+
+? 2 datif | Complétez : « Ich spiele mit … Kindern. »
++ den
+- die | « Mit » veut le datif.
+- der | Il s’agit d’un pluriel.
+- dem | Il s’agit d’un pluriel.
+= Datif pluriel : den + -n.
+
+? 2 datif | Complétez : « Das Buch gefällt … » (me plaît)
++ mir
+- mich | « Gefallen » veut le datif.
+- ich | C’est le sujet.
+- mein | C’est un possessif.
+= Mir, dir, ihm, ihr…
+
+? 2 projet | Comment donne-t-on son avis ?
++ Meiner Meinung nach ist Musik besser.
+- Wie spät ist es? | On demande l’heure.
+- Auf Wiedersehen! | On dit au revoir.
+- Wie heißt du? | On demande le nom.
+= « À mon avis… »
+
+? 3 modaux | Quelle phrase veut dire « Je n’ai pas le droit de sortir » ?
++ Ich darf nicht ausgehen.
+- Ich kann nicht ausgehen. | Cela veut dire « je ne peux pas ».
+- Ich will nicht ausgehen. | Cela veut dire « je ne veux pas ».
+- Ich muss nicht ausgehen. | Cela veut dire « je ne suis pas obligé ».
+= Dürfen : avoir le droit.
+
+? 3 pieges | Quelle phrase est correcte ?
++ Ich gehe mit meinem Freund ins Kino.
+- Ich gehe mit meinen Freund ins Kino. | « Mit » veut le datif : meinem.
+- Ich gehe mit mein Freund ins Kino. | Il faut la marque du datif.
+- Ich gehe mit meiner Freund ins Kino. | « Freund » est masculin.
+= Mit + datif, toujours.
+
+@chapitre stadt | Ville et campagne | fiches/quatrieme-allemand/stadt-land.html | fiches/quatrieme-allemand/stadt-land.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Wortschatz
+@notion ordre | L’ordre des mots | 1. Ordre des compléments
+@notion questions | Les questions | 2. Fragen: wer, wen, wem
+@notion comparer | Comparer | 3. Vergleichen
+@notion regles | Les règles en Allemagne | 4. In Deutschland beachten
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire « das Dorf » ?
++ le village
+- la ville | C’est « die Stadt ».
+- le champ | C’est « das Feld ».
+- le marché | C’est « der Markt ».
+= Au pluriel : die Dörfer.
+
+? 1 mots | Que veut dire « die Kuh » ?
++ la vache
+- la chèvre | C’est « die Ziege ».
+- le mouton | C’est « das Schaf ».
+- la poule | C’est « das Huhn ».
+= Un animal de la campagne.
+
+? 1 mots | De quelle couleur est « grün » ?
++ vert
+- rouge | C’est « rot ».
+- jaune | C’est « gelb ».
+- bleu | C’est « blau ».
+= Der Baum ist grün.
+
+? 1 questions | Quel mot demande qui fait l’action ?
++ wer?
+- wo? | On demande le lieu.
+- wann? | On demande le moment.
+- was? | On demande une chose.
+= Wer kommt?
+
+? 2 pieges | Comment dit-on « J’aime jouer au football » ?
++ Ich spiele gern Fußball.
+- Ich mag spielen Fußball. | On utilise « gern » avec un verbe.
+- Ich gern spiele Fußball. | Le verbe est en 2e position.
+- Ich spiele lieber nicht Fußball. | Cela veut dire « je préfère ne pas ».
+= Verbe + gern.
+
+? 2 questions | « Wem hilfst du? » Que répond-on ?
++ Dem Bauern.
+- Den Bauern. | C’est l’accusatif.
+- Der Bauer. | C’est le nominatif.
+- Im Dorf. | C’est un lieu.
+= « Wem » demande un datif.
+
+? 2 retenir | Complétez : « Er sagt, dass er in der Stadt … »
++ wohnt
+- wohnen | Le sujet est « er ».
+- wohne | C’est la forme de « ich ».
+- wohnst | C’est la forme de « du ».
+= Après « dass », le verbe est à la fin.
+
+? 2 pieges | Que veut dire « auf dem Land » ?
++ à la campagne
+- dans le pays | C’est « im Land ».
+- sur la plage | C’est « am Strand ».
+- en ville | C’est « in der Stadt ».
+= In der Stadt / auf dem Land.
+
+? 2 ordre | Complétez : « Ich gebe … das Geld. » (au paysan)
++ dem Bauern
+- den Bauern | C’est l’accusatif singulier.
+- der Bauer | C’est le nominatif.
+- das Bauer | « Bauer » est masculin.
+= À qui ? Datif.
+
+? 2 regles | Que veut dire « pünktlich sein » ?
++ être à l’heure
+- être en retard | C’est le contraire.
+- être fatigué | C’est « müde sein ».
+- être riche | C’est « reich sein ».
+= On y tient beaucoup en Allemagne.
+
+? 3 ordre | Remplacez les deux noms : « Ich gebe dem Bauern das Geld. »
++ Ich gebe es ihm.
+- Ich gebe ihm es. | Deux pronoms : accusatif puis datif.
+- Ich gebe ihn es. | « Dem Bauern » devient « ihm ».
+- Ich es ihm gebe. | Le verbe est en 2e position.
+= Es (l’argent), ihm (au paysan).
+
+? 3 comparer | « Aïda mag die Stadt, aber der Lärm gefällt ihr nicht. » Que n’aime-t-elle pas ?
++ le bruit
+- la ville | Elle l’aime : « mag ».
+- les magasins | On n’en parle pas.
+- le calme | C’est « die Ruhe ».
+= Der Lärm : le bruit.
+
+@chapitre freizeit | Les loisirs (Freizeit) | fiches/quatrieme-allemand/freizeit.html | fiches/quatrieme-allemand/freizeit.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Wortschatz
+@notion preterit | Le prétérit | 1. Le prétérit
+@notion proposer | Proposer | 2. Proposer, accepter, refuser
+@notion histoire | Une petite histoire | 3. Eine kleine Geschichte
+@notion cas | Les cas | 4. Récapitulation : les cas
+
+? 1 mots | Que veut dire « schwimmen » ?
++ nager
+- danser | C’est « tanzen ».
+- lire | C’est « lesen ».
+- cuisiner | C’est « kochen ».
+= Ich schwimme gern.
+
+? 1 mots | Que veut dire « Musik hören » ?
++ écouter de la musique
+- jouer au football | C’est « Fußball spielen ».
+- aller au cinéma | C’est « ins Kino gehen ».
+- voir des amis | C’est « Freunde treffen ».
+= Hören : écouter.
+
+? 1 proposer | Comment accepte-t-on ?
++ Ja, gern!
+- Schade! | On regrette.
+- Tut mir leid. | On s’excuse.
+- Ich kann nicht. | On refuse.
+= « Oui, volontiers ! »
+
+? 1 proposer | Que veut dire « Bis Montag! » ?
++ à lundi !
+- depuis lundi | C’est « seit Montag ».
+- tous les lundis | C’est « jeden Montag ».
+- lundi dernier | C’est « letzten Montag ».
+= Bis : jusqu’à.
+
+? 2 preterit | Mettez au prétérit : « Ich bin im Stadion. »
++ Ich war im Stadion.
+- Ich ware im Stadion. | On n’ajoute pas de -e.
+- Ich hatte im Stadion. | C’est le verbe « haben ».
+- Ich wart im Stadion. | C’est la forme de « ihr ».
+= Sein : ich war.
+
+? 2 preterit | Mettez au prétérit : « Er spielt. »
++ Er spielte.
+- Er spieltet. | C’est la forme de « ihr ».
+- Er spielt. | C’est le présent.
+- Er gespielt. | Il manque l’auxiliaire.
+= Verbe régulier : -te.
+
+? 2 preterit | Quel est le prétérit de « kommen » (ich) ?
++ ich kam
+- ich kommte | Le verbe est irrégulier.
+- ich komme | C’est le présent.
+- ich ging | C’est le verbe « gehen ».
+= Kommen, kam, gekommen.
+
+? 2 proposer | Complétez : « Hast du Lust, Fußball … ? »
++ zu spielen
+- spielen | Il manque « zu ».
+- spielst | Il faut l’infinitif avec « zu ».
+- gespielt | C’est un participe.
+= Lust haben + zu + infinitif.
+
+? 2 cas | Quel cas répond à la question « wen? » ?
++ l’accusatif
+- le nominatif | C’est « wer? ».
+- le datif | C’est « wem? ».
+- le génitif | C’est « wessen? ».
+= Ich sehe den Lehrer.
+
+? 2 retenir | Complétez : « Das Spiel ist … »
++ schön
+- schönes | L’adjectif attribut ne change pas.
+- schöne | L’adjectif attribut ne change pas.
+- schönen | L’adjectif attribut ne change pas.
+= Après « sein », l’adjectif est invariable.
+
+? 3 histoire | « Unsere Mannschaft gewann 2:1. » Que s’est-il passé ?
++ notre équipe a gagné
+- notre équipe a perdu | C’est « verlor ».
+- match nul | Il y a un but d’écart.
+- notre équipe va jouer | « Gewann » est au passé.
+= Gewinnen, gewann.
+
+? 3 cas | Dans « Ich gebe dem Kind einen Ball », quel mot est au datif ?
++ dem Kind
+- Ich | C’est le sujet, au nominatif.
+- einen Ball | C’est l’accusatif.
+- gebe | C’est le verbe.
+= À qui ? À l’enfant.

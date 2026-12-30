@@ -1,0 +1,1155 @@
+# Quiz de la page simulation/ – Quatrième, technologie. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-technologie
+@classe Quatrième
+@matiere Technologie
+
+@chapitre objet | L’objet technique | fiches/quatrieme-technologie/objet-technique.html | fiches/quatrieme-technologie/objet-technique.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion besoin | Du besoin à l’objet | 1. Du besoin à l’objet
+@notion cahier | Le cahier des charges | 3. Un cahier des charges
+@notion velo | Le vélo | 4. Fonctions et solutions : le vélo
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Lequel est un objet technique ?
++ un vélo
+- une pierre | C’est un objet naturel.
+- une feuille d’arbre | C’est un élément naturel.
+- un nuage | C’est un élément naturel.
+= Il est fabriqué par l’homme pour répondre à un besoin.
+
+? 1 retenir | Que désigne la fonction d’usage d’un objet ?
++ à quoi il sert
+- sa couleur | Elle touche à la fonction d’estime.
+- son prix | C’est un critère.
+- son âge | Ce n’est pas une fonction.
+= Une montre sert à lire l’heure.
+
+? 1 retenir | Que désigne la fonction d’estime ?
++ pourquoi l’objet plaît
+- à quoi il sert | C’est la fonction d’usage.
+- où il est fabriqué | Ce n’est pas une fonction.
+- son poids | C’est un critère.
+= Sa forme, sa couleur, sa marque.
+
+? 1 velo | Sur un vélo, quelle pièce sert à se diriger ?
++ le guidon
+- la chaîne | Elle sert à avancer.
+- les patins | Ils servent à freiner.
+- la selle | Elle sert à s’asseoir.
+= Avec la fourche.
+
+? 2 cahier | Qu’est-ce qu’un cahier des charges ?
++ le document qui décrit ce que l’objet doit faire et ses limites
+- la facture de l’objet | Elle indique le prix payé.
+- le mode d’emploi | C’est la notice.
+- un cahier d’élève lourd | C’est un document de projet.
+= On l’écrit avant de fabriquer.
+
+? 2 pieges | Lequel est un besoin, et non un objet ?
++ se déplacer
+- une moto | C’est un objet qui répond au besoin.
+- une charrette | C’est un objet.
+- un bus | C’est un objet.
+= Plusieurs objets peuvent répondre au même besoin.
+
+? 2 pieges | Quelle exigence est bien écrite ?
++ prix : moins de 5 000 F
+- pas cher | On ne peut pas le vérifier.
+- joli prix | On ne peut pas le vérifier.
+- prix normal | On ne peut pas le vérifier.
+= Il faut un niveau chiffré.
+
+? 2 mots | Qu’est-ce qu’un prototype ?
++ un premier modèle que l’on essaie
+- le dernier objet vendu | Il vient à la fin.
+- un dessin | On peut le tester, un dessin non.
+- une publicité | Ce n’est pas un objet d’essai.
+= Il permet de corriger les défauts.
+
+? 2 velo | « Freiner » est une fonction technique. Quelle solution y répond ?
++ des patins ou des disques
+- des pédales | Elles servent à avancer.
+- des catadioptres | Ils servent à être vu.
+- un cadre | Il sert à supporter.
+= Une fonction peut avoir plusieurs solutions.
+
+? 2 mots | « L’objet ne doit pas peser plus de 6 kg. » Qu’est-ce que c’est ?
++ une contrainte
+- un besoin | Le besoin dit à quoi sert l’objet.
+- une fonction d’estime | Il s’agit d’une limite.
+- un prototype | C’est un objet d’essai.
+= C’est une limite imposée.
+
+? 3 besoin | À quoi sert un foyer amélioré, pour la personne qui cuisine ?
++ à cuire avec moins de bois
+- à éclairer la rue | Ce n’est pas son but.
+- à garder l’eau fraîche | C’est le rôle d’un canari.
+- à produire de l’électricité | Il chauffe la marmite.
+= Il rend service à la personne, en agissant sur la marmite.
+
+? 3 cahier | « Masse à vide : moins de 6 kg. » Quel est le critère ?
++ la masse à vide
+- moins de 6 kg | C’est le niveau.
+- être transportable | C’est la fonction.
+- le vendeur | Ce n’est pas dans la phrase.
+= Fonction, critère, niveau : trois colonnes.
+
+@chapitre dessin | Le dessin technique | fiches/quatrieme-technologie/dessin-technique.html | fiches/quatrieme-technologie/dessin-technique.html#entrainement | 
+@notion vues | Les trois vues | 1. Les trois vues
+@notion traits | Les traits | 2. Les traits
+@notion cotes | La cotation | 3. Les règles de cotation
+@notion echelle | L’échelle | 4. L’échelle
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 traits | Quel trait représente une arête cachée ?
++ le trait interrompu
+- le trait continu fort | Il montre les arêtes vues.
+- le trait mixte fin | Il montre les axes.
+- le trait rouge | La couleur n’est pas la règle.
+= Des petits tirets.
+
+? 1 cotes | Dans quelle unité écrit-on les cotes ?
++ en millimètres
+- en mètres | C’est trop grand pour les pièces.
+- en litres | C’est une unité de volume.
+- en kilomètres | C’est beaucoup trop grand.
+= On n’écrit pas l’unité sur le dessin.
+
+? 1 mots | Qu’est-ce qu’un croquis ?
++ un dessin à main levée
+- un dessin à la règle | Le croquis se fait sans instruments.
+- une photo | C’est un dessin.
+- une pièce métallique | C’est un dessin.
+= Il montre une idée rapidement.
+
+? 1 echelle | Que veut dire l’échelle 1:1 ?
++ vraie grandeur
+- dix fois plus petit | C’est 1:10.
+- deux fois plus grand | C’est 2:1.
+- sans dimension | L’objet a ses dimensions réelles.
+= Le dessin a la taille de l’objet.
+
+? 2 echelle | Une table de 1 200 mm est dessinée à l’échelle 1:10. Quelle est sa longueur sur le dessin, en mm ?
+N 120
+= \(1\,200 \div 10 = 120\).
+
+? 2 echelle | Une vis de 15 mm est dessinée à l’échelle 2:1. Quelle est sa longueur sur le dessin, en mm ?
+N 30
+= Agrandissement : \(15 \times 2\).
+
+? 2 traits | Quel trait représente l’axe d’un cylindre ?
++ le trait mixte fin
+- le trait interrompu | Il montre les arêtes cachées.
+- le trait continu fort | Il montre les contours.
+- aucun trait | Les axes se dessinent.
+= Un trait long, un point, un trait long.
+
+? 2 vues | Où place-t-on la vue de dessus, dans la règle utilisée au collège ?
++ sous la vue de face
+- au-dessus de la vue de face | C’est l’erreur habituelle.
+- sur une autre feuille | Les vues sont alignées.
+- à gauche de la vue de face | La vue de dessus va en bas.
+= Et la vue de gauche se place à droite.
+
+? 2 cotes | Que veut dire ⌀ 20 ?
++ un diamètre de 20 mm
+- un rayon de 20 mm | Le rayon s’écrit R.
+- 20 trous | C’est une dimension.
+- un angle de 20° | Le signe d’angle est °.
+= Le rayon vaut alors 10 mm.
+
+? 2 mots | Que contient le cartouche ?
++ le titre, l’échelle, l’auteur et la date
+- les outils | Ils sont dans la gamme de fabrication.
+- le prix de vente | Il est dans le devis.
+- les vues de l’objet | Elles sont sur le dessin.
+= C’est un cadre, souvent en bas de la feuille.
+
+? 3 pieges | Une pièce de 200 mm est dessinée à l’échelle 1:2. Quelle cote écrit-on ?
++ 200
+- 100 | C’est la longueur du trait, pas la cote.
+- 400 | On n’agrandit pas.
+- 1:2 | C’est l’échelle.
+= On écrit toujours la dimension réelle.
+
+? 3 echelle | Une porte de 2 000 mm mesure 100 mm sur le dessin. Quelle est l’échelle ?
++ 1:20
+- 1:10 | Le trait mesurerait 200 mm.
+- 20:1 | Ce serait un agrandissement.
+- 1:2 | Le trait mesurerait 1 000 mm.
+= \(2\,000 \div 100 = 20\).
+
+@chapitre materiaux | Les matériaux | fiches/quatrieme-technologie/materiaux.html | fiches/quatrieme-technologie/materiaux.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion comparer | Comparer | 2. Comparer
+@notion tests | Des tests simples | 3. Des tests simples
+@notion senegal | Au Sénégal | 4. Des bois et des matériaux du Sénégal
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | À quelle famille appartient le bois ?
++ organiques
+- métalliques | Ce sont le fer, le cuivre…
+- minéraux | Ce sont le verre, la pierre…
+- composites | Ils associent plusieurs matériaux.
+= Il vient d’un être vivant.
+
+? 1 comparer | Quel matériau conduit très bien le courant ?
++ le cuivre
+- le verre | C’est un isolant.
+- le plastique | C’est un isolant.
+- le bois sec | C’est un isolant.
+= On l’utilise pour les fils.
+
+? 1 comparer | Quel métal rouille ?
++ l’acier
+- l’aluminium | Il ne rouille pas.
+- le cuivre | Il verdit, mais ne rouille pas.
+- l’or | Il ne rouille pas.
+= Il contient surtout du fer.
+
+? 1 mots | Qu’est-ce que le banco ?
++ un mélange de terre et de paille
+- un métal | C’est de la terre.
+- un plastique | C’est de la terre.
+- un bois | C’est de la terre.
+= Il garde la maison fraîche.
+
+? 2 mots | De quoi est fait l’acier ?
++ de fer et d’un peu de carbone
+- de cuivre et d’étain | C’est le bronze.
+- de cuivre et de zinc | C’est le laiton.
+- de sable et d’eau | Ce n’est pas un métal.
+= C’est un alliage.
+
+? 2 retenir | Lequel est un matériau composite ?
++ le béton armé
+- le cuivre | C’est un métal seul.
+- le verre | C’est un minéral.
+- le coton | C’est un textile naturel.
+= Il associe le béton et l’acier.
+
+? 2 tests | Comment savoir si un objet conduit le courant, avec du petit matériel d’école ?
++ le placer dans un circuit avec une pile et une lampe
+- le mettre dans l’eau | On teste s’il flotte.
+- le rayer | On teste sa dureté.
+- le peser | On mesure sa masse.
+= Toujours avec une pile, jamais avec une prise.
+
+? 2 comparer | Pourquoi fabrique-t-on des avions en aluminium ?
++ parce qu’il est léger
+- parce qu’il rouille | Il ne rouille pas.
+- parce qu’il est transparent | C’est un métal opaque.
+- parce qu’il est lourd | Il est bien plus léger que l’acier.
+= Densité 2,7 contre 7,8 pour l’acier.
+
+? 2 pieges | Quel métal est attiré par un aimant ?
++ le fer
+- l’aluminium | Il n’est pas magnétique.
+- le cuivre | Il n’est pas magnétique.
+- l’or | Il n’est pas magnétique.
+= Beaucoup d’aciers aussi.
+
+? 2 senegal | Quel bois sert à fabriquer des toitures et résiste aux termites ?
++ le rônier
+- le fromager | C’est un bois tendre.
+- le papayer | Son tronc est mou.
+- le bananier | Ce n’est pas du bois.
+= Certaines espèces sont protégées.
+
+? 3 pieges | Un matériau lourd est-il toujours solide ?
++ non, la masse et la solidité sont deux choses différentes
+- oui, toujours | Un matériau lourd peut casser facilement.
+- oui, sauf le bois | La règle est fausse.
+- non, il est toujours fragile | Cela dépend du matériau.
+= L’aluminium est léger et solide.
+
+? 3 mots | Pourquoi un seau en thermoplastique peut-il être fondu et moulé de nouveau ?
++ parce qu’il se ramollit à la chaleur
+- parce qu’il est en métal | C’est un plastique.
+- parce qu’il pourrit vite | Il met très longtemps à disparaître.
+- parce qu’il conduit le courant | C’est un isolant.
+= Cela permet de le recycler.
+
+@chapitre beton | Mortier et béton | fiches/quatrieme-technologie/materiaux-mortier-beton.html | fiches/quatrieme-technologie/materiaux-mortier-beton.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion nature | Choisir un matériau | 1. Nature et propriétés
+@notion melanges | Les mélanges | 2. Différencier les mélanges
+@notion meca | Compression et traction | 3. Comportement mécanique
+@notion protection | Protection et entretien | 4. Protection et entretien
+@notion pieges | Le piège | Piège à éviter
+
+? 1 melanges | De quoi est fait le mortier ?
++ d’un liant, de sable et d’eau
+- de ciment seul | Le ciment n’est que le liant.
+- de graviers et d’acier | Il n’y a ni l’un ni l’autre.
+- de bois et de colle | Ce n’est pas du mortier.
+= Il sert à lier les briques.
+
+? 1 melanges | Qu’ajoute-t-on au ciment, à l’eau et au sable pour faire du béton ?
++ des graviers
+- de la paille | On l’utilise dans le banco.
+- du sel | Il abîme le béton armé.
+- du plâtre | Ce n’est pas le constituant attendu.
+= Les gros grains s’appellent des granulats.
+
+? 1 retenir | Que contient le béton armé en plus du béton ?
++ des barres d’acier
+- des armes | « Armé » vient d’« armature ».
+- du bois | Ce sont des barres d’acier.
+- du verre | Ce sont des barres d’acier.
+= On les appelle des armatures.
+
+? 1 pieges | Le ciment est :
++ un liant
+- un mur | C’est une poudre qui lie.
+- un métal | C’est une poudre minérale.
+- la même chose que le béton | Il n’en est qu’une partie.
+= Il durcit avec l’eau.
+
+? 2 meca | À quel effort le béton résiste-t-il bien ?
++ à la compression
+- à la traction | Il y résiste mal.
+- à aucun effort | Il résiste bien quand on l’écrase.
+- au feu seulement | Ce n’est pas la question.
+= Compression : on appuie dessus.
+
+? 2 meca | Pourquoi met-on de l’acier dans le béton ?
++ pour résister quand on tire
+- pour la couleur | On ne voit pas les barres.
+- pour le rendre plus léger | L’acier est lourd.
+- pour conduire le courant | Ce n’est pas le but.
+= L’acier reprend les efforts de traction.
+
+? 2 nature | Quel critère compte pour choisir le matériau d’un toit au soleil ?
++ s’il laisse passer la chaleur ou non
+- son odeur | Ce n’est pas le plus important.
+- son nom | Il ne change rien.
+- l’âge du maçon | Ce n’est pas une propriété.
+= C’est la conductivité thermique.
+
+? 2 protection | Que peut faire l’eau aux barres d’acier d’un mur abîmé ?
++ les faire rouiller
+- les renforcer | Elle les abîme.
+- les faire fondre | L’acier fond à très haute température.
+- rien | L’acier rouille.
+= La rouille gonfle et fait éclater le béton.
+
+? 2 protection | Vous voyez une grande fissure dans un mur de la classe. Que faire ?
++ s’éloigner et prévenir un responsable
+- y mettre le doigt | C’est dangereux.
+- la cacher avec une affiche | Le danger resterait.
+- taper dessus | C’est dangereux.
+= Un professionnel doit l’examiner.
+
+? 2 melanges | Quelle est la différence entre mortier et béton ?
++ le béton contient aussi de gros grains
+- le mortier contient de l’acier | C’est le béton armé.
+- le béton ne contient pas de ciment | Il en contient.
+- il n’y en a pas | Les graviers font la différence.
+= Mortier : sable. Béton : sable et graviers.
+
+? 3 meca | Une poutre plie sous la charge. Où est-elle étirée ?
++ en bas
+- en haut | Le haut est écrasé.
+- nulle part | Une poutre qui plie est étirée d’un côté.
+- partout pareil | Un côté est écrasé, l’autre étiré.
+= C’est là que l’acier est très utile.
+
+? 3 retenir | Pourquoi un élève ne doit-il pas décider seul des quantités pour une vraie dalle ?
++ la solidité dépend d’un calcul fait par un professionnel
+- le ciment est trop cher | Le danger est l’effondrement.
+- c’est interdit de parler du béton | On peut l’étudier.
+- toutes les dalles sont pareilles | Elles dépendent de la charge et du terrain.
+= La vie des habitants en dépend.
+
+@chapitre outils | Outils et fabrication | fiches/quatrieme-technologie/outils-fabrication.html | fiches/quatrieme-technologie/outils-fabrication.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion outillage | L’outillage | 1. L’outillage
+@notion pied | Le pied à coulisse | 2. Le pied à coulisse
+@notion assemblages | Les assemblages | 3. Les assemblages
+@notion securite | La sécurité | 5. La sécurité
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Que fait-on en premier ?
++ mesurer
+- couper | Il faut d’abord mesurer et tracer.
+- peindre | C’est une finition.
+- assembler | Il faut d’abord les pièces.
+= Mesurer, tracer, couper, façonner, assembler, finir, contrôler.
+
+? 1 outillage | Quel outil sert à couper le bois ?
++ la scie égoïne
+- la lime | Elle use le métal.
+- le tournevis | Il sert à visser.
+- le mètre | Il sert à mesurer.
+= Pour le métal, on prend la scie à métaux.
+
+? 1 outillage | Avec quoi trace-t-on sur le métal ?
++ une pointe à tracer
+- un pinceau | Le trait serait trop large.
+- un marteau | Il sert à frapper.
+- une clé | Elle sert à serrer.
+= Sur le bois, on utilise un crayon.
+
+? 1 securite | Que porte-t-on pour protéger ses yeux à l’atelier ?
++ des lunettes de protection
+- une casquette | Elle ne protège pas les yeux.
+- des écouteurs | Ils empêchent d’entendre un danger.
+- rien | Un éclat peut blesser.
+= C’est un équipement de protection individuelle.
+
+? 2 assemblages | Lequel est un assemblage démontable ?
++ le boulon
+- la soudure | Elle est permanente.
+- la colle | Elle est permanente.
+- le rivet | Il faut le détruire pour l’enlever.
+= Une vis et un écrou se dévissent.
+
+? 2 pied | Au pied à coulisse, le zéro est juste après 23 et le 6e trait est aligné. Quelle est la mesure, en mm ?
+N 23,6
+= 23 mm entiers et 6 dixièmes.
+
+? 2 mots | À quoi sert un gabarit ?
++ à tracer plusieurs pièces pareilles
+- à peser les pièces | On utilise une balance.
+- à percer | On utilise une perceuse.
+- à coller | On utilise de la colle.
+= C’est un modèle.
+
+? 2 mots | Que veut dire « ébavurer » ?
++ enlever les petits bords coupants
+- nettoyer sa bouche | Ici, il s’agit d’une pièce.
+- peindre | C’est une finition.
+- percer | C’est une autre opération.
+= On utilise souvent une lime.
+
+? 2 mots | Où utilise-t-on le tenon et la mortaise ?
++ pour assembler du bois
+- pour souder du fer | C’est une technique du bois.
+- pour coudre | C’est une technique du bois.
+- pour mesurer | C’est un assemblage.
+= Le tenon entre dans la mortaise.
+
+? 2 outillage | Quel outil sert à poncer le bois ?
++ le papier de verre
+- la cisaille | Elle coupe la tôle.
+- le réglet | Il mesure.
+- le foret | Il perce.
+= Il rend la surface lisse.
+
+? 3 pieges | Pourquoi coupe-t-on juste à côté du trait ?
++ pour poncer ensuite jusqu’à la bonne dimension
+- pour perdre du bois | On garde une petite marge.
+- pour aller plus vite | Le but est la précision.
+- pour ne pas user le crayon | Le but est la précision.
+= Une pièce trop courte ne se rattrape pas.
+
+? 3 mots | Une cote est de 50 mm, tolérance ± 1 mm. Quelle pièce est refusée ?
++ 52 mm
+- 49 mm | Elle est acceptée.
+- 50,5 mm | Elle est acceptée.
+- 51 mm | Elle est acceptée.
+= On accepte de 49 à 51 mm.
+
+@chapitre mecanismes | Les mécanismes | fiches/quatrieme-technologie/mecanismes.html | fiches/quatrieme-technologie/mecanismes.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion levier | Le levier | 1. Le levier
+@notion roues | Engrenages et poulies | 2. Engrenages et poulies
+@notion transformer | Transformer un mouvement | 3. Transformer un mouvement
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 levier | Lequel de ces objets est un levier ?
++ la brouette
+- la bougie | Elle éclaire.
+- le verre | Il contient.
+- le ballon | Il roule.
+= Le point d’appui est la roue.
+
+? 1 roues | Deux roues dentées se touchent. Comment tournent-elles ?
++ en sens contraires
+- dans le même sens | C’est le cas avec une chaîne.
+- elles ne tournent pas | L’une entraîne l’autre.
+- toujours à la même vitesse | Cela dépend du nombre de dents.
+= C’est un engrenage.
+
+? 1 retenir | Quels sont les deux grands types de mouvements ?
++ la rotation et la translation
+- le chaud et le froid | Ce sont des températures.
+- le haut et le bas | Ce sont des positions.
+- le bruit et le silence | Ce sont des sons.
+= Tourner ou se déplacer sans tourner.
+
+? 1 mots | Comment appelle-t-on la roue qui entraîne l’autre ?
++ la roue menante
+- la roue menée | C’est celle qui est entraînée.
+- la roue libre | Elle n’entraîne rien.
+- la roue de secours | Ce n’est pas le sujet.
+= On dit aussi « motrice ».
+
+? 2 levier | Charge : 600 N à 0,2 m de l’appui. L’effort est à 1,2 m. Combien vaut-il, en N ?
+N 100
+= \(600 \times 0{,}2 \div 1{,}2 = 100\).
+
+? 2 roues | Une roue de 40 dents entraîne une roue de 20 dents. Comment tourne la seconde ?
++ deux fois plus vite
+- deux fois moins vite | La petite roue va plus vite.
+- à la même vitesse | Il faudrait autant de dents.
+- quatre fois plus vite | \(40 \div 20 = 2\).
+= Une petite roue fait plus de tours.
+
+? 2 transformer | Quel mécanisme change une rotation en va-et-vient ?
++ la bielle-manivelle
+- la poulie fixe | Elle change la direction d’un effort.
+- le levier | Il ne fait pas cette transformation.
+- la chaîne | Elle transmet une rotation.
+= On la trouve dans les moteurs.
+
+? 2 transformer | Quel objet utilise une vis et un écrou ?
++ l’étau
+- la balance romaine | C’est un levier.
+- le casse-noix | C’est un levier.
+- la chaîne de vélo | C’est une transmission par chaîne.
+= On tourne, la mâchoire avance.
+
+? 2 retenir | Que fait une poulie fixe ?
++ elle change la direction de l’effort
+- elle divise l’effort par dix | Une poulie fixe ne le réduit pas.
+- elle chauffe l’eau | Ce n’est pas son rôle.
+- elle freine toujours | Ce n’est pas son rôle.
+= On tire vers le bas, la charge monte.
+
+? 2 roues | Sur un vélo, dans quel sens tournent le plateau et le pignon ?
++ dans le même sens
+- en sens contraires | C’est le cas de deux roues qui se touchent.
+- le pignon ne tourne pas | Il fait tourner la roue.
+- le plateau recule | Il avance avec le pédalier.
+= La chaîne les relie.
+
+? 3 pieges | Avec un long levier, on force moins. Que perd-on ?
++ de la distance : il faut bouger la main plus loin
+- rien | On échange force et distance.
+- de la charge | Elle reste la même.
+- du poids | Il ne change pas.
+= On gagne en force, on perd en distance.
+
+? 3 roues | Une roue de 60 dents tourne à 100 tours par minute et entraîne une roue de 30 dents. À quelle vitesse tourne la seconde, en tours par minute ?
+N 200
+= \(100 \times 60 \div 30 = 200\).
+
+@chapitre mouvements | Les mouvements | fiches/quatrieme-technologie/mouvements-degres-liberte.html | fiches/quatrieme-technologie/mouvements-degres-liberte.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion referentiel | Le point de vue | 1. Référentiel et mouvement
+@notion libertes | Six libertés | 2. Six libertés élémentaires
+@notion identifier | Identifier | 3. Identifier un mouvement
+@notion trajectoire | La trajectoire | 4. Amplitude et trajectoire
+@notion pieges | Le piège | Piège à éviter
+
+? 1 identifier | Une porte que l’on ouvre fait :
++ une rotation
+- une translation | C’est le cas d’un tiroir.
+- aucun mouvement | Elle tourne.
+- un saut | Elle tourne.
+= Autour de l’axe des charnières.
+
+? 1 identifier | Un tiroir que l’on tire fait :
++ une translation
+- une rotation | Il ne tourne pas.
+- deux rotations | Il ne tourne pas.
+- un cercle | Il avance tout droit.
+= Il garde la même orientation.
+
+? 1 libertes | Combien de mouvements simples un objet libre dans l’espace peut-il faire ?
+N 6
+= Trois translations et trois rotations.
+
+? 1 trajectoire | Un point d’une roue fixée tourne. Quel chemin fait-il ?
++ un cercle
+- une droite | C’est le cas d’une translation rectiligne.
+- un carré | Il reste à la même distance de l’axe.
+- un point | Seul le centre reste sur place.
+= Il reste à la même distance de l’axe.
+
+? 2 trajectoire | Une porte ouverte à 90° a fait :
++ un quart de tour
+- un demi-tour | C’est 180°.
+- un tour complet | C’est 360°.
+- deux tours | C’est 720°.
+= \(360 \div 4 = 90\).
+
+? 2 libertes | Que désigne Rx ?
++ une rotation autour de l’axe x
+- une translation le long de x | On la note Tx.
+- un rayon | Ce n’est pas ce sens ici.
+- une réparation | Ce n’est pas ce sens ici.
+= R pour rotation, T pour translation.
+
+? 2 referentiel | Un élève est assis dans un bus qui roule. Par rapport au bus, il est :
++ immobile
+- en mouvement rapide | C’est par rapport à la route.
+- en rotation | Il ne tourne pas.
+- en translation | C’est par rapport à la route.
+= Le mouvement dépend de ce que l’on prend comme repère.
+
+? 2 retenir | Dans une translation, l’objet :
++ garde la même orientation
+- tourne sur lui-même | C’est une rotation.
+- change de forme | Il reste le même.
+- reste sur place | Il se déplace.
+= Tous ses points bougent de la même façon.
+
+? 2 referentiel | Que faut-il préciser quand on dit qu’un objet bouge ?
++ par rapport à quoi
+- son prix | Il ne change pas le mouvement.
+- sa couleur | Elle ne change pas le mouvement.
+- son propriétaire | Il ne change pas le mouvement.
+= C’est le référentiel.
+
+? 2 trajectoire | Un demi-tour correspond à un angle de combien de degrés ?
+N 180
+= Un tour complet vaut 360°.
+
+? 3 pieges | Une roue de vélo qui avance sur la route fait, par rapport à la route :
++ une rotation et une translation
+- seulement une rotation | Elle avance aussi.
+- seulement une translation | Elle tourne aussi.
+- aucun mouvement | Elle avance en tournant.
+= Une pièce peut combiner les deux.
+
+? 3 libertes | Un tiroir bien guidé a combien de libertés ?
+N 1
+= Une seule translation ; les autres mouvements sont bloqués.
+
+@chapitre liaisons | Les liaisons | fiches/quatrieme-technologie/liaisons-schema-cinematique.html | fiches/quatrieme-technologie/liaisons-schema-cinematique.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion modeles | Les modèles de liaisons | 1. Modèles de liaisons
+@notion classes | Les groupes de pièces | 3. Classes d’équivalence
+@notion exemple | L’exemple de la porte | 4. Exemple simple
+@notion methode | La méthode | Méthode
+@notion pieges | Le piège | Piège à éviter
+
+? 1 modeles | Quelle liaison existe entre une porte et son cadre ?
++ un pivot
+- une glissière | C’est le cas d’un tiroir.
+- un encastrement | La porte ne bougerait pas.
+- une rotule | Elle tournerait dans tous les sens.
+= Une seule rotation.
+
+? 1 modeles | Quelle liaison existe entre un tiroir et son meuble ?
++ une glissière
+- un pivot | Le tiroir ne tourne pas.
+- une rotule | Le tiroir ne tourne pas.
+- un encastrement | Le tiroir bouge.
+= Une seule translation.
+
+? 1 modeles | Deux pièces soudées forment :
++ un encastrement
+- un pivot | Elles ne tournent pas.
+- une glissière | Elles ne glissent pas.
+- une rotule | Elles ne tournent pas.
+= Aucun mouvement possible.
+
+? 1 retenir | Que fait une liaison ?
++ elle limite les mouvements
+- elle peint les pièces | Ce n’est pas son rôle.
+- elle augmente la masse | Ce n’est pas son rôle.
+- elle permet tous les mouvements | Elle en bloque certains.
+= Entre deux pièces.
+
+? 2 modeles | Combien de rotations permet une rotule ?
+N 3
+= Comme une boule dans une coupe.
+
+? 2 modeles | Une tige ronde peut tourner et coulisser dans un tube. Quelle est cette liaison ?
++ un pivot glissant
+- un pivot | Il ne permet pas de coulisser.
+- une glissière | Elle ne permet pas de tourner.
+- un encastrement | Rien ne bougerait.
+= Une rotation et une translation sur le même axe.
+
+? 2 modeles | Combien de libertés a un encastrement ?
+N 0
+= Les deux pièces sont solidaires.
+
+? 2 classes | Qu’est-ce qu’un groupe de pièces solidaires ?
++ des pièces qui ne bougent pas les unes par rapport aux autres
+- des pièces de même couleur | La couleur ne compte pas.
+- des pièces du même métal | La matière ne compte pas.
+- des pièces qui se frottent | Elles seraient en mouvement.
+= On les dessine comme un seul solide.
+
+? 2 exemple | Dans une porte montée, avec quoi les vis de la porte sont-elles solidaires ?
++ avec la porte
+- avec le mur d’en face | Elles n’y touchent pas.
+- avec la clé | Elle est indépendante.
+- avec rien | Elles bougent avec la porte.
+= Elles bougent en même temps qu’elle.
+
+? 2 methode | Pour nommer une liaison, que faut-il chercher d’abord ?
++ les deux groupes de pièces et leurs mouvements
+- le prix des pièces | Il ne dit rien du mouvement.
+- le nom du fabricant | Il ne dit rien du mouvement.
+- la date d’achat | Elle ne dit rien du mouvement.
+= Ensuite, on choisit le nom.
+
+? 3 modeles | L’épaule permet de bouger le bras dans tous les sens. Elle ressemble à :
++ une rotule
+- un pivot | Le genou s’en rapproche plus.
+- une glissière | Le bras ne glisse pas.
+- un encastrement | Le bras bouge.
+= Trois rotations.
+
+? 3 pieges | Deux liaisons pivot ont-elles forcément la même forme ?
++ non, seul le mouvement permis compte
+- oui, toujours | Une charnière et une roue sont différentes.
+- oui, si elles sont en acier | La matière ne compte pas.
+- non, car un pivot n’a pas de mouvement | Il a une rotation.
+= Une porte et une roue de brouette sont deux pivots.
+
+@chapitre energie | L’énergie électrique | fiches/quatrieme-technologie/energie-electricite.html | fiches/quatrieme-technologie/energie-electricite.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion solaire | Le kit solaire | 1. Chaîne d’énergie d’un kit solaire
+@notion calcul | Calculer sa consommation | 2. Calculer sa consommation
+@notion securite | La sécurité | 4. Sécurité
+@notion economiser | Économiser | 5. Économiser
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quelle est l’unité de la puissance ?
++ le watt
+- le kilowattheure | C’est une unité d’énergie.
+- le volt | C’est l’unité de la tension.
+- le mètre | C’est une unité de longueur.
+= On écrit W.
+
+? 1 retenir | Laquelle est une énergie renouvelable ?
++ l’énergie solaire
+- le pétrole | Il s’épuise.
+- le charbon | Il s’épuise.
+- le gaz naturel | Il s’épuise.
+= Avec le vent, l’eau et la biomasse.
+
+? 1 securite | Vous voyez un fil dénudé qui fait des étincelles. Que faire ?
++ s’éloigner et prévenir un adulte
+- le toucher pour vérifier | C’est mortel.
+- verser de l’eau | L’eau conduit le courant.
+- le réparer soi-même | C’est le travail d’un professionnel.
+= On empêche aussi les petits de s’approcher.
+
+? 1 economiser | Quel geste économise l’électricité ?
++ éteindre la lampe en sortant
+- laisser la télévision en veille | Elle consomme encore.
+- ouvrir le réfrigérateur sans arrêt | Il doit refroidir de nouveau.
+- allumer en plein jour | La lumière du soleil est gratuite.
+= Les lampes LED consomment peu.
+
+? 2 calcul | Un ventilateur de 50 W fonctionne 10 h. Quelle énergie consomme-t-il, en kWh ?
+N 0,5
+= \(50 \times 10 = 500\) Wh, soit 0,5 kWh.
+
+? 2 calcul | Une famille consomme 3,5 kWh par jour. Combien cela fait-il en 30 jours, en kWh ?
+N 105
+= \(3{,}5 \times 30\).
+
+? 2 pieges | Que mesure le kilowattheure ?
++ une énergie
+- une puissance | C’est le kilowatt.
+- une tension | C’est le volt.
+- une durée | C’est l’heure.
+= C’est ce que le compteur affiche.
+
+? 2 mots | À quoi sert un disjoncteur ?
++ à couper le courant quand il devient trop fort
+- à produire du courant | Il protège.
+- à compter l’énergie | C’est le compteur.
+- à éclairer | C’est la lampe.
+= Il réduit le risque d’incendie.
+
+? 2 securite | Une personne touche encore un câble électrique. Que faire ?
++ ne pas la toucher et appeler les secours
+- la tirer par la main | Vous seriez électrocuté aussi.
+- lui jeter de l’eau | L’eau aggrave le danger.
+- couper le câble | C’est mortel.
+= On prévient un adulte ; SAMU : 1515.
+
+? 2 mots | Où utilise-t-on souvent un montage va-et-vient ?
++ dans un couloir
+- dans un réfrigérateur | Ce n’est pas utile.
+- dans un téléphone | Ce n’est pas utile.
+- dans une radio | Ce n’est pas utile.
+= On commande une lampe de deux endroits.
+
+? 3 calcul | Quatre lampes de 10 W éclairent 5 h par jour. À 120 F le kWh (prix d’exercice), quel est le coût par jour, en F ?
+N 24
+= \(4 \times 10 \times 5 = 200\) Wh \(= 0{,}2\) kWh ; \(0{,}2 \times 120 = 24\).
+
+? 3 solaire | La nuit, d’où vient le courant d’un kit solaire ?
++ de la batterie, chargée le jour
+- du panneau | Il ne produit rien la nuit.
+- de la lune | Sa lumière est trop faible.
+- de la lampe | Elle consomme du courant.
+= Panneau, batterie, lampe.
+
+@chapitre electronique | Les composants électroniques | fiches/quatrieme-technologie/electronique-composants.html | fiches/quatrieme-technologie/electronique-composants.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion constituants | Les composants | 2. Constituants usuels
+@notion chaine | Information et énergie | 3. Chaîne d’information et d’énergie
+@notion schema | Lire un schéma | 4. Lire un schéma sans le réaliser
+@notion pieges | Le piège | Piège à éviter
+
+? 1 constituants | Quel composant produit de la lumière ?
++ la LED
+- la résistance | Elle limite le courant.
+- l’interrupteur | Il ouvre ou ferme le circuit.
+- le transistor | Il sert souvent de commande.
+= On dit aussi « DEL ».
+
+? 1 constituants | À quoi sert un interrupteur ?
++ à ouvrir ou fermer le circuit
+- à fournir l’énergie | C’est la pile.
+- à mesurer la lumière | C’est un capteur.
+- à refroidir | Ce n’est pas son rôle.
+= Circuit ouvert : le courant ne passe pas.
+
+? 1 constituants | À quoi sert une résistance ?
++ à limiter le courant
+- à produire du courant | C’est la pile.
+- à éclairer | C’est la LED.
+- à capter le son | C’est le micro.
+= Elle protège par exemple une LED.
+
+? 1 schema | La lampe est éteinte car le circuit est ouvert. Que faut-il faire sur le schéma ?
++ fermer l’interrupteur
+- enlever la pile | La lampe n’aurait plus d’énergie.
+- ajouter un trou | Le circuit resterait ouvert.
+- changer de couleur | Cela ne change rien.
+= Le courant a besoin d’un chemin fermé.
+
+? 2 constituants | Que fait une diode ?
++ elle laisse passer le courant surtout dans un sens
+- elle le laisse passer dans les deux sens | C’est le contraire de son rôle.
+- elle le stocke | Ce n’est pas son rôle.
+- elle le mesure | Ce n’est pas son rôle.
+= Comme une porte à sens unique.
+
+? 2 constituants | Que fait un capteur ?
++ il donne une information sur la lumière, la chaleur…
+- il éclaire | C’est la LED.
+- il coupe le fil | Ce n’est pas son rôle.
+- il recharge la pile | Ce n’est pas son rôle.
+= Un détecteur de lumière est un capteur.
+
+? 2 schema | Qu’est-ce qu’un court-circuit ?
++ un chemin presque sans résistance, donc dangereux
+- un petit circuit de course | Ce n’est pas le sens.
+- un circuit éteint | C’est un circuit ouvert.
+- un circuit en papier | C’est un schéma.
+= Le courant devient très fort et chauffe.
+
+? 2 pieges | Une LED est-elle un interrupteur ?
++ non, c’est une diode qui éclaire
+- oui, elle ouvre le circuit | Ce n’est pas son rôle.
+- oui, quand elle est rouge | La couleur ne change rien.
+- non, c’est une pile | Elle ne fournit pas l’énergie.
+= Elle a un sens de branchement.
+
+? 2 constituants | Quel composant sert à commander ou à amplifier un signal ?
++ le transistor
+- la pile | Elle fournit l’énergie.
+- le fil | Il transporte le courant.
+- la LED | Elle éclaire.
+= Il y en a des milliards dans un téléphone.
+
+? 2 retenir | Où fait-on les essais de circuits en classe ?
++ sur papier ou avec un simulateur
+- sur une prise de la maison | C’est mortel.
+- sur un poteau électrique | C’est mortel.
+- sur une batterie abîmée | Elle peut brûler ou exploser.
+= Jamais avec le courant de la maison.
+
+? 3 chaine | Un lampadaire s’allume seul le soir. Dans quel ordre l’information circule-t-elle ?
++ capteur, traitement, commande de la lampe
+- lampe, capteur, pile | La lampe est à la fin.
+- commande, lampe, capteur | Il faut d’abord capter.
+- traitement, capteur, lampe | On traite ce que l’on a capté.
+= Il détecte d’abord que la lumière baisse.
+
+? 3 chaine | Quelle est la différence entre l’information et l’énergie dans un éclairage automatique ?
++ l’information dit quand allumer, l’énergie fait briller la lampe
+- c’est la même chose | Elles ont deux rôles.
+- l’énergie dit quand allumer | C’est l’information.
+- l’information fait briller la lampe | C’est l’énergie.
+= Le capteur informe, la source alimente.
+
+@chapitre informatique | L’informatique | fiches/quatrieme-technologie/informatique.html | fiches/quatrieme-technologie/informatique.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion raccourcis | Les raccourcis | 2. Raccourcis utiles
+@notion tableur | Le tableur | 3. Le tableur
+@notion algo | L’algorithme | 4. Un algorithme
+@notion internet | Internet responsable | 5. Internet responsable
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Lequel est un périphérique d’entrée ?
++ le clavier
+- l’écran | Il est de sortie.
+- l’imprimante | Elle est de sortie.
+- le haut-parleur | Il est de sortie.
+= Il envoie des informations à l’ordinateur.
+
+? 1 raccourcis | Que fait Ctrl + C ?
++ il copie
+- il coupe | C’est Ctrl + X.
+- il colle | C’est Ctrl + V.
+- il imprime | C’est Ctrl + P.
+= Puis Ctrl + V pour coller.
+
+? 1 internet | Quel est le meilleur mot de passe ?
++ un mot de passe long, que vous gardez secret
+- 1234 | Il est trop facile à deviner.
+- votre prénom | Il est trop facile à deviner.
+- un mot de passe donné à vos amis | Il ne serait plus secret.
+= On ne le partage pas.
+
+? 1 mots | Que fait un navigateur ?
++ il affiche les sites Internet
+- il imprime les photos | C’est l’imprimante.
+- il protège du feu | Ce n’est pas son rôle.
+- il conduit une pirogue | Ce n’est pas ce sens ici.
+= Chrome, Firefox, Safari…
+
+? 2 tableur | Dans un tableur, que désigne B2 ?
++ la cellule de la colonne B, ligne 2
+- la ligne B, colonne 2 | La lettre est la colonne.
+- deux fichiers | C’est une case.
+- une formule | C’est l’adresse d’une case.
+= La lettre d’abord, le nombre ensuite.
+
+? 2 tableur | Par quel signe commence une formule ?
++ =
+- + | On met le signe égal.
+- ? | On met le signe égal.
+- # | On met le signe égal.
+= Exemple : =B2*C2.
+
+? 2 tableur | B2 contient 300 et C2 contient 4. Que donne =B2*C2 ?
+N 1200
+= L’étoile veut dire « multiplié par ».
+
+? 2 retenir | Laquelle est la plus grande quantité ?
++ 1 Go
+- 1 Mo | Il en faut environ 1 000 pour 1 Go.
+- 1 Ko | Il est bien plus petit.
+- 1 octet | C’est la plus petite des quatre.
+= Octet, Ko, Mo, Go.
+
+? 2 mots | Un message vous dit : « Vous avez gagné, donnez votre code. » Qu’est-ce que c’est ?
++ de l’hameçonnage
+- un cadeau | C’est un piège.
+- un moteur de recherche | C’est un piège.
+- une mise à jour | C’est un piège.
+= On ne répond pas et on ne clique pas.
+
+? 2 algo | Qu’est-ce qu’un algorithme ?
++ une suite d’instructions pour résoudre un problème
+- un virus | C’est une méthode.
+- une marque d’ordinateur | C’est une méthode.
+- un câble | C’est une méthode.
+= Comme une recette de cuisine.
+
+? 3 algo | Un programme calcule la moyenne. Si elle est supérieure ou égale à 10, il affiche « Admis », sinon « À revoir ». Qu’affiche-t-il pour 8, 9 et 13 ?
++ Admis
+- À revoir | La moyenne est \(30 \div 3 = 10\), et 10 suffit.
+- 30 | C’est la somme.
+- rien | Il affiche toujours un message.
+= « Supérieure ou égale à 10 » comprend 10.
+
+? 3 pieges | Pourquoi faut-il enregistrer son travail avant d’éteindre ?
++ la mémoire vive s’efface à l’arrêt
+- l’écran garde tout | Il ne fait qu’afficher.
+- Internet efface le disque | Ce n’est pas la raison.
+- le clavier garde le texte | Il ne garde rien.
+= Raccourci : Ctrl + S.
+
+@chapitre habitat | Habitat et construction | fiches/quatrieme-technologie/habitat-ouvrages-construction.html | fiches/quatrieme-technologie/habitat-ouvrages-construction.html#entrainement | 
+@notion fonctions | Les fonctions | 1. Fonctions d’un ouvrage
+@notion documents | Les documents | 2. Documents avant construction
+@notion phases | Les phases et les acteurs | 3. Phases et acteurs
+@notion observer | Observer un bâtiment | 4. Observer un bâtiment
+@notion pieges | Le piège | Piège à éviter
+
+? 1 observer | Quelle partie transmet le poids du bâtiment au sol ?
++ les fondations
+- le toit | Il protège de la pluie.
+- les fenêtres | Elles laissent entrer l’air et la lumière.
+- la peinture | Elle décore et protège.
+= Elles sont sous le sol.
+
+? 1 observer | À quoi sert surtout la toiture ?
++ à protéger de la pluie et du soleil
+- à laisser entrer les gens | C’est la porte.
+- à porter le sol | Ce sont les fondations.
+- à séparer les chambres | Ce sont les murs.
+= Elle couvre le bâtiment.
+
+? 1 fonctions | Lequel sert à passer au-dessus d’un fleuve ?
++ un pont
+- un silo | Il stocke les grains.
+- une digue | Elle retient l’eau.
+- un forage | Il puise l’eau.
+= C’est aussi un ouvrage.
+
+? 1 phases | Que construit-on en premier ?
++ les fondations
+- le toit | Il vient après les murs.
+- les peintures | Elles viennent à la fin.
+- les fenêtres | Elles viennent après les murs.
+= Du bas vers le haut.
+
+? 2 documents | Quel plan montre où se trouve le terrain dans le quartier ?
++ le plan de situation
+- le plan de masse | Il montre le bâtiment sur le terrain.
+- la façade | Elle montre un côté du bâtiment.
+- le devis | Il donne les prix.
+= On y voit les rues autour.
+
+? 2 documents | Que montre le plan de masse ?
++ la place du bâtiment sur le terrain
+- le poids du bâtiment | Ce n’est pas une masse en kilos.
+- les meubles | Ils ne sont pas dessus.
+- le pays entier | C’est une carte.
+= Avec les limites du terrain.
+
+? 2 fonctions | De quoi tient-on compte pour choisir l’emplacement des fenêtres ?
++ du soleil et du vent
+- du nom du propriétaire | Il ne change rien.
+- du jour de la semaine | Il ne change rien.
+- du prix du riz | Il ne change rien.
+= Une bonne aération garde la maison fraîche.
+
+? 2 phases | Qui dessine les plans d’un bâtiment ?
++ l’architecte
+- le plombier | Il installe l’eau.
+- le peintre | Il peint.
+- le carreleur | Il pose les carreaux.
+= Chacun a son métier.
+
+? 2 documents | Que faut-il obtenir avant de construire une maison en ville ?
++ une autorisation de construire
+- un permis de conduire | Il sert à conduire.
+- un bulletin de notes | Il n’a pas de rapport.
+- rien | La loi demande une autorisation.
+= La demande se fait auprès de l’administration.
+
+? 2 fonctions | Pourquoi ne faut-il pas construire dans une zone où l’eau s’accumule ?
++ la maison risque d’être inondée
+- la vue est moins belle | Le danger est l’inondation.
+- c’est trop loin | Le danger est l’inondation.
+- le sable manque | Le danger est l’inondation.
+= Elle empêche aussi l’eau de s’écouler.
+
+? 3 pieges | Un croquis de cahier suffit-il pour bâtir ?
++ non, il faut un dossier fait par des professionnels
+- oui, s’il est propre | Il ne garantit pas la solidité.
+- oui, s’il est en couleur | Il ne garantit pas la solidité.
+- non, car on n’a jamais besoin de plan | Un plan est indispensable.
+= La sécurité des habitants en dépend.
+
+? 3 observer | Tous les murs portent-ils le toit ?
++ non, certains séparent seulement les pièces
+- oui, tous | Une simple cloison ne porte rien.
+- non, aucun | Les murs porteurs le font.
+- oui, sauf les murs peints | La peinture ne change rien.
+= Seul un professionnel peut dire lequel est porteur.
+
+@chapitre projet | Le projet et la maquette | fiches/quatrieme-technologie/projet-maquette.html | fiches/quatrieme-technologie/projet-maquette.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion planning | Le planning | 1. Organiser : le planning
+@notion maquette | La maquette | 2. Exemple : une maquette de maison solaire
+@notion devis | Le devis | 3. Le devis
+@notion cycle | Le cycle de vie | 4. Le cycle de vie
+@notion impacts | Comparer | 4 bis. Comparer les impacts
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Qu’est-ce qu’une maquette ?
++ un modèle réduit
+- un objet plus grand que le vrai | Une maquette de maison est plus petite.
+- une facture | C’est un modèle.
+- un outil | C’est un modèle.
+= Elle montre l’objet avant de le construire.
+
+? 1 planning | À quoi sert un planning ?
++ à savoir qui fait quoi et quand
+- à connaître le prix | C’est le devis.
+- à expliquer comment se servir de l’objet | C’est la notice.
+- à décorer la classe | Il organise le travail.
+= Chacun connaît sa tâche.
+
+? 1 mots | Qui coordonne l’équipe ?
++ le chef de projet
+- le client | Il utilise l’objet.
+- le vendeur | Il vend le matériel.
+- personne | Une équipe s’organise.
+= Il veille au délai et au budget.
+
+? 1 mots | Qu’est-ce qu’une notice ?
++ un mode d’emploi
+- un prix | C’est le devis ou la facture.
+- un plan | Il montre la forme.
+- un planning | Il montre les dates.
+= Elle explique comment utiliser l’objet.
+
+? 2 maquette | Une maison de 10 m est faite à l’échelle 1:50. Quelle est la longueur de la maquette, en cm ?
+N 20
+= \(1\,000 \div 50 = 20\) cm.
+
+? 2 maquette | Une porte de 2 m est faite à l’échelle 1:50. Quelle est sa hauteur sur la maquette, en cm ?
+N 4
+= \(200 \div 50 = 4\) cm.
+
+? 2 devis | On achète 4 cartons à 500 F et 1 panneau à 3 000 F. Quel est le total, en F ?
+N 5000
+= \(4 \times 500 + 3\,000\).
+
+? 2 pieges | Quand achète-t-on le matériel ?
++ après avoir fait les plans
+- avant de réfléchir | On risque d’acheter pour rien.
+- à la fin du projet | On ne pourrait pas fabriquer.
+- jamais | Il faut du matériel.
+= Les plans disent ce dont on a besoin.
+
+? 2 retenir | Un objet coûte 7 000 F à fabriquer. Bénéfice voulu : 1 500 F. Quel est le prix de vente, en F ?
+N 8500
+= Prix de vente = coût + bénéfice.
+
+? 2 cycle | Par quoi se termine bien le cycle de vie d’un objet ?
++ le recyclage
+- l’abandon dans la nature | Il pollue.
+- la publicité | Elle vient avant la vente.
+- la matière première | C’est le début.
+= On récupère les matériaux.
+
+? 3 impacts | La lampe A consomme 600 Wh en 10 h, la lampe B 100 Wh. Combien de fois la lampe A consomme-t-elle plus que B ?
+N 6
+= \(600 \div 100 = 6\).
+
+? 3 pieges | Le projet doit être rendu dans 4 semaines. Pourquoi ne pas fabriquer jusqu’au dernier jour ?
++ il faut garder du temps pour les essais et les corrections
+- la colle sèche trop vite | Ce n’est pas la raison principale.
+- le professeur sera absent | Ce n’est pas la raison.
+- c’est mieux de ne pas essayer | Un objet doit être testé.
+= Un premier essai montre souvent un défaut.
