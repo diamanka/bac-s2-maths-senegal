@@ -1,0 +1,1172 @@
+# Quiz de la page simulation/ – Quatrième, SVT. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-svt
+@classe Quatrième
+@matiere SVT
+
+@chapitre volcans | Le volcanisme | fiches/quatrieme-svt/volcanisme.html | fiches/quatrieme-svt/volcanisme.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion types | Deux types d’éruptions | 2. Deux types d’éruptions
+@notion origine | L’origine du magma | 3. L’origine
+@notion dangers | Dangers et bienfaits | 4. Dangers et bienfaits
+@notion dakar | Le cas de Dakar | 5. Le cas de Dakar
+
+? 1 retenir | Qu’est-ce que le magma ?
++ de la roche fondue contenant des gaz
+- de l’eau très chaude | C’est de la roche fondue.
+- de la cendre froide | La cendre est rejetée pendant l’éruption.
+- du sable brûlant | C’est de la roche fondue.
+= En surface, il perd ses gaz et devient de la lave.
+
+? 1 mots | Comment s’appelle l’ouverture en haut du volcan ?
++ le cratère
+- la cheminée | C’est le conduit par où monte le magma.
+- la chambre magmatique | C’est le réservoir, en profondeur.
+- la coulée | C’est la lave qui s’écoule.
+= C’est par là que sort la lave.
+
+? 1 dakar | Quel relief de Dakar est le reste d’un ancien volcan ?
++ les Mamelles
+- l’île de Gorée | On pense d’abord aux deux collines de Ouakam.
+- le lac Rose | C’est un lac salé.
+- la Corniche | C’est une route au bord de la mer.
+= On y trouve du basalte.
+
+? 1 mots | Où le magma s’accumule-t-il avant une éruption ?
++ dans la chambre magmatique
+- dans le cratère | C’est l’ouverture, en haut.
+- au centre de la Terre | Il naît à des dizaines de kilomètres seulement.
+- dans la mer | Il s’accumule sous le volcan.
+= C’est un réservoir en profondeur.
+
+? 2 types | Une éruption donne de longues coulées de lave fluide. Elle est :
++ effusive
+- explosive | La lave y est épaisse et les gaz explosent.
+- sismique | Ce mot parle des tremblements de terre.
+- terminée | Les coulées montrent qu’elle est en cours.
+= Exemple : le Kilauea, à Hawaï.
+
+? 2 types | Pourquoi certaines éruptions sont-elles explosives ?
++ la lave épaisse retient les gaz, qui finissent par exploser
+- la lave est trop fluide | Une lave fluide laisse partir les gaz.
+- il n’y a pas de gaz | Ce sont les gaz qui font exploser.
+- le volcan est trop petit | La taille n’explique pas l’explosion.
+= Exemple : la montagne Pelée, en 1902.
+
+? 2 types | Quelle roche donne une lave fluide en refroidissant ?
++ le basalte
+- le granite | Il se forme en profondeur.
+- le calcaire | Ce n’est pas une roche volcanique.
+- le sable | Ce n’est pas une roche volcanique.
+= C’est la roche sombre des Mamelles.
+
+? 2 origine | Pourquoi le magma monte-t-il ?
++ il est moins dense que les roches voisines et poussé par les gaz
+- il est attiré par le Soleil | Il est poussé depuis la profondeur.
+- il est plus lourd que les roches | Il est moins dense.
+- le vent l’aspire | Le vent n’agit pas en profondeur.
+= Les gaz jouent un grand rôle.
+
+? 2 dangers | Pourquoi des paysans vivent-ils près des volcans ?
++ les sols y sont très fertiles
+- il n’y a aucun danger | Le danger existe.
+- la lave éclaire la nuit | Ce n’est pas la raison.
+- il y fait toujours froid | Ce n’est pas la raison.
+= Les cendres enrichissent la terre avec le temps.
+
+? 2 retenir | Où se trouvent la plupart des volcans ?
++ aux limites des plaques
+- au milieu des plaques | Quelques-uns seulement, sur des points chauds.
+- dans les déserts | Le climat ne compte pas.
+- près des grandes villes | Les villes ne créent pas de volcans.
+= Comme la plupart des séismes.
+
+? 3 mots | Quelle est la différence entre le magma et la lave ?
++ la lave est arrivée en surface et a perdu une partie de ses gaz
+- la lave est froide, le magma est chaud | La lave est très chaude.
+- il n’y en a pas | Le magma est en profondeur, avec ses gaz.
+- le magma est solide | Il est fondu.
+= En profondeur : magma. En surface : lave.
+
+? 3 dangers | Un volcan est endormi depuis longtemps. Peut-il se réveiller ?
++ oui, c’est possible
+- non, jamais | Des volcans endormis se sont déjà réveillés.
+- oui, mais seulement la nuit | L’heure ne compte pas.
+- non, sauf s’il pleut | La pluie ne réveille pas un volcan.
+= C’est pourquoi on surveille ces volcans.
+
+@chapitre roches | Les roches magmatiques | fiches/quatrieme-svt/roches-magmatiques.html | fiches/quatrieme-svt/roches-magmatiques.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion comparer | Granite et basalte | 1. Comparer granite et basalte
+@notion cristaux | La taille des cristaux | 2. L’expérience de cristallisation
+@notion surface | De la profondeur à la surface | 3. De la profondeur à la surface
+@notion utilite | L’utilité | 4. Utilité
+
+? 1 retenir | D’où vient une roche magmatique ?
++ du refroidissement d’un magma
+- de coquillages entassés | C’est une roche sédimentaire.
+- de sable collé | C’est une roche sédimentaire.
+- d’un arbre fossile | Ce n’est pas une roche magmatique.
+= Le magma refroidit et devient solide.
+
+? 1 comparer | Laquelle est une roche volcanique ?
++ le basalte
+- le granite | Il se forme en profondeur.
+- le quartz | C’est un minéral, pas une roche.
+- le mica | C’est un minéral, pas une roche.
+= Il se forme en surface.
+
+? 1 comparer | De quelle couleur est le basalte ?
++ sombre, presque noir
+- blanc | Le basalte est sombre.
+- clair avec des taches | C’est le granite.
+- vert vif | Seuls certains de ses cristaux sont verts.
+= Le granite, lui, est clair et tacheté.
+
+? 1 utilite | À quoi sert souvent le basalte ?
++ à construire des routes
+- à faire du pain | C’est une roche dure.
+- à faire de l’engrais, surtout | Ce sont les phosphates.
+- à saler les plats | C’est le sel.
+= C’est une roche dure et résistante.
+
+? 2 cristaux | Un magma refroidit lentement. Ses cristaux sont :
++ gros
+- très petits | C’est le cas d’un refroidissement rapide.
+- absents | C’est le cas d’un refroidissement brutal.
+- liquides | Un cristal est solide.
+= Ils ont le temps de grandir.
+
+? 2 comparer | Pourquoi voit-on les cristaux du granite à l’œil nu ?
++ il a refroidi lentement, en profondeur
+- il a refroidi très vite, en surface | C’est le cas du basalte.
+- on les a peints | Ils sont naturels.
+- il est plus jeune que le basalte | L’âge n’explique pas leur taille.
+= Refroidissement lent, gros cristaux.
+
+? 2 surface | Pourquoi trouve-t-on du granite en surface ?
++ l’érosion a enlevé les roches qui le couvraient
+- un volcan l’a craché | Il ne sort pas par un volcan.
+- il est tombé du ciel | Il s’est formé en profondeur.
+- la pluie l’a fabriqué | Elle use les roches, elle ne fait pas le granite.
+= Cela a pris des millions d’années.
+
+? 2 mots | Lequel est un minéral et non une roche ?
++ le quartz
+- le granite | C’est une roche.
+- le basalte | C’est une roche.
+- le calcaire | C’est une roche.
+= Une roche est faite de minéraux.
+
+? 2 comparer | Dans quelle région du Sénégal trouve-t-on du granite ?
++ Kédougou
+- Kaolack | On y trouve surtout des terrains salés et sableux.
+- Louga | On y trouve surtout du sable.
+- Fatick | On y trouve surtout des terrains salés et sableux.
+= Au Sénégal oriental.
+
+? 2 cristaux | On refroidit brusquement une matière fondue sur de la glace. Comment sont les cristaux ?
++ très petits
+- très gros | Il faut un refroidissement lent.
+- de la même taille que d’habitude | La vitesse change la taille.
+- tous carrés | La forme dépend de la matière.
+= Comme dans le basalte.
+
+? 3 surface | Un basalte contient un gros cristal d’olivine. Quand s’est-il formé ?
++ avant l’éruption, en profondeur
+- après l’éruption, à l’air | Le refroidissement y est trop rapide.
+- des années plus tard, sous la pluie | La roche était déjà solide.
+- pendant la construction d’une route | Il est naturel.
+= Il a eu le temps de grandir dans la chambre magmatique.
+
+? 3 mots | Une roche contient du verre naturel. Qu’est-ce que cela montre ?
++ elle a refroidi très vite
+- elle a refroidi très lentement | Elle serait entièrement en cristaux.
+- on y a jeté une bouteille | C’est un verre naturel.
+- elle vient de la plage | Le verre vient du refroidissement brutal.
+= Les cristaux n’ont pas eu le temps de se former.
+
+@chapitre seismes | Les séismes et le globe | fiches/quatrieme-svt/seismes-globe.html | fiches/quatrieme-svt/seismes-globe.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion foyer | Foyer et épicentre | 1. Foyer et épicentre
+@notion terre | La structure de la Terre | 2. La structure de la Terre
+@notion lieux | Où ont lieu les séismes ? | 3. Où ont lieu les séismes ?
+@notion proteger | Se protéger | 4. Se protéger
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce qui provoque un séisme ?
++ la rupture de roches en profondeur
+- un vent très fort | Le vent n’agit pas en profondeur.
+- la chaleur du Soleil | Le Soleil ne fait pas trembler la Terre.
+- la marée | La cause est la rupture de roches.
+= Elle se fait le long d’une faille.
+
+? 1 foyer | Où est l’épicentre ?
++ en surface, juste au-dessus du foyer
+- en profondeur, au point de rupture | C’est le foyer.
+- au centre de la Terre | Il est à la surface.
+- toujours dans la mer | Il peut être sur la terre ferme.
+= C’est souvent là que les dégâts sont les plus forts.
+
+? 1 mots | Quel appareil enregistre les séismes ?
++ le sismographe
+- le thermomètre | Il mesure la température.
+- le baromètre | Il mesure la pression de l’air.
+- le microscope | Il sert à voir de très petites choses.
+= Son enregistrement s’appelle un sismogramme.
+
+? 1 terre | Quelle est la couche la plus à l’extérieur de la Terre ?
++ la croûte
+- le manteau | Il est sous la croûte.
+- le noyau externe | Il est sous le manteau.
+- la graine | Elle est au centre.
+= Croûte, manteau, noyau externe, graine.
+
+? 2 terre | Quelle partie du globe est liquide ?
++ le noyau externe
+- le manteau | Il est solide, mais se déforme lentement.
+- la croûte | Elle est solide.
+- la graine | Elle est solide.
+= Il est fait de fer et de nickel.
+
+? 2 lieux | Le Sénégal est-il très exposé aux séismes ?
++ non, il est au milieu d’une plaque
+- oui, car il est au bord de la mer | La mer ne suffit pas : c’est la limite des plaques qui compte.
+- oui, comme le Japon | Le Japon est à la limite de plusieurs plaques.
+- non, car il y fait chaud | Le climat ne compte pas.
+= Les séismes ont surtout lieu aux limites des plaques.
+
+? 2 proteger | Pendant un séisme, vous êtes dans une maison. Que faire ?
++ s’abriter sous une table solide, loin des vitres
+- prendre l’ascenseur | Il peut se bloquer.
+- aller à la fenêtre pour regarder | Les vitres peuvent éclater.
+- courir dans l’escalier | On risque de tomber.
+= Dehors, on s’éloigne des murs et des fils.
+
+? 2 retenir | La magnitude d’un séisme mesure :
++ l’énergie libérée
+- le nombre de victimes | Il dépend aussi des maisons et des secours.
+- la durée des secousses | Elle mesure l’énergie.
+- les dégâts dans une ville | C’est l’intensité.
+= Un séisme a une seule magnitude.
+
+? 2 mots | Comment appelle-t-on une grande vague provoquée par un séisme sous la mer ?
++ un tsunami
+- une réplique | C’est une secousse qui suit.
+- une marée | Elle est due surtout à la Lune.
+- une faille | C’est une cassure des roches.
+= Il faut s’éloigner vite de la côte.
+
+? 2 proteger | Peut-on prédire la date d’un séisme ?
++ non, mais on peut construire des maisons plus solides
+- oui, au jour près | Personne ne sait le faire.
+- oui, en regardant le ciel | Le ciel ne l’annonce pas.
+- non, et on ne peut rien préparer | On peut se préparer.
+= On peut aussi faire des exercices.
+
+? 3 pieges | Un même séisme a une intensité IX dans une ville et IV dans une autre. Pourquoi ?
++ l’intensité mesure les effets, qui changent selon le lieu
+- ce sont deux séismes différents | C’est bien le même.
+- une des mesures est fausse | L’intensité dépend du lieu.
+- la magnitude a changé en route | La magnitude est unique.
+= Elle dépend de la distance, du sol et des constructions.
+
+? 3 retenir | Deux plaques s’écartent de 3 cm par an. De combien de mètres s’écartent-elles en 100 ans ?
+N 3
+= \(3 \times 100 = 300\) cm = 3 m.
+
+@chapitre ressources | Les ressources naturelles | fiches/quatrieme-svt/ressources-naturelles.html | fiches/quatrieme-svt/ressources-naturelles.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion senegal | Les ressources du Sénégal | 1. Les grandes ressources
+@notion foret | La forêt | 2. Une ressource menacée : la forêt
+@notion gerer | Gérer durablement | 3. Gérer durablement
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Laquelle est une ressource renouvelable ?
++ le vent
+- le pétrole | Il met des millions d’années à se former.
+- l’or | Il ne se reforme pas à notre échelle.
+- le phosphate | Il ne se reforme pas à notre échelle.
+= Elle se reconstitue vite.
+
+? 1 senegal | Dans quelle région du Sénégal exploite-t-on surtout l’or ?
++ Kédougou
+- Dakar | L’or est extrait au sud-est du pays.
+- Saint-Louis | L’or est extrait au sud-est du pays.
+- Fatick | L’or est extrait au sud-est du pays.
+= Par exemple à Sabodala.
+
+? 1 senegal | À quoi servent surtout les phosphates ?
++ à faire de l’engrais
+- à faire du carburant | C’est le pétrole.
+- à faire des bijoux | C’est l’or.
+- à conserver le poisson | C’est le sel.
+= On les extrait à Taïba et à Matam.
+
+? 1 mots | Qu’est-ce que le reboisement ?
++ planter des arbres
+- couper des arbres | C’est le contraire.
+- brûler la brousse | Le feu détruit la forêt.
+- vendre du bois | Cela n’ajoute pas d’arbres.
+= Il aide la forêt à se reconstituer.
+
+? 2 mots | À quoi sert le repos biologique ?
++ à laisser les poissons se reproduire
+- à soigner les pêcheurs | Il concerne les poissons.
+- à nettoyer les pirogues | Il concerne les poissons.
+- à faire monter les prix | Ce n’est pas son but.
+= On arrête la pêche pendant une période.
+
+? 2 gerer | Pourquoi interdit-on les filets à petites mailles ?
++ ils prennent les jeunes poissons, qui n’ont pas encore pondu
+- ils coûtent trop cher | C’est pour protéger les jeunes poissons.
+- ils cassent les pirogues | C’est pour protéger les jeunes poissons.
+- ils attrapent trop d’eau | L’eau passe entre les mailles.
+= Sinon, le poisson ne se renouvelle plus.
+
+? 2 foret | Quel est un rôle de la forêt ?
++ elle protège le sol de l’érosion
+- elle fait disparaître la pluie | Elle garde au contraire l’humidité.
+- elle produit du pétrole en un an | Le pétrole met des millions d’années.
+- elle appauvrit le sol | Elle le nourrit et le retient.
+= Elle abrite aussi les animaux et absorbe du dioxyde de carbone.
+
+? 2 gerer | Pourquoi un foyer amélioré est-il utile ?
++ il brûle moins de bois et fait moins de fumée
+- il brûle plus de bois | C’est le contraire.
+- il marche sans feu | Il utilise encore du bois ou du charbon.
+- il fait pousser les arbres | Il évite d’en couper autant.
+= Il protège la forêt et la santé.
+
+? 2 pieges | Une ressource renouvelable peut-elle disparaître ?
++ oui, si on la prélève trop vite
+- non, jamais | « Renouvelable » ne veut pas dire « inépuisable ».
+- non, sauf l’or | L’or n’est pas renouvelable.
+- oui, mais seulement le vent | Le vent ne s’épuise pas.
+= C’est le cas des poissons et des forêts.
+
+? 2 retenir | Qu’est-ce que la gestion durable ?
++ utiliser les ressources sans en priver les générations futures
+- ne plus rien utiliser | On peut utiliser avec mesure.
+- tout utiliser aujourd’hui | Il ne resterait rien pour demain.
+- vendre toutes les ressources | Il ne resterait rien pour demain.
+= On pense à ceux qui viendront après.
+
+? 3 foret | Un village coupe 300 arbres par an et 180 repoussent. Combien d’arbres perd-il chaque année ?
+N 120
+= \(300 - 180\).
+
+? 3 gerer | Quel projet africain veut restaurer les terres, du Sénégal à Djibouti ?
++ la Grande Muraille verte
+- le barrage de Diama | Il est sur le fleuve Sénégal.
+- le canal de Suez | Il est en Égypte.
+- le train express régional | C’est un transport à Dakar.
+= On y plante et on protège des arbres et des herbes.
+
+@chapitre digestion | La digestion | fiches/quatrieme-svt/digestion.html | fiches/quatrieme-svt/digestion.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion etapes | Les étapes | 2. Les étapes
+@notion experience | La salive et l’amidon | Expérience : la salive et l'amidon
+@notion absorption | L’absorption | 3. L’absorption
+@notion mots | Les mots | Vocabulaire clé
+@notion bien | Bien digérer | 4. Bien digérer
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | À quoi sert la digestion ?
++ à transformer les aliments en nutriments
+- à refroidir les aliments | Elle les transforme.
+- à fabriquer du dioxygène | Il vient de l’air.
+- à nettoyer les dents | Elle transforme les aliments.
+= Les nutriments peuvent passer dans le sang.
+
+? 1 retenir | Où les nutriments passent-ils dans le sang ?
++ dans l’intestin grêle
+- dans la bouche | Ils n’y sont pas encore formés.
+- dans l’œsophage | Il conduit les aliments vers l’estomac.
+- dans le foie | Les aliments ne le traversent pas.
+= Sa paroi est faite pour cela.
+
+? 1 etapes | Quel organe vient juste après l’œsophage ?
++ l’estomac
+- l’intestin grêle | Il vient après l’estomac.
+- le gros intestin | Il vient après l’intestin grêle.
+- la bouche | Elle vient avant l’œsophage.
+= Bouche, œsophage, estomac, intestin grêle, gros intestin.
+
+? 1 bien | Que faut-il faire pour mieux digérer ?
++ mâcher lentement
+- avaler sans mâcher | L’estomac travaille plus.
+- manger très gras | Les graisses se digèrent lentement.
+- ne pas boire d’eau | L’eau est utile.
+= Les morceaux sont plus petits et mieux mélangés à la salive.
+
+? 2 etapes | Dans la bouche, la salive commence à digérer :
++ l’amidon, comme celui du riz ou du pain
+- la viande | Sa digestion commence dans l’estomac.
+- l’huile | Elle est digérée dans l’intestin grêle.
+- l’eau | L’eau n’est pas digérée.
+= Le pain longtemps mâché devient un peu sucré.
+
+? 2 retenir | Que devient l’amidon à la fin de la digestion ?
++ du glucose
+- des acides aminés | Ils viennent des protides.
+- des acides gras | Ils viennent des lipides.
+- des vitamines | Elles ne viennent pas de l’amidon.
+= Le glucose donne de l’énergie.
+
+? 2 mots | Qu’est-ce qu’une enzyme ?
++ une substance qui accélère une transformation chimique
+- un microbe | C’est une substance fabriquée par le corps.
+- un os | C’est une substance.
+- un aliment gras | C’est une substance des sucs digestifs.
+= Elle agit à 37 °C environ.
+
+? 2 pieges | Quel organe les aliments ne traversent-ils pas ?
++ le foie
+- l’estomac | Ils y passent.
+- l’intestin grêle | Ils y passent.
+- l’œsophage | Ils y passent.
+= Le foie verse la bile dans l’intestin.
+
+? 2 absorption | Pourquoi la paroi de l’intestin grêle est-elle très repliée ?
++ pour avoir une très grande surface de passage
+- pour prendre moins de place, seulement | Les replis servent surtout à absorber.
+- pour écraser les aliments | C’est surtout le rôle des dents et de l’estomac.
+- pour garder les selles | C’est le rôle du gros intestin.
+= Ces replis s’appellent les villosités.
+
+? 2 etapes | Que fait surtout le gros intestin ?
++ il absorbe de l’eau et forme les selles
+- il digère la viande | C’est commencé dans l’estomac.
+- il fabrique la salive | Ce sont les glandes salivaires.
+- il produit la bile | C’est le foie.
+= Les selles sont les restes non digérés.
+
+? 3 experience | On met de l’amidon avec de la salive à 37 °C. Après 20 minutes, l’eau iodée ne devient plus bleue. Que conclure ?
++ la salive a transformé l’amidon
+- l’amidon est resté intact | L’eau iodée serait bleue.
+- l’eau iodée est périmée | Le tube témoin, sans salive, devient bleu.
+- la salive contient de l’amidon | C’est le contraire : il a disparu.
+= L’eau iodée bleuit en présence d’amidon.
+
+? 3 mots | Un malade a un foie qui fait trop peu de bile. Quels aliments digère-t-il mal ?
++ les aliments gras
+- le riz | L’amidon n’a pas besoin de bile.
+- les fruits | Ils contiennent très peu de graisse.
+- l’eau | Elle n’est pas digérée.
+= La bile sépare les graisses en fines gouttelettes.
+
+@chapitre sang | Le sang | fiches/quatrieme-svt/sang-composition-maladies.html | fiches/quatrieme-svt/sang-composition-maladies.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion constituants | Les constituants | 1. Les constituants
+@notion maladies | Quelques maladies | 3. Quelques maladies
+@notion don | Groupes et don de sang | 4. Groupes et don de sang
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quel est le rôle des globules rouges ?
++ transporter le dioxygène
+- défendre contre les microbes | Ce sont les globules blancs.
+- arrêter les saignements | Ce sont les plaquettes.
+- digérer les aliments | C’est l’appareil digestif.
+= Grâce à l’hémoglobine.
+
+? 1 retenir | Quel est le rôle des globules blancs ?
++ défendre le corps
+- transporter le dioxygène | Ce sont les globules rouges.
+- arrêter les saignements | Ce sont les plaquettes.
+- donner la couleur rouge au sang | C’est l’hémoglobine.
+= Ils luttent contre les microbes.
+
+? 1 retenir | Combien de litres de sang a environ un adulte ?
+N 5
+= Environ 5 litres.
+
+? 1 maladies | La drépanocytose est-elle contagieuse ?
++ non, elle est héréditaire
+- oui, par la salive | On naît avec, on ne l’attrape pas.
+- oui, en serrant la main | On naît avec, on ne l’attrape pas.
+- oui, par les moustiques | C’est le paludisme.
+= Un malade a besoin de soutien, pas de moqueries.
+
+? 2 mots | Comment s’appelle la partie liquide du sang ?
++ le plasma
+- l’hémoglobine | Elle est dans les globules rouges.
+- le caillot | C’est une masse solide.
+- la moelle | Elle fabrique les cellules du sang.
+= Il est jaunâtre et contient surtout de l’eau.
+
+? 2 retenir | À quoi servent les plaquettes ?
++ à arrêter les saignements
+- à transporter le dioxygène | Ce sont les globules rouges.
+- à colorer le sang | C’est l’hémoglobine.
+- à fabriquer des os | Ce n’est pas leur rôle.
+= Elles participent à la coagulation.
+
+? 2 constituants | Où sont fabriquées les cellules du sang ?
++ dans la moelle rouge des os
+- dans l’estomac | Il digère les aliments.
+- dans le cœur | Il fait circuler le sang.
+- dans les poumons | Le sang y prend du dioxygène.
+= Elles sont renouvelées sans arrêt.
+
+? 2 maladies | Comment se transmet le paludisme ?
++ par la piqûre d’un moustique, l’anophèle
+- par le soleil | Il est dû à un parasite.
+- par la fatigue | Il est dû à un parasite.
+- par les mangues | Il est dû à un parasite.
+= On s’en protège en dormant sous moustiquaire.
+
+? 2 pieges | Qu’est-ce que l’anémie ?
++ un manque d’hémoglobine ou de globules rouges
+- un manque de plaquettes | Ce n’est pas la définition.
+- un excès de sang | C’est un manque d’hémoglobine.
+- une maladie toujours contagieuse | On ne l’attrape pas d’un malade.
+= Elle peut venir d’un manque de fer.
+
+? 2 don | Peut-on donner n’importe quel sang à n’importe qui ?
++ non, il faut un sang compatible
+- oui, tous les sangs sont pareils | Il existe plusieurs groupes.
+- oui, dans une même famille | Les groupes peuvent être différents.
+- non, il faut avoir le même âge | L’âge ne donne pas le groupe.
+= Groupes A, B, AB, O, et Rhésus + ou −.
+
+? 3 maladies | Pourquoi une crise de drépanocytose fait-elle très mal ?
++ les globules déformés bouchent de petits vaisseaux
+- le sang devient trop liquide | Les globules bloquent le passage.
+- il y a trop de dioxygène | Les organes en manquent au contraire.
+- les os se cassent | La cause est dans les petits vaisseaux.
+= Ces globules ont la forme d’une faucille.
+
+? 3 constituants | Un homme a 5 millions de globules rouges par mm³, et 18 000 globules blancs (normal : 4 000 à 10 000). Que peut-on supposer ?
++ son corps lutte peut-être contre une infection
+- il manque de globules rouges | Leur nombre est normal.
+- il manque de globules blancs | Il en a plus que d’habitude.
+- tout est normal | Les globules blancs sont trop nombreux.
+= C’est au médecin de le confirmer.
+
+@chapitre circulation | La circulation du sang | fiches/quatrieme-svt/circulation-role-sang.html | fiches/quatrieme-svt/circulation-role-sang.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion double | La double circulation | 1. La double circulation
+@notion battement | Le battement du cœur | 2. La révolution cardiaque
+@notion vaisseaux | Les vaisseaux | 3. Les vaisseaux
+@notion role | Le rôle du sang | 4. Le rôle du sang
+@notion secours | Premiers secours | 5. Premiers secours
+
+? 1 retenir | Combien de cavités a le cœur ?
+N 4
+= Deux oreillettes et deux ventricules.
+
+? 1 mots | Qu’est-ce qu’une artère ?
++ un vaisseau qui part du cœur
+- un vaisseau qui revient au cœur | C’est une veine.
+- un vaisseau très fin où se font les échanges | C’est un capillaire.
+- une cavité du cœur | C’est une oreillette ou un ventricule.
+= Sa paroi est épaisse et élastique.
+
+? 1 mots | Où se font les échanges entre le sang et les organes ?
++ dans les capillaires
+- dans les artères | Leur paroi est trop épaisse.
+- dans les veines | Elles ramènent le sang au cœur.
+- dans le cœur | Il fait circuler le sang.
+= Leur paroi a une seule couche de cellules.
+
+? 1 role | Que prend le sang dans les poumons ?
++ du dioxygène
+- du glucose | Il vient de l’intestin.
+- de l’urée | C’est un déchet éliminé par les reins.
+- du dioxyde de carbone | Il le laisse dans les poumons.
+= Il y laisse le dioxyde de carbone.
+
+? 2 double | Quel trajet est la petite circulation ?
++ cœur → poumons → cœur
+- cœur → organes → cœur | C’est la grande circulation.
+- cœur → cerveau → poumons | Le sang repasse toujours par le cœur.
+- poumons → organes → poumons | Le sang repasse par le cœur.
+= Elle sert à recharger le sang en dioxygène.
+
+? 2 battement | On compte 38 battements en 30 secondes. Combien cela fait-il par minute ?
+N 76
+= \(38 \times 2\).
+
+? 2 battement | Pourquoi le cœur bat-il plus vite pendant une course ?
++ les muscles ont besoin de plus de dioxygène et de nutriments
+- le sang devient plus lourd | Le sang ne change pas de poids.
+- on a froid | On a au contraire plus chaud.
+- le cœur se repose | Il travaille plus.
+= Le sang doit circuler plus vite.
+
+? 2 vaisseaux | À quoi servent les valvules ?
++ à empêcher le sang de revenir en arrière
+- à fabriquer du sang | C’est la moelle des os.
+- à filtrer le sang | Ce sont les reins.
+- à réchauffer le sang | Ce sont de petits clapets.
+= On en trouve dans le cœur et dans certaines veines.
+
+? 2 double | Pourquoi la paroi du ventricule gauche est-elle plus épaisse ?
++ il envoie le sang dans tout le corps
+- il envoie le sang aux poumons seulement | C’est le ventricule droit.
+- il est plus vieux | Les deux ont le même âge.
+- il contient plus de microbes | Ce n’est pas la raison.
+= Il doit pousser plus fort.
+
+? 2 secours | Une personne saigne beaucoup du bras. Que faire en premier ?
++ appuyer sur la plaie avec un tissu propre et appeler les secours
+- laisser couler le sang | Il faut arrêter le saignement.
+- la faire courir | Le cœur battrait plus vite.
+- lui donner à manger | Il faut arrêter le saignement.
+= SAMU : 1515. Pompiers : 18.
+
+? 3 double | L’artère pulmonaire est une exception. Pourquoi ?
++ elle transporte du sang pauvre en dioxygène
+- elle revient au cœur | Elle en part, comme toute artère.
+- elle n’a pas de paroi | Elle en a une.
+- elle transporte de l’air | Elle transporte du sang.
+= Elle conduit ce sang aux poumons.
+
+? 3 battement | À chaque battement, le cœur envoie 70 mL de sang. Il bat 70 fois par minute. Combien de mL envoie-t-il en une minute ?
+N 4900
+= \(70 \times 70\) : presque 5 litres.
+
+@chapitre pression | La pression artérielle | fiches/quatrieme-svt/pression-arterielle.html | fiches/quatrieme-svt/pression-arterielle.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion mesurer | La mesurer | 1. Mesurer la pression
+@notion risques | Les facteurs de risque | 3. Les facteurs de risque
+@notion urgence | Reconnaître l’urgence | 4. Reconnaître l’urgence
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce que la pression artérielle ?
++ la pression du sang sur la paroi des artères
+- la vitesse de la respiration | Elle concerne le sang.
+- la température du sang | C’est une pression.
+- la quantité de sang | C’est une pression.
+= On dit aussi « la tension ».
+
+? 1 mots | Avec quel appareil la mesure-t-on ?
++ un tensiomètre
+- un thermomètre | Il mesure la température.
+- un microscope | Il sert à voir de très petites choses.
+- une balance | Elle mesure la masse.
+= Il a un brassard que l’on serre autour du bras.
+
+? 1 risques | Quel aliment faut-il limiter pour protéger ses artères ?
++ le sel
+- l’eau | Elle est utile au corps.
+- les légumes | Ils sont conseillés.
+- les fruits | Ils sont conseillés.
+= Attention aussi au sel des bouillons.
+
+? 1 mots | Que veut dire « hypertension » ?
++ une pression trop élevée
+- une pression trop basse | C’est l’hypotension.
+- un cœur trop petit | Elle concerne la pression.
+- un manque de sang | Elle concerne la pression.
+= Hyper : trop. Hypo : pas assez.
+
+? 2 retenir | Pourquoi appelle-t-on l’hypertension « le tueur silencieux » ?
++ on peut l’avoir sans rien sentir
+- elle rend muet | Elle est souvent sans signe.
+- elle ne touche que la nuit | Elle est là toute la journée.
+- elle est sans danger | Elle peut causer un AVC ou un infarctus.
+= C’est pourquoi il faut la faire mesurer.
+
+? 2 retenir | On lit 12/8. Que représente le 12 ?
++ la pression quand le cœur se contracte
+- la pression quand le cœur se relâche | C’est le 8.
+- le nombre de battements | Ce sont deux pressions.
+- l’âge de la personne | Ce sont deux pressions.
+= Le premier nombre est la maximale.
+
+? 2 mesurer | Comment doit être la personne pendant la mesure ?
++ assise et au repos depuis quelques minutes
+- juste après une course | L’effort fait monter la pression.
+- debout et en train de parler | La mesure serait faussée.
+- très énervée | L’émotion fait monter la pression.
+= L’effort et l’émotion changent le résultat.
+
+? 2 pieges | Une seule mesure est un peu haute. Est-on forcément hypertendu ?
++ non, il faut d’autres mesures et l’avis du médecin
+- oui, c’est certain | La pression varie dans la journée.
+- oui, si l’on est jeune | L’âge ne suffit pas à le dire.
+- non, et il ne faut plus jamais la mesurer | Il faut au contraire la refaire mesurer.
+= L’hypertension est une pression haute de façon durable.
+
+? 2 urgence | Une personne a soudain la bouche tordue et ne peut plus lever un bras. À quoi faut-il penser ?
++ à un AVC : c’est une urgence
+- à une simple fatigue | Ces signes soudains sont une urgence.
+- à une mauvaise nuit | Ces signes soudains sont une urgence.
+- à un rhume | Ces signes n’ont rien à voir avec un rhume.
+= On appelle tout de suite le 1515.
+
+? 2 risques | Quel comportement protège le cœur ?
++ faire du sport régulièrement
+- fumer un peu chaque jour | Le tabac abîme les artères.
+- boire beaucoup de boissons sucrées | Trop de sucre nuit à la santé.
+- rester assis toute la journée | Bouger est utile.
+= Marcher pour aller à l’école, c’est déjà bien.
+
+? 3 risques | Une plaquette de bouillon contient environ 5 g de sel. Une famille de 5 personnes en met 4 dans le plat du jour. Combien de grammes de sel cela fait-il par personne ?
+N 4
+= \(4 \times 5 \div 5 = 4\) g, alors que l’OMS conseille moins de 5 g par jour.
+
+? 3 pieges | Un malade se sent bien et veut arrêter seul son traitement. Que lui dire ?
++ de demander d’abord l’avis de son médecin
+- d’arrêter, puisqu’il va bien | On peut avoir une pression haute sans rien sentir.
+- de donner ses médicaments à un voisin | C’est dangereux pour le voisin.
+- de doubler la dose | C’est dangereux.
+= C’est souvent grâce au traitement qu’il va bien.
+
+@chapitre puberte | La puberté | fiches/quatrieme-svt/puberte.html | fiches/quatrieme-svt/puberte.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion transformations | Les transformations | 1. Les transformations
+@notion appareils | Les appareils reproducteurs | 2. Les appareils reproducteurs
+@notion cycle | Le cycle de la femme | 3. Le cycle de la femme
+@notion respect | Hygiène et respect | 4. Hygiène et respect
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce que la puberté ?
++ le passage du corps de l’enfant à celui de l’adulte
+- une maladie | C’est une étape normale.
+- la naissance | Elle vient des années plus tard.
+- la vieillesse | Elle a lieu à l’adolescence.
+= Le corps devient capable de se reproduire.
+
+? 1 transformations | Quel changement concerne surtout les garçons ?
++ la voix devient grave
+- le bassin s’élargit | C’est surtout chez la fille.
+- les seins se développent | C’est surtout chez la fille.
+- les premières règles arrivent | C’est chez la fille.
+= La barbe apparaît aussi.
+
+? 1 retenir | Tout le monde commence-t-il sa puberté au même âge ?
++ non, chacun a son rythme
+- oui, à 12 ans exactement | L’âge varie beaucoup.
+- oui, le jour de ses 13 ans | L’âge varie beaucoup.
+- non, seuls les garçons ont une puberté | Les filles aussi.
+= C’est normal d’être en avance ou en retard sur ses amis.
+
+? 1 mots | Que sont les règles ?
++ un écoulement de sang venant de l’utérus, chaque mois environ
+- une blessure | Ce n’est pas une blessure.
+- une maladie | C’est un phénomène normal.
+- une saleté | C’est un phénomène normal.
+= La muqueuse de l’utérus s’élimine.
+
+? 2 mots | Qu’est-ce qu’une hormone ?
++ une substance transportée par le sang qui agit sur un organe
+- un muscle | C’est une substance.
+- un microbe | C’est une substance fabriquée par le corps.
+- un vaisseau | C’est une substance.
+= La testostérone est une hormone.
+
+? 2 appareils | Quel organe produit les spermatozoïdes ?
++ les testicules
+- la prostate | Elle produit un liquide.
+- les ovaires | Ils produisent les ovules.
+- la vessie | Elle contient l’urine.
+= Ils produisent aussi la testostérone.
+
+? 2 appareils | Quel organe libère les ovules ?
++ les ovaires
+- l’utérus | Il accueille l’embryon.
+- les trompes | L’ovule y passe.
+- le vagin | Il relie l’utérus à l’extérieur.
+= En général, un ovule par cycle.
+
+? 2 cycle | Les règles commencent le 3 mars, les suivantes le 31 mars. Combien de jours a duré le cycle ?
+N 28
+= \(31 - 3\).
+
+? 2 cycle | Pendant les premières années, le cycle est souvent :
++ irrégulier
+- toujours de 28 jours | C’est seulement une moyenne.
+- de 5 jours | C’est plutôt la durée des règles.
+- d’une année | Il dure en général de 21 à 35 jours.
+= C’est normal.
+
+? 2 respect | Une camarade a ses règles à l’école. Quelle est la bonne attitude ?
++ la respecter et l’aider si elle le demande
+- se moquer d’elle | C’est un phénomène normal.
+- lui dire de rentrer chez elle | Elle a le droit d’étudier.
+- en parler à toute la classe | Cela ne regarde qu’elle.
+= Il faut aussi de l’eau et des toilettes propres.
+
+? 3 pieges | Quelle est la différence entre un ovule et un ovaire ?
++ l’ovule est une cellule, l’ovaire est l’organe qui la libère
+- c’est la même chose | L’un est une cellule, l’autre un organe.
+- l’ovule est chez l’homme | L’ovule est chez la femme.
+- l’ovaire est une cellule | C’est un organe.
+= Ovule : gamète de la femme.
+
+? 3 mots | Qu’est-ce qui met la puberté en marche ?
++ des hormones venues d’abord du cerveau
+- le sport | Il n’en est pas la cause.
+- l’entrée au collège | C’est une coïncidence d’âge.
+- la nourriture épicée | Elle n’en est pas la cause.
+= Elles agissent sur les testicules ou les ovaires.
+
+@chapitre naissance | De la fécondation à la naissance | fiches/quatrieme-svt/fecondation-naissance.html | fiches/quatrieme-svt/fecondation-naissance.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion embryon | De l’ovule à l’embryon | 1. De l’ovule à l’embryon
+@notion placenta | Les échanges | 3. Les échanges par le placenta
+@notion suivre | Suivre la grossesse | 4. Suivre la grossesse
+@notion accouchement | L’accouchement | 5. L’accouchement
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce que la fécondation ?
++ la rencontre et la fusion d’un spermatozoïde et d’un ovule
+- la naissance du bébé | Elle a lieu environ 9 mois après.
+- la sortie du placenta | C’est la fin de l’accouchement.
+- la libération d’un ovule | C’est l’ovulation.
+= Elle donne une cellule-œuf.
+
+? 1 retenir | Combien de mois environ dure une grossesse ?
+N 9
+= Environ neuf mois.
+
+? 1 mots | Qu’est-ce qui relie le bébé au placenta ?
++ le cordon ombilical
+- l’œsophage | C’est un organe de la digestion.
+- la trompe | C’est là que l’ovule passe.
+- un os | C’est un cordon souple.
+= On le coupe à la naissance.
+
+? 1 suivre | Où vaut-il mieux accoucher ?
++ dans une structure de santé
+- seule à la maison | En cas de problème, il faut des soins rapides.
+- dans les champs | En cas de problème, il faut des soins rapides.
+- cela n’a pas d’importance | La mère et l’enfant peuvent avoir besoin de soins.
+= Une sage-femme peut aider la mère et le bébé.
+
+? 2 pieges | Où a lieu la fécondation ?
++ dans une trompe
+- dans l’utérus | L’embryon s’y installe ensuite.
+- dans l’ovaire | L’ovule en est déjà sorti.
+- dans l’estomac | Il n’a rien à voir avec la grossesse.
+= La cellule-œuf va ensuite vers l’utérus.
+
+? 2 retenir | Comment s’appelle l’installation de l’embryon dans l’utérus ?
++ la nidation
+- l’ovulation | C’est la libération de l’ovule.
+- la fécondation | C’est la fusion des deux cellules.
+- la digestion | Cela concerne les aliments.
+= Vers le 7e jour.
+
+? 2 placenta | Comment le fœtus reçoit-il le dioxygène ?
++ par le placenta
+- par ses poumons | Ils ne servent pas encore à respirer.
+- par la bouche | Il ne respire pas d’air.
+- par la peau de la mère | Il passe du sang de la mère au placenta.
+= Il y laisse le dioxyde de carbone.
+
+? 2 placenta | Pourquoi une femme enceinte ne doit-elle pas boire d’alcool ?
++ l’alcool traverse le placenta et nuit au bébé
+- il refroidit le bébé | Le danger est l’alcool lui-même.
+- le placenta arrête tout l’alcool | Il le laisse passer.
+- il est trop cher | Le danger est pour le bébé.
+= Le tabac est dangereux pour la même raison.
+
+? 2 embryon | Deux ovules sont fécondés par deux spermatozoïdes. Les enfants sont :
++ de faux jumeaux
+- de vrais jumeaux | Ils viennent d’un seul œuf.
+- un seul enfant | Il y a deux cellules-œufs.
+- toujours deux garçons | Ce peut être une fille et un garçon.
+= Ils peuvent être de sexe différent.
+
+? 2 suivre | L’OMS conseille le lait maternel seul pendant les premiers mois. Combien de mois ?
+N 6
+= Il contient aussi des anticorps.
+
+? 3 pieges | Une mère a plusieurs filles. Est-ce « sa faute » si elle n’a pas de garçon ?
++ non, c’est le spermatozoïde qui porte X ou Y
+- oui, car l’ovule décide | L’ovule porte toujours X.
+- oui, si elle mange mal | Cela ne dépend pas de ce qu’elle mange.
+- non, c’est la faute du médecin | Personne n’est en faute.
+= Personne ne choisit : c’est le hasard.
+
+? 3 accouchement | Dans quel ordre se passe un accouchement ?
++ contractions, sortie du bébé, sortie du placenta
+- sortie du placenta, contractions, sortie du bébé | Le placenta sort en dernier.
+- sortie du bébé, contractions, sortie du placenta | Les contractions viennent d’abord.
+- contractions, sortie du placenta, sortie du bébé | Le bébé sort avant.
+= La sortie du placenta s’appelle la délivrance.
+
+@chapitre prevention | Éviter une grossesse précoce | fiches/quatrieme-svt/eviter-grossesse.html | fiches/quatrieme-svt/eviter-grossesse.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion consequences | Les conséquences | 1. Les conséquences d’une grossesse précoce
+@notion fausses | Les idées fausses | 3. Les idées fausses
+@notion aide | Dire non et demander de l’aide | 4. Savoir dire non et demander de l’aide
+
+? 1 mots | Qu’est-ce qu’une grossesse précoce ?
++ une grossesse avant 18 ans
+- une grossesse de 9 mois | C’est la durée normale.
+- une grossesse après 40 ans | Elle est tardive.
+- la naissance de jumeaux | Ce n’est pas la définition.
+= Elle comporte plus de risques.
+
+? 1 consequences | Quel risque une grossesse précoce fait-elle courir à l’école ?
++ des absences, et parfois l’abandon des études
+- aucun | Elle rend souvent la scolarité plus difficile.
+- de meilleures notes | Elle rend souvent la scolarité plus difficile.
+- plus de vacances | Ce sont des absences.
+= Au Sénégal, l’élève peut reprendre ses études après l’accouchement.
+
+? 1 aide | Quel numéro gratuit protège les enfants au Sénégal ?
++ le 116
+- le 18 | Ce sont les pompiers.
+- le 1515 | C’est le SAMU.
+- le 230 | Ce n’est pas un numéro d’urgence.
+= On peut aussi parler à un adulte de confiance.
+
+? 1 retenir | Qui est responsable d’une grossesse ?
++ le garçon autant que la fille
+- la fille seulement | Il faut être deux.
+- le garçon seulement | Il faut être deux.
+- personne | Les deux le sont.
+= La prévention concerne aussi les garçons.
+
+? 2 fausses | Peut-on tomber enceinte dès le premier rapport ?
++ oui
+- non, jamais la première fois | C’est une idée fausse.
+- non, si l’on est jeune | C’est une idée fausse.
+- seulement à l’âge adulte | C’est possible dès la puberté.
+= Il suffit d’une fois.
+
+? 2 mots | Que veut dire « planification familiale » ?
++ choisir le nombre d’enfants et le temps entre les naissances
+- interdire les enfants | Elle aide à choisir.
+- compter les cousins | Elle concerne les naissances.
+- partager les repas | Elle concerne les naissances.
+= Elle protège la santé de la mère et des enfants.
+
+? 2 mots | Que veut dire le sigle IST ?
++ infection sexuellement transmissible
+- institut de science et technique | Ici, on parle de santé.
+- information sur le temps | Ici, on parle de santé.
+- insuffisance du sang total | Ce n’est pas le sens du sigle.
+= Le VIH peut se transmettre ainsi.
+
+? 2 consequences | Quel est un risque de santé pour une mère très jeune ?
++ un accouchement difficile
+- une vue plus perçante | Ce n’est pas un risque lié à la grossesse.
+- des os plus longs | Ce n’est pas un risque lié à la grossesse.
+- aucun | Les risques sont plus élevés.
+= L’anémie est aussi un risque.
+
+? 2 aide | Un adulte offre un téléphone à une élève et lui envoie des messages insistants. Que doit-elle faire ?
++ refuser et en parler vite à un adulte de confiance
+- accepter le cadeau | Il peut servir à faire pression sur elle.
+- le rencontrer seule | C’est dangereux.
+- garder le secret | Il faut en parler.
+= Elle garde les messages : ils peuvent servir de preuve.
+
+? 2 aide | En cas de violence, à qui est la faute ?
++ à l’agresseur, jamais à la victime
+- à la victime | Ce n’est jamais sa faute.
+- aux vêtements de la victime | Ce n’est jamais sa faute.
+- à l’heure de sortie | Ce n’est jamais sa faute.
+= Il faut en parler vite et demander de l’aide.
+
+? 3 fausses | « Compter les jours suffit pour éviter une grossesse. » Pourquoi est-ce peu sûr chez les jeunes ?
++ leurs cycles sont souvent irréguliers
+- ils ne savent pas compter | Ce n’est pas la raison.
+- le calendrier change chaque année | Ce n’est pas la raison.
+- les mois n’ont pas la même durée | Ce n’est pas la raison.
+= On ne peut pas savoir le jour de l’ovulation.
+
+? 3 retenir | À qui un jeune peut-il demander conseil sur ces questions ?
++ à un professionnel de santé ou à un adulte de confiance
+- à un inconnu sur Internet | On ne sait pas qui il est.
+- à personne, c’est honteux | Demander conseil est un bon réflexe.
+- seulement à ses camarades | Ils peuvent se tromper.
+= Par exemple au centre conseil ado ou au poste de santé.
+
+@chapitre heredite | L’hérédité | fiches/quatrieme-svt/heredite.html | fiches/quatrieme-svt/heredite.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion acquis | Héréditaire ou acquis ? | 1. Héréditaire ou acquis ?
+@notion sexe | Garçon ou fille ? | 2. Garçon ou fille ?
+@notion drepano | La drépanocytose | 3. Exemple : la drépanocytose
+@notion arbre | L’arbre généalogique | 4. Lire un arbre généalogique
+@notion diversite | Unité et diversité | 5. Unité et diversité
+
+? 1 acquis | Lequel est un caractère héréditaire ?
++ le groupe sanguin
+- une cicatrice | Elle vient d’une blessure.
+- savoir nager | On l’apprend.
+- la langue parlée | On l’apprend.
+= Il vient des parents.
+
+? 1 retenir | Combien de chromosomes y a-t-il dans une cellule de peau humaine ?
+N 46
+= Ce sont 23 paires.
+
+? 1 acquis | Savoir lire est un caractère :
++ acquis
+- héréditaire | On apprend à lire, on ne naît pas avec.
+- contagieux | On l’apprend.
+- présent à la naissance | On l’apprend.
+= On l’apprend au cours de la vie.
+
+? 1 diversite | Combien d’espèces humaines y a-t-il aujourd’hui ?
+N 1
+= Tous les humains forment une seule espèce.
+
+? 2 retenir | Combien de chromosomes y a-t-il dans un ovule ?
+N 23
+= La moitié de 46.
+
+? 2 sexe | Un couple a trois filles. Quelle est la chance que le prochain enfant soit un garçon ?
++ une chance sur deux
+- une chance sur quatre | Chaque naissance recommence à zéro.
+- c’est certain | Le hasard ne se souvient pas.
+- aucune chance | Une chance sur deux à chaque fois.
+= À chaque naissance, c’est pareil.
+
+? 2 sexe | Quels chromosomes sexuels a un garçon ?
++ X et Y
+- X et X | C’est une fille.
+- Y et Y | L’ovule donne toujours un X.
+- il n’en a pas | Il en a deux.
+= La mère donne X, le père donne Y.
+
+? 2 drepano | Une personne AS porte l’allèle S. En général, est-elle malade ?
++ non, mais elle peut transmettre l’allèle
+- oui, toujours gravement | Ce sont les personnes SS qui sont malades.
+- non, et elle ne transmet rien | Elle peut transmettre S.
+- oui, et elle est contagieuse | La maladie n’est pas contagieuse.
+= On dit qu’elle est « porteuse ».
+
+? 2 mots | Qu’est-ce qu’un gène ?
++ une portion de chromosome liée à un caractère
+- une cellule entière | Il est dans le noyau de la cellule.
+- un microbe | Il est dans nos chromosomes.
+- un organe | Il est minuscule.
+= Il peut avoir plusieurs versions, les allèles.
+
+? 2 diversite | L’albinisme est :
++ un ensemble de caractères héréditaires liés au manque de mélanine
+- une maladie contagieuse | On ne l’attrape pas.
+- une punition | C’est une croyance fausse.
+- dû au soleil | On naît avec.
+= Ces personnes ont droit au respect et doivent se protéger du soleil.
+
+? 3 drepano | Les deux parents sont AS. À chaque naissance, quelle est la chance d’avoir un enfant SS ?
++ une sur quatre
+- une sur deux | C’est la chance d’avoir un enfant AS.
+- aucune | Chaque parent peut transmettre S.
+- trois sur quatre | C’est la chance de ne pas avoir SS.
+= D’où l’intérêt du dépistage avant le mariage.
+
+? 3 arbre | Deux parents non atteints ont un enfant drépanocytaire. Que peut-on dire des parents ?
++ ils portent tous les deux l’allèle S
+- un seul porte l’allèle S | L’enfant SS a reçu un S de chacun.
+- aucun ne porte l’allèle S | L’enfant l’a reçu d’eux.
+- ils ont été contaminés | La maladie n’est pas contagieuse.
+= Ils sont tous les deux AS.
+
+@chapitre microbes | Les microbes et la contamination | fiches/quatrieme-svt/contamination-microorganismes.html | fiches/quatrieme-svt/contamination-microorganismes.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion microbes | Les microbes | 1. Les microbes
+@notion multiplication | La multiplication | 3. La multiplication
+@notion proteger | Se protéger | 4. Se protéger
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Avec quoi voit-on les microbes ?
++ un microscope
+- une loupe de poche | Ils sont trop petits.
+- des lunettes | Ils sont trop petits.
+- l’œil nu | Ils sont trop petits.
+= On les appelle aussi « micro-organismes ».
+
+? 1 proteger | Quand faut-il se laver les mains avec du savon ?
++ avant de manger et après les toilettes
+- une fois par semaine | C’est bien trop peu.
+- seulement si elles sont noires | Les microbes ne se voient pas.
+- seulement le matin | Il faut le faire plusieurs fois par jour.
+= Cela protège des diarrhées et du choléra.
+
+? 1 pieges | Tous les microbes sont-ils dangereux ?
++ non, certains sont utiles
+- oui, tous | Le lait caillé se fait grâce à des microbes.
+- oui, sauf les virus | Certains virus donnent des maladies.
+- non, aucun n’est dangereux | Certains donnent des maladies.
+= Pain, yaourt et compost ont besoin de microbes.
+
+? 1 proteger | Quel geste protège du paludisme ?
++ dormir sous une moustiquaire
+- éviter le soleil | Il est transmis par un moustique.
+- ne pas courir | Il est transmis par un moustique.
+- ne pas manger de mangues | Il est transmis par un moustique.
+= On supprime aussi les eaux stagnantes.
+
+? 2 microbes | La grippe est due à :
++ un virus
+- une bactérie | Les bactéries donnent par exemple la tuberculose.
+- un champignon | Ils donnent par exemple la teigne.
+- un ver | C’est un virus.
+= Comme la rougeole.
+
+? 2 mots | Contre quels microbes agissent les antibiotiques ?
++ les bactéries
+- les virus | Ils n’ont aucun effet sur eux.
+- tous les microbes | Ils n’agissent pas sur les virus.
+- les moustiques | Ce ne sont pas des microbes.
+= Ils se prennent sur ordonnance.
+
+? 2 retenir | Quelle est la différence entre contamination et infection ?
++ contamination : le microbe entre ; infection : il se multiplie
+- c’est la même chose | L’entrée vient avant la multiplication.
+- contamination : le microbe se multiplie ; infection : il entre | C’est l’inverse.
+- l’infection vient avant la contamination | Le microbe doit d’abord entrer.
+= On peut encore agir juste après l’entrée, en lavant la plaie.
+
+? 2 proteger | Awa s’est écorché le genou. Que doit-elle faire ?
++ laver la plaie à l’eau et au savon, désinfecter, couvrir
+- mettre de la terre dessus | La terre contient des microbes, dont celui du tétanos.
+- ne rien faire | Les microbes peuvent entrer.
+- frotter avec un chiffon sale | Il apporte des microbes.
+= Si la plaie est profonde et sale, il faut consulter.
+
+? 2 multiplication | Pourquoi met-on les aliments au réfrigérateur ?
++ le froid ralentit la multiplication des microbes
+- le froid tue tous les microbes | Il les ralentit seulement.
+- le froid lave les aliments | Il ralentit les microbes.
+- le froid ajoute des vitamines | Il ralentit les microbes.
+= Sortis du froid, ils recommencent à se multiplier.
+
+? 2 pieges | Peut-on attraper le VIH en serrant la main de quelqu’un ?
++ non
+- oui, toujours | Il ne se transmet pas ainsi.
+- oui, si la main est mouillée | Il ne se transmet pas ainsi.
+- oui, en hiver | Il ne se transmet pas ainsi.
+= Une personne qui vit avec le VIH a droit au respect.
+
+? 3 multiplication | Une bactérie se divise en deux toutes les 20 minutes. Combien y en a-t-il au bout d’une heure ?
+N 8
+= Trois divisions : 2, 4, puis 8.
+
+? 3 pieges | Pourquoi ne faut-il pas prendre des antibiotiques pour une grippe ?
++ ils n’agissent pas sur les virus et rendent des bactéries résistantes
+- ils sont trop sucrés | Le problème est leur effet.
+- ils guérissent trop vite | Ils ne guérissent pas la grippe.
+- ils sont réservés aux enfants | Ils n’agissent pas sur les virus.
+= Mal utilisés, ils deviennent moins efficaces pour tout le monde.

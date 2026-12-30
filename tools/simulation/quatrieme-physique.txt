@@ -1,0 +1,993 @@
+# Quiz de la page simulation/ – Quatrième, physique-chimie. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-physique
+@classe Quatrième
+@matiere Physique-chimie
+
+@chapitre intro | Les sciences physiques | fiches/quatrieme-physique-chimie/introduction.html | fiches/quatrieme-physique-chimie/introduction.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion nature | Physique ou chimique ? | 1. Physique ou chimique ?
+@notion etats | Les états de la matière | 2. Les états de la matière
+@notion mots | Les changements d’état | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+@notion compte | Le compte rendu | Méthode : compte rendu d'expérience
+
+? 1 nature | Le bois qui brûle est un phénomène :
++ chimique
+- physique | Des corps nouveaux apparaissent : cendres, gaz.
+- ni physique ni chimique | Une combustion transforme la matière.
+- réversible | On ne refait pas du bois avec des cendres.
+= Des corps nouveaux se forment.
+
+? 1 nature | La glace qui fond est un phénomène :
++ physique
+- chimique | C’est toujours de l’eau.
+- impossible à inverser | On peut la recongeler.
+- biologique | Aucun être vivant n’intervient.
+= La nature du corps ne change pas.
+
+? 1 etats | Quels sont les trois états de la matière ?
++ solide, liquide, gazeux
+- chaud, tiède, froid | Ce sont des températures.
+- dur, mou, cassant | Ce sont des qualités des solides.
+- terre, eau, feu | Le feu n’est pas un état de la matière.
+= L’eau existe sous ces trois états.
+
+? 1 mots | Comment s’appelle le passage de l’état solide à l’état liquide ?
++ la fusion
+- la solidification | C’est l’inverse.
+- la vaporisation | C’est de liquide à gaz.
+- la liquéfaction | C’est de gaz à liquide.
+= Exemple : le beurre dans une poêle.
+
+? 2 mots | De la buée se forme sur une vitre. Quel est ce changement d’état ?
++ la liquéfaction
+- la vaporisation | C’est de liquide à gaz.
+- la fusion | C’est de solide à liquide.
+- la sublimation | C’est de solide à gaz.
+= La vapeur d’eau de l’air devient liquide.
+
+? 2 nature | Lequel de ces phénomènes est chimique ?
++ la rouille du fer
+- la chute d’une mangue | La mangue reste une mangue.
+- le séchage du linge | L’eau change seulement d’état.
+- l’arc-en-ciel | C’est de la lumière décomposée.
+= La rouille est un corps nouveau.
+
+? 2 pieges | L’eau qui bout est un phénomène :
++ physique
+- chimique, car il y a de la chaleur | La chaleur ne suffit pas : l’eau reste de l’eau.
+- chimique, car il y a des bulles | Ces bulles sont de la vapeur d’eau.
+- impossible à inverser | La vapeur peut redevenir liquide.
+= L’eau change d’état, pas de nature.
+
+? 2 etats | Lequel occupe tout l’espace qu’on lui offre ?
++ un gaz
+- un liquide | Il garde son volume.
+- un solide | Il garde sa forme et son volume.
+- aucun des trois | C’est une propriété des gaz.
+= On peut aussi le comprimer.
+
+? 2 retenir | Dans la démarche scientifique, que fait-on juste après avoir posé une hypothèse ?
++ on fait une expérience pour la vérifier
+- on conclut tout de suite | Il faut d’abord vérifier.
+- on change de question | On teste d’abord l’hypothèse.
+- on cherche qui a raison | C’est l’expérience qui répond.
+= Observer, questionner, supposer, expérimenter, conclure.
+
+? 2 compte | Dans un compte rendu, où écrit-on ce que l’on a vu ?
++ dans les observations
+- dans le but | On y écrit ce que l’on cherche.
+- dans le matériel | On y liste les objets.
+- dans la conclusion | On y répond à la question.
+= But, matériel, schéma, observations, conclusion.
+
+? 3 pieges | La fumée blanche au-dessus d’une marmite est faite :
++ de fines gouttelettes d’eau
+- de vapeur d’eau | La vapeur d’eau est invisible.
+- de fumée de bois | Elle vient de l’eau de la marmite.
+- de sel | Le sel reste dans la marmite.
+= La vapeur se refroidit et redevient liquide.
+
+? 3 compte | Comment vérifier que l’eau de mer contient du sel, sans la goûter ?
++ laisser l’eau s’évaporer et regarder le dépôt
+- la filtrer | Le sel dissous traverse le filtre.
+- la congeler dans une bouteille | On ne verrait pas le sel.
+- la regarder à la lumière | Le sel dissous est invisible.
+= Un dépôt blanc reste au fond.
+
+@chapitre mesures | Grandeurs et mesures | fiches/quatrieme-physique-chimie/grandeurs-mesures.html | fiches/quatrieme-physique-chimie/grandeurs-mesures.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion instruments | Unités et instruments | Unités et instruments
+@notion convertir | Convertir | 1. Convertir
+@notion volume | Mesurer un volume | 2. Mesurer un volume
+@notion methode | Bien mesurer | Méthode : bien mesurer
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 instruments | Avec quel instrument mesure-t-on une masse ?
++ une balance
+- un thermomètre | Il mesure la température.
+- un chronomètre | Il mesure la durée.
+- une éprouvette graduée | Elle mesure un volume.
+= L’unité est le kilogramme.
+
+? 1 retenir | Laquelle est une grandeur physique ?
++ la vitesse
+- la beauté | On ne peut pas la mesurer.
+- le courage | On ne peut pas le mesurer.
+- la gentillesse | On ne peut pas la mesurer.
+= Une grandeur physique se mesure.
+
+? 1 convertir | Convertissez 3,5 km en mètres.
+N 3500
+= 1 km = 1 000 m.
+
+? 1 convertir | Combien de secondes y a-t-il dans une heure ?
+N 3600
+= 60 minutes de 60 secondes.
+
+? 2 convertir | Convertissez 250 mL en litres.
+N 0,25
+= 1 L = 1 000 mL.
+
+? 2 volume | Une éprouvette contient 40 mL d’eau. On y met une pierre : le niveau monte à 60 mL. Quel est le volume de la pierre, en cm³ ?
+N 20
+= \(60 - 40 = 20\) mL, et 1 mL = 1 cm³.
+
+? 2 volume | Une éprouvette contient 35 mL d’eau. Avec 10 billes identiques, on lit 47 mL. Quel est le volume d’une bille, en cm³ ?
+N 1,2
+= \(12 \div 10\).
+
+? 2 methode | Quatre élèves mesurent la même table : 1,21 m ; 1,19 m ; 1,20 m ; 1,52 m. Quelle mesure est suspecte ?
++ 1,52 m
+- 1,19 m | Elle est proche des deux autres.
+- 1,20 m | Elle est proche des deux autres.
+- 1,21 m | Elle est proche des deux autres.
+= Elle est très loin des trois autres.
+
+? 2 pieges | Combien d’heures font 1 h 30 min ?
++ 1,5 h
+- 1,30 h | Une demi-heure vaut 0,5 heure.
+- 1,03 h | Une demi-heure vaut 0,5 heure.
+- 130 h | Ce serait plus de cinq jours.
+= 30 minutes = la moitié d’une heure.
+
+? 2 volume | Où lit-on le niveau de l’eau dans une éprouvette graduée ?
++ en bas de la courbe, l’œil à la hauteur du liquide
+- en haut de la courbe, l’œil au-dessus | La lecture serait fausse.
+- n’importe où | La position de l’œil compte.
+- en bas de la courbe, l’œil très au-dessus | Il faut être à la hauteur du liquide.
+= Cette courbe s’appelle le ménisque.
+
+? 3 pieges | Combien de cm² y a-t-il dans 1 m² ?
+N 10000
+= \(100 \times 100\).
+
+? 3 convertir | Un paquet de 500 feuilles a 5 cm d’épaisseur. Quelle est l’épaisseur d’une feuille, en mm ?
+N 0,1
+= \(50 \div 500\).
+
+@chapitre poids | Poids et masse | fiches/quatrieme-physique-chimie/poids-masse.html | fiches/quatrieme-physique-chimie/poids-masse.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formules | Les formules | Formules à connaître
+@notion representer | Représenter le poids | 2. Représenter le poids
+@notion comparer | Poids et masse | 3. Poids et masse
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quelle est l’unité du poids ?
++ le newton
+- le kilogramme | C’est l’unité de la masse.
+- le litre | C’est une unité de volume.
+- le mètre | C’est une unité de longueur.
+= Le poids est une force.
+
+? 1 comparer | Avec quel instrument mesure-t-on un poids ?
++ un dynamomètre
+- une balance | Elle mesure la masse.
+- un thermomètre | Il mesure la température.
+- une règle | Elle mesure une longueur.
+= Il est gradué en newtons.
+
+? 1 retenir | Dans quelle direction agit le poids ?
++ verticale, vers le bas
+- horizontale | Un objet lâché tombe vers le sol.
+- verticale, vers le haut | Un objet lâché tombe.
+- dans toutes les directions | Il attire vers la Terre.
+= Le fil à plomb montre la verticale.
+
+? 1 formules | Un élève a une masse de 48 kg. Quel est son poids, en newtons ? (\(g = 10\) N/kg)
+N 480
+= \(P = m \times g = 48 \times 10\).
+
+? 2 pieges | Un cahier a une masse de 200 g. Quel est son poids, en newtons ? (\(g = 10\) N/kg)
+N 2
+= 200 g = 0,2 kg et \(0{,}2 \times 10 = 2\).
+
+? 2 comparer | Un astronaute de 80 kg va sur la Lune. Quelle est sa masse là-bas, en kg ?
+N 80
+= La masse ne change pas ; c’est le poids qui change.
+
+? 2 comparer | Sur la Lune, le poids d’un objet est :
++ environ 6 fois plus petit que sur la Terre
+- le même que sur la Terre | La Lune attire moins que la Terre.
+- 6 fois plus grand | La Lune attire moins que la Terre.
+- nul | La Lune attire aussi les objets.
+= \(g\) vaut environ 1,6 N/kg sur la Lune.
+
+? 2 formules | Un objet a un poids de 60 N. Quelle est sa masse, en kg ? (\(g = 10\) N/kg)
+N 6
+= \(m = P \div g\).
+
+? 2 representer | L’échelle est 1 cm pour 5 N. Combien de centimètres mesure la flèche d’un poids de 20 N ?
+N 4
+= \(20 \div 5\).
+
+? 2 pieges | Quelle phrase est juste en physique ?
++ « Ma masse est de 45 kg. »
+- « Mon poids est de 45 kg. » | Le kilogramme mesure la masse.
+- « Ma masse est de 45 N. » | Le newton mesure le poids.
+- « Mon poids est de 45 L. » | Le litre mesure un volume.
+= Dans la vie courante, on confond souvent les deux.
+
+? 3 formules | Sur un astre, un cosmonaute de 80 kg a un poids de 128 N. Combien vaut \(g\) sur cet astre, en N/kg ?
+N 1,6
+= \(128 \div 80\) : c’est la valeur de la Lune.
+
+? 3 comparer | On monte un objet au sommet d’une très haute montagne. Son poids :
++ diminue un peu
+- augmente beaucoup | \(g\) diminue avec l’altitude.
+- devient nul | La Terre l’attire encore.
+- reste exactement le même | C’est la masse qui ne change pas.
+= \(g\) diminue quand on s’éloigne de la Terre.
+
+@chapitre densite | Masse volumique et densité | fiches/quatrieme-physique-chimie/masse-volumique-densite.html | fiches/quatrieme-physique-chimie/masse-volumique-densite.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formules | Les formules | Formules à connaître
+@notion masse | Mesurer une masse | 1. Mesurer une masse
+@notion volumique | Masse volumique | 2. Masse volumique
+@notion flotter | Flotter ou couler | 3. Flotter ou couler
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 formules | Comment calcule-t-on la masse volumique ?
++ masse ÷ volume
+- volume ÷ masse | C’est l’inverse.
+- masse × volume | On divise.
+- masse + volume | On divise.
+= \(\rho = \dfrac mV\)
+
+? 1 retenir | Quelle est la masse volumique de l’eau, en g/cm³ ?
+N 1
+= 1 cm³ d’eau a une masse de 1 g.
+
+? 1 flotter | Un corps a une densité de 0,24. Dans l’eau, il :
++ flotte
+- coule | Il coulerait avec une densité plus grande que 1.
+- se dissout | La densité ne dit pas cela.
+- reste au fond | Il est moins dense que l’eau.
+= Densité plus petite que 1 : il flotte. C’est le liège.
+
+? 1 pieges | Quelle est l’unité de la densité ?
++ elle n’a pas d’unité
+- le gramme | C’est une unité de masse.
+- le g/cm³ | C’est l’unité de la masse volumique.
+- le litre | C’est une unité de volume.
+= C’est le quotient de deux masses volumiques.
+
+? 2 volumique | Un cube a une masse de 27 g et un volume de 10 cm³. Quelle est sa masse volumique, en g/cm³ ?
+N 2,7
+= \(27 \div 10\) : comme l’aluminium.
+
+? 2 masse | Un verre vide pèse 150 g. Plein d’eau, il pèse 400 g. Quelle est la masse de l’eau, en g ?
+N 250
+= \(400 - 150\).
+
+? 2 flotter | On verse de l’huile et de l’eau dans un verre. Que voit-on au repos ?
++ l’huile au-dessus de l’eau
+- l’eau au-dessus de l’huile | L’huile est moins dense que l’eau.
+- un seul liquide homogène | Ces deux liquides ne se mélangent pas.
+- l’huile au milieu de l’eau | Elle monte à la surface.
+= Le liquide le moins dense est en haut.
+
+? 2 formules | Quelle est la masse de 20 L d’huile de masse volumique 0,92 kg/L, en kg ?
+N 18,4
+= \(m = \rho \times V = 0{,}92 \times 20\).
+
+? 2 flotter | Le butane est plus dense que l’air. En cas de fuite, il :
++ s’accumule au ras du sol
+- monte au plafond | Il est plus dense que l’air.
+- disparaît aussitôt | Il reste dans la pièce.
+- devient liquide par terre | Il reste à l’état de gaz.
+= C’est ce qui rend une fuite dangereuse.
+
+? 2 pieges | « Le fer est plus lourd que le bois. » Que faut-il ajouter pour que ce soit exact ?
++ à volume égal
+- à couleur égale | La couleur ne compte pas.
+- à température très haute | Cela ne corrige pas la phrase.
+- toujours | Une grosse poutre pèse plus qu’un clou.
+= On compare des volumes identiques.
+
+? 3 volumique | Une bague jaune a une masse de 23,4 g et un volume de 3 cm³. L’or a une masse volumique de 19,3 g/cm³. Est-elle en or pur ?
++ non
+- oui | \(23{,}4 \div 3 = 7{,}8\) g/cm³ : c’est trop peu.
+- oui, car elle est jaune | La couleur ne prouve rien.
+- on ne peut rien calculer | On a la masse et le volume.
+= 7,8 g/cm³ est très loin de 19,3 g/cm³.
+
+? 3 formules | Convertissez 7,8 g/cm³ en kg/m³.
+N 7800
+= 1 g/cm³ = 1 000 kg/m³.
+
+@chapitre electricite | L’électricité | fiches/quatrieme-physique-chimie/introduction-electricite.html | fiches/quatrieme-physique-chimie/introduction-electricite.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion serie | Série et dérivation | 2. Série et dérivation
+@notion effets | Les effets du courant | 3. Les effets du courant
+@notion mesurer | Mesurer | 4. Mesurer
+@notion securite | La sécurité | 5. Sécurité
+
+? 1 retenir | Quand l’interrupteur est ouvert, le courant :
++ ne passe pas
+- passe normalement | Il faut un circuit fermé.
+- passe plus vite | Il faut un circuit fermé.
+- change de sens | Il ne circule plus.
+= Interrupteur ouvert : lampe éteinte.
+
+? 1 retenir | Lequel est un bon conducteur ?
++ le cuivre
+- le plastique | C’est un isolant.
+- le verre | C’est un isolant.
+- le bois sec | C’est un isolant.
+= Les métaux conduisent le courant.
+
+? 1 mesurer | Avec quel appareil mesure-t-on l’intensité du courant ?
++ un ampèremètre
+- un voltmètre | Il mesure la tension.
+- un thermomètre | Il mesure la température.
+- une balance | Elle mesure la masse.
+= L’unité est l’ampère.
+
+? 1 securite | Pourquoi ne faut-il pas toucher un appareil électrique avec les mains mouillées ?
++ on risque l’électrocution
+- l’appareil devient plus lent | Le danger est pour la personne.
+- l’eau coûte cher | Le danger est pour la personne.
+- le courant s’arrête | Au contraire, il peut passer par le corps.
+= L’eau de tous les jours conduit le courant.
+
+? 2 serie | Deux lampes sont en série. L’une grille. Que fait l’autre ?
++ elle s’éteint
+- elle brille plus | Le circuit est coupé.
+- elle reste allumée | C’est le cas en dérivation.
+- elle clignote | Le courant ne passe plus.
+= Une seule boucle : tout s’arrête.
+
+? 2 serie | Dans une maison, les lampes sont branchées :
++ en dérivation
+- en série | Éteindre une lampe éteindrait toutes les autres.
+- sans aucun circuit | Il faut toujours une boucle.
+- sur une pile | Elles sont sur le secteur.
+= Chaque lampe a sa propre branche.
+
+? 2 mots | Qu’est-ce qu’un court-circuit ?
++ un fil qui relie directement les deux bornes du générateur
+- un circuit avec peu de fils | Il peut être normal.
+- une lampe grillée | Elle ouvre le circuit.
+- un interrupteur fermé | C’est l’état normal quand la lampe éclaire.
+= C’est dangereux : les fils chauffent beaucoup.
+
+? 2 mesurer | Un circuit est en série. L’ampèremètre indique 0,25 A avant la lampe. Combien indique-t-il après la lampe, en A ?
+N 0,25
+= En série, l’intensité est la même partout.
+
+? 2 mesurer | Quelle est la tension d’une prise de maison au Sénégal, en volts ?
+N 230
+= C’est une tension dangereuse.
+
+? 2 effets | Un fer à repasser utilise surtout l’effet :
++ calorifique
+- lumineux | Il chauffe, il n’éclaire pas.
+- magnétique | C’est celui du moteur.
+- chimique | C’est celui de la recharge d’une batterie.
+= Calorifique : qui donne de la chaleur.
+
+? 3 securite | Une personne est électrisée et touche encore le fil. Que faire en premier ?
++ ne pas la toucher et alerter un adulte et les secours
+- la tirer par la main | Le courant passerait aussi par vous.
+- lui jeter de l’eau | L’eau conduit le courant.
+- attendre qu’elle se dégage seule | Il faut alerter aussitôt.
+= SAMU : 1515. Pompiers : 18.
+
+? 3 mesurer | Convertissez 0,25 A en milliampères.
+N 250
+= 1 A = 1 000 mA.
+
+@chapitre sources | Sources et récepteurs de lumière | fiches/quatrieme-physique-chimie/sources-recepteurs-lumiere.html | fiches/quatrieme-physique-chimie/sources-recepteurs-lumiere.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion sources | Les sources | 1. Les sources
+@notion recepteurs | Les récepteurs | 2. Les récepteurs
+@notion voir | Voir un objet | 3. Voir un objet
+@notion yeux | Protéger ses yeux | 4. Protéger ses yeux
+@notion methode | Primaire ou secondaire ? | Méthode : primaire ou secondaire ?
+
+? 1 retenir | Laquelle est une source primaire de lumière ?
++ le Soleil
+- la Lune | Elle renvoie la lumière du Soleil.
+- un mur blanc | Il renvoie la lumière reçue.
+- un livre | Il renvoie la lumière reçue.
+= Une source primaire produit sa propre lumière.
+
+? 1 sources | La Lune brille parce que :
++ elle renvoie la lumière du Soleil
+- elle est en feu | Elle ne produit pas de lumière.
+- elle est faite de lumière | Elle est faite de roches.
+- elle a sa propre lampe | Elle ne produit pas de lumière.
+= C’est une source secondaire.
+
+? 1 recepteurs | Lequel est un récepteur de lumière ?
++ l’œil
+- une flamme | C’est une source.
+- une étoile | C’est une source.
+- une braise | C’est une source.
+= L’œil est sensible à la lumière.
+
+? 1 yeux | Peut-on regarder le Soleil à l’œil nu pendant une éclipse ?
++ non, jamais sans lunettes spéciales certifiées
+- oui, car il est caché | Même une petite partie brûle l’œil.
+- oui, avec des lunettes de soleil | Elles ne protègent pas assez.
+- oui, quelques secondes | La brûlure peut être rapide et définitive.
+= On ne sent pas la brûlure sur le moment.
+
+? 2 voir | Pour voir un objet, il faut que :
++ la lumière venant de l’objet entre dans l’œil
+- l’œil envoie de la lumière sur l’objet | L’œil reçoit la lumière, il n’en envoie pas.
+- l’objet soit blanc | On voit aussi les objets colorés.
+- l’objet soit tout près | On voit même les étoiles.
+= Dans le noir total, on ne voit rien.
+
+? 2 recepteurs | Que fait une photopile ?
++ elle transforme la lumière en électricité
+- elle transforme l’électricité en lumière | C’est le rôle d’une lampe.
+- elle fabrique de l’eau | Elle produit un courant électrique.
+- elle fait pousser les plantes | Elle produit un courant électrique.
+= C’est ce qui se trouve dans un panneau solaire.
+
+? 2 recepteurs | Une plante est enfermée dans un placard. Pourquoi dépérit-elle ?
++ elle manque de lumière pour fabriquer sa matière
+- elle a trop d’air | Ce n’est pas la cause.
+- elle a trop chaud | Le problème est le noir.
+- elle a trop de place | Le problème est le noir.
+= Sans lumière, pas de photosynthèse.
+
+? 2 methode | Une lampe éteinte est :
++ une source secondaire
+- une source primaire | Elle ne produit pas de lumière quand elle est éteinte.
+- un récepteur seulement | Éclairée, elle renvoie de la lumière.
+- invisible en plein jour | On la voit, car elle est éclairée.
+= Elle renvoie seulement la lumière reçue.
+
+? 2 methode | Quelle question aide à reconnaître une source primaire ?
++ « La verrait-on dans une pièce totalement noire ? »
+- « Est-elle grande ? » | Une luciole est petite, mais c’est une source.
+- « Est-elle chaude ? » | Une luciole éclaire à froid.
+- « Est-elle blanche ? » | Un mur blanc est une source secondaire.
+= Oui : source primaire. Non : source secondaire.
+
+? 2 sources | Laquelle est une source primaire ?
++ une luciole
+- la planète Mars | Elle renvoie la lumière du Soleil.
+- un vêtement blanc | Il renvoie la lumière reçue.
+- le tableau de la classe | Il renvoie la lumière reçue.
+= Elle produit sa lumière elle-même.
+
+? 3 recepteurs | Pourquoi certains lampadaires s’allument-ils seuls le soir ?
++ un capteur détecte la baisse de lumière
+- la Lune les allume | Le capteur réagit au manque de lumière.
+- ils sont toujours allumés | On les voit s’allumer à la nuit.
+- ils ont une montre | Le plus souvent, c’est un capteur de lumière.
+= C’est une photorésistance.
+
+? 3 voir | Dans une chambre peu éclairée, on voit mieux un drap blanc qu’un chat noir. Pourquoi ?
++ le blanc renvoie presque toute la lumière reçue
+- le blanc produit de la lumière | Il la renvoie seulement.
+- le noir produit de l’ombre | Il absorbe la lumière.
+- le chat est plus petit | C’est la couleur qui compte ici.
+= Le noir absorbe la plus grande partie de la lumière.
+
+@chapitre ombres | La lumière va en ligne droite | fiches/quatrieme-physique-chimie/propagation-rectiligne.html | fiches/quatrieme-physique-chimie/propagation-rectiligne.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion milieux | Les milieux | 1. Milieux
+@notion ombre | Ombre et pénombre | 2. Ombre et pénombre
+@notion eclipses | Les éclipses | 3. Les éclipses
+@notion chambre | La chambre noire | 4. La chambre noire
+@notion durees | Distances et durées | 5. Distances et durées
+
+? 1 retenir | Dans l’air, la lumière se propage :
++ en ligne droite
+- en zigzag | Elle va droit dans un milieu homogène.
+- en cercle | Elle va droit dans un milieu homogène.
+- seulement vers le bas | Elle va dans toutes les directions.
+= On la représente par une droite fléchée.
+
+? 1 milieux | Une porte en bois est :
++ opaque
+- transparente | On ne voit rien au travers.
+- translucide | Aucune lumière ne la traverse.
+- lumineuse | Elle ne produit pas de lumière.
+= Opaque : la lumière ne passe pas.
+
+? 1 milieux | Un papier calque est :
++ translucide
+- transparent | On ne voit pas nettement au travers.
+- opaque | Un peu de lumière passe.
+- une source de lumière | Il ne produit pas de lumière.
+= La lumière passe, mais l’image n’est pas nette.
+
+? 1 ombre | Pourquoi un arbre a-t-il une ombre ?
++ il arrête la lumière, qui va en ligne droite
+- il produit du noir | L’ombre est un manque de lumière.
+- la lumière le contourne | Elle va en ligne droite.
+- il est vert | La couleur ne compte pas.
+= Derrière lui, la lumière n’arrive pas.
+
+? 2 eclipses | Pendant une éclipse de Soleil, qui est entre les deux autres ?
++ la Lune
+- la Terre | C’est le cas de l’éclipse de Lune.
+- le Soleil | Il éclaire les deux autres.
+- Mars | Cette planète n’intervient pas.
+= La Lune cache le Soleil.
+
+? 2 eclipses | À quelle phase de la Lune a lieu une éclipse de Lune ?
++ à la pleine lune
+- à la nouvelle lune | C’est le cas de l’éclipse de Soleil.
+- au premier quartier | Les trois astres ne sont pas alignés.
+- n’importe quand | Il faut un alignement.
+= La Terre est entre le Soleil et la Lune.
+
+? 2 chambre | Dans une chambre noire, l’image d’un arbre est :
++ renversée
+- droite | Les rayons du haut arrivent en bas.
+- toujours plus grande que l’arbre | Elle est en général bien plus petite.
+- absente | Un petit trou suffit à la former.
+= Preuve que la lumière va en ligne droite.
+
+? 2 durees | Quelle est la vitesse de la lumière dans l’air, en km/s ?
++ environ 300 000
+- environ 340 | C’est la vitesse du son en m/s.
+- environ 300 | Il manque trois zéros.
+- environ 30 | Il manque quatre zéros.
+= Rien ne va plus vite dans le vide.
+
+? 2 durees | Pendant un orage, pourquoi voit-on l’éclair avant d’entendre le tonnerre ?
++ la lumière va beaucoup plus vite que le son
+- le tonnerre part après l’éclair | Ils se produisent presque en même temps.
+- le son va plus vite | C’est la lumière qui va plus vite.
+- les yeux sont plus près du ciel | Ce n’est pas la raison.
+= Le son parcourt environ 340 m par seconde.
+
+? 2 ombre | Un bâton de 1 m a une ombre de 0,8 m. Au même moment, un poteau a une ombre de 5,6 m. Quelle est sa hauteur, en m ?
+N 7
+= \(5{,}6 \div 0{,}8\).
+
+? 3 durees | La lumière met 500 s pour venir du Soleil. Combien de minutes entières cela fait-il ?
+N 8
+= 500 s = 8 min 20 s.
+
+? 3 ombre | Avec une grande source de lumière, que voit-on autour de l’ombre ?
++ une pénombre, zone à moitié éclairée
+- une ombre plus noire | Cette zone reçoit un peu de lumière.
+- rien du tout | Ce serait le cas avec une source très petite.
+- une image renversée | C’est la chambre noire.
+= La pénombre reçoit une partie de la lumière.
+
+@chapitre reflexion | Réflexion et réfraction | fiches/quatrieme-physique-chimie/reflexion-refraction.html | fiches/quatrieme-physique-chimie/reflexion-refraction.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion reflexion | La réflexion | 1. La réflexion
+@notion image | L’image dans un miroir | 2. Construire l’image d’un point
+@notion refraction | La réfraction | 3. La réfraction
+@notion applis | Les applications | 4. Applications
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 reflexion | Un rayon arrive sur un miroir avec un angle d’incidence de 35°. Quel est l’angle de réflexion, en degrés ?
+N 35
+= Les deux angles sont égaux.
+
+? 1 retenir | La réfraction, c’est :
++ le changement de direction de la lumière quand elle change de milieu
+- le renvoi de la lumière par un miroir | C’est la réflexion.
+- l’arrêt de la lumière par un mur | C’est un corps opaque.
+- la production de lumière | C’est le rôle d’une source.
+= Par exemple, de l’air dans l’eau.
+
+? 1 refraction | Un bâton plongé dans l’eau paraît brisé. À cause de quoi ?
++ de la réfraction
+- de la réflexion | La lumière change ici de milieu.
+- de la force de l’eau | Le bâton n’est pas cassé.
+- de l’ombre | La lumière change de direction.
+= Le rayon change de direction en sortant de l’eau.
+
+? 1 applis | Quel objet utilise un miroir ?
++ le rétroviseur
+- la loupe | Elle utilise la réfraction.
+- les lunettes de vue | Elles utilisent la réfraction.
+- le stylo | Il n’utilise pas la lumière.
+= Le rétroviseur réfléchit la lumière.
+
+? 2 image | Un enfant est à 1,5 m d’un miroir plan. À quelle distance est-il de son image, en m ?
+N 3
+= L’image est derrière le miroir, à la même distance : \(2 \times 1{,}5\).
+
+? 2 image | L’image donnée par un miroir plan est :
++ de même taille que l’objet
+- plus petite que l’objet | C’est seulement une impression.
+- renversée, tête en bas | Elle est droite.
+- plus grande que l’objet | Elle a la même taille.
+= Elle est symétrique de l’objet.
+
+? 2 pieges | À partir de quoi mesure-t-on l’angle d’incidence ?
++ de la normale, perpendiculaire au miroir
+- de la surface du miroir | C’est l’erreur la plus fréquente.
+- du bord du miroir | On utilise la normale.
+- du sol | On utilise la normale.
+= La normale est tracée au point d’arrivée du rayon.
+
+? 2 pieges | Un rayon fait un angle de 25° avec la surface du miroir. Quel est l’angle d’incidence, en degrés ?
+N 65
+= \(90 - 25\).
+
+? 2 refraction | De l’air vers l’eau, le rayon :
++ se rapproche de la normale
+- s’éloigne de la normale | C’est le cas de l’eau vers l’air.
+- fait toujours demi-tour | Il entre dans l’eau.
+- suit la surface de l’eau | Il entre dans l’eau.
+= Sauf s’il arrive droit sur l’eau : il n’est alors pas dévié.
+
+? 2 retenir | Pourquoi ne se voit-on pas dans une feuille de papier blanc ?
++ elle renvoie la lumière dans toutes les directions
+- elle ne renvoie aucune lumière | Alors elle serait noire.
+- elle laisse passer toute la lumière | Elle en renvoie beaucoup.
+- elle est trop fine | C’est sa surface qui compte.
+= C’est la diffusion ; un miroir renvoie dans une seule direction.
+
+? 3 applis | Pourquoi le mot AMBULANCE est-il écrit à l’envers à l’avant du véhicule ?
++ pour être lu à l’endroit dans un rétroviseur
+- pour être vu de loin | Le sens des lettres ne change pas la distance.
+- par erreur | C’est fait exprès.
+- pour être lu par le chauffeur de l’ambulance | C’est pour celui qui roule devant.
+= Un miroir donne une image symétrique.
+
+? 3 refraction | Un pêcheur au harpon voit un poisson depuis la pirogue. Où est le vrai poisson ?
++ plus bas que l’endroit où il le voit
+- plus haut que l’endroit où il le voit | L’eau paraît moins profonde qu’elle ne l’est.
+- exactement où il le voit | La lumière est déviée en sortant de l’eau.
+- derrière la pirogue | L’écart n’est pas si grand.
+= La réfraction fait paraître le poisson plus près de la surface.
+
+@chapitre melanges | Mélanges et corps purs | fiches/quatrieme-physique-chimie/melanges-corps-purs.html | fiches/quatrieme-physique-chimie/melanges-corps-purs.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion separer | Séparer | 2. Séparer
+@notion reconnaitre | Reconnaître un corps pur | 3. Reconnaître un corps pur
+@notion eau | L’eau et l’air | 4. Analyse et synthèse de l’eau
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Lequel est un mélange homogène ?
++ l’eau salée
+- l’eau et le sable | On distingue le sable.
+- l’eau et l’huile | On distingue l’huile.
+- une soupe de légumes | On distingue les morceaux.
+= On ne distingue pas le sel dissous.
+
+? 1 separer | Comment sépare-t-on du sable et de l’eau ?
++ par filtration
+- avec un aimant | Le sable n’est pas attiré.
+- par électrolyse | Elle décompose l’eau.
+- on ne peut pas | Un filtre retient le sable.
+= Le liquide clair s’appelle le filtrat.
+
+? 1 reconnaitre | À quelle température bout l’eau pure, à la pression normale, en °C ?
+N 100
+= Et elle gèle à 0 °C.
+
+? 1 separer | Comment retire-t-on de la limaille de fer mélangée à du soufre ?
++ avec un aimant
+- avec un filtre à café | Les deux sont des poudres sèches.
+- en soufflant | Les deux poudres s’envoleraient.
+- en chauffant fort | Le fer et le soufre réagiraient ensemble.
+= Le fer est attiré, pas le soufre.
+
+? 2 separer | On veut garder l’eau pure d’une eau salée. Quelle technique choisir ?
++ la distillation
+- la filtration | Le sel dissous traverse le filtre.
+- la décantation | Le sel dissous ne se dépose pas.
+- l’aimant | Le sel n’est pas attiré.
+= La vapeur d’eau est refroidie, puis recueillie.
+
+? 2 separer | Dans les marais salants, comment obtient-on le sel ?
++ l’eau s’évapore au soleil
+- on filtre l’eau de mer | Le sel dissous traverse le filtre.
+- on utilise un aimant | Le sel n’est pas attiré.
+- on congèle l’eau | C’est l’évaporation qui laisse le sel.
+= Comme au Sine-Saloum.
+
+? 2 pieges | Une eau limpide est-elle toujours potable ?
++ non, elle peut contenir des microbes invisibles
+- oui, si l’on voit le fond | Les microbes ne se voient pas à l’œil nu.
+- oui, si elle a été filtrée | Le filtre peut laisser passer des microbes.
+- oui, si elle n’a pas d’odeur | L’odeur ne suffit pas.
+= Limpide veut dire « sans particules visibles ».
+
+? 2 eau | Quel gaz est le plus abondant dans l’air ?
++ le diazote
+- le dioxygène | Il fait environ 21 % de l’air.
+- le dioxyde de carbone | Il y en a très peu.
+- le dihydrogène | Il y en a presque pas.
+= Environ 78 % de diazote.
+
+? 2 eau | Quels gaz obtient-on par l’électrolyse de l’eau ?
++ du dihydrogène et du dioxygène
+- du diazote et du dioxygène | Ce sont les gaz de l’air.
+- du dioxyde de carbone et de la vapeur | L’eau ne contient pas de carbone.
+- seulement de la vapeur d’eau | L’eau est décomposée.
+= L’eau est un corps pur composé.
+
+? 2 reconnaitre | Pendant la fusion d’un corps pur, la température :
++ reste constante
+- augmente sans arrêt | Elle fait un palier.
+- diminue | Elle fait un palier.
+- change au hasard | Elle fait un palier.
+= La glace pure reste à 0 °C tant qu’elle fond.
+
+? 3 eau | Dans une électrolyse de l’eau, on recueille 24 cm³ de dihydrogène. Quel est le volume de dioxygène, en cm³ ?
+N 12
+= Il y a deux fois plus de dihydrogène.
+
+? 3 separer | On mélange du sable, du sel et de la limaille de fer. Après l’aimant, que fait-on ?
++ on ajoute de l’eau, on filtre, puis on fait évaporer l’eau
+- on fait évaporer, puis on filtre | Il faut d’abord dissoudre le sel.
+- on filtre sans eau | Le sable et le sel resteraient mélangés.
+- on utilise encore l’aimant | Ni le sable ni le sel ne sont attirés.
+= Le filtre garde le sable, le sel reste après l’évaporation.
+
+@chapitre structure | Atomes, molécules et ions | fiches/quatrieme-physique-chimie/structure-matiere.html | fiches/quatrieme-physique-chimie/structure-matiere.html#entrainement | 
+@notion atome | L’atome | 1. L’atome
+@notion molecules | Les molécules | 2. Les molécules
+@notion ions | Les ions | 3. Les ions
+@notion etats | États et particules | 4. États et particules
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 molecules | Quelle est la formule de l’eau ?
++ \(H_2O\)
+- \(CO_2\) | C’est le dioxyde de carbone.
+- \(O_2\) | C’est le dioxygène.
+- \(HO_2\) | Il y a deux atomes d’hydrogène et un d’oxygène.
+= 2 atomes d’hydrogène, 1 d’oxygène.
+
+? 1 atome | De quoi est fait un atome ?
++ d’un noyau et d’électrons
+- de molécules | Ce sont les molécules qui sont faites d’atomes.
+- d’un noyau seulement | Des électrons l’entourent.
+- de cellules | Les cellules forment les êtres vivants.
+= Noyau positif, électrons négatifs.
+
+? 1 atome | Quel est le symbole du fer ?
++ Fe
+- F | C’est le fluor.
+- Fr | C’est le francium.
+- fe | La première lettre est une majuscule.
+= Il vient du latin « ferrum ».
+
+? 1 molecules | Combien d’atomes d’oxygène y a-t-il dans une molécule de \(CO_2\) ?
+N 2
+= Le petit 2 est placé après O.
+
+? 2 atome | Un atome est électriquement :
++ neutre
+- positif | Les électrons équilibrent le noyau.
+- négatif | Le noyau équilibre les électrons.
+- tantôt positif, tantôt négatif | Un atome chargé s’appelle un ion.
+= Autant de charges positives que de négatives.
+
+? 2 ions | Un atome perd un électron. Il devient :
++ un ion positif
+- un ion négatif | Il a perdu une charge négative.
+- une molécule | Une molécule réunit plusieurs atomes.
+- un autre élément | Son noyau n’a pas changé.
+= Exemple : \(Na^+\).
+
+? 2 ions | Quels ions forment le sel de cuisine ?
++ \(Na^+\) et \(Cl^-\)
+- \(H^+\) et \(O^{2-}\) | Ils formeraient de l’eau.
+- \(Ca^{2+}\) et \(Cl^-\) | C’est un autre sel, le chlorure de calcium.
+- \(Na^+\) et \(O^{2-}\) | Le sel s’appelle chlorure de sodium.
+= Sa formule est \(NaCl\).
+
+? 2 molecules | Combien d’atomes en tout y a-t-il dans une molécule de méthane \(CH_4\) ?
+N 5
+= 1 atome de carbone et 4 d’hydrogène.
+
+? 2 etats | Pourquoi peut-on comprimer un gaz ?
++ ses particules sont très éloignées
+- ses particules sont serrées | C’est le cas des solides et des liquides.
+- ses particules sont molles | C’est la distance entre elles qui compte.
+- il n’a pas de particules | Toute matière en a.
+= Il reste beaucoup de vide entre elles.
+
+? 2 pieges | Lequel est un corps pur simple ?
++ \(O_2\)
+- \(H_2O\) | Il y a deux sortes d’atomes.
+- \(CO_2\) | Il y a deux sortes d’atomes.
+- \(NH_3\) | Il y a deux sortes d’atomes.
+= Simple : une seule sorte d’atomes.
+
+? 3 ions | Un atome de magnésium a 12 électrons. Combien en a l’ion \(Mg^{2+}\) ?
+N 10
+= Il en a perdu deux.
+
+? 3 ions | Quelle est la formule du solide formé de \(Ca^{2+}\) et de \(Cl^-\) ?
++ \(CaCl_2\)
+- \(CaCl\) | Il resterait une charge positive.
+- \(Ca_2Cl\) | Il y aurait trop de charges positives.
+- \(Ca_2Cl_2\) | On garde les plus petits nombres, et les charges ne s’équilibrent pas.
+= Il faut deux \(Cl^-\) pour un \(Ca^{2+}\).
+
+@chapitre mole | La mole | fiches/quatrieme-physique-chimie/mole-grandeurs-molaires.html | fiches/quatrieme-physique-chimie/mole-grandeurs-molaires.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion pourquoi | Pourquoi la mole ? | 1. Pourquoi la mole ?
+@notion masse | La masse molaire | 2. Masse molaire
+@notion formules | Les formules | Formules à connaître
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | De quoi la mole est-elle l’unité ?
++ de la quantité de matière
+- de la masse | C’est le kilogramme.
+- du volume | C’est le mètre cube.
+- de la durée | C’est la seconde.
+= Son symbole est mol.
+
+? 1 pourquoi | Pourquoi compte-t-on les atomes par moles ?
++ ils sont beaucoup trop nombreux pour être comptés un à un
+- ils sont trop lourds | Un atome est très léger.
+- ils bougent trop lentement | C’est leur nombre qui pose problème.
+- ils sont tous différents | Les atomes de fer se comptent aussi par moles.
+= Comme le riz se vend au sac, pas au grain.
+
+? 1 masse | Calculez la masse molaire de l’eau \(H_2O\), en g/mol. (H = 1 ; O = 16)
+N 18
+= \(2 \times 1 + 16\).
+
+? 1 formules | Quelle formule donne la quantité de matière ?
++ \(n = \dfrac mM\)
+- \(n = m \times M\) | On divise la masse par la masse molaire.
+- \(n = \dfrac Mm\) | Le quotient est inversé.
+- \(n = m + M\) | On divise.
+= \(m\) en grammes, \(M\) en g/mol.
+
+? 2 masse | Calculez la masse molaire du dioxyde de carbone \(CO_2\), en g/mol. (C = 12 ; O = 16)
+N 44
+= \(12 + 2 \times 16\).
+
+? 2 formules | Combien de moles y a-t-il dans 54 g d’eau ? (\(M = 18\) g/mol)
+N 3
+= \(54 \div 18\).
+
+? 2 formules | Quelle est la masse de 2 moles de dioxygène, en g ? (\(M = 32\) g/mol)
+N 64
+= \(m = n \times M = 2 \times 32\).
+
+? 2 pieges | Quelle est la masse molaire du dioxygène \(O_2\), en g/mol ? (O = 16)
+N 32
+= Il y a deux atomes : \(2 \times 16\).
+
+? 2 formules | Le volume molaire est de 22,4 L/mol. Quel volume occupent 0,5 mol de gaz, en L ?
+N 11,2
+= \(0{,}5 \times 22{,}4\).
+
+? 2 pieges | Pour quels corps utilise-t-on le volume molaire de 22,4 L/mol ?
++ les gaz seulement
+- les solides seulement | Il ne vaut que pour les gaz.
+- les liquides seulement | Il ne vaut que pour les gaz.
+- tous les corps | Il ne vaut que pour les gaz.
+= À 0 °C et à la pression normale.
+
+? 3 formules | Combien de moles de fer y a-t-il dans un clou de 5,6 g ? (Fe = 56)
+N 0,1
+= \(5{,}6 \div 56\).
+
+? 3 formules | La densité d’un gaz est \(d = \dfrac M{29}\). Le méthane a \(M = 16\) g/mol. Dans l’air, il :
++ monte
+- descend | \(16 \div 29\) est plus petit que 1.
+- reste au ras du sol | C’est le cas du butane.
+- devient liquide | La densité ne dit pas cela.
+= Sa densité est d’environ 0,55 : il est moins dense que l’air.
+
+@chapitre reaction | La réaction chimique | fiches/quatrieme-physique-chimie/reaction-chimique.html | fiches/quatrieme-physique-chimie/reaction-chimique.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Les mots | Vocabulaire clé
+@notion reactions | Quelques réactions | 1. Quelques réactions
+@notion equilibrer | Équilibrer | 2. Équilibrer
+@notion lectures | Lire une équation | 3. Deux lectures d’une équation
+@notion precautions | Les précautions | 4. Précautions
+
+? 1 retenir | Comment appelle-t-on les corps qui disparaissent dans une réaction ?
++ les réactifs
+- les produits | Ils apparaissent.
+- les mélanges | Ce mot ne parle pas de réaction.
+- les déchets | Ce n’est pas le mot de la chimie.
+= Réactifs → produits.
+
+? 1 mots | Quel gaz de l’air entretient une flamme ?
++ le dioxygène
+- le diazote | Il n’entretient pas la flamme.
+- le dioxyde de carbone | Il éteint la flamme.
+- la vapeur d’eau | Elle n’entretient pas la flamme.
+= C’est le comburant.
+
+? 1 reactions | Quel gaz trouble l’eau de chaux ?
++ le dioxyde de carbone
+- le dioxygène | Il rallume une bûchette.
+- le dihydrogène | Il brûle avec une petite détonation.
+- le diazote | Il ne trouble pas l’eau de chaux.
+= C’est le test de ce gaz.
+
+? 1 retenir | Dans une réaction, la masse totale :
++ ne change pas
+- augmente | Les atomes sont les mêmes avant et après.
+- diminue | Les atomes sont les mêmes avant et après.
+- devient nulle | Rien ne disparaît vraiment.
+= C’est la loi de Lavoisier.
+
+? 2 retenir | 7 g de fer réagissent exactement avec 4 g de soufre. Quelle masse de sulfure de fer obtient-on, en g ?
+N 11
+= \(7 + 4\).
+
+? 2 equilibrer | Quelle équation est équilibrée ?
++ \(2H_2 + O_2 \to 2H_2O\)
+- \(H_2 + O_2 \to H_2O\) | Il y a 2 O à gauche et 1 à droite.
+- \(H_2 + O_2 \to 2H_2O\) | Il y a 2 H à gauche et 4 à droite.
+- \(2H_2 + 2O_2 \to 2H_2O\) | Il y a 4 O à gauche et 2 à droite.
+= Même nombre de chaque atome des deux côtés.
+
+? 2 equilibrer | Pour équilibrer une équation, que peut-on changer ?
++ les nombres placés devant les formules
+- les petits chiffres dans les formules | On changerait alors de corps.
+- les symboles des atomes | On changerait alors de corps.
+- le sens de la flèche | Elle va des réactifs aux produits.
+= \(H_2O\) reste \(H_2O\).
+
+? 2 reactions | Que produit la combustion du méthane ?
++ du dioxyde de carbone et de l’eau
+- du méthane et de l’air | Le méthane disparaît.
+- du dioxygène seulement | Le dioxygène est utilisé.
+- du fer et du soufre | Le méthane n’en contient pas.
+= \(CH_4 + 2O_2 \to CO_2 + 2H_2O\)
+
+? 2 precautions | Pourquoi ne faut-il jamais brûler du charbon dans une pièce ?
++ il dégage un gaz invisible et mortel
+- il sent trop mauvais | Ce gaz n’a justement pas d’odeur.
+- il refroidit la pièce | Le danger est un gaz toxique.
+- il use les murs | Le danger est un gaz toxique.
+= C’est le monoxyde de carbone. Ouvrir une fenêtre ne suffit pas.
+
+? 2 mots | Pourquoi une bougie s’éteint-elle sous un verre retourné ?
++ le dioxygène vient à manquer
+- le verre est froid | C’est le manque de dioxygène.
+- il n’y a plus de lumière | C’est le manque de dioxygène.
+- la cire disparaît aussitôt | Il en reste.
+= Sans comburant, pas de flamme.
+
+? 3 lectures | On brûle 4 g de dihydrogène avec 32 g de dioxygène. Quelle masse d’eau obtient-on, en g ?
+N 36
+= La masse se conserve : \(4 + 32\).
+
+? 3 retenir | On chauffe un mélange dans un tube ouvert. La masse passe de 26,50 g à 25,40 g. Pourquoi ?
++ un gaz s’est échappé
+- des atomes ont disparu | Les atomes se conservent toujours.
+- la balance ne marche plus | Il y a une explication plus simple.
+- la chaleur a une masse | C’est un gaz qui est parti.
+= 1,10 g de gaz est sorti du tube.
