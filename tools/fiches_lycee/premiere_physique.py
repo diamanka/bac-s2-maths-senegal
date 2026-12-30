@@ -561,3 +561,77 @@ P3["exercices"] += [
     ("Un chariot de 0,50 kg est relié à un ressort idéal de raideur 80 N/m sur un rail horizontal sans frottement. Il est lâché au repos lorsque le ressort est comprimé de 10 cm. Calculer Em et sa vitesse lorsque le ressort retrouve sa longueur naturelle.",
      "<p>Référence élastique à la longueur naturelle ; pesanteur sans variation. Em = ½×80×0,10² = <b>0,40 J</b>. À x = 0, Epe = 0 ; Ec = 0,40 J. v = √(2×0,40/0,50) = √1,60 ≈ <b>1,26 m/s</b>.</p>")
 ]
+
+# Deuxième passe P4, P10, P11 — progression IA Kaolack, Première S1/S2, 2018–2019, p. 4 (6 h chacun).
+for _c in (P4, P10, P11):
+    _c["source"] += " Intitulés et horaires confirmés par la progression harmonisée de l’Inspection d’Académie de Kaolack, Première S1/S2, 2018–2019, p. 4. Données des nouveaux exemples : fictives."
+
+_qmix = _svg("Recherche graphique de la température finale dans un calorimètre idéalisé",
+    '<text x="14" y="19" font-weight="bold">Transferts en valeur absolue (kJ)</text>'
+    '<path d="M52 35V182H330" fill="none" stroke="#34495a" stroke-width="2"/>'
+    '<g stroke="#c5d4de" stroke-dasharray="3 3"><path d="M52 148H322M52 114H322M52 80H322M52 46H322"/></g>'
+    '<g text-anchor="end"><text x="46" y="186">0</text><text x="46" y="152">20</text><text x="46" y="118">40</text><text x="46" y="84">60</text><text x="46" y="50">80</text></g>'
+    '<path d="M52 118.05L322 182" stroke="#b04027" stroke-width="3" fill="none"/>'
+    '<path d="M52 182L322 54.09" stroke="#176c45" stroke-width="3" fill="none"/>'
+    '<path d="M52 139.36H142V182" stroke="#49667e" stroke-dasharray="5 3" fill="none"/>'
+    '<circle cx="142" cy="139.36" r="4" fill="#203044"/><text x="151" y="130" font-weight="bold">Équilibre</text>'
+    '<g text-anchor="middle"><text x="52" y="199">20</text><text x="142" y="199">40</text><text x="232" y="199">60</text><text x="322" y="199">80</text></g>'
+    '<path d="M17 221h22" stroke="#b04027" stroke-width="3"/><text x="44" y="225">Eau chaude</text>'
+    '<path d="M163 221h22" stroke="#176c45" stroke-width="3"/><text x="190" y="225">Eau froide + calorimètre</text>'
+    '<text x="180" y="249" text-anchor="middle" font-weight="bold">Température finale T (°C)</text>',262)
+P4["sections"].append(("Lire un bilan thermique sur un graphique",
+    "<p>Exemple fictif : 150 g d’eau à 80 °C sont mélangés avec 250 g d’eau à 20 °C. Le calorimètre initialement à 20 °C a une capacité thermique C = 209 J/K. On suppose le système isolé et c = 4180 J/(kg·K), sans changement d’état.</p>"
+    "<p>La valeur absolue du transfert cédé vaut 627(80−T) J ; le transfert reçu par l’eau froide et le calorimètre vaut (1045+209)(T−20) J. La première droite décroît avec T et la seconde croît. Leur intersection correspond à l’égalité des valeurs absolues.</p>"
+    + fig(_qmix,"Énergie cédée (rouge, décroissante) et reçue (verte, croissante) en fonction de la température finale envisagée. Le point d’intersection donne T = 40 °C et Q = 25,08 kJ.")
+    + "<p>627(80−T) = 1254(T−20), soit T = <b>40 °C</b>. Le contrôle des unités et des signes évite de confondre transfert cédé (négatif pour le corps chaud) et sa valeur absolue (positive sur le graphique).</p>"))
+P4["methode"] += ["Quand une capacité est inconnue, écrire d’abord tous les termes avec leur signe et isoler la grandeur cherchée."]
+P4["exercices"] += [
+    ("Détermination indirecte de la capacité thermique du calorimètre : on mélange 200 g d’eau à 60 °C avec 200 g d’eau à 20 °C dans un calorimètre initialement à 20 °C. La température finale vaut 36 °C. Avec c = 4180 J/(kg·K), aucune perte ni changement d’état, calculer C du calorimètre.",
+     "<p>Q chaud = 0,20×4180×(36−60) = −20 064 J. Q froid = 0,20×4180×(36−20) = +13 376 J. Q cal = +6 688 J. Donc C = 6688/16 = <b>418 J/K</b>. Sans capacité du récipient, la température finale aurait été 40 °C ; le résultat de 36 °C est cohérent.</p>")
+]
+
+_pulse = _svg("Signaux temporels fictifs à deux points d'une corde, séparés de 30 cm",
+    '<text x="12" y="20" font-weight="bold">Déplacement transversal (mm)</text>'
+    '<g fill="none" stroke="#64748b"><path d="M42 35V78H332"/><path d="M42 111V154H332"/></g>'
+    '<g stroke="#c5d4de" stroke-dasharray="4 3"><path d="M42 52H332M42 128H332"/><path d="M122 32V164M242 32V164"/></g>'
+    '<path d="M42 78H82L122 52L162 78H332" fill="none" stroke="#176c45" stroke-width="3"/>'
+    '<path d="M42 154H202L242 128L282 154H332" fill="none" stroke="#1b65ad" stroke-width="3"/>'
+    '<g text-anchor="end"><text x="36" y="56">4</text><text x="36" y="82">0</text><text x="36" y="132">4</text><text x="36" y="158">0</text></g>'
+    '<text x="55" y="40" fill="#176c45" font-weight="bold">Au point A</text><text x="55" y="116" fill="#1b65ad" font-weight="bold">Au point B</text>'
+    '<path d="M122 96H242m-7-5 7 5-7 5M129 91L122 96L129 101" stroke="#34495a" stroke-width="2" fill="none"/>'
+    '<text x="182" y="91" text-anchor="middle" font-weight="bold">0,15 s</text>'
+    '<g text-anchor="middle"><text x="42" y="173">0</text><text x="122" y="173">0,10</text><text x="202" y="173">0,20</text><text x="282" y="173">0,30</text></g>'
+    '<text x="182" y="194" text-anchor="middle" font-weight="bold">Temps t (s)</text>',210)
+P10["sections"].append(("Retard de propagation : comparer deux enregistrements",
+    "<p>Sur une corde fictive, deux points A et B sont espacés de 30 cm. La même impulsion se propage de A vers B sans déformation. Le maximum apparaît à tA = 0,10 s puis tB = 0,25 s. Il faut comparer les mêmes repères du signal, pas le premier passage par zéro, qui peut être ambigu.</p>"
+    + fig(_pulse,"Simulation de deux signaux transversaux : même amplitude maximale de 4 mm, maximum décalé de 0,15 s. Le temps est gradué en secondes.")
+    + "<p>Le retard est 0,25−0,10 = 0,15 s, d’où v = 0,30/0,15 = <b>2,0 m/s</b>. Ce signal non périodique n’a pas de fréquence unique ni de longueur d’onde unique. La relation λ = v/f est réservée à l’onde périodique de fréquence f.</p>"))
+P10["methode"] += ["Pour mesurer un retard, repérer un maximum ou un front identique sur deux courbes et soustraire les temps dans le sens de propagation."]
+P10["exercices"] += [
+    ("Deux capteurs sur une corde sont espacés de 0,45 m. Une même impulsion atteint son maximum au premier capteur à 0,08 s et au second à 0,26 s. Calculer le retard et la célérité, puis expliquer pourquoi on ne peut pas déduire une longueur d’onde unique.",
+     "<p>τ = 0,26−0,08 = <b>0,18 s</b>. v = 0,45/0,18 = <b>2,5 m/s</b>. Une impulsion isolée n’est pas périodique et n’a donc pas de λ unique.</p>"),
+    ("Deux sources cohérentes en phase émettent une onde de longueur d’onde 0,25 m. Les distances vers M diffèrent de 0,375 m ; celles vers N diffèrent de 0,50 m. Déterminer le type d’interférence aux deux points, en supposant les amplitudes égales.",
+     "<p>δM/λ = 0,375/0,25 = 1,5 : <b>destructive</b>, annulation dans le modèle idéal. δN/λ = 0,50/0,25 = 2 : <b>constructive</b>, renforcement. Ces conditions supposent des sources initialement en phase.</p>")
+]
+_lensplot = _svg("Vérification graphique de la relation de conjugaison d'une lentille convergente",
+    '<text x="14" y="18" font-weight="bold">1/OA′ (m⁻¹)</text>'
+    '<path d="M52 39V174H330" fill="none" stroke="#34495a" stroke-width="2"/>'
+    '<g stroke="#c5d4de" stroke-dasharray="3 3"><path d="M52 148H330M52 122H330M52 96H330M52 70H330M52 44H330"/></g>'
+    '<g text-anchor="end"><text x="46" y="178">0</text><text x="46" y="152">2</text><text x="46" y="126">4</text><text x="46" y="100">6</text><text x="46" y="74">8</text><text x="46" y="48">10</text></g>'
+    '<path d="M52 141.5L330 44" stroke="#176c45" stroke-width="3" fill="none"/>'
+    '<g fill="#1b65ad"><circle cx="82.89" cy="130.67" r="4"/><circle cx="144.67" cy="109" r="4"/><circle cx="206.44" cy="87.33" r="4"/></g>'
+    '<circle cx="330" cy="44" r="4" fill="#b04027"/><text x="236" y="35" font-weight="bold" fill="#b04027">1/f′ = 10</text>'
+    '<g text-anchor="middle"><text x="52" y="191">−7,5</text><text x="144.67" y="191">−5</text><text x="237.33" y="191">−2,5</text><text x="330" y="191">0</text></g>'
+    '<text x="185" y="215" text-anchor="middle" font-weight="bold">1/OA (m⁻¹)</text>',231)
+P11["sections"].append(("Exploiter une série de mesures : la droite de conjugaison",
+    "<p>On oriente l’axe dans le sens de propagation de la lumière. Pour une lentille mince convergente, OA est négatif pour l’objet réel situé avant O ; OA′ est positif pour une image réelle sur un écran. La relation de conjugaison s’écrit "+_m("\\frac{1}{OA'}=\\frac{1}{OA}+\\frac{1}{f'}")+". Les inverses sont exprimés en m⁻¹ si les distances sont en mètres.</p>"
+    "<p>Données fictives, idéalisées : </p><div class=\"tbl\"><table><thead><tr><th>OA (cm)</th><th>OA′ (cm)</th><th>1/OA (m⁻¹)</th><th>1/OA′ (m⁻¹)</th></tr></thead><tbody><tr><td>−15</td><td>30</td><td>−6,67</td><td>3,33</td></tr><tr><td>−20</td><td>20</td><td>−5,00</td><td>5,00</td></tr><tr><td>−30</td><td>15</td><td>−3,33</td><td>6,67</td></tr></tbody></table></div>"
+    + fig(_lensplot,"Graphique de données idéales : pente 1, ordonnée à l’origine 1/f′ = 10 m⁻¹. La distance focale déduite est 0,10 m.")
+    + "<p>On vérifie pour chaque ligne que 1/OA′−1/OA ≈ 10 m⁻¹. Dans une expérience réelle, les écarts de mesure empêchent une coïncidence parfaite ; une droite d’ajustement permet d'estimer la vergence sans inventer une précision excessive.</p>"))
+P11["methode"] += ["Sur un axe orienté, convertir les distances en mètres avant de calculer les inverses ; lire l’ordonnée à l’origine pour retrouver 1/f′."]
+P11["exercices"] += [
+    ("Une lentille convergente donne une image réelle à +24 cm pour un objet à −12 cm. À partir de ces valeurs algébriques, calculer la vergence, la distance focale et le grandissement.",
+     "<p>V = 1/0,24−1/(−0,12) = 4,167+8,333 = <b>12,5 δ</b>. f′ = 1/12,5 = 0,08 m = <b>8 cm</b>. γ = 24/(−12) = <b>−2</b> : image réelle, renversée et deux fois plus grande.</p>"),
+    ("Deux couples de mesures donnent OA = −25 cm et OA′ = +25 cm, puis OA = −50 cm et OA′ ≈ +16,7 cm. Vérifier si ces couples correspondent à la même lentille dans la limite de l’arrondi, déterminer sa distance focale.",
+     "<p>Premier couple : V = 4−(−4) = 8 δ. Second : V ≈ 1/0,167−(−2) ≈ 7,99 δ. L’écart provient de l’arrondi. On retient <b>V ≈ +8 δ</b>, f′ ≈ 0,125 m = <b>12,5 cm</b>.</p>")
+]
