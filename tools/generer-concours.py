@@ -880,6 +880,18 @@ for slug, (nom, sous, groupes, avis) in CONCOURS.items():
                       notice=CFEE_NOTICES.get(s[2].rsplit(".", 1)[0], "") if slug == "cfee" else "",
                       corrige_web=CFEE_CORRIGES_WEB.get(s[2].rsplit(".", 1)[0]) if slug == "cfee" else None,
                       avis_sujet=CFEE_AVIS_SUJETS.get(s[2].rsplit(".", 1)[0], "") if slug == "cfee" else "") for s in sujets) + '</div></section></div>')
+    if slug == "crem":  # page « admis » : texte dans tools/pages-concours/crem-admis.html
+        i_avis = corps.index("<h2>")
+        corps = (corps[:i_avis] + '<div class="cards"><a class="card" href="admis.html"><b>Admis en 2026 : et maintenant ?</b><small>Inscription au CRFPE, pièces, bourse, formation. Et les épreuves du prochain concours.</small></a></div>' + corps[i_avis:])
+        a, b = h.index('<main class="wrap">'), h.rindex("</main>")
+        g = h[:a] + '<main class="wrap crem-admis">' + (BASE.parent / "tools/pages-concours/crem-admis.html").read_text(encoding="utf-8") + h[b:]
+        g = re.sub(r"<title>[^<]*", "<title>Admis au CREM : inscription au CRFPE, bourse, formation — Annales du Sénégal", g, count=1)
+        g = re.sub(r'(<meta name="description" content=")[^"]*', r"\1Admis au CREM 2026 : inscription au CRFPE en 30 jours, pièces, bourse de 40 000 F, formation de neuf mois. Épreuves et dossier du prochain concours.", g, count=1)
+        g = g.replace("concours/crem/index.html\">", "concours/crem/admis.html\">", 1)
+        g = re.sub(r'<script type="application/ld\+json" data-annales-jsonld="1">.*?</script>', "", g, flags=re.S)
+        css = ".crem-admis h2{margin:2rem 0 .6rem;font-size:1.45rem;line-height:1.25}.crem-admis h3{margin:1.2rem 0 .3rem;font-size:1.12rem}.crem-admis p,.crem-admis li{max-width:46rem}.crem-admis p{margin:.5rem 0}.crem-admis ul,.crem-admis ol{padding-left:1.3rem;margin:.4rem 0 .8rem}.crem-admis li{margin:.3rem 0}"
+        g = g.replace("</style>", css + "</style>", 1)
+        (BASE / slug / "admis.html").write_text(g, encoding="utf-8")
     if slug == "cfee":
         for fichier_web, _, _, _ in CFEE_CORRIGES_WEB.values():
             assert (BASE / slug / "corriges" / fichier_web).is_file(), fichier_web
