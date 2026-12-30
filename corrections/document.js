@@ -1,3 +1,7 @@
+/* Marque du site (filigrane pâle, voir document.css) : corrigés rédigés du bac seulement,
+   jamais un sujet transcrit ni un corrigé ou une grille officiels. */
+if(/\/corrections\//.test(location.pathname)&&!/officiel/i.test(location.pathname)&&!document.querySelector('meta[name=annales-sujet-transcrit]'))
+  document.documentElement.setAttribute('data-marque','1');
 /* Formules scientifiques (20/12/2026) : KaTeX, choisi plus léger que MathJax
    pour un site statique lu sur téléphone. Chargé seulement si la page contient
    des formules \(...\), \[...\] ou $$...$$, pour ne pas alourdir les autres

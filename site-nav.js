@@ -1,3 +1,18 @@
+/* Marque du site sur les corrigés rédigés du collège et des concours : filigrane pâle et mention en bas,
+   gardés à l'impression. Même règle que corrections/document.css pour le bac. Fonctionne aussi dans le lecteur intégré. */
+(function(){
+  if(!/\/(college|concours)\/.*\/corriges\/.+/.test(location.pathname)||/officiel/i.test(location.pathname))return;
+  function poser(){
+    var main=document.querySelector('main');if(!main||main.querySelector('.marque-site'))return;
+    var st=document.createElement('style');
+    st.textContent='main{position:relative}.marque-fond{position:absolute;inset:0;z-index:2;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22560%22%20height=%22440%22%3E%3Cg%20transform=%22rotate%28-28%20280%20220%29%22%20font-family=%22Arial%2Csans-serif%22%20font-weight=%22700%22%20text-anchor=%22middle%22%20fill=%22%234f78b3%22%20fill-opacity=%22.15%22%3E%3Ctext%20x=%22280%22%20y=%22220%22%20font-size=%2236%22%3Eannalesdusenegal.com%3C/text%3E%3Ctext%20x=%22280%22%20y=%22248%22%20font-size=%2217%22%3EDocument%20gratuit%3C/text%3E%3C/g%3E%3C/svg%3E") center top/560px 440px repeat;-webkit-print-color-adjust:exact;print-color-adjust:exact}.marque-site{margin:1.2rem 0 .2rem;text-align:center;font:600 11px/1.3 system-ui,sans-serif;opacity:.75;direction:ltr}';
+    document.head.appendChild(st);
+    var p=document.createElement('p');p.className='marque-site';p.textContent='Gratuit sur annalesdusenegal.com · Ce corrigé ne doit pas être vendu';
+    var f=document.createElement('div');f.className='marque-fond';f.setAttribute('aria-hidden','true');
+    main.appendChild(p);main.appendChild(f);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',poser);else poser();
+})();
 /* Barre des niveaux commune : Accueil · Collège · Lycée · Concours · Liens utiles · Contact.
    Harmonisation avec la page d'accueil (Grok, 25/12/2026).
    - Complète une barre .lvl existante (ajoute Liens utiles et Contact, complète le sous-menu Concours et rattache le CFEE au Collège).

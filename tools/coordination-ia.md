@@ -3984,3 +3984,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2026-12-31 00:15 (Paris) — Claude — Essai de filigrane sur six corrigés de maths S2
 - Demande d’Ousmane : marquer nos corrigés pour décourager la revente. Règle dans `corrections/document.css`, active seulement si `<html data-marque="1">` : filigrane pâle « annalesdusenegal.com » et mention en bas de page, gardés à l’impression. Pages : `maths-s2-2024-remplacement-g1` et `-g2`, `maths-s2-2025-g2`, `maths-s2-2025-remplacement-g1`, `maths-s2-2026-g2`, `Corriges-mathematiques-S-2021-2022`.
 - **Ne pas étendre avant l’accord d’Ousmane.** Les sujets et corrigés de l’Office du Bac ne reçoivent pas de filigrane : ils ne sont pas à nous. PDF et scans inchangés.
+
+### 2026-12-31 00:30 (Paris) — Claude — Filigrane étendu à tous les corrigés rédigés, accord d’Ousmane
+- Filigrane un peu plus marqué (opacité 0,12) et mention en bas. Bac : posé par `corrections/document.js` (attribut `data-marque`), style dans `corrections/document.css`. Collège et concours (`…/corriges/…`) : posé par le premier bloc de `site-nav.js`. Aucune page à modifier une par une : **les nouveaux corrigés sont marqués automatiquement.**
+- Exclus : sujets transcrits, fichiers dont le nom contient « officiel ». **Un corrigé ou une grille officiels transcrits doivent garder « officiel » dans leur nom.** PDF et scans non modifiés.
