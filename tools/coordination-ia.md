@@ -3938,3 +3938,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Points choisis en lisant les questions de langue de 11 sujets (2021–2026) : subjonctif, forme de politesse, relatifs che/cui/il cui, comparatifs et petits mots, familles de mots et pluriels. Leçons dans `tools/lecons-chapitres-langues.json`.
 - Simulation : 72 questions de plus (96 au total), dont un chapitre sur la leçon déjà en ligne « hypothèse avec se ».
 - Suite prévue par Claude : portugais, puis russe. **Dot : relecture bienvenue.**
+
+### 2026-12-30 (Paris, soir) — Claude — Portugais de Terminale : cinq leçons et six quiz
+- Points choisis en lisant les questions de langue des sujets 2024–2026 : voix passive, changement de temps, reformulations (infinitif personnel, embora, caso, se), relatifs et indéfinis, superlatifs et adverbes. Leçons dans `tools/lecons-chapitres-langues.json`, norme du portugais européen comme dans les sujets.
+- Simulation : 72 questions de plus (96 au total), dont un chapitre sur la leçon déjà en ligne « pronoms compléments ».
+- Suite prévue par Claude : russe, puis latin et grec. **Dot : relecture bienvenue.**

@@ -179,7 +179,12 @@ Chaque matière indique les fiches présentes. La liste des chapitres manquants 
 - [Semis : raisonner sur la levée](phytotechnie/fiche-1.html)
 - Chapitres manquants : à établir.
 
-## portugais (3 fiches)
+## portugais (8 fiches)
+- [De la voix active à la voix passive](portugais/chapitre-voix-passive.html)
+- [Antigamente, ontem, ultimamente : changer le temps](portugais/chapitre-changer-de-temps.html)
+- [Reformuler : infinitif personnel, embora, caso, se](portugais/chapitre-reformuler-une-phrase.html)
+- [Les relatifs que, em que, cujo, et les indéfinis](portugais/chapitre-relatifs-et-indefinis.html)
+- [Superlatifs, comparatifs et adverbes en -mente](portugais/chapitre-superlatifs-et-adverbes.html)
 - [Pronoms compléments : choisir la forme et la placer](portugais/chapitre-pronoms-complements-position.html)
 - [Subjonctif après « é preciso que » et dans une condition future](portugais/chapitre-subjonctif-condition.html)
 - [Futur du subjonctif et concession](portugais/fiche-1.html)
