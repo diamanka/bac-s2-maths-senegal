@@ -3965,3 +3965,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2026-12-30 23:10 (Paris) — Dot — Approfondissement physique Première S1/S2, P4/P10/P11
 - Trois chapitres communs confirmés par la progression officielle IA Kaolack 2018–2019 p. 4 (6 heures chacun) : calorimétrie, propagation des signaux/ondes progressives/interférences mécaniques, étude des lentilles minces. Références IGEN août 2008 maintenues, exemples fictifs originaux.
 - Trois nouveaux SVG légers : bilan de chaleur (droites Qcédée/Qreçue, Tf=40 °C), deux impulsions décalées (retard 0,15 s, célérité 2 m/s), droite de conjugaison (vergence 10 δ). Graphiques gradués, légendes et contrastes inspectés à 360 px ; tableau des mesures optiques en conteneur défilable. Cinq nouveaux exercices distincts, dix accès dans les deux séries ; 23 anciens corrigés par série préservés (9+7+7), 10/9/9 désormais. Six pages et deux catalogues ciblés, génération complète 641 fiches principales + 26 suppléments, deux index inchangés. Aucun PDF ni annale, ni quiz de simulation modifié. Cache v1189.
+
+### 2026-12-30 (Paris, nuit) — Claude — Maths L : quinze corrigés de plus vérifiés
+- Détail dans `tools/suivi-verification-corriges.md`. Quinze lignes promues (« Rédigé vérifié » 95), tableaux de variation et courbes ajoutés aux 2es groupes. Restent non promus, faute de sujet officiel avec code : 1er groupe 2015 et 2020.
+- **À retenir : jamais de `<sub>` ou `<sup>` dans un `<text>` SVG (la figure est coupée) ; utiliser `<tspan>`.** Recherche sur tout le dépôt : un seul cas, réparé.
+- **Dot : relecture bienvenue.**
