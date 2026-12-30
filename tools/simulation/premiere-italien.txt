@@ -1,0 +1,995 @@
+# Quiz de la page simulation/ – Première, italien. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-italien
+@classe Première
+@series S2 L1 L2
+@matiere Italien
+
+@chapitre abbigliamento | S’habiller, décrire | fiches/premiere-l1-italien/italien-relazioni-abbigliamento.html | fiches/premiere-l1-italien/italien-relazioni-abbigliamento.html#entrainement | 
+@notion gram | Accords et démonstratifs | 2. Grammatica e comunicazione
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion tenue | Décrire une tenue | 5. Décrire une tenue selon la situation
+
+? 1 voc | Que veut dire « la camicia » ?
++ la chemise
+- le chemin | On dit « il cammino » ou « la strada ».
+- la caméra | On dit « la telecamera ».
+- la veste | On dit « la giacca ».
+= Due camicie : deux chemises.
+
+? 1 voc | Que veut dire « i pantaloni » ?
++ le pantalon
+- les chaussures | On dit « le scarpe ».
+- les chaussettes | On dit « le calze ».
+- la ceinture | On dit « la cintura ».
+= En italien, ce mot est au pluriel.
+
+? 1 gram | Complétez : « una camicia ___ » (bianco)
++ bianca
+- bianco | « Camicia » est féminin.
+- bianche | C’est un pluriel.
+- bianchi | C’est un masculin pluriel.
+= Bianco, bianca, bianchi, bianche.
+
+? 1 gram | Quel est le pluriel de « un vestito elegante » ?
++ due vestiti eleganti
+- due vestiti elegante | L’adjectif se met aussi au pluriel.
+- due vestito eleganti | Le nom se met aussi au pluriel.
+- due vestite elegante | « Vestito » est masculin : -i.
+= Adjectif en -e : pluriel en -i, au masculin et au féminin.
+
+? 2 gram | Complétez : « La gente ___. » (aspettare)
++ aspetta
+- aspettano | « La gente » est un singulier en italien.
+- aspettate | C’est la forme de « voi ».
+- aspettiamo | C’est la forme de « noi ».
+= La gente parla, la gente pensa…
+
+? 2 gram | Complétez : « ___ pantaloni sono comodi. » (mes)
++ I miei
+- Miei | Il faut l’article.
+- Le mie | « Pantaloni » est masculin.
+- Il mio | « Pantaloni » est un pluriel.
+= Il mio, la mia, i miei, le mie.
+
+? 2 tenue | Quel est le pluriel de « quell’abito » ?
++ quegli abiti
+- quei abiti | Devant une voyelle, on dit « quegli ».
+- quelli abiti | Devant un nom, on dit « quegli ».
+- quelle abiti | « Abito » est masculin.
+= Comme l’article : gli abiti → quegli abiti.
+
+? 2 tenue | Quel est le pluriel de « una giacca leggera » ?
++ due giacche leggere
+- due giacce leggere | On garde le son « k » : -che.
+- due giacche leggeri | L’adjectif est féminin pluriel : -e.
+- due giacca leggere | Le nom se met aussi au pluriel.
+= -ca → -che.
+
+? 2 tenue | Que veut dire « scarpe comode » ?
++ des chaussures confortables
+- des écharpes à la mode | « Écharpe » se dit « sciarpa ».
+- des meubles à tiroirs | Une commode se dit « un cassettone ».
+- des chaussures chères | « Cher » se dit « caro ».
+= Comodo : confortable, pratique.
+
+? 2 gram | Complétez : « ___ giacca è leggera. » (celle-ci, tout près)
++ Questa
+- Quella | Elle désigne ce qui est loin.
+- Questo | « Giacca » est féminin.
+- Queste | C’est un pluriel.
+= Questo : ici. Quello : là-bas.
+
+? 3 tenue | Quelle phrase évite un cliché ?
++ L’abbigliamento cambia secondo l’occasione.
+- Tutti gli italiani sono eleganti. | « Tutti » généralise.
+- Chi veste male non è serio. | On ne juge pas une personne à ses habits.
+- I giovani si vestono tutti uguale. | « Tutti » généralise.
+= On décrit une situation, on ne juge pas les gens.
+
+? 3 tenue | Corrigez : « Bianca porta due camicia chiare. »
++ Bianca porta due camicie chiare.
+- Bianca porta due camicia chiara. | « Due » demande le pluriel.
+- Bianca porta due camicie chiara. | L’adjectif se met aussi au pluriel.
+- Bianca porta due camici chiari. | « Un camice » est une blouse : c’est un autre mot.
+= Una camicia, due camicie.
+
+@chapitre valori | Traditions et valeurs | fiches/premiere-l1-italien/italien-valori.html | fiches/premiere-l1-italien/italien-valori.html#entrainement | 
+@notion gram | Alcuni, tutti, nessuno | 2. Grammatica e comunicazione
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion decrire | Raconter sans généraliser | 5. Décrire une expérience culturelle sans généraliser
+
+? 1 voc | Que veut dire « l’abitudine » ?
++ l’habitude
+- l’attitude | On dit « l’atteggiamento ».
+- l’altitude | On dit « l’altitudine ».
+- l’habitant | On dit « l’abitante ».
+= Di solito : d’habitude.
+
+? 1 voc | Que veut dire « l’ospitalità » ?
++ l’hospitalité
+- l’hôpital | On dit « l’ospedale ».
+- l’hôtel | On dit « l’albergo ».
+- l’otage | On dit « l’ostaggio ».
+= Au Sénégal, on parle de « teranga ».
+
+? 1 gram | Que veut dire « a volte » ?
++ parfois
+- toujours | On dit « sempre ».
+- à la volée | L’expression parle de fréquence.
+- jamais | On dit « mai ».
+= Mai, raramente, a volte, spesso, sempre.
+
+? 1 gram | Que veut dire « nessuno » ?
++ personne
+- quelqu’un | On dit « qualcuno ».
+- chacun | On dit « ognuno ».
+- certains | On dit « alcuni ».
+= Nessuno partecipa : personne ne participe.
+
+? 2 gram | Complétez : « ___ famiglie hanno abitudini diverse. »
++ Alcune
+- Alcuni | « Famiglie » est féminin.
+- Ognuna | « Ognuna » est un singulier.
+- Nessuna | « Nessuna » est un singulier.
+= Alcuni ragazzi, alcune famiglie.
+
+? 2 decrire | Que veut dire « Non tutti partecipano » ?
++ Tous ne participent pas
+- Personne ne participe | On dirait « Nessuno partecipa ».
+- Tout le monde participe | La phrase est négative.
+- Tous refusent de participer | On sait seulement que certains ne participent pas.
+= Non tutti : pas tous.
+
+? 2 decrire | « Karim dice che nella sua famiglia si raccontano storie. » Que sait-on ?
++ C’est une habitude de sa famille
+- C’est une habitude de tout le pays | Il parle de sa famille.
+- Karim n’aime pas les histoires | Le texte ne le dit pas.
+- Personne ne raconte d’histoires | C’est le contraire.
+= Un exemple ne vaut pas pour tout le monde.
+
+? 2 gram | Complétez : « Di ___ studio nel pomeriggio. »
++ solito
+- volta | On dit « a volte ».
+- sempre | On dit « sempre » sans « di ».
+- mai | On dit « non… mai ».
+= Di solito : d’habitude.
+
+? 2 gram | Comment dit-on « je ne cuisine jamais » ?
++ Non cucino mai
+- Cucino mai | Il faut aussi « non ».
+- Non mai cucino | « Mai » vient après le verbe.
+- Non cucino nessuno | « Nessuno » veut dire « personne ».
+= Non + verbe + mai.
+
+? 2 voc | Que veut dire « il comportamento » ?
++ le comportement
+- le compartiment | On dit « lo scompartimento ».
+- le compliment | On dit « il complimento ».
+- le complément | On dit « il complemento ».
+= Comportarsi bene : bien se tenir.
+
+? 3 decrire | Reformulez : « Gli italiani cucinano sempre la domenica. »
++ In alcune famiglie italiane si cucina la domenica.
+- Tutti gli italiani cucinano la domenica. | C’est la même généralisation.
+- Nessun italiano cucina la domenica. | C’est une autre généralisation.
+- Gli italiani amano solo cucinare. | C’est un cliché.
+= Alcuni, spesso, a volte : on limite ce que l’on dit.
+
+? 3 gram | Complétez : « ___ dei due ragazzi racconta una storia. » (chacun)
++ Ognuno
+- Ogni | « Ogni » va devant un nom : ogni ragazzo.
+- Tutti | « Tutti » demande un verbe au pluriel.
+- Alcuni | « Alcuni » demande un verbe au pluriel.
+= Ogni ragazzo ; ognuno dei ragazzi.
+
+@chapitre scuola | L’école en Italie | fiches/premiere-l1-italien/italien-scuola.html | fiches/premiere-l1-italien/italien-scuola.html#entrainement | 
+@notion repere | Les parcours scolaires | 1. Contexte et repères
+@notion gram | Comparer, relier | 2. Grammatica e comunicazione
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion choix | Choisir un parcours | 5. Comparer deux fiches d’orientation fictives
+
+? 1 voc | Que veut dire « la materia », à l’école ?
++ la matière
+- la maternelle | On dit « la scuola dell’infanzia ».
+- le matin | On dit « la mattina ».
+- le matériel | On dit « il materiale ».
+= La mia materia preferita è l’italiano.
+
+? 1 repere | Dans quel établissement apprend-on surtout un métier technique ?
++ l’istituto tecnico o professionale
+- la scuola primaria | C’est l’école des petits.
+- il liceo classico | On y étudie surtout les langues anciennes et les lettres.
+- la mensa | C’est la cantine.
+= Le second cycle comprend lycées, instituts techniques et professionnels.
+
+? 1 gram | Complétez : « La materia ___ preferisco è la storia. »
++ che
+- cui | « Cui » s’emploie après une préposition.
+- chi | « Chi » veut dire « qui ? » ou « celui qui ».
+- quale | Il faudrait « la quale », et on préfère « che ».
+= Che : qui, que.
+
+? 1 voc | Que veut dire « il percorso » ?
++ le parcours
+- le personnage | On dit « il personaggio ».
+- le permis | On dit « il permesso ».
+- le concours | On dit « il concorso ».
+= Il percorso scolastico : le parcours scolaire.
+
+? 2 gram | Complétez : « La scuola in ___ studio è grande. »
++ cui
+- che | Après une préposition, on emploie « cui ».
+- chi | « Chi » parle d’une personne.
+- quale | Il faudrait « nella quale ».
+= In cui, di cui, con cui, a cui.
+
+? 2 gram | Complétez : « Il laboratorio è più grande ___ aula. »
++ dell’
+- che | Devant un nom, on emploie « di ».
+- della | Devant une voyelle, on dit « dell’ ».
+- del | « Aula » est féminin et commence par une voyelle.
+= Di + l’ = dell’.
+
+? 2 gram | Complétez : « Questo corso è più pratico ___ teorico. »
++ che
+- di | Entre deux adjectifs, on emploie « che ».
+- del | Entre deux adjectifs, on emploie « che ».
+- come | « Come » sert pour l’égalité.
+= Un seul cours, deux qualités : più… che.
+
+? 2 choix | Luca aime les maths et le travail pratique. Que doit-il vérifier avant de choisir ?
++ le condizioni di accesso
+- il colore della scuola | Cela ne sert pas pour ses études.
+- il voto di sua sorella | C’est son choix à lui.
+- il prezzo dell’autobus soltanto | Il faut d’abord savoir si on peut entrer.
+= On compare aussi les matières et les horaires.
+
+? 2 choix | Que veut dire « Gli interessano sia la matematica sia il laboratorio » ?
++ Les maths et le laboratoire l’intéressent tous les deux
+- Il préfère les maths au laboratoire | « Sia… sia » : l’un et l’autre.
+- Ni les maths ni le laboratoire ne l’intéressent | On dirait « né… né ».
+- Il doit choisir entre les deux | « Sia… sia » les réunit.
+= Sia… sia : et… et.
+
+? 2 voc | Que veut dire « l’orientamento » ?
++ l’orientation
+- l’ornement | On dit « l’ornamento ».
+- l’origine | On dit « l’origine ».
+- l’ordinateur | On dit « il computer ».
+= Choisir ses études et son métier.
+
+? 3 gram | Réunissez : « Studio in una scuola. La scuola ha un laboratorio. »
++ La scuola in cui studio ha un laboratorio.
+- La scuola che studio ha un laboratorio. | On étudie « in » une école : « in cui ».
+- La scuola cui in studio ha un laboratorio. | La préposition vient avant « cui ».
+- La scuola in che studio ha un laboratorio. | Après une préposition, on emploie « cui ».
+= Studiare in → in cui studio.
+
+? 3 repere | Peut-on dire que les lycées italiens sont comme nos séries L et S ?
++ Non, les parcours ne se correspondent pas exactement
+- Oui, tout est pareil | Les noms et les programmes sont différents.
+- Oui, mais seulement au nord | L’organisation est nationale.
+- Non, car il n’y a pas de lycée en Italie | Il y a des licei.
+= On compare sans dire que c’est identique.
+
+@chapitre lavoro | Vers le monde du travail | fiches/premiere-l1-italien/italien-lavoro.html | fiches/premiere-l1-italien/italien-lavoro.html#entrainement | 
+@notion gram | Les temps et la politesse | 2. Grammatica e comunicazione
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion cv | L’annonce et le CV | 5. Lire une annonce et préparer un CV fictif
+@notion meth | Écrire une candidature | Méthode type
+
+? 1 voc | Que veut dire « il tirocinio » ?
++ le stage
+- le tiroir | On dit « il cassetto ».
+- le tir | On dit « il tiro ».
+- le travail fixe | On dit « il posto fisso ».
+= On apprend un métier en travaillant.
+
+? 1 voc | Que veut dire « il colloquio », pour un emploi ?
++ l’entretien
+- le collègue | On dit « il collega ».
+- le collège | On dit « la scuola media ».
+- le contrat | On dit « il contratto ».
+= Un colloquio di lavoro.
+
+? 1 gram | Complétez : « L’anno prossimo ___ un tirocinio. » (cercare, io)
++ cercherò
+- cercerò | On garde le son « k » avec un h.
+- cercavo | C’est l’imparfait.
+- ho cercato | C’est le passé.
+= Cercare → cercherò ; pagare → pagherò.
+
+? 1 meth | Que met-on au début d’une demande de stage ?
++ Gentile responsabile,
+- Ciao, | C’est trop familier.
+- Cordiali saluti, | C’est pour la fin.
+- A presto, | C’est pour la fin, avec un proche.
+= Salutation, demande, compétence, remerciement, formule finale.
+
+? 2 gram | Rendez la phrase polie : « Dammi informazioni. »
++ Potrebbe darmi informazioni?
+- Puoi darmi informazioni? | On tutoie encore.
+- Mi dai informazioni! | C’est un ordre, avec « tu ».
+- Dovrà darmi informazioni! | C’est une exigence.
+= Potrebbe…? Vorrei… : le conditionnel de politesse.
+
+? 2 gram | Complétez : « Quando ero a scuola, ___ il laboratorio ogni settimana. » (frequentare)
++ frequentavo
+- ho frequentato | C’est une habitude : imparfait.
+- frequento | La phrase est au passé.
+- frequenterò | La phrase est au passé.
+= « Ogni settimana » annonce une habitude.
+
+? 2 gram | Complétez : « L’anno scorso ___ un corso di informatica. » (seguire, io)
++ ho seguito
+- seguivo | Un cours terminé l’an dernier : passé composé.
+- sono seguito | « Seguire » a un complément : « avere ».
+- seguirò | « L’anno scorso » veut dire « l’an dernier ».
+= Ho seguito un corso.
+
+? 2 cv | « Informatica di base » se met dans quelle partie du CV ?
++ Competenze
+- Disponibilità | On y met les jours où l’on est libre.
+- Nome | On y met son nom.
+- Saluti | Ce n’est pas une partie du CV.
+= Competenza : ce que l’on sait faire.
+
+? 2 cv | L’annonce dit : « il sabato mattina ». Que devez-vous préciser ?
++ che siete liberi il sabato mattina
+- che vi piace dormire il sabato | Cela ne va pas vous aider.
+- che non conoscete l’orario | Posez plutôt la question.
+- che preferite il lunedì | Le travail est le samedi.
+= La disponibilità.
+
+? 2 meth | Vous n’avez pas encore d’expérience. Que faites-vous ?
++ On dit ce que l’on sait faire et ce que l’on veut apprendre
+- On invente un emploi | Un mensonge se découvre vite.
+- On n’écrit rien | Il faut parler de ses compétences.
+- On copie le CV d’un ami | Le CV doit être vrai.
+= Presentare un progetto realistico.
+
+? 3 gram | Rendez polie : « Dimmi l’orario e spiegami le condizioni. »
++ Potrebbe dirmi l’orario e spiegarmi le condizioni?
+- Potrebbe dimmi l’orario e spiegami le condizioni? | Après « potrebbe », il faut l’infinitif.
+- Potresti dirmi l’orario e spiegarmi le condizioni? | « Potresti » s’adresse à « tu ».
+- Potrebbe mi dire l’orario e mi spiegare le condizioni? | Le pronom se colle à l’infinitif.
+= Dire + mi = dirmi ; spiegare + mi = spiegarmi.
+
+? 3 gram | Mettez les verbes : « Ogni giorno (studiare, io) ; ieri (parlare, io) con Sara. » (au passé)
++ studiavo ; ho parlato
+- ho studiato ; parlavo | L’habitude est à l’imparfait.
+- studio ; ho parlato | On demande le passé pour les deux.
+- studiavo ; sono parlato | « Parlare » se conjugue avec « avere ».
+= Habitude, puis fait terminé.
+
+@chapitre politica | Institutions et vote | fiches/premiere-l1-italien/italien-politica.html | fiches/premiere-l1-italien/italien-politica.html#entrainement | 
+@notion repere | Les institutions italiennes | 1. Contexte et repères
+@notion gram | Indicatif ou subjonctif | 2. Grammatica e comunicazione
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion prop | Comparer deux propositions | 5. Comparer deux propositions scolaires
+
+? 1 repere | Quel est le régime de l’Italie ?
++ une république parlementaire
+- une monarchie | La monarchie a pris fin en 1946.
+- un empire | L’Italie est une république.
+- une fédération comme l’Allemagne | Elle a des régions, mais ce n’est pas un État fédéral.
+= La Repubblica italiana.
+
+? 1 repere | Quelles sont les deux Chambres du Parlement italien ?
++ la Camera dei deputati e il Senato della Repubblica
+- il Governo e il Senato | Le gouvernement n’est pas une Chambre.
+- la Camera e il Comune | Le « comune » est la commune.
+- il Presidente e il Papa | Ce ne sont pas des assemblées.
+= C’est écrit dans la Constitution, article 55.
+
+? 1 voc | Que veut dire « il partito » ?
++ le parti politique
+- le départ | On dit « la partenza ».
+- le match | On dit « la partita ».
+- la partie | On dit « la parte ».
+= Attention : il partito, la partita, la parte.
+
+? 1 voc | Que veut dire « il voto », lors d’une élection ?
++ le vote
+- le vœu de Nouvel An | On dit « l’augurio ».
+- la voiture | On dit « la macchina ».
+- la volonté | On dit « la volontà ».
+= À l’école, « il voto » est la note.
+
+? 2 gram | Complétez : « Penso che ___ utile leggere i programmi. » (essere)
++ sia
+- è | Après « penso che », on emploie le subjonctif.
+- sarà | Après « penso che », on emploie ici le subjonctif.
+- fosse | Le verbe principal est au présent.
+= Penso che, credo che + subjonctif.
+
+? 2 gram | Complétez : « So che la biblioteca ___ aperta. » (essere)
++ è
+- sia | « So che » présente un fait : indicatif.
+- fosse | « So che » présente un fait : indicatif.
+- essere | Il faut conjuguer.
+= Un fait connu : indicatif. Une opinion : subjonctif.
+
+? 2 gram | Complétez : « Bisogna che tutti ___. » (ascoltare)
++ ascoltino
+- ascoltano | Après « bisogna che », on emploie le subjonctif.
+- ascolti | « Tutti » demande le pluriel.
+- ascoltare | Avec « che », il faut conjuguer.
+= -are : ascolti, ascolti, ascolti, ascoltiamo, ascoltiate, ascoltino.
+
+? 2 prop | « Vogliamo aprire la biblioteca. » Qu’est-ce que cette phrase ?
++ une proposition
+- un résultat obtenu | Ils veulent le faire, ce n’est pas fait.
+- une loi | C’est l’idée d’un groupe d’élèves.
+- une critique | Ils proposent quelque chose.
+= Une promesse n’est pas encore un résultat.
+
+? 2 prop | Que veut dire « Prima bisogna verificare la disponibilità » ?
++ Il faut d’abord vérifier la disponibilité
+- La première personne est disponible | « Prima » veut dire ici « d’abord ».
+- Il n’est pas nécessaire de vérifier | « Bisogna » veut dire « il faut ».
+- On a déjà vérifié | Cela reste à faire.
+= Bisogna + infinitif.
+
+? 2 repere | Pour connaître les règles d’une élection à une date donnée, où cherche-t-on ?
++ dans un document officiel daté
+- dans une rumeur | Une rumeur n’est pas une source.
+- dans l’affiche d’un seul parti | Elle défend un point de vue.
+- dans un vieux manuel sans date | Les règles peuvent avoir changé.
+= On regarde l’auteur et la date.
+
+? 3 prop | Rendez la phrase plus prudente : « Apriremo la biblioteca. »
++ Vorremmo aprire la biblioteca, se fosse possibile.
+- Apriremo sicuramente la biblioteca. | « Sicuramente » la rend plus forte.
+- Abbiamo aperto la biblioteca. | On dit que c’est fait.
+- Aprite la biblioteca! | C’est un ordre.
+= Conditionnel : vorremmo, potremmo.
+
+? 3 gram | Complétez : « So che Anna ___, ma non credo che ___ già. » (votare, votare)
++ vota ; voti
+- voti ; vota | C’est l’inverse : fait, puis opinion.
+- vota ; vota | « Non credo che » demande le subjonctif.
+- voti ; voti | « So che » demande l’indicatif.
+= Sapere : indicatif. Non credere : subjonctif.
+
+@chapitre donne | Femmes, hommes, égalité | fiches/premiere-l1-italien/italien-donne.html | fiches/premiere-l1-italien/italien-donne.html#entrainement | 
+@notion repere | Le principe d’égalité | 1. Contexte et repères
+@notion gram | Concession et subjonctif | 2. Grammatica e comunicazione
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion agir | Proposer une action | 5. Analyser une information et proposer une action
+
+? 1 voc | Que veut dire « l’uguaglianza » ?
++ l’égalité
+- l’élégance | On dit « l’eleganza ».
+- la langue | On dit « la lingua ».
+- l’alliance | On dit « l’alleanza ».
+= Uguale : égal, pareil.
+
+? 1 voc | Que veut dire « il diritto » ?
++ le droit
+- la direction | On dit « la direzione ».
+- le devoir | On dit « il dovere ».
+- le directeur | On dit « il direttore ».
+= Avere diritto a : avoir droit à.
+
+? 1 repere | Quel article de la Constitution italienne parle d’égalité devant la loi ?
++ l’article 3
+- l’article 55 | Il parle des deux Chambres du Parlement.
+- l’article 1000 | La Constitution n’a pas autant d’articles.
+- aucun | C’est un principe important du texte.
+= Les citoyens sont égaux, sans distinction de sexe notamment.
+
+? 1 gram | Que veut dire « anche se » ?
++ même si
+- aussi | On dit « anche ».
+- parce que | On dit « perché ».
+- donc | On dit « quindi ».
+= Anche se è difficile, proviamo.
+
+? 2 gram | Complétez : « Benché ___ difficile, cerchiamo una soluzione. » (essere)
++ sia
+- è | « Benché » demande le subjonctif.
+- sarà | « Benché » demande le subjonctif.
+- essendo | Il faut un verbe conjugué.
+= Anche se + indicatif ; benché + subjonctif.
+
+? 2 gram | Complétez : « È importante che tutti ___ le stesse opportunità. » (avere)
++ abbiano
+- hanno | « È importante che » demande le subjonctif.
+- abbia | « Tutti » demande le pluriel.
+- avere | Avec « che », il faut conjuguer.
+= Abbia, abbia, abbia, abbiamo, abbiate, abbiano.
+
+? 2 repere | Un principe d’égalité prouve-t-il que tout est égal dans la vie ?
++ Non, il faut aussi regarder les faits
+- Oui, toujours | La loi dit ce qui doit être.
+- Oui, dans les villes seulement | Le principe vaut partout, les situations varient.
+- Non, donc il ne sert à rien | Il donne un droit que l’on peut défendre.
+= On distingue le droit et la situation réelle.
+
+? 2 agir | Le club est ouvert à tous, mais certains ont cours à cette heure. Que proposer ?
++ chiedere un altro orario
+- chiudere il club | Cela n’aide personne.
+- dire che non sono interessati | On ne le sait pas.
+- cambiare il nome del club | L’obstacle est l’horaire.
+= Un accès ouvert peut rester difficile.
+
+? 2 agir | Quelle phrase évite un cliché ?
++ Le competenze non dipendono dal genere.
+- Le donne non amano la scienza. | C’est faux et trop général.
+- Solo gli uomini sono forti in matematica. | C’est faux et injuste.
+- Tutte le ragazze vogliono lo stesso lavoro. | « Tutte » généralise.
+= Les préférences varient d’une personne à l’autre.
+
+? 2 voc | Que veut dire « la partecipazione » ?
++ la participation
+- le partenariat | On dit « la collaborazione » ou « il partenariato ».
+- la partition | On dit « lo spartito ».
+- le départ | On dit « la partenza ».
+= Partecipare a : participer à.
+
+? 3 gram | Complétez : « ___ l’attività sia aperta a tutti, l’orario è difficile. »
++ Benché
+- Anche se | « Anche se » demande l’indicatif : « è aperta ».
+- Perché | On veut une opposition.
+- Quindi | « Quindi » annonce une conséquence.
+= « Sia » montre qu’il faut « benché ».
+
+? 3 agir | Corrigez la généralisation : « Tutte le ragazze preferiscono la moda. »
++ Le preferenze cambiano da persona a persona.
+- Nessuna ragazza preferisce la moda. | C’est une autre généralisation.
+- I ragazzi preferiscono lo sport. | C’est encore un cliché.
+- Le ragazze devono preferire la moda. | On n’impose pas un goût.
+= Non tutte, alcune : on nuance.
+
+@chapitre salute-dati | Santé et chiffres de la natalité | fiches/premiere-l1-italien/italien-salute-natalita.html | fiches/premiere-l1-italien/italien-salute-natalita.html#entrainement | 
+@notion repere | Le taux de natalité | 1. Contexte et repères
+@notion gram | Demander une information | 2. Grammatica e comunicazione
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion calcul | Lire des chiffres | 5. Lire un indicateur fictif et distinguer statistique et choix individuel
+
+? 1 voc | Que veut dire « la salute » ?
++ la santé
+- le salut | On dit « il saluto ».
+- le salon | On dit « il salotto ».
+- la salade | On dit « l’insalata ».
+= Fumare fa male alla salute.
+
+? 1 voc | Que veut dire « una fonte affidabile » ?
++ une source sûre
+- une fontaine propre | « Affidabile » : à qui l’on peut se fier.
+- une fonction utile | On dit « una funzione ».
+- une page amusante | On dit « divertente ».
+= Verificare la fonte : vérifier la source.
+
+? 1 repere | Pour combien d’habitants exprime-t-on le taux de natalité ?
++ 1 000
+- 10 | Le taux est « pour mille ».
+- 100 | Ce serait un pourcentage.
+- 1 000 000 | Le taux est « pour mille ».
+= Per mille : ‰.
+
+? 1 gram | Comment demande-t-on poliment où se renseigner ?
++ Dove posso trovare informazioni?
+- Dammi informazioni! | C’est un ordre.
+- Non voglio informazioni. | C’est un refus.
+- Informazioni dove! | La phrase n’est pas construite.
+= Dove posso…? A chi posso rivolgermi?
+
+? 2 calcul | Un pays imaginaire compte 80 naissances vivantes pour 10 000 habitants. Quel est le taux, pour mille ?
+N 8
+= 80 ÷ 10 000 × 1 000 = 8 ‰.
+
+? 2 calcul | Un pays imaginaire compte 120 naissances vivantes pour 20 000 habitants. Quel est le taux, pour mille ?
+N 6
+= 120 ÷ 20 000 × 1 000 = 6 ‰.
+
+? 2 calcul | A : 80 naissances, 8 ‰. B : 120 naissances, 6 ‰. Complétez : « B ha ___ nascite, ma un tasso ___ alto. »
++ più ; meno
+- meno ; più | 120 est plus grand que 80, et 6 plus petit que 8.
+- più ; più | Le taux de B est plus bas.
+- meno ; meno | B a plus de naissances.
+= Un total et un taux ne disent pas la même chose.
+
+? 2 repere | Un taux de 8 ‰ veut-il dire 8 enfants par femme ?
++ Non, ce sont 8 naissances pour 1 000 habitants
+- Oui | On divise par toute la population, pas par les femmes.
+- Oui, en dix ans | Le taux porte sur une année.
+- Non, ce sont 8 familles | On compte des naissances.
+= Le nombre d’enfants par femme est un autre calcul.
+
+? 2 voc | Que veut dire « il consenso » ?
++ le consentement
+- le conseil | On dit « il consiglio ».
+- le bon sens | On dit « il buon senso ».
+- le contenu | On dit « il contenuto ».
+= Dire oui librement.
+
+? 2 gram | Complétez : « A chi posso ___? » (rivolgersi)
++ rivolgermi
+- rivolgersi | Avec « posso » (io), on dit « mi ».
+- mi rivolgere | Le pronom se colle à l’infinitif.
+- rivolgo | Après « posso », il faut l’infinitif.
+= À qui puis-je m’adresser ?
+
+? 3 calcul | Ces chiffres expliquent-ils pourquoi une famille a ou n’a pas d’enfant ?
++ Non, ils décrivent la population entière
+- Oui, pour chaque famille | Un taux ne dit rien d’une famille précise.
+- Oui, si le taux est bas | Il ne donne pas les raisons.
+- Non, car ils sont toujours faux | Ils sont utiles pour comparer des pays.
+= Un chiffre collectif n’est pas un choix personnel.
+
+? 3 repere | Vous avez une question personnelle de santé. À qui la poser ?
++ a un professionista della salute
+- a un forum anonimo | On ne sait pas qui répond.
+- a una pubblicità | Elle veut vendre.
+- a tutta la classe | C’est privé.
+= On peut aussi en parler d’abord à un adulte de confiance.
+
+@chapitre sport | Sport et jeux | fiches/premiere-l1-italien/italien-sport-giochi.html | fiches/premiere-l1-italien/italien-sport-giochi.html#entrainement | 
+@notion gram | L’impératif et l’obligation | 2. Grammatica e comunicazione
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion regle | Expliquer une règle | 5. Expliquer une règle et vérifier sa clarté
+
+? 1 voc | Que veut dire « la squadra » ?
++ l’équipe
+- le carré | On dit « il quadrato ».
+- l’école | On dit « la scuola ».
+- la place | On dit « la piazza ».
+= Una squadra di calcio : une équipe de football.
+
+? 1 voc | Que veut dire « la partita » ?
++ le match
+- le parti politique | On dit « il partito ».
+- le départ | On dit « la partenza ».
+- le partage | On dit « la condivisione ».
+= Vincere, perdere la partita.
+
+? 1 regle | Dites à un groupe d’écouter.
++ Ascoltate!
+- Ascolta! | On parle à un ami.
+- Ascolti! | On vouvoie une personne.
+- Ascoltano! | C’est « ils écoutent ».
+= Voi : -ate, -ete, -ite.
+
+? 1 gram | Complétez : « ___ rispettare le regole. » (il faut)
++ Bisogna
+- Piace | C’est « il plaît ».
+- Sembra | C’est « il semble ».
+- Succede | C’est « il arrive ».
+= Bisogna + infinitif.
+
+? 2 regle | Dites à un ami de ne pas courir.
++ Non correre!
+- Non corri! | Avec « tu », la négation demande l’infinitif.
+- Non corra! | C’est la forme de politesse.
+- Non correte! | On parle à un groupe.
+= Tu : non + infinitif.
+
+? 2 regle | Dites à une dame de ne pas courir.
++ Non corra!
+- Non correre! | On tutoie avec cette forme.
+- Non corre! | C’est « elle ne court pas ».
+- Non correte! | On parle à un groupe.
+= Lei : ascolti, corra, entri.
+
+? 2 regle | Quelle est la forme polie de « Dimmi » ?
++ Mi dica
+- Dica mi | Avec « Lei », le pronom vient avant le verbe.
+- Mi dici | C’est « tu me dis ».
+- Ditemi | On parle à un groupe.
+= Tu : dimmi. Voi : ditemi. Lei : mi dica.
+
+? 2 gram | Invitez poliment une personne à entrer.
++ Entri, per favore.
+- Entra, per favore. | On tutoie avec cette forme.
+- Entrare, per favore. | C’est l’infinitif.
+- Entrate, signore. | On parle à un groupe.
+= On dit aussi : « Prego, si accomodi. »
+
+? 2 regle | Que veut dire « a turno » ?
++ chacun son tour
+- tout autour | On dit « intorno ».
+- en retard | On dit « in ritardo ».
+- très vite | On dit « velocemente ».
+= Rispettare il turno.
+
+? 2 voc | Que fait « l’arbitro » ?
++ Il fait respecter les règles
+- Il marque les buts | C’est le rôle des joueurs.
+- Il vend les billets | Ce n’est pas son travail.
+- Il plante des arbres | « Arbre » se dit « albero ».
+= L’arbitro : l’arbitre.
+
+? 3 gram | Que veut dire « Dobbiamo ascoltare l’arbitro » ?
++ Nous devons écouter l’arbitre
+- Nous pouvons écouter l’arbitre | « Pouvoir » se dit « potere ».
+- Vous devez écouter l’arbitre | On dirait « dovete ».
+- L’arbitre doit nous écouter | Le sujet est « noi ».
+= Dovere : dobbiamo.
+
+? 3 regle | Passez à « voi » : « Ascolta e non correre. »
++ Ascoltate e non correte.
+- Ascoltate e non correre. | Avec « voi », on ne garde pas l’infinitif.
+- Ascolti e non corra. | C’est la forme de politesse.
+- Ascoltano e non corrono. | C’est « ils écoutent et ne courent pas ».
+= Seul « tu » prend l’infinitif à la forme négative.
+
+@chapitre cinema | Cinéma et culture | fiches/premiere-l1-italien/italien-cinema-cultura.html | fiches/premiere-l1-italien/italien-cinema-cultura.html#entrainement | 
+@notion gram | Raconter une sortie | 2. Grammatica e comunicazione
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion critique | Comparer deux critiques | 5. Comparer deux critiques fictives
+@notion meth | Écrire une critique | Méthode type
+
+? 1 voc | Que veut dire « il regista » ?
++ le réalisateur
+- le registre | On dit « il registro ».
+- l’acteur | On dit « l’attore ».
+- le régisseur de théâtre seulement | Au cinéma, c’est le réalisateur.
+= Il regista Federico Fellini.
+
+? 1 voc | Que veut dire « la trama » ?
++ l’intrigue, l’histoire
+- le tramway | On dit « il tram ».
+- la trace | On dit « la traccia ».
+- la fin | On dit « il finale ».
+= Raccontare la trama senza svelare il finale.
+
+? 1 gram | Complétez : « Ieri ___ un film. » (vedere, io)
++ ho visto
+- vedevo | Un fait terminé : passé composé.
+- sono visto | « Vedere » se conjugue avec « avere ».
+- vedrò | « Ieri » veut dire « hier ».
+= Vedere → visto (ou veduto).
+
+? 1 gram | Complétez : « La sala ___ piena. » (essere, description)
++ era
+- è stata | Pour décrire, on emploie l’imparfait.
+- sarà | La phrase est au passé.
+- sia | C’est le subjonctif.
+= Imparfait pour le décor.
+
+? 2 gram | Complétez : « Mi ___ i dialoghi. » (piacere, passé composé)
++ sono piaciuti
+- è piaciuto | « I dialoghi » est un pluriel.
+- ho piaciuto | « Piacere » se conjugue avec « essere ».
+- sono piaciute | « Dialoghi » est masculin.
+= Accord avec ce qui a plu.
+
+? 2 gram | Complétez : « Mi ___ la storia. » (piacere, passé composé)
++ è piaciuta
+- è piaciuto | « La storia » est féminin.
+- ha piaciuto | « Piacere » se conjugue avec « essere ».
+- sono piaciuta | Cela voudrait dire « j’ai plu ».
+= Mi è piaciuta la storia.
+
+? 2 critique | « La storia era interessante, ma un po’ lenta. » Que pense ce spectateur ?
++ Il a un avis partagé
+- Il a tout aimé | Il trouve l’histoire un peu lente.
+- Il n’a rien aimé | Il la trouve intéressante.
+- Il raconte la fin | Il donne un avis.
+= « Ma » annonce une limite.
+
+? 2 critique | Quelle phrase résume le film, sans donner d’avis ?
++ Il film racconta di due amici che cercano un libro.
+- Mi sono piaciuti i dialoghi. | C’est un avis.
+- La storia è troppo lenta. | C’est un avis.
+- Lo consiglierei a tutti. | C’est une recommandation.
+= Che cosa racconta? / Che cosa ne pensi?
+
+? 2 meth | Que faut-il éviter dans une critique ?
++ raccontare il finale
+- dare il titolo | Il faut le donner.
+- spiegare la propria opinione | C’est le but.
+- fare un esempio | Un exemple aide à convaincre.
+= On ne gâche pas la surprise.
+
+? 2 voc | Que veut dire « la mostra » ?
++ l’exposition
+- la montre | On dit « l’orologio ».
+- le monstre | On dit « il mostro ».
+- la montagne | On dit « la montagna ».
+= Una mostra di disegni.
+
+? 3 gram | Complétez : « Ieri noi (deux filles) ___ al cinema. La sala ___ piccola. »
++ siamo andate ; era
+- siamo andati ; era | Deux filles : -e.
+- abbiamo andato ; era | « Andare » se conjugue avec « essere ».
+- andavamo ; è stata | L’action est unique, la description dure.
+= Accord : siamo andate.
+
+? 3 meth | Quelle recommandation est justifiée ?
++ Lo consiglierei perché i dialoghi sono divertenti.
+- Lo consiglierei perché sì. | Il n’y a pas de raison.
+- È bello e basta. | Il n’y a pas de raison.
+- Tutti devono vederlo. | C’est un ordre, sans raison.
+= Un avis + un exemple précis.
+
+@chapitre informazione | Les médias et l’information | fiches/premiere-l1-italien/italien-informazione.html | fiches/premiere-l1-italien/italien-informazione.html#entrainement | 
+@notion gram | Rapporter des paroles | 2. Grammatica e comunicazione
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion verif | Provisoire ou vérifié ? | 5. Script oral : annonce provisoire et information vérifiée
+@notion meth | Écouter deux fois | Méthode type
+
+? 1 voc | Que veut dire « la notizia » ?
++ la nouvelle, l’information
+- la notice | On dit « le istruzioni ».
+- la note d’un devoir | On dit « il voto ».
+- la nuit | On dit « la notte ».
+= Le notizie del giorno : les nouvelles du jour.
+
+? 1 voc | Que veut dire « la pubblicità » ?
++ la publicité
+- le public | On dit « il pubblico ».
+- la publication | On dit « la pubblicazione ».
+- la politique | On dit « la politica ».
+= Son but est de faire acheter.
+
+? 1 meth | À la première écoute, que cherche-t-on ?
++ l’idée générale
+- tous les chiffres | On les note à la seconde écoute.
+- les fautes du journaliste | Ce n’est pas le but.
+- la traduction mot à mot | On perdrait le fil.
+= Seconde écoute : jour, lieu, heure, détails.
+
+? 1 verif | « L’orario potrebbe essere modificato. » Que faut-il faire ?
++ vérifier l’horaire avant de venir
+- venir à n’importe quelle heure | L’heure sera précisée.
+- oublier l’événement | Il est toujours prévu.
+- dire que l’horaire est définitif | Il peut changer.
+= Potrebbe : il pourrait.
+
+? 2 gram | Rapportez : Il giornalista dice: «La mostra è aperta».
++ Il giornalista dice che la mostra è aperta.
+- Il giornalista dice che la mostra era aperta. | Le verbe principal est au présent.
+- Il giornalista dice la mostra che è aperta. | « Che » suit « dice ».
+- Il giornalista dice di la mostra aperta. | Il faut « che » + verbe.
+= Dice che + même temps.
+
+? 2 gram | Rapportez au passé : Disse: «La mostra è aperta».
++ Disse che la mostra era aperta.
+- Disse che la mostra sarà aperta. | L’action a lieu en même temps : imparfait.
+- Disse che la mostra fosse aperta. | On rapporte un fait : indicatif.
+- Disse la mostra era aperta che. | « Che » suit « disse ».
+= Présent → imparfait.
+
+? 2 gram | Rapportez : Ha detto: «Prepareremo i lavori».
++ Ha detto che avrebbero preparato i lavori.
+- Ha detto che preparerebbero i lavori. | En italien, on emploie le conditionnel passé.
+- Ha detto che hanno preparato i lavori. | Les travaux restent à faire.
+- Ha detto che prepareranno i lavori ieri. | « Ieri » veut dire « hier ».
+= Futur → conditionnel passé, après un verbe au passé.
+
+? 2 verif | « La scelta definitiva sarà confermata domani. » Que sait-on aujourd’hui ?
++ La salle n’est pas encore sûre
+- La salle est sûre | Elle sera confirmée demain.
+- L’exposition est annulée | On attend seulement la confirmation.
+- Il n’y a pas de salle | Une salle est proposée.
+= Sarà confermata : sera confirmée.
+
+? 2 verif | L’ingresso è gratuito. Que veut dire cette phrase ?
++ On ne paie pas pour entrer
+- On ne peut pas entrer | « Gratuito » parle du prix.
+- On paie à l’entrée | C’est le contraire.
+- L’entrée est grande | « Gratuito » parle du prix.
+= Contraire : a pagamento.
+
+? 2 voc | Que veut dire « la fonte » d’une information ?
++ son origine : qui le dit
+- sa fin | « La fonte » est le point de départ.
+- son titre | On dit « il titolo ».
+- son prix | On dit « il prezzo ».
+= Toujours se demander : chi lo dice?
+
+? 3 gram | Rapportez : Maria disse: «Domani verrò».
++ Maria disse che sarebbe venuta il giorno dopo.
+- Maria disse che sarebbe venuto domani. | Accord au féminin, et « domani » devient « il giorno dopo ».
+- Maria disse che verrebbe il giorno dopo. | En italien, on emploie le conditionnel passé.
+- Maria disse che è venuta il giorno dopo. | Ce n’est pas encore arrivé à ce moment-là.
+= Domani → il giorno dopo.
+
+? 3 verif | Quelle phrase est un fait vérifié, et non une prévision ?
++ La mostra si è svolta ieri nella sala B.
+- La mostra è prevista giovedì. | « Prevista » : prévue.
+- L’ingresso dovrebbe essere gratuito. | « Dovrebbe » : devrait.
+- La sala sarà forse cambiata. | « Forse » : peut-être.
+= Regardez le temps du verbe et les petits mots.
+
+@chapitre grammatica | Grammaire et correspondance | fiches/premiere-l1-italien/italien-grammaire-dialogue.html | fiches/premiere-l1-italien/italien-grammaire-dialogue.html#entrainement | 
+@notion gram | Temps, pronoms, politesse | 2. Grammatica e comunicazione
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion mail | Écrire un courriel | 5. Corriger un courriel et choisir le registre
+@notion meth | Organiser sa lettre | Méthode type
+
+? 1 voc | Que veut dire « il congiuntivo » ?
++ le subjonctif
+- le conditionnel | On dit « il condizionale ».
+- le conjoint | On dit « il coniuge ».
+- le gérondif | On dit « il gerundio ».
+= Penso che sia… : subjonctif.
+
+? 1 mail | Vous écrivez à votre professeure. Comment commencez-vous ?
++ Gentile professoressa,
+- Ciao prof, | C’est trop familier.
+- Caro professoressa, | « Caro » est un masculin.
+- Cordiali saluti, | C’est pour la fin.
+= À la fin : La ringrazio. Cordiali saluti.
+
+? 1 gram | Remplacez : « Leggo il libro. »
++ Lo leggo.
+- Gli leggo. | « Il libro » est un complément direct.
+- La leggo. | « Libro » est masculin.
+- Ne leggo. | « Ne » veut dire « en ».
+= Lo, la, li, le.
+
+? 1 gram | Complétez : « La gente ___ molto. » (parlare)
++ parla
+- parlano | « La gente » est un singulier.
+- parlate | C’est la forme de « voi ».
+- parli | C’est « tu parles ».
+= Les gens parlent : la gente parla.
+
+? 2 gram | Remplacez les deux compléments : « Do il libro a Maria. »
++ Glielo do.
+- Le lo do. | « Le » + « lo » devient « glielo ».
+- Lo le do. | Le destinataire vient d’abord.
+- Gliela do. | « Il libro » est masculin.
+= Glielo, gliela, glieli, gliele : pour lui ou pour elle.
+
+? 2 gram | Quelle est la forme polie de « Non preoccuparti » ?
++ Non si preoccupi
+- Non preoccupati | Ce n’est pas une forme de politesse.
+- Non si preoccupa | C’est « il ne s’inquiète pas ».
+- Non preoccupatevi | On parle à un groupe.
+= Lei : si preoccupi.
+
+? 2 gram | Complétez : « Mi disse che ___ il giorno dopo. » (venire, lui)
++ sarebbe venuto
+- verrà | Après un verbe au passé, on emploie le conditionnel passé.
+- verrebbe | En italien, on emploie le conditionnel passé.
+- veniva ieri | « Ieri » veut dire « hier ».
+= Futur dans le passé : conditionnel composé.
+
+? 2 mail | Corrigez dans une lettre officielle : « Dimmi l’orario. »
++ Potrebbe dirmi l’orario?
+- Mi dici l’orario? | On tutoie encore.
+- Dimmi l’orario, professoressa. | On tutoie encore.
+- Voglio l’orario. | Ce n’est pas poli.
+= Ou : « Mi dica l’orario, per favore. »
+
+? 2 gram | Que veut dire « avevo studiato prima della prova » ?
++ j’avais étudié avant l’épreuve
+- j’étudierai avant l’épreuve | C’est un passé.
+- j’étudie avant l’épreuve | C’est un passé.
+- j’aurais étudié avant l’épreuve | On dirait « avrei studiato ».
+= Avere à l’imparfait + participe : plus-que-parfait.
+
+? 2 meth | Que faut-il décider avant d’écrire une lettre ?
++ à qui l’on écrit et pourquoi
+- la couleur du papier | Cela ne change pas le message.
+- le nombre de fautes | On relit pour les enlever.
+- la date de réponse du lecteur | On ne la choisit pas.
+= Le destinataire décide du ton : tu ou Lei.
+
+? 3 gram | Remplacez les deux compléments : « Porto i libri a Marco. »
++ Glieli porto.
+- Glielo porto. | « I libri » est un pluriel.
+- Gliele porto. | « Libri » est masculin.
+- Gli li porto. | Les deux pronoms se réunissent : « glieli ».
+= Gli + li = glieli.
+
+? 3 mail | Quel message garde le même ton du début à la fin ?
++ Gentile professore, potrebbe aiutarmi? La ringrazio.
+- Gentile professore, puoi aiutarmi? Ti ringrazio. | « Gentile professore » demande « Lei ».
+- Ciao Luca, potrebbe aiutarmi? La ringrazio. | Avec un ami, on dit « tu ».
+- Gentile professore, mi aiuti? Ciao! | « Ciao » est trop familier.
+= On ne mélange pas « tu » et « Lei ».

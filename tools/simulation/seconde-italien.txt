@@ -1,0 +1,564 @@
+# Quiz de la page simulation/ – Seconde, italien. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id seconde-italien
+@classe Seconde
+@series S L
+@matiere Italien
+
+@chapitre presentarsi | Se présenter | fiches/seconde-l-italien/presentarsi.html | fiches/seconde-l-italien/presentarsi.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabolario
+@notion pres | Le présent | 2. Presente
+@notion art | Articles et pluriel | 3. Articoli e plurale
+@notion piace | Mi piace | 4. Mi piace
+@notion pron | La prononciation | Metodo : la prononciation
+
+? 1 voc | Que veut dire « prego » quand on vous a dit « grazie » ?
++ je t’en prie, de rien
+- pardon | On dit « scusi » ou « scusa ».
+- s’il te plaît | On dit « per favore ».
+- enchanté | On dit « piacere ».
+= Grazie ! — Prego !
+
+? 1 pres | Complétez : « ___ sedici anni. » (io)
++ Ho
+- Sono | Pour l’âge, l’italien emploie « avoir ».
+- Ha | C’est la forme de « il » ou « elle ».
+- Hai | C’est la forme de « tu ».
+= Avere : ho, hai, ha, abbiamo, avete, hanno.
+
+? 1 art | Quel est le pluriel de « il libro » ?
++ i libri
+- gli libri | « Gli » va devant s + consonne, z ou voyelle.
+- le libre | « Libro » est masculin.
+- i libro | Le nom doit changer aussi.
+= Il → i ; -o → -i.
+
+? 1 pres | Complétez : « Noi ___ a Pikine. » (abitare)
++ abitiamo
+- abitano | C’est « ils habitent ».
+- abitate | C’est « vous habitez ».
+- abito | C’est « j’habite ».
+= Nous : toujours -iamo.
+
+? 2 art | Quel article met-on devant « studente » ?
++ lo
+- il | Devant s + consonne, on emploie « lo ».
+- l’ | « L’ » va devant une voyelle.
+- la | « Studente » est masculin.
+= Lo studente, lo zaino → gli studenti, gli zaini.
+
+? 2 art | Comment dit-on « ma mère » ?
++ mia madre
+- la mia madre | Pas d’article devant un parent au singulier.
+- mio madre | « Madre » est féminin.
+- la madre mia di me | Cette tournure n’existe pas.
+= Mia madre, mio padre ; mais i miei fratelli.
+
+? 2 piace | Complétez : « Mi ___ i film. »
++ piacciono
+- piace | « I film » est un pluriel.
+- piaccio | C’est « je plais ».
+- piaci | C’est « tu plais ».
+= Le verbe s’accorde avec ce qui plaît.
+
+? 2 pron | Comment se prononce « ch » dans « che » ?
++ comme « k »
+- comme « ch » dans « chat » | Ce son s’écrit « sc » devant e et i.
+- comme « tch » | Ce son s’écrit « c » devant e et i.
+- on ne l’entend pas | Il sert à garder le son « k ».
+= Che : « ké ». Ciao : « tchao ».
+
+? 2 retenir | Vous parlez à un monsieur que vous ne connaissez pas. Que dites-vous ?
++ Come si chiama?
+- Come ti chiami? | On tutoie avec cette forme.
+- Come mi chiamo? | C’est « comment je m’appelle ? ».
+- Come vi chiamate? | On parle à plusieurs personnes.
+= Politesse : Lei + 3e personne.
+
+? 2 pres | Complétez : « Loro ___ i compiti. » (finire)
++ finiscono
+- finono | Ce verbe ajoute -isc-.
+- finiamo | C’est « nous finissons ».
+- finisce | C’est « il finit ».
+= Finisco, finisci, finisce, finiamo, finite, finiscono.
+
+? 3 art | Quel est le pluriel de « la città » ?
++ le città
+- le citte | Un nom accentué à la fin ne change pas.
+- i città | « Città » est féminin.
+- le cittài | Un nom accentué à la fin ne change pas.
+= La città, le città ; il caffè, i caffè.
+
+? 3 art | Quel est le pluriel de « l’amica » et de « l’amico » ?
++ le amiche ; gli amici
+- le amice ; gli amichi | On garde le son « k » au féminin : -che.
+- gli amiche ; le amici | Les articles sont inversés.
+- l’amiche ; l’amici | Au pluriel, on emploie « le » et « gli ».
+= Un h au féminin, pas au masculin.
+
+@chapitre giornata | L’école et la journée | fiches/seconde-l-italien/scuola-giornata.html | fiches/seconde-l-italien/scuola-giornata.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabolario
+@notion prep | Al, nel, dal… | 2. Preposizioni articolate
+@notion pp | Le passé composé | 3. Passato prossimo
+@notion modal | Devoir, pouvoir, vouloir | 4. Dovere, potere, volere
+@notion aux | Choisir l’auxiliaire | Metodo
+
+? 1 voc | Que veut dire « fare colazione » ?
++ prendre le petit-déjeuner
+- faire une collection | On dit « fare una raccolta ».
+- dîner | On dit « cenare ».
+- faire ses devoirs | On dit « fare i compiti ».
+= Pranzare : déjeuner. Cenare : dîner.
+
+? 1 voc | Que veut dire « spesso » ?
++ souvent
+- épais, ici | Il a aussi ce sens, mais pas dans « studio spesso ».
+- jamais | On dit « mai ».
+- toujours | On dit « sempre ».
+= Mai, a volte, spesso, sempre.
+
+? 1 retenir | Comment dit-on « il est huit heures » ?
++ Sono le otto
+- È le otto | Le verbe est au pluriel.
+- Sono otto ore | On compte une durée.
+- Ha otto anni | On donne un âge.
+= Mais : è l’una, è mezzogiorno.
+
+? 1 modal | Complétez : « ___ studiare. » (devoir, io)
++ Devo
+- Posso | C’est « je peux ».
+- Voglio | C’est « je veux ».
+- Deve | C’est « il doit ».
+= Devo, devi, deve, dobbiamo, dovete, devono.
+
+? 2 prep | Complétez : « Vado ___ mercato. »
++ al
+- a il | On réunit les deux mots : a + il = al.
+- nel | On dit « andare al mercato ».
+- alla | « Mercato » est masculin.
+= A + il = al.
+
+? 2 prep | Complétez : « Il libro è ___ tavolo. » (su)
++ sul
+- sullo | « Sullo » va devant s + consonne ou z.
+- sulla | « Tavolo » est masculin.
+- su | Il faut l’article : su + il = sul.
+= Sul tavolo, sulla sedia, sullo zaino.
+
+? 2 pp | Une fille parle. Comment dit-elle « je suis allée » ?
++ Sono andata
+- Ho andato | « Andare » se conjugue avec « essere ».
+- Sono andato | C’est un garçon qui parle.
+- Sono andate | C’est un pluriel.
+= Avec « essere », le participe s’accorde.
+
+? 2 pp | Quel est le participe passé de « scrivere » ?
++ scritto
+- scrivuto | Ce participe est irrégulier.
+- scrivendo | C’est « en écrivant ».
+- scrisso | La forme est « scritto ».
+= Fatto, detto, letto, scritto, visto, preso, aperto.
+
+? 2 aux | Avec quel auxiliaire se conjugue « alzarsi » ?
++ essere
+- avere | Les verbes pronominaux prennent « essere ».
+- stare | « Stare » sert pour « être en train de ».
+- venire | Ce n’est pas l’auxiliaire du passé composé.
+= Mi sono alzato, ci siamo alzati.
+
+? 2 retenir | Comment dit-on « je suis en train d’étudier » ?
++ Sto studiando
+- Sono studiando | On emploie « stare ».
+- Sto studiare | Il faut le gérondif.
+- Ho studiato | C’est « j’ai étudié ».
+= Stare + gérondif : -ando, -endo.
+
+? 3 pp | Complétez : « Le ragazze ___ presto. » (alzarsi, passé)
++ si sono alzate
+- si hanno alzato | Il faut « essere ».
+- si sono alzati | « Le ragazze » est féminin pluriel.
+- si sono alzata | Le sujet est au pluriel.
+= Si sono alzate : accord avec le sujet.
+
+? 3 prep | Complétez : « La casa ___ zio è vicino ___ scuola. »
++ dello ; alla
+- del ; alla | Devant z, on dit « lo zio » : dello.
+- dello ; al | « Scuola » est féminin.
+- dallo ; dalla | « De » (possession) se dit « di ».
+= Di + lo = dello ; a + la = alla.
+
+@chapitre citta | Famille, maison, ville | fiches/seconde-l-italien/famiglia-casa-citta.html | fiches/seconde-l-italien/famiglia-casa-citta.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabolario
+@notion imp | L’imparfait | 2. L'imperfetto
+@notion comp | Comparer | 3. Paragonare
+@notion strada | Demander son chemin | 4. Chiedere la strada
+@notion villes | Villes et monuments | 5. Città e monumenti
+
+? 1 villes | Dans quelle ville se trouve le Colisée ?
++ Roma
+- Venezia | On y voit les canaux et la place Saint-Marc.
+- Pisa | On y voit la tour penchée.
+- Firenze | On y voit le Duomo et les Offices.
+= Il Colosseo : l’amphithéâtre des gladiateurs.
+
+? 1 strada | Que veut dire « a sinistra » ?
++ à gauche
+- à droite | On dit « a destra ».
+- tout droit | On dit « dritto ».
+- accident | On dit « incidente ».
+= Giri a sinistra : tournez à gauche.
+
+? 1 retenir | Complétez : « ___ tre scuole nel quartiere. »
++ Ci sono
+- C’è | « Tre scuole » est un pluriel.
+- Sono | Il manque « ci ».
+- Hanno | On dit « il y a » : ci sono.
+= C’è + singulier ; ci sono + pluriel.
+
+? 1 voc | Que veut dire « l’affitto » ?
++ le loyer
+- l’affiche | On dit « il manifesto ».
+- l’affection | On dit « l’affetto ».
+- la famille | On dit « la famiglia ».
+= Affittare : louer.
+
+? 2 imp | Complétez : « Quando ero piccolo, ___ sempre. » (giocare)
++ giocavo
+- ho giocato | C’est une habitude : imparfait.
+- gioco | C’est le présent.
+- giocherò | C’est le futur.
+= -avo, -avi, -ava, -avamo, -avate, -avano.
+
+? 2 imp | Quel est l’imparfait de « fare » avec « io » ?
++ facevo
+- favo | On part de « fac- ».
+- ho fatto | C’est le passé composé.
+- farei | C’est le conditionnel.
+= Fare → facevo ; dire → dicevo ; bere → bevevo.
+
+? 2 comp | Complétez : « Roma è più grande ___ Firenze. »
++ di
+- che | Devant un nom, on emploie « di ».
+- come | « Come » sert pour l’égalité.
+- da | On dit « più grande di ».
+= Più… di + nom ; più… che entre deux verbes ou deux adjectifs.
+
+? 2 comp | Complétez : « Questo gelato è ___ di quello. » (buono)
++ migliore
+- più meglio | « Meglio » est déjà un comparatif, et c’est un adverbe.
+- peggiore | C’est « pire ».
+- buonissimo | C’est « très bon », sans comparaison.
+= Buono → migliore ; bene → meglio.
+
+? 2 comp | Complétez : « Nuotare è più facile ___ correre. »
++ che
+- di | Entre deux verbes, on emploie « che ».
+- come | « Come » sert pour l’égalité.
+- del | Entre deux verbes, on emploie « che ».
+= È più facile parlare che scrivere.
+
+? 2 strada | Que veut dire « È accanto alla farmacia » ?
++ C’est à côté de la pharmacie
+- C’est loin de la pharmacie | « Loin » se dit « lontano ».
+- C’est dans la pharmacie | On dirait « nella farmacia ».
+- C’est derrière la pharmacie | On dirait « dietro la farmacia ».
+= Accanto a : à côté de.
+
+? 3 imp | Complétez : « Mentre ___, è arrivato lo zio. » (mangiare, noi)
++ mangiavamo
+- abbiamo mangiato | L’action est en cours : imparfait.
+- mangiamo | La phrase est au passé.
+- mangeremo | La phrase est au passé.
+= Mentre + imparfait : pendant que.
+
+? 3 comp | Que veut dire « È la città più visitata » ?
++ C’est la ville la plus visitée
+- C’est une ville plus visitée que l’autre | Avec « la… più », c’est le superlatif.
+- La ville est très visitée | On dirait « molto visitata » ou « visitatissima ».
+- C’est la ville la moins visitée | « Moins » se dit « meno ».
+= Article + nom + più + adjectif.
+
+@chapitre salute | Santé, sport et cuisine | fiches/seconde-l-italien/salute-sport-cibo.html | fiches/seconde-l-italien/salute-sport-cibo.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabolario
+@notion imper | L’impératif | 1. L'imperativo
+@notion risto | Au restaurant | 3. Al ristorante
+@notion cong | Le subjonctif | 5. Il congiuntivo presente (introduzione)
+@notion conseil | Donner un conseil | Metodo : donner un conseil
+
+? 1 risto | Que demande-t-on à la fin du repas pour payer ?
++ il conto
+- il primo | C’est le premier plat.
+- il menù | On le demande au début.
+- il gelato | C’est la glace.
+= Il conto, per favore !
+
+? 1 voc | Que veut dire « il pesce » ?
++ le poisson
+- la pêche (fruit) | On dit « la pesca ».
+- la viande | On dit « la carne ».
+- le poids | On dit « il peso ».
+= La carne e il pesce.
+
+? 1 retenir | Comment dit-on « j’ai mal à la tête » ?
++ Mi fa male la testa
+- Mi fanno male la testa | « La testa » est au singulier.
+- Sono male la testa | On emploie « fare male ».
+- Mi piace la testa | C’est « j’aime la tête ».
+= On dit aussi : ho mal di testa.
+
+? 1 imper | Dites à un ami de parler.
++ Parla!
+- Parli! | C’est la forme de politesse.
+- Parlare! | C’est l’infinitif.
+- Parlate! | On parle à plusieurs personnes.
+= -are : parla ! -ere et -ire : prendi ! dormi !
+
+? 2 imper | Dites à un ami de ne pas fumer.
++ Non fumare!
+- Non fuma! | Avec « tu », la négation demande l’infinitif.
+- Non fumi! | C’est la forme de politesse.
+- Non fumate! | On parle à plusieurs personnes.
+= Tu + négation : non + infinitif.
+
+? 2 imper | Dites à un monsieur de prendre le bus.
++ Prenda l’autobus!
+- Prendi l’autobus! | On tutoie avec cette forme.
+- Prende l’autobus! | C’est « il prend le bus ».
+- Prendere l’autobus! | C’est l’infinitif.
+= Lei : parli, prenda, dorma, finisca.
+
+? 2 retenir | Complétez : « Vorrei ___ zucchero. »
++ dello
+- del | « Zucchero » commence par z : dello.
+- della | « Zucchero » est masculin.
+- degli | C’est un pluriel.
+= Del pane, dello zucchero, dell’acqua, degli spaghetti.
+
+? 2 cong | Complétez : « Penso che lo sport ___ importante. »
++ sia
+- è | Après « penso che », on emploie le subjonctif.
+- era | Après « penso che », on emploie le subjonctif.
+- sarebbe | C’est le conditionnel.
+= Essere : sia, sia, sia, siamo, siate, siano.
+
+? 2 conseil | Que veut dire « Dovresti dormire di più » ?
++ Tu devrais dormir plus
+- Tu dois dormir moins | « Di più » veut dire « plus ».
+- Tu as trop dormi | C’est un conseil, pas un récit.
+- Je devrais dormir plus | La forme est celle de « tu ».
+= Dovresti + infinitif : un conseil.
+
+? 2 retenir | Complétez : « Mi ___ male i denti. »
++ fanno
+- fa | « I denti » est un pluriel.
+- faccio | C’est « je fais ».
+- sono | On dit « fare male ».
+= Mi fa male la gola ; mi fanno male i denti.
+
+? 3 cong | Complétez : « Bisogna che tu ___ frutta. » (mangiare)
++ mangi
+- mangia | Après « bisogna che », on emploie le subjonctif.
+- mangiare | Avec « che », il faut conjuguer.
+- mangerai | C’est le futur.
+= -are → -i : che io, tu, lui mangi.
+
+? 3 imper | Passez de « tu » à « Lei » : « Alzati! »
++ Si alzi!
+- Alzasi! | Avec « Lei », le pronom vient avant le verbe.
+- Si alza! | C’est « il se lève ».
+- Alzatevi! | On parle à plusieurs personnes.
+= Tu : alzati. Lei : si alzi. Voi : alzatevi.
+
+@chapitre lavoro | Travail et émigration | fiches/seconde-l-italien/lavoro-emigrazione.html | fiches/seconde-l-italien/lavoro-emigrazione.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabolario
+@notion fut | Futur et conditionnel | 1. Il futuro
+@notion pron | Les pronoms | 2. I pronomi
+@notion cause | Cause et conséquence | Metodo : exprimer cause et conséquence
+
+? 1 voc | Que veut dire « lo stipendio » ?
++ le salaire
+- la bourse d’études | On dit « la borsa di studio ».
+- l’usine | On dit « la fabbrica ».
+- le chômage | On dit « la disoccupazione ».
+= Un faux ami : ce n’est pas l’adjectif « stupide ».
+
+? 1 voc | Que veut dire « l’azienda » ?
++ l’entreprise
+- l’agenda | On dit « l’agenda ».
+- l’action | On dit « l’azione ».
+- l’agence de voyage | On dit « l’agenzia ».
+= Lavorare in un’azienda.
+
+? 1 fut | Complétez : « Domani noi ___. » (partire)
++ partiremo
+- partiamo ieri | « Ieri » veut dire « hier ».
+- partiranno | C’est « ils partiront ».
+- siamo partiti | C’est le passé.
+= -rò, -rai, -rà, -remo, -rete, -ranno.
+
+? 1 retenir | Comment demande-t-on poliment un café ?
++ Vorrei un caffè
+- Voglio un caffè | C’est moins poli.
+- Vorrò un caffè | C’est « je voudrai ».
+- Volevate un caffè | C’est « vous vouliez ».
+= Vorrei : je voudrais.
+
+? 2 fut | Complétez : « Se ___, troverai un buon lavoro. » (studiare, tu)
++ studierai
+- studieresti | Pas de conditionnel après « se » dans ce cas.
+- studiassi | Cette forme va avec un conditionnel.
+- hai studiare | La forme n’existe pas.
+= Se + futur, futur. On entend aussi : « Se studi, troverai… »
+
+? 2 fut | Quel est le futur de « venire » avec « tu » ?
++ verrai
+- venirai | Le radical change : verr-.
+- vieni | C’est le présent.
+- verrà | C’est « il viendra ».
+= Venire → verrò ; volere → vorrò ; andare → andrò.
+
+? 2 pron | Remplacez : « Telefono a Maria. »
++ Le telefono.
+- La telefono. | On téléphone « à » quelqu’un : indirect.
+- Gli telefono. | « Gli » remplace « à Marco ».
+- Lei telefono. | « Lei » n’est pas le pronom complément ici.
+= Indirects : mi, ti, gli, le, ci, vi, gli.
+
+? 2 pron | Remplacez : « Vedo Marco. »
++ Lo vedo.
+- Gli vedo. | « Vedere » a un complément direct.
+- La vedo. | « Marco » est masculin.
+- Vedo lo. | Le pronom vient avant le verbe conjugué.
+= Directs : mi, ti, lo, la, ci, vi, li, le.
+
+? 2 pron | « Quanti fratelli hai? » — « ___ ho due. »
++ Ne
+- Ci | « Ci » veut dire « y ».
+- Li | Avec un nombre, on emploie « ne ».
+- Gli | C’est un pronom indirect.
+= Ne : en. Ne ho due.
+
+? 2 cause | Complétez : « Non è venuto ___ pioggia. »
++ a causa della
+- perché | « Perché » demande un verbe.
+- quindi | « Quindi » annonce une conséquence.
+- così | « Così » annonce une conséquence.
+= A causa di + nom ; perché + verbe.
+
+? 3 pron | Remplacez : « Voglio vedere il film. »
++ Voglio vederlo.
+- Voglio vedere lo. | Le pronom se colle à l’infinitif.
+- Voglio lo vedere. | On dit « voglio vederlo » ou « lo voglio vedere ».
+- Voglio vedergli. | Le complément est direct.
+= Deux façons : voglio vederlo, lo voglio vedere.
+
+? 3 retenir | Que peut-on dire de l’histoire de l’Italie ?
++ C’était un pays d’émigration, c’est devenu un pays d’immigration
+- Les Italiens ne sont jamais partis | Plus de 25 millions de départs depuis 1861.
+- C’est un pays sans étrangers | Beaucoup de communautés y vivent.
+- Elle n’accueille que des touristes | Beaucoup de personnes viennent y travailler.
+= Des Sénégalais vivent surtout au nord : Brescia, Bergame, Milan.
+
+@chapitre cultura | Culture et compréhension | fiches/seconde-l-italien/cultura-comprensione-scrittura.html | fiches/seconde-l-italien/cultura-comprensione-scrittura.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion pers | Des personnages célèbres | 2. Personaggi
+@notion scrivere | Écrire | 4. Scrivere
+@notion faux | Les mots trompeurs | 5. Parole ingannevoli
+@notion err | Les erreurs fréquentes | Errori frequenti
+
+? 1 pers | Qui a écrit « La Divina Commedia » ?
++ Dante Alighieri
+- Giuseppe Verdi | C’est un compositeur.
+- Michelangelo | C’est un sculpteur et peintre.
+- Carlo Collodi | Il a écrit « Pinocchio ».
+= On l’appelle « le père de la langue italienne ».
+
+? 1 pers | Qui a peint « La Gioconda » ?
++ Leonardo da Vinci
+- Michelangelo | Il a peint la chapelle Sixtine.
+- Galileo Galilei | C’est un savant.
+- Federico Fellini | C’est un réalisateur de cinéma.
+= En français : la Joconde.
+
+? 1 faux | Que veut dire « salire » ?
++ monter
+- salir | On dit « sporcare ».
+- saler | On dit « salare ».
+- sortir | On dit « uscire ».
+= Salire sull’autobus : monter dans le bus.
+
+? 1 retenir | Que veut dire « però » ?
++ mais, cependant
+- pour | On dit « per ».
+- donc | On dit « quindi ».
+- d’abord | On dit « prima ».
+= Prima, poi, inoltre, però, quindi, infine.
+
+? 2 faux | Que veut dire « guardare » ?
++ regarder
+- garder | On dit « tenere ».
+- gagner | On dit « vincere » ou « guadagnare ».
+- goûter | On dit « assaggiare ».
+= Guardare la televisione.
+
+? 2 faux | Que veut dire « subito » ?
++ tout de suite
+- soudain | On dit « all’improvviso ».
+- hier soir | On dit « ieri sera ».
+- souvent | On dit « spesso ».
+= Vieni subito! : viens tout de suite !
+
+? 2 faux | On vous dit « La cantina è fresca ». De quoi parle-t-on ?
++ de la cave
+- de la cantine | On dit « la mensa ».
+- de la cuisine | On dit « la cucina ».
+- de la chanson | On dit « la canzone ».
+= Encore un faux ami.
+
+? 2 scrivere | Comment termine-t-on une lettre officielle ?
++ Distinti saluti
+- Un abbraccio | C’est pour un ami.
+- Ciao ciao | C’est familier.
+- Caro Marco | C’est le début d’une lettre à un ami.
+= Au début : « Gentile Signora… »
+
+? 2 err | Complétez : « Marco ___ alto ___ simpatico. »
++ è ; e
+- e ; è | « Est » prend un accent, « et » n’en prend pas.
+- è ; è | Le second mot veut dire « et ».
+- e ; e | Le premier mot veut dire « est ».
+= È : est. E : et.
+
+? 2 scrivere | Dans un récit, quel temps emploie-t-on pour décrire la situation ?
++ l’imperfetto
+- il passato prossimo | Il raconte les actions.
+- il futuro | Le récit est au passé.
+- l’imperativo | Il donne des ordres.
+= C’era un solo libro… Aïssatou lo ha letto.
+
+? 3 scrivere | Complétez : « Penso che questo libro ___ bello. »
++ sia
+- è | Après « penso che », on emploie le subjonctif.
+- e | C’est « et ».
+- essere | Il faut conjuguer.
+= Mais : « Secondo me questo libro è bello. »
+
+? 3 retenir | Que fête-t-on en Italie le 2 juin ?
++ la République
+- l’Assomption, Ferragosto | C’est le 15 août.
+- Noël | C’est le 25 décembre.
+- la libération de 1945 | On la fête le 25 avril.
+= En 1946, les Italiens choisissent la République par référendum.
