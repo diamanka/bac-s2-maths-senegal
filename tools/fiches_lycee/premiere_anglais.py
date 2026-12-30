@@ -1605,6 +1605,44 @@ def _sentence_communication_dossier(page):
     return page
 
 
+def _four_skills_dossier(page):
+    page["sections"].append(("Four skills in action: from evidence to a presentation", '''<div class="practice-extension">
+<p><b class="hl">Objectifs :</b> identifier les informations explicites et implicites, distinguer donnée et interprétation, prendre des notes en écoutant, reformuler sans déformer, organiser une lettre de candidature, présenter et évaluer un projet. Le programme CNA de Première associe compréhension, production, phonologie et méthodes de travail dans les séries L et S.</p>
+<div class="tbl"><table><thead><tr><th>Skill</th><th>Method and useful language</th></tr></thead><tbody>
+<tr><th scope="row">Reading</th><td>Skim the headline and first lines; scan for names, dates and figures; check the context before inferring meaning. <i>The text states… / This suggests… because…</i></td></tr>
+<tr><th scope="row">Listening</th><td>First listen for topic and purpose; second listen for key details (who, when, where, how many); note abbreviations, not every word. Ask for clarification when possible.</td></tr>
+<tr><th scope="row">Writing</th><td>Identify audience, task and register. Plan paragraphs, support claims with evidence, use connectors and revise agreement, punctuation and spelling.</td></tr>
+<tr><th scope="row">Speaking</th><td>Introduce the topic, explain a result, give a reason, acknowledge a limitation and conclude. Respond to a partner's question rather than memorising a speech.</td></tr>
+</tbody></table></div>
+<div class="practice-card" lang="en"><b class="hl">Worked example — a fictional reading club survey.</b><p>Forty pupils answered one question: which activity would they like the club to organise next? Sixteen chose a reading circle, fourteen chose a writing workshop and ten chose storytelling. The survey measured interest, not attendance or improvement in reading.</p>
+<figure style="margin:12px 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 226" role="img" aria-label="Fictional survey of forty pupils: reading circle 16, writing workshop 14, storytelling 10. Horizontal axis number of pupils." style="width:100%;height:auto;max-width:560px;display:block;margin:auto">
+<rect x="1" y="1" width="318" height="224" rx="12" fill="#f3f8fc" stroke="#90a5bb"/>
+<g font-family="Arial,sans-serif" fill="#163655"><text x="12" y="25" font-size="16" font-weight="700">Preferred club activity</text><text x="12" y="43" font-size="11.5">Fictional survey · 40 pupils · one choice each</text>
+<g stroke="#c0d0dc" stroke-dasharray="3 3"><path d="M116 54V179 M151 54V179 M186 54V179 M221 54V179 M256 54V179"/></g>
+<text x="12" y="81" font-size="12" font-weight="700">Reading circle</text><rect x="116" y="64" width="140" height="23" rx="3" fill="#166534"/><text x="263" y="81" font-size="13" font-weight="700">16</text>
+<text x="12" y="111" font-size="12" font-weight="700">Writing</text><text x="12" y="125" font-size="12" font-weight="700">workshop</text><rect x="116" y="104" width="122.5" height="23" rx="3" fill="#1d4ed8"/><text x="245" y="121" font-size="13" font-weight="700">14</text>
+<text x="12" y="161" font-size="12" font-weight="700">Storytelling</text><rect x="116" y="144" width="87.5" height="23" rx="3" fill="#a16207"/><text x="211" y="161" font-size="13" font-weight="700">10</text>
+<path d="M116 179H256" stroke="#163655"/><g text-anchor="middle" font-size="11"><text x="116" y="194">0</text><text x="151" y="194">4</text><text x="186" y="194">8</text><text x="221" y="194">12</text><text x="256" y="194">16</text></g><text x="186" y="213" text-anchor="middle" font-size="12">Number of pupils</text></g></svg><figcaption>Original chart, fictional data. Every bar starts at zero; each pupil selected one option.</figcaption></figure>
+<p><strong>Model interpretation:</strong> The reading circle was the most popular single option (16 out of 40, or 40%). It attracted two more pupils than the writing workshop. However, it did not receive a majority of responses and the survey does not establish which activity improves reading most.</p></div>
+<p><b class="hl">Reformulation :</b> “Sixteen pupils chose the reading circle” → <i>The reading circle was selected by sixteen pupils.</i> Change the structure without altering numbers or meaning. <b class="hl">Inférence :</b> “Awa looked at the clock, then packed her bag” suggests she may be preparing to leave; it does not prove why.</p>
+<p><b class="hl">Professional writing :</b> A short CV uses headings (education, skills, activities). A formal application letter uses a salutation, the reason for writing, relevant evidence and a courteous closing. Do not invent qualifications or send personal details in a classroom simulation. In a report, distinguish observations from recommendations.</p>
+<div class="practice-card"><b class="hl">Listening and speaking with a partner (sans audio ni lien extérieur)</b><p>Un partenaire lit le passage de la partie II une première fois à vitesse naturelle pendant que l’autre écoute sans voir le texte ; deuxième lecture pour prendre des notes. Le lecteur ne donne pas les réponses. Inversez les rôles ensuite. Marquez les groupes de souffle avec une barre oblique ; essayez une intonation montante et descendante, puis discutez de leur effet. Le texte seul ne détermine pas toujours l'attitude exprimée.</p><p lang="en"><i>Could you repeat the date, please? / Let me check that I understood. / In my view… / The evidence suggests… / One limitation is…</i></p></div>
+<p><b class="hl">Project method:</b> choose a question → collect information responsibly → compare evidence → prepare a table or notes → present findings → evaluate limitations. Avoid copying a source word for word. Acknowledge it and check dates and units.</p>
+<p><b>Pièges :</b> confondre 40 % et une majorité (plus de 50 %) ; utiliser un chiffre sans préciser son unité ; prendre une opinion pour un fait ; traduire mot à mot ; employer un registre familier dans une candidature ; imposer une intonation comme unique, même lorsque le contexte change.</p></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Reading and data (6 marks).</b> A fictional library asked 30 pupils to choose one preferred visiting time: morning (9), midday (6), afternoon (15). (a) What did the survey measure? (1) (b) Calculate the percentage choosing afternoon. (2) (c) Compare the figures for morning and midday. (1) (d) Is afternoon preferred by more than half? (1) (e) Give one limitation of the survey. (1)</span>',
+       '<p lang="en"><b>(a)</b> Preferred visiting time, not actual visits. <b>(b)</b> 15 ÷ 30 × 100 = <strong>50%</strong>. <b>(c)</b> Three more pupils chose morning than midday (9 − 6 = 3). <b>(d)</b> No, exactly half chose afternoon. <b>(e)</b> For example, the survey does not measure actual attendance or all pupils’ preferences.</p>'),
+      ('<span lang="en"><b>Part II — Listening and oral report (6 marks).</b> Ask a partner to read this original notice twice with the text hidden from you. “The debate club will meet in Room 3 on Wednesday at four o’clock. Each pair should prepare one argument and one example. The presentation must be no longer than two minutes. If you need a dictionary, ask the librarian before Tuesday afternoon.” (a) Note place, day and time. (3) (b) What must each pair prepare and what is the time limit? (2) (c) Give a short oral summary using your notes, without reading the full passage. (1)</span>',
+       '<p lang="en"><b>(a)</b> Room 3; Wednesday; four o’clock. <b>(b)</b> One argument and one example per pair; at most two minutes per presentation. <b>(c)</b> Example: The debate club is meeting in Room 3 on Wednesday at four. Pairs need one argument and an example for a presentation of up to two minutes. Anyone who needs a dictionary should contact the librarian before Tuesday afternoon. Equivalent clear summaries are acceptable.</p>'),
+      ('<span lang="en"><b>Part III — Written expression (8 marks).</b> Write an 85–110-word formal application to join a fictional school reading club as a volunteer. State your purpose, two relevant fictional skills or experiences, one activity you could organise and a courteous closing. No personal identifying information.</span>',
+       '<p lang="en"><b>One possible answer:</b> Dear Club Coordinator, I am writing to apply for a volunteer position in the school reading club. I enjoy reading short stories and helping classmates understand unfamiliar vocabulary. Last term, I helped organise a fictional classroom discussion, which taught me how to listen to different opinions. I can also prepare clear notes and simple charts. If selected, I would like to organise a weekly reading circle where pupils share one favourite passage and explain its meaning. Thank you for considering my application. I would be happy to discuss my ideas at a short interview. Yours faithfully, A pupil.</p><p><b>Barème indicatif :</b> objet (1), deux compétences/expériences pertinentes (2), activité proposée (2), registre et formule de politesse (1), organisation et correction linguistique (2).</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Référence facultative : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=4">Programme national CNA, mars 2017, Première p. 20–22 (Listening, Speaking, Reading, Writing, Study skills, Phonology)</a>. Graphique, données et exercices originaux, autonomes.'
+    return page
+
+
 _make_enriched = make
 def make(d):
     page = _make_enriched(d)
@@ -1632,6 +1670,8 @@ def make(d):
         _verb_forms_dossier(page)
     elif d["id"] == "sentence-communication":
         _sentence_communication_dossier(page)
+    elif d["id"] == "four-skills":
+        _four_skills_dossier(page)
     return page
 
 
