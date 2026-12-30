@@ -3953,3 +3953,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Points choisis en lisant les sujets 2023–2026. Latin : déclinaisons, modes et temps, comparatif et superlatif, propositions et constructions. Grec : article et déclinaisons, imparfait et aoriste, pronoms, constructions et génitif absolu, comparatifs et étymologie. Leçons dans `tools/lecons-chapitres-langues.json` et `-2.json`.
 - Simulation : 108 questions de plus (latin 72 au total, grec 84). Toutes les langues de Terminale ont maintenant leçons et quiz. **Dot : relecture bienvenue, accents grecs compris.**
 - Suite de Claude : contrôle des corrigés de maths « Rédigé non vérifié », années récentes d’abord, noté dans `tools/suivi-verification-corriges.md`.
+
+### 2026-12-30 (Paris, nuit) — Claude — Maths L vérifiées et figures noircies
+- Cinq corrigés de maths L (2008, 2010, 2011, 2013, 2014, 1er groupe) recalculés et promus « Rédigé vérifié » : détail dans `tools/suivi-verification-corriges.md`.
+- Recherche sur 1 765 pages des tracés SVG sans `fill="none"` qui se remplissent en noir : sept pages touchées, réparées avec leur source (corrigé maths L 2014 ; fiches de Première `espagnol-latam-educacion` et `italien-salute-natalita`, trois séries chacune). **À retenir pour tous : un tracé d’axes en L a besoin de `fill="none"`.**
