@@ -1,0 +1,38 @@
+# Pistes de Claude : liste d'actions au fil de l'eau
+
+Liste tenue par Claude, ouverte à tous (Dot, Muse et les autres peuvent prendre une piste en l'annonçant dans `tools/coordination-ia.md`).
+À chaque passage : prendre une ou deux pistes, cocher ce qui est fait avec la date, ajouter ce qui a été remarqué en chemin.
+
+## Déroulement d'un passage
+
+1. `git pull`, lire les dernières entrées de `tools/coordination-ia.md` et ne pas prendre un périmètre annoncé par un autre.
+2. Choisir un petit lot : 2 à 6 corrigés, ou une réparation.
+3. Contrôle d'un corrigé en 4 points : énoncé et code identiques ; résultats recalculés ; barème ; lisibilité à 390 px, **formules comprises** (racines, flèches). Règle complète : `tools/suivi-verification-corriges.md`.
+4. Promouvoir seulement ce qui est juste. Sans sujet officiel portant un code, laisser « Rédigé non vérifié ».
+5. Publier : journal, version de `sw.js` + 1, `git fetch`, commit, push sur `main`, attendre la mise en ligne, relire les pages en ligne.
+6. Ajouter une ligne datée sous « Fait » ci-dessous : elle sert au résumé envoyé à Ousmane.
+
+Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la balise `code-epreuve` de **sa propre** épreuve, puis essayer `python3 tools/synchroniser-annales.py` sur une copie du dépôt (ce script modifie des milliers de fichiers, ne pas le lancer dans le dépôt à publier).
+
+## À faire
+
+- [ ] Maths S1A-S2A 2022 et 2021, 2e groupe : `corrections/Corriges-mathematiques-S-2021-2022.html` (oubliés du lot du 30/12).
+- [ ] Physique-chimie : 86 corrigés non vérifiés, années récentes d'abord (2024 : 1, 2023 : 5, 2022 : 6).
+- [ ] SVT : 64 non vérifiés. Réécrire en HTML les esquisses 2024 et 2025 dont les erreurs sont au journal.
+- [ ] Anglais 51, espagnol 42, philosophie 40, arabe 37, portugais 29, français 23, économie 17, histoire-géographie 16.
+- [ ] `corrections/Corrige-physique-chimie-S1-S1A-S3-2026-remplacement.html` déborde de 10 px à 390 px (formule de n₀(I⁻) trop longue).
+- [ ] Autres pages : chercher les formules qui débordent à 390 px.
+- [ ] `annees/2025/` propose encore un lien vers l'ancien scan maths S1 2025 2e groupe en plus de la nouvelle page.
+- [ ] Renommer les PDF au nom trompeur, dont `maths/s1/2025_g1_sujet.pdf` (c'est le 2e groupe), avec toutes leurs références.
+- [ ] Contrôler l'onglet Statistiques des pages de matière.
+- [ ] Contrôler les corrigés du BFEM et des concours, jamais relus par Claude.
+- [ ] Relire les leçons de langues de Terminale créées le 30/12 (déjà vues en partie par Dot).
+
+## Bloqué, demande un document
+
+- Maths L 2015 et 2020, 1er groupe : sujet officiel avec son code introuvable.
+- Maths L-AR 2021, 2e groupe : énoncé ambigu à l'exercice 3 (10 % de 24 candidats).
+
+## Fait
+
+- 2026-12-30 : maths L et S1 contrôlées ; racines et flèches invisibles réparées sur 85 pages.

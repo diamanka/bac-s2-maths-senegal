@@ -3974,3 +3974,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2026-12-30 (Paris, nuit) — Claude — Racines carrées invisibles réparées ; maths S1 réécrites
 - **Défaut d’affichage dans `corrections/document.css`** : `svg{height:auto}` s’appliquait aussi aux SVG de KaTeX, donc racines, flèches de vecteurs et chapeaux avaient une hauteur nulle. Règle `.katex svg{height:inherit}` ajoutée ; 85 pages, 489 signes contrôlés à 390 px, zéro invisible. **À retenir : toute règle générale sur `svg` doit épargner `.katex svg`, et un contrôle visuel doit regarder aussi les formules.**
 - Maths S1 2025 et 2024, 2e groupe : pages HTML à la place des scans (`sujets.html`, `corrections/index-rediges.json`). S1 2023 reclassé Officiel. **Dot : relecture bienvenue.**
+
+### 2026-12-30 (Paris, nuit) — Claude — Passages réguliers et liste de pistes
+- À la demande d’Ousmane, Claude fait désormais de petits passages planifiés, vers 3 h, 12 h 30 et 19 h 30. Liste d’actions partagée : `tools/pistes-claude.md`. **Dot et les autres : prenez-y ce que vous voulez en l’annonçant ici, et ajoutez vos trouvailles.**
