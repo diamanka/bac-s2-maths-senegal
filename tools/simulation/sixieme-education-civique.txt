@@ -1,0 +1,997 @@
+# Quiz de la page simulation/ – Sixième, éducation civique. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id sixieme-civique
+@classe Sixième
+@matiere Éducation civique
+
+@chapitre famille | La famille | fiches/sixieme-education-civique/famille.html | fiches/sixieme-education-civique/famille.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formes | Les formes de famille | 1. Les formes de famille
+@notion fonctions | Les fonctions | 2. Les fonctions
+@notion evolution | L’évolution | 3. Évolution et problèmes
+@notion droits | Droits et devoirs | 4. Droits et devoirs
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 formes | Une famille avec le père, la mère et les enfants est :
++ une famille conjugale
+- une famille élargie | Elle compte aussi grands-parents, oncles…
+- une famille monoparentale | Il n’y a qu’un parent.
+- une commune | C’est une collectivité.
+= On dit aussi nucléaire.
+
+? 1 retenir | Quel est un rôle de la famille ?
++ protéger et éduquer les enfants
+- faire les lois | Ce sont les députés.
+- juger les voleurs | C’est le tribunal.
+- diriger la région | C’est le gouverneur.
+= Et transmettre des valeurs.
+
+? 1 droits | Quel est un devoir de l’enfant dans sa famille ?
++ aider et respecter ses parents
+- gagner l’argent de la maison | Ce n’est pas son rôle.
+- quitter l’école | Il doit étudier.
+- commander les adultes | Il doit les respecter.
+= Et étudier.
+
+? 1 droits | Quel est un devoir des parents ?
++ prendre soin de leurs enfants
+- les laisser sans école | L’école est obligatoire.
+- les frapper | L’enfant est protégé.
+- les oublier | Ils en sont responsables.
+= Nourrir, soigner, instruire.
+
+? 2 formes | Grands-parents, oncles et cousins vivent ensemble. C’est une famille :
++ élargie
+- conjugale | Elle ne compte que parents et enfants.
+- monoparentale | Il n’y a qu’un parent.
+- sans enfants | Il y a des cousins.
+= Plusieurs générations.
+
+? 2 formes | Un seul parent élève les enfants. C’est une famille :
++ monoparentale
+- élargie | Elle compte plusieurs générations.
+- recomposée | Le parent aurait un nouveau conjoint.
+- royale | Ce n’est pas le sens.
+= Mono : un seul.
+
+? 2 evolution | Qu’est-ce qui change dans les familles aujourd’hui ?
++ elles sont souvent plus petites en ville
+- elles n’existent plus | Elles changent de forme.
+- elles vivent toutes au champ | Beaucoup vivent en ville.
+- elles n’ont plus de rôle | Elles protègent toujours.
+= La famille évolue.
+
+? 2 evolution | Quel problème peut naître quand chacun regarde son écran ?
++ on se parle moins
+- on grandit moins vite | Ce n’est pas prouvé ici.
+- la maison rétrécit | Cela n’a pas de lien.
+- on oublie son nom | Cela n’a pas de lien.
+= Le dialogue est important.
+
+? 2 fonctions | Un grand-père raconte l’histoire du village. Quelle fonction est-ce ?
++ transmettre
+- nourrir | Il donne un savoir.
+- soigner | Il donne un savoir.
+- punir | Il donne un savoir.
+= La famille transmet la culture.
+
+? 2 droits | Quel numéro gratuit peut appeler un enfant victime de violence ?
+N 116
+= C’est le centre Ginddi.
+
+? 3 pieges | « La seule vraie famille, c’est un père, une mère et des enfants. » Est-ce exact ?
++ non, il existe plusieurs formes de famille
+- oui, toujours | Il y a des familles élargies, monoparentales…
+- oui, au Sénégal | Il y en a plusieurs formes ici aussi.
+- non, il n’y a pas de famille | Elles existent, sous plusieurs formes.
+= L’important est la protection et l’affection.
+
+? 3 pieges | Une fille reste à la maison pour travailler au lieu d’aller à l’école. Est-ce une aide normale ?
++ non, elle a droit à l’école
+- oui, c’est toujours normal | Aider ne remplace pas l’école.
+- oui, car c’est une fille | Filles et garçons ont les mêmes droits.
+- oui, si elle est jeune | L’école est obligatoire de 6 à 16 ans.
+= On aide après l’école.
+
+@chapitre ecole | L’école | fiches/sixieme-education-civique/ecole.html | fiches/sixieme-education-civique/ecole.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion roles | Qui fait quoi ? | 1. Qui fait quoi ?
+@notion reglement | Le règlement | 2. Le règlement
+@notion reussir | Réussir sa 6e | 3. Réussir son entrée en 6e
+@notion elire | Élire son responsable | 4. Élire son responsable
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 roles | Qui dirige le collège ?
++ le principal
+- le maire | Il dirige la commune.
+- le responsable de classe | C’est un élève élu.
+- le gardien | Il surveille l’entrée.
+= Avec une équipe.
+
+? 1 reussir | Quand prépare-t-on son sac ?
++ la veille
+- à la récréation | Il est trop tard.
+- jamais | Il manquerait des cahiers.
+- pendant le cours | Il est trop tard.
+= On regarde l’emploi du temps.
+
+? 1 reglement | Que demande le règlement ?
++ d’être à l’heure
+- de courir dans les classes | C’est dangereux.
+- de crier | On gêne les autres.
+- d’écrire sur les tables | On les abîme.
+= Et de respecter chacun.
+
+? 1 elire | Comment choisit-on le responsable de classe ?
++ par un vote des élèves
+- par la force | On vote.
+- par la taille | On vote.
+- par l’argent | On vote.
+= C’est la démocratie en classe.
+
+? 2 retenir | De quel âge à quel âge l’école est-elle obligatoire au Sénégal ?
++ de 6 à 16 ans
+- de 2 à 5 ans | La loi dit 6 à 16 ans.
+- de 16 à 20 ans | La loi dit 6 à 16 ans.
+- de 6 à 8 ans | La loi dit 6 à 16 ans.
+= Loi de 2004.
+
+? 2 roles | Qui s’occupe des absences et de la discipline ?
++ le surveillant général
+- le professeur de dessin | Il enseigne.
+- le maire | Il dirige la commune.
+- le facteur | Il porte le courrier.
+= Il veille au bon ordre.
+
+? 2 roles | Que fait le professeur principal ?
++ il suit une classe en particulier
+- il dirige le collège | C’est le principal.
+- il nettoie la cour | Ce n’est pas son rôle.
+- il vend des livres | Ce n’est pas son rôle.
+= Professeur principal ≠ principal.
+
+? 2 reglement | Comment doit être une sanction ?
++ juste et expliquée
+- humiliante | C’est interdit.
+- violente | C’est interdit.
+- secrète | L’élève doit comprendre.
+= Les coups sont interdits.
+
+? 2 elire | Pourquoi le vote est-il secret ?
++ pour que chacun choisisse librement
+- pour tricher | C’est le contraire.
+- pour aller plus vite | La raison est la liberté.
+- par jeu | La raison est la liberté.
+= Personne ne fait pression.
+
+? 2 reussir | Vous n’avez pas compris une leçon. Que faire ?
++ poser une question
+- se taire | On ne progresse pas.
+- quitter la classe | On manque la suite.
+- copier | On ne comprend pas mieux.
+= Demander est une qualité.
+
+? 3 pieges | Le responsable de classe peut-il punir ses camarades ?
++ non, il les représente
+- oui, il est leur chef | Il porte leur parole.
+- oui, s’il est fort | Il porte leur parole.
+- oui, le vendredi | Il porte leur parole.
+= Il fait le lien avec les adultes.
+
+? 3 pieges | Un élève casse une chaise de la classe. À qui fait-il du tort ?
++ à tous
+- à personne | La chaise est payée par tous.
+- à lui seul | Un autre n’aura pas de chaise.
+- au voisin de l’école | La chaise sert à tous les élèves.
+= C’est un bien commun.
+
+@chapitre quartier | Le quartier et le village | fiches/sixieme-education-civique/quartier-village.html | fiches/sixieme-education-civique/quartier-village.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion responsables | Les responsables | 1. Les responsables
+@notion voisinage | Le voisinage | 2. Le voisinage
+@notion conflit | Régler un conflit | 3. Régler un conflit
+@notion projet | Un projet | 4. Un projet de quartier
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 voisinage | Vous faites une fête. Que faire pour les voisins ?
++ les prévenir et baisser le son le soir
+- mettre la musique très fort toute la nuit | On les empêche de dormir.
+- jeter les restes devant leur porte | On les gêne.
+- les insulter | On les blesse.
+= Vivre ensemble, c’est se respecter.
+
+? 1 responsables | Qui est à la tête du village ?
++ le chef de village
+- le gouverneur | Il dirige la région.
+- le président | Il dirige le pays.
+- le juge | Il rend la justice.
+= Il informe et concilie.
+
+? 1 retenir | Que veut dire ASC ?
++ association sportive et culturelle
+- école secondaire du centre | Il s’agit d’une association.
+- agence de sécurité | Il s’agit d’une association.
+- atelier de couture | Il s’agit d’une association.
+= Elle organise du sport et du nettoyage.
+
+? 1 voisinage | Un voisin est en deuil. Que fait-on ?
++ on va le soutenir
+- on met de la musique | On le blesse.
+- on l’ignore | L’entraide compte.
+- on se moque | On le blesse.
+= La solidarité du voisinage.
+
+? 2 responsables | Qui fait le lien entre le quartier et la mairie ?
++ le délégué de quartier
+- le professeur | Il enseigne.
+- le gendarme | Il assure la sécurité.
+- le commerçant | Il vend.
+= Il aide pour certains certificats.
+
+? 2 responsables | Que fait une badienou gokh ?
++ elle veille sur la santé des mères et des enfants
+- elle répare les routes | Ce n’est pas son rôle.
+- elle dirige la police | Ce n’est pas son rôle.
+- elle vend des terrains | Ce n’est pas son rôle.
+= La « marraine de quartier ».
+
+? 2 conflit | Deux voisins se disputent pour un mur. Que faire d’abord ?
++ se parler calmement
+- casser le mur | On aggrave le conflit.
+- se battre | On aggrave le conflit.
+- lancer une rumeur | On aggrave le conflit.
+= Puis demander l’aide d’un ancien ou du délégué.
+
+? 2 projet | Pour nettoyer une place, que faut-il préparer ?
++ une date, du matériel et des équipes
+- un discours seulement | Il faut agir.
+- rien du tout | Il faut s’organiser.
+- une punition | C’est une action volontaire.
+= Et demander l’autorisation.
+
+? 2 projet | Que faut-il faire après le nettoyage ?
++ veiller à garder la place propre
+- tout oublier | Elle se salit de nouveau.
+- remettre des ordures | On perd le travail.
+- interdire la place | Elle est à tous.
+= Sans suivi, tout recommence.
+
+? 2 retenir | Qu’est-ce que le vivre-ensemble ?
++ se respecter et s’entraider
+- faire tous la même chose | On peut être différent.
+- rester chacun chez soi | On se parle.
+- obéir au plus fort | Chacun a les mêmes droits.
+= Politesse, entraide, propreté, calme.
+
+? 3 pieges | On vous a volé un ballon et vous croyez savoir qui l’a pris. Que faire ?
++ en parler à un adulte
+- aller frapper cette personne | On ne se fait pas justice soi-même.
+- lui voler autre chose | On devient voleur aussi.
+- l’accuser dans tout le quartier | Vous n’êtes pas sûr.
+= On vérifie, sans violence.
+
+? 3 pieges | Vous recevez un message grave sur un voisin. Que faire ?
++ ne pas le partager sans vérifier
+- l’envoyer à tous | On peut détruire quelqu’un.
+- l’imprimer | On peut détruire quelqu’un.
+- ajouter des détails | On ment.
+= Une rumeur peut faire beaucoup de mal.
+
+@chapitre commune | La commune | fiches/sixieme-education-civique/commune.html | fiches/sixieme-education-civique/commune.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion histoire | Un peu d’histoire | 1. Un peu d’histoire
+@notion fonction | Le fonctionnement | 2. Le fonctionnement
+@notion budget | Le budget | 3. Le budget
+@notion participer | Participer | 4. Participer
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qui dirige la commune ?
++ le maire
+- le ministre | Il est au gouvernement.
+- le juge | Il rend la justice.
+- le professeur | Il enseigne.
+= Avec le conseil municipal.
+
+? 1 fonction | Qui élit les conseillers municipaux ?
++ les électeurs de la commune
+- le président | Ce sont les habitants qui votent.
+- les élèves | Il faut 18 ans pour voter.
+- les policiers seulement | Tous les électeurs votent.
+= C’est la démocratie locale.
+
+? 1 fonction | Qui peut célébrer un mariage à la mairie ?
++ le maire ou son adjoint
+- le chauffeur | Ce n’est pas son rôle.
+- le gardien | Ce n’est pas son rôle.
+- un élève | Ce n’est pas son rôle.
+= Il est officier d’état civil.
+
+? 1 participer | Comment participer à la vie de la commune ?
++ en assistant aux réunions
+- en cassant les lampadaires | On abîme un bien public.
+- en refusant de voter | On ne participe pas.
+- en salissant le marché | On nuit à tous.
+= Proposer, signaler, voter.
+
+? 2 retenir | Quelle ville faisait partie des quatre anciennes communes ?
++ Saint-Louis
+- Kolda | Elle n’en faisait pas partie.
+- Tambacounda | Elle n’en faisait pas partie.
+- Touba | Elle n’en faisait pas partie.
+= Avec Gorée, Rufisque et Dakar.
+
+? 2 histoire | Qui fut, en 1914, le premier député africain noir élu au Parlement français ?
++ Blaise Diagne
+- Lat Dior | Il était damel du Cayor.
+- Léopold Sédar Senghor | Il fut élu plus tard.
+- Cheikh Anta Diop | C’était un savant.
+= Il représentait les quatre communes.
+
+? 2 retenir | Pour combien d’années le conseil municipal est-il élu ?
+N 5
+= Puis on vote à nouveau.
+
+? 2 budget | Un budget est équilibré quand :
++ les recettes sont égales aux dépenses
+- les dépenses sont plus grandes | On manque d’argent.
+- il n’y a pas de recettes | On ne peut rien faire.
+- il est secret | Il est public.
+= C’est obligatoire pour la commune.
+
+? 2 fonction | Qui contrôle que les décisions de la commune respectent la loi ?
++ le préfet ou le sous-préfet
+- le commerçant | Ce n’est pas son rôle.
+- l’élève | Ce n’est pas son rôle.
+- le journaliste | Il informe.
+= Il représente l’État.
+
+? 2 budget | Laquelle est une recette de la commune ?
++ la taxe du marché
+- le salaire des agents | C’est une dépense.
+- la réparation d’une école | C’est une dépense.
+- l’achat d’un camion | C’est une dépense.
+= Recette : l’argent qui entre.
+
+? 3 pieges | Quelle est la différence entre le maire et le préfet ?
++ le maire est élu, le préfet est nommé
+- c’est la même personne | Ce sont deux fonctions.
+- le préfet est élu | Il est nommé par l’État.
+- le maire est nommé | Il est élu.
+= L’un représente les habitants, l’autre l’État.
+
+? 3 pieges | Un marchand paie sa taxe, mais on refuse de lui donner un reçu. Est-ce normal ?
++ non, il a droit à un reçu
+- oui, c’est toujours ainsi | Le reçu prouve le paiement.
+- oui, si la somme est petite | Le reçu est toujours dû.
+- oui, il doit payer deux fois | Le reçu évite cela.
+= Le reçu protège contre le vol.
+
+@chapitre arrondissement | De la commune d’arrondissement à la commune | fiches/sixieme-education-civique/commune-arrondissement.html | fiches/sixieme-education-civique/commune-arrondissement.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion dakar | Exemples à Dakar | 2. Exemples à Dakar
+@notion services | Les services | 3. Ce qu’elle fait
+@notion ville | Commune et ville | 4. Commune et ville
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 dakar | Laquelle est une commune de la ville de Dakar ?
++ Yoff
+- Kolda | C’est une autre région.
+- Matam | C’est une autre région.
+- Podor | C’est une autre région.
+= Comme Médina, Ngor, Ouakam.
+
+? 1 services | Où va-t-on chercher un acte de naissance ?
++ à la mairie de la commune
+- à la gendarmerie | Ce n’est pas son rôle.
+- à la poste | Ce n’est pas son rôle.
+- au stade | Ce n’est pas son rôle.
+= Au service de l’état civil.
+
+? 1 services | Qui s’occupe de l’éclairage des petites rues ?
++ la commune
+- l’école | Elle enseigne.
+- le tribunal | Il rend la justice.
+- l’hôpital | Il soigne.
+= C’est la voirie.
+
+? 1 retenir | Pourquoi a-t-on créé des mairies plus petites dans les grandes villes ?
++ pour être plus près des habitants
+- pour décorer la ville | Le but est de mieux servir.
+- pour fermer les écoles | Le but est de mieux servir.
+- pour faire des courses | Le but est de mieux servir.
+= Une grande ville est difficile à gérer seule.
+
+? 2 retenir | En quelle année ont été créées les communes d’arrondissement ?
+N 1996
+= Dans de très grandes villes comme Dakar.
+
+? 2 retenir | Qu’a changé la loi de 2013 pour elles ?
++ elles sont devenues de vraies communes
+- elles ont disparu avec leurs habitants | Elles ont changé de statut.
+- elles sont devenues des régions | Elles sont devenues des communes.
+- rien | Leur statut a changé.
+= C’est l’Acte III de la décentralisation.
+
+? 2 retenir | Combien de communes compte la ville de Dakar ?
+N 19
+= Chacune a son maire.
+
+? 2 ville | De quoi s’occupe la ville, au-dessus des communes ?
++ des grands équipements utiles à toutes
+- de chaque petite rue | C’est la commune.
+- des devoirs des élèves | C’est l’école.
+- de l’armée | C’est l’État.
+= La commune s’occupe du quotidien.
+
+? 2 services | Lequel est un équipement de la commune ?
++ un marché
+- un ministère | Il est à l’État.
+- une ambassade | Elle est à un pays étranger.
+- un porte-avions | Il est à l’armée.
+= Aussi un stade, une crèche.
+
+? 2 retenir | Comment sont choisis les responsables de ces communes ?
++ ils sont élus
+- ils sont tirés au sort | Les habitants votent.
+- ils sont nommés par un juge | Les habitants votent.
+- ils achètent leur place | Les habitants votent.
+= Un maire et un conseil.
+
+? 3 pieges | Un vieux livre parle de « commune d’arrondissement ». Que faut-il savoir ?
++ ce nom a changé avec la loi de 2013
+- le livre ment | Il est ancien.
+- il parle d’un autre pays | Il est ancien.
+- rien n’a changé | Elles sont devenues des communes.
+= Il faut regarder la date d’un livre.
+
+? 3 pieges | Qui administre un arrondissement ?
++ un sous-préfet
+- un maire | Il dirige une commune.
+- un député | Il vote les lois.
+- un ministre | Il est au gouvernement.
+= Il est nommé par l’État.
+
+@chapitre citoyennete | Le citoyen | fiches/sixieme-education-civique/citoyennete.html | fiches/sixieme-education-civique/citoyennete.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Nationalité et citoyenneté | 1. Nationalité et citoyenneté
+@notion ancien | Un mot ancien | 2. Un mot ancien
+@notion etatcivil | L’état civil | 3. L’état civil
+@notion qualites | Les qualités | 4. Les qualités du citoyen
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce qu’un citoyen ?
++ une personne qui a des droits et des devoirs dans son État
+- une personne riche | L’argent ne compte pas.
+- une personne qui vit en ville | On peut vivre au village.
+- un étranger de passage | Il a une autre nationalité.
+= Droits et devoirs ensemble.
+
+? 1 retenir | À quel âge vote-t-on au Sénégal ?
+N 18
+= À la majorité.
+
+? 1 qualites | Quelle est une qualité du citoyen ?
++ la tolérance
+- la paresse | Elle n’aide personne.
+- la triche | Elle est contraire au civisme.
+- la violence | Elle détruit la paix.
+= Avec la solidarité et l’esprit critique.
+
+? 1 etatcivil | Quel est le premier papier d’une personne ?
++ l’acte de naissance
+- la carte d’électeur | Il faut 18 ans.
+- le passeport | Il demande l’acte de naissance.
+- le permis de conduire | Il demande l’âge et un examen.
+= Il ouvre la porte aux autres.
+
+? 2 mots | Un étranger vit au Sénégal. Ses droits humains sont-ils protégés ?
++ oui
+- non | Les droits humains sont pour tous.
+- seulement le jour | Ils sont permanents.
+- seulement s’il est riche | Ils sont pour tous.
+= Vie, école, justice.
+
+? 2 ancien | À Athènes, dans l’Antiquité, qui était citoyen ?
++ des hommes libres seulement
+- tout le monde | Les femmes et les esclaves étaient exclus.
+- les femmes seulement | Elles étaient exclues.
+- les enfants | Ils étaient exclus.
+= La citoyenneté s’est élargie peu à peu.
+
+? 2 ancien | Depuis quelle année les femmes votent-elles au Sénégal ?
+N 1945
+= Aujourd’hui, femmes et hommes ont les mêmes droits politiques.
+
+? 2 qualites | Que veut dire « esprit critique » ?
++ réfléchir et vérifier avant de croire
+- critiquer tout le monde | Il s’agit de réfléchir.
+- croire tout ce qu’on lit | C’est le contraire.
+- ne jamais parler | Il s’agit de réfléchir.
+= Quelle est la source ?
+
+? 2 etatcivil | Sans acte de naissance, que peut-il se passer à l’école ?
++ des difficultés pour passer un examen
+- de meilleures notes | Il n’y a pas de lien.
+- une bourse automatique | Il faut des papiers.
+- rien du tout | Les examens le demandent.
+= Par exemple pour le CFEE ou le BFEM.
+
+? 2 retenir | Un enfant est-il déjà un citoyen ?
++ oui, il apprend et participe à sa manière
+- non, il n’a aucun droit | Il a des droits.
+- oui, et il peut voter | Il faut 18 ans.
+- non, il ne doit pas respecter la loi | Il doit la respecter.
+= À l’école, il vote pour son responsable.
+
+? 3 pieges | On propose 2 000 F à un électeur pour voter. Que doit-il faire ?
++ refuser : un vote ne se vend pas
+- accepter | C’est interdit.
+- demander plus | C’est interdit.
+- voter deux fois | C’est interdit.
+= Le vote est libre et secret.
+
+? 3 pieges | « J’ai 12 ans, donc la loi n’est pas pour moi. » Est-ce exact ?
++ non, un mineur doit aussi respecter la loi
+- oui, elle est pour les adultes | Elle est pour tous.
+- oui, jusqu’à 18 ans | Elle est pour tous.
+- oui, à l’école | Elle est pour tous.
+= Elle le protège aussi.
+
+@chapitre droits | Droits et devoirs | fiches/sixieme-education-civique/droits-devoirs.html | fiches/sixieme-education-civique/droits-devoirs.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion tableau | Droit et devoir | 1. Tableau
+@notion enfant | Les droits de l’enfant | 2. Les droits de l’enfant
+@notion recours | Un droit non respecté | 3. Si un droit n’est pas respecté
+@notion bien | Le bien public | 4. L’impôt et le bien public
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce qu’un devoir ?
++ ce que je dois faire
+- ce que je peux exiger | C’est un droit.
+- ce que je préfère | Ce n’est pas un choix.
+- ce que je refuse | Ce n’est pas un choix.
+= Droit : ce que je peux faire ou exiger.
+
+? 1 enfant | Lequel est un droit de l’enfant ?
++ être soigné
+- payer l’impôt sur le revenu | Il n’a pas de revenu.
+- travailler la nuit | C’est interdit.
+- conduire un camion | C’est interdit.
+= Et aller à l’école, jouer, donner son avis.
+
+? 1 tableau | J’ai droit à l’école. Quel devoir va avec ?
++ venir en classe et travailler
+- dormir en cours | On ne profite pas de son droit.
+- gêner les autres | Ils ont le même droit.
+- arriver en retard | On perd du temps.
+= À chaque droit, un devoir.
+
+? 1 recours | Un droit de l’enfant n’est pas respecté. Que faire ?
++ parler à un adulte de confiance
+- se taire | Rien ne change.
+- se venger | On crée un autre mal.
+- attendre 18 ans | On peut agir tout de suite.
+= Ou appeler le 116.
+
+? 2 tableau | J’ai droit à la parole. Quel est mon devoir ?
++ ne pas insulter
+- crier plus fort | Il faut respecter les autres.
+- mentir | Il faut dire vrai.
+- empêcher les autres de parler | Ils ont le même droit.
+= Dire vrai et respecter.
+
+? 2 retenir | « Ma liberté s’arrête où commence celle des autres. » Que veut dire cette phrase ?
++ je peux agir sans nuire aux autres
+- je n’ai pas de liberté | J’en ai une, avec des limites.
+- je fais tout ce que je veux | Il y a une limite.
+- les autres n’ont pas de droits | Ils ont les mêmes.
+= Exemple : écouter de la musique sans gêner.
+
+? 2 retenir | En quelle année a été adoptée la Déclaration universelle des droits de l’homme ?
+N 1948
+= Par l’ONU.
+
+? 2 enfant | Que veut dire « l’intérêt supérieur de l’enfant » ?
++ on choisit d’abord ce qui est bon pour lui
+- l’enfant commande | On cherche son bien.
+- l’enfant est meilleur que tous | On cherche son bien.
+- l’enfant reçoit de l’argent | On cherche son bien.
+= Un grand principe de la Convention.
+
+? 2 bien | Qui paie la réparation d’une table cassée au collège ?
++ tous, par l’impôt
+- personne | Elle coûte de l’argent.
+- la chance | Elle coûte de l’argent.
+- la table | Elle coûte de l’argent.
+= Protéger, c’est économiser.
+
+? 2 tableau | J’ai droit à un environnement sain. Quel devoir va avec ?
++ ne pas polluer
+- brûler des pneus | On pollue l’air.
+- jeter dans la mer | On pollue l’eau.
+- couper les arbres | On abîme le milieu.
+= Chacun agit.
+
+? 3 pieges | « Je veux mes droits, mais pas de devoirs. » Que répondre ?
++ les deux vont ensemble
+- c’est juste | Sans devoirs, les droits des autres disparaissent.
+- les devoirs sont pour les pauvres | Ils sont pour tous.
+- les droits n’existent pas | Ils sont dans la loi.
+= Mon devoir protège le droit de l’autre.
+
+? 3 pieges | Une fille et un garçon ont-ils les mêmes droits à l’école ?
++ oui
+- non, le garçon passe d’abord | La loi dit l’égalité.
+- non, la fille en a moins | La loi dit l’égalité.
+- seulement au primaire | L’égalité vaut partout.
+= Les droits ne dépendent pas du sexe.
+
+@chapitre nation | La nation | fiches/sixieme-education-civique/nation.html | fiches/sixieme-education-civique/nation.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion symboles | Les symboles | 1. Les symboles
+@notion unit | Ce qui unit | 2. Ce qui unit
+@notion etat | Nation et État | 3. Nation et État
+@notion respect | Respecter les symboles | 4. Respecter les symboles
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 symboles | Quelles sont les couleurs du drapeau du Sénégal ?
++ vert, or et rouge
+- bleu, blanc et rouge | C’est la France.
+- vert, blanc et orange | Ce n’est pas le Sénégal.
+- noir et jaune | Ce n’est pas le Sénégal.
+= Avec une étoile verte.
+
+? 1 retenir | Quand est la fête nationale du Sénégal ?
++ le 4 avril
+- le 14 juillet | C’est celle de la France.
+- le 1er mai | C’est la fête du Travail.
+- le 25 décembre | C’est Noël.
+= La fête de l’Indépendance.
+
+? 1 symboles | Quel animal est un symbole du Sénégal ?
++ le lion
+- le coq | C’est un symbole de la France.
+- l’aigle | Ce n’est pas le symbole.
+- l’éléphant | Ce n’est pas le symbole.
+= Les footballeurs sont « les Lions ».
+
+? 1 respect | Que fait-on quand on joue l’hymne ?
++ on se lève
+- on parle fort | On montre du respect.
+- on court | On montre du respect.
+- on mange | On montre du respect.
+= Et on se tait.
+
+? 2 symboles | Qui a écrit les paroles de l’hymne du Sénégal ?
++ Léopold Sédar Senghor
+- Herbert Pepper | Il a écrit la musique.
+- Lat Dior | Il a vécu bien avant.
+- Blaise Diagne | Il était mort en 1960.
+= La musique est de Herbert Pepper.
+
+? 2 retenir | Quelle est la devise du Sénégal ?
++ Un Peuple – Un But – Une Foi
+- Liberté, Égalité, Fraternité | C’est celle de la France.
+- Unité et Progrès | Ce n’est pas la nôtre.
+- Paix et Travail | Ce n’est pas la nôtre.
+= Un appel à l’unité.
+
+? 2 retenir | Qu’est-ce qu’une nation ?
++ des personnes qui veulent vivre ensemble
+- une famille | Elle est bien plus grande.
+- un bâtiment | C’est une communauté.
+- une équipe de sport | C’est une communauté bien plus grande.
+= Une histoire, un territoire, une volonté.
+
+? 2 etat | Lequel fait partie de l’État ?
++ le gouvernement
+- le marché | C’est un lieu de commerce.
+- une équipe de quartier | C’est une association.
+- une famille | C’est un groupe privé.
+= Avec les lois, l’armée, la justice.
+
+? 2 etat | En quelle année le Sénégal est-il devenu indépendant ?
+N 1960
+= Après la rupture de la Fédération du Mali, le 20 août 1960.
+
+? 2 unit | Quelle est la langue officielle du Sénégal ?
++ le français
+- le wolof | Il est très parlé et langue nationale.
+- le pulaar | C’est une langue nationale.
+- l’anglais | On l’apprend à l’école.
+= Il y a aussi des langues nationales.
+
+? 3 pieges | Nation et ethnie, est-ce la même chose ?
++ non, une nation peut réunir plusieurs ethnies
+- oui | La nation sénégalaise en réunit plusieurs.
+- oui, au Sénégal | Elle en réunit plusieurs.
+- non, une ethnie est un pays | Un pays est un État.
+= C’est notre richesse.
+
+? 3 pieges | « J’aime mon pays, donc je méprise les autres. » Qu’en penser ?
++ on peut aimer son pays et respecter les autres
+- c’est cela, aimer son pays | Le mépris n’est pas l’amour.
+- c’est obligatoire | Le respect est la règle.
+- c’est vrai au football | Même là, on respecte l’adversaire.
+= Aimer n’est pas mépriser.
+
+@chapitre patrie | La patrie et le patriotisme | fiches/sixieme-education-civique/patrie-patriotisme.html | fiches/sixieme-education-civique/patrie-patriotisme.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formes | Le patriotisme au quotidien | 1. Les formes du patriotisme
+@notion figures | Des figures | 2. Des figures
+@notion ouverture | S’ouvrir aux autres | 3. Patriotisme et ouverture
+@notion diaspora | La diaspora | 4. La diaspora
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce que le patriotisme ?
++ l’amour de son pays, montré par des actes
+- la haine des étrangers | C’est la xénophobie.
+- un parti politique | C’est un sentiment et des actes.
+- un sport | C’est un sentiment et des actes.
+= Aimer et agir.
+
+? 1 formes | Quel élève est patriote ?
++ celui qui étudie bien et protège l’école
+- celui qui casse les vitres | Il abîme un bien public.
+- celui qui triche | Il trompe les autres.
+- celui qui crie le plus fort | Les actes comptent.
+= Des gestes de chaque jour.
+
+? 1 formes | Quel geste aide notre pays ?
++ planter un arbre
+- brûler un arbre | On détruit.
+- gaspiller l’eau | On perd une richesse.
+- jeter des sachets | On pollue.
+= Et économiser l’eau.
+
+? 1 figures | Qui était Lat Dior ?
++ un damel du Cayor
+- un footballeur | C’était un roi.
+- un écrivain | C’était un roi.
+- un maire de Dakar | C’était un roi.
+= Il a résisté à la colonisation.
+
+? 2 figures | Qui était Aline Sitoé Diatta ?
++ une résistante de Casamance
+- une reine du Walo | C’est Ndaté Yalla.
+- une ministre | Elle a vécu à l’époque coloniale.
+- une chanteuse | Elle a résisté aux réquisitions.
+= Elle a refusé les réquisitions coloniales.
+
+? 2 figures | Qui a dirigé la résistance du Walo en 1855 ?
++ Ndaté Yalla
+- Aline Sitoé Diatta | Elle a vécu au 20e siècle.
+- Lat Dior | Il était au Cayor.
+- Mamadou Lamine Dramé | Il était à l’est.
+= Dernière grande reine du Walo.
+
+? 2 figures | Pourquoi Lat Dior s’opposait-il au chemin de fer ?
++ il servait la conquête coloniale
+- il faisait trop de bruit | La raison était politique.
+- il était trop cher pour lui | La raison était politique.
+- il n’aimait pas voyager | La raison était politique.
+= Il défendait son royaume.
+
+? 2 diaspora | Qu’est-ce que la diaspora sénégalaise ?
++ les Sénégalais qui vivent à l’étranger
+- les étrangers au Sénégal | C’est l’inverse.
+- les habitants de Dakar | Ils vivent au pays.
+- les élèves de 6e | Ils vivent au pays.
+= Elle aide les familles et investit.
+
+? 2 ouverture | Qu’est-ce que la xénophobie ?
++ la haine des étrangers
+- l’amour du pays | C’est le patriotisme.
+- la peur du noir | Ce n’est pas le sens.
+- le goût des voyages | C’est presque le contraire.
+= Elle est contraire au patriotisme.
+
+? 2 ouverture | Quelle organisation réunit des pays d’Afrique de l’Ouest ?
++ la CEDEAO
+- l’ASC | Elle est dans le quartier.
+- l’UNICEF | Elle aide les enfants du monde.
+- la FIFA | Elle s’occupe du football.
+= Coopérer, c’est aussi aimer son pays.
+
+? 3 pieges | Quelqu’un chante l’hymne puis jette ses ordures dans la rue. Est-il vraiment patriote ?
++ non, l’amour du pays se montre par des actes
+- oui, il a chanté | Les actes comptent.
+- oui, c’est suffisant | Il salit son pays.
+- oui, s’il chante bien | Les actes comptent.
+= Les paroles ne suffisent pas.
+
+? 3 ouverture | Un citoyen critique honnêtement un problème du pays et propose une solution. Est-il patriote ?
++ oui, il veut améliorer son pays
+- non, il faut toujours se taire | Une critique honnête aide.
+- non, il est contre son pays | Il propose une solution.
+- non, seuls les élus peuvent parler | Chacun a le droit de s’exprimer.
+= Critiquer pour améliorer.
+
+@chapitre unite | L’unité nationale | fiches/sixieme-education-civique/unite-nationale.html | fiches/sixieme-education-civique/unite-nationale.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion diversite | La diversité | 1. La diversité
+@notion renforce | Ce qui renforce l’unité | 2. Ce qui renforce l’unité
+@notion reponse | Répondre à une parole blessante | 3. Répondre à une parole blessante
+@notion cousinage | Le cousinage | 4. Le cousinage à plaisanterie
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 renforce | Qu’est-ce qui réunit les Sénégalais un jour de match ?
++ l’équipe nationale
+- la pluie | Ce n’est pas le lien.
+- le prix du riz | Ce n’est pas le lien.
+- la nuit | Ce n’est pas le lien.
+= Tous derrière les Lions.
+
+? 1 retenir | Que garantit la Constitution ?
++ l’égalité de tous
+- la richesse de tous | Elle garantit l’égalité devant la loi.
+- la même religion pour tous | Chacun est libre.
+- la même langue à la maison | Chacun est libre.
+= Sans distinction d’origine, de sexe ou de religion.
+
+? 1 cousinage | Dans le cousinage à plaisanterie, on :
++ se taquine sans se fâcher
+- se bat | C’est un jeu amical.
+- s’insulte gravement | On ne doit pas humilier.
+- ne se parle plus | On rit ensemble.
+= Il rapproche les gens.
+
+? 1 reponse | Un camarade se moque de l’origine d’un autre. Que dire ?
++ « Ce mot blesse. »
+- « Continue ! » | On encourage le mal.
+- « Moi aussi je vais l’insulter. » | On aggrave.
+- rien, et rire | On encourage le mal.
+= On peut réagir avec calme.
+
+? 2 retenir | Que veut dire « laïcité » ?
++ l’État respecte toutes les croyances
+- les religions sont interdites | Chacun est libre de croire.
+- une seule religion est permise | Toutes sont respectées.
+- l’école est fermée | Ce n’est pas le sens.
+= Chacun croit, ou non, librement.
+
+? 2 cousinage | Quels peuples sont souvent cités comme cousins à plaisanterie ?
++ les Sérères et les Diolas
+- les Français et les Anglais | Il s’agit d’une tradition d’ici.
+- les Romains et les Grecs | Il s’agit d’une tradition d’ici.
+- les Lébous et les Chinois | Ce n’est pas la tradition.
+= Aussi entre noms, comme Ndiaye et Diop.
+
+? 2 diversite | Où vivent aujourd’hui les différentes populations du Sénégal ?
++ dans toutes les régions
+- chacune dans une seule région | On voyage, on se marie, on travaille partout.
+- seulement à Dakar | Elles sont partout.
+- seulement au village | Elles sont partout.
+= Les foyers anciens se sont mélangés.
+
+? 2 diversite | Quelle région ancienne est un foyer peul du sud du pays ?
++ le Fouladou
+- le Cayor | C’est un foyer wolof.
+- le Sine | C’est un foyer sérère.
+- Bakel | C’est un foyer soninké.
+= Autour de Kolda.
+
+? 2 retenir | Lequel menace l’unité ?
++ la rumeur qui accuse un groupe
+- le mariage entre familles | Il rapproche.
+- le sport | Il rapproche.
+- l’école | Elle rapproche.
+= Avec le tribalisme et l’intolérance.
+
+? 2 renforce | Pourquoi enseigner plusieurs langues du pays ?
++ pour respecter chaque culture
+- pour séparer les élèves | Le but est de les réunir.
+- pour oublier le français | On apprend les deux.
+- pour perdre du temps | Le but est le respect.
+= Plus de vingt langues sont parlées.
+
+? 3 pieges | « Cette région n’est qu’à un seul groupe. » Que répondre ?
++ non, tout citoyen peut y vivre
+- oui, les autres doivent partir | Chaque citoyen est chez lui partout.
+- oui, c’est écrit dans la loi | La Constitution dit l’égalité.
+- oui, pour les fêtes | Chaque citoyen est chez lui partout.
+= Le pays est à tous.
+
+? 3 pieges | On vous envoie un message de haine « pour rire ». Que faire ?
++ ne pas le partager
+- l’envoyer à la classe | On répand la haine.
+- en écrire un autre | On répand la haine.
+- le lire en public | On répand la haine.
+= Une haine partagée fait du mal, même « pour rire ».
+
+@chapitre securite | Sécurité et environnement | fiches/sixieme-education-civique/securite-environnement.html | fiches/sixieme-education-civique/securite-environnement.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion route | La route | 1. La route
+@notion maison | La maison | 2. La maison
+@notion alerte | Donner l’alerte | 3. Donner l’alerte
+@notion environnement | L’environnement | 4. L’environnement
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 route | Que fait-on avant de traverser ?
++ on regarde des deux côtés
+- on court | Il faut d’abord regarder.
+- on téléphone | Il faut être attentif.
+- on ferme les yeux | Il faut voir les véhicules.
+= Et on passe sur le passage piéton.
+
+? 1 retenir | Quel numéro appelle la police au Sénégal ?
+N 17
+= Le 18 : les sapeurs-pompiers.
+
+? 1 maison | Un fil électrique est tombé par terre. Que faire ?
++ ne pas le toucher et prévenir un adulte
+- le ramasser | On peut mourir.
+- le pousser du pied | On peut mourir.
+- jouer à côté | On peut mourir.
+= On éloigne aussi les autres.
+
+? 1 environnement | Que faire d’une bouteille vide ?
++ la réutiliser ou la mettre à la poubelle
+- la jeter dans le canal | Elle bouche l’eau.
+- la brûler | La fumée est toxique.
+- la laisser dans la cour | Elle salit.
+= Trier et réutiliser.
+
+? 2 route | Quelle est la forme du panneau « stop » ?
++ un octogone rouge
+- un triangle | Il annonce un danger.
+- un rond bleu | Il montre une obligation.
+- un carré bleu | Il donne une information.
+= Huit côtés : arrêt obligatoire.
+
+? 2 route | Que veut dire un triangle bordé de rouge ?
++ danger
+- obligation | C’est le rond bleu.
+- arrêt obligatoire | C’est l’octogone.
+- hôpital | C’est un carré bleu.
+= On fait attention.
+
+? 2 alerte | Vous appelez les secours. Que devez-vous dire ?
++ le lieu et ce qui s’est passé
+- seulement votre prénom | Ils ne sauraient pas où venir.
+- rien, et raccrocher | Ils ne sauraient pas où venir.
+- une blague | On met des vies en danger.
+= Qui, où, combien de blessés, leur état.
+
+? 2 environnement | Des sachets bouchent un canal. Que peut-il arriver ?
++ l’eau stagne et les moustiques pondent
+- l’eau devient potable | Elle devient sale.
+- les poissons se multiplient | L’eau est sale.
+- rien | L’eau ne coule plus.
+= D’où des risques de paludisme.
+
+? 2 maison | Où ranger les produits dangereux, comme l’eau de Javel ?
++ hors de portée des enfants
+- dans une bouteille de jus | Un enfant pourrait en boire.
+- sous le lit | Un enfant pourrait les trouver.
+- dans la cour | Un enfant pourrait les trouver.
+= Toujours dans leur emballage.
+
+? 2 maison | Peut-on se baigner seul dans le fleuve ?
++ non, il faut un adulte et un endroit sûr
+- oui, si on sait un peu nager | Les courants sont dangereux.
+- oui, la nuit | Personne ne nous voit.
+- oui, après la pluie | Le courant est plus fort.
+= Les noyades arrivent vite.
+
+? 3 pieges | Vous descendez d’un car et voulez traverser. Que faire ?
++ attendre qu’il parte pour bien voir
+- passer juste derrière lui | On ne voit pas les véhicules, et on n’est pas vu.
+- passer en courant devant lui | Le chauffeur peut ne pas vous voir.
+- passer dessous | C’est très dangereux.
+= Un car à l’arrêt cache la route.
+
+? 3 pieges | Quand raccroche-t-on après avoir appelé les secours ?
++ quand ils disent que tout est noté
+- tout de suite après avoir dit « au secours » | Ils n’ont pas l’adresse.
+- au bout de cinq secondes | Ils ont des questions.
+- avant de donner le lieu | Ils ne pourront pas venir.
+= Ils peuvent avoir d’autres questions.
