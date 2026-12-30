@@ -8,7 +8,7 @@ var CLASSES=[['CM2',[]],['Troisième',[],'BFEM'],['Seconde',['S','L']],['Premiè
 var E=lire();
 function lire(){var x;try{x=JSON.parse(localStorage.getItem(CLE))}catch(e){}return x&&x.v===1?x:{v:1,choix:{},p:{},quiz:null,h:[]}}
 function garder(){try{localStorage.setItem(CLE,JSON.stringify(E))}catch(e){}}
-function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
+function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null){x=String(x);if(x.indexOf('\u2067')<0)n.textContent=x;else x.split(/[\u2067\u2069]/).forEach(function(y,i){if(!y)return;if(i%2){var b=document.createElement('bdi');b.className='ar';b.dir='rtl';b.lang='ar';b.textContent=y;n.append(b)}else n.append(y)})}return n}
 function bt(t,c,f){var b=el('button',c,t);b.type='button';b.onclick=f;return b}
 function lienA(t,h,c){var a=el('a',c,t);a.href=h;a.target='_blank';a.rel='noopener';return a}
 function melanger(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=a[i];a[i]=a[j];a[j]=x}return a}

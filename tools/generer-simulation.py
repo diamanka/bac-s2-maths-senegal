@@ -41,6 +41,12 @@ def annales(nom, codes):
     return [[y, l] for y, l in sorted((r or partie).items(), reverse=True)[:8]]
 
 
+AR = re.compile(r'(?:___ ?)?[\u0600-\u06FF](?:[\u0600-\u06FF_ .:!]*[\u0600-\u06FF_!])?')
+def iso(s):
+    """Isole les passages en arabe (U+2067 … U+2069) pour que les trous et la ponctuation s’affichent du bon côté."""
+    return AR.sub(lambda m: '\u2067' + m[0] + '\u2069', s)
+
+
 def lire(f):
     d, ch, q = {'chapitres': []}, None, None
     def ko(t): raise SystemExit(f'{f.name}, ligne {n} : {t}')
@@ -103,6 +109,10 @@ def lire(f):
             vus.add(x['id'])
     ids = [x['id'] for c in d['chapitres'] for x in c['q']]
     assert len(ids) == len(set(ids)), 'question en double'
+    for c in d['chapitres']:
+        for x in c['q']:
+            x['t'], x['e'] = iso(x['t']), iso(x['e'])
+            if 'c' in x: x['c'] = [[iso(a), iso(b)] for a, b in x['c']]
     return d
 
 
