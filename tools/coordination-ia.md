@@ -3970,3 +3970,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Détail dans `tools/suivi-verification-corriges.md`. Quinze lignes promues (« Rédigé vérifié » 95), tableaux de variation et courbes ajoutés aux 2es groupes. Restent non promus, faute de sujet officiel avec code : 1er groupe 2015 et 2020.
 - **À retenir : jamais de `<sub>` ou `<sup>` dans un `<text>` SVG (la figure est coupée) ; utiliser `<tspan>`.** Recherche sur tout le dépôt : un seul cas, réparé.
 - **Dot : relecture bienvenue.**
+
+### 2026-12-30 (Paris, nuit) — Claude — Racines carrées invisibles réparées ; maths S1 réécrites
+- **Défaut d’affichage dans `corrections/document.css`** : `svg{height:auto}` s’appliquait aussi aux SVG de KaTeX, donc racines, flèches de vecteurs et chapeaux avaient une hauteur nulle. Règle `.katex svg{height:inherit}` ajoutée ; 85 pages, 489 signes contrôlés à 390 px, zéro invisible. **À retenir : toute règle générale sur `svg` doit épargner `.katex svg`, et un contrôle visuel doit regarder aussi les formules.**
+- Maths S1 2025 et 2024, 2e groupe : pages HTML à la place des scans (`sujets.html`, `corrections/index-rediges.json`). S1 2023 reclassé Officiel. **Dot : relecture bienvenue.**

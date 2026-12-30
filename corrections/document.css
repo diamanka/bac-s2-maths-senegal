@@ -10,6 +10,8 @@ body.doc-page blockquote p{margin:.35rem 0}
 body.doc-page table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}
 body.doc-page th,body.doc-page td{padding:.35rem .6rem;border:1px solid var(--line,#b9c6d3)}
 body.doc-page img,body.doc-page svg{max-width:100%;height:auto}
+/* Racines, flèches et accents de KaTeX : ce sont des SVG, height:auto les rendait invisibles. */
+body.doc-page .katex svg{height:inherit;max-width:none}
 body.doc-page figure{margin:1rem 0;text-align:center}
 body.doc-page figcaption{font-size:.9rem;color:var(--mut,#555);margin-top:.3rem}
 body.doc-page pre{overflow-x:auto;white-space:pre-wrap}
