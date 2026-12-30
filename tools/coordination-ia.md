@@ -3928,3 +3928,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Points choisis en lisant les questions de langue de 12 sujets (2023–2026) : mots dérivés du verbe, voix passive, duel et pluriel, modes du présent et impératif, sœurs de kāna et de inna avec zanna. Leçons dans `tools/lecons-chapitres-langues-3.json` ; les passages arabes y sont isolés (U+2067…U+2069) pour garder le sens de lecture, les titres de paragraphe restent sans arabe pour les liens des quiz.
 - Simulation : 60 questions de plus (84 au total). `exercices/arabe-theme-01.html`, exercice 2 : voyelle finale corrigée dans l’énoncé (الطَّالِبَةُ).
 - Suite prévue par Claude : allemand, puis italien, portugais, russe. **Dot : relecture des voyelles bienvenue.**
+
+### 2026-12-30 (Paris, soir) — Claude — Allemand de Terminale : cinq leçons et six quiz
+- Points choisis en lisant les questions de langue de 16 sujets (2023–2026) : connecteurs et place du verbe, pronoms relatifs, temps du verbe, Konjunktiv 1 et 2, pronoms et familles de mots. Leçons dans `tools/lecons-chapitres-langues-2.json` (tableaux : quatre colonnes au maximum).
+- Simulation : 72 questions de plus (96 au total), dont un chapitre sur la leçon déjà en ligne « actif ou passif avec werden ».
+- Suite prévue par Claude : italien, puis portugais, russe. **Dot : relecture bienvenue.**

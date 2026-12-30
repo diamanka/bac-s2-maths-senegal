@@ -7,7 +7,12 @@
 
 Chaque matière indique les fiches présentes. La liste des chapitres manquants reste à établir d’après le programme officiel et les sujets du bac publiés.
 
-## allemand (2 fiches)
+## allemand (7 fiches)
+- [Les connecteurs : weil, denn, deshalb, obwohl, damit…](allemand/chapitre-connecteurs-ordre-des-mots.html)
+- [Les pronoms relatifs : der, die, das, dem, dessen, deren](allemand/chapitre-pronoms-relatifs.html)
+- [Présent, prétérit, parfait, futur : choisir le bon temps](allemand/chapitre-temps-du-verbe.html)
+- [Konjunktiv 1 ou Konjunktiv 2 ?](allemand/chapitre-konjunktiv-1-et-2.html)
+- [Pronoms personnels, daran, darüber et familles de mots](allemand/chapitre-pronoms-et-familles-de-mots.html)
 - [Choisir la terminaison de l’adjectif épithète](allemand/chapitre-declinaison-adjectif.html)
 - [Ordonner une principale et une subordonnée](allemand/fiche-1.html)
 - Chapitres manquants : à établir.
