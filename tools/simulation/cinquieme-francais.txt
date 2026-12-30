@@ -1,0 +1,1478 @@
+# Quiz de la page simulation/ – Cinquième, français. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cinquieme-francais
+@classe Cinquième
+@matiere Français
+
+@chapitre classes | Les classes de mots | fiches/cinquieme-francais/classes-mots.html | fiches/cinquieme-francais/classes-mots.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion tableau | Le tableau | Le tableau
+@notion determinant | Déterminant ou pronom ? | 1. Déterminant ou pronom ?
+@notion expansions | Les expansions du nom | 2. Les expansions du nom
+@notion phrase | Le groupe sujet et le groupe verbal | 4. Construire la phrase simple : GN + GV
+@notion relatifs | Déterminants et relatifs | 5. Les déterminants et les pronoms relatifs
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Lequel de ces mots est variable ?
++ neuf (nouveau)
+- hier | C’est un adverbe.
+- dans | C’est une préposition.
+- mais | C’est une conjonction.
+= Neuf, neuve, neufs, neuves.
+
+? 1 tableau | Quelle est la classe du mot « courage » ?
++ nom
+- verbe | On ne peut pas le conjuguer.
+- adjectif | L’adjectif est « courageux ».
+- adverbe | L’adverbe est « courageusement ».
+= Le courage, un courage.
+
+? 1 tableau | Quelle est la classe du mot « très » ?
++ adverbe
+- adjectif | Il ne s’accorde pas.
+- déterminant | Il n’introduit pas un nom.
+- préposition | Il ne relie pas deux mots.
+= Très grand, très vite.
+
+? 1 determinant | Dans « Le chat dort », quelle est la classe de « le » ?
++ déterminant
+- pronom | Il est devant un nom.
+- nom | Il introduit le nom « chat ».
+- adverbe | Il introduit le nom « chat ».
+= Devant un nom : déterminant.
+
+? 2 determinant | Dans « Je le vois », quelle est la classe de « le » ?
++ pronom
+- déterminant | Il est devant un verbe.
+- nom | Il remplace un nom.
+- préposition | Il remplace un nom.
+= Devant un verbe : pronom.
+
+? 2 expansions | Dans « une route qui monte », « qui monte » est :
++ une proposition relative
+- un adjectif | Il y a un verbe conjugué.
+- un complément du nom avec préposition | Il n’y a pas de préposition.
+- le sujet | Il précise le mot « route ».
+= Elle complète l’antécédent « route ».
+
+? 2 expansions | Dans « une route poussiéreuse », quelle est la fonction de « poussiéreuse » ?
++ épithète
+- attribut | Il n’y a pas de verbe d’état.
+- COD | C’est un adjectif dans le groupe nominal.
+- sujet | Le noyau est « route ».
+= Adjectif à côté du nom.
+
+? 2 phrase | Dans « La grande sœur d’Awa cherche son livre », quel est le groupe sujet ?
++ La grande sœur d’Awa
+- Awa | C’est la sœur qui cherche.
+- son livre | C’est ce qu’elle cherche.
+- cherche son livre | C’est le groupe verbal.
+= On peut dire « Elle cherche son livre ».
+
+? 2 relatifs | Dans « ces petites maisons », quel mot est un adjectif qualificatif ?
++ petites
+- ces | C’est un déterminant démonstratif.
+- maisons | C’est un nom.
+- aucun | « Petites » qualifie les maisons.
+= « Ces » introduit, « petites » qualifie.
+
+? 2 relatifs | Dans « La route que nous empruntons », que remplace « que » ?
++ la route
+- nous | C’est le sujet.
+- empruntons | C’est le verbe.
+- rien | C’est un pronom relatif.
+= Nous empruntons la route.
+
+? 3 pieges | Lequel est correct ?
++ Il court vite.
+- Il court vitement. | « Vite » est déjà un adverbe.
+- Il court vites. | Un adverbe est invariable.
+- Il court vit. | Il manque le e.
+= Pas de « vitement ».
+
+? 3 pieges | Dans « Tout est fini », quelle est la classe de « tout » ?
++ pronom
+- déterminant | Il n’est pas devant un nom.
+- adverbe | Il est sujet du verbe.
+- nom | On ne dit pas « un tout est fini » ici.
+= Dans « tout le jour », c’est un déterminant.
+
+@chapitre fonctions | Les fonctions | fiches/cinquieme-francais/fonctions.html | fiches/cinquieme-francais/fonctions.html#entrainement | 
+@notion trouver | Trouver | 1. Trouver
+@notion attribut | COD ou attribut ? | 2. COD ou attribut ?
+@notion circ | Les circonstanciels | 3. Les circonstanciels
+@notion passif | Actif et passif | 4. Actif et passif
+@notion voix | Les voix | 5. Voix active, passive et pronominale
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 trouver | Dans « Le facteur remet une lettre », quel est le COD ?
++ une lettre
+- le facteur | C’est le sujet.
+- remet | C’est le verbe.
+- il n’y en a pas | Le facteur remet quoi ?
+= Il remet quoi ? Une lettre.
+
+? 1 circ | « Avec soin » répond à la question :
++ comment ?
+- où ? | C’est pour le lieu.
+- quand ? | C’est pour le temps.
+- pourquoi ? | C’est pour la cause.
+= Complément de manière.
+
+? 1 attribut | Dans « Omar est médecin », « médecin » est :
++ attribut du sujet
+- COD | Omar et le médecin sont la même personne.
+- COI | Il n’y a pas de préposition.
+- sujet | Le sujet est Omar.
+= Après le verbe « être ».
+
+? 1 circ | Dans « à cause de la pluie », on exprime :
++ la cause
+- le but | Le but s’exprime avec « pour ».
+- le lieu | On ne dit pas où.
+- le moyen | On ne dit pas avec quoi.
+= Pourquoi ?
+
+? 2 passif | Mettez au passif : « Le vent casse la branche. »
++ La branche est cassée par le vent.
+- Le vent est cassé par la branche. | Le COD devient le sujet.
+- La branche casse le vent. | Le sens change.
+- La branche a cassé. | Il manque le complément d’agent.
+= Le temps reste le présent.
+
+? 2 passif | Dans « La porte est ouverte par Awa », « par Awa » est :
++ le complément d’agent
+- le sujet | Le sujet est « la porte ».
+- un complément de lieu | C’est Awa qui agit.
+- un COD | Il y a une préposition.
+= Celui qui fait l’action.
+
+? 2 trouver | Dans « Il remet une lettre à ma mère », « à ma mère » est :
++ un complément d’objet indirect (second)
+- un COD | Il y a la préposition « à ».
+- un complément de lieu | Ma mère n’est pas un lieu.
+- un attribut | Le verbe n’est pas un verbe d’état.
+= Il remet la lettre à qui ?
+
+? 2 passif | « Le vent cassait la branche. » Au passif :
++ La branche était cassée par le vent.
+- La branche est cassée par le vent. | Il faut garder l’imparfait.
+- La branche sera cassée par le vent. | Il faut garder l’imparfait.
+- La branche cassait par le vent. | Il faut l’auxiliaire « être ».
+= Être prend le temps du verbe actif.
+
+? 2 voix | Dans « Il pleut », que représente « il » ?
++ rien de précis : la tournure est impersonnelle
+- un garçon | On ne parle de personne.
+- le ciel | Ce n’est pas un vrai remplaçant.
+- la pluie | Ce n’est pas un vrai remplaçant.
+= Comme « il faut ».
+
+? 2 pieges | Dans « Au loin brillent des lampes », quel est le sujet ?
++ des lampes
+- au loin | C’est le lieu.
+- brillent | C’est le verbe.
+- loin | C’est le lieu.
+= Le sujet est inversé.
+
+? 3 voix | Peut-on mettre au passif « Nous pensons à la rentrée » ?
++ non, il n’y a pas de COD
+- oui : « La rentrée est pensée à nous » | Cette phrase n’est pas correcte.
+- oui, toujours | Il faut un COD.
+- non, car le sujet est « nous » | La raison est l’absence de COD.
+= Seul le COD peut devenir sujet.
+
+? 3 voix | Dans « Je trouve cette histoire passionnante », « passionnante » est :
++ attribut du COD
+- attribut du sujet | Ce n’est pas « je » qui suis passionnant.
+- épithète | Il se rapporte au COD à travers le verbe.
+- COI | Il n’y a pas de préposition.
+= On dit que l’histoire est passionnante.
+
+@chapitre phrase | Phrases simples et complexes | fiches/cinquieme-francais/phrase-types.html | fiches/cinquieme-francais/phrase-types.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion types | Les types | 1. Les types
+@notion negation | La négation | 2. La négation
+@notion propositions | Les propositions | 3. Les propositions
+@notion relatif | Le pronom relatif | 4. Le pronom relatif
+@notion completive | La complétive | 5. Complétive et interrogative indirecte
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 types | « Monte vite. » est une phrase :
++ impérative
+- déclarative | On donne un ordre.
+- interrogative | Il n’y a pas de question.
+- exclamative | On donne un ordre.
+= Verbe à l’impératif.
+
+? 1 negation | Quel est le contraire de « Il vient toujours » ?
++ Il ne vient jamais.
+- Il ne vient plus. | C’est le contraire de « encore ».
+- Il ne vient rien. | Ce n’est pas correct.
+- Il vient souvent. | Ce n’est pas le contraire.
+= Toujours → ne… jamais.
+
+? 1 retenir | Combien de verbes conjugués a une phrase simple ?
+N 1
+= Une phrase complexe en a plusieurs.
+
+? 1 propositions | « Il pleut, nous rentrons. » Ces propositions sont :
++ juxtaposées
+- coordonnées | Il n’y a pas de mot comme « donc ».
+- subordonnées | Aucun mot ne subordonne.
+- interrogatives | Il n’y a pas de question.
+= Seulement une virgule entre elles.
+
+? 2 propositions | « Il pleut donc nous rentrons. » Ces propositions sont :
++ coordonnées
+- juxtaposées | Il y a le mot « donc ».
+- relatives | Il n’y a pas de pronom relatif.
+- infinitives | Les verbes sont conjugués.
+= « Donc » les relie.
+
+? 2 relatif | Complétez : « Le livre … je lis est drôle. »
++ que
+- qui | Le sujet est déjà « je ».
+- dont | On ne dit pas « lire de ».
+- où | Ce n’est pas un lieu.
+= Que : COD du verbe « lis ».
+
+? 2 relatif | Complétez : « L’ami … je parle habite à Kolda. »
++ dont
+- que | On dit « parler de ».
+- qui | Le sujet est déjà « je ».
+- où | Ce n’est pas un lieu.
+= Parler de quelqu’un → dont.
+
+? 2 relatif | Complétez : « Le jour … il est né »
++ où
+- que | Pour un moment, on dit « où ».
+- qui | Le sujet est déjà « il ».
+- dont | On ne dit pas « naître de ».
+= Où : lieu ou temps.
+
+? 2 negation | Que veut dire « Il ne mange que du riz » ?
++ il mange seulement du riz
+- il ne mange pas de riz | « Ne… que » veut dire « seulement ».
+- il mange de tout | « Ne… que » veut dire « seulement ».
+- il n’a jamais mangé de riz | « Ne… que » veut dire « seulement ».
+= Ce n’est pas une vraie négation.
+
+? 2 completive | Dans « Je sais que tu lis », la proposition « que tu lis » est :
++ une complétive, COD de « sais »
+- une relative | Elle ne complète pas un nom.
+- une circonstancielle | Elle ne donne ni temps ni cause.
+- une indépendante | Elle dépend de « je sais ».
+= Je sais quoi ?
+
+? 3 pieges | Quelle phrase est correcte ?
++ La fille dont je parle est ma cousine.
+- La fille que je parle est ma cousine. | On dit « parler de ».
+- La fille qui je parle est ma cousine. | On dit « parler de ».
+- La fille où je parle est ma cousine. | Ce n’est pas un lieu.
+= Ou « à qui je parle », si je m’adresse à elle.
+
+? 3 completive | Mettez au style indirect : « Que lis-tu ? » → Je demande…
++ ce que tu lis
+- que lis-tu | Il n’y a plus d’inversion.
+- qu’est-ce que tu lis | On dit « ce que ».
+- que tu lis-tu | L’inversion disparaît.
+= Pas de point d’interrogation non plus.
+
+@chapitre accords | Les accords | fiches/cinquieme-francais/accords.html | fiches/cinquieme-francais/accords.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion verbe | Verbe et sujet | 1. Le verbe et le sujet
+@notion feminin | Le féminin | 2. Féminin des adjectifs
+@notion nombres | Les nombres | 3. Les nombres
+@notion tout | Tout, même, quelque | 4. Tout, même, quelque
+@notion pronominaux | Les verbes pronominaux | 5. Les verbes pronominaux au passé composé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quel est le pluriel de « caillou » ?
++ cailloux
+- caillous | C’est une des sept exceptions.
+- caillou | Il change.
+- caillaux | Ce n’est pas un mot en -al.
+= Bijou, caillou, chou, genou, hibou, joujou, pou.
+
+? 1 feminin | Quel est le féminin de « heureux » ?
++ heureuse
+- heureuxe | -eux devient -euse.
+- heurense | -eux devient -euse.
+- heureuce | On écrit avec un s.
+= -eux → -euse.
+
+? 1 verbe | Complétez : « Awa et Ibou … » (jouer)
++ jouent
+- joue | Il y a deux sujets.
+- jouons | C’est « nous ».
+- jouez | C’est « vous ».
+= Deux sujets : pluriel.
+
+? 1 feminin | Quel est le féminin de « neuf » ?
++ neuve
+- neufe | -f devient -ve.
+- neuffe | -f devient -ve.
+- neuves | C’est le pluriel.
+= -f → -ve.
+
+? 2 nombres | Comment écrit-on 80 ?
++ quatre-vingts
+- quatre-vingt | « Vingt » est multiplié et termine le nombre.
+- quatres-vingts | « Quatre » est invariable.
+- quatre-vint | On écrit « vingt ».
+= Mais : quatre-vingt-trois.
+
+? 2 nombres | Comment écrit-on 210 ?
++ deux cent dix
+- deux cents dix | « Cent » ne termine pas le nombre.
+- deux-cents-dix obligatoirement avec s | « Cent » ne termine pas le nombre.
+- deux sans dix | On écrit « cent ».
+= Mais : deux cents.
+
+? 2 verbe | Complétez : « La plupart des élèves … » (rentrer)
++ rentrent
+- rentre | « La plupart des » demande le pluriel.
+- rentres | C’est « tu ».
+- rentrons | C’est « nous ».
+= Accord avec « élèves ».
+
+? 2 verbe | Complétez : « C’est moi qui … venu. »
++ suis
+- est | « Qui » remplace « moi ».
+- ai | « Venir » prend « être ».
+- es | C’est pour « toi qui ».
+= Moi qui suis.
+
+? 2 pieges | Complétez : « Ces mangues, je les … » (manger)
++ mange
+- manges | Le sujet est « je ».
+- mangent | « Les » est le COD, pas le sujet.
+- mangez | Le sujet est « je ».
+= Le verbe s’accorde avec « je ».
+
+? 2 pieges | Quel est le pluriel de « bal » ?
++ bals
+- baux | C’est une exception. « Baux » est le pluriel de « bail ».
+- balles | C’est le pluriel de « balle ».
+- bal | Il change.
+= Comme festivals, carnavals.
+
+? 3 pronominaux | Complétez : « Elles se sont … les mains. »
++ lavé
+- lavées | Le COD « les mains » est après.
+- laver | Il faut le participe.
+- lavés | Il n’y a pas d’accord ici.
+= Mais : « Elles se sont lavées. »
+
+? 3 tout | Complétez : « Elles sont … étonnées. »
++ tout
+- toutes | Devant une voyelle, l’adverbe reste « tout ».
+- toute | Devant une voyelle, l’adverbe reste « tout ».
+- tous | C’est un adverbe ici.
+= Tout = très. Mais : « toutes contentes ».
+
+@chapitre present | Présent, futur, conditionnel | fiches/cinquieme-francais/present-futur.html | fiches/cinquieme-francais/present-futur.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion irreguliers | Les irréguliers | Les irréguliers
+@notion groupe1 | Le 1er groupe | 1. Particularités du 1er groupe
+@notion employer | Employer les temps | 2. Employer
+@notion subjonctif | Le subjonctif | 3. Le subjonctif présent (programme 5e, premier groupe)
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 irreguliers | Complétez : « Vous … la vérité. » (dire)
++ dites
+- disez | Le verbe est irrégulier.
+- ditez | On écrit « dites ».
+- disent | C’est « ils ».
+= Vous dites, vous faites.
+
+? 1 retenir | Complétez : « Ils … leur travail. » (finir)
++ finissent
+- finent | 2e groupe : -issent.
+- finirent | C’est le passé simple.
+- finissons | C’est « nous ».
+= 2e groupe.
+
+? 1 irreguliers | Quel est le futur de « voir » (je) ?
++ je verrai
+- je voirai | Le radical change.
+- je verais | C’est mal écrit, et au conditionnel.
+- je vois | C’est le présent.
+= Deux r.
+
+? 1 retenir | Quel mode exprime un ordre ?
++ l’impératif
+- le conditionnel | Il exprime un souhait.
+- l’indicatif | Il exprime un fait.
+- l’infinitif seulement | Il nomme le verbe.
+= « Va ! Allons ! Allez ! »
+
+? 2 groupe1 | Complétez : « Nous … les livres. » (placer)
++ plaçons
+- placons | Il faut une cédille devant o.
+- placeons | Le e sert pour le g, pas pour le c.
+- placions | C’est l’imparfait.
+= Ç devant a, o, u.
+
+? 2 groupe1 | Mettez au futur : « Je crie. »
++ Je crierai.
+- Je crirai. | On garde le e de l’infinitif.
+- Je crierais. | C’est le conditionnel.
+- Je criai. | C’est le passé simple.
+= Crier + -ai.
+
+? 2 employer | Complétez : « S’il pleuvait, nous … » (rentrer)
++ rentrerions
+- rentrerons | Si + imparfait → conditionnel.
+- rentrions | C’est l’imparfait.
+- rentrons | C’est le présent.
+= Conditionnel : -ions.
+
+? 2 employer | Complétez : « S’il pleut, nous … » (rentrer)
++ rentrerons
+- rentrerions | Si + présent → futur.
+- rentrions | C’est l’imparfait.
+- rentrâmes | C’est le passé simple.
+= Futur : -ons.
+
+? 2 pieges | Quelle phrase est correcte ?
++ Si j’avais le temps, je viendrais.
+- Si j’aurais le temps, je viendrais. | Pas de conditionnel après « si ».
+- Si j’avais le temps, je viendrai. | Après « si » + imparfait : conditionnel.
+- Si j’ai le temps, je viendrais. | Après « si » + présent : futur.
+= « Les si n’aiment pas les -rais ».
+
+? 2 subjonctif | Complétez : « Il faut que nous … » (chanter)
++ chantions
+- chantons | Après « il faut que » : subjonctif.
+- chanterons | Après « il faut que » : subjonctif.
+- chanter | Le verbe doit être conjugué.
+= -ions, -iez.
+
+? 3 pieges | Complétez : « Demain, je … mon boubou bleu. » (mettre)
++ mettrai
+- mettrais | On peut dire « nous mettrons » : futur.
+- metterai | Pas de e : mettre → mettrai.
+- mettré | La terminaison est -ai.
+= Remplacez par « nous » pour choisir.
+
+? 3 retenir | Quelle phrase est bien écrite ?
++ Vas-y tout de suite !
+- Va-y tout de suite ! | Devant « y », on ajoute un s.
+- Vas tout de suite ! | Sans « y », pas de s.
+- Vat-y tout de suite ! | On écrit « vas-y ».
+= Va ! Mais : vas-y !
+
+@chapitre passe | Les temps du passé | fiches/cinquieme-francais/temps-passe.html | fiches/cinquieme-francais/temps-passe.html#entrainement | 
+@notion simple | Le passé simple | Le passé simple
+@notion choisir | Imparfait ou passé simple ? | 1. Imparfait ou passé simple ?
+@notion accord | L’accord du participe | 2. L’accord du participe passé
+@notion participes | Les participes | 3. Participes à connaître
+@notion composes | Les temps composés | 4. Temps composés : situer une action antérieure
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 simple | Mettez au passé simple : « Il finit son travail » (hier).
++ Il finit
+- Il finissa | 2e groupe : -it.
+- Il finissait | C’est l’imparfait.
+- Il finira | C’est le futur.
+= Même forme qu’au présent : le contexte décide.
+
+? 1 participes | Quel est le participe passé de « ouvrir » ?
++ ouvert
+- ouvri | Le verbe est irrégulier.
+- ouvré | Le verbe est irrégulier.
+- ouvrant | C’est le participe présent.
+= Comme couvert, offert.
+
+? 1 choisir | Complétez : « La nuit … et les chiens dormaient. » (tomber)
++ tombait
+- tomba | On plante le décor : imparfait.
+- tombera | Le récit est au passé.
+- tombe | Le récit est au passé.
+= Décor : imparfait.
+
+? 1 simple | Mettez au passé simple : « Ils sont contents. »
++ Ils furent contents.
+- Ils fûmes contents. | C’est « nous ».
+- Ils étaient contents. | C’est l’imparfait.
+- Ils eurent contents. | C’est le verbe avoir.
+= Être : je fus, ils furent.
+
+? 2 accord | Complétez : « Elles sont … tôt. » (partir)
++ parties
+- parti | Avec « être », on accorde.
+- partis | Le sujet est féminin.
+- partie | Le sujet est au pluriel.
+= Féminin pluriel.
+
+? 2 accord | Complétez : « Elles ont … une chanson. » (chanter)
++ chanté
+- chantées | Avec « avoir », on n’accorde pas avec le sujet.
+- chantée | Le COD est après le verbe.
+- chanter | Il faut le participe.
+= COD après : pas d’accord.
+
+? 2 accord | Complétez : « Les chansons qu’elles ont … »
++ chantées
+- chanté | Le COD « que » est placé avant.
+- chantés | « Chansons » est féminin.
+- chantée | « Chansons » est au pluriel.
+= COD avant : accord avec « chansons ».
+
+? 2 participes | Quel est le participe passé de « prendre » ?
++ pris
+- prendu | Le verbe est irrégulier.
+- prenu | Le verbe est irrégulier.
+- prit | C’est le passé simple.
+= Féminin : prise.
+
+? 2 composes | Dans « Elle avait lu le livre avant la classe », à quel temps est le verbe ?
++ au plus-que-parfait
+- au passé composé | Ce serait « elle a lu ».
+- à l’imparfait | Ce serait « elle lisait ».
+- au futur antérieur | Ce serait « elle aura lu ».
+= Auxiliaire à l’imparfait + participe.
+
+? 2 choisir | « Soudain, un cri … » (retentir)
++ retentit
+- retentissait | « Soudain » annonce une action brève.
+- retentira | Le récit est au passé.
+- retentir | Il faut conjuguer.
+= Passé simple.
+
+? 3 pieges | Quelle est la différence entre « je chantai » et « je chantais » ?
++ passé simple / imparfait
+- imparfait / passé simple | C’est l’inverse.
+- futur / présent | Ce sont deux passés.
+- aucune | Le temps change.
+= Remplacez par « il » : il chanta / il chantait.
+
+? 3 composes | Complétez : « Quand il … , il sortira. » (manger)
++ aura mangé
+- a mangé | L’action est dans l’avenir.
+- mangera | Elle doit être finie avant l’autre.
+- avait mangé | L’action est dans l’avenir.
+= Futur antérieur : fini avant une autre action future.
+
+@chapitre homophones | Les homophones | fiches/cinquieme-francais/homophones.html | fiches/cinquieme-francais/homophones.html#entrainement | 
+@notion tests | Les tests | Le tableau des tests
+@notion verbe | Le verbe en [e] | 1. Le verbe en [e]
+@notion formes | Ai, aie, ait… | 2. Les formes ai, aie, aies, ait, aient, ais
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 tests | Complétez : « Il … un vélo. »
++ a
+- à | On peut dire « il avait ».
+- as | C’est pour « tu ».
+- ah | C’est une interjection.
+= A = avait.
+
+? 1 tests | Complétez : « … dit qu’il pleut. »
++ On
+- Ont | On peut dire « il dit ».
+- Honte | C’est un nom.
+- Son | C’est un déterminant.
+= On = il.
+
+? 1 tests | Complétez : « thé … café »
++ ou
+- où | On peut dire « ou bien ».
+- août | C’est un mois.
+- hou | C’est un cri.
+= Ou = ou bien.
+
+? 1 tests | Complétez : « … garçon se lave. »
++ Ce
+- Se | Devant un nom, on écrit « ce ».
+- Ceux | C’est un pronom.
+- Sceau | C’est un cachet.
+= Ce + nom ; se + verbe.
+
+? 2 verbe | Complétez : « Il faut … » (écouter)
++ écouter
+- écouté | On peut dire « il faut vendre ».
+- écoutez | Il n’y a pas de « vous ».
+- écoutait | Après « il faut », on met l’infinitif.
+= Vendre → -er.
+
+? 2 verbe | Complétez : « Awa a … son sac. » (poser)
++ posé
+- poser | On peut dire « a vendu ».
+- posez | Il n’y a pas de « vous ».
+- posait | Après « a », on met le participe.
+= Vendu → -é.
+
+? 2 tests | Complétez : « La clé, il … posée là. »
++ l’a
+- la | On peut dire « il l’avait posée ».
+- là | C’est un lieu.
+- las | Cela veut dire « fatigué ».
+= L’a = l’avait.
+
+? 2 tests | Complétez : « Il … va sans bruit. »
++ s’en
+- sans | On peut dire « je m’en vais ».
+- sent | C’est le verbe sentir.
+- sang | C’est le liquide rouge.
+= S’en aller.
+
+? 2 tests | Complétez : « … joie ! »
++ Quelle
+- Qu’elle | Devant un nom, on écrit « quelle ».
+- Quel | « Joie » est féminin.
+- Qu’elles | Devant un nom, on écrit « quelle ».
+= Qu’elle = qu’il : « Je veux qu’elle vienne ».
+
+? 2 pieges | Quelle phrase est correcte ?
++ Il va à l’école.
+- Il va a l’école. | On ne peut pas dire « avait ».
+- Il va à l’école a pied. | Il faut deux fois « à ».
+- Il vas à l’école. | « Il va », sans s.
+= À : préposition.
+
+? 3 formes | Complétez : « Il faut que j’… du temps. » (avoir)
++ aie
+- ai | Après « il faut que » : subjonctif.
+- ait | C’est pour « il ».
+- aies | C’est pour « tu ».
+= Que j’aie, que tu aies, qu’il ait.
+
+? 3 tests | Complétez : « Je ne sais pas … il viendra. »
++ quand
+- quant | « Quant » est suivi de « à ».
+- qu’en | On demande un moment.
+- camp | C’est un lieu.
+= Quand = à quel moment.
+
+@chapitre vocabulaire | Le vocabulaire | fiches/cinquieme-francais/vocabulaire.html | fiches/cinquieme-francais/vocabulaire.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion prefixes | Préfixes et suffixes | 1. Préfixes et suffixes
+@notion niveaux | Niveaux de langue | 2. Niveaux de langue
+@notion figure | Propre et figuré | 3. Propre et figuré
+@notion ici | Le français d’ici | 4. Le français d’ici
+@notion paronymes | Les paronymes | 6. Paronymes et vocabulaire des émotions
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quel mot est de la famille de « terre » ?
++ terrestre
+- terreur | Il a un autre radical.
+- tiroir | Il a un autre radical.
+- tertre | Il a une autre origine.
+= Terre, terrain, terrestre, enterrer.
+
+? 1 prefixes | Que veut dire le préfixe de « bilingue » ?
++ deux
+- trois | C’est « tri- ».
+- plusieurs | C’est « multi- ».
+- contre | C’est « anti- ».
+= Qui parle deux langues.
+
+? 1 niveaux | Quel mot est familier ?
++ bouquin
+- livre | C’est courant.
+- ouvrage | C’est soutenu.
+- volume | C’est courant ou soutenu.
+= Bouquin, livre, ouvrage.
+
+? 1 figure | Dans « Omar est un lion », le mot « lion » est au sens :
++ figuré
+- propre | Omar n’est pas un animal.
+- contraire | Il s’agit d’une image.
+- technique | Il s’agit d’une image.
+= Il est courageux.
+
+? 2 prefixes | Quel est le contraire de « lisible » ?
++ illisible
+- inlisible | Devant l, on écrit il-.
+- délisible | Ce mot n’existe pas.
+- relisible | Ce ne serait pas le contraire.
+= Il-, im-, in-, ir-.
+
+? 2 prefixes | Quel suffixe indique un métier dans « dentiste » ?
++ -iste
+- dent- | C’est le radical.
+- -ste seul | Le suffixe est « -iste ».
+- den- | Ce n’est pas un suffixe.
+= Comme « journaliste ».
+
+? 2 figure | Que veut dire « avoir le cœur sur la main » ?
++ être généreux
+- être malade | C’est une expression.
+- être amoureux | On parle de générosité.
+- être blessé | C’est une expression.
+= On donne facilement.
+
+? 2 ici | Au Sénégal, qu’est-ce qu’une « essencerie » ?
++ une station-service
+- une forêt | On y vend de l’essence.
+- une parfumerie | On y vend de l’essence.
+- une école | On y vend de l’essence.
+= Un mot du français d’Afrique.
+
+? 2 paronymes | Quelle phrase est correcte ?
++ Le volcan est en éruption.
+- Le volcan est en irruption. | L’irruption est une entrée soudaine.
+- Il a fait éruption dans la classe. | On dit « irruption ».
+- Le volcan est en interruption. | Cela veut dire « arrêt ».
+= Éruption : cela jaillit.
+
+? 2 retenir | Qu’est-ce que la polysémie ?
++ le fait qu’un mot a plusieurs sens
+- le fait que deux mots riment | Ce n’est pas le sens.
+- un mot très long | Ce n’est pas le sens.
+- un mot étranger | Ce n’est pas le sens.
+= La « feuille » d’arbre, la « feuille » de papier.
+
+? 3 pieges | Complétez : « Je vais … mon petit frère à l’école. »
++ amener
+- apporter | On apporte un objet.
+- apprendre | Cela veut dire « étudier » ou « enseigner ».
+- emporter | On emporte un objet.
+= Amener une personne, apporter une chose.
+
+? 3 paronymes | Rangez du plus faible au plus fort :
++ inquiétude, peur, terreur
+- terreur, peur, inquiétude | C’est du plus fort au plus faible.
+- peur, terreur, inquiétude | L’inquiétude est la plus faible.
+- inquiétude, terreur, peur | La terreur est la plus forte.
+= C’est une gradation.
+
+@chapitre resumer | Comprendre et résumer | fiches/cinquieme-francais/comprendre-resumer.html | fiches/cinquieme-francais/comprendre-resumer.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion entrainement | Un entraînement | 2. Un entraînement
+@notion resumer | Résumer | 3. Résumer
+@notion documentaire | Le texte documentaire | 5. Lire le texte documentaire et les écrits fonctionnels
+@notion oral | Présenter un texte | 6. Présenter oralement un texte
+@notion image | Lire une image | 7. Lire une image
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Combien de fois lit-on un texte, au moins, avant de répondre ?
+N 2
+= Une fois pour le sens, une fois avec le crayon.
+
+? 1 retenir | Résumer un texte, c’est :
++ garder l’essentiel avec ses mots
+- le recopier | On ne garde que l’essentiel.
+- donner son avis | Ce n’est pas un résumé.
+- l’allonger | On le raccourcit.
+= Dans l’ordre du texte.
+
+? 1 documentaire | Que cherche-t-on d’abord sur une affiche de réunion ?
++ la date et le lieu
+- la couleur du papier | Elle n’aide pas à venir.
+- le nom de l’imprimeur | Il n’aide pas à venir.
+- le nombre de mots | Il n’aide pas à venir.
+= Et l’heure.
+
+? 1 image | Un gros plan montre :
++ un détail
+- tout un paysage | C’est un plan large.
+- une ville entière | C’est un plan large.
+- rien | Il montre un détail de près.
+= Par exemple une main ou un œil.
+
+? 2 entrainement | « Le puits était à sec depuis un mois. » Quel est le problème ?
++ le village manque d’eau
+- le puits est trop plein | « À sec » : vide.
+- le puits est trop loin | Le texte dit qu’il est vide.
+- il pleut trop | Le puits est vide.
+= « À sec » veut dire « sans eau ».
+
+? 2 entrainement | « Elle remarqua que des herbes vertes poussaient derrière la colline : l’eau n’est pas loin, pensa-t-elle. » Quelle qualité montre-t-elle ?
++ l’observation
+- la paresse | Elle réfléchit.
+- la colère | Elle réfléchit.
+- la peur | Elle réfléchit.
+= Elle tire une idée d’un indice.
+
+? 2 documentaire | « Rencontre vendredi 20 novembre. Inscription avant jeudi. » Quand faut-il s’inscrire ?
++ avant jeudi
+- vendredi | C’est le jour de la rencontre.
+- samedi | C’est trop tard.
+- le 20 décembre | C’est trop tard.
+= On distingue la date limite et la date de la rencontre.
+
+? 2 resumer | Que supprime-t-on dans un résumé ?
++ les détails et les exemples
+- le personnage principal | Il est essentiel.
+- le problème | Il est essentiel.
+- la fin | Elle est essentielle.
+= On garde qui, quoi, comment cela finit.
+
+? 2 oral | Pour présenter un texte à l’oral, on commence par :
++ le titre et l’auteur
+- la dernière phrase | On situe d’abord le texte.
+- une question du professeur | On situe d’abord le texte.
+- son propre nom de famille | On parle du texte.
+= Puis l’idée principale.
+
+? 2 image | Dans une image, « hors champ » veut dire :
++ ce que l’on ne voit pas dans le cadre
+- ce qui est au centre | C’est bien visible.
+- un champ de mil | Ici, c’est un mot de l’image.
+- la couleur du fond | Elle est visible.
+= On peut seulement le deviner.
+
+? 3 documentaire | Un article dit : « La récolte a baissé de 20 %. » Awa conclut : « C’est sûrement à cause des oiseaux. » Que fait-elle ?
++ une supposition, qui n’est pas dans le texte
+- elle cite le texte | Le texte ne parle pas des oiseaux.
+- un résumé | Elle ajoute une idée.
+- une description | Elle propose une cause.
+= On sépare ce qui est écrit et ce que l’on imagine.
+
+? 3 pieges | Question : « Pourquoi Moussa est-il en retard ? » Quelle réponse convient ?
++ Moussa est en retard parce que son car est tombé en panne.
+- Oui. | La question demande une raison.
+- Parce que. | Il faut une phrase complète.
+- Le car. | Il faut une phrase complète.
+= On reprend les mots de la question.
+
+@chapitre conte | Le conte | fiches/cinquieme-francais/conte.html | fiches/cinquieme-francais/conte.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion auteurs | Les auteurs | Auteurs à connaître
+@notion personnages | Les personnages | 1. Les personnages
+@notion ecrire | Écrire | 3. Écrire
+@notion enrichir | Enrichir le récit | 4. En Cinquième : enrichir le récit
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 personnages | Dans un conte, quel est le rôle de la marâtre, le plus souvent ?
++ opposant
+- adjuvant | Elle n’aide pas le héros.
+- héros | Le héros est souvent l’enfant.
+- objet magique | C’est une personne.
+= Elle fait obstacle au héros.
+
+? 1 retenir | D’où viennent les contes, à l’origine ?
++ de la tradition orale
+- des journaux | Ils sont bien plus anciens.
+- de la télévision | Ils sont bien plus anciens.
+- des lettres | On les racontait.
+= On les racontait le soir.
+
+? 1 auteurs | Qui a écrit « Le Pagne noir » ?
++ Bernard Dadié
+- Birago Diop | Il a écrit « Les Contes d’Amadou Koumba ».
+- Charles Perrault | C’est un auteur français.
+- Molière | Il écrivait des pièces.
+= Un auteur de Côte d’Ivoire.
+
+? 1 retenir | Quelle étape vient juste après la situation initiale ?
++ l’élément perturbateur
+- la résolution | Elle vient après les péripéties.
+- la situation finale | C’est la dernière.
+- la morale | Elle vient à la fin.
+= Quelque chose change.
+
+? 2 retenir | Un conte qui explique pourquoi l’hyène boite est un conte :
++ étiologique
+- policier | Il n’y a pas d’enquête.
+- historique | L’histoire est imaginaire.
+- scientifique | L’explication est inventée.
+= Il explique une origine.
+
+? 2 personnages | Une calebasse qui donne à manger toute seule est :
++ un objet magique
+- un opposant | Elle aide le héros.
+- un narrateur | C’est un objet.
+- un héros | C’est un objet.
+= C’est le merveilleux.
+
+? 2 ecrire | Complétez : « Le village dormait quand un cri … » (s’élever)
++ s’éleva
+- s’élevait | C’est une action soudaine.
+- s’élèvera | Le récit est au passé.
+- s’est élever | Il faut une forme conjuguée.
+= Action : passé simple.
+
+? 2 ecrire | Quel connecteur annonce une surprise ?
++ soudain
+- jadis | Il situe dans le passé.
+- enfin | Il annonce la fin.
+- ainsi | Il conclut.
+= « Soudain, la terre trembla. »
+
+? 2 enrichir | À quoi doit servir une description dans un conte ?
++ à préparer ou à éclairer l’action
+- à arrêter l’histoire longtemps | Elle doit rester utile.
+- à remplacer le héros | Elle l’accompagne.
+- à donner la date exacte | Ce n’est pas son but.
+= Une forêt sombre annonce un danger.
+
+? 2 personnages | Une vieille femme donne un conseil au héros. C’est :
++ un adjuvant
+- un opposant | Elle l’aide.
+- le narrateur | Elle est dans l’histoire.
+- l’auteur | Elle est dans l’histoire.
+= Adjuvant : qui aide.
+
+? 3 pieges | Tous les contes ont-ils une morale écrite à la fin ?
++ non, seulement certains
+- oui, c’est obligatoire | Beaucoup laissent deviner la leçon.
+- non, aucun | Certains en ont une.
+- oui, s’ils sont courts | La longueur ne compte pas.
+= Le lecteur peut la trouver lui-même.
+
+? 3 enrichir | « Je vais enfin retrouver mon frère », se dit-elle. Qu’apporte cette parole au conte ?
++ elle fait connaître le but du personnage
+- elle décrit le paysage | Elle ne montre pas de lieu.
+- elle termine l’histoire | Le personnage part.
+- rien | Elle nous apprend quelque chose.
+= Une parole utile fait avancer le récit.
+
+@chapitre legende | Légende et épopée | fiches/cinquieme-francais/legende-epopee.html | fiches/cinquieme-francais/legende-epopee.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion comparer | Comparer | 1. Comparer
+@notion soundjata | Soundjata | 2. Soundjata
+@notion autres | D’autres légendes | 3. Autres légendes d’ici
+@notion procedes | Les procédés | 4. Les procédés
+@notion oeuvre | L’œuvre au programme | 5. Œuvre au programme : Soundjata ou l’épopée mandingue
+@notion pieges | Le piège | Pièges à éviter
+
+? 1 retenir | Qu’est-ce qu’une épopée ?
++ un long récit des exploits d’un héros
+- un court poème d’amour | C’est un long récit.
+- une recette | C’est un récit.
+- une pièce comique | C’est un récit héroïque.
+= Le héros représente tout un peuple.
+
+? 1 oeuvre | Qui a écrit « Soundjata ou l’épopée mandingue » ?
++ Djibril Tamsir Niane
+- Birago Diop | Il a écrit des contes.
+- Molière | Il écrivait des pièces.
+- Homère | On lui attribue l’Iliade.
+= Un historien guinéen, en 1960.
+
+? 1 oeuvre | Qui est l’adversaire de Soundjata ?
++ Soumaoro Kanté
+- Balla Fasséké | C’est son griot.
+- Sogolon | C’est sa mère.
+- Djibril Tamsir Niane | C’est l’auteur.
+= Il est le roi du Sosso.
+
+? 1 retenir | Qui transmet l’épopée à l’oral ?
++ le griot
+- le notaire | Il s’occupe des actes.
+- le facteur | Il porte les lettres.
+- le juge | Il rend la justice.
+= Souvent avec de la musique.
+
+? 2 procedes | « Son cri fit trembler sept montagnes. » Quel est ce procédé ?
++ une hyperbole
+- une question | C’est une affirmation.
+- une négation | Il n’y a pas de « ne… pas ».
+- un dialogue | Personne ne répond.
+= Une exagération.
+
+? 2 procedes | « Le lion du Manding se dressa. » De qui parle-t-on, avec cette image ?
++ du héros, courageux comme un lion
+- d’un vrai lion | C’est une métaphore.
+- d’une montagne | C’est une métaphore.
+- d’une statue | C’est une métaphore.
+= Métaphore : pas de mot « comme ».
+
+? 2 comparer | Quelle est la différence entre un conte et une légende ?
++ la légende part d’un lieu ou d’un fait réel
+- la légende est toujours vraie | Elle est transformée.
+- le conte est toujours vrai | Il est imaginaire.
+- il n’y en a pas | L’origine est différente.
+= Le conte est entièrement inventé.
+
+? 2 oeuvre | Qui est Balla Fasséké ?
++ le griot de Soundjata
+- son ennemi | C’est Soumaoro.
+- son père | C’est son griot.
+- un roi de France | C’est un griot du Manding.
+= Il garde la mémoire de la famille.
+
+? 2 autres | Quel génie de l’eau est lié à Saint-Louis ?
++ Mame Coumba Bang
+- Leuk | C’est le lièvre des contes.
+- Ndiadiane Ndiaye | Il est lié au Djolof.
+- Sogolon | C’est la mère de Soundjata.
+= Le génie protecteur du fleuve.
+
+? 2 procedes | « Il vit… Il vit… Il vit… » Quel est ce procédé ?
++ une anaphore
+- une comparaison | Il n’y a pas de « comme ».
+- une rime | C’est un début répété.
+- une métaphore | Il n’y a pas d’image.
+= On répète le même début.
+
+? 3 pieges | Tout ce que raconte une épopée est-il historique ?
++ non, la réalité y est embellie
+- oui, mot pour mot | Il y a du merveilleux.
+- non, le héros n’a jamais existé | Soundjata a existé.
+- oui, car c’est ancien | L’âge ne prouve rien.
+= On distingue le héros et le personnage historique.
+
+? 3 soundjata | Enfant, Soundjata ne marche pas, puis il se lève et devient roi. Que montre cette histoire ?
++ la volonté permet de surmonter les obstacles
+- il faut être né fort | Il commence faible.
+- il vaut mieux abandonner | Il réussit au contraire.
+- les rois ne marchent pas | Ce n’est pas la leçon.
+= Le héros grandit dans l’épreuve.
+
+@chapitre decrire | Décrire un lieu, un portrait | fiches/cinquieme-francais/decrire-lieu.html | fiches/cinquieme-francais/decrire-lieu.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion outils | Les outils | 1. Les outils
+@notion exemple | Un exemple | 2. Un exemple
+@notion portrait | Le portrait | 3. Le portrait
+@notion inseree | La description dans un récit | 5. Description insérée dans un récit
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 outils | Quelle expression aide à situer ?
++ au premier plan
+- très beau | Elle qualifie.
+- soudain | Elle marque le temps.
+- parce que | Elle donne une cause.
+= Au premier plan, au fond, à droite…
+
+? 1 outils | « La pirogue glisse comme une feuille. » C’est :
++ une comparaison
+- un ordre | C’est une affirmation.
+- une question | C’est une affirmation.
+- un dialogue | Personne ne parle.
+= Le mot « comme » relie les deux.
+
+? 1 exemple | « Les mangues embaumaient l’air. » Quel sens est utilisé ?
++ l’odorat
+- la vue | On parle d’une odeur.
+- l’ouïe | On parle d’une odeur.
+- le toucher | On parle d’une odeur.
+= Embaumer : sentir bon.
+
+? 1 retenir | Quel temps convient à une description dans un récit au passé ?
++ l’imparfait
+- le passé simple | Il raconte des actions.
+- le futur | Il parle de l’avenir.
+- l’impératif | Il donne des ordres.
+= « Les tissus claquaient au vent. »
+
+? 2 outils | Quel verbe remplace le mieux « il y a » dans « Il y a des arbres le long de la route » ?
++ Des arbres bordent la route.
+- Des arbres font la route. | Ce n’est pas le sens.
+- Des arbres sont la route. | Ce n’est pas le sens.
+- Des arbres ont la route. | Ce n’est pas le sens.
+= Border : être le long de.
+
+? 2 portrait | « Elle partageait toujours son goûter en trois. » Que montre cette phrase ?
++ sa générosité
+- sa taille | On parle de caractère.
+- sa colère | Elle partage.
+- son âge | On ne le donne pas.
+= Une action montre le caractère.
+
+? 2 exemple | Dans quel ordre décrit-on « au premier plan… plus loin… au fond » ?
++ du plus près au plus loin
+- du plus loin au plus près | On commence par le premier plan.
+- de haut en bas | On va vers le fond.
+- sans ordre | L’ordre est clair.
+= Le regard avance.
+
+? 2 portrait | Un portrait moral décrit :
++ le caractère
+- le visage | C’est le portrait physique.
+- les vêtements | C’est le portrait physique.
+- la maison | Ce n’est pas la personne.
+= Courageux, timide, généreux…
+
+? 2 exemple | « Les tissus claquaient au vent. » Quel sens est utilisé ?
++ l’ouïe
+- le goût | On parle d’un bruit.
+- l’odorat | On parle d’un bruit.
+- aucun | On entend les tissus.
+= Claquer : faire un bruit sec.
+
+? 2 inseree | Un même chemin est « joyeux » pour l’un et « effrayant » pour l’autre. Pourquoi ?
++ leur point de vue est différent
+- le chemin a changé | C’est le même chemin.
+- l’un des deux ment | Chacun dit ce qu’il ressent.
+- ils ne parlent pas français | Ce n’est pas la raison.
+= La description montre aussi celui qui regarde.
+
+? 3 pieges | « Il y avait un lit. Il y avait une table. Il y avait une chaise. » Comment améliorer ce texte ?
++ varier les verbes et organiser les détails
+- ajouter dix objets | La liste serait plus longue.
+- écrire plus gros | Le style reste le même.
+- tout mettre au futur | Le problème est la répétition.
+= Un lit étroit occupait le fond, une table bancale…
+
+? 3 inseree | Dans un récit, un « arbre desséché » près d’un homme seul peut suggérer :
++ sa solitude
+- sa richesse | L’arbre est mort.
+- la météo de demain | C’est une image.
+- son métier | Ce n’est pas un indice sûr.
+= Le décor peut avoir un sens symbolique.
+
+@chapitre dialogue | Le dialogue | fiches/cinquieme-francais/dialogue.html | fiches/cinquieme-francais/dialogue.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion presentation | La présentation | 1. La présentation
+@notion verbe | Choisir le verbe | 2. Choisir le verbe
+@notion indirect | Direct et indirect | 3. Discours direct et indirect
+@notion passe | Au passé | 5. Rapporter des paroles dans un récit au passé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 presentation | Que marque un tiret dans un dialogue ?
++ un changement de personnage
+- la fin de l’histoire | Le dialogue continue.
+- une faute | C’est un signe normal.
+- une addition | Ce n’est pas un calcul.
+= Un tiret, une réplique.
+
+? 1 verbe | Quel verbe veut dire « parler très fort » ?
++ hurler
+- chuchoter | C’est parler bas.
+- murmurer | C’est parler bas.
+- répondre | Il ne dit pas le volume.
+= Crier, s’écrier, hurler.
+
+? 1 retenir | Dans « Viens ! dit-il », « dit-il » s’appelle :
++ une incise
+- une réplique | C’est « Viens ! ».
+- un titre | C’est un morceau de phrase.
+- une strophe | C’est dans un poème.
+= Le sujet y est inversé.
+
+? 1 verbe | Quel verbe montre une émotion triste ?
++ gémir
+- plaisanter | C’est pour rire.
+- demander | C’est une question.
+- expliquer | C’est neutre.
+= Gémir : se plaindre.
+
+? 2 indirect | Mettez au style indirect : Elle demande : « Où vas-tu ? »
++ Elle demande où il va.
+- Elle demande où va-t-il. | Il n’y a plus d’inversion.
+- Elle demande où vas-tu. | « Tu » devient « il ».
+- Elle demande qu’il va. | On garde « où ».
+= Sans point d’interrogation.
+
+? 2 indirect | Mettez au style indirect : Il demande : « Est-ce loin ? »
++ Il demande si c’est loin.
+- Il demande est-ce loin. | On utilise « si ».
+- Il demande que c’est loin. | Question par oui ou non : « si ».
+- Il demande quand c’est loin. | On utilise « si ».
+= Question totale → si.
+
+? 2 presentation | Quelle phrase est bien écrite ?
++ « Où ? » demanda-t-il.
+- « Où ? » Demanda-t-il. | Pas de majuscule à l’incise.
+- « Où ? » demanda il. | Il manque -t-.
+- « Où ? » il demanda. | Le sujet est inversé.
+= Même après « ? » ou « ! ».
+
+? 2 passe | Mettez au style indirect : Awa a dit : « Je reviendrai demain. »
++ Awa a dit qu’elle reviendrait le lendemain.
+- Awa a dit qu’elle reviendra demain. | Le verbe est au passé : on change le temps et le repère.
+- Awa a dit que je reviendrai demain. | « Je » devient « elle ».
+- Awa a dit reviendrait demain. | Il faut « qu’elle ».
+= Futur → conditionnel ; demain → le lendemain.
+
+? 2 verbe | Quel verbe veut dire « répondre vivement » ?
++ répliquer
+- chuchoter | C’est parler bas.
+- avouer | C’est dire une vérité cachée.
+- interroger | C’est demander.
+= Ou « rétorquer ».
+
+? 2 retenir | Que peut montrer un dialogue, en plus de l’action ?
++ le caractère des personnages
+- le nombre de pages | Ce n’est pas son rôle.
+- le prix du livre | Ce n’est pas son rôle.
+- la date d’impression | Ce n’est pas son rôle.
+= La façon de parler révèle la personne.
+
+? 3 passe | Mettez au style indirect : Il demanda : « Où as-tu caché le cahier ? »
++ Il demanda où elle avait caché le cahier.
+- Il demanda où elle a caché le cahier. | Le passé composé devient plus-que-parfait.
+- Il demanda où avait-elle caché le cahier. | Il n’y a plus d’inversion.
+- Il demanda où tu avais caché le cahier. | « Tu » devient « elle ».
+= Passé composé → plus-que-parfait.
+
+? 3 pieges | « Bonjour. – Bonjour. – Ça va ? – Ça va. – Bien ? – Bien. » Quel est le défaut de ce dialogue ?
++ il n’apporte rien à l’histoire
+- il est trop poli | Le problème est qu’il est vide.
+- il n’a pas de tirets | Il en a.
+- il est trop difficile | Il est très simple.
+= On garde les paroles utiles.
+
+@chapitre theatre | Fable et théâtre | fiches/cinquieme-francais/fable-theatre.html | fiches/cinquieme-francais/fable-theatre.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion fable | Une fable | 1. Une fable
+@notion comiques | Les comiques | 3. Les comiques
+@notion oeuvres | Les œuvres | 5. Les œuvres intégrales au choix du programme de 5e
+@notion lire | Lire le théâtre | 6. Lire le théâtre
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 fable | Dans « Le Corbeau et le Renard », que veut le renard ?
++ le fromage
+- la voix du corbeau | Il fait semblant de l’aimer.
+- l’arbre | Il veut manger.
+- un ami | Il flatte par ruse.
+= Il flatte le corbeau pour l’obtenir.
+
+? 1 retenir | Qui a écrit beaucoup de comédies au XVIIe siècle ?
++ Molière
+- La Fontaine | Il écrivait des fables.
+- Senghor | C’est un poète du XXe siècle.
+- Birago Diop | C’est un conteur du XXe siècle.
+= L’Avare, Le Malade imaginaire…
+
+? 1 retenir | Les parties d’une pièce de théâtre s’appellent :
++ des actes et des scènes
+- des chapitres | C’est dans un roman.
+- des strophes | C’est dans un poème.
+- des paragraphes | C’est dans un texte en prose.
+= Un acte contient plusieurs scènes.
+
+? 1 comiques | Un personnage glisse et tombe. C’est un comique :
++ de gestes
+- de mots | Il ne dit rien de drôle.
+- de caractère | On rit de la chute.
+- de situation seulement | On rit surtout du mouvement.
+= Chutes, grimaces, coups de bâton.
+
+? 2 lire | Un personnage parle au public sans être entendu des autres. C’est :
++ un aparté
+- un monologue | Il parle seul sur scène.
+- une tirade | C’est une longue réplique.
+- une didascalie | C’est une indication de jeu.
+= « À part ».
+
+? 2 lire | Une très longue réplique s’appelle :
++ une tirade
+- un aparté | Il est dit à part.
+- une rime | C’est un son.
+- un acte | C’est une partie de la pièce.
+= Un personnage parle longtemps à un autre.
+
+? 2 oeuvres | Dans « Le Malade imaginaire », quel est le défaut d’Argan ?
++ il se croit toujours malade
+- il est trop courageux | Il a peur de la maladie.
+- il est menteur | Il croit vraiment être malade.
+- il est voleur | Ce n’est pas son défaut.
+= Une comédie de Molière, de 1673.
+
+? 2 oeuvres | Qui a écrit « Adja, militante du GRAS » ?
++ Marouba Fall
+- Molière | C’est un auteur français.
+- Mariama Bâ | Elle a écrit des romans.
+- Bernard Dadié | Il était ivoirien.
+= Un dramaturge sénégalais.
+
+? 2 fable | Quelle est la leçon du « Lièvre et la Tortue » ?
++ la constance vaut mieux que la vitesse
+- il faut courir vite | Le lièvre perd.
+- il faut dormir | C’est la faute du lièvre.
+- les tortues sont rapides | Elle avance sans s’arrêter.
+= Rien ne sert de se croire gagnant d’avance.
+
+? 2 comiques | Deux personnages se comprennent mal et parlent de deux choses différentes. C’est :
++ un quiproquo
+- une rime | C’est un son.
+- une morale | C’est une leçon.
+- un acte | C’est une partie de la pièce.
+= Comique de situation.
+
+? 3 pieges | Met-on des guillemets dans une scène de théâtre ?
++ non, le nom du personnage suffit
+- oui, à chaque réplique | Ils servent dans un récit.
+- oui, à la fin | Ils servent dans un récit.
+- non, car personne ne parle | Les personnages parlent.
+= LEUK. – Oncle Bouki !
+
+? 3 lire | Un personnage cache un objet, le public le voit, mais pas l’autre personnage. Pourquoi est-ce drôle ?
++ le public en sait plus que le personnage
+- l’objet est cher | Ce n’est pas la raison.
+- la scène est longue | Ce n’est pas la raison.
+- personne ne parle | Ils parlent au contraire.
+= On attend le moment où il va comprendre.
+
+@chapitre poesie | La poésie | fiches/cinquieme-francais/poesie.html | fiches/cinquieme-francais/poesie.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion poetes | Les poètes | Poètes à connaître
+@notion lire | Lire un poème | 1. Lire un poème
+@notion images | Les images | 2. Les images
+@notion ecrire | Écrire | 4. Écrire
+@notion amplification | Poésie et amplification | 5. Poésie et amplification
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Un groupe de vers s’appelle :
++ une strophe
+- un paragraphe | C’est dans un texte en prose.
+- une scène | C’est au théâtre.
+- un chapitre | C’est dans un roman.
+= Quatre vers : un quatrain.
+
+? 1 poetes | Qui a écrit « Chants d’ombre » ?
++ Léopold Sédar Senghor
+- David Diop | Il a écrit « Coups de pilon ».
+- Birago Diop | Il a écrit « Leurres et lueurs ».
+- Victor Hugo | C’est un poète français.
+= En 1945.
+
+? 1 images | « La mer comme un miroir » est :
++ une comparaison
+- une métaphore | Il y a le mot « comme ».
+- une rime | C’est une image.
+- une hyperbole | On n’exagère pas.
+= Le mot « comme » est présent.
+
+? 1 retenir | Combien de syllabes a un octosyllabe ?
+N 8
+= Octo : huit.
+
+? 2 retenir | Des rimes ABBA sont :
++ embrassées
+- croisées | Ce serait ABAB.
+- plates | Ce serait AABB.
+- libres | Elles suivent un modèle.
+= A entoure B.
+
+? 2 images | « La mer dort » est :
++ une personnification
+- une comparaison | Il n’y a pas de « comme ».
+- une anaphore | Rien ne se répète.
+- une rime | C’est une image.
+= La mer agit comme une personne.
+
+? 2 images | « Sous le sable, le serpent siffle » : quel son se répète ?
++ le son [s]
+- le son [m] | Il n’y en a pas.
+- le son [r] | On entend surtout [s].
+- le son [t] | On entend surtout [s].
+= Cette répétition s’appelle une allitération.
+
+? 2 lire | « Le vent du soir raconte aux joncs un vieux secret. » Que fait le vent ?
++ il parle comme une personne
+- il casse les joncs | Il « raconte ».
+- il s’arrête | Il « raconte ».
+- il pleut | Il « raconte ».
+= Personnification.
+
+? 2 ecrire | Dans un acrostiche, que forment les premières lettres des vers ?
++ un mot
+- un nombre | Ce sont des lettres.
+- une rime | Elle est à la fin des vers.
+- un dessin | Ce sont des lettres.
+= Par exemple AWA : trois vers.
+
+? 2 amplification | « Un pas, une course, une ruée » : que fait le poète ?
++ une gradation, de plus en plus forte
+- une négation | Il n’y a pas de « ne ».
+- une comparaison | Il n’y a pas de « comme ».
+- un dialogue | Personne ne parle.
+= L’intensité augmente.
+
+? 3 lire | Combien de syllabes a ce vers : « Le vent du soir sur la rivière » ?
+N 8
+= Le-vent-du-soir-sur-la-ri-vière : le e final ne compte pas.
+
+? 3 pieges | Un élève écrit : « C’est un poème car il y a des rimes. » Est-ce suffisant ?
++ non, un poème peut ne pas rimer, et une publicité peut rimer
+- oui, toujours | Le vers libre n’a pas de rimes.
+- oui, c’est la définition | Le rythme et les images comptent aussi.
+- non, un poème ne rime jamais | Beaucoup de poèmes riment.
+= Poésie : rythme, sons et images.
+
+@chapitre lettre | Lettre et courriel | fiches/cinquieme-francais/lettre-courriel.html | fiches/cinquieme-francais/lettre-courriel.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion comparer | Comparer | 1. Comparer
+@notion modele | Un modèle | 2. Modèle
+@notion courriel | Le courriel | 4. Le courriel et le message
+@notion fonctionnels | Les écrits fonctionnels | 5. Écrits fonctionnels : le destinataire doit pouvoir agir
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 comparer | Une lettre à sa cousine est une lettre :
++ personnelle
+- administrative | Elle s’adresse à une autorité.
+- anonyme | On la signe.
+- publique | Elle est privée.
+= Ton affectueux.
+
+? 1 retenir | Que met-on à la fin d’une lettre ?
++ la signature
+- la date | Elle est en haut.
+- l’objet | Il est en haut.
+- le titre | Une lettre n’a pas de titre.
+= Après la formule finale.
+
+? 1 courriel | Que doit contenir l’objet d’un courriel ?
++ le sujet, en quelques mots
+- tout le message | Il doit être court.
+- la signature | Elle est à la fin.
+- rien | Le destinataire doit savoir de quoi il s’agit.
+= « Absence du 5 mars – 5e B ».
+
+? 1 comparer | Dans une lettre administrative, on utilise :
++ « vous »
+- « tu » | C’est trop familier.
+- « on » seulement | On s’adresse à quelqu’un.
+- des surnoms | C’est trop familier.
+= Le vouvoiement montre le respect.
+
+? 2 comparer | Quelle formule termine une lettre au principal ?
++ Veuillez agréer, Monsieur le Principal, l’expression de mon respect.
+- Gros bisous | C’est pour la famille.
+- À plus ! | C’est trop familier.
+- Je t’embrasse | C’est pour un proche.
+= Une formule de politesse.
+
+? 2 modele | « Objet : demande d’une salle pour le club de lecture. » À quoi sert cette ligne ?
++ à annoncer la demande
+- à dire bonjour | C’est la formule d’appel.
+- à conclure | C’est la formule finale.
+- à donner la date | Elle est ailleurs.
+= Le lecteur comprend tout de suite.
+
+? 2 fonctionnels | Que doit contenir un avis de réunion ?
++ la date, l’heure et le lieu
+- une morale | Ce n’est pas une fable.
+- une description du ciel | Elle n’est pas utile.
+- un dialogue | Il n’est pas utile.
+= Pour que les gens puissent venir.
+
+? 2 courriel | Que fait-on avant d’envoyer un courriel ?
++ on le relit
+- on efface l’objet | Il est utile.
+- on l’écrit en abrégé | Ce n’est pas correct avec un professeur.
+- on oublie le fichier annoncé | On vérifie qu’il est joint.
+= Orthographe, destinataire, pièce jointe.
+
+? 2 pieges | Quelle erreur trouve-t-on dans « Salut Monsieur le Principal » ?
++ « Salut » est trop familier
+- « Monsieur » est trop poli | Il convient.
+- il manque un point | Ce n’est pas le problème.
+- « Principal » prend deux p au début | Ce n’est pas le cas.
+= On écrit « Monsieur le Principal, ».
+
+? 2 modele | « Un professeur nous accompagnera et nous rendrons la salle propre. » À quoi sert cette phrase ?
++ à rassurer et à convaincre
+- à se plaindre | On donne des garanties.
+- à refuser | On donne des garanties.
+- à faire rire | On donne des garanties.
+= Une bonne demande donne des raisons.
+
+? 3 fonctionnels | Dans une demande de salle, quelle information est inutile ?
++ le plat préféré des élèves
+- le jour souhaité | Il est utile.
+- l’heure | Elle est utile.
+- le nombre d’élèves | Il est utile.
+= On n’écrit que ce qui aide à décider.
+
+? 3 pieges | « Veuillez agréer l’expression de mon respect. » Cette phrase peut-elle remplacer l’objet ?
++ non, elle termine la lettre sans dire ce que l’on demande
+- oui, c’est la même chose | Elle ne donne pas la demande.
+- oui, si elle est au début | Elle va à la fin.
+- non, car elle est impolie | Elle est polie.
+= Objet : la demande ; formule finale : la politesse.

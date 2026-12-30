@@ -1,0 +1,1327 @@
+# Quiz de la page simulation/ – Sixième, mathématiques. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id sixieme-maths
+@classe Sixième
+@matiere Mathématiques
+
+@chapitre decimaux | Les nombres décimaux | fiches/sixieme-mathematiques/nombres-decimaux.html | fiches/sixieme-mathematiques/nombres-decimaux.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion tableau | Le tableau | Le tableau de numération
+@notion ecrire | Écrire un nombre | 1. Écrire un nombre de plusieurs façons
+@notion dix | Multiplier par 10, 100… | 2. Multiplier ou diviser par 10, 100, 1 000
+@notion unites | Les unités | 3. Unités
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Dans 37,25, quelle est la partie entière ?
+N 37
+= Elle est avant la virgule.
+
+? 1 dix | Combien font 3,47 × 10 ?
+N 34,7
+= La virgule avance d’un rang.
+
+? 1 tableau | Dans 2 053,407, quel est le chiffre des dixièmes ?
+N 4
+= C’est le premier chiffre après la virgule.
+
+? 1 ecrire | Comment écrit-on « six unités trente-cinq centièmes » ?
++ 6,35
+- 6,035 | Ce sont trente-cinq millièmes.
+- 635 | Il manque la virgule.
+- 63,5 | Il y a six unités.
+= 35 centièmes : 0,35.
+
+? 2 pieges | Lequel est égal à 4,5 ?
++ 4,50
+- 4,05 | Le 0 change la place du 5.
+- 45 | Il manque la virgule.
+- 0,45 | La virgule est mal placée.
+= Un zéro à la fin ne change rien.
+
+? 2 dix | Combien font 52,8 ÷ 100 ?
+N 0,528
+= La virgule recule de deux rangs.
+
+? 2 unites | 2,35 m font combien de cm ?
+N 235
+= 1 m = 100 cm.
+
+? 2 tableau | Dans 2 053, quel est le nombre de dizaines ?
+N 205
+= Le chiffre des dizaines est 5, le nombre de dizaines est 205.
+
+? 2 ecrire | Quel nombre est \(6 + \dfrac3{10} + \dfrac5{100}\) ?
+N 6,35
+= 3 dixièmes et 5 centièmes.
+
+? 2 dix | Multiplier par 0,1, c’est :
++ diviser par 10
+- multiplier par 10 | 0,1 est un dixième.
+- ajouter 0,1 | On multiplie.
+- diviser par 100 | C’est multiplier par 0,01.
+= \(50 \times 0{,}1 = 5\).
+
+? 3 unites | Un ruban de 3 m est coupé en morceaux de 25 cm. Combien de morceaux obtient-on ?
+N 12
+= 300 cm ÷ 25 cm.
+
+? 3 pieges | Que vaut le chiffre 7 dans 5,073 ?
++ 7 centièmes
+- 7 dixièmes | Il est à la deuxième place.
+- 7 unités | Il est après la virgule.
+- 7 millièmes | C’est le 3 qui est à cette place.
+= Dixièmes : 0 ; centièmes : 7 ; millièmes : 3.
+
+@chapitre rangement | Comparer et ranger | fiches/sixieme-mathematiques/rangement.html | fiches/sixieme-mathematiques/rangement.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion comparer | Comparer | 1. Comparer
+@notion encadrer | Encadrer et arrondir | 2. Encadrer et arrondir
+@notion intercaler | Intercaler | 3. Intercaler
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 comparer | Quel est le plus grand nombre ?
++ 5,3
+- 5,27 | \(5{,}30 > 5{,}27\).
+- 5,2 | 2 dixièmes, c’est moins que 3.
+- 5,09 | 0 dixième, c’est moins.
+= On compare d’abord les dixièmes.
+
+? 1 retenir | Que veut dire le signe < ?
++ est plus petit que
+- est plus grand que | C’est >.
+- est égal à | C’est =.
+- est différent de | C’est ≠.
+= La pointe montre le plus petit.
+
+? 1 retenir | Ranger dans l’ordre croissant, c’est aller :
++ du plus petit au plus grand
+- du plus grand au plus petit | C’est l’ordre décroissant.
+- au hasard | Il y a un ordre.
+- du plus long au plus court | On compare les valeurs.
+= Croissant : on monte.
+
+? 1 encadrer | Entre quels entiers qui se suivent se trouve 3,7 ?
++ 3 et 4
+- 2 et 3 | 3,7 dépasse 3.
+- 3 et 7 | Ils ne se suivent pas.
+- 4 et 5 | 3,7 est avant 4.
+= \(3 < 3{,}7 < 4\).
+
+? 2 encadrer | Arrondissez 7,468 à l’unité.
+N 7
+= Le chiffre suivant est 4 : on garde 7.
+
+? 2 encadrer | Arrondissez 7,468 au dixième.
+N 7,5
+= Le chiffre suivant est 6 : on monte.
+
+? 2 pieges | Quel nombre est le plus petit ?
++ 3,12
+- 3,9 | \(3{,}90 > 3{,}12\).
+- 3,2 | \(3{,}20 > 3{,}12\).
+- 3,21 | \(3{,}21 > 3{,}12\).
+= Écrivez deux chiffres après la virgule.
+
+? 2 intercaler | Quel nombre est entre 2,4 et 2,5 ?
++ 2,45
+- 2,54 | Il est plus grand que 2,5.
+- 2,39 | Il est plus petit que 2,4.
+- 2,6 | Il est plus grand que 2,5.
+= \(2{,}40 < 2{,}45 < 2{,}50\).
+
+? 2 comparer | Quel rangement est dans l’ordre croissant ?
++ 0,8 – 1,05 – 1,5
+- 1,5 – 1,05 – 0,8 | C’est l’ordre décroissant.
+- 0,8 – 1,5 – 1,05 | 1,05 est plus petit que 1,5.
+- 1,05 – 0,8 – 1,5 | 0,8 est le plus petit.
+= On compare les unités, puis les dixièmes.
+
+? 2 intercaler | Combien y a-t-il de nombres décimaux entre 2,4 et 2,5 ?
++ une infinité
+- aucun | 2,45 en est un.
+- neuf | Il y a aussi 2,411, 2,4111…
+- un seul | Il y en a beaucoup d’autres.
+= On peut toujours ajouter des chiffres.
+
+? 3 encadrer | Une planche mesure 2,348 m. Quelle est sa longueur arrondie au centimètre, en m ?
+N 2,35
+= Le centimètre est le centième de mètre.
+
+? 3 pieges | Un élève dit : « 4,125 est plus grand que 4,3 car 125 > 3. » Que répondre ?
++ c’est faux : 1 dixième est plus petit que 3 dixièmes
+- c’est vrai | \(4{,}125 < 4{,}300\).
+- c’est vrai, il a plus de chiffres | Le nombre de chiffres ne compte pas.
+- ils sont égaux | Les dixièmes sont différents.
+= On compare chiffre par chiffre.
+
+@chapitre addition | L’addition | fiches/sixieme-mathematiques/addition.html | fiches/sixieme-mathematiques/addition.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion poser | Poser | 1. Poser une addition
+@notion malin | Calculer malin | 2. Calculer malin
+@notion durees | Les durées | 3. Ajouter des durées
+@notion perimetre | Le périmètre | 4. Périmètre
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment s’appelle le résultat d’une addition ?
++ la somme
+- le produit | C’est le résultat d’une multiplication.
+- la différence | C’est le résultat d’une soustraction.
+- le quotient | C’est le résultat d’une division.
+= Les nombres ajoutés sont les termes.
+
+? 1 poser | Calculez 2,5 + 1,3.
+N 3,8
+= Dixièmes avec dixièmes.
+
+? 1 perimetre | Un triangle a des côtés de 4 cm, 5 cm et 6 cm. Quel est son périmètre, en cm ?
+N 15
+= On ajoute les trois côtés.
+
+? 1 retenir | \(14 + 0\) est égal à :
+N 14
+= Ajouter 0 ne change rien.
+
+? 2 poser | Calculez 12,45 + 3,7.
+N 16,15
+= On écrit 3,70 pour aligner.
+
+? 2 malin | Calculez 4,7 + 12 + 5,3.
+N 22
+= On regroupe \(4{,}7 + 5{,}3 = 10\).
+
+? 2 malin | Calculez 398 + 57.
+N 455
+= \(400 + 55\).
+
+? 2 pieges | Pour poser 8,25 + 13, comment écrit-on 13 ?
++ 13,00
+- 0,13 | Sa valeur change.
+- 1,3 | Sa valeur change.
+- 130 | Sa valeur change.
+= Virgule sous virgule.
+
+? 2 durees | 45 min + 35 min font 1 h et combien de minutes ?
+N 20
+= 80 min = 60 min + 20 min.
+
+? 2 poser | Quel est un bon ordre de grandeur de 198 + 303 ?
++ 500
+- 400 | \(200 + 300\).
+- 5 000 | C’est dix fois trop.
+- 50 | C’est dix fois trop petit.
+= On arrondit d’abord.
+
+? 3 durees | Un car part à 7 h 45 et roule 2 h 30 min. Il arrive à 10 h et combien de minutes ?
+N 15
+= 9 h 75 min = 10 h 15 min.
+
+? 3 poser | Awa achète un cahier à 350 F, un stylo à 125 F et une règle à 200 F. Combien paie-t-elle, en F ?
+N 675
+= \(350 + 125 + 200\).
+
+@chapitre soustraction | La soustraction | fiches/sixieme-mathematiques/soustraction.html | fiches/sixieme-mathematiques/soustraction.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion poser | Poser | 1. Poser
+@notion manquant | Le nombre manquant | 2. Trouver un nombre manquant
+@notion mental | Calcul mental | 3. Calcul mental
+@notion suites | Suites d’opérations | 4. Suites d’additions et de soustractions
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment s’appelle le résultat d’une soustraction ?
++ la différence
+- la somme | C’est pour l’addition.
+- le reste d’une division | C’est une autre opération.
+- le facteur | C’est pour la multiplication.
+= \(9 - 4 = 5\) : 5 est la différence.
+
+? 1 poser | Calculez 7,8 − 2,5.
+N 5,3
+= Dixièmes avec dixièmes.
+
+? 1 mental | Calculez 100 − 35.
+N 65
+= \(35 + 65 = 100\).
+
+? 1 manquant | Quel nombre manque ? \(\ldots + 6 = 15\)
+N 9
+= \(15 - 6\).
+
+? 2 poser | Calculez 50 − 17,85.
+N 32,15
+= On écrit 50,00.
+
+? 2 mental | On paie 1 350 F avec 2 000 F. Combien rend-on, en F ?
+N 650
+= \(2\,000 - 1\,350\).
+
+? 2 mental | Calculez 83 − 29.
+N 54
+= \(84 - 30\) : on ajoute 1 aux deux nombres.
+
+? 2 manquant | Quel nombre manque ? \(\ldots - 3{,}5 = 8\)
+N 11,5
+= \(8 + 3{,}5\).
+
+? 2 suites | Calculez 15 − 6 + 4.
+N 13
+= De gauche à droite : \(9 + 4\).
+
+? 2 suites | Calculez 15 − (6 + 4).
+N 5
+= La parenthèse d’abord.
+
+? 3 pieges | Pour 52 − 38, un élève écrit 26. Quelle est la bonne réponse ?
+N 14
+= Il a calculé 8 − 2 au lieu de faire une retenue.
+
+? 3 manquant | Quel nombre manque ? \(20 - \ldots = 6{,}2\)
+N 13,8
+= \(20 - 6{,}2\).
+
+@chapitre multiplication | La multiplication | fiches/sixieme-mathematiques/multiplication.html | fiches/sixieme-mathematiques/multiplication.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion virgule | Placer la virgule | 1. Placer la virgule
+@notion malin | Calculer malin | 2. Calculer malin
+@notion developper | Développer et factoriser | 3. Développer et factoriser
+@notion agrandit | Le produit peut diminuer | 4. Multiplier n’agrandit pas toujours
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment s’appelle le résultat d’une multiplication ?
++ le produit
+- la somme | C’est pour l’addition.
+- le quotient | C’est pour la division.
+- la différence | C’est pour la soustraction.
+= Les nombres multipliés sont les facteurs.
+
+? 1 retenir | Combien font \(745 \times 0\) ?
+N 0
+= Tout nombre multiplié par 0 donne 0.
+
+? 1 malin | Combien font \(7 \times 8\) ?
+N 56
+= À connaître par cœur.
+
+? 1 retenir | Combien vaut \(6^2\) ?
+N 36
+= \(6 \times 6\).
+
+? 2 virgule | Calculez \(3{,}2 \times 4\).
+N 12,8
+= \(32 \times 4 = 128\), un chiffre après la virgule.
+
+? 2 pieges | Calculez \(0{,}2 \times 0{,}3\).
+N 0,06
+= \(2 \times 3 = 6\), deux chiffres après la virgule.
+
+? 2 malin | Calculez \(25 \times 17 \times 4\).
+N 1700
+= \(25 \times 4 = 100\).
+
+? 2 malin | Multiplier par 0,5, c’est :
++ diviser par 2
+- multiplier par 5 | 0,5 est un demi.
+- diviser par 5 | 0,5 est un demi.
+- ajouter 0,5 | On multiplie.
+= La moitié.
+
+? 2 malin | Calculez \(7 \times 98\).
+N 686
+= \(700 - 14\).
+
+? 2 developper | Calculez \(8{,}3 \times 7 + 8{,}3 \times 3\).
+N 83
+= \(8{,}3 \times 10\).
+
+? 3 agrandit | \(8 \times 0{,}5\) est-il plus grand que 8 ?
++ non, il vaut 4
+- oui, car on multiplie | On multiplie par un nombre plus petit que 1.
+- oui, il vaut 40 | \(8 \times 5 = 40\).
+- non, il vaut 0 | 0,5 n’est pas zéro.
+= Multiplier n’agrandit pas toujours.
+
+? 3 virgule | Un tissu coûte 1 500 F le mètre. Combien coûtent 2,5 m, en F ?
+N 3750
+= \(3\,000 + 750\).
+
+@chapitre division | La division | fiches/sixieme-mathematiques/division.html | fiches/sixieme-mathematiques/division.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion euclidienne | La division euclidienne | 1. Division euclidienne
+@notion decimal | Le quotient décimal | 2. Quotient décimal
+@notion criteres | Les critères de divisibilité | 3. Critères de divisibilité
+@notion multiple | Multiple et diviseur | 4. Multiple et diviseur
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment s’appelle le résultat d’une division ?
++ le quotient
+- le produit | C’est pour la multiplication.
+- la somme | C’est pour l’addition.
+- le dividende | C’est le nombre que l’on divise.
+= Dividende ÷ diviseur = quotient.
+
+? 1 euclidienne | On partage 20 mangues entre 6 enfants. Combien de mangues reste-t-il ?
+N 2
+= \(20 = 6 \times 3 + 2\).
+
+? 1 criteres | Lequel est divisible par 10 ?
++ 460
+- 465 | Il se termine par 5.
+- 406 | Il se termine par 6.
+- 104 | Il se termine par 4.
+= Il se termine par 0.
+
+? 1 multiple | Lequel est un multiple de 5 ?
++ 35
+- 52 | Il se termine par 2.
+- 51 | Il se termine par 1.
+- 54 | Il se termine par 4.
+= \(35 = 5 \times 7\).
+
+? 2 euclidienne | Dans la division de 157 par 12, quel est le quotient entier ?
+N 13
+= \(12 \times 13 = 156\), reste 1.
+
+? 2 decimal | Calculez \(27 \div 4\).
+N 6,75
+= \(24 + 3\), et \(3 \div 4 = 0{,}75\).
+
+? 2 retenir | Calculez \(7{,}5 \div 0{,}5\).
+N 15
+= \(75 \div 5\).
+
+? 2 criteres | Lequel est divisible par 3 ?
++ 471
+- 472 | \(4+7+2 = 13\).
+- 470 | \(4+7+0 = 11\).
+- 473 | \(4+7+3 = 14\).
+= \(4+7+1 = 12\), multiple de 3.
+
+? 2 pieges | Dans une division par 7, quel reste est impossible ?
++ 8
+- 6 | Il est plus petit que 7.
+- 0 | La division tombe juste.
+- 3 | Il est plus petit que 7.
+= Le reste est plus petit que le diviseur.
+
+? 2 retenir | Peut-on diviser un nombre par 0 ?
++ non, jamais
+- oui, on trouve 0 | Aucun nombre multiplié par 0 ne donne 5.
+- oui, on trouve 1 | C’est impossible.
+- oui, si le nombre est grand | C’est impossible.
+= Partager entre zéro personne n’a pas de sens.
+
+? 3 pieges | 25 élèves prennent des taxis de 4 places. Combien de taxis faut-il ?
+N 7
+= 6 taxis pour 24 élèves, et un de plus.
+
+? 3 euclidienne | Le diviseur est 9, le quotient 12 et le reste 5. Quel est le dividende ?
+N 113
+= \(9 \times 12 + 5\).
+
+@chapitre organisation | Organiser un calcul | fiches/sixieme-mathematiques/organisation-calcul.html | fiches/sixieme-mathematiques/organisation-calcul.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion priorites | Les priorités | 1. Priorités
+@notion exemple | Un problème | 3. Exemple
+@notion benefice | Achat, vente, bénéfice | 4. Prix d’achat, de vente, bénéfice
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 priorites | Calculez \(5 + 3 \times 4\).
+N 17
+= La multiplication d’abord : \(5 + 12\).
+
+? 1 priorites | Calculez \((5 + 3) \times 4\).
+N 32
+= La parenthèse d’abord.
+
+? 1 retenir | Que calcule-t-on en premier ?
++ ce qui est entre parenthèses
+- les additions | Elles viennent à la fin.
+- les soustractions | Elles viennent à la fin.
+- le dernier nombre | Il y a un ordre à suivre.
+= Puis × et ÷, puis + et −.
+
+? 1 benefice | On achète un sac 3 000 F et on le vend 4 000 F. Quel est le bénéfice, en F ?
+N 1000
+= Vente − achat.
+
+? 2 priorites | Calculez \(20 - 12 \div 4\).
+N 17
+= \(20 - 3\).
+
+? 2 priorites | Calculez \(2 \times [15 - (4 + 6)]\).
+N 10
+= \(2 \times 5\).
+
+? 2 exemple | 3 cahiers à 350 F et 2 livres à 2 500 F. Quel est le prix total, en F ?
+N 6050
+= \(1\,050 + 5\,000\).
+
+? 2 benefice | On achète à 5 000 F, avec 500 F de transport, et on vend à 5 200 F. Que fait-on ?
++ une perte de 300 F
+- un bénéfice de 200 F | Il faut compter le transport.
+- un bénéfice de 700 F | On a dépensé 5 500 F.
+- ni l’un ni l’autre | 5 200 F est moins que 5 500 F.
+= Prix de revient : 5 500 F.
+
+? 2 pieges | Quel calcul donne le prix de 4 pains à 150 F et d’un lait à 500 F ?
++ \(4 \times 150 + 500\)
+- \(4 \times (150 + 500)\) | On paierait quatre laits.
+- \(4 + 150 + 500\) | Il y a quatre pains.
+- \(4 \times 150 \times 500\) | On ajoute le lait.
+= 1 100 F.
+
+? 2 retenir | Quel nombre manque ? \(\ldots \times 7 = 63\)
+N 9
+= \(63 \div 7\).
+
+? 3 exemple | On paie 3 stylos à 125 F avec un billet de 1 000 F. Combien rend-on, en F ?
+N 625
+= \(1\,000 - 375\).
+
+? 3 pieges | Ali a 12 ans. Il achète 5 mangues à 100 F. Combien paie-t-il ? Quelle donnée est inutile ?
++ son âge
+- le nombre de mangues | On en a besoin.
+- le prix d’une mangue | On en a besoin.
+- toutes sont utiles | L’âge ne sert pas au calcul.
+= On trie les données avant de calculer.
+
+@chapitre proportion | La proportionnalité | fiches/sixieme-mathematiques/proportionnalite.html | fiches/sixieme-mathematiques/proportionnalite.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion tableau | Compléter un tableau | 1. Compléter un tableau
+@notion unite | Passer par l’unité | 2. Passer par l’unité
+@notion pourcentages | Les pourcentages | 3. Pourcentages usuels
+@notion echelle | L’échelle | 4. Échelle
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 tableau | Un cahier coûte 250 F. Combien coûtent 3 cahiers, en F ?
+N 750
+= \(3 \times 250\).
+
+? 1 pourcentages | Combien font 50 % de 600 ?
+N 300
+= 50 %, c’est la moitié.
+
+? 1 pourcentages | Combien font 10 % de 600 ?
+N 60
+= On divise par 10.
+
+? 1 unite | 5 mangues coûtent 500 F. Combien coûte une mangue, en F ?
+N 100
+= \(500 \div 5\).
+
+? 2 unite | 4 kg de riz coûtent 1 800 F. Combien coûtent 7 kg, en F ?
+N 3150
+= 450 F le kilo.
+
+? 2 pourcentages | Combien font 25 % de 600 ?
+N 150
+= 25 %, c’est le quart.
+
+? 2 echelle | Sur un plan au 1/100, une chambre mesure 4 cm. Quelle est sa vraie longueur, en m ?
+N 4
+= 1 cm représente 1 m.
+
+? 2 tableau | 3 kg coûtent 750 F et 5 kg coûtent 1 250 F. Combien coûtent 8 kg, en F ?
+N 2000
+= \(3 + 5 = 8\) : on ajoute les prix.
+
+? 2 pieges | Quelles grandeurs ne sont pas proportionnelles ?
++ l’âge et la taille
+- le nombre de pains et le prix | Chaque pain a le même prix.
+- les litres d’essence et le prix | Chaque litre a le même prix.
+- le nombre de cahiers et leur masse | Chaque cahier a la même masse.
+= On ne double pas de taille en doublant d’âge.
+
+? 2 retenir | Une voiture fait 180 km en 3 h à vitesse régulière. Quelle est sa vitesse, en km/h ?
+N 60
+= La distance parcourue en une heure.
+
+? 3 pieges | Une robe de 6 000 F a une remise de 10 %. Quel est le nouveau prix, en F ?
+N 5400
+= On enlève 600 F.
+
+? 3 unite | 3 ouvriers font un travail en 6 jours. Plus d’ouvriers mettraient :
++ moins de jours : ce n’est pas une proportionnalité
+- plus de jours | Le travail irait plus vite.
+- le même temps | Le travail irait plus vite.
+- 0 jour | Il faut toujours du temps.
+= Quand l’un augmente, l’autre diminue.
+
+@chapitre relatifs | Les nombres relatifs | fiches/sixieme-mathematiques/decimaux-relatifs.html | fiches/sixieme-mathematiques/decimaux-relatifs.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion usage | À quoi servent-ils ? | 1. À quoi servent-ils ?
+@notion comparer | Comparer | 2. Comparer
+@notion calculer | Additionner et soustraire | 3. Additionner et soustraire
+@notion deplacement | Avec un déplacement | 4. Avec un déplacement
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 usage | Que veut dire −3 °C ?
++ 3 degrés sous zéro
+- 3 degrés au-dessus de zéro | C’est +3 °C.
+- 30 degrés | Le signe − veut dire « sous zéro ».
+- pas de température | C’est une température très froide.
+= L’eau gèle à 0 °C.
+
+? 1 retenir | Quel est l’opposé de +5 ?
+N -5
+= Même distance à zéro, signe contraire.
+
+? 1 comparer | Quel nombre est le plus petit ?
++ −8
+- −2 | Il est plus près de zéro.
+- 0 | Il est plus grand que tout négatif.
+- 1 | Il est positif.
+= Le plus à gauche sur la droite.
+
+? 1 calculer | \((+4) + (+3)\) est égal à :
+N 7
+= Deux gains s’ajoutent.
+
+? 2 calculer | \((-4) + (-3)\) est égal à :
+N -7
+= Deux pertes s’ajoutent.
+
+? 2 calculer | \((-9) + (+5)\) est égal à :
+N -4
+= On perd 9 et on gagne 5.
+
+? 2 calculer | \((+9) + (-5)\) est égal à :
+N 4
+= On gagne 9 et on perd 5.
+
+? 2 deplacement | On part de −3 et on avance de 5 vers la droite. Où arrive-t-on ?
+N 2
+= \((-3) + (+5)\).
+
+? 2 usage | Un ascenseur est au 2e sous-sol (−2). Il monte de 5 étages. À quel étage arrive-t-il ?
+N 3
+= \(-2 + 5\).
+
+? 2 pieges | Quel rangement est dans l’ordre croissant ?
++ −10 ; −1 ; 0 ; 3
+- −1 ; −10 ; 0 ; 3 | −10 est plus petit que −1.
+- 0 ; −1 ; 3 ; −10 | Les négatifs viennent d’abord.
+- 3 ; 0 ; −1 ; −10 | C’est l’ordre décroissant.
+= Du plus petit au plus grand.
+
+? 3 calculer | \((-2) - (-6)\) est égal à :
+N 4
+= Soustraire, c’est ajouter l’opposé : \(-2 + 6\).
+
+? 3 usage | Le matin il fait −4 °C, l’après-midi 9 °C. De combien de degrés la température a-t-elle monté ?
+N 13
+= \(9 - (-4)\).
+
+@chapitre reperage | Se repérer | fiches/sixieme-mathematiques/reperage.html | fiches/sixieme-mathematiques/reperage.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion droite | Sur la droite | 1. Sur la droite
+@notion plan | Dans le plan | 2. Dans le plan
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quelle est l’abscisse de l’origine sur une droite graduée ?
+N 0
+= C’est le point de départ.
+
+? 1 plan | Dans M(3 ; 2), quelle est l’ordonnée ?
+N 2
+= L’ordonnée vient en second.
+
+? 1 plan | Quel axe est vertical ?
++ l’axe des ordonnées
+- l’axe des abscisses | Il est horizontal.
+- les deux | Un seul est vertical.
+- aucun | Un axe est vertical.
+= Abscisses : horizontal.
+
+? 1 retenir | Combien de coordonnées faut-il pour placer un point dans le plan ?
+N 2
+= Une abscisse et une ordonnée.
+
+? 2 droite | A a pour abscisse 2 et B a pour abscisse 9. Quelle est la distance AB ?
+N 7
+= \(9 - 2\).
+
+? 2 droite | A(−3) et B(2,5). Quelle est la distance AB ?
+N 5,5
+= \(2{,}5 - (-3)\).
+
+? 2 plan | Pour placer P(5 ; 1), que fait-on depuis l’origine ?
++ 5 vers la droite, 1 vers le haut
+- 1 vers la droite, 5 vers le haut | On placerait (1 ; 5).
+- 5 vers le haut, 1 vers la gauche | L’abscisse est 5.
+- 6 vers la droite | L’ordonnée est 1.
+= Abscisse d’abord.
+
+? 2 plan | Quel point est sur l’axe des abscisses ?
++ (4 ; 0)
+- (0 ; 4) | Il est sur l’axe vertical.
+- (4 ; 4) | Il n’est sur aucun axe.
+- (1 ; 4) | Il n’est sur aucun axe.
+= Son ordonnée est 0.
+
+? 2 plan | Le point (−2 ; 3) est, par rapport à l’origine :
++ à gauche et en haut
+- à droite et en haut | L’abscisse est négative.
+- à gauche et en bas | L’ordonnée est positive.
+- à droite et en bas | C’est (2 ; −3).
+= Négatif : vers la gauche.
+
+? 2 droite | Quel point est juste au milieu entre 4 et 10 ?
+N 7
+= \((4 + 10) \div 2\).
+
+? 3 pieges | Un élève place (2 ; 5) en allant 5 à droite et 2 en haut. Quel point a-t-il placé ?
++ (5 ; 2)
+- (2 ; 5) | Il a inversé les nombres.
+- (7 ; 0) | Il est monté de 2.
+- (2 ; 2) | Il est allé 5 à droite.
+= Il a interverti les coordonnées.
+
+? 3 pieges | Sur une droite, la distance de 0 à 1 est de 2 cm. À combien de cm de 0 place-t-on 4 ?
+N 8
+= L’écart est toujours le même : \(4 \times 2\).
+
+@chapitre geometrie | Droites et segments | fiches/sixieme-mathematiques/introduction-geometrie.html | fiches/sixieme-mathematiques/introduction-geometrie.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion instruments | Les instruments | 2. Les instruments
+@notion alignes | Points alignés | 3. Points alignés
+@notion positions | Deux droites | 4. Positions de deux droites
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 instruments | Avec quel instrument trace-t-on un cercle ?
++ le compas
+- l’équerre | Elle sert aux angles droits.
+- le rapporteur | Il mesure les angles.
+- la règle | Elle trace des lignes droites.
+= Il sert aussi à reporter une longueur.
+
+? 1 instruments | Avec quel instrument vérifie-t-on un angle droit ?
++ l’équerre
+- le compas | Il trace des cercles.
+- la gomme | Elle efface.
+- la règle seule | Elle ne montre pas l’angle.
+= Elle a un angle droit.
+
+? 1 retenir | Que désigne [AB] ?
++ le segment d’extrémités A et B
+- la droite passant par A et B | C’est (AB).
+- la longueur | C’est AB.
+- la demi-droite | C’est [AB).
+= Avec des crochets des deux côtés.
+
+? 1 retenir | Combien de droites passent par deux points différents ?
+N 1
+= Une seule.
+
+? 2 retenir | Que désigne [AB) ?
++ une demi-droite qui commence en A
+- une demi-droite qui commence en B | Le crochet est du côté de A.
+- un segment | Il aurait deux crochets.
+- une droite | Elle aurait deux parenthèses.
+= Elle est limitée d’un seul côté.
+
+? 2 alignes | M est sur [AB]. AM = 3 cm et MB = 5 cm. Combien mesure AB, en cm ?
+N 8
+= \(AM + MB = AB\).
+
+? 2 alignes | I est le milieu de [AB] et AB = 12 cm. Combien mesure AI, en cm ?
+N 6
+= La moitié.
+
+? 2 positions | Deux droites qui se coupent à angle droit sont :
++ perpendiculaires
+- parallèles | Elles ne se coupent pas.
+- confondues | Elles sont l’une sur l’autre.
+- alignées | Ce mot est pour des points.
+= On note ⊥.
+
+? 2 positions | Des droites sécantes ont combien de points communs ?
+N 1
+= Le point où elles se coupent.
+
+? 2 pieges | Que désigne AB, sans crochets ni parenthèses ?
++ une longueur
+- une droite | C’est (AB).
+- un segment | C’est [AB].
+- deux points | Ce sont A et B.
+= Par exemple AB = 5 cm.
+
+? 3 pieges | M est à 4 cm de A et à 4 cm de B. Est-ce forcément le milieu de [AB] ?
++ non, il doit aussi être sur le segment
+- oui, toujours | Il peut être au-dessus du segment.
+- oui, car 4 = 4 | Il faut aussi l’alignement.
+- non, un milieu n’existe pas | Un segment a un milieu.
+= Il peut être ailleurs sur la médiatrice.
+
+? 3 alignes | A, B et C sont alignés, AB = 7 cm, BC = 3 cm, et C est entre A et B. Combien mesure AC, en cm ?
+N 4
+= \(7 - 3\).
+
+@chapitre perpendiculaires | Perpendiculaires et parallèles | fiches/sixieme-mathematiques/perpendiculaires-paralleles.html | fiches/sixieme-mathematiques/perpendiculaires-paralleles.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion construire | Construire | 1. Construire
+@notion proprietes | Les propriétés | 2. Propriétés
+@notion mediatrice | La médiatrice | 3. Médiatrice
+@notion distance | La distance à une droite | 4. Distance d’un point à une droite
+@notion pieges | Le piège | Pièges à éviter
+
+? 1 retenir | Quel signe veut dire « est parallèle à » ?
++ ∥
+- ⊥ | Il veut dire « perpendiculaire ».
+- = | Il veut dire « égal ».
+- ∈ | Il veut dire « appartient à ».
+= (d) ∥ (d′).
+
+? 1 retenir | Les rails d’un train sont :
++ parallèles
+- perpendiculaires | Ils ne se croisent pas.
+- sécants | Ils ne se croisent pas.
+- courts | On parle de leur position.
+= L’écart reste le même.
+
+? 1 mediatrice | Qu’est-ce que la médiatrice de [AB] ?
++ la perpendiculaire à [AB] en son milieu
+- une parallèle à [AB] | Elle coupe [AB].
+- le milieu de [AB] | C’est un point.
+- une droite passant par A | Elle passe par le milieu.
+= Deux conditions : milieu et angle droit.
+
+? 1 construire | Avec quoi trace-t-on une perpendiculaire ?
++ l’équerre
+- la gomme | Elle efface.
+- le rapporteur seulement | L’équerre est plus simple.
+- à main levée | Ce n’est pas précis.
+= On place l’angle droit sur la droite.
+
+? 2 proprietes | a ⊥ d et b ⊥ d. Que peut-on dire de a et b ?
++ elles sont parallèles
+- elles sont perpendiculaires | Faites un dessin.
+- elles se coupent | Faites un dessin.
+- rien | Une propriété permet de conclure.
+= Perpendiculaires à une même droite.
+
+? 2 proprietes | a ∥ b et d ⊥ a. Que peut-on dire de d et b ?
++ elles sont perpendiculaires
+- elles sont parallèles | Faites un dessin.
+- elles sont confondues | Faites un dessin.
+- rien | Une propriété permet de conclure.
+= Perpendiculaire à l’une, donc à l’autre.
+
+? 2 mediatrice | M est sur la médiatrice de [AB] et MA = 7 cm. Combien mesure MB, en cm ?
+N 7
+= M est à égale distance de A et de B.
+
+? 2 distance | Quel est le plus court chemin d’un point à une droite ?
++ le segment perpendiculaire à la droite
+- un segment oblique | Il est plus long.
+- une parallèle | Elle ne rejoint pas la droite.
+- un demi-cercle | Il est plus long.
+= C’est la distance du point à la droite.
+
+? 2 retenir | Par un point donné, combien de parallèles à une droite peut-on tracer ?
+N 1
+= Une seule.
+
+? 2 proprietes | a ∥ b et b ∥ c. Que peut-on dire de a et c ?
++ elles sont parallèles
+- elles sont perpendiculaires | Faites un dessin.
+- elles se coupent | Faites un dessin.
+- rien | Une propriété permet de conclure.
+= Toutes les trois ont la même direction.
+
+? 3 pieges | Sur un dessin, deux droites « ont l’air » parallèles. Est-ce une preuve ?
++ non, il faut vérifier ou citer une propriété
+- oui, l’œil suffit | L’œil peut se tromper.
+- oui, si le dessin est propre | Il faut une propriété.
+- non, car les parallèles n’existent pas | Elles existent.
+= En géométrie, on justifie.
+
+? 3 mediatrice | NA = 5 cm et NB = 5 cm. Où est le point N ?
++ sur la médiatrice de [AB]
+- forcément au milieu de [AB] | Il peut être ailleurs.
+- sur la droite (AB) seulement | Il peut être en dehors.
+- en A | NA vaudrait 0.
+= Il est à égale distance de A et de B.
+
+@chapitre angles | Les angles | fiches/sixieme-mathematiques/angles.html | fiches/sixieme-mathematiques/angles.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion sortes | Les sortes d’angles | 1. Les sortes d’angles
+@notion mesurer | Mesurer | 2. Mesurer
+@notion calculer | Calculer | 4. Calculer
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Avec quel instrument mesure-t-on un angle ?
++ le rapporteur
+- la règle | Elle mesure des longueurs.
+- le compas | Il trace des cercles.
+- la balance | Elle mesure des masses.
+= En degrés.
+
+? 1 retenir | Combien mesure un angle droit, en degrés ?
+N 90
+= Un quart de tour.
+
+? 1 retenir | Combien mesure un angle plat, en degrés ?
+N 180
+= Un demi-tour.
+
+? 1 sortes | Un angle de 40° est :
++ aigu
+- obtus | Il serait plus grand que 90°.
+- droit | Il mesurerait 90°.
+- plat | Il mesurerait 180°.
+= Entre 0° et 90°.
+
+? 2 pieges | Quel est le sommet de l’angle \(\widehat{ABC}\) ?
++ B
+- A | Le sommet est la lettre du milieu.
+- C | Le sommet est la lettre du milieu.
+- ABC | Le sommet est un point.
+= Lettre du milieu.
+
+? 2 calculer | Une bissectrice partage un angle de 130°. Combien mesure chaque partie, en degrés ?
+N 65
+= La moitié.
+
+? 2 calculer | Quel est le complémentaire de 65°, en degrés ?
+N 25
+= \(90 - 65\).
+
+? 2 calculer | Quel est le supplémentaire de 130°, en degrés ?
+N 50
+= \(180 - 130\).
+
+? 2 sortes | On prolonge les côtés d’un angle de 50°. Combien mesure-t-il alors, en degrés ?
+N 50
+= La longueur des côtés ne change pas l’angle.
+
+? 2 mesurer | Où place-t-on le centre du rapporteur ?
++ sur le sommet de l’angle
+- au milieu d’un côté | La mesure serait fausse.
+- au bout d’un côté | La mesure serait fausse.
+- n’importe où | La mesure serait fausse.
+= Et le zéro sur un côté.
+
+? 3 pieges | Un angle est aigu. Sur le rapporteur, on lit 50 et 130. Combien mesure-t-il, en degrés ?
+N 50
+= Aigu : moins de 90°.
+
+? 3 calculer | À 3 h pile, quel angle forment les aiguilles, en degrés ?
+N 90
+= Un quart de tour.
+
+@chapitre cercle | Le cercle et le disque | fiches/sixieme-mathematiques/cercle.html | fiches/sixieme-mathematiques/cercle.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion position | La position d’un point | 1. Position d’un point
+@notion calculer | Calculer | 2. Calculer
+@notion construire | Construire | 3. Construire
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Un cercle a un rayon de 5 cm. Quel est son diamètre, en cm ?
+N 10
+= \(2 \times 5\).
+
+? 1 retenir | Comment s’appelle un segment qui joint deux points du cercle ?
++ une corde
+- un rayon | Il part du centre.
+- un arc | C’est une partie courbe.
+- un côté | Un cercle n’a pas de côtés.
+= Le diamètre est la plus longue corde.
+
+? 1 retenir | Qu’est-ce qu’un disque ?
++ le cercle et tout son intérieur
+- seulement le contour | C’est le cercle.
+- une boule | Elle est dans l’espace.
+- un demi-cercle | Le disque est entier.
+= Le cercle est la ligne, le disque est la surface.
+
+? 1 position | OM est plus petit que le rayon. Où est M ?
++ à l’intérieur du cercle
+- sur le cercle | OM serait égal au rayon.
+- à l’extérieur | OM serait plus grand.
+- au centre seulement | Il peut être ailleurs à l’intérieur.
+= On compare OM au rayon.
+
+? 2 calculer | Diamètre 10 cm, π ≈ 3,14. Quelle est la longueur du cercle, en cm ?
+N 31,4
+= \(3{,}14 \times 10\).
+
+? 2 calculer | Rayon 10 cm, π ≈ 3,14. Quelle est l’aire du disque, en cm² ?
+N 314
+= \(3{,}14 \times 10 \times 10\).
+
+? 2 pieges | Une roue a un diamètre de 60 cm. Quel est son rayon, en cm ?
+N 30
+= La moitié.
+
+? 2 construire | Pour tracer un cercle de diamètre 8 cm, quel écartement donne-t-on au compas, en cm ?
+N 4
+= L’écartement est le rayon.
+
+? 2 position | A est sur un cercle de centre O et de rayon 6 cm. Combien mesure OA, en cm ?
+N 6
+= Tous les points du cercle sont à 6 cm de O.
+
+? 2 pieges | Dans quelle unité donne-t-on l’aire d’un disque ?
++ en cm²
+- en cm | C’est une longueur.
+- en litres | C’est un volume.
+- en degrés | C’est un angle.
+= Aire : unités carrées.
+
+? 3 calculer | Une roue a un tour de 2 m. Combien de tours fait-elle pour avancer de 100 m ?
+N 50
+= \(100 \div 2\).
+
+? 3 calculer | Le tour d’un bassin rond mesure 62,8 m. Avec π ≈ 3,14, quel est son diamètre, en m ?
+N 20
+= \(62{,}8 \div 3{,}14\).
+
+@chapitre polygones | Triangles et quadrilatères | fiches/sixieme-mathematiques/polygones.html | fiches/sixieme-mathematiques/polygones.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion triangles | Les triangles | 1. Les triangles
+@notion quadri | Les quadrilatères | 2. Les quadrilatères
+@notion construire | Construire | 3. Construire
+@notion perimetres | Les périmètres | 4. Périmètres
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Combien de côtés a un hexagone ?
+N 6
+= Pentagone : 5. Octogone : 8.
+
+? 1 triangles | Comment s’appelle un triangle à trois côtés égaux ?
++ équilatéral
+- isocèle | Il a deux côtés égaux.
+- rectangle | Il a un angle droit.
+- quelconque | Il n’a rien de particulier.
+= Ses angles mesurent 60°.
+
+? 1 quadri | Quel quadrilatère a quatre angles droits et quatre côtés égaux ?
++ le carré
+- le losange | Ses angles ne sont pas toujours droits.
+- le rectangle | Ses côtés ne sont pas toujours égaux.
+- le trapèze | Il a seulement deux côtés parallèles.
+= Les deux propriétés ensemble.
+
+? 1 perimetres | Un carré a 7 cm de côté. Quel est son périmètre, en cm ?
+N 28
+= \(4 \times 7\).
+
+? 2 perimetres | Un rectangle mesure 6 cm sur 4 cm. Quel est son périmètre, en cm ?
+N 20
+= \(2 \times (6 + 4)\).
+
+? 2 triangles | Dans un triangle rectangle, comment s’appelle le plus grand côté ?
++ l’hypoténuse
+- la base | Tout côté peut être une base.
+- la hauteur | C’est une droite ou un segment perpendiculaire.
+- la diagonale | Un triangle n’en a pas.
+= Il est en face de l’angle droit.
+
+? 2 quadri | Les diagonales d’un losange sont :
++ perpendiculaires
+- parallèles | Elles se coupent.
+- toujours égales | C’est le cas du rectangle et du carré.
+- absentes | Un quadrilatère en a deux.
+= Et elles ont le même milieu.
+
+? 2 quadri | Combien de paires de côtés parallèles a un parallélogramme ?
+N 2
+= Les côtés opposés sont parallèles.
+
+? 2 triangles | Un triangle isocèle a deux côtés de 5 cm et une base de 3 cm. Quel est son périmètre, en cm ?
+N 13
+= \(5 + 5 + 3\).
+
+? 2 construire | Quels instruments utilise-t-on pour construire un triangle dont on connaît les trois côtés ?
++ la règle et le compas
+- le rapporteur seul | On ne connaît pas les angles.
+- l’équerre seule | Il n’y a pas toujours d’angle droit.
+- la gomme et le crayon | Il faut mesurer.
+= Deux arcs de cercle qui se coupent.
+
+? 3 pieges | Un carré est-il un rectangle ?
++ oui, un rectangle particulier
+- non, jamais | Il a quatre angles droits.
+- non, il est plus petit | La taille ne compte pas.
+- oui, s’il est grand | La taille ne compte pas.
+= Il a quatre angles droits.
+
+? 3 perimetres | Un rectangle a un périmètre de 30 m et une longueur de 9 m. Quelle est sa largeur, en m ?
+N 6
+= \(30 \div 2 = 15\), puis \(15 - 9\).
+
+@chapitre symetrie | La symétrie orthogonale | fiches/sixieme-mathematiques/symetrie-orthogonale.html | fiches/sixieme-mathematiques/symetrie-orthogonale.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion construire | Construire | 1. Construire
+@notion images | Les images | 2. Images
+@notion axes | Les axes des figures | 3. Axes des figures
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | À quel geste ressemble la symétrie par rapport à une droite ?
++ un pliage
+- un demi-tour | C’est la symétrie centrale.
+- un glissement | C’est une translation.
+- un agrandissement | La taille ne change pas.
+= Comme un miroir.
+
+? 1 axes | Combien d’axes de symétrie a un carré ?
+N 4
+= Deux diagonales et deux médiatrices.
+
+? 1 axes | Combien d’axes de symétrie a un triangle isocèle, non équilatéral ?
+N 1
+= Il passe par le sommet principal.
+
+? 1 images | Un segment mesure 6 cm. Combien mesure son symétrique, en cm ?
+N 6
+= Les longueurs sont conservées.
+
+? 2 retenir | Un point est sur l’axe. Où est son symétrique ?
++ au même endroit
+- de l’autre côté de l’axe | Il est déjà sur l’axe.
+- à 1 cm de l’axe | Il ne bouge pas.
+- il n’en a pas | Il est son propre symétrique.
+= Il ne bouge pas.
+
+? 2 construire | M est à 3 cm de l’axe. À combien de cm de l’axe est M′ ?
+N 3
+= De l’autre côté, à la même distance.
+
+? 2 construire | M est à 3 cm de l’axe. Combien mesure MM′, en cm ?
+N 6
+= \(3 + 3\).
+
+? 2 axes | Combien d’axes de symétrie a un rectangle non carré ?
+N 2
+= Pas les diagonales.
+
+? 2 axes | Quelle figure a une infinité d’axes de symétrie ?
++ le cercle
+- le carré | Il en a 4.
+- le triangle équilatéral | Il en a 3.
+- le losange | Il en a 2 s’il n’est pas carré.
+= Toute droite passant par le centre.
+
+? 2 images | Un angle de 35° a pour symétrique un angle de combien de degrés ?
+N 35
+= Les angles sont conservés.
+
+? 3 pieges | Pliez une feuille rectangulaire le long de sa diagonale. Les deux parties se superposent-elles ?
++ non, donc la diagonale n’est pas un axe
+- oui, exactement | Essayez : les coins dépassent.
+- oui, si la feuille est blanche | La couleur ne compte pas.
+- non, car elle se déchire | Elle ne se déchire pas.
+= Sauf si le rectangle est un carré.
+
+? 3 axes | Combien d’axes de symétrie a un parallélogramme qui n’est ni un rectangle ni un losange ?
+N 0
+= Il a un centre, mais pas d’axe.
+
+@chapitre aires | Les aires | fiches/sixieme-mathematiques/aires.html | fiches/sixieme-mathematiques/aires.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion convertir | Convertir | 1. Convertir
+@notion calculer | Calculer | 2. Calculer
+@notion decouper | Découper | 3. Découper
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Un rectangle mesure 8 m sur 5 m. Quelle est son aire, en m² ?
+N 40
+= \(8 \times 5\).
+
+? 1 retenir | Un carré a 9 cm de côté. Quelle est son aire, en cm² ?
+N 81
+= \(9 \times 9\).
+
+? 1 retenir | Dans quelle unité mesure-t-on l’aire d’une classe ?
++ en m²
+- en m | C’est une longueur.
+- en m³ | C’est un volume.
+- en kg | C’est une masse.
+= On compte des carrés de 1 m de côté.
+
+? 1 convertir | Combien de m² y a-t-il dans 1 hectare ?
+N 10000
+= Un carré de 100 m de côté.
+
+? 2 calculer | Un triangle a une base de 10 cm et une hauteur de 6 cm. Quelle est son aire, en cm² ?
+N 30
+= \(10 \times 6 \div 2\).
+
+? 2 pieges | Combien de dm² y a-t-il dans 1 m² ?
+N 100
+= \(10 \times 10\).
+
+? 2 convertir | 3,5 ha font combien de m² ?
+N 35000
+= \(3{,}5 \times 10\,000\).
+
+? 2 calculer | Un trapèze a des bases de 9 m et 5 m et une hauteur de 4 m. Quelle est son aire, en m² ?
+N 28
+= \(14 \times 4 \div 2\).
+
+? 2 calculer | Un parallélogramme a une base de 7 cm et une hauteur de 3 cm. Quelle est son aire, en cm² ?
+N 21
+= \(7 \times 3\).
+
+? 2 decouper | Une figure est faite de deux rectangles : 5 m × 7 m et 12 m × 6 m. Quelle est son aire, en m² ?
+N 107
+= \(35 + 72\).
+
+? 3 pieges | Deux champs ont le même périmètre. Ont-ils toujours la même aire ?
++ non
+- oui, toujours | 6 × 4 et 9 × 1 ont le même périmètre.
+- oui, s’ils sont rectangulaires | 6 × 4 et 9 × 1 le montrent.
+- non, l’aire est toujours plus petite | On ne peut pas comparer des m et des m².
+= Aires : 24 et 9, périmètre 20 dans les deux cas.
+
+? 3 calculer | Un mur de 5 m sur 3 m a une fenêtre de 2 m sur 1 m. Quelle aire faut-il peindre, en m² ?
+N 13
+= \(15 - 2\).
+
+@chapitre espace | Pavé, cube et volumes | fiches/sixieme-mathematiques/espace.html | fiches/sixieme-mathematiques/espace.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion pave | Le pavé | 1. Le pavé
+@notion calculer | Calculer | 2. Calculer
+@notion unites | Les unités | 3. Unités
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Combien de faces a un cube ?
+N 6
+= Comme un dé.
+
+? 1 retenir | Combien d’arêtes a un pavé droit ?
+N 12
+= Et 8 sommets.
+
+? 1 retenir | Qu’est-ce qu’un patron ?
++ une figure plane que l’on plie pour faire le solide
+- le chef de l’usine | Ici, c’est un mot de géométrie.
+- une photo | On peut le plier.
+- une face du cube | Il contient toutes les faces.
+= Comme une boîte en carton dépliée.
+
+? 1 calculer | Un pavé mesure 5 cm × 3 cm × 2 cm. Quel est son volume, en cm³ ?
+N 30
+= \(5 \times 3 \times 2\).
+
+? 2 calculer | Un cube a 4 cm d’arête. Quel est son volume, en cm³ ?
+N 64
+= \(4 \times 4 \times 4\).
+
+? 2 unites | 1 m³ contient combien de litres ?
+N 1000
+= 1 m³ = 1 000 dm³.
+
+? 2 calculer | Une citerne mesure 2 m × 1,5 m × 1 m. Combien de litres contient-elle ?
+N 3000
+= 3 m³.
+
+? 2 pave | Dans un pavé droit, deux faces opposées sont :
++ parallèles et de même taille
+- perpendiculaires | Elles ne se touchent pas.
+- toujours carrées | C’est le cas du cube.
+- de tailles différentes | Elles sont superposables.
+= Le dessus et le dessous, par exemple.
+
+? 2 retenir | Comment dessine-t-on les arêtes cachées ?
++ en pointillés
+- en rouge | Ce n’est pas la règle.
+- en trait épais | Ce sont les arêtes visibles.
+- on les oublie | On les montre en pointillés.
+= C’est la perspective cavalière.
+
+? 2 unites | 2,5 dm³ font combien de litres ?
+N 2,5
+= 1 dm³ = 1 L.
+
+? 3 pieges | On double l’arête d’un cube. Par combien son volume est-il multiplié ?
+N 8
+= \(2 \times 2 \times 2\).
+
+? 3 pieges | Une dalle mesure 4 m × 3 m × 10 cm. Quel est son volume, en m³ ?
+N 1,2
+= 10 cm = 0,1 m ; \(4 \times 3 \times 0{,}1\).
+
+@chapitre sphere | Se repérer sur la Terre | fiches/sixieme-mathematiques/reperage-sphere.html | fiches/sixieme-mathematiques/reperage-sphere.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion terre | La Terre quadrillée | 1. La Terre quadrillée
+@notion positions | Quelques positions | 2. Quelques positions (arrondies)
+@notion calculer | Calculer | 3. Calculer
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment s’appelle le grand cercle qui partage la Terre en nord et sud ?
++ l’équateur
+- le méridien de Greenwich | Il sépare l’est et l’ouest.
+- le pôle Nord | C’est un point.
+- le tropique | Il est plus au nord ou au sud.
+= Sa latitude est 0°.
+
+? 1 retenir | Quelle est la latitude de l’équateur, en degrés ?
+N 0
+= Les pôles sont à 90°.
+
+? 1 pieges | Que mesure la latitude ?
++ la position nord ou sud
+- la position est ou ouest | C’est la longitude.
+- l’altitude | C’est la hauteur.
+- la température | Ce n’est pas une position.
+= De 0° à 90°.
+
+? 1 terre | Dakar est à environ 15° de latitude :
++ nord
+- sud | Le Sénégal est au nord de l’équateur.
+- est | La latitude est nord ou sud.
+- ouest | La latitude est nord ou sud.
+= Et à 17° de longitude ouest.
+
+? 2 calculer | De combien de degrés la Terre tourne-t-elle en une heure ?
+N 15
+= \(360 \div 24\).
+
+? 2 calculer | Deux villes sont séparées de 45° de longitude. Quel est le décalage solaire, en heures ?
+N 3
+= \(45 \div 15\).
+
+? 2 retenir | Quel méridien porte le numéro 0° ?
++ celui de Greenwich
+- celui de Dakar | Il est à 17° ouest.
+- celui du Caire | Il est à 31° est.
+- celui de New York | Il est à 74° ouest.
+= En Angleterre.
+
+? 2 positions | Laquelle de ces villes est dans l’hémisphère Sud ?
++ Johannesburg
+- Dakar | Elle est à 15° nord.
+- Paris | Elle est à 49° nord.
+- Le Caire | Il est à 30° nord.
+= 26° sud.
+
+? 2 pieges | Quelle est la différence entre une sphère et une boule ?
++ la sphère est la surface, la boule est pleine
+- la sphère est pleine, la boule est vide | C’est l’inverse.
+- aucune | L’une est creuse, l’autre pleine.
+- la boule est plate | Elle est ronde.
+= Un ballon ressemble à une sphère, une bille à une boule.
+
+? 2 positions | Dakar est à 17° ouest et Le Caire à 31° est. Combien de degrés de longitude les séparent ?
+N 48
+= De part et d’autre de 0° : \(17 + 31\).
+
+? 3 calculer | Un degré de latitude vaut environ 111 km. Quelle distance sépare deux points à 3° de latitude l’un de l’autre, sur le même méridien, en km ?
+N 333
+= \(3 \times 111\).
+
+? 3 calculer | Le Soleil se lève-t-il au même moment à Dakar et au Caire ?
++ non, il se lève plus tôt au Caire
+- oui, partout au même moment | La Terre tourne.
+- non, il se lève plus tôt à Dakar | Le Caire est plus à l’est.
+- oui, car c’est l’Afrique | Le continent est très large.
+= La Terre tourne d’ouest en est.

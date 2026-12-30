@@ -1,0 +1,1085 @@
+# Quiz de la page simulation/ – Cinquième, mathématiques. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cinquieme-maths
+@classe Cinquième
+@matiere Mathématiques
+
+@chapitre multiples | Multiples et diviseurs | fiches/cinquieme-mathematiques/multiples-diviseurs.html | fiches/cinquieme-mathematiques/multiples-diviseurs.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion criteres | Les critères de divisibilité | Critères de divisibilité
+@notion diviseurs | Trouver les diviseurs | 1. Trouver les diviseurs
+@notion facteurs | Les facteurs premiers | 2. Décomposer en facteurs premiers
+@notion usage | Résoudre un problème | 3. À quoi cela sert-il ?
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 criteres | Lequel de ces nombres est divisible par 2 ?
++ 734
+- 735 | Il se termine par 5.
+- 731 | Il se termine par 1.
+- 733 | Il se termine par 3.
+= Il se termine par 0, 2, 4, 6 ou 8.
+
+? 1 criteres | Lequel de ces nombres est divisible par 5 ?
++ 1 215
+- 1 213 | Il se termine par 3.
+- 5 551 | Il se termine par 1.
+- 558 | Il se termine par 8.
+= Il se termine par 0 ou 5.
+
+? 1 retenir | Lequel est un multiple de 7 ?
++ 35
+- 36 | \(36 = 7 \times 5 + 1\).
+- 27 | \(27 = 7 \times 3 + 6\).
+- 17 | \(17 = 7 \times 2 + 3\).
+= \(35 = 7 \times 5\).
+
+? 1 retenir | Lequel est un nombre premier ?
++ 13
+- 15 | \(15 = 3 \times 5\).
+- 9 | \(9 = 3 \times 3\).
+- 21 | \(21 = 3 \times 7\).
+= Il n’a que deux diviseurs : 1 et 13.
+
+? 2 criteres | Lequel de ces nombres est divisible par 9 ?
++ 738
+- 739 | \(7+3+9=19\).
+- 199 | \(1+9+9=19\).
+- 429 | \(4+2+9=15\).
+= \(7+3+8=18\), multiple de 9.
+
+? 2 diviseurs | Combien de diviseurs a le nombre 24 ?
+N 8
+= 1, 2, 3, 4, 6, 8, 12 et 24.
+
+? 2 facteurs | Quelle est la décomposition de 60 en facteurs premiers ?
++ \(2^2 \times 3 \times 5\)
+- \(6 \times 10\) | 6 et 10 ne sont pas premiers.
+- \(4 \times 15\) | 4 et 15 ne sont pas premiers.
+- \(2 \times 3 \times 5\) | Ce produit vaut 30.
+= \(4 \times 3 \times 5 = 60\).
+
+? 2 facteurs | Quel est le PGCD de 12 et 18 ?
+N 6
+= Diviseurs communs : 1, 2, 3 et 6.
+
+? 2 facteurs | Quel est le PPCM de 4 et 6 ?
+N 12
+= Multiples de 6 : 6, 12… et 12 est aussi un multiple de 4.
+
+? 2 pieges | Le nombre 1 est-il premier ?
++ non, il n’a qu’un seul diviseur
+- oui, car il est petit | Il faut exactement deux diviseurs.
+- oui, car il est impair | Il faut exactement deux diviseurs.
+- non, car il est pair | 1 est impair.
+= Le plus petit nombre premier est 2.
+
+? 3 usage | Un car part toutes les 12 min, un autre toutes les 18 min. Ils partent ensemble à 7 h. Dans combien de minutes repartiront-ils ensemble ?
+N 36
+= PPCM de 12 et 18.
+
+? 3 usage | On a 24 mangues et 36 oranges. On fait le plus grand nombre de paquets identiques, sans reste. Combien de paquets ?
+N 12
+= PGCD de 24 et 36 : 2 mangues et 3 oranges par paquet.
+
+@chapitre puissances | Les puissances | fiches/cinquieme-mathematiques/puissances.html | fiches/cinquieme-mathematiques/puissances.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lire | Lire et calculer | 1. Lire et calculer
+@notion regles | Les règles | 3. Les règles
+@notion dix | Les puissances de 10 | 4. Les puissances de 10
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 lire | Combien vaut \(5^2\) ?
+N 25
+= \(5 \times 5\).
+
+? 1 lire | Combien vaut \(2^3\) ?
+N 8
+= \(2 \times 2 \times 2\).
+
+? 1 dix | Combien vaut \(10^3\) ?
+N 1000
+= 1 suivi de trois zéros.
+
+? 1 lire | Comment écrit-on \(3 \times 3 \times 3 \times 3\) ?
++ \(3^4\)
+- \(4^3\) | La base est le nombre répété : 3.
+- \(3 \times 4\) | Ce produit vaut 12.
+- \(3^3\) | Il y a quatre facteurs.
+= On compte les facteurs.
+
+? 2 retenir | Combien vaut \(7^0\) ?
+N 1
+= Un nombre non nul à la puissance 0 vaut 1.
+
+? 2 regles | \(2^3 \times 2^4\) est égal à :
++ \(2^7\)
+- \(2^{12}\) | On ajoute les exposants.
+- \(4^7\) | La base reste 2.
+- \(4^{12}\) | La base reste 2.
+= \(3 + 4 = 7\).
+
+? 2 regles | \((5^2)^3\) est égal à :
++ \(5^6\)
+- \(5^5\) | Ici, on multiplie les exposants.
+- \(15^2\) | On ne multiplie pas la base.
+- \(5^8\) | \(2 \times 3 = 6\).
+= Puissance d’une puissance.
+
+? 2 dix | Combien vaut \(4 \times 10^5\) ?
+N 400000
+= 4 suivi de cinq zéros.
+
+? 2 dix | Quelle puissance de 10 est un million ?
++ \(10^6\)
+- \(10^5\) | C’est cent mille.
+- \(10^9\) | C’est un milliard.
+- \(10^3\) | C’est mille.
+= 1 000 000 a six zéros.
+
+? 2 retenir | Calculez \(3 + 2 \times 5^2\).
+N 53
+= La puissance d’abord : \(3 + 2 \times 25\).
+
+? 3 pieges | Calculez \(2^2 + 2^3\).
+N 12
+= \(4 + 8\). La règle des exposants ne vaut pas pour une somme.
+
+? 3 regles | Calculez \(2^3 \times 5^3\).
+N 1000
+= \((2 \times 5)^3 = 10^3\).
+
+@chapitre fractions | Les fractions | fiches/cinquieme-mathematiques/fractions.html | fiches/cinquieme-mathematiques/fractions.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voir | Voir une fraction | 1. Voir une fraction
+@notion simplifier | Simplifier et comparer | 2. Simplifier et comparer
+@notion calculer | Calculer | 3. Calculer
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Dans \(\dfrac37\), quel est le dénominateur ?
+N 7
+= Il est en bas ; 3 est le numérateur.
+
+? 1 voir | Une pastèque est coupée en 8 parts égales. On en mange 3. Quelle fraction a-t-on mangée ?
++ \(\dfrac38\)
+- \(\dfrac83\) | On a mangé moins d’une pastèque.
+- \(\dfrac35\) | Il y a 8 parts en tout.
+- \(\dfrac58\) | C’est ce qui reste.
+= 3 parts sur 8.
+
+? 1 voir | Quelle fraction est égale à \(\dfrac34\) ?
++ \(\dfrac68\)
+- \(\dfrac45\) | On ajoute 1 : ce n’est pas permis.
+- \(\dfrac64\) | Il faut multiplier les deux termes.
+- \(\dfrac38\) | Il faut multiplier les deux termes.
+= On multiplie en haut et en bas par 2.
+
+? 1 calculer | \(\dfrac27 + \dfrac37\) est égal à :
++ \(\dfrac57\)
+- \(\dfrac5{14}\) | On garde le dénominateur.
+- \(\dfrac67\) | On ajoute les numérateurs.
+- \(\dfrac17\) | On ajoute, on ne soustrait pas.
+= Même dénominateur : \(2 + 3\).
+
+? 2 simplifier | Simplifiez \(\dfrac{12}{18}\).
++ \(\dfrac23\)
+- \(\dfrac69\) | On peut encore simplifier par 3.
+- \(\dfrac34\) | \(12 \div 6 = 2\) et \(18 \div 6 = 3\).
+- \(\dfrac12\) | Vérifiez la division par 6.
+= On divise par 6.
+
+? 2 simplifier | Quelle est la plus grande fraction ?
++ \(\dfrac34\)
+- \(\dfrac37\) | Même numérateur, mais plus de parts.
+- \(\dfrac38\) | Les parts sont plus petites.
+- \(\dfrac39\) | Les parts sont encore plus petites.
+= Même numérateur : le plus petit dénominateur gagne.
+
+? 2 calculer | \(\dfrac12 + \dfrac13\) est égal à :
++ \(\dfrac56\)
+- \(\dfrac25\) | On ne peut pas ajouter les dénominateurs.
+- \(\dfrac26\) | \(\dfrac36 + \dfrac26 = \dfrac56\).
+- \(\dfrac16\) | C’est la différence.
+= On réduit au dénominateur 6.
+
+? 2 calculer | Combien valent les \(\dfrac35\) de 40 ?
+N 24
+= \(40 \div 5 \times 3\).
+
+? 2 calculer | \(\dfrac23 \times \dfrac57\) est égal à :
++ \(\dfrac{10}{21}\)
+- \(\dfrac7{10}\) | On multiplie, on n’ajoute pas.
+- \(\dfrac{14}{15}\) | On ne croise pas.
+- \(\dfrac{10}{7}\) | On multiplie aussi les dénominateurs.
+= Numérateurs entre eux, dénominateurs entre eux.
+
+? 2 calculer | \(3 - \dfrac25\) est égal à :
++ \(\dfrac{13}5\)
+- \(\dfrac15\) | \(3 = \dfrac{15}5\).
+- \(\dfrac{11}5\) | \(15 - 2 = 13\).
+- \(\dfrac35\) | Il faut écrire 3 en cinquièmes.
+= \(\dfrac{15}5 - \dfrac25\).
+
+? 3 calculer | Un sac de 60 kg de mil : on en vend \(\dfrac14\), puis \(\dfrac13\) du sac de départ. Combien de kg reste-t-il ?
+N 25
+= \(15 + 20 = 35\) kg vendus.
+
+? 3 pieges | Pour simplifier \(\dfrac{3+4}{3+5}\), un élève barre les 3 et trouve \(\dfrac45\). Quelle est la bonne valeur ?
++ \(\dfrac78\)
+- \(\dfrac45\) | On ne simplifie pas dans une somme.
+- \(\dfrac{12}{15}\) | Ce sont des sommes.
+- 1 | \(7 \neq 8\).
+= On calcule d’abord : 7 et 8.
+
+@chapitre relatifs | Les nombres relatifs | fiches/cinquieme-mathematiques/decimaux-relatifs.html | fiches/cinquieme-mathematiques/decimaux-relatifs.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion droite | La droite graduée | 1. La droite graduée
+@notion comparer | Comparer | 2. Comparer
+@notion calculer | Calculer | 3. Calculer
+@notion termes | Plusieurs termes | 4. Une somme de plusieurs termes
+@notion vie | Dans la vie | 5. Dans la vie
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quel est l’opposé de 3 ?
+N -3
+= Même distance à zéro, signe contraire.
+
+? 1 comparer | Quel est le plus grand nombre ?
++ −2
+- −7 | Il est plus loin à gauche de zéro.
+- −5 | Il est plus à gauche que −2.
+- −10 | C’est le plus petit.
+= Le plus proche de zéro.
+
+? 1 calculer | \((-4) + (-3)\) est égal à :
+N -7
+= Même signe : on ajoute les distances.
+
+? 1 vie | Il fait −2 °C, puis la température monte de 5 °C. Quelle est la température, en °C ?
+N 3
+= \(-2 + 5\).
+
+? 2 calculer | \((-8) + (+5)\) est égal à :
+N -3
+= Signes contraires : on soustrait et on garde le signe de 8.
+
+? 2 calculer | \(3 - 7\) est égal à :
+N -4
+= \(3 + (-7)\).
+
+? 2 calculer | \(-2 - (-5)\) est égal à :
+N 3
+= \(-2 + 5\).
+
+? 2 calculer | \((-3) \times (-6)\) est égal à :
+N 18
+= Même signe : produit positif.
+
+? 2 calculer | \((-4) \times 2{,}5\) est égal à :
+N -10
+= Signes contraires : produit négatif.
+
+? 2 droite | A a pour abscisse −3 et B a pour abscisse 4. Quelle est la distance AB ?
+N 7
+= \(3 + 4\).
+
+? 3 termes | Calculez \(-5 + 12 - 8 + 3 - 4\).
+N -2
+= \(15 - 17\).
+
+? 3 pieges | \(-3 - 4\) est égal à :
++ −7
+- 7 | « Moins par moins » vaut pour un produit.
+- 1 | On enlève encore 4.
+- −1 | On enlève 4, on n’ajoute pas.
+= \(-3 + (-4)\).
+
+@chapitre proportion | La proportionnalité | fiches/cinquieme-mathematiques/proportionnalite.html | fiches/cinquieme-mathematiques/proportionnalite.html#entrainement | 
+@notion reconnaitre | Reconnaître | 1. Reconnaître
+@notion quatrieme | La quatrième proportionnelle | 2. Calculer une quatrième proportionnelle
+@notion pourcentages | Les pourcentages | 3. Pourcentages
+@notion echelles | Échelles et vitesses | 4. Échelles et vitesses
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 quatrieme | 2 kg de mangues coûtent 1 000 F. Combien coûtent 5 kg, en F ?
+N 2500
+= 500 F le kilo.
+
+? 1 pourcentages | Combien font 10 % de 500 F, en F ?
+N 50
+= \(500 \div 10\).
+
+? 1 echelles | Un car parcourt 210 km en 3 h. Quelle est sa vitesse moyenne, en km/h ?
+N 70
+= \(210 \div 3\).
+
+? 1 reconnaitre | Quelles grandeurs sont proportionnelles ?
++ le nombre de pains et leur prix total
+- l’âge et la taille d’une personne | On ne double pas de taille en doublant d’âge.
+- l’âge et le nombre d’amis | Il n’y a pas de coefficient.
+- la note et le jour | Il n’y a pas de coefficient.
+= Un même prix pour chaque pain.
+
+? 2 quatrieme | 6 cahiers coûtent 2 100 F. Combien coûtent 10 cahiers, en F ?
+N 3500
+= 350 F le cahier.
+
+? 2 pourcentages | Une chemise de 8 000 F a une remise de 15 %. Quel est le nouveau prix, en F ?
+N 6800
+= Remise : 1 200 F.
+
+? 2 pourcentages | Dans une classe de 45 élèves, il y a 18 filles. Quel est leur pourcentage ?
+N 40
+= \(18 \div 45 \times 100\).
+
+? 2 echelles | À l’échelle 1/200 000, combien de km représente 1 cm ?
+N 2
+= 200 000 cm = 2 km.
+
+? 2 echelles | Une voiture roule 2 h à 60 km/h. Quelle distance parcourt-elle, en km ?
+N 120
+= \(60 \times 2\).
+
+? 2 reconnaitre | Le tableau : 2 → 6, 3 → 9, 5 → 15. Quel est le coefficient ?
+N 3
+= On multiplie toujours par 3.
+
+? 3 pieges | 1 h 30 min s’écrit, en heures :
++ 1,5 h
+- 1,30 h | 30 min est une demi-heure.
+- 1,3 h | 30 min est une demi-heure.
+- 130 h | C’est beaucoup trop.
+= 30 min = 0,5 h.
+
+? 3 pieges | Un prix de 1 000 F augmente de 10 %, puis baisse de 10 %. Quel est le prix final, en F ?
+N 990
+= 1 100 F, puis on enlève 110 F.
+
+@chapitre graphique | Repères et graphiques | fiches/cinquieme-mathematiques/representation-graphique.html | fiches/cinquieme-mathematiques/representation-graphique.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion placer | Placer des points | 1. Placer des points
+@notion tableau | Du tableau au graphique | 2. Du tableau au graphique
+@notion proportion | Reconnaître la proportionnalité | 3. Reconnaître la proportionnalité
+@notion lire | Lire et décrire | 4. Lire et décrire
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment s’appelle l’axe horizontal ?
++ l’axe des abscisses
+- l’axe des ordonnées | C’est l’axe vertical.
+- l’origine | C’est le point de rencontre.
+- le titre | Il est écrit au-dessus.
+= Abscisse : horizontal. Ordonnée : vertical.
+
+? 1 placer | Dans A(2 ; 3), quelle est l’abscisse ?
+N 2
+= L’abscisse vient en premier.
+
+? 1 retenir | Quelles sont les coordonnées de l’origine ?
++ (0 ; 0)
+- (1 ; 1) | L’origine est au croisement des axes.
+- (0 ; 1) | Ce point est sur l’axe vertical.
+- (1 ; 0) | Ce point est sur l’axe horizontal.
+= Les deux axes s’y coupent.
+
+? 1 lire | Une courbe monte. Que fait la grandeur ?
++ elle augmente
+- elle diminue | La courbe descendrait.
+- elle ne change pas | La courbe serait horizontale.
+- elle s’annule | On ne peut pas le dire.
+= Elle descend : la grandeur diminue.
+
+? 2 placer | Pour placer B(4 ; 1), que fait-on à partir de l’origine ?
++ 4 vers la droite, puis 1 vers le haut
+- 1 vers la droite, puis 4 vers le haut | On placerait (1 ; 4).
+- 4 vers le haut, puis 1 vers la droite | On placerait (1 ; 4).
+- 5 vers la droite | On perd l’ordonnée.
+= Abscisse, puis ordonnée.
+
+? 2 proportion | Comment reconnaît-on la proportionnalité sur un graphique ?
++ les points sont alignés avec l’origine
+- les points forment un cercle | Ce n’est pas la règle.
+- la courbe descend toujours | Ce n’est pas la règle.
+- les points sont rouges | La couleur ne compte pas.
+= La droite passe par (0 ; 0).
+
+? 2 proportion | 5 L d’essence coûtent 4 500 F (prix d’exercice). Combien coûtent 20 L, en F ?
+N 18000
+= 900 F le litre.
+
+? 2 tableau | Que faut-il écrire sur chaque axe ?
++ la grandeur et son unité
+- le nom de l’élève | On l’écrit sur la feuille.
+- la date | Ce n’est pas utile.
+- rien | Le lecteur ne comprendrait pas.
+= Exemple : température (°C).
+
+? 2 lire | À 4 h il fait 19 °C et à 16 h il fait 30 °C. Quel est l’écart, en °C ?
+N 11
+= \(30 - 19\).
+
+? 2 pieges | Les points (2 ; 3) et (3 ; 2) sont-ils les mêmes ?
++ non, l’ordre compte
+- oui, les nombres sont les mêmes | L’ordre change la place.
+- oui, sur l’axe | Aucun n’est sur un axe.
+- non, le second n’existe pas | Il existe.
+= Abscisse d’abord.
+
+? 3 proportion | Un taxi demande 500 F au départ, puis 200 F par km. Est-ce proportionnel à la distance ?
++ non, la droite ne passe pas par l’origine
+- oui, car le prix augmente | Augmenter ne suffit pas.
+- oui, car c’est une droite | Elle doit passer par l’origine.
+- non, car le prix baisse | Il augmente.
+= Pour 0 km, le prix est déjà de 500 F.
+
+? 3 pieges | Sur un axe, un élève écrit 0, 1, 2, 5, 10 à écarts égaux. Quel est le problème ?
++ l’échelle n’est pas régulière
+- il manque le nombre 100 | Ce n’est pas nécessaire.
+- les nombres sont trop petits | La taille ne compte pas.
+- il n’y en a pas | Le graphique serait trompeur.
+= Un même écart doit représenter la même quantité.
+
+@chapitre angles | Les angles | fiches/cinquieme-mathematiques/angles.html | fiches/cinquieme-mathematiques/angles.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion secante | Parallèles et sécante | 1. Deux parallèles et une sécante
+@notion calculer | Calculer un angle | 2. Calculer un angle
+@notion bissectrice | La bissectrice | 3. Construire la bissectrice (compas)
+@notion prouver | Prouver | 4. Prouver que des droites sont parallèles
+@notion mots | Les mots | Vocabulaire clé
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Combien de degrés mesure un angle droit ?
+N 90
+= Un angle plat mesure 180°.
+
+? 1 mots | Un angle de 120° est :
++ obtus
+- aigu | Il est plus grand que 90°.
+- droit | Il mesurerait 90°.
+- plat | Il mesurerait 180°.
+= Entre 90° et 180°.
+
+? 1 retenir | Deux angles complémentaires : l’un mesure 30°. Combien mesure l’autre, en degrés ?
+N 60
+= Leur somme est 90°.
+
+? 1 retenir | Deux angles supplémentaires : l’un mesure 50°. Combien mesure l’autre, en degrés ?
+N 130
+= Leur somme est 180°.
+
+? 2 retenir | Deux angles opposés par le sommet sont :
++ égaux
+- complémentaires | Ils ont la même mesure.
+- toujours droits | Ils peuvent avoir toute mesure.
+- supplémentaires | Ils ont la même mesure.
+= Deux droites qui se coupent.
+
+? 2 bissectrice | La bissectrice d’un angle de 70° forme deux angles de combien de degrés ?
+N 35
+= Elle partage l’angle en deux parts égales.
+
+? 2 secante | Deux parallèles sont coupées par une sécante. Un angle mesure 64°. Combien mesure son alterne-interne, en degrés ?
+N 64
+= Ils sont égaux car les droites sont parallèles.
+
+? 2 calculer | Deux parallèles et une sécante forment un angle de 50°. Combien mesure un angle adjacent sur la même droite, en degrés ?
+N 130
+= Ensemble, ils forment un angle plat.
+
+? 2 bissectrice | Un point de la bissectrice est :
++ à égale distance des deux côtés de l’angle
+- plus près du premier côté | La distance est la même.
+- toujours au sommet | Le sommet n’est qu’un de ses points.
+- en dehors de l’angle | Elle est à l’intérieur.
+= C’est sa propriété.
+
+? 2 prouver | Des angles alternes-internes mesurent tous deux 70°. Que peut-on conclure ?
++ les droites sont parallèles
+- les droites sont perpendiculaires | L’angle n’est pas droit.
+- les droites se coupent | Elles ne se coupent pas.
+- rien | La réciproque permet de conclure.
+= C’est la propriété réciproque.
+
+? 3 pieges | Deux angles alternes-internes sont-ils toujours égaux ?
++ non, seulement si les droites sont parallèles
+- oui, toujours | Il faut des parallèles.
+- non, jamais | Ils le sont avec des parallèles.
+- oui, s’ils sont aigus | La condition est le parallélisme.
+= On vérifie d’abord les parallèles.
+
+? 3 calculer | Deux angles supplémentaires ; l’un est le double de l’autre. Combien mesure le plus petit, en degrés ?
+N 60
+= \(180 \div 3\).
+
+@chapitre triangles | Les triangles | fiches/cinquieme-mathematiques/triangles.html | fiches/cinquieme-mathematiques/triangles.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion droites | Les droites remarquables | Les droites remarquables
+@notion construire | Construire | 2. Construire un triangle
+@notion calculer | Calculer | 3. Calculer
+@notion cercle | Le cercle circonscrit | 4. Le cercle circonscrit
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quelle est la somme des angles d’un triangle, en degrés ?
+N 180
+= Pour tous les triangles.
+
+? 1 retenir | Combien mesure chaque angle d’un triangle équilatéral, en degrés ?
+N 60
+= \(180 \div 3\).
+
+? 1 droites | Quelle droite passe par un sommet et par le milieu du côté opposé ?
++ la médiane
+- la hauteur | Elle est perpendiculaire au côté opposé.
+- la médiatrice | Elle ne passe pas forcément par un sommet.
+- la bissectrice | Elle partage un angle.
+= Médiane : milieu.
+
+? 1 retenir | Un triangle a deux côtés égaux. Comment l’appelle-t-on ?
++ isocèle
+- rectangle | Il a un angle droit.
+- équilatéral | Il a trois côtés égaux.
+- quelconque | Il a deux côtés égaux.
+= Ses angles à la base sont égaux.
+
+? 2 calculer | Un triangle a des angles de 48° et 67°. Combien mesure le troisième, en degrés ?
+N 65
+= \(180 - 48 - 67\).
+
+? 2 calculer | Base 9 cm, hauteur 6 cm. Quelle est l’aire, en cm² ?
+N 27
+= \(9 \times 6 \div 2\).
+
+? 2 construire | Peut-on construire un triangle de côtés 3 cm, 4 cm et 9 cm ?
++ non, car \(3 + 4 < 9\)
+- oui, toujours | Le grand côté est trop long.
+- oui, avec un compas | Les arcs ne se coupent pas.
+- non, car 9 est impair | La raison est la longueur.
+= Inégalité triangulaire.
+
+? 2 cercle | Le centre du cercle qui passe par les trois sommets est le point de rencontre :
++ des médiatrices
+- des médianes | C’est le centre de gravité.
+- des hauteurs | C’est l’orthocentre.
+- des bissectrices | C’est le centre du cercle inscrit.
+= Cercle circonscrit.
+
+? 2 calculer | Un triangle est isocèle en A, avec un angle A de 40°. Combien mesure l’angle B, en degrés ?
+N 70
+= \((180 - 40) \div 2\).
+
+? 2 droites | Que fait une hauteur ?
++ elle part d’un sommet et coupe à angle droit le côté opposé
+- elle coupe un côté en son milieu | C’est la médiane ou la médiatrice.
+- elle partage un angle en deux | C’est la bissectrice.
+- elle est parallèle à un côté | Elle est perpendiculaire.
+= On l’utilise pour l’aire.
+
+? 3 pieges | Une hauteur peut-elle être à l’extérieur du triangle ?
++ oui, si le triangle a un angle obtus
+- non, jamais | Tracez-la dans un triangle obtus.
+- oui, s’il est équilatéral | Elles sont toutes à l’intérieur.
+- non, sauf s’il est isocèle | C’est l’angle obtus qui compte.
+= On prolonge alors le côté.
+
+? 3 cercle | Un triangle rectangle a un angle aigu de 35°. Combien mesure l’autre angle aigu, en degrés ?
+N 55
+= Ils sont complémentaires.
+
+@chapitre symetrie | La symétrie centrale | fiches/cinquieme-mathematiques/symetrie-centrale.html | fiches/cinquieme-mathematiques/symetrie-centrale.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion construire | Construire | 1. Construire
+@notion images | Images des figures | 2. Images des figures
+@notion comparer | Comparer les symétries | 3. Comparer les deux symétries
+@notion exemples | Des exemples | 4. Exemples de figures
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | M′ est le symétrique de M par rapport à O. Que représente O pour [MM′] ?
++ le milieu
+- une extrémité | Les extrémités sont M et M′.
+- la médiatrice | C’est un point, pas une droite.
+- rien | C’est la définition.
+= O est au milieu.
+
+? 1 retenir | À quel geste ressemble la symétrie centrale ?
++ un demi-tour
+- un pliage | C’est la symétrie axiale.
+- un glissement | C’est une translation.
+- un agrandissement | Les longueurs ne changent pas.
+= On tourne autour de O.
+
+? 1 construire | OM = 3 cm. Combien mesure OM′, en cm ?
+N 3
+= O est le milieu.
+
+? 1 exemples | Quelle lettre a un centre de symétrie ?
++ S
+- A | Elle a un axe, pas de centre.
+- T | Elle a un axe, pas de centre.
+- B | Elle a un axe, pas de centre.
+= Tournez la feuille d’un demi-tour : S reste S.
+
+? 2 pieges | OM = 4 cm. Combien mesure MM′, en cm ?
+N 8
+= \(2 \times 4\).
+
+? 2 images | Quel est le symétrique d’une droite ?
++ une droite parallèle
+- une droite perpendiculaire | Elle garde sa direction.
+- un cercle | Une droite reste une droite.
+- un point | Une droite reste une droite.
+= Ou elle-même si elle passe par O.
+
+? 2 images | Un cercle a un rayon de 5 cm. Quel est le rayon de son symétrique, en cm ?
+N 5
+= Les longueurs sont conservées.
+
+? 2 images | Un angle de 70° a pour symétrique un angle de combien de degrés ?
+N 70
+= Les angles sont conservés.
+
+? 2 exemples | Quelle figure a un centre de symétrie ?
++ le parallélogramme
+- le triangle équilatéral | Il a trois axes, pas de centre.
+- le trapèze isocèle | Il a un axe, pas de centre.
+- le triangle isocèle | Il a un axe, pas de centre.
+= C’est le point où ses diagonales se coupent.
+
+? 2 images | Quel est le symétrique de O par rapport à O ?
++ O lui-même
+- un point à 1 cm | O ne bouge pas.
+- il n’existe pas | Il existe.
+- le milieu d’un côté | O ne bouge pas.
+= Le centre reste à sa place.
+
+? 3 comparer | Dans la symétrie axiale, que représente l’axe pour [MM′] ?
++ la médiatrice
+- le milieu | C’est un point ; l’axe est une droite.
+- une parallèle | Il est perpendiculaire à [MM′].
+- un côté | Ce n’est pas un côté.
+= Dans la symétrie centrale, O est le milieu.
+
+? 3 comparer | Le rectangle a-t-il un centre et des axes de symétrie ?
++ un centre et deux axes
+- un centre et aucun axe | Pliez-le en deux.
+- deux axes et aucun centre | Il a aussi un centre.
+- un centre et quatre axes | C’est le carré.
+= Les axes sont les médiatrices des côtés.
+
+@chapitre parallelogramme | Le parallélogramme | fiches/cinquieme-mathematiques/parallelogramme.html | fiches/cinquieme-mathematiques/parallelogramme.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion figure | La figure | La figure
+@notion reconnaitre | Le reconnaître | 1. Reconnaître un parallélogramme
+@notion construire | Construire | 2. Construire
+@notion calculer | Calculer | 3. Calculer
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce qu’un parallélogramme ?
++ un quadrilatère aux côtés opposés parallèles
+- un quadrilatère à quatre angles droits | C’est un rectangle.
+- une figure à trois côtés | C’est un triangle.
+- un quadrilatère sans côtés parallèles | C’est le contraire.
+= Deux paires de côtés parallèles.
+
+? 1 figure | ABCD est un parallélogramme et AB = 6 cm. Combien mesure DC, en cm ?
+N 6
+= Les côtés opposés ont la même longueur.
+
+? 1 retenir | Où se coupent les diagonales d’un parallélogramme ?
++ en leur milieu
+- en dehors | Elles se coupent à l’intérieur.
+- sur un côté | Elles se coupent à l’intérieur.
+- jamais | Elles se coupent.
+= Ce point est le centre de symétrie.
+
+? 1 calculer | Côtés de 8 cm et 5 cm. Quel est le périmètre, en cm ?
+N 26
+= \(2 \times (8 + 5)\).
+
+? 2 calculer | Base 8 cm, hauteur 4 cm. Quelle est l’aire, en cm² ?
+N 32
+= Base × hauteur.
+
+? 2 calculer | L’angle A mesure 53°. Combien mesure l’angle C, opposé, en degrés ?
+N 53
+= Les angles opposés sont égaux.
+
+? 2 calculer | L’angle A mesure 53°. Combien mesure l’angle B, en degrés ?
+N 127
+= Deux angles qui se suivent font 180°.
+
+? 2 reconnaitre | Quel quadrilatère est à coup sûr un parallélogramme ?
++ ses diagonales ont le même milieu
+- ses diagonales ont la même longueur | Cela ne suffit pas.
+- il a un angle droit | Cela ne suffit pas.
+- il a deux côtés égaux | Cela ne suffit pas.
+= C’est une propriété réciproque.
+
+? 2 figure | Une diagonale mesure 10 cm et O est le centre. Combien mesure OA, en cm ?
+N 5
+= O est le milieu de la diagonale [AC].
+
+? 2 construire | On connaît A, B et C. Comment trouve-t-on D avec le milieu O de [AC] ?
++ D est le symétrique de B par rapport à O
+- D est le milieu de [BC] | D est de l’autre côté de O.
+- D est le symétrique de A | Le symétrique de A est C.
+- D est égal à O | O est le centre.
+= O est aussi le milieu de [BD].
+
+? 3 pieges | Côtés de 8 cm et 5 cm. Un élève dit que l’aire est 40 cm². A-t-il raison ?
++ non, sauf si c’est un rectangle : il faut la hauteur
+- oui, toujours | On utilise la hauteur, pas le côté oblique.
+- non, il faut ajouter | L’aire est un produit.
+- oui, si les côtés sont parallèles | Il faut la hauteur.
+= Le côté penché est plus long que la hauteur.
+
+? 3 calculer | Une aire vaut 45 cm² et la base 9 cm. Quelle est la hauteur, en cm ?
+N 5
+= \(45 \div 9\).
+
+@chapitre rectangle | Le rectangle | fiches/cinquieme-mathematiques/rectangle.html | fiches/cinquieme-mathematiques/rectangle.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion reconnaitre | Le reconnaître | 1. Reconnaître un rectangle
+@notion demontrer | Démontrer | 2. Démontrer
+@notion unites | Les unités d’aire | 3. Unités d'aire
+@notion partager | Partager une surface | 4. Partager une surface
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Longueur 9 m, largeur 4 m. Quelle est l’aire, en m² ?
+N 36
+= \(9 \times 4\).
+
+? 1 retenir | Longueur 9 m, largeur 4 m. Quel est le périmètre, en m ?
+N 26
+= \(2 \times (9 + 4)\).
+
+? 1 retenir | Combien d’angles droits suffisent pour qu’un quadrilatère soit un rectangle ?
+N 3
+= Le quatrième est alors droit aussi.
+
+? 1 retenir | Les diagonales d’un rectangle :
++ ont la même longueur
+- sont toujours perpendiculaires | C’est le cas du carré.
+- ne se coupent pas | Elles se coupent au centre.
+- sont ses axes de symétrie | C’est le cas du carré.
+= Et le même milieu.
+
+? 2 unites | Combien de cm² y a-t-il dans 1 m² ?
+N 10000
+= \(100 \times 100\).
+
+? 2 unites | Combien de m² y a-t-il dans 1 hectare ?
+N 10000
+= Un carré de 100 m de côté.
+
+? 2 reconnaitre | Un parallélogramme a un angle droit. C’est :
++ un rectangle
+- toujours un carré | Il faut aussi des côtés égaux.
+- un trapèze seulement | Il a deux paires de parallèles.
+- un losange | Il faut des côtés égaux.
+= Un seul angle droit suffit.
+
+? 2 retenir | Combien d’axes de symétrie a un rectangle non carré ?
+N 2
+= Les médiatrices des côtés.
+
+? 2 demontrer | Dans un rectangle, une diagonale mesure 10 cm. Quelle est la distance du centre à un sommet, en cm ?
+N 5
+= Les quatre sommets sont sur un même cercle.
+
+? 2 partager | Un champ en L est fait de deux rectangles de 30 m² et 45 m². Quelle est son aire, en m² ?
+N 75
+= On découpe et on ajoute.
+
+? 3 pieges | Un quadrilatère a des diagonales de même longueur. Est-ce forcément un rectangle ?
++ non, il faut aussi le même milieu
+- oui, toujours | Un trapèze isocèle a aussi des diagonales égales.
+- oui, si elles se coupent | Il faut le même milieu.
+- non, il faut quatre côtés égaux | C’est le losange.
+= Deux conditions ensemble.
+
+? 3 partager | Une cour de 20 m sur 15 m contient une classe de 8 m sur 6 m. Quelle aire reste-t-il, en m² ?
+N 252
+= \(300 - 48\).
+
+@chapitre losange | Le losange | fiches/cinquieme-mathematiques/losange.html | fiches/cinquieme-mathematiques/losange.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion reconnaitre | Le reconnaître | 1. Reconnaître un losange
+@notion construire | Construire | 2. Construire
+@notion calculer | Calculer | 3. Calculer
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce qu’un losange ?
++ un quadrilatère à quatre côtés égaux
+- un quadrilatère à quatre angles droits | C’est un rectangle.
+- un quadrilatère à deux côtés parallèles | C’est un trapèze.
+- un triangle particulier | Il a quatre côtés.
+= Les quatre côtés ont la même longueur.
+
+? 1 retenir | Un losange a des côtés de 7 cm. Quel est son périmètre, en cm ?
+N 28
+= \(4 \times 7\).
+
+? 1 retenir | Les diagonales d’un losange sont :
++ perpendiculaires
+- parallèles | Elles se coupent.
+- toujours égales | C’est le cas du carré.
+- plus courtes que tout | Ce n’est pas une propriété.
+= Et elles ont le même milieu.
+
+? 1 calculer | Les diagonales mesurent 8 cm et 6 cm. Quelle est l’aire, en cm² ?
+N 24
+= \(8 \times 6 \div 2\).
+
+? 2 calculer | Un angle mesure 70°. Combien mesure l’angle opposé, en degrés ?
+N 70
+= Un losange est un parallélogramme.
+
+? 2 calculer | Un angle mesure 70°. Combien mesure l’angle suivant, en degrés ?
+N 110
+= \(180 - 70\).
+
+? 2 calculer | L’angle A mesure 70°. La diagonale [AC] le partage. Combien mesure chaque partie, en degrés ?
+N 35
+= La diagonale est une bissectrice.
+
+? 2 construire | Diagonales de 8 cm et 5 cm. À quelle distance du centre place-t-on B et D, sur la petite diagonale, en cm ?
+N 2,5
+= \(5 \div 2\).
+
+? 2 reconnaitre | Un parallélogramme a deux côtés qui se suivent de même longueur. C’est :
++ un losange
+- un rectangle | Il faut un angle droit.
+- un trapèze seulement | Il a deux paires de parallèles.
+- un triangle | Il a quatre côtés.
+= Alors les quatre côtés sont égaux.
+
+? 2 retenir | Combien d’axes de symétrie a un losange non carré ?
+N 2
+= Ses deux diagonales.
+
+? 3 pieges | Un quadrilatère a des diagonales perpendiculaires. Est-ce forcément un losange ?
++ non, il faut aussi le même milieu
+- oui, toujours | Un cerf-volant a aussi des diagonales perpendiculaires.
+- oui, si elles sont égales | Il faut le même milieu.
+- non, il faut des angles droits | Ce n’est pas nécessaire.
+= Pensez au cerf-volant.
+
+? 3 calculer | L’aire d’un losange est 30 cm² et une diagonale mesure 10 cm. Combien mesure l’autre, en cm ?
+N 6
+= \(2 \times 30 \div 10\).
+
+@chapitre carre | Le carré | fiches/cinquieme-mathematiques/carre.html | fiches/cinquieme-mathematiques/carre.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion famille | La famille | La famille des quadrilatères
+@notion reconnaitre | Le reconnaître | 1. Reconnaître un carré
+@notion diagonales | Les diagonales | 2. Propriétés des diagonales
+@notion construire | Construire | 3. Construire un carré avec sa diagonale
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Un carré a 6 cm de côté. Quelle est son aire, en cm² ?
+N 36
+= \(6 \times 6\).
+
+? 1 retenir | Un carré a 6 cm de côté. Quel est son périmètre, en cm ?
+N 24
+= \(4 \times 6\).
+
+? 1 retenir | Combien d’axes de symétrie a un carré ?
+N 4
+= Les deux diagonales et les deux médiatrices des côtés.
+
+? 1 famille | Un carré est aussi :
++ un rectangle et un losange
+- seulement un rectangle | Il a aussi quatre côtés égaux.
+- seulement un losange | Il a aussi quatre angles droits.
+- un triangle | Il a quatre côtés.
+= Il a toutes leurs propriétés.
+
+? 2 reconnaitre | Un rectangle a deux côtés qui se suivent de même longueur. C’est :
++ un carré
+- un losange non carré | Il a des angles droits.
+- un trapèze seulement | Il a quatre angles droits.
+- on ne peut pas savoir | Les quatre côtés sont alors égaux.
+= Rectangle + côtés égaux = carré.
+
+? 2 reconnaitre | Un losange a un angle droit. C’est :
++ un carré
+- un rectangle non carré | Ses côtés sont égaux.
+- un cerf-volant seulement | Il a quatre côtés égaux et des angles droits.
+- impossible | C’est justement le carré.
+= Losange + angle droit = carré.
+
+? 2 diagonales | Un carré a une diagonale de 8 cm. Quelle est son aire, en cm² ?
+N 32
+= \(8 \times 8 \div 2\).
+
+? 2 construire | Quel angle la diagonale d’un carré fait-elle avec un côté, en degrés ?
+N 45
+= La moitié de 90°.
+
+? 2 retenir | L’aire d’un carré est 81 cm². Quel est son côté, en cm ?
+N 9
+= \(9 \times 9 = 81\).
+
+? 2 diagonales | Quelle figure a toujours des diagonales égales et perpendiculaires, avec le même milieu ?
++ le carré
+- le rectangle | Elles ne sont pas toujours perpendiculaires.
+- le losange | Elles ne sont pas toujours égales.
+- le parallélogramme | Elles ont seulement le même milieu.
+= Il réunit les trois propriétés.
+
+? 3 pieges | On double le côté d’un carré. Par combien son aire est-elle multipliée ?
+N 4
+= Côté 3 : aire 9 ; côté 6 : aire 36.
+
+? 3 pieges | Un quadrilatère a quatre côtés de 5 cm. Est-ce un carré ?
++ pas forcément, c’est peut-être un losange
+- oui, toujours | Il faut aussi un angle droit.
+- non, jamais | Il peut être un carré.
+- oui, car 5 est impair | Ce n’est pas la raison.
+= Il manque l’angle droit.
+
+@chapitre trapeze | Le trapèze | fiches/cinquieme-mathematiques/trapeze.html | fiches/cinquieme-mathematiques/trapeze.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion trois | Les trois trapèzes | Les trois trapèzes
+@notion formule | La formule | 1. Pourquoi cette formule ?
+@notion calculer | Calculer | 2. Calculer
+@notion angles | Les angles | 3. Les angles
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Combien de côtés parallèles faut-il au moins à un trapèze ?
+N 2
+= On les appelle les bases.
+
+? 1 trois | Un trapèze a deux angles droits. C’est un trapèze :
++ rectangle
+- isocèle | Ses côtés non parallèles sont égaux.
+- équilatéral | Ce mot est pour les triangles.
+- carré | Il n’a que deux angles droits.
+= Un côté est perpendiculaire aux bases.
+
+? 1 calculer | Bases de 12 cm et 8 cm, hauteur 5 cm. Quelle est l’aire, en cm² ?
+N 50
+= \((12 + 8) \times 5 \div 2\).
+
+? 1 retenir | Qu’est-ce que la hauteur d’un trapèze ?
++ la distance entre les deux bases
+- un côté oblique | Il est plus long que la hauteur.
+- la grande base | C’est un côté.
+- une diagonale | Elle joint deux sommets.
+= Elle est perpendiculaire aux bases.
+
+? 2 calculer | Bases de 10 m et 6 m, hauteur 4 m. Quelle est l’aire, en m² ?
+N 32
+= \(16 \times 4 \div 2\).
+
+? 2 retenir | Un trapèze isocèle a :
++ un axe de symétrie
+- un centre de symétrie | Il n’en a pas.
+- quatre axes | C’est le carré.
+- deux axes | Il n’en a qu’un.
+= Il passe par le milieu des bases.
+
+? 2 angles | Trapèze isocèle : un angle de la grande base mesure 65°. Combien mesure l’autre angle de cette base, en degrés ?
+N 65
+= Les angles à la base sont égaux.
+
+? 2 angles | Un angle de la grande base mesure 65°. Combien mesure l’angle à l’autre bout du même côté oblique, en degrés ?
+N 115
+= \(180 - 65\).
+
+? 2 formule | Deux trapèzes identiques assemblés forment :
++ un parallélogramme
+- un cercle | Les côtés sont droits.
+- un triangle | Il y a quatre côtés.
+- un losange toujours | Ce n’est pas toujours le cas.
+= C’est pourquoi on divise par 2.
+
+? 2 pieges | Quel calcul donne l’aire d’un trapèze de bases 7 et 3 et de hauteur 4 ?
++ \((7 + 3) \times 4 \div 2\)
+- \(7 + 3 \times 4 \div 2\) | Il manque les parenthèses.
+- \(7 \times 3 \times 4\) | On ajoute les bases.
+- \((7 + 3) \times 4\) | Il faut diviser par 2.
+= On obtient 20.
+
+? 3 calculer | Aire 60 cm², bases 9 cm et 6 cm. Quelle est la hauteur, en cm ?
+N 8
+= \(2 \times 60 \div 15\).
+
+? 3 calculer | Aire 40 m², hauteur 5 m, une base de 10 m. Combien mesure l’autre base, en m ?
+N 6
+= \(2 \times 40 \div 5 = 16\), puis \(16 - 10\).
+
+@chapitre espace | Prisme et cylindre | fiches/cinquieme-mathematiques/geometrie-espace.html | fiches/cinquieme-mathematiques/geometrie-espace.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion solides | Les deux solides | 1. Les deux solides
+@notion compter | Compter | 2. Compter
+@notion calculer | Calculer | 3. Calculer
+@notion patron | Le patron | 4. Le patron du cylindre
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quelle forme ont les bases d’un cylindre ?
++ des disques
+- des carrés | Ce sont des disques.
+- des triangles | Ce sont des disques.
+- des rectangles | C’est la surface latérale déroulée.
+= Comme une boîte de lait.
+
+? 1 retenir | Comment calcule-t-on le volume d’un prisme droit ?
++ aire de la base × hauteur
+- périmètre de la base × hauteur | C’est l’aire latérale.
+- aire de la base + hauteur | On multiplie.
+- longueur + largeur | Ce n’est pas un volume.
+= La même règle vaut pour le cylindre.
+
+? 1 retenir | Combien de litres y a-t-il dans 1 dm³ ?
+N 1
+= Et 1 000 litres dans 1 m³.
+
+? 1 solides | Lequel est un prisme droit ?
++ une boîte d’allumettes
+- un ballon | C’est une boule.
+- un cornet de glace | C’est un cône.
+- un œuf | Il n’a pas de faces planes.
+= Le pavé droit est un prisme.
+
+? 2 compter | Combien de faces a un prisme à base triangulaire ?
+N 5
+= Deux bases et trois rectangles.
+
+? 2 compter | Combien de sommets a un pavé droit ?
+N 8
+= Quatre en bas et quatre en haut.
+
+? 2 calculer | Base d’aire 6 cm², hauteur 10 cm. Quel est le volume du prisme, en cm³ ?
+N 60
+= \(6 \times 10\).
+
+? 2 calculer | Une base a un périmètre de 12 cm, le prisme a 10 cm de haut. Quelle est l’aire latérale, en cm² ?
+N 120
+= \(12 \times 10\).
+
+? 2 patron | Quelle figure obtient-on en déroulant le côté d’un cylindre ?
++ un rectangle
+- un disque | Ce sont les bases.
+- un triangle | Déroulez l’étiquette d’une boîte.
+- un trapèze | Déroulez l’étiquette d’une boîte.
+= Sa longueur est le tour du disque.
+
+? 2 pieges | Un cylindre a un diamètre de 10 cm. Quel est son rayon, en cm ?
+N 5
+= La moitié du diamètre.
+
+? 3 calculer | Un cylindre a un rayon de 10 cm et une hauteur de 5 cm. Avec π ≈ 3,14, quel est son volume, en cm³ ?
+N 1570
+= \(3{,}14 \times 100 \times 5\).
+
+? 3 pieges | Un bassin a une base de 2 m² et une profondeur de 50 cm. Combien de litres contient-il ?
+N 1000
+= 50 cm = 0,5 m ; \(2 \times 0{,}5 = 1\) m³.
