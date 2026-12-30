@@ -1,0 +1,1294 @@
+# Quiz de la page simulation/ – BFEM, espagnol. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id bfem-espagnol
+@classe Troisième
+@examen BFEM
+@matiere Espagnol
+
+@chapitre epreuve | L’épreuve d’espagnol | fiches/troisieme-espagnol/epreuve.html | fiches/troisieme-espagnol/epreuve.html#entrainement | 
+@notion consignes | Comprendre les consignes | 2. Comprendre les consignes
+@notion mots | Les mots interrogatifs | 3. Les mots interrogatifs
+@notion exemple | Répondre avec le texte | Exemple
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 consignes | Que faut-il faire si l’on lit « Rellena los huecos » ?
++ remplir les blancs
+- relire le texte | On dit « Vuelve a leer ».
+- répondre par vrai ou faux | On dit « Di si es verdadero o falso ».
+- traduire en français | On dit « Traduce al francés ».
+= Un hueco : un trou, un blanc.
+
+? 1 mots | Quel mot demande un lieu ?
++ ¿Dónde?
+- ¿Cuándo? | Il demande le moment.
+- ¿Quién? | Il demande la personne.
+- ¿Cuánto? | Il demande la quantité.
+= ¿Dónde vives? : où habites-tu ?
+
+? 1 consignes | Que veut dire « Busca el antónimo » ?
++ cherche le contraire
+- cherche le mot de même sens | On dit « el sinónimo ».
+- cherche le verbe | On dit « el verbo ».
+- cherche le titre | On dit « el título ».
+= Grande / pequeño sont des antonymes.
+
+? 1 mots | Complétez : « ¿___ te llamas? »
++ Cómo
+- Quién | On dit « ¿Quién eres? ».
+- Dónde | Il demande un lieu.
+- Cuál | On dit « ¿Cuál es tu nombre? ».
+= ¿Cómo te llamas? : comment t’appelles-tu ?
+
+? 2 exemple | Texte : « Pedro se levanta a las seis. » Vrai ou faux : « Pedro se levanta tarde » ?
++ Falso: “Se levanta a las seis”
+- Verdadero | Six heures, c’est tôt.
+- Falso: porque es perezoso | Le texte ne le dit pas.
+- No se sabe | Le texte donne l’heure.
+= On justifie en citant le texte.
+
+? 2 pieges | Complétez : « —¿___ estudias? —___ quiero ser médico. »
++ Por qué ; Porque
+- Porque ; Por qué | C’est l’inverse.
+- Por qué ; Por qué | La réponse s’écrit en un mot, sans accent.
+- Porque ; Porque | La question s’écrit en deux mots, avec un accent.
+= ¿Por qué? : pourquoi. Porque : parce que.
+
+? 2 pieges | Que veut dire « largo » ?
++ long
+- large | On dit « ancho ».
+- gros | On dit « gordo ».
+- grand | On dit « grande » ou « alto ».
+= Un faux ami.
+
+? 2 pieges | Que veut dire « salir » ?
++ sortir
+- salir | On dit « ensuciar ».
+- saler | On dit « salar ».
+- monter | On dit « subir ».
+= Salgo de casa : je sors de la maison.
+
+? 2 mots | La réponse est « Voy al mercado ». Quelle était la question ?
++ ¿Adónde vas?
+- ¿De dónde vienes? | Elle demande l’origine.
+- ¿Cuándo vas? | Elle demande le moment.
+- ¿Quién va? | Elle demande la personne.
+= Ir a → ¿adónde?
+
+? 2 consignes | « Justifica con una frase del texto. » Que faites-vous ?
++ Je recopie une phrase du texte
+- J’explique avec mes propres mots | Ici, il faut citer.
+- Je traduis tout le texte | Une phrase suffit.
+- J’écris mon avis | On demande une preuve.
+= Mettez la phrase entre guillemets.
+
+? 3 mots | La réponse est « El examen empieza a las ocho ». Quelle était la question ?
++ ¿A qué hora empieza el examen?
+- ¿Dónde empieza el examen? | Elle demande un lieu.
+- ¿Cuántos exámenes hay? | Elle demande une quantité.
+- ¿Por qué empieza el examen? | Elle demande une cause.
+= On cherche ce que la réponse apporte : une heure.
+
+? 3 exemple | « Trabaja lejos; por eso se levanta temprano. » Répondez : « ¿Por qué se levanta temprano? »
++ Porque trabaja lejos.
+- Porque tiene sueño. | Le texte ne le dit pas.
+- A las seis. | On demande la cause, pas l’heure.
+- Se levanta temprano. | C’est la question répétée.
+= Por eso : c’est pourquoi.
+
+@chapitre presente | Le présent | fiches/troisieme-espagnol/presente.html | fiches/troisieme-espagnol/presente.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion reg | Les verbes réguliers | 1. Les verbes réguliers
+@notion voy | Les voyelles qui changent | 2. Les verbes à voyelle changeante
+@notion irr | Les verbes irréguliers | 3. Les verbes irréguliers à savoir
+@notion pron | Les verbes pronominaux | 4. Les verbes pronominaux
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 reg | Complétez : « Nosotros ___ español. » (hablar)
++ hablamos
+- hablan | C’est « ils parlent ».
+- habláis | C’est « vous parlez ».
+- hablo | C’est « je parle ».
+= Hablo, hablas, habla, hablamos, habláis, hablan.
+
+? 1 reg | Complétez : « Ellos ___ en Kolda. » (vivir)
++ viven
+- vivan | C’est le subjonctif.
+- vive | C’est « il vit ».
+- vivimos | C’est « nous vivons ».
+= Vivo, vives, vive, vivimos, vivís, viven.
+
+? 1 irr | Complétez : « Yo ___ quince años. »
++ tengo
+- teno | Le verbe est irrégulier.
+- soy | Pour l’âge, l’espagnol emploie « avoir ».
+- he | « Haber » sert d’auxiliaire.
+= Tengo, tienes, tiene, tenemos, tenéis, tienen.
+
+? 1 retenir | Que veut dire « Hablo » ?
++ je parle
+- il parle | On dit « habla ».
+- parle ! | On dit « ¡habla! ».
+- il parla | On dit « habló ».
+= La terminaison suffit : on ne dit pas toujours « yo ».
+
+? 2 voy | Complétez : « Los niños ___ mucho. » (dormir)
++ duermen
+- dormen | La voyelle change : o → ue.
+- dormimos | C’est « nous dormons ».
+- duerme | C’est « il dort ».
+= Duermo, duermes, duerme, dormimos, dormís, duermen.
+
+? 2 voy | Complétez : « Nosotros ___ salir. » (poder)
++ podemos
+- puedemos | Avec « nosotros », la voyelle ne change pas.
+- pueden | C’est « ils peuvent ».
+- podamos | C’est le subjonctif.
+= Puedo, puedes, puede, podemos, podéis, pueden.
+
+? 2 voy | Complétez : « Ella ___ ayuda. » (pedir)
++ pide
+- pede | La voyelle change : e → i.
+- piede | Ce verbe suit le modèle e → i.
+- pedi | Ce n’est pas une forme du présent.
+= Pido, pides, pide, pedimos, pedís, piden.
+
+? 2 irr | Complétez : « Yo ___ mis deberes. » (hacer)
++ hago
+- haco | Le verbe est irrégulier à la première personne.
+- hace | C’est « il fait ».
+- hice | C’est « je fis ».
+= Hago, haces, hace, hacemos, hacéis, hacen.
+
+? 2 pron | Complétez : « Tú ___ a las seis. » (levantarse)
++ te levantas
+- se levanta | C’est « il se lève ».
+- te levanta | Le verbe finit par -as avec « tú ».
+- levántate | C’est un ordre.
+= Me levanto, te levantas, se levanta…
+
+? 2 pieges | Comment dit-on « il y a beaucoup d’élèves » ?
++ Hay muchos alumnos
+- Han muchos alumnos | « Hay » ne change pas au pluriel.
+- Tiene muchos alumnos | C’est « il a beaucoup d’élèves ».
+- Son muchos alumnos | C’est « ce sont beaucoup d’élèves ».
+= Hay un alumno, hay muchos alumnos.
+
+? 3 pieges | Vous parlez poliment à une dame. Complétez : « ¿Usted ___ español? » (hablar)
++ habla
+- hablas | « Usted » demande la troisième personne.
+- habláis | C’est la forme de « vosotros ».
+- hablan | C’est la forme de « ustedes ».
+= Usted : comme él, ella.
+
+? 3 irr | Complétez : « Yo no ___ nadar, pero ___ a la playa. » (saber, ir)
++ sé ; voy
+- sabo ; vo | Ces deux verbes sont irréguliers.
+- se ; voy | « Sé » (je sais) prend un accent.
+- sé ; va | C’est « il va ».
+= Saber : sé, sabes, sabe… Ir : voy, vas, va…
+
+@chapitre ser-estar | Ser et estar | fiches/troisieme-espagnol/ser-estar.html | fiches/troisieme-espagnol/ser-estar.html#entrainement | 
+@notion emplois | Quand les employer | 1. Les emplois
+@notion sens | Un adjectif, deux sens | 2. Un adjectif, deux sens
+@notion cours | L’action en cours | 3. L’action en cours
+@notion methode | La méthode | Méthode
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 emplois | Complétez : « Mi hermano ___ médico. »
++ es
+- está | Le métier demande « ser ».
+- tiene | C’est « a ».
+- hay | C’est « il y a ».
+= Ser : identité, métier, origine, matière.
+
+? 1 emplois | Complétez : « Awa ___ enferma. »
++ está
+- es | Être malade est un état passager.
+- hay | C’est « il y a ».
+- tiene | C’est « a ».
+= Estar : état, lieu, humeur.
+
+? 1 pieges | Complétez : « Dakar ___ en Senegal. »
++ está
+- es | Le lieu demande « estar ».
+- hay | C’est « il y a ».
+- son | C’est un pluriel.
+= Où ? → estar.
+
+? 1 emplois | Complétez : « ___ las cinco. »
++ Son
+- Están | L’heure demande « ser ».
+- Es | Avec « las cinco », il faut le pluriel.
+- Hay | On dit « son las cinco ».
+= Es la una, mais son las dos.
+
+? 2 cours | Que veut dire « Estoy comiendo » ?
++ je suis en train de manger
+- j’ai mangé | On dit « he comido ».
+- je vais manger | On dit « voy a comer ».
+- j’aime manger | On dit « me gusta comer ».
+= Estar + gérondif.
+
+? 2 cours | Quel est le gérondif de « leer » ?
++ leyendo
+- leendo | Entre deux voyelles, le i devient y.
+- leido | C’est proche du participe « leído ».
+- lendo | Il manque une partie du verbe.
+= Leer → leyendo ; ir → yendo.
+
+? 2 sens | Que veut dire « La sopa está rica » ?
++ La soupe est délicieuse
+- La soupe est riche | Avec « estar », c’est le goût.
+- La soupe est chère | On dit « cara ».
+- La soupe est chaude | On dit « caliente ».
+= Es rico : il est riche. Está rico : c’est bon.
+
+? 2 sens | Que veut dire « Mi amigo es listo » ?
++ Mon ami est intelligent
+- Mon ami est prêt | On dit « está listo ».
+- Mon ami est sur la liste | « Lista » est un autre mot.
+- Mon ami est lent | On dit « lento ».
+= Ser listo : intelligent. Estar listo : prêt.
+
+? 2 methode | Complétez : « La fiesta ___ en mi casa. »
++ es
+- está | Pour dire où a lieu un événement, on emploie « ser ».
+- hay | C’est « il y a ».
+- son | « La fiesta » est au singulier.
+= Lieu d’une chose : estar. Lieu d’un événement : ser.
+
+? 2 pieges | Comment dit-on « je suis fatigué » ?
++ Estoy cansado
+- Soy cansado | Être fatigué est un état passager.
+- Tengo cansado | On ne dit pas « j’ai fatigué ».
+- He cansado | Il manque l’idée d’état.
+= Estoy cansado, estoy contento, estoy triste.
+
+? 3 emplois | Complétez : « Mi madre, que ___ enfermera, ___ preparando un té. »
++ es ; está
+- está ; es | Le métier demande « ser », l’action en cours « estar ».
+- es ; es | L’action en cours demande « estar ».
+- está ; está | Le métier demande « ser ».
+= Métier, puis action en cours.
+
+? 3 sens | Complétez : « La película ___ aburrida, por eso ___ aburrido. » (yo)
++ es ; estoy
+- está ; soy | Le film est ennuyeux par nature ; moi, je m’ennuie.
+- es ; soy | « Soy aburrido » veut dire « je suis ennuyeux ».
+- está ; estoy | Pour le film, c’est une qualité : « es ».
+= Ser aburrido : ennuyeux. Estar aburrido : s’ennuyer.
+
+@chapitre pasado | Les temps du passé | fiches/troisieme-espagnol/pasado.html | fiches/troisieme-espagnol/pasado.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion imp | L’imparfait | 1. L’imparfait
+@notion simple | Le passé simple | 2. Le passé simple régulier
+@notion irr | Les passés simples irréguliers | 3. Les passés simples irréguliers
+@notion comp | Les temps composés | 4. Les temps composés
+@notion choisir | Choisir le temps | Méthode : choisir le temps
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 imp | Complétez : « Yo ___ en Kaolack cuando era niño. » (vivir)
++ vivía
+- viví | On décrit une situation qui dure.
+- vivo | C’est le présent.
+- viviré | C’est le futur.
+= -ía, -ías, -ía, -íamos, -íais, -ían.
+
+? 1 simple | Complétez : « Ayer yo ___ pan. » (comprar)
++ compré
+- compró | C’est « il acheta ».
+- compraba | « Hier » annonce un fait unique.
+- compro | C’est le présent.
+= -é, -aste, -ó, -amos, -asteis, -aron.
+
+? 1 comp | Quel est le participe passé de « hacer » ?
++ hecho
+- hacido | Ce participe est irrégulier.
+- haciendo | C’est le gérondif.
+- hizo | C’est « il fit ».
+= Hecho, dicho, visto, escrito, abierto, puesto, vuelto.
+
+? 1 pieges | Quelle est la différence entre « hablo » et « habló » ?
++ « hablo » : je parle ; « habló » : il parla
+- « hablo » : il parla ; « habló » : je parle | C’est l’inverse.
+- aucune | L’accent change la personne et le temps.
+- « habló » est un ordre | L’ordre est « habla ».
+= L’accent écrit compte.
+
+? 2 irr | Complétez : « Ellos ___ a la playa ayer. » (ir)
++ fueron
+- iban | « Hier », une seule fois : passé simple.
+- irán | C’est le futur.
+- fuimos | C’est « nous allâmes ».
+= Ser et ir : fui, fuiste, fue, fuimos, fuisteis, fueron.
+
+? 2 irr | Complétez : « Omar ___ un accidente en 2020. » (tener)
++ tuvo
+- tenió | Le verbe est irrégulier.
+- tenía | Une date précise demande le passé simple.
+- tuve | C’est « j’eus ».
+= Tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron.
+
+? 2 imp | Quel est l’imparfait de « ir » avec « nosotros » ?
++ íbamos
+- iámos | Le verbe est irrégulier.
+- fuimos | C’est le passé simple.
+- vamos | C’est le présent.
+= Trois irréguliers : era, iba, veía.
+
+? 2 choisir | Complétez : « Hoy ___ a Fatou. » (ver, yo)
++ he visto
+- veía | « Hoy » demande souvent le passé composé.
+- soy visto | L’auxiliaire est toujours « haber ».
+- he veído | Le participe est « visto ».
+= Hoy, esta semana, ya → passé composé.
+
+? 2 pieges | Comment dit-on « je suis allé » (avec un lien au présent) ?
++ he ido
+- soy ido | L’auxiliaire est toujours « haber ».
+- estoy ido | L’auxiliaire est toujours « haber ».
+- he ir | Il faut le participe.
+= Pas d’auxiliaire « être » pour les temps composés.
+
+? 2 comp | Complétez : « Las cartas que he ___. » (escribir)
++ escrito
+- escritas | Avec « haber », le participe ne s’accorde pas.
+- escribido | Ce participe est irrégulier.
+- escribiendo | C’est le gérondif.
+= Haber + participe invariable.
+
+? 3 choisir | Complétez : « Cuando ___ niño, Omar ___ en un pueblo. Un día, su tío ___. » (ser, vivir, llegar)
++ era ; vivía ; llegó
+- fue ; vivió ; llegaba | Le décor est à l’imparfait, l’événement au passé simple.
+- era ; vivía ; llegaba | « Un día » annonce un événement unique.
+- es ; vive ; llegó | Tout le récit est au passé.
+= Décor : imparfait. Événement : passé simple.
+
+? 3 retenir | Complétez : « Cuando llegué, ya ___. » (comer, ellos)
++ habían comido
+- han comido | L’action est avant une autre action passée.
+- comieron | Il faut montrer que c’était déjà fini.
+- comían | Ils mangeraient encore à votre arrivée.
+= Plus-que-parfait : había + participe.
+
+@chapitre futuro | Futur, conditionnel, impératif | fiches/troisieme-espagnol/futuro-condicional-imperativo.html | fiches/troisieme-espagnol/futuro-condicional-imperativo.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formes | Futur et conditionnel | 1. Futur et conditionnel
+@notion irr | Les irréguliers | 2. Les radicaux irréguliers
+@notion ordre | L’ordre | 3. L’impératif affirmatif
+@notion defense | La défense | 4. L’ordre négatif
+
+? 1 formes | Complétez : « Mañana yo ___ al mercado. » (ir)
++ iré
+- iría | C’est le conditionnel.
+- fui | C’est le passé.
+- irá | C’est « il ira ».
+= Infinitif + -é, -ás, -á, -emos, -éis, -án.
+
+? 1 formes | Comment dit-on « j’aimerais être médecin » ?
++ Me gustaría ser médico
+- Me gustará ser médico | C’est « j’aimerai », au futur.
+- Me gusta ser médico | C’est « j’aime ».
+- Me gustaba ser médico | C’est « j’aimais ».
+= Conditionnel : -ía, -ías, -ía…
+
+? 1 ordre | Dites à un ami de manger.
++ ¡Come!
+- ¡Coma! | On vouvoie avec cette forme.
+- ¡Comes! | C’est « tu manges ».
+- ¡Comer! | C’est l’infinitif.
+= Tú : comme la troisième personne du présent.
+
+? 1 irr | Quel est le futur de « tener » avec « yo » ?
++ tendré
+- teneré | Le radical change : tendr-.
+- tengo | C’est le présent.
+- tendría | C’est le conditionnel.
+= Tendré, podré, haré, diré, vendré, saldré.
+
+? 2 ordre | Dites à un ami : « Fais tes devoirs ! »
++ ¡Haz tus deberes!
+- ¡Hace tus deberes! | L’ordre de « hacer » est irrégulier.
+- ¡Hago tus deberes! | C’est « je fais ».
+- ¡Haga tus deberes! | On vouvoie avec « haga ».
+= Di, haz, ve, pon, sal, sé, ten, ven.
+
+? 2 defense | Dites à un ami de ne pas parler.
++ ¡No hables!
+- ¡No habla! | C’est « il ne parle pas ».
+- ¡No hablas! | C’est « tu ne parles pas ».
+- ¡No hablar tú! | Il faut le subjonctif.
+= Défense : no + subjonctif.
+
+? 2 defense | Mettez à la forme négative : « Dímelo. »
++ No me lo digas.
+- No dímelo. | Dans la défense, le pronom vient avant.
+- No me lo di. | Il faut le subjonctif : « digas ».
+- No digas me lo. | Les pronoms viennent avant le verbe.
+= Ordre : collé. Défense : devant.
+
+? 2 irr | Complétez : « Nosotros ___ ayudar. » (poder, conditionnel)
++ podríamos
+- poderíamos | Le radical change : podr-.
+- podremos | C’est le futur.
+- podíamos | C’est l’imparfait.
+= Mêmes radicaux au futur et au conditionnel.
+
+? 2 ordre | Dites à plusieurs amis d’écrire (vosotros).
++ ¡Escribid!
+- ¡Escribís! | C’est « vous écrivez ».
+- ¡Escriban! | C’est la forme de « ustedes ».
+- ¡Escribe! | On parle à un seul ami.
+= Vosotros : -ad, -ed, -id.
+
+? 2 irr | Que veut dire « Voy a estudiar » ?
++ je vais étudier
+- je suis allé étudier | Le verbe est au présent.
+- j’étudie loin | « Ir a » + infinitif : futur proche.
+- j’étudierais | On dit « estudiaría ».
+= Ir a + infinitif.
+
+? 3 defense | Mettez à la forme négative : « Comed carne. »
++ No comáis carne.
+- No comed carne. | La défense demande le subjonctif.
+- No coméis carne. | C’est « vous ne mangez pas de viande ».
+- No comas carne. | On parle à plusieurs personnes.
+= -er, -ir → a : comas, coma, comamos, comáis, coman.
+
+? 3 retenir | Quel conseil est correct, à un ami ?
++ Estudia cada día y no te acuestes tarde.
+- Estudia cada día y no te acuestas tarde. | La défense demande le subjonctif.
+- Estudies cada día y no te acuestes tarde. | L’ordre affirmatif est « estudia ».
+- Estudia cada día y no acuéstate tarde. | Dans la défense, le pronom vient avant.
+= Ordre : estudia. Défense : no te acuestes.
+
+@chapitre subj-presente | Le subjonctif présent | fiches/troisieme-espagnol/subjuntivo-presente.html | fiches/troisieme-espagnol/subjuntivo-presente.html#entrainement | 
+@notion formes | Les formes | 1. Les formes
+@notion irr | Les irréguliers | 2. Les irréguliers
+@notion emploi | Quand l’employer | 3. Quand l’employer ?
+@notion pas | Quand ne pas l’employer | 4. Pas de subjonctif
+@notion methode | La méthode | Méthode
+
+? 1 formes | Complétez : « Quiero que tú ___ más alto. » (hablar)
++ hables
+- hablas | « Quiero que » demande le subjonctif.
+- hablar | Avec « que », il faut conjuguer.
+- hablarás | C’est le futur.
+= -ar → e : hable, hables, hable…
+
+? 1 formes | Complétez : « Es necesario que ellos ___. » (comer)
++ coman
+- comen | « Es necesario que » demande le subjonctif.
+- comerán | C’est le futur.
+- coma | Le sujet est au pluriel.
+= -er, -ir → a : coma, comas, coma…
+
+? 1 emploi | Que veut dire « ¡Ojalá llueva! » ?
++ Pourvu qu’il pleuve !
+- Il pleut enfin ! | C’est un souhait.
+- Il va pleuvoir ! | On dit « Va a llover ».
+- Il a plu ! | On dit « Ha llovido ».
+= Ojalá + subjonctif : un souhait.
+
+? 1 irr | Quel est le subjonctif de « ser » avec « él » ?
++ sea
+- es | C’est l’indicatif.
+- sera | La forme est « sea ».
+- esté | C’est le subjonctif de « estar ».
+= Sea, seas, sea, seamos, seáis, sean.
+
+? 2 irr | Complétez : « Espero que ___ suerte. » (tener, tú)
++ tengas
+- tienes | « Espero que » demande le subjonctif.
+- tenes | On part de « tengo » : tenga.
+- tendrás | C’est le futur.
+= Tengo → tenga ; hago → haga ; digo → diga.
+
+? 2 emploi | Complétez : « Cuando ___ mayor, seré médico. » (ser, yo)
++ sea
+- seré | Après « cuando », pour l’avenir : subjonctif.
+- soy | Pour l’avenir, on emploie le subjonctif.
+- era | C’est l’imparfait.
+= Quand je serai grand : cuando sea mayor.
+
+? 2 pas | Complétez : « Creo que Awa ___ en casa. » (estar)
++ está
+- esté | « Creo que » demande l’indicatif.
+- estar | Avec « que », il faut conjuguer.
+- estés | C’est la forme de « tú », au subjonctif.
+= Creo que + indicatif ; no creo que + subjonctif.
+
+? 2 pas | Complétez : « No creo que ___ verdad. » (ser)
++ sea
+- es | Le doute demande le subjonctif.
+- será | Le doute demande le subjonctif.
+- ser | Avec « que », il faut conjuguer.
+= No creo que : un doute.
+
+? 2 emploi | Complétez : « Trabaja para que sus hijos ___. » (estudiar)
++ estudien
+- estudian | « Para que » demande le subjonctif.
+- estudiar | Avec « que », il faut conjuguer.
+- estudie | Le sujet est au pluriel.
+= Para que : pour que.
+
+? 2 methode | Comment dit-on « je veux sortir » ?
++ Quiero salir
+- Quiero que salgo | Un seul sujet : l’infinitif suffit.
+- Quiero que salga | C’est « je veux qu’il sorte ».
+- Quiero sale | Il faut l’infinitif.
+= Un sujet : infinitif. Deux sujets : que + subjonctif.
+
+? 3 emploi | Traduisez : « Je te demande d’étudier. »
++ Te pido que estudies.
+- Te pido de estudiar. | C’est une traduction mot à mot.
+- Te pido que estudias. | « Pedir que » demande le subjonctif.
+- Te pregunto que estudies. | « Preguntar » : poser une question.
+= Pedir que + subjonctif.
+
+? 3 methode | Commencez par « Es necesario que » : « Los jóvenes respetan a los mayores. »
++ Es necesario que los jóvenes respeten a los mayores.
+- Es necesario que los jóvenes respetan a los mayores. | Il faut le subjonctif.
+- Es necesario que los jóvenes respetar a los mayores. | Il faut conjuguer.
+- Es necesario que los jóvenes respeten los mayores. | Devant une personne, on garde « a ».
+= Respetar → respete, respeten.
+
+@chapitre subj-imperfecto | Le subjonctif imparfait et « si » | fiches/troisieme-espagnol/subjuntivo-imperfecto-condicion.html | fiches/troisieme-espagnol/subjuntivo-imperfecto-condicion.html#entrainement | 
+@notion formes | Les formes | 1. Les formes
+@notion irr | Les irréguliers | 2. Les irréguliers utiles
+@notion si | Les phrases avec « si » | 3. Les phrases avec « si »
+@notion conc | La concordance des temps | 4. La concordance des temps
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 formes | De quelle forme part-on pour former le subjonctif imparfait ?
++ la 3e personne du pluriel du passé simple
+- l’infinitif | C’est la base du futur.
+- la 1re personne du présent | C’est la base du subjonctif présent.
+- le gérondif | Ce n’est pas la base.
+= Hablaron → hablara ; tuvieron → tuviera.
+
+? 1 si | Complétez : « Si ___ tiempo, iré al cine. » (tener, yo)
++ tengo
+- tendré | Pas de futur après « si ».
+- tuviera | Cette forme va avec un conditionnel.
+- tenga | Pas de subjonctif présent après « si ».
+= Si + présent → futur.
+
+? 1 si | Complétez : « Si tuviera dinero, ___. » (viajar, yo)
++ viajaría
+- viajaré | Le subjonctif imparfait appelle le conditionnel.
+- viajo | Le subjonctif imparfait appelle le conditionnel.
+- viajara | Dans la phrase principale : conditionnel.
+= Si + subjonctif imparfait → conditionnel.
+
+? 1 formes | Complétez : « (yo) hablara, (tú) ___. »
++ hablaras
+- hables | C’est le subjonctif présent.
+- hablarás | C’est le futur : attention à l’accent.
+- hablaste | C’est le passé simple.
+= Hablara, hablaras, hablara, habláramos, hablarais, hablaran.
+
+? 2 irr | Quel est le subjonctif imparfait de « ser » avec « yo » ?
++ fuera
+- sería | C’est le conditionnel.
+- era | C’est l’imparfait de l’indicatif.
+- sea | C’est le subjonctif présent.
+= Fueron → fuera, pour ser et ir.
+
+? 2 pieges | Corrigez : « Si tendría dinero, compraría una moto. »
++ Si tuviera dinero, compraría una moto.
+- Si tendré dinero, compraría una moto. | Pas de futur après « si ».
+- Si tengo dinero, compraría una moto. | Avec le conditionnel : subjonctif imparfait.
+- Si tendría dinero, comprara una moto. | Les deux formes sont inversées.
+= Jamais de conditionnel juste après « si ».
+
+? 2 pieges | Complétez : « Habla como si lo ___ todo. » (saber)
++ supiera
+- sabe | « Como si » demande le subjonctif imparfait.
+- sepa | « Como si » demande le subjonctif imparfait.
+- sabría | « Como si » demande le subjonctif imparfait.
+= Supieron → supiera.
+
+? 2 conc | Mettez au passé : « Quiero que vengas. » → « Quería que ___. »
++ vinieras
+- vengas | Le verbe principal est au passé.
+- vendrías | Il faut le subjonctif.
+- venías | Il faut le subjonctif.
+= Présent → subjonctif présent ; passé → subjonctif imparfait.
+
+? 2 conc | Complétez : « Mi padre me pidió que ___. » (estudiar)
++ estudiara
+- estudie | Le verbe principal est au passé.
+- estudiaría | Il faut le subjonctif.
+- estudiar | Avec « que », il faut conjuguer.
+= Pidió : passé.
+
+? 2 irr | Complétez : « Si ___ ayudarte, lo haría. » (poder, yo)
++ pudiera
+- podría | Pas de conditionnel après « si ».
+- puedo | Avec « haría », il faut le subjonctif imparfait.
+- podiera | On part de « pudieron ».
+= Pudieron → pudiera.
+
+? 3 si | Que veut dire « Si hubiera estudiado, habría aprobado » ?
++ S’il avait étudié, il aurait réussi
+- S’il étudie, il réussira | On parle d’un passé non réalisé.
+- Il a étudié et il a réussi | C’est le contraire.
+- S’il étudiait, il réussirait | On parle du passé.
+= Il n’a pas étudié.
+
+? 3 si | Quelle phrase est correcte ?
++ Si apruebo el BFEM, iré al instituto.
+- Si aprobaré el BFEM, iré al instituto. | Pas de futur après « si ».
+- Si aprobara el BFEM, iré al instituto. | Le subjonctif imparfait appelle le conditionnel.
+- Si apruebe el BFEM, iré al instituto. | Pas de subjonctif présent après « si ».
+= Si + présent, futur.
+
+@chapitre preposiciones | Por, para et les prépositions | fiches/troisieme-espagnol/preposiciones.html | fiches/troisieme-espagnol/preposiciones.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion porpara | Por ou para ? | 1. Por ou para ?
+@notion lieu | Le lieu | 2. Le lieu
+@notion verbes | Verbes et prépositions | 3. Les verbes et leur préposition
+@notion date | La date et l’heure | 4. La date et l’heure
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 porpara | Complétez : « Estudio ___ ser médico. »
++ para
+- por | C’est un but.
+- de | On dit « para » + infinitif.
+- a | On dit « para » + infinitif.
+= But, destinataire, destination → para.
+
+? 1 lieu | Complétez : « Voy ___ Dakar. »
++ a
+- en | « En » dit où l’on est.
+- de | « De » dit d’où l’on vient.
+- con | « Con » veut dire « avec ».
+= Vivo en Dakar ; voy a Dakar.
+
+? 1 lieu | Complétez : « Voy ___ mercado. »
++ al
+- a el | On réunit les deux mots.
+- del | C’est « du ».
+- en el | On va vers un lieu : « a ».
+= A + el = al ; de + el = del.
+
+? 1 porpara | Complétez : « Gracias ___ tu ayuda. »
++ por
+- para | Après « gracias », c’est toujours « por ».
+- de | On dit « gracias por ».
+- con | On dit « gracias por ».
+= Por : la cause, l’échange, le moyen.
+
+? 2 pieges | Complétez : « Busco ___ mi hermano. »
++ a
+- rien : « Busco mi hermano » | Devant une personne, il faut « a ».
+- de | On dit « buscar a alguien ».
+- por | On dit « buscar a alguien ».
+= Veo a mi madre, mais veo la televisión.
+
+? 2 verbes | Complétez : « Sueño ___ ser futbolista. »
++ con
+- de | « Rêver de » se dit « soñar con ».
+- en | On dit « pensar en ».
+- a | On dit « soñar con ».
+= Soñar con, casarse con, contar con.
+
+? 2 verbes | Complétez : « Pienso ___ mi familia. »
++ en
+- a | « Penser à » se dit « pensar en ».
+- de | « Penser à » se dit « pensar en ».
+- con | On dit « soñar con ».
+= Pensar en.
+
+? 2 porpara | Complétez : « Es un libro escrito ___ Senghor. »
++ por
+- para | Cela voudrait dire « pour Senghor ».
+- de | L’auteur de l’action se dit avec « por ».
+- con | L’auteur de l’action se dit avec « por ».
+= Agent du passif → por.
+
+? 2 date | Comment dit-on « le lundi, je travaille » (tous les lundis) ?
++ Los lunes trabajo
+- El lunes trabajo | C’est « lundi, je travaille », une fois.
+- En lunes trabajo | On ne met pas « en » devant le jour.
+- Al lunes trabajo | On ne met pas « a » devant le jour.
+= El lunes : lundi. Los lunes : tous les lundis.
+
+? 2 porpara | « Tengo que terminar esto ___ el lunes. » (au plus tard lundi)
++ para
+- por | La date limite demande « para ».
+- en | La date limite demande « para ».
+- de | La date limite demande « para ».
+= Date limite → para.
+
+? 3 porpara | Complétez : « Salgo ___ Mbour y paso ___ Thiès. »
++ para ; por
+- por ; para | La destination demande « para », le passage « por ».
+- para ; para | Le passage demande « por ».
+- por ; por | La destination demande « para ».
+= Destination, puis passage.
+
+? 3 retenir | Quelle phrase est correcte ?
++ Muchos jóvenes salen para Europa por falta de trabajo.
+- Muchos jóvenes salen por Europa para falta de trabajo. | La cause demande « por », la destination « para ».
+- Muchos jóvenes salen en Europa por falta de trabajo. | On va vers l’Europe.
+- Muchos jóvenes salen para Europa para falta de trabajo. | La cause demande « por ».
+= Por falta de : à cause du manque de.
+
+@chapitre pronombres | Pronoms et possessifs | fiches/troisieme-espagnol/pronombres-posesivos.html | fiches/troisieme-espagnol/pronombres-posesivos.html#entrainement | 
+@notion pers | Les pronoms | 1. Les pronoms personnels
+@notion place | Leur place | 2. La place : l’enclise
+@notion deux | Deux pronoms ensemble | 3. Deux pronoms ensemble
+@notion usted | Tutoyer et vouvoyer | 4. Tutoyer et vouvoyer
+@notion poss | Possessifs et démonstratifs | 5. Possessifs et démonstratifs
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 pers | Remplacez : « Compro el pan. »
++ Lo compro.
+- Le compro. | « El pan » est un complément direct.
+- La compro. | « Pan » est masculin.
+- Los compro. | « Pan » est au singulier.
+= Lo, la, los, las.
+
+? 1 poss | Complétez : « Nosotros amamos ___ país. »
++ nuestro
+- nuestra | « País » est masculin.
+- vuestro | C’est « votre ».
+- su | C’est « son » ou « leur ».
+= Mi, tu, su, nuestro, vuestro, su.
+
+? 1 usted | Demandez son nom à une dame, poliment.
++ ¿Cómo se llama usted?
+- ¿Cómo te llamas usted? | « Usted » demande la troisième personne.
+- ¿Cómo os llamáis? | On parle à plusieurs amis.
+- ¿Cómo me llamo? | C’est « comment je m’appelle ? ».
+= Usted + troisième personne.
+
+? 1 poss | Le livre est tout près de vous. Complétez : « ___ libro es mío. »
++ Este
+- Ese | Il est près de l’autre personne.
+- Aquel | Il est loin.
+- Esta | « Libro » est masculin.
+= Este, ese, aquel.
+
+? 2 pers | Remplacez : « Hablo a mi padre. »
++ Le hablo.
+- Lo hablo. | On parle « à » quelqu’un : indirect.
+- La hablo. | « Mi padre » est masculin, et indirect.
+- Se hablo. | « Se » s’emploie seulement devant lo, la, los, las.
+= Le : à lui, à elle. Les : à eux, à elles.
+
+? 2 deux | Remplacez : « Doy el libro a Fatou. »
++ Se lo doy.
+- Le lo doy. | « Le lo » devient « se lo ».
+- Lo se doy. | L’indirect vient d’abord.
+- Se la doy. | « El libro » est masculin.
+= Le, les + lo, la → se lo, se la.
+
+? 2 place | Où place-t-on le pronom : « Compra el libro » (ordre) ?
++ Cómpralo
+- Lo compra | C’est « il l’achète ».
+- Compra lo | Le pronom se colle au verbe.
+- Cómprale | « El libro » est un complément direct.
+= Ordre affirmatif : pronom collé.
+
+? 2 place | Quelle phrase est correcte ?
++ Quiero comprarlo.
+- Quiero comprar lo. | Le pronom se colle à l’infinitif.
+- Quiero lo comprar. | Le pronom ne se place pas entre les deux verbes.
+- Quierolo comprar. | Il ne se colle pas au verbe conjugué.
+= Aussi correct : « Lo quiero comprar. »
+
+? 2 pieges | Comment dit-on « avec moi » ?
++ conmigo
+- con mí | La forme est spéciale.
+- con yo | La forme est spéciale.
+- contigo | C’est « avec toi ».
+= Conmigo, contigo.
+
+? 2 usted | Passez à « usted » : « Siéntate. »
++ Siéntese.
+- Siéntase. | C’est un verbe en -ar : e au subjonctif.
+- Se sienta. | C’est « il s’assoit ».
+- Sentaos. | C’est la forme de « vosotros ».
+= Tú : siéntate. Usted : siéntese.
+
+? 3 deux | Remplacez : « Di la verdad a tus padres. »
++ Dísela.
+- Díselo. | « La verdad » est féminin.
+- Dilesla. | « Les la » devient « se la ».
+- Se la di. | L’ordre affirmatif colle les pronoms.
+= Di + se + la.
+
+? 3 poss | Complétez : « Los alumnos respetan a ___ profesor, y vosotros respetáis al ___. »
++ su ; vuestro
+- vuestro ; suyo | « Los alumnos » demande « su ».
+- sus ; vuestro | « Profesor » est au singulier.
+- su ; suyo | « Vosotros » demande « vuestro ».
+= Su : leur. El vuestro : le vôtre.
+
+@chapitre giros | Les tournures : hay que, gustar… | fiches/troisieme-espagnol/giros.html | fiches/troisieme-espagnol/giros.html#entrainement | 
+@notion oblig | L’obligation | 1. L’obligation
+@notion gustar | Gustar | 2. Le goût et les verbes comme gustar
+@notion habit | Habitude et répétition | 3. Habitude, répétition, continuité
+@notion neg | La négation | 4. La négation
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 gustar | Complétez : « Me ___ los libros. »
++ gustan
+- gusta | « Los libros » est un pluriel.
+- gusto | Le verbe s’accorde avec la chose aimée.
+- gustamos | Le verbe s’accorde avec la chose aimée.
+= Me gusta el fútbol ; me gustan los libros.
+
+? 1 oblig | Complétez : « ___ proteger la naturaleza. » (il faut)
++ Hay que
+- Tiene que | C’est « il doit », pour une personne.
+- Hay de | On dit « hay que ».
+- Es que | C’est « c’est que ».
+= Hay que : pour tout le monde.
+
+? 1 oblig | Complétez : « Yo ___ ayudar a mi madre. »
++ tengo que
+- hay que | Avec « yo », on emploie « tener que ».
+- tengo de | On dit « tener que ».
+- tiene que | C’est la forme de « il » ou « elle ».
+= Tener que : obligation d’une personne.
+
+? 1 neg | Que veut dire « No viene nadie » ?
++ Personne ne vient
+- Quelqu’un vient | On dit « viene alguien ».
+- Rien ne vient | « Rien » se dit « nada ».
+- Il ne vient jamais | « Jamais » se dit « nunca ».
+= Ou bien : « Nadie viene. »
+
+? 2 gustar | Complétez : « ___ mi padre ___ gusta el té. »
++ A ; le
+- rien ; le | Il faut « a » devant la personne.
+- A ; se | Le pronom est « le ».
+- Por ; le | On dit « a mi padre ».
+= A mi padre le gusta el té.
+
+? 2 habit | Que veut dire « Volvió a cantar » ?
++ Il a chanté de nouveau
+- Il est revenu pour danser | « Volver a » + infinitif : refaire.
+- Il a arrêté de chanter | On dit « dejó de cantar ».
+- Il vient de chanter | On dit « acaba de cantar ».
+= Volver a + infinitif.
+
+? 2 habit | Que veut dire « Acaba de salir » ?
++ Il vient de sortir
+- Il finit de sortir demain | « Acabar de » : un passé très proche.
+- Il a l’habitude de sortir | On dit « suele salir ».
+- Il continue à sortir | On dit « sigue saliendo ».
+= Acabar de + infinitif.
+
+? 2 habit | Dites autrement : « Normalmente ceno a las ocho. »
++ Suelo cenar a las ocho.
+- Dejo de cenar a las ocho. | C’est « j’arrête de dîner ».
+- Vuelvo a cenar a las ocho. | C’est « je dîne de nouveau ».
+- Acabo de cenar a las ocho. | C’est « je viens de dîner ».
+= Soler + infinitif : avoir l’habitude.
+
+? 2 neg | Complétez : « No es rojo ___ verde. »
++ sino
+- pero | Après une négation que l’on corrige : « sino ».
+- si no | En deux mots, c’est « sinon ».
+- y | On corrige, on n’ajoute pas.
+= No… sino… : non pas…, mais…
+
+? 2 neg | Que veut dire « No tengo más que un hermano » ?
++ Je n’ai qu’un frère
+- J’ai plus d’un frère | « No… más que » : seulement.
+- Je n’ai pas de frère | Il en a un.
+- J’ai encore un frère | « No… más que » : seulement.
+= Solo tengo un hermano.
+
+? 3 habit | Traduisez : « Cela fait deux ans que j’étudie l’espagnol. »
++ Llevo dos años estudiando español.
+- Llevo dos años estudiar español. | Il faut le gérondif.
+- Hace dos años estudié español. | C’est « j’ai étudié il y a deux ans ».
+- Tengo dos años estudiando español. | On emploie « llevar ».
+= Llevar + durée + gérondif.
+
+? 3 pieges | Quelle phrase est correcte ?
++ A Awa le encantan los mangos.
+- Awa le encanta los mangos. | Il faut « a », et le verbe au pluriel.
+- A Awa le encanta los mangos. | « Los mangos » est un pluriel.
+- Awa encanta los mangos. | La construction est celle de « gustar ».
+= Encantar, interesar, doler : comme gustar.
+
+@chapitre comparar | Comparer, apocope, nombres | fiches/troisieme-espagnol/comparar-apocope.html | fiches/troisieme-espagnol/comparar-apocope.html#entrainement | 
+@notion comp | Comparer | 1. Les comparatifs
+@notion sup | Le superlatif | 2. Le superlatif
+@notion apo | L’apocope | 3. L’apocope
+@notion nombres | Les nombres | 4. Les nombres
+@notion mucho | Muy, mucho, poco | 5. Mucho, poco, bastante, demasiado
+
+? 1 comp | Complétez : « Dakar es ___ grande ___ Thiès. »
++ más ; que
+- más ; como | « Como » va avec « tan ».
+- tan ; que | « Tan » va avec « como ».
+- más ; de | On dit « más… que ».
+= Más… que ; menos… que ; tan… como.
+
+? 1 nombres | Comment écrit-on 100 personnes ?
++ cien personas
+- ciento personas | Devant un nom : « cien ».
+- cientas personas | « Cientas » s’emploie dans 200, 300…
+- un cien personas | On ne met pas « un ».
+= Cien personas, mais ciento uno.
+
+? 1 mucho | Complétez : « Es ___ grande. »
++ muy
+- mucho | Devant un adjectif : « muy ».
+- mucha | Devant un adjectif : « muy ».
+- más que | Il n’y a pas de comparaison.
+= Muy + adjectif ; mucho + nom.
+
+? 1 apo | Complétez : « un ___ amigo » (bueno)
++ buen
+- bueno | Devant un nom masculin singulier : « buen ».
+- buena | « Amigo » est masculin.
+- buenos | « Amigo » est au singulier.
+= Buen, mal, primer, tercer, algún, ningún.
+
+? 2 comp | Complétez : « Tengo ___ libros como tú. »
++ tantos
+- tan | Devant un nom : « tanto », accordé.
+- tanto | « Libros » est un pluriel.
+- más | « Más » va avec « que ».
+= Tanto, tanta, tantos, tantas + nom + como.
+
+? 2 comp | Quel est le comparatif de « bueno » ?
++ mejor
+- más bueno | Pour la qualité, on dit « mejor ».
+- peor | C’est « pire ».
+- mayor | C’est « plus grand, plus âgé ».
+= Bueno → mejor ; malo → peor.
+
+? 2 sup | Complétez : « Es la ciudad ___ del país. » (la plus grande)
++ más grande
+- la más grande | On ne répète pas « la ».
+- muy grande | C’est « très grande ».
+- tan grande | C’est « aussi grande ».
+= La ciudad más grande.
+
+? 2 sup | Dites en un mot : « muy alto ».
++ altísimo
+- más alto | C’est « plus grand ».
+- alto | Il manque « très ».
+- altamente | Ce serait un adverbe.
+= -ísimo, -ísima.
+
+? 2 nombres | Comment écrit-on 32 ?
++ treinta y dos
+- treinta dos | Entre dizaine et unité : « y ».
+- veintidós | C’est 22.
+- trescientos dos | C’est 302.
+= Treinta y uno, treinta y dos…
+
+? 2 nombres | Comment écrit-on 500 ?
++ quinientos
+- cincocientos | La forme est irrégulière.
+- cinco cientos | La forme est irrégulière.
+- cincuenta | C’est 50.
+= Quinientos, setecientos, novecientos.
+
+? 3 mucho | Complétez : « Hay ___ jóvenes y trabajan ___. » (mucho)
++ muchos ; mucho
+- mucho ; muchos | Devant un nom, on accorde ; après un verbe, non.
+- muchos ; muchos | Après un verbe, il est invariable.
+- muy ; mucho | Devant un nom, on emploie « muchos ».
+= Muchos jóvenes ; trabajan mucho.
+
+? 3 apo | Complétez : « una ___ casa en el ___ piso » (grande, tercero)
++ gran ; tercer
+- grande ; tercero | Devant le nom, ces mots perdent leur fin.
+- gran ; tercero | Devant un nom masculin : « tercer ».
+- grande ; tercer | « Grande » devient « gran », même au féminin.
+= Una gran casa, el tercer piso.
+
+@chapitre transformaciones | Transformer des phrases | fiches/troisieme-espagnol/transformaciones.html | fiches/troisieme-espagnol/transformaciones.html#entrainement | 
+@notion indirect | Le discours indirect | 1. Le discours indirect
+@notion passif | La voix passive | 2. La voix passive
+@notion rel | Les relatifs | 3. Les pronoms relatifs
+@notion relief | Mettre en relief | 4. Mettre en relief
+@notion methode | La méthode | Méthode : du direct à l’indirect
+
+? 1 indirect | Rapportez avec « Dice que » : « Tengo hambre. »
++ Dice que tiene hambre.
+- Dice que tengo hambre. | La personne change : yo → él.
+- Dice que tenía hambre. | « Dice » est au présent.
+- Dice tiene hambre. | Il manque « que ».
+= Présent : on change seulement la personne.
+
+? 1 rel | Complétez : « El pueblo ___ nací es pequeño. »
++ donde
+- que | Pour un lieu : « donde » ou « en que ».
+- quien | « Quien » parle d’une personne.
+- cuyo | « Cuyo » veut dire « dont le ».
+= Donde : où.
+
+? 1 passif | Que veut dire « Se habla español » ?
++ On parle espagnol
+- Il se parle en espagnol à lui-même | « Se » veut dire ici « on ».
+- Parle espagnol ! | C’est une information, pas un ordre.
+- J’ai parlé espagnol | Le verbe est au présent.
+= Se + verbe : « on ».
+
+? 1 rel | Complétez : « La chica ___ canta es mi prima. »
++ que
+- quien | Sans préposition ni virgule : « que ».
+- donde | « Donde » parle d’un lieu.
+- cuya | « Cuya » veut dire « dont la ».
+= Que : qui, que.
+
+? 2 indirect | Rapportez avec « Dijo que » : « Estoy cansado. »
++ Dijo que estaba cansado.
+- Dijo que está cansado. | Le verbe principal est au passé.
+- Dijo que estoy cansado. | La personne et le temps changent.
+- Dijo que estuviera cansado. | On rapporte un fait : indicatif.
+= Présent → imparfait.
+
+? 2 indirect | Rapportez avec « Dijo que » : « Vendré. »
++ Dijo que vendría.
+- Dijo que vendrá. | Le futur devient conditionnel.
+- Dijo que venía. | Le futur devient conditionnel.
+- Dijo que viniera. | C’est la forme pour un ordre.
+= Futur → conditionnel.
+
+? 2 passif | Mettez au passif : « Cervantes escribió el libro. »
++ El libro fue escrito por Cervantes.
+- El libro es escrito por Cervantes. | Le verbe est au passé.
+- El libro fue escrito para Cervantes. | L’agent se dit avec « por ».
+- El libro escribió Cervantes. | Il faut « ser » et le participe.
+= Ser + participe accordé + por.
+
+? 2 rel | Complétez : « Es un país ___ capital es Dakar. »
++ cuya
+- cuyo | « Capital » (la ville) est féminin.
+- que | « Dont la » se dit « cuya ».
+- de quien | « Dont la » se dit « cuya ».
+= Cuyo, cuya s’accorde avec le nom qui suit.
+
+? 2 relief | Complétez : « Fue en 1960 ___ Senegal obtuvo la independencia. »
++ cuando
+- que | Pour un moment : « cuando ».
+- donde | « Donde » : pour un lieu.
+- quien | « Quien » : pour une personne.
+= C’est… que : cuando, donde, quien, como.
+
+? 2 rel | Complétez : « El amigo con ___ hablo es Pedro. »
++ quien
+- que | Pour une personne, après « con » : « quien » (ou « el que »).
+- cuyo | « Cuyo » veut dire « dont le ».
+- donde | « Donde » parle d’un lieu.
+= Préposition + quien.
+
+? 3 indirect | Rapportez avec « Dice que » : « ¡Cierra la puerta! »
++ Dice que cierre la puerta.
+- Dice que cierra la puerta. | Un ordre rapporté demande le subjonctif.
+- Dice que cerrar la puerta. | Il faut conjuguer.
+- Dice que cerrará la puerta. | C’est un futur.
+= Ordre → subjonctif.
+
+? 3 methode | Rapportez avec « Dice que » : « Mi hermana vive en Madrid. »
++ Dice que su hermana vive en Madrid.
+- Dice que mi hermana vive en Madrid. | Mi → su.
+- Dice que su hermana vivía en Madrid. | « Dice » est au présent.
+- Dice que su hermana viva en Madrid. | On rapporte une information : indicatif.
+= Yo → él ; mi → su.
+
+@chapitre vocabulario | Le vocabulaire | fiches/troisieme-espagnol/vocabulario.html | fiches/troisieme-espagnol/vocabulario.html#entrainement | 
+@notion ecole | Famille et école | 1. La famille et l’école
+@notion emi | Émigration et travail | 2. L’émigration et le travail
+@notion env | Environnement et santé | 3. L’environnement et la santé
+@notion media | Médias et société | 4. Les médias et la société
+@notion contr | Synonymes et contraires | 5. Synonymes et contraires
+@notion famille | Familles de mots | Méthode : former une famille
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 ecole | Que veut dire « aprobar un examen » ?
++ réussir un examen
+- préparer un examen | On dit « preparar ».
+- échouer à un examen | On dit « suspender ».
+- approuver le sujet | Pour un élève, c’est « réussir ».
+= Aprobar / suspender.
+
+? 1 emi | Que veut dire « el paro » ?
++ le chômage
+- le parent | On dit « el pariente ».
+- le mur | On dit « la pared ».
+- le pari | On dit « la apuesta ».
+= Estar en paro : être au chômage.
+
+? 1 env | Que veut dire « la basura » ?
++ les ordures
+- la base | On dit « la base ».
+- la chaussure | On dit « el zapato ».
+- la blessure | On dit « la herida ».
+= Tirar la basura : jeter les ordures.
+
+? 1 contr | Quel est le contraire de « temprano » ?
++ tarde
+- pronto | C’est un synonyme.
+- siempre | C’est « toujours ».
+- fácil | C’est « facile ».
+= Tôt / tard.
+
+? 2 emi | Que veut dire « ganarse la vida » ?
++ gagner sa vie
+- perdre la vie | On dit « perder la vida ».
+- gagner au jeu | On dit « ganar en el juego ».
+- raconter sa vie | On dit « contar su vida ».
+= El sueldo : le salaire.
+
+? 2 env | Complétez : « La ___ es un problema grave: el aire está sucio. »
++ contaminación
+- salud | C’est « la santé ».
+- igualdad | C’est « l’égalité ».
+- lluvia | C’est « la pluie ».
+= Contaminación : pollution.
+
+? 2 pieges | Quel article met-on devant « problema » ?
++ el
+- la | Ce nom en -a est masculin.
+- los | « Problema » est au singulier.
+- las | « Problema » est au singulier.
+= El problema, el día, el mapa. Mais la mano.
+
+? 2 pieges | Que veut dire « el nombre » ?
++ le nom, le prénom
+- le nombre | On dit « el número ».
+- l’ombre | On dit « la sombra ».
+- l’homme | On dit « el hombre ».
+= Mi nombre es Awa.
+
+? 2 famille | Quel nom vient de « pobre » ?
++ la pobreza
+- el pueblo | Il veut dire « village » ou « peuple ».
+- el polvo | Il veut dire « poussière ».
+- la prueba | Il veut dire « épreuve ».
+= -eza : pobreza, riqueza, belleza.
+
+? 2 media | Que veut dire « el ordenador » ?
++ l’ordinateur
+- l’ordre | On dit « el orden ».
+- l’ordonnance | On dit « la receta ».
+- le directeur | On dit « el director ».
+= En Amérique latine : la computadora.
+
+? 3 pieges | Quelle suite est correcte ?
++ el agua fría, las aguas frías
+- el agua frío, los aguas fríos | « Agua » est féminin.
+- la agua fría, las aguas frías | Au singulier, on dit « el agua ».
+- el agua fría, los aguas fríos | Au pluriel : « las aguas ».
+= Un nom féminin qui prend « el » au singulier.
+
+? 3 famille | Quel est le genre des noms en -dad et en -ción ?
++ féminin
+- masculin | On dit « la igualdad », « la educación ».
+- cela dépend du sens | Ils sont tous féminins.
+- ils n’ont pas de genre | Tous les noms ont un genre.
+= La salud, la igualdad, la educación.
+
+@chapitre expresion | S’exprimer : avis, lettre, texte | fiches/troisieme-espagnol/expresion-personal.html | fiches/troisieme-espagnol/expresion-personal.html#entrainement | 
+@notion liaison | Les mots de liaison | 1. Les mots de liaison
+@notion avis | Donner son avis | 2. Donner son avis
+@notion lettre | La lettre | 3. La lettre
+@notion methode | La méthode | Méthode
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 liaison | Quel mot sert à opposer deux idées ?
++ sin embargo
+- además | Il ajoute une idée.
+- por ejemplo | Il donne un exemple.
+- primero | Il commence.
+= Sin embargo : cependant. Pero : mais.
+
+? 1 lettre | Comment commence une lettre à une amie, Awa ?
++ Querida Awa:
+- Querido Awa: | Awa est une fille.
+- Señor director: | C’est pour une lettre officielle.
+- Atentamente, | C’est la fin d’une lettre officielle.
+= Querido amigo, querida amiga.
+
+? 1 avis | Que veut dire « En mi opinión » ?
++ à mon avis
+- d’accord | On dit « de acuerdo ».
+- par exemple | On dit « por ejemplo ».
+- enfin | On dit « finalmente ».
+= On peut dire aussi : « Creo que… »
+
+? 1 lettre | Quelle formule termine une lettre à un ami ?
++ Un abrazo
+- ¿Cómo estás? | C’est pour le début.
+- Señor director | C’est pour une lettre officielle.
+- Te escribo para… | C’est pour le début.
+= Pour une lettre officielle : « Atentamente ».
+
+? 2 liaison | Complétez : « Me gusta el deporte ___ es bueno para la salud. »
++ porque
+- por eso | Il annonce une conséquence.
+- sin embargo | Il oppose.
+- por qué | C’est une question.
+= Porque : parce que.
+
+? 2 liaison | Complétez : « No tengo tiempo; ___, practico solo los sábados. »
++ por eso
+- porque | On veut une conséquence.
+- por ejemplo | On ne donne pas un exemple.
+- al contrario | On n’oppose pas.
+= Por eso : c’est pourquoi.
+
+? 2 avis | Complétez : « No estoy ___ acuerdo. »
++ de
+- en | On dit « estar de acuerdo ».
+- con | « Con » vient après : de acuerdo con.
+- a | On dit « estar de acuerdo ».
+= Estoy de acuerdo con… : je suis d’accord avec…
+
+? 2 avis | Complétez : « Lo más importante es que los niños ___ a la escuela. » (ir)
++ vayan
+- van | « Lo importante es que » demande le subjonctif.
+- irán | « Lo importante es que » demande le subjonctif.
+- ir | Avec « que », il faut conjuguer.
+= Ir → vaya, vayas, vaya…
+
+? 2 methode | Que fait-on avant d’écrire le texte ?
++ On note deux idées et un exemple
+- On écrit la conclusion | Il faut d’abord les idées.
+- On recopie le texte de l’épreuve | On écrit avec ses propres phrases.
+- On cherche des mots rares | On emploie des mots que l’on maîtrise.
+= Un petit brouillon évite de se perdre.
+
+? 2 pieges | Quelle phrase évite de répéter « y » ?
++ Leo mucho; además, practico deporte.
+- Leo mucho y practico deporte y canto y juego. | « Y » revient trop souvent.
+- Leo mucho, leo mucho, leo mucho. | On répète la même idée.
+- Leo mucho pero leo mucho. | « Pero » doit opposer deux idées différentes.
+= On varie : además, pero, por eso.
+
+? 3 lettre | Complétez l’invitation : « Te escribo para ___ a Senegal. » (inviter)
++ invitarte
+- te invitar | Le pronom se colle à l’infinitif.
+- invites | Après « para », il faut l’infinitif.
+- invitarme | C’est « m’inviter ».
+= Para + infinitif + pronom collé.
+
+? 3 methode | Pour la relecture, que vérifie-t-on ?
++ les verbes, les accords, puis les accents
+- seulement la longueur | La longueur ne corrige pas les fautes.
+- la couleur du stylo | Cela ne rapporte pas de points.
+- les phrases du voisin | C’est interdit.
+= Gardez cinq minutes pour relire.
