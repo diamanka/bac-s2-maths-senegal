@@ -25,7 +25,12 @@ Chaque matière indique les fiches présentes. La liste des chapitres manquants 
 - [Rédaction : écrire une demande claire](anglais/fiche-2.html)
 - Chapitres manquants : à établir.
 
-## arabe (2 fiches)
+## arabe (7 fiches)
+- [Les mots dérivés du verbe : participe actif, participe passif, masdar](arabe/chapitre-mots-derives-du-verbe.html)
+- [La voix passive : الْمَبْنِيُّ لِلْمَجْهُولِ](arabe/chapitre-voix-passive.html)
+- [Du singulier au duel et au pluriel](arabe/chapitre-duel-et-pluriel.html)
+- [Le verbe au présent : رَفْعٌ, نَصْبٌ, جَزْمٌ](arabe/chapitre-modes-du-verbe-present.html)
+- [Les sœurs de كَانَ et de إِنَّ, et le verbe ظَنَّ](arabe/chapitre-soeurs-kana-inna-zanna.html)
 - [Transformer la phrase nominale avec كَانَ et إِنَّ](arabe/chapitre-transformer-phrase-nominale.html)
 - [Accorder le verbe avec un sujet au duel](arabe/fiche-1.html)
 - Chapitres manquants : à établir.

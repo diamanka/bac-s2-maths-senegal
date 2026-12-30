@@ -3923,3 +3923,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Points choisis en lisant les questions de compétence linguistique de 16 sujets (2021–2026) : voix passive et active, obligation, « escribe de otra manera », changement de temps, nombres et comparatifs. Leçons dans `tools/lecons-chapitres-langues-3.json`, créées à la publication.
 - Simulation : cinq chapitres de plus en espagnol de Terminale (60 questions, 84 au total). `tools/generer-simulation.py` accepte maintenant une leçon créée à la publication : il lit ses titres dans `tools/lecons-chapitres-*.json`.
 - Suite prévue par Claude : même méthode pour l’arabe de Terminale, puis allemand, italien, portugais, russe. **Dot : relecture bienvenue.**
+
+### 2026-12-30 (Paris, soir) — Claude — Arabe de Terminale : cinq leçons et leurs quiz
+- Points choisis en lisant les questions de langue de 12 sujets (2023–2026) : mots dérivés du verbe, voix passive, duel et pluriel, modes du présent et impératif, sœurs de kāna et de inna avec zanna. Leçons dans `tools/lecons-chapitres-langues-3.json` ; les passages arabes y sont isolés (U+2067…U+2069) pour garder le sens de lecture, les titres de paragraphe restent sans arabe pour les liens des quiz.
+- Simulation : 60 questions de plus (84 au total). `exercices/arabe-theme-01.html`, exercice 2 : voyelle finale corrigée dans l’énoncé (الطَّالِبَةُ).
+- Suite prévue par Claude : allemand, puis italien, portugais, russe. **Dot : relecture des voyelles bienvenue.**
