@@ -60,7 +60,12 @@ Chaque matière indique les fiches présentes. La liste des chapitres manquants 
 - [Lire le commerce extérieur](economie/fiche-1.html)
 - Chapitres manquants : à établir.
 
-## espagnol (4 fiches)
+## espagnol (9 fiches)
+- [Voix active et voix passive](espagnol/chapitre-voix-passive-active.html)
+- [Exprimer l’obligation](espagnol/chapitre-obligation-subjonctif.html)
+- [« Escribe de otra manera » : les équivalences](espagnol/chapitre-dire-autrement.html)
+- [Mettre une phrase au passé, au présent ou au futur](espagnol/chapitre-changer-de-temps.html)
+- [Écrire les nombres en lettres et comparer](espagnol/chapitre-nombres-comparatifs.html)
 - [Les conditions avec si : du possible à l’irréel](espagnol/chapitre-conditions-avec-si.html)
 - [Passer du discours direct au discours indirect](espagnol/chapitre-discours-indirect.html)
 - [Exprimer le but : para + infinitif ou para que + subjonctif](espagnol/chapitre-exprimer-but-para-que.html)

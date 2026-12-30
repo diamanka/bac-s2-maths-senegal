@@ -13,7 +13,15 @@ R = Path(__file__).resolve().parent.parent
 D = R / 'simulation'
 
 
+LECONS = {}   # leçons créées à la publication (tools/lecons-chapitres-*.json) : absentes du dépôt, mais leurs titres sont connus
+for x in sorted((R / 'tools').glob('lecons-chapitres-*.json')):
+    for mat, ls in json.loads(x.read_text(encoding='utf-8')).items():
+        for l in ls:
+            LECONS[f'fiches/revision/{mat}/chapitre-{l["id"]}.html'] = [re.sub(r'\s+', ' ', s['titre']).strip() for s in l['sections']] + ['À vous de jouer']
+
+
 def titres(fiche):
+    if not (R / fiche).exists(): return LECONS[fiche]
     s = (R / fiche).read_text(encoding='utf-8')
     return [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', x))).strip() for x in re.findall(r'<h2[^>]*>(.*?)</h2>', s, re.S)]
 
@@ -76,6 +84,7 @@ def lire(f):
             p = [x.strip() for x in l[9:].split('|')]
             ch = {'id': p[0], 'titre': p[1], 'fiche': p[2], 'exos': p[3], 'bac': annales(d['stats'], p[4].split()) if d.get('stats') else [], 'notions': {}, 'q': []}
             for x in filter(None, p[2:4]):
+                if not (R / x.split('#')[0]).exists() and x.split('#')[0] in LECONS and x.split('#')[1:] in ([], ['entrainement']): continue
                 if not (R / x.split('#')[0]).exists() or ('#' in x and f'id="{x.split("#")[1]}"' not in (R / x.split('#')[0]).read_text(encoding='utf-8')): ko('page absente : ' + x)
             h2 = titres(p[2]); d['chapitres'].append(ch)
         elif l.startswith('@notion'):

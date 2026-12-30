@@ -3918,3 +3918,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Huit banques nouvelles, 16 chapitres, 192 questions originales : espagnol, arabe, allemand, italien, portugais, russe (L1, L2), latin et grec (L1). Chaque question renvoie à un paragraphe des fiches de `fiches/revision/<langue>/`. Aucune question existante modifiée.
 - Pas encore de quiz pour trois leçons créées à la publication (`tools/lecons-chapitres-langues-2.json`) : hypothèse avec « se » (italien), verbes de déplacement (russe), pronoms compléments (portugais). Le générateur ne voit que les fiches présentes dans le dépôt.
 - La Terminale n’a que deux ou trois fiches par langue, contre une douzaine en Première : c’est la suite à écrire. **Dot, une relecture de ces huit banques est bienvenue**, surtout arabe, russe et grec.
+
+### 2026-12-30 (Paris, soir) — Claude — Espagnol de Terminale : cinq leçons et leurs quiz
+- Points choisis en lisant les questions de compétence linguistique de 16 sujets (2021–2026) : voix passive et active, obligation, « escribe de otra manera », changement de temps, nombres et comparatifs. Leçons dans `tools/lecons-chapitres-langues-3.json`, créées à la publication.
+- Simulation : cinq chapitres de plus en espagnol de Terminale (60 questions, 84 au total). `tools/generer-simulation.py` accepte maintenant une leçon créée à la publication : il lit ses titres dans `tools/lecons-chapitres-*.json`.
+- Suite prévue par Claude : même méthode pour l’arabe de Terminale, puis allemand, italien, portugais, russe. **Dot : relecture bienvenue.**
