@@ -1,0 +1,447 @@
+# Quiz de la page simulation/ – Cinquième, EPS. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cinquieme-eps
+@classe Cinquième
+@matiere EPS
+
+@chapitre preparer | Bien se préparer | fiches/cinquieme-eps/bien-se-preparer.html | fiches/cinquieme-eps/bien-se-preparer.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion echauffement | L’échauffement | 1. L’échauffement
+@notion coeur | Le cœur et le souffle | 2. Le cœur et le souffle
+@notion roles | Les rôles | 3. Les rôles
+@notion accidents | Petits accidents | 4. Petits accidents
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Que fait-on avant l’effort ?
++ un échauffement
+- un gros repas | On digère mal en courant.
+- une sieste | On prépare son corps.
+- rien | On risque de se blesser.
+= Environ dix minutes.
+
+? 1 retenir | Que porte-t-on en EPS ?
++ une tenue de sport et des chaussures lacées
+- des bijoux | On peut se blesser.
+- une chemise de fête | Elle gêne.
+- des sandales sans attache | On peut tomber.
+= Et l’on apporte de l’eau.
+
+? 1 retenir | Que dit-on au professeur si l’on est asthmatique ?
++ on le prévient avant la séance
+- rien | Il doit pouvoir aider.
+- on le cache | Il doit pouvoir aider.
+- on le dit après une crise | C’est trop tard.
+= Il adapte l’effort.
+
+? 1 roles | Qui fait respecter les règles du jeu ?
++ l’arbitre
+- le chronométreur | Il mesure le temps.
+- l’observateur | Il note ce qu’il voit.
+- le public | Il regarde.
+= On respecte ses décisions.
+
+? 2 coeur | Vous comptez 20 battements en 15 secondes. Combien par minute ?
+N 80
+= \(20 \times 4\).
+
+? 2 coeur | Que fait le pouls pendant l’effort ?
++ il s’accélère
+- il s’arrête | Le cœur bat toujours.
+- il ralentit | Les muscles demandent plus de sang.
+- il ne change pas | Les muscles demandent plus de sang.
+= Puis il redescend au repos.
+
+? 2 accidents | Un camarade saigne du nez. Que faire ?
++ l’asseoir, tête penchée en avant, et pincer le nez
+- lui pencher la tête en arrière | Le sang coule dans la gorge.
+- le faire courir | Il doit rester calme.
+- le coucher sur le dos | Le sang coule dans la gorge.
+= Pendant dix minutes.
+
+? 2 accidents | Un élève a un malaise à cause de la chaleur. Que faire ?
++ l’allonger à l’ombre et prévenir le professeur
+- le laisser au soleil | Il va plus mal.
+- le faire courir | Il va plus mal.
+- se moquer | Il a besoin d’aide.
+= On le rafraîchit.
+
+? 2 echauffement | Pourquoi bouge-t-on les articulations ?
++ pour éviter les blessures
+- pour faire du bruit | On prépare le corps.
+- pour perdre du temps | C’est utile.
+- pour se refroidir | On se réchauffe.
+= Chevilles, genoux, hanches, épaules.
+
+? 2 retenir | Que fait-on à la fin de la séance ?
++ on marche et on respire calmement
+- un sprint | Le corps doit revenir au calme.
+- on s’assoit d’un coup en plein soleil | On risque un malaise.
+- on mange tout de suite beaucoup | On attend un peu.
+= C’est le retour au calme.
+
+? 3 pieges | Un élève déjeune beaucoup, puis court tout de suite. Que risque-t-il ?
++ des douleurs au ventre
+- de courir plus vite | Son corps digère.
+- de grandir | Il n’y a pas de lien.
+- rien | Son corps digère.
+= On attend la digestion.
+
+? 3 coeur | Après l’effort : 170 battements. Cinq minutes plus tard : 100. De combien a-t-il baissé ?
+N 70
+= \(170 - 100\).
+
+@chapitre courir | Courir et passer le relais | fiches/cinquieme-eps/courir-relais.html | fiches/cinquieme-eps/courir-relais.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion depart | Le départ | 1. Départ
+@notion allure | Trouver son allure | 2. Trouver son allure
+@notion relais | Le relais | 3. Le relais
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | En endurance, l’allure doit être :
++ régulière
+- très rapide au début | On s’épuise.
+- changeante sans raison | On se fatigue plus.
+- nulle | On doit avancer.
+= On peut parler en courant.
+
+? 1 relais | Qu’est-ce que le témoin au relais ?
++ le bâton que l’on se passe
+- l’arbitre | C’est un objet.
+- le public | C’est un objet.
+- la ligne d’arrivée | C’est un objet.
+= Il doit faire tout le parcours.
+
+? 1 depart | Que veut dire « Prêts » ?
++ se tenir immobile, prêt à partir
+- courir | On attend le signal.
+- s’asseoir | On est en position.
+- s’étirer | On est en position.
+= Le poids vers l’avant.
+
+? 1 retenir | En vitesse, où regarde-t-on ?
++ droit devant
+- derrière | On ralentit.
+- ses pieds | On perd l’équilibre.
+- le ciel | On perd l’équilibre.
+= Vers la ligne d’arrivée.
+
+? 2 allure | Un tour de piste fait 200 m. Combien de tours pour 1 000 m ?
+N 5
+= \(1\,000 \div 200\).
+
+? 2 allure | Vous courez 150 m par minute. Quelle distance en 10 minutes, en mètres ?
+N 1500
+= \(150 \times 10\).
+
+? 2 relais | Comment donne-t-on le témoin ?
++ en courant, dans la zone
+- à l’arrêt | On perd du temps.
+- en le lançant | Il peut tomber.
+- hors de la zone | L’équipe est disqualifiée.
+= Les deux coureurs avancent.
+
+? 2 retenir | Vous courez 60 m en 10 s. Quelle est votre vitesse, en mètres par seconde ?
+N 6
+= \(v = \dfrac{d}{t} = \dfrac{60}{10}\).
+
+? 2 depart | Que fait-on au signal ?
++ on pousse fort sur ses jambes
+- on regarde ses voisins | On part en retard.
+- on recule | On va vers l’avant.
+- on saute sur place | On va vers l’avant.
+= Réagir vite.
+
+? 2 retenir | Quand faut-il ralentir dans une course de vitesse ?
++ après la ligne d’arrivée
+- dix mètres avant | On perd du temps.
+- au milieu | On perd du temps.
+- au départ | On pousse fort.
+= On court jusqu’au bout.
+
+? 3 pieges | Un élève part très vite sur 1 000 m et marche au bout de 300 m. Que lui conseiller ?
++ partir plus lentement et garder la même allure
+- partir encore plus vite | Il s’épuisera plus tôt.
+- ne plus courir | Il peut progresser.
+- courir sans respirer | C’est impossible.
+= Bien gérer son effort.
+
+? 3 allure | À 9 km/h, quelle distance parcourt-on en 20 minutes, en km ?
+N 3
+= 20 minutes, c’est un tiers d’heure : \(9 \div 3\).
+
+@chapitre sauter | Sauter et lancer | fiches/cinquieme-eps/sauter-lancer.html | fiches/cinquieme-eps/sauter-lancer.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion appel | Le pied d’appel | 1. Trouver son pied d’appel
+@notion mesurer | Mesurer | 2. Mesurer
+@notion lancer | Lancer | 3. Lancer
+@notion progresser | Progresser | 4. Progresser
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | En longueur, sur combien de pieds prend-on l’impulsion ?
+N 1
+= Le pied d’appel.
+
+? 1 retenir | Comment arrive-t-on dans le sable ?
++ les genoux fléchis
+- les jambes raides | On peut se blesser.
+- sur la tête | C’est très dangereux.
+- sur le dos | On perd des centimètres.
+= On amortit.
+
+? 1 lancer | Avant de lancer, que vérifie-t-on ?
++ qu’il n’y a personne devant
+- la couleur du ciel | La sécurité d’abord.
+- le prix de l’engin | La sécurité d’abord.
+- rien | Un engin peut blesser.
+= On attend le signal.
+
+? 1 retenir | Quel est le bon ordre d’un saut ?
++ élan, impulsion, envol, réception
+- réception, élan, envol, impulsion | On commence par l’élan.
+- envol, impulsion, élan, réception | On commence par l’élan.
+- impulsion, réception, élan, envol | On commence par l’élan.
+= Quatre temps.
+
+? 2 mesurer | Trois essais : 3,10 m, 3,45 m et 3,30 m, tous valables. Quel résultat garde-t-on, en mètres ?
+N 3,45
+= Le meilleur.
+
+? 2 mesurer | Jusqu’à quelle trace mesure-t-on ?
++ la plus proche de la planche
+- la plus éloignée | On prend la trace la plus proche.
+- le milieu du sable | On prend la trace la plus proche.
+- le bord du sautoir | On mesure le saut.
+= Voilà pourquoi on tombe vers l’avant.
+
+? 2 appel | Comment trouver son pied d’appel ?
++ sauter à cloche-pied sur chaque jambe
+- regarder ses chaussures | On essaie les deux jambes.
+- demander à un ami de choisir | On essaie soi-même.
+- le tirer au sort | On essaie les deux jambes.
+= On garde le plus fort.
+
+? 2 lancer | Comment lance-t-on le poids ?
++ on le pousse, collé au cou
+- on le lance comme une balle | On se blesse l’épaule.
+- on le fait rouler | Il doit voler.
+- on le tire | On le pousse.
+= Tout le corps pousse.
+
+? 2 retenir | En ciseaux, quelle jambe passe la barre en premier ?
++ la plus proche de la barre
+- la plus éloignée | C’est l’autre.
+- les deux ensemble | Elles passent l’une après l’autre.
+- aucune | On passe par-dessus.
+= Puis l’autre suit.
+
+? 2 retenir | Quand ramasse-t-on les engins ?
++ au signal du professeur
+- dès qu’on a lancé | Un autre peut lancer.
+- en courant devant les lanceurs | C’est très dangereux.
+- jamais | Il faut les ranger.
+= Tous ensemble.
+
+? 3 progresser | Fatou passe de 2,80 m à 3,00 m en un mois. Awa saute 3,40 m et ne progresse pas. Que peut-on dire de Fatou ?
++ elle a bien progressé
+- elle est mauvaise | On se compare à soi-même.
+- elle doit arrêter | Elle progresse.
+- elle a triché | Rien ne le dit.
+= On compare d’abord avec soi-même.
+
+? 3 pieges | Un élève s’arrête et saute à pieds joints sur la planche. Que perd-il ?
++ la vitesse de son élan
+- son pied d’appel | Il n’utilise pas son élan.
+- le sable | Il n’utilise pas son élan.
+- rien | L’élan donne la distance.
+= On garde sa vitesse jusqu’à la planche.
+
+@chapitre ballon | Les jeux de ballon | fiches/cinquieme-eps/jeux-ballon.html | fiches/cinquieme-eps/jeux-ballon.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion jeux | Cinq jeux | 1. Cinq jeux
+@notion gestes | Les gestes | 2. Les gestes
+@notion demarquer | Se démarquer | 3. Se démarquer
+@notion equipe | L’esprit d’équipe | 4. L’esprit d’équipe
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Que fait-on après avoir passé le ballon ?
++ on bouge vers un espace libre
+- on s’arrête | On ne peut plus aider.
+- on s’assoit | On ne peut plus aider.
+- on quitte le terrain | Le jeu continue.
+= Je passe et je bouge.
+
+? 1 gestes | Quand on dribble, où regarde-t-on ?
++ devant, la tête levée
+- le ballon seulement | On ne voit pas ses partenaires.
+- le public | On perd le ballon.
+- ses chaussures | On perd le ballon.
+= Pour voir le jeu.
+
+? 1 equipe | Un partenaire rate son tir. Que faire ?
++ l’encourager
+- se moquer | On le décourage.
+- le pousser | C’est interdit.
+- ne plus lui passer le ballon | Il ne progressera pas.
+= On gagne et on perd ensemble.
+
+? 1 retenir | Où se place un défenseur ?
++ entre l’adversaire et le but
+- derrière le but | Il ne gêne personne.
+- à côté de l’arbitre | Il ne gêne personne.
+- loin de tous | Il ne gêne personne.
+= Il protège la cible.
+
+? 2 demarquer | Que veut dire « se démarquer » ?
++ s’éloigner de son défenseur pour recevoir
+- effacer une ligne | C’est un déplacement.
+- marquer un but | Cela vient après.
+- changer de maillot | C’est un déplacement.
+= Vers un espace libre.
+
+? 2 gestes | Au volley, comment sont les bras pour la manchette ?
++ tendus
+- pliés derrière la tête | Le ballon part mal.
+- croisés sur le ventre | Le ballon part mal.
+- le long du corps | On ne touche pas le ballon.
+= Et les jambes fléchies.
+
+? 2 gestes | Avec quelle partie du pied fait-on une passe précise ?
++ l’intérieur
+- la pointe | Elle est moins précise.
+- le talon toujours | Il est moins précis.
+- la semelle | Elle arrête le ballon.
+= La surface est plus large.
+
+? 2 jeux | Dans la passe à dix, comment gagne-t-on un point ?
++ en faisant dix passes sans perdre le ballon
+- en marquant dix buts | Il n’y a pas de but.
+- en courant dix tours | On se passe le ballon.
+- en touchant dix joueurs | On se passe le ballon.
+= On apprend à se démarquer.
+
+? 2 jeux | À 2 contre 1, le défenseur vient sur vous. Que faire ?
++ passer à votre partenaire libre
+- foncer sur lui | On perd le ballon.
+- s’arrêter | On perd le ballon.
+- lancer dehors | On perd le ballon.
+= C’est l’avantage du nombre.
+
+? 2 equipe | Pourquoi change-t-on de capitaine ?
++ pour que chacun apprenne à guider
+- pour punir | C’est une chance.
+- pour perdre du temps | C’est utile.
+- parce que c’est interdit d’en avoir un | On en a un, à tour de rôle.
+= Chacun prend des responsabilités.
+
+? 3 pieges | Tous les joueurs courent vers le ballon. Quel est le problème ?
++ personne n’est libre pour recevoir
+- le ballon devient lourd | Le problème est l’espace.
+- l’équipe marque trop | Elle ne peut pas avancer.
+- il n’y en a pas | On se gêne.
+= On occupe tout le terrain.
+
+? 3 pieges | Un joueur très fort garde toujours le ballon. Que perd l’équipe ?
++ l’aide de tous les autres
+- rien | Les défenseurs vont tous sur lui.
+- le ballon | Elle perd surtout le jeu collectif.
+- l’arbitre | Elle perd surtout le jeu collectif.
+= Le ballon va plus vite qu’un joueur.
+
+@chapitre gym | Gymnastique et lutte | fiches/cinquieme-eps/gymnastique-lutte.html | fiches/cinquieme-eps/gymnastique-lutte.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion elements | Six éléments | 1. Six éléments
+@notion enchainer | Enchaîner | 2. Enchaîner
+@notion lutte | La lutte | 3. La lutte
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Dans la roulade avant, comment est le menton ?
++ rentré vers la poitrine
+- levé | La tête touche le sol.
+- tourné sur le côté | Le cou est en danger.
+- posé au sol | Le cou est en danger.
+= Le dos reste rond.
+
+? 1 lutte | Que fait-on avant et après un combat de lutte ?
++ on se salue
+- on s’insulte | On se respecte.
+- on se tourne le dos | On se respecte.
+- on crie | On se respecte.
+= Un signe de respect.
+
+? 1 retenir | Où fait-on la gymnastique ?
++ sur un tapis
+- sur du béton | On se blesse.
+- sur des cailloux | On se blesse.
+- sur une table | On peut tomber.
+= Pour amortir.
+
+? 1 lutte | Lequel est interdit à la lutte scolaire ?
++ frapper
+- saisir | C’est permis.
+- pousser | C’est permis.
+- déséquilibrer | C’est le but.
+= Ni étrangler, ni tordre.
+
+? 2 retenir | Comment garde-t-on l’équilibre ?
++ en fixant un point
+- en fermant les yeux | On perd ses repères.
+- en bougeant beaucoup | On tombe.
+- en parlant | On se déconcentre.
+= Et le corps bien serré.
+
+? 2 elements | Dans la chandelle, où sont les jambes ?
++ à la verticale, vers le haut
+- sous le corps | On est sur le dos.
+- à plat au sol | On les lève.
+- croisées derrière la tête | On les lève.
+= Les mains soutiennent le dos.
+
+? 2 elements | Que fait un pareur ?
++ il aide et protège celui qui fait le mouvement
+- il compte les points | C’est le juge.
+- il attaque | Il protège.
+- il filme | Il protège.
+= Il est placé tout près.
+
+? 2 lutte | Comment est la bonne garde ?
++ jambes écartées et fléchies
+- jambes serrées et raides | On tombe facilement.
+- sur un pied | On tombe facilement.
+- assis | On ne peut pas lutter ainsi.
+= On est stable.
+
+? 2 lutte | Avec qui lutte-t-on en classe ?
++ un camarade de même poids
+- le plus petit | Le combat n’est pas juste.
+- le plus lourd | Le combat n’est pas juste.
+- trois adversaires | On lutte à deux.
+= Pour la sécurité et l’équité.
+
+? 2 enchainer | Qu’est-ce qu’un enchaînement ?
++ plusieurs éléments à la suite, sans s’arrêter
+- une corde | C’est une suite de mouvements.
+- un seul saut | Il en faut plusieurs.
+- une punition | C’est une suite de mouvements.
+= Avec un début et une fin nets.
+
+? 3 pieges | À la lutte, votre adversaire dit « stop ». Que faites-vous ?
++ j’arrête tout de suite
+- je termine mon geste | Il peut avoir mal.
+- je serre plus fort | Il peut avoir mal.
+- je fais semblant de ne pas entendre | Il peut avoir mal.
+= La sécurité passe avant la victoire.
+
+? 3 pieges | Un élève veut essayer un salto vu sur une vidéo. Que lui dire ?
++ non, sans préparation c’est très dangereux
+- oui, vas-y | Il peut se blesser au cou.
+- oui, sur le béton | C’est encore pire.
+- oui, si on le filme | Le danger est le même.
+= On apprend étape par étape avec un professeur.

@@ -1,0 +1,467 @@
+# Quiz de la page simulation/ – Cinquième, arabe classique. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cinquieme-arabe-classique
+@classe Cinquième
+@matiere Arabe classique
+
+@chapitre nom | Le nom et l’article | fiches/cinquieme-arabe-classique/nom-article.html | fiches/cinquieme-arabe-classique/nom-article.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lettres | Solaires et lunaires | 1. Solaires et lunaires
+@notion nombre | Le nombre | 2. Le nombre
+@notion montrer | Montrer | 3. Montrer
+@notion adjectif | L’adjectif | 4. L’adjectif
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment dit-on « le livre » ?
++ الْكِتَابُ
+- كِتَابٌ | C’est « un livre ».
+- الْقَلَمُ | C’est « le stylo ».
+- كُتُبٌ | C’est « des livres ».
+= L’article est الْـ
+
+? 1 retenir | Quel est le féminin de مُعَلِّمٌ (maître) ?
++ مُعَلِّمَةٌ
+- مُعَلِّمُونَ | C’est le pluriel masculin.
+- مُعَلِّمَانِ | C’est le duel.
+- الْمُعَلِّمُ | C’est « le maître ».
+= On ajoute souvent ة
+
+? 1 nombre | Que veut dire قَلَمَانِ ?
++ deux stylos
+- un stylo | C’est قَلَمٌ
+- des stylos | C’est أَقْلَامٌ
+- deux livres | C’est كِتَابَانِ
+= La terminaison انِ marque le duel.
+
+? 1 montrer | Quel mot montre un nom féminin proche ?
++ هَذِهِ
+- هَذَا | Il est masculin.
+- ذَلِكَ | Il est masculin et lointain.
+- مَنْ | Il veut dire « qui ».
+= هَذِهِ مَدْرَسَةٌ
+
+? 2 lettres | Dans الشَّمْسُ, prononce-t-on le ل ?
++ non, ش est une lettre solaire
+- oui, toujours | Devant une solaire, il se tait.
+- oui, très fort | Devant une solaire, il se tait.
+- non, car il n’est pas écrit | Il est écrit, mais muet.
+= On dit ach-chams.
+
+? 2 lettres | Quel mot commence par une lettre lunaire ?
++ الْقَمَرُ
+- الشَّمْسُ | ش est solaire.
+- الدَّرْسُ | د est solaire.
+- النُّورُ | ن est solaire.
+= On prononce le ل : al-qamar.
+
+? 2 nombre | Quel est le pluriel de كِتَابٌ ?
++ كُتُبٌ
+- كِتَابَانِ | C’est le duel.
+- كِتَابُونَ | Ce pluriel est irrégulier.
+- كَاتِبٌ | C’est « écrivain ».
+= Un pluriel qui change l’intérieur du mot.
+
+? 2 montrer | Traduisez : ذَلِكَ بَيْتٌ
++ Cela est une maison.
+- Ceci est une école. | بَيْتٌ : maison.
+- Où est la maison ? | Il n’y a pas de question.
+- La maison est grande. | On montre seulement.
+= ذَلِكَ : au loin, masculin.
+
+? 2 adjectif | Où se place l’adjectif en arabe ?
++ après le nom
+- avant le nom | C’est l’inverse.
+- au début du texte | Il suit le nom.
+- toujours à la fin de la page | Il suit le nom.
+= كِتَابٌ جَدِيدٌ
+
+? 2 adjectif | Comment dit-on « une grande école » ?
++ مَدْرَسَةٌ كَبِيرَةٌ
+- مَدْرَسَةٌ كَبِيرٌ | L’adjectif doit être au féminin.
+- كَبِيرَةٌ مَدْرَسَةٌ | L’adjectif suit le nom.
+- مَدْرَسَةٌ جَدِيدَةٌ | C’est « une école neuve ».
+= L’adjectif s’accorde en genre.
+
+? 3 pieges | Quelle forme est correcte ?
++ الْبَيْتُ
+- الْبَيْتٌ | Pas de tanwin avec l’article.
+- بَيْتُ الْ | L’article est devant.
+- الْبَيْتًا | Pas de tanwin avec l’article.
+= Article ou tanwin, jamais les deux.
+
+? 3 adjectif | Comment dit-on « le livre neuf » ?
++ الْكِتَابُ الْجَدِيدُ
+- الْكِتَابُ جَدِيدٌ | C’est une phrase : « le livre est neuf ».
+- كِتَابٌ جَدِيدٌ | C’est « un livre neuf ».
+- جَدِيدُ الْكِتَابِ | L’adjectif suit le nom.
+= L’adjectif prend aussi l’article.
+
+@chapitre phrase | La phrase nominale | fiches/cinquieme-arabe-classique/phrase-nominale.html | fiches/cinquieme-arabe-classique/phrase-nominale.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion modeles | Des modèles | 1. Des modèles
+@notion prep | Les prépositions | 2. Les prépositions
+@notion pronoms | Les pronoms | 3. Les pronoms
+@notion question | Poser une question | 4. Poser une question
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Par quoi commence une phrase nominale ?
++ par un nom
+- par un verbe | C’est la phrase verbale.
+- par un nombre toujours | C’est un nom.
+- par un point | C’est un nom.
+= مُبْتَدَأٌ + خَبَرٌ
+
+? 1 prep | Que veut dire فِي ?
++ dans
+- sur | C’est عَلَى
+- avec | C’est مَعَ
+- vers | C’est إِلَى
+= فِي الْمَدْرَسَةِ
+
+? 1 pronoms | Que veut dire أَنَا ?
++ je
+- tu | C’est أَنْتَ
+- il | C’est هُوَ
+- nous | C’est نَحْنُ
+= أَنَا تِلْمِيذٌ
+
+? 1 modeles | Traduisez : الْبَيْتُ كَبِيرٌ
++ La maison est grande.
+- une grande maison | Ce serait بَيْتٌ كَبِيرٌ
+- La maison est petite. | كَبِيرٌ : grand.
+- L’école est grande. | الْبَيْتُ : la maison.
+= Pas de verbe « être » au présent.
+
+? 2 prep | Quelle voyelle finale porte un nom après مِنْ ?
++ la kasra
+- la damma | C’est le sujet.
+- la fatha | C’est le complément du verbe.
+- aucune | Il prend la kasra.
+= مِنَ الْبَيْتِ
+
+? 2 pronoms | Que veut dire كِتَابُهَا ?
++ son livre, à elle
+- son livre, à lui | C’est كِتَابُهُ
+- mon livre | C’est كِتَابِي
+- notre livre | C’est كِتَابُنَا
+= ـهَا : à elle.
+
+? 2 question | Quel mot demande un lieu ?
++ أَيْنَ
+- مَنْ | Il demande une personne.
+- مَا | Il demande une chose.
+- هَلْ | Il demande oui ou non.
+= أَيْنَ الْقَلَمُ؟
+
+? 2 question | Que veut dire مَنْ أَنْتَ؟
++ Qui es-tu ?
+- Où es-tu ? | Ce serait أَيْنَ أَنْتَ؟
+- Que fais-tu ? | مَنْ : qui.
+- Quel âge as-tu ? | مَنْ : qui.
+= À un garçon.
+
+? 2 modeles | Traduisez : الْكِتَابُ عَلَى الطَّاوِلَةِ
++ Le livre est sur la table.
+- Le livre est sous la table. | عَلَى : sur.
+- La table est sur le livre. | الْكِتَابُ est le sujet.
+- Le livre est dans la classe. | الطَّاوِلَةِ : la table.
+= عَلَى + nom avec kasra.
+
+? 2 retenir | Quel mot sert à nier une phrase nominale ?
++ لَيْسَ
+- هَلْ | Il pose une question.
+- مَعَ | Il veut dire « avec ».
+- نَعَمْ | Il veut dire « oui ».
+= Il veut dire « n’est pas ».
+
+? 3 pieges | Complétez : الْمَدْرَسَةُ ...
++ كَبِيرَةٌ
+- كَبِيرٌ | Le mot est féminin.
+- كَبِيرُونَ | C’est un pluriel masculin.
+- الْكَبِيرِ | L’information n’a ni article ni kasra ici.
+= L’information s’accorde en genre.
+
+? 3 pieges | Comment dit-on « Je suis élève » (un garçon) ?
++ أَنَا تِلْمِيذٌ
+- أَنَا فِي تِلْمِيذٌ | On n’ajoute rien pour « suis ».
+- تِلْمِيذٌ أَنْتَ | أَنْتَ : tu.
+- أَنَا تِلْمِيذَةٌ | C’est pour une fille.
+= Pas de verbe « être ».
+
+@chapitre passe | Le verbe au passé | fiches/cinquieme-arabe-classique/verbe-passe.html | fiches/cinquieme-arabe-classique/verbe-passe.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion conjuguer | Conjuguer | 1. Conjuguer كَتَبَ
+@notion utiles | Verbes utiles | 2. Verbes utiles
+@notion analyser | Analyser | 3. Analyser
+@notion temps | Mots de temps | 4. Mots de temps
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 conjuguer | Que veut dire كَتَبَ ?
++ il a écrit
+- j’ai écrit | C’est كَتَبْتُ
+- elle a écrit | C’est كَتَبَتْ
+- ils ont écrit | C’est كَتَبُوا
+= La forme de base du verbe.
+
+? 1 utiles | Que veut dire ذَهَبَ ?
++ il est allé
+- il a mangé | C’est أَكَلَ
+- il a lu | C’est قَرَأَ
+- il a joué | C’est لَعِبَ
+= Verbe aller.
+
+? 1 utiles | Quel verbe veut dire « il a bu » ?
++ شَرِبَ
+- أَكَلَ | C’est « il a mangé ».
+- فَتَحَ | C’est « il a ouvert ».
+- جَلَسَ | C’est « il s’est assis ».
+= شَرِبَ الْمَاءَ
+
+? 1 temps | Que veut dire أَمْسِ ?
++ hier
+- aujourd’hui | C’est الْيَوْمَ
+- le soir | C’est مَسَاءً
+- le matin | C’est صَبَاحًا
+= Il va avec le passé.
+
+? 2 conjuguer | Comment dit-on « nous avons écrit » ?
++ كَتَبْنَا
+- كَتَبْتُمْ | C’est « vous avez écrit ».
+- كَتَبُوا | C’est « ils ont écrit ».
+- كَتَبْنَ | C’est « elles ont écrit ».
+= ـنَا : nous.
+
+? 2 conjuguer | Que veut dire كَتَبَتْ ?
++ elle a écrit
+- tu as écrit | C’est كَتَبْتَ ou كَتَبْتِ
+- il a écrit | C’est كَتَبَ
+- j’ai écrit | C’est كَتَبْتُ
+= ـَتْ : elle.
+
+? 2 analyser | Traduisez : أَكَلَتِ الْبِنْتُ التُّفَّاحَةَ
++ La fille a mangé la pomme.
+- Le garçon a mangé la pomme. | الْبِنْتُ : la fille.
+- La fille a lu la leçon. | أَكَلَتْ : elle a mangé.
+- La fille mange la pomme. | Le verbe est au passé.
+= Verbe, sujet, complément.
+
+? 2 analyser | Dans كَتَبَ الْوَلَدُ الدَّرْسَ, quel est le sujet ?
++ الْوَلَدُ
+- الدَّرْسَ | C’est le complément.
+- كَتَبَ | C’est le verbe.
+- il n’y en a pas | Le garçon écrit.
+= Il porte la damma.
+
+? 2 retenir | Quel mot nie le passé ?
++ مَا
+- هَلْ | Il pose une question.
+- نَعَمْ | Il veut dire « oui ».
+- فِي | Il veut dire « dans ».
+= مَا كَتَبَ : il n’a pas écrit.
+
+? 2 retenir | Quel est l’ordre courant de la phrase verbale ?
++ verbe, sujet, complément
+- sujet, complément, verbe | Le verbe vient d’abord.
+- complément, verbe, sujet | Le verbe vient d’abord.
+- complément, sujet, verbe | Le verbe vient d’abord.
+= كَتَبَ الْوَلَدُ الدَّرْسَ
+
+? 3 pieges | Dans كَتَبُوا, que fait l’alif final ?
++ il ne se prononce pas
+- il se dit « a » long | Il est muet.
+- il marque le féminin | Il est muet.
+- c’est une erreur | On doit l’écrire.
+= On l’écrit sans le lire.
+
+? 3 retenir | « Les garçons ont écrit », avec le verbe en premier, se dit :
++ كَتَبَ الْأَوْلَادُ
+- كَتَبُوا الْأَوْلَادُ | Avant le sujet, le verbe reste au singulier.
+- كَتَبْنَا الْأَوْلَادُ | C’est « nous ».
+- كَتَبَتِ الْأَوْلَادَ | Le sujet porte la damma.
+= Le verbe placé avant reste au singulier.
+
+@chapitre present | Le présent, le futur et l’ordre | fiches/cinquieme-arabe-classique/verbe-present.html | fiches/cinquieme-arabe-classique/verbe-present.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion conjuguer | Conjuguer | 1. Conjuguer
+@notion trois | Passé, présent, futur | 2. Passé, présent, futur
+@notion ordre | Donner un ordre | 3. Donner un ordre
+@notion journee | Ma journée | 4. Ma journée
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 conjuguer | Que veut dire يَكْتُبُ ?
++ il écrit
+- j’écris | C’est أَكْتُبُ
+- nous écrivons | C’est نَكْتُبُ
+- il a écrit | C’est كَتَبَ
+= يَـ : il.
+
+? 1 conjuguer | Comment dit-on « j’écris » ?
++ أَكْتُبُ
+- نَكْتُبُ | C’est « nous écrivons ».
+- تَكْتُبُ | C’est « tu écris » ou « elle écrit ».
+- يَكْتُبُ | C’est « il écrit ».
+= أَ : je.
+
+? 1 ordre | Comment dit-on « Écris ! » à un garçon ?
++ اُكْتُبْ
+- اُكْتُبِي | C’est à une fille.
+- اُكْتُبُوا | C’est à plusieurs.
+- لَا تَكْتُبْ | C’est « n’écris pas ».
+= L’impératif.
+
+? 1 trois | Que veut dire غَدًا ?
++ demain
+- hier | C’est أَمْسِ
+- maintenant | C’est الْآنَ
+- le soir | C’est مَسَاءً
+= Il va avec le futur.
+
+? 2 trois | Comment dit-on « j’écrirai » ?
++ سَأَكْتُبُ
+- كَتَبْتُ | C’est le passé.
+- أَكْتُبُ | C’est le présent.
+- لَا أَكْتُبُ | C’est « je n’écris pas ».
+= سَـ devant le présent.
+
+? 2 retenir | Comment dit-on « je n’écris pas » ?
++ لَا أَكْتُبُ
+- مَا كَتَبْتُ | C’est « je n’ai pas écrit ».
+- لَنْ أَكْتُبَ | C’est « je n’écrirai pas ».
+- سَأَكْتُبُ | C’est « j’écrirai ».
+= لَا nie le présent.
+
+? 2 conjuguer | Que veut dire نَذْهَبُ ?
++ nous allons
+- il va | C’est يَذْهَبُ
+- je vais | C’est أَذْهَبُ
+- ils vont | C’est يَذْهَبُونَ
+= نَـ : nous.
+
+? 2 ordre | À qui dit-on اِجْلِسِي ?
++ à une fille
+- à un garçon | C’est اِجْلِسْ
+- à plusieurs | C’est اِجْلِسُوا
+- à soi-même | C’est un ordre à une fille.
+= Assieds-toi.
+
+? 2 journee | Traduisez : أَذْهَبُ إِلَى الْمَدْرَسَةِ
++ Je vais à l’école.
+- Je suis à l’école. | أَذْهَبُ : je vais.
+- Il va à l’école. | Ce serait يَذْهَبُ
+- Je vais au marché. | الْمَدْرَسَةِ : l’école.
+= إِلَى : vers.
+
+? 2 conjuguer | Comment dit-on « ils écrivent » ?
++ يَكْتُبُونَ
+- تَكْتُبُونَ | C’est « vous écrivez ».
+- كَتَبُوا | C’est « ils ont écrit ».
+- يَكْتُبُ | C’est « il écrit ».
+= Le pluriel en ـونَ
+
+? 3 pieges | La forme تَكْتُبُ peut vouloir dire :
++ tu écris (à un garçon) ou elle écrit
+- seulement « elle écrit » | Elle sert aussi pour أَنْتَ
+- je ou nous | Ce sont أَكْتُبُ et نَكْتُبُ
+- ils ou elles | Le verbe serait au pluriel.
+= Le sens de la phrase aide.
+
+? 3 pieges | Comment dit-on « je n’écrirai pas » ?
++ لَنْ أَكْتُبَ
+- لَا سَأَكْتُبُ | سَـ et لَا ne vont pas ensemble.
+- مَا سَأَكْتُبُ | Le futur se nie avec لَنْ
+- لَا أَكْتُبُ | C’est le présent.
+= لَنْ + verbe avec fatha.
+
+@chapitre lire | Lire et parler | fiches/cinquieme-arabe-classique/lire-parler.html | fiches/cinquieme-arabe-classique/lire-parler.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion nombres | Les nombres | 1. Les nombres
+@notion dialogue | Un dialogue | 2. Un dialogue
+@notion fable | Une petite fable | 3. Une petite fable
+@notion ecole | L’école | 4. Vocabulaire de l’école
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 nombres | Que veut dire خَمْسَةٌ ?
+N 5
+= ٥
+
+? 1 dialogue | Que répond-on à السَّلَامُ عَلَيْكُمْ ?
++ وَعَلَيْكُمُ السَّلَامُ
+- إِلَى اللِّقَاءِ | C’est « au revoir ».
+- مَا اسْمُكَ؟ | C’est « comment t’appelles-tu ? »
+- اِسْمِي عُمَرُ | On ne demande pas le nom.
+= Et sur vous la paix.
+
+? 1 ecole | Que veut dire دَفْتَرٌ ?
++ cahier
+- tableau | C’est سَبُّورَةٌ
+- chaise | C’est كُرْسِيٌّ
+- élève | C’est تِلْمِيذٌ
+= On écrit dedans.
+
+? 1 dialogue | Que veut dire أَنَا مِنَ السِّنِغَالِ ?
++ Je suis du Sénégal.
+- Je vais au Sénégal. | مِنْ : de.
+- Le Sénégal est grand. | أَنَا : je.
+- Tu es du Sénégal. | أَنَا : je.
+= مِنْ : l’origine.
+
+? 2 nombres | Que veut dire ٧ ?
+N 7
+= سَبْعَةٌ
+
+? 2 retenir | Quelle est la racine de كِتَابٌ, كَاتِبٌ et مَكْتَبَةٌ ?
++ ك ت ب
+- ق ل م | C’est la racine de « stylo ».
+- د ر س | C’est la racine de « leçon ».
+- س ل م | C’est la racine de « paix ».
+= L’idée d’écrire.
+
+? 2 fable | Où tombe la fourmi ?
++ dans le fleuve
+- dans un arbre | النَّهْرِ : le fleuve.
+- dans une maison | النَّهْرِ : le fleuve.
+- dans un sac | النَّهْرِ : le fleuve.
+= سَقَطَتْ نَمْلَةٌ فِي النَّهْرِ
+
+? 2 fable | Comment la colombe aide-t-elle la fourmi ?
++ elle lui jette une feuille
+- elle la mange | Elle la sauve.
+- elle appelle le chasseur | Elle la sauve.
+- elle boit l’eau | Elle la sauve.
+= وَرَقَةٌ : une feuille.
+
+? 2 dialogue | Que demande-t-on avec مِنْ أَيْنَ أَنْتَ؟
++ d’où l’on vient
+- son âge | Ce serait كَمْ عُمْرُكَ؟
+- son nom | Ce serait مَا اسْمُكَ؟
+- l’heure | مِنْ أَيْنَ : d’où.
+= أَيْنَ : où.
+
+? 2 pieges | Comment dit-on « combien de livres ? »
++ كَمْ كِتَابًا؟
+- كَمْ كُتُبٌ؟ | Après كَمْ, le nom est au singulier.
+- مَنْ كِتَابًا؟ | مَنْ : qui.
+- أَيْنَ كِتَابًا؟ | أَيْنَ : où.
+= كَمْ + singulier.
+
+? 3 nombres | Comment dit-on « trois filles » ?
++ ثَلَاثُ بَنَاتٍ
+- ثَلَاثَةُ بَنَاتٍ | Le nombre prend le genre contraire.
+- ثَلَاثُ كُتُبٍ | Ce sont des livres.
+- ثَلَاثَةُ بِنْتٍ | Le nom est au pluriel.
+= Nom féminin, nombre sans ة
+
+? 3 fable | Quelle est la morale de cette fable ?
++ le bien est rendu par le bien
+- il ne faut jamais aider | La fourmi sauve à son tour la colombe.
+- les petits ne servent à rien | La fourmi sauve la colombe.
+- il faut craindre l’eau | Ce n’est pas la leçon.
+= La fourmi mord le chasseur, et la colombe s’envole.

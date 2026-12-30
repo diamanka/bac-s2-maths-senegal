@@ -1,0 +1,655 @@
+# Quiz de la page simulation/ – Sixième, éducation artistique. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id sixieme-arts
+@classe Sixième
+@matiere Éducation artistique
+
+@chapitre definition | Les arts plastiques | fiches/sixieme-education-artistique/definition-materiel.html | fiches/sixieme-education-artistique/definition-materiel.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion autour | Autour de nous | 1. Autour de nous
+@notion trousse | La trousse | 2. La trousse du dessinateur
+@notion installer | Bien s’installer | 3. Bien s’installer
+@notion artiste | Un artiste | 4. Un artiste à connaître
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Lequel est un art plastique ?
++ la peinture
+- le football | C’est un sport.
+- la lecture | C’est autre chose.
+- le calcul | C’est en maths.
+= Avec le dessin et la sculpture.
+
+? 1 trousse | Avec quoi efface-t-on un trait de crayon ?
++ une gomme
+- une règle | Elle sert à tracer droit.
+- un pinceau | Il sert à peindre.
+- de la colle | Elle sert à coller.
+= Une gomme douce.
+
+? 1 autour | Une statuette est :
++ une sculpture
+- une peinture | On peut en faire le tour.
+- une bande dessinée | C’est un volume.
+- une photographie | C’est un volume.
+= Un objet en volume.
+
+? 1 trousse | Où rince-t-on son pinceau ?
++ dans un pot d’eau
+- dans la gouache | On mélange les couleurs.
+- dans sa bouche | C’est dangereux.
+- sur la table | On la salit.
+= Puis on l’essuie.
+
+? 2 retenir | Dans « dessin au crayon sur du papier », quel est le support ?
++ le papier
+- le crayon | C’est l’outil.
+- le dessin | C’est l’œuvre.
+- l’élève | C’est l’auteur.
+= Ce sur quoi on travaille.
+
+? 2 trousse | Quel crayon est bon pour faire des ombres ?
++ le 2B
+- le 4H | Il est trop dur et trop clair.
+- le stylo rouge | On cherche du gris foncé.
+- la craie blanche | Elle est claire.
+= B : tendre et foncé.
+
+? 2 artiste | Qui était Ousmane Sow ?
++ un sculpteur sénégalais
+- un footballeur | Il faisait de grandes sculptures.
+- un chanteur | Il faisait de grandes sculptures.
+- un roi | Il faisait de grandes sculptures.
+= De grandes figures d’hommes.
+
+? 2 autour | Le pagne batik est un exemple de :
++ teinture sur tissu
+- sculpture | C’est un tissu.
+- photographie | C’est un tissu.
+- architecture | C’est un tissu.
+= La cire protège certaines parties.
+
+? 2 autour | Quel véhicule de Dakar est célèbre pour ses décorations peintes ?
++ le car rapide
+- l’avion | Ce n’est pas ce véhicule.
+- le train | Ce n’est pas ce véhicule.
+- le bateau de pétrole | Ce n’est pas ce véhicule.
+= Une peinture décorative de la rue.
+
+? 2 installer | Que met-on sur la table avant de peindre ?
++ du papier journal pour la protéger
+- son goûter | On risque de le salir.
+- ses beaux habits | On risque de les tacher.
+- rien | La peinture tache.
+= Une table propre et dégagée.
+
+? 3 retenir | « Je ne sais pas dessiner, je ne saurai jamais. » Que répondre ?
++ on apprend en observant et en s’exerçant
+- c’est vrai | Tout le monde peut progresser.
+- il faut être né artiste | Tout le monde peut progresser.
+- il faut de beaux crayons | L’exercice compte plus.
+= Comme pour la lecture.
+
+? 3 pieges | Pourquoi trace-t-on légèrement au début ?
++ pour pouvoir corriger
+- pour économiser le crayon | On veut pouvoir effacer.
+- pour que personne ne voie | On veut pouvoir effacer.
+- pour finir plus tard | On veut pouvoir effacer.
+= Un trait trop appuyé reste marqué.
+
+@chapitre points | Dessiner avec des points | fiches/sixieme-education-artistique/dessiner-points.html | fiches/sixieme-education-artistique/dessiner-points.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lumiere | Lumière et ombre | 1. Lumière et ombre
+@notion outils | Les outils | 3. Outils
+@notion regarder | Regarder | 4. Regarder
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment s’appelle l’art de peindre avec des points ?
++ le pointillisme
+- le collage | On assemble des morceaux.
+- la sculpture | On fait un volume.
+- le pliage | On plie du papier.
+= De petits points côte à côte.
+
+? 1 lumiere | Où met-on les points très serrés ?
++ dans l’ombre
+- dans la lumière | Ils y sont espacés.
+- en dehors du dessin | Ils dessinent l’ombre.
+- nulle part | Ils dessinent l’ombre.
+= Serrés : foncé.
+
+? 1 lumiere | Comment montre-t-on la lumière ?
++ avec des points espacés
+- avec des points serrés | C’est l’ombre.
+- avec du noir | C’est l’ombre.
+- avec un trou | On espace les points.
+= On laisse voir le blanc du papier.
+
+? 1 outils | Quel outil fait de petits points nets ?
++ un feutre fin
+- un rouleau | Il fait de grandes surfaces.
+- une éponge | Elle fait des taches.
+- une règle | Elle fait des traits.
+= Ou un coton-tige.
+
+? 2 retenir | Quel peintre est célèbre pour cette technique ?
++ Georges Seurat
+- Ousmane Sow | C’est un sculpteur.
+- Homère | C’est un poète grec.
+- Gutenberg | C’est un imprimeur.
+= Un peintre français du XIXe siècle.
+
+? 2 retenir | De loin, que voit-on à la place des points ?
++ des couleurs mélangées
+- rien | L’œil réunit les points.
+- des lignes droites | L’œil réunit les points.
+- des lettres | L’œil réunit les points.
+= C’est l’œil qui mélange.
+
+? 2 retenir | Des points bleus et jaunes très proches donnent, de loin :
++ du vert
+- du rouge | Pensez au mélange bleu et jaune.
+- du noir | Pensez au mélange bleu et jaune.
+- du violet | C’est rouge et bleu.
+= Comme un mélange de peinture.
+
+? 2 regarder | De quoi est faite l’image d’un écran ?
++ de minuscules points de couleur
+- de fils de laine | On les appelle des pixels.
+- de sable | On les appelle des pixels.
+- de peinture | On les appelle des pixels.
+= Des pixels.
+
+? 2 retenir | Par quoi commence-t-on ?
++ un contour léger au crayon
+- les points les plus noirs | On place d’abord la forme.
+- la signature | Elle est à la fin.
+- le cadre | Il est à la fin.
+= Il guide les points.
+
+? 2 outils | Pourquoi garder un coton-tige par couleur ?
++ pour ne pas salir les couleurs
+- pour en acheter plus | Le but est la propreté.
+- pour jouer | Le but est la propreté.
+- pour aller plus lentement | Le but est la propreté.
+= Les couleurs restent pures.
+
+? 3 pieges | Vous dessinez une orange éclairée par la droite. Où serrer les points ?
++ à gauche
+- à droite | C’est le côté de la lumière.
+- des deux côtés | L’ombre est d’un seul côté.
+- au milieu seulement | L’ombre est à l’opposé de la lumière.
+= L’ombre est à l’opposé de la lumière.
+
+? 3 pieges | Vos points deviennent de petits traits. Que faire ?
++ lever la main après chaque point
+- aller plus vite | Les traits s’allongent.
+- appuyer plus fort | Les traits s’élargissent.
+- pencher la feuille | Il faut lever la main.
+= On pose, on lève, on pose.
+
+@chapitre ligne | Le point et la ligne | fiches/sixieme-education-artistique/point-ligne.html | fiches/sixieme-education-artistique/point-ligne.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lignes | Les lignes | 1. Les lignes
+@notion effets | Des effets | 2. Des effets
+@notion surface | Animer une surface | 3. Animer une surface
+@notion inspiration | Inspiration | 4. Inspiration
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 lignes | Quelle ligne dessine les vagues ?
++ une ligne ondulée
+- une ligne brisée | Elle a des pointes.
+- une ligne droite | Elle ne tourne pas.
+- un point | Ce n’est pas une ligne.
+= Elle monte et descend doucement.
+
+? 1 retenir | Lequel est un signe graphique ?
++ une ligne
+- une chaise | C’est un objet.
+- un mot | C’est l’écriture.
+- un bruit | C’est un son.
+= Avec le point, la tache, la forme.
+
+? 1 effets | Quelle ligne donne une impression de calme ?
++ l’horizontale
+- la brisée | Elle est agitée.
+- l’oblique | Elle semble bouger.
+- la spirale | Elle tourne.
+= Comme l’horizon.
+
+? 1 retenir | La coquille de l’escargot montre :
++ une spirale
+- une ligne droite | Elle tourne.
+- une ligne brisée | Elle est courbe.
+- un carré | Elle est courbe.
+= Une courbe qui s’enroule.
+
+? 2 effets | Quelle ligne évoque la force et la hauteur ?
++ la verticale
+- l’horizontale | Elle est calme.
+- l’ondulée | Elle évoque l’eau.
+- la courbe | Elle est douce.
+= Comme un rônier.
+
+? 2 effets | Des points serrés donnent une zone :
++ foncée
+- claire | Les points seraient espacés.
+- vide | Elle est remplie.
+- en relief réel | La feuille reste plate.
+= Dense et sombre.
+
+? 2 surface | Que veut dire « animer une surface » ?
++ la remplir de signes organisés
+- la faire bouger | On la remplit de signes.
+- la déchirer | On la remplit de signes.
+- la laisser blanche | On la remplit de signes.
+= Points, hachures, vagues.
+
+? 2 inspiration | Où trouve-t-on des motifs de lignes et de points ?
++ sur les pagnes et les poteries
+- dans l’eau du robinet | Elle est transparente.
+- sur le vent | On ne le voit pas.
+- dans le silence | On ne le voit pas.
+= Regardez autour de vous.
+
+? 2 lignes | Une ligne en zigzag est une ligne :
++ brisée
+- ondulée | Elle n’a pas de pointes.
+- courbe | Elle n’a pas de pointes.
+- verticale | Elle change de direction.
+= Faite de petits segments.
+
+? 2 surface | Un damier alterne :
++ des cases claires et foncées
+- des cercles | Ce sont des carrés.
+- des lettres | Ce sont des carrés.
+- des vagues | Ce sont des carrés.
+= Comme un jeu de dames.
+
+? 3 pieges | Pourquoi laisse-t-on des vides dans un dessin ?
++ ils font ressortir les signes
+- on a oublié de finir | C’est voulu.
+- il n’y a plus d’encre | C’est voulu.
+- ils ne servent à rien | Ils reposent l’œil.
+= Le vide compte aussi.
+
+? 3 effets | Vous dessinez un lac tranquille au lever du jour. Quelles lignes choisir ?
++ des horizontales et de douces courbes
+- des lignes brisées | Elles sont agitées.
+- des obliques serrées | Elles évoquent le mouvement.
+- des zigzags noirs | Ils sont agités.
+= Calme et douceur.
+
+@chapitre couleurs | Les couleurs | fiches/sixieme-education-artistique/couleurs.html | fiches/sixieme-education-artistique/couleurs.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion melanges | Les mélanges | 1. Les mélanges
+@notion aplat | Réussir un aplat | 2. Réussir un aplat
+@notion eclaircir | Éclaircir et foncer | 3. Éclaircir et foncer
+@notion sens | Le sens des couleurs | 4. Sens des couleurs
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quelles sont les trois couleurs primaires de la peinture ?
++ rouge, jaune, bleu
+- vert, orange, violet | Ce sont les secondaires.
+- noir, blanc, gris | Ce ne sont pas les primaires.
+- rose, marron, vert | Ce sont des mélanges.
+= Avec elles, on en crée d’autres.
+
+? 1 melanges | Jaune + bleu =
++ vert
+- orange | C’est rouge et jaune.
+- violet | C’est bleu et rouge.
+- marron | Il faut les trois primaires.
+= Une secondaire.
+
+? 1 melanges | Bleu + rouge =
++ violet
+- vert | C’est jaune et bleu.
+- orange | C’est rouge et jaune.
+- jaune | C’est une primaire.
+= Une secondaire.
+
+? 1 retenir | Laquelle est une couleur froide ?
++ le bleu
+- le rouge | Il est chaud.
+- l’orange | Il est chaud.
+- le jaune | Il est chaud.
+= Il rappelle l’eau.
+
+? 2 eclaircir | Comment obtient-on du rose ?
++ rouge et blanc
+- rouge et noir | On obtient un rouge sombre.
+- rouge et vert | On obtient un brun.
+- rouge et bleu | On obtient du violet.
+= Le blanc éclaircit.
+
+? 2 aplat | Qu’est-ce qu’un aplat ?
++ une surface de couleur bien unie
+- un dessin au crayon | Il s’agit de peinture.
+- un mélange raté | C’est une technique.
+- une assiette | C’est une surface peinte.
+= Sans traces de pinceau.
+
+? 2 eclaircir | Pour foncer une couleur, on ajoute :
++ très peu de noir
+- beaucoup de blanc | Il éclaircit.
+- de l’eau | Elle la rend plus transparente.
+- du jaune | Il éclaircit ou change la couleur.
+= Le noir est très fort.
+
+? 2 sens | Au feu de circulation, le rouge veut dire :
++ s’arrêter
+- passer | C’est le vert.
+- danser | C’est un ordre d’arrêt.
+- klaxonner | C’est un ordre d’arrêt.
+= Une couleur peut parler.
+
+? 2 melanges | Pour peindre une orange, quelles primaires mélanger ?
++ rouge et jaune
+- bleu et jaune | On obtient du vert.
+- bleu et rouge | On obtient du violet.
+- les trois | On obtient un brun.
+= À parts à peu près égales.
+
+? 2 aplat | Avec quel pinceau remplit-on une grande surface ?
++ un pinceau large
+- un pinceau très fin | On laisse des traces.
+- un crayon | Ce n’est pas de la peinture.
+- un cure-dent | On laisse des traces.
+= Dans un même sens.
+
+? 3 pieges | Vos couleurs deviennent toutes brunes. Pourquoi ?
++ le pinceau est mal rincé et les couleurs se mélangent
+- la feuille est trop blanche | Le problème est le pinceau.
+- le soleil est trop fort | Le problème est le pinceau.
+- la peinture est trop neuve | Le problème est le pinceau.
+= On rince et on essuie entre deux couleurs.
+
+? 3 sens | Le blanc veut-il dire la même chose partout ?
++ non, il change selon les cultures
+- oui, partout la fête | Ailleurs, il est la couleur du deuil.
+- oui, partout le deuil | Ailleurs, il est la couleur de la fête.
+- oui, il n’a pas de sens | On lui donne un sens.
+= Fête ici, deuil ailleurs.
+
+@chapitre collage | Collage, empreintes et pochoir | fiches/sixieme-education-artistique/collage-empreintes.html | fiches/sixieme-education-artistique/collage-empreintes.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion trois | Trois techniques | 1. Trois techniques
+@notion composer | Composer | 2. Composer
+@notion artistes | Des artistes | 4. Des artistes
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Faire un collage, c’est :
++ assembler des morceaux de papier ou de tissu
+- tailler du bois | C’est de la sculpture.
+- tracer des lignes | C’est du dessin.
+- souffler de l’encre | C’est autre chose.
+= On colle sur un support.
+
+? 1 trois | Pour une empreinte, on encre l’objet puis :
++ on le presse sur la feuille
+- on le lave tout de suite | Il ne laisse pas de trace.
+- on le coupe | On le presse.
+- on le mange | On le presse.
+= Et on le lève bien droit.
+
+? 1 retenir | Que peut-on coller dans un tableau de récupération ?
++ des bouts de tissu et des feuilles sèches
+- de la glace | Elle fond.
+- de l’eau | Elle ne se colle pas.
+- de la fumée | Elle ne se colle pas.
+= On crée avec ce que l’on jette.
+
+? 1 pieges | Qui peut utiliser le cutter ?
++ un adulte, ou un élève avec un adulte
+- un petit enfant seul | C’est dangereux.
+- tout le monde en courant | C’est dangereux.
+- personne, jamais | Un adulte peut.
+= Il coupe très fort.
+
+? 2 trois | Avec un pochoir, comment pose-t-on la peinture ?
++ on tamponne sans frotter
+- on frotte fort | Elle passe dessous.
+- on verse le pot | Elle passe dessous.
+- on souffle | On tamponne.
+= Avec une éponge peu chargée.
+
+? 2 trois | Que fait-on avant de coller ?
++ on essaie plusieurs places
+- on jette les morceaux | On les garde.
+- on peint la colle | On place d’abord.
+- on plie la feuille | On place d’abord.
+= On choisit la meilleure.
+
+? 2 artistes | Quel artiste français est célèbre pour ses papiers découpés ?
++ Henri Matisse
+- Georges Seurat | Il peignait avec des points.
+- Ousmane Sow | C’est un sculpteur sénégalais.
+- Homère | C’est un poète.
+= De grandes formes de couleur.
+
+? 2 artistes | Avec quoi fait-on des tableaux collés, très vendus au Sénégal ?
++ avec du sable de couleur
+- avec de la neige | Il n’y en a pas.
+- avec du riz cuit | Il pourrit.
+- avec du sel | On utilise du sable.
+= Des sables de plusieurs régions.
+
+? 2 retenir | Un même motif répété en ligne forme :
++ une frise
+- une tache | Elle n’est pas répétée.
+- un portrait | C’est un visage.
+- une sculpture | C’est plat.
+= Pour décorer un bord.
+
+? 2 composer | Qu’est-ce qui rend un collage intéressant ?
++ des morceaux grands et petits
+- des morceaux tous pareils et alignés | C’est monotone.
+- une feuille cachée | On ne voit rien.
+- un seul morceau minuscule | On ne voit rien.
+= On varie et on laisse respirer.
+
+? 3 pieges | La peinture a coulé sous le pochoir. Que changer ?
++ mettre moins de peinture et bien fixer le carton
+- mettre plus de peinture | Elle coulera davantage.
+- enlever le carton plus tôt | Le motif sera abîmé.
+- pencher la feuille | Elle coulera davantage.
+= On tamponne à sec.
+
+? 3 artistes | Pourquoi dit-on que les mains peintes des grottes sont un très ancien pochoir ?
++ la main cachait la roche et la couleur passait autour
+- elles étaient en carton | Il n’existait pas.
+- on les a imprimées | C’est bien plus ancien.
+- elles bougent | C’est une image fixe.
+= La main servait de plaque.
+
+@chapitre jouet | Assembler un jouet | fiches/sixieme-education-artistique/assemblage-jouet.html | fiches/sixieme-education-artistique/assemblage-jouet.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion techniques | Les techniques | 1. Les techniques
+@notion voiture | Une petite voiture | 2. Fabriquer une petite voiture
+@notion poupee | Une poupée | 3. Une poupée de tissu
+@notion securite | La sécurité | 4. Sécurité
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Assembler, c’est :
++ réunir plusieurs éléments
+- effacer | On réunit.
+- couper en deux | On réunit.
+- peindre | On réunit.
+= Par collage, couture, ligature.
+
+? 1 voiture | Que peut-on utiliser pour faire des roues ?
++ des bouchons
+- des feuilles de papier fin | Elles se plient.
+- des cailloux pointus | Ils ne roulent pas.
+- du sable | Il ne tient pas.
+= Des capsules marchent aussi.
+
+? 1 retenir | Que fait-on avant de construire ?
++ un croquis
+- la peinture | C’est à la fin.
+- la vente | C’est à la fin.
+- rien | On prépare son idée.
+= On prévoit la forme et les matériaux.
+
+? 1 securite | Que fait-on des bords coupants d’une boîte ?
++ on les couvre
+- on les touche | On se blesse.
+- on les laisse | Un enfant peut se blesser.
+- on les aiguise | C’est plus dangereux.
+= Avec du ruban solide.
+
+? 2 techniques | Attacher deux bâtons avec de la ficelle, c’est faire :
++ une ligature
+- un collage | On utiliserait de la colle.
+- une couture | On utiliserait une aiguille.
+- un emboîtement | L’un entrerait dans l’autre.
+= On croise et on serre.
+
+? 2 techniques | Glisser une fente dans une autre, sans colle, c’est :
++ emboîter
+- coudre | Il n’y a pas de fil.
+- coller | Il n’y a pas de colle.
+- mouler | Il n’y a pas de moule.
+= Les pièces tiennent entre elles.
+
+? 2 retenir | Avec quoi des artisans sénégalais fabriquent-ils des valises et des jouets ?
++ avec des boîtes de conserve
+- avec de la glace | Elle fond.
+- avec du verre soufflé | Ce n’est pas cette tradition.
+- avec du papier de soie | Il est trop fragile.
+= C’est l’art de la récupération.
+
+? 2 poupee | Avec quoi fait-on la tête d’une poupée de tissu ?
++ une boule de tissu serrée au cou
+- une pierre lourde | La poupée tombe.
+- un clou | C’est dangereux.
+- un œuf cru | Il casse.
+= Puis on peint le visage.
+
+? 2 securite | Pourquoi éviter les très petites pièces dans un jouet de bébé ?
++ il peut les avaler
+- elles sont trop chères | Le danger est l’étouffement.
+- elles sont trop lourdes | Le danger est l’étouffement.
+- elles sont laides | Le danger est l’étouffement.
+= Il met tout à la bouche.
+
+? 2 pieges | Comment rendre un jouet stable ?
++ avec une base large
+- avec une base très étroite | Il tombe.
+- en le faisant très haut | Il tombe.
+- en enlevant les roues d’un côté | Il tombe.
+= Il ne se renverse pas.
+
+? 3 pieges | Votre voiture ne roule pas : l’axe est collé à la boîte et les roues à l’axe. Que corriger ?
++ laisser l’axe tourner librement dans la boîte
+- ajouter de la colle | Tout est encore plus bloqué.
+- peindre les roues | Elles ne tourneront pas.
+- ajouter du poids | Elle roulera encore moins.
+= Il faut qu’une pièce puisse tourner.
+
+? 3 techniques | Vous devez assembler deux morceaux de cuir solidement. Quelle technique choisir ?
++ la couture
+- la colle d’école | Elle ne tient pas bien sur le cuir.
+- l’emboîtement | Le cuir est souple.
+- le crayon | Il n’assemble pas.
+= Des points réguliers.
+
+@chapitre bd | La bande dessinée | fiches/sixieme-education-artistique/bande-dessinee.html | fiches/sixieme-education-artistique/bande-dessinee.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion plans | Les plans | 2. Les plans
+@notion creer | Créer une planche | 3. Créer une planche
+@notion bulles | Les bulles | 4. Bulles
+@notion auteurs | Des auteurs | 5. Auteurs
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Où écrit-on les paroles d’un personnage ?
++ dans une bulle
+- dans le cartouche | C’est pour le narrateur.
+- au dos de la page | Le lecteur ne les verrait pas.
+- dans la marge | On utilise une bulle.
+= On l’appelle aussi phylactère.
+
+? 1 retenir | Comment appelle-t-on une image de bande dessinée ?
++ une vignette
+- une planche | C’est la page.
+- une bande | C’est une ligne d’images.
+- une bulle | C’est pour les paroles.
+= Ou une case.
+
+? 1 retenir | « Boum ! » est :
++ une onomatopée
+- un titre | C’est un bruit écrit.
+- un personnage | C’est un bruit écrit.
+- un décor | C’est un bruit écrit.
+= On écrit le bruit.
+
+? 1 retenir | Dans quel sens lit-on une bande dessinée en français ?
++ de gauche à droite, de haut en bas
+- de droite à gauche | C’est le manga japonais.
+- de bas en haut | On commence en haut.
+- au hasard | L’ordre raconte l’histoire.
+= Comme un texte.
+
+? 2 bulles | Une bulle en forme de nuage montre :
++ une pensée
+- un cri | Elle serait en éclairs.
+- un murmure | Elle serait en pointillés.
+- un bruit | C’est une onomatopée.
+= Le personnage pense, il ne parle pas.
+
+? 2 bulles | Une bulle en éclairs montre :
++ un cri
+- un murmure | Elle serait en pointillés.
+- une pensée | Elle serait en nuage.
+- un rêve | Elle serait plutôt en nuage.
+= Fort et brusque.
+
+? 2 plans | Quel plan montre bien l’émotion d’un visage ?
++ le gros plan
+- le plan général | Il montre le décor.
+- le plan moyen | Il montre le corps entier.
+- aucun | Le gros plan est fait pour cela.
+= On voit les yeux et la bouche.
+
+? 2 plans | Quel plan montre où se passe l’histoire ?
++ le plan général
+- le gros plan | Il montre un détail.
+- le plan rapproché | Il montre le buste.
+- la bulle | Elle montre les paroles.
+= Il présente le décor.
+
+? 2 auteurs | Quel dessinateur sénégalais a créé Goorgoorlou ?
++ T.T. Fons
+- Henri Matisse | C’est un peintre français.
+- Ousmane Sow | C’est un sculpteur.
+- Youssou Ndour | C’est un chanteur.
+= Un personnage de la vie quotidienne.
+
+? 2 retenir | À quoi sert le cartouche ?
++ à donner les mots du narrateur
+- à faire parler le héros | C’est la bulle.
+- à signer | Il aide le récit.
+- à numéroter les pages | Il aide le récit.
+= « Le lendemain matin… »
+
+? 3 pieges | Pourquoi écrit-on le texte avant de tracer la bulle ?
++ pour qu’il rentre bien dedans
+- pour aller plus lentement | On évite un texte trop serré.
+- parce que la bulle est facultative | On en a besoin.
+- pour cacher le dessin | On évite de le cacher.
+= La bulle s’adapte au texte.
+
+? 3 creer | Quel est le bon ordre pour créer une planche ?
++ idée, scénario, croquis, encrage, couleur
+- couleur, idée, encrage, croquis, scénario | On commence par l’idée.
+- encrage, couleur, idée, scénario, croquis | On commence par l’idée.
+- croquis, couleur, scénario, idée, encrage | On commence par l’idée.
+= L’histoire d’abord, le dessin ensuite.

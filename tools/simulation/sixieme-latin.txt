@@ -1,0 +1,370 @@
+# Quiz de la page simulation/ – Sixième, latin. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id sixieme-latin
+@classe Sixième
+@matiere Latin
+
+@chapitre alphabet | Les Romains et l’alphabet | fiches/sixieme-latin/romains-alphabet.html | fiches/sixieme-latin/romains-alphabet.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion saluer | Saluer | 1. Saluer
+@notion mots | Mots transparents | 2. Mots transparents
+@notion chiffres | Les chiffres romains | 3. Les chiffres romains
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quel peuple parlait latin ?
++ les Romains
+- les Grecs | Ils parlaient grec.
+- les Égyptiens | Ils avaient leur langue.
+- les Vikings | Ils avaient leur langue.
+= À Rome, puis dans tout l’Empire.
+
+? 1 mots | Que veut dire « familia » ?
++ famille
+- fermier | Le mot ressemble au français.
+- femme | C’est femina.
+- fille | C’est filia ou puella.
+= Un mot facile à reconnaître.
+
+? 1 chiffres | Quel nombre s’écrit V ?
+N 5
+= I : 1 ; V : 5.
+
+? 1 saluer | Comment dit-on « au revoir » à une personne ?
++ Vale!
+- Salve! | C’est bonjour.
+- Gratias! | C’est merci.
+- Salvete! | C’est bonjour à plusieurs.
+= Valete : à plusieurs.
+
+? 2 mots | Que veut dire « discipulus » ?
++ élève
+- maître | C’est magister.
+- livre | C’est liber.
+- école | C’est schola.
+= Il a donné « disciple ».
+
+? 2 chiffres | Quel nombre s’écrit XIV ?
+N 14
+= \(10 + 4\).
+
+? 2 chiffres | Comment écrit-on 9 ?
++ IX
+- VIIII | On écrit 10 moins 1.
+- XI | C’est 11.
+- IV | C’est 4.
+= Le petit à gauche se soustrait.
+
+? 2 retenir | Laquelle de ces langues vient du latin ?
++ l’italien
+- l’arabe | Il a une autre origine.
+- le wolof | Il a une autre origine.
+- le chinois | Il a une autre origine.
+= Comme le français, l’espagnol, le portugais.
+
+? 2 saluer | Que répond-on à « Quid est nomen tibi? » ?
++ Nomen mihi est Marcus.
+- Vale, Marcus. | C’est un au revoir.
+- Gratias, Marcus. | C’est un merci.
+- Salvete, Marcus. | C’est un bonjour à plusieurs.
+= Mon nom est Marcus.
+
+? 2 mots | Quel mot français vient de « stella » ?
++ constellation
+- station | Il vient d’un autre mot.
+- style | Il vient d’un autre mot.
+- stade | Il vient du grec.
+= Un groupe d’étoiles.
+
+? 3 pieges | Comment se prononce le début de « Cicero » ?
++ ki
+- si | Le c latin est dur.
+- chi | Le c latin est dur.
+- tchi | C’est la prononciation italienne.
+= Le c se dit toujours k.
+
+? 3 chiffres | Quel nombre s’écrit XC ?
+N 90
+= \(100 - 10\).
+
+@chapitre noms | Le nom et les cas | fiches/sixieme-latin/nom-cas.html | fiches/sixieme-latin/nom-cas.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion tableau | Le tableau | 1. Le tableau
+@notion lire | Lire une phrase | 2. Lire une phrase
+@notion methode | La méthode | 3. Méthode
+@notion vocab | Le vocabulaire | 4. Vocabulaire
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 vocab | Que veut dire « terra » ?
++ terre
+- forêt | C’est silva.
+- femme | C’est femina.
+- dîner | C’est cena.
+= Il a donné « terrain ».
+
+? 1 retenir | Que montre la fin d’un nom latin ?
++ sa fonction dans la phrase
+- son prix | C’est un cas.
+- son âge | C’est un cas.
+- rien | Elle est très importante.
+= Sujet ou COD, par exemple.
+
+? 1 tableau | Quelle forme est un COD au singulier ?
++ puellam
+- puella | C’est le sujet.
+- puellae | C’est le sujet au pluriel.
+- puellas | C’est le COD au pluriel.
+= -am.
+
+? 1 lire | Traduisez : « Puella rosam amat. »
++ La fille aime la rose.
+- La rose aime la fille. | Puella est sujet.
+- Les filles aiment la rose. | Puella est au singulier.
+- La fille porte la rose. | Amat : aime.
+= Rosam : COD.
+
+? 2 lire | « Rosam puella amat. » Le sens change-t-il ?
++ non, c’est toujours la fille qui aime la rose
+- oui, la rose aime la fille | Rosam reste COD.
+- oui, il n’y a plus de sujet | Puella est sujet.
+- oui, c’est une question | L’ordre est libre.
+= La terminaison compte, pas la place.
+
+? 2 tableau | Quel est le sujet pluriel de « rosa » ?
++ rosae
+- rosas | C’est le COD pluriel.
+- rosam | C’est le COD singulier.
+- rosa | C’est le singulier.
+= Les roses.
+
+? 2 methode | Que cherche-t-on en premier dans une phrase ?
++ le verbe
+- le dernier nom | On commence par le verbe.
+- la virgule | Elle n’aide pas à traduire.
+- la majuscule | Elle n’aide pas à traduire.
+= Sa terminaison annonce le sujet.
+
+? 2 vocab | Que veut dire « agricola » ?
++ paysan
+- marin | C’est nauta.
+- maître | C’est magister.
+- forêt | C’est silva.
+= Agriculture.
+
+? 2 lire | Traduisez : « Agricola aquam portat. »
++ Le paysan porte l’eau.
+- L’eau porte le paysan. | Aquam est COD.
+- Le marin porte l’eau. | Agricola : paysan.
+- Le paysan boit l’eau. | Portat : porte.
+= Portare : porter.
+
+? 2 lire | Traduisez : « Puellae rosas amant. »
++ Les filles aiment les roses.
+- La fille aime la rose. | Tout est au pluriel.
+- Les roses aiment les filles. | Rosas est COD.
+- Les filles aiment la rose. | Rosas est au pluriel.
+= -nt : ils, elles.
+
+? 3 pieges | « Nauta » veut dire marin et finit en -a. Quel est son genre ?
++ masculin
+- féminin | Il désigne un homme.
+- neutre | Il désigne un homme.
+- pluriel | C’est un singulier.
+= Comme agricola.
+
+? 3 tableau | Complétez : « Femina ___ vocat. » (la fille, COD)
++ puellam
+- puella | Il faut l’accusatif.
+- puellae | C’est un sujet pluriel.
+- puellas | C’est le pluriel.
+= La femme appelle la fille.
+
+@chapitre verbes | Les premiers verbes | fiches/sixieme-latin/verbes-debut.html | fiches/sixieme-latin/verbes-debut.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion present | Le présent | 1. Le présent
+@notion are | Des verbes en -are | 2. D’autres verbes en -are
+@notion texte | Un petit texte | 3. Petit texte
+@notion francais | Mots français | 4. Mots français
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 present | Que veut dire « amat » ?
++ il ou elle aime
+- j’aime | C’est amo.
+- tu aimes | C’est amas.
+- ils aiment | C’est amant.
+= -t : il, elle.
+
+? 1 are | Que veut dire « cantare » ?
++ chanter
+- porter | C’est portare.
+- appeler | C’est vocare.
+- habiter | C’est habitare.
+= Il a donné « cantatrice ».
+
+? 1 retenir | Que veut dire « non » en latin ?
++ ne… pas
+- oui | C’est ita.
+- et | C’est « et ».
+- je | Il se lit dans la terminaison.
+= Non amo : je n’aime pas.
+
+? 1 present | Comment dit-on « tu es » ?
++ es
+- est | C’est « il est ».
+- sum | C’est « je suis ».
+- sunt | C’est « ils sont ».
+= Verbe esse.
+
+? 2 present | Comment dit-on « nous aimons » ?
++ amamus
+- amatis | C’est « vous aimez ».
+- amant | C’est « ils aiment ».
+- amo | C’est « j’aime ».
+= -mus : nous.
+
+? 2 texte | Traduisez : « Mater cantat. »
++ La mère chante.
+- Le père chante. | Mater : mère.
+- La mère travaille. | Cantat : chante.
+- Les mères chantent. | -t : singulier.
+= Mater : mère.
+
+? 2 retenir | Que marque « -ne » à la fin d’un mot : « Cantasne? » ?
++ une question
+- une négation | C’est non.
+- un pluriel | C’est une question.
+- un ordre | C’est une question.
+= Chantes-tu ?
+
+? 2 are | Conjuguez « portare » avec « vous ».
++ portatis
+- portamus | C’est « nous ».
+- portant | C’est « ils ».
+- portas | C’est « tu ».
+= -tis : vous.
+
+? 2 francais | Quel mot vient de « spectare » ?
++ spectacle
+- spécial | Il vient d’un autre mot.
+- espoir | Il vient d’un autre mot.
+- sport | Il vient de l’anglais.
+= Spectare : regarder.
+
+? 2 texte | « Marcus discipulus est. » Que sait-on de Marcus ?
++ il est élève
+- il est maître | Magister : maître.
+- il est marin | Nauta : marin.
+- il est absent | Est : il est.
+= Discipulus : élève.
+
+? 3 pieges | Dans une phrase latine, « amas » veut dire :
++ tu aimes
+- un tas | C’est le mot français.
+- j’aime | C’est amo.
+- ils aiment | C’est amant.
+= -s : tu.
+
+? 3 are | Traduisez : « Non laborant. »
++ Ils ne travaillent pas.
+- Il ne travaille pas. | -nt est un pluriel.
+- Ils travaillent. | Il y a non.
+- Nous ne travaillons pas. | Ce serait laboramus.
+= Laborare : travailler.
+
+@chapitre vie | La vie romaine | fiches/sixieme-latin/vie-romaine.html | fiches/sixieme-latin/vie-romaine.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion vivre | Vivre à Rome | 2. Vivre à Rome
+@notion legende | La légende | 3. La légende
+@notion dieux | Les dieux de la maison | 4. Les dieux de la maison
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment s’appelle la maison d’une famille riche ?
++ la domus
+- l’insula | C’est un immeuble.
+- le ludus | C’est l’école.
+- la cena | C’est le dîner.
+= Avec un atrium.
+
+? 1 legende | Quel animal nourrit Romulus et Rémus ?
++ une louve
+- une chèvre | C’est une louve.
+- une lionne | C’est une louve.
+- une vache | C’est une louve.
+= Le symbole de Rome.
+
+? 1 vivre | Avec quoi jouaient les enfants romains ?
++ des noix et des osselets
+- des consoles | Elles n’existaient pas.
+- des ballons en plastique | Le plastique n’existait pas.
+- des voitures | Elles n’existaient pas.
+= Et des toupies.
+
+? 1 retenir | Quel vêtement portaient presque tous les Romains ?
++ la tunique
+- le jean | Il est récent.
+- le boubou | C’est un vêtement d’ici.
+- la cravate | Elle est récente.
+= La toge était pour le citoyen adulte.
+
+? 2 retenir | Quel est le repas principal ?
++ la cena
+- le ludus | C’est l’école.
+- le stilus | C’est pour écrire.
+- l’atrium | C’est une pièce.
+= En fin d’après-midi.
+
+? 2 vivre | D’où venait l’eau des fontaines de Rome ?
++ des aqueducs
+- des camions | Ils n’existaient pas.
+- de la mer | Elle est salée.
+- du lac Rose | Il est au Sénégal.
+= Aqua : eau.
+
+? 2 legende | Dans quel fleuve les jumeaux sont-ils jetés ?
++ le Tibre
+- le Nil | Il est en Égypte.
+- le Sénégal | Il est en Afrique de l’Ouest.
+- le Niger | Il est en Afrique de l’Ouest.
+= Le fleuve de Rome.
+
+? 2 dieux | Qui protégeait la maison ?
++ les Lares et les Pénates
+- les gladiateurs | Ils combattaient.
+- les consuls | Ils gouvernaient.
+- les hoplites | Ce sont des soldats grecs.
+= On leur offrait un peu de nourriture.
+
+? 2 dieux | Vesta est la déesse :
++ du feu du foyer
+- de la mer | C’est Neptune.
+- de la guerre | C’est Mars.
+- de l’amour | C’est Vénus.
+= Le foyer : le feu de la maison.
+
+? 2 vivre | Qui servait dans les maisons riches ?
++ des esclaves
+- des robots | Ils n’existaient pas.
+- des élèves | C’étaient des esclaves.
+- des consuls | Ils gouvernaient.
+= L’esclavage est aujourd’hui interdit.
+
+? 3 pieges | Tous les Romains vivaient-ils dans de belles maisons ?
++ non, beaucoup vivaient dans des immeubles étroits
+- oui, tous | Les pauvres habitaient des insulae.
+- oui, sauf l’empereur | Il avait un palais.
+- non, ils vivaient sous la tente | Ils vivaient en ville ou à la campagne.
+= On ne connaît pas que les riches.
+
+? 3 legende | Pourquoi Romulus tue-t-il Rémus, selon la légende ?
++ ils se disputent pour fonder la ville
+- Rémus a volé la louve | La dispute porte sur la ville.
+- Rémus était étranger | Ils sont jumeaux.
+- c’est un accident de char | La dispute porte sur la ville.
+= Romulus devient le premier roi.

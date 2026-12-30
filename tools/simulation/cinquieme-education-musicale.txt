@@ -1,0 +1,358 @@
+# Quiz de la page simulation/ – Cinquième, éducation musicale. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cinquieme-musique
+@classe Cinquième
+@matiere Éducation musicale
+
+@chapitre sons | Écouter les sons | fiches/cinquieme-education-musicale/ecouter-sons.html | fiches/cinquieme-education-musicale/ecouter-sons.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion fiche | La fiche d’écoute | 1. Fiche d’écoute
+@notion carte | La carte sonore | 2. Carte sonore
+@notion oreilles | Protéger ses oreilles | 4. Protéger ses oreilles
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Le chant d’un petit oiseau est plutôt :
++ aigu
+- grave | Un son grave est bas, comme un gros tambour.
+- silencieux | On l’entend.
+- très long | La durée est autre chose.
+= Aigu : haut.
+
+? 1 retenir | Qu’est-ce que la pulsation ?
++ un battement régulier
+- un cri | Elle est régulière.
+- un silence | On la sent battre.
+- un instrument | C’est un battement.
+= On la frappe du pied.
+
+? 1 carte | Lequel est un son de la nature ?
++ le vent
+- un moteur | Il est mécanique.
+- une sirène | Elle est mécanique.
+- une voix à la radio | Elle est humaine.
+= Comme les oiseaux.
+
+? 1 retenir | Pour bien écouter, il faut d’abord :
++ se taire
+- parler | On couvre la musique.
+- courir | On n’entend plus bien.
+- chanter plus fort | On couvre la musique.
+= Le silence aide l’oreille.
+
+? 2 fiche | Une personne qui chante seule est :
++ soliste
+- un chœur | C’est un groupe.
+- un orchestre | Ce sont des instruments.
+- un public | Il écoute.
+= Solo : seul.
+
+? 2 fiche | Le tempo, c’est :
++ la vitesse
+- le volume | C’est l’intensité.
+- la hauteur | C’est aigu ou grave.
+- le titre | C’est la vitesse de la musique.
+= Lent, modéré, rapide.
+
+? 2 fiche | Quelle partie d’une chanson revient toujours pareille ?
++ le refrain
+- le couplet | Ses paroles changent.
+- le silence | Il n’a pas de paroles.
+- le titre | Il est dit une fois.
+= Tout le monde le retient.
+
+? 2 retenir | Qu’est-ce qui permet de reconnaître la voix d’un ami au téléphone ?
++ le timbre
+- la durée | Elle ne suffit pas.
+- le tempo | Il ne suffit pas.
+- la mesure | Elle ne suffit pas.
+= La « couleur » du son.
+
+? 2 oreilles | Comment protéger ses oreilles avec des écouteurs ?
++ baisser le volume et faire des pauses
+- monter le son | On abîme l’oreille.
+- dormir avec | L’oreille ne se repose pas.
+- en mettre deux paires | Le son est encore plus fort.
+= L’audition perdue ne revient pas.
+
+? 2 retenir | Le silence fait-il partie de la musique ?
++ oui, il sépare et prépare les sons
+- non, c’est une erreur | On l’écrit même sur la partition.
+- non, il faut toujours jouer | On l’écrit même sur la partition.
+- oui, seulement à la fin | On en trouve partout.
+= Sans silence, tout se mélange.
+
+? 3 pieges | « Chante plus haut ! » En musique, que demande-t-on ?
++ de chanter plus aigu
+- de chanter plus fort | Fort et haut sont différents.
+- de monter sur une chaise | Il s’agit du son.
+- de chanter plus vite | C’est le tempo.
+= Haut : aigu ; fort : intensité.
+
+? 3 pieges | « J’aime cette musique. » Quelle suite est la meilleure ?
++ « parce que le rythme donne envie de danser »
+- « parce que voilà » | Il faut une raison.
+- « et c’est tout » | Il faut une raison.
+- « car mon voisin l’aime » | On donne sa propre raison.
+= On explique avec des mots de musique.
+
+@chapitre instruments | Les instruments du Sénégal | fiches/cinquieme-education-musicale/instruments-senegal.html | fiches/cinquieme-education-musicale/instruments-senegal.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion qui | Qui joue quoi ? | 1. Qui joue quoi ?
+@notion quand | Quand joue-t-on ? | 2. Quand joue-t-on ?
+@notion maitre | Doudou Ndiaye Rose | 3. Un maître : Doudou Ndiaye Rose
+@notion fabriquer | Fabriquer un instrument | 4. Fabriquer un instrument
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quel instrument est une percussion ?
++ le sabar
+- la kora | Elle a des cordes.
+- la flûte peule | On souffle dedans.
+- le xalam | Il a des cordes.
+= On le frappe.
+
+? 1 retenir | Quel instrument a des cordes ?
++ la kora
+- le tama | C’est un tambour.
+- le djembé | C’est un tambour.
+- la calebasse | On la frappe.
+= Elle en a 21, en général.
+
+? 1 retenir | Quel est le rôle du griot ?
++ musicien et gardien de l’histoire
+- soldat | Il utilise la parole et la musique.
+- pêcheur | Il utilise la parole et la musique.
+- maçon | Il utilise la parole et la musique.
+= Il conseille aussi.
+
+? 1 retenir | Quel genre de musique Youssou Ndour a-t-il rendu célèbre ?
++ le mbalax
+- la valse | Elle vient d’Europe.
+- le tango | Il vient d’Argentine.
+- l’opéra | Il vient d’Italie.
+= Avec le sabar et le tama.
+
+? 2 qui | Avec quoi joue-t-on du sabar ?
++ une main et une baguette
+- deux baguettes de piano | Le piano a des touches.
+- un archet | C’est pour le riti.
+- les pieds | On utilise une main et une baguette.
+= La baguette s’appelle galan.
+
+? 2 qui | Comment joue-t-on du riti ?
++ on frotte la corde avec un archet
+- on souffle | C’est une vielle.
+- on le frappe | C’est une vielle.
+- on le secoue | C’est une vielle.
+= Un instrument peul et sérère.
+
+? 2 qui | Quel tambour est lié aux Diolas ?
++ le bougarabou
+- le sabar | Il est joué surtout par Wolofs, Sérères et Lébous.
+- le xalam | Il a des cordes.
+- le balafon | Il a des lames de bois.
+= On porte des bracelets de grelots.
+
+? 2 qui | Avec quoi frappe-t-on les lames du balafon ?
++ avec des baguettes
+- avec un archet | On les frappe.
+- avec la bouche | On les frappe.
+- avec un marteau de fer | On abîmerait le bois.
+= Chaque lame donne une note.
+
+? 2 maitre | Pour quoi Doudou Ndiaye Rose était-il célèbre ?
++ ses grands ensembles de tambours
+- ses tableaux | C’était un musicien.
+- ses romans | C’était un musicien.
+- ses buts | C’était un musicien.
+= Il a aussi formé des femmes batteuses.
+
+? 2 quand | Quand joue-t-on des tambours au Sénégal ?
++ aux mariages et à la lutte
+- pendant les examens | On a besoin de silence.
+- dans une bibliothèque | On a besoin de silence.
+- jamais | Ils accompagnent beaucoup de moments.
+= Aussi aux baptêmes et aux moissons.
+
+? 3 fabriquer | Vous tendez davantage l’élastique de votre petite guitare. Le son devient :
++ plus aigu
+- plus grave | Il faudrait le détendre.
+- plus long forcément | C’est la hauteur qui change.
+- muet | On l’entend toujours.
+= Plus tendu, plus aigu.
+
+? 3 pieges | Vous voyez un tambour serré sous le bras. Est-ce un djembé ?
++ non, c’est un tama
+- oui, tous les tambours sont des djembés | Chaque tambour a son nom.
+- oui, un petit | Le djembé se joue devant soi, à deux mains.
+- non, c’est une kora | Elle a des cordes.
+= On l’appelle « tambour parlant ».
+
+@chapitre rythme | Le rythme | fiches/cinquieme-education-musicale/rythme-debutant.html | fiches/cinquieme-education-musicale/rythme-debutant.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion dire | Dire et frapper | 1. Dire et frapper
+@notion lire | Lire | 2. Lire
+@notion tambours | Les tambours | 4. Les tambours
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 dire | Combien de temps dure une noire ?
+N 1
+= On dit « ta ».
+
+? 1 dire | Combien de temps dure une blanche ?
+N 2
+= On dit « ta-a ».
+
+? 1 dire | Que fait-on pendant un soupir ?
++ on se tait un temps
+- on souffle fort | C’est un silence.
+- on chante plus fort | C’est un silence.
+- on s’arrête pour toujours | Il dure un temps.
+= C’est un silence.
+
+? 1 retenir | Comment s’appelle un rythme répété ?
++ un ostinato
+- un refrain chanté | C’est pour une chanson.
+- une portée | Ce sont cinq lignes.
+- une clé | C’est un signe.
+= Il revient sans cesse.
+
+? 2 dire | Deux croches durent ensemble combien de temps ?
+N 1
+= On dit « ti-ti ».
+
+? 2 lire | Une mesure à 4 temps contient deux noires et une blanche. Combien de temps cela fait-il ?
+N 4
+= \(1 + 1 + 2\).
+
+? 2 retenir | La marche se compte souvent en :
++ 2 temps
+- 3 temps | C’est la valse.
+- 7 temps | Ce n’est pas le plus courant.
+- 5 temps | Ce n’est pas le plus courant.
+= Gauche, droite.
+
+? 2 retenir | La valse a combien de temps par mesure ?
+N 3
+= Un, deux, trois.
+
+? 2 tambours | Où frappe-t-on le djembé pour un son grave ?
++ au centre de la peau
+- sur le bord | Le son est plus aigu.
+- sur le bois | On frappe la peau.
+- en dessous | On frappe la peau.
+= La basse.
+
+? 2 lire | Que séparent les barres verticales ?
++ les mesures
+- les chanteurs | Elles sont sur la partition.
+- les instruments | Elles séparent les groupes de temps.
+- les paroles | Elles séparent les groupes de temps.
+= Elles aident à lire.
+
+? 3 pieges | Votre groupe joue de plus en plus vite sans le vouloir. Que faire ?
++ marquer ensemble la pulsation avec le pied
+- jouer plus fort | La vitesse ne change pas.
+- s’arrêter à chaque note | On perd le rythme.
+- suivre le plus rapide | On accélère encore.
+= La pulsation guide tout le monde.
+
+? 3 lire | Mesure à 2 temps : il y a déjà une noire. Que peut-on ajouter pour la finir ?
++ deux croches
+- une blanche | Elle dure 2 temps, c’est trop.
+- deux noires | Cela fait 3 temps.
+- rien | Il manque un temps.
+= \(1 + 1 = 2\).
+
+@chapitre chant | Les notes et le chant | fiches/cinquieme-education-musicale/notes-chant.html | fiches/cinquieme-education-musicale/notes-chant.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion portee | La portée | 1. La portée
+@notion echauffer | S’échauffer | 2. S’échauffer
+@notion apprendre | Apprendre un chant | 3. Apprendre un chant
+@notion canon | Le canon | 4. Le canon
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Combien y a-t-il de notes ?
+N 7
+= Do, ré, mi, fa, sol, la, si.
+
+? 1 retenir | Combien de lignes a la portée ?
+N 5
+= On compte de bas en haut.
+
+? 1 retenir | Quelle note vient après « mi » ?
++ fa
+- sol | Elle vient après fa.
+- ré | Elle vient avant mi.
+- la | Elle vient après sol.
+= Do, ré, mi, fa.
+
+? 1 retenir | Comment se tient-on pour chanter ?
++ le dos droit
+- couché sur la table | On respire mal.
+- plié en deux | On respire mal.
+- la tête baissée | La voix passe mal.
+= Et la bouche bien ouverte.
+
+? 2 portee | Où est la note sol avec la clé de sol ?
++ sur la 2e ligne
+- sur la 5e ligne | C’est le fa aigu.
+- sous la portée | C’est plutôt le ré.
+- sur la 1re ligne | C’est le mi.
+= La clé s’enroule autour de cette ligne.
+
+? 2 retenir | Do, ré, mi, fa : la mélodie :
++ monte
+- descend | Les notes deviennent plus aigües.
+- reste sur place | Les notes changent.
+- s’arrête | Elle continue.
+= Vers l’aigu.
+
+? 2 canon | Dans un canon, les groupes chantent :
++ la même mélodie, l’un après l’autre
+- des chansons différentes | C’est la même.
+- tous exactement ensemble | C’est l’unisson.
+- sans mélodie | Il y en a une.
+= Avec un décalage.
+
+? 2 retenir | Tout le monde chante la même chose en même temps. C’est :
++ l’unisson
+- le canon | Il y a un décalage.
+- le solo | Une seule personne chante.
+- le silence | On entend tout le monde.
+= Une seule voix faite de plusieurs.
+
+? 2 echauffer | Pourquoi s’échauffe-t-on avant de chanter ?
++ pour ne pas abîmer sa voix
+- pour avoir chaud | Il s’agit de la voix.
+- pour perdre du temps | C’est utile.
+- pour crier plus fort | On évite de crier.
+= Comme un sportif.
+
+? 2 apprendre | Comment apprend-on un chant par imitation ?
++ on écoute une phrase, puis on la répète
+- on chante sans écouter | On risque de se tromper.
+- on lit le dictionnaire | On écoute le modèle.
+- on tape des mains seulement | On doit aussi chanter.
+= Phrase après phrase.
+
+? 3 pieges | Pour chanter une note aigüe, un élève crie. Que lui conseiller ?
++ chanter doucement, avec du souffle
+- crier plus fort | Il abîme sa voix.
+- serrer la gorge | Il abîme sa voix.
+- arrêter la musique | Il peut progresser.
+= Aigu ne veut pas dire fort.
+
+? 3 pieges | Où respire-t-on quand on chante ?
++ entre deux phrases
+- au milieu d’un mot | On coupe le mot.
+- après chaque lettre | On coupe tout.
+- jamais | On a besoin d’air.
+= On garde le sens des paroles.

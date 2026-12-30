@@ -1,0 +1,724 @@
+# Quiz de la page simulation/ – Cinquième, économie familiale et sociale. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cinquieme-efs
+@classe Cinquième
+@matiere Économie familiale et sociale
+
+@chapitre famille | La famille et les rôles | fiches/cinquieme-economie-familiale-sociale/famille-roles.html | fiches/cinquieme-economie-familiale-sociale/famille-roles.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formes | Les formes de famille | 1. Les formes de famille
+@notion taches | Partager les tâches | 2. Partager les tâches
+@notion parler | Mieux communiquer | 3. Mieux communiquer
+@notion ado | L’adolescence | 4. L’adolescence
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 formes | Grands-parents, oncles et cousins vivent ensemble. C’est une famille :
++ élargie
+- nucléaire | Elle ne compte que parents et enfants.
+- monoparentale | Il n’y a qu’un parent.
+- d’accueil | Elle reçoit un enfant confié.
+= Plusieurs générations.
+
+? 1 retenir | Quel est un rôle de la famille ?
++ protéger et éduquer
+- faire les lois | Ce sont les députés.
+- juger | C’est le tribunal.
+- vendre | C’est le commerce.
+= Et nourrir, aimer, transmettre.
+
+? 1 taches | Qui peut balayer et cuisiner à la maison ?
++ les filles et les garçons
+- seulement les filles | Chacun peut apprendre.
+- seulement les invités | C’est le travail de la famille.
+- personne | Il faut bien le faire.
+= Selon l’âge de chacun.
+
+? 1 parler | Vous êtes en désaccord avec votre frère. Que faire ?
++ lui parler calmement
+- crier | On ne s’écoute plus.
+- casser ses affaires | Cela aggrave le conflit.
+- ne plus jamais lui parler | Le problème reste.
+= On dit ce que l’on ressent, on écoute.
+
+? 2 formes | Un seul parent élève les enfants. C’est une famille :
++ monoparentale
+- élargie | Elle réunit plusieurs générations.
+- recomposée | Elle réunit des enfants de plusieurs unions.
+- nucléaire | Elle compte deux parents.
+= Mono : un seul.
+
+? 2 taches | Une fille travaille 3 heures par jour à la maison, son frère 1 heure. Combien d’heures de plus fait-elle en 7 jours ?
+N 14
+= \((3 - 1) \times 7\).
+
+? 2 taches | Quel outil aide à partager les tâches ?
++ un tableau de la semaine
+- une punition | Elle ne partage rien.
+- le hasard | Ce sont souvent les mêmes qui travaillent.
+- une dispute | Elle ne règle rien.
+= Chacun change de tâche.
+
+? 2 ado | À l’adolescence, le corps et l’humeur changent. C’est :
++ normal
+- une maladie | Tout le monde passe par là.
+- une punition | C’est une étape de la vie.
+- rare | Tout le monde passe par là.
+= On peut poser des questions à un adulte de confiance.
+
+? 2 ado | À qui demander conseil ?
++ à un parent, un enseignant ou un infirmier
+- à un inconnu sur Internet | On ne sait pas qui il est.
+- à personne | On a le droit de demander.
+- à une publicité | Elle veut vendre.
+= Une personne de confiance.
+
+? 2 formes | Quelle forme de famille mérite le respect ?
++ toutes
+- seulement la nucléaire | Il existe plusieurs formes.
+- seulement la plus riche | L’argent ne compte pas.
+- seulement la plus grande | La taille ne compte pas.
+= L’important est la protection et l’affection.
+
+? 3 pieges | « La cuisine, c’est pour les filles. » C’est :
++ un stéréotype
+- une loi | Aucune loi ne le dit.
+- une vérité | Beaucoup d’hommes cuisinent.
+- une recette | C’est une idée toute faite.
+= Savoir cuisiner est utile à tous.
+
+? 3 pieges | Un ami vous dit qu’on le frappe chez lui et vous demande de vous taire. Que faire ?
++ en parler à un adulte de confiance ou appeler le 116
+- garder le secret | Il reste en danger.
+- en rire | Il a besoin d’aide.
+- le raconter à toute la classe | On protège sa vie privée.
+= Un secret dangereux ne se garde pas.
+
+@chapitre hygiene | L’hygiène du corps | fiches/cinquieme-economie-familiale-sociale/hygiene-corporelle.html | fiches/cinquieme-economie-familiale-sociale/hygiene-corporelle.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mains | Se laver les mains | 1. Se laver les mains
+@notion corps | Chaque partie du corps | 2. Chaque partie du corps
+@notion regles | Les règles | 3. Les règles
+@notion vetements | Les vêtements | 4. Les vêtements
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quand se lave-t-on les mains ?
++ avant de manger et après les toilettes
+- une fois par mois | Les microbes reviennent vite.
+- seulement le matin | On les lave plusieurs fois.
+- jamais avec du savon | Le savon est nécessaire.
+= Avec de l’eau et du savon.
+
+? 1 retenir | Combien de fois par jour se brosse-t-on les dents ?
+N 2
+= Matin et soir.
+
+? 1 corps | Que risque-t-on si l’on ne se brosse pas les dents ?
++ des caries
+- des poux | Ils sont dans les cheveux.
+- une entorse | C’est une articulation.
+- un rhume | C’est un virus.
+= Le sucre aide les caries.
+
+? 1 corps | Comment garder ses ongles ?
++ courts et propres
+- longs et sales | Ils cachent des œufs de vers.
+- rongés | On avale des microbes.
+- jamais coupés | Ils gardent la saleté.
+= On les brosse aussi.
+
+? 2 mains | Combien de temps au moins frotte-t-on ses mains ?
++ vingt secondes
+- une seconde | C’est trop court.
+- deux secondes | C’est trop court.
+- une heure | C’est inutile.
+= Dos, paumes, entre les doigts, ongles.
+
+? 2 corps | Après le lavage, pourquoi bien sécher ses pieds ?
++ l’humidité favorise les mycoses
+- pour courir plus vite | Il s’agit de la peau.
+- pour économiser l’eau | Il s’agit de la peau.
+- pour les rendre plus petits | Il s’agit de la peau.
+= Surtout entre les orteils.
+
+? 2 vetements | Quel tissu est agréable quand il fait chaud ?
++ le coton
+- le nylon | Il garde la chaleur.
+- la laine | Elle tient chaud.
+- le plastique | Il ne laisse pas passer l’air.
+= Il absorbe la sueur.
+
+? 2 regles | Les règles sont :
++ un phénomène normal
+- une maladie | Elles font partie de la vie.
+- une honte | On n’a pas à en avoir honte.
+- une punition | Elles font partie de la vie.
+= On respecte chacune, sans moquerie.
+
+? 2 retenir | Quel objet ne se partage pas ?
++ la brosse à dents
+- le livre | On peut le prêter.
+- le ballon | On peut le prêter.
+- la règle | On peut la prêter.
+= Ni la lame, ni la serviette.
+
+? 2 regles | Une élève a de fortes douleurs chaque mois. Que lui conseiller ?
++ en parler et consulter un soignant
+- ne rien dire | Elle peut être aidée.
+- prendre n’importe quel médicament | On demande l’avis d’un soignant.
+- arrêter l’école | Elle peut être aidée.
+= La douleur se soigne.
+
+? 3 pieges | Mettre du parfum remplace-t-il la douche ?
++ non, la saleté et les microbes restent
+- oui, si le parfum est cher | Il cache seulement l’odeur.
+- oui, pendant une semaine | Il cache seulement l’odeur.
+- oui, pour les garçons | Il cache seulement l’odeur.
+= On se lave d’abord.
+
+? 3 pieges | Une amie veut utiliser une crème pour éclaircir sa peau. Que lui dire ?
++ ces produits sont dangereux et sa peau est belle ainsi
+- c’est sans risque | Ils abîment la peau et la santé.
+- il faut en mettre beaucoup | Le danger augmente.
+- il faut la partager | Le danger se partage aussi.
+= Ils peuvent provoquer des maladies graves.
+
+@chapitre repas | Les aliments et les repas | fiches/cinquieme-economie-familiale-sociale/groupes-aliments-repas.html | fiches/cinquieme-economie-familiale-sociale/groupes-aliments-repas.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion assiette | L’assiette | 1. L’assiette
+@notion journee | Une journée | 2. Une journée
+@notion menu | Établir un menu | 3. Établir un menu
+@notion ensemble | Bien manger ensemble | 4. Bien manger ensemble
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quelle boisson est indispensable ?
++ l’eau
+- le soda | Il contient beaucoup de sucre.
+- le café | Il n’est pas indispensable.
+- le sirop | Il contient beaucoup de sucre.
+= Le corps en a besoin chaque jour.
+
+? 1 retenir | Quel aliment local est riche en protéines ?
++ le niébé
+- le sucre | Il donne de l’énergie.
+- l’huile | C’est une matière grasse.
+- l’eau | Elle n’en contient pas.
+= Une légumineuse.
+
+? 1 journee | Quel est un bon petit déjeuner ?
++ une bouillie de mil au lait et un fruit
+- un soda | Il ne nourrit pas bien.
+- des bonbons | Ils ne nourrissent pas bien.
+- rien | Le corps a besoin d’énergie.
+= Énergie, construction, protection.
+
+? 1 ensemble | Que fait-on avant de se mettre à table ?
++ on se lave les mains
+- on court | On se prépare calmement.
+- on goûte dans le plat | On attend les autres.
+- on se dispute | On mange dans le calme.
+= Surtout si l’on mange avec la main.
+
+? 2 assiette | Dans le riz au poisson, quel aliment aide à construire le corps ?
++ le poisson
+- le riz | Il donne de l’énergie.
+- l’huile | Elle donne de l’énergie.
+- le chou | Il protège.
+= Il contient des protéines.
+
+? 2 assiette | À quoi servent les légumes et les fruits ?
++ à protéger le corps
+- à donner surtout des graisses | Ils en ont très peu.
+- à remplacer l’eau | On boit quand même.
+- à décorer seulement | Ils apportent des vitamines.
+= Vitamines, sels minéraux, fibres.
+
+? 2 menu | Un déjeuner coûte 2 700 F pour 6 personnes. Combien par personne, en francs ?
+N 450
+= \(2\,700 \div 6\).
+
+? 2 menu | Pourquoi acheter des produits de saison ?
++ ils sont moins chers et plus frais
+- ils sont importés | Ils viennent souvent d’ici.
+- ils sont en boîte | Ils sont frais.
+- ils sont plus rares | Ils sont nombreux.
+= La mangue en saison, par exemple.
+
+? 2 retenir | Que faut-il limiter ?
++ le sel, le sucre et les fritures
+- l’eau | Elle est indispensable.
+- les légumes | Ils protègent.
+- les fruits | Ils protègent.
+= Aussi les bouillons en cube.
+
+? 2 ensemble | Que fait-on des restes encore bons ?
++ on les garde bien couverts pour plus tard
+- on les jette dans la rue | On gaspille et on salit.
+- on les laisse deux jours au soleil | Ils deviennent dangereux.
+- on les cache sous le lit | Ils attirent les insectes.
+= On évite de gaspiller.
+
+? 3 pieges | Un élève ne prend rien le matin, puis mange des biscuits à 10 heures. Quel est le problème ?
++ il manque d’aliments utiles et mange trop de sucre
+- il mange trop de légumes | Il n’en mange pas.
+- il boit trop d’eau | On n’en parle pas.
+- il n’y en a pas | Son repas est déséquilibré.
+= Un vrai petit déjeuner aide à apprendre.
+
+? 3 menu | Vous voulez un repas équilibré sans viande ni poisson. Que choisir ?
++ du riz, du niébé, des légumes et un fruit
+- du riz et du sucre | Il manque de quoi construire le corps.
+- seulement des fruits | Il manque énergie et protéines.
+- des frites et un soda | Trop de gras et de sucre.
+= Le niébé remplace en partie la viande.
+
+@chapitre aliments | L’hygiène en cuisine | fiches/cinquieme-economie-familiale-sociale/hygiene-aliments-cuisine.html | fiches/cinquieme-economie-familiale-sociale/hygiene-aliments-cuisine.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion moments | Avant, pendant, après | 1. Avant, pendant, après
+@notion fraicheur | Reconnaître la fraîcheur | 2. Reconnaître la fraîcheur
+@notion intoxication | L’intoxication | 3. L’intoxication alimentaire
+@notion securite | La sécurité | 4. La sécurité en cuisine
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 fraicheur | Comment est l’œil d’un poisson frais ?
++ brillant
+- creux | Le poisson est vieux.
+- blanc et sec | Le poisson est vieux.
+- absent | On regarde un œil brillant.
+= Et ses branchies sont rouges.
+
+? 1 retenir | Que fait-on d’une boîte de conserve gonflée ?
++ on la jette sans l’ouvrir
+- on la mange vite | Des microbes ont pu s’y développer.
+- on la perce pour goûter | C’est dangereux.
+- on la donne | C’est dangereux pour l’autre.
+= Elle peut rendre très malade.
+
+? 1 retenir | Pourquoi couvre-t-on les aliments ?
++ à cause des mouches et de la poussière
+- pour les cacher | Le but est l’hygiène.
+- pour les colorer | Le but est l’hygiène.
+- pour les faire grossir | Le but est l’hygiène.
+= Elles portent des microbes.
+
+? 1 securite | Où tourne-t-on la queue de la casserole ?
++ vers l’intérieur de la table de cuisson
+- vers le passage | On peut l’accrocher.
+- vers l’enfant | Il peut la tirer.
+- on ne la surveille pas | Un accident arrive vite.
+= Pour éviter les brûlures.
+
+? 2 moments | Où range-t-on la viande crue au réfrigérateur ?
++ en bas, dans une boîte fermée
+- au-dessus de la salade | Le jus peut couler dessus.
+- avec le gâteau | On sépare cru et cuit.
+- dehors | Elle se gâte.
+= Le cru en bas, le cuit en haut.
+
+? 2 fraicheur | Un œuf mis dans l’eau flotte. Que faut-il faire ?
++ le jeter
+- le manger cru | Il est vieux.
+- le donner à un bébé | Il est vieux.
+- le garder un mois | Il est déjà vieux.
+= Un œuf frais coule.
+
+? 2 retenir | Pendant combien d’heures au plus laisse-t-on un plat cuit à l’air ?
+N 2
+= Au-delà, les microbes se multiplient.
+
+? 2 intoxication | Quel est un signe d’intoxication alimentaire ?
++ des vomissements
+- une bonne faim | Ce n’est pas un signe.
+- une bonne humeur | Ce n’est pas un signe.
+- des cheveux longs | Ce n’est pas un signe.
+= Avec diarrhée et douleurs.
+
+? 2 intoxication | Un petit enfant a la diarrhée et vomit. Que faire ?
++ lui faire boire souvent et consulter vite
+- l’empêcher de boire | Il perd déjà beaucoup d’eau.
+- attendre une semaine | Il peut être en danger.
+- lui donner le médicament d’un voisin | On suit l’avis d’un soignant.
+= La perte d’eau est dangereuse.
+
+? 2 securite | De l’huile prend feu dans la poêle. Que faire ?
++ couper le gaz et poser un couvercle
+- jeter de l’eau | Le feu éclate.
+- souffler | Le feu grandit.
+- courir avec la poêle | On se brûle.
+= Sans air, le feu s’éteint.
+
+? 3 pieges | On coupe un poulet cru, puis la salade avec le même couteau. Quel est le risque ?
++ les microbes du poulet passent dans la salade
+- la salade devient dure | Le risque est le microbe.
+- le couteau s’use | Le risque est le microbe.
+- aucun | La salade ne sera pas cuite.
+= On lave le couteau et la planche.
+
+? 3 pieges | Vous vous brûlez un peu la main. Que faire en premier ?
++ passer la main sous l’eau fraîche qui coule
+- mettre du dentifrice | Il aggrave la plaie.
+- mettre du beurre | Il aggrave la plaie.
+- percer la cloque | On risque une infection.
+= Quinze à vingt minutes, puis un soignant si c’est grave.
+
+@chapitre maison | L’entretien de la maison et du linge | fiches/cinquieme-economie-familiale-sociale/entretien-maison-linge.html | fiches/cinquieme-economie-familiale-sociale/entretien-maison-linge.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion planning | Le planning | 1. Le planning
+@notion linge | Laver le linge | 2. Laver le linge
+@notion etiquettes | Les étiquettes | 3. Les étiquettes
+@notion taches | Les taches | 4. Les taches
+@notion dangers | Les produits dangereux | 5. Les produits dangereux
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 planning | Que fait-on chaque jour dans une chambre ?
++ on l’aère
+- on change le toit | Ce n’est pas quotidien.
+- on repeint les murs | Ce n’est pas quotidien.
+- rien | L’air doit être renouvelé.
+= Et on balaie.
+
+? 1 retenir | Dans quel sens nettoie-t-on une pièce ?
++ de haut en bas
+- de bas en haut | La poussière retombe sur le sol propre.
+- au hasard | On salit ce qui est propre.
+- seulement le sol | Les meubles ont aussi de la poussière.
+= Le sol en dernier.
+
+? 1 linge | Que fait-on avant de laver le linge ?
++ on trie le blanc et la couleur
+- on le repasse | C’est à la fin.
+- on le range | C’est à la fin.
+- on le mouille avec de la boue | On le salit.
+= La couleur peut déteindre.
+
+? 1 dangers | Où garde-t-on l’eau de Javel ?
++ en hauteur, dans son flacon d’origine
+- dans une bouteille d’eau | Quelqu’un peut la boire.
+- sous la table des enfants | Un enfant peut la prendre.
+- près du riz | C’est un poison.
+= Loin des enfants.
+
+? 2 taches | Une tache de sang : quelle eau utiliser ?
++ de l’eau froide
+- de l’eau bouillante | Elle fixe la tache.
+- de l’huile | Elle tache aussi.
+- du thé | Il tache aussi.
+= Avec du savon.
+
+? 2 taches | Un pantalon est taché de boue. Que faire d’abord ?
++ laisser sécher puis brosser
+- frotter tout de suite | On étale la boue.
+- le jeter | Il peut être lavé.
+- le repasser | On fixe la tache.
+= La terre sèche part mieux.
+
+? 2 etiquettes | Sur une étiquette, que veut dire une croix sur un symbole ?
++ c’est interdit
+- c’est obligatoire | La croix interdit.
+- c’est gratuit | La croix interdit.
+- c’est propre | La croix interdit.
+= Par exemple : ne pas repasser.
+
+? 2 planning | Que nettoie-t-on avant la saison des pluies ?
++ les canaux et le toit
+- les moustiquaires seulement | Il faut aussi laisser l’eau couler.
+- la télévision | Elle ne reçoit pas la pluie.
+- rien | L’eau pourrait entrer.
+= L’eau doit pouvoir s’écouler.
+
+? 2 linge | Quel est le bon ordre ?
++ laver, rincer, sécher, repasser
+- repasser, sécher, laver, rincer | On lave d’abord.
+- rincer, repasser, laver, sécher | On lave d’abord.
+- sécher, laver, repasser, rincer | On lave d’abord.
+= Puis on range.
+
+? 2 retenir | Qui participe à l’entretien de la maison ?
++ filles et garçons
+- seulement la mère | Chacun vit dans la maison.
+- seulement les filles | Chacun vit dans la maison.
+- seulement les voisins | C’est le travail de la famille.
+= On se partage les tâches.
+
+? 3 dangers | On mélange de l’eau de Javel et un détartrant. Que se passe-t-il ?
++ un gaz toxique se forme
+- le nettoyage est deux fois meilleur | On s’empoisonne.
+- rien | Le mélange est très dangereux.
+- il se forme de l’eau pure | Le mélange est très dangereux.
+= On ne mélange jamais ces produits.
+
+? 3 pieges | Quelqu’un verse du pétrole dans une bouteille de jus. Quel est le danger ?
++ un enfant peut le boire
+- la bouteille devient belle | Le danger est l’empoisonnement.
+- le pétrole devient sucré | Il reste un poison.
+- aucun, si on ferme bien | Un enfant peut l’ouvrir.
+= On garde l’emballage d’origine.
+
+@chapitre couture | La couture | fiches/cinquieme-economie-familiale-sociale/couture.html | fiches/cinquieme-economie-familiale-sociale/couture.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion points | Les points | 1. Les points
+@notion bouton | Coudre un bouton | 2. Coudre un bouton
+@notion sac | Un petit sac | 3. Un petit sac
+@notion tissus | Les tissus | 4. Les tissus
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Que porte-t-on au doigt pour pousser l’aiguille ?
++ un dé
+- une bague | Elle ne protège pas.
+- un gant de boxe | On ne sent plus l’aiguille.
+- un bouton | Il se coud.
+= Il protège le doigt.
+
+? 1 retenir | Avec quoi prend-on ses mesures ?
++ un mètre ruban
+- une balance | Elle mesure la masse.
+- un verre | Il mesure un liquide.
+- une montre | Elle mesure le temps.
+= Il est souple.
+
+? 1 tissus | D’où vient le coton ?
++ d’une plante
+- d’un mouton | C’est la laine.
+- d’un ver | C’est la soie.
+- du pétrole | C’est le polyester.
+= On en cultive à l’est du Sénégal.
+
+? 1 points | Quel point sert à tenir le tissu avant la couture ?
++ le point devant
+- le point de croix | Il décore.
+- le surjet | Il protège le bord.
+- le nœud | Ce n’est pas un point de couture.
+= On appelle cela bâtir.
+
+? 2 points | Quel point est solide pour une vraie couture ?
++ le point arrière
+- le point devant | Il sert surtout à bâtir.
+- le point de croix | Il décore.
+- aucun | Le point arrière est solide.
+= Chaque point revient en arrière.
+
+? 2 points | À quoi sert le surjet ?
++ à empêcher le tissu de s’effilocher
+- à coudre un bouton | On passe dans les trous.
+- à décorer seulement | Il protège le bord.
+- à couper | Ce sont les ciseaux.
+= Il entoure le bord.
+
+? 2 sac | Le tissu mesure 22 cm de large. On coud à 1 cm de chaque côté. Quelle est la largeur finie, en cm ?
+N 20
+= \(22 - 2 \times 1\).
+
+? 2 tissus | De quel animal vient la laine ?
++ du mouton
+- du ver à soie | Il donne la soie.
+- de la poule | Elle a des plumes.
+- du poisson | Il a des écailles.
+= Un tissu chaud.
+
+? 2 retenir | Quel est le bon ordre ?
++ mesurer, tracer, bâtir, coudre
+- coudre, mesurer, bâtir, tracer | On mesure d’abord.
+- bâtir, coudre, tracer, mesurer | On mesure d’abord.
+- tracer, coudre, mesurer, bâtir | On mesure d’abord.
+= On évite les erreurs.
+
+? 2 sac | Pourquoi coud-on le sac à l’envers ?
++ pour cacher les coutures une fois retourné
+- pour aller plus vite | Le but est l’aspect.
+- parce qu’on s’est trompé | C’est voulu.
+- pour le rendre plus petit | Le but est l’aspect.
+= Endroit contre endroit.
+
+? 3 pieges | On coupe le tissu exactement à la taille voulue, sans rien ajouter. Que se passe-t-il ?
++ l’ouvrage sera trop petit
+- il sera trop grand | La couture prend de la place.
+- il sera parfait | La couture prend de la place.
+- il changera de couleur | La couleur ne change pas.
+= On a oublié la marge de couture.
+
+? 3 bouton | Pourquoi laisse-t-on un peu de fil entre le bouton et le tissu ?
++ pour que l’autre côté du vêtement puisse passer dessous
+- pour décorer | Le bouton doit pouvoir fermer.
+- pour économiser le fil | On en utilise un peu plus.
+- pour qu’il tombe | Il doit tenir.
+= On appelle cela la tige.
+
+@chapitre budget | Le budget de la famille | fiches/cinquieme-economie-familiale-sociale/budget-familial.html | fiches/cinquieme-economie-familiale-sociale/budget-familial.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion exemple | Un exemple | 1. Un exemple (famille fictive de six personnes)
+@notion economiser | Économiser | 3. Économiser
+@notion dettes | Les dettes | 4. Les dettes
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qu’est-ce qu’une recette dans un budget ?
++ de l’argent qui entre
+- de l’argent qui sort | C’est une dépense.
+- un plat | Ici, on parle d’argent.
+- une dette | C’est de l’argent à rendre.
+= Un salaire, par exemple.
+
+? 1 retenir | Lequel est un besoin ?
++ la nourriture
+- un jouet à la mode | C’est une envie.
+- un téléphone dernier modèle | C’est une envie.
+- des bonbons | C’est une envie.
+= Les besoins passent d’abord.
+
+? 1 retenir | Que veut dire « épargner » ?
++ mettre de l’argent de côté
+- tout dépenser | C’est le contraire.
+- emprunter | On devra rendre.
+- perdre | On garde pour plus tard.
+= Pour un projet ou un imprévu.
+
+? 1 exemple | Lequel est une dépense ?
++ le loyer
+- le salaire | C’est une recette.
+- la vente de légumes | C’est une recette.
+- l’aide d’un oncle | C’est une recette.
+= L’argent sort.
+
+? 2 exemple | Recettes : 220 000 F. Dépenses : 205 000 F. Combien peut-on épargner, en francs ?
+N 15000
+= \(220\,000 - 205\,000\).
+
+? 2 economiser | 5 kg de riz coûtent 2 100 F. Quel est le prix d’un kilo, en francs ?
+N 420
+= \(2\,100 \div 5\).
+
+? 2 economiser | Quel geste fait baisser la facture d’électricité ?
++ éteindre les lampes en sortant
+- laisser la télévision allumée | On consomme.
+- ouvrir le réfrigérateur souvent | On consomme.
+- allumer en plein jour | On consomme.
+= De petits gestes, chaque jour.
+
+? 2 dettes | Quand peut-on emprunter ?
++ si l’on est sûr de pouvoir rembourser
+- pour une fête, sans compter | La dette reste après la fête.
+- quand on veut | Il faut rendre l’argent.
+- si l’on ne lit pas le contrat | Il faut le lire.
+= On regarde aussi les frais.
+
+? 2 retenir | Un budget est équilibré quand :
++ les recettes couvrent les dépenses
+- les dépenses sont plus grandes | On s’endette.
+- on ne note rien | On ne sait plus où l’on en est.
+- on n’a pas de recettes | On ne peut rien payer.
+= Recettes au moins égales aux dépenses.
+
+? 2 pieges | Quelle dépense arrive une fois par an et s’oublie facilement ?
++ la rentrée scolaire
+- le pain | On l’achète chaque jour.
+- l’eau | On la paie souvent.
+- le transport quotidien | Il revient chaque jour.
+= Aussi la Tabaski ou Noël.
+
+? 3 economiser | Sac de 5 kg à 2 100 F ou 5 sachets de 1 kg à 450 F. Combien gagne-t-on avec le sac, en francs ?
+N 150
+= \(5 \times 450 - 2\,100\).
+
+? 3 dettes | Un message promet de doubler votre argent en une semaine. Que penser ?
++ c’est sans doute une arnaque
+- c’est une chance | Un gain trop rapide cache un piège.
+- il faut envoyer tout son argent | On risque de tout perdre.
+- il faut prévenir ses amis d’en profiter | On les met en danger.
+= On se méfie des gains faciles.
+
+@chapitre sante | Se protéger et consommer mieux | fiches/cinquieme-economie-familiale-sociale/consommer-sante-adolescence.html | fiches/cinquieme-economie-familiale-sociale/consommer-sante-adolescence.html#entrainement | 
+@notion maladies | Quelques maladies | 1. Quelques maladies
+@notion produits | Les produits dangereux | 2. Les produits dangereux
+@notion ecrans | Les écrans | 3. Les écrans
+@notion medicaments | Les médicaments | 4. Les médicaments
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 maladies | Comment se protéger du paludisme la nuit ?
++ dormir sous une moustiquaire
+- dormir la fenêtre ouverte | Les moustiques entrent.
+- allumer la lampe | Elle ne protège pas.
+- boire du thé | Il ne protège pas.
+= Une moustiquaire imprégnée.
+
+? 1 produits | Quel organe la fumée du tabac abîme-t-elle surtout ?
++ les poumons
+- les ongles | Les poumons sont les plus touchés.
+- les cheveux | Les poumons sont les plus touchés.
+- les genoux | Les poumons sont les plus touchés.
+= Et le cœur.
+
+? 1 ecrans | Quand arrêter les écrans le soir ?
++ une heure avant de dormir
+- à minuit | On dort trop peu.
+- jamais | Le sommeil est abîmé.
+- au lit | La lumière retarde le sommeil.
+= On dort mieux.
+
+? 1 medicaments | Où achète-t-on un médicament ?
++ à la pharmacie
+- dans la rue | Il peut être faux ou dangereux.
+- au marché | Il peut être faux ou dangereux.
+- à un camarade | Chacun a son traitement.
+= Sur conseil d’un soignant.
+
+? 2 maladies | Comment attrape-t-on la bilharziose ?
++ en se baignant dans une eau douce infestée
+- en mangeant une mangue | Le ver entre par la peau.
+- par une piqûre de moustique | C’est le paludisme.
+- en serrant la main | Le ver entre par la peau.
+= On évite ces eaux.
+
+? 2 produits | Un camarade vous propose une cigarette. Que répondre ?
++ non, simplement, et s’éloigner
+- oui, pour lui plaire | On peut plaire autrement.
+- oui, une seule | On peut devenir dépendant.
+- oui, en cachette | Le danger est le même.
+= Un vrai ami respecte ce choix.
+
+? 2 ecrans | Un inconnu vous demande une photo de vous sur Internet. Que faire ?
++ refuser et en parler à un adulte
+- l’envoyer | Il peut s’en servir contre vous.
+- lui donner votre adresse | C’est dangereux.
+- aller le rencontrer seul | C’est dangereux.
+= On garde les messages comme preuve.
+
+? 2 medicaments | Le soignant prescrit 7 jours de traitement. Vous allez mieux au bout de 3 jours. Que faire ?
++ finir les 7 jours
+- arrêter | La maladie peut revenir.
+- garder le reste pour un ami | Chacun a son traitement.
+- doubler la dose | C’est dangereux.
+= On suit la prescription.
+
+? 2 maladies | Contre quelle maladie existe-t-il un vaccin ?
++ la rougeole
+- la carie | On se brosse les dents.
+- la fatigue | On se repose.
+- l’entorse | C’est une blessure.
+= Vacciner protège tout le monde.
+
+? 2 produits | L’alcool avant de conduire provoque :
++ des accidents
+- de meilleurs réflexes | Ils ralentissent.
+- une vue plus claire | Elle se trouble.
+- rien | Il change tout.
+= Il touche aussi le foie.
+
+? 3 pieges | « Une seule fois ne fait rien. » Que répondre ?
++ c’est faux : le danger existe dès la première fois
+- c’est vrai | Un accident peut arriver tout de suite.
+- c’est vrai le samedi | Le jour ne change rien.
+- c’est vrai entre amis | Le danger est le même.
+= Et l’on peut avoir envie de recommencer.
+
+? 3 ecrans | Un élève reçoit chaque jour des insultes sur son téléphone. Que doit-il faire ?
++ garder les messages, bloquer et en parler
+- répondre par des insultes | On nourrit le conflit.
+- tout supprimer et se taire | On perd les preuves.
+- arrêter l’école | Il peut être aidé.
+= C’est du cyberharcèlement.

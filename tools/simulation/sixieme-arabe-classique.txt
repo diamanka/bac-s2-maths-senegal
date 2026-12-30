@@ -1,0 +1,453 @@
+# Quiz de la page simulation/ – Sixième, arabe classique. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id sixieme-arabe-classique
+@classe Sixième
+@matiere Arabe classique
+
+@chapitre alphabet | L’alphabet | fiches/sixieme-arabe-classique/alphabet.html | fiches/sixieme-arabe-classique/alphabet.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lettres | Les lettres | 1. Les lettres
+@notion formes | Les formes | 2. Les formes
+@notion ecrire | Écrire un mot | 3. Écrire un mot
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Dans quel sens écrit-on l’arabe ?
++ de droite à gauche
+- de gauche à droite | C’est le français.
+- de haut en bas | On écrit en ligne.
+- de bas en haut | On écrit en ligne.
+= On ouvre aussi le livre de ce côté.
+
+? 1 retenir | Combien de lettres a l’alphabet arabe ?
+N 28
+= Presque toutes s’attachent.
+
+? 1 lettres | Comment s’appelle la lettre ب ?
++ bâ’
+- tâ’ | C’est ت
+- noûn | C’est ن
+- yâ’ | C’est ي
+= Un point en dessous.
+
+? 1 lettres | Quel son fait la lettre م ?
++ m
+- n | C’est ن
+- l | C’est ل
+- k | C’est ك
+= On l’appelle mîm.
+
+? 2 lettres | Combien de points a la lettre ث ?
+N 3
+= Au-dessus. ت en a deux.
+
+? 2 retenir | Quelle lettre ne s’attache pas à la suivante ?
++ د
+- ب | Elle s’attache.
+- ك | Elle s’attache.
+- س | Elle s’attache.
+= Avec ا ذ ر ز و
+
+? 2 lettres | Quelle lettre se lit « ch » ?
++ ش
+- س | C’est « s ».
+- ص | C’est un « s » emphatique.
+- ج | C’est « dj ».
+= Trois points au-dessus.
+
+? 2 ecrire | Quel mot obtient-on avec ك + ت + ا + ب ?
++ كِتَاب
+- قَلَم | C’est « stylo ».
+- بَاب | C’est « porte ».
+- بَيْت | C’est « maison ».
+= Livre.
+
+? 2 formes | Que devient la forme d’une lettre selon sa place ?
++ elle change
+- elle reste toujours la même | بـ ـبـ ـب
+- elle disparaît | On la voit toujours.
+- elle devient une majuscule | Il n’y en a pas.
+= Début, milieu, fin.
+
+? 2 retenir | Y a-t-il des majuscules en arabe ?
++ non
+- oui, au début des phrases | Il n’y en a pas.
+- oui, pour les noms | Il n’y en a pas.
+- oui, à la fin | Il n’y en a pas.
+= Une seule sorte de lettres.
+
+? 3 pieges | Quelle est la différence entre ب et ت ?
++ la place et le nombre des points
+- la taille | La forme est la même.
+- la couleur | La forme est la même.
+- il n’y en a pas | Ce sont deux sons différents.
+= Un point en bas, deux points en haut.
+
+? 3 pieges | Dans le mot بَاب, pourquoi le dernier ب est-il séparé ?
++ l’alif ne s’attache pas à la lettre suivante
+- c’est une faute | C’est la règle.
+- il est trop grand | C’est la règle de l’alif.
+- il n’a pas de point | Il en a un.
+= ا ne s’attache qu’à la lettre d’avant.
+
+@chapitre voyelles | Les voyelles | fiches/sixieme-arabe-classique/voyelles.html | fiches/sixieme-arabe-classique/voyelles.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lettre | Avec la lettre ب | 1. Avec la lettre ب
+@notion longues | Brèves et longues | 2. Brèves et longues
+@notion tanwin | Le tanwin | 3. Le tanwin
+@notion mots | Des mots à lire | 4. Mots à lire
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 lettre | Comment lit-on بَ ?
++ ba
+- bi | C’est بِ
+- bou | C’est بُ
+- b | C’est بْ
+= La fatha se dit « a ».
+
+? 1 lettre | Comment lit-on بِ ?
++ bi
+- ba | C’est بَ
+- bou | C’est بُ
+- bba | C’est بَّ
+= La kasra est sous la lettre.
+
+? 1 lettre | Comment lit-on بُ ?
++ bou
+- ba | C’est بَ
+- bi | C’est بِ
+- b | C’est بْ
+= La damma se dit « ou ».
+
+? 1 mots | Que veut dire بَاب ?
++ porte
+- eau | C’est مَاء
+- garçon | C’est وَلَد
+- fille | C’est بِنْت
+= On lit bâb.
+
+? 2 retenir | Que marque le soukoun ?
++ l’absence de voyelle
+- une voyelle longue | C’est ا و ي
+- une lettre doublée | C’est la chadda.
+- une question | C’est un signe sur la lettre.
+= Un petit rond.
+
+? 2 retenir | Que fait la chadda ?
++ elle double la lettre
+- elle l’efface | Elle la renforce.
+- elle allonge la voyelle | C’est la voyelle longue.
+- elle change le mot en pluriel | Elle double le son.
+= بَّ : bba.
+
+? 2 longues | Comment lit-on بُو ?
++ boû, long
+- bou, bref | C’est بُ
+- bâ | C’est بَا
+- bî | C’est بِي
+= Le و allonge.
+
+? 2 tanwin | Comment lit-on بَيْتٌ ?
++ baytoun
+- baytan | C’est بَيْتًا
+- baytin | C’est بَيْتٍ
+- bayt al | Il n’y a pas d’article.
+= ـٌ : oun.
+
+? 2 mots | Que veut dire سَلَام ?
++ paix
+- maître | C’est مُعَلِّم
+- porte | C’est بَاب
+- eau | C’est مَاء
+= On le dit pour saluer.
+
+? 2 longues | Quelle lettre allonge le son « i » ?
++ ي
+- ا | Il allonge « a ».
+- و | Il allonge « ou ».
+- ب | C’est une consonne.
+= بِي : bî.
+
+? 3 pieges | كَتَبَ et كَاتَبَ ont-ils le même sens ?
++ non, la voyelle longue change le sens
+- oui, c’est le même mot | L’alif change tout.
+- oui, l’alif est décoratif | L’alif change tout.
+- non, l’un est en français | Les deux sont arabes.
+= Il a écrit ; il a correspondu avec.
+
+? 3 pieges | Dans مُعَلِّم, pourquoi entend-on deux « l » ?
++ il y a une chadda sur le ل
+- il y a deux ل écrits | Il n’y en a qu’un.
+- il y a un tanwin | Il est à la fin d’un mot.
+- c’est une erreur | C’est la chadda.
+= mou‘allim.
+
+@chapitre saluer | Saluer et se présenter | fiches/sixieme-arabe-classique/saluer-presenter.html | fiches/sixieme-arabe-classique/saluer-presenter.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formules | Les formules | 1. Les formules
+@notion pronoms | Les pronoms | 2. Les pronoms
+@notion dialogue | Un dialogue | 3. Dialogue
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment dit-on « merci » ?
++ شُكْرًا
+- عَفْوًا | C’est « de rien ».
+- مَعَ السَّلَامَةِ | C’est « au revoir ».
+- مِنْ فَضْلِكَ | C’est « s’il te plaît ».
+= On répond عَفْوًا
+
+? 1 retenir | Que veut dire السَّلَامُ عَلَيْكُمْ ?
++ la paix sur vous
+- au revoir | C’est مَعَ السَّلَامَةِ
+- merci beaucoup | C’est شُكْرًا
+- quel est ton nom ? | C’est مَا اسْمُكَ؟
+= La salutation la plus courante.
+
+? 1 formules | Que dit-on le matin ?
++ صَبَاحُ الْخَيْرِ
+- مَسَاءُ الْخَيْرِ | C’est pour le soir.
+- مَعَ السَّلَامَةِ | C’est pour partir.
+- شُكْرًا | C’est « merci ».
+= صَبَاحٌ : matin.
+
+? 1 pronoms | Que veut dire أَنَا ?
++ je
+- il | C’est هُوَ
+- elle | C’est هِيَ
+- nous | C’est نَحْنُ
+= On parle de soi.
+
+? 2 retenir | Comment demande-t-on son nom à une fille ?
++ مَا اسْمُكِ؟
+- مَا اسْمُكَ؟ | C’est à un garçon.
+- مَنْ هُوَ؟ | C’est « qui est-il ? »
+- كَيْفَ حَالُكَ؟ | C’est « comment vas-tu ? »
+= Une seule voyelle change.
+
+? 2 formules | On vous dit : كَيْفَ حَالُكَ؟ Que répondre ?
++ بِخَيْرٍ، شُكْرًا
+- اِسْمِي عُمَرُ | On ne demande pas le nom.
+- مَعَ السَّلَامَةِ | C’est « au revoir ».
+- أَنَا مِنَ السِّنِغَالِ | On ne demande pas l’origine.
+= Bien, merci.
+
+? 2 dialogue | Que veut dire اِسْمِي فَاطِمَةُ ?
++ Je m’appelle Fatima.
+- Elle est Fatima. | اِسْمِي : mon nom.
+- Où est Fatima ? | اِسْمِي : mon nom.
+- Bonjour, Fatima. | اِسْمِي : mon nom.
+= اِسْمٌ : nom.
+
+? 2 pronoms | Quel pronom veut dire « nous » ?
++ نَحْنُ
+- هُمْ | C’est « ils ».
+- أَنْتُمْ | C’est « vous ».
+- هِيَ | C’est « elle ».
+= نَحْنُ تَلَامِيذُ
+
+? 2 dialogue | Quand dit-on أَهْلًا وَسَهْلًا ?
++ pour souhaiter la bienvenue
+- pour dire au revoir | C’est مَعَ السَّلَامَةِ
+- pour s’excuser | Ce n’est pas le sens.
+- pour compter | Ce n’est pas un nombre.
+= Bienvenue !
+
+? 2 formules | Comment dit-on « au revoir » ?
++ مَعَ السَّلَامَةِ
+- مَسَاءُ الْخَيْرِ | C’est « bonsoir ».
+- مِنْ فَضْلِكَ | C’est « s’il te plaît ».
+- عَفْوًا | C’est « de rien ».
+= Avec la paix.
+
+? 3 pieges | Vous parlez à Awa. Quel mot choisir pour « tu » ?
++ أَنْتِ
+- أَنْتَ | C’est pour un garçon.
+- هُوَ | C’est « il ».
+- أَنَا | C’est « je ».
+= Kasra pour une fille.
+
+? 3 pieges | Comment une fille dit-elle « Je suis élève » ?
++ أَنَا تِلْمِيذَةٌ
+- أَنَا تِلْمِيذٌ | C’est pour un garçon.
+- هِيَ تِلْمِيذَةٌ | C’est « elle est élève ».
+- أَنَا فِي تِلْمِيذَةٌ | On n’ajoute rien pour « suis ».
+= Pas de mot pour « suis ».
+
+@chapitre classe | La classe et la maison | fiches/sixieme-arabe-classique/classe-maison.html | fiches/sixieme-arabe-classique/classe-maison.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion en | En classe | 1. En classe
+@notion famille | La famille | 2. La famille
+@notion possession | Dire à qui c’est | 3. Dire à qui c’est
+@notion texte | Un petit texte | 4. Petit texte
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 en | Que veut dire قَلَمٌ ?
++ stylo
+- livre | C’est كِتَابٌ
+- cahier | C’est دَفْتَرٌ
+- règle | C’est مِسْطَرَةٌ
+= On écrit avec.
+
+? 1 famille | Que veut dire أُمٌّ ?
++ mère
+- père | C’est أَبٌ
+- sœur | C’est أُخْتٌ
+- fille | C’est بِنْتٌ
+= أَبٌ وَأُمٌّ
+
+? 1 retenir | Que demande-t-on avec مَا هَذَا؟
++ ce que c’est
+- qui c’est | C’est مَنْ هَذَا؟
+- où c’est | C’est أَيْنَ
+- combien c’est | C’est كَمْ
+= Pour une chose.
+
+? 1 en | Que veut dire مَدْرَسَةٌ ?
++ école
+- maison | C’est بَيْتٌ
+- bureau | C’est مَكْتَبٌ
+- cartable | C’est مِحْفَظَةٌ
+= On y apprend.
+
+? 2 possession | Que veut dire كِتَابِي ?
++ mon livre
+- ton livre | C’est كِتَابُكَ
+- son livre | C’est كِتَابُهُ
+- le livre | C’est الْكِتَابُ
+= ـِي : mon.
+
+? 2 retenir | Quel mot utilise-t-on pour montrer مِسْطَرَةٌ (une règle) ?
++ هَذِهِ
+- هَذَا | Le mot est féminin.
+- هُوَ | C’est « il ».
+- مَنْ | C’est « qui ».
+= Le mot finit par ة
+
+? 2 famille | Comment dit-on « frère » ?
++ أَخٌ
+- أُخْتٌ | C’est « sœur ».
+- اِبْنٌ | C’est « fils ».
+- جَدٌّ | C’est « grand-père ».
+= أَخٌ وَأُخْتٌ
+
+? 2 texte | Traduisez : كِتَابِي عَلَى الْمَكْتَبِ
++ Mon livre est sur le bureau.
+- Mon livre est sous le bureau. | عَلَى : sur.
+- Ton livre est sur le bureau. | كِتَابِي : mon livre.
+- Mon cahier est sur le bureau. | كِتَابٌ : livre.
+= مَكْتَبٌ : bureau.
+
+? 2 texte | Dans الْمُعَلِّمُ أَمَامَ السَّبُّورَةِ, où est le maître ?
++ devant le tableau
+- derrière le tableau | أَمَامَ : devant.
+- dans la cour | السَّبُّورَةِ : le tableau.
+- sur le bureau | السَّبُّورَةِ : le tableau.
+= أَمَامَ : devant.
+
+? 2 possession | Que veut dire كِتَابُهَا ?
++ son livre, à elle
+- son livre, à lui | C’est كِتَابُهُ
+- mon livre | C’est كِتَابِي
+- ton livre | C’est كِتَابُكَ
+= ـهَا : à elle.
+
+? 3 pieges | Comment dit-on « mon école » ?
++ مَدْرَسَتِي
+- مَدْرَسَةِي | Le ة devient ت
+- الْمَدْرَسَتِي | Pas d’article avec « mon ».
+- مَدْرَسِي | Il manque le ت
+= ة devient ت devant le possessif.
+
+? 3 pieges | Quelle forme est correcte pour « le livre » ?
++ الْكِتَابُ
+- الْكِتَابٌ | Pas de tanwin avec l’article.
+- كِتَابُ الْ | L’article est devant.
+- الْكِتَابًا | Pas de tanwin avec l’article.
+= Article ou tanwin, pas les deux.
+
+@chapitre nombres | Les nombres, les jours, les couleurs | fiches/sixieme-arabe-classique/nombres-jours.html | fiches/sixieme-arabe-classique/nombres-jours.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion dix | De 1 à 10 | 1. De 1 à 10
+@notion jours | Les jours | 2. Les jours
+@notion couleurs | Les couleurs | 3. Les couleurs
+@notion phrases | Des phrases | 4. Des phrases
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 dix | Que veut dire وَاحِدٌ ?
+N 1
+= ١
+
+? 1 dix | Que veut dire عَشَرَةٌ ?
+N 10
+= ١٠
+
+? 1 jours | Quel jour est الْجُمُعَةُ ?
++ vendredi
+- samedi | C’est السَّبْتُ
+- jeudi | C’est الْخَمِيسُ
+- dimanche | C’est الْأَحَدُ
+= Àjjuma, en wolof.
+
+? 1 retenir | Que veut dire الْيَوْمَ ?
++ aujourd’hui
+- demain | C’est غَدًا
+- hier | C’est أَمْسِ
+- combien | C’est كَمْ
+= يَوْمٌ : jour.
+
+? 2 dix | Quel nombre s’écrit ٤ ?
+N 4
+= أَرْبَعَةٌ
+
+? 2 dix | Quel nombre s’écrit ٦ ?
+N 6
+= سِتَّةٌ
+
+? 2 couleurs | Que veut dire أَزْرَقُ ?
++ bleu
+- vert | C’est أَخْضَرُ
+- rouge | C’est أَحْمَرُ
+- jaune | C’est أَصْفَرُ
+= قَلَمٌ أَزْرَقُ
+
+? 2 couleurs | Quel est le féminin de أَحْمَرُ (rouge) ?
++ حَمْرَاءُ
+- أَحْمَرَةٌ | Les couleurs ont un féminin spécial.
+- خَضْرَاءُ | C’est « verte ».
+- بَيْضَاءُ | C’est « blanche ».
+= سَيَّارَةٌ حَمْرَاءُ
+
+? 2 jours | Quel jour est الْأَحَدُ ?
++ dimanche
+- lundi | C’est الِاثْنَيْنِ
+- mercredi | C’est الْأَرْبِعَاءُ
+- samedi | C’est السَّبْتُ
+= « Le premier ».
+
+? 2 phrases | Traduisez : قَلَمٌ أَزْرَقُ
++ un stylo bleu
+- un livre bleu | قَلَمٌ : stylo.
+- un stylo rouge | أَزْرَقُ : bleu.
+- le stylo est cassé | أَزْرَقُ est une couleur.
+= La couleur suit le nom.
+
+? 3 pieges | Le signe ٥ veut dire :
++ cinq
+- zéro | Le zéro est un point : ٠
+- huit | C’est ٨
+- neuf | C’est ٩
+= Il ressemble à notre zéro.
+
+? 3 pieges | Comment dit-on « une voiture blanche » ?
++ سَيَّارَةٌ بَيْضَاءُ
+- سَيَّارَةٌ أَبْيَضُ | La couleur doit être au féminin.
+- بَيْضَاءُ سَيَّارَةٌ | La couleur suit le nom.
+- سَيَّارَةٌ سَوْدَاءُ | C’est « noire ».
+= Nom féminin, couleur au féminin.

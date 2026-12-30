@@ -1,0 +1,342 @@
+# Quiz de la page simulation/ – Sixième, EPS. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id sixieme-eps
+@classe Sixième
+@matiere EPS
+
+@chapitre decouvrir | Découvrir l’EPS | fiches/sixieme-eps/decouvrir-eps.html | fiches/sixieme-eps/decouvrir-eps.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion deroulement | Une séance | 1. Déroulement
+@notion echauffement | L’échauffement | 2. L’échauffement
+@notion coeur | Le cœur | 3. Le cœur
+@notion chaleur | Par forte chaleur | 4. Par forte chaleur
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Que veut dire EPS ?
++ éducation physique et sportive
+- école pour les sportifs | C’est une matière pour tous.
+- étude des plantes du Sénégal | C’est la matière du sport.
+- exercice pour chanter | C’est la matière du sport.
+= Bouger, apprendre, coopérer.
+
+? 1 retenir | Que boit-on pendant le sport ?
++ de l’eau
+- du soda | Il est trop sucré.
+- du café | Il ne convient pas.
+- rien | Le corps perd de l’eau.
+= Souvent, par petites gorgées.
+
+? 1 deroulement | Par quoi commence une séance ?
++ l’échauffement
+- le match | On prépare d’abord son corps.
+- le retour au calme | C’est à la fin.
+- la douche | C’est après.
+= Puis l’apprentissage et le jeu.
+
+? 1 retenir | Un camarade court moins vite que vous. Que faire ?
++ l’encourager
+- se moquer | On le blesse.
+- le pousser | C’est dangereux.
+- l’exclure | Tout le monde joue.
+= Chacun progresse à son rythme.
+
+? 2 coeur | Vous comptez 22 battements en 15 secondes. Combien par minute ?
+N 88
+= \(22 \times 4\).
+
+? 2 echauffement | À quoi sert l’échauffement ?
++ à préparer le cœur et les muscles
+- à se fatiguer | On reste en forme pour la suite.
+- à gagner le match | Le but est de se préparer.
+- à avoir faim | Le but est de se préparer.
+= Et à éviter les blessures.
+
+? 2 chaleur | Quand faut-il faire du sport s’il fait très chaud ?
++ tôt le matin
+- à midi | Le soleil est trop fort.
+- à 15 heures en plein soleil | C’est trop chaud.
+- jamais dans l’année | On choisit un bon moment.
+= Avec de l’eau et de l’ombre.
+
+? 2 chaleur | Vous avez des vertiges en courant au soleil. Que faire ?
++ s’arrêter, aller à l’ombre et prévenir
+- accélérer | C’est dangereux.
+- ne rien dire | Le professeur doit savoir.
+- s’éloigner seul | On peut tomber.
+= C’est un signe de coup de chaleur.
+
+? 2 echauffement | Dans quel ordre s’échauffe-t-on souvent ?
++ course lente, articulations, accélérations
+- accélérations, course lente, repos | On commence doucement.
+- match, course, repos | On commence doucement.
+- repos, sprint, match | On commence doucement.
+= Du plus doux au plus rapide.
+
+? 2 deroulement | Que fait-on à la fin ?
++ le retour au calme
+- un sprint | Le corps doit se calmer.
+- un nouveau match | La séance est finie.
+- on crie | On se calme.
+= Marcher, respirer, boire.
+
+? 3 pieges | Vous sortez de table après un gros repas. Est-ce le bon moment pour courir ?
++ non, il faut attendre la digestion
+- oui, on a plus de force | On risque un mal de ventre.
+- oui, si on court vite | C’est pire.
+- oui, tout de suite | On risque un mal de ventre.
+= Le corps est occupé à digérer.
+
+? 3 coeur | Votre pouls est de 80 au repos et de 140 après la course. De combien a-t-il augmenté ?
+N 60
+= \(140 - 80\).
+
+@chapitre courir | Courir | fiches/sixieme-eps/courir.html | fiches/sixieme-eps/courir.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion bien | Bien courir | 1. Bien courir
+@notion relais | Le relais | 2. Le relais
+@notion endurance | Gérer l’endurance | 3. Gérer l’endurance
+@notion progres | Suivre ses progrès | 4. Suivre ses progrès
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Une course de 30 m est une course :
++ de vitesse
+- d’endurance | Elle est très courte.
+- de haies | Il n’y a pas d’obstacle.
+- de relais toujours | On peut courir seul.
+= Courte et rapide.
+
+? 1 retenir | Que peut-on faire quand on court en endurance à la bonne allure ?
++ parler
+- chanter très fort | On manquerait de souffle.
+- fermer les yeux | C’est dangereux.
+- dormir | On court.
+= Si l’on ne peut plus parler, on va trop vite.
+
+? 1 bien | En vitesse, comment sont les genoux ?
++ hauts
+- raides | On n’avance pas bien.
+- pliés au sol | On court debout.
+- immobiles | On n’avance pas.
+= Les bras aident aussi.
+
+? 1 relais | Que se passe-t-on au relais ?
++ le témoin
+- le ballon | C’est un petit bâton.
+- le sifflet | C’est un petit bâton.
+- le maillot | C’est un petit bâton.
+= Il ne doit pas tomber.
+
+? 2 progres | En octobre : 900 m en 6 minutes. En avril : 1 100 m. Combien de mètres en plus ?
+N 200
+= \(1\,100 - 900\).
+
+? 2 retenir | Vous courez 30 m en 6 s. Quelle est votre vitesse, en mètres par seconde ?
+N 5
+= \(30 \div 6\).
+
+? 2 relais | Que fait le receveur ?
++ il part en courant et tend la main
+- il attend assis | On perd du temps.
+- il court vers le donneur | Il court dans le sens de la course.
+- il ferme la main | Il ne peut pas prendre le témoin.
+= On passe le témoin en courant.
+
+? 2 endurance | Comment commence-t-on une course longue ?
++ lentement
+- à fond | On s’épuise.
+- en sautant | On se fatigue.
+- en marche arrière | On va vers l’avant.
+= On accélère à la fin si l’on peut.
+
+? 2 progres | 30 m en 5,9 s, puis en 5,4 s. Que peut-on dire ?
++ on est devenu plus rapide
+- on est devenu plus lent | Moins de temps, plus de vitesse.
+- la distance a changé | C’est toujours 30 m.
+- rien | Le temps a baissé.
+= Moins de temps pour la même distance.
+
+? 2 bien | Où regarde-t-on en courant ?
++ loin devant
+- ses pieds | On se déséquilibre.
+- derrière | On ralentit.
+- le sol à droite | On dévie.
+= Le corps reste droit.
+
+? 3 pieges | Un élève ralentit deux mètres avant la ligne. Que lui conseiller ?
++ courir jusqu’à dépasser la ligne
+- s’arrêter plus tôt | Il perd encore du temps.
+- sauter | On perd de la vitesse.
+- regarder ses adversaires | On ralentit.
+= On vise un point plus loin.
+
+? 3 endurance | On court 6 min, puis 8, puis 10 à chaque séance. Combien à la séance suivante, si l’on continue ainsi ?
+N 12
+= On ajoute 2 minutes à chaque fois.
+
+@chapitre sauter | Sauter et lancer | fiches/sixieme-eps/sauter-lancer.html | fiches/sixieme-eps/sauter-lancer.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion longueur | Le saut en longueur | 1. Le saut en longueur
+@notion balle | Lancer une petite balle | 2. Lancer une petite balle
+@notion mesurer | Mesurer | 3. Mesurer
+@notion securite | La sécurité | 4. Sécurité
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Que fait-on avant de sauter en longueur ?
++ une course d’élan
+- une sieste | On prend de la vitesse.
+- un salut | On prend de la vitesse.
+- un saut à la corde | On prend de la vitesse.
+= Plus on va vite, plus on va loin.
+
+? 1 securite | Que fait-on du sable avant les sauts ?
++ on le retourne et on enlève les cailloux
+- on le mouille pour le durcir | On se fait mal.
+- on le vide | On a besoin de lui.
+- rien | Un caillou peut blesser.
+= Il doit être mou.
+
+? 1 securite | Peut-on lancer si un camarade ramasse une balle devant ?
++ non, on attend
+- oui, doucement | On peut le blesser.
+- oui, au-dessus de lui | On peut le blesser.
+- oui, s’il court vite | On peut le blesser.
+= On lance au signal seulement.
+
+? 1 longueur | Sur combien de pieds retombe-t-on en longueur ?
+N 2
+= On part sur un pied, on arrive sur deux.
+
+? 2 mesurer | Essais : 3,10 m valable, 3,42 m mordu, 3,25 m valable. Quel est le résultat, en mètres ?
+N 3,25
+= L’essai mordu ne compte pas.
+
+? 2 mesurer | Que veut dire « mordre » ?
++ dépasser la planche avec le pied
+- tomber | On parle de la planche.
+- crier | On parle de la planche.
+- sauter trop haut | On parle de la planche.
+= L’essai est nul.
+
+? 2 balle | Un droitier lance. Quel pied met-il devant ?
++ le gauche
+- le droit | Le corps ne tourne pas bien.
+- les deux ensemble | On perd l’élan.
+- aucun | On garde un appui.
+= Le pied opposé au bras.
+
+? 2 balle | Dans quelle direction lance-t-on pour aller loin ?
++ vers le haut et l’avant
+- vers le sol | La balle s’arrête vite.
+- tout droit vers le ciel | Elle retombe près de vous.
+- derrière soi | C’est dangereux.
+= Une belle courbe.
+
+? 2 longueur | Quel est le bon ordre ?
++ élan, impulsion, vol, réception
+- vol, élan, réception, impulsion | On commence par l’élan.
+- réception, vol, impulsion, élan | C’est à l’envers.
+- impulsion, élan, réception, vol | On commence par l’élan.
+= Quatre phases.
+
+? 2 retenir | Au saut en hauteur, que doit-on franchir ?
++ une barre ou un élastique
+- un bac à sable | C’est la longueur.
+- une haie en courant | C’est la course de haies.
+- une ligne au sol | C’est la longueur.
+= Sans la faire tomber.
+
+? 3 pieges | Un élève retombe et pose les mains loin derrière lui. Quel est l’effet ?
++ son saut mesure moins
+- son saut mesure plus | On mesure à la trace la plus proche.
+- rien ne change | On mesure à la trace la plus proche.
+- l’essai est doublé | Il ne compte qu’une fois.
+= On bascule vers l’avant.
+
+? 3 pieges | Un élève fait de tout petits pas juste avant la planche. Que perd-il ?
++ de la vitesse
+- du poids | Il perd son élan.
+- du sable | Il perd son élan.
+- rien | Il perd son élan.
+= On règle sa marque de départ.
+
+@chapitre jeux | Les jeux collectifs | fiches/sixieme-eps/jeux-collectifs.html | fiches/sixieme-eps/jeux-collectifs.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion quatre | Quatre sports | 1. Quatre sports
+@notion attaquer | Attaquer, défendre | 2. Attaquer, défendre
+@notion progresser | Des jeux pour progresser | 3. Des jeux pour progresser
+@notion tournoi | Un petit tournoi | 4. Organiser un petit tournoi
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 quatre | Combien de joueurs a une équipe de football sur le terrain ?
+N 11
+= Avec le gardien.
+
+? 1 quatre | Au basket, où faut-il mettre le ballon ?
++ dans le panier
+- dans un but | C’est le football ou le handball.
+- au sol adverse | C’est le volley.
+- derrière une ligne | C’est un autre jeu.
+= Un anneau en hauteur.
+
+? 1 quatre | Au football, qui peut prendre le ballon avec les mains ?
++ le gardien, dans sa surface
+- tous les joueurs | C’est interdit.
+- le capitaine | Il est comme les autres.
+- personne | Le gardien le peut.
+= Les autres jouent sans les mains.
+
+? 1 retenir | Que veut dire « fair-play » ?
++ jouer en respectant les règles et les autres
+- gagner à tout prix | Le respect passe avant.
+- jouer seul | On joue en équipe.
+- jouer très fort | Il s’agit de respect.
+= On serre la main à la fin.
+
+? 2 quatre | Combien de joueurs a une équipe de volley sur le terrain ?
+N 6
+= On tourne quand on reprend le service à l’adversaire.
+
+? 2 quatre | Au volley, combien de touches une équipe a-t-elle au plus ?
+N 3
+= Puis le ballon doit passer le filet.
+
+? 2 quatre | Au handball, combien de pas peut-on faire au plus avec le ballon en main ?
+N 3
+= Après, on dribble, on passe ou on tire.
+
+? 2 attaquer | Votre équipe perd le ballon. Que faire ?
++ se replacer pour défendre
+- s’asseoir | Le jeu continue.
+- discuter avec l’arbitre | Le jeu continue.
+- quitter le terrain | Le jeu continue.
+= Entre l’adversaire et le but.
+
+? 2 tournoi | Victoire : 3 points ; nul : 1 ; défaite : 0. Une équipe a 2 victoires et 1 nul. Combien de points ?
+N 7
+= \(2 \times 3 + 1\).
+
+? 2 progresser | Lequel est un jeu traditionnel du Sénégal ?
++ langa-buri
+- le base-ball | Il vient d’Amérique.
+- le hockey sur glace | Il se joue sur la glace.
+- le rugby | Il vient d’Angleterre.
+= Un jeu de poursuite.
+
+? 3 tournoi | Quatre équipes se rencontrent toutes une fois. Combien de matchs faut-il ?
+N 6
+= \(4 \times 3 \div 2\).
+
+? 3 pieges | L’arbitre siffle une faute contre vous et vous n’êtes pas d’accord. Que faire ?
++ accepter la décision et continuer
+- crier sur lui | On risque une sanction.
+- quitter le match | On abandonne son équipe.
+- pousser l’adversaire | C’est une faute de plus.
+= Le capitaine peut poser une question calmement.

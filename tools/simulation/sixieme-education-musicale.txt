@@ -1,0 +1,363 @@
+# Quiz de la page simulation/ – Sixième, éducation musicale. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id sixieme-musique
+@classe Sixième
+@matiere Éducation musicale
+
+@chapitre sons | La musique et les sons | fiches/sixieme-education-musicale/musique-sons.html | fiches/sixieme-education-musicale/musique-sons.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion qualites | Quatre qualités | 1. Quatre qualités
+@notion sert | À quoi sert la musique ? | 2. À quoi sert la musique ?
+@notion juste | Chanter juste | 3. Chanter juste
+@notion jeux | Jeux d’écoute | 4. Jeux d’écoute
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quel est le premier instrument de musique ?
++ la voix
+- le piano | Il est récent.
+- la guitare | Elle est plus récente.
+- la radio | Ce n’est pas un instrument.
+= Chacun en a une.
+
+? 1 qualites | Un son grave est :
++ bas, comme un gros tambour
+- haut, comme un sifflet | C’est un son aigu.
+- toujours fort | C’est l’intensité.
+- toujours triste | La hauteur n’est pas une humeur.
+= Contraire : aigu.
+
+? 1 qualites | Un murmure est un son :
++ doux
+- fort | On l’entend à peine.
+- très long | On parle ici de sa force.
+- mécanique | C’est une voix.
+= C’est l’intensité.
+
+? 1 sert | Que chante une mère pour endormir son bébé ?
++ une berceuse
+- un hymne | Il est solennel.
+- un chant de lutte | Il encourage.
+- un chant de travail | Il rythme le travail.
+= Douce et lente.
+
+? 2 qualites | Quelle qualité dit si un son est long ou court ?
++ la durée
+- la hauteur | Aigu ou grave.
+- l’intensité | Fort ou doux.
+- le timbre | Qui ou quoi.
+= Un clap est court.
+
+? 2 qualites | Quelle qualité permet de distinguer la kora de la flûte ?
++ le timbre
+- la durée | Les deux peuvent jouer longtemps.
+- l’intensité | Les deux peuvent jouer doucement.
+- la vitesse | Les deux peuvent jouer vite.
+= La « couleur » du son.
+
+? 2 sert | Comment appelle-t-on les chants et poèmes du lutteur sénégalais ?
++ le bàkk
+- le ngalakh | C’est un dessert.
+- le sothiou | Il nettoie les dents.
+- le louma | C’est un marché.
+= Il se présente et se donne du courage.
+
+? 2 juste | Quand le chœur commence-t-il ?
++ au signe du chef
+- quand chacun veut | On ne serait pas ensemble.
+- quand le public parle | On suit le chef.
+- après la fin | On suit le chef.
+= Tous ensemble.
+
+? 2 retenir | Un bruit peut-il devenir de la musique ?
++ oui, si on l’organise
+- non, jamais | Des musiciens jouent avec des bruits.
+- oui, s’il est très fort | La force ne suffit pas.
+- non, c’est interdit | On peut créer librement.
+= Frapper une calebasse en rythme, par exemple.
+
+? 2 jeux | Comment imiter la pluie avec le corps ?
++ en tapotant du bout des doigts
+- en restant immobile | On n’entend rien.
+- en criant | La pluie est légère.
+- en sautant très fort | Ce serait plutôt le tonnerre.
+= De plus en plus vite pour l’averse.
+
+? 3 pieges | Un moustique fait un son aigu. Est-ce un son fort ?
++ non, il est aigu mais faible
+- oui, aigu veut dire fort | Ce sont deux qualités.
+- oui, il fait trembler les murs | On l’entend à peine.
+- non, il est grave | Il est aigu.
+= Hauteur ≠ intensité.
+
+? 3 juste | Un élève n’entend plus les autres quand il chante. Que doit-il faire ?
++ chanter moins fort et écouter
+- chanter plus fort | Il les couvre encore plus.
+- se boucher les oreilles | Il n’entend plus rien.
+- changer de chanson | On chante ensemble.
+= Un chœur s’écoute.
+
+@chapitre instruments | Les instruments | fiches/sixieme-education-musicale/instruments.html | fiches/sixieme-education-musicale/instruments.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion classer | Classer | 1. Classer
+@notion portraits | Portraits | 2. Portraits
+@notion musiciens | Des musiciens | 3. Musiciens
+@notion maracas | Un maracas | 4. Fabriquer un maracas
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment joue-t-on d’un instrument à vent ?
++ on souffle
+- on frappe | C’est une percussion.
+- on pince | C’est à cordes.
+- on frotte | C’est à cordes.
+= Flûte, trompette.
+
+? 1 classer | Dans quelle famille est la kora ?
++ les cordes
+- les vents | On ne souffle pas.
+- les percussions | On pince les cordes.
+- aucune | Elle est à cordes.
+= Des cordes pincées.
+
+? 1 classer | Lequel est une percussion ?
++ le djembé
+- le violon | Il a des cordes.
+- la flûte | On souffle.
+- la guitare | Elle a des cordes.
+= On le frappe avec les mains.
+
+? 1 classer | Lequel est un instrument à vent ?
++ la flûte peule
+- le tama | On le frappe.
+- le xalam | On pince ses cordes.
+- le balafon | On frappe ses lames.
+= On souffle dedans.
+
+? 2 portraits | Combien de cordes a la kora le plus souvent ?
+N 21
+= Tendues le long d’un grand manche.
+
+? 2 portraits | Comment change-t-on la hauteur du tama ?
++ en serrant les cordes sous le bras
+- en le mouillant | On serre les cordes.
+- en soufflant | C’est un tambour.
+- en changeant de peau | On serre les cordes.
+= Il semble parler.
+
+? 2 classer | Comment joue-t-on du violon ?
++ on frotte les cordes avec un archet
+- on souffle | Il a des cordes.
+- on le frappe | On utilise un archet.
+- on le secoue | On utilise un archet.
+= Comme le riti.
+
+? 2 musiciens | Qui était un grand maître tambour ?
++ Doudou Ndiaye Rose
+- Soundioulou Cissokho | Il jouait de la kora.
+- Yandé Codou Sène | C’était une chanteuse.
+- Baaba Maal | C’est un chanteur.
+= Il est connu dans le monde entier.
+
+? 2 musiciens | Quel instrument jouait Lalo Kéba Dramé ?
++ la kora
+- la batterie | Il jouait de la kora.
+- la trompette | Il jouait de la kora.
+- le piano | Il jouait de la kora.
+= Un grand nom de l’instrument.
+
+? 2 maracas | Que met-on dans un maracas ?
++ des graines
+- de l’eau | Il ne sonnerait pas bien.
+- de l’air seulement | On n’entendrait rien.
+- du papier | Le son serait trop faible.
+= On le secoue.
+
+? 3 pieges | Le balafon joue des notes, comme un piano. Dans quelle famille est-il ?
++ les percussions, car on frappe ses lames
+- les cordes | Il n’en a pas.
+- les vents | On ne souffle pas.
+- aucune | On le frappe.
+= Une percussion peut jouer une mélodie.
+
+? 3 classer | Vous découvrez un instrument inconnu avec une corde et un archet. Où le classer ?
++ cordes frottées
+- cordes pincées | On utiliserait les doigts.
+- vents | Il a une corde.
+- percussions | On ne le frappe pas.
+= On regarde comment on produit le son.
+
+@chapitre pulsation | La pulsation et le rythme | fiches/sixieme-education-musicale/pulsation-rythme.html | fiches/sixieme-education-musicale/pulsation-rythme.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion figures | Les figures | 1. Les figures
+@notion lire | Lire un rythme | 2. Lire un rythme
+@notion corps | Percussions du corps | 3. Percussions du corps
+@notion plusieurs | À plusieurs | 4. À plusieurs
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | La pulsation ressemble :
++ à la marche
+- à un cri | Elle est régulière.
+- à la pluie au hasard | Elle est régulière.
+- à un silence | On la sent battre.
+= Un battement régulier.
+
+? 1 figures | Combien de temps dure une noire ?
+N 1
+= « ta ».
+
+? 1 retenir | Le tempo est :
++ la vitesse de la musique
+- la force du son | C’est l’intensité.
+- le nom de l’instrument | C’est la vitesse.
+- la dernière note | C’est la vitesse.
+= Lent, modéré, rapide.
+
+? 1 corps | Quel son est le plus grave ?
++ frapper le sol du pied
+- claquer des doigts | C’est léger et aigu.
+- taper dans ses mains | C’est plus clair.
+- siffler | C’est aigu.
+= Le corps est une percussion.
+
+? 2 figures | Combien de temps durent une blanche et une noire ensemble ?
+N 3
+= \(2 + 1\).
+
+? 2 figures | Une croche dure :
++ un demi-temps
+- deux temps | C’est la blanche.
+- un temps | C’est la noire.
+- quatre temps | C’est la ronde.
+= Deux croches font un temps.
+
+? 2 lire | Une mesure à 4 temps a une blanche et une noire. Combien de temps manque-t-il ?
+N 1
+= \(4 - 2 - 1\).
+
+? 2 lire | Que veut dire le soupir ?
++ un temps de silence
+- un temps très fort | C’est un silence.
+- la fin du morceau | On continue après.
+- une note aigüe | C’est un silence.
+= On compte sans jouer.
+
+? 2 retenir | « Pied, mains, pied, mains », répété sans cesse, est :
++ un ostinato
+- une gamme | Ce sont des notes dans l’ordre.
+- un solo de flûte | Il n’y a pas de flûte.
+- un silence | On frappe.
+= Un motif répété.
+
+? 2 plusieurs | Pourquoi écouter les autres quand on joue à plusieurs ?
++ pour rester ensemble
+- pour jouer plus fort | Le but est l’ensemble.
+- pour finir avant eux | On finit ensemble.
+- pour les copier | Chacun a sa partie.
+= Comme dans un groupe de sabar.
+
+? 3 pieges | Un élève joue pendant le soupir. Quel est l’effet ?
++ le rythme n’est plus le même
+- rien ne change | Le silence fait partie du rythme.
+- c’est plus joli, toujours | Il ne respecte pas la partition.
+- la musique s’arrête | Elle continue, mais faussement.
+= On compte aussi les silences.
+
+? 3 lire | Combien de noires faut-il pour remplir 2 mesures à 4 temps ?
+N 8
+= \(2 \times 4\).
+
+@chapitre notes | Les notes et la portée | fiches/sixieme-education-musicale/notes-portee.html | fiches/sixieme-education-musicale/notes-portee.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion gamme | La gamme de do | 1. La gamme de do
+@notion retrouver | S’y retrouver | 2. S’y retrouver
+@notion main | Un signe avec la main | 3. Un signe avec la main
+@notion noms | D’où viennent les noms ? | 4. D’où viennent les noms ?
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Quelle est la première note de la gamme de do ?
++ do
+- si | C’est la septième.
+- la | C’est la sixième.
+- sol | C’est la cinquième.
+= Do, ré, mi, fa, sol, la, si.
+
+? 1 retenir | Quelle note vient juste après « sol » ?
++ la
+- fa | Elle vient avant sol.
+- si | Elle vient après la.
+- mi | Elle vient avant fa.
+= Sol, la, si.
+
+? 1 retenir | Sur quoi écrit-on les notes ?
++ sur une portée
+- sur une carte | C’est en géographie.
+- sur une frise | C’est en histoire.
+- sur un tableau de prix | On utilise une portée.
+= Cinq lignes.
+
+? 1 main | La mélodie monte. Que fait la main ?
++ elle se lève
+- elle descend | C’est quand la mélodie descend.
+- elle se ferme | Elle montre la hauteur.
+- rien | Elle montre la hauteur.
+= Elle suit la hauteur.
+
+? 2 retenir | Combien d’interlignes a une portée ?
+N 4
+= Les espaces entre les cinq lignes.
+
+? 2 gamme | Sur quelle ligne est la note mi, avec la clé de sol ?
++ la 1re
+- la 2e | C’est le sol.
+- la 3e | C’est le si.
+- la 5e | C’est le fa.
+= Tout en bas.
+
+? 2 retrouver | Quelle note est dans le premier interligne ?
++ fa
+- mi | Elle est sur la 1re ligne.
+- la | Elle est dans le 2e interligne.
+- do | Elle est dans le 3e interligne.
+= Fa, la, do, mi.
+
+? 2 noms | En anglais, quelle lettre veut dire « do » ?
++ C
+- D | C’est ré.
+- A | C’est la.
+- G | C’est sol.
+= C, D, E, F, G, A, B.
+
+? 2 noms | Qui a donné leurs noms aux notes, au XIe siècle ?
++ Guido d’Arezzo
+- Mozart | Il est du XVIIIe siècle.
+- Gutenberg | Il a mis au point l’imprimerie.
+- Ibn Battuta | C’est un voyageur.
+= Un moine italien.
+
+? 2 main | Do, ré, mi, ré, do : que fait la mélodie ?
++ elle monte puis descend
+- elle descend puis monte | Elle commence par monter.
+- elle monte seulement | Elle revient à do.
+- elle ne bouge pas | Les notes changent.
+= Comme une petite colline.
+
+? 3 pieges | Dans quel sens compte-t-on les lignes de la portée ?
++ de bas en haut
+- de haut en bas | C’est l’erreur courante.
+- de gauche à droite | On lit les notes ainsi, pas les lignes.
+- du milieu vers les bords | On commence en bas.
+= La 1re ligne est la plus basse.
+
+? 3 retenir | Une note est placée plus haut sur la portée. Son son est :
++ plus aigu
+- plus fort | La force s’écrit autrement.
+- plus long | La durée se voit à la forme de la note.
+- plus grave | C’est quand la note est plus bas.
+= La place donne la hauteur.

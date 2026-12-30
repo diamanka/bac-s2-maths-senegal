@@ -1,0 +1,370 @@
+# Quiz de la page simulation/ – Cinquième, latin. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id cinquieme-latin
+@classe Cinquième
+@matiere Latin
+
+@chapitre decouvrir | Découvrir le latin | fiches/cinquieme-latin/decouvrir-latin.html | fiches/cinquieme-latin/decouvrir-latin.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion francais | Du latin au français | 1. Du latin au français
+@notion legende | La légende | 3. La légende
+@notion saluer | Saluer | 4. Saluer
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | De quelle ville le latin était-il la langue ?
++ Rome
+- Athènes | On y parlait grec.
+- Dakar | On y parle surtout wolof et français.
+- Bagdad | On y parlait arabe.
+= Le français en vient.
+
+? 1 francais | Que veut dire « aqua » ?
++ eau
+- terre | C’est terra.
+- soleil | C’est sol.
+- main | C’est manus.
+= Aquarium, aquatique.
+
+? 1 francais | Quel mot latin veut dire « mère » ?
++ mater
+- pater | C’est le père.
+- schola | C’est l’école.
+- tempus | C’est le temps.
+= Maternel.
+
+? 1 saluer | Comment salue-t-on une seule personne ?
++ Salve!
+- Salvete! | C’est pour plusieurs personnes.
+- Vale! | C’est au revoir.
+- Minime! | C’est non.
+= Salvete : à plusieurs.
+
+? 2 francais | De quel mot latin vient « scolaire » ?
++ schola
+- sol | Il a donné « solaire ».
+- manus | Il a donné « manuel ».
+- pater | Il a donné « paternel ».
+= Schola : école.
+
+? 2 retenir | Comment prononce-t-on le c latin ?
++ comme k
+- comme s | Le c latin est toujours dur.
+- comme ch | Le c latin est toujours dur.
+- il est muet | On prononce toutes les lettres.
+= Cicero : Kikero.
+
+? 2 retenir | Le latin a-t-il des articles comme « le » ou « un » ?
++ non
+- oui, comme en français | Rosa : la rose ou une rose.
+- oui, un seul | Il n’en a aucun.
+- seulement au pluriel | Il n’en a aucun.
+= Le sens aide à choisir.
+
+? 2 legende | Qui a fondé Rome selon la légende ?
++ Romulus
+- César | Il est bien plus tardif.
+- Icare | C’est un héros grec.
+- Neptune | C’est un dieu.
+= En 753 av. J.-C.
+
+? 2 saluer | Que veut dire « Quid est nomen tibi? » ?
++ quel est ton nom ?
+- où vas-tu ? | Nomen veut dire nom.
+- quel âge as-tu ? | Nomen veut dire nom.
+- comment vas-tu ? | Nomen veut dire nom.
+= Nomen : nom.
+
+? 2 francais | Quel mot français vient de « manus » ?
++ manuel
+- matin | Il vient d’un autre mot.
+- maternel | Il vient de mater.
+- magasin | Il vient de l’arabe.
+= Manus : main. Un travail manuel se fait à la main.
+
+? 3 pieges | Quelle abréviation est juste ?
++ etc.
+- ect. | Elle vient de « et cetera ».
+- ecc. | Elle vient de « et cetera ».
+- ets. | C’est l’abréviation d’établissements.
+= Et cetera : et les autres choses.
+
+? 3 pieges | La légende de Romulus est-elle une histoire prouvée ?
++ non, c’est un récit que les Romains racontaient
+- oui, on a des photos | Ce n’est pas possible.
+- oui, tout est certain | C’est une légende.
+- non, Rome n’a pas existé | Rome existe encore.
+= Les archéologues ont trouvé des traces de villages anciens.
+
+@chapitre declinaison | La première déclinaison | fiches/cinquieme-latin/premiere-declinaison.html | fiches/cinquieme-latin/premiere-declinaison.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion tableau | Le tableau | 1. Le tableau simplifié
+@notion traduire | Traduire | 2. Traduire pas à pas
+@notion changer | Changer la fonction | 3. Changer la fonction
+@notion maison | La maison romaine | 4. Vie romaine : la maison
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | En latin, qu’est-ce qui indique la fonction d’un nom ?
++ sa terminaison
+- sa première lettre | C’est la fin du mot.
+- sa place seule | L’ordre est libre.
+- sa couleur | C’est la fin du mot.
+= On parle de cas.
+
+? 1 tableau | Quel est l’accusatif singulier de « rosa » ?
++ rosam
+- rosae | C’est le génitif, ou le nominatif pluriel.
+- rosas | C’est l’accusatif pluriel.
+- rosarum | C’est le génitif pluriel.
+= Le COD au singulier.
+
+? 1 tableau | Quel cas utilise-t-on pour le sujet ?
++ le nominatif
+- l’accusatif | C’est le COD.
+- le génitif | C’est le complément du nom.
+- aucun | Chaque fonction a un cas.
+= Puella : la fille.
+
+? 1 maison | Dans la maison romaine, qu’est-ce que la « culina » ?
++ la cuisine
+- le jardin | C’est le peristylium.
+- la cour couverte | C’est l’atrium.
+- l’immeuble | C’est l’insula.
+= Culinaire en vient.
+
+? 2 tableau | Quel est le nominatif pluriel de « puella » ?
++ puellae
+- puellas | C’est l’accusatif pluriel.
+- puellam | C’est l’accusatif singulier.
+- puellarum | C’est le génitif pluriel.
+= Les filles, sujet.
+
+? 2 traduire | Traduisez : « Regina puellam vocat. »
++ La reine appelle la fille.
+- La fille appelle la reine. | Regina est sujet.
+- La reine aime la fille. | Vocat : appelle.
+- Les reines appellent la fille. | Regina est au singulier.
+= Puellam : COD.
+
+? 2 changer | Traduisez : « Puella reginam vocat. »
++ La fille appelle la reine.
+- La reine appelle la fille. | Puella est sujet.
+- La fille est reine. | Vocat : appelle.
+- Les filles appellent la reine. | Puella est au singulier.
+= Reginam : COD.
+
+? 2 tableau | Que veut dire « aqua silvae » ?
++ l’eau de la forêt
+- la forêt de l’eau | Silvae est au génitif.
+- l’eau et la forêt | Silvae est au génitif.
+- les eaux de la forêt | Aqua est au singulier.
+= Génitif : « de… ».
+
+? 2 tableau | Quel est le génitif pluriel de « rosa » ?
++ rosarum
+- rosae | C’est le singulier.
+- rosas | C’est l’accusatif pluriel.
+- rosam | C’est l’accusatif singulier.
+= Des roses.
+
+? 2 maison | Où vivaient les familles pauvres de Rome ?
++ dans une insula
+- dans une domus | C’est la maison riche.
+- dans l’atrium | C’est une pièce.
+- au Sénat | C’est un lieu politique.
+= Un immeuble.
+
+? 3 pieges | « Agricola » finit en -a. Quel est son genre ?
++ masculin
+- féminin | Le mot désigne un paysan.
+- neutre | Le mot désigne un paysan.
+- il n’en a pas | Tout nom a un genre.
+= Comme poeta et nauta.
+
+? 3 pieges | Traduisez : « Reginam poeta spectat. »
++ Le poète regarde la reine.
+- La reine regarde le poète. | Reginam est un COD.
+- La reine est poète. | Spectat : regarde.
+- Les poètes regardent la reine. | Poeta est au singulier.
+= On cherche d’abord le nominatif : poeta.
+
+@chapitre verbes | Les verbes être et aimer | fiches/cinquieme-latin/verbes-etre-aimer.html | fiches/cinquieme-latin/verbes-etre-aimer.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion tableaux | Les tableaux | 1. Les tableaux
+@notion phrases | Des phrases | 2. Phrases
+@notion ressemblances | Des ressemblances | 3. Ressemblances
+@notion ecole | L’école romaine | 4. Vie romaine : l’école
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 tableaux | Que veut dire « amo » ?
++ j’aime
+- tu aimes | C’est amas.
+- il aime | C’est amat.
+- nous aimons | C’est amamus.
+= -o : je.
+
+? 1 tableaux | Que veut dire « sum » ?
++ je suis
+- tu es | C’est es.
+- il est | C’est est.
+- ils sont | C’est sunt.
+= Verbe esse.
+
+? 1 retenir | Quelle terminaison veut dire « nous » ?
++ -mus
+- -tis | C’est vous.
+- -nt | C’est ils.
+- -s | C’est tu.
+= Amamus, sumus.
+
+? 1 ecole | Sur quoi écrivaient les élèves romains ?
++ sur des tablettes de cire
+- sur du papier | Il vient de Chine, plus tard.
+- sur des ardoises | Ils utilisaient de la cire.
+- sur du plastique | Il n’existait pas.
+= Avec un stylet.
+
+? 2 tableaux | Comment dit-on « ils aiment » ?
++ amant
+- amat | C’est « il aime ».
+- amatis | C’est « vous aimez ».
+- amamus | C’est « nous aimons ».
+= -nt : ils, elles.
+
+? 2 phrases | Comment dit-on « elle ne chante pas » ?
++ non cantat
+- cantat non est | Non se met devant le verbe.
+- non cantant | C’est « elles ne chantent pas ».
+- non canto | C’est « je ne chante pas ».
+= Non + verbe.
+
+? 2 phrases | Traduisez : « In schola laboramus. »
++ Nous travaillons à l’école.
+- Vous travaillez à l’école. | -mus : nous.
+- L’école travaille. | In schola : à l’école.
+- Nous chantons à l’école. | Laborare : travailler.
+= -mus : nous.
+
+? 2 retenir | Faut-il écrire le pronom « je » devant « amo » ?
++ non, la terminaison suffit
+- oui, toujours | -o dit déjà « je ».
+- oui, au pluriel | -o dit déjà « je ».
+- non, car on ne sait pas qui parle | -o dit « je ».
+= La fin du verbe indique la personne.
+
+? 2 tableaux | Complétez : « vos, vous êtes » se dit :
++ estis
+- sunt | C’est « ils sont ».
+- sumus | C’est « nous sommes ».
+- es | C’est « tu es ».
+= -tis : vous.
+
+? 2 ressemblances | Quelle langue dit « cantamos » pour « nous chantons » ?
++ l’espagnol
+- l’anglais | On dit « we sing ».
+- l’arabe | Elle n’est pas née du latin.
+- le wolof | Il n’est pas né du latin.
+= Très proche de cantamus.
+
+? 3 phrases | Mettez au pluriel : « Puella cantat. »
++ Puellae cantant.
+- Puella cantant. | Le sujet doit aussi changer.
+- Puellae cantat. | Le verbe doit aussi changer.
+- Puellas cantant. | Le sujet est au nominatif.
+= Sujet et verbe changent.
+
+? 3 pieges | « In silva est aqua. » Comment traduire « est » ?
++ il y a
+- elle aime | C’est amat.
+- je suis | C’est sum.
+- ils sont | C’est sunt.
+= Dans la forêt, il y a de l’eau.
+
+@chapitre dieux | Les dieux et les mythes | fiches/cinquieme-latin/dieux-mythes.html | fiches/cinquieme-latin/dieux-mythes.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion reconnaitre | Reconnaître les dieux | 1. Reconnaître les dieux
+@notion icare | Dédale et Icare | 2. Un mythe : Dédale et Icare
+@notion chiffres | Les chiffres romains | 3. Les chiffres romains
+@notion jeux | Les jeux | 4. Les jeux
+
+? 1 retenir | Qui est le dieu du ciel ?
++ Jupiter
+- Neptune | C’est la mer.
+- Mars | C’est la guerre.
+- Vulcain | C’est le feu et la forge.
+= Il tient la foudre.
+
+? 1 chiffres | Quel nombre s’écrit X ?
+N 10
+= V : 5 ; X : 10.
+
+? 1 retenir | Qui est la déesse de l’amour ?
++ Vénus
+- Minerve | C’est la sagesse.
+- Junon | C’est la reine des dieux.
+- Vesta | C’est le feu du foyer.
+= Vendredi vient de son nom.
+
+? 1 icare | Avec quoi Dédale colle-t-il les plumes des ailes ?
++ de la cire
+- de la colle d’école | Elle n’existait pas.
+- du miel | C’est de la cire.
+- du ciment | C’est de la cire.
+= Elle fond à la chaleur.
+
+? 2 chiffres | Quel nombre s’écrit XXVII ?
+N 27
+= \(10 + 10 + 5 + 2\).
+
+? 2 chiffres | Quel nombre s’écrit IX ?
+N 9
+= \(10 - 1\).
+
+? 2 reconnaitre | Quel jour porte le nom de Mars ?
++ mardi
+- mercredi | C’est Mercure.
+- jeudi | C’est Jupiter.
+- vendredi | C’est Vénus.
+= Et le mois de mars.
+
+? 2 reconnaitre | Quel dieu porte un trident ?
++ Neptune
+- Mercure | Il a des sandales ailées.
+- Jupiter | Il a la foudre.
+- Mars | Il a une lance.
+= Dieu de la mer.
+
+? 2 icare | Pourquoi Icare tombe-t-il ?
++ il vole trop près du Soleil
+- il a peur | La cire fond.
+- il s’endort | La cire fond.
+- un oiseau l’attaque | La cire fond.
+= Il n’a pas écouté son père.
+
+? 2 jeux | Que voyait-on au Circus Maximus ?
++ des courses de chars
+- des pièces de théâtre | C’est au théâtre.
+- des bains | C’est aux thermes.
+- des procès | C’est au forum.
+= Un immense cirque de Rome.
+
+? 3 chiffres | Comment écrit-on 44 en chiffres romains ?
++ XLIV
+- XXXXIIII | On ne répète pas quatre fois.
+- LXIV | C’est 64.
+- XLVI | C’est 46.
+= XL : 40 ; IV : 4.
+
+? 3 icare | Quelle leçon donne ce mythe ?
++ il faut écouter les conseils et rester prudent
+- il faut voler toujours plus haut | Icare en meurt.
+- il ne faut rien apprendre | Dédale est très savant.
+- il faut craindre les oiseaux | Ce n’est pas le sujet.
+= Un mythe enseigne souvent quelque chose.
