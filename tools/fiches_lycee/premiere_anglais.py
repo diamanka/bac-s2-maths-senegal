@@ -1497,6 +1497,58 @@ def _noun_phrases_dossier(page):
     return page
 
 
+
+def _verb_forms_dossier(page):
+    page["sections"].append(("Time and aspect: a timeline for choosing the verb", '''<div class="practice-extension">
+<p><b class="hl">Objectifs :</b> situer un événement par rapport au moment de parole, choisir entre temps simple, progressif et perfect, puis justifier le choix. Un même événement peut être décrit différemment selon le point de vue du locuteur ; un marqueur temporel ne suffit pas toujours à déterminer le temps.</p>
+<figure style="margin:12px 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 316" role="img" aria-label="Three timelines: finished past at yesterday; ongoing activity from Monday to now; past perfect before another past event" style="width:100%;height:auto;max-width:560px;display:block;margin:auto">
+<rect x="1" y="1" width="318" height="314" rx="14" fill="#f3f8fc" stroke="#86a8bd"/>
+<g font-family="Arial,sans-serif" fill="#163655"><text x="15" y="25" font-size="17" font-weight="700">Time and aspect</text><text x="15" y="42" font-size="11.5">Examples from a fictional school project.</text>
+<rect x="12" y="53" width="296" height="78" rx="8" fill="#dbeafe" stroke="#2563eb"/><text x="22" y="71" font-size="14" font-weight="700">Finished past</text><path d="M32 98H282" stroke="#163655" stroke-width="2"/><circle cx="95" cy="98" r="5" fill="#2563eb"/><path d="M262 88V107" stroke="#163655" stroke-width="2"/><text x="76" y="89" font-size="12">yesterday</text><text x="251" y="86" font-size="11">now</text><text x="22" y="120" font-size="12.5">We finished the poster yesterday.</text>
+<rect x="12" y="139" width="296" height="78" rx="8" fill="#dcfce7" stroke="#15803d"/><text x="22" y="157" font-size="14" font-weight="700">Ongoing until now</text><path d="M32 184H282" stroke="#163655" stroke-width="2"/><path d="M70 184H260" stroke="#15803d" stroke-width="7" stroke-linecap="round"/><path d="M262 173V194" stroke="#163655" stroke-width="2"/><text x="55" y="175" font-size="11.5">Monday</text><text x="251" y="171" font-size="11">now</text><text x="22" y="206" font-size="12">We have been working since Monday.</text>
+<rect x="12" y="225" width="296" height="78" rx="8" fill="#fef3c7" stroke="#a16207"/><text x="22" y="243" font-size="14" font-weight="700">Earlier than another past event</text><path d="M32 270H282" stroke="#163655" stroke-width="2"/><circle cx="76" cy="270" r="5" fill="#a16207"/><circle cx="178" cy="270" r="5" fill="#2563eb"/><path d="M262 260V279" stroke="#163655" stroke-width="2"/><text x="53" y="261" font-size="11">prepared</text><text x="160" y="261" font-size="11">arrived</text><text x="251" y="258" font-size="11">now</text><text x="22" y="292" font-size="12">We had prepared before she arrived.</text></g></svg><figcaption>Frises originales : points = événements ponctuels ; segment vert = activité qui se prolonge jusqu’au présent. Elles illustrent trois usages, non tous les temps anglais.</figcaption></figure>
+<div class="tbl"><table><thead><tr><th>Form</th><th>Use</th><th>Example</th></tr></thead><tbody>
+<tr><th scope="row">Present simple</th><td>Habit, general fact or state</td><td>We meet on Fridays. I know the answer.</td></tr>
+<tr><th scope="row">Present continuous</th><td>Action in progress or temporary situation</td><td>We are preparing an exhibition this week.</td></tr>
+<tr><th scope="row">Past simple / continuous</th><td>Finished event / background activity</td><td>While we were arranging the tables, the visitor arrived.</td></tr>
+<tr><th scope="row">Present perfect simple</th><td>Past connected to now; experience or result</td><td>We have finished three posters so far.</td></tr>
+<tr><th scope="row">Present perfect continuous</th><td>Duration or ongoing/recent activity</td><td>We have been designing posters for two hours.</td></tr>
+<tr><th scope="row">Past perfect</th><td>Looking back from a past reference point</td><td>We had printed the posters before the meeting started.</td></tr>
+<tr><th scope="row">Future forms</th><td>Plan, decision, arrangement or timetable</td><td>We are going to revise tonight. I will help. We are meeting at four. The bus leaves at five.</td></tr>
+</tbody></table></div>
+<p><b class="hl">Since / for :</b> <i>since Monday</i> indique le début ; <i>for two weeks</i> indique une durée. Avec un état toujours vrai, dire <i>I have known her since 2024</i>, pas normalement <i>I have been knowing her</i>. Avec le prétérit, utiliser une période terminée : <i>We worked there for two weeks last year</i>. Avec le perfect, la situation garde un lien avec le présent : <i>We have worked there for two weeks and still work there</i>.</p>
+<p lang="en"><b class="hl">Worked example:</b> On Tuesday, Awa started collecting books for a school project. The collection continues today, Friday. She <i>has been collecting</i> books since Tuesday; she <i>has collected</i> forty books so far (result); she <i>collected</i> twelve books yesterday (finished day). The verb choice changes what the speaker emphasises.</p>
+<p><b class="hl">Éviter :</b> <i>I have finished yesterday</i> → <i>I finished yesterday</i>; <i>she work every day</i> → <i>she works every day</i>; <i>since three days</i> → <i>for three days</i>.</p></div>'''))
+    page["sections"].append(("Active and passive, modals and conditional choices", '''<div class="practice-extension">
+<p><b class="hl">Voix passive :</b> mettre l’objet de l’active en position de sujet ; conjuguer <i>be</i> au temps ou à l’aspect d’origine, puis ajouter le participe passé. L’agent introduit par <i>by</i> est facultatif s’il n’est pas utile. Exemple : <i>The pupils are cleaning the room → The room is being cleaned (by the pupils).</i> Le sens temporel ne change pas.</p>
+<div class="tbl"><table><thead><tr><th>Active</th><th>Passive</th></tr></thead><tbody>
+<tr><th scope="row">They record the results.</th><td>The results are recorded.</td></tr>
+<tr><th scope="row">They recorded the results.</th><td>The results were recorded.</td></tr>
+<tr><th scope="row">They are recording the results.</th><td>The results are being recorded.</td></tr>
+<tr><th scope="row">They have recorded the results.</th><td>The results have been recorded.</td></tr>
+<tr><th scope="row">They will record the results.</th><td>The results will be recorded.</td></tr>
+<tr><th scope="row">They must record the results.</th><td>The results must be recorded.</td></tr></tbody></table></div>
+<p><b class="hl">Modal + base verb:</b> <i>can</i> ability; <i>could</i> possibility or polite request; <i>may / might</i> possibility; <i>must</i> strong obligation or deduction; <i>should</i> advice. <i>You must not enter</i> = interdiction ; <i>You do not have to enter</i> = absence d’obligation. Past possibility: <i>She might have missed the bus.</i> Past deduction: <i>She must have missed the bus</i> (speaker's strong inference, not proof). Past regret: <i>I should have checked the date.</i></p>
+<div class="tbl"><table><thead><tr><th>Condition</th><th>Consequence</th><th>Meaning</th></tr></thead><tbody>
+<tr><th scope="row">If we finish early,</th><td>we will revise together.</td><td>Possible future (type 1)</td></tr>
+<tr><th scope="row">If we had more time,</th><td>we would revise together.</td><td>Hypothetical present or future (type 2)</td></tr>
+<tr><th scope="row">If we had planned better,</th><td>we would have finished earlier.</td><td>Unreal past (type 3)</td></tr></tbody></table></div>
+<p><b class="hl">Méthode :</b> demande-toi d’abord si la condition est encore réalisable, imaginaire au présent ou irréalisée dans le passé. Dans les modèles étudiés ici, ne mets pas automatiquement <i>will</i> ou <i>would</i> après <i>if</i>. Dans une hypothèse au présent, <i>If I were you, I would revise</i> est usuel. <i>Unless</i> signifie <i>if … not</i> dans de nombreux contextes : <i>Unless you revise, you may struggle</i> = <i>If you do not revise, you may struggle</i>. Éviter la double négation accidentelle.</p>
+<p><b class="hl">Phrasal verbs :</b> <i>put off</i> a meeting = postpone it ; <i>hand in</i> a report = submit it ; <i>look after</i> equipment = take care of it. Avec les verbes séparables, le pronom se place entre verbe et particule : <i>hand it in</i>, non <i>hand in it</i>. <i>Look after it</i> est inséparable.</p></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Time and aspect (6 marks).</b> A fictional reading club started its collection on Monday and is still collecting on Friday. (a) Complete to emphasise duration: The club … (collect) books since Monday (2). (b) Complete with the finished past: It … (receive) twelve books yesterday (1). (c) Complete to emphasise completed results up to now: So far, it … (receive) forty books (1). (d) Complete with the past perfect: Before the visitors arrived yesterday, the pupils … (arrange) the tables (2).</span>',
+       '<p lang="en"><b>(a)</b> <strong>has been collecting</strong> (duration of an ongoing activity). <b>(b)</b> <strong>received</strong> (finished day). <b>(c)</b> <strong>has received</strong> (result so far). <b>(d)</b> <strong>had arranged</strong> (action completed before another past event).</p>'),
+      ('<span lang="en"><b>Part II — Transformations (6 marks).</b> (a) Change to the passive without changing aspect: The pupils are arranging the chairs (2). (b) Express an absence of obligation: It is not necessary to bring a dictionary (1). (c) Express past regret: I did not hand in the report on time (1). (d) Rewrite as an unreal past conditional: We did not check the timetable, so we missed the bus (2).</span>',
+       '<p lang="en"><b>(a)</b> The chairs <strong>are being arranged</strong> (by the pupils). <b>(b)</b> You <strong>do not have to</strong> bring a dictionary; <i>need not</i> is also accepted. <b>(c)</b> I <strong>should have handed in</strong> the report on time. <b>(d)</b> <strong>If we had checked the timetable, we would not have missed the bus.</strong> The conditional describes the alternative outcome of the fictional exercise, not a proof of causation.</p>'),
+      ('<span lang="en"><b>Part III — Written expression (8 marks).</b> Write 90–120 words to a fictional classmate about a school exhibition. Explain one completed task, one ongoing task and a future plan. Give advice and describe what you would do if you had more time. Use a past simple, a present perfect continuous, a passive, a modal and a type 2 conditional. Identify these forms.</span>',
+       '<p lang="en"><b>One possible answer:</b> Yesterday, our club <strong>printed</strong> the posters for its school exhibition. We <strong>have been preparing</strong> the reading area since Monday, and several tables <strong>have been arranged</strong> near the windows. The exhibition will open on Friday afternoon. We <strong>should</strong> check the labels before the visitors arrive, because clear information helps everyone enjoy the displays. If I <strong>had</strong> more time, I <strong>would prepare</strong> a short quiz about the books. We are going to invite the other classes and ask for their suggestions. After the exhibition, we will discuss what worked well and what we could improve next time.</p><p><b>Barème indicatif :</b> contenu et chronologie (2), temps/aspect (2), passive et modal (2), conditionnel et cohérence (2). Autres réponses cohérentes acceptées.</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Référence facultative : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=4">Programme national CNA, mars 2017, Première p. 20 (Verbs, séries L et S)</a>. Frises, exemples et exercices originaux, autonomes.'
+    return page
+
+
 _make_enriched = make
 def make(d):
     page = _make_enriched(d)
@@ -1520,6 +1572,8 @@ def make(d):
         _events_dossier(page)
     elif d["id"] == "noun-phrases":
         _noun_phrases_dossier(page)
+    elif d["id"] == "verb-forms":
+        _verb_forms_dossier(page)
     return page
 
 
