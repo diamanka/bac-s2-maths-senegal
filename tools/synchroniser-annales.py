@@ -2472,6 +2472,8 @@ def main():
                 titre = re.sub(r'\s*[—-]\s*Annales Bac Sénégal\s*$','',_un(re.sub(r'\s+',' ',mt.group(1)).strip()))
                 if titre:
                     desc = f'{titre}. Annales du bac sénégalais : sujets et corrigés en ligne, Annales Bac Sénégal.'
+                    if p.as_posix() == 'la/francais/index.html':
+                        desc = 'Consultez les sujets et corrigés disponibles de français du baccalauréat sénégalais, série LA, de 2017 à 2026, classés par année et par groupe.'
                     tags += f'<meta name="description" content="{escape(desc[:200], quote=True)}">'
         if 'mobile-fix.css' not in h and 'name="viewport"' in h and not re.search(r'name=["\']robots["\'][^>]*noindex',h,re.I):
             tags+=f'<link rel="stylesheet" href="{url(p,versions_nav["mobile-fix.css"])}">'
