@@ -476,3 +476,88 @@ P11["sections"][0]=("Construction et propriétés","<p>Le rayon passant par le c
 from .premiere_pc_precision import enrichir as _precision_pc
 for _c in PHYSIQUE:
     _precision_pc(_c)
+
+# Deuxième passe mécanique : méthodes, bilans et illustrations chiffrées originales.
+# Progression harmonisée IA Kaolack 2018–2019, p. 4 : P1 (6 h), P2 (5 h), P3 (6 h).
+for _c in (P1, P2, P3):
+    _c["source"] += " Intitulés et horaires confirmés par la progression harmonisée de l’Inspection d’Académie de Kaolack, Première S1/S2, 2018–2019, p. 4. Données des exemples et exercices : fictives."
+
+P1["retenir"][0] = f"Travail d’une force constante sur un déplacement rectiligne : {hl('W = F × d × cos α')} (α : angle entre la force et le déplacement)."
+P1["retenir"].append(f"Le travail est une grandeur {hl('algébrique')} : il peut être moteur (positif), résistant (négatif) ou nul. Le travail de la résultante est la somme algébrique des travaux individuels.")
+P1["sections"][0] = ("Calcul du travail d’une force constante",
+    "<p>Définir le système et le référentiel, puis représenter le déplacement et les forces. Pour une force constante entre A et B, le travail est le produit scalaire de la force et du vecteur déplacement AB. Si la trajectoire est rectiligne, la distance parcourue est sa longueur d. Sur un trajet courbe, ne pas utiliser la longueur parcourue à la place du déplacement pour une force constante.</p>"
+    "<p><b>Travail moteur</b> : angle aigu ; <b>travail nul</b> : angle droit ; <b>travail résistant</b> : angle obtus. Un poids ou une réaction normale perpendiculaire au déplacement ne travaille pas.</p>")
+_p1_schema = _svg("Bilan du travail de deux forces sur un chariot, déplacement horizontal",
+    '<rect x="17" y="12" width="326" height="155" rx="8" fill="#f3f6fa"/>'
+    '<path d="M25 121H335" stroke="#64748b" stroke-width="2"/>'
+    '<rect x="134" y="91" width="56" height="28" rx="5" fill="#dae7f2" stroke="#315c7e"/>'
+    '<circle cx="145" cy="122" r="6" fill="#315c7e"/><circle cx="180" cy="122" r="6" fill="#315c7e"/>'
+    '<path d="M163 105H295m-10-6 10 6-10 6" fill="none" stroke="#176c45" stroke-width="3"/>'
+    '<text x="237" y="94" fill="#176c45" font-weight="bold">F = 40 N</text>'
+    '<path d="M162 105H85m10-6-10 6 10 6" fill="none" stroke="#a73724" stroke-width="3"/>'
+    '<text x="23" y="87" fill="#a73724" font-weight="bold">f = 15 N</text>'
+    '<path d="M163 91V38m-5 8 5-8 5 8M163 119V158m-5-8 5 8 5-8" fill="none" stroke="#486078" stroke-width="2.5"/>'
+    '<text x="174" y="39" font-weight="bold">R</text><text x="174" y="156" font-weight="bold">P</text>'
+    '<path d="M52 186H308m-8-5 8 5-8 5" stroke="#34495a" stroke-width="2" fill="none"/>'
+    '<text x="180" y="183" text-anchor="middle" font-weight="bold">Déplacement : 6 m</text>'
+    '<text x="180" y="209" text-anchor="middle">R et P : travail nul (90°)</text>',225)
+P1["sections"].append(("Bilan des travaux : un chariot horizontal",
+    fig(_p1_schema,"Schéma des forces : la traction et le frottement sont opposés ; poids et réaction normale perpendiculaires au déplacement. Vecteurs schématiques, pas à l’échelle.")
+    + "<p>Le chariot se déplace de 6 m vers la droite. La traction horizontale de 40 N donne W = +240 J ; les frottements de 15 N donnent W = −90 J. Le poids et la réaction normale ne travaillent pas. Le <b>travail net</b> vaut donc +150 J. En 5 s, la puissance moyenne de la traction est 48 W, celle du frottement −18 W, et la puissance nette 30 W. Ces trois valeurs répondent à trois questions différentes.</p>"))
+P1["methode"] += ["Établir le tableau des forces, du signe et du travail de chacune ; additionner seulement à la fin.", "Préciser la force dont on calcule la puissance, ou écrire explicitement « puissance nette »."]
+P1["pieges"] += ["Ne pas multiplier la norme de la résultante par une distance sans vérifier l’angle.", "Un travail négatif n’est pas une énergie cinétique négative."]
+P1["exercices"] += [
+    ("Un chariot est tiré horizontalement par 55 N sur 8 m. Les frottements valent 20 N et s’opposent au déplacement. Le trajet dure 10 s. Calculer les deux travaux, le travail net et la puissance moyenne nette.",
+     "<p>Traction : 55×8 = <b>440 J</b>. Frottements : −20×8 = <b>−160 J</b>. Poids et réaction verticale : 0 J. Total : <b>280 J</b>. Puissance moyenne nette : 280/10 = <b>28 W</b>.</p>"),
+    ("Un élève monte un carton de 12 kg d’une hauteur de 2,5 m à vitesse constante en 5 s (g = 10 m/s²). Le mouvement est vertical ; on néglige l’air. Calculer le travail du poids, celui de la force exercée par l’élève et sa puissance moyenne.",
+     "<p>W du poids = −12×10×2,5 = <b>−300 J</b>. À vitesse constante, le travail net est nul, donc W de l’élève = <b>+300 J</b>. Sa puissance moyenne vaut 300/5 = <b>60 W</b>.</p>")
+]
+
+P2["exemples"][0] = (P2["exemples"][0][0], P2["exemples"][0][1].replace("travail net des forces motrices", "travail net de toutes les forces"))
+P2["sections"].append(("Vitesse et énergie : lire une courbe",
+    "<p>Pour un chariot fictif de masse 2 kg, Ec = v² (en J, si v est exprimée en m/s). L’énergie évolue comme le carré de la vitesse, et non proportionnellement à la vitesse. Une même augmentation de vitesse exige donc des variations d’énergie différentes selon la vitesse de départ. Le théorème distingue la <b>variation d’énergie</b> du <b>travail d’une force isolée</b> : il utilise la somme de tous les travaux.</p>"
+    + fig(_svg("Énergie cinétique d'un chariot de 2 kg selon sa vitesse",
+        '<text x="15" y="19" font-weight="bold">Énergie cinétique Ec (J)</text>'
+        '<path d="M49 32V172H330" fill="none" stroke="#34495a" stroke-width="2"/>'
+        '<g stroke="#c5d4de" stroke-dasharray="3 3"><path d="M49 137H322M49 102H322M49 67H322M49 32H322"/></g>'
+        '<g text-anchor="end"><text x="43" y="176">0</text><text x="43" y="141">4</text><text x="43" y="106">8</text><text x="43" y="71">12</text><text x="43" y="36">16</text></g>'
+        '<path d="M49 172Q185.5 172 322 32" stroke="#176c45" stroke-width="3" fill="none"/>'
+        '<g fill="#176c45"><circle cx="49" cy="172" r="3"/><circle cx="117.25" cy="163.25" r="3"/><circle cx="185.5" cy="137" r="3"/><circle cx="253.75" cy="93.25" r="3"/><circle cx="322" cy="32" r="3"/></g>'
+        '<g text-anchor="middle"><text x="49" y="189">0</text><text x="117.25" y="189">1</text><text x="185.5" y="189">2</text><text x="253.75" y="189">3</text><text x="322" y="189">4</text><text x="185" y="212" font-weight="bold">Vitesse v (m/s)</text></g>',226),
+        "Points calculés : (0 ; 0), (1 ; 1), (2 ; 4), (3 ; 9) et (4 ; 16). La courbe est une parabole ; axes gradués en unités SI.")
+    + "<p>De 1 à 2 m/s, ΔEc = 4−1 = <b>3 J</b>. De 3 à 4 m/s, ΔEc = 16−9 = <b>7 J</b>. Si les travaux nets sont négatifs, Ec diminue mais reste positive ou nulle.</p>"))
+P2["methode"] += ["Établir le bilan de toutes les forces et leurs travaux algébriques ; écrire Ec(B) − Ec(A) avant de remplacer les valeurs.", "La formule de translation utilise la vitesse du solide ; en rotation autour d’un axe fixe, utiliser J et ω."]
+P2["pieges"] += ["Confondre Ec finale et ΔEc ; une variation négative est possible même si Ec reste positive.", "Oublier le travail résistant dans la somme des travaux."]
+P2["exercices"] += [
+    ("Un chariot de 4 kg se déplace initialement à 2 m/s. Sur 3 m, une force horizontale de 14 N le tire dans son sens de déplacement, et un frottement de 6 N s’y oppose. Déterminer le travail net, Ec finale et la vitesse finale.",
+     "<p>Ec initiale = ½×4×2² = 8 J. Travail net = (14−6)×3 = 24 J. Le théorème donne Ec finale = <b>32 J</b>, puis v = √(2×32/4) = <b>4 m/s</b>.</p>"),
+    ("Un disque de moment d’inertie 0,25 kg·m² tourne initialement à 8 rad/s autour d’un axe fixe. Les travaux cumulés des couples extérieurs valent −6 J. Calculer son énergie cinétique initiale, finale et la vitesse angulaire finale en valeur absolue.",
+     "<p>Ec initiale = ½×0,25×64 = <b>8 J</b>. Ec finale = 8−6 = <b>2 J</b>. |ω| = √(2×2/0,25) = <b>4 rad/s</b>. L’énergie seule ne détermine pas le sens de rotation.</p>")
+]
+
+P3["retenir"][2] = f"Si seuls les travaux des forces conservatives déjà comptabilisées dans Ep interviennent, {hl('Em = constante')}. Le travail des autres forces modifie Em ; un frottement dissipatif la fait généralement diminuer."
+P3["formules"][2] = [dt("Chute libre sans frottement, départ au repos"), hl("v = √(2 g h)")]
+P3["sections"][1] = ("Conservation de l’énergie mécanique", "<p>Lors d’une chute sans frottement, si seul le poids travaille, Epp se transforme en Ec : la somme reste constante. Avec des frottements dissipatifs et sans apport extérieur, une partie de l’énergie mécanique devient de l’énergie interne. Le travail d’une autre force motrice peut au contraire augmenter Em.</p>")
+_p3_bars = _svg("Bilan d'énergie lors d’une descente sans frottement",
+    '<text x="15" y="18" font-weight="bold">Énergies (J) · modèle sans frottement</text>'
+    '<path d="M44 32V157H334" stroke="#34495a" stroke-width="2" fill="none"/>'
+    '<path d="M44 47H332M44 102H332" stroke="#c5d4de" stroke-dasharray="3 3"/>'
+    '<g text-anchor="end"><text x="39" y="161">0</text><text x="39" y="106">20</text><text x="39" y="51">40</text></g>'
+    '<g stroke="#fff"><rect x="65" y="47" width="47" height="110" fill="#e2b55b"/><rect x="155" y="102" width="47" height="55" fill="#8bc7e1"/><rect x="155" y="47" width="47" height="55" fill="#e2b55b"/><rect x="245" y="47" width="47" height="110" fill="#8bc7e1"/></g>'
+    '<g fill="#203044" font-weight="bold" text-anchor="middle"><text x="88.5" y="104">40</text><text x="178.5" y="78">20</text><text x="178.5" y="134">20</text><text x="268.5" y="104">40</text></g>'
+    '<g text-anchor="middle"><text x="88.5" y="174">z = 4 m</text><text x="178.5" y="174">z = 2 m</text><text x="268.5" y="174">z = 0 m</text></g>'
+    '<rect x="42" y="190" width="14" height="14" fill="#e2b55b"/><text x="62" y="201">Epp</text>'
+    '<rect x="153" y="190" width="14" height="14" fill="#8bc7e1"/><text x="173" y="201">Ec</text>'
+    '<text x="180" y="225" text-anchor="middle" font-weight="bold">Em = Epp + Ec = 40 J</text>',240)
+P3["sections"].append(("Bilan comparé : conservation ou dissipation",
+    "<p>Une bille fictive de masse 1 kg est lâchée à 4 m au-dessus d’une référence horizontale ; g = 10 m/s². Sans frottement, son énergie mécanique est 40 J. La conservation explique les variations opposées de Ec et Epp au cours de la descente.</p>"
+    + fig(_p3_bars,"Trois états du même système Terre–bille : l’énergie mécanique reste constante, même si les deux contributions changent. La hauteur de chaque segment est proportionnelle à son énergie.")
+    + "<p>À z = 2 m, Epp = 20 J, Ec = 20 J, donc v = √40 ≈ <b>6,32 m/s</b>. Si entre 4 et 2 m, une force dissipative effectue un travail de −5 J, Em devient 35 J et Ec = 15 J ; v = √30 ≈ <b>5,48 m/s</b>. Il ne faut pas soustraire l’énergie potentielle deux fois : ΔEm = W des forces non incluses dans Ep.</p>"))
+P3["methode"] += ["Délimiter le système (Terre–objet, ressort–objet) et choisir le zéro d'énergie potentielle.", "Vérifier si d’autres forces travaillent avant de conserver Em ; isoler Ec à l’arrivée puis calculer la vitesse."]
+P3["pieges"] += ["La formule v = √(2gh) impose un départ au repos et une chute sans frottement ; sinon employer le bilan général.", "Un changement de référence modifie Epp et Em d’une constante, mais pas leurs variations."]
+P3["exercices"] += [
+    ("Une bille de 0,8 kg est lâchée sans vitesse à 5 m de hauteur (g = 10 m/s²). À 2 m, les travaux des forces dissipatives depuis le départ valent −4 J. Calculer Em initiale et finale, Epp finale, Ec finale et v finale.",
+     "<p>Em initiale = 0,8×10×5 = 40 J. Em finale = 40−4 = <b>36 J</b>. Epp finale = 0,8×10×2 = 16 J. Ec finale = 36−16 = <b>20 J</b>. v = √(2×20/0,8) = √50 ≈ <b>7,07 m/s</b>.</p>"),
+    ("Un chariot de 0,50 kg est relié à un ressort idéal de raideur 80 N/m sur un rail horizontal sans frottement. Il est lâché au repos lorsque le ressort est comprimé de 10 cm. Calculer Em et sa vitesse lorsque le ressort retrouve sa longueur naturelle.",
+     "<p>Référence élastique à la longueur naturelle ; pesanteur sans variation. Em = ½×80×0,10² = <b>0,40 J</b>. À x = 0, Epe = 0 ; Ec = 0,40 J. v = √(2×0,40/0,50) = √1,60 ≈ <b>1,26 m/s</b>.</p>")
+]
