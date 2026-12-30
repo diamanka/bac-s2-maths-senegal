@@ -190,7 +190,12 @@ Chaque matière indique les fiches présentes. La liste des chapitres manquants 
 - [Futur du subjonctif et concession](portugais/fiche-1.html)
 - Chapitres manquants : à établir.
 
-## russe (3 fiches)
+## russe (8 fiches)
+- [Le génitif : у, нет, много, « de »](russe/chapitre-genitif.html)
+- [Le datif : à qui ? à quel âge ? qui aime ?](russe/chapitre-datif.html)
+- [L’instrumental, et dire où : в, на, о](russe/chapitre-instrumental-et-lieu.html)
+- [Choisir l’aspect et le temps : читать ou прочитать ?](russe/chapitre-aspect-passe-futur.html)
+- [Antonymes et synonymes : le vocabulaire qui revient](russe/chapitre-antonymes-et-synonymes.html)
 - [Choisir le cas après стать, писать et из](russe/chapitre-choisir-les-cas.html)
 - [Verbes de déplacement : à pied ou en transport ?](russe/chapitre-verbes-de-deplacement.html)
 - [Aspect verbal et complément d’objet](russe/fiche-1.html)

@@ -3943,3 +3943,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Points choisis en lisant les questions de langue des sujets 2024–2026 : voix passive, changement de temps, reformulations (infinitif personnel, embora, caso, se), relatifs et indéfinis, superlatifs et adverbes. Leçons dans `tools/lecons-chapitres-langues.json`, norme du portugais européen comme dans les sujets.
 - Simulation : 72 questions de plus (96 au total), dont un chapitre sur la leçon déjà en ligne « pronoms compléments ».
 - Suite prévue par Claude : russe, puis latin et grec. **Dot : relecture bienvenue.**
+
+### 2026-12-30 (Paris, soir) — Claude — Russe de Terminale : cinq leçons et six quiz
+- Points choisis en lisant les exercices de langue des sujets 2024–2026 : génitif, datif, instrumental et lieu, aspect et temps, antonymes et synonymes. Leçons dans `tools/lecons-chapitres-langues-2.json`.
+- Simulation : 72 questions de plus (96 au total), dont un chapitre sur la leçon déjà en ligne « verbes de déplacement ».
+- Les six langues vivantes communes à L’1 et L2 sont faites. Reste le latin et le grec (L’1). **Dot : relecture bienvenue.**
