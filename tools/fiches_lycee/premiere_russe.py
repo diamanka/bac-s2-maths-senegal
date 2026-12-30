@@ -158,7 +158,7 @@ make(9,"Blok – Nuit, rue, réverbère, pharmacie : lecture poétique","blok-nu
  "Les images urbaines et la répétition créent une impression de monotonie et d’enfermement.",
  "Observer les noms, l’adjectif qualificatif, l’absence de verbe et la fonction des répétitions dans le vers."],
 [("ночь","nuit"),("улица","rue"),("фонарь","réverbère"),("аптека","pharmacie"),("свет","lumière"),("тусклый","terne, faible")],
-["<b>по́эт</b> : poète.","<b>го́род</b> : ville.","<b>тёмный</b> : sombre.","<b>повторе́ние</b> : répétition."],
+["<b>поэ́т</b> : poète.","<b>го́род</b> : ville.","<b>тёмный</b> : sombre.","<b>повторе́ние</b> : répétition."],
 [("Extrait du domaine public","<p lang='ru'>Ночь, улица, фонарь, аптека,<br>Бессмысленный и тусклый свет.</p><p>Traduction originale : Nuit, rue, réverbère, pharmacie ; lumière terne et dénuée de sens. Deux vers de l’édition de 1923 du recueil, première publication en 1914.</p>"),
  ("Support original : observer l’atmosphère","<p lang='ru'>Поэт описывает ночной город. Он называет улицу, фонарь и аптеку. Свет тусклый. В стихотворении повторяются образы улицы и ночи. Возникает чувство, что ничего не меняется.</p><p>Cette reformulation explicite l’effet de cette énumération et des répétitions. Le lecteur peut comparer l’ambiance avec celle du poème de Pouchkine : le premier matin lumineux et l’espace nocturne monotone chez Blok.</p>"),
  ("Adjectifs et phrase nominale","<p>свет (masculin) → тусклый свет ; улица (féminin) → тёмная улица ; окно (neutre) → тёмное окно. Le début du poème est une énumération sans verbe. Une courte phrase nominale peut mettre en avant une impression immédiate.</p>")],

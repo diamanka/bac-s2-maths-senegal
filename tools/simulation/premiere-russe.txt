@@ -1,0 +1,823 @@
+# Quiz de la page simulation/ – Première, russe. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-russe
+@classe Première
+@series S2 L1 L2
+@matiere Russe
+
+@chapitre six-cas | Les six cas | fiches/premiere-l1-russe/six-cas.html | fiches/premiere-l1-russe/six-cas.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion modeles | Les modèles | 2. Modèles pratiques
+@notion adj | Avec un adjectif | 3. Adjectifs
+@notion roles | Le rôle de chaque mot | 4. Identifier les rôles dans une correspondance
+
+? 1 roles | À quelle question répond le datif ?
++ кому? (à qui ?)
+- кто? (qui ?) | C’est le nominatif.
+- о чём? (de quoi ?) | C’est le prépositionnel.
+- чем? (avec quoi ?) | C’est l’instrumental.
+= Она пишет брату : elle écrit à son frère.
+
+? 1 modeles | Complétez : « Она читает ___. » (книга)
++ книгу
+- книга | C’est le nominatif.
+- книгой | C’est l’instrumental.
+- книге | C’est le datif ou le prépositionnel.
+= Complément direct : accusatif.
+
+? 1 retenir | Combien y a-t-il de cas en russe ?
+N 6
+= Nominatif, génitif, datif, accusatif, instrumental, prépositionnel.
+
+? 1 modeles | Complétez : « У меня нет ___. » (книга)
++ книги
+- книгу | Après « нет », on emploie le génitif.
+- книга | Après « нет », on emploie le génitif.
+- книгой | Après « нет », on emploie le génitif.
+= Absence : génitif.
+
+? 2 roles | Complétez : « Брат пишет ___. » (avec un stylo : ручка)
++ ручкой
+- с ручкой | Pour le moyen, on ne met pas « с ».
+- ручку | C’est l’accusatif.
+- ручке | C’est le datif ou le prépositionnel.
+= Moyen : instrumental seul.
+
+? 2 modeles | Complétez : « Она говорит с ___. » (подруга)
++ подругой
+- подруги | « С » (avec) demande l’instrumental.
+- подругу | « С » (avec) demande l’instrumental.
+- подруга | « С » (avec) demande l’instrumental.
+= Accompagnement : с + instrumental.
+
+? 2 adj | Complétez : « Я говорю о ___ книге. » (новая)
++ новой
+- новая | Le nom est au prépositionnel : l’adjectif aussi.
+- новую | C’est l’accusatif.
+- новом | C’est la forme du masculin et du neutre.
+= О новой книге.
+
+? 2 adj | Complétez : « Я читаю ___ книгу. » (новая)
++ новую
+- новая | L’adjectif se met à l’accusatif.
+- новой | Ce n’est pas la forme de l’accusatif.
+- новый | « Книга » est féminin.
+= Новую книгу : -ую, -у.
+
+? 2 roles | Complétez : « Ава получает письмо от ___. » (подруга)
++ подруги
+- подруге | « От » demande le génitif.
+- подругу | « От » demande le génitif.
+- подругой | « От » demande le génitif.
+= От кого? de qui ? génitif.
+
+? 2 retenir | Pourquoi peut-on changer l’ordre des mots en russe ?
++ Parce que les terminaisons montrent le rôle des mots
+- Parce que l’ordre n’a aucun effet | Il peut changer ce que l’on met en valeur.
+- Parce que les verbes n’ont pas de sujet | Ils en ont un.
+- Parce qu’il n’y a pas de grammaire | Les cas sont justement la grammaire.
+= Брат видит сестру = Сестру видит брат.
+
+? 3 adj | Complétez : « Мы помогаем ___. » (новые ученики)
++ новым ученикам
+- новые ученики | « Помогать » demande le datif.
+- новых учеников | C’est le génitif ou l’accusatif.
+- новыми учениками | C’est l’instrumental.
+= Datif pluriel : -ым, -ам.
+
+? 3 modeles | Complétez : « Я вижу ___ ученика и ___ дом. » (новый)
++ нового ; новый
+- новый ; нового | L’élève est animé, la maison non.
+- нового ; нового | « Дом » est inanimé : comme le nominatif.
+- новый ; новый | « Ученик » est animé : comme le génitif.
+= Accusatif masculin : animé = génitif, inanimé = nominatif.
+
+@chapitre aspect | Temps et aspect | fiches/premiere-l1-russe/temps-aspect.html | fiches/premiere-l1-russe/temps-aspect.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion choisir | Choisir l’aspect | 2. Choisir l’aspect
+@notion raconter | Raconter une lecture | 3. Raconter une lecture et sa préparation
+@notion voc | Le vocabulaire | Vocabulaire clé
+
+? 1 voc | Que veut dire « каждый день » ?
++ chaque jour
+- un jour | On dit « однажды ».
+- hier | On dit « вчера ».
+- toute la journée | On dit « весь день ».
+= Il annonce une habitude.
+
+? 1 choisir | Complétez : « Каждый вечер она ___ книгу. »
++ читает
+- прочитает | « Chaque soir » : habitude, donc imperfectif.
+- прочитала | « Chaque soir » : habitude, donc imperfectif.
+- читать | Il faut conjuguer.
+= Habitude au présent : imperfectif.
+
+? 1 retenir | Que veut dire « прочитаю » ?
++ je lirai (jusqu’au bout)
+- je lis en ce moment | On dit « читаю ».
+- je lisais | On dit « читал » ou « читала ».
+- j’ai lu | On dit « прочитал » ou « прочитала ».
+= Un perfectif conjugué comme un présent désigne le futur.
+
+? 1 retenir | Complétez : « Завтра мы ___ читать текст. »
++ будем
+- были | C’est le passé.
+- будут | C’est la forme de « ils ».
+- буду | C’est la forme de « je ».
+= Futur imperfectif : быть au futur + infinitif.
+
+? 2 choisir | Complétez : « Он два часа ___ статью, но не закончил. »
++ читал
+- прочитал | Il n’a pas fini : pas de résultat.
+- прочитает | C’est un futur.
+- прочитала | « Он » est masculin, et il n’a pas fini.
+= Durée, sans résultat : imperfectif.
+
+? 2 raconter | Complétez : « Она ___ книгу за два часа. » (elle l’a finie)
++ прочитала
+- читала | « За два часа » : en deux heures, avec un résultat.
+- прочитал | « Она » est féminin.
+- читает | L’action est finie.
+= Два часа : pendant deux heures. За два часа : en deux heures.
+
+? 2 choisir | Que veut dire « Она писала письмо » ?
++ Elle écrivait une lettre
+- Elle a fini sa lettre | On dirait « написала ».
+- Elle écrira une lettre | Le verbe est au passé.
+- Elle n’a pas écrit de lettre | Il n’y a pas de négation.
+= On montre l’action, pas le résultat.
+
+? 2 raconter | Que veut dire « дочитать » ?
++ finir de lire
+- commencer à lire | On dit « начать читать ».
+- relire | On dit « перечитать ».
+- lire à voix haute | On dit « читать вслух ».
+= До- : jusqu’au bout.
+
+? 2 choisir | Mettez au pluriel : « Он написал отзыв. »
++ Они написали отзыв.
+- Они написал отзыв. | Le verbe se met au pluriel : -ли.
+- Они написала отзыв. | C’est la forme du féminin.
+- Они писали отзыв. | L’aspect a changé : on perd l’idée de résultat.
+= -л, -ла, -ло, -ли.
+
+? 2 raconter | « В понедельник она читала рассказ, во вторник дочитала. » Quand a-t-elle fini ?
++ mardi
+- lundi | Ce jour-là, elle lisait encore.
+- mercredi | On dirait « в среду ».
+- elle n’a pas fini | « Дочитала » : elle a fini.
+= Понедельник, вторник, среда…
+
+? 3 retenir | Pourquoi un verbe perfectif n’a-t-il pas de vrai présent ?
++ Parce qu’il montre l’action comme achevée
+- Parce qu’il est toujours au passé | Il a aussi un futur.
+- Parce qu’il est irrégulier | Ce n’est pas une question de forme.
+- Parce qu’il est toujours négatif | L’aspect n’est pas la négation.
+= On ne peut pas être en train de faire une action déjà terminée.
+
+? 3 choisir | Complétez : « Вчера я ___ весь вечер и наконец ___ письмо. » (писать / написать, un garçon)
++ писал ; написал
+- написал ; писал | La durée demande l’imperfectif, le résultat le perfectif.
+- писал ; писал | « Наконец » annonce le résultat.
+- написал ; написал | « Весь вечер » annonce la durée.
+= Processus, puis résultat.
+
+@chapitre deplacements | Se déplacer | fiches/premiere-l1-russe/deplacements-lieux.html | fiches/premiere-l1-russe/deplacements-lieux.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lieu | Lieu, direction, origine | 2. Repères de lieu et trajet
+@notion trajet | Décrire un trajet | 3. Décrire un trajet complet avec repère de direction
+@notion voc | Le vocabulaire | Vocabulaire clé
+
+? 1 voc | Que veut dire « остановка » ?
++ l’arrêt (de bus)
+- la gare | On dit « вокзал ».
+- la rue | On dit « улица ».
+- la voiture | On dit « машина ».
+= Остановка автобуса.
+
+? 1 retenir | Quel mot demande d’où l’on vient ?
++ Откуда?
+- Куда? | Il demande où l’on va.
+- Где? | Il demande où l’on est.
+- Когда? | Il demande le moment.
+= Где? Куда? Откуда?
+
+? 1 retenir | Quel verbe emploie-t-on pour un trajet en bus, en ce moment ?
++ ехать
+- идти | C’est à pied.
+- ходить | C’est à pied, par habitude.
+- жить | Il veut dire « vivre ».
+= À pied : идти, ходить. En véhicule : ехать, ездить.
+
+? 1 lieu | Complétez : « Я в ___. » (библиотека, j’y suis)
++ библиотеке
+- библиотеку | On dit où l’on est : prépositionnel.
+- библиотеки | C’est le génitif.
+- библиотека | Après « в », le nom change.
+= Lieu : prépositionnel.
+
+? 2 retenir | Complétez : « Обычно мы ___ в город на автобусе. »
++ ездим
+- едем | « D’habitude » demande le verbe d’habitude.
+- идём | On va en bus, pas à pied.
+- ходим | On va en bus, pas à pied.
+= Habitude, en véhicule : ездить.
+
+? 2 trajet | Complétez : « Сейчас я ___ в библиотеку пешком. »
++ иду
+- хожу | « En ce moment » demande « идти ».
+- еду | « Пешком » veut dire « à pied ».
+- езжу | « Пешком » veut dire « à pied ».
+= Сейчас + à pied : иду.
+
+? 2 lieu | Complétez : « Мы возвращаемся с ___. » (рынок)
++ рынка
+- рынок | « С » (de) demande le génitif.
+- рынке | C’est le prépositionnel.
+- рынку | C’est le datif.
+= На рынке → с рынка ; в школе → из школы.
+
+? 2 trajet | Quelle est la différence entre « дома » et « домой » ?
++ « дома » : à la maison ; « домой » : vers la maison
+- « дома » : vers la maison ; « домой » : à la maison | C’est l’inverse.
+- Aucune | L’un dit où l’on est, l’autre où l’on va.
+- « дома » est le passé de « домой » | Ce ne sont pas des verbes.
+= Я дома. Я иду домой.
+
+? 2 lieu | Comment dit-on « en bus » ?
++ на автобусе
+- в автобус | Cela veut dire « dans le bus », avec un mouvement.
+- с автобуса | Cela veut dire « du bus ».
+- автобус | Il faut « на » et le prépositionnel.
+= На + prépositionnel : на автобусе, на машине.
+
+? 2 trajet | « Она идёт из школы в библиотеку. » Où va-t-elle ?
++ à la bibliothèque
+- à l’école | « Из школы » : elle en vient.
+- à la maison | On dirait « домой ».
+- nulle part, elle lit | « Идёт » : elle marche.
+= Из + génitif : origine. В + accusatif : direction.
+
+? 3 lieu | Complétez : « Я еду ___ Дакара ___ Каолак. »
++ из ; в
+- в ; из | L’origine se dit avec « из ».
+- с ; на | Avec une ville, on dit « из » et « в ».
+- от ; к | Ces mots servent surtout pour des personnes.
+= Из Дакара (génitif), в Каолак (accusatif).
+
+? 3 trajet | Quelle phrase dit une habitude ?
++ Она ходит в школу каждый день.
+- Она идёт в школу. | C’est en ce moment.
+- Она едет в школу на автобусе. | C’est en ce moment.
+- Она пошла в школу. | C’est un fait passé.
+= Ходить, ездить : habitude.
+
+@chapitre senegal-russie | Sénégal et Russie | fiches/premiere-l1-russe/senegal-russie.html | fiches/premiere-l1-russe/senegal-russie.html#entrainement | 
+@notion texte | Se repérer | 1. Support original
+@notion comp | Comparer | 2. Exprimer une comparaison
+@notion ecoles | Deux écoles | 3. Comparer deux établissements scolaires fictifs
+@notion voc | Le vocabulaire | Vocabulaire clé
+
+? 1 voc | Que veut dire « страна » ?
++ pays
+- capitale | On dit « столица ».
+- océan | On dit « океан ».
+- étrange | On dit « странный ».
+= Россия и Сенегал — разные страны.
+
+? 1 texte | « Столица Сенегала — Дакар. » Que dit cette phrase ?
++ La capitale du Sénégal est Dakar
+- Dakar est au bord de l’océan | C’est vrai, mais la phrase ne le dit pas.
+- Dakar est plus grande que Moscou | La phrase ne compare rien.
+- J’habite à Dakar | On dirait « Я живу в Дакаре ».
+= Le tiret remplace le verbe « être ».
+
+? 1 texte | Où se trouve la Russie ?
++ в Европе и Азии
+- в Африке | C’est le cas du Sénégal.
+- в Америке | Elle en est séparée par un détroit.
+- только в Европе | Sa plus grande partie est en Asie.
+= Россия расположена в Европе и Азии.
+
+? 1 comp | Que veut dire « больше » ?
++ plus grand, plus
+- plus petit, moins | On dit « меньше ».
+- pareil | On dit « такой же ».
+- très | On dit « очень ».
+= Больше / меньше.
+
+? 2 comp | Complétez : « В Москве холоднее, ___ в Дакаре. »
++ чем
+- что | « Что » veut dire « que » après « dire » ou « savoir ».
+- как | « Как » veut dire « comme » ou « comment ».
+- а | « А » oppose deux phrases.
+= Холоднее, чем… : plus froid que…
+
+? 2 comp | Complétez : « Москва больше ___. » (Дакар)
++ Дакара
+- Дакар | Sans « чем », on emploie le génitif.
+- Дакаре | C’est le prépositionnel.
+- Дакару | C’est le datif.
+= Больше Дакара = больше, чем Дакар.
+
+? 2 texte | Quel mot oppose deux phrases : « В Москве холодно, ___ в Дакаре тепло » ?
++ а
+- и | « И » veut dire « et » : il ajoute.
+- или | « Или » veut dire « ou ».
+- потому что | Il donne une cause.
+= А : alors que.
+
+? 2 ecoles | Que veut dire « в обеих школах » ?
++ dans les deux écoles
+- dans une seule école | « Обе » : toutes les deux.
+- dans aucune école | « Обе » : toutes les deux.
+- dans la nouvelle école | « Nouvelle » se dit « новая ».
+= Оба (masculin, neutre), обе (féminin).
+
+? 2 ecoles | Que veut dire « тоже » ?
++ aussi
+- mais | On dit « но ».
+- toujours | On dit « всегда ».
+- seulement | On dit « только ».
+= В школе Б тоже есть библиотека.
+
+? 2 comp | Complétez : « Климат этих стран ___. » (est différent)
++ различается
+- похож | C’est « ressemble ».
+- находится | C’est « se trouve ».
+- нравится | C’est « plaît ».
+= Разный : différent.
+
+? 3 ecoles | Une école de Moscou ouvre sa bibliothèque l’après-midi. Que peut-on conclure ?
++ Это пример одной школы
+- Все школы России работают так | Un seul exemple ne suffit pas.
+- В России нет библиотек утром | Un seul exemple ne suffit pas.
+- В Сенегале нет библиотек | Le texte ne le dit pas.
+= Un exemple ne décrit pas tout un pays.
+
+? 3 comp | Traduisez : « Les horaires sont différents, mais les élèves aiment lire. »
++ Расписания разные, но ученики любят читать.
+- Расписания разные, или ученики любят читать. | « Или » veut dire « ou ».
+- Расписания похожие, но ученики любят читать. | « Похожие » veut dire « semblables ».
+- Расписания разные, но ученики любит читать. | Au pluriel : « любят ».
+= Но : mais.
+
+@chapitre pouchkine | Pouchkine : « Matin d’hiver » | fiches/premiere-l1-russe/pouchkine-matin-hiver.html | fiches/premiere-l1-russe/pouchkine-matin-hiver.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion lire | Comprendre le poème | 3. Lire et reformuler
+@notion adj | Accorder l’adjectif | 4. Accorder l’adjectif
+@notion voix | Lire à voix haute | 5. Lire à voix haute et justifier une impression
+
+? 1 retenir | À quel siècle a vécu Alexandre Pouchkine ?
++ surtout au XIXe siècle
+- au XVIIe siècle | Il est né en 1799.
+- au XXe siècle | Il est mort en 1837.
+- au Moyen Âge | Il est né en 1799.
+= 1799-1837. Il compose « Зимнее утро » en 1829.
+
+? 1 voc | Que veut dire « утро » ?
++ matin
+- hiver | On dit « зима ».
+- soir | On dit « вечер ».
+- soleil | On dit « солнце ».
+= Доброе утро! : bonjour (le matin).
+
+? 1 retenir | Que veut dire « мороз » ?
++ le gel, le grand froid
+- la neige | On dit « снег ».
+- la mort | On dit « смерть ».
+- la mer | On dit « море ».
+= On connaît « Дед Мороз », le Père Noël russe.
+
+? 1 lire | Quelle saison décrit le poème « Зимнее утро » ?
++ l’hiver
+- l’été | « Été » se dit « лето ».
+- le printemps | « Printemps » se dit « весна ».
+- l’automne | « Automne » se dit « осень ».
+= Зима → зимний, зимнее.
+
+? 2 lire | Quels moments le poème oppose-t-il ?
++ la tempête d’hier et le soleil du matin
+- la ville et la campagne | Ce n’est pas l’opposition principale.
+- la guerre et la paix | C’est le titre d’un roman de Tolstoï.
+- le jour et l’année suivante | Il parle d’hier et d’aujourd’hui.
+= Вчера была метель, а сегодня светит солнце.
+
+? 2 adj | Complétez : « ___ утро » (чудесный)
++ чудесное
+- чудесный | « Утро » est neutre.
+- чудесная | « Утро » est neutre.
+- чудесные | C’est la forme du pluriel.
+= Чудесный день, чудесная погода, чудесное утро.
+
+? 2 adj | Complétez : « ___ погода » (холодный)
++ холодная
+- холодный | « Погода » est féminin.
+- холодное | « Погода » est féminin.
+- холодно | C’est l’adverbe : « il fait froid ».
+= Nom en -а : adjectif en -ая.
+
+? 2 lire | Que ressent celui qui parle dans le poème ?
++ de l’admiration pour la nature
+- de la colère | Le ton est joyeux.
+- de l’ennui | C’est plutôt l’impression du poème de Blok.
+- de la peur | Il invite à profiter du matin.
+= Il trouve la journée « чудесный » : merveilleuse.
+
+? 2 voix | À quoi servent les petits accents écrits sur les mots russes d’une fiche ?
++ à montrer la syllabe que l’on prononce plus fort
+- à changer le sens de la lettre | La lettre reste la même.
+- à marquer le pluriel | Ils ne marquent pas le nombre.
+- ils sont obligatoires dans les livres | D’habitude, on ne les écrit pas.
+= У́тро, зимо́й, окно́.
+
+? 2 retenir | Traduisez : « Сегодня холодно, но светит солнце. »
++ Aujourd’hui il fait froid, mais le soleil brille.
+- Hier il faisait froid, mais le soleil brillait. | « Сегодня » veut dire « aujourd’hui ».
+- Aujourd’hui il fait chaud et le soleil brille. | « Холодно » : il fait froid.
+- Aujourd’hui il fait froid et il neige. | « Солнце » veut dire « soleil ».
+= Светить : briller.
+
+? 3 voix | Vous résumez le poème avec vos mots. Que faut-il préciser ?
++ que c’est votre reformulation, pas une citation
+- que c’est un vers de Pouchkine | On n’attribue pas ses propres mots à un auteur.
+- rien, c’est la même chose | Une citation doit être exacte.
+- que le poème n’existe pas | Il existe : il a paru en 1830.
+= Guillemets seulement pour les mots exacts.
+
+? 3 adj | Complétez : « Мне нравятся ___ дни. » (зимний)
++ зимние
+- зимний | « Дни » est un pluriel.
+- зимняя | « Дни » est un pluriel.
+- зимные | C’est un adjectif mou : -ние.
+= Зимний, зимняя, зимнее, зимние.
+
+@chapitre gogol | Gogol : « Le Manteau » | fiches/premiere-l1-russe/gogol-manteau.html | fiches/premiere-l1-russe/gogol-manteau.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion recit | Comprendre le récit | 2. Support original – récit simplifié
+@notion passe | Le passé, « se moquer de » | 3. L’expression du passé
+@notion objet | Le sens du manteau | 4. Comprendre la valeur d’un objet dans un récit
+
+? 1 retenir | Que veut dire « Шинель », le titre de la nouvelle ?
++ Le manteau
+- Le nez | C’est une autre nouvelle de Gogol : « Нос ».
+- La casquette | Le titre parle d’un manteau.
+- Le tailleur | On dit « портной ».
+= C’est un long manteau d’uniforme.
+
+? 1 recit | Quel est le métier d’Akaki Akakiévitch ?
++ fonctionnaire
+- tailleur | C’est lui qui fait faire un manteau.
+- médecin | Il travaille dans une administration.
+- soldat | Il recopie des papiers.
+= Он бедный чиновник.
+
+? 1 voc | Que veut dire « бедный » ?
++ pauvre
+- riche | On dit « богатый ».
+- vieux | On dit « старый ».
+- nouveau | On dit « новый ».
+= Бедный чиновник.
+
+? 1 recit | De quoi Akaki a-t-il besoin en hiver ?
++ d’un nouveau manteau
+- d’une nouvelle maison | Le récit parle d’un manteau.
+- d’un cheval | Le récit parle d’un manteau.
+- d’un livre | Le récit parle d’un manteau.
+= Зимой ему нужна новая шинель.
+
+? 2 passe | Mettez au passé : « Он переписывает бумаги. »
++ Он переписывал бумаги.
+- Он переписывала бумаги. | « Он » est masculin.
+- Он переписывали бумаги. | « Он » est un singulier.
+- Он будет переписывать бумаги. | C’est le futur.
+= Переписывать : recopier.
+
+? 2 passe | Complétez : « Они смеются над ___. » (чиновник)
++ чиновником
+- чиновника | « Над » demande ici l’instrumental.
+- чиновнику | « Над » demande ici l’instrumental.
+- чиновник | « Над » demande ici l’instrumental.
+= Смеяться над + instrumental : se moquer de.
+
+? 2 recit | Comment obtient-il son nouveau manteau ?
++ Il économise longtemps
+- Il le vole | Il met de l’argent de côté.
+- On le lui prête | Il le fait faire avec son argent.
+- Il le trouve dans la rue | Il met de l’argent de côté.
+= Он долго экономит деньги.
+
+? 2 objet | Complétez : « Ему трудно из-за ___. » (холод)
++ холода
+- холод | « Из-за » demande le génitif.
+- холоде | « Из-за » demande le génitif.
+- холодом | « Из-за » demande le génitif.
+= Из-за : à cause de.
+
+? 2 objet | Que peut représenter le manteau, en plus de la chaleur ?
++ le désir d’être respecté par les autres
+- l’amour de la mer | Le récit se passe dans une administration.
+- la peur des animaux | Rien ne le suggère.
+- le goût des voyages | Akaki ne voyage pas.
+= C’est une interprétation : on la justifie avec le récit.
+
+? 2 retenir | Quel genre de texte est « Le Manteau » ?
++ une nouvelle : un récit court
+- un poème | C’est un récit en prose.
+- une pièce de théâtre | C’est un récit.
+- un article de journal | C’est une histoire inventée.
+= Elle paraît dans les œuvres de Gogol de 1842.
+
+? 3 passe | Complétez : « Он долго ___ деньги, потом ___ шинель. » (собирать, получить)
++ собирал ; получил
+- собрал ; получал | La durée demande l’imperfectif, le résultat le perfectif.
+- собирала ; получила | « Он » est masculin.
+- собирает ; получал | On raconte au passé, avec un résultat à la fin.
+= Долго → imperfectif ; résultat → perfectif.
+
+? 3 objet | Quelle phrase est une interprétation, et non un fait du récit ?
++ Akaki veut surtout que les autres le regardent autrement.
+- Akaki recopie des papiers. | Le récit le dit.
+- Akaki économise de l’argent. | Le récit le dit.
+- Akaki perd son manteau. | Le récit le dit.
+= Une interprétation se présente avec « я думаю, что… ».
+
+@chapitre tolstoi | Tolstoï : la fourmi et la colombe | fiches/premiere-l1-russe/tolstoi-fourmi-colombe.html | fiches/premiere-l1-russe/tolstoi-fourmi-colombe.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion recit | Comprendre la fable | 2. Support original – reformulation
+@notion datif | Le datif et l’ordre des faits | 3. Datif et chronologie
+@notion morale | La morale | 4. Ordonner un récit, puis formuler sa morale
+
+? 1 retenir | Qui avait déjà raconté cette fable avant Tolstoï ?
++ Ésope
+- Pouchkine | La fable est bien plus ancienne.
+- Tchekhov | Il est plus jeune que Tolstoï.
+- Gogol | La fable est bien plus ancienne.
+= Tolstoï l’a reprise dans un livre de lecture pour enfants.
+
+? 1 retenir | Que veut dire « муравей » ?
++ fourmi
+- colombe | On dit « голубка ».
+- branche | On dit « ветка ».
+- ruisseau | On dit « ручей ».
+= En russe, « муравей » est masculin.
+
+? 1 recit | Que lance la colombe à la fourmi ?
++ une branche
+- une pierre | Elle veut la sauver.
+- du pain | La fourmi est dans l’eau.
+- une corde | Elle lance « ветку ».
+= Голубка бросает ему ветку.
+
+? 1 voc | Que veut dire « вода » ?
++ eau
+- danger | On dit « опасность ».
+- ami | On dit « друг ».
+- vent | On dit « ветер ».
+= Муравей попал в воду.
+
+? 2 datif | Complétez : « Муравей помогает ___. » (голубка)
++ голубке
+- голубку | « Помогать » demande le datif.
+- голубка | « Помогать » demande le datif.
+- голубкой | « Помогать » demande le datif.
+= Помогать + datif.
+
+? 2 datif | Complétez : « Голубка помогла ___. » (он)
++ ему
+- его | « Помочь » demande le datif.
+- он | « Помочь » demande le datif.
+- им | C’est l’instrumental, ou « à eux ».
+= Он → ему ; она → ей ; они → им.
+
+? 2 datif | Mettez dans l’ordre : la fourmi aide la colombe (A), la fourmi tombe à l’eau (B), la colombe lance une branche (C).
++ B, C, A
+- A, B, C | La fourmi est d’abord en danger.
+- C, B, A | La branche vient après la chute.
+- B, A, C | La colombe aide en premier.
+= Сначала, потом, позже.
+
+? 2 morale | Quelle est la morale de cette fable ?
++ Нужно помогать друг другу
+- Нужно всегда молчать | « Il faut toujours se taire » : ce n’est pas le sujet.
+- Нельзя пить воду | « On ne doit pas boire d’eau » : c’est faux.
+- Маленькие не нужны | « Les petits ne servent à rien » : c’est l’inverse.
+= Il faut s’entraider.
+
+? 2 morale | Que veut dire « друг другу » ?
++ l’un à l’autre
+- à un ami riche | L’expression ne parle pas de richesse.
+- à personne | On dit « никому ».
+- à lui seul | L’expression parle de deux personnes.
+= Друг друга, друг другу, друг с другом.
+
+? 2 recit | Pourquoi la fourmi est-elle descendue au ruisseau ?
++ pour boire
+- pour nager | Elle est tombée à l’eau sans le vouloir.
+- pour chercher la colombe | Elle ne la connaît pas encore.
+- pour pêcher | Elle voulait boire.
+= Захотеть напиться : avoir envie de boire.
+
+? 3 datif | Mettez au féminin, puis au pluriel : « Он помог другу. »
++ Она помогла другу ; Они помогли другу
+- Она помог другу ; Они помог другу | Le verbe s’accorde.
+- Она помогла друга ; Они помогли друга | « Помочь » demande le datif.
+- Она помогали другу ; Они помогала другу | Les terminaisons sont inversées, et l’aspect a changé.
+= Помог, помогла, помогло, помогли.
+
+? 3 morale | Quelle phrase est une morale, et non un résumé ?
++ Un petit ami peut être d’un grand secours.
+- Une fourmi est tombée dans l’eau. | C’est un fait du récit.
+- La colombe a lancé une branche. | C’est un fait du récit.
+- La fourmi a aidé la colombe. | C’est un fait du récit.
+= La morale vaut pour tout le monde, pas seulement pour les personnages.
+
+@chapitre tchekhov | Tchekhov : « Vanka » | fiches/premiere-l1-russe/tchekhov-vanka.html | fiches/premiere-l1-russe/tchekhov-vanka.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion recit | Comprendre la situation | 2. Support original – la situation
+@notion lettre | Écrire une lettre | 3. Écrire une demande
+@notion souhait | Souhait et résultat | 4. Lire une lettre : distinguer souhait et résultat
+
+? 1 recit | À qui Vanka écrit-il ?
++ à son grand-père
+- à son patron | Il vit chez lui.
+- à sa sœur | Il écrit à « дедушке ».
+- au journal | C’est l’histoire qui a paru dans un journal.
+= Он пишет письмо дедушке.
+
+? 1 retenir | Quel âge a Vanka ?
+N 9
+= Ему девять лет.
+
+? 1 voc | Que veut dire « помощь » ?
++ aide
+- lettre | On dit « письмо ».
+- village | On dit « деревня ».
+- mémoire | On dit « память ».
+= Спасибо за помощь! : merci pour votre aide !
+
+? 1 lettre | Comment commence une lettre à son grand-père ?
++ Дорогой дедушка!
+- Дорогая дедушка! | « Дедушка » finit par -а, mais il est masculin.
+- До свидания! | C’est « au revoir ».
+- Спасибо! | C’est « merci ».
+= Дорогой друг! Дорогая подруга!
+
+? 2 recit | Que veut Vanka ?
++ rentrer au village
+- rester en ville | La vie y est dure pour lui.
+- devenir cordonnier | Il est malheureux chez le cordonnier.
+- acheter un manteau | C’est l’histoire de Gogol.
+= Он хочет вернуться в деревню.
+
+? 2 recit | Pourquoi veut-il partir ?
++ потому что ему трудно
+- потому что ему весело | « Весело » : il s’amuse. C’est l’inverse.
+- потому что ему жарко | L’histoire se passe à Noël.
+- потому что он богатый | Il est pauvre.
+= Потому что : parce que.
+
+? 2 lettre | Complétez : « Пожалуйста, напиши ___. » (я)
++ мне
+- меня | « Écrire à » demande le datif.
+- я | « Écrire à » demande le datif.
+- мной | C’est l’instrumental.
+= Я → мне ; ты → тебе.
+
+? 2 souhait | Complétez : « Он хочет, чтобы дедушка ___ ему. » (помочь)
++ помог
+- поможет | Après « чтобы », on emploie la forme du passé.
+- помогает | Après « чтобы », on emploie la forme du passé.
+- помочь | Le sujet est différent : il ne faut pas l’infinitif.
+= Хотеть, чтобы + forme du passé.
+
+? 2 souhait | « Он надеется, что письмо дойдёт. » Que sait-on ?
++ Il l’espère, mais ce n’est pas sûr
+- La lettre est arrivée | C’est un espoir.
+- La lettre est perdue | La phrase ne le dit pas.
+- Il n’a pas écrit | Il a écrit une lettre.
+= Надеяться : espérer.
+
+? 2 retenir | Que veut dire « сапожник » ?
++ cordonnier
+- tailleur | On dit « портной ».
+- garçon | On dit « мальчик ».
+- facteur | On dit « почтальон ».
+= Vanka est apprenti chez un cordonnier.
+
+? 3 souhait | Complétez : « Она хочет, чтобы подруга ___ письмо. » (написать)
++ написала
+- написал | « Подруга » est féminin.
+- напишет | Après « чтобы », on emploie la forme du passé.
+- написать | Le sujet est différent : il ne faut pas l’infinitif.
+= La forme s’accorde avec « подруга ».
+
+? 3 recit | Le résumé ne dit pas si la lettre est arrivée. Que répondez-vous ?
++ « Le texte ne le dit pas. »
+- « Oui, le grand-père est venu. » | Rien ne le dit dans ce résumé.
+- « Non, elle a brûlé. » | Rien ne le dit dans ce résumé.
+- « Vanka l’a jetée. » | Rien ne le dit dans ce résumé.
+= On ne répond qu’avec ce que le texte donne.
+
+@chapitre blok | Blok : la nuit et la ville | fiches/premiere-l1-russe/blok-nuit-ville.html | fiches/premiere-l1-russe/blok-nuit-ville.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion ambiance | L’atmosphère | 2. Support original : observer l’atmosphère
+@notion adj | Adjectifs et phrase sans verbe | 3. Adjectifs et phrase nominale
+@notion image | Observer ou interpréter | 4. Image poétique : décrire sans confondre observation et interprétation
+
+? 1 retenir | Qui est Alexandre Blok ?
++ un poète russe du début du XXe siècle
+- un peintre du Moyen Âge | Il est né en 1880.
+- un chimiste | Le chimiste est Mendeleïev.
+- un compositeur | Le compositeur est Tchaïkovski.
+= 1880-1921.
+
+? 1 retenir | Que veut dire « аптека » ?
++ pharmacie
+- appétit | On dit « аппетит ».
+- atelier | On dit « мастерская ».
+- appartement | On dit « квартира ».
+= У аптеки : près de la pharmacie.
+
+? 1 voc | Que veut dire « тёмный » ?
++ sombre
+- clair | On dit « светлый ».
+- calme | On dit « тихий ».
+- chaud | On dit « тёплый ».
+= Тёмная улица : une rue sombre.
+
+? 1 ambiance | À quel moment se passe la scène ?
++ ночью
+- утром | C’est le poème de Pouchkine.
+- днём | La lumière est faible et il fait nuit.
+- летом | Le poème nomme la nuit, pas l’été.
+= Ночь : la nuit.
+
+? 2 retenir | Dans ce poème, que veut dire « фонарь » ?
++ le réverbère, la lampe de la rue
+- la lampe de poche | Le mot a aussi ce sens, mais pas ici.
+- le phare d’un port | Le mot est « маяк ».
+- le feu de bois | On dit « костёр ».
+= Le contexte aide à choisir le sens.
+
+? 2 ambiance | Quel effet produisent les répétitions du poème ?
++ une impression de monotonie
+- une impression de fête | L’ambiance est triste.
+- une impression de vitesse | Rien ne semble changer.
+- une impression de victoire | L’ambiance est triste.
+= Ничего не меняется : rien ne change.
+
+? 2 adj | Complétez : « ___ улица » (тёмный)
++ тёмная
+- тёмный | « Улица » est féminin.
+- тёмное | « Улица » est féminin.
+- тёмные | C’est la forme du pluriel.
+= Тёмный город, тёмная улица, тёмное окно.
+
+? 2 adj | Qu’est-ce qu’une phrase nominale ?
++ une phrase sans verbe
+- une phrase sans nom | Elle est faite surtout de noms.
+- une phrase qui pose une question | Ce n’est pas son rôle.
+- une phrase au passé | Elle n’a pas de verbe.
+= Une suite de noms peut suffire à créer une image.
+
+? 2 image | Quelle phrase est une observation, et non une interprétation ?
++ У аптеки горит фонарь.
+- La ville est comme une prison. | C’est une interprétation.
+- Le poète est désespéré. | C’est une interprétation.
+- La vie n’a pas de sens. | C’est une interprétation.
+= On observe d’abord, on interprète ensuite, avec des preuves.
+
+? 2 ambiance | Comment se dit « la lumière est faible, terne » ?
++ Свет тусклый
+- Свет яркий | « Яркий » veut dire « vif, lumineux ».
+- Солнце светит | C’est « le soleil brille ».
+- Свет быстрый | « Быстрый » veut dire « rapide ».
+= Тусклый ≠ яркий.
+
+? 3 image | Comparez les deux poètes : complétez « У Пушкина светит солнце, ___ у Блока свет тусклый. »
++ а
+- потому что | On oppose, on n’explique pas.
+- или | « Или » veut dire « ou ».
+- чтобы | « Чтобы » veut dire « pour que ».
+= А : alors que.
+
+? 3 image | Comment justifier que l’ambiance du poème est triste ?
++ en citant l’adjectif « тусклый »
+- en disant que l’hiver est froid | Le poème parle de la nuit et de la rue.
+- en racontant sa propre journée | On part du texte.
+- en disant que tous les poèmes russes sont tristes | C’est faux et trop général.
+= Impression + mot du texte.

@@ -1,0 +1,474 @@
+# Quiz de la page simulation/ – Seconde, russe. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id seconde-russe
+@classe Seconde
+@series S L
+@matiere Russe
+
+@chapitre alphabet | L’alphabet, se présenter | fiches/seconde-l-russe/alphabet-presentation.html | fiches/seconde-l-russe/alphabet-presentation.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lettres | Les lettres | L’alphabet
+@notion voc | Le vocabulaire | Vocabulaire
+@notion poss | Pronoms et possessifs | 2. Pronoms et possessifs
+@notion quest | Questions, avoir, âge | 3. Questions
+
+? 1 lettres | Comment se prononce la lettre Р ?
++ comme un « r » roulé
+- comme un « p » | Le « p » s’écrit П.
+- comme un « b » | Le « b » s’écrit Б.
+- comme un « f » | Le « f » s’écrit Ф.
+= C’est un faux ami, comme В (v), Н (n) et С (s).
+
+? 1 lettres | Que veut dire le mot « ресторан » ?
++ restaurant
+- respiration | Lisez lettre par lettre : r-e-s-t-o-r-a-n.
+- repos | Lisez lettre par lettre : r-e-s-t-o-r-a-n.
+- presse | La première lettre est un « r », pas un « p ».
+= Р = r, С = s, Н = n.
+
+? 1 voc | Que veut dire « Спасибо » ?
++ Merci
+- Bonjour | On dit « Здравствуйте ».
+- Au revoir | On dit « До свидания ».
+- Oui | On dit « да ».
+= On répond : « Пожалуйста ».
+
+? 1 retenir | Comment dit-on « je suis élève » (un garçon) ?
++ Я ученик
+- Я есть ученик | Au présent, on ne dit pas « être ».
+- Меня ученик | « Меня » sert pour dire son nom.
+- Мой ученик | C’est « mon élève ».
+= Pas de verbe « être » au présent, et pas d’article.
+
+? 2 poss | Complétez : « ___ книга » (ma)
++ моя
+- мой | « Книга » finit par -а : féminin.
+- моё | C’est la forme du neutre.
+- мои | C’est la forme du pluriel.
+= Мой брат, моя книга, моё окно, мои книги.
+
+? 2 retenir | Quel est le genre de « окно » ?
++ neutre
+- masculin | Un masculin finit souvent par une consonne.
+- féminin | Un féminin finit souvent par -а ou -я.
+- ce mot n’a pas de genre | Tous les noms ont un genre au singulier.
+= Neutre : -о ou -е.
+
+? 2 quest | Comment dit-on « j’ai seize ans » ?
++ Мне шестнадцать лет
+- Я шестнадцать лет | L’âge se dit avec « мне ».
+- У меня шестнадцать лет | Cette tournure sert pour ce que l’on possède.
+- Мне шестнадцать год | De 5 à 20, on dit « лет ».
+= Mot à mot : à moi seize ans.
+
+? 2 quest | Comment dit-on « j’ai un frère » ?
++ У меня есть брат
+- Я есть брат | On dit « chez moi il y a ».
+- Мне есть брат | On emploie « у меня ».
+- Меня зовут брат | Cela voudrait dire « je m’appelle Frère ».
+= У меня есть, у тебя есть…
+
+? 2 quest | « Кто это? » Que demande-t-on ?
++ qui c’est
+- ce que c’est | On dit « Что это? ».
+- où c’est | On dit « Где это? ».
+- pourquoi | On dit « Почему? ».
+= Кто : une personne. Что : une chose.
+
+? 2 voc | Que veut dire « сестра » ?
++ sœur
+- mère | On dit « мать ».
+- frère | On dit « брат ».
+- famille | On dit « семья ».
+= Мать, отец, брат, сестра.
+
+? 3 quest | Complétez : « Ей двадцать один ___. »
++ год
+- лет | Après 21, on revient à « год ».
+- года | « Года » suit 2, 3, 4.
+- годы | Cette forme ne suit pas un nombre ainsi.
+= 1, 21 : год ; 2, 3, 4 : года ; 5 à 20 : лет.
+
+? 3 retenir | Vous parlez à un professeur. Que dites-vous ?
++ Как вас зовут?
+- Как тебя зовут? | On tutoie avec « тебя ».
+- Как меня зовут? | C’est « comment je m’appelle ? ».
+- Как его зовут? | C’est « comment s’appelle-t-il ? ».
+= Вы : politesse ou plusieurs personnes.
+
+@chapitre journee | Ma journée au présent | fiches/seconde-l-russe/journee-verbes.html | fiches/seconde-l-russe/journee-verbes.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabulaire
+@notion pres | Le présent | 1. Présent
+@notion sia | Les verbes en -ся | 3. Verbes en -ся
+@notion heure | Les nombres et l’heure | 4. Nombres et heure
+@notion neg | La négation | 5. Double négation
+@notion piege | Les pièges | Pièges à éviter
+
+? 1 voc | Que veut dire « утром » ?
++ le matin
+- le soir | On dit « вечером ».
+- demain | On dit « завтра ».
+- toujours | On dit « всегда ».
+= Утром, днём, вечером.
+
+? 1 pres | Complétez : « Я ___ книгу. » (читать)
++ читаю
+- читает | C’est la forme de « il » ou « elle ».
+- читаешь | C’est la forme de « tu ».
+- читать | Il faut conjuguer.
+= Читаю, читаешь, читает, читаем, читаете, читают.
+
+? 1 retenir | Comment dit-on « je ne fume pas » ?
++ Я не курю
+- Я нет курю | « Нет » veut dire « non ». La négation du verbe est « не ».
+- Я курю не | « Не » vient avant le verbe.
+- Не я курю | Cela veut dire « ce n’est pas moi qui fume ».
+= Не + verbe.
+
+? 1 heure | Que veut dire « семь » ?
++ sept
+- huit | On dit « восемь ».
+- six | On dit « шесть ».
+- dix | On dit « десять ».
+= Пять, шесть, семь, восемь, девять, десять.
+
+? 2 pres | Complétez : « Они ___ по-русски. » (говорить)
++ говорят
+- говорют | Ce verbe est de la deuxième conjugaison : -ят.
+- говорит | C’est la forme de « il » ou « elle ».
+- говорим | C’est la forme de « nous ».
+= Говорю, говоришь, говорит, говорим, говорите, говорят.
+
+? 2 heure | Complétez : « три ___ » (trois heures)
++ часа
+- час | « Час » suit 1.
+- часов | « Часов » suit 5 à 20.
+- часы | C’est « la montre » ou « les heures ».
+= 1 час ; 2, 3, 4 часа ; 5 à 20 часов.
+
+? 2 neg | Comment dit-on « il ne se repose jamais » ?
++ Он никогда не отдыхает
+- Он никогда отдыхает | Il faut aussi « не ».
+- Он не отдыхает всегда | « Всегда » veut dire « toujours ».
+- Он ничего не отдыхает | « Ничего » veut dire « rien ».
+= Le russe met deux négations : никогда не.
+
+? 2 piege | Complétez : « Я говорю ___. » (russe)
++ по-русски
+- русский | Avec « parler », on dit « по-русски ».
+- русский язык | On dit « я изучаю русский язык ».
+- Россия | C’est « la Russie ».
+= Говорить по-русски ; изучать русский язык.
+
+? 2 sia | Complétez : « Она ___ в школе. » (учиться)
++ учится
+- учусь | C’est la forme de « je ».
+- учит | Il manque -ся.
+- учатся | C’est la forme de « ils ».
+= -ся après une consonne, -сь après une voyelle.
+
+? 2 piege | Vous allez à l’école à pied tous les jours. Que dites-vous ?
++ Я хожу в школу
+- Я иду в школу | « Идти » : en ce moment.
+- Я еду в школу | « Ехать » : en véhicule, en ce moment.
+- Я живу в школу | « Жить » veut dire « vivre ».
+= Habitude, à pied : ходить.
+
+? 3 pres | Complétez : « Мы ___ чай. » (хотеть)
++ хотим
+- хочем | Au pluriel, ce verbe change de modèle.
+- хочу | C’est la forme de « je ».
+- хотят | C’est la forme de « ils ».
+= Хочу, хочешь, хочет, хотим, хотите, хотят.
+
+? 3 heure | « Уроки начинаются в восемь часов. » Que veut dire cette phrase ?
++ Les cours commencent à huit heures
+- Les cours finissent à huit heures | « Начинаться » veut dire « commencer ».
+- Les cours durent huit heures | « В » indique le moment.
+- Les cours commencent à dix-huit heures | « Восемь » veut dire « huit ».
+= В + heure : à… heures.
+
+@chapitre cas | Les cas | fiches/seconde-l-russe/cas.html | fiches/seconde-l-russe/cas.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabulaire
+@notion acc | L’accusatif | 2. L’accusatif
+@notion prep | Le prépositionnel | 3. Le prépositionnel
+@notion gen | Le génitif | 4. Le génitif
+@notion gde | Où ? ou vers où ? | 5. Где или куда?
+
+? 1 retenir | À quoi sert la terminaison d’un nom russe ?
++ à montrer sa fonction dans la phrase
+- à montrer le temps | C’est le verbe qui montre le temps.
+- seulement à faire joli | Elle change le sens de la phrase.
+- à poser une question | On emploie un mot interrogatif.
+= Le russe a six cas.
+
+? 1 voc | Que veut dire « рынок » ?
++ marché
+- rue | On dit « улица ».
+- hôpital | On dit « больница ».
+- fleuve | On dit « река ».
+= На рынке : au marché.
+
+? 1 gde | Quel mot demande le lieu où l’on est ?
++ Где?
+- Куда? | Il demande où l’on va.
+- Когда? | Il demande le moment.
+- Кто? | Il demande la personne.
+= Где? lieu. Куда? direction.
+
+? 1 acc | Complétez : « Я читаю ___. » (книга)
++ книгу
+- книга | C’est le nominatif, pour le sujet.
+- книги | C’est le génitif singulier ou le pluriel.
+- книге | C’est le prépositionnel ou le datif.
+= Féminin en -а : accusatif en -у.
+
+? 2 prep | Complétez : « Я живу в ___. » (Дакар)
++ Дакаре
+- Дакар | On dit où l’on est : prépositionnel.
+- Дакара | C’est le génitif.
+- Дакару | C’est le datif.
+= Lieu : в + prépositionnel, souvent en -е.
+
+? 2 gde | Complétez : « Дети идут в ___. » (школа)
++ школу
+- школе | On dit où l’on va : accusatif.
+- школа | C’est le nominatif.
+- школы | C’est le génitif.
+= Я в школе, mais я иду в школу.
+
+? 2 gen | Complétez : « У меня нет ___. » (книга)
++ книги
+- книгу | Après « нет », on emploie le génitif.
+- книга | Après « нет », on emploie le génitif.
+- книге | Après « нет », on emploie le génitif.
+= Absence : нет + génitif.
+
+? 2 gen | Complétez : « Я из ___. » (Сенегал)
++ Сенегала
+- Сенегал | « Из » demande le génitif.
+- Сенегале | C’est le prépositionnel.
+- Сенегалу | C’est le datif.
+= Provenance : из + génitif.
+
+? 2 acc | Complétez : « Я вижу ___. » (брат)
++ брата
+- брат | Une personne au masculin change à l’accusatif.
+- брату | C’est le datif.
+- брате | C’est le prépositionnel.
+= Masculin animé : accusatif = génitif. Mais « я вижу дом ».
+
+? 2 prep | Complétez : « Мама ___ рынке. »
++ на
+- в | Avec « рынок », on emploie « на ».
+- из | « Из » veut dire « de » et demande le génitif.
+- о | « О » veut dire « au sujet de ».
+= На рынке, на почте, на вокзале, на улице.
+
+? 3 gen | Comment dit-on « deux tables » ?
++ два стола
+- два столы | Après 2, 3, 4 : génitif singulier.
+- два столов | « Столов » suit 5 et plus.
+- два стол | Le nom doit changer.
+= Два, три, четыре + génitif singulier.
+
+? 3 gde | Quelle phrase est correcte ?
++ Он едет в больницу.
+- Он едет в больнице. | Il y va : accusatif.
+- Он в больницу. | On dit où il est : « в больнице ».
+- Он едет больница. | Il faut « в » et l’accusatif.
+= Mouvement : accusatif.
+
+@chapitre passe-futur | Le passé, le futur, l’aspect | fiches/seconde-l-russe/passe-futur.html | fiches/seconde-l-russe/passe-futur.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabulaire
+@notion passe | Le passé | 1. Le passé
+@notion aspect | L’aspect | 2. L’aspect
+@notion futur | Le futur | 3. Le futur
+@notion piege | Les pièges | Pièges à éviter
+
+? 1 voc | Que veut dire « вчера » ?
++ hier
+- demain | On dit « завтра ».
+- aujourd’hui | On dit « сегодня ».
+- bientôt | On dit « скоро ».
+= Вчера, сегодня, завтра.
+
+? 1 passe | Mettez au passé : « Она работает. »
++ Она работала.
+- Она работал. | « Она » est féminin : -ла.
+- Она работали. | C’est la forme du pluriel.
+- Она работать. | Il faut une terminaison du passé.
+= -л, -ла, -ло, -ли.
+
+? 1 futur | Complétez : « Я ___ читать. » (futur)
++ буду
+- будет | C’est la forme de « il » ou « elle ».
+- был | C’est le passé.
+- есть | Ce mot ne sert pas pour le futur.
+= Буду, будешь, будет, будем, будете, будут.
+
+? 1 passe | Comment dit-on « nous étions au théâtre » ?
++ Мы были в театре
+- Мы был в театре | « Мы » demande le pluriel.
+- Мы будем в театре | C’est « nous serons ».
+- Мы в театре | C’est le présent.
+= Был, была, было, были.
+
+? 2 piege | Une fille dit « j’ai lu ». Quelle forme emploie-t-elle ?
++ Я читала
+- Я читал | C’est ce que dit un garçon.
+- Я читало | C’est la forme du neutre.
+- Я читали | C’est la forme du pluriel.
+= Le passé s’accorde en genre, pas en personne.
+
+? 2 aspect | Que montre un verbe perfectif ?
++ une action achevée, un résultat
+- une habitude | C’est l’imperfectif.
+- une action en cours | C’est l’imperfectif.
+- une action impossible | Ce n’est pas le rôle de l’aspect.
+= Я написал письмо : la lettre est finie.
+
+? 2 aspect | Complétez : « Каждый день он ___ хлеб. »
++ покупал
+- купил | « Chaque jour » : habitude, donc imperfectif.
+- купит | C’est un futur perfectif.
+- купила | « Он » est masculin, et c’est une habitude.
+= Каждый день, часто, всегда → imperfectif.
+
+? 2 aspect | Complétez : « Наконец она ___ письмо. »
++ написала
+- писала | « Enfin » annonce un résultat : perfectif.
+- написал | « Она » est féminin.
+- пишет | « Наконец » + résultat : ici, le passé.
+= Писать / написать.
+
+? 2 piege | Comment dit-on « je lirai (jusqu’au bout) » ?
++ Я прочитаю
+- Я буду прочитать | « Буду » ne va pas avec un perfectif.
+- Я прочитал | C’est le passé.
+- Я читаю | C’est le présent.
+= Я буду читать (imperfectif) ; я прочитаю (perfectif).
+
+? 2 passe | Quel est le passé de « идти » avec « он » ?
++ шёл
+- идил | Ce verbe est irrégulier.
+- шла | C’est la forme du féminin.
+- ходил | C’est le passé de « ходить ».
+= Шёл, шла, шло, шли.
+
+? 3 aspect | Complétez : « Мы долго ___, и вдруг он ___: “Пора домой.” »
++ говорили ; сказал
+- сказали ; говорил | « Долго » : imperfectif ; « вдруг » : perfectif.
+- говорили ; говорил | « Вдруг » annonce une action unique : perfectif.
+- сказали ; сказал | « Долго » annonce une durée : imperfectif.
+= Говорить / сказать : parler / dire.
+
+? 3 retenir | Complétez : « У меня не было ___. » (время)
++ времени
+- время | Après « не было », on emploie le génitif.
+- времена | C’est le pluriel.
+- времём | Cette forme n’existe pas.
+= « Время » se décline d’une façon particulière.
+
+@chapitre russie | La Russie et sa culture | fiches/seconde-l-russe/russie-culture.html | fiches/seconde-l-russe/russie-culture.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion voc | Le vocabulaire | Vocabulaire
+@notion temps | Le temps qu’il fait | 1. Погода – Le temps
+@notion noms | De grands noms | 2. Grands noms
+@notion fetes | Les fêtes | 3. Fêtes et vie quotidienne
+@notion adj | L’adjectif | 4. L’adjectif
+
+? 1 retenir | Quelle est la capitale de la Russie ?
++ Moscou
+- Saint-Pétersbourg | Elle l’a été jusqu’en 1918.
+- Kiev | C’est la capitale de l’Ukraine.
+- Minsk | C’est la capitale du Bélarus.
+= Москва.
+
+? 1 noms | Qui a écrit « Война и мир » (Guerre et Paix) ?
++ Tolstoï
+- Dostoïevski | Il a écrit « Crime et Châtiment ».
+- Pouchkine | Il a écrit « Eugène Onéguine ».
+- Tchaïkovski | C’est un compositeur.
+= Лев Толстой, 1828-1910.
+
+? 1 voc | Que veut dire « зима » ?
++ hiver
+- été | On dit « лето ».
+- printemps | On dit « весна ».
+- automne | On dit « осень ».
+= Зима, весна, лето, осень.
+
+? 1 temps | Que veut dire « Сегодня холодно » ?
++ Aujourd’hui, il fait froid
+- Aujourd’hui, il fait chaud | On dit « жарко ».
+- Demain, il fera froid | « Demain » se dit « завтра ».
+- Aujourd’hui, il pleut | On dit « идёт дождь ».
+= Идёт снег : il neige.
+
+? 2 retenir | Quel lac de Russie est le plus profond du monde ?
++ le Baïkal
+- le lac Ladoga | Il est grand, mais bien moins profond.
+- le lac Victoria | Il est en Afrique.
+- la mer Caspienne | Elle est plus vaste, mais moins profonde.
+= Байкал : environ 1 640 mètres.
+
+? 2 noms | Qui est la première femme à être allée dans l’espace ?
++ Valentina Terechkova
+- Svetlana Savitskaïa | Elle est allée dans l’espace plus tard, en 1982.
+- Anna Karénine | C’est un personnage de Tolstoï.
+- Maria Curie | C’est une physicienne et chimiste.
+= En 1963, deux ans après Youri Gagarine.
+
+? 2 noms | Quel poète russe avait un arrière-grand-père venu d’Afrique ?
++ Pouchkine
+- Gogol | On ne lui connaît pas cette origine.
+- Tchekhov | On ne lui connaît pas cette origine.
+- Mendeleïev | C’est un chimiste.
+= Son ancêtre s’appelait Abraham Hannibal.
+
+? 2 adj | Complétez : « ___ машина » (новый)
++ новая
+- новый | « Машина » est féminin.
+- новое | C’est la forme du neutre.
+- новые | C’est la forme du pluriel.
+= -ый, -ая, -ое, -ые.
+
+? 2 adj | Complétez : « ___ море » (красивый)
++ красивое
+- красивая | « Море » est neutre.
+- красивый | « Море » est neutre.
+- красивые | C’est la forme du pluriel.
+= Mots en -о ou -е : neutre.
+
+? 2 fetes | Que mange-t-on pendant « Масленица » ?
++ des crêpes
+- des dattes | Ce n’est pas la tradition.
+- du thiéboudiène | C’est un plat sénégalais.
+- rien, on jeûne | Le jeûne vient après cette semaine.
+= Блины : les crêpes.
+
+? 3 fetes | Pourquoi le Noël orthodoxe russe tombe-t-il le 7 janvier ?
++ L’Église russe suit un ancien calendrier, décalé de 13 jours
+- C’est l’anniversaire d’un tsar | C’est une fête religieuse.
+- On attend la fin de la neige | Il neige encore beaucoup en janvier.
+- C’est une erreur de date | C’est un calendrier différent : le calendrier julien.
+= 25 décembre du calendrier julien = 7 janvier du nôtre.
+
+? 3 retenir | Quelle est la différence entre la Russie et l’URSS ?
++ L’URSS réunissait 15 républiques, dont la Russie
+- Aucune | L’URSS a disparu en 1991.
+- La Russie réunissait 15 pays | C’était l’URSS.
+- L’URSS est le nouveau nom de la Russie | C’est un État du passé.
+= L’URSS a existé de 1922 à 1991.
