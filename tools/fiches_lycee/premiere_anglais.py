@@ -1549,6 +1549,62 @@ def _verb_forms_dossier(page):
     return page
 
 
+
+def _sentence_communication_dossier(page):
+    page["sections"].append(("Ask, clarify and report information accurately", '''<div class="practice-extension">
+<p><b class="hl">Objectifs :</b> construire une question directe, une question indirecte polie et une question rapportée ; maîtriser la place du sujet et de l’auxiliaire ; ajuster les pronoms, temps et repères temporels au contexte. À l’oral comme à l’écrit, une question doit permettre d’obtenir l’information qui manque.</p>
+<figure style="margin:12px 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 318" role="img" aria-label="Direct question Where does the club meet? Indirect question Could you tell me where the club meets? Reported question She asked where the club met." style="width:100%;height:auto;max-width:560px;display:block;margin:auto">
+<rect x="1" y="1" width="318" height="316" rx="14" fill="#f3f8fc" stroke="#86a8bd"/>
+<g font-family="Arial,sans-serif" fill="#163655"><text x="15" y="26" font-size="17" font-weight="700">Questions: change the order</text><text x="15" y="43" font-size="11.5">Same information, different purpose.</text>
+<rect x="12" y="55" width="296" height="76" rx="9" fill="#dbeafe" stroke="#2563eb"/><text x="24" y="74" font-size="14" font-weight="700">Direct question</text><text x="24" y="94" font-size="13">Where <tspan fill="#1d4ed8" font-weight="700">does</tspan> the club <tspan font-weight="700">meet</tspan>?</text><text x="24" y="116" font-size="12">WH + auxiliary + subject + base verb</text>
+<rect x="12" y="139" width="296" height="76" rx="9" fill="#dcfce7" stroke="#15803d"/><text x="24" y="158" font-size="14" font-weight="700">Polite indirect question</text><text x="24" y="179" font-size="12.5">Could you tell me where</text><text x="24" y="195" font-size="13"><tspan fill="#166534" font-weight="700">the club meets</tspan>?</text><text x="24" y="209" font-size="11">Normal subject–verb order after where.</text>
+<rect x="12" y="223" width="296" height="77" rx="9" fill="#fef3c7" stroke="#a16207"/><text x="24" y="243" font-size="14" font-weight="700">Reported question</text><text x="24" y="264" font-size="13">She <tspan font-weight="700">asked</tspan> where the club <tspan fill="#92400e" font-weight="700">met</tspan>.</text><text x="24" y="286" font-size="12">Statement order; time may shift.</text></g></svg><figcaption>Schéma original : l’inversion appartient à la question directe. Dans la proposition enchâssée d’une question polie ou rapportée, le sujet reste avant le verbe. Ici, le verbe de discours est au passé.</figcaption></figure>
+<div class="tbl"><table><thead><tr><th>Purpose</th><th>Structure and example</th></tr></thead><tbody>
+<tr><th scope="row">Yes/no question</th><td>Auxiliary + subject: <i>Did you read the notice?</i></td></tr>
+<tr><th scope="row">Object question</th><td><i>What did Awa read?</i> (Awa is still the subject.)</td></tr>
+<tr><th scope="row">Subject question</th><td><i>Who read the notice?</i> (Who replaces the subject, so no extra <i>did</i> in a neutral question.)</td></tr>
+<tr><th scope="row">Question with be</th><td><i>Where is the library?</i> (Do not add <i>do</i>.)</td></tr>
+<tr><th scope="row">Polite embedded question</th><td><i>Could you tell me where the library is?</i> No inversion inside.</td></tr>
+<tr><th scope="row">Polite yes/no question</th><td><i>Could you tell me whether the library is open?</i> (<i>if</i> is also common.)</td></tr>
+<tr><th scope="row">Confirmation</th><td><i>It opens at nine, doesn’t it?</i> The tag uses the auxiliary and a matching pronoun.</td></tr>
+</tbody></table></div>
+<p><b class="hl">Question tags :</b> <i>She can swim, can’t she?</i> ; <i>They didn’t arrive, did they?</i> ; <i>I’m late, aren’t I?</i> ; <i>Let’s go, shall we?</i>. Ces deux dernières structures sont des formes usuelles à mémoriser. Une intonation montante exprime souvent une vraie demande de confirmation, et une intonation descendante une confirmation attendue ; le contexte compte.</p>
+<div class="practice-card" lang="en"><b class="hl">Worked example: a fictional school club.</b><p>On Monday, Awa asked the librarian, “Will you open the room tomorrow?” The librarian answered, “Yes, we will open it at nine.” On Wednesday, Awa told a classmate: “I asked the librarian <strong>whether the room would open the next day</strong>. She said <strong>they would open it at nine</strong>.” Note the reference: <i>tomorrow</i> meant Tuesday, and <i>we</i> meant the librarian's team.</p></div>
+<div class="tbl"><table><thead><tr><th>Direct speech</th><th>Reported speech (past context)</th></tr></thead><tbody>
+<tr><th scope="row">Statement</th><td>“I can help,” she said. → She said (that) she could help.</td></tr>
+<tr><th scope="row">Wh-question</th><td>He asked me, “Where do you study?” → He asked me where I studied.</td></tr>
+<tr><th scope="row">Yes/no question</th><td>She asked me, “Have you finished?” → She asked me if I had finished.</td></tr>
+<tr><th scope="row">Request</th><td>“Please wait,” he said to me. → He asked me to wait.</td></tr>
+<tr><th scope="row">Negative instruction</th><td>“Do not enter,” she told us. → She told us not to enter.</td></tr>
+</tbody></table></div>
+<p><b class="hl">Repères :</b> <i>today → that day; yesterday → the day before; tomorrow → the next day; now → then; here → there</i> si le repère change. Le recul des temps (<i>will → would</i>, <i>present → past</i>, <i>past → past perfect</i> dans de nombreux cas) est usuel quand le récit est situé dans le passé. Il n’est pas obligatoire si le fait reste vrai ou le contexte le justifie : <i>The teacher said that water boils at 100°C at standard atmospheric pressure.</i> Distinguer <i>say something (to somebody)</i> et <i>tell somebody something</i>.</p></div>'''))
+    page["sections"].append(("Connect ideas, give reasons and make suggestions", '''<div class="practice-extension">
+<div class="tbl"><table><thead><tr><th>Relation</th><th>Structures</th><th>Example</th></tr></thead><tbody>
+<tr><th scope="row">Cause</th><td>because + clause; because of + noun phrase</td><td>We stayed inside because it rained / because of the rain.</td></tr>
+<tr><th scope="row">Result</th><td>so; therefore (adverb)</td><td>The room was full, so we moved. The room was full; therefore, we moved.</td></tr>
+<tr><th scope="row">Contrast</th><td>but; however (adverb); although + clause</td><td>Although it was late, we finished. It was late; however, we finished.</td></tr>
+<tr><th scope="row">Purpose</th><td>to / in order to + verb; so that + clause</td><td>We wrote a notice to inform pupils. We wrote it so that everyone could read it.</td></tr>
+<tr><th scope="row">Sequence</th><td>first; then; finally</td><td>First, check the date; then, ask for confirmation.</td></tr>
+</tbody></table></div>
+<p><b class="hl">Ponctuation et sens :</b> <i>Although she was tired, she continued.</i> Ne pas ajouter <i>but</i> à la même jonction. <i>However</i> et <i>therefore</i> sont des adverbes de liaison : entre deux propositions autonomes, choisir un point ou un point-virgule plutôt qu’une virgule seule. <i>Despite / in spite of</i> précèdent un nom, un pronom ou une forme en <i>-ing</i> : <i>Despite the rain, we continued.</i></p>
+<p><b class="hl">Prépositions et locutions :</b> <i>at seven, on Tuesday, in December, by Friday</i> (au plus tard vendredi), <i>until Friday</i> (jusqu’à vendredi). Apprendre les expressions entières : <i>interested in, worried about, responsible for, depend on, agree with a person, agree on a plan</i>. Exemple : <i>We must hand in the form by Friday; the library will remain open until Friday.</i></p>
+<p><b class="hl">Suggestion ou nécessité :</b> <i>The head teacher recommends that each pupil be on time.</i> Ici <i>be</i> est le subjonctif mandatif (base verbale, même avec <i>he/she</i>). Dans certains usages, en particulier britanniques, <i>should be</i> est une alternative usuelle. <i>She suggests checking the date</i> est une autre construction ; éviter <i>suggest someone to do</i> : préférer <i>suggest that someone do / should do</i> ou <i>suggest doing</i> selon le sens.</p>
+<div class="practice-card" lang="en"><b class="hl">Model exchange — planning a study session.</b><p><b>Awa:</b> Could you tell me whether the reading room will be available on Friday?<br><b>Idrissa:</b> It will open at nine, but the library closes early.<br><b>Awa:</b> Shall we meet at nine so that we can finish before noon?<br><b>Idrissa:</b> That sounds good. I suggest that each pupil bring one dictionary.<br><b>Awa:</b> We should confirm the date first; however, we can prepare a list today.</p></div>
+<p><b class="hl">Méthode :</b> identifier d’abord l’intention (demander, proposer, expliquer, rapporter), puis la relation logique. Vérifier la structure de chaque proposition, la ponctuation, le temps et la personne. Relire le dialogue à voix haute ; dans un compte rendu, ne pas inventer ce qui n’a pas été dit.</p></div>'''))
+    page["exercices"].extend([
+      ('<span lang="en"><b>Part I — Questions and confirmation (6 marks).</b> Awa sent a message to the librarian on Tuesday. (a) Ask who sent it. (1) (b) Ask what Awa sent. (2) (c) Turn “Where does the librarian work?” into a polite indirect question beginning “Could you tell me…?” (2) (d) Add a tag: The library closes at noon, …? (1)</span>',
+       '<p lang="en"><b>(a)</b> <strong>Who sent the message?</strong> (Subject question, no extra did.) <b>(b)</b> <strong>What did Awa send on Tuesday?</strong> (Other time phrasing acceptable.) <b>(c)</b> <strong>Could you tell me where the librarian works?</strong> Normal subject–verb order. <b>(d)</b> The library closes at noon, <strong>doesn’t it?</strong></p>'),
+      ('<span lang="en"><b>Part II — Reporting and linking (6 marks).</b> On Tuesday Mariama said to Ali, “I will bring the form tomorrow.” On Thursday Ali reports her statement. (a) Rewrite it using “Mariama said that…” (2). (b) On Tuesday Mariama asked Ali, “Have you read the notice?” Ali reports her question on Thursday. Begin “Mariama asked me…” (2). (c) Combine using <i>because of</i>: The session was postponed. It rained (1). (d) Complete with the base-form subjunctive: The teacher recommends that every pupil … (bring) a pen (1).</span>',
+       '<p lang="en"><b>(a)</b> Mariama said that <strong>she would bring the form the next day</strong> (Wednesday). <b>(b)</b> Mariama asked me <strong>if/whether I had read the notice</strong>. <b>(c)</b> The session was postponed <strong>because of the rain</strong>. <b>(d)</b> The teacher recommends that every pupil <strong>bring</strong> a pen (also <i>should bring</i> in ordinary usage; the task asks for the base form).</p>'),
+      ('<span lang="en"><b>Part III — Written expression (8 marks).</b> Write 90–120 words to a fictional classmate planning a group revision session. Ask two polite questions, report one piece of information from a teacher, propose an action using the mandative subjunctive or <i>should</i>, and use a contrast connector and an expression of purpose. Identify the forms. Keep the details fictional.</span>',
+       '<p lang="en"><b>One possible answer:</b> Dear Aminata, could you tell me <strong>where we can meet</strong> for our revision session? Could you also confirm <strong>whether the room is available</strong> on Saturday? Yesterday our teacher said that we <strong>could use</strong> the school library in the morning. I suggest that each pupil <strong>bring</strong> one exercise to discuss. We should prepare a short plan <strong>so that everyone can participate</strong>. Some learners may need more time; <strong>however,</strong> we can work in pairs before the whole group shares its answers. We could start with vocabulary and finish with writing practice. Please let me know what time suits you best.</p><p><b>Barème indicatif :</b> pertinence des informations et proposition (2), questions indirectes (2), discours rapporté et suggestion (2), connecteurs, cohérence et lisibilité (2).</p>')
+    ])
+    page["sous"] = page["sous"].replace("10 exercices corrigés", "13 exercices corrigés")
+    page["source"] = page["source"].replace("Fiches enrichies, dix activités originales corrigées chacune.", "Fiche enrichie, treize activités originales corrigées.")
+    page["source"] += ' Référence facultative : <a href="https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf#page=5">Programme national CNA, mars 2017, Première p. 21 (Subjunctive, Question formation, Sentence structure, Conjunctions, Prepositions, Reported speech, séries L et S)</a>. Schéma, dialogues et exercices originaux, autonomes.'
+    return page
+
+
 _make_enriched = make
 def make(d):
     page = _make_enriched(d)
@@ -1574,6 +1630,8 @@ def make(d):
         _noun_phrases_dossier(page)
     elif d["id"] == "verb-forms":
         _verb_forms_dossier(page)
+    elif d["id"] == "sentence-communication":
+        _sentence_communication_dossier(page)
     return page
 
 
