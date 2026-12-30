@@ -1,0 +1,648 @@
+# Quiz de la page simulation/ – Seconde, espagnol. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id seconde-espagnol
+@classe Seconde
+@series S L
+@matiere Espagnol
+
+@chapitre regiones-espana | Las regiones de España | fiches/seconde-l-espagnol/regiones-espana.html | fiches/seconde-l-espagnol/regiones-espana.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulario clave
+@notion geo | La géographie | 1. Geografía
+@notion regiones | Les quatre régions | 2. Cuatro regiones
+@notion ser | Ser, estar, hay | 3. Gramática: ser, estar, hay
+
+? 1 geo | Quelle est la capitale de l’Espagne ?
++ Madrid
+- Barcelona | C’est la grande ville de la Catalogne.
+- Sevilla | C’est la capitale de l’Andalousie.
+- Lisboa | C’est la capitale du Portugal.
+= Madrid se trouve au centre du pays, sur la Meseta.
+
+? 1 ser | Complétez : « Madrid ___ en el centro de España. »
++ está
+- es | Pour dire où se trouve une ville, on emploie estar.
+- hay | « Hay » veut dire « il y a ».
+- son | C’est le pluriel de « es ».
+= Estar sert à situer dans l’espace.
+
+? 1 ser | Complétez : « Yo ___ senegalés. »
++ soy
+- estoy | L’origine se dit avec ser.
+- hay | « Hay » veut dire « il y a ».
+- eres | C’est la forme de « tú ».
+= Ser : identité, origine, métier, caractère.
+
+? 1 vocab | Que veut dire « la isla » ?
++ l’île
+- la ville | On dit « la ciudad ».
+- la plage | On dit « la playa ».
+- la montagne | On dit « la montaña ».
+= Tenerife es una isla.
+
+? 2 ser | Complétez : « En Granada ___ un palacio famoso. »
++ hay
+- está | On ne l’emploie pas devant « un » pour dire « il y a ».
+- es | Ce verbe ne veut pas dire « il y a ».
+- son | C’est une forme de ser, au pluriel.
+= Devant un, una, muchos, on emploie « hay » pour dire « il y a ».
+
+? 2 regiones | Dans quelle ville se trouve la Sagrada Familia ?
++ Barcelona
+- Granada | On y visite l’Alhambra.
+- Bilbao | On y visite le musée Guggenheim.
+- Toledo | Cette ville est en Castille.
+= L’architecte Gaudí l’a dessinée. Barcelone est en Catalogne.
+
+? 2 regiones | L’Alhambra est un palais construit par :
++ les musulmans d’Al-Ándalus
+- les Romains | Ils étaient partis depuis longtemps.
+- Gaudí | Il a travaillé à Barcelone, bien plus tard.
+- les Aztèques | Ils vivaient au Mexique.
+= Elle se trouve à Grenade, en Andalousie.
+
+? 2 regiones | Quelle langue parle-t-on au Pays basque, en plus du castillan ?
++ el euskera
+- el catalán | On le parle en Catalogne.
+- el gallego | On le parle en Galice.
+- el quechua | On le parle dans les Andes.
+= En Espagne, le castillan est officiel partout ; d’autres langues le sont aussi dans leur région.
+
+? 2 ser | « Carlos está malo » veut dire :
++ Carlos est malade
+- Carlos est méchant | Ce serait « es malo ».
+- Carlos est intelligent | Ce serait « es listo ».
+- Carlos est prêt | Ce serait « está listo ».
+= L’adjectif change de sens : ser malo = méchant ; estar malo = malade.
+
+? 2 geo | Quel est le plus haut sommet d’Espagne ?
++ El Teide
+- El Aconcagua | Il est en Argentine.
+- El Popocatépetl | Il est au Mexique.
+- El Machu Picchu | C’est un site inca, au Pérou.
+= Le Teide, 3 715 m, est un volcan de Tenerife, aux Canaries.
+
+? 3 geo | Combien de communautés autonomes l’Espagne compte-t-elle ?
+N 17
+= Il faut y ajouter deux villes autonomes : Ceuta et Melilla.
+
+? 3 ser | Quelle phrase est correcte ?
++ Los niños están cansados y el agua está fría.
+- Los niños son cansados y el agua es en la mesa. | Un état passager et un lieu se disent avec estar.
+- Los niños hay cansados y el agua hay fría. | « Hay » ne se conjugue pas avec un sujet.
+- Los niños están cansado y el agua está frío. | L’adjectif doit s’accorder.
+= Un état passager se dit avec estar, et l’adjectif s’accorde.
+
+@chapitre sociedad-cambios | La sociedad española y sus cambios | fiches/seconde-l-espagnol/sociedad-cambios.html | fiches/seconde-l-espagnol/sociedad-cambios.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulario clave
+@notion politica | Les changements politiques | 1. Cambios políticos y económicos
+@notion social | Les changements sociaux | 2. Cambios sociales
+@notion pasado | Indefinido et imperfecto | 3. Gramática: indefinido e imperfecto
+
+? 1 politica | Qui a dirigé l’Espagne de 1939 à 1975 ?
++ Franco
+- Adolfo Suárez | Il a dirigé le gouvernement après la dictature.
+- Felipe VI | Il est roi depuis 2014.
+- Simón Bolívar | Il a vécu en Amérique du Sud, au XIXe siècle.
+= Le général Franco a gouverné en dictateur après la guerre civile.
+
+? 1 vocab | Que veut dire « el paro » ?
++ le chômage
+- le mariage | On dit « la boda ».
+- le parti | On dit « el partido ».
+- la pirogue | On dit « el cayuco ».
+= On dit aussi « el desempleo ».
+
+? 1 pasado | Complétez : « Ayer yo ___ con mi padre. » (hablar)
++ hablé
+- hablo | C’est le présent.
+- hablaba | Pour une action finie hier, on emploie l’indefinido.
+- habló | C’est la forme de « él, ella ».
+= Hablé, hablaste, habló : ayer demande l’indefinido.
+
+? 1 pasado | « Antes, cada día » vont surtout avec :
++ l’imperfecto
+- l’indefinido | Il sert pour une action finie et datée.
+- le futur | Ces mots parlent du passé.
+- l’impératif | Il sert à donner un ordre.
+= L’imperfecto décrit une habitude du passé : Antes trabajaba en el campo.
+
+? 2 pasado | Complétez : « España ___ en Europa en 1986. » (entrar)
++ entró
+- entraba | L’action est datée et finie.
+- entré | C’est la forme de « yo ».
+- entra | C’est le présent, mais la phrase parle de 1986.
+= Une date précise demande l’indefinido.
+
+? 2 pasado | Complétez : « Cuando yo ___ niño, vivía en Mbour. » (ser)
++ era
+- fui | Pour décrire une époque, on emploie l’imperfecto.
+- soy | C’est le présent.
+- eras | C’est la forme de « tú ».
+= Era, vivía : on décrit une situation du passé.
+
+? 2 politica | Que se passe-t-il en 1978 ?
++ Les Espagnols adoptent une Constitution démocratique
+- La guerre civile commence | Elle commence en 1936.
+- L’Espagne entre dans la CEE | C’est en 1986.
+- L’euro arrive | Les pièces et billets circulent en 2002.
+= Cette période de passage à la démocratie s’appelle la Transición.
+
+? 2 pasado | Complétez : « Ayer nosotros ___ un examen. » (hacer)
++ hicimos
+- hacemos | C’est le présent.
+- hacimos | Le verbe est irrégulier : hic-.
+- hicieron | C’est la forme de « ellos ».
+= Hice, hiciste, hizo, hicimos, hicisteis, hicieron.
+
+? 2 social | « España era un país de emigrantes y hoy es un país de inmigrantes. » Que faut-il comprendre ?
++ Avant, les Espagnols partaient ; aujourd’hui, des étrangers arrivent
+- Les Espagnols n’ont jamais quitté leur pays | « Era un país de emigrantes » dit le contraire.
+- Personne ne vient en Espagne | « País de inmigrantes » dit le contraire.
+- Rien n’a changé | « Era… hoy es » montre un changement.
+= Emigrante : celui qui part. Inmigrante : celui qui arrive.
+
+? 2 pasado | « Fue » est l’indefinido de deux verbes. Lesquels ?
++ ser et ir
+- ser et estar | L’indefinido de estar est « estuvo ».
+- ir et tener | L’indefinido de tener est « tuvo ».
+- hacer et ir | L’indefinido de hacer est « hizo ».
+= Fue médico = il fut médecin. Fue a Dakar = il alla à Dakar.
+
+? 3 pasado | Quelle phrase est correcte ?
++ La gente trabaja mucho.
+- La gente trabajan mucho. | « La gente » est un singulier.
+- Las gentes trabaja mucho. | Le sujet et le verbe ne vont pas ensemble.
+- La gente trabajar mucho. | Le verbe n’est pas conjugué.
+= « La gente » (les gens) se conjugue au singulier.
+
+? 3 pasado | Complétez : « Mientras yo ___ , ___ el teléfono. » (dormir / sonar)
++ dormía / sonó
+- dormí / sonaba | C’est l’inverse : l’action courte coupe l’action longue.
+- duermo / sonó | Les deux verbes doivent être au passé.
+- dormía / sonaron | « El teléfono » est au singulier.
+= Action longue : imperfecto. Action courte : indefinido.
+
+@chapitre mexico-peru | México y Perú | fiches/seconde-l-espagnol/mexico-peru.html | fiches/seconde-l-espagnol/mexico-peru.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulario clave
+@notion mexico | Le Mexique | 1. México
+@notion peru | Le Pérou | 2. Perú
+@notion pueblos | Mayas, Aztèques, Incas | 3. Las civilizaciones precolombinas
+@notion comparar | Comparer et compter | 4. Gramática: comparar y contar
+
+? 1 peru | Quelle est la capitale du Pérou ?
++ Lima
+- Cuzco | C’était la capitale des Incas.
+- La Paz | Cette ville est en Bolivie.
+- Quito | C’est la capitale de l’Équateur.
+= Lima se trouve sur la côte.
+
+? 1 comparar | Complétez : « México es más grande ___ Perú. »
++ que
+- como | « Como » va avec « tan ».
+- de | Après « más grande », on emploie « que ».
+- a | Cette préposition ne compare pas.
+= Más… que : plus… que.
+
+? 1 comparar | Comment dit-on « meilleur » ?
++ mejor
+- más bueno | « Bueno » a un comparatif irrégulier.
+- peor | Il veut dire « pire ».
+- mayor | Il veut dire « plus grand » ou « plus âgé ».
+= Bueno → mejor ; malo → peor.
+
+? 1 vocab | Que veut dire « el maíz » ?
++ le maïs
+- le riz | On dit « el arroz ».
+- le mil | On dit « el mijo ».
+- la pomme de terre | On dit « la papa » en Amérique.
+= Le maïs et la pomme de terre viennent d’Amérique.
+
+? 2 comparar | Comment écrit-on 500 ?
++ quinientos
+- cinco cientos | Ce nombre est irrégulier.
+- cincuenta | C’est 50.
+- quince | C’est 15.
+= 500 quinientos, 700 setecientos, 900 novecientos.
+
+? 2 pueblos | Quel peuple avait Cuzco pour capitale ?
++ los incas
+- los aztecas | Leur capitale était Tenochtitlán.
+- los mayas | Ils vivaient au Yucatán et au Guatemala.
+- los vascos | Ils vivent en Europe.
+= Les Incas vivaient dans les Andes. Machu Picchu est un de leurs sites.
+
+? 2 comparar | Complétez : « Lima no es ___ alta como Cuzco. »
++ tan
+- tanta | On l’emploie devant un nom : tanta agua.
+- más | « Más » va avec « que ».
+- muy | Il veut dire « très ».
+= Tan + adjectif + como : aussi… que.
+
+? 2 mexico | Que fête-t-on au Mexique les 1er et 2 novembre ?
++ el Día de los Muertos
+- la Revolución de 1910 | On la fête le 20 novembre.
+- el descubrimiento de América | La date habituelle est le 12 octobre.
+- la fiesta del maíz | Ce n’est pas cette date.
+= Les familles se souviennent de leurs morts avec des fleurs, des bougies et des plats.
+
+? 2 pueblos | Qui a conquis le Mexique entre 1519 et 1521 ?
++ Hernán Cortés
+- Francisco Pizarro | Il a conquis le Pérou.
+- Cristóbal Colón | Il est arrivé aux Caraïbes en 1492.
+- Moctezuma | C’était l’empereur aztèque.
+= Cortés a pris Tenochtitlán, la capitale des Aztèques.
+
+? 2 peru | Quelles sont les trois régions naturelles du Pérou ?
++ la Costa, la Sierra y la Selva
+- el Norte, el Centro y el Sur | Ce sont des directions, pas des milieux naturels.
+- la Meseta, la Huerta y la Isla | Ces mots décrivent plutôt l’Espagne.
+- el Yucatán, Cancún y la Sierra Madre | Ces lieux sont au Mexique.
+= La côte désertique, les Andes et l’Amazonie.
+
+? 3 comparar | Comment écrit-on l’année 1492 ?
++ mil cuatrocientos noventa y dos
+- catorce cientos noventa y dos | On ne compte pas par « quatorze cents ».
+- mil cuatro cientos noventa dos | « Cuatrocientos » est un seul mot, et il manque « y ».
+- mil novecientos cuarenta y dos | C’est 1942.
+= Mil + cuatrocientos + noventa y dos.
+
+? 3 comparar | Quelle phrase est correcte ?
++ Tiene un millón de habitantes.
+- Tiene un millón habitantes. | Il manque « de ».
+- Tiene uno millón de habitantes. | Devant un nom, « uno » devient « un ».
+- Tiene un millón que habitantes. | « Que » n’a pas de sens ici.
+= Après millón, on met « de » devant le nom.
+
+@chapitre problemas-america-latina | Problemas actuales de América Latina | fiches/seconde-l-espagnol/problemas-america-latina.html | fiches/seconde-l-espagnol/problemas-america-latina.html#entrainement | 
+@notion vocab | Le vocabulaire | Vocabulario clave
+@notion problemas | Les grands problèmes | 1. Los grandes problemas
+@notion africa | Comparer avec l’Afrique | 2. Comparar con África
+@notion subj | Le subjonctif présent | 3. Gramática: el presente de subjuntivo
+
+? 1 vocab | Que veut dire « la pobreza » ?
++ la pauvreté
+- la richesse | On dit « la riqueza ».
+- la peur | On dit « el miedo ».
+- le peuple | On dit « el pueblo ».
+= Pobre → la pobreza, comme rico → la riqueza.
+
+? 1 vocab | Que veut dire « el campesino » ?
++ le paysan
+- le champion | On dit « el campeón ».
+- le camp | On dit « el campamento ».
+- le citadin | C’est le contraire.
+= El campo : la campagne. El campesino : celui qui y travaille la terre.
+
+? 1 subj | Quel est le subjonctif présent de « hablar », avec « yo » ?
++ hable
+- hablo | C’est l’indicatif présent.
+- habla | C’est l’indicatif de « él, ella ».
+- hablé | C’est l’indefinido.
+= Verbes en -ar : -e, -es, -e, -emos, -éis, -en.
+
+? 1 subj | « Ojalá haya paz » exprime :
++ un souhait
+- un ordre | On ne commande à personne.
+- une certitude | « Ojalá » montre que l’on espère.
+- un souvenir | La phrase ne parle pas du passé.
+= Ojalá + subjonctif : pourvu que…
+
+? 2 subj | Complétez : « Quiero que tú ___ . » (venir)
++ vengas
+- vienes | Après « quiero que », il faut le subjonctif.
+- venir | Le verbe doit être conjugué.
+- venga | C’est la forme de « él, ella ».
+= Querer que + subjonctif.
+
+? 2 subj | Mettez à la forme négative : « Habla. » (à un ami)
++ No hables.
+- No habla. | C’est une phrase déclarative : il ne parle pas.
+- No hablas. | C’est l’indicatif : tu ne parles pas.
+- No hablar. | Pour parler à un ami, on conjugue le verbe.
+= Un ordre négatif se met au subjonctif.
+
+? 2 subj | Complétez : « Creo que ___ una buena idea. » (ser)
++ es
+- sea | Après « creo que », sans négation, on emploie l’indicatif.
+- ser | Le verbe doit être conjugué.
+- esté | C’est le subjonctif de estar.
+= Creo que es… mais : No creo que sea…
+
+? 2 problemas | Lequel est une cause de l’émigration ?
++ la falta de trabajo
+- las familias separadas | C’est une conséquence.
+- el viaje peligroso | C’est une conséquence.
+- la alegría de vivir | Elle ne pousse pas à partir.
+= On part surtout à cause du manque de travail ou de la violence.
+
+? 2 problemas | Que désigne « la tala de árboles » ?
++ l’abattage des arbres
+- la plantation d’arbres | C’est le contraire.
+- la taille d’un homme | « Tala » ne parle pas de la taille.
+- un repas | Ce mot parle de la forêt.
+= Elle menace l’Amazonie et les peuples indigènes qui y vivent.
+
+? 2 africa | « Deuda, éxodo rural, emigración » : que montrent ces mots ?
++ des problèmes que l’Amérique latine et l’Afrique ont en commun
+- des problèmes de l’Espagne du Moyen Âge | Ce sont des problèmes actuels.
+- des solutions | Ce sont des difficultés.
+- des fêtes traditionnelles | Aucun de ces mots ne parle de fête.
+= La dette, l’exode rural et l’émigration touchent les deux continents.
+
+? 3 subj | Complétez : « Cuando ___ mayor, seré médico. » (ser)
++ sea
+- seré | En espagnol, pas de futur après « cuando » pour parler de l’avenir.
+- soy | Il s’agit du futur.
+- fui | C’est l’indefinido.
+= Cuando + subjonctif présent pour une action à venir. En français : « quand je serai ».
+
+? 3 subj | Complétez : « Es importante que nosotros ___ la selva. » (proteger)
++ protejamos
+- protegemos | C’est l’indicatif.
+- protegamos | Devant « a », le g devient j.
+- protejemos | La terminaison du subjonctif est -amos pour ce verbe.
+= Proteger : proteja, protejas… On garde le même son.
+
+@chapitre preposiciones-pronombres | Gramática: preposiciones y pronombres | fiches/seconde-l-espagnol/gramatica-preposiciones-pronombres.html | fiches/seconde-l-espagnol/gramatica-preposiciones-pronombres.html#entrainement | 
+@notion prep | Les prépositions | 1. Las preposiciones
+@notion porpara | Por et para | 2. Por y para
+@notion pron | Les pronoms | 3. Los pronombres personales
+@notion on | Traduire « on » | 4. Traducir « on »
+@notion devenir | Traduire « devenir » | 5. Traducir « devenir »
+@notion dont | Traduire « dont » | 6. Traducir « dont »
+
+? 1 prep | Complétez : « Voy ___ Dakar. »
++ a
+- en | « En » s’emploie sans mouvement.
+- de | « De » marque l’origine.
+- por | « Por » marque le passage.
+= Un mouvement vers un lieu se dit avec « a ».
+
+? 1 prep | Comment dit-on « avec moi » ?
++ conmigo
+- con mí | Ces deux mots forment un mot spécial.
+- con yo | « Yo » est un pronom sujet.
+- contigo | Il veut dire « avec toi ».
+= Conmigo, contigo. Mais : con él, con nosotros.
+
+? 1 porpara | Complétez : « Este regalo es ___ mi madre. »
++ para
+- por | Celui qui reçoit se dit avec « para ».
+- de | La phrase dirait que le cadeau vient d’elle ou lui appartient.
+- en | Cette préposition situe.
+= Para : le destinataire et le but.
+
+? 1 porpara | Complétez : « Gracias ___ tu ayuda. »
++ por
+- para | On remercie à cause de quelque chose : por.
+- a | On ne l’emploie pas après « gracias » dans ce sens.
+- con | Cette préposition veut dire « avec ».
+= Gracias por + la raison.
+
+? 2 prep | Quelle phrase est correcte ?
++ Veo a María.
+- Veo María. | Devant une personne, il faut « a ».
+- Veo en María. | « En » situe dans un lieu.
+- Veo por María. | « Por » marque la cause.
+= Un complément direct de personne prend « a ».
+
+? 2 pron | Remplacez les compléments : « Doy las llaves a Juan. »
++ Se las doy.
+- Le las doy. | Devant las, « le » devient « se ».
+- Las le doy. | L’ordre est faux.
+- Se los doy. | « Las llaves » est féminin.
+= Le/les → se devant lo, la, los, las.
+
+? 2 on | Comment dit-on « Ici, on parle espagnol » ?
++ Aquí se habla español.
+- Aquí on habla español. | « On » n’existe pas en espagnol.
+- Aquí uno hablan español. | « Uno » ne va pas avec un pluriel.
+- Aquí se hablo español. | Le verbe se met à la 3e personne.
+= Vérité générale : se + verbe à la 3e personne.
+
+? 2 on | « Llaman a la puerta » veut dire :
++ On frappe à la porte
+- J’appelle à la porte | Le verbe est à la 3e personne du pluriel.
+- La porte est appelée | La porte n’est pas le sujet.
+- Appelez à la porte | Ce n’est pas un ordre.
+= La 3e personne du pluriel traduit « on » quand on ne sait pas qui agit.
+
+? 2 dont | Complétez : « el hombre ___ hijo está enfermo »
++ cuyo
+- cuyo el | Il n’y a jamais d’article après cuyo.
+- que | Il manque l’idée de possession.
+- cuya | L’accord se fait avec « hijo ».
+= Cuyo s’accorde avec la chose possédée.
+
+? 2 devenir | Complétez : « Al oír la noticia, ___ rojo. »
++ se puso
+- se hizo | Il suppose une volonté : devenir médecin.
+- llegó a ser | Il suppose un effort, un aboutissement.
+- se convirtió en | Il est suivi d’un nom.
+= Ponerse + adjectif : un changement passager.
+
+? 3 dont | Comment dit-on « le livre dont je parle » ?
++ el libro del que hablo
+- el libro que hablo | Il manque « de » : on dit hablar de.
+- el libro cuyo hablo | Cuyo est toujours suivi d’un nom.
+- el libro donde hablo | « Donde » veut dire « où ».
+= Hablar de algo → del que, de la que.
+
+? 3 prep | Quelle phrase est correcte ?
++ Pienso en mi familia.
+- Pienso a mi familia. | C’est la construction du français.
+- Pienso mi familia. | Il manque la préposition.
+- Pienso por mi familia. | Le sens ne serait pas « penser à ».
+= Penser à = pensar en.
+
+@chapitre tiempos-subjuntivo | Gramática: tiempos y subjuntivo | fiches/seconde-l-espagnol/gramatica-tiempos-subjuntivo.html | fiches/seconde-l-espagnol/gramatica-tiempos-subjuntivo.html#entrainement | 
+@notion imp | Le subjonctif imparfait | 1. El imperfecto de subjuntivo
+@notion conc | La concordance | 2. La concordancia de los tiempos
+@notion fut | Futur et conditionnel | 3. Futuro y condicional
+@notion aunque | Aunque | 4. Aunque
+@notion ind | Le style indirect | 5. Estilo directo e indirecto
+@notion parf | Perfecto ou indefinido | 6. Pasado: perfecto o indefinido
+
+? 1 fut | Quel est le futur de « tener », avec « yo » ?
++ tendré
+- teneré | Ce verbe est irrégulier : tendr-.
+- tengo | C’est le présent.
+- tendría | C’est le conditionnel.
+= Tener → tendr-, hacer → har-, decir → dir-.
+
+? 1 fut | Complétez : « Si llueve, no ___ . » (salir, nosotros)
++ saldremos
+- saldríamos | Avec si + présent, on emploie le futur.
+- saliremos | Ce verbe est irrégulier : saldr-.
+- salimos ayer | « Ayer » parle du passé.
+= Si + présent → futur.
+
+? 1 parf | Quel est le participe passé de « escribir » ?
++ escrito
+- escribido | Ce participe est irrégulier.
+- escribiendo | C’est le gérondif.
+- escribió | C’est l’indefinido.
+= Escrito, hecho, dicho, visto, puesto, abierto.
+
+? 1 parf | Complétez, en Espagne : « Esta mañana ___ a Awa. » (ver, yo)
++ he visto
+- había visto | Il faudrait une autre action passée après.
+- he veído | Le participe de ver est « visto ».
+- veré | C’est le futur.
+= La matinée n’est pas encore loin : en Espagne, on emploie haber au présent + participe.
+
+? 2 conc | Complétez : « Quería que tú ___ . » (venir)
++ vinieras
+- vengas | Le verbe principal est au passé.
+- vienes | Il faut le subjonctif.
+- viniste | C’est l’indicatif.
+= Principal au passé → subjonctif imparfait. « Vinieses » est correct aussi.
+
+? 2 fut | Complétez : « Si ___ dinero, viajaría. » (tener, yo)
++ tuviera
+- tendría | Jamais de conditionnel après « si ».
+- tengo | Avec « viajaría », il faut le subjonctif imparfait.
+- tuve | C’est l’indicatif.
+= Si + subjonctif imparfait → conditionnel.
+
+? 2 imp | À partir de quelle forme construit-on le subjonctif imparfait ?
++ la 3e personne du pluriel de l’indefinido
+- l’infinitif | Il sert pour le futur et le conditionnel.
+- la 1re personne du présent | Elle sert pour le subjonctif présent.
+- le participe passé | Il sert pour les temps composés.
+= Tuvieron → on enlève -ron → tuviera, tuvieras…
+
+? 2 aunque | « Aunque llueve, juegan » veut dire :
++ Bien qu’il pleuve, ils jouent
+- Même s’il pleut demain, ils joueront | Il faudrait le subjonctif et le futur.
+- Parce qu’il pleut, ils jouent | Aunque n’exprime pas la cause.
+- Quand il pleut, ils ne jouent pas | La phrase dit qu’ils jouent.
+= Aunque + indicatif : il pleut vraiment.
+
+? 2 ind | « Vendré », dijo Ali. → Ali dijo que ___ .
++ vendría
+- vendrá | Après « dijo que », le futur devient conditionnel.
+- venía | Ce serait pour un présent au départ.
+- venga | Ce serait après un ordre ou un souhait.
+= Futur → conditionnel.
+
+? 2 ind | « Estoy cansado », dijo Omar. → Omar dijo que ___ cansado.
++ estaba
+- está | Après « dijo que », le présent devient imparfait.
+- estará | C’est le futur.
+- estoy | Il faut aussi changer la personne.
+= Présent → imperfecto.
+
+? 3 imp | Complétez : « Gasta como si ___ rico. » (ser)
++ fuera
+- es | « Como si » demande le subjonctif imparfait.
+- sea | C’est le subjonctif présent.
+- sería | C’est le conditionnel.
+= Como si + subjonctif imparfait, toujours.
+
+? 3 ind | « Cierra la puerta », le ordenó el profesor. → Le ordenó que ___ la puerta.
++ cerrara
+- cierra | Après « ordenó que », il faut le subjonctif.
+- cerraría | Le conditionnel traduit un futur, pas un ordre.
+- ha cerrado | L’action n’est pas encore faite.
+= Un ordre au passé devient : que + subjonctif imparfait.
+
+@chapitre resumen-ensayo | Resumen, comentario y ensayo | fiches/seconde-l-espagnol/resumen-comentario-ensayo.html | fiches/seconde-l-espagnol/resumen-comentario-ensayo.html#entrainement | 
+@notion presentar | Présenter un texte | 1. Presentar un texto
+@notion conect | Les connecteurs | 2. Conectores
+@notion ensayo | L’essai | 4. El ensayo
+@notion carta | Dialogue et lettre | 5. Diálogo y carta
+@notion acentos | Les accents | 6. Acentos
+@notion retenir | L’essentiel | À retenir
+
+? 1 conect | Quel mot veut dire « cependant » ?
++ sin embargo
+- por eso | Il veut dire « c’est pourquoi ».
+- además | Il veut dire « de plus ».
+- porque | Il veut dire « parce que ».
+= Sin embargo et pero marquent une opposition.
+
+? 1 conect | Quel mot annonce une cause ?
++ porque
+- pero | Il marque une opposition.
+- luego | Il ordonne : ensuite.
+- por lo tanto | Il annonce une conséquence.
+= Porque, ya que, debido a.
+
+? 1 presentar | Comment dire « Ce texte parle de l’école » ?
++ El texto trata de la escuela.
+- El texto trata la escuela a. | L’ordre est faux.
+- El texto se divide en la escuela. | « Dividirse en » présente les parties.
+- El texto es escrito de la escuela. | Cela n’a pas de sens.
+= Trata de… : il parle de…
+
+? 1 retenir | Comment écrit-on une question en espagnol ?
++ ¿Cómo estás?
+- Cómo estás? | Il manque le signe du début.
+- ¡Cómo estás? | Le premier signe est celui de l’exclamation.
+- ?Cómo estás¿ | Les signes sont inversés.
+= On ouvre avec ¿ et on ferme avec ?
+
+? 2 carta | Quelle formule termine une lettre à un ami ?
++ Un abrazo,
+- Estimado señor: | Elle ouvre une lettre formelle.
+- Atentamente, | Elle termine une lettre formelle.
+- Querido Pablo: | Elle ouvre une lettre à un ami.
+= Un abrazo : je t’embrasse, amicalement.
+
+? 2 carta | Comment demander poliment, en vouvoyant ?
++ ¿Podría usted ayudarme?
+- ¡Ayúdame! | C’est un ordre à un ami.
+- ¿Puedes ayudarme? | On tutoie.
+- ¿Podría tú ayudarme? | « Tú » ne va pas avec « podría ».
+= Podría + usted : une demande polie.
+
+? 2 acentos | Quel mot est écrit correctement ?
++ canción
+- cancion | Mot terminé par n, accent tonique à la fin : il faut un accent écrit.
+- cáncion | L’accent est mal placé.
+- canciòn | L’accent grave n’existe pas en espagnol.
+= Mais au pluriel : canciones, sans accent.
+
+? 2 acentos | Quelle est la différence entre « tú » et « tu » ?
++ tú = toi, tu ; tu = ton, ta
+- tú = ton, ta ; tu = toi, tu | C’est l’inverse.
+- C’est le même mot | L’accent change le sens.
+- « tú » est le pluriel | Le pluriel est « vosotros ».
+= Tú eres mi amigo. Tu casa es grande.
+
+? 2 ensayo | Dans un essai, à quoi sert « Por otro lado » ?
++ à présenter un autre aspect du sujet
+- à saluer le lecteur | Cela n’a pas sa place dans un essai.
+- à donner un exemple | On dit « por ejemplo ».
+- à conclure | On dit « en conclusión ».
+= Por un lado… por otro lado… : d’un côté… de l’autre.
+
+? 2 ensayo | Complétez : « En conclusión, es necesario que los jóvenes ___ . » (estudiar)
++ estudien
+- estudian | Après « es necesario que », il faut le subjonctif.
+- estudiar | Le verbe doit être conjugué après « que ».
+- estudiarán | C’est le futur de l’indicatif.
+= Es necesario que + subjonctif.
+
+? 3 acentos | Lequel de ces mots s’écrit SANS accent ?
++ examen
+- árbol | L’accent tonique est sur l’avant-dernière syllabe et le mot finit par l.
+- fácil | Même règle que árbol.
+- café | Le mot finit par une voyelle accentuée.
+= Examen finit par n et se prononce fort sur l’avant-dernière syllabe : c’est la règle. Mais : exámenes.
+
+? 3 retenir | On vous demande un résumé. Que faut-il éviter ?
++ copiar frases enteras del texto
+- buscar la idea principal | C’est la première étape.
+- usar tus propias palabras | C’est ce qui est demandé.
+- escribir frases completas | C’est une bonne habitude.
+= On reformule avec ses propres mots, sans donner son avis.
