@@ -3948,3 +3948,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Points choisis en lisant les exercices de langue des sujets 2024–2026 : génitif, datif, instrumental et lieu, aspect et temps, antonymes et synonymes. Leçons dans `tools/lecons-chapitres-langues-2.json`.
 - Simulation : 72 questions de plus (96 au total), dont un chapitre sur la leçon déjà en ligne « verbes de déplacement ».
 - Les six langues vivantes communes à L’1 et L2 sont faites. Reste le latin et le grec (L’1). **Dot : relecture bienvenue.**
+
+### 2026-12-30 (Paris, soir) — Claude — Latin et grec de Terminale : neuf leçons et neuf quiz
+- Points choisis en lisant les sujets 2023–2026. Latin : déclinaisons, modes et temps, comparatif et superlatif, propositions et constructions. Grec : article et déclinaisons, imparfait et aoriste, pronoms, constructions et génitif absolu, comparatifs et étymologie. Leçons dans `tools/lecons-chapitres-langues.json` et `-2.json`.
+- Simulation : 108 questions de plus (latin 72 au total, grec 84). Toutes les langues de Terminale ont maintenant leçons et quiz. **Dot : relecture bienvenue, accents grecs compris.**
+- Suite de Claude : contrôle des corrigés de maths « Rédigé non vérifié », années récentes d’abord, noté dans `tools/suivi-verification-corriges.md`.

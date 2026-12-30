@@ -110,7 +110,12 @@ Chaque matière indique les fiches présentes. La liste des chapitres manquants 
 - [Comprendre une transmission par roues dentées](genie-mecanique/fiche-1.html)
 - Chapitres manquants : à établir.
 
-## grec (2 fiches)
+## grec (7 fiches)
+- [Décliner avec l’article : les trois déclinaisons](grec/chapitre-declinaisons-et-article.html)
+- [Imparfait, aoriste et εἰμί](grec/chapitre-verbes-imparfait-aoriste.html)
+- [Les pronoms : αὐτός, τίς, τις, ὅς, σε](grec/chapitre-pronoms.html)
+- [Ὅτι, infinitive, génitif absolu : expliquer une construction](grec/chapitre-propositions-et-genitif-absolu.html)
+- [Comparatifs, superlatifs et mots français venus du grec](grec/chapitre-comparatifs-et-etymologie.html)
 - [Le participe grec : analyse morphologique et traduction](grec/chapitre-participe-analyse-traduction.html)
 - [Identifier le sujet et l’objet en grec ancien](grec/fiche-1.html)
 - Chapitres manquants : à établir.
@@ -139,7 +144,11 @@ Chaque matière indique les fiches présentes. La liste des chapitres manquants 
 - [Futur simple et futur antérieur](italien/fiche-1.html)
 - Chapitres manquants : à établir.
 
-## latin (2 fiches)
+## latin (6 fiches)
+- [Compléter une déclinaison : noms et adjectifs](latin/chapitre-declinaisons.html)
+- [Reconnaître le mode et le temps d’un verbe](latin/chapitre-modes-et-temps.html)
+- [Comparatif et superlatif](latin/chapitre-comparatif-et-superlatif.html)
+- [La proposition infinitive, ut, cum et l’adjectif verbal](latin/chapitre-propositions-et-constructions.html)
 - [Reconnaître et conjuguer l’imparfait passif](latin/chapitre-imparfait-passif.html)
 - [Traduire par les fonctions, pas par l’ordre des mots](latin/fiche-1.html)
 - Chapitres manquants : à établir.
