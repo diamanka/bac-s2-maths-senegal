@@ -188,6 +188,9 @@ SERIES_RECTIFIEES = {
     'francais/s2/2026_g2b_sujet.pdf': ('3175d91a21a995976a5b75a3c945e62c3c299f719e32c54469eb272d5eb3a24b', 's1a-s2a', '2026GS37NB0145'),
 }
 
+GRANDES_MATIERES = ('maths','physique','svt','francais','philosophie','anglais','histoire-geographie','economie')
+NOM_COURANT = {'maths':'Maths','physique':'Physique-chimie'}
+
 def read(p): return Path(p).read_text(encoding='utf-8')
 def write(p, s):
     p = Path(p)
@@ -2211,7 +2214,7 @@ def main():
         write(f'{s}/index.html',h)
     manque_fiches=revision['publier'](fiches,panel,page,write,url,matlabel,label)
     if manque_fiches: print('Fiches de révision encore à rédiger :', ', '.join(manque_fiches))
-    ycards=[]
+    ycards=[]; pages_annee_matiere={}; buckets_annee={}
     for y,entries in sorted(year_index.items(),reverse=True):
         p=f'annees/{y}/index.html'; buckets=defaultdict(list); unique=set()
         for k,e in entries:
@@ -2223,7 +2226,26 @@ def main():
         count=len(unique)
         ycards.append((y,count))
         desc=f'{count} document'+('s' if count!=1 else '')+' · sujets et corrigés classés par série et matière'
-        write(p,page(p,f'Bac {y} — toutes les matières',desc,'<p><a class="back" href="../">← Index par année</a> · <a class="back" href="../../">Accueil</a></p>'+cards(p,buckets,True)))
+        # Une page par grande matière et par année (« sujet bac maths 2017 »), pour les élèves
+        # qui cherchent une seule épreuve et pour les moteurs de recherche. Mêmes entrées que l'année.
+        matieres_an=[m for m in GRANDES_MATIERES if any(k[1]==m and any(e.get('s') or e.get('scan') for e in v) for k,v in buckets.items())]
+        for m in matieres_an:
+            pages_annee_matiere[y,m]=f'annees/{y}/{m}/index.html'
+            buckets_annee[y,m]={k:v for k,v in buckets.items() if k[1]==m}
+        acces='<nav class="ygrid2" aria-label="Une seule matière">'+''.join(f'<a href="{m}/">{escape(NOM_COURANT.get(m,matlabel(m)))}</a>' for m in matieres_an)+'</nav>' if matieres_an else ''
+        write(p,page(p,f'Bac {y} Sénégal : sujets et corrigés, toutes les matières',desc,'<p><a class="back" href="../">← Index par année</a> · <a class="back" href="../../">Accueil</a></p>'+acces+cards(p,buckets,True)))
+    for (y,m),p in sorted(pages_annee_matiere.items()):
+        nom=NOM_COURANT.get(m,matlabel(m)); b=buckets_annee[y,m]
+        series=', '.join(label(s) for s in dict.fromkeys(k[0] for k in sorted(b,key=lambda x:(list(SER).index(x[0]) if x[0] in SER else len(SER),x[0]))))
+        voisins=[(a,pages_annee_matiere.get((a,m))) for a in (y-1,y+1)]
+        suite=''.join(f'<a href="../../{a}/{m}/">{escape(nom)} {a}</a>' for a,q in voisins if q)
+        nav=f'<nav class="ygrid2" aria-label="Autres années">{suite}</nav>' if suite else ''
+        write(p,page(p,f'Bac {nom.lower() if nom!="SVT" else nom} {y} Sénégal : sujets et corrigés',f'Séries {series}. Baccalauréat du Sénégal, session {y}.',f'<p><a class="back" href="../">← Bac {y}, toutes les matières</a> · <a class="back" href="../../">Index par année</a></p>'+cards(p,b,True)+nav))
+    # Ces pages naissent à la publication : elles entrent dans le plan du site publié.
+    if Path('sitemap.xml').is_file():
+        plan=read('sitemap.xml'); racine='https://diamanka.github.io/bac-s2-maths-senegal/'
+        neuves=[f'  <url><loc>{racine}{p[:-10]}</loc></url>' for p in sorted(pages_annee_matiere.values()) if f'{racine}{p[:-10]}<' not in plan]
+        if neuves: write('sitemap.xml',plan.replace('</urlset>','\n'.join(neuves)+'\n</urlset>'))
     for s,buckets in panel.items():
         p=f'annales-par-serie/{s}/index.html'; back=f'../../{s}/'
         if not Path(f'{s}/index.html').exists(): back='../../techniques/'

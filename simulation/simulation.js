@@ -33,6 +33,29 @@ function niveau(b){var t=b.vus?100*b.ok/b.vus:0;return !b.vus?['n0','Pas commenc
 function barre(b){var d=el('div'),r=el('div','barre'),i=el('i'),n=niveau(b);i.style.width=b.pc+'%';r.append(i);r.setAttribute('role','img');r.setAttribute('aria-label',b.pc+' % maîtrisé');
   var p=el('p','mut');p.append(el('span','niv '+n[0],n[1]),b.vus&&b.vus<b.n?' · '+b.ok+' réussie'+(b.ok>1?'s':'')+' sur '+b.vus+' vue'+(b.vus>1?'s':'')+' ('+b.n+' en tout)':b.vus?' · '+b.ok+' réussie'+(b.ok>1?'s':'')+' sur '+b.n:' · '+b.n+' questions');d.append(r,p);return d}
 function toutes(d){return d.chapitres.reduce(function(a,c){return a.concat(c.q)},[])}
+/* --- Jours de suite et badges (demande d'Ousmane, 30/12/2026) : E.j = {d:dernier jour, n:suite, m:record}, E.b = {'matière/chapitre':[titre, matière, date]} --- */
+function jour(k){var t=new Date();t.setDate(t.getDate()-(k||0));return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')}
+function pointer(){var j=E.j||{n:0,m:0},a=jour();if(j.d===a)return;var n=j.d===jour(1)?j.n+1:1;E.j={d:a,n:n,m:Math.max(j.m||0,n)}}
+function suite(){var j=E.j;return j&&(j.d===jour()||j.d===jour(1))?j.n:0}
+function manque(b){var k=0;while(b.ok+k<b.n&&Math.round(100*(b.ok+k)/b.n)<80)k++;return k}
+/* Donne les badges mérités et renvoie les nouveaux ; un badge gagné reste gagné. */
+function badges(d){
+  var B=E.b||(E.b={}),neufs=[],ou=d.matiere+' · '+d.classe,tous=true;
+  d.chapitres.forEach(function(c){var k=d.id+'/'+c.id;if(!B[k]){if(bilan(d.id,c.q).pc>=80){B[k]=[c.titre,ou,Date.now()];neufs.push(c.titre)}else tous=false}});
+  if(tous&&!B[d.id]){B[d.id]=['Toute la matière : '+d.matiere,ou,Date.now()+1];neufs.push(B[d.id][0])}
+  if(neufs.length)garder();return neufs;
+}
+function carte(n,t){var c=el('div','carte');c.append(el('b','',n),el('span','',t));return c}
+function progres(){
+  var ok=0,B=E.b||{},ks=Object.keys(B).sort(function(x,y){return B[y][2]-B[x][2]}),ch=ks.filter(function(k){return k.indexOf('/')>0}).length,n=suite();
+  Object.keys(E.p).forEach(function(i){Object.keys(E.p[i]).forEach(function(q){ok+=E.p[i][q][0]})});
+  var b=el('div','bloc'),g=el('div','cartes');b.append(el('h2','','Vos progrès'));
+  g.append(carte(n,n>1?'jours de suite':'jour de suite'),carte(ch,ch>1?'badges de chapitre':'badge de chapitre'),carte(ok,ok>1?'questions réussies':'question réussie'));b.append(g);
+  b.append(el('p','mut',n&&E.j.d!==jour()?'Répondez à une question aujourd’hui pour passer à '+(n+1)+' jours de suite.':E.j&&E.j.m>1?'Votre record : '+E.j.m+' jours de suite.':'Revenez demain pour commencer une suite de jours.'));
+  if(ks.length){var de=el('details','badges'),u=el('ul');de.append(el('summary','',ks.length>1?'Voir mes '+ks.length+' badges':'Voir mon badge'));ks.forEach(function(k){var li=el('li');li.append(el('b','',B[k][0]),el('span','mut',B[k][1]));u.append(li)});de.append(u);b.append(de)}
+  else b.append(el('p','mut','Un badge se gagne quand 80 % des questions d’un chapitre sont réussies.'));
+  return b;
+}
 function trouver(d,id){for(var i=0;i<d.chapitres.length;i++){var c=d.chapitres[i],q=c.q.find(function(x){return x.id===id});if(q)return {c:c,q:q}}}
 
 /* --- Accueil : classe, série, matière --- */
@@ -57,10 +80,11 @@ function accueil(){
   var parts=[];
   if(E.quiz&&Date.now()-E.quiz.d<864e5){var r=el('div','bloc');r.append(el('h2','','Votre quiz n’est pas terminé'),el('p','mut',E.quiz.titre),bt('Reprendre','b',function(){aller('#quiz')}));parts.push(r)}
   parts.push(b);
+  if(Object.keys(E.p).length)parts.push(progres());
   var i=el('div','bloc');i.append(el('h2','','Comment ça marche'));var u=el('ul','l');
-  ['Choisissez un chapitre et répondez à toutes ses questions, l’une après l’autre (12 à 15).','Si vous vous trompez, on vous explique pourquoi et on vous montre le passage de la fiche à relire.','Les questions ratées reviennent, jusqu’à ce que vous les réussissiez.','À la fin : votre note, vos points faibles et de vrais sujets d’examen sur ce chapitre.'].forEach(function(t){u.append(el('li','',t))});
+  ['Choisissez un chapitre et répondez à toutes ses questions, l’une après l’autre (12 à 15).','Si vous vous trompez, on vous explique pourquoi et on vous montre le passage de la fiche à relire.','Les questions ratées reviennent, jusqu’à ce que vous les réussissiez.','Un chapitre réussi à 80 % vous donne un badge, et chaque jour de révision compte dans votre suite de jours.','À la fin : votre note, vos points faibles et de vrais sujets d’examen sur ce chapitre.'].forEach(function(t){u.append(el('li','',t))});
   i.append(u,el('p','mut','C’est gratuit et sans compte. Votre progression reste sur cet appareil. D’autres classes et matières arrivent.'));
-  if(Object.keys(E.p).length)i.append(bt('Effacer ma progression','lien',function(){if(confirm('Effacer toute votre progression sur cet appareil ?')){E={v:1,choix:E.choix,p:{},quiz:null,h:[]};garder();accueil()}}));
+  if(Object.keys(E.p).length)i.append(bt('Effacer ma progression','lien',function(){if(confirm('Effacer toute votre progression et vos badges sur cet appareil ?')){E={v:1,choix:E.choix,p:{},quiz:null,h:[]};garder();accueil()}}));
   parts.push(i);vue.apply(null,parts);
 }
 
@@ -69,13 +93,13 @@ function accueil(){
 function aFaire(d,c){var p=notes(d.id);return c.q.filter(function(q){return !p[q.id]||!p[q.id][0]})}
 function nq(n){return n+' question'+(n>1?'s':'')}
 function matiere(d){
-  examen=d.examen||'Bac';
-  var t=el('div','bloc'),qs=toutes(d);t.append(el('h2','',d.matiere+' · '+d.classe+(d.series?' '+(E.choix.serie||d.series.split(' ')[0]):'')),barre(bilan(d.id,qs)));
+  examen=d.examen||'Bac';badges(d);
+  var t=el('div','bloc'),qs=toutes(d),B=E.b||{},nb=d.chapitres.filter(function(c){return B[d.id+'/'+c.id]}).length;t.append(el('h2','',d.matiere+' · '+d.classe+(d.series?' '+(E.choix.serie||d.series.split(' ')[0]):'')),barre(bilan(d.id,qs)),el('p','mut','Badges : '+nb+' sur '+d.chapitres.length+' chapitres.'));
   var faibles=d.chapitres.map(function(c){return [c,bilan(d.id,c.q)]}).filter(function(x){return x[1].vus&&x[1].pc<80}).sort(function(a,b){return a[1].ok/a[1].vus-b[1].ok/b[1].vus});
   if(faibles.length)t.append(el('p','','Conseil : reprenez « '+faibles[0][0].titre+' », c’est votre chapitre à renforcer en premier.'));
   t.append(bt('Changer de classe ou de matière','lien',function(){aller('')}));
   var g=el('div','deux');
-  d.chapitres.forEach(function(c){var b=bt('','bloc chap',function(){chapitre(d,c)});b.append(el('b','',c.titre),barre(bilan(d.id,c.q)));g.append(b)});
+  d.chapitres.forEach(function(c){var b=bt('','bloc chap',function(){chapitre(d,c)});b.append(el('b','',c.titre),barre(bilan(d.id,c.q)));if(B[d.id+'/'+c.id])b.append(el('span','badge','Badge gagné'));g.append(b)});
   var x=el('div','bloc');x.style.marginTop='14px';x.append(el('h2','','Épreuve blanche'),el('p','',NE+' questions sur tous les chapitres, en 30 minutes. Les corrections viennent à la fin, comme à l’examen.'),bt('Commencer l’épreuve','b',function(){demarrer(d,null)}));
   vue(t,g,x);
 }
@@ -111,7 +135,7 @@ function demarrer(d,c,qs){
   garder();aller('#quiz');
 }
 function nombre(t){t=String(t).replace(/[\s\u202f\u00a0]/g,'').replace(/[−–]/g,'-').replace(',','.');var m=/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/.exec(t);return m?m[1]/m[2]:/^[-+]?(\d+(\.\d*)?|\.\d+)$/.test(t)?parseFloat(t):NaN}
-function noter(z,q,ok){if(z.r[q.id]===undefined)return;notes(z.id)[q.id]=[ok?1:0,Date.now()]}
+function noter(z,q,ok){if(z.r[q.id]===undefined)return;notes(z.id)[q.id]=[ok?1:0,Date.now()];pointer()}
 function passage(c,k,txt){var a=c.notions[k][1];return lienA(txt,'../'+c.fiche+'#:~:text='+encodeURIComponent(a).replace(/-/g,'%2D'))}
 
 function quiz(d){
@@ -161,11 +185,13 @@ function quiz(d){
 function finir(d){
   var z=E.quiz,qs=z.l.slice(0,z.n).map(function(i){return trouver(d,i)}).filter(Boolean),bons=0,lac={};
   qs.forEach(function(x){var r=z.r[x.q.id];if(r&&r[0])bons++;else{if(!r){z.r[x.q.id]=[0,null];noter(z,x.q,false)}var k=x.c.id+'/'+x.q.k;(lac[k]=lac[k]||{c:x.c,k:x.q.k,n:0}).n++}});
-  E.h=(E.h||[]).concat({d:Date.now(),id:z.id,c:z.chap,s:bons,n:qs.length}).slice(-40);E.quiz=null;garder();
+  E.h=(E.h||[]).concat({d:Date.now(),id:z.id,c:z.chap,s:bons,n:qs.length}).slice(-40);E.quiz=null;garder();var neufs=badges(d);
   var pc=100*bons/qs.length,c=d.chapitres.find(function(x){return x.id===z.chap}),b=el('div','bloc');
   b.append(el('h2','',z.titre),el('p','note',String(Math.round(200*bons/qs.length)/10).replace('.',',')+' / 20'),el('p','mut',bons+' bonne'+(bons>1?'s':'')+' réponse'+(bons>1?'s':'')+' du premier coup sur '+qs.length));
   b.append(el('p','niv '+(pc>=80?'n3':pc>=50?'n2':'n1'),pc>=80?'Bien maîtrisé. Continuez comme ça.':pc>=50?'En bonne voie. Encore quelques points à revoir.':'Il y a encore des lacunes. C’est normal\u00a0: relisez la fiche, puis recommencez.'));
-  if(c)b.append(el('h3','','Tout le chapitre'),barre(bilan(d.id,c.q)));
+  if(c){var bc=bilan(d.id,c.q),mq=manque(bc);b.append(el('h3','','Tout le chapitre'),barre(bc));if(!E.b[d.id+'/'+c.id])b.append(el('p','','Encore '+nq(mq)+' à réussir pour gagner le badge de ce chapitre.'))}
+  if(neufs.length){var gb=el('div','gagne');gb.append(el('strong','',neufs.length>1?'Nouveaux badges':'Nouveau badge'));neufs.forEach(function(x){gb.append(el('span','',x))});b.append(gb)}
+  if(suite()>1)b.append(el('p','','Vous révisez depuis '+suite()+' jours de suite.'));
   var out=[b],ks=Object.keys(lac).sort(function(x,y){return lac[y].n-lac[x].n});
   if(ks.length){var l=el('div','bloc'),u=el('ul','l');l.append(el('h2','','À revoir en priorité'));ks.slice(0,6).forEach(function(k){var x=lac[k],li=el('li');li.append(passage(x.c,x.k,(c?'':x.c.titre+' : ')+x.c.notions[x.k][0]),' · '+x.n+' erreur'+(x.n>1?'s':''));u.append(li)});l.append(u);out.push(l)}
   var s=el('div','bloc');s.append(el('h2','','Et maintenant ?'));
@@ -191,5 +217,7 @@ function afficher(){
   if(cat.some(function(m){return m.id===h}))return charger(h).then(matiere).catch(panne);
   accueil();
 }
-fetch('donnees/catalogue.json?v='+V).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(c){cat=c;window.addEventListener('hashchange',afficher);afficher()}).catch(panne);
+fetch('donnees/catalogue.json?v='+V).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(c){cat=c;window.addEventListener('hashchange',afficher);afficher();
+  /* Progression d'avant les badges : on les donne une fois, sans attendre l'ouverture de chaque matière. */
+  if(!E.b){var ids=Object.keys(E.p).filter(function(i){return cat.some(function(m){return m.id===i})});if(ids.length)Promise.all(ids.map(function(i){return charger(i).then(badges)})).then(function(){garder();if(!location.hash)accueil()}).catch(function(){})}}).catch(panne);
 })();
