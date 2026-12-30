@@ -1,0 +1,1169 @@
+# Quiz de la page simulation/ – Première L, arabe. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id premiere-l-arabe
+@classe Première
+@series L1 L2
+@matiere Arabe
+
+@chapitre phrase-date-nombres | La phrase, la date et les nombres | fiches/premiere-l1-arabe/arabe-phrase-date-nombres.html | fiches/premiere-l1-arabe/arabe-phrase-date-nombres.html#entrainement | 
+@notion phrase | Les deux sortes de phrases | 1. Identifier le noyau
+@notion date | Le calendrier | 2. Calendrier
+@notion voc | Le vocabulaire | Vocabulaire clé
+
+? 1 date | Que veut dire الْأَحَدُ ?
++ dimanche
+- lundi | On dit الِاثْنَيْنُ.
+- vendredi | On dit الْجُمُعَةُ.
+- samedi | On dit السَّبْتُ.
+= Le mot vient de « un » : c’est le premier jour de la semaine en arabe.
+
+? 1 date | Comment dit-on « mardi » ?
++ الثُّلَاثَاءُ
+- الْأَرْبِعَاءُ | C’est mercredi : il vient de « quatre ».
+- الْخَمِيسُ | C’est jeudi : il vient de « cinq ».
+- السَّبْتُ | C’est samedi.
+= Le mot vient de ثَلَاثَةٌ, trois.
+
+? 1 voc | Que veut dire شَهْرٌ ?
++ mois
+- jour | On dit يَوْمٌ.
+- année | On dit سَنَةٌ.
+- semaine | On dit أُسْبُوعٌ.
+= يُونْيُو شَهْرٌ : juin est un mois.
+
+? 1 phrase | Que veut dire الْمَدْرَسَةُ مَفْتُوحَةٌ ?
++ L’école est ouverte
+- L’école est fermée | « Fermée » se dit مُغْلَقَةٌ.
+- l’école ouverte | Le deuxième mot n’a pas d’article : c’est une phrase.
+- Le gardien ouvre l’école | Il n’y a ni verbe ni gardien.
+= Phrase nominale : sujet + attribut, sans verbe « être ».
+
+? 2 phrase | Dans فَتَحَ الْحَارِسُ الْبَابَ, quel est le complément d’objet ?
++ الْبَابَ
+- الْحَارِسُ | C’est le sujet : il finit par « ou ».
+- فَتَحَ | C’est le verbe.
+- Il n’y en a pas | On ouvre quelque chose : la porte.
+= Le complément d’objet finit par « a ».
+
+? 2 date | Comment dit-on « trente » ?
++ ثَلَاثُونَ
+- ثَلَاثَةٌ | C’est « trois ».
+- ثَلَاثَةَ عَشَرَ | C’est « treize ».
+- ثَمَانُونَ | C’est « quatre-vingts ».
+= Dizaines : عِشْرُونَ, ثَلَاثُونَ, أَرْبَعُونَ…
+
+? 2 date | Complétez : حَضَرَ عِشْرُونَ ___
++ تِلْمِيذًا
+- تَلَامِيذَ | Après vingt, le nom reste au singulier.
+- تِلْمِيذٍ | Après vingt, il finit par « an ».
+- تِلْمِيذٌ | Après vingt, il est au cas direct.
+= De 11 à 99 : nom au singulier, au cas direct.
+
+? 2 phrase | Mettez le sujet en premier : قَرَأَ التَّلَامِيذُ نَصًّا
++ التَّلَامِيذُ قَرَؤُوا نَصًّا
+- التَّلَامِيذُ قَرَأَ نَصًّا | Après un sujet pluriel, le verbe se met au pluriel.
+- التَّلَامِيذُ قَرَأَتْ نَصًّا | Ce verbe est au féminin singulier.
+- التَّلَامِيذَ قَرَؤُوا نَصًّا | Le sujet finit par « ou ».
+= Verbe avant le sujet : singulier. Verbe après : accordé.
+
+? 2 date | Quel jour vient après الْأَرْبِعَاءُ ?
++ الْخَمِيسُ
+- الثُّلَاثَاءُ | C’est le jour d’avant.
+- الْجُمُعَةُ | Il vient deux jours après.
+- الِاثْنَيْنُ | C’est lundi.
+= Mercredi, puis jeudi.
+
+? 2 voc | Que veut dire الْفَصْلُ, à l’école ?
++ la classe
+- la cour | On dit السَّاحَةُ.
+- la bibliothèque | On dit الْمَكْتَبَةُ.
+- le professeur | On dit الْأُسْتَاذُ.
+= دَخَلَ الْأُسْتَاذُ الْفَصْلَ : le professeur est entré en classe.
+
+? 3 phrase | Quelle phrase est verbale ?
++ شَرَحَ الْأُسْتَاذُ الدَّرْسَ
+- الْأُسْتَاذُ مَوْجُودٌ | Elle commence par un nom.
+- الدَّرْسُ سَهْلٌ | Elle commence par un nom.
+- فِي الْفَصْلِ تِلْمِيذٌ | C’est une phrase nominale, avec le lieu en premier.
+= Une phrase verbale commence par un verbe.
+
+? 3 date | Que veut dire مِنَ السَّاعَةِ التَّاسِعَةِ إِلَى السَّاعَةِ الْعَاشِرَةِ ?
++ de neuf heures à dix heures
+- de sept heures à dix heures | « Septième » se dit السَّابِعَةُ.
+- à neuf heures dix | مِنْ… إِلَى… donne un début et une fin.
+- pendant neuf ou dix heures | On parle de moments, pas d’une durée.
+= Pour l’heure, l’arabe dit « la neuvième heure ».
+
+@chapitre nombres | Les nombres et le nom compté | fiches/premiere-l1-arabe/arabe-nombres-tamyiz.html | fiches/premiere-l1-arabe/arabe-nombres-tamyiz.html#entrainement | 
+@notion familles | Les familles de nombres | 1. Les familles de nombres
+@notion compte | Le nom compté | 2. Le tamyīz
+@notion ordre | Premier, deuxième… | 3. L’ordinal
+
+? 1 ordre | Que veut dire الدَّرْسُ الثَّالِثُ ?
++ la troisième leçon
+- trois leçons | Ce serait ثَلَاثَةُ دُرُوسٍ.
+- la deuxième leçon | On dit الثَّانِي.
+- la huitième leçon | On dit الثَّامِنُ.
+= L’ordinal se place après le nom, avec l’article.
+
+? 1 familles | Que veut dire مِئَةٌ ?
++ cent
+- dix | On dit عَشَرَةٌ.
+- mille | On dit أَلْفٌ.
+- vingt | On dit عِشْرُونَ.
+= مِئَةُ تِلْمِيذٍ : cent élèves.
+
+? 1 compte | Comment dit-on « trois livres » ?
++ ثَلَاثَةُ كُتُبٍ
+- ثَلَاثُ كُتُبٍ | « Livre » est masculin : le nombre prend ة.
+- ثَلَاثَةُ كِتَابٍ | De 3 à 10, le nom est au pluriel.
+- كُتُبٌ ثَالِثٌ | Ce mot veut dire « troisième ».
+= De 3 à 10 : nombre de genre opposé, nom au pluriel.
+
+? 1 ordre | Comment dit-on « la première leçon » ?
++ الدَّرْسُ الْأَوَّلُ
+- الدَّرْسُ الْوَاحِدُ | Cela veut dire « la leçon unique ».
+- الدَّرْسُ الْآخِرُ | Cela veut dire « la dernière leçon ».
+- الدَّرْسُ الْأُولَى | الدَّرْسُ est masculin.
+= Masculin : الْأَوَّلُ. Féminin : الْأُولَى.
+
+? 2 familles | Comment dit-on « trois filles » ?
++ ثَلَاثُ بَنَاتٍ
+- ثَلَاثَةُ بَنَاتٍ | « Fille » est féminin : le nombre perd son ة.
+- ثَلَاثُ بِنْتٍ | De 3 à 10, le nom est au pluriel.
+- ثَلَاثُونَ بِنْتًا | C’est « trente filles ».
+= Nom féminin → nombre sans ة ; nom masculin → nombre avec ة.
+
+? 2 compte | Complétez : خَمْسَةَ عَشَرَ ___
++ كِتَابًا
+- كُتُبٍ | Le pluriel s’emploie de 3 à 10.
+- كِتَابٍ | Cette forme suit 100.
+- كِتَابٌ | Il faut le cas direct.
+= De 11 à 99 : singulier au cas direct.
+
+? 2 compte | Complétez : مِئَةُ ___
++ صَفْحَةٍ
+- صَفَحَاتٍ | Après cent, le nom reste au singulier.
+- صَفْحَةً | Cette forme suit les nombres de 11 à 99.
+- صَفْحَةٌ | Après cent, le nom finit par « in ».
+= Après 100 : singulier au cas indirect.
+
+? 2 ordre | Complétez : الصَّفْحَةُ ___ (quatrième)
++ الرَّابِعَةُ
+- الرَّابِعُ | « Page » est féminin.
+- الْأَرْبَعُ | C’est « quatre ».
+- الْأَرْبِعَاءُ | C’est « mercredi ».
+= L’ordinal s’accorde avec le nom.
+
+? 2 familles | Comment dit-on « onze livres » ?
++ أَحَدَ عَشَرَ كِتَابًا
+- إِحْدَى عَشْرَةَ كِتَابًا | Cette forme va avec un nom féminin.
+- أَحَدَ عَشَرَ كُتُبٍ | Après onze, le nom est au singulier.
+- وَاحِدٌ وَعِشْرُونَ كِتَابًا | C’est « vingt et un livres ».
+= 11 et 12 s’accordent avec le nom.
+
+? 2 familles | Que veut dire ثَلَاثٌ وَعِشْرُونَ قِصَّةً ?
++ vingt-trois histoires
+- trente-deux histoires | L’unité (3) se lit avant la dizaine (20).
+- treize histoires | Ce serait ثَلَاثَ عَشْرَةَ.
+- trois ou vingt histoires | و relie les deux parties du nombre.
+= L’arabe dit « trois et vingt ».
+
+? 3 familles | Comment dit-on « treize histoires » ?
++ ثَلَاثَ عَشْرَةَ قِصَّةً
+- ثَلَاثَةَ عَشَرَ قِصَّةً | Cette forme va avec un nom masculin.
+- ثَلَاثَ عَشْرَةَ قِصَصٍ | Après treize, le nom est au singulier.
+- ثَلَاثٌ وَعِشْرُونَ قِصَّةً | C’est « vingt-trois histoires ».
+= De 13 à 19 : l’unité s’oppose au genre du nom, « dix » s’accorde avec lui.
+
+? 3 compte | Lequel de ces groupes est correct ?
++ سِتَّةُ أَقْلَامٍ
+- سِتُّ أَقْلَامٍ | قَلَمٌ est masculin : il faut ة au nombre.
+- سِتَّةُ أَقْلَامًا | De 3 à 10, le nom est au cas indirect.
+- سِتَّةُ قَلَمًا | De 3 à 10, le nom est au pluriel.
+= On regarde toujours le genre du nom au singulier.
+
+@chapitre verbes-formes | Verbes simples et verbes augmentés | fiches/premiere-l1-arabe/arabe-verbes-formes.html | fiches/premiere-l1-arabe/arabe-verbes-formes.html#entrainement | 
+@notion analyser | Analyser une forme | 1. Analyser une forme
+@notion quatre | Les verbes à quatre lettres | 2. Quatre radicales
+@notion conj | Conjuguer | 3. Conjugaison
+
+? 1 analyser | Quelle est la racine de عَلَّمَ ?
++ ع ل م
+- ع ل ل م | La lettre doublée ne compte qu’une fois.
+- ت ع ل م | Il n’y a pas de ت dans ce verbe.
+- ع م ل | L’ordre est important : ce serait « travailler ».
+= On enlève les lettres ajoutées et les doublements.
+
+? 1 conj | Comment dit-on « nous avons écrit » ?
++ كَتَبْنَا
+- نَكْتُبُ | C’est « nous écrivons ».
+- كَتَبْنَ | C’est « elles ont écrit ».
+- كَتَبُوا | C’est « ils ont écrit ».
+= Le suffixe ـنَا marque « nous ».
+
+? 1 analyser | Que veut dire اِجْتَمَعَ ?
++ se réunir
+- enseigner | On dit عَلَّمَ.
+- utiliser | On dit اِسْتَخْدَمَ.
+- honorer | On dit أَكْرَمَ.
+= Même famille : اِجْتِمَاعٌ, réunion.
+
+? 1 conj | Comment dit-on « tu écris », à une fille ?
++ تَكْتُبِينَ
+- تَكْتُبُ | On parle à un garçon.
+- كَتَبْتِ | C’est « tu as écrit ».
+- يَكْتُبْنَ | C’est « elles écrivent ».
+= أَنْتِ → تَـ… ـِينَ.
+
+? 2 analyser | Quelle est la racine de اِسْتَخْدَمَ ?
++ خ د م
+- س خ د | س est une lettre ajoutée.
+- س ت خ د م | اِسْتَـ est ajouté.
+- ت خ د م | ت est une lettre ajoutée.
+= Forme X : اِسْتَفْعَلَ.
+
+? 2 analyser | Lequel de ces verbes est de la forme VIII (اِفْتَعَلَ) ?
++ اِجْتَمَعَ
+- اِسْتَخْدَمَ | C’est la forme X.
+- تَعَلَّمَ | C’est la forme V.
+- أَكْرَمَ | C’est la forme IV.
+= Le ت est ajouté après la première radicale ج.
+
+? 2 quatre | Quelle est la différence entre دَحْرَجَ et تَدَحْرَجَ ?
++ Le premier : faire rouler ; le second : rouler
+- Le premier : rouler ; le second : faire rouler | C’est l’inverse.
+- Aucune | Le تَـ ajouté change le sens.
+- Le premier est au présent | Les deux sont au passé.
+= دَحْرَجَ الطِّفْلُ الْكُرَةَ فَتَدَحْرَجَتْ : l’enfant fit rouler la balle, et elle roula.
+
+? 2 quatre | Combien de lettres radicales دَحْرَجَ a-t-il ?
+N 4
+= د ، ح ، ر ، ج.
+
+? 2 analyser | Quel est l’inaccompli de عَلَّمَ ?
++ يُعَلِّمُ
+- يَعْلَمُ | C’est l’inaccompli de عَلِمَ, savoir.
+- يَتَعَلَّمُ | C’est l’inaccompli de تَعَلَّمَ, apprendre.
+- يَعَلِّمُ | À la forme II, le préfixe porte « ou ».
+= Forme II : يُفَعِّلُ.
+
+? 2 conj | Que veut dire نَتَعَلَّمُ كَلِمَاتٍ جَدِيدَةً ?
++ Nous apprenons des mots nouveaux
+- Nous enseignons des mots nouveaux | « Enseigner » se dit عَلَّمَ.
+- Ils apprennent des mots nouveaux | Le préfixe نَـ veut dire « nous ».
+- Nous avons appris des mots nouveaux | Ce serait تَعَلَّمْنَا.
+= تَعَلَّمَ : apprendre.
+
+? 3 conj | تَكْتُبَانِ peut aller avec quel pronom ?
++ أَنْتُمَا
+- أَنْتُمْ | Ce serait تَكْتُبُونَ.
+- أَنْتِ | Ce serait تَكْتُبِينَ.
+- هُمْ | Ce serait يَكْتُبُونَ.
+= Vous deux. La même forme sert aussi pour « elles deux ».
+
+? 3 analyser | Les lettres en plus changent-elles toujours le sens de la même façon ?
++ Non, il faut aussi regarder le mot et la phrase
+- Oui, toujours | Il existe des tendances, pas des règles sans exception.
+- Non, elles ne changent jamais le sens | عَلِمَ (savoir) et عَلَّمَ (enseigner) sont différents.
+- Oui, elles marquent toujours le futur | Le futur se marque avec سَـ ou سَوْفَ.
+= La racine et le modèle aident à deviner ; le contexte confirme.
+
+@chapitre participes | Les participes des formes dérivées | fiches/premiere-l1-arabe/arabe-participes-derives.html | fiches/premiere-l1-arabe/arabe-participes-derives.html#entrainement | 
+@notion construire | Construire le participe | 1. Construire le modèle
+@notion sens | Sens et accord | 2. Observer le sens et l’accord
+@notion mod | Les modèles | Repères grammaticaux
+
+? 1 construire | Par quelle lettre commence le participe d’un verbe dérivé ?
++ مُـ
+- يَـ | C’est le préfixe de « il » à l’inaccompli.
+- تَـ | C’est un préfixe de l’inaccompli.
+- سَـ | Il marque le futur.
+= On remplace le préfixe de l’inaccompli par مُـ.
+
+? 1 sens | Que désigne le participe actif (اِسْمُ الْفَاعِلِ) ?
++ celui qui fait l’action
+- celui qui subit l’action | C’est le participe passif.
+- le lieu de l’action | On parle alors de nom de lieu.
+- le moment de l’action | Le participe ne donne pas la date.
+= مُعَلِّمٌ : celui qui enseigne.
+
+? 1 mod | Que veut dire مُنَظَّمٌ ?
++ organisé
+- organisateur | On dit مُنَظِّمٌ.
+- organisation | On dit تَنْظِيمٌ.
+- organiser | On dit نَظَّمَ.
+= « a » avant la dernière lettre : participe passif.
+
+? 1 sens | Que veut dire الْمُعَلِّمُ صَبُورٌ ?
++ L’enseignant est patient
+- L’élève est patient | « Élève » se dit تِلْمِيذٌ ou طَالِبٌ.
+- L’enseignant est absent | « Absent » se dit غَائِبٌ.
+- L’enseignement est utile | « Enseignement » se dit تَعْلِيمٌ.
+= الصَّبْرُ : la patience.
+
+? 2 mod | Quel est le participe actif de أَكْرَمَ (honorer) ?
++ مُكْرِمٌ
+- مُكْرَمٌ | C’est « honoré ».
+- كَرِيمٌ | Ce mot veut dire « généreux ».
+- إِكْرَامٌ | C’est le nom d’action.
+= Actif : « i » avant la dernière lettre.
+
+? 2 mod | Quel est le participe passif de اِسْتَخْدَمَ (utiliser) ?
++ مُسْتَخْدَمٌ
+- مُسْتَخْدِمٌ | C’est « utilisateur ».
+- مَخْدُومٌ | Ce modèle est celui des verbes simples.
+- اِسْتِخْدَامٌ | C’est le nom d’action.
+= Passif : « a » avant la dernière lettre.
+
+? 2 sens | Comment dit-on « une bibliothèque organisée » ?
++ مَكْتَبَةٌ مُنَظَّمَةٌ
+- مَكْتَبَةٌ مُنَظِّمَةٌ | Ce serait la bibliothèque qui organise.
+- مَكْتَبَةٌ مُنَظَّمٌ | Le participe doit être au féminin.
+- الْمَكْتَبَةُ مُنَظَّمَةٌ | C’est une phrase : la bibliothèque est organisée.
+= Le participe s’accorde comme un adjectif.
+
+? 2 sens | Complétez : الْأَدَوَاتُ ___ بَسِيطَةٌ (utilisés)
++ الْمُسْتَخْدَمَةُ
+- الْمُسْتَخْدَمُونَ | Ce pluriel sert pour des hommes.
+- الْمُسْتَخْدِمَةُ | Ce serait « qui utilisent ».
+- الْمُسْتَخْدَمُ | Il manque la marque du féminin.
+= Un pluriel de choses s’accorde au féminin singulier.
+
+? 2 construire | De quel verbe vient مُدَرِّبٌ (entraîneur) ?
++ دَرَّبَ
+- دَرَسَ | C’est « étudier ».
+- ضَرَبَ | C’est « frapper ».
+- تَدَرَّبَ | Son participe serait مُتَدَرِّبٌ.
+= يُدَرِّبُ → مُدَرِّبٌ.
+
+? 2 sens | الطَّالِبُ مُنَظِّمٌ لِلْمُسَابَقَةِ : que fait l’élève ?
++ Il organise le concours
+- Il est organisé par le concours | Le participe est actif.
+- Il gagne le concours | « Gagner » se dit فَازَ.
+- Il quitte le concours | Le verbe est « organiser ».
+= مُنَظِّمٌ, avec « i » : celui qui organise.
+
+? 3 construire | À partir de يَحْتَرِمُ (il respecte), formez « respecté ».
++ مُحْتَرَمٌ
+- مُحْتَرِمٌ | C’est « respectueux, qui respecte ».
+- مَحْرُومٌ | Ce mot veut dire « privé de ».
+- اِحْتِرَامٌ | C’est le nom : le respect.
+= يَـ → مُـ, puis « a » avant la dernière lettre.
+
+? 3 mod | Quelle paire est dans l’ordre « actif, passif » ?
++ مُدَرِّبٌ ، مُدَرَّبٌ
+- مُدَرَّبٌ ، مُدَرِّبٌ | C’est l’ordre inverse.
+- تَدْرِيبٌ ، مُدَرِّبٌ | Le premier est un nom d’action.
+- دَرَّبَ ، يُدَرِّبُ | Ce sont des verbes conjugués.
+= Entraîneur, entraîné.
+
+@chapitre masdar | Le nom d’action (masdar) | fiches/premiere-l1-arabe/arabe-masdar.html | fiches/premiere-l1-arabe/arabe-masdar.html#entrainement | 
+@notion modeles | Les modèles réguliers | 1. Les modèles réguliers
+@notion fonction | Son rôle dans la phrase | 2. Fonction dans une phrase
+@notion voc | Le vocabulaire | Vocabulaire clé
+
+? 1 voc | Que veut dire التَّعَلُّمُ ?
++ l’apprentissage
+- l’enseignement | On dit التَّعْلِيمُ.
+- le savant | On dit الْعَالِمُ.
+- l’élève | On dit التِّلْمِيذُ.
+= Nom d’action de تَعَلَّمَ, apprendre.
+
+? 1 modeles | Quel est le nom d’action de عَلَّمَ ?
++ تَعْلِيمٌ
+- تَعَلُّمٌ | Il vient de تَعَلَّمَ.
+- مُعَلِّمٌ | C’est le participe actif.
+- عِلْمٌ | Il vient de عَلِمَ.
+= Forme II : فَعَّلَ → تَفْعِيلٌ.
+
+? 1 modeles | De quel verbe vient اِجْتِمَاعٌ (réunion) ?
++ اِجْتَمَعَ
+- جَمَعَ | C’est « rassembler » ; son nom d’action est جَمْعٌ.
+- اِسْتَمَعَ | C’est « écouter » ; son nom d’action est اِسْتِمَاعٌ.
+- أَجْمَعَ | Son nom d’action est إِجْمَاعٌ.
+= Forme VIII : اِفْتَعَلَ → اِفْتِعَالٌ.
+
+? 1 fonction | Que veut dire أُحِبُّ التَّعَلُّمَ ?
++ J’aime apprendre
+- Il aime apprendre | Ce serait يُحِبُّ.
+- J’aime le maître | « Maître » se dit الْمُعَلِّمُ.
+- Je veux enseigner | Ce serait أُرِيدُ أَنْ أُعَلِّمَ.
+= Le français emploie l’infinitif là où l’arabe emploie le nom d’action.
+
+? 2 modeles | Quel est le nom d’action de أَكْرَمَ ?
++ إِكْرَامٌ
+- تَكْرِيمٌ | Il vient de كَرَّمَ, forme II.
+- مُكْرِمٌ | C’est le participe actif.
+- أَكْرَامٌ | La première voyelle doit être « i ».
+= Forme IV : أَفْعَلَ → إِفْعَالٌ.
+
+? 2 modeles | Quel est le nom d’action de اِسْتَخْدَمَ ?
++ اِسْتِخْدَامٌ
+- مُسْتَخْدَمٌ | C’est le participe passif.
+- خِدْمَةٌ | Il vient de خَدَمَ, servir.
+- تَخْدِيمٌ | Ce modèle est celui de la forme II.
+= Forme X : اِسْتَفْعَلَ → اِسْتِفْعَالٌ.
+
+? 2 fonction | Dans التَّنْظِيمُ مُفِيدٌ, quel est le rôle du nom d’action ?
++ sujet de la phrase
+- complément d’objet | Il finirait par « a ».
+- complément d’une préposition | Il n’y a pas de préposition.
+- attribut | L’attribut est مُفِيدٌ.
+= Un nom d’action est un nom : il prend le cas de sa fonction.
+
+? 2 fonction | Complétez : أَبْدَأُ بِـ___
++ التَّنْظِيمِ
+- التَّنْظِيمُ | Après une préposition, le nom finit par « i ».
+- التَّنْظِيمَ | Après une préposition, le nom finit par « i ».
+- نَظَّمَ | Après بِـ, il faut un nom.
+= بِـ est une préposition.
+
+? 2 modeles | Quel est le nom d’action de تَدَحْرَجَ (rouler) ?
++ تَدَحْرُجٌ
+- دَحْرَجَةٌ | Il vient de دَحْرَجَ, faire rouler.
+- تَدْحِيرٌ | Ce modèle est celui de la forme II.
+- مُتَدَحْرِجٌ | C’est le participe actif.
+= تَدَحْرَجَ → تَدَحْرُجٌ ; دَحْرَجَ → دَحْرَجَةٌ.
+
+? 2 voc | Que veut dire تَنْظِيمُ الْوَقْتِ ?
++ l’organisation du temps
+- la perte de temps | « Perte » se dit ضَيَاعٌ.
+- l’heure de la réunion | « Réunion » se dit اِجْتِمَاعٌ.
+- celui qui organise | On dirait مُنَظِّمٌ.
+= نَظَّمَ : organiser.
+
+? 3 fonction | Le nom d’action indique-t-il le temps et la personne ?
++ Non, ni l’un ni l’autre
+- Oui, les deux | C’est le verbe conjugué qui les indique.
+- Le temps seulement | Il désigne l’action, sans date.
+- La personne seulement | Il ne dit pas qui agit.
+= C’est ce qui le distingue du verbe.
+
+? 3 modeles | Quel mot est un nom d’action, et non un participe ?
++ تَدْرِيبٌ
+- مُدَرِّبٌ | C’est un participe actif.
+- مُدَرَّبٌ | C’est un participe passif.
+- مُتَدَرِّبٌ | C’est un participe actif.
+= Les participes des formes dérivées commencent par مُـ.
+
+@chapitre subjonctif | L’inaccompli après أَنْ, لَنْ, كَيْ | fiches/premiere-l1-arabe/arabe-subjonctif.html | fiches/premiere-l1-arabe/arabe-subjonctif.html#entrainement | 
+@notion particules | Les particules | 1. Quand employer les particules ?
+@notion marques | Les marques | 2. Les marques
+@notion reperes | Les exemples clés | Repères grammaticaux
+
+? 1 particules | À quoi sert لَنْ ?
++ à nier le futur
+- à nier le passé | On emploie لَمْ.
+- à poser une question | On emploie هَلْ.
+- à exprimer le but | On emploie كَيْ.
+= لَنْ يَذْهَبَ : il n’ira pas.
+
+? 1 particules | Que veut dire كَيْ ?
++ pour, afin de
+- parce que | On dit لِأَنَّ.
+- mais | On dit لَكِنَّ.
+- quand | On dit عِنْدَمَا.
+= أَدْرُسُ كَيْ أَفْهَمَ : j’étudie pour comprendre.
+
+? 1 reperes | Complétez : يُرِيدُ أَنْ ___
++ يَكْتُبَ
+- يَكْتُبُ | Après أَنْ, le verbe finit par « a ».
+- يَكْتُبْ | Cette forme suit لَمْ.
+- كَتَبَ | On parle de ce qu’il veut faire.
+= Il veut écrire.
+
+? 1 marques | Après أَنْ, par quelle voyelle finit un verbe régulier au singulier ?
++ « a »
+- « ou » | C’est la forme sans particule.
+- « i » | Le verbe ne prend pas cette marque.
+- aucune voyelle | C’est la marque après لَمْ.
+= يَكْتُبُ → أَنْ يَكْتُبَ.
+
+? 2 marques | Mettez au futur négatif : الطُّلَّابُ يَكْتُبُونَ
++ الطُّلَّابُ لَنْ يَكْتُبُوا
+- الطُّلَّابُ لَنْ يَكْتُبُونَ | Le ن final doit tomber.
+- الطُّلَّابُ لَنْ كَتَبُوا | Après لَنْ, on emploie l’inaccompli.
+- الطُّلَّابُ لَنْ يَكْتُبَ | Il faut garder la marque du pluriel.
+= Le ن tombe, et l’on écrit un alif muet.
+
+? 2 reperes | Remplacez كَيْ : أَقْرَأُ كَيْ أَفْهَمَ
++ أَقْرَأُ لِأَفْهَمَ
+- أَقْرَأُ لِأَفْهَمُ | Le verbe garde « a » après لِـ de but.
+- أَقْرَأُ لَمْ أَفْهَمْ | Le sens devient négatif.
+- أَقْرَأُ لَنْ أَفْهَمَ | Le sens devient négatif.
+= لِـ de but a le même effet que كَيْ.
+
+? 2 marques | Complétez, à une fille : تُرِيدِينَ أَنْ ___
++ تَكْتُبِي
+- تَكْتُبِينَ | Après أَنْ, le ن tombe.
+- تَكْتُبَ | C’est la forme pour un garçon.
+- اُكْتُبِي | C’est l’impératif.
+= تَكْتُبِينَ → تَكْتُبِي.
+
+? 2 particules | Que veut dire لَنْ أُهْمِلَ وَاجِبَاتِي ?
++ Je ne négligerai pas mes devoirs
+- Je n’ai pas négligé mes devoirs | Ce serait لَمْ أُهْمِلْ.
+- Je ne néglige pas mes devoirs | Ce serait لَا أُهْمِلُ.
+- Ne néglige pas tes devoirs | Ce serait لَا تُهْمِلْ وَاجِبَاتِكَ.
+= لَنْ nie toujours un fait à venir.
+
+? 2 particules | Quelle phrase exprime un but ?
++ أَدْرُسُ لِأَنْجَحَ
+- أَدْرُسُ لِأَنَّ الدَّرْسَ سَهْلٌ | Elle donne une cause.
+- لَنْ أَدْرُسَ غَدًا | Elle nie le futur.
+- دَرَسْتُ أَمْسِ | Elle raconte un fait passé.
+= لِـ + verbe en « a » : pour réussir.
+
+? 2 marques | Lequel de ces verbes perd un ن après لَنْ ?
++ تَكْتُبُونَ
+- نَكْتُبُ | Son ن est au début : c’est la marque de « nous ».
+- أَكْتُبُ | Il n’a pas de ن.
+- يَكْتُبُ | Il n’a pas de ن.
+= Cinq formes finissent par ـَانِ, ـُونَ ou ـِينَ : leur ن tombe.
+
+? 3 marques | Complétez : الْبَنَاتُ لَنْ ___ (écrire, elles)
++ يَكْتُبْنَ
+- يَكْتُبُوا | C’est la forme du masculin pluriel.
+- يَكْتُبَ | C’est la forme du singulier.
+- يَكْتُبْ | C’est un singulier, après لَمْ.
+= Ce ن est le pronom « elles » : il ne tombe jamais.
+
+? 3 particules | Trouvez l’erreur : لَنْ سَأَذْهَبُ
++ Il faut dire لَنْ أَذْهَبَ
+- Il faut dire لَنْ ذَهَبْتُ | Après لَنْ, on emploie l’inaccompli.
+- Il faut dire سَلَنْ أَذْهَبُ | On ne colle pas ces deux mots.
+- Il n’y a pas d’erreur | لَنْ et سَـ ne vont pas ensemble.
+= لَنْ contient déjà l’idée de futur.
+
+@chapitre jussif-imperatif | Négation du passé, défense et ordre | fiches/premiere-l1-arabe/arabe-jussif-imperatif.html | fiches/premiere-l1-arabe/arabe-jussif-imperatif.html#entrainement | 
+@notion particules | Les particules | 1. Les particules
+@notion conj | Les formes | 2. Conjugaison et impératif
+@notion reperes | Les exemples clés | Repères grammaticaux
+
+? 1 particules | Que veut dire لَمْ يَحْضُرْ ?
++ Il n’est pas venu
+- Il ne viendra pas | Ce serait لَنْ يَحْضُرَ.
+- Il ne vient pas | Ce serait لَا يَحْضُرُ.
+- Ne viens pas | Ce serait لَا تَحْضُرْ.
+= لَمْ + inaccompli : sens passé.
+
+? 1 reperes | Complétez : لَمْ ___ (écrire, il)
++ يَكْتُبْ
+- يَكْتُبُ | Après لَمْ, la voyelle finale tombe.
+- يَكْتُبَ | Cette forme suit لَنْ.
+- كَتَبَ | Après لَمْ, on emploie l’inaccompli.
+= Finale sans voyelle : soukoun.
+
+? 1 reperes | Quel est l’impératif de « lire », à une fille ?
++ اِقْرَئِي
+- اِقْرَأْ | On parle à un garçon.
+- اِقْرَؤُوا | On parle à plusieurs personnes.
+- تَقْرَئِينَ | C’est « tu lis ».
+= Au féminin, l’impératif finit par ـِي.
+
+? 1 particules | Que veut dire لَا تَتَأَخَّرْ ?
++ Ne sois pas en retard
+- Tu n’es pas en retard | Ce serait لَا تَتَأَخَّرُ ou لَسْتَ مُتَأَخِّرًا.
+- Tu n’as pas été en retard | Ce serait لَمْ تَتَأَخَّرْ.
+- Tu ne seras pas en retard | Ce serait لَنْ تَتَأَخَّرَ.
+= لَا + soukoun final : une interdiction.
+
+? 2 particules | Que veut dire لَمَّا يَحْضُرْ ?
++ Il n’est pas encore venu
+- Il ne viendra jamais | لَمَّا laisse attendre la venue.
+- Il est venu | La phrase est négative.
+- Qu’il vienne | Ce serait لِيَحْضُرْ.
+= لَمَّا + cette forme du verbe : « pas encore ».
+
+? 2 particules | Que veut dire لِيَكْتُبْ ?
++ Qu’il écrive
+- Écris | Ce serait اُكْتُبْ.
+- pour qu’il écrive | Ce serait لِيَكْتُبَ, avec « a » final.
+- Il a écrit | Ce serait كَتَبَ.
+= لِـ + soukoun final : un ordre donné à une autre personne.
+
+? 2 conj | Mettez au passé négatif : يَمْشِي
++ لَمْ يَمْشِ
+- لَمْ يَمْشِي | La lettre faible finale tombe.
+- لَمْ يَمْشْ | On garde la voyelle « i ».
+- لَمْ مَشَى | Après لَمْ, on emploie l’inaccompli.
+= Le ي tombe, la voyelle « i » reste.
+
+? 2 conj | Mettez au passé négatif : يَكْتُبُونَ
++ لَمْ يَكْتُبُوا
+- لَمْ يَكْتُبُونَ | Le ن final tombe.
+- لَمْ يَكْتُبْ | Il manque la marque du pluriel.
+- لَمْ كَتَبُوا | Après لَمْ, on emploie l’inaccompli.
+= Comme après لَنْ, le ن tombe.
+
+? 2 conj | Comment dit-on « Écrivez », à un groupe de garçons ?
++ اُكْتُبُوا
+- اُكْتُبْ | On parle à un seul garçon.
+- يَكْتُبُونَ | C’est « ils écrivent ».
+- كَتَبُوا | C’est « ils ont écrit ».
+= Impératif pluriel : ـُوا.
+
+? 2 reperes | Complétez, à un groupe : لَا ___ وَاجِبَاتِكُمْ (négliger)
++ تُهْمِلُوا
+- تُهْمِلُونَ | Avec l’interdiction, le ن tombe.
+- تُهْمِلْ | On parle à un groupe.
+- أَهْمِلُوا | C’est l’ordre de négliger.
+= لَا تُهْمِلُوا : ne négligez pas.
+
+? 3 conj | Quelle forme est correcte pour « il n’a pas oublié » ?
++ لَمْ يَنْسَ
+- لَمْ يَنْسَى | La lettre faible finale tombe.
+- لَمْ يَنْسِ | La voyelle est « a », car le verbe est يَنْسَى.
+- لَنْ يَنْسَى | C’est « il n’oubliera pas ».
+= نَسِيَ → يَنْسَى → لَمْ يَنْسَ.
+
+? 3 particules | Quelle est la différence entre لَا تَكْتُبُ et لَا تَكْتُبْ ?
++ « Tu n’écris pas » et « N’écris pas »
+- « N’écris pas » et « Tu n’écris pas » | C’est l’inverse.
+- Aucune | La voyelle finale change le sens.
+- « Tu n’as pas écrit » et « Tu n’écriras pas » | Il faudrait لَمْ et لَنْ.
+= Avec « ou » : on décrit. Avec soukoun : on interdit.
+
+@chapitre relatifs-condition | Relatifs et phrases de condition | fiches/premiere-l1-arabe/arabe-relatifs-condition.html | fiches/premiere-l1-arabe/arabe-relatifs-condition.html#entrainement | 
+@notion rel | Les relatifs | 1. Les relatifs
+@notion cond | La condition | 2. La condition
+@notion reperes | Les formes | Repères grammaticaux
+
+? 1 rel | Complétez : الطَّالِبَةُ ___ نَجَحَتْ
++ الَّتِي
+- الَّذِي | « L’étudiante » est féminin.
+- الَّذِينَ | C’est un masculin pluriel.
+- اللَّتَانِ | Il sert pour deux personnes.
+= Féminin singulier : الَّتِي.
+
+? 1 rel | Complétez : الْأَوْلَادُ ___ يَعْمَلُونَ
++ الَّذِينَ
+- الَّذِي | « Les garçons » est un pluriel.
+- الَّتِي | C’est un féminin singulier.
+- اللَّاتِي | Il sert pour des femmes.
+= Masculin pluriel, pour des personnes : الَّذِينَ.
+
+? 1 cond | Que veut dire إِنْ تَدْرُسْ تَنْجَحْ ?
++ Si tu étudies, tu réussis
+- Tu as étudié et tu as réussi | إِنْ pose une condition.
+- N’étudie pas, tu réussiras | Il n’y a pas de négation.
+- Étudie pour réussir | Ce serait اُدْرُسْ لِتَنْجَحَ.
+= إِنْ : si, pour une condition possible.
+
+? 1 cond | Quel mot exprime une hypothèse qui ne s’est pas réalisée ?
++ لَوْ
+- إِنْ | Il pose une condition possible.
+- إِذَا | Il pose une condition que l’on attend.
+- لِأَنَّ | Il donne une cause.
+= لَوِ اجْتَهَدَ لَنَجَحَ : s’il avait travaillé, il aurait réussi.
+
+? 2 cond | Complétez : إِنْ تَجْتَهِدْ ___
++ تَنْجَحْ
+- تَنْجَحُ | Après إِنْ, les deux verbes prennent soukoun dans ce modèle.
+- تَنْجَحَ | Cette forme suit أَنْ ou لَنْ.
+- لَنَجَحَ | Cette réponse va avec لَوْ.
+= Les deux verbes finissent par soukoun.
+
+? 2 cond | Que veut dire إِذَا حَضَرَ الضَّيْفُ رَحَّبْنَا بِهِ ?
++ Quand l’invité vient, nous l’accueillons
+- Si l’invité était venu, nous l’aurions accueilli | Ce serait avec لَوْ.
+- L’invité n’est pas venu | Il n’y a pas de négation.
+- L’invité nous a accueillis | C’est nous qui accueillons.
+= Après إِذَا, le verbe est au passé, mais le sens est présent ou futur.
+
+? 2 rel | Dans هَذَا الْكِتَابُ الَّذِي قَرَأْتُهُ, que rappelle ـهُ ?
++ le livre
+- moi | « Je » est marqué par تُ.
+- l’auteur | Il n’est pas dans la phrase.
+- le lecteur | Le lecteur est « je ».
+= L’arabe dit : le livre que je l’ai lu.
+
+? 2 reperes | Quel relatif emploie-t-on pour deux hommes (cas sujet) ?
++ اللَّذَانِ
+- الَّذِينَ | Il sert pour trois hommes ou plus.
+- اللَّتَانِ | Il sert pour deux femmes.
+- اللَّذَيْنِ | Il sert aux autres cas.
+= Duel : ـَانِ au cas sujet, ـَيْنِ aux autres cas.
+
+? 2 cond | Complétez : لَوِ اجْتَهَدَ ___
++ لَنَجَحَ
+- يَنْجَحْ | Cette forme va avec إِنْ.
+- لَنْ يَنْجَحَ | Le sens serait : il ne réussira pas.
+- أَنْ يَنْجَحَ | أَنْ ne sert pas à répondre à لَوْ.
+= La réponse positive de لَوْ commence le plus souvent par لَـ.
+
+? 2 rel | Réunissez : هَذَا هُوَ الْكِتَابُ. اِسْتَعَرْتُ الْكِتَابَ
++ هَذَا هُوَ الْكِتَابُ الَّذِي اسْتَعَرْتُهُ
+- هَذَا هُوَ الْكِتَابُ الَّتِي اسْتَعَرْتُهَا | « Livre » est masculin.
+- هَذَا هُوَ الْكِتَابُ الَّذِي اسْتَعَرْتُ الْكِتَابَ | Le nom est répété.
+- هَذَا هُوَ الْكِتَابُ أَنْ أَسْتَعِيرَهُ | أَنْ n’est pas un relatif.
+= C’est le livre que j’ai emprunté.
+
+? 3 cond | Complétez : إِنْ تَتَعَاوَنُوا ___
++ تَنْجَحُوا
+- تَنْجَحُونَ | Le ن tombe après إِنْ.
+- تَنْجَحْ | On parle à plusieurs personnes.
+- نَجَحُوا | On parle à « vous », pas de « ils ».
+= Si vous vous entraidez, vous réussissez.
+
+? 3 cond | « S’il avait étudié, il aurait réussi. » A-t-il étudié ?
++ Non
+- Oui | لَوْ dit que ce n’est pas arrivé.
+- On ne sait pas | L’hypothèse est présentée comme non réalisée.
+- Il étudiera demain | La phrase parle du passé.
+= لَوْ parle de ce qui n’a pas eu lieu.
+
+@chapitre comparaison-exclamation | Comparer et s’exclamer | fiches/premiere-l1-arabe/arabe-comparaison-exclamation.html | fiches/premiere-l1-arabe/arabe-comparaison-exclamation.html#entrainement | 
+@notion comparer | Comparer | 1. Comparer
+@notion exclamer | S’exclamer | 2. Exprimer une appréciation
+@notion voc | Le vocabulaire | Vocabulaire clé
+
+? 1 voc | Que veut dire أَكْبَرُ ?
++ plus grand
+- plus petit | On dit أَصْغَرُ.
+- grand | On dit كَبِيرٌ.
+- plus beau | On dit أَجْمَلُ.
+= كَبِيرٌ → أَكْبَرُ.
+
+? 1 comparer | Complétez : هَذَا الطَّرِيقُ أَطْوَلُ ___ ذَلِكَ
++ مِنْ
+- عَلَى | Il veut dire « sur ».
+- إِلَى | Il veut dire « vers ».
+- فِي | Il veut dire « dans ».
+= أَطْوَلُ مِنْ : plus long que.
+
+? 1 exclamer | Que veut dire مَا أَجْمَلَ الْحَدِيقَةَ ! ?
++ Que le jardin est beau !
+- Le jardin n’est pas beau | Ici, مَا n’est pas une négation.
+- Quel est le plus beau jardin ? | Ce n’est pas une question.
+- Le jardin est plus beau | Il n’y a pas de comparaison.
+= مَا أَفْعَلَ + nom en « a » : admiration.
+
+? 1 comparer | Que veut dire هَذَا أَفْضَلُ كِتَابٍ ?
++ C’est le meilleur livre
+- Ce livre est bon | « Bon » se dit جَيِّدٌ.
+- Ce livre est meilleur que l’autre | Il faudrait مِنْ.
+- C’est le premier livre | « Premier » se dit أَوَّلُ.
+= أَفْضَلُ + nom indéterminé : le meilleur…
+
+? 2 comparer | Complétez : هَذِهِ الْحَدِيقَةُ ___ مِنْ تِلْكَ (plus belle)
++ أَجْمَلُ
+- أَجْمَلَةُ | Devant مِنْ, cette forme ne change pas au féminin.
+- جَمِيلَةٌ | C’est « belle », sans comparaison.
+- الْأَجْمَلُ | Devant مِنْ, on ne met pas l’article.
+= Avec مِنْ, أَفْعَلُ reste au masculin singulier.
+
+? 2 comparer | Quel est le comparatif de سَرِيعٌ (rapide) ?
++ أَسْرَعُ
+- سُرْعَةٌ | C’est « la vitesse ».
+- سَارِعٌ | Ce n’est pas le modèle du comparatif.
+- مُسْرِعٌ | C’est « pressé, qui se hâte ».
+= Modèle : أَفْعَلُ.
+
+? 2 exclamer | Dites autrement : مَا أَجْمَلَ الْحَدِيقَةَ !
++ أَجْمِلْ بِالْحَدِيقَةِ !
+- أَجْمَلُ مِنَ الْحَدِيقَةِ ! | C’est une comparaison : plus beau que le jardin.
+- هَلِ الْحَدِيقَةُ جَمِيلَةٌ ! | هَلْ pose une question.
+- لَيْسَتِ الْحَدِيقَةُ جَمِيلَةً ! | C’est une négation.
+= Le deuxième modèle de l’exclamation : أَفْعِلْ بِـ.
+
+? 2 exclamer | Dans أَجْمِلْ بِالْحَدِيقَةِ !, donne-t-on un ordre ?
++ Non, on exprime son admiration
+- Oui, on demande d’embellir le jardin | La forme ressemble à un impératif, mais le sens est différent.
+- Oui, on demande d’entrer | Le mot parle de beauté.
+- Non, on pose une question | Il n’y a pas de mot interrogatif.
+= La forme trompe : il faut regarder le modèle entier.
+
+? 2 comparer | Que veut dire الْمَكْتَبَةُ أَقْرَبُ إِلَى الْمَدْرَسَةِ ?
++ La bibliothèque est plus proche de l’école
+- La bibliothèque est plus loin de l’école | « Plus loin » se dit أَبْعَدُ.
+- La bibliothèque est plus grande que l’école | « Plus grand » se dit أَكْبَرُ.
+- La bibliothèque est dans l’école | On dirait فِي الْمَدْرَسَةِ.
+= قَرِيبٌ : proche → أَقْرَبُ.
+
+? 2 voc | Que veut dire التَّعَجُّبُ, en grammaire ?
++ l’exclamation
+- l’interrogation | On dit الِاسْتِفْهَامُ.
+- la négation | On dit النَّفْيُ.
+- la comparaison | On dit التَّفْضِيلُ.
+= On l’emploie pour montrer sa surprise ou son admiration.
+
+? 3 comparer | A a 20 places, B en a 30, mais A est plus près de l’école. Que peut-on dire ?
++ B est plus grande, A est plus proche
+- B est meilleure en tout | A est mieux placée.
+- A est plus grande | 20 est plus petit que 30.
+- On ne peut rien comparer | On peut comparer deux critères.
+= On écrit : الْمَكْتَبَةُ الثَّانِيَةُ أَكْبَرُ وَالْأُولَى أَقْرَبُ.
+
+? 3 exclamer | Quelle phrase est correcte ?
++ مَا أَجْمَلَ النِّظَامَ !
+- مَا أَجْمَلُ النِّظَامِ ! | Ce modèle demande « a » aux deux mots.
+- مَا أَجْمَلَ النِّظَامُ ! | Le nom doit finir par « a ».
+- مَا جَمِيلَ النِّظَامَ ! | Il faut le modèle أَفْعَلَ.
+= مَا أَفْعَلَ + nom au cas direct.
+
+@chapitre hal | Dire dans quel état : le hal | fiches/premiere-l1-arabe/arabe-hal.html | fiches/premiere-l1-arabe/arabe-hal.html#entrainement | 
+@notion comment | Répondre à « comment ? » | 1. Une réponse à « comment ? »
+@notion autres | Une phrase comme hal | 2. Formes supplémentaires
+@notion reperes | Les accords | Repères grammaticaux
+
+? 1 comment | À quelle question répond le hal ?
++ Comment, dans quel état ?
+- Où ? | C’est un complément de lieu.
+- Pourquoi ? | C’est une cause ou un but.
+- Combien ? | C’est un nombre.
+= Il décrit une personne pendant l’action.
+
+? 1 comment | Que veut dire عَادَ الطَّالِبُ مَسْرُورًا ?
++ L’élève est revenu joyeux
+- L’élève joyeux est parti | عَادَ veut dire « revenir ».
+- L’élève est revenu triste | « Triste » se dit حَزِينًا.
+- L’élève reviendra joyeux | Le verbe est au passé.
+= مَسْرُورًا dit son état pendant le retour.
+
+? 1 comment | Trouvez le hal : عَادَ الطَّالِبُ مُتْعَبًا
++ مُتْعَبًا
+- عَادَ | C’est le verbe.
+- الطَّالِبُ | C’est le sujet.
+- Il n’y en a pas | Dans quel état est-il revenu ? Fatigué.
+= Il est indéterminé et finit par « an ».
+
+? 1 reperes | Mettez au féminin : عَادَ الطَّالِبُ مَسْرُورًا
++ عَادَتِ الطَّالِبَةُ مَسْرُورَةً
+- عَادَتِ الطَّالِبَةُ مَسْرُورًا | Le hal s’accorde au féminin.
+- عَادَ الطَّالِبَةُ مَسْرُورَةً | Le verbe s’accorde au féminin.
+- عَادَتِ الطَّالِبَةُ مَسْرُورَةٌ | Le hal est au cas direct.
+= Le verbe, le sujet et le hal changent.
+
+? 2 comment | Que veut dire عَادَ الطَّالِبُ الْمَسْرُورُ ?
++ L’élève joyeux est revenu
+- L’élève est revenu joyeux | Ce serait مَسْرُورًا, sans article.
+- L’élève est joyeux de revenir | Ce n’est pas la construction de la phrase.
+- L’élève n’est pas joyeux | Il n’y a pas de négation.
+= Avec l’article, c’est un adjectif, pas un hal.
+
+? 2 reperes | Complétez : دَخَلَ الطُّلَّابُ ___ (souriants)
++ مُبْتَسِمِينَ
+- مُبْتَسِمُونَ | Le hal n’est pas au cas sujet.
+- مُبْتَسِمًا | « Les élèves » est un pluriel.
+- الْمُبْتَسِمِينَ | Le hal n’a pas d’article.
+= Masculin pluriel au cas direct : ـِينَ.
+
+? 2 autres | Que veut dire دَخَلَ الطِّفْلُ وَهُوَ يَضْحَكُ ?
++ L’enfant est entré en riant
+- L’enfant est entré, puis il a pleuré | يَضْحَكُ veut dire « rire ».
+- L’enfant rira en entrant | Le premier verbe est au passé.
+- L’enfant n’est pas entré | Il n’y a pas de négation.
+= وَهُوَ + verbe : l’action se passe en même temps.
+
+? 2 reperes | Complétez : عَادَ الطَّالِبَانِ ___ (joyeux, deux garçons)
++ مَسْرُورَيْنِ
+- مَسْرُورَانِ | C’est le cas sujet.
+- مَسْرُورِينَ | C’est le pluriel : trois ou plus.
+- مَسْرُورًا | C’est le singulier.
+= Duel au cas direct : ـَيْنِ.
+
+? 2 autres | Comment dit-on « Mariama a lu, assise » ?
++ قَرَأَتْ مَرْيَمُ وَهِيَ جَالِسَةٌ
+- قَرَأَتْ مَرْيَمُ وَهُوَ جَالِسٌ | هُوَ est masculin.
+- قَرَأَتْ مَرْيَمُ الْجَالِسَةَ | L’article ferait un complément : « elle a lu l’assise ».
+- قَرَأَتْ مَرْيَمُ ثُمَّ جَلَسَتْ | Cela veut dire : elle a lu, puis elle s’est assise.
+= On peut dire aussi : قَرَأَتْ مَرْيَمُ جَالِسَةً.
+
+? 2 comment | Le hal simple est le plus souvent :
++ sans article et au cas direct
+- avec article et au cas direct | Avec l’article, on pense à un adjectif.
+- sans article et au cas sujet | Il finit par « an », pas par « oun ».
+- avec article et au cas indirect | Il ne suit pas une préposition.
+= مَسْرُورًا, مُتْعَبَةً, مُبْتَسِمِينَ.
+
+? 3 reperes | Complétez : دَخَلَتِ الطَّالِبَاتُ ___
++ مُبْتَسِمَاتٍ
+- مُبْتَسِمَاتَ | Ce pluriel ne prend jamais « a ».
+- مُبْتَسِمَاتٌ | C’est le cas sujet.
+- مُبْتَسِمِينَ | C’est un masculin.
+= Féminin pluriel au cas direct : ـَاتٍ.
+
+? 3 comment | Dans دَخَلَتِ التِّلْمِيذَةُ الْقَاعَةَ مُبْتَسِمَةً, qui sourit ?
++ l’élève
+- la salle | Une salle ne sourit pas : il faut suivre le sens.
+- le professeur | Il n’est pas dans la phrase.
+- les camarades | Le mot est au singulier.
+= Les deux noms sont féminins : c’est le sens qui décide.
+
+@chapitre objet-absolu | Le complément absolu | fiches/premiere-l1-arabe/arabe-objet-absolu.html | fiches/premiere-l1-arabe/arabe-objet-absolu.html#entrainement | 
+@notion fonctions | Trois rôles | 1. Trois fonctions
+@notion objet | Ne pas confondre | 2. Ne pas le confondre avec l’objet
+@notion voc | Le vocabulaire | Vocabulaire clé
+
+? 1 fonctions | Qu’est-ce que le complément absolu ?
++ un nom d’action de la même racine que le verbe
+- le sujet du verbe | Le sujet fait l’action.
+- un nom de lieu | Il ne dit pas où.
+- un verbe à l’impératif | C’est un nom, pas un verbe.
+= فَرِحَ فَرَحًا : les deux mots ont la racine ف ر ح.
+
+? 1 fonctions | Trouvez le complément absolu : فَرِحَ الطِّفْلُ فَرَحًا
++ فَرَحًا
+- الطِّفْلُ | C’est le sujet.
+- فَرِحَ | C’est le verbe.
+- Il n’y en a pas | Un mot reprend la racine du verbe.
+= Il insiste : l’enfant s’est vraiment réjoui.
+
+? 1 voc | Que veut dire التَّأْكِيدُ ?
++ l’insistance
+- le nombre | On dit الْعَدَدُ.
+- le type, la manière | On dit النَّوْعُ.
+- l’interdiction | On dit النَّهْيُ.
+= C’est l’un des trois rôles du complément absolu.
+
+? 1 objet | Que veut dire شَرَحَ الْأُسْتَاذُ الدَّرْسَ شَرْحًا وَاضِحًا ?
++ Le professeur a expliqué la leçon clairement
+- Le professeur a expliqué la leçon deux fois | Ce serait شَرْحَيْنِ.
+- La leçon n’est pas claire | Il n’y a pas de négation.
+- Le professeur expliquera la leçon | Le verbe est au passé.
+= Mot à mot : une explication claire.
+
+? 2 fonctions | Quel est le rôle de قِرَاءَةً سَرِيعَةً dans قَرَأَ قِرَاءَةً سَرِيعَةً ?
++ dire la manière
+- dire le nombre de fois | Il n’y a ni duel ni nombre.
+- dire le lieu | Aucun lieu n’est donné.
+- dire la cause | On ne sait pas pourquoi il lit.
+= Avec un adjectif, il précise comment : une lecture rapide.
+
+? 2 fonctions | Que veut dire طَرَقَ الْبَابَ طَرْقَتَيْنِ ?
++ Il a frappé deux fois à la porte
+- Il a frappé fort à la porte | La force n’est pas indiquée.
+- Il a frappé à deux portes | الْبَابَ est au singulier.
+- Ils ont frappé tous les deux | Le verbe est au singulier.
+= Le duel ـَتَيْنِ dit le nombre de fois.
+
+? 2 objet | Dans كَتَبَ الطَّالِبُ الرِّسَالَةَ كِتَابَةً وَاضِحَةً, quel est le complément d’objet ?
++ الرِّسَالَةَ
+- كِتَابَةً | C’est le complément absolu.
+- وَاضِحَةً | C’est un adjectif.
+- الطَّالِبُ | C’est le sujet.
+= La lettre est ce qui est écrit.
+
+? 2 objet | À quel cas est le complément absolu ?
++ au cas direct
+- au cas sujet | Seuls le sujet et l’attribut sont à ce cas.
+- au cas indirect | Il ne suit pas une préposition.
+- il n’a pas de cas | C’est un nom, il en a un.
+= Il finit par « an » : فَرَحًا, شُكْرًا.
+
+? 2 fonctions | Complétez pour insister : اِجْتَهَدَتْ سَارَةُ ___
++ اِجْتِهَادًا
+- مُجْتَهِدَةٌ | C’est un participe, au cas sujet.
+- جِهَادٌ | Ce n’est pas le nom d’action de ce verbe.
+- الْمُجْتَهِدَ | C’est un participe masculin.
+= Nom d’action de اِجْتَهَدَ : اِجْتِهَادٌ.
+
+? 2 voc | Que veut dire شَكَرَ زُمَلَاءَهُ شُكْرًا صَادِقًا ?
++ Il a remercié sincèrement ses camarades
+- Ses camarades l’ont remercié | C’est lui qui remercie.
+- Il n’a pas remercié ses camarades | Il n’y a pas de négation.
+- Il a oublié ses camarades | « Oublier » se dit نَسِيَ.
+= Mot à mot : un remerciement sincère.
+
+? 3 fonctions | Complétez : شَرَحَ الْأُسْتَاذُ الْقَاعِدَةَ ___ (deux fois)
++ شَرْحَيْنِ
+- شَرْحَانِ | C’est le duel au cas sujet.
+- شَرْحًا | Il manque l’idée de « deux ».
+- الشَّرْحَ | Ce mot ne compte pas les fois.
+= Duel au cas direct : ـَيْنِ.
+
+? 3 objet | Quelle phrase contient un complément absolu ?
++ عَمِلَ عَمَلًا مُتْقَنًا
+- قَرَأَ كِتَابًا جَدِيدًا | كِتَابًا n’a pas la racine de قَرَأَ.
+- عَادَ مَسْرُورًا | C’est un hal.
+- شَرِبَ مَاءً بَارِدًا | مَاءً est un complément d’objet.
+= عَمِلَ et عَمَلًا ont la même racine.
+
+@chapitre vocatif | Appeler quelqu’un : يَا | fiches/premiere-l1-arabe/arabe-vocatif.html | fiches/premiere-l1-arabe/arabe-vocatif.html#entrainement | 
+@notion appele | Le nom appelé | 1. Le nom appelé
+@notion annexion | Annexion et nom défini | 2. Une annexion ou un nom défini
+@notion voc | Le vocabulaire | Vocabulaire clé
+
+? 1 appele | À quoi sert يَا ?
++ à appeler quelqu’un
+- à nier | On emploie لَا, لَمْ ou لَنْ.
+- à poser une question | On emploie هَلْ ou أَ.
+- à comparer | On emploie أَفْعَلُ مِنْ.
+= يَا مُحَمَّدُ : Ô Mohamed !
+
+? 1 appele | Complétez : يَا ___ (Mohamed)
++ مُحَمَّدُ
+- مُحَمَّدًا | Un nom propre seul finit par « ou ».
+- مُحَمَّدٍ | Cette forme suit une préposition.
+- مُحَمَّدٌ | Après يَا, on ne dit pas le « n ».
+= Nom propre après يَا : « ou », sans « n ».
+
+? 1 voc | Que veut dire النِّدَاءُ ?
++ l’appel
+- l’ordre | On dit الْأَمْرُ.
+- la négation | On dit النَّفْيُ.
+- le talent | On dit الْمَوْهِبَةُ.
+= La personne appelée se dit الْمُنَادَى.
+
+? 1 annexion | Comment appelle-t-on « l’élève » (un garçon) avec l’article ?
++ يَا أَيُّهَا الطَّالِبُ
+- يَا الطَّالِبُ | On ne met pas يَا directement devant ال.
+- يَا أَيَّتُهَا الطَّالِبُ | Cette forme sert pour une fille.
+- يَا الَّذِي طَالِبٌ | Cette tournure n’existe pas.
+= Devant un nom avec ال, on ajoute أَيُّهَا.
+
+? 2 annexion | Comment appelle-t-on une élève, avec l’article ?
++ يَا أَيَّتُهَا الطَّالِبَةُ
+- يَا أَيُّهَا الطَّالِبَةُ | On préfère أَيَّتُهَا devant un féminin.
+- يَا الطَّالِبَةُ | On ne met pas يَا directement devant ال.
+- يَا أَيَّتُهَا الطَّالِبَةَ | Le nom finit par « ou ».
+= أَيُّهَا au masculin, أَيَّتُهَا au féminin.
+
+? 2 annexion | Complétez : يَا ___ الْعِلْمِ (étudiant)
++ طَالِبَ
+- طَالِبُ | Quand le nom est suivi d’un complément, il finit par « a ».
+- طَالِبِ | Cette forme suit une préposition.
+- الطَّالِبَ | Le premier mot d’une annexion n’a pas d’article.
+= Annexion après يَا : le premier nom est au cas direct.
+
+? 2 appele | Vous appelez un élève précis, devant vous, sans dire son nom.
++ يَا طَالِبُ
+- يَا طَالِبًا | Cette forme s’adresse à n’importe quel élève.
+- يَا الطَّالِبُ | On ne met pas يَا directement devant ال.
+- يَا طَالِبَ الْعِلْمِ | Cela veut dire « étudiant du savoir ».
+= Un élève visé : « ou », sans « n ».
+
+? 2 appele | À qui s’adresse يَا طَالِبًا ?
++ à n’importe quel élève
+- à un élève précis | Ce serait يَا طَالِبُ.
+- à une élève | Ce serait un féminin.
+- à deux élèves | Ce serait un duel.
+= Un aveugle qui demande de l’aide sans savoir à qui il parle dirait : يَا رَجُلًا.
+
+? 2 annexion | Dans يَا طَالِبَ الْعِلْمِ, pourquoi الْعِلْمِ finit-il par « i » ?
++ C’est le complément du nom
+- C’est le nom appelé | Le nom appelé est طَالِبَ.
+- Il suit une préposition | يَا n’est pas une préposition.
+- C’est un féminin | عِلْمٌ est masculin.
+= Dans une annexion, le deuxième nom est au cas indirect.
+
+? 2 voc | Que veut dire يَا فَاطِمَةُ ، اِقْرَئِي السُّؤَالَ ?
++ Fatima, lis la question
+- Fatima a lu la question | Le verbe est à l’impératif.
+- Fatima, écris la question | « Écris » se dit اُكْتُبِي.
+- Lis la question à Fatima | Fatima est appelée, c’est elle qui lit.
+= Appel + ordre au féminin.
+
+? 3 appele | Quelle phrase est correcte ?
++ يَا أَمِينُ ، اِجْتَهِدْ
+- يَا أَمِينًا ، اِجْتَهِدِي | Amine est un garçon, et son nom finit par « ou ».
+- يَا أَمِينِ ، اِجْتَهِدُوا | On parle à une seule personne.
+- يَا الْأَمِينُ ، تَجْتَهِدُ | Il ne faut pas d’article, et on veut un ordre.
+= Amine, travaille bien !
+
+? 3 annexion | Complétez : يَا ___ اللُّغَةِ (professeure)
++ مُعَلِّمَةَ
+- مُعَلِّمَةُ | Le nom est suivi d’un complément : il finit par « a ».
+- مُعَلِّمَةً | Dans une annexion, on n’ajoute pas de « n ».
+- الْمُعَلِّمَةَ | Le premier mot d’une annexion n’a pas d’article.
+= Même modèle que يَا طَالِبَ الْعِلْمِ.
+
+@chapitre auteurs-lecture | Auteurs et lecture | fiches/premiere-l1-arabe/arabe-auteurs-lecture.html | fiches/premiere-l1-arabe/arabe-auteurs-lecture.html#entrainement | 
+@notion auteurs | Deux auteurs | 1. Deux auteurs attestés
+@notion lire | Lire un texte | 2. Lire de manière autonome
+@notion voc | Le vocabulaire | Vocabulaire clé
+@notion retenir | L’essentiel | À retenir
+
+? 1 auteurs | De quel pays était le poète Ahmed Shawqi (أَحْمَدُ شَوْقِي) ?
++ l’Égypte
+- la Tunisie | C’est le pays d’Aboul-Qassim Al-Chabbi.
+- le Sénégal | C’est le pays de Madiakhaté Kala.
+- le Maroc | Il est né au Caire.
+= Il a vécu de 1868 à 1932.
+
+? 1 auteurs | De quel pays était Khali Madiakhaté Kala ?
++ le Sénégal
+- l’Égypte | C’est le pays d’Ahmed Shawqi.
+- le Liban | Il a vécu en Afrique de l’Ouest.
+- la Mauritanie | Il est lié au Cayor.
+= Juriste et poète, il a écrit en arabe et en ajami.
+
+? 1 voc | Que veut dire الْحِكَايَةُ ?
++ le conte, l’histoire
+- le poète | On dit الشَّاعِرُ.
+- la morale | On dit الْأَخْلَاقُ.
+- la patrie | On dit الْوَطَنُ.
+= Une fable est une courte histoire qui donne une leçon.
+
+? 1 voc | Que veut dire الْوَطَنُ ?
++ le pays, la patrie
+- le mot | On dit الْكَلِمَةُ.
+- le temps | On dit الْوَقْتُ.
+- la description | On dit الْوَصْفُ.
+= حُبُّ الْوَطَنِ : l’amour de la patrie.
+
+? 2 auteurs | Que veut dire le titre الثَّعْلَبُ وَالدِّيكُ ?
++ Le renard et le coq
+- Le lion et le lièvre | « Lion » se dit الْأَسَدُ.
+- Le loup et l’agneau | « Loup » se dit الذِّئْبُ.
+- Le corbeau et le renard | « Corbeau » se dit الْغُرَابُ.
+= C’est une fable d’Ahmed Shawqi.
+
+? 2 auteurs | Quelle leçon tire-t-on d’une fable où un rusé flatte sa victime ?
++ Il faut se méfier des belles paroles
+- Il faut toujours croire ce que l’on dit | C’est ce que le rusé espère.
+- Il ne faut jamais parler | La fable parle de prudence, pas de silence.
+- Les animaux sont méchants | Dans une fable, ils représentent les hommes.
+= الْكَلَامُ الْجَمِيلُ لَا يَدُلُّ دَائِمًا عَلَى الصِّدْقِ.
+
+? 2 retenir | De quelle région parle le texte de Madiakhaté Kala vu dans la fiche ?
++ le Cayor
+- le Fouladou | C’est la région de Kolda.
+- la Casamance | Elle se trouve au sud du Sénégal.
+- le delta du Nil | Il est en Égypte.
+= وَصْفُ بِلَادِ كَجُورَ : évocation du pays du Cayor.
+
+? 2 retenir | Qu’est-ce que l’ajami ?
++ une langue africaine écrite avec des lettres arabes
+- l’arabe écrit avec des lettres latines | C’est l’inverse.
+- une danse | C’est une façon d’écrire.
+- un pays | C’est une façon d’écrire.
+= On a écrit ainsi le wolof et le pulaar, par exemple.
+
+? 2 lire | Que fait-on d’abord devant un texte arabe ?
++ on le lit pour le sens général
+- on traduit chaque mot | On se perd dans les détails.
+- on écrit la conclusion | Il faut d’abord comprendre.
+- on compte les lignes | Cela n’aide pas à comprendre.
+= Ensuite, on relève quelques mots clés et on cherche le genre du texte.
+
+? 2 lire | Un texte parle d’arbres, de maisons et de souvenirs. De quel genre est-il sans doute ?
++ une description (وَصْفٌ)
+- une fable | Il faudrait une histoire et une morale.
+- une lettre | Il faudrait un destinataire.
+- une recette | Il faudrait des consignes.
+= On justifie le genre avec des mots du texte.
+
+? 3 lire | Vous n’êtes pas sûr des mots exacts d’un poète. Que faire ?
++ expliquer l’idée avec ses propres mots, sans guillemets
+- inventer un vers | C’est attribuer au poète ce qu’il n’a pas dit.
+- citer de mémoire entre guillemets | Une citation doit être exacte.
+- changer le nom du poète | Cela rend la réponse fausse.
+= Une idée bien expliquée vaut mieux qu’une fausse citation.
+
+? 3 lire | Que veut dire لَا يَنْبَغِي أَنْ نُصَدِّقَ كُلَّ كَلَامٍ جَمِيلٍ ?
++ Il ne faut pas croire toute belle parole
+- Il faut dire de belles paroles | La phrase parle de croire, et elle est négative.
+- Personne ne dit la vérité | La phrase est moins générale.
+- Nous avons cru ces paroles | Le verbe n’est pas au passé.
+= كُلُّ après une négation : « pas toute parole », et non « aucune ».

@@ -61,7 +61,7 @@ ADD={
 ]),
 "arabe-jussif-imperatif":(
 "Lire des consignes et indiquer ce qui reste à faire",
-'قالَتْ مريمُ لزميلتِها: اكتبي عنوانَ التقريرِ ولا تُهملي المراجعَ. لم نكتبْ المقدّمةَ بعدُ. ولمّا ينتهِ الفريقُ من العملِ، فليُراجعْ كلُّ طالبٍ فقرتَهُ.',
+'قالَتْ مريمُ لزميلتِها: اكتبي عنوانَ التقريرِ ولا تُهملي المراجعَ. لم نكتبِ المقدّمةَ بعدُ. ولمّا ينتهِ الفريقُ من العملِ، فليُراجعْ كلُّ طالبٍ فقرتَهُ.',
 'لم exprime une négation du passé. لمّا indique ici « pas encore ». Un verbe faible à finale yāʾ, comme ينتهي, perd cette lettre au jussif : ينتهِ. Le jussif des cinq verbes est marqué par la suppression du nūn.',
 [
 ('Relever l’ordre, l’interdiction et la tâche non achevée.', 'ماذا قالتْ مريمُ؟ وما الذي لم ينتهِ بعدُ؟', 'Ordre : écrire le titre ; interdiction : ne pas négliger les références. Le travail de l’équipe n’est pas encore terminé.', 'اكتبي عنوانَ التقريرِ؛ لا تُهملي المراجعَ؛ لمّا ينتهِ الفريقُ من العملِ.'),
