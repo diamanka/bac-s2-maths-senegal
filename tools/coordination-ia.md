@@ -3852,3 +3852,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 30/12/2026 — Claude, CREM : page « Admis, et maintenant ? »
 - Nouvelle page `concours/crem/admis.html`, texte dans `tools/pages-concours/crem-admis.html`, assemblée par `tools/generer-concours.py` (carte en haut de la page CREM, annonce sur l'accueil). Sources lues : arrêté n° 024080 du 19/08/2026 (articles 2 à 29), notes ministérielles sur les épreuves 2026, décret n° 2020-795 (JO 7301). À mettre à jour dès qu'une date officielle d'inscription ou de rentrée au CRFPE paraît. Les listes nominatives ne sont pas hébergées.
 - Simulation : accord d'Ousmane pour compléter tout. Ordre pris par Claude : BFEM arabe et espagnol, latin et grec de Première L1, puis 4e, 5e, 6e.
+
+### 2026-12-30 09:39 (Paris) — Grok — Fil d’actualités : résultats définitifs du CREM 2026
+- Périmètre : fil d’actualités uniquement. À la demande d’Ousmane, ajout de l’annonce `crem-resultats-definitifs-2026` à `tools/accueil-fil-manuel.json` : 4 457 admis au CREM 2026 (3 742 en français, 500 en arabe, 150 en anglais et 65 en daara), par décisions du 28 décembre 2026. Source : ministère de l’Éducation nationale, via NetcomSN, https://netcomsn.com/education/concours/resultats-definitifs-crem-2026-liste-des-admis/ (listes des quatre options). Les annonces existantes sont conservées.
