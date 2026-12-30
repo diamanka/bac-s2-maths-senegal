@@ -880,11 +880,11 @@ for slug, (nom, sous, groupes, avis) in CONCOURS.items():
                       notice=CFEE_NOTICES.get(s[2].rsplit(".", 1)[0], "") if slug == "cfee" else "",
                       corrige_web=CFEE_CORRIGES_WEB.get(s[2].rsplit(".", 1)[0]) if slug == "cfee" else None,
                       avis_sujet=CFEE_AVIS_SUJETS.get(s[2].rsplit(".", 1)[0], "") if slug == "cfee" else "") for s in sujets) + '</div></section></div>')
-    if slug == "crem":  # page « admis » : texte dans tools/pages-concours/crem-admis.html
+    if slug == "crem":  # page « admis » : texte dans tools/pages-concours/crem-admis.txt
         i_avis = corps.index("<h2>")
         corps = (corps[:i_avis] + '<div class="cards"><a class="card" href="admis.html"><b>Admis en 2026 : et maintenant ?</b><small>Inscription au CRFPE, pièces, bourse, formation. Et les épreuves du prochain concours.</small></a></div>' + corps[i_avis:])
         a, b = h.index('<main class="wrap">'), h.rindex("</main>")
-        g = h[:a] + '<main class="wrap crem-admis">' + (BASE.parent / "tools/pages-concours/crem-admis.html").read_text(encoding="utf-8") + h[b:]
+        g = h[:a] + '<main class="wrap crem-admis">' + (BASE.parent / "tools/pages-concours/crem-admis.txt").read_text(encoding="utf-8") + h[b:]
         g = re.sub(r"<title>[^<]*", "<title>Admis au CREM : inscription au CRFPE, bourse, formation — Annales du Sénégal", g, count=1)
         g = re.sub(r'(<meta name="description" content=")[^"]*', r"\1Admis au CREM 2026 : inscription au CRFPE en 30 jours, pièces, bourse de 40 000 F, formation de neuf mois. Épreuves et dossier du prochain concours.", g, count=1)
         g = g.replace("concours/crem/index.html\">", "concours/crem/admis.html\">", 1)
