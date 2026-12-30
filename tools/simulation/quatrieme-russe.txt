@@ -1,0 +1,561 @@
+# Quiz de la page simulation/ – Quatrième, russe. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-russe
+@classe Quatrième
+@matiere Russe
+
+@chapitre alphabet | L’alphabet cyrillique | fiches/quatrieme-russe/alphabet.html | fiches/quatrieme-russe/alphabet.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lettres | Les lettres | Les 33 lettres
+@notion lire | Lire en trois étapes | 1. Lire en trois étapes
+@notion mots | Mots internationaux | 2. Des mots internationaux
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment s’appelle l’alphabet russe ?
++ l’alphabet cyrillique
+- l’alphabet latin | C’est celui du français.
+- l’alphabet grec | Il l’a inspiré, mais il est différent.
+- l’alphabet arabe | Il est différent.
+= Il a 33 lettres.
+
+? 1 mots | Que veut dire « такси » ?
++ taxi
+- texte | C’est « текст ».
+- thé | C’est « чай ».
+- table | C’est « стол ».
+= Un mot international.
+
+? 1 mots | Que veut dire « Африка » ?
++ Afrique
+- Amérique | C’est « Америка ».
+- affiche | C’est « афиша ».
+- avril | C’est « апрель ».
+= Ф se lit f.
+
+? 1 lettres | Quel son fait la lettre « П » ?
++ p
+- n | C’est « Н ».
+- b | C’est « Б ».
+- r | C’est « Р ».
+= Папа : papa.
+
+? 2 pieges | Quel son fait la lettre « Р » ?
++ r
+- p | C’est « П ».
+- b | C’est « Б ».
+- k | C’est « К ».
+= Elle ressemble à notre P, mais c’est un r roulé.
+
+? 2 retenir | Quel son fait la lettre « Н » ?
++ n
+- h | Elle ressemble à notre H, mais c’est un n.
+- m | C’est « М ».
+- i | C’est « И ».
+= Нос : nez.
+
+? 2 retenir | Quel son fait la lettre « С » ?
++ s
+- k | C’est « К ».
+- c | Il n’y a pas de c comme le nôtre.
+- z | C’est « З ».
+= Спорт : sport.
+
+? 2 lire | Comment se lit « рука » (main) ?
++ « rouka »
+- « pyka » | Р = r et У = ou.
+- « puka » | Р = r.
+- « rika » | У = ou.
+= Deux faux amis dans un seul mot.
+
+? 2 lettres | Quel son fait la lettre « Ш » ?
++ ch
+- s | C’est « С ».
+- j | C’est « Ж ».
+- ts | C’est « Ц ».
+= Школа : école.
+
+? 2 lire | Que veut dire « школа » ?
++ école
+- ville | C’est « город ».
+- thé | C’est « чай ».
+- revue | C’est « журнал ».
+= « chkola ».
+
+? 3 retenir | « Москва » se dit presque « maskva ». Pourquoi ?
++ un « о » sans accent tonique se dit presque a
+- « о » se dit toujours a | Accentué, il se dit o.
+- c’est une faute | C’est la règle.
+- « в » se dit a | « В » se dit v.
+= L’accent est sur la fin du mot.
+
+? 3 retenir | À quoi sert le signe « ь » ?
++ il rend la consonne plus douce, mouillée
+- il se lit b | C’est « Б ».
+- il se lit i | Il n’a pas de son.
+- il marque le pluriel | Il touche la consonne.
+= Le signe mou n’a pas de son à lui seul.
+
+@chapitre presentation | Se présenter | fiches/quatrieme-russe/presentation.html | fiches/quatrieme-russe/presentation.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Словарь
+@notion pronoms | Les pronoms | 1. Les pronoms
+@notion metiers | Nationalités et métiers | 3. Nationalités et métiers
+@notion nombres | Les nombres | 4. Les nombres
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire « Спасибо » ?
++ merci
+- salut | C’est « Привет ».
+- oui | C’est « Да ».
+- au revoir | C’est « До свидания ».
+= « spassiba ».
+
+? 1 mots | Que veut dire « Нет » ?
++ non
+- oui | C’est « Да ».
+- bien | C’est « Хорошо ».
+- merci | C’est « Спасибо ».
+= « niet ».
+
+? 1 pronoms | Que veut dire « я » ?
++ je
+- tu | C’est « ты ».
+- il | C’est « он ».
+- nous | C’est « мы ».
+= « ia ».
+
+? 1 nombres | Quel nombre est « пять » ?
+N 5
+= Четыре (4), пять (5), шесть (6).
+
+? 2 retenir | Comment dit-on « Je m’appelle Moussa » ?
++ Меня зовут Мусса.
+- Я зовут Мусса. | On dit « Меня зовут ».
+- Как тебя зовут? | C’est une question.
+- Я из Мусса. | « Из » veut dire « de ».
+= Mot à mot : « on m’appelle ».
+
+? 2 pieges | Comment dit-on « Je suis élève » (un garçon) ?
++ Я ученик.
+- Я есть ученик. | Pas de verbe être au présent.
+- Я ученица. | C’est pour une fille.
+- Меня ученик. | « Меня » n’est pas un sujet.
+= Pas de verbe, pas d’article.
+
+? 2 retenir | Comment dit-on « J’ai 14 ans » ?
++ Мне четырнадцать лет.
+- Я четырнадцать лет. | On utilise « мне » : à moi.
+- У меня четырнадцать лет. | On utilise « мне ».
+- Меня зовут четырнадцать. | C’est pour le nom.
+= Mot à mot : « à moi quatorze ans ».
+
+? 2 metiers | Quel est le féminin de « учитель » (professeur) ?
++ учительница
+- учитель | Il a une forme féminine.
+- ученица | Cela veut dire « élève ».
+- учителя | C’est une autre forme du mot.
+= -ница.
+
+? 2 retenir | Que veut dire « Я из Сенегала » ?
++ je viens du Sénégal
+- je vais au Sénégal | C’est « в Сенегал ».
+- j’habite au Sénégal | C’est « Я живу в Сенегале ».
+- j’aime le Sénégal | C’est « Я люблю Сенегал ».
+= Из + génitif.
+
+? 2 mots | Que répond-on à « Спасибо » ?
++ Пожалуйста
+- Привет | C’est « salut ».
+- Нет | C’est « non ».
+- Пока | C’est « salut », en partant.
+= Je t’en prie.
+
+? 3 pieges | Vous parlez à un professeur. Comment demandez-vous son nom ?
++ Как вас зовут?
+- Как тебя зовут? | C’est pour un ami.
+- Как меня зовут? | On parle de soi.
+- Как дела? | Cela veut dire « ça va ? ».
+= « Вы » est la forme polie.
+
+? 3 nombres | Complétez : « два … » (2 ans)
++ года
+- лет | C’est à partir de 5.
+- год | C’est pour 1.
+- годы | Après 2, 3, 4, on dit « года ».
+= 1 год, 2–4 года, 5–20 лет.
+
+@chapitre ecole | L’école et le genre | fiches/quatrieme-russe/ecole-genre.html | fiches/quatrieme-russe/ecole-genre.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion classe | En classe | В классе
+@notion genre | Genre et pluriel | 1. Genre et pluriel
+@notion possessifs | Les possessifs | 2. Les possessifs
+@notion avoir | Avoir | 3. У меня есть
+@notion jours | Les jours | 4. Les jours
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 classe | Que veut dire « книга » ?
++ livre
+- cahier | C’est « тетрадь ».
+- table | C’est « стол ».
+- porte | C’est « дверь ».
+= « kniga ».
+
+? 1 retenir | Que veut dire « Что это? » ?
++ qu’est-ce que c’est ?
+- qui est-ce ? | C’est « Кто это? ».
+- où est-ce ? | C’est « Где это? ».
+- ça va ? | C’est « Как дела? ».
+= Réponse : « Это книга ».
+
+? 1 genre | Quel est le genre de « лампа » ?
++ féminin
+- masculin | Il finirait par une consonne.
+- neutre | Il finirait par -о ou -е.
+- pluriel | C’est un singulier.
+= -а : féminin.
+
+? 1 jours | Quel jour est « понедельник » ?
++ lundi
+- mardi | C’est « вторник ».
+- vendredi | C’est « пятница ».
+- dimanche | C’est « воскресенье ».
+= Le premier jour de la semaine.
+
+? 2 genre | Quel est le genre de « окно » (fenêtre) ?
++ neutre
+- féminin | Il finirait par -а.
+- masculin | Il finirait par une consonne.
+- pluriel | Le pluriel est « окна ».
+= -о : neutre.
+
+? 2 pieges | Quel est le pluriel de « книга » ?
++ книги
+- книгы | Après г, on écrit и.
+- книга | C’est le singulier.
+- книгов | Cette forme n’existe pas.
+= Jamais ы après г, к, х.
+
+? 2 genre | Quel est le pluriel de « стол » ?
++ столы
+- стола | C’est un génitif.
+- столи | Après л dur, on écrit ы.
+- столо | Cette forme n’existe pas.
+= Masculin : -ы.
+
+? 2 possessifs | Complétez : « … книга » (mon livre)
++ моя
+- мой | « Книга » est féminin.
+- моё | « Книга » est féminin.
+- мои | C’est le pluriel.
+= Мой, моя, моё, мои.
+
+? 2 avoir | Comment dit-on « J’ai un stylo » ?
++ У меня есть ручка.
+- Я есть ручка. | Cela voudrait dire « je suis un stylo ».
+- Мне есть ручка. | On dit « у меня ».
+- Моя ручка. | Cela veut dire « mon stylo ».
+= Mot à mot : « chez moi il y a ».
+
+? 2 retenir | Que demande-t-on avec « Кто это? » ?
++ qui est cette personne
+- quel est cet objet | C’est « Что это? ».
+- quelle heure il est | C’est « Который час? ».
+- où est l’école | C’est « Где школа? ».
+= Кто : qui.
+
+? 3 pieges | Complétez : « … папа » (mon papa)
++ мой
+- моя | Le mot finit en -а, mais désigne un homme.
+- моё | Le mot est masculin.
+- мои | C’est le pluriel.
+= Le sens commande.
+
+? 3 avoir | « Где моя книга? — … на столе. »
++ Она
+- Он | « Книга » est féminin.
+- Оно | « Книга » est féminin.
+- Они | Il n’y a qu’un livre.
+= Il est sur la table.
+
+@chapitre famille | La famille et le présent | fiches/quatrieme-russe/famille-present.html | fiches/quatrieme-russe/famille-present.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion famille | La famille | Семья
+@notion conjuguer | Les conjugaisons | 1. Les conjugaisons
+@notion jour | Ma journée | 2. Мой день
+@notion gouts | Les goûts | 3. Goûts
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 famille | Que veut dire « брат » ?
++ frère
+- sœur | C’est « сестра ».
+- père | C’est « отец » ou « папа ».
+- fils | C’est « сын ».
+= Un mot proche de l’anglais « brother ».
+
+? 1 famille | Que veut dire « бабушка » ?
++ grand-mère
+- grand-père | C’est « дедушка ».
+- mère | C’est « мама ».
+- tante | C’est « тётя ».
+= « babouchka ».
+
+? 1 jour | Que veut dire « утром » ?
++ le matin
+- le soir | C’est « вечером ».
+- la nuit | C’est « ночью ».
+- dans la journée | C’est « днём ».
+= Утром я иду в школу.
+
+? 1 gouts | Que veut dire « Я люблю музыку » ?
++ j’aime la musique
+- j’écoute la musique | C’est « я слушаю музыку ».
+- je n’aime pas la musique | Il n’y a pas de « не ».
+- la musique est belle | On dit « j’aime ».
+= Любить : aimer.
+
+? 2 conjuguer | Complétez : « Я … » (читать)
++ читаю
+- читаешь | C’est la forme de « ты ».
+- читает | C’est la forme de « он ».
+- читают | C’est la forme de « они ».
+= Je lis.
+
+? 2 conjuguer | Complétez : « Они … по-русски. » (говорить)
++ говорят
+- говорит | C’est la forme de « он ».
+- говорют | C’est la 2e conjugaison : -ят.
+- говорим | C’est la forme de « мы ».
+= Ils parlent russe.
+
+? 2 retenir | Comment dit-on « Je ne sais pas » ?
++ Я не знаю.
+- Я знаю не. | « Не » va devant le verbe.
+- Нет я знаю. | « Нет » veut dire « non ».
+- Я нет знаю. | On utilise « не ».
+= Не + verbe.
+
+? 2 conjuguer | Que veut dire « Ты живёшь в Дакаре? » ?
++ habites-tu à Dakar ?
+- habite-t-il à Dakar ? | C’est « он живёт ».
+- vas-tu à Dakar ? | « Жить » : vivre, habiter.
+- j’habite à Dakar | C’est « я живу ».
+= Жить : vivre.
+
+? 2 retenir | Que peut vouloir dire « я читаю » ?
++ je lis, ou je suis en train de lire
+- j’ai lu | C’est « я читал ».
+- je lirai | C’est « я буду читать ».
+- lis ! | C’est un ordre.
+= Le russe n’a qu’un seul présent.
+
+? 2 jour | « Я встаю в шесть часов. » À quelle heure se lève-t-il ?
+N 6
+= Шесть : six.
+
+? 3 pieges | Complétez : « Я … спорт. » (любить)
++ люблю
+- любю | Un л s’ajoute.
+- любишь | C’est la forme de « ты ».
+- любит | C’est la forme de « он ».
+= Seulement avec « я ».
+
+? 3 gouts | Pourquoi « музыка » devient-il « музыку » dans « Я люблю музыку » ?
++ c’est le complément d’objet : accusatif
+- c’est un pluriel | Il reste au singulier.
+- c’est le sujet | Le sujet est « я ».
+- c’est un masculin | Le mot est féminin.
+= -а → -у.
+
+@chapitre ville | La ville et les cas | fiches/quatrieme-russe/ville-cas.html | fiches/quatrieme-russe/ville-cas.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Словарь
+@notion terminaisons | Les terminaisons | 1. Les terminaisons (singulier)
+@notion gde | Где ? Куда ? | 2. Где? Куда?
+@notion dialogues | Dialogues | 3. Диалоги
+@notion russie | La Russie | 4. La Russie en bref
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire « город » ?
++ ville
+- village | C’est « деревня ».
+- marché | C’est « рынок ».
+- rue | C’est « улица ».
+= Un mot masculin.
+
+? 1 mots | Que veut dire « направо » ?
++ à droite
+- à gauche | C’est « налево ».
+- tout droit | C’est « прямо ».
+- loin | C’est « далеко ».
+= Идите направо.
+
+? 1 russie | Quelle est la capitale de la Russie ?
++ Moscou
+- Saint-Pétersbourg | C’est la deuxième ville du pays.
+- Kiev | C’est la capitale de l’Ukraine.
+- Varsovie | C’est la capitale de la Pologne.
+= En russe : Москва.
+
+? 1 gde | Que demande « Где? » ?
++ où l’on est
+- où l’on va | C’est « Куда? ».
+- quand | C’est « Когда? ».
+- qui | C’est « Кто? ».
+= Где аптека?
+
+? 2 gde | Complétez : « Я в … » (je suis à l’école)
++ школе
+- школу | C’est pour « je vais à l’école ».
+- школа | C’est le sujet.
+- школы | C’est le génitif.
+= On y est : -е.
+
+? 2 pieges | Complétez : « Я иду в … » (je vais à l’école)
++ школу
+- школе | C’est pour « je suis à l’école ».
+- школа | C’est le sujet.
+- школы | C’est le génitif.
+= Direction : accusatif.
+
+? 2 retenir | Que veut dire « Нет воды » ?
++ il n’y a pas d’eau
+- il y a de l’eau | « Нет » nie.
+- non, de l’eau | « Нет » + génitif : il n’y a pas.
+- l’eau est bonne | « Нет » nie.
+= Нет + génitif.
+
+? 2 retenir | Quelle est la différence entre « идти » et « ехать » ?
++ aller à pied / aller en véhicule
+- aller en véhicule / aller à pied | C’est l’inverse.
+- venir / partir | Les deux veulent dire « aller ».
+- aucune | Le moyen change le verbe.
+= Я иду в школу. Я еду в Дакар.
+
+? 2 dialogues | Que veut dire « Сколько стоит рыба? » ?
++ combien coûte le poisson ?
+- où est le poisson ? | C’est « Где рыба? ».
+- veux-tu du poisson ? | On demande le prix.
+- le poisson est cher | C’est « Рыба дорогая ».
+= Сколько : combien.
+
+? 2 dialogues | Que veut dire « Это далеко? » ?
++ est-ce loin ?
+- est-ce près ? | C’est « близко ».
+- est-ce cher ? | C’est « дорого ».
+- est-ce bon ? | C’est « хорошо ».
+= Réponse possible : « Нет, близко ».
+
+? 3 terminaisons | Complétez : « Он на … » (il est au marché, рынок)
++ рынке
+- рынок | C’est le nominatif.
+- рынку | C’est le datif.
+- рынка | C’est le génitif.
+= Lieu où l’on est : -е.
+
+? 3 gde | Que veut dire « Мы едем в деревню на автобусе » ?
++ nous allons au village en bus
+- nous sommes au village en bus | « Едем » : nous allons.
+- nous allons au village à pied | « На автобусе » : en bus.
+- le bus est au village | Le sujet est « мы ».
+= На + moyen de transport.
+
+@chapitre passe | Passé et futur | fiches/quatrieme-russe/passe-futur.html | fiches/quatrieme-russe/passe-futur.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion passe | Le passé | 1. Le passé
+@notion futur | Le futur | 2. Le futur
+@notion vouloir | Vouloir, pouvoir, falloir | 3. Vouloir, pouvoir, falloir
+@notion texte | Lecture | 4. Чтение
+@notion mots | Mots interrogatifs | 5. Mots interrogatifs
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Que veut dire « завтра » ?
++ demain
+- hier | C’est « вчера ».
+- aujourd’hui | C’est « сегодня ».
+- toujours | C’est « всегда ».
+= Завтра я буду в школе.
+
+? 1 mots | Que veut dire « когда? » ?
++ quand ?
+- qui ? | C’est « кто? ».
+- pourquoi ? | C’est « почему? ».
+- combien ? | C’est « сколько? ».
+= Когда ты будешь дома?
+
+? 1 vouloir | Que veut dire « Я хочу играть » ?
++ je veux jouer
+- je peux jouer | C’est « Я могу играть ».
+- je dois jouer | C’est « Мне надо играть ».
+- j’ai joué | C’est « Я играл ».
+= Хотеть : vouloir.
+
+? 1 passe | Que veut dire « Он читал » ?
++ il lisait, il a lu
+- il lit | C’est « он читает ».
+- il lira | C’est « он будет читать ».
+- elle lisait | C’est « она читала ».
+= -л marque le passé.
+
+? 2 pieges | Awa est une fille. Comment dit-elle « J’étais à l’école » ?
++ Я была в школе.
+- Я был в школе. | C’est pour un garçon.
+- Я были в школе. | C’est un pluriel.
+- Я буду в школе. | C’est le futur.
+= Au passé, le verbe s’accorde en genre.
+
+? 2 passe | Complétez : « Они … в футбол. » (играть, passé)
++ играли
+- играл | C’est le masculin singulier.
+- играла | C’est le féminin singulier.
+- играют | C’est le présent.
+= Pluriel : -ли.
+
+? 2 futur | Comment dit-on « Je jouerai » ?
++ Я буду играть.
+- Я буду играю. | Après « буду », il faut l’infinitif.
+- Я был играть. | « Был » est au passé.
+- Я играл. | C’est le passé.
+= Буду + infinitif.
+
+? 2 futur | Complétez : « Мы … читать. » (futur)
++ будем
+- буду | C’est la forme de « я ».
+- будет | C’est la forme de « он ».
+- были | C’est le passé.
+= Nous lirons.
+
+? 2 vouloir | Que veut dire « Мне надо учиться » ?
++ il faut que j’étudie
+- j’aime étudier | C’est « Я люблю учиться ».
+- je ne peux pas étudier | Il n’y a pas de négation.
+- j’ai étudié | Il n’y a pas de passé.
+= Надо + infinitif.
+
+? 2 vouloir | Que veut dire « Ты можешь? » ?
++ peux-tu ?
+- veux-tu ? | C’est « Ты хочешь? ».
+- sais-tu ? | C’est « Ты знаешь? ».
+- vas-tu ? | C’est « Ты идёшь? ».
+= Мочь : pouvoir.
+
+? 3 texte | « Вечером бабушка рассказывала сказки. » Que faisait la grand-mère le soir ?
++ elle racontait des contes
+- elle travaillait au champ | C’est « работала в поле ».
+- elle écrivait une lettre | C’est « писала письмо ».
+- elle dormait | C’est « спала ».
+= Сказка : conte.
+
+? 3 passe | Pourquoi « он шёл » et « она шла » sont-ils différents de « идти » ?
++ le passé de ce verbe est irrégulier
+- ce sont deux verbes étrangers | C’est le passé de « идти ».
+- l’un est au présent | Les deux sont au passé.
+- c’est une faute | Ces formes sont correctes.
+= Идти → шёл, шла, шло, шли.

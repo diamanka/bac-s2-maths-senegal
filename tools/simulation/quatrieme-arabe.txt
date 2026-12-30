@@ -1,0 +1,735 @@
+# Quiz de la page simulation/ – Quatrième, arabe LV2. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-arabe
+@classe Quatrième
+@matiere Arabe LV2
+
+@chapitre alphabet | L’alphabet arabe | fiches/quatrieme-arabe-lv2/alphabet.html | fiches/quatrieme-arabe-lv2/alphabet.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lettres | Les lettres | Les lettres
+@notion voyelles | Les voyelles | 2. Les voyelles
+@notion mots | Premiers mots | 3. Lire ses premiers mots
+@notion article | L’article | 4. L’article ال
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Dans quel sens écrit-on l’arabe ?
++ de droite à gauche
+- de gauche à droite | C’est le sens du français.
+- de haut en bas | Les mots sont sur une ligne.
+- dans les deux sens | Un seul sens est correct.
+= On ouvre aussi le livre « par la fin ».
+
+? 1 retenir | Combien de lettres a l’alphabet arabe ?
+N 28
+= De أ à ي.
+
+? 1 mots | Que veut dire بَيْتٌ ?
++ maison
+- porte | C’est بَابٌ.
+- livre | C’est كِتَابٌ.
+- école | C’est مَدْرَسَةٌ.
+= « baytoun ».
+
+? 1 lettres | Quelle est la lettre م ?
++ mîm (m)
+- noûn (n) | C’est ن.
+- lâm (l) | C’est ل.
+- bâ (b) | C’est ب.
+= On l’entend dans مَدْرَسَةٌ.
+
+? 2 voyelles | Comment se lit كِ ?
++ ki
+- ka | C’est كَ.
+- kou | C’est كُ.
+- k | C’est كْ.
+= Le petit trait est dessous : kasra.
+
+? 2 voyelles | Que fait la chadda ( ـّ ) ?
++ elle double la lettre
+- elle supprime la voyelle | C’est le soukoun.
+- elle allonge la voyelle | C’est une lettre comme ا.
+- elle met au pluriel | Ce n’est pas son rôle.
+= مُعَلِّمٌ se lit « mou‘allimoun ».
+
+? 2 pieges | Quelle lettre a deux points au-dessus ?
++ ت
+- ب | Elle a un point dessous.
+- ث | Elle a trois points.
+- ن | Elle a un point au-dessus.
+= Les points changent la lettre.
+
+? 2 retenir | Quelle lettre ne s’attache pas à la suivante ?
++ د
+- ب | Elle s’attache.
+- س | Elle s’attache.
+- م | Elle s’attache.
+= Six lettres : ا د ذ ر ز و.
+
+? 2 article | Comment dit-on « le livre » ?
++ الْكِتَابُ
+- كِتَابٌ | C’est « un livre ».
+- الْكِتَابٌ | Avec l’article, il n’y a plus de tanwin.
+- كِتَابُ ال | L’article se place devant.
+= ال au début, une seule damma à la fin.
+
+? 2 voyelles | Quelle lettre allonge le son « a » ?
++ ا
+- و | Elle allonge « ou ».
+- ي | Elle allonge « i ».
+- ه | C’est une consonne.
+= بَابٌ : « bâboun ».
+
+? 3 article | Comment se lit الشَّمْسُ (le soleil) ?
++ ach-chams
+- al-chams | Devant une lettre solaire, on n’entend pas le l.
+- a-chams | La consonne est doublée.
+- il-chams | L’article se lit « a ».
+= Mais الْقَمَرُ se lit « al-qamar ».
+
+? 3 pieges | Comment écrit-on وَلَدٌ (garçon) ?
++ avec و et د non attachés à ce qui les suit
+- toutes les lettres attachées | و et د ne s’attachent pas à la suivante.
+- sans aucune voyelle possible | On peut les écrire.
+- de gauche à droite | L’arabe s’écrit de droite à gauche.
+= Seul le ل s’attache au د.
+
+@chapitre presentation | Se présenter | fiches/quatrieme-arabe-lv2/presentation.html | fiches/quatrieme-arabe-lv2/presentation.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Vocabulaire
+@notion pronoms | Les pronoms | 1. Les pronoms
+@notion nationalite | La nationalité | 3. Dire sa nationalité
+@notion renseigner | Donner des renseignements | 4. Demander et donner des renseignements
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire شُكْرًا ?
++ merci
+- de rien | C’est عَفْوًا.
+- oui | C’est نَعَمْ.
+- au revoir | C’est مَعَ السَّلَامَةِ.
+= « choukran ».
+
+? 1 mots | Que veut dire نَعَمْ ?
++ oui
+- non | C’est لَا.
+- merci | C’est شُكْرًا.
+- salut | C’est مَرْحَبًا.
+= « naam ».
+
+? 1 pronoms | Que veut dire أَنَا ?
++ je, moi
+- tu | C’est أَنْتَ ou أَنْتِ.
+- il | C’est هُوَ.
+- nous | C’est نَحْنُ.
+= أَنَا تِلْمِيذٌ : je suis élève.
+
+? 1 retenir | Que répond-on à السَّلَامُ عَلَيْكُمْ ?
++ وَعَلَيْكُمُ السَّلَامُ
+- شُكْرًا | C’est « merci ».
+- لَا | C’est « non ».
+- مَعَ السَّلَامَةِ | C’est « au revoir ».
+= « Et sur vous la paix ».
+
+? 2 pronoms | À une fille, comment dit-on « tu » ?
++ أَنْتِ
+- أَنْتَ | C’est pour un garçon.
+- هِيَ | C’est « elle ».
+- أَنْتُمْ | C’est « vous ».
+= Le petit trait est dessous.
+
+? 2 retenir | Comment dit-on « Je m’appelle Moussa » ?
++ اِسْمِي مُوسَى
+- مَا اسْمُكَ؟ | C’est une question.
+- أَنَا مِنْ مُوسَى | Cela veut dire « je viens de ».
+- اِسْمُكَ مُوسَى | C’est « tu t’appelles Moussa ».
+= اِسْمِي : mon nom.
+
+? 2 pieges | Comment dit-on « Je suis élève » (une fille) ?
++ أَنَا تِلْمِيذَةٌ
+- أَنَا تِلْمِيذٌ | C’est pour un garçon.
+- أَنَا أَكُونُ تِلْمِيذَةٌ | Pas de verbe être au présent.
+- هِيَ تِلْمِيذَةٌ | C’est « elle est élève ».
+= Pas de mot pour « suis ».
+
+? 2 nationalite | Fatou est sénégalaise. Que dit-elle ?
++ أَنَا سِنِغَالِيَّةٌ
+- أَنَا سِنِغَالِيٌّ | C’est pour un garçon.
+- أَنَا السِّنِغَالُ | C’est le nom du pays.
+- أَنَا مِصْرِيَّةٌ | C’est « égyptienne ».
+= Féminin : ـِيَّةٌ.
+
+? 2 renseigner | Que demande-t-on avec مِنْ أَيْنَ أَنْتَ؟ ?
++ d’où viens-tu ?
+- comment vas-tu ? | C’est كَيْفَ الْحَالُ؟
+- quel âge as-tu ? | C’est كَمْ عُمْرُكَ؟
+- comment t’appelles-tu ? | C’est مَا اسْمُكَ؟
+= Réponse : أَنَا مِنَ السِّنِغَالِ.
+
+? 2 mots | Que répond-on à صَبَاحُ الْخَيْرِ ?
++ صَبَاحُ النُّورِ
+- مَسَاءُ الْخَيْرِ | C’est « bonsoir ».
+- عَفْوًا | C’est « de rien ».
+- مَعَ السَّلَامَةِ | C’est « au revoir ».
+= C’est le bonjour du matin.
+
+? 3 renseigner | Vous parlez à une fille. Comment demandez-vous son nom ?
++ مَا اسْمُكِ؟
+- مَا اسْمُكَ؟ | C’est pour un garçon.
+- مَا اسْمِي؟ | On demande son propre nom.
+- مَا اسْمُهَا؟ | On parle d’une autre fille.
+= ـكِ pour une fille.
+
+? 3 pronoms | هُمْ مِنْ دَكَارَ. De qui parle-t-on ?
++ d’eux
+- de moi | C’est أَنَا.
+- d’elle | C’est هِيَ.
+- de nous | C’est نَحْنُ.
+= Ils sont de Dakar.
+
+@chapitre ecole | L’école | fiches/quatrieme-arabe-lv2/ecole-demonstratifs.html | fiches/quatrieme-arabe-lv2/ecole-demonstratifs.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Vocabulaire
+@notion ceci | Ceci est… | 1. Ceci est…
+@notion ou | Où est… ? | 2. Où est… ?
+@notion adjectif | L’adjectif | 3. L’adjectif
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire قَلَمٌ ?
++ stylo
+- cahier | C’est دَفْتَرٌ.
+- chaise | C’est كُرْسِيٌّ.
+- leçon | C’est دَرْسٌ.
+= Un mot de la classe.
+
+? 1 mots | Que veut dire مُعَلِّمٌ ?
++ maître
+- élève | C’est تِلْمِيذٌ.
+- table | C’est طَاوِلَةٌ.
+- école | C’est مَدْرَسَةٌ.
+= Féminin : مُعَلِّمَةٌ.
+
+? 1 ceci | Que veut dire هَذَا كِتَابٌ ?
++ c’est un livre
+- ce livre | C’est هَذَا الْكِتَابُ.
+- où est le livre ? | C’est أَيْنَ الْكِتَابُ؟
+- mon livre | C’est كِتَابِي.
+= هَذَا : ceci.
+
+? 1 ou | Que veut dire تَحْتَ ?
++ sous
+- sur | C’est عَلَى ou فَوْقَ.
+- devant | C’est أَمَامَ.
+- derrière | C’est خَلْفَ.
+= الْمِحْفَظَةُ تَحْتَ الطَّاوِلَةِ.
+
+? 2 pieges | Complétez : ... مَدْرَسَةٌ (c’est une école)
++ هَذِهِ
+- هَذَا | مَدْرَسَةٌ est féminin.
+- ذَلِكَ | C’est le masculin éloigné.
+- هُوَ | C’est « il ».
+= Féminin : هَذِهِ.
+
+? 2 retenir | Quelle question pose-t-on sur une personne ?
++ مَنْ هَذَا؟
+- مَا هَذَا؟ | C’est pour une chose.
+- أَيْنَ هَذَا؟ | On demande un lieu.
+- كَمْ هَذَا؟ | On demande une quantité.
+= مَنْ : qui.
+
+? 2 ou | Complétez : الْكِتَابُ ... الطَّاوِلَةِ (sur la table)
++ عَلَى
+- فِي | C’est « dans ».
+- تَحْتَ | C’est « sous ».
+- مِنْ | C’est « de ».
+= عَلَى : sur.
+
+? 2 pieges | Complétez : الْقَلَمُ فِي ... (dans le cartable)
++ الْمِحْفَظَةِ
+- الْمِحْفَظَةُ | Après فِي, la fin est une kasra.
+- الْمِحْفَظَةَ | Après فِي, la fin est une kasra.
+- مِحْفَظَةٌ | C’est « un cartable », sujet.
+= Après une préposition : -i.
+
+? 2 adjectif | Complétez : مَدْرَسَةٌ ... (une grande école)
++ كَبِيرَةٌ
+- كَبِيرٌ | Le nom est féminin.
+- صَغِيرَةٌ | C’est « petite ».
+- الْكَبِيرَةُ | Le nom n’a pas d’article.
+= L’adjectif suit le nom et s’accorde.
+
+? 2 adjectif | Quel est le contraire de كَبِيرٌ ?
++ صَغِيرٌ
+- جَمِيلٌ | C’est « beau ».
+- جَدِيدٌ | C’est « nouveau ».
+- قَدِيمٌ | C’est « ancien ».
+= Grand / petit.
+
+? 3 adjectif | Que veut dire الْبَيْتُ كَبِيرٌ ?
++ la maison est grande
+- la grande maison | Ce serait الْبَيْتُ الْكَبِيرُ.
+- une grande maison | Ce serait بَيْتٌ كَبِيرٌ.
+- cette maison | Ce serait هَذَا الْبَيْتُ.
+= Sans article à l’adjectif, c’est une phrase.
+
+? 3 ceci | هَلْ هَذَا كِتَابٌ؟ — ... هَذَا دَفْتَرٌ. Complétez.
++ لَا،
+- نَعَمْ، | On répond que c’est un cahier : c’est non.
+- أَيْنَ | C’est une question.
+- مَنْ | C’est une question.
+= Non, c’est un cahier.
+
+@chapitre famille | Famille et possession | fiches/quatrieme-arabe-lv2/famille-possession.html | fiches/quatrieme-arabe-lv2/famille-possession.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Vocabulaire
+@notion possessifs | Les possessifs | 1. Les possessifs
+@notion avoir | Dire « j’ai » | 2. Dire « j’ai »
+@notion texte | Le texte | 3. Texte
+@notion maison | La maison | 5. La maison – الْبَيْتُ
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire أُمٌّ ?
++ mère
+- père | C’est أَبٌ.
+- sœur | C’est أُخْتٌ.
+- fille | C’est بِنْتٌ.
+= أُمِّي : ma mère.
+
+? 1 mots | Que veut dire أَخٌ ?
++ frère
+- fils | C’est اِبْنٌ.
+- ami | C’est صَدِيقٌ.
+- grand-père | C’est جَدٌّ.
+= Au féminin : أُخْتٌ.
+
+? 1 avoir | Que veut dire عِنْدِي كِتَابٌ ?
++ j’ai un livre
+- tu as un livre | C’est عِنْدَكَ.
+- c’est un livre | C’est هَذَا كِتَابٌ.
+- je lis un livre | C’est أَقْرَأُ كِتَابًا.
+= Mot à mot : « chez moi un livre ».
+
+? 1 maison | Que veut dire مَطْبَخٌ ?
++ cuisine
+- chambre | C’est غُرْفَةٌ.
+- porte | C’est بَابٌ.
+- lit | C’est سَرِيرٌ.
+= أُمِّي فِي الْمَطْبَخِ.
+
+? 2 possessifs | Comment dit-on « mon livre » ?
++ كِتَابِي
+- الْكِتَابِي | Pas d’article avec un possessif.
+- كِتَابُكَ | C’est « ton livre ».
+- كِتَابُهُ | C’est « son livre ».
+= La terminaison ـِي : mon.
+
+? 2 possessifs | Que veut dire بَيْتُهَا ?
++ sa maison (à elle)
+- sa maison (à lui) | C’est بَيْتُهُ.
+- notre maison | C’est بَيْتُنَا.
+- ta maison | C’est بَيْتُكَ.
+= ـهَا : à elle.
+
+? 2 retenir | Comment dit-on « mon école » ?
++ مَدْرَسَتِي
+- مَدْرَسَةِي | ة devient ت devant le possessif.
+- الْمَدْرَسَتِي | Pas d’article avec un possessif.
+- مَدْرَسِي | On garde le ت.
+= مَدْرَسَةٌ → مَدْرَسَتِي.
+
+? 2 retenir | Que veut dire كِتَابُ الْوَلَدِ ?
++ le livre du garçon
+- le garçon du livre | Le premier mot est « livre ».
+- le livre et le garçon | Il n’y a pas de وَ.
+- un livre pour garçons | L’annexion indique la possession.
+= Deux noms côte à côte : l’annexion.
+
+? 2 avoir | Que veut dire هَلْ عِنْدَكَ قَلَمٌ؟ ?
++ as-tu un stylo ?
+- j’ai un stylo | C’est عِنْدِي قَلَمٌ.
+- où est le stylo ? | C’est أَيْنَ الْقَلَمُ؟
+- c’est un stylo ? | C’est هَلْ هَذَا قَلَمٌ؟
+= هَلْ : est-ce que.
+
+? 2 texte | أَبِي فَلَّاحٌ وَأُمِّي تَاجِرَةٌ. Quel est le métier du père ?
++ cultivateur
+- commerçant | C’est le métier de la mère.
+- maître | C’est مُعَلِّمٌ.
+- médecin | C’est طَبِيبٌ.
+= فَلَّاحٌ : cultivateur.
+
+? 3 pieges | Laquelle est correcte pour « la porte de la maison » ?
++ بَابُ الْبَيْتِ
+- الْبَابُ الْبَيْتِ | Le premier nom n’a pas d’article.
+- بَابٌ الْبَيْتِ | Le premier nom n’a pas de tanwin.
+- بَابُ الْبَيْتُ | Le second nom se termine par -i.
+= Annexion : nom sans article + nom en -i.
+
+? 3 mots | Le frère de ma mère, comment s’appelle-t-il ?
++ خَالٌ
+- عَمٌّ | C’est le frère du père.
+- جَدٌّ | C’est le grand-père.
+- أَخٌ | C’est le frère.
+= L’arabe distingue les deux oncles.
+
+@chapitre present | Le présent | fiches/quatrieme-arabe-lv2/present.html | fiches/quatrieme-arabe-lv2/present.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion conjuguer | La conjugaison | 1. La conjugaison
+@notion verbes | Verbes de tous les jours | 2. Verbes de tous les jours
+@notion sport | Le sport et le corps | 4. Le sport et le corps
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 verbes | Que veut dire أَكْتُبُ ?
++ j’écris
+- je lis | C’est أَقْرَأُ.
+- je joue | C’est أَلْعَبُ.
+- je mange | C’est آكُلُ.
+= Racine ك ت ب.
+
+? 1 retenir | Quel préfixe marque « je » au présent ?
++ أَ
+- يَ | C’est « il ».
+- نَ | C’est « nous ».
+- تَ | C’est « tu » ou « elle ».
+= أَكْتُبُ، أَذْهَبُ.
+
+? 1 sport | Que veut dire كُرَةُ الْقَدَمِ ?
++ football
+- natation | C’est السِّبَاحَةُ.
+- course | C’est الْجَرْيُ.
+- terrain | C’est مَلْعَبٌ.
+= Mot à mot : « le ballon du pied ».
+
+? 1 sport | Que veut dire يَدٌ ?
++ main
+- tête | C’est رَأْسٌ.
+- pied | C’est قَدَمٌ.
+- œil | C’est عَيْنٌ.
+= Une partie du corps.
+
+? 2 conjuguer | Que veut dire يَذْهَبُ ?
++ il va
+- je vais | C’est أَذْهَبُ.
+- nous allons | C’est نَذْهَبُ.
+- ils vont | C’est يَذْهَبُونَ.
+= Préfixe يَ : il.
+
+? 2 conjuguer | Comment dit-on « nous écrivons » ?
++ نَكْتُبُ
+- أَكْتُبُ | C’est « j’écris ».
+- يَكْتُبُونَ | C’est « ils écrivent ».
+- تَكْتُبُونَ | C’est « vous écrivez ».
+= Préfixe نَ.
+
+? 2 retenir | Comment dit-on « Je n’écris pas » ?
++ لَا أَكْتُبُ
+- أَكْتُبُ لَا | لَا se place devant le verbe.
+- مَا أَنَا أَكْتُبُ | On utilise لَا.
+- لَيْسَ كِتَابٌ | Ce n’est pas un verbe conjugué.
+= لَا + présent.
+
+? 2 conjuguer | À une fille : « tu écris ».
++ تَكْتُبِينَ
+- تَكْتُبُ | C’est pour un garçon.
+- يَكْتُبُ | C’est « il écrit ».
+- تَكْتُبُونَ | C’est « vous écrivez ».
+= La terminaison ـِينَ.
+
+? 2 pieges | تَكْتُبُ peut vouloir dire :
++ elle écrit, ou tu écris (à un garçon)
+- il écrit | C’est يَكْتُبُ.
+- j’écris | C’est أَكْتُبُ.
+- nous écrivons | C’est نَكْتُبُ.
+= Le contexte décide.
+
+? 2 sport | يَلْعَبُ الْوَلَدُ فِي الْمَلْعَبِ. Où joue le garçon ?
++ sur le terrain
+- à la maison | C’est فِي الْبَيْتِ.
+- dans la classe | C’est فِي الْفَصْلِ.
+- au marché | C’est فِي السُّوقِ.
+= مَلْعَبٌ vient de لَعِبَ : jouer.
+
+? 3 pieges | Faut-il toujours écrire أَنَا devant أَذْهَبُ ?
++ non, le verbe suffit
+- oui, toujours | Le préfixe أَ dit déjà « je ».
+- oui, à la fin | Il n’est pas nécessaire.
+- non, car أَذْهَبُ veut dire « il va » | Il veut dire « je vais ».
+= On l’ajoute seulement pour insister.
+
+? 3 conjuguer | Mettez au pluriel « ils » : يَكْتُبُ.
++ يَكْتُبُونَ
+- تَكْتُبُونَ | C’est « vous écrivez ».
+- نَكْتُبُ | C’est « nous écrivons ».
+- كَتَبُوا | C’est le passé.
+= يَـ … ـُونَ.
+
+@chapitre nombres | Nombres, heure et couleurs | fiches/quatrieme-arabe-lv2/nombres-heure.html | fiches/quatrieme-arabe-lv2/nombres-heure.html#entrainement | 
+@notion nombres | Les nombres | Les nombres de 0 à 10
+@notion heure | L’heure | 1. L’heure
+@notion jours | Jours et moments | 2. Les jours et les moments
+@notion compter | Compter | 3. Compter
+@notion couleurs | Les couleurs | 4. Les couleurs – الْأَلْوَانُ
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 nombres | Quel nombre est ٥ ?
+N 5
+= On lit خَمْسَةٌ.
+
+? 1 nombres | Quel nombre est سَبْعَةٌ ?
+N 7
+= On l’écrit ٧.
+
+? 1 couleurs | De quelle couleur est أَحْمَرُ ?
++ rouge
+- bleu | C’est أَزْرَقُ.
+- vert | C’est أَخْضَرُ.
+- jaune | C’est أَصْفَرُ.
+= Au féminin : حَمْرَاءُ.
+
+? 1 jours | Que veut dire غَدًا ?
++ demain
+- hier | C’est أَمْسِ.
+- aujourd’hui | C’est الْيَوْمَ.
+- le matin | C’est صَبَاحًا.
+= Hier, aujourd’hui, demain.
+
+? 2 pieges | Quel nombre est ٢٠٢٦ ?
+N 2026
+= Les nombres se lisent de gauche à droite.
+
+? 2 heure | Quelle heure est-il : السَّاعَةُ الثَّالِثَةُ ?
++ 3 h
+- 2 h | C’est السَّاعَةُ الثَّانِيَةُ.
+- 8 h | C’est السَّاعَةُ الثَّامِنَةُ.
+- 7 h | C’est السَّاعَةُ السَّابِعَةُ.
+= ثَلَاثَةٌ : trois.
+
+? 2 heure | السَّاعَةُ التَّاسِعَةُ وَالنِّصْفُ : quelle heure est-il ?
++ 9 h 30
+- 9 h 15 | C’est وَالرُّبْعُ.
+- 8 h 45 | On retire un quart avec إِلَّا الرُّبْعَ.
+- 10 h 30 | C’est الْعَاشِرَةُ وَالنِّصْفُ.
+= النِّصْفُ : la moitié.
+
+? 2 jours | Quel jour est يَوْمُ الْجُمُعَةِ ?
++ vendredi
+- jeudi | C’est يَوْمُ الْخَمِيسِ.
+- samedi | C’est يَوْمُ السَّبْتِ.
+- lundi | C’est يَوْمُ الِاثْنَيْنِ.
+= Le jour de la grande prière.
+
+? 2 compter | Comment dit-on « deux stylos » ?
++ قَلَمَانِ
+- اِثْنَانِ قَلَمٌ | On utilise le duel.
+- أَقْلَامٌ | C’est « des stylos ».
+- قَلَمٌ | C’est « un stylo ».
+= Le duel : ـَانِ.
+
+? 2 couleurs | Complétez : حَقِيبَةٌ ... (un cartable bleu)
++ زَرْقَاءُ
+- أَزْرَقُ | حَقِيبَةٌ est féminin.
+- حَمْرَاءُ | C’est « rouge ».
+- خَضْرَاءُ | C’est « vert ».
+= La couleur s’accorde.
+
+? 3 pieges | Comment dit-on « trois livres » ?
++ ثَلَاثَةُ كُتُبٍ
+- ثَلَاثُ كُتُبٍ | كِتَابٌ est masculin : on met ثَلَاثَةُ.
+- ثَلَاثَةُ كِتَابٍ | De 3 à 10, le nom est au pluriel.
+- كِتَابَانِ | C’est « deux livres ».
+= De 3 à 10 : genre opposé.
+
+? 3 heure | الدَّرْسُ مِنَ الثَّامِنَةِ إِلَى الْعَاشِرَةِ. Combien d’heures dure la leçon ?
+N 2
+= De 8 h à 10 h.
+
+@chapitre passe | Le passé | fiches/quatrieme-arabe-lv2/passe.html | fiches/quatrieme-arabe-lv2/passe.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion conjuguer | La conjugaison | 1. La conjugaison
+@notion verbes | Verbes utiles | 2. Verbes utiles au passé
+@notion texte | Le texte | 3. Texte
+@notion animaux | Les animaux | 4. Les animaux – الْحَيَوَانَاتُ
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 verbes | Que veut dire أَكَلَ ?
++ il a mangé
+- il a bu | C’est شَرِبَ.
+- il a lu | C’est قَرَأَ.
+- il a joué | C’est لَعِبَ.
+= أَكَلَ السَّمَكَ : il a mangé du poisson.
+
+? 1 retenir | Que veut dire أَمْسِ ?
++ hier
+- demain | C’est غَدًا.
+- aujourd’hui | C’est الْيَوْمَ.
+- toujours | C’est دَائِمًا.
+= On l’utilise avec le passé.
+
+? 1 animaux | Que veut dire أَسَدٌ ?
++ lion
+- éléphant | C’est فِيلٌ.
+- vache | C’est بَقَرَةٌ.
+- cheval | C’est حِصَانٌ.
+= Le symbole du Sénégal.
+
+? 1 conjuguer | Que veut dire كَتَبْتُ ?
++ j’ai écrit
+- il a écrit | C’est كَتَبَ.
+- elle a écrit | C’est كَتَبَتْ.
+- j’écris | C’est أَكْتُبُ.
+= Terminaison ـْتُ : je.
+
+? 2 conjuguer | Comment dit-on « elle est allée » ?
++ ذَهَبَتْ
+- ذَهَبْتُ | C’est « je suis allé ».
+- ذَهَبَ | C’est « il est allé ».
+- تَذْهَبُ | C’est « elle va ».
+= Le ت avec soukoun : elle.
+
+? 2 conjuguer | Que veut dire لَعِبْنَا ?
++ nous avons joué
+- ils ont joué | C’est لَعِبُوا.
+- vous avez joué | C’est لَعِبْتُمْ.
+- nous jouons | C’est نَلْعَبُ.
+= ـْنَا : nous.
+
+? 2 retenir | Comment dit-on « Je n’ai pas écrit » ?
++ مَا كَتَبْتُ
+- لَا كَتَبْتُ | Avec le passé, on utilise مَا.
+- كَتَبْتُ مَا | مَا se place devant.
+- لَا أَكْتُبُ | C’est « je n’écris pas ».
+= مَا + passé.
+
+? 2 texte | سَافَرْتُ أَمْسِ إِلَى سَانْ لُوِيسَ. Où est allée la personne ?
++ à Saint-Louis
+- à Dakar | On lit سَانْ لُوِيسَ.
+- au marché | On lit سَانْ لُوِيسَ.
+- à l’école | On lit سَانْ لُوِيسَ.
+= سَافَرَ : voyager.
+
+? 2 verbes | Quel est le contraire de ذَهَبَ (il est allé) ?
++ رَجَعَ
+- شَرِبَ | C’est « il a bu ».
+- قَرَأَ | C’est « il a lu ».
+- لَعِبَ | C’est « il a joué ».
+= رَجَعَ : il est rentré.
+
+? 2 animaux | Quel animal donne du lait à la maison ?
++ بَقَرَةٌ
+- أَسَدٌ | C’est le lion.
+- طَائِرٌ | C’est l’oiseau.
+- فِيلٌ | C’est l’éléphant.
+= بَقَرَةٌ : vache. حَلِيبٌ : lait.
+
+? 3 pieges | « Les garçons sont allés », avec le verbe en premier :
++ ذَهَبَ الْأَوْلَادُ
+- ذَهَبُوا الْأَوْلَادُ | Devant le sujet, le verbe reste au singulier.
+- ذَهَبَتِ الْأَوْلَادُ | C’est pour un féminin.
+- يَذْهَبُ الْأَوْلَادُ | C’est le présent.
+= Mais الْأَوْلَادُ ذَهَبُوا.
+
+? 3 pieges | Comment écrit-on « ils ont écrit » ?
++ كَتَبُوا
+- كَتَبُو | Il manque l’alif de la fin.
+- كَتَبُونَ | Ce mélange n’existe pas.
+- يَكْتُبُونَ | C’est « ils écrivent ».
+= L’alif final ne se prononce pas.
+
+@chapitre marche | Marché, ville et lecture | fiches/quatrieme-arabe-lv2/marche-ville-lecture.html | fiches/quatrieme-arabe-lv2/marche-ville-lecture.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion mots | Le vocabulaire | Vocabulaire
+@notion questions | Les questions | 2. Poser des questions
+@notion racine | La racine | 3. La racine
+@notion lecture | Lecture | 4. Lecture
+@notion transports | Les transports | 5. Les transports et les lieux
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire خُبْزٌ ?
++ pain
+- riz | C’est أَرُزٌّ.
+- poisson | C’est سَمَكٌ.
+- eau | C’est مَاءٌ.
+= On l’achète à la boutique.
+
+? 1 mots | Que veut dire سُوقٌ ?
++ marché
+- rue | C’est شَارِعٌ.
+- hôpital | C’est مُسْتَشْفًى.
+- mosquée | C’est مَسْجِدٌ.
+= أَذْهَبُ إِلَى السُّوقِ.
+
+? 1 retenir | Comment demande-t-on le prix ?
++ بِكَمْ هَذَا؟
+- مَنْ هَذَا؟ | C’est « qui est-ce ? ».
+- أَيْنَ هَذَا؟ | C’est « où est-ce ? ».
+- مَا هَذَا؟ | C’est « qu’est-ce que c’est ? ».
+= بِكَمْ : à combien.
+
+? 1 transports | Que veut dire سَيَّارَةٌ ?
++ voiture
+- train | C’est قِطَارٌ.
+- vélo | C’est دَرَّاجَةٌ.
+- bus | C’est حَافِلَةٌ.
+= Un moyen de transport.
+
+? 2 questions | Que veut dire مَتَى ?
++ quand
+- où | C’est أَيْنَ.
+- comment | C’est كَيْفَ.
+- pourquoi | C’est لِمَاذَا.
+= مَتَى تَرْجِعُ؟
+
+? 2 mots | Quel est le contraire de غَالٍ (cher) ?
++ رَخِيصٌ
+- كَبِيرٌ | C’est « grand ».
+- جَدِيدٌ | C’est « nouveau ».
+- قَدِيمٌ | C’est « ancien ».
+= Bon marché.
+
+? 2 racine | Quel mot vient de la racine ك ت ب ?
++ مَكْتَبَةٌ
+- مَدْرَسَةٌ | Sa racine est د ر س.
+- مَلْعَبٌ | Sa racine est ل ع ب.
+- سَمَكٌ | Sa racine est س م ك.
+= Bibliothèque : là où sont les livres.
+
+? 2 racine | مَدْرَسَةٌ, دَرْسٌ, مُدَرِّسٌ : quelle est la racine commune ?
++ د ر س
+- م د ر | Le م est ajouté.
+- ك ت ب | C’est la racine de « écrire ».
+- س م د | L’ordre compte.
+= Étudier, enseigner.
+
+? 2 lecture | يَسْكُنُ عُمَرُ فِي قَرْيَةٍ صَغِيرَةٍ. Où habite Omar ?
++ dans un petit village
+- dans une grande ville | قَرْيَةٌ : village.
+- dans une école | قَرْيَةٌ : village.
+- près de la mer | Le texte ne le dit pas.
+= صَغِيرَةٌ : petite.
+
+? 2 lecture | يَذْهَبُ عُمَرُ إِلَى الْمَدْرَسَةِ مَاشِيًا. Comment va-t-il à l’école ?
++ à pied
+- en bus | C’est بِالْحَافِلَةِ.
+- à vélo | C’est بِالدَّرَّاجَةِ.
+- en voiture | C’est بِالسَّيَّارَةِ.
+= مَاشِيًا : en marchant.
+
+? 3 pieges | Quelle est la différence entre كَمْ et بِكَمْ ?
++ combien de / à quel prix
+- à quel prix / combien de | C’est l’inverse.
+- quand / où | Ce ne sont pas les bons sens.
+- aucune | Le بِـ change le sens.
+= كَمْ أَخًا عِنْدَكَ؟ بِكَمِ السَّمَكُ؟
+
+? 3 questions | لِمَاذَا تَدْرُسُ؟ Par quel mot commence la réponse ?
++ لِأَنَّنِي
+- نَعَمْ | Ce n’est pas une question oui/non.
+- أَمَامَ | C’est « devant ».
+- غَدًا | C’est « demain ».
+= Parce que je…

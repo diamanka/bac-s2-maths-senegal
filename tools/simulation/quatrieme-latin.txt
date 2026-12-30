@@ -1,0 +1,552 @@
+# Quiz de la page simulation/ – Quatrième, latin. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-latin
+@classe Quatrième
+@matiere Latin
+
+@chapitre alphabet | Alphabet et première déclinaison | fiches/quatrieme-latin/alphabet-declinaisons.html | fiches/quatrieme-latin/alphabet-declinaisons.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion cas | Les six cas | Les six cas
+@notion rosa | Rosa, rosae | 1. La 1re déclinaison : rosa, rosae (f.)
+@notion traduire | Traduire | 2. Traduire
+@notion mots | Du latin au français | 3. Des mots français venus du latin
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qui parlait le latin ?
++ les Romains
+- les Grecs | Ils parlaient grec.
+- les Égyptiens | Ils avaient leur propre langue.
+- les Wolofs | Ils parlent wolof.
+= Le français, l’espagnol, l’italien et le portugais en viennent.
+
+? 1 rosa | Que veut dire « puella » ?
++ jeune fille
+- forêt | C’est « silva ».
+- eau | C’est « aqua ».
+- route | C’est « via ».
+= Un nom de la première déclinaison.
+
+? 1 mots | De quel mot latin vient « aquatique » ?
++ aqua
+- terra | Il a donné « terrestre ».
+- via | Il a donné « voie ».
+- silva | Il a donné « sylvestre ».
+= Aqua : l’eau.
+
+? 1 retenir | Combien de cas a le latin ?
+N 6
+= Nominatif, vocatif, accusatif, génitif, datif, ablatif.
+
+? 2 cas | Quel cas est celui du sujet ?
++ le nominatif
+- l’accusatif | C’est le COD.
+- le génitif | C’est le complément du nom.
+- le datif | C’est « à qui ? ».
+= Puella amat : la fille aime.
+
+? 2 cas | Quel cas est celui du COD ?
++ l’accusatif
+- le nominatif | C’est le sujet.
+- l’ablatif | C’est un complément circonstanciel.
+- le vocatif | On appelle quelqu’un.
+= Rosam : la rose, COD.
+
+? 2 rosa | Quel est l’accusatif singulier de « rosa » ?
++ rosam
+- rosas | C’est l’accusatif pluriel.
+- rosae | Ce n’est pas un accusatif.
+- rosis | C’est le datif ou l’ablatif pluriel.
+= -am au singulier.
+
+? 2 rosa | Que veut dire « rosarum » ?
++ des roses (complément du nom)
+- les roses (COD) | C’est « rosas ».
+- à la rose | C’est « rosae ».
+- la rose (sujet) | C’est « rosa ».
+= Génitif pluriel.
+
+? 2 retenir | Comment traduit-on « rosa » ?
++ la rose, une rose ou rose
+- seulement « la rose » | Le latin n’a pas d’article.
+- les roses | C’est un singulier.
+- rosier | « Rosa » est la fleur.
+= Pas d’article en latin : le contexte décide.
+
+? 2 rosa | Lequel de ces noms est masculin, malgré son -a ?
++ agricola
+- puella | Il est féminin.
+- terra | Il est féminin.
+- filia | Il est féminin.
+= Agricola : le paysan ; nauta : le marin.
+
+? 3 traduire | Que veut dire « Rosam puella amat » ?
++ la jeune fille aime la rose
+- la rose aime la jeune fille | « Rosam » est à l’accusatif : c’est le COD.
+- les jeunes filles aiment la rose | « Amat » est au singulier.
+- la jeune fille a une rose | « Amat » : aime.
+= L’ordre des mots ne change pas le sens.
+
+? 3 pieges | « Rosae » peut être :
++ un génitif singulier ou un nominatif pluriel, entre autres
+- seulement un datif pluriel | C’est « rosis ».
+- seulement un accusatif | C’est « rosam » ou « rosas ».
+- un verbe | C’est un nom.
+= Le contexte décide.
+
+@chapitre deuxieme | La deuxième déclinaison | fiches/quatrieme-latin/deuxieme-declinaison.html | fiches/quatrieme-latin/deuxieme-declinaison.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion modeles | Les modèles | Les modèles
+@notion adjectif | L’adjectif | 1. L’adjectif
+@notion prepositions | Les prépositions | 2. Prépositions
+@notion version | Version guidée | 3. Version guidée
+@notion esclavage | L’esclavage à Rome | 4. L’esclavage à Rome
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 modeles | Que veut dire « amicus » ?
++ ami
+- cheval | C’est « equus ».
+- dieu | C’est « deus ».
+- esclave | C’est « servus ».
+= Il a donné « amical ».
+
+? 1 modeles | Que veut dire « templum » ?
++ temple
+- guerre | C’est « bellum ».
+- cadeau | C’est « donum ».
+- champ | C’est « ager ».
+= Un nom neutre.
+
+? 1 adjectif | Que veut dire « magnus » ?
++ grand
+- petit | C’est « parvus ».
+- bon | C’est « bonus ».
+- beau | C’est « pulcher ».
+= Il a donné « magnifique ».
+
+? 1 esclavage | Qui mena une grande révolte d’esclaves ?
++ Spartacus
+- Jules César | C’est un général romain.
+- Romulus | C’est le fondateur légendaire.
+- Virgile | C’est un poète.
+= De 73 à 71 avant J.-C.
+
+? 2 modeles | Quel est l’accusatif singulier de « dominus » ?
++ dominum
+- domini | C’est le génitif singulier.
+- domino | C’est le datif ou l’ablatif.
+- dominos | C’est l’accusatif pluriel.
+= -um.
+
+? 2 retenir | Comment appelle-t-on son maître (dominus) ?
++ Domine!
+- Dominus! | Au vocatif, -us devient -e.
+- Dominum! | C’est l’accusatif.
+- Domino! | C’est le datif.
+= C’est le vocatif.
+
+? 2 pieges | « Templa » est :
++ un neutre pluriel
+- un féminin singulier | C’est le piège : le singulier est « templum ».
+- un génitif | C’est « templi ».
+- un verbe | C’est un nom.
+= Les temples.
+
+? 2 adjectif | Complétez : « … puella » (une bonne fille)
++ bona
+- bonus | « Puella » est féminin.
+- bonum | C’est le neutre.
+- bonam | C’est l’accusatif.
+= L’adjectif s’accorde.
+
+? 2 prepositions | Que veut dire « cum amico » ?
++ avec un ami
+- sans ami | C’est « sine amico ».
+- vers un ami | C’est « ad amicum ».
+- hors de l’ami | C’est « ex ».
+= Cum + ablatif.
+
+? 2 prepositions | Que veut dire « in templo sum » ?
++ je suis dans le temple
+- je vais dans le temple | C’est « in templum eo ».
+- je sors du temple | C’est « ex templo ».
+- je vois le temple | C’est « templum video ».
+= In + ablatif : on y est.
+
+? 3 adjectif | Pourquoi dit-on « bonus agricola » et non « bona agricola » ?
++ agricola est un nom masculin
+- agricola est un pluriel | Il est au singulier.
+- agricola est neutre | Il est masculin.
+- c’est une faute | C’est correct.
+= L’accord suit le genre, pas la terminaison.
+
+? 3 version | « Servi in agro laborant. » Traduisez.
++ Les esclaves travaillent dans le champ.
+- L’esclave travaille dans le champ. | « Laborant » est au pluriel.
+- Les esclaves vont au champ. | « In agro » : on y est.
+- Les maîtres travaillent dans le champ. | « Servi » : les esclaves.
+= Servi : nominatif pluriel.
+
+@chapitre troisieme | Troisième déclinaison et parfait | fiches/quatrieme-latin/troisieme-declinaison-parfait.html | fiches/quatrieme-latin/troisieme-declinaison-parfait.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion modeles | Les modèles | La 3e déclinaison
+@notion parfait | Le parfait | 1. Le parfait
+@notion version | Version | 2. Version
+@notion afrique | Rome et l’Afrique | 3. Rome et l’Afrique
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 modeles | Que veut dire « rex » ?
++ roi
+- loi | C’est « lex ».
+- chef de guerre | C’est « dux ».
+- père | C’est « pater ».
+= Au génitif : regis.
+
+? 1 modeles | Que veut dire « mater » ?
++ mère
+- père | C’est « pater ».
+- mer | C’est « mare ».
+- ville | C’est « urbs ».
+= Il a donné « maternel ».
+
+? 1 parfait | Que veut dire « Vidi » ?
++ j’ai vu
+- je vois | C’est « video ».
+- je verrai | C’est « videbo ».
+- il a vu | C’est « vidit ».
+= Dans « Veni, vidi, vici ».
+
+? 1 version | Avec quels animaux Hannibal franchit-il les Alpes ?
++ des éléphants
+- des lions | Ce n’étaient pas des lions.
+- des chameaux | Ce n’étaient pas des chameaux.
+- des girafes | Ce n’étaient pas des girafes.
+= Il était le chef de Carthage.
+
+? 2 retenir | Quelle est la terminaison du génitif singulier de la 3e déclinaison ?
++ -is
+- -ae | C’est la 1re déclinaison.
+- -i | C’est la 2e déclinaison.
+- -arum | C’est un pluriel de la 1re.
+= Regis, civis, corporis.
+
+? 2 modeles | Quel est l’accusatif singulier de « rex » ?
++ regem
+- rexem | Le radical est « reg- ».
+- regis | C’est le génitif.
+- reges | C’est le pluriel.
+= On prend le radical du génitif.
+
+? 2 modeles | Quel est le pluriel de « corpus » (nominatif) ?
++ corpora
+- corpi | C’est un neutre de la 3e déclinaison.
+- corpuses | Cette forme n’existe pas.
+- corpores | Un neutre pluriel finit en -a.
+= Les corps.
+
+? 2 parfait | Conjuguez « amo » au parfait, 3e personne du pluriel.
++ amaverunt
+- amant | C’est le présent.
+- amabant | C’est l’imparfait.
+- amavit | C’est le singulier.
+= Ils aimèrent, ils ont aimé.
+
+? 2 parfait | Quel est le parfait de « dico » (je dis) ?
++ dixi
+- dicavi | Le verbe n’est pas régulier.
+- dicebam | C’est l’imparfait.
+- dicam | C’est le futur.
+= On l’apprend dans le dictionnaire.
+
+? 2 afrique | Dans quel pays actuel se trouvait Carthage ?
++ en Tunisie
+- au Sénégal | C’était en Afrique du Nord.
+- en Égypte | C’était plus à l’ouest.
+- en Italie | C’était la rivale de Rome.
+= Près de Tunis.
+
+? 3 pieges | « Venit » peut vouloir dire :
++ il vient ou il est venu
+- il viendra | C’est « veniet ».
+- nous venons | C’est « venimus ».
+- venez | C’est « venite ».
+= La voyelle est longue au parfait.
+
+? 3 version | « Scipio Hannibalem superavit. » Qui a gagné ?
++ Scipion
+- Hannibal | Il est à l’accusatif : il est battu.
+- personne | Le verbe indique une victoire.
+- les deux | Un seul est le sujet.
+= Scipio : nominatif ; Hannibalem : accusatif.
+
+@chapitre verbe | Les verbes au présent | fiches/quatrieme-latin/verbe-present.html | fiches/quatrieme-latin/verbe-present.html#entrainement | 
+@notion present | Le présent | 1. Le présent
+@notion temps | Imparfait et futur | 2. Imparfait et futur
+@notion imperatif | L’impératif | 3. Impératif et infinitif
+@notion mots | Le vocabulaire | 4. Vocabulaire
+@notion expressions | Expressions célèbres | 5. Expressions célèbres
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 present | Que veut dire « amo » ?
++ j’aime
+- tu aimes | C’est « amas ».
+- il aime | C’est « amat ».
+- nous aimons | C’est « amamus ».
+= Le pronom « je » n’est pas écrit.
+
+? 1 present | Que veut dire « sumus » ?
++ nous sommes
+- vous êtes | C’est « estis ».
+- ils sont | C’est « sunt ».
+- je suis | C’est « sum ».
+= Verbe esse.
+
+? 1 expressions | Que veut dire « Veni, vidi, vici » ?
++ je suis venu, j’ai vu, j’ai vaincu
+- je pense, donc je suis | C’est « Cogito, ergo sum ».
+- cueille le jour | C’est « Carpe diem ».
+- se tromper est humain | C’est « Errare humanum est ».
+= Une phrase de Jules César.
+
+? 1 mots | Que veut dire « scribo » ?
++ j’écris
+- je lis | C’est « lego ».
+- je dors | C’est « dormio ».
+- je donne | C’est « do ».
+= Il a donné « scribe ».
+
+? 2 present | Complétez : « Puellae rosas … » (aiment)
++ amant
+- amat | Le sujet est au pluriel.
+- amamus | C’est « nous ».
+- amatis | C’est « vous ».
+= -nt au pluriel.
+
+? 2 present | Quel est l’infinitif de « audio » ?
++ audire
+- audare | C’est la 4e conjugaison.
+- audere | Ce verbe existe, mais veut dire « oser ».
+- audit | C’est la 3e personne.
+= Audire : écouter.
+
+? 2 temps | Que veut dire « amabam » ?
++ j’aimais
+- j’aimerai | C’est « amabo ».
+- j’ai aimé | C’est « amavi ».
+- j’aime | C’est « amo ».
+= -ba- marque l’imparfait.
+
+? 2 temps | Que veut dire « erit » ?
++ il sera
+- il était | C’est « erat ».
+- il est | C’est « est ».
+- il fut | C’est « fuit ».
+= Futur de esse.
+
+? 2 imperatif | Que veut dire « Lege! » ?
++ lis !
+- écoute ! | C’est « Audi! ».
+- aime ! | C’est « Ama! ».
+- lisez ! | C’est « Legite! ».
+= Singulier : lege ; pluriel : legite.
+
+? 2 expressions | Que veut dire « Carpe diem » ?
++ profite du jour présent
+- le jour est court | « Carpe » : cueille.
+- la carpe est bonne | « Carpe » est ici un verbe.
+- bonjour | C’est « Salve ».
+= Une expression du poète Horace.
+
+? 3 pieges | Quelle est la différence entre « legebam » et « legam » ?
++ je lisais / je lirai
+- je lirai / je lisais | C’est l’inverse.
+- je lis / tu lis | Ce sont d’autres temps.
+- aucune | Le temps change.
+= -ba- : imparfait.
+
+? 3 present | « Magister discipulos docet. » Qui enseigne ?
++ le maître
+- les élèves | « Discipulos » est le COD.
+- le père | « Magister » : le maître.
+- nous | Le verbe finit par -t : il.
+= Le maître enseigne aux élèves.
+
+@chapitre pronoms | Pronoms et phrases | fiches/quatrieme-latin/pronoms-phrase.html | fiches/quatrieme-latin/pronoms-phrase.html#entrainement | 
+@notion pronoms | Les pronoms | 1. Les pronoms
+@notion questions | Les questions | 2. Poser des questions
+@notion relatif | Le relatif | 3. Le relatif
+@notion subordonnees | Les subordonnées | 4. Subordonnées simples
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 pronoms | Que veut dire « ego » ?
++ je, moi
+- tu, toi | C’est « tu ».
+- nous | C’est « nos ».
+- vous | C’est « vos ».
+= Il a donné « égoïste ».
+
+? 1 questions | Que veut dire « quis? » ?
++ qui ?
+- où ? | C’est « ubi? ».
+- quand ? | C’est « quando? ».
+- pourquoi ? | C’est « cur? ».
+= Et « quid? » : quoi ?
+
+? 1 questions | Que veut dire « cur? » ?
++ pourquoi ?
+- comment ? | C’est « quomodo? ».
+- combien ? | C’est « quot? ».
+- qui ? | C’est « quis? ».
+= On répond avec « quia » : parce que.
+
+? 1 pronoms | Que veut dire « mecum » ?
++ avec moi
+- avec toi | C’est « tecum ».
+- sans moi | C’est « sine me ».
+- pour moi | C’est « mihi ».
+= Me + cum.
+
+? 2 questions | Quelle est la différence entre « ubi? » et « quo? » ?
++ où l’on est / où l’on va
+- où l’on va / où l’on est | C’est l’inverse.
+- d’où l’on vient / où l’on est | D’où : « unde? ».
+- aucune | Le français dit « où » dans les deux cas, pas le latin.
+= Ubi es? Quo is?
+
+? 2 pronoms | Quel est l’accusatif de « tu » ?
++ te
+- tibi | C’est le datif.
+- tui | C’est le génitif.
+- tu | C’est le nominatif.
+= Video te : je te vois.
+
+? 2 pieges | « Filius suum librum legit. » À qui est le livre ?
++ au fils
+- à un autre | Ce serait « eius librum ».
+- à moi | Ce serait « meum librum ».
+- à toi | Ce serait « tuum librum ».
+= « Suus » renvoie au sujet.
+
+? 2 relatif | Que veut dire « puer qui legit » ?
++ l’enfant qui lit
+- l’enfant que je lis | Ce serait « quem ».
+- quel enfant lit ? | Ce n’est pas une question.
+- l’enfant et le livre | « Qui » : relatif sujet.
+= Qui : nominatif masculin.
+
+? 2 relatif | Complétez : « puer … video » (l’enfant que je vois)
++ quem
+- qui | Il est COD dans la relative.
+- quam | « Puer » est masculin.
+- cuius | C’est « dont ».
+= Accusatif masculin.
+
+? 2 subordonnees | Que veut dire « quia » ?
++ parce que
+- pendant que | C’est « dum ».
+- après que | C’est « postquam ».
+- si | C’est « si ».
+= Comme « quod ».
+
+? 3 pieges | Dans « Senatus Populusque Romanus », que veut dire « -que » ?
++ et
+- que | C’est un petit mot collé qui veut dire « et ».
+- ou | C’est « et ».
+- mais | C’est « sed ».
+= Le Sénat et le peuple romain : SPQR.
+
+? 3 subordonnees | Que veut dire « Scio te bonum esse » ?
++ je sais que tu es bon
+- tu sais que je suis bon | « Scio » : je sais.
+- je suis bon avec toi | C’est une proposition infinitive.
+- sache être bon | « Scio » n’est pas un impératif.
+= Sujet à l’accusatif, verbe à l’infinitif.
+
+@chapitre rome | La civilisation romaine | fiches/quatrieme-latin/civilisation-romaine.html | fiches/quatrieme-latin/civilisation-romaine.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion journee | Une journée romaine | 2. Une journée romaine
+@notion dieux | Les dieux | 3. Les dieux
+@notion chiffres | Chiffres et calendrier | 4. Les chiffres et le calendrier
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Qui a fondé Rome, selon la légende ?
++ Romulus
+- Jules César | Il a vécu bien plus tard.
+- Hannibal | C’est l’ennemi de Rome.
+- Zeus | C’est un dieu grec.
+= En 753 avant J.-C.
+
+? 1 dieux | Qui est le roi des dieux romains ?
++ Jupiter
+- Mars | C’est le dieu de la guerre.
+- Neptune | C’est le dieu de la mer.
+- Mercure | C’est le messager.
+= Chez les Grecs : Zeus.
+
+? 1 chiffres | Quel nombre est écrit XV ?
+N 15
+= X = 10 et V = 5.
+
+? 1 journee | Où combattaient les gladiateurs ?
++ à l’amphithéâtre
+- aux thermes | On s’y baignait.
+- au forum | C’était la place publique.
+- à l’école | On y apprenait à lire.
+= Le Colisée est le plus célèbre.
+
+? 2 retenir | Dans quel ordre viennent les régimes de Rome ?
++ Royauté, République, Empire
+- République, Empire, Royauté | La Royauté est la première.
+- Empire, Royauté, République | L’Empire est le dernier.
+- Royauté, Empire, République | La République vient avant l’Empire.
+= Royauté dès 753, Empire dès 27 avant J.-C.
+
+? 2 chiffres | Quel nombre est écrit XC ?
+N 90
+= \(100 - 10\) : X est placé devant C.
+
+? 2 dieux | Quelle déesse romaine correspond à Athéna ?
++ Minerve
+- Vénus | C’est Aphrodite.
+- Junon | C’est Héra.
+- Diane | C’est Artémis.
+= Déesse de la sagesse.
+
+? 2 dieux | Quel dieu a donné son nom au mardi ?
++ Mars
+- Mercure | Il a donné « mercredi ».
+- Jupiter | Il a donné « jeudi ».
+- Vénus | Elle a donné « vendredi ».
+= Martis dies : le jour de Mars.
+
+? 2 chiffres | Quel mois porte le nom de Jules César ?
++ juillet
+- août | Il porte le nom d’Auguste.
+- mars | Il porte le nom du dieu Mars.
+- janvier | Il vient du dieu Janus.
+= Julius a donné « juillet ».
+
+? 2 journee | Où les Romains allaient-ils se baigner ?
++ aux thermes
+- au cirque | On y voyait des courses de chars.
+- au Sénat | On y débattait.
+- au temple | On y honorait les dieux.
+= C’était aussi un lieu de rencontre.
+
+? 3 pieges | Jules César fut-il empereur ?
++ non, il fut dictateur ; le premier empereur est Auguste
+- oui, le premier | C’est l’erreur habituelle.
+- oui, le dernier | L’Empire commence après lui.
+- non, il fut roi | Les rois avaient disparu depuis longtemps.
+= Auguste règne à partir de 27 avant J.-C.
+
+? 3 chiffres | Quel nombre est écrit MCMLX ?
+N 1960
+= M = 1 000, CM = 900, LX = 60 : l’année de l’indépendance.

@@ -1,0 +1,559 @@
+# Quiz de la page simulation/ – Quatrième, grec. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-grec
+@classe Quatrième
+@matiere Grec
+
+@chapitre alphabet | L’alphabet grec | fiches/quatrieme-grec/alphabet.html | fiches/quatrieme-grec/alphabet.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion lettres | Les lettres | Les 24 lettres
+@notion diphtongues | Les diphtongues | 1. Diphtongues et particularités
+@notion connus | Lire des mots connus | 2. Lire des mots connus
+@notion racines | Les racines | 3. Les racines grecques en français
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Combien de lettres a l’alphabet grec ?
+N 24
+= D’alpha à oméga.
+
+? 1 lettres | Quelle est la première lettre de l’alphabet grec ?
++ alpha
+- bêta | C’est la deuxième.
+- oméga | C’est la dernière.
+- gamma | C’est la troisième.
+= Alpha + bêta ont donné « alphabet ».
+
+? 1 lettres | Comment s’appelle la lettre π ?
++ pi
+- psi | C’est ψ.
+- phi | C’est φ.
+- rhô | C’est ρ.
+= On la connaît en mathématiques.
+
+? 1 connus | Que veut dire θέατρον ?
++ théâtre
+- terre | C’est γῆ.
+- dieu | C’est θεός.
+- héros | C’est ἥρως.
+= On le lit « théatron ».
+
+? 2 pieges | Quel son fait la lettre ρ ?
++ r
+- p | C’est π.
+- b | C’est β.
+- d | C’est δ.
+= Elle ressemble au p français, mais c’est un r.
+
+? 2 pieges | Quel son fait la lettre ν ?
++ n
+- v | C’est le piège : ν est un n.
+- u | C’est υ.
+- b | C’est β.
+= Nu.
+
+? 2 retenir | Quand écrit-on le sigma ς ?
++ à la fin d’un mot
+- au début | On écrit σ.
+- au milieu | On écrit σ.
+- jamais | On le voit dans λόγος.
+= Σ, σ, ς : une seule lettre.
+
+? 2 diphtongues | Comment se lit ου ?
++ « ou »
+- « o-u » séparés | C’est un seul son.
+- « eu » | C’est « ou ».
+- « oï » | C’est οι.
+= Comme en français.
+
+? 2 racines | Que veut dire βίος ?
++ vie
+- temps | C’est χρόνος.
+- peuple | C’est δῆμος.
+- homme | C’est ἄνθρωπος.
+= Il a donné « biologie ».
+
+? 2 racines | De quel mot grec vient « chronologie » ?
++ χρόνος, le temps
+- πόλις, la cité | Il a donné « politique ».
+- μέτρον, la mesure | Il a donné « thermomètre ».
+- φίλος, l’ami | Il a donné « philosophie ».
+= Chronos + logos.
+
+? 3 pieges | Comment se lit ἵππος ?
++ « hippos »
+- « ippos » | L’esprit rude se lit h.
+- « innos » | π est un p.
+- « hinnos » | π est un p.
+= L’esprit rude ( ῾ ) se lit h.
+
+? 3 retenir | En grec, que marque le signe « ; » à la fin d’une phrase ?
++ une question
+- une pause | C’est « · ».
+- une exclamation | C’est une question.
+- la fin du livre | C’est une question.
+= Il correspond à notre « ? ».
+
+@chapitre noms | L’article et les noms | fiches/quatrieme-grec/article-noms.html | fiches/quatrieme-grec/article-noms.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion article | L’article | 1. L’article
+@notion noms | Les noms | 2. Les noms
+@notion mots | Le vocabulaire | 3. Vocabulaire
+@notion traduire | Traduire | 4. Traduire
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 mots | Que veut dire ὁ φίλος ?
++ l’ami
+- le dieu | C’est ὁ θεός.
+- l’esclave | C’est ὁ δοῦλος.
+- le cheval | C’est ὁ ἵππος.
+= Il est dans « philosophie » et « philanthrope ».
+
+? 1 mots | Que veut dire ὁ θεός ?
++ le dieu
+- l’homme | C’est ὁ ἄνθρωπος.
+- la mer | C’est ἡ θάλαττα.
+- le travail | C’est τὸ ἔργον.
+= Il a donné « théologie ».
+
+? 1 article | Quel article accompagne un nom masculin sujet au singulier ?
++ ὁ
+- ἡ | C’est le féminin.
+- τό | C’est le neutre.
+- οἱ | C’est le masculin pluriel.
+= ὁ λόγος.
+
+? 1 retenir | Combien de cas a le grec ?
+N 5
+= Il n’a pas d’ablatif, à la différence du latin.
+
+? 2 noms | Quel est l’accusatif singulier de λόγος ?
++ λόγον
+- λόγου | C’est le génitif.
+- λόγῳ | C’est le datif.
+- λόγους | C’est l’accusatif pluriel.
+= -ον au singulier.
+
+? 2 noms | Quel est le nominatif pluriel de δῶρον ?
++ δῶρα
+- δῶροι | C’est un neutre.
+- δώρων | C’est le génitif pluriel.
+- δῶρον | C’est le singulier.
+= Neutre pluriel en -α.
+
+? 2 noms | Quel est le génitif singulier de λόγος ?
++ λόγου
+- λόγον | C’est l’accusatif.
+- λόγε | C’est le vocatif.
+- λόγοι | C’est le nominatif pluriel.
+= « de la parole ».
+
+? 2 retenir | Le grec a-t-il un article indéfini (un, une) ?
++ non
+- oui, ὁ | C’est l’article défini.
+- oui, εἷς toujours | Ce mot veut dire « un seul ».
+- oui, τό | C’est l’article défini neutre.
+= ἵππος, sans article : « un cheval ».
+
+? 2 article | Complétez : « … κεφαλή » (la tête)
++ ἡ
+- ὁ | Le nom est féminin.
+- τό | Le nom est féminin.
+- αἱ | C’est le pluriel.
+= ἡ κεφαλή.
+
+? 2 noms | Que veut dire οἱ ἄνθρωποι ?
++ les hommes, les êtres humains
+- l’homme | C’est ὁ ἄνθρωπος.
+- des femmes | Le mot est différent.
+- de l’homme | C’est τοῦ ἀνθρώπου.
+= Nominatif pluriel en -οι.
+
+? 3 traduire | Que veut dire ὁ ἵππος τοῦ φίλου ?
++ le cheval de l’ami
+- l’ami du cheval | Le génitif est τοῦ φίλου.
+- le cheval et l’ami | Il n’y a pas de καί.
+- le cheval voit l’ami | Il n’y a pas de verbe.
+= Le génitif indique le possesseur.
+
+? 3 pieges | Τὰ παιδία τρέχει. Pourquoi le verbe est-il au singulier ?
++ le sujet est un neutre pluriel
+- il n’y a qu’un enfant | « Τὰ παιδία » : les enfants.
+- c’est une faute | C’est la règle en grec.
+- le verbe est au passé | Il est au présent.
+= Les enfants courent.
+
+@chapitre verbe | Le verbe | fiches/quatrieme-grec/verbe.html | fiches/quatrieme-grec/verbe.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion conjuguer | Les conjugaisons | 1. Les conjugaisons
+@notion utiles | Verbes utiles | 2. Verbes utiles
+@notion augment | L’augment | 3. L’augment
+@notion prepositions | Les prépositions | 4. Prépositions
+@notion version | Version | 5. Version
+
+? 1 utiles | Que veut dire γράφω ?
++ j’écris
+- je parle | C’est λέγω.
+- j’ai | C’est ἔχω.
+- je cours | C’est τρέχω.
+= Il a donné « graphique ».
+
+? 1 conjuguer | Que veut dire εἰμί ?
++ je suis
+- tu es | C’est εἶ.
+- il est | C’est ἐστί.
+- nous sommes | C’est ἐσμέν.
+= Verbe être.
+
+? 1 conjuguer | Quelle est la terminaison de « je » dans λύω ?
++ -ω
+- -εις | C’est « tu ».
+- -ει | C’est « il ».
+- -ομεν | C’est « nous ».
+= Λύω, λύεις, λύει.
+
+? 1 utiles | Que veut dire ἔχω ?
++ j’ai
+- je suis | C’est εἰμί.
+- j’entends | C’est ἀκούω.
+- je porte | C’est φέρω.
+= Verbe avoir.
+
+? 2 conjuguer | Que veut dire λέγομεν ?
++ nous disons
+- vous dites | C’est λέγετε.
+- ils disent | C’est λέγουσι(ν).
+- je dis | C’est λέγω.
+= -ομεν : nous.
+
+? 2 conjuguer | Que veut dire ἐστίν ?
++ il est, elle est
+- ils sont | C’est εἰσίν.
+- vous êtes | C’est ἐστέ.
+- il était | C’est ἦν.
+= 3e personne du singulier.
+
+? 2 augment | Quel est l’imparfait de γράφω (je) ?
++ ἔγραφον
+- γράφον | Il manque l’augment.
+- ἔγραψα | C’est l’aoriste.
+- γράφομεν | C’est « nous écrivons ».
+= Augment ἐ- + radical + -ον.
+
+? 2 retenir | Quelle négation met-on devant une voyelle à esprit doux ?
++ οὐκ
+- οὐ | C’est devant une consonne.
+- οὐχ | C’est devant un esprit rude.
+- μήν | Ce mot veut dire « mois » ou « certes ».
+= Οὐκ ἀκούω : je n’entends pas.
+
+? 2 prepositions | Que veut dire ἐν τῇ ἀγορᾷ ?
++ sur la place publique
+- vers la place publique | C’est εἰς τὴν ἀγοράν.
+- hors de la place | C’est ἐκ τῆς ἀγορᾶς.
+- avec la place | C’est μετά.
+= Ἐν + datif : on y est.
+
+? 2 prepositions | Quelle préposition indique que l’on va dans un lieu ?
++ εἰς
+- ἐν | On y est déjà.
+- ἐκ | On en sort.
+- διά | On le traverse.
+= Εἰς + accusatif.
+
+? 3 version | Ὁ διδάσκαλος τὰ παιδία παιδεύει. Qui éduque ?
++ le maître
+- les enfants | Τὰ παιδία est ici le COD.
+- le père | Διδάσκαλος : le maître.
+- nous | Le verbe est à la 3e personne.
+= Le maître éduque les enfants.
+
+? 3 conjuguer | Ἔλυον peut vouloir dire :
++ je déliais ou ils déliaient
+- seulement je déliais | La forme est la même pour « ils ».
+- je délie | Il y a un augment : c’est du passé.
+- nous déliions | C’est ἐλύομεν.
+= Le contexte décide.
+
+@chapitre adjectifs | Adjectifs et pronoms | fiches/quatrieme-grec/adjectifs-pronoms.html | fiches/quatrieme-grec/adjectifs-pronoms.html#entrainement | 
+@notion adjectifs | Les adjectifs | 1. Les adjectifs
+@notion pronoms | Les pronoms | 2. Les pronoms personnels
+@notion questions | Les questions | 4. Poser des questions
+@notion maximes | Les maximes | 5. Maximes
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 adjectifs | Que veut dire καλός ?
++ beau
+- petit | C’est μικρός.
+- mauvais | C’est κακός.
+- libre | C’est ἐλεύθερος.
+= Il a donné « calligraphie ».
+
+? 1 pronoms | Que veut dire ἐγώ ?
++ je, moi
+- tu, toi | C’est σύ.
+- nous | C’est ἡμεῖς.
+- vous | C’est ὑμεῖς.
+= Comme le latin « ego ».
+
+? 1 questions | Que veut dire ποῦ ; ?
++ où ?
+- qui ? | C’est τίς ;
+- quand ? | C’est πότε ;
+- comment ? | C’est πῶς ;
+= Le signe « ; » marque la question.
+
+? 1 maximes | Qui aurait crié εὕρηκα (« j’ai trouvé ») ?
++ Archimède
+- Homère | C’est un poète.
+- Ésope | C’est un fabuliste.
+- Périclès | C’est un homme politique.
+= On dit encore « Eurêka ! ».
+
+? 2 adjectifs | Mettez au féminin : σοφός (sage).
++ σοφή
+- σοφόν | C’est le neutre.
+- σοφοί | C’est le masculin pluriel.
+- σοφοῦ | C’est un génitif.
+= -ος, -η, -ον.
+
+? 2 adjectifs | Quel est le féminin de μικρός ?
++ μικρά
+- μικρή | Après ρ, on a -ά.
+- μικρόν | C’est le neutre.
+- μικροί | C’est le pluriel.
+= Après ε, ι, ρ : féminin en -α.
+
+? 2 maximes | Que veut dire Γνῶθι σεαυτόν ?
++ connais-toi toi-même
+- rien de trop | C’est μηδὲν ἄγαν.
+- tout s’écoule | C’est πάντα ῥεῖ.
+- j’ai trouvé | C’est εὕρηκα.
+= Une maxime du temple de Delphes.
+
+? 2 questions | Que veut dire τίς ; ?
++ qui ?
+- quoi ? | C’est τί ;
+- où ? | C’est ποῦ ;
+- combien ? | C’est πόσος ;
+= Τίς εἶ ; : qui es-tu ?
+
+? 2 pronoms | Que veut dire ἔστι μοι ἵππος ?
++ j’ai un cheval
+- je suis un cheval | Μοι veut dire « à moi ».
+- tu as un cheval | Ce serait σοι.
+- voici mon cheval | C’est la tournure « avoir ».
+= Mot à mot : un cheval est à moi.
+
+? 2 pronoms | Quel est l’accusatif de σύ ?
++ σέ
+- σοί | C’est le datif.
+- σοῦ | C’est le génitif.
+- ἐμέ | C’est « me, moi ».
+= Βλέπω σε : je te regarde.
+
+? 3 pieges | Que veut dire ὁ ἵππος καλός ?
++ le cheval est beau
+- le beau cheval | Ce serait ὁ καλὸς ἵππος.
+- un cheval | Il y a l’article ὁ.
+- les beaux chevaux | C’est un singulier.
+= Hors du groupe article + nom : attribut.
+
+? 3 pieges | Quelle est la différence entre ὁ αὐτὸς ἄνθρωπος et αὐτὸς ὁ ἄνθρωπος ?
++ le même homme / l’homme lui-même
+- l’homme lui-même / le même homme | C’est l’inverse.
+- aucune | La place de l’article change le sens.
+- son homme / cet homme | Ce n’est pas le sens.
+= Entre l’article et le nom : « même ».
+
+@chapitre troisieme | Troisième déclinaison et aoriste | fiches/quatrieme-grec/troisieme-declinaison.html | fiches/quatrieme-grec/troisieme-declinaison.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion modeles | Les modèles | La 3e déclinaison
+@notion aoriste | L’aoriste | 1. L’aoriste
+@notion version | La fable du renard | 2. Version
+@notion esope | Ésope | 3. Ésope
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 modeles | Que veut dire ὁ πατήρ ?
++ le père
+- la mère | C’est ἡ μήτηρ.
+- l’enfant | C’est ὁ παῖς.
+- le roi | C’est ὁ βασιλεύς.
+= Il ressemble au latin « pater ».
+
+? 1 modeles | Que veut dire ἡ πόλις ?
++ la cité
+- la femme | C’est ἡ γυνή.
+- le corps | C’est τὸ σῶμα.
+- le nom | C’est τὸ ὄνομα.
+= Il a donné « politique » et « métropole ».
+
+? 1 esope | Qui était Ésope ?
++ un auteur de fables
+- un roi | Il fut peut-être esclave.
+- un général | Il racontait des fables.
+- un dieu | C’était un homme.
+= La Fontaine s’en est inspiré.
+
+? 1 version | Dans la fable, que voit le renard ?
++ des raisins
+- un fromage | C’est la fable du corbeau.
+- un lion | C’est une autre fable.
+- un puits | C’est une autre fable.
+= Il ne peut pas les attraper.
+
+? 2 retenir | Quelle est la terminaison du génitif singulier de la 3e déclinaison ?
++ -ος
+- -ου | C’est la 2e déclinaison.
+- -ης | C’est la 1re déclinaison.
+- -ων | C’est un génitif pluriel.
+= Παιδός, σώματος.
+
+? 2 modeles | Quel est l’accusatif singulier de παῖς ?
++ παῖδα
+- παῖσον | Le radical est παιδ-.
+- παιδός | C’est le génitif.
+- παῖδες | C’est le nominatif pluriel.
+= Radical + -α.
+
+? 2 modeles | Quel est le nominatif pluriel de σῶμα ?
++ σώματα
+- σῶμαι | C’est un neutre en -ματα.
+- σώματος | C’est le génitif singulier.
+- σώμασι | C’est le datif pluriel.
+= Les corps.
+
+? 2 aoriste | Quel est l’aoriste de λύω (je) ?
++ ἔλυσα
+- ἔλυον | C’est l’imparfait.
+- λύσα | Il manque l’augment.
+- λύομεν | C’est le présent, « nous ».
+= Augment + radical + -σα.
+
+? 2 aoriste | Quel est l’aoriste de γράφω (je) ?
++ ἔγραψα
+- ἔγραφσα | φ + σ s’écrit ψ.
+- ἔγραφον | C’est l’imparfait.
+- γράφω | C’est le présent.
+= J’écrivis.
+
+? 2 aoriste | Que veut dire εἶπεν ?
++ il dit (passé)
+- il voit | C’est ὁρᾷ.
+- il dira | C’est un passé.
+- il est | C’est ἐστίν.
+= Aoriste de λέγω.
+
+? 3 version | Pourquoi le renard dit-il que les raisins sont verts ?
++ parce qu’il ne peut pas les atteindre
+- parce qu’il les a goûtés | Il ne les a pas eus.
+- parce qu’il aime le vert | Il cherche une excuse.
+- parce qu’il fait nuit | La fable ne le dit pas.
+= On méprise parfois ce que l’on n’a pas.
+
+? 3 pieges | On cherche ἀνδρί dans le dictionnaire. À quel mot faut-il aller ?
++ ἀνήρ
+- ἀνδρί | C’est un datif, pas l’entrée du dictionnaire.
+- ἀνδρός | C’est un génitif.
+- ἄνθρωπος | C’est un autre mot.
+= Ἀνήρ, ἀνδρός : homme.
+
+@chapitre civilisation | La Grèce antique | fiches/quatrieme-grec/civilisation.html | fiches/quatrieme-grec/civilisation.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion democratie | La démocratie | 1. La démocratie athénienne
+@notion dieux | Les dieux | 2. Les dieux
+@notion heros | Les héros | 3. Les héros
+@notion savants | Les savants | 4. Savants et penseurs
+@notion theatre | Le théâtre | 5. Le théâtre
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 dieux | Qui est le roi des dieux grecs ?
++ Zeus
+- Poséidon | C’est le dieu de la mer.
+- Arès | C’est le dieu de la guerre.
+- Hermès | C’est le messager.
+= Il tient la foudre.
+
+? 1 dieux | De quoi Poséidon est-il le dieu ?
++ de la mer
+- du feu | C’est Héphaïstos.
+- de l’amour | C’est Aphrodite.
+- de la chasse | C’est Artémis.
+= Son attribut est le trident.
+
+? 1 heros | Quel héros a accompli douze travaux ?
++ Héraclès
+- Achille | Il combat à Troie.
+- Ulysse | Il voyage en mer.
+- Persée | Il tue Méduse.
+= Les Romains l’appellent Hercule.
+
+? 1 retenir | Dans quelle cité est née la démocratie ?
++ à Athènes
+- à Sparte | C’était une cité de guerriers.
+- à Troie | C’est la ville de la guerre de Troie.
+- à Rome | C’est une autre civilisation.
+= Au Ve siècle avant J.-C., sous Périclès.
+
+? 2 retenir | Que raconte l’Odyssée ?
++ le retour d’Ulysse
+- la fondation de Rome | C’est une autre légende.
+- la vie de Socrate | Platon en parle.
+- les Jeux olympiques | Ce n’est pas le sujet.
+= L’auteur en est, selon la tradition, Homère.
+
+? 2 democratie | Qui pouvait voter à Athènes ?
++ les hommes libres, fils d’Athéniens
+- tous les habitants | Beaucoup étaient exclus.
+- les femmes | Elles n’avaient pas de droits politiques.
+- les esclaves | Ils n’étaient pas citoyens.
+= Environ un dixième des habitants.
+
+? 2 savants | Qui est surnommé « le père de la médecine » ?
++ Hippocrate
+- Euclide | Il était mathématicien.
+- Hérodote | Il était historien.
+- Sophocle | Il écrivait des tragédies.
+= Les médecins connaissent son serment.
+
+? 2 heros | Que veut dire « talon d’Achille » ?
++ un point faible
+- une chaussure | C’est une image.
+- une longue course | C’est une image.
+- une grande force | C’est le contraire.
+= Achille ne pouvait être blessé qu’au talon.
+
+? 2 theatre | Que portaient les acteurs grecs ?
++ des masques
+- des micros | Ils n’existaient pas.
+- des costumes de cirque | Ils portaient des masques.
+- des armures toujours | Ils portaient des masques.
+= On jouait en plein air.
+
+? 2 savants | Laquelle de ces personnes était un philosophe ?
++ Platon
+- Thésée | C’est un héros de légende.
+- Apollon | C’est un dieu.
+- Ulysse | C’est un héros de légende.
+= Il était l’élève de Socrate.
+
+? 3 pieges | La Grèce antique était-elle un seul pays ?
++ non, c’étaient des cités indépendantes
+- oui, avec un roi | Chaque cité se gouvernait.
+- oui, avec Rome pour capitale | Rome est en Italie.
+- non, c’était une île | Il y avait des îles et le continent.
+= Athènes, Sparte, Corinthe, Thèbes…
+
+? 3 democratie | En quoi la démocratie d’Athènes est-elle différente de la nôtre ?
++ femmes, esclaves et étrangers en étaient exclus
+- on n’y votait jamais | L’assemblée votait les lois.
+- un roi décidait seul | Il n’y avait pas de roi.
+- elle avait des partis et des journaux | Ils n’existaient pas.
+= Aujourd’hui, tous les citoyens adultes votent.

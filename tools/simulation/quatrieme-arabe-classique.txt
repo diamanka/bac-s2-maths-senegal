@@ -1,0 +1,559 @@
+# Quiz de la page simulation/ – Quatrième, arabe classique. Questions originales, écrites pour le site.
+# Après toute modification : python3 tools/generer-simulation.py   (contrôle la forme et refuse les erreurs de structure)
+#
+# @chapitre code | titre | fiche | exercices | code du chapitre dans tools/statistiques (sujets de bac proposés en fin de quiz)
+# @notion code | nom affiché | titre exact d'un paragraphe (h2) de la fiche : l'élève y est renvoyé quand il se trompe
+# ? niveau(1 à 3) notion | question
+# + bonne réponse
+# - mauvaise réponse | ce que cette erreur révèle, dit à l'élève
+# N nombre            (à la place des choix : l'élève écrit un nombre ; plusieurs valeurs admises séparées par « ou »)
+# = explication
+@id quatrieme-arabe-classique
+@classe Quatrième
+@matiere Arabe classique
+
+@chapitre phrase | La phrase et les cas | fiches/quatrieme-arabe-classique/phrase-cas.html | fiches/quatrieme-arabe-classique/phrase-cas.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion cas | Les trois cas | 1. Les trois cas
+@notion marques | Marques particulières | 2. Marques particulières
+@notion analyser | Analyser | 3. Analyser (إِعْرَابٌ)
+@notion kana | كَانَ et إِنَّ | 4. كَانَ et إِنَّ
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 cas | Quelle voyelle finale porte le sujet au singulier ?
++ la damma ( ـُ )
+- la fatha ( ـَ ) | C’est celle du complément direct.
+- la kasra ( ـِ ) | Elle vient après une préposition.
+- le soukoun ( ـْ ) | Il marque l’absence de voyelle.
+= حَضَرَ الطَّالِبُ.
+
+? 1 cas | Quelle voyelle finale porte un nom après عَلَى ?
++ la kasra
+- la damma | C’est celle du sujet.
+- la fatha | C’est celle du complément direct.
+- aucune | Le nom prend une marque.
+= عَلَى الطَّالِبِ.
+
+? 1 retenir | Par quoi commence une phrase nominale ?
++ par un nom
+- par un verbe | C’est la phrase verbale.
+- par une préposition toujours | Ce n’est pas la règle.
+- par un point | Ce n’est pas un mot.
+= مُبْتَدَأٌ + خَبَرٌ.
+
+? 1 retenir | Comment appelle-t-on le sujet du verbe ?
++ الْفَاعِلُ
+- الْمَفْعُولُ بِهِ | C’est le complément direct.
+- الْفِعْلُ | C’est le verbe.
+- الْخَبَرُ | C’est l’attribut.
+= Celui qui fait l’action.
+
+? 2 analyser | كَتَبَ التِّلْمِيذُ الدَّرْسَ. Quel est le complément direct ?
++ الدَّرْسَ
+- التِّلْمِيذُ | C’est le sujet : damma.
+- كَتَبَ | C’est le verbe.
+- il n’y en a pas | الدَّرْسَ porte une fatha.
+= L’élève a écrit la leçon.
+
+? 2 marques | Mettez مُعَلِّمُونَ après مِنْ.
++ مُعَلِّمِينَ
+- مُعَلِّمُونَ | Après une préposition, ـُونَ devient ـِينَ.
+- مُعَلِّمَاتٌ | C’est le féminin.
+- مُعَلِّمَانِ | C’est le duel.
+= ـِينَ aux cas نَصْبٌ et جَرٌّ.
+
+? 2 marques | Quel est le duel de طَالِبٌ, comme sujet ?
++ طَالِبَانِ
+- طَالِبَيْنِ | C’est pour les autres cas.
+- طُلَّابٌ | C’est le pluriel.
+- طَالِبُونَ | Ce n’est pas le duel.
+= Deux élèves : ـَانِ.
+
+? 2 kana | Complétez : كَانَ الْجَوُّ ... (beau)
++ جَمِيلًا
+- جَمِيلٌ | Après كَانَ, l’attribut prend -a.
+- جَمِيلٍ | Il n’y a pas de préposition.
+- الْجَمِيلُ | L’attribut est indéterminé.
+= كَانَ : sujet -ou, attribut -a.
+
+? 2 kana | Complétez : إِنَّ ... نُورٌ (le savoir)
++ الْعِلْمَ
+- الْعِلْمُ | Après إِنَّ, le sujet prend -a.
+- الْعِلْمِ | Il n’y a pas de préposition.
+- عِلْمٌ | On parle du savoir en général, avec l’article.
+= إِنَّ : sujet -a, attribut -ou.
+
+? 2 marques | « J’ai vu ton père » : رَأَيْتُ ...
++ أَبَاكَ
+- أَبُوكَ | C’est le sujet.
+- أَبِيكَ | C’est après une préposition.
+- أَبٌ | Il manque « ton ».
+= Les cinq noms changent de lettre.
+
+? 3 pieges | كَانَ الْمُعَلِّمُونَ ... (présents)
++ حَاضِرِينَ
+- حَاضِرُونَ | L’attribut de كَانَ est au نَصْبٌ.
+- حَاضِرًا | Le sujet est au pluriel.
+- حَاضِرَاتٍ | C’est le féminin.
+= Au pluriel, le نَصْبٌ se marque par ي.
+
+? 3 analyser | ضَرَبَ مُوسَى الْكُرَةَ. Quel mot est le sujet ?
++ مُوسَى
+- الْكُرَةَ | Elle porte une fatha : c’est le complément.
+- ضَرَبَ | C’est le verbe.
+- on ne peut pas savoir | La fatha de الْكُرَةَ nous aide.
+= Moussa a frappé le ballon.
+
+@chapitre verbe | Le verbe et ses modes | fiches/quatrieme-arabe-classique/verbe-modes.html | fiches/quatrieme-arabe-classique/verbe-modes.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion modes | Les trois modes | 1. Les trois modes
+@notion imperatif | L’impératif | 2. L’impératif
+@notion malades | Les verbes malades | 3. Les verbes malades
+@notion condition | La condition | 4. La condition
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Comment appelle-t-on le passé ?
++ الْمَاضِي
+- الْمُضَارِعُ | C’est le présent.
+- الْأَمْرُ | C’est l’impératif.
+- الْفَاعِلُ | C’est le sujet.
+= كَتَبَ est un verbe au passé.
+
+? 1 imperatif | Comment dit-on « écris ! » à un garçon ?
++ اُكْتُبْ
+- اُكْتُبِي | C’est pour une fille.
+- اُكْتُبُوا | C’est pour plusieurs personnes.
+- يَكْتُبُ | C’est « il écrit ».
+= Le verbe finit par un soukoun.
+
+? 1 modes | Que veut dire لَمْ يَكْتُبْ ?
++ il n’a pas écrit
+- il n’écrira pas | C’est لَنْ يَكْتُبَ.
+- il écrit | C’est يَكْتُبُ.
+- n’écris pas | C’est لَا تَكْتُبْ.
+= لَمْ donne un sens passé.
+
+? 1 modes | Que veut dire لَنْ يَكْتُبَ ?
++ il n’écrira pas
+- il n’a pas écrit | C’est لَمْ يَكْتُبْ.
+- il n’écrit pas | C’est لَا يَكْتُبُ.
+- il écrira | C’est سَيَكْتُبُ.
+= لَنْ : négation du futur.
+
+? 2 modes | Complétez : أُرِيدُ أَنْ ... (je veux écrire)
++ أَكْتُبَ
+- أَكْتُبُ | Après أَنْ, la fin est -a.
+- أَكْتُبْ | Le soukoun vient après لَمْ.
+- كَتَبْتُ | C’est le passé.
+= أَنْ + نَصْبٌ.
+
+? 2 pieges | Quelle forme est correcte ?
++ لَمْ يَذْهَبْ
+- لَمْ يَذْهَبُ | Après لَمْ, on met un soukoun.
+- لَمْ يَذْهَبَ | La fatha vient après لَنْ.
+- لَمْ ذَهَبَ | لَمْ est suivi du présent.
+= لَمْ + جَزْمٌ.
+
+? 2 malades | Que veut dire قُلْتُ ?
++ j’ai dit
+- il a dit | C’est قَالَ.
+- il dit | C’est يَقُولُ.
+- dis ! | C’est قُلْ.
+= Verbe قَالَ : la lettre du milieu change.
+
+? 2 malades | Quel est le présent de وَصَلَ (il est arrivé) ?
++ يَصِلُ
+- يَوْصِلُ | Le و disparaît au présent.
+- يَصَلُو | Cette forme n’existe pas.
+- وَاصِلٌ | C’est un participe.
+= Première lettre faible.
+
+? 2 condition | Que veut dire مَنْ يَزْرَعْ يَحْصُدْ ?
++ qui sème récolte
+- qui dort mange | يَزْرَعُ : il sème.
+- celui qui part revient | يَزْرَعُ : il sème.
+- sème et récolte ! | Ce n’est pas un ordre.
+= Deux verbes avec soukoun.
+
+? 2 imperatif | Comment dit-on « ouvrez ! » à plusieurs ?
++ اِفْتَحُوا
+- اِفْتَحْ | C’est pour un garçon.
+- اِفْتَحِي | C’est pour une fille.
+- فَتَحُوا | C’est « ils ont ouvert ».
+= Terminaison ـُوا.
+
+? 3 modes | Mettez يَكْتُبُونَ après لَنْ.
++ لَنْ يَكْتُبُوا
+- لَنْ يَكْتُبُونَ | Le ن tombe après لَنْ.
+- لَنْ يَكْتُبَ | C’est le singulier.
+- لَنْ كَتَبُوا | لَنْ est suivi du présent.
+= Les cinq formes perdent leur ن.
+
+? 3 malades | Mettez يَقُولُ après لَمْ.
++ لَمْ يَقُلْ
+- لَمْ يَقُولْ | La lettre faible tombe.
+- لَمْ يَقُولُ | Il faut un soukoun.
+- لَمْ قَالَ | لَمْ est suivi du présent.
+= Il n’a pas dit.
+
+@chapitre complements | Les compléments | fiches/quatrieme-arabe-classique/complements.html | fiches/quatrieme-arabe-classique/complements.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion tableau | Le tableau | 1. Le tableau
+@notion adjectif | L’adjectif et l’annexion | 2. L’adjectif et l’annexion
+@notion exception | L’exception et l’appel | 3. L’exception et l’appel
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 tableau | أَكَلَ الْوَلَدُ تُفَّاحَةً. À quelle question répond تُفَّاحَةً ?
++ quoi ?
+- où ? | Ce n’est pas un lieu.
+- quand ? | Ce n’est pas un moment.
+- pourquoi ? | Ce n’est pas une cause.
+= C’est le complément direct.
+
+? 1 retenir | Quelle question aide à trouver le حَالٌ ?
++ كَيْفَ (comment)
+- مَتَى (quand) | Elle aide à trouver le temps.
+- أَيْنَ (où) | Elle aide à trouver le lieu.
+- لِمَاذَا (pourquoi) | Elle aide à trouver la cause.
+= Il dit dans quel état on est.
+
+? 1 tableau | سَافَرْتُ لَيْلًا. Que précise لَيْلًا ?
++ le temps
+- le lieu | لَيْلًا : de nuit.
+- la cause | لَيْلًا : de nuit.
+- le nombre | لَيْلًا : de nuit.
+= J’ai voyagé de nuit.
+
+? 1 exception | Que veut dire يَا مُحَمَّدُ ?
++ ô Mohamed !
+- Mohamed est là | يَا sert à appeler.
+- sauf Mohamed | C’est إِلَّا مُحَمَّدًا.
+- avec Mohamed | C’est مَعَ مُحَمَّدٍ.
+= يَا : on appelle quelqu’un.
+
+? 2 tableau | رَجَعَ الْوَلَدُ مَسْرُورًا. Quel est le rôle de مَسْرُورًا ?
++ état (حَالٌ)
+- sujet | Le sujet est الْوَلَدُ.
+- complément de lieu | Ce n’est pas un lieu.
+- adjectif accordé | Il n’a pas l’article.
+= Le garçon est rentré joyeux.
+
+? 2 tableau | وَقَفْتُ احْتِرَامًا لِلْمُعَلِّمِ. Que dit احْتِرَامًا ?
++ pourquoi je me suis levé
+- quand je me suis levé | C’est la cause.
+- où je me suis levé | C’est la cause.
+- qui s’est levé | Le sujet est « je ».
+= Par respect pour le maître.
+
+? 2 adjectif | Complétez : قَرَأْتُ كِتَابًا ... (utile)
++ مُفِيدًا
+- مُفِيدٌ | L’adjectif suit le cas du nom.
+- الْمُفِيدَ | Le nom n’a pas d’article.
+- مُفِيدَةً | كِتَابٌ est masculin.
+= Même cas, même genre, sans article.
+
+? 2 adjectif | Que veut dire بَابُ الْمَدْرَسَةِ ?
++ la porte de l’école
+- l’école de la porte | Le premier mot est « porte ».
+- une porte et une école | C’est une annexion.
+- la grande porte | Il n’y a pas d’adjectif.
+= Le second nom est en -i.
+
+? 2 exception | حَضَرَ الطُّلَّابُ إِلَّا وَاحِدًا. Combien manquent ?
+N 1
+= Les élèves sont venus, sauf un.
+
+? 2 adjectif | « Les maîtres de l’école » se dit :
++ مُعَلِّمُو الْمَدْرَسَةِ
+- مُعَلِّمُونَ الْمَدْرَسَةِ | Le ن tombe dans l’annexion.
+- الْمُعَلِّمُونَ الْمَدْرَسَةِ | Pas d’article au premier nom.
+- مُعَلِّمُ الْمَدْرَسَةِ | C’est « le maître », au singulier.
+= Le ن du pluriel tombe.
+
+? 3 pieges | رَأَيْتُ الْوَلَدَ ضَاحِكًا. Que veut dire cette phrase ?
++ j’ai vu le garçon en train de rire
+- j’ai vu le garçon rieur | Ce serait الضَّاحِكَ, avec l’article.
+- le garçon m’a vu rire | Le sujet est « je ».
+- j’ai ri du garçon | Ce n’est pas le verbe.
+= Sans article : c’est l’état.
+
+? 3 tableau | عِشْرُونَ كِتَابًا. Pourquoi كِتَابًا est-il au singulier en -an ?
++ c’est un تَمْيِيزٌ : il précise le nombre
+- c’est le sujet | Il précise le nombre.
+- c’est une erreur | C’est la règle après 20.
+- c’est un adjectif | C’est un nom.
+= Vingt livres.
+
+@chapitre derivation | La dérivation | fiches/quatrieme-arabe-classique/derivation.html | fiches/quatrieme-arabe-classique/derivation.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion formes | Les formes | 1. Les formes les plus utiles
+@notion famille | La famille de ع ل م | 2. Une famille ‎:‎ ع ل م (savoir)
+@notion derives | Les dérivés | 3. Les dérivés
+@notion comparer | Comparer | 4. Comparer
+@notion dico | Le dictionnaire | 5. Chercher dans le dictionnaire
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 retenir | Combien de consonnes a, en général, une racine arabe ?
+N 3
+= Par exemple ك ت ب.
+
+? 1 famille | Que veut dire عِلْمٌ ?
++ science, savoir
+- maître | C’est مُعَلِّمٌ.
+- savant | C’est عَالِمٌ.
+- connu | C’est مَعْلُومٌ.
+= Racine ع ل م.
+
+? 1 derives | Que veut dire كَاتِبٌ ?
++ celui qui écrit
+- ce qui est écrit | C’est مَكْتُوبٌ.
+- un bureau | C’est مَكْتَبٌ.
+- le fait d’écrire | C’est كِتَابَةٌ.
+= Participe actif : فَاعِلٌ.
+
+? 1 derives | Que veut dire مَلْعَبٌ ?
++ terrain de jeu
+- joueur | C’est لَاعِبٌ.
+- jeu | C’est لَعِبٌ.
+- il joue | C’est يَلْعَبُ.
+= Nom de lieu : مَفْعَلٌ.
+
+? 2 derives | Quel est le participe passif de كَتَبَ ?
++ مَكْتُوبٌ
+- كَاتِبٌ | C’est le participe actif.
+- مَكْتَبٌ | C’est le nom de lieu.
+- كِتَابَةٌ | C’est le nom d’action.
+= Schème مَفْعُولٌ.
+
+? 2 pieges | Quelle est la différence entre عَلِمَ et عَلَّمَ ?
++ savoir / enseigner
+- enseigner / savoir | C’est l’inverse.
+- apprendre / oublier | Ce n’est pas le sens.
+- aucune | La chadda change le sens.
+= Forme II : faire savoir.
+
+? 2 famille | Que veut dire تَعَلَّمَ ?
++ apprendre
+- enseigner | C’est عَلَّمَ.
+- savoir | C’est عَلِمَ.
+- informer | C’est أَعْلَمَ.
+= Forme V : تَفَعَّلَ.
+
+? 2 formes | خَرَجَ : sortir. Que veut dire أَخْرَجَ ?
++ faire sortir
+- sortir ensemble | Ce n’est pas la forme IV.
+- demander à sortir | Ce serait la forme X.
+- être sorti | Ce n’est pas le sens.
+= Forme IV : faire faire.
+
+? 2 comparer | Quel est le comparatif de كَبِيرٌ ?
++ أَكْبَرُ
+- كَابِرٌ | Ce n’est pas le comparatif.
+- كُبْرَى | C’est un superlatif féminin.
+- مَكْبُورٌ | Cette forme n’est pas correcte.
+= أَكْبَرُ مِنْ : plus grand que.
+
+? 2 dico | À quelle racine cherche-t-on مَكْتَبَةٌ ?
++ ك ت ب
+- م ك ت | Le م est ajouté.
+- م ك ب | Le م est ajouté.
+- ت ب ة | Le ة est ajouté.
+= On enlève les lettres ajoutées.
+
+? 3 dico | Quelle est la racine de اِسْتِعْمَالٌ (utilisation) ?
++ ع م ل
+- س ت ع | اِسْتـ est ajouté.
+- م ا ل | Le ع fait partie de la racine.
+- س م ل | Le س est ajouté.
+= Forme X de عَمِلَ.
+
+? 3 formes | تَعَاوَنَ veut dire « s’entraider ». Quelle idée porte la forme VI ?
++ une action faite ensemble
+- une action faite de force | Ce n’est pas son sens.
+- une action oubliée | Ce n’est pas son sens.
+- une action au passé seulement | Elle existe à tous les temps.
+= Schème تَفَاعَلَ : réciprocité.
+
+@chapitre rhetorique | Rhétorique et lecture | fiches/quatrieme-arabe-classique/rhetorique-lecture.html | fiches/quatrieme-arabe-classique/rhetorique-lecture.html#entrainement | 
+@notion figures | Les figures | 1. Les figures
+@notion texte | Le lion et la souris | 2. Un texte
+@notion questions | Questions et réponses | 3. Questions et réponses
+@notion ecrire | Écrire | 4. Écrire
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 texte | Que veut dire الْأَسَدُ وَالْفَأْرُ ?
++ le lion et la souris
+- le loup et l’agneau | أَسَدٌ : lion.
+- le lièvre et la tortue | فَأْرٌ : souris.
+- le chat et le chien | أَسَدٌ : lion.
+= Une fable.
+
+? 1 figures | الْعِلْمُ كَالنُّورِ. Quelle est cette figure ?
++ une comparaison
+- une opposition | On ne met pas deux contraires.
+- une rime | Il s’agit d’une image.
+- une question | C’est une affirmation.
+= Le petit mot كَـ veut dire « comme ».
+
+? 1 texte | كَانَ أَسَدٌ نَائِمًا فِي الْغَابَةِ. Que faisait le lion ?
++ il dormait
+- il chassait | نَائِمًا : endormi.
+- il mangeait | نَائِمًا : endormi.
+- il courait | نَائِمًا : endormi.
+= الْغَابَةُ : la forêt.
+
+? 1 ecrire | Quelle expression sert à commencer un récit ?
++ ذَاتَ يَوْمٍ
+- وَفِي النِّهَايَةِ | Elle sert à conclure.
+- لِذَلِكَ | Elle veut dire « c’est pourquoi ».
+- ثُمَّ | Elle veut dire « puis ».
+= « Un jour ».
+
+? 2 figures | اللَّيْلُ وَالنَّهَارُ. Quelle est cette figure ?
++ طِبَاقٌ, une opposition
+- تَشْبِيهٌ, une comparaison | Il n’y a pas de « comme ».
+- كِنَايَةٌ, une métonymie | On dit les choses directement.
+- سَجْعٌ, une prose rimée | L’important est le sens contraire.
+= La nuit et le jour : deux contraires.
+
+? 2 texte | Comment la souris sauve-t-elle le lion ?
++ elle coupe les cordes avec ses dents
+- elle appelle les chasseurs | Ils l’ont pris au piège.
+- elle lui donne à manger | Il est dans un filet.
+- elle creuse un trou | Elle coupe les cordes.
+= قَطَعَ الْحِبَالَ بِأَسْنَانِهِ.
+
+? 2 questions | Quelle est la morale de la fable ?
++ ne méprise personne
+- le plus fort gagne toujours | Ici, le petit sauve le grand.
+- il faut dormir | Ce n’est pas la leçon.
+- la forêt est dangereuse | Ce n’est pas la leçon.
+= لَا تَحْتَقِرْ أَحَدًا.
+
+? 2 figures | ضَحِكَتِ الْأَرْضُ : « la terre a ri ». Que veut dire cette image ?
++ la terre s’est couverte de fleurs
+- la terre a tremblé | L’image est joyeuse.
+- les gens ont ri | L’image parle de la nature.
+- la terre est sèche | C’est le contraire.
+= C’est une métaphore : اِسْتِعَارَةٌ.
+
+? 2 ecrire | Quelle expression sert à donner son avis ?
++ فِي رَأْيِي
+- فِي الْبِدَايَةِ | C’est « au début ».
+- بَعْدَ ذَلِكَ | C’est « après cela ».
+- وَفَجْأَةً | C’est « et soudain ».
+= « À mon avis ».
+
+? 2 questions | لِمَاذَا غَضِبَ الْأَسَدُ؟ Par quoi commence la réponse ?
++ لِأَنَّ
+- فِي | On demande une cause.
+- نَعَمْ | Ce n’est pas une question oui/non.
+- مَتَى | C’est un mot de question.
+= Parce que.
+
+? 3 figures | فُلَانٌ كَثِيرُ الرَّمَادِ : « il a beaucoup de cendres ». Que comprend-on ?
++ il est généreux : il cuisine pour beaucoup d’invités
+- sa maison a brûlé | C’est une image.
+- il est sale | C’est un compliment.
+- il est pauvre | C’est un compliment.
+= C’est une كِنَايَةٌ : on fait deviner l’idée.
+
+? 3 pieges | Vous traduisez une كِنَايَةٌ. Que faut-il ajouter ?
++ une explication du sens caché
+- rien, mot à mot suffit | Le lecteur ne comprendrait pas.
+- un dessin | Une phrase suffit.
+- une rime | Elle ne donne pas le sens.
+= On donne le sens, pas seulement les mots.
+
+@chapitre litterature | La littérature arabe | fiches/quatrieme-arabe-classique/litterature.html | fiches/quatrieme-arabe-classique/litterature.html#entrainement | 
+@notion retenir | L’essentiel | À retenir
+@notion themes | Les thèmes | 1. Les thèmes
+@notion figures | Deux figures | 2. Deux figures
+@notion prose | La prose | 3. La prose
+@notion proverbes | Les proverbes | 4. Proverbes et sagesse
+@notion senegal | Au Sénégal | 5. La langue arabe au Sénégal
+@notion pieges | Les pièges | Pièges à éviter
+
+? 1 prose | Qui raconte les contes des Mille et Une Nuits ?
++ Shéhérazade
+- al-Khansa’ | C’est une poétesse.
+- Antara | C’est un poète guerrier.
+- al-Jahiz | C’est un écrivain.
+= Chaque nuit, elle raconte une histoire.
+
+? 1 themes | Que désigne الْمَدْحُ ?
++ l’éloge
+- la satire | C’est الْهِجَاءُ.
+- l’amour | C’est الْغَزَلُ.
+- le deuil | C’est الرِّثَاءُ.
+= On vante les qualités de quelqu’un.
+
+? 1 figures | Qui était Antara ?
++ un poète et un guerrier
+- un roi d’Égypte | C’était un poète d’Arabie.
+- un marchand | C’était un guerrier.
+- un traducteur | C’était un poète.
+= Il chante son amour pour Abla.
+
+? 1 proverbes | Que veut dire مَنْ جَدَّ وَجَدَ ?
++ qui s’applique trouve
+- qui dort dîne | جَدَّ : s’appliquer.
+- qui part perd | جَدَّ : s’appliquer.
+- le temps passe vite | Ce n’est pas ce proverbe.
+= Un encouragement au travail.
+
+? 2 figures | Pour quoi al-Khansa’ est-elle célèbre ?
++ pour ses poèmes de deuil sur son frère
+- pour ses fables | Elles sont dans Kalila wa Dimna.
+- pour ses contes | Ce sont les Mille et Une Nuits.
+- pour ses cartes | Elle était poétesse.
+= Son frère s’appelait Sakhr.
+
+? 2 prose | De quoi parle Kalila wa Dimna ?
++ de fables d’animaux
+- de batailles | Ce sont des animaux qui parlent.
+- de recettes | Ce sont des fables.
+- de voyages en mer | Ce sont des fables.
+= Elles viennent de l’Inde.
+
+? 2 retenir | Comment sont faits les anciens poèmes arabes ?
++ deux moitiés de vers et une seule rime
+- sans aucune rime | La rime est la même partout.
+- une rime différente à chaque vers | La rime est la même partout.
+- en prose | Ce sont des vers.
+= صَدْرٌ et عَجُزٌ.
+
+? 2 proverbes | الْوَقْتُ كَالسَّيْفِ. À quoi compare-t-on le temps ?
++ à une épée
+- à un livre | سَيْفٌ : épée.
+- à un fleuve | سَيْفٌ : épée.
+- à l’or | سَيْفٌ : épée.
+= Il ne faut pas le perdre.
+
+? 2 senegal | Qu’est-ce que l’ajami ?
++ des langues africaines écrites en lettres arabes
+- une danse | C’est une écriture.
+- un poème égyptien | C’est une écriture.
+- un tapis | C’est une écriture.
+= On écrit ainsi le wolof ou le pulaar.
+
+? 2 senegal | Quel lettré a écrit l’histoire du Fouta en arabe ?
++ Cheikh Moussa Kamara
+- Birago Diop | Il écrivait en français.
+- al-Moutanabbi | C’est un poète du Moyen-Orient.
+- Léopold Sédar Senghor | Il écrivait en français.
+= Son livre : Zuhur al-Basatin.
+
+? 3 pieges | الْجَاهِلِيَّةُ : ce mot désigne :
++ l’époque d’avant l’islam
+- un peuple sans culture | La poésie y était très riche.
+- une ville | C’est une époque.
+- un livre | C’est une époque.
+= Les grands poèmes mu‘allaqat en viennent.
+
+? 3 pieges | Ibn al-Mouqaffa’ a-t-il inventé les fables de Kalila wa Dimna ?
++ non, il les a surtout traduites et adaptées
+- oui, toutes | Elles viennent de l’Inde.
+- oui, avec Antara | Ils n’ont pas vécu à la même époque.
+- non, il les a interdites | Il les a fait connaître.
+= Au VIIIe siècle.
