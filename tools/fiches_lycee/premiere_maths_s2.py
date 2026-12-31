@@ -1950,3 +1950,117 @@ M5['pieges'].append('Confondre |f(x)| (agir sur l’ordonnée) et f(|x|) (agir s
 M1['source'] += ' Repère pour la Terminale : <a href="../../maths/s2/2026_g1_sujet.pdf">Bac sciences 2026, 1er groupe, exercice 1 question 1</a> : factorisation d’un polynôme dans ℂ (prolongement étudié en Terminale, pas au programme de Première).'
 M2['source'] += ' Repère pour la Terminale : <a href="../../maths/s2/2026_g1_sujet.pdf">Bac sciences 2026, 1er groupe, problème C</a> : restriction bijective et représentation de la réciproque.'
 M5['source'] += ' Repère pour la Terminale : <a href="../../maths/s2/2026_g1_sujet.pdf">Bac sciences 2026, 1er groupe, problème B, question 3 et partie C</a> : domaine, valeur absolue et courbe réciproque, avec de nouvelles fonctions au programme de Terminale.'
+
+# Analyse : limites, dérivation et discussion graphique, référentiel Première S2/S4 pp. 42–46.
+def _trou_ou_asymptote():
+    s=svg_open(350,480,'Deux types de discontinuité en 2 : f égale x+3 sauf le point manquant (2;5) ; g égale 1−3/(x−2) avec asymptote verticale x=2 et horizontale y=1',16)
+    # Panneaux sur les mêmes limites en abscisse ; échelles verticales propres et graduées.
+    for top,lab,ymin,ymax in [(12,'A : un point manquant',0,8),(245,'B : une asymptote verticale',-4,6)]:
+        X=lambda x:40+52*(x+1)
+        Y=lambda y:top+195-(y-ymin)*154/(ymax-ymin)
+        s+=txt(175,top+19,lab,'#1d2540')
+        step=2
+        for x in range(-1,5):
+            s+=f'<path d="M{X(x)} {Y(ymin)} V{Y(ymax)}" stroke="#e6edf2"/>'+txt(X(x),Y(ymin)+18,str(x),bold=False)
+        for y in range(ymin,ymax+1,step):
+            s+=f'<path d="M{X(-1)} {Y(y)} H{X(4)}" stroke="#e6edf2"/>'+txt(X(-1)-9,Y(y)+5,str(y),anchor='end',bold=False)
+        s+=f'<path d="M{X(-1)} {Y(0)} H{X(4)+8} M{X(0)} {Y(ymin)} V{Y(ymax)-7}" stroke="#27364e" stroke-width="1.7" fill="none"/>'
+        if top==12:
+            s+=f'<path d="M{X(-1)} {Y(2)} L{X(4)} {Y(7)}" stroke="#126b46" stroke-width="3.3" fill="none"/><circle cx="{X(2)}" cy="{Y(5)}" r="6" fill="#fff" stroke="#126b46" stroke-width="3"/>'+txt(X(2)+12,Y(5)+18,'(2;5)','#126b46',anchor='start')
+        else:
+            s+=f'<path d="M{X(2)} {Y(ymin)} V{Y(ymax)} M{X(-1)} {Y(1)} H{X(4)}" stroke="#a34520" stroke-width="2.1" stroke-dasharray="6 4" fill="none"/>'
+            # Draw only values visible inside the plotted domain.
+            for a,b in [(-1,1.4),(2.6,4)]:
+                points=[]
+                for i in range(121):
+                    x=a+(b-a)*i/120;y=1-3/(x-2)
+                    if ymin<=y<=ymax:points.append(f'{X(x):.1f},{Y(y):.1f}')
+                s+=f'<polyline points="{" ".join(points)}" stroke="#1768ac" stroke-width="3.2" fill="none"/>'
+            s+=txt(X(2)+7,Y(ymax)-8,'x=2','#a34520',anchor='start')+txt(X(3.9),Y(1)-8,'y=1','#a34520',anchor='end')
+        s+=txt(X(4)+16,Y(0)+5,'x')+txt(X(0)+9,Y(ymax)-4,'y')
+    s+='</svg>'
+    return s
+
+add(M6,[('Un trou dans une courbe n’est pas une asymptote',
+    p('Pour f(x)=(x²+x−6)/(x−2), le domaine exclut 2. Comme le numérateur vaut (x−2)(x+3), on a f(x)=x+3 pour x≠2. Les deux limites en 2 valent 5 ; il suffit de poser f(2)=5 pour prolonger la fonction par continuité.')+
+    p('Comparons avec g(x)=(x−5)/(x−2)=1−3/(x−2). Le numérateur vaut −3 en 2 : impossible de supprimer le dénominateur. Quand x approche 2 par la gauche, g tend vers +∞ ; par la droite, g tend vers −∞. La verticale x=2 est une asymptote, non un point manquant. Comme g tend vers 1 en ±∞, y=1 est une asymptote horizontale.')+
+    fig(_trou_ou_asymptote(),'Dans A, le cercle vide signale une valeur absente mais une limite finie ; dans B, les pointillés sont les deux asymptotes. Une factorisation et les signes près du dénominateur permettent de distinguer les situations.')+
+    p('L’étude d’une limite utilise les valeurs voisines ; elle ne suppose pas que la fonction est définie au point. Pour un prolongement continu, il faut et il suffit ici que les limites latérales existent, soient finies et égales.'))],
+    [('Pour x≠−1, soit f(x)=(x²+mx+2)/(x+1). Quelle valeur de m permet une limite finie en −1 ? Donner sa valeur et le prolongement.',
+      'Le numérateur en −1 vaut 3−m. Pour une limite finie, il faut m=3, sinon le quotient diverge près de −1. Avec m=3, x²+3x+2=(x+1)(x+2). Pour x≠−1, f(x)=x+2 et la limite en −1 vaut <b>1</b>. On pose f(−1)=1.'),
+     ('Soit g(x)=3+2/(x+4). Donner le domaine, les limites à gauche et à droite de −4, puis les limites en ±∞ et les asymptotes.',
+      'D=ℝ∖{−4}. Pour x&lt;−4, le dénominateur est négatif et tend vers 0 : limite −∞. Pour x&gt;−4, il est positif : limite +∞. Aux deux infinis, le quotient tend vers 0, donc g tend vers 3. Asymptotes : <b>x=−4</b> et <b>y=3</b>. Aucun prolongement continu réel en −4.')],
+    [],[],['En un zéro du dénominateur, examiner d’abord le numérateur. Si les deux s’annulent, chercher une simplification ; sinon examiner le signe du dénominateur de chaque côté.'])
+
+def _tangente_mouvement():
+    s=svg_open(350,294,'Position du cycliste s(t)=t²+2t de 1 à 4 secondes et tangente y=8t−9 en t=3 : point (3;15) et pente 8 m/s',16)
+    X,Y=lambda t:37+65*(t-1),lambda v:240-7.4*v
+    s+=txt(175,22,'Position et tangente','#1d2540')
+    for t in range(1,5):
+        s+=f'<path d="M{X(t)} {Y(0)} V{Y(26)}" stroke="#e6edf2"/>'+txt(X(t),Y(0)+19,str(t),bold=False)
+    for v in range(0,26,5):
+        s+=f'<path d="M{X(1)} {Y(v)} H{X(4.5)}" stroke="#e6edf2"/>'+txt(X(1)-9,Y(v)+5,str(v),anchor='end',bold=False)
+    s+=f'<path d="M{X(1)} {Y(26)} V{Y(0)} H{X(4.5)+15}" fill="none" stroke="#27364e" stroke-width="1.8"/>'
+    pts=[(1+i/40, (1+i/40)**2+2*(1+i/40)) for i in range(121)]
+    s+='<polyline points="'+' '.join(f'{X(t):.2f},{Y(v):.2f}' for t,v in pts)+'" stroke="#126b46" stroke-width="3.4" fill="none"/>'
+    s+=f'<path d="M{X(1.125)} {Y(0)} L{X(4.25)} {Y(25)}" stroke="#a34520" stroke-width="2.7" stroke-dasharray="7 4" fill="none"/><circle cx="{X(3)}" cy="{Y(15)}" r="5.5" fill="#126b46"/>'+txt(X(3)-9,Y(15)-11,'A(3;15)','#126b46',anchor='end')
+    s+=txt(X(4.49)+8,Y(0)+19,'t (s)',anchor='start')+txt(X(1)+4,Y(26)-6,'s (m)',anchor='start')
+    s+='<path d="M15 277 H40" stroke="#126b46" stroke-width="3"/>'+txt(48,282,'Position','#126b46',anchor='start')+'<path d="M160 277 H188" stroke="#a34520" stroke-width="3" stroke-dasharray="6 4"/>'+txt(196,282,'Tangente','#a34520',anchor='start')+'</svg>'
+    return s
+
+add(M9,[('Du taux de variation à la vitesse instantanée',
+    p('Modèle fictif : la position d’un cycliste sur une ligne est s(t)=t²+2t, en mètres, avec t en secondes. Entre t=2 et t=3, le taux de variation est (s(3)−s(2))/(3−2)=7 m/s : c’est la vitesse moyenne sur une seconde.')+
+    p('La vitesse instantanée à t=3 est le nombre dérivé s′(3). On calcule s′(t)=2t+2, donc s′(3)=8 m/s. La tangente au point A(3;15) a pour équation y=15+8(t−3), soit y=8t−9.')+
+    fig(_tangente_mouvement(),'Le coefficient directeur de la tangente vaut 8 m/s. Les axes étant de grandeurs différentes, la pente doit être lue en unités, non seulement à l’œil.')+
+    p('Près de t=3, la tangente fournit l’approximation s(3+h)≈15+8h. Ainsi pour h=0,1, on obtient 15,8 m ; le modèle exact donne 15,81 m. L’écart 0,01 m vient du terme h². L’approximation n’est pas une égalité valable loin du point.'))],
+    [('Une position fictive est s(t)=2t²+t (m) pour 0≤t≤4 (s). Calculer la vitesse instantanée à t=2, la vitesse moyenne sur [2;3] et une approximation de s(2,05).',
+      's′(t)=4t+1, donc <b>v(2)=9 m/s</b>. s(2)=10, s(3)=21 : vitesse moyenne 11 m/s. Approximation affine : s(2,05)≈10+9×0,05=<b>10,45 m</b>. La valeur exacte est 10,455 m, soit un écart de 0,005 m.'),
+     ('Soit f(x)=x²−1 si x≤1, et a(x−1)+(x−1)² si x&gt;1. Montrer que f est continue en 1, puis déterminer a pour qu’elle soit dérivable et donner la tangente.',
+      'f(1)=0, limite droite 0 : continuité pour tout a. Le taux à gauche tend vers 2 ; le taux à droite est a+(x−1), de limite a. La dérivabilité exige <b>a=2</b>. Alors f′(1)=2 et la tangente est y=2(x−1).')],[],[],['Dans un problème de mouvement, indiquer l’unité du nombre dérivé (m/s si la position est en m et le temps en s). Distinguer vitesse moyenne et instantanée.'])
+M9['pieges'].append('Utiliser l’approximation affine comme une égalité exacte : vérifier la proximité du point de tangence et conserver les unités.')
+
+def _discussion_m():
+    s=svg_open(350,320,'Courbe f(x)=x³−6x²+9x, maximum local (1;4), minimum local (3;0). Horizontale y=2 croise trois fois la courbe',16)
+    X,Y=lambda x:48+60*x,lambda y:214-34*y
+    s+=txt(175,24,'Combien de solutions à f(x)=m ?','#1d2540')
+    for x in range(0,5):
+        s+=f'<path d="M{X(x)} {Y(-1)} V{Y(5)}" stroke="#e6edf2"/>'+txt(X(x),Y(0)+17,str(x),bold=False)
+    for y in range(0,6):
+        s+=f'<path d="M{X(-0.2)} {Y(y)} H{X(4.25)}" stroke="#e6edf2"/>'+txt(X(0)-13,Y(y)+5,str(y) if y else '',anchor='end',bold=False)
+    s+=f'<path d="M{X(-0.2)} {Y(0)} H{X(4.5)} M{X(0)} {Y(-1)} V{Y(5.1)}" fill="none" stroke="#27364e" stroke-width="1.8"/>'
+    s+=f'<path d="M{X(-0.1)} {Y(2)} H{X(4.2)}" stroke="#a34520" stroke-width="2.8" stroke-dasharray="6 4"/>'
+    pts=[]
+    for i in range(301):
+        x=-.09+i*4.18/300;y=x**3-6*x*x+9*x
+        if -1<=y<=5:pts.append(f'{X(x):.2f},{Y(y):.2f}')
+    s+='<polyline points="'+' '.join(pts)+'" stroke="#126b46" stroke-width="3.4" fill="none"/>'
+    for x,y,label,dx,dy in [(1,4,'(1;4)',10,-8),(3,0,'(3;0)',8,28)]:
+        s+=f'<circle cx="{X(x)}" cy="{Y(y)}" r="5" fill="#126b46"/>'+txt(X(x)+dx,Y(y)+dy,label,'#126b46',anchor='start')
+    for x in [2-sqrt(3),2,2+sqrt(3)]:
+        s+=f'<circle cx="{X(x)}" cy="{Y(2)}" r="4.3" fill="#a34520" stroke="#fff" stroke-width="1"/>'
+    s+=txt(X(4.18),Y(2)-9,'m=2','#a34520',anchor='end')+txt(X(4.58),Y(0)+5,'x')+txt(X(0)+8,Y(5.0)-4,'y')
+    s+=txt(175,289,'Trois intersections si 0 &lt; m &lt; 4','#a34520')+txt(175,310,'Sur l’ensemble de la courbe réelle','#1d2540',bold=False)+'</svg>'
+    return s
+
+add(M10,[('Discussion graphique d’une équation à paramètre',
+    p('Pour f(x)=x³−6x²+9x, on a D=ℝ et f′(x)=3(x−1)(x−3). La fonction croît sur ]−∞;1], décroît sur [1;3], puis croît sur [3;+∞[. Les niveaux des deux extremums locaux sont f(1)=4 et f(3)=0. Le terme x³ donne les limites −∞ à gauche et +∞ à droite.')+
+    fig(_discussion_m(),'La droite horizontale d’ordonnée m=2 traverse la courbe trois fois. Les points extrêmes d’ordonnées 0 et 4 déterminent les cas limites.')+
+    p('Une solution distincte de f(x)=m correspond à une intersection de la courbe avec y=m. Lire la totalité de chaque branche monotone, y compris les prolongements hors du dessin.')+
+    table(['Niveau m','Nombre de solutions distinctes'],[['m&lt;0','1'],['m=0','2 (dont x=3 au minimum)'],['0&lt;m&lt;4','3'],['m=4','2 (dont x=1 au maximum)'],['m&gt;4','1']])+
+    p('À m=0 et m=4, la droite est tangente à la courbe en un extremum : une même abscisse ne doit pas être comptée deux fois. Pour vérifier exactement une lecture, on peut résoudre l’équation algébrique lorsque c’est possible.'))],
+    [('Avec f(x)=x³−6x²+9x, déterminer les trois solutions exactes de f(x)=2, puis vérifier le nombre d’intersections.',
+      'x³−6x²+9x−2=(x−2)(x²−4x+1). Le premier facteur donne x=2. Le trinôme a discriminant 12, donc racines 2−√3 et 2+√3. <b>S={2−√3;2;2+√3}</b>. Cela concorde avec les trois intersections prévues lorsque 0&lt;m&lt;4.'),
+     ('Étudier g(x)=x²/(x−1) : domaine, dérivée, variations, asymptotes et résolution de g(x)≤0.',
+      'D=ℝ∖{1}. Dérivée : g′(x)=x(x−2)/(x−1)². g croît sur ]−∞;0] et [2;+∞[, décroît sur [0;1[ et ]1;2]. En 0, g(0)=0 (maximum local) ; en 2, g(2)=4 (minimum local). Le numérateur tend vers 1 en x=1 : limites −∞ à gauche, +∞ à droite, asymptote x=1. Division : g(x)=x+1+1/(x−1), asymptote y=x+1 aux infinis. Pour x&lt;1, le quotient est négatif ou nul ; pour x&gt;1, positif. <b>S=]−∞;1[</b>.')],[],[],['Dans une discussion f(x)=m, tracer les horizontales aux niveaux extrêmes et compter les intersections distinctes sur les branches monotones.'])
+M10['pieges'].append('Confondre nombre de racines distinctes et multiplicité algébrique au point de tangence.')
+
+M6['source'] += ' Repère Terminale : <a href="../../maths/s2/2026_g1_sujet.pdf">Bac sciences 2026, 1er groupe, problème B.2 et B.6–7</a> : continuité, limites et asymptotes avec des fonctions avancées.'
+M9['source'] += ' Repère Terminale : <a href="../../maths/s2/2026_g1_sujet.pdf">Bac sciences 2026, 1er groupe, problème B.4 et B.8–9</a> : dérivées latérales, variations et tangentes.'
+M10['source'] += ' Repère Terminale : <a href="../../maths/s2/2026_g1_sujet.pdf">Bac sciences 2026, 1er groupe, problème B.9–10</a> : tableau de variations et représentation graphique ; la discussion f(x)=m est ici un entraînement propre à Première.'
+
+# Les deux exercices historiques facultatifs et leur section restent à la fin,
+# après tous les exercices du programme (énoncés et corrections inchangés).
+assert 'Complément historique' in M10['sections'][-2][0]
+M10['sections'][-2:] = [M10['sections'][-1], M10['sections'][-2]]
+assert all('Facultatif' in q for q,_ in M10['exercices'][-4:-2])
+M10['exercices'][-4:] = M10['exercices'][-2:] + M10['exercices'][-4:-2]
