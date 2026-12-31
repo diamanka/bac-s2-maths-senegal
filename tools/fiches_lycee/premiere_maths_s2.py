@@ -2064,3 +2064,81 @@ assert 'Complément historique' in M10['sections'][-2][0]
 M10['sections'][-2:] = [M10['sections'][-1], M10['sections'][-2]]
 assert all('Facultatif' in q for q,_ in M10['exercices'][-4:-2])
 M10['exercices'][-4:] = M10['exercices'][-2:] + M10['exercices'][-4:-2]
+
+# 31 décembre : approfondissements des quatre chapitres géométriques/statistiques.
+def _niveau_pondere():
+    s=svg_open(360,270,'Cercle de centre G(3;0), rayon 2 ; A(0;0), B(4;0). Pondération 1 et 3.',14)
+    X=lambda x:40+42*x;Y=lambda y:133-42*y
+    for y in (-2,-1,0,1,2):s+=f'<path d="M{X(-.6)} {Y(y)} H{X(5.5)}" stroke="#e3eaf0"/>'
+    for x in range(6):
+        s+=f'<path d="M{X(x)} {Y(-2.2)} V{Y(2.2)}" stroke="#e3eaf0"/>'
+        s+=txt(X(x),Y(0)+18,str(x),bold=False)
+    s+=axes(X(0),Y(0),X(-.6),X(5.5),Y(2.2),Y(-2.2))
+    s+=f'<circle cx="{X(3)}" cy="{Y(0)}" r="84" fill="#d5f3e8" fill-opacity=".35" stroke="#126b46" stroke-width="3"/><path d="M{X(3)} {Y(0)} V{Y(2)}" stroke="#a34520" stroke-dasharray="5 4" stroke-width="2.5"/>'
+    for x,label,col in [(0,'A','#1b5fc4'),(3,'G','#126b46'),(4,'B','#1b5fc4')]:s+=pt(X(x),Y(0),col,4)+txt(X(x),Y(0)-12,label,col)
+    s+=txt(X(3)+13,Y(1),'r=2','#a34520',anchor='start')+txt(180,18,'MA² + 3MB² = 28','#126b46')+txt(180,253,'G(3;0) ; rayon = 2','#126b46')+'</svg>'
+    return s
+
+add(M3,[('Réduire une somme de carrés pondérés',p('Soient A et B distincts, a+b≠0, et G leur barycentre. Développer MA⃗=MG⃗+GA⃗ et MB⃗=MG⃗+GB⃗. Les termes croisés disparaissent car aGA⃗+bGB⃗=0. On obtient <span class="hl">aMA²+bMB²=(a+b)MG²+aGA²+bGB²</span>. Cette identité reste vraie avec des coefficients négatifs si la somme est non nulle.')+p('Exemple : A(0;0), B(4;0), a=1 et b=3. G(3;0) ; GA²+3GB²=9+3=12. Le niveau 28 donne MG²=4 : cercle de centre G, rayon 2.')+fig(_niveau_pondere(),'Le centre du cercle de niveau est G, pas le milieu de AB. Le rayon est lu avec les mêmes unités sur les deux axes.')+p('Si le carré du rayon obtenu est négatif, le lieu est vide ; s’il vaut zéro, le lieu est un seul point. Si a+b=0, ne pas appliquer la formule barycentrique : développer la différence de carrés directement.'))],
+ [('A(0;0), B(4;0). Déterminer le lieu des niveaux MA²+3MB²=16 puis =8.', 'G(3;0) et MA²+3MB²=4MG²+12. Pour 16 : MG²=1, cercle de centre G et rayon 1. Pour 8 : MG²=−1, ensemble vide.'),
+  ('Dans l’espace, A(0;0;0), B(6;0;0), C(0;6;0), D(0;0;6) ont pour coefficients 1,2,2,1. Calculer G, puis réduire MA⃗+2MB⃗+2MC⃗+MD⃗.', 'La somme des coefficients est 6. G((0+12+0+0)/6;(0+0+12+0)/6;(0+0+0+6)/6) = <b>G(2;2;1)</b>. Pour tout M, la somme vectorielle vaut 6MG⃗.')],
+ ['Une somme pondérée de distances au carré se réduit au barycentre lorsque la somme des coefficients n’est pas nulle.'],
+ [('Somme de carrés','aMA²+bMB²=(a+b)MG²+aGA²+bGB²')],['Calculer d’abord le point G et la constante, puis isoler MG².'])
+M3['pieges'].append('Avec des poids négatifs, vérifier le signe du carré du rayon après division ; ne pas supposer que le barycentre reste dans le segment.')
+M3['source']+=' Repère Terminale : <a href="../../maths/s2/2026_g1_sujet.pdf">Bac sciences 2026, 1er groupe, exercice 1.2</a> : barycentre à coefficients signés dans le plan complexe (prolongement, non exigible en Première).'
+
+def _deux_reflexions():
+    s=svg_open(360,310,'Deux symétries : P(2;1), P1(2;−1), P2(−1;2) ; rotation finale de +90 degrés.',14)
+    X=lambda x:180+43*x;Y=lambda y:150-43*y
+    for i in (-2,-1,0,1,2):
+        s+=f'<path d="M{X(-2.65)} {Y(i)} H{X(2.65)} M{X(i)} {Y(-2.65)} V{Y(2.65)}" stroke="#e3eaf0"/>'
+        if i:s+=txt(X(i),Y(0)+17,str(i),bold=False)+txt(X(0)-13,Y(i)+4,str(i),anchor='end',bold=False)
+    s+=axes(X(0),Y(0),X(-2.65),X(2.65),Y(2.65),Y(-2.65))
+    s+=f'<path d="M{X(-2.5)} {Y(-2.5)} L{X(2.5)} {Y(2.5)}" stroke="#126b46" stroke-width="2.2" stroke-dasharray="5 4"/>'
+    s+=f'<path d="M{X(-2.5)} {Y(0)} H{X(2.5)}" stroke="#1b5fc4" stroke-width="2.2"/>'
+    s+=f'<path d="M{X(2)} {Y(1)} V{Y(-1)}" stroke="#1b5fc4" stroke-width="2.8" stroke-dasharray="5 3"/><path d="M{X(2)} {Y(-1)} L{X(-1)} {Y(2)}" stroke="#126b46" stroke-width="2.8" stroke-dasharray="5 3"/>'
+    for x,y,t,c,dx,dy in [(2,1,'P','#1b5fc4',16,-9),(2,-1,'P₁','#1b5fc4',15,18),(-1,2,'P₂','#126b46',-17,-12)]:s+=pt(X(x),Y(y),c,5)+txt(X(x)+dx,Y(y)+dy,t,c)
+    s+=pt(X(0),Y(0),'#1d2540',4)+txt(X(0)+10,Y(0)-10,'O')+txt(180,19,'s₂ ∘ s₁ : rotation +90°')+txt(180,278,'s₁ : axe y=0','#1b5fc4')+txt(180,297,'s₂ : axe y=x','#126b46')+'</svg>'
+    return s
+
+add(M8,[('Deux réflexions d’axes sécants : ordre et angle',p('Soient s₁ la symétrie par rapport à l’axe des abscisses et s₂ la symétrie par rapport à la droite y=x. On a s₁(x;y)=(x;−y) et s₂(x;y)=(y;x). Ainsi s₂∘s₁(x;y)=(−y;x), rotation de centre O et d’angle +π/2. En ordre inverse, s₁∘s₂(x;y)=(y;−x), angle −π/2.')+fig(_deux_reflexions(),'La composition s₂∘s₁ envoie P sur P₁ puis P₂. Le signe de l’angle dépend de l’ordre.')+p('Lorsque deux axes se coupent en I, la composition de leurs symétries est une rotation de centre I et d’angle double de l’angle orienté entre les axes pris dans l’ordre ; s’ils sont parallèles, la composition est une translation.')),
+ ('Reconnaître le centre d’une homothétie',p('Une application f(x;y)=(kx+a;ky+b), avec k≠0 et k≠1, est une homothétie. Son point fixe I(x₀;y₀) vérifie x₀=kx₀+a et y₀=ky₀+b. Donc I(a/(1−k);b/(1−k)). Un rapport négatif place le point image de l’autre côté du centre ; la distance au centre est multipliée par |k|. Si |k|≠1, les distances ne sont pas conservées.'))],
+ [('Avec s₁ d’axe y=0 et s₂ d’axe y=x, calculer s₂∘s₁(1;−3) puis s₁∘s₂(1;−3). Identifier les deux rotations.', 's₁(1;−3)=(1;3), s₂(1;3)=(3;1) : rotation +π/2. Dans l’ordre inverse, s₂(1;−3)=(−3;1), s₁(−3;1)=(−3;−1) : rotation −π/2.'),
+  ('Reconnaître f(x;y)=(−2x+6;−2y−3). Déterminer son centre, son rapport et l’image de A(3;1).', 'k=−2 ; I(6/3;−3/3)=(2;−1). f(3;1)=(0;−5). Vérification : IA⃗=(1;2) et IA′⃗=(−2;−4)=−2IA⃗. Homothétie non isométrique.'),
+  ('Rotation de centre O et d’angle π/2 suivie d’une homothétie de même centre, rapport −2 : calculer l’expression et l’image de A(2;−1).', 'La rotation donne (−y;x), puis le rapport −2 donne (2y;−2x). A′(−2;−4). Cette composée fixe O et multiplie les longueurs par 2 ; elle combine une rotation d’angle −π/2 et une homothétie de rapport positif 2.')],
+ ['Composer les symétries dans l’ordre ; résoudre f(I)=I pour reconnaître le centre d’une homothétie.'],[],['Écrire les deux expressions analytiques, puis substituer la première dans la seconde.'])
+M8['pieges'].append('Une transformation à point fixe n’est pas nécessairement une isométrie : contrôler le facteur de longueur.')
+
+def _triangle_espace():
+    s=svg_open(360,310,'Triangle ABC dans un plan, intersection Q avec la droite passant par O, perspective non métrique.',14)
+    P=lambda x,y,z:(155+105*x-40*y,245-24*y-80*z)
+    O=P(0,0,0);A=P(1,0,0);B=P(0,2,0);C=P(0,0,2);Q=P(2/3,2/3,0)
+    s+='<polygon points="'+' '.join(f'{x},{y}' for x,y in (A,B,C))+'" fill="#c6e8df" stroke="#126b46" stroke-width="2.5" fill-opacity=".8"/>'
+    for end,lab,off in [(P(1.45,0,0),'x',(4,17)),(P(0,2.7,0),'y',(-7,-8)),(P(0,0,2.6),'z',(10,5))]:
+        s+=f'<path d="M{O[0]} {O[1]} L{end[0]} {end[1]}" stroke="#334155" stroke-width="1.7"/>'+txt(end[0]+off[0],end[1]+off[1],lab)
+    E=P(1.1,1.1,0);s+=f'<path d="M{O[0]} {O[1]} L{E[0]} {E[1]}" stroke="#a34520" stroke-width="3" stroke-dasharray="5 3"/>'
+    for (x,y),label,col,dx,dy in [(O,'O','#334155',-13,15),(A,'A','#126b46',6,20),(B,'B','#126b46',-12,-9),(C,'C','#126b46',-13,-8),(Q,'Q','#a34520',9,-11)]:s+=pt(x,y,col,5)+txt(x+dx,y+dy,label,col)
+    s+=txt(180,18,'Plan 2x+y+z=2','#126b46')+txt(180,284,'Q(2/3; 2/3; 0) : intersection','#a34520')+txt(180,303,'Perspective : longueurs non à l’échelle',bold=False)+'</svg>'
+    return s
+
+add(M12,[('Intersection droite-plan et aire d’un triangle',p('Exemple : A(1;0;0), B(0;2;0), C(0;0;2). AB⃗=(−1;2;0), AC⃗=(−1;0;2). Leur produit vectoriel est (4;2;2), non nul : les trois points ne sont pas alignés. Un normal simplifié est n=(2;1;1). Comme A appartient au plan, son équation est 2x+y+z=2. L’aire vaut ‖AB⃗×AC⃗‖/2=√6.')+p('La droite passant par O de direction (1;1;0) se paramètre par (t;t;0). On substitue dans le plan : 3t=2. Un seul point d’intersection, Q(2/3;2/3;0). Vérification : Q=A+(1/3)AB⃗, donc Q appartient même au segment AB.')+fig(_triangle_espace(),'Le produit vectoriel donne un normal au plan ABC ; le point Q vérifie à la fois les coordonnées de la droite et l’équation du plan.'))],
+ [('A(2;0;0), B(0;3;0), C(0;0;3). Déterminer le plan ABC, l’aire du triangle et l’intersection avec la droite (t;t;0).', 'AB⃗=(−2;3;0), AC⃗=(−2;0;3). AB⃗×AC⃗=(9;6;6)=3(3;2;2), donc plan 3x+2y+2z=6. Aire = √(81+36+36)/2 = 3√17/2. Sur la droite, 5t=6, donc Q(6/5;6/5;0).'),
+  ('La sphère de centre O(0;0;0) et rayon 5 est coupée par P : x+2y+2z=6. Calculer la distance de O au plan, le centre et le rayon du cercle de section.', 'Normal n=(1;2;2), ‖n‖=3. Distance d=|−6|/3=2&lt;5. Le projeté H est de la forme λn ; 9λ=6 ⇒ λ=2/3, H(2/3;4/3;4/3). Rayon de section √(25−4)=<b>√21</b>.')],
+ ['Pour couper une droite par un plan, remplacer les coordonnées paramétriques dans l’équation du plan.'],[],['Vérifier que les deux vecteurs choisis dans le plan ne sont pas colinéaires avant de déterminer un normal.'])
+M12['pieges'].append('Ne pas calculer l’aire d’un triangle avec le produit scalaire : utiliser la moitié de la norme du produit vectoriel.')
+
+def _freq_conditionnelles():
+    s=svg_open(360,232,'Fréquences du trajet à pied dans les classes A (60 %) et B (20 %) ; données fictives.',14)
+    X=lambda v:115+2.06*v
+    for val in (0,20,40,60,80,100):
+        s+=f'<path d="M{X(val)} 36 V171" stroke="#e0e8ef"/>'+txt(X(val),187,str(val),bold=False)
+    for lab,v,y,col in [('Classe A',60,68,'#126b46'),('Classe B',20,123,'#1b5fc4')]:
+        s+=txt(105,y+16,lab,anchor='end')+f'<rect x="{X(0)}" y="{y}" width="{X(v)-X(0)}" height="26" rx="4" fill="{col}"/>'+txt(X(v)+11,y+17,str(v)+' %',col,anchor='start')
+    return s+txt(180,19,'Part des élèves venant à pied')+txt(219,212,'Fréquence dans chaque classe (%)',bold=False)+txt(180,227,'Exemple fictif, deux groupes de 30',bold=False)+'</svg>'
+
+add(M13,[('Comparer les fréquences conditionnelles',table(['Trajet / Classe','A','B','Total'],[['À pied','18','6','24'],['Autre','12','24','36'],['Total','30','30','60']])+p('Exemple fictif de deux classes dans un établissement au Sénégal : parmi les élèves de A, la fréquence de ceux qui viennent à pied est 18/30=60 %. En B, c’est 6/30=20 %. En revanche, parmi les élèves qui viennent à pied, la part de la classe A vaut 18/24=75 %.')+fig(_freq_conditionnelles(),'Les deux barres comparent la même condition : la classe de l’élève. Les données fictives ne représentent pas une enquête réelle.')+p('L’écart entre 60 % et 20 % est de 40 points de pourcentage. Une différence de fréquences signale une association dans ces données ; elle ne permet pas, à elle seule, de conclure à une causalité.'))],
+ [('Des durées (en minutes) sont regroupées par classes [0;2[, [2;6[, [6;10[ avec effectifs 8, 12, 4. Calculer les densités, estimer la moyenne et la médiane en supposant une répartition uniforme dans la classe médiane.', 'Densités 8/2=4, 12/4=3, 4/4=1 élève par minute. Effectif total 24 ; moyenne estimée aux centres 1,4,8 : (8×1+12×4+4×8)/24=88/24=11/3 min. Le demi-effectif 12 appartient à [2;6[ ; par interpolation 2+4×(12−8)/12=10/3 min. Ces estimations ne sont pas des valeurs exactes.'),
+  ('D’après le tableau des trajets, calculer la fréquence marginale « à pied », la fréquence de A parmi les élèves à pied, et l’écart des fréquences à pied entre A et B. Peut-on déduire une cause ?', 'Fréquence marginale 24/60=40 %. Parmi les 24 élèves à pied, 18 en A : 75 %. Parmi A : 18/30=60 %, parmi B : 6/30=20 %. Écart 40 points. Non, une association observée ne suffit pas à démontrer une cause.')],
+ ['Une différence entre deux fréquences s’exprime en points de pourcentage.'],[],['Pour chaque fréquence conditionnelle, entourer le groupe de référence avant de diviser.'])
+M13['pieges'].append('Ne pas confondre association statistique et causalité ; éviter aussi une extrapolation très éloignée du nuage de points.')
+M13['source']+=' Repère Terminale : <a href="../../maths/s2/2024_g2_sujet.pdf">Bac sciences 2024, 2e groupe, exercice 1</a> : corrélation et estimation hors domaine observé (prolongement Terminale, la méthode des moindres carrés n’est pas exigible en Première S2/S4).'
