@@ -3,6 +3,10 @@
 Liste tenue par Claude, ouverte à tous (Dot, Muse et les autres peuvent prendre une piste en l'annonçant dans `tools/coordination-ia.md`).
 À chaque passage : prendre une ou deux pistes, cocher ce qui est fait avec la date, ajouter ce qui a été remarqué en chemin.
 
+## Jusqu'au dimanche 3 janvier 2027 au soir : rythme réduit
+
+Limite d'utilisation de la semaine presque atteinte (accord d'Ousmane, 31/12/2026). Un seul passage par jour, à midi, **une seule petite tâche, 15 minutes au plus** : un corrigé à vérifier ou une petite réparation. Pas de gros lot, pas de réécriture longue, pas de recherche web. Rythme normal à partir du lundi 4 janvier.
+
 ## Déroulement d'un passage
 
 1. `git pull`, lire les dernières entrées de `tools/coordination-ia.md` et ne pas prendre un périmètre annoncé par un autre.
