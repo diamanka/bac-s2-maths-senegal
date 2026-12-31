@@ -283,6 +283,12 @@ def inspect(p):
     sha = hashlib.sha256(raw).hexdigest()
     if sha in CODES_SCANS:
         codes = [CODES_SCANS[sha]]
+    # Code court 2020, imprimé sur les deux pages de la copie web numérique.
+    if p == 'maths/s2/2020_g2_sujet.pdf':
+        assert sha == '4a175257f14c4259d42efa43252f0dd9418f6b5e4278350b8212526cdd054007', p
+        t = subprocess.check_output(['pdftotext', '-layout', p, '-'], text=True)
+        assert len(re.findall(r'20\s+G\s+26\s+B\s+01', t)) == 2, p
+        codes = ['20G26B01']
     return p, sha, codes
 
 def glob_corriges(): return [str(q) for q in Path('corrections').glob('*.html')]
