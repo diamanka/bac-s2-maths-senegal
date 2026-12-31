@@ -135,7 +135,8 @@ function demarrer(d,c,qs){
   garder();aller('#quiz');
 }
 function nombre(t){t=String(t).replace(/[\s\u202f\u00a0]/g,'').replace(/[−–]/g,'-').replace(',','.');var m=/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/.exec(t);return m?m[1]/m[2]:/^[-+]?(\d+(\.\d*)?|\.\d+)$/.test(t)?parseFloat(t):NaN}
-function noter(z,q,ok){if(z.r[q.id]===undefined)return;notes(z.id)[q.id]=[ok?1:0,Date.now()];pointer()}
+/* Une question blanche vaut zéro dans l’épreuve, mais ne change pas la progression. */
+function noter(z,q,ok){var r=z.r[q.id];if(!r||r[1]==null)return;notes(z.id)[q.id]=[ok?1:0,Date.now()];pointer()}
 function passage(c,k,txt){var a=c.notions[k][1];return lienA(txt,'../'+c.fiche+'#:~:text='+encodeURIComponent(a).replace(/-/g,'%2D'))}
 
 function quiz(d){
