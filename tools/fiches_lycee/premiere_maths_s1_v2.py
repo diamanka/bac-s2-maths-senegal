@@ -378,3 +378,78 @@ _plus(c,7,[
    '<p>Premier chiffre : 9 choix (1 à 9). Deuxième : 9 choix parmi tous les chiffres sauf le premier. Troisième : 8 choix distincts des deux précédents. <b>9×9×8=648</b> nombres. On ne compte pas les codes qui commencent par 0.</p>'),
   ('Sans développer toute l’expression (2x−1)⁶, déterminer le coefficient de x⁴ et celui de x³.',
    '<p>Pour x⁴ : C(6;4)×2⁴×(−1)²=15×16=<b>240</b>. Pour x³ : C(6;3)×2³×(−1)³=20×8×(−1)=<b>−160</b>. Le signe dépend des facteurs −1, pas de la seule puissance de x.</p>')])
+
+# 31 décembre 2026 : dernière passe des trois chapitres S1 à moins de dix exercices.
+def _apollonius():
+    X=lambda x:42+43*x;Y=lambda y:126-43*y
+    b=axes(X(0),Y(0),27,335,15,223)
+    for i in range(7):b+=line(X(i),Y(0)-4,X(i),Y(0)+4)+txt(X(i),Y(0)+20,i,'#475569')
+    for y in [-2,-1,1,2]:b+=line(X(0)-4,Y(y),X(0),Y(y))+txt(X(0)-13,Y(y)+4,y,'#475569')
+    b+=f'<circle cx="{X(4)}" cy="{Y(0)}" r="86" fill="#dbeafe" fill-opacity="0.35" stroke="#1d4ed8" stroke-width="2.5"/>'
+    for x,label,col in [(0,'A','#475569'),(3,'B','#b45309'),(4,'G','#1d4ed8'),(6,'M','#b91c1c')]:
+        b+=pt(X(x),Y(0),col,4)+txt(X(x),Y(0)-12,label,col)
+    b+=txt(328,Y(0)-9,'x')+txt(X(0)+13,19,'y')
+    return svg('Cercle du rapport de distances MA/MB égal à 2',b+txt(180,247,'Centre G(4 ; 0), rayon 2','#1d4ed8'),260)
+
+c=S1[2]
+_plus(c,3,[
+    '<b>Rapport de distances :</b> MA/MB=k, M≠B et k&gt;0. Si A≠B, k=1 donne la médiatrice ; pour k≠1, l’ensemble est un cercle.',
+    '<b>Somme des coefficients nulle :</b> 2MA⃗−2MB⃗=2BA⃗, quel que soit M. Il ne faut pas chercher un barycentre lorsque la somme est nulle.'
+],[[dt('Rapport'),hl('MA²=k²MB²')+' avec M≠B et k&gt;0.'],[dt('Chasles'),hl('MA⃗−MB⃗=BA⃗')]],
+ ('Rapport de distances et coefficients qui s’annulent',
+  '<p>Pour A(0;0), B(3;0), déterminer le lieu MA=2MB. Les deux distances étant positives, on peut élever au carré : x²+y²=4[(x−3)²+y²]. Après réduction, x²−8x+y²+12=0, donc (x−4)²+y²=4. C’est le cercle de centre G(4;0) et de rayon 2 ; B n’est pas sur ce cercle. En M(6;0), MA=6 et MB=3 : le rapport est bien 2.</p>'+fig(_apollonius(),'Le point M(6;0) vérifie MA=2MB. Toute la circonférence, et non le disque, vérifie la même égalité.')+'<p>Lorsque la somme de deux poids est nulle, la différence de vecteurs issus du même point M est indépendante de M. Pour des expressions de distances au carré, les termes en x² et y² s’annulent également, et une droite peut apparaître.</p>'),
+ [('Exemple : une ligne de niveau avec coefficients opposés','<p>A(0;0), B(4;0), MA²−MB²=8. On obtient x²+y²−[(x−4)²+y²]=8, donc 8x−16=8. Le lieu est la droite <b>x=3</b>, parallèle à la médiatrice et décalée vers B.</p>')],
+ [('A(−3;0), B(3;0). Déterminer le lieu des M différents de B tels que MA/MB=2, en précisant centre et rayon.',
+   '<p>(x+3)²+y²=4[(x−3)²+y²] donne x²−10x+y²+9=0, soit (x−5)²+y²=16. Le lieu est <b>le cercle de centre (5;0) et de rayon 4</b> ; B ne le vérifie pas. Contrôle : M(9;0) est à 12 unités de A et 6 de B.</p>'),
+  ('A(2;1), B(5;−1). Réduire 3MA⃗−3MB⃗ et déterminer les M pour lesquels MA²−MB²=0.',
+   '<p>Par Chasles, 3MA⃗−3MB⃗=3BA⃗=<b>(−9;6)</b>, constant. Pour les distances égales : (x−2)²+(y−1)²=(x−5)²+(y+1)², donc 6x−4y−21=0. <b>La médiatrice est 6x−4y=21</b> ; elle contient le milieu (7/2;0) et est perpendiculaire à AB⃗(3;−2).</p>')])
+
+
+def _composition_center():
+    X=lambda x:162+40*x;Y=lambda y:190-40*y
+    b=axes(X(0),Y(0),30,335,18,215)
+    for x in [-3,-2,-1,1,2,3,4]:b+=line(X(x),Y(0),X(x),Y(0)+4)+txt(X(x),Y(0)+19,x)
+    for y in [1,2,3,4]:b+=line(X(0)-4,Y(y),X(0),Y(y))+txt(X(0)-11,Y(y)+4,y)
+    b+=line(X(-2),Y(1),X(2),Y(3),'#64748b','d')
+    for x,y,label,col,off in [(-2,1,'C','#475569',-13),(0,2,'M','#1d4ed8',-13),(2,3,'M′','#b91c1c',-13)]:
+        b+=pt(X(x),Y(y),col,4)+txt(X(x)+4,Y(y)+off,label,col)
+    b+=txt(331,Y(0)-8,'x')+txt(X(0)+11,22,'y')
+    return svg('Centre fixe de la composée homothétie puis translation',b+txt(180,241,'CM′ = 2 CM, sur la même demi-droite','#334155'),254)
+
+c=S1[7]
+_plus(c,3,[
+    '<b>Homothétie ou translation :</b> une transformation M↦M′ dont les expressions sont x′=kx+a et y′=ky+b, avec k≠0, est une homothétie si k≠1, une translation si k=1.',
+    '<b>Centre fixe :</b> pour k≠1, résoudre x′=x et y′=y.'
+],[[dt('Centre'),hl('C(a/(1−k) ; b/(1−k))')+' pour k≠1.']],
+ ('Reconnaître une composée de transformations par ses coordonnées',
+  '<p>On applique l’homothétie de centre O et de rapport 2, puis la translation de vecteur (2;−1). On obtient x′=2x+2 et y′=2y−1. Le point fixe C vérifie x=2x+2 et y=2y−1, soit C(−2;1). Pour tout M, CM′⃗=2CM⃗ : la composée est une homothétie de centre C et de rapport 2. La translation change le centre, pas le rapport.</p>'+fig(_composition_center(),'Le point fixe C, M(0;2) et M′(2;3) sont alignés ; CM′=2 CM.')+'<p>Pour k=1, on obtient simplement une translation de vecteur (a;b), éventuellement l’identité si a=b=0. Une homothétie de rapport différent de ±1 n’est pas une isométrie car elle modifie les longueurs.</p>'),
+ [('Exemple : identifier l’inverse','<p>Si x′=3x−4, y′=3y+2, le centre fixe est C(2;−1). L’inverse admet ce même centre et le rapport 1/3 : x=(x′+4)/3, y=(y′−2)/3. La composée des deux donne l’identité.</p>')],
+ [('Soit h l’homothétie de centre O et de rapport 3, puis t la translation de vecteur (−4;6). Identifier t∘h et déterminer l’image du cercle de centre A(0;1), rayon 2.',
+   '<p>t∘h : x′=3x−4 et y′=3y+6. Le point fixe vérifie 2x=4 et 2y=−6 : <b>C(2;−3)</b>. C’est l’homothétie de centre C et de rapport 3. Le centre A devient (−4;9), le rayon devient |3|×2=6. <b>Cercle image de centre (−4;9), rayon 6.</b></p>')])
+
+
+def _primitive_variations():
+    X=lambda x:47+69*x;Y=lambda y:101-34*y
+    b=axes(X(0),Y(0),30,335,17,220)
+    for x in range(5):b+=line(X(x),Y(0),X(x),Y(0)+4)+txt(X(x),Y(0)+18,x)
+    for y in [-3,-2,-1,1]:b+=line(X(0)-4,Y(y),X(0),Y(y))+txt(X(0)-15,Y(y)+4,y)
+    b+=courbe(lambda x:x*x-4*x+1,0,2,X(0),Y(0),69,34,60,'#b91c1c',3)
+    b+=courbe(lambda x:x*x-4*x+1,2,4,X(0),Y(0),69,34,60,'#0f766e',3)
+    b+=pt(X(2),Y(-3),'#1d4ed8',4)+line(X(2),Y(0)+4,X(2),Y(-3)-4,'#64748b','d')
+    b+=txt(X(2)+12,Y(-3)+17,'min. −3','#1d4ed8','start')+txt(325,Y(0)-9,'x')+txt(60,17,'F(x)')
+    return svg('Variations d’une primitive suivant le signe de sa dérivée',b+txt(180,245,'F décroît puis croît, minimum en x=2','#334155'),257)
+
+c=S1[9]
+_plus(c,15,[
+    '<b>Facteur commun :</b> une simplification rationnelle conserve les valeurs interdites du domaine initial ; une limite finie en un point exclu ne définit pas d’asymptote verticale.',
+    '<b>Signe et primitive :</b> si F′=f, c’est le signe de f (et non celui de F) qui détermine les variations de F.'
+],[[dt('Primitive'),hl('F′=f')+' ; f≥0 implique F croissante, f≤0 implique F décroissante sur l’intervalle.']],
+ ('Étudier un point exclu et les variations d’une primitive',
+  '<p>Pour g(x)=(x²−1)/(x−1), le domaine exclut 1. On simplifie g(x)=x+1 pour x≠1 : la courbe est une droite privée de (1;2). La limite en 1 vaut 2, donc x=1 n’est pas une asymptote verticale. Poser g(1)=2 serait un autre objet, le prolongement continu.</p><p>Si f(x)=2x−4, une primitive est F(x)=x²−4x+C. La condition F(0)=1 donne C=1. F′ est négative avant 2 et positive après : F décroît sur ]−∞;2] puis croît sur [2;+∞[. F(2)=−3 est un minimum.</p>'+fig(_primitive_variations(),'Le signe de F′=2x−4 explique le changement de variation en 2. Les points du graphe montrent F(0)=1 et F(2)=−3.')+'<p>Une primitive sur un intervalle se vérifie en dérivant ; une condition initiale fixe ensuite la constante. La notation du calcul intégral n’est pas utilisée ici, conformément au programme de Première (p. 38).</p>'),
+ [('Exemple : primitive trigonométrique avec condition initiale','<p>Si f(x)=5 sin(2x), alors F(x)=−(5/2) cos(2x)+C. Pour F(0)=0, prendre C=5/2. Vérification : F′(x)=5 sin(2x). Cette méthode fonctionne sans calcul intégral.</p>')],
+ [('Soit p(x)=(x²−4)/(x+2). Déterminer son domaine, sa forme simplifiée, sa limite en −2 et dire si la droite x=−2 est une asymptote verticale.',
+   '<p>Le domaine est ℝ privé de −2. Pour x≠−2, p(x)=x−2. La limite en −2 vaut −4 (finie). <b>Aucune asymptote verticale en −2.</b> Sa courbe est la droite y=x−2 sans le point (−2;−4). Un prolongement continu aurait p(−2)=−4.</p>'),
+  ('Soit f(x)=3x²−3. Déterminer la primitive F vérifiant F(0)=2 ; établir ses variations et ses extrema locaux.',
+   '<p>F(x)=x³−3x+C, donc C=2. <b>F(x)=x³−3x+2.</b> F′=3(x−1)(x+1), positive pour x&lt;−1 ou x&gt;1, négative pour −1&lt;x&lt;1. F croît jusqu’à −1, décroît de −1 à 1, puis croît à partir de 1. Maximum local F(−1)=4 et minimum local F(1)=0. Ces extrema ne sont pas globaux sur ℝ.</p>')],
+ 'problème A.2(b), A.3 et B.2 (domaine, limites, variations et tangente)')
+c['source'] += ' Primitives et condition initiale : <a href="https://www.examens-concours.net/curricula/SEN-Maths-1er-S1-et-S3.pdf#page=16">référentiel national 2006, p. 38</a>.'
