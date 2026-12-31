@@ -280,3 +280,101 @@ _plus(c,12,[
   ('Soit u(x)=√(4−(x−1)²). Déterminer son domaine, son maximum et le domaine de v(x)=u(|x|).',
    '<p>Il faut (x−1)²≤4, donc −1≤x≤3. Le radicande est maximal pour x=1 et vaut 4, d’où <b>maximum 2</b>. Pour v, il faut |x|∈[−1;3], c’est-à-dire |x|≤3, donc <b>D(v)=[−3;3]</b>. La fonction v est paire.</p>')],
  'problème A.1–2 (domaine et parité) et B.4 (symétries)')
+
+# 31 décembre 2026 : deuxième approfondissement des chapitres S1 restés à huit activités.
+def _continuity_point():
+    X=lambda x:70+73*x;Y=lambda y:192-55*y
+    b=axes(X(0),Y(0),35,325,20,210)
+    for x in range(4):b+=line(X(x),Y(0),X(x),Y(0)+4)+txt(X(x),Y(0)+18,x)
+    for y in range(1,4):b+=line(X(0)-4,Y(y),X(0),Y(y))+txt(X(0)-12,Y(y)+4,y)
+    b+=line(X(-.45),Y(.55),X(1),Y(2),'#1d4ed8')+line(X(1),Y(2),X(3),Y(0),'#1d4ed8')
+    b+=f'<circle cx="{X(1)}" cy="{Y(2)}" r="5" fill="white" stroke="#1d4ed8" stroke-width="2.5"/>'
+    b+=pt(X(1),Y(0),'#b91c1c',4)+line(X(1),Y(0)+7,X(1),Y(2)+7,'#64748b','d')
+    return svg('Limites égales mais valeur différente',b+txt(X(1)+13,Y(2)-10,'limite 2','#1d4ed8','start')+txt(X(1)+15,Y(0)-10,'f(1)=0','#b91c1c','start')+txt(338,Y(0)+12,'x')+txt(62,18,'y')+txt(180,237,'Cercle vide : valeur non prise','#334155'),247)
+
+c=S1[5]
+_plus(c,13,[
+    '<b>Limite et valeur :</b> la limite en a peut exister même lorsque la valeur f(a) est différente ou inexistante.',
+    '<b>Limites latérales :</b> calculer à gauche et à droite séparément ; si elles sont différentes, il n’y a pas de limite bilatérale.'
+],[[dt('Quotient trigonométrique'),hl('sin(ax)/sin(bx) → a/b')+' quand x→0, angles en radians, b≠0.']],
+ ('Lire une discontinuité et choisir un paramètre',
+  '<p>La continuité en a exige trois informations : une valeur f(a) définie et deux limites latérales finies égales à cette valeur. On peut disposer de deux limites identiques sans être continu. Exemple : f(x)=x+1 pour x&lt;1, f(x)=3−x pour x&gt;1 et f(1)=0. Les deux branches tendent vers 2 mais f(1)=0 ; changer la valeur à 2 donnerait une fonction continue.</p>'+fig(_continuity_point(),'La limite 2 existe au point d’abscisse 1, mais le seul point plein a pour ordonnée 0.')+'<p>Lorsque la formule contient un paramètre, calculer d’abord les limites latérales et imposer leur égalité à la valeur au point. Pour un quotient de sinus près de 0, utiliser une fois la limite sin t/t=1 pour chaque argument.</p>'),
+ [('Exemple : quotient de deux sinus','<p>Pour x voisin de 0, x≠0 : sin(3x)/sin(5x) = (3/5) × (sin(3x)/(3x)) ÷ (sin(5x)/(5x)). Chaque rapport entre parenthèses tend vers 1. La limite est <b>3/5</b>, même si le quotient initial n’est pas défini en 0.</p>')],
+ [('Déterminer les limites à gauche et à droite en 2 de f(x)=1/(x−2). La limite bilatérale existe-t-elle ?',
+   '<p>Pour x&lt;2, le dénominateur est négatif et tend vers 0 : f(x)→−∞. Pour x&gt;2, il est positif et tend vers 0 : f(x)→+∞. <b>Les limites latérales sont différentes ; aucune limite bilatérale</b>. La droite x=2 est une asymptote verticale.</p>'),
+  ('Soit g(x)=(x²−4)/(x−2) pour x&lt;2 et g(x)=ax−1 pour x≥2. Déterminer a pour que g soit continue en 2.',
+   '<p>À gauche, simplifier g(x)=x+2, donc la limite vaut 4. À droite, g(x)→2a−1, valeur aussi prise en 2. Continuité ⇔ 2a−1=4, donc <b>a=5/2</b>. Avec cette valeur, les deux expressions sont continues sur leurs intervalles et se raccordent en 2.</p>')],
+ 'problème A.2(b) (limites aux bornes d’un domaine)')
+
+
+def _negative_sequence():
+    X=lambda n:50+46*n;Y=lambda y:139-24*y
+    b=axes(X(0),Y(0),35,335,15,211)
+    for n in range(7):b+=line(X(n),Y(0),X(n),Y(0)+5)+txt(X(n),216,n)
+    for y in [-2,1,2,3,4]:b+=line(X(0)-5,Y(y),X(0),Y(y))+txt(X(0)-13,Y(y)+4,y)
+    for n in range(7):
+        u=4*(-.5)**n;b+=line(X(n),Y(0),X(n),Y(u),'#94a3b8','d')+pt(X(n),Y(u),'#1d4ed8' if u>=0 else '#b91c1c',4)
+    b+=txt(338,216,'n')+txt(50,15,'uₙ')
+    return svg('Suite géométrique de raison négative',b+txt(180,233,'4 ; −2 ; 1 ; −1/2 ; … → 0','#334155'),245)
+
+c=S1[6]
+_plus(c,11,[
+    '<b>Raison négative :</b> une suite géométrique non nulle de raison q&lt;0 alterne de signe ; si |q|&lt;1 elle converge vers 0 malgré l’absence de monotonie.',
+    '<b>Somme à indices décalés :</b> du terme uₚ au terme u_q inclus, compter q−p+1 termes avant d’appliquer la formule.'
+],[[dt('Terme général'),hl('uₙ=uₚrⁿ⁻ᵖ')+' pour suite géométrique, n≥p.'],[dt('Somme décalée'),hl('S=uₚ(1−rᴺ)/(1−r)')+' avec N nombre de termes, r≠1.']],
+ ('Convergence sans monotonie et somme commençant après u₀',
+  '<p>Une suite croissante majorée converge, mais une suite convergente n’est pas nécessairement monotone. Pour uₙ=4(−1/2)ⁿ, les signes alternent et |uₙ|=4(1/2)ⁿ→0. Les points se rapprochent de l’axe des abscisses, en passant successivement au-dessus et au-dessous.</p>'+fig(_negative_sequence(),'Les points sont discrets : aucune courbe continue n’est nécessaire entre les indices entiers.')+'<p>Pour une somme géométrique commençant à uₚ, factoriser le premier terme uₚ et compter N termes : 1+r+…+rᴺ⁻¹. Si r=1, la somme vaut seulement Nuₚ.</p>'),
+ [('Exemple : somme sur plusieurs rangs','<p>uₙ=3×2ⁿ. Calculer u₃+u₄+u₅+u₆ : premier terme 24, N=6−3+1=4. S=24(2⁴−1)=<b>360</b>. Contrôle direct : 24+48+96+192=360.</p>')],
+ [('On pose vₙ=6(−1/3)ⁿ pour n≥0. Calculer v₀,v₁,v₂,v₃, dire si la suite est monotone et déterminer sa limite.',
+   '<p>v₀=6, v₁=−2, v₂=2/3, v₃=−2/9. Elle diminue puis augmente : non monotone. Comme |vₙ|=6(1/3)ⁿ→0, <b>vₙ→0</b>.</p>'),
+  ('Une suite géométrique wₙ=5×3ⁿ est définie pour n≥0. Calculer w₂+w₃+w₄ sans oublier les bornes.',
+   '<p>Premier terme w₂=45, raison 3, N=4−2+1=3. S=45(1+3+9)=<b>585</b>. Vérification : 45+135+405=585.</p>')])
+
+
+def _area_optimum():
+    X=lambda x:46+11.5*x;Y=lambda y:193-.49*y
+    b=axes(X(0),Y(0),31,335,30,208)
+    for x in [0,6,12,18,24]:b+=line(X(x),Y(0),X(x),Y(0)+4)+txt(X(x),Y(0)+18,x)
+    for y in [0,100,200,288]:b+=line(X(0)-4,Y(y),X(0),Y(y))+txt(X(0)-15,Y(y)+4,y)
+    b+=courbe(lambda x:x*(48-2*x),0,24,X(0),Y(0),11.5,.49,100,'#1d4ed8',3)
+    b+=line(X(12),Y(0),X(12),Y(288),'#b91c1c','d')+line(X(0),Y(288),X(12),Y(288),'#b91c1c','d')+pt(X(12),Y(288),'#b91c1c',4)
+    b+=txt(158,Y(288)-12,'maximum 288 m²','#b91c1c')+txt(68,20,'A (m²)')+txt(310,222,'x (m)')
+    return svg('Aire en fonction de la largeur fictive',b+txt(180,245,'Maximum atteint pour x=12 m','#334155'),255)
+
+c=S1[8]
+_plus(c,14,[
+    '<b>Optimisation :</b> définir la variable et son intervalle admissible avant de dériver ; contrôler les bornes et les extrema intérieurs.',
+    '<b>Composition affine :</b> si h(x)=f(ax+b), alors h′(x)=a f′(ax+b) sur son domaine de dérivabilité.'
+],[[dt('Dérivée trigonométrique'),hl('(cos(ax+b))′=−a sin(ax+b)')+' ; angles en radians.']],
+ ('De la dérivée à un maximum dans une situation concrète',
+  '<p>Pour clôturer un jardin fictif rectangulaire le long d’un mur (trois côtés à clôturer), on dispose de 48 m de clôture. Si x est la largeur perpendiculaire au mur, la longueur vaut 48−2x. Le modèle d’aire A(x)=x(48−2x) s’étudie sur [0;24] (les bornes représentent une aire nulle, pas un vrai jardin). A′(x)=48−4x s’annule en 12, positive avant et négative après : l’aire maximale vaut 288 m².</p>'+fig(_area_optimum(),'Aire de 288 m² au sommet de la parabole ; la largeur correspondante est de 12 m.')+'<p>Dans un calcul de tangente, déterminer d’abord l’ordonnée et le nombre dérivé au point choisi. La règle de la chaîne avec une fonction affine impose le facteur a : dériver cos(ax+b) sans ce facteur donne une pente fausse.</p>'),
+ [('Exemple : tangente à une courbe trigonométrique','<p>f(x)=cos(2x) et a=π/6. f(a)=cos(π/3)=1/2, f′(x)=−2sin(2x), donc f′(a)=−√3. L’équation de la tangente est <b>y=1/2−√3(x−π/6)</b>. Elle passe bien par (π/6;1/2).</p>')],
+ [('Un autre jardin fictif doit être fermé sur trois côtés avec 60 m de clôture ; un mur constitue le quatrième côté. Trouver les dimensions maximisant l’aire.',
+   '<p>x∈[0;30], longueur 60−2x ; A(x)=60x−2x². A′(x)=60−4x s’annule pour x=15 et change de signe de + à −. L’aire vaut 0 aux extrémités, 450 m² au maximum. <b>Largeur 15 m, longueur 30 m, aire 450 m²</b>.</p>'),
+  ('Pour g(x)=cos(3x−π/6), calculer g′(x) puis l’équation de la tangente en a=π/6.',
+   '<p>g′(x)=−3sin(3x−π/6). En a=π/6, l’argument vaut π/3, donc g(a)=1/2 et g′(a)=−3√3/2. <b>y=1/2−(3√3/2)(x−π/6)</b>.</p>')],
+ 'problème A.3 et B.2 (variations et tangente)')
+
+
+def _tree_counts():
+    b=pt(35,111,'#334155',4)
+    for y,l,c,col in [(48,'A','2','#1d4ed8'),(111,'B','3','#0f766e'),(175,'C','1','#b45309')]:
+        b+=line(35,111,125,y,col)+pt(125,y,col,4)+txt(111,y-10,l,col)
+        n=int(c)
+        for j in range(n):
+            yy=y+(j-(n-1)/2)*24;b+=line(125,y,220,yy,col)+pt(220,yy,col,3)+txt(233,yy+5,str(j+1),col,'start')
+        b+=txt(292,y+4,c+' choix',col)
+    return svg('Arbre de choix dépendants',b+txt(180,226,'2 + 3 + 1 = 6 possibilités','#334155'),240)
+
+c=S1[10]
+_plus(c,7,[
+    '<b>Arbre conditionnel :</b> si le nombre de possibilités dépend de la branche choisie, additionner les chemins complets ; ne pas multiplier des comptes différents indistinctement.',
+    '<b>Pascal et binôme :</b> choisir le nombre de facteurs donnant x pour retrouver le coefficient recherché, en gardant les signes des autres facteurs.'
+],[[dt('Coefficient de xᵖ'),hl('C(n;p) aᵖbⁿ⁻ᵖ')+' dans (ax+b)ⁿ.']],
+ ('Arbres à branches inégales et coefficients du binôme',
+  '<p>Un programme fictif propose trois types d’ateliers A, B ou C, respectivement avec 2, 3 et 1 horaires. Un élève choisit un seul type puis un seul horaire. Il y a 2+3+1=6 inscriptions possibles. Multiplier 3 par un nombre d’horaires n’est valable que si chaque type offre le même nombre.</p>'+fig(_tree_counts(),'Chaque feuille est une inscription distincte ; additionner les feuilles des trois branches.')+'<p>Dans (ax+b)ⁿ, choisir p facteurs parmi n dans lesquels on prend ax, et b dans les autres. Le coefficient de xᵖ est donc C(n;p) aᵖbⁿ⁻ᵖ. Avec b négatif, le signe dépend de la parité de n−p.</p>'),
+ [('Exemple : trouver un seul coefficient','<p>Dans (2x−1)⁵, le coefficient de x³ est C(5;3)×2³×(−1)² = 10×8=<b>80</b>. Il est positif car il reste deux facteurs (−1).</p>')],
+ [('Combien de nombres entiers à trois chiffres distincts peut-on former avec les chiffres 0 à 9 ? Aucun zéro en première position.',
+   '<p>Premier chiffre : 9 choix (1 à 9). Deuxième : 9 choix parmi tous les chiffres sauf le premier. Troisième : 8 choix distincts des deux précédents. <b>9×9×8=648</b> nombres. On ne compte pas les codes qui commencent par 0.</p>'),
+  ('Sans développer toute l’expression (2x−1)⁶, déterminer le coefficient de x⁴ et celui de x³.',
+   '<p>Pour x⁴ : C(6;4)×2⁴×(−1)²=15×16=<b>240</b>. Pour x³ : C(6;3)×2³×(−1)³=20×8×(−1)=<b>−160</b>. Le signe dépend des facteurs −1, pas de la seule puissance de x.</p>')])
