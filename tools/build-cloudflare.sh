@@ -50,6 +50,9 @@ if not (out/'404.html').exists():
 # URL publique et métadonnées uniquement dans la copie Cloudflare.
 # Le dépôt, les fichiers de référence et le site GitHub Pages restent intacts.
 import re
+from hashlib import sha256
+# Forcer l'actualisation du catalogue malgré le cache HTTP des navigateurs.
+annales_rev = sha256((out/'annales-ui.js').read_bytes()).hexdigest()[:12]
 legacy = 'https://diamanka.github.io/bac-s2-maths-senegal/'
 public = 'https://annalesdusenegal.com/'
 url_re = re.compile(re.escape(legacy) + r'[^"\'<>\s]*')
@@ -71,7 +74,12 @@ def metadata_tag(match):
     if re.search(r'\brel\s*=\s*["\']canonical["\']|\b(?:property|name)\s*=\s*["\'](?:og:|twitter:)', tag, re.I):
         return url_re.sub(public_url, tag)
     # Les liens propres au site restent sur l'hôte courant, y compris en aperçu.
-    return re.sub(r'(\b(?:href|src)\s*=\s*["\'])' + re.escape(legacy), r'\1/', tag, flags=re.I)
+    tag = re.sub(r'(\b(?:href|src)\s*=\s*["\'])' + re.escape(legacy), r'\1/', tag, flags=re.I)
+    if re.match(r'<script\b', tag, re.I):
+        tag = re.sub(
+            r'(\ssrc\s*=\s*)(["\'])((?!https?:|//)(?:[^"\'<>]*/)?annales-ui\.js)(?:\?v=[^"\'<>]*)?\2',
+            lambda m: f'{m[1]}{m[2]}{m[3]}?v={annales_rev}{m[2]}', tag, flags=re.I)
+    return tag
 
 patched = 0
 for page in out.rglob('*.html'):
@@ -79,7 +87,7 @@ for page in out.rglob('*.html'):
         before = page.read_text(encoding='utf-8')
     except UnicodeDecodeError:
         continue
-    if legacy not in before:
+    if legacy not in before and 'annales-ui.js' not in before:
         continue
     after = re.sub(r'<(?:link|meta|a|img|script|iframe|source)\b[^>]*>', metadata_tag, before, flags=re.I)
     after = re.sub(r'<script\b[^>]*\btype\s*=\s*["\']application/ld\+json["\'][^>]*>.*?</script>', lambda m: url_re.sub(public_url,m.group(0)), after, flags=re.I|re.S)
