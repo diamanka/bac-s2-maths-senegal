@@ -29,6 +29,7 @@ def documents(root):
     s |= {p for p in root.rglob('pages/*') if p.suffix.lower() in IMAGES}
     for d in ('sujets', 'sujets-lecture'):
         s |= {p for p in (root / d).rglob('*') if p.stem[:1] in 'sc' and p.stem[1:].isdigit() and p.suffix.lower() in IMAGES}
+    s |= {p for p in (root / 'documents-externes').rglob('*') if p.suffix.lower() in IMAGES}
     r = root.resolve()
     for p in root.rglob('*.html'):
         for m in re.finditer(r'data-images="([^"]*)"', p.read_text(encoding='utf-8', errors='ignore')):

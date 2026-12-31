@@ -1,13 +1,14 @@
-/* Marque du site sur les corrigés rédigés du collège et des concours : filigrane pâle et mention en bas,
+/* Marque du site sur les fiches, les exercices et les corrigés rédigés du collège et des concours : filigrane pâle et mention en bas,
    gardés à l'impression. Même règle que corrections/document.css pour le bac. Fonctionne aussi dans le lecteur intégré. */
 (function(){
-  if(!/\/(college|concours)\/.*\/corriges\/.+/.test(location.pathname))return;
+  var chemin=location.pathname,cours=/\/(fiches|exercices)\/(.*\/)?[^\/]+$/.test(chemin)&&!/\/(index|statistiques)(\.html)?$/.test(chemin);
+  if(!cours&&!/\/(college|concours)\/.*\/corriges\/.+/.test(chemin))return;
   function poser(){
     var main=document.querySelector('main');if(!main||main.querySelector('.marque-site'))return;
     var st=document.createElement('style');
     st.textContent='main{position:relative}.marque-fond{position:absolute;inset:0;z-index:2;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22560%22%20height=%221100%22%3E%3Cg%20transform=%22rotate%28-28%20280%20550%29%22%20font-family=%22Arial%2Csans-serif%22%20font-weight=%22700%22%20text-anchor=%22middle%22%20fill=%22%234f78b3%22%20fill-opacity=%22.13%22%3E%3Ctext%20x=%22280%22%20y=%22550%22%20font-size=%2240%22%3Eannalesdusenegal.com%3C/text%3E%3Ctext%20x=%22280%22%20y=%22580%22%20font-size=%2220%22%3ECopie%20gratuite%3C/text%3E%3C/g%3E%3C/svg%3E") center top/min(560px,100%) 1100px repeat-y;-webkit-print-color-adjust:exact;print-color-adjust:exact}.marque-site{margin:1.2rem 0 .2rem;text-align:center;font:600 11px/1.3 system-ui,sans-serif;opacity:.75;direction:ltr}';
     document.head.appendChild(st);
-    var p=document.createElement('p');p.className='marque-site';p.textContent=/officiel/i.test(location.pathname)?'Copie gratuite sur annalesdusenegal.com':'Gratuit sur annalesdusenegal.com · Ce corrigé ne doit pas être vendu';
+    var p=document.createElement('p');p.className='marque-site';p.textContent=/officiel/i.test(location.pathname)?'Copie gratuite sur annalesdusenegal.com':cours?'Gratuit sur annalesdusenegal.com · Ne doit pas être vendu':'Gratuit sur annalesdusenegal.com · Ce corrigé ne doit pas être vendu';
     var f=document.createElement('div');f.className='marque-fond';f.setAttribute('aria-hidden','true');
     main.appendChild(p);main.appendChild(f);
   }
