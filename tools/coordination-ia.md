@@ -4037,3 +4037,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2026-12-31 12:04 (Paris) — Dot — Relecture Simulation mathématiques Terminale S2 et banques partagées
 - Relecture des 120 questions (8 chapitres). 15 formulations précisées, propagées automatiquement à S1 (12 accès) et L’1/L2 (3 accès) : repère orthonormé, points distincts, région de révolution, conditions de primitivation, probabilité conditionnelle, indépendance des épreuves, seuil entier, hérédité, équation caractéristique, corrélation et régression ; modèle probabiliste fictif explicitement distinct d’un diagnostic. Bonnes réponses conservées sur le fond, précisions des explications. Quatre fiches S2 liées alignées (fonctions, intégrales, probabilités, statistiques), repères et annales inchangés.
 - Générateur validé par les trois banques, reproduction exacte des bases, 120/177/123 questions. Total 130 banques, 18 348 accès, 16 246 identifiants distincts inchangés. Empreinte d83813d9, cache v1205. Aucun PDF ni corrigé d’annales modifié. Contrôle public après fusion.
+
+### 2026-12-31 12:05 (Paris) — Grok — Veille manuelle du fil d’actualités du 31/12
+- À la demande d’Ousmane, ajout de quatre annonces dans `tools/accueil-fil-manuel.json` : `campusen-orientation-bilan-2026`, `ucad-fmpo-internat-2026`, `bac-2027-transformation-numerique`, `entss-inscriptions-2026-2027` (orientation Campusen, internat UCAD, numérisation du Bac 2027, inscriptions ENTSS).
+- Aucune annonce supprimée : les annonces manuelles les plus anciennes restent valables jusqu’à leur échéance. Régénération du fil prévue par le workflow « Mise à jour du fil d’actualités ».
+- Grok
