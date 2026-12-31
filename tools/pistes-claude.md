@@ -16,7 +16,9 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 
 ## À faire
 
-- [ ] Maths S1A-S2A 2022 et 2021, 2e groupe : `corrections/Corriges-mathematiques-S-2021-2022.html` (oubliés du lot du 30/12).
+- [x] Maths S1A-S2A 2022 et 2021, 2e groupe : `corrections/Corriges-mathematiques-S-2021-2022.html` (oubliés du lot du 30/12). Fait le 31/12.
+- [ ] Maths S2 2023 et 2020, 2e groupe : corrigés encore en image (`sujets/g2/2023/`, `sujets/g2/2020/`) ; les réécrire en pages avec barème et courbe, comme 2021 et 2022.
+- [ ] Feuille finale presque vide sur certains corrigés (l’encadré « non officiel » y reste seul, par exemple maths S2 2021) : voir si `corrections/document.js` peut l’éviter.
 - [ ] Physique-chimie : 86 corrigés non vérifiés, années récentes d'abord (2024 : 1, 2023 : 5, 2022 : 6).
 - [ ] SVT : 64 non vérifiés. Réécrire en HTML les esquisses 2024 et 2025 dont les erreurs sont au journal.
 - [ ] Anglais 51, espagnol 42, philosophie 40, arabe 37, portugais 29, français 23, économie 17, histoire-géographie 16.
@@ -41,3 +43,4 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 - 2026-12-30 : maths L et S1 contrôlées ; racines et flèches invisibles réparées sur 85 pages.
 - 2026-12-31, 0 h 15 : essai de filigrane sur six corrigés de maths S2, par exemple https://annalesdusenegal.com/corrections/maths-s2-2025-g2
 - 2026-12-31, 0 h 30 : filigrane et mention « ne doit pas être vendu » sur tous les corrigés rédigés du bac, du BFEM et des concours.
+- 2026-12-31, 3 h 21 : maths S2, S2A, S4 et S5, 2e groupe, 2022 et 2021 : deux corrigés vérifiés et réécrits en vraies pages, lisibles sur téléphone, avec le barème, le tableau de variations et la courbe. Ils remplacent les anciennes images. https://annalesdusenegal.com/corrections/maths-s2-2022-g2 et https://annalesdusenegal.com/corrections/maths-s2-2021-g2
