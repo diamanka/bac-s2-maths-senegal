@@ -146,12 +146,14 @@ ENTETES_ANCIENS = {
 }
 # Fichiers conservés à leur URL d’origine, mais dont le contenu n’est pas un énoncé.
 AIDES = {
+    'f824e30bc200812e6f5eb723d446d2a86dd575b67a3c345a01a49e8b78c30c9d': 'Grilles officielles d’évaluation · session normale juillet 2025 (10 pages)',
     'e09d6a8852ec8fbc1a555721634ba115c1811a85d4f6ed75269628bd7cecb3e8': 'Grille d’évaluation',
     '85e234b79b057372b0389aab87c9dbcbdd1ad4570c7277622b5756e3ce39bb45': 'Canevas d’évaluation',
 }
 # Scans sans couche texte : le code, lu sur l’image et contrôlé visuellement,
 # est rattaché à l’empreinte exacte du PDF. Ne pas élargir ce périmètre.
 CODES_SCANS = {
+    '495085c46583d1f4b211afbe9ab3614b5fef0f316dd2f6f00b404a9a602a310a': '2025GLS19-20NA0127',  # trois photos, pagination 1/3–3/3 et code imprimé vérifiés
     '03bfa9ed5880b31e880aa7412fdc20d03ad5cd0ddf2ee0e48336be5a1c96ed99': '2026GLS19-20NA0127',
     '7444a7cef82554c01ea65e18db8f4dcbad5b77784f50d6841863c5f7d7825f01': '2025GLS19-20RA0127',
     '4fa631261fd93977569d40c1e3684167487bb911bbd5fa5e5e2fda9fee63f2bd': '2025GLS19-20NB0127',
@@ -313,6 +315,9 @@ def main():
     # à un intitulé de matière ou à une combinaison année/groupe seule.
     registry = json.loads(read('corrections/index-rediges.json'))
     registered_pages = {item['corrige'] for item in registry}
+    # Ancien corrigé HG 2025, qui porte sur le remplacement et non la session normale.
+    # Le conserver comme document complémentaire du remplacement, jamais comme indice historique G1.
+    registered_pages.add('l2/histoire-geographie/corrige-2025-non-officiel.html')
     nouveaux_rediges = json.loads(read('tools/corriges-rediges-sans-corrige.json'))
     registered_pages.update(item['corrige'] for item in nouveaux_rediges)
     transcriptions_document = json.loads(read('tools/sujets-transcrits-en-document.json'))
@@ -752,6 +757,13 @@ def main():
         if e['g'] == 3 and e.get('code') in PHILO_LA_REMPLACEMENTS:
             e['edition'] = PHILO_LA_REMPLACEMENTS[e['code']]
     runpy.run_path('tools/relier-sujets-communs.py')['appliquer'](records, meta, canon)
+    # Provenance visible dans les parcours : copie photographique de Sama Bac, pas le PDF natif de l’Office.
+    for (serie, matiere), entries in records.items():
+        if matiere != 'histoire-geographie': continue
+        for e in entries:
+            if e.get('s') == 'histoire-geographie/l1/2025_normale_g1_sujet.pdf' and e.get('code') == '2025GLS19-20NA0127':
+                provenance = 'Copie photographique (source web, 3 pages)'
+                e['series_note'] = (e['series_note'] + ' · ' if e.get('series_note') else '') + provenance
     # Une source web complète, consultable sans réhébergement d'un scan filigrané.
     # Code et séries imprimées vérifiés sur la page intégrale 1/1.
     web_2016 = dict(y=2016, g=1, s='philosophie/s1/2016_g1_sujet-source-web.html', code='16G03A01',
