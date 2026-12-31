@@ -157,3 +157,126 @@ enrich(c,'29','8',[
  ('Un ensemble E contient 6 éléments. Combien de sous-ensembles, et combien contiennent exactement 2 éléments ?','<p>2⁶=64 ; C(6;2)=15.</p>'),
  ('Un comité de 4 élèves est choisi parmi 6 filles et 5 garçons. Combien contiennent exactement deux filles ?','<p>C(6;2)×C(5;2)=15×10=<b>150</b>.</p>')
 ])
+
+# 31 décembre 2026 : approfondissement de quatre chapitres, sans remplacer les anciens exercices.
+from math import sqrt as _sqrt, cos as _cos, sin as _sin, pi as _pi
+from .modele import courbe, axes
+
+_REF = 'https://www.examens-concours.net/curricula/SEN-Maths-1er-S1-et-S3.pdf'
+_BAC = 'https://officedubac.sn/wp-content/uploads/2025/02/EPREUVE-MATH-S1S3.pdf'
+
+def _plus(c, ref, points, forms, section, examples, exercises, bac=''):
+    c['source'] += (f' Approfondissement : <a href="{_REF}#page={ref}">référentiel national 2006, p. {22+ref}</a> ; '
+                    'nouveaux exemples et exercices originaux, non officiels.')
+    if bac:
+        c['source'] += (f' Pour aller plus loin en Terminale : <a href="{_BAC}">Bac 2023 S1–S1A–S3, premier groupe (2023GS21NA0124)</a>, {bac}. '
+                        'Les notions de logarithme sont réservées à la Terminale ; ce rapprochement ne change pas le programme de Première.')
+    c['retenir'].extend(points); c['formules'].extend(forms)
+    c['sections'].append(section); c['exemples'].extend(examples); c['exercices'].extend(exercises)
+    c['sous']=c['sous'].rsplit(' · ',1)[0]+f' · {len(c["exercices"])} exercices corrigés'
+
+
+def _radicals():
+    X=lambda x:40+41*x; Y=lambda y:191-29*y
+    b=axes(X(0),Y(0),30,335,15,202)
+    for i in range(0,8):
+        b+=line(X(i),Y(0),X(i),Y(0)+4)+txt(X(i),Y(0)+19,i,'#475569')
+    for i in range(1,6):
+        b+=line(X(0)-4,Y(i),X(0),Y(i))+txt(X(0)-10,Y(i)+4,i,'#475569')
+    b+=courbe(lambda x:_sqrt(x+3)+_sqrt(x-1),1,7,X(0),Y(0),41,29,100,'#1d4ed8',2.8)
+    b+=line(X(0),Y(4),X(7),Y(4),'#b91c1c','d')+line(X(13/4),Y(0),X(13/4),Y(4),'#64748b','d')
+    b+=pt(X(13/4),Y(4),'#b91c1c',4)+txt(X(13/4)+7,Y(4)-18,'(13/4 ; 4)','#b91c1c','start')
+    b+=txt(309,Y(4)+17,'y = 4','#b91c1c')+txt(330,206,'x')+txt(38,13,'y')
+    return svg('Courbe de la somme des deux racines et droite horizontale',b+txt(180,233,'Bleu : somme des racines ; rouge : y=4','#334155'),245)
+
+c=S1[0]
+_plus(c,10,[
+    '<b>Équation à deux radicaux :</b> vérifier les deux radicandes, isoler un radical et garder les conditions de signe à chaque élévation au carré.',
+    '<b>Somme-produit :</b> deux nombres de somme S et de produit P vérifient X²−SX+P=0 ; les conditions du problème permettent d’écarter les valeurs inadmissibles.'
+],[[dt('Deux radicaux'),hl('√A+√B=k')+' implique A≥0, B≥0 et k≥0.']],
+ ('Équations avec deux radicaux et calculs de dimensions',
+  '<p>Pour deux racines carrées, la mise au carré ne suffit pas : conserver les contraintes sur les expressions isolées. Les radicaux sont non négatifs. Pour résoudre √(x+3)+√(x−1)=4, on travaille sur [1 ; +∞[. Après un premier carré, isoler la racine du produit ; son membre de droite doit rester positif ou nul. La courbe croissante confirme qu’il y a au plus une solution.</p>'+fig(_radicals(),'L’intersection de la courbe croissante et de y=4 donne x=13/4. Les deux racines sont bien définies.')+'<p>Lorsque deux dimensions sont inconnues, le périmètre donne leur somme et l’aire leur produit. Avant d’accepter les racines, vérifier qu’elles sont strictement positives, puis réinterpréter les unités.</p>'),
+ [('Exemple : isoler le radical avant le second carré','<p>√(x+3)+√(x−1)=4, x≥1. Le premier carré donne 2x+2+2√((x+3)(x−1))=16, soit √((x+3)(x−1))=7−x. Il faut donc x≤7. Un second carré donne x²+2x−3=(7−x)², d’où 16x=52 et x=13/4. Contrôle : √(25/4)+√(9/4)=5/2+3/2=4. <b>S = {13/4}</b>.</p>')],
+ [('Résoudre dans ℝ : √(x+5)+√(x−3)=6. Justifier les solutions après les carrés.',
+   '<p>Domaine x≥3. Carré : 2x+2+2√((x+5)(x−3))=36, donc √((x+5)(x−3))=17−x, ce qui impose x≤17. Second carré : x²+2x−15=(17−x)², donc 36x=304, x=76/9. Contrôle : x+5=121/9, x−3=49/9, somme 11/3+7/3=6. <b>S={76/9}</b>.</p>'),
+  ('Un jardin rectangulaire fictif possède un périmètre de 34 m et une aire de 60 m². Calculer ses dimensions par la somme et le produit.',
+   '<p>Longueur L et largeur l strictement positives : L+l=17 et Ll=60. Les deux nombres sont les racines de X²−17X+60=0, soit (X−5)(X−12)=0. <b>Largeur 5 m, longueur 12 m</b>. Vérification : 2×17=34 m et 5×12=60 m².</p>')])
+
+
+def _restricted():
+    X=lambda x:56+60*x;Y=lambda y:213-43*y
+    b=axes(X(0),Y(0),40,330,24,226)
+    for x in range(5): b+=line(X(x),Y(0),X(x),Y(0)+4)+txt(X(x),Y(0)+19,x)
+    for y in range(1,5):b+=line(X(0)-4,Y(y),X(0),Y(y))+txt(X(0)-13,Y(y)+4,y)
+    b+=line(X(0),Y(2),X(2),Y(0),'#b45309','d')+line(X(2),Y(0),X(4),Y(2),'#1d4ed8')
+    for x in (0,2,4):b+=pt(X(x),Y(abs(x-2)),'#1d4ed8' if x>=2 else '#b45309',4)
+    b+=line(X(0),Y(1),X(4),Y(1),'#64748b','d')+pt(X(1),Y(1),'#b45309',4)+pt(X(3),Y(1),'#1d4ed8',4)
+    b+=txt(X(1),Y(1)-8,'1','#b45309')+txt(X(3),Y(1)-8,'3','#1d4ed8')+txt(331,227,'x')+txt(47,20,'y')
+    return svg('Deux branches de la valeur absolue, une seule pour la restriction',b+txt(180,253,'Branche bleue : bijection [2 ; 4] → [0 ; 2]','#1d4ed8'),265)
+
+c=S1[1]
+_plus(c,10,[
+    '<b>Ensemble d’arrivée :</b> une même formule et un même départ peuvent donner des applications différentes selon l’arrivée choisie.',
+    '<b>Réciproque :</b> fixer le domaine et l’arrivée avant de résoudre y=f(x). Une restriction peut supprimer les antécédents multiples.'
+],[[dt('Composée avec domaines'),hl('D(g∘f) = {x∈D(f) : f(x)∈D(g)}')]],
+ ('Choix de la branche et composition avec domaine',
+  '<p>Sur [0 ; 4], f(x)=|x−2| atteint [0 ; 2]. Si l’arrivée est [0 ; 4], elle n’est ni surjective (3 n’est pas atteint), ni injective (1 et 3 ont la même image 1). Restreinte à [2 ; 4] vers [0 ; 2], elle devient bijective : f(x)=x−2 et f⁻¹(y)=y+2.</p>'+fig(_restricted(),'La droite horizontale y=1 coupe les deux branches ; garder la branche bleue fournit un seul antécédent.')+'<p>Une composée exige de vérifier deux domaines successivement : la première fonction doit exister au point x, puis son image doit appartenir au domaine de la seconde.</p>'),
+ [('Exemple : inverse d’une racine carrée','<p>f : [−2 ; +∞[ → [0 ; +∞[, f(x)=√(x+2). Pour tout y≥0, y=√(x+2) équivaut à x=y²−2, unique et ≥−2. Ainsi f est bijective et <span class="hl">f⁻¹(y)=y²−2</span> pour y≥0. Contrôle dans les deux sens : f⁻¹(f(x))=x et f(f⁻¹(y))=√(y²)=y car y≥0.</p>')],
+ [('Soit f : [0 ; 6] → [0 ; 6], f(x)=|x−3|. Justifier que f n’est ni injective ni surjective, puis choisir une restriction et une arrivée qui la rendent bijective.',
+   '<p>f(2)=f(4)=1, donc non injective. f([0;6])=[0;3], donc 4 n’est pas atteint. Restriction [3;6] vers [0;3] : f(x)=x−3 strictement croissante ; tout y∈[0;3] correspond à x=y+3∈[3;6]. <b>f⁻¹(y)=y+3</b>.</p>'),
+  ('On définit f(x)=√(x+1) et g(t)=1/(t−2) sur leurs domaines naturels. Déterminer le domaine et l’expression de g∘f.',
+   '<p>Il faut x≥−1, puis √(x+1)≠2, ce qui équivaut à x≠3 sur ce domaine. <b>D=[−1;3[ ∪ ]3;+∞[</b>. (g∘f)(x)=1/(√(x+1)−2). Vérifier que x=−1 est admis et que 3 est exclu.</p>')],
+ 'problème A.3(b–c) et B.4 (bijection, réciproque et symétrie des courbes)')
+
+
+def _cos_band():
+    cx,cy,r=180,122,85; xx=lambda t:cx+r*_cos(t); yy=lambda t:cy-r*_sin(t)
+    b=f'<rect x="{cx-r/2}" y="{cy-r}" width="{r}" height="{2*r}" fill="#dcfce7"/>'
+    b+=f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#64748b" stroke-width="2"/>'
+    b+=axes(cx,cy,70,291,22,222)+line(cx-r/2,cy-r,cx-r/2,cy+r,'#15803d','d')+line(cx+r/2,cy-r,cx+r/2,cy+r,'#15803d','d')
+    for a,d in [(_pi/3,2*_pi/3),(4*_pi/3,5*_pi/3)]:
+        pts=[(xx(a+(d-a)*i/40),yy(a+(d-a)*i/40)) for i in range(41)]
+        b+='<path d="M'+' L'.join(f'{x:.2f},{y:.2f}' for x,y in pts)+'" fill="none" stroke="#15803d" stroke-width="5"/>'
+        for t in (a,d):b+=pt(xx(t),yy(t),'#166534',4)
+    b+=txt(231,39,'π/3','#166534')+txt(124,39,'2π/3','#166534')+txt(124,216,'4π/3','#166534')+txt(232,216,'5π/3','#166534')
+    b+=txt(137,cy+18,'−1/2')+txt(223,cy+18,'1/2')+txt(304,cy+3,'cos t')
+    return svg('Deux arcs de −1/2 à 1/2 pour le cosinus',b+txt(180,249,'Arcs verts : |cos t|≤1/2','#166534'),260)
+
+c=S1[3]
+_plus(c,9,[
+    '<b>Changement de variable :</b> pour une équation ou inéquation en cos(ax), sin(ax) ou tan(ax), transformer l’intervalle en premier, puis revenir à x.',
+    '<b>Transformation somme-produit :</b> soustraire ou additionner les formules d’addition pour factoriser deux sinus ou deux cosinus.'
+],[[dt('Produit en somme'),hl('2sin a cos b = sin(a+b)+sin(a−b)')],[dt('Somme en produit'),hl('sin p−sin q = 2cos((p+q)/2) sin((p−q)/2)')]],
+ ('Inéquation à argument multiple et factorisation trigonométrique',
+  '<p>Sur le cercle, le cosinus est l’abscisse. Ainsi |cos t|≤1/2 signifie −1/2≤cos t≤1/2 : on conserve deux arcs, et pas un seul. Si t=2x et x∈[0;π], alors t∈[0;2π]. Lire les deux intervalles sur le cercle puis diviser toutes leurs bornes par 2.</p>'+fig(_cos_band(),'Les extrémités sont incluses ; le cosinus appartient à [−1/2 ; 1/2] sur chacun des deux arcs.')+'<p>Les formules d’addition donnent aussi les factorisations : en calculant sin(a+b)+sin(a−b), les termes cos a sin b s’annulent. Pour résoudre une équation, chercher un produit nul avant d’utiliser les solutions modulo 2π ou π.</p>'),
+ [('Exemple : deux arcs et argument 2x','<p>|cos 2x|≤1/2 sur [0;π]. Poser t=2x, t∈[0;2π]. Le cercle donne t∈[π/3;2π/3]∪[4π/3;5π/3]. Donc <b>x∈[π/6;π/3]∪[2π/3;5π/6]</b>. Contrôle : x=π/4 vérifie cos(π/2)=0 ; x=π/2 ne convient pas, car |cos π|=1.</p>')],
+ [('Résoudre |cos 3x|≤1/2 sur [0 ; 2π/3].',
+   '<p>t=3x∈[0;2π]. Les deux arcs donnent t∈[π/3;2π/3]∪[4π/3;5π/3]. En divisant chaque borne par 3 : <b>S=[π/9;2π/9]∪[4π/9;5π/9]</b>.</p>'),
+  ('Factoriser sin 3x−sin x, puis résoudre sin 3x=sin x dans [0 ; π].',
+   '<p>sin 3x−sin x=2cos(2x)sin x. Donc sin x=0 ou cos 2x=0. Sur [0;π], le premier cas donne 0 et π ; 2x∈[0;2π], donc le second cas donne π/4 et 3π/4. <b>S={0;π/4;3π/4;π}</b>.</p>')])
+
+
+def _absolute_graph():
+    X=lambda x:180+42*x;Y=lambda y:165-32*y
+    b=axes(X(0),Y(0),32,329,20,211)
+    for x in range(-3,4):b+=line(X(x),Y(0),X(x),Y(0)+4)+txt(X(x),Y(0)+16,x,'#475569')
+    for y in [-1,1,2,3,4]:b+=line(X(0)-4,Y(y),X(0),Y(y))+txt(X(0)-12,Y(y)+4,y,'#475569')
+    b+=courbe(lambda x:abs(x-1),-3,3,X(0),Y(0),42,32,120,'#1d4ed8',3)
+    b+=courbe(lambda x:abs(x)-1,-3,3,X(0),Y(0),42,32,120,'#b91c1c',2).replace('<path ','<path stroke-dasharray="5 3" ',1)
+    b+=pt(X(1),Y(0),'#1d4ed8',4)+pt(X(0),Y(-1),'#b91c1c',4)
+    b+=txt(X(1)+22,Y(0)-10,'(1;0)','#1d4ed8')+txt(X(0)+28,Y(-1)+6,'(0;−1)','#b91c1c')+txt(338,179,'x')+txt(180,16,'y')
+    return svg('Comparaison de deux fonctions associées',b+line(27,228,48,228,'#1d4ed8')+txt(53,233,'|f(x)|','#1d4ed8','start')+line(183,228,204,228,'#b91c1c','d')+txt(210,233,'f(|x|)','#b91c1c','start'),245)
+
+c=S1[4]
+_plus(c,12,[
+    '<b>Fonctions associées :</b> |f| change le signe des ordonnées négatives ; f(|x|) recopie la partie droite de la courbe en miroir.',
+    '<b>Symétrie centrale :</b> vérifier la stabilité du domaine par x↦2a−x puis l’égalité f(2a−x)+f(x)=2b.'
+],[[dt('Domaine transformé'),hl('D(f(|x|))={x : |x|∈D(f)}')]],
+ ('Distinguer valeur absolue de l’image et valeur absolue de l’antécédent',
+  '<p>Pour f(x)=x−1, |f(x)|=|x−1| a pour sommet (1;0). En revanche f(|x|)=|x|−1 a pour sommet (0;−1) et est paire. Sur x≥1 les courbes coïncident ; sur x&lt;0 et sur 0≤x&lt;1, elles ne sont généralement pas égales. Il faut appliquer les transformations dans le bon ordre et ne jamais confondre une symétrie par rapport à Ox avec une symétrie par rapport à Oy.</p>'+fig(_absolute_graph(),'Les deux courbes ont des sommets distincts ; à x=−2, les ordonnées sont 3 et 1.')+'<p>Pour la symétrie centrale I(a;b), au point M(x;f(x)) doit correspondre M′(2a−x;2b−f(x)). Vérifier d’abord que 2a−x appartient au domaine, puis comparer les ordonnées.</p>'),
+ [('Exemple : centre d’une courbe homographique','<p>f(x)=2+1/(x−1) sur ℝ∖{1}. Le domaine est stable par x↦2−x. Pour x≠1, f(2−x)=2+1/(1−x)=2−1/(x−1). Donc f(2−x)+f(x)=4. <b>I(1;2) est centre de symétrie</b>. La relation compare deux points de la courbe, même si I n’appartient pas à celle-ci.</p>')],
+ [('Soit h(x)=−1+3/(x+2). Déterminer son domaine et justifier que I(−2;−1) est un centre de symétrie de sa courbe.',
+   '<p>D=ℝ∖{−2}, stable par x↦−4−x. h(−4−x)=−1−3/(x+2), donc h(−4−x)+h(x)=−2=2(−1). <b>I(−2;−1)</b> est bien un centre de symétrie.</p>'),
+  ('Soit u(x)=√(4−(x−1)²). Déterminer son domaine, son maximum et le domaine de v(x)=u(|x|).',
+   '<p>Il faut (x−1)²≤4, donc −1≤x≤3. Le radicande est maximal pour x=1 et vaut 4, d’où <b>maximum 2</b>. Pour v, il faut |x|∈[−1;3], c’est-à-dire |x|≤3, donc <b>D(v)=[−3;3]</b>. La fonction v est paire.</p>')],
+ 'problème A.1–2 (domaine et parité) et B.4 (symétries)')
