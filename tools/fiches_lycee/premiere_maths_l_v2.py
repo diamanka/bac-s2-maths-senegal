@@ -179,3 +179,109 @@ add("denombrement","Approfondissement : ordre, répétition et raisonnement par 
     ("Un groupe de 4 élèves est choisi parmi 10. Deux élèves précis doivent faire partie du groupe. Combien de groupes ?","Les deux restants sont choisis parmi 8 : C₈²=8×7/2=28."),
     ("Développer "+m(r"(2x-1)^4")+" avec la ligne 4 du triangle de Pascal.","16x⁴−32x³+24x²−8x+1.")
     ],("Utiliser le complément quand le contraire est beaucoup plus facile à compter.",),("Le principe additif ne s’applique pas directement à deux cas qui se recouvrent.",))
+
+# Approfondissements contextualisés : modèle de coût, épargne fictive, ajustement.
+# Référentiel Première L d’octobre 2006 : analyse I-7 p. 92, II p. 93,
+# statistique p. 94. Toutes les valeurs proposées sont fictives.
+def moyenne_cout_svg():
+    s=svg_open(360,255,"Coût moyen d’un atelier fictif en fonction du nombre de carnets",fs=13)
+    ox,oy,kx,ky=47,200,7.2,.09
+    s+=txt(180,18,"Coût moyen par carnet (F CFA)")
+    for y in [500,1000,1500]:
+        Y=oy-y*ky
+        s+=f'<path d="M47 {Y} H335" stroke="#dbe4ed"/>'+txt(39,Y+4,str(y),anchor="end",bold=False)
+    for x in [10,20,30,40]:
+        X=ox+x*kx
+        s+=f'<path d="M{X} 30 V200" stroke="#dbe4ed"/>'+txt(X,218,str(x),bold=False)
+    s+=axes(ox,oy,35,343,29,203)+txt(43,217,"0",bold=False)
+    s+=f'<path d="M47 {oy-500*ky} H335" stroke="#a63830" stroke-width="2" stroke-dasharray="5 4"/>'
+    s+=courbe(lambda n:500+6000/n,5,40,ox,oy,kx,ky,n=100,col="#315f9b",w=2.8)
+    for n,val in [(10,1100),(20,800),(30,700)]:
+        s+=pt(ox+n*kx,oy-val*ky,"#315f9b",4)
+    s+=txt(183,141,"y = 500 (asymptote)",col="#a63830",bold=False)
+    s+=txt(180,241,"Nombre de carnets (n)",bold=False,col="#344563")
+    return s+"</svg>"
+
+def mayer_visuel():
+    s=svg_open(360,285,"Nuage de six observations et ajustement par les deux points moyens",fs=13)
+    ox,oy,kx,ky=48,221,43,13
+    s+=txt(180,18,"Nuage et droite de Mayer")
+    for y in [0,3,6,9,12,15]:
+        Y=oy-y*ky
+        s+=f'<path d="M48 {Y} H330" stroke="#dbe4ed"/>'+txt(40,Y+4,str(y),anchor="end",bold=False)
+    for x in range(1,7):
+        X=ox+x*kx
+        s+=f'<path d="M{X} 26 V221" stroke="#dbe4ed"/>'+txt(X,239,str(x),bold=False)
+    s+=axes(ox,oy,40,335,23,225)+txt(341,218,"x")+txt(57,27,"y")
+    s+=courbe(lambda x:17*x/9+8/9,1,6.45,ox,oy,kx,ky,n=30,col="#166450",w=2.8)
+    for x,y in enumerate([3,5,6,9,9,13],1):
+        s+=pt(ox+x*kx,oy-y*ky,"#315f9b",4.8)
+    for x,y,name,dy in [(2,14/3,"G₁",24),(5,31/3,"G₂",-12)]:
+        X,Y=ox+x*kx,oy-y*ky
+        s+=f'<rect x="{X-5:.2f}" y="{Y-5:.2f}" width="10" height="10" fill="#a63830" stroke="white" stroke-width="1"/>'
+        s+=txt(X,Y+dy,name,col="#a63830")
+    s+=txt(180,259,"● Observations  ■ Points moyens",bold=False,col="#344563")
+    s+=txt(180,278,"Vert : droite d’ajustement",bold=False,col="#166450")
+    return s+"</svg>"
+
+def epargne_cumulee():
+    s=svg_open(360,255,"Comparaison des montants cumulés sur quatre mois",fs=13)
+    ox,oy=43,202
+    s+=txt(180,18,"Montant cumulé (F CFA)")
+    for y in [0,5000,10000,15000]:
+        Y=oy-y*.010
+        s+=f'<path d="M43 {Y} H340" stroke="#dbe4ed"/>'+txt(39,Y+4,str(y),anchor="end",bold=False)
+    for n,a,b in [(1,2000,2000),(2,5000,5000),(3,9000,9500),(4,14000,16250)]:
+        X=66+73*(n-1)
+        for pos,val,col in [(X,a,"#315f9b"),(X+24,b,"#166450")]:
+            h=val*.010
+            s+=f'<rect x="{pos}" y="{oy-h:.1f}" width="20" height="{h:.1f}" fill="{col}" rx="2"/>'
+        s+=txt(X+22,221,str(n),bold=False)
+    s+=txt(180,238,"Bleu : A (+1 000 F) · Vert : B (×1,5)",bold=False,col="#344563")
+    s+=txt(180,252,"Mois",bold=False,col="#344563")
+    return s+"</svg>"
+
+def dernier_dossier(slug,title,body,question,solution,method):
+    c=by_slug[slug]
+    assert len(c["exercices"])==9
+    c["sections"].append((title,body))
+    c["exercices"].append((question,solution))
+    c["methode"].append(method)
+    c["sous"]=c["sous"].replace("9 exercices corrigés","10 exercices corrigés")
+
+dernier_dossier("fonctions-homographiques","Étudier le coût moyen : interpréter une asymptote",
+    p("Un atelier fictif consacre 6 000 F CFA aux frais fixes et 500 F CFA à chaque carnet. Pour n carnets, le coût total vaut 6 000 + 500n. Le coût moyen par carnet, pour n>0, est "+m(r"C(n)=500+\frac{6000}{n}")+". Il diminue lorsque n augmente : sa dérivée vaut −6 000/n².")+
+    table(["Nombre de carnets","10","20","30"],[["Coût moyen (F CFA)","1 100","800","700"]])+
+    fig(moyenne_cout_svg(),"La courbe est une représentation continue du modèle ; seuls les nombres entiers positifs correspondent aux carnets réellement produits.")+
+    p("<strong>Interprétation :</strong> le coût moyen se rapproche de 500 F CFA lorsque n devient grand, mais il lui reste supérieur. Une asymptote n’est pas nécessairement une valeur atteinte."),
+    "Dossier fictif : une coopérative prépare n livrets, avec 4 800 F CFA de frais fixes et 400 F CFA de frais variables par livret. 1) Écrire le coût moyen A(n). 2) Étudier ses variations pour n>0. 3) Calculer A(12) et A(24). 4) À partir de combien de livrets le coût moyen est-il au plus égal à 600 F CFA ? 5) Interpréter la limite quand n tend vers +∞.",
+    p("1) "+m(r"A(n)=\frac{4800+400n}{n}=400+\frac{4800}{n}")+", n>0.")+
+    p("2) "+m(r"A'(n)=-\frac{4800}{n^2}<0")+". Le coût moyen est strictement décroissant.")+
+    p("3) A(12)=400+400=800 F CFA ; A(24)=400+200=600 F CFA.")+
+    p("4) "+m(r"400+\frac{4800}{n}\le 600")+" équivaut, pour n>0, à 4 800 ≤ 200n, donc n≥24. Le premier entier admissible est 24.")+
+    p("5) La limite est 400 F CFA. Les frais fixes se répartissent sur un nombre croissant de livrets ; le coût variable par unité demeure. La droite y=400 est asymptote horizontale, sans être rencontrée pour n>0."),
+    "Distinguer coût total et coût moyen ; préciser le domaine mathématique et les valeurs entières admissibles du contexte.")
+
+dernier_dossier("suites-arithmetiques-geometriques","Versements successifs et total cumulé",
+    p("Des élèves comparent deux plans fictifs de mise de côté pour un projet collectif, sans intérêt ni frais. Au premier mois, les deux versements valent 2 000 F CFA. Le plan A augmente chaque versement de 1 000 F CFA ; le plan B augmente chaque versement de 50 %. Attention : le <strong>montant du mois</strong> est un terme de la suite, tandis que le <strong>montant cumulé</strong> est une somme de termes.")+
+    table(["Mois","1","2","3","4"],[["A : versement","2 000","3 000","4 000","5 000"],["B : versement","2 000","3 000","4 500","6 750"],["A : total","2 000","5 000","9 000","14 000"],["B : total","2 000","5 000","9 500","16 250"]])+
+    fig(epargne_cumulee(),"Montants cumulés calculés à partir des versements, en francs CFA. Le plan B demande des versements plus importants, ce qui explique le total supérieur.")+
+    p("Pour quatre mois, la différence des totaux vaut 16 250−14 000 = 2 250 F CFA. Il ne faut pas confondre une comparaison des sommes avec une comparaison des seuls derniers versements."),
+    "Dossier fictif : un club prévoit six versements mensuels. Le premier vaut 3 000 F CFA. Le plan A augmente chaque versement de 600 F CFA, le plan B augmente chaque versement de 20 %. 1) Écrire aₙ et bₙ (n≥1). 2) Calculer le troisième versement des deux plans. 3) Calculer les sommes des trois premiers versements. 4) Déterminer le total du plan A après six mois et expliquer comment calculer celui du plan B.",
+    p("1) "+m(r"a_n=3000+600(n-1)")+ " et "+m(r"b_n=3000\times 1{,}2^{n-1}")+". Les raisons sont 600 F CFA et 1,2.")+
+    p("2) a₃=4 200 F CFA ; b₃=3 000×1,44=4 320 F CFA.")+
+    p("3) A : 3 000+3 600+4 200=10 800 F CFA. B : 3 000+3 600+4 320=10 920 F CFA. Le second total dépasse le premier de 120 F CFA.")+
+    p("4) a₆=6 000 F CFA. Somme arithmétique : 6(3 000+6 000)/2=27 000 F CFA. Pour B, la formule géométrique donne "+m(r"S_6=3000\frac{1{,}2^6-1}{1{,}2-1}")+" = 29 789,76 F CFA dans ce modèle théorique (arrondi final à 29 790 F CFA si l’on compte en francs entiers)."),
+    "Repérer l’indice de départ, compter les mois inclus et arrondir seulement à la fin d’un calcul théorique.")
+
+dernier_dossier("statistiques-deux-variables","Lire visuellement un ajustement : points, droite et écart",
+    p("Le nuage montre les six couples de l’exemple de Mayer précédent. Les points moyens sont marqués en rouge et reliés par la droite verte. Les points bleus représentent des mesures ; ils ne sont pas obligés de se trouver sur la droite.")+
+    fig(mayer_visuel(),"Deux points moyens G₁ et G₂ déterminent la droite. L’écart vertical d’une observation à la droite compare une mesure à la valeur ajustée.")+
+    p("<strong>Vérification :</strong> pour x=4, la mesure vaut 9 et le modèle vaut 76/9, soit environ 8,44. Le point est donc au-dessus de la droite. Une droite tracée à main levée peut être utile pour se faire une idée ; la méthode de Mayer suit un calcul reproductible."),
+    "Dossier fictif : les durées hebdomadaires de lecture x (en heures) et nombres de pages lues lors de cette activité y sont (1;8), (2;10), (3;12), (4;10), (5;16), (6;19). 1) Reporter les couples dans un repère. 2) Calculer les points moyens des deux groupes de trois. 3) Établir la droite de Mayer. 4) Estimer y pour x=6 et calculer l’écart observation−estimation. 5) Pourquoi une prévision à x=12 serait-elle moins fiable ?",
+    p("1) Sur l’axe horizontal, reporter les heures de 1 à 6 ; sur l’axe vertical, les pages. Placer les six couples : il ne faut pas les relier comme une ligne continue.")+
+    p("2) G₁(2;10) et G₂(5;15), car (8+10+12)/3=10 et (10+16+19)/3=15.")+
+    p("3) La pente vaut (15−10)/(5−2)=5/3. L’ordonnée à l’origine vaut 10−(5/3)×2=20/3, donc "+m(r"y=\frac53x+\frac{20}3")+".")+
+    p("4) Pour x=6, l’estimation vaut 50/3≈16,67 pages. La mesure est 19 ; l’écart vaut 19−50/3=7/3≈2,33 pages. La valeur estimée n’est pas une observation réelle.")+
+    p("5) x=12 est en dehors de l’intervalle [1;6] : c’est une extrapolation. Il n’est pas justifié de supposer que la même tendance reste valable aussi loin des données."),
+    "Dans un graphique statistique, indiquer les unités, distinguer mesures et ajustement, et expliciter les limites d’une estimation.")
