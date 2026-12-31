@@ -12,14 +12,14 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from urllib.parse import unquote
 
-HAUT, BAS = 'annalesdusenegal.com', 'Copie gratuite'
+HAUT, BAS = 'Annales du Sénégal', 'annalesdusenegal.com'
 BLEU, OPACITE, ANGLE = (0x17, 0x4d, 0x90), .10, 28
 TAILLE = 40  # corps du texte pour une page large de 595 points
 IMAGES = {'.jpg', '.jpeg', '.png', '.webp'}
 MARQUE = '/AnnalesFiligrane'
 SVG = ('data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22560%22%20height=%221100%22%3E%3Cg%20transform=%22rotate%28-28%20280%20550%29%22%20'
        'font-family=%22Arial%2Csans-serif%22%20font-weight=%22700%22%20text-anchor=%22middle%22%20fill=%22%23174d90%22%20fill-opacity=%22.1%22%3E%3Ctext%20x=%22280%22%20y=%22550%22%20'
-       'font-size=%2240%22%3Eannalesdusenegal.com%3C/text%3E%3Ctext%20x=%22280%22%20y=%22580%22%20font-size=%2220%22%3ECopie%20gratuite%3C/text%3E%3C/g%3E%3C/svg%3E')
+       'font-size=%2240%22%3EAnnales%20du%20S%C3%A9n%C3%A9gal%3C/text%3E%3Ctext%20x=%22280%22%20y=%22580%22%20font-size=%2220%22%3Eannalesdusenegal.com%3C/text%3E%3C/g%3E%3C/svg%3E')
 EXCLUS = set(json.loads((Path(__file__).parent / 'filigrane-exclus.json').read_text(encoding='utf-8'))['fichiers'])
 
 
@@ -57,6 +57,10 @@ def transcriptions(root):
     return n
 
 
+def octal(s):
+    return ''.join(chr(o) if o < 128 else '\\%03o' % o for o in s.encode('cp1252'))
+
+
 def pdf(p, ajout=True):
     from pypdf import PdfReader, PdfWriter
     from pypdf.generic import (ArrayObject, DecodedStreamObject, DictionaryObject, FloatObject, NameObject as N, NullObject)
@@ -67,7 +71,8 @@ def pdf(p, ajout=True):
     n = len(lu.pages)
     # Ajout en fin de fichier : le contenu d'origine n'est pas réécrit. Sinon, copie complète.
     w = PdfWriter(io.BytesIO(brut), incremental=True) if ajout else PdfWriter(clone_from=lu)
-    police = w._add_object(DictionaryObject({N('/Type'): N('/Font'), N('/Subtype'): N('/Type1'), N('/BaseFont'): N('/Helvetica-Bold')}))
+    police = w._add_object(DictionaryObject({N('/Type'): N('/Font'), N('/Subtype'): N('/Type1'), N('/BaseFont'): N('/Helvetica-Bold'),
+                                           N('/Encoding'): N('/WinAnsiEncoding')}))
     gs = w._add_object(DictionaryObject({N('/Type'): N('/ExtGState'), N('/ca'): FloatObject(OPACITE)}))
     ouvre = DecodedStreamObject(); ouvre.set_data(b'q\n'); ouvre = w._add_object(ouvre)
     r, g, b = (x / 255 for x in BLEU)
@@ -85,9 +90,9 @@ def pdf(p, ajout=True):
             c, s = math.cos(math.radians(ANGLE)), math.sin(math.radians(ANGLE))
             o = ['q /Gs gs %.3f %.3f %.3f rg %g %g %g %g %.2f %.2f cm' % (r, g, b, *m)]
             for x, y in ((vl / 2, vh / 2),):
-                # Largeurs Helvetica-Bold : 11,06 em et 6,95 em.
+                # Largeurs Helvetica-Bold : 9,34 em et 11,06 em. Accents : WinAnsi, écrits en octal.
                 o.append('q %.4f %.4f %.4f %.4f %.2f %.2f cm BT /F %.2f Tf %.2f 0 Td (%s) Tj ET BT /F %.2f Tf %.2f %.2f Td (%s) Tj ET Q'
-                         % (c, s, -s, c, x, y, t, -t * 11.06 / 2, HAUT, t * .5, -t * .5 * 6.95 / 2, -t * .75, BAS))
+                         % (c, s, -s, c, x, y, t, -t * 9.34 / 2, octal(HAUT), t * .5, -t * .5 * 11.06 / 2, -t * .75, octal(BAS)))
             o.append('Q')
             f = DecodedStreamObject(); f.set_data('\n'.join(o).encode()); f = f.flate_encode()
             f.update({N('/Type'): N('/XObject'), N('/Subtype'): N('/Form'),
