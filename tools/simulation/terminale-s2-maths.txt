@@ -103,7 +103,7 @@ N 1
 - Rien du tout | La continuité et le changement de signe donnent déjà un résultat.
 = Sans la monotonie, le théorème des valeurs intermédiaires donne seulement l’existence d’une solution, pas l’unicité.
 
-? 1 bijection | Les courbes de \(f\) et de sa réciproque \(f^{-1}\) sont symétriques par rapport à :
+? 1 bijection | Dans un repère orthonormé, les courbes de \(f\) et de sa réciproque \(f^{-1}\) sont symétriques par rapport à :
 + la droite \(y = x\)
 - l’axe des abscisses | Cette symétrie donne la courbe de \(-f\).
 - l’axe des ordonnées | Cette symétrie donne la courbe de \(x \mapsto f(-x)\).
@@ -216,7 +216,7 @@ N 1
 - \(1\) | Aucune règle ne donne 1 ici.
 = C’est une croissance comparée : près de 0, \(x\) l’emporte sur \(\ln x\).
 
-? 3 modeles | Une substance suit \(N(t) = N_0 e^{-0{,}1t}\), avec \(t\) en années. Quelle est sa demi-vie ?
+? 3 modeles | Une quantité initialement positive suit \(N(t) = N_0 e^{-0{,}1t}\), avec \(N_0>0\) et \(t\) en années. Quel est le temps nécessaire pour qu’elle soit divisée par deux ?
 + \(\dfrac{\ln 2}{0{,}1} \approx 6{,}9\) ans
 - \(5\) ans | La décroissance n’est pas proportionnelle au temps : elle est exponentielle.
 - \(\dfrac{0{,}1}{\ln 2} \approx 0{,}14\) an | Le quotient est renversé : on résout \(0{,}1\,t = \ln 2\).
@@ -314,7 +314,7 @@ N 16
 - \(Q(z) = z^2 - 2z - 2\) | Le terme constant serait \(+2\) au lieu de \(-2\).
 = \((z - 1)(z^2 - 2z + 2) = z^3 - 3z^2 + 4z - 2\). On vérifie toujours en développant.
 
-? 2 geometrie | \(A\) et \(B\) ont pour affixes \(a\) et \(b\). L’ensemble des points \(M(z)\) tels que \(|z - a| = |z - b|\) est :
+? 2 geometrie | Deux points distincts \(A\) et \(B\) ont pour affixes \(a\) et \(b\). L’ensemble des points \(M(z)\) tels que \(|z - a| = |z - b|\) est :
 + la médiatrice de \([AB]\)
 - le cercle de diamètre \([AB]\) | Pour ce cercle, c’est l’angle \(\widehat{AMB}\) qui est droit.
 - la droite \((AB)\) | Sur \((AB)\), un seul point est à égale distance de \(A\) et de \(B\).
@@ -354,7 +354,7 @@ N 16
 - \(2e^{2x}\) | C’est la dérivée de \(e^{2x}\). Pour une primitive, on divise par 2.
 - \(e^{2x}\) | Sa dérivée est \(2e^{2x}\) : il manque un facteur \(\frac12\).
 - \(\dfrac{e^{2x+1}}{2x+1}\) | Cette règle est celle de \(x^n\), pas celle de l’exponentielle.
-= Une primitive de \(e^{ax}\) est \(\frac{e^{ax}}{a}\).
+= Pour \(a\ne0\), une primitive de \(e^{ax}\) est \(\frac{e^{ax}}{a}\). Ici \(a=2\).
 
 ? 2 primitives | Une primitive de \(\dfrac{2x}{x^2 + 1}\) sur \(\mathbb{R}\) est :
 + \(\ln(x^2 + 1)\)
@@ -392,9 +392,9 @@ N 1
 N 2
 = Relation de Chasles : \(\int_0^3 = \int_0^2 + \int_2^3\), donc \(\int_2^3 f = 7 - 5 = 2\).
 
-? 2 parties | Pour calculer \(\displaystyle\int_0^1 x\,e^{x}\,dx\) par parties, quel choix est le bon ?
+? 2 parties | Pour calculer \(\displaystyle\int_0^1 x\,e^{x}\,dx\) par parties, quel choix simplifie immédiatement l’intégrale restante ?
 + On dérive \(x\) et on prend une primitive de \(e^x\)
-- On dérive \(e^x\) et on prend une primitive de \(x\) | On obtiendrait \(\frac{x^2}{2}e^x\) : c’est plus compliqué qu’au départ.
+- On dérive \(e^x\) et on prend une primitive de \(x\) | Ce choix est possible, mais il conduit à intégrer \(\frac{x^2}{2}e^x\) : l’intégrale restante est plus compliquée.
 - On multiplie les deux primitives | La primitive d’un produit n’est pas le produit des primitives.
 - On ne peut pas la calculer | C’est justement un cas classique de l’intégration par parties.
 = On dérive la partie qui se simplifie : \(x\) devient 1. Il reste \(\int e^x\), facile à calculer.
@@ -425,7 +425,7 @@ N 12
 N 3
 = \(\frac{1}{3 - 0}\int_0^3 x^2 dx = \frac13 \times 9 = 3\).
 
-? 3 moyenne | On fait tourner la courbe de \(f(x) = \sqrt{x}\), pour \(x \in [0 ; 2]\), autour de l’axe \((Ox)\). Le volume du solide, en unités de volume, est :
+? 3 moyenne | On fait tourner la région comprise entre la courbe de \(f(x) = \sqrt{x}\), l’axe des abscisses et les droites \(x=0\) et \(x=2\), autour de \((Ox)\). Le volume du solide, en unités de volume, est :
 + \(2\pi\)
 - \(\pi\displaystyle\int_0^2 \sqrt{x}\,dx\) | On intègre le carré de la fonction, pas la fonction.
 - \(2\) | Il manque le facteur \(\pi\) : chaque section est un disque.
@@ -438,9 +438,9 @@ N 3
 @notion binomiale | Loi binomiale | 3. Loi binomiale et seuil
 @notion esperance | Espérance et variance | 6. Espérance et variance
 
-? 1 conditionnelle | \(P_B(A)\), la probabilité de \(A\) sachant \(B\), est égale à :
+? 1 conditionnelle | Si \(P(B)>0\), la probabilité \(P_B(A)\) de \(A\) sachant \(B\) est égale à :
 + \(\dfrac{P(A \cap B)}{P(B)}\)
-- \(\dfrac{P(A \cap B)}{P(A)}\) | C’est \(P_A(B)\) : on divise par la probabilité de ce que l’on sait déjà.
+- \(\dfrac{P(A \cap B)}{P(A)}\) | Ce serait \(P_A(B)\) si \(P(A)>0\). Ici on divise par \(P(B)\), la probabilité de l’événement connu.
 - \(P(A) \times P(B)\) | Ce produit donne \(P(A \cap B)\), et seulement si les événements sont indépendants.
 - \(\dfrac{P(A)}{P(B)}\) | Il faut l’intersection en haut : les cas où \(A\) et \(B\) arrivent ensemble.
 = Sachant \(B\), l’univers se réduit à \(B\). On regarde la part de \(A \cap B\) dans \(B\).
@@ -474,12 +474,12 @@ N 0,15
 - \(0{,}5\) | C’est \(P_B(A)\) : ici, c’est \(A\) qui est connu.
 = C’est la formule de Bayes : on divise la probabilité du chemin \(A \cap B\) par celle de \(A\).
 
-? 3 totales | Une maladie touche \(1\,\%\) des gens. Un test est positif pour \(90\,\%\) des malades et pour \(10\,\%\) des non-malades. Une personne a un test positif. La probabilité qu’elle soit malade est d’environ :
+? 3 totales | Dans un modèle fictif de probabilités, une maladie touche \(1\,\%\) de la population. Un test est positif pour \(90\,\%\) des malades et pour \(10\,\%\) des non-malades. Une personne tirée au hasard a un test positif. Dans ce modèle, la probabilité qu’elle soit malade est d’environ :
 + \(8\,\%\)
 - \(90\,\%\) | C’est la probabilité d’être positif sachant qu’on est malade, pas l’inverse.
 - \(50\,\%\) | Faites l’arbre : les faux positifs sont bien plus nombreux que les vrais.
 - \(1\,\%\) | Le test positif apporte une information : la probabilité augmente.
-= \(P(T) = 0{,}01 \times 0{,}9 + 0{,}99 \times 0{,}1 = 0{,}108\). Puis \(\frac{0{,}009}{0{,}108} \approx 0{,}083\).
+= \(P(T) = 0{,}01 \times 0{,}9 + 0{,}99 \times 0{,}1 = 0{,}108\). Puis \(\frac{0{,}009}{0{,}108} \approx 0{,}083\). Le résultat dépend uniquement des données fictives de cet exercice, et ne permet pas de poser un diagnostic réel.
 
 ? 1 binomiale | On répète 10 fois, de façon indépendante, une épreuve de probabilité de succès \(0{,}3\). \(X\) compte les succès. Quelle loi suit \(X\) ?
 + La loi binomiale de paramètres \(10\) et \(0{,}3\)
@@ -499,14 +499,14 @@ N 3
 - \(0{,}5\) | Chaque épreuve a une probabilité de \(0{,}5\), mais ici on compte deux succès sur trois.
 = \(\binom{3}{2} \times 0{,}5^2 \times 0{,}5 = 3 \times 0{,}125 = 0{,}375\).
 
-? 2 binomiale | On lance \(n\) fois une épreuve de probabilité de succès \(p\). La probabilité d’obtenir au moins un succès est :
+? 2 binomiale | On répète \(n\) fois, de façon indépendante, une épreuve dont la probabilité de succès est toujours \(p\). Quelle formule donne la probabilité d’obtenir au moins un succès ?
 + \(1 - (1 - p)^n\)
 - \(np\) | C’est l’espérance. Ce nombre peut dépasser 1.
 - \(p^n\) | C’est la probabilité de n’avoir que des succès.
 - \((1 - p)^n\) | C’est la probabilité de n’avoir aucun succès : prenez l’événement contraire.
-= Le contraire de « au moins un succès » est « aucun succès », de probabilité \((1-p)^n\).
+= Le contraire de « au moins un succès » est « aucun succès ». Par indépendance, sa probabilité vaut \((1-p)^n\). On soustrait cette probabilité de 1.
 
-? 3 binomiale | On cherche le plus petit \(n\) tel que \(0{,}8^{n} \leq 0{,}01\). On obtient :
+? 3 binomiale | On cherche le plus petit entier naturel \(n\) tel que \(0{,}8^{n} \leq 0{,}01\). On obtient :
 + \(n \geq \dfrac{\ln 0{,}01}{\ln 0{,}8}\), donc \(n = 21\)
 - \(n \leq \dfrac{\ln 0{,}01}{\ln 0{,}8}\), donc \(n = 20\) | \(\ln 0{,}8\) est négatif : en divisant, le sens de l’inégalité change.
 - \(n = \dfrac{0{,}01}{0{,}8}\) | L’inconnue est en exposant : il faut utiliser le logarithme.
@@ -587,11 +587,11 @@ N 5050
 = On vérifie le premier rang, on montre que \(P(n)\) entraîne \(P(n+1)\), puis on conclut.
 
 ? 2 recurrence | Dans l’étape d’hérédité, que fait-on ?
-+ On suppose \(P(n)\) vraie pour un certain \(n\), et on démontre \(P(n + 1)\)
++ On fixe un entier quelconque \(n\) à partir du rang initial, on suppose \(P(n)\) vraie et on démontre \(P(n + 1)\)
 - On suppose \(P(n + 1)\) vraie, et on démontre \(P(n)\) | C’est le sens inverse : on doit avancer vers le rang suivant.
 - On suppose \(P(n)\) vraie pour tout \(n\) | Ce serait supposer ce que l’on veut démontrer.
 - On vérifie \(P(0)\) | C’est l’initialisation.
-= C’est l’effet domino : si un domino tombe, il fait tomber le suivant.
+= On doit établir l’implication \(P(n)\Rightarrow P(n+1)\) pour tout entier \(n\) à partir du rang initial. Il ne suffit pas de la vérifier à un seul rang.
 
 ? 2 ag | \(u_{n+1} = 0{,}5\,u_n + 1\). Quel est le point fixe \(\ell\) ?
 N 2
@@ -709,7 +709,7 @@ N 2
 - \(r^2 + 3r + 2 = 0\) | On garde les signes de l’équation.
 - \(r^2 - 3r = 0\) | Le terme \(2y\) donne \(+2\).
 - \(-3r + 2 = 0\) | Le terme \(y''\) donne \(r^2\).
-= On remplace \(y''\) par \(r^2\), \(y'\) par \(r\) et \(y\) par 1.
+= En essayant \(y=e^{rx}\), on obtient \((r^2-3r+2)e^{rx}=0\). Comme \(e^{rx}\ne0\) pour \(r\) réel, l’équation caractéristique est \(r^2-3r+2=0\).
 
 ? 3 second | L’équation caractéristique \(r^2 - 3r + 2 = 0\) a pour racines 1 et 2. Les solutions de \(y'' - 3y' + 2y = 0\) sont :
 + \(y = Ae^{x} + Be^{2x}\)
@@ -777,25 +777,25 @@ N 6
 N 1,8
 = \(\text{Cov}(x, y) = 13{,}8 - 3 \times 4 = 1{,}8\).
 
-? 1 double | Un coefficient de corrélation linéaire est toujours compris entre :
+? 1 double | Pour deux séries de variances non nulles, le coefficient de corrélation linéaire \(r\) est toujours compris entre :
 + \(-1\) et \(1\)
-- \(0\) et \(1\) | Il peut être négatif, quand \(y\) diminue si \(x\) augmente.
+- \(0\) et \(1\) | Il peut être négatif : dans ce cas, \(y\) tend à diminuer lorsque \(x\) augmente.
 - \(0\) et \(100\) | Ce n’est pas un pourcentage.
 - \(-\infty\) et \(+\infty\) | C’est la covariance qui n’a pas de bornes.
 = \(-1 \leq r \leq 1\). Si vous trouvez autre chose, il y a une erreur de calcul.
 
-? 2 double | On trouve \(r = -0{,}97\). Que peut-on dire ?
-+ Un ajustement affine est justifié, et \(y\) diminue quand \(x\) augmente
+? 2 double | Pour un nuage de points, on trouve \(r = -0{,}97\). Quelle interprétation est la plus rigoureuse ?
++ Il existe une forte association linéaire négative ; un ajustement affine mérite d’être étudié
 - Il n’y a pas de lien, car \(r\) est négatif | Le signe donne le sens du lien. C’est \(|r|\) qui donne sa force.
-- Un ajustement affine est justifié, et \(y\) augmente avec \(x\) | Le signe négatif indique que la droite descend.
+- Le nuage montre une forte association linéaire positive | Le signe négatif indique que la droite descend.
 - Le calcul est faux | \(r\) peut être négatif, tant qu’il reste entre \(-1\) et 1.
-= \(|r|\) est proche de 1 : les points sont presque alignés. Le signe négatif montre une droite qui descend.
+= \(|r|\) est proche de 1, ce qui indique une forte association linéaire ; le signe négatif indique une tendance décroissante. Cela ne garantit pas une décroissance de chaque observation ni la qualité du modèle dans tous les cas : observer le nuage, notamment les points atypiques.
 
 ? 2 droite | \(\text{Cov}(x, y) = 1{,}8\) et \(V(x) = 2\). Quelle est la pente \(a\) de la droite de régression de \(y\) en \(x\) ?
 N 0,9
 = \(a = \frac{\text{Cov}(x, y)}{V(x)} = \frac{1{,}8}{2} = 0{,}9\).
 
-? 2 droite | La droite de régression de \(y\) en \(x\) passe toujours par :
+? 2 droite | Lorsque \(V(x)>0\), la droite de régression de \(y\) en \(x\) par les moindres carrés passe toujours par :
 + le point moyen \(G\)
 - l’origine du repère | Cela n’arrive que si \(b = 0\).
 - le premier et le dernier point du nuage | C’est une droite tracée à la main, pas celle des moindres carrés.
