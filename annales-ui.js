@@ -95,7 +95,7 @@
     if (reader.closest('.ann-correction') || !/^Sujet/.test(reader.querySelector('a').textContent.trim()) || reader.querySelector('.ann-mention')) return;
     const p = document.createElement('p');
     p.className = 'ann-mention'; p.lang = 'fr'; p.dir = 'ltr';
-    p.textContent = 'Copie gratuite sur annalesdusenegal.com';
+    p.textContent = 'Annales du Sénégal · annalesdusenegal.com';
     p.style.cssText = 'margin:.35rem 0 .6rem;text-align:center;font:500 12px/1.4 system-ui,sans-serif;color:inherit;opacity:.8';
     reader.append(p);
   }

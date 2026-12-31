@@ -8,7 +8,7 @@
    Dans le lecteur intégré, annales-ui.js pose déjà la même mention. */
 if(document.querySelector('meta[name=annales-sujet-transcrit]')&&window.self===window.top)(function(){
   var st=document.createElement('style');
-  st.textContent='main::after{content:"Copie gratuite sur annalesdusenegal.com";display:block;margin:.6rem 0 0;text-align:center;direction:ltr;font:500 12px/1.4 system-ui,sans-serif;color:inherit;opacity:.8}';
+  st.textContent='main::after{content:"Annales du Sénégal · annalesdusenegal.com";display:block;margin:.6rem 0 0;text-align:center;direction:ltr;font:500 12px/1.4 system-ui,sans-serif;color:inherit;opacity:.8}';
   document.head.appendChild(st);
 })();
 /* Formules scientifiques (20/12/2026) : KaTeX, choisi plus léger que MathJax
