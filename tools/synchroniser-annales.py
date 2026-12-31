@@ -230,6 +230,32 @@ def local(page, url):
     if p.is_dir(): p /= 'index.html'
     return p.as_posix() if p.is_file() else None
 
+def retirer_hg_l2_2025_orpheline(records):
+    # Le catalogue matière fusionne aussi les entrées « histoire ». Le vieux
+    # corrigé de remplacement ne doit jamais rester une carte G1 sans sujet.
+    # Retrait strictement ciblé : le document doit être accessible dans la
+    # bonne session, et le sujet normal accompagné de sa grille exacte.
+    ancien = 'l2/histoire-geographie/corrige-2025-non-officiel.html'
+    matieres = ('histoire-geographie', 'histoire')
+    entr = [e for m in matieres for e in records.get(('l2',m),[])]
+    normal = any(e.get('y')==2025 and e.get('g')==1 and e.get('code')=='2025GLS19-20NA0127'
+                 and e.get('s')=='histoire-geographie/l1/2025_normale_g1_sujet.pdf'
+                 and e.get('c')=='histoire-geographie/l1/2025_normale_g1_corrige.pdf' for e in entr)
+    remplacement = any(e.get('y')==2025 and e.get('g')==3 and e.get('code')=='2025GLS19-20RA0127'
+                       and e.get('s')=='histoire-geographie/l1/2025_g1_sujet.pdf'
+                       and any(d.get('href')==ancien for d in e.get('documents',())) for e in entr)
+    if not (normal and remplacement):
+        return 0
+    ancien_seul = dict(y=2025,g=1,cl=ancien,seul=True)
+    retire = 0
+    for m in matieres:
+        es=records.get(('l2',m),[])
+        n=len(es)
+        es[:]=[e for e in es if e != ancien_seul]
+        retire += n-len(es)
+    return retire
+
+
 def ajuster_libelle_pdf_officiel(retraits):
     """Mettre à jour uniquement les liens qui mènent à un sujet PDF déjà vérifié."""
     motif = re.compile(r'(<a href="([^"]+)">)Voir le sujet transcrit en format document(</a>)')
@@ -1921,6 +1947,7 @@ def main():
             pages_fusionnees[pg]=(s_src,m_dst)
     for pg,(s_,m_) in pages_fusionnees.items():
         write(str(pg),'<!doctype html><html lang="fr"><meta charset="utf-8"><title>Page regroupée</title><meta http-equiv="refresh" content="0;url=../'+m_+'/index.html"><link rel="canonical" href="../'+m_+'/index.html"><p><a href="../'+m_+'/index.html">Cette matière est regroupée ici.</a></p></html>')
+    retirer_hg_l2_2025_orpheline(records)
     for p,(h,a,b,s,m) in config.items():
         entries=records.get((s,m),[])
         if m=='histoire-geographie': entries=sorted(entries+records.get((s,'histoire'),[]),key=lambda e:(-e['y'],e['g']))
@@ -2217,6 +2244,7 @@ def main():
     for e in scans.get(('s3','maths'),[]):
         if e.get('scan'):e['scan']=e['scan'].replace('ser=s1','ser=s3')
     retirer_carte_anglais_2021_redondante()
+    retirer_hg_l2_2025_orpheline(records)
     for k in set(records)|set(scans):
         both=sorted(records.get(k,[])+scans.get(k,[]),key=lambda e:(-e['y'],e['g'],e.get('code','')))
         if not both: continue
