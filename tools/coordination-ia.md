@@ -4197,3 +4197,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-31 22:12 (Paris) — Dot — Actualiser le script annales
 - #744 v1235 public par empreintes ; navigateur déjà ouvert gardait annales-ui.js?v=1 en cache. Étendre la stratégie existante de rechargement réseau de document.js à annales-ui.js, avec repli hors ligne inchangé. Cache v1236 ; aucun document modifié.
+
+### 2026-12-31 22:19 (Paris) — Dot — Empreinte du script au déploiement
+- v1236 public mais ancien cache HTTP persistant hors PWA. La copie Cloudflare référence annales-ui.js par empreinte SHA-256, sans modifier les pages Git ni les fichiers pédagogiques ; sources externes inchangées. Cache v1237.
