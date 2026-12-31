@@ -19,13 +19,21 @@
    - Complète une barre .lvl existante (ajoute Liens utiles et Contact, complète le sous-menu Concours et rattache le CFEE au Collège).
    - Insère la barre en haut des pages qui n'en ont pas (pages chargées avec site-nav.js au déploiement).
    - Ajoute le pied de page commun (texte, crédit, liens et réseaux) sur toutes les pages.
-   - Ne s'exécute pas dans un cadre intégré (lecteur de corrigés) ni sur une redirection. */
+   - Ne s'exécute pas dans un lecteur intégré ni sur une redirection ; exception : aperçu responsive de contrôle du site. */
 (function(){
 var self=document.currentScript;
 var src=self?self.getAttribute("src")||"":"";
 var prefix=src.replace(/site-nav\.js.*$/,"");
 if(!self){var all=document.querySelectorAll('script[src*="site-nav.js"]');if(all.length)prefix=(all[all.length-1].getAttribute("src")||"").replace(/site-nav\.js.*$/,"")}
 var framed=false;try{framed=window.self!==window.top}catch(e){framed=true}
+// Uniquement le cadre de contrôle responsive du site : reproduire le vrai menu,
+// sa cale et le pied de page, y compris après un clic interne dans l'aperçu.
+// Les lecteurs de sujets/corrigés et les cadres externes restent inchangés.
+var qaFrame=false;
+if(framed){try{
+ var parentUrl=window.parent.location,frame=window.frameElement;
+ qaFrame=parentUrl.origin===location.origin&&/\/tools\/qa-mobile(?:\.html)?\/?$/.test(parentUrl.pathname)&&!!frame&&frame.id==="preview";
+}catch(e){qaFrame=false}}
 var redir=!!document.querySelector('meta[http-equiv="refresh" i]');
 var CONCOURS=[["crem/","CREM"],["concours-general/","Concours général"],["fastef/","FASTEF"],["sante/","Santé"],["douanes/","Douanes"],["police/","Police"],["gendarmerie/","Gendarmerie"],["armee/","Armée"],["ecoles-militaires/","Écoles militaires (6e)"],["ensa/","ENSA Thiès"],["esp/","ESP Dakar"],["cnft/","Eaux et forêts (CNFT)"],["lsed/","Lycée de Diourbel"],["ept/","EPT Thiès"],["esea/","ESEA (ex-ENEA)"],["esmt/","ESMT Dakar"],["ipsl/","IPSL Saint-Louis"],["ena/","ENA"],["greffe/","Greffe et magistrature"],["liens-externes/","Liens externes"]];
 function el(html){var d=document.createElement("div");d.innerHTML=html;return d.firstChild}
@@ -371,7 +379,7 @@ function backToTop(){
  update();
 }
 function run(){
- if(framed||redir)return;
+ if((framed&&!qaFrame)||redir)return;
  var nav=document.querySelector("nav.lvl");
  if(!nav){
   if(!document.body)return;
