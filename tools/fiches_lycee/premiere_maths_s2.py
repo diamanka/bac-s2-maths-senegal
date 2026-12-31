@@ -1852,3 +1852,101 @@ M7['source'] += ' Repère pour la Terminale : <a href="../../maths/s2/2020_g2_su
 
 # Formule condensée pour tenir sur 320 px ; mêmes termes et même somme.
 M7['retenir'][0] = M7['retenir'][0].replace(r"\(N\times\dfrac{\text{premier terme}+\text{dernier terme}}{2}\)</span> (N = nombre de termes)", r"\(S=\dfrac{N(a+b)}{2}\)</span> (a = premier terme, b = dernier terme, N = nombre de termes)")
+
+# Approfondissements ciblés : Première S2/S4, référentiel 2006 pp. 41, 49–50.
+# Figures originales, situations fictives, aucune reprise d'un corrigé d'annale.
+def _region_optimisation():
+    s=svg_open(350,318,'Région admissible : premier quadrant, sous les droites 2x+y=10 et x+2y=8, quatre sommets O(0;0), A(5;0), B(4;2), C(0;4)',16)
+    X,Y=lambda x:48+43*x,lambda y:249-43*y
+    s+=txt(175,22,'Région des solutions','#1d2540')
+    for i in range(1,7):
+        s+=f'<path d="M{X(i)} {Y(0)} V{Y(5)}" stroke="#e6edf2"/>'+txt(X(i),Y(0)+21,str(i),bold=False)
+    for i in range(1,6):
+        s+=f'<path d="M{X(0)} {Y(i)} H{X(6)}" stroke="#e6edf2"/>'+txt(X(0)-15,Y(i)+5,str(i),bold=False)
+    s+=f'<polygon points="{X(0)},{Y(0)} {X(5)},{Y(0)} {X(4)},{Y(2)} {X(0)},{Y(4)}" fill="#c5e9d8" stroke="#126b46" stroke-width="2.5"/>'
+    s+=f'<path d="M{X(2.5)} {Y(5)} L{X(5)} {Y(0)}" stroke="#a7451b" stroke-width="2.5" stroke-dasharray="6 4"/>'
+    s+=f'<path d="M{X(0)} {Y(4)} L{X(6)} {Y(1)}" stroke="#1b5fc4" stroke-width="2.5" stroke-dasharray="6 4"/>'
+    s+=f'<path d="M{X(0)} {Y(5.2)} V{Y(0)} H{X(6.3)}" fill="none" stroke="#22344c" stroke-width="2"/>'
+    for x,y,label,dx,dy in [(0,0,'O',-10,15),(5,0,'A',0,-11),(4,2,'B',17,-9),(0,4,'C',-15,-9)]:
+        s+=f'<circle cx="{X(x)}" cy="{Y(y)}" r="4.5" fill="#126b46"/>'+txt(X(x)+dx,Y(y)+dy,label,'#126b46')
+    s+=txt(X(6.45),Y(0)+5,'x')+txt(X(0)-2,Y(5.35),'y')
+    s+='<path d="M20 282 H54" stroke="#a7451b" stroke-width="3" stroke-dasharray="6 4"/>'+txt(66,287,'2x+y=10','#85401c',anchor='start')
+    s+='<path d="M185 282 H215" stroke="#1b5fc4" stroke-width="3" stroke-dasharray="6 4"/>'+txt(226,287,'x+2y=8','#1b5fc4',anchor='start')
+    s+=txt(175,309,'Zone verte : contraintes simultanées','#126b46')+'</svg>'
+    return s
+
+add(M1,[('Paramètre et programmation linéaire : justifier chaque cas',
+    p('Une équation à paramètre peut cesser d’être du second degré. Dans <span class="hl">(m−1)x²−2x+1=0</span>, commencer par m=1 : l’équation devient −2x+1=0 et a une seule solution. Pour m≠1, calculer Δ=4(2−m) et distinguer Δ positif, nul et négatif. Ne pas appliquer la formule des racines en divisant par m−1 lorsque m=1.')+
+    p('Exemple de programmation linéaire : un atelier scolaire fictif prépare x lots de cahiers et y lots de feuilles. Deux réserves imposent 2x+y≤10 et x+2y≤8, avec x≥0 et y≥0. Chaque lot rapporte respectivement 3 ou 4 points à un projet. Chercher le maximum de P=3x+4y.')+
+    fig(_region_optimisation(),'Les deux demi-plans et le premier quadrant se rencontrent dans le polygone OABC. Le point B est l’intersection des droites frontières.')+
+    p('Le système 2x+y=10, x+2y=8 donne B(4;2). Sur les axes, A(5;0) et C(0;4).')+
+    table(['Sommet','x','y','P'],[['O','0','0','0'],['A','5','0','15'],['B','4','2','20'],['C','0','4','16']])+
+    p('L’objectif étant affine sur un polygone convexe borné, un maximum est atteint en au moins un sommet. Le résultat est <span class="hl">20 points au sommet B(4;2)</span>. Ici les coordonnées optimales sont entières, donc la solution convient aussi à des lots indivisibles. Un optimum du problème continu n’est pas toujours entier.'))],
+    [('Résoudre selon m : (m−1)x²−2x+1=0. Préciser le nombre de racines réelles et donner la racine pour m=1 puis m=2.',
+      'm=1 : −2x+1=0, donc <b>x=1/2</b>. Pour m≠1, Δ=4(2−m). Si m&lt;2 et m≠1, deux racines distinctes. Si m=2, l’équation est x²−2x+1=0, donc <b>x=1</b>, racine double. Si m&gt;2, aucune racine réelle. Pour m&lt;2 et m≠1, les racines valent (1±√(2−m))/(m−1).'),
+     ('Un autre atelier fictif dispose des contraintes x≥0, y≥0, x+y≤7, 2x+y≤10. Maximiser P=4x+2y. Dessiner la région et discuter l’unicité.',
+      'Les sommets sont (0;0), (5;0), (3;4), (0;7). Les scores sont 0, 20, 20 et 14. Comme P=2(2x+y), P≤20. <b>Tout point du segment reliant (5;0) à (3;4)</b> maximise P. Pour des lots entiers, les solutions sont (5;0), (4;2) et (3;4). Un optimum peut être atteint sur un côté entier du polygone.')],
+    [],[],['Séparer d’abord les valeurs de paramètre qui annulent le coefficient dominant ; puis seulement utiliser le discriminant. Pour un objectif affine, contrôler les sommets et les éventuels côtés optimaux.'])
+M1['pieges'].append('Conclure à un optimum unique sans vérifier si deux sommets voisins donnent la même valeur de l’objectif.')
+
+def _application_fleches():
+    s=svg_open(350,270,'Application injective de E={1,2,3} vers F={a,b,c,d} : 1 vers b, 2 vers c, 3 vers a ; d sans antécédent',17)
+    s+=txt(89,25,'Départ E','#1b5fc4')+txt(261,25,'Arrivée F','#126b46')
+    s+='<rect x="34" y="39" width="110" height="173" rx="13" fill="#edf5ff" stroke="#1b5fc4" stroke-width="2"/><rect x="206" y="39" width="110" height="224" rx="13" fill="#eff9f3" stroke="#126b46" stroke-width="2"/>'
+    for y,a,b in [(73,'1','b'),(125,'2','c'),(177,'3','a')]:
+        s+=f'<circle cx="89" cy="{y}" r="17" fill="#fff" stroke="#1b5fc4"/><circle cx="261" cy="{y}" r="17" fill="#fff" stroke="#126b46"/>'+txt(89,y+6,a,'#1b5fc4')+txt(261,y+6,b,'#126b46')
+        s+=f'<path d="M108 {y} H239 L232 {y-5} M239 {y} L232 {y+5}" stroke="#43576e" stroke-width="2.6" fill="none"/>'
+    s+='<circle cx="261" cy="229" r="17" fill="#fff4e8" stroke="#9e4d14" stroke-width="2" stroke-dasharray="4 3"/>'+txt(261,235,'d','#9e4d14')+txt(187,235,'Sans antécédent','#9e4d14',anchor='end')+'</svg>'
+    return s
+
+add(M2,[('Distinguer le codomaine de l’image, puis choisir une restriction',
+    p('Considérons E={1;2;3} et F={a;b;c;d}. Une application est définie par f(1)=b, f(2)=c et f(3)=a. Chaque élément de E possède une seule image. Les trois images sont distinctes : f est injective. Mais d n’a aucun antécédent, donc f n’est pas surjective sur F.')+
+    fig(_application_fleches(),'L’image effective est {a;b;c}. Il suffit ici de changer l’ensemble d’arrivée pour rendre f bijective ; le domaine E n’est pas modifié.')+
+    p('Si on prend comme arrivée F′={a;b;c}, la même règle devient bijective. Sa réciproque échange chaque flèche : b→1, c→2, a→3. À l’inverse, pour une fonction qui prend deux fois la même valeur, il faut parfois restreindre le domaine. Pour u(x)=(x+2)²−3, la restriction à ]−∞;−2] est décroissante et bijective vers [−3;+∞[. En résolvant y=(x+2)²−3 avec x+2≤0, on obtient u⁻¹(y)=−2−√(y+3).')+
+    p('Contrôle : u(−4)=1 et u⁻¹(1)=−4. Sur la branche croissante, on aurait choisi le signe positif devant la racine.'))],
+    [('Soit E={a;b;c}, F={1;2;3}, f(a)=2, f(b)=1, f(c)=2. Est-ce une injection ou une surjection ? Choisir une restriction bijective et écrire sa réciproque.',
+      'Non injective : a et c ont la même image 2. Non surjective : 3 n’est pas atteint. La restriction à {a;b}, en prenant {1;2} comme arrivée, est bijective. <b>f⁻¹(1)=b et f⁻¹(2)=a</b>. La restriction à {b;c} fonctionnerait aussi, avec f⁻¹(2)=c.'),
+     ('g : [1;+∞[ → [0;+∞[, g(x)=√(x−1), h : ℝ → ℝ, h(x)=3−x. Trouver les domaines naturels et expressions de g∘h et h∘g.',
+      'Pour g∘h, il faut h(x)≥1 : 3−x≥1, donc x≤2. <b>(g∘h)(x)=√(2−x)</b> sur ]−∞;2]. Pour h∘g, il faut x≥1 ; le résultat est <b>3−√(x−1)</b> sur [1;+∞[. Dans le premier cas on restreint le domaine de h pour que sa sortie appartienne au domaine de g.'),
+     ('Soit v(x)=(x−3)²+4, définie sur ]−∞;3]. Préciser son image, justifier sa bijection vers cette image et déterminer v⁻¹(8).',
+      'v est continue, strictement décroissante sur ]−∞;3] et son minimum est 4 en x=3. Son image est [4;+∞[. Elle y est bijective. Comme x−3≤0, <b>v⁻¹(y)=3−√(y−4)</b>. Pour y=8, v⁻¹(8)=1 ; contrôle v(1)=4+4=8.')],
+    [],[],['Avant de parler de bijection, écrire explicitement le départ et l’arrivée. Pour une branche quadratique, le signe de la racine est déterminé par le domaine retenu.'])
+M2['pieges'].append('Changer seulement l’ensemble d’arrivée ne rend pas une application injective si deux antécédents partagent déjà la même image.')
+
+def _valeurs_absolues():
+    s=svg_open(350,466,'Deux courbes distinctes : |x−1| a son sommet en (1;0) ; |x|−1 a son sommet en (0;−1), sur mêmes échelles',17)
+    # Repères de mêmes unités ; valeurs calculées aux points d'angle.
+    for top,lab,color,points in [
+        (14,'A : |f(x)|','#9c361c',[(-2,3),(1,0),(3,2)]),
+        (239,'B : f(|x|)','#1768ac',[(-2,1),(0,-1),(3,2)])
+    ]:
+        X=lambda x:154+36*x
+        Y=lambda y:top+176-36*(y+1)
+        s+=txt(14,top+19,lab,color,anchor='start')
+        for t in range(-2,4):
+            s+=f'<path d="M{X(t)} {Y(3)} V{Y(-1)}" stroke="#e0e9ee"/>'+txt(X(t),Y(0)+17,str(t) if t!=0 else '',bold=False)
+        for t in [-1,1,2,3]:
+            s+=f'<path d="M{X(-2)} {Y(t)} H{X(3)}" stroke="#e0e9ee"/>'+txt(X(0)-12,Y(t)+5,str(t),anchor='end',bold=False)
+        s+=f'<path d="M{X(-2)-8} {Y(0)} H{X(3)+10} M{X(0)} {Y(-1)+8} V{Y(3)-9}" stroke="#27364e" stroke-width="1.8" fill="none"/>'
+        s+=f'<path d="M{X(0)} {Y(-1)} L{X(3)} {Y(2)}" stroke="#8593a0" stroke-width="2.5" stroke-dasharray="5 4" fill="none"/>'
+        s+='<polyline points="'+ ' '.join(f'{X(x)},{Y(y)}' for x,y in points)+f'" stroke="{color}" stroke-width="3.2" fill="none"/>'
+        vx,vy=points[1]
+        s+=f'<circle cx="{X(vx)}" cy="{Y(vy)}" r="5" fill="{color}"/>'+txt(X(vx)+10,Y(vy)+(34 if vy==0 else 20),f'({vx};{vy})',color,anchor='start')
+        s+=txt(X(3)+19,Y(0)+5,'x')+txt(X(0)+10,Y(3)+4,'y')
+    s+=txt(175,455,'Même échelle dans les deux repères','#1d2540',bold=False)+'</svg>'
+    return s
+
+add(M5,[('Reconnaître les courbes associées sans confondre deux valeurs absolues',
+    p('Partons de f(x)=x−1. La courbe de <span class="hl">|f(x)|</span> garde la partie de f située au-dessus de l’axe des abscisses et renvoie la partie négative au-dessus. Son sommet est (1;0). La courbe de <span class="hl">f(|x|)</span> se construit autrement : conserver seulement la moitié droite de f, puis la réfléchir par rapport à l’axe des ordonnées. Son sommet est (0;−1).')+
+    fig(_valeurs_absolues(),'Le tracé orange est |x−1| ; le tracé bleu est |x|−1. Les deux courbes ne sont pas égales. Les axes et les unités sont identiques dans les deux repères. Les pointillés gris rappellent la partie droite de la courbe de f.')+
+    p('Une vérification simple évite une erreur de construction : pour x=0, |f(0)|=1 alors que f(|0|)=−1. De plus, f(|x|) est paire lorsque f est définie sur tous les |x| considérés, alors que |f(x)| ne l’est pas nécessairement.')+
+    p('Pour une fonction homographique, les mêmes outils servent à lire une symétrie. Avec h(x)=2/(x+2)+1, écrire le domaine x≠−2 ; le centre est I(−2;1). Vérifier que h(−4−x)+h(x)=2. Si h est considérée de ℝ∖{−2} vers ℝ∖{1}, elle est bijective. La courbe de h⁻¹ est le reflet de la courbe de h sur la droite y=x ; ses asymptotes sont donc x=1 et y=−2.'))],
+    [('Pour f(x)=x−2, comparer g(x)=|f(x)| et k(x)=f(|x|). Donner les zéros, les axes de symétrie et les valeurs en x=−3 puis x=0.',
+      'g(x)=|x−2| : zéro 2, axe x=2, g(−3)=5 et g(0)=2. k(x)=|x|−2 : zéros −2 et 2, axe x=0, k(−3)=1 et k(0)=−2. <b>Les courbes sont différentes</b> : l’une replie les ordonnées négatives, l’autre réfléchit la partie droite.'),
+     ('Soit f : ℝ∖{3} → ℝ∖{−1}, f(x)=−1+4/(x−3). Déterminer le centre de sa courbe, vérifier la bijection, puis donner la réciproque et son centre.',
+      'Le domaine est stable par x↦6−x et f(6−x)+f(x)=−2 : <b>I(3;−1)</b>. Pour y≠−1, y+1=4/(x−3) donne un unique x=3+4/(y+1), qui n’est pas 3. Donc f est bijective et f⁻¹(y)=3+4/(y+1). La courbe réciproque est symétrique de celle de f par rapport à y=x : son centre est <b>J(−1;3)</b>.')],[],[],['Pour construire une courbe associée, suivre un point repère et contrôler une valeur numérique ; pour le reflet de la réciproque, garder la même unité sur les deux axes.'])
+M5['pieges'].append('Confondre |f(x)| (agir sur l’ordonnée) et f(|x|) (agir sur l’abscisse avant d’appliquer f).')
+
+M1['source'] += ' Repère pour la Terminale : <a href="../../maths/s2/2026_g1_sujet.pdf">Bac sciences 2026, 1er groupe, exercice 1 question 1</a> : factorisation d’un polynôme dans ℂ (prolongement étudié en Terminale, pas au programme de Première).'
+M2['source'] += ' Repère pour la Terminale : <a href="../../maths/s2/2026_g1_sujet.pdf">Bac sciences 2026, 1er groupe, problème C</a> : restriction bijective et représentation de la réciproque.'
+M5['source'] += ' Repère pour la Terminale : <a href="../../maths/s2/2026_g1_sujet.pdf">Bac sciences 2026, 1er groupe, problème B, question 3 et partie C</a> : domaine, valeur absolue et courbe réciproque, avec de nouvelles fonctions au programme de Terminale.'
