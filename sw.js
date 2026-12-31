@@ -1,4 +1,4 @@
-var CACHE="bac-s2-v1235";
+var CACHE="bac-s2-v1236";
 var CORE=["./","index.html","bac.html","site-nav.css","site-nav.js","manifest.json","icon-192.png","icon-512.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(CORE)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf("bac-s2-")===0&&k!==CACHE}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
@@ -32,9 +32,9 @@ self.addEventListener("fetch",function(e){
   }).catch(function(){return horsLigne(e.request)}));
   return;
  }
- // Le script des corrigés doit être actualisé même si l’ancienne version est en cache.
- var u=new URL(e.request.url), doc=new URL("corrections/document.js",self.registration.scope);
- if(u.origin===doc.origin&&u.pathname===doc.pathname){
+ // Les scripts des corrigés et du catalogue doivent être actualisés même si une ancienne version est en cache.
+ var u=new URL(e.request.url), doc=new URL("corrections/document.js",self.registration.scope), catalogue=new URL("annales-ui.js",self.registration.scope);
+ if(u.origin===doc.origin&&(u.pathname===doc.pathname||u.pathname===catalogue.pathname)){
   e.respondWith(fetch(e.request,{cache:"reload"}).then(function(res){
    if(!res.ok)throw new Error("Script indisponible");
    var cp=res.clone();

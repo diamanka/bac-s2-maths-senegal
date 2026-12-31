@@ -4194,3 +4194,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-31 22:05 (Paris) — Dot — Filtres sans résultat
 - BFEM HG : filtres 2e groupe/remplacement vides sans explication. Ajout d'un message accessible dans annales-ui.js, retiré dès qu'un filtre contient des cartes ; aucun document ni classement modifié. Cache v1235. 16 mesures mobiles sur 8 pages BFEM/CFEE et navigation HG (statistiques, fiches, exercices, corrigé) réussies avant modification. Nouvelle recherche HG 2006 : recueil public indexé commence en 2007 ; Ndar24 2016 ne liste pas arabe LV2 ; philo L 2009 source presse partielle, aucun nouveau sujet. Vérifier filtres en public.
+
+### 2026-12-31 22:12 (Paris) — Dot — Actualiser le script annales
+- #744 v1235 public par empreintes ; navigateur déjà ouvert gardait annales-ui.js?v=1 en cache. Étendre la stratégie existante de rechargement réseau de document.js à annales-ui.js, avec repli hors ligne inchangé. Cache v1236 ; aucun document modifié.
