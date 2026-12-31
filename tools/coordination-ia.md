@@ -4027,3 +4027,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - Pages web : `corrections/document.css`, `corrections/document.js`, `site-nav.js`.
 - Non marqués : 63 PDF protégés contre la modification ; 28 fichiers de tiers dont une marque avait été retirée (`tools/filigrane-exclus.json`). **Ne pas retirer la marque d’un autre site ; à défaut, ajouter le fichier à cette liste.**
 - Contrôle : publication complète sur une copie, 6 287 documents marqués ; 3 505 PDF comparés avant/après (nombre de pages, dernière page) ; écran 390 px et impression.
+
+
+### 2026-12-31 11:38 (Paris) — Dot — Approfondissement de mathématiques Première L’1/L2
+- Trois chapitres, fiche commune adaptée aux deux séries : fonctions homographiques (coût moyen et asymptote), suites arithmétiques/géométriques (versements et sommes cumulées), statistiques à deux variables (nuage et droite de Mayer). Référentiel octobre 2006, Première L, pp. 92–94, copie consultable du programme déjà référencée. Aucune revendication d’un nouveau programme.
+- Trois dossiers originaux avec solutions détaillées, six nouveaux accès corrigés, dix activités par fiche contre neuf auparavant ; les neuf activités existantes restent identiques. Trois graphiques SVG légers et contextualisés, données fictives, calculs vérifiés. Six pages et deux catalogues ajustés ; 667 pages générées, seules les six cibles changent, index intacts. Cache v1204. Aucun PDF, annale, corrigé historique, quiz ou chantier Claude modifié. Contrôle public après fusion.
