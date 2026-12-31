@@ -82,11 +82,22 @@
     state.frameObserver?.disconnect();
     state.task?.destroy().catch(() => {});
     reader.querySelector('.ann-render')?.replaceChildren();
+    reader.querySelector('.ann-mention')?.remove();
     delete reader.dataset.open;
   }
 
   function zoneRendu(reader) {
     return reader.querySelector('.ann-render') ?? reader.appendChild(Object.assign(document.createElement('div'), {className:'ann-render'}));
+  }
+
+  // Mention discrète sous les sujets (accord d’Ousmane, 31/12/2026). Hors du document : PDF et scans restent intacts.
+  function mentionSujet(reader) {
+    if (reader.closest('.ann-correction') || !/^Sujet/.test(reader.querySelector('a').textContent.trim()) || reader.querySelector('.ann-mention')) return;
+    const p = document.createElement('p');
+    p.className = 'ann-mention'; p.lang = 'fr'; p.dir = 'ltr';
+    p.textContent = 'Copie gratuite sur annalesdusenegal.com';
+    p.style.cssText = 'margin:.35rem 0 .6rem;text-align:center;font:500 12px/1.4 system-ui,sans-serif;color:inherit;opacity:.8';
+    reader.append(p);
   }
 
   async function render(reader) {
@@ -98,6 +109,7 @@
     active.add(reader);
     states.set(reader, state);
     reader.dataset.open = 'true';
+    mentionSujet(reader);
     const live = () => states.get(reader) === state;
     const fail = () => {
       if (!live()) return;

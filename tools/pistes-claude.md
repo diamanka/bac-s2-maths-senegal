@@ -34,7 +34,6 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 
 ## Bloqué, demande un document ou une décision
 
-- Mention discrète au bas des sujets officiels (« copie gratuite sur annalesdusenegal.com ») : exemple envoyé à Ousmane, attendre sa réponse. Pas de droit d’auteur sur ces sujets.
 - Maths L 2015 et 2020, 1er groupe : sujet officiel avec son code introuvable.
 - Maths L-AR 2021, 2e groupe : énoncé ambigu à l'exercice 3 (10 % de 24 candidats).
 
@@ -44,3 +43,4 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 - 2026-12-31, 0 h 15 : essai de filigrane sur six corrigés de maths S2, par exemple https://annalesdusenegal.com/corrections/maths-s2-2025-g2
 - 2026-12-31, 0 h 30 : filigrane et mention « ne doit pas être vendu » sur tous les corrigés rédigés du bac, du BFEM et des concours.
 - 2026-12-31, 3 h 21 : maths S2, S2A, S4 et S5, 2e groupe, 2022 et 2021 : deux corrigés vérifiés et réécrits en vraies pages, lisibles sur téléphone, avec le barème, le tableau de variations et la courbe. Ils remplacent les anciennes images. https://annalesdusenegal.com/corrections/maths-s2-2022-g2 et https://annalesdusenegal.com/corrections/maths-s2-2021-g2
+- 2026-12-31, 07 h 45 : accord d’Ousmane ; mention « Copie gratuite sur annalesdusenegal.com » affichée sous les sujets (lecteur intégré, sujets transcrits, maths S). PDF et scans inchangés.

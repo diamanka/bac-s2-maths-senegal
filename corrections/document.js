@@ -2,6 +2,13 @@
    jamais un sujet transcrit ni un corrigé ou une grille officiels. */
 if(/\/corrections\//.test(location.pathname)&&!/officiel/i.test(location.pathname)&&!document.querySelector('meta[name=annales-sujet-transcrit]'))
   document.documentElement.setAttribute('data-marque','1');
+/* Sujets transcrits ouverts seuls : mention discrète en bas, sans filigrane (accord d’Ousmane, 31/12/2026).
+   Dans le lecteur intégré, annales-ui.js pose déjà la même mention. */
+if(document.querySelector('meta[name=annales-sujet-transcrit]')&&window.self===window.top)(function(){
+  var st=document.createElement('style');
+  st.textContent='main::after{content:"Copie gratuite sur annalesdusenegal.com";display:block;margin:.6rem 0 0;text-align:center;direction:ltr;font:500 12px/1.4 system-ui,sans-serif;color:inherit;opacity:.8}';
+  document.head.appendChild(st);
+})();
 /* Formules scientifiques (20/12/2026) : KaTeX, choisi plus léger que MathJax
    pour un site statique lu sur téléphone. Chargé seulement si la page contient
    des formules \(...\), \[...\] ou $$...$$, pour ne pas alourdir les autres
