@@ -34,8 +34,11 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 
 ## Bloqué, demande un document ou une décision
 
-- Maths L 2015 et 2020, 1er groupe : sujet officiel avec son code introuvable.
-- Maths L-AR 2021, 2e groupe : énoncé ambigu à l'exercice 3 (10 % de 24 candidats).
+
+## Classé par Ousmane le 31/12/2026 : ne plus le lui redemander
+
+- Maths L 2015 et 2020, 1er groupe : nouvelle recherche web sans original avec son code. Laisser « Rédigé non vérifié ». Pistes non ouvertes, à essayer seulement si l’occasion se présente : `terminales.examen.sn/tele/general/2020/groupe1/l_math2020.pdf` et la fiche maths L 2015 de NiangProgrammeur (compte gratuit demandé).
+- Maths L-AR 2021, 2e groupe, exercice 3 : laisser en l’état.
 
 ## Fait
 
