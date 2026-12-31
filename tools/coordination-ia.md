@@ -4190,3 +4190,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2026-12-31 21:35 (Paris) — Dot — Trois derniers chapitres maths Première S1
 - Référentiel S1/S3 2006 : pp. 25–26 (rapport de distances, homothétie-translation), 37–38 (étude de fonctions et primitives), pages indexées 3–4 et 15–16 du PDF `https://www.examens-concours.net/curricula/SEN-Maths-1er-S1-et-S3.pdf`. Bac S1 2023 normal 2023GS21NA0124 en appui Terminale distinct pour étude de fonction.
 - 5 nouveaux exercices originaux, 3 figures SVG inspectées à 330 px : cercle de rapport constant, centre fixe, variations d'une primitive. Calculs vérifiés indépendamment, 25 anciennes réponses préservées à l'identique. Les 13 chapitres ont désormais 10 exercices chacun (130 au total). 667 fiches régénérées, seuls 3 HTML cibles changent, index intacts. Aucun PDF, sujet, corrigé Bac ou quiz modifié. Cache v1234, contrôler le déploiement et les trois accès QA.
+
+
+### 2026-12-31 22:05 (Paris) — Dot — Filtres sans résultat
+- BFEM HG : filtres 2e groupe/remplacement vides sans explication. Ajout d'un message accessible dans annales-ui.js, retiré dès qu'un filtre contient des cartes ; aucun document ni classement modifié. Cache v1235. 16 mesures mobiles sur 8 pages BFEM/CFEE et navigation HG (statistiques, fiches, exercices, corrigé) réussies avant modification. Nouvelle recherche HG 2006 : recueil public indexé commence en 2007 ; Ndar24 2016 ne liste pas arabe LV2 ; philo L 2009 source presse partielle, aucun nouveau sujet. Vérifier filtres en public.

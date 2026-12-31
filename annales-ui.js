@@ -71,6 +71,23 @@
       if (card.hidden) card.open = false;
     }
     for (const section of root.querySelectorAll('.ann-section')) section.hidden = !section.querySelector('.ann-card:not([hidden])');
+    // Un filtre sans épreuve doit rester explicite, notamment sur téléphone.
+    let empty = root.querySelector('.ann-filter-empty');
+    const tabs = root.querySelector('.ann-tabs');
+    if (!empty && tabs) {
+      empty = document.createElement('p');
+      empty.className = 'ann-hint ann-filter-empty';
+      empty.setAttribute('role','status');
+      empty.hidden = true;
+      tabs.after(empty);
+    }
+    if (empty) {
+      const hasCards = !!root.querySelector('.ann-card:not([hidden])');
+      empty.hidden = hasCards;
+      empty.textContent = hasCards ? '' : group === 'all'
+        ? 'Aucune épreuve répertoriée pour le moment.'
+        : 'Aucune épreuve répertoriée dans ce groupe. Choisissez « Tous les groupes » pour voir les autres épreuves.';
+    }
   }
 
   function clear(reader) {
