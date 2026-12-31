@@ -1849,3 +1849,6 @@ M11['pieges'].append('Ne pas compter les mêmes comités deux fois : séparer «
 # Repères facultatifs : les applications en Terminale sont distinctes du programme de Première.
 M4['source'] += ' Repère pour la Terminale : <a href="../../maths/s2/2023_g2_sujet.pdf">Bac sciences 2023, 2e groupe, exercice 1 question 1</a> (forme trigonométrique d’un complexe, réutilisation des angles et des valeurs exactes). Copie web vérifiée.'
 M7['source'] += ' Repère pour la Terminale : <a href="../../maths/s2/2020_g2_sujet.pdf">Bac sciences 2020, 2e groupe, exercice 1 question 2</a> (suite auxiliaire géométrique à partir d’une récurrence affine). Copie web vérifiée.'
+
+# Formule condensée pour tenir sur 320 px ; mêmes termes et même somme.
+M7['retenir'][0] = M7['retenir'][0].replace(r"\(N\times\dfrac{\text{premier terme}+\text{dernier terme}}{2}\)</span> (N = nombre de termes)", r"\(S=\dfrac{N(a+b)}{2}\)</span> (a = premier terme, b = dernier terme, N = nombre de termes)")
