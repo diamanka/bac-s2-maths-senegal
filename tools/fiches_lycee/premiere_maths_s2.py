@@ -1770,3 +1770,82 @@ add(M11,[
  ('Six élèves : président et secrétaire, puis équipe non ordonnée de deux. Nombre ?','6×5=30 ; C(6;2)=15.'),
  ('Urne avec 3 rouges distinctes et 2 bleues distinctes : tirages successifs sans remise de deux couleurs différentes ?','3×2+2×3=12.')],
  ['Cardinal de l’union : n(E∪F)=n(E)+n(F)−n(E∩F).','Produit cartésien |E×F|=|E||F|.'])
+
+# 31 décembre 2026 : trois compléments ciblés du référentiel S2/S4 (pp.47, 48, 52–53).
+# Les exercices historiques et les adresses des fiches sont conservés.
+
+def _cercle_angle_auxiliaire():
+    s=svg_open(390,310,'Cercle unité : les deux points d’abscisse 1/2 forment les angles plus et moins pi sur trois',17)
+    ox,oy,r=170,147,104
+    x=ox+r/2; y=oy-r*sqrt(3)/2
+    s+=axes(ox,oy,35,327,26,267)
+    s+=f'<circle cx="{ox}" cy="{oy}" r="{r}" fill="none" stroke="#1b5fc4" stroke-width="2.5"/><line x1="{x}" y1="48" x2="{x}" y2="247" stroke="#7d3c98" stroke-dasharray="6 4" stroke-width="2"/>'
+    for yy in (y,2*oy-y):
+        s+=f'<line x1="{ox}" y1="{oy}" x2="{x}" y2="{yy}" stroke="#0e6655" stroke-width="3"/>'+pt(x,yy,'#0e6655',5)
+    s+=txt(305,65,'θ = π/3','#0e6655')+txt(305,235,'θ = −π/3','#0e6655')
+    s+=txt(ox-10,oy+21,'O')+txt(x,oy+23,'1/2','#7d3c98')+txt(ox+r,oy+23,'1',bold=False)
+    s+=txt(335,oy-7,'cos θ',bold=False)+txt(ox+5,22,'sin θ',bold=False)
+    s+=txt(195,290,'Deux angles, même cosinus : 1/2','#7d3c98')+'</svg>'
+    return s
+
+add(M4,[('Angle auxiliaire : ramener une somme à un cosinus',
+    p('Pour résoudre <b>a cos x + b sin x = c</b> lorsque a et b ne sont pas tous deux nuls, on pose R = √(a²+b²). On choisit φ tel que cos φ=a/R et sin φ=b/R. Les formules d’addition donnent alors a cos x+b sin x = R cos(x−φ). Le choix de φ dépend des deux signes, pas seulement de la tangente.')+
+    p('<b>Exemple résolu.</b> √3 cos x+sin x=1 sur [0;2π[. Ici R=2, φ=π/6. Donc cos(x−π/6)=1/2. Les deux familles sont x−π/6=π/3+2kπ ou −π/3+2kπ (k entier). Dans l’intervalle demandé, <span class="hl">x=π/2 ou x=11π/6</span>.')+
+    fig(_cercle_angle_auxiliaire(),'Sur le cercle unité, la droite d’abscisse 1/2 coupe le cercle en deux points. Ici θ=x−π/6 ; il faut ensuite ajouter π/6 et ramener les solutions dans l’intervalle.')+
+    p('Avant de chercher un angle, contrôler |c/R| : au-delà de 1, aucun point du cercle ne convient.'))],
+    [('Résoudre cos x+√3 sin x=√3 dans [0;2π[.','R=2 et on choisit φ=π/3. Alors cos(x−π/3)=√3/2, d’où x−π/3=±π/6+2kπ. Dans l’intervalle : <b>S={π/6 ; π/2}</b>. Vérification : aux deux valeurs, le membre de gauche vaut √3.'),
+     ('Résoudre 2cos² x−1=−1/2 dans [0;π[.','La formule de duplication donne cos(2x)=−1/2. Comme 0≤2x&lt;2π, les solutions sont 2x=2π/3 et 4π/3. Ainsi <b>S={π/3 ; 2π/3}</b>.')],
+    ['Angle auxiliaire : normaliser les coefficients avec R=√(a²+b²) avant de chercher les deux familles.'],
+    [],['Après un changement θ=ax+b, revenir à x et vérifier l’intervalle initial.'])
+M4['pieges'].append('Ne pas employer uniquement tan φ=b/a : la tangente ne distingue pas deux angles séparés de π, et a peut être nul.')
+
+
+def _suite_discrete():
+    s=svg_open(400,295,'Suite de volumes en litres, du rang zéro à six, points croissants de zéro vers la limite 48 litres',16)
+    X=lambda n:55+47*n; Y=lambda u:245-3.9*u
+    for u in (0,12,24,36,48):
+        s+=f'<line x1="55" y1="{Y(u)}" x2="355" y2="{Y(u)}" stroke="#d5daea" stroke-width="1"/>'+txt(48,Y(u)+5,u,anchor='end',bold=False)
+    s+=axes(X(0),Y(0),55,367,32,250)
+    s+=f'<line x1="55" y1="{Y(48)}" x2="355" y2="{Y(48)}" stroke="#7d3c98" stroke-width="2.5" stroke-dasharray="6 4"/>'+txt(355,Y(48)-9,'limite 48 L','#7d3c98','end')
+    for n in range(7):
+        u=48*(1-(3/4)**n)
+        s+=txt(X(n),266,n,bold=False)+pt(X(n),Y(u),'#0e6655',5)
+    s+=txt(24,22,'uₙ (L)',anchor='start')+txt(373,282,'n',anchor='end')
+    s+=txt(150,Y(21)+19,'21 L','#0e6655')+txt(336,Y(48)-29,'rang entier',bold=False)+'</svg>'
+    return s
+
+add(M7,[('Modéliser une évolution par récurrence',
+    p('Modèle fictif : un réservoir idéal contient uₙ litres à la fin de l’étape n. À chaque étape, il conserve les trois quarts du volume précédent puis reçoit 12 L. On suppose le réservoir assez grand. On part de u₀=0 : <b>uₙ₊₁=(3/4)uₙ+12</b>. Les premiers termes sont 0 ; 12 ; 21 ; 27,75 ; 32,8125. Le gain n’est pas constant : ce n’est pas une suite arithmétique.')+
+    p('Le volume d’équilibre satisfait ℓ=(3/4)ℓ+12, donc ℓ=48. La suite auxiliaire wₙ=uₙ−48 vérifie wₙ₊₁=(3/4)wₙ et w₀=−48. Par conséquent <span class="hl">uₙ=48[1−(3/4)ⁿ]</span>. Comme (3/4)ⁿ diminue vers zéro, uₙ croît vers 48 L ; il reste strictement inférieur à 48 pour tout rang fini.')+
+    fig(_suite_discrete(),'Les points (n;uₙ) ne sont pas reliés : le modèle ne décrit que les rangs entiers. La droite pointillée est la limite, non un terme atteint.')+
+    p('Une limite n’est pas forcément atteinte. Pour prouver une monotonie, étudier le signe de uₙ₊₁−uₙ au lieu de s’appuyer seulement sur le dessin.'))],
+    [('Dans un modèle de volume fictif, v₀=64 et vₙ₊₁=vₙ/2+16. Calculer v₃, donner vₙ, le sens de variation et la limite.','v₁=48, v₂=40, <b>v₃=36</b>. Le point fixe est ℓ=32. Pour wₙ=vₙ−32, wₙ₊₁=wₙ/2 et w₀=32. Donc vₙ=32+32(1/2)ⁿ : suite strictement décroissante, minorée par 32, de limite <b>32</b>.'),
+     ('Une association fictive reçoit 2400 F CFA le premier jour puis 150 F de moins chaque jour. Calculer les recettes du 9e jour et le total des 9 premiers jours.','Prendre u₀=2400 et r=−150. Le 9e jour correspond à n=8 : u₈=2400−8×150. La recette vaut <b>1200 F CFA</b>. Il y a 9 termes, donc S=9(2400+1200)/2, soit <b>16 200 F CFA</b>.')],
+    ['Pour uₙ₊₁=auₙ+b avec a≠1, soustraire la solution ℓ=b/(1−a) pour obtenir une suite géométrique.'],
+    [],['Après avoir conjecturé la limite sur un graphe discret, justifier algébriquement la formule et la convergence.'])
+M7['methode'][0]='Nature d’une suite : calculer uₙ₊₁−uₙ ; pour le quotient uₙ₊₁/uₙ, vérifier d’abord que uₙ n’est pas nul.'
+
+
+def _choix_comite():
+    s=svg_open(380,255,'Deux cas disjoints pour choisir trois personnes parmi six : avec A, choisir deux parmi cinq ; sans A, choisir trois parmi cinq',17)
+    s+='<rect x="77" y="17" width="226" height="42" rx="8" fill="#eef4ff" stroke="#1b5fc4"/>'+txt(190,44,'3 personnes parmi 6','#1b5fc4')
+    s+='<path d="M190 60 V79 H104 V101 M190 79 H276 V101" fill="none" stroke="#5b6785" stroke-width="2.5"/>'
+    for x,label,k in [(104,'Avec A','2 parmi 5'),(276,'Sans A','3 parmi 5')]:
+        s+=f'<rect x="{x-75}" y="101" width="150" height="77" rx="8" fill="#effaf5" stroke="#0e6655"/>'+txt(x,124,label,'#0e6655')+txt(x,146,k,bold=False)+txt(x,166,'10 comités','#0e6655')
+    s+='<path d="M104 179 V198 H276 V179 M190 198 V213" fill="none" stroke="#5b6785" stroke-width="2.5"/>'+txt(190,240,'Total : 10 + 10 = 20','#7d3c98')+'</svg>'
+    return s
+
+add(M11,[('Choisir en distinguant des cas disjoints',
+    p('On veut former un comité de trois personnes parmi six, sans attribuer de rôles. Le choix n’est pas ordonné. Avec une personne repère A, il existe deux cas : A appartient au comité (choisir deux parmi les cinq autres) ou A n’y appartient pas (choisir trois parmi les cinq autres). Ces cas ne se recouvrent pas.')+
+    fig(_choix_comite(),'Cas disjoints : C(5;2)+C(5;3)=10+10=20=C(6;3). C’est la relation de Pascal illustrée sur un choix réel de personnes.')+
+    p('La règle <span class="hl">C(n;p)=C(n−1;p−1)+C(n−1;p)</span> vient de cette distinction. Dans un problème « au moins un », on peut aussi dénombrer tous les choix puis enlever ceux qui ne remplissent jamais la condition.')+
+    p('Pour un binôme (a+b)ⁿ, le coefficient de aⁿ⁻ᵏbᵏ est C(n;k). Il compte les façons de choisir les k facteurs qui fournissent le terme b.'))],
+    [('Huit élèves dont deux délégués veulent former un comité de quatre, sans rôles distincts. Combien de comités avec au moins un délégué ? Vérifier en séparant les cas.','Tous les comités : C(8;4)=70. Sans délégué : C(6;4)=15. Résultat <b>55</b>. Vérification : exactement un délégué donne 2×C(6;3)=40 ; les deux donnent C(6;2)=15 ; total 40+15=55.'),
+     ('Dans le développement de (2+x)⁵, déterminer le coefficient de x³ et la somme de tous les coefficients.','Le terme en x³ est C(5;3)×2²×x³=10×4×x³ : coefficient <b>40</b>. Pour la somme des coefficients, prendre x=1 : (2+1)⁵. On obtient <b>243</b>.')],
+    ['Relation de Pascal : C(n;p)=C(n−1;p−1)+C(n−1;p), pour 1≤p≤n−1.'],
+    [],['Pour des cas disjoints, additionner leurs cardinaux ; pour « au moins un », vérifier par le complémentaire.'])
+M11['pieges'].append('Ne pas compter les mêmes comités deux fois : séparer « exactement un » de « les deux » ou utiliser le complémentaire.')
+
+# Repères facultatifs : les applications en Terminale sont distinctes du programme de Première.
+M4['source'] += ' Repère pour la Terminale : <a href="../../maths/s2/2023_g2_sujet.pdf">Bac sciences 2023, 2e groupe, exercice 1 question 1</a> (forme trigonométrique d’un complexe, réutilisation des angles et des valeurs exactes). Copie web vérifiée.'
+M7['source'] += ' Repère pour la Terminale : <a href="../../maths/s2/2020_g2_sujet.pdf">Bac sciences 2020, 2e groupe, exercice 1 question 2</a> (suite auxiliaire géométrique à partir d’une récurrence affine). Copie web vérifiée.'
