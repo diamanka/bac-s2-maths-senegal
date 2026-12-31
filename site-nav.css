@@ -106,6 +106,6 @@ body:has(.nav-pills,.home-pill) footer.lvl-foot{padding-bottom:9.5rem} /* place 
    En particulier, les listes d'exercices ne doivent ni agrandir le menu fixe,
    ni transformer le trait tricolore ::after en un élément flex latéral. */
 nav.lvl{display:block;gap:0;padding:0;line-height:1.5}
-nav.lvl>ul{margin:0 auto;padding:0 .75rem;list-style:none}
+body nav.lvl>ul{margin:0 auto;padding:0 .75rem;list-style:none}
 nav.lvl>ul>li{margin:0;padding:0}
-@media (max-width:420px){nav.lvl>ul{padding:0 .3rem}}
+@media (max-width:420px){body nav.lvl>ul{padding:0 .3rem}}
