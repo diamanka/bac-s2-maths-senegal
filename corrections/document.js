@@ -1,8 +1,10 @@
-/* Marque du site (filigrane pâle, voir document.css) : corrigés rédigés du bac seulement,
-   jamais un sujet transcrit ni un corrigé ou une grille officiels. */
-if(/\/corrections\//.test(location.pathname)&&!/officiel/i.test(location.pathname)&&!document.querySelector('meta[name=annales-sujet-transcrit]'))
-  document.documentElement.setAttribute('data-marque','1');
-/* Sujets transcrits ouverts seuls : mention discrète en bas, sans filigrane (accord d’Ousmane, 31/12/2026).
+/* Marque du site (une par feuille, voir document.css). « 1 » : corrigés rédigés, avec la mention « ne doit pas être vendu ».
+   « sujet » : sujets transcrits et documents officiels transcrits, marque de provenance seule (accord d’Ousmane, 31/12/2026). */
+(function(){
+  var transcrit=document.querySelector('meta[name=annales-sujet-transcrit]'),corrige=/\/corrections\//.test(location.pathname);
+  if(transcrit||corrige)document.documentElement.setAttribute('data-marque',transcrit||/officiel/i.test(location.pathname)?'sujet':'1');
+})();
+/* Sujets transcrits ouverts seuls : mention discrète en bas (accord d’Ousmane, 31/12/2026).
    Dans le lecteur intégré, annales-ui.js pose déjà la même mention. */
 if(document.querySelector('meta[name=annales-sujet-transcrit]')&&window.self===window.top)(function(){
   var st=document.createElement('style');

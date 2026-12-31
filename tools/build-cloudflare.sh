@@ -104,6 +104,11 @@ assert not big, f'Fichiers supérieurs à 25 Mio : {big}'
 assert (out/'college/cfee/annales/index.html').is_file(), 'Catalogue CFEE généré absent'
 assert (out/'index.html').is_file()
 PY
+# Filigrane de provenance, une marque par page : copie publiée uniquement, originaux intacts dans Git.
+# Une panne ici ne doit pas empêcher la publication.
+if python -m pip install --disable-pip-version-check 'pypdf==6.21.4'; then
+  python -W ignore tools/filigrane-documents.py --root _site 2>/dev/null || echo 'Filigrane : étape interrompue, publication poursuivie'
+fi
 # Compléter les canoniques absentes sur les URL indexables du sitemap .com.
 # Les transcriptions, PDF, redirections et fichiers de vérification restent intacts.
 python3 tools/canonique-officiel.py --root _site --sitemap-only

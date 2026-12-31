@@ -44,3 +44,4 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 - 2026-12-31, 0 h 30 : filigrane et mention « ne doit pas être vendu » sur tous les corrigés rédigés du bac, du BFEM et des concours.
 - 2026-12-31, 3 h 21 : maths S2, S2A, S4 et S5, 2e groupe, 2022 et 2021 : deux corrigés vérifiés et réécrits en vraies pages, lisibles sur téléphone, avec le barème, le tableau de variations et la courbe. Ils remplacent les anciennes images. https://annalesdusenegal.com/corrections/maths-s2-2022-g2 et https://annalesdusenegal.com/corrections/maths-s2-2021-g2
 - 2026-12-31, 07 h 45 : accord d’Ousmane ; mention « Copie gratuite sur annalesdusenegal.com » affichée sous les sujets (lecteur intégré, sujets transcrits, maths S). PDF et scans inchangés.
+- 2026-12-31, 10 h 15 : accord d’Ousmane ; filigrane très fin, une seule marque par page, sur les PDF, scans, corrigés et sujets transcrits publiés (bac, BFEM, CFEE, concours). Originaux intacts dans Git.

@@ -1,69 +1,71 @@
 #!/usr/bin/env python3
-"""Filigrane très fin sur les sujets (PDF et scans), copie publiée uniquement.
+"""Filigrane très fin, une seule marque par page, sur les documents publiés (PDF, scans, sujets transcrits).
 
-Demande d'Ousmane, 31/12/2026 : garder le nom du site sur une copie imprimée ou reprise ailleurs,
-sans gêner la lecture. Le texte indique la provenance gratuite, il ne revendique pas le sujet.
-Statut : essai, pas encore branché sur la publication ; attendre l’accord d’Ousmane.
-Usage : python3 tools/filigrane-sujets.py --root _site   (jamais sur le dépôt lui-même)
+Demande et accord d'Ousmane, 31/12/2026 : garder le nom du site sur une copie imprimée ou reprise ailleurs,
+sans gêner la lecture. La marque indique la provenance de la copie, elle ne revendique pas le document.
+Usage : python3 tools/filigrane-documents.py --root _site   (jamais sur le dépôt lui-même)
 Un fichier illisible, protégé ou douteux est publié tel quel : une erreur ne bloque pas le site.
+Exclus : tools/filigrane-exclus.json (documents de tiers dont une marque a été retirée).
 """
-import argparse, html, io, json, math, os, re, sys
+import argparse, hashlib, html, io, json, math, os, re, shutil, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from urllib.parse import unquote
 
 HAUT, BAS = 'annalesdusenegal.com', 'Copie gratuite'
 BLEU, OPACITE, ANGLE = (0x17, 0x4d, 0x90), .10, 28
+TAILLE = 40  # corps du texte pour une page large de 595 points
+IMAGES = {'.jpg', '.jpeg', '.png', '.webp'}
 MARQUE = '/AnnalesFiligrane'
+SVG = ('data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22560%22%20height=%221100%22%3E%3Cg%20transform=%22rotate%28-28%20280%20550%29%22%20'
+       'font-family=%22Arial%2Csans-serif%22%20font-weight=%22700%22%20text-anchor=%22middle%22%20fill=%22%23174d90%22%20fill-opacity=%22.1%22%3E%3Ctext%20x=%22280%22%20y=%22550%22%20'
+       'font-size=%2240%22%3Eannalesdusenegal.com%3C/text%3E%3Ctext%20x=%22280%22%20y=%22580%22%20font-size=%2220%22%3ECopie%20gratuite%3C/text%3E%3C/g%3E%3C/svg%3E')
+EXCLUS = set(json.loads((Path(__file__).parent / 'filigrane-exclus.json').read_text(encoding='utf-8'))['fichiers'])
 
 
-def sujets(root):
-    """Fichiers présentés comme « Sujet » dans les lecteurs, jamais ceux qui servent aussi de corrigé."""
-    s, c = set(), set()
-    jeton = re.compile(r'<details([^>]*)>|</details>|class="ann-reader"([^>]*)><a href="([^"]*)"[^>]*>([^<]*)')
-    for p in root.rglob('*.html'):
-        t = p.read_text(encoding='utf-8', errors='ignore')
-        if 'ann-reader' not in t:
-            continue
-        pile = []
-        for m in jeton.finditer(t):
-            if m[0] == '</details>':
-                pile = pile[:-1]
-            elif m[0].startswith('<details'):
-                pile.append('ann-correction' in m[1])
-            else:
-                im = re.search(r'data-images="([^"]*)"', m[2])
-                for u in json.loads(html.unescape(im[1])) if im else [html.unescape(m[3])]:
-                    if re.match(r'[a-z]+:|//', u, re.I):
-                        continue
-                    q = Path(os.path.normpath(p.parent / unquote(re.split('[?#]', u)[0])))
-                    (s if m[4].strip().startswith('Sujet') and not any(pile) else c).add(q)
-    # Sujets reliés autrement que par le lecteur, et scans de la page maths S (s1.jpg, s2.jpg…).
-    s |= {p for p in root.rglob('*.pdf') if 'sujet' in p.name.lower() and not re.search('corrig', p.name, re.I)}
+def documents(root):
+    """Tous les PDF, et les images qui sont des pages de sujets ou de corrigés."""
+    s = {p for p in root.rglob('*.pdf') if 'lecteur-pdf' not in p.parts}
+    s |= {p for p in root.rglob('pages/*') if p.suffix.lower() in IMAGES}
     for d in ('sujets', 'sujets-lecture'):
-        s |= {p for p in (root / d).rglob('s*') if re.fullmatch(r's\d+\.(jpg|jpeg|webp|png)', p.name)}
+        s |= {p for p in (root / d).rglob('*') if p.stem[:1] in 'sc' and p.stem[1:].isdigit() and p.suffix.lower() in IMAGES}
     r = root.resolve()
-    return sorted(p for p in s - c if p.suffix.lower() in {'.pdf', '.jpg', '.jpeg', '.png', '.webp'}
-                  and p.is_file() and r in p.resolve().parents)
+    for p in root.rglob('*.html'):
+        for m in re.finditer(r'data-images="([^"]*)"', p.read_text(encoding='utf-8', errors='ignore')):
+            try:
+                urls = json.loads(html.unescape(m[1]))
+            except ValueError:
+                continue
+            for u in urls:
+                q = Path(os.path.normpath(p.parent / unquote(re.split('[?#]', u)[0])))
+                if not re.match('[a-z]+:|//', u, re.I) and q.suffix.lower() in IMAGES and q.is_file() and r in q.resolve().parents:
+                    s.add(q)
+    return sorted(s)
 
 
-def positions(w, h):
-    """Motif décalé : environ cinq marques sur une page A4, quelle que soit l'échelle."""
-    pas_x, pas_y = w * .62, h * .24
-    for j in range(4):
-        for i in range(-1, 2):
-            yield w * .5 + (i + (.5 if j % 2 else 0)) * pas_x, h * .14 + j * pas_y
+def transcriptions(root):
+    """Sujets HTML du collège et des concours, sans le script commun des documents."""
+    n = 0
+    style = ('<style>body{position:relative}body::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;'
+             'background:url("%s") center top/min(560px,100%%) 1100px repeat-y;-webkit-print-color-adjust:exact;print-color-adjust:exact}</style></head>' % SVG)
+    for d in ('concours', 'college'):
+        for p in (root / d).rglob('sujets/**/*.html'):
+            t = p.read_text(encoding='utf-8')
+            if p.name != 'index.html' and '</head>' in t and 'document.js' not in t and 'http-equiv' not in t:
+                p.write_text(t.replace('</head>', style, 1), encoding='utf-8'); n += 1
+    return n
 
 
-def pdf(p):
+def pdf(p, ajout=True):
     from pypdf import PdfReader, PdfWriter
-    from pypdf.generic import (ArrayObject, DecodedStreamObject, DictionaryObject, FloatObject, NameObject as N)
+    from pypdf.generic import (ArrayObject, DecodedStreamObject, DictionaryObject, FloatObject, NameObject as N, NullObject)
     brut = p.read_bytes()
     lu = PdfReader(io.BytesIO(brut))
     if lu.is_encrypted:
         return 'protégé'
     n = len(lu.pages)
-    w = PdfWriter(io.BytesIO(brut), incremental=True)
+    # Ajout en fin de fichier : le contenu d'origine n'est pas réécrit. Sinon, copie complète.
+    w = PdfWriter(io.BytesIO(brut), incremental=True) if ajout else PdfWriter(clone_from=lu)
     police = w._add_object(DictionaryObject({N('/Type'): N('/Font'), N('/Subtype'): N('/Type1'), N('/BaseFont'): N('/Helvetica-Bold')}))
     gs = w._add_object(DictionaryObject({N('/Type'): N('/ExtGState'), N('/ca'): FloatObject(OPACITE)}))
     ouvre = DecodedStreamObject(); ouvre.set_data(b'q\n'); ouvre = w._add_object(ouvre)
@@ -76,12 +78,12 @@ def pdf(p):
         cle = (x0, y0, L, H, rot)
         if cle not in formes:
             vl, vh = (H, L) if rot in (90, 270) else (L, H)
-            t = vl / 595 * 25
+            t = min(vl / 595, vh / 595) * TAILLE
             # Repère « vu par le lecteur » ramené dans le repère de la page tournée.
             m = {0: (1, 0, 0, 1, x0, y0), 90: (0, 1, -1, 0, x0 + L, y0), 180: (-1, 0, 0, -1, x0 + L, y0 + H), 270: (0, -1, 1, 0, x0, y0 + H)}[rot]
             c, s = math.cos(math.radians(ANGLE)), math.sin(math.radians(ANGLE))
             o = ['q /Gs gs %.3f %.3f %.3f rg %g %g %g %g %.2f %.2f cm' % (r, g, b, *m)]
-            for x, y in positions(vl, vh):
+            for x, y in ((vl / 2, vh / 2),):
                 # Largeurs Helvetica-Bold : 11,06 em et 6,95 em.
                 o.append('q %.4f %.4f %.4f %.4f %.2f %.2f cm BT /F %.2f Tf %.2f 0 Td (%s) Tj ET BT /F %.2f Tf %.2f %.2f Td (%s) Tj ET Q'
                          % (c, s, -s, c, x, y, t, -t * 11.06 / 2, HAUT, t * .5, -t * .5 * 6.95 / 2, -t * .75, BAS))
@@ -93,25 +95,31 @@ def pdf(p):
             formes[cle] = w._add_object(f)
         res = page.get('/Resources')
         res = DictionaryObject(res.get_object()) if res is not None else DictionaryObject()
-        xo = DictionaryObject(res['/XObject'].get_object()) if '/XObject' in res else DictionaryObject()
+        xo = res['/XObject'].get_object() if '/XObject' in res else None
+        xo = DictionaryObject(xo) if isinstance(xo, DictionaryObject) else DictionaryObject()
         if MARQUE in xo:
             return 'déjà marqué'
         xo[N(MARQUE)] = formes[cle]; res[N('/XObject')] = xo; page[N('/Resources')] = res
         ferme = DecodedStreamObject(); ferme.set_data(b'\nQ\nq ' + MARQUE.encode() + b' Do Q\n')
         cont = page.get('/Contents')
         brute = page.raw_get('/Contents') if cont is not None else None
-        corps = list(cont.get_object()) if isinstance(cont.get_object() if cont is not None else None, ArrayObject) else ([brute] if brute is not None else [])
+        objet = cont.get_object() if cont is not None else None
+        corps = list(objet) if isinstance(objet, ArrayObject) else [] if objet is None or isinstance(objet, NullObject) else [brute]
         page[N('/Contents')] = ArrayObject([ouvre, *corps, w._add_object(ferme)])
     s = io.BytesIO(); w.write(s); neuf = s.getvalue()
     v = PdfReader(io.BytesIO(neuf))
     assert len(v.pages) == n and all(MARQUE in q['/Resources']['/XObject'] for q in v.pages)
+    # Second avis par Poppler : un PDF que les autres lecteurs n'ouvriraient pas n'est jamais publié.
+    if shutil.which('pdfinfo'):
+        q = subprocess.run(['pdfinfo', '-'], input=neuf, capture_output=True)
+        assert q.returncode == 0 and re.search(rb'^Pages:\s+%d\s*$' % n, q.stdout, re.M), 'refusé par Poppler'
     return neuf
 
 
 def image(p):
     from PIL import Image, ImageDraw, ImageFont
     im = Image.open(p); fmt = im.format; dpi = im.info.get('dpi'); im = im.convert('RGB'); L, H = im.size
-    t = L / 595 * 25
+    t = min(L, H) / 595 * TAILLE
     f1, f2 = ImageFont.load_default(size=t), ImageFont.load_default(size=t * .5)
     masque = Image.new('L', im.size, 0)
     tuile = Image.new('L', (int(t * 13), int(t * 13)), 0); d = ImageDraw.Draw(tuile); m = tuile.width / 2
@@ -119,8 +127,7 @@ def image(p):
     d.text((m, m), HAUT, font=f1, fill=a, anchor='ms', stroke_width=max(0, round(t / 40)), stroke_fill=a)
     d.text((m, m + t * .75), BAS, font=f2, fill=a, anchor='ms')
     tuile = tuile.rotate(ANGLE, Image.BICUBIC)
-    for x, y in positions(L, H):
-        masque.paste(tuile, (int(x - m), int(H - y - m)), tuile.point(lambda v: 255 if v else 0))
+    masque.paste(tuile, (int(L / 2 - m), int(H / 2 - m)))
     im.paste(BLEU, (0, 0), masque)
     s = io.BytesIO(); o = {'dpi': dpi} if dpi and fmt == 'JPEG' else {}
     im.save(s, fmt, **({'quality': 88, 'optimize': True, **o} if fmt == 'JPEG' else {'quality': 85} if fmt == 'WEBP' else {}))
@@ -129,7 +136,15 @@ def image(p):
 
 def traiter(p):
     try:
-        r = (pdf if p.suffix.lower() == '.pdf' else image)(p)
+        if hashlib.sha256(p.read_bytes()).hexdigest() in EXCLUS:
+            return p, 'exclu', 0
+        if p.suffix.lower() == '.pdf':
+            try:
+                r = pdf(p)
+            except Exception:
+                r = pdf(p, ajout=False)
+        else:
+            r = image(p)
         if isinstance(r, str):
             return p, r, 0
         avant = p.stat().st_size
@@ -145,11 +160,15 @@ if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('--root', type=Path, required=True); root = a.parse_args().root
     if (root / '.git').exists():
         sys.exit('Refus : ce dossier est un dépôt Git, les originaux doivent rester intacts.')
-    L = sujets(root)
+    L = documents(root)
     with ProcessPoolExecutor() as ex:
         R = list(ex.map(traiter, L, chunksize=8))
     ok = [r for r in R if r[1] == 'ok']
-    print(f'Filigrane : {len(ok)} sujets sur {len(L)} ; {sum(r[2] for r in ok) / 1e6:+.1f} Mo')
+    print('Sujets transcrits marqués :', transcriptions(root))
+    print(f'Filigrane : {len(ok)} documents sur {len(L)} ; {sum(r[2] for r in ok) / 1e6:+.1f} Mo')
+    reste = {}
     for p, e, _ in R:
         if e != 'ok':
-            print(' ', p.relative_to(root), ':', e)
+            reste.setdefault(e, []).append(str(p.relative_to(root)))
+    for e, l in reste.items():
+        print(f'  {e} : {len(l)}, dont', ', '.join(l[:4]))
