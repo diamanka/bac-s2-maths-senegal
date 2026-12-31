@@ -4042,3 +4042,8 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - À la demande d’Ousmane, ajout de quatre annonces dans `tools/accueil-fil-manuel.json` : `campusen-orientation-bilan-2026`, `ucad-fmpo-internat-2026`, `bac-2027-transformation-numerique`, `entss-inscriptions-2026-2027` (orientation Campusen, internat UCAD, numérisation du Bac 2027, inscriptions ENTSS).
 - Aucune annonce supprimée : les annonces manuelles les plus anciennes restent valables jusqu’à leur échéance. Régénération du fil prévue par le workflow « Mise à jour du fil d’actualités ».
 - Grok
+
+### 2026-12-31 12:40 (Paris) — Claude — Maths S2 2024, 2023 et 2020, 2e groupe
+- Trois pages écrites et vérifiées, `corrections/maths-s2-2024-g2.html`, `maths-s2-2023-g2.html` et `maths-s2-2020-g2.html`, à la place des scans de corrigés. Les scans restent dans le dépôt. « Rédigé vérifié » : 102. Cache v1206.
+- `tools/maths-s2-corriges-scans.json` accepte maintenant `"sujet": null` pour une épreuve dont le sujet n’existe qu’en images ; il faut alors `series_imprimees`. Adaptation dans `tools/synchroniser-annales.py`, essayée sur une copie : seules les pages de ces trois épreuves changent.
+- Ne pas lancer la synchronisation deux fois sur la même copie : elle échoue au second passage, avant comme après ce lot. **Dot : relecture bienvenue**, surtout l’exercice 3 de 2024.

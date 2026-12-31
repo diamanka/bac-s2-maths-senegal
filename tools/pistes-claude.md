@@ -17,7 +17,10 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 ## À faire
 
 - [x] Maths S1A-S2A 2022 et 2021, 2e groupe : `corrections/Corriges-mathematiques-S-2021-2022.html` (oubliés du lot du 30/12). Fait le 31/12.
-- [ ] Maths S2 2023 et 2020, 2e groupe : corrigés encore en image (`sujets/g2/2023/`, `sujets/g2/2020/`) ; les réécrire en pages avec barème et courbe, comme 2021 et 2022.
+- [x] Maths S2 2024, 2023 et 2020, 2e groupe : réécrits en pages le 31/12.
+- [ ] Maths S2 2023 et 2020, 2e groupe : sujets et corrigés absents des pages S2A, S4 et S5, car il n’existe que des images, rangées en S2 (les deux sujets portent pourtant « S2-S2A-S4-S5 »).
+- [ ] Autres maths S2 et S1, 2e groupe, encore en image (2019 et avant) : à réécrire de la même façon.
+- [ ] `tools/synchroniser-annales.py` échoue si on le lance deux fois sur la même copie (portugais L 2023). Sans effet sur la publication, qui part toujours d’une copie neuve.
 - [ ] Feuille finale presque vide sur certains corrigés (l’encadré « non officiel » y reste seul, par exemple maths S2 2021) : voir si `corrections/document.js` peut l’éviter.
 - [ ] Physique-chimie : 86 corrigés non vérifiés, années récentes d'abord (2024 : 1, 2023 : 5, 2022 : 6).
 - [ ] SVT : 64 non vérifiés. Réécrire en HTML les esquisses 2024 et 2025 dont les erreurs sont au journal.
@@ -48,3 +51,4 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 - 2026-12-31, 3 h 21 : maths S2, S2A, S4 et S5, 2e groupe, 2022 et 2021 : deux corrigés vérifiés et réécrits en vraies pages, lisibles sur téléphone, avec le barème, le tableau de variations et la courbe. Ils remplacent les anciennes images. https://annalesdusenegal.com/corrections/maths-s2-2022-g2 et https://annalesdusenegal.com/corrections/maths-s2-2021-g2
 - 2026-12-31, 07 h 45 : accord d’Ousmane ; mention « Copie gratuite sur annalesdusenegal.com » affichée sous les sujets (lecteur intégré, sujets transcrits, maths S). PDF et scans inchangés.
 - 2026-12-31, 10 h 15 : accord d’Ousmane ; filigrane très fin, une seule marque par page, sur les PDF, scans, corrigés et sujets transcrits publiés (bac, BFEM, CFEE, concours). Originaux intacts dans Git.
+- 2026-12-31, 12 h 40 : maths S2, S2A, S4 et S5, 2e groupe, 2024, 2023 et 2020 : trois corrigés vérifiés et réécrits en vraies pages, à la place des images. En 2024, l’image montrait encore une démonstration fausse à l’exercice 3 ; elle est remplacée par une démonstration juste. Ajouts : barème, droite de régression, arbre de probabilités, courbes. https://annalesdusenegal.com/corrections/maths-s2-2024-g2 , https://annalesdusenegal.com/corrections/maths-s2-2023-g2 et https://annalesdusenegal.com/corrections/maths-s2-2020-g2

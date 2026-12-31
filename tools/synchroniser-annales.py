@@ -784,12 +784,18 @@ def main():
     scan_corriges = {}
     for rule in json.loads(read('tools/maths-s2-corriges-scans.json')):
         paper=rule['sujet']; correction=rule['corrige']
-        assert meta[paper]==(rule['empreinte'],[rule['code']]), paper
+        # Sujet conservé seulement en images : pas de PDF, l’empreinte des images suffit.
+        if paper is not None: assert meta[paper]==(rule['empreinte'],[rule['code']]), paper
         assert f'<meta name="code-epreuve" content="{rule["code"]}">' in read(correction), correction
         for img, sha in rule['images'].items():
             assert hashlib.sha256(Path(img).read_bytes()).hexdigest()==sha, img
         scan_corriges[(rule['annee'],rule['groupe'])]=rule
-    by_subject = {r['sujet']: r for r in scan_corriges.values()}
+        if paper is None:
+            seuls=[e for e in scans['s2','maths'] if (e['y'],e['g'])==(rule['annee'],rule['groupe'])
+                   and e['imgs'][0]==list(rule['images']) and not e['scan_c']]
+            assert len(seuls)==1, correction
+            seuls[0]['cl']=correction
+    by_subject = {r['sujet']: r for r in scan_corriges.values() if r['sujet']}
     for (series,matiere), entries in records.items():
         if matiere!='maths': continue
         for e in entries:
@@ -1664,6 +1670,12 @@ def main():
         h=re.sub(r'<script type="application/json" id="annales-entetes">.*?</script>', '', h, count=1, flags=re.S)
         # Un sujet transcrit n'est pas un corrigé : pas d'en-tête corrigé.
         entetes_q = entetes_doc(q) if q in doc_entetes and 'annales-sujet-transcrit' not in h else None
+        seul_scan=next((r for r in scan_corriges.values() if r['sujet'] is None and r['corrige']==str(q)),None)
+        if seul_scan:
+            # Aucun PDF du sujet : références imprimées, relevées sur les images.
+            entetes_q={'':dict(series=seul_scan['series_imprimees'],matiere='Mathématiques',annee=seul_scan['annee'],
+                               groupe=GROUP[seul_scan['groupe']],code=seul_scan['code'],
+                               sujet=f"../sujets.html?ser=s2&g={seul_scan['groupe']}&y={seul_scan['annee']}")}
         if entetes_q is None:
             # Jumeau HTML d'un corrigé rédigé PDF déjà cartouché : reprendre
             # ses références vérifiées (séries, matière, année, groupe, code).
@@ -1990,6 +2002,8 @@ def main():
                     # Garder le PDF à disposition sans afficher le même corrigé deux fois.
                     if e.get('cl')==item['cl']:
                         e={k:v for k,v in e.items() if k!='cl'}
+                    # Sujet en images seulement : rien d’autre à proposer.
+                    if rule['sujet'] is None and not any(e.get(k) for k in ('s','c','cl')): continue
                 item.setdefault('alternatives',[]).append(e)
             return sorted(result+list(archived.values()),key=lambda e:(-e['y'],e['g'],not bool(e.get('s') or e.get('scan')),e.get('code',''),e.get('s',''),e.get('c',''),e.get('cl','')))
         for s,m in sorted(buckets,key=lambda x:(list(SER).index(x[0]) if x[0] in SER else len(SER),x[0],ordre_matiere(*x),x[1]!='maths',matlabel(x[1]),x[1])):
