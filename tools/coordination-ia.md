@@ -4254,3 +4254,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 18:07 (Paris) — Dot — Clavier des catalogues lycée
 - Complète uniquement le modèle natif à deux onglets Fiches/Exercices (Seconde/Première) : tabindex actif unique, flèches/Home/End, clic et fragment inchangés. Aucun contenu modifié. Cache v1255.
+
+### 2027-01-01 19:06 (Paris) — Dot — Clavier collège
+- 45 catalogues actifs Sixième/Cinquième/Quatrième : deux onglets natifs reliés, flèches/Home/End/Espace, sélection et fragment préservés. Six anciennes redirections exclues, aucun contenu modifié. Cache v1256.

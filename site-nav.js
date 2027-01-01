@@ -451,3 +451,59 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     tabs[j].click(); tabs[j].focus();
   });
 })();
+
+/* Catalogues Sixième–Quatrième : les liens basculent déjà les panneaux.
+   Exposer ce comportement comme deux onglets accessibles, sans remplacer le
+   contrôleur historique (aria-current et fragment nécessaires au style). */
+(() => {
+  const script = document.currentScript;
+  if (!script || !script.src) return;
+  const root = new URL('./college/', script.src).pathname;
+  if (!location.pathname.startsWith(root) ||
+      !/^(sixieme|cinquieme|quatrieme)\/[^/]+\/(?:index(?:\.html)?)?$/.test(location.pathname.slice(root.length))) return;
+  const bars = document.querySelectorAll('main nav.tabs[aria-label="Ressources de la matière"]');
+  if (bars.length !== 1) return;
+  const bar = bars[0];
+  const tabs = Array.from(bar.children);
+  const keys = ['fiches','exercices'];
+  if (tabs.length !== keys.length || tabs.some((b,i) =>
+      !b.matches('a[href]') || b.getAttribute('href') !== '#'+keys[i])) return;
+  const panels = keys.map(k => document.getElementById(k));
+  if (panels.some(p => !p || p.parentElement !== bar.parentElement || !p.matches('section.panel'))) return;
+  const current = tabs.filter(b => b.getAttribute('aria-current') === 'true');
+  if (current.length !== 1 || panels.some((p,i) => p.hidden === (tabs[i] === current[0]))) return;
+  const ids = keys.map((k,i) => tabs[i].id || 'college-tab-'+k);
+  if (new Set(ids).size !== ids.length || ids.some((id,i) => {
+    const n = document.getElementById(id); return n && n !== tabs[i];
+  })) return;
+  bar.setAttribute('role','tablist');
+  tabs.forEach((b,i) => {
+    b.id = ids[i];
+    b.setAttribute('role','tab');
+    b.setAttribute('aria-controls',panels[i].id);
+    panels[i].setAttribute('role','tabpanel');
+    panels[i].setAttribute('aria-labelledby',b.id);
+    panels[i].tabIndex = 0;
+  });
+  const sync = () => tabs.forEach(b => {
+    const on = b.getAttribute('aria-current') === 'true';
+    b.setAttribute('aria-selected',String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  sync();
+  bar.addEventListener('click', e => {
+    if (tabs.includes(e.target.closest('[role="tab"]'))) sync();
+  });
+  bar.addEventListener('keydown', e => {
+    const i = tabs.indexOf(e.target.closest('[role="tab"]'));
+    if (i < 0 || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    let j;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') j = (i+1)%tabs.length;
+    else if (e.key === 'Home') j = 0;
+    else if (e.key === 'End') j = tabs.length-1;
+    else if (e.key === ' ') j = i;
+    else return;
+    e.preventDefault();
+    tabs[j].click(); tabs[j].focus();
+  });
+})();
