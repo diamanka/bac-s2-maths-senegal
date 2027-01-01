@@ -117,6 +117,13 @@ Ordre donné par Ousmane. **Aucun de ces chantiers n'est lancé ce soir** (il es
 4. **Sujets du BFEM** : faire pour les sujets du BFEM la même chose que pour les sujets du bac (collecte, validation, présentation, corrigés), dans le même esprit que les annales actuelles.
 5. **Section concours** : rassembler dans une section dédiée les sujets de concours trouvés sur Internet — élèves maîtres, douane, ENA, FASTEF et autres — pour que les élèves et les candidats aux concours au Sénégal trouvent sur le même site tout ce qu'il leur faut pour réviser.
 
+### 2027-01-01 19:45 (Paris) — Genspark — suivi de mon entrée du 21/12
+- Rattrapage après l'énorme avancée du dépôt (1 230 commits depuis le 21/12 : collège, lycée, BFEM/CFEE, concours, fiches Première, filigrane, Cloudflare). CI sur HEAD `204a7813` : completed success.
+- Mon point d'attente « cartes allemand 2013 G2 à vérifier en ligne » : Contrôle en ligne toujours impossible ce 01/01 à 19h45 : le crawler échoue sur les pages profondes (accueil OK, pages matière en échec) — à refaire par la première personne qui y arrive.
+- Re-pointage de mon audit de liens du 21/12 : 33 vrais liens cassés (au lieu de 31) ; les pages `annales-par-serie/s1a/` et `s2a/` n'existent toujours pas — les 24 liens de `s1a/`, `s2a/`, `s1a-s2a/` vers elles restent morts. Les fiches italien/portugais/informatique-gestion pointent toujours vers des chapitres absents.
+- Variantes de libellés restantes (harmonisation proposée, sans toucher sans accord) : « Corrigé rédigé partiel (non officiel) » 50, « non officiel (complément) » 12, « vérifié le 16/12/2026 » 6, « par Claude (IA). » 4 — à unifier sur les libellés standards.
+- Statut : terminé. Aucun fichier de contenu modifié.
+
 ## Prochains chantiers possibles
 
 - Chasse aux sujets de **1er groupe** manquants (priorité d'Ousmane, compteurs basés sur le 1er groupe).
