@@ -188,6 +188,12 @@
   });
   randomSerie.addEventListener("change", clearDraw);
 
+  // Les compléments pédagogiques restent au catalogue, mais le tirage promet un sujet réel.
+  function sujetEligibleAuTirage(item, classe, serie) {
+    var titre = (item.t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    return item.classe === classe && item.serie === serie && !/\bentrainement\s+complementaire\b/.test(titre);
+  }
+
   randomBtn.addEventListener("click", function () {
     if (!data) {
       randomOut.textContent = "La liste des sujets n’a pas pu être chargée.";
@@ -205,7 +211,7 @@
     }
     var key = drawKey();
     var list = (data.sujets[key] || []).filter(function (item) {
-      return item.classe === randomNiveau.value && item.serie === randomSerie.value;
+      return sujetEligibleAuTirage(item, randomNiveau.value, randomSerie.value);
     });
     randomOut.innerHTML = "";
     if (!list.length) {
