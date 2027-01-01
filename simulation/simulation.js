@@ -65,6 +65,12 @@ function rangee(titre,liste,choisi,f){
   d.append(r);return d;
 }
 function nomSerie(s){return s==='L1'?'L’1':s}
+function serieAffichee(d){
+  var series=(d.series||'').trim().split(/\s+/).filter(Boolean).map(nomSerie);
+  var choix=E.choix||{},s=nomSerie(choix.serie);
+  // Un lien direct ou la reprise d'un quiz ne doivent pas hériter d'une autre classe/série.
+  return choix.classe===d.classe&&series.indexOf(s)>=0?s:series.join(' / ');
+}
 function accueil(){
   var c=E.choix,b=el('div','bloc');b.append(el('h2','','Que voulez-vous réviser ?'));
   b.append(rangee('Votre classe',CLASSES.map(function(x){return [x[0],cat.some(function(m){return m.classe===x[0]}),x[2]]}),c.classe,function(v){E.choix={classe:v};garder();accueil()}));
@@ -94,7 +100,7 @@ function aFaire(d,c){var p=notes(d.id);return c.q.filter(function(q){return !p[q
 function nq(n){return n+' question'+(n>1?'s':'')}
 function matiere(d){
   examen=d.examen||'Bac';badges(d);
-  var t=el('div','bloc'),qs=toutes(d),B=E.b||{},nb=d.chapitres.filter(function(c){return B[d.id+'/'+c.id]}).length;t.append(el('h2','',d.matiere+' · '+d.classe+(d.series?' '+(E.choix.serie||d.series.split(' ')[0]):'')),barre(bilan(d.id,qs)),el('p','mut','Badges : '+nb+' sur '+d.chapitres.length+' chapitres.'));
+  var t=el('div','bloc'),qs=toutes(d),B=E.b||{},nb=d.chapitres.filter(function(c){return B[d.id+'/'+c.id]}).length;t.append(el('h2','',d.matiere+' · '+d.classe+(d.series?' '+serieAffichee(d):'')),barre(bilan(d.id,qs)),el('p','mut','Badges : '+nb+' sur '+d.chapitres.length+' chapitres.'));
   var faibles=d.chapitres.map(function(c){return [c,bilan(d.id,c.q)]}).filter(function(x){return x[1].vus&&x[1].pc<80}).sort(function(a,b){return a[1].ok/a[1].vus-b[1].ok/b[1].vus});
   if(faibles.length)t.append(el('p','','Conseil : reprenez « '+faibles[0][0].titre+' », c’est votre chapitre à renforcer en premier.'));
   t.append(bt('Changer de classe ou de matière','lien',function(){aller('')}));
@@ -167,7 +173,7 @@ function quiz(d){
     if(!ok){var r=el('p');r.append(passage(c,q.k,'Relire ce passage de la fiche : '+c.notions[q.k][0]));a.append(r)}
     var s=bt(z.i>=z.l.length?'Voir mon résultat':'Continuer','b',function(){quiz(d)});
     avis.append(a,s);
-    if(window.signalerErreur)avis.append(bt('Signaler une erreur dans cette question','lien',function(){window.signalerErreur(d.classe+' '+(d.series||'').split(' ')[0]+' '+d.matiere+', '+c.titre+', question '+q.id)}));
+    if(window.signalerErreur)avis.append(bt('Signaler une erreur dans cette question','lien',function(){window.signalerErreur(d.classe+(d.series?' '+serieAffichee(d):'')+' '+d.matiere+', '+c.titre+', question '+q.id)}));
     rendre(b);s.focus({preventScroll:true});a.scrollIntoView({block:'nearest'});
   }
   if(q.c)melanger(q.c.map(function(x,i){return i})).forEach(function(i){var x=q.c[i],r=bt(x[0],'rep',function(){valider(i===0,i,x[1],r)});r.dataset.k=String(i);zone.append(r)});
