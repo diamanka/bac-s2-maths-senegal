@@ -407,3 +407,47 @@ function run(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
 })();
+
+/* Accessibilité des catalogues de matières du lycée : le contrôleur inline
+   conserve la sélection, les panneaux et le fragment d'URL. */
+(() => {
+  const script = document.currentScript;
+  if (!script || !script.src) return;
+  const root = new URL('./lycee/', script.src).pathname;
+  if (!location.pathname.startsWith(root) ||
+      !/^(seconde|premiere)\/[^/]+\/[^/]+\/(?:index(?:\.html)?)?$/.test(location.pathname.slice(root.length))) return;
+  const bars = document.querySelectorAll('main .tabs[role="tablist"]');
+  if (bars.length !== 1) return;
+  const bar = bars[0];
+  const tabs = Array.from(bar.children);
+  const keys = ['fiches','exercices'];
+  if (tabs.length !== keys.length || tabs.some((b,i) =>
+      !b.matches('button[role="tab"]') || b.id !== 't-'+keys[i] ||
+      b.getAttribute('aria-controls') !== keys[i])) return;
+  const panels = keys.map(k => document.getElementById(k));
+  if (panels.some((p,i) => !p || p.parentElement !== bar.parentElement ||
+      !p.matches('section.panel[role="tabpanel"]') ||
+      p.getAttribute('aria-labelledby') !== tabs[i].id ||
+      document.getElementById(tabs[i].id) !== tabs[i])) return;
+  const current = tabs.filter(b => b.getAttribute('aria-selected') === 'true');
+  if (current.length !== 1 || panels.some((p,i) => p.hidden === (tabs[i] === current[0]))) return;
+  const sync = () => tabs.forEach(b => {
+    b.tabIndex = b.getAttribute('aria-selected') === 'true' ? 0 : -1;
+  });
+  panels.forEach(p => { p.tabIndex = 0; });
+  sync();
+  bar.addEventListener('click', e => {
+    if (tabs.includes(e.target.closest('[role="tab"]'))) sync();
+  });
+  bar.addEventListener('keydown', e => {
+    const i = tabs.indexOf(e.target.closest('[role="tab"]'));
+    if (i < 0 || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    let j;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') j = (i+1)%tabs.length;
+    else if (e.key === 'Home') j = 0;
+    else if (e.key === 'End') j = tabs.length-1;
+    else return;
+    e.preventDefault();
+    tabs[j].click(); tabs[j].focus();
+  });
+})();

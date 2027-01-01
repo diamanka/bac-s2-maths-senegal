@@ -4251,3 +4251,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 17:38 (Paris) — Dot — SVT Première S1/S2 : ressources géologiques
 - Leçons 10/28 (MEN/IGEF 2015 pp. 65/86) : suivi des nappes, cote et chlorures, observation et hypothèse, enjeux environnementaux. Deux exercices originaux (4 accès), un graphique local, 16 anciens intacts. 10 corrigés par fiche, catalogues 96/248, cache v1254. Aucun sujet/corrigé d’examen, PDF ni simulation modifié.
+
+### 2027-01-01 18:07 (Paris) — Dot — Clavier des catalogues lycée
+- Complète uniquement le modèle natif à deux onglets Fiches/Exercices (Seconde/Première) : tabindex actif unique, flèches/Home/End, clic et fragment inchangés. Aucun contenu modifié. Cache v1255.
