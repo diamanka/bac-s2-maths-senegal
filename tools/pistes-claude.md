@@ -31,7 +31,8 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 - [ ] Recueils de physique 2012 et 2014, 2e groupe : des mots et des phrases sont pris dans les formules (« butan−2−ol » en italique, espaces perdues avant les unités).
 - [ ] SVT : 64 non vérifiés. Réécrire en HTML les esquisses 2024 et 2025 dont les erreurs sont au journal.
 - [ ] Anglais 51, espagnol 42, philosophie 40, arabe 37, portugais 29, français 23, économie 17, histoire-géographie 16.
-- [ ] `corrections/Corrige-physique-chimie-S1-S1A-S3-2026-remplacement.html` déborde de 10 px à 390 px (formule de n₀(I⁻) trop longue).
+- [x] `corrections/Corrige-physique-chimie-S1-S1A-S3-2026-remplacement.html` débordait de 10 px à 390 px. Fait le 01/01 : la cause était le tableau, pas la formule de n₀(I⁻) ; correction commune à tous les corrigés.
+- [ ] Dérivées mal composées (« du » hors de la fraction) dans `corrections/Redige-physique-S1-2022-g1.html`, `Redige-physique-S1-2018-g1.html`, `Redige-physique-S1-2015-g1.html` et `Corrige-physique-chimie-S1-S1A-remplacement-2023.html` (et sa page `--remplacement`) : même réparation à faire.
 - [ ] Autres pages : chercher les formules qui débordent à 390 px.
 - [ ] `annees/2025/` propose encore un lien vers l'ancien scan maths S1 2025 2e groupe en plus de la nouvelle page.
 - [ ] Renommer les PDF au nom trompeur, dont `maths/s1/2025_g1_sujet.pdf` (c'est le 2e groupe), avec toutes leurs références.
@@ -62,3 +63,4 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 - 2026-12-31, 15 h : filigrane ajouté aussi aux fiches et aux exercices. Originaux GitHub laissés sans marque, à la demande d’Ousmane. Par exemple https://annalesdusenegal.com/fiches/seconde-l-maths/fonction-affine
 - 2026-12-31, 19 h 29 : physique-chimie, séries S, 2e groupe, 2022, 2022 remplacement et 2023 : trois corrigés vérifiés, avec le barème. En 2022, deux résultats corrigés (temps de demi-réaction et énergie de la bobine) et schémas ajoutés. https://annalesdusenegal.com/corrections/Corriges-physique-chimie-series-S-second-groupe-2022-2024--s-2022-normal , https://annalesdusenegal.com/corrections/Corriges-physique-chimie-series-S-second-groupe-2022-2024--s-2022-remplacement et https://annalesdusenegal.com/s2/physique/corriges/#c2023g2
 - 2026-12-31, 19 h 59 : demande d’Ousmane ; « copie gratuite » retiré partout, filigrane « Annales du Sénégal » sur les pages, PDF et scans publiés.
+- 2027-01-01, 12 h 31 : physique-chimie S1, S1A et S3, 2026, remplacement : page relue et réparée. Elle ne déborde plus sur téléphone, le schéma du dosage est refait (l’électrode était hors du bécher), deux arrondis et plusieurs formules sont corrigés, le PDF est refait avec le barème. La réparation des tableaux profite à tous les corrigés. https://annalesdusenegal.com/corrections/Corrige-physique-chimie-S1-S1A-S3-2026-remplacement

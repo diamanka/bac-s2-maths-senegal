@@ -7,7 +7,9 @@ body.doc-page h1,body.doc-page h2,body.doc-page h3,body.doc-page h4{line-height:
 body.doc-page h2{border-bottom:2px solid var(--line,#d5e2ec);padding-bottom:.25rem;margin-top:1.8rem}
 body.doc-page blockquote{margin:.8rem 0;padding:.45rem .9rem;border-left:4px solid var(--primary,#174d90);background:rgba(23,77,144,.07);border-radius:0 .5rem .5rem 0}
 body.doc-page blockquote p{margin:.35rem 0}
-body.doc-page table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}
+body.doc-page table{display:block;position:relative;max-width:100%;overflow-x:auto;border-collapse:collapse}
+/* Les textes cachés des formules (KaTeX) restent dans le tableau défilant au lieu d'élargir la page. */
+body.doc-page .table{position:relative}
 body.doc-page th,body.doc-page td{padding:.35rem .6rem;border:1px solid var(--line,#b9c6d3)}
 body.doc-page img,body.doc-page svg{max-width:100%;height:auto}
 /* Racines, flèches et accents de KaTeX : ce sont des SVG, height:auto les rendait invisibles. */

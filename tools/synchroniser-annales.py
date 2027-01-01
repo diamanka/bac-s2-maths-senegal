@@ -1706,7 +1706,7 @@ def main():
     for q in sorted(doc_pages):
         if not q.is_file() or q.name.startswith('Index-'): continue
         h=read(q)
-        css=url(q,'corrections/document.css?v=323'); js=url(q,'corrections/document.js?v=326')
+        css=url(q,'corrections/document.css?v=324'); js=url(q,'corrections/document.js?v=326')
         av=h
         h,ncss=re.subn(r'''(href=["'])[^"']*\bdocument\.css(?:\?[^"']*)?(?=["'])''',lambda m:m[1]+css,h,count=1)
         h,njs=re.subn(r'''(src=["'])[^"']*\bdocument\.js(?:\?[^"']*)?(?=["'])''',lambda m:m[1]+js,h,count=1)
@@ -2542,7 +2542,7 @@ def main():
         if 'name="annales-sujet-transcrit"' in h:
             # Déjà étiqueté : rafraîchir seulement les versions des assets
             # partagés (mise en forme), sans toucher au corps du sujet.
-            h2 = re.sub(r'document\.css\?v=\d+', 'document.css?v=323', h)
+            h2 = re.sub(r'document\.css\?v=\d+', 'document.css?v=324', h)
             h2 = re.sub(r'sujet-transcrit\.css\?v=\d+', 'sujet-transcrit.css?v=2', h2)
             h2 = re.sub(r'document\.js\?v=\d+', 'document.js?v=326', h2)
             if h2 != h:
@@ -2554,7 +2554,7 @@ def main():
             tags += f'<meta name="annales-series-sujet-transcrit" content="{donnees}">'
         if code_verifie := regle.get('code_verifie'):
             tags += f'<meta name="annales-code-sujet-transcrit" content="{escape(code_verifie, quote=True)}">'
-        tags += f'<link rel="stylesheet" href="{url(p,"corrections/document.css?v=323")}">'
+        tags += f'<link rel="stylesheet" href="{url(p,"corrections/document.css?v=324")}">'
         tags += f'<link rel="stylesheet" href="{url(p,"corrections/sujet-transcrit.css?v=2")}">'
         tags += f'<script defer src="{url(p,"corrections/sujet-transcrit.js?v=4")}"></script>'
         tags += f'<script defer src="{url(p,"corrections/document.js?v=326")}"></script>'

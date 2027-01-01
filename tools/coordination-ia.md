@@ -4217,3 +4217,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 - CFEE 2022 « entraînement complémentaire » pouvait être tiré comme annale réelle. Exclure ce seul type de titre du tirage (146/147 entrées CFEE éligibles, 2 489 accès au total) ; document, catalogue, index et liens conservés. Versionner le script accueil, cache v1242 ; confirmer en public.
 
 - QA v1242 : onze cartes BFEM de références de dictées (texte non reproduit) et un dossier CREM multiannées surtout bibliographique exclus aussi du seul tirage ; 2 477 accès éligibles, 13 exclus, aucun document retiré. 15 tests, cache v1243.
+
+### 2027-01-01 12:31 (Paris) — Claude — Tableaux à formules sur téléphone et physique S1 2026 remplacement
+- Cause trouvée du débordement à 390 px : le texte caché des formules KaTeX (position absolue) sortait des tableaux défilants. Correction commune dans `corrections/document.css` (`position:relative` sur les tableaux et sur `.table`) ; version `?v=324` dans `tools/synchroniser-annales.py`.
+- `corrections/Corrige-physique-chimie-S1-S1A-S3-2026-remplacement.html` : deux arrondis, schéma du dosage, formules et courbe réparés ; PDF refait depuis cette page et empreinte mise à jour dans `corriges-illustres.json`. Détail dans `tools/suivi-verification-corriges.md`. Synchronisation essayée sur une copie : réussie. Cache v1244.
