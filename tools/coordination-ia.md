@@ -4212,3 +4212,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 11:38 (Paris) — Dot — Rendu des formules de géologie
 - QA v1240 : quatre fiches accessibles, anciens détails intacts ; deux nouveaux corrigés passent en LaTeX explicite pour isoler les unités et la phrase suivante. Résultats et compteurs inchangés. Cache v1241.
+
+### 2027-01-01 12:03 (Paris) — Dot — Tirage des sujets réels
+- CFEE 2022 « entraînement complémentaire » pouvait être tiré comme annale réelle. Exclure ce seul type de titre du tirage (146/147 entrées CFEE éligibles, 2 489 accès au total) ; document, catalogue, index et liens conservés. Versionner le script accueil, cache v1242 ; confirmer en public.
