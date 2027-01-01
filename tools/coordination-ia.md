@@ -4227,3 +4227,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 13:34 (Paris) — Dot — SVT Première S1/S2 : respiration et fermentation
 - Leçons officielles 7–8 S1 et 12–13 S2 : quatre fiches enrichies, six activités originales (12 accès), 2 SVG locaux, 10 corrigés/chacune ; 28 anciens intacts. Données fictives : contrôle du témoin, IR/QR, carbone et NAD⁺. Catalogues 91/243, v1246 ; aucun sujet/corrigé d’examen ni quiz modifié.
+
+### 2027-01-01 13:42 (Paris) — Dot — QA respiration S1/S2
+- Distinguer les deux courbes dans les exercices 4/8 ; expliciter les formules des exemples sans absorber la ponctuation. Mêmes 20 corrigés et valeurs, cache v1247.
