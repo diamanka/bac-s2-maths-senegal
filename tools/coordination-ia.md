@@ -4233,3 +4233,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 14:06 (Paris) — Dot — Accueil allégé sur Cloudflare
 - Les chiffres relisaient 107 HTML (~5,13 Mo bruts) sur chaque accueil. Calcul identique en fin de build, bloc intégré de 720 octets, repli navigateur si absent/invalide ; neuf lignes inchangées sur corpus public. Aucun catalogue/PDF/index modifié. Tests hors ligne, cache v1248 ; vérifier déploiement.
+
+### 2027-01-01 15:03 (Paris) — Dot — Accessibilité BFEM
+- Accueil BFEM et 17 matières : deux repères main imbriqués. Div interne de même classe, un seul main, générateur et test corrigés. 369 cartes sources, 1 612 liens et textes strictement identiques, chiffres accueil inchangés. Cache v1249.

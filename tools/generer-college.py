@@ -679,7 +679,7 @@ def modele():
         fin = t.index("</style>", debut)
         t = t[:debut] + t[fin:]
     i = t.index('<main class="wrap">')
-    j = t.index("</main>") + len("</main>")
+    j = t.rindex("</main>") + len("</main>")
     head, tail = t[:i], re.sub(r"^(?:\s*</main>)+", "", t[j:])
     head = head.replace("</style></head>", EXTRA_CSS + "</style></head>", 1)
     return head, tail
@@ -711,9 +711,9 @@ def accueil_corps():
             f'<span class="deco" aria-hidden="true">{deco}</span><span class="lt">{ico}</span>'
             f'<b>{nom}</b><small>{desc}</small></a>')
     return (entete("Troisième – BFEM", "Brevet de fin d’études moyennes · annales et exercices")
-            + '<main class="wrap"><p><a class="back" href="../../index.html">← Accueil</a></p>'
+            + '<div class="wrap"><p><a class="back" href="../../index.html">← Accueil</a></p>'
             '<h2>Matières du BFEM</h2><div class="grid">' + "".join(cartes) + '</div>'
-            '<p><a class="cta" href="liens-externes/">Liens externes BFEM →</a></p></main>')
+            '<p><a class="cta" href="liens-externes/">Liens externes BFEM →</a></p></div>')
 
 
 def carte_annee(s, redige=None):
@@ -851,7 +851,7 @@ def matiere_corps(slug, nom):
         if any("non vérifié" in e["note"] or "non officielle" in e["note"] for e in SOURCES.get(slug, [])):
             bas = ('<p class="ann-note"><strong>En-tête non vérifié, source non officielle.</strong> Certains sujets de cette page viennent de copies '
                    'publiées par l’AUF ou de transcriptions (RESAFAD – Sénégal, sunudaara.com). La note de chaque sujet indique sa source.</p>')
-        corps = ('<main class="wrap">' + retour + onglets_sujet(annales_html(slug, nom) + bas, slug) + '</main>')
+        corps = ('<div class="wrap">' + retour + onglets_sujet(annales_html(slug, nom) + bas, slug) + '</div>')
     return ('<link rel="stylesheet" href="../../../annales-ui.css?v=1"><script defer src="../../../annales-ui.js?v=1"></script>'
             + entete_m + corps + SCRIPT)
 
