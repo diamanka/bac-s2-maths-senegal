@@ -120,3 +120,7 @@ fi
 # Compléter les canoniques absentes sur les URL indexables du sitemap .com.
 # Les transcriptions, PDF, redirections et fichiers de vérification restent intacts.
 python3 tools/canonique-officiel.py --root _site --sitemap-only
+
+# Les chiffres des catalogues sont calculés sur l'artefact final, pas sur le téléphone.
+# Le script conserve le calcul navigateur si un catalogue ne peut pas être traité.
+python3 tools/precalculer-chiffres-accueil.py --root _site
