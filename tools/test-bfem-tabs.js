@@ -1,8 +1,8 @@
-/* Contrat des onglets natifs BFEM, sans dépendance de navigateur.
+/* Contrat des onglets natifs BFEM/CFEE, sans dépendance de navigateur.
    Les événements reproduisent le clic natif puis la remontée vers tablist. */
 const assert=require('node:assert/strict'), vm=require('node:vm'), fs=require('node:fs'),path=require('node:path');
 const src=fs.readFileSync(path.join(__dirname,'..','annales-ui.js'),'utf8');
-const code=src.slice(src.indexOf('/* Onglets BFEM sans statistiques'));
+const code=src.slice(src.indexOf('/* Onglets BFEM/CFEE sans statistiques'));
 function fixture({initial=0, stats=false, prefix='', route='/college/bfem/technologie/', malformed=false, collision=false}={}){
   const names=['annales','fiches','exercices'], handlers={};
   let focused=null, selected=initial, hash='#'+names[initial];
@@ -36,8 +36,8 @@ function active(f,n){
   });
   assert.equal(f.hash(),'#'+f.tabs[n].dataset.t);assert.equal(f.selected(),n);
 }
-for(const prefix of ['', '/bac-s2-maths-senegal'])for(const initial of [0,1,2]){
-  const f=fixture({initial,prefix});active(f,initial);assert.equal(f.bar.getAttribute('aria-label'),'Ressources de la matière');
+for(const route of ['/college/bfem/technologie/','/college/cfee/arabe/'])for(const prefix of ['', '/bac-s2-maths-senegal'])for(const initial of [0,1,2]){
+  const f=fixture({initial,prefix,route});active(f,initial);assert.equal(f.bar.getAttribute('aria-label'),'Ressources de la matière');
   assert.ok(f.tabs[initial].press('ArrowRight'));const next=(initial+1)%3;active(f,next);assert.equal(f.focused(),f.tabs[next]);
   assert.ok(f.tabs[next].press('ArrowLeft'));active(f,initial);
   f.tabs[initial].press('End');active(f,2);f.tabs[2].press('Home');active(f,0);
@@ -48,4 +48,4 @@ for(const prefix of ['', '/bac-s2-maths-senegal'])for(const initial of [0,1,2]){
 for(const opts of [{stats:true},{route:'/lycee/premiere/'},{malformed:true},{collision:true}]){
   const f=fixture(opts);assert.deepEqual(Object.keys(f.handlers),[]);assert.equal(f.tabs[0].getAttribute('aria-controls'),null);
 }
-console.log('BFEM : 6 états initiaux, clic, flèches, Home/End et 4 exclusions - OK');
+console.log('BFEM/CFEE : 12 états initiaux, clic, flèches, Home/End et 4 exclusions - OK');

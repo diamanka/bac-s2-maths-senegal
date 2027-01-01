@@ -296,11 +296,12 @@
   }).observe(document.body,{childList:true,subtree:true});
 })();
 
-/* Onglets BFEM sans statistiques : compléter le contrat clavier/ARIA du
+/* Onglets BFEM/CFEE sans statistiques : compléter le contrat clavier/ARIA du
    contrôleur natif. Le module Statistiques gère déjà ses quatre onglets. */
 (() => {
-  const racine = new URL('./college/bfem/', document.currentScript.src);
-  if (!location.pathname.startsWith(racine.pathname) || document.getElementById('st-source')) return;
+  const niveau = ['bfem','cfee'].find(n => location.pathname.startsWith(
+    new URL('./college/'+n+'/', document.currentScript.src).pathname));
+  if (!niveau || document.getElementById('st-source')) return;
   const bars = document.querySelectorAll('main .tabs[role="tablist"]');
   if (bars.length !== 1) return;
   const bar = bars[0];
@@ -312,7 +313,7 @@
   if (panels.length !== cles.length || panels.some((p,i) => p.dataset.p !== cles[i])) return;
   const active = boutons.filter(b => b.getAttribute('aria-selected') === 'true');
   if (active.length !== 1 || panels.some((p,i) => p.hidden === (boutons[i] === active[0]))) return;
-  const ids = cles.flatMap((k,i) => [boutons[i].id || 'bfem-tab-'+k, panels[i].id || 'bfem-panel-'+k]);
+  const ids = cles.flatMap((k,i) => [boutons[i].id || niveau+'-tab-'+k, panels[i].id || niveau+'-panel-'+k]);
   const nodes = boutons.flatMap((b,i) => [b,panels[i]]);
   if (new Set(ids).size !== ids.length || ids.some((id,i) => {
     const n = document.getElementById(id); return n && n !== nodes[i];
