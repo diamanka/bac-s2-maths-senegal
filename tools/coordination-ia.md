@@ -4230,3 +4230,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 13:42 (Paris) — Dot — QA respiration S1/S2
 - Distinguer les deux courbes dans les exercices 4/8 ; expliciter les formules des exemples sans absorber la ponctuation. Mêmes 20 corrigés et valeurs, cache v1247.
+
+### 2027-01-01 14:06 (Paris) — Dot — Accueil allégé sur Cloudflare
+- Les chiffres relisaient 107 HTML (~5,13 Mo bruts) sur chaque accueil. Calcul identique en fin de build, bloc intégré de 720 octets, repli navigateur si absent/invalide ; neuf lignes inchangées sur corpus public. Aucun catalogue/PDF/index modifié. Tests hors ligne, cache v1248 ; vérifier déploiement.

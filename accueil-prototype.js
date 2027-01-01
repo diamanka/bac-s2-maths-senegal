@@ -422,9 +422,44 @@
     if (c) c.textContent = statsFmt(covered) + " / " + statsFmt(slots);
     if (p) p.textContent = statsPct(covered, slots);
   }
+  // Sur Cloudflare, ces mêmes compteurs sont calculés une fois au déploiement.
+  // Le calcul historique sur les catalogues reste disponible en secours.
+  function statsPrecalculees(table) {
+    var elt = document.getElementById("ap-stats-precalcule");
+    if (!elt) return false;
+    var d;
+    try { d = JSON.parse(elt.textContent); } catch (e) { return false; }
+    var keys = ["cfee", "bac", "s1", "s2", "l1", "l2", "bfem", "concours", "total"];
+    var champs = ["sujets", "sujetsCorriges", "corriges"];
+    if (!d || d.version !== 1 || !d.rows || !d.cov) return false;
+    if (!keys.every(function (k) {
+      var row = d.rows[k];
+      return row && champs.every(function (f) { return Number.isSafeInteger(row[f]) && row[f] >= 0; })
+        && row.sujetsCorriges <= row.sujets;
+    })) return false;
+    var publics = ["cfee", "bac", "bfem", "concours"];
+    if (!champs.every(function (f) {
+      return d.rows.total[f] === publics.reduce(function (a, k) { return a + d.rows[k][f]; }, 0);
+    })) return false;
+    var seriesCov = ["s1", "s2", "l1", "l2", "all"];
+    if (!seriesCov.every(function (k) {
+      var cov = d.cov[k];
+      return cov && Number.isSafeInteger(cov.slots) && Number.isSafeInteger(cov.covered)
+        && cov.covered >= 0 && cov.slots >= cov.covered;
+    })) return false;
+    keys.forEach(function (k) { statsSetRow(table.querySelector('[data-row="' + k + '"]'), d.rows[k]); });
+    seriesCov.forEach(function (k) {
+      statsSetCov(document.querySelector('[data-cov="' + k + '"]'), d.cov[k].covered, d.cov[k].slots);
+    });
+    table.setAttribute("data-live", "1");
+    table.setAttribute("data-source", "publication");
+    var statsState = document.getElementById("ap-stats-state");
+    if (statsState) statsState.textContent = "Chiffres calculés à partir des catalogues.";
+    return true;
+  }
   async function refreshStats() {
     var table = document.getElementById("ap-stats-table");
-    if (!table) return;
+    if (!table || statsPrecalculees(table)) return;
     var years = [];
     for (var y = 1997; y <= 2026; y++) years.push("annees/" + y + "/");
     var yearHtml = await Promise.all(years.map(statsFetch));
