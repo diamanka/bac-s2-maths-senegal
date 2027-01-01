@@ -113,3 +113,7 @@ nav.lvl>ul>li{margin:0;padding:0}
 /* Échap doit réellement fermer le panneau, même si :focus-within ou :hover
    reste actif. Une nouvelle entrée du focus/pointeur permet de le rouvrir. */
 nav.lvl li.lvl-dismissed>.sub,nav.lvl li.college-split.lvl-dismissed>.sub{display:none}
+
+/* Accessible dès la première touche Tab, sans décaler la navigation. */
+body>a.lvl-skip{position:fixed;top:.5rem;left:.5rem;z-index:10000;display:block;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0;padding:0;box-sizing:border-box}
+body>a.lvl-skip:focus{width:auto;height:auto;max-width:calc(100% - 1rem);overflow:visible;clip-path:none;white-space:normal;padding:.7rem 1rem;border-radius:.5rem;background:#fff;color:#16345a;font:700 1rem/1.35 system-ui,sans-serif;outline:3px solid #16345a;outline-offset:2px;text-decoration:underline;box-shadow:0 3px 15px #0005}
