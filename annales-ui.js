@@ -295,3 +295,56 @@
     for (const reader of active) if (!reader.isConnected) clear(reader);
   }).observe(document.body,{childList:true,subtree:true});
 })();
+
+/* Onglets BFEM sans statistiques : compléter le contrat clavier/ARIA du
+   contrôleur natif. Le module Statistiques gère déjà ses quatre onglets. */
+(() => {
+  const racine = new URL('./college/bfem/', document.currentScript.src);
+  if (!location.pathname.startsWith(racine.pathname) || document.getElementById('st-source')) return;
+  const bars = document.querySelectorAll('main .tabs[role="tablist"]');
+  if (bars.length !== 1) return;
+  const bar = bars[0];
+  const boutons = Array.from(bar.children);
+  const cles = ['annales', 'fiches', 'exercices'];
+  if (boutons.length !== cles.length || boutons.some((b,i) =>
+    !b.matches('button.tab[role="tab"]') || b.dataset.t !== cles[i])) return;
+  const panels = Array.from(bar.parentElement.children).filter(p => p.matches('section.panel[data-p]'));
+  if (panels.length !== cles.length || panels.some((p,i) => p.dataset.p !== cles[i])) return;
+  const active = boutons.filter(b => b.getAttribute('aria-selected') === 'true');
+  if (active.length !== 1 || panels.some((p,i) => p.hidden === (boutons[i] === active[0]))) return;
+  const ids = cles.flatMap((k,i) => [boutons[i].id || 'bfem-tab-'+k, panels[i].id || 'bfem-panel-'+k]);
+  const nodes = boutons.flatMap((b,i) => [b,panels[i]]);
+  if (new Set(ids).size !== ids.length || ids.some((id,i) => {
+    const n = document.getElementById(id); return n && n !== nodes[i];
+  })) return;
+  if (!bar.hasAttribute('aria-label') && !bar.hasAttribute('aria-labelledby'))
+    bar.setAttribute('aria-label','Ressources de la matière');
+  boutons.forEach((b,i) => {
+    const panel = panels[i];
+    b.id = ids[2*i]; panel.id = ids[2*i+1];
+    b.setAttribute('aria-controls',panel.id);
+    panel.setAttribute('role','tabpanel');
+    panel.setAttribute('aria-labelledby',b.id);
+    panel.tabIndex = 0;
+  });
+  const sync = () => boutons.forEach(b => {
+    b.tabIndex = b.getAttribute('aria-selected') === 'true' ? 0 : -1;
+  });
+  sync();
+  // Le clic natif reste responsable de l'affichage et du fragment d'URL.
+  bar.addEventListener('click', e => {
+    if (boutons.includes(e.target.closest('[role="tab"]'))) sync();
+  });
+  bar.addEventListener('keydown', e => {
+    const i = boutons.indexOf(e.target.closest('[role="tab"]'));
+    if (i < 0 || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    let j;
+    if (e.key === 'ArrowRight') j = (i+1)%boutons.length;
+    else if (e.key === 'ArrowLeft') j = (i+boutons.length-1)%boutons.length;
+    else if (e.key === 'Home') j = 0;
+    else if (e.key === 'End') j = boutons.length-1;
+    else return;
+    e.preventDefault();
+    boutons[j].click(); boutons[j].focus();
+  });
+})();

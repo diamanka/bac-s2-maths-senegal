@@ -4242,3 +4242,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 16:05 (Paris) — Dot — Onglets Statistiques BFEM/CFEE
 - 13 catalogues avec tablist : sélection contradictoire du lecteur d’écran et flèches inactives. Quatre onglets et panneaux liés, un seul actif, flèches/Home/End, filtres préservés ; anciens modèles inchangés. Tests et 75 templates sources identiques hors versions. Cache v1251.
+
+### 2027-01-01 17:03 (Paris) — Dot — Onglets BFEM sans statistiques
+- Huit matières restantes : relier trois onglets/panneaux, sélection clavier unique, flèches/Home/End. Contrôleur natif et fragments conservés ; exclure les catalogues Statistiques et les autres niveaux. Tests dédiés, aucune page de contenu modifiée. Cache v1252.
