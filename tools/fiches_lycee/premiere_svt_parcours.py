@@ -15,6 +15,7 @@ from .premiere_svt_energie import enrichir as approfondir_energie
 from .premiere_svt_microscopie import enrichir as approfondir_microscopie
 from .premiere_svt_ressources import enrichir as approfondir_ressources
 from .premiere_svt_geologie_activites import enrichir as approfondir_geo_act
+from .premiere_svt_geologie_dossiers import enrichir as approfondir_geo_dossiers
 
 def parcours(serie, legacy):
     courses=deepcopy(SVT_S1 if serie=="s1" else SVT_S2)
@@ -72,7 +73,9 @@ def parcours(serie, legacy):
         approfondir_energie(c)
         approfondir_microscopie(c)
         approfondir_ressources(c)
-        if serie=="s2": approfondir_geo_act(c)
+        if serie=="s2":
+            approfondir_geo_act(c)
+            approfondir_geo_dossiers(c)
         if c.get("_complements"):
             c["sections"].append(("Approfondissements conservés",'<ul>'+''.join(f'<li><a href="{escape(slug)}.html">{escape(title)}</a></li>' for slug,title in c.pop("_complements"))+'</ul>'))
     return courses,supp

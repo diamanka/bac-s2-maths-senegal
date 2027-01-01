@@ -4273,3 +4273,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 21:07 (Paris) — Dot — Lien d’accès direct au contenu
 - Dans les pages avec un repère principal unique visible : lien « Aller directement au contenu » dès Tab, seulement visible au focus, déplacement réel du focus, fragment/ID préservés, pas de doublon. Aucun contenu modifié. Cache v1259.
+
+### 2027-01-01 21:36 (Paris) — Dot — Trois dossiers SVT Première S2
+- L18 géologie Sénégal, L21 sédimentaires/résiduelles, L25 paléogéographie (MEN/IGEF 2015 pp.80–84). Aléa/enjeux, grain/ciment, corrélation latérale : 6 exercices originaux, 3 schémas locaux, 24 anciens intacts. 10 par fiche, catalogue 260/28 ; v1260. Aucun examen modifié.
