@@ -4267,3 +4267,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 19:36 (Paris) — Dot — SVT Première S2 : trois leçons de géologie
 - Carte géologique (L17), types de roches (L19), cycle (L23), MEN/IGEF 2015 pp. 79,80,83. Pentes et échelles, calcite et texture, dissolution/métamorphisme : six exercices originaux, trois schémas locaux, 24 anciens préservés, 10 par fiche. Catalogue 254/28 ; cache v1257. Aucun examen modifié.
+
+### 2027-01-01 20:08 (Paris) — Dot — Menu principal accessible
+- Visibilité des sous-menus Collège/Lycée/Concours synchronisée avec aria-expanded, Échap ferme réellement et restitue le focus, flèche bas atteint le premier lien. Clics/taps et tous les liens préservés. Tests clavier/survol/tactile. Cache v1258.

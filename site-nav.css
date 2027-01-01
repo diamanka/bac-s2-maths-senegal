@@ -109,3 +109,7 @@ nav.lvl{display:block;gap:0;padding:0;line-height:1.5}
 body nav.lvl>ul{margin:0 auto;padding:0 .75rem;list-style:none}
 nav.lvl>ul>li{margin:0;padding:0}
 @media (max-width:420px){body nav.lvl>ul{padding:0 .3rem}}
+
+/* Échap doit réellement fermer le panneau, même si :focus-within ou :hover
+   reste actif. Une nouvelle entrée du focus/pointeur permet de le rouvrir. */
+nav.lvl li.lvl-dismissed>.sub,nav.lvl li.college-split.lvl-dismissed>.sub{display:none}
