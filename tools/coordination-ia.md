@@ -4248,3 +4248,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 17:12 (Paris) — Dot — Accessibilité CFEE
 - Accueil et six matières : un unique repère principal, ancien conteneur intérieur en div. Arabe et éducation artistique : trois onglets liés, clavier ; quatre statistiques précédemment corrigées inchangées. Génération : 147 cartes et 628 liens identiques. Cache v1253 ; vérifier public.
+
+### 2027-01-01 17:38 (Paris) — Dot — SVT Première S1/S2 : ressources géologiques
+- Leçons 10/28 (MEN/IGEF 2015 pp. 65/86) : suivi des nappes, cote et chlorures, observation et hypothèse, enjeux environnementaux. Deux exercices originaux (4 accès), un graphique local, 16 anciens intacts. 10 corrigés par fiche, catalogues 96/248, cache v1254. Aucun sujet/corrigé d’examen, PDF ni simulation modifié.
