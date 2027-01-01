@@ -18,13 +18,18 @@ const cases=[
  ["CFEE 2022 — contrôle des compétences",true],
  ["CFEE 2023 — sujet transcrit",true],
  ["BFEM 2025 — session normale",true],
- ["Bac 2023 — remplacement",true]
+ ["Bac 2023 — remplacement",true],
+ ["Français · BFEM 2023 — Dictée · Références du texte",false],
+ ["CREM · 2015–2021 — Références des dictées de présélection",false],
+ ["BFEM — REFERENCES DU TEXTE",false],
+ ["Français · BFEM 2021 — Dictée · 1er groupe",true],
+ ["CFEE 2016 — copie partielle",true]
 ];
 for(const [title,ok] of cases)assert.equal(eligible(item(title),"cfee","cfee"),ok,title);
 assert.equal(eligible(item("Bac 2025","terminale","s1"),"terminale","s2"),false);
 assert.equal(eligible(item("BFEM","bfem","bfem"),"cfee","cfee"),false);
 assert.equal(eligible(item("Bac 2025","terminale","s1"),"terminale","s1"),true);
-console.log("10 cas de test unitaires réussis.");
+console.log("15 cas de test unitaires réussis.");
 if(process.argv[2]){
  const d=JSON.parse(fs.readFileSync(process.argv[2],"utf8"));
  let removed=[],count=0;
@@ -36,5 +41,5 @@ if(process.argv[2]){
    removed.push(...before.filter(x=>!eligible(x,c,s)).map(x=>({key,t:x.t,u:x.u})));
  }
  console.log("Corpus éligible :",count,"; exclusions :",removed);
- assert.ok(removed.every(x=>/entrainement\s+complementaire/.test(x.t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""))));
+ assert.ok(removed.every(x=>/\b(?:entrainement\s+complementaire|references\s+du\s+texte|references\s+des\s+dictees\s+de\s+preselection)\b/.test(x.t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""))));
 }

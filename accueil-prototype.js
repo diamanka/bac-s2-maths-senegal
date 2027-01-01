@@ -188,10 +188,10 @@
   });
   randomSerie.addEventListener("change", clearDraw);
 
-  // Les compléments pédagogiques restent au catalogue, mais le tirage promet un sujet réel.
+  // Les entraînements et références bibliographiques restent au catalogue, hors tirage.
   function sujetEligibleAuTirage(item, classe, serie) {
     var titre = (item.t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-    return item.classe === classe && item.serie === serie && !/\bentrainement\s+complementaire\b/.test(titre);
+    return item.classe === classe && item.serie === serie && !/\b(?:entrainement\s+complementaire|references\s+du\s+texte|references\s+des\s+dictees\s+de\s+preselection)\b/.test(titre);
   }
 
   randomBtn.addEventListener("click", function () {

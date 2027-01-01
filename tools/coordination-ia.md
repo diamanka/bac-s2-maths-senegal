@@ -4215,3 +4215,5 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 12:03 (Paris) — Dot — Tirage des sujets réels
 - CFEE 2022 « entraînement complémentaire » pouvait être tiré comme annale réelle. Exclure ce seul type de titre du tirage (146/147 entrées CFEE éligibles, 2 489 accès au total) ; document, catalogue, index et liens conservés. Versionner le script accueil, cache v1242 ; confirmer en public.
+
+- QA v1242 : onze cartes BFEM de références de dictées (texte non reproduit) et un dossier CREM multiannées surtout bibliographique exclus aussi du seul tirage ; 2 477 accès éligibles, 13 exclus, aucun document retiré. 15 tests, cache v1243.
