@@ -4239,3 +4239,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 15:34 (Paris) — Dot — SVT Première S1/S2 : microscopie
 - Deux fiches de techniques d’étude cellulaire : résolution, contraste, échelle, limites documentaires. Trois exercices originaux (6 accès), un SVG local, 14 anciens intacts. Catalogues 94/246, dix corrigés par leçon ciblée, cache v1250. Aucun sujet/corrigé d’examen ni simulation modifié.
+
+### 2027-01-01 16:05 (Paris) — Dot — Onglets Statistiques BFEM/CFEE
+- 13 catalogues avec tablist : sélection contradictoire du lecteur d’écran et flèches inactives. Quatre onglets et panneaux liés, un seul actif, flèches/Home/End, filtres préservés ; anciens modèles inchangés. Tests et 75 templates sources identiques hors versions. Cache v1251.
