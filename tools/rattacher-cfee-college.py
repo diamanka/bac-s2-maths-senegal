@@ -109,7 +109,7 @@ def pages_matieres(root, catalog):
 
     def corps(s, contenu):
         a, b = s.index('<header><h1>'), s.rindex('<footer>')
-        return s[:a] + contenu + '</main></main>' + s[b:]
+        return s[:a] + contenu + '</div></main>' + s[b:]
 
     script = re.search(r'<script>\(function\(\)\{var b=document\.querySelectorAll\("\.tab"\).*?</script>', gabarit, re.S)[0]
     blocs = ''
@@ -133,7 +133,7 @@ def pages_matieres(root, catalog):
             annales += '<div class="cards">' + ''.join(f'<a class="card" href="{u}"><b>{b}</b><small>{d.replace(" ci-dessus", " dans la liste des sujets")}</small></a>' for u, b, d in docs) + '</div>'
         annales += '<p><a href="../annales/">Voir tous les sujets du CFEE, session par session →</a></p>'
         rev, exo = re.fullmatch(r'<section id="fiches" class="panel">(.*?)</section><section id="exercices" class="panel">(.*)</section>', P["html"], re.S).groups()
-        page = ('<header><h1>CM2 – CFEE · ' + nom + '</h1><p>Certificat de fin d’études élémentaires · annales, fiches et exercices</p></header><main class="wrap"><p><a class="back" href="../">← Matières du CFEE</a></p>'
+        page = ('<header><h1>CM2 – CFEE · ' + nom + '</h1><p>Certificat de fin d’études élémentaires · annales, fiches et exercices</p></header><div class="wrap"><p><a class="back" href="../">← Matières du CFEE</a></p>'
                 '<div class="tabs" role="tablist"><button class="tab t-ann on" role="tab" aria-selected="true" data-t="annales">📄 Annales du CFEE</button><button class="tab t-fic" role="tab" aria-selected="false" data-t="fiches">📚 Fiches de révision</button><button class="tab t-exo" role="tab" aria-selected="false" data-t="exercices">✏️ Exercices</button></div>'
                 '<section class="panel" data-p="annales">' + annales + '</section><section class="panel" data-p="fiches" hidden>' + rev + '</section><section class="panel" data-p="exercices" hidden>' + exo + '</section>' + script)
         s = entete(gabarit, f"CM2 – CFEE · {nom}", f"CM2 – CFEE · {nom} : annales corrigées, fiches de révision et exercices.", f"{NEW}{slug}/index.html")
@@ -144,7 +144,7 @@ def pages_matieres(root, catalog):
         blocs += (f'<a class="serie mat" href="{slug}/" style="--c1:{c1};--c2:{c2}"><span class="deco" aria-hidden="true">{deco}</span><span class="lt">{icone}</span><b>{nom}</b>'
                   f'<small>{desc}</small><small>{len(L)} sujet{"s" if len(L) > 1 else ""} · {P["fiches"]} fiches · {P["exercices"]} exercices corrigés</small></a>')
     assert sum(map(len, rangees.values())) == len(cartes) == len(random_subjects(catalog)), "Des sujets CFEE ont été perdus au classement"
-    contenu = ('<header><h1>' + LABEL + '</h1><p>Certificat de fin d’études élémentaires · annales, fiches et exercices</p></header><main class="wrap"><p><a class="back" href="../">← Collège</a></p><h2>Matières du CFEE</h2><div class="grid">'
+    contenu = ('<header><h1>' + LABEL + '</h1><p>Certificat de fin d’études élémentaires · annales, fiches et exercices</p></header><div class="wrap"><p><a class="back" href="../">← Collège</a></p><h2>Matières du CFEE</h2><div class="grid">'
                + blocs + '</div><p><a class="cta" href="annales/">Tous les sujets, session par session →</a></p>')
     s = entete(accueil, LABEL, f"{LABEL} : matières, annales corrigées, fiches de révision et exercices.", NEW + "index.html")
     (root / NEW / "index.html").write_text(nav(corps(s, contenu), "../../"), encoding="utf-8")

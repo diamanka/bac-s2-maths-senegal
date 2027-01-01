@@ -4245,3 +4245,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 17:03 (Paris) — Dot — Onglets BFEM sans statistiques
 - Huit matières restantes : relier trois onglets/panneaux, sélection clavier unique, flèches/Home/End. Contrôleur natif et fragments conservés ; exclure les catalogues Statistiques et les autres niveaux. Tests dédiés, aucune page de contenu modifiée. Cache v1252.
+
+### 2027-01-01 17:12 (Paris) — Dot — Accessibilité CFEE
+- Accueil et six matières : un unique repère principal, ancien conteneur intérieur en div. Arabe et éducation artistique : trois onglets liés, clavier ; quatre statistiques précédemment corrigées inchangées. Génération : 147 cartes et 628 liens identiques. Cache v1253 ; vérifier public.
