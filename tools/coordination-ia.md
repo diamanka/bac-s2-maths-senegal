@@ -4200,3 +4200,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2026-12-31 22:19 (Paris) — Dot — Empreinte du script au déploiement
 - v1236 public mais ancien cache HTTP persistant hors PWA. La copie Cloudflare référence annales-ui.js par empreinte SHA-256, sans modifier les pages Git ni les fichiers pédagogiques ; sources externes inchangées. Cache v1237.
+
+### 2027-01-01 08:10 (Paris) — Dot — Recherche interne tolérante
+- Ousmane demande d'arrêter la recherche de nouveaux sujets/corrigés externes ; Dot se concentre sur QA et fiches, inventaire intact. Géométrie « dans l espace » : ajout d'un repli d'élision seulement si zéro résultat. Tests sur l'index public (5 909 URL uniques) : 19 requêtes inchangées, deux variantes retrouvent les 9 résultats attendus, 297 requêtes dérivées récupérées. Aucun index, document, exercice ou corrigé modifié. Cache v1238.
