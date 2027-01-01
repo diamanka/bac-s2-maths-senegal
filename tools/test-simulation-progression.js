@@ -8,7 +8,7 @@ function load(file){
  // Inject an export in the local test only; do not make a network request or alter the deployed code.
  const at=s.indexOf("fetch('donnees/catalogue.json?v='+V).then");
  assert(at>0);
- const src=s.slice(0,at)+"globalThis.test={E,noter,finir,quiz,bilan,jour,notes};})();";
+ const src=s.slice(0,at)+"globalThis.test={E,noter,finir,quiz,bilan,jour,notes,serieAffichee};})();";
  class Node{
    constructor(tag){this.tagName=tag;this.children=[];this.style={};this.dataset={};this.classList={add(){}};this.textContent='';}
    append(...xs){this.children.push(...xs);}
@@ -61,3 +61,17 @@ assert.deepEqual(right,{mastery:15,days:2,badge:true,score:1,denom:20,saved:1});
 assert.deepEqual(wrong,{mastery:14,days:2,badge:true,score:0,denom:20,saved:0});
 assert.equal(numericZero.saved,1);assert.equal(numericZero.days,2);
 console.log('OK : expiration, saut, réponse index 0, erreur réelle, chaîne "0", badge, stockage et note.');
+
+const {api:nav}=load(script);
+const l2={classe:'Première',series:'L2'}, commun={classe:'Première',series:'S1 S2 L1 L2'}, cm2={classe:'CM2'};
+const fakeChoice=(classe,serie)=>{nav.E.choix={classe,serie};};
+fakeChoice('Terminale','S2');assert.equal(nav.serieAffichee(l2),'L2');assert.equal(nav.serieAffichee(commun),'S1 / S2 / L’1 / L2');
+fakeChoice('Première','S2');assert.equal(nav.serieAffichee(l2),'L2');assert.equal(nav.serieAffichee(commun),'S2');
+fakeChoice('Première','L’1');assert.equal(nav.serieAffichee(commun),'L’1');
+fakeChoice('Première','L1');assert.equal(nav.serieAffichee(commun),'L’1');
+fakeChoice('Première','L2');assert.equal(nav.serieAffichee(l2),'L2');assert.equal(nav.serieAffichee(cm2),'');
+fakeChoice('Seconde','S');assert.equal(nav.serieAffichee({classe:'Seconde',series:'S L'}),'S');
+fakeChoice('Seconde','L');assert.equal(nav.serieAffichee({classe:'Seconde',series:'L'}),'L');
+nav.E.choix={};assert.equal(nav.serieAffichee(l2),'L2');assert.equal(nav.serieAffichee(commun),'S1 / S2 / L’1 / L2');
+assert.deepEqual(nav.E.choix,{});
+console.log('OK : 12 cas de série affichée, sélection, lien direct, série commune, L’1 et CM2.');

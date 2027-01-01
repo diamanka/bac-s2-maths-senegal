@@ -4203,3 +4203,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 08:10 (Paris) — Dot — Recherche interne tolérante
 - Ousmane demande d'arrêter la recherche de nouveaux sujets/corrigés externes ; Dot se concentre sur QA et fiches, inventaire intact. Géométrie « dans l espace » : ajout d'un repli d'élision seulement si zéro résultat. Tests sur l'index public (5 909 URL uniques) : 19 requêtes inchangées, deux variantes retrouvent les 9 résultats attendus, 297 requêtes dérivées récupérées. Aucun index, document, exercice ou corrigé modifié. Cache v1238.
+
+### 2027-01-01 09:08 (Paris) — Dot — Série exacte dans Simulation
+- Lien direct Économie Première L2 après Terminale S2 affichait Première S2. Choix retenu seulement si classe et série compatibles ; sinon séries réelles de la banque. Même libellé dans signalement. 12 cas de test, régression progression réussie. Aucun quiz, note, badge ni contenu modifié. Cache v1239.
