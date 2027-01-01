@@ -144,12 +144,11 @@ function hl(t,tokens){
   });
   return out;
 }
-function run(){
-  const tokens=NORM(q.value).split(/\s+/).filter(Boolean).map(EXPAND);
-  if(!tokens.length){c.textContent=TOTAL.toLocaleString("fr-FR")+" ressources — tapez un mot-clé";l.innerHTML="";return;}
+function searchTokens(value){return value.split(/\s+/).filter(Boolean).map(EXPAND);}
+function findHits(tokens){
   // Filtrer avant de dédupliquer : les libellés des autres catalogues restent recherchables.
   const seen=new Set();
-  const hits=INDEX.filter(e=>{
+  return INDEX.filter(e=>{
     const hay=NORM(e.t+" "+e.k);
     const mots=hay.split(/[^a-z0-9]+/);
     if(!tokens.every(t=>/^[slgt]$/.test(t)?mots.includes(t):hay.includes(t)))return false;
@@ -157,6 +156,18 @@ function run(){
     seen.add(e.u);
     return true;
   }).slice(0,60);
+}
+function run(){
+  const normalized=NORM(q.value);
+  let tokens=searchTokens(normalized);
+  if(!tokens.length){c.textContent=TOTAL.toLocaleString("fr-FR")+" ressources — tapez un mot-clé";l.innerHTML="";return;}
+  let hits=findHits(tokens);
+  // En cas d'échec seulement, tolérer l'apostrophe de « l' » remplacée par une espace.
+  // Les recherches usuelles sur la série L conservent leur priorité et leurs résultats.
+  if(!hits.length){
+    const elision=normalized.replace(/(^|\s)l\s+(?=[a-z])/g,"$1l");
+    if(elision!==normalized){tokens=searchTokens(elision);hits=findHits(tokens);}
+  }
   c.textContent=hits.length?hits.length+(hits.length>=60?" résultats (max 60)":" résultat"+(hits.length>1?"s":"")):"Aucun résultat";
   l.innerHTML=hits.length
     ?hits.map(e=>`<a class="rrow" href="../${e.u}"><span class="rt">${hl(e.t,tokens)}</span><span class="dots"></span><span class="rk">${esc(e.kind||e.u.split("/")[0])}</span></a>`).join("")
