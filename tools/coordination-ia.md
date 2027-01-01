@@ -4221,3 +4221,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2027-01-01 12:31 (Paris) — Claude — Tableaux à formules sur téléphone et physique S1 2026 remplacement
 - Cause trouvée du débordement à 390 px : le texte caché des formules KaTeX (position absolue) sortait des tableaux défilants. Correction commune dans `corrections/document.css` (`position:relative` sur les tableaux et sur `.table`) ; version `?v=324` dans `tools/synchroniser-annales.py`.
 - `corrections/Corrige-physique-chimie-S1-S1A-S3-2026-remplacement.html` : deux arrondis, schéma du dosage, formules et courbe réparés ; PDF refait depuis cette page et empreinte mise à jour dans `corriges-illustres.json`. Détail dans `tools/suivi-verification-corriges.md`. Synchronisation essayée sur une copie : réussie. Cache v1244.
+
+### 2027-01-01 13:04 (Paris) — Dot — Épreuves blanches, tirage équilibré
+- Au-delà de 20 chapitres, l'ordre fixe excluait 52 accès de chapitres dans 13 banques (SVT Première S2 : 20/35). Mélanger les chapitres seulement au-delà de 20 ; préciser « différents chapitres ». 2 600 tirages de données existantes + témoins, reprise/expiration/score vérifiés ; 20 questions/30 min, aucune banque ni progression modifiée. Cache v1245, confirmer public.
