@@ -4206,3 +4206,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 09:08 (Paris) — Dot — Série exacte dans Simulation
 - Lien direct Économie Première L2 après Terminale S2 affichait Première S2. Choix retenu seulement si classe et série compatibles ; sinon séries réelles de la banque. Même libellé dans signalement. 12 cas de test, régression progression réussie. Aucun quiz, note, badge ni contenu modifié. Cache v1239.
+
+### 2027-01-01 11:31 (Paris) — Dot — Approfondissement géologie Première S1/S2
+- Programme SVT 2015 pp. 65, 79, 84–85 ; référence méthodologique USGS (cartographie, ondes sismiques, expansion océanique). Introduction S1/S2, structure interne et tectonique S2 : quatre fiches, sept exercices originaux (neuf accès), trois SVG autonomes inspectés à 330 px, 28 anciens détails intacts. Données fictives explicites, interprétation et limites, calculs de vitesse vérifiés. Catalogues indiquent les nombres exacts : S1 85 activités/10 leçons, S2 237/28. 641 + 26 fiches régénérées ; quatre HTML cibles, deux catalogues et index inchangés hors compteurs. Aucun sujet, corrigé d’examen, PDF ni quiz modifié ; aucune recherche d’annales. Cache v1240, confirmer le déploiement.

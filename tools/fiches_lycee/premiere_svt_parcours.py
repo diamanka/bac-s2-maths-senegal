@@ -10,6 +10,7 @@ from .premiere_svt_complements import enrichir_complement
 from .premiere_svt_officiel_suite import enrichir as approfondir_suite
 from .premiere_svt_geologie_detail import enrichir as approfondir_geologie
 from .premiere_svt_precision import enrichir as approfondir_precision
+from .premiere_svt_terrain import enrichir as approfondir_terrain
 
 def parcours(serie, legacy):
     courses=deepcopy(SVT_S1 if serie=="s1" else SVT_S2)
@@ -63,6 +64,7 @@ def parcours(serie, legacy):
         approfondir_precision(c)
         supp.append(c)
     for c in courses:
+        approfondir_terrain(c,serie)
         if c.get("_complements"):
             c["sections"].append(("Approfondissements conservés",'<ul>'+''.join(f'<li><a href="{escape(slug)}.html">{escape(title)}</a></li>' for slug,title in c.pop("_complements"))+'</ul>'))
     return courses,supp
