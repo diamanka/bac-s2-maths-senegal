@@ -298,39 +298,78 @@ function footer(){
  f.classList.add("lvl-foot");
 }
 function bind(nav){
- /* Tactile : le premier tap sur Collège, Lycée ou Concours ouvre le sous-menu (li.open) sans naviguer ;
-    le second tap sur le même onglet, ou un tap sur un lien du sous-menu, navigue normalement.
-    Détection à chaque tap : pointerType "touch"/"pen", ou écran sans survol / pointeur grossier.
-    On ne dépend plus seulement de (hover:none) lu une fois au chargement, ni de :hover (peu fiable sur iOS). */
+ /* Les liens des niveaux restent de vrais liens. Le premier tap ouvre le
+    sous-menu Lycée/Concours ; le second navigue. Collège a son bouton dédié. */
  function coarse(){return !!(window.matchMedia&&matchMedia("(hover:none), (pointer:coarse)").matches)}
  function isTouchTap(e){
   var pt=e&&e.pointerType;
   if(pt==="touch"||pt==="pen")return true;
   return coarse();
  }
+ var groups=Array.from(nav.querySelectorAll("li.has")).filter(function(li){return li.querySelector(":scope>.sub")});
+ function control(li){return li.querySelector(":scope>.college-toggle")||li.querySelector(":scope>a.l")}
+ function shown(li){var sub=li.querySelector(":scope>.sub");return !!sub&&getComputedStyle(sub).display!=="none"}
+ function sync(li){var a=control(li);if(a)a.setAttribute("aria-expanded",shown(li)?"true":"false")}
+ function syncAll(){groups.forEach(sync)}
  function setOpen(li,on){
+  if(on)li.classList.remove("lvl-dismissed");
   li.classList.toggle("open",on);
-  var a=li.querySelector(":scope>.college-toggle")||li.querySelector(":scope>a.l");
-  if(a)a.setAttribute("aria-expanded",on?"true":"false");
+  sync(li);
  }
- function closeAll(except){nav.querySelectorAll("li.has").forEach(function(l){if(l!==except)setOpen(l,false)})}
- nav.querySelectorAll("li.has>a.l").forEach(function(a){
-  if((a.textContent||"").trim()==="Collège"){
-   var li=a.parentNode,sub=li.querySelector(".sub");
-   if(sub){li.classList.add("college-split");sub.id="lvl-college-classes";var btn=document.createElement("button");btn.type="button";btn.className="college-toggle";btn.textContent="▾";btn.setAttribute("aria-label","Afficher les classes du collège");btn.setAttribute("aria-controls",sub.id);btn.setAttribute("aria-expanded","false");a.after(btn);btn.addEventListener("click",function(){var on=!li.classList.contains("open");closeAll(li);setOpen(li,on)});return;}
+ function closeAll(except){groups.forEach(function(li){if(li!==except)setOpen(li,false)})}
+ function dismiss(li,restore){
+  var a=control(li);
+  if(restore&&a){try{a.focus({preventScroll:true})}catch(e){a.focus()}}
+  li.classList.remove("open");
+  li.classList.add("lvl-dismissed");
+  sync(li);
+ }
+ groups.forEach(function(li,i){
+  var a=li.querySelector(":scope>a.l"),sub=li.querySelector(":scope>.sub");
+  if(!a)return;
+  var name=(a.textContent||"").replace(/▾/g,"").trim();
+  if(!sub.id){var id=name==="Collège"?"lvl-college-classes":"lvl-sub-"+i;while(document.getElementById(id))id+="x";sub.id=id}
+  if(name==="Collège"){
+   li.classList.add("college-split");
+   var btn=document.createElement("button");btn.type="button";btn.className="college-toggle";btn.textContent="▾";
+   btn.setAttribute("aria-label","Afficher les classes du collège");btn.setAttribute("aria-controls",sub.id);
+   a.after(btn);
+   btn.addEventListener("click",function(){var on=!li.classList.contains("open");closeAll(li);if(on)setOpen(li,true);else dismiss(li,false)});
+  }else{
+   // Sous-menu de liens, pas un widget ARIA menu.
+   a.removeAttribute("aria-haspopup");
+   a.setAttribute("aria-controls",sub.id);
+   a.addEventListener("click",function(e){
+    if(!isTouchTap(e))return;
+    if(!li.classList.contains("open")){e.preventDefault();closeAll(li);setOpen(li,true)}
+   });
   }
-  a.setAttribute("aria-haspopup","true");
-  a.setAttribute("aria-expanded","false");
-  a.addEventListener("click",function(e){
-   if(!isTouchTap(e))return;
-   var li=a.parentNode;
-   if(!li.classList.contains("open")){e.preventDefault();closeAll(li);setOpen(li,true)}
-  })
+  // CSS affiche aussi au survol ou à focus-within. Annoncer la visibilité réelle.
+  li.addEventListener("focusin",function(e){
+   if(!li.contains(e.relatedTarget))li.classList.remove("lvl-dismissed");
+   sync(li);
+  });
+  li.addEventListener("focusout",function(){requestAnimationFrame(syncAll)});
+  li.addEventListener("pointerenter",function(e){
+   if(e.pointerType==="mouse"&&!coarse())li.classList.remove("lvl-dismissed");
+   sync(li);
+  });
+  li.addEventListener("pointerleave",function(){requestAnimationFrame(syncAll)});
+  li.addEventListener("keydown",function(e){
+   if(e.key!=="ArrowDown"||e.target!==control(li)||e.ctrlKey||e.altKey||e.shiftKey||e.metaKey)return;
+   var first=sub.querySelector("a[href]");if(!first)return;
+   e.preventDefault();closeAll(li);setOpen(li,true);first.focus();sync(li);
+  });
  });
  document.addEventListener("click",function(e){if(!nav.contains(e.target))closeAll()});
- // iOS Safari n'émet pas toujours de « click » sur un élément non interactif : fermer aussi au pointerdown extérieur.
  document.addEventListener("pointerdown",function(e){if(!nav.contains(e.target))closeAll()},true);
- document.addEventListener("keydown",function(e){if(e.key==="Escape")closeAll()});
+ document.addEventListener("keydown",function(e){
+  if(e.key!=="Escape")return;
+  var active=document.activeElement,handled=false;
+  groups.forEach(function(li){if(shown(li)){var inside=li.contains(active);dismiss(li,inside);handled=handled||inside}else setOpen(li,false)});
+  if(handled)e.preventDefault();
+ });
+ syncAll();
 }
 function backToTop(){
  if(document.querySelector(".lvl-top"))return;
