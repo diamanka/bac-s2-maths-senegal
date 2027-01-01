@@ -106,7 +106,7 @@ function matiere(d){
   t.append(bt('Changer de classe ou de matière','lien',function(){aller('')}));
   var g=el('div','deux');
   d.chapitres.forEach(function(c){var b=bt('','bloc chap',function(){chapitre(d,c)});b.append(el('b','',c.titre),barre(bilan(d.id,c.q)));if(B[d.id+'/'+c.id])b.append(el('span','badge','Badge gagné'));g.append(b)});
-  var x=el('div','bloc');x.style.marginTop='14px';x.append(el('h2','','Épreuve blanche'),el('p','',NE+' questions sur tous les chapitres, en 30 minutes. Les corrections viennent à la fin, comme à l’examen.'),bt('Commencer l’épreuve','b',function(){demarrer(d,null)}));
+  var x=el('div','bloc');x.style.marginTop='14px';x.append(el('h2','','Épreuve blanche'),el('p','',NE+(d.chapitres.length>NE?' questions tirées de différents chapitres':' questions sur tous les chapitres')+', en 30 minutes. Les corrections viennent à la fin, comme à l’examen.'),bt('Commencer l’épreuve','b',function(){demarrer(d,null)}));
   vue(t,g,x);
 }
 function chapitre(d,c){
@@ -133,8 +133,10 @@ function choisir(id,qs){
 function demarrer(d,c,qs){
   var l;
   if(c)l=choisir(d.id,qs||c.q);
-  else{ /* épreuve : chaque chapitre est représenté, les plus fréquents au bac un peu plus */
+  else{ /* Épreuve : couvrir les chapitres si possible ; sinon tirer un sous-ensemble aléatoire. */
     var tas=d.chapitres.map(function(x){return melanger(x.q)}),ordre=d.chapitres.map(function(x,i){return i}).sort(function(a,b){return d.chapitres[b].bac.length-d.chapitres[a].bac.length});l=[];
+    // Plus de chapitres que de questions : chacun doit pouvoir tomber lors d'une nouvelle épreuve.
+    if(ordre.length>NE)ordre=melanger(ordre);
     for(var i=0;l.length<NE;i++){var t=tas[ordre[i%ordre.length]];if(t.length)l.push(t.pop())}
   }
   E.quiz={d:Date.now(),id:d.id,chap:c?c.id:null,titre:c?c.titre:'Épreuve blanche de '+d.matiere.toLowerCase(),l:l.map(function(q){return q.id}),i:0,r:{},essais:{},n:l.length,fin:c?0:Date.now()+DUREE*1000};
