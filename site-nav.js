@@ -417,6 +417,38 @@ function backToTop(){
  setTimeout(place,800);
  update();
 }
+/* Raccourci de navigation : éviter de reparcourir le menu sur chaque page.
+   Ne pas modifier le fragment (onglets, quiz et liens directs s'en servent). */
+function skipToContent(){
+ if(document.querySelector(".lvl-skip"))return;
+ var landmarks=document.querySelectorAll('main,[role="main"]');
+ if(landmarks.length!==1)return;
+ var main=landmarks[0];
+ if(main.closest('[hidden],[inert],[aria-hidden="true"]')||!main.getClientRects().length)return;
+ var mainId=main.id;
+ if(mainId){
+  // Conserver l'identifiant et ne pas doubler un raccourci existant.
+  if(Array.from(document.querySelectorAll('[id]')).filter(function(x){return x.id===mainId}).length!==1)return;
+  var old=Array.from(document.querySelectorAll('a[href^="#"]')).some(function(a){
+   return !main.contains(a)&&a.getAttribute("href")==="#"+mainId&&
+     /(?:aller|accéder|passer|sauter).*contenu|skip.*content/i.test(a.textContent+" "+(a.getAttribute("aria-label")||""));
+  });
+  if(old)return;
+ }else{
+  mainId="annales-contenu";while(document.getElementById(mainId))mainId+="x";
+  main.id=mainId;
+ }
+ if(!main.hasAttribute("tabindex"))main.setAttribute("tabindex","-1");
+ var link=document.createElement("a");
+ link.className="lvl-skip";link.href="#"+encodeURIComponent(mainId);
+ link.textContent="Aller directement au contenu";
+ link.addEventListener("click",function(e){
+  e.preventDefault();
+  try{main.focus({preventScroll:true})}catch(x){main.focus()}
+  try{main.scrollIntoView({block:"start",behavior:"instant"})}catch(x){main.scrollIntoView(true)}
+ });
+ document.body.insertBefore(link,document.body.firstChild);
+}
 function run(){
  if((framed&&!qaFrame)||redir)return;
  var nav=document.querySelector("nav.lvl");
@@ -441,6 +473,7 @@ function run(){
  if(!spacer){spacer=document.createElement("div");spacer.className="lvl-spacer";spacer.setAttribute("aria-hidden","true");nav.parentNode.insertBefore(spacer,nav.nextSibling)}
  var setH=function(){var h=nav.offsetHeight;root.style.setProperty("--lvl-h",h+"px");spacer.style.height=h+"px"};
  setH();
+ skipToContent();
  if(window.ResizeObserver)new ResizeObserver(setH).observe(nav);else window.addEventListener("resize",setH);
  backToTop();
 }

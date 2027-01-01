@@ -4270,3 +4270,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 20:08 (Paris) — Dot — Menu principal accessible
 - Visibilité des sous-menus Collège/Lycée/Concours synchronisée avec aria-expanded, Échap ferme réellement et restitue le focus, flèche bas atteint le premier lien. Clics/taps et tous les liens préservés. Tests clavier/survol/tactile. Cache v1258.
+
+### 2027-01-01 21:07 (Paris) — Dot — Lien d’accès direct au contenu
+- Dans les pages avec un repère principal unique visible : lien « Aller directement au contenu » dès Tab, seulement visible au focus, déplacement réel du focus, fragment/ID préservés, pas de doublon. Aucun contenu modifié. Cache v1259.
