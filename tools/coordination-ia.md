@@ -4236,3 +4236,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 15:03 (Paris) — Dot — Accessibilité BFEM
 - Accueil BFEM et 17 matières : deux repères main imbriqués. Div interne de même classe, un seul main, générateur et test corrigés. 369 cartes sources, 1 612 liens et textes strictement identiques, chiffres accueil inchangés. Cache v1249.
+
+### 2027-01-01 15:34 (Paris) — Dot — SVT Première S1/S2 : microscopie
+- Deux fiches de techniques d’étude cellulaire : résolution, contraste, échelle, limites documentaires. Trois exercices originaux (6 accès), un SVG local, 14 anciens intacts. Catalogues 94/246, dix corrigés par leçon ciblée, cache v1250. Aucun sujet/corrigé d’examen ni simulation modifié.
