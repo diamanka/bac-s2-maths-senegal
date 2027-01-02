@@ -4276,3 +4276,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-01 21:36 (Paris) — Dot — Trois dossiers SVT Première S2
 - L18 géologie Sénégal, L21 sédimentaires/résiduelles, L25 paléogéographie (MEN/IGEF 2015 pp.80–84). Aléa/enjeux, grain/ciment, corrélation latérale : 6 exercices originaux, 3 schémas locaux, 24 anciens intacts. 10 par fiche, catalogue 260/28 ; v1260. Aucun examen modifié.
+
+## 2027-01-02 11:33 (Paris) — Dot — Première S2 : trois dossiers de cytologie
+- Programme SVT MEN/IGEF 2015 L4 p.71, L7 p.73, L8 p.74 : mouvements cellulaires (repère relatif), chromosomes (classement fictif), mitose (effectifs par phase). 5 exercices originaux et 3 SVG locaux ; 25 anciens corrigés inchangés. Chaque fiche atteint 10 activités, SVT S2 265/28 ; S1 96/10 inchangé. Aucun sujet/corrigé d’examen recherché ou modifié ; 667 fiches conservées. Cache v1261.
