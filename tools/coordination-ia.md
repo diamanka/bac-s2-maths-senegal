@@ -4283,3 +4283,6 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2027-01-02 12:33 (Paris) — Claude — Physique S1 2023 remplacement et dérivées
 - `corrections/Corrige-physique-chimie-S1-S1A-remplacement-2023.html` et sa page `--remplacement` : contrôle complet, deux erreurs corrigées, barème et schémas ajoutés, PDF refait (empreintes mises à jour), promu Rédigé vérifié. Index : 107 vérifiés, 467 non vérifiés.
 - Écriture des dérivées réparée dans 13 autres corrigés de physique S1 et S2, sans changer le fond ni les statuts. Cache v1263.
+
+### 2027-01-02 13:36 (Paris) — Dot — Première SVT : quatre accès de géologie
+- MEN/IGEF 2015 L9 S1 p.65, L16/L22/L24 S2 pp.79/82/84 : affleurements et sondage, auréole de contact, bornes chronologiques. 3 activités originales (4 accès), 3 schémas locaux, 36 anciens corrigés intacts ; dix par fiche, catalogues S1 97/10 et S2 268/28. Aucun examen modifié. Cache v1264.
