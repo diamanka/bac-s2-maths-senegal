@@ -4286,3 +4286,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ### 2027-01-02 13:36 (Paris) — Dot — Première SVT : quatre accès de géologie
 - MEN/IGEF 2015 L9 S1 p.65, L16/L22/L24 S2 pp.79/82/84 : affleurements et sondage, auréole de contact, bornes chronologiques. 3 activités originales (4 accès), 3 schémas locaux, 36 anciens corrigés intacts ; dix par fiche, catalogues S1 97/10 et S2 268/28. Aucun examen modifié. Cache v1264.
+
+### 2027-01-02 15:00 (Paris) — Claude — Titres de question et physique S1 2022
+- `corrections/document.js` : un titre de question (`p.q`, h1 à h6) n'est plus laissé seul en bas de feuille ; le script mesure la vraie hauteur du bloc suivant. Essai sur 88 corrigés : titres seuls 278 avant, 15 après (blocs plus hauts qu'une feuille), textes identiques, 561 feuilles avant, 579 après. Version du script portée à 327 dans `tools/synchroniser-annales.py`.
+- Sciences physiques S1, S1A, S3 2022, 1er groupe : contrôlé avec le corrigé de l'Office, barème ajouté, promu Rédigé vérifié. Index : 108 vérifiés, 466 non vérifiés. Mise en forme en S1 2018 g1 et S1 2021 g2. Rythme normal repris à la demande d'Ousmane. Cache v1266.

@@ -1706,7 +1706,7 @@ def main():
     for q in sorted(doc_pages):
         if not q.is_file() or q.name.startswith('Index-'): continue
         h=read(q)
-        css=url(q,'corrections/document.css?v=324'); js=url(q,'corrections/document.js?v=326')
+        css=url(q,'corrections/document.css?v=324'); js=url(q,'corrections/document.js?v=327')
         av=h
         h,ncss=re.subn(r'''(href=["'])[^"']*\bdocument\.css(?:\?[^"']*)?(?=["'])''',lambda m:m[1]+css,h,count=1)
         h,njs=re.subn(r'''(src=["'])[^"']*\bdocument\.js(?:\?[^"']*)?(?=["'])''',lambda m:m[1]+js,h,count=1)
@@ -2544,7 +2544,7 @@ def main():
             # partagés (mise en forme), sans toucher au corps du sujet.
             h2 = re.sub(r'document\.css\?v=\d+', 'document.css?v=324', h)
             h2 = re.sub(r'sujet-transcrit\.css\?v=\d+', 'sujet-transcrit.css?v=2', h2)
-            h2 = re.sub(r'document\.js\?v=\d+', 'document.js?v=326', h2)
+            h2 = re.sub(r'document\.js\?v=\d+', 'document.js?v=327', h2)
             if h2 != h:
                 write(p, h2)
             continue
@@ -2557,7 +2557,7 @@ def main():
         tags += f'<link rel="stylesheet" href="{url(p,"corrections/document.css?v=324")}">'
         tags += f'<link rel="stylesheet" href="{url(p,"corrections/sujet-transcrit.css?v=2")}">'
         tags += f'<script defer src="{url(p,"corrections/sujet-transcrit.js?v=4")}"></script>'
-        tags += f'<script defer src="{url(p,"corrections/document.js?v=326")}"></script>'
+        tags += f'<script defer src="{url(p,"corrections/document.js?v=327")}"></script>'
         write(p, h.replace('</head>', tags + '</head>', 1))
     print(f'{len(sujets_transcrits)} transcriptions en format document (registre + découverte automatique).')
     # Même point d’installation et même nom, quelle que soit la page ouverte.

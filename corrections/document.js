@@ -363,14 +363,25 @@ if(new URLSearchParams(location.search).get('lecture')==='document'||document.qu
       return Array.from(page.childNodes).some(function(q){return q===except?q.childNodes.length>1:visible(q)});
     }
     var hauteurUtilisable=hauteur-2*marge;
+    function estTitre(bloc){return bloc.n.nodeType===1&&bloc.n.matches('h1,h2,h3,h4,h5,h6,p.q,.doc-entete-bac')}
+    // Hauteur réelle prise par la suite d'un titre (titres voisins compris, puis premier bloc de réponse).
+    // Une suite plus haute qu'une feuille entière ne peut pas être gardée avec son titre : 70 px comme avant.
+    function placeSuite(i){
+      var d=dernier,c=conteneur,avantSuite=page.offsetHeight,poses=[],j=i+1;
+      for(;j<groupes.length;j++){attache(groupes[j]);poses.push(groupes[j].n);if(!estTitre(groupes[j]))break}
+      var place=page.offsetHeight-avantSuite;
+      poses.reverse().forEach(function(n){var p=n.parentNode;n.remove();if(p!==page&&!p.childNodes.length)p.remove()});
+      dernier=d;conteneur=c;
+      return place+150>hauteurUtilisable?70:place;
+    }
     groupes.forEach(function(bloc,i){
       // Mesurer avec le bloc suivant pour ne pas isoler un titre au bas d’une feuille.
-      var titre=bloc.n.nodeType===1&&bloc.n.matches('h1,h2,h3,h4,h5,h6,.doc-entete-bac');
+      var titre=estTitre(bloc);
       var avant=page&&page.childNodes.length>0;
       attache(bloc);
       var parent=bloc.n.parentNode;
       var utile=parent===page?Array.from(page.childNodes).some(function(q){return q!==bloc.n&&visible(q)}):occupe(parent);
-      var reserve=titre&&i+1<groupes.length?70:0;
+      var reserve=titre&&avant&&utile&&i+1<groupes.length?placeSuite(i):0;
       if(avant&&utile&&page.offsetHeight+reserve>hauteurUtilisable){
         bloc.n.remove();
         if(parent!==page&&!parent.childNodes.length)parent.remove();

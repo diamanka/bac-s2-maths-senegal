@@ -3,10 +3,6 @@
 Liste tenue par Claude, ouverte à tous (Dot, Muse et les autres peuvent prendre une piste en l'annonçant dans `tools/coordination-ia.md`).
 À chaque passage : prendre une ou deux pistes, cocher ce qui est fait avec la date, ajouter ce qui a été remarqué en chemin.
 
-## Jusqu'au dimanche 3 janvier 2027 au soir : rythme réduit
-
-Limite d'utilisation de la semaine presque atteinte (accord d'Ousmane, 31/12/2026). Un seul passage par jour, à midi, **une seule petite tâche, 15 minutes au plus** : un corrigé à vérifier ou une petite réparation. Pas de gros lot, pas de réécriture longue, pas de recherche web. Rythme normal à partir du lundi 4 janvier.
-
 ## Déroulement d'un passage
 
 1. `git pull`, lire les dernières entrées de `tools/coordination-ia.md` et ne pas prendre un périmètre annoncé par un autre.
@@ -26,15 +22,15 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 - [ ] Autres maths S2 et S1, 2e groupe, encore en image (2019 et avant) : à réécrire de la même façon.
 - [ ] `tools/synchroniser-annales.py` échoue si on le lance deux fois sur la même copie (portugais L 2023). Sans effet sur la publication, qui part toujours d’une copie neuve.
 - [ ] Feuille finale presque vide sur certains corrigés (l’encadré « non officiel » y reste seul, par exemple maths S2 2021) : voir si `corrections/document.js` peut l’éviter.
-- [ ] Physique-chimie : 81 lignes non vérifiées, années récentes d'abord. 2e groupe 2022 et 2023 des séries S faits le 31/12, S1 2023 remplacement fait le 02/01 ; suite : 1er groupe S1 et S2 2023 et 2022 (un corrigé officiel existe aussi).
+- [ ] Physique-chimie : 81 lignes non vérifiées, années récentes d'abord. 2e groupe 2022 et 2023 des séries S faits le 31/12, S1 2023 remplacement fait le 02/01 ; S1 2022 1er groupe fait le 02/01 ; suite : S2 2022 et 2023, S1 2023, 1er groupe (un corrigé officiel existe aussi).
 - [ ] `s2/physique/corriges/index.html` : l’encadré final « non officiel » affiche toujours la note du sujet de 2006, quelle que soit la session ouverte (`corrections/document.js` prend la première note de la page).
 - [ ] Recueils de physique 2012 et 2014, 2e groupe : des mots et des phrases sont pris dans les formules (« butan−2−ol » en italique, espaces perdues avant les unités).
 - [ ] SVT : 64 non vérifiés. Réécrire en HTML les esquisses 2024 et 2025 dont les erreurs sont au journal.
 - [ ] Anglais 51, espagnol 42, philosophie 40, arabe 37, portugais 29, français 23, économie 17, histoire-géographie 16.
 - [x] `corrections/Corrige-physique-chimie-S1-S1A-S3-2026-remplacement.html` débordait de 10 px à 390 px. Fait le 01/01 : la cause était le tableau, pas la formule de n₀(I⁻) ; correction commune à tous les corrigés.
 - [x] Dérivées mal composées (« du » hors de la fraction) : réparées le 02/01 dans 14 corrigés de physique S1 et S2.
-- [ ] Physique S1 2018, 1er groupe (`corrections/Redige-physique-S1-2018-g1.html`) : titre de question pris dans une formule (« 1.2.3.2 pH »), indices « R1 » et « R2 » à remettre en forme. Même défaut de titre en S1 2021, 2e groupe (question 3.1).
-- [ ] Physique S1 2022, 1er groupe : « Or q » pris dans une formule (question 4.2.1).
+- [ ] Physique S1 2018, 1er groupe : contrôle du fond à faire (mise en forme réparée le 02/01).
+- [x] Titres de question laissés seuls en bas de feuille, sur tous les corrigés. Fait le 02/01.
 - [ ] Autres pages : chercher les formules qui débordent à 390 px.
 - [ ] `annees/2025/` propose encore un lien vers l'ancien scan maths S1 2025 2e groupe en plus de la nouvelle page.
 - [ ] Renommer les PDF au nom trompeur, dont `maths/s1/2025_g1_sujet.pdf` (c'est le 2e groupe), avec toutes leurs références.
@@ -67,3 +63,4 @@ Toute nouvelle page de corrigé : partir du bloc `annales-entetes` et de la bali
 - 2026-12-31, 19 h 59 : demande d’Ousmane ; « copie gratuite » retiré partout, filigrane « Annales du Sénégal » sur les pages, PDF et scans publiés.
 - 2027-01-01, 12 h 31 : physique-chimie S1, S1A et S3, 2026, remplacement : page relue et réparée. Elle ne déborde plus sur téléphone, le schéma du dosage est refait (l’électrode était hors du bécher), deux arrondis et plusieurs formules sont corrigés, le PDF est refait avec le barème. La réparation des tableaux profite à tous les corrigés. https://annalesdusenegal.com/corrections/Corrige-physique-chimie-S1-S1A-S3-2026-remplacement
 - 2027-01-02, 12 h 33 : physique-chimie S1, S1A et S3, 2023, remplacement : corrigé vérifié et réécrit question par question, avec le barème et les schémas demandés. Deux erreurs corrigées (formule du rayon de la trajectoire et distance entre les deux impacts) ; PDF refait. https://annalesdusenegal.com/corrections/Corrige-physique-chimie-S1-S1A-remplacement-2023 . Dérivées mal affichées réparées dans 13 autres corrigés de physique, par exemple https://annalesdusenegal.com/corrections/Redige-physique-S1-2022-g1 et https://annalesdusenegal.com/corrections/Redige-physique-S1-2015-g1
+- 2027-01-02, 15 h : tous les corrigés : un titre de question reste maintenant avec sa réponse, il ne finit plus seul en bas de page. Physique-chimie S1, S1A et S3, 2022, 1er groupe : corrigé vérifié avec celui de l’Office, barème ajouté. https://annalesdusenegal.com/corrections/Redige-physique-S1-2022-g1
