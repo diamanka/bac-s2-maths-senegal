@@ -49,7 +49,7 @@
 <p class="q">1.2.1 Vitesse volumique de disparition</p>
 <div class="rep"><p>La vitesse volumique de disparition de l’eau oxygénée est \(v(t) = \boxed{- \frac{dC}{dt}}\) (en \(\mathrm{mol} \cdot \mathrm{L}^{-1} \cdot \mathrm{min}^{-1}\)).</p>
 <p>D’après 1.1, \(C = 5{,}0 \cdot 10^{-3} \cdot V_{1}\), donc :</p>
-<p class="formule">\[v(t) = -\dfrac{(\dfrac{5 \cdot C_{1}}{2 \cdot V_{0}}) \cdot dV_{1}}{dt} = \boxed{-\dfrac{5{,}0 \cdot 10^{-3} \cdot dV_{1}}{dt}}\]</p>
+<p class="formule">\[v(t) = -(\dfrac{5 \cdot C_{1}}{2 \cdot V_{0}}) \cdot \dfrac{dV_{1}}{dt} = \boxed{-5{,}0 \cdot 10^{-3} \cdot \dfrac{dV_{1}}{dt}}\]</p>
 <p>La dérivée \(\frac{dV_{1}}{dt}\) est la pente de la tangente à la courbe de la figure A ; elle est négative, donc v(t) est positive.</p></div>
 
 <p class="q">1.2.2 Vitesses aux instants \(t_{0} = 0\) et \(t_{1}\)</p>
@@ -216,7 +216,7 @@
 
 <section class="ex" id="ex4"><h2>Exercice 4 — Dispositif d’alarme à condensateur (6 points)</h2>
 <p class="q">4.1.1 Intensité du courant de charge</p>
-<div class="rep"><p>Avec le sens choisi sur la figure 4, la charge du condensateur donne \(i(t) = \boxed{\frac{C \cdot du_{C}}{dt}}\).</p></div>
+<div class="rep"><p>Avec le sens choisi sur la figure 4, la charge du condensateur donne \(i(t) = \boxed{C \cdot \frac{du_{C}}{dt}}\).</p></div>
 <figure class="schema"><svg viewBox="0 0 340 200" role="img" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="13">
 <g stroke="#222" stroke-width="2" fill="none">
 <polyline points="60,50 60,160 280,160 280,50 60,50"/>
@@ -246,11 +246,11 @@
 <figcaption>Circuit de charge : générateur \(E = 18 \ \mathrm{V}\), résistance \(R = 47 k\Omega\), condensateur C, interrupteur K en position 1. Le sens de i est celui de la figure 4 de l’énoncé.</figcaption></figure>
 
 <p class="q">4.1.2 Équation différentielle de la charge</p>
-<div class="rep"><p>Loi des mailles : \(E = R \cdot i + u_{C}\). En remplaçant i par C·du\(\frac{_{C}}{dt}\) :</p>
-<p class="formule">\[E = \dfrac{R \cdot C \cdot du_{C}}{dt} + u_{C} \Rightarrow \boxed{\dfrac{du_{C}}{dt} + \dfrac{u_{C}}{R \cdot C} = \dfrac{E}{R \cdot C}}\]</p></div>
+<div class="rep"><p>Loi des mailles : \(E = R \cdot i + u_{C}\). En remplaçant i par \(C \cdot \frac{du_{C}}{dt}\) :</p>
+<p class="formule">\[E = R \cdot C \cdot \dfrac{du_{C}}{dt} + u_{C} \Rightarrow \boxed{\dfrac{du_{C}}{dt} + \dfrac{u_{C}}{R \cdot C} = \dfrac{E}{R \cdot C}}\]</p></div>
 
 <p class="q">4.1.3 Constantes A, B et \(\alpha\)</p>
-<div class="rep"><p>On vérifie que \(u_{C}(t) = \mathrm{A} \cdot e^{-\alpha t} + B\) est solution : du\(\frac{_{C}}{dt} = -\alpha\mathrm{A} \cdot e^{-\alpha t}\), et l’équation donne \(-\alpha\mathrm{A} \cdot e^{-\alpha t} + \frac{A \cdot e^{-\alpha t} + B}{\mathrm{RC}} = \frac{E}{\mathrm{RC}}\) pour tout t. Donc :</p>
+<div class="rep"><p>On vérifie que \(u_{C}(t) = \mathrm{A} \cdot e^{-\alpha t} + B\) est solution : \(\frac{du_{C}}{dt} = -\alpha\mathrm{A} \cdot e^{-\alpha t}\), et l’équation donne \(-\alpha\mathrm{A} \cdot e^{-\alpha t} + \frac{A \cdot e^{-\alpha t} + B}{\mathrm{RC}} = \frac{E}{\mathrm{RC}}\) pour tout t. Donc :</p>
 <p class="formule">\(\alpha\) = \(\boxed{\frac{1}{R \cdot C}}\) &nbsp;; &nbsp;\(B\) = \(E = \boxed{18 \ \mathrm{V}}\) (car \(u_{C}(\infty) = E\))</p>
 <p class="formule">\[u_{C}(0) = A + B = U_{0} \Rightarrow A = \boxed{U_{0} - E = 3 - 18 = -15 \ \mathrm{V}}\]</p></div>
 
@@ -291,7 +291,7 @@
 <div class="rep"><p>Le schéma est celui de la figure ci-dessus : le condensateur, la source \(U_{0}\) et \(R_{1}\) forment une boucle, et la flèche de \(u_{C}\) est fléchée aux bornes du condensateur.</p></div>
 
 <p class="q">4.2.1.2 Équation différentielle</p>
-<div class="rep"><p>Loi des mailles avec \(i = C\)·du\(\frac{_{C}}{dt}\) (sens du courant de décharge) : \(u_{C} - U_{0} + R_{1} \cdot i = 0\), soit :</p>
+<div class="rep"><p>Loi des mailles avec \(i = C \cdot \frac{du_{C}}{dt}\) (sens du courant de décharge) : \(u_{C} - U_{0} + R_{1} \cdot i = 0\), soit :</p>
 <p class="formule">\[\boxed{\dfrac{du_{C}}{dt} + \dfrac{u_{C}}{R_{1} \cdot C} = \dfrac{U_{0}}{R_{1} \cdot C}}\]</p></div>
 
 <p class="q">4.2.1.3 Solution et expressions de A′, B′ et \(\alpha'\)</p>
@@ -334,7 +334,7 @@
 <figcaption>Décharge du condensateur dans le circuit de commande : \(u_{C}(t) = 15 \cdot e^{-\frac{t}{16{,}5}} + 3\) (en volts). La sirène s’arrête lorsque \(u_{C}\) descend sous 9 V, soit après environ 15 s.</figcaption></figure>
 
 <p class="q">4.2.2.1 Circuit \(LC\) sans résistance : équation et solution</p>
-<div class="rep"><p>Avec \(R_{d}\) négligeable, la maille donne \(\frac{L \cdot d^{2}u_{C}}{dt^{2}} + u_{C} = 0\), soit :</p>
+<div class="rep"><p>Avec \(R_{d}\) négligeable, la maille donne \(L \cdot \frac{d^{2}u_{C}}{dt^{2}} + u_{C} = 0\), soit :</p>
 <p class="formule">\[\dfrac{d^{2}u_{C}}{dt^{2}} + \dfrac{u_{C}}{L \cdot C} = 0\]</p>
 <p>La solution \(u_{C} = K \cdot \cos(\frac{2\pi t}{T_{0}} + \varphi)\) convient si \(T_{0} = \boxed{2\pi\sqrt{LC}}\). Numériquement : \(\sqrt{10^{-2} \times 3{,}5 \cdot 10^{-6}} = 1{,}87 \cdot 10^{-4} \ \mathrm{s}\), d’où \(T_{0} \approx \boxed{1{,}18 \cdot 10^{-3} \ \mathrm{s}}\).</p>
 <p>Conditions initiales : \(u_{C}(0) = E = 18 \ \mathrm{V}\) et \(i(0) = 0\) (courant nul car le condensateur est chargé à l’instant de la bascule et la dérivée de \(u_{C}\) est nulle). On obtient \(\varphi = \boxed{0}\) et \(K = E = \boxed{18 \ \mathrm{V}}\).</p></div>
@@ -359,10 +359,10 @@
 <figcaption>Circuit de commande étudié en 4.2.2 : condensateur C, bobine L et résistance \(R_{d}\) montés en série.</figcaption></figure>
 
 <p class="q">4.2.2.2 a) Équation avec \(R_{d} = 500 \ \Omega\)</p>
-<div class="rep"><p>Loi des mailles : \(\frac{L \cdot di}{dt} + R_{d} \cdot i + u_{C} = 0\) avec \(i = C\)·du\(\frac{_{C}}{dt}\), donc \(\frac{L \cdot C \cdot d^{2}u_{C}}{dt^{2}} + R_{d} \cdot C\)·du\(\frac{_{C}}{dt} + u_{C} = 0\). En divisant par \(LC\) :</p>
-<p class="formule">\[\dfrac{d^{2}u_{C}}{dt^{2}} + \dfrac{(\dfrac{R_{d}}{L}) \cdot du_{C}}{dt} + \dfrac{u_{C}}{LC} = 0\]</p>
+<div class="rep"><p>Loi des mailles : \(L \cdot \frac{di}{dt} + R_{d} \cdot i + u_{C} = 0\) avec \(i = C \cdot \frac{du_{C}}{dt}\), donc \(L \cdot C \cdot \frac{d^{2}u_{C}}{dt^{2}} + R_{d} \cdot C \cdot \frac{du_{C}}{dt} + u_{C} = 0\). En divisant par \(LC\) :</p>
+<p class="formule">\[\dfrac{d^{2}u_{C}}{dt^{2}} + (\dfrac{R_{d}}{L}) \cdot \dfrac{du_{C}}{dt} + \dfrac{u_{C}}{LC} = 0\]</p>
 <p>En posant \(2\delta = \frac{R_{d}}{L}\) et \(\frac{4\pi^{2}}{T_{0}^{2}} = \frac{1}{LC}\), on retrouve la forme demandée :</p>
-<p class="formule">\(\frac{d^{2}u_{C}}{dt^{2}} + \frac{2\delta \cdot du_{C}}{dt} + (\frac{4\pi^{2}}{T_{0}^{2}}) \cdot u_{C} = \boxed{0}\) avec \(\delta = \frac{R_{d}}{2L} = \boxed{2{,}5 \cdot 10^{4} \ \mathrm{s}^{-1}}\)</p></div>
+<p class="formule">\(\frac{d^{2}u_{C}}{dt^{2}} + 2\delta \cdot \frac{du_{C}}{dt} + (\frac{4\pi^{2}}{T_{0}^{2}}) \cdot u_{C} = \boxed{0}\) avec \(\delta = \frac{R_{d}}{2L} = \boxed{2{,}5 \cdot 10^{4} \ \mathrm{s}^{-1}}\)</p></div>
 
 <p class="q">4.2.2.2 b) Régime et pseudo-période</p>
 <div class="rep"><p>Le discriminant réduit de l’équation est \(\Delta' = \delta^{2} - \frac{4\pi^{2}}{T_{0}^{2}}\). Ici \(\delta^{2} = 6{,}25 \cdot 10^{8} \ \mathrm{s}^{-2}\) et \(\frac{4\pi^{2}}{T_{0}^{2}} = \frac{1}{LC} \approx 2{,}86 \cdot 10^{7} \ \mathrm{s}^{-2}\), donc \(\Delta' \gt  0\) : le régime est <span class="res">apériodique</span> (la résistance \(R_{d} = 500 \ \Omega\) dépasse la résistance critique \(R_{c} = 2\sqrt{\frac{L}{C}} \approx 107 \ \Omega\)).</p>

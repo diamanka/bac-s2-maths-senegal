@@ -4279,3 +4279,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 
 ## 2027-01-02 11:33 (Paris) — Dot — Première S2 : trois dossiers de cytologie
 - Programme SVT MEN/IGEF 2015 L4 p.71, L7 p.73, L8 p.74 : mouvements cellulaires (repère relatif), chromosomes (classement fictif), mitose (effectifs par phase). 5 exercices originaux et 3 SVG locaux ; 25 anciens corrigés inchangés. Chaque fiche atteint 10 activités, SVT S2 265/28 ; S1 96/10 inchangé. Aucun sujet/corrigé d’examen recherché ou modifié ; 667 fiches conservées. Cache v1261.
+
+### 2027-01-02 12:33 (Paris) — Claude — Physique S1 2023 remplacement et dérivées
+- `corrections/Corrige-physique-chimie-S1-S1A-remplacement-2023.html` et sa page `--remplacement` : contrôle complet, deux erreurs corrigées, barème et schémas ajoutés, PDF refait (empreintes mises à jour), promu Rédigé vérifié. Index : 107 vérifiés, 467 non vérifiés.
+- Écriture des dérivées réparée dans 13 autres corrigés de physique S1 et S2, sans changer le fond ni les statuts. Cache v1263.

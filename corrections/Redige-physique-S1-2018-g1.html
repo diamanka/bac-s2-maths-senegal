@@ -89,10 +89,10 @@
 
 <section class="ex" id="ex4"><h2>Exercice 4 — Charge et décharge d’un condensateur (5,5 points)</h2>
 <p class="q">4.1.1 Équation différentielle de la charge</p>
-<div class="rep"><p>Loi des mailles : \(E = u_{R1} + u_{C}\), avec \(u_{R1} = R1 i\) et \(i = C\) du\(\frac{_{C}}{dt}\) :</p>
+<div class="rep"><p>Loi des mailles : \(E = u_{R1} + u_{C}\), avec \(u_{R1} = R1 i\) et \(i = C \frac{du_{C}}{dt}\) :</p>
 <p class="formule">\[\dfrac{R1 C du_{C}}{dt} + u_{C} = E\]</p></div>
 <p class="q">4.1.2 Vérification et signification de \(\tau\)</p>
-<div class="rep"><p>Avec \(u_{C} = E(1 - e^{-\frac{t}{\tau}})\), on a du\(\frac{_{C}}{dt} = (\frac{E}{\tau}) e^{-\frac{t}{\tau}}\), donc \(\tau\) du\(\frac{_{C}}{dt} + u_{C} = E e^{-\frac{t}{\tau}} + E(1 - e^{-\frac{t}{\tau}}) = E\). La relation est vérifiée.</p>
+<div class="rep"><p>Avec \(u_{C} = E(1 - e^{-\frac{t}{\tau}})\), on a \(\frac{du_{C}}{dt} = (\frac{E}{\tau}) e^{-\frac{t}{\tau}}\), donc \(\tau \frac{du_{C}}{dt} + u_{C} = E e^{-\frac{t}{\tau}} + E(1 - e^{-\frac{t}{\tau}}) = E\). La relation est vérifiée.</p>
 <p>\(\tau = R1 C\) est la <span class="res">constante de temps</span> du circuit : elle donne la durée caractéristique de la charge. Application : \(\tau = 10^{3} \times 10^{-6}\) = \(\boxed{1{,}0 \ \mathrm{ms}}\).</p></div>
 <p class="q">4.1.3 Intensité à \(t = 0\)</p>
 <div class="rep"><p class="formule">\[I_{0} = \dfrac{E}{R1} = \dfrac{4}{1000} = \boxed{4{,}0 \ \mathrm{mA}}\]</p></div>

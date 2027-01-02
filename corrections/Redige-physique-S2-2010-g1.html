@@ -50,12 +50,12 @@
 <section class="ex" id="ex4"><h2>Exercice 4 — Charge et décharge d’un condensateur (5 points)</h2>
 <div class="rep">
 <ol>
-<li><b>4.1</b> Loi des mailles : \(U_{0} = R\cdot i + u_{AB}\), avec \(i =\frac{C\cdot du_{AB}}{dt}\). D’où \(\boxed{\frac{RC\cdot du_{AB}}{dt} + u_{AB} = U_{0}}\).</li>
+<li><b>4.1</b> Loi des mailles : \(U_{0} = R\cdot i + u_{AB}\), avec \(i =C \cdot \frac{du_{AB}}{dt}\). D’où \(\boxed{RC \cdot \frac{du_{AB}}{dt} + u_{AB} = U_{0}}\).</li>
 <li><b>4.2</b> Avec \(u_{AB} = U_{0}(1 - e^{-\frac{t}{\tau} })\) : du/\(dt = (\frac{U_{0}}{\tau})e^{-\frac{t}{\tau} }\). En reportant, \(RC\cdot (\frac{U_{0}}{\tau})e^{-\frac{t}{\tau} } + U_{0} - U_{0}e^{-\frac{t}{\tau} } = U_{0}\) : la solution est vérifiée si \(\boxed{\tau = RC}\). Numériquement : \(\tau = 10\cdot 10^{3} \times 1\cdot 10^{-6} = \boxed{1\cdot 10^{-2} \ \mathrm{s} = 10 \ \mathrm{ms}}\).</li>
 <li><b>4.3.1</b> La courbe croît de façon exponentielle vers la valeur limite \(U_{0} = 5 \ \mathrm{V}\) : elle est conforme à l’expression de 4.2.</li>
 <li><b>4.3.2</b> Méthode : \(\tau\) est la date à laquelle \(u_{AB}\) atteint \(63 \%\) de \(U_{0}\), soit \(3{,}15 \ \mathrm{V}\) (ou l’intersection de la tangente à l’origine avec l’asymptote). La lecture précise sur l’annexe n’est pas reportée ici ; à comparer à \(10 \ \mathrm{ms}\).</li>
-<li><b>4.4</b> \(i =\frac{C\cdot du_{AB}}{dt}\), soit \(\boxed{i(t) = (\frac{U_{0}}{R})\cdot e^{-\frac{t}{\tau} }}\). L’intensité part de \(\frac{U_{0}}{R} = 0{,}5 \ \mathrm{mA}\) à \(t = 0\) et décroît exponentiellement vers 0.</li>
-<li><b>4.5.1</b> Maille du circuit LC sans résistance : \(\frac{L\cdot d^{2}q}{dt^{2}} +\frac{q}{C} = 0\).</li>
+<li><b>4.4</b> \(i =C \cdot \frac{du_{AB}}{dt}\), soit \(\boxed{i(t) = (\frac{U_{0}}{R})\cdot e^{-\frac{t}{\tau} }}\). L’intensité part de \(\frac{U_{0}}{R} = 0{,}5 \ \mathrm{mA}\) à \(t = 0\) et décroît exponentiellement vers 0.</li>
+<li><b>4.5.1</b> Maille du circuit LC sans résistance : \(L \cdot \frac{d^{2}q}{dt^{2}} +\frac{q}{C} = 0\).</li>
 <li><b>4.5.2</b> \(q(t) = C\cdot U_{0}\cdot \cos(\omega_{0}t)\), avec \(\omega_{0} =\frac{1}{\sqrt{LC}}\). Ici \(q(t) = 5\cdot 10^{-6} \cos(10^{4} t)\) (en coulombs, \(t\) en secondes). Période : \(T_{0} = 2\pi \sqrt{LC} = 2\pi \sqrt{10\cdot 10^{-3} \times 1\cdot 10^{-6}} = 2\pi \times 10^{-4} \approx \boxed{6{,}3\cdot 10^{-4} \ \mathrm{s}}\).</li>
 </ol>
 </div>
