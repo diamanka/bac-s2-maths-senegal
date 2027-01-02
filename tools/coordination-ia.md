@@ -4290,3 +4290,7 @@ Corrigés rédigés (non officiels) : 2015 langue, maths, EDD ; 2016 maths, EDD 
 ### 2027-01-02 15:00 (Paris) — Claude — Titres de question et physique S1 2022
 - `corrections/document.js` : un titre de question (`p.q`, h1 à h6) n'est plus laissé seul en bas de feuille ; le script mesure la vraie hauteur du bloc suivant. Essai sur 88 corrigés : titres seuls 278 avant, 15 après (blocs plus hauts qu'une feuille), textes identiques, 561 feuilles avant, 579 après. Version du script portée à 327 dans `tools/synchroniser-annales.py`.
 - Sciences physiques S1, S1A, S3 2022, 1er groupe : contrôlé avec le corrigé de l'Office, barème ajouté, promu Rédigé vérifié. Index : 108 vérifiés, 466 non vérifiés. Mise en forme en S1 2018 g1 et S1 2021 g2. Rythme normal repris à la demande d'Ousmane. Cache v1266.
+
+### 2027-01-02 15:45 (Paris) — Claude — Unités coupées en physique S2, S2 2022 vérifié
+- 18 pages de physique S2 (2006 à 2026) : un double antislash placé devant les unités les faisait passer à la ligne suivante (709 cas). Remplacé par une espace insécable. À éviter dans les prochains corrigés : écrire `5\ \mathrm{mL}` avec un seul antislash avant l'espace.
+- Sciences physiques S2, S2A, S4, S5 2022, 1er groupe : contrôlé avec le corrigé de l'Office, barème et figure des forces ajoutés, promu Rédigé vérifié. Index : 109 vérifiés, 465 non vérifiés. Cache v1267.
